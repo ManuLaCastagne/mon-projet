@@ -29,11 +29,11 @@ culture_g_justification: "Autrice française contemporaine connue pour Le Grand 
 
 ###### Questions
 
-Quel roman publié en 2016 par [[Catherine Poulain]] retrace l'expérience d'une femme travaillant sur un bateau de pêche en [[Alaska]] ?  
+Quelle romancière raconte dans [[Le Grand Marin]] (2016) ses années de marin-pêcheur en [[Alaska]] ?
   
-Quel est le titre du livre autobiographique de [[Catherine Poulain]] publié en 2018 qui relate ses douze années passées en [[Amérique du Nord]] ?  
+Quelle romancière, expulsée d'Alaska en 2003, est ensuite devenue bergère en France ?
   
-Quelle récompense littéraire a été décernée à [[Catherine Poulain]] pour son ouvrage "Le Grand Marin" en 2017 ?
+Quelle romancière reçoit le [[prix Joseph-Kessel]] pour [[Le Grand Marin]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle s'est fait connaître en 2016 avec son premier roman, "Le Grand Marin", qui
 Fait étonnant, Catherine Poulain a travaillé clandestinement en [[Alaska]] pendant presque une décennie, ses années en mer imprégnant fortement son écriture et son style narratif puissant. 
 
 Elle a également remporté plusieurs distinctions littéraires pour "Le Grand Marin", notamment le Prix du roman Ouest-France Étonnants Voyageurs et le Prix Joseph-Kessel, consolidant son statut d'auteure incontournable dans la littérature française contemporaine.
+
+###### Archives questions
+
+Quel roman publié en 2016 par [[Catherine Poulain]] retrace l'expérience d'une femme travaillant sur un bateau de pêche en [[Alaska]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre du livre autobiographique de [[Catherine Poulain]] publié en 2018 qui relate ses douze années passées en [[Amérique du Nord]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle récompense littéraire a été décernée à [[Catherine Poulain]] pour son ouvrage "Le Grand Marin" en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -30,11 +30,11 @@ culture_g_justification: "Auteure très prolifique et connue dans le roman senti
 
 ###### Questions
 
-Dans quelle année [[Barbara Cartland]] a-t-elle été inscrite dans le [[Livre Guinness des records]] pour avoir écrit le plus grand nombre de romans d'amour en une seule année, soit 23 ouvrages ?
+Quelle romancière, mère de Raine Spencer, était par alliance la grand-mère de [[Diana Spencer]] ?
 
-Quel célèbre auteur a-t-elle battu en 1976 en devenant l'auteure de langue anglaise la plus vendue encore en vie, titre qui fut référencé par le [[Livre Guinness des records]] ?
+Quelle romancière entre dès 1972 dans le [[livre Guinness des records]] pour le nombre de livres vendus ?
 
-En quelle année [[Barbara Cartland]] a-t-elle publié son tout premier roman, intitulé "Jigsaw", marquant le début de sa longue carrière littéraire ?
+Quelle romancière britannique publie en 1923 son premier roman, « Jigsaw » ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Ses récits, souvent empreints de passion et d'intrigue, ont été traduits dans
 Fait étonnant : [[Barbara Cartland]] a été inscrite au [[Guinness World Records]] pour avoir écrit le plus grand nombre de romans en une seule année, atteignant un total impressionnant de 23 livres en 1976. 
 
 Tout en menant une carrière littéraire exceptionnelle, elle s'est également engagée dans des œuvres de charité et était la belle-mère de [[Raine Spencer]], la défunte belle-mère de [[Diana]], princesse de Galles.
+
+###### Archives questions
+
+Dans quelle année [[Barbara Cartland]] a-t-elle été inscrite dans le [[Livre Guinness des records]] pour avoir écrit le plus grand nombre de romans d'amour en une seule année, soit 23 ouvrages ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année [[Barbara Cartland]] a-t-elle publié son tout premier roman, intitulé "Jigsaw", marquant le début de sa longue carrière littéraire ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre auteur a-t-elle battu en 1976 en devenant l'auteure de langue anglaise la plus vendue encore en vie, titre qui fut référencé par le [[Livre Guinness des records]] ? <!-- cm003 remplacée 2026-11-23 -->

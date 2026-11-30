@@ -29,11 +29,11 @@ culture_g_justification: "Autrice des Oiseaux se cachent pour mourir, connue aus
 
 ###### Questions
 
-Quel auteur a écrit le roman à succès de 1977 intitulé [[The Thorn Birds]], qui a été ensuite adapté en mini-série télévisée en 1983 ?
+Quelle romancière australienne a écrit le roman adapté en mini-série en 1983, avec [[Richard Chamberlain]] dans le rôle du père Ralph ?
 
-Cette écrivaine australienne, qui a aussi travaillé en tant que neurophysiologiste, a étudié à l'[[Université de Sydney]] et a exercé le métier dans plusieurs institutions de recherche médicale avant de se lancer dans la littérature ; qui est-elle ?
+Quelle romancière australienne a travaillé en neurologie à la Yale Medical School avant ses succès littéraires ?
 
-En quelle année [[Colleen McCullough]] a-t-elle publié le premier tome de sa série de romans historiques intitulée [[Masters of Rome]], qui est devenu une référence dans le genre ?
+Quelle romancière australienne a consacré à la fin de la République romaine le cycle « Les Maîtres de Rome », ouvert en 1990 ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Avant de devenir écrivaine, elle a travaillé comme neurophysiologiste à l'[[�
 Fait étonnant, [[Colleen McCullough]] détient le record d'avoir écrit le roman le plus long de son époque en termes de manuscrit original avec "Fortune's Favorites", qui comptait initialement 1 000 pages lorsqu'elle l'a terminé en 1993.
 
 Elle a écrit un total de 25 romans avant de décéder en 2015 sur l'île [[Norfolk]], où elle avait choisi de passer ses dernières années.
+
+###### Archives questions
+
+En quelle année [[Colleen McCullough]] a-t-elle publié le premier tome de sa série de romans historiques intitulée [[Masters of Rome]], qui est devenu une référence dans le genre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a écrit le roman à succès de 1977 intitulé [[The Thorn Birds]], qui a été ensuite adapté en mini-série télévisée en 1983 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Cette écrivaine australienne, qui a aussi travaillé en tant que neurophysiologiste, a étudié à l'[[Université de Sydney]] et a exercé le métier dans plusieurs institutions de recherche médicale avant de se lancer dans la littérature ; qui est-elle ? <!-- cm003 remplacée 2026-11-23 -->

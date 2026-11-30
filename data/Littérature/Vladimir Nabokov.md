@@ -29,11 +29,11 @@ culture_g_justification: "Auteur de Lolita, également lié à la littérature r
 
 ###### Questions
 
-Dans quel roman de [[Vladimir Nabokov]], publié en 1955, le personnage principal est un professeur obsessionnel envers une jeune fille de 12 ans prénommée [[Dolores Haze]], aussi connue sous le surnom de [[Lolita]] ?
+Quel écrivain a publié [[Lolita]] à Paris en 1955 ?
 
-Quel célèbre écrivain et entomologiste écrivit en 1941 un ouvrage théorique sur les [[papillons]] intitulé "The [[Butterflies]] of North America, [[Nymphalidae]] Part 1" ?
+Quel romancier, naturalisé américain en 1945, a enseigné la littérature à l'[[université Cornell]] ?
 
-Quel écrivain de nationalités [[russe]] et [[américaine]], né en 1899 à [[Saint-Pétersbourg]], est aussi connu pour être le créateur de l'échiquier tridimensionnel inspiré par le jeu d'échecs en 1954 ?
+Quel écrivain né à [[Saint-Pétersbourg]] en 1899, compositeur passionné de problèmes d'échecs, est l'auteur de [[La Défense Loujine]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ En 1941, Nabokov s'installe aux [[États-Unis]], où il enseigne la littérature
 Un fait étonnant peu connu est que Nabokov a découvert une espèce inconnue de papillon, intitulée "[[Lycaenidae Nabokov]]".  
 
 Outre ses talents littéraires, il est également remarquable que Nabokov ait écrit ses œuvres à la fois en russe et en anglais, maîtrisant parfaitement les deux langues.
+
+###### Archives questions
+
+Dans quel roman de [[Vladimir Nabokov]], publié en 1955, le personnage principal est un professeur obsessionnel envers une jeune fille de 12 ans prénommée [[Dolores Haze]], aussi connue sous le surnom de [[Lolita]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain de nationalités [[russe]] et [[américaine]], né en 1899 à [[Saint-Pétersbourg]], est aussi connu pour être le créateur de l'échiquier tridimensionnel inspiré par le jeu d'échecs en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre écrivain et entomologiste écrivit en 1941 un ouvrage théorique sur les [[papillons]] intitulé "The [[Butterflies]] of North America, [[Nymphalidae]] Part 1" ? <!-- cm003 remplacée 2026-11-23 -->

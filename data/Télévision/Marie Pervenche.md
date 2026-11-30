@@ -27,11 +27,9 @@ culture_g_justification: "Série française nostalgique, identifiable par un pub
 
 ###### Questions
 
-Dans quelle série télévisée française, diffusée entre [[1984]] et [[1991]], l'actrice [[Danièle Evenou]] incarne-t-elle une contractuelle nommée [[Marie Lorieux]], plus connue sous le nom de [[Marie Pervenche]] ? 
+Dans quelle série, diffusée de 1984 à 1991, [[Danièle Évenou]] incarne-t-elle la contractuelle Lorieux ?
 
-Quel est le titre de la série policière française dans laquelle une agent de circulation exerce ses talents pour résoudre des enquêtes, diffusée pour la première fois sur [[TF1]] en [[1984]] ?
-
-Quelle série française des années 80 met en scène une fonctionnaire de la circulation vivant des aventures rocambolesques, connue pour son nom floral, [[Marie Pervenche]] ?
+Quelle série créée par [[Paul Andréota]] suit une contractuelle de la préfecture de police de Paris, lassée de distribuer des contraventions ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Le programme a connu un succès retentissant avec la diffusion de 3 saisons jusq
 Un fait étonnant est que [[Marie Pervenche]] a été l'une des rares séries françaises des années 1980 à introduire une héroïne féminine dans un rôle central de comédie policière, précédant des séries similaires par plusieurs années. 
 
 En 1986, l'émission a atteint un record d'audience avec plus de 10 millions de téléspectateurs pour un des épisodes, un exploit significatif pour l'époque.
+
+###### Archives questions
+
+Dans quelle série télévisée française, diffusée entre [[1984]] et [[1991]], l'actrice [[Danièle Evenou]] incarne-t-elle une contractuelle nommée [[Marie Lorieux]], plus connue sous le nom de [[Marie Pervenche]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série française des années 80 met en scène une fonctionnaire de la circulation vivant des aventures rocambolesques, connue pour son nom floral, [[Marie Pervenche]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le titre de la série policière française dans laquelle une agent de circulation exerce ses talents pour résoudre des enquêtes, diffusée pour la première fois sur [[TF1]] en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Anime nostalgique bien implanté dans la culture tél�
 
 ###### Questions
 
-Dans quel dessin animé japonais diffusé pour la première fois en France en [[1988]], suit-on les aventures d'une jeune orpheline au visage rond et aux boucles blondes ? 
+Quel dessin animé japonais, choisi par [[Jacqueline Joubert]], arrive dans [[Récré A2]] le 18 septembre 1978 ?
 
-Quel groupe britannique a interprété "I Want Candy", une chanson pop qui a connu un regain de popularité grâce à son utilisation dans la série télévisée américaine [[Gossip Girl]] en [[2007]] ? 
+Quel anime de 115 épisodes, diffusé au Japon de 1976 à 1979, a pour héroïne une orpheline blonde ?
 
-Dans quel film de [[2005]], réalisé par [[Stephen Herek]], suit-on les tribulations d'un enseignant de musique transformé, dont l'une des héroïnes est surnommée "Candy" ?
+Quelle héroïne de manga, de son nom complet Candice White Ardley, a été créée par [[Kyōko Mizuki]] et [[Yumiko Igarashi]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ L'histoire suit les aventures de [[Candy White]], une orpheline au grand cœur, 
 Une anecdote méconnue est que la série a été brièvement interrompue en [[1979]] par une bataille juridique entre les créateurs, ce qui est inhabituel pour un animé de cette époque. 
 
 En [[1988]], le feuilleton a été distribué dans plus de [[115]] pays, ce qui en fait l'une des séries animées les plus diffusées à l'international durant les années 80.
+
+###### Archives questions
+
+Quel groupe britannique a interprété "I Want Candy", une chanson pop qui a connu un regain de popularité grâce à son utilisation dans la série télévisée américaine [[Gossip Girl]] en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[2005]], réalisé par [[Stephen Herek]], suit-on les tribulations d'un enseignant de musique transformé, dont l'une des héroïnes est surnommée "Candy" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel dessin animé japonais diffusé pour la première fois en France en [[1988]], suit-on les aventures d'une jeune orpheline au visage rond et aux boucles blondes ? <!-- cm003 remplacée 2026-11-23 -->

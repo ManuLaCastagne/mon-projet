@@ -30,11 +30,11 @@ culture_g_justification: "Théoricien majeur du théâtre moderne, mais relative
 
 ###### Questions
 
-Dans quelle lettre ouverte de 1947, [[Antonin Artaud]] critique-t-il l'usage des électrochocs qu'il a subis pendant son internement ?
+Quel poète, interné à [[Rodez]] pendant la Seconde Guerre mondiale, y subit des séries d'électrochocs ?
 
-Quel artiste et écrivain, célèbre pour son ouvrage « Le Théâtre et son double » publié en 1938, a été l'un des principaux théoriciens du [[Théâtre de la Cruauté]] ?
+Quel théoricien du « théâtre de la cruauté » publie [[Le Théâtre et son double]] en 1938 ?
 
-Quel auteur, ayant collaboré avec [[Roger Vitrac]] en 1926 pour fonder la compagnie théâtrale [[Théâtre Alfred Jarry]], est connu pour son influence sur le surréalisme et le théâtre moderne ?
+Quel poète fonde avec [[Roger Vitrac]] le [[Théâtre Alfred-Jarry]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il a été interné pendant près de neuf ans dans divers asiles psychiatriques,
 Fait étonnant, [[Antonin Artaud]] a été un pionnier dans l'application de l'usage thérapeutique de la psychanalyse et des traitements au [[lithium]] dès les années 1940, alors que cette molécule n'a été largement reconnue et utilisée en psychiatrie que bien plus tard. 
 
 Ayant côtoyé des figures artistiques marquantes de son époque, il a laissé une empreinte indélébile sur le mouvement surréaliste, avant de s'en détacher en 1927 après une querelle avec [[André Breton]], renforçant ainsi sa posture de visionnaire solitaire.
+
+###### Archives questions
+
+Dans quelle lettre ouverte de 1947, [[Antonin Artaud]] critique-t-il l'usage des électrochocs qu'il a subis pendant son internement ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste et écrivain, célèbre pour son ouvrage « Le Théâtre et son double » publié en 1938, a été l'un des principaux théoriciens du [[Théâtre de la Cruauté]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, ayant collaboré avec [[Roger Vitrac]] en 1926 pour fonder la compagnie théâtrale [[Théâtre Alfred Jarry]], est connu pour son influence sur le surréalisme et le théâtre moderne ? <!-- cm003 remplacée 2026-11-23 -->

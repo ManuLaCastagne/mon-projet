@@ -29,9 +29,9 @@ culture_g_justification: "Kerouac est une figure emblématique de la Beat Genera
 
 ###### Questions
 
-Quel auteur célèbre, né à [[Lowell, Massachusetts]] en 1922, est souvent considéré comme l'une des figures emblématiques de la [[Beat Generation]] ? 
+Quel écrivain de la [[Beat Generation]] est né en 1922 à [[Lowell (Massachusetts)|Lowell]], dans une famille d'origine canadienne-française ?
 
-Sous l'influence de quel mouvement littéraire américain [[Jack Kerouac]] a-t-il écrit une œuvre majeure qui a d'abord été dactylographiée sur un rouleau de télétype de 120 pieds en 1951 ?
+Quel écrivain tape en 1951 le premier jet de [[Sur la route]] sur un long rouleau de papier ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Il est surtout connu pour son roman publié en 1957, [[Sur la Route]], qui a cap
 Un fait étonnant est que Kerouac a écrit le premier jet de son roman culte en seulement trois semaines sur un rouleau de papier de 36 mètres de long, ce qui aurait d'ailleurs inspiré plusieurs processus créatifs uniques chez d'autres écrivains. 
 
 Malgré son immense influence littéraire, il est mort prématurément à l'âge de 47 ans en 1969, laissant derrière lui un héritage durable dans le monde de la littérature.
+
+###### Archives questions
+
+Sous l'influence de quel mouvement littéraire américain [[Jack Kerouac]] a-t-il écrit une œuvre majeure qui a d'abord été dactylographiée sur un rouleau de télétype de 120 pieds en 1951 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur célèbre, né à [[Lowell, Massachusetts]] en 1922, est souvent considéré comme l'une des figures emblématiques de la [[Beat Generation]] ? <!-- cm003 remplacée 2026-11-23 -->

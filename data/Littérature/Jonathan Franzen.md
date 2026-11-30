@@ -29,11 +29,11 @@ culture_g_justification: "Romancier américain reconnu, mais encore relativement
 
 ###### Questions
 
-Dans quel roman de [[Jonathan Franzen]], publié en 2001, explore-t-on les dysfonctionnements de la famille Lambert, ce qui a conduit à remporter le [[National Book Award]] ?
+Quel écrivain raconte dans [[Freedom (roman)|Freedom]] le couple de Walter et Patty Berglund ?
 
-Quel auteur américain, né en 1959, a refusé que son livre soit sélectionné pour le [[Oprah's Book Club]] en 2001, avant finalement d'accepter l'honneur ?
+Quel romancier américain, né en 1959, voit son passage chez [[Oprah Winfrey]] annulé en 2001 après avoir critiqué son club de lecture ?
 
-Quel écrivain, connu pour ses œuvres mêlant tensions familiales et critiques de la société américaine, a publié le roman "[[Purity]]" en 2015 ?
+Quel romancier américain publie [[Purity]] en 2015 ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ En 2010, il devient le premier écrivain vivant depuis plus de dix ans à faire 
 Un fait étonnant à propos de [[Franzen]] est sa passion aviaire : il est un fervent observateur d'oiseaux, au point qu'il a financé un programme de conservation des oiseaux en [[Amérique du Sud]]. 
 
 Malgré son succès littéraire, [[Jonathan Franzen]] a décliné l'installation d'un ordinateur connecté à Internet, préférant travailler sur une machine désuète qui n'a pas accès au réseau mondial.
+
+###### Archives questions
+
+Dans quel roman de [[Jonathan Franzen]], publié en 2001, explore-t-on les dysfonctionnements de la famille Lambert, ce qui a conduit à remporter le [[National Book Award]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain, connu pour ses œuvres mêlant tensions familiales et critiques de la société américaine, a publié le roman "[[Purity]]" en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur américain, né en 1959, a refusé que son livre soit sélectionné pour le [[Oprah's Book Club]] en 2001, avant finalement d'accepter l'honneur ? <!-- cm003 remplacée 2026-11-23 -->

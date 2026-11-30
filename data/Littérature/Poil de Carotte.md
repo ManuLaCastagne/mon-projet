@@ -29,11 +29,11 @@ culture_g_justification: "Classique scolaire et populaire de Jules Renard, fréq
 
 ###### Questions
 
-Quel est le titre du roman autobiographique publié en 1894 par [[Jules Renard]], qui raconte l'enfance difficile d'un garçon roux méprisé par sa famille ?
+Quel récit publié en 1894 par [[Jules Renard]] raconte l'enfance d'un garçon roux mal aimé de sa famille ?
 
-Quelle œuvre de [[Jules Renard]], qui dépeint l'histoire d'un garçon surnommé [[Poil de Carotte]], a connu plusieurs adaptations, notamment au théâtre en 1900 et au cinéma en 1932 ?
+Quel récit de [[Jules Renard]] est porté à l'écran par [[Julien Duvivier]] en 1925, puis de nouveau en 1932 ?
 
-Dans quel livre de [[Jules Renard]], le personnage principal, surnommé [[Poil de Carotte]], endure-t-il les mauvais traitements de sa mère dans une famille rurale française ?
+Dans quel livre de [[Jules Renard]] le jeune François Lepic subit-il la cruauté de sa mère, [[Madame Lepic]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce livre autobiographique, bien que fictionnel, relate les péripéties d'un enf
 Un fait étonnant est que "[[Poil de Carotte]]" a été si populaire qu'il a été adapté à la scène dès 1900, avec une pièce de théâtre également écrite par [[Jules Renard]], ce qui en a fait l'une des rares œuvres littéraires françaises à triompher simultanément en littérature et sur les planches.
 
 En 2011, le roman a été intégré par [[Le Monde (journal)]] dans sa liste des "100 livres du siècle", soulignant son importance durable dans le paysage littéraire français.
+
+###### Archives questions
+
+Quelle œuvre de [[Jules Renard]], qui dépeint l'histoire d'un garçon surnommé [[Poil de Carotte]], a connu plusieurs adaptations, notamment au théâtre en 1900 et au cinéma en 1932 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel livre de [[Jules Renard]], le personnage principal, surnommé [[Poil de Carotte]], endure-t-il les mauvais traitements de sa mère dans une famille rurale française ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre du roman autobiographique publié en 1894 par [[Jules Renard]], qui raconte l'enfance difficile d'un garçon roux méprisé par sa famille ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Personnage secondaire d’Astérix, reconnaissable par
 
 ###### Questions
 
-Dans quelle bande dessinée apparue en 1966 trouve-t-on le personnage de [[Bonemine]], épouse du chef du village [[Abraracourcix]] ?
+Quelle épouse d'[[Abraracourcix]] apparaît pour la première fois dans [[Le Bouclier arverne]] ?
 
-Quelle habitante du village gaulois dans [[Astérix]] est connue pour sa notable influence sur son mari, chef du clan, et pour son prénom, [[Bonemine]], qui signifie "bonne humeur" malgré son caractère peu amène ? <!-- score: 9 -->
+Quel personnage d'Astérix surnomme son mari « Cochonnet » dans [[Le Devin]] ?
 
-Dans quel album de [[René Goscinny]] et [[Albert Uderzo]], intitulé [[Le Bouclier Arverne]], le personnage de [[Bonemine]] montre-t-il son amour pour les dernières modes gallo-romaines ?
+Dans [[Les Lauriers de César]], quelle Gauloise entraîne son mari à [[Lutèce]] chez son frère ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle est connue pour son caractère affirmé et n'hésite pas à s'opposer à so
 Un fait étonnant la concernant est que [[Bonemine]] détient le record de la plus grande variété de robes portées parmi tous les personnages féminins de la série, ayant arboré plus d'une dizaine de tenues différentes tout au long des albums. 
 
 Ce détail vestimentaire fait d'elle l'un des rares personnages à bénéficier d'un tel souci du détail, illustrant l'évolution graphique constante des albums d'[[Astérix]] au fil des décennies.
+
+###### Archives questions
+
+Dans quelle bande dessinée apparue en 1966 trouve-t-on le personnage de [[Bonemine]], épouse du chef du village [[Abraracourcix]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle habitante du village gaulois dans [[Astérix]] est connue pour sa notable influence sur son mari, chef du clan, et pour son prénom, [[Bonemine]], qui signifie "bonne humeur" malgré son caractère peu amène ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel album de [[René Goscinny]] et [[Albert Uderzo]], intitulé [[Le Bouclier Arverne]], le personnage de [[Bonemine]] montre-t-il son amour pour les dernières modes gallo-romaines ? <!-- cm003 remplacée 2026-11-23 -->

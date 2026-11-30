@@ -29,11 +29,11 @@ culture_g_justification: "Figure fondatrice du néo-polar français, Manchette e
 
 ###### Questions
 
-Dans quelle année [[Jean-Patrick Manchette]] a-t-il publié son premier roman de [[littérature policière]], intitulé "[[L'Affaire N'Gustro]]" ?
+Quel romancier s'inspire de l'enlèvement de [[Mehdi Ben Barka]] dans [[L'Affaire N'Gustro]] ?
 
-Quel auteur de [[romans noirs]] français a également contribué à la traduction en français de la première aventure de [[Modesty Blaise]], publiée en 1973 ?
+Quel auteur de polars écrit avec [[Jean-Pierre Bastid]] [[Laissez bronzer les cadavres !]], paru dans la [[Série noire]] ?
 
-Quel écrivain emblématique du [[néo-polar]] a vu son roman "[[Le Petit Bleu de la côte Ouest]]" se voir adapté au cinéma en 1991 par [[Alain Corneau]], sous le titre "[[Série Noire]]" ? <!-- score: 4 -->
+Quel romancier a écrit le livre adapté au cinéma en 2015 sous le titre [[Gunman]], avec [[Sean Penn]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Né en 1942, il a signé plusieurs œuvres incontournables dans le genre, notamm
 Un fait étonnant, peu connu, est que Manchette a écrit le scénario du téléfilm franco-helvétique "L'Agression" diffusé en 1975, un projet lui permettant de dévoiler son talent dans d'autres formats narratifs. 
 
 Bien que sa carrière ait été marquée par de nombreux succès littéraires, [[Jean-Patrick Manchette]] a également travaillé comme traducteur et a contribué à la traduction de comics américains en français dans les années 1960.
+
+###### Archives questions
+
+Dans quelle année [[Jean-Patrick Manchette]] a-t-il publié son premier roman de [[littérature policière]], intitulé "[[L'Affaire N'Gustro]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain emblématique du [[néo-polar]] a vu son roman "[[Le Petit Bleu de la côte Ouest]]" se voir adapté au cinéma en 1991 par [[Alain Corneau]], sous le titre "[[Série Noire]]" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur de [[romans noirs]] français a également contribué à la traduction en français de la première aventure de [[Modesty Blaise]], publiée en 1973 ? <!-- cm003 remplacée 2026-11-23 -->

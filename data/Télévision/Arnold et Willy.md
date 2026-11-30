@@ -27,11 +27,11 @@ culture_g_justification: "Sitcom américaine très reconnaissable en France, pri
 
 ###### Questions
 
-Quel est le titre français de la série télévisée américaine [[Diff'rent Strokes]], diffusée pour la première fois en [[France]] sur [[TF1]] en [[1982]] ? 
+Sous quel titre français a été diffusée la sitcom américaine « [[Diff'rent Strokes]] » ?
 
-Quel est le nom de la série où les personnages [[Arnold]] et [[Willy]] ont été interprétés par [[Gary Coleman]] et [[Todd Bridges]] ? 
+Quelle sitcom réunit [[Gary Coleman]] et [[Todd Bridges]], deux frères adoptés par un riche veuf new-yorkais ?
 
-Quelle est la série télévisée qui a abordé des thèmes sociaux importants dans les années [[1980]] tout en mettant en scène une famille recomposée vivant à [[New York]] ?
+Quelle sitcom américaine de 189 épisodes est diffusée sur NBC de 1978 à 1985, puis sur ABC jusqu'en 1986 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Elle met en scène les aventures de deux frères afro-américains, [[Arnold Jack
 Un fait étonnant concernant la série est que [[Gary Coleman]], malgré son rôle d'enfant, avait 10 ans de plus que l'âge de son personnage lors du tournage en 1986, en raison d'une condition médicale rare qui ralentissait sa croissance. 
 
 La série a également introduit des sujets de société délicats, comme le racisme et la toxicomanie, et était connue en France pour son célèbre générique chanté par [[Dorothée]].
+
+###### Archives questions
+
+Quel est le nom de la série où les personnages [[Arnold]] et [[Willy]] ont été interprétés par [[Gary Coleman]] et [[Todd Bridges]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre français de la série télévisée américaine [[Diff'rent Strokes]], diffusée pour la première fois en [[France]] sur [[TF1]] en [[1982]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la série télévisée qui a abordé des thèmes sociaux importants dans les années [[1980]] tout en mettant en scène une famille recomposée vivant à [[New York]] ? <!-- cm003 remplacée 2026-11-23 -->

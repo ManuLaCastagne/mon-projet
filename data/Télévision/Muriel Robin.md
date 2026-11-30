@@ -27,11 +27,11 @@ culture_g_justification: "Humoriste et comédienne française populaire, surtout
 
 ###### Questions
 
-Dans quelle émission de [[télévision]] Muriel Robin a-t-elle remporté le [[Molière de l'humour]] en 2001, devenant ainsi la première femme à obtenir cette distinction ?
+Quelle humoriste prête sa voix à l'héroïne de [[Bécassine et le Trésor viking]] (2001) ?
 
-Quelle comédienne a endossé le rôle de la marraine du record d'audience de l'émission spéciale "[[Vivement Dimanche]]" célébrant les 20 ans de [[Jean-Pierre Foucault]] en 2008 ?
+Quelle humoriste a écrit et mis en scène avec [[Pierre Palmade]] le spectacle « [[Ils s'aiment]] », joué par Palmade et [[Michèle Laroque]] ?
 
-Quel membre éminent de l'émission grand public [[Les Enfoirés]], diffusée régulièrement sur la chaîne française [[TF1]], a réalisé une prestation mémorable en hommage à une chanson de [[Jean-Jacques Goldman]] lors de l'édition de 1997 ?
+Quelle humoriste reçoit en 2007 un [[International Emmy Award]] pour [[Marie Besnard, l'empoisonneuse]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ En 2006, elle devient la première femme à se voir attribuer la Victoire de la 
 [[Muriel Robin]] est également reconnue pour son rôle dans des téléfilms à succès comme "Le Premier Oublié" de 2019, où elle joue aux côtés de [[Matt Pokora]]. 
 
 Étonnamment, elle a refusé à deux reprises de participer au prestigieux festival de [[Cannes]], une décision rare pour une personnalité de son envergure.
+
+###### Archives questions
+
+Dans quelle émission de [[télévision]] Muriel Robin a-t-elle remporté le [[Molière de l'humour]] en 2001, devenant ainsi la première femme à obtenir cette distinction ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre éminent de l'émission grand public [[Les Enfoirés]], diffusée régulièrement sur la chaîne française [[TF1]], a réalisé une prestation mémorable en hommage à une chanson de [[Jean-Jacques Goldman]] lors de l'édition de 1997 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle comédienne a endossé le rôle de la marraine du record d'audience de l'émission spéciale "[[Vivement Dimanche]]" célébrant les 20 ans de [[Jean-Pierre Foucault]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

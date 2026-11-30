@@ -26,11 +26,11 @@ culture_g_justification: "Magazine de reportages identifiable sur M6, mais rarem
 
 ###### Questions
 
-Durée en minutes du documentaire hebdomadaire de [[M6]] qui traite de l'actualité internationale, lancé en 2011.
+Quel magazine de [[M6]] est lancé le 1er octobre 2006 ?
 
-Combien de temps dure en moyenne une émission télévisée d'[[information]] diffusée le dimanche soir sur la chaîne [[M6]] ?
+Quel magazine de M6 a été présenté par [[Aïda Touihri]] de 2006 à 2012 ?
 
-Nombre de minutes total du programme [[66 minutes]] qui propose des reportages approfondis et des enquêtes sur des sujets variés d'[[actualité]].
+Quel magazine de reportages de [[M6]] a été présenté par [[Xavier de Moulins]] de 2012 à 2023 ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Présentée par [[Xavier de Moulins]] depuis 2012, elle a su captiver le public 
 Un fait étonnant est que [[66 minutes]], bien que consacrée à des reportages "longs", est en réalité une des émissions d'information dominicale les plus courtes de [[M6]], un format qui a été spécialement étudié pour s'inscrire avant d'autres programmes forts. 
 
 Chaque épisode de l'émission inclut habituellement plusieurs reportages distincts, offrant un aperçu varié des événements et tendances en France et à travers le monde.
+
+###### Archives questions
+
+Nombre de minutes total du programme [[66 minutes]] qui propose des reportages approfondis et des enquêtes sur des sujets variés d'[[actualité]]. <!-- cm003 remplacée 2026-11-23 -->
+
+Durée en minutes du documentaire hebdomadaire de [[M6]] qui traite de l'actualité internationale, lancé en 2011. <!-- cm003 remplacée 2026-11-23 -->
+
+Combien de temps dure en moyenne une émission télévisée d'[[information]] diffusée le dimanche soir sur la chaîne [[M6]] ? <!-- cm003 remplacée 2026-11-23 -->

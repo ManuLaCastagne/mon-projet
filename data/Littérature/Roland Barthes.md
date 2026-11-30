@@ -25,11 +25,11 @@ culture_g_justification: "Penseur majeur de la sémiologie et de la critique cul
 
 ###### Questions
 
-Dans quel essai publié en [[1957]], [[Roland Barthes]] analyse-t-il les mythologies contemporaines à travers des objets et des phénomènes de la culture populaire ?
+Quel sémiologue français publie [[Mythologies]] en 1957 ?
 
-Quel auteur et sémiologue français, célèbre pour son œuvre "[[La Chambre claire]]" publiée en [[1980]], a exploré la nature de la photographie avec une approche novatrice ?
+Quel sémiologue consacre à la photographie son dernier livre, [[La Chambre claire]], paru en 1980 ?
 
-En [[1977]], qui a été nommé à la chaire de sémiologie littéraire du [[Collège de France]], succédant ainsi à [[Claude Lévi-Strauss]] ?
+Quel penseur occupe de 1977 à 1980 la chaire de sémiologie littéraire du [[Collège de France]], avant d'être renversé par une camionnette rue des Écoles ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Outre ses contributions majeures à la théorie littéraire, il est connu pour s
 Un fait étonnant est qu'en 1977, [[Roland Barthes]] est élu au Collège de France, mais il est unique en ce sens qu'il est le seul titulaire à n'avoir jamais obtenu l'agrégation, un fait rare pour un intellectuel français de sa stature. 
 
 Il est décédé le 26 mars 1980 à Paris, à la suite d'un accident de la route, laissant derrière lui un héritage intellectuel qui continue d'inspirer et de susciter des débats aujourd'hui.
+
+###### Archives questions
+
+Dans quel essai publié en [[1957]], [[Roland Barthes]] analyse-t-il les mythologies contemporaines à travers des objets et des phénomènes de la culture populaire ? <!-- cm003 remplacée 2026-11-23 -->
+
+En [[1977]], qui a été nommé à la chaire de sémiologie littéraire du [[Collège de France]], succédant ainsi à [[Claude Lévi-Strauss]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur et sémiologue français, célèbre pour son œuvre "[[La Chambre claire]]" publiée en [[1980]], a exploré la nature de la photographie avec une approche novatrice ? <!-- cm003 remplacée 2026-11-23 -->

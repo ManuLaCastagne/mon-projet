@@ -29,11 +29,11 @@ culture_g_justification: "Autrice identifiée principalement par un récit autob
 
 ###### Questions
 
-Quelle auteur française a publié le livre "[[Les mots qu'on ne me dit pas]]", qui aborde sa vie avec des parents sourds, en 2014 ?
+Quelle autrice, enfant entendante de parents sourds, publie en 2014 « Les mots qu'on ne me dit pas » ?
 
-Quel membre de la famille de [[Denis Diderot]] la nièce, [[Véronique Poulain]], a-t-elle mentionné dans ses écrits en hommage à ses origines ?
+Quelle autrice a pour oncle l'humoriste sourd [[Guy Bouchauveau]] ?
 
-Quel écrivain a partagé ses expériences personnelles dans un ouvrage célèbre illustrant à la fois le langage des signes et des anecdotes de sa famille ?
+Quelle autrice raconte que ses parents sourds ont quitté leurs métiers pour monter un théâtre pour sourds ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Dans cet ouvrage, elle évoque avec humour et tendresse ses expériences en tant
 Un fait étonnant la distingue : elle détient le curieux record d'avoir vendu ses droits d'adaptation cinématographique avant même la parution de son livre, ce qui est peu commun dans le monde de l'édition française.  
 
 Elle a par ailleurs participé à plusieurs émissions littéraires telles que "La Grande Librairie" sur [[France 5]], contribuant à élargir la discussion sur le handicap auditif et la diversification des récits personnels dans la littérature française.
+
+###### Archives questions
+
+Quel membre de la famille de [[Denis Diderot]] la nièce, [[Véronique Poulain]], a-t-elle mentionné dans ses écrits en hommage à ses origines ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle auteur française a publié le livre "[[Les mots qu'on ne me dit pas]]", qui aborde sa vie avec des parents sourds, en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain a partagé ses expériences personnelles dans un ouvrage célèbre illustrant à la fois le langage des signes et des anecdotes de sa famille ? <!-- cm003 remplacée 2026-11-23 -->

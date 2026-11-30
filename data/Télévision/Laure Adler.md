@@ -27,11 +27,9 @@ culture_g_justification: "Figure reconnue du journalisme culturel et de la radio
 
 ###### Questions
 
-Dans quelle émission de télévision diffusée sur [[France Télévisions]] a officié [[Laure Adler]] en tant que productrice entre [[1999]] et [[2005]] ?
+Quelle journaliste et biographe, née Clauzet à [[Caen]] en 1950, a travaillé quarante ans à [[France Culture]] ?
 
-Qui a été la première animatrice de l'émission culturelle "[[Permis de penser]]" sur [[France Culture]] en [[2021]] ?
-
-Quel visage marquant de la chaîne [[Arte]] dans les années [[1990]] était également une figure emblématique du rôle de directrice à [[France Culture]] à partir de [[2015]] ?
+Quelle journaliste a été conseillère culturelle de [[François Mitterrand]] de 1989 à 1993 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Elle a débuté sa carrière à la radio dans les années 1970 avant de se faire
 Fait étonnant, en 1990, elle a été la première personnalité féminine à diriger une chaîne très spéciale, [[France Culture]], position qu'elle occupera jusqu'en 1999, signe de son influence grandissante dans le monde de la culture. 
 
 En plus de sa carrière audiovisuelle, [[Laure Adler]] a publié de nombreux ouvrages dont certains ont remporté des prix, comme "L'Année des adieux", primé par le [[Prix Femina essai]] en 1994.
+
+###### Archives questions
+
+Dans quelle émission de télévision diffusée sur [[France Télévisions]] a officié [[Laure Adler]] en tant que productrice entre [[1999]] et [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel visage marquant de la chaîne [[Arte]] dans les années [[1990]] était également une figure emblématique du rôle de directrice à [[France Culture]] à partir de [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été la première animatrice de l'émission culturelle "[[Permis de penser]]" sur [[France Culture]] en [[2021]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -29,14 +29,22 @@ culture_g_justification: "Héroïne populaire de la littérature jeunesse franç
 
 ###### Questions
 
-Quel personnage de la littérature jeunesse française, créé par [[Georges Chaulet]] en 1961, est une maîtresse du déguisement et mène des enquêtes incroyablement détaillées sous le nom de [[Fantomette]] ?
+Quelle justicière masquée de la [[Bibliothèque rose]] a été créée par [[Georges Chaulet]] en 1961 ?
 
-Quel héros féminin, présent dans plus de 50 romans publiés entre 1961 et 2009, a été illustré par [[Jacques Fromont]] dans ses premières aventures sous l'identité de [[Fantomette]] ?
+Quelle héroïne de [[Georges Chaulet]] a pour amies Ficelle et Boulotte, qui ignorent sa double vie ?
 
-Quel personnage de fiction, reconnu pour être l'une des premières héroïnes de la littérature pour enfants en France, a eu droit à une adaptation en série télévisée en 1993 sous le nom de [[Fantomette]] ?
+Quelle héroïne masquée est, dans la vie courante, une écolière de Framboisy nommée Françoise Dupont ?
 
 ###### Description
 
 [[Fantômette]], créée par [[Georges Chaulet]], est une héroïne célèbre de la littérature jeunesse française. Elle apparaît pour la première fois en 1961 dans le livre "Les Exploits de [[Fantômette]]" et se distingue par son costume noir orné d’un loup doré, symbole de son mystère et de son ingéniosité. Fait étonnant : [[Fantômette]] est l’un des rares personnages de littérature jeunesse française à avoir été adapté à la télévision sous la forme d'une série animée dès 1993, un record de rapidité pour bénéficier d'une adaptation en dessin animé. 
 
 Bien que les aventures de [[Fantômette]] soient destinées aux enfants, elles abordent des thèmes universels comme la justice et l’amitié, rendant cet univers captivant pour un large public.
+
+###### Archives questions
+
+Quel personnage de la littérature jeunesse française, créé par [[Georges Chaulet]] en 1961, est une maîtresse du déguisement et mène des enquêtes incroyablement détaillées sous le nom de [[Fantomette]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel héros féminin, présent dans plus de 50 romans publiés entre 1961 et 2009, a été illustré par [[Jacques Fromont]] dans ses premières aventures sous l'identité de [[Fantomette]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de fiction, reconnu pour être l'une des premières héroïnes de la littérature pour enfants en France, a eu droit à une adaptation en série télévisée en 1993 sous le nom de [[Fantomette]] ? <!-- cm003 remplacée 2026-11-23 -->

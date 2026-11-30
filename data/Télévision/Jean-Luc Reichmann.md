@@ -26,11 +26,11 @@ culture_g_justification: "Animateur durable d'un jeu télévisé quotidien majeu
 
 ###### Questions
 
-Dans quelle émission de [[TF1]], commencée en 2010, Jean-Luc Reichmann est-il célèbre pour animer un jeu quotidien où des candidats s'affrontent autour de questions de culture générale ?
+Quel animateur présente « Les 12 Coups de midi » sur [[TF1]] depuis 2010 ?
 
-Quelle est la web-série lancée en 2013 où Jean-Luc Reichmann joue le rôle principal du commandant [[Léo Matteï]] dans une brigade de protection des mineurs ?
+Quel animateur tient depuis 2013 le rôle-titre de la série [[Léo Matteï, Brigade des mineurs]] ?
 
-Pour quelle raison unique au monde Jean-Luc Reichmann a-t-il été reconnu par le [[Guinness World Records]] en 2015 en tant qu'animateur télé ?
+Quel animateur présente « [[Les Z'amours]] » sur [[France 2]] de 1995 à 2000 ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Il a commencé sa carrière en 1991 en tant que voix off chez [[RMC]] et [[NRJ]]
 Fait étonnant : il détient un record mondial, inscrit au [[Guinness World Records]] en 2010, pour avoir accueilli le plus grand nombre de participants dans un single jeu télévisé en une seule journée avec 500 participants.  
 
 Passionné de comédie, [[Jean-Luc Reichmann]] a également joué dans la série télévisée [[Léo Mattéï, Brigade des mineurs]], où il interprète le rôle principal depuis 2013.
+
+###### Archives questions
+
+Dans quelle émission de [[TF1]], commencée en 2010, Jean-Luc Reichmann est-il célèbre pour animer un jeu quotidien où des candidats s'affrontent autour de questions de culture générale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la web-série lancée en 2013 où Jean-Luc Reichmann joue le rôle principal du commandant [[Léo Matteï]] dans une brigade de protection des mineurs ? <!-- cm003 remplacée 2026-11-23 -->
+
+Pour quelle raison unique au monde Jean-Luc Reichmann a-t-il été reconnu par le [[Guinness World Records]] en 2015 en tant qu'animateur télé ? <!-- cm003 remplacée 2026-11-23 -->

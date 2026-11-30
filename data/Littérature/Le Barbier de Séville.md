@@ -25,11 +25,11 @@ culture_g_justification: "Œuvre classique associée à Beaumarchais, Figaro, Ro
 
 ###### Questions
 
-Quelle œuvre de [[Beaumarchais]] sortie en [[1775]] est une comédie précédant [[Les Noces de Figaro]] et mettant en scène le personnage de [[Figaro]] ?
+Quelle comédie de [[Beaumarchais]], créée en 1775, précède [[Le Mariage de Figaro]] dans la trilogie de Figaro ?
 
-Dans quel opéra de [[Rossini]], créé en [[1816]], retrouve-t-on une adaptation musicale de la pièce de [[Beaumarchais]] intitulée [[Le Barbier de Séville]] ?
+Quel opéra bouffe de [[Gioachino Rossini]], créé à Rome en 1816, est tiré d'une comédie de [[Beaumarchais]] ?
 
-Quelle création littéraire constitue la première apparition de [[Figaro]], célèbre valet de [[Littérature]] française, dans une pièce de [[Beaumarchais]] publiée en [[1775]] ?
+Quelle comédie de [[Beaumarchais]] a pour sous-titre « ou la Précaution inutile » ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ L'histoire met en scène le rusé Figaro, qui assiste le comte Almaviva pour gag
 Un fait étonnant concernant l'œuvre est que sa première représentation, le 23 février 1775, fut un échec total en raison de sa complexité et de ses personnages trop nombreux pour le public de l'époque, avant de devenir un succès retentissant lors des représentations ultérieures. 
 
 [[Gioachino Rossini]] a plus tard adapté la pièce en un opéra célèbre en 1816, contribuant davantage à sa renommée mondiale.
+
+###### Archives questions
+
+Dans quel opéra de [[Rossini]], créé en [[1816]], retrouve-t-on une adaptation musicale de la pièce de [[Beaumarchais]] intitulée [[Le Barbier de Séville]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre de [[Beaumarchais]] sortie en [[1775]] est une comédie précédant [[Les Noces de Figaro]] et mettant en scène le personnage de [[Figaro]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle création littéraire constitue la première apparition de [[Figaro]], célèbre valet de [[Littérature]] française, dans une pièce de [[Beaumarchais]] publiée en [[1775]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Supermodèle mondialement célèbre, utile en mode, cu
 
 ###### Questions
 
-Dans quelle célèbre série télévisée des années [[1990]], [[Naomi Campbell]] apparaît-elle dans un épisode en 1995 aux côtés de [[Will Smith]] ?
+Quel mannequin britannique devient en août 1988 le premier mannequin noir en couverture de [[Vogue Paris]] ?
 
-Quel emploi fictif exerce [[Naomi Campbell]] dans l'émission télé britannique "[[Empire]]" diffusée pour la première fois en [[2015]] ?
+Quel mannequin fait en décembre 1987 la couverture du [[Vogue (magazine britannique)|Vogue britannique]], seconde femme noire après [[Donyale Luna]] ?
 
-Dans quelle série américaine, lancée en [[2015]], [[Naomi Campbell]] a-t-elle joué le rôle de [[Camilla Marks]] au cours des trois premières saisons ? <!-- score: 10 -->
+Quelle top-modèle incarne Camilla Marks dans la série [[Empire (série télévisée)|Empire]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ En 1994, elle devient l'une des premières femmes noires à faire la couverture 
 Un fait étonnant est qu'elle a débuté sa carrière d'actrice dans la série télévisée américaine [[The Cosby Show]] en 1988, avant même de gagner en notoriété sur les podiums.
 
 En dehors de son travail devant la caméra, [[Naomi Campbell]] a également produit plusieurs émissions de mode et a laissé son empreinte indélébile sur le petit écran.
+
+###### Archives questions
+
+Dans quelle célèbre série télévisée des années [[1990]], [[Naomi Campbell]] apparaît-elle dans un épisode en 1995 aux côtés de [[Will Smith]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel emploi fictif exerce [[Naomi Campbell]] dans l'émission télé britannique "[[Empire]]" diffusée pour la première fois en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série américaine, lancée en [[2015]], [[Naomi Campbell]] a-t-elle joué le rôle de [[Camilla Marks]] au cours des trois premières saisons ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Sitcom américaine populaire en France, identifiable p
 
 ###### Questions
 
-Quel est le titre français de la série télévisée américaine des années [[1980]] où [[Tony Danza]] joue le rôle d'un ancien joueur de base-ball devenu homme de ménage ?
+Dans quelle sitcom américaine [[Tony Danza]] joue-t-il un ancien joueur de base-ball devenu homme à tout faire ?
 
-Quelle série télévisée diffusée pour la première fois en [[France]] sur la chaîne [[TF1]] dès [[1987]] suit une dynamique de famille inversée où le domestique est un homme et la patronne une femme ? <!-- score: 4 -->
+Quelle sitcom d'[[ABC]], diffusée de 1984 à 1992, a pour héroïne la publicitaire Angela Bower, jouée par [[Judith Light]] ?
 
-Quel spectacle télévisé des années [[1980]] et [[1990]] qui a rendu célèbre l'expression : « [[Who's the Boss?]] » aux [[États-Unis]] a été diffusé en [[France]] sous le titre « [[Madame est servie]] » ?
+Sous quel titre français a été diffusée la sitcom américaine « [[Who's the Boss?]] » ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Le spectacle met en scène [[Tony Danza]] dans le rôle de [[Tony Micelli]], un 
 Un fait étonnant est que [[Madame est servie]] a été l'une des premières séries américaines à montrer un homme occupant un rôle traditionnellement féminin, ce qui a suscité des discussions sur les rôles de genre à l'époque. 
 
 En 1987, la série a été si populaire qu'elle a fait l'objet d'adaptations dans plusieurs pays, y compris l'[[Italie]] et l'[[Allemagne]], une rareté pour les sitcoms américaines de l'époque.
+
+###### Archives questions
+
+Quel spectacle télévisé des années [[1980]] et [[1990]] qui a rendu célèbre l'expression : « [[Who's the Boss?]] » aux [[États-Unis]] a été diffusé en [[France]] sous le titre « [[Madame est servie]] » ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série télévisée diffusée pour la première fois en [[France]] sur la chaîne [[TF1]] dès [[1987]] suit une dynamique de famille inversée où le domestique est un homme et la patronne une femme ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre français de la série télévisée américaine des années [[1980]] où [[Tony Danza]] joue le rôle d'un ancien joueur de base-ball devenu homme de ménage ? <!-- cm003 remplacée 2026-11-23 -->

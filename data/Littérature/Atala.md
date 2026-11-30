@@ -29,11 +29,11 @@ culture_g_justification: "Récit classique du romantisme français, utile pour C
 
 ###### Questions
 
-Dans quel roman écrit par [[Châteaubriand]] en 1801, l'histoire d'amour entre un jeune Indien nommé Chactas et une jeune chrétienne se déroule-t-elle dans un cadre exotique ?
+Quel récit de [[Chateaubriand]], paru en 1801, raconte l'amour du Natchez Chactas pour une jeune chrétienne ?
 
-Quelle œuvre littéraire, publiée en 1801, explore les thèmes du catholicisme et du mythe du bon sauvage, illustrée par les personnages de Chactas et [[Atala]] ?
+Quel roman de [[Chateaubriand]] inspire à [[Anne-Louis Girodet]] une scène de mise au tombeau exposée en 1808 ?
 
-Dans quel récit, écrit par [[Châteaubriand]] et publié au tout début du [[XIXe siècle]], une jeune femme choisit de se sacrifier par fidélité à ses vœux religieux, marquant ainsi la littérature romantique ? <!-- score: 3 -->
+Dans quel récit de [[Chateaubriand]] l'héroïne s'empoisonne-t-elle pour ne pas trahir le vœu de virginité fait par sa mère ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ L'histoire se déroule en Amérique du Nord et met en scène l'amour tragique de
 Un fait étonnant est que [[Madame de Staël]], célèbre écrivaine de l’époque, avait jugé ce roman comme un chef-d'œuvre malgré ses critiques acerbes sur d'autres œuvres de [[Chateaubriand]], ce qui montre l'impact indéniable qu'[[Atala]] a eu sur ses contemporains. 
 
 En plus d’être un succès littéraire, le roman a été conçu pour faire partie d'une œuvre plus vaste initialement projetée par [[Chateaubriand]], appelée "Les Natchez", qui n’a été intégralement publiée qu'en 1826.
+
+###### Archives questions
+
+Quelle œuvre littéraire, publiée en 1801, explore les thèmes du catholicisme et du mythe du bon sauvage, illustrée par les personnages de Chactas et [[Atala]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel récit, écrit par [[Châteaubriand]] et publié au tout début du [[XIXe siècle]], une jeune femme choisit de se sacrifier par fidélité à ses vœux religieux, marquant ainsi la littérature romantique ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel roman écrit par [[Châteaubriand]] en 1801, l'histoire d'amour entre un jeune Indien nommé Chactas et une jeune chrétienne se déroule-t-elle dans un cadre exotique ? <!-- cm003 remplacée 2026-11-23 -->

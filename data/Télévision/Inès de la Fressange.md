@@ -28,12 +28,18 @@ culture_g_justification: "Mannequin emblématique et référence de l'élégance
 
 ###### Questions
 
-Dans quelle émission de télévision de [[France 2]], diffusée à partir de [[2007]], [[Inès de la Fressange]] a-t-elle été invitée en tant que membre du jury pour commenter les défilés de mode ? <!-- score: 10 -->
+Quel mannequin est choisi en 1989 comme modèle du buste de [[Marianne]] ?
 
-Quel programme phare de [[TF1]], lancé en [[1987]], a vu [[Inès de la Fressange]] apparaître en tant qu'invitée spéciale ?
-
-Dans quel documentaire télévisé consacré à l'histoire de la mode, diffusé en [[2014]] sur [[Arte]], [[Inès de la Fressange]] a-t-elle partagé ses expériences et sa vision de l'élégance française ?
+Quel mannequin est le premier à signer un contrat d'exclusivité avec une maison de haute couture, [[Chanel]] ?
 
 ###### Description
 
 [[Inès de la Fressange]] est une personnalité éclectique qui a marqué le monde de la mode et de la télévision française. En 1989, elle devient la première mannequin à signer un contrat d'exclusivité avec la maison [[Chanel]], fait inédit à l'époque dans l'industrie de la mode. Moins connu, en 1998, [[Inès de la Fressange]] a servi de modèle pour une statue de [[Marianne]], symbole de la République française, un honneur rare partagé avec de grandes figures telles que [[Brigitte Bardot]] et [[Catherine Deneuve]]. En 2011, elle réintègre [[Chanel]] après une brouille de presque deux décennies, prouvant sa capacité à se réinventer et à rester influente dans les milieux culturels.
+
+###### Archives questions
+
+Dans quelle émission de télévision de [[France 2]], diffusée à partir de [[2007]], [[Inès de la Fressange]] a-t-elle été invitée en tant que membre du jury pour commenter les défilés de mode ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme phare de [[TF1]], lancé en [[1987]], a vu [[Inès de la Fressange]] apparaître en tant qu'invitée spéciale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel documentaire télévisé consacré à l'histoire de la mode, diffusé en [[2014]] sur [[Arte]], [[Inès de la Fressange]] a-t-elle partagé ses expériences et sa vision de l'élégance française ? <!-- cm003 archivée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Magazine satirique français connu surtout des amateur
 
 ###### Questions
 
-Quel magazine satirique français de bande dessinée, fondé en 1982, est connu pour ses histoires courtes et illustrations humoristiques et porte le nom de [[Psikopat]] ?
+Quel magazine de bande dessinée humoristique, fondé en 1982 par [[Carali]], a cessé de paraître en 2019 ?
 
-Quel périodique, dirigé par le dessinateur [[Carali]], a été lancé avec le nom complet [[Psikopat, le journal d'un fou]], mais est plus largement connu sous le nom de [[Psikopat]] ?
+Quel mensuel réunit autour de [[Carali]] d'anciens du [[Hara-Kiri (journal)|Hara-Kiri]] comme [[Gébé]] et [[Willem]] ?
 
-Dans quel magazine, initialement publié par [[Éditions du Square]] et spécialisé dans l'humour noir, les textes et les dessins critiques et satiriques, peut-on retrouver des collaborateurs comme [[Charlie Schlingo]] et [[Coyote]], à partir de 1982 ?
+Dans quel magazine [[Lewis Trondheim]] et [[Jean-Christophe Menu]], futurs fondateurs de [[L'Association]], ont-ils publié à leurs débuts ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce magazine a vu le jour grâce à l'impulsion du dessinateur [[Carali]], dont l
 Un fait étonnant concernant [[Psikopat]] est qu'il a servi de tremplin pour de nombreux artistes aujourd'hui célèbres, parmi lesquels [[Charb]] de [[Charlie Hebdo]] et [[Luz]], qui ont contribué à ses pages à leurs débuts. 
 
 En 1991, [[Psikopat]] a même vu ses pages s'enrichir d'une collaboration ponctuelle avec la star américaine de la bande dessinée underground, [[Robert Crumb]], marquant ainsi sa portée internationale.
+
+###### Archives questions
+
+Quel magazine satirique français de bande dessinée, fondé en 1982, est connu pour ses histoires courtes et illustrations humoristiques et porte le nom de [[Psikopat]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel périodique, dirigé par le dessinateur [[Carali]], a été lancé avec le nom complet [[Psikopat, le journal d'un fou]], mais est plus largement connu sous le nom de [[Psikopat]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel magazine, initialement publié par [[Éditions du Square]] et spécialisé dans l'humour noir, les textes et les dessins critiques et satiriques, peut-on retrouver des collaborateurs comme [[Charlie Schlingo]] et [[Coyote]], à partir de 1982 ? <!-- cm003 remplacée 2026-11-23 -->

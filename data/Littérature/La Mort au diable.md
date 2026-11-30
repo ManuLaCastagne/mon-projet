@@ -29,12 +29,6 @@ culture_g_justification: "Œuvre de Pierre Mac Orlan très obscure, qui ne fourn
 
 ###### Questions
 
-Dans quel roman publié en 1970 et écrit par l'auteur de littérature policière [[Ross Thomas]], le personnage principal est un agent de la [[CIA]] impliqué dans une opération obscure ? 
-
-Quel ouvrage, traduit en français sous le titre [[La Mort au diable]], a été récompensé par le [[Prix Edgar-Allan-Poe]] du meilleur roman en 1970 ? 
-
-Quel livre de [[Ross Thomas]], se déroulant en partie en [[Allemagne]] pendant la [[Guerre froide]], est reconnu pour son intrigue complexe et son sens du suspense en 1970 ?
-
 ###### Description
 
 La nouvelle "La Mort au diable" de [[Pierre Mac Orlan]] est parue pour la première fois en 1934. 
@@ -44,3 +38,11 @@ Dans cette œuvre, l'auteur transporte le lecteur dans un univers où la mort se
 Un fait étonnant est que cette nouvelle a été l'une des inspirations pour la célèbre chanson "Les cloches de [[Corneville]]" écrite par [[Robert Planquette]], démontrant l'influence littéraire de [[Mac Orlan]] sur d'autres formes culturelles de l'époque. 
 
 Pierre Mac Orlan est largement reconnu pour ses récits qui captivent par leur noirceur et leur poésie, une dualité qui suscite toujours l'intérêt des passionnés de littérature du 20e siècle.
+
+###### Archives questions
+
+Quel ouvrage, traduit en français sous le titre [[La Mort au diable]], a été récompensé par le [[Prix Edgar-Allan-Poe]] du meilleur roman en 1970 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel livre de [[Ross Thomas]], se déroulant en partie en [[Allemagne]] pendant la [[Guerre froide]], est reconnu pour son intrigue complexe et son sens du suspense en 1970 ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel roman publié en 1970 et écrit par l'auteur de littérature policière [[Ross Thomas]], le personnage principal est un agent de la [[CIA]] impliqué dans une opération obscure ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Phénomène mondial de la télévision, très présent
 
 ###### Questions
 
-Quel célèbre héros de [[Game of Thrones]], interprété par [[Kit Harington]], fait face à sa mort apparente à la fin de la saison 5 en 2015 ?  
+Quelle série d'[[HBO]], créée par [[David Benioff]] et [[D. B. Weiss]], s'achève le 19 mai 2019 ?
 
-En 2019, quelle série détient le record pour avoir remporté 12 [[Primetime Emmy Awards]] en une année, égalant son propre record établi en 2015 ?  
+Quelle série remporte 12 [[Primetime Emmy Awards]] en 2019, égalant le record établi par elle-même en 2015 ?
 
-Quel auteur a publié une lettre ouverte en 2013 critiquant le rythme d'adaptation de sa saga littéraire par la série [[Game of Thrones]] ?
+Quelle série adapte la saga [[Le Trône de fer]] de [[George R. R. Martin]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ La série s'est terminée après sa huitième saison le 19 mai 2019, devenant l'
 Un fait étonnant est que le célèbre épisode "The Long Night", diffusé en 2019, détient le record de la plus longue scène de bataille continue jamais filmée pour la télévision ou le cinéma, avec une durée de près de 40 minutes. 
 
 Le succès phénoménal de [[Game of Thrones]] a conduit à la création de plusieurs séries dérivées et projets basés sur le vaste univers de [[Westeros]].
+
+###### Archives questions
+
+Quel célèbre héros de [[Game of Thrones]], interprété par [[Kit Harington]], fait face à sa mort apparente à la fin de la saison 5 en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a publié une lettre ouverte en 2013 critiquant le rythme d'adaptation de sa saga littéraire par la série [[Game of Thrones]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2019, quelle série détient le record pour avoir remporté 12 [[Primetime Emmy Awards]] en une année, égalant son propre record établi en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

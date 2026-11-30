@@ -29,11 +29,11 @@ culture_g_justification: "Duo ancien de la bande dessinée belge, surtout utile 
 
 ###### Questions
 
-Quels personnages de [[bandes dessinées]] belges créés en 1938 par [[Fernand Dineur]] ont d'abord été publiés dans le journal [[Le Moustique]] ?
+Quel duo de bande dessinée, créé par [[Fernand Dineur]], paraît dès le premier numéro du [[Journal de Spirou]] en 1938 ?
 
-Quelle série de [[bandes dessinées]] a été illustrée par [[Willy Vandersteen]] puis par [[Will]], avant que [[Maurice Tillieux]] n'en devienne le scénariste principal à partir de 1956 ?
+Quelle série de bande dessinée a été dessinée par [[Will (auteur)|Will]] et scénarisée dans les années 1970 par [[Maurice Tillieux]] ?
 
-Quels détectives ont fait leur première apparition dans l'album intitulé "Les aventures de [[Tif et Tondu]] au [[Congo]]" publié en 1949 ?
+Quel duo de bande dessinée affronte le génie du crime masqué Monsieur Choc ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce duo de détectives, constitué de Tondu au crâne chauve et de Tif à la chev
 Un fait étonnant est que [[Tif et Tondu]] ont été publiés de manière ininterrompue dans le journal [[Spirou]] de 1938 jusqu'en 1997, ce qui en fait l'une des séries les plus longues de l'hebdomadaire belge. 
 
 Un record notable est que leur récit "Le Retour de Choc" est entré dans l'histoire de la bande dessinée en étant l'une des premières histoires en trois parties du journal [[Spirou]], un format novateur à l’époque.
+
+###### Archives questions
+
+Quels détectives ont fait leur première apparition dans l'album intitulé "Les aventures de [[Tif et Tondu]] au [[Congo]]" publié en 1949 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quels personnages de [[bandes dessinées]] belges créés en 1938 par [[Fernand Dineur]] ont d'abord été publiés dans le journal [[Le Moustique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série de [[bandes dessinées]] a été illustrée par [[Willy Vandersteen]] puis par [[Will]], avant que [[Maurice Tillieux]] n'en devienne le scénariste principal à partir de 1956 ? <!-- cm003 remplacée 2026-11-23 -->

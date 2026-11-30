@@ -27,11 +27,11 @@ culture_g_justification: "Émission phare de Christophe Dechavanne, classique de
 
 ###### Questions
 
-Quel programme télévisé culte des années [[1990]], diffusé pour la première fois en [[1991]], a été présenté par [[Christophe Dechavanne]] et se voulait à la fois un talk-show et un jeu télévisé ?
+Quelle émission-débat de [[TF1]], animée par [[Christophe Dechavanne]] de 1988 à 1992, était diffusée en deuxième partie de soirée ?
 
-Sous quel titre était connu l'émission animée par [[Christophe Dechavanne]] sur [[TF1]], qui abordait des sujets de société et d'actualité avec humour et dynamisme dans les années 90 ?
+Quelle émission Christophe Dechavanne arrête-t-il en 1992 pour lancer « [[Coucou c'est nous !]] » ?
 
-Quel célèbre programme télévisé français, lancé en [[1991]], et qui comportait des débats, sketches et invités de marque, avait pour slogan "Pas de mardi sans [[Ciel, mon mardi]] !" ?
+Quelle émission de TF1 [[Christophe Dechavanne]] relance-t-il en revenant sur la chaîne après son passage sur [[Comédie+|Comédie !]] en 1999 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ L'émission était connue pour son format novateur de talk-show, mêlant débats
 Fait étonnant : [[Ciel, mon mardi !]] dispose d'un record assez particulier, car elle a ponctuellement été la première émission de télévision à accueillir sur son plateau des animaux exotiques en direct, ce qui a provoqué un certain buzz à l'époque. 
 
 Plusieurs chroniqueurs ont participé au succès de cette émission, notamment [[Sophie Favier]] et [[Laurent Baffie]], ce dernier étant célèbre pour ses interventions humoristiques et souvent impertinentes.
+
+###### Archives questions
+
+Quel célèbre programme télévisé français, lancé en [[1991]], et qui comportait des débats, sketches et invités de marque, avait pour slogan "Pas de mardi sans [[Ciel, mon mardi]] !" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé culte des années [[1990]], diffusé pour la première fois en [[1991]], a été présenté par [[Christophe Dechavanne]] et se voulait à la fois un talk-show et un jeu télévisé ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sous quel titre était connu l'émission animée par [[Christophe Dechavanne]] sur [[TF1]], qui abordait des sujets de société et d'actualité avec humour et dynamisme dans les années 90 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,7 @@ culture_g_justification: "Imitateur emblématique des Guignols de l'info, régul
 
 ###### Questions
 
-Dans quelle émission de télévision française [[Yves Lecoq]] a-t-il imité plus de 120 voix pendant près de 30 ans de 1988 à 2018 ? 
-
-Quel animateur, connu pour ses talents d'imitateur, a été la voix de transition pendant la reconstruction des [[Guignols de l'info]] en 2015 ? 
-
-Quel fameux présentateur a remplacé [[Jacques Martin]] à l'émission « [[Ainsi font, font, font]] » sur [[Antenne 2]]  en [[1986]] ?
+Quel imitateur prête sa voix à de nombreuses marionnettes des [[Les Guignols de l'info|Guignols de l'info]] de 1988 à 2018 ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Il est principalement connu pour sa participation au programme satirique "[[Les 
 Un fait étonnant concernant [[Yves Lecoq]] est qu'il détient le record de la plus longue carrière d'imitateur pour un même programme télévisé en France, soit 30 ans passés dans "Les Guignols de l'info". 
 
 Avant "Les Guignols", il a également animé l'émission "Cadet Rousselle" sur [[TF1]] en 1985, où il a fait valoir ses talents d'animateur et d'imitateur.
+
+###### Archives questions
+
+Dans quelle émission de télévision française [[Yves Lecoq]] a-t-il imité plus de 120 voix pendant près de 30 ans de 1988 à 2018 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel fameux présentateur a remplacé [[Jacques Martin]] à l'émission « [[Ainsi font, font, font]] » sur [[Antenne 2]]  en [[1986]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animateur, connu pour ses talents d'imitateur, a été la voix de transition pendant la reconstruction des [[Guignols de l'info]] en 2015 ? <!-- cm003 archivée 2026-11-23 -->

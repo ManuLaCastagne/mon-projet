@@ -29,11 +29,11 @@ culture_g_justification: "Récit important de Colette mais moins connu et moins 
 
 ###### Questions
 
-Quel est le titre de l'ouvrage publié en 1930 par [[Colette]], qui est un hommage à sa mère, [[Sido]] ?
+Quel récit de [[Colette]], paru en 1930, est consacré à sa mère ?
 
-Quel personnage est mis en avant dans une série de textes autobiographiques dans l'œuvre de [[Colette]] intitulée [[Sido]] ?
+Quel surnom porte Sidonie Landoy, mère de [[Colette]] ?
 
-Quel nom porte la figure maternelle centrale dans l'ouvrage autobiographique de [[Colette]] publié en 1930, décrivant sa vie à [[Saint-Sauveur-en-Puisaye]] ?
+Quel livre de Colette comprend trois parties, consacrées à sa mère, au « Capitaine » son père et aux « Sauvages » ses frères ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle est née en 1859 en Bourgogne, et elle a marqué la littérature française
 Un fait étonnant sur [[Sido]] est qu'elle a été reconnue très tardivement pour son influence profonde sur l'œuvre de [[Colette]], malgré le fait qu'elle ait inspiré une grande partie des thèmes liés à la nature et à l'espace familial dans les écrits de sa fille. 
 
 En 1930, cette influence posthume a été célébrée par la publication de "Sido", consacrant ainsi sa mémoire littéraire de façon durable.
+
+###### Archives questions
+
+Quel est le titre de l'ouvrage publié en 1930 par [[Colette]], qui est un hommage à sa mère, [[Sido]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage est mis en avant dans une série de textes autobiographiques dans l'œuvre de [[Colette]] intitulée [[Sido]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel nom porte la figure maternelle centrale dans l'ouvrage autobiographique de [[Colette]] publié en 1930, décrivant sa vie à [[Saint-Sauveur-en-Puisaye]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Emily Brontë est une grande figure de la littérature
 
 ###### Questions
 
-Dans quel pays [[Emily Brontë]] est-elle née en 1818, contribuant ainsi à l'influence des paysages locaux dans sa célèbre œuvre littéraire ?
+Quelle romancière anglaise est née en 1818 à [[Thornton (Bradford)|Thornton]], dans le [[Yorkshire]] ?
 
-Quel est le titre du roman unique publié par [[Emily Brontë]] en 1847 sous le pseudonyme de [[Ellis Bell]], qui est devenu un classique de la littérature anglaise ?
+Quelle romancière publie en 1847 son unique roman sous le pseudonyme d'[[Ellis Bell]] ?
 
-En quelle année [[Emily Brontë]], sœur des célèbres écrivaines [[Anne Brontë]] et [[Charlotte Brontë]], est-elle décédée prématurément en 1848 ?
+Quelle romancière anglaise meurt de tuberculose à [[Haworth]] le 19 décembre 1848, à 30 ans ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Malgré le succès posthume de son œuvre, Emily Brontë mena une vie relativeme
 Un fait étonnant à propos d'Emily est qu'elle parlait couramment plusieurs langues, dont le français, qu'elle perfectionna lors de son séjour en 1838 à [[Bruxelles]] avec sa sœur [[Charlotte Brontë]].
 
 Il est peu connu qu'Emily était également passionnée par les animaux, particulièrement les oiseaux, et elle avait dressé un aigle qui vivait avec elle dans la maison familiale, ce qui est souvent perçu comme un reflet de son esprit libre et indomptable.
+
+###### Archives questions
+
+Dans quel pays [[Emily Brontë]] est-elle née en 1818, contribuant ainsi à l'influence des paysages locaux dans sa célèbre œuvre littéraire ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre du roman unique publié par [[Emily Brontë]] en 1847 sous le pseudonyme de [[Ellis Bell]], qui est devenu un classique de la littérature anglaise ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année [[Emily Brontë]], sœur des célèbres écrivaines [[Anne Brontë]] et [[Charlotte Brontë]], est-elle décédée prématurément en 1848 ? <!-- cm003 remplacée 2026-11-23 -->

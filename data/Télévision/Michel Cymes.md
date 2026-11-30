@@ -26,11 +26,9 @@ culture_g_justification: "Médecin médiatique associé à plusieurs émissions 
 
 ###### Questions
 
-Dans quelle émission de télévision, commencée en 1998, le chirurgien et animateur [[Michel Cymes]] partage-t-il des conseils et informations médicales sur [[France 5]] ?  
+Quel médecin présente de 1998 à 2018 « [[Le Magazine de la santé]] » avec [[Marina Carrère d'Encausse]] ?
 
-Quel médecin et animateur français, connu pour sa participation à [[Le magazine de la santé]], est également co-auteur d'un livre sur la prévention des maladies chroniques publié en 2018 ?  
-
-En 1991, qui a commencé sa carrière à la télévision en tant que chroniqueur pour l'émission [[Télématin]] avant de devenir l'un des médecins les plus célèbres de France grâce à ses émissions de santé ? <!-- score: 6 -->
+Quel médecin ORL débute à la télévision comme chroniqueur de [[Télématin]] de 1991 à 1994 ?
 
 ###### Description
 
@@ -41,3 +39,11 @@ Il est principalement connu pour avoir coanimé l'émission « [[Le magazine de 
 Fait étonnant, [[Michel Cymes]] est également un passionné de rallye automobile et a même participé au [[Rallye Dakar]] en 2010, une information surprenante pour quelqu'un principalement associé au domaine médical. 
 
 En 2008, il a été fait Chevalier de la Légion d'honneur, reconnaissance accordée pour sa contribution à la diffusion des connaissances médicales au grand public.
+
+###### Archives questions
+
+Dans quelle émission de télévision, commencée en 1998, le chirurgien et animateur [[Michel Cymes]] partage-t-il des conseils et informations médicales sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel médecin et animateur français, connu pour sa participation à [[Le magazine de la santé]], est également co-auteur d'un livre sur la prévention des maladies chroniques publié en 2018 ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1991, qui a commencé sa carrière à la télévision en tant que chroniqueur pour l'émission [[Télématin]] avant de devenir l'un des médecins les plus célèbres de France grâce à ses émissions de santé ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

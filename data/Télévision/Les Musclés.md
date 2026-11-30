@@ -27,11 +27,11 @@ culture_g_justification: "Groupe emblématique du Club Dorothée et de la chanso
 
 ###### Questions
 
-Quel groupe musical était composé des personnages [[Bernard Minet]], [[Les Minikeums]] et [[Framboisier]], et a été popularisé dans l'émission [[Club Dorothée]] à partir de [[Culture générale/1989]] ?
+Quel groupe, formé en 1987 pour le [[Club Dorothée]], réunissait [[Bernard Minet]], [[Framboisier]], René, Rémy et Éric ?
 
-Qui a interprété la célèbre chanson "La fête au village", sortie en [[1992]], souvent considérée comme un hymne des animations de fin de semaine à la télévision française ?
+Quel groupe du [[Club Dorothée]] a enregistré « [[La Fête au village]] » et « La Merguez partie » ?
 
-Quel groupe de musiciens est devenu emblématique pour son rôle dans la série télévisée [[Salut les Musclés]], diffusée sur [[TF1]] entre [[Culture générale/1989]] et [[1994]] ?
+Quel groupe joue son propre rôle dans une sitcom d'AB Productions lancée sur [[TF1]] le 22 décembre 1989 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Composé de cinq membres, dont le célèbre [[Framboisier]] (Claude Chamboisier)
 Fait étonnant : [[Les Musclés]] ont gagné, en 1989, le [[Disque d'Or]] pour leur chanson "La fête au village", illustrant leur immense popularité à l'époque auprès du jeune public. 
 
 En 1994, suite au déclin du [[Club Dorothée]], le groupe s'est dissous, mais est resté dans les mémoires comme une référence des années 80 et 90 en France.
+
+###### Archives questions
+
+Quel groupe de musiciens est devenu emblématique pour son rôle dans la série télévisée [[Salut les Musclés]], diffusée sur [[TF1]] entre [[Culture générale/1989]] et [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a interprété la célèbre chanson "La fête au village", sortie en [[1992]], souvent considérée comme un hymne des animations de fin de semaine à la télévision française ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe musical était composé des personnages [[Bernard Minet]], [[Les Minikeums]] et [[Framboisier]], et a été popularisé dans l'émission [[Club Dorothée]] à partir de [[Culture générale/1989]] ? <!-- cm003 remplacée 2026-11-23 -->
