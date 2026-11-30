@@ -27,11 +27,11 @@ culture_g_justification: "Icône mondiale du cinéma dont la carrière, les rôl
 
 ###### Questions
 
-Dans quelle série télévisée des années 1950, [[Steve McQueen]] a-t-il interprété le rôle principal de [[Josh Randall]], un chasseur de primes ?
+Quel acteur incarne le chasseur de primes [[Josh Randall]] dans la série [[Au nom de la loi]] (1958-1961) ?
 
-Quelle célèbre série télévisée, diffusée de 1958 à 1961, a permis à [[Steve McQueen]] de devenir une star grâce à son rôle de [[Josh Randall]] ?
+Quel acteur incarne Virgil Hilts, qui tente de franchir à moto les barbelés de la frontière suisse dans [[La Grande Évasion]] (1963) ?
 
-Avant de devenir une icône du cinéma, dans quelle série télévisée [[Steve McQueen]] s'est-il illustré à la fin des années 1950, incarnant un personnage avec un fusil à canon scié ?
+Quel acteur conduit une Ford Mustang dans la poursuite de [[Bullitt]] (1968), à San Francisco ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Son passage à la télévision inclut notamment sa prestation dans la série wes
 Un fait étonnant et souvent méconnu est que [[Steve McQueen]] était le premier acteur à obtenir un des plus hauts cachets au monde en [[1974]], s'élevant à 12 millions de dollars pour son rôle dans "La Tour infernale", un record à l'époque pour un acteur. 
 
 Malgré sa carrière majoritairement cinématographique, son influence à la télévision reste reconnue pour avoir contribué à faire du western un genre populaire dans les maisons américaines durant les années 50 et 60.
+
+###### Archives questions
+
+Dans quelle série télévisée des années 1950, [[Steve McQueen]] a-t-il interprété le rôle principal de [[Josh Randall]], un chasseur de primes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle célèbre série télévisée, diffusée de 1958 à 1961, a permis à [[Steve McQueen]] de devenir une star grâce à son rôle de [[Josh Randall]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Avant de devenir une icône du cinéma, dans quelle série télévisée [[Steve McQueen]] s'est-il illustré à la fin des années 1950, incarnant un personnage avec un fusil à canon scié ? <!-- cm003 remplacée 2026-11-23 -->

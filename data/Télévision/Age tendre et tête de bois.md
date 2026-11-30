@@ -27,11 +27,9 @@ culture_g_justification: "Émission emblématique de la culture yé-yé, utile p
 
 ###### Questions
 
-Quel programme, créé par [[Albert Raisner]] en [[1961]], était dédié aux jeunes et diffusé sur [[la RTF]] ?
+Quelle émission musicale d'[[Albert Raisner]] est lancée le 30 mai 1961 sur la [[Radiodiffusion-télévision française|RTF]] ?
 
-Quel célèbre programme musical ayant accueilli des artistes comme [[Johnny Hallyday]] et [[Sylvie Vartan]] a été diffusé pour la première fois en [[1961]] ?
-
-Quel programme, ayant influencé la culture pop en France dans les années [[1960]], s'intitulait "Age tendre et [[tête de bois]]" ?
+Quelle émission des années yé-yé a accueilli [[Johnny Hallyday]] et [[Sylvie Vartan]] de 1961 à 1965 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Animée par [[Albert Raisner]], l’émission était un tremplin pour les artist
 Fait étonnant, l'émission a été l'une des premières à utiliser des micros-cravates en extérieur pour ses reportages et ses interviews, une innovation technique notable pour l'époque. 
 
 En 2006, un spectacle intitulé "Age tendre - La tournée des idoles" a été lancé, en hommage à l’émission, réunissant de nombreuses figures emblématiques des années 60, et a prolongé la nostalgie de cette époque à travers de multiples éditions jusqu’en 2019.
+
+###### Archives questions
+
+Quel programme, ayant influencé la culture pop en France dans les années [[1960]], s'intitulait "Age tendre et [[tête de bois]]" ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel programme, créé par [[Albert Raisner]] en [[1961]], était dédié aux jeunes et diffusé sur [[la RTF]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre programme musical ayant accueilli des artistes comme [[Johnny Hallyday]] et [[Sylvie Vartan]] a été diffusé pour la première fois en [[1961]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,11 +24,9 @@ culture_g_justification: "Émission quotidienne très visible, exploitable par Y
 
 ###### Questions
 
-Quelle émission de [[télévision]] présentée par [[Yann Barthès]] depuis 2016 sur [[TMC]] propose une version décalée et humoristique de l'actualité du jour ?
+Quelle émission présentée depuis 2016 par [[Yann Barthès]] sur [[TMC]] traite l'actualité avec humour ?
 
-Quelle émission a été lancée après la fin du [[Petit Journal]] pour offrir un nouveau rendez-vous quotidien sur [[TMC]] axé sur l'actualité, la politique et le divertissement ?
-
-Quelle production, diffusée sur [[TMC]], a marqué le retour de [[Yann Barthès]] à l'écran en 2016 avec un mélange de reportages, de chroniques et d'invités en plateau ?
+Quelle émission a pris la suite du [[Le Petit Journal (émission de télévision)|Petit Journal]] quand son équipe a quitté Canal+ pour [[TMC]] en 2016 ?
 
 ###### Description
 
@@ -39,3 +37,11 @@ Le programme, qui traite de l'actualité avec humour et perspicacité, est né a
 Un fait étonnant est que Quotidien a atteint une audience record en 2020 avec plus de 2 millions de téléspectateurs lors d'une émission consacrée aux élections municipales anticipées par la crise sanitaire. 
 
 En 2017, [[Quotidien]] a également fait parler de lui en diffusant une interview exclusive du candidat [[Emmanuel Macron]] avant son élection à la présidence française.
+
+###### Archives questions
+
+Quelle émission a été lancée après la fin du [[Petit Journal]] pour offrir un nouveau rendez-vous quotidien sur [[TMC]] axé sur l'actualité, la politique et le divertissement ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission de [[télévision]] présentée par [[Yann Barthès]] depuis 2016 sur [[TMC]] propose une version décalée et humoristique de l'actualité du jour ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle production, diffusée sur [[TMC]], a marqué le retour de [[Yann Barthès]] à l'écran en 2016 avec un mélange de reportages, de chroniques et d'invités en plateau ? <!-- cm003 archivée 2026-11-23 -->

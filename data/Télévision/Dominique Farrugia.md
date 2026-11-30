@@ -27,12 +27,18 @@ culture_g_justification: "Membre des Nuls et acteur du paysage audiovisuel fran�
 
 ###### Questions
 
-En quelle année [[Dominique Farrugia]] a-t-il co-fondé l'émission télévisée humoristique [[Les Nuls]] sur [[Canal+]]?
+Quel ancien membre des [[Les Nuls|Nuls]] fonde en 1997 la chaîne [[Comédie+|Comédie !]] ?
 
 Quel personnalité a réalisé le film à succès [[Delphine 1, Yvan 0]] sorti en 1996?
 
-Qui a été nommé directeur général adjoint de [[Canal+]] en 2002 aux côtés de [[Michel Denisot]]?
+Quel humoriste né à [[Vichy]] en 1962 a réalisé [[L'amour, c'est mieux à deux]] (2010) ?
 
 ###### Description
 
 [[Dominique Farrugia]] est un humoriste, acteur, scénariste, réalisateur et producteur de télévision français né le 2 septembre 1962. Il est l'un des membres fondateurs du groupe d'humoristes [[Les Nuls]], qui a marqué les années 1990 avec des émissions phares sur [[Canal+]] telles que "Nulle part ailleurs". Fait étonnant et peu connu, [[Dominique Farrugia]] a fait ses débuts dans l'audiovisuel en 1987 comme assistant de production, gravissant rapidement les échelons pour devenir directeur des programmes de [[Canal+]] en 2002, une progression rarement aussi rapide dans l'industrie télévisuelle. En 1994, il réalise son premier film, "Delphine 1, Yvan 0", mettant en avant son talent multifacette dans le monde du spectacle.
+
+###### Archives questions
+
+En quelle année [[Dominique Farrugia]] a-t-il co-fondé l'émission télévisée humoristique [[Les Nuls]] sur [[Canal+]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été nommé directeur général adjoint de [[Canal+]] en 2002 aux côtés de [[Michel Denisot]]? <!-- cm003 remplacée 2026-11-23 -->

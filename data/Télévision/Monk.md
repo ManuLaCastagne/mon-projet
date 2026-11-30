@@ -27,11 +27,11 @@ culture_g_justification: "Série policière très connue des années 2000, fréq
 
 ###### Questions
 
-Dans quelle série télévisée diffusée pour la première fois en [[2002]] trouve-t-on un détective souffrant de troubles obsessionnels compulsifs ?
+Quelle série policière lancée en 2002 a pour héros un ancien policier de San Francisco souffrant de troubles obsessionnels compulsifs ?
 
-Quel personnage incarné par [[Tony Shalhoub]] dans une série des années [[2000]] est célèbre pour son sens aigu de l'observation et sa peur des germes ?
+Quelle série met en scène [[Tony Shalhoub]] en détective consultant terrorisé par les microbes ?
 
-Dans quelle série télévisée le personnage principal, nommé [[Adrian Monk]], a-t-il résolu des énigmes tout en luttant contre des phobies nombreuses et variées ?
+Quelle série créée par [[Andy Breckman]] est diffusée sur [[USA Network]] de 2002 à 2009 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Elle suit les aventures de [[Adrian Monk]], un détective consultant interprét�
 Un fait étonnant est que [[Tony Shalhoub]] a remporté trois [[Primetime Emmy Awards]] pour son rôle dans [[Monk]], ce qui en fait l'un des rares acteurs à réaliser cet exploit pour un seul personnage. 
 
 Par ailleurs, la série a atteint une audience record lors de sa dernière diffusion en 2009, avec plus de 9,4 millions de téléspectateurs pour l'épisode final.
+
+###### Archives questions
+
+Dans quelle série télévisée le personnage principal, nommé [[Adrian Monk]], a-t-il résolu des énigmes tout en luttant contre des phobies nombreuses et variées ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage incarné par [[Tony Shalhoub]] dans une série des années [[2000]] est célèbre pour son sens aigu de l'observation et sa peur des germes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série télévisée diffusée pour la première fois en [[2002]] trouve-t-on un détective souffrant de troubles obsessionnels compulsifs ? <!-- cm003 remplacée 2026-11-23 -->

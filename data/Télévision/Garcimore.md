@@ -27,11 +27,9 @@ culture_g_justification: "Personnage télévisuel très marquant des années 198
 
 ###### Questions
 
-Dans quelle émission télévisée française des années [[1980]], l'illusionniste [[Garcimore]] faisait-il souvent des tours de magie qui tournaient mal, créant ainsi un personnage comique ?
+Quel magicien espagnol, né José García Moreno, ratait volontairement ses tours avec ses souris Tac et Tac-Tac ?
 
-Quel magicien et humoriste espagnol, connu pour ses maladresses, a été une figure emblématique du show télévisé français [[L'Académie des Neuf]] diffusé à partir de [[1982]] sur [[Antenne 2]] ?
-
-Comment s'appelle l'artiste qui, en [[1981]], a publié l'album "Enfin Disparu" réunissant musique et magie, contribuant à sa popularité à la télévision française ?
+Quel illusionniste fut le complice de [[Denise Fabre]] et de [[Pierre Douglas]] dans les émissions du samedi de TF1, de 1976 au début des années 1980 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Né le 16 novembre 1940 à La Solana, en Espagne, il est principalement connu po
 Un fait étonnant à propos de [[Garcimore]] est qu'il détenait le record du plus long rire télévisé, ayant fait rire le public pendant 3 minutes et 47 secondes lors d'un tournage, un exploit peu commun dans l'histoire de la télévision. 
 
 Il est décédé prématurément le 18 avril 2000, mais son personnage mémorable continue d'être un symbole de l'humour et de la magie décalée en France.
+
+###### Archives questions
+
+Dans quelle émission télévisée française des années [[1980]], l'illusionniste [[Garcimore]] faisait-il souvent des tours de magie qui tournaient mal, créant ainsi un personnage comique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel magicien et humoriste espagnol, connu pour ses maladresses, a été une figure emblématique du show télévisé français [[L'Académie des Neuf]] diffusé à partir de [[1982]] sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment s'appelle l'artiste qui, en [[1981]], a publié l'album "Enfin Disparu" réunissant musique et magie, contribuant à sa popularité à la télévision française ? <!-- cm003 archivée 2026-11-23 -->

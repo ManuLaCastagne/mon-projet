@@ -25,11 +25,11 @@ culture_g_justification: "Humoriste et acteur populaire, associé à Éric et Ra
 
 ###### Questions
 
-Dans quelle série télévisée diffusée en [[2012]] sur [[Canal+]], [[Ramzy Bedia]] joue-t-il le rôle de [[Salvatore]] ? 
+Quel humoriste coécrit et joue avec [[Éric Judor]] [[La Tour Montparnasse infernale]] (2001) ?
 
-Quel acteur a participé à l’émission de télé-réalité culinaire [[Top Chef célébrités]] en [[2021]] et a surpris par ses talents en cuisine ?
+Quel acteur écrit et réalise en 2008 avec son complice Éric le film [[Seuls Two]] ?
 
-Quel co-créateur et interprète principal de la série comique à succès [[H]] a également été membre du [[Jamel Comedy Club]] ?
+Quel acteur joue dans la série [[H (série télévisée)|H]] aux côtés de [[Jamel Debbouze]] et d'[[Éric Judor]] ?
 
 ###### Description
 
@@ -38,3 +38,11 @@ Quel co-créateur et interprète principal de la série comique à succès [[H]]
 Peu de gens le savent, mais [[Ramzy Bedia]] a établi un record en prêtant sa voix à plus d'une dizaine de personnages différents dans le film d'animation "La Vie de Château" en [[2017]], exploit rarement accompli par un seul acteur.
 
 En 2016, [[Ramzy Bedia]] s'est également illustré en tant que réalisateur avec son premier film "Hibou", où il partage la vedette avec [[Élodie Bouchez]].
+
+###### Archives questions
+
+Dans quelle série télévisée diffusée en [[2012]] sur [[Canal+]], [[Ramzy Bedia]] joue-t-il le rôle de [[Salvatore]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a participé à l’émission de télé-réalité culinaire [[Top Chef célébrités]] en [[2021]] et a surpris par ses talents en cuisine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel co-créateur et interprète principal de la série comique à succès [[H]] a également été membre du [[Jamel Comedy Club]] ? <!-- cm003 remplacée 2026-11-23 -->
