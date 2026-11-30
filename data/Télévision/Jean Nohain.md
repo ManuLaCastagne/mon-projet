@@ -25,11 +25,11 @@ culture_g_justification: "Pionnier de la télévision et animateur de programmes
 
 ###### Questions
 
-Dans quelle émission télévisée française de divertissement populaire lancée en [[1954]] peut-on attribuer la création à [[Jean Nohain]] ?
+Quel animateur, né Jean Legrand en 1900, avait pour parrain [[Alfred Jarry]] ?
 
-Qui était l'animateur emblématique du premier jeu télévisé français diffusé à partir de [[1950]], connu sous le titre " [[36 chandelles (émission)]]" ?
+Quel parolier écrit en 1935 « Puisque vous partez en voyage », chanté par [[Mireille (compositrice-interprète)|Mireille]] et [[Jean Sablon]] ?
 
-Quel personnalité télévisuelle a marqué l'histoire de la télévision française en présentant et en produisant " [[La Piste aux étoiles]] ", une émission lancée en [[1953]] ?
+Quel animateur pionnier de la télévision est le frère de l'acteur [[Claude Dauphin (acteur)|Claude Dauphin]] ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Il est surtout connu pour avoir été un pionnier de la télévision française,
 Un fait étonnant à propos de [[Jean Nohain]] est qu'il détient le record de la création unitaire de chansons pour enfants les plus utilisées dans les écoles maternelles françaises, notamment avec "Le Petit Nid" qu'il a co-écrit. 
 
 Par ailleurs, il est le frère du célèbre compositeur [[Claude Dauphin]], ce qui fait de leur famille une lignée artistique marquante de la scène culturelle française du XXe siècle.
+
+###### Archives questions
+
+Dans quelle émission télévisée française de divertissement populaire lancée en [[1954]] peut-on attribuer la création à [[Jean Nohain]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui était l'animateur emblématique du premier jeu télévisé français diffusé à partir de [[1950]], connu sous le titre " [[36 chandelles (émission)]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnalité télévisuelle a marqué l'histoire de la télévision française en présentant et en produisant " [[La Piste aux étoiles]] ", une émission lancée en [[1953]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,7 @@ culture_g_justification: "Figure de la télévision française des années 1980-
 
 ###### Questions
 
-Dans quelle émission de télévision française des années [[1980]], [[Sophie Favier]] a-t-elle débuté comme assistante de [[Stéphane Collaro]] dans l'équipe du [[Collaro Show]] ?
-
-Quel rôle [[Sophie Favier]] a-t-elle interprété dans le film de [[1983]] intitulé "[[Chassé-croisé]]", réalisé par [[Ariel Zeitoun]] ?
-
-En [[1996]], quelle animatrice a provoqué une vive réaction en direct en soulevant sa robe sur le plateau de l'émission "[[Coucou c'est nous !]]", sous le regard amusé de [[Christophe Dechavanne]] ?
+Quelle animatrice, née à Lyon en 1963, fait ses débuts en 1981 comme hôtesse du « Collaro show » ?
 
 ###### Description
 
@@ -40,3 +36,11 @@ En [[1996]], quelle animatrice a provoqué une vive réaction en direct en soule
 Un fait étonnant et peu connu à son sujet est qu'en 1980, avant sa carrière télévisuelle, [[Sophie Favier]] a participé au concours de Miss France et a été élue Miss Paris, bien que cette partie de sa carrière soit souvent éclipsée par ses réussites à la télévision. 
 
 En 1991, elle rejoint l'équipe de [[Patrick Sébastien]] dans l'émission "Sébacontinental" et par la suite coanime "Le Grand Bluff", un programme qui a battu des records d'audience en France, rassemblant plus de 17 millions de téléspectateurs en décembre 1992.
+
+###### Archives questions
+
+Dans quelle émission de télévision française des années [[1980]], [[Sophie Favier]] a-t-elle débuté comme assistante de [[Stéphane Collaro]] dans l'équipe du [[Collaro Show]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel rôle [[Sophie Favier]] a-t-elle interprété dans le film de [[1983]] intitulé "[[Chassé-croisé]]", réalisé par [[Ariel Zeitoun]] ? <!-- cm003 archivée 2026-11-23 -->
+
+En [[1996]], quelle animatrice a provoqué une vive réaction en direct en soulevant sa robe sur le plateau de l'émission "[[Coucou c'est nous !]]", sous le regard amusé de [[Christophe Dechavanne]] ? <!-- cm003 archivée 2026-11-23 -->

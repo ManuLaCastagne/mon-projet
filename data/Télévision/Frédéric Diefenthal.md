@@ -25,11 +25,9 @@ culture_g_justification: "Acteur français surtout retenu pour Taxi, avec quelqu
 
 ###### Questions
 
-Dans quelle adaptation française de la série britannique [["No Offence"]] diffusée en [[2017]] sur [[France 2]] a joué [[Frédéric Diefenthal]] ?
+Quel acteur incarne Émilien, le policier maladroit de la saga [[Taxi (série de films)|Taxi]] ?
 
-Quel acteur joue le rôle principal de [[Marc Venturi]] dans la série policière [["Flics"]] diffusée entre [[2008]] et [[2011]] sur [[TF1]] ?
-
-Qui a incarné le personnage de [[Xavier Demestre]] dans la saison 1 de [["Sous le Soleil de Saint-Tropez"]] en [[2013]] ?
+Quel acteur, né à [[Saint-Mandé]] en 1968, a grandi dans le Gers à [[Saint-Puy]] ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Il a débuté sa carrière à la télévision dans les années 1990, captivant l
 Un fait étonnant sur [[Frédéric Diefenthal]] est qu'il a participé à l'émission "Danse avec les stars" en [[2019]], atteignant la 8ème position, bien qu'il ne soit pas particulièrement connu pour ses talents de danseur.
 
 En plus de sa carrière d'acteur, il est également engagé dans la production, ayant co-produit le film "Disparition inquiétante" en [[2018]].
+
+###### Archives questions
+
+Dans quelle adaptation française de la série britannique [["No Offence"]] diffusée en [[2017]] sur [[France 2]] a joué [[Frédéric Diefenthal]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur joue le rôle principal de [[Marc Venturi]] dans la série policière [["Flics"]] diffusée entre [[2008]] et [[2011]] sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a incarné le personnage de [[Xavier Demestre]] dans la saison 1 de [["Sous le Soleil de Saint-Tropez"]] en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->

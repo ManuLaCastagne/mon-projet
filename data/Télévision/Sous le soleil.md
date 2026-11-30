@@ -27,11 +27,9 @@ culture_g_justification: "Feuilleton français populaire et durable, régulière
 
 ###### Questions
 
-Dans quelle série française diffusée à partir de [[1996]] peut-on retrouver les aventures de [[Laure]], [[Jessica]] et [[Caroline]] à [[Saint-Tropez]] ?
+Dans quelle série de TF1, lancée en 1996 et située à Saint-Tropez, suit-on Laure, Caroline et Jessica ?
 
-Quelle série populaire des années [[1990]] et [[2000]] a été diffusée pendant 14 saisons sur [[TF1]] avant de s'achever en [[2008]] ?
-
-Quel feuilleton français a reçu une adaptation sous la forme de séries dérivées et a connu un revival avec [[Sous le soleil de Saint-Tropez]] en [[2013]] ?
+Quelle série de [[TF1]], créée par Olivier Brémond et [[Pascal Breton]], compte 480 épisodes diffusés de 1996 à 2008 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Elle se déroule à [[Saint-Tropez]], une ville française renommée pour son gl
 Ce qui est étonnant, c'est que cette série a tenu l’antenne pendant 14 ans, avec sa dernière saison diffusée en [[2013]], ce qui en fait l'une des séries françaises les plus longues de l’époque. 
 
 Un autre fait marquant est que la série a franchi le cap des 480 épisodes, un nombre impressionnant pour une fiction française, nécessitant environ 134 jours de tournage par an.
+
+###### Archives questions
+
+Quel feuilleton français a reçu une adaptation sous la forme de séries dérivées et a connu un revival avec [[Sous le soleil de Saint-Tropez]] en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle série française diffusée à partir de [[1996]] peut-on retrouver les aventures de [[Laure]], [[Jessica]] et [[Caroline]] à [[Saint-Tropez]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série populaire des années [[1990]] et [[2000]] a été diffusée pendant 14 saisons sur [[TF1]] avant de s'achever en [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->

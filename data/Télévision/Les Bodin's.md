@@ -27,11 +27,9 @@ culture_g_justification: "Duo comique populaire en France, mais principalement a
 
 ###### Questions
 
-En quelle année le duo comique [[Les Bodin's]] a-t-il sorti son spectacle "[[Grandeur Nature]]", un show qui a connu un immense succès et a contribué à leur notoriété en France ?
+Quel duo comique, fondé en 1994 par [[Vincent Dubois (humoriste)|Vincent Dubois]] et [[Jean-Christian Fraiscinet]], incarne une fermière et son fils ?
 
-Quel duo a commencé sa carrière dans les années 1990 en parodiant les clichés de la [[campagne française]], se produisant d'abord en [[café-théâtre]] avant de devenir célèbres avec leurs spectacles télévisés ?
-
-Quel duo comique a été à l'honneur dans le programme "[[Les Bodin's chez eux]], diffusé pour la première fois à la télévision française en [[2008]], mettant en scène leur quotidien hilarant dans une ferme délabrée ?
+Quel duo comique est basé à [[Descartes (Indre-et-Loire)|Descartes]], en Indre-et-Loire ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Leur première apparition en tant que duo remonte à [[1994]], mais c'est en [[2
 Fait peu connu, le spectacle a attiré plus d'un million de spectateurs, ce qui en fait l'un des spectacles comiques les plus vus en France, et a même été adapté en film. 
 
 En [[2010]], ils ont également conquis le petit écran grâce à une série de téléfilms diffusés sur [[M6]], renforçant ainsi leur popularité auprès du grand public.
+
+###### Archives questions
+
+En quelle année le duo comique [[Les Bodin's]] a-t-il sorti son spectacle "[[Grandeur Nature]]", un show qui a connu un immense succès et a contribué à leur notoriété en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel duo comique a été à l'honneur dans le programme "[[Les Bodin's chez eux]], diffusé pour la première fois à la télévision française en [[2008]], mettant en scène leur quotidien hilarant dans une ferme délabrée ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel duo a commencé sa carrière dans les années 1990 en parodiant les clichés de la [[campagne française]], se produisant d'abord en [[café-théâtre]] avant de devenir célèbres avec leurs spectacles télévisés ? <!-- cm003 remplacée 2026-11-23 -->

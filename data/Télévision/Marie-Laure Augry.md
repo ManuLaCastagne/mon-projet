@@ -27,11 +27,9 @@ culture_g_justification: "Figure du journal télévisé des années 1980 surtout
 
 ###### Questions
 
-Dans quelle émission, présentée par [[Marie-Laure Augry]], a-t-on introduit le concept du [[journal télévisé]] en duo avec [[Bruno Masure]] en [[1981]] ? <!-- score: 10 -->
+Quelle journaliste coprésente le journal de 13 heures de TF1 avec [[Yves Mourousi]] de 1981 à 1988 ?
 
-Quel rôle occupe [[Marie-Laure Augry]] lors de la création de la société des [[journalistes du service public]] en [[1982]] ?
-
-Dans quelle année [[Marie-Laure Augry]] intègre-t-elle l'équipe de [[La Cinq]], contribuant à la relance de la chaîne avant de revenir sur [[France 3]] en [[1992]] ?
+Quelle journaliste, née à Tours en 1947, a présenté seule le journal de [[La Cinq]] ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Dans quelle année [[Marie-Laure Augry]] intègre-t-elle l'équipe de [[La Cinq]
 Fait étonnant, peu de gens savent que [[Marie-Laure Augry]] est l'une des premières femmes à avoir inauguré le concept du "médiateur de l'information" en 2001 pour [[France 3]], un rôle destiné à renforcer la transparence et la relation avec le public, ce qui en fait une pionnière dans ce domaine. 
 
 Elle a également contribué au développement des débats télévisés en France, ce qui a eu un impact durable sur la manière dont l'information est discutée publiquement.
+
+###### Archives questions
+
+Dans quelle émission, présentée par [[Marie-Laure Augry]], a-t-on introduit le concept du [[journal télévisé]] en duo avec [[Bruno Masure]] en [[1981]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel rôle occupe [[Marie-Laure Augry]] lors de la création de la société des [[journalistes du service public]] en [[1982]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle année [[Marie-Laure Augry]] intègre-t-elle l'équipe de [[La Cinq]], contribuant à la relance de la chaîne avant de revenir sur [[France 3]] en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->

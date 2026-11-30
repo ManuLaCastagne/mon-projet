@@ -27,11 +27,9 @@ culture_g_justification: "Miss France et candidate de concours ou de divertissem
 
 ###### Questions
 
-Dans quelle émission de [[TF1]], [[Flora Coquerel]] a-t-elle été élue [[Miss France]] en [[2014]] ?
+Quelle Miss France 2014, née à [[Mont-Saint-Aignan]], a la double nationalité française et béninoise ?
 
-Quel mannequin français a participé à l'émission [[Danse avec les Stars]] saison [[9]] sur [[TF1]] en [[2018]] ?
-
-Qui a représenté la France au concours de beauté [[Miss Univers]] en [[2015]] en atteignant le top 5 des finalistes ?
+Quelle Miss France est devenue Miss World France le 14 décembre 2014 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Fait étonnant, elle détient le record du nombre de jours entre son élection e
 En 2014, elle a également atteint le top 5 au concours [[Miss Univers]] cette même année, marquant ainsi une performance exceptionnelle pour la France. 
 
 Plus récemment, [[Flora Coquerel]] s'est engagée dans diverses œuvres caritatives, notamment avec l'association "Kélina", qu'elle a fondée pour soutenir l'accès à la santé et à l'éducation au [[Bénin]].
+
+###### Archives questions
+
+Dans quelle émission de [[TF1]], [[Flora Coquerel]] a-t-elle été élue [[Miss France]] en [[2014]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mannequin français a participé à l'émission [[Danse avec les Stars]] saison [[9]] sur [[TF1]] en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Qui a représenté la France au concours de beauté [[Miss Univers]] en [[2015]] en atteignant le top 5 des finalistes ? <!-- cm003 remplacée 2026-11-23 -->

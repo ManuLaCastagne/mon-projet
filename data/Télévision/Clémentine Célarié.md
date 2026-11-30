@@ -27,11 +27,9 @@ culture_g_justification: "Actrice française reconnue pour plusieurs rôles, mai
 
 ###### Questions
 
-Dans quelle série télévisée diffusée pour la première fois en [[1988]] a joué [[Clémentine Célarié]] aux côtés de [[Jean Rochefort]] ?
+Quelle actrice, née à [[Dakar]] en 1957, est révélée en 1986 dans [[37°2 le matin]] de [[Jean-Jacques Beineix]] ?
 
-Qui a interprété le rôle de [[Julie Lescaut]] pendant le tournage du tout premier épisode pilote en [[1991]], avant que le rôle ne soit finalement attribué à [[Véronique Genest]] ? <!-- score: 4 -->
-
-Quel duo, composé de [[Clémentine Célarié]] et [[Christophe Malavoy]], a été mis en scène dans le téléfilm français à succès "[[Les Coeurs brûlés]]" diffusé pour la première fois en [[1992]] ?
+Quelle actrice est nommée au César en 1992 pour [[Nocturne indien (film)|Nocturne indien]] ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Connue pour ses nombreux rôles dans des séries et téléfilms, elle a égaleme
 Un fait étonnant est que [[Clémentine Célarié]] a été la première femme à se produire au [[Crazy Horse]], célèbre cabaret parisien, en [[1995]], un exploit pour une actrice de son époque. 
 
 En plus de la télévision, elle a aussi brillé au cinéma, comme dans le film «[[Les Misérables]]» sorti en [[2012]], où elle interprétait le rôle de [[Madame Thénardier]].
+
+###### Archives questions
+
+Dans quelle série télévisée diffusée pour la première fois en [[1988]] a joué [[Clémentine Célarié]] aux côtés de [[Jean Rochefort]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel duo, composé de [[Clémentine Célarié]] et [[Christophe Malavoy]], a été mis en scène dans le téléfilm français à succès "[[Les Coeurs brûlés]]" diffusé pour la première fois en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a interprété le rôle de [[Julie Lescaut]] pendant le tournage du tout premier épisode pilote en [[1991]], avant que le rôle ne soit finalement attribué à [[Véronique Genest]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
