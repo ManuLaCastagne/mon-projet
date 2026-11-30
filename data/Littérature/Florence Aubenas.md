@@ -29,11 +29,11 @@ culture_g_justification: "Journaliste française connue pour son enlèvement en 
 
 ###### Questions
 
-Dans quel ouvrage publié en 2010, [[Florence Aubenas]], journaliste française, raconte-t-elle sa plongée incognito dans le monde des travailleurs précaires en France ?
+Quelle journaliste raconte dans [[Le Quai de Ouistreham]] (2010) son travail incognito de femme de ménage ?
 
-Quel événement majeur de 2005 a conduit [[Florence Aubenas]], alors en reportage en [[Irak]], à être retenue en otage pendant 157 jours avant d'être libérée ?
+Quelle journaliste de [[Libération]] est retenue en otage en [[Irak]] pendant 157 jours en 2005 ?
 
-Quelle récompense prestigieuse [[Florence Aubenas]] a-t-elle remportée en 2015 pour son livre "En France", marquant sa contribution remarquable à la littérature ?
+Quelle journaliste a écrit le livre adapté au cinéma par [[Emmanuel Carrère]] en 2021, avec [[Juliette Binoche]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ En 2005, elle a vécu une expérience dramatique qui a marqué son parcours lors
 Un fait peu connu est que son livre "Le Quai de Ouistreham", publié en 2010, a inspiré un film qui a été sélectionné au [[Festival de Cannes]] en 2021, soulignant l'impact durable de son travail littéraire. 
 
 En 1997, elle a également remporté le prestigieux [[prix Albert-Londres]], confirmant sa place parmi les journalistes les plus respectés de sa génération.
+
+###### Archives questions
+
+Dans quel ouvrage publié en 2010, [[Florence Aubenas]], journaliste française, raconte-t-elle sa plongée incognito dans le monde des travailleurs précaires en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel événement majeur de 2005 a conduit [[Florence Aubenas]], alors en reportage en [[Irak]], à être retenue en otage pendant 157 jours avant d'être libérée ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle récompense prestigieuse [[Florence Aubenas]] a-t-elle remportée en 2015 pour son livre "En France", marquant sa contribution remarquable à la littérature ? <!-- cm003 remplacée 2026-11-23 -->

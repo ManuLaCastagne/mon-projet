@@ -29,11 +29,11 @@ culture_g_justification: "Personnage durable de la bande dessinée belge, régul
 
 ###### Questions
 
-Quel est le nom du chien anthropomorphe créé par [[Lucien De Gieter]] en 1968 qui fait partie de la bande dessinée [[Cubitus]] ?
+Quel gros chien blanc de bande dessinée a été créé en 1968 dans le journal [[Tintin]] par le dessinateur belge [[Dupa]] ?
 
-Quel personnage de [[bandes dessinées belges]] est souvent vu aux côtés de [[Sémaphore]] comme son fidèle compagnon et apparaît pour la première fois dans le mensuel [[Tintin]] ?
+Quel chien de bande dessinée vit avec son maître Sémaphore, un ancien marin ?
 
-Quel est le célèbre animal de compagnie de [[bande dessinée]] qui vit des aventures humoristiques créées durant les années 1970 par [[Dupa]] ?
+Quel chien de bande dessinée belge a été adapté en 1988 en série d'animation belgo-japonaise de 104 épisodes ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle met en scène un chien jovial et philosophe du même nom, qui est souvent a
 Un fait surprenant sur Cubitus est que malgré son succès, il a fallu attendre plus de vingt ans après sa création pour qu'il soit adapté en série télévisée d'animation, ce qui s'est produit en 1990. 
 
 Cubitus a même eu l'honneur d'être adapté en timbre-poste en 1999, montrant son influence culturelle durable.
+
+###### Archives questions
+
+Quel est le nom du chien anthropomorphe créé par [[Lucien De Gieter]] en 1968 qui fait partie de la bande dessinée [[Cubitus]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de [[bandes dessinées belges]] est souvent vu aux côtés de [[Sémaphore]] comme son fidèle compagnon et apparaît pour la première fois dans le mensuel [[Tintin]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le célèbre animal de compagnie de [[bande dessinée]] qui vit des aventures humoristiques créées durant les années 1970 par [[Dupa]] ? <!-- cm003 remplacée 2026-11-23 -->

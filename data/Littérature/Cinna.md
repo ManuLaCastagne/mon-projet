@@ -29,11 +29,11 @@ culture_g_justification: "Tragédie classique importante de Corneille, réguliè
 
 ###### Questions
 
-Quel personnage principal de la pièce [[Cinna]] de [[Pierre Corneille]] complote-t-il contre l'empereur [[Auguste]] publié en 1642 ?
+Quelle tragédie de [[Pierre Corneille]], créée vers 1641, met en scène une conjuration contre l'empereur [[Auguste]] ?
 
-En quelle année la pièce de théâtre [[Cinna]] de [[Pierre Corneille]], qui explore des thèmes de complot et de clémence, a-t-elle été publiée pour la première fois ?
+Dans quelle tragédie de Corneille [[Émilie]], fille d'un proscrit, pousse-t-elle son amant à assassiner Auguste ?
 
-Quel personnage de la pièce [[Cinna]], écrite par [[Pierre Corneille]], représente-t-il un exemple de tragédie classique française au XVIIe siècle ? <!-- score: 4 -->
+Quelle tragédie de Corneille contient la tirade d'Auguste « Je suis maître de moi comme de l'univers » ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Inspirée des matières antiques, elle explore les thèmes du pardon et de la cl
 Un fait étonnant est que cette œuvre contient une scène de clémence célèbre qui a été souvent comparée à une question de modernité en politique, ce qui en fait un texte d'une actualité surprenante. 
 
 En 1687, [[Cinna]] a été interprétée devant [[Louis XIV]], qui aurait exprimé son profond intérêt pour la réduction, en partie, grâce à la présence symbolique du pouvoir et de la miséricorde abordée dans l'œuvre.
+
+###### Archives questions
+
+Quel personnage principal de la pièce [[Cinna]] de [[Pierre Corneille]] complote-t-il contre l'empereur [[Auguste]] publié en 1642 ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année la pièce de théâtre [[Cinna]] de [[Pierre Corneille]], qui explore des thèmes de complot et de clémence, a-t-elle été publiée pour la première fois ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de la pièce [[Cinna]], écrite par [[Pierre Corneille]], représente-t-il un exemple de tragédie classique française au XVIIe siècle ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Écrivain contemporain bien installé, associé à la 
 
 ###### Questions
 
-Dans quel livre de [[Daniel Pennac]], publié en 1992, l'auteur introduit-il le concept des [[droits imprescriptibles du lecteur]] ?
+Quel écrivain énonce les « droits imprescriptibles du lecteur » dans [[Comme un roman]] (1992) ?
 
-Pour quel roman de [[Daniel Pennac]], sorti en 2007, l'auteur a-t-il reçu le prix [[Renaudot des lycéens]] et le prix du [[Roman populiste]] ?
+Quel écrivain, né à [[Casablanca]] en 1944 sous le nom de Pennacchioni, a raccourci son patronyme pour signer ses livres ?
 
-Quel personnage récurrent, créé par [[Daniel Pennac]], apparaît pour la première fois dans le roman publié en 1985 intitulé "[[Au bonheur des ogres]]" ?
+Quel écrivain a créé la tribu Malaussène dans [[Au bonheur des ogres]] (1985) ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Fait peu connu, avant de devenir auteur à succès, [[Pennac]] a exercé la prof
 Il a la particularité d'avoir résidé dans plusieurs pays durant son enfance en raison des affectations militaires de son père, ce qui lui a permis d'acquérir une vision multiculturelle enrichissante. 
 
 Autre fait étonnant, [[Daniel Pennac]] a exprimé publiquement sa conviction sur l'importance des droits des lecteurs, énumérés dans son essai "Comme un roman", incluant le "droit de ne pas finir un livre," montrant ainsi sa philosophie unique sur la lecture et l'éducation.
+
+###### Archives questions
+
+Dans quel livre de [[Daniel Pennac]], publié en 1992, l'auteur introduit-il le concept des [[droits imprescriptibles du lecteur]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Pour quel roman de [[Daniel Pennac]], sorti en 2007, l'auteur a-t-il reçu le prix [[Renaudot des lycéens]] et le prix du [[Roman populiste]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage récurrent, créé par [[Daniel Pennac]], apparaît pour la première fois dans le roman publié en 1985 intitulé "[[Au bonheur des ogres]]" ? <!-- cm003 remplacée 2026-11-23 -->

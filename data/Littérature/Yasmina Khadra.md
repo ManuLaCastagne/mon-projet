@@ -31,11 +31,11 @@ culture_g_justification: "Écrivain algérien connu pour son pseudonyme féminin
 
 En 2002, quel écrivain algérien, ayant pour pseudonyme les [[prénoms de sa femme]], c'est un homme qui écrit sous un nom de plume féminin, publie en 2002 "[[Les Hirondelles de Kaboul]]", c'est un grand écrivain ?
 
-Quel auteur algérien, connu pour son pseudonyme féminin [[Yasmina Khadra]], a quitté l'armée algérienne en 2000 pour se consacrer entièrement à l'écriture ?
+Quel écrivain algérien, officier pendant vingt-cinq ans, a quitté l'armée en 2000 pour se consacrer à l'écriture ?
 
-Quel est le nom de plume adopté par [[Mohammed Moulessehoul]] en 1989 pour échapper à la censure militaire tout en poursuivant sa carrière littéraire ?
+Quel pseudonyme féminin [[Mohammed Moulessehoul]] a-t-il adopté pour publier sans l'aval de l'armée ?
 
-Quel écrivain a reçu en 2012 le titre de [[Chevalier de la Légion d'honneur]] en reconnaissance de sa contribution à la littérature française sous le nom de [[Yasmina Khadra]] ?
+Quel écrivain algérien a publié [[Ce que le jour doit à la nuit]] (2008), adapté au cinéma par [[Alexandre Arcady]] ?
 
 ###### Description
 
@@ -46,3 +46,11 @@ Fait surprenant, il a choisi de publier sous un pseudonyme féminin pour contour
 Parmi ses œuvres les plus marquantes, on trouve le roman "L'Attentat", qui a même été adapté au cinéma, et qui a reçu le prestigieux Prix des Libraires en 2006. 
 
 En 2008, [[Yasmina Khadra]] a reçu les insignes de Chevalier de la Légion d'honneur en France, soulignant son impact significatif sur la littérature francophone.
+
+###### Archives questions
+
+Quel auteur algérien, connu pour son pseudonyme féminin [[Yasmina Khadra]], a quitté l'armée algérienne en 2000 pour se consacrer entièrement à l'écriture ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain a reçu en 2012 le titre de [[Chevalier de la Légion d'honneur]] en reconnaissance de sa contribution à la littérature française sous le nom de [[Yasmina Khadra]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de plume adopté par [[Mohammed Moulessehoul]] en 1989 pour échapper à la censure militaire tout en poursuivant sa carrière littéraire ? <!-- cm003 remplacée 2026-11-23 -->
