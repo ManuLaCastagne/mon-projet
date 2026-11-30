@@ -21,19 +21,22 @@ indice_5 :
 indice_6 : 
   - critique de la noblesse
 questions:
- - Quel héros d'un roman d'Ivan Gontcha... Gontcharov paru en 1858 se caractérise par sa paresse quasi pathologique?
 culture_g_score: 49
 culture_g_justification: "Personnage classique de la littérature russe associé à la procrastination et à l’oblomovisme, mais susceptible d’apparaître dans peu de questions."
+questions_tv_archivees:
+  - Quel héros d'un roman d'Ivan Gontcha... Gontcharov paru en 1858 se caractérise par sa paresse quasi pathologique?
 ---
 ![Image de Ilya Ilitch Oblomov]()
 
 ###### Questions
 
-Dans quel roman publié pour la première fois en 1859, le personnage central, [[Ilya Ilitch Oblomov]], est-il connu pour sa paresse et son inaptitude à prendre des décisions ? <!-- score: 10 -->
+Quel personnage d'[[Ivan Gontcharov]] passe ses journées allongé sur son divan, incapable d'agir ?
 
-Quel héros littéraire russe, créé par [[Ivan Gontcharov]], personnifie-t-il le terme "oblomovisme", décrivant une léthargie excessive et une incapacité à l'action ?
+Quel héros de Gontcharov a donné son nom à un terme désignant l'apathie maladive, analysé par le critique [[Nikolaï Dobrolioubov]] ?
 
-Quel personnage emblématique de la littérature russe vit une existence marquée par la procrastination et l'inaction dans une propriété rurale située à plusieurs kilomètres de [[Saint-Pétersbourg]] ?
+Quel héros de roman russe a pour ami d'enfance l'énergique Andreï Stolz ?
+
+Quel héros d'un roman d'[[Ivan Gontcharov]] paru en 1859 se caractérise par sa paresse quasi pathologique ? <!-- source: tv -->
 
 ###### Description
 
@@ -44,3 +47,11 @@ Cette œuvre met en scène Oblomov, un propriétaire terrien russe, qui passe un
 Un fait étonnant à propos d'Oblomov est que ce roman a été si influent qu'en 2011, une statue de [[Oblomov]] paresseusement allongé a été installée à Oulianovsk, ville de naissance de [[Gontcharov]], témoignant de sa persistance dans la culture russe.
 
 Pour ce roman, [[Gontcharov]] a été salué par des figures littéraires emblématiques comme [[Lev Nikolaïevitch Tolstoï]], qui ont vu en "Oblomov" une critique poignante de la société russe de l'époque.
+
+###### Archives questions
+
+Dans quel roman publié pour la première fois en 1859, le personnage central, [[Ilya Ilitch Oblomov]], est-il connu pour sa paresse et son inaptitude à prendre des décisions ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage emblématique de la littérature russe vit une existence marquée par la procrastination et l'inaction dans une propriété rurale située à plusieurs kilomètres de [[Saint-Pétersbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel héros littéraire russe, créé par [[Ivan Gontcharov]], personnifie-t-il le terme "oblomovisme", décrivant une léthargie excessive et une incapacité à l'action ? <!-- cm003 remplacée 2026-11-23 -->

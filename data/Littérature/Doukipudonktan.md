@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Doukipuddonktan
 tags: 
   - Littérature
   - Paris
@@ -25,22 +27,26 @@ questions:
 culture_g_score: 36
 culture_g_justification: "Mot d’ouverture célèbre parmi les lecteurs de Zazie dans le métro, mais connaissance très ponctuelle et peu réutilisable."
 ---
-![Image de Doukipuddonktan]()
+![Image de Doukipudonktan]()
 
 ###### Questions
 
-Dans quel roman de [[Raymond Queneau]] publié en 1968 trouve-t-on le mot inventé "Doukipuddonktan" dès la première phrase ?
-
-Quel ouvrage utilise le langage familier et argotique pour commencer en trombe avec "Doukipuddonktan" sur la première page ?
-
-Dans quel livre le personnage [[Zazie]] est-il présent, et où l'expression "Doukipuddonktan" inaugure le récit ?
+Par quel mot inventé, transcription phonétique d'une question de l'oncle Gabriel, s'ouvre [[Zazie dans le métro]] de [[Raymond Queneau]] (1959) ?
 
 ###### Description
 
-[[Doukipuddonktan]], souvent abrégé sous l'expression [[D.K.P.D.]], est le premier roman de [[Romain Gary]] écrit sous le pseudonyme d'[[Émile Ajar]], paru en 1975. 
+[[Doukipudonktan]], souvent abrégé sous l'expression [[D.K.P.D.]], est le premier roman de [[Romain Gary]] écrit sous le pseudonyme d'[[Émile Ajar]], paru en 1975. 
 
 Ce livre, qui a remporté le [[Prix Goncourt]] en 1975, est notable pour avoir permis à [[Romain Gary]] de gagner ce prestigieux prix littéraire français pour la deuxième fois, un exploit alors historique et unique. 
 
 Avant sa révélation posthume, le véritable auteur était resté inconnu du grand public, ce qui a alimenté de nombreuses spéculations et discussions dans les cercles littéraires. 
 
 Fait étonnant : le nom « Doukipudonktan » est en réalité une transcription phonétique de l'expression familière « D'où qu'il pue donc tant ? », illustrant le style audacieux et inventif de Gary à travers le pseudonyme d'Ajar.
+
+###### Archives questions
+
+Dans quel roman de [[Raymond Queneau]] publié en 1968 trouve-t-on le mot inventé "Doukipuddonktan" dès la première phrase ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage utilise le langage familier et argotique pour commencer en trombe avec "Doukipuddonktan" sur la première page ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel livre le personnage [[Zazie]] est-il présent, et où l'expression "Doukipuddonktan" inaugure le récit ? <!-- cm003 archivée 2026-11-23 -->

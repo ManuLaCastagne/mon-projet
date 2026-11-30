@@ -29,11 +29,11 @@ culture_g_justification: "Écrivaine américaine très prolifique et reconnue, m
 
 ###### Questions
 
-En quelle année [[Joyce Carol Oates]] a-t-elle publié son premier roman, intitulé "With Shuddering Fall" ? 
+Quelle romancière américaine reçoit le [[National Book Award]] 1970 pour [[Eux (roman)|Eux]] ?
 
-Quel auteur américain, connu pour son rythme prolifique, a été finaliste du prix [[Pulitzer]] en 1993 pour "Black Water" ? 
+Quelle romancière américaine a été finaliste du prix [[Pulitzer]] avec [[Reflets en eau trouble]] (Black Water, 1992) ?
 
-Par quel événement tragique vécu par [[Joyce Carol Oates]] en 2008, et relaté dans son livre de mémoires "A Widow's Story", a-t-elle été particulièrement marquée ?
+Quelle romancière américaine obtient en 2005 le [[prix Femina étranger]] pour [[Les Chutes]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle a publié son premier livre, "[[With Shuddering Fall]]", en 1964, et depuis
 Un fait étonnant sur Oates est qu'elle est quadruple lauréate du prestigieux [[Prix Bram Stoker]], généralement associé à la littérature d'horreur, témoignage de sa capacité à transcender les genres et captiver bien au-delà de la fiction littéraire.
 
 En 2010, [[Barack Obama]] lui a décerné la [[National Humanities Medal]] pour sa contribution exceptionnelle à la culture littéraire américaine.
+
+###### Archives questions
+
+En quelle année [[Joyce Carol Oates]] a-t-elle publié son premier roman, intitulé "With Shuddering Fall" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Par quel événement tragique vécu par [[Joyce Carol Oates]] en 2008, et relaté dans son livre de mémoires "A Widow's Story", a-t-elle été particulièrement marquée ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur américain, connu pour son rythme prolifique, a été finaliste du prix [[Pulitzer]] en 1993 pour "Black Water" ? <!-- cm003 remplacée 2026-11-23 -->

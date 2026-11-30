@@ -29,11 +29,7 @@ culture_g_justification: "Personnage secondaire des Mystères de Paris, Anastasi
 
 ###### Questions
 
-Dans quel roman de [[Eugène Sue]] publié pour la première fois en 1842 apparaît le personnage d'[[Anastasie Pipelet]] travaillant comme concierge ? <!-- score: 10 -->
-
-Quel personnage de concierge se distingue par son rôle dans la série de feuilletons [[Les Mystères de Paris]] et est marié à [[Alfred Pipelet]] ?
-
-Dans quel contexte littéraire de l'époque du XIXe siècle, marqué par le feuilletonisme, retrouve-t-on le personnage d'[[Anastasie Pipelet]] ?
+Quelle portière des [[Les Mystères de Paris|Mystères de Paris]] partage sa loge avec son mari Alfred ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Elle est connue pour son caractère bavard et curieux, vivant dans le quartier p
 Fait peu connu : Anastasie Pipelet est un des rares personnages secondaires à posséder une scène de confrontation humoristique avec le principal antagoniste, le redoutable [[Rodolphe]]. 
 
 En 1843, l'impact des "Mystères de Paris" fut tel que l'expression "faire une pipelette" est entrée dans le langage courant en France pour désigner une personne particulièrement bavarde.
+
+###### Archives questions
+
+Dans quel roman de [[Eugène Sue]] publié pour la première fois en 1842 apparaît le personnage d'[[Anastasie Pipelet]] travaillant comme concierge ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel contexte littéraire de l'époque du XIXe siècle, marqué par le feuilletonisme, retrouve-t-on le personnage d'[[Anastasie Pipelet]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage de concierge se distingue par son rôle dans la série de feuilletons [[Les Mystères de Paris]] et est marié à [[Alfred Pipelet]] ? <!-- cm003 archivée 2026-11-23 -->

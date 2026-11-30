@@ -29,11 +29,11 @@ culture_g_justification: "Actrice liée à Molière, mais sa notoriété et sa f
 
 ###### Questions
 
-Dans quelle pièce de [[Molière]], créée en 1664, [[Armande Béjart]] interprète-t-elle le rôle de [[Célimène]] ?
+Quelle comédienne crée en 1666 le rôle de [[Célimène]] dans [[Le Misanthrope]] ?
 
-Quelle personnalité du monde théâtral du XVIIe siècle, née en 1642, est connue pour avoir épousé [[Molière]] en 1662 ?
+Quelle future comédienne de sa troupe épouse [[Molière]] en février 1662 ?
 
-Quel membre de la famille [[Béjart]], acteur et directeur de théâtre, a joué un rôle clé dans la fondation de la [[Comédie-Française]] en 1680 ?
+Quelle veuve de [[Molière]] se remarie avec le comédien [[Guérin d'Estriché]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Fait étonnant, elle avait seulement 17 ans lors de ses noces avec [[Molière]],
 Fille de [[Madeleine Béjart]], elle partagea les planches avec de nombreux membres de sa famille, réaffirmant ainsi la nature dynastique de la troupe de Molière.
 
 Armande continue de fasciner par sa supposée rivalité, jamais prouvée historiquement, avec [[La Grange]], un autre membre éminent de la troupe, autour de jeux de pouvoir artistiques.
+
+###### Archives questions
+
+Dans quelle pièce de [[Molière]], créée en 1664, [[Armande Béjart]] interprète-t-elle le rôle de [[Célimène]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la famille [[Béjart]], acteur et directeur de théâtre, a joué un rôle clé dans la fondation de la [[Comédie-Française]] en 1680 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité du monde théâtral du XVIIe siècle, née en 1642, est connue pour avoir épousé [[Molière]] en 1662 ? <!-- cm003 remplacée 2026-11-23 -->

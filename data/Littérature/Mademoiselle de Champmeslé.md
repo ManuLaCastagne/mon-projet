@@ -29,11 +29,11 @@ culture_g_justification: "Actrice importante dans l’histoire du théâtre raci
 
 ###### Questions
 
-En quelle année [[Mademoiselle de Champmeslé]] a-t-elle tenu le rôle d'Hermione dans la première représentation d'[[Andromaque (pièce)]] de [[Jean Racine]] ?
+Quelle tragédienne crée en 1677 le rôle-titre de [[Phèdre (Racine)|Phèdre]] ?
 
-Quel lien particulier entre [[Molière]] et [[Mademoiselle de Champmeslé]] suite à la représentation de [[La Thébaïde]] en 1664 ?
+Quelle actrice crée en 1670 le rôle-titre de [[Bérénice (Racine)|Bérénice]] de [[Jean Racine]] ?
 
-Au cours de quelle année [[Mademoiselle de Champmeslé]] est-elle devenue célèbre pour sa collaboration avec l'auteur dramatique [[Jean Racine]] ?
+Quelle actrice, née Marie Desmares à [[Rouen]], est l'une des principales sociétaires de la [[Comédie-Française]] à sa fondation en 1680 ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Elle est principalement connue pour ses brillantes interprétations dans les tra
 Fait peu connu, elle est à l'origine de la première production de la pièce "Phèdre" en 1677, rôle pour lequel elle fut particulièrement acclamée, contribuant ainsi à la renommée de la pièce. 
 
 En 1698, après des années de succès, [[Mademoiselle de Champmeslé]] a marqué l'histoire en devenant une des premières femmes à être inhumée avec honneur au [[cimetière des Innocents]] à [[Paris]], une reconnaissance rare pour une femme à cette époque.
+
+###### Archives questions
+
+En quelle année [[Mademoiselle de Champmeslé]] a-t-elle tenu le rôle d'Hermione dans la première représentation d'[[Andromaque (pièce)]] de [[Jean Racine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lien particulier entre [[Molière]] et [[Mademoiselle de Champmeslé]] suite à la représentation de [[La Thébaïde]] en 1664 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Au cours de quelle année [[Mademoiselle de Champmeslé]] est-elle devenue célèbre pour sa collaboration avec l'auteur dramatique [[Jean Racine]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,13 +27,13 @@ culture_g_justification: "John Fante est influent dans la littérature américai
 
 ###### Questions
 
-Quel auteur d'origine italienne a été scénariste dans les romans "Bandini" et "Demande à la poussière" et est l'auteur de "[[Mon chien Stupide]]" ?
+Quel romancier américain a écrit [[Mon chien Stupide]], paru en 1986 après sa mort ?
 
-Dans quelle œuvre publiée en 1939, l'auteur [[John Fante]] introduit-il le personnage central [[Arturo Bandini]], un alter ego souvent identifié avec lui-même ? <!-- score: 5 -->
+Quel romancier publie en 1939 [[Demande à la poussière]], avec son double Arturo Bandini ?
 
-Quel romancier américain, né en 1909, est souvent cité pour avoir eu une influence majeure sur l'auteur [[Charles Bukowski]], qui considérait cet écrivain comme son dieu littéraire ?
+Quel romancier américain, né à [[Denver]] en 1909, était vénéré par [[Charles Bukowski]], qui le fit rééditer ?
 
-Quel auteur du roman [[Rêves de Bunker Hill]], décédé en 1983, s'est vu publier plusieurs de ses œuvres posthumement grâce à l'éditeur [[Black Sparrow Press]] ?
+Quel auteur de [[Rêves de Bunker Hill]], mort en 1983, a été redécouvert grâce à l'éditeur [[Black Sparrow Press]] ?
 
 ###### Description
 
@@ -42,3 +42,13 @@ Quel auteur du roman [[Rêves de Bunker Hill]], décédé en 1983, s'est vu publ
 Né en 1909 à [[Denver]], [[Colorado]], il tire une grande partie de son inspiration de sa propre expérience en tant que fils d’immigrants italiens. 
 
 Un fait étonnant est que [[John Fante]] a été déclaré légalement aveugle pendant les dernières années de sa vie, ce qui ne l’a pas empêché de continuer à écrire grâce à l’aide de sa femme [[Joyce Smart]]. 
+
+###### Archives questions
+
+Dans quelle œuvre publiée en 1939, l'auteur [[John Fante]] introduit-il le personnage central [[Arturo Bandini]], un alter ego souvent identifié avec lui-même ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel romancier américain, né en 1909, est souvent cité pour avoir eu une influence majeure sur l'auteur [[Charles Bukowski]], qui considérait cet écrivain comme son dieu littéraire ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur d'origine italienne a été scénariste dans les romans "Bandini" et "Demande à la poussière" et est l'auteur de "[[Mon chien Stupide]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur du roman [[Rêves de Bunker Hill]], décédé en 1983, s'est vu publier plusieurs de ses œuvres posthumement grâce à l'éditeur [[Black Sparrow Press]] ? <!-- cm003 remplacée 2026-11-23 -->

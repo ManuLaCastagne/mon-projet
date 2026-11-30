@@ -21,19 +21,22 @@ indice_5 :
 indice_6 : 
   - prix littéraire
 questions:
- - Fin 2020, 14 ans après le succès de "L'élégance du hérisson", quelle romancière situe au Géographie/Japon son roman "Une rose seule" ?
 culture_g_score: 44
 culture_g_justification: "Auteure surtout connue pour L’Élégance du hérisson, succès notable mais offrant peu d’angles de culture générale indépendants."
+questions_tv_archivees:
+  - Fin 2020, 14 ans après le succès de "L'élégance du hérisson", quelle romancière situe au Géographie/Japon son roman "Une rose seule" ?
 ---
 ![Image de Muriel Barbery](https://upload.wikimedia.org/wikipedia/commons/6/6e/Muriel_Barbery_cropped.jpg)
 
 ###### Questions
 
-En quelle année [[Muriel Barbery]] a-t-elle publié le roman à succès [[L'Élégance du hérisson]], qui l'a propulsée sur la scène littéraire internationale ?
+Quelle romancière, professeure de philosophie, publie en 2006 [[L'Élégance du hérisson]] ?
 
-Quel est le titre de l'ouvrage publié en 2000 par [[Muriel Barbery]], qui est également son premier roman, précédant son grand succès ?
+Quelle romancière publie en 2000 son premier roman, « Une gourmandise » ?
 
-[[Muriel Barbery]] a vécu plusieurs années au [[Japon]], influence notable dans l'écriture de quel livre publié en 2015 ?
+Quelle romancière française a vécu à [[Kyoto]] en 2008 et 2009 ?
+
+En 2020, 14 ans après le succès de [[L'Élégance du hérisson]], quelle romancière situe au Japon son roman « Une rose seule » ? <!-- source: tv -->
 
 ###### Description
 
@@ -44,3 +47,11 @@ Professeure agrégée de philosophie, elle a enseigné dans différentes écoles
 Un fait étonnant à propos de Muriel Barbery est qu'elle a vécu au [[Japon]] pendant plusieurs années, ce qui a considérablement inspiré l'atmosphère et les détails de son second livre, "[[Une gourmandise]]", sorti en 2000. 
 
 Chose rare pour un écrivain vivant, "L'Élégance du hérisson" a été traduit en une quarantaine de langues et a dépassé les cinq millions d'exemplaires vendus à travers le monde, ajoutant à sa renommée internationale.
+
+###### Archives questions
+
+En quelle année [[Muriel Barbery]] a-t-elle publié le roman à succès [[L'Élégance du hérisson]], qui l'a propulsée sur la scène littéraire internationale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de l'ouvrage publié en 2000 par [[Muriel Barbery]], qui est également son premier roman, précédant son grand succès ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Muriel Barbery]] a vécu plusieurs années au [[Japon]], influence notable dans l'écriture de quel livre publié en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

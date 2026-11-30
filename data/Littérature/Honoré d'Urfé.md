@@ -29,11 +29,11 @@ culture_g_justification: "L'Astrée est un jalon important du roman pastoral fra
 
 ###### Questions
 
-Dans quelle œuvre majeure publiée en 1627 par [[Honoré d'Urfé]] retrouve-t-on un récit pastoral dépeignant les aventures de bergers en [[Forez]] ?
+Quel écrivain situe dans le [[Forez]], au bord du Lignon, les amours d'[[Astrée]] et de [[Céladon]] ?
 
-Quel auteur [[baroque]], célèbre pour son roman-fleuve, était également connu comme membre de l'[[Académie des Sciences]], [[Arts]] et [[Belles-Lettres]] de [[Lyon]] en 1629 ?
+Quel écrivain, né à Marseille en 1567, meurt en 1625 à [[Villefranche-sur-Mer]] ?
 
-Qui est l'auteur du roman intitulé "[[L'Astrée]]", considéré comme le premier grand roman-fleuve français, écrit par [[Honoré d'Urfé]] au début du [[XVIIe siècle]] ?
+Quel auteur de roman pastoral eut pour secrétaire [[Balthazar Baro]], qui en publia la suite après sa mort ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Il appartient à la noblesse, étant né en 1568, dans le château de [[Foraix]]
 Fait peu connu, [[Honoré d'Urfé]] fut aussi un résistant durant les guerres de religion, participant activement au camp catholique contre les protestants, ce qui pourrait surprendre vu la nature pacifique et poétique de ses écrits.  
 
 Il établit un record littéraire en son temps par la longueur de [[L'Astrée]], qui comporte plus de 5 000 pages, ce qui en fait l'un des plus vastes romans de son époque.
+
+###### Archives questions
+
+Dans quelle œuvre majeure publiée en 1627 par [[Honoré d'Urfé]] retrouve-t-on un récit pastoral dépeignant les aventures de bergers en [[Forez]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'auteur du roman intitulé "[[L'Astrée]]", considéré comme le premier grand roman-fleuve français, écrit par [[Honoré d'Urfé]] au début du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur [[baroque]], célèbre pour son roman-fleuve, était également connu comme membre de l'[[Académie des Sciences]], [[Arts]] et [[Belles-Lettres]] de [[Lyon]] en 1629 ? <!-- cm003 remplacée 2026-11-23 -->

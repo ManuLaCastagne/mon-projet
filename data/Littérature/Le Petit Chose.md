@@ -29,11 +29,11 @@ culture_g_justification: "Roman autobiographique classique de Daudet, identifiab
 
 ###### Questions
 
-Dans quel ouvrage de [[Alphonse Daudet]], publié en 1868, les lecteurs peuvent-ils découvrir les aventures et mésaventures de [[Daniel Eyssette]] surnommé [[Le Petit Chose]] ?
+Quel roman d'[[Alphonse Daudet]], paru en 1868, raconte la jeunesse de Daniel Eyssette ?
 
-Quel est le titre du roman semi-autobiographique écrit par [[Alphonse Daudet]] qui a pour personnage principal un jeune garçon envoyé à [[Sarrebruck]] en 1868 ?
+Dans quel roman d'[[Alphonse Daudet]] le héros devient-il maître d'études au collège de Sarlande ?
 
-Dans quel livre écrit en 1868, [[Alphonse Daudet]] décrit-il la vie tumultueuse d’un jeune homme devenu professeur avant de s’installer à [[Paris]] ? <!-- score: 4 -->
+Dans quel roman de Daudet le héros, monté à Paris, est-il protégé par son frère, qu'il surnomme « ma mère Jacques » ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ L'ouvrage raconte principalement les mésaventures de [[Daniel Eyssette]], surno
 Un fait étonnant peu connu est que [[Le Petit Chose]] a été publié l'année même de l'ère Meiji au [[Japon]] (1868), une période de profondes transformations politiques et sociales, bien que ces événements n'aient (apparemment) aucune influence sur le contenu littéraire de l'œuvre.
 
 Enfin, ce roman, bien que moins célèbre que d'autres d'[[Alphonse Daudet]] comme [[Les Lettres de mon moulin]], pose les fondations de sa réputation comme un écrivain capable de mêler habilement fiction et éléments autobiographiques, une pratique qui deviendra très prisée dans la littérature moderne.
+
+###### Archives questions
+
+Dans quel ouvrage de [[Alphonse Daudet]], publié en 1868, les lecteurs peuvent-ils découvrir les aventures et mésaventures de [[Daniel Eyssette]] surnommé [[Le Petit Chose]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre du roman semi-autobiographique écrit par [[Alphonse Daudet]] qui a pour personnage principal un jeune garçon envoyé à [[Sarrebruck]] en 1868 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel livre écrit en 1868, [[Alphonse Daudet]] décrit-il la vie tumultueuse d’un jeune homme devenu professeur avant de s’installer à [[Paris]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

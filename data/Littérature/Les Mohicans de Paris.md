@@ -29,11 +29,11 @@ culture_g_justification: "Roman de Dumas relativement peu connu, dont les possib
 
 ###### Questions
 
-Qui est l'auteur du feuilleton littéraire publié de 1854 à 1855, intitulé [[Les Mohicans de Paris]] ?
+Quel roman-feuilleton d'[[Alexandre Dumas]] paraît à partir de 1854 dans son propre journal, Le Mousquetaire ?
 
-Quel roman, publié pour la première fois en 1854, est une œuvre de [[Alexandre Dumas]] et fait référence à la société secrète des [[Carnutes]] ?
+Quel roman, le plus long de Dumas, oppose le héros au chef de la Sûreté, Monsieur Jackal ?
 
-Quel roman d'[[Alexandre Dumas]] présente une fresque sociale de [[Paris]] durant la [[Monarchie de Juillet]] ?
+Quel roman de Dumas, dont l'action se déroule de 1827 à 1830, doit son titre à la fois à [[Eugène Sue]] et à [[James Fenimore Cooper]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce récit palpitant, à cheval entre roman historique et roman policier, est sou
 Fait étonnant : [[Alexandre Dumas]] s'est inspiré de la véritable société secrète des Mohicans, un groupe d'activistes de la fin du XVIIIe siècle, pour donner une dimension plus intrigante à son récit. 
 
 Le roman, dépeignant les tumultes de la [[Restauration]], inclut des personnages fascinants, tels que [[Blanche de Beaulieu]], et s'inscrit dans la prolifique carrière de Dumas, qui a produit plus de 100 000 pages d'œuvres littéraires.
+
+###### Archives questions
+
+Qui est l'auteur du feuilleton littéraire publié de 1854 à 1855, intitulé [[Les Mohicans de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roman d'[[Alexandre Dumas]] présente une fresque sociale de [[Paris]] durant la [[Monarchie de Juillet]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roman, publié pour la première fois en 1854, est une œuvre de [[Alexandre Dumas]] et fait référence à la société secrète des [[Carnutes]] ? <!-- cm003 remplacée 2026-11-23 -->

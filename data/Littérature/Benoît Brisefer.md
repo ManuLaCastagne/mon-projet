@@ -30,14 +30,22 @@ culture_g_justification: "Héros de bande dessinée belge apprécié des amateur
 
 ###### Questions
 
-Dans quelle série de bandes dessinées créée par [[Peyo]] en 1960 suit-on les aventures d'un jeune garçon à la force surhumaine, du nom de [[Benoît Brisefer]]?
+Quel garçon à la force surhumaine a été créé par [[Peyo]] en 1960 dans le journal [[Spirou]] ?
 
-Quel personnage de [[bande dessinée]] perd toute sa force lorsqu'il attrape un rhume, dans les albums publiés initialement dans le magazine [[Spirou]]?
+Quel héros de bande dessinée perd sa force dès qu'il attrape un rhume ?
 
-Quel héros de [[bande dessinée]] belge, popularisé dans les années 1960, est connu pour sa gentillesse, sa cape rouge, son béret bleu et sa propension à intervenir dans des situations où sa force impressionnante est requise?
+Quel héros de [[Peyo]] a pour ami le chauffeur de taxi Jules Dussiflard ?
 
 ###### Description
 
 [[Benoît Brisefer]] est un jeune garçon aux allures tout à fait normales créé par le dessinateur [[Peyo]] en 1960. Il a pour particularité de posséder une force surhumaine, qu'il perd lorsqu'il attrape un rhume. Bien que moins connu que les [[Schtroumpfs]], une autre création célèbre de [[Peyo]], [[Benoît Brisefer]] a marqué les esprits grâce à sa gentillesse et ses aventures rocambolesques.
 
 Un fait étonnant est que le personnage a eu droit à une adaptation cinématographique assez tardive, en 2014, soit 54 ans après sa première apparition dans la bande dessinée.
+
+###### Archives questions
+
+Dans quelle série de bandes dessinées créée par [[Peyo]] en 1960 suit-on les aventures d'un jeune garçon à la force surhumaine, du nom de [[Benoît Brisefer]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel héros de [[bande dessinée]] belge, popularisé dans les années 1960, est connu pour sa gentillesse, sa cape rouge, son béret bleu et sa propension à intervenir dans des situations où sa force impressionnante est requise? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de [[bande dessinée]] perd toute sa force lorsqu'il attrape un rhume, dans les albums publiés initialement dans le magazine [[Spirou]]? <!-- cm003 remplacée 2026-11-23 -->
