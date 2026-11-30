@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Elisabeth Badinter
 tags: 
   - Littérature
   - Paris_France
@@ -25,7 +27,7 @@ questions:
 culture_g_score: 71
 culture_g_justification: "Essayiste française influente sur l’histoire des femmes, la maternité et le féminisme, avec plusieurs angles intellectuels mais une fréquence modérée."
 ---
-![Image de Elisabeth Badinter](https://upload.wikimedia.org/wikipedia/commons/1/10/Familles_en_miettes.jpg)
+![Image de Élisabeth Badinter](https://upload.wikimedia.org/wikipedia/commons/1/10/Familles_en_miettes.jpg)
 
 ###### Questions
 
