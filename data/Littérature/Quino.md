@@ -29,11 +29,11 @@ culture_g_justification: "Créateur de Mafalda, Quino relie bande dessinée, Arg
 
 ###### Questions
 
-Dans quel pays [[Quino]] a-t-il créé la célèbre bande dessinée [[Mafalda]] pour la première fois en 1964 ?
+Quel dessinateur argentin, né Joaquín Salvador Lavado à [[Mendoza (Argentine)|Mendoza]] en 1932, signait d'un diminutif de son prénom ?
 
-Quel est le nom du dessinateur argentin, connu pour avoir remporté le prix [[Prince des Asturies]] de la Communication et des Humanités en 2014 ?
+Quel dessinateur argentin reçoit en 2014 le [[prix Princesse des Asturies]] de la communication et des humanités ?
 
-Quel artiste argentin est reconnu pour avoir initialement publié sa bande dessinée phare dans le magazine [[Primera Plana]] ?
+Quel dessinateur publie en 1964 ses premiers strips de [[Mafalda]] dans l'hebdomadaire argentin [[Primera Plana]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Il est surtout connu pour avoir créé le personnage de [[Mafalda]], une fillett
 Il est intéressant de noter que Quino a remporté le premier Grand Prix de la Ville d'Angoulême jamais attribué à un auteur non-européen en 2014, une véritable reconnaissance internationale. 
 
 Les œuvres de [[Quino]] ont été traduites dans plus de 30 langues, faisant de lui l'un des auteurs de bande dessinée les plus traduits au monde.
+
+###### Archives questions
+
+Dans quel pays [[Quino]] a-t-il créé la célèbre bande dessinée [[Mafalda]] pour la première fois en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du dessinateur argentin, connu pour avoir remporté le prix [[Prince des Asturies]] de la Communication et des Humanités en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste argentin est reconnu pour avoir initialement publié sa bande dessinée phare dans le magazine [[Primera Plana]] ? <!-- cm003 remplacée 2026-11-23 -->

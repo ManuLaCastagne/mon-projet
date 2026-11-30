@@ -31,9 +31,9 @@ culture_g_justification: "Pionnier de la presse française, utile pour relier Ga
 
 Quel médecin et journaliste français a fondé en 1631 la première publication de presse périodique en France, la [[Gazette]] ?
 
-Quel écrivain est célèbre pour avoir écrit des récits sous forme de pamphlets, contribuant à la préfiguration du journalisme moderne au XVIIe siècle ?
+Quel médecin né à [[Loudun]] a donné son nom à un prix littéraire créé en 1926 par des journalistes ?
 
-En quelle année [[Théophraste Renaudot]] a-t-il créé le [[Bureau d'Adresse]] et de [[Rencontres]], un ancêtre des petites annonces ?
+Quel médecin ordinaire de [[Louis XIII]] ouvre en 1629 le Bureau d'adresse, ancêtre des petites annonces ?
 
 ###### Description
 
@@ -44,3 +44,9 @@ Outre ses activités journalistiques, [[Renaudot]] est également connu pour avo
 Un fait étonnant à son sujet est que [[Théophraste Renaudot]] organisa en 1633 les premières réunions d'un Bureau d'Adresse et de Rencontre, introduisant ainsi un prototype de ce que l'on peut considérer comme une agence de colocations et de petites annonces.
 
 Il était aussi proche conseiller de [[Cardinal de Richelieu]], avec qui il entretenait de solides relations, ce qui lui a permis de publier librement à une époque où la censure était très stricte.
+
+###### Archives questions
+
+En quelle année [[Théophraste Renaudot]] a-t-il créé le [[Bureau d'Adresse]] et de [[Rencontres]], un ancêtre des petites annonces ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain est célèbre pour avoir écrit des récits sous forme de pamphlets, contribuant à la préfiguration du journalisme moderne au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

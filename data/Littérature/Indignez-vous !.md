@@ -25,9 +25,9 @@ culture_g_justification: "Best-seller et manifeste associé à Stéphane Hessel 
 
 ###### Questions
 
-Qui a écrit le manifeste [[Indignez-vous !]], publié en 2010, qui a inspiré de nombreux mouvements citoyens à travers le monde ?
+Quel essai d'une trentaine de pages, publié en 2010 par [[Indigène éditions]], est signé par l'ancien résistant [[Stéphane Hessel]] ?
 
-Dans quel ouvrage, vendu à plus de 4 millions d'exemplaires, [[Stéphane Hessel]] appelle-t-il à une résistance pacifique contre l'injustice et l'indifférence ?
+Quel texte, vendu à plusieurs millions d'exemplaires, [[Stéphane Hessel]] publie-t-il à 93 ans pour appeler à la résistance face aux injustices ?
 
 ###### Description
 
@@ -38,3 +38,9 @@ Ce manifeste de 32 pages, vendu à plus de 4,5 millions d'exemplaires dans le mo
 Fait étonnant : ce livre a été l'un des plus vendus en France cette année-là, et il a inspiré nombre de mouvements citoyens, dont certains des [[Indignados]] en [[Espagne]] en 2011. 
 
 En dépit de son succès colossal, une grande partie du public ignore que [[Hessel]] l'a écrit en seulement quelques jours, ce qui en fait un record en matière d'influence littéraire de courte durée.
+
+###### Archives questions
+
+Qui a écrit le manifeste [[Indignez-vous !]], publié en 2010, qui a inspiré de nombreux mouvements citoyens à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel ouvrage, vendu à plus de 4 millions d'exemplaires, [[Stéphane Hessel]] appelle-t-il à une résistance pacifique contre l'injustice et l'indifférence ? <!-- cm003 remplacée 2026-11-23 -->

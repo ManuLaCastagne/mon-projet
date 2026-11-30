@@ -25,11 +25,11 @@ culture_g_justification: "Père de la littérature anglaise, surtout interrogé 
 
 ###### Questions
 
-Dans quelle œuvre les pèlerins se racontent-ils des histoires en chemin vers [[Canterbury]], une œuvre écrite par [[Geoffrey Chaucer]] entre 1387 et 1400 ?
+Quel poète anglais a écrit [[Les Contes de Canterbury]] ?
 
-Quel auteur, vivant au XIVe siècle, est souvent considéré comme le « père de la littérature anglaise » et est célèbre pour avoir développé l'utilisation de l'anglais vernaculaire à une époque où le latin était la langue dominante ?
+Quel poète anglais du XIVe siècle est surnommé « le père de la littérature anglaise » ?
 
-Quel écrivain et poète anglais, né vers 1343 et mort le 25 octobre 1400 à [[Londres]], a non seulement influencé la langue anglaise, mais a également occupé des postes au sein de la cour de [[Richard II]] ?
+Quel poète anglais, mort en 1400, repose dans ce qui deviendra le Coin des poètes de l'[[abbaye de Westminster]] ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Quel écrivain et poète anglais, né vers 1343 et mort le 25 octobre 1400 à [[
 Un fait étonnant est que Chaucer a été le premier poète à être enterré dans le "Coin des poètes" à l'[[abbaye de Westminster]], un lieu qui est devenu par la suite un sanctuaire pour d'autres éminents écrivains britanniques.
 
 De plus, en 1374, Chaucer a été nommé contrôleur des douanes pour le port de [[Londres]], ce qui reflète son statut important et sa carrière variée au-delà de la littérature.
+
+###### Archives questions
+
+Dans quelle œuvre les pèlerins se racontent-ils des histoires en chemin vers [[Canterbury]], une œuvre écrite par [[Geoffrey Chaucer]] entre 1387 et 1400 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, vivant au XIVe siècle, est souvent considéré comme le « père de la littérature anglaise » et est célèbre pour avoir développé l'utilisation de l'anglais vernaculaire à une époque où le latin était la langue dominante ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain et poète anglais, né vers 1343 et mort le 25 octobre 1400 à [[Londres]], a non seulement influencé la langue anglaise, mais a également occupé des postes au sein de la cour de [[Richard II]] ? <!-- cm003 remplacée 2026-11-23 -->

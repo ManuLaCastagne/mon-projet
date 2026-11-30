@@ -29,11 +29,11 @@ culture_g_justification: "Prix Goncourt emblématique de la littérature antilla
 
 ###### Questions
 
-Quel roman de [[Patrick Chamoiseau]], publié en 1992, a remporté le [[Prix Goncourt]] et a pour titre le nom d'une compagnie pétrolière américaine ?
+Quel roman de [[Patrick Chamoiseau]] reçoit le [[prix Goncourt]] en 1992 ?
 
-Dans quelle œuvre littéraire, notamment récompensée par le [[Prix Goncourt]], raconte-t-on l'histoire de trois générations de femmes dans le quartier [[Texaco]] à [[Fort-de-France]], en [[Martinique]] ?
+Quel roman a pour narratrice [[Marie-Sophie Laborieux]], fondatrice d'un quartier populaire de [[Fort-de-France]] ?
 
-Quel livre, dont le titre est le même qu'une entreprise américaine, traite de la lutte pour la survie d'un bidonville fondé dans les années 1950 à [[Fort-de-France]] ?
+Quel quartier de [[Fort-de-France]], né autour d'un dépôt pétrolier, donne son titre à un roman de [[Patrick Chamoiseau]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ L'intrigue, centrée sur l'histoire de [[Marie-Sophie Laborieux]], explore les l
 Un fait étonnant est que [[Texaco]], outre sa reconnaissance littéraire, est le premier roman d’un écrivain martiniquais à être utilisé comme support pédagogique dans le cadre de l’enseignement de l’histoire de la décolonisation dans plusieurs universités européennes. 
 
 Enfin, ce roman complexe et poétique s'inscrit dans la mouvance de la Créolité, un mouvement littéraire cofondé par [[Patrick Chamoiseau]] en 1989, visant à revaloriser les langues créoles et les cultures antillaises.
+
+###### Archives questions
+
+Dans quelle œuvre littéraire, notamment récompensée par le [[Prix Goncourt]], raconte-t-on l'histoire de trois générations de femmes dans le quartier [[Texaco]] à [[Fort-de-France]], en [[Martinique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roman de [[Patrick Chamoiseau]], publié en 1992, a remporté le [[Prix Goncourt]] et a pour titre le nom d'une compagnie pétrolière américaine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre, dont le titre est le même qu'une entreprise américaine, traite de la lutte pour la survie d'un bidonville fondé dans les années 1950 à [[Fort-de-France]] ? <!-- cm003 remplacée 2026-11-23 -->

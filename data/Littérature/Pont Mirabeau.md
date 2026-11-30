@@ -29,11 +29,11 @@ culture_g_justification: "Référence littéraire et parisienne très rentable, 
 
 ###### Questions
 
-Quel poème célèbre de [[Guillaume Apollinaire]], écrit en 1913, évoque le [[Pont Mirabeau]] et parle du passage du temps et de l'amour perdu ?  
+Quel poème de [[Guillaume Apollinaire]], recueilli dans [[Alcools]] en 1913, chante l'amour enfui et la [[Seine]] qui coule ?
 
-Dans quelle œuvre majeure de la littérature française le [[Pont Mirabeau]] est-il comparé à l'écoulement de la Seine pour symboliser l'écoulement des sentiments ?  
+Quel pont de Paris, construit de 1893 à 1896, relie le 15e au 16e arrondissement ?
 
-Quel monument parisien devient le sujet principal d'un poème du recueil [[Alcools]], publié en 1913, pour illustrer les thèmes de la modernité et des souvenirs amoureux ?
+Quel pont parisien, qui a donné son titre à un poème d'[[Alcools]], est orné de quatre statues allégoriques de [[Jean-Antoine Injalbert]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce pont relie les 15e et 16e arrondissements et enjambe la [[Seine]], contribuan
 Un fait étonnant est qu’il fut à l’époque le plus long pont métallique de [[Paris]], avec une portée centrale de 93 mètres, ce qui était un exploit technique impressionnant pour la fin du 19e siècle.
 
 Le [[Pont Mirabeau]] est aujourd’hui classé au titre des monuments historiques depuis 1975, renforçant son statut d'icône architecturale et littéraire.
+
+###### Archives questions
+
+Quel poème célèbre de [[Guillaume Apollinaire]], écrit en 1913, évoque le [[Pont Mirabeau]] et parle du passage du temps et de l'amour perdu ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre majeure de la littérature française le [[Pont Mirabeau]] est-il comparé à l'écoulement de la Seine pour symboliser l'écoulement des sentiments ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monument parisien devient le sujet principal d'un poème du recueil [[Alcools]], publié en 1913, pour illustrer les thèmes de la modernité et des souvenirs amoureux ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Terme courant de narration et de théâtre, fréquemme
 
 ###### Questions
 
-Quel terme français désigne une confusion souvent présente dans les œuvres de [[William Shakespeare]], notamment dans [[La Nuit des rois]] de 1602 ? 
+Quel procédé comique est à l'œuvre quand [[Sébastien]] est pris pour sa sœur [[Viola]] déguisée en homme, dans [[La Nuit des rois]] ?
 
-Quel mot résume les erreurs d'interprétation comiques présentes dans la comédie ''[[Quiproquo]]'' de [[Ludvig Holberg]] publiée en 1722 ?
+Quel mot, issu d'une locution latine signifiant « quelque chose pour quelque chose », désigne une méprise sur une personne ou une chose ?
 
-Quelle expression est couramment utilisée pour décrire les situations humoristiques et de malentendus dans les œuvres de [[Molière]], comme dans [[L'Avare]] de 1668 ?
+Quel procédé, ressort des [[Les Ménechmes|Ménechmes]] de [[Plaute]], consiste à prendre une personne pour une autre ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ En littérature, l'utilisation du quiproquo est particulièrement emblématique 
 Un fait étonnant : le quiproquo le plus impressionnant de l'histoire littéraire pourrait revenir à l'œuvre "[[Cyrano de Bergerac]]" (1897) d'[[Edmond Rostand]], où l'auteur parvient à maintenir un quiproquo romantique et poétique tout au long de la pièce dans une lettre envoyée par un autre personnage.
 
 Sur une note plus contemporaine, le roman "Le Nom de la Rose" (1980) de [[Umberto Eco]] comprend une scène où un quiproquo crucial conduit à un meurtre, démontrant que cet artifice littéraire peut aussi servir des intrigues plus sombres.
+
+###### Archives questions
+
+Quel mot résume les erreurs d'interprétation comiques présentes dans la comédie ''[[Quiproquo]]'' de [[Ludvig Holberg]] publiée en 1722 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel terme français désigne une confusion souvent présente dans les œuvres de [[William Shakespeare]], notamment dans [[La Nuit des rois]] de 1602 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle expression est couramment utilisée pour décrire les situations humoristiques et de malentendus dans les œuvres de [[Molière]], comme dans [[L'Avare]] de 1668 ? <!-- cm003 remplacée 2026-11-23 -->

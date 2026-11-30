@@ -29,11 +29,11 @@ culture_g_justification: "Collection littéraire prestigieuse souvent interrogé
 
 ###### Questions
 
-En quelle année la première collection de [[La Pléiade]] a-t-elle été lancée par les [[Éditions Gallimard]] ?
+Quelle collection, fondée en 1931 par [[Jacques Schiffrin]], est reprise par [[Gallimard]] en 1933 ?
 
-Quel est le nom de la célèbre collection où les textes sont publiés sur papier bible pour permettre une grande portabilité, créée par [[Jacques Schiffrin]] en 1931, et qui porte le même nom qu'un groupe de poètes du XVIe siècle ?
+Quelle collection de [[Gallimard]], imprimée sur papier bible, est reliée en cuir pleine peau doré à l'or ?
 
-Quel est le lien entre [[La Pléiade]], célèbre collection littéraire, et le groupe original de poètes de la Renaissance mené par [[Pierre de Ronsard]] et fondé autour de quelles années ?
+Quelle collection de luxe a publié comme premier volume, en septembre 1931, les œuvres de [[Charles Baudelaire]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Les ouvrages sont imprimés sur papier bible, un papier ultra-fin mais incroyabl
 Un fait étonnant est que le plus jeune auteur contemporain publié dans la Pléiade est [[Albert Camus]], dont l'œuvre y est entrée en 1962, alors que Camus avait seulement 48 ans et était déjà décédé depuis 2 ans. 
 
 Enfin, chaque volume est accompagné d'une contribution critique approfondie, offrant une plongée riche et détaillée dans la littérature pour les passionnés et érudits, consolidant ainsi sa place comme un must-have pour toute bibliothèque littéraire de prestige.
+
+###### Archives questions
+
+En quelle année la première collection de [[La Pléiade]] a-t-elle été lancée par les [[Éditions Gallimard]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le lien entre [[La Pléiade]], célèbre collection littéraire, et le groupe original de poètes de la Renaissance mené par [[Pierre de Ronsard]] et fondé autour de quelles années ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la célèbre collection où les textes sont publiés sur papier bible pour permettre une grande portabilité, créée par [[Jacques Schiffrin]] en 1931, et qui porte le même nom qu'un groupe de poètes du XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
