@@ -30,11 +30,7 @@ culture_g_justification: "Le thème des danseuses est familier en histoire de l'
 
 ###### Questions
 
-Quel est le titre de l'œuvre iconique de [[Edgar Degas]], réalisée en 1874, qui représente une classe de jeunes [[danseuses]] en répétition ?
-
-Quel est le ballet célèbre de [[Piotr Ilitch Tchaïkovski]], présenté pour la première fois en 1890, mettant en scène des [[danseuses]] interprétant des rôles classiques tels que celui de la [[Princesse Aurore]] ?
-
-En quelle année [[Martha Graham]], considérée comme la pionnière de la danse moderne, a-t-elle fondé la [[Martha Graham Dance Company]], influençant des générations de [[danseuses]] ?
+Quel sujet [[Edgar Degas]] a-t-il peint, dessiné et sculpté dans des centaines d'œuvres, comme « La Classe de danse » ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ En 1874, Degas a exposé pour la première fois sa célèbre série de peintures
 Fait étonnant : la sculpture "Petite Danseuse de Quatorze Ans" de Degas, créée entre 1878 et 1881, a été initialement critiquée pour son réalisme brutal, notamment parce qu'elle portait de vrais vêtements et avait des cheveux naturels, une première à l'époque pour une œuvre de ce genre. 
 
 En 1964, la chorégraphe [[Martha Graham]], considérée comme l'une des pionnières de la danse moderne, a reçu la Médaille présidentielle de la liberté, devenant ainsi la première danseuse à obtenir cet honneur aux [[États-Unis]].
+
+###### Archives questions
+
+Quel est le titre de l'œuvre iconique de [[Edgar Degas]], réalisée en 1874, qui représente une classe de jeunes [[danseuses]] en répétition ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le ballet célèbre de [[Piotr Ilitch Tchaïkovski]], présenté pour la première fois en 1890, mettant en scène des [[danseuses]] interprétant des rôles classiques tels que celui de la [[Princesse Aurore]] ? <!-- cm003 archivée 2026-11-23 -->
+
+En quelle année [[Martha Graham]], considérée comme la pionnière de la danse moderne, a-t-elle fondé la [[Martha Graham Dance Company]], influençant des générations de [[danseuses]] ? <!-- cm003 archivée 2026-11-23 -->

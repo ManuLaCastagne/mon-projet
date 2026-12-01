@@ -29,9 +29,9 @@ culture_g_justification: "Dynastie centrale de l’histoire médiévale anglaise
 
 Quel nom de dynastie régnait sur l'[[Angleterre]] de 1154 à 1485, débutant avec [[Henri II]] et se terminant avec [[Richard III]] ?
 
-Quelle famille noble, les [[Plantagenêts]], a été impliquée dans la [[Guerre de Cent Ans]] entre 1337 et 1453 contre le royaume de France ?
+Quelle dynastie d'origine angevine régnait sur l'Angleterre lorsque débuta la [[Guerre de Cent Ans]] en 1337 ?
 
-Comment est appelée la lignée qui, par le mariage d'[[Aliénor d'Aquitaine]] en 1152, a unifié les territoires de la [[Normandie]] et de l'[[Angleterre]] ?
+Quelle dynastie a reçu l'[[Aquitaine]] par le mariage d'[[Aliénor d'Aquitaine]] avec le duc de Normandie, futur [[Henri II d'Angleterre]], en 1152 ?
 
 ###### Description
 
@@ -40,3 +40,9 @@ La dynastie des [[Plantagenêts]] a régné sur l'Angleterre de 1154 à 1485, ma
 Une anecdote peu connue est que c'est sous le règne des [[Plantagenêts]] que l'[[Université d'Oxford]] a commencé à recevoir une reconnaissance formelle par la couronne en 1231, ce qui en fait l'une des plus anciennes institutions d'éducation supérieure encore existantes.
 
 Leur règne fut marqué par de nombreux conflits internes, comme la guerre des Deux-Roses, qui opposait les maisons de [[Lancastre]] et [[York]], toutes deux branches de la même dynastie.
+
+###### Archives questions
+
+Quelle famille noble, les [[Plantagenêts]], a été impliquée dans la [[Guerre de Cent Ans]] entre 1337 et 1453 contre le royaume de France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment est appelée la lignée qui, par le mariage d'[[Aliénor d'Aquitaine]] en 1152, a unifié les territoires de la [[Normandie]] et de l'[[Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->

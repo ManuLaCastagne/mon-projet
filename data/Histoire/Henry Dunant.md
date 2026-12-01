@@ -25,9 +25,9 @@ culture_g_justification: "Fondateur de la Croix-Rouge et premier Nobel de la pai
 
 ###### Questions
 
-Dans quelle ville suisse [[Henry Dunant]] est-il né en [[1828]]?
+Quel fondateur de la Croix-Rouge est mort en 1910 à l'hospice de [[Heiden]], en Suisse ?
 
-Quel est le nom du fondateur de la [[Croix-Rouge]] qui a reçu le premier prix [[Nobel de la paix]] en [[1901]]?
+Quel Suisse a partagé en 1901 le premier [[prix Nobel de la paix]] avec [[Frédéric Passy]] ?
 
 Quel philanthrope a écrit en [[1862]] l'ouvrage "Un Souvenir de [[Solférino]]" inspiré par les horreurs de la bataille du même nom?
 
@@ -40,3 +40,9 @@ En 1863, il co-fonde le [[Comité international de la Croix-Rouge]] (CICR) et mi
 Fait étonnant, bien que récompensé par le tout premier [[Prix Nobel de la paix]] en [[1901]], [[Henry Dunant]] a passé une grande partie de sa vie dans la pauvreté, vivant même dans un hospice à [[Heiden]] vers la fin de sa vie. 
 
 Il est mort en [[1910]], ayant laissé un héritage humanitaire durable, malgré les tribulations personnelles et financières qu’il a rencontrées.
+
+###### Archives questions
+
+Dans quelle ville suisse [[Henry Dunant]] est-il né en [[1828]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du fondateur de la [[Croix-Rouge]] qui a reçu le premier prix [[Nobel de la paix]] en [[1901]]? <!-- cm003 remplacée 2026-11-23 -->

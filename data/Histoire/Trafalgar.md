@@ -27,9 +27,9 @@ culture_g_justification: "Bataille navale majeure de l’ère napoléonienne, as
 
 ###### Questions
 
-Quel événement célèbre s'est déroulé en [[1805]] au large des côtes du [[Cap de Trafalgar]], où la flotte britannique a vaincu les forces franco-espagnoles lors d'une bataille navale décisive ? 
+Quelle bataille navale de 1805 a opposé l'amiral [[Pierre de Villeneuve|Villeneuve]] à la flotte britannique, au large de [[Cadix]] ?
 
-Quel monument parisien, achevé en [[1836]], a été érigé pour célébrer les victoires de [[Napoléon]] et porte le nom de la bataille de [[Trafalgar]] parmi d'autres événements militaires majeurs ?
+Quelle bataille a donné son nom à la grande place de [[Londres]] dominée par la colonne de [[Horatio Nelson|Nelson]] ?
 
 Quelle bataille navale a conduit à la mort de l'amiral britannique [[Horatio Nelson]], qui a joué un rôle déterminant dans la victoire britannique le [[21 octobre 1805]] ?
 
@@ -42,3 +42,9 @@ Sous le commandement de l'amiral [[Horatio Nelson]], la flotte britannique a inf
 Un fait étonnant peu connu est que c'est lors de cette bataille que Nelson a utilisé pour la première fois le signal historique "England expects that every man will do his duty", un message resté célèbre dans l'histoire maritime britannique. 
 
 Fait encore plus surprenant, malgré la victoire anglaise, l'amiral [[Nelson]] a été mortellement blessé durant la bataille, mais son leadership a contribué à la domination britannique des mers pendant plus d'un siècle.
+
+###### Archives questions
+
+Quel événement célèbre s'est déroulé en [[1805]] au large des côtes du [[Cap de Trafalgar]], où la flotte britannique a vaincu les forces franco-espagnoles lors d'une bataille navale décisive ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monument parisien, achevé en [[1836]], a été érigé pour célébrer les victoires de [[Napoléon]] et porte le nom de la bataille de [[Trafalgar]] parmi d'autres événements militaires majeurs ? <!-- cm003 remplacée 2026-11-23 -->

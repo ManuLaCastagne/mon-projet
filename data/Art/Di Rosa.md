@@ -30,11 +30,9 @@ culture_g_justification: "Hervé Di Rosa est représentatif de la Figuration Lib
 
 ###### Questions
 
-Quel artiste français, célèbre pour son inclusion dans le mouvement [[Figuration Libre]] des années 1980, porte le nom de [[Di Rosa]] ?
+Quel artiste né à [[Sète]] en 1959 a lancé le mouvement de la [[Figuration Libre]] au début des années 1980, avec [[Robert Combas]] ?
 
-En 1989, quel artiste a cofondé le [[MIAM]], [[Musée International des Arts Modestes]], dans la ville de [[Sète]] ?
-
-Quel membre du duo des [[Frères Di Rosa]], né à [[Sète]] en 1959, est reconnu pour ses contributions à l'art contemporain français ?
+Quel artiste a fondé avec Bernard Belluc le [[Musée International des Arts Modestes]], ouvert à [[Sète]] en 2000 ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ En 1981, il a cofondé ce mouvement artistique aux côtés de [[Robert Combas]],
 Un fait étonnant est que [[Hervé Di Rosa]] a une pratique artistique unique consistant à collaborer avec des artisans du monde entier, et il a ainsi travaillé dans plus de vingt-cinq pays différents, de 1993 à 2008, pour créer ses œuvres. 
 
 En 2000, il a même inauguré sa propre institution dédiée à l'Art Modeste, le [[MIAM]] (Musée International des Arts Modestes) à Sète, illustrant sa volonté de redéfinir et d'ouvrir les frontières artistiques.
+
+###### Archives questions
+
+Quel artiste français, célèbre pour son inclusion dans le mouvement [[Figuration Libre]] des années 1980, porte le nom de [[Di Rosa]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre du duo des [[Frères Di Rosa]], né à [[Sète]] en 1959, est reconnu pour ses contributions à l'art contemporain français ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1989, quel artiste a cofondé le [[MIAM]], [[Musée International des Arts Modestes]], dans la ville de [[Sète]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Conquérant mondialement célèbre, structurant pour l
 
 ###### Questions
 
-Dans quelle mesure l'[[empire]] de [[Gengis Khan]] était-il étendu lorsqu'il atteignit son apogée en [[1227]] ?
+Quel conquérant mongol portait à l'origine le nom de Temüdjin ?
 
-À quel conquérant du [[XIIe siècle]] attribue-t-on l'unification des tribus nomades d'[[Asie centrale]] sous une seule bannière ?
+Quel conquérant mongol a pris en 1215 Zhongdu, l'actuelle [[Pékin]] ?
 
-Quel chef militaire est souvent reconnu pour avoir fondé l'[[Empire mongol]], le plus vaste empire contigu de l'histoire, à partir de l'année [[1206]] ?
+Quel chef a fondé l'[[Empire mongol]] en se faisant proclamer khagan en 1206 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Grâce à son habileté militaire et diplomatique, [[Gengis Khan]] a unifié les
 Un fait étonnant sur [[Gengis Khan]] est que, selon certaines études génétiques, environ 16 millions d'hommes vivants actuellement, soit environ 0,5 % de la population masculine mondiale, pourraient être des descendants directs de lui. 
 
 En 1215, il a pris la ville de [[Zhongdu]], l'actuelle [[Pékin]], démontrant son influence grandissante et marquant un tournant significatif dans l'expansion vers le sud de son empire.
+
+###### Archives questions
+
+Dans quelle mesure l'[[empire]] de [[Gengis Khan]] était-il étendu lorsqu'il atteignit son apogée en [[1227]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+À quel conquérant du [[XIIe siècle]] attribue-t-on l'unification des tribus nomades d'[[Asie centrale]] sous une seule bannière ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chef militaire est souvent reconnu pour avoir fondé l'[[Empire mongol]], le plus vaste empire contigu de l'histoire, à partir de l'année [[1206]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -32,9 +32,9 @@ culture_g_justification: "La Goulue est une figure pittoresque du Moulin-Rouge e
 
 Quel est le nom de scène de [[Louise Weber]], la célèbre danseuse du [[Moulin Rouge]] qui a inspiré [[Henri de Toulouse-Lautrec]] dans ses peintures à la fin du [[XIXe siècle]] ?
 
-Quelle danseuse fut surnommée La Goulue par [[Charles Zidler]] pour son appétit vorace lors des repas pendant les années 1890 ?
+Quelle danseuse de cancan a quitté le Moulin-Rouge en 1895 pour monter une baraque foraine décorée par Toulouse-Lautrec ?
 
-Quel personnage, incarné par Louise Weber, est devenue célèbre pour sa routine de [[can-can]] endiablée, immortalisée dans les affiches créées par [[Henri de Toulouse-Lautrec]] en 1891 ?
+Quelle danseuse figure sur la première affiche de [[Henri de Toulouse-Lautrec]], réalisée en 1891 pour un cabaret de Montmartre ?
 
 ###### Description
 
@@ -43,3 +43,9 @@ Quel personnage, incarné par Louise Weber, est devenue célèbre pour sa routin
 Un fait étonnant à propos de [[La Goulue]] est qu'elle a gagné son surnom pour avoir l'habitude de terminer les boissons des clients tout en dansant. 
 
 Après avoir quitté le [[Moulin Rouge]] en 1895, elle s'est essayée à plusieurs carrières différentes, y compris celle de dompteuse de lions, avant de finir sa vie dans l'anonymat en 1929.
+
+###### Archives questions
+
+Quelle danseuse fut surnommée La Goulue par [[Charles Zidler]] pour son appétit vorace lors des repas pendant les années 1890 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage, incarné par Louise Weber, est devenue célèbre pour sa routine de [[can-can]] endiablée, immortalisée dans les affiches créées par [[Henri de Toulouse-Lautrec]] en 1891 ? <!-- cm003 remplacée 2026-11-23 -->

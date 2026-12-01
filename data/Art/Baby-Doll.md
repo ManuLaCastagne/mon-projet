@@ -28,11 +28,7 @@ culture_g_justification: "Terme associé à un film, à la mode et au spectacle,
 
 ###### Questions
 
-Quel style de peinture a été rendu célèbre par le tableau "[[Baby-Doll Lounge]]" réalisé par l'artiste [[Richard Estes]] en 1978 ?
-
-Quel personnage central interprété par [[Dita Von Teese]] a été mis en avant lors d'une performance d'effeuillage reprenant des influences de [[L'Art Déco]] et du [[Burlesque]] sous le nom de [[Miss Wonder Baby-Doll]] ?
-
-Quel terme est utilisé pour décrire un style de vêtement populaire dans les années 1950, qui a également donné son nom à une œuvre du poète [[James Dickey]], "The [[Baby Doll]]" en 1956 ?
+Quel film d'[[Elia Kazan]], sorti en 1956 sur un scénario de [[Tennessee Williams]], a donné son nom à une courte chemise de nuit ?
 
 ###### Description
 
@@ -43,3 +39,11 @@ Cette œuvre met en avant l'histoire complexe de [[Baby Doll Meighan]], une jeun
 Un fait peu connu est que le film fut interdit dans plusieurs pays, dont l'[[Irlande]], en raison de ses thèmes jugés provocateurs à l'époque, illustrant la controverse qu'il a suscitée. 
 
 Finalement, la pièce a été transposée sur scène bien plus tard, en 1972, ce qui en fait un cas inhabituel dans le domaine théâtral, où le succès cinématographique a précédé l'adaptation théâtrale.
+
+###### Archives questions
+
+Quel style de peinture a été rendu célèbre par le tableau "[[Baby-Doll Lounge]]" réalisé par l'artiste [[Richard Estes]] en 1978 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage central interprété par [[Dita Von Teese]] a été mis en avant lors d'une performance d'effeuillage reprenant des influences de [[L'Art Déco]] et du [[Burlesque]] sous le nom de [[Miss Wonder Baby-Doll]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel terme est utilisé pour décrire un style de vêtement populaire dans les années 1950, qui a également donné son nom à une œuvre du poète [[James Dickey]], "The [[Baby Doll]]" en 1956 ? <!-- cm003 archivée 2026-11-23 -->

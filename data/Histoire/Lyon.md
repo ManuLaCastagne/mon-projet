@@ -27,11 +27,11 @@ culture_g_justification: "Lyon est une grande ville historique et culturelle, ut
 
 ###### Questions
 
-Quel traité signé en [[1812]] entre [[Napoléon Bonaparte]] et le pape [[Pie VII]] a temporairement réconcilié l'[[Église catholique]] et l'[[Empire français]], et a été conclu dans la ville de [[Lyon]] ? 
+Quelle ville, capitale des Gaules sous le nom de [[Lugdunum]], a vu naître l'empereur romain [[Claude (empereur romain)|Claude]] ?
 
-Quelle ville est devenue le siège des [[Rois de l'Araucanie et de la Patagonie]] en [[1859]], après que [[Orélie-Antoine de Tounens]] a proclamé son royaume depuis cette localité ?
+Dans quelle ville les ouvriers de la soie, les [[Canuts]], se sont-ils révoltés en 1831 et 1834 ?
 
-Dans quelle ville française le [[Conseil national de la Résistance]] a-t-il été fondé en [[1943]] sous la direction de [[Jean Moulin]], jouant un rôle crucial dans la résistance française pendant la [[Seconde Guerre mondiale]] ?
+Dans quelle ville [[Klaus Barbie]] a-t-il dirigé la Gestapo de 1942 à 1944 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Au [[IIe siècle]], la ville est devenue un centre majeur pour l'expansion du ch
 Ce qui est moins connu, c'est que [[Lyon]] a accueilli la première exposition internationale de l'électricité en [[1878]], un événement marquant dans l'histoire des innovations technologiques. 
 
 En outre, la ville est souvent surnommée le "berceau du cinéma", car c'est là que les frères [[lumière]] ont tourné leur premier film en [[1895]], intitulé "La Sortie de l'usine Lumière à Lyon".
+
+###### Archives questions
+
+Quel traité signé en [[1812]] entre [[Napoléon Bonaparte]] et le pape [[Pie VII]] a temporairement réconcilié l'[[Église catholique]] et l'[[Empire français]], et a été conclu dans la ville de [[Lyon]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville est devenue le siège des [[Rois de l'Araucanie et de la Patagonie]] en [[1859]], après que [[Orélie-Antoine de Tounens]] a proclamé son royaume depuis cette localité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville française le [[Conseil national de la Résistance]] a-t-il été fondé en [[1943]] sous la direction de [[Jean Moulin]], jouant un rôle crucial dans la résistance française pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
