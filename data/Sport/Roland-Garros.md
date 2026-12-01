@@ -27,9 +27,9 @@ culture_g_justification: "Tournoi du Grand Chelem majeur, omniprésent dans les 
 
 ###### Questions
 
-Quel tournoi se déroule chaque année au stade [[Roland-Garros]] à [[Paris]] depuis [[1928]] ?
+Quel tournoi du Grand Chelem se joue sur terre battue, porte d'Auteuil, à [[Paris]] ?
 
-Quel événement sportif a été inspiré par un aviateur français de la Première Guerre mondiale portant le même nom ?
+Quel tournoi de tennis porte le nom d'un aviateur, premier à traverser la Méditerranée en avion en 1913 ?
 
 Quel tournoi a été le premier dans lequel [[Rafael Nadal]] a remporté son premier titre du [[Grand Chelem]] en [[2005]] ?
 
@@ -42,3 +42,9 @@ Il a été nommé en l'honneur de [[Roland Garros]], un aviateur né à [[Saint-
 Un fait étonnant à propos de Roland-Garros est qu'avant de devenir un tournoi majeur sur terre battue, il a été officiellement accueilli pour la première fois en 1928 au stade éponyme, spécifiquement construit pour défendre le titre de [[Coupe Davis]] remporté par la France en 1927. 
 
 [[Chris Evert]] détient le record de victoires en simple chez les femmes avec sept titres, un exploit qui pourrait être une question lors d'un quiz sur le tournoi.
+
+###### Archives questions
+
+Quel tournoi se déroule chaque année au stade [[Roland-Garros]] à [[Paris]] depuis [[1928]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel événement sportif a été inspiré par un aviateur français de la Première Guerre mondiale portant le même nom ? <!-- cm003 remplacée 2026-11-23 -->

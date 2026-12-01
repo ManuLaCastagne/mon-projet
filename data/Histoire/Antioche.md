@@ -27,9 +27,9 @@ culture_g_justification: "Ancienne métropole hellénistique, romaine et chréti
 
 ###### Questions
 
-Quelle ville a été le siège de l'un des premiers [[Conciles œcuméniques]] du christianisme, le [[Concile d'Antioche]], en [[341]] ?
+Dans quelle ville les disciples de Jésus ont-ils été appelés « chrétiens » pour la première fois, selon les Actes des Apôtres ?
 
-Quelle ville a été le centre d'un important tremblement de terre en [[526]] qui a causé des destructions massives et de nombreuses pertes humaines ?
+Quelle grande ville de l'Empire byzantin a été dévastée par un séisme en 526 ?
 
 Quelle ville a été capturée par les [[Croisés]] en [[1098]] lors de la [[Première Croisade]] après un siège de plusieurs mois ?
 
@@ -42,3 +42,9 @@ Elle a atteint son apogée sous le règne des [[Romains]] et jouissait d'une pos
 Un fait étonnant à propos d'[[Antioche]] est qu'elle possédait l'une des premières églises chrétiennes, construite dans une caverne datant de l'époque de [[Saint Pierre]], la célèbre église Saint-Pierre, qui fait aujourd'hui partie des plus anciennes églises du monde.
 
 Lors du puissant séisme de [[115]] après J.-C., le premier enregistreur de ce type d'événements historiques, [[Pline le Jeune]], décrivit comment la ville fut presque entièrement détruite, ce qui en fait l'un des plus anciens tremblements de terre enregistrés dans l'histoire.
+
+###### Archives questions
+
+Quelle ville a été le siège de l'un des premiers [[Conciles œcuméniques]] du christianisme, le [[Concile d'Antioche]], en [[341]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville a été le centre d'un important tremblement de terre en [[526]] qui a causé des destructions massives et de nombreuses pertes humaines ? <!-- cm003 remplacée 2026-11-23 -->

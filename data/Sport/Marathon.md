@@ -27,11 +27,11 @@ culture_g_justification: "Épreuve sportive et notion historique très connues, 
 
 ###### Questions
 
-Dans quel célèbre événement sportif de [[1896]] s'est déroulée la première course organisée sur une distance de 42,195 kilomètres ?
+Quelle course des premiers Jeux olympiques modernes, à [[Athènes]] en 1896, fut remportée par le Grec Spyridon Louis ?
 
-Quel sport tire son origine d'une course effectuée par un soldat grec portant une nouvelle de victoire de [[Marathon]] à [[Athènes]] en [[490 av. J.-C.]] ?
+Quelle épreuve d'athlétisme commémore la course d'un messager grec venu annoncer une victoire sur les Perses en 490 av. J.-C. ?
 
-Quelle épreuve des [[Jeux olympiques]] modernes est inspirée par le mythe du messager [[Phidippidès]] ?
+Quelle épreuve a vu sa distance fixée à 42,195 km, longueur de la course des Jeux de [[Londres]] en 1908 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ La première édition des Jeux olympiques modernes, tenue à [[Athènes]] en 189
 Fait étonnant : lors du [[marathon]] de [[Boston]] en 1981, l'athlète [[Rosie Ruiz]] fut disqualifiée pour avoir triché en prenant le métro pendant une partie du parcours, un scandale qui a marqué l'histoire des marathons. 
 
 Aujourd'hui, le [[marathon]] de [[New York]], inauguré en 1970, est considéré comme l'un des plus prestigieux, avec des participants venant de plus de 140 pays chaque année.
+
+###### Archives questions
+
+Quel sport tire son origine d'une course effectuée par un soldat grec portant une nouvelle de victoire de [[Marathon]] à [[Athènes]] en [[490 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel célèbre événement sportif de [[1896]] s'est déroulée la première course organisée sur une distance de 42,195 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle épreuve des [[Jeux olympiques]] modernes est inspirée par le mythe du messager [[Phidippidès]] ? <!-- cm003 remplacée 2026-11-23 -->

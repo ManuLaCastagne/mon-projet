@@ -26,11 +26,11 @@ culture_g_justification: "Icône mondiale du football français, exploitable à 
 
 ###### Questions
 
-En quelle année [[Zinedine Zidane]] a-t-il remporté le [[Ballon d'or]], honorant le meilleur footballeur en Europe ?
+Quel joueur a reçu le [[Ballon d'or]] en 1998, l'année du premier titre mondial de la France ?
 
 Quel célèbre footballeur a joué un rôle clé dans la victoire de [[l'équipe de France]] à la [[Coupe du Monde]] de 1998, marquant deux buts en finale contre le [[Brésil]] ?
 
-Quel joueur légendaire a été entraîneur du [[Real Madrid]] lorsque le club a remporté trois [[Ligue des Champions consécutives]] en 2016, 2017 et 2018 ?
+Quel entraîneur a mené le [[Real Madrid]] à trois victoires consécutives en Ligue des champions, en 2016, 2017 et 2018 ?
 
 ###### Description
 
@@ -41,3 +41,9 @@ Il a marqué l'histoire du football en permettant à l'équipe de France de remp
 En 2001, [[Zidane]] est devenu le joueur de football le plus cher de l'histoire à l'époque lorsque le [[Real Madrid]] l'a recruté pour un montant de 77,5 millions d'euros. 
 
 Un fait étonnant est qu'il est l'un des rares joueurs à avoir reçu deux fois un [[carton rouge]] lors de matchs de [[Coupe du Monde]], dont son dernier match en finale de 2006 contre l'[[Italie]], ce qui reste un événement emblématique et dramatique du sport.
+
+###### Archives questions
+
+En quelle année [[Zinedine Zidane]] a-t-il remporté le [[Ballon d'or]], honorant le meilleur footballeur en Europe ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur légendaire a été entraîneur du [[Real Madrid]] lorsque le club a remporté trois [[Ligue des Champions consécutives]] en 2016, 2017 et 2018 ? <!-- cm003 remplacée 2026-11-23 -->

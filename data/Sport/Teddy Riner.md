@@ -28,12 +28,20 @@ culture_g_justification: "Judoka français extrêmement célèbre, associé à d
 
 ###### Questions
 
-En quelle année [[Teddy Riner]] a-t-il remporté sa première médaille d'or aux [[Jeux olympiques]] de [[Judo]] dans la catégorie des plus de 100 kg ?
+Quel judoka français a remporté l'or olympique des plus de 100 kg à [[Londres]] en 2012 ?
 
-Quel est le nom du judoka français, né en 1989, qui a remporté dix titres de [[champion du monde]] entre 2007 et 2017 ?
+Quel judoka français, né en 1989, a remporté son premier titre de champion du monde en 2007, à 18 ans ?
 
-Qui est le sportif français surnommé "le [[Teddy]] de [[Guadeloupe]]" grâce à son impressionnant palmarès en [[Judo]] ?
+Quel judoka a allumé la vasque olympique des Jeux de [[Paris]] 2024 avec [[Marie-José Pérec]] ?
 
 ###### Description
 
 [[Teddy Riner]], célèbre judoka français, a marqué l'histoire du judo avec ses exploits remarquables sur les tatamis. Il a remporté son premier titre mondial en 2007 à seulement 18 ans, devenant le plus jeune champion du monde de judo dans la catégorie poids lourds. Un fait étonnant à propos de [[Teddy Riner]] est qu'il a enchaîné dix titres mondiaux de 2007 à 2017, ce qui en fait l'un des judokas les plus titrés de l'histoire. Au-delà du sport, [[Teddy Riner]] est également connu pour être un fervent supporter du [[Paris Saint-Germain]], de sa ville natale [[Paris]], et pour avoir participé à diverses initiatives philanthropiques.
+
+###### Archives questions
+
+En quelle année [[Teddy Riner]] a-t-il remporté sa première médaille d'or aux [[Jeux olympiques]] de [[Judo]] dans la catégorie des plus de 100 kg ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le sportif français surnommé "le [[Teddy]] de [[Guadeloupe]]" grâce à son impressionnant palmarès en [[Judo]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du judoka français, né en 1989, qui a remporté dix titres de [[champion du monde]] entre 2007 et 2017 ? <!-- cm003 remplacée 2026-11-23 -->

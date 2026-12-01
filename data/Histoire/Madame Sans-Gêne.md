@@ -27,11 +27,11 @@ culture_g_justification: "Figure historique et personnage de théâtre connus, m
 
 ###### Questions
 
-Quelle blanchisseuse est devenue célèbre pour avoir épousé un maréchal de l'Empire sous [[Napoléon Bonaparte]] en [[1806]] et est connue sous le surnom de [[Madame Sans-Gêne]] ?
+Sous quel surnom est connue Catherine Hübscher, blanchisseuse devenue duchesse de Dantzig ?
 
-Quel personnage légendaire, d'abord simple lavandière, a inspiré l'œuvre théâtrale et opératique du même nom, rédigée par [[Victorien Sardou]] et [[Émile Moreau]] en [[1893]] ?
+Quelle comédie de [[Victorien Sardou]] et [[Émile Moreau]], créée en 1893 avec [[Réjane]], met en scène l'épouse du maréchal Lefebvre ?
 
-Quel surnom a été attribué à [[Catherine Hubscher]], femme de [[François Joseph Lefebvre]], maréchal de [[Napoléon Ier]], qui a vécu entre [[1753]] et [[1835]] ?
+Quel film de [[Christian-Jaque]] (1961) donne à [[Sophia Loren]] le rôle de la maréchale Lefebvre ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Quel surnom a été attribué à [[Catherine Hubscher]], femme de [[François Jo
 Un fait étonnant à propos de [[Madame Sans-Gêne]] est qu'avant d'épouser [[Lefebvre]], elle travaillait comme blanchisseuse et a même lavé les vêtements de [[Napoléon Bonaparte]], bien avant qu'il ne devienne empereur. 
 
 Son histoire a inspiré une pièce de théâtre célèbre, écrite par [[Victorien Sardou]] et [[Émile Moreau]] en [[1893]], qui a ensuite été adaptée au cinéma, renforçant encore sa légende dans la culture populaire française.
+
+###### Archives questions
+
+Quelle blanchisseuse est devenue célèbre pour avoir épousé un maréchal de l'Empire sous [[Napoléon Bonaparte]] en [[1806]] et est connue sous le surnom de [[Madame Sans-Gêne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage légendaire, d'abord simple lavandière, a inspiré l'œuvre théâtrale et opératique du même nom, rédigée par [[Victorien Sardou]] et [[Émile Moreau]] en [[1893]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel surnom a été attribué à [[Catherine Hubscher]], femme de [[François Joseph Lefebvre]], maréchal de [[Napoléon Ier]], qui a vécu entre [[1753]] et [[1835]] ? <!-- cm003 remplacée 2026-11-23 -->

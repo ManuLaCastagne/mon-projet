@@ -27,11 +27,7 @@ culture_g_justification: "La fleur est surtout rentable grâce à la Révolution
 
 ###### Questions
 
-Quel symbole floral est associé à la [[Révolution des Œillets]] qui a mis fin à la dictature en [[Portugal]] en avril [[1974]] ?
-
-Quel est le nom de la plante utilisée par les militants de [[Georges Clemenceau]] pendant la [[Première Guerre mondiale]] pour soutenir les revendications ouvrières lors de la grève des usines Renault en [[1917]] ?
-
-En [[1892]], quel type de fleur les anarchistes de [[Lyon]] ont-ils choisi de porter à leur boutonnière en signe de ralliement lors de la [[Manifestation du 1er mai]] ?
+Quelles fleurs, glissées dans les fusils des soldats, ont donné leur nom à la révolution portugaise du 25 avril 1974 ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Ce soulèvement, mené principalement par des militaires opposés au régime, es
 Un fait étonnant est que l'œillet devient l'emblème du [[1er Mai]], la [[Fête du Travail]], à cause de [[Flora Tristan]] qui en 1840 l'a suggéré comme un symbole de solidarité ouvrière, bien avant que cette célébration ne soit officiellement reconnue.
 
 Enfin, la tradition française offre souvent des œillets rouge au théâtre, car selon une superstition née au XIXe siècle, un acteur ayant reçu cet emblème ne sera jamais à court d'engagements de travail.
+
+###### Archives questions
+
+Quel symbole floral est associé à la [[Révolution des Œillets]] qui a mis fin à la dictature en [[Portugal]] en avril [[1974]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la plante utilisée par les militants de [[Georges Clemenceau]] pendant la [[Première Guerre mondiale]] pour soutenir les revendications ouvrières lors de la grève des usines Renault en [[1917]] ? <!-- cm003 archivée 2026-11-23 -->
+
+En [[1892]], quel type de fleur les anarchistes de [[Lyon]] ont-ils choisi de porter à leur boutonnière en signe de ralliement lors de la [[Manifestation du 1er mai]] ? <!-- cm003 archivée 2026-11-23 -->

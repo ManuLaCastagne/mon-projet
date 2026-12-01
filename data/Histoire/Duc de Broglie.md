@@ -27,11 +27,9 @@ culture_g_justification: "Titre nobiliaire surtout utile pour identifier Louis d
 
 ###### Questions
 
-Quel titre a été porté par le lauréat français du prix Nobel de Physique [[Louis de Broglie]] en [[1929]] ?
+Quel titre ducal portait le prix Nobel de physique 1929, fondateur de la mécanique ondulatoire ?
 
-Quel membre de la célèbre famille française, les [[Broglie]], fut reconnu comme un génie scientifique avec sa thèse en [[1924]] sur la nature ondulatoire des électrons, tout en étant également connu sous un titre de noblesse ? <!-- score: 8 -->
-
-Qui est le célèbre scientifique ayant révolutionné la mécanique quantique tout en étant un membre de la noblesse française avec le titre de [[Duc de Broglie]] ?
+Quel physicien français, prince puis duc, a soutenu en 1924 une thèse sur la nature ondulatoire de l'électron ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ L'un des porteurs les plus célèbres de ce titre est [[Louis de Broglie]], qui 
 Un fait étonnant est que [[Louis de Broglie]] est l'un des rares lauréats du prix Nobel à avoir été titré, ce qui le place dans une catégorie très exclusive liant les titres de noblesse à la reconnaissance scientifique, chose assez rare dans l'histoire. 
 
 La famille de Broglie a aussi un record familial surprenant : elle est la seule maison du royaume de France à voir trois de ses membres récompensés par l'[[Institut de France]], marquant leur influence sur les sciences et les lettres à travers les siècles.
+
+###### Archives questions
+
+Qui est le célèbre scientifique ayant révolutionné la mécanique quantique tout en étant un membre de la noblesse française avec le titre de [[Duc de Broglie]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel titre a été porté par le lauréat français du prix Nobel de Physique [[Louis de Broglie]] en [[1929]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la célèbre famille française, les [[Broglie]], fut reconnu comme un génie scientifique avec sa thèse en [[1924]] sur la nature ondulatoire des électrons, tout en étant également connu sous un titre de noblesse ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

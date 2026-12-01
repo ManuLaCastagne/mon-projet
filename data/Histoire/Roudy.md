@@ -27,11 +27,9 @@ culture_g_justification: "Yvette Roudy est une figure significative du féminism
 
 ###### Questions
 
-Quel était le surnom de [[Jean-Baptiste Roudy]], ministre français des Droits de la femme de 1981 à 1986, connu pour avoir fait adopter la loi sur l'égalité professionnelle en [[1983]] ?
+Quelle ministre déléguée aux Droits de la femme a fait adopter en 1983 la loi sur l'égalité professionnelle entre hommes et femmes ?
 
-Quel était le pseudonyme de [[François Roudy]], compagnon de [[Jean Moulin]] et résistant français pendant la [[Seconde Guerre mondiale]] ?
-
-Quel est le nom du personnage historique, [[Anne Roudy]], qui a été impliqué dans la création du [[Parti socialiste]] français en [[1969]] ?
+Quelle ministre a fait voter en 1982 le remboursement de l'IVG par la Sécurité sociale ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Son action majeure inclut le passage de la loi sur l'égalité professionnelle e
 Fait étonnant : en [[1985]], [[Yvette Roudy]] a introduit une réforme qui a permis de transformer la perception des catalogues de vente par correspondance en rendant ceux-ci tenus de respecter les campagnes anti-sexistes, une initiative unique à son époque. 
 
 Elle a également fondé l'association "Choisir la cause des femmes" avec [[Gisèle Halimi]] en [[1971]], laquelle a joué un rôle significatif dans l'obtention du droit à l'avortement en [[1975]].
+
+###### Archives questions
+
+Quel était le surnom de [[Jean-Baptiste Roudy]], ministre français des Droits de la femme de 1981 à 1986, connu pour avoir fait adopter la loi sur l'égalité professionnelle en [[1983]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel était le pseudonyme de [[François Roudy]], compagnon de [[Jean Moulin]] et résistant français pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du personnage historique, [[Anne Roudy]], qui a été impliqué dans la création du [[Parti socialiste]] français en [[1969]] ? <!-- cm003 archivée 2026-11-23 -->

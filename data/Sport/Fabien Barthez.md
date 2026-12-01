@@ -27,9 +27,7 @@ culture_g_justification: "Gardien de la France championne du monde et d’Europe
 
 ###### Questions
 
-En quelle année [[Fabien Barthez]] a-t-il remporté la [[Coupe du Monde de Football]] avec l'équipe de [[France]] ? 
-
-Quel joueur de football a arrêté sa carrière sportive pour devenir pilote automobile professionnel en [[2013]] ?
+Quel gardien recevait un baiser sur le crâne de [[Laurent Blanc]] avant les matchs du Mondial 1998 ?
 
 Qui était le gardien de but de l'équipe de [[France]] lors de la finale du [[Championnat d'Europe de Football]] en [[2000]] ?
 
@@ -42,3 +40,9 @@ Célèbre pour son rôle de gardien de but en équipe de [[France]] et lors de l
 Un fait étonnant est que [[Fabien Barthez]] a également poursuivi avec succès une carrière dans le sport automobile, notamment en participant aux [[24 Heures du Mans]]. 
 
 Il détient le record de 17 matchs sans prendre de but en [[Coupe du Monde]], un exploit partagé avec le gardien brésilien [[Cláudio Taffarel]].
+
+###### Archives questions
+
+En quelle année [[Fabien Barthez]] a-t-il remporté la [[Coupe du Monde de Football]] avec l'équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur de football a arrêté sa carrière sportive pour devenir pilote automobile professionnel en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->

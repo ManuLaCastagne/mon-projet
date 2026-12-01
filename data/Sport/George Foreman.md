@@ -29,7 +29,7 @@ culture_g_justification: "Champion de boxe associé au Rumble in the Jungle, à 
 
 Quel ancien champion de [[boxe]] a remporté le titre mondial des poids lourds pour la deuxième fois en 1994 à l'âge de 45 ans ? <!-- score: 4 -->
    
-Quel célèbre boxeur a créé une ligne populaire de [[grille-pain]] vendue sous le nom de [[George Foreman Grill]], lancée en 1994 ?
+Quel boxeur a prêté son nom à un gril électrique dégraissant, vendu à des millions d'exemplaires à partir de 1994 ?
 
 Qui a affronté [[Muhammad Ali]] lors du légendaire combat surnommé le « [[Rumble in the Jungle]] » en 1974 ?
 
@@ -38,3 +38,7 @@ Qui a affronté [[Muhammad Ali]] lors du légendaire combat surnommé le « [[Ru
 [[George Foreman]] est né à [[Marshall]], une ville du Texas, en 1949. En plus d'être un boxeur de renom, il a étonnamment remporté deux fois le titre de champion du monde poids lourds, une première fois en 1973 et une seconde à l'âge de 45 ans en 1994, ce qui en fait le plus vieux champion du monde poids lourds de l'histoire.
 
 Après sa retraite sportive initiale, [[George Foreman]] est devenu célèbre en dehors des rings pour avoir commercialisé le « [[George Foreman Grill]] », un appareil de cuisson devenu très populaire. Fait rare pour un sportif, il a réussi à transformer son nom en une marque reconnue mondialement, générant ainsi plus de revenus que durant toute sa carrière de boxeur.
+
+###### Archives questions
+
+Quel célèbre boxeur a créé une ligne populaire de [[grille-pain]] vendue sous le nom de [[George Foreman Grill]], lancée en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
