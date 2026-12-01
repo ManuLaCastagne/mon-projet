@@ -30,11 +30,11 @@ culture_g_justification: "Figure majeure de la Renaissance italienne, fréquemme
 
 Vers 1544, quel peintre italien réalisa la toile "[[Le Meurtre d'Abel]]" quelques années après avoir exécuté "[[La Vénus d'Urbino]]" ?
 
-Dans quel tableau peint par [[Le Titien]] en 1538, la figure féminine représente-t-elle [[Vénus allongée]] sur un lit, une œuvre considérée comme l'un des premiers nus féminins de la [[Renaissance]] ?
+Quel peintre a réalisé entre 1516 et 1518 l'« Assomption de la Vierge » de la basilique des Frari, à [[Venise]] ?
 
-Quel artiste, né en 1490, a été nommé peintre officiel de la [[République de Venise]] en 1516, succédant ainsi à [[Giovanni Bellini]] ?
+Quel artiste a succédé à [[Giovanni Bellini]], mort en 1516, comme peintre officiel de la [[République de Venise]] ?
 
-En 1548, quel peintre a été invité par [[Charles Quint]], [[Empereur du Saint-Empire romain germanique]], pour réaliser un célèbre portrait équestre de l'empereur à [[Mühlberg]] ? <!-- score: 2 -->
+Quel peintre, appelé à [[Augsbourg]] en 1548, a représenté [[Charles Quint]] à cheval à la bataille de [[Mühlberg]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Célèbre pour sa maîtrise de la couleur et du mouvement, il a marqué l'histoi
 Un fait étonnant sur [[Le Titien]] est qu'il a peint son célèbre autoportrait vers 1562 alors qu'il avait déjà plus de 70 ans, ce qui est exceptionnel pour l'époque car peu d'artistes atteignaient cet âge. 
 
 Sa contribution à l'art est si importante qu'il a établi un record en étant l'un des premiers artistes à recevoir des commandes de rois européens, dont [[Charles Quint]], qui l'anoblit en 1533.
+
+###### Archives questions
+
+Dans quel tableau peint par [[Le Titien]] en 1538, la figure féminine représente-t-elle [[Vénus allongée]] sur un lit, une œuvre considérée comme l'un des premiers nus féminins de la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste, né en 1490, a été nommé peintre officiel de la [[République de Venise]] en 1516, succédant ainsi à [[Giovanni Bellini]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1548, quel peintre a été invité par [[Charles Quint]], [[Empereur du Saint-Empire romain germanique]], pour réaliser un célèbre portrait équestre de l'empereur à [[Mühlberg]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

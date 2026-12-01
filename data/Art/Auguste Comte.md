@@ -30,11 +30,11 @@ culture_g_justification: "Fondateur du positivisme, il constitue une référence
 
 ###### Questions
 
-En quelle année [[Auguste Comte]] a-t-il introduit le concept de [[positivisme]] qui influencera le développement de certains courants artistiques ?
+Quel philosophe français, fondateur du [[positivisme]], a publié de 1830 à 1842 le « Cours de philosophie positive » ?
 
-Quel est le lien entre [[Auguste Comte]] et la fondation du [[Cercle des Artistes-intellectuels]] en 1840, une initiative visant à promouvoir l'interaction entre la science et l'art ?
+Quel philosophe a forgé à la fin des années 1830 le mot « [[sociologie]] » ?
 
-Comment [[Auguste Comte]] a-t-il influencé indirectement le mouvement artistique de l'[[Art Nouveau]] de par ses idées sur le rôle de la science et de l'ordre social ?
+De quel philosophe s'inspire la devise « Ordre et Progrès » inscrite sur le drapeau du [[Brésil]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il prônait la "science sociale" et croyait fermement que l'art devait jouer un 
 En 1826, [[Auguste Comte]] a ouvert un cours gratuit sur la philosophie positive où il a tenté de réconcilier la science et l'art, un concept qui influence encore les débats modernes sur l'interdisciplinarité. 
 
 Fait étonnant : en 1849, Comte a proposé un calendrier positiviste de 13 mois, qui honorait non seulement des figures de la science mais aussi des artistes et écrivains, un projet qui mettait l'art sur un pied d'égalité avec les sciences dans la société.
+
+###### Archives questions
+
+En quelle année [[Auguste Comte]] a-t-il introduit le concept de [[positivisme]] qui influencera le développement de certains courants artistiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le lien entre [[Auguste Comte]] et la fondation du [[Cercle des Artistes-intellectuels]] en 1840, une initiative visant à promouvoir l'interaction entre la science et l'art ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment [[Auguste Comte]] a-t-il influencé indirectement le mouvement artistique de l'[[Art Nouveau]] de par ses idées sur le rôle de la science et de l'ordre social ? <!-- cm003 remplacée 2026-11-23 -->

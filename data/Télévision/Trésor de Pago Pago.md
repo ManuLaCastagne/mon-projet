@@ -27,11 +27,11 @@ culture_g_justification: "Jeu télévisé ancien et aujourd'hui très marginal, 
 
 ###### Questions
 
-Quel jeu télévisé français diffusé pour la première fois en [[1993]], mettant en scène une chasse au trésor dans un archipel du [[Pacifique]] a connu un succès surprenant sous le nom de [[Trésor de Pago Pago]] ?
+Quel jeu d'aventure de [[TF1]], diffusé en 1993 et 1994, se tournait aux îles [[Turks-et-Caïcos]], dans les Caraïbes, malgré un nom évoquant les [[Samoa américaines]] ?
 
-Quelle émission emblématique créée par [[Stéphane Collaro]] a captivé les téléspectateurs français en les transportant dans les îles [[Samoa]] grâce au concept innovant du [[Trésor de Pago Pago]] ?
+Quel jeu télévisé de l'été 1993, présenté par [[Olivier Chiabodo]], se terminait par une épreuve en apnée dans un dôme d'acier immergé ?
 
-Quel jeu d'aventure, inspiré par le succès international d'un autre programme et diffusé sur [[France 2]], impliquait des équipes à la recherche d'indices cachés pour retrouver le [[Trésor de Pago Pago]] ?
+Dans quel jeu de [[TF1]] trois couples devaient-ils récupérer une carte dans une épave gardée par des apnéistes appelés « goulougores » ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Animée par [[Patrice Laffont]], cette émission plongeait les candidats dans de
 Un fait étonnant : c'est l'une des rares émissions françaises de son temps à avoir été complètement tournée en extérieur, directement en [[Polynésie française]], ce qui représentait un défi logistique et technique considérable pour la production. 
 
 Peu de gens le savent, mais [[Trésor de Pago Pago]] est restée dans l'histoire pour avoir été l'un des premiers jeux télévisés à intégrer de véritables habitants locaux en tant que personnages récurrents du casting.
+
+###### Archives questions
+
+Quel jeu télévisé français diffusé pour la première fois en [[1993]], mettant en scène une chasse au trésor dans un archipel du [[Pacifique]] a connu un succès surprenant sous le nom de [[Trésor de Pago Pago]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission emblématique créée par [[Stéphane Collaro]] a captivé les téléspectateurs français en les transportant dans les îles [[Samoa]] grâce au concept innovant du [[Trésor de Pago Pago]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel jeu d'aventure, inspiré par le succès international d'un autre programme et diffusé sur [[France 2]], impliquait des équipes à la recherche d'indices cachés pour retrouver le [[Trésor de Pago Pago]] ? <!-- cm003 remplacée 2026-11-23 -->

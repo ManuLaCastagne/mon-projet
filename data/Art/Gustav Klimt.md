@@ -30,11 +30,11 @@ culture_g_justification: "Klimt est une figure majeure de la Sécession viennois
 
 ###### Questions
 
-Dans quelle œuvre achevée en 1908 par [[Gustav Klimt]] peut-on observer une utilisation marquante de la feuille d'or et une représentation saisissante d'un couple s'enlaçant ?
+Quel peintre autrichien a achevé en 1908 « [[Le Baiser (Klimt)|Le Baiser]] », couple enlacé couvert de feuille d'or ?
 
-Quel artiste, fondateur de la [[Sécession viennoise]] en 1897, est célèbre pour son style ornemental riche en motifs dorés et ses portraits féminins emblématiques ?
+Quel peintre viennois a représenté [[Adele Bloch-Bauer]] dans un portrait doré achevé en 1907 ?
 
-Qui est l'auteur du tableau controversé intitulé "[[Nuda Veritas]]", créé en 1899, qui présente une femme nue tenant un miroir, reflétant une critique de l'hypocrisie sociale ?
+Quel peintre de la [[Sécession viennoise]] a peint en 1899 « [[Nuda Veritas]] », femme nue tendant un miroir ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il est surtout célèbre pour ses œuvres telles que "Le Baiser" et "Portrait d'
 Un fait peu connu sur [[Klimt]] est qu'en 1911, il a remporté le premier prix à l'Exposition internationale d'art de [[Rome]], un hommage rarement accordé à des artistes vivant alors, notamment grâce à son dessin "La Vie et la Mort". 
 
 Il est mort en 1918 à l'âge de 55 ans, laissant derrière lui une influence indélébile sur les artistes modernes, incitant notamment des figures du mouvement des sécessionnistes viennois à explorer les liaisons entre les arts visuels et les autres médias.
+
+###### Archives questions
+
+Dans quelle œuvre achevée en 1908 par [[Gustav Klimt]] peut-on observer une utilisation marquante de la feuille d'or et une représentation saisissante d'un couple s'enlaçant ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste, fondateur de la [[Sécession viennoise]] en 1897, est célèbre pour son style ornemental riche en motifs dorés et ses portraits féminins emblématiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'auteur du tableau controversé intitulé "[[Nuda Veritas]]", créé en 1899, qui présente une femme nue tenant un miroir, reflétant une critique de l'hypocrisie sociale ? <!-- cm003 remplacée 2026-11-23 -->

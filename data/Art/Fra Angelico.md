@@ -28,13 +28,13 @@ culture_g_justification: "Fra Angelico est un repère solide de la Renaissance i
 
 ###### Questions
 
-En 1436, à quel peintre et moine dominicain du [[quattrocento]] a-t-on confié la décoration du couvent florentin de San Marco ?
+Quel peintre dominicain a décoré au [[Vatican]] la chapelle privée du pape [[Nicolas V]] ?
 
-En quelle année le peintre et moine dominicain [[Fra Angelico]] a-t-il été béatifié par le pape [[Jean-Paul II]] ?
+Quel peintre et moine dominicain a été béatifié en 1982 par [[Jean-Paul II]] ?
 
 Quel artiste de la [[Renaissance italienne]] est particulièrement connu pour ses fresques au [[couvent San Marco]] à [[Florence (ville)]] ?
 
-Quel était le nom en religion de [[Guido di Pietro]] devenu célèbre pour ses remarquables œuvres de l'art chrétien au XVe siècle ?
+Sous quel surnom est connu le peintre [[Guido di Pietro]], devenu frère Giovanni da Fiesole chez les dominicains ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il est particulièrement célèbre pour ses fresques du [[Couvent San Marco]] à
 Un fait étonnant à propos de [[Fra Angelico]] est qu'il est l'un des rares artistes de la Renaissance à avoir été béatifié par l'Église catholique, en 1982, par le pape [[Jean-Paul II]], ce qui souligne la dimension spirituelle de son œuvre et de sa vie. 
 
 Ses œuvres sont conservées dans certains des plus grands musées du monde, notamment le [[Musée du Prado]] à [[Madrid]] et le [[Musée du Louvre]] à [[Paris]], ce qui témoigne de son immense influence dans le domaine de l'art sacré.
+
+###### Archives questions
+
+En quelle année le peintre et moine dominicain [[Fra Angelico]] a-t-il été béatifié par le pape [[Jean-Paul II]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel était le nom en religion de [[Guido di Pietro]] devenu célèbre pour ses remarquables œuvres de l'art chrétien au XVe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1436, à quel peintre et moine dominicain du [[quattrocento]] a-t-on confié la décoration du couvent florentin de San Marco ? <!-- cm003 remplacée 2026-11-23 -->

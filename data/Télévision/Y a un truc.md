@@ -27,11 +27,9 @@ culture_g_justification: "Émission de magie ancienne et confidentielle, associ�
 
 ###### Questions
 
-En quelle année le célèbre magicien [[Gérard Majax]] a-t-il animé l'émission de télévision "Y a un truc" sur [[FR3]] ?
+Quel jeu d'[[Antenne 2]], présenté en 1975-1976 par [[Gérard Majax]] et [[Vonny]], demandait aux candidats de deviner le secret d'un tour de magie ?
 
-Quel est le titre de l'émission télévisée créée par [[Claude Charlier]] et [[François Reichenbach]] qui se concentrait sur l'explication de tours de magie à la télévision française dans les années [[1980]] ?
-
-Dans quel programme télévisé de [[RTBF]], qui mettait en vedette des tours de magie, les téléspectateurs ont-ils pu découvrir des secrets d'illusionnisme à partir de l'année [[1981]] ? <!-- score: 4 -->
+Quelle émission de magie imaginée par [[Armand Jammot]], diffusée à 19 h 40 sur [[Antenne 2]], recevait près de 5 000 lettres de téléspectateurs par jour ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Présentée par [[Alex Goude]], l'émission propose des tours de magie étonnant
 Fait étonnant : l'émission a battu un record en réunissant plus de 1,5 million de téléspectateurs lors de sa toute première diffusion, un score impressionnant pour un programme de magie télévisée en France. 
 
 Elle a su captiver un large public jusqu'à la fin de sa diffusion en [[2012]], faisant découvrir le talent de nombreux magiciens français, dont certains sont devenus par la suite célèbres dans le milieu de la magie.
+
+###### Archives questions
+
+En quelle année le célèbre magicien [[Gérard Majax]] a-t-il animé l'émission de télévision "Y a un truc" sur [[FR3]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de l'émission télévisée créée par [[Claude Charlier]] et [[François Reichenbach]] qui se concentrait sur l'explication de tours de magie à la télévision française dans les années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel programme télévisé de [[RTBF]], qui mettait en vedette des tours de magie, les téléspectateurs ont-ils pu découvrir des secrets d'illusionnisme à partir de l'année [[1981]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
