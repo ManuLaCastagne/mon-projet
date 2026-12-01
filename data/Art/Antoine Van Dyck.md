@@ -30,11 +30,11 @@ culture_g_justification: "Grand portraitiste flamand lié à Rubens et à la cou
 
 ###### Questions
 
-En quelle année le peintre [[Antoine Van Dyck]] a-t-il été anobli par le roi [[Charles Ier d'Angleterre]] ? 
+Quel peintre anversois, ancien collaborateur de [[Pierre Paul Rubens]], est mort à [[Londres]] en 1641 ?
 
 Quel artiste flamand, célèbre pour ses portraits de la cour anglaise, a été nommé premier peintre en 1632 par le roi [[Charles Ier d'Angleterre]] ? 
 
-Quelle œuvre célèbre de [[Antoine Van Dyck]], peinte en 1635, représente [[Charles Ier]], roi d'Angleterre, monté sur un cheval ?
+Quel peintre a réalisé le triple portrait de [[Charles Ier]] (1635-1636), envoyé au [[Bernin]] pour sculpter un buste du roi ?
 
 ###### Description
 
@@ -45,3 +45,9 @@ Quelle œuvre célèbre de [[Antoine Van Dyck]], peinte en 1635, représente [[C
 Un fait étonnant à propos de [[Van Dyck]] est qu'il a été anobli par [[Charles Ier]] et nommé "Sir" en 1632, un honneur exceptionnel pour un artiste à l'époque. 
 
 Sa carrière prolifique a été malheureusement abrégée par sa mort à l'âge de 42 ans en 1641, laissant derrière lui une influence durable sur l'art du portrait dans toute l'Europe.
+
+###### Archives questions
+
+En quelle année le peintre [[Antoine Van Dyck]] a-t-il été anobli par le roi [[Charles Ier d'Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre célèbre de [[Antoine Van Dyck]], peinte en 1635, représente [[Charles Ier]], roi d'Angleterre, monté sur un cheval ? <!-- cm003 remplacée 2026-11-23 -->

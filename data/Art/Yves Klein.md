@@ -31,11 +31,11 @@ culture_g_justification: "Artiste contemporain français très identifiable par 
 
 ###### Questions
 
-En quelle année [[Yves Klein]] a-t-il réalisé sa première exposition majeure monographique à [[Milan]], marquant le début de sa reconnaissance internationale dans le monde de l'art contemporain ?
+Quel artiste a exposé en 1957 à la galerie Apollinaire de [[Milan]] onze monochromes bleus identiques, vendus à des prix différents ?
 
-Quel artiste français est connu pour avoir créé un brevet pour le [[International Klein Blue (IKB)]] en 1960, une teinte unique de bleu qu'il a utilisée comme signature dans ses œuvres monochromes ?
+Quel artiste français a déposé en 1960 une enveloppe Soleau pour protéger la formule de son bleu outremer, l'IKB ?
 
-En quelle année [[Yves Klein]] a-t-il organisé la célèbre "Vente de Zone de Sensibilité Picturale Immatérielle" où il échangeait des certificats d'espace vide contre de l'or, une performance qui questionnait la valeur matérielle et immatérielle dans l'art ?
+Quel artiste cédait des « zones de sensibilité picturale immatérielle » contre de l'or, dont il jetait la moitié dans la [[Seine]] ?
 
 ###### Description
 
@@ -46,3 +46,11 @@ En 1960, il a breveté une teinte de bleu intense qu'il a baptisée le [[Interna
 Un fait étonnant à son sujet est qu'en 1960, il devient l'un des premiers artistes à vendre du "vide" avec son exposition "Le Vide" à la galerie Iris Clert à [[Paris]], échangé contre des lingots d'or symbolisant une idée pure. 
 
 Yves Klein est tragiquement décédé en 1962 à l'âge de 34 ans, mais son influence perdure et continue d'inspirer de nombreux artistes contemporains.
+
+###### Archives questions
+
+En quelle année [[Yves Klein]] a-t-il réalisé sa première exposition majeure monographique à [[Milan]], marquant le début de sa reconnaissance internationale dans le monde de l'art contemporain ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année [[Yves Klein]] a-t-il organisé la célèbre "Vente de Zone de Sensibilité Picturale Immatérielle" où il échangeait des certificats d'espace vide contre de l'or, une performance qui questionnait la valeur matérielle et immatérielle dans l'art ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste français est connu pour avoir créé un brevet pour le [[International Klein Blue (IKB)]] en 1960, une teinte unique de bleu qu'il a utilisée comme signature dans ses œuvres monochromes ? <!-- cm003 remplacée 2026-11-23 -->

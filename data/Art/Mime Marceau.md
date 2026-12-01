@@ -30,11 +30,11 @@ culture_g_justification: "Mime Marceau est une figure mondiale du mime, associé
 
 ###### Questions
 
-Dans quelle troupe théâtrale [[Jean-Louis Barrault]] intègre-t-il [[Mime Marceau]] en 1947 ? 
+Quel mime a fondé en 1978 l'École internationale de mimodrame de Paris ?
 
-Quel rôle secret [[Mime Marceau]] a-t-il joué dans la libération des enfants juifs pendant la [[Seconde Guerre mondiale]] ? 
+Quel mime, né Marcel Mangel, a aidé pendant l'Occupation des enfants juifs à gagner la Suisse ?
 
-Quel personnage silencieux entre en scène pour la première fois en 1947 et est ensuite mondialement incarné par [[Mime Marceau]] ?
+Quel mime a créé en 1947 Bip, clown au chapeau haut-de-forme orné d'une fleur ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il a créé le personnage emblématique de [[Bip le Clown]] en 1947, qui est dev
 Un fait étonnant est que [[Mime Marceau]] a donné une performance au Super Bowl de 1976, marquant l'une des rares apparitions d'un artiste de mime dans cet événement sportif de renommée mondiale. 
 
 Il a également fondé en 1978 l'École Internationale de Mimodrame de [[Paris]], contribuant ainsi à former de futurs talents dans le domaine du mime.
+
+###### Archives questions
+
+Dans quelle troupe théâtrale [[Jean-Louis Barrault]] intègre-t-il [[Mime Marceau]] en 1947 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel rôle secret [[Mime Marceau]] a-t-il joué dans la libération des enfants juifs pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage silencieux entre en scène pour la première fois en 1947 et est ensuite mondialement incarné par [[Mime Marceau]] ? <!-- cm003 remplacée 2026-11-23 -->

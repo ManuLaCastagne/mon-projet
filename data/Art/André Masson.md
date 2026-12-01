@@ -30,11 +30,11 @@ culture_g_justification: "Peintre surréaliste et pionnier de l’automatisme, m
 
 ###### Questions
 
-En quelle année l'artiste [[André Masson]] a-t-il adhéré au mouvement [[surréaliste]], initié par [[André Breton]] ?
+Quel peintre a réalisé en 1965 le plafond du [[théâtre de l'Odéon]], à la demande d'[[André Malraux]] ?
 
 Quel artiste, reconnu comme l'un des pionniers de l'automatisme dans le dessin, est né en 1896 à [[Balagny-sur-Thérain]] ?
 
-Quel peintre, connu pour ses œuvres influencées par le traumatisme de la [[Première Guerre mondiale]], a collaboré en 1937 avec les architectes [[Albert Duée]] et [[Jean de Maisonseul]] sur le pavillon de la [[Paix]] pour l'[[Exposition internationale de Paris]] ?
+Quel peintre, grièvement blessé au [[Chemin des Dames]] en 1917, a fait de la violence un thème central de son œuvre ?
 
 ###### Description
 
@@ -45,3 +45,9 @@ Il est particulièrement connu pour son association avec le mouvement surréalis
 Un fait étonnant concernant [[André Masson]] est qu'il a, en 1934, conçu la scénographie pour le ballet avant-gardiste "Les Presages" de [[George Balanchine]], ce qui fut l'une des premières collaborations entre un artiste surréaliste et un chorégraphe de renommée mondiale. 
 
 Ses œuvres continuent d'inspirer les artistes contemporains et se trouvent dans des collections prestigieuses comme celle du [[Museum of Modern Art]] à [[New York]].
+
+###### Archives questions
+
+En quelle année l'artiste [[André Masson]] a-t-il adhéré au mouvement [[surréaliste]], initié par [[André Breton]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre, connu pour ses œuvres influencées par le traumatisme de la [[Première Guerre mondiale]], a collaboré en 1937 avec les architectes [[Albert Duée]] et [[Jean de Maisonseul]] sur le pavillon de la [[Paix]] pour l'[[Exposition internationale de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

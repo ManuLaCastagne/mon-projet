@@ -33,7 +33,7 @@ Quel acteur, connu pour son rôle dans le film "Les Valseuses", a débuté sa ca
 
 Quel est le nom du comédien français qui était le meilleur ami de [[Coluche]] et qui a tragiquement mis fin à ses jours en 1982 ?
 
-Quel acteur, membre de la troupe du [[Théâtre National Populaire]] à l'âge de 17 ans, a été nommé pour le [[César du meilleur acteur]] en 1982 pour le film "Hôtel des Amériques" ?
+Quel acteur, membre de la troupe du [[Théâtre national populaire]] à l'âge de 17 ans, a été nommé pour le [[César du meilleur acteur]] en 1982 pour le film "Hôtel des Amériques" ?
 
 ###### Description
 

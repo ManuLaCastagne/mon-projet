@@ -41,7 +41,7 @@ Il a dirigé l'un des films les plus emblématiques de l'humour français, [[La 
 
 Un fait étonnant à son sujet est qu'il a failli ne pas reconnaître l'opportunité de ce succès, hésitant initialement à faire appel au duo comique [[Bourvil]] et [[Louis de Funès]], qui sont devenus cultes grâce à ce film. 
 
-Avant de se consacrer à la réalisation, Oury avait une carrière d'acteur au [[Théâtre National Populaire]], mais il s'est tourné vers la mise en scène après que la [[Seconde Guerre mondiale]] l'ait contraint à fuir la France en raison de ses origines juives.
+Avant de se consacrer à la réalisation, Oury avait une carrière d'acteur au [[Théâtre national populaire]], mais il s'est tourné vers la mise en scène après que la [[Seconde Guerre mondiale]] l'ait contraint à fuir la France en raison de ses origines juives.
 
 ###### Archives questions
 

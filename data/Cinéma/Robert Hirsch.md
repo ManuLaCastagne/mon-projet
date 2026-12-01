@@ -33,7 +33,7 @@ Quel sociétaire de la [[Comédie-Française]] incarne le poète Gringoire dans 
 
 ###### Description
 
-[[Robert Hirsch]], acteur français au talent reconnu, a marqué l'univers cinématographique et théâtral. Né en 1925, il a commencé sa carrière au [[Théâtre National Populaire]] sous la direction de [[Jean Vilar]]. Au cinéma, il s'est illustré notamment dans le film "Hiver 54, l'abbé Pierre" sorti en 1989, où il interprète le rôle-titre avec une profondeur remarquable. Par ailleurs, il a été membre de la [[Comédie-Française]] de 1948 à 1973, une période durant laquelle il a influencé de nombreux jeunes acteurs, et remporté un César du meilleur acteur dans un second rôle en 1991 pour "Le Comique".
+[[Robert Hirsch]], acteur français au talent reconnu, a marqué l'univers cinématographique et théâtral. Né en 1925, il a commencé sa carrière au [[Théâtre national populaire]] sous la direction de [[Jean Vilar]]. Au cinéma, il s'est illustré notamment dans le film "Hiver 54, l'abbé Pierre" sorti en 1989, où il interprète le rôle-titre avec une profondeur remarquable. Par ailleurs, il a été membre de la [[Comédie-Française]] de 1948 à 1973, une période durant laquelle il a influencé de nombreux jeunes acteurs, et remporté un César du meilleur acteur dans un second rôle en 1991 pour "Le Comique".
 
 ###### Archives questions
 

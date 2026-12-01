@@ -30,11 +30,11 @@ culture_g_justification: "Peggy Guggenheim relie mécénat, avant-garde, exil du
 
 ###### Questions
 
-Dans quelle ville [[Peggy Guggenheim]] a-t-elle ouvert sa célèbre galerie d'art nommée la [[Venice Guggenheim Collection]] en 1949 ?
+Quelle mécène a ouvert en 1942 à [[New York]] la galerie Art of This Century ?
 
-Quel membre de la célèbre famille [[Guggenheim]] a aidé des artistes de l'avant-garde européenne à fuir l'Europe pendant la [[Seconde Guerre mondiale]] ?
+Quelle collectionneuse américaine a aidé [[Max Ernst]] à fuir l'Europe en 1941, avant de l'épouser ?
 
-Quel est le nom de la collection d'art moderne, créée par [[Peggy Guggenheim]], qui abrite des œuvres de [[Jackson Pollock]], [[Salvador Dalí]] et [[Pablo Picasso]] ?
+Quelle collectionneuse a signé en 1943 un contrat avec [[Jackson Pollock]], lui assurant un revenu mensuel ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Elle a grandement influencé la scène artistique du XXe siècle, notamment en c
 En 1949, elle a ouvert sa propre galerie à [[Venise]], le [[Palazzo Venier dei Leoni]], transformé aujourd'hui en musée, où elle a exposé sa collection éclectique qui est devenue l'une des plus importantes au monde.
 
 Fait étonnant : en 1942, à l'occasion de l'ouverture de sa galerie à New York appelée "The Art of This Century", [[Peggy Guggenheim]] avait pour objectif d'acheter une œuvre d'art par jour, une quête audacieuse qui souligne son engagement exceptionnel envers l'art moderne.
+
+###### Archives questions
+
+Dans quelle ville [[Peggy Guggenheim]] a-t-elle ouvert sa célèbre galerie d'art nommée la [[Venice Guggenheim Collection]] en 1949 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la collection d'art moderne, créée par [[Peggy Guggenheim]], qui abrite des œuvres de [[Jackson Pollock]], [[Salvador Dalí]] et [[Pablo Picasso]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la célèbre famille [[Guggenheim]] a aidé des artistes de l'avant-garde européenne à fuir l'Europe pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

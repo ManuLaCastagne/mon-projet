@@ -30,11 +30,9 @@ culture_g_justification: "Artiste de spectacle très identifiable par le transfo
 
 ###### Questions
 
-Dans quel spectacle de [[transformisme]] de 2000 [[Arturo Brachetti]] a-t-il établi un record du monde en changeant de costumes 80 fois en une heure et demie ?
+Quel artiste italien, né à [[Turin]] en 1957, a relancé l'art scénique du [[transformisme]] ?
 
-Quel célèbre artiste italien, né en 1957, est reconnu pour son expertise et son retour du [[transformisme]], une forme d'art théâtral datant du [[XIXe siècle]] ?
-
-Quel artiste a été récompensé par le prestigieux [[Molière du meilleur one man show]] en 2000 pour son spectacle innovant de [[transformisme]] ?
+Quel transformiste a reçu le Molière 2000 du meilleur one-man-show pour « L'Homme aux mille visages » ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ En 1980, il entre dans le livre [[Guinness World Records]] pour sa capacité exc
 [[Paris]] a souvent été le théâtre de sa renommée, notamment avec son passage au célèbre [[Théâtre Marigny]] où il a émerveillé le public par sa vitesse de transformation. 
 
 Véritable icône du transformisme, [[Arturo Brachetti]] a aussi travaillé avec de grands noms du spectacle tels que [[Robert Hossein]] et [[Jérôme Savary]], consolidant sa réputation d'artiste incontournable.
+
+###### Archives questions
+
+Dans quel spectacle de [[transformisme]] de 2000 [[Arturo Brachetti]] a-t-il établi un record du monde en changeant de costumes 80 fois en une heure et demie ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre artiste italien, né en 1957, est reconnu pour son expertise et son retour du [[transformisme]], une forme d'art théâtral datant du [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a été récompensé par le prestigieux [[Molière du meilleur one man show]] en 2000 pour son spectacle innovant de [[transformisme]] ? <!-- cm003 remplacée 2026-11-23 -->

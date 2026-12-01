@@ -30,12 +30,12 @@ culture_g_justification: "Jean Vilar est un repère important du théâtre fran�
 
 ###### Questions
 
-Quel acteur et metteur en scène a fondé le festival d'Avignon et a été nommé directeur du [[Théâtre National Populaire]] en 1951 ? <!-- score: 5 -->
+Quel acteur et metteur en scène a fondé le festival d'Avignon et a été nommé directeur du [[Théâtre national populaire]] en 1951 ? <!-- score: 5 -->
 ###### Description
 
 [[Jean Vilar]], né en 1912, est une figure emblématique du théâtre français, ayant fondé le [[Festival d'Avignon]] en 1947, qui est aujourd'hui l'un des plus prestigieux festivals d'art dramatique au monde. 
 
-En 1951, il prend la direction du [[Théâtre National Populaire]] (TNP), qu'il transforme en une scène accessible à un large public, innovant avec une politique tarifaire qui rend le théâtre abordable pour tous. 
+En 1951, il prend la direction du [[Théâtre national populaire]] (TNP), qu'il transforme en une scène accessible à un large public, innovant avec une politique tarifaire qui rend le théâtre abordable pour tous. 
 
 Fait étonnant : en 1954, sous sa direction, le TNP attire plus de 200 000 spectateurs, établissant un record de fréquentation sans précédent pour l'époque. 
 
