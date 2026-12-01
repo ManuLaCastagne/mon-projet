@@ -30,11 +30,11 @@ culture_g_justification: "Millet est fréquemment associé au réalisme rural, �
 
 ###### Questions
 
-Dans quel tableau de [[Jean-François Millet]] peint en 1857, les figures de [[paysans]] sont-elles représentées en train de recueillir des épis de blé après la moisson, symbolisant ainsi la dureté de la vie paysanne ?
+Quel peintre a représenté en 1857 trois paysannes ramassant les épis après la moisson, dans « [[Des glaneuses]] » ?
 
-Quel artiste, né en 1814 dans le village français de [[Gréville-Hague]], est connu pour ses représentations réalistes de la vie paysanne et a été un précurseur du mouvement artistique de l'[[École de Barbizon]] ?
+Quel peintre réaliste, né en 1814 à [[Gréville-Hague]], s'installe en 1849 à [[Barbizon]] ?
 
-Quel peintre a influencé [[Vincent van Gogh]] par son approche du réalisme et sa conception de la dignité du travail, notamment à travers des œuvres comme "Les Glaneuses" et "[[L'Angélus]]" ?
+Quel peintre a réalisé « [[L'Angélus]] », toile achevée en 1859 et conservée au [[musée d'Orsay]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Réputé pour ses scènes réalistes de la vie paysanne, Millet devient une figu
 Un fait étonnant concernant Millet est qu'il a été initialement rejeté par le [[Salon de Paris]] en 1850 pour son tableau "Les Glaneuses", qui est aujourd'hui considéré comme l'une de ses œuvres les plus emblématiques. 
 
 [[Vincent van Gogh]], fervent admirateur de Millet, a étudié ses œuvres avec passion, affirmant que Millet lui avait appris à voir la vie ordinaire d'une manière extraordinaire.
+
+###### Archives questions
+
+Dans quel tableau de [[Jean-François Millet]] peint en 1857, les figures de [[paysans]] sont-elles représentées en train de recueillir des épis de blé après la moisson, symbolisant ainsi la dureté de la vie paysanne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre a influencé [[Vincent van Gogh]] par son approche du réalisme et sa conception de la dignité du travail, notamment à travers des œuvres comme "Les Glaneuses" et "[[L'Angélus]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste, né en 1814 dans le village français de [[Gréville-Hague]], est connu pour ses représentations réalistes de la vie paysanne et a été un précurseur du mouvement artistique de l'[[École de Barbizon]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,11 +26,11 @@ culture_g_justification: "Personnage majeur de la culture populaire, régulière
 
 ###### Questions
 
-Dans quel roman publié en [[1981]] par [[Thomas Harris]], peut-on découvrir pour la première fois le personnage emblématique de [[Hannibal Lecter]] ?
+Quel personnage a été incarné par [[Brian Cox]] dans « Le Sixième Sens » de [[Michael Mann]] (1986) ?
 
-Quel personnage fictif incarné par [[Anthony Hopkins]] a valu l'[[Oscar du meilleur acteur]] en [[1992]] pour son rôle dans le film "Le Silence des agneaux" ?
+Quel personnage a valu à [[Anthony Hopkins]] l'[[Oscar du meilleur acteur]] en 1992, pour « Le Silence des agneaux » ?
 
-Quelle figure de la culture populaire est connue pour ses compétences en psychologie et sa tendance au cannibalisme, apparaissant pour la première fois dans le roman [[Dragon Rouge]] ?
+Quel psychiatre et tueur en série, créé par [[Thomas Harris]], apparaît pour la première fois dans « [[Dragon Rouge]] » (1981) ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Ce personnage est rendu iconique par l'interprétation de [[Anthony Hopkins]] da
 Un fait étonnant est que dans ce film, [[Anthony Hopkins]] n'apparaît à l'écran que pendant un peu plus de 16 minutes, une des performances les plus courtes à avoir jamais remporté cet Oscar. 
 
 En [[2001]], le personnage fait son retour dans le film "Hannibal", basé sur le roman homonyme de [[Thomas Harris]], poursuivant le récit des aventures sinistres de ce médecin reconnnu, mais téméraire.
+
+###### Archives questions
+
+Dans quel roman publié en [[1981]] par [[Thomas Harris]], peut-on découvrir pour la première fois le personnage emblématique de [[Hannibal Lecter]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle figure de la culture populaire est connue pour ses compétences en psychologie et sa tendance au cannibalisme, apparaissant pour la première fois dans le roman [[Dragon Rouge]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage fictif incarné par [[Anthony Hopkins]] a valu l'[[Oscar du meilleur acteur]] en [[1992]] pour son rôle dans le film "Le Silence des agneaux" ? <!-- cm003 remplacée 2026-11-23 -->

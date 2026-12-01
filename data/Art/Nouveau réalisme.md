@@ -30,11 +30,11 @@ culture_g_justification: "Le Nouveau Réalisme est un mouvement classique de l'a
 
 ###### Questions
 
-Quel mouvement artistique fondé en 1960 par le critique d'art [[Pierre Restany]] et un groupe d'artistes, dont [[Yves Klein]], a cherché à intégrer des objets du quotidien dans l'art pour créer une nouvelle perception de la réalité ?
+Quel mouvement artistique est né à Paris le 27 octobre 1960, avec la signature d'un manifeste par [[Yves Klein]] et ses amis ?
 
-Quel courant artistique, officialisé lors de la première exposition collective à [[Milan]] en 1960, incluait des artistes comme [[Arman]] et [[Jean Tinguely]], et s'est caractérisé par l'utilisation de matériaux non conventionnels et la participation de l'objet dans ses œuvres ?
+Quel courant, dont [[Pierre Restany]] publie le premier manifeste à [[Milan]] en avril 1960, réunit [[Arman]] et [[Jean Tinguely]] ?
 
-Quel terme désigne le groupe d'artistes, réunis officiellement en 1960, qui a signé le manifeste du [[Nouveau Réalisme]] et qui cherchait à redéfinir l'approche artistique face à la société de consommation de l'après-guerre ?
+Quel mouvement regroupait les affichistes [[Raymond Hains]] et [[Jacques Villeglé]], qui exposaient des affiches lacérées ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Ce courant se distingue par l'utilisation de matériaux de la vie quotidienne et
 Un fait étonnant est que l'un des membres fondateurs, [[Yves Klein]], avait anticipé de plusieurs années le développement de l'art conceptuel en proposant de vendre des "zones de sensibilité picturale immatérielle" en échange d'or pur, jeté ensuite dans la Seine, une performance réalisée en 1962. 
 
 Un autre membre influent, [[Christo]], connu aussi pour ses œuvres monumentales d'emballage, a en 1970 obtenu l'autorisation de la légendaire couturière [[Elsa Schiaparelli]] pour emballer le Pont Neuf à Paris en 1985, mais l'œuvre n'a été réalisée que 15 ans plus tard, soulignant l'ampleur et l'ambition de ce mouvement.
+
+###### Archives questions
+
+Quel terme désigne le groupe d'artistes, réunis officiellement en 1960, qui a signé le manifeste du [[Nouveau Réalisme]] et qui cherchait à redéfinir l'approche artistique face à la société de consommation de l'après-guerre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel courant artistique, officialisé lors de la première exposition collective à [[Milan]] en 1960, incluait des artistes comme [[Arman]] et [[Jean Tinguely]], et s'est caractérisé par l'utilisation de matériaux non conventionnels et la participation de l'objet dans ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mouvement artistique fondé en 1960 par le critique d'art [[Pierre Restany]] et un groupe d'artistes, dont [[Yves Klein]], a cherché à intégrer des objets du quotidien dans l'art pour créer une nouvelle perception de la réalité ? <!-- cm003 remplacée 2026-11-23 -->

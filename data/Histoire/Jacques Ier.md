@@ -27,11 +27,9 @@ culture_g_justification: "Jacques VI d’Écosse et Ier d’Angleterre relie les
 
 ###### Questions
 
-Quel roi étranger, ayant régné brièvement en [[Écosse]] en 1406, a été capturé par des pirates à son retour en 1405, retardant le début de son règne officiel jusqu'en 1424 ?
+Quel roi a fait publier en 1611 une traduction anglaise de la Bible qui porte son nom ?
 
-Quel roi d'[[Angleterre]] a été surnommé [[Jacques Ier]] en 1603, succédant à [[Elisabeth Ire]] et unifiant les couronnes anglaise et écossaise sous la bannière des [[Stuart]] ?
-
-Quel roi de [[Monaco]] autoproclamé en 1915 sur une île déserte de l'océan Pacifique en [[1916]], connu pour sa fantaisie, s'appelait [[Jacques Ier]] ?
+Quel roi a été visé en 1605 par la conspiration des poudres de [[Guy Fawkes]] ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Fait étonnant, peu connu : en 1605, il a survécu à la célèbre conspiration 
 Jacques Ier était également un grand amateur de lettres et est l'auteur du livre "Daemonologie" publié en 1597, dans lequel il explore et condamne ferme le sorcellerie, influençant ainsi les procès de sorcières en Angleterre et en Écosse. 
 
 Enfin, c'est sous son règne que la célèbre version de la Bible, la [[King James Bible]], a été commandée et publiée en 1611, devenant l'un des textes les plus influents de la langue anglaise.
+
+###### Archives questions
+
+Quel roi d'[[Angleterre]] a été surnommé [[Jacques Ier]] en 1603, succédant à [[Elisabeth Ire]] et unifiant les couronnes anglaise et écossaise sous la bannière des [[Stuart]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roi de [[Monaco]] autoproclamé en 1915 sur une île déserte de l'océan Pacifique en [[1916]], connu pour sa fantaisie, s'appelait [[Jacques Ier]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roi étranger, ayant régné brièvement en [[Écosse]] en 1406, a été capturé par des pirates à son retour en 1405, retardant le début de son règne officiel jusqu'en 1424 ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,7 +27,7 @@ culture_g_justification: "Homme d’État, président du Conseil à répétition
 
 ###### Questions
 
-En quelle année [[Aristide Briand]] a-t-il remporté le [[Prix Nobel de la Paix]] pour ses efforts en faveur de la réconciliation franco-allemande suite à la Première Guerre mondiale ?
+Quel ministre français a partagé en 1926 le [[Prix Nobel de la Paix]] avec [[Gustav Stresemann]] ?
 
 Quel homme politique français est à l'origine du projet d'[[Union Fédérale Européenne]] en 1929, lors de son discours à la [[Société des Nations]] ?
 
@@ -42,3 +42,7 @@ Homme d'État engagé dans la paix, il a reçu le [[prix Nobel de la paix]] en 1
 Fait étonnant, [[Briand]] détient le record d'avoir été nommé ministre à 25 reprises et a occupé le poste de Président du Conseil en onze occasions différentes entre 1909 et 1931, ce qui est exceptionnel dans l'histoire politique française. 
 
 Il joue également un rôle clé dans la fondation de la [[Société des Nations]] en 1919, illustrant son engagement durable envers la coopération internationale.
+
+###### Archives questions
+
+En quelle année [[Aristide Briand]] a-t-il remporté le [[Prix Nobel de la Paix]] pour ses efforts en faveur de la réconciliation franco-allemande suite à la Première Guerre mondiale ? <!-- cm003 remplacée 2026-11-23 -->

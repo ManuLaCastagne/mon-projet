@@ -26,11 +26,7 @@ culture_g_justification: "Personnalité de téléréalité et influenceur à not
 
 ###### Questions
 
-Dans quelle émission de télé-réalité française, diffusée en 2016, [[Laurent Correia]] est-il révélé au grand public ?  
-
-Quel est le nom du site e-commerce de vêtements en ligne lancé par [[Laurent Correia]] et [[Jazz Correia]] en 2018 ?  
-
-Quelle somme record [[Laurent Correia]] remporte-t-il au célèbre jeu de casino en ligne [[Mega Fortune]] en 2019 ?
+Quel influenceur forme avec son épouse Jazz la « JLC Family », famille installée à [[Dubaï]] et suivie dans plusieurs émissions de téléréalité ?
 
 ###### Description
 
@@ -41,3 +37,11 @@ En plus de sa carrière dans la téléréalité, il est entrepreneur et a lancé
 En 2016, Laurent a rencontré [[Jazz Lanfranchi]], avec qui il s'est marié et a fondé une famille, souvent mise en avant sur les réseaux sociaux. 
 
 Fait étonnant, peu de gens savent que Laurent a remporté le tournoi international de poker "WPT National Series" à Bruxelles en 2016, amassant plus de 174 000 € en une seule partie.
+
+###### Archives questions
+
+Dans quelle émission de télé-réalité française, diffusée en 2016, [[Laurent Correia]] est-il révélé au grand public ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du site e-commerce de vêtements en ligne lancé par [[Laurent Correia]] et [[Jazz Correia]] en 2018 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle somme record [[Laurent Correia]] remporte-t-il au célèbre jeu de casino en ligne [[Mega Fortune]] en 2019 ? <!-- cm003 archivée 2026-11-23 -->

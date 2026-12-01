@@ -25,11 +25,11 @@ culture_g_justification: "Roi actuel des Pays-Bas identifiable dans l’actualit
 
 ###### Questions
 
-Dans quelle ville [[Willem-Alexander]] a-t-il prêté serment pour devenir le premier roi des [[Pays-Bas]] après une pause de 123 ans sans monarque masculin en 2013 ?
+Quel souverain est devenu en 2013 le premier roi des [[Pays-Bas]] depuis 1890, après trois reines ?
 
-Quel membre de la famille royale, [[Willem-Alexander]], a participé à des compétitions de voile lors des jeux olympiques de [[Barcelone]] en 1992 ?
+Quel prince héritier néerlandais a couru en 1986 la course de patinage des Onze Villes, l'Elfstedentocht ?
 
-Quel [[roi des Pays-Bas]], [[Willem-Alexander]], a suivi des études d'histoire à l'université de [[Leyde]] avant d'accéder au trône ?
+Quel [[roi des Pays-Bas]] a étudié l'histoire à l'université de [[Leyde]] avant d'accéder au trône ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ En devenant roi en 2013, il a été le premier homme à monter sur le trône né
 Fait surprenant, [[Willem-Alexander]] est un passionné d'aviation et détient une licence de pilote; il a même piloté incognito des avions commerciaux pour la compagnie [[KLM]] jusqu'à ce que cela devienne public en 2017. 
 
 En tant que roi, il joue un rôle principalement cérémonial mais est néanmoins une figure de proue importante pour le peuple néerlandais, participant activement à la promotion de diverses causes nationales et internationales.
+
+###### Archives questions
+
+Dans quelle ville [[Willem-Alexander]] a-t-il prêté serment pour devenir le premier roi des [[Pays-Bas]] après une pause de 123 ans sans monarque masculin en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la famille royale, [[Willem-Alexander]], a participé à des compétitions de voile lors des jeux olympiques de [[Barcelone]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[roi des Pays-Bas]], [[Willem-Alexander]], a suivi des études d'histoire à l'université de [[Leyde]] avant d'accéder au trône ? <!-- cm003 remplacée 2026-11-23 -->

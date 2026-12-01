@@ -27,11 +27,11 @@ culture_g_justification: "Sujet fortement ambigu entre plusieurs souverains nomm
 
 ###### Questions
 
-Quel roi [[Charles III]] a signé le traité de [[Verdun]] en [[843]], divisant l'empire carolingien ?
+Quel souverain a été couronné le 6 mai 2023 à l'[[abbaye de Westminster]] ?
 
-Quel [[Charles III]], aussi connu sous le nom de [[Charles le Simple]], a permis l'établissement des [[Vikings]] en [[Normandie]] en [[911]] ?
+Quel roi carolingien, dit le Simple, a cédé en 911 une partie de la future [[Normandie]] au chef viking [[Rollon]] ?
 
-Quel [[Charles III]] a introduit une réforme monétaire majeure en [[Italie]] dans les années [[1750]] durant son règne comme roi de [[Naples]] et de [[Sicile]] ?
+Quel roi d'Espagne, ancien roi de [[Naples]] et de [[Sicile]], a expulsé les jésuites de ses royaumes en 1767 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Surnommé "le Gros", il est souvent méconnu pour avoir également été le roi 
 Un événement marquant de son règne est sa gestion du siège de [[Paris]] par les Vikings en [[885]], où il a préféré négocier plutôt que de combattre, ce qui a été perçu comme une faiblesse par ses contemporains. 
 
 Un fait étonnant concernant [[Charles III]] est qu'il a été déposé en [[887]] par des nobles mécontents, devenant ainsi l'un des rares empereurs à être officiellement destitués par ses pairs.
+
+###### Archives questions
+
+Quel roi [[Charles III]] a signé le traité de [[Verdun]] en [[843]], divisant l'empire carolingien ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[Charles III]], aussi connu sous le nom de [[Charles le Simple]], a permis l'établissement des [[Vikings]] en [[Normandie]] en [[911]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[Charles III]] a introduit une réforme monétaire majeure en [[Italie]] dans les années [[1750]] durant son règne comme roi de [[Naples]] et de [[Sicile]] ? <!-- cm003 remplacée 2026-11-23 -->

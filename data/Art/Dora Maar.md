@@ -30,11 +30,11 @@ culture_g_justification: "Dora Maar relie photographie, surréalisme, Picasso et
 
 ###### Questions
 
-En quelle année l'artiste et photographe [[Dora Maar]] a-t-elle rencontré le célèbre peintre [[Pablo Picasso]], avec qui elle a eu une relation influente sur son œuvre, notamment pendant la réalisation de [[Guernica]]?
+Quelle photographe surréaliste, née Henriette Theodora Markovitch, fut la compagne de [[Pablo Picasso]] à partir de 1936 ?
 
-Quel est le nom de l'artiste française qui a été à la fois muse, photographe, et peintre, et qui a été associée au mouvement surréaliste à partir des années 1930?
+Quelle photographe a réalisé en 1936 le photomontage surréaliste « Portrait d'Ubu » ?
 
-Quel est le prénom de la femme qui a immortalisé le processus créatif du tableau [[Guernica]] à travers une série de photographies en 1937?
+Quelle photographe a documenté les étapes de la réalisation de « [[Guernica]] » par [[Pablo Picasso]] en 1937 ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Elle a été une figure éminente du mouvement surréaliste dans les années 193
 Un fait étonnant peu connu est que [[Dora Maar]] a pris la célèbre photographie du tableau inachevé de [[Picasso]], "Guernica", en 1937, ce qui en fait une documentariste essentielle du processus créatif du maître. 
 
 Après la Seconde Guerre mondiale, elle s'est éloignée de la scène artistique publique et a vécu dans l'ombre de son passé jusqu'à sa mort en 1997, même si ses œuvres commencent à être redécouvertes et réévaluées depuis les années 2000.
+
+###### Archives questions
+
+En quelle année l'artiste et photographe [[Dora Maar]] a-t-elle rencontré le célèbre peintre [[Pablo Picasso]], avec qui elle a eu une relation influente sur son œuvre, notamment pendant la réalisation de [[Guernica]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'artiste française qui a été à la fois muse, photographe, et peintre, et qui a été associée au mouvement surréaliste à partir des années 1930? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le prénom de la femme qui a immortalisé le processus créatif du tableau [[Guernica]] à travers une série de photographies en 1937? <!-- cm003 remplacée 2026-11-23 -->

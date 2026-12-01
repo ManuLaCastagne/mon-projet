@@ -29,9 +29,7 @@ culture_g_justification: "Notion environnementale connue, surtout rentable pour 
 
 Quel terme désigne le brouillard épais et pollué qui a causé la mort de milliers de personnes pendant le [[Grand Smog de Londres]] en [[1952]] ?
 
-Quel phénomène atmosphérique, combinaison de fumée et de brouillard, a inspiré le mot anglais "smog", utilisé pour la première fois au début du [[XXe siècle]] ?
-
-Comment appelle-t-on le type de pollution qui a conduit à des réglementations environnementales strictes après avoir recouvert [[Los Angeles]] de façon prolongée dans les [[années 1940]] ? <!-- score: 4 -->
+Quel type de pollution a recouvert [[Los Angeles]] dès 1943, poussant la Californie à adopter des normes antipollution ?
 
 ###### Description
 
@@ -42,3 +40,9 @@ Un épisode tristement célèbre est le "Great Smog" de [[Londres]] en [[1952]],
 Peu de gens savent que cet événement a conduit à l'adoption de la Clean Air Act en [[1956]], un texte pionnier pour l'amélioration de la qualité de l'air, peu de temps après cette catastrophe. 
 
 Le phénomène de smog n'est pas limité à [[Londres]]; la ville de [[Los Angeles]], par exemple, est également célèbre pour ses épisodes réguliers de smog photochimique exacerbés par son ensoleillement intense.
+
+###### Archives questions
+
+Quel phénomène atmosphérique, combinaison de fumée et de brouillard, a inspiré le mot anglais "smog", utilisé pour la première fois au début du [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Comment appelle-t-on le type de pollution qui a conduit à des réglementations environnementales strictes après avoir recouvert [[Los Angeles]] de façon prolongée dans les [[années 1940]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

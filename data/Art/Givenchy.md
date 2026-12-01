@@ -30,7 +30,7 @@ culture_g_justification: "Givenchy est une maison majeure de la mode, renforcée
 
 ###### Questions
 
-Quelle maison de mode a été fondée en 1952 par [[Hubert de Givenchy]], marquée par ses créations élégantes et intemporelles ? 
+Quelle maison de haute couture parisienne a été fondée en 1952 par un ancien assistant d'[[Elsa Schiaparelli]] ?
 
 Quel créateur a collaboré avec [[Audrey Hepburn]], en 1961, pour concevoir la fameuse petite robe noire portée dans [[Breakfast at Tiffany's]] ?
 
@@ -45,3 +45,7 @@ L'un des faits les plus étonnants est que [[Audrey Hepburn]] a été l'une des 
 En 1961, la robe noire que [[Hepburn]] porte dans le film ''[[Breakfast at Tiffany's]]'' est devenue l'un des vêtements les plus iconiques du XXe siècle, consolidant encore davantage le prestige de la maison. 
 
 Fait notable pour les amateurs d'histoire du parfum, le premier parfum de [[Givenchy]], ''L'Interdit'', a été spécialement créé en 1957 pour [[Audrey Hepburn]] elle-même, avant d'être commercialisé au grand public.
+
+###### Archives questions
+
+Quelle maison de mode a été fondée en 1952 par [[Hubert de Givenchy]], marquée par ses créations élégantes et intemporelles ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,7 +27,7 @@ culture_g_justification: "Victoire révolutionnaire française significative, pr
 
 ###### Questions
 
-En quelle année a eu lieu la [[Bataille de Jemappes]], l'une des premières victoires majeures de la [[Première République française]] ?
+Quelle victoire de 1792 a ouvert aux armées révolutionnaires la conquête des Pays-Bas autrichiens ?
 
 Quel événement marquant du 6 novembre [[1792]] dans la région d'[[Hainaut]] en [[Belgique]] est associé à la victoire des troupes de la [[République française]] sous le commandement du général [[Dumouriez]] ?
 
@@ -42,3 +42,7 @@ Elle a eu lieu près de la ville de [[Jemappes]], alors dans les Pays-Bas autric
 Un fait étonnant à propos de cette bataille est la stratégie audacieuse de [[Dumouriez]] : il a réussi à convaincre ses soldats, pour la plupart inexpérimentés, de se lancer dans une attaque frontale audacieuse qui a déconcerté les Autrichiens et renversé la situation à leur avantage. 
 
 La victoire à [[Jemappes]] a ouvert la voie à l'annexion des Pays-Bas autrichiens par la France, une manœuvre diplomatique qui a eu d'importantes répercussions sur la carte politique de l'Europe à la fin du XVIIIe siècle.
+
+###### Archives questions
+
+En quelle année a eu lieu la [[Bataille de Jemappes]], l'une des premières victoires majeures de la [[Première République française]] ? <!-- cm003 remplacée 2026-11-23 -->

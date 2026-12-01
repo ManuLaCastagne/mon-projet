@@ -27,11 +27,11 @@ culture_g_justification: "Mouvement culturel emblématique de l’Espagne post-f
 
 ###### Questions
 
-Dans quel mouvement culturel espagnol des années [[1980]] qui a émergé après la mort de [[Francisco Franco]] retrouve-t-on une explosion artistique et une libération des mœurs connue sous le nom de [[Movida]] ? 
+Quel mouvement culturel madrilène, né après la mort de [[Francisco Franco]], s'est épanoui au début des années 1980 ?
 
-Quel mot décrit le phénomène culturel enclenché à [[Madrid]] à partir de [[1978]], caractérisé par le dynamisme artistique et nocturne, et reconnu sous le nom de [[Movida]] ? 
+Quel mouvement culturel a été soutenu au début des années 1980 par le maire de [[Madrid]], Enrique Tierno Galván ?
 
-Quel terme désigne le mouvement rassemblant des personnalités comme [[Pedro Almodóvar]] et incarnant la transition démocratique en [[Espagne]] par une effusion culturelle et d'innovation comme la [[Movida]] ?
+Quel mouvement de la contre-culture madrilène a révélé le cinéaste [[Pedro Almodóvar]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Ce phénomène a pris racine principalement à [[Madrid]] et s'est caractérisé
 Un fait surprenant est que la [[Movida]] a été si influente qu'elle a conduit [[Madrid]] à être déclarée capitale européenne de la culture en 1992, une reconnaissance inédite venant couronner cette renaissance artistique.  
 
 Contrairement à ce que l'on pourrait croire, le film "Pepi, Luci, Bom et autres filles du quartier" de [[Pedro Almodóvar]], souvent attribué à ce mouvement, a été réalisé en 1980, bien avant que le terme "Movida" ne gagne en popularité.
+
+###### Archives questions
+
+Dans quel mouvement culturel espagnol des années [[1980]] qui a émergé après la mort de [[Francisco Franco]] retrouve-t-on une explosion artistique et une libération des mœurs connue sous le nom de [[Movida]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mot décrit le phénomène culturel enclenché à [[Madrid]] à partir de [[1978]], caractérisé par le dynamisme artistique et nocturne, et reconnu sous le nom de [[Movida]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel terme désigne le mouvement rassemblant des personnalités comme [[Pedro Almodóvar]] et incarnant la transition démocratique en [[Espagne]] par une effusion culturelle et d'innovation comme la [[Movida]] ? <!-- cm003 remplacée 2026-11-23 -->

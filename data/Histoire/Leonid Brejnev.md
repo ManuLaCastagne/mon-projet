@@ -27,11 +27,11 @@ culture_g_justification: "Dirigeant majeur de l’URSS, Brejnev est régulièrem
 
 ###### Questions
 
-Dans quelle année [[Leonid Brejnev]], dirigeant de l'Union soviétique, a-t-il reçu la [[Légion d'honneur]] de la part de la France ? 
+Quel dirigeant soviétique a signé en 1972 avec [[Richard Nixon]] le traité SALT I ?
 
 Quel leader soviétique était en poste lors de l'invasion de l'[[Afghanistan]] par l'Union soviétique en 1979 ?
 
-En 1976, quel homme politique a été élu comme secrétaire général du [[Parti communiste de l'Union soviétique]], succédant ainsi à lui-même pour renforcer son contrôle sur le gouvernement soviétique ?
+Quel secrétaire général du Parti communiste soviétique a pris en plus, en 1977, la présidence du Præsidium du Soviet suprême ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Il est remarquable pour avoir dirigé l'[[URSS]] pendant la période de la Stagn
 Un fait étonnant est que Brejnev a accumulé une quantité exceptionnelle de récompenses pour ses services, recevant notamment quatre [[Héros de l'Union soviétique]] et de nombreuses autres distinctions soviétiques et étrangères, un record rare pour un leader soviétique. 
 
 En 1979, il a pris une décision historique en intervenant militairement en [[Afghanistan]], marquant le début d'une guerre de près de dix ans qui a lourdement pesé sur le prestige international de l'[[URSS]].
+
+###### Archives questions
+
+Dans quelle année [[Leonid Brejnev]], dirigeant de l'Union soviétique, a-t-il reçu la [[Légion d'honneur]] de la part de la France ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1976, quel homme politique a été élu comme secrétaire général du [[Parti communiste de l'Union soviétique]], succédant ainsi à lui-même pour renforcer son contrôle sur le gouvernement soviétique ? <!-- cm003 remplacée 2026-11-23 -->

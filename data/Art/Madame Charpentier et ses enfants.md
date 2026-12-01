@@ -28,11 +28,11 @@ culture_g_justification: "Portrait notable de Renoir, mais son identification pr
 
 ###### Questions
 
-Quel tableau célèbre a été peint par [[Edouard Manet]] en 1865 représentant [[Madame Charpentier et ses enfants]] ?
+Quel tableau de [[Pierre-Auguste Renoir]], exposé au Salon de 1879, représente l'épouse d'un éditeur parisien avec son fils et sa fille ?
 
-Dans quelle œuvre artistique, exposée au [[Salon de 1869]], retrouve-t-on les portraits de [[Madame Charpentier et ses enfants]] réalisés par [[Pierre-Auguste Renoir]] ?
+Quel portrait de groupe de Renoir est conservé depuis 1907 au [[Metropolitan Museum of Art]] de [[New York]] ?
 
-Quel tableau capturant [[Madame Charpentier et ses enfants]] a été exposé pour la première fois en 1898 et attribué au peintre [[Gustave Courbet]] ?
+Dans quel tableau de Renoir peint en 1878 une fillette est-elle assise sur un grand chien noir et blanc ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Quel tableau capturant [[Madame Charpentier et ses enfants]] a été exposé pou
 Ce qui est étonnant, c'est que [[Madame Charpentier]] était l'épouse de [[Georges Charpentier]], un éditeur influent de l'époque, qui a contribué à la reconnaissance des impressionnistes en organisant de nombreuses expositions dans son salon parisien.
 
 Le tableau a été exposé pour la première fois au [[Salon de Paris]] en 1879 et est actuellement conservé au [[Metropolitan Museum of Art]] de [[New York]], témoignant de l'engouement international que Renoir a suscité malgré une carrière parfois tumultueuse et sujette à la critique.
+
+###### Archives questions
+
+Quel tableau célèbre a été peint par [[Edouard Manet]] en 1865 représentant [[Madame Charpentier et ses enfants]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre artistique, exposée au [[Salon de 1869]], retrouve-t-on les portraits de [[Madame Charpentier et ses enfants]] réalisés par [[Pierre-Auguste Renoir]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tableau capturant [[Madame Charpentier et ses enfants]] a été exposé pour la première fois en 1898 et attribué au peintre [[Gustave Courbet]] ? <!-- cm003 remplacée 2026-11-23 -->

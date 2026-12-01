@@ -28,7 +28,7 @@ culture_g_justification: "Louis XIII est fréquemment associé à Richelieu, la 
 
 ###### Questions
 
-En quelle année [[Louis XIII]] a-t-il fondé la [[Manufacture des Gobelins]], célèbre pour ses tapisseries ?
+Quel roi de France a épousé en 1615 [[Anne d'Autriche]] ?
 
 Quel roi de France a été couronné à l'âge de 9 ans, après la mort de son père [[Henri IV]] en 1610 ?
 
@@ -43,3 +43,7 @@ Il est connu pour avoir consolidé le pouvoir royal en collaborant étroitement 
 Peu connu, [[Louis XIII]] a été un compositeur talentueux et a même écrit quelques pièces de musique, ce qui fait de lui le seul roi de France ayant composé de la musique. 
 
 Décédé en 1643, [[Louis XIII]] a laissé le trône à son jeune fils, [[Louis XIV]], qui deviendra l'un des monarques les plus emblématiques de France.
+
+###### Archives questions
+
+En quelle année [[Louis XIII]] a-t-il fondé la [[Manufacture des Gobelins]], célèbre pour ses tapisseries ? <!-- cm003 remplacée 2026-11-23 -->

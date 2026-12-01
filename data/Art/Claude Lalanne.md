@@ -28,13 +28,11 @@ culture_g_justification: "Claude Lalanne reste une artiste de niche, principalem
 
 ###### Questions
 
-Dans quelle année l'artiste [[Claude Lalanne]] a-t-elle conçu la célèbre [[chaise Crocodile]], une pièce iconique de mobilier alliant art et fonctionnalité ?
+Quelle sculptrice utilisait la galvanoplastie pour transformer en métal de vraies feuilles et branches ?
 
-A quel sculptrice française, disparue en 2019 et auteure de "L'Homme à la tête de chou", à qui on doit aussi un bronze intitulé "Guépard, tête droite" ?
+Quelle sculptrice française, morte en 2019, est l'auteure de « L'Homme à tête de chou », qui illustre l'album de [[Serge Gainsbourg]] (1976) ?
 
-Quelle artiste a collaboré avec son époux [[François-Xavier Lalanne]] pour créer des œuvres emblématiques de l'art surréaliste en 1964, combinant éléments animaliers et végétaux ?
-
-Quel membre du couple [[Les Lalanne]] a contribué à la réalisation de bijoux en bronze doré pour la maison de couture [[Yves Saint Laurent]] en 1969 ?
+Quelle sculptrice a moulé en 1969 pour [[Yves Saint Laurent]] des bustes en bronze doré pris sur le corps du mannequin Veruschka ?
 
 ###### Description
 
@@ -45,3 +43,13 @@ Avec son mari [[François-Xavier Lalanne]], elle a formé le duo [[Les Lalanne]]
 Fait étonnant, en 2009, leur œuvre commune "Le Lapin de Victoire", créée par [[Claude Lalanne]] pour le designer de mode [[Christian Dior]], a été vendue aux enchères chez [[Christie's]] pour plus de 1,5 million d'euros, un prix record pour une sculpture des [[Lalanne]]. 
 
 Elle a également enseigné à l'[[École des beaux-arts de Paris]], influençant de nombreuses générations d'artistes avec son style inimitable qui intègre éléments animaux et végétaux avec une grande originalité.
+
+###### Archives questions
+
+Dans quelle année l'artiste [[Claude Lalanne]] a-t-elle conçu la célèbre [[chaise Crocodile]], une pièce iconique de mobilier alliant art et fonctionnalité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle artiste a collaboré avec son époux [[François-Xavier Lalanne]] pour créer des œuvres emblématiques de l'art surréaliste en 1964, combinant éléments animaliers et végétaux ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel membre du couple [[Les Lalanne]] a contribué à la réalisation de bijoux en bronze doré pour la maison de couture [[Yves Saint Laurent]] en 1969 ? <!-- cm003 remplacée 2026-11-23 -->
+
+A quel sculptrice française, disparue en 2019 et auteure de "L'Homme à la tête de chou", à qui on doit aussi un bronze intitulé "Guépard, tête droite" ? <!-- cm003 remplacée 2026-11-23 -->

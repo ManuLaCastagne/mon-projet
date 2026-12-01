@@ -30,11 +30,11 @@ culture_g_justification: "Ensemble incontournable de Monet, particulièrement re
 
 ###### Questions
 
-En quelle année [[Claude Monet]] a-t-il commencé à peindre la série de tableaux connue sous le nom de [[Les Nymphéas]] dans son jardin de [[Giverny]] ?
+Quelle série de [[Claude Monet]], peinte d'après le bassin de son jardin de [[Giverny]], compte environ 250 toiles ?
 
-Quel ensemble de peintures monumentales, exposé en 1927 à [[L'Orangerie]] à [[Paris]], est représentatif du mouvement [[impressionniste]] tardif et a été créé par [[Claude Monet]] ?
+Quel ensemble de [[Claude Monet]], promis à l'État au lendemain de l'armistice de 1918, a été installé en 1927 à l'[[Orangerie]] des Tuileries ?
 
-Dans quelle œuvre, exposée aux [[Musées de l'Orangerie]], [[Claude Monet]] a-t-il exploré les effets changeants de la lumière et des reflets sur un étang de nénuphars entre 1897 et 1926 ?
+Sur quelle série de toiles [[Claude Monet]] a-t-il travaillé jusqu'à sa mort en 1926, malgré une cataracte qui altérait sa vision des couleurs ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ L'œuvre monumentale, réalisée entre 1914 et 1926, capture la beauté de l'ét
 Fait surprenant, les dimensions totales des huit panneaux dépassent 90 mètres de long, formant un ensemble panoramique immersif sans précédent à l'époque. 
 
 Initialement, [[Monet]] avait envisagé d'offrir cette œuvre au peuple français pour célébrer l'armistice de 1918, ce qui en fait un symbole de paix et d'espoir, souvent méconnu.
+
+###### Archives questions
+
+En quelle année [[Claude Monet]] a-t-il commencé à peindre la série de tableaux connue sous le nom de [[Les Nymphéas]] dans son jardin de [[Giverny]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ensemble de peintures monumentales, exposé en 1927 à [[L'Orangerie]] à [[Paris]], est représentatif du mouvement [[impressionniste]] tardif et a été créé par [[Claude Monet]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre, exposée aux [[Musées de l'Orangerie]], [[Claude Monet]] a-t-il exploré les effets changeants de la lumière et des reflets sur un étang de nénuphars entre 1897 et 1926 ? <!-- cm003 remplacée 2026-11-23 -->

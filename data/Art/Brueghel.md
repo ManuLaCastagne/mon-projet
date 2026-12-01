@@ -26,13 +26,13 @@ culture_g_justification: "Pieter Brueghel l’Ancien est une figure majeure de l
 
 ###### Questions
 
-A quel peintre flamand du XVe siècle doit-on le tableau "[[Les Chasseurs dans la neige]]"?
+À quel peintre flamand du XVIe siècle doit-on « [[Les Chasseurs dans la neige]] », peint en 1565 ?
 
 En 1568, quel peintre flamand représente des paysans attablés dans la toile "[[Repas de noces]]"?
 
-Quel artiste est à l'origine du chef-d'œuvre iconique intitulé "[[La Chute d'Icare]]", peint vers 1560, bien que souvent attribué à tort à Pieter Brueghel le Jeune ?
+Quel peintre flamand a représenté en 1559 une centaine d'expressions populaires dans « [[Les Proverbes flamands]] » ?
 
-Quel peintre flamand, connu pour ses œuvres telles que "[[La Tour de Babel (peinture)]]" réalisée en 1563, est reconnu pour son influence durable sur l'art [[baroque]] et moderne ?
+Quel peintre flamand a représenté en 1563 « [[La Tour de Babel (peinture)|La Tour de Babel]] », conservée au [[Kunsthistorisches Museum]] de [[Vienne]] ?
 
 ###### Description
 
@@ -43,3 +43,11 @@ En plus de ses scènes paysannes vibrantes, un fait étonnant est que [[Pieter B
 Son fils, [[Pieter Brueghel le Jeune]], né en 1564 et mort en 1638, a quant à lui souvent copié les œuvres de son père, contribuant ainsi à la diffusion des thèmes brueghéliens. 
 
 Un autre membre remarquable de la famille, [[Jan Brueghel l'Ancien]], né en 1568 et décédé en 1625, a gagné le surnom de "Brueghel de Velours" en raison de la finesse et de la douceur de sa technique picturale, notamment dans le domaine des paysages et des natures mortes.
+
+###### Archives questions
+
+Quel artiste est à l'origine du chef-d'œuvre iconique intitulé "[[La Chute d'Icare]]", peint vers 1560, bien que souvent attribué à tort à Pieter Brueghel le Jeune ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre flamand, connu pour ses œuvres telles que "[[La Tour de Babel (peinture)]]" réalisée en 1563, est reconnu pour son influence durable sur l'art [[baroque]] et moderne ? <!-- cm003 remplacée 2026-11-23 -->
+
+A quel peintre flamand du XVe siècle doit-on le tableau "[[Les Chasseurs dans la neige]]"? <!-- cm003 remplacée 2026-11-23 -->

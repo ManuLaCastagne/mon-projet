@@ -25,13 +25,13 @@ culture_g_justification: "Dynastie utile pour comprendre les monarchies britanni
 
 ###### Questions
 
-A quelle dynastie écossaise Charles II d'Espagne appartenait-il, s'alliant avec la France au XVIIe siècle ?
+Quelle dynastie a perdu le trône d'Angleterre lors de la [[Glorieuse Révolution]] de 1688, avec la fuite de Jacques II ?
 
 Quel est le nom de la dynastie écossaise qui a pris le pouvoir en [[Angleterre]] en [[1603]] après la mort de [[Elisabeth Ire]] ?
 
-Quel est le prénom de [[Marie Stuart]], la reine d'[[Écosse]], qui fut emprisonnée par [[Élisabeth Ire d'Angleterre]] pendant 19 ans avant d'être exécutée en [[1587]] ?
+Quelle maison royale a fourni ses souverains à l'[[Écosse]] à partir de Robert II, en 1371 ?
 
-Quel est le nom de la lignée qui a inclus le roi [[Charles II (roi d'Angleterre)]], connu pour sa restauration de la monarchie en [[1660]] après l'interrègne de [[Cromwell]] ?
+À quelle dynastie appartenait [[Charles II (roi d'Angleterre)|Charles II]], rétabli sur le trône d'Angleterre en 1660 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Un fait peu connu est que [[Marie Stuart]], aussi connue sous le nom de [[Marie 
 Les [[Stuart]] ont été les premiers à conceptualiser un projet d'union politique complète entre l'Angleterre et l'Écosse, un projet qui ne verra cependant le jour qu'en 1707, bien après leur chute.
 
 Le règne des [[Stuart]] prit fin avec la Glorieuse Révolution de 1688, lorsque [[Jacques II et VII]] fut déposé, laissant la place à [[Guillaume III d'Orange]] et [[Marie II]], qui instaurèrent une monarchie constitutionnelle.
+
+###### Archives questions
+
+Quel est le prénom de [[Marie Stuart]], la reine d'[[Écosse]], qui fut emprisonnée par [[Élisabeth Ire d'Angleterre]] pendant 19 ans avant d'être exécutée en [[1587]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la lignée qui a inclus le roi [[Charles II (roi d'Angleterre)]], connu pour sa restauration de la monarchie en [[1660]] après l'interrègne de [[Cromwell]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+A quelle dynastie écossaise Charles II d'Espagne appartenait-il, s'alliant avec la France au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

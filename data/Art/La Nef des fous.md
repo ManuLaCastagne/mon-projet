@@ -30,11 +30,9 @@ culture_g_justification: "L’ouvrage de Sebastian Brant est une référence sat
 
 ###### Questions
 
-Quel célèbre ouvrage satirique publié en 1494 par [[Sebastian Brant]] critique les travers de la société à travers une allégorie maritime, intitulé [[La Nef des fous]] ?
+Quel ouvrage satirique de [[Sebastian Brant]], publié à [[Bâle]] en 1494, embarque une centaine de fous vers le pays de Narragonie ?
 
-Quel tableau célèbre, peint par [[Hieronymus Bosch]] entre 1490 et 1500, illustre une allégorie du monde dans un style à la fois tragique et comique, et porte le même nom que son inspiration littéraire, [[La Nef des fous]] ?
-
-Quel opéra du XXe siècle, inspiré d'une œuvre littéraire et d'un célèbre tableau, a été composé par [[Jean-Pierre Ponnelle]] avec un livret de [[Edgar Varèse]] sous le titre [[La Nef des fous]] ?
+Quel tableau de [[Hieronymus Bosch]], conservé au [[musée du Louvre]], montre des moines et des paysans attablés dans une barque ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Ce texte satirique, qui se présente sous la forme d'un poème allégorique, cri
 Fait étonnant, l'œuvre a été traduite en plusieurs langues immédiatement après sa publication, dont une célèbre version en anglais par [[Alexander Barclay]] en 1509, ce qui en a fait l'un des premiers best-sellers européens. 
 
 L'influence de "La Nef des fous" est telle qu'elle a même inspiré des peintures, notamment celle de [[Hieronymus Bosch]], bien que certains chercheurs débattent encore sur l'attribution exacte de cette œuvre artistique.
+
+###### Archives questions
+
+Quel célèbre ouvrage satirique publié en 1494 par [[Sebastian Brant]] critique les travers de la société à travers une allégorie maritime, intitulé [[La Nef des fous]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tableau célèbre, peint par [[Hieronymus Bosch]] entre 1490 et 1500, illustre une allégorie du monde dans un style à la fois tragique et comique, et porte le même nom que son inspiration littéraire, [[La Nef des fous]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel opéra du XXe siècle, inspiré d'une œuvre littéraire et d'un célèbre tableau, a été composé par [[Jean-Pierre Ponnelle]] avec un livret de [[Edgar Varèse]] sous le titre [[La Nef des fous]] ? <!-- cm003 archivée 2026-11-23 -->

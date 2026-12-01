@@ -27,11 +27,9 @@ culture_g_justification: "Expression latine classique associée au sac de Rome, 
 
 ###### Questions
 
-Quelle célèbre expression en latin aurait été prononcée par le chef gaulois [[Brennus]] en [[390 av. J.-C.]] alors qu'il envahissait [[Rome]] et imposait une lourde rançon aux Romains ?
+Quelle expression, « Vae victis » en latin, aurait été lancée par [[Brennus]] en jetant son épée dans la balance de la rançon romaine ?
 
-Quel événement historique, impliquant les [[Gaulois]] et les Romains, est à l'origine de l'expression symbolisant l'absence de pitié pour les vaincus, employée par [[Brennus]] après le sac de [[Rome]] ?
-
-Quel chef gaulois légendaire a utilisé l'expression « [[Malheur aux vaincus]] » pour signifier la domination après avoir défait les forces romaines en [[390 av. J.-C.]] pendant le célèbre sac de [[Rome]] ?
+Quelle expression proverbiale signifie que le vaincu doit subir sans recours la loi du vainqueur ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Un fait étonnant peu connu est que, pendant le pesage de l'or, Brennos ajouta s
 Cette expression est devenue un symbole de l'implacabilité du vainqueur sur le vaincu, figurant dans de nombreux récits historiques et œuvres littéraires à travers les siècles. 
 
 La prise de Rome par les Gaulois en 390 av. J.-C. demeure un événement marquant, souvent testé dans des quiz pour son importance dans l'histoire de l'Antiquité et pour l'origine culturelle de l'expression.
+
+###### Archives questions
+
+Quel chef gaulois légendaire a utilisé l'expression « [[Malheur aux vaincus]] » pour signifier la domination après avoir défait les forces romaines en [[390 av. J.-C.]] pendant le célèbre sac de [[Rome]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel événement historique, impliquant les [[Gaulois]] et les Romains, est à l'origine de l'expression symbolisant l'absence de pitié pour les vaincus, employée par [[Brennus]] après le sac de [[Rome]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle célèbre expression en latin aurait été prononcée par le chef gaulois [[Brennus]] en [[390 av. J.-C.]] alors qu'il envahissait [[Rome]] et imposait une lourde rançon aux Romains ? <!-- cm003 remplacée 2026-11-23 -->

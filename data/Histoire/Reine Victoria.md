@@ -27,14 +27,20 @@ culture_g_justification: "Monarque centrale de l’histoire britannique et de l�
 
 ###### Questions
 
-Quelle [[reine britannique]] a été la première monarque à recevoir une locomotive en cadeau en 1856 ?
+Quelle reine britannique a pris en 1876 le titre d'impératrice des Indes ?
 
-Quel [[roman]] de [[Knud Johan Victor Rasmussen]], publié en 1947, a été inspiré par l'ère de [[Reine Victoria]] car il explore les expéditions inuit et leur rencontre avec le monde occidental ?
-
-Qui est la première monarque à avoir utilisé le télégraphe pour annoncer la victoire d'une bataille en 1839 ?
+Quelle reine a épousé en 1840 son cousin [[Albert de Saxe-Cobourg-Gotha]] ?
 
 Qui figure sur le tout premier [[timbre-poste]] nommé "[[Penny Black]]" émis en 1840 ?
 
 ###### Description
 
 [[Reine Victoria]], reine du [[Royaume-Uni]], a régné de 1837 à 1901, marquant la période connue sous le nom d'ère victorienne. Son mariage avec le prince [[Albert]] de Saxe-Cobourg-Gotha en 1840 fut une union exemplaire qui influença fortement la politique, la culture et l'industrie de la Grande-Bretagne. Elle est devenue la première souveraine britannique à résider au [[Palais de Buckingham]], en faisant sa résidence officielle en 1837. Après la mort prématurée d'Albert en 1861, Victoria s'est retirée de la vie publique pendant une période de deuil prolongée, mais a finalement restauré son image tout en devenant un symbole majeur de l'Empire britannique en pleine expansion.
+
+###### Archives questions
+
+Quel [[roman]] de [[Knud Johan Victor Rasmussen]], publié en 1947, a été inspiré par l'ère de [[Reine Victoria]] car il explore les expéditions inuit et leur rencontre avec le monde occidental ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle [[reine britannique]] a été la première monarque à recevoir une locomotive en cadeau en 1856 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est la première monarque à avoir utilisé le télégraphe pour annoncer la victoire d'une bataille en 1839 ? <!-- cm003 remplacée 2026-11-23 -->

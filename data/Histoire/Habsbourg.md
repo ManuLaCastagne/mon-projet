@@ -25,9 +25,9 @@ culture_g_justification: "Dynastie majeure de l'Europe, les Habsbourg relient Sa
 
 ###### Questions
 
-Durant quelle année la [[dynastie des Habsbourg]] a-t-elle pris fin avec la chute de l'empire d'[[Autriche-Hongrie]] à la suite de la Première Guerre mondiale ?
+Quelle dynastie a régné sur l'[[Autriche-Hongrie]] jusqu'en 1918 ?
 
-Quel est le nom de la famille royale qui, grâce à la célèbre stratégie matrimoniale de Maximilien Ier, a régné sur une vaste partie de l'[[Europe]] à partir du [[XVIe siècle]] ?
+Quelle maison doit son expansion à la devise « Que d'autres fassent la guerre ; toi, heureuse Autriche, marie-toi » ?
 
 Dans quelle famille est née [[Marie-Antoinette]], l'épouse de [[Louis XVI]] de France, exécutée en [[1793]] pendant la [[Révolution française]] ?
 
@@ -40,3 +40,9 @@ Un fait étonnant concernant cette famille est que l'union matrimoniale entre [[
 Un des records historiques des [[Habsbourg]] est qu'ils ont vu deux membres de leur famille élever l'unité européenne à son apogée par le trône d'Espagne avec [[Charles Quint]] en 1519, qui fut également empereur du [[Saint-Empire Romain Germanique]], marquant ainsi le seul et unique empire regroupant le vieux continent européen et le [[Nouveau Monde]]. 
 
 Détail souvent méconnu, c'est grâce à la déclaration de la [[Pragmatique Sanction]] en 1713 par [[Charles VI (empereur du Saint-Empire)]], que sa fille, [[Marie-Thérèse d'Autriche]], put hériter du trône, devenant ainsi la seule femme à avoir gouverné les terres héréditaires de la maison des Habsbourg au XVIIIᵉ siècle.
+
+###### Archives questions
+
+Durant quelle année la [[dynastie des Habsbourg]] a-t-elle pris fin avec la chute de l'empire d'[[Autriche-Hongrie]] à la suite de la Première Guerre mondiale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la famille royale qui, grâce à la célèbre stratégie matrimoniale de Maximilien Ier, a régné sur une vaste partie de l'[[Europe]] à partir du [[XVIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

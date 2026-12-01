@@ -30,11 +30,11 @@ culture_g_justification: "Noureev est une icône mondiale de la danse, utile pou
 
 ###### Questions
 
-Dans quelle ville [[Rudolf Noureev]] a-t-il demandé l'asile politique en France en 1961?
+Quel danseur soviétique a demandé l'asile à la France le 16 juin 1961, à l'aéroport du [[Bourget]] ?
 
 Quel célèbre danseur a été directeur du [[Ballet de l'Opéra de Paris]] de 1983 à 1989?
 
-Quel danseur et chorégraphe a eu son île des [[Îles Lérins]] achetée par le gouvernement français pour en faire un musée après son décès en 1993?
+Quel danseur et chorégraphe, mort en 1993, est enterré au cimetière russe de [[Sainte-Geneviève-des-Bois]] ?
 
 ###### Description
 
@@ -45,3 +45,9 @@ En 1961, alors qu'il est en tournée à [[Paris]] avec le [[Kirov Ballet]], il f
 Un fait étonnant à propos de [[Noureev]] est qu'il a été le premier homme à recevoir le titre de [[danseur étoile]] de l'[[Opéra de Paris]] en 1983, une reconnaissance prestigieuse habituellement réservée aux danseuses.
 
 Il a également laissé une empreinte durable en tant que chorégraphe, prenant la direction du [[Ballet de l'Opéra de Paris]] de 1983 jusqu'à 1989, période durant laquelle il a revisité de nombreux ballets classiques avec une approche moderne.
+
+###### Archives questions
+
+Dans quelle ville [[Rudolf Noureev]] a-t-il demandé l'asile politique en France en 1961? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel danseur et chorégraphe a eu son île des [[Îles Lérins]] achetée par le gouvernement français pour en faire un musée après son décès en 1993? <!-- cm003 remplacée 2026-11-23 -->

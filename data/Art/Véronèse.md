@@ -30,14 +30,22 @@ culture_g_justification: "Grand peintre de la Renaissance vénitienne, utile pou
 
 ###### Questions
 
-Quel peintre de la Renaissance, né en 1528, a défié l'[[Inquisition]] en défendant sa liberté artistique concernant son tableau "Le Repas chez Lévi" ?
+Quel peintre, convoqué par l'[[Inquisition]] en 1573, a rebaptisé sa « Cène » en « Le Repas chez Lévi » ?
 
-Quel artiste, connu sous le nom de [[Véronèse]], fut accusé d'hérésie par l'Église pour avoir inclus des personnages jugés inappropriés dans une "Dernière Cène" en 1573 ?
+Quel peintre a décoré de fresques la villa Barbaro de [[Maser]], construite par [[Andrea Palladio]] ?
 
-Quel membre de l'[[École vénitienne]], célèbre pour ses compositions monumentales et son utilisation du couleur, a décoré la salle du Conseil des [[Dix]] au [[Palais des Doges]] à [[Venise]] dans les années 1570 ?
+Quel peintre vénitien a décoré dès 1553 les plafonds de la salle du Conseil des Dix, au [[palais des Doges]] ?
 
 ###### Description
 
 [[Paolo Caliari]], connu sous le nom de [[Véronèse]], est un peintre italien de la Renaissance, célèbre pour ses œuvres grandioses et ses compositions riches en couleur. Né en 1528 à [[Vérone]], Véronèse est principalement reconnu pour ses peintures religieuses et mythologiques, notamment son imposante toile « Les Noces de Cana », réalisée en 1563, qui est l'un des plus grands tableaux exposés au [[Louvre]].
 
 Un fait étonnant est que sa fresque « L'Allégorie de la Bataille de Lépante », créée en 1573 pour le Palais des Doges, mesure près de 10 mètres de large. [[Véronèse]] a été convoqué par l'Inquisition en raison des libertés qu'il a prises dans la représentation de scènes bibliques, mais il a évité la censure en changeant simplement le titre de l'une de ses œuvres contestées.
+
+###### Archives questions
+
+Quel artiste, connu sous le nom de [[Véronèse]], fut accusé d'hérésie par l'Église pour avoir inclus des personnages jugés inappropriés dans une "Dernière Cène" en 1573 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de l'[[École vénitienne]], célèbre pour ses compositions monumentales et son utilisation du couleur, a décoré la salle du Conseil des [[Dix]] au [[Palais des Doges]] à [[Venise]] dans les années 1570 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre de la Renaissance, né en 1528, a défié l'[[Inquisition]] en défendant sa liberté artistique concernant son tableau "Le Repas chez Lévi" ? <!-- cm003 remplacée 2026-11-23 -->

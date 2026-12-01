@@ -30,11 +30,9 @@ culture_g_justification: "Raoul Dufy est un artiste français classique, utile p
 
 ###### Questions
 
-En quelle année [[Raoul Dufy]] a-t-il remporté le grand prix de peinture de la Biennale de [[Venise]] ?
+Quel peintre a reçu le grand prix de peinture de la [[Biennale de Venise]] en 1952 ?
 
-Quel artiste a réalisé les illustrations pour l'édition de luxe du poème dramatique "[[Lysistrata]]" d'[[Aristophane]] publiée en 1934 ?
-
-En 1912, quel peintre a débuté les travaux de décoration pour l'[[Electricity Fairy Pavilion]] à l’[[Exposition internationale des Arts et Techniques de Paris]] de 1937 ?
+Quel peintre a réalisé « [[La Fée Électricité]] » pour le pavillon de l'Électricité de l'[[Exposition internationale de 1937]] ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Il a étudié à l’École nationale supérieure des beaux-arts de [[Paris]] et
 En 1937, [[Raoul Dufy]] a réalisé l'une des plus grandes œuvres murales jamais créées pour l’Exposition universelle de Paris, intitulée "La Fée Électricité", mesurant plus de 600 mètres carrés. 
 
 Fait intéressant et relativement méconnu, [[Dufy]] a également été un innovateur dans le domaine des textiles, ayant collaboré avec le couturier [[Paul Poiret]] pour créer des motifs textile audacieux qui ont marqué l'industrie de la mode de cette époque.
+
+###### Archives questions
+
+En quelle année [[Raoul Dufy]] a-t-il remporté le grand prix de peinture de la Biennale de [[Venise]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a réalisé les illustrations pour l'édition de luxe du poème dramatique "[[Lysistrata]]" d'[[Aristophane]] publiée en 1934 ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1912, quel peintre a débuté les travaux de décoration pour l'[[Electricity Fairy Pavilion]] à l’[[Exposition internationale des Arts et Techniques de Paris]] de 1937 ? <!-- cm003 remplacée 2026-11-23 -->

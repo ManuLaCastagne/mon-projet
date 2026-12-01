@@ -26,9 +26,13 @@ culture_g_justification: "Personnalité de téléréalité à notoriété limit�
 
 ###### Questions
 
-Dans quelle émission de télé-réalité française, diffusée en 2015, Milla Jasmine a-t-elle fait sa première apparition remarquée ?
+Quelle candidate de téléréalité a participé en 2016 à la huitième saison des [[Les Anges de la téléréalité|Anges de la téléréalité]], tournée à Miami ?
 ###### Description
 
 [[Milla Jasmine]] est une personnalité de la téléréalité française, née le 1er juin 1989 à [[Versailles]]. 
 
 Elle s'est fait connaître grâce à sa participation à l'émission "[[Les Princes de l'Amour]]" en 2015, avant de rejoindre la célèbre émission "[[Les Marseillais]]". 
+
+###### Archives questions
+
+Dans quelle émission de télé-réalité française, diffusée en 2015, Milla Jasmine a-t-elle fait sa première apparition remarquée ? <!-- cm003 remplacée 2026-11-23 -->

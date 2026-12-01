@@ -27,9 +27,9 @@ culture_g_justification: "Figure emblématique du Far West et du spectacle popul
 
 ###### Questions
 
-Quel célèbre personnage a monté un spectacle intitulé "[[Buffalo Bill's Wild West]]" en [[1883]] qui présentait des scènes de la conquête de l'Ouest américain ? <!-- score: 10 -->
+Quel showman a lancé en 1883 un spectacle itinérant sur la conquête de l'Ouest, présenté à Paris en 1889 ?
 
-Quel nom portait le célèbre chasseur de bisons devenu showman qui a reçu la [[Médaille d'Honneur du Congrès]] en [[1872]] pour sa bravoure en tant qu'éclaireur pour l'armée américaine ?
+Quel éclaireur de l'armée américaine, devenu showman, a reçu la [[Médaille d'Honneur du Congrès]] en 1872 ?
 
 Quel aventurier américain, dont le véritable nom était [[William Frederick Cody]], est devenu une légende vivante du Far West à la fin du [[XIXe siècle]] grâce à ses exploits et à ses spectacles ?
 
@@ -42,3 +42,9 @@ Fameux pour ses spectacles itinérants avec le "Buffalo Bill's Wild West", il a 
 Un fait étonnant peu connu est que [[Buffalo Bill]] a été élu en 1872 à la législature du Nebraska, devenant ainsi l'une des rares figures emblématiques de l'Ouest américain à avoir également une carrière politique. 
 
 Son spectacle a même été présenté à [[Paris]] durant l'[[Exposition Universelle]] de 1889, marquant la première grande introduction de la culture western américaine en [[Europe]].
+
+###### Archives questions
+
+Quel célèbre personnage a monté un spectacle intitulé "[[Buffalo Bill's Wild West]]" en [[1883]] qui présentait des scènes de la conquête de l'Ouest américain ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel nom portait le célèbre chasseur de bisons devenu showman qui a reçu la [[Médaille d'Honneur du Congrès]] en [[1872]] pour sa bravoure en tant qu'éclaireur pour l'armée américaine ? <!-- cm003 remplacée 2026-11-23 -->

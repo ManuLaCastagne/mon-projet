@@ -27,11 +27,11 @@ culture_g_justification: "Mouvement religieux associé au pacifisme, à la Penns
 
 ###### Questions
 
-Dans quel mouvement religieux, fondé par [[George Fox]] en [[Angleterre]] en [[1652]], les membres, connus pour leur engagement envers la paix et l'égalité, sont-ils appelés [[Quakers]] ?
+Quel mouvement religieux, fondé par [[George Fox]] en [[Angleterre]] vers 1650, se nomme officiellement Société religieuse des Amis ?
 
-Quel groupe religieux, les [[Quakers]], a fondé la ville de [[Philadelphia]] en [[1682]], devenant l'une des premières colonies à promouvoir la liberté religieuse aux [[États-Unis d'Amérique]] ?
+À quel mouvement religieux appartenait [[William Penn]], qui obtint en 1681 la charte de la [[Pennsylvanie]] pour y accueillir ses coreligionnaires ?
 
-Quel groupe religieux pacifiste, les [[Quakers]], a reçu le prix [[Nobel de la paix]] en [[1947]] en reconnaissance de leur aide humanitaire pendant et après la [[Seconde Guerre mondiale]] ?
+Quel mouvement religieux a vu deux de ses comités d'entraide, l'un britannique et l'autre américain, recevoir le [[Nobel de la paix|prix Nobel de la paix]] en 1947 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ En 1681, [[William Penn]], un quaker notoire, fonda la colonie de [[Pennsylvanie
 Un fait étonnant est que les quakers ont joué un rôle pionnier dans l'abolition de l'esclavage ; ils étaient parmi les premiers mouvements religieux à condamner publiquement l'esclavage dès 1688, un acte important qui peut être considéré comme le point de départ du mouvement abolitionniste. 
 
 Le nombre de quakers à travers le monde aujourd'hui est relativement réduit par rapport à d'autres mouvements religieux, avoisinant 400 000 membres, ce qui est impressionnant compte tenu de leur influence historique disproportionnée dans le domaine des droits humains et sociaux.
+
+###### Archives questions
+
+Dans quel mouvement religieux, fondé par [[George Fox]] en [[Angleterre]] en [[1652]], les membres, connus pour leur engagement envers la paix et l'égalité, sont-ils appelés [[Quakers]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe religieux, les [[Quakers]], a fondé la ville de [[Philadelphia]] en [[1682]], devenant l'une des premières colonies à promouvoir la liberté religieuse aux [[États-Unis d'Amérique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe religieux pacifiste, les [[Quakers]], a reçu le prix [[Nobel de la paix]] en [[1947]] en reconnaissance de leur aide humanitaire pendant et après la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

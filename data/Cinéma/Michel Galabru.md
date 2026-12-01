@@ -32,7 +32,7 @@ culture_g_justification: "Acteur très populaire en France, mémorable par Les G
 
 Quel acteur a remporté le César du meilleur acteur en 1977 pour son rôle dans le film [[Le Juge et l'Assassin]] ?
 
-Quel membre de la troupe du [[Théâtre National Populaire]] sous la direction de [[Jean Vilar]] de 1950 à 1963 a joué le rôle du [[Français]] dans le film mythique [[La Cage aux Folles]] sorti en 1978 ?
+Quel membre de la troupe du [[Théâtre national populaire]] sous la direction de [[Jean Vilar]] de 1950 à 1963 a joué le rôle du [[Français]] dans le film mythique [[La Cage aux Folles]] sorti en 1978 ?
 
 Quel acteur français, célèbre pour avoir incarné le personnage de [[l'adjudant Gerber]] dans la série de films des [[Gendarmes de Saint-Tropez]], a également participé à plus de [[250 films]] dans sa carrière ?
 

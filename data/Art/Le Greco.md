@@ -25,11 +25,11 @@ culture_g_justification: "Grand peintre de la Renaissance, utile pour les questi
 
 ###### Questions
 
-Dans quelle ville d'[[Espagne]], l'artiste [[Le Greco]] a-t-il principalement développé son style et réalisé ses œuvres majeures après 1577 ?
+Quel peintre installé à [[Tolède]] à partir de 1577 a peint « [[L'Enterrement du comte d'Orgaz]] » ?
 
-Quel peintre, né en 1541 sur l'île de [[Crète]], a été reconnu pour son style maniériste avec des couleurs vives et des figures élancées ?
+Quel peintre, né en 1541 en [[Crète]], s'est formé à [[Venise]] puis à [[Rome]] avant de s'installer en Espagne ?
 
-Qui est l'artiste dont le nom véritable était [[Domínikos Theotokópoulos]], mais qui est aujourd'hui mieux connu sous le pseudonyme de [[Le Greco]] ?
+Sous quel surnom est connu le peintre [[Domínikos Theotokópoulos]] ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Bien qu'il ait passé une grande partie de sa carrière en [[Espagne]], c'est à
 Un fait étonnant concernant [[Le Greco]] est qu'il a été l'un des premiers artistes européens à être redécouvert et véritablement reconnu des siècles après sa mort, avec un regain d'intérêt majeur au début du XXe siècle, notamment de la part de peintres modernes comme [[Pablo Picasso]]. 
 
 L'année de sa mort, 1614, à [[Toledo]], marque la fin de la vie d'un artiste dont la profondeur spirituelle et les techniques novatrices continuent d'inspirer et d'intriguer le monde de l'art.
+
+###### Archives questions
+
+Dans quelle ville d'[[Espagne]], l'artiste [[Le Greco]] a-t-il principalement développé son style et réalisé ses œuvres majeures après 1577 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'artiste dont le nom véritable était [[Domínikos Theotokópoulos]], mais qui est aujourd'hui mieux connu sous le pseudonyme de [[Le Greco]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre, né en 1541 sur l'île de [[Crète]], a été reconnu pour son style maniériste avec des couleurs vives et des figures élancées ? <!-- cm003 remplacée 2026-11-23 -->

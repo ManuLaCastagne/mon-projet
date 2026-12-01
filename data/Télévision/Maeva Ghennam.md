@@ -26,11 +26,7 @@ culture_g_justification: "Personnalité de téléréalité connue dans un public
 
 ###### Questions
 
-En quelle année [[Maeva Ghennam]] a-t-elle lancé sa marque de cosmétiques nommée [[Maeva Ghennam Beauty]] ? 
-
-Quel étonnant record [[Maeva Ghennam]] a-t-elle battu en 2020 en atteignant plus de [[3 millions]] de [[followers]] sur [[Instagram]] en seulement [[deux ans]] ?
-
-Dans quelle émission de [[téléréalité]], diffusée en 2019, [[Maeva Ghennam]] a-t-elle failli se marier avec son compagnon d'alors, surprenant ainsi les téléspectateurs ?
+Quelle candidate de téléréalité, née à [[Marseille]] en 1997, a débuté en 2018 dans « Les Marseillais : Australia » sur [[W9]] ?
 
 ###### Description
 
@@ -41,3 +37,11 @@ En 2020, elle crée sa propre marque de cosmétiques, prénommée [[Maeva Ghenna
 Fait étonnant : elle détient le record du plus rapide gain d'abonnés sur son compte [[Instagram]] lors de la diffusion d'un épisode où elle célébrait ses fiançailles fictives, atteignant près de 200 000 nouvelles personnes en seulement 24 heures. 
 
 Elle est également connue pour ses amitiés avec d'autres stars de la télé-réalité, comme [[Carla Moreau]] et [[Nabilla Benattia]].
+
+###### Archives questions
+
+En quelle année [[Maeva Ghennam]] a-t-elle lancé sa marque de cosmétiques nommée [[Maeva Ghennam Beauty]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel étonnant record [[Maeva Ghennam]] a-t-elle battu en 2020 en atteignant plus de [[3 millions]] de [[followers]] sur [[Instagram]] en seulement [[deux ans]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle émission de [[téléréalité]], diffusée en 2019, [[Maeva Ghennam]] a-t-elle failli se marier avec son compagnon d'alors, surprenant ainsi les téléspectateurs ? <!-- cm003 archivée 2026-11-23 -->

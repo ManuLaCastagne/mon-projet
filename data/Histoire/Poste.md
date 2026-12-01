@@ -27,11 +27,11 @@ culture_g_justification: "Institution familière et historiquement structurante,
 
 ###### Questions
 
-Quel monopole, aboli en France en [[2011]], concernait la distribution du courrier et a duré depuis [[1672]] sous l'égide de [[Louis XIV]] ? 
+Quel service public, affermé sous [[Louis XIV]], a perdu en France le 1er janvier 2011 son dernier monopole sur le courrier ?
 
-Quel service, établi par [[Napoléon Bonaparte]] en [[1802]], a joué un rôle majeur dans l'organisation de l'État en simplifiant les échanges de correspondance à travers la création des bureaux à l'échelle nationale ?
+Quel service, fondé selon la tradition par [[Louis XI]] en 1464, reposait sur un réseau de relais de chevaux ?
 
-Selon une réforme de [[1849]], quel service fut le premier à adopter le [[timbre-poste]] en France, inspiré par le succès du [[Penny Black]] en [[Grande-Bretagne]] ?
+Quel service français a émis le 1er janvier 1849 son premier timbre, à l'effigie de Cérès ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ La naissance de la Poste en France remonte au règne de [[Louis XI]] en [[1464]]
 Un fait étonnant est que l’un des plus anciens bureaux de poste toujours en activité dans le monde se trouve à [[Sanquhar]], en [[Écosse]], ouvert depuis [[1712]] et détient le record du bureau de poste le plus ancien encore en service.
 
 La carte postale a été introduite en France en [[1873]], et les premiers timbres-poste font leur apparition en [[1849]], illustrant la célèbre effigie de [[Cérès]], la déesse romaine de l’agriculture.
+
+###### Archives questions
+
+Selon une réforme de [[1849]], quel service fut le premier à adopter le [[timbre-poste]] en France, inspiré par le succès du [[Penny Black]] en [[Grande-Bretagne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monopole, aboli en France en [[2011]], concernait la distribution du courrier et a duré depuis [[1672]] sous l'égide de [[Louis XIV]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel service, établi par [[Napoléon Bonaparte]] en [[1802]], a joué un rôle majeur dans l'organisation de l'État en simplifiant les échanges de correspondance à travers la création des bureaux à l'échelle nationale ? <!-- cm003 remplacée 2026-11-23 -->

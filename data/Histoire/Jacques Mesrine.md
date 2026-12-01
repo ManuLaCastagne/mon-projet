@@ -27,7 +27,7 @@ culture_g_justification: "Criminel français très médiatisé, retenu pour ses 
 
 ###### Questions
 
-En quelle année [[Jacques Mesrine]] a-t-il été abattu par la [[BRI]] sur le [[boulevard périphérique]] de [[Paris]] ?
+Quel braqueur a été abattu par la police le 2 novembre 1979, porte de Clignancourt, à [[Paris]] ?
 
 Quel célèbre criminel français, surnommé "l'homme aux [[mille visages]]", a publié son [[autobiographie]] en [[1977]] intitulée "L'Instinct de mort" ?
 
@@ -42,3 +42,7 @@ Il est surtout connu pour ses braquages audacieux et ses évasions spectaculaire
 Un fait étonnant à propos de Mesrine est qu'il a réussi à se faire passer pour un journaliste en 1977 afin d'infiltrer une prison enneigée et interviewer lui-même un détenu, ce qui témoigne de son talent exceptionnel pour le déguisement et la tromperie. 
 
 Il a finalement été abattu par la police en 1979 à [[Paris]], mettant fin à une carrière criminelle qui avait dominé les gros titres pendant plus d'une décennie.
+
+###### Archives questions
+
+En quelle année [[Jacques Mesrine]] a-t-il été abattu par la [[BRI]] sur le [[boulevard périphérique]] de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

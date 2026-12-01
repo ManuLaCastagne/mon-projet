@@ -27,7 +27,7 @@ culture_g_justification: "La Palice fournit une référence classique mêlant hi
 
 ###### Questions
 
-Quelle personnalité du Moyen Âge, célèbre pour ses raisonnements de bon sens, est connue pour l'expression "vérité de [[La Palice]]" ? 
+De quel maréchal de France vient l'expression désignant une évidence niaise, née d'une chanson de ses soldats ?
 
 Quel militaire français, ayant servi sous les ordres du [[roi François Ier]], est devenu un personnage humoristique à cause des vers composés après sa mort en 1525 ? 
 
@@ -42,3 +42,7 @@ Il a participé à de nombreuses campagnes militaires sous le règne de [[Louis 
 Un fait étonnant à son sujet est l'origine des "vérités de La Palice" : après sa mort en [[1525]] lors de la bataille de [[Pavie]], un quatrain écrit en son hommage a été mal compris, donnant naissance aux "lapalissades", des vérités évidentes ou tautologiques. 
 
 Il est également intéressant de noter que la devise associée à ses épitaphes est souvent citée en exemple dans les jeux télévisés pour illustrer la nature parfois déroutante de la langue française.
+
+###### Archives questions
+
+Quelle personnalité du Moyen Âge, célèbre pour ses raisonnements de bon sens, est connue pour l'expression "vérité de [[La Palice]]" ? <!-- cm003 remplacée 2026-11-23 -->

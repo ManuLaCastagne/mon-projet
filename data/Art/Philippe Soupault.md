@@ -28,11 +28,9 @@ culture_g_justification: "Soupault est important pour la naissance du surréalis
 
 ###### Questions
 
-Dans quelle ville française [[Philippe Soupault]] a-t-il cofondé le mouvement littéraire [[surréaliste]] avec [[André Breton]] et [[Louis Aragon]] en 1919 ? 
+Quel écrivain a fondé en 1919 la revue « Littérature » avec [[André Breton]] et [[Louis Aragon]] ?
 
-Quel célèbre livre intitulé "Les Champs magnétiques", publié en 1920, est considéré comme le premier ouvrage du mouvement [[surréaliste]] coécrit par [[Philippe Soupault]] et [[André Breton]] ?
-
-Dans quelle émission de radio créée en 1949 par [[Philippe Soupault]] les auditeurs pouvaient-ils écouter des poèmes en direct ?
+Quel poète a écrit avec [[André Breton]] « [[Les Champs magnétiques]] » (1920), premier texte d'écriture automatique ?
 
 ###### Description
 
@@ -43,3 +41,11 @@ En plus de sa contribution littéraire, il est connu pour avoir écrit avec [[An
 Un fait étonnant sur [[Philippe Soupault]], souvent méconnu, est qu'il fut aussi un pionnier de la radio en France, dirigeant la station "Radio-Tunis" dans les années 1930, ce qui lui permit d'explorer des moyens de communication modernes pour l'époque. 
 
 Décédé en 1990, il a laissé derrière lui une œuvre prolifique, influençant plusieurs générations de poètes et écrivains, et reste une figure centrale du surréalisme français.
+
+###### Archives questions
+
+Dans quelle ville française [[Philippe Soupault]] a-t-il cofondé le mouvement littéraire [[surréaliste]] avec [[André Breton]] et [[Louis Aragon]] en 1919 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre livre intitulé "Les Champs magnétiques", publié en 1920, est considéré comme le premier ouvrage du mouvement [[surréaliste]] coécrit par [[Philippe Soupault]] et [[André Breton]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle émission de radio créée en 1949 par [[Philippe Soupault]] les auditeurs pouvaient-ils écouter des poèmes en direct ? <!-- cm003 archivée 2026-11-23 -->

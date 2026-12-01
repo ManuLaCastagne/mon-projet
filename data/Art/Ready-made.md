@@ -30,11 +30,11 @@ culture_g_justification: "Le ready-made est une notion centrale de l’art moder
 
 ###### Questions
 
-Quel artiste français a popularisé le concept de [[Ready-made]] en exposant pour la première fois un urinoir intitulé [[Fountain]] en 1917 ?
+Quel terme désigne un objet manufacturé choisi et signé par l'artiste, comme l'urinoir « [[Fountain]] » présenté en 1917 ?
 
-Quel terme utilisons-nous pour décrire l'œuvre d'art choisie plutôt que créée par l'artiste, introduit par [[Marcel Duchamp]] avec sa pièce intitulée [[Bicycle Wheel]] en 1913 ? <!-- score: 4 -->
+Comment [[Marcel Duchamp]] nomme-t-il à partir de 1915 ses objets tout faits, comme la « [[Bicycle Wheel|Roue de bicyclette]] » de 1913 ?
 
-Dans quel mouvement artistique le concept de [[Ready-made]] a-t-il été intégré aux côtés du [[surréalisme]] et du [[dadaïsme]] au cours du [[XXe siècle]] ?
+Quel type d'œuvre est le « Porte-bouteilles » acheté en 1914 par [[Marcel Duchamp]] au Bazar de l'Hôtel de Ville ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ En 1917, Duchamp provoque un scandale avec son célèbre ready-made "Fountain", 
 Fait étonnant : en 2004, le ready-made "Fountain" a été désigné comme "l'œuvre d'art la plus influente du XXe siècle" par un panel de 500 experts d'art pour la revue britannique "[[The Art Newspaper]]".
 
 Ce concept radical pousse les limites de la définition de l'art et inspire de nombreux mouvements artistiques, dont le dadaïsme et le surréalisme, et continue d'exercer une influence majeure jusqu'à aujourd'hui.
+
+###### Archives questions
+
+Quel artiste français a popularisé le concept de [[Ready-made]] en exposant pour la première fois un urinoir intitulé [[Fountain]] en 1917 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel mouvement artistique le concept de [[Ready-made]] a-t-il été intégré aux côtés du [[surréalisme]] et du [[dadaïsme]] au cours du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel terme utilisons-nous pour décrire l'œuvre d'art choisie plutôt que créée par l'artiste, introduit par [[Marcel Duchamp]] avec sa pièce intitulée [[Bicycle Wheel]] en 1913 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

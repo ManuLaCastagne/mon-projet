@@ -30,11 +30,11 @@ culture_g_justification: "Artiste contemporain français significatif, mais enco
 
 ###### Questions
 
-En quelle année [[Christian Boltanski]] a-t-il présenté son œuvre intitulée [["Les Archives de C. B."]] qui explore la frontière entre réalité et fiction au [[Musée d'Art Moderne de Paris]] ?
+Quel artiste a présenté en 2010 « Personnes », des vêtements entassés saisis par une grue, pour [[Monumenta]] au [[Grand Palais]] ?
 
-Dans quel projet artistique de 1989 [[Christian Boltanski]] a-t-il utilisé des vêtements usagés pour évoquer la mémoire collective et l'absence ?
+Quel artiste a vendu en viager à un collectionneur tasmanien la retransmission vidéo permanente de son atelier ?
 
-Quelle œuvre de [[Christian Boltanski]], installée en 2010 à [[Monumenta]] au [[Grand Palais]], a utilisé des milliers de boîtes en métal pour représenter le concept de fragilité de la vie humaine ?
+Quel artiste a créé les « Archives du cœur », battements de cœur enregistrés dans le monde entier et conservés depuis 2010 sur l'île japonaise de [[Teshima]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ En 2010, il a créé une œuvre atypique, intitulée "Personnes", pour le [[Monu
 Fait peu connu, il a proposé en 2010 à un collectionneur australien de vendre les droits d'enregistrement de son propre cœur battant, soit une œuvre en devenir qui enregistrait chaque battement jusqu'à sa mort. 
 
 Au cours de sa carrière, [[Christian Boltanski]] a reçu de nombreux prix, dont le [[Praemium Imperiale]] en [[Japon]] en 2006, pour l'ensemble de son œuvre marquant une reconnaissance internationale exceptionnelle.
+
+###### Archives questions
+
+En quelle année [[Christian Boltanski]] a-t-il présenté son œuvre intitulée [["Les Archives de C. B."]] qui explore la frontière entre réalité et fiction au [[Musée d'Art Moderne de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel projet artistique de 1989 [[Christian Boltanski]] a-t-il utilisé des vêtements usagés pour évoquer la mémoire collective et l'absence ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre de [[Christian Boltanski]], installée en 2010 à [[Monumenta]] au [[Grand Palais]], a utilisé des milliers de boîtes en métal pour représenter le concept de fragilité de la vie humaine ? <!-- cm003 remplacée 2026-11-23 -->

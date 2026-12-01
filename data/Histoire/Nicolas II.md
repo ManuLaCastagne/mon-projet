@@ -25,11 +25,11 @@ culture_g_justification: "Dernier tsar de Russie, incontournable pour les révol
 
 ###### Questions
 
-Dans quelle année [[Nicolas II]], dernier [[tsar]] de [[Russie]], fut-il contraint d'abdiquer en raison des pressions de la [[révolution de février]] ? 
+Quel tsar a abdiqué le 15 mars 1917, pendant la [[révolution de février]] ?
 
-Quelle personne, identifiée comme [[Nicolas II]], fut exécutée avec sa famille par les [[bolcheviks]] dans la ville d'[[Ekaterinbourg]] en 1918 ?
+Quel tsar a été exécuté avec sa famille par les [[bolcheviks]] à [[Ekaterinbourg]] en juillet 1918 ?
 
-Quel monarque, connu sous le nom de [[Nicolas II]], participa aux négociations pour la [[Paix de Portsmouth]] en 1905, mettant fin à la [[guerre russo-japonaise]] ?
+Quel tsar a été couronné en 1896, lors de fêtes endeuillées par la bousculade de la Khodynka ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Malgré une période de règne tumultueuse, qui débuta en 1894 et s'acheva en 1
 Lors de son règne, il a été témoin de désastres retentissants tels que la défaite russe lors de la guerre russo-japonaise de 1904-1905 et le Dimanche rouge en 1905, ce qui a favorisé le développement de mouvements révolutionnaires. 
 
 [[Nicolas II]] et sa famille furent tragiquement exécutés par les bolcheviks en 1918, marquant la fin de la dynastie des [[Romanov]] après plus de trois siècles de règne en [[Russie]].
+
+###### Archives questions
+
+Dans quelle année [[Nicolas II]], dernier [[tsar]] de [[Russie]], fut-il contraint d'abdiquer en raison des pressions de la [[révolution de février]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personne, identifiée comme [[Nicolas II]], fut exécutée avec sa famille par les [[bolcheviks]] dans la ville d'[[Ekaterinbourg]] en 1918 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monarque, connu sous le nom de [[Nicolas II]], participa aux négociations pour la [[Paix de Portsmouth]] en 1905, mettant fin à la [[guerre russo-japonaise]] ? <!-- cm003 remplacée 2026-11-23 -->
