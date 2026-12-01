@@ -29,7 +29,7 @@ culture_g_justification: "Notion importante pour comprendre la colonisation de l
 
 Quel terme désigne les agriculteurs d'origine [[néerlandaise]] qui ont colonisé le plateau intérieur de l'[[Afrique du Sud]] au XVIIIe siècle? 
 
-Comment appelle-t-on les combattants qui ont mené une résistance contre les forces britanniques lors de la [[Seconde Guerre des Boers]] entre 1899 et 1902? 
+Quels colons ont entrepris à partir de 1835 le « Grand Trek » vers l'intérieur de l'Afrique australe ?
 
 Quel groupe a établi les républiques du [[Transvaal]] et de l'[[État libre d'Orange]] en [[Afrique du Sud]] au XIXe siècle?
 
@@ -42,3 +42,7 @@ En 1880, ils ont lancé la Première Guerre des Boers contre l'[[Empire britanni
 Un fait étonnant rarement mentionné est que le traité de paix de la Première Guerre des Boers en 1881 accordait aux Boers une autonomie presque totale, une concession unique à l'époque pour les combats ayant duré moins d'une année. 
 
 Enfin, les Boers sont au cœur de la Seconde Guerre des Boers qui a débuté en 1899, mettant en lumière des techniques de guérilla qui ont influencé de nombreux mouvements de résistance à travers le monde au XXe siècle.
+
+###### Archives questions
+
+Comment appelle-t-on les combattants qui ont mené une résistance contre les forces britanniques lors de la [[Seconde Guerre des Boers]] entre 1899 et 1902? <!-- cm003 remplacée 2026-11-23 -->

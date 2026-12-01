@@ -25,7 +25,7 @@ culture_g_justification: "Louis le Pieux est important pour la succession de Cha
 
 ###### Questions
 
-En quelle année [[Louis Ier le Pieux]] a-t-il été proclamé [[Empereur]] du [[Saint-Empire romain]] succédant à [[Charlemagne]] ?
+Quel fils de [[Charlemagne]] lui a succédé comme empereur d'Occident en 814 ?
 
 Quel roi des [[Francs]] a institué en [[817]] le [[Ordinatio Imperii]], une tentative de renforcer l'unité de l'[[Empire carolingien]] à travers des règles précises de succession ?
 
@@ -40,3 +40,7 @@ Son règne fut marqué par des tentatives de réorganisation de l'Empire carolin
 Un fait étonnant concernant [[Louis Ier le Pieux]] est qu'il a réuni le plus grand concile jamais tenu sous un empereur carolingien en 829 à [[Aix-la-Chapelle]], rassemblant environ 50 évêques afin de réformer l'Église et l'État.
 
 Il mourut en 840 sur l'île d'[[Ingelheim am Rhein]], laissant un legs complexe et un empire divisé à ses descendants, ce qui conduisit plus tard au partage de l'Empire par le traité de Verdun en 843.
+
+###### Archives questions
+
+En quelle année [[Louis Ier le Pieux]] a-t-il été proclamé [[Empereur]] du [[Saint-Empire romain]] succédant à [[Charlemagne]] ? <!-- cm003 remplacée 2026-11-23 -->

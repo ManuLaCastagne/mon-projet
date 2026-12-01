@@ -27,11 +27,11 @@ culture_g_justification: "Roi lié à la Magna Carta, à Aliénor d’Aquitaine,
 
 ###### Questions
 
-Quel roi d'[[Angleterre]], connu pour avoir signé la [[Magna Carta]] en [[1215]], a reçu ce surnom en raison de sa relative impuissance et absence de terres au début de son règne ? 
+Quel roi d'Angleterre a dû sceller la [[Magna Carta]] en 1215, sous la pression de ses barons ?
 
-Quel fils d'[[Aliénor d'Aquitaine]] et frère de [[Richard Coeur de Lion]], ayant accédé au trône d'[[Angleterre]] en [[1199]], est célèbre pour ses conflits avec ses barons et son échec à rétablir l'autorité royale ?
+Quel fils d'[[Aliénor d'Aquitaine]] et frère de [[Richard Coeur de Lion]], roi d'[[Angleterre]] à partir de 1199, s'est heurté à la révolte de ses barons ?
 
-Quel dirigeant anglais du début du [[XIIIe siècle]], célèbre pour avoir perdu la [[Normandie]] au profit du roi de France [[Philippe Auguste]] en [[1204]], est également connu sous le sobriquet de [[Jean sans Terre]] ?
+Quel roi d'Angleterre a perdu la [[Normandie]] au profit de [[Philippe Auguste]] en 1204 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Il monte sur le trône en 1199, après la mort de son frère, [[Richard Coeur de
 Un fait étonnant concernant [[Jean sans Terre]] est qu'il est connu pour avoir perdu la totalité de ses trésors personnels lors d'une traversée des marais de [[Wash]] en 1216, un désastre qui a encore plus terni son image. 
 
 Il meurt la même année, en 1216, laissant derrière lui une réputation de faiblesse et d'inefficacité en tant que monarque.
+
+###### Archives questions
+
+Quel dirigeant anglais du début du [[XIIIe siècle]], célèbre pour avoir perdu la [[Normandie]] au profit du roi de France [[Philippe Auguste]] en [[1204]], est également connu sous le sobriquet de [[Jean sans Terre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roi d'[[Angleterre]], connu pour avoir signé la [[Magna Carta]] en [[1215]], a reçu ce surnom en raison de sa relative impuissance et absence de terres au début de son règne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel fils d'[[Aliénor d'Aquitaine]] et frère de [[Richard Coeur de Lion]], ayant accédé au trône d'[[Angleterre]] en [[1199]], est célèbre pour ses conflits avec ses barons et son échec à rétablir l'autorité royale ? <!-- cm003 remplacée 2026-11-23 -->

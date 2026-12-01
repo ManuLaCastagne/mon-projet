@@ -29,11 +29,11 @@ culture_g_justification: "Figure majeure des droits civiques américains, exploi
 
 ###### Questions
 
-Dans quelle prison au [[Massachusetts]] en 1946 [[Malcolm X]] adopte-t-il les enseignements de la [[Nation of Islam]] ? 
+Quel militant afro-américain a découvert la [[Nation of Islam]] en prison, avant d'en devenir le porte-parole ?
 
-Quel nom de famille, signifiant la perte de son identité africaine, [[Malcolm X]] a-t-il choisi en quittant son nom de naissance, [[Malcolm Little]], en 1952 ? 
+Quel militant a fondé en 1964 l'Organisation de l'unité afro-américaine, après sa rupture avec Elijah Muhammad ?
 
-En quelle année [[Malcolm X]] a-t-il visité la [[Mecque]] lors d'un pèlerinage qui a profondément modifié ses vues sur la race et l'égalité ?
+Quel militant a pris le nom d'El-Hajj Malik El-Shabazz après son pèlerinage à [[Mecque|La Mecque]] en 1964 ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ En 1946, après avoir été arrêté pour cambriolage, il a passé six ans en pr
 Peu de gens savent que [[Malcolm X]] a réussi, en 1964, à parcourir plus de 48 000 km en moins de quatre mois, voyageant à travers l'[[Afrique]] et le [[Moyen-Orient]], ce qui souligne l'ampleur de son influence internationale. 
 
 Malheureusement, il a été assassiné en 1965 à [[New York]], mais son héritage perdure grâce à sa puissante autobiographie et son impact indélébile sur la lutte pour l'égalité.
+
+###### Archives questions
+
+Dans quelle prison au [[Massachusetts]] en 1946 [[Malcolm X]] adopte-t-il les enseignements de la [[Nation of Islam]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel nom de famille, signifiant la perte de son identité africaine, [[Malcolm X]] a-t-il choisi en quittant son nom de naissance, [[Malcolm Little]], en 1952 ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année [[Malcolm X]] a-t-il visité la [[Mecque]] lors d'un pèlerinage qui a profondément modifié ses vues sur la race et l'égalité ? <!-- cm003 remplacée 2026-11-23 -->

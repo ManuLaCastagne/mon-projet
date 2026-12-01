@@ -29,7 +29,7 @@ Sous quel autre nom connaît-on aussi Louis-Philippe Joseph duc d'Orléans, dép
 
 Quel membre de la famille royale française a voté pour l'exécution de [[Louis XVI]] en [[1793]] ?
 
-Quel duc d'[[Orléans]] a adopté le surnom de « [[Philippe Égalité]] » pendant la [[Révolution française]] pour marquer son soutien aux idéaux républicains ?
+Quel duc d'Orléans a fait construire les galeries du [[Palais-Royal]], ouvertes au public dans les années 1780 ?
 
 Qui était le père du futur roi [[Louis-Philippe]] et a été guillotiné en [[1793]] pendant la [[Terreur]] ?
 
@@ -42,3 +42,7 @@ Il a acquis son surnom "Égalité" pour son soutien à la Révolution française
 Fait étonnant : malgré son origine royale, Philippe Égalité fut l'un des rares princes du sang à embrasser les idéaux républicains, ce qui est exceptionnel étant donné qu'il a été guillotiné en 1793, la même année que le roi. 
 
 Une anecdote peu connue est qu'il fut le père du futur roi [[Louis-Philippe]], qui régnera sur la France de 1830 à 1848, soulignant ainsi la complexité des relations familiales et politiques de l'époque.
+
+###### Archives questions
+
+Quel duc d'[[Orléans]] a adopté le surnom de « [[Philippe Égalité]] » pendant la [[Révolution française]] pour marquer son soutien aux idéaux républicains ? <!-- cm003 remplacée 2026-11-23 -->

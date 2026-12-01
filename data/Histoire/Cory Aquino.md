@@ -27,9 +27,9 @@ culture_g_justification: "Présidente associée à la révolution démocratique 
 
 ###### Questions
 
-Dans quelle année [[Cory Aquino]] a-t-elle prêté serment comme première femme présidente des [[Philippines]], marquant le début de la fin de la dictature de [[Ferdinand Marcos]] ?
+Quelle femme a prêté serment comme présidente des [[Philippines]] le 25 février 1986, lors de la révolution qui a chassé [[Ferdinand Marcos]] du pouvoir ?
 
-Quel mouvement politique, connu sous le nom de [[Révolution du Pouvoir Populaire]] ou [[EDSA]], a permis à [[Cory Aquino]] de s'opposer pacifiquement au régime autoritaire en 1986 ?
+Quelle présidente philippine a fait adopter la Constitution de 1987 ?
 
 Quelle femme, veuve du sénateur assassiné [[Benigno "Ninoy" Aquino Jr.]], est devenue un symbole de la lutte pour la démocratie aux [[Philippines]] dans les années 1980 ?
 
@@ -42,3 +42,9 @@ Avant de prendre ses fonctions présidentielles, elle était une figure politiqu
 Un fait étonnant à propos de [[Cory Aquino]] est qu'elle a été la première femme en Asie à occuper un poste de chef d'État sans avoir succédé immédiatement à un membre de sa famille sur le trône ou la présidence, ce qui est assez rare dans l'histoire politique mondiale. 
 
 Sous son mandat, qui s'est achevé en 1992, elle a surveillé la rédaction d'une nouvelle constitution en 1987, destinée à rétablir et renforcer la démocratie aux [[Philippines]] après des années de loi martiale sous Marcos.
+
+###### Archives questions
+
+Dans quelle année [[Cory Aquino]] a-t-elle prêté serment comme première femme présidente des [[Philippines]], marquant le début de la fin de la dictature de [[Ferdinand Marcos]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mouvement politique, connu sous le nom de [[Révolution du Pouvoir Populaire]] ou [[EDSA]], a permis à [[Cory Aquino]] de s'opposer pacifiquement au régime autoritaire en 1986 ? <!-- cm003 remplacée 2026-11-23 -->

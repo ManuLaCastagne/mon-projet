@@ -29,9 +29,9 @@ culture_g_justification: "Bassin industriel important pour l’histoire allemand
 
 Quel bassin industriel en [[Allemagne]] a été occupé par les forces françaises et belges en [[1923]] en raison du non-paiement des réparations par l'[[Allemagne]] après la [[Première Guerre mondiale]] ?
 
-Quelle région allemande a connu de violentes manifestations syndicales en [[1920]], suite au [[coup d'État de Kapp]], qui visait à renverser le gouvernement de la [[République de Weimar]] ?
+Quelle région allemande s'est soulevée en mars 1920, avec une « Armée rouge » ouvrière, après le [[coup d'État de Kapp]] ?
 
-Lors de quelle importante conférence en [[1948]], a-t-on discuté du statut de la zone industrielle de [[Ruhr]] dans le cadre du plan de redressement économique après la [[Seconde Guerre mondiale]], conduisant à sa gestion sous une autorité internationale ?
+Quelle région industrielle allemande a été placée en 1949 sous le contrôle d'une Autorité internationale ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Les villes principales de la [[Ruhr]], telles que [[Dortmund]], [[Essen]] et [[D
 Un fait étonnant est que la [[Ruhr]] a été le site de l'International Garden Exhibition (IGA) en 1997, démontrant une reconversion réussie de certaines zones industrielles et minières en parcs et jardins, ce qui illustre la résilience et l'adaptabilité de cette région.
 
 En 2010, [[Essen]], représentant l'ensemble de la [[Ruhr]], a été désignée [[Capitale européenne de la Culture]], soulignant un héritage culturel enrichi par les nombreuses vagues d'immigration qui ont alimenté son développement industriel.
+
+###### Archives questions
+
+Lors de quelle importante conférence en [[1948]], a-t-on discuté du statut de la zone industrielle de [[Ruhr]] dans le cadre du plan de redressement économique après la [[Seconde Guerre mondiale]], conduisant à sa gestion sous une autorité internationale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle région allemande a connu de violentes manifestations syndicales en [[1920]], suite au [[coup d'État de Kapp]], qui visait à renverser le gouvernement de la [[République de Weimar]] ? <!-- cm003 remplacée 2026-11-23 -->

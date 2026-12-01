@@ -28,7 +28,7 @@ culture_g_justification: "Poète classique de la Pléiade, du Bellay est réguli
 
 Quel écrivain est né en Anjou vers 1522, au [[château de la Turmelière]], qu'il célébra dans son recueil "Les Regrets"? <!-- score: 2 -->
 
-En quelle année [[Joachim du Bellay]] publie-t-il le célèbre recueil de poèmes intitulé "[[Les Regrets]]", qui évoque ses impressions lors de son séjour à [[Rome]] ? <!-- score: 5 -->
+Quel poète a publié en 1558 « [[Les Regrets]] », écrits pendant son séjour à [[Rome]] ?
 
 Quel membre de la [[Pléiade]], est connu pour son manifeste littéraire intitulé [[Défense et illustration de la langue française]] publié en [[1549]] ?
 
@@ -41,3 +41,7 @@ Il est surtout connu pour son recueil de poèmes, les "Regrets", publié en [[15
 Un fait étonnant à propos de [[Joachim du Bellay]] est que, bien qu'il ait vécu à une époque pleine de bouleversements politiques et religieux, ses écrits ne reflètent que peu ces préoccupations majeures de son temps, se concentrant plutôt sur des thèmes personnels et humanistes.
 
 [[Joachim du Bellay]] est mort relativement jeune, à l'âge de 37 ans, en [[1560]], mais son œuvre a continué d'influencer de nombreux poètes et écrivains français à travers les siècles.
+
+###### Archives questions
+
+En quelle année [[Joachim du Bellay]] publie-t-il le célèbre recueil de poèmes intitulé "[[Les Regrets]]", qui évoque ses impressions lors de son séjour à [[Rome]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

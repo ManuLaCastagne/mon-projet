@@ -31,11 +31,11 @@ culture_g_justification: "Louis XV relie Ancien Régime, guerre de Sept Ans, Dam
 
 ###### Questions
 
-En quelle année le roi [[Louis XV]] a-t-il survécu à la tentative d'assassinat perpétrée par [[Robert-François Damiens]] à [[Versailles]] ? <!-- score: 5 -->
+Quel roi de France a été frappé d'un coup de canif par [[Robert-François Damiens]] à [[Versailles]] en 1757 ?
 
-Quel monarque français a donné son nom à une des plus célèbres places de Paris, initialement appelée [[Place Louis XV]], avant d'être renommée [[Place de la Concorde]] en [[1795]] ? <!-- score: 10 -->
+Quel roi a donné son nom à l'actuelle [[Place de la Concorde]], où trônait sa statue équestre ?
 
-Qui a été le roi de France pendant la [[Guerre de Sept Ans]], conflit majeur qui s'est déroulé entre [[1756]] et [[1763]] et qui a profondément influencé l'équilibre des puissances européennes ? <!-- score: 6 -->
+Sous quel roi la France a-t-elle cédé le Canada à la Grande-Bretagne par le traité de Paris de 1763 ?
 
 ###### Description
 
@@ -46,3 +46,11 @@ Durant son règne, [[Louis XV]] a connu plusieurs guerres, dont la guerre de Sep
 Un fait étonnant concernant [[Louis XV]] est qu'il est le grand-père de trois rois, à savoir [[Louis XVI]], [[Louis XVIII]] et [[Charles X]], ce qui est unique dans l'histoire française. 
 
 Il est aussi connu pour avoir survécu à la variole en [[1728]], une maladie qui était souvent mortelle à cette époque, et cela grâce à l'inoculation, une forme ancienne de vaccination.
+
+###### Archives questions
+
+En quelle année le roi [[Louis XV]] a-t-il survécu à la tentative d'assassinat perpétrée par [[Robert-François Damiens]] à [[Versailles]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monarque français a donné son nom à une des plus célèbres places de Paris, initialement appelée [[Place Louis XV]], avant d'être renommée [[Place de la Concorde]] en [[1795]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été le roi de France pendant la [[Guerre de Sept Ans]], conflit majeur qui s'est déroulé entre [[1756]] et [[1763]] et qui a profondément influencé l'équilibre des puissances européennes ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

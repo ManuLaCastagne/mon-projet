@@ -28,9 +28,9 @@ culture_g_justification: "Héritier britannique très connu, surtout utile pour 
 
 ###### Questions
 
-Quelle future épouse du [[Prince William]] a été sa camarade de classe à l'[[Université de St Andrews]] en [[Écosse]] en 2001 ? 
+Quel héritier de la couronne britannique a rencontré [[Kate Middleton]] à l'[[Université de St Andrews]], en [[Écosse]] ?
 
-Quel membre de la famille royale britannique a été nommé par [[Elizabeth II]] comme conseiller d'État pour la première fois en 2005 à seulement 23 ans ?
+Quel fils aîné de [[Charles III]] a reçu en septembre 2022 le titre gallois que portait son père ?
 
 Quel petit-fils du [[Prince Philip]] et de la [[Reine Elizabeth II]] est devenu le président de l'[[English Football Association]] en 2006 ?
 
@@ -43,3 +43,9 @@ Après avoir étudié à l'[[Université de St Andrews]] en [[Écosse]], où il 
 Un fait étonnant à propos de [[Prince William]] est qu'il est devenu en 2006 le premier membre de la famille royale britannique à obtenir un brevet de pilote d'hélicoptère, ayant volé pour la [[Royal Air Force]] avant de servir comme pilote d'ambulance aérienne.
 
 En 2021, il a lancé le prix [[Earthshot]], qui vise à financer des solutions environnementales innovantes, et il s'engage activement dans les causes liées à la conservation et au changement climatique.
+
+###### Archives questions
+
+Quelle future épouse du [[Prince William]] a été sa camarade de classe à l'[[Université de St Andrews]] en [[Écosse]] en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la famille royale britannique a été nommé par [[Elizabeth II]] comme conseiller d'État pour la première fois en 2005 à seulement 23 ans ? <!-- cm003 remplacée 2026-11-23 -->
