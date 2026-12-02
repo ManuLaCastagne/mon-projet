@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Paul Meurisse.md",
+                "file": "Cinéma/Marcello Mastroianni.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Paul Meurisse.md",
+                "file": "Cinéma/Marcello Mastroianni.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Paul Meurisse"
+              "title": "Marcello Mastroianni"
+            }
+          },
+          {
+            "id": "aa9ba734815e8863",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Télévision/Mélanie Dedigama.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mélanie Dedigama"
             }
           }
         ],
@@ -309,7 +323,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Cinéma/Paul Meurisse.md",
+                "file": "Cinéma/Marcello Mastroianni.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -348,8 +362,11 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "028c50878b1df9c9",
+  "active": "31fedab33136307e",
   "lastOpenFiles": [
+    "Télévision/Mélanie Dedigama.md",
+    "Cinéma/Marcello Mastroianni.md",
+    "Cinéma/Paul Meurisse.md",
     "Sport/Équipe de France.md",
     "Sport/Björn Borg.md",
     "Histoire/Rigoberta Menchú.md",
@@ -374,9 +391,6 @@
     "Télévision/Élise Lucet.md",
     "Télévision/Récré A2.md",
     "Télévision/Albator.md",
-    "Histoire/Jean-Baptiste Colbert.md",
-    "Littérature/Britannicus.md",
-    "Art/Marius Petipa.md",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
     "attachments/Pasted image 20261004114857.png",
