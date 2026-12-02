@@ -79,6 +79,34 @@ c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lo
 - Une fois le lot publié : commenter chaque ticket traité (ce qui a été fait, lien vers la demande de fusion),
   puis le fermer (`gh api -X PATCH repos/ManuLaCastagne/culture-max/issues/<n> -f state=closed`).
 
+## Enrichissements demandés par le PO (CM-043)
+
+Le PO note une intention en quelques mots depuis une question de l'application (« Enrichir »). Elle arrive dans les
+tickets de signalements : `- [enrichir] Thème/Fiche · jeu TV? · « question » · intention : « … »`
+(`enrichir.lire(ligne)` en extrait les champs). **Au plus 20 enrichissements par nuit**, traités après les créations et avant
+les lots de nettoyage ; ils ne comptent pas dans les 100 questions d'un lot. Principe : le PO exprime une intention, la session
+prend en charge son intégration. Un fait ajouté est toujours sourcé (Wikipédia FR brut ou Wikidata par curl) ; jamais
+d'invention, jamais de suppression.
+
+Interpréter l'intention, puis choisir **un seul geste** (ou deux si l'intention l'exige clairement) :
+- **Lien entre concepts** (« faire le lien avec X ») : vérifier le lien réel entre la fiche et X, puis ajouter à la description
+  une phrase sourcée qui le formule avec le wikilink `[[X]]` (`enrichir.ajouter_a_description`). Si X n'a pas de fiche, le
+  wikilink la fera apparaître parmi les liens « sans fiche » de l'application ; ne pas créer la fiche sans demande `[création]`.
+- **Nouvelle question** (« ajouter une question sur son frère ») : rédiger une question selon les règles de rédaction ci-dessus,
+  réponse = le nom de la fiche, fait sourcé (`enrichir.ajouter_question`, qui refuse une question trop proche d'une existante).
+- **Anecdote / moyen mnémotechnique** (« retenir grâce à cette anecdote ») : ajouter à la description un court paragraphe
+  sourcé qui raconte l'anecdote (`enrichir.ajouter_a_description`). Si l'intention ne dit pas laquelle, chercher l'anecdote la
+  plus connue liée à la question ; s'il n'y en a pas d'évidente, question au PO.
+- **Reformulation** (« reformuler, trop ambigu ») : réécrire la question citée avec `corriger_faits.corriger_question`
+  (l'ancienne est archivée), selon les règles de rédaction. Une question d'origine TV (`jeu TV`) suit la section suivante.
+- **Correction** (l'intention signale une erreur) : traiter comme un signalement `fausse`.
+
+**Ambiguïté** (intention incompréhensible, plusieurs concepts possibles pour X, fait non trouvé dans les sources, intention
+qui contredirait une règle du coffre) : ne rien modifier et poser **une question courte** au PO dans le ticket, en citant la
+ligne. Les fiches modifiées passent par les contrôles, la QA d'un agent séparé et une PR dédiée `cm043/enrichissements-AAAA-MM-JJ`
+(fusion selon la règle des PR de fiches). Compte rendu dans le ticket, ligne par ligne : fait (geste, fiche), question au PO,
+ou impossible (raison).
+
 ## Questions d'origine des jeux TV (CM-024, règles du PO du 24/11/2026)
 
 Ces questions viennent de vraies émissions et de cinq ans de révisions : elles ne sont jamais effacées.
