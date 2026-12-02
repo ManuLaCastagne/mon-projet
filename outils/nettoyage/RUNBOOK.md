@@ -47,7 +47,7 @@ créés par l'application : étiquette `signalement` **ou** corps contenant le m
 (`gh api "repos/ManuLaCastagne/culture-max/issues?state=open&per_page=100"`, en écartant les demandes de fusion) et garder
 ceux qui portent l'un ou l'autre.
 Chaque ligne du corps a la forme `- [type] Thème/Fiche · jeu TV? · « question ou précision »`, type ∈ fausse, mal posée,
-pas pertinente, image, date, description, nom, création. Une précision du PO apparaît sous la forme `précision : …` :
+pas pertinente, image, date, description, nom, création, enrichir (voir « Enrichissements demandés par le PO »). Une précision du PO apparaît sous la forme `précision : …` :
 c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lot de 100 et passent en premier.
 
 - `fausse` / `mal posée` (question de la section `###### Questions`) : vérifier, puis `corriger` ou `reecrire`
