@@ -22,11 +22,7 @@ culture_g_justification: "Oiseau culturellement très présent dans la poésie, 
 
 ###### Questions
 
-Quel oiseau est utilisé comme métaphore pour le chant et la poésie depuis l'Antiquité, étant souvent symbolisé dans les œuvres de [[John Keats]] et d'autres poètes romantiques ?
-
-Quel oiseau, connu pour son chant mélodieux, a inspiré le titre de l'opéra "Cendrillon", écrit par [[Jules Massenet]] en 1899 ? <!-- score: 6 -->
-
-Quel oiseau porte le même nom qu'une marque française d'équipements de ski fondée en [[1937]] par [[Abel Rossignol]] ?
+Quel oiseau charme l'empereur par son chant dans un conte de Hans Christian Andersen ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Ce petit oiseau est largement reconnu dans les régions tempérées d'[[Europe]]
 Dans la culture et le folklore, le rossignol est souvent symbolique de poésie, d'amour et d'inspiration artistique.  
 
 Fait étonnant, le chant du rossignol est si complexe qu'il a été démontré que ces oiseaux peuvent produire plus de deux cents motifs musicaux distincts, ce qui les rend remarquables même parmi les oiseaux chanteurs.
+
+###### Archives questions
+
+Quel oiseau porte le même nom qu'une marque française d'équipements de ski fondée en [[1937]] par [[Abel Rossignol]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel oiseau, connu pour son chant mélodieux, a inspiré le titre de l'opéra "Cendrillon", écrit par [[Jules Massenet]] en 1899 ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel oiseau est utilisé comme métaphore pour le chant et la poésie depuis l'Antiquité, étant souvent symbolisé dans les œuvres de [[John Keats]] et d'autres poètes romantiques ? <!-- cm003 remplacée 2026-11-23 -->

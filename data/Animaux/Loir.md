@@ -22,11 +22,7 @@ culture_g_justification: "Rongeur associé à l’hibernation et à quelques ré
 
 ###### Questions
 
-Quel animal, dont le nom est souvent confondu avec une période de sommeil, entre en hibernation durant la saison froide et peut baisser sa température corporelle jusqu'à 1 degré Celsius pour économiser son énergie? <!-- score: 4 -->
-
-Quel rongeur, présent principalement dans les forêts de [[Europe]] et décrit pour la première fois par [[Linnaeus]] en [[1766]], est connu pour sa longue période de torpeur et son comportement discret?
-
-Quel animal, célébré dans la littérature de [[Jean de La Fontaine]] et le conte pour enfants "La Famille [[Loir]]", est principalement nocturne et se nourrit de fruits et d'insectes pendant les mois actifs? <!-- score: 10 -->
+Quel petit rongeur hibernant de la famille des gliridés est à l'origine de l'expression « dormir comme un… » ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Principalement présent en [[Europe]] et dans certaines régions d'[[Asie]], il 
 Dans certaines cultures européennes, le loir a été associé à la paresse et au sommeil prolongé, en raison de sa longue période d'hibernation.
 
 Fait étonnant : le loir a été autrefois considéré comme une délicatesse culinaire par les [[Romains]], qui les élevaient dans des jarres spécialement conçues à cet effet.
+
+###### Archives questions
+
+Quel animal, célébré dans la littérature de [[Jean de La Fontaine]] et le conte pour enfants "La Famille [[Loir]]", est principalement nocturne et se nourrit de fruits et d'insectes pendant les mois actifs? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel rongeur, présent principalement dans les forêts de [[Europe]] et décrit pour la première fois par [[Linnaeus]] en [[1766]], est connu pour sa longue période de torpeur et son comportement discret? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal, dont le nom est souvent confondu avec une période de sommeil, entre en hibernation durant la saison froide et peut baisser sa température corporelle jusqu'à 1 degré Celsius pour économiser son énergie? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

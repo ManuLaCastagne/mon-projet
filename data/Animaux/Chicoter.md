@@ -22,11 +22,7 @@ culture_g_justification: "La guifette noire, identifiée ici par le contexte, es
 
 ###### Questions
 
-Dans quel roman de [[Marguerite Duras]], publié en [[1984]], retrouve-t-on le verbe "chicoter" utilisé pour décrire le bruit des insectes?
-
-Quel terme employé au [[XIXe siècle]] dans [[La Guadeloupe]] et [[Les Antilles]] décrit le bruissement des ailes de cigales?
-
-Quel mot d'origine créole est utilisé pour évoquer le bruit produit par une agitation subtile dans les feuillages, fréquemment mentionné dans les études sur la faune en [[Martinique]]?
+Quel verbe désigne le cri de la souris ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Connu en vernaculaire sous le nom de "Guifette noire", cet oiseau est générale
 Emblématique dans certaines cultures, le Chicoter est souvent associé aux milieux aquatiques et joue un rôle important dans le contrôle des populations d'insectes. 
 
 Un fait étonnant : contrairement à de nombreux oiseaux de la même famille, le Chicoter se nourrit souvent en volant à faible hauteur au-dessus de l'eau, capturant ses proies à la surface, ce qui constitue un sujet intéressant pour des quiz télévisés sur le comportement animalier.
+
+###### Archives questions
+
+Dans quel roman de [[Marguerite Duras]], publié en [[1984]], retrouve-t-on le verbe "chicoter" utilisé pour décrire le bruit des insectes? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel terme employé au [[XIXe siècle]] dans [[La Guadeloupe]] et [[Les Antilles]] décrit le bruissement des ailes de cigales? <!-- cm003 archivée 2026-11-23 -->
+
+Quel mot d'origine créole est utilisé pour évoquer le bruit produit par une agitation subtile dans les feuillages, fréquemment mentionné dans les études sur la faune en [[Martinique]]? <!-- cm003 archivée 2026-11-23 -->

@@ -22,11 +22,7 @@ culture_g_justification: "Oiseau européen reconnaissable par son plumage et son
 
 ###### Questions
 
-Quel oiseau, principalement jaune avec des ailes noires, est célèbre pour ses chants mélodieux et est souvent mentionné dans la littérature française sous le nom de [[Loriot]] ?
-
-Quel est le nom commun du membre de la famille des [[Oriolidae]], souvent observé en train de migrer entre l'[[Europe]] et l'[[Afrique]], notamment connu pour ses couleurs vives et ses chants enjoués ?
-
-Quel oiseau porte un nom qui a été utilisé de manière symbolique dans l'[[Empire Romain]], où il était considéré comme un présage de changement en raison de sa capacité à imiter le chant d'autres oiseaux, et qui est aujourd'hui fréquemment interrogé dans les quiz de cultures animales sous l'appellation de [[Loriot]] ?
+Quel passereau migrateur de la famille des oriolidés se distingue par ses couleurs vives et son chant ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Il appartient à l'ordre des [[Passériformes]] et à la famille des [[Oriolidae
 Symboliquement, le [[Loriot]] est parfois associé à l'harmonie et à la joie, étant souvent prisé pour son chant mélodieux. 
 
 Fait surprenant, le [[Loriot]] mâle arbore un plumage vif jaune et noir en été, ce qui le rend facilement identifiable — une question fréquente dans les quiz télévisés portant sur la faune aviaire.
+
+###### Archives questions
+
+Quel oiseau, principalement jaune avec des ailes noires, est célèbre pour ses chants mélodieux et est souvent mentionné dans la littérature française sous le nom de [[Loriot]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel oiseau porte un nom qui a été utilisé de manière symbolique dans l'[[Empire Romain]], où il était considéré comme un présage de changement en raison de sa capacité à imiter le chant d'autres oiseaux, et qui est aujourd'hui fréquemment interrogé dans les quiz de cultures animales sous l'appellation de [[Loriot]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le nom commun du membre de la famille des [[Oriolidae]], souvent observé en train de migrer entre l'[[Europe]] et l'[[Afrique]], notamment connu pour ses couleurs vives et ses chants enjoués ? <!-- cm003 archivée 2026-11-23 -->

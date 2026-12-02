@@ -22,11 +22,9 @@ culture_g_justification: "Insecte facilement identifiable, important pour la pol
 
 ###### Questions
 
-Dans la chanson "Le Vol du Bourdon" composée par [[Nikolaï Rimski-Korsakov]] en 1900, quel insecte est évoqué pour illustrer un vol rapide et bourdonnant ?
+Quel insecte donne son titre à un interlude orchestral de Rimski-Korsakov tiré de l'opéra « Le Conte du tsar Saltan » ?
 
-Quel animal est l'emblème officiel de l'équipe de football des [[Buckfastleigh Wasps]] depuis leur fondation en 1974, célèbre pour ses rayures caractéristiques ?
-
-Quel insecte social, souvent confondu avec une variété d'abeille, joue un rôle crucial dans la pollinisation des plantes en Europe, aidant ainsi à maintenir l'écosystème depuis des siècles ?
+Quel insecte social du genre Bombus, grand pollinisateur, compte 46 espèces en France ?
 
 ###### Description
 
@@ -37,3 +35,11 @@ Contrairement aux abeilles, les bourdons sont capables de polliniser par sonicat
 Fait peu connu, le bourdon de l'espèce [[Bombus terrestris]] peut maintenir une température corporelle élevée grâce à sa capacité à faire vibrer ses muscles thoraciques, ce qui lui permet de voler par temps froid, allant jusqu'à 6 degrés Celsius, un exploit que peu d'autres insectes peuvent accomplir. 
 
 En [[2017]], une étude a révélé que certain bourdons avaient appris à déplacer de petites balles dans des verres pour recevoir une récompense sucrée, démontrant une capacité d'apprentissage inattendue pour des insectes, comparable à celle d'animaux beaucoup plus évolués.
+
+###### Archives questions
+
+Dans la chanson "Le Vol du Bourdon" composée par [[Nikolaï Rimski-Korsakov]] en 1900, quel insecte est évoqué pour illustrer un vol rapide et bourdonnant ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animal est l'emblème officiel de l'équipe de football des [[Buckfastleigh Wasps]] depuis leur fondation en 1974, célèbre pour ses rayures caractéristiques ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel insecte social, souvent confondu avec une variété d'abeille, joue un rôle crucial dans la pollinisation des plantes en Europe, aidant ainsi à maintenir l'écosystème depuis des siècles ? <!-- cm003 remplacée 2026-11-23 -->

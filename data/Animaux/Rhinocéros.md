@@ -23,11 +23,9 @@ culture_g_justification: "Grand mammifère emblématique relié à la préhistoi
 
 ###### Questions
 
-Quel navigateur portugais, [[Vasco de Gama]], a observé un [[rhinocéros]] lors de son voyage en [[Inde]] en [[1498]] ?
+Quel mammifère périssodactyle tire son nom des mots grecs signifiant « nez » et « corne » ?
 
-Quel sculpteur et peintre, [[Salvador Dalí]], a incorporé des images surréalistes de [[rhinocéros]] dans certaines de ses œuvres, notamment dans les années [[1950]] ?
-
-Quelle créature préhistorique, souvent comparée à l'actuel [[rhinocéros]], vivait en [[Asie]] et en [[Europe]] il y a environ 20 000 ans et est connue sous le nom de [[rhinocéros laineux]] ?
+Quel mammifère à une ou deux cornes sur le nez est le plus gros mammifère terrestre actuel après l'éléphant ?
 
 ###### Description
 
@@ -38,3 +36,11 @@ Une espèce fascinante est le [[Rhinocéros blanc]], qui a deux sous-espèces :
 Les [[Rhinocéros]] possèdent une peau épaisse qui leur sert de protection contre les prédateurs, et leurs célèbres cornes sont faites de kératine, la même substance que les ongles humains. 
 
 Un fait étonnant est que le [[Rhinocéros indien]] a été décrit pour la première fois avec précision en [[1738]] par le naturaliste [[Pieter Boddaert]], mais ce qui est moins connu, c'est que son épaisseur cutanée peut atteindre jusqu'à 4 centimètres, un record parmi les mammifères terrestres.
+
+###### Archives questions
+
+Quel navigateur portugais, [[Vasco de Gama]], a observé un [[rhinocéros]] lors de son voyage en [[Inde]] en [[1498]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sculpteur et peintre, [[Salvador Dalí]], a incorporé des images surréalistes de [[rhinocéros]] dans certaines de ses œuvres, notamment dans les années [[1950]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle créature préhistorique, souvent comparée à l'actuel [[rhinocéros]], vivait en [[Asie]] et en [[Europe]] il y a environ 20 000 ans et est connue sous le nom de [[rhinocéros laineux]] ? <!-- cm003 remplacée 2026-11-23 -->

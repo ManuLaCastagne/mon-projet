@@ -22,11 +22,7 @@ culture_g_justification: "Mammifère très identifiable par ses piquants, avec d
 
 ###### Questions
 
-Dans quel roman de [[John Steinbeck]], publié en [[1937]], le terme "porc-épic" est utilisé pour décrire un personnage qui se protège avec des mots blessants comme un animal avec ses piquants ? 
-
-Quel animal a la particularité d'avoir environ 30 000 piquants qui peuvent se renouveler tout au long de sa vie ? 
-
-Quel mammifère, dont le nom signifie "épine" en [[latin]], est réputé pour sa capacité à avertir ses ennemis en faisant vibrer ses piquants ?
+Quel rongeur nocturne a une robe pleine de piquants ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ L'une des espèces les plus célèbres, le [[Porc-épic d'Amérique]], a une cap
 Fait étonnant, le [[Porc-épic]] détient le record du plus long temps de gestation pour un rongeur, environ 210 jours, ce qui reste unique dans le règne animal. 
 
 En 2018, lors de recherches menées par l'[[Université de Rome]], il a été découvert que les épines du [[Porc-épic]] ont une structure microscopique absorbant l'énergie, une caractéristique étudiée pour inspirer de nouveaux types de seringues médicales.
+
+###### Archives questions
+
+Dans quel roman de [[John Steinbeck]], publié en [[1937]], le terme "porc-épic" est utilisé pour décrire un personnage qui se protège avec des mots blessants comme un animal avec ses piquants ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mammifère, dont le nom signifie "épine" en [[latin]], est réputé pour sa capacité à avertir ses ennemis en faisant vibrer ses piquants ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal a la particularité d'avoir environ 30 000 piquants qui peuvent se renouveler tout au long de sa vie ? <!-- cm003 archivée 2026-11-23 -->
