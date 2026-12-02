@@ -31,11 +31,9 @@ culture_g_justification: "L’Atomium est un emblème de Bruxelles et de l’Exp
 
 Monument figurant en 2006, juste après ma rénovation, sur une pièce commémorative de 2 euros. Mon revêtement extérieur en aluminium a été remplacé par des plaques triangulaires en acier. Comportant 20 tubes d'un diamètre de 3,30m où circule le public, je suis formé de 9 sphères...
 
-Quel monument emblématique de [[Bruxelles]], construit pour l'[[Exposition universelle]] de 1958, représente une maille de [[cristal de fer]] agrandie 165 milliards de fois ?  
+Quel monument bruxellois, construit pour l'Exposition universelle de 1958, représente la maille d'un cristal de fer agrandie 165 milliards de fois ?
 
-En quelle année le célèbre [[Atomium]] a-t-il été inauguré, devenant un symbole de la ville de [[Bruxelles]] et une attraction incontournable ?  
-
-Comment s'appelle la structure unique en son genre qui a été conçue par [[André Waterkeyn]] et mesure 102 mètres de haut, située dans la capitale de [[Belgique]] ?
+Quelle structure de 102 mètres, conçue par l'ingénieur André Waterkeyn, se dresse sur le plateau du Heysel ?
 
 ###### Description
 
@@ -46,3 +44,11 @@ Imaginé par l'ingénieur [[André Waterkeyn]] pour représenter un cristal de f
 Fait intéressant et peu connu, l'Atomium n’était initialement pas destiné à rester en place après l’exposition, mais il est devenu si populaire qu’il a été conservé, maintenant une icône durable pour la ville.  
 
 En 2006, une rénovation complète de la structure a été achevée, intégrant des technologies modernes tout en respectant son design original, renforçant son statut de trésor architectural du 20ème siècle.
+
+###### Archives questions
+
+En quelle année le célèbre [[Atomium]] a-t-il été inauguré, devenant un symbole de la ville de [[Bruxelles]] et une attraction incontournable ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monument emblématique de [[Bruxelles]], construit pour l'[[Exposition universelle]] de 1958, représente une maille de [[cristal de fer]] agrandie 165 milliards de fois ? <!-- cm003 archivée 2026-11-23 -->
+
+Comment s'appelle la structure unique en son genre qui a été conçue par [[André Waterkeyn]] et mesure 102 mètres de haut, située dans la capitale de [[Belgique]] ? <!-- cm003 remplacée 2026-11-23 -->

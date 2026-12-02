@@ -30,11 +30,9 @@ culture_g_justification: "Cathédrale française remarquable par sa brique, son 
 
 ###### Questions
 
-En quelle année a débuté la construction de la cathédrale [[Sainte-Cécile d'Albi]], remarquable pour son impressionnante architecture gothique méridionale ?
+Quelle cathédrale du Tarn, de style gothique méridional, a été bâtie de 1282 à 1480 sur un piton rocheux ?
 
 Quel édifice, classé au patrimoine mondial de l'[[UNESCO]] depuis 2010, présente la particularité d'être la plus grande cathédrale en brique du monde ?
-
-Le jugement dernier peint dans cette cathédrale emblématique a été réalisé après combien d'années de travaux débutés en 1282 ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Ce monument impressionnant est entièrement construit en brique, ce qui est peu 
 Une particularité remarquable et souvent méconnue de [[Sainte-Cécile d'Albi]] est qu'elle abrite le plus vaste ensemble de fresques italiennes réalisées en France au XVe siècle, recouvrant une surface intérieure considérable. 
 
 Elle possède également un orgue monumental conçu par Christophe Moucherel en 1736, considéré comme l'un des plus beaux exemples d'orgue [[baroque]] français.
+
+###### Archives questions
+
+En quelle année a débuté la construction de la cathédrale [[Sainte-Cécile d'Albi]], remarquable pour son impressionnante architecture gothique méridionale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Le jugement dernier peint dans cette cathédrale emblématique a été réalisé après combien d'années de travaux débutés en 1282 ? <!-- cm003 archivée 2026-11-23 -->

@@ -30,11 +30,7 @@ culture_g_justification: "Église parisienne ancienne et singulière, mais trop 
 
 ###### Questions
 
-Dans quelle ville française peut-on visiter la plus ancienne église de rite melkite, connue sous le nom d'église [[Saint-Julien-le-Pauvre]], construite au XIIe siècle ?
-
-Quel édifice, situé dans le [[Quartier Latin]] de [[Paris]], fut initialement érigé comme une église paroissiale avant de devenir une église grecque-catholique au XVIIIe siècle ?
-
-[[Saint-Julien-le-Pauvre]] à [[Paris]] est un exemple rare d'architecture de style roman en Île-de-France ; en quelle année sa construction a-t-elle débuté au XIIe siècle ?
+Quelle église médiévale du Quartier latin est confiée depuis la fin du XIXe siècle à l'Église grecque-melkite-catholique ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Située dans le quartier Latin, elle se distingue par son style architectonique 
 Un fait étonnant à propos de [[Saint-Julien-le-Pauvre]] est qu'elle héberge l'une des plus vieilles cloches de Paris datant de 1495, ce que peu de visiteurs réalisent en entrant dans le bâtiment.  
 
 C'est l'église-mère de la paroisse gréco-catholique melkite et elle offre un contraste fascinant avec l'imposante [[Notre-Dame de Paris]], située sur l'île de la Cité, non loin de là.
+
+###### Archives questions
+
+Dans quelle ville française peut-on visiter la plus ancienne église de rite melkite, connue sous le nom d'église [[Saint-Julien-le-Pauvre]], construite au XIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Saint-Julien-le-Pauvre]] à [[Paris]] est un exemple rare d'architecture de style roman en Île-de-France ; en quelle année sa construction a-t-elle débuté au XIIe siècle ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel édifice, situé dans le [[Quartier Latin]] de [[Paris]], fut initialement érigé comme une église paroissiale avant de devenir une église grecque-catholique au XVIIIe siècle ? <!-- cm003 archivée 2026-11-23 -->

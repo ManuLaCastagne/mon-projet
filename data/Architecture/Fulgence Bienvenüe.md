@@ -30,11 +30,9 @@ culture_g_justification: "Ingénieur lié à la création du métro parisien, ma
 
 ###### Questions
 
-Dans quelle ville française a officié l'ingénieur [[Fulgence Bienvenüe]] lors de la création du [[métro de Paris]] inauguré en 1900 ?
+Quel ingénieur breton, surnommé le « père du métro », a dirigé la construction du métro de Paris ?
 
-Quel projet d'infrastructure majeur a été dirigé par [[Fulgence Bienvenüe]] et est devenu une icône du transport public à partir de 1900 ?
-
-Quel ingénieur est reconnu pour avoir supervisé la construction de la première ligne de [[métro de Paris]] inaugurée à l'occasion de l'[[Exposition Universelle]] de 1900 ?
+Quel ingénieur, amputé du bras gauche en 1881, a donné son nom en 1933 à une station de métro de Montparnasse ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ L'une des anecdotes étonnantes sur [[Fulgence Bienvenüe]] est qu'il a continu
 Sous sa direction, le réseau de métro parisien s’est rapidement étendu, et il est notamment responsable de l'inauguration de la station Porte des Lilas en 1921, un des nombreux prolongements de son ambitieux projet initial. 
 
 L'héritage de [[Fulgence Bienvenüe]] est immortalisé par la station de métro qui porte son nom depuis 1933, honorant ainsi sa contribution essentielle à l'architecture et aux transports publics parisiens.
+
+###### Archives questions
+
+Dans quelle ville française a officié l'ingénieur [[Fulgence Bienvenüe]] lors de la création du [[métro de Paris]] inauguré en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel projet d'infrastructure majeur a été dirigé par [[Fulgence Bienvenüe]] et est devenu une icône du transport public à partir de 1900 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ingénieur est reconnu pour avoir supervisé la construction de la première ligne de [[métro de Paris]] inaugurée à l'occasion de l'[[Exposition Universelle]] de 1900 ? <!-- cm003 remplacée 2026-11-23 -->

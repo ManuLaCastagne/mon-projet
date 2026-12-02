@@ -24,10 +24,6 @@ culture_g_justification: "Terme désignant un jeune serpent et essentiellement l
 
 Comment appelle-t-on un jeune serpent dans le domaine de la zoologie ?
 
-Quel est le nom donné au petit d'un serpent, d'après [[Pierre Perret]] dans sa chanson pour enfants "Le Serpenteau" sortie en [[1982]] ?
-
-Selon le dictionnaire [[Larousse]], quel terme désigne le petit des serpents depuis [[1985]] dans l'édition des noms d'animaux ?
-
 ###### Description
 
 Le "Serpenteau", terme parfois utilisé pour désigner les jeunes serpents, est souvent observé dans les recherches scientifiques menées par des chercheurs comme [[Jean-Roch]] en [[2015]]. 
@@ -37,3 +33,9 @@ Ces petits reptiles sont généralement autonomes dès leur naissance, une carac
 Un fait étonnant, révélé par une étude de [[Charlotte Hansen]] en [[2018]], est que certains serpenteaux, comme ceux de la couleuvre d’eau, peuvent survivre jusqu'à une semaine sans nourriture immédiatement après leur éclosion. 
 
 L'intérêt pour ces jeunes serpents a inspiré plusieurs documentaires diffusés sur [[France 5]] dès [[2009]], soulignant leur rôle crucial dans les écosystèmes.
+
+###### Archives questions
+
+Quel est le nom donné au petit d'un serpent, d'après [[Pierre Perret]] dans sa chanson pour enfants "Le Serpenteau" sortie en [[1982]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Selon le dictionnaire [[Larousse]], quel terme désigne le petit des serpents depuis [[1985]] dans l'édition des noms d'animaux ? <!-- cm003 archivée 2026-11-23 -->

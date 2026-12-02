@@ -32,9 +32,9 @@ culture_g_justification: "Auteur antique fondamental, relié à l’architecture
 
 Quel architecte romain, né vers [[-80 avant J.-C.]], est connu pour son célèbre traité, "De architectura", qui a influencé l'architecture de la [[Renaissance]] ?
 
-Quel théoricien est crédité d'avoir inspiré le concept de "l'homme de [[Vitruve]]", popularisé par [[Léonard de Vinci]] dans son dessin célèbre réalisé en 1490 ?
+De quel architecte romain Léonard de Vinci a-t-il tiré le nom de son dessin d'un homme inscrit dans un cercle et un carré ?
 
-Quel auteur a définis les trois principes fondamentaux de l'architecture : la solidité ([[firmitas]]), l'utilité ([[utilitas]]) et la beauté ([[venustas]]) au Ier siècle avant notre ère ?
+Quel architecte romain a défini les trois qualités de l'architecture : la solidité, l'utilité et la beauté ?
 
 ###### Description
 
@@ -45,3 +45,9 @@ Il est surtout connu pour son traité "De Architectura", un ouvrage en dix volum
 Fait étonnant, peu de gens savent que l'influence de [[Vitruve]] s'étend jusqu'à [[Léonard de Vinci]], dont le fameux "Homme de Vitruve" illustre la symbiose entre le corps humain et les proportions idéales décrites dans les écrits de Vitruve. 
 
 Bien qu'il soit essentiel pour notre compréhension de l'architecture classique, il est parfois surprenant d'apprendre que ses propres projets architecturaux restent presque entièrement méconnus ou perdus, à l'exception de quelques structures militaires et hydrauliques mentionnées par des auteurs anciens.
+
+###### Archives questions
+
+Quel théoricien est crédité d'avoir inspiré le concept de "l'homme de [[Vitruve]]", popularisé par [[Léonard de Vinci]] dans son dessin célèbre réalisé en 1490 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a définis les trois principes fondamentaux de l'architecture : la solidité ([[firmitas]]), l'utilité ([[utilitas]]) et la beauté ([[venustas]]) au Ier siècle avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->

@@ -32,11 +32,9 @@ culture_g_justification: "La Maison carrée est un monument romain exceptionnell
 ![[Carte_Maison carrée.png]]
 ###### Questions
 
-Dans quelle ville de France trouve-t-on la [[Maison carrée]], un temple romain remarquablement bien conservé datant de l'année [[16 av. J.-C.]] ?
+Quel temple romain de Nîmes, dédié aux petits-fils d'Auguste, est le temple romain le mieux conservé au monde ?
 
-Quel édifice, construit sous le règne d'[[Auguste]], servait de modèle architectural à la [[Virginia State Capitol]] conçue par [[Histoire/Thomas Jefferson]] ?
-
-À quel monument pouvez-vous associer l'inscription latine "Marcus Agrippa L. F. cos tertium fecit" visible sur sa façade principale ?
+Quel temple romain a servi de modèle à Thomas Jefferson pour le Capitole de l'État de Virginie ?
 
 ###### Description
 
@@ -47,3 +45,11 @@ La [[Maison carrée]] est un remarquable temple romain antique situé à [[Nîme
 Un fait étonnant est que ce monument est l'un des temples les mieux conservés de l'Empire romain, ayant survécu intact à de nombreux siècles et changements d'usage, de temple à église, puis à salle de réunion révolutionnaire.
 
 De manière impressionnante, elle aurait servi de modèle pour la construction du célèbre [[Virginia State Capitol]] aux [[États-Unis]], conçu par [[Histoire/Thomas Jefferson]] en 1785, soulignant son impact durable sur l'architecture néo-classique.
+
+###### Archives questions
+
+Dans quelle ville de France trouve-t-on la [[Maison carrée]], un temple romain remarquablement bien conservé datant de l'année [[16 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel édifice, construit sous le règne d'[[Auguste]], servait de modèle architectural à la [[Virginia State Capitol]] conçue par [[Histoire/Thomas Jefferson]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+À quel monument pouvez-vous associer l'inscription latine "Marcus Agrippa L. F. cos tertium fecit" visible sur sa façade principale ? <!-- cm003 archivée 2026-11-23 -->
