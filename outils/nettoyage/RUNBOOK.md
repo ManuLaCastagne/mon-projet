@@ -2,6 +2,7 @@
 
 Ce document guide une session Claude **sans personne pour répondre**. Il fait foi pour chaque lot.
 Le Product Owner (Emmanuel) a délégué le nettoyage le 23/11/2026 : agir seul ; les questions douteuses sont écartées (archivées), pas remontées au PO.
+Lire aussi `PASSATION.md` (même dossier) : état d'avancement, pièges connus, outils `wp_extrait.py` et `renommer.py`, questions ouvertes pour le PO.
 
 ## Règles non négociables
 
