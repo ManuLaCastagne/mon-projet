@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Marcello Mastroianni.md",
+                "file": "Cinéma/Luchino Visconti.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Marcello Mastroianni.md",
+                "file": "Cinéma/Luchino Visconti.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Marcello Mastroianni"
+              "title": "Luchino Visconti"
             }
           },
           {
@@ -323,7 +323,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Cinéma/Marcello Mastroianni.md",
+                "file": "Cinéma/Luchino Visconti.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -364,8 +364,8 @@
   },
   "active": "31fedab33136307e",
   "lastOpenFiles": [
-    "Télévision/Mélanie Dedigama.md",
     "Cinéma/Marcello Mastroianni.md",
+    "Télévision/Mélanie Dedigama.md",
     "Cinéma/Paul Meurisse.md",
     "Sport/Équipe de France.md",
     "Sport/Björn Borg.md",

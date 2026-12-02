@@ -21,7 +21,7 @@ culture_g_score: 80
 culture_g_justification: "Grand cinéaste italien lié au néoréalisme, au cinéma d’auteur, à de nombreux classiques et à l’histoire du cinéma européen."
 creation: cm033
 ---
-
+![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Luchino_Visconti_1972b.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 ###### Questions
 
 Quel cinéaste italien a reçu la [[Palme d'or]] en 1963 pour son adaptation du roman de [[Giuseppe Tomasi di Lampedusa]], avec [[Burt Lancaster]] dans le rôle du prince de Salina ?
