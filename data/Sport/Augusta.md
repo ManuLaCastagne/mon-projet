@@ -27,11 +27,9 @@ culture_g_justification: "Augusta est une réponse fréquente grâce au Masters 
 
 ###### Questions
 
-Quel est le lieu du tournoi annuel de [[golf]] connu sous le nom de [[The Masters]], inauguré en [[1934]] ?  
+Quelle ville américaine, située sur le fleuve Savannah, est la troisième municipalité de l'État de Géorgie ?
 
-Quel est le nom de la ville où se trouve le [[Augusta National Golf Club]], réputé pour accueillir un des tournois majeurs du [[golf]] ?  
-
-Dans quelle ville a eu lieu le premier [[Masters]] féminin dans l'histoire du [[golf]] professionnel en [[2021]] ?
+Dans quelle ville de Géorgie, aux États-Unis, se dispute chaque année le Masters de golf ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ La ville d'[[Augusta]] a été fondée en 1736 et est aussi réputée pour être
 Un fait étonnant sur l'[[Augusta National Golf Club]] est qu'il était exclusivement réservé aux hommes jusqu'en 2012, lorsque les premières femmes membres, dont l'ancienne secrétaire d'État [[Condoleezza Rice]], ont été admises. 
 
 Un record peu connu est que l'[[Augusta National Golf Club]] est le seul parcours au monde sur lequel chaque trou est nommé d'après un arbre ou un buisson, reflétant la végétation luxuriante du site.
+
+###### Archives questions
+
+Quel est le nom de la ville où se trouve le [[Augusta National Golf Club]], réputé pour accueillir un des tournois majeurs du [[golf]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le lieu du tournoi annuel de [[golf]] connu sous le nom de [[The Masters]], inauguré en [[1934]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville a eu lieu le premier [[Masters]] féminin dans l'histoire du [[golf]] professionnel en [[2021]] ? <!-- cm003 archivée 2026-11-23 -->

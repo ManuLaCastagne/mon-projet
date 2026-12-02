@@ -27,11 +27,9 @@ culture_g_justification: "Sa victoire olympique avec Jappeloup est mémorable et
 
 ###### Questions
 
-En quelle année [[Pierre Durand]] a-t-il remporté la médaille d'or en saut d'obstacles aux [[Jeux olympiques de Séoul]] avec le cheval [[Jappeloup]] ? <!-- score: 8 -->
+Quel cavalier français a remporté le titre olympique de saut d'obstacles aux Jeux de [[Séoul]] en 1988, avec [[Jappeloup]] ?
 
-Qui est le cavalier français célèbre pour sa victoire incroyable lors des [[Championnats du monde de saut d'obstacles]] de [[1986]] avec le célèbre cheval [[Jappeloup]] ? <!-- score: 4 -->
-
-Quel athlète français a été désigné élu [[Champion des champions]] français par le journal [[L'Équipe]] en [[1988]] après sa performance exceptionnelle aux [[Jeux olympiques]] ?
+Quel cavalier est incarné par [[Guillaume Canet]] dans le film « Jappeloup » de Christian Duguay ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Ce qui distingue [[Durand]] dans l'histoire équestre est sa relation exceptionn
 Un détail peu connu est que [[Pierre Durand]] avait initialement abandonné sa carrière d'avocat pour se consacrer pleinement à l'[[équitation]], décision qui lui a permis d'atteindre des sommets inégalés dans ce sport. 
 
 En 1986, il a remporté la médaille d'or au Championnat du monde de saut d'obstacles à [[Aix-la-Chapelle]], confirmant ainsi sa place parmi les légendes de l'équitation française.
+
+###### Archives questions
+
+En quelle année [[Pierre Durand]] a-t-il remporté la médaille d'or en saut d'obstacles aux [[Jeux olympiques de Séoul]] avec le cheval [[Jappeloup]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le cavalier français célèbre pour sa victoire incroyable lors des [[Championnats du monde de saut d'obstacles]] de [[1986]] avec le célèbre cheval [[Jappeloup]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel athlète français a été désigné élu [[Champion des champions]] français par le journal [[L'Équipe]] en [[1988]] après sa performance exceptionnelle aux [[Jeux olympiques]] ? <!-- cm003 remplacée 2026-11-23 -->

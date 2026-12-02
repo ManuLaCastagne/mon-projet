@@ -27,11 +27,9 @@ culture_g_justification: "Connue surtout comme princesse de Monaco, avec un int�
 
 ###### Questions
 
-[[Quel]] événement sportif a vu la participation de [[Charlene Wittstock]] pour représenter son pays, [[l'Afrique du Sud]], lors des [[Jeux olympiques de Sydney]] en [[2000]] ?
+Quelle nageuse sud-africaine, née à Bulawayo en 1978, a participé aux Jeux olympiques de [[Sydney]] en 2000 ?
 
-[[Charlene Wittstock]] a remporté la médaille d'or lors des [[Jeux africains]] de [[1999]] dans quel sport ?
-
-Dans quelle discipline sportive [[Charlene Wittstock]] a-t-elle représenté [[l'Afrique du Sud]] avant de devenir la princesse de [[Monaco]] en [[2011]] ?
+Quelle ancienne nageuse sud-africaine est devenue princesse de [[Monaco]] en épousant le prince Albert II en 2011 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Avant de rejoindre la principauté, elle s'est distinguée lors des Championnats
 Fait étonnant, à l'âge de 18 ans, elle a remporté la traversée Durban-Midmar sur une distance de 7,5 kilomètres, un exploit impressionnant pour sa catégorie d'âge. 
 
 Elle a pris sa retraite sportive en 2007, après avoir représenté l'Afrique du Sud aux [[Jeux olympiques]] de [[Sydney]] en 2000, où elle a contribué à l'équipe du relais 4x100 mètres nage libre.
+
+###### Archives questions
+
+[[Quel]] événement sportif a vu la participation de [[Charlene Wittstock]] pour représenter son pays, [[l'Afrique du Sud]], lors des [[Jeux olympiques de Sydney]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Charlene Wittstock]] a remporté la médaille d'or lors des [[Jeux africains]] de [[1999]] dans quel sport ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle discipline sportive [[Charlene Wittstock]] a-t-elle représenté [[l'Afrique du Sud]] avant de devenir la princesse de [[Monaco]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->

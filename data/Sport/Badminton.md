@@ -27,11 +27,11 @@ culture_g_justification: "Sport olympique et populaire, le badminton revient ré
 
 ###### Questions
 
-Quel sport a été introduit aux Jeux olympiques d'été lors de l'édition de [[Barcelone]] en [[1992]] ?
+Quel sport de raquette, olympique depuis les Jeux de [[Barcelone]] en 1992, se joue avec un volant ?
 
-Quel sport de raquette est nommé d'après une propriété anglaise appelée [[Badminton House]], où il a été joué pour la première fois en [[1873]] ?
+Quel sport de raquette tient son nom d'un château anglais où il a été codifié à la fin du XIXe siècle ?
 
-Quel sport nécessite un volant souvent fabriqué à partir de plumes d'oie, historiquement originaire d'[[Asie]] avant de devenir populaire en [[Angleterre]] au XIXe siècle ?
+Dans quel sport le Danois Mads Pieler Kolding a-t-il frappé un volant à 426 km/h en 2017, un record en compétition ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Le [[badminton]] est un sport de raquette qui a vu sa première compétition off
 Un fait peu connu est que le record du smash le plus rapide jamais enregistré dans un match officiel de badminton appartient à [[Mads Pieler Kolding]], un joueur danois, qui a atteint une vitesse de 426 km/h en 2017, un exploit qui a surpris le monde entier. 
 
 Le badminton est un sport olympique depuis les [[Jeux olympiques]] de [[Barcelone]] en 1992, et depuis lors, il a captivé des audiences mondiales, bien que paradoxalement, sa popularité reste relativement modeste dans plusieurs pays occidentaux.
+
+###### Archives questions
+
+Quel sport de raquette est nommé d'après une propriété anglaise appelée [[Badminton House]], où il a été joué pour la première fois en [[1873]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sport a été introduit aux Jeux olympiques d'été lors de l'édition de [[Barcelone]] en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sport nécessite un volant souvent fabriqué à partir de plumes d'oie, historiquement originaire d'[[Asie]] avant de devenir populaire en [[Angleterre]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

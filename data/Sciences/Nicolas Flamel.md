@@ -4,7 +4,8 @@ tags:
   - Paris
   - Années_1380
   - XIVe
-debut: -1330
+debut: 1330
+debut_archive_cm030: -1330
 fin: 1418
 indice_1 : 
   - Alchimiste célèbre

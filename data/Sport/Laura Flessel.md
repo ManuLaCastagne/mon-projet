@@ -27,11 +27,11 @@ culture_g_justification: "Grande championne française d’escrime, utile pour l
 
 ###### Questions
 
-En quelle année [[Laura Flessel]] a-t-elle remporté sa première médaille d'or aux [[Jeux olympiques]] d'[[Atlanta]] ?
+Quelle épéiste française a remporté en 1996, à [[Atlanta]], le premier titre olympique de l'épée féminine ?
 
-Quelle athlète française détient le surnom de "[[La Guêpe]]" et a été porte-drapeau de la délégation française aux [[Jeux olympiques de Londres]] en [[2012]] ?
+Quelle escrimeuse française, surnommée « la Guêpe », a été porte-drapeau de la France aux Jeux de [[Londres]] en 2012 ?
 
-Quel membre de l'équipe de [[France]] a été cinq fois championne du monde d'[[escrime]] et a pris sa retraite en [[2018]] ?
+Quelle championne olympique d'escrime a été ministre des Sports de 2017 à 2018 dans le gouvernement d'[[Édouard Philippe]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Surnommée "La Guêpe", elle détient le record du plus grand nombre de particip
 En 1996, à [[Atlanta]], elle a remporté deux médailles d'or, marquant une avancée significative pour l'escrime française. 
 
 Fait étonnant, [[Laura Flessel]] a également été porte-drapeau de la délégation française lors des Jeux Olympiques de [[Londres]] en 2012, soulignant son statut d'icône nationale.
+
+###### Archives questions
+
+En quelle année [[Laura Flessel]] a-t-elle remporté sa première médaille d'or aux [[Jeux olympiques]] d'[[Atlanta]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle athlète française détient le surnom de "[[La Guêpe]]" et a été porte-drapeau de la délégation française aux [[Jeux olympiques de Londres]] en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de l'équipe de [[France]] a été cinq fois championne du monde d'[[escrime]] et a pris sa retraite en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

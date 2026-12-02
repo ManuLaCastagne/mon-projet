@@ -27,11 +27,9 @@ culture_g_justification: "Championne algérienne marquante, utile pour les Jeux 
 
 ###### Questions
 
-Dans quelle discipline [[Hassiba Boulmerka]] est-elle devenue la première femme africaine à remporter une médaille d'or aux [[Jeux olympiques d'été]] de [[1992]] ?
+Quelle athlète a offert à l'[[Algérie]] son premier titre olympique, sur 1 500 mètres aux Jeux de [[Barcelone]] en 1992 ?
 
-Quel est le nom de l'athlète algérienne qui a remporté le titre du [[1500 mètres]] féminin lors des [[Championnats du monde d'athlétisme de 1991]] à [[Tokyo]] ?
-
-Quelle célèbre coureuse a remporté la médaille d'or du [[1500 mètres]] aux [[Jeux méditerranéens de 1991]] réalisés à [[Athènes]] en [[Grèce]] ?
+Quelle coureuse algérienne a été championne du monde du 1 500 mètres à [[Tokyo]] en 1991 puis à Göteborg en 1995 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Elle est célèbre pour être la première femme arabe à remporter une médaill
 Un fait étonnant est que sa victoire a suscité une immense controverse dans son pays, car elle courait en short, un choix vestimentaire qui était alors critiqué par certains cercles conservateurs. 
 
 En 1991, elle a également établi un record en devenant la première femme africaine à remporter un titre mondial aux [[Championnats du monde d'athlétisme]] à [[Tokyo]], où elle a également gagné le 1500 mètres.
+
+###### Archives questions
+
+Dans quelle discipline [[Hassiba Boulmerka]] est-elle devenue la première femme africaine à remporter une médaille d'or aux [[Jeux olympiques d'été]] de [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'athlète algérienne qui a remporté le titre du [[1500 mètres]] féminin lors des [[Championnats du monde d'athlétisme de 1991]] à [[Tokyo]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle célèbre coureuse a remporté la médaille d'or du [[1500 mètres]] aux [[Jeux méditerranéens de 1991]] réalisés à [[Athènes]] en [[Grèce]] ? <!-- cm003 archivée 2026-11-23 -->

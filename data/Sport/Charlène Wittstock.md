@@ -26,11 +26,9 @@ culture_g_justification: "Son statut de princesse de Monaco assure une notoriét
 
 ###### Questions
 
-Dans quel sport [[Charlène Wittstock]] a-t-elle représenté l'[[Afrique du Sud]] aux [[Jeux olympiques de Sydney]] en [[2000]] ?
+Quelle ancienne nageuse, née en Rhodésie en 1978, a représenté l'[[Afrique du Sud]] aux Jeux de Sydney en 2000 ?
 
-Qui a remporté trois médailles d'or lors de la [[Coupe du Monde de Natation]] en [[2002]] avant de se marier avec le [[Prince Albert II de Monaco]] ?
-
-Quelle nageuse sud-africaine a pris sa retraite en [[2007]] après avoir remporté plusieurs compétitions internationales et est ensuite devenue [[princesse de Monaco]] ? <!-- score: 2 -->
+Quelle épouse du prince [[Albert II de Monaco]] s'engage pour l'éducation de l'enfant par le sport ?
 
 ###### Description
 
@@ -41,3 +39,11 @@ Avant de devenir [[Princesse de Monaco]] par son mariage avec le [[Prince Albert
 Un fait étonnant est que [[Charlène]] a battu un record personnel en terminant la course en 100 mètres dos crawlé en seulement 1 minute et 9 secondes, un temps enregistré lors d'une compétition locale en 1996.
 
 Elle a mis fin à sa carrière de nageuse professionnelle en 2007 pour se consacrer à des œuvres philanthropiques après avoir excellé dans le domaine du sport.
+
+###### Archives questions
+
+Dans quel sport [[Charlène Wittstock]] a-t-elle représenté l'[[Afrique du Sud]] aux [[Jeux olympiques de Sydney]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a remporté trois médailles d'or lors de la [[Coupe du Monde de Natation]] en [[2002]] avant de se marier avec le [[Prince Albert II de Monaco]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle nageuse sud-africaine a pris sa retraite en [[2007]] après avoir remporté plusieurs compétitions internationales et est ensuite devenue [[princesse de Monaco]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

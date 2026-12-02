@@ -4,7 +4,8 @@ tags:
   - Pise_Italie
   - Années_1600
   - XVIIe
-debut: -1564
+debut: 1564
+debut_archive_cm030: -1564
 fin: 1642
 indice_1 : 
   - Télescope

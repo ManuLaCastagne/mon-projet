@@ -25,7 +25,8 @@ questions:
 culture_g_score: 92
 culture_g_justification: "Œuvre fondatrice du film noir, extrêmement structurante grâce à Huston, Bogart, Hammett, Sam Spade et l’histoire des genres cinématographiques."
 ---
-![Image de Le Faucon maltais](https://upload.wikimedia.org/wikipedia/commons/b/b7/Recueil._%22Le_faucon_maltais%22_film_de_John_Huston_-_btv1b105226783_%2803_of_30%29.jpg)
+![Image de Le Faucon maltais](https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Maltese_Falcon_%281941_film_poster%29.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/b/b7/Recueil._%22Le_faucon_maltais%22_film_de_John_Huston_-_btv1b105226783_%2803_of_30%29.jpg -->
 
 ###### Questions
 
