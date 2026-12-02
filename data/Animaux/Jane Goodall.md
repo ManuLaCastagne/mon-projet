@@ -20,13 +20,11 @@ culture_g_justification: "Grande figure de la primatologie, fréquemment liée a
 
 ###### Questions
 
-Quelle primatologue s'est installée en Tanzanie pour mes recherches sur le terrain ? 
+Quelle primatologue britannique a mené ses recherches sur les chimpanzés en Tanzanie, dans le parc de Gombe ?
 
-Quelle primatologue est connue pour ses travaux sur le [[chimpanzé]], et a permis de reconsidérer la place de l'homme, des primates, et des autres animaux dans le règne animal ? <!-- score: 7 -->
+Quelle éthologue britannique a fondé en 1977 un institut à son nom, consacré à la protection de la biodiversité ?
 
-Dans le Gombe Stream, qui a commencé ses observations révolutionnaires sur certains animaux en 1960 ?  
-
-Quel célèbre anthropologue et paléontologue a encouragé [[Jane Goodall]] à se rendre en [[Afrique]] pour étudier le comportement des chimpanzés, débutant ainsi sa carrière en 1957 ?
+Quelle primatologue britannique a été la première à observer que les chimpanzés utilisent des outils pour s'alimenter ?
 
 ###### Description
 
@@ -37,3 +35,13 @@ Elle est notamment célèbre pour avoir découvert que les chimpanzés utilisaie
 Un fait étonnant est qu'elle a été la toute première à vivre parmi les chimpanzés, ce qui a radicalement changé la manière d'étudier les animaux sauvages sur le terrain. 
 
 En [[2002]], elle a été nommée [[Messagère de la Paix]] par l'Organisation des Nations Unies, mettant en lumière son engagement non seulement pour la primatologie, mais aussi pour les causes environnementales et humanitaires.
+
+###### Archives questions
+
+Quel célèbre anthropologue et paléontologue a encouragé [[Jane Goodall]] à se rendre en [[Afrique]] pour étudier le comportement des chimpanzés, débutant ainsi sa carrière en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle primatologue est connue pour ses travaux sur le [[chimpanzé]], et a permis de reconsidérer la place de l'homme, des primates, et des autres animaux dans le règne animal ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle primatologue s'est installée en Tanzanie pour mes recherches sur le terrain ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans le Gombe Stream, qui a commencé ses observations révolutionnaires sur certains animaux en 1960 ? <!-- cm003 archivée 2026-11-23 -->

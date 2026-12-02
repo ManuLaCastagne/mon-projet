@@ -28,11 +28,11 @@ culture_g_justification: "Grande spécialiste du disque, importante en athlétis
 
 ###### Questions
 
-Quel phénomène météorologique a interrompu la série victorieuse de [[Sandra Perkovic]] lors des [[Championnats d'Europe d'athlétisme 2016]] à [[Amsterdam]], où elle a tout de même remporté la médaille d'or ?
+Quelle lanceuse de disque croate a été sept fois de suite championne d'Europe, de 2010 à 2024 ?
 
-Quel exploit a réalisé [[Sandra Perkovic]] en 2017 en devenant la première femme à remporter cinq fois le [[Ligue de Diamant]] consécutivement dans le sport du [[lancer du disque]] ?
+Quelle discobole a remporté six fois la Ligue de diamant entre 2012 et 2017 ?
 
-Quelle athlète a marqué l'histoire en 2012 en devenant la première [[Croate]] à remporter une médaille d'or olympique dans une discipline d'athlétisme, précisément lors des [[Jeux olympiques de Londres]] ?
+Quelle athlète croate a été championne olympique du lancer du disque à [[Londres]] en 2012 puis à Rio en 2016 ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Quelle athlète a marqué l'histoire en 2012 en devenant la première [[Croate]]
 Un fait étonnant est qu'elle a été la première femme à remporter cinq titres consécutifs de championne d'Europe de lancer du disque de 2010 à 2018, un record inégalé à ce jour dans l'histoire de l'athlétisme européen.
 
 Dans son entourage personnel et professionnel, elle a souvent été associée à son entraîneur de longue date, [[Edis Elkasevic]], qui a joué un rôle crucial dans le développement de sa carrière et de ses performances exceptionnelles.
+
+###### Archives questions
+
+Quel phénomène météorologique a interrompu la série victorieuse de [[Sandra Perkovic]] lors des [[Championnats d'Europe d'athlétisme 2016]] à [[Amsterdam]], où elle a tout de même remporté la médaille d'or ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel exploit a réalisé [[Sandra Perkovic]] en 2017 en devenant la première femme à remporter cinq fois le [[Ligue de Diamant]] consécutivement dans le sport du [[lancer du disque]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle athlète a marqué l'histoire en 2012 en devenant la première [[Croate]] à remporter une médaille d'or olympique dans une discipline d'athlétisme, précisément lors des [[Jeux olympiques de Londres]] ? <!-- cm003 remplacée 2026-11-23 -->

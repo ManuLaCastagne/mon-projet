@@ -22,11 +22,7 @@ culture_g_justification: "Le ver à soie ouvre des questions sur la Chine, la so
 
 ###### Questions
 
-Quel animal, également connu sous le nom de [[ver à soie du mûrier]], est utilisé depuis environ 5000 ans pour produire de la soie en [[Chine]] ?
-
-Quel papillon, connu scientifiquement sous le nom de [[Bombyx mori]], est incapable de voler en raison de sa domestication ?
-
-Quel insecte a une importance économique majeure en Asie depuis l'an [[3000 av. J.-C.]], notamment pour sa capacité à produire des cocons soyeux ?
+Quel papillon domestique, inconnu à l'état sauvage, a pour chenille le ver à soie ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Originaire de [[Chine]], cet animal joue un rôle crucial dans la sériciculture
 Symboliquement, il a tenu une place importante dans les cultures asiatiques, incarnant la prospérité et la douceur grâce à sa production de soie.
 
 Fait étonnant : le [[Bombyx]] a été domestiqué il y a environ 5 000 ans, et les vers à soie ne peuvent plus survivre à l'état sauvage sans assistance humaine.
+
+###### Archives questions
+
+Quel papillon, connu scientifiquement sous le nom de [[Bombyx mori]], est incapable de voler en raison de sa domestication ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel insecte a une importance économique majeure en Asie depuis l'an [[3000 av. J.-C.]], notamment pour sa capacité à produire des cocons soyeux ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal, également connu sous le nom de [[ver à soie du mûrier]], est utilisé depuis environ 5000 ans pour produire de la soie en [[Chine]] ? <!-- cm003 archivée 2026-11-23 -->

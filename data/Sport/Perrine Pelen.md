@@ -27,11 +27,11 @@ culture_g_justification: "Skieuse française médaillée olympique, dont la carr
 
 ###### Questions
 
-Dans quelle compétition [[Perrine Pelen]] a-t-elle remporté une médaille de bronze en slalom lors des [[Jeux olympiques d'hiver de 1984]] à [[Sarajevo]] ?
+Quelle skieuse française a été sacrée championne du monde de slalom à Bormio en 1985 ?
 
-En quelle année [[Perrine Pelen]] a-t-elle été désignée [[Meilleure Skieuse du Monde]] par la [[Fédération internationale de ski]] après avoir remporté la [[Coupe du Monde]] de slalom géant ?
+Quelle skieuse alpine française a obtenu la médaille d'argent du slalom aux Jeux de [[Sarajevo]] en 1984 ?
 
-Sous quel titre honorifique [[Perrine Pelen]] a-t-elle été décorée lors de sa retraite sportive en 1986 pour sa contribution au sport français ?
+Quelle ancienne skieuse a dirigé le comité d'organisation des Championnats du monde de ski alpin 2023 à Méribel et Courchevel ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Elle a remporté trois médailles olympiques, dont deux de bronze et une d'argen
 Un fait étonnant peu connu à propos de [[Perrine Pelen]] est qu'elle détient le record d'être la première skieuse française à avoir remporté la Coupe du Monde du slalom en [[1980]]. 
 
 Après sa carrière sportive, elle a contribué au développement du ski en occupant des postes importants dans la gestion sportive, et elle a été nommée directrice de l'Office du Tourisme de [[Chambéry]] en [[2016]].
+
+###### Archives questions
+
+Dans quelle compétition [[Perrine Pelen]] a-t-elle remporté une médaille de bronze en slalom lors des [[Jeux olympiques d'hiver de 1984]] à [[Sarajevo]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quelle année [[Perrine Pelen]] a-t-elle été désignée [[Meilleure Skieuse du Monde]] par la [[Fédération internationale de ski]] après avoir remporté la [[Coupe du Monde]] de slalom géant ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sous quel titre honorifique [[Perrine Pelen]] a-t-elle été décorée lors de sa retraite sportive en 1986 pour sa contribution au sport français ? <!-- cm003 remplacée 2026-11-23 -->
