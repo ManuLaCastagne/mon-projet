@@ -23,7 +23,8 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Dramaturge français classique des quiz, Anouilh est associé à Antigone, au théâtre du XXe siècle et à plusieurs pièces célèbres."
 ---
-![Image de Jean Anouilh](https://upload.wikimedia.org/wikipedia/commons/0/07/GraveCatherineAndJeanAnouilhAndUrsulaWetzel-CimetiereDePully_RomanDeckert15012023.jpg)
+![Image de Jean Anouilh](https://upload.wikimedia.org/wikipedia/commons/7/73/Anouilh_1940_2b.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/0/07/GraveCatherineAndJeanAnouilhAndUrsulaWetzel-CimetiereDePully_RomanDeckert15012023.jpg -->
 
 ###### Questions
 

@@ -28,11 +28,11 @@ culture_g_justification: "Navigatrice connue pour son record du tour du monde et
 
 ###### Questions
 
-Quel navigateur britannique a établi le record du tour du monde à la voile en solitaire en [[2005]] ?
+Quelle navigatrice britannique a battu en 2005 le record du tour du monde à la voile en solitaire ?
 
-Quelle sportive a reçu le titre de Dame de l'[[Empire britannique]] pour ses exploits en voile en [[2005]] ?
+Quelle navigatrice britannique, deuxième du [[Vendée Globe]] 2000-2001, a été anoblie par la reine [[Élisabeth II]] ?
 
-Qui a fondé la [[Ellen MacArthur Foundation]] en [[2010]], se consacrant à promouvoir l'économie circulaire ?
+Quelle navigatrice britannique a créé en 2010 une fondation consacrée à l'économie circulaire ?
 
 ###### Description
 
@@ -43,3 +43,11 @@ Elle est devenue mondialement célèbre en 2005 en établissant le record du tou
 Fait peu connu, [[Ellen MacArthur]] a été inspirée à poursuivre une carrière dans la navigation après avoir lu le livre "Come Hell or High Water" de l'illustre marin britannique [[David Blagden]].
 
 En 2003, elle a été faite Dame Commandeur de l'Ordre de l'Empire britannique (DBE) pour ses services rendus à la voile, marquant ainsi son influence considérable dans le sport britannique.
+
+###### Archives questions
+
+Qui a fondé la [[Ellen MacArthur Foundation]] en [[2010]], se consacrant à promouvoir l'économie circulaire ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel navigateur britannique a établi le record du tour du monde à la voile en solitaire en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle sportive a reçu le titre de Dame de l'[[Empire britannique]] pour ses exploits en voile en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

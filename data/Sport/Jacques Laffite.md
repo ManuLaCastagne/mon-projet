@@ -27,11 +27,11 @@ culture_g_justification: "Pilote français notable de Formule 1 et commentateur 
 
 ###### Questions
 
-Dans quelle équipe de [[Formule 1]] [[Jacques Laffite]] a-t-il commencé sa carrière en [[1974]] ?
+Quel Français a gagné six courses en 176 départs de [[Formule 1]], entre 1974 et 1986 ?
 
 Quel pilote français a remporté le [[Grand Prix du Canada]] de [[Formule 1]] en [[1981]] au volant de sa [[Ligier]] ?
 
-Quel coureur automobile est devenu commentateur pour la télévision française après sa carrière de pilote, ayant notamment commenté la [[Formule 1]] pour [[TF1]] ?
+Quel consultant de [[TF1]] a commenté les courses automobiles de la chaîne de 1997 à 2012, après sa carrière de pilote ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Il a débuté en Formule 1 en 1974 et a remporté son premier Grand Prix en 1977
 Un fait étonnant et peu connu est qu'en 1981, lors du Grand Prix du Canada, [[Jacques Laffite]] a été impliqué dans la course la plus courte en termes de distance parcourue dans l'histoire de la Formule 1, interrompue après seulement 15 tours. 
 
 Il a également participé 176 fois à des Grands Prix, atteignant 6 victoires et 32 podiums avant de mettre un terme à sa carrière de pilote en 1986 suite à un grave accident.
+
+###### Archives questions
+
+Dans quelle équipe de [[Formule 1]] [[Jacques Laffite]] a-t-il commencé sa carrière en [[1974]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel coureur automobile est devenu commentateur pour la télévision française après sa carrière de pilote, ayant notamment commenté la [[Formule 1]] pour [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,11 @@ culture_g_justification: "Capitaine emblématique du XV de France, double vainqu
 
 ###### Questions
 
-En quelle année [[Jean-Pierre Rives]] a-t-il été nommé au [[Temple de la Renommée du Rugby]] pour sa brillante carrière dans le sport ?
+Quel troisième ligne aile du Stade toulousain a réalisé deux grands chelems avec le [[XV de France]], en 1977 et en 1981 ?
 
-Quel [[capitaine]] emblématique du XV de France, connu pour son style de jeu fougueux et ses cheveux blonds, a joué un rôle déterminant dans les années 1970 et 1980 et remporté deux [[Grands Chelems]] en 1977 et 1981 ?
+Quel rugbyman français, devenu sculpteur, a fait partie des fondateurs des Barbarians français en 1979 ?
 
-Quel joueur de rugby légendaire a été surnommé "[[Casque d'Or]]", et a également poursuivi une carrière d'artiste après sa retraite sportive ?
+Quel joueur de rugby français, devenu sculpteur après sa carrière, était surnommé « Casque d'or » ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Surnommé "Casque d'or" en raison de sa chevelure blonde, il a marqué l'histoir
 Un fait étonnant à noter est que [[Jean-Pierre Rives]] a été le premier joueur de rugby à être nommé [[Chevalier de la Légion d'honneur]] en 1984, une reconnaissance rarement attribuée à des sportifs. 
 
 Après sa carrière sportive, il s'est tourné vers l'art en devenant sculpteur, prouvant que ses talents débordent du cadre strictement sportif.
+
+###### Archives questions
+
+En quelle année [[Jean-Pierre Rives]] a-t-il été nommé au [[Temple de la Renommée du Rugby]] pour sa brillante carrière dans le sport ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[capitaine]] emblématique du XV de France, connu pour son style de jeu fougueux et ses cheveux blonds, a joué un rôle déterminant dans les années 1970 et 1980 et remporté deux [[Grands Chelems]] en 1977 et 1981 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur de rugby légendaire a été surnommé "[[Casque d'Or]]", et a également poursuivi une carrière d'artiste après sa retraite sportive ? <!-- cm003 remplacée 2026-11-23 -->

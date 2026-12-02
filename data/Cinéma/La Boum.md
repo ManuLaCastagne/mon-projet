@@ -31,10 +31,14 @@ culture_g_justification: "Grand classique populaire du cinéma français, incont
 
 Quel film français cultissime de 1980 a révélé l'actrice [[Sophie Marceau]] ? 
 
-Quelle chanson interprétée par [[Richard Sanderson]] est devenue un tube lié à un film de [[Claude Pinoteau]] sorti en 1980 ?
+Quel film de [[Claude Pinoteau]], sorti en 1980, a pour chanson-thème le slow « Reality », interprété par [[Richard Sanderson]] et composé par [[Vladimir Cosma]] ?
 
 Quel long-métrage, connu pour sa bande originale, a marqué la génération des adolescents des années 1980 et demeure un symbole du cinéma français de cette époque ?
 
 ###### Description
 
 [[La Boum]], film culte des années 80, est sorti en 1980 et a été réalisé par [[Claude Pinoteau]]. L'œuvre raconte les tribulations d'une adolescente, [[Vic Beretton]], incarnée par [[Sophie Marceau]], qui devient immédiatement une icône du cinéma français. Outre Sophie Marceau, le film met en scène des acteurs renommés tels que [[Claude Brasseur]] et [[Denise Grey]]. La bande originale du film, composée par [[Vladimir Cosma]], inclut le célèbre morceau "Reality", interprété par [[Richard Sanderson]], qui a contribué au succès international de [[La Boum]].
+
+###### Archives questions
+
+Quelle chanson interprétée par [[Richard Sanderson]] est devenue un tube lié à un film de [[Claude Pinoteau]] sorti en 1980 ? <!-- cm003 remplacée 2026-11-23 -->

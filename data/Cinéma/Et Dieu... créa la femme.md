@@ -33,7 +33,6 @@ culture_g_justification: "Film fondateur de l’image de Brigitte Bardot et de l
 
 Quel film a contribué malgré lui à faire de [[Saint-Tropez]] une destination touristique internationale grâce au succès en 1956 ? <!-- score: 5 -->
 
-Quel symbole de la liberté féminine des années 1950 a joué dans un film interdit aux moins de 18 ans à sa sortie en 1956, un record pour un film non pornographique français ? 
 ###### Description
 
 Et Dieu… créa la femme est un film réalisé par [[Roger Vadim]] et sorti en 1956, qui a marqué un tournant dans l’histoire du cinéma français en lançant la carrière internationale de [[Brigitte Bardot]].
@@ -43,3 +42,7 @@ Le film se déroule à [[Saint-Tropez]], alors encore village de pêcheurs, qui 
 À sa sortie, le film fut un immense scandale en France mais un triomphe aux [[États-Unis]], où il devint le film français le plus exporté de l’année 1957.
 
 Fait étonnant : [[Brigitte Bardot]] n’avait que **22 ans** lors du tournage et le film a été **interdit aux moins de 18 ans** à sa sortie, un record de l’époque pour un film français non pornographique.
+
+###### Archives questions
+
+Quel symbole de la liberté féminine des années 1950 a joué dans un film interdit aux moins de 18 ans à sa sortie en 1956, un record pour un film non pornographique français ? <!-- cm003 archivée 2026-11-23 -->

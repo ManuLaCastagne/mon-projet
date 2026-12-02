@@ -27,11 +27,11 @@ culture_g_justification: "Ballon d’or brésilien et vedette du Milan, réguli�
 
 ###### Questions
 
-Dans quelle équipe de football le joueur brésilien [[Kaka]] a-t-il remporté le [[Ballon d'or]] en [[2007]] ?
+Quel milieu offensif brésilien de l'[[AC Milan]] a reçu le [[Ballon d'or]] en 2007 ?
 
-Quel joueur de l'[[AC Milan]] a été nommé [[Joueur FIFA de l'année]] en [[2007]] ?
+Quel footballeur brésilien a rejoint le [[Real Madrid]] en 2009 pour environ 68 millions d'euros ?
 
-Quel célèbre footballeur a aidé le [[Brésil]] à remporter la [[Coupe des Confédérations]] en [[2005]] ?
+Quel milieu offensif brésilien, champion du monde en 2002, a remporté la [[Coupe des confédérations]] avec le [[Brésil]] en 2005 et en 2009 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Il a connu une carrière internationale remarquable, notamment avec le club de [
 En 2007, [[Kaka]] a également été couronné [[Ballon d'Or]], devenant le dernier joueur à remporter cette distinction avant la période de domination de [[Lionel Messi]] et [[Cristiano Ronaldo]].
 
 Un fait intéressant est que, avant de se consacrer entièrement au football, il a failli se lancer dans le tennis, un sport qu'il pratiquait intensément durant sa jeunesse.
+
+###### Archives questions
+
+Dans quelle équipe de football le joueur brésilien [[Kaka]] a-t-il remporté le [[Ballon d'or]] en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur de l'[[AC Milan]] a été nommé [[Joueur FIFA de l'année]] en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre footballeur a aidé le [[Brésil]] à remporter la [[Coupe des Confédérations]] en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

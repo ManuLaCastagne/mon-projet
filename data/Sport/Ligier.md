@@ -25,11 +25,9 @@ culture_g_justification: "Constructeur français lié à la F1, aux 24 Heures du
 
 ###### Questions
 
-Quel constructeur automobile est devenu célèbre en participant au championnat du monde de [[Formule 1]] de 1976 à 1996 avec des pilotes tels que [[Jacques Laffite]] et [[Olivier Panis]]?
+Quelle écurie française a disputé le championnat du monde de [[Formule 1]] de 1976 à 1996, avec des pilotes comme [[Jacques Laffite]] et [[Olivier Panis]] ?
 
-Quelle marque française a remporté les [[24 Heures du Mans]] en 1975 dans la catégorie [[GTP]] avec un modèle JS2? <!-- score: 5 -->
-
-Quel fabricant a commencé comme producteur de voitures sans permis avant de fabriquer des voitures de [[Formule 1]] sous la direction de [[Guy Ligier]]?
+Quel constructeur automobile français, basé à Abrest dans l'Allier, est spécialisé dans les voiturettes sans permis ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Un fait peu connu est que [[Ligier]] a été la première équipe entièrement f
 L'écurie a participé à la [[Formule 1]] jusqu'en [[1996]], se distinguant par son utilisation précoce d'un moteur turbo, une technologie qui dominera plus tard le sport. 
 
 En plus de la Formule 1, [[Ligier]] s'est diversifié avec succès dans la production de voitures sportives de petite taille et de véhicules sans permis, consolidant sa place dans l'industrie automobile française et mondiale.
+
+###### Archives questions
+
+Quel fabricant a commencé comme producteur de voitures sans permis avant de fabriquer des voitures de [[Formule 1]] sous la direction de [[Guy Ligier]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel constructeur automobile est devenu célèbre en participant au championnat du monde de [[Formule 1]] de 1976 à 1996 avec des pilotes tels que [[Jacques Laffite]] et [[Olivier Panis]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle marque française a remporté les [[24 Heures du Mans]] en 1975 dans la catégorie [[GTP]] avec un modèle JS2? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

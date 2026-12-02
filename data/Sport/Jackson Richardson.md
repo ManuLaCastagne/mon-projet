@@ -27,11 +27,11 @@ culture_g_justification: "Symbole du handball français et ancien meilleur joueu
 
 ###### Questions
 
-Dans quel sport [[Jackson Richardson]] a-t-il été nommé [[meilleur handballeur du monde]] par l'IHF en [[1995]] ?
+Quel handballeur français, né à [[La Réunion]], a été élu meilleur joueur du monde en 1995 ?
 
-Quel joueur français, nommé [[Jackson Richardson]], a participé aux [[Jeux olympiques]] de [[1992]] et [[2000]] ?
+Quel handballeur détient le record de 417 sélections en équipe de France ?
 
-Qui est le capitaine de l'équipe de [[France de handball]] qui a remporté le [[Championnat du monde de 2001]] ?
+Quel demi-centre était le capitaine de l'équipe de France championne du monde de handball en 2001, à Bercy ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Considéré comme l'un des meilleurs joueurs de handball de tous les temps, il a
 Un fait étonnant à son sujet est qu'il a participé à quatre [[Jeux Olympiques]], ce qui témoigne de sa longévité et de sa régularité au plus haut niveau international. 
 
 Après sa carrière professionnelle, il a transmis sa passion en devenant entraîneur, notamment de l'équipe nationale du [[Gabon]] en 2014.
+
+###### Archives questions
+
+Dans quel sport [[Jackson Richardson]] a-t-il été nommé [[meilleur handballeur du monde]] par l'IHF en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur français, nommé [[Jackson Richardson]], a participé aux [[Jeux olympiques]] de [[1992]] et [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le capitaine de l'équipe de [[France de handball]] qui a remporté le [[Championnat du monde de 2001]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,7 +23,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Groupe majeur du rock américain, régulièrement interrogé par ses chansons, ses membres, ses records et l’histoire de la musique populaire."
 ---
-![Image de Eagles](https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg)
+![Image de Eagles](https://upload.wikimedia.org/wikipedia/commons/1/11/The_Eagles_in_performance%2C_2008.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg -->
 
 ###### Questions
 

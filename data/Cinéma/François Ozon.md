@@ -35,8 +35,6 @@ Quel réalisateur français adapte [[Rainer Werner Fassbinder]] dans [[Peter von
 
 Quel réalisateur français a réalisé des films tels que [[8 femmes]], [[Swimming Pool]] et [[Grâce à Dieu]] qui ont marqué le cinéma au début du XXIe siècle ?
 
-À quel cinéaste doit-on attribuer l'influence significative sur le paysage du [[cinéma français]] contemporain depuis son premier long métrage en 1998 ? <!-- score: 4 -->
-
 ###### Description
 
 [[François Ozon]] est un réalisateur français de renom, connu pour sa capacité à naviguer entre les genres et à explorer des thèmes audacieux avec une précision stylistique. 
@@ -50,3 +48,5 @@ Un autre film marquant de sa carrière est [[Dans la maison]], sorti en 2012, qu
 ###### Archives questions
 
 Dans quel domaine [[François Ozon]] s'est-il fait connaître pour ses œuvres et ses contributions majeures depuis ses débuts ? <!-- cm003 remplacée 2026-11-23 -->
+
+À quel cinéaste doit-on attribuer l'influence significative sur le paysage du [[cinéma français]] contemporain depuis son premier long métrage en 1998 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

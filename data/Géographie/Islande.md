@@ -37,8 +37,6 @@ Quel pays nordique a été le premier à élire une femme au poste de président
 
 Quelle île de l'Atlantique Nord abrite le [[Parc national du Vatnajökull]], le plus grand glacier d'Europe par volume ? <!-- score: 4 -->
 
-Quel pays a été le premier à reconnaître la république indépendante de [[Lituanie]] en 1991 après la chute de l'Union soviétique ?
-
 ###### Description
 
 [[L'Islande]] est une île située dans l'Atlantique Nord, connue pour ses paysages volcaniques et glaciaires époustouflants, ainsi que pour être le pays le moins densément peuplé d'[[Europe]], avec seulement environ 360 000 habitants. 
@@ -48,3 +46,7 @@ Sa capitale, [[Reykjavik]], est la ville la plus septentrionale du monde, un fai
 Un fait étonnant est qu'[[Islande]] a été le premier pays au monde à élire démocratiquement une femme présidente, [[Vigdís Finnbogadóttir]], en 1980, marquant un pas significatif dans l'histoire des droits des femmes. 
 
 De plus, l'île est une plaque tournante pour l'observation d'aurores boréales grâce à sa situation proche du [[Cercle Arctique]].
+
+###### Archives questions
+
+Quel pays a été le premier à reconnaître la république indépendante de [[Lituanie]] en 1991 après la chute de l'Union soviétique ? <!-- cm003 archivée 2026-11-23 -->

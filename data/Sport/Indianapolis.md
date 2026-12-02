@@ -27,11 +27,9 @@ culture_g_justification: "Grande ville américaine associée à l’Indianapolis
 
 ###### Questions
 
-Dans quelle ville des [[États-Unis]] se déroule chaque année depuis [[1911]] la célèbre course de l'[[Indianapolis 500]] ?
+Quelle capitale de l'Indiana accueille chaque année une course automobile de 500 miles disputée depuis 1911 ?
 
-Quelle ville a accueilli les [[Finals NBA]] en [[2000]], lorsque les [[Indiana Pacers]] ont affronté les [[Los Angeles Lakers]] ?
-
-Quel est le lieu où se sont tenus les [[Jeux panaméricains]] de [[1987]] avec la participation de plus de 30 pays ?
+Quelle ville américaine a accueilli les [[Jeux panaméricains]] de 1987 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ C'est à Indianapolis que le célèbre pilote [[Jeff Gordon]], né en 1971 à [[
 En 2004, [[Indianapolis]] a accueilli le Grand Prix des États-Unis de [[Formule 1]], marquant un retour important de l'événement dans le pays après sa dernière édition en 1991 à [[Phoenix]]. 
 
 Fait étonnant, le [[Circuit Automobile d'Indianapolis]] peut accueillir jusqu'à 400 000 spectateurs, ce qui en fait le plus grand stade de sport automobile au monde en termes de capacité.
+
+###### Archives questions
+
+Dans quelle ville des [[États-Unis]] se déroule chaque année depuis [[1911]] la célèbre course de l'[[Indianapolis 500]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville a accueilli les [[Finals NBA]] en [[2000]], lorsque les [[Indiana Pacers]] ont affronté les [[Los Angeles Lakers]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le lieu où se sont tenus les [[Jeux panaméricains]] de [[1987]] avec la participation de plus de 30 pays ? <!-- cm003 remplacée 2026-11-23 -->

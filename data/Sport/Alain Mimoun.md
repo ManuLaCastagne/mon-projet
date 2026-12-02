@@ -27,11 +27,9 @@ culture_g_justification: "Champion olympique français emblématique, exploitabl
 
 ###### Questions
 
-Quel célèbre marathonien, né en [[Algérie]], a remporté la médaille d'or aux Jeux olympiques de [[Melbourne]] en [[1956]] après s'être incliné à plusieurs reprises face à [[Emil Zátopek]]?
+Quel athlète français, né en [[Algérie]], a remporté le marathon des Jeux olympiques de [[Melbourne]] en 1956 ?
 
-Quel athlète français a vu son nom associé à un stade en [[France]], notamment le [[stade Alain Mimoun]] à [[Bugeat]], en hommage à sa carrière sportive exceptionnelle?
-
-Qui a décroché un titre de champion renommé en remportant le [[marathon olympique]], ce qui lui a permis de concourir au plus haut niveau à l'âge de 35 ans, un exploit rare dans le monde de l'athlétisme?
+Quel athlète français compte 32 titres de champion de France et 86 sélections en équipe de France, un record ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Athlète français emblématique, il a remporté la médaille d'or du marathon a
 Un fait étonnant peu connu est qu'il a été le porteur du drapeau français lors de la cérémonie d'ouverture des Jeux olympiques d'été de [[Rome]] en 1960, quatre ans après son triomphe olympique. 
 
 Au cours de sa carrière, [[Alain Mimoun]] a également accumulé 33 titres de champion de France, un record impressionnant qui témoigne de son incroyable longévité et de sa polyvalence en athlétisme.
+
+###### Archives questions
+
+Quel athlète français a vu son nom associé à un stade en [[France]], notamment le [[stade Alain Mimoun]] à [[Bugeat]], en hommage à sa carrière sportive exceptionnelle? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre marathonien, né en [[Algérie]], a remporté la médaille d'or aux Jeux olympiques de [[Melbourne]] en [[1956]] après s'être incliné à plusieurs reprises face à [[Emil Zátopek]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a décroché un titre de champion renommé en remportant le [[marathon olympique]], ce qui lui a permis de concourir au plus haut niveau à l'âge de 35 ans, un exploit rare dans le monde de l'athlétisme? <!-- cm003 archivée 2026-11-23 -->
