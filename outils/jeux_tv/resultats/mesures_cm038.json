@@ -1,0 +1,146 @@
+[
+ {
+  "id": "TV0p1syaDYU",
+  "url": "https://www.youtube.com/watch?v=TV0p1syaDYU",
+  "titre": "Emission Intégrale - Le Meilleur de Questions pour un Champion -   22 mai 2020",
+  "date": "20241124",
+  "duree_s": 1767,
+  "sous_titres_manuels": [],
+  "sous_titres_auto": [
+   "fr",
+   "fr-orig"
+  ],
+  "t_sous_titres_s": 5.9,
+  "sous_titres": {
+   "mots": 4611,
+   "points_interrogation": 0,
+   "top": 21,
+   "je_suis": 22
+  },
+  "t_audio_s": 4.7,
+  "audio_mo": 25.5,
+  "t_whisper_s": 218.1,
+  "whisper": {
+   "segments": 711,
+   "mots": 4617,
+   "points_interrogation": 83,
+   "top": 21,
+   "je_suis": 22,
+   "facteur_temps_reel": 8.1
+  },
+  "accord_sous_titres_whisper": 0.855
+ },
+ {
+  "id": "fGutH15Y-qc",
+  "url": "https://www.youtube.com/watch?v=fGutH15Y-qc",
+  "titre": "Emission Intégrale - Le Meilleur de Questions pour un Champion -   27 mai 2020",
+  "date": "20241128",
+  "duree_s": 1759,
+  "sous_titres_manuels": [],
+  "sous_titres_auto": [
+   "fr",
+   "fr-orig"
+  ],
+  "t_sous_titres_s": 2.4,
+  "sous_titres": {
+   "mots": 4831,
+   "points_interrogation": 0,
+   "top": 16,
+   "je_suis": 7
+  },
+  "erreur": "DownloadError: \u001b[0;31mERROR:\u001b[0m unable to download video data: HTTP Error 403: Forbidden"
+ },
+ {
+  "id": "o09r23kvO_I",
+  "url": "https://www.youtube.com/watch?v=o09r23kvO_I",
+  "titre": "Emission Intégrale - Le Meilleur de Questions pour un Champion -   19 mai 2020",
+  "date": "20241029",
+  "duree_s": 1844,
+  "sous_titres_manuels": [],
+  "sous_titres_auto": [
+   "fr",
+   "fr-orig"
+  ],
+  "t_sous_titres_s": 1.9,
+  "sous_titres": {
+   "mots": 4770,
+   "points_interrogation": 0,
+   "top": 13,
+   "je_suis": 8
+  },
+  "t_audio_s": 4.1,
+  "audio_mo": 27.1,
+  "t_whisper_s": 142.5,
+  "whisper": {
+   "segments": 848,
+   "mots": 5004,
+   "points_interrogation": 84,
+   "top": 15,
+   "je_suis": 8,
+   "facteur_temps_reel": 12.9
+  },
+  "accord_sous_titres_whisper": 0.849
+ },
+ {
+  "id": "s6suklXAVYQ",
+  "url": "https://www.youtube.com/watch?v=s6suklXAVYQ",
+  "titre": "Emission Intégrale - Le Meilleur de Questions pour un Champion -   13 avril 2020",
+  "date": "20241014",
+  "duree_s": 1800,
+  "sous_titres_manuels": [],
+  "sous_titres_auto": [
+   "fr",
+   "fr-orig"
+  ],
+  "t_sous_titres_s": 12.3,
+  "sous_titres": {
+   "mots": 4850,
+   "points_interrogation": 0,
+   "top": 21,
+   "je_suis": 8
+  },
+  "t_audio_s": 5.1,
+  "audio_mo": 25.8,
+  "t_whisper_s": 131.9,
+  "whisper": {
+   "segments": 1108,
+   "mots": 5040,
+   "points_interrogation": 81,
+   "top": 22,
+   "je_suis": 9,
+   "facteur_temps_reel": 13.6
+  },
+  "accord_sous_titres_whisper": 0.851
+ },
+ {
+  "id": "sGzUyBtRuNs",
+  "url": "https://www.youtube.com/watch?v=sGzUyBtRuNs",
+  "titre": "Emission Intégrale - Le Meilleur de Questions pour un Champion -   24 avril 2020",
+  "date": "20241018",
+  "duree_s": 1763,
+  "sous_titres_manuels": [],
+  "sous_titres_auto": [
+   "fr",
+   "fr-orig"
+  ],
+  "t_sous_titres_s": 12.4,
+  "sous_titres": {
+   "mots": 4661,
+   "points_interrogation": 0,
+   "top": 19,
+   "je_suis": 9
+  },
+  "t_audio_s": 8.0,
+  "audio_mo": 25.2,
+  "t_whisper_s": 127.2,
+  "whisper": {
+   "segments": 802,
+   "mots": 4862,
+   "points_interrogation": 139,
+   "top": 22,
+   "je_suis": 10,
+   "facteur_temps_reel": 13.9
+  },
+  "accord_sous_titres_whisper": 0.863
+ }
+]
