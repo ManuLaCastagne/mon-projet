@@ -42,9 +42,13 @@ Les PR de l'application `culture-max` passent toujours par le PO.
 ## Priorité : les signalements du PO (CM-020)
 
 Avant toute sélection automatique, traiter les tickets **ouverts** du dépôt `ManuLaCastagne/culture-max`
-portant l'étiquette `signalement` (`gh api "repos/ManuLaCastagne/culture-max/issues?labels=signalement&state=open"`).
-Chaque ligne du corps a la forme `- [type] Thème/Fiche · jeu TV? · « question »`, type ∈ fausse, mal posée,
-pas pertinente, image, date. Ces questions comptent dans le lot de 100 et passent en premier.
+créés par l'application : étiquette `signalement` **ou** corps contenant le marqueur `<!-- culturemax-signalements v1 -->`
+(l'étiquette se perd parfois quand le ticket est créé depuis l'iPhone). Lister tous les tickets ouverts
+(`gh api "repos/ManuLaCastagne/culture-max/issues?state=open&per_page=100"`, en écartant les demandes de fusion) et garder
+ceux qui portent l'un ou l'autre.
+Chaque ligne du corps a la forme `- [type] Thème/Fiche · jeu TV? · « question ou précision »`, type ∈ fausse, mal posée,
+pas pertinente, image, date, description, nom, création. Une précision du PO apparaît sous la forme `précision : …` :
+c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lot de 100 et passent en premier.
 
 - `fausse` / `mal posée` (question de la section `###### Questions`) : vérifier, puis `corriger` ou `reecrire`
   avec les règles ci-dessous (retrouver le rang dans la fiche par le texte de la question).
@@ -58,6 +62,11 @@ pas pertinente, image, date. Ces questions comptent dans le lot de 100 et passen
   depuis le 25/11/2026. Si la date est fausse, la corriger dans le frontmatter et garder l'ancienne valeur dans une clé
   `debut_archive_cm030` / `fin_archive_cm030` (jamais de suppression). Si la fiche mélange deux concepts (ex. un film et
   une personne), ne rien corriger et lister le cas pour le PO. Si rien de sûr : laisser tel quel.
+- `description` (CM-036) : vérifier chaque affirmation de la description de la fiche (sources comme pour CM-034) et
+  corriger avec `corriger_faits.py` (ancienne version archivée dans `###### Archives description`). Si rien de faux
+  n'est trouvé, le dire dans le ticket.
+- `nom` (CM-036) : renommer selon la méthode de renommage (`git mv`, ancien nom dans `aliases`, liens `[[...]]`
+  redirigés, aucun indice ni question qui contienne le nouveau nom). Si le bon nom n'est pas certain : question au PO.
 - Une fois le lot publié : commenter chaque ticket traité (ce qui a été fait, lien vers la demande de fusion),
   puis le fermer (`gh api -X PATCH repos/ManuLaCastagne/culture-max/issues/<n> -f state=closed`).
 
