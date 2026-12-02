@@ -25,11 +25,9 @@ culture_g_justification: "Nom lié à la fois au mythe de Pygmalion et au récit
 
 ###### Questions
 
-Quel personnage de la [[mythologie grecque]], représenté comme une statue sculptée par [[Pygmalion]], a été animé par la déesse [[Aphrodite]] ?
+Quel nom donne-t-on, depuis l'époque moderne, à la statue de [[Pygmalion]] animée par [[Aphrodite]] ?
 
-Quelle [[Néréide]] est tombée amoureuse du cyclope [[Polyphème]], selon la [[mythologie grecque]] ?
-
-Dans quelle légende de la Grèce antique, un sculpteur tombe amoureux de sa propre création nommée [[Galatée]], une statue en ivoire ?
+Quelle Néréide, fille de [[Nérée]], est aimée du cyclope [[Polyphème]] ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Son histoire tragique fait partie des récits les plus émouvants de l’[[Odyss
 Un fait étonnant concernant [[Galatée]] est qu’elle aurait donné son nom à un moineau, trouvé mort sur le lieu de sa légendaire rencontre avec [[Acis]], établissement d’un enregistrement dans le domaine des contes grecs sur le plus grand nombre de réinterprétations artistiques au fil des siècles. 
 
 Cette histoire a inspiré de nombreux artistes à travers les âges, dont le célèbre peintre [[Raphaël (peintre)]], qui en 1512, a réalisé une fresque nommée "La Galatée" dans la [[Villa Farnesina]] de Rome, démontrant l'impact durable de cette légende dans l'art européen.
+
+###### Archives questions
+
+Dans quelle légende de la Grèce antique, un sculpteur tombe amoureux de sa propre création nommée [[Galatée]], une statue en ivoire ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage de la [[mythologie grecque]], représenté comme une statue sculptée par [[Pygmalion]], a été animé par la déesse [[Aphrodite]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle [[Néréide]] est tombée amoureuse du cyclope [[Polyphème]], selon la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->

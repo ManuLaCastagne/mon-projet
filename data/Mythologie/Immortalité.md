@@ -23,13 +23,9 @@ culture_g_justification: "L’immortalité constitue un motif transversal des my
 
 ###### Questions
 
-Dans la [[mythologie grecque]], quelle faculté surnaturelle était associée au [[jardin des Hespérides]] ?
+Que cherche à obtenir [[Gilgamesh]] après la mort de son ami [[Enkidu]], dans l'épopée mésopotamienne ?
 
-Quel est le désir central de [[Gilgamesh]] dans l'épopée mésopotamienne datant d'environ [[2100 avant J.-C.]] après la mort de son ami [[Enkidu]] ?
-
-Quel est le cadeau refusé à [[Tithon]] par [[Zeus]], bien qu'il lui ait accordé de vivre éternellement, selon la [[mythologie grecque]] ?
-
-Quel fruit des [[Hespérides]], obtenu par [[Héraclès]], est supposé conférer l'[[immortalité]] dans la [[mythologie grecque]] ?
+Que demanda Éos à Zeus pour son amant [[Tithon]], en oubliant de réclamer aussi la jeunesse éternelle ?
 
 ###### Description
 
@@ -40,3 +36,13 @@ Contrairement à des personnages comme [[Tithon]], à qui [[Eos]], la déesse de
 Fait étonnant, dans la mythologie nordique, les dieux, tels qu'[[Odin]] et [[Thor]], préservent leur immortalité en mangeant chaque jour les pommes dorées de [[Idunn]], ce qui montre une perspective unique où la longévité divine repose sur un fruit.  
 
 En 750 avant J.-C., l'Épopée de [[Gilgamesh]], l'un des plus anciens récits littéraires du monde parfois daté du XVIIIe siècle avant J.-C., raconte la quête de [[Gilgamesh]] pour la vie éternelle, une odyssée qui préfigure déjà les préoccupations humaines autour de l'immortalité.
+
+###### Archives questions
+
+Quel fruit des [[Hespérides]], obtenu par [[Héraclès]], est supposé conférer l'[[immortalité]] dans la [[mythologie grecque]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le désir central de [[Gilgamesh]] dans l'épopée mésopotamienne datant d'environ [[2100 avant J.-C.]] après la mort de son ami [[Enkidu]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le cadeau refusé à [[Tithon]] par [[Zeus]], bien qu'il lui ait accordé de vivre éternellement, selon la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans la [[mythologie grecque]], quelle faculté surnaturelle était associée au [[jardin des Hespérides]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -25,11 +25,9 @@ culture_g_justification: "Zéphyr est un repère classique pour le vent d'ouest,
 
 ###### Questions
 
-Quel vent doux du [[Printemps]] est personnifié dans la [[mythologie grecque]] sous le nom de [[Zéphyr]], souvent associé à la région de [[Thrace]] ?
+Quel dieu grec personnifie le vent d'ouest, doux et printanier ?
 
-Quelle figure mythologique, représentant le vent de l'ouest, est mentionnée dans l'œuvre de [[Hésiode]], "La Théogonie", datant de la fin du VIIIe siècle av. J.-C. ? <!-- score: 4 -->
-
-Quel personnage mythologique a épousé la nymphe [[Chloris]] et est fréquemment représenté dans la peinture de la Renaissance, notamment dans "Le Printemps" de [[Botticelli]] en 1482 ?
+Quel dieu des vents, époux de la nymphe [[Chloris]], figure dans « Le Printemps » de [[Botticelli]] ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Fils de [[Astrée]] et [[Éos]], il est fréquemment associé aux jardins et à 
 Un fait étonnant à son sujet est que selon certaines interprétations mythologiques, Zéphyr aurait demandé à [[Éole]], le gardien des vents, de créer un calme plat pour permettre à [[Apollon]] de gagner une course en char lors d’une compétition divine. 
 
 De plus, Zéphyr est également connu pour avoir été l'amant de [[Hyacinthe]], un beau jeune homme qu'il aurait accidentellement tué par jalousie avec un disque, menant à la création de la fleur de jacinthe en son honneur.
+
+###### Archives questions
+
+Quel vent doux du [[Printemps]] est personnifié dans la [[mythologie grecque]] sous le nom de [[Zéphyr]], souvent associé à la région de [[Thrace]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage mythologique a épousé la nymphe [[Chloris]] et est fréquemment représenté dans la peinture de la Renaissance, notamment dans "Le Printemps" de [[Botticelli]] en 1482 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle figure mythologique, représentant le vent de l'ouest, est mentionnée dans l'œuvre de [[Hésiode]], "La Théogonie", datant de la fin du VIIIe siècle av. J.-C. ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

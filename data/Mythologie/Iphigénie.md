@@ -26,11 +26,11 @@ culture_g_justification: "Iphigénie est une figure tragique utile pour croiser 
 
 ###### Questions
 
-Dans quel opéra de [[Christoph Willibald Gluck]] créé en 1774, une jeune princesse grecque est-elle destinée à être sacrifiée par son père, [[Agamemnon]] ?
+Quelle princesse grecque est l'héroïne de l'opéra de [[Christoph Willibald Gluck]] créé à Paris en 1774 ?
 
-Quelle héroïne de la [[mythologie grecque]], fille de [[Clytemnestre]] et [[Agamemnon]], est sauvée de son sacrifice dans l'œuvre "Iphigénie en Tauride" publiée en 1779 ?
+Quelle fille d'[[Agamemnon]] fut, selon certaines versions, sauvée du sacrifice par Artémis et emmenée en Tauride ?
 
-Quel personnage mythologique voit son histoire être racontée dans la tragédie "Iphigénie" de [[Jean Racine]], pièce créée en 1674 ? <!-- score: 9 -->
+Quelle héroïne grecque, sœur d'Oreste et d'Électre, appartient à la famille maudite des Atrides ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Selon la légende, elle a été offerte en sacrifice par son père pour apaiser 
 Cependant, dans une version moins connue du mythe, Iphigénie aurait été remplacée au dernier moment par un cerf sur l'autel, et aurait ensuite été transportée vers [[Tauride]] par Artémis elle-même. 
 
 Un fait étonnant : il existe des spéculations selon lesquelles certains aspects de sa légende pourraient être inspirés par de véritables rituels pratiqués autour de 1200 av. J.-C., époque correspondant à des bouleversements historiques en [[Grèce antique]].
+
+###### Archives questions
+
+Quelle héroïne de la [[mythologie grecque]], fille de [[Clytemnestre]] et [[Agamemnon]], est sauvée de son sacrifice dans l'œuvre "Iphigénie en Tauride" publiée en 1779 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage mythologique voit son histoire être racontée dans la tragédie "Iphigénie" de [[Jean Racine]], pièce créée en 1674 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel opéra de [[Christoph Willibald Gluck]] créé en 1774, une jeune princesse grecque est-elle destinée à être sacrifiée par son père, [[Agamemnon]] ? <!-- cm003 remplacée 2026-11-23 -->
