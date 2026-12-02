@@ -54,7 +54,16 @@ c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lo
   avec les règles ci-dessous (retrouver le rang dans la fiche par le texte de la question).
 - `pas pertinente` : verdict `ecarter` (archivée, jamais supprimée).
 - Question marquée `jeu TV` (propriété `questions:` de l'en-tête) : voir « Questions d'origine des jeux TV » ci-dessous.
-- `image` : chercher l'image correcte du sujet sur Wikimedia Commons ou Wikidata (propriété P18), vérifier
+- `image` **avec un choix du PO** (`« choix : File:Nom.jpg »`, CM-037) : poser ce choix tel quel avec
+  `images.poser_image_choisie(texte, nom_fiche, images.nom_choisi(q))` (ancienne image gardée en commentaire
+  `<!-- image remplacée (cm037, choix du PO) : URL -->`, ou ajout juste après l'en-tête si la fiche n'en avait pas).
+  Ne pas juger le contenu de l'image : c'est le choix du PO. Vérifier seulement que le fichier existe sur Commons
+  (`curl -sI` sur `https://commons.wikimedia.org/wiki/File:Nom.jpg` → 200) ; sinon, question au PO dans le ticket.
+- `image` **sans choix** :
+  - fiche d'une **personne réelle** : ne jamais chercher ni choisir de photo. Retirer l'image fausse en la gardant en
+    commentaire `<!-- image archivée (cm037), signalée par le PO : URL -->` et répondre dans le ticket que le PO peut
+    choisir la photo depuis l'application (« Image incorrecte » puis lien Commons).
+  - autre sujet (lieu, œuvre, objet, animal…) : chercher l'image correcte du sujet sur Wikimedia Commons ou Wikidata (propriété P18), vérifier
   qu'elle représente bien le sujet, et remplacer le lien de l'image en tête de fiche ; garder l'ancien lien
   dans un commentaire HTML `<!-- image remplacée (cm020) : URL -->` juste en dessous. Si rien de sûr : laisser tel quel.
 - `date` (CM-030, jeu « Avant ou après ? ») : la ligne porte `« date affichée : … »`. Vérifier `debut` (naissance pour
