@@ -7466,12 +7466,12 @@
    "lot": "39",
    "questions": 102,
    "verdicts": {
-    "corriger": 11,
+    "corriger": 10,
     "garder": 57,
     "reecrire": 14,
-    "ecarter": 20
+    "ecarter": 21
    },
-   "qa": "agent séparé, 15 questions (8 corriger + 7 réécrire) : 13 OK, 2 doutes levés"
+   "qa": "agent séparé, 15 questions (8 corriger + 7 réécrire) : 13 OK, 2 doutes levés ; Triplettes écartée (reformulation en doublon), application effective au commit suivant"
   }
  ]
 }
