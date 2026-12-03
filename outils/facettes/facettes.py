@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+"""CM-044 — Facettes structurées des fiches, tirées de Wikidata (pique sur Littérature et Cinéma).
+
+But : permettre des « tiroirs » fiables (écrivains suisses, films de réalisateurs italiens, nés au XXe siècle,
+ayant écrit telle œuvre…). Les tags du coffre ne suffisent pas : « Suisse » y veut dire « en rapport avec la
+Suisse », pas « de nationalité suisse », et rien ne dit si une fiche est une personne ou une œuvre.
+
+Méthode, sans IA et sans toucher aux fiches :
+  1. Chaque fiche est rattachée à l'élément Wikidata dont l'article Wikipédia FR porte son nom (ou un alias),
+     par requêtes SPARQL groupées (une requête pour 80 fiches).
+  2. Contrôles : une page d'homonymie, une date de la fiche qui ne colle pas (± 2 ans), ou aucun article →
+     « à trancher », sans facettes devinées.
+  3. Facettes gardées : nature, métiers (et leur famille), nationalités, naissance, mort, année de l'œuvre,
+     auteurs, réalisateurs. Une œuvre est reliée à la fiche de son auteur quand les deux sont dans le coffre.
+  4. Sortie : resultats/facettes_<thèmes>.json (source et statut pour chaque fiche) et un rapport chiffré.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+import time
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import yaml
+
+ICI = Path(__file__).resolve().parent
+COFFRE = ICI.parent.parent / "data"
+RESULTATS = ICI / "resultats"
+SPARQL = "https://query.wikidata.org/sparql"
+AGENT = "CultureMax/0.1 (outil personnel de revision ; requetes groupees, peu frequentes)"
+PAQUET = 80
+
+HOMONYMIE = "Q4167410"
+NATURES = {  # élément Wikidata « nature de l'élément » (P31) → nature lisible, du plus précis au plus large
+    "Q5": "personne",
+    "Q11424": "film", "Q24862": "film", "Q506240": "film", "Q202866": "film", "Q229390": "film", "Q93204": "film",
+    "Q5398426": "série", "Q526877": "série", "Q1259759": "série", "Q21191270": "série",
+    "Q7725634": "œuvre écrite", "Q8261": "œuvre écrite", "Q571": "œuvre écrite", "Q47461344": "œuvre écrite",
+    "Q49084": "œuvre écrite", "Q5185279": "œuvre écrite", "Q25379": "œuvre écrite", "Q1279564": "œuvre écrite",
+    "Q725377": "œuvre écrite", "Q14406742": "œuvre écrite", "Q1667921": "œuvre écrite", "Q482994": "œuvre musicale",
+    "Q95074": "personnage", "Q15632617": "personnage", "Q15773347": "personnage", "Q3658341": "personnage",
+    "Q4271324": "personnage", "Q15711870": "personnage",
+}
+FAMILLES = [  # famille de métier : mots qui la signalent dans le libellé français du métier
+    ("écrivain", ["écrivain", "romanci", "poète", "poétesse", "dramaturge", "essayiste", "nouvelliste", "librettiste",
+                   "fabuliste", "mémorialiste", "auteur", "autrice", "parolier", "parolière"]),
+    ("cinéaste", ["réalisat", "cinéaste"]),
+    ("acteur", ["acteur", "actrice", "comédien", "comédienne"]),
+    ("scénariste", ["scénariste"]),
+    ("producteur", ["producteur", "productrice"]),
+    ("musicien", ["chanteu", "compositeu", "musicien", "musicienne", "pianiste", "guitariste", "violoniste"]),
+    ("philosophe", ["philosophe"]),
+    ("journaliste", ["journaliste", "chroniqueu"]),
+    ("dessinateur", ["dessinat", "bédéiste", "illustrat", "auteur de bande dessinée"]),
+    ("historien", ["historien"]),
+    ("critique", ["critique"]),
+    ("linguiste", ["linguiste", "grammairien", "lexicographe"]),
+    ("homme politique", ["homme politique", "femme politique", "diplomate"]),
+]
+
+
+PAYS_MODERNES = {
+    "Empire russe": "Russie", "Union des républiques socialistes soviétiques": "Russie", "Russie": "Russie",
+    "royaume d'Italie": "Italie", "Italie": "Italie", "Royaume de Sardaigne": "Italie", "États pontificaux": "Italie",
+    "Royaume-Uni de Grande-Bretagne et d'Irlande": "Royaume-Uni", "royaume de Grande-Bretagne": "Royaume-Uni",
+    "royaume d'Angleterre": "Royaume-Uni", "Royaume-Uni": "Royaume-Uni",
+    "Empire allemand": "Allemagne", "république de Weimar": "Allemagne", "Troisième Reich": "Allemagne",
+    "Allemagne de l'Ouest": "Allemagne", "République démocratique allemande": "Allemagne", "royaume de Prusse": "Allemagne",
+    "Allemagne": "Allemagne", "Autriche-Hongrie": "Autriche", "empire d'Autriche": "Autriche", "Autriche": "Autriche",
+    "royaume de France": "France", "Premier Empire": "France", "Second Empire": "France", "France": "France",
+    "Troisième République": "France", "Royaume des Pays-Bas": "Pays-Bas", "Tchécoslovaquie": "Tchéquie",
+    "Yougoslavie": "Yougoslavie (ex-)", "Empire ottoman": "Turquie",
+}
+THEME_FAMILLES = {"Littérature": ["écrivain", "dessinateur", "philosophe", "linguiste"], "Cinéma": ["cinéaste", "acteur"]}
+
+
+def pays_modernes(pays: set[str]) -> list[str]:
+    return sorted({PAYS_MODERNES.get(p, p) for p in pays})
+
+
+def familles_principales(toutes: list[str], indices: list[str], theme: str) -> list[str]:
+    """Le métier « principal » : celui que nomment les indices ou la justification de la fiche ; à défaut, celui du thème."""
+    texte = " | ".join(indices).lower()
+    nommees = [f for f, mots in FAMILLES if f in toutes and any(w in texte for w in mots)]
+    if nommees:
+        return nommees
+    return [f for f in THEME_FAMILLES.get(theme, []) if f in toutes][:1]
+
+
+# --- Lecture du coffre -----------------------------------------------------------------------------------------
+
+def lire_fiches(themes: list[str], coffre: Path = COFFRE) -> list[dict]:
+    res = []
+    for th in themes:
+        for f in sorted((coffre / th).glob("*.md")):
+            t = f.read_text(encoding="utf-8")
+            m = re.match(r"---\n(.*?)\n---", t, re.S)
+            try:
+                d = (yaml.safe_load(m.group(1)) if m else {}) or {}
+            except yaml.YAMLError:
+                d = {}
+            alias = d.get("aliases") or []
+            indices = []
+            for k in range(1, 7):
+                v = d.get(f"indice_{k}") or d.get(f"indice_{k} ")
+                indices += [str(x) for x in (v if isinstance(v, list) else [v]) if x]
+            indices += [str(d[k]) for k in ("culture_g_justification", "description") if d.get(k)]
+            res.append({"nom": f.stem, "theme": th, "debut": annee(d.get("debut")), "fin": annee(d.get("fin")),
+                        "alias": [a for a in (alias if isinstance(alias, list) else [alias]) if isinstance(a, str)],
+                        "indices": indices})
+    return res
+
+
+def annee(v) -> int | None:
+    m = re.match(r"^\s*(-?\d{1,4})", str(v)) if v not in (None, "") else None
+    return int(m.group(1)) if m else None
+
+
+# --- Wikidata --------------------------------------------------------------------------------------------------
+
+def echapper(t: str) -> str:
+    return t.replace("\\", "\\\\").replace('"', '\\"')
+
+
+def requete(titres: list[str]) -> str:
+    valeurs = " ".join(f'"{echapper(t)}"@fr' for t in titres)
+    return f"""SELECT ?titre ?item ?type ?metierLabel ?paysLabel ?naissance ?mort ?publication ?auteur ?realisateur WHERE {{
+  VALUES ?titre {{ {valeurs} }}
+  ?article schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> ; schema:name ?titre .
+  OPTIONAL {{ ?item wdt:P31 ?type }}
+  OPTIONAL {{ ?item wdt:P106 ?metier }}
+  OPTIONAL {{ ?item wdt:P27 ?pays }}
+  OPTIONAL {{ ?item wdt:P569 ?naissance }}
+  OPTIONAL {{ ?item wdt:P570 ?mort }}
+  OPTIONAL {{ ?item wdt:P577 ?publication }}
+  OPTIONAL {{ ?item wdt:P50 ?auteur }}
+  OPTIONAL {{ ?item wdt:P57 ?realisateur }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
+}}"""
+
+
+def interroger(titres: list[str], essais: int = 4) -> list[dict]:
+    import requests
+    for i in range(essais):
+        r = requests.post(SPARQL, data={"query": requete(titres)}, timeout=120,
+                          headers={"User-Agent": AGENT, "Accept": "application/sparql-results+json"})
+        if r.status_code == 200:
+            return r.json()["results"]["bindings"]
+        if r.status_code in (429, 500, 502, 503, 504):
+            time.sleep(int(r.headers.get("Retry-After", 0) or 0) or 10 * (i + 1))
+            continue
+        r.raise_for_status()
+    raise RuntimeError(f"Wikidata ne répond pas après {essais} essais")
+
+
+def regrouper(lignes: list[dict]) -> dict[str, dict]:
+    """Lignes SPARQL (une par combinaison de valeurs) → un élément par titre, valeurs dédoublonnées."""
+    v = lambda b, k: b[k]["value"] if k in b else None
+    qid = lambda u: u.rsplit("/", 1)[-1] if u else None
+    res: dict[str, dict] = {}
+    for b in lignes:
+        t = v(b, "titre")
+        e = res.setdefault(t, {"qids": set(), "types": set(), "metiers": set(), "pays": set(), "naissance": set(),
+                               "mort": set(), "publication": set(), "auteurs": set(), "realisateurs": set()})
+        e["qids"].add(qid(v(b, "item")))
+        for cle, champ, f in (("types", "type", qid), ("metiers", "metierLabel", str), ("pays", "paysLabel", str),
+                              ("naissance", "naissance", annee), ("mort", "mort", annee), ("publication", "publication", annee),
+                              ("auteurs", "auteur", qid), ("realisateurs", "realisateur", qid)):
+            if v(b, champ) is not None:
+                x = f(v(b, champ))
+                libelle_sans_traduction = f is str and re.match(r"^(Q\d+|https?://|t\d+)", x)
+                if x is not None and not libelle_sans_traduction:
+                    e[cle].add(x)
+    return res
+
+
+# --- Facettes et contrôles -----------------------------------------------------------------------------------------
+
+def nature(types: set[str]) -> str | None:
+    for q in types:
+        if q in NATURES and NATURES[q] == "personne":
+            return "personne"
+    for q in types:
+        if q in NATURES:
+            return NATURES[q]
+    return None
+
+
+def familles(metiers: set[str]) -> list[str]:
+    m = " | ".join(x.lower() for x in metiers)
+    return [f for f, mots in FAMILLES if any(w in m for w in mots)]
+
+
+def controler(fiche: dict, e: dict | None) -> tuple[str, str]:
+    """(statut, raison) : « rattachée », ou « à trancher » avec la raison."""
+    if not e:
+        return "à trancher", "aucun article Wikipédia FR de ce nom"
+    if len(e["qids"]) > 1:
+        return "à trancher", "plusieurs éléments Wikidata"
+    if HOMONYMIE in e["types"]:
+        return "à trancher", "page d'homonymie"
+    d = fiche.get("debut")
+    if d is not None:
+        reperes = e["naissance"] | e["publication"]
+        if reperes and min(abs(d - r) for r in reperes) > 2:
+            return "à trancher", f"date de la fiche ({d}) ≠ Wikidata ({min(reperes)})"
+    return "rattachée", ""
+
+
+SUFFIXES = {"Cinéma": ["film", "série télévisée", "acteur", "actrice", "réalisateur", "réalisatrice"],
+            "Littérature": ["roman", "livre", "écrivain", "écrivaine", "poète", "poème", "pièce de théâtre", "bande dessinée", "nouvelle"]}
+
+
+def variantes(fiche: dict) -> list[str]:
+    return [f"{fiche['nom']} ({s})" for s in SUFFIXES.get(fiche["theme"], [])]
+
+
+def choisir(fiche: dict, elements: dict[str, dict]) -> tuple[str | None, dict | None]:
+    """Titre exact ou alias ; sinon la seule variante « Nom (film) », « Nom (roman) »… qui passe les contrôles."""
+    for t in [fiche["nom"], *fiche["alias"]]:
+        e = elements.get(t)
+        if e and controler(fiche, e)[0] == "rattachée":
+            return t, e
+    bonnes = [(t, elements[t]) for t in variantes(fiche) if t in elements and controler(fiche, elements[t])[0] == "rattachée"]
+    if fiche.get("debut") is not None:  # avec une date, on peut départager
+        bonnes = [(t, e) for t, e in bonnes if e["naissance"] | e["publication"]] or bonnes
+    if len({next(iter(e["qids"])) for _, e in bonnes}) == 1:
+        return bonnes[0]
+    t = next((t for t in [fiche["nom"], *fiche["alias"]] if t in elements), fiche["nom"])
+    return t, elements.get(t)
+
+
+def facettes(fiches: list[dict], elements: dict[str, dict]) -> dict[str, dict]:
+    res, par_qid = {}, {}
+    for f in fiches:
+        titre, e = choisir(f, elements)
+        statut, raison = controler(f, e)
+        if len(variantes(f)) and titre != f["nom"] and titre not in f["alias"] and statut == "rattachée":
+            raison = f"via « {titre} »"
+        x = {"theme": f["theme"], "statut": statut}
+        if raison:
+            x["raison" if statut != "rattachée" else "titre_wikipedia"] = raison
+        if statut == "rattachée":
+            q = next(iter(e["qids"]))
+            par_qid[q] = f["nom"]
+            x.update({"wikidata": q, "nature": nature(e["types"]),
+                      "metiers": sorted(e["metiers"]), "familles": familles(e["metiers"]),
+                      "metier_principal": familles_principales(familles(e["metiers"]), f.get("indices", []), f["theme"]),
+                      "nationalites": pays_modernes(e["pays"]), "nationalites_detail": sorted(e["pays"]),
+                      "naissance": min(e["naissance"]) if e["naissance"] else None,
+                      "mort": min(e["mort"]) if e["mort"] else None,
+                      "annee": min(e["publication"]) if e["publication"] else None,
+                      "_auteurs": sorted(e["auteurs"]), "_realisateurs": sorted(e["realisateurs"])})
+        res[f["nom"]] = x
+    # Liens œuvre → créateur, quand le créateur a lui aussi une fiche rattachée.
+    for x in res.values():
+        for cle in ("auteurs", "realisateurs"):
+            qids = x.pop("_" + cle, [])
+            if x["statut"] == "rattachée":
+                x[cle] = sorted(par_qid[q] for q in qids if q in par_qid)
+                x[cle + "_hors_coffre"] = len([q for q in qids if q not in par_qid])
+    return res
+
+
+def siecle(a: int | None) -> str | None:
+    if a is None:
+        return None
+    s = (a - 1) // 100 + 1 if a > 0 else -((-a - 1) // 100 + 1)
+    romains = {15: "XVe", 16: "XVIe", 17: "XVIIe", 18: "XVIIIe", 19: "XIXe", 20: "XXe", 21: "XXIe"}
+    return romains.get(s, f"{s}e")
+
+
+def tiroirs(res: dict[str, dict], minimum: int = 3) -> list[tuple[str, list[str]]]:
+    """Quelques tiroirs d'exemple (famille × nationalité × siècle de naissance ; œuvres par créateur)."""
+    t = defaultdict(list)
+    for nom, x in res.items():
+        if x["statut"] != "rattachée":
+            continue
+        if x["nature"] == "personne":
+            for fam in x["metier_principal"]:
+                for nat in x["nationalites"]:
+                    t[f"{fam} · {nat}"].append(nom)
+                    if x["naissance"]:
+                        t[f"{fam} · {nat} · né(e) au {siecle(x['naissance'])} s."].append(nom)
+        for cle, mot in (("auteurs", "œuvres de"), ("realisateurs", "films de")):
+            for c in x.get(cle, []):
+                t[f"{mot} {c}"].append(nom)
+    return sorted(((k, sorted(v)) for k, v in t.items() if len(v) >= minimum), key=lambda kv: (-len(kv[1]), kv[0]))
+
+
+def rapport(res: dict[str, dict], themes: list[str], duree: float) -> str:
+    c = Counter(x["statut"] for x in res.values())
+    r = Counter(x.get("raison", "").split(" (")[0] for x in res.values() if x["statut"] != "rattachée")
+    n = Counter(x.get("nature") or "nature inconnue" for x in res.values() if x["statut"] == "rattachée")
+    tt = tiroirs(res)
+    l = [f"# CM-044 — facettes Wikidata : {', '.join(themes)}", "",
+         f"- Fiches : {len(res)} · rattachées : {c['rattachée']} ({c['rattachée'] / len(res):.0%}) · à trancher : {c['à trancher']}",
+         f"- Durée : {duree:.0f} s, {-(-len(res) // PAQUET)} requêtes groupées, 0 jeton", "",
+         "## Raisons « à trancher »", ""] + [f"- {k} : {v}" for k, v in r.most_common()] + [
+         "", "## Natures des fiches rattachées", ""] + [f"- {k} : {v}" for k, v in n.most_common()] + [
+         "", f"## Tiroirs d'au moins 3 fiches : {len(tt)} (exemples)", ""]
+    vus = set()
+    for k, v in tt:
+        tete = k.split(" · ")[0]
+        if tete in vus and len(vus) < 12:
+            continue
+        vus.add(tete)
+        l.append(f"- **{k}** ({len(v)}) : {', '.join(v[:12])}{' …' if len(v) > 12 else ''}")
+        if len(vus) >= 25:
+            break
+    return "\n".join(l) + "\n"
+
+
+def principal() -> None:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--themes", nargs="+", default=["Littérature", "Cinéma"])
+    p.add_argument("--coffre", default=str(COFFRE))
+    a = p.parse_args()
+    fiches = lire_fiches(a.themes, Path(a.coffre))
+    titres = sorted({t for f in fiches for t in [f["nom"], *f["alias"], *variantes(f)]})
+    t0, lignes = time.perf_counter(), []
+    for i in range(0, len(titres), PAQUET):
+        lignes += interroger(titres[i:i + PAQUET])
+        print(f"{min(i + PAQUET, len(titres))}/{len(titres)} titres", file=sys.stderr, flush=True)
+        time.sleep(1)
+    res = facettes(fiches, regrouper(lignes))
+    RESULTATS.mkdir(exist_ok=True)
+    nom = "_".join(re.sub(r"\W+", "", t.lower()) for t in a.themes)
+    (RESULTATS / f"facettes_{nom}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RESULTATS / f"rapport_{nom}.md").write_text(rapport(res, a.themes, time.perf_counter() - t0), encoding="utf-8")
+    print(rapport(res, a.themes, time.perf_counter() - t0))
+
+
+if __name__ == "__main__":
+    principal()
