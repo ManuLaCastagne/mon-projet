@@ -7,7 +7,7 @@ import facettes as F  # noqa: E402
 
 def el(**k):
     e = {"qids": {"Q1"}, "types": set(), "metiers": set(), "pays": set(), "naissance": set(), "mort": set(),
-         "publication": set(), "auteurs": set(), "realisateurs": set()}
+         "publication": set(), "auteurs": set(), "realisateurs": set(), "debut_diffusion": set(), "fin_diffusion": set()}
     e.update(k)
     return e
 
@@ -50,7 +50,15 @@ def test_metier_principal_par_les_indices_puis_le_theme():
     assert set(toutes) >= {"acteur", "écrivain", "scénariste", "cinéaste"}
     assert F.familles_principales(toutes, ["romancier", "Prix Goncourt"], "Cinéma") == ["écrivain"]
     assert F.familles_principales(toutes, ["Palme d'or"], "Cinéma") == ["cinéaste"]
-    assert F.familles_principales(["acteur"], ["César"], "Littérature") == []
+    assert F.familles_principales(["acteur"], ["César"], "Littérature") == ["acteur"]  # seul métier connu
+    assert F.familles_principales(["acteur", "musicien"], ["César"], "Littérature") == []
+
+
+def test_titre_exact_d_un_autre_sujet_remplace_par_la_variante_coherente():
+    f = {"nom": "Vice", "theme": "Cinéma", "debut": None, "alias": [], "indices": []}
+    els = {"Vice": el(types={"Q123"}), "Vice (film)": el(qids={"Q2"}, types={"Q11424"}, publication={2018})}
+    assert F.choisir(f, els)[0] == "Vice (film)"
+    assert F.nature({"Q5", "Q95074"}) == "personne"
 
 
 def test_pays_modernes():

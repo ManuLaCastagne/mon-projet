@@ -59,7 +59,9 @@ FAMILLES = [  # famille de métier : mots qui la signalent dans le libellé fran
     ("historien", ["historien"]),
     ("critique", ["critique"]),
     ("linguiste", ["linguiste", "grammairien", "lexicographe"]),
-    ("homme politique", ["homme politique", "femme politique", "diplomate"]),
+    ("homme politique", ["homme politique", "femme politique", "diplomate", "premier ministre", "première ministre",
+                         "président de la république", "chef d'état", "ministre", "député", "sénateur",
+                         "personnalité politique", "personne d'état", "homme d'état", "femme d'état"]),
 ]
 
 
@@ -88,7 +90,8 @@ def familles_principales(toutes: list[str], indices: list[str], theme: str) -> l
     nommees = [f for f, mots in FAMILLES if f in toutes and any(w in texte for w in mots)]
     if nommees:
         return nommees
-    return [f for f in THEME_FAMILLES.get(theme, []) if f in toutes][:1]
+    du_theme = [f for f in THEME_FAMILLES.get(theme, []) if f in toutes][:1]
+    return du_theme or (toutes if len(toutes) == 1 else [])  # un seul métier connu : c'est lui
 
 
 # --- Lecture du coffre -----------------------------------------------------------------------------------------
@@ -128,7 +131,7 @@ def echapper(t: str) -> str:
 
 def requete(titres: list[str]) -> str:
     valeurs = " ".join(f'"{echapper(t)}"@fr' for t in titres)
-    return f"""SELECT ?titre ?item ?type ?metierLabel ?paysLabel ?naissance ?mort ?publication ?auteur ?realisateur WHERE {{
+    return f"""SELECT ?titre ?item ?type ?metierLabel ?paysLabel ?naissance ?mort ?publication ?auteur ?realisateur ?debutDiffusion ?finDiffusion WHERE {{
   VALUES ?titre {{ {valeurs} }}
   ?article schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> ; schema:name ?titre .
   OPTIONAL {{ ?item wdt:P31 ?type }}
@@ -139,14 +142,20 @@ def requete(titres: list[str]) -> str:
   OPTIONAL {{ ?item wdt:P577 ?publication }}
   OPTIONAL {{ ?item wdt:P50 ?auteur }}
   OPTIONAL {{ ?item wdt:P57 ?realisateur }}
+  OPTIONAL {{ ?item wdt:P580 ?debutDiffusion }}
+  OPTIONAL {{ ?item wdt:P582 ?finDiffusion }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
 }}"""
 
 
 def interroger(titres: list[str], essais: int = 4) -> list[dict]:
+    return interroger_brut(requete(titres), essais)
+
+
+def interroger_brut(texte: str, essais: int = 4) -> list[dict]:
     import requests
     for i in range(essais):
-        r = requests.post(SPARQL, data={"query": requete(titres)}, timeout=120,
+        r = requests.post(SPARQL, data={"query": texte}, timeout=120,
                           headers={"User-Agent": AGENT, "Accept": "application/sparql-results+json"})
         if r.status_code == 200:
             return r.json()["results"]["bindings"]
@@ -165,11 +174,13 @@ def regrouper(lignes: list[dict]) -> dict[str, dict]:
     for b in lignes:
         t = v(b, "titre")
         e = res.setdefault(t, {"qids": set(), "types": set(), "metiers": set(), "pays": set(), "naissance": set(),
-                               "mort": set(), "publication": set(), "auteurs": set(), "realisateurs": set()})
+                               "mort": set(), "publication": set(), "auteurs": set(), "realisateurs": set(),
+                               "debut_diffusion": set(), "fin_diffusion": set()})
         e["qids"].add(qid(v(b, "item")))
         for cle, champ, f in (("types", "type", qid), ("metiers", "metierLabel", str), ("pays", "paysLabel", str),
                               ("naissance", "naissance", annee), ("mort", "mort", annee), ("publication", "publication", annee),
-                              ("auteurs", "auteur", qid), ("realisateurs", "realisateur", qid)):
+                              ("auteurs", "auteur", qid), ("realisateurs", "realisateur", qid),
+                              ("debut_diffusion", "debutDiffusion", annee), ("fin_diffusion", "finDiffusion", annee)):
             if v(b, champ) is not None:
                 x = f(v(b, champ))
                 libelle_sans_traduction = f is str and re.match(r"^(Q\d+|https?://|t\d+)", x)
@@ -180,14 +191,36 @@ def regrouper(lignes: list[dict]) -> dict[str, dict]:
 
 # --- Facettes et contrôles -----------------------------------------------------------------------------------------
 
+RACINES = {  # classes larges : une nature inconnue est cherchée en remontant les « sous-classe de » (P279)
+    "Q5": "personne", "Q95074": "personnage", "Q11424": "film", "Q5398426": "série",
+    "Q25379": "œuvre écrite", "Q47461344": "œuvre écrite", "Q7725634": "œuvre écrite", "Q1004": "bande dessinée",
+    "Q1002697": "presse", "Q11032": "presse", "Q2188189": "œuvre musicale", "Q16334295": "groupe de personnes",
+    "Q151885": "notion", "Q17537576": "œuvre", "Q811979": "lieu", "Q2221906": "lieu",
+}
+ORDRE_RACINES = ["personne", "personnage", "film", "série", "bande dessinée", "presse", "œuvre musicale", "œuvre écrite",
+                 "groupe de personnes", "lieu", "œuvre", "notion"]
+
+
+def requete_racines(qids: list[str]) -> str:
+    return f"""SELECT ?item ?racine WHERE {{
+  VALUES ?item {{ {" ".join("wd:" + q for q in qids)} }}
+  VALUES ?racine {{ {" ".join("wd:" + q for q in RACINES)} }}
+  ?item wdt:P31/wdt:P279* ?racine .
+}}"""
+
+
+def natures_par_racines(qids: list[str], interroger_brut) -> dict[str, str]:
+    """Nature des éléments restés inconnus, par la plus précise de leurs classes parentes."""
+    trouve = defaultdict(set)
+    for i in range(0, len(qids), 50):
+        for b in interroger_brut(requete_racines(qids[i:i + 50])):
+            trouve[b["item"]["value"].rsplit("/", 1)[-1]].add(RACINES[b["racine"]["value"].rsplit("/", 1)[-1]])
+    return {q: next(n for n in ORDRE_RACINES if n in ns) for q, ns in trouve.items()}
+
+
 def nature(types: set[str]) -> str | None:
-    for q in types:
-        if q in NATURES and NATURES[q] == "personne":
-            return "personne"
-    for q in types:
-        if q in NATURES:
-            return NATURES[q]
-    return None
+    trouvees = {NATURES[q] for q in types if q in NATURES}
+    return next((n for n in ORDRE_RACINES if n in trouvees), None)
 
 
 def familles(metiers: set[str]) -> list[str]:
@@ -219,11 +252,20 @@ def variantes(fiche: dict) -> list[str]:
     return [f"{fiche['nom']} ({s})" for s in SUFFIXES.get(fiche["theme"], [])]
 
 
+COHERENTES = {"Cinéma": {"personne", "film", "série", "personnage"},
+              "Littérature": {"personne", "œuvre écrite", "bande dessinée", "personnage", "presse"}}
+
+
 def choisir(fiche: dict, elements: dict[str, dict]) -> tuple[str | None, dict | None]:
-    """Titre exact ou alias ; sinon la seule variante « Nom (film) », « Nom (roman) »… qui passe les contrôles."""
+    """Titre exact ou alias ; sinon (ou si le titre exact désigne visiblement autre chose, comme « Vice » le défaut
+    pour une fiche de Cinéma) la seule variante « Nom (film) », « Nom (roman) »… qui passe les contrôles."""
+    coherente = lambda e: nature(e["types"]) in COHERENTES.get(fiche["theme"], set())
     for t in [fiche["nom"], *fiche["alias"]]:
         e = elements.get(t)
         if e and controler(fiche, e)[0] == "rattachée":
+            if not coherente(e) and any(v in elements and coherente(elements[v]) and controler(fiche, elements[v])[0] == "rattachée"
+                                        for v in variantes(fiche)):
+                break
             return t, e
     bonnes = [(t, elements[t]) for t in variantes(fiche) if t in elements and controler(fiche, elements[t])[0] == "rattachée"]
     if fiche.get("debut") is not None:  # avec une date, on peut départager
@@ -253,7 +295,8 @@ def facettes(fiches: list[dict], elements: dict[str, dict]) -> dict[str, dict]:
                       "nationalites": pays_modernes(e["pays"]), "nationalites_detail": sorted(e["pays"]),
                       "naissance": min(e["naissance"]) if e["naissance"] else None,
                       "mort": min(e["mort"]) if e["mort"] else None,
-                      "annee": min(e["publication"]) if e["publication"] else None,
+                      "annee": min(e["publication"] | e["debut_diffusion"]) if e["publication"] | e["debut_diffusion"] else None,
+                      "fin_diffusion": max(e["fin_diffusion"]) if e["fin_diffusion"] else None,
                       "_auteurs": sorted(e["auteurs"]), "_realisateurs": sorted(e["realisateurs"])})
         res[f["nom"]] = x
     # Liens œuvre → créateur, quand le créateur a lui aussi une fiche rattachée.
@@ -328,6 +371,11 @@ def principal() -> None:
         print(f"{min(i + PAQUET, len(titres))}/{len(titres)} titres", file=sys.stderr, flush=True)
         time.sleep(1)
     res = facettes(fiches, regrouper(lignes))
+    inconnues = sorted({x["wikidata"] for x in res.values() if x["statut"] == "rattachée" and not x["nature"]})
+    trouvees = natures_par_racines(inconnues, interroger_brut)
+    for x in res.values():
+        if x["statut"] == "rattachée" and not x["nature"] and x["wikidata"] in trouvees:
+            x["nature"], x["nature_par"] = trouvees[x["wikidata"]], "classe parente"
     RESULTATS.mkdir(exist_ok=True)
     nom = "_".join(re.sub(r"\W+", "", t.lower()) for t in a.themes)
     (RESULTATS / f"facettes_{nom}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
