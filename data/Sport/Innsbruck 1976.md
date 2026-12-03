@@ -35,4 +35,8 @@ Lors de quel événement sportif international et en quelle année, la ville d'[
 
 ###### Description
 
-Les [[Jeux olympiques d'hiver de 1976]] se sont déroulés à [[Innsbruck]], une charmante ville autrichienne nichée dans les Alpes. Cette édition des Jeux, qui se tint du 4 au 15 février 1976, a vu la participation de 37 nations. Initialement, ces jeux devaient avoir lieu à [[Denver]], aux [[États-Unis]], mais à la suite d'un référendum en 1972, la ville renonça à l'organisation, ce qui permit à [[Innsbruck]] d'être choisie une nouvelle fois après les Jeux de 1964. Un moment marquant de cet événement fut la performance remarquable du patineur artistique américain [[Dorothy Hamill]], qui remporta la médaille d'or avec son style révolutionnaire et gracieux.
+Les [[Jeux olympiques d'hiver de 1976]] se sont déroulés à [[Innsbruck]], une charmante ville autrichienne nichée dans les Alpes. Cette édition des Jeux, qui se tint du 4 au 15 février 1976, a vu la participation de 37 nations. 
+
+Initialement, ces jeux devaient avoir lieu à [[Denver]], aux [[États-Unis]], mais à la suite d'un référendum en 1972, la ville renonça à l'organisation, ce qui permit à [[Innsbruck]] d'être choisie une nouvelle fois après les Jeux de 1964. 
+
+Un moment marquant de cet événement fut la performance remarquable du patineur artistique américain [[Dorothy Hamill]], qui remporta la médaille d'or avec son style révolutionnaire et gracieux.
