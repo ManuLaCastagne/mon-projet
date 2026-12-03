@@ -27,9 +27,7 @@ culture_g_justification: "Recordman historique du ski alpin, Stenmark est une r�
 
 Quel skieur suédois, s'étant illustré de 1975 à 1989, détient le record absolu du nombre de victoires en Coupe du monde de ski alpin ?
 
-Quel skieur alpin suédois a remporté 86 courses de la [[Coupe du Monde de ski alpin]] entre [[1974]] et [[1989]] ?
-
-Quel athlète a détenu le record du plus grand nombre de victoires en une seule saison de la [[Coupe du Monde de ski alpin]] avec 13 victoires en [[1979]] ?
+Quel athlète suédois a détenu le record du plus grand nombre de victoires en une seule saison de la [[Coupe du Monde de ski alpin]] avec 13 victoires en [[1979]] ?
 
 Quel sportif a conservé son titre de champion du [[slalom géant]] aux [[Jeux olympiques d'hiver]] de [[Lake Placid 1980]] malgré le boycott des athlètes professionnels ? <!-- score: 4 -->
 

@@ -27,11 +27,7 @@ culture_g_justification: "Les Jeux d’Innsbruck 1976 sont connus pour quelques 
 
 ###### Questions
 
-Dans quelle ville autrichienne ont eu lieu les [[Jeux olympiques d'hiver]] où [[Nadia Comaneci]], âgée de seulement 14 ans, est devenue sensationnelle avec sa participation même si les notes parfaites n'étaient pas affichées sur les écrans en raison d'un problème technique ?  
-
-Dans quelle édition des [[Jeux olympiques]] un feu d'origine accidentelle a ravagé le village olympique seulement quelques jours avant la cérémonie d'ouverture, causant des dommages considérables mais aucun blessé grave ?  
-
-Lors de quel événement sportif international et en quelle année, la ville d'[[Innsbruck]] a été sélectionnée pour accueillir les [[Jeux olympiques d'hiver]] après le renoncement de [[Denver]], qui avait refusé d'organiser les jeux pour des raisons économiques et environnementales ?
+Quelle ville autrichienne a accueilli les JO d'hiver 1976 après le renoncement de [[Denver]] qui avait refusé d'organiser les jeux pour des raisons économiques et environnementales ?
 
 ###### Description
 
