@@ -269,9 +269,12 @@ def extraire(dossier: Path, modele) -> dict:
     vtt = sorted(dossier.glob("st*.vtt"))
     reperes = reperes_vtt(vtt[0].read_text(encoding="utf-8")) if vtt else []
     repares, plages = reparer(segments, reperes)
-    t0, items = time.perf_counter(), []
-    for f in fenetres(repares):
-        items += lire_json(modele(f))
+    t0, items, fen = time.perf_counter(), [], fenetres(repares)
+    for i, f in enumerate(fen, 1):
+        t1 = time.perf_counter()
+        lus = lire_json(modele(f))
+        items += lus
+        print(f"  fenêtre {i}/{len(fen)} : {len(lus)} question(s) en {time.perf_counter() - t1:.0f} s", flush=True)
     res = fusionner(items)
     (dossier / "extraction.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     return {"questions": len(res), "plages_reparees": [[round(a), round(b)] for a, b in plages],
@@ -305,8 +308,12 @@ def principal() -> None:
     dossiers = [CORPUS / a.emission] if a.emission else sorted(d for d in CORPUS.iterdir() if (d / "whisper.json").exists())
     mesures, modele = {}, None
     if not a.evaluer_seulement:
-        print(f"Chargement du modèle {a.modele} (téléchargé une seule fois)…", flush=True)
-        modele = ModeleLocal(a.modele)
+        print(f"Chargement du modèle {a.modele} (téléchargé une seule fois, environ 4,5 Go)…", flush=True)
+        try:
+            modele = ModeleLocal(a.modele)
+        except Exception as e:  # le rapport garde la trace de l'échec, au lieu d'un terminal refermé
+            mesures["modele"] = {"erreur": f"chargement impossible — {type(e).__name__}: {str(e)[:300]}"}
+            dossiers = []
         for d in dossiers:
             print(f"[{d.name}]", flush=True)
             try:
