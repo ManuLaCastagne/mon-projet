@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Luchino Visconti.md",
+                "file": "Sport/Nadia Comaneci.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Luchino Visconti.md",
+                "file": "Sport/Nadia Comaneci.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Luchino Visconti"
+              "title": "Nadia Comaneci"
             }
           },
           {
@@ -259,7 +259,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "08fb69aeffa85077",
@@ -323,7 +324,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Cinéma/Luchino Visconti.md",
+                "file": "Sport/Nadia Comaneci.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -347,7 +348,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -362,8 +364,9 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "028c50878b1df9c9",
+  "active": "31fedab33136307e",
   "lastOpenFiles": [
+    "Cinéma/Luchino Visconti.md",
     "Géographie/Mont Whitney.md",
     "Cinéma/Keira Knightley.md",
     "Cinéma/Marcello Mastroianni.md",
@@ -390,7 +393,6 @@
     "attachments/Pasted image 20261126180602.png",
     "Littérature/Maxime Chattam.md",
     "Littérature/Jonathan Swift.md",
-    "Télévision/Élise Lucet.md",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
     "attachments/Pasted image 20261004114857.png",
