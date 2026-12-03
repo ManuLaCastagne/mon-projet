@@ -25,7 +25,7 @@ creation: cm033
 
 Quel sommet de Californie, culminant à 4 417 mètres, est le plus haut des États-Unis en dehors de l'[[Alaska]] ?
 
-Quel sommet de granite est le point culminant de la [[Sierra Nevada|sierra Nevada]] ?
+Quel sommet de granite est le point culminant de la [[Sierra Nevada|sierra Nevada]], en Californie ?
 
 Quelle montagne de Californie, nommée par des membres du California Geological Survey en 1864, a été gravie pour la première fois en 1873 ?
 

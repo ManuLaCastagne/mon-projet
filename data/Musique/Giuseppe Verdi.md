@@ -22,7 +22,7 @@ culture_g_justification: "Figure incontournable de l’opéra et de l’histoire
 creation: cm033
 ---
 
-Victor-Emmanuel Rex Dei Italia
+<!-- ligne d'origine archivée (cm033, inexacte : le slogan signifie « Victor-Emmanuel Roi d'Italie ») : Victor-Emmanuel Rex Dei Italia -->
 
 ###### Questions
 
@@ -36,4 +36,4 @@ Quel compositeur d'opéras, dont l'image et les œuvres ont servi pendant l'unif
 
 [[Giuseppe Verdi]] (1813-1901) est un compositeur romantique italien, né à Roncole et mort à Milan. Son œuvre, composée essentiellement d'opéras, compte parmi les plus importantes de l'histoire du théâtre musical.
 
-Plusieurs de ses airs sont entrés dans la culture populaire : « La donna è mobile » de « Rigoletto », le « Brindisi » de [[La Traviata]], le « Va, pensiero » de « Nabucco » et la « Marche triomphale » d'[[Aïda]]. Peu engagé politiquement, il laisse utiliser son image et ses œuvres pendant l'unification italienne et reste associé au Risorgimento, aux côtés de Giuseppe Garibaldi et de Camillo Cavour.
+Plusieurs de ses airs sont entrés dans la culture populaire : « La donna è mobile » de « Rigoletto », le « Brindisi » de [[La Traviata]], le « Va, pensiero » de « Nabucco » et la « Marche triomphale » d'[[Aïda]]. Peu engagé politiquement, il laisse utiliser son image et ses œuvres pendant l'unification italienne et reste associé au Risorgimento, aux côtés de Giuseppe Garibaldi et de Camillo Cavour. Pendant le Risorgimento, le cri « Viva V.E.R.D.I. ! » signifie aussi « Victor-Emmanuel Roi d'Italie ».
