@@ -5,4 +5,8 @@ culture_g_justification: "Actrice française identifiable par sa filiation avec 
 
 ###### Questions
 
-Quelle comédienne née en 1972 a la particularité d'avoir joué aux côtés de sa mère en 1979 dans "[[La Femme de l'aviateur]]" , puis de son père en 1987 dans "[[Charlotte for Ever]]" ?
+Quelle actrice et chanteuse franco-britannique, née à Londres en 1971, est la fille de [[Jane Birkin]] ?
+
+###### Archives questions
+
+Quelle comédienne née en 1972 a la particularité d'avoir joué aux côtés de sa mère en 1979 dans "[[La Femme de l'aviateur]]" , puis de son père en 1987 dans "[[Charlotte for Ever]]" ? <!-- cm003 remplacée 2026-11-23 -->

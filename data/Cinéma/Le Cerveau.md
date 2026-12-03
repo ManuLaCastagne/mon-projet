@@ -27,13 +27,12 @@ culture_g_justification: "Comédie populaire de Gérard Oury réunissant Belmond
 
 ###### Questions
 
-En 1969, dans quel film avec [[Bourvil]] et [[David Niven]], [[Silvia Monti]], vêtue d'un deux-pièces noir descend-elle d'un balcon à l'aide d'une corde ? <!-- score: 4 -->
-
 Quel film de [[Gérard Oury]] sorti en 1969 met en scène le célèbre duo [[Jean-Paul Belmondo]] et [[Bourvil]] dans une comédie culte centrée autour du braquage d'un train ?
-
-Dans quel film les personnages de [[Arthur Lespinasse]] et de [[Colonel Matthews]] orchestrent-ils un vol rocambolesque impliquant un cerveau criminel de renommée mondiale en 1969 ?
 
 ###### Description
 
+###### Archives questions
 
+Dans quel film les personnages de [[Arthur Lespinasse]] et de [[Colonel Matthews]] orchestrent-ils un vol rocambolesque impliquant un cerveau criminel de renommée mondiale en 1969 ? <!-- cm003 archivée 2026-11-23 -->
 
+En 1969, dans quel film avec [[Bourvil]] et [[David Niven]], [[Silvia Monti]], vêtue d'un deux-pièces noir descend-elle d'un balcon à l'aide d'une corde ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

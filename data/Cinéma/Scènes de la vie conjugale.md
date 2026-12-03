@@ -27,11 +27,9 @@ culture_g_justification: "Œuvre majeure de Bergman sur le couple et le divorce,
 
 ###### Questions
 
-En 1973, dans quel film de Bergman un homme et une femme s'injurient-ils au moment de leur divorce ? <!-- score: 5 -->
+Quelle mini-série d'[[Ingmar Bergman]], diffusée en 1973, raconte la désintégration du mariage de Marianne et Johan ?
 
-En 2021, de quel film est issu un téléfilm sur une vie conjugale tumultueuse avec Jessica Chastain et Oscar Isaac ?
-
-Dans quel film de [[Ingmar Bergman]] de 1973, la dynamique complexe entre Marianne et Johan explore-t-elle divers aspects du mariage au fil des années ? <!-- score: 3 -->
+De quelle œuvre d'[[Ingmar Bergman]] une mini-série de 2021 avec Jessica Chastain et Oscar Isaac est-elle le remake ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Ce drame suédois met en scène [[Liv Ullmann]] et [[Erland Josephson]] dans les
 Adapté d'une mini-série télévisée du même nom, le film se distingue par sa profondeur émotionnelle et son exploration intense de la vie conjugale. 
 
 En 2021, il a inspiré une nouvelle adaptation sous la forme d'une mini-série américaine, mettant en vedette [[Jessica Chastain]] et [[Oscar Isaac]].
+
+###### Archives questions
+
+En 2021, de quel film est issu un téléfilm sur une vie conjugale tumultueuse avec Jessica Chastain et Oscar Isaac ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1973, dans quel film de Bergman un homme et une femme s'injurient-ils au moment de leur divorce ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[Ingmar Bergman]] de 1973, la dynamique complexe entre Marianne et Johan explore-t-elle divers aspects du mariage au fil des années ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

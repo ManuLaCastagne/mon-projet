@@ -29,8 +29,6 @@ culture_g_justification: "Œuvre de Kazan reliant Fitzgerald, Hollywood et Rober
 
 Quel célèbre film de 1976 réalisé par [[Elia Kazan]] est basé sur le roman inachevé de l'auteur américain [[F. Scott Fitzgerald]] ? 
 
-Dans quel film de [[Robert De Niro]], sorti en 1976, voit-on une interprétation du personnage d'[[Irving Thalberg]], un légendaire producteur d'[[Hollywood]] des années 1930 ? 
-
 Quel film a été le dernier réalisé par [[Elia Kazan]] avant sa retraite du cinéma, sorti en 1976 et mettant en scène [[Robert De Niro]] ?
 
 ###### Description
@@ -42,3 +40,7 @@ Il met en vedette [[Robert De Niro]] dans le rôle de Monroe Stahr, un puissant 
 Un fait étonnant lié à ce film est qu'il s'agit de la dernière œuvre cinématographique réalisée par [[Elia Kazan]] avant sa retraite, marquant ainsi la fin d'une carrière prolifique qui comprenait des œuvres comme [[Sur les quais]] et [[Un tramway nommé Désir]]. 
 
 Ce film est également notoire car [[Jack Nicholson]] y fait une des apparitions mémorables, exerçant sa notoriété grandissante à cette époque dans un rôle secondaire.
+
+###### Archives questions
+
+Dans quel film de [[Robert De Niro]], sorti en 1976, voit-on une interprétation du personnage d'[[Irving Thalberg]], un légendaire producteur d'[[Hollywood]] des années 1930 ? <!-- cm003 archivée 2026-11-23 -->

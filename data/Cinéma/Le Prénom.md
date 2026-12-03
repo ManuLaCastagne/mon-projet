@@ -33,8 +33,12 @@ Dans quel film de [[Mathieu Delaporte]] et [[Alexandre de La Patellière]], sort
 
 Quel film français met en scène [[Patrick Bruel]], [[Valérie Benguigui]] et [[Guillaume de Tonquédec]] lors d'un dîner où la révélation du prénom de l'enfant provoque des tensions inattendues ? <!-- score: 9 -->
 
-Comment s'appelle l'adaptation cinématographique de la pièce de théâtre du même nom, qui a remporté le César de la [[Meilleure Actrice dans un Second Rôle]] pour [[Valérie Benguigui]] en 2013 ?
+Quel film a valu le César de la meilleure actrice dans un second rôle à [[Valérie Benguigui]] ?
 
 ###### Description
 
 Le film [[Le Prénom]] est une comédie française réalisée par [[Alexandre de La Patellière]] et [[Matthieu Delaporte]], sortie en 2012. L'intrigue se déroule lors d'un dîner chez [[Élisabeth Garraud-Larchet]], jouée par [[Valérie Benguigui]], où [[Vincent]], interprété par [[Patrick Bruel]], annonce à sa famille le prénom qu'il a choisi pour son futur enfant, déclenchant ainsi une série de révélations et de tensions. Le film est une adaptation de la pièce de théâtre éponyme écrite par les mêmes réalisateurs, qui avait été jouée pour la première fois en 2010, au Théâtre [[Édouard VII]] à Paris. En 2013, [[Valérie Benguigui]] a reçu le César de la meilleure actrice dans un second rôle pour sa performance dans le film.
+
+###### Archives questions
+
+Comment s'appelle l'adaptation cinématographique de la pièce de théâtre du même nom, qui a remporté le César de la [[Meilleure Actrice dans un Second Rôle]] pour [[Valérie Benguigui]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
