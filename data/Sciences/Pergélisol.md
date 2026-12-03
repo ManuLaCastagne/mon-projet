@@ -28,11 +28,7 @@ culture_g_justification: "Notion importante du changement climatique, mobilisabl
 
 ###### Questions
 
-En quelle année [[Vladimir Romanovsky]] a-t-il signalé que le [[pergélisol]] de [[Alaska]] commençait à dégeler à une vitesse notable?
-
-Quel terme désigne le phénomène scientifique composé de sol, roche et matière organique restant gelé pendant deux années consécutives minimum, essentiel à l'étude du changement climatique en [[2023]]? <!-- score: 9 -->
-
-Quel type de sol contient environ 1 700 gigatonnes de carbone selon une étude de [[Schaefer et al.]] publiée en [[2011]], ce qui représente le double de la quantité actuellement dans l'atmosphère terrestre?
+Comment appelle-t-on la partie d'un sol gelée en permanence pendant au moins deux ans ?
 
 ###### Description
 
@@ -43,3 +39,11 @@ Une ville emblématique de ces régions où le pergélisol est présent est [[Ya
 Un fait étonnant au sujet du [[Pergélisol]] est qu'il renferme des gaz à effet de serre, comme le méthane, qui pourraient être libérés en grande quantité si le pergélisol venait à fondre rapidement à cause du réchauffement climatique, augmentant ainsi les enjeux climatiques mondiaux. 
 
 En 2020, des études scientifiques ont mis en évidence que le [[Pergélisol]] renfermait également des virus préhistoriques vieux de plusieurs dizaines de milliers d'années, une découverte qui attire l’attention en raison de ses implications potentielles pour la santé humaine.
+
+###### Archives questions
+
+En quelle année [[Vladimir Romanovsky]] a-t-il signalé que le [[pergélisol]] de [[Alaska]] commençait à dégeler à une vitesse notable? <!-- cm003 archivée 2026-11-23 -->
+
+Quel terme désigne le phénomène scientifique composé de sol, roche et matière organique restant gelé pendant deux années consécutives minimum, essentiel à l'étude du changement climatique en [[2023]]? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel type de sol contient environ 1 700 gigatonnes de carbone selon une étude de [[Schaefer et al.]] publiée en [[2011]], ce qui représente le double de la quantité actuellement dans l'atmosphère terrestre? <!-- cm003 archivée 2026-11-23 -->

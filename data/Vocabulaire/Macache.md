@@ -22,10 +22,6 @@ indice_6 :
 
 Quelle expression en argot signifiant "rien du tout" est parfois utilisée en France et dérivée de l'arabe algérien ?
 
-Quel est le mot utilisé dans l'expression complète "[[Macache bono]]" pour indiquer qu'il n'y a "pas moyen" de faire quelque chose ?
-
-Quel terme en langue arabe fut adopté par les Français d'[[Algérie]] pour signifier une négation forte ?
-
 ###### Description
 
 Le mot "Macache" est une expression française d'origine algérienne, signifiant "rien" ou "aucun" et trouvant ses racines dans l'arabe dialectal, notamment utilisée en argot. 
@@ -35,3 +31,9 @@ Elle a été popularisée en métropole sur la période coloniale et est devenue
 Cette expression est souvent associée au langage parlé d'[[Alger]], ville où son emploi était courant parmi les populations locales et les [[Pieds-Noirs]].
 
 En France, "Macache" a été utilisée dans la littérature et par certains humoristes célèbres comme [[Coluche]] pour accentuer le déni ou l'absence totale de quelque chose.
+
+###### Archives questions
+
+Quel est le mot utilisé dans l'expression complète "[[Macache bono]]" pour indiquer qu'il n'y a "pas moyen" de faire quelque chose ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel terme en langue arabe fut adopté par les Français d'[[Algérie]] pour signifier une négation forte ? <!-- cm003 archivée 2026-11-23 -->

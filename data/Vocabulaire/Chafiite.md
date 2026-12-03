@@ -22,9 +22,7 @@ indice_6 :
 
 Quel est le nom de l'une des quatre principales écoles de jurisprudence en [[Islam sunnite]], fondée par [[Al-Chafii]] ?  
 
-Quel rite religieux est notamment suivi dans des régions comme l'[[Indonésie]] et certaines parties de l'[[Égypte]] ?  
-
-Qui était l'imam qui a fondé l'école de pensée juridique islamique associée au mot [[Chafiite]] ?
+Quelle école de jurisprudence de l'islam sunnite fait figure de compromis entre les écoles hanafite et malikite ?
 
 ###### Description
 
@@ -35,3 +33,9 @@ Né à Gaza en 767, [[Al-Chafii]] a joué un rôle crucial dans le développemen
 Son influence s'étend principalement dans des pays tels que [[l'Indonésie]], [[la Malaisie]], [[Somalie]], et certaines régions du [[Yémen]], où ses enseignements continuent de guider les pratiques religieuses et juridiques.
 
 Une anecdote intéressante à propos de [[Al-Chafii]] est qu'il était connu pour débattre courtoisement avec ses rivaux intellectuels, promouvant ainsi un culture de respect et de tolérance parmi les savants de son époque.
+
+###### Archives questions
+
+Qui était l'imam qui a fondé l'école de pensée juridique islamique associée au mot [[Chafiite]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel rite religieux est notamment suivi dans des régions comme l'[[Indonésie]] et certaines parties de l'[[Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->
