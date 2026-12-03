@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Sport/Ingemar Stenmark.md",
+                "file": "Sport/Hristo Stoichkov.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,44 +177,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sport/Nadia Comaneci.md",
+                "file": "Sport/Hristo Stoichkov.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nadia Comaneci"
-            }
-          },
-          {
-            "id": "be90ccefd6ff61f8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sport/Innsbruck 1976.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Innsbruck 1976"
-            }
-          },
-          {
-            "id": "c81ffa6fbfd9510f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sport/Ingemar Stenmark.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ingemar Stenmark"
+              "title": "Hristo Stoichkov"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -338,7 +310,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sport/Ingemar Stenmark.md",
+                "file": "Sport/Hristo Stoichkov.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -378,11 +350,17 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "c81ffa6fbfd9510f",
+  "active": "31fedab33136307e",
   "lastOpenFiles": [
+    "Sport/Nadia Comaneci.md",
+    "Géographie/Séoul.md",
+    "Sport/Pyeongchang 2018.md",
+    "Culture générale/Jeux olympiques d'hiver.md",
+    "Sport/Marcel Hirscher.md",
+    "Sport/Slalom.md",
+    "Sport/Ingemar Stenmark.md",
     "Sport/Innsbruck 1976.md",
     "Télévision/Mélanie Dedigama.md",
-    "Sport/Nadia Comaneci.md",
     "Cinéma/Luchino Visconti.md",
     "Géographie/Mont Whitney.md",
     "Cinéma/Keira Knightley.md",
@@ -400,12 +378,6 @@
     "Art/Antoni Tàpies.md",
     "Littérature/Élisabeth Badinter.md",
     "Littérature/L'Élégance du hérisson.md",
-    "Littérature/Doukipudonktan.md",
-    "Littérature/Carlos Ruiz Zafón.md",
-    "Histoire/Robert Badinter.md",
-    "Télévision/Un si grand soleil.md",
-    "Télévision/Mélanie Maudran.md",
-    "Art/Ronde de Nuit.md",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",

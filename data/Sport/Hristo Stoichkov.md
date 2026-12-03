@@ -1,35 +1,33 @@
 ---
-tags: 
+tags:
   - Sport
   - Bulgarie
   - Années_1990
   - XXe
 debut: 1966
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Ballon d'Or 1994
-indice_2 : 
+indice_2:
   - FC Barcelone
-indice_3 : 
+indice_3:
   - Coupe du Monde 1994
-indice_4 : 
+indice_4:
   - Bulgarie
-indice_5 : 
+indice_5:
   - Attaquant
-indice_6 : 
+indice_6:
   - CSKA Sofia
-questions:
- - En football, quel redoutable attaquant, seul joueur bulgare lauréat du Ballon d'or…
 culture_g_score: 80
-culture_g_justification: "Footballeur bulgare emblématique, fréquemment associé au Ballon d'or 1994, à la Coupe du monde et au grand FC Barcelone."
+culture_g_justification: Footballeur bulgare emblématique, fréquemment associé au Ballon d'or 1994, à la Coupe du monde et au grand FC Barcelone.
 ---
 ![Image de Hristo Stoichkov](https://upload.wikimedia.org/wikipedia/commons/b/be/Hristo_Stoichkov_with_EC_cup_2016.jpg)
 
 ###### Questions
 
-Quel joueur bulgare a remporté le [[Ballon d'Or]] en [[1994]] après une carrière exceptionnelle avec le [[FC Barcelone]] ? 
+Quel joueur bulgare est le premier de son pays a remporté le [[Ballon d'Or]] en [[1994]] après une carrière exceptionnelle avec le [[FC Barcelone]] avec Romario ? 
 
-Qui est l'ancien attaquant des [[Bulgarie]] qui a marqué six buts et atteint la demi-finale lors de la [[Coupe du Monde de la FIFA]] [[1994]] aux [[États-Unis]] ?
+Qui est l'ancien attaquant de [[Bulgarie]] qui a marqué six buts et atteint la demi-finale lors de la [[Coupe du Monde de la FIFA]] [[1994]] aux [[États-Unis]] ?
 
 Quel footballeur a reçu le [[Soulier d'Or européen]] en [[1990]] en tant que meilleur buteur de la saison européenne avec le [[CSKA Sofia]] ?
 

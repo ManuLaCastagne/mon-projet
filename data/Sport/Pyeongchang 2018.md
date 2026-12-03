@@ -26,12 +26,12 @@ culture_g_justification: "Édition olympique récente offrant des repères géog
 
 ###### Questions
 
-Dans quelle ville des [[Jeux olympiques d'hiver]] un athlète de [[Géographie/Norvège]] a-t-il remporté la première médaille d'or sur une paire de [[skis]] fabriquée à partir d'une imprimante 3D en 2018 ?
-
-Quel événement en 2018 a enregistré la première participation de [[Nigeria]] aux [[Jeux olympiques d'hiver]] avec une équipe entièrement féminine en bobsleigh ?
-
-Quel lieu a accueilli en 2018 un spectacle sans précédent de drones lumineux lors de la cérémonie d'ouverture des [[Jeux olympiques d'hiver]] pour former la plus grande performance aérienne jamais réalisée à ce jour ?
+Quelle ville coréenne a accueilli les JO d'hiver 20 ans après [[Séoul 1988]] ?
 
 ###### Description
 
-Les [[Jeux olympiques d'hiver de 2018]] se sont déroulés à [[Pyeongchang]], en [[Corée du Sud]], du 9 au 25 février 2018. C'était la première fois que la Corée du Sud organisait des Jeux olympiques d'hiver, après avoir accueilli les Jeux d'été à [[Séoul]] en 1988. Un total de 92 nations ont participé, marquant la première participation de pays comme la [[Malaisie]] et [[Singapour]]. L'événement a été particulièrement mémorable pour la participation de la délégation conjointe des [[Corée du Sud]] et [[Corée du Nord]] sous une même bannière lors de la cérémonie d'ouverture.
+Les [[Jeux olympiques d'hiver de 2018]] se sont déroulés à [[Pyeongchang]], en [[Corée du Sud]], du 9 au 25 février 2018. 
+
+C'était la première fois que la Corée du Sud organisait des Jeux olympiques d'hiver, après avoir accueilli les Jeux d'été à [[Séoul]] en 1988. 
+
+Un total de 92 nations ont participé, marquant la première participation de pays comme la [[Malaisie]] et [[Singapour]]. L'événement a été particulièrement mémorable pour la participation de la délégation conjointe des [[Corée du Sud]] et [[Corée du Nord]] sous une même bannière lors de la cérémonie d'ouverture.
