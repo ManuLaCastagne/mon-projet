@@ -22,8 +22,6 @@ culture_g_justification: "Le doberman est une race canine très connue, surtout 
 
 ###### Questions
 
-Quel type de chien a été développé à l'origine par [[Karl Friedrich Louis Dobermann]] en [[1890]] en [[Allemagne]] pour servir de chien de garde ?
-
 Quelle race de chien est réputée pour être à la fois un excellent chien de travail et un fidèle compagnon, sélectionnée par [[Louis Dobermann]] à partir de races comme le [[Pinscher allemand]] et le [[Rottweiler]] ?
 
 Quel chien a été reconnu par l'[[American Kennel Club]] en [[1908]] et est souvent utilisé aujourd'hui dans les forces de police et comme chien guide d'aveugle ?
@@ -37,3 +35,7 @@ Cette race a été développée par [[Karl Friedrich Louis Dobermann]] au XIXe s
 Le Doberman est souvent reconnu pour son rôle emblématique dans la culture populaire en tant que chien de police ou de garde en raison de sa loyauté et de son intelligence.
 
 Fait étonnant : le Doberman a le surnom de "chien velcro" en raison de son besoin constant d'attention et de proximité avec son propriétaire.
+
+###### Archives questions
+
+Quel type de chien a été développé à l'origine par [[Karl Friedrich Louis Dobermann]] en [[1890]] en [[Allemagne]] pour servir de chien de garde ? <!-- cm003 archivée 2026-11-23 -->

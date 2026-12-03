@@ -4,7 +4,8 @@ tags:
   - None
   - Années_1920
   - XXe
-debut: 1921
+debut: 1877
+debut_archive_cm030: 1921
 fin: 
 indice_1 : 
   - Jackson, Wyoming

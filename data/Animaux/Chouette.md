@@ -26,8 +26,6 @@ Quel animal a été le symbole de la [[sagesse]] dans la [[Grèce antique]], sou
 
 Quel animal est capable de tourner sa tête à 270 degrés grâce à un cou extrêmement flexible et est souvent actif la nuit ?
 
-Quel oiseau est mis en vedette dans le célèbre roman "L’Apprenti assassin", publié en [[1996]] par [[Robin Hobb]], où son appel est utilisé pour transmettre des messages secrets ?
-
 ###### Description
 
 La [[Chouette]], un oiseau de nuit de la famille des [[Strigidés]], appartient à l'ordre des [[Strigiformes]] et est scientifiquement désignée sous le nom de Strix aluco pour l'espèce la plus commune, la chouette hulotte. 
@@ -37,3 +35,7 @@ Répartie largement à travers les [[Amériques]], l'[[Europe]] et certaines par
 Un fait étonnant concernant cet oiseau est sa capacité unique à tourner sa tête jusqu'à 270 degrés, une aptitude due à ses artères flexibles et à une structure osseuse adaptée, ce qui en fait un phénomène souvent évoqué dans les jeux télévisés de quiz. 
 
 Symbole de mystère et de silence, la chouette joue également un rôle crucial dans l'écosystème en régulant les populations de petits rongeurs, faisant d'elle un allié précieux pour l'agriculture.
+
+###### Archives questions
+
+Quel oiseau est mis en vedette dans le célèbre roman "L’Apprenti assassin", publié en [[1996]] par [[Robin Hobb]], où son appel est utilisé pour transmettre des messages secrets ? <!-- cm003 archivée 2026-11-23 -->

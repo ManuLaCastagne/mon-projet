@@ -27,11 +27,9 @@ culture_g_justification: "Grande religion mondiale ouvrant sur le Bouddha, les d
 
 ###### Questions
 
-En quelle année le [[Bouddhisme]] a-t-il été introduit en [[Chine]] sous la dynastie [[Han]] ? 
+Quelle religion est née en Inde aux VIe-Ve siècles av. J.-C., après l'éveil de Siddhartha Gautama à Bodhgaya ?
 
-Sous quelle religion le concept de « [[Nirvana]] » est-il central et décrit comme la libération de la souffrance et du cycle des renaissances ?
-
-Quel enseignement spirituel, fondé au [[VIe siècle av. J.-C.]] par [[Siddhartha Gautama]], est connu pour promouvoir la voie du milieu et la méditation pour atteindre l'éveil ?
+Dans quelle religion le nirvana désigne-t-il la libération de la souffrance et du cycle des renaissances ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Le Bouddhisme se distingue par son concept de la voie médiane, cherchant à év
 Un fait étonnant peu connu est que le Bouddhisme fut la première religion du monde à offrir la possibilité à des femmes de devenir nonnes, sous la direction initiale de [[Mahaprajapati Gautami]], la tante et nourrice de Bouddha, un acte révolutionnaire pour l'époque.
 
 En 1954, la Conférence du [[Bouddhisme Mondial]] a eu lieu pour la première fois à [[Colombo]], marquant une étape importante dans l'histoire moderne de cette religion.
+
+###### Archives questions
+
+En quelle année le [[Bouddhisme]] a-t-il été introduit en [[Chine]] sous la dynastie [[Han]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel enseignement spirituel, fondé au [[VIe siècle av. J.-C.]] par [[Siddhartha Gautama]], est connu pour promouvoir la voie du milieu et la méditation pour atteindre l'éveil ? <!-- cm003 archivée 2026-11-23 -->
+
+Sous quelle religion le concept de « [[Nirvana]] » est-il central et décrit comme la libération de la souffrance et du cycle des renaissances ? <!-- cm003 remplacée 2026-11-23 -->

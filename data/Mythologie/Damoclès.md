@@ -29,8 +29,6 @@ Quel personnage de la [[mythologie grecque]] était un courtisan de [[Denys]] l'
 
 Quel nom porte l'épée associée à un récit illustrant les dangers d'une vie de pouvoir lorsque [[Denys I]] a permis à un de ses courtisans de s'asseoir sur son trône pour une journée ? <!-- score: 4 -->
 
-Comment appelle-t-on l'histoire relatée par [[Cicéron]] dans ses [[Tusculanes]] en 45 avant J.-C., qui décrit la précarité du bonheur et du pouvoir, symbolisée par une épée suspendue par un crin de cheval ?
-
 ###### Description
 
 Dans la [[mythologie grecque]], [[Damoclès]] est un personnage connu pour l'anecdote de l'épée suspendue au-dessus de sa tête, une histoire mettant en avant la nature précaire du pouvoir.  
@@ -40,3 +38,7 @@ Il servait à la cour du tyran [[Denys Ier]] de [[Syracuse]], qui a régné de 4
 Ce dernier fut invité à prendre la place du roi lors d'un banquet somptueux, mais l'expérience se transforma en cauchemar lorsqu'il découvrit une épée suspendue au-dessus de sa tête par un simple crin de cheval, symbolisant ainsi les dangers invisibles du pouvoir.  
 
 Fait étonnant : certains récits suggèrent que cette histoire de [[Damoclès]] n'est pas une pure invention, mais pourrait avoir été inspirée par une légende antérieure impliquant le roi [[Dionysios le Jeune]], fils de Denys Ier, soulignant l'importance de la transmission orale des récits à la fin du IVe siècle avant J.-C.
+
+###### Archives questions
+
+Comment appelle-t-on l'histoire relatée par [[Cicéron]] dans ses [[Tusculanes]] en 45 avant J.-C., qui décrit la précarité du bonheur et du pouvoir, symbolisée par une épée suspendue par un crin de cheval ? <!-- cm003 archivée 2026-11-23 -->

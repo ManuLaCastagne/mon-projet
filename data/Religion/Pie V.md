@@ -25,11 +25,11 @@ culture_g_justification: "Pape utile pour la Réforme catholique, Lépante et le
 
 ###### Questions
 
-Quel pape a instauré en 1570 le [[missel]] romain connu sous le nom de [[Missel de Pie V]] qui devint le standard pour la célébration de la messe catholique romaine ?
+Quel pape dominicain a fait appliquer les réformes du concile de Trente, de 1566 à 1572 ?
 
 Quel souverain pontife a excommunié [[Élisabeth Ire d'Angleterre]] en 1570 par le biais de la bulle papale [[Regnans in Excelsis]] ?
 
-Quel pape dominicain, canonisé en 1712, a joué un rôle crucial dans la victoire chrétienne lors de la [[bataille de Lépante en 1571]] ?
+Quel pape, canonisé en 1712, était à l'origine de la Sainte Ligue victorieuse à Lépante en 1571 ?
 
 ###### Description
 
@@ -40,3 +40,9 @@ Quel pape dominicain, canonisé en 1712, a joué un rôle crucial dans la victoi
 Un fait étonnant le concernant est que [[Pie V]] a été le premier pape à porter le vêtement blanc que l'on associe aujourd'hui au souverain pontife, car il avait appartenu précédemment à l'ordre des dominicains, connus pour leur habit blanc. 
 
 Sa canonisation a eu lieu en 1712, et il est commémoré le 30 avril dans le calendrier liturgique catholique.
+
+###### Archives questions
+
+Quel pape a instauré en 1570 le [[missel]] romain connu sous le nom de [[Missel de Pie V]] qui devint le standard pour la célébration de la messe catholique romaine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pape dominicain, canonisé en 1712, a joué un rôle crucial dans la victoire chrétienne lors de la [[bataille de Lépante en 1571]] ? <!-- cm003 remplacée 2026-11-23 -->

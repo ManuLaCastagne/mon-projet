@@ -27,11 +27,9 @@ culture_g_justification: "Sainte très connue du catholicisme francophone, assoc
 
 ###### Questions
 
-Quel saint, dont le nom est [[Sainte Thérèse de Lisieux]], a été proclamé [[Docteur de l'Église]] par le pape [[Jean-Paul II]] en [[1997]] ?
+Quelle carmélite française, née à Alençon en 1873, a été proclamée docteur de l'Église en 1997 ?
 
-Quelle sainte, connue sous le nom de [[Sainte Thérèse de Lisieux]], est née en [[1873]] à [[Alençon]] en [[France]] ?
-
-Quel personnage religieux, souvent appelé [[La Petite Fleur]], a écrit un manuscrit intitulé [[Histoire d'une âme]] majoritairement rédigé en [[1895]] ?
+Quelle religieuse carmélite est l'auteure des écrits autobiographiques publiés sous le titre « Histoire d'une âme » ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Dans sa courte vie, elle est entrée au Carmel de [[Lisieux]] en 1888 à seuleme
 Un fait étonnant est que malgré sa santé fragile et une existence de seulement 24 ans, elle a été proclamée docteur de l'Église en 1997 par le pape [[Jean-Paul II]], l'une des rares femmes à avoir reçu cet honneur. 
 
 Ses écrits, notamment "Histoire d'une âme", ont inspiré de nombreuses personnes à travers le monde, et sa canonisation en 1925 montre l'impact durable de sa spiritualité simple et accessible.
+
+###### Archives questions
+
+Quel saint, dont le nom est [[Sainte Thérèse de Lisieux]], a été proclamé [[Docteur de l'Église]] par le pape [[Jean-Paul II]] en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle sainte, connue sous le nom de [[Sainte Thérèse de Lisieux]], est née en [[1873]] à [[Alençon]] en [[France]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage religieux, souvent appelé [[La Petite Fleur]], a écrit un manuscrit intitulé [[Histoire d'une âme]] majoritairement rédigé en [[1895]] ? <!-- cm003 remplacée 2026-11-23 -->

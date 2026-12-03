@@ -27,7 +27,7 @@ culture_g_justification: "Roman majeur de Coetzee, rentable pour le prix Nobel, 
 
 Quel roman allégorique a été écrit par l’écrivain sud-africain [[J. M. Coetzee]], lauréat du [[prix Nobel de littérature]] en [[2003]], et publié pour la première fois en [[1980]] ?
 
-Quel ouvrage explore la confrontation entre une petite ville-frontière d'un [[empire anonyme]] et des populations déshumanisées, sous la plume d’un narrateur fonctionnaire local ?
+Quel roman de [[J. M. Coetzee]] a pour narrateur le magistrat d'une ville-frontière d'un empire sans nom ?
 
 Quel récit de [[J. M. Coetzee]] traite des thèmes du [[colonialisme]] et de la [[violence d’État]], tout en adoptant un style dépouillé et universellement reconnu ?
 
@@ -40,3 +40,7 @@ Ce livre, publié en [[1980]], s'interroge sur les notions de barbarie et de civ
 Un fait marquant concernant [[En attendant les barbares]] est que le livre a permis à [[J.M. Coetzee]] de remporter son second [[Prix Femina étranger]] en 1982. 
 
 Le roman a été adapté en film en [[2019]], montrant ainsi son influence durable dans la culture contemporaine.
+
+###### Archives questions
+
+Quel ouvrage explore la confrontation entre une petite ville-frontière d'un [[empire anonyme]] et des populations déshumanisées, sous la plume d’un narrateur fonctionnaire local ? <!-- cm003 remplacée 2026-11-23 -->

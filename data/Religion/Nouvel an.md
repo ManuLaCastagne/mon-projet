@@ -25,11 +25,9 @@ culture_g_justification: "Célébration universelle ouvrant sur les calendriers,
 
 ###### Questions
 
-Quels célébrations religieuses juives incluent la fête de [[Rosh Hashanah]], marquant le [[Nouvel an]] juif ?
+Quelle fête est célébrée en Thaïlande en avril sous le nom de Songkran ?
 
-Quelle fête religieuse est célèbre en Thaïlande sous le nom de [[Songkran]] et célèbre le [[Nouvel an]] bouddhiste chaque mois d'avril ?
-
-Quel peuple célèbre le [[Nouvel an]] le 21 mars avec la fête traditionnelle de [[Nowruz]], qui a des racines dans l'ancien zoroastrisme ?
+Quelle fête l'Iran célèbre-t-il le 21 mars sous le nom de Norouz ?
 
 ###### Description
 
@@ -38,3 +36,11 @@ Le [[Nouvel An]] est une célébration marquant le début d'une nouvelle année 
 Un fait peu connu est que la ville de [[Sidney]], en [[Australie]], est l'une des premières grandes villes à accueillir le Nouvel An en raison de son fuselage horaire avancé, et elle est célèbre pour son spectaculaire feu d'artifice au-dessus de l'[[Sydney Harbour Bridge]].
 
 Pour la petite histoire, c'est à [[Times Square]] à [[New York]] que l'on trouve la fameuse "ball drop", une tradition commencée en [[1907]], où à minuit précis, une boule géante descend pour signaler le passage à la nouvelle année.
+
+###### Archives questions
+
+Quels célébrations religieuses juives incluent la fête de [[Rosh Hashanah]], marquant le [[Nouvel an]] juif ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle fête religieuse est célèbre en Thaïlande sous le nom de [[Songkran]] et célèbre le [[Nouvel an]] bouddhiste chaque mois d'avril ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peuple célèbre le [[Nouvel an]] le 21 mars avec la fête traditionnelle de [[Nowruz]], qui a des racines dans l'ancien zoroastrisme ? <!-- cm003 remplacée 2026-11-23 -->

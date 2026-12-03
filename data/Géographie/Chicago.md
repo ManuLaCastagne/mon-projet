@@ -34,8 +34,6 @@ culture_g_justification: "Métropole mondiale extrêmement rentable, liée à l�
 
 Dans quelle ville [[George Ferris]] présente-t-il la première grande roue lors de l'[[Exposition universelle de 1893]] ?
 
-Dans quelle ville le premier gratte-ciel, un édifice de dix étages et 42 mètres de haut, a-t-il été construit en 1885 ?
-
 Quelle ville américaine a inversé en 1900 le cours de sa rivière pour protéger le [[lac Michigan]] de ses eaux usées ?
 
 ###### Description
@@ -53,3 +51,5 @@ La ville est également célèbre pour sa skyline spectaculaire, comportant des 
 Quelle ville est traversée par la [[rivière Chicago]], célèbre pour son inversion du flux des eaux en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle ville a vu l'inauguration de la première grande roue du monde lors de l'[[Exposition universelle]] de 1893 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville le premier gratte-ciel, un édifice de dix étages et 42 mètres de haut, a-t-il été construit en 1885 ? <!-- cm003 archivée 2026-11-23 -->

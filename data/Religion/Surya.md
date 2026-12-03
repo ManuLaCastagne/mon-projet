@@ -27,11 +27,9 @@ culture_g_justification: "Divinité solaire importante de l’hindouisme, Surya 
 
 ###### Questions
 
-Dans l'hindouisme, quel dieu solaire est considéré comme l'une des divinités centrales et est souvent vénéré à travers le [[Surya Namaskar]] en yoga ? 
+Quel dieu hindou du Soleil est le fils d'Āditi et de Kashyapa ?
 
-Quel dieu est mentionné dans les [[Védas]] comme la divinité représentant le soleil, et est un élément clé du concept astrologique des [[Navagrahas]] ? 
-
-Qui est le dieu solaire associé au [[chakra]] du plexus solaire dans la spiritualité hindouiste et fait partie intégrante des festivités du [[Pongal]] célébrées principalement en janvier ?
+Quel dieu solaire de l'hindouisme fait partie des neuf Navagrahas de l'astrologie hindoue ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Qui est le dieu solaire associé au [[chakra]] du plexus solaire dans la spiritu
 Un fait étonnant à propos de [[Surya]] est que cette divinité avait un temple dédié à elle, construit par [[Raja Rajanarayan Rai]] en 1858, dans le village de [[Surajpur]], qui est la seule structure connue associée à un phénomène optique unique où, lors des équinoxes, les rayons du soleil passent directement à travers les trois portes principales. 
 
 Selon les textes anciens, la première mention écrite de [[Surya]] se trouve dans le Rigveda, l'un des quatre textes sacrés, daté d'environ 1500 avant notre ère, un fait essentiel pour comprendre l'évolution de l'adoration solaire dans la région.
+
+###### Archives questions
+
+Dans l'hindouisme, quel dieu solaire est considéré comme l'une des divinités centrales et est souvent vénéré à travers le [[Surya Namaskar]] en yoga ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel dieu est mentionné dans les [[Védas]] comme la divinité représentant le soleil, et est un élément clé du concept astrologique des [[Navagrahas]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le dieu solaire associé au [[chakra]] du plexus solaire dans la spiritualité hindouiste et fait partie intégrante des festivités du [[Pongal]] célébrées principalement en janvier ? <!-- cm003 archivée 2026-11-23 -->

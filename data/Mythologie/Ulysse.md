@@ -21,7 +21,8 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Ulysse est une figure absolument incontournable, au croisement de l'Odyssée, de Troie, de la littérature classique, des Sirènes et de nombreux mythes."
 ---
-![Image de Ulysse](https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg)
+![Image de Ulysse](https://upload.wikimedia.org/wikipedia/commons/d/d0/%28Venice%29_Ancient_Roman_statues_in_the_Museo_archeologico_nazionale_-_Ulysses.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg -->
 
 ###### Questions
 

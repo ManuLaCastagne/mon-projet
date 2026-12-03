@@ -27,9 +27,7 @@ culture_g_justification: "Épisode biblique et motif artistique identifiable, ma
 
 ###### Questions
 
-Dans quel tableau de [[Le Caravage]], réalisé en 1597, peut-on observer une scène biblique où un ange guide [[Marie]], [[Joseph]] et l'enfant [[Jésus]] vers un lieu de refuge?
-
-Dans quel chef-d'œuvre de [[Giotto]], intégré à la chapelle [[Scrovegni]] à [[Padoue]] en 1305, observe-t-on un moment clé de la [[Fuite en Egypte]], accentuant la dramatique tension de cet épisode du [[Nouveau Testament]]?
+Quel épisode de l'Évangile selon Matthieu voit Joseph, prévenu en songe, emmener Marie et l'enfant Jésus pour échapper à Hérode ?
 
 ###### Description
 
@@ -40,3 +38,9 @@ Les interprétations de cette scène sont nombreuses dans l'histoire de l'art, n
 Un fait étonnant est que l'on trouve l'une des illustrations les plus anciennes de ce thème sur les sarcophages paléochrétiens du IVème siècle, mettant en lumière la persistance de ce sujet à travers les âges. 
 
 Il constitue aussi un record visuel dans les manuscrits enluminés comme les [[Très Riches Heures du duc de Berry]], datant de 1412-1416, où il fait partie des illustrations très détaillées des Évangiles.
+
+###### Archives questions
+
+Dans quel chef-d'œuvre de [[Giotto]], intégré à la chapelle [[Scrovegni]] à [[Padoue]] en 1305, observe-t-on un moment clé de la [[Fuite en Egypte]], accentuant la dramatique tension de cet épisode du [[Nouveau Testament]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel tableau de [[Le Caravage]], réalisé en 1597, peut-on observer une scène biblique où un ange guide [[Marie]], [[Joseph]] et l'enfant [[Jésus]] vers un lieu de refuge? <!-- cm003 archivée 2026-11-23 -->

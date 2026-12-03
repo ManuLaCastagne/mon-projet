@@ -21,7 +21,8 @@ indice_6 :
 culture_g_score: 100
 culture_g_justification: "Abraham est un patriarche fondamental des trois grandes religions abrahamiques, avec des liens nombreux entre Bible, islam, histoire religieuse et culture."
 ---
-![Image de Abraham](https://upload.wikimedia.org/wikipedia/commons/2/25/Dr_Abraham_Verghese_in_2023_06.jpg)
+![Image de Abraham](https://upload.wikimedia.org/wikipedia/commons/a/af/Guercino_Abramo_ripudia_Agar_%28cropped%29.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/2/25/Dr_Abraham_Verghese_in_2023_06.jpg -->
 
 ###### Questions
 

@@ -32,7 +32,7 @@ Quel [[monument]] français, construit au [[Ier siècle]], est la partie la plus
 
 Quel édifice historique, classé au [[patrimoine mondial de l'UNESCO]] en 1985, est situé près de [[Nîmes]] et est considéré comme un chef-d'œuvre de l'[[architecture romaine]] ?
 
-Quel site, visité par environ 1,4 million de personnes chaque année, a été conçu pour traverser le [[Gardon]] et fut entièrement construit sans l'utilisation de [[mortier]] ?
+Quel pont-aqueduc romain, bâti sans mortier, enjambe le [[Gardon]] ?
 
 ###### Description
 
@@ -43,3 +43,7 @@ Ce monument, qui s'élève à 48 mètres de hauteur, est le plus haut pont-aqued
 Il a été édifié pour transporter l'eau sur environ 50 kilomètres, jusqu'à la ville de [[Nîmes]], et témoigne de l'ingéniosité des Romains en matière de gestion hydraulique. 
 
 Fait surprenant, ce pont a été utilisé comme source d'eau potable pendant plusieurs siècles et n'a connu qu'un débit réduit de seulement 25 litres par seconde, contrairement aux estimations initiales des ingénieurs romains.
+
+###### Archives questions
+
+Quel site, visité par environ 1,4 million de personnes chaque année, a été conçu pour traverser le [[Gardon]] et fut entièrement construit sans l'utilisation de [[mortier]] ? <!-- cm003 remplacée 2026-11-23 -->

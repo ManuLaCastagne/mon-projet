@@ -6,7 +6,8 @@ tags:
   - XXe
 date:
   - 1904/06/14
-debut: 1904
+debut: 1899
+debut_archive_cm030: 1904
 fin: 
 indice_1 : 
   - Japon

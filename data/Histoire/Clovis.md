@@ -21,7 +21,7 @@ indice_6 :
 culture_g_score: 97
 culture_g_justification: "Fondateur symbolique de la monarchie française, Clovis est incontournable pour la conversion des Francs, les Mérovingiens et la formation du royaume."
 ---
-![Image de Clovis](https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_view_of_Clovis%2C_New_Mexico_skyline.jpg)
+<!-- image archivée (cm037), signalée par le PO : https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_view_of_Clovis%2C_New_Mexico_skyline.jpg -->
 
 ###### Questions
 

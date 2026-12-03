@@ -7,7 +7,8 @@ tags:
   - Rome
   - Années_70
   - Ie_siècle
-debut: 0000
+debut: 80
+debut_archive_cm030: 0000
 fin:
 indice_1 : 
   - Rome

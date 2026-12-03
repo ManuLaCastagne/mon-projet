@@ -31,8 +31,6 @@ Quel club de football a remporté sa sixième [[Ligue des champions de l'UEFA]] 
 
 Quel club de [[Premier League]] a été racheté en 2010 par [[Fenway Sports Group]], l'entreprise qui possède également les [[Boston Red Sox]] ?
 
-Quel équipe anglaise a joué son premier match en juillet 1892 au [[Anfield]] après sa fondation par [[John Houlding]] ?
-
 ###### Description
 
 [[Liverpool FC]], fondé en [[1892]], est l'un des clubs de football les plus emblématiques d'[[Angleterre]], basé dans la ville de [[Liverpool]]. Le club joue ses matchs à domicile dans le célèbre stade d'[[Anfield]].
@@ -42,3 +40,7 @@ L'équipe est notamment reconnue pour avoir remporté six fois la [[Ligue des ch
 Fait étonnant, [[Liverpool FC]] détient le record du plus grand nombre de buts marqués lors d'une saison de [[Premier League]] par une équipe avec un total de 106 buts, établi lors de la saison [[2013-2014]].
 
 Par ailleurs, [[Liverpool FC]] a été le premier club anglais à afficher des numéros au dos des maillots de ses joueurs en [[1928]], lors d'une rencontre contre [[Chelsea FC]].
+
+###### Archives questions
+
+Quel équipe anglaise a joué son premier match en juillet 1892 au [[Anfield]] après sa fondation par [[John Houlding]] ? <!-- cm003 archivée 2026-11-23 -->

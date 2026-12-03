@@ -8,7 +8,8 @@ tags:
   - France
   - Paris
   - GPS_mano
-debut: -52
+debut: 1836
+debut_archive_cm030: -52
 fin: 
 indice_1 : 
   - Napoléon Bonaparte

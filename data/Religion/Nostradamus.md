@@ -27,11 +27,9 @@ culture_g_justification: "Prophète et astrologue très célèbre dans la cultur
 
 ###### Questions
 
-Dans quelle langue [[Nostradamus]] a-t-il écrit ses célèbres prophéties publiées en [[1555]] qui sont souvent citées pour leur supposée capacité à prédire l'avenir ?
+Quel apothicaire provençal, né à Saint-Rémy-de-Provence en 1503, est l'auteur des « Prophéties » ?
 
-Quel [[prophète français]] du XVIe siècle, auteur des "[[Centuries]]", est connu pour ses prédictions ésotériques et ses visions du futur qui continuent d'être débattues et étudiées ?
-
-De quel auteur est-ce que le célèbre écrivain et astrologue [[Nostradamus]] est-il devenu le patient en [[1556]], après avoir été invité à la cour de Catherine de Médicis ?
+Quel astrologue du XVIe siècle, mort à Salon-de-Provence en 1566, a regroupé ses prophéties en « Centuries » ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Connu principalement pour ses prophéties, il exerçait aussi en tant qu'apothic
 En 1555, [[Nostradamus]] publia son ouvrage le plus célèbre, "Les Prophéties," une série de quatrains poétiques qui sont souvent interprétés comme des prédictions de futurs événements mondiaux.
 
 Un fait étonnant à propos de [[Nostradamus]] est qu'il était réputé pour avoir sauvé la ville d'[[Aix-en-Provence]] de la peste en 1546 en recommandant des mesures d'hygiène avancées pour l'époque, ce qui a renforcé sa renommée de médecin.
+
+###### Archives questions
+
+Dans quelle langue [[Nostradamus]] a-t-il écrit ses célèbres prophéties publiées en [[1555]] qui sont souvent citées pour leur supposée capacité à prédire l'avenir ? <!-- cm003 remplacée 2026-11-23 -->
+
+De quel auteur est-ce que le célèbre écrivain et astrologue [[Nostradamus]] est-il devenu le patient en [[1556]], après avoir été invité à la cour de Catherine de Médicis ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel [[prophète français]] du XVIe siècle, auteur des "[[Centuries]]", est connu pour ses prédictions ésotériques et ses visions du futur qui continuent d'être débattues et étudiées ? <!-- cm003 remplacée 2026-11-23 -->

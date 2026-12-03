@@ -27,8 +27,6 @@ culture_g_justification: "Footballeur français très médiatique, identifiable 
 
 ###### Questions
 
-Quel joueur de football français a failli perdre la vie lors d'un match de charité en [[2016]] après avoir subi un arrêt cardiaque sur le terrain ?
-
 Quel ancien joueur du [[Paris Saint-Germain FC]] a été surnommé "El Magnifico" pendant sa carrière en [[Premier League]] en [[Angleterre]] ?
 
 Quel joueur français a représenté la [[France]] à l'[[Euro 1992]] mais n'a ensuite jamais été sélectionné par [[Aimé Jacquet]] pour jouer la [[Coupe du Monde 1998]] ?
@@ -42,3 +40,7 @@ Moins connu du grand public, il détient le record impressionnant d'être le pre
 En dehors de son talent sur le terrain, [[Ginola]] a également tenu un rôle clé en tant qu'animateur et participant dans divers programmes télévisés après sa retraite sportive. 
 
 En 2016, il a affronté une importante crise cardiaque à l'âge de 49 ans alors qu'il participait à un match de charité, ce qui a nécessité une intervention médicale d'urgence et une réanimation sur le terrain.
+
+###### Archives questions
+
+Quel joueur de football français a failli perdre la vie lors d'un match de charité en [[2016]] après avoir subi un arrêt cardiaque sur le terrain ? <!-- cm003 archivée 2026-11-23 -->
