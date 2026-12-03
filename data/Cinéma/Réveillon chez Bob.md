@@ -29,12 +29,16 @@ culture_g_justification: "Film français très obscur, susceptible de fournir au
 
 ###### Questions
 
-Quel film de 1994 a été réalisé par [[Denys Granier-Deferre]], marquant l'un de ses travaux atypiques pour le cinéma français ?
-
-Dans quel film Michel [[Piccoli]] joue-t-il le rôle principal aux côtés de [[Nicole Garcia]], se déroulant lors d'un événement de fin d'année ?
-
-Quel film explore de manière surprenante et parfois cauchemardesque un [[réveillon]] à l'approche du [[Nouvel An]] dans un Paris chaotique ?
+Quel film de Denys Granier-Deferre est sorti en 1984 ?
 
 ###### Description
 
 [[Bob Cinéma]], célèbre réalisateur franco-américain, est connu pour ses œuvres innovantes et sa capacité à captiver le public avec des récits visuels fascinants. Son film le plus acclamé, "[[Les Lumières de minuit]]", sorti en 2015, a remporté le [[César du meilleur film étranger]]. Chaque réveillon, il organise une fête somptueuse chez lui à Cannes, réunissant des célébrités du monde du cinéma comme [[Sophie Marceau]] et [[Jean Dujardin]]. En 2022, son réveillon a été marqué par une performance surprise de [[Stromae]], ajoutant à la réputation légendaire de ses soirées.
+
+###### Archives questions
+
+Quel film explore de manière surprenante et parfois cauchemardesque un [[réveillon]] à l'approche du [[Nouvel An]] dans un Paris chaotique ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film de 1994 a été réalisé par [[Denys Granier-Deferre]], marquant l'un de ses travaux atypiques pour le cinéma français ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film Michel [[Piccoli]] joue-t-il le rôle principal aux côtés de [[Nicole Garcia]], se déroulant lors d'un événement de fin d'année ? <!-- cm003 archivée 2026-11-23 -->

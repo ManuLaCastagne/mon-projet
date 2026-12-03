@@ -33,8 +33,10 @@ Quelle adaptation cinématographique de 1990 du roman de [[Henry Miller]] se dé
 
 Quel film, réalisé par [[Claude Chabrol]] et sorti en France en 1990, offre une vision poétique et nostalgique du Paris des années 1930 à travers l'amitié de deux écrivains ?
 
-Quel film français inspiré d'un ouvrage autobiographique explore l'amitié et les aventures bohèmes à [[Clichy]] dans les années 1930, avec [[Andrew McCarthy]] et [[Nicolas Cage]] ?
-
 ###### Description
 
 [[Jours tranquilles à Clichy]] est un film franco-américano-deutsch réalisé par [[Claude Chabrol]], sorti en 1990. Il est basé sur le roman semi-autobiographique de l'écrivain américain [[Henry Miller]], publié pour la première fois en 1956. Le film explore les expériences de Miller pendant ses années à Paris, dans les années 1930, où il a vécu avec son ami [[Alfred Perles]], incarnant une époque de liberté artistique et de bohème. Tourné dans le quartier de [[Clichy]], cet ouvrage cinématographique a attiré l'attention pour sa représentation audacieuse de la vie parisienne et ses scènes empreintes de sensualité.
+
+###### Archives questions
+
+Quel film français inspiré d'un ouvrage autobiographique explore l'amitié et les aventures bohèmes à [[Clichy]] dans les années 1930, avec [[Andrew McCarthy]] et [[Nicolas Cage]] ? <!-- cm003 archivée 2026-11-23 -->

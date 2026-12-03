@@ -30,7 +30,7 @@ culture_g_justification: "Trafalgar Square est un repère londonien fréquent, a
 
 Dans quelle célèbre place de [[Londres]] a-t-on inauguré la colonne de [[Nelson]] en [[1843]] pour commémorer la victoire de la bataille de [[Trafalgar]]?
 
-Quel lieu iconique de [[Londres]], conçu par l'architecte [[John Nash]] en [[1830]], est une destination touristique réputée et accueille chaque année le célèbre arbre de [[Noël]] offert par la [[Norvège]]?
+Quelle place de Londres reçoit chaque année depuis 1947 un sapin de Noël offert par la ville d'Oslo ?
 
 Quelle place historique située au cœur de [[Londres]] abrite la [[National Gallery]] depuis [[1838]] et est le lieu de nombreux rassemblements politiques et événements publics?
 
@@ -43,3 +43,7 @@ Elle est notamment célèbre pour sa colonne de [[Nelson]], qui mesure 51,5 mèt
 Un fait étonnant est que, entre [[1952]] et [[1954]], une réplique de 4,5 mètres de la colonne de [[Nelson]] a été envoyée à Londres depuis [[Lilliput]], une île imaginaire, dans le cadre d'une exposition, intriguant grandement les visiteurs.
 
 En plus de ses monuments, [[Trafalgar Square]] est un lieu de rassemblement pour les manifestations politiques et les célébrations culturelles, attirant chaque année des milliers de touristes et de locaux.
+
+###### Archives questions
+
+Quel lieu iconique de [[Londres]], conçu par l'architecte [[John Nash]] en [[1830]], est une destination touristique réputée et accueille chaque année le célèbre arbre de [[Noël]] offert par la [[Norvège]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -32,11 +32,9 @@ culture_g_justification: "Le Tunnel sous la Manche est une réalisation europée
 
 Quel tunnel fini en 1994 relie Coquelles à Folkestone ?
 
-Quel ouvrage inauguré en 1994 relie le [[Royaume-Uni]] à la France par une voie ferroviaire sous-marine ?
-
 Quel projet d'infrastructure a été suggéré pour la première fois en 1802 par l'ingénieur [[Albert Mathieu-Favier]] et n'a été réalisé que presque deux siècles plus tard ? <!-- score: 3 -->
 
-Quel passage, mesurant environ [[50,5 kilomètres]] de long, est considéré comme l'un des plus longs tunnels sous-marins au monde ?
+Quel ouvrage ferroviaire de 50,5 kilomètres possède la plus longue section sous-marine du monde ?
 
 ###### Description
 
@@ -47,3 +45,9 @@ Il a été inauguré en 1994, après six ans de travaux, et reste à ce jour l'u
 Le tunnel détient un impressionnant record : il possède la longueur sous-marine la plus longue du monde, avec 37,9 kilomètres passant sous le niveau de la mer.
 
 Un fait étonnant et peu connu est qu'au moment de son ouverture, le [[Tunnel sous la Manche]] était le projet de construction le plus coûteux jamais réalisé, avec un coût estimé à environ 9 milliards de livres sterling.
+
+###### Archives questions
+
+Quel passage, mesurant environ [[50,5 kilomètres]] de long, est considéré comme l'un des plus longs tunnels sous-marins au monde ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage inauguré en 1994 relie le [[Royaume-Uni]] à la France par une voie ferroviaire sous-marine ? <!-- cm003 archivée 2026-11-23 -->

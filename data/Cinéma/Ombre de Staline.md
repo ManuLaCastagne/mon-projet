@@ -29,11 +29,9 @@ culture_g_justification: "Film historique utile pour l'Holodomor et Gareth Jones
 
 ###### Questions
 
-Quel film de [[Agnieszka Holland]] sorti en 2019 traite de la découverte des [[crimes de Staline]] par le journaliste britannique [[Gareth Jones]] ?
+Quel film d'[[Agnieszka Holland]], sorti en 2019, s'inspire de la découverte de l'Holodomor par le journaliste [[Gareth Jones]] ?
 
 Quel est le titre français du film biographique dont [[James Norton]] joue le rôle principal, explorant l'enquête d'un journaliste sur la [[Grande Famine]] ukrainienne ?
-
-Dans quel film de 2019, basé sur des événements réels, un jeune journaliste met en lumière les [[atrocités du régime soviétique]] sous [[Joseph Staline]] pendant l'[[Holodomor]] ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Le protagoniste est le journaliste gallois [[Gareth Jones]], interprété par [[
 [[Vanessa Kirby]] joue le rôle de [[Ada Brooks]], une journaliste avertie travaillant à [[Moscou]], qui devient une alliée clé pour Gareth dans sa quête de vérité. 
 
 Ce film met en lumière un chapitre sombre de l'histoire soviétique, peu connu en dehors des cercles académiques spécialisés, et propose une réflexion sur le pouvoir de la désinformation et le rôle essentiel du journalisme.
+
+###### Archives questions
+
+Quel film de [[Agnieszka Holland]] sorti en 2019 traite de la découverte des [[crimes de Staline]] par le journaliste britannique [[Gareth Jones]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de 2019, basé sur des événements réels, un jeune journaliste met en lumière les [[atrocités du régime soviétique]] sous [[Joseph Staline]] pendant l'[[Holodomor]] ? <!-- cm003 archivée 2026-11-23 -->

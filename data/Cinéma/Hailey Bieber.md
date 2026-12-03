@@ -27,11 +27,7 @@ culture_g_justification: "Personnalité médiatique récente surtout connue par 
 
 ###### Questions
 
-Quel modèle américain, née en 1996, a épousé [[Justin Bieber]] en 2018, et est la fille de [[Stephen Baldwin]] ?
-
-Quel mannequin et influenceuse a collaboré avec la marque de cosmétiques [[BareMinerals]] en 2018 et est connue pour sa participation à la [[New York Fashion Week]] ?
-
-Quelle personnalité a lancé sa propre marque de soins de la peau, [[Rhode]], en 2022 et est célèbre pour ses collaborations avec [[Tommy Hilfiger]] et [[Versace]] ?
+Quel mannequin américain, née Baldwin en 1996 à Tucson, a fondé la marque de cosmétiques Rhode en 2022 ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Elle est la fille du célèbre acteur [[Stephen Baldwin]] et la nièce du non mo
 En 2018, elle a épousé la pop star canadienne [[Justin Bieber]], formant ainsi un des couples les plus médiatisés de la planète. 
 
 Fait étonnant, en 2017, Hailey a été désignée comme l'une des femmes les plus suivies sur Twitter grâce à ses interactions fréquentes avec ses fans et à sa capacité à créer des tendances virales.
+
+###### Archives questions
+
+Quel modèle américain, née en 1996, a épousé [[Justin Bieber]] en 2018, et est la fille de [[Stephen Baldwin]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité a lancé sa propre marque de soins de la peau, [[Rhode]], en 2022 et est célèbre pour ses collaborations avec [[Tommy Hilfiger]] et [[Versace]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel mannequin et influenceuse a collaboré avec la marque de cosmétiques [[BareMinerals]] en 2018 et est connue pour sa participation à la [[New York Fashion Week]] ? <!-- cm003 archivée 2026-11-23 -->
