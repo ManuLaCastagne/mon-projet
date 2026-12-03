@@ -233,9 +233,16 @@ RACINES = {  # classes larges : une nature inconnue est cherchée en remontant l
     "Q25379": "œuvre écrite", "Q47461344": "œuvre écrite", "Q7725634": "œuvre écrite", "Q1004": "bande dessinée",
     "Q1002697": "presse", "Q11032": "presse", "Q2188189": "œuvre musicale", "Q16334295": "groupe de personnes",
     "Q151885": "notion", "Q17537576": "œuvre", "Q811979": "lieu", "Q2221906": "lieu",
+    "Q16521": "espèce", "Q2095": "aliment", "Q746549": "aliment", "Q4936952": "anatomie", "Q11344": "élément chimique",
+    "Q1656682": "événement", "Q13406463": "liste", "Q4167836": "liste", "Q11862829": "discipline", "Q7397": "logiciel",
+    "Q43229": "organisation", "Q8434": "notion", "Q28640": "métier", "Q349": "sport", "Q1914636": "activité",
+    "Q178706": "institution", "Q12737077": "métier", "Q11173": "composé chimique", "Q2424752": "produit",
+    "Q34379": "instrument de musique", "Q188451": "genre musical", "Q483394": "genre",
 }
 ORDRE_RACINES = ["personne", "personnage", "film", "série", "bande dessinée", "presse", "œuvre musicale", "œuvre écrite",
-                 "groupe de personnes", "lieu", "œuvre", "notion"]
+                 "groupe de personnes", "espèce", "anatomie", "élément chimique", "composé chimique", "aliment",
+                 "instrument de musique", "genre musical", "sport", "événement", "lieu", "organisation", "institution",
+                 "métier", "discipline", "logiciel", "produit", "œuvre", "genre", "activité", "liste", "notion"]
 
 
 def requete_racines(qids: list[str]) -> str:
