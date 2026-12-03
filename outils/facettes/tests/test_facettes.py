@@ -74,8 +74,41 @@ def test_liens_oeuvre_createur_et_tiroirs():
            "Nicolas Bouvier": el(qids={"Q12"}, types={"Q5"}, metiers={"écrivain"}, pays={"Suisse"}, naissance={1929}),
            "La Vérité sur l'affaire Harry Quebert": el(qids={"Q13"}, types={"Q7725634"}, auteurs={"Q10", "Q99"})}
     r = F.facettes(fiches, els)
-    assert r["La Vérité sur l'affaire Harry Quebert"]["auteurs"] == ["Joël Dicker"]
-    assert r["La Vérité sur l'affaire Harry Quebert"]["auteurs_hors_coffre"] == 1
+    assert r["Littérature/La Vérité sur l'affaire Harry Quebert"]["auteurs"] == ["Joël Dicker"]
+    assert r["Littérature/La Vérité sur l'affaire Harry Quebert"]["auteurs_hors_coffre"] == 1
     t = dict(F.tiroirs(r))
     assert t["écrivain · Suisse"] == ["Joël Dicker", "Martin Suter", "Nicolas Bouvier"]
     assert t["écrivain · Suisse · né(e) au XXe s."] == ["Joël Dicker", "Martin Suter", "Nicolas Bouvier"]
+
+
+def test_increment_ne_calcule_que_les_nouvelles_et_relie_aux_auteurs_connus(monkeypatch):
+    fiches = [{"nom": n, "theme": "Littérature", "debut": None, "alias": [], "indices": []} for n in ("Joël Dicker", "Le Livre des Baltimore")]
+    existant = {"Littérature/Joël Dicker": {"theme": "Littérature", "nom": "Joël Dicker", "statut": "rattachée", "wikidata": "Q10", "nature": "personne"},
+                "Littérature/Fiche supprimée": {"theme": "Littérature", "nom": "Fiche supprimée", "statut": "rattachée", "wikidata": "Q9"}}
+    vus = []
+    def faux(titres, essais=4):
+        vus.extend(titres)
+        return [{"titre": {"value": "Le Livre des Baltimore"}, "item": {"value": "http://www.wikidata.org/entity/Q20"},
+                 "type": {"value": "http://www.wikidata.org/entity/Q7725634"}, "auteur": {"value": "http://www.wikidata.org/entity/Q10"}}]
+    monkeypatch.setattr(F, "interroger", faux)
+    monkeypatch.setattr(F, "interroger_brut", lambda texte, essais=4: [])
+    monkeypatch.setattr(F.time, "sleep", lambda s: None)
+    res, n, reporte = F.incrementer(fiches, existant)
+    assert n == 1 and reporte == 0 and "Joël Dicker" not in vus
+    assert "Littérature/Fiche supprimée" not in res
+    assert res["Littérature/Le Livre des Baltimore"]["auteurs"] == ["Joël Dicker"]
+    assert F.incrementer(fiches, res)[1] == 0                       # rien de nouveau : aucune requête
+    assert F.incrementer(fiches + [dict(fiches[1], nom="X")], res, maximum=0)[2] == 1  # reporté faute de temps
+
+
+def test_charger_convertit_l_ancien_format(tmp_path):
+    import json
+    p = tmp_path / "f.json"
+    p.write_text(json.dumps({"Zep": {"theme": "Littérature", "statut": "rattachée"}}), encoding="utf-8")
+    assert F.charger(p) == {"Littérature/Zep": {"theme": "Littérature", "statut": "rattachée", "nom": "Zep"}}
+
+
+def test_entete_sans_pyyaml(monkeypatch):
+    monkeypatch.setattr(F, "yaml", None)
+    d = F.lire_entete("tags:\n  - Sport\ndebut: 1972\nindice_1 : \n  - 800 mètres\naliases:\n  - Kip")
+    assert d["debut"] == "1972" and d["indice_1"] == ["800 mètres"] and d["aliases"] == ["Kip"] and F.annee(d["debut"]) == 1972

@@ -1,0 +1,189 @@
+# CM-044 — facettes Wikidata : Anatomie, Animaux, Architecture, Art, Botanique, Cinéma, Culture générale, Gastronomie, Géographie, Histoire, Littérature, Musique, Mythologie, Religion, Sciences, Sport, Télévision
+
+- Fiches : 11296 · rattachées : 7103 (63%) · à trancher : 4193
+- Durée : 806 s, 142 requêtes groupées, 0 jeton
+
+## Raisons « à trancher »
+
+- aucun article Wikipédia FR de ce nom : 2980
+- page d'homonymie : 1117
+- date de la fiche : 96
+
+## Natures des fiches rattachées
+
+- personne : 2725
+- nature inconnue : 986
+- lieu : 892
+- groupe de personnes : 469
+- film : 414
+- œuvre écrite : 381
+- espèce : 268
+- notion : 165
+- œuvre : 143
+- série : 113
+- œuvre musicale : 107
+- activité : 80
+- personnage : 72
+- aliment : 64
+- organisation : 61
+- anatomie : 23
+- événement : 23
+- produit : 22
+- métier : 18
+- genre : 18
+- genre musical : 13
+- presse : 13
+- discipline : 11
+- bande dessinée : 11
+- élément chimique : 11
+
+## Tiroirs d'au moins 3 fiches : 314 (exemples)
+
+- **acteur · France** (278) : Abdellatif Kechiche, Adèle Exarchopoulos, Adèle Haenel, Agnès Jaoui, Albert Dupontel, Alex Goude, Alex Lutz, Alexandra Lamy, Anaïs Demoustier, Anna Karina, Anne Parillaud, Anne Roumanoff …
+- **écrivain · France** (278) : Adolphe Thiers, Aimé Césaire, Alain Damasio, Alain Peyrefitte, Alain Robbe-Grillet, Alain-Fournier, Albert Camus, Albert Uderzo, Alexandre Dumas, Alexandre Jardin, Alfred de Musset, Alfred de Vigny …
+- **musicien · France** (183) : Alain Bashung, Alain Souchon, Alan Stivell, Albert Raisner, Alexandre Desplat, Alexandre Lagoya, Alizée, Amel Bent, André Claveau, Anna Chedid, Annie Girardot, Arielle Dombasle …
+- **cinéaste · France** (151) : Abdellatif Kechiche, Abel Gance, Agnès Jaoui, Agnès Varda, Alain Chabat, Alain Corneau, Alain Delon, Alain Resnais, Alain Robbe-Grillet, Albert Dupontel, Alex Lutz, Anne Fontaine …
+- **sportif · France** (149) : Alain Bernard, Alain Giresse, Alain Mimoun, Alain Mosconi, Alain Prost, Alexis Pinturault, Amandine Henry, Annie Soisbault, Antoine Griezmann, Antoine Rigaudeau, Arnaud Boetsch, Arnaud Démare …
+- **artiste · France** (107) : Alberto Giacometti, Alfred Sisley, Alphonse Bertillon, André Breton, André Derain, Antoine Watteau, Arman, Arnaud de Rosnay, Auguste Perret, Auguste Renoir, Auguste Rodin, Balthus …
+- **journaliste · France** (100) : Alain Duhamel, Albert Londres, Alex Goude, Allain Bougrain-Dubourg, Anne Sinclair, Anne-Claire Coudray, Anne-Sophie Lapix, Antoine Blondin, Antoine de Maximy, Augustin Trapenard, Benjamin Castaldi, Bruno Masure …
+- **homme politique · France** (95) : Adolphe Thiers, Alain Calmat, Alain Peyrefitte, Alain Poher, Albert Lebrun, Alexandre Millerand, Alphonse de Lamartine, André Hercule de Fleury, André Malraux, André Santini, Antoine Pinay, Aristide Briand …
+- **scientifique · France** (59) : Alain Bombard, Alain Calmat, Albert Calmette, Alberto Santos-Dumont, Alexandre Yersin, André Citroën, André Courrèges, Augustin Fresnel, Axel Kahn, Bernard Palissy, Blaise Pascal, Boris Cyrulnik …
+- **producteur · France** (22) : Albert Raisner, Armand Jammot, Carole Rousseau, Claude Berri, Daniela Lumbroso, Dominique Farrugia, Dove Attia, Eddie Barclay, François Busnel, Guy Lux, Gérard Depardieu, Jacques Perrin …
+- **scénariste · France** (20) : Agnès Jaoui, Anne Fontaine, Cécile Aubry, Enki Bilal, Francis Blanche, Jacques Mayol, Jean Giraud, Jean Teulé, Jean-Christophe Grangé, Jean-Paul Rappeneau, Jean-Pierre Bacri, Josiane Balasko …
+- **militaire · France** (18) : Alfred Dreyfus, Charles de Gaulle, Ferdinand Foch, Gilles de Rais, Giuseppe Garibaldi, Jean Bart, Jean Bart, Jeanne d'Arc, Joachim Murat, Joseph Gallieni, Joseph Joffre, Lazare Carnot …
+- **écrivain · Royaume-Uni · né(e) au XXe s.** (18) : Barbara Cartland, Daphné du Maurier, David Lodge, George Orwell, Ian Fleming, Ian McEwan, John le Carré, Jonathan Coe, Ken Follett, Nick Hornby, Noel Gallagher, Paul McCartney …
+- **artiste · États-Unis** (17) : Alexander Calder, Arman, Edward Hopper, Frank Gehry, Frank Lloyd Wright, Gil Elvgren, Jack Nicklaus, Jackson Pollock, James Abbott McNeill Whistler, Jean-Michel Basquiat, Keith Haring, Marcel Duchamp …
+- **philosophe · France** (17) : Alain (philosophe), Albert Camus, Bernard-Henri Lévy, Denis Diderot, Edgar Morin, Gaston Bachelard, Gilles Deleuze, Guillaume Budé, Maurice Clavel, Maurice Merleau-Ponty, Michel Foucault, Michel Onfray …
+- **écrivain · États-Unis · né(e) au XIXe s.** (16) : Andrew Carnegie, Edgar Allan Poe, Eleanor H. Porter, Ernest Hemingway, Henry David Thoreau, Henry Miller, Herman Melville, Jack London, Louisa May Alcott, Margaret Mitchell, Mark Twain, Nathaniel Hawthorne …
+- **dessinateur · France** (15) : Anouk Ricard, Ben (artiste), Coco (dessinatrice), Enki Bilal, Jean Fouquet, Joann Sfar, Joséphine de Beauharnais, Lewis Trondheim, Plantu, Pénélope Bagieu, Raymond Loewy, René Lalique …
+- **musicien · Canada** (15) : Céline Dion, Diana Krall, Garou, Gilles Vigneault, Isabelle Boulay, Justin Bieber, Lara Fabian, Leonard Cohen, Mylène Farmer, Neil Young, Pierre Lapointe, René Angélil …
+- **musicien · Canada · né(e) au XXe s.** (15) : Céline Dion, Diana Krall, Garou, Gilles Vigneault, Isabelle Boulay, Justin Bieber, Lara Fabian, Leonard Cohen, Mylène Farmer, Neil Young, Pierre Lapointe, René Angélil …
+- **scientifique · Royaume-Uni** (15) : Abraham Darby, Ada Lovelace, Alexander Fleming, Alexander Garden, Charles Darwin, Donald Winnicott, Edward Jenner, Henry Bessemer, Henry Cavendish, Isaac Newton, John Boyd Dunlop, Michael Faraday …
+- **scientifique · États-Unis** (15) : Charles Goodyear, Charles Lindbergh, Dian Fossey, Edward Lorenz, Elon Musk, Gregory Pincus, Henry Ford, Howard Hughes, Jacob Schick, Karl Landsteiner, Martin Cooper, Michael Crichton …
+- **écrivain · Russie** (15) : Alexandre Soljenitsyne, Andreï Makine, Anton Tchekhov, Boris Pasternak, Elsa Triolet, Fiodor Dostoïevski, Henri Troyat, Isabelle Eberhardt, Léon Tolstoï, Marius Petipa, Nathalie Sarraute, Nicolas Gogol …
+- **acteur · Canada** (14) : Brie Larson, Charlotte Le Bon, Gad Elmaleh, Jim Carrey, Keanu Reeves, Kiefer Sutherland, Leslie Nielsen, Mary Pickford, Mike Myers, Niels Schneider, Pamela Anderson, Raymond Burr …
+- **musicien · Italie · né(e) au XXe s.** (14) : Adriano Celentano, Ennio Morricone, Eros Ramazzotti, Frank Sinatra, Luciano Pavarotti, Michel Leeb, Nino Ferrer, Paolo Conte, Roberto Alagna, Salvatore Adamo, Serge Reggiani, Stéphane Grappelli …
+- **acteur · Canada · né(e) au XXe s.** (13) : Brie Larson, Charlotte Le Bon, Gad Elmaleh, Jim Carrey, Keanu Reeves, Kiefer Sutherland, Leslie Nielsen, Mike Myers, Niels Schneider, Pamela Anderson, Raymond Burr, Ryan Gosling …
+- **acteur · Italie** (13) : Anita Pallenberg, Bud Spencer, Claudia Cardinale, Deva Cassel, Marcello Mastroianni, Martin Scorsese, Monica Bellucci, Robert De Niro, Roberto Benigni, Serge Reggiani, Sophia Loren, Ugo Tognazzi …
+- **cinéaste · Royaume-Uni** (13) : Adrian Lyne, Alan Parker, Alfred Hitchcock, Charlie Chaplin, Christopher Nolan, David Lean, Joe Wright, Jude Law, Ken Loach, Ridley Scott, Stanley Kubrick, Stephen Frears …
+- **homme politique · France · né(e) au XVIIIe s.** (13) : Adolphe Thiers, Alphonse de Lamartine, Benjamin Constant, Charles X, Christophe-Philippe Oberkampf, François Arago, François Guizot, Georges Cadoudal, Jean-Jacques-Régis de Cambacérès, Joseph Fouché, Louis XVIII, Madame de Pompadour …
+- **écrivain · France · né(e) au XVIIe s.** (13) : Blaise Pascal, Charles Perrault, D'Artagnan, François de La Rochefoucauld, Fénelon, Jean Racine, Jean de La Fontaine, Madame de Sévigné, Madeleine de Scudéry, Molière, Nicolas Boileau, Pierre Corneille …
+- **écrivain · Royaume-Uni · né(e) au XIXe s.** (13) : Agatha Christie, Aldous Huxley, Andrew Carnegie, Bram Stoker, Charles Dickens, Emily Brontë, Isabella Augusta Gregory, James Joyce, Oscar Wilde, Robert Louis Stevenson, Thomas Edward Lawrence, Thomas Hardy …
+- **acteur · Belgique** (12) : Alex Vizorek, Benoît Poelvoorde, Bruno Cremer, Cécile de France, Déborah François, Jean-Claude Drouot, Jérémie Renier, Lio, Madeleine Renaud, Olivier Minne, Virginie Efira, Émilie Dequenne
+- **acteur · Italie · né(e) au XXe s.** (12) : Anita Pallenberg, Bud Spencer, Claudia Cardinale, Marcello Mastroianni, Martin Scorsese, Monica Bellucci, Robert De Niro, Roberto Benigni, Serge Reggiani, Sophia Loren, Ugo Tognazzi, Yves Montand
+- **cinéaste · Italie** (12) : Bernardo Bertolucci, Dino Risi, Federico Fellini, Francesco Rosi, Frank Capra, Luchino Visconti, Martin Scorsese, Michelangelo Antonioni, Robert De Niro, Roberto Benigni, Sergio Leone, Ugo Tognazzi
+- **homme politique · États-Unis · né(e) au XXe s.** (12) : Al Gore, Barack Obama, Barbara Bush, Bill Clinton, Dick Cheney, Donald Trump, George W. Bush, Gerald Ford, Hillary Clinton, John Fitzgerald Kennedy, Joseph McCarthy, Richard Nixon
+- **acteur · Belgique · né(e) au XXe s.** (11) : Alex Vizorek, Benoît Poelvoorde, Bruno Cremer, Cécile de France, Déborah François, Jean-Claude Drouot, Jérémie Renier, Lio, Olivier Minne, Virginie Efira, Émilie Dequenne
+- **artiste · Allemagne** (11) : Alfons Mucha, Caspar David Friedrich, Georg Baselitz, Helmut Newton, Joseph Beuys, Karl Lagerfeld, Max Ernst, Paul Klee, Robert Rauschenberg, Vassily Kandinsky, Walter Gropius
+- **artiste · Royaume-Uni** (11) : Alfred Sisley, Banksy, David Hockney, Henry Moore, John Constable, John Everett Millais, Joshua Reynolds, Martin Parr, Phoebe Anna Traquair, Thomas Gainsborough, William Hogarth
+- **cinéaste · Italie · né(e) au XXe s.** (11) : Bernardo Bertolucci, Dino Risi, Federico Fellini, Francesco Rosi, Luchino Visconti, Martin Scorsese, Michelangelo Antonioni, Robert De Niro, Roberto Benigni, Sergio Leone, Ugo Tognazzi
+- **cinéaste · Royaume-Uni · né(e) au XXe s.** (11) : Adrian Lyne, Alan Parker, Christopher Nolan, David Lean, Joe Wright, Jude Law, Ken Loach, Ridley Scott, Stanley Kubrick, Stephen Frears, Terry Gilliam
+- **critique · France** (11) : André Bazin, François Busnel, François Truffaut, Frédéric Beigbeder, Gilles Jacob, Henry Chapier, Michel Butor, Nicolas Boileau, Octave Mirbeau, Roland Barthes, Théophile Gautier
+- **dessinateur · France · né(e) au XXe s.** (11) : Anouk Ricard, Ben (artiste), Coco (dessinatrice), Enki Bilal, Joann Sfar, Lewis Trondheim, Plantu, Pénélope Bagieu, Riad Sattouf, Rob-Vel, Tomi Ungerer
+- **films de Martin Scorsese** (11) : Aviator, Casino (film), Gangs of New York, La Couleur de l'argent, La Valse des pantins, Le Loup de Wall Street, Le Temps de l'innocence, Les Affranchis, Raging Bull, Shutter Island, Taxi Driver
+- **homme politique · Royaume-Uni** (11) : Benjamin Disraeli, Charlotte de Mecklembourg-Strelitz, Francis Drake, George Washington, John Major, Margaret Thatcher, Oliver Cromwell, Theresa May, Thomas More, Tony Blair, Winston Churchill
+- **philosophe · France · né(e) au XXe s.** (11) : Albert Camus, Bernard-Henri Lévy, Edgar Morin, Gilles Deleuze, Maurice Clavel, Maurice Merleau-Ponty, Michel Foucault, Michel Onfray, Michel Serres, Paul Ricœur, Élisabeth Badinter
+- **religieux · Italie** (11) : Benoît XV, Benoît XVI, Boniface VIII, Grégoire XV, Jean-Paul Ier, Padre Pio, Paul VI, Pie IX, Pie V, Pie VII, Pie XI
+- **scientifique · États-Unis · né(e) au XXe s.** (11) : Charles Lindbergh, Dian Fossey, Edward Lorenz, Elon Musk, Gregory Pincus, Howard Hughes, Martin Cooper, Michael Crichton, Satya Nadella, Steve Jobs, Tim Cook
+- **écrivain · Italie** (11) : Alberto Moravia, Andrea Camilleri, Bernardo Bertolucci, Carlo Collodi, Dino Buzzati, Giuseppe Tomasi di Lampedusa, Luchino Visconti, Luigi Pirandello, Michelangelo Antonioni, Paolo Conte, Umberto Eco
+- **écrivain · Russie · né(e) au XIXe s.** (11) : Anton Tchekhov, Boris Pasternak, Elsa Triolet, Fiodor Dostoïevski, Isabelle Eberhardt, Léon Tolstoï, Marius Petipa, Nathalie Sarraute, Nicolas Gogol, Vladimir Maïakovski, Vladimir Nabokov
+- **artiste · États-Unis · né(e) au XXe s.** (10) : Arman, Frank Gehry, Gil Elvgren, Jack Nicklaus, Jackson Pollock, Jean-Michel Basquiat, Keith Haring, Mark Rothko, Robert Rauschenberg, Roy Lichtenstein
+- **militaire · États-Unis** (10) : Armistead Maupin, Buffalo Bill, Buzz Aldrin, Colin Powell, Gregory Boyington, Jacob Schick, Kamala Harris, Paul Tibbets, Robert Peary, Sundar Pichai
+- **sportif · Italie** (10) : Alberto Tomba, Alfredo Binda, Gabriela Sabatini, Gianluigi Buffon, Giuseppe Farina, Marco Pantani, Paolo Maldini, Pietro Mennea, Sergio Parisse, Vincenzo Nibali
+- **sportif · Italie · né(e) au XXe s.** (10) : Alberto Tomba, Alfredo Binda, Gabriela Sabatini, Gianluigi Buffon, Giuseppe Farina, Marco Pantani, Paolo Maldini, Pietro Mennea, Sergio Parisse, Vincenzo Nibali
+- **acteur · Australie** (9) : Cate Blanchett, Chris Hemsworth, Hugh Jackman, Liam Hemsworth, Margot Robbie, Nicole Kidman, Olivia Newton-John, Russell Crowe, Simon Baker
+- **acteur · Australie · né(e) au XXe s.** (9) : Cate Blanchett, Chris Hemsworth, Hugh Jackman, Liam Hemsworth, Margot Robbie, Nicole Kidman, Olivia Newton-John, Russell Crowe, Simon Baker
+- **artiste · France · né(e) au XVIIIe s.** (9) : Eugène Delacroix, François Boucher, Hubert Robert, Jacques Hittorff, Jacques-Germain Soufflot, Jacques-Louis David, Jean-Auguste-Dominique Ingres, Jean-Baptiste Pigalle, Jean-Honoré Fragonard
+- **musicien · Allemagne** (9) : Anne-Sophie Mutter, Hans Zimmer, Herbert von Karajan, Jacques Offenbach, Johannes Brahms, Kurt Weill, Lou Bega, Michel Leeb, Richard Strauss
+- **musicien · Belgique** (9) : Angèle (chanteuse), J. J. Lionel, Jacques Brel, Lara Fabian, Lio, Plastic Bertrand, Régine, Salvatore Adamo, Sœur Sourire
+- **musicien · Belgique · né(e) au XXe s.** (9) : Angèle (chanteuse), J. J. Lionel, Jacques Brel, Lara Fabian, Lio, Plastic Bertrand, Régine, Salvatore Adamo, Sœur Sourire
+- **souverain · France** (9) : Charles IV le Bel, Gisèle Halimi, Louis IX, Louis XII, Louis XIV, Louis XV, Louis XVI, Philippe II Auguste, Philippe VI de Valois
+- **souverain · Royaume-Uni** (9) : Emmeline Pankhurst, George III, George V, George VI, Henri VIII, Jean sans Terre, John Locke, Richard III, Virginia Woolf
+- **sportif · Royaume-Uni** (9) : Andy Murray, Chris Boardman, Christopher Froome, Colin Jackson, Gareth Edwards, Jenson Button, Lewis Hamilton, Tao Geoghegan Hart, Tom Simpson
+- **sportif · Royaume-Uni · né(e) au XXe s.** (9) : Andy Murray, Chris Boardman, Christopher Froome, Colin Jackson, Gareth Edwards, Jenson Button, Lewis Hamilton, Tao Geoghegan Hart, Tom Simpson
+- **écrivain · Belgique** (9) : Amélie Nothomb, Claude Lévi-Strauss, Françoise Mallet-Joris, Georges Simenon, Hergé, J.-H. Rosny aîné, Jean-Philippe Toussaint, Marguerite Yourcenar, Philippe Geluck
+- **écrivain · France · né(e) au XVIIIe s.** (9) : Adolphe Thiers, Alfred de Vigny, Alphonse de Lamartine, Benjamin Constant, François Guizot, Honoré de Balzac, Marie Leszczynska, Olympe de Gouges, Stendhal
+- **écrivain · Suisse** (9) : Benjamin Constant, Blaise Cendrars, Henry Dunant, Hermann Hesse, Isabelle Eberhardt, Joël Dicker, Martin Suter, Nicolas Bouvier, Philippe Jaccottet
+- **acteur · Allemagne** (8) : Anita Pallenberg, Claudia Schiffer, Katarina Witt, Kirsten Dunst, Leni Riefenstahl, Marlene Dietrich, Michael Fassbender, Romy Schneider
+- **acteur · Allemagne · né(e) au XXe s.** (8) : Anita Pallenberg, Claudia Schiffer, Katarina Witt, Kirsten Dunst, Leni Riefenstahl, Marlene Dietrich, Michael Fassbender, Romy Schneider
+- **acteur · France · né(e) au XIXe s.** (8) : Antonin Artaud, Harry Baur, Madeleine Renaud, Max Linder, Pierre Dac, Raimu, Sacha Guitry, Sarah Bernhardt
+- **artiste · Espagne** (8) : Antoni Tàpies, Bartolomé Esteban Murillo, Diego Vélasquez, Francisco de Goya, Joan Miró, Juan Gris, Pablo Picasso, Ricardo Bofill
+- **cinéaste · France · né(e) au XIXe s.** (8) : Abel Gance, Georges Méliès, Jean Cocteau, Julien Duvivier, Louis Jouvet, Marcel Pagnol, Max Linder, Sacha Guitry
+- **critique · France · né(e) au XXe s.** (8) : André Bazin, François Busnel, François Truffaut, Frédéric Beigbeder, Gilles Jacob, Henry Chapier, Michel Butor, Roland Barthes
+- **militaire · France · né(e) au XIXe s.** (8) : Alfred Dreyfus, Charles de Gaulle, Ferdinand Foch, Giuseppe Garibaldi, Joseph Gallieni, Joseph Joffre, Lazare Ponticelli, Pierre Loti
+- **scientifique · France · né(e) au XVIIIe s.** (8) : Augustin Fresnel, Gaspard Monge, Georges Cuvier, Lazare Carnot, Philippe Lebon, René Just Haüy, René Laennec, Étienne Geoffroy Saint-Hilaire
+- **écrivain · Belgique · né(e) au XXe s.** (8) : Amélie Nothomb, Claude Lévi-Strauss, Françoise Mallet-Joris, Georges Simenon, Hergé, Jean-Philippe Toussaint, Marguerite Yourcenar, Philippe Geluck
+- **écrivain · Italie · né(e) au XXe s.** (8) : Alberto Moravia, Andrea Camilleri, Bernardo Bertolucci, Dino Buzzati, Luchino Visconti, Michelangelo Antonioni, Paolo Conte, Umberto Eco
+- **acteur · Irlande** (7) : Colin Farrell, Daniel Day-Lewis, Martin Sheen, Mel Gibson, Michael Fassbender, Peter O'Toole, Sam Neill
+- **acteur · Irlande · né(e) au XXe s.** (7) : Colin Farrell, Daniel Day-Lewis, Martin Sheen, Mel Gibson, Michael Fassbender, Peter O'Toole, Sam Neill
+- **artiste · Italie** (7) : Dino Buzzati, Fernando Botero, Filippo Brunelleschi, Le Bernin, Marcantonio Franceschini, Renzo Piano, Sandro Botticelli
+- **artiste · États-Unis · né(e) au XIXe s.** (7) : Alexander Calder, Edward Hopper, Frank Lloyd Wright, James Abbott McNeill Whistler, Marcel Duchamp, Mary Cassatt, Max Ernst
+- **cinéaste · Canada** (7) : David Cronenberg, Denis Villeneuve, Gad Elmaleh, Ivan Reitman, James Cameron, Keanu Reeves, Xavier Dolan
+- **cinéaste · Canada · né(e) au XXe s.** (7) : David Cronenberg, Denis Villeneuve, Gad Elmaleh, Ivan Reitman, James Cameron, Keanu Reeves, Xavier Dolan
+- **films de François Truffaut** (7) : Baisers volés, Domicile conjugal, L'Histoire d'Adèle H., La Femme d'à côté, La Peau douce, Le Dernier Métro, Les Quatre Cents Coups
+- **militaire · États-Unis · né(e) au XXe s.** (7) : Armistead Maupin, Buzz Aldrin, Colin Powell, Gregory Boyington, Kamala Harris, Paul Tibbets, Sundar Pichai
+- **musicien · Australie** (7) : Angus Young, Kylie Minogue, Nellie Melba, Nick Cave, Olivia Newton-John, Peter Garrett, Russell Crowe
+- **musicien · Russie** (7) : Anna Netrebko, Dmitri Chostakovitch, Frédéric Chopin, Igor Stravinsky, Modeste Moussorgski, Piotr Ilitch Tchaïkovski, Sergueï Rachmaninov
+- **scientifique · Royaume-Uni · né(e) au XIXe s.** (7) : Ada Lovelace, Alexander Fleming, Charles Darwin, Donald Winnicott, Henry Bessemer, John Boyd Dunlop, William Boog Leishman
+- **écrivain · Irlande** (7) : Bram Stoker, Isabella Augusta Gregory, James Joyce, John le Carré, Oscar Wilde, Samuel Beckett, Tomi Ungerer
+- **écrivain · Royaume-Uni · né(e) au XVIIIe s.** (7) : Jane Austen, Lord Byron, Mary Shelley, Mary Wollstonecraft, Thomas de Quincey, Walter Scott, William Blake
+- **artiste · Suisse** (6) : Alberto Giacometti, Daniel Spoerri, Jean Tinguely, Le Corbusier, Nicolas Bouvier, Paul Klee
+- **cinéaste · Allemagne** (6) : Douglas Sirk, Leni Riefenstahl, Rainer Werner Fassbinder, Sandra Bullock, Werner Herzog, Wim Wenders
+- **cinéaste · États-Unis · né(e) au XIXe s.** (6) : Alfred Hitchcock, Buster Keaton, Frank Capra, George Cukor, John Ford, Victor Fleming
+- **homme politique · Allemagne** (6) : Adolf Hitler, Gerhard Schröder, Helmut Kohl, Helmut Schmidt, Konrad Adenauer, Robert Schuman
+- **homme politique · États-Unis · né(e) au XIXe s.** (6) : Abraham Lincoln, Dwight D. Eisenhower, Franklin Delano Roosevelt, Theodore Roosevelt, Woodrow Wilson, Wyatt Earp
+- **militaire · France · né(e) au XVIIIe s.** (6) : Joachim Murat, Lazare Carnot, Louis-Joseph de Montcalm, Michel Ney, Pierre Daumesnil, Toussaint Louverture
+- **musicien · Australie · né(e) au XXe s.** (6) : Angus Young, Kylie Minogue, Nick Cave, Olivia Newton-John, Peter Garrett, Russell Crowe
+- **musicien · Autriche** (6) : Anna Netrebko, Antonio Salieri, Franz Schubert, Gustav Mahler, Herbert von Karajan, Ludwig van Beethoven
+- **musicien · États-Unis · né(e) au XIXe s.** (6) : Duke Ellington, George Gershwin, Hattie McDaniel, Igor Stravinsky, Kurt Weill, Sergueï Rachmaninov
+- **scientifique · Allemagne** (6) : Alexander von Humboldt, Georg Cantor, Hans Geiger, Leonhard Rauwolf, Robert Koch, Sigmund Freud
+- **scénariste · États-Unis** (6) : Greta Gerwig, John Huston, Julie Delpy, Paul Thomas Anderson, Richard Brooks, Sofia Coppola
+- **scénariste · États-Unis · né(e) au XXe s.** (6) : Greta Gerwig, John Huston, Julie Delpy, Paul Thomas Anderson, Richard Brooks, Sofia Coppola
+- **sportif · Allemagne** (6) : Franz Beckenbauer, Michael Schumacher, Miroslav Klose, Sebastian Vettel, Steffi Graf, Thomas Bach
+- **sportif · Allemagne · né(e) au XXe s.** (6) : Franz Beckenbauer, Michael Schumacher, Miroslav Klose, Sebastian Vettel, Steffi Graf, Thomas Bach
+- **écrivain · France · né(e) au XVIe s.** (6) : Honoré d'Urfé, Joachim du Bellay, Louise Labé, Michel de L'Hospital, Pierre de Ronsard, Théodore Agrippa d'Aubigné
+- **écrivain · Rome antique** (6) : Horace, Juvénal, Ovide, Sénèque, Virgile, Vitruve
+- **acteur · Suisse** (5) : Bruno Ganz, Jean-Luc Bideau, Michel Simon, Ursula Andress, Yves Rénier
+- **artiste · Allemagne · né(e) au XIXe s.** (5) : Alfons Mucha, Max Ernst, Paul Klee, Vassily Kandinsky, Walter Gropius
+- **artiste · Allemagne · né(e) au XXe s.** (5) : Georg Baselitz, Helmut Newton, Joseph Beuys, Karl Lagerfeld, Robert Rauschenberg
+- **artiste · France · né(e) au XVIIe s.** (5) : Antoine Watteau, Guillaume Coustou, Jean Siméon Chardin, Jean-Baptiste Oudry, Jules Hardouin-Mansart
+- **artiste · République florentine** (5) : Andrea del Verrocchio, Donatello, Giorgio Vasari, Léonard de Vinci, Michel-Ange
+- **artiste · république de Venise** (5) : Andrea Palladio, Antonio Canova, Canaletto, Le Greco, Le Tintoret
+- **cinéaste · Allemagne · né(e) au XXe s.** (5) : Leni Riefenstahl, Rainer Werner Fassbinder, Sandra Bullock, Werner Herzog, Wim Wenders
+- **cinéaste · Suisse** (5) : Alain Delon, Jean-Luc Godard, José Giovanni, William Wyler, Yves Rénier
+- **cinéaste · Suisse · né(e) au XXe s.** (5) : Alain Delon, Jean-Luc Godard, José Giovanni, William Wyler, Yves Rénier
+- **films de Quentin Tarantino** (5) : Inglourious Basterds, Kill Bill, Les Huit Salopards, Pulp Fiction, Reservoir Dogs
+- **films de Steven Spielberg** (5) : Arrête-moi si tu peux, Il faut sauver le soldat Ryan, Jurassic Park, Les Dents de la mer, Ready Player One
+- **historien · France** (5) : Alain Decaux, François Guizot, Hélène Carrère d'Encausse, Jacqueline de Romilly, Michel Pastoureau
+- **homme politique · Russie** (5) : Joseph Staline, Léon Trotski, Menahem Begin, Mikhaïl Gorbatchev, Nikita Khrouchtchev
+- **homme politique · Union soviétique** (5) : Joseph Staline, Léon Trotski, Mikhaïl Gorbatchev, Nikita Khrouchtchev, Youri Gagarine
+- **journaliste · France · né(e) au XIXe s.** (5) : Albert Londres, Joseph Kessel, Jules Vallès, Marthe Hanau, Paul Vaillant-Couturier
+- **musicien · Allemagne · né(e) au XXe s.** (5) : Anne-Sophie Mutter, Hans Zimmer, Herbert von Karajan, Lou Bega, Michel Leeb
+- **musicien · Espagne** (5) : Enrique Iglesias, Jordi Savall, Manu Chao, Montserrat Caballé, Shakira
+- **musicien · Espagne · né(e) au XXe s.** (5) : Enrique Iglesias, Jordi Savall, Manu Chao, Montserrat Caballé, Shakira
+- **musicien · Russie · né(e) au XIXe s.** (5) : Frédéric Chopin, Igor Stravinsky, Modeste Moussorgski, Piotr Ilitch Tchaïkovski, Sergueï Rachmaninov
+- **religieux · France** (5) : Abbé Grégoire, Bernadette Soubirous, Clément VI, Hugues de Saint-Victor, Matthieu Ricard
+- **souverain · États-Unis** (5) : Jesse Jackson, Jimmy Carter, Malcolm X, Martin Luther King, Rosa Parks
+- **souverain · États-Unis · né(e) au XXe s.** (5) : Jesse Jackson, Jimmy Carter, Malcolm X, Martin Luther King, Rosa Parks
+- **sportif · Espagne** (5) : Carles Puyol, Federico Bahamontes, Miguel Indurain, Rafael Nadal, Severiano Ballesteros
+- **sportif · Espagne · né(e) au XXe s.** (5) : Carles Puyol, Federico Bahamontes, Miguel Indurain, Rafael Nadal, Severiano Ballesteros
+- **sportif · France · né(e) au XIXe s.** (5) : Eugène Christophe, Georges Carpentier, Jacques Brugnon, Jean Borotra, Suzanne Lenglen
+- **sportif · Pays-Bas** (5) : Arjen Robben, Johan Cruyff, Joop Zoetemelk, Mathieu van der Poel, Max Verstappen
+- **sportif · Pays-Bas · né(e) au XXe s.** (5) : Arjen Robben, Johan Cruyff, Joop Zoetemelk, Mathieu van der Poel, Max Verstappen
+- **sportif · Suède** (5) : Björn Borg, Ingemar Stenmark, Joakim Noah, Mats Wilander, Stefan Edberg
+- **sportif · Suède · né(e) au XXe s.** (5) : Björn Borg, Ingemar Stenmark, Joakim Noah, Mats Wilander, Stefan Edberg
+- **écrivain · Espagne** (5) : Carlos Ruiz Zafón, José-Maria de Heredia, Mario Vargas Llosa, Martin Suter, Thérèse d'Avila
+- **écrivain · Rome antique · né(e) au -1e s.** (5) : Horace, Ovide, Sénèque, Virgile, Vitruve
+- **œuvres de Molière** (5) : L'Avare, L'École des femmes, Le Bourgeois gentilhomme, Le Malade imaginaire, Le Médecin malgré lui
+- **acteur · Maroc** (4) : Gad Elmaleh, Gérard Darmon, Nadia Farès, Roschdy Zem
+- **acteur · Maroc · né(e) au XXe s.** (4) : Gad Elmaleh, Gérard Darmon, Nadia Farès, Roschdy Zem
+- **acteur · Suisse · né(e) au XXe s.** (4) : Bruno Ganz, Jean-Luc Bideau, Ursula Andress, Yves Rénier
+- **acteur · Suède** (4) : Greta Garbo, Ingmar Bergman, Ingrid Bergman, Max von Sydow
+- **acteur · Suède · né(e) au XXe s.** (4) : Greta Garbo, Ingmar Bergman, Ingrid Bergman, Max von Sydow
+- **artiste · Belgique** (4) : James Ensor, Paul Delvaux, René Magritte, Victor Horta
+- **artiste · Belgique · né(e) au XIXe s.** (4) : James Ensor, Paul Delvaux, René Magritte, Victor Horta
+- **artiste · Royaume-Uni · né(e) au XIXe s.** (4) : Alfred Sisley, Henry Moore, John Everett Millais, Phoebe Anna Traquair
+- **artiste · Russie** (4) : Marc Chagall, Nicolas de Staël, Sonia Delaunay, Vassily Kandinsky
+- **artiste · Suisse · né(e) au XXe s.** (4) : Alberto Giacometti, Daniel Spoerri, Jean Tinguely, Nicolas Bouvier
+- **films de Alfred Hitchcock** (4) : Fenêtre sur cour, Les Oiseaux, Pas de printemps pour Marnie, Psychose
+- **films de Luc Besson** (4) : Le Cinquième Élément, Le Grand Bleu, Les Aventures extraordinaires d'Adèle Blanc-Sec, Léon
