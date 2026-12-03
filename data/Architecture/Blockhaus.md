@@ -30,11 +30,7 @@ culture_g_justification: "Le blockhaus est un repère courant de la Seconde Guer
 
 ###### Questions
 
-Quelle structure fortifiée en béton, popularisée pendant la [[Seconde Guerre mondiale]], servait de protection militaire contre les bombardements et les attaques terrestres ?
-
-Quel type de bâtiment, souvent massif et désigné par le terme [[Blockhaus]], a été largement construit le long du [[Mur de l'Atlantique]] par l'armée allemande entre 1942 et 1944 ?
-
-Suite aux instructions de [[Hitler]] en 1940, quel édifice a été conçu pour résister aux attaques aériennes et joue un rôle clé dans les infrastructures défensives du [[Troisième Reich]] ?
+Quel mot d'origine allemande désigne une casemate ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Un exemple étonnant est le [[Blockhaus d'Éperlecques]], situé dans le Pas-de-
 Le Blockhaus de la [[Hohenzollern]] a été construit en 1920 par l’ingénieur allemand [[Leo Winkel]], et il est fameux pour avoir survécu aux bombardements alliés sans subir de dommages majeurs, prouvant ainsi la résistance et l'ingéniosité de ces constructions.
 
 Fait surprenant, la ville de [[Vardo]] en Norvège abrite le blockhaus le plus septentrional du monde, un record qui témoigne de l'incroyable étendue géographique de cette architecture militaire.
+
+###### Archives questions
+
+Quel type de bâtiment, souvent massif et désigné par le terme [[Blockhaus]], a été largement construit le long du [[Mur de l'Atlantique]] par l'armée allemande entre 1942 et 1944 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle structure fortifiée en béton, popularisée pendant la [[Seconde Guerre mondiale]], servait de protection militaire contre les bombardements et les attaques terrestres ? <!-- cm003 archivée 2026-11-23 -->
+
+Suite aux instructions de [[Hitler]] en 1940, quel édifice a été conçu pour résister aux attaques aériennes et joue un rôle clé dans les infrastructures défensives du [[Troisième Reich]] ? <!-- cm003 archivée 2026-11-23 -->

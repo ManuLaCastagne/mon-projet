@@ -29,10 +29,12 @@ Quel film d'animation français de [[Sylvain Chomet]] sorti en [[2003]] a été 
 
 Quel film met en scène une équipe de cyclistes ainsi que la grand-mère [[Madame Souza]] qui les aide lorsqu'ils sont enlevés ? <!-- score: 4 -->
 
-Quel film se déroule à [[Belleville]] et est connu pour sa bande sonore unique et son absence notable de dialogues ?
-
 ###### Description
 
 [[Les Triplettes de Belleville]] est un film d'animation français réalisé par [[Sylvain Chomet]], sorti en [[2003]]. Ce long métrage, distingué par son style graphique unique et son ambiance rétro, relate l'histoire d'un jeune cycliste enlevé durant le [[Tour de France]], et poursuivi par sa grand-mère tenace avec l'aide des mystérieuses Triplettes. 
 
 Un fait étonnant est que le film fut nommé deux fois aux [[Oscars]] en [[2004]], dans les catégories du meilleur film d'animation et de la meilleure chanson originale, une performance rare pour une production française. [[Sylvain Chomet]], le réalisateur du film, est né à [[Maisons-Laffitte]], une commune située dans le département des Yvelines.
+
+###### Archives questions
+
+Quel film se déroule à [[Belleville]] et est connu pour sa bande sonore unique et son absence notable de dialogues ? <!-- cm003 archivée 2026-11-23 -->

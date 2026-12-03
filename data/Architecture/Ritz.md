@@ -30,11 +30,7 @@ culture_g_justification: "Hôtel parisien légendaire, très présent dans les q
 
 ###### Questions
 
-Quel célèbre hôtel parisien, ouvert en 1898, est connu pour avoir introduit l'idée d'une salle de bain en suite dans chaque chambre et avoir inspiré [[Coco Chanel]] pour y établir sa résidence pendant plus de 30 ans ? 
-
-Quel emplacement historique, acquis par [[César Ritz]] en 1898, a été rénové selon les designs de [[Charles Mewès]] et [[Arthur Davis]] et est devenu un symbole de luxe, attirant des figures emblématiques comme [[Ernest Hemingway]] ?
-
-Quel hôtel légendaire situé Place [[Vendôme]] à Paris, a été le premier à introduire l'électricité sur tous ses étages et a été le lieu de prédilection de nombreuses célébrités depuis son ouverture en 1898 ?
+Quel palace parisien de la place Vendôme a ouvert ses portes en 1898 ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Il est l'un des premiers hôtels au monde à proposer l'électricité et une sal
 Fait étonnant : l'hôtel [[Ritz]] a été l'un des rares bâtiments de [[Paris]] à être occupé par les forces nazies pendant la Seconde Guerre mondiale, ajoutant une dimension historique intrigante à son histoire.
 
 Depuis sa dernière rénovation, qui s'est achevée en 2016, l'hôtel continue d'incarner le luxe intemporel et reste une destination prisée des célébrités et des voyageurs du monde entier.
+
+###### Archives questions
+
+Quel emplacement historique, acquis par [[César Ritz]] en 1898, a été rénové selon les designs de [[Charles Mewès]] et [[Arthur Davis]] et est devenu un symbole de luxe, attirant des figures emblématiques comme [[Ernest Hemingway]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre hôtel parisien, ouvert en 1898, est connu pour avoir introduit l'idée d'une salle de bain en suite dans chaque chambre et avoir inspiré [[Coco Chanel]] pour y établir sa résidence pendant plus de 30 ans ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel hôtel légendaire situé Place [[Vendôme]] à Paris, a été le premier à introduire l'électricité sur tous ses étages et a été le lieu de prédilection de nombreuses célébrités depuis son ouverture en 1898 ? <!-- cm003 archivée 2026-11-23 -->

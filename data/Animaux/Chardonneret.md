@@ -22,11 +22,9 @@ culture_g_justification: "Oiseau identifiable et lié à un tableau célèbre, �
 
 ###### Questions
 
-Quel oiseau coloré a inspiré le peintre [[Carel Fabritius]] en 1654 pour créer un tableau célèbre intitulé « Le [[Chardonneret]] » ?
+Quel oiseau est le sujet du tableau le plus connu de [[Carel Fabritius]] ?
 
-Quel oiseau fringillé emblématique, souvent observé dans les jardins d'[[Europe]], est capable de se nourrir des graines contenues dans les chardons grâce à son bec fin et pointu, et dont le nom scientifique est [[Carduelis carduelis]] ?
-
-Quel petit oiseau résistant, ayant même inspiré récemment une adaptation littéraire par [[Donna Tartt]], remporte en 2013 le prix [[Pulitzer]] de la fiction avec un roman éponyme intitulé « [[The Goldfinch]] » ?
+Quel petit passereau très bariolé de la famille des fringillidés, Carduelis carduelis, est classé vulnérable sur la liste rouge des espèces menacées en France ?
 
 ###### Description
 
@@ -37,3 +35,11 @@ En 1931, le chardonneret a été mentionné comme l'une des seules espèces d'oi
 Originaires principalement d'[[Europe]], ces oiseaux sont également retrouvés en [[Asie]] de l'Ouest et en [[Afrique du Nord]] grâce à leur extraordinaire capacité d'adaptation. 
 
 Fait étonnant : un [[Chardonneret élégant]] a été chronométré effectuant un vol de migration de 1 000 kilomètres en seulement 24 heures, rivalisant ainsi avec certaines des performances les plus rapides connues chez les oiseaux migrants.
+
+###### Archives questions
+
+Quel oiseau coloré a inspiré le peintre [[Carel Fabritius]] en 1654 pour créer un tableau célèbre intitulé « Le [[Chardonneret]] » ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel oiseau fringillé emblématique, souvent observé dans les jardins d'[[Europe]], est capable de se nourrir des graines contenues dans les chardons grâce à son bec fin et pointu, et dont le nom scientifique est [[Carduelis carduelis]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel petit oiseau résistant, ayant même inspiré récemment une adaptation littéraire par [[Donna Tartt]], remporte en 2013 le prix [[Pulitzer]] de la fiction avec un roman éponyme intitulé « [[The Goldfinch]] » ? <!-- cm003 archivée 2026-11-23 -->

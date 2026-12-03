@@ -25,11 +25,9 @@ culture_g_justification: "Créatures universellement célèbres, les Sirènes pe
 
 ###### Questions
 
-Dans l'[[Odyssée]] de [[Homère]], quel type de créatures marines ensorcelait les marins par leur chant envoûtant ?
+Dans l'[[Odyssée]], quelles créatures au chant envoûtant Ulysse écoute-t-il, attaché au mât de son navire ?
 
-Quel nom donne-t-on aux créatures mi-femmes mi-oiseaux de la [[mythologie grecque]], connues pour causer des naufrages par leur chant mélodieux ?
-
-Dans quelle mythologie trouve-t-on les [[Sirènes]], souvent confondues avec les [[Sirènes]] aquatiques de [[Hans Christian Andersen]] ?
+Quelles créatures mi-femmes mi-oiseaux de la mythologie grecque provoquaient des naufrages par leur chant ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Elles sont célèbres pour leurs chants hypnotiques qui pouvaient ensorceler les
 Un fait peu connu est que dans certains récits, les [[Sirènes]] sont des filles de [[Achéloos]], un dieu-fleuve, et de la Muse [[Calliope]], illustrant leurs liens étroits avec le monde divin, ce qui pourrait être une question intrigante de quiz. 
 
 La première représentation écrite des [[Sirènes]] apparaîtrait dans "Les [[Argonautiques]]" du poète grec [[Apollonios de Rhodes]], composée au 3ème siècle avant notre ère, ce qui serait une information intéressante à mentionner dans un contexte de jeux télévisés.
+
+###### Archives questions
+
+Dans quelle mythologie trouve-t-on les [[Sirènes]], souvent confondues avec les [[Sirènes]] aquatiques de [[Hans Christian Andersen]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel nom donne-t-on aux créatures mi-femmes mi-oiseaux de la [[mythologie grecque]], connues pour causer des naufrages par leur chant mélodieux ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans l'[[Odyssée]] de [[Homère]], quel type de créatures marines ensorcelait les marins par leur chant envoûtant ? <!-- cm003 remplacée 2026-11-23 -->

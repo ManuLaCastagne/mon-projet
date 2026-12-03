@@ -29,8 +29,10 @@ Quelle équipe de football a remporté la [[Liga]] espagnole pour la première f
 
 Quel club a été sacré champion de la [[Ligue des Champions]] lors de sa première édition en 1956 ?
 
-Quel club de football a été élu par la [[FIFA]] comme le meilleur club du XXe siècle lors d'une cérémonie organisée en 2000 ?
-
 ###### Description
 
 Le [[Real Madrid]], fondé en [[1902]], est l'un des clubs de football les plus prestigieux au monde, basé dans la ville de [[Madrid]]. Il a remporté un nombre record de [[14]] Ligues des champions de l'UEFA, un exploit notable qui a solidifié son statut de géant du football européen. Un fait étonnant est que le club a été désigné par la FIFA comme le meilleur club du XXe siècle en [[2000]], une distinction qui souligne leur omniprésence dans l'histoire du football. Leur stade, le célèbre [[Santiago Bernabéu]], est situé au cœur de [[Madrid]] et peut accueillir plus de 80 000 spectateurs.
+
+###### Archives questions
+
+Quel club de football a été élu par la [[FIFA]] comme le meilleur club du XXe siècle lors d'une cérémonie organisée en 2000 ? <!-- cm003 archivée 2026-11-23 -->

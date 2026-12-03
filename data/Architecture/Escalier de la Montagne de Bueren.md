@@ -25,11 +25,7 @@ culture_g_justification: "Monument marquant de Liège, l’escalier de la Montag
 
 ###### Questions
 
-Dans quelle ville de [[Belgique]] se trouve le célèbre [[Escalier de la Montagne de Bueren]], conçu pour la première fois en 1875 ?  
-
-Quel monument architectural, comportant 374 marches, fut inauguré en 1881 en l'honneur des soldats [[Liégeois]] morts lors du [[Siège de 1468]] ?  
-
-Quel escalier extérieur, figurant parmi les plus impressionnants d'[[Europe]], relie le quartier du [[Hors-Château]] et les hauteurs de [[Liège]] depuis la fin du [[XIXe siècle]] ?
+Quel ouvrage liégeois de 374 marches relie le quartier Hors-Château à la citadelle ?
 
 ###### Description
 
@@ -40,3 +36,11 @@ Composé de 374 marches, cet escalier relie le centre de [[Liège]] à la [[Cita
 Fait peu connu : cet escalier a été classé en 2013 à la première place des "monuments les plus extrêmes au monde" par le Huffington Post, un classement illustrant son importance architecturale et sa singularité. 
 
 L’escalier doit son nom non pas à une montagne, mais à [[Vincent de Bueren]], un héros liégeois du XVe siècle, ce qui constitue une intéressante anecdote culturelle souvent utilisée lors de questions de quiz.
+
+###### Archives questions
+
+Dans quelle ville de [[Belgique]] se trouve le célèbre [[Escalier de la Montagne de Bueren]], conçu pour la première fois en 1875 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel escalier extérieur, figurant parmi les plus impressionnants d'[[Europe]], relie le quartier du [[Hors-Château]] et les hauteurs de [[Liège]] depuis la fin du [[XIXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel monument architectural, comportant 374 marches, fut inauguré en 1881 en l'honneur des soldats [[Liégeois]] morts lors du [[Siège de 1468]] ? <!-- cm003 archivée 2026-11-23 -->

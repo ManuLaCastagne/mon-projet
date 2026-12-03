@@ -25,15 +25,11 @@ culture_g_justification: "Déesse hindoue visuellement emblématique, Kali revie
 
 ###### Questions
 
-Quel nom signifiant noir en [[sanskrit]] désigne la divinité redoutable du panthéon de l'[[Hindouisme]], épouse du dieu [[Shiva]], est [[divinité de la Mort]] ?
-
 Quelle divinité hindoue réputée pour sa férocité et dont le nom signifie "la noire", triompha du démon [[Raktabija]] ?
 
-Quel nom de déesse hindoue est souvent représentée avec une langue rouge proéminente et portant un collier de têtes humaines ?
+Quelle déesse hindoue est représentée avec une langue rouge tirée et un collier de têtes humaines ?
 
-Quelle déesse, associée à la destruction dans l'[[Hindouisme]], est également considérée comme l'une des formes bienveillantes de [[Parvati]], l'épouse de [[Shiva]] ?
-
-Quel est le nom de la divinité féminine de la mythologie hindoue qui est fréquemment associée à la couleur noire et dont la fête principale, [[Kali Puja]], se déroule généralement en octobre ou novembre ?
+Quelle déesse hindoue, forme terrifiante de Pārvatī, représente le pouvoir destructeur du temps ?
 
 ###### Description
 
@@ -44,3 +40,13 @@ Elle est souvent dépeinte avec une peau sombre, une langue écarlate apparente 
 Un fait étonnant peu connu est que [[Kali]] est apparue pour la première fois dans le [[Devi Mahatmya]], un texte datant du VIIe siècle, où elle naît de la colère de [[Durga]] pour anéantir les démons [[Raktabija]]. 
 
 En tant que symbole de l'énergie féminine dynamique, elle a été vénérée par des personnalités aussi diverses que le poète mystique [[Ramakrishna]] au XIXe siècle, qui voyait en elle l'incarnation ultime de l'amour maternel et de la compassion.
+
+###### Archives questions
+
+Quel est le nom de la divinité féminine de la mythologie hindoue qui est fréquemment associée à la couleur noire et dont la fête principale, [[Kali Puja]], se déroule généralement en octobre ou novembre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle déesse, associée à la destruction dans l'[[Hindouisme]], est également considérée comme l'une des formes bienveillantes de [[Parvati]], l'épouse de [[Shiva]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel nom signifiant noir en [[sanskrit]] désigne la divinité redoutable du panthéon de l'[[Hindouisme]], épouse du dieu [[Shiva]], est [[divinité de la Mort]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel nom de déesse hindoue est souvent représentée avec une langue rouge proéminente et portant un collier de têtes humaines ? <!-- cm003 remplacée 2026-11-23 -->

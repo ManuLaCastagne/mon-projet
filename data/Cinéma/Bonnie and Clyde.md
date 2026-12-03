@@ -33,7 +33,7 @@ Quel film de 1967, réalisé par [[Arthur Penn]], a transformé le duo criminel 
 
 Dans quel long métrage les acteurs [[Faye Dunaway]] et [[Warren Beatty]] incarnent-ils les célèbres hors-la-loi américano-texans, mettant en avant une scène finale controversée et innovante ?
 
-Quel film emblématique raconte l'histoire des gangsters américains des années 1930 et a reçu dix nominations aux Oscars, devenant un classique du genre gangster grâce à ses innovations en termes de violence à l'écran ?
+Quel film sur des braqueurs américains des années 1930 a obtenu dix nominations aux Oscars en 1968 ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ Il met en scène les célèbres criminels des années 1930, interprétés par [[
 Ce film est reconnu pour avoir révolutionné le genre en mêlant habilement le drame et le romantisme, tout en présentant une violence cinématographique rarement vue à l'époque. 
 
 Il a été nommé pour dix Oscars et a remporté deux, notamment grâce à la performance de [[Estelle Parsons]], qui a reçu l'Oscar de la meilleure actrice dans un second rôle.
+
+###### Archives questions
+
+Quel film emblématique raconte l'histoire des gangsters américains des années 1930 et a reçu dix nominations aux Oscars, devenant un classique du genre gangster grâce à ses innovations en termes de violence à l'écran ? <!-- cm003 remplacée 2026-11-23 -->

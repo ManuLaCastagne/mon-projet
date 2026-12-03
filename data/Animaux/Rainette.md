@@ -22,11 +22,7 @@ culture_g_justification: "Amphibien familier et lié à plusieurs notions écolo
 
 ###### Questions
 
-Dans quel groupe d'animaux se situe principalement la [[rainette]] arboricole qui peut changer de couleur pour se fondre dans son environnement ?
-
-Quel amphibien est souvent utilisé comme indicateur biologique dans les études scientifiques sur le changement climatique en raison de sa peau perméable aux toxines environnementales ?
-
-Quelle est la célèbre espèce de grenouille appartenant au genre [[Hyla]] qui est particulièrement connue pour ses habitats dans les régions tempérées et tropicales du monde entier ?
+Quel petit amphibien du genre Hyla se distingue de sa cousine méridionale par une bande sombre qui se prolonge sur ses flancs ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ On retrouve principalement la Rainette dans des régions tempérées et tropical
 Symboliquement, la Rainette est souvent perçue comme un présage de pluie et est connue pour ses chants distinctifs qui marquent la météo entrante dans diverses cultures. 
 
 Fait étonnant : certaines espèces de Rainettes peuvent changer de couleur en fonction de leur environnement, un trait qui pourrait intriguer lors d'un quiz télévisé.
+
+###### Archives questions
+
+Dans quel groupe d'animaux se situe principalement la [[rainette]] arboricole qui peut changer de couleur pour se fondre dans son environnement ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la célèbre espèce de grenouille appartenant au genre [[Hyla]] qui est particulièrement connue pour ses habitats dans les régions tempérées et tropicales du monde entier ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel amphibien est souvent utilisé comme indicateur biologique dans les études scientifiques sur le changement climatique en raison de sa peau perméable aux toxines environnementales ? <!-- cm003 archivée 2026-11-23 -->

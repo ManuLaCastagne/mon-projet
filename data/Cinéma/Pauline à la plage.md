@@ -29,12 +29,20 @@ culture_g_justification: "Film classique d'Éric Rohmer utile pour la Nouvelle V
 
 ###### Questions
 
-Quel film réalisé par [[Éric Rohmer]] a été présenté à la [[Mostra de Venise]] en 1983 et met en scène une jeune fille en vacances en Normandie ?
+Quel film d'Éric Rohmer est le troisième volet du cycle « Comédies et Proverbes » ?
 
-Dans quelle œuvre de 1983 peut-on voir l'actrice [[Arielle Dombasle]] dans un rôle emblématique aux côtés d'un personnage nommé [[Pauline]], en vacances à la plage ?
+Dans quel film d'Éric Rohmer de 1983 [[Arielle Dombasle]] joue-t-elle Marion, une styliste parisienne ?
 
-Quel film du cycle "Comédies et Proverbes" d'[[Éric Rohmer]] utilise la phrase "Qui trop parole, il se mesfait" comme sous-titre ?
+Quel film d'Éric Rohmer a pour exergue la maxime « Qui trop parloit, il se mesfait », tirée de Chrétien de Troyes ?
 
 ###### Description
 
 [[Pauline à la plage]] est un film français réalisé par [[Éric Rohmer]] et sorti en 1983. Ce long métrage fait partie de la série "Comédies et Proverbes" du réalisateur, illustrant le proverbe "Qui trop parole, il se dévoile". Le film met en scène [[Amanda Langlet]] dans le rôle de [[Pauline]], une adolescente de 15 ans qui passe ses vacances d'été en Normandie avec sa cousine [[Marion]], interprétée par [[Arielle Dombasle]]. L'histoire explore les dynamiques amoureuses et les jeux de séduction entre les personnages, offrant une fresque subtile des relations humaines.
+
+###### Archives questions
+
+Dans quelle œuvre de 1983 peut-on voir l'actrice [[Arielle Dombasle]] dans un rôle emblématique aux côtés d'un personnage nommé [[Pauline]], en vacances à la plage ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film réalisé par [[Éric Rohmer]] a été présenté à la [[Mostra de Venise]] en 1983 et met en scène une jeune fille en vacances en Normandie ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film du cycle "Comédies et Proverbes" d'[[Éric Rohmer]] utilise la phrase "Qui trop parole, il se mesfait" comme sous-titre ? <!-- cm003 remplacée 2026-11-23 -->

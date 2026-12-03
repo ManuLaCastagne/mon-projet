@@ -25,11 +25,11 @@ culture_g_justification: "Considéré comme le père de l’histoire, Hérodote 
 
 ###### Questions
 
-Quel historien a écrit sur les [[Phoenix]], décrivant leur mythologie dans son ouvrage vers [[450 av. J.-C.]] ?
+Quel historien grec décrit l'oiseau phénix dans le livre de ses récits consacré à l'Égypte ?
 
-Dans quel ouvrage d'[[Hérodote]] trouve-t-on des récits détaillés sur la géographie et la culture des [[Hyperboréens]], un peuple légendaire situé au-delà du vent du nord ?
+Quel historien grec, né à Halicarnasse, Cicéron a-t-il surnommé le « Père de l'Histoire » ?
 
-Quel auteur grec, né en [[484 av. J.-C.]], est connu pour avoir intégré des éléments de mythologie dans ses récits de la [[Guerre des Grecs contre les Perses]] ? <!-- score: 4 -->
+Quel historien grec, né vers 484 av. J.-C., a consacré ses « Histoires » aux guerres médiques ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Il a parcouru de vastes territoires, de l'Égypte à la [[Sicile]], en passant p
 Fait étonnant : Hérodote a été l'un des premiers à noter les noms des dieux égyptiens, mais il les a souvent comparés et associés à ses propres dieux tels que [[Zeus]] à [[Amon]], cela montre sa tentative de créer des ponts entre les cultures à une époque où l'ethnocentrisme était courant. 
 
 Hérodote est décédé en [[425 av. J.-C.]], et ses travaux continuent d'être une référence incontournable pour comprendre les mythologies et les civilisations des temps anciens, marquant le début d'une historiographie qui allie rigueur et passion narrative.
+
+###### Archives questions
+
+Dans quel ouvrage d'[[Hérodote]] trouve-t-on des récits détaillés sur la géographie et la culture des [[Hyperboréens]], un peuple légendaire situé au-delà du vent du nord ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur grec, né en [[484 av. J.-C.]], est connu pour avoir intégré des éléments de mythologie dans ses récits de la [[Guerre des Grecs contre les Perses]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel historien a écrit sur les [[Phoenix]], décrivant leur mythologie dans son ouvrage vers [[450 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

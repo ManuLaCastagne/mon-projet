@@ -30,11 +30,7 @@ culture_g_justification: "Lieu de mémoire important de la Commune de Paris, le 
 ![[Carte_Mur des Fédérés.png]]
 ###### Questions
 
-Dans quel cimetière de [[Paris]] se trouve le [[Mur des Fédérés]], mémorial associé à la [[Commune de Paris]] de 1871 ?
-
-Quel lieu, connu comme le site de l'exécution de [[147]] communards, est situé dans le cimetière du [[Père-Lachaise]] ?
-
-Où, en mai 1871, de nombreux défenseurs de la [[Commune]] ont-ils été fusillés et enterrés dans une fosse commune ?
+Devant quel mur du Père-Lachaise 147 combattants de la Commune ont-ils été fusillés en mai 1871 ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Ce mur, bien plus qu'un simple monument funéraire, attire chaque année des mil
 Une anecdote fascinante concernant le [[Mur des Fédérés]] est que, contre toute attente, il est devenu un site crucial de commémoration pour de nombreuses associations ouvrières et politiques à travers le monde, prolongeant ainsi l'idéal fédérateur de la Commune.
 
 En outre, chaque dernier dimanche de mai, une marche est organisée en mémoire des Fédérés, un événement qui continue de rassembler des militants de tous horizons, perpétuant ainsi sur plus d'un siècle la mémoire de cet épisode marquant de l'histoire de France.
+
+###### Archives questions
+
+Dans quel cimetière de [[Paris]] se trouve le [[Mur des Fédérés]], mémorial associé à la [[Commune de Paris]] de 1871 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu, connu comme le site de l'exécution de [[147]] communards, est situé dans le cimetière du [[Père-Lachaise]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Où, en mai 1871, de nombreux défenseurs de la [[Commune]] ont-ils été fusillés et enterrés dans une fosse commune ? <!-- cm003 archivée 2026-11-23 -->

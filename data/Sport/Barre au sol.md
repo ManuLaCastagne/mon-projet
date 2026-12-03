@@ -27,11 +27,7 @@ culture_g_justification: "Entraînement lié à la danse classique, connu des am
 
 ###### Questions
 
-Dans quelle discipline de [[danse contemporaine]] les exercices au sol, souvent réalisés en début de séance pour améliorer la souplesse et la force, s'appellent-ils "[[Barre au sol]]" ?
-
-Quel type d'entraînement populaire pour améliorer la posture et la technique dans le [[ballet]] a été adapté dans les années [[1950]] sous le nom de "[[Barre au sol]]" ?
-
-Quel exercice inspiré du [[pilates]] et utilisé par les danseurs professionnels pour renforcer les muscles du tronc et améliorer la flexibilité est connu sous le nom de "[[Barre au sol]]" ?
+Quelle discipline reprend, allongé sur le sol, les exercices d'échauffement que les danseurs classiques font à la barre ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Un fait étonnant concernant cette pratique est qu'elle est parfois utilisée en
 Cette méthode d'entraînement peut être pratiquée par des personnes de tout âge, et elle ne nécessite pas de barre fixe, contrairement à ce que son nom pourrait laisser supposer. 
 
 Le record du nombre de participants à une séance de "Barre au sol" est détenu par la ville de [[New York]], où, en [[2016]], plus de 550 personnes ont participé à un événement organisé au [[Central Park]].
+
+###### Archives questions
+
+Dans quelle discipline de [[danse contemporaine]] les exercices au sol, souvent réalisés en début de séance pour améliorer la souplesse et la force, s'appellent-ils "[[Barre au sol]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel type d'entraînement populaire pour améliorer la posture et la technique dans le [[ballet]] a été adapté dans les années [[1950]] sous le nom de "[[Barre au sol]]" ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel exercice inspiré du [[pilates]] et utilisé par les danseurs professionnels pour renforcer les muscles du tronc et améliorer la flexibilité est connu sous le nom de "[[Barre au sol]]" ? <!-- cm003 archivée 2026-11-23 -->

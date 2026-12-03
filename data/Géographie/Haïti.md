@@ -32,7 +32,7 @@ culture_g_justification: "Pays caribéen incontournable pour sa révolution, son
 ![[Carte_Haïti.png]]
 ###### Questions
 
-Quel pays de l'hémisphère ouest a été le premier à abolir l'esclavage en 1804 ?
+Quel pays des Grandes Antilles est devenu en 1804 la première république à majorité noire des temps modernes ?
 
 Quelle nation contient la plus grande région de mangroves d'[[Amérique centrale]] et des [[Caraïbes]], notamment située dans le parc national de [[Macaya]] ?
 
@@ -47,3 +47,7 @@ La capitale d'[[Haïti]], [[Port-au-Prince]], est un centre culturel et économi
 L'île de la [[Gonâve]], qui fait partie d'[[Haïti]], est souvent méconnue mais est la plus grande île du pays, s'étendant sur plus de 743 km².  
 
 Un fait étonnant est qu'en 1804, [[Haïti]] est devenu le premier pays au monde à abolir officiellement l'esclavage et à gagner son indépendance suite à la révolution haïtienne, soit près de 60 ans avant les [[États-Unis]].
+
+###### Archives questions
+
+Quel pays de l'hémisphère ouest a été le premier à abolir l'esclavage en 1804 ? <!-- cm003 remplacée 2026-11-23 -->

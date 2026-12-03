@@ -28,9 +28,7 @@ culture_g_justification: "Compagnon fidèle d’Oreste, Pylade est important dan
 
 Dans la [[mythologie grecque]], quel fidèle ami d'[[Oreste]] l'a aidé à venger la mort de son père [[Agamemnon]] ? <!-- score: 6 -->
 
-Quel personnage, connu pour son amitié indéfectible, a partagé l'exil d'[[Oreste]] après le meurtre de [[Clytemnestre]] et a été capturé par les [[Tauriens]] ?
-
-Dans quelle légende grecque [[Pylade]] joue-t-il un rôle en aidant [[Oreste]] à s'emparer de la statue de [[Artémis]] pour la ramener d'[[Tauride]] en [[Grèce]] ?
+Quel ami fidèle d'[[Oreste]] l'accompagna en Tauride, où ils furent capturés ?
 
 ###### Description
 
@@ -41,3 +39,9 @@ Renommé pour sa fidélité et son dévouement sans faille, [[Pylade]] a aidé [
 Un fait étonnant à propos de [[Pylade]] est qu'il est crédité comme étant l'un des pionniers de l'art dramatique dans le monde grec, ayant introduit certaines innovations théâtrales à Rome autour de 55 avant J.-C. lorsque le théâtre romain commençait à s'imprégner des influences grecques; ces changements incluaient notamment des gestes plus expressifs.
 
 Il est intéressant de noter qu'en dépit de son importance dans certaines traditions littéraires, [[Pylade]] ne figure que rarement en tant que personnage principal, mais son rôle de fidèle compagnon reste fondamental dans les récits mythologiques, symbolisant le soutien indéfectible face à l'adversité.
+
+###### Archives questions
+
+Dans quelle légende grecque [[Pylade]] joue-t-il un rôle en aidant [[Oreste]] à s'emparer de la statue de [[Artémis]] pour la ramener d'[[Tauride]] en [[Grèce]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage, connu pour son amitié indéfectible, a partagé l'exil d'[[Oreste]] après le meurtre de [[Clytemnestre]] et a été capturé par les [[Tauriens]] ? <!-- cm003 remplacée 2026-11-23 -->

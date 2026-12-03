@@ -29,11 +29,7 @@ culture_g_justification: "Le Guggenheim de Bilbao est un symbole de l’architec
 
 ###### Questions
 
-Quel musée, inauguré en 1997 dans la ville de [[Bilbao]], est célèbre pour son architecture avant-gardiste conçue par [[Frank Gehry]] ?
-
-Quel architecte a conçu le musée [[Solomon R. Guggenheim]] à [[New York]], qui a ouvert ses portes au public en 1959 ?
-
-Quel musée d'art moderne et contemporain, situé dans le quartier de [[Manhattan]], a été commandé par la famille [[Musée Guggenheim (Bilbao)]] et est connu pour sa structure en spirale unique ?
+Quel musée basque, inauguré en 1997, a été conçu par l'architecte [[Frank Gehry]] ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Reconnue pour ses formes ondulantes et son revêtement en titane, cette structur
 Un fait étonnant est que le [[Musée Guggenheim (Bilbao)]] de [[Bilbao]] a immédiatement transformé la ville en une destination touristique phare, entraînant ce que l'on a surnommé l'effet Bilbao, un phénomène de revitalisation urbaine par l'architecture. 
 
 Il fait partie de la Fondation [[Solomon R. Guggenheim]], qui inclut également le musée éponyme à [[New York]], conçu par [[Frank Lloyd Wright]] et achevé en 1959.
+
+###### Archives questions
+
+Quel musée d'art moderne et contemporain, situé dans le quartier de [[Manhattan]], a été commandé par la famille [[Musée Guggenheim (Bilbao)]] et est connu pour sa structure en spirale unique ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel musée, inauguré en 1997 dans la ville de [[Bilbao]], est célèbre pour son architecture avant-gardiste conçue par [[Frank Gehry]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel architecte a conçu le musée [[Solomon R. Guggenheim]] à [[New York]], qui a ouvert ses portes au public en 1959 ? <!-- cm003 archivée 2026-11-23 -->

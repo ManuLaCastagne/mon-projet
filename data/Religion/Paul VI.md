@@ -27,11 +27,9 @@ culture_g_justification: "Pape important de l'après-Concile Vatican II, surtout
 
 ###### Questions
 
-En quelle année le pape [[Paul VI]] a-t-il publié l'encyclique [[Humanae Vitae]] abordant la régulation des naissances?
+Quel pape a publié en 1968 l'encyclique « Humanae vitae » sur la régulation des naissances ?
 
-Quel pape a fermé les portes de la [[Basilique Saint-Pierre]] pour la première fois depuis 1300 lors de l'[[Année Sainte]] de 1975?
-
-Quel pape a été le premier à se rendre sur les cinq continents, inaugurant un style de papauté itinérante dans les années 1960 et 1970?
+Quel pape, premier à voyager hors d'Europe depuis 1870, s'est rendu en Terre sainte, en Inde et à l'ONU ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Avant de devenir pontife, il a eu une longue carrière au sein du service diplom
 Un fait peu connu est que [[Paul VI]] est le premier pape à avoir visité six continents au cours de son pontificat, illustrant son engagement envers l'universalité de l'Église. 
 
 Il a également été le premier pape à s'adresser aux Nations Unies, prononçant un discours mémorable en 1965 qui appelait à la paix mondiale.
+
+###### Archives questions
+
+En quelle année le pape [[Paul VI]] a-t-il publié l'encyclique [[Humanae Vitae]] abordant la régulation des naissances? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pape a fermé les portes de la [[Basilique Saint-Pierre]] pour la première fois depuis 1300 lors de l'[[Année Sainte]] de 1975? <!-- cm003 archivée 2026-11-23 -->
+
+Quel pape a été le premier à se rendre sur les cinq continents, inaugurant un style de papauté itinérante dans les années 1960 et 1970? <!-- cm003 remplacée 2026-11-23 -->

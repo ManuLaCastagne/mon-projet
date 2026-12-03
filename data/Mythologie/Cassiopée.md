@@ -23,13 +23,9 @@ culture_g_justification: "Reine mythologique associée à une constellation trè
 
 ###### Questions
 
-Quelle reine légendaire d'Ethiopie a donné son nom à une constellation dont une trentaine d'étoiles sont visibles à l'oeil nu ?
+Quelle reine de la mythologie grecque, pour s'être vantée de surpasser les Néréides en beauté, attira sur son royaume la colère de [[Poséidon]] ?
 
-Dans quelle constellation se trouve le trône de [[Cassiopée]], visible tout au long de l'année dans l'hémisphère nord depuis environ 2400 avant [[Jésus]] selon les anciens astronomes grecs ? <!-- score: 10 -->
-
-Quel personnage mythologique vaniteux, punie par [[Poséidon]] en raison de son égoïsme, fut transformé en une constellation évoquée dès le IIe siècle par [[Ptolémée]] dans son ouvrage Almageste ? <!-- score: 4 -->
-
-Quel est le nom de la reine, épouse du roi [[Céphée]] d'[[Éthiopie]], dont la légende inspire une constellation immuable mentionnée pour la première fois dans les récits mythologiques grecs datant du VIIIe siècle avant [[Jésus]] ?
+Quelle reine d'Éthiopie, épouse de [[Céphée]] et mère d'Andromède, a donné son nom à une constellation ?
 
 ###### Description
 
@@ -40,3 +36,13 @@ Elle prétendait être plus belle que les [[Néréides]], ce qui entraîna la co
 En guise de rédemption, elle fut placée par les dieux parmi les constellations, où elle est visible en forme de "[[W]]" dans le ciel nocturne, notamment durant le mois de septembre. 
 
 Un fait étonnant est que Cassiopée est l'une des rares constellations qui soit représentée visiblement inversée à mesure que la Terre tourne, suggérant que de tous les personnages mythiques constellés, Cassiopée est la seule qui subit un tourniquet céleste annuel complet dès lors qu’elle est observable près du Pôle Nord.
+
+###### Archives questions
+
+Dans quelle constellation se trouve le trône de [[Cassiopée]], visible tout au long de l'année dans l'hémisphère nord depuis environ 2400 avant [[Jésus]] selon les anciens astronomes grecs ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le nom de la reine, épouse du roi [[Céphée]] d'[[Éthiopie]], dont la légende inspire une constellation immuable mentionnée pour la première fois dans les récits mythologiques grecs datant du VIIIe siècle avant [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle reine légendaire d'Ethiopie a donné son nom à une constellation dont une trentaine d'étoiles sont visibles à l'oeil nu ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage mythologique vaniteux, punie par [[Poséidon]] en raison de son égoïsme, fut transformé en une constellation évoquée dès le IIe siècle par [[Ptolémée]] dans son ouvrage Almageste ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

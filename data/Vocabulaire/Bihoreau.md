@@ -20,11 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom du héron nocturne souvent appelé [[Héron bihoreau]]?
-
-Comment appelle-t-on l'oiseau qui appartient au groupe des [[Ardeidae]] et qui est souvent actif la nuit?
-
-Quel est le nom de l'oiseau aquatique connu pour ses habitudes crépusculaires et son bec caractéristique?
+Quel héron aux mœurs nocturnes a pour nom scientifique Nycticorax nycticorax ?
 
 ###### Description
 
@@ -35,3 +31,11 @@ L'espèce la plus célèbre est le [[Bihoreau gris]] ([[Nycticorax nycticorax]])
 En littérature, il est mentionné comme un symbole de solitude et de discrétion dans certaines œuvres, notamment dans les récits de l'écrivain français [[Jean de La Fontaine]]. 
 
 Pour les passionnés d'ornithologie, le bihoreau est souvent un sujet d'observation captivant lors des promenades dans les marais ou au bord des étangs, notamment dans des réserves naturelles telles que la [[Camargue]] en France.
+
+###### Archives questions
+
+Quel est le nom du héron nocturne souvent appelé [[Héron bihoreau]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'oiseau aquatique connu pour ses habitudes crépusculaires et son bec caractéristique? <!-- cm003 archivée 2026-11-23 -->
+
+Comment appelle-t-on l'oiseau qui appartient au groupe des [[Ardeidae]] et qui est souvent actif la nuit? <!-- cm003 archivée 2026-11-23 -->

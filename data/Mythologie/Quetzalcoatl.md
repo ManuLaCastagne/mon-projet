@@ -27,9 +27,7 @@ culture_g_justification: "Grande divinité mésoaméricaine, Quetzalcoatl est ut
 
 Quel dieu mésoaméricain est souvent représenté comme un serpent à plumes dans la mythologie [[Aztèque]] et [[Toltèque]] ?
 
-Quel être mythologique a été associé à l'année [[Ce Ācatl Topiltzin Quetzalcōātl]], soit 923 après J.C, lorsqu'il aurait règné sur la ville de [[Tula]] ?
-
-Quel personnage mythique les conquistadors espagnols, menés par [[Hernán Cortés]], ont-ils été confondus en 1519 à cause de leurs arrivées prévues par la prophétie ?
+À quel dieu les Aztèques auraient-ils, selon une tradition, assimilé [[Hernán Cortés]] lors de son arrivée en 1519 ?
 
 ###### Description
 
@@ -40,3 +38,9 @@ Il est souvent représenté comme une entité associant à la fois des caractér
 Un fait surprenant est que Quetzalcoatl aurait été lié à l'année 1519 dans les prophéties aztèques, car certains croyaient que le retour du dieu coïnciderait avec l'arrivée de [[Hernán Cortés]], conduisant à des malentendus lors de la conquête espagnole. 
 
 En plus de son importance religieuse, [[Quetzalcoatl]] a également été associé au calendrier aztèque, où il était considéré comme l'inventeur des livres et du calendrier, ainsi que le dieu des marchands et des arts.
+
+###### Archives questions
+
+Quel être mythologique a été associé à l'année [[Ce Ācatl Topiltzin Quetzalcōātl]], soit 923 après J.C, lorsqu'il aurait règné sur la ville de [[Tula]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage mythique les conquistadors espagnols, menés par [[Hernán Cortés]], ont-ils été confondus en 1519 à cause de leurs arrivées prévues par la prophétie ? <!-- cm003 remplacée 2026-11-23 -->

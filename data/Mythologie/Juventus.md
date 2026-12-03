@@ -23,8 +23,6 @@ culture_g_justification: "La déesse romaine Juventas reste très obscure en deh
 
 ###### Questions
 
-Quel club de football, partageant son nom avec le dieu romain [[Juventus]] symbolisant la jeunesse, a été fondé en 1897 à [[Turin]] ? <!-- score: 8 -->
-
 Dans la Rome antique, quelle déesse allégorique de la jeunesse patronnait l'entrée des adolescents dans le monde des adultes ?
 
 ###### Description
@@ -32,3 +30,7 @@ Dans la Rome antique, quelle déesse allégorique de la jeunesse patronnait l'en
 Juventas, aussi connue sous le nom de Iuventus ou Juventus, est, dans la mythologie romaine, la déesse de la jeunesse et, plus particulièrement, des adolescents. 
 
 Bien qu'assimilée sur le tard à la divinité grecque [[Hébé]], elle s'en distingue par des attributions proprement romaines : lorsqu'ils revêtaient la toge, symbole du passage de l'enfance à l'âge viril, les jeunes hommes lui faisaient l'offrande d'une pièce de monnaie.
+
+###### Archives questions
+
+Quel club de football, partageant son nom avec le dieu romain [[Juventus]] symbolisant la jeunesse, a été fondé en 1897 à [[Turin]] ? <!-- score: 8 --> <!-- cm003 archivée 2026-11-23 -->

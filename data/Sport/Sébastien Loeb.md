@@ -23,7 +23,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Recordman exceptionnel du rallye, régulièrement interrogé avec des entrées sur le WRC, le Dakar et les grandes courses automobiles."
 ---
-![Image de Sébastien Loeb](https://upload.wikimedia.org/wikipedia/commons/1/15/2012_10_05_Rallye_France%2C_Parc_assistance_Colmar%2C_voitures_de_Mikko_Hirvonen_et_S%C3%A9bastien_Loeb.JPG)
+<!-- image archivée (cm037), signalée par le PO : https://upload.wikimedia.org/wikipedia/commons/1/15/2012_10_05_Rallye_France%2C_Parc_assistance_Colmar%2C_voitures_de_Mikko_Hirvonen_et_S%C3%A9bastien_Loeb.JPG -->
 
 ###### Questions
 

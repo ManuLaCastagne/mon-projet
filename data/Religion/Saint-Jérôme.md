@@ -25,11 +25,9 @@ culture_g_justification: "La Vulgate fait de Saint-Jérôme une référence clas
 
 ###### Questions
 
-En quelle langue [[Saint-Jérôme]] a-t-il traduit la [[Bible]], donnant naissance à la [[Vulgate]], achevée en [[405]] après J.-C. ?
+Quel père de l'Église latine, mort à Bethléem en 420, a traduit la Bible en latin, version appelée la [[Vulgate]] ?
 
-Quel docteur de l'Église, né en [[347]] à [[Stridon]], est fêté le [[30 septembre]] par les chrétiens en tant que [[Saint-Jérôme]] ?
-
-Quel théologien et érudit chrétien, connu pour ses écrits prolifiques sur les Écritures, a été proclamé docteur de l'Église par le pape [[Boniface VIII]] en [[1295]], sous le nom de [[Saint-Jérôme]] ?
+Quel docteur de l'Église, né vers 345 à Stridon, est fêté le 30 septembre ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Un fait étonnant à propos de [[Saint-Jérôme]] est qu'il a passé cinq ans en
 En 382, [[Saint-Jérôme]] fut appelé à Rome par le pape [[Damasus I]] pour devenir son secrétaire, et c'est à cette époque qu'il entreprit la tâche monumentale de traduire les Écritures. 
 
 Pour les amateurs de quiz, il est intéressant de noter que la fête de [[Saint-Jérôme]] est célébrée le 30 septembre, jour qui marque non seulement sa mort en 420 à Bethléem, mais aussi son immense contribution à la théologie chrétienne.
+
+###### Archives questions
+
+En quelle langue [[Saint-Jérôme]] a-t-il traduit la [[Bible]], donnant naissance à la [[Vulgate]], achevée en [[405]] après J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel docteur de l'Église, né en [[347]] à [[Stridon]], est fêté le [[30 septembre]] par les chrétiens en tant que [[Saint-Jérôme]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel théologien et érudit chrétien, connu pour ses écrits prolifiques sur les Écritures, a été proclamé docteur de l'Église par le pape [[Boniface VIII]] en [[1295]], sous le nom de [[Saint-Jérôme]] ? <!-- cm003 archivée 2026-11-23 -->

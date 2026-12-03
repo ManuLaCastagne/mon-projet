@@ -28,11 +28,11 @@ culture_g_justification: "Acteur français identifiable par sa filiation, ses C�
 
 ###### Questions
 
-Quel acteur français, fils de [[Gérard Depardieu]], a remporté un César pour le meilleur espoir masculin en 1996 pour son rôle dans le film "[[Les Apprentis]]" ?
+Quel acteur français a reçu le César du meilleur espoir masculin en 1996 pour « Les Apprentis » ?
 
-Quel membre de la célèbre famille [[Depardieu]] a subi une amputation de la jambe droite en 2003, ayant comme conséquence un arrêt temporaire de sa carrière cinématographique ?
+Quel acteur et chanteur français, né à Paris en 1971, est mort à Garches en 2008 ?
 
-Quel comédien, ayant joué dans le film "[[Pola X]]" en 1999, a eu une vie personnelle marquée par des problèmes de santé et un décès prématuré en 2008 ? <!-- score: 4 -->
+Quel acteur tient le rôle principal de « Pola X » de Leos Carax, sorti en 1999 ?
 
 ###### Description
 
@@ -43,3 +43,11 @@ Il fait ses débuts à l’écran à l’âge de 17 ans aux côtés de son père
 En 1996, sa performance dans "[[Les Apprentis]]" lui vaut le [[César du Meilleur Espoir Masculin]], renforçant ainsi sa réputation de talentueux acteur.
 
 Tragiquement, [[Guillaume Depardieu]] décède en 2008 à l’âge de 37 ans, laissant derrière lui une filmographie poignante et mémorable.
+
+###### Archives questions
+
+Quel acteur français, fils de [[Gérard Depardieu]], a remporté un César pour le meilleur espoir masculin en 1996 pour son rôle dans le film "[[Les Apprentis]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la célèbre famille [[Depardieu]] a subi une amputation de la jambe droite en 2003, ayant comme conséquence un arrêt temporaire de sa carrière cinématographique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel comédien, ayant joué dans le film "[[Pola X]]" en 1999, a eu une vie personnelle marquée par des problèmes de santé et un décès prématuré en 2008 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

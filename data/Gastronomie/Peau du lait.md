@@ -7,5 +7,8 @@ culture_g_justification: "Préparation ou couche alimentaire originale mais spé
 ---
 ###### Questions 
 
-Partie d'un aliment, obtenue après chauffage, appréciée dans [[le Japon]] ancien, [[so]]us le nom de so, offerte aux personnages de haut rang. En dessert, dans les recettes rurales puis, délaissée et réutilisée par des chefs étoilés. Couche de crème cuite...
+Comment appelle-t-on la fine couche de crème qui se forme à la surface du lait que l'on chauffe ?
 
+###### Archives questions
+
+Partie d'un aliment, obtenue après chauffage, appréciée dans [[le Japon]] ancien, [[so]]us le nom de so, offerte aux personnages de haut rang. En dessert, dans les recettes rurales puis, délaissée et réutilisée par des chefs étoilés. Couche de crème cuite... <!-- cm003 remplacée 2026-11-23 -->

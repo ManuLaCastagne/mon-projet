@@ -27,9 +27,9 @@ culture_g_justification: "Échelle très classique, facilement mobilisée par de
 
 ###### Questions
 
-Quel est le nom de l'échelle introduite en [[1812]] par [[Friedrich Mohs]] pour mesurer la dureté des minéraux ? <!-- score: 7 -->
+Quelle échelle, inventée en 1812, classe dix minéraux du plus tendre au plus dur ?
 
-Quel est le terme utilisé pour désigner l'échelle de dureté qui classe le diamant comme le matériau le plus dur ?
+Sur quelle échelle de dureté le diamant obtient-il la note maximale de 10 ?
 
 Quelle échelle utilise le talc comme référence pour la mesure de la douceur des minéraux ?
 
@@ -42,3 +42,9 @@ Développée en 1812, l'échelle de Mohs classe les minéraux en fonction de leu
 Un fait étonnant est que Mohs a utilisé des minéraux communs et facilement trouvables pour établir son échelle, facilitant ainsi son adoption rapide et universelle. 
 
 Cette échelle a non seulement révolutionné la minéralogie mais elle est aujourd'hui encore une référence incontournable, même mentionnée dans de nombreux jeux télévisés pour mesurer la dureté des matériaux.
+
+###### Archives questions
+
+Quel est le nom de l'échelle introduite en [[1812]] par [[Friedrich Mohs]] pour mesurer la dureté des minéraux ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le terme utilisé pour désigner l'échelle de dureté qui classe le diamant comme le matériau le plus dur ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,11 +27,9 @@ culture_g_justification: "Sainte régionale importante en Alsace, mais peu prés
 
 ###### Questions
 
-Quel site est le plus connu pour le pèlerinage lié à [[Sainte-Odile]] en [[Alsace]] ?
+Quelle sainte, fondatrice du monastère de Hohenbourg, est la patronne de l'Alsace ?
 
-Quel est le nom du monastère fondé au VIIe siècle par [[Sainte-Odile]] sur le [[Mont Sainte-Odile]] ?
-
-Quel est le prénom de la patronne de l'[[Alsace]], née aveugle vers l'année 662 et dont le jour de fête est le 13 décembre ?
+Quelle sainte mérovingienne, fille du duc d'Alsace Etichon-Adalric, est la patronne des non-voyants ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Fille du duc [[Aldaric]], elle est miraculeusement guérie de sa cécité lors d
 En 700, elle fonde le [[Monastère de Hohenbourg]], situé sur le mont [[Sainte-Odile]], qui demeure aujourd'hui un lieu de pèlerinage important. 
 
 Un fait étonnant à son sujet est que malgré sa naissance dans une famille noble, son père avait initialement voulu la faire tuer en raison de sa cécité, avant de se repentir par la suite.
+
+###### Archives questions
+
+Quel site est le plus connu pour le pèlerinage lié à [[Sainte-Odile]] en [[Alsace]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le nom du monastère fondé au VIIe siècle par [[Sainte-Odile]] sur le [[Mont Sainte-Odile]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le prénom de la patronne de l'[[Alsace]], née aveugle vers l'année 662 et dont le jour de fête est le 13 décembre ? <!-- cm003 remplacée 2026-11-23 -->

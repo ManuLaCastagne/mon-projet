@@ -27,11 +27,9 @@ culture_g_justification: "Designer très connu, exploitable par ses créations, 
 
 ###### Questions
 
-Quel architecte et designer français [[Philippe Starck]] a conçu l'intérieur de l'hôtel [[Royalton]] à New York en 1988 ?
+Quel créateur français, pionnier du « design démocratique », estime qu'un objet doit être bon et utile avant d'être beau ?
 
 Quel créateur a été choisi pour rénover les appartements privés de l'Élysée sous la présidence de [[François Mitterrand]] en 1983 ?
-
-Quel architecte a conçu le bâtiment des [[Chèques postaux]], renommé Halles de la Villette, à [[Paris]] en 1987 ? <!-- score: 4 -->
 
 ###### Description
 
@@ -42,3 +40,9 @@ En 1983, il gagne en reconnaissance internationale après avoir été choisi pou
 Un fait étonnant est qu'il est le premier designer à créer avec succès des chaises transparentes en polycarbonate, les célèbres chaises [[Louis Ghost]], lancées en 2002, devenues un best-seller mondial. 
 
 Outre ses réalisations en architecture, [[Starck]] a aussi conçu une gamme variée de produits, allant des brosses à dents aux hôtels, tels que l'hôtel [[Mama Shelter]] à [[Paris]].
+
+###### Archives questions
+
+Quel architecte et designer français [[Philippe Starck]] a conçu l'intérieur de l'hôtel [[Royalton]] à New York en 1988 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel architecte a conçu le bâtiment des [[Chèques postaux]], renommé Halles de la Villette, à [[Paris]] en 1987 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

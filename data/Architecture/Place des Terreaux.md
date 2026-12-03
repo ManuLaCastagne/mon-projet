@@ -30,11 +30,7 @@ culture_g_justification: "Place lyonnaise connue surtout pour la fontaine Bartho
 ![[Carte_Place des Terreaux.png]]
 ###### Questions
 
-En quelle année la [[Fontaine Bartholdi]], située sur la [[Place des Terreaux]], a-t-elle été inaugurée à [[Lyon]]?
-
-Quel artiste a réalisé la fresque murale "Le Mur des [[Lyonnais]]" visible à proximité de la [[Place des Terreaux]], célèbre pour sa représentation de nombreuses célébrités locales?
-
-Quel événement tragique survenu en 1994 a conduit à la rénovation et à la réouverture de la [[Place des Terreaux]] à [[Lyon]] en 1995?
+Quelle place lyonnaise, bordée par l'hôtel de ville et le musée des Beaux-Arts, accueille la fontaine Bartholdi ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Conçue par l’architecte [[Jacques-Germain Soufflot]], la place a été créé
 Un fait étonnant à propos de la Fontaine Bartholdi est qu'elle a été conçue par [[Frédéric Auguste Bartholdi]], le même sculpteur qui réalisa la [[Statue de la Liberté]] à [[New York]]. 
 
 En 1994, la place a été inscrite au patrimoine mondial de l'UNESCO, soulignant ainsi son importance historique et architecturale dans le tissu urbain de [[Lyon]].
+
+###### Archives questions
+
+En quelle année la [[Fontaine Bartholdi]], située sur la [[Place des Terreaux]], a-t-elle été inaugurée à [[Lyon]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a réalisé la fresque murale "Le Mur des [[Lyonnais]]" visible à proximité de la [[Place des Terreaux]], célèbre pour sa représentation de nombreuses célébrités locales? <!-- cm003 archivée 2026-11-23 -->
+
+Quel événement tragique survenu en 1994 a conduit à la rénovation et à la réouverture de la [[Place des Terreaux]] à [[Lyon]] en 1995? <!-- cm003 archivée 2026-11-23 -->

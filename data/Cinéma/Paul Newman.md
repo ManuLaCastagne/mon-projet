@@ -25,7 +25,7 @@ culture_g_justification: "Immense acteur américain associé à de nombreux clas
 
 ###### Questions
 
-Quel acteur a créé sa propre marque de produits alimentaires, [[Newman's Own]], en [[1982]], et a reversé tous les bénéfices à des œuvres de charité?
+Quel acteur américain reversait tous les bénéfices de sa marque de produits alimentaires à des œuvres de charité ?
 
 Quel acteur a remporté l'[[Oscar]] du meilleur acteur pour son rôle dans le film "[[La Couleur de l'argent]]" réalisé par [[Martin Scorsese]] en [[1986]]?
 
@@ -40,3 +40,7 @@ Acteur emblématique du cinéma américain, il a été nominé aux [[Oscars]] à
 Peu de gens savent qu'il a également été un coureur automobile talentueux, finissant en deuxième position aux 24 Heures du Mans en 1979 à l'âge de 54 ans. 
 
 En plus de sa carrière cinématographique et sportive, [[Paul Newman]] a cofondé une entreprise d'alimentation en 1982, [[Newman's Own]], dont les bénéfices sont intégralement reversés à des œuvres caritatives, dépassant les 550 millions de dollars de dons en 2020.
+
+###### Archives questions
+
+Quel acteur a créé sa propre marque de produits alimentaires, [[Newman's Own]], en [[1982]], et a reversé tous les bénéfices à des œuvres de charité? <!-- cm003 remplacée 2026-11-23 -->

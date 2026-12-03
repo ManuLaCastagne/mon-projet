@@ -27,11 +27,11 @@ culture_g_justification: "Fondateur de l'islam et figure historique mondiale, Ma
 
 ###### Questions
 
-Dans quelle ville l'ange [[Gabriel]] aurait-il révélé en 610 après J.-C. les premiers versets du [[Coran]] à [[Mahomet]] ?
+Quel chef religieux arabe, issu de la tribu de Quraych, est le fondateur de l'islam ?
 
-Quel prophète fonde la religion de l'[[islam]] en 622 après J.-C., année marquant le début du calendrier islamique avec l'[[Hégire]] ?
+Quel prophète dut émigrer de La Mecque vers Médine en 622, événement appelé l'Hégire qui marque le début du calendrier musulman ?
 
-Qui est enterré dans la [[Mosquée du Prophète]] à [[Médine]], lieu de pèlerinage important pour les musulmans, décédé en l'an 632 après J.-C. ?
+Quel prophète, mort en 632, est inhumé dans la mosquée du Prophète à [[Médine]] ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Un fait étonnant est qu'il a reçu ses premières révélations divines en l'an
 Il a réussi à unifier les tribus arabes sous une seule religion, ce qui était considérablement difficile à l'époque, et a fait de [[Médine]] (alors appelée Yathrib) sa base après l'Hégire en 622. 
 
 Mahomet est décédé en 632, laissant derrière lui un empire spirituel et terrestre en pleine expansion.
+
+###### Archives questions
+
+Dans quelle ville l'ange [[Gabriel]] aurait-il révélé en 610 après J.-C. les premiers versets du [[Coran]] à [[Mahomet]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel prophète fonde la religion de l'[[islam]] en 622 après J.-C., année marquant le début du calendrier islamique avec l'[[Hégire]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est enterré dans la [[Mosquée du Prophète]] à [[Médine]], lieu de pèlerinage important pour les musulmans, décédé en l'an 632 après J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

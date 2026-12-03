@@ -4,8 +4,10 @@ tags:
   - France
   - Années_1790
   - XVIIIe
-debut: 1795
-fin: 1799
+debut: 1789
+debut_archive_cm030: 1795
+fin: 1803
+fin_archive_cm030: 1799
 fin: 
 indice_1:
   - Colonnes élancées

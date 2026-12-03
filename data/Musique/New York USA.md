@@ -29,7 +29,7 @@ culture_g_justification: "New York est une référence incontournable, mobilisab
 
 ###### Questions
 
-Dans quelle ville [[Bob Dylan]] a-t-il enregistré son premier album en 1961 ? 
+Dans quelle ville [[Bob Dylan]] a-t-il enregistré à l'automne 1961 son premier album, sorti chez Columbia en 1962 ?
 
 Quelle ville a vu la naissance du célèbre mouvement musical connu sous le nom de [[Hip-hop]] dans les années 1970 ?
 
@@ -44,3 +44,7 @@ En 1982, le groupe de hip-hop [[Grandmaster Flash and the Furious Five]] sort so
 Un fait étonnant est que le légendaire festival de [[Woodstock]], souvent associé à la contre-culture des années 1960, a été organisé à [[Bethel]], une localité située dans l'État de New York, bien que le festival tire son nom de la ville de [[Woodstock]], qui se trouve à plus de 100 kilomètres du lieu de l'événement.
 
 En 1979, le célèbre club de [[Studio 54]] a été fermé par les autorités pour fraude fiscale, mais pendant son âge d'or, cette boîte de nuit new-yorkaise était le lieu de prédilection des stars de la musique, du cinéma et de la mode, symbolisant la période disco des années 1970.
+
+###### Archives questions
+
+Dans quelle ville [[Bob Dylan]] a-t-il enregistré son premier album en 1961 ? <!-- cm003 remplacée 2026-11-23 -->

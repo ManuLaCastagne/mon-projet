@@ -31,10 +31,6 @@ culture_g_justification: "Film très populaire permettant des questions sur Scor
 
 Dans quel film de [[Martin Scorsese]], sorti en 2013, l'acteur [[Leonardo DiCaprio]] incarne-t-il le personnage de [[Jordan Belfort]] ?
 
-Quelle œuvre cinématographique a nécessité l'utilisation de plus de 500 000 faux billets pour recréer les scènes de fête extravagantes au sein de la bourse de [[Wall Street]] ?
-
-Dans quel film les acteurs devaient-ils prononcer le mot "fuck" un nombre record de fois, atteignant près de 569 occurrences, selon le [[Livre Guinness des records]] ?
-
 ###### Description
 
 [[Le Loup de Wall Street]], réalisé par [[Martin Scorsese]] en 2013, est un film qui explore l'ascension fulgurante et la chute spectaculaire de [[Jordan Belfort]], un courtier en bourse sans scrupules.
@@ -44,3 +40,9 @@ Le rôle principal est brillamment interprété par [[Leonardo DiCaprio]], qui l
 Le scénario est basé sur l'autobiographie de [[Jordan Belfort]] publiée en 2007, détaillant ses excès insouciants, sa fraude financière massive et sa vie de débauche.
 
 Ce long-métrage a également été le cinquième projet réunissant [[Martin Scorsese]] et [[Leonardo DiCaprio]], renforçant leur collaboration prolifique dans le monde du cinéma.
+
+###### Archives questions
+
+Quelle œuvre cinématographique a nécessité l'utilisation de plus de 500 000 faux billets pour recréer les scènes de fête extravagantes au sein de la bourse de [[Wall Street]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel film les acteurs devaient-ils prononcer le mot "fuck" un nombre record de fois, atteignant près de 569 occurrences, selon le [[Livre Guinness des records]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,11 +27,9 @@ culture_g_justification: "Discipline spectaculaire du ski freestyle mais récent
 
 ###### Questions
 
-En quelle année le [[Skicross]] a-t-il été inclus pour la première fois au programme des [[Jeux olympiques d'hiver]] ?
+Quelle discipline du ski freestyle fait s'affronter quatre skieurs sur un parcours d'environ 600 mètres semé de bosses, de virages relevés et de tremplins ?
 
-Quelle discipline sportive, introduite aux [[Jeux olympiques de Vancouver]] en [[2010]], consiste en une course de plusieurs skieurs dévalant une piste parsemée d'obstacles ?
-
-Quel sport d'hiver, souvent comparé au [[motocross]] pour son aspect compétitif et intense, a vu ses premiers [[Championnats du monde de ski freestyle]] inclure son épreuve en [[2005]] ?
+Quelle discipline du ski freestyle est entrée au programme olympique aux Jeux de [[Vancouver]] en 2010 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Cette discipline est née dans les années 1990 à [[Altenmarkt]], une ville sit
 Un fait étonnant peu connu est que le [[skicross]] ne consiste pas seulement à dévaler une piste à grande vitesse, mais comporte également une série de sauts, de bosses et de virages serrés, influencés par le motocross. 
 
 En [[2014]], aux [[Jeux Olympiques d'hiver de Sotchi]], le Français [[Jean-Frédéric Chapuis]] a remporté la médaille d'or, marquant ainsi la première victoire olympique française dans cette discipline.
+
+###### Archives questions
+
+En quelle année le [[Skicross]] a-t-il été inclus pour la première fois au programme des [[Jeux olympiques d'hiver]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sport d'hiver, souvent comparé au [[motocross]] pour son aspect compétitif et intense, a vu ses premiers [[Championnats du monde de ski freestyle]] inclure son épreuve en [[2005]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle discipline sportive, introduite aux [[Jeux olympiques de Vancouver]] en [[2010]], consiste en une course de plusieurs skieurs dévalant une piste parsemée d'obstacles ? <!-- cm003 remplacée 2026-11-23 -->

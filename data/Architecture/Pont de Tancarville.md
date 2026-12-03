@@ -30,11 +30,7 @@ culture_g_justification: "Ouvrage d'ingénierie française intéressant mais peu
 
 ###### Questions
 
-En quelle année a été inauguré le [[Pont de Tancarville]], reliant les départements de [[Seine-Maritime]] et de [[Seine-Maritime-et-Strasbourg]] ?
-
-Quel ouvrage architectural, terminé en 1959, fut l'un des plus longs [[ponts à haubans]] de son époque en [[Europe]] ?
-
-Quel pont emblématique traverse l'[[estuaire de la Seine]], reliant les villes de [[Tancarville]] et de [[Marais-Vernier]] ?
+Quel pont suspendu franchit la Seine entre la Seine-Maritime et Marais-Vernier, dans l'Eure ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Inauguré en 1959, il est remarquable pour sa portée principale de 608 mètres,
 Un fait étonnant à noter est que, lors de sa construction, une quantité impressionnante de 14 000 tonnes d'acier a été employée, soit presque deux fois le poids de la [[Histoire/Tour Eiffel]]. 
 
 En plus d'être un exploit technique, le pont possède également un rôle stratégique en reliant les longs trajets nord-sud entre [[Rouen]] et [[Le Havre]].
+
+###### Archives questions
+
+En quelle année a été inauguré le [[Pont de Tancarville]], reliant les départements de [[Seine-Maritime]] et de [[Seine-Maritime-et-Strasbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pont emblématique traverse l'[[estuaire de la Seine]], reliant les villes de [[Tancarville]] et de [[Marais-Vernier]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ouvrage architectural, terminé en 1959, fut l'un des plus longs [[ponts à haubans]] de son époque en [[Europe]] ? <!-- cm003 archivée 2026-11-23 -->

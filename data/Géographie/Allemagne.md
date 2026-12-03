@@ -24,8 +24,6 @@ culture_g_justification: "Puissance européenne centrale dont l’histoire, la p
 
 Depuis une dizaine d'années, dans quel grand pays européen, partageant une frontière avec la France, dispense-t-on des cours de bonheur ?
 
-En 2013, dans quel championnat un but de [[Stefan Kiessling]] inscrit de la tête fut-il validé alors que le ballon était entré par un trou dans le petit filet ?
-
 Quel pays a été le premier à utiliser [[l'horloge à coucou]], invention attribuée à [[Franz Ketterer]] au début du XVIIIe siècle ?
 
 Quel pays a achevé en 1880 la construction de sa célèbre [[Cathédrale de Cologne]], commencée en 1248 et restant le bâtiment le plus haut du monde jusqu'en 1884 ?
@@ -41,3 +39,7 @@ Au sud, les impressionnantes montagnes des [[Alpes]] forment une barrière natur
 Une particularité étonnante de [[l'Allemagne]] est qu'elle possède le plus grand lac souterrain d'Europe, le [[lac de Wurtemberg]], découvert officiellement en 1969, une information souvent méconnue du grand public.
 
 En 2015, [[l'Allemagne]] comptait 80,97 millions d'habitants, en faisant le pays le plus peuplé de l'Union Européenne à cette époque.
+
+###### Archives questions
+
+En 2013, dans quel championnat un but de [[Stefan Kiessling]] inscrit de la tête fut-il validé alors que le ballon était entré par un trou dans le petit filet ? <!-- cm003 archivée 2026-11-23 -->

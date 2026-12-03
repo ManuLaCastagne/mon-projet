@@ -22,11 +22,7 @@ culture_g_justification: "Mot allemand désignant le lièvre, dont l’intérêt
 
 ###### Questions
 
-Quel mot en allemand désigne le lièvre, un animal connu pour sa vitesse et représenté dans plusieurs contes des [[Frères Grimm]] ?
-
-Quel surnom, signifiant "lièvre" en allemand, était donné au célèbre compositeur de musique classique [[Johannes Brahms]] par ses amis proches ?
-
-Quel animal est au centre de la fable "La tortue et le lièvre", connue sous le nom de "Der Hase und die Schildkröte" en allemand, publiée dans la collection des [[Fables de La Fontaine]] au XVIIe siècle ?
+Comment appelle-t-on la femelle du lièvre ?
 
 ###### Description
 
@@ -37,3 +33,11 @@ Malgré sa perception souvent associée à des paysages ruraux calmes, le [[Hase
 Un fait étonnant est que le [[Hase]] a évolué pour être actif principalement à l'aube et au crépuscule, un comportement appelé "crépusculaire", qui l'aide à éviter les prédateurs. 
 
 En 2007, lors d'une étude en [[Allemagne]], il a été observé que la population de lièvres sauvages avait diminué d'environ 30 % en raison des changements dans les pratiques agricoles.
+
+###### Archives questions
+
+Quel animal est au centre de la fable "La tortue et le lièvre", connue sous le nom de "Der Hase und die Schildkröte" en allemand, publiée dans la collection des [[Fables de La Fontaine]] au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mot en allemand désigne le lièvre, un animal connu pour sa vitesse et représenté dans plusieurs contes des [[Frères Grimm]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel surnom, signifiant "lièvre" en allemand, était donné au célèbre compositeur de musique classique [[Johannes Brahms]] par ses amis proches ? <!-- cm003 archivée 2026-11-23 -->

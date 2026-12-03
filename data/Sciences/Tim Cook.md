@@ -27,11 +27,9 @@ culture_g_justification: "Dirigeant mondialement identifiable grâce à Apple et
 
 ###### Questions
 
-En quelle année [[Tim Cook]] est-il devenu officiellement le PDG d'[[Apple]] ? 
+Quel dirigeant a succédé à Steve Jobs à la tête d'[[Apple]] en août 2011 ?
 
 Quel PDG ouvertement gay d'une grande entreprise technologique a fait son coming out public en 2014 ? 
-
-Qui a succédé à [[Steve Jobs]] en tant que PDG d'[[Apple]] après la démission de ce dernier en 2011 ?
 
 ###### Description
 
@@ -42,3 +40,9 @@ Il est surtout connu pour être le directeur général d'[[Apple]] depuis 2011, 
 Fait étonnant, en 2014, [[Tim Cook]] est devenu le premier PDG d'une grande entreprise du classement Fortune 500 à déclarer publiquement son homosexualité, affirmant qu'il était fier d'être gay et espérant que cela pourrait inspirer d'autres personnes. 
 
 Avant de rejoindre [[Apple]] en 1998, [[Cook]] a travaillé pour [[Compaq]] en tant que vice-président chargé des matériaux d'entreprise, et pour [[IBM]] pendant 12 ans, où il a gravi les échelons jusqu'à devenir directeur de la distribution nord-américaine.
+
+###### Archives questions
+
+En quelle année [[Tim Cook]] est-il devenu officiellement le PDG d'[[Apple]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a succédé à [[Steve Jobs]] en tant que PDG d'[[Apple]] après la démission de ce dernier en 2011 ? <!-- cm003 archivée 2026-11-23 -->

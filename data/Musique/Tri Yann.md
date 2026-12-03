@@ -6,7 +6,8 @@ tags:
   - XXe_siècle
 date:
   - 1970/05/27
-debut: 1970
+debut: 1969
+debut_archive_cm030: 1970
 fin: 
 indice_1 : 
   - Quimper

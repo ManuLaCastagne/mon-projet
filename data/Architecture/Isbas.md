@@ -30,11 +30,7 @@ culture_g_justification: "L’isba est un élément culturel russe identifiable,
 
 ###### Questions
 
-Quelle est la structure traditionnelle en bois utilisée dans la construction rurale russe, souvent associée aux maisons des fermiers, et qui a été décrite dans des écrits dès le [[XVIIIe siècle]] sous la forme d'une petite maison en rondins appelée [[Isbas]] ?
-
-Quel mot désigne les habitations en rondins typiques de la Russie, qui ont inspiré des styles architecturaux dans [[Sibérie]] et répertoriées par les ethnographes dès les années 1700 sous le nom d'[[Isbas]] ?
-
-Quel est le terme utilisé pour décrire les maisons rurales faites principalement de bois et construites sans utiliser de clous dans certaines régions de l'[[Europe de l'Est]], connues depuis le [[XVIIe siècle]] comme [[Isbas]] ?
+Comment appelle-t-on la maison traditionnelle en bois des paysans russes ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Souvent associées à des populations rurales, les [[Isbas]] sont construites sa
 Un fait étonnant est que l'[[Isba]] la plus longue du monde, construite en 2011 à [[Kostroma]], mesure plus de 120 mètres de long, ce qui peut surprendre par rapport à leurs tailles généralement modestes. 
 
 Un exemple célèbre d'illustration de ces maisons est retrouvé dans les contes populaires russes comme ceux de [[Baba Yaga]], où l'[[Isba]] est souvent montée sur des pattes de poulet.
+
+###### Archives questions
+
+Quelle est la structure traditionnelle en bois utilisée dans la construction rurale russe, souvent associée aux maisons des fermiers, et qui a été décrite dans des écrits dès le [[XVIIIe siècle]] sous la forme d'une petite maison en rondins appelée [[Isbas]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mot désigne les habitations en rondins typiques de la Russie, qui ont inspiré des styles architecturaux dans [[Sibérie]] et répertoriées par les ethnographes dès les années 1700 sous le nom d'[[Isbas]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le terme utilisé pour décrire les maisons rurales faites principalement de bois et construites sans utiliser de clous dans certaines régions de l'[[Europe de l'Est]], connues depuis le [[XVIIe siècle]] comme [[Isbas]] ? <!-- cm003 archivée 2026-11-23 -->

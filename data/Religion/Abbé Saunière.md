@@ -27,11 +27,9 @@ culture_g_justification: "L'abbé Saunière est surtout un personnage régional 
 
 ###### Questions
 
-Dans quel village français de [[Rennes-le-Château]], l'[[Abbé Saunière]] a-t-il exercé son ministère au début du XXe siècle ?  
+Quel curé de Rennes-le-Château, mort en 1917, est associé à la légende d'un trésor caché ?
 
-Quel personnage historique, connu pour son implication dans des mystères religieux et pour avoir accumulé une grande fortune inexpliquée, est l'[[Abbé Saunière]] ?  
-
-Quel prêtre français controversé, impliqué dans des achats de terrains extravagants entre 1885 et 1917, est surtout connu sous le nom de l'[[Abbé Saunière]] ?
+Quel curé de Rennes-le-Château, dans l'Aude, a fait l'objet d'une enquête de sa hiérarchie pour trafic de messes ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Cet abbé est particulièrement célèbre pour avoir été curé de la petite co
 L'un des faits les plus étonnants le concernant est qu'entre 1896 et 1911, l'abbé aurait dépensé environ 660 000 francs, une somme colossale pour l'époque, sans qu'on sache vraiment d'où elle provenait. 
 
 Sa mort en 1917 n'a pas résolu les énigmes entourant sa fortune, contribuant à un intérêt persistant pour sa vie et ses actions, qui font encore aujourd'hui le sujet de diverses théories et spéculations.
+
+###### Archives questions
+
+Dans quel village français de [[Rennes-le-Château]], l'[[Abbé Saunière]] a-t-il exercé son ministère au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage historique, connu pour son implication dans des mystères religieux et pour avoir accumulé une grande fortune inexpliquée, est l'[[Abbé Saunière]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel prêtre français controversé, impliqué dans des achats de terrains extravagants entre 1885 et 1917, est surtout connu sous le nom de l'[[Abbé Saunière]] ? <!-- cm003 remplacée 2026-11-23 -->

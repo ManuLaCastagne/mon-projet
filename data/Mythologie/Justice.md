@@ -24,10 +24,14 @@ culture_g_justification: "Justitia est surtout utile pour reconnaître l’allé
 
 ###### Questions
 
-Quel déesse romaine, dont l'attribut est une balance, est identifiée à la Thémis des Grecs ? <!-- score: 6 -->
-
-Quel est le nom de la divinité romaine associée à la notion de [[Justice]] et d'équilibre, représentée souvent avec une balance et une épée ? <!-- score: 4 -->
+Quelle déesse romaine, identifiée à la Thémis des Grecs, a pour attribut la balance ?
 
 ###### Description
 
 Depuis la [[mythologie romaine]], d'une portée symbolique, la déesse [[Justitia]] figure toujours dans les représentations modernes des palais de justice du monde entier.
+
+###### Archives questions
+
+Quel est le nom de la divinité romaine associée à la notion de [[Justice]] et d'équilibre, représentée souvent avec une balance et une épée ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel déesse romaine, dont l'attribut est une balance, est identifiée à la Thémis des Grecs ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -22,11 +22,9 @@ culture_g_justification: "Grand félin emblématique, exploitable en zoologie, a
 
 ###### Questions
 
-Quel animal est utilisé par [[William Blake]] dans son célèbre poème "Tyger, Tyger", écrit en 1794, qui parle de la férocité et de la majesté des grands félins ? <!-- score: 4 -->
+Quel grand félin, appelé aussi panthère, a une forme mélanique connue sous le nom de panthère noire ?
 
-Quel félin est considéré comme l'un des plus vieux du [[paleoart]] préhistorique, retrouvé sur des gravures datant d'environ [[30 000 ans]] dans les grottes de [[Chauvet]] en [[France]] ? <!-- score: 4 -->
-
-Quel animal peut réaliser le célèbre [[saut de léopard]], une technique de chasse consistant à bondir sur sa proie depuis une structure surélevée, souvent jusqu'à six mètres de distance ?
+Quel félin tacheté de rosettes hisse ses proies à la fourche d'un arbre pour les mettre hors de portée des autres prédateurs ?
 
 ###### Description
 
@@ -37,3 +35,11 @@ Une particularité fascinante du [[Léopard]] est sa capacité à traîner des p
 En 2016, l'Union Internationale pour la Conservation de la Nature ([[IUCN]]) a classé certaines sous-espèces de [[Léopard]] comme étant en danger, notamment le [[Léopard]] de l'[[Amour]], dont la population est estimée à moins de 100 individus. 
 
 Un fait surprenant à son égard est qu'un seul [[Léopard]] a été tenu responsable de la mort de plus de 125 personnes dans une série d'attaques près de [[Rudraprayag]] en [[Inde]] entre 1918 et 1926, un record de prédation humaine par un léopard.
+
+###### Archives questions
+
+Quel animal peut réaliser le célèbre [[saut de léopard]], une technique de chasse consistant à bondir sur sa proie depuis une structure surélevée, souvent jusqu'à six mètres de distance ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel félin est considéré comme l'un des plus vieux du [[paleoart]] préhistorique, retrouvé sur des gravures datant d'environ [[30 000 ans]] dans les grottes de [[Chauvet]] en [[France]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal est utilisé par [[William Blake]] dans son célèbre poème "Tyger, Tyger", écrit en 1794, qui parle de la férocité et de la majesté des grands félins ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

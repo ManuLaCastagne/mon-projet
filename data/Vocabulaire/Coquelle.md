@@ -20,12 +20,6 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom de famille de l'homme politique français ayant été maire de [[Tourcoing]] ?
-
-Quel acteur partage son nom avec l'ancienne activité artisanale de cuisson de céramique utilitaire en [[Normandie]] ?
-
-Quel est le nom de famille de [[Camille Coquelle]], avocat parisien et cofondateur de la Ligue de la région de [[Haute-Normandie]] ?
-
 ###### Description
 
 Le mot "Coquelle" réfère généralement à [[Florent Coquelle]], une figure reconnue dans le domaine vinicole français pour son expertise et son engagement envers la production de vins de qualité. 
@@ -35,3 +29,11 @@ Le mot "Coquelle" réfère généralement à [[Florent Coquelle]], une figure re
 Les vignobles de [[Coquelle & Fils]], situés en [[Bourgogne]], bénéficient d'un terroir exceptionnel qui contribue à la renommée de leurs cuvées spéciales. 
 
 Une anecdote populaire raconte que [[Florent Coquelle]] a remporté plusieurs concours internationaux, renforçant la réputation de la maison familiale sur la scène mondiale.
+
+###### Archives questions
+
+Quel est le nom de famille de [[Camille Coquelle]], avocat parisien et cofondateur de la Ligue de la région de [[Haute-Normandie]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le nom de famille de l'homme politique français ayant été maire de [[Tourcoing]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel acteur partage son nom avec l'ancienne activité artisanale de cuisson de céramique utilitaire en [[Normandie]] ? <!-- cm003 archivée 2026-11-23 -->

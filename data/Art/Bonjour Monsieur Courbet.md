@@ -7,7 +7,8 @@ tags:
   - QRDLL
 date:
   - 1819/06/10
-debut: 1819
+debut: 1854
+debut_archive_cm030: 1819
 fin: 
 indice_1 : 
   - L'Origine du Monde

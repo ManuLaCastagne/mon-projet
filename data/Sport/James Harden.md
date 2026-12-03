@@ -27,7 +27,7 @@ culture_g_justification: "Star contemporaine de la NBA, Harden revient par ses r
 
 ###### Questions
 
-Quel basketteur obtient le titre de [[Most Valuable Player]] de la [[NBA]] pour la saison 2017-2018 ?
+Quel basketteur américain, meilleur marqueur de la saison régulière, a été élu MVP de la NBA pour la saison 2017-2018 ?
 
 Quel joueur des [[Houston Rockets]] a été échangé aux [[Brooklyn Nets]] en janvier [[2021]] ?
 
@@ -42,3 +42,7 @@ Un fait peu connu à propos de [[James Harden]] est qu'il a enregistré un tripl
 Ce joueur est également célèbre pour sa barbe distincte, au point qu'en 2015, il a fait enregistrer sa barbe comme marque déposée aux [[États-Unis]].
 
 Sa carrière universitaire a débuté à [[Arizona State University]], où il a rapidement attiré l'attention par ses performances exceptionnelles avant de passer à la [[NBA]].
+
+###### Archives questions
+
+Quel basketteur obtient le titre de [[Most Valuable Player]] de la [[NBA]] pour la saison 2017-2018 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,11 +25,9 @@ indice_6 :
 
 ###### Questions
 
-Quelle version spéciale du [[Monopoly]], sortie en 2008, met en scène des villes du monde entier qui ont été votées par des internautes ?
+Quel jeu de société consiste à ruiner ses adversaires par des opérations immobilières ?
 
-Quel jeu de société de [[Hasbro]], lancé initialement en 1935, a été inspiré par un jeu conçu par [[Elizabeth Magie]] en 1903 ?
-
-Quel jeu de plateau populaire de négociation immobilière a vu naître sa première version électronique en 1982 avec l'édition "Monopoly Video Boardwalk" ?
+Quel jeu de société, édité aujourd'hui par [[Hasbro]], s'inspire du « Landlord's Game » conçu par [[Elizabeth Magie]] au début du XXe siècle ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Le plateau emblématique du jeu, avec ses rues et sa banque, est inspiré de la 
 Un fait étonnant concernant le [[Monopoly]] est qu'une partie a officiellement duré 70 jours consécutifs, établissant ainsi un record mondial dans les annales du jeu. 
 
 Depuis sa première production par la société [[Parker Brothers]], [[Monopoly]] est devenu un phénomène mondial, distribué dans plus de 103 pays et traduit en 37 langues.
+
+###### Archives questions
+
+Quelle version spéciale du [[Monopoly]], sortie en 2008, met en scène des villes du monde entier qui ont été votées par des internautes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel jeu de plateau populaire de négociation immobilière a vu naître sa première version électronique en 1982 avec l'édition "Monopoly Video Boardwalk" ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel jeu de société de [[Hasbro]], lancé initialement en 1935, a été inspiré par un jeu conçu par [[Elizabeth Magie]] en 1903 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,11 +25,7 @@ culture_g_justification: "La licorne est une créature universellement connue, a
 
 ###### Questions
 
-Quel animal mythique était représenté sur la légendaire [[Tapisserie de La Dame à la licorne]] réalisée vers 1500 ?
-
-Quel animal fantastique est mentionné dans la description du jardin des animaux du roi dans le roman satirique "[[Gargantua]]" de [[François Rabelais]] publié en 1534 ?
-
-Quel animal mythologique fut officiellement retiré du bestiaire biblique par le [[Pape Paul V]] en [[Anno Domini 1608]] ? <!-- score: 4 -->
+Quel animal légendaire à corne unique était décrit dans les bestiaires médiévaux comme attiré par l'odeur de la virginité ?
 
 ###### Description
 
@@ -40,3 +36,11 @@ Dans les récits antiques, notamment ceux de [[Ctésias]] vers 400 avant J.-C., 
 Un fait surprenant est que, selon une légende médiévale, seule une jeune fille vierge pouvait apprivoiser une [[licorne]], ajoutant une dimension mystique à leur description. 
 
 En 1984, une marionnette de licorne réalisée par le [[Muppet Show]] a été vendue aux enchères pour un prix record de 22 000 dollars, prouvant l'engouement constant pour ces créatures à travers les âges.
+
+###### Archives questions
+
+Quel animal mythique était représenté sur la légendaire [[Tapisserie de La Dame à la licorne]] réalisée vers 1500 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animal fantastique est mentionné dans la description du jardin des animaux du roi dans le roman satirique "[[Gargantua]]" de [[François Rabelais]] publié en 1534 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal mythologique fut officiellement retiré du bestiaire biblique par le [[Pape Paul V]] en [[Anno Domini 1608]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

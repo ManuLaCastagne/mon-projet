@@ -27,11 +27,11 @@ culture_g_justification: "Champion olympique et mondial dominant du VTT, mais su
 
 ###### Questions
 
-Dans quelle discipline sportive [[Julien Absalon]] a-t-il remporté une médaille d'or aux [[Jeux Olympiques de 2004]] à [[Athènes]] ?  
+Quel vététiste français a été champion olympique de cross-country en 2004 à [[Athènes]] puis en 2008 à [[Pékin]] ?
 
-Quel athlète français est devenu champion du monde de [[VTT cross-country]] en [[2004]] et [[2005]] ? <!-- score: 4 -->
+Quel coureur français a été champion du monde de VTT cross-country quatre années de suite, de 2004 à 2007 ?
 
-Quel célèbre cycliste a remporté la [[Coupe du Monde de VTT cross-country]] à 7 reprises entre [[2003]] et [[2016]] ?
+Quel spécialiste du VTT a gagné sept fois le classement général de la Coupe du monde de cross-country, entre 2003 et 2016 ?
 
 ###### Description
 
@@ -42,3 +42,11 @@ Il a remporté le titre de champion olympique deux fois de suite, en 2004 à [[A
 En dehors de ses succès olympiques, il détient également le record du plus grand nombre de victoires en Coupe du Monde de cross-country, avec un total impressionnant de 33 victoires.
 
 Fait étonnant et peu connu, [[Julien Absalon]] a également été nommé membre du Comité national olympique et sportif français en 2009, ce qui témoigne de son influence dans le monde du sport au-delà de ses performances cyclistes.
+
+###### Archives questions
+
+Dans quelle discipline sportive [[Julien Absalon]] a-t-il remporté une médaille d'or aux [[Jeux Olympiques de 2004]] à [[Athènes]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel athlète français est devenu champion du monde de [[VTT cross-country]] en [[2004]] et [[2005]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre cycliste a remporté la [[Coupe du Monde de VTT cross-country]] à 7 reprises entre [[2003]] et [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

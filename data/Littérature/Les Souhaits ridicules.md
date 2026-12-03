@@ -6,7 +6,8 @@ tags:
   - XVIIe
 date:
   - 1746/00/00
-debut: 1746
+debut: 1693
+debut_archive_cm030: 1746
 fin: 
 indice_1 : 
   - Conte de fées

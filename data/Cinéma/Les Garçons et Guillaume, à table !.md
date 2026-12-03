@@ -29,12 +29,18 @@ culture_g_justification: "Succès et film à César de Guillaume Gallienne, util
 
 ###### Questions
 
-Quel film français, sorti en 2013, est réalisé par [[Guillaume Gallienne]] et présente une autobiographie humoristique sur ses relations familiales et son identité de genre ?
+Quelle comédie autobiographique de 2013, adaptée de sa pièce, raconte le rapport d'un sociétaire de la Comédie-Française à sa mère ?
 
-Comment s'appelle le film qui a remporté le [[César du meilleur film]] en 2014, racontant l'histoire d'un garçon qui est souvent pris pour une fille par sa propre mère ?
-
-Quel long-métrage raconte les expériences d'un comédien qui a interprété à la fois sa propre mère et lui-même, tout en évoquant les attentes et les clichés familiaux ?
+Quel film a reçu le César du meilleur film en 2014 ?
 
 ###### Description
 
 [[Guillaume Gallienne]], membre de la [[Troupe de la Comédie-Française]], a créé un véritable bijou cinématographique avec "[[Les Garçons et Guillaume, à table !]]", sorti en 2013. Ce film, qui explore les thèmes de l'identité et des relations familiales, est en grande partie autobiographique et s'inspire du spectacle homonyme que [[Gallienne]] avait interprété sur scène en 2008. Couronné de succès, le film a remporté cinq [[Cinéma/César]] en 2014, dont celui du meilleur film et du meilleur acteur pour [[Guillaume Gallienne]] lui-même. Le rôle central de sa mère, qu'il joue également, met en lumière son talent exceptionnel pour incarner des personnages variés avec une profonde justesse et humour.
+
+###### Archives questions
+
+Quel film français, sorti en 2013, est réalisé par [[Guillaume Gallienne]] et présente une autobiographie humoristique sur ses relations familiales et son identité de genre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment s'appelle le film qui a remporté le [[César du meilleur film]] en 2014, racontant l'histoire d'un garçon qui est souvent pris pour une fille par sa propre mère ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long-métrage raconte les expériences d'un comédien qui a interprété à la fois sa propre mère et lui-même, tout en évoquant les attentes et les clichés familiaux ? <!-- cm003 archivée 2026-11-23 -->

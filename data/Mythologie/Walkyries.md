@@ -25,11 +25,9 @@ culture_g_justification: "Les Walkyries relient mythologie nordique, Odin, Valha
 
 ###### Questions
 
-Quel groupe mythologique conduit les âmes des guerriers morts au combat vers [[Valhalla]] selon la mythologie nordique ?
+Quelles divinités nordiques, au service d'Odin, conduisent les guerriers morts au combat jusqu'au [[Valhalla]] ?
 
-Quel est le nom de l'escadron féminin dans les légendes scandinaves qui décide du sort des batailles et choisit qui mourra et vivra ?
-
-Quels êtres féminins sont célèbres pour leur mention dans l'opéra de [[Richard Wagner]], créé en 1870, et qui inspirent le célèbre morceau "La Chevauchée des [[Walkyries]]" ? <!-- score: 8 -->
+Quelles divinités guerrières de la mythologie nordique donnent leur titre au deuxième opéra de la Tétralogie de [[Richard Wagner]] ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Parmi ces héroïnes, [[Brynhildr]] est l'une des plus célèbres, connue pour s
 Un fait étonnant sur les Walkyries est que certaines sources mentionnent qu'elles pouvaient traverser les cieux à cheval, causant les aurores boréales par le reflet de la lumière sur leurs armures étincelantes. 
 
 Par ailleurs, les premiers textes évoquant les Walkyries remontent à environ l'an 700 dans les anciens poèmes scandinaves, notamment dans les "Eddas".
+
+###### Archives questions
+
+Quels êtres féminins sont célèbres pour leur mention dans l'opéra de [[Richard Wagner]], créé en 1870, et qui inspirent le célèbre morceau "La Chevauchée des [[Walkyries]]" ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe mythologique conduit les âmes des guerriers morts au combat vers [[Valhalla]] selon la mythologie nordique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'escadron féminin dans les légendes scandinaves qui décide du sort des batailles et choisit qui mourra et vivra ? <!-- cm003 archivée 2026-11-23 -->

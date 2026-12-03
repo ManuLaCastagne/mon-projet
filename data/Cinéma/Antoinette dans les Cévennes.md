@@ -31,10 +31,12 @@ culture_g_justification: "Comédie française connue portée par Laure Calamy et
 
 Quel film est sorti en 2020 et met en scène une institutrice qui part à la recherche de son amant accompagné d'un âne dans les [[Cévennes]] ? 
 
-Dans quel film français [[Lauréat du Prix du Public]] au Festival de [[Deauville]] en 2020 retrouve-t-on l'actrice [[Laure Calamy]] dans le rôle principal ? 
-
-Dans quel long-métrage [[comédie-dramatique]] un animal, nommé [[Mentalist]], joue-t-il un rôle important auprès du personnage principal en quête d'amour ?
-
 ###### Description
 
 [[Antoinette dans les Cévennes]] est un film franco-belge sorti en 2020 et réalisé par [[Caroline Vignal]]. Le film met en scène [[Laure Calamy]], qui incarne le personnage d'Antoinette, une institutrice parisienne en quête d'amour et d'aventure, se lançant dans un périple mouvementé à travers les Cévennes. Accompagnée d’un âne nommé [[Mentalist]], elle parcourt les paysages majestueux inspirés du journal de [[Robert Louis Stevenson]], auteur du célèbre récit de voyage de 1879, "[[Voyage avec un âne dans les Cévennes]]". Lauréat du César de la meilleure actrice en 2021, [[Laure Calamy]] a été grandement saluée pour sa performance dans ce film mêlant humour et introspection.
+
+###### Archives questions
+
+Dans quel film français [[Lauréat du Prix du Public]] au Festival de [[Deauville]] en 2020 retrouve-t-on l'actrice [[Laure Calamy]] dans le rôle principal ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel long-métrage [[comédie-dramatique]] un animal, nommé [[Mentalist]], joue-t-il un rôle important auprès du personnage principal en quête d'amour ? <!-- cm003 archivée 2026-11-23 -->

@@ -26,11 +26,11 @@ culture_g_justification: "Pâris est une figure centrale de la guerre de Troie, 
 
 ###### Questions
 
-Quel prince troyen a reçu la tâche de désigner la plus belle déesse entre [[Héra]], [[Athéna]] et [[Aphrodite]] lors de l'événement connu comme le [[Jugement de Pâris]] en 1193 av. J.-C. ? <!-- score: 4 -->
+Quel prince troyen a dû désigner la plus belle déesse entre [[Héra]], [[Athéna]] et [[Aphrodite]] ?
 
-Quel personnage mythologique a enlevé [[Mythologie/Hélène]], déclenchant ainsi la [[guerre de Troie]], un événement majeur de la [[mythologie grecque]] daté entre 1194 et 1184 av. J.-C. ?
+Quel prince troyen a enlevé Hélène, déclenchant la [[guerre de Troie]] ?
 
-Quel fils du roi [[Priam]] a été abandonné sur le mont [[Ida]] et a survécu pour devenir un berger avant de jouer un rôle crucial dans la légende de la ville de [[Troie]] ?
+Quel fils du roi [[Priam]], abandonné à sa naissance sur le mont Ida, y fut élevé par des bergers ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Avant sa naissance, sa mère eut un cauchemar prophétique annonçant qu'il caus
 Un fait étonnant et peu connu est que Pâris avait pour frère un certain [[Hector]], un grand guerrier troyen, mais aussi [[Cassandra]], une prophétesse maudite dont les prédictions n’étaient jamais crues. 
 
 Selon certains récits, lors de son enfance, un concours fut organisé entre trois déesses – [[Héra]], [[Aphrodite]] et [[Athéna]] – pour déterminer qui d’entre elles était la plus belle, et c’est Pâris qui fut choisi pour en être le juge, ce qui marqua le début de son destin tragique.
+
+###### Archives questions
+
+Quel prince troyen a reçu la tâche de désigner la plus belle déesse entre [[Héra]], [[Athéna]] et [[Aphrodite]] lors de l'événement connu comme le [[Jugement de Pâris]] en 1193 av. J.-C. ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage mythologique a enlevé [[Mythologie/Hélène]], déclenchant ainsi la [[guerre de Troie]], un événement majeur de la [[mythologie grecque]] daté entre 1194 et 1184 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel fils du roi [[Priam]] a été abandonné sur le mont [[Ida]] et a survécu pour devenir un berger avant de jouer un rôle crucial dans la légende de la ville de [[Troie]] ? <!-- cm003 remplacée 2026-11-23 -->

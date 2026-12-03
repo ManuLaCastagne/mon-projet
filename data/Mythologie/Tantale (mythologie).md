@@ -25,11 +25,9 @@ culture_g_justification: "Tantale est une figure mythologique assez classique, s
 
 ###### Questions
 
-Comment se nomme le personnage de la [[mythologie grecque]] qui a été condamné à souffrir éternellement de la faim et de la soif, bien qu'entouré d'eau et de fruits, en raison de ses offenses envers les dieux ?
+Quel personnage grec fut condamné à une faim et une soif éternelles, l'eau et les fruits se dérobant dès qu'il voulait les atteindre ?
 
-Quel est le nom du roi de [[Lydie]] et père de [[Pélops]] qui a été jugé par [[Zeus]] pour avoir servi son fils comme repas aux dieux lors d'un banquet divin ? <!-- score: 4 -->
-
-Quelle figure mythologique est associée à l'expression "le supplice de [[Tantale (mythologie)]]", représentant une punition consistant à être confronté en permanence à un désir inassouvi ou inatteignable ?
+Quel roi de Lydie servit son fils [[Pélops]] en repas aux dieux pour éprouver leur divinité ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Selon certaines versions, [[Tantale (mythologie)]] était le roi de [[Sipylos]] 
 Un fait étonnant concernant [[Tantale (mythologie)]] est qu'il est l'une des seules figures mythologiques dont le supplice est à l'origine du mot "tantaliser", qui signifie provoquer un désir intense sans jamais permettre sa satisfaction. 
 
 Il aurait vécu autour du XIIIe siècle avant J.-C., une époque marquée par l'essor de la culture mycénienne, illustrant l'interaction entre mythologie et histoire ancienne.
+
+###### Archives questions
+
+Quelle figure mythologique est associée à l'expression "le supplice de [[Tantale (mythologie)]]", représentant une punition consistant à être confronté en permanence à un désir inassouvi ou inatteignable ? <!-- cm003 archivée 2026-11-23 -->
+
+Comment se nomme le personnage de la [[mythologie grecque]] qui a été condamné à souffrir éternellement de la faim et de la soif, bien qu'entouré d'eau et de fruits, en raison de ses offenses envers les dieux ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du roi de [[Lydie]] et père de [[Pélops]] qui a été jugé par [[Zeus]] pour avoir servi son fils comme repas aux dieux lors d'un banquet divin ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -22,9 +22,7 @@ culture_g_justification: "Oiseau très classique des quiz, associé à l’Antar
 
 ###### Questions
 
-Quel animal nommé "pingouin" en anglais est en réalité un [[manchot]], incapable de voler et vivant principalement dans l'hémisphère sud ?
-
-Quel animal peut se déplacer sur la glace à une vitesse impressionnante en glissant sur son ventre en plus de marcher maladroitement ?
+Quel oiseau marin inapte au vol, de l'hémisphère sud, est souvent appelé à tort « pingouin » ?
 
 Quel oiseau aquatique de l'Antarctique a été présenté dans le film documentaire de 2005, [[La Marche de l'empereur]] ? <!-- score: 6 -->
 
@@ -37,3 +35,9 @@ Ce remarquable oiseau, souvent confondu avec le [[Pingouin]], habite principalem
 Dans la culture populaire, le [[Manchot]] incarne souvent des valeurs de résistance et de solidarité, notamment popularisées par le film documentaire «[[La Marche de l'empereur]]». 
 
 Fait étonnant : contrairement aux croyances populaires, les [[Manchots]] ne peuvent pas voler, mais sont d'excellents nageurs avec une capacité à plonger à plus de 500 mètres de profondeur !
+
+###### Archives questions
+
+Quel animal nommé "pingouin" en anglais est en réalité un [[manchot]], incapable de voler et vivant principalement dans l'hémisphère sud ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animal peut se déplacer sur la glace à une vitesse impressionnante en glissant sur son ventre en plus de marcher maladroitement ? <!-- cm003 archivée 2026-11-23 -->

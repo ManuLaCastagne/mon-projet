@@ -27,8 +27,6 @@ culture_g_justification: "Acteur international surtout identifié à Hunger Game
 
 ###### Questions
 
-Qui joue aux côtés de [[Dwayne Johnson]] et incarne-t-il le personnage de [[Billy "The Kid" Timmons]] dans [[Empire State]] ? <!-- score: 5 -->
-
 Quel acteur australien, frère de [[Chris Hemsworth]], a auditionné en 2009 pour le rôle de [[Thor]] avant que ce dernier ne soit attribué à son frère ?
 
 Dans la saga [[Hunger Games]], qui interprète le rôle de [[Gale Hawthorne]], ami d'enfance de [[Katniss Everdeen]], depuis le premier film sorti en 2012 ?
@@ -41,3 +39,7 @@ Avant de devenir célèbre, il a débuté sa carrière dans des séries télévi
 Un fait étonnant est que [[Liam]] a failli être [[Thor]] dans l'univers cinématographique de [[Marvel]], rôle qui a finalement été attribué à son frère aîné, [[Chris Hemsworth]]. 
 
 En 2013, il s'est fiancé à la chanteuse [[Miley Cyrus]], avec qui il a eu une relation intermittente avant leur mariage en décembre 2018, suivi d'un divorce l'année suivante.
+
+###### Archives questions
+
+Qui joue aux côtés de [[Dwayne Johnson]] et incarne-t-il le personnage de [[Billy "The Kid" Timmons]] dans [[Empire State]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

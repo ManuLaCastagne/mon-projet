@@ -30,11 +30,9 @@ culture_g_justification: "La pyramide de Khéops est l’une des références le
 
 ###### Questions
 
-Quelle pyramide construite vers [[2584 av. J.-C.]] sous le règne de [[Khéops]], pharaon de la IVe dynastie, est considérée comme la plus grande des pyramides de [[Gizeh]] ?
+Quelle pyramide, la plus grande de Gizeh, est la seule des Sept Merveilles du monde antique à avoir survécu ?
 
-Quel édifice, souvent attribué à l'architecte présumé [[Hémiounou]], a été la plus haute construction humaine du monde pendant plus de 3800 ans ?
-
-Quelle œuvre monumentale de l'Antiquité est réputée pour avoir nécessité environ 23 ans pour sa construction, étant achevée autour de [[2561 av. J.-C.]] ?
+Quel monument, chef-d'œuvre de l'architecte Hémiounou sous la IVe dynastie, est resté pendant des millénaires la plus haute construction humaine ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Elle reste la plus grande des trois pyramides, atteignant 146,6 mètres à l'ori
 Un fait étonnant est que pendant près de 3 800 ans, la [[grande pyramide de Khéops]] a été la structure la plus haute du monde, jusqu'à ce que la [[Cathédrale de Lincoln]] la dépasse au XIVe siècle.
 
 Des recherches récentes suggèrent l'existence de chambres secrètes encore inexplorées, ce qui alimente les spéculations et l'intérêt des égyptologues du monde entier.
+
+###### Archives questions
+
+Quelle pyramide construite vers [[2584 av. J.-C.]] sous le règne de [[Khéops]], pharaon de la IVe dynastie, est considérée comme la plus grande des pyramides de [[Gizeh]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre monumentale de l'Antiquité est réputée pour avoir nécessité environ 23 ans pour sa construction, étant achevée autour de [[2561 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel édifice, souvent attribué à l'architecte présumé [[Hémiounou]], a été la plus haute construction humaine du monde pendant plus de 3800 ans ? <!-- cm003 remplacée 2026-11-23 -->

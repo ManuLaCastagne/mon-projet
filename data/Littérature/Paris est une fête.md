@@ -29,7 +29,7 @@ culture_g_justification: "Récit très connu d’Hemingway, utile pour la litté
 
 ###### Questions
 
-Quel est le titre original en anglais du livre autobiographique de [[Ernest Hemingway]], publié à titre posthume en 1964, relatant la vie de l'auteur à [[Paris]] dans les années 1920 ?
+Quel récit autobiographique d'[[Ernest Hemingway]] a été traduit en français par Marc Saporta et publié chez Gallimard en 1964 ?
 
 Dans quel ouvrage célèbre, publié pour la première fois en français en 1964, par l'écrivain américain [[Ernest Hemingway]], découvre-t-on des anecdotes sur la bohème littéraire du [[Quartier Latin]] à [[Paris]] ?
 
@@ -44,3 +44,7 @@ Ce livre capture la vie vibrante et bohème des artistes et écrivains dans le P
 Un fait étonnant peu connu est que le manuscrit original fut presque perdu dans une valise lors d'un voyage en train, avant d'être récupéré miraculeusement, conservant ainsi pour la postérité ces précieuses impressions parisiennes.
 
 Enfin, le titre original envisagé par [[Hemingway]] était "The Night Before", ce qui montre l’importance que l'auteur accordait aux moments précédant la fête, reflétant son style de vie à cette époque.
+
+###### Archives questions
+
+Quel est le titre original en anglais du livre autobiographique de [[Ernest Hemingway]], publié à titre posthume en 1964, relatant la vie de l'auteur à [[Paris]] dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->

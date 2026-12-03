@@ -29,9 +29,7 @@ culture_g_justification: "Blockbuster Marvel fréquemment interrogé à travers 
 
 Quel film de [[Marvel]] sorti en 2016 met en scène [[Benedict Cumberbatch]] dans le rôle d'un neurochirurgien qui découvre le monde des arts mystiques ?
 
-Quel personnage a été introduit dans l'[[Univers cinématographique Marvel]] par le film portant son nom et faisant partie de la [[Phase 3]] du MCU ?
-
-Dans quel film un accident de voiture change-t-il la vie du [[Dr Stephen Strange]], l'amenant à devenir le [[Sorcerer Supreme]] ?
+Quel film de Scott Derrickson, sorti en 2016, est le quatorzième de l'univers cinématographique Marvel ?
 
 ###### Description
 
@@ -42,3 +40,9 @@ Le personnage principal, [[Stephen Strange]], est interprété par l'acteur brit
 Un fait étonnant à propos de ce film est qu'il a utilisé des effets visuels tellement novateurs qu'ils ont valu au film une nomination pour l'[[Oscar des meilleurs effets visuels]] en 2017, témoignant de son expertise technique. 
 
 Pour les amateurs de culture générale, Doctor Strange a battu le record du film le plus rentable de l'histoire du cinéma centré sur un personnage magique dès sa première semaine d'exploitation en salles.
+
+###### Archives questions
+
+Dans quel film un accident de voiture change-t-il la vie du [[Dr Stephen Strange]], l'amenant à devenir le [[Sorcerer Supreme]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage a été introduit dans l'[[Univers cinématographique Marvel]] par le film portant son nom et faisant partie de la [[Phase 3]] du MCU ? <!-- cm003 remplacée 2026-11-23 -->

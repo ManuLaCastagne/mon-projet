@@ -27,11 +27,11 @@ culture_g_justification: "Couple emblématique de l’histoire des sciences, ouv
 
 ###### Questions
 
-En quelle année le couple de scientifiques [[Pierre et Marie Curie]] a-t-il reçu conjointement le prix Nobel de physique pour leurs recherches sur la radioactivité?
+Quels époux ont partagé avec Henri Becquerel le prix Nobel de physique de 1903 ?
 
 Quel couple a découvert les éléments [[polonium]] et [[radium]] en 1898, contribuant de manière significative à la chimie moderne?
 
-Qui a été enterré conjointement au [[Panthéon]] de Paris en 1995 pour leurs contributions extraordinaires aux sciences, devenant les premiers époux honorés ensemble dans ce monument?
+Quels époux scientifiques ont été transférés ensemble au [[Panthéon]] de Paris en 1995 ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Ils se rencontrent à Paris en 1894, avant de se marier en 1895, formant ainsi u
 Un fait étonnant et peu connu est que [[Marie Curie]] est la seule personne à avoir remporté deux prix Nobel dans deux disciplines scientifiques distinctes : physique en 1903 avec [[Pierre Curie]] et chimie en 1911. 
 
 En 1906, après le décès tragique de [[Pierre Curie]], [[Marie Curie]] devient la première femme à enseigner à l'[[Université de Paris]].
+
+###### Archives questions
+
+En quelle année le couple de scientifiques [[Pierre et Marie Curie]] a-t-il reçu conjointement le prix Nobel de physique pour leurs recherches sur la radioactivité? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été enterré conjointement au [[Panthéon]] de Paris en 1995 pour leurs contributions extraordinaires aux sciences, devenant les premiers époux honorés ensemble dans ce monument? <!-- cm003 remplacée 2026-11-23 -->

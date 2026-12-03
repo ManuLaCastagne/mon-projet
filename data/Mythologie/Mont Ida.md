@@ -26,11 +26,11 @@ culture_g_justification: "Le mont Ida intervient dans plusieurs récits grecs, m
 
 ###### Questions
 
-Quel lieu est connu pour être le site où [[Zeus]] a été caché et élevé par [[Amalthée]] dans la [[mythologie grecque]] ?
+Sur quel mont crétois [[Zeus]] aurait-il été élevé par la chèvre [[Amalthée]] ?
 
-Quel mont est célèbre pour être le lieu de naissance attribué à [[Paris]] avant d'être choisi pour décerner la pomme d'or à la plus belle déesse ?
+Sur quel mont de Troade Pâris rendit-il son jugement entre Héra, Athéna et Aphrodite ?
 
-Où se situe le légendaire [[Mont Ida]], souvent mentionné comme le cadre des décisions cruciales de la guerre de [[Troie]] ? <!-- score: 10 -->
+Quel mont de Crète, aujourd'hui appelé Psiloritis, est le plus haut sommet de l'île ?
 
 ###### Description
 
@@ -41,3 +41,11 @@ Sa hauteur culmine à 2 456 mètres, en faisant le point culminant de l'île de 
 Un fait étonnant peu connu est que le [[Mont Ida]] est également connu sous le nom de [[Psiloritis]], et il est reconnu pour avoir abrité des récits oraculaires, comme ceux attribués à la prophétesse antique [[Erythrée]], bien avant ceux de [[Delphes]].
 
 En 1981, la région du Mont Ida a été incluse dans le programme Man and the Biosphere (MAB) de l'UNESCO, en raison de sa biodiversité exceptionnelle et de son importance culturelle.
+
+###### Archives questions
+
+Où se situe le légendaire [[Mont Ida]], souvent mentionné comme le cadre des décisions cruciales de la guerre de [[Troie]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu est connu pour être le site où [[Zeus]] a été caché et élevé par [[Amalthée]] dans la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mont est célèbre pour être le lieu de naissance attribué à [[Paris]] avant d'être choisi pour décerner la pomme d'or à la plus belle déesse ? <!-- cm003 remplacée 2026-11-23 -->

@@ -30,11 +30,7 @@ culture_g_justification: "L’antichambre est un terme architectural courant mai
 
 ###### Questions
 
-Dans quel Palais de [[Versailles]], l'antichambre a-t-elle été utilisée comme salle de réception principale pour les courtisans entre 1684 et 1715 ?
-
-Quelle fonction symbolique l'antichambre de [[Marbre]] du Palais Royal à [[Paris]] avait-elle entre 1629 et 1697 pour souligner le statut et la puissance de ceux qui y accédaient ?
-
-Dans quel célèbre opéra de [[George Frideric Handel]] créé en 1735 l'action commence-t-elle dans une antichambre majestueuse d'un palais ancien ?
+Comment appelle-t-on la pièce d'attente qui précède une chambre ou un salon d'apparat ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Souvent richement décorée dans les palais des [[XVIIe]] et [[XVIIIe]] siècles
 Un fait étonnant est que certaines antichambres, comme celle du [[Palais de l'Élysée]], ont été utilisées pour les négociations secrètes lors des révolutions, comme en 1848, servant ainsi de témoins silencieux des bouleversements historiques. 
 
 En 1671, l'[[architecte Louis Le Vau]] a conçu l'antichambre du [[Château de Versailles]] qui est devenue l'une des plus célèbres, utilisée non seulement pour la simple attente mais aussi pour la tenue de conseils royaux, démontrant son importance multiple dans une époque marquée par l'étiquette stricte.
+
+###### Archives questions
+
+Dans quel Palais de [[Versailles]], l'antichambre a-t-elle été utilisée comme salle de réception principale pour les courtisans entre 1684 et 1715 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle fonction symbolique l'antichambre de [[Marbre]] du Palais Royal à [[Paris]] avait-elle entre 1629 et 1697 pour souligner le statut et la puissance de ceux qui y accédaient ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel célèbre opéra de [[George Frideric Handel]] créé en 1735 l'action commence-t-elle dans une antichambre majestueuse d'un palais ancien ? <!-- cm003 archivée 2026-11-23 -->

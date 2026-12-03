@@ -27,11 +27,11 @@ culture_g_justification: "Club dominant du volley féminin français, mais très
 
 ###### Questions
 
-En quelle année le club de volley-ball féminin [[RC Cannes]] a-t-il remporté son premier titre de champion de [[France]] en Ligue A féminine ?
+Quelle équipe azuréenne, présidée par Anny Courtade de 1992 à 2016, a remporté 20 championnats de France ?
 
 Quel club de volley-ball féminin a remporté le plus de titres de la Supercoupe de [[France]] depuis l'année 2008 ?
 
-Quel club a été sacré champion de la [[Ligue des champions]] féminine de volley-ball en 2003 et 2002 ? <!-- score: 6 -->
+Quelle formation française a remporté la Ligue des champions féminine de volley en 2002 et en 2003 ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Le club a connu une période de domination impressionnante dans le championnat d
 Une des figures emblématiques du [[RC Cannes]] est [[Victoria Ravva]], une joueuse géorgienne naturalisée française, qui a contribué de manière significative aux succès du club. 
 
 En 2002 et 2003, [[RC Cannes]] a triomphé au niveau européen en remportant la Ligue des champions de l'[[European Volleyball Confederation]] (CEV), un exploit majeur qui a ancré leur position parmi les grandes équipes de volleyball féminin en Europe.
+
+###### Archives questions
+
+En quelle année le club de volley-ball féminin [[RC Cannes]] a-t-il remporté son premier titre de champion de [[France]] en Ligue A féminine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel club a été sacré champion de la [[Ligue des champions]] féminine de volley-ball en 2003 et 2002 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

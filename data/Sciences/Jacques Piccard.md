@@ -27,12 +27,10 @@ culture_g_justification: "Jacques Piccard est un repère classique de l’explor
 
 ###### Questions
 
-En quelle année [[Jacques Piccard]] a-t-il atteint le fond de la fosse des Mariannes à bord du batiscaphe [[Trieste]] ?  
+Quel océanographe suisse, né à Bruxelles en 1922, est le fils de l'inventeur du ballon stratosphérique ?
   
-Quel scientifique d'origine suisse a conçu le sous-marin utilisé pour l'exploration océanique extrême en 1960, nommé [[Trieste]] ?  
+Quel océanaute suisse a atteint le fond de la fosse des Mariannes en 1960 à bord du bathyscaphe [[Trieste]] ?
   
-Qui est le fils du célèbre ingénieur [[Auguste Piccard]] ayant suivi ses traces pour explorer les profondeurs océaniques ?
-
 ###### Description
 
 [[Jacques Piccard]], né à [[Bruxelles]] en 1922, est un océanographe suisse renommé pour ses contributions à l'exploration sous-marine. 
@@ -42,3 +40,11 @@ Fils de [[Auguste Piccard]], il a continué l'héritage familial en réalisant d
 En 1960, il a établi un record mondial en atteignant les abysses de la fosse des Mariannes avec son batiscaphe, le [[Trieste]], atteignant une profondeur incroyable de 10 916 mètres. 
 
 Un fait peu connu est qu'il a aussi collaboré avec la NASA pour étudier l'océanographie en vue des missions lunaires.
+
+###### Archives questions
+
+En quelle année [[Jacques Piccard]] a-t-il atteint le fond de la fosse des Mariannes à bord du batiscaphe [[Trieste]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le fils du célèbre ingénieur [[Auguste Piccard]] ayant suivi ses traces pour explorer les profondeurs océaniques ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel scientifique d'origine suisse a conçu le sous-marin utilisé pour l'exploration océanique extrême en 1960, nommé [[Trieste]] ? <!-- cm003 remplacée 2026-11-23 -->

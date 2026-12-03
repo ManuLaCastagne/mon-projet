@@ -31,7 +31,7 @@ culture_g_justification: "Grande comédie populaire française liée aux Inconnu
 
 Quel film réalisé par [[Didier Bourdon]] et [[Bernard Campan]] a remporté le César du [[Meilleur Premier Film]] en 1996 ?
 
-Quel film mettant en scène le trio comique [[Télévision/Les Inconnus]] a été l'un des plus gros succès du cinéma français en 1995 avec près de 7 millions d'entrées ?
+Quel film est le premier long métrage écrit et réalisé par [[Télévision/Les Inconnus|Les Inconnus]] ?
 
 Dans quel film de 1995, les personnages de [[Didier]], [[Bernard]] et [[Pascal]] se découvrent frères suite à l'héritage inattendu de leur mère décédée ?
 
@@ -44,3 +44,7 @@ Le film raconte l'histoire de [[Didier]], [[Bernard]] et [[Pascal]], trois demi-
 Sorti le [[31 janvier 1995]], ce long-métrage a été un véritable succès au box-office français, attirant plus de 7 millions de spectateurs et remportant le [[César de la meilleure première œuvre]] en 1996. 
 
 Les aventures hilarantes de ce trio improbable ont marqué toute une génération et continuent d'être rediffusées régulièrement à la télévision.
+
+###### Archives questions
+
+Quel film mettant en scène le trio comique [[Télévision/Les Inconnus]] a été l'un des plus gros succès du cinéma français en 1995 avec près de 7 millions d'entrées ? <!-- cm003 remplacée 2026-11-23 -->

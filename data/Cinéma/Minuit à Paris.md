@@ -33,7 +33,7 @@ Quel film réalisé par [[Woody Allen]] en 2011 met en scène un scénariste am�
 
 Dans quel film voit-on le personnage interprété par [[Owen Wilson]] marcher dans les rues de Paris et être magiquement transporté dans les années 1920 à minuit ?
 
-Quel film a remporté l'Oscar de la meilleure idée originale en 2012, distinguant ainsi son approche unique du mélange de réalité et de fiction historique à Paris ?
+Quel film a reçu en 2012 l'Oscar du meilleur scénario original ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ L'intrigue suit [[Gil Pender]], interprété par [[Owen Wilson]], un scénariste
 À travers ses voyages dans le temps, [[Gil]] rencontre des figures emblématiques telles que [[Ernest Hemingway]], [[Francis Scott Fitzgerald]] et [[Gertrude Stein]], élargissant sa perspective artistique et personnelle. 
 
 Le film a été bien accueilli, remportant notamment l'[[Oscar du meilleur scénario original]] lors de la 84e cérémonie des Oscars en 2012.
+
+###### Archives questions
+
+Quel film a remporté l'Oscar de la meilleure idée originale en 2012, distinguant ainsi son approche unique du mélange de réalité et de fiction historique à Paris ? <!-- cm003 remplacée 2026-11-23 -->

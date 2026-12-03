@@ -30,11 +30,11 @@ culture_g_justification: "Pionnier majeur de l’Art nouveau, exploitable à tra
 
 ###### Questions
 
-Dans quelle ville belge, Victor Horta a-t-il conçu la [[Maison du Peuple]], un chef-d'œuvre de l'[[Art nouveau]], en 1899 ?
+Quel architecte belge, né à Gand en 1861, est l'un des principaux acteurs de l'Art nouveau en Belgique ?
 
-Quel architecte est à l'origine du [[Musée Horta]] à [[Bruxelles]], qui fut sa maison personnelle et son atelier, achevés en 1901 ?
+Quel architecte belge a fait de la ligne courbe en « coup de fouet » sa marque de fabrique ?
 
-Quel designer a influencé le développement du style [[Art nouveau]] en réalisant l'[[Hôtel Tassel]] dans la capitale belge en 1893 ?
+Quel architecte a réalisé à Bruxelles l'hôtel Tassel, en 1893, œuvre fondatrice de l'Art nouveau ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Né en 1861 à [[Gand]], il a révolutionné l'architecture au début du [[XXe s
 En 1893, il conçoit l'[[Hôtel Tassel]] à [[Bruxelles]], considéré comme le premier bâtiment Art nouveau au monde. 
 
 Fait surprenant, [[Victor Horta]] a également conçu une des serres royales de [[Laeken]], un ensemble de serres monumentales unique en son genre, un chef-d'œuvre souvent méconnu du grand public.
+
+###### Archives questions
+
+Dans quelle ville belge, Victor Horta a-t-il conçu la [[Maison du Peuple]], un chef-d'œuvre de l'[[Art nouveau]], en 1899 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel designer a influencé le développement du style [[Art nouveau]] en réalisant l'[[Hôtel Tassel]] dans la capitale belge en 1893 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel architecte est à l'origine du [[Musée Horta]] à [[Bruxelles]], qui fut sa maison personnelle et son atelier, achevés en 1901 ? <!-- cm003 remplacée 2026-11-23 -->

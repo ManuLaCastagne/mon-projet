@@ -27,14 +27,18 @@ culture_g_justification: "Jean-Michel Wilmotte est un architecte contemporain re
 
 ###### Questions
 
-En quelle année l'architecte [[Jean-Michel Wilmotte]] a-t-il obtenu son diplôme de l'École nationale supérieure des arts décoratifs de [[Paris]] ?
-
-Quel architecte français, né en 1948, a conçu la [[Bibliothèque nationale de France]] - site [[François-Mitterrand]] - à [[Paris]] en 1997, combinant modernité et fonctionnalité ?
-
-Quel célèbre architecte a été choisi pour rénover le prestigieux [[Musée d'Orsay]] à [[Paris]] en 2011, contribuant à revitaliser ce site culturel incontournable ?
+Quel architecte, urbaniste et designer français est né à Soissons en 1948 ?
 
 ###### Description
 
 L'architecte français [[Jean-Michel Wilmotte]], né en 1948 à [[Soissons]], est reconnu pour ses réalisations innovantes et éclectiques qui intègrent harmonieusement modernité et patrimoine. Diplômé de l'école [[Camondo]] à [[Paris]], il a fondé en 1975 l'agence [[Wilmotte & Associés]] qui se distingue par son approche pluridisciplinaire et son expertise à l'échelle internationale. 
 
 Un fait étonnant sur [[Wilmotte]] est qu'il a été intronisé en 2015 en tant que membre de l'[[Académie des Beaux-Arts]] dans la section d'architecture, un honneur exceptionnel pour un architecte toujours en activité. Parmi ses œuvres emblématiques, on trouve la réhabilitation du [[Louvre]] pour créer notamment la [[Galerie du Temps]], partie intégrante du musée du [[Louvre-Lens]], inauguré en 2012.
+
+###### Archives questions
+
+En quelle année l'architecte [[Jean-Michel Wilmotte]] a-t-il obtenu son diplôme de l'École nationale supérieure des arts décoratifs de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel architecte français, né en 1948, a conçu la [[Bibliothèque nationale de France]] - site [[François-Mitterrand]] - à [[Paris]] en 1997, combinant modernité et fonctionnalité ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre architecte a été choisi pour rénover le prestigieux [[Musée d'Orsay]] à [[Paris]] en 2011, contribuant à revitaliser ce site culturel incontournable ? <!-- cm003 archivée 2026-11-23 -->
