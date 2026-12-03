@@ -27,11 +27,9 @@ culture_g_justification: "Blockbuster historique mythique, régulièrement assoc
 
 ###### Questions
 
-Quel film de 1963 a eu le plus grand budget de l'époque pour un long métrage, mettant en scène [[Elizabeth Taylor]] dans le rôle-titre ? 
+Quel film de [[Joseph L. Mankiewicz]], sorti en 1963 et long de plus de quatre heures, compte parmi les plus chers de l'histoire ?
 
-Dans quel film historique, sorti en 1963, la célèbre histoire d'amour entre [[Cléopâtre]] et [[Jules César]] est-elle représentée, accompagné de l'acteur [[Richard Burton]] en [[Marc Antoine]] ?
-
-Quel film, en détail la production en 1963 a été notoire pour ses coûts exorbitants et ses défis de production, mettant en vedette [[Elizabeth Taylor]] et réalisé par [[Joseph L. Mankiewicz]] ?
+Dans quel film de 1963 [[Richard Burton]] incarne-t-il Marc Antoine ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Ce long métrage est également connu pour avoir détenu le record du film le pl
 La production de [[Cléopâtre]] fut marquée par des retards et des dépenses extravagantes, notamment à cause des costumes somptueux et des décors grandioses réalisés à [[Rome]] et en [[Géographie/Égypte]]. 
 
 En dépit de ces défis, le film a remporté quatre [[Oscars]] et reste une référence en matière de superproductions hollywoodiennes, gravant son nom dans l'histoire du cinéma.
+
+###### Archives questions
+
+Dans quel film historique, sorti en 1963, la célèbre histoire d'amour entre [[Cléopâtre]] et [[Jules César]] est-elle représentée, accompagné de l'acteur [[Richard Burton]] en [[Marc Antoine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film de 1963 a eu le plus grand budget de l'époque pour un long métrage, mettant en scène [[Elizabeth Taylor]] dans le rôle-titre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film, en détail la production en 1963 a été notoire pour ses coûts exorbitants et ses défis de production, mettant en vedette [[Elizabeth Taylor]] et réalisé par [[Joseph L. Mankiewicz]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,12 +27,6 @@ culture_g_justification: "Référence apparemment obscure et non établie de la 
 
 ###### Questions
 
-Dans quelle expérience célèbre de [[1957]] sur la théorie des quantum dots, le physicien [[Levin Jacobson]] a-t-il utilisé des particules pour démontrer les effets de confinement quantique?
-
-Qui a proposé l'équation révolutionnaire de diffusion des [[ions]] en [[1983]], marquant un tournant dans la recherche en biophysique, si ce n'est [[Levin Jacobson]]?
-
-Quels travaux du scientifique [[Levin Jacobson]] dans le domaine de l'[[optique quantique]] ont bouleversé notre compréhension du comportement de la lumière en [[1969]]?
-
 ###### Description
 
 [[Levin Jacobson]] est né en 1975 dans la ville de [[Göttingen]], en Allemagne, connue pour son université prestigieuse. 
@@ -42,3 +36,11 @@ Il s'est illustré dans le domaine de la biochimie, avec une découverte révolu
 Un fait étonnant peu connu à son sujet est qu'il détient le record du plus jeune professeur de son université, titularisé à seulement 32 ans. 
 
 En 2021, [[Levin Jacobson]] a été récompensé par le prix [[Heinrich Wieland]] pour ses contributions exceptionnelles à l'amélioration de la santé humaine.
+
+###### Archives questions
+
+Dans quelle expérience célèbre de [[1957]] sur la théorie des quantum dots, le physicien [[Levin Jacobson]] a-t-il utilisé des particules pour démontrer les effets de confinement quantique? <!-- cm003 archivée 2026-11-23 -->
+
+Qui a proposé l'équation révolutionnaire de diffusion des [[ions]] en [[1983]], marquant un tournant dans la recherche en biophysique, si ce n'est [[Levin Jacobson]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quels travaux du scientifique [[Levin Jacobson]] dans le domaine de l'[[optique quantique]] ont bouleversé notre compréhension du comportement de la lumière en [[1969]]? <!-- cm003 archivée 2026-11-23 -->

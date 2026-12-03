@@ -31,10 +31,14 @@ culture_g_justification: "Chef-d’œuvre du cinéma muet, très rentable pour l
 
 Quel film muet de [[Buster Keaton]], sorti en 1926, met en scène un ingénieur de locomotive impliqué dans une aventure spectaculaire durant la [[Guerre de Sécession]] ?
 
-Quel long métrage est souvent considéré comme l’un des chefs-d'œuvre du cinéma muet et met en scène un ingénieur tentant de récupérer sa locomotive volée, nommée [[La Générale]] ?
-
-Dans quel film co-réalisé par [[Clyde Bruckman]] et [[Buster Keaton]] l’humour burlesque est-il utilisé pour illustrer les péripéties d'un mécanicien dont la locomotive est au cœur de l’intrigue ?
+Quel film muet de 1926, coréalisé par [[Buster Keaton]] et [[Clyde Bruckman]], figurait dans la première sélection du National Film Registry en 1989 ?
 
 ###### Description
 
 [[Le Mécano de la Générale]] est un film muet américain réalisé par [[Buster Keaton]] et [[Clyde Bruckman]], sorti en 1926. Ce chef-d'œuvre du cinéma muet est souvent salué pour ses prouesses techniques et sa narration visuelle inventive. L'histoire se déroule durant la [[Guerre de Sécession]], où Keaton incarne [[Johnnie Gray]], un ingénieur ferroviaire prêt à tout pour récupérer sa locomotive volée, appelée "[[The General]]". Le film a été classé parmi les plus grands films de tous les temps par l'[[American Film Institute]] et continue d'être apprécié pour son habileté à mixer comédie et action.
+
+###### Archives questions
+
+Quel long métrage est souvent considéré comme l’un des chefs-d'œuvre du cinéma muet et met en scène un ingénieur tentant de récupérer sa locomotive volée, nommée [[La Générale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film co-réalisé par [[Clyde Bruckman]] et [[Buster Keaton]] l’humour burlesque est-il utilisé pour illustrer les péripéties d'un mécanicien dont la locomotive est au cœur de l’intrigue ? <!-- cm003 archivée 2026-11-23 -->

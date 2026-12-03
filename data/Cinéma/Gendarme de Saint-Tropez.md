@@ -31,10 +31,14 @@ culture_g_justification: "Classique populaire du cinéma comique français, fort
 
 Quel film sorti en 1964 a propulsé [[Louis de Funès]] au rang de star grâce à son rôle de [[gendarme]] dans une célèbre station balnéaire ? 
 
-Quel long métrage, réalisé par [[Jean Girault]], présente une scène culte où les personnages jouent de la [[musique]] avec des tapettes à mouche ? 
-
-Dans quel film retrouve-t-on le personnage iconique de [[Cruchot]], interprété avec brio par un acteur français de [[comédie]], vivant des aventures dans une ville côtière mythique de [[Provence-Alpes-Côte d'Azur]] ?
+Dans quel film de 1964 le maréchal des logis-chef Ludovic Cruchot est-il muté sur la Côte d'Azur ?
 
 ###### Description
 
 Le [[Gendarme de Saint-Tropez]] est un film comique français réalisé par [[Jean Girault]], sorti en 1964. Ce long-métrage met en vedette l'acteur légendaire [[Louis de Funès]] dans le rôle du gendarme [[Ludovic Cruchot]], qui devient rapidement emblématique dans l'univers cinématographique français. Le succès du film mène à une série de six films, se déroulant principalement dans le cadre pittoresque de [[Saint-Tropez]], une commune située dans le département du [[Var]]. Cette série marque une période dorée pour le cinéma comique français, se distinguant par ses scènes burlesques et ses personnages hauts en couleur.
+
+###### Archives questions
+
+Dans quel film retrouve-t-on le personnage iconique de [[Cruchot]], interprété avec brio par un acteur français de [[comédie]], vivant des aventures dans une ville côtière mythique de [[Provence-Alpes-Côte d'Azur]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage, réalisé par [[Jean Girault]], présente une scène culte où les personnages jouent de la [[musique]] avec des tapettes à mouche ? <!-- cm003 archivée 2026-11-23 -->

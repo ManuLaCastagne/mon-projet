@@ -27,11 +27,7 @@ culture_g_justification: "Chercheur important dans l’histoire de la contracept
 
 ###### Questions
 
-En quelle année, [[Gregory Pincus]] a-t-il co-développé la première [[pilule contraceptive]] orale pour le contrôle des naissances féminines ?
-
-Quel scientifique américain, nommé [[Gregory Pincus]], a mené des recherches pionnières dans les années 1950 qui ont conduit à la commercialisation de la [[pilule contraceptive]] en 1960 ?
-
-Quel chercheur, nommé [[Gregory Pincus]], est surtout connu pour son rôle clé dans la création de la [[pilule contraceptive]], après avoir rencontré [[Margaret Sanger]] en 1951 et entamé des recherches financées par [[Katharine McCormick]] ?
+Quel biologiste américain, né en 1903 à Woodbine, est le co-inventeur de la pilule contraceptive ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Il est surtout connu pour avoir co-développé la première pilule contraceptive
 Un fait étonnant est que [[Pincus]] a expérimenté avec le contrôle des naissances dès les années [[1930]], bien avant la première commercialisation de la pilule en [[1960]]. 
 
 Malgré la controverse initiale entourant ses recherches, son travail a eu un impact durable sur la société et le droit des femmes à contrôler leur fertilité.
+
+###### Archives questions
+
+En quelle année, [[Gregory Pincus]] a-t-il co-développé la première [[pilule contraceptive]] orale pour le contrôle des naissances féminines ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel scientifique américain, nommé [[Gregory Pincus]], a mené des recherches pionnières dans les années 1950 qui ont conduit à la commercialisation de la [[pilule contraceptive]] en 1960 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel chercheur, nommé [[Gregory Pincus]], est surtout connu pour son rôle clé dans la création de la [[pilule contraceptive]], après avoir rencontré [[Margaret Sanger]] en 1951 et entamé des recherches financées par [[Katharine McCormick]] ? <!-- cm003 archivée 2026-11-23 -->

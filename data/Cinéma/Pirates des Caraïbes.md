@@ -25,11 +25,9 @@ culture_g_justification: "Franchise mondiale incontournable, mobilisable par Dis
 
 ###### Questions
 
-Quel film de 2003 a révélé l'incroyable duo de [[Johnny Depp]] en [[Jack Sparrow]] et a relancé les films d'aventure pirates au cinéma ?
+Quel film de 2003, réalisé par [[Gore Verbinski]], révèle [[Johnny Depp]] dans le rôle de [[Jack Sparrow]] ?
 
-Dans quel film de [[Gore Verbinski]] sorti en 2003 peut-on suivre les péripéties d'une équipe à la recherche du légendaire [[Black Pearl]] ?
-
-Quel succès cinématographique de [[Disney]] sorti en 2003, inspiré d'une attraction de parc, a marqué le début d'une franchise centrée sur des aventures maritimes ?
+Quelle franchise de films Disney s'inspire d'une attraction des parcs Disney ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ La série est principalement reconnue pour ses personnages charismatiques, notam
 Un fait étonnant au sujet de [[Pirates des Caraïbes]] est que le tournage de "La Malédiction du [[Black Pearl]]" a nécessité la création d'une série de batailles navales complexes, ce qui a établi un record pour la plus grande utilisation de modèles réduits de bateaux à l'époque. 
 
 En 2006, le deuxième volet, "Le Secret du Coffre Maudit", est entré dans l'histoire du cinéma en devenant le film le plus rapide à atteindre 1 milliard de dollars de recettes, marquant un tournant pour les franchises de [[Disney]].
+
+###### Archives questions
+
+Quel film de 2003 a révélé l'incroyable duo de [[Johnny Depp]] en [[Jack Sparrow]] et a relancé les films d'aventure pirates au cinéma ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel succès cinématographique de [[Disney]] sorti en 2003, inspiré d'une attraction de parc, a marqué le début d'une franchise centrée sur des aventures maritimes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[Gore Verbinski]] sorti en 2003 peut-on suivre les péripéties d'une équipe à la recherche du légendaire [[Black Pearl]] ? <!-- cm003 archivée 2026-11-23 -->

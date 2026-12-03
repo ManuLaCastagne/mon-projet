@@ -29,11 +29,9 @@ culture_g_justification: "Détentrice du record de quatre Oscars de la meilleure
 
 ###### Questions
 
-Quelle actrice, détentrice du record du plus grand nombre de [[Oscar de la meilleure actrice]], a remporté quatre statuettes, dont la première en 1934 pour le film "[[Morning Glory]]" ?
+Quelle actrice a obtenu son premier Oscar en 1934 pour « Morning Glory » ?
 
-Quel membre de la famille Hepburn est célèbre pour avoir été nommée 12 fois pour l'Oscar tout au long de sa carrière, avec une première nomination en 1934 et une dernière en 1982 ?
-
-Quelle actrice ayant grandi dans une famille progressiste et féministe du [[Connecticut]] est devenue une icône du cinéma américain et lauréate de quatre Oscars pour ses rôles dans les films, dont "[[On Golden Pond]]" en 1982 ?
+Quelle actrice américaine, surnommée « Miss Kate », détient le record de quatre Oscars de la meilleure actrice ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Quelle actrice ayant grandi dans une famille progressiste et féministe du [[Con
 
 
 Sa collaboration avec le réalisateur [[George Cukor]] a donné naissance à plusieurs classiques, dont [[Sylvia Scarlett]] (1935) et [[Holiday]] (1938), démontrant sa capacité à exceller dans des rôles variés. Elle a également partagé l'écran avec [[Spencer Tracy]] dans neuf films, une collaboration fructueuse et légendaire débutée avec [[La Femme de l'année]] (1942), qui a marqué l'histoire du cinéma.
+
+###### Archives questions
+
+Quel membre de la famille Hepburn est célèbre pour avoir été nommée 12 fois pour l'Oscar tout au long de sa carrière, avec une première nomination en 1934 et une dernière en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle actrice ayant grandi dans une famille progressiste et féministe du [[Connecticut]] est devenue une icône du cinéma américain et lauréate de quatre Oscars pour ses rôles dans les films, dont "[[On Golden Pond]]" en 1982 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle actrice, détentrice du record du plus grand nombre de [[Oscar de la meilleure actrice]], a remporté quatre statuettes, dont la première en 1934 pour le film "[[Morning Glory]]" ? <!-- cm003 remplacée 2026-11-23 -->

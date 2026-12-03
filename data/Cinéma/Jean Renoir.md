@@ -25,11 +25,11 @@ culture_g_justification: "Auteur de La Grande Illusion et de La Règle du jeu, f
 
 ###### Questions
 
-Quel cinéaste français, fils du célèbre peintre [[Pierre-Auguste Renoir]], a réalisé en 1939 le film culte "[[La Règle du Jeu]]", souvent considéré comme l'un des meilleurs films de l'histoire du cinéma ? <!-- score: 5 -->
+Quel cinéaste français, fils d'un célèbre peintre impressionniste, a réalisé « La Règle du jeu » en 1939 ?
 
-Qui est le réalisateur du film de 1937 "[[La Grande Illusion]]", présenté comme l'un des premiers films à avoir été sélectionnés pour le [[Festival de Cannes]] en 1939, bien que l'événement ait été annulé en raison du déclenchement de la [[Seconde Guerre mondiale]] ?
+Quel réalisateur français a signé « La Grande Illusion » en 1937 ?
 
-Quel pionnier du cinéma, connu pour son approche humaniste, a quitté la France dans les années 1940 pour réaliser des films à [[Hollywood]] avant de revenir en France pour tourner "[[Le Fleuve]]" en 1951, un drame tourné en [[Technicolor]] sur les rives du [[Gange]] en [[Inde]] ?
+Quel cinéaste français, mort à Beverly Hills en 1979, a tourné à Hollywood dans les années 1940 ?
 
 ###### Description
 
@@ -40,3 +40,11 @@ Fils du célèbre peintre [[Pierre-Auguste Renoir]], [[Jean Renoir]] a réalisé
 Fait étonnant, il a été nommé aux [[Oscars]] en 1975 pour l'ensemble de sa carrière, un honneur rare pour un réalisateur européen à cette époque. 
 
 Il est décédé à [[Beverly Hills]] en 1979, montrant ainsi l'impact durable de son travail des deux côtés de l'Atlantique.
+
+###### Archives questions
+
+Quel cinéaste français, fils du célèbre peintre [[Pierre-Auguste Renoir]], a réalisé en 1939 le film culte "[[La Règle du Jeu]]", souvent considéré comme l'un des meilleurs films de l'histoire du cinéma ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pionnier du cinéma, connu pour son approche humaniste, a quitté la France dans les années 1940 pour réaliser des films à [[Hollywood]] avant de revenir en France pour tourner "[[Le Fleuve]]" en 1951, un drame tourné en [[Technicolor]] sur les rives du [[Gange]] en [[Inde]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le réalisateur du film de 1937 "[[La Grande Illusion]]", présenté comme l'un des premiers films à avoir été sélectionnés pour le [[Festival de Cannes]] en 1939, bien que l'événement ait été annulé en raison du déclenchement de la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
