@@ -29,11 +29,9 @@ culture_g_justification: "Personnage de bande dessinée mondialement célèbre, 
 
 ###### Questions
 
-Quel personnage créé par [[Jim Davis]] en 1978 aime les lasagnes et déteste les lundis dans la bande dessinée américaine ?
+Quel comic strip créé par [[Jim Davis]] en 1978 met en scène un chat amateur de lasagnes ?
 
-Quelle bande dessinée, lancée le [[19 juin 1978]], est connue pour avoir établi un record mondial en étant publiée dans plus de 2 580 journaux à travers le monde ?
-
-Quel célèbre chat de bande dessinée a gagné un [[Primetime Emmy Award]] pour l'un de ses films animés dérivés, diffusé pour la première fois en 1982 ?
+Quel comic strip, lancé le 19 juin 1978, détient le record du strip le plus diffusé au monde ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Le personnage principal, [[Garfield]], vit avec son propriétaire, [[Jon Arbuckl
 Fait étonnant, [[Garfield]] détient le record Guinness pour être la bande dessinée la plus largement syndiquée au monde, apparaissant dans 2 580 journaux et publications au début des années 2000. 
 
 En plus d'être simplement comique, la série explore des thèmes quotidiens tels que la gourmandise, la procrastination, et elle critique souvent la société de consommation moderne.
+
+###### Archives questions
+
+Quel personnage créé par [[Jim Davis]] en 1978 aime les lasagnes et déteste les lundis dans la bande dessinée américaine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle bande dessinée, lancée le [[19 juin 1978]], est connue pour avoir établi un record mondial en étant publiée dans plus de 2 580 journaux à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre chat de bande dessinée a gagné un [[Primetime Emmy Award]] pour l'un de ses films animés dérivés, diffusé pour la première fois en 1982 ? <!-- cm003 archivée 2026-11-23 -->

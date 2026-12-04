@@ -29,8 +29,6 @@ culture_g_justification: "Corpus fondamental de la philosophie occidentale, reli
 
 ###### Questions
 
-Quel ensemble d'œuvres philosophiques écrites entre [[-380]] et [[-360 avant J.-C.]], attribuées à [[Platon]], explore des concepts fondamentaux de la philosophie occidentale ?
-
 Quel recueil de textes, mettant principalement en scène [[Socrate]], a influencé des penseurs à travers les siècles par sa méthode dialectique et ses discussions sur la justice, la vertu et le gouvernement ? <!-- score: 4 -->
 
 Quel ouvrage littéraire, comportant des titres célèbres comme "Le [[Banquet]]" et "La [[République]]", utilise un format conversationnel pour transmettre des idées philosophiques complexes ?
@@ -44,3 +42,7 @@ Ces dialogues, comme le célèbre «[[Le Banquet]]» ou «[[La République]]», 
 Un fait étonnant est que l'un des dialogues de Platon, le «[[Timée]]», a été le dernier livre à être enseigné à l'école de [[Platon]] à [[Athènes]], l'[[Académie]], avant sa fermeture par l'empereur romain [[Justinien Ier]] en 529 ap. J.-C. 
 
 Les Dialogues ont durablement influencé la pensée occidentale et continuent d'être étudiés avec attention dans les programmes académiques du monde entier.
+
+###### Archives questions
+
+Quel ensemble d'œuvres philosophiques écrites entre [[-380]] et [[-360 avant J.-C.]], attribuées à [[Platon]], explore des concepts fondamentaux de la philosophie occidentale ? <!-- cm003 archivée 2026-11-23 -->

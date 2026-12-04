@@ -32,7 +32,7 @@ culture_g_justification: "Cycle majeur de Zola offrant de nombreuses entrées su
 
 Dans quelle série littéraire, écrite par [[Émile Zola]] entre 1871 et 1893, retrouve-t-on une enquête sociale de la société du [[Second Empire français]] à travers vingt romans interconnectés ? <!-- score: 6 -->
 
-Quelle œuvre monumentale, qui a commencé avec la publication de [[La Fortune des Rougon]] en 1871, se propose d'étudier les effets de l'hérédité et du milieu social sur une même famille ?
+Quel cycle romanesque porte le sous-titre « Histoire naturelle et sociale d'une famille sous le Second Empire » ?
 
 Comment s'appelle la saga littéraire, incluant des romans comme [[Germinal]] publié en 1885 et [[Nana]] en 1880, qui analyse la fresque sociale de l'époque à travers la descendance de deux familles ?
 
@@ -45,3 +45,7 @@ La saga commence avec le livre "La Fortune des [[Rougon]]" et se termine par "Le
 Un fait étonnant est que [[Zola]] a conçu son projet littéraire comme une étude naturaliste des conséquences héréditaires et environnementales sur cinq générations, un concept ambitieux et inédit pour l'époque.
 
 En 2021, [[Émile Zola]] et sa série ont marqué l'histoire grâce à la publication d'une carte interactive en ligne, permettant aux lecteurs d'explorer les lieux de l'action des [[Rougon-Macquart]], un exemple marquant de la fusion entre littérature classique et technologie moderne.
+
+###### Archives questions
+
+Quelle œuvre monumentale, qui a commencé avec la publication de [[La Fortune des Rougon]] en 1871, se propose d'étudier les effets de l'hérédité et du milieu social sur une même famille ? <!-- cm003 remplacée 2026-11-23 -->

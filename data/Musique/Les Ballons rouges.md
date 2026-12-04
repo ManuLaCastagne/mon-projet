@@ -24,11 +24,7 @@ culture_g_justification: "Chanson française connue des amateurs de Serge Lama, 
 
 ###### Questions
 
-En 1967, dans quelle chanson Serge Lama dit-il "Je n'ai jamais joué aux billes, quand j'étais gosse dans mon quartier"?
-
-Dans quelle chanson française publiée en 1967, l’interprète raconte une scène où des ballons symbolisent des rêves et des espoirs ?
-
-Quelle composition musicale enregistrée par [[Serge Lama]] en 1967 fait référence à des objets colorés flottant librement ? <!-- score: 4 -->
+Quelle chanson de 1967, écrite par [[Serge Lama]] sur une musique d'[[Yves Gilbert]], fut son premier succès ?
 
 ###### Description
 
@@ -39,3 +35,11 @@ L'une des chansons phares, également intitulée "Les Ballons rouges", évoque u
 Un fait étonnant à propos de cet album est qu'il a été certifié disque d'or en 1976, une reconnaissance qui a été rendue publique lors d'un événement où [[Serge Lama]] a, pour la première fois, été interviewé par [[Michel Drucker]] sur le plateau de l'émission de télévision à succès, [[Les Rendez-vous du Dimanche]].
 
 Malgré la sortie de nombreux albums après celui-ci, "Les Ballons rouges" est resté l'un des disques les plus vendus de [[Serge Lama]], avec des ventes qui ont dépassé 300 000 exemplaires trois ans après sa sortie initiale.
+
+###### Archives questions
+
+Dans quelle chanson française publiée en 1967, l’interprète raconte une scène où des ballons symbolisent des rêves et des espoirs ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1967, dans quelle chanson Serge Lama dit-il "Je n'ai jamais joué aux billes, quand j'étais gosse dans mon quartier"? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle composition musicale enregistrée par [[Serge Lama]] en 1967 fait référence à des objets colorés flottant librement ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

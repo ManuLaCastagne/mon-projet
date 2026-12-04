@@ -25,11 +25,14 @@ culture_g_justification: "Chanson connue surtout dans le répertoire de France G
 
 ###### Questions
 
-En quelle chanson de [[France Gall]], sortie en 1984, trouve-t-on une référence au célèbre peintre [[Paul Cézanne]]?
-
-Quel morceau écrit par [[Michel Berger]] en 1984 rend hommage à un artiste qui a influencé le mouvement postimpressionniste?
-
-Quelle chanson du célèbre album "[[Débranche]]" de [[France Gall]], sorti en 1984, mentionne l'acte de peindre par [[Cézanne]]?
+Quelle chanson de [[France Gall]], sur l'album « Débranche ! » de 1984, est consacrée au peintre de la montagne Sainte-Victoire ?
 
 ###### Description
 
+###### Archives questions
+
+En quelle chanson de [[France Gall]], sortie en 1984, trouve-t-on une référence au célèbre peintre [[Paul Cézanne]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson du célèbre album "[[Débranche]]" de [[France Gall]], sorti en 1984, mentionne l'acte de peindre par [[Cézanne]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quel morceau écrit par [[Michel Berger]] en 1984 rend hommage à un artiste qui a influencé le mouvement postimpressionniste? <!-- cm003 archivée 2026-11-23 -->

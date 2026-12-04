@@ -29,11 +29,7 @@ culture_g_justification: "Morale proverbiale extrêmement fréquente et immédia
 
 ###### Questions
 
-Quel [[moral]] célèbre se dégage de la fable « [[Le Lièvre et la Tortue]] » de [[Jean de La Fontaine]], publiée en 1668 ?
-
-Quelle expression résume le message central de la fable « [[Le Lièvre et la Tortue]] » dans le recueil de [[Fables de La Fontaine]] du [[XVIIe siècle]] ? <!-- score: 6 -->
-
-Dans quelle fable de [[La Fontaine]] trouve-t-on la leçon que la précipitation est inutile et qu'il vaut mieux partir avec un plan réfléchi, publiée pour la première fois en 1668 ?
+Quel vers ouvre la fable « [[Le Lièvre et la Tortue]] » de [[Jean de La Fontaine]], publiée en 1668 ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Publiée pour la première fois en 1668 dans le premier recueil des "Fables de L
 Un fait étonnant est que cet adage a transcendé les frontières littéraires, étant même adopté comme devise par des ateliers pédagogiques et des courses d’endurance organisées autour de [[Château-Thierry]], la ville de naissance de Jean de La Fontaine. 
 
 De manière surprenante, cette philosophie de patience et de prévoyance a inspiré des modèles de gestion dans le monde des affaires, illustrant que les leçons des fables dépassent souvent leur apparente simplicité.
+
+###### Archives questions
+
+Dans quelle fable de [[La Fontaine]] trouve-t-on la leçon que la précipitation est inutile et qu'il vaut mieux partir avec un plan réfléchi, publiée pour la première fois en 1668 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[moral]] célèbre se dégage de la fable « [[Le Lièvre et la Tortue]] » de [[Jean de La Fontaine]], publiée en 1668 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle expression résume le message central de la fable « [[Le Lièvre et la Tortue]] » dans le recueil de [[Fables de La Fontaine]] du [[XVIIe siècle]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
