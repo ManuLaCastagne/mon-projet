@@ -36,8 +36,6 @@ Dans quelle île tunisienne [[Ulysse]] aurait-il été accueilli par le peuple d
 
 Quel site a accueilli le tournage des scènes de [[Tatooine]] dans la saga cinématographique [[Star Wars]] en 1977 ?
 
-Quel est le nom de l'île où se tient chaque année le festival international de musique électronique connu sous le nom de [[Djerba Fest]] depuis 2014 ? <!-- score: 4 -->
-
 ###### Description
 
 [[Djerba la Douce]], une île située dans le golfe de Gabès en [[Tunisie]], est connue pour ses plages idylliques et son climat méditerranéen. 
@@ -47,3 +45,7 @@ Un fait étonnant à son sujet est qu'elle abrite la synagogue de [[La Ghriba]],
 [[Houmt Souk]], la capitale de Djerba, est célèbre pour ses souks animés et ses poteries traditionnelles, qui attirent de nombreux touristes chaque année. 
 
 Cette île est également un fascinant mélange de cultures, ayant été influencée par les [[Romains]], les [[Vandales]] et les [[Arabes]] à travers les siècles.
+
+###### Archives questions
+
+Quel est le nom de l'île où se tient chaque année le festival international de musique électronique connu sous le nom de [[Djerba Fest]] depuis 2014 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

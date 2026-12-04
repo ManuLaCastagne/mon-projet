@@ -27,8 +27,6 @@ culture_g_justification: "Star contemporaine de la NBA, Harden revient par ses r
 
 ###### Questions
 
-Quel basketteur américain, meilleur marqueur de la saison régulière, a été élu MVP de la NBA pour la saison 2017-2018 ?
-
 Quel joueur des [[Houston Rockets]] a été échangé aux [[Brooklyn Nets]] en janvier [[2021]] ?
 
 Quel athlète a joué pour [[Arizona State University]] avant d'être sélectionné en troisième position lors de la [[draft NBA]] en [[2009]] ?
@@ -46,3 +44,5 @@ Sa carrière universitaire a débuté à [[Arizona State University]], où il a 
 ###### Archives questions
 
 Quel basketteur obtient le titre de [[Most Valuable Player]] de la [[NBA]] pour la saison 2017-2018 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel basketteur américain, meilleur marqueur de la saison régulière, a été élu MVP de la NBA pour la saison 2017-2018 ? <!-- cm003 archivée 2026-11-23 -->

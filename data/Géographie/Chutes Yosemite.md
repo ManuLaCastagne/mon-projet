@@ -33,7 +33,6 @@ culture_g_justification: "Site naturel emblématique des États-Unis, régulièr
 
 ###### Questions
 
-Quelle cascade mythique, atteignant une hauteur totale impressionnante, a été observée pour la première fois par des explorateurs européens dans les années 1850, et est aujourd'hui l'une des attractions principales du [[Parc national de Yosemite]] ? <!-- score: 5 -->
 ###### Description
 
 Les [[Chutes Yosemite]], situées dans le [[Parc national de Yosemite]] en [[Géographie/Californie]], sont l'une des chutes d'eau les plus emblématiques du monde. 
@@ -43,3 +42,7 @@ Séparée en trois sections distinctes - la [[Lower Yosemite Fall]], la [[Middle
 Un fait étonnant à propos des [[Chutes Yosemite]] est que l'eau peut geler à mi-course en hiver, formant une structure glacée surnommée la "cone" qui peut atteindre plusieurs dizaines de mètres de haut. 
 
 Les chutes sont devenues une attraction touristique majeure depuis l'établissement du parc comme espace protégé en 1890 et continuent d'attirer des millions de visiteurs chaque année.
+
+###### Archives questions
+
+Quelle cascade mythique, atteignant une hauteur totale impressionnante, a été observée pour la première fois par des explorateurs européens dans les années 1850, et est aujourd'hui l'une des attractions principales du [[Parc national de Yosemite]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

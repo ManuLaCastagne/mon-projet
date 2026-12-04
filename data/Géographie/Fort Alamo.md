@@ -25,6 +25,8 @@ indice_6 :
 culture_g_score: 77
 culture_g_justification: "Site emblématique de la révolution texane, fréquent dans les quiz historiques et américains, malgré un nombre d’angles relativement limité."
 ---
+![Image de Fort Alamo](https://upload.wikimedia.org/wikipedia/commons/3/38/Mission_San_Antonio_aka_Alamo.jpg)
+
 ![[Carte_Fort Alamo.png]]
 
 ###### Questions

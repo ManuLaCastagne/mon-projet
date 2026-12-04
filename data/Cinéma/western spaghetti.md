@@ -23,7 +23,8 @@ indice_6 :
 culture_g_score: 80
 culture_g_justification: "Genre classique des quiz reliant cinéma italien, Sergio Leone, Clint Eastwood, musique et renouvellement du western."
 ---
-![Image de western spaghetti](https://upload.wikimedia.org/wikipedia/commons/1/1f/Spaghetti_western_catalan.PNG)
+![Image de western spaghetti](https://upload.wikimedia.org/wikipedia/commons/7/78/SERGIO_LEONE.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1f/Spaghetti_western_catalan.PNG -->
 
 ###### Questions
 

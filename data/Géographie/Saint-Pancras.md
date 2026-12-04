@@ -34,7 +34,7 @@ culture_g_justification: "Gare londonienne célèbre par son architecture et l�
 
 Quelle gare de Londres, célèbre pour son architecture gothique, a été inaugurée en 1868 et est connue pour accueillir des trains en provenance de plusieurs grandes villes européennes ?
 
-Quel édifice à [[Londres]] abrite l'hôtel [[St. Pancras Renaissance Hotel]], ouvert à l'origine en 1873, et est souvent considéré comme un chef-d'œuvre victorien ?
+Quelle gare londonienne, voisine de King's Cross, a pour hall principal le hall Barlow ?
 
 Quelle gare londonienne a été rouverte après une rénovation majeure en 2007 pour devenir le terminus du [[Tunnel sous la Manche]] côté britannique, transformant un lieu historique en une plaque tournante moderne ?
 
@@ -47,3 +47,7 @@ Elle abrite le plus grand espace fermé en fonte au monde au moment de son ouver
 Adjacente à [[King’s Cross]], elle forme avec cette dernière une des zones les plus cruciales pour le transport ferroviaire, reliant notamment le [[Royaume-Uni]] à l’[[Europe continentale]] via l’[[Eurostar]]. 
 
 Surprenamment, la gare est également connue pour avoir autrefois servi de distillerie illégale d’alcool pendant la [[Prohibition au Royaume-Uni]] dans les années 1920.
+
+###### Archives questions
+
+Quel édifice à [[Londres]] abrite l'hôtel [[St. Pancras Renaissance Hotel]], ouvert à l'origine en 1873, et est souvent considéré comme un chef-d'œuvre victorien ? <!-- cm003 remplacée 2026-11-23 -->

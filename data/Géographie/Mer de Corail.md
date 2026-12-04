@@ -36,8 +36,6 @@ Quel est le nom de la mer où a eu lieu la bataille navale entre les forces alli
 
 Quelle mer borde l'[[Australie]] au nord-est et abrite la célèbre [[Grande Barrière de Corail]], le plus grand système corallien du monde inscrit au patrimoine mondial de l'[[UNESCO]] depuis 1981 ?
 
-Quelle mer est située à l'est de la [[Papouasie-Nouvelle-Guinée]], à l'est des [[Îles Salomon]], et est connue pour ses riches écosystèmes marins et ses épreuves historiques durant la [[Seconde Guerre mondiale]] ?
-
 ###### Description
 
 La [[Mer de Corail]] est un vaste bassin maritime situé au nord-est de l'[[Australie]], traversé par le [[Tropique du Capricorne]], et est renommé pour ses récifs coralliens, dont la [[Grande Barrière de Corail]], qui est la plus grande structure vivante sur Terre avec une longueur dépassant 2 300 kilomètres.
@@ -47,3 +45,7 @@ En 1942, elle fut le théâtre de la bataille de la [[Mer de Corail]], une confr
 Un fait étonnant est qu'une île de cette mer, [[Willis Island]], servait de base de lancement pour des phares atmosphériques par la [[Bureau of Meteorology]] d'[[Australie]] dès 1921, constituant un point de surveillance météorologique clé dans cette région reculée.
 
 Enfin, au cœur de la Mer de Corail, le [[Portail de la Frégate]] est connu pour avoir accueilli le plus grand rassemblement de [[Frégates du Pacifique]] au monde, un événement impressionnant et unique pour les ornithologues.
+
+###### Archives questions
+
+Quelle mer est située à l'est de la [[Papouasie-Nouvelle-Guinée]], à l'est des [[Îles Salomon]], et est connue pour ses riches écosystèmes marins et ses épreuves historiques durant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

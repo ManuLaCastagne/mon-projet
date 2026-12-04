@@ -36,8 +36,6 @@ Dans quelle ville le [[Burj Khalifa]], haut de 828 mètres, a-t-il été inaugur
 
 Dans quel émirat se trouve la [[Palm Jumeirah]], archipel artificiel en forme de palmier gagné sur le [[golfe Persique]] ?
 
-Quelle ville des [[Émirats arabes unis]] a mis en service un métro automatique sans conducteur le 9 septembre [[2009]] ?
-
 ###### Description
 
 [[Dubaï]], située sur la côte sud-est du [[golfe Persique]], est la ville la plus peuplée des [[Émirats arabes unis]] et un important centre d'affaires du Moyen-Orient. 
@@ -55,3 +53,5 @@ Quelle ville des [[Émirats arabes unis]] a lancé en 2009 le [[Dubai Metro]], l
 Quelle ville a inauguré en 2010 le plus haut gratte-ciel du monde, le [[Burj Khalifa]], qui s'élève à 828 mètres ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle ville peut-on trouver le [[Palm Jumeirah]], un archipel artificiel en forme de palmier créé dans le [[golfe Persique]] et ouvert officiellement en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville des [[Émirats arabes unis]] a mis en service un métro automatique sans conducteur le 9 septembre [[2009]] ? <!-- cm003 archivée 2026-11-23 -->

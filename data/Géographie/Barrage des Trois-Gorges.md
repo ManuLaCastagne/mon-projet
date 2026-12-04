@@ -32,11 +32,7 @@ culture_g_justification: "Ouvrage mondialement connu permettant des questions d�
 ![[Carte_Barrage des Trois-Gorges.png]]
 ###### Questions
 
-Quel est le plus grand [[barrage hydroélectrique]] du monde situé en [[Chine]], dont la construction a commencé en 1994 et qui a été achevé en 2012 ?
-
-Quel immense ouvrage d'ingénierie, s'étendant sur plus de [[2 kilomètres]], a nécessité le déplacement de plus d'un million de personnes dans la province du [[Hubei]] sur le [[Yangtsé]] ?
-
-Quel édifice colossal, retenu par environ [[27 millions]] de mètres cubes de béton, produit une capacité hydroélectrique de [[22 500 MW]] ?
+Quel ouvrage sur le Yangzi Jiang, mis en service par étapes de 2003 à 2012, est la plus grande centrale hydroélectrique du monde ?
 
 ###### Description
 
@@ -47,3 +43,11 @@ Il se trouve près de la ville de [[Yichang]], dans la province de [[Hubei]], en
 Fait étonnant : lors de son remplissage, le réservoir du barrage a une capacité de 39,3 milliards de mètres cubes d'eau, ce qui a littéralement ralenti la rotation de la Terre de 0,06 microsecondes, un effet infime mais réel sur la durée de nos journées. 
 
 Son édifice colossal, long de 2 335 mètres et haut de 185 mètres, est visible depuis l'espace, témoignant de l'ampleur du projet et des ambitions de la Chine en matière de génie civil et de production énergétique.
+
+###### Archives questions
+
+Quel est le plus grand [[barrage hydroélectrique]] du monde situé en [[Chine]], dont la construction a commencé en 1994 et qui a été achevé en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel immense ouvrage d'ingénierie, s'étendant sur plus de [[2 kilomètres]], a nécessité le déplacement de plus d'un million de personnes dans la province du [[Hubei]] sur le [[Yangtsé]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel édifice colossal, retenu par environ [[27 millions]] de mètres cubes de béton, produit une capacité hydroélectrique de [[22 500 MW]] ? <!-- cm003 archivée 2026-11-23 -->
