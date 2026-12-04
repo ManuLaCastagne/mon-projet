@@ -31,7 +31,7 @@ culture_g_justification: "Grande voix de la soul et du R&B, rendue particulière
 
 Quel artiste a popularisé le hit "[[Lady Marmalade]]" en 1974 avec le groupe [[Labelle]] ?
 
-Quelle chanteuse a été nominée pour un [[Grammy Award]] en 1986 pour la chanson "[[Stir It Up]]", issue de la bande originale du film "[[Beverly Hills Cop]]" ?
+Quelle chanteuse a enregistré « [[Stir It Up]] » pour la bande originale du film « [[Le Flic de Beverly Hills]] » ?
 
 Qui a remporté en 1992 un [[Grammy Award]] dans la catégorie meilleure performance vocale R&B féminine pour son album "[[Burnin']]" ?
 
@@ -44,3 +44,7 @@ Elle est largement reconnue pour sa voix puissante et émotionnelle, et l'un de 
 Un fait étonnant sur [[Patti LaBelle]] est qu'en plus de son incroyable carrière musicale, elle a été l'une des premières chanteuses afro-américaines à posséder une ligne alimentaire à succès, "Patti's Good Life", qui a captivé le public en 1999 avec ses tartes « sweet potato pie » devenues si populaires qu'elles ont déclenché une frénésie d'achat lors des fêtes de fin d'année 2015. 
 
 Bien que ses contributions à la musique et à la télévision lui aient valu de nombreux prix, y compris des Grammy Awards, son impact va bien au-delà de la scène, en faisant d'elle une icône culturelle à part entière.
+
+###### Archives questions
+
+Quelle chanteuse a été nominée pour un [[Grammy Award]] en 1986 pour la chanson "[[Stir It Up]]", issue de la bande originale du film "[[Beverly Hills Cop]]" ? <!-- cm003 remplacée 2026-11-23 -->

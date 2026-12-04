@@ -32,12 +32,16 @@ culture_g_justification: "Capitale d’un pays d’Amérique centrale, liée à 
 ![[Carte_San Salvador.png]]
 ###### Questions
 
-Quel est le nom de la capitale actuelle du [[Salvador]], fondée en 1525 par [[Pedro de Alvarado]], un conquistador espagnol ?
-
-En 1986, quelle ville a été gravement touchée par un séisme de magnitude 5,7, causant d'importantes destructions et des pertes humaines significatives ?
-
-Quelle ville a été le théâtre de plusieurs événements historiques marquants, notamment la signature des [[accords de paix de Chapultepec]] en 1992, mettant fin à la guerre civile du pays ?
+Quelle ville est la capitale du plus petit pays d'Amérique centrale ?
 
 ###### Description
 
 [[San Salvador]] est la capitale et la plus grande ville d'[[El Salvador]], située dans le département de [[San Salvador]]. Fondée en 1525 par le conquistador espagnol [[Gonzalo de Alvarado]], elle a été déplacée en 1528 à son emplacement actuel pour échapper aux inondations. San Salvador a également été le témoin de guerres civiles, notamment durant la période turbulente des [[années 1980]]. En 1986, un séisme majeur a frappé la ville, causant de lourds dégâts et marquant profondément son histoire et son développement urbain.
+
+###### Archives questions
+
+Quel est le nom de la capitale actuelle du [[Salvador]], fondée en 1525 par [[Pedro de Alvarado]], un conquistador espagnol ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville a été le théâtre de plusieurs événements historiques marquants, notamment la signature des [[accords de paix de Chapultepec]] en 1992, mettant fin à la guerre civile du pays ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1986, quelle ville a été gravement touchée par un séisme de magnitude 5,7, causant d'importantes destructions et des pertes humaines significatives ? <!-- cm003 archivée 2026-11-23 -->

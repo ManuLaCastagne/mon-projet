@@ -32,11 +32,9 @@ culture_g_justification: "Pays insulaire remarquable par sa diversité linguisti
 ![[Carte_Papouasie-Nouvelle-Guinée.png]]
 ###### Questions
 
-Quel pays est connu pour abriter l'une des plus grandes diversités linguistiques au monde, avec plus de [[841 langues]] distinctes recensées en 2021 ?
-
 Dans quel pays se trouve la moitié orientale de l'île de [[Nouvelle-Guinée]], une région partagée avec l'[[Indonésie]], et connu pour sa topographie montagneuse et son incroyable biodiversité ?
 
-Quel pays a obtenu son indépendance de l'[[Australie]] en 1975 et compte parmi les nations les plus enclavées et les moins explorées du monde ?
+Quel pays d'Océanie, dont la capitale est Port Moresby, a obtenu son indépendance de l'Australie en 1975 ?
 
 ###### Description
 
@@ -47,3 +45,9 @@ Elle est connue pour sa diversité linguistique étonnante, abritant environ 841
 Fait étonnant, en 1953, la découverte de la vallée de [[Baliem]], cachée dans la région montagneuse de [[Western Highlands]], a révélé l'existence d'une population autochtone vivant dans un isolement complet du monde extérieur. 
 
 Le pays a obtenu son indépendance de l'[[Australie]] en 1975, devenant ainsi une république au sein du [[Commonwealth]].
+
+###### Archives questions
+
+Quel pays est connu pour abriter l'une des plus grandes diversités linguistiques au monde, avec plus de [[841 langues]] distinctes recensées en 2021 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel pays a obtenu son indépendance de l'[[Australie]] en 1975 et compte parmi les nations les plus enclavées et les moins explorées du monde ? <!-- cm003 remplacée 2026-11-23 -->

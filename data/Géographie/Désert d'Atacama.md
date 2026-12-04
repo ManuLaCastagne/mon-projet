@@ -32,9 +32,7 @@ culture_g_justification: Désert emblématique, l’Atacama revient pour son ari
 
 Quel est le [[désert]] sur [[Terre]] qui reçoit presque aucune précipitation et est connu pour avoir des régions ayant passé plus de 400 ans sans pluie significative ?
 
-Quel [[désert]] en [[Amérique du Sud]] est considéré comme l'un des plus anciens du monde, étant en aridité extrême depuis au moins 15 millions d'années ?
-
-En 2003, quel endroit a été désigné par l'un des [[rover martien]] de la [[NASA]] comme le lieu sur [[Terre]] dont les conditions environnementales se rapprochent le plus de celles de [[Mars]] ?
+Quelle région hyperaride s'étend entre l'océan Pacifique et les Andes, dans le nord du Chili ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Bien que les précipitations annuelles n'y dépassent généralement pas 1 milli
 Ce vaste étendue désertique s'étend sur environ 105 000 kilomètres carrés, bordée par l'océan [[Pacifique]] à l'ouest et la [[Cordillère des Andes]] à l'est. 
 
 En 2015, un phénomène météorologique inhabituel a amené une pluie significative, transformant temporairement certaines parties de l'Atacama en un tapis coloré de fleurs, événement rare qui n'avait pas été observé à une telle échelle depuis 18 ans.
+
+###### Archives questions
+
+Quel [[désert]] en [[Amérique du Sud]] est considéré comme l'un des plus anciens du monde, étant en aridité extrême depuis au moins 15 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2003, quel endroit a été désigné par l'un des [[rover martien]] de la [[NASA]] comme le lieu sur [[Terre]] dont les conditions environnementales se rapprochent le plus de celles de [[Mars]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -29,11 +29,7 @@ culture_g_justification: "Anna Chedid, connue sous le nom de Nach, reste une art
 
 ###### Questions
 
-Quel est le vrai nom de l'artiste connue sous le nom de [[Nach]], membre de la célèbre famille musicale [[Chedid]] ?
-
-Quelle chanteuse a sorti en 2015 l'album intitulé "[[L'Aventure]]" sous le pseudonyme de [[Nach]] ?
-
-Qui a collaboré avec [[Matthieu Chedid]] pour l'album "[[Les Saisons de Passage]]" en 2010, avant de devenir l'une des figures majeures de la nouvelle scène française ?
+Quel est le nom civil de la chanteuse [[Nach]], sœur cadette du guitariste et chanteur surnommé « -M- » ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ En 2015, elle a sorti son premier album solo, intitulé "[[Nach]]", qui a reçu 
 Fait surprenant, Anna a fait partie du groupe de choristes lors du spectacle "[[Louis Chedid]] et le Louis Chedid's Great Black Music] en 2004, où elle a été la plus jeune membre à seulement 16 ans, prouvant son talent précoce et sa passion pour la scène musicale. 
 
 Elle a également collaboré avec d'autres artistes renommés, y compris [[Matthieu Chedid]], son frère, illustrant le talent musical inné de la famille Chedid.
+
+###### Archives questions
+
+Quel est le vrai nom de l'artiste connue sous le nom de [[Nach]], membre de la célèbre famille musicale [[Chedid]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a collaboré avec [[Matthieu Chedid]] pour l'album "[[Les Saisons de Passage]]" en 2010, avant de devenir l'une des figures majeures de la nouvelle scène française ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chanteuse a sorti en 2015 l'album intitulé "[[L'Aventure]]" sous le pseudonyme de [[Nach]] ? <!-- cm003 archivée 2026-11-23 -->

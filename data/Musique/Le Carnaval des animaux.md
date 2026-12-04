@@ -30,11 +30,11 @@ culture_g_justification: "Suite très identifiable de Saint-Saëns, mobilisable 
 
 ###### Questions
 
-Quelle œuvre, composée par [[Camille Saint-Saëns]] en 1886, reste inédite jusqu'à sa première interprétation publique en 1922, longtemps après la mort de son compositeur ?
+Quelle suite composée en 1886 par [[Camille Saint-Saëns]] fut d'abord jouée en audition privée chez le violoncelliste [[Charles Lebouc]] ?
 
-Quel recueil musical, connu pour ses mouvements représentant des animaux, n'a été joué publiquement qu'après que [[Camille Saint-Saëns]] ait interdit son exécution de son vivant, à l'exception du mouvement "[[Le Cygne]]" ?
+Quelle suite de [[Camille Saint-Saëns]], dont il interdit l'exécution publique de son vivant à l'exception du « [[Le Cygne]] », ne fut jouée intégralement en public qu'en 1922 ?
 
-Quel ensemble de 14 mouvements composés par [[Camille Saint-Saëns]] contient un mouvement inspiré par la [[Fossiles]], figurant un clin d'œil humoristique à ses œuvres antérieures ?
+Quelle suite de [[Camille Saint-Saëns]] en 14 mouvements contient « Fossiles », où il cite sa propre [[Danse macabre]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Bien que très aimé du grand public, l'œuvre a été créée pour un petit cer
 Un fait étonnant est que [[Camille Saint-Saëns]] a interdit la publication de la partition de [[Le Carnaval des animaux]] de son vivant, à l'exception de "Le Cygne", ce qui en fait une œuvre mystérieuse jusqu'à sa publication posthume en 1922.
 
 Cet ensemble musical est également remarquable pour sa virtuosité pianistique et son utilisation innovante des instruments, combinant des éléments de la musique classique avec un ton résolument humoristique.
+
+###### Archives questions
+
+Quel recueil musical, connu pour ses mouvements représentant des animaux, n'a été joué publiquement qu'après que [[Camille Saint-Saëns]] ait interdit son exécution de son vivant, à l'exception du mouvement "[[Le Cygne]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre, composée par [[Camille Saint-Saëns]] en 1886, reste inédite jusqu'à sa première interprétation publique en 1922, longtemps après la mort de son compositeur ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ensemble de 14 mouvements composés par [[Camille Saint-Saëns]] contient un mouvement inspiré par la [[Fossiles]], figurant un clin d'œil humoristique à ses œuvres antérieures ? <!-- cm003 remplacée 2026-11-23 -->

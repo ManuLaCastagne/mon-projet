@@ -23,7 +23,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure et livre bibliques classiques, utiles pour les thèmes de la souffrance, de la foi, de la justice divine et de la littérature religieuse."
 ---
-![Image de Job](https://upload.wikimedia.org/wikipedia/commons/7/73/Izaut-de-l%27H%C3%B4tel_-_le_Job.jpg)
+![Image de Job](https://upload.wikimedia.org/wikipedia/commons/f/fa/Jules_Bastien_Lepage%2C_Job%2C_1876._Huile_sur_toile.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/73/Izaut-de-l%27H%C3%B4tel_-_le_Job.jpg -->
 
 ###### Questions
 

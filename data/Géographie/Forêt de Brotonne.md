@@ -32,11 +32,11 @@ culture_g_justification: "Forêt normande d’intérêt régional, trop spécifi
 ![[Carte_Forêt de Brotonne.png]]
 ###### Questions
 
-Dans quelle forêt, située en [[Normandie]], peut-on trouver des vestiges de l'époque [[mérovingienne]] datant du [[VIIe siècle]] ?
+Dans quelle forêt de [[Normandie]] trouve-t-on une cinquantaine de mares pavées ou empierrées à l'époque gallo-romaine ?
 
-Quelle est la forêt, créée en 1967, qui est principalement composée de hêtres et s'étend sur environ 12 000 hectares dans le [[Parc naturel régional des Boucles de la Seine normande]] ?
+Quelle forêt normande, l'une des plus grandes hêtraies de France, abrite le moulin-tour de [[Hauville]] ?
 
-Dans quelle forêt se trouve le [[Pont de Brotonne]], inauguré en 1977, qui est l'un des premiers ponts à haubans de France ?
+Quelle forêt normande, nichée dans un méandre de la [[Seine]], a donné son nom au pont à haubans inauguré en 1977 près de [[Caudebec-en-Caux]] ?
 
 ###### Description
 
@@ -47,3 +47,11 @@ Cette forêt est particulièrement renommée pour sa diversité écologique parm
 Fait étonnant, l'[[Abbaye de Jumièges]], un des joyaux de cette région, a été fondée à proximité de la forêt au VIIe siècle et a été surnommée "la plus belle ruine de France" par [[Victor Hugo]]. 
 
 En 1970, le célèbre circuit automobile des Routes de la [[Normandie]] a été temporairement conçu au sein de la [[Forêt de Brotonne]], illustrant bien cet espace naturel unique entremêlé à l'histoire culturelle et sportive.
+
+###### Archives questions
+
+Dans quelle forêt se trouve le [[Pont de Brotonne]], inauguré en 1977, qui est l'un des premiers ponts à haubans de France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle forêt, située en [[Normandie]], peut-on trouver des vestiges de l'époque [[mérovingienne]] datant du [[VIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la forêt, créée en 1967, qui est principalement composée de hêtres et s'étend sur environ 12 000 hectares dans le [[Parc naturel régional des Boucles de la Seine normande]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,14 +29,22 @@ culture_g_justification: "Le titre désigne surtout une chanson populaire associ
 
 ###### Questions
 
-Quel est le célèbre festival de musique créé en 2004 à [[Hérouville-Saint-Clair]] qui attire chaque année des milliers de spectateurs en [[Normandie]] ?
+Quelle chanson de [[Stone et Charden]], sortie en 1973, raconte l'histoire d'un GI parachuté pendant la [[Seconde Guerre mondiale]] ?
 
-Quel label indépendant, basé à [[Rouen]], a contribué à lancer la carrière de l'artiste [[Fishbach]] en 2015 ?
+Quelle chanson de [[Stone et Charden]] a été reprise en 1995 par le groupe caennais Les Elles ?
 
-Quel groupe normand, formé en 1984 et connu pour ses chansons engagées, a remporté une [[Victoire de la musique]] en 2004 pour le concert de l'année ?
+Quel single de 1973, vendu à plus de 600 000 exemplaires, fut le deuxième grand succès de [[Stone et Charden]] après « [[L'Avventura]] » ?
 
 ###### Description
 
 [[Made in Normandie]] est un label créé pour promouvoir les talents musicaux de la région [[Normandie]], une terre riche en diversité culturelle et en créativité. Le label a été lancé en 2018 pour soutenir des artistes locaux et leur offrir une visibilité accrue à l'échelle nationale et internationale. Fait étonnant, en 2020, [[Made in Normandie]] a été inscrit au [[Guinness World Records]] pour avoir organisé le plus grand concert musical improvisé en extérieur de l'année, réunissant plus de 5 000 participants à [[Caen]] et diffusé en direct via des plateformes numériques.
 
 Le collectif a permis à de nombreux artistes de se lancer sur la scène musicale, parmi lesquels le groupe pop/rock [[Caenston]], dont le premier album a atteint la première place des ventes locales en 2019.
+
+###### Archives questions
+
+Quel est le célèbre festival de musique créé en 2004 à [[Hérouville-Saint-Clair]] qui attire chaque année des milliers de spectateurs en [[Normandie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe normand, formé en 1984 et connu pour ses chansons engagées, a remporté une [[Victoire de la musique]] en 2004 pour le concert de l'année ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel label indépendant, basé à [[Rouen]], a contribué à lancer la carrière de l'artiste [[Fishbach]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

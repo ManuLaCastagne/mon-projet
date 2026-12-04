@@ -30,9 +30,9 @@ culture_g_justification: "Série majeure de bande dessinée franco-belge, identi
 
 ###### Questions
 
-Quelle [[série de bande dessinée]] créée par [[Jean Van Hamme]] et [[William Vance]] a débuté en 1984 et suit un amnésique cherchant à découvrir son identité ?
+Quelle série de [[Jean Van Hamme]] et [[William Vance]], lancée en 1984, suit un amnésique en quête de son identité ?
 
-Quel [[protagoniste]] principal, portant un tatouage en forme de chiffre romain, est au centre de l'intrigue d'une [[bande dessinée]] ayant donné naissance à une adaptation en [[série télévisée]] en 2008 ?
+Quel héros amnésique, tatoué d'un nombre en chiffres romains, a été adapté en série télévisée en 2008 ?
 
 Quel [[thriller politico-espionnage]] introduit un personnage en quête de vérité après avoir été accusé d'avoir assassiné le président des [[États-Unis]] ?
 
@@ -45,3 +45,9 @@ L'intrigue tourne autour d'un protagoniste amnésique, connu sous le nom de [[XI
 Un fait étonnant sur cette série est que le tome "Le Jour du Soleil Noir", le premier de la série, a été réimprimé plus de 50 fois depuis sa sortie, établissant un record notable dans le domaine de la bande dessinée européenne. 
 
 Enfin, un spin-off intitulé [[XIII Mystery]], initié en 2008, explore les histoires parallèles et les origines des personnages secondaires, enrichissant davantage l'univers captivant de la série principale.
+
+###### Archives questions
+
+Quelle [[série de bande dessinée]] créée par [[Jean Van Hamme]] et [[William Vance]] a débuté en 1984 et suit un amnésique cherchant à découvrir son identité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[protagoniste]] principal, portant un tatouage en forme de chiffre romain, est au centre de l'intrigue d'une [[bande dessinée]] ayant donné naissance à une adaptation en [[série télévisée]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

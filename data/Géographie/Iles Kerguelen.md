@@ -32,9 +32,9 @@ culture_g_justification: "Archipel français atypique et régulièrement utilis�
 ![[Carte_Iles Kerguelen.png]]
 ###### Questions
 
-Quelle collectivité d'outre-mer française, découverte en 1772 par [[Yves-Joseph de Kerguelen-Trémarec]], est surnommée les "îles de la Désolation"?
+Quel archipel subantarctique français de l'océan Indien était autrefois appelé « îles de la Désolation » ?
 
-Quel archipel de l'[[océan Indien]] est considéré comme l'un des endroits les plus inhabités de la planète, situé à environ 3 300 kilomètres au sud-est de [[Madagascar]]?
+Quel archipel du sud de l'océan Indien, à plus de 3 200 km de Madagascar, culmine au mont Ross ?
 
 Quel territoire, administré par les [[Terres australes et antarctiques françaises]], abrite la station scientifique permanente de [[Port-aux-Français]]?
 
@@ -47,3 +47,9 @@ Elles ont été découvertes par l'explorateur français [[Yves-Joseph de Kergue
 Ce qui est particulièrement fascinant à propos des Îles Kerguelen, c'est que l'[[île principale]], nommée la [[Grande Terre]], est l'une des plus grandes au monde sans population permanente, avec une superficie de 6 675 km².
 
 De plus, l'île abrite l'un des glaciers les plus reculés de la planète, le [[Glacier Cook]], qui a été étudié pour la première fois en 1964 dans le cadre de recherches sur le changement climatique.
+
+###### Archives questions
+
+Quelle collectivité d'outre-mer française, découverte en 1772 par [[Yves-Joseph de Kerguelen-Trémarec]], est surnommée les "îles de la Désolation"? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel archipel de l'[[océan Indien]] est considéré comme l'un des endroits les plus inhabités de la planète, situé à environ 3 300 kilomètres au sud-est de [[Madagascar]]? <!-- cm003 remplacée 2026-11-23 -->

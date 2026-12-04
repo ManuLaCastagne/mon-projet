@@ -25,11 +25,11 @@ culture_g_justification: "Ballet peu connu de Chostakovitch, susceptible d’app
 
 ###### Questions
 
-Quel ballet composé par [[Dmitri Chostakovitch]] en [[1930]] dépeint l'histoire satirique d'une troupe de danse soviétique visitant un pays occidental fictif ?
+Quel ballet soviétique met en scène une équipe de football soviétique en visite dans une ville occidentale ?
 
-Quel ouvrage musical de [[Dmitri Chostakovitch]] est connu pour incorporer des éléments de jazz, de tango et de danse populaire, et a été créé à [[Leningrad]] en [[1930]] ?
+Quel ballet soviétique, créé à [[Leningrad]] en 1930, intègre des numéros de jazz et de tango ?
 
-Quel est le nom du ballet de [[Dmitri Chostakovitch]] qui constitue une critique de la corruption et de la société bourgeoise à travers un récit situé dans un cabaret fictif ?
+Quel ballet soviétique doit son titre au nom du restaurant où se déroule l'action ?
 
 ###### Description
 
@@ -38,3 +38,11 @@ Quel est le nom du ballet de [[Dmitri Chostakovitch]] qui constitue une critique
 Fait étonnant, le ballet fut interdit après sa première, et il fallut attendre plusieurs décennies avant qu'il ne soit redécouvert et réinterprété dans son intégralité. 
 
 La musique a été ensuite arrangée en une suite orchestrale en 1931, ce qui a permis à l'œuvre de survivre à l'interdiction et d'être jouée en dehors du contexte du ballet.
+
+###### Archives questions
+
+Quel ballet composé par [[Dmitri Chostakovitch]] en [[1930]] dépeint l'histoire satirique d'une troupe de danse soviétique visitant un pays occidental fictif ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage musical de [[Dmitri Chostakovitch]] est connu pour incorporer des éléments de jazz, de tango et de danse populaire, et a été créé à [[Leningrad]] en [[1930]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du ballet de [[Dmitri Chostakovitch]] qui constitue une critique de la corruption et de la société bourgeoise à travers un récit situé dans un cabaret fictif ? <!-- cm003 remplacée 2026-11-23 -->

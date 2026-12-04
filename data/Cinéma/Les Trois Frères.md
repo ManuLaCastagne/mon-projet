@@ -25,7 +25,8 @@ questions:
 culture_g_score: 73
 culture_g_justification: "Grande comédie populaire française liée aux Inconnus, à ses acteurs et à plusieurs répliques mémorables."
 ---
-![Image de Les Trois Frères](https://upload.wikimedia.org/wikipedia/commons/b/b2/S%C3%A9n%C3%A9_-_les_Trois_Fr%C3%A8res_et_Port-Anna.jpg)
+![Image de Les Trois Frères](https://upload.wikimedia.org/wikipedia/commons/1/18/Les_Inconnus.jpg)
+<!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/b/b2/S%C3%A9n%C3%A9_-_les_Trois_Fr%C3%A8res_et_Port-Anna.jpg -->
 
 ###### Questions
 

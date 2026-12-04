@@ -29,11 +29,9 @@ culture_g_justification: "Duo français connu pour quelques titres et son esthé
 
 ###### Questions
 
-Quelle formation musicale française, créée en 2010, est composée de [[Aurore Voilqué]] et [[Sylvie Hoarau]] ?
+Quel duo de chanteuses françaises est composé de [[Sylvie Hoarau]] et d'[[Aurélie Saada]] ?
 
-Quel duo a remporté le prix de la révélation scène aux [[Victoires de la musique 2012]] avec leur album éponyme ?
-
-Quel groupe a interprété la célèbre chanson "Battez-vous" et est devenu un symbole du chic parisien après la sortie de leur premier album ?
+Quel duo de chanteuses françaises a interprété « Battez-vous » ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Elles ont connu un succès fulgurant avec leur premier album "Et vous, tu m'aime
 Fait étonnant, avant Brigitte, [[Aurélie Saada]] a joué dans le film français de Luc Besson "Arthur et les Minimoys" en 2006, mais en tant qu'actrice sous le nom d'Aurélie Aster. 
 
 Par ailleurs, le duo est particulièrement connu pour sa reprise acoustique de "Ma Benz" de [[Suprême NTM]], qui a contribué à leur notoriété.
+
+###### Archives questions
+
+Quel groupe a interprété la célèbre chanson "Battez-vous" et est devenu un symbole du chic parisien après la sortie de leur premier album ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle formation musicale française, créée en 2010, est composée de [[Aurore Voilqué]] et [[Sylvie Hoarau]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel duo a remporté le prix de la révélation scène aux [[Victoires de la musique 2012]] avec leur album éponyme ? <!-- cm003 archivée 2026-11-23 -->

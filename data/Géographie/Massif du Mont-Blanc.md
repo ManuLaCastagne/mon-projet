@@ -34,7 +34,7 @@ culture_g_justification: "Le massif du Mont-Blanc renvoie à un sommet emblémat
 ![[Carte_Massif du Mont-Blanc.png]]
 ###### Questions
 
-Quel massif fut le théâtre de la première traversée en [[dirigeable]] de [[Fernand Jacquet]] en 1906 ?
+Quel ensemble montagneux des Alpes, partagé entre la France, l'Italie et la Suisse, abrite le plus haut sommet d'Europe occidentale ?
 ###### Description
 
 Le [[Massif du Mont-Blanc]], situé dans les [[Alpes]], s'étend à travers trois pays : la France, l'[[Italie]] et la [[Suisse]]. 
@@ -44,3 +44,7 @@ Son sommet, le [[Mont Blanc]], culmine à 4 809 mètres d'altitude, ce qui en fa
 Le tunnel du [[Mont Blanc]], qui relie [[Chamonix]] en France à [[Courmayeur]] en Italie, a été ouvert en 1965. 
 
 Fait fascinant, en 1893, l'éruption de l'[[observatoire Vallot]] a eu lieu, c'est-à-dire qu'une lave figée a été découverte, prouvant l'existence d'une activité géothermique historique sous le massif.
+
+###### Archives questions
+
+Quel massif fut le théâtre de la première traversée en [[dirigeable]] de [[Fernand Jacquet]] en 1906 ? <!-- cm003 remplacée 2026-11-23 -->

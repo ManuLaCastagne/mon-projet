@@ -27,11 +27,11 @@ culture_g_justification: "Ville française connue pour Cézanne, le festival d'a
 
 ###### Questions
 
-Quelle ville française, située dans la région [[Provence-Alpes-Côte d'Azur]], accueillechaque année depuis [[1948]] le prestigieux [[Festival d'art lyrique]] ?
+Quelle ville des Bouches-du-Rhône accueille chaque année depuis 1948 le Festival d'art lyrique ?
 
 Quelle commune française fut le lieu de naissance du célèbre artiste [[Paul Cézanne]] en [[1839]] ?
 
-Quelle ville fut fondée par les Romains en [[123 av. J.-C.]], et est célèbre pour ses nombreuses fontaines ?
+Quelle ville a été fondée en 122 av. J.-C. sous le nom d'Aquae Sextiae ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ En 1900, la ville a accueilli l'un des premiers tramways électriques de [[Franc
 Un fait étonnant est que [[Aix-en-Provence]] possède l'une des plus anciennes académies de musique d'[[Europe]], le [[Conservatoire Darius Milhaud]], fondé en 1849, qui a formé de nombreux musiciens de renom.
 
 La ville est aussi célèbre pour être le lieu de naissance de [[Paul Cézanne]], un pionnier du post-impressionnisme, dont l'œuvre a inspiré le développement de l'art moderne au XXe siècle.
+
+###### Archives questions
+
+Quelle ville française, située dans la région [[Provence-Alpes-Côte d'Azur]], accueillechaque année depuis [[1948]] le prestigieux [[Festival d'art lyrique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville fut fondée par les Romains en [[123 av. J.-C.]], et est célèbre pour ses nombreuses fontaines ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,9 @@ culture_g_justification: "Titre phare du rap français, régulièrement utilisé
 
 ###### Questions
 
-Quelle chanson emblématique de [[MC Solaar]], sortie en 1991, parle d'une relation amoureuse compliquée et commence par l'adresse à une compagne fictive ?
+Quelle chanson parue en 1991 sur l'album « [[Qui sème le vent récolte le tempo]] » porte un prénom féminin pour titre ?
 
-Quel titre de [[MC Solaar]] a été inspiré par le poème "[[La Dame de Carreau]]", écrit par [[Serge Gainsbourg]] en 1979 ?
-
-Quelle chanson de l'album "[[Qui sème le vent récolte le tempo]]" d'[[MC Solaar]] évoque une rupture amoureuse et a contribué à sa notoriété en France ?
+Pour quelle chanson de 1991 le DJ [[Jimmy Jay]] a-t-il samplé « Save the World » du groupe Southside Movement ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Dans ce titre, [[MC Solaar]] raconte la fin d'une histoire d'amour avec une virt
 Ce qui est étonnant, c'est que "Caroline" a été utilisée dans les années 1990 pour enseigner le français dans certaines écoles en [[Finlande]], tant les paroles étaient appréciées pour leur richesse linguistique. 
 
 Le succès de "Caroline" a contribué à propulser [[MC Solaar]] en tête du mouvement hip-hop francophone, le menant à devenir le première artiste de rap à remplir Bercy, aujourd'hui connu sous le nom d'[[Accor Arena]], lors d'un concert mythique.
+
+###### Archives questions
+
+Quelle chanson emblématique de [[MC Solaar]], sortie en 1991, parle d'une relation amoureuse compliquée et commence par l'adresse à une compagne fictive ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel titre de [[MC Solaar]] a été inspiré par le poème "[[La Dame de Carreau]]", écrit par [[Serge Gainsbourg]] en 1979 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chanson de l'album "[[Qui sème le vent récolte le tempo]]" d'[[MC Solaar]] évoque une rupture amoureuse et a contribué à sa notoriété en France ? <!-- cm003 remplacée 2026-11-23 -->

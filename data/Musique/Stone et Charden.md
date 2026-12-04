@@ -29,11 +29,9 @@ culture_g_justification: "Stone et Charden forment un duo populaire de la varié
 
 ###### Questions
 
-Quel duo a remporté le [[Grand Prix du Concours Eurovision de la Chanson]] en 1972 avec la chanson "[[L'Avventura]]"?
+Quel duo a connu son premier grand succès en 1971 avec « [[L'Avventura]] » ?
 
-Quel ensemble musical composé de [[Éric Charden]] et de [[Anny Chancel]] a été célèbre en France dans les années 1970 pour ses tubes tels que "[[Made in Normandie]]"? <!-- score: 10 -->
-
-Quel groupe a sorti la célèbre chanson "[[L'Amour pas la charité]]" en 1971, interprétée par le couple formé par [[Éric Charden]] et [[Stone]]?
+Quel duo, formé d'un chanteur et de son épouse Annie Gautrat, a chanté « [[Made in Normandie]] » ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Composé de [[Annie Gautrat]] (Stone) et [[Éric Charden]], le duo a connu un su
 Fait étonnant, ce groupe était à l'origine formé grâce au lien personnel et à la relation amoureuse entre Stone et Charden, qui ont partagé plus que la scène en se mariant également à cette époque. 
 
 En 1973, leur album «[[Made in France]]» a consolidé leur place dans le cœur du public français, avec une série de concerts à guichets fermés, un exploit remarquable dans l'histoire de la musique francophone.
+
+###### Archives questions
+
+Quel ensemble musical composé de [[Éric Charden]] et de [[Anny Chancel]] a été célèbre en France dans les années 1970 pour ses tubes tels que "[[Made in Normandie]]"? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe a sorti la célèbre chanson "[[L'Amour pas la charité]]" en 1971, interprétée par le couple formé par [[Éric Charden]] et [[Stone]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quel duo a remporté le [[Grand Prix du Concours Eurovision de la Chanson]] en 1972 avec la chanson "[[L'Avventura]]"? <!-- cm003 remplacée 2026-11-23 -->

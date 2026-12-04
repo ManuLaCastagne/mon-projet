@@ -29,11 +29,9 @@ culture_g_justification: "Compositrice et pédagogue française reconnue dans l�
 
 ###### Questions
 
-[[Mireille]] a cofondé en 1932 avec [[Jean Nohain]] l'école de la chanson, qui a formé de nombreux artistes célèbres. Qui en est à l'origine ?
+Quelle chanteuse a fondé en 1955 l'émission « Le Petit Conservatoire de la chanson » ?
 
-En 1953, elle a composé pour le film ''[[Femmes de Paris]]'', mettant en vedette [[Michel Simon]]. Qui est la compositrice de la musique du film ? <!-- score: 4 -->
-
-[[Mireille]], née à [[Paris]] en 1906, a collaboré avec plusieurs grandes stars de la chanson française, dont [[Charles Trenet]] et [[Henri Salvador]]. Qui est cette figure emblématique de la musique française ?
+Qui a composé en 1932 la musique de « [[Couchés dans le foin]] », sur des paroles de [[Jean Nohain]] ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Elle a cofondé le célèbre cabaret parisien [[Le Petit Conservatoire de la cha
 Fait étonnant, Mireille a été la toute première femme à devenir membre du prestigieux [[Conseil supérieur de la chanson française]] en 1967, un exploit remarquable à une époque où l'industrie musicale était largement dominée par les hommes. 
 
 Lorsqu'elle est décédée en 1996, elle avait composé plus de 300 chansons, dont beaucoup restent des classiques de la chanson française.
+
+###### Archives questions
+
+[[Mireille]] a cofondé en 1932 avec [[Jean Nohain]] l'école de la chanson, qui a formé de nombreux artistes célèbres. Qui en est à l'origine ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1953, elle a composé pour le film ''[[Femmes de Paris]]'', mettant en vedette [[Michel Simon]]. Qui est la compositrice de la musique du film ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+[[Mireille]], née à [[Paris]] en 1906, a collaboré avec plusieurs grandes stars de la chanson française, dont [[Charles Trenet]] et [[Henri Salvador]]. Qui est cette figure emblématique de la musique française ? <!-- cm003 remplacée 2026-11-23 -->

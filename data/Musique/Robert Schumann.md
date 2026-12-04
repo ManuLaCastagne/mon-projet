@@ -33,7 +33,7 @@ Quel compositeur romantique allemand a souffert de troubles mentaux qui l'ont co
 
 Quel compositeur a écrit l'œuvre pour [[piano solo]] intitulée [[Carnaval, Op. 9]], comprenant des morceaux évocateurs de personnages de [[commedia dell'arte]], en 1835 ?
 
-Quel célèbre compositeur a composé le [[Concerto pour piano en la mineur]], Op. 54, qui a été créé par sa future femme [[Clara Schumann]] en 1845 ?
+Quel compositeur a écrit le [[Concerto pour piano en la mineur]], op. 54, créé en 1845 par son épouse, la pianiste Clara ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ Il est notamment célèbre pour ses [[Lieder]], qu'il a composés en grand nombr
 Un fait étonnant peu connu est que [[Schumann]] a consacré une année entière en 1854 à la composition pour piano seul, ce qui est remarquable étant donné que cette année-là, il a commencé à souffrir de troubles mentaux qui ont conduit à son internement. 
 
 En plus de sa carrière musicale, il est également l'un des fondateurs du journal "[[Neue Zeitschrift für Musik]]" en 1834, une publication influente qui a façonné le goût musical de son époque.
+
+###### Archives questions
+
+Quel célèbre compositeur a composé le [[Concerto pour piano en la mineur]], Op. 54, qui a été créé par sa future femme [[Clara Schumann]] en 1845 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,12 +29,18 @@ culture_g_justification: "Film de braquage au casting prestigieux et au lien év
 
 ###### Questions
 
-Quel film de la saga [[Ocean's]] est sorti en 2018 et met en avant un casting principalement féminin avec [[Sandra Bullock]] et [[Cate Blanchett]] dans les rôles principaux ?  
+Quel film de Gary Ross, sorti en 2018, réunit Sandra Bullock, Cate Blanchett et Rihanna autour d'un braquage ?
 
-Dans quel film, inspiré de la série [[Ocean's]], une équipe de femmes organise un audacieux cambriolage lors du célèbre [[Met Gala]] à New York ?  
-
-Quel film de la série [[Ocean's]] a une bande originale composée par [[Daniel Pemberton]], un musicien connu pour son travail sur [[The Man from U.N.C.L.E.]] et [[Spider-Man: Into the Spider-Verse]] ?
+Dans quel film une équipe de femmes menée par Debbie, la sœur de Danny, organise-t-elle un braquage pendant le Met Gala ?
 
 ###### Description
 
 [[Ocean's 8]] est un film de braquage sorti en 2018, réalisé par [[Gary Ross]]. Il s'agit d'un spin-off féminin de la célèbre trilogie [[Ocean's]] de [[Steven Soderbergh]]. Le casting étoilé inclut [[Sandra Bullock]] dans le rôle de [[Debbie Ocean]], la sœur de [[Danny Ocean]], ainsi que [[Cate Blanchett]], [[Anne Hathaway]], [[Rihanna]], et [[Helena Bonham Carter]]. Le film se concentre sur le vol audacieux d'un collier de 150 millions de dollars lors du gala annuel du [[Met Gala]] à New York.
+
+###### Archives questions
+
+Quel film de la saga [[Ocean's]] est sorti en 2018 et met en avant un casting principalement féminin avec [[Sandra Bullock]] et [[Cate Blanchett]] dans les rôles principaux ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film, inspiré de la série [[Ocean's]], une équipe de femmes organise un audacieux cambriolage lors du célèbre [[Met Gala]] à New York ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film de la série [[Ocean's]] a une bande originale composée par [[Daniel Pemberton]], un musicien connu pour son travail sur [[The Man from U.N.C.L.E.]] et [[Spider-Man: Into the Spider-Verse]] ? <!-- cm003 archivée 2026-11-23 -->

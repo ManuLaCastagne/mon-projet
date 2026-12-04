@@ -33,7 +33,7 @@ culture_g_justification: "Chaîne américaine associée à Yosemite, au mont Whi
 ![[Carte_Sierra Nevada.png]]
 ###### Questions
 
-Dans quelle chaîne de montagnes située en [[Géographie/Californie]] trouve-t-on le [[Mont Whitney]], le plus haut sommet des [[États-Unis]] continentaux, culminant à 4 421 mètres ? <!-- score: 4 -->
+Dans quelle chaîne de Californie se trouve le [[Mont Whitney]], plus haut sommet des États-Unis hors Alaska ?
 
 Quel massif montagneux est connu pour son parc national, [[Yosemite]], qui a été officiellement protégé en 1890 et qui accueille des millions de visiteurs chaque année ?
 
@@ -48,3 +48,7 @@ Dans les années 1860, la découverte d'or dans cette région a provoqué la cé
 Peu connue, la [[Sierra Nevada]] abrite également le plus vieil organisme vivant sur Terre, l'arbre nommé Methuselah, un pin bristlecone âgé de plus de 4 800 ans, situé dans la forêt de pins de l'Ancien Bristlecone à [[Inyo National Forest]].  
 
 Le [[Parc national de Yosemite]], créé en 1890, est une partie emblématique de cette chaîne montagneuse, célèbre pour ses spectaculaires formations rocheuses comme [[El Capitan]] et le [[Half Dome]].
+
+###### Archives questions
+
+Dans quelle chaîne de montagnes située en [[Géographie/Californie]] trouve-t-on le [[Mont Whitney]], le plus haut sommet des [[États-Unis]] continentaux, culminant à 4 421 mètres ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

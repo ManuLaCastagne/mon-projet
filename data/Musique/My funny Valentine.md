@@ -30,11 +30,9 @@ culture_g_justification: "Standard durable du jazz et de la comédie musicale, a
 
 ###### Questions
 
-Dans quelle chanson composée par [[Richard Rodgers]] et [[Lorenz Hart]] en 1937, un amoureux décrit les défauts adorables de sa Valentine ?
+Quelle chanson de [[Richard Rodgers]] et [[Lorenz Hart]], écrite en 1937 pour la comédie musicale [[Babes in Arms]], est devenue un standard du jazz ?
 
-Quel standard de jazz, interprété notamment par [[Chet Baker]] et [[Frank Sinatra]], est célèbre pour ses paroles attachantes et mélancoliques écrites pour la comédie musicale [[Babes in Arms]] ?
-
-Quelle chanson a été enregistrée par [[Ella Fitzgerald]] pour son album de 1956 consacré aux œuvres de [[Rodgers and Hart]], devenant ainsi une pièce maîtresse de son répertoire ? <!-- score: 5 -->
+Quel standard de jazz, enregistré par [[Chet Baker]], [[Frank Sinatra]] et [[Miles Davis]], figure sur plus de 1 300 albums ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Cette ballade a été interprétée par d'innombrables artistes, dont [[Frank Si
 Un fait étonnant est qu'elle a été enregistrée plus de 600 fois, ce qui en fait l'un des morceaux les plus repris de l'histoire de la musique. 
 
 En 1999, la chanson a été intronisée au [[Grammy Hall of Fame]], atténuant encore une fois sa renommée déjà mondiale.
+
+###### Archives questions
+
+Dans quelle chanson composée par [[Richard Rodgers]] et [[Lorenz Hart]] en 1937, un amoureux décrit les défauts adorables de sa Valentine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel standard de jazz, interprété notamment par [[Chet Baker]] et [[Frank Sinatra]], est célèbre pour ses paroles attachantes et mélancoliques écrites pour la comédie musicale [[Babes in Arms]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson a été enregistrée par [[Ella Fitzgerald]] pour son album de 1956 consacré aux œuvres de [[Rodgers and Hart]], devenant ainsi une pièce maîtresse de son répertoire ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

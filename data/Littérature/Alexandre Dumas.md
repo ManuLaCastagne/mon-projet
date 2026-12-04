@@ -28,11 +28,9 @@ culture_g_justification: Dumas est un auteur mondialement célèbre, associé à
 
 Quel célèbre écrivain a écrit une trilogie connue sous les titres de [[Les Trois Mousquetaires]], [[Vingt ans après]] et [[Le Vicomte de Bragelonne]] publiée entre 1844 et 1850 ?
 
-Dans son "Grand Dictionnaire de cuisine", quel écrivain du XIXe siècle présente une quinzaine de recettes à base de pommes de terre ?
+Quel romancier du XIXe siècle est l'auteur d'un « Grand Dictionnaire de cuisine » publié après sa mort ?
 
-Quel écrivain, fils du général [[Thomas Alexandre]] et père de l’auteur de [[La Dame aux camélias]], fit entrer ses cendres au [[Panthéon]] en 2002 ?
-
-Quel auteur a participé au mouvement littéraire du [[Romantisme français]] avec des œuvres majeures publiées au cours du milieu du [[XIXe siècle]] ?
+Quel écrivain, né à [[Villers-Cotterêts]] en 1802, est entré au [[Panthéon]] en 2002 ?
 
 Qui est le créateur du personnage légendaire d'[[Edmond Dantès]] dans le roman [[Le Comte de Monte-Cristo]], paru en 1844 ?
 
@@ -45,3 +43,11 @@ Né en 1802, il était le fils d'un général de l'armée napoléonienne, [[Thom
 Un fait étonnant est que son œuvre est si volumineuse qu'il a été surnommé "le géant de la littérature", ayant écrit ou co-écrit environ 300 ouvrages au cours de sa vie. 
 
 En 2002, pour célébrer le bicentenaire de sa naissance, ses restes ont été transférés avec tous les honneurs au Panthéon de Paris, rejoignant ainsi d'autres grandes figures de la France comme [[Voltaire]] et [[Victor Hugo]].
+
+###### Archives questions
+
+Quel écrivain, fils du général [[Thomas Alexandre]] et père de l’auteur de [[La Dame aux camélias]], fit entrer ses cendres au [[Panthéon]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans son "Grand Dictionnaire de cuisine", quel écrivain du XIXe siècle présente une quinzaine de recettes à base de pommes de terre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a participé au mouvement littéraire du [[Romantisme français]] avec des œuvres majeures publiées au cours du milieu du [[XIXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

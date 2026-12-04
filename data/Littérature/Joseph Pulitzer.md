@@ -30,11 +30,9 @@ culture_g_justification: "Fondateur des prix Pulitzer et figure importante de la
 
 ###### Questions
 
-Qui a fondé en 1917 les [[Prix Pulitzer]], un ensemble de récompenses décernées dans les domaines du journalisme, de la littérature et de la musique ?
+Quel patron de presse, mort en 1911, a légué par testament les fonds des prix de journalisme décernés depuis 1917 par l'[[université Columbia]] ?
 
 Quel éditeur et homme de presse hongro-américain est reconnu pour avoir contribué à l'essor de la presse moderne aux [[États-Unis]] à la fin du [[XIXe siècle]] ?
-
-Quel nom est associé à un prestigieux [[prix littéraire]] américain créé en hommage à un individu qui a commencé sa carrière en tant que correspondant de guerre pendant la [[Guerre civile américaine]] ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ En 1883, il acquiert le journal [[The New York World]], qu'il transforme en un s
 Fait étonnant, [[Joseph Pulitzer]] était presque aveugle à la fin de sa vie, mais il a continué à diriger son empire médiatique en utilisant des techniques peu conventionnelles, comme la dictée assistée. 
 
 Il a également légué une partie de sa fortune pour établir le célèbre [[Prix Pulitzer]], inauguré en 1917, qui récompense chaque année l'excellence dans le domaine du journalisme et de la littérature.
+
+###### Archives questions
+
+Qui a fondé en 1917 les [[Prix Pulitzer]], un ensemble de récompenses décernées dans les domaines du journalisme, de la littérature et de la musique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel nom est associé à un prestigieux [[prix littéraire]] américain créé en hommage à un individu qui a commencé sa carrière en tant que correspondant de guerre pendant la [[Guerre civile américaine]] ? <!-- cm003 archivée 2026-11-23 -->

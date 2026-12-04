@@ -29,11 +29,11 @@ culture_g_justification: Conte philosophique universellement célèbre, exploita
 
 ###### Questions
 
-Quel roman célèbre de [[Voltaire]], publié en 1759, raconte les aventures du personnage [[Candide]] à travers le monde, où il est confronté à l'absurdité et la cruauté de l'humanité ? 
+Quel conte philosophique de [[Voltaire]], paru à Genève en 1759, s'est vendu à six mille exemplaires en un mois ?
 
-Dans quel ouvrage de [[Voltaire]], sous-titré "[[L’optimisme]]", retrouve-t-on le personnage de [[Pangloss]], un philosophe prônant que "tout est pour le mieux dans le meilleur des mondes possibles" et qui accompagne [[Candide]] dans ses mésaventures ? 
+Dans quel conte de [[Voltaire]] le philosophe [[Pangloss]] enseigne-t-il que tout est au mieux dans le meilleur des mondes possibles ?
 
-Quelle œuvre littéraire de [[Voltaire]], critiquant la philosophie de [[Leibniz]] à travers le périple de son héros, [[Candide]], commence par la célèbre phrase : "Il y avait en [[Westphalie]], dans le château de [[Thunder-ten-Tronckh]], un jeune garçon..." ?
+Quel conte de [[Voltaire]] commence dans le château de [[Thunder-ten-Tronckh]], en [[Westphalie]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Parmi les nombreux lieux traversés, [[Culture générale/Eldorado]], un pays im
 Un fait peu connu est que lors de sa publication, [[Candide]] a été censuré à cause de ses critiques acerbes envers l'Église et le pouvoir politique, ce qui a conduit Voltaire à le faire imprimer en clandestinité dans plusieurs pays européens.
 
 Ce roman a été écrit en seulement trois jours, ce qui est assez remarquable pour une œuvre qui a eu un impact si durable sur la littérature et la philosophie des Lumières.
+
+###### Archives questions
+
+Quel roman célèbre de [[Voltaire]], publié en 1759, raconte les aventures du personnage [[Candide]] à travers le monde, où il est confronté à l'absurdité et la cruauté de l'humanité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel ouvrage de [[Voltaire]], sous-titré "[[L’optimisme]]", retrouve-t-on le personnage de [[Pangloss]], un philosophe prônant que "tout est pour le mieux dans le meilleur des mondes possibles" et qui accompagne [[Candide]] dans ses mésaventures ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre littéraire de [[Voltaire]], critiquant la philosophie de [[Leibniz]] à travers le périple de son héros, [[Candide]], commence par la célèbre phrase : "Il y avait en [[Westphalie]], dans le château de [[Thunder-ten-Tronckh]], un jeune garçon..." ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,7 +29,7 @@ culture_g_justification: "Auteur, dramaturge, diplomate et académicien, souvent
 
 ###### Questions
 
-Quel poète et dramaturge français, nommé ambassadeur de France au Japon en 1921, est également le frère de la célèbre sculptrice [[Camille Claudel]] ?
+Quel poète et dramaturge, frère de la sculptrice Camille, fut nommé ambassadeur de France au [[Japon]] en 1921 ?
 
 Quel auteur de la pièce "[[Le Soulier de satin]]", publiée en 1929, est célèbre pour ses œuvres explorant les thèmes du christianisme et de la grâce ?
 
@@ -44,3 +44,7 @@ Frère de la célèbre sculptrice [[Camille Claudel]], il est surtout reconnu po
 Fait étonnant, passionné et influencé par les voyages, [[Paul Claudel]] a été nommé ambassadeur de France au [[Japon]] en 1921, ce qui a profondément influencé son œuvre par l’esthétique et la philosophie orientales. 
 
 Claudel, fervent catholique, s'est converti à l'âge de 18 ans lors d'une célèbre révélation à [[Notre-Dame de Paris]], événement central de sa vie.
+
+###### Archives questions
+
+Quel poète et dramaturge français, nommé ambassadeur de France au Japon en 1921, est également le frère de la célèbre sculptrice [[Camille Claudel]] ? <!-- cm003 remplacée 2026-11-23 -->

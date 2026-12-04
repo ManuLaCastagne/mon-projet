@@ -31,10 +31,6 @@ culture_g_justification: "Film biographique intéressant pour les liens entre Va
 
 Dans quel film de [[Agnès Varda]], sorti en 1991, explore-t-elle les souvenirs d'enfance de son époux [[Jacques Demy]] dans la ville de [[Nantes]] ?
 
-En quelle année est sorti le film autobiographique qui relate la jeunesse du réalisateur français [[Jacques Demy]] à [[Nantes]] ?
-
-Quel film français de 1991, réalisé par [[Agnès Varda]], est centré sur les premières années de vie du cinéaste [[Jacques Demy]] ?
-
 ###### Description
 
 [[Jacquot de Nantes]] est un film autobiographique réalisé par [[Agnès Varda]] en 1991. 
@@ -44,3 +40,9 @@ Le film retrace l'enfance du cinéaste [[Jacques Demy]], connu pour ses œuvres 
 En s'inspirant des souvenirs de [[Jacques Demy]], [[Agnès Varda]] mélange des éléments de fiction et des archives familiales pour peindre un tableau riche et nostalgique de cette époque. 
 
 Ce chef-d'œuvre est reconnu pour sa manière unique de combiner mémoire personnelle et histoire du cinéma, soulignant l'influence des premières années de Demy sur sa carrière future de réalisateur.
+
+###### Archives questions
+
+En quelle année est sorti le film autobiographique qui relate la jeunesse du réalisateur français [[Jacques Demy]] à [[Nantes]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film français de 1991, réalisé par [[Agnès Varda]], est centré sur les premières années de vie du cinéaste [[Jacques Demy]] ? <!-- cm003 archivée 2026-11-23 -->

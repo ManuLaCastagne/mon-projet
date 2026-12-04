@@ -31,10 +31,12 @@ culture_g_justification: "Succès populaire de Dany Boon, mais film récent et a
 
 Quel film réalisé par [[Dany Boon]], sorti en 2018, explore les différences culturelles entre un designer parisien et sa famille du [[Nord-Pas-de-Calais]] ?
 
-Dans quel film sorti en 2018 un célèbre architecte doit-il faire face à la redécouverte de ses racines en [[Picardie]] ?
-
 Quel long-métrage français de 2018 rassemble [[Dany Boon]] et [[Laurence Arné]], et met en scène les retrouvailles humoristiques avec une famille [[ch'ti]] ?
 
 ###### Description
 
 [[La Ch'tite famille]] est un film français réalisé par [[Dany Boon]], sorti en 2018. Cette comédie raconte l'histoire de [[Valentin D.]], un designer parisien renommé, incarné par [[Dany Boon]] lui-même, qui cache ses origines nordistes à son entourage. Lors d'un accident, il retrouve son accent ch'ti et sa famille du nord, ce qui provoque des situations drôles et touchantes. Le film met également en vedette [[Line Renaud]] et [[Laurence Arné]], et a attiré plus de 5 millions de spectateurs en France.
+
+###### Archives questions
+
+Dans quel film sorti en 2018 un célèbre architecte doit-il faire face à la redécouverte de ses racines en [[Picardie]] ? <!-- cm003 archivée 2026-11-23 -->

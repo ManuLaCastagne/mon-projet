@@ -27,13 +27,9 @@ culture_g_justification: "Rappeur français reconnu pour son écriture, ses albu
 
 ###### Questions
 
-Quel rappeur a participé à la musique du film de [[Jacques Doillon]] "Petits frères" et écrit pour [[Florent Pagny]] "Vivons la paix" ? 
+Quel rappeur né en 1974 à [[Ségou]], au [[Mali]], est surnommé le « Black [[Jacques Brel]] » ?
 
-Quel artiste du [[rap français]], né le 4 août 1974 à [[Bamako]], est souvent surnommé le « Black [[Jacques Brel]] » ?
-
-Quel célèbre rappeur français a remporté le [[Prix de littérature André Malraux]] en 2022 pour son recueil de nouvelles "[[Les Réponses]]" ?
-
-Quel musicien a été membre du collectif [[Time Bomb]] avant de sortir son premier album solo, "[[Opéra Puccino]]", en 1998 ?
+Quel rappeur, membre du collectif [[Time Bomb]], a publié en 1998 un premier album certifié disque d'or en 2006 ?
 
 ###### Description
 
@@ -44,3 +40,13 @@ Il est souvent surnommé "le [[Black Jacques Brel]]" en raison de son talent uni
 Un fait étonnant concernant [[Oxmo Puccino]] est qu'en 2010, il a remporté le Prix de L'Académie Charles Cros, un honneur généralement réservé aux chanteurs et musiciens de chanson française traditionnelle. 
 
 [[Oxmo Puccino]] a également collaboré avec de nombreux artistes de renommée, tels que [[IAM]] et [[Kery James]], élargissant son influence sur la scène musicale.
+
+###### Archives questions
+
+Quel musicien a été membre du collectif [[Time Bomb]] avant de sortir son premier album solo, "[[Opéra Puccino]]", en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste du [[rap français]], né le 4 août 1974 à [[Bamako]], est souvent surnommé le « Black [[Jacques Brel]] » ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel rappeur a participé à la musique du film de [[Jacques Doillon]] "Petits frères" et écrit pour [[Florent Pagny]] "Vivons la paix" ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre rappeur français a remporté le [[Prix de littérature André Malraux]] en 2022 pour son recueil de nouvelles "[[Les Réponses]]" ? <!-- cm003 archivée 2026-11-23 -->

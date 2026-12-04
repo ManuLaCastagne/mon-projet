@@ -33,8 +33,6 @@ Quel groupe de rock allemand a sorti la célèbre ballade [[Wind of Change]] en 
 
 Quel célèbre groupe de hard rock, fondé en 1965 à [[Hanovre]], a vendu plus de 100 millions d'albums à travers le monde ?
 
-Quel groupe a été récompensé par le [[World Music Award]] pour le groupe allemand le plus titré dans le monde en 1994 ?
-
 ###### Description
 
 [[Scorpions]] est un groupe de hard rock allemand fondé en 1965 par [[Rudolf Schenker]] à Hanovre. 
@@ -44,3 +42,7 @@ Leur célèbre ballade "[[Wind of Change]]" est devenue un hymne officieux, symb
 En 1994, le groupe est entré dans le Livre Guinness des records comme premier groupe à jouer simultanément dans cinq continents différents en une seule journée, grâce à un concert diffusé par satellite. 
 
 Les membres actuels incluent [[Klaus Meine]], qui a rejoint le groupe comme chanteur principal en 1970, et [[Matthias Jabs]], qui a intégré la formation comme guitariste en 1978.
+
+###### Archives questions
+
+Quel groupe a été récompensé par le [[World Music Award]] pour le groupe allemand le plus titré dans le monde en 1994 ? <!-- cm003 archivée 2026-11-23 -->

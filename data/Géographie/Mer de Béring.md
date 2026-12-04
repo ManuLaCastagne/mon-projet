@@ -32,11 +32,9 @@ culture_g_justification: "Mer associée à Béring, au détroit entre Asie et Am
 ![[Carte_Mer de Béring.png]]
 ###### Questions
 
-Quel est le nom de la mer qui sépare l'[[Alaska]] des côtes de l'[[Extrême-Orient russe]] et qui a été traversée par [[Vitus Béring]] en 1728 ?
+Quelle mer bordière du Pacifique s'étend entre le Kamtchatka et l'Alaska, des îles Aléoutiennes jusqu'au cercle polaire ?
 
-Quelle mer est située au-dessus d'une importante zone de pêche connue pour ses bancs de poissons tels que le [[saumon]] et le [[crabe royal]] et qui a fait l'objet de disputes entre les [[États-Unis]] et la [[Russie]] au XXe siècle ?
-
-Comment s'appelle la mer dont le détroit marque la séparation entre les continents [[Asie]] et [[Amérique]], et qui est nommée en l'honneur d'un explorateur danois au début du XVIIIe siècle ?
+Quelle mer du nord du Pacifique porte le nom d'un explorateur danois au service de la Russie ?
 
 ###### Description
 
@@ -47,3 +45,11 @@ Elle couvre une superficie d'environ 2,3 millions de kilomètres carrés, et son
 Peu de gens savent que la mer abrite la plus grande zone de pêche au crabe du monde, contribuant substantiellement à la capture annuelle mondiale de crabe royal. 
 
 En 1741, l'explorateur danois [[Vitus Béring]], dont la mer porte le nom, mena une expédition qui permit d'établir pour la première fois le contact entre l'[[Europe]] et l'[[Amérique du Nord]] par voie maritime.
+
+###### Archives questions
+
+Quel est le nom de la mer qui sépare l'[[Alaska]] des côtes de l'[[Extrême-Orient russe]] et qui a été traversée par [[Vitus Béring]] en 1728 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle mer est située au-dessus d'une importante zone de pêche connue pour ses bancs de poissons tels que le [[saumon]] et le [[crabe royal]] et qui a fait l'objet de disputes entre les [[États-Unis]] et la [[Russie]] au XXe siècle ? <!-- cm003 archivée 2026-11-23 -->
+
+Comment s'appelle la mer dont le détroit marque la séparation entre les continents [[Asie]] et [[Amérique]], et qui est nommée en l'honneur d'un explorateur danois au début du XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

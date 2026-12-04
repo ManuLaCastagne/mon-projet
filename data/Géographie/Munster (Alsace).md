@@ -32,11 +32,7 @@ culture_g_justification: "Petite ville alsacienne surtout rentable par le fromag
 ![[Carte_Munster (Alsace).png]]
 ###### Questions
 
-Dans quelle ville allemande célèbre, située en [[Rhénanie-du-Nord-Westphalie]], a eu lieu la signature du [[Traité de Westphalie]] en 1648 qui mit fin à la [[guerre de Trente Ans]] et la [[Guerre de Quatre-Vingts Ans]] ?
-
-Quel fromage français à pâte pressée non cuite, aromatisé grâce à la fermentation d'une moisissure rouge, tire son nom d'une ville d'[[Alsace]] et a obtenu une [[AOC]] en 1969 ?
-
-Dans quelle ville allemande a été assassiné l'anabaptiste [[Jan van Leiden]] en 1536, lors d'une tentative de formation d'un royaume théocratique au cours du règne de la [[République de Münster]] ?
+Quel fromage à pâte molle et à croûte lavée tire son nom d'une ville du Haut-Rhin ?
 
 ###### Description
 
@@ -47,3 +43,11 @@ Fondée par des moines bénédictins en [[660]], elle est connue pour son célè
 Un fait étonnant à propos de [[Munster (Alsace)]] est qu'elle abrite le jardin botanique le plus élevé d'[[Alsace]], le [[Jardin de la Ferme Bleue]], qui se trouve à 560 mètres d'altitude. 
 
 Entre 1915 et 1918, durant la Première Guerre mondiale, la ville a été presque entièrement détruite, un événement qui laisse encore sa marque sur le paysage urbain d'aujourd'hui.
+
+###### Archives questions
+
+Quel fromage français à pâte pressée non cuite, aromatisé grâce à la fermentation d'une moisissure rouge, tire son nom d'une ville d'[[Alsace]] et a obtenu une [[AOC]] en 1969 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville allemande a été assassiné l'anabaptiste [[Jan van Leiden]] en 1536, lors d'une tentative de formation d'un royaume théocratique au cours du règne de la [[République de Münster]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle ville allemande célèbre, située en [[Rhénanie-du-Nord-Westphalie]], a eu lieu la signature du [[Traité de Westphalie]] en 1648 qui mit fin à la [[guerre de Trente Ans]] et la [[Guerre de Quatre-Vingts Ans]] ? <!-- cm003 archivée 2026-11-23 -->

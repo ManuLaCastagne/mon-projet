@@ -30,12 +30,16 @@ culture_g_justification: "Capitale d’un micro-État souvent interrogée, mais 
 ![[Carte_Andorre-la-Vieille.png]]
 ###### Questions
 
-Quelle est la capitale qui se situe à 1 023 mètres d'altitude, ce qui en fait l'une des capitales les plus hautes d'Europe ?
-
-Quel est le centre urbain principal de [[Andorre]], où se situe la célèbre sculpure 7 Poetes de [[Jaume Plensa]], inaugurée en 2014 ?
-
-Quelle ville abrite la plus ancienne église d'[[Andorre]], l'église de [[Sant Esteve]], datant du [[11ème siècle]] ?
+Quelle capitale, à 1 023 mètres d'altitude, est la plus haute capitale nationale d'Europe ?
 
 ###### Description
 
 [[Andorre-la-Vieille 1]] est la capitale de la principauté d'[[Andorre]], située dans les [[Pyrénées]] entre la France et l'[[Espagne]]. La ville, fondée en 1278, est reconnue pour son statut de centre commercial et touristique, avec de nombreux visiteurs attirés par ses boutiques hors taxes. En 2014, [[Andorre-la-Vieille 1]] a été désignée comme site pour accueillir le siège du [[Conseil de l'Europe]], soulignant ainsi son importance diplomatique et politique. La ville, avec une population d'environ 22 000 habitants en 2020, est également célèbre pour son festival culturel annuel, le [[Festival d'Andorre-la-Vieille]], qui attire des artistes du monde entier.
+
+###### Archives questions
+
+Quel est le centre urbain principal de [[Andorre]], où se situe la célèbre sculpure 7 Poetes de [[Jaume Plensa]], inaugurée en 2014 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle ville abrite la plus ancienne église d'[[Andorre]], l'église de [[Sant Esteve]], datant du [[11ème siècle]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle est la capitale qui se situe à 1 023 mètres d'altitude, ce qui en fait l'une des capitales les plus hautes d'Europe ? <!-- cm003 remplacée 2026-11-23 -->

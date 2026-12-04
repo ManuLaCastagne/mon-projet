@@ -29,9 +29,7 @@ culture_g_justification: "Maître français du clavecin et figure du baroque, ut
 
 ###### Questions
 
-Quel compositeur français, connu sous le surnom de « [[Couperin le Grand]] », a été nommé organiste de la chapelle royale par [[Louis XIV]] en 1693 ?
-
-Quel compositeur a succédé à son oncle, [[Charles Couperin]], en tant qu'organiste à l'église Saint-Gervais à [[Paris]] en 1690 ?
+Quel compositeur baroque, surnommé « le Grand », a été nommé en 1693 organiste de la chapelle royale de [[Louis XIV]] ?
 
 Quel musicien est célèbre pour avoir publié une œuvre majeure intitulée « [[L'Art de toucher le clavecin]] » en 1716 ?
 
@@ -44,3 +42,9 @@ Issu d'une famille de musiciens, on le surnomme "le Grand" pour le distinguer de
 En 1717, [[François Couperin]] obtient le prestigieux poste de claveciniste à la cour de [[Louis XIV]], une position qui amplifie son influence dans la musique française de l'époque. 
 
 Un fait étonnant est que [[Couperin]] fut l'un des premiers compositeurs à expérimenter la fusion entre la musique française et italienne, intégrant notamment des éléments du style de [[Corelli]] dans ses propres œuvres, un mélange qui était très audacieux et inhabituel pour les compositeurs de cette époque.
+
+###### Archives questions
+
+Quel compositeur français, connu sous le surnom de « [[Couperin le Grand]] », a été nommé organiste de la chapelle royale par [[Louis XIV]] en 1693 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur a succédé à son oncle, [[Charles Couperin]], en tant qu'organiste à l'église Saint-Gervais à [[Paris]] en 1690 ? <!-- cm003 archivée 2026-11-23 -->

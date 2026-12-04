@@ -29,11 +29,7 @@ culture_g_justification: "Tube français très mémorisable, régulièrement ass
 
 ###### Questions
 
-Quelle chanson du groupe [[Chagrin d'amour]], sorti en 1981, est souvent considérée comme l'un des premiers morceaux de [[rap]] en France ? <!-- score: 4 -->
-
-Quel est le titre du célèbre morceau de [[Chagrin d'amour]] qui contient la phrase emblématique "Et chacun fait fait fait ce qui lui plaît plaît plaît" ?
-
-Quelle chanson, inscrite dans l'album éponyme du duo [[Chagrin d'amour]], a connu un grand succès dans les années 1980, devenant une référence du [[rap]] français ?
+Quelle chanson du duo [[Chagrin d'amour]], sortie en 1981, passe pour la première chanson rap en français ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Ce morceau s'est distingué en tant que premier titre francophone à avoir été
 Étonnamment, il a été enregistré à [[New York]], ce qui explique sa sonorité unique à l'époque. 
 
 Fait fascinant : malgré son succès, il n'a atteint que la 33ème position du hit-parade français, mais est resté longtemps dans les mémoires pour son style novateur et avant-gardiste.
+
+###### Archives questions
+
+Quel est le titre du célèbre morceau de [[Chagrin d'amour]] qui contient la phrase emblématique "Et chacun fait fait fait ce qui lui plaît plaît plaît" ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chanson du groupe [[Chagrin d'amour]], sorti en 1981, est souvent considérée comme l'un des premiers morceaux de [[rap]] en France ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson, inscrite dans l'album éponyme du duo [[Chagrin d'amour]], a connu un grand succès dans les années 1980, devenant une référence du [[rap]] français ? <!-- cm003 archivée 2026-11-23 -->

@@ -29,11 +29,9 @@ culture_g_justification: "Quotidien français de référence, régulièrement ci
 
 ###### Questions
 
-Quel journal français a publié en 2010 une enquête révélant les conditions de travail chez [[Foxconn]], le fournisseur d'[[Apple]]?
+Quel quotidien français a été fondé en 1944 par [[Hubert Beuve-Méry]] ?
 
-Quel quotidien a été le premier à révéler en 2014 l'affaire de fraude fiscale impliquant le [[ministre du Budget]] de [[Jean-Marc Ayrault]], [[Jérôme Cahuzac]]?
-
-Quel journal a commencé à publier les articles des [[Panama Papers]] en 2016, dévoilant des informations confidentielles sur des comptes offshore?
+Quel quotidien français a publié en avril 2016 les révélations des [[Panama Papers]] sur les sociétés offshore ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Ce journal, dont le siège est à [[Paris]], a maintenu sa réputation grâce à
 En 1995, [[Le Monde]][[Le Monde (journal)]] les premiers grands journaux quotidiens à lancer son site internet, une avancée qui a consolidé sa place dans le paysage médiatique numérique. 
 
 Un fait étonnant sur [[Le Monde]][[Le Monde (journal)]]étient le record du journal français ayant été le plus régulièrement primé par le prestigieux prix [[Albert Londres]], souvent considéré comme le "Pulitzer français".
+
+###### Archives questions
+
+Quel journal français a publié en 2010 une enquête révélant les conditions de travail chez [[Foxconn]], le fournisseur d'[[Apple]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quel journal a commencé à publier les articles des [[Panama Papers]] en 2016, dévoilant des informations confidentielles sur des comptes offshore? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel quotidien a été le premier à révéler en 2014 l'affaire de fraude fiscale impliquant le [[ministre du Budget]] de [[Jean-Marc Ayrault]], [[Jérôme Cahuzac]]? <!-- cm003 remplacée 2026-11-23 -->

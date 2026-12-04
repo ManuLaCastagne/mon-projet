@@ -29,11 +29,11 @@ culture_g_justification: "Bassiste funk influent, mais principalement pertinent 
 
 ###### Questions
 
-Quel musicien américain, connu pour avoir innové la technique du slapping sur la guitare basse, a été un membre clé du groupe [[Sly and the Family Stone]] dans les années 1960 ?
+Quel bassiste de [[Sly and the Family Stone]] est crédité de l'invention de la technique du slap ?
 
-Quel célèbre bassiste, qui a fondé le groupe [[Graham Central Station]], a connu le succès majeur avec son album solo "[[One in a Million You]]" en 1980 ?
+Quel bassiste a connu en 1980 un grand succès solo avec la ballade « [[One in a Million You]] » ?
 
-Quel artiste a été intronisé au [[Rock and Roll Hall of Fame]] en 1993 en tant que membre du groupe [[Sly and the Family Stone]] et est souvent crédité pour avoir transformé le son de la basse funk ?
+Quel bassiste a été intronisé au [[Rock and Roll Hall of Fame]] en 1993 avec les membres de [[Sly and the Family Stone]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Il est souvent crédité de l'invention de la technique de jeu de basse connue s
 En 1975, il a fondé le groupe [[Graham Central Station]], qui a connu un succès notable avec des hits tels que "Hair" et "Release Yourself". 
 
 Fait surprenant, Larry Graham est l'oncle de [[Drake]], le célèbre rappeur et chanteur, ce qui crée un lien familial fascinant entre des générations de musiciens influents.
+
+###### Archives questions
+
+Quel célèbre bassiste, qui a fondé le groupe [[Graham Central Station]], a connu le succès majeur avec son album solo "[[One in a Million You]]" en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel musicien américain, connu pour avoir innové la technique du slapping sur la guitare basse, a été un membre clé du groupe [[Sly and the Family Stone]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a été intronisé au [[Rock and Roll Hall of Fame]] en 1993 en tant que membre du groupe [[Sly and the Family Stone]] et est souvent crédité pour avoir transformé le son de la basse funk ? <!-- cm003 remplacée 2026-11-23 -->

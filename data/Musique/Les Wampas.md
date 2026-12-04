@@ -29,11 +29,9 @@ culture_g_justification: "Groupe punk français connu des amateurs du genre et p
 
 ###### Questions
 
-Quel groupe de [[Rock]] français est célèbre pour avoir refusé une fois [[Les Victoires de la Musique]] afin de dénoncer le manque de diversité musicale lors de la cérémonie en 2003 ?
+Quel groupe a vu sa notoriété exploser en 2003 avec le single « [[Manu Chao]] » ?
 
-Quel groupe a créé une chanson emblématique intitulée [[Manu Chao]] en 1993, en hommage à un autre artiste ?
-
-Quel groupe français est connu pour avoir été formé en 1983 et avoir maintenu [[Didier Wampas]] comme chanteur principal tout au long de sa carrière ?
+Quel groupe de punk rock français, formé en 1983, est mené par un chanteur longtemps électricien à la [[RATP]] ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Connu pour son style excentrique et ses performances scéniques déjantées, le 
 Fait étonnant : en 2003, leur album "Never trust a guy who after having been a punk, is now playing electro" a inclus un titre, "Chirac en prison", qui a suscité des remous politiques à l'époque et alimenté le débat public. 
 
 [[Didier Wampas]], de son vrai nom [[Didier Chapedelaine]], a également concouru à l'élection présidentielle française de 2007 en tant que candidat décalé, illustrant une fois de plus l'esprit libre et provocateur du groupe.
+
+###### Archives questions
+
+Quel groupe français est connu pour avoir été formé en 1983 et avoir maintenu [[Didier Wampas]] comme chanteur principal tout au long de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe de [[Rock]] français est célèbre pour avoir refusé une fois [[Les Victoires de la Musique]] afin de dénoncer le manque de diversité musicale lors de la cérémonie en 2003 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel groupe a créé une chanson emblématique intitulée [[Manu Chao]] en 1993, en hommage à un autre artiste ? <!-- cm003 remplacée 2026-11-23 -->

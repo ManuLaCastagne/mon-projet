@@ -29,11 +29,7 @@ culture_g_justification: "Classique identifiable de Michel Delpech, mais dont le
 
 ###### Questions
 
-Quelle chanson de [[Michel Delpech]], sortie en 1974, décrit un homme racontant ses aventures de chasse ? 
-
-Quel titre du répertoire de [[Michel Delpech]], devenu un classique de la chanson française, met en scène une rivalité humoristique entre un chasseur et sa proie ?
-
-Dans quelle chanson de [[Michel Delpech]] un personnage exprime-t-il sa passion pour la chasse tout en relatant une journée manquée ?
+Quelle chanson de [[Michel Delpech]], sortie en 1974, a pour sous-titre « Les oies sauvages » ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Ce jeu, animé par [[Sylvain Augier]] puis par [[Marc Bessou]], mettait en scèn
 Le Chasseur, représentant des forces de l'ordre, devait empêcher les candidats d'atteindre leur destination en premier, ajoutant une dose de suspense à l'émission.
 
 Un fait étonnant peu connu est qu'en 2003, lors d'une édition spéciale pour fêter les 500 ans de l'[[Histoire de France]], les questions posées aux candidats ont été réalisées par des historiens renommés, une première pour une émission de télévision française.
+
+###### Archives questions
+
+Quel titre du répertoire de [[Michel Delpech]], devenu un classique de la chanson française, met en scène une rivalité humoristique entre un chasseur et sa proie ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chanson de [[Michel Delpech]], sortie en 1974, décrit un homme racontant ses aventures de chasse ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle chanson de [[Michel Delpech]] un personnage exprime-t-il sa passion pour la chasse tout en relatant une journée manquée ? <!-- cm003 archivée 2026-11-23 -->

@@ -32,9 +32,7 @@ culture_g_justification: "Grande île touristique française connue pour ses hu�
 ![[Carte_Île d'Oléron.png]]
 ###### Questions
 
-En quelle région française se trouve la [[commune]] de [[Saint-Pierre-d'Oléron]], une destination touristique prisée depuis 2015 ?
-
-Quel territoire est relié au [[continent]] par un [[pont]] depuis 1966 et accueille chaque année de nombreux visiteurs sur son [[échappement émeraude]] ?
+Quelle île de l'archipel charentais est reliée au continent par un pont depuis 1966 ?
 
 Quelle [[île]] de la [[Charente-Maritime]], connue pour ses [[Marais salants]] et la production de l'[[huître Marennes-Oléron]], est la plus grande de la [[France métropolitaine]] après la [[Corse]] ?
 
@@ -47,3 +45,9 @@ Ses plages s'étendent sur environ 100 kilomètres, et elle est reliée au conti
 Elle est réputée pour son agriculture ostréicole, principalement dans la région de [[Marennes-Oléron]], et détient un record étonnant : elle héberge le plus ancien phare de France encore en activité, le [[Phare de Chassiron]], qui a été construit en 1836. 
 
 L'île est également un lieu de villégiature populaire, attirant chaque année des milliers de visiteurs qui apprécient ses paysages variés et son patrimoine authentique.
+
+###### Archives questions
+
+En quelle région française se trouve la [[commune]] de [[Saint-Pierre-d'Oléron]], une destination touristique prisée depuis 2015 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel territoire est relié au [[continent]] par un [[pont]] depuis 1966 et accueille chaque année de nombreux visiteurs sur son [[échappement émeraude]] ? <!-- cm003 remplacée 2026-11-23 -->

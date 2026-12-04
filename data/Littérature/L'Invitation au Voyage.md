@@ -31,9 +31,7 @@ culture_g_justification: "Poème très connu de Baudelaire, régulièrement inte
 
 Quel poème de [[Charles Baudelaire]] publié en 1857 dans le recueil [[Les Fleurs du mal]] évoque un voyage imaginaire vers une terre idéale et exotique ?
 
-Dans quel poème les vers de [[Charles Baudelaire]] invitent-ils à échapper à la réalité en embarquant pour un périple onirique, tel que décrit dans son œuvre publiée en 1857 ?
-
-Quel texte de [[Charles Baudelaire]], contenu dans [[Les Fleurs du mal]], incite à partir vers une destination lointaine et rêvée, et fut publié la même année que son recueil en 1857 ?
+Quel poème de [[Charles Baudelaire]], adressé à Marie Daubrun, a pour refrain « Luxe, calme et volupté » ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Le poème dépeint un monde idéal et exotique inspiré des paysages des Pays-Ba
 Un fait étonnant est que "L'Invitation au Voyage" a été mis en musique par le célèbre compositeur [[Henri Duparc]] en 1870, et cette composition est devenue l'une des mélodies pour voix et piano les plus interprétées dans le répertoire de la musique française. 
 
 En dépit de la censure de certaines parties des "[[Les Fleurs du Mal]]" lors de leur publication, "L'Invitation au Voyage" a été épargné et a contribué à cimenter la réputation de Baudelaire en tant que maître de la description poétique et du symbolisme.
+
+###### Archives questions
+
+Dans quel poème les vers de [[Charles Baudelaire]] invitent-ils à échapper à la réalité en embarquant pour un périple onirique, tel que décrit dans son œuvre publiée en 1857 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel texte de [[Charles Baudelaire]], contenu dans [[Les Fleurs du mal]], incite à partir vers une destination lointaine et rêvée, et fut publié la même année que son recueil en 1857 ? <!-- cm003 remplacée 2026-11-23 -->

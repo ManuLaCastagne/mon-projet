@@ -31,7 +31,7 @@ culture_g_justification: "Artiste électronique connu pour l’album Play, les m
 
 Quel artiste, dont le vrai nom est [[Richard Melville Hall]], a intitulé un de ses albums "[[Play]]" sorti en 1999 et a vu toutes ses pistes utilisées dans des publicités, films ou émissions de télévision ?
 
-Quel musicien est connu pour être un fervent défenseur du [[véganisme]] et des droits des animaux, ayant même nommé un de ses restaurants [[Little Pine]] avant de le vendre en 2020 ?
+Quel musicien américain, militant du [[véganisme]], a ouvert à [[Los Angeles]] le restaurant végan [[Little Pine]] ?
 
 Quel célèbre DJ a raconté dans ses mémoires publiées en 2019, intitulées "[[Then It Fell Apart]]", une anecdote controversée affirmant qu'il avait brièvement fréquenté [[Natalie Portman]] ?
 
@@ -44,3 +44,7 @@ Reconnu pour ses contributions à la musique électronique, son album "Play", so
 Fait étonnant, Moby est un descendant direct de [[Herman Melville]], l'auteur du célèbre roman "Moby-Dick", d'où il tire son surnom d'artiste. 
 
 En plus de sa carrière musicale, Moby est aussi connu pour son militantisme en faveur des droits des animaux et sa défense du véganisme, marquant ainsi son empreinte au-delà de la sphère musicale.
+
+###### Archives questions
+
+Quel musicien est connu pour être un fervent défenseur du [[véganisme]] et des droits des animaux, ayant même nommé un de ses restaurants [[Little Pine]] avant de le vendre en 2020 ? <!-- cm003 remplacée 2026-11-23 -->

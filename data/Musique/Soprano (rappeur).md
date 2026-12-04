@@ -31,11 +31,9 @@ culture_g_justification: "Soprano est une figure très connue du rap français, 
 
 Quel rappeur, né à [[Marseille]], a été membre du groupe de rap [[Psy 4 de la rime]] avant de se lancer dans une carrière solo en 2007 ? <!-- score: 6 -->
 
-En 2015, quel rappeur aux origines comoriennes apparaît dans le clip de la chanson "Mama" interprétée par ses frères Zack et Diego ?
+Quel artiste marseillais a sorti en 2021 l'album « [[Chasseur d'étoiles]] » ?
 
-Quel artiste a sorti un album intitulé [[Chasseur d'étoiles]] en 2021, qui contient une collaboration avec l'ancien membre de [[The Voice]], [[Lilian Renaud]] ?
-
-Quel chanteur a été juré de l'émission [[The Voice Kids]] en France à partir de 2018 aux côtés de [[Jenifer]], [[Patrick Fiori]] et [[Amel Bent]] ?
+Quel artiste a été coach de l'émission [[The Voice Kids]] aux côtés de [[Jenifer]] et de [[Patrick Fiori]] ?
 
 ###### Description
 
@@ -46,3 +44,11 @@ Après s'être lancé en solo, il a marqué l'année 2007 avec la sortie de son 
 Un fait étonnant peu connu est que [[Soprano]] a battu un record en 2019 avec son album "[[Phoenix]]", qui a réalisé la meilleure vente de disques pour un artiste français en cette année, devançant même des icônes internationales. 
 
 En dehors de la musique, il est aussi reconnu pour son engagement humanitaire, notamment en collaborant avec l'association [[UNICEF]] pour améliorer les conditions de vie des enfants dans le monde.
+
+###### Archives questions
+
+En 2015, quel rappeur aux origines comoriennes apparaît dans le clip de la chanson "Mama" interprétée par ses frères Zack et Diego ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel artiste a sorti un album intitulé [[Chasseur d'étoiles]] en 2021, qui contient une collaboration avec l'ancien membre de [[The Voice]], [[Lilian Renaud]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chanteur a été juré de l'émission [[The Voice Kids]] en France à partir de 2018 aux côtés de [[Jenifer]], [[Patrick Fiori]] et [[Amel Bent]] ? <!-- cm003 remplacée 2026-11-23 -->

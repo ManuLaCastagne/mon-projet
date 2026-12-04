@@ -29,11 +29,9 @@ culture_g_justification: "Émission culte de la télévision jeunesse française
 
 ###### Questions
 
-Quel programme télévisé, diffusé de 1974 à 1982, a marqué les esprits avec le générique composé par [[Roger Pouly]] ?
+Quelle émission jeunesse, diffusée de 1974 à 1982, compte 968 épisodes ?
 
-Quelle émission culte des années [[70]] a révélé le personnage de [[Casimir]] accompagné d'une musique reconnaissable dès les premières notes ?
-
-Quel événement musical, lié à une série pour enfants, a fêté ses 40 ans en 2014 avec le retour de [[Casimir]] et d'autres personnages emblématiques ?
+Quelle émission jeunesse des années 1970 a fait connaître le dinosaure orange [[Casimir]] ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ L'un de ses personnages les plus emblématiques est [[Casimir]], un gros dinosau
 La musique entraînante du générique, composée par [[Roger Pouly]], a marqué des générations d'enfants et reste reconnaissable dès les premières notes.  
 
 Fait intéressant, [[L'Île aux enfants]] a été l'une des premières émissions en France à incorporer des marionnettes de taille réelle, un concept précurseur qui a inspiré de nombreux autres programmes pour enfants.
+
+###### Archives questions
+
+Quel événement musical, lié à une série pour enfants, a fêté ses 40 ans en 2014 avec le retour de [[Casimir]] et d'autres personnages emblématiques ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel programme télévisé, diffusé de 1974 à 1982, a marqué les esprits avec le générique composé par [[Roger Pouly]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission culte des années [[70]] a révélé le personnage de [[Casimir]] accompagné d'une musique reconnaissable dès les premières notes ? <!-- cm003 remplacée 2026-11-23 -->

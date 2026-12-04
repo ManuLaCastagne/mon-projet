@@ -29,11 +29,9 @@ culture_g_justification: "Comédie française connue surtout par les amateurs du
 
 ###### Questions
 
-Dans quel film de [[cinéma]] de 2001, réalisé par [[Charles Nemes]], peut-on voir des parodies de films d'action où les personnages [[Georges]] et [[Gérard]] doivent désamorcer une bombe au sommet de la [[Tour Montparnasse]]?
+Quel film marque en 2001 la première apparition d'[[Éric Judor]] et [[Ramzy Bedia]] dans des rôles principaux au cinéma ?
 
-Quel film humoristique français, interprété par [[Éric Judor]] et [[Ramzy Bedia]], raconte une histoire rocambolesque se déroulant dans un gratte-ciel parisien spécifiquement en l'an 2001?
-
-Dans quel long-métrage sorti en 2001, une catastrophe est déclenchée par deux laveurs de vitres sur le gratte-ciel de la [[Tour Montparnasse]]?
+Dans quelle comédie de Charles Nemes, sortie en 2001, deux laveurs de carreaux se retrouvent-ils au milieu d'une prise d'otages ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Ce film parodie les films d'action américains et se déroule principalement dan
 Un fait étonnant à propos de ce film est qu'il a nécessité de véritables cascadeurs et experts pour réaliser les séquences sur le toit de la tour, ce qui était particulièrement novateur et risqué pour une comédie française à cette époque. 
 
 [[La Tour Montparnasse infernale]] a rapidement acquis un statut culte, grâce à son humour absurde et ses répliques devenues célèbres, inscrivant le duo [[Éric et Ramzy]] dans l'histoire de la comédie française du début des années 2000.
+
+###### Archives questions
+
+Dans quel film de [[cinéma]] de 2001, réalisé par [[Charles Nemes]], peut-on voir des parodies de films d'action où les personnages [[Georges]] et [[Gérard]] doivent désamorcer une bombe au sommet de la [[Tour Montparnasse]]? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel long-métrage sorti en 2001, une catastrophe est déclenchée par deux laveurs de vitres sur le gratte-ciel de la [[Tour Montparnasse]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film humoristique français, interprété par [[Éric Judor]] et [[Ramzy Bedia]], raconte une histoire rocambolesque se déroulant dans un gratte-ciel parisien spécifiquement en l'an 2001? <!-- cm003 remplacée 2026-11-23 -->
