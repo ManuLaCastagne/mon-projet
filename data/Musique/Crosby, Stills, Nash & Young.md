@@ -29,7 +29,7 @@ Quel supergroupe folk rock a sorti l'album "[[Déjà Vu]]" en [[1970]] ?
 
 Quel groupe a interprété la chanson "[[Ohio]]" en réponse à la fusillade de [[Kent State]] en [[1970]] ?
 
-Quel groupe formé de [[David Crosby]], [[Stephen Stills]], [[Graham Nash]] et [[Neil Young]] a joué au festival de [[Woodstock]] en [[1969]] ?
+Quel supergroupe de folk rock, réunissant d'anciens membres des [[The Byrds|Byrds]], du [[Buffalo Springfield]] et des [[The Hollies|Hollies]], a joué au festival de [[Woodstock]] en 1969 ?
 
 ###### Description
 
@@ -40,3 +40,7 @@ Quel groupe formé de [[David Crosby]], [[Stephen Stills]], [[Graham Nash]] et [
 Fait peu connu, leur album "Déjà Vu", sorti en 1970, s'est vendu à plus de deux millions d'exemplaires aux [[États-Unis]] en seulement deux semaines, établissant un record à l'époque. 
 
 Malgré leur immense succès, le groupe a souvent connu des tensions internes, ce qui n'a pas empêché leur entrée au [[Rock and Roll Hall of Fame]] à deux reprises : une fois collectivement, et individuellement pour chacun de ses membres.
+
+###### Archives questions
+
+Quel groupe formé de [[David Crosby]], [[Stephen Stills]], [[Graham Nash]] et [[Neil Young]] a joué au festival de [[Woodstock]] en [[1969]] ? <!-- cm003 remplacée 2026-11-23 -->

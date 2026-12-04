@@ -32,11 +32,9 @@ culture_g_justification: "Ouvrage d’art français remarquable, mais générale
 ![[Carte_Pont de Saint-Nazaire.png]]
 ###### Questions
 
-Quel est le nom du [[pont]] qui, inauguré en 1975, relie les villes de [[Saint-Nazaire]] et de [[Saint-Brévin-les-Pins]] en traversant l'estuaire de la [[Loire]] ?
+Quel pont à haubans, inauguré en 1975, franchit l'estuaire de la [[Loire]] pour rejoindre [[Saint-Brevin-les-Pins]] sur la rive gauche ?
 
-Quel est le plus long [[pont à haubans]] de France métropolitaine jusqu'en 1995, qui mesure 3 356 mètres de longueur totale ?
-
-Quel ouvrage d'art, construit pour améliorer les connexions entre la rive droite et la rive gauche de la [[Loire]], est devenu un symbole d'[[ingénierie civile]] en [[Bretagne]] ?
+Quel pont de l'estuaire de la [[Loire]], long de 3 356 mètres avec ses viaducs d'accès, fut le plus long pont de France pendant près de 50 ans ?
 
 ###### Description
 
@@ -47,3 +45,11 @@ Avec une longueur impressionnante de 3 356 mètres, c'est l'un des ponts suspend
 Un fait étonnant est qu'au moment de son ouverture, il était le plus long pont d'Europe d'un seul tenant, un record qu'il a conservé pendant plusieurs années. 
 
 Le pont joue un rôle crucial dans la connexion entre les deux rives de la Loire, facilitant le transit quotidien de milliers de véhicules entre la région de [[Loire-Atlantique]] et le reste de la [[Bretagne]].
+
+###### Archives questions
+
+Quel est le nom du [[pont]] qui, inauguré en 1975, relie les villes de [[Saint-Nazaire]] et de [[Saint-Brévin-les-Pins]] en traversant l'estuaire de la [[Loire]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage d'art, construit pour améliorer les connexions entre la rive droite et la rive gauche de la [[Loire]], est devenu un symbole d'[[ingénierie civile]] en [[Bretagne]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le plus long [[pont à haubans]] de France métropolitaine jusqu'en 1995, qui mesure 3 356 mètres de longueur totale ? <!-- cm003 remplacée 2026-11-23 -->

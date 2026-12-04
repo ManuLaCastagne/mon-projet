@@ -31,7 +31,7 @@ culture_g_justification: "Grande figure de la chanson francophone, régulièreme
 
 Quel chanteur, fils de [[Jules Dassin]], a commencé sa carrière en France malgré ses racines américaines et a obtenu un énorme succès avec le tube "[[Les Champs-Élysées]]" en 1969 ?
 
-Qui est le célèbre chanteur ayant interprété "[[L'Été indien]]", dont le véritable nom est [[Joseph Ira Dassin]], né à New York en 1938 ?
+Quel chanteur né à [[Brooklyn]] en 1938 a interprété « [[L'Été indien]] » ?
 
 Quel artiste, ayant également une formation académique en [[Anthropologie]] à l'université du [[Michigan]], a gagné en popularité avec le single "[[Salut les amoureux]]" en 1972 ?
 
@@ -44,3 +44,7 @@ Né en 1938 à [[New York]], il a déménagé en France où il a su séduire un 
 Fait peu connu mais fascinant : [[Joe Dassin]] est le premier chanteur non-français à avoir remporté un disque d'or en France, un exploit qui illustre sa popularité transcendant les frontières.
 
 Décédé tragiquement en 1980, à l’âge de 41 ans à [[Papeete]] en [[Polynésie française]], il laisse derrière lui un héritage musical inoubliable, célébré encore aujourd'hui à travers de nombreux hommages.
+
+###### Archives questions
+
+Qui est le célèbre chanteur ayant interprété "[[L'Été indien]]", dont le véritable nom est [[Joseph Ira Dassin]], né à New York en 1938 ? <!-- cm003 remplacée 2026-11-23 -->

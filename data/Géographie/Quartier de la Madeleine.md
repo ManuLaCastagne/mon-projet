@@ -28,9 +28,7 @@ culture_g_justification: "Quartier parisien principalement identifié par l’é
 
 ###### Questions
 
-Quel est le [[quartier]] de [[Paris]] où se trouve l'église de la [[Madeleine]], dont la construction a commencé en [[1764]] et s'est achevée en [[1842]] ? <!-- score: 10 -->
-
-Dans quel [[quartier]] de [[Paris]] a-t-on inauguré en [[1837]] le célèbre magasin [[Au Printemps]], bien avant son déménagement actuel sur le boulevard Haussmann ?
+Quelle subdivision administrative de [[Paris]], la 31e, tire son nom de l'église néoclassique achevée en 1842 dans le [[8e arrondissement de Paris|8e arrondissement]] ?
 
 Quel est le [[quartier]] du [[8e arrondissement (Paris)]] où le magasin de luxe [[Fauchon]] a ouvert ses portes pour la première fois en [[1886]] ?
 
@@ -43,3 +41,9 @@ Ce quartier est entouré par le [[boulevard Haussmann]], l'[[avenue des Champs-�
 Ce qui est moins connu, c'est que le quartier abrite également l'une des plus anciennes bijouteries de la capitale, la maison [[Boucheron]], fondée en 1858, située exclusivement historique depuis plus de 150 ans sur la place [[Vendôme]]. 
 
 En 2021, un projet ambitieux a commencé : le réaménagement de la place de la Madeleine pour lui donner un aspect plus végétalisé, confirmant le quartier comme un lieu évolutif tout en restant fidèle à son riche passé.
+
+###### Archives questions
+
+Quel est le [[quartier]] de [[Paris]] où se trouve l'église de la [[Madeleine]], dont la construction a commencé en [[1764]] et s'est achevée en [[1842]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel [[quartier]] de [[Paris]] a-t-on inauguré en [[1837]] le célèbre magasin [[Au Printemps]], bien avant son déménagement actuel sur le boulevard Haussmann ? <!-- cm003 archivée 2026-11-23 -->

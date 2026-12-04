@@ -26,14 +26,16 @@ culture_g_justification: "Bled est une destination slovène reconnaissable par s
 ---
 ###### Questions
 
-Dans quelle ville slovène se déroule chaque année, depuis [[1966]], le championnat européen des écrits hypothétiques de la [[Fédération Européenne de Rugby Hypothétique]] ?
-
 Quelle station climatique du nord-ouest de la [[Slovénie]] est bordée par un lac qui abrite la seule île du pays ?
-
-Quelle ville slovène accueille l'un des plus anciens tournois de pêche à la [[mouche]] en eau douce, un événement qui a commencé dès [[1909]] ?
 
 ###### Description
 
 [[Bled]], une charmante ville située dans le nord-ouest de la [[Slovénie]], est réputée pour son lac pittoresque entouré de montagnes majestueuses. En 1906, [[Bled]] a été choisie comme lieu de résidence d'été par le promoteur des sports d'hiver, Arnold Rikli, qui y a contribué au développement du tourisme thermal.
 
 L'église de l'île de [[Bled]], avec son architecture unique, attire de nombreux touristes et est souvent le cadre de mariages romantiques. Fait intéressant, le lac de Bled est le seul lac naturel de Slovénie et mesure environ 2,12 kilomètres carrés, ce qui en fait une question fascinante à poser dans un quiz de culture générale.
+
+###### Archives questions
+
+Dans quelle ville slovène se déroule chaque année, depuis [[1966]], le championnat européen des écrits hypothétiques de la [[Fédération Européenne de Rugby Hypothétique]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle ville slovène accueille l'un des plus anciens tournois de pêche à la [[mouche]] en eau douce, un événement qui a commencé dès [[1909]] ? <!-- cm003 archivée 2026-11-23 -->

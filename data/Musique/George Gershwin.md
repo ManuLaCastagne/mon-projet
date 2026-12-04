@@ -31,9 +31,9 @@ culture_g_justification: "Compositeur américain central pour les liens entre ja
 
 Quel compositeur américain a créé la célèbre œuvre [[Rhapsody in Blue]] qui a été présentée pour la première fois en 1924 au [[Aeolian Hall]] de [[New York]] ?
 
-Quel musicien a composé l'opéra [[Porgy and Bess]], inspiré du roman de [[DuBose Heyward]], qui a été créé en 1935 et est considéré comme un chef-d'œuvre du théâtre musical américain ?
+Quel compositeur américain a écrit l'opéra [[Porgy and Bess]], créé en 1935 d'après le roman de [[DuBose Heyward]] ?
 
-Quel compositeur est connu pour ses collaborations avec son frère [[Ira Gershwin]], ayant produit des œuvres emblématiques telles que [[An American in Paris]], créée en 1928, qui combine musique classique et jazz ?
+Quel compositeur américain a créé en 1928 le poème symphonique « [[An American in Paris]] » ?
 
 ###### Description
 
@@ -44,3 +44,9 @@ Il est particulièrement connu pour son œuvre "Rhapsody in Blue", créée en 19
 Un fait étonnant à propos de [[George Gershwin]] est qu'en 1928, lors d'un voyage en Europe, il s'est lié d'amitié avec le compositeur [[Maurice Ravel]], qui a été tellement impressionné par son talent qu'il a refusé de le prendre comme élève, de peur de nuire à sa créativité unique. 
 
 Malheureusement, [[George Gershwin]] est décédé prématurément d'une tumeur cérébrale à l'âge de 38 ans, le 11 juillet 1937, laissant derrière lui un héritage musical indélébile.
+
+###### Archives questions
+
+Quel compositeur est connu pour ses collaborations avec son frère [[Ira Gershwin]], ayant produit des œuvres emblématiques telles que [[An American in Paris]], créée en 1928, qui combine musique classique et jazz ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel musicien a composé l'opéra [[Porgy and Bess]], inspiré du roman de [[DuBose Heyward]], qui a été créé en 1935 et est considéré comme un chef-d'œuvre du théâtre musical américain ? <!-- cm003 remplacée 2026-11-23 -->

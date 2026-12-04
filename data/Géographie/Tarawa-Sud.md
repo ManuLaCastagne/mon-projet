@@ -28,12 +28,18 @@ culture_g_justification: "Capitale et atoll du Pacifique liés à une bataille d
 ![[Carte_Tarawa-Sud.png]]
 ###### Questions
 
-Quelle est la capitale administrative des [[Kiribati]] qui a accueilli les négociations climatiques des [[Nations Unies]] en 2010 ?
+Quelle est la capitale des [[Kiribati]] ?
 
-Quel atoll de [[l'océan Pacifique]] est devenu célèbre pour sa résistance héroïque pendant la [[Seconde Guerre mondiale]], notamment lors de la bataille de [[Tarawa]] en 1943 ?
-
-Quel lieu a été nommé capitale de la [[République de Kiribati]] en 1979, remplaçant [[Bairiki]] ?
+Quelle capitale d'un État du Pacifique englobe depuis 1972 [[Betio]], ancien chef-lieu de la colonie britannique ?
 
 ###### Description
 
 [[Tarawa-Sud]], capitale des [[Kiribati]], est située sur l'atoll de Tarawa dans l'océan Pacifique. Cette agglomération est particulièrement notable pour son rôle historique dans la bataille de Tarawa, qui a eu lieu en 1943 durant la Seconde Guerre mondiale. En 1979, les Kiribati ont obtenu leur indépendance, et [[Tarawa-Sud]] est devenue le centre administratif et politique de la nation. La région est également connue pour ses défis environnementaux, y compris l'élévation du niveau de la mer, qui menace l'habitat de ses habitants.
+
+###### Archives questions
+
+Quel atoll de [[l'océan Pacifique]] est devenu célèbre pour sa résistance héroïque pendant la [[Seconde Guerre mondiale]], notamment lors de la bataille de [[Tarawa]] en 1943 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle est la capitale administrative des [[Kiribati]] qui a accueilli les négociations climatiques des [[Nations Unies]] en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu a été nommé capitale de la [[République de Kiribati]] en 1979, remplaçant [[Bairiki]] ? <!-- cm003 remplacée 2026-11-23 -->
