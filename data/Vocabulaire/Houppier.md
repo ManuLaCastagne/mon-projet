@@ -15,6 +15,7 @@ indice_5 :
 indice_6 : 
   - Photosynthèse
 ---
+![Image de Houppier](https://upload.wikimedia.org/wikipedia/commons/6/6d/Berdorf_%28LU%29%2C_Aesbachtal_--_2015_--_6390.jpg)
 
 ![Image de Houppier]()
 

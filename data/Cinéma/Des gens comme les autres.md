@@ -28,7 +28,7 @@ Quel drame, premier long métrage réalisé par [[Robert Redford]], a reçu l'Os
 
 Quel film américain de 1980 adapte un roman publié en 1976 par Judith Guest ?
 
-Quel film de 1980 a valu à son réalisateur, un acteur passé derrière la caméra, l'Oscar du meilleur réalisateur dès son premier long métrage ?
+Quel film de 1980 a valu à [[Timothy Hutton]] l'Oscar du meilleur acteur dans un second rôle ?
 
 ###### Description
 

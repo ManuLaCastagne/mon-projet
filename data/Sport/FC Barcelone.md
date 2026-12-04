@@ -23,7 +23,8 @@ questions:
 culture_g_score: 96
 culture_g_justification: "Club mondialement célèbre, le Barça est un sujet extrêmement rentable grâce à son histoire, ses joueurs, ses titres, sa ville et sa culture."
 ---
-![Image de FC Barcelone](https://upload.wikimedia.org/wikipedia/commons/2/2d/Le_FC_Barcelone_en_juin_1905.jpg)
+![Image de FC Barcelone](https://upload.wikimedia.org/wikipedia/commons/7/75/Camp_Nou_-_FC_Barcelona%2C_SP%285%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2d/Le_FC_Barcelone_en_juin_1905.jpg -->
 
 ###### Questions
 

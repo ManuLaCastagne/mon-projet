@@ -25,7 +25,8 @@ questions:
 culture_g_score: 72
 culture_g_justification: "Série capitale de Goya, rentable pour l’art espagnol, la satire politique, le fantastique et la gravure, même si elle reste spécialisée."
 ---
-![Image de Les Caprices](https://upload.wikimedia.org/wikipedia/commons/6/60/Hamelin_-_Les_caprices_de_Rouen_2025-03-22.jpg)
+![Image de Les Caprices](https://upload.wikimedia.org/wikipedia/commons/5/52/L%27exposition_%22Goya%2C_Les_Caprices%22.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/60/Hamelin_-_Les_caprices_de_Rouen_2025-03-22.jpg -->
 
 ###### Questions
 

@@ -25,12 +25,12 @@ creation: cm033
 
 Quel film de [[François Ozon]], sorti en 2002, adapte une pièce policière de Robert Thomas ?
 
-Dans quel film de 2002, le maître de maison est-il retrouvé assassiné à la veille de Noël, au milieu de suspectes qui ont chacune un secret ?
+Dans quel film de 2002 le maître de maison est-il retrouvé assassiné la veille de Noël, au milieu de suspectes qui ont chacune un secret ?
 
 Quel film réunit [[Catherine Deneuve]], [[Fanny Ardant]] et [[Isabelle Huppert]] dans une distribution presque entièrement féminine ?
 
 ###### Description
 
-« Huit Femmes » est un film franco-italien réalisé par [[François Ozon]] et sorti en 2002. C'est la seconde adaptation au cinéma de la pièce de théâtre du même nom de Robert Thomas.
+« Huit Femmes » (ou « 8 femmes ») est un film franco-italien réalisé par [[François Ozon]] et sorti en 2002. C'est la seconde adaptation au cinéma de la pièce de théâtre du même nom de Robert Thomas.
 
 Dans les années 1950, alors qu'on prépare Noël dans une grande demeure bourgeoise, le maître de maison est retrouvé assassiné dans son lit. Autour de lui, huit femmes, dont chacune a un secret, deviennent toutes suspectes. La distribution, presque uniquement féminine, réunit notamment [[Catherine Deneuve]], [[Fanny Ardant]] et [[Isabelle Huppert]].

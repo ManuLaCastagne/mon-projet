@@ -19,7 +19,8 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Niké est une déesse grecque classique, particulièrement rentable grâce à la Victoire de Samothrace, aux symboles de victoire et à son nom culturel."
 ---
-![Image de Niké](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nike_Vaporfly_Cut_in_Half.png)
+![Image de Niké](https://upload.wikimedia.org/wikipedia/commons/e/ec/Nike_akroterion_statuette_from_Epidaurus_01.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0d/Nike_Vaporfly_Cut_in_Half.png -->
 
 ###### Questions
 
