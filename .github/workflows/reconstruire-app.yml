@@ -1,0 +1,29 @@
+# CM-046 : quand le coffre change sur main (fiches ou facettes), demander à Cloudflare de reconstruire l'application
+# Culture Max, pour que les fiches de la nuit arrivent sur l'iPhone sans attendre une fusion dans culture-max.
+#
+# Réglage unique (par le PO) : créer un « Deploy Hook » dans Cloudflare (Workers & Pages > culture-max > Settings >
+# Builds > Deploy Hooks, branche main) et enregistrer son adresse comme secret CULTUREMAX_DEPLOY_HOOK de ce dépôt
+# (Settings > Secrets and variables > Actions). L'adresse est un secret : elle ne doit jamais apparaître dans le dépôt.
+name: Reconstruire l'application
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "outils/facettes/resultats/**"]
+  workflow_dispatch: {}
+concurrency:
+  group: reconstruire-app
+  cancel-in-progress: true
+jobs:
+  declencher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Déclencher la construction Cloudflare
+        env:
+          CROCHET: ${{ secrets.CULTUREMAX_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$CROCHET" ]; then
+            echo "::warning::Secret CULTUREMAX_DEPLOY_HOOK absent : aucune reconstruction demandée."
+            exit 0
+          fi
+          curl -fsS -X POST "$CROCHET" -o /dev/null -w "Cloudflare a répondu %{http_code}\n"

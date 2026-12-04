@@ -27,18 +27,10 @@ culture_g_justification: "Le premier 10 parfait olympique en gymnastique en fait
 
 ###### Questions
 
-Quel est le nom de l'athlète qui, lors des [[Jeux olympiques de Montréal]] en [[1976]], a obtenu le premier score parfait de 10 en gymnastique artistique ?
-
-Quelle gymnaste a détenu le record du monde pour être la plus jeune championne olympique de gymnastique, à l'âge de 14 ans, en [[1976]] ?
-
-Quelle sportive a réalisé une performance historique aux [[Finales de la Coupe du monde de gymnastique]] en [[1978]], remportant trois médailles d'or à [[Strasbourg]] ?
+Quel est le nom de l'athlète qui, lors de [[Montréal 1976]], a obtenu le premier score parfait de 10 en gymnastique artistique à 14 ans ?
 
 ###### Description
 
 [[Nadia Comaneci]] est née à [[Onești]], en Roumanie, le 12 novembre 1961. 
 
 Elle est devenue une légende du sport en 1976, à l'âge de 14 ans, lors des Jeux olympiques d'été de [[Montréal]], en obtenant le premier score parfait de 10.0 en gymnastique. 
-
-Un fait étonnant est qu'elle est surnommée "le moineau des Carpates" en raison de sa légèreté et de sa grâce sur les appareils. 
-
-En 2001, [[Nadia Comaneci]] a acquis la nationalité américaine, bien qu'elle reste une figure emblématique de la gymnastique roumaine.

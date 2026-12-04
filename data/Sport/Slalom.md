@@ -1,27 +1,27 @@
 ---
-tags: 
+tags:
   - Sport
   - None
   - Années_1900
   - XXe
-debut: 
-fin: 
-indice_1 : 
+debut:
+fin:
+indice_1:
   - Ski alpin
-indice_2 : 
+indice_2:
   - Coupe du Monde de ski
-indice_3 : 
+indice_3:
   - Marcel Hirscher
-indice_4 : 
+indice_4:
   - Mikaela Shiffrin
-indice_5 : 
+indice_5:
   - Slalom géant
-indice_6 : 
+indice_6:
   - Portillon de départ
 questions:
- - Quel mot norvégien désigne  l'épreuve de ski alpin consistant en une succession de virages imposés par des portes matérialisées par des piquets?
+  - Quel mot norvégien désigne  l'épreuve de ski alpin consistant en une succession de virages imposés par des portes matérialisées par des piquets?
 culture_g_score: 80
-culture_g_justification: "Épreuve classique du ski alpin, fréquemment liée à Killy, Stenmark, aux Jeux olympiques et aux différentes variantes de slalom."
+culture_g_justification: Épreuve classique du ski alpin, fréquemment liée à Killy, Stenmark, aux Jeux olympiques et aux différentes variantes de slalom.
 ---
 ![Image de Slalom](https://upload.wikimedia.org/wikipedia/commons/4/43/Slalom_-_Vittorio_Gassman_e_Adolfo_Celi.png)
 
@@ -29,7 +29,7 @@ culture_g_justification: "Épreuve classique du ski alpin, fréquemment liée à
 
 Quel sport pratiquait [[Jean-Claude Killy]] en 1968 lorsqu'il a remporté trois médailles d'or aux [[Jeux olympiques d'hiver]] de [[Grenoble]] ?
 
-Quel événement des [[Jeux olympiques d'hiver]] de [[1948]] a été remporté par [[Gretchen Fraser]], devenant ainsi la première Américaine à gagner une médaille d'or dans une compétition de ski alpin ?
+Quel mot norvégien désigne l'épreuve de ski alpin consistant en une succession de virages imposés par des portes matérialisées par des piquets ?
 
 Dans quelle discipline [[Ingemar Stenmark]] a-t-il remporté ses deux premières médailles d'or olympiques lors des [[Jeux olympiques d'hiver]] de [[1980]] à [[Lake Placid]] ?
 
