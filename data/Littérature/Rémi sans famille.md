@@ -31,9 +31,7 @@ culture_g_justification: "Classique de la littérature jeunesse française, conn
 
 Quel roman, écrit par [[Hector Malot]] et publié en 1878, raconte les aventures d'un garçon vendu par ses parents adoptifs à un artiste itinérant nommé [[Vitalis]] ?
 
-Dans quelle œuvre littéraire trouve-t-on un personnage nommé [[Rémi]], qui voyage à travers la France avec une troupe d'animaux et un musicien ambulant ?
-
-Quel livre a été adapté en série télévisée en 1977, mettant en scène un enfant qui découvre ses véritables origines après avoir été séparé de sa famille à un jeune âge ?
+Quel roman, paru en feuilleton dans le journal « Le Siècle » de 1877 à 1878, raconte la vie d'un enfant abandonné ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ L'histoire suit le jeune orphelin [[Rémi]], qui est vendu à [[Vitalis]], un ar
 Un fait étonnant est que ce roman est l'un des premiers récits littéraires à introduire le concept d'une famille de substitution, révolutionnant la façon dont la littérature pour enfants aborde la notion de famille.
 
 Bien que souvent adapté, notamment en série télévisée et films, l'ouvrage n'a jamais perdu sa popularité depuis sa publication.
+
+###### Archives questions
+
+Quel livre a été adapté en série télévisée en 1977, mettant en scène un enfant qui découvre ses véritables origines après avoir été séparé de sa famille à un jeune âge ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre littéraire trouve-t-on un personnage nommé [[Rémi]], qui voyage à travers la France avec une troupe d'animaux et un musicien ambulant ? <!-- cm003 archivée 2026-11-23 -->

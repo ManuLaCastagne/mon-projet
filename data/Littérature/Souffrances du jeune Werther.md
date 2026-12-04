@@ -29,11 +29,9 @@ culture_g_justification: "Classique de Goethe, précurseur du romantisme, fréqu
 
 ###### Questions
 
-Dans quel roman publié en 1774 par [[Johann Wolfgang von Goethe]], le personnage principal nommé [[Werther]] tombe-t-il amoureux de [[Charlotte]], une femme déjà promise à un autre, conduisant à une fin tragique ?
+Dans quel roman de [[Johann Wolfgang von Goethe]], paru en 1774, le héros s'éprend-il de [[Charlotte]], déjà promise à un autre ?
 
-Quelle œuvre littéraire, considérée comme le point de départ du mouvement [[Sturm und Drang]], a marqué la société de son époque par son exploration des émotions et son impact sur l'épidémie de suicides parmi les jeunes lecteurs ?
-
-Dans quel livre de [[Johann Wolfgang von Goethe]], souvent vu comme un précurseur du romantisme, retrouve-t-on une écriture sous forme de lettres, témoignant de la détresse amoureuse et existentielle du protagoniste ?
+Quel roman épistolaire, œuvre majeure du [[Sturm und Drang]], fut publié anonymement à la foire de Leipzig en 1774 ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ L’œuvre s'inspire des expériences personnelles de Goethe, notamment de son p
 Fait étonnant, le roman a eu une telle influence que l'on a observé un phénomène, nommé *effet Werther*, où des vagues de suicides par imitation eurent lieu après sa publication, un exemple inquiétant de l'impact psychosocial que la littérature peut exercer sur son lectorat. 
 
 De plus, le livre a été à l'origine interdit dans certains pays européens en raison de ses thèmes, ce qui ne fit qu'augmenter sa popularité et sa diffusion à travers le continent, établissant Goethe comme l'un des écrivains les plus influents de son temps.
+
+###### Archives questions
+
+Dans quel roman publié en 1774 par [[Johann Wolfgang von Goethe]], le personnage principal nommé [[Werther]] tombe-t-il amoureux de [[Charlotte]], une femme déjà promise à un autre, conduisant à une fin tragique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre littéraire, considérée comme le point de départ du mouvement [[Sturm und Drang]], a marqué la société de son époque par son exploration des émotions et son impact sur l'épidémie de suicides parmi les jeunes lecteurs ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel livre de [[Johann Wolfgang von Goethe]], souvent vu comme un précurseur du romantisme, retrouve-t-on une écriture sous forme de lettres, témoignant de la détresse amoureuse et existentielle du protagoniste ? <!-- cm003 archivée 2026-11-23 -->

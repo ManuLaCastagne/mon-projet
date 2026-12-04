@@ -29,11 +29,7 @@ culture_g_justification: "Recueil de Perrault à l’origine de contes universel
 
 ###### Questions
 
-Quel recueil de [[contes]] publié en 1697 est attribué à [[Charles Perrault]] et contient des histoires comme "[La Belle au bois dormant]" et "[Le Petit Chaperon rouge]" ?
-
-Quel livre de [[littérature française]] regroupe des histoires transmises par [[tradition orale]], et doit son titre à l'image traditionnelle de [[la mère l'Oye]] qui raconte des fables aux enfants ? <!-- score: 8 -->
-
-Quel ouvrage, souvent considéré comme un pilier des [[contes de fées]], a été publié sous le règne du roi [[Louis XIV]] et marque une étape importante dans la fixation écrite des [[contes populaires]] ?
+Sous quel titre, inscrit au dos du volume, connaît-on le recueil de [[Charles Perrault]] paru en 1697 avec « [[La Belle au bois dormant]] » ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ Le livre, dont le titre complet est *Histoires ou contes du temps passé, avec d
 Un fait étonnant est que le titre "Les Contes de ma mère l'Oye" a été inspiré par l'existence d'une figure allégorique, une vieille femme conteuse, censée incarner la tradition orale du conte populaire en Europe, mais qui n'a jamais réellement existé. 
 
 En 1910, le compositeur [[Maurice Ravel]] s'inspira de ce recueil pour créer une suite musicale du même nom, contribuant ainsi à perpétuer la renommée de ces contes à travers les arts.
+
+###### Archives questions
+
+Quel recueil de [[contes]] publié en 1697 est attribué à [[Charles Perrault]] et contient des histoires comme "[La Belle au bois dormant]" et "[Le Petit Chaperon rouge]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage, souvent considéré comme un pilier des [[contes de fées]], a été publié sous le règne du roi [[Louis XIV]] et marque une étape importante dans la fixation écrite des [[contes populaires]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel livre de [[littérature française]] regroupe des histoires transmises par [[tradition orale]], et doit son titre à l'image traditionnelle de [[la mère l'Oye]] qui raconte des fables aux enfants ? <!-- score: 8 --> <!-- cm003 archivée 2026-11-23 -->

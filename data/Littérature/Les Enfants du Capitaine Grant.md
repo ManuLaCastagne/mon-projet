@@ -31,7 +31,7 @@ culture_g_justification: "Roman d’aventures classique de Jules Verne, riche en
 
 Dans quel roman de [[Jules Verne]], publié en 1868, une expédition suit un indice contenu dans une bouteille lancée à la mer pour retrouver un capitaine disparu ?
 
-Quel ouvrage de la série [[Voyages extraordinaires]] met en scène les enfants de [[Lord Glenarvan]] et leur périple à travers des pays comme [[Chili]], [[Argentine]], et [[Australie]] ?
+Quel roman des [[Voyages extraordinaires]] voit [[Lord Glenarvan]] parcourir le [[Chili]], l'[[Argentine]] et l'[[Australie]] à la recherche d'un naufragé ?
 
 Quel récit d'aventure se déroule partiellement le long du [[37e parallèle]] sud et fait partie de la littérature française du XIXe siècle ?
 
@@ -44,3 +44,7 @@ La particularité fascinante de ce livre est qu'il introduit pour la première f
 [[Lord Glenarvan]], l'un des personnages principaux, embarque avec sa femme [[Lady Helena]] et le géographe [[Paganel]], dans une quête épique pour retrouver le capitaine disparu à travers plusieurs continents, illustrant ainsi l'esprit d'aventure et de découverte de Verne. 
 
 Fait étonnant, ce roman fait partie d'une trilogie dans les [[Voyages Extraordinaires]], précédant [[Vingt Mille Lieues sous les mers]] (1870), dont les connexions entre les histoires sont souvent méconnues du public.
+
+###### Archives questions
+
+Quel ouvrage de la série [[Voyages extraordinaires]] met en scène les enfants de [[Lord Glenarvan]] et leur périple à travers des pays comme [[Chili]], [[Argentine]], et [[Australie]] ? <!-- cm003 remplacée 2026-11-23 -->

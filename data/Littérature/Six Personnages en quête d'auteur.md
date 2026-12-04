@@ -33,8 +33,10 @@ Quel est le titre de l'œuvre écrite par [[Luigi Pirandello]] en 1921 qui a mar
 
 Dans quelle pièce de théâtre créée à [[Rome]] en 1921, six personnages fictifs interrompent une répétition théâtrale pour demander aux acteurs de réaliser leur drame inachevé ?
 
-Quel ouvrage a valu à son auteur italien la reconnaissance internationale en 1921, en introduisant un concept novateur de personnages autonomes en quête d'un écrivain ?
-
 ###### Description
 
 [[Six Personnages en quête d'auteur]] est une œuvre théâtrale emblématique écrite par [[Luigi Pirandello]], publiée en 1921. Cette pièce emblématique du théâtre de l'absurde explore les interactions complexes entre réalité et fiction, à travers six personnages abandonnés par leur créateur à la recherche désespérée d'un écrivain pour achever leur histoire. Un fait étonnant est que le jour de sa première représentation au [[Théâtre Valle]] à Rome, des spectateurs ont lancé des tomates sur scène, soulignant ainsi la controverse que la pièce a suscitée à l'époque. Ce chef-d'œuvre a joué un rôle crucial dans l'attribution du prix [[Nobel de littérature]] à Pirandello en 1934, soulignant son impact durable sur la littérature mondiale.
+
+###### Archives questions
+
+Quel ouvrage a valu à son auteur italien la reconnaissance internationale en 1921, en introduisant un concept novateur de personnages autonomes en quête d'un écrivain ? <!-- cm003 archivée 2026-11-23 -->

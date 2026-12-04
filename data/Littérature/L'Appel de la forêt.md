@@ -34,10 +34,6 @@ verifie_cm034: "2026-11-25"
 
 Quel roman de [[Jack London]], publié en 1903, raconte l'histoire d'un chien domestique nommé Buck qui retrouve ses instincts sauvages dans le Grand Nord, au Yukon ?
 
-Dans quel livre, considéré comme un classique de la littérature américaine, explore-t-on les thèmes de la survie et de l'appel de la nature sauvage ?  
-
-Quel ouvrage, souvent associé à la ruée vers l'or du [[Klondike]], est un exemple emblématique du genre de la fiction d'aventure ?
-
 ###### Description
 
 [[L'Appel de la forêt]], écrit par [[Jack London]], est un roman publié pour la première fois en 1903 qui raconte l'histoire envoûtante de [[Buck]], un chien domestiqué transformé en chef de meute dans les rudes territoires du grand nord. 
@@ -51,3 +47,7 @@ Peu de gens savent que Jack London a achevé la rédaction de ce chef-d'œuvre e
 ###### Archives questions
 
 Quel roman de [[Jack London]], publié en 1903, raconte l'histoire d'un chien domestique nommé Buck qui réapprend ses instincts sauvages en Alaska ? <!-- cm034 corrigée 2026-11-25 -->
+
+Dans quel livre, considéré comme un classique de la littérature américaine, explore-t-on les thèmes de la survie et de l'appel de la nature sauvage ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ouvrage, souvent associé à la ruée vers l'or du [[Klondike]], est un exemple emblématique du genre de la fiction d'aventure ? <!-- cm003 archivée 2026-11-23 -->

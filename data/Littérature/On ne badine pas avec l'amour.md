@@ -34,8 +34,6 @@ Quel est le titre de la pièce écrite par [[Alfred de Musset]] en 1834 où l'on
 
 Comment s'appelle la célèbre œuvre dramatique du [[XIXe siècle]] qui met en scène les personnages de [[Perdican]] et [[Camille]] ?
 
-Quel est le nom de la comédie en trois actes, publiée en 1834, qui tourne autour du dilemme entre passion amoureuse et devoir social ?
-
 ###### Description
 
 [[On ne badine pas avec l'amour]] est une pièce de théâtre écrite par [[Alfred de Musset]] en 1834, qui explore les thèmes de l'amour et des conventions sociales à travers le destin tragique de [[Camille]] et [[Perdican]]. 
@@ -45,3 +43,7 @@ Présentée pour la première fois au Théâtre-Français en 1861, cette œuvre 
 Un fait étonnant et peu connu est que [[Alfred de Musset]] a rédigé cette pièce en seulement huit jours, un exploit qui pourrait surprendre de nombreux amateurs de théâtre. 
 
 Parmi les pièces de Musset, elle est réputée pour contenir l'une des citations les plus célèbres de l'auteur sur l'amour : "Le bonheur est chose légère et charmante; on le brise en le touchant."
+
+###### Archives questions
+
+Quel est le nom de la comédie en trois actes, publiée en 1834, qui tourne autour du dilemme entre passion amoureuse et devoir social ? <!-- cm003 archivée 2026-11-23 -->

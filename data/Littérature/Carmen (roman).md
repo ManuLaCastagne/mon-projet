@@ -33,7 +33,7 @@ Quelle est l'œuvre littéraire écrite par [[Prosper Mérimée]] en 1845, qui a
 
 Quel roman, publié en 1845, a pour personnage principal une gitane séduisante qui travaille dans une fabrique de cigares à [[Séville]] ?
 
-Quelle nouvelle de [[Prosper Mérimée]], parue en 1845, raconte l'histoire tragique du personnage [[Don José]] tombant amoureux d'une femme nommée [[Carmen]] ?
+Quelle nouvelle de [[Prosper Mérimée]], écrite en 1845, raconte la passion meurtrière du soldat [[Don José]] ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ Il raconte l'histoire tragique de [[Carmen]], une bohémienne séductrice et lib
 Un fait étonnant à propos de cette œuvre est qu'elle fut inspirée par un voyage que [[Prosper Mérimée]] fit en [[Espagne]], où il aurait rencontré une femme mystérieuse au destin singulier, un détail méconnu qui peut intriguer lors d'un quiz. 
 
 De plus, le succès de "Carmen" fut tel qu'il donna lieu à l'opéra du même nom, composé par [[Georges Bizet]], en 1875, qui est aujourd'hui l'un des opéras français les plus joués au monde.
+
+###### Archives questions
+
+Quelle nouvelle de [[Prosper Mérimée]], parue en 1845, raconte l'histoire tragique du personnage [[Don José]] tombant amoureux d'une femme nommée [[Carmen]] ? <!-- cm003 remplacée 2026-11-23 -->

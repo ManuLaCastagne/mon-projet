@@ -29,11 +29,9 @@ culture_g_justification: "Éditeur important pour Victor Hugo et surtout Jules V
 
 ###### Questions
 
-Quel éditeur français, né en 1814, est connu pour avoir publié [[Les Misérables]] de [[Victor Hugo]] en 1862 ?  
-
 Quel célèbre éditeur a utilisé le pseudonyme [[P.-J. Stahl]] pour écrire des histoires et a joué un rôle clé dans la carrière de [[Jules Verne]] à partir de 1863 ?  
 
-Qui a fondé la maison d'édition [[Librairie Hetzel]] qui a publié les [[Voyages extraordinaires]] de [[Jules Verne]] de 1866 à 1886 ?
+Quel éditeur a publié à partir de 1866 les « [[Voyages extraordinaires]] » de [[Jules Verne]] ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Il a publié de nombreux chefs-d’œuvre des grands auteurs de son époque, par
 Un fait étonnant et peu connu est que Hetzel a initialement publié ses œuvres sous le pseudonyme de [[P.-J. Stahl]], et il est l'une des rares personnes de l'époque à avoir publié un manuel populaire d'hygiène domestique en 1842 afin de toucher un public plus large à travers des publications variées. 
 
 Il a fondé en 1865 sa propre maison d'édition, "Bibliothèque d'Éducation et de Récréation", qui a durablement marqué l'univers de l’édition en associant éducatif et divertissement dans la littérature jeunesse.
+
+###### Archives questions
+
+Qui a fondé la maison d'édition [[Librairie Hetzel]] qui a publié les [[Voyages extraordinaires]] de [[Jules Verne]] de 1866 à 1886 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel éditeur français, né en 1814, est connu pour avoir publié [[Les Misérables]] de [[Victor Hugo]] en 1862 ? <!-- cm003 archivée 2026-11-23 -->
