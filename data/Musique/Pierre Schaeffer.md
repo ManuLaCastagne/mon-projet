@@ -33,7 +33,7 @@ Quel compositeur est crédité d'avoir fondé la musique concrète en 1948, un g
 
 Qui a collaboré avec [[Pierre Henry]] pour créer la symphonie électroacoustique "[[Symphonie pour un homme seul]]" en 1950 ?
 
-Quel pionnier de la musique électronique a fondé le [[Groupe de Recherches Musicales]] (GRM) au sein de l'[[ORTF]] en 1958 ?
+Quel ingénieur et compositeur a fondé en 1958 le [[Groupe de Recherches Musicales]] de la RTF ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ En 1948, il révolutionne le paysage musical en utilisant des sons préenregistr
 Peu de gens savent qu'il a également travaillé à la [[Radiodiffusion-Télévision Française]] (RTF) dès 1942, où il a mené ses premières expériences sonores avant de fonder le célèbre [[Groupe de Recherches Musicales]] en 1958. 
 
 Fait étonnant, [[Pierre Schaeffer]] détient le record d'avoir conceptualisé un type d'œuvre à partir de bruits du quotidien, changeant ainsi la perception musicale traditionnelle, un exploit qui reste singulier dans l'histoire de la musique au 20ème siècle.
+
+###### Archives questions
+
+Quel pionnier de la musique électronique a fondé le [[Groupe de Recherches Musicales]] (GRM) au sein de l'[[ORTF]] en 1958 ? <!-- cm003 remplacée 2026-11-23 -->

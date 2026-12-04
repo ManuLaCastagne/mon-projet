@@ -31,9 +31,7 @@ Quelle chanteuse née en 1995, se fait connaître sur les réseaux sociaux avec 
 
 Quel est le nom de la chanteuse française née en 1995 au [[Mali]] qui a acquis une renommée internationale avec son single [[Djadja]] ?
 
-Quel artiste a été la première chanteuse francophone à atteindre la première place du [[Global Top 50]] de [[Spotify]] en 2018 ? <!-- score: 7 -->
-
-Quel est le nom de l'artiste féminine dont le deuxième album s'intitule [[Nakamura]] et qui a été certifié disque de platine en France en 2019 ?
+Quelle chanteuse a donné son propre nom de scène à son deuxième album, sorti en 2018 ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Son véritable nom est [[Aya Danioko]], et elle a pris son nom de scène en s'in
 En 2018, son titre "[[Djadja]]" devient un phénomène mondial et se classe en tête des charts dans de nombreux pays, y compris les Pays-Bas, faisant d'elle la première artiste francophone à atteindre ce sommet dans ce pays depuis 2000.
 
 Fait surprenant, en novembre 2020, [[Aya Nakamura]] devient la chanteuse française la plus écoutée au monde sur [[Spotify]], un exploit qui confirme son statut d'icône internationale de la musique.
+
+###### Archives questions
+
+Quel est le nom de l'artiste féminine dont le deuxième album s'intitule [[Nakamura]] et qui a été certifié disque de platine en France en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a été la première chanteuse francophone à atteindre la première place du [[Global Top 50]] de [[Spotify]] en 2018 ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->

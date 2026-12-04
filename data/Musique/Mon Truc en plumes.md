@@ -29,11 +29,9 @@ culture_g_justification: "Numéro emblématique de Zizi Jeanmaire et du music-ha
 
 ###### Questions
 
-Quelle chanson interprétée par [[Zizi Jeanmaire]] en 1961 est devenue emblématique pour son style extravagant ? <!-- score: 9 -->
+Quelle chanson de music-hall, créée en 1961 par [[Zizi Jeanmaire]], fut d'abord jouée à [[Londres]] avec d'autres paroles ?
 
-Quel titre, popularisé dans un numéro de cabaret signé [[Jean-Marie Rivière]] au début des [[années 1960]], utilise le costume à plumes comme élément central de la mise en scène ?
-
-Quelle œuvre musicale, avec des arrangements signés [[Jean Constantin]], a marqué le music-hall français en 1961 grâce à son interprétation théâtrale et colorée ?
+Quelle chanson créée par [[Zizi Jeanmaire]] a une musique de [[Jean Constantin]] et des paroles de [[Bernard Dimey]] ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Elle a été composée par [[Jean Constantin]] et est sortie en 1961.
 Ce morceau a acquis une notoriété mondiale après avoir été inclus dans la revue de [[Roland Petit]], qui était le mari de [[Zizi Jeanmaire]] et un chorégraphe de renom. 
 
 Fait étonnant : lors d'une performance en 1964 à l'[[Alhambra]] de Londres, la vedette s'est changé plus de cent fois en moins de deux heures, un exploit qui reste sans égal dans les annales des spectacles en direct.
+
+###### Archives questions
+
+Quel titre, popularisé dans un numéro de cabaret signé [[Jean-Marie Rivière]] au début des [[années 1960]], utilise le costume à plumes comme élément central de la mise en scène ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chanson interprétée par [[Zizi Jeanmaire]] en 1961 est devenue emblématique pour son style extravagant ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre musicale, avec des arrangements signés [[Jean Constantin]], a marqué le music-hall français en 1961 grâce à son interprétation théâtrale et colorée ? <!-- cm003 remplacée 2026-11-23 -->

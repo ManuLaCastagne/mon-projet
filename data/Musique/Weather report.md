@@ -29,11 +29,11 @@ culture_g_justification: "Formation majeure du jazz fusion, mais principalement 
 
 ###### Questions
 
-Quel groupe de jazz fusion a été cofondé en 1970 par [[Joe Zawinul]], [[Wayne Shorter]] et [[Miroslav Vitouš]] ?
+Quel groupe de jazz fusion a été formé en 1971 par [[Joe Zawinul]], [[Wayne Shorter]] et [[Miroslav Vitouš]] ?
 
-Quel est le nom du groupe qui a sorti l’album révolutionnaire "[[Heavy Weather]]" en 1977, connu pour la chanson "[[Birdland]]" ?
+Quel groupe de jazz fusion a publié en 1977 l'album contenant le morceau « [[Birdland]] » ?
 
-Quel groupe a été connu pour son influence majeure dans le jazz fusion des années 1970 et 1980 avec des membres comme [[Jaco Pastorius]] ?
+Quel groupe de jazz fusion a compté dans ses rangs, à partir de 1976, le bassiste [[Jaco Pastorius]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ils sont connus pour leur morceau emblématique, "[[Birdland]]", issu de l'album
 Un fait étonnant à propos de [[Weather Report]] est qu'ils ont signé un record en devenant le seul groupe de jazz fusion à remporter le prestigieux [[DownBeat]] Readers Poll pour le meilleur groupe de l'année pendant quatre années consécutives, de 1977 à 1980. 
 
 Le bassiste [[Jaco Pastorius]] a révolutionné le son de la basse électrique avec son style unique au sein de [[Weather Report]], laissant une empreinte indélébile sur l'histoire du jazz.
+
+###### Archives questions
+
+Quel est le nom du groupe qui a sorti l’album révolutionnaire "[[Heavy Weather]]" en 1977, connu pour la chanson "[[Birdland]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe de jazz fusion a été cofondé en 1970 par [[Joe Zawinul]], [[Wayne Shorter]] et [[Miroslav Vitouš]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe a été connu pour son influence majeure dans le jazz fusion des années 1970 et 1980 avec des membres comme [[Jaco Pastorius]] ? <!-- cm003 remplacée 2026-11-23 -->

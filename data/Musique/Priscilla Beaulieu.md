@@ -36,8 +36,6 @@ Avec qui [[Elvis Presley]] s'est-il marié en 1967, suscitant une attention méd
 
 Quelle femme, devenue célèbre pour sa relation avec [[Elvis Presley]], a publié des mémoires révélatrices en 1985 ?
 
-Qui a été le sujet de la chanson "[[Priscilla's Theme]]" composée par [[John Williams]] pour le film [[Elvis]] et [[Me]] sorti en 1988 ?
-
 ###### Description
 
 [[Priscilla Beaulieu]], née [[Priscilla Ann Wagner]] le 24 mai 1945 à Brooklyn, New York, est principalement connue pour son mariage avec [[Elvis Presley]] en 1967. 
@@ -47,3 +45,7 @@ Elle a rencontré Elvis alors qu'elle n'avait que 14 ans, une rencontre qui a ma
 [[Priscilla Beaulieu]] a été également présidente d'une entreprise de cosmétiques très prospère, [[Elvis Presley Enterprises]], qui continue à générer des millions de dollars de chiffre d'affaires chaque année, même après la mort du King en 1977. 
 
 Un fait étonnant est que, bien qu'elle ne soit pas initialement une musicienne ou chanteuse, [[Priscilla Beaulieu]] a participé à l'écriture d'un livre à succès qui a atteint la première place sur la liste des best-sellers du New York Times, intitulé "Elvis and Me" en 1985.
+
+###### Archives questions
+
+Qui a été le sujet de la chanson "[[Priscilla's Theme]]" composée par [[John Williams]] pour le film [[Elvis]] et [[Me]] sorti en 1988 ? <!-- cm003 archivée 2026-11-23 -->

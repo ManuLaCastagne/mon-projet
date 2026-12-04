@@ -30,11 +30,9 @@ culture_g_justification: "Chanson connue d'Elvis et facilement identifiable par 
 
 ###### Questions
 
-Quel est le titre de la chanson interprétée par [[Elvis Presley]], sortie en 1969, qui évoque les difficultés de la vie dans les quartiers défavorisés ?
+Quelle chanson écrite par [[Mac Davis]] et produite par [[Chips Moman]] figure sur l'album d'[[Elvis Presley]] « From Elvis in Memphis » ?
 
-Quel titre, écrit par [[Mac Davis]], figure parmi les morceaux les plus emblématiques de la carrière d'[[Elvis Presley]] et fait référence à un quartier désavantagé aux États-Unis ?
-
-Quelle chanson d'[[Elvis Presley]], ayant atteint le troisième rang aux [[États-Unis]] et le second rang au [[Royaume-Uni]] en 1969, parle des conditions de vie difficiles dans un ghetto ? <!-- score: 4 -->
+Quelle chanson d'[[Elvis Presley]], classée numéro 3 aux États-Unis en 1969, s'intitulait à l'origine « The Vicious Circle » ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Composée par [[Mac Davis]], la chanson aborde des thèmes sociétaux puissants 
 Un fait étonnant est que [[In the Ghetto]] a été son premier single à être certifié '''disque d'or''' par la [[RIAA]] depuis 1963, ce qui souligne son impact considérable à la fin des années 1960.
 
 La chanson a également connu une résurgence en popularité grâce à des reprises d'artistes comme [[Dolly Parton]] et [[Lisa Marie Presley]], consolidant son statut dans la culture musicale.
+
+###### Archives questions
+
+Quelle chanson d'[[Elvis Presley]], ayant atteint le troisième rang aux [[États-Unis]] et le second rang au [[Royaume-Uni]] en 1969, parle des conditions de vie difficiles dans un ghetto ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de la chanson interprétée par [[Elvis Presley]], sortie en 1969, qui évoque les difficultés de la vie dans les quartiers défavorisés ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel titre, écrit par [[Mac Davis]], figure parmi les morceaux les plus emblématiques de la carrière d'[[Elvis Presley]] et fait référence à un quartier désavantagé aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
