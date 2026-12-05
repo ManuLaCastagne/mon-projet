@@ -29,8 +29,6 @@ culture_g_justification: "Comprendre son rôle d’ancêtre des alphabets grec e
 
 Quel système d'écriture, apparu vers [[1050 av. J.-C.]], est considéré comme l'un des premiers alphabets au monde et a influencé le développement de nombreux alphabets dont le [[Grec]] et le [[latin]] ?
 
-Quel ensemble de symboles a été utilisé par les marins et marchands de [[Phoenicia]] pour faciliter le commerce en mer Méditerranée pendant le premier millénaire avant J.-C. ?
-
 Quel système d'écriture composé de 22 consonnes, mais sans voyelles, a servi de base à d'autres alphabets sémitiques dans l'Antiquité et a vu le jour dans les environs du [[Liban]] actuel ?
 
 ###### Description
