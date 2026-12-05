@@ -20,8 +20,6 @@ indice_5:
   - Mystic River
 indice_6:
   - réalisateur et acteur
-questions:
-  - En 2008, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska?
 culture_g_score: 80
 culture_g_justification: Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables.
 revue_claude: 2026-11-23
@@ -34,11 +32,17 @@ Quel acteur joue le condamné à mort Matthew Poncelet face à [[Susan Sarandon]
 
 Quel acteur reçoit en 2012 le Peace Summit Award des lauréats du prix Nobel de la paix pour son action en [[Haïti]] après le séisme ?
 
-En 2008, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska d'après l'histoire de [[Christopher McCandless]] ?
+En 2007, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska d'après l'histoire de [[Christopher McCandless]] ?
 
 ###### Description
 
-[[Sean Penn]] est un acteur et réalisateur américain, né le 17 août 1960 à [[Santa Monica]], en [[Sport/Californie]], qui a marqué le cinéma par ses performances puissantes et engagées. Il reçoit deux [[Oscar du meilleur acteur]] pour "[[Mystic River]]" en 2004 et "[[Milk]]" en 2009, montrant son immense talent et sa capacité à incarner des rôles complexes. En tant que réalisateur, il signe des films remarqués comme "[[Into the Wild]]" en 2007, qui explore les thèmes de la liberté et de la recherche de soi. Tout au long de sa carrière, [[Sean Penn]] a collaboré avec des réalisateurs de renom tels que [[Clint Eastwood]] et [[Gus Van Sant]], consolidant sa place parmi les figures incontournables du cinéma contemporain.
+[[Sean Penn]] est un acteur et réalisateur américain, né le 17 août 1960 à [[Santa Monica]], en [[Californie]], qui a marqué le cinéma par ses performances puissantes et engagées. 
+
+Il reçoit deux [[Oscar du meilleur acteur]] pour "[[Mystic River]]" en 2004 et "[[Milk]]" en 2009, montrant son immense talent et sa capacité à incarner des rôles complexes. 
+
+En tant que réalisateur, il signe des films remarqués comme "[[Into the Wild]]" en 2007, qui explore les thèmes de la liberté et de la recherche de soi. 
+
+Tout au long de sa carrière, [[Sean Penn]] a collaboré avec des réalisateurs de renom tels que [[Clint Eastwood]] et [[Gus Van Sant]], consolidant sa place parmi les figures incontournables du cinéma contemporain.
 
 ###### Archives questions
 

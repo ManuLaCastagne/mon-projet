@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Sean Penn.md",
+                "file": "Littérature/Truman Capote.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Sean Penn.md",
+                "file": "Littérature/Truman Capote.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sean Penn"
+              "title": "Truman Capote"
             }
           }
         ],
@@ -348,8 +348,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -366,6 +365,9 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Littérature/Harper Lee.md",
+    "Littérature/Truman Capote.md",
+    "Cinéma/Sean Penn.md",
     "Cinéma/Thelma et Louise.md",
     "attachments/Pasted image 20261205185607.png",
     "Cinéma/Charlize Theron.md",
@@ -395,9 +397,6 @@
     "Culture générale/Jeux olympiques d'hiver.md",
     "Sport/Marcel Hirscher.md",
     "Sport/Slalom.md",
-    "Sport/Ingemar Stenmark.md",
-    "Sport/Innsbruck 1976.md",
-    "Télévision/Mélanie Dedigama.md",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
