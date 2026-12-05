@@ -14,6 +14,7 @@ indice_5 :
   - délimitation de chenal
 indice_6 : 
   - port
+revue_claude: 2026-12-03
 ---
 
 ![Image de Duc-d'Albe](https://upload.wikimedia.org/wikipedia/commons/0/06/Mus%C3%A9e_Ingres-Bourdelle_-_Le_Duc_d%27Albe_%C3%A0_Sainte-Gudule_%C3%A0_Bruxelles_-_Jean-Auguste-Dominique_Ingres_-_JocondeMNR00872.jpg)

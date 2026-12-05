@@ -22,6 +22,7 @@ indice_6 :
   - adaptation de roman
 culture_g_score: 51
 culture_g_justification: "Classique familial associé à Elizabeth Taylor et à l’équitation, mais rarement interrogé en dehors de quelques repères cinéphiles."
+revue_claude: 2026-12-03
 ---
 ![Image de National Velvet](https://upload.wikimedia.org/wikipedia/commons/7/71/National-Velvet-1.jpg)
 

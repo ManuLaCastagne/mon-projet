@@ -24,6 +24,7 @@ questions:
  - Sous quel nom l'actrice Cécile Cassel a-t-elle sorti l'album "My name is" en 2013 ?
 culture_g_score: 27
 culture_g_justification: "Artiste française de notoriété limitée dont les références cinématographiques et musicales restent peu sollicitées."
+revue_claude: 2026-11-24
 ---
 ![Image de HollySiz](https://upload.wikimedia.org/wikipedia/commons/0/07/C%C3%A9cile_Cassel_2013_3.png)
 

@@ -24,6 +24,7 @@ questions:
  - En 2009, quelle fille d'écrivain publie "La Gaieté" ?
 culture_g_score: 40
 culture_g_justification: "Romancière contemporaine identifiable par quelques titres autobiographiques, mais peu présente dans la culture générale prioritaire."
+revue_claude: 2026-11-30
 ---
 ![Image de Justine Lévy](https://upload.wikimedia.org/wikipedia/commons/3/30/Justine_Levy_02.JPG)
 

@@ -4,6 +4,7 @@ tags:
   - Italie
 culture_g_score: 44
 culture_g_justification: "Pain italien désormais courant mais encore peu présent comme réponse autonome dans les quiz généralistes."
+revue_claude: 2026-12-03
 ---
 ###### Questions 
 

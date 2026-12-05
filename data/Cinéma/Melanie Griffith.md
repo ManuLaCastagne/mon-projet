@@ -22,6 +22,7 @@ indice_6 :
   - Hollywood
 culture_g_score: 67
 culture_g_justification: "Actrice américaine célèbre surtout pour Working Girl, sa famille hollywoodienne et quelques succès des années 1980-1990."
+revue_claude: 2026-11-24
 ---
 ![Image de Melanie Griffith](https://upload.wikimedia.org/wikipedia/commons/d/dc/Melanie_Griffith_2016_crop.jpg)
 

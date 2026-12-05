@@ -23,6 +23,7 @@ questions:
  - Quel gratte-ciel de 828 m de haut, construit à Dubai et inauguré début 2010, comporte 160 étages habitables ?
 culture_g_score: 77
 culture_g_justification: "Il s’agit du même monument mondialement connu, régulièrement interrogé pour sa hauteur, sa ville et son record architectural."
+revue_claude: 2026-12-02
 ---
 ![Image de Burj al-Khalifa](https://upload.wikimedia.org/wikipedia/commons/3/34/Level_145_%28Burj_al_Khalifa%29.jpg)
 

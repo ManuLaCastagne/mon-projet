@@ -22,6 +22,7 @@ indice_6:
   - Télévision Ce Soir ou Jamais
 culture_g_score: 36
 culture_g_justification: "Intellectuel et journaliste important dans certains milieux, mais trop spécialisé pour les quiz généralistes fréquents."
+revue_claude: 2026-11-24
 ---
 ![Image de Maurice Clavel](https://upload.wikimedia.org/wikipedia/commons/b/b5/Frontignan_plaque_Clavel.jpg)
 

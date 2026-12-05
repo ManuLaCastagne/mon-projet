@@ -16,6 +16,7 @@ indice_6 :
   - HgS
 questions:
  - Quel sulfure rouge naturel de Mercure (élément), utilisé pour la fabrication du vermillon, a servi de pigment dans la peinture et les encres d'imprimerie?
+revue_claude: 2026-12-03
 ---
 
 ![Image de Cinabre](https://upload.wikimedia.org/wikipedia/commons/b/b7/Mus%C3%A9um_de_Nantes_-_035_-_Cinabre%2C_minerai_de_mercure_%28Espagne%29.jpg)

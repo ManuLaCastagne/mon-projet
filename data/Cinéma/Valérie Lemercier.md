@@ -25,6 +25,7 @@ questions:
  - En 1999, quelle humoriste se met en scène dans le film intitulé "Le Derrière", avec Claude Rich...
 culture_g_score: 76
 culture_g_justification: "Personnalité polyvalente du cinéma et de l’humour français, exploitable par Les Visiteurs, Aline, les César et sa carrière télévisuelle."
+revue_claude: 2026-11-24
 ---
 ![Image de Valérie Lemercier](https://upload.wikimedia.org/wikipedia/commons/7/7c/Val%C3%A9rie_Lemercier_%28100%25_Cachemire%29.jpg)
 

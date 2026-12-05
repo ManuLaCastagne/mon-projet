@@ -26,6 +26,7 @@ questions:
  - Quelles immenses chutes d'eau, dont le nom signifie eau grande en indien guarani...
 culture_g_score: 60
 culture_g_justification: "Le fleuve Iguaçu est surtout connu à travers les chutes d’Iguazu et la géographie régionale, ce qui limite ses usages indépendants."
+revue_claude: 2026-11-25
 ---
 ![Image de Iguaçu](https://upload.wikimedia.org/wikipedia/commons/4/43/Igua%C3%A7u_Velho_-_Ru%C3%ADnas_2.jpg)
 

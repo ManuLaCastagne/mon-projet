@@ -25,6 +25,7 @@ questions:
  - Sous quel pseudonyMe, dont la lettre initiale est un M, connaît-on le chanteur nommé Matthieu Tota a débuté au sein du groupe Linkup ?
 culture_g_score: 60
 culture_g_justification: "Vedette populaire identifiable par Popstars, Danse avec les stars et plusieurs albums, mais d'importance culturelle générale encore modérée."
+revue_claude: 2026-11-25
 ---
 ![Image de M Pokora](https://upload.wikimedia.org/wikipedia/commons/7/76/M_Pokora.png)
 

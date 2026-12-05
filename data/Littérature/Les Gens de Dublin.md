@@ -22,6 +22,7 @@ indice_6:
   - fin de siècle
 culture_g_score: 64
 culture_g_justification: "Recueil important de Joyce, utile pour la littérature moderne irlandaise et la nouvelle, mais éclipsé par Ulysse dans les quiz."
+revue_claude: 2026-12-05
 ---
 ![Image de Gens de Dublin](https://upload.wikimedia.org/wikipedia/commons/0/0a/Dead_Vlei_5.jpg)
 

@@ -30,6 +30,7 @@ indice_6 :
   - découvertes scientifiques
 culture_g_score: 39
 culture_g_justification: "L’Astrolabe est identifiable dans l’histoire des explorations et de La Pérouse, mais le navire lui-même constitue une connaissance très spécialisée."
+revue_claude: 2026-11-25
 ---
 ![Image de L'Astrolabe (bateau)](https://upload.wikimedia.org/wikipedia/commons/c/c8/Le_navire_l%27Astrolabe_%C3%A0_Hawai_en_mai_1786.jpg)
 <!-- image remplacée (cm034) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Astrolabe_Zelee_Le_Breton.jpg -->

@@ -17,6 +17,7 @@ questions:
  - Oiseau migrateur pouvant être de rivage, de rocher ou de cheminée...
 culture_g_score: 76
 culture_g_justification: "Oiseau très connu et symbolique, permettant des questions fréquentes sur migration, printemps, écologie et culture populaire."
+revue_claude: 2026-12-02
 ---
 ![Image de Hirondelle](https://upload.wikimedia.org/wikipedia/commons/7/73/Hirondelle_rustique_Mejerda010.jpg)
 

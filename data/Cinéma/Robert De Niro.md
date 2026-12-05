@@ -24,6 +24,7 @@ questions:
  - Dans "Le Parrain, 2e partie", quel acteur incarne le jeune Vito dans le New York du début du XXe siècle ?
 culture_g_score: 100
 culture_g_justification: "Acteur universellement reconnu, relié à Scorsese, au Nouvel Hollywood, aux Oscars, au cinéma mafieux et à de nombreux films cultes."
+revue_claude: 2026-11-23
 ---
 ![Image de Robert De Niro](https://upload.wikimedia.org/wikipedia/commons/c/c0/Robert_De_Niro_KVIFF_portrait.jpg)
 

@@ -24,6 +24,7 @@ questions:
  - Ballet dont Andy de Groat donna une version modernisée à l'Opéra de Massy en 1995, ma première représentation a eu lieu au théâtre Marinski en 1892.
 culture_g_score: 97
 culture_g_justification: "Ballet extrêmement célèbre de Tchaïkovski, central dans les quiz sur la musique classique, les ballets, les contes et les fêtes de fin d’année."
+revue_claude: 2026-11-25
 ---
 ![Image de Casse-Noisette](https://upload.wikimedia.org/wikipedia/commons/9/95/Casse-Noisette_%C3%A0_Colmar_-_Troupe_%283%29.jpg)
 

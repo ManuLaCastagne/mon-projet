@@ -25,6 +25,7 @@ culture_g_score: 96
 culture_g_justification: "Dramaturge incontournable du théâtre de l’absurde, régulièrement associé à Rhinocéros, La Cantatrice chauve et l’Académie française."
 questions_tv_archivees:
   - Faisant apparaître pour la 1re fois mon alter ego, Béranger, dans "Tueur sans gages" en 1959, je suis associé au théâtre de l'absurde, notamment avec "Le Roi se meurt". Auteur né en Roumanie auquel on doit...
+revue_claude: 2026-11-26
 ---
 ![Image de Eugène Ionesco](https://upload.wikimedia.org/wikipedia/commons/8/89/Eugene_Ionesco_01.jpg)
 

@@ -25,6 +25,7 @@ questions:
  - Quelle pyramide de l'ancienne Egypte...
 culture_g_score: 100
 culture_g_justification: "La pyramide de Khéops est l’une des références les plus incontournables des quiz, avec des angles historiques, architecturaux, géographiques et scientifiques."
+revue_claude: 2026-12-02
 ---
 ![Image de Kheops](https://upload.wikimedia.org/wikipedia/commons/b/b1/Khufu_statue.jpg)
 

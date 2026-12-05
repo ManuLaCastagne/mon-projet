@@ -23,6 +23,7 @@ questions:
  - En 1622, quel roi de France crée la 1re compagnie de mousquetaires, afin d'assurer sa protection?
 culture_g_score: 80
 culture_g_justification: "Louis XIII est fréquemment associé à Richelieu, la monarchie absolue, les guerres de religion et la prise de La Rochelle."
+revue_claude: 2026-12-01
 ---
 ![Image de Louis XIII](https://upload.wikimedia.org/wikipedia/commons/7/74/Louis_XIII_Guillaume_Coustou_Notre-Dame_Paris.jpg)
 

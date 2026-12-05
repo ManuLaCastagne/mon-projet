@@ -25,6 +25,7 @@ questions:
  - Dans une BD de Peyo, quel prénom porte l'écolier nommé Brisefer ?
 culture_g_score: 40
 culture_g_justification: "Héros de bande dessinée belge apprécié des amateurs de Spirou, mais nettement moins central que les grandes figures franco-belges."
+revue_claude: 2026-11-30
 ---
 ![Image de Benoît Brisefer](https://upload.wikimedia.org/wikipedia/commons/5/58/Steven_Sterk.jpg)
 

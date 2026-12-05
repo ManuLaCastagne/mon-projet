@@ -14,6 +14,7 @@ indice_5 :
   - Paléontologie
 indice_6 : 
   - Vol d'oiseaux
+revue_claude: 2026-12-03
 ---
 
 ![Image de Ichthyornis](https://upload.wikimedia.org/wikipedia/commons/f/f2/Ichthyornis_BW.jpg)

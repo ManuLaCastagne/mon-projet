@@ -23,6 +23,7 @@ indice_6 :
   - Las Vegas
 culture_g_score: 63
 culture_g_justification: "Désert nord-américain identifiable par la Vallée de la Mort, les Joshua trees, la Californie et les explorations de l’Ouest."
+revue_claude: 2026-12-04
 ---
 ![[Carte_désert de Mojave.png]]
 

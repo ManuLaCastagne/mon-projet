@@ -23,6 +23,7 @@ indice_6 :
   - Costume bourgeois
 culture_g_score: 48
 culture_g_justification: "Portrait notable de Renoir, mais son identification précise apporte peu de réponses au-delà de l’impressionnisme et du portrait mondain."
+revue_claude: 2026-12-01
 ---
 ![Image de Madame Charpentier et ses enfants](https://upload.wikimedia.org/wikipedia/commons/d/d2/Renoir_-_Madame_Georges_Charpentier_et_ses_enfants.jpg)
 

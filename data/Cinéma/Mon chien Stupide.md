@@ -22,6 +22,7 @@ indice_6:
   - John Fante
 culture_g_score: 31
 culture_g_justification: "Comédie dramatique française récente et peu marquante, généralement limitée à une question sur Yvan Attal ou John Fante."
+revue_claude: 2026-11-24
 ---
 ###### Questions
 

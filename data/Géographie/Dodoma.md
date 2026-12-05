@@ -24,6 +24,7 @@ indice_6 :
   - grand projet de modernisation infrastructurelle
 culture_g_score: 40
 culture_g_justification: "Capitale nationale pouvant tomber dans des questions de géographie africaine, mais nettement moins connue et récurrente que Dar es Salaam."
+revue_claude: 2026-11-25
 ---
 ![Image de Dodoma](https://upload.wikimedia.org/wikipedia/commons/6/69/Dodoma_City_Flag.png)
 

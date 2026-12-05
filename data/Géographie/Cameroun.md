@@ -24,6 +24,7 @@ indice_6 :
   - Bénoué
 culture_g_score: 63
 culture_g_justification: "Pays africain assez classique, utile pour sa géographie, son bilinguisme, ses ressources, son football et son histoire coloniale."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Cameroun.png]]
 

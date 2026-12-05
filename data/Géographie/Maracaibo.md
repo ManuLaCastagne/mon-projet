@@ -26,6 +26,7 @@ questions:
  - Sous quel nom connaît-on la vaste lagune vénézuélienne...
 culture_g_score: 40
 culture_g_justification: "Grande ville vénézuélienne associée au lac et au pétrole, mais référence relativement secondaire des quiz francophones."
+revue_claude: 2026-11-25
 ---
 ![Image de Maracaibo](https://upload.wikimedia.org/wikipedia/commons/b/b4/Fishmonger_smiling%2C_Maracaibo_street_market%2C_Venezuela.jpg)
 

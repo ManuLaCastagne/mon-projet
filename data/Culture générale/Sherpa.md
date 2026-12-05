@@ -16,6 +16,7 @@ indice_6:
   - Everest
 questions:
   - Ethnie originaire de la province du Kham, mon nom signifie "peuple qui vient de l'Est". Mes représentants ont développé des capacités physiques exceptionnelles leur permettant d'évoluer dans un environnement pauvre en oxygène. Montagnards népalais recrutés...
+revue_claude: 2026-12-02
 ---
 
 ![Image de Sherpas](https://upload.wikimedia.org/wikipedia/commons/8/8f/Pheriche%2C_Sherpas%2C_Nepal%2C_Himalayas.jpg)

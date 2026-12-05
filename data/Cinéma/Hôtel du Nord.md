@@ -25,6 +25,7 @@ questions:
   - Débutant par un repas de communion et l'histoire d'amour impossible entre 2 jeunes gens, je me déroule principalement dans un immeuble du canal Saint-Martin, à Paris.
 culture_g_score: 68
 culture_g_justification: "Classique du réalisme poétique français, surtout connu par Arletty, Marcel Carné et sa réplique emblématique."
+revue_claude: 2026-11-24
 ---
 ![Image de Hôtel du Nord](https://upload.wikimedia.org/wikipedia/commons/7/7f/H%C3%B4tel_du_Nord_19_January_2013.jpg)
 

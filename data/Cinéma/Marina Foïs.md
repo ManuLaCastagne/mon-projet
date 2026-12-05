@@ -20,6 +20,7 @@ indice_6 :
   - Le petit locataire
 culture_g_score: 56
 culture_g_justification: "Actrice française populaire grâce aux Robins des Bois et à quelques films, mais d’importance générale modérée."
+revue_claude: 2026-11-24
 ---
 ![Image de Marina Foïs](https://upload.wikimedia.org/wikipedia/commons/b/bb/Marina_Fo%C3%AFs_2017.jpg)
 

@@ -25,6 +25,7 @@ questions:
  - quel est le titre anglais de cette chanson dont la dernière phrase évoque la fête de la Saint-Valentin?
 culture_g_score: 80
 culture_g_justification: "Standard durable du jazz et de la comédie musicale, abondamment repris et relié à Rodgers, Hart et de nombreux interprètes."
+revue_claude: 2026-12-04
 ---
 ![Image de My funny Valentine](https://upload.wikimedia.org/wikipedia/commons/f/fd/Valentine_Vox-_the_ventriloquist._His_life_and_adventures_%28IA_cu31924013464874%29.pdf)
 

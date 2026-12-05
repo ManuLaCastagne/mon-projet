@@ -15,6 +15,7 @@ indice_6 :
   - Mascotte de la biodiversité amazonienne
 culture_g_score: 32
 culture_g_justification: "Petit primate sud-américain reconnaissable sous le nom de singe-écureuil, mais rarement interrogé en dehors de la zoologie spécialisée."
+revue_claude: 2026-12-02
 ---
 ![Image de Saïmiri](https://upload.wikimedia.org/wikipedia/commons/2/20/Saimiri_sciureus-1_Luc_Viatour.jpg)
 

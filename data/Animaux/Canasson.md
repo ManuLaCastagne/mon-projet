@@ -15,6 +15,7 @@ indice_6:
   - Symbole de liberté
 culture_g_score: 27
 culture_g_justification: "Terme familier désignant un cheval, mais connaissance lexicale isolée et peu utile en culture générale."
+revue_claude: 2026-12-02
 ---
 ![Image de Canasson](https://upload.wikimedia.org/wikipedia/commons/a/a2/Biandintz_eta_zaldiak_-_modified2.jpg)
 

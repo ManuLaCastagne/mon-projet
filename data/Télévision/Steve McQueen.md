@@ -22,6 +22,7 @@ questions:
  - Quel acteur américain né le 24 mars 1930, est devenu célèbre en incarnant Josh Randall dans la série télévisée...
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma dont la carrière, les rôles et les liens avec la télévision offrent de nombreux angles de quiz."
+revue_claude: 2026-11-30
 ---
 ![Image de Steve McQueen](https://upload.wikimedia.org/wikipedia/commons/1/1d/Steve_McQueen.png)
 

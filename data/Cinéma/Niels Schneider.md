@@ -22,6 +22,7 @@ indice_6 :
   - film Diamant Noir
 culture_g_score: 32
 culture_g_justification: "Acteur franco-canadien remarqué dans le cinéma québécois et français, mais encore trop spécialisé pour être fréquent dans les quiz généralistes."
+revue_claude: 2026-11-24
 ---
 ![Image de Niels Schneider](https://upload.wikimedia.org/wikipedia/commons/2/2e/Niels_Schneider_2017.jpg)
 

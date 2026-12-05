@@ -33,6 +33,7 @@ questions:
  - En 1895, quel ingénieur russe invente l'antenne radioélectrique ?
 culture_g_score: 51
 culture_g_justification: "Précurseur de la radio d’importance historique, mais concurrencé par des figures plus connues comme Marconi et Hertz."
+revue_claude: 2026-11-25
 ---
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/f/fb/Russian_swimmer_Aleksandr_Vladimirovich_Popov_in_kremlin_%28central%29.jpg -->
 

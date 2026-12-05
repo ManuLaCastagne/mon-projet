@@ -22,6 +22,7 @@ questions:
  - Quelles sont ces fibres  de 5 à 10 micromètres de diamètre, qui constituent un matériau composite ultraléger utilisé notamment dans l'industrie ?
 culture_g_score: 52
 culture_g_justification: "Matériau important dans l’aéronautique, le sport et l’automobile, mais rarement une réponse prioritaire des quiz généralistes."
+revue_claude: 2026-12-03
 ---
 ![Image de Fibres de carbone](https://upload.wikimedia.org/wikipedia/commons/7/72/Production_fibres_carbone_par_pays.png)
 

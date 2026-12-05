@@ -27,6 +27,7 @@ questions:
  - En 1789, c'est de l'histoire, quelle ville de l'actuel département des Yvelines est rebaptisée "Berceau de la Liberté" ?
 culture_g_score: 100
 culture_g_justification: "Référence exceptionnelle reliant monarchie française, Louis XIV, architecture, diplomatie, histoire mondiale et patrimoine."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Versailles.png]]
 

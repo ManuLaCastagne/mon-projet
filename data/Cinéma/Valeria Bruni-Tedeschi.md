@@ -24,6 +24,7 @@ questions:
  - Quelle actrice franco-italienne s'est mise dans les films…
 culture_g_score: 52
 culture_g_justification: "Actrice-réalisatrice franco-italienne reconnue dans le cinéma d’auteur, elle reste cependant une référence assez spécialisée pour le grand public."
+revue_claude: 2026-11-24
 ---
 ![Image de Valeria Bruni-Tedeschi](https://upload.wikimedia.org/wikipedia/commons/b/bd/Valeria_Bruni_Tedeschi_at_Berlinale_2022_%28cropped%29.jpg)
 

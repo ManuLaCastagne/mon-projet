@@ -20,6 +20,7 @@ indice_5 :
   - emploi non qualifié
 indice_6 : 
   - France économique
+revue_claude: 2026-12-02
 ---
 
 ![Image de Montant du SMIC 2024]()

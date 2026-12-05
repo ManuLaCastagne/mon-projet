@@ -24,6 +24,7 @@ indice_6 :
   - Midwest
 culture_g_score: 40
 culture_g_justification: "Capitale administrative du Missouri utile pour une question de capitales américaines, mais très peu connue et peu transversale."
+revue_claude: 2026-12-04
 ---
 ![[Carte_Jefferson City.png]]
 

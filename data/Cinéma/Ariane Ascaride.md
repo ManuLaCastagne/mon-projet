@@ -23,6 +23,7 @@ indice_6:
   - Festival de Cannes
 culture_g_score: 44
 culture_g_justification: Actrice reconnue du cinéma français, surtout pertinente par ses collaborations avec Guédiguian et ses récompenses.
+revue_claude: 2026-11-24
 ---
 ![Image de Ariane Ascaride](https://upload.wikimedia.org/wikipedia/commons/1/1d/Ariane_Ascaride_2012.jpg)
 

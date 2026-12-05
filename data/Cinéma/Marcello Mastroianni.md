@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Acteur emblématique du cinéma italien et européen, lié à Fellini, à de nombreux classiques et à plusieurs prix internationaux."
 creation: cm033
+revue_claude: 2026-12-02
 ---
 ![Image de Marcello Mastroianni](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Marcello_Mastroianni_02.jpg/960px-Marcello_Mastroianni_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 ###### Questions

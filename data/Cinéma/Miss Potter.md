@@ -23,6 +23,7 @@ indice_6:
 questions: []
 culture_g_score: 40
 culture_g_justification: "Biopic assez secondaire sur Beatrix Potter, dont l’intérêt dépend surtout de la connaissance de Pierre Lapin et du cinéma familial."
+revue_claude: 2026-11-24
 ---
 ![Image de Beatrix Potter](https://upload.wikimedia.org/wikipedia/commons/9/93/Beatrix_Potter_by_King_cropped.jpg)
 

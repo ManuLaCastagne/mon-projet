@@ -20,6 +20,7 @@ indice_6 :
   - Déjà Vu
 culture_g_score: 80
 culture_g_justification: "Supergroupe emblématique du folk rock, associé à Woodstock, à plusieurs albums célèbres et à des événements historiques comme Kent State."
+revue_claude: 2026-12-04
 ---
 ![Image de Crosby, Stills, Nash & Young](https://upload.wikimedia.org/wikipedia/commons/4/4c/Woodstock_by_crosby_stills_nash_young_US_single_variant_A.png)
 

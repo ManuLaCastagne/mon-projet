@@ -21,6 +21,7 @@ indice_6:
   - expatriés américains
 culture_g_score: 80
 culture_g_justification: "Film emblématique de Sofia Coppola, régulièrement associé à Bill Murray, Scarlett Johansson, Tokyo et sa bande originale."
+revue_claude: 2026-11-23
 ---
 ![[Pasted image 20260113152243.png]]
 ###### Questions

@@ -26,6 +26,7 @@ questions:
  - En février 1945, quelle île située au nord des Mariannes, fut défendue jusqu'au dernier homme par les Japonais ?
 culture_g_score: 76
 culture_g_justification: "Île rendue célèbre par une bataille emblématique et une photographie de la Seconde Guerre mondiale, avec des angles surtout historiques."
+revue_claude: 2026-11-25
 ---
 ![Image de Iwo Jima](https://upload.wikimedia.org/wikipedia/commons/9/9b/Raising_the_Flag_on_Iwo_Jima%2C_larger.jpeg)
 

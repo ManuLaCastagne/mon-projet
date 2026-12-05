@@ -16,6 +16,7 @@ indice_6:
   - Alpes bavaroises
 culture_g_score: 100
 culture_g_justification: "Puissance européenne centrale dont l’histoire, la politique, la géographie, les sciences, la culture et le sport fournissent d’innombrables questions."
+revue_claude: 2026-12-03
 ---
 ![Image de Allemagne](https://upload.wikimedia.org/wikipedia/commons/2/25/Fleury-sur-orne-mars2006.jpg)
 

@@ -19,6 +19,7 @@ indice_5 :
   - cartes chance
 indice_6 : 
   - cases propriétés
+revue_claude: 2026-12-02
 ---
 
 ![Image de Monopoly](https://upload.wikimedia.org/wikipedia/commons/d/df/German_Monopoly_board_in_the_middle_of_a_game.jpg)

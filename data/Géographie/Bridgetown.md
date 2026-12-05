@@ -24,6 +24,7 @@ indice_6 :
   - Esplanade de Carlisle Bay
 culture_g_score: 60
 culture_g_justification: "Bridgetown est une capitale caribéenne classique, associée à la Barbade, au patrimoine colonial et à Rihanna."
+revue_claude: 2026-11-25
 ---
 ![Image de Bridgetown](https://upload.wikimedia.org/wikipedia/commons/4/4f/Bridgetown_aerial.JPG)
 

@@ -24,6 +24,7 @@ indice_6 :
   - rivière Notwane
 culture_g_score: 60
 culture_g_justification: "Capitale africaine utile pour situer le Botswana et quelques institutions régionales, sans être une référence mondiale majeure."
+revue_claude: 2026-11-25
 ---
 ![Image de Gaborone](https://upload.wikimedia.org/wikipedia/commons/e/e8/Gaborone_Main_Mall_20200211.jpg)
 

@@ -24,6 +24,7 @@ indice_6 :
   - Daugava
 culture_g_score: 68
 culture_g_justification: "Capitale lettone importante dans les questions sur les pays baltes, la Hanse, l’architecture et l’histoire de l’Europe du Nord."
+revue_claude: 2026-11-25
 ---
 ![Image de Riga](https://upload.wikimedia.org/wikipedia/commons/a/a2/Riga_Cathedral_Nave%2C_Riga%2C_Latvia_-_Diliff.jpg)
 

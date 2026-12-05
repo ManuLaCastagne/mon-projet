@@ -27,6 +27,7 @@ questions:
  - De quel Etat insulaire d'Europe du Nord proviennent les pulls en laine lopapeysa, au motif circulaire jacquard placé à l'encolure?
 culture_g_score: 80
 culture_g_justification: "Pays nordique très identifiable grâce aux volcans, glaciers, particularités politiques et paysages, avec une présence régulière dans les quiz."
+revue_claude: 2026-12-02
 ---
 ![Image de Islande](https://upload.wikimedia.org/wikipedia/commons/9/99/039_Northern_lights_over_M%C3%BDvatn_%28Iceland%29_Photo_by_Giles_Laurent.jpg)
 

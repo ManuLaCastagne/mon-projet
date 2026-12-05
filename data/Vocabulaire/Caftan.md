@@ -14,6 +14,7 @@ indice_5 :
   - Luxe
 indice_6 : 
   - Mode orientale
+revue_claude: 2026-12-03
 ---
 
 ![Image de Caftan](https://upload.wikimedia.org/wikipedia/commons/e/e1/Moroccan_Caftan%2C_Bahia_Palace%2C_Marrakech%2C_Morocco.jpg)

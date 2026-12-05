@@ -23,6 +23,7 @@ questions:
  - En finale de la Coupe de France de football 1967, dans les bras de quel Président..
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la France libre, de la Résistance, de la Ve République, de la décolonisation et de la politique internationale."
+revue_claude: 2026-12-01
 ---
 ![Image de Charles de Gaulle](https://upload.wikimedia.org/wikipedia/commons/a/ac/31_-_Toulouse_-_Square_Charles-de-Gaulle_-_Statue_de_Claude_Nougaro_-_S%C3%A9bastien_Langlo%C3%BFs.jpg)
 

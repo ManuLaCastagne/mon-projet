@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 78
 culture_g_justification: "Récompense majeure du cinéma et de la télévision américains, souvent citée comme prélude aux Oscars."
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de Golden Globe](https://upload.wikimedia.org/wikipedia/commons/2/22/Golden_Globe.jpg)
 

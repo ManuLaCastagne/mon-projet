@@ -14,6 +14,7 @@ indice_5 :
   - Chien de travail
 indice_6 : 
   - Gardien de troupeaux
+revue_claude: 2026-12-03
 ---
 
 

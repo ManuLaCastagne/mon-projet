@@ -1,6 +1,7 @@
 ---
 culture_g_score: 43
 culture_g_justification: "Vallée stratégique d’Asie centrale, intéressante pour la géographie et les tensions régionales, mais rarement interrogée en quiz généraliste."
+revue_claude: 2026-12-04
 ---
 
 ###### Questions

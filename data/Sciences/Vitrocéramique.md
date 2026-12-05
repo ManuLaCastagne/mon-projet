@@ -23,6 +23,7 @@ culture_g_score: 45
 culture_g_justification: "Matériau assez connu grâce aux plaques de cuisson, mais encore peu fréquent dans les quiz généralistes."
 questions_tv_archivees:
   - Employé pour fabriquer des composants électroniques, des prothèses dentaires et des cocottes...
+revue_claude: 2026-11-24
 ---
 ![Image de Vitrocéramique](https://upload.wikimedia.org/wikipedia/commons/a/a6/Schott_Ceran_glass-ceramic_cooktop.jpg)
 

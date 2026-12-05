@@ -24,6 +24,7 @@ questions:
  - Dans Roméo + Juliette de Baz Luhrmann, quelle actrice jouait Juliette avec DiCaprio ?
 culture_g_score: 56
 culture_g_justification: "Actrice connue pour Homeland, Roméo + Juliette et Angela, 15 ans, mais moins centrale dans la culture cinématographique générale."
+revue_claude: 2026-11-24
 ---
 ![Image de Claire Danes](https://upload.wikimedia.org/wikipedia/commons/6/65/Claire_Danes.jpg)
 

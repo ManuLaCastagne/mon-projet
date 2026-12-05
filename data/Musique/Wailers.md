@@ -25,6 +25,7 @@ culture_g_score: 80
 culture_g_justification: "Groupe central de l’histoire du reggae, directement relié à Bob Marley, Peter Tosh, la Jamaïque et la musique populaire mondiale."
 questions_tv_archivees:
   - Quelle formation, dont Bob Marley était le leader, Bob Marley a été élu meilleur dirigeant ?
+revue_claude: 2026-11-25
 ---
 ![Image de Wailers](https://upload.wikimedia.org/wikipedia/commons/2/24/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0004.tif)
 

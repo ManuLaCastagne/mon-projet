@@ -23,6 +23,7 @@ indice_6:
   - actrice franco-allemande
 culture_g_score: 64
 culture_g_justification: Actrice française primée et associée à plusieurs films marquants, avec une notoriété renforcée par son retrait du cinéma.
+revue_claude: 2026-11-23
 ---
 
 ![Image de Adèle Haenel](https://upload.wikimedia.org/wikipedia/commons/7/78/Ad%C3%A8le_Haenel_Cannes_2017.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

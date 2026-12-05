@@ -26,6 +26,7 @@ culture_g_score: 80
 culture_g_justification: "Grande figure de l'avant-garde française, utile pour le surréalisme, les calligrammes, la poésie moderne et la Première Guerre mondiale."
 questions_tv_archivees:
   - En 1913, quel écrivain publie le poème "Voie lactée", extrait du recueil "Alcools" ?
+revue_claude: 2026-11-26
 ---
 ![Image de Guillaume Apollinaire](https://upload.wikimedia.org/wikipedia/commons/8/82/Guillaume_Apollinaire_-_Septembre_1911.jpg)
 

@@ -21,6 +21,7 @@ indice_6 :
   - Vent favorable
 culture_g_score: 64
 culture_g_justification: "Son record exceptionnel du triple saut est une référence d’athlétisme, mais ses angles restent principalement sportifs."
+revue_claude: 2026-12-02
 ---
 ![Image de Jonathan Edwards](https://upload.wikimedia.org/wikipedia/commons/e/e9/Jonathan_Edwards%2C_a_retrospect_-_portrait.jpg)
 

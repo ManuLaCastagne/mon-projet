@@ -24,6 +24,7 @@ questions:
  - '"Avoir l''air d''un faux-jeton à ce point-là, j''te jure que c''est vraiment de la franchise". A qui doit-on cette réplique dans "Pépé le Moko" ?'
 culture_g_score: 84
 culture_g_justification: "Monument du cinéma français, associé à de nombreux classiques, genres, réalisateurs et personnages mémorables."
+revue_claude: 2026-11-24
 ---
 ![Image de Jean Gabin](https://upload.wikimedia.org/wikipedia/commons/7/7d/Jean_Gabin_1958.jpg)
 

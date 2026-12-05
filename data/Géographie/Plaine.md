@@ -24,6 +24,7 @@ questions:
  - Type de relief dont le mot d'origine serbo-croate "poljé" désigne une des formes, je résulte de processus d'érosion et de phénomènes d'accumulation. Représenté par la Jeffara entre la Tunisie et la Libye, et par la pampa en Argentine, j'abrite des sols fertiles...
 culture_g_score: 63
 culture_g_justification: "Notion géographique transversale pouvant renvoyer à plusieurs grandes régions, mais trop générale pour être une réponse très distinctive."
+revue_claude: 2026-11-25
 ---
 ![Image de Plaine](https://upload.wikimedia.org/wikipedia/commons/0/0b/VuePlaine.JPG)
 

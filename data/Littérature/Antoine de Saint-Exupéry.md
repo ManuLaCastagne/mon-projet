@@ -25,6 +25,7 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Figure universelle associant Le Petit Prince, l’aviation, la littérature, la guerre et plusieurs œuvres incontournables."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Antoine de Saint-Exupéry](https://upload.wikimedia.org/wikipedia/commons/d/d4/Escatalens_-_Ecole_Publique_%27Antoine_de_Saint-Exup%C3%A9ry%27.jpg)
 

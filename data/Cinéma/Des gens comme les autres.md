@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Premier film de Robert Redford réalisateur, Oscar du meilleur film 1981 : repère classique des palmarès."
 creation: cm033
+revue_claude: 2026-12-04
 ---
 
 ###### Questions

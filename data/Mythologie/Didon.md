@@ -21,6 +21,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure centrale de l'Énéide, liée à la fondation de Carthage, à Énée et à un épisode tragique très classique."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Didon](https://upload.wikimedia.org/wikipedia/commons/f/ff/%C3%89n%C3%A9e_et_Didon%2C_Gu%C3%A9rin.jpg)
 

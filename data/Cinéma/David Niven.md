@@ -22,6 +22,7 @@ indice_6 :
   - Autant en emporte le vent
 culture_g_score: 64
 culture_g_justification: "Acteur britannique classique identifiable par La Panthère rose, Le Tour du monde en 80 jours et son Oscar, mais moins central aujourd'hui."
+revue_claude: 2026-11-24
 ---
 ![Image de David Niven](https://upload.wikimedia.org/wikipedia/commons/5/55/David_Niven_Allan_Warren.jpg)
 

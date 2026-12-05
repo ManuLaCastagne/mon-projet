@@ -20,6 +20,7 @@ indice_6:
   - Moscou
 culture_g_score: 51
 culture_g_justification: "Film reconnu par Mikhalkov, Mastroianni et Tchekhov, mais relativement peu fréquent dans les quiz généralistes."
+revue_claude: 2026-11-24
 ---
 ![[Pasted image 20250421150159.png]]
 ###### Questions

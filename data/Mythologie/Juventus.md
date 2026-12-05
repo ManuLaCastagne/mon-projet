@@ -18,6 +18,7 @@ indice_5:
 indice_6:
 culture_g_score: 20
 culture_g_justification: "La déesse romaine Juventas reste très obscure en dehors de la mythologie spécialisée, indépendamment de l'homonyme sportif."
+revue_claude: 2026-12-02
 ---
 ![Image de Juventus](https://upload.wikimedia.org/wikipedia/commons/9/94/Canova-Hebe_30_degree_view.jpg)
 

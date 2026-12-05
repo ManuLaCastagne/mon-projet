@@ -25,6 +25,7 @@ questions:
  - Sommet offrant une vue privilégiée sur Rio de Janeiro et sa baie, et dont le nom signifie bossu en portugais, je suis…
 culture_g_score: 80
 culture_g_justification: "Montagne de Rio immédiatement associée au Christ Rédempteur, à la géographie brésilienne, au tourisme et au patrimoine mondial."
+revue_claude: 2026-11-25
 ---
 ![Image de Corcovado](https://upload.wikimedia.org/wikipedia/commons/3/3a/Unique_Moment_with_the_Moon_and_Christ_the_Redeemer_3.jpg)
 

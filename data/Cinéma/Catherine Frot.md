@@ -24,6 +24,7 @@ questions:
   - En 2004, dans "Les Sœurs Fâchées" d'Alexandra Leclerc, quelle actrice incarne la sœur d'Isabelle Huppert ?
 culture_g_score: 64
 culture_g_justification: "Actrice française connue pour plusieurs comédies et son César, notamment dans Marguerite, mais à la portée quiz plus limitée que les grandes vedettes nationales."
+revue_claude: 2026-11-24
 ---
 ![Image de Catherine Frot](https://upload.wikimedia.org/wikipedia/commons/d/d9/Catherine_Frot_C%C3%A9sars_2009.jpg)
 

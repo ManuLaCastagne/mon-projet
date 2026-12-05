@@ -24,6 +24,7 @@ questions:
  - Vers 1605, dans quelle tragédie de William Shakespeare un personnage accède-t-il au trône d'Ecosse en assassinant le roi Duncan ?
 culture_g_score: 100
 culture_g_justification: "Tragédie universelle de Shakespeare, incontournable pour ses personnages, son intrigue, ses thèmes, ses citations et sa réception théâtrale."
+revue_claude: 2026-11-26
 ---
 
 ![Image de Macbeth](https://upload.wikimedia.org/wikipedia/commons/2/2d/Thomas_Keene_in_Macbeth_1884_Wikipedia_crop.png)

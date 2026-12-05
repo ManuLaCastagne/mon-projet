@@ -35,6 +35,7 @@ questions:
 culture_g_score: 36
 culture_g_justification: "Technique d'écriture abrégée classique (Tiron, Pitman, sténodactylos), utile en histoire des techniques et du travail de bureau."
 culture_g_justification_archive_cm034: "\"Nicolas Sténon est un scientifique historiquement intéressant, mais son nom reste très spécialisé et rarement demandé.\""
+revue_claude: 2026-11-25
 ---
 ![Image de Sténo](https://upload.wikimedia.org/wikipedia/commons/8/84/Pitman.png)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/5/5b/Nicolas_Steno.jpg -->

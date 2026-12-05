@@ -14,6 +14,7 @@ indice_5 :
   - Massacre de 1937
 indice_6 : 
   - Ville enclavée
+revue_claude: 2026-12-03
 ---
 
 ![Image de Nankin](https://upload.wikimedia.org/wikipedia/commons/4/43/Nanjing_View.png)

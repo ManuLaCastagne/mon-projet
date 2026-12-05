@@ -23,6 +23,7 @@ indice_6 :
   - province d'Ontario
 culture_g_score: 88
 culture_g_justification: "Capitale du Canada et réponse classique permettant d’aborder institutions, histoire canadienne, géographie et confusion avec Toronto ou Montréal."
+revue_claude: 2026-11-25
 ---
 ![Image de Ottawa](https://upload.wikimedia.org/wikipedia/commons/b/b2/Centre_Block_-_Parliament_Hill.jpg)
 

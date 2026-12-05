@@ -20,6 +20,7 @@ indice_6 :
   - Karabistouille
 culture_g_score: 72
 culture_g_justification: "Grande figure de l’humour et du cinéma français, associée aux sketches, aux chansons, à la radio et à l’ORTF."
+revue_claude: 2026-11-30
 ---
 ![Image de Francis Blanche](https://upload.wikimedia.org/wikipedia/commons/d/d4/FrancisBlanche-Rome-1970.png)
 

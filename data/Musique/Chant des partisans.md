@@ -21,6 +21,7 @@ indice_6:
   - Hymne de la Résistance
 culture_g_score: 97
 culture_g_justification: "Hymne incontournable de la Résistance française, au croisement de la Seconde Guerre mondiale, de la BBC, de la musique et de la mémoire nationale."
+revue_claude: 2026-11-25
 ---
 ![Image de Chant des partisans]()
 

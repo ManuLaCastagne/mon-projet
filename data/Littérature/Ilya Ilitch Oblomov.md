@@ -25,6 +25,7 @@ culture_g_score: 49
 culture_g_justification: "Personnage classique de la littérature russe associé à la procrastination et à l’oblomovisme, mais susceptible d’apparaître dans peu de questions."
 questions_tv_archivees:
   - Quel héros d'un roman d'Ivan Gontcha... Gontcharov paru en 1858 se caractérise par sa paresse quasi pathologique?
+revue_claude: 2026-11-30
 ---
 ![Image de Ilya Ilitch Oblomov]()
 

@@ -24,6 +24,7 @@ questions:
  - Quel compositeur, attaché à Radio France en 1958, est initiateur de la musique concrète ?
 culture_g_score: 48
 culture_g_justification: "Pionnier majeur de la musique concrète, mais sa présence dans les quiz généralistes reste limitée par la spécialisation de son domaine."
+revue_claude: 2026-12-04
 ---
 ![Image de Pierre Schaeffer](https://upload.wikimedia.org/wikipedia/commons/2/2b/Psconcer.jpg)
 

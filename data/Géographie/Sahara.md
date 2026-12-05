@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 88
 culture_g_justification: "Plus grand désert chaud du monde, le Sahara est très présent dans les questions de géographie africaine et de records."
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de Sahara](https://upload.wikimedia.org/wikipedia/commons/a/a7/Sahara_satellite_hires.jpg)
 

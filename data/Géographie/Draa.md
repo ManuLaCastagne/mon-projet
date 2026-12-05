@@ -27,6 +27,7 @@ culture_g_score: 40
 culture_g_justification: "Cours d’eau important à l’échelle marocaine, mais peu présent dans les quiz généralistes hors de la géographie du Maroc."
 questions_tv_archivees:
   - Quel fleuve saharien du Maroc, né dans le haut Santé/Atlas, se jette dans l'Atlantique ?
+revue_claude: 2026-11-25
 ---
 ![Image de Draa](https://upload.wikimedia.org/wikipedia/commons/a/ae/Draa_River.jpg)
 

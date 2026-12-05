@@ -20,6 +20,7 @@ indice_6 :
   - contenu humoristique et divertissant
 culture_g_score: 39
 culture_g_justification: "Créateur de contenu connu des jeunes publics, mais encore peu pertinent pour les quiz généralistes au-delà de quelques faits médiatiques."
+revue_claude: 2026-12-05
 ---
 ![Image de Michou (vidéaste)](https://upload.wikimedia.org/wikipedia/commons/a/a6/Michou_2023.jpg)
 

@@ -24,6 +24,7 @@ questions:
  - En 1985, quel chanteur, frère de Michael Jackson, interprète en duo avec Pia Zadora "When the rain begins to fall"?
 culture_g_score: 47
 culture_g_justification: "Membre des Jackson 5 et frère de Michael Jackson, mais sa carrière propre reste peu fréquemment interrogée."
+revue_claude: 2026-12-04
 ---
 ![Image de Jermaine Jackson](https://upload.wikimedia.org/wikipedia/commons/8/89/JermaineJackson2007%28cropped%29.jpg)
 

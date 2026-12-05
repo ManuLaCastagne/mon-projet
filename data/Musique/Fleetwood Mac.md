@@ -20,6 +20,7 @@ indice_6 :
   - Mick Fleetwood
 culture_g_score: 80
 culture_g_justification: "Groupe majeur du rock britannique, riche en questions sur Rumours, ses membres, ses tubes et ses changements de formation."
+revue_claude: 2026-12-04
 ---
 ![Image de Fleetwood Mac](https://upload.wikimedia.org/wikipedia/commons/f/fe/Fleetwood_Mac_Billboard_1977.jpg)
 

@@ -25,6 +25,7 @@ questions:
  - Quel artiste transformiste italien né en 1957…
 culture_g_score: 60
 culture_g_justification: "Artiste de spectacle très identifiable par le transformisme et ses records, mais offrant peu d’angles en dehors du divertissement."
+revue_claude: 2026-12-01
 ---
 ![Image de Arturo Brachetti](https://upload.wikimedia.org/wikipedia/commons/e/e2/Arturo_Brachetti_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG)
 

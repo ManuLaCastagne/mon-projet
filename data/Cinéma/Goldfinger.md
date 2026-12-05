@@ -22,6 +22,7 @@ indice_6 :
   - Shirley Bassey
 culture_g_score: 93
 culture_g_justification: "L’un des James Bond les plus célèbres, associé à Sean Connery, Auric Goldfinger, Shirley Bassey et plusieurs scènes cultes."
+revue_claude: 2026-11-23
 ---
 ![Image de Goldfinger](https://upload.wikimedia.org/wikipedia/commons/6/65/Goldfinger_set_3_from_trailer.jpg)
 

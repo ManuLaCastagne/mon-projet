@@ -22,6 +22,7 @@ indice_6 :
   - environnementaliste
 culture_g_score: 96
 culture_g_justification: "Star mondiale offrant de très nombreux angles sur Titanic, Scorsese, les Oscars, Hollywood, ses réalisateurs et sa filmographie."
+revue_claude: 2026-11-23
 ---
 ![Image de Leonardo DiCaprio](https://upload.wikimedia.org/wikipedia/commons/5/54/Leonardo_DiCaprio_crop.jpg)
 

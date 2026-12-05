@@ -22,6 +22,7 @@ questions:
  - L'année de l'accession au pouvoir de Jimmy Carter, quel groupe américain connaît le succès avec sa chanson "Hotel California"?
 culture_g_score: 80
 culture_g_justification: "Groupe majeur du rock américain, régulièrement interrogé par ses chansons, ses membres, ses records et l’histoire de la musique populaire."
+revue_claude: 2026-12-02
 ---
 ![Image de Eagles](https://upload.wikimedia.org/wikipedia/commons/1/11/The_Eagles_in_performance%2C_2008.jpg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/3/34/Kaiseradler_Aquila_heliaca_2_amk.jpg -->

@@ -24,6 +24,7 @@ indice_6 :
   - Place de Macédoine
 culture_g_score: 60
 culture_g_justification: "Capitale balkanique pouvant être interrogée sur la Macédoine du Nord, son histoire et le séisme de 1963."
+revue_claude: 2026-11-25
 ---
 ![Image de Skopje](https://upload.wikimedia.org/wikipedia/commons/0/0e/Stone_Bridge_Skopje_4.jpg)
 

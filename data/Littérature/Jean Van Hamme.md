@@ -25,6 +25,7 @@ culture_g_score: 80
 culture_g_justification: "Scénariste majeur de la bande dessinée francophone, Van Hamme est très rentable grâce à XIII, Thorgal, Largo Winch et leurs adaptations."
 questions_tv_archivees:
   - 2021, quel scénariste de BD belge  a publié, avec Philippe Berthet, le 1er tome de "La Fortune "des Winczlav", racontant l'histoire de la famille dont Largo Winch est devenu l'héritier ?
+revue_claude: 2026-11-26
 ---
 ![Image de Jean Van Hamme](https://upload.wikimedia.org/wikipedia/commons/9/99/Jean_Van_Hamme.jpg)
 

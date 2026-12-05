@@ -15,6 +15,7 @@ indice_6:
   - Débit puissant
 questions:
   - Par quels rapides, numérotés de 1 à 6 dans le sens aval-amont, le cours d'eau naturel du Nil est-il coupé aux confins soudano-égyptien?
+revue_claude: 2026-12-03
 ---
 
 

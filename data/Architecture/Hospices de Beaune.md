@@ -26,6 +26,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Les Hospices de Beaune sont un monument français très rentable grâce à leur architecture, leur histoire hospitalière, leur vin et le polyptyque de Van der Weyden."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Hospices de Beaune](https://upload.wikimedia.org/wikipedia/commons/a/a1/Beaune_H%C3%B4tel-Dieu_Tenture_d%27Isaac_et_Jacob.jpg)
 

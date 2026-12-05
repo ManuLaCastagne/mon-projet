@@ -19,6 +19,7 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Actrice britannique très connue pour Pirates des Caraïbes, Love Actually et les adaptations de Joe Wright, présente dans les quiz cinéma."
 creation: cm033
+revue_claude: 2026-12-03
 ---
 
 ###### Questions

@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 82
 culture_g_justification: "Principale récompense de l'industrie musicale américaine, citée dans de nombreuses questions sur la musique populaire."
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de Grammy Award](https://upload.wikimedia.org/wikipedia/commons/2/26/Grammy-award_silhouette.jpg)
 

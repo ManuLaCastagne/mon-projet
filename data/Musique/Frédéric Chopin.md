@@ -25,6 +25,7 @@ culture_g_score: 100
 culture_g_justification: "Compositeur incontournable du romantisme, particulièrement rentable pour le piano, la Pologne, Paris, George Sand et un vaste répertoire."
 questions_tv_archivees:
   - A quel pianiste et compositeur du Culture_G/XIXe, longtemps lié à George Sand, doit-on un prélude...
+revue_claude: 2026-11-25
 ---
 ![Image de Frédéric Chopin](https://upload.wikimedia.org/wikipedia/commons/e/e8/Frederic_Chopin_photo.jpeg)
 

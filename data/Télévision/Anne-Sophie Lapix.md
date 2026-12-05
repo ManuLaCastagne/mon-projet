@@ -24,6 +24,7 @@ culture_g_score: 64
 culture_g_justification: "Journaliste très visible de la télévision française, avec plusieurs émissions repérables, mais une portée surtout médiatique contemporaine."
 questions_tv_archivees:
   - Depuis 2017, je l'ai croisée hier,  quelle journaliste, originaire de Saint-Jean-de-Luz, est la présentatrice du 20h...
+revue_claude: 2026-11-30
 ---
 ![Image de Anne-Sophie Lapix](https://upload.wikimedia.org/wikipedia/commons/0/02/Anne-Sophie_Lapix_Cannes_2018.jpg)
 

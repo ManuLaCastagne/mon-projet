@@ -17,6 +17,7 @@ questions:
  - Quel singe de Bornéo doit son nom à son appendice nasal ?
 culture_g_score: 48
 culture_g_justification: "Primate de Bornéo immédiatement reconnaissable à son nez, mais offrant surtout quelques questions de zoologie régionale."
+revue_claude: 2026-12-02
 ---
 ![Image de Nasique](https://upload.wikimedia.org/wikipedia/commons/7/78/Proboscis_monkey_%28Nasalis_larvatus%29_composite.jpg)
 

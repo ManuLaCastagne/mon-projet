@@ -29,6 +29,7 @@ questions:
  - Près de quelle ville d'Egypte se trouve le plus grand barrage du Nil ?
 culture_g_score: 64
 culture_g_justification: "Ville égyptienne liée au Nil, au barrage, au lac Nasser et aux temples sauvés par l’UNESCO, avec une bonne importance patrimoniale."
+revue_claude: 2026-11-25
 ---
 
 

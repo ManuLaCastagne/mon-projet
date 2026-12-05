@@ -26,6 +26,7 @@ questions:
  - Depuis Philippe II Auguste, dans quelle cathédrale tous les rois de France ont-ils été sacrés, à l'exception d'Henri IV et Louis XVIII?
 culture_g_score: 80
 culture_g_justification: "Reims cumule les sacres royaux, une cathédrale majeure, le champagne et des références historiques et culturelles fréquentes."
+revue_claude: 2026-11-25
 ---
 ![Image de Reims](https://upload.wikimedia.org/wikipedia/commons/1/16/Saint-Remi_Reims_Rose_Fa%C3%A7ade_05_02_2012.jpg)
 

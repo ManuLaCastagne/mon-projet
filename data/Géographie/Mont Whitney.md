@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Plus haut sommet des États-Unis hors Alaska, repère classique de la géographie américaine et de la sierra Nevada."
 creation: cm033
+revue_claude: 2026-12-03
 ---
 ![Image de Mont Whitney](https://upload.wikimedia.org/wikipedia/commons/f/f9/Mount_Whitney_2003-03-25.jpg)
 

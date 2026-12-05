@@ -14,6 +14,7 @@ indice_5 :
   - Plante herbacée
 indice_6 : 
   - Stellaria
+revue_claude: 2026-12-03
 ---
 
 ![Image de Morgeline](https://upload.wikimedia.org/wikipedia/commons/d/d2/Stellaria_media_2_RF.jpg)

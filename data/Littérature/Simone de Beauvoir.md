@@ -25,6 +25,7 @@ questions:
  - En 1929, alors que Jean-Paul Sartre est reçu 1er à l'agrégation de philosophie, quelle femme de lettres finissa derrière lui, surnommée "Le Castor" ?
 culture_g_score: 100
 culture_g_justification: "Figure centrale de la littérature, de la philosophie et du féminisme, associée à Sartre et au Deuxième Sexe."
+revue_claude: 2026-11-26
 ---
 ![Image de Simone de Beauvoir](https://upload.wikimedia.org/wikipedia/commons/c/c1/Simone_de_Beauvoir2.png)
 

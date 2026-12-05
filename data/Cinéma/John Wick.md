@@ -20,6 +20,7 @@ indice_6 :
   - Chien
 culture_g_score: 73
 culture_g_justification: "La franchise John Wick et Keanu Reeves sont des références contemporaines fréquentes, mais les angles restent principalement liés au cinéma d'action."
+revue_claude: 2026-11-23
 ---
 ![Image de John Wick](https://upload.wikimedia.org/wikipedia/commons/4/4c/John_Wick_-_Lucca_2017.jpg)
 

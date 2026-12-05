@@ -20,6 +20,7 @@ indice_6 :
   - Ramadan
 culture_g_score: 79
 culture_g_justification: "Célébration universelle ouvrant sur les calendriers, les traditions religieuses, les cultures nationales et l'histoire des sociétés."
+revue_claude: 2026-12-03
 ---
 ![Image de Nouvel an]()
 

@@ -23,6 +23,7 @@ indice_6 :
   - Volcans de Fuerteventura
 culture_g_score: 60
 culture_g_justification: "Île canarienne assez connue, mobilisable en géographie, tourisme, sports nautiques et environnement."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Fuerteventura.png]]
 

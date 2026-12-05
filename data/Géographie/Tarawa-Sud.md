@@ -22,6 +22,7 @@ indice_6 :
   - Betio
 culture_g_score: 40
 culture_g_justification: "Capitale et atoll du Pacifique liés à une bataille de 1943, mais demeurant très spécialisés en géographie."
+revue_claude: 2026-12-04
 ---
 ![Image de Tarawa-Sud](https://upload.wikimedia.org/wikipedia/commons/8/8b/Teaoraereke%2C_South_Tarawa%2C_Kiribati.jpg)
 

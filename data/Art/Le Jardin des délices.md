@@ -25,6 +25,7 @@ questions:
  - Quel triptyque de Jérôme Bosch, exécuté vers 1500, présente...
 culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre très singulier de Bosch, fréquemment mobilisé pour l’art flamand, le symbolisme religieux, le triptyque et le musée du Prado."
+revue_claude: 2026-12-05
 ---
 ![Image de Le Jardin des délices](https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg)
 

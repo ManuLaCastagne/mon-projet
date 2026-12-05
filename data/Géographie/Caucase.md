@@ -27,6 +27,7 @@ questions:
 culture_g_score: 83
 culture_g_justification: "Région très transversale, utile pour la géographie Europe-Asie, les peuples, les conflits, les montagnes et la géopolitique postsoviétique."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![[Carte_Caucase.png]]
 

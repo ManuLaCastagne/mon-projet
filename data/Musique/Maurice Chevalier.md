@@ -25,6 +25,7 @@ culture_g_score: 71
 culture_g_justification: "Icône du music-hall et du cinéma français, utile pour des questions sur la chanson, Hollywood, les Oscars et la culture populaire."
 questions_tv_archivees:
   - Après avoir fait carrière à Cinéma/Hollywood, quel artiste en 1968 et acteur français, fit ses adieux officiels à la scène ?
+revue_claude: 2026-11-25
 ---
 ![Image de Maurice Chevalier](https://upload.wikimedia.org/wikipedia/commons/1/13/Maurice_Chevalier_1959.JPG)
 

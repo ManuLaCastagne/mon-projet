@@ -25,6 +25,7 @@ culture_g_score: 56
 culture_g_justification: "Pionnier essentiel du cinéma comique muet, mais son identification relève davantage de l’histoire du cinéma que de la littérature."
 questions_tv_archivees:
   - Quel acteur comique français ayant connu le succès dès les années 1910, a rejoint Cinéma/Hollywood, y tournant notamment "L'Etroit Mousquetaire", en un seul mot, étroit, en 1922?
+revue_claude: 2026-11-30
 ---
 ![Image de Max Linder](https://upload.wikimedia.org/wikipedia/commons/d/d4/Max_Linder_c1917.jpg)
 

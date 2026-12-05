@@ -25,6 +25,7 @@ questions:
  - Quelle romancière britannique, disparu en 2000, s'habillait souvent en rose...
 culture_g_score: 44
 culture_g_justification: "Auteure très prolifique et connue dans le roman sentimental, mais sa portée culturelle et sa fréquence quiz restent limitées."
+revue_claude: 2026-11-30
 ---
 ![Image de Barbara Cartland](https://upload.wikimedia.org/wikipedia/commons/e/ee/Dame_Barbara_Cartland_Allan_Warren.jpg)
 

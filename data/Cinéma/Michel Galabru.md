@@ -25,6 +25,7 @@ questions:
  - En 1976, dans "Le Juge et l'Assassin" de Bertrand Tavernier...
 culture_g_score: 84
 culture_g_justification: "Acteur très populaire en France, mémorable par Les Gendarmes, La Cage aux folles et une carrière extrêmement prolifique."
+revue_claude: 2026-12-01
 ---
 ![Image de Michel Galabru](https://upload.wikimedia.org/wikipedia/commons/e/eb/Michel_Galabru.jpg)
 

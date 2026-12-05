@@ -17,6 +17,7 @@ questions:
  - Quelle petite chauve-souris, de la famille des vespertilionidés...
 culture_g_score: 32
 culture_g_justification: "Genre de chauves-souris caractérisé par ses grandes oreilles, mais sujet spécialisé et peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-02
 ---
 ![Image de Oreillard](https://upload.wikimedia.org/wikipedia/commons/3/39/Plecotus_austriacus_%28cropped%29.jpg)
 

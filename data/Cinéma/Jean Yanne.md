@@ -24,6 +24,7 @@ questions:
  - Quel réalisateur chante dans son film en 1972 "Tout le monde il est beau, tout le monde il est gentil" ?
 culture_g_score: 72
 culture_g_justification: "Personnalité polyvalente du cinéma et de l’humour français, utile pour ses satires, ses films et ses collaborations."
+revue_claude: 2026-11-24
 ---
 ![Image de Jean Yanne](https://upload.wikimedia.org/wikipedia/commons/f/fe/Identite-JeanYanne-1955-Sacem.jpg)
 

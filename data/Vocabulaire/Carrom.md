@@ -14,6 +14,7 @@ indice_5 :
   - Cible carrée
 indice_6 : 
   - Stratégie
+revue_claude: 2026-12-03
 ---
 
 ![Image de Carrom](https://upload.wikimedia.org/wikipedia/commons/e/e5/Carrom_coin.jpg)

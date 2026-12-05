@@ -21,6 +21,7 @@ indice_6:
   - Kiefer Sutherland
 culture_g_score: 80
 culture_g_justification: "Série américaine très populaire, identifiable par Jack Bauer, son format en temps réel et son influence sur la télévision policière."
+revue_claude: 2026-12-05
 ---
 ![[Pasted image 20260411115209.png]]
 ###### Questions

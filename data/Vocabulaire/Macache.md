@@ -14,6 +14,7 @@ indice_5 :
   - Popularisé par les Pieds-Noirs
 indice_6 : 
   - Vocabulaire familier
+revue_claude: 2026-12-03
 ---
 
 ![Image de Macache](https://upload.wikimedia.org/wikipedia/commons/e/e5/Macache_Djz.jpg)

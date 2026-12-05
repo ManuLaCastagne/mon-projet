@@ -25,6 +25,7 @@ questions:
  - Quel héros, dessiné dès 84 par le Belge William Vance, est un homme traqué à la recherche de son identité?
 culture_g_score: 76
 culture_g_justification: "Série majeure de bande dessinée franco-belge, identifiable par l’amnésie, l’espionnage, Van Hamme et plusieurs adaptations."
+revue_claude: 2026-12-04
 ---
 ![Image de XIII (bande dessinée)](https://upload.wikimedia.org/wikipedia/commons/4/40/Stripmuur_XIII.jpg)
 

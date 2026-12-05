@@ -24,6 +24,7 @@ questions:
  - Quel écrivain espagnol, ministre de la Culture de son pays de 1988 à 1991, a été enterré en Seine-et-Marne ?
 culture_g_score: 68
 culture_g_justification: "Écrivain, résistant, déporté et homme politique, il offre plusieurs angles de culture générale malgré une notoriété modérée."
+revue_claude: 2026-11-30
 ---
 ![Image de Jorge Semprun](https://upload.wikimedia.org/wikipedia/commons/5/50/Jorge_Semprun_2009.jpg)
 

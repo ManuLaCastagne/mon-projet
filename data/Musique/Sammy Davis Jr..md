@@ -26,6 +26,7 @@ aliases:
   - Sammy Davis
 culture_g_score: 72
 culture_g_justification: "Membre du Rat Pack et artiste polyvalent, il permet des questions sur la musique, le cinéma, le spectacle et l'histoire culturelle afro-américaine."
+revue_claude: 2026-11-25
 ---
 ![Image de Sammy Davis](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sammy_Davis_Jnr_Allan_Warren.jpg)
 

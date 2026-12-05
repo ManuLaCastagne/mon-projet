@@ -25,6 +25,7 @@ questions:
  - Quelle ville française abrite les places dites de la Carrière, d'Alliance et Stanislas classées...
 culture_g_score: 60
 culture_g_justification: "Ville française régulièrement interrogée grâce à la place Stanislas, à l'École de Nancy et à son patrimoine lorrain, avec une portée toutefois surtout nationale."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Nancy.png]]
 

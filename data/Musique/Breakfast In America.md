@@ -22,6 +22,7 @@ indice_6 :
   - Goodbye Stranger
 culture_g_score: 69
 culture_g_justification: "Album majeur de Supertramp, utile pour plusieurs chansons, les classements et l’histoire du rock des années 1970."
+revue_claude: 2026-11-25
 ---
 ![[Pasted image 20250323150844.png]]
 ###### Questions

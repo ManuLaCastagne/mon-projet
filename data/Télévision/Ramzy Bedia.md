@@ -20,6 +20,7 @@ indice_6 :
   - Comédies télévisées
 culture_g_score: 76
 culture_g_justification: "Humoriste et acteur populaire, associé à Éric et Ramzy, H, Canal+ et plusieurs productions françaises."
+revue_claude: 2026-11-30
 ---
 ![Image de Ramzy Bedia](https://upload.wikimedia.org/wikipedia/commons/a/a1/Ramzy_Bedia_Cannes_2012.jpg)
 

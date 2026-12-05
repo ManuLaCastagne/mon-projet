@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Plus haute distinction française, la Légion d'honneur revient dans les questions d'histoire napoléonienne et d'actualité."
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de Légion d'honneur](https://upload.wikimedia.org/wikipedia/commons/d/da/Chevalier_l%C3%A9gion_d%27honneur_2.png)
 

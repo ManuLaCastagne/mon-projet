@@ -26,6 +26,7 @@ questions:
  - Quels sommets du massif du Mont-Blanc situés à la frontière franco-italienne dérive du Jura ?
 culture_g_score: 40
 culture_g_justification: "Sommet alpin prestigieux mais spécialisé, surtout interrogé dans des questions de montagne ou d’alpinisme."
+revue_claude: 2026-11-25
 ---
 ![Image de Grandes Jorasses](https://upload.wikimedia.org/wikipedia/commons/5/53/Grandes_Jorasses_%40_Lancebranlette.jpg)
 

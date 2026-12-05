@@ -20,6 +20,7 @@ indice_6 :
   - famille Romanov
 culture_g_score: 84
 culture_g_justification: "Dernier tsar de Russie, incontournable pour les révolutions russes, la Première Guerre mondiale, les Romanov et l’exécution d’Ekaterinbourg."
+revue_claude: 2026-12-01
 ---
 ![Image de Nicolas II](https://upload.wikimedia.org/wikipedia/commons/3/34/George_V_and_Nicholas_II_in_Berlin%2C_1913.jpg)
 

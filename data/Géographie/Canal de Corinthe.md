@@ -26,6 +26,7 @@ questions:
  - Quel canal de Grèce, permettant aux navires de petit tonnage...
 culture_g_score: 60
 culture_g_justification: "Ouvrage célèbre de la géographie grecque et de l’ingénierie, donnant quelques questions classiques mais assez ciblées."
+revue_claude: 2026-12-04
 ---
 ![Image de Canal de Corinthe](https://upload.wikimedia.org/wikipedia/commons/5/5f/Corinth_Canal_bridge.jpg)
 

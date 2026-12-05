@@ -25,6 +25,7 @@ questions:
  - A quel sculpteur britannique disparu en 1986 doit-on la silhouette féminine couchée que l'on peut admirer devant le siège parisien de l'Unesco?
 culture_g_score: 71
 culture_g_justification: "Moore est un sculpteur moderne majeur, régulièrement associé aux figures allongées, aux formes abstraites et aux sculptures monumentales."
+revue_claude: 2026-12-01
 ---
 ![Image de Henry Moore](https://upload.wikimedia.org/wikipedia/commons/a/a2/Henry_Moore%27s_house.jpg)
 

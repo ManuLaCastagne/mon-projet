@@ -23,6 +23,7 @@ indice_6:
 questions: []
 culture_g_score: 80
 culture_g_justification: "Film culte de Cronenberg, exploitable par la science-fiction, les effets spéciaux, Jeff Goldblum, le remake et l'horreur corporelle."
+revue_claude: 2026-12-03
 ---
 ![[Pasted image 20250421144823.png]]
 ###### Questions

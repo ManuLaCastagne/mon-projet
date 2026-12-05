@@ -17,6 +17,7 @@ questions:
  - Quel échassier, dont l'espèce dite cendrée est appelé "bécasse de mer" ?
 culture_g_score: 40
 culture_g_justification: "Oiseau limicole identifiable par son long bec, mais relativement spécialisé et peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-02
 ---
 ![Image de Courlis](https://upload.wikimedia.org/wikipedia/commons/0/0c/Whimbrel_Numenius_phaeopus.jpg)
 

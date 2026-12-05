@@ -1,6 +1,7 @@
 ---
 culture_g_score: 65
 culture_g_justification: "Le tableau de Whistler est très reconnaissable et souvent cité, mais il ouvre peu d’angles indépendants au-delà de son titre et de son auteur."
+revue_claude: 2026-12-05
 ---
 
 ###### Questions

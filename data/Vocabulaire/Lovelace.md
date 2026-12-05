@@ -14,6 +14,7 @@ indice_5 :
   - Premier programme informatique
 indice_6 : 
   - 19e siècle
+revue_claude: 2026-12-03
 ---
 
 ![Image de Lovelace](https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg)

@@ -24,6 +24,7 @@ questions:
  - Lors de la 1re quinzaine d'août, quel festival rassemble à Lorient des dizaines de...
 culture_g_score: 60
 culture_g_justification: "Grand festival culturel français identifiable par Lorient et les mondes celtiques, mais moins central que les manifestations internationales les plus célèbres."
+revue_claude: 2026-12-04
 ---
 ![Image de Festival Interceltique](https://upload.wikimedia.org/wikipedia/commons/8/8e/Lisardo_Lombardia_au_Festival_interceltique_de_Lorient_2012.jpg)
 

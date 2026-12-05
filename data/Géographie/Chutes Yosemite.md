@@ -26,6 +26,7 @@ questions:
  - Aux Etats-Unis, quelles chutes, alimentées par les glaciers de la Sierra Nevada, doivent leur nom au parc national de Californie où elles sont situées?
 culture_g_score: 68
 culture_g_justification: "Site naturel emblématique des États-Unis, régulièrement associé au parc de Yosemite et à Ansel Adams, mais avec des angles assez concentrés."
+revue_claude: 2026-12-04
 ---
 
 

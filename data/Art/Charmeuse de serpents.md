@@ -22,6 +22,7 @@ indice_6:
   - Art mystique
 culture_g_score: 60
 culture_g_justification: "Tableau identifiable d'Henri Rousseau et du musée d'Orsay, mais moins incontournable que ses œuvres les plus célèbres."
+revue_claude: 2026-12-01
 ---
 ![Image de Charmeuse de serpents](https://upload.wikimedia.org/wikipedia/commons/b/bf/Rousseau_-_La_Charmeuse_de_serpents%2C_en_1907%2C_RF_1937_7.jpg)
 

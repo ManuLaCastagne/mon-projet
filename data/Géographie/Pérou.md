@@ -27,6 +27,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Pays sud-américain très rentable grâce à Machu Picchu, aux Incas, aux Andes, au lac Titicaca et à la géographie du Pacifique."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Pérou](https://upload.wikimedia.org/wikipedia/commons/b/bb/Plaza_Rep%C3%BAblica_del_Per%C3%BA_%28Buenos_Aires%29_.jpg)
 

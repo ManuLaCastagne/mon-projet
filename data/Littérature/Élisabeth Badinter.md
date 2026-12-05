@@ -26,6 +26,7 @@ questions:
  - A quelle intellectuelle française, militante de la cause féminine, doit-on notamment les ouvrages "L'Amour en plus" et "Le Conflit, la femme..."
 culture_g_score: 71
 culture_g_justification: "Essayiste française influente sur l’histoire des femmes, la maternité et le féminisme, avec plusieurs angles intellectuels mais une fréquence modérée."
+revue_claude: 2026-11-30
 ---
 ![Image de Élisabeth Badinter](https://upload.wikimedia.org/wikipedia/commons/1/10/Familles_en_miettes.jpg)
 

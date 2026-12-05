@@ -23,6 +23,7 @@ questions:
   - C'est le temple pyramide de Kukulcan. Dans quelle cité maya...
 culture_g_score: 80
 culture_g_justification: "Grand site maya très fréquent dans les quiz sur les civilisations précolombiennes, l’archéologie, l’astronomie et les merveilles du monde."
+revue_claude: 2026-12-02
 ---
 ![Image de Chichen Itza](https://upload.wikimedia.org/wikipedia/commons/5/51/Chichen_Itza_3.jpg)
 

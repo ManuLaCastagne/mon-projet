@@ -24,6 +24,7 @@ indice_6 :
   - aéroport Blaise Diagne
 culture_g_score: 80
 culture_g_justification: "Capitale sénégalaise fréquemment associée à l’Afrique francophone, au rallye Paris-Dakar, à la politique et à la géographie régionale."
+revue_claude: 2026-11-25
 ---
 ![Image de Dakar](https://upload.wikimedia.org/wikipedia/commons/a/a7/Rally_Dakar_2006_9-2.jpg)
 

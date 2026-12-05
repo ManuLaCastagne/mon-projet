@@ -23,6 +23,7 @@ indice_6 :
   - Synagogue del Tránsito
 culture_g_score: 80
 culture_g_justification: "Tolède est une ville historique très rentable grâce à ses héritages chrétien, musulman et juif, ainsi qu’à l’École des traducteurs."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Tolède.png]]
 

@@ -24,6 +24,7 @@ questions:
  - Quel fils musicien a sorti 'Lady Luck' en 2015 ?
 culture_g_score: 28
 culture_g_justification: "Fils de Serge Gainsbourg connu surtout par sa filiation, mais sa carrière personnelle reste trop marginale pour un apprentissage prioritaire."
+revue_claude: 2026-12-04
 ---
 ![Image de Lulu Gainsbourg]()
 

@@ -20,6 +20,7 @@ questions:
  - Quels démons marins femelles, représentés sous forme d'oiseau ou de poisson…
 culture_g_score: 96
 culture_g_justification: "Créatures universellement célèbres, les Sirènes permettent des questions très fréquentes sur l’Odyssée, les monstres, les représentations artistiques et les confusions culturelles."
+revue_claude: 2026-12-02
 ---
 ![Image de Sirènes](https://upload.wikimedia.org/wikipedia/commons/c/c3/Pentatonik_in_Debussy_Trois_Nocturnes%2C_Nuages.svg)
 

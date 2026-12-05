@@ -23,6 +23,7 @@ indice_6 :
   - Patrimoine mondial de l'UNESCO
 culture_g_score: 40
 culture_g_justification: "Petite ville surtout connue comme lieu associé au Livre de Kells, la notoriété de la ville restant inférieure à celle du manuscrit."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Kells.png]]
 

@@ -24,6 +24,7 @@ questions:
  - Quel acteur incarne Steve Jobs dans le film éponyme ?
 culture_g_score: 67
 culture_g_justification: "Acteur international reconnu pour plusieurs films d’auteur et franchises, mais encore moins incontournable que les vedettes classiques."
+revue_claude: 2026-11-24
 ---
 ![Image de Michael Fassbender](https://upload.wikimedia.org/wikipedia/commons/1/1a/Michael_Fassbender_Cannes_2009.jpg)
 

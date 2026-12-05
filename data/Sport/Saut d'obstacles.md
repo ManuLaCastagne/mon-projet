@@ -22,6 +22,7 @@ questions:
  - Dans quelle épreuve équestre Patrice Delaveau remporta-t-il la médaille d'argent en 2014 ?
 culture_g_score: 60
 culture_g_justification: "Discipline équestre olympique identifiable par ses obstacles, ses compétitions et ses champions, mais relativement spécialisée."
+revue_claude: 2026-12-02
 ---
 ![Image de Saut d'obstacles](https://upload.wikimedia.org/wikipedia/commons/c/c1/Hessischen_Ministerpr%C3%A4sidenten_Harrie_Smolders_auf_Exquis_Walnut_de_Muze_4_mk.jpg)
 

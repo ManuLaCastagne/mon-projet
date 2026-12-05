@@ -1,6 +1,7 @@
 ---
 culture_g_score: 100
 culture_g_justification: "Institution mondiale du cinéma, mobilisable par son histoire, ses récompenses, ses personnalités, ses films et son influence culturelle."
+revue_claude: 2026-12-03
 ---
 ###### Questions
 

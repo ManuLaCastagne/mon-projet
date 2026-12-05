@@ -23,6 +23,7 @@ indice_6 :
   - Viaduc de Millau
 culture_g_score: 52
 culture_g_justification: "Préfecture de l’Aveyron connue notamment pour le musée Soulages, Rodez reste toutefois une ville peu fréquente dans les quiz généralistes."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Rodez.png]]
 

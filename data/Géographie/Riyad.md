@@ -25,6 +25,7 @@ indice_6 :
   - ville moderne
 culture_g_score: 68
 culture_g_justification: "Capitale saoudienne incontournable pour situer le pays et aborder son développement politique et urbain, mais moins fréquente que les grandes capitales mondiales."
+revue_claude: 2026-11-25
 ---
 ![Image de Riyad](https://upload.wikimedia.org/wikipedia/commons/2/20/Riyadh_Skyline.jpg)
 

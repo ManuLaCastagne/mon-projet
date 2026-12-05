@@ -21,6 +21,7 @@ indice_6 :
   - breton
 culture_g_score: 3
 culture_g_justification: "Personnalité très obscure et sans ancrage culturel général identifiable, donc pratiquement inutilisable dans un entraînement généraliste."
+revue_claude: 2026-12-01
 ---
 ![Image de Camille LV](https://upload.wikimedia.org/wikipedia/commons/e/e5/Camille_Krantz.jpg)
 

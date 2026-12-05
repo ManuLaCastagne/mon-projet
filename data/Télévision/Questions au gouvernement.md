@@ -20,6 +20,7 @@ indice_6 :
   - Diffusé sur LCP
 culture_g_score: 80
 culture_g_justification: "Rendez-vous institutionnel récurrent, utile pour les questions sur le Parlement, le gouvernement et le fonctionnement politique français."
+revue_claude: 2026-12-05
 ---
 
 ![Image de Questions au gouvernement](https://upload.wikimedia.org/wikipedia/commons/6/67/Nathalie_Delattre_Questions_au_Gouvernement.jpg)

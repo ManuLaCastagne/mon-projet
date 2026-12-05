@@ -22,6 +22,7 @@ indice_6:
   - Concord Massachusetts
 culture_g_score: 80
 culture_g_justification: "Grand classique de la littérature anglophone, régulièrement interrogé via ses quatre sœurs, son auteure, ses adaptations et son contexte historique."
+revue_claude: 2026-12-04
 ---
 ![[Pasted image 20250421105146.png]]
 ###### Questions

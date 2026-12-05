@@ -28,6 +28,7 @@ questions:
   - Quel film d'Abel Gance retraçant le parcours du futur empereur...
 culture_g_score: 64
 culture_g_justification: "Le sujet renvoie à plusieurs films consacrés à Napoléon, mais la référence reste moins incontournable que Napoléon Bonaparte lui-même."
+revue_claude: 2026-11-25
 ---
 ![Image de Napoléon](https://upload.wikimedia.org/wikipedia/commons/3/31/Napoleon_I_of_France_by_Andrea_Appiani.jpg)
 

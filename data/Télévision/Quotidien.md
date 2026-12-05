@@ -19,6 +19,7 @@ indice_5:
 indice_6:
 culture_g_score: 76
 culture_g_justification: "Émission quotidienne très visible, exploitable par Yann Barthès, TMC, l’actualité politique et l’histoire du Petit Journal."
+revue_claude: 2026-11-30
 ---
 ![Image de Quotidien](https://upload.wikimedia.org/wikipedia/commons/2/29/Quotidien_Logo.png)
 
