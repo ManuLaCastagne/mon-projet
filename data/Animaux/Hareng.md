@@ -22,7 +22,7 @@ culture_g_justification: "Poisson important pour l'histoire maritime et l'alimen
 
 ###### Questions
 
-Quel poisson peut communiquer à travers des flatulences audibles pour coordonner leurs bancs, phénomène découvert en [[2003]] par des chercheurs canadiens et suédois ?
+Quel [[clupéidé]] peut communiquer à travers des flatulences audibles pour coordonner leurs bancs, phénomène découvert en [[2003]] par des chercheurs canadiens et suédois ?
 
 Quel poisson a servi historiquement de monnaie d'échange dans l'économie des peuples scandinaves au Moyen Âge ?
 
@@ -30,4 +30,6 @@ Quel poisson est capable de percevoir la lumière polarisée, une capacité éto
 
 ###### Description
 
-Le [[Hareng]] est un poisson pélagique que l'on trouve principalement dans l'Atlantique Nord et de la Baltique. Au 19ème siècle, il était surtout pêché par les [[Pays-Bas]], qui avaient une industrie florissante basée sur le hareng grâce à leurs techniques avancées de salage, avec un record de 18 000 tonnes exportées en 1885. Fait étonnant : un banc de hareng peut contenir jusqu'à trois milliards d'individus, surpassant ainsi en nombre presque toute autre espèce de poisson. En 1953, le [[Hareng]] a même été à l'origine d'une crise diplomatique entre la [[Norvège]] et le [[Royaume-Uni]] en raison d'un différend sur les droits de pêche.
+Le [[Hareng]] est un poisson pélagique que l'on trouve principalement dans l'Atlantique Nord et de la Baltique. 
+
+Au 19ème siècle, il était surtout pêché par les [[Pays-Bas]], qui avaient une industrie florissante basée sur le hareng grâce à leurs techniques avancées de salage, avec un record de 18 000 tonnes exportées en 1885. Fait étonnant : un banc de hareng peut contenir jusqu'à trois milliards d'individus, surpassant ainsi en nombre presque toute autre espèce de poisson. En 1953, le [[Hareng]] a même été à l'origine d'une crise diplomatique entre la [[Norvège]] et le [[Royaume-Uni]] en raison d'un différend sur les droits de pêche.

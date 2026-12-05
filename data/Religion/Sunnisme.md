@@ -35,4 +35,14 @@ Quel mouvement de l'[[islam]] est souvent opposé au [[chiisme]], notamment dans
 
 ###### Description
 
-Le [[Sunnisme]] est la branche majoritaire de l'islam, représentant environ 85 à 90 % des musulmans dans le monde. Un fait étonnant est que la ville de [[Samarra]], située de nos jours en Irak, a été un important centre de savoir sunnite au IXe siècle, contenant notamment la célèbre mosquée d'Al-Askari. Le mouvement sunnite se distingue par son adhésion aux quatre écoles de jurisprudence, dont l'école hanafite est la plus suivie. Le sunnisme reconnait la succession des califes commencée avec [[Abou Bakr]] en 632, peu après la mort du prophète [[Mahomet]] à [[Médine]].
+Le [[Sunnisme]] est la branche majoritaire de l'islam, représentant environ 85 à 90 % des musulmans dans le monde. 
+
+Les cinq piliers sont les suivants :
+
+L'attestation de foi en l'existence et l'unicité de Dieu, et en la prophétie de Mahomet (chahada) ;
+Les cinq prières quotidiennes (salat) ;
+L'aumône (zakat) aux nécessiteux dans les proportions prescrites en fonction de ses moyens ;
+Le jeûne du mois de ramadan (saoum ou siyam), qui dure de l'aube au coucher du soleil ;
+Le pèlerinage à La Mecque (hajj), qui doit s'effectuer au moins une fois dans sa vie, si le croyant en a les moyens physiques et matériels.
+
+Un fait étonnant est que la ville de [[Samarra]], située de nos jours en Irak, a été un important centre de savoir sunnite au IXe siècle, contenant notamment la célèbre mosquée d'Al-Askari. Le mouvement sunnite se distingue par son adhésion aux quatre écoles de jurisprudence, dont l'école hanafite est la plus suivie. Le sunnisme reconnait la succession des califes commencée avec [[Abou Bakr]] en 632, peu après la mort du prophète [[Mahomet]] à [[Médine]].
