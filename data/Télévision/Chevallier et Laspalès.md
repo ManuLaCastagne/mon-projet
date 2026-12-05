@@ -27,9 +27,7 @@ culture_g_justification: "Duo comique français bien connu avec des sketches, fi
 
 ###### Questions
 
-Dans quel duo comique français, célèbre pour ses sketchs, on trouve [[Philippe Chevallier]] et [[Régis Laspalès]] qui faisaient partie du célèbre spectacle "Vous reprendrez bien quelques sketches ?" créé en [[Culture générale/1989]] ?
-
-Quel célèbre duo a assuré la présentation de l'émission "Les Grosses Têtes" de [[RTL]] entre [[1999]] et [[2000]] en succédant à [[Philippe Bouvard]] ? <!-- score: 10 -->
+Quel duo d'humoristes, formé en 1981 et dissous en 2016, a rendu célèbre le sketch « Le train pour Pau » ?
 
 Quel tandem humoristique a été à l'affiche du film [[Ma femme s'appelle Maurice]] qui est sorti en [[2002]] et réalisé par [[Jean-Marie Poiré]] ?
 
@@ -42,3 +40,9 @@ Ils se sont rencontrés en 1981 au Cours Simon, une école de théâtre parisien
 En 1995, ils ont réalisé l'exploit d'être programmés en prime time sur les grandes chaînes françaises avec leur émission "Chevallier et Laspalès à la carte", chose rare pour des humoristes à l'époque. 
 
 Un fait étonnant est que [[Chevallier et Laspalès]] ont refusé de nombreuses propositions de films pour se consacrer à la scène, mais en 2001, ils ont finalement cédé à la tentation du cinéma avec le film "Ma femme... s'appelle Maurice", où, dans une seule semaine de tournage, [[Philippe Chevallier]] a remporté le trophée de l’oscar du nombre de prises pour une scène, décidément devenu un record comique à lui seul.
+
+###### Archives questions
+
+Dans quel duo comique français, célèbre pour ses sketchs, on trouve [[Philippe Chevallier]] et [[Régis Laspalès]] qui faisaient partie du célèbre spectacle "Vous reprendrez bien quelques sketches ?" créé en [[Culture générale/1989]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre duo a assuré la présentation de l'émission "Les Grosses Têtes" de [[RTL]] entre [[1999]] et [[2000]] en succédant à [[Philippe Bouvard]] ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

@@ -27,11 +27,9 @@ culture_g_justification: "Série policière mondiale très diffusée, régulièr
 
 ###### Questions
 
-Quel est le nom de la série télévisée américaine qui a débuté en [[2000]], centrée sur une équipe d'experts en scène de crime à [[Las Vegas]] ?
+Quelle série américaine de criminalistique, créée par [[Anthony E. Zuiker]], a été diffusée sur [[CBS]] de 2000 à 2015 ?
 
-Quel programme a été créé par [[Anthony E. Zuiker]] et a connu quinze saisons jusqu'en [[2015]], se déroulant principalement dans la ville du Nevada connue pour ses casinos ?
-
-Quelle série a été l'origine de deux spin-offs majeurs, dont [[Les Experts Miami]] en [[2002]] et [[Les Experts Manhattan]] en [[2004]] ?
+Quelle série américaine, consacrée à la police scientifique du Nevada, a donné naissance à des séries dérivées situées à Miami et à Manhattan ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Créée par [[Anthony E. Zuiker]] et produite par [[Jerry Bruckheimer]], la sér
 Un fait étonnant sur "Les Experts Las Vegas" est qu'elle détient le record de la série télévisée la plus regardée dans le monde en [[2006]], lors du festival [[Monte-Carlo Television Festival]]. 
 
 Le rôle de [[Gil Grissom]], joué par [[William Petersen]], est resté emblématique tout au long de la série, même après son départ régulier en 2009 pour une carrière au théâtre.
+
+###### Archives questions
+
+Quel est le nom de la série télévisée américaine qui a débuté en [[2000]], centrée sur une équipe d'experts en scène de crime à [[Las Vegas]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série a été l'origine de deux spin-offs majeurs, dont [[Les Experts Miami]] en [[2002]] et [[Les Experts Manhattan]] en [[2004]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme a été créé par [[Anthony E. Zuiker]] et a connu quinze saisons jusqu'en [[2015]], se déroulant principalement dans la ville du Nevada connue pour ses casinos ? <!-- cm003 archivée 2026-11-23 -->

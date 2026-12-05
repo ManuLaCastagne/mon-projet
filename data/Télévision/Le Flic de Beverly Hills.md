@@ -28,9 +28,9 @@ verifie_cm034: "2026-11-25"
 
 ###### Questions
 
-Dans quel film de [[1984]], l'acteur [[Eddie Murphy]] a-t-il incarné le personnage emblématique d'[[Axel Foley]], un policier de [[Détroit]] en mission à [[Beverly Hills]] ?
+Dans quel film de 1984 [[Eddie Murphy]] incarne-t-il [[Axel Foley]], un policier de [[Détroit]] ?
 
-Quel film, réalisé par [[Martin Brest]], a connu un immense succès commercial et critique à sa sortie en [[1984]], devenant l'un des films les plus rentables de cette année ?
+Quel film de [[Martin Brest]], sorti en 1984, a rapporté 320 millions de dollars dans le monde ?
 
 Quel film s'ouvre sur une course-poursuite destructrice dans les rues de [[Détroit]] et doit une part de sa célébrité au thème musical « [[Axel F]] », composé par [[Harold Faltermeyer]] ?
 
@@ -47,6 +47,10 @@ Le succès du film a donné lieu à trois suites : "[[Le Flic de Beverly Hills 2
 ###### Archives questions
 
 Quel film inclut une scène célèbre avec une poursuite en voiture dans les rues de [[Beverly Hills]], tout en intégrant un thème musical iconique, "[[Axel F]]", composé par [[Harold Faltermeyer]] ? <!-- cm034 corrigée 2026-11-25 -->
+
+Dans quel film de [[1984]], l'acteur [[Eddie Murphy]] a-t-il incarné le personnage emblématique d'[[Axel Foley]], un policier de [[Détroit]] en mission à [[Beverly Hills]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film, réalisé par [[Martin Brest]], a connu un immense succès commercial et critique à sa sortie en [[1984]], devenant l'un des films les plus rentables de cette année ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

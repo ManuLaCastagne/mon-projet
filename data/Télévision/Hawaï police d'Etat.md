@@ -27,7 +27,7 @@ culture_g_justification: "Série policière classique reconnaissable par Hawaii 
 
 ###### Questions
 
-Quel programme télévisé créé en [[1968]] suit les enquêtes d'une unité spéciale de police sur les îles d'[[Géographie/Hawaï]] ? <!-- score: 6 -->
+Quelle série américaine, créée en 1968 par Leonard Freeman et [[Jack Lord]], suit les enquêtes de Steve McGarrett et a été diffusée sur [[CBS]] jusqu'en 1980 ?
 
 Quelle série télévisée a popularisé la réplique « Book 'em, Danno » dans le cadre de son intrigue policière ?
 
@@ -42,3 +42,7 @@ Créée par [[Leonard Freeman]], la série suit les enquêtes de l'unité spéci
 Ses 12 saisons originales en font l'une des séries policières les plus longues de son époque, un record pour une série télévisée tournée principalement en dehors du continent américain. 
 
 Un fait peu connu est que la série a été redéployée en 2010 avec un remake, mais aucun membre de la distribution originale n'a fait d'apparition dans le rôle de son personnage emblématique au cours des deux versions.
+
+###### Archives questions
+
+Quel programme télévisé créé en [[1968]] suit les enquêtes d'une unité spéciale de police sur les îles d'[[Géographie/Hawaï]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

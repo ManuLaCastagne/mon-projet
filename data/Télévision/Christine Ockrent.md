@@ -27,11 +27,9 @@ culture_g_justification: "Pionnière majeure du journal télévisé français, i
 
 ###### Questions
 
-Quelle pionnière est devenue la première femme à présenter le [[journal télévisé]] en 1981 sur [[Antenne 2]] ?
+Quelle journaliste a été, en septembre 1981, la troisième femme à présenter un journal de 20 heures, celui d'[[Antenne 2]] ?
 
-Qui a été surnommée la [[reine Christine]] en raison de son influence sur le paysage audiovisuel des années 1980 en [[France]] ?
-
-Quelle journaliste a présenté le magazine d'actualité "[[Apostrophes]]" en l'absence de [[Bernard Pivot]] en 1985 ?
+Quelle journaliste belge, née en 1944 à Bruxelles, a dirigé « [[L'Express]] » de 1994 à 1996 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Elle est surtout connue pour avoir été la première femme à présenter le jou
 [[Christine Ockrent]] a également dirigé la rédaction de plusieurs magazines d'actualité, tels que "L'Express" et "Le Nouvel Observateur", et a été l'une des premières femmes à diriger un groupe audiovisuel public en France en travaillant pour [[France 24]] et [[RFI]] à partir de 2008. 
 
 Un fait étonnant la concernant est qu'elle a été, en 1982, la présentatrice de journal télévisé la mieux payée de France, ce qui peut surprendre considérant le contexte de l'époque où peu de femmes occupaient des postes aussi prestigieux.
+
+###### Archives questions
+
+Qui a été surnommée la [[reine Christine]] en raison de son influence sur le paysage audiovisuel des années 1980 en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle pionnière est devenue la première femme à présenter le [[journal télévisé]] en 1981 sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle journaliste a présenté le magazine d'actualité "[[Apostrophes]]" en l'absence de [[Bernard Pivot]] en 1985 ? <!-- cm003 archivée 2026-11-23 -->

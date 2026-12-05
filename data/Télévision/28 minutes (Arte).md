@@ -27,11 +27,9 @@ culture_g_justification: "Émission d’actualité durable d’Arte, utile pour 
 
 ###### Questions
 
-Quelle émission d'actualité, lancée en [[2012]], a été récompensée par un [[International Emmy Award]] pour la catégorie des programmes d'actualité en [[2013]] ?
+Quel programme d'actualité et de débat d'[[Arte]], lancé le 9 janvier 2012, est présenté par [[Élisabeth Quin]] ?
 
-Quel programme proposé par [[Arte]] aborde chaque jour de manière approfondie les questions économiques, sociales, et environnementales en moins de trente minutes ?
-
-Quelle émission télévisée, dont [[Élisabeth Quin]] est l'une des présentatrices emblématiques, propose des débats et donne la parole à des intellectuels depuis sa création ?
+Quel programme d'Arte, produit par KM Production, est présenté le vendredi et le samedi par Renaud Dély ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ L'émission, connue pour son format dynamique et ses débats de fond, se disting
 En 2017, lors d'une émission spéciale, elle a battu un record de durée en proposant un débat qui s'est étendu sur 72 minutes, bien au-delà de son format traditionnel, un exploit rarement vu dans les émissions d'actualité.
 
 Il est également intéressant de noter que [[Xavier Mauduit]], chroniqueur régulier, apporte souvent une touche historique, offrant aux téléspectateurs des perspectives inattendues et passionnantes sur les sujets abordés.
+
+###### Archives questions
+
+Quel programme proposé par [[Arte]] aborde chaque jour de manière approfondie les questions économiques, sociales, et environnementales en moins de trente minutes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission d'actualité, lancée en [[2012]], a été récompensée par un [[International Emmy Award]] pour la catégorie des programmes d'actualité en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle émission télévisée, dont [[Élisabeth Quin]] est l'une des présentatrices emblématiques, propose des débats et donne la parole à des intellectuels depuis sa création ? <!-- cm003 remplacée 2026-11-23 -->

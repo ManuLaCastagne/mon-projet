@@ -30,8 +30,6 @@ Quel programme télévisé, diffusé pour la première fois en France en 2008, e
 
 Quelle émission, dont le concept a été importé d'un programme britannique intitulé [[Come Dine With Me]], est diffusée sur la chaîne [[M6]] et met en scène des participants cherchant à impressionner leurs concurrents à la fois par leur cuisine et par leurs talents de maître de maison ?
 
-Quel show, ayant comme objectif de trouver le meilleur hôte, est parodié sous le nom de "[[Un dîner presque raté]]" dans l'émission satirique [[Les Guignols de l'info]] sur [[Canal+]] ?
-
 ###### Description
 
 [[Un dîner presque parfait]] est une émission de télévision française diffusée pour la première fois en 2008 sur [[M6]]. 
@@ -41,3 +39,7 @@ Chaque semaine, cinq candidats s'invitent à tour de rôle pour s'affronter dans
 Un fait étonnant concernant l'émission est qu'elle a permis de découvrir la cuisine de plus de 1 000 participants différents en seulement deux ans. 
 
 En 2010, elle est même devenue l'une des émissions les plus regardées dans son créneau horaire en France, avec une moyenne de 2 millions de téléspectateurs par épisode.
+
+###### Archives questions
+
+Quel show, ayant comme objectif de trouver le meilleur hôte, est parodié sous le nom de "[[Un dîner presque raté]]" dans l'émission satirique [[Les Guignols de l'info]] sur [[Canal+]] ? <!-- cm003 archivée 2026-11-23 -->
