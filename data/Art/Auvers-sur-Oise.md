@@ -31,7 +31,7 @@ culture_g_justification: "Village fortement associé aux derniers jours de Van G
 
 Quel est le village où le peintre [[Vincent van Gogh]] a passé les derniers 70 jours de sa vie en 1890, produisant environ 70 toiles, avant de mourir tragiquement ?
 
-Dans quelle commune française le célèbre tableau "[[Eglise d'Auvers]]", réalisé en 1890 par [[Vincent van Gogh]], a-t-il été peint ?
+Dans quelle commune du Val-d'Oise [[Vincent van Gogh]] a-t-il peint une église en 1890 ?
 
 Quel est le lieu de sépulture des frères [[Vincent van Gogh]] et [[Théo van Gogh]], que l'on peut trouver dans le cimetière de cette ville d'[[Île-de-France]] ?
 
@@ -44,3 +44,7 @@ C'est ici que [[Van Gogh]] a passé les derniers jours de sa vie en 1890, pério
 Le village a également été une source d'inspiration pour d'autres artistes impressionnistes, tels que [[Camille Pissarro]] et [[Paul Cézanne]], attirés par sa beauté paisible et ses paysages bucoliques. 
 
 [[Auvers-sur-Oise]] abrite la célèbre Église Notre-Dame-de-l'Assomption, immortalisée par [[Van Gogh]] dans l'un de ses tableaux, et les tombes de [[Vincent van Gogh]] et son frère [[Théo van Gogh]] au cimetière du village.
+
+###### Archives questions
+
+Dans quelle commune française le célèbre tableau "[[Eglise d'Auvers]]", réalisé en 1890 par [[Vincent van Gogh]], a-t-il été peint ? <!-- cm003 remplacée 2026-11-23 -->

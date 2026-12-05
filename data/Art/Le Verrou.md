@@ -30,11 +30,7 @@ culture_g_justification: "Œuvre représentative de Fragonard et du rococo, rég
 
 ###### Questions
 
-Quel célèbre tableau peint par [[Jean-Honoré Fragonard]] en 1778 représente une scène intime et érotique où un homme ferme un verrou ?
-
-Quelle œuvre d'art actuellement exposée au [[Musée du Louvre]] illustre l'union amoureuse à travers une scène vraisemblablement inspirée par un thème de [[Denis Diderot]] ?
-
-Dans quelle peinture, initialement classée parmi les scènes de genre, peut-on observer une utilisation exemplaire du clair-obscur par [[Jean-Honoré Fragonard]] en 1778 pour accentuer le moment dramatique ?
+Quel tableau de [[Jean-Honoré Fragonard]], peint vers 1777 et conservé au Louvre, montre un homme enlaçant une femme tout en bloquant la porte ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Cette œuvre est souvent citée comme un exemple emblématique du style rococo, 
 Le tableau se trouve actuellement exposé au musée du [[Louvre]], témoignant de son importance dans le patrimoine artistique français. 
 
 De manière intéressante, une version moins connue de ce tableau a été découverte en 2015, ce qui a suscité de nouveaux débats sur l'origine de l'œuvre originale et sur le nombre de versions existantes.
+
+###### Archives questions
+
+Quel célèbre tableau peint par [[Jean-Honoré Fragonard]] en 1778 représente une scène intime et érotique où un homme ferme un verrou ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre d'art actuellement exposée au [[Musée du Louvre]] illustre l'union amoureuse à travers une scène vraisemblablement inspirée par un thème de [[Denis Diderot]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle peinture, initialement classée parmi les scènes de genre, peut-on observer une utilisation exemplaire du clair-obscur par [[Jean-Honoré Fragonard]] en 1778 pour accentuer le moment dramatique ? <!-- cm003 archivée 2026-11-23 -->

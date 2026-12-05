@@ -25,11 +25,9 @@ culture_g_justification: "Tableau majeur de Poussin, exploitable pour le classic
 
 ###### Questions
 
-Quelle célèbre peinture de [[Nicolas Poussin]], réalisée en [[1638-1640]], représente plusieurs bergers méditant devant une tombe portant l'inscription "Et in Arcadia ego" ?
+Quel tableau de [[Nicolas Poussin]] montre des pâtres déchiffrant l'inscription « Et in Arcadia ego » sur un tombeau ?
 
-Quel tableau de [[Nicolas Poussin]] se trouve au [[Musée du Louvre]] à Paris, représentant des bergers dans un paysage mythique de l'[[Arcadie]] ?
-
-Quelle œuvre de [[Nicolas Poussin]] a influencé le courant néoclassique par sa représentation idéalisée d'une Arcadie pastorale, et est achevée vers [[1638-1640]] ?
+Quelle peinture pastorale de Nicolas Poussin, conservée au Louvre, existe en deux versions ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ Peinte à l'huile sur toile, elle représente des bergers entourant un tombeau d
 Un fait peu connu est que ce tableau est aussi célèbre pour sa composition géométrique complexe, inspirée fortement par les principes de la section dorée, ce qui pourrait intriguer les amateurs de mystères mathématiques. 
 
 Actuellement conservée au [[Musée du Louvre]] à Paris, elle est considérée comme un chef-d'œuvre de [[Poussin]], influençant profondément le classicisme français.
+
+###### Archives questions
+
+Quelle célèbre peinture de [[Nicolas Poussin]], réalisée en [[1638-1640]], représente plusieurs bergers méditant devant une tombe portant l'inscription "Et in Arcadia ego" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tableau de [[Nicolas Poussin]] se trouve au [[Musée du Louvre]] à Paris, représentant des bergers dans un paysage mythique de l'[[Arcadie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre de [[Nicolas Poussin]] a influencé le courant néoclassique par sa représentation idéalisée d'une Arcadie pastorale, et est achevée vers [[1638-1640]] ? <!-- cm003 archivée 2026-11-23 -->

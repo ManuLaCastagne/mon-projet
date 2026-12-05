@@ -30,9 +30,7 @@ culture_g_justification: "Le musée Jacquemart-André est un établissement arti
 
 ###### Questions
 
-Dans quel [[musée parisien]] peut-on admirer la célèbre galerie de peintures du [[Siècle d'Or hollandais]], inaugurée en 1913 dans un ancien hôtel particulier ?
-
-Quel [[musée]] abrite une remarquable collection d'art italien, incluant des œuvres de [[Botticelli]] et [[Bellini]], dans un cadre conçu au [[XIXe siècle]] par les époux [[Edouard André]] et [[Nélie Jacquemart]] ?
+Quel musée parisien, géré par Culturespaces depuis 1996, appartient à l'Institut de France ?
 
 Quel [[musée]] à [[Paris]] est installé dans un hôtel particulier que les propriétaires avaient conçu avec pour ambition de faire de leur demeure une salle d'exposition pour leurs collections privées, et qui a ouvert au public en 1913 ?
 
@@ -45,3 +43,9 @@ Une caractéristique fascinante de ce musée est qu'il abrite le seul ensemble d
 [[Nélie Jacquemart]] a légué l'intégralité de sa collection et de l'immobilier à l'[[Institut de France]] en 1912, transformant ainsi leur résidence en un musée public en 1913.
 
 Parmi les œuvres d'art prestigieuses exposées, on trouve des peintures de [[Sandro Botticelli]], [[Rembrandt]], et [[Fragonard]], qui font du Musée Jacquemart-André une véritable référence pour les amateurs d'art du monde entier.
+
+###### Archives questions
+
+Quel [[musée]] abrite une remarquable collection d'art italien, incluant des œuvres de [[Botticelli]] et [[Bellini]], dans un cadre conçu au [[XIXe siècle]] par les époux [[Edouard André]] et [[Nélie Jacquemart]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel [[musée parisien]] peut-on admirer la célèbre galerie de peintures du [[Siècle d'Or hollandais]], inaugurée en 1913 dans un ancien hôtel particulier ? <!-- cm003 archivée 2026-11-23 -->

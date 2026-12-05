@@ -32,7 +32,7 @@ culture_g_justification: "Suzanne Valadon est une artiste importante pour l’hi
 
 Quelle artiste a été la première femme admise à la [[Société Nationale des Beaux-Arts]] en 1894 ?
 
-Quel modèle d'artiste célèbre est devenue une peintre reconnue au début du [[XXe siècle]] et est née en 1865 sous le nom de [[Marie-Clémentine Valadon]] ?
+Quelle femme, modèle de peintres née en 1865 à Bessines-sur-Gartempe, est devenue elle-même peintre et graveuse ?
 
 Qui est la mère de [[Maurice Utrillo]], ayant influencé sa carrière et travaillé avec des peintres célèbres tels que [[Pierre-Auguste Renoir]] et [[Henri de Toulouse-Lautrec]] ?
 
@@ -45,3 +45,7 @@ Elle fut la première femme admise à la [[Société Nationale des Beaux-Arts]] 
 Un fait étonnant sur [[Suzanne Valadon]] est qu'elle a été la mère de [[Maurice Utrillo]], célèbre peintre de rues parisiennes, et cette mère-fils duo est le seul à avoir tous deux leurs œuvres exposées au [[Musée du Louvre]] à des fins pédagogiques. 
 
 Elle a également été une icône dans la boème parisienne, posant pour des artistes renommés comme [[Pierre-Auguste Renoir]] et [[Henri de Toulouse-Lautrec]].
+
+###### Archives questions
+
+Quel modèle d'artiste célèbre est devenue une peintre reconnue au début du [[XXe siècle]] et est née en 1865 sous le nom de [[Marie-Clémentine Valadon]] ? <!-- cm003 remplacée 2026-11-23 -->

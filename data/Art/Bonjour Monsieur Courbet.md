@@ -31,11 +31,9 @@ culture_g_justification: "Tableau notable de Courbet et du réalisme, mais moins
 
 ###### Questions
 
-Quel est le titre du tableau provocateur peint par [[Gustave Courbet]] en [[1854-1855]], représentant des messieurs élégamment vêtus dans un salon bourgeois ?
+Quel tableau de 1854 montre un peintre réaliste saluant son mécène [[Alfred Bruyas]] et son domestique sur un chemin ?
 
-Quel est le nom de l'œuvre de [[Gustave Courbet]] qui a fait sensation lors de sa présentation à l'[[Exposition universelle]] de 1855 à [[Paris]] en raison de sa représentation réaliste de la société bourgeoise ?
-
-Quel tableau iconique de [[Gustave Courbet]], exposé lors de l'[[Exposition universelle]] de 1855, remet en question les conventions artistiques de l'époque par son traitement réaliste de sujets contemporains ?
+Quel tableau de 1854, aussi appelé « La Rencontre », est conservé au [[musée Fabre]] de Montpellier ?
 
 ###### Description
 
@@ -46,3 +44,11 @@ Cette œuvre, exposée pour la première fois en 1855, représente une rencontre
 Fait étonnant : la toile a été la source de nombreuses controverses car elle dépeint [[Courbet]] dans une posture décontractée et informelle, ce qui était extrêmement inhabituel pour un artiste de renom à cette époque, défiant ainsi les conventions artistiques du XIXe siècle. 
 
 "Bonjour Monsieur Courbet" est souvent citée comme un exemple pionnier du réalisme en peinture, capturant la spontanéité et la réalité du quotidien, et peut être vue aujourd'hui au musée [[Fabre]] à Montpellier.
+
+###### Archives questions
+
+Quel est le titre du tableau provocateur peint par [[Gustave Courbet]] en [[1854-1855]], représentant des messieurs élégamment vêtus dans un salon bourgeois ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'œuvre de [[Gustave Courbet]] qui a fait sensation lors de sa présentation à l'[[Exposition universelle]] de 1855 à [[Paris]] en raison de sa représentation réaliste de la société bourgeoise ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tableau iconique de [[Gustave Courbet]], exposé lors de l'[[Exposition universelle]] de 1855, remet en question les conventions artistiques de l'époque par son traitement réaliste de sujets contemporains ? <!-- cm003 archivée 2026-11-23 -->

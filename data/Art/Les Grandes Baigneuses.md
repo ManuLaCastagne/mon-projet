@@ -30,11 +30,7 @@ culture_g_justification: "Série majeure de Cézanne, utile pour le postimpressi
 
 ###### Questions
 
-Quel célèbre tableau de [[Paul Cézanne]], peint entre 1898 et [[Mutinerie de Potemkine]], représente un groupe de femmes nues se baignant dans un cadre naturel?
-
-Quel chef-d'œuvre d'[[Auguste Renoir]], réalisé en 1887, met en scène des femmes dans une composition de baigneuses célèbres?
-
-Quelle toile de [[Georges Seurat]], complétée en 1884 et représentant des figures baignantes dans un style pointilliste, est considérée comme l'une des œuvres majeures du [[néo-impressionnisme]]?
+Quelle composition de [[Paul Cézanne]], dont une version est conservée à Philadelphie, montre des femmes nues se baignant dans un paysage ?
 
 ###### Description
 
@@ -45,3 +41,11 @@ Cette œuvre fait partie d'une série sur le thème des baigneuses, qui est un s
 Un fait étonnant est que "Les Grandes Baigneuses" marque une rupture stylistique avec les normes académiques de l'époque en privilégiant des formes géométriques, ce qui influencera ultérieurement le mouvement cubiste, notamment chez [[Pablo Picasso]] et [[Georges Braque]]. 
 
 Cette peinture est actuellement exposée au [[Philadelphia Museum of Art]], ce qui étonne souvent, car elle n’est pas conservée en France, pays natal de [[Cézanne]].
+
+###### Archives questions
+
+Quel chef-d'œuvre d'[[Auguste Renoir]], réalisé en 1887, met en scène des femmes dans une composition de baigneuses célèbres? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle toile de [[Georges Seurat]], complétée en 1884 et représentant des figures baignantes dans un style pointilliste, est considérée comme l'une des œuvres majeures du [[néo-impressionnisme]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre tableau de [[Paul Cézanne]], peint entre 1898 et [[Mutinerie de Potemkine]], représente un groupe de femmes nues se baignant dans un cadre naturel? <!-- cm003 remplacée 2026-11-23 -->

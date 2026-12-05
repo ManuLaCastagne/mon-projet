@@ -30,11 +30,9 @@ culture_g_justification: "Artiste français immédiatement associé aux inscript
 
 ###### Questions
 
-Quel artiste français, connu pour ses inscriptions manuscrites, est né à [[Naples]] en 1935 et a créé le célèbre slogan "[[L'art est inutile]]" ?
+Quel plasticien franco-suisse, né à [[Naples]] en 1935, a décliné ses « écritures » manuscrites sous toutes les formes ?
 
-Quel artiste célèbre pour ses oeuvres manuscrites a été l'un des principaux membres du mouvement artistique [[Fluxus]] dans les années 1960 ?
-
-Quel artiste a transformé sa boutique en galerie d'art à [[Nice]] dans les années 1970, affirmant ainsi que "[[Tout est art]]" ?
+Quel plasticien a été membre du mouvement [[Fluxus]] et a entretenu des liens avec le lettrisme ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Influencé par le mouvement [[Fluxus]], il s'installe à [[Nice]] dans les anné
 Un fait étonnant qui caractérise [[Ben]] est son projet de signature universelle : depuis 1960, il cherche à "signer" la planète entière en inscrivant son prénom sur des objets du quotidien et des œuvres d'art, soulignant l'importance de la personnalisation dans l'art. 
 
 Participant à de nombreuses expositions internationales, [[Ben]] est aujourd'hui une figure incontournable de l'art contemporain en France, mêlant humour et réflexion philosophique dans chacune de ses créations.
+
+###### Archives questions
+
+Quel artiste français, connu pour ses inscriptions manuscrites, est né à [[Naples]] en 1935 et a créé le célèbre slogan "[[L'art est inutile]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste célèbre pour ses oeuvres manuscrites a été l'un des principaux membres du mouvement artistique [[Fluxus]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a transformé sa boutique en galerie d'art à [[Nice]] dans les années 1970, affirmant ainsi que "[[Tout est art]]" ? <!-- cm003 archivée 2026-11-23 -->

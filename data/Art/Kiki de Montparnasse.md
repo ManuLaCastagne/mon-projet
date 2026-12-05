@@ -30,11 +30,11 @@ culture_g_justification: "Kiki de Montparnasse relie Man Ray, le surréalisme, l
 
 ###### Questions
 
-Quel est le modèle et muse de [[Man Ray]], célèbre pour sa participation à des séances de photographie dans les années 1920 à [[Montparnasse]] ?
+Quel modèle, de son vrai nom Alice Prin, fut la muse et la compagne de [[Man Ray]] ?
 
-Quel artiste a inspiré la sculpture "[[Le Violon d'Ingres]]" en 1924, résultant en une photographie emblématique qui reste célèbre aujourd'hui ?
+Quel modèle a posé pour la photographie « [[Le Violon d'Ingres]] » de Man Ray en 1924 ?
 
-Qui était l'icône du mouvement artistique [[Dada]] et [[surréaliste]], connue pour ses collaborations emblématiques avec des artistes de [[l'École de Paris]] ?
+Quelle muse des années folles, née à Châtillon-sur-Seine en 1901, est morte à Paris en 1953 ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Muse et amante du célèbre photographe [[Man Ray]], elle a posé pour certaines
 Un fait étonnant est que Kiki a été la première artiste à avoir son autobiographie publiée en tant que livre illustré, "Souvenirs", en 1929, ce qui était assez rare à l'époque pour une femme dans le monde de l'art. 
 
 Elle est également surnommée la "Reine de Montparnasse" et reste une icône culturelle pour son rôle central dans la scène bohème et artistique de Paris.
+
+###### Archives questions
+
+Quel est le modèle et muse de [[Man Ray]], célèbre pour sa participation à des séances de photographie dans les années 1920 à [[Montparnasse]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui était l'icône du mouvement artistique [[Dada]] et [[surréaliste]], connue pour ses collaborations emblématiques avec des artistes de [[l'École de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a inspiré la sculpture "[[Le Violon d'Ingres]]" en 1924, résultant en une photographie emblématique qui reste célèbre aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
