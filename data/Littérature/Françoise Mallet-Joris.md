@@ -29,11 +29,11 @@ culture_g_justification: "Romancière belge reconnue dans le monde littéraire, 
 
 ###### Questions
 
-Quel membre de l'Académie [[Goncourt]], célèbre en 1958 pour son roman controversé "[[Le Rempart des Béguines]]", est né en 1930 sous le nom de Françoise Lilar ?
+Quelle romancière, née à [[Anvers]] en 1930 et fille de [[Suzanne Lilar]], a publié « [[Le Rempart des Béguines]] » en 1951 ?
 
-Qui a reçu le prix littéraire [[Fémina]] en 1958 pour le livre intitulé "[[L'Empreinte de l'ange]]", reflétant les tensions franco-allemandes de l'après-guerre ?
+Quelle romancière a reçu le [[prix Femina]] en 1958 pour « L'Empire céleste » ?
 
-Quelle figure influente du mouvement littéraire belge a écrit le scénario du film [[Déjà s'envole la fleur maigre]] en 1960, participant ainsi à l'émergence du [[cinéma-vérité]] ?
+Quelle écrivaine belge et française a siégé à l'[[Académie Goncourt]] de 1971 à sa démission en 2011 ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Quelle figure influente du mouvement littéraire belge a écrit le scénario du 
 Un fait étonnant sur elle est qu'à seulement 19 ans, elle a publié son premier roman sous un pseudonyme pour éviter le scandale, car sa mère, [[Suzanne Lilar]], était une figure influente de la littérature et de la société belge.
 
 Enfin, elle a reçu le grand prix de l'Académie française pour l'ensemble de son œuvre en 1990, consacrant ainsi une carrière littéraire marquée par la constance et l'innovation.
+
+###### Archives questions
+
+Quel membre de l'Académie [[Goncourt]], célèbre en 1958 pour son roman controversé "[[Le Rempart des Béguines]]", est né en 1930 sous le nom de Françoise Lilar ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle figure influente du mouvement littéraire belge a écrit le scénario du film [[Déjà s'envole la fleur maigre]] en 1960, participant ainsi à l'émergence du [[cinéma-vérité]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a reçu le prix littéraire [[Fémina]] en 1958 pour le livre intitulé "[[L'Empreinte de l'ange]]", reflétant les tensions franco-allemandes de l'après-guerre ? <!-- cm003 remplacée 2026-11-23 -->

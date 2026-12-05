@@ -30,11 +30,11 @@ culture_g_justification: "Roman autobiographique d’Albertine Sarrazin connu da
 
 ###### Questions
 
-Quel roman inspiré par la vie de l'auteure [[Albertine Sarrazin]] raconte l'évasion de la prison d'une jeune femme après s'être cassé l'astragale en 1957 ?
+Quel roman autobiographique d'[[Albertine Sarrazin]], publié en 1965, s'est d'abord intitulé « Les Soleils noirs » ?
 
-Dans quel roman publié en 1965, une femme, Jeanne, chute et se fracture l'astragale en s'évadant de prison ?
+Dans quel roman de 1965 une jeune détenue se brise-t-elle un os du pied en sautant le mur de sa prison ?
 
-Quel livre d'[[Albertine Sarrazin]], écrit alors qu'elle était encore incarcérée, est devenu célèbre pour son écriture poignante et autobiographique ?
+Quel roman d'[[Albertine Sarrazin]] a été écrit d'un seul jet au printemps 1964, pendant l'une de ses détentions ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Le livre raconte l'évasion de l'auteur de prison, après s'être fracturé l'os
 Fait peu connu, [[L'Astragale]] a été adapté au cinéma en 1969 par le célèbre réalisateur [[Guy Casaril]], avec [[Marlène Jobert]] dans le rôle principal, marquant ainsi son influence durable sur le cinéma français.
 
 Un autre fait intéressant est que le livre a été réédité à maintes reprises, atteignant un record de ventes dépassant les attentes initiales pour un récit autobiographique des années 60.
+
+###### Archives questions
+
+Quel roman inspiré par la vie de l'auteure [[Albertine Sarrazin]] raconte l'évasion de la prison d'une jeune femme après s'être cassé l'astragale en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel roman publié en 1965, une femme, Jeanne, chute et se fracture l'astragale en s'évadant de prison ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre d'[[Albertine Sarrazin]], écrit alors qu'elle était encore incarcérée, est devenu célèbre pour son écriture poignante et autobiographique ? <!-- cm003 remplacée 2026-11-23 -->

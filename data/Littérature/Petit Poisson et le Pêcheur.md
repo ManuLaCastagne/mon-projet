@@ -29,11 +29,9 @@ culture_g_justification: "Conte de Pouchkine identifiable par sa morale sur l’
 
 ###### Questions
 
-Quel poème écrit par [[Alexander Pushkin]] en 1833 raconte l'histoire d'un pêcheur et un poisson magique capable de réaliser des souhaits, démontrant les conséquences de l'avidité ?
+Dans quelle fable de [[Jean de La Fontaine]] un carpillon pris à la ligne demande-t-il à être relâché jusqu'à ce qu'il ait grandi ?
 
-Dans quel conte de [[Littérature]] russe, un [[Petit Poisson]] est capturé par un pêcheur qui refuse de le tuer, ce qui lui offre des vœux en retour ?
-
-Quel ouvrage littéraire comparé à [[La Pêche miraculeuse]] dans des études académiques présente un dialogue entre un vieux pêcheur et un [[Petit Poisson]], devenant une critique de l'avidité humaine ?
+Quelle fable, la troisième du livre V de [[Jean de La Fontaine]], enseigne qu'« un tiens vaut mieux que deux tu l'auras » ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Dans cette œuvre, un petit poisson magique promet d’exaucer trois vœux au p�
 Fait étonnant qui pourrait embellir un quiz : ce conte a inspiré le compositeur russe [[Rimski-Korsakov]], qui a créé en 1897 une composition orchestrale intitulée "Le Conte du Pêcheur et du Petit Poisson", fusionnant ainsi littérature et musique en une harmonie artistique. 
 
 Le pêcheur et son épouse jouent un rôle crucial, car le comportement cupide de cette dernière est essentiel à la progression dramatique de l'histoire, une leçon morale qui reflète les récits traditionnels hérités du folklore russe.
+
+###### Archives questions
+
+Quel poème écrit par [[Alexander Pushkin]] en 1833 raconte l'histoire d'un pêcheur et un poisson magique capable de réaliser des souhaits, démontrant les conséquences de l'avidité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel conte de [[Littérature]] russe, un [[Petit Poisson]] est capturé par un pêcheur qui refuse de le tuer, ce qui lui offre des vœux en retour ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage littéraire comparé à [[La Pêche miraculeuse]] dans des études académiques présente un dialogue entre un vieux pêcheur et un [[Petit Poisson]], devenant une critique de l'avidité humaine ? <!-- cm003 archivée 2026-11-23 -->

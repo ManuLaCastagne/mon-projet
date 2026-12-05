@@ -29,12 +29,18 @@ culture_g_justification: "Ancien magazine français relativement connu, mais dev
 
 ###### Questions
 
-Quel [[magazine]], lancé en 1977, est associé aux initiales VSD et couvre l'actualité, les célébrités et les faits divers jusqu'à sa suspension en 2018 ? 
+Quel périodique français, créé en 1977 par [[Maurice Siegel]], est devenu mensuel en 2018 ?
 
-Quelle publication française, portant les initiales [[VSD]], a été célèbre pour ses parutions le [[vendredi]], [[samedi]], et [[dimanche]], reflétant ainsi son nom ?
-
-Quel périodique connu sous les initiales [[VSD]] a été fondé par [[Maurice Siegel]] et est resté populaire jusqu'à sa revente en 2019 ?
+Quel hebdomadaire tirait son sigle des jours « vendredi, samedi, dimanche » ?
 
 ###### Description
 
 Le magazine [[VSD]], lancé en 1977, se distingue par sa couverture variée de l'actualité, allant de la politique au spectacle, en passant par la littérature. Initialement publié par [[Maurice Siegel]], le titre de l'hebdomadaire fait référence aux jours de parution, soit vendredi, samedi et dimanche. Fait étonnant, en 1985, [[VSD]] a battu un record en réalisant la plus longue interview jamais publiée dans un magazine français, totalisant 92 pages d'échanges avec le célèbre écrivain [[Alexandre Jardin]]. Aussi, [[VSD]] a su marquer les esprits en proposant chaque année un numéro spécial littérature, valorisant les nouvelles plumes et les ouvrages marquants de la scène littéraire française.
+
+###### Archives questions
+
+Quel [[magazine]], lancé en 1977, est associé aux initiales VSD et couvre l'actualité, les célébrités et les faits divers jusqu'à sa suspension en 2018 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle publication française, portant les initiales [[VSD]], a été célèbre pour ses parutions le [[vendredi]], [[samedi]], et [[dimanche]], reflétant ainsi son nom ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel périodique connu sous les initiales [[VSD]] a été fondé par [[Maurice Siegel]] et est resté populaire jusqu'à sa revente en 2019 ? <!-- cm003 archivée 2026-11-23 -->

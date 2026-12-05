@@ -30,9 +30,9 @@ culture_g_justification: "Sitcom américaine emblématique, aisément interrogé
 
 Dans quelle série télé américaine, diffusée dès 1966 en France, [[Jean-Pierre Stevens]] est-il souvent ensorcelé par sa belle-mère, [[Endora]] ?
 
-Quel célèbre sitcom américain des années 1960 présente le personnage de [[Samantha Stephens]], une sorcière mariée à un humain ?
+Quelle série américaine, diffusée de 1964 à 1972 sur [[American Broadcasting Company|ABC]], a pour héroïne Samantha Stephens, mariée à un mortel ?
 
-Quel générique inoubliable a été composé par le duo [[Howard Greenfield]] et [[Jack Keller]] pour une série où une sorcière touche son nez pour faire de la magie ?
+Quelle série américaine a pour générique un thème composé par [[Howard Greenfield]] et [[Jack Keller]] ?
 
 Dans quelle série diffusée pour la première fois en 1964 voit-on les personnages principaux habiter au [[1164 Morning Glory Circle]] ?
 
@@ -42,3 +42,8 @@ Dans quelle série diffusée pour la première fois en 1964 voit-on les personna
 
 Elle met en scène [[Samantha Stephens]], une sorcière interprétée par [[Elizabeth Montgomery]], qui tente de mener une vie normale avec son mari mortel, [[Jean-Pierre]], interprété par [[Dick York]] puis [[Dick Sargent]]. 
 
+###### Archives questions
+
+Quel célèbre sitcom américain des années 1960 présente le personnage de [[Samantha Stephens]], une sorcière mariée à un humain ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel générique inoubliable a été composé par le duo [[Howard Greenfield]] et [[Jack Keller]] pour une série où une sorcière touche son nez pour faire de la magie ? <!-- cm003 remplacée 2026-11-23 -->

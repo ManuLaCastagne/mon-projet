@@ -31,9 +31,7 @@ culture_g_justification: "Roman estimé d’Eugène Fromentin, mais référence 
 
 Quel est le titre du roman écrit par [[Eugène Fromentin]] publié pour la première fois en 1862 qui explore la complexité des sentiments amoureux ?
 
-Quel roman de [[Dominique]] est considéré comme une œuvre phare du [[romantisme]] français du XIXe siècle et a été salué par [[Marcel Proust]] ?
-
-Quel ouvrage littéraire de 1862 se concentre sur les thèmes de l'amitié et de la nostalgie et a été récompensé par l'[[Académie française]] lors de sa publication ?
+Quel roman d'[[Eugène Fromentin]], paru en 1862 dans la « [[Revue des Deux Mondes]] », est dédié à [[George Sand]] ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ L'histoire du roman se déroule dans un univers nostalgique et mélancolique, ex
 Peu de gens savent que [[Dominique]] est le seul roman écrit par [[Eugène Fromentin]], qui a ensuite consacré le reste de sa carrière littéraire à des ouvrages d'art et des récits de voyage.
 
 Fait surprenant, malgré sa parution discrète, [[Dominique]] a été salué par [[George Sand]], qui a décrit le roman comme un chef-d'œuvre de la littérature française.
+
+###### Archives questions
+
+Quel roman de [[Dominique]] est considéré comme une œuvre phare du [[romantisme]] français du XIXe siècle et a été salué par [[Marcel Proust]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage littéraire de 1862 se concentre sur les thèmes de l'amitié et de la nostalgie et a été récompensé par l'[[Académie française]] lors de sa publication ? <!-- cm003 archivée 2026-11-23 -->
