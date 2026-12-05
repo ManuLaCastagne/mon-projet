@@ -18,6 +18,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 
 LIGNE = re.compile(r"^revue_claude[ \t]*:[ \t]*(\S*)[ \t]*$", re.M)
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -68,7 +69,8 @@ def marquer(data: str, fiches: list[str], date: str | None = None) -> int:
 
 
 def _git(depot: str, *args: str) -> str:
-    return subprocess.run(["git", "-C", depot, *args], capture_output=True, text=True, check=True).stdout
+    # core.quotepath=false : sans lui, git cite les chemins accentués (« "data/Cin\303\251ma/…" ») et ils sont perdus.
+    return subprocess.run(["git", "-C", depot, "-c", "core.quotepath=false", *args], capture_output=True, text=True, check=True).stdout
 
 
 def dates_connues(depot: str, ref_journal: str, ref_main: str = "origin/main") -> dict[str, str]:
@@ -78,7 +80,9 @@ def dates_connues(depot: str, ref_journal: str, ref_main: str = "origin/main") -
     gardées, qui ne laissent aucune trace dans la fiche) et les commits de Claude sur les fiches (hors hygiène YAML).
     """
     dates: dict[str, str] = {}
-    garder = lambda rel, d: dates.__setitem__(rel, max(d, dates.get(rel, d)))
+    def garder(rel: str, d: str) -> None:  # chemins comparés en NFC : git et le journal n'écrivent pas toujours les accents pareil
+        rel = unicodedata.normalize("NFC", rel)
+        dates[rel] = max(d, dates.get(rel, d))
     vus: set[str] = set()
     chemin_j = "outils/nettoyage/journal.json"
     for ligne in reversed(_git(depot, "log", "--format=%H %as", ref_journal, "--", chemin_j).split("\n")):
@@ -118,14 +122,14 @@ def dates_par_marques(depot: str, data: str, deja: dict[str, str], ref_main: str
                 continue
             chemin = os.path.join(racine, nom)
             rel = os.path.relpath(chemin, data)
-            if rel in deja:
+            if unicodedata.normalize("NFC", rel) in deja:
                 continue
             with open(chemin, encoding="utf-8") as f:
                 texte = f.read()
             if not MARQUE.search(texte):
                 continue
             ds = DATE_MARQUE.findall(texte)
-            out[rel] = max(ds) if ds else (_git(depot, "log", "-1", "--format=%as", ref_main, "--", "data/" + rel).strip() or None)
+            out[unicodedata.normalize("NFC", rel)] = max(ds) if ds else (_git(depot, "log", "-1", "--format=%as", ref_main, "--", "data/" + rel).strip() or None)
     return {r: d for r, d in out.items() if d}
 
 
@@ -146,7 +150,12 @@ def principal(argv: list[str]) -> int:
     depot, data = argv[2], argv[3]
     dates = dates_connues(depot, "origin/cm003/outillage")
     dates.update(dates_par_marques(depot, data, dates))
-    presentes = {r: d for r, d in dates.items() if os.path.exists(os.path.join(data, r))}
+    reels = {}
+    for racine, _, fichiers in os.walk(data):
+        for nom in fichiers:
+            rel = os.path.relpath(os.path.join(racine, nom), data)
+            reels[unicodedata.normalize("NFC", rel)] = rel
+    presentes = {reels[r]: d for r, d in dates.items() if r in reels}
     print(f"{len(dates)} fiches revues d'après le journal et les commits ; {len(presentes)} existent encore "
           f"({len(dates) - len(presentes)} renommées ou disparues, ignorées)")
     if "--ecrire" in argv:
