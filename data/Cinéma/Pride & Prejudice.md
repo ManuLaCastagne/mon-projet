@@ -20,8 +20,7 @@ indice_6 :
 culture_g_score: 77
 culture_g_justification: "Adaptation très connue de Jane Austen, exploitable par la littérature, le cinéma britannique, Joe Wright, Keira Knightley et les Oscars."
 ---
-![Image de Pride & Prejudice]()
-
+![[Pasted image 20261205182412.png]]
 ###### Questions
 
 Dans quel film de [[2005]], la réalisatrice [[Joe Wright]] a-t-elle collaboré avec l'actrice [[Keira Knightley]] pour une adaptation cinéma d'un célèbre roman du début du [[19ème siècle]] ?

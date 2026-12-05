@@ -1,33 +1,33 @@
 ---
-tags: 
+tags:
   - Sport
   - Wiesbaden_Allemagne
   - Années_2000
   - XXIe
 debut: 1985
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Formule 1
-indice_2 : 
+indice_2:
   - Mercedes
-indice_3 : 
+indice_3:
   - 2016
-indice_4 : 
+indice_4:
   - Champion du monde
-indice_5 : 
+indice_5:
   - Lewis Hamilton
-indice_6 : 
+indice_6:
   - Michael Schumacher
-questions:
- - En 2016, quel pilote de formule 1 allemand a dû attendre le dernier Grand Prix de la saison pour être sacré champion du monde?
 culture_g_score: 72
-culture_g_justification: "Champion du monde de Formule 1 en 2016 et fils de Keke Rosberg, il constitue une référence régulière mais assez circonscrite."
+culture_g_justification: Champion du monde de Formule 1 en 2016 et fils de Keke Rosberg, il constitue une référence régulière mais assez circonscrite.
 ---
 ![Image de Nico Rosberg](https://upload.wikimedia.org/wikipedia/commons/2/2a/Heidfeld_and_Rosberg_-_2008_Melb_GP.jpg)
 
 ###### Questions
 
 Quel pilote de Formule 1 a remporté le championnat du monde en [[2016]] en battant son coéquipier Lewis Hamilton chez [[Mercedes]] ?
+
+En 2016, quel pilote de formule 1 allemand a dû attendre le dernier Grand Prix de la saison pour être sacré champion du monde ?
 
 Quel fils de l'ancien champion du monde de Formule 1 [[Keke Rosberg]] a pris sa retraite du sport automobile quelques jours seulement après avoir remporté le titre mondial ?
 

@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Musique/Giuseppe Verdi.md",
+                "file": "Cinéma/Pride & Prejudice.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Musique/Giuseppe Verdi.md",
+                "file": "Cinéma/Pride & Prejudice.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Giuseppe Verdi"
+              "title": "Pride & Prejudice"
             }
           }
         ],
@@ -352,8 +352,10 @@
   },
   "active": "31fedab33136307e",
   "lastOpenFiles": [
-    "Culture générale/Garibaldi.md",
+    "attachments/Pasted image 20261205182412.png",
+    "Sport/Nico Rosberg.md",
     "Musique/Giuseppe Verdi.md",
+    "Culture générale/Garibaldi.md",
     "Histoire/Victor-Emmanuel II.md",
     "Cinéma/La Favorite.md",
     "Sport/Hristo Stoichkov.md",
@@ -376,8 +378,6 @@
     "Sport/Björn Borg.md",
     "Histoire/Rigoberta Menchú.md",
     "Histoire/Eva Perón.md",
-    "Art/Œufs de Fabergé.md",
-    "Art/Édouard Vuillard.md",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
