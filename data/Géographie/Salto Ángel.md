@@ -28,7 +28,7 @@ questions:
  - Au Venezuela, quelles chutes d'eau, les plus hautes...
 culture_g_score: 57
 culture_g_justification: "Plus haute chute du monde, régulièrement utilisée comme record géographique et repère vénézuélien, malgré une transversalité limitée."
-revue_claude: 2026-11-23
+revue_claude: 2026-11-25
 ---
 ![Image de Angel Falls](https://upload.wikimedia.org/wikipedia/commons/1/19/Salto_Angel_Dry_Season.jpg)
 

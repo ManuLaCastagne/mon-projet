@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Grand cinéaste italien lié au néoréalisme, au cinéma d’auteur, à de nombreux classiques et à l’histoire du cinéma européen."
 creation: cm033
+revue_claude: 2026-12-02
 ---
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Luchino_Visconti_1972b.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 ###### Questions

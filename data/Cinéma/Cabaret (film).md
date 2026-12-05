@@ -19,6 +19,7 @@ indice_6 :
   - Musical dramatique
 culture_g_score: 80
 culture_g_justification: "Grand classique de la comédie musicale, particulièrement rentable pour les Oscars, Bob Fosse, Liza Minnelli et le contexte de la montée du nazisme."
+revue_claude: 2026-12-04
 ---
 ![Image de Cabaret (film)](https://upload.wikimedia.org/wikipedia/commons/e/e5/Liza_Minnelli_Cabaret_1972_crop.JPG)
 

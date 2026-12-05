@@ -26,7 +26,7 @@ questions:
  - Je m'étends sur la côte  d'une île entre Trapani et Cefalù au fond d'un golfe donnant sur la mer Tyrrhénienne.
 culture_g_score: 72
 culture_g_justification: "Grande ville méditerranéenne permettant des questions sur la Sicile, les civilisations phénicienne et normande, la mafia et le patrimoine."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-04
 ---
 ![Image de Palerme](https://upload.wikimedia.org/wikipedia/commons/e/ed/Palermo02_flickr.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4f/Gina_Palerme_by_Bassano.jpg -->

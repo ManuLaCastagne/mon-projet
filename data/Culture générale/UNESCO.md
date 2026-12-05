@@ -19,6 +19,7 @@ indice_6:
 culture_g_score: 88
 culture_g_justification: L'UNESCO et sa liste du patrimoine mondial sont citées dans un très grand nombre de questions de géographie et d'architecture.
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de UNESCO](https://upload.wikimedia.org/wikipedia/commons/0/05/UNESCO_building_Paris_01.jpg)
 

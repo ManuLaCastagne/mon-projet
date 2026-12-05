@@ -19,6 +19,7 @@ indice_6:
 culture_g_score: 31
 culture_g_justification: "Actrice française identifiable surtout par quelques comédies et séries, avec une faible fréquence dans les quiz généralistes."
 creation: cm033
+revue_claude: 2026-12-03
 ---
 
 ###### Questions
