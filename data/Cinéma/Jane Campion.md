@@ -24,6 +24,7 @@ questions:
  - En 1993, quelle cinéaste néo-zélandaise est devenue la 1re femme à décrocher la Palme d'or à Cannes avec "La Leçon de piano" ?
 culture_g_score: 80
 culture_g_justification: "Réalisatrice majeure, particulièrement rentable grâce à La Leçon de piano, aux Palmes d’or et à son Oscar historique."
+revue_claude: 2026-11-23
 ---
 ![Image de Jane Campion](https://upload.wikimedia.org/wikipedia/commons/7/7c/Jane_Campion_DNZM_%28cropped%29.jpg)
 

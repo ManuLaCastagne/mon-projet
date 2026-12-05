@@ -21,6 +21,7 @@ indice_6 :
   - mode et lifestyle
 culture_g_score: 20
 culture_g_justification: "Influenceur relativement récent et spécialisé dans la téléréalité, avec une faible valeur ajoutée pour la culture générale."
+revue_claude: 2026-12-05
 ---
 ![Image de Diego El Glaoui]()
 

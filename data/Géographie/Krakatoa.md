@@ -25,6 +25,7 @@ questions:
  - quel volcan d'Indonésie a connu une violente explosion en 1883 ?
 culture_g_score: 77
 culture_g_justification: "L’éruption de 1883 fait du Krakatoa un volcan très fréquemment mobilisé dans les questions sur les catastrophes naturelles et le climat."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Krakatoa.png]]
 

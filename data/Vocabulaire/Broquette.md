@@ -14,6 +14,7 @@ indice_5 :
   - ciment
 indice_6 : 
   - maçonnerie
+revue_claude: 2026-12-03
 ---
 
 ![Image de Broquette](https://upload.wikimedia.org/wikipedia/commons/e/e8/Long_Tack_Sam_poster_by_Adolph_Friedlander.jpg)

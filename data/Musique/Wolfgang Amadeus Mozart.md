@@ -23,6 +23,7 @@ indice_6:
   - Opéra de Vienne
 culture_g_score: 100
 culture_g_justification: Compositeur universellement incontournable, permettant des questions sur le classicisme, les opéras, les œuvres, l’Europe et la biographie musicale.
+revue_claude: 2026-12-04
 ---
 ![Image de Mozart](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/960px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 

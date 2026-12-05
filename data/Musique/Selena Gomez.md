@@ -25,6 +25,7 @@ culture_g_score: 67
 culture_g_justification: "Selena Gomez est une célébrité très connue à la croisée de la musique, de la télévision et de la culture numérique, mais encore relativement contemporaine."
 questions_tv_archivees:
   - Quelle jeune actrice et chanteuse américaine, née le 22 juillet 92, a été révélée grâce au succès de la série "Hannah Montana"?
+revue_claude: 2026-11-25
 ---
 ![Image de Selena Gomez](https://upload.wikimedia.org/wikipedia/commons/3/34/Selena_Gomez_at_White_House.jpg)
 

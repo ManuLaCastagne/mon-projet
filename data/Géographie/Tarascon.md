@@ -24,6 +24,7 @@ indice_6 :
   - Tarasque
 culture_g_score: 52
 culture_g_justification: "Ville provençale surtout rentable grâce au personnage de Tartarin, à son château et à quelques repères régionaux."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Tarascon.png]]
 

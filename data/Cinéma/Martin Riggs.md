@@ -22,6 +22,7 @@ indice_6 :
   - années 80
 culture_g_score: 73
 culture_g_justification: "Personnage central d’une franchise policière très connue, avec une forte rentabilité autour de L’Arme fatale."
+revue_claude: 2026-11-24
 ---
 ![Image de Martin Riggs](https://upload.wikimedia.org/wikipedia/commons/3/38/Burton_Riggs_Nature_Reserve_-_geograph.org.uk_-_2747604.jpg)
 

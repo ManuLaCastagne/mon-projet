@@ -22,6 +22,7 @@ indice_6 :
   - L'Enfer du dimanche
 culture_g_score: 73
 culture_g_justification: "Actrice populaire associée à plusieurs succès majeurs comme The Mask, Mary à tout prix et Shrek."
+revue_claude: 2026-11-24
 ---
 ![Image de Cameron Diaz](https://upload.wikimedia.org/wikipedia/commons/4/4e/Cameron_Diaz_2016_%28cropped%29.jpg)
 

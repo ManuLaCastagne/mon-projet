@@ -24,6 +24,7 @@ indice_6 :
   - Chiang Kai-shek Memorial Hall
 culture_g_score: 80
 culture_g_justification: "Grande capitale asiatique, utile pour Taïwan, Taipei 101, la technologie, la géopolitique et la culture chinoise."
+revue_claude: 2026-11-25
 ---
 ![Image de Taipei](https://upload.wikimedia.org/wikipedia/commons/e/e4/1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg)
 

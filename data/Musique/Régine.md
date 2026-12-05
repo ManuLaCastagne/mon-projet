@@ -24,6 +24,7 @@ questions:
  - Quelle artiste, surnommée la Reine de la nuit...
 culture_g_score: 60
 culture_g_justification: "Régine constitue une référence de la chanson et de la vie nocturne françaises, mais ses apparitions restent surtout francophones et biographiques."
+revue_claude: 2026-11-25
 ---
 ![Image de Régine](https://upload.wikimedia.org/wikipedia/commons/1/1e/R%C3%A9gine_Cannes.jpg)
 

@@ -22,6 +22,7 @@ indice_6:
   - théâtre des Champs-Élysées
 culture_g_score: 64
 culture_g_justification: "Bourdelle compte dans la sculpture moderne et la transmission artistique, mais sa fréquence reste inférieure à celle de Rodin ou de Donatello."
+revue_claude: 2026-12-05
 ---
 ![Image de Emile-Antoine Bourdelle](https://upload.wikimedia.org/wikipedia/commons/1/18/Antoine_Bourdelle_b_Meurisse_1925.jpg)
 

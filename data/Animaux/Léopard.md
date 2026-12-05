@@ -17,6 +17,7 @@ questions:
  - Quelle panthère d'Afrique, au pelage jaune tacheté de noir, grimpe aux arbres...
 culture_g_score: 80
 culture_g_justification: "Grand félin emblématique, exploitable en zoologie, art, préhistoire, symbolique et techniques de chasse, avec une bonne fréquence de quiz."
+revue_claude: 2026-12-02
 ---
 ![Image de Léopard](https://upload.wikimedia.org/wikipedia/commons/0/03/Panthera_pardus_close_up.jpg)
 

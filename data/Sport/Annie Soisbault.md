@@ -22,6 +22,7 @@ questions:
  - En 1957, quelle pilote automobile est la 1re Française à remporter le titre de championne de France des rallyes?
 culture_g_score: 27
 culture_g_justification: "Sportive française polyvalente et pionnière, mais trop peu connue pour constituer une priorité généraliste."
+revue_claude: 2026-12-02
 ---
 ![Image de Annie Soisbault]()
 

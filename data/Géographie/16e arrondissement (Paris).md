@@ -24,6 +24,7 @@ indice_6 :
   - Fondation Louis Vuitton
 culture_g_score: 60
 culture_g_justification: "Arrondissement parisien régulièrement associé à des lieux emblématiques, mais moins incontournable que Paris dans son ensemble."
+revue_claude: 2026-12-04
 ---
 ![[Carte_16e arrondissement (Paris).png]]
 

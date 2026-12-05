@@ -14,6 +14,7 @@ indice_5 :
   - Désorganisation
 indice_6 : 
   - Brouhaha
+revue_claude: 2026-12-03
 ---
 
 ![Image de Mistoufle](https://upload.wikimedia.org/wikipedia/commons/9/93/La_mistoufle_%28P%C3%A8re_Peinard%29.jpg)

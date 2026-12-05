@@ -24,6 +24,7 @@ questions:
  - En 1994, quel quotidien régional a lancé une édition nationale, publiée sous le titre de "Aujourd'hui en France"?
 culture_g_score: 64
 culture_g_justification: "Quotidien largement connu en France, mais moins central dans les quiz de culture générale que les journaux de référence nationaux."
+revue_claude: 2026-12-05
 ---
 
 

@@ -17,6 +17,7 @@ questions:
  - Quel petit mammifère des Pyrénées, ressemblant à la taupe, se nourrit de petits vers et crustacés ?
 culture_g_score: 24
 culture_g_justification: "Le desman est un mammifère très peu connu, principalement mobilisé dans des questions de zoologie ou de conservation."
+revue_claude: 2026-12-02
 ---
 ![Image de Desman](https://upload.wikimedia.org/wikipedia/commons/b/b0/Desman-drawing.jpg)
 

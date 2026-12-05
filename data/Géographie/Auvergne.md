@@ -24,6 +24,7 @@ indice_6 :
   - Cantal
 culture_g_score: 72
 culture_g_justification: "Région française fortement identifiable par ses volcans, ses paysages, sa gastronomie et son histoire, avec plusieurs angles de quiz."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Auvergne.png]]
 

@@ -23,6 +23,7 @@ indice_6 :
   - Alpes juliennes
 culture_g_score: 40
 culture_g_justification: "Bled est une destination slovène reconnaissable par son lac et son île, mais rarement indispensable hors des questions touristiques."
+revue_claude: 2026-12-04
 ---
 ###### Questions
 

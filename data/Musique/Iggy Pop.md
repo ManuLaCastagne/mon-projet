@@ -25,6 +25,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure majeure du punk et des Stooges, Iggy Pop ouvre de nombreux angles sur le rock, les collaborations et le cinéma."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Iggy Pop](https://upload.wikimedia.org/wikipedia/commons/7/73/Iggy_Pop_%284%29.jpg)
 

@@ -23,6 +23,7 @@ indice_6 :
   - Vignobles
 culture_g_score: 32
 culture_g_justification: "Libourne est une ville viticole et historique intéressante, mais ses références spécifiques apparaissent rarement dans les quiz généralistes."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Libourne.png]]
 

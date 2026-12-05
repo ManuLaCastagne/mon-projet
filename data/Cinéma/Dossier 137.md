@@ -18,6 +18,7 @@ indice_5:
 indice_6:
 culture_g_score: 24
 culture_g_justification: "Film très récent et encore peu connu, dont les rares questions relèvent surtout de son intrigue et de sa sélection cannoise."
+revue_claude: 2026-12-03
 ---
 ![Image de Dossier 137](https://upload.wikimedia.org/wikipedia/commons/5/5c/L%C3%A9a_Drucker_2013.jpg)
 

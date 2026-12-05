@@ -25,6 +25,7 @@ questions:
  - En 2000, dans l'album "La Machination Voronov", de la série "Blake et Mortimer", quel futur membre des The Beatles fait la connaissance de John Lennon?
 culture_g_score: 100
 culture_g_justification: "Membre des Beatles et auteur de nombreux classiques, il ouvre des questions sur la musique, l’histoire culturelle, les collaborations et la société britannique."
+revue_claude: 2026-11-25
 ---
 ![Image de Paul McCartney](https://upload.wikimedia.org/wikipedia/commons/6/61/The_Beatles_arrive_at_JFK_Airport.jpg)
 

@@ -28,6 +28,7 @@ questions:
 
 culture_g_score: 60
 culture_g_justification: "Grande façade atlantique française liée aux Landes, au surf, aux plages et à la dune du Pilat, avec une portée surtout touristique."
+revue_claude: 2026-11-25
 ---
 ![Image de Côte d'Argent](https://upload.wikimedia.org/wikipedia/commons/6/6e/Dunes_littorales_%C3%A0_Hourtin_Plage.jpg)
 

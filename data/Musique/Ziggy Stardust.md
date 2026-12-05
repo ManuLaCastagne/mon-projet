@@ -20,6 +20,7 @@ indice_6 :
   - Concept Album
 culture_g_score: 80
 culture_g_justification: "Alter ego et album majeur de David Bowie, régulièrement interrogé via le rock, les personnages scéniques et l’histoire de la musique."
+revue_claude: 2026-11-25
 ---
 ![Image de Ziggy Stardust](https://upload.wikimedia.org/wikipedia/commons/2/29/Ziggy_Stardust_black_plaque.jpg)
 

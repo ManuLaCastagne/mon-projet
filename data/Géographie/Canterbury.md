@@ -26,6 +26,7 @@ questions:
  - Quelle cathédrale du sud de l'Angleterre, dans le Kent, mélangeant le roman au gothique, abrite la plus riche collection de vitraux du Royaume-Uni?
 culture_g_score: 80
 culture_g_justification: "Ville très rentable grâce à sa cathédrale, Thomas Becket, le pèlerinage médiéval et les Contes de Chaucer."
+revue_claude: 2026-11-25
 ---
 ![Image de Canterbury](https://upload.wikimedia.org/wikipedia/commons/a/a4/River_Stour_in_Canterbury%2C_England_-_May_08.jpg)
 

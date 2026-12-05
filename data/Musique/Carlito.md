@@ -22,6 +22,7 @@ indice_6 :
   - souvent associé à l'humour
 culture_g_score: 40
 culture_g_justification: "Personnalité connue du paysage YouTube français, mais principalement cantonnée à quelques questions sur McFly et Carlito et la culture web récente."
+revue_claude: 2026-11-26
 ---
 ![Image de Carlito](https://upload.wikimedia.org/wikipedia/commons/6/68/Carlito_Colon_with_Fans.jpg)
 

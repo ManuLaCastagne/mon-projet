@@ -20,6 +20,7 @@ indice_6 :
   - Plan Schuman
 culture_g_score: 84
 culture_g_justification: "Père fondateur de l’Europe, directement associé à la déclaration Schuman, à la CECA et à la réconciliation franco-allemande."
+revue_claude: 2026-12-04
 ---
 ![Image de Robert Schuman](https://upload.wikimedia.org/wikipedia/commons/a/ae/Robert_Schuman_1958.jpg)
 

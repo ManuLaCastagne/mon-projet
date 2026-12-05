@@ -26,6 +26,7 @@ questions:
  - Traversé par un tunnel routier long de 11,6 km entre Chamonix et la ville italienne de Courmayeur, j'abrite notamment l'aiguille du Midi, les Grandes Jorasses et la Mer de Glace.
 culture_g_score: 88
 culture_g_justification: "Le massif du Mont-Blanc renvoie à un sommet emblématique, à l'alpinisme, aux frontières et à de nombreux repères géographiques."
+revue_claude: 2026-12-03
 ---
 
 

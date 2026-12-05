@@ -22,6 +22,7 @@ indice_6:
   - apéritif
 culture_g_score: 64
 culture_g_justification: "Artiste francophone très connue, exploitable via Djadja, ses albums, les classements et les débats culturels, mais encore récente et moins structurante historiquement."
+revue_claude: 2026-12-04
 ---
 ![Image de Aya Nakamura](https://upload.wikimedia.org/wikipedia/commons/e/e6/Aya_Nakamura-23Sept2019.jpg)
 

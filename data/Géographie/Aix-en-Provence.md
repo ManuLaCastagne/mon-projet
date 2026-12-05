@@ -22,6 +22,7 @@ indice_6:
   - Calissons
 culture_g_score: 64
 culture_g_justification: "Ville française connue pour Cézanne, le festival d'art lyrique, son patrimoine romain et ses fontaines."
+revue_claude: 2026-12-04
 ---
 ![[Carte_Aix-en-Provence.png]]
 

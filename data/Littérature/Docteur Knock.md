@@ -24,6 +24,7 @@ questions:
  - En 1923, à quelle comédie de Jules Romain a pour sous-titre "Le Triomphe de la médecine" ?
 culture_g_score: 77
 culture_g_justification: "Docteur Knock est une pièce très identifiable du théâtre français, liée à Jules Romains, à Louis Jouvet et à une formule célèbre."
+revue_claude: 2026-12-04
 ---
 ![Image de Docteur Knock](https://upload.wikimedia.org/wikipedia/commons/a/ad/Knock-Out-OriginalIMG_3830_Edit.jpg)
 

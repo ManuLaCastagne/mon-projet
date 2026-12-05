@@ -25,6 +25,7 @@ questions:
 culture_g_score: 88
 culture_g_justification: "Schönbrunn est un symbole des Habsbourg et de Vienne, fréquemment interrogé en histoire, architecture, monarchie et patrimoine."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-11-25
 ---
 ![Image de Palais de Schonbrunn](https://upload.wikimedia.org/wikipedia/commons/5/5a/Schoenbrunn_Palace_as_seen_from_Neptune_Fountain%2C_September_2016.jpg)
 

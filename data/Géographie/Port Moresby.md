@@ -24,6 +24,7 @@ indice_6 :
   - célèbre pour ses marchés colorés et artisanat local
 culture_g_score: 48
 culture_g_justification: "Capitale d’un pays peu traité mais repérable par la Seconde Guerre mondiale et la géographie de l’Océanie."
+revue_claude: 2026-11-25
 ---
 ![Image de Port Moresby](https://upload.wikimedia.org/wikipedia/commons/6/6a/Port_Moresby_Town2_Mschlauch.jpg)
 

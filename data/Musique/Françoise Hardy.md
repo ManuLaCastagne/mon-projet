@@ -25,6 +25,7 @@ questions:
  - En 1986, quelle chanteuse française, interprète de "Message personnel", publie l'ouvrage "L'Astrologie universelle"?
 culture_g_score: 80
 culture_g_justification: "Icône de la chanson française, liée aux yé-yé, à Jacques Dutronc, à ses succès internationaux et à plusieurs repères culturels."
+revue_claude: 2026-11-25
 ---
 ![Image de Françoise Hardy](https://upload.wikimedia.org/wikipedia/commons/9/92/Fran%C3%A7oise_Hardy_2012_c.jpg)
 

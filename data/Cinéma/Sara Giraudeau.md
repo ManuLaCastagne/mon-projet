@@ -20,6 +20,7 @@ indice_6 :
   - Emmanuelle Béart
 culture_g_score: 47
 culture_g_justification: "Actrice française récompensée et liée à une famille artistique connue, mais encore peu fréquente comme réponse autonome de quiz."
+revue_claude: 2026-12-03
 ---
 ![Image de Sara Giraudeau](https://upload.wikimedia.org/wikipedia/commons/3/37/Sara_Giraudeau_2016.jpg)
 

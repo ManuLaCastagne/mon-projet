@@ -24,6 +24,7 @@ questions:
  - Dans "Le Grand Meaulnes"…
 culture_g_score: 60
 culture_g_justification: "Alain-Fournier est fortement associé au Grand Meaulnes et à la Première Guerre mondiale, ce qui offre quelques repères classiques."
+revue_claude: 2026-12-05
 ---
 
 

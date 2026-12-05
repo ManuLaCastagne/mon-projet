@@ -15,6 +15,7 @@ indice_5:
 indice_6:
 culture_g_score: 31
 culture_g_justification: "Film récent encore peu installé dans la mémoire collective, dont les occasions de questionnement restent très limitées."
+revue_claude: 2026-12-03
 ---
 ![Image de L'homme qui rétrécit]()
 

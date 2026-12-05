@@ -24,6 +24,7 @@ questions:
  - Quel écrivain a partagé en 2014 son quotidien de fille de parents sourds-muets ?
 culture_g_score: 31
 culture_g_justification: "Autrice identifiée principalement par un récit autobiographique singulier, encore très peu fréquente dans les quiz généralistes."
+revue_claude: 2026-11-30
 ---
 ![Image de Véronique Poulain](https://upload.wikimedia.org/wikipedia/commons/3/31/Poulain-shagya.jpg)
 

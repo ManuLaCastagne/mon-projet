@@ -26,6 +26,7 @@ questions:
  - Quel pays d'Amérique Central a pour capitale Belmopan ?
 culture_g_score: 72
 culture_g_justification: "Petit État d’Amérique centrale très rentable grâce à son héritage britannique, sa barrière de corail et les Mayas."
+revue_claude: 2026-11-25
 ---
 ![Image de Belize](https://upload.wikimedia.org/wikipedia/commons/0/09/Hypericum_terrae-firmae_Belize.jpg)
 

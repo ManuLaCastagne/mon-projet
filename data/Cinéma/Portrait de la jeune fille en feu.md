@@ -21,6 +21,7 @@ indice_6:
   - Amour interdit
 culture_g_score: 64
 culture_g_justification: Film français contemporain très reconnu, lié à Céline Sciamma, Cannes et aux débats sur le regard et l'homosexualité.
+revue_claude: 2026-12-03
 ---
 
 ![[Pasted image 20261002105739.png]]

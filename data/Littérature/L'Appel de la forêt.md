@@ -27,6 +27,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Roman d’aventure très connu de Jack London, relié à la littérature américaine, au Klondike et au thème de la nature sauvage."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-12-04
 ---
 ![Image de Appel de la Forêt](https://upload.wikimedia.org/wikipedia/commons/e/ea/Appel_de_la_For%C3%AAt.JPG)
 

@@ -24,6 +24,7 @@ indice_6 :
   - Blue Penny Museum
 culture_g_score: 64
 culture_g_justification: "Capitale de l’île Maurice utile pour la géographie, l’histoire coloniale et le Commonwealth, sans être une capitale très fréquente."
+revue_claude: 2026-11-25
 ---
 ![Image de Port-Louis](https://upload.wikimedia.org/wikipedia/commons/e/e3/Evening_Port_Louis.jpg)
 

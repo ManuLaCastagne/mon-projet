@@ -14,6 +14,7 @@ indice_5 :
   - Convention de Genève
 indice_6 : 
   - Wehrmacht
+revue_claude: 2026-12-03
 ---
 
 ![Image de Stalag](https://upload.wikimedia.org/wikipedia/commons/1/1c/Model_Stalag_Luft_III.jpg)

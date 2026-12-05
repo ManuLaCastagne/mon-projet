@@ -14,6 +14,7 @@ indice_5 :
   - Forestier
 indice_6 : 
   - Photosynthèse
+revue_claude: 2026-12-04
 ---
 ![Image de Houppier](https://upload.wikimedia.org/wikipedia/commons/6/6d/Berdorf_%28LU%29%2C_Aesbachtal_--_2015_--_6390.jpg)
 

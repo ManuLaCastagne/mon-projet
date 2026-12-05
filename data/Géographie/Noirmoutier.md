@@ -27,6 +27,7 @@ questions:
  - Sur quelle île de l'Atlantique, formant un canton de la Vendée, la variété de pomme de terre...
 culture_g_score: 40
 culture_g_justification: "Île touristique française identifiable par le passage du Gois et les marais salants, mais à faible fréquence dans les quiz nationaux."
+revue_claude: 2026-11-25
 ---
 ![Image de Noirmoutier](https://upload.wikimedia.org/wikipedia/commons/4/40/Noirmoutier_Island_SPOT_1275.jpg)
 

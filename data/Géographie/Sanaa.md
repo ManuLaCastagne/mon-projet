@@ -24,6 +24,7 @@ indice_6 :
   - artisanat traditionnel
 culture_g_score: 72
 culture_g_justification: "Capitale ancienne et patrimoniale du Yémen, utile en géographie, histoire, architecture et actualité internationale."
+revue_claude: 2026-11-25
 ---
 ![Image de Sanaa](https://upload.wikimedia.org/wikipedia/commons/d/dd/Sanaa_HDR_%2816482367935%29.jpg)
 

@@ -20,6 +20,7 @@ indice_6 :
   - Actrice
 culture_g_score: 60
 culture_g_justification: "Actrice française surtout retenue pour Jeux interdits et La Boum, avec une présence régulière mais limitée dans les quiz généralistes."
+revue_claude: 2026-11-23
 ---
 ![Image de Brigitte Fossey](https://upload.wikimedia.org/wikipedia/commons/8/8e/Brigitte_Fossey_C%C3%A9sars.jpg)
 

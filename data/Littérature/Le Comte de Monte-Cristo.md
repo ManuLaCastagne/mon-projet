@@ -22,6 +22,7 @@ indice_6:
   - prisonnier injustement accusé
 culture_g_score: 100
 culture_g_justification: Roman mondialement célèbre, particulièrement rentable grâce à Dumas, Edmond Dantès, le Château d’If, la vengeance et de nombreuses adaptations.
+revue_claude: 2026-12-04
 ---
 ![Image de Comte de Monte-Cristo](https://upload.wikimedia.org/wikipedia/commons/1/16/Le_comte_de_Monte-Cristo_-_Jules_Rouff.jpg)
 

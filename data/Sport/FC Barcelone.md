@@ -22,6 +22,7 @@ questions:
  - Dans quel grand club espagnol, 10 fois champion d'Europe...
 culture_g_score: 96
 culture_g_justification: "Club mondialement célèbre, le Barça est un sujet extrêmement rentable grâce à son histoire, ses joueurs, ses titres, sa ville et sa culture."
+revue_claude: 2026-12-04
 ---
 ![Image de FC Barcelone](https://upload.wikimedia.org/wikipedia/commons/7/75/Camp_Nou_-_FC_Barcelona%2C_SP%285%29.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2d/Le_FC_Barcelone_en_juin_1905.jpg -->

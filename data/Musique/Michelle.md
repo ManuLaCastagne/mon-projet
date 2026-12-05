@@ -22,6 +22,7 @@ indice_6:
   - Ballade romantique des [[Beatles]]
 culture_g_score: 77
 culture_g_justification: "Chanson emblématique des Beatles, utile pour des questions sur le groupe, Paul McCartney, Rubber Soul et les récompenses musicales."
+revue_claude: 2026-11-25
 ---
 ![Image de Michelle (Beatles)](https://upload.wikimedia.org/wikipedia/commons/2/20/The_Fabs.JPG)
 

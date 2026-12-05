@@ -25,6 +25,7 @@ questions:
  - Quel philosophe à l'origine du positivisme...
 culture_g_score: 76
 culture_g_justification: "Fondateur du positivisme, il constitue une référence importante en philosophie, sociologie et histoire des idées, même si le lien avec l’art est secondaire."
+revue_claude: 2026-12-01
 ---
 ![Image de Auguste Comte](https://upload.wikimedia.org/wikipedia/commons/b/b9/Auguste_Comte%281%29.jpg)
 

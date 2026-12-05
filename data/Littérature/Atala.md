@@ -24,6 +24,7 @@ questions:
  - Quel roman de Chateaubriand conte les amours de deux sauvages dans le désert ?
 culture_g_score: 51
 culture_g_justification: "Récit classique du romantisme français, utile pour Chateaubriand et le mythe du bon sauvage, mais d’une fréquence modérée."
+revue_claude: 2026-11-30
 ---
 ![Image de Atala](https://upload.wikimedia.org/wikipedia/commons/9/96/Atala_-_tragedia_in_tre_parti_%28IA_atalatragediaint00sapi%29.pdf)
 

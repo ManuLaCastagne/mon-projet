@@ -22,6 +22,7 @@ indice_6 :
   - co-vedette avec Pierre Niney dans Ce qui nous lie
 culture_g_score: 60
 culture_g_justification: "Acteur français contemporain en vue, utile pour quelques films et séries populaires mais encore moins incontournable historiquement."
+revue_claude: 2026-11-24
 ---
 ![Image de François Civil](https://upload.wikimedia.org/wikipedia/commons/d/dd/Fran%C3%A7ois_Civil_%282024%29.png)
 

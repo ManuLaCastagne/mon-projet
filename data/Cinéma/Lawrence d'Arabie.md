@@ -23,6 +23,7 @@ indice_6 :
   - bande-son Maurice Jarre
 culture_g_score: 100
 culture_g_justification: "Classique mondial du cinéma, abondamment interrogé par son réalisateur, ses acteurs, ses récompenses, son contexte historique et ses scènes célèbres."
+revue_claude: 2026-11-25
 ---
 
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/f/f3/T.E._Lawrence_1.pdf -->

@@ -16,6 +16,7 @@ indice_6 :
   - Fibres naturelles
 culture_g_score: 23
 culture_g_justification: "Palmier des Mascareignes peu connu, susceptible d'apparaître seulement dans des questions de botanique ou de géographie régionale."
+revue_claude: 2026-12-03
 ---
 ![Image de Latanier](https://upload.wikimedia.org/wikipedia/commons/1/1d/Coccothrinax_dussiana.jpg)
 

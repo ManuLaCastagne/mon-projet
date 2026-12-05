@@ -21,6 +21,7 @@ indice_6 :
   - candidate emblématique
 culture_g_score: 24
 culture_g_justification: "Personnalité de téléréalité à notoriété limitée, surtout susceptible d'apparaître dans une question spécialisée sur ce genre télévisuel."
+revue_claude: 2026-12-01
 ---
 ![Image de Milla Jasmine](https://upload.wikimedia.org/wikipedia/commons/c/ce/Wmf_AR12_v11_SHIP_2pp_hyper_14jan14.pdf)
 

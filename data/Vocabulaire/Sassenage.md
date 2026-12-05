@@ -14,6 +14,7 @@ indice_5 :
   - Fontaine Ardente
 indice_6 : 
   - Fête du Bleu
+revue_claude: 2026-12-03
 ---
 
 ![Image de Sassenage](https://upload.wikimedia.org/wikipedia/commons/a/a0/Sassenage_-_Vue_de_la_Route_de_Villard-de-Lans.JPG)

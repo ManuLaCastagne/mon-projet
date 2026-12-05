@@ -24,6 +24,7 @@ indice_6 :
   - Kansas City BBQ
 culture_g_score: 60
 culture_g_justification: "Grande ville américaine connue pour le jazz, les Chiefs et la Première Guerre mondiale, mais moins incontournable que les principales métropoles des États-Unis."
+revue_claude: 2026-11-25
 ---
 
 ![[Carte_Kansas City.png]]

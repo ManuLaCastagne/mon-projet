@@ -25,6 +25,7 @@ questions:
  - Auteur de  "L'Ombilic des limbes". J'ai incarné Marat dans "Napoléon"  d'Abel Gance.
 culture_g_score: 67
 culture_g_justification: "Théoricien majeur du théâtre moderne, mais relativement spécialisé malgré ses liens avec le surréalisme et l’avant-garde."
+revue_claude: 2026-11-30
 ---
 ![Image de Antonin Artaud](https://upload.wikimedia.org/wikipedia/commons/7/7a/Antonin_Artaud_1926.jpg)
 

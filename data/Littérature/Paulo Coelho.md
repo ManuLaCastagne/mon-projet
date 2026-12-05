@@ -24,6 +24,7 @@ questions:
  - Quel écrivain brésilien est l'auteur du best-seller "L'Alchimiste"…
 culture_g_score: 76
 culture_g_justification: "Auteur de L’Alchimiste, succès mondial très fréquent en quiz et relié à la littérature brésilienne, aux ventes et à la spiritualité."
+revue_claude: 2026-11-30
 ---
 ![Image de Paulo Coelho](https://upload.wikimedia.org/wikipedia/commons/0/02/Paulo_Coelho%2C_June_2024.jpg)
 

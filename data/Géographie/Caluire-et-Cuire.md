@@ -22,6 +22,7 @@ indice_6:
   - Montessuy
 culture_g_score: 40
 culture_g_justification: "Commune surtout associée à l’arrestation de Jean Moulin, mais rarement interrogée au-delà de ce fait historique précis."
+revue_claude: 2026-12-04
 ---
 ![[Carte_Caluire-et-Cuire.png]]
 

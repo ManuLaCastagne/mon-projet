@@ -17,6 +17,7 @@ questions:
  - Quel poisson marin plat, a un nom qui signifie en latin sandale ?
 culture_g_score: 64
 culture_g_justification: "La sole est un poisson et un aliment bien connus, avec des liens utiles à la gastronomie, à la zoologie et à la culture française, mais peu d'angles majeurs."
+revue_claude: 2026-12-03
 ---
 ![Image de Sole](https://upload.wikimedia.org/wikipedia/commons/c/cd/Solea_solea_1.jpg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/5/52/Sole_of_foot_of_an_infant_held_between_the_middle_finger_and_the_ring_finger_of_an_adult_hand_for_size_comparison.jpg -->

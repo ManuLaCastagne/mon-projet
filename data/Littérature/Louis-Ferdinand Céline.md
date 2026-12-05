@@ -31,6 +31,7 @@ questions:
   - A la fin des années 50, quel écrivain condamné à l'indignité nationale est interviewé par Francine Bloch...
 culture_g_score: 88
 culture_g_justification: "Auteur incontournable de la littérature française du XXe siècle, à la fois pour son style, ses romans majeurs et sa controverse politique."
+revue_claude: 2026-11-26
 ---
 ![Image de Louis-Ferdinand Céline](https://upload.wikimedia.org/wikipedia/commons/5/50/L.-F._C%C3%A9line_b_Meurisse_1932.jpg)
 

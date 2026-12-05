@@ -23,6 +23,7 @@ indice_6 :
   - Afrique centrale
 culture_g_score: 47
 culture_g_justification: "Ancienne appellation du Congo liée à Mobutu et à l’histoire du Zaïre, mais le nom précis du fleuve est peu fréquent."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Zaïre (fleuve).png]]
 

@@ -24,6 +24,7 @@ questions:
  - Comédien et réalisateur ayant joué avec son fils dans "Meilleur Espoir Féminin", "Les Bronzé 3"...
 culture_g_score: 80
 culture_g_justification: "Membre emblématique du Splendid et acteur de grands succès populaires, particulièrement utile pour les questions sur la comédie française."
+revue_claude: 2026-11-23
 ---
 ![Image de Gérard Jugnot](https://upload.wikimedia.org/wikipedia/commons/1/15/G%C3%A9rard_Jugnot_-_Avant_premi%C3%A8re_Rose_et_Noir_-_Montpellier.jpg)
 

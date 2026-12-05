@@ -21,6 +21,7 @@ indice_6 :
   - chirurgie esthétique
 culture_g_score: 24
 culture_g_justification: "Personnalité de téléréalité connue dans un public ciblé, offrant surtout des questions biographiques ou liées aux Marseillais."
+revue_claude: 2026-12-01
 ---
 ![Image de Maeva Ghennam]()
 

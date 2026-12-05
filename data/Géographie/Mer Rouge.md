@@ -22,6 +22,7 @@ indice_6:
   - biodiversité marine
 culture_g_score: 100
 culture_g_justification: "Mer incontournable reliant Afrique et Arabie, associée à la Bible, au canal de Suez, au commerce et à la géopolitique."
+revue_claude: 2026-11-24
 ---
 ![[Carte_Mer Rouge.png]]
 ###### Questions

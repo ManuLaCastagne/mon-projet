@@ -22,6 +22,7 @@ indice_6 :
   - Marty McFly
 culture_g_score: 47
 culture_g_justification: "Créateur de contenu connu du public récent, mais encore peu rentable dans la culture générale classique."
+revue_claude: 2026-11-24
 ---
 ![Image de McFly](https://upload.wikimedia.org/wikipedia/commons/5/5e/Mcfly-all.jpg)
 

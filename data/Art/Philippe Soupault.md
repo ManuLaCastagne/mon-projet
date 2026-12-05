@@ -23,6 +23,7 @@ indice_6 :
   - influence dadaïste
 culture_g_score: 51
 culture_g_justification: "Soupault est important pour la naissance du surréalisme et l'écriture automatique, mais reste nettement moins connu que Breton ou Aragon."
+revue_claude: 2026-12-01
 ---
 ![Image de Philippe Soupault](https://upload.wikimedia.org/wikipedia/commons/5/56/Robert_Delaunay_-_le_po%C3%A8te_Philippe_Soupault.jpg)
 

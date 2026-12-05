@@ -22,6 +22,7 @@ indice_6 :
   - nom de famille Gwed
 culture_g_score: 20
 culture_g_justification: "Créateur de contenu très spécialisé et contemporain, offrant peu de chances d'apparition dans un quiz généraliste."
+revue_claude: 2026-11-26
 ---
 ![Image de Sulivan Gwed]()
 

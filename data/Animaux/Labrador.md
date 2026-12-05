@@ -17,6 +17,7 @@ questions:
  - Pour mon calme, mon bon caractère et mon attachement...
 culture_g_score: 80
 culture_g_justification: "Race canine mondialement connue et très présente dans les questions sur les animaux domestiques, le travail et les services."
+revue_claude: 2026-12-02
 ---
 ![Image de Labrador](https://upload.wikimedia.org/wikipedia/commons/d/d8/Labrador-Region.PNG)
 

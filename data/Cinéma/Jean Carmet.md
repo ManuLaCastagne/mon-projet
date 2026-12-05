@@ -24,6 +24,7 @@ questions:
  - Incarnant le Bombé dans "La Soupe aux choux"...
 culture_g_score: 68
 culture_g_justification: "Acteur populaire du cinéma français, associé à Bourvil, Audiard et de nombreux seconds rôles, mais avec des angles surtout nationaux."
+revue_claude: 2026-11-24
 ---
 ![Image de Jean Carmet](https://upload.wikimedia.org/wikipedia/commons/d/d8/Jean_Carmet_C%C3%A9sars.jpg)
 

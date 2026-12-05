@@ -14,6 +14,7 @@ indice_5 :
   - Spectacles de lumière
 indice_6 : 
   - Contrôleurs DMX
+revue_claude: 2026-12-03
 ---
 
 ![Image de Boscoyo](https://upload.wikimedia.org/wikipedia/commons/5/54/Afro-American_folksongs_-_a_study_in_racial_and_national_music_%28IA_cu31924021753698%29.pdf)

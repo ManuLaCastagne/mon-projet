@@ -14,6 +14,7 @@ indice_5 :
   - Nidification en colonies
 indice_6 : 
   - Zones humides
+revue_claude: 2026-12-03
 ---
 
 ![Image de Bihoreau](https://upload.wikimedia.org/wikipedia/commons/3/39/Bihoreau_Gris.jpg)

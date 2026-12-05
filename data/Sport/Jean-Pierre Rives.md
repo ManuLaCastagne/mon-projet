@@ -22,6 +22,7 @@ questions:
  - Quel joueur de rugby, 34 fois capitaine du XV de France, surnommait-on "Casque d'or" ?
 culture_g_score: 63
 culture_g_justification: "Capitaine emblématique du XV de France, double vainqueur du Grand Chelem et artiste, Rives offre plusieurs angles distincts."
+revue_claude: 2026-12-02
 ---
 ![Image de Jean-Pierre Rives](https://upload.wikimedia.org/wikipedia/commons/8/80/Jean-Pierre_Rives_%281981%29.jpg)
 

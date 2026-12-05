@@ -26,6 +26,7 @@ questions:
  - Dans quelle ville de la banlieue nord-est de Paris associée à un salon aéronautique...
 culture_g_score: 60
 culture_g_justification: "Le Bourget est régulièrement cité pour son aéroport, son musée aéronautique et son salon international de l’aéronautique."
+revue_claude: 2026-11-25
 ---
 ![Image de Bourget](https://upload.wikimedia.org/wikipedia/commons/e/eb/Monument_Batailles_Bourget_Bourget_7.jpg)
 

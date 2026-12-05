@@ -22,6 +22,7 @@ indice_6:
   - Engagé contre la censure et la guerre
 culture_g_score: 80
 culture_g_justification: "Figure française originale à la croisée de la littérature, du jazz, de la chanson et du cinéma, avec plusieurs œuvres très quizables."
+revue_claude: 2026-11-26
 ---
 ![Image de Boris Vian](https://upload.wikimedia.org/wikipedia/commons/2/22/Boris_Vian_-_WIKI_retouched.jpg)
 

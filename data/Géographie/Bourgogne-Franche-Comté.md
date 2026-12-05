@@ -26,6 +26,7 @@ questions:
  - 5e région administrative de France métropolitaine par ma superficie, je compte 2 800 000 habitants, et suis issue du rapprochement...
 culture_g_score: 52
 culture_g_justification: "Région française récente associée à la Bourgogne, au Jura, aux vins et à Dijon, elle est utile mais moins mémorable qu’une ancienne région."
+revue_claude: 2026-12-04
 ---
 ![Image de Bourgogne-Franche-Comté](https://upload.wikimedia.org/wikipedia/commons/d/da/Bourgogne-Franche-Comt%C3%A9_Ic%C3%B4ne.png)
 

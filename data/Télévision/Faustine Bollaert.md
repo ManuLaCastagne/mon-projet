@@ -21,6 +21,7 @@ indice_6 :
   - origine bretonne
 culture_g_score: 64
 culture_g_justification: "Animatrice populaire associée à Ça commence aujourd’hui et à plusieurs programmes, mais avec une portée surtout télévisuelle contemporaine."
+revue_claude: 2026-11-30
 ---
 ![Image de Faustine Bollaert]()
 

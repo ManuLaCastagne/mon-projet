@@ -20,6 +20,7 @@ indice_6 :
   - Barrage
 culture_g_score: 68
 culture_g_justification: "Roman important de Duras, reliant littérature francophone, Indochine coloniale, autobiographie, pauvreté et adaptations cinématographiques."
+revue_claude: 2026-12-04
 ---
 ![Image de Un Barrage contre le Pacifique](https://upload.wikimedia.org/wikipedia/commons/8/85/LL-Q150_%28fra%29-Fhala.K-Un_barrage_contre_le_Pacifique.wav)
 

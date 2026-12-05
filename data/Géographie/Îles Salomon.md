@@ -27,6 +27,7 @@ culture_g_score: 43
 culture_g_justification: "État insulaire surtout associé à Guadalcanal et à la Seconde Guerre mondiale, avec peu d’autres entrées classiques."
 questions_tv_archivees:
   - Quel Etat insulaire d'Océanie, dont la capitale est Honoria, possède un triangle inférieur vert symbolisant la terre ?
+revue_claude: 2026-11-25
 ---
 ![Image de Îles Salomon](https://upload.wikimedia.org/wikipedia/commons/3/3c/%C3%8Ele_Diable_-_Salomon_Islands%2C_BIOT.svg)
 

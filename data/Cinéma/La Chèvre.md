@@ -25,6 +25,7 @@ culture_g_score: 77
 culture_g_justification: "Comédie française très célèbre, rentable grâce au duo Richard-Depardieu, à Francis Veber et à son intrigue de malchance."
 questions_tv_archivees:
   - En 1981, dans quel film un détective privé fait-il équipe avec le malchanceux François Perrin afin de retrouver une jeune femme kidnappée?
+revue_claude: 2026-11-24
 ---
 ![Image de La Chèvre](https://upload.wikimedia.org/wikipedia/commons/3/3e/Arr%C3%AAt_La_Ch%C3%A8vre_vers_Terrasse.jpg)
 

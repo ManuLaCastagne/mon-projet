@@ -22,6 +22,7 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Le Kraken est une créature légendaire très reconnaissable, présente dans le folklore nordique, la littérature, le cinéma et la culture populaire."
 verifie_cm034: "2026-11-25"
+revue_claude: 2026-12-02
 ---
 ![Image de Kraken](https://upload.wikimedia.org/wikipedia/commons/9/9d/Colossal_octopus_by_Pierre_Denys_de_Montfort.jpg)
 

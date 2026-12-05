@@ -27,6 +27,7 @@ questions:
  - Quelle tragédie de Racine se termine par "plut aux dieux "que ce fut le dernier de ses crimes" ?
 culture_g_score: 79
 culture_g_justification: "Tragédie classique importante de Racine, utile pour la littérature, l’histoire romaine et les rivalités autour de Néron."
+revue_claude: 2026-11-25
 ---
 ![Image de Britannicus](https://upload.wikimedia.org/wikipedia/commons/8/87/Britannicus-Louvre.jpg)
 

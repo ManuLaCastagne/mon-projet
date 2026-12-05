@@ -22,6 +22,7 @@ questions:
  - En 1938, quel paquebot anglais détrône ses rivaux en devenant le plus rapide des transatlantiques ?
 culture_g_score: 48
 culture_g_justification: "Paquebot historique notable, mais sujet relativement étroit malgré ses liens avec les records maritimes, la guerre et le tourisme."
+revue_claude: 2026-12-03
 ---
 ![Image de Queen Mary](https://upload.wikimedia.org/wikipedia/commons/d/dd/Hamburg%2C_Hafen%2C_Kreuzfahrtschiff_-Queen_Mary_2-_--_2016_--_3050.jpg)
 

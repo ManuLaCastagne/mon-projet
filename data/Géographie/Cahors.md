@@ -24,6 +24,7 @@ indice_6 :
   - Cathédrale Saint-Étienne
 culture_g_score: 60
 culture_g_justification: "Cahors est un repère régional solide grâce au pont Valentré, à son passé gallo-romain et à son vignoble réputé."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Cahors.png]]
 

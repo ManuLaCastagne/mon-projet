@@ -25,6 +25,7 @@ culture_g_score: 87
 culture_g_justification: "Personnage central de la mythologie grecque et de la tragédie antique, relié à l’Orestie, Électre, le matricide et la justice athénienne."
 questions_tv_archivees:
   - Ayant appris les circonstances de la mort de son père Agamemnon, quel personnage se vengea en tuant tua sa mère Clytemnestre  et son amant Egisthe ?
+revue_claude: 2026-11-26
 ---
 
 

@@ -24,6 +24,7 @@ questions:
   - Quel musicien et chanteur, né le 7 juin 1958 à Minneapolis et disparu à l'âge de 57 ans, s'est également fait appeler Love Symbol?
 culture_g_score: 100
 culture_g_justification: "Icône mondiale de la musique, Prince permet des questions fréquentes sur ses albums, chansons, cinéma, identité artistique et influence."
+revue_claude: 2026-11-25
 ---
 ![[Pasted image 20250410120205.png]]
 ###### Questions

@@ -24,6 +24,7 @@ indice_6:
   - abrite la Casa de la Vall
 culture_g_score: 52
 culture_g_justification: "Capitale d’un micro-État souvent interrogée, mais offrant peu d’angles indépendants au-delà de la géographie pyrénéenne et du tourisme."
+revue_claude: 2026-12-04
 ---
 ![Image de Andorre-la-Vieille](https://upload.wikimedia.org/wikipedia/commons/c/c6/Santa_Coloma_Andorra.jpg)
 

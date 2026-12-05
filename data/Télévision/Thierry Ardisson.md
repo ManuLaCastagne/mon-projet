@@ -22,6 +22,7 @@ questions:
  - A quel animateur, surnommé l'homme en noir associe-t-on les émissions télévisées "Tout le monde en parle" et "Salut les Terriens" ?
 culture_g_score: 80
 culture_g_justification: "Animateur central de la télévision française, associé à des émissions cultes, à des innovations d’interview et à une forte identité médiatique."
+revue_claude: 2026-12-05
 ---
 ![Image de Thierry Ardisson](https://upload.wikimedia.org/wikipedia/commons/b/bb/Thierry_Ardisson_-_Extracted.JPG)
 

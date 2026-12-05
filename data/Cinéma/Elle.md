@@ -20,6 +20,7 @@ indice_6:
   - Thriller psychologique
 culture_g_score: 60
 culture_g_justification: "Film reconnu pour Paul Verhoeven et Isabelle Huppert, avec des liens utiles vers la littérature, le cinéma français et les récompenses."
+revue_claude: 2026-11-24
 ---
 
 ![Image de Elle (Verhoeven)](https://upload.wikimedia.org/wikipedia/commons/2/2d/Paul_Verhoeven%2C_%22Elle%22_Amsterdam_premiere_%282%29.jpg)

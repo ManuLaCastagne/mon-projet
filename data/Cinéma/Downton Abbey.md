@@ -24,6 +24,7 @@ questions:
  - Quelle série télévisée britannique, diffusée dès 2011 en France, met en scène la famille Crawley dans son château du Yorkshire?
 culture_g_score: 44
 culture_g_justification: "Film dérivé d’une série très connue, mais le long-métrage précis est moins fréquent et moins important que la série elle-même."
+revue_claude: 2026-12-03
 ---
 ![Image de Downton Abbey](https://upload.wikimedia.org/wikipedia/commons/4/4f/Downton_Abbey_logo.png)
 

@@ -24,6 +24,7 @@ questions:
  - Donnant la réplique à François-Xavier Demaison dans "La Chance de ma vie", à Cinéma/Pierre Niney dans "20 ans d'écart", j'incarne une avocate dans "Victoria". Actrice franco-belge à l'affiche du "Le Grand bain" en 2018 et de "Police" en 2020, je suis…
 culture_g_score: 76
 culture_g_justification: "Actrice francophone très présente dans le cinéma contemporain, avec des liens exploitables vers Sciamma, Verhoeven, Triet et plusieurs succès récents."
+revue_claude: 2026-11-24
 ---
 ![Image de Virginie Efira](https://upload.wikimedia.org/wikipedia/commons/8/82/Virginie_Efira_Portrait_2023_%281%29.jpg)
 

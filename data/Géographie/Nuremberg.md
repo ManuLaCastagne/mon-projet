@@ -23,6 +23,7 @@ indice_6 :
   - Tribunal de Nuremberg
 culture_g_score: 80
 culture_g_justification: "Ville très rentable grâce aux procès nazis, au rôle du parti nazi, à l'histoire allemande et à son patrimoine culturel."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Nuremberg.png]]
 

@@ -14,6 +14,7 @@ indice_5 :
   - Basella alba
 indice_6 : 
   - Plante grimpante
+revue_claude: 2026-12-03
 ---
 
 ![Image de Baselle](https://upload.wikimedia.org/wikipedia/commons/a/a8/Baselle_blanche_Vilmorin-Andrieux_1883.png)

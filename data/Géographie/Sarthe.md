@@ -24,6 +24,7 @@ indice_6 :
   - Château du Lude
 culture_g_score: 60
 culture_g_justification: "Département français identifiable par Le Mans et les 24 Heures, mais aux applications générales limitées."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Sarthe.png]]
 ###### Questions

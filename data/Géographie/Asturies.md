@@ -26,6 +26,7 @@ questions:
  - De quelle communauté autonome du nord de l'Géographie/Espagne, et dont le nom est associé au titre de prince Oviedo était-elle la capitale ?
 culture_g_score: 60
 culture_g_justification: "Région espagnole dotée d’une histoire et d’un patrimoine identifiables, mais moins incontournable que les grandes communautés espagnoles."
+revue_claude: 2026-11-25
 ---
 ![Image de Asturies](https://upload.wikimedia.org/wikipedia/commons/f/fa/General_Junta_of_the_Principality_of_Asturias_building%2C_Oviedo.jpg)
 

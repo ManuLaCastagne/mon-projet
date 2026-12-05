@@ -14,6 +14,7 @@ indice_5 :
   - Tribu Apocynaceae
 indice_6 : 
   - Sédatif
+revue_claude: 2026-12-03
 ---
 
 ![Image de Rauwolfia](https://upload.wikimedia.org/wikipedia/commons/5/5d/Starr_030628-0122_Rauvolfia_sandwicensis.jpg)

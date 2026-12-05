@@ -23,6 +23,7 @@ questions:
  - En 2005, année de son record du tour du monde à la voile en solitaire, quelle navigatrice a été anoblie par la reine Elizabeth II ?
 culture_g_score: 60
 culture_g_justification: "Navigatrice connue pour son record du tour du monde et sa fondation, offrant des angles sportifs et environnementaux sans être incontournable."
+revue_claude: 2026-12-02
 ---
 ![Image de Ellen MacArthur](https://upload.wikimedia.org/wikipedia/commons/7/7f/Ellen_McArthur%2C_2010_%28cropped%29.jpg)
 

@@ -22,6 +22,7 @@ questions:
  - Type de bateau opposé aux différentes catégories de multicoques.
 culture_g_score: 40
 culture_g_justification: "Notion technique de voile et de construction navale, surtout utile dans des questions spécialisées sur les courses nautiques."
+revue_claude: 2026-12-02
 ---
 ![Image de Monocoque](https://upload.wikimedia.org/wikipedia/commons/a/ac/Deperdussin-general-construction-monocoque-fuselage.jpg)
 

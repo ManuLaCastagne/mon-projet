@@ -14,6 +14,7 @@ indice_5 :
   - Mycologie
 indice_6 : 
   - Lactaire
+revue_claude: 2026-12-03
 ---
 
 ![Image de Russule](https://upload.wikimedia.org/wikipedia/commons/3/3a/Russula_%28Russulafamilie%29_24-10-2024._%28d.j.b%29.jpg)

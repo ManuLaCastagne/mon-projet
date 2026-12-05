@@ -25,6 +25,7 @@ indice_6 :
   - Jean Chalgrin
 culture_g_score: 97
 culture_g_justification: "L’Arc de Triomphe est un symbole parisien et napoléonien omniprésent dans les questions d’histoire, de monuments et de commémoration."
+revue_claude: 2026-12-03
 ---
 ![Image de Arc de Triomphe](https://upload.wikimedia.org/wikipedia/commons/c/c4/Arc_Triomphe.jpg)
 

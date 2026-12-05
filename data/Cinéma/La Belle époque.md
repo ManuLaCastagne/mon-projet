@@ -18,6 +18,7 @@ indice_5:
 indice_6:
 culture_g_score: 47
 culture_g_justification: "Film français contemporain connu pour son voyage temporel nostalgique, mais encore peu fréquent et d'importance générale modérée."
+revue_claude: 2026-11-24
 ---
 ![Image de La Belle époque]()
 

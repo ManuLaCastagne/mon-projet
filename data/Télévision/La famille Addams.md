@@ -20,6 +20,7 @@ indice_6 :
   - Cousin Machin
 culture_g_score: 80
 culture_g_justification: "Famille emblématique de la culture populaire, abordable par la télévision, la bande dessinée, le cinéma, les personnages et sa musique."
+revue_claude: 2026-12-05
 ---
 ![Image de La famille Addams](https://upload.wikimedia.org/wikipedia/commons/c/c4/Jane_Addams_-_Bain_News_Service.jpg)
 

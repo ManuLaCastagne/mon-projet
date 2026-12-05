@@ -20,6 +20,7 @@ indice_6 :
   - émissions en prime-time
 culture_g_score: 72
 culture_g_justification: "Grand classique des variétés françaises associé à Michel Drucker, fréquemment exploitable par la télévision, la musique et les célébrités."
+revue_claude: 2026-12-05
 ---
 ![Image de Champs-Élysées (émission)](https://upload.wikimedia.org/wikipedia/commons/f/f1/Louis_Vuitton_-_Paris.JPG)
 

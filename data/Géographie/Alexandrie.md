@@ -23,6 +23,7 @@ indice_6 :
   - Jardins du Palais Montaza
 culture_g_score: 80
 culture_g_justification: "Grande cité antique associée à Alexandre le Grand, au phare, à la bibliothèque et à l’histoire méditerranéenne, donc très rentable en quiz."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Alexandrie.png]]
 

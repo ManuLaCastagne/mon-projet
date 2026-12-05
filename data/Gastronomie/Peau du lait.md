@@ -4,6 +4,7 @@ tags:
   - Japon
 culture_g_score: 27
 culture_g_justification: "Préparation ou couche alimentaire originale mais spécialisée, rarement mobilisée comme connaissance généraliste."
+revue_claude: 2026-12-03
 ---
 ###### Questions 
 

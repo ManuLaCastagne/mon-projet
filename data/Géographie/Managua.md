@@ -24,6 +24,7 @@ indice_6 :
   - Volcan Masaya
 culture_g_score: 60
 culture_g_justification: "Capitale d’Amérique centrale utile pour le Nicaragua, le séisme de 1972, le lac Managua et l’histoire politique régionale."
+revue_claude: 2026-11-25
 ---
 ![Image de Managua](https://upload.wikimedia.org/wikipedia/commons/c/cf/Avenida_Bolivar_A_Chavez.jpg)
 

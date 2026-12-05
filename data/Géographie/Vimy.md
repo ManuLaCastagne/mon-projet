@@ -24,6 +24,7 @@ indice_6 :
   - Monument historique
 culture_g_score: 72
 culture_g_justification: "Lieu mémoriel important de la Première Guerre mondiale, particulièrement associé à l’histoire militaire et nationale canadienne."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Vimy.png]]
 

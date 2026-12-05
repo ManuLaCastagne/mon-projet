@@ -24,6 +24,7 @@ questions:
  - Livré aux Philistins à la suite de la trahison de Dalila, à qui j'avais révélé que ma force venait de ma chevelure, j'ai péri dans l'effondrement du temple de Dagon.
 culture_g_score: 84
 culture_g_justification: "Personnage biblique emblématique, associé à Dalila, à sa force et à plusieurs épisodes aisément réutilisables en quiz."
+revue_claude: 2026-11-25
 ---
 ![Image de Samson](https://upload.wikimedia.org/wikipedia/commons/8/8e/Samson.JPG)
 

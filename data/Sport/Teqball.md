@@ -22,6 +22,7 @@ questions:
  - Quel nom porte ce nouveau sport  à mi-chemin entre le foot et le ping-pong ?
 culture_g_score: 23
 culture_g_justification: "Discipline récente et originale, mais encore trop peu installée dans la culture générale et les quiz généralistes."
+revue_claude: 2026-12-02
 ---
 ![Image de Teqball](https://upload.wikimedia.org/wikipedia/commons/2/2c/Teqball_table.png)
 

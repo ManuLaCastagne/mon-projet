@@ -25,6 +25,7 @@ questions:
  - Quel peintre havrais a peint "La Baie des Anges" ?
 culture_g_score: 60
 culture_g_justification: "Raoul Dufy est un artiste français classique, utile pour les mouvements picturaux, les arts décoratifs et certaines expositions historiques."
+revue_claude: 2026-12-01
 ---
 ![Image de Raoul Dufy](https://upload.wikimedia.org/wikipedia/commons/3/3e/Raoul_Dufy%2C_portrait_photograph.jpg)
 

@@ -24,6 +24,7 @@ questions:
  - Dans quel film de Scorsese Di Caprio enquête dans un hôpital psychiatrique installé sur une île ?
 culture_g_score: 64
 culture_g_justification: "Film populaire de Scorsese avec DiCaprio, souvent reconnaissable grâce à son intrigue et son dénouement, mais pas un classique fondateur."
+revue_claude: 2026-12-03
 ---
 
 

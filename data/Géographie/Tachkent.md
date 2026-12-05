@@ -22,6 +22,7 @@ indice_6 :
   - grand centre économique et culturel
 culture_g_score: 60
 culture_g_justification: "Capitale d'Asie centrale classique, associée à la route de la soie, à l'Union soviétique et à la géographie de l'Ouzbékistan."
+revue_claude: 2026-11-25
 ---
 ![Image de Tachkent](https://upload.wikimedia.org/wikipedia/commons/3/33/Tashkent_skyline_2019.jpg)
 

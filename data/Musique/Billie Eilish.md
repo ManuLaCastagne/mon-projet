@@ -22,6 +22,7 @@ indice_6 :
   - When We All Fall Asleep
 culture_g_score: 80
 culture_g_justification: "Artiste contemporaine mondialement connue, rentable pour ses Grammy Awards, ses albums, James Bond et la pop actuelle."
+revue_claude: 2026-11-25
 ---
 ![Image de Billie Eilish](https://upload.wikimedia.org/wikipedia/commons/3/39/Billie_Eilish_at_Pukkelpop_Festival_-_18_AUGUST_2019_%2808%29_%28cropped%29.jpg)
 

@@ -17,6 +17,7 @@ questions:
  - Chez quel mammifère marin piscivore, voisin du phoque distingue-t-on les lions de mer des spécimens dits à fourrure ?
 culture_g_score: 64
 culture_g_justification: "Animal marin bien connu, exploitable en zoologie, comportement animal et culture populaire, sans être un marronnier majeur."
+revue_claude: 2026-12-02
 ---
 
 

@@ -25,6 +25,7 @@ questions:
  - Dans "Le Carnaval des animaux" de Camille Saint-Saëns, quel palmipède est évoqué par un solo de violoncelle ?
 culture_g_score: 80
 culture_g_justification: "Suite très identifiable de Saint-Saëns, mobilisable en musique classique, en évocation des animaux et dans l’histoire de la composition."
+revue_claude: 2026-12-04
 ---
 ![Image de Le Carnaval des animaux](https://upload.wikimedia.org/wikipedia/commons/7/7f/Camille_Saint-Sa%C3%ABns_-_The_Carnival_of_the_Animals.ogg)
 

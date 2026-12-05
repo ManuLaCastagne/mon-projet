@@ -22,6 +22,7 @@ questions:
  - Quel animateur, ayant fait ses débuts à la télévision en 1983 en présentant le jeu "Super défi", a ensuite animé "Ciel, mon mardi !"?
 culture_g_score: 76
 culture_g_justification: "Animateur emblématique des talk-shows français, régulièrement interrogé à travers ses émissions, ses formats et la télévision des années 1990."
+revue_claude: 2026-11-30
 ---
 ![Image de Christophe Dechavanne](https://upload.wikimedia.org/wikipedia/commons/1/19/Christophe_Dechavanne_Cannes.jpg)
 

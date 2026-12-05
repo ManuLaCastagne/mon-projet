@@ -22,6 +22,7 @@ questions:
  - En 1805, lors de quelle bataille navale la flotte...
 culture_g_score: 84
 culture_g_justification: "Bataille navale majeure de l’ère napoléonienne, associée à Nelson, à la suprématie britannique et à l’Arc de triomphe."
+revue_claude: 2026-12-01
 ---
 ![Image de Trafalgar](https://upload.wikimedia.org/wikipedia/commons/c/c7/Ichs.jpg)
 

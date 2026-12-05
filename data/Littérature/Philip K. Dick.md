@@ -27,6 +27,7 @@ questions:
  - En 1969, quel écrivain américain est l'auteur du roman "Ubik"?
 culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."
+revue_claude: 2026-11-25
 ---
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/a/ac/1961_Philipp_SCHWARTZ_%26_dr_WOLFE.png -->
 

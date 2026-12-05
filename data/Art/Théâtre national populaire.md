@@ -25,6 +25,7 @@ indice_6 :
   - théâtre accessible
 culture_g_score: 67
 culture_g_justification: "Institution théâtrale majeure de la décentralisation culturelle française, régulièrement liée à Jean Vilar, Avignon et l’histoire du théâtre public."
+revue_claude: 2026-11-23
 ---
 ![Image de Théâtre National Populaire](https://upload.wikimedia.org/wikipedia/commons/a/af/TNP_renove_2011.JPG)
 

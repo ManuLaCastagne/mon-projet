@@ -25,6 +25,7 @@ culture_g_score: 48
 culture_g_justification: "Bande originale importante dans la carrière d’Air et de Sofia Coppola, mais sujet précis assez spécialisé."
 questions_tv_archivees:
   - Quel groupe français a composé la BO du film "Air (groupe)" de Christian Cantamessa sorti en 2015 ?
+revue_claude: 2026-11-25
 ---
 ![Image de Virgin Suicides](https://upload.wikimedia.org/wikipedia/commons/f/f5/Jeffrey_Eugenides_2017.jpg)
 

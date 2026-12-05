@@ -23,6 +23,7 @@ indice_6 :
   - Vallée de la Vézère
 culture_g_score: 71
 culture_g_justification: "Région française très riche en histoire, préhistoire, gastronomie et patrimoine, mais moins fréquemment ciblée qu’une grande ville ou un pays."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Périgord.png]]
 

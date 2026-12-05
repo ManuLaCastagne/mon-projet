@@ -24,6 +24,7 @@ questions:
   - Quel désert du Chili a subi une sécheresse de 400 ans ?
 culture_g_score: 80
 culture_g_justification: Désert emblématique, l’Atacama revient pour son aridité extrême, le Chili, l’astronomie, la géologie et les analogies martiennes.
+revue_claude: 2026-12-03
 ---
 ![Image de Désert d'Atakama](https://upload.wikimedia.org/wikipedia/commons/2/2d/Actes_de_la_Socie%3Fte%3F_linne%3Fenne_de_Bordeaux._%28IA_mobot31753002145933%29.pdf)
 

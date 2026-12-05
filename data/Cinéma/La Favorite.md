@@ -16,6 +16,7 @@ indice_5:
 indice_6:
 culture_g_score: 60
 culture_g_justification: Film d'auteur bien récompensé, exploitable par le cinéma, les Oscars et l'histoire britannique, mais de notoriété intermédiaire.
+revue_claude: 2026-11-23
 ---
 ![Image de La Favorite](https://upload.wikimedia.org/wikipedia/commons/d/d3/Gilbert_Duprez_%26_Rosine_Stoltz_in_Donizetti%27s_La_Favorite.jpg)
 

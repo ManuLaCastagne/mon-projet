@@ -24,6 +24,7 @@ indice_6 :
   - Village d'artistes
 culture_g_score: 60
 culture_g_justification: "Village devenu une référence artistique grâce à l’École de Barbizon et à son lien avec la peinture paysagiste."
+revue_claude: 2026-11-25
 ---
 ![[Carte_Barbizon.png]]
 

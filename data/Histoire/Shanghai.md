@@ -22,6 +22,7 @@ questions:
  - Dans quelle ville portuaire de Chine, le Parti communiste chinois est-il fondé...
 culture_g_score: 72
 culture_g_justification: "Grande métropole chinoise associée à l’histoire coloniale, à la Révolution culturelle, à la diplomatie et à l’essor économique contemporain."
+revue_claude: 2026-12-01
 ---
 ![Image de Shanghai](https://upload.wikimedia.org/wikipedia/commons/d/df/Pudong_Shanghai_November_2017_panorama.jpg)
 

@@ -27,6 +27,7 @@ culture_g_score: 44
 culture_g_justification: "Ville balnéaire californienne connue par les célébrités et la culture populaire, mais son intérêt géographique et historique reste limité."
 questions_tv_archivees:
   - Sur quelle plage californienne, associée à une série télé avec Cinéma/Pamela Anderson, avec le maillot rouge, le surf moderne s'est-il développé dans les années 50?
+revue_claude: 2026-11-25
 ---
 ![Image de Malibu](https://upload.wikimedia.org/wikipedia/commons/3/39/Malibu%2C_Western_Malibu%2C_%28Californie%29.jpeg)
 

@@ -23,6 +23,7 @@ indice_6:
   - influence surréaliste
 culture_g_score: 27
 culture_g_justification: "Claude Lalanne reste une artiste de niche, principalement interrogée à travers quelques sculptures et sa collaboration avec les Lalanne."
+revue_claude: 2026-12-01
 ---
 ![Image de Claude Lalanne](https://upload.wikimedia.org/wikipedia/commons/4/47/Claude_Lalanne_La_Pomme_de_Guillaume_Tell.jpg)
 

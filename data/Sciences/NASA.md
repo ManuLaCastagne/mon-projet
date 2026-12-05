@@ -20,6 +20,7 @@ indice_6:
 culture_g_score: 88
 culture_g_justification: "L'agence spatiale américaine est au cœur des questions sur la conquête spatiale, la Lune et l'astronomie."
 creation: cm023
+revue_claude: 2026-11-24
 ---
 ![Image de NASA](https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg)
 

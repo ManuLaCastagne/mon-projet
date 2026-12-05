@@ -1,6 +1,7 @@
 ---
 culture_g_score: 87
 culture_g_justification: "Œuvre majeure de Nietzsche, elle ouvre sur la philosophie, la musique, Kubrick et plusieurs concepts devenus classiques."
+revue_claude: 2026-12-04
 ---
 
 ###### Questions

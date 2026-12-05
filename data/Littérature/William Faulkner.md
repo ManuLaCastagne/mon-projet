@@ -24,6 +24,7 @@ questions:
  - '"Ne vous souciez pas d''être meilleur que vos contemporains ou vos prédécesseurs. Essayez d''être meilleur que vous-même." A quel écrivain américain du XXe siècle, originaire du Sud des Etats-Unis...'
 culture_g_score: 72
 culture_g_justification: "Grand romancier américain et prix Nobel, utile pour plusieurs questions sur le Sud des États-Unis et la littérature moderniste."
+revue_claude: 2026-11-30
 ---
 ![Image de William Faulkner](https://upload.wikimedia.org/wikipedia/commons/6/6d/Carl_Van_Vechten_-_William_Faulkner.jpg)
 

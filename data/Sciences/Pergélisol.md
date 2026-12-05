@@ -22,6 +22,7 @@ questions:
  - Comment appelle-t-on le sous-sol des régions froides ?
 culture_g_score: 65
 culture_g_justification: "Notion importante du changement climatique, mobilisable en géographie, climatologie, environnement et cycle du carbone."
+revue_claude: 2026-12-03
 ---
 
 ![Image de Pergélisol](https://upload.wikimedia.org/wikipedia/commons/6/6f/Permafrost_in_Herschel_Island_006.jpg)

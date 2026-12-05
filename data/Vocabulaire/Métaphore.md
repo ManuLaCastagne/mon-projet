@@ -21,6 +21,7 @@ indice_6:
   - double sens
 questions:
   - Procédé linguistique dont le nom figure dans le titre d'un essai de Paul Ricoeur publié en 1975, je consiste à employer un mot concret pour exprimer une notion abstraite...
+revue_claude: 2026-12-03
 ---
 
 

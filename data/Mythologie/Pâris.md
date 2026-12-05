@@ -21,6 +21,7 @@ questions:
  - Dans la [[mythologie grecque]], qu'un héros troyen remet la pomme d'or...
 culture_g_score: 80
 culture_g_justification: "Pâris est une figure centrale de la guerre de Troie, exploitable via son jugement, Hélène, Priam, les dieux et la littérature homérique."
+revue_claude: 2026-12-02
 ---
 ![Image de Pâris](https://upload.wikimedia.org/wikipedia/commons/6/6f/Plan_de_Paris_en_1657.JPG)
 

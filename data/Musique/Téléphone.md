@@ -20,6 +20,7 @@ indice_6 :
   - Cendrillon
 culture_g_score: 84
 culture_g_justification: "Groupe fondateur du rock français, associé à de nombreux tubes, membres et repères culturels régulièrement interrogés."
+revue_claude: 2026-11-25
 ---
 ![Image de Téléphone](https://upload.wikimedia.org/wikipedia/commons/5/58/Northern_Electric_N415H_02.jpg)
 

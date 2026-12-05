@@ -24,6 +24,7 @@ questions:
  - Sortant en 2019 l'album "Citadelle" évoquant mon père le chanteur Jacques, disparu...
 culture_g_score: 47
 culture_g_justification: "Artiste française contemporaine identifiable par sa filiation, ses albums et quelques rôles, mais encore secondaire en culture générale."
+revue_claude: 2026-11-25
 ---
 ![Image de Izia Higelin](https://upload.wikimedia.org/wikipedia/commons/d/d8/Izia_Higelin_2013.jpg)
 

@@ -24,6 +24,7 @@ questions:
  - Quelle technique, appelé "slapping" est  associée à ce musicien ?
 culture_g_score: 44
 culture_g_justification: "Bassiste funk influent, mais principalement pertinent pour des questions spécialisées sur le funk, le slap et Sly and the Family Stone."
+revue_claude: 2026-12-04
 ---
 ![Image de Larry Graham](https://upload.wikimedia.org/wikipedia/commons/2/25/Larry_Graham.jpg)
 

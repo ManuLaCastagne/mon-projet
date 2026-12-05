@@ -23,6 +23,7 @@ indice_6 :
   - inauguration en 2010
 culture_g_score: 77
 culture_g_justification: "Gratte-ciel emblématique de Dubaï, très fréquent dans les questions sur les records, l’architecture et les Émirats arabes unis."
+revue_claude: 2026-12-02
 ---
 ![Image de Burj Khalifa](https://upload.wikimedia.org/wikipedia/commons/e/e0/Burj_dubai_3.11.08.jpg)
 

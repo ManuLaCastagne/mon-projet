@@ -14,6 +14,7 @@ indice_5 :
   - Ressemble à la moutarde
 indice_6 : 
   - Rocaille
+revue_claude: 2026-12-03
 ---
 
 ![Image de Alysse](https://upload.wikimedia.org/wikipedia/commons/6/6e/Aconit42_net.jpg)

@@ -23,6 +23,7 @@ indice_6:
   - je t'aime
 culture_g_score: 72
 culture_g_justification: "Réalisateur majeur de la modernité cinématographique, associé à plusieurs œuvres classiques mais moins fréquent que les cinéastes les plus populaires."
+revue_claude: 2026-11-24
 ---
 ![Image de Alain Resnais](https://upload.wikimedia.org/wikipedia/commons/9/90/Identite-AlainResnais-1959-Sacem.png)
 

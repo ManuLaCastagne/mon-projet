@@ -25,6 +25,7 @@ culture_g_score: 60
 culture_g_justification: "Artiste francophone très populaire, utile pour l’Eurovision, la variété et quelques succès internationaux, sans portée historique majeure."
 questions_tv_archivees:
   - En 1997, quelle chanteuse d'origine belge, qui a eu 50 ans l'année dernière, a été révélée en France grâce au tube "Je t'aime (Lara Fabian)"?
+revue_claude: 2026-11-25
 ---
 ![Image de Lara Fabian](https://upload.wikimedia.org/wikipedia/commons/9/95/Lara_Fabian.png)
 

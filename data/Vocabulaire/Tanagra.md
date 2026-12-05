@@ -14,6 +14,7 @@ indice_5 :
   - Musée du Louvre
 indice_6 : 
   - Tanagra, Grèce
+revue_claude: 2026-12-03
 ---
 
 ![Image de Tanagra](https://upload.wikimedia.org/wikipedia/commons/f/f9/G%C3%A9rome_Tanagra_1890.jpg)

@@ -23,6 +23,7 @@ indice_6 :
   - Parc naturel régional des Causses du Quercy
 culture_g_score: 40
 culture_g_justification: "Département surtout rentable pour Rocamadour, le gouffre de Padirac, Cahors et le patrimoine lotois, avec une fréquence quiz modeste."
+revue_claude: 2026-12-04
 ---
 ![[Carte_Lot (département).png]]
 
