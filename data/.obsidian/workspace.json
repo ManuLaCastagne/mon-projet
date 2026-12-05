@@ -184,9 +184,21 @@
               "icon": "lucide-file",
               "title": "Hristo Stoichkov"
             }
+          },
+          {
+            "id": "8e45362b05370eb6",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notes de version 1.15.1"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -339,10 +351,10 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "bases:Créer une nouvelle base": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
@@ -350,7 +362,7 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "31fedab33136307e",
+  "active": "8e45362b05370eb6",
   "lastOpenFiles": [
     "Cinéma/Des gens comme les autres.md",
     "Sport/Nadia Comaneci.md",
