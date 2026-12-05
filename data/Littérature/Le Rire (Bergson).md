@@ -29,11 +29,9 @@ culture_g_justification: "Essai classique de Bergson sur le comique, utile en ph
 
 ###### Questions
 
-Dans quel essai publié en 1900 [[Henri Bergson]] explore-t-il la fonction sociale du comique en analysant le rire en tant que phénomène collectif ?
+Quel essai paru en 1900 a pour sous-titre « essai sur la signification du comique » ?
 
-Quel ouvrage de [[Henri Bergson]], centré sur les mécanismes du rire et les raisons pour lesquelles certaines situations nous font rire, a influencé la compréhension du comique au début du XXe siècle ?
-
-Quel livre écrit par le philosophe [[Henri Bergson]] en 1900 s'intéresse à l'humour et se demande pourquoi nous rions face à certaines actions ou expressions comiques ?
+Quel ouvrage paru en 1900 voit dans le comique « du mécanique plaqué sur du vivant » ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Cet ouvrage est une analyse remarquable qui considère le rire comme un phénom�
 Fait étonnant, bien que [[Le Rire]] de [[Bergson]] ne soit pas aussi volumineux que ses autres écrits, il a exercé une influence considérable sur les études culturelles et humoristiques ultérieures, devenant un texte de référence dans ces domaines malgré sa relative concision. 
 
 Pour la petite anecdote, [[Le Rire]] a même été un sujet d'étude à l'épreuve écrite du baccalauréat français en 2009 et 2010, montrant ainsi sa pertinence académique durable plus d'un siècle après sa première publication.
+
+###### Archives questions
+
+Dans quel essai publié en 1900 [[Henri Bergson]] explore-t-il la fonction sociale du comique en analysant le rire en tant que phénomène collectif ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage de [[Henri Bergson]], centré sur les mécanismes du rire et les raisons pour lesquelles certaines situations nous font rire, a influencé la compréhension du comique au début du XXe siècle ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel livre écrit par le philosophe [[Henri Bergson]] en 1900 s'intéresse à l'humour et se demande pourquoi nous rions face à certaines actions ou expressions comiques ? <!-- cm003 remplacée 2026-11-23 -->

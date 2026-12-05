@@ -29,11 +29,9 @@ culture_g_justification: "Recueil fondateur de Verlaine utile pour le symbolisme
 
 ###### Questions
 
-Quelle œuvre, publiée en 1866, marque le début de la carrière littéraire de [[Paul Verlaine]], faisant partie du mouvement symboliste ?
+Quel recueil de [[Paul Verlaine]], paru en 1866, contient « Mon rêve familier » et « Chanson d'automne » ?
 
-Quel recueil de [[Paul Verlaine]], paru en 1866, inclut des poèmes comme "Mon rêve familier" et "Chanson d'automne," et initie sa collaboration avec le groupe des [[Parnassiens]] ?
-
-Quel ensemble de poèmes, sorti en 1866, est considéré comme le premier recueil de [[Paul Verlaine]] et a contribué à forger la réputation du poète au sein de la littérature française ?
+Quel premier recueil de [[Paul Verlaine]] a été publié à compte d'auteur chez [[Alphonse Lemerre]] en 1866 ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Peu de gens savent que ce recueil a été publié alors que Verlaine avait seule
 Un fait surprenant est que les *Poèmes saturniens* incluent des éléments autobiographiques où Verlaine s'inspire de ses propres expériences d'amour et de mélancolie, explorant des thèmes profondément personnels et souvent douloureux. 
 
 Il est intéressant de noter que le recueil n'a initialement pas rencontré un large succès commercial, mais il est aujourd'hui considéré, malgré son accueil initial modeste, comme une œuvre majeure, ayant inspiré de nombreux poètes de son époque et des générations futures.
+
+###### Archives questions
+
+Quel recueil de [[Paul Verlaine]], paru en 1866, inclut des poèmes comme "Mon rêve familier" et "Chanson d'automne," et initie sa collaboration avec le groupe des [[Parnassiens]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ensemble de poèmes, sorti en 1866, est considéré comme le premier recueil de [[Paul Verlaine]] et a contribué à forger la réputation du poète au sein de la littérature française ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre, publiée en 1866, marque le début de la carrière littéraire de [[Paul Verlaine]], faisant partie du mouvement symboliste ? <!-- cm003 archivée 2026-11-23 -->

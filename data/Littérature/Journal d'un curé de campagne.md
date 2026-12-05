@@ -33,7 +33,7 @@ Quel roman, écrit par [[Georges Bernanos]], relatant les défis spirituels d'un
 
 Quel ouvrage, adapté au cinéma par [[Robert Bresson]] en 1951, raconte l'histoire d'un prêtre malade dans une paroisse rurale ?
 
-Dans quel livre, ayant reçu le [[Grand Prix du roman de l'Académie française]] en 1936, un curé de campagne rédige-t-il un journal intime ?
+Quel roman, publié chez [[Plon]] en 1936, figure en 1950 dans la liste du grand prix des Meilleurs romans du demi-siècle ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ L'œuvre se déploie principalement dans le village fictif d'[[Ambricourt]], où
 Un fait peu connu est que le roman a remporté le prestigieux [[Grand Prix du roman de l'Académie française]] la même année que sa publication, ce qui en fait un succès critique majeur. 
 
 Ce roman a également été adapté au cinéma en 1951 par le réalisateur français [[Robert Bresson]], et il est célèbre pour sa fidélité à l'œuvre originale et son approbation par [[Bernanos]], qui est rarement accordée par les auteurs pour les adaptations de leurs romans.
+
+###### Archives questions
+
+Dans quel livre, ayant reçu le [[Grand Prix du roman de l'Académie française]] en 1936, un curé de campagne rédige-t-il un journal intime ? <!-- cm003 remplacée 2026-11-23 -->

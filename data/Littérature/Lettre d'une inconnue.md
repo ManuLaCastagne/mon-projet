@@ -29,11 +29,9 @@ culture_g_justification: "Nouvelle très connue de Zweig, régulièrement associ
 
 ###### Questions
 
-Dans quel roman de [[Stefan Zweig]], écrit en 1922, une femme écrit à un homme qui ne l'a jamais remarquée malgré sa dévotion secrète depuis leur premier regard échangé ? <!-- score: 3 -->
+Dans quelle nouvelle de [[Stefan Zweig]], publiée en 1922, une femme révèle-t-elle dans un long courrier à un homme la passion secrète qu'elle lui a vouée ?
 
-En 1922, dans quelle nouvelle de Stefan Zweig une femme révèle-t-elle à un homme via une lettre la passion qu'elle lui a toujours vouée ?
-
-Dans quelle œuvre littéraire de [[Stefan Zweig]] le protagoniste reçoit-il une lettre posthume révélant le dévouement silencieux et invisible d'une amoureuse inconnue durant des années ?
+Quelle nouvelle de [[Stefan Zweig]] a été adaptée au cinéma par [[Max Ophüls]] en 1948, avec [[Joan Fontaine]] ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Fait étonnant, en 2001, la nouvelle a été adaptée dans un format unique au t
 Stefan Zweig, l'un des écrivains autrichiens les plus traduits au monde dans la première moitié du XXe siècle, trouvait souvent son inspiration dans les tumultes émotionnels, ce qui se reflète dans cette œuvre où l'anonymat devient un symbole de dévouement et de sacrifice sentimental.  
 
 Cet opus a non seulement capté l'attention des lecteurs dès sa publication, mais il a également inspiré plusieurs adaptations cinématographiques, dont une célèbre version américaine en 1948 réalisée par [[Max Ophüls]], qui a permis au film de devenir un classique du cinéma romantique.
+
+###### Archives questions
+
+En 1922, dans quelle nouvelle de Stefan Zweig une femme révèle-t-elle à un homme via une lettre la passion qu'elle lui a toujours vouée ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre littéraire de [[Stefan Zweig]] le protagoniste reçoit-il une lettre posthume révélant le dévouement silencieux et invisible d'une amoureuse inconnue durant des années ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel roman de [[Stefan Zweig]], écrit en 1922, une femme écrit à un homme qui ne l'a jamais remarquée malgré sa dévotion secrète depuis leur premier regard échangé ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Personnage historique de la bande dessinée française
 
 ###### Questions
 
-Quel personnage fictif apparu pour la première fois en [[Mutinerie de Potemkine]] dans le magazine hebdomadaire "[[La Semaine de Suzette]]" est considéré comme l'une des premières héroïnes de bande dessinée française et est souvent décrit comme la première bédétiste ? <!-- score: 4 -->
+Quelle domestique bretonne, créée par le dessinateur [[Joseph Pinchon]], apparaît pour la première fois en 1905 dans « [[La Semaine de Suzette]] » ?
 
 Quel est le nom de la célèbre nourrice bretonne, qui apparaît pour la première fois sous le trait de crayon de [[Joseph Pinchon]] et les textes de [[Caumery]] (pseudonyme de [[Maurice Languereau]]) au début du XXe siècle ?
 
-Quel personnage de bande dessinée, créé avant [[Tintin]] et [[Astérix]], est un symbole de la culture française et a été adopté comme mascotte par certaines campagnes de produits bretons ?
+Quelle domestique de la marquise de Grand-Air devient la nourrice de la petite Loulotte ?
 
 ###### Description
 
@@ -44,3 +44,9 @@ Créée par [[Jacqueline Rivière]] et illustrée par [[Joseph Pinchon]], elle e
 Fait étonnant, [[Bécassine]] a détenu le record du personnage de bande dessinée le plus publié dans le magazine [[La Semaine de Suzette]], cumulant plus de 50 albums jusqu'en 1950. 
 
 Un détail peu connu est que le costume traditionnel de [[Bécassine]], sans bouche visible, était une simple contrainte technique due au manque de temps de l'illustrateur pour dessiner des expressions faciales détaillées.
+
+###### Archives questions
+
+Quel personnage fictif apparu pour la première fois en [[Mutinerie de Potemkine]] dans le magazine hebdomadaire "[[La Semaine de Suzette]]" est considéré comme l'une des premières héroïnes de bande dessinée française et est souvent décrit comme la première bédétiste ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de bande dessinée, créé avant [[Tintin]] et [[Astérix]], est un symbole de la culture française et a été adopté comme mascotte par certaines campagnes de produits bretons ? <!-- cm003 remplacée 2026-11-23 -->

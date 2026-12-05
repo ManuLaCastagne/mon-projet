@@ -31,9 +31,7 @@ culture_g_justification: "Auteur d’un livre très connu sur les plaisirs quoti
 
 Quel auteur a écrit le livre « [[La Première Gorgée de bière et autres plaisirs minuscules]] » publié en 1997 ?
 
-Quel écrivain français, né en 1950 à [[Auvers-sur-Oise]], est connu pour ses descriptions poétiques de petits moments de la vie quotidienne ?
-
-Quel romancier contemporain est le père de l'auteur à succès [[Vincent Delerm]], célèbre chanteur et compositeur français ?
+Quel écrivain, né en 1950 à [[Auvers-sur-Oise]], a connu un immense succès avec un recueil de textes courts sur des plaisirs minuscules ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Son ouvrage le plus célèbre, [[La Première gorgée de bière et autres plaisi
 Un fait étonnant le concernant est qu’il est devenu, en 2007, le premier écrivain à initier une lecture publique en pleine lumière solaire lors du festival des Correspondances de [[Manosque]], une décision novatrice à contre-courant des traditionnelles lectures nocturnes. 
 
 Au-delà de son succès littéraire, [[Philippe Delerm]] est aussi passionné par l'athlétisme, un sport où son fils, [[Vincent Delerm]], bien qu'étant davantage connu comme chanteur, a excellé en javelot durant ses jeunes années.
+
+###### Archives questions
+
+Quel romancier contemporain est le père de l'auteur à succès [[Vincent Delerm]], célèbre chanteur et compositeur français ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel écrivain français, né en 1950 à [[Auvers-sur-Oise]], est connu pour ses descriptions poétiques de petits moments de la vie quotidienne ? <!-- cm003 remplacée 2026-11-23 -->

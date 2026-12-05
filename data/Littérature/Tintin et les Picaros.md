@@ -30,11 +30,11 @@ culture_g_justification: "Album connu de Tintin, mais moins central que les épi
 
 ###### Questions
 
-Dans quel album de [[Tintin]], publié en 1976, [[Hergé]] fait-il intervenir [[Bianca Castafiore]] dans un rôle perturbateur au milieu d’une révolution en [[Amérique du Sud]] ?
+Quel album d'[[Hergé]], paru en 1976, ramène son héros au [[San Theodoros]] pour libérer [[Bianca Castafiore]] ?
 
-Quel est le dernier album des [[Aventures de Tintin]] qui évoque la politique sud-américaine et introduit de nouveaux éléments amusants comme l'ivresse des [[Dupont et Dupond]] provoquée par des fléchettes empoisonnées ? <!-- score: 7 -->
+Quel est le vingt-troisième et dernier album achevé de la série d'[[Hergé]] ?
 
-Dans quel album publié après le retour de [[Tintin]] au [[Petit Vingtième]], les [[Picaros]] jouent-ils un rôle central dans une intrigue se déroulant en [[San Theodoros]] ?
+Quel album d'[[Hergé]], pré-publié de 1975 à 1976, voit le général [[Alcazar]] mener sa révolution contre le général [[Tapioca]] ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ L'intrigue se déroule principalement dans le pays fictif de [[San Theodoros]], 
 Un fait étonnant à propos de cet album est que c'est le seul de la série où [[Hergé]] introduit un élément vestimentaire inhabituel pour [[Tintin]] : il troque son célèbre pantalon de golf pour un jean, ce qui marque une évolution notable dans son apparence. 
 
 Un fait de record intéressant est que lorsque l'album est sorti en 1976, il a été l'un des albums les plus attendus avec près d'un million d'exemplaires vendus en une seule journée, ce qui témoigne de la popularité durable des aventures de [[Tintin]].
+
+###### Archives questions
+
+Dans quel album de [[Tintin]], publié en 1976, [[Hergé]] fait-il intervenir [[Bianca Castafiore]] dans un rôle perturbateur au milieu d’une révolution en [[Amérique du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le dernier album des [[Aventures de Tintin]] qui évoque la politique sud-américaine et introduit de nouveaux éléments amusants comme l'ivresse des [[Dupont et Dupond]] provoquée par des fléchettes empoisonnées ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel album publié après le retour de [[Tintin]] au [[Petit Vingtième]], les [[Picaros]] jouent-ils un rôle central dans une intrigue se déroulant en [[San Theodoros]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -33,7 +33,7 @@ A la fin de quelle pièce d'Alfred de Musset Octave dit-il : "je ne vous aime pa
 
 Quelle pièce de [[Alfred de Musset]], écrite en 1833, met en scène un amour tragique où le personnage de Cœlio est amoureux d'une femme mariée, et sollicite l'aide de son ami Octave ?
 
-Dans quelle œuvre de 1833, signée par [[Alfred de Musset]], peut-on voir un triangle amoureux complexe impliquant Cœlio, Marianne, et Claudio ?
+Quelle pièce d'[[Alfred de Musset]], parue en 1833 dans la « [[Revue des Deux Mondes]] », a été créée à la [[Comédie-Française]] en 1851 ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ Située dans le contexte de la [[Renaissance italienne]], l’intrigue se dérou
 Fait étonnant : la pièce a été adaptée en opéra par [[Henri Sauguet]] en 1954, ce qui est unique puisque Musset est généralement plus associé au théâtre qu'à l'opéra. 
 
 Malgré sa publication au début du XIXe siècle, [[Les Caprices de Marianne]] continue de susciter l'intérêt en raison de sa modernité et du traitement intemporel des relations humaines.
+
+###### Archives questions
+
+Dans quelle œuvre de 1833, signée par [[Alfred de Musset]], peut-on voir un triangle amoureux complexe impliquant Cœlio, Marianne, et Claudio ? <!-- cm003 remplacée 2026-11-23 -->

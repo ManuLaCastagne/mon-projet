@@ -31,11 +31,9 @@ En 1965, à quel écrivain doit-on le roman "[[La Rate au court bouillon]]", pub
 
 A quel écrivain, né en 1921, doit-on de nombreux romans noirs dont "La Tombola des voyous" mettant en scène le commissaire San-Antonio?
 
-Quel auteur français, également connu pour avoir utilisé le pseudonyme [[San-Antonio]], ont signé plus de 175 romans dans la série portant le même nom et est reconnu pour son style inimitable de 1949 à 2001?
+Quel écrivain a raconté, entre 1949 et 2000, 175 aventures du commissaire [[San-Antonio]], souvent aidé de son adjoint [[Bérurier]] ?
 
-Qui est l'écrivain dont le véritable nom est [[Frédéric Charles Antoine Dard]], né le 29 juin 1921 à [[Bourgoin-Jallieu]], et qui a vendu plus de 200 millions de livres de son vivant?
-
-Quel auteur, également connu pour ses talents de dramaturge et scénariste, a remporté le [[Prix du Quai des Orfèvres]] en 1957 avec son roman [[Le Bourreau pleure]]?
+Quel écrivain, né le 29 juin 1921 à [[Bourgoin-Jallieu]], est mort en 2000 à Bonnefontaine, en Suisse ?
 
 ###### Description
 
@@ -46,3 +44,11 @@ Au cours de sa carrière, [[Dard]] a écrit environ 300 livres, montrant une inc
 Un fait peu connu est que [[Frédéric Dard]] a aussi utilisé plus d'une vingtaine de pseudonymes pour signer certains de ses écrits, notamment pour diversifier son style et ses genres littéraires.
 
 L'année 1949 est notamment marquante dans sa carrière, car c'est alors qu'il publie le premier roman de la série [[San-Antonio]], intitulé "Réglez-lui son compte !", amorçant une saga qui connaîtra un succès phénoménal.
+
+###### Archives questions
+
+Qui est l'écrivain dont le véritable nom est [[Frédéric Charles Antoine Dard]], né le 29 juin 1921 à [[Bourgoin-Jallieu]], et qui a vendu plus de 200 millions de livres de son vivant? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur français, également connu pour avoir utilisé le pseudonyme [[San-Antonio]], ont signé plus de 175 romans dans la série portant le même nom et est reconnu pour son style inimitable de 1949 à 2001? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, également connu pour ses talents de dramaturge et scénariste, a remporté le [[Prix du Quai des Orfèvres]] en 1957 avec son roman [[Le Bourreau pleure]]? <!-- cm003 archivée 2026-11-23 -->
