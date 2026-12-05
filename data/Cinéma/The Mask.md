@@ -25,8 +25,7 @@ questions:
 culture_g_score: 73
 culture_g_justification: "Comédie emblématique des années 1990, rentable grâce à Jim Carrey, Cameron Diaz, Dark Horse et ses effets visuels."
 ---
-![Image de The Mask](https://upload.wikimedia.org/wikipedia/commons/6/60/Apy%C3%A3wa_%28Tapirape%29_Mask_MHNT.ETH.AC.1732.jpg)
-
+![[Pasted image 20261205183147.png]]
 ###### Questions
 
 Quel film de 1994 a révélé l'acteur [[Jim Carrey]] au grand public grâce à son rôle d'un employé de banque timide transformé en un personnage excentrique par un masque magique ? 

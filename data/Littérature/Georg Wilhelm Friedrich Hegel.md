@@ -41,6 +41,6 @@ Qui a publié en 1807 l'ouvrage intitulé "[[Phänomenologie des Geistes]]" qui 
 
 Il a enseigné dans plusieurs villes allemandes, dont [[Iéna]], [[Heidelberg]] et [[Berlin]], contribuant à faire de cette dernière un centre intellectuel majeur de l’époque. 
 
-Fait étonnant, peu connu, d’ailleurs : en 1841, onze ans après sa mort, c'est chez son disciple [[Ludwig Feuerbach]] que l'on découvre deux essais posthumes de [[Hegel]] qui révèlent son intérêt pour les mathématiques, domaine auquel il n'avait pourtant que peu contribué publiquement. 
+Fait étonnant, peu connu, d’ailleurs : en 1841, onze ans après sa mort, c'est chez son disciple [[Ludwig Feuerbach]] que l'on découvre deux essais posthumes de [[Georg Wilhelm Friedrich Hegel]] qui révèlent son intérêt pour les mathématiques, domaine auquel il n'avait pourtant que peu contribué publiquement. 
 
 Parmi ses œuvres majeures, "La Phénoménologie de l'Esprit", publiée en 1807, pose les bases du concept de l'Esprit Absolu, qui influencera durablement des penseurs comme [[Karl Marx]] et [[Friedrich Engels]].

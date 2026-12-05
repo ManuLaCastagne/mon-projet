@@ -28,7 +28,7 @@ Quel est le concept proposé par [[Karl Marx]] dans son essai Critique de la phi
 
 ###### Description
 
-L'expression "La religion est l'opium du peuple" a été popularisée par le philosophe allemand [[Karl Marx]] en 1844 dans son ouvrage "Critique de la philosophie du droit de [[Hegel]]." 
+L'expression "La religion est l'opium du peuple" a été popularisée par le philosophe allemand [[Karl Marx]] en 1844 dans son ouvrage "Critique de la philosophie du droit de [[Georg Wilhelm Friedrich Hegel]]." 
 
 Elle illustre la perception de [[Marx]] selon laquelle la religion agit comme un sédatif social, aidant à apaiser les souffrances des opprimés en leur promettant une récompense dans l'au-delà. 
 
