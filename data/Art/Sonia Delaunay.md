@@ -30,11 +30,11 @@ culture_g_justification: "Sonia Delaunay offre des liens rentables avec l’abst
 
 ###### Questions
 
-Quel artiste a été la première femme à avoir reçu une exposition rétrospective complète de son œuvre au [[Musée du Louvre]] en 1964 ?
+Quelle artiste a été, en 1964, la première femme exposée de son vivant au [[Musée du Louvre|Louvre]] ?
 
-Qui a collaboré avec le chorégraphe [[Serge Diaghilev]] et le Ballets russes pour concevoir les costumes et décors du ballet "Cléopâtre" en 1918 ?
+Quelle artiste a conçu en 1918 les costumes du ballet « Cléopâtre » pour les Ballets russes de [[Serge de Diaghilev]] ?
 
-Quelle artiste a cofondé le mouvement artistico-culturel appelé [[Orphisme]], mettant l'accent sur les interactions dynamiques de la couleur et de la forme, aux côtés de son mari [[Robert Delaunay]] au début du [[20e siècle]] ?
+Quelle artiste, née en 1885 dans l'Empire russe, a cofondé l'[[orphisme]] avec son mari Robert ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ En 1910, elle épouse le peintre [[Robert Delaunay]], avec qui elle fonde le mou
 Fait étonnant, elle est la première femme à recevoir une exposition rétrospective de son vivant au [[Musée du Louvre]] en 1964, ce qui était alors un véritable exploit pour une artiste féminine. 
 
 [[Sonia Delaunay]] est également connue pour avoir appliqué ses théories de couleur à la mode et au design textile, influençant ainsi des domaines bien au-delà de la peinture traditionnelle.
+
+###### Archives questions
+
+Quelle artiste a cofondé le mouvement artistico-culturel appelé [[Orphisme]], mettant l'accent sur les interactions dynamiques de la couleur et de la forme, aux côtés de son mari [[Robert Delaunay]] au début du [[20e siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a été la première femme à avoir reçu une exposition rétrospective complète de son œuvre au [[Musée du Louvre]] en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a collaboré avec le chorégraphe [[Serge Diaghilev]] et le Ballets russes pour concevoir les costumes et décors du ballet "Cléopâtre" en 1918 ? <!-- cm003 remplacée 2026-11-23 -->

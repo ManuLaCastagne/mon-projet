@@ -27,9 +27,9 @@ culture_g_justification: "Série adolescente culte en France, associée à l'Aus
 
 ###### Questions
 
-Dans quelle série australienne des années [[1990]] retrouve-t-on les aventures d'adolescents fréquentant le lycée [[Hartley High]] ? <!-- score: 3 -->
+Quelle série australienne de 210 épisodes est adaptée du film « The Heartbreak Kid » ?
 
-Quel programme télévisé culte diffusé pour la première fois en [[1994]] en [[France]] a marqué les téléspectateurs avec ses intrigues adolescentes ?
+Quelle série australienne pour adolescents a été diffusée en France sur [[France 2]] à partir de février 1995 ?
 
 Quelle série a connu un reboot en [[2022]], renouant avec l'esprit de l'original tout en actualisant les problèmes modernes des jeunes ?
 
@@ -42,3 +42,9 @@ La série se déroule dans un lycée fictif de [[Sydney]] et se concentre sur le
 Un fait étonnant peu connu est que [[Hartley, coeurs à vif]] a la particularité d'avoir accueilli dans ses premiers épisodes un jeune [[Heath Ledger]], acteur qui deviendra par la suite mondialement célèbre pour son rôle dans [[Le Chevalier Noir]].
 
 La série a été produite sur sept saisons et s'est terminée en 1999, laissant une empreinte durable sur toute une génération de téléspectateurs.
+
+###### Archives questions
+
+Dans quelle série australienne des années [[1990]] retrouve-t-on les aventures d'adolescents fréquentant le lycée [[Hartley High]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé culte diffusé pour la première fois en [[1994]] en [[France]] a marqué les téléspectateurs avec ses intrigues adolescentes ? <!-- cm003 remplacée 2026-11-23 -->

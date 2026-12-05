@@ -27,9 +27,9 @@ culture_g_justification: "Animateur central de la télévision française, assoc
 
 ###### Questions
 
-Quel animateur emblématique de la télévision française a lancé l'émission [[L'École des fans]] en [[1977]] ?
+Quel animateur a créé « [[L'École des fans]] », où de jeunes enfants chantent devant leur idole ?
 
-Quel présentateur a été reconnu pour avoir animé le programme dominical [[Dimanche Martin]] de [[1980]] à [[1998]] ?
+Quel animateur, né le 22 juin 1933 à Lyon et mort en 2007 à [[Biarritz]], avait débuté au théâtre en 1949 ?
 
 Quel célèbre homme de télévision a co-créé le concept de l'émission [[Le Petit Rapporteur]] en [[1975]] ?
 
@@ -42,3 +42,9 @@ Né le 22 juin 1933 à [[Lyon]], il a débuté sa carrière dans les années 195
 Un fait étonnant à propos de [[Jacques Martin]] est qu'il a été licencié de la station radio [[Europe 1]] en 1979, à cause d'un fou rire ininterrompu de plusieurs minutes à l'antenne, prouvant son humour infaillible mais aussi les aléas du direct. 
 
 Il est également connu pour avoir lancé la carrière de nombreux artistes, dont [[Laurent Ruquier]] et [[Stéphane Collaro]], qui ont par la suite perpétué son esprit novateur à la télévision française.
+
+###### Archives questions
+
+Quel présentateur a été reconnu pour avoir animé le programme dominical [[Dimanche Martin]] de [[1980]] à [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animateur emblématique de la télévision française a lancé l'émission [[L'École des fans]] en [[1977]] ? <!-- cm003 remplacée 2026-11-23 -->

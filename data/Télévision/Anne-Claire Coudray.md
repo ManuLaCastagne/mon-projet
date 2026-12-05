@@ -26,10 +26,14 @@ culture_g_justification: "Présentatrice connue du JT de TF1, mais correspondant
 
 ###### Questions
 
-Qui a succédé à [[Claire Chazal]] en 2015 ?
+Quelle journaliste, née à Rennes en 1977, présente le journal de 20 heures de [[TF1]] le week-end depuis 2015 ?
 
 ###### Description
 
 [[Anne-Claire Coudray]], née le 1er février 1977 à [[Rennes]], est une journaliste et présentatrice renommée de la télévision française, connue surtout pour ses éditions du journal télévisé sur [[TF1]]. 
 
 Elle a rejoint la prestigieuse chaîne en 2000, mais c'est en 2015 qu'elle a été choisie pour succéder à [[Claire Chazal]] à la présentation des journaux du week-end. 
+
+###### Archives questions
+
+Qui a succédé à [[Claire Chazal]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -31,9 +31,7 @@ culture_g_justification: "Écrivaine reconnue dans le paysage littéraire franç
 
 Quel auteur a remporté le [[Prix Médicis]] en 2004 pour le roman "[[La Reine du silence]]" ?
 
-Quelle écrivaine française, fille de [[Roger Nimier]], a fait ses débuts littéraires remarqués avec "[[Sirène]]" publié en 1985 ?
-
-Quel membre de l'[[Académie Goncourt]] depuis 2019 est également connu pour ses collaborations avec le monde du spectacle vivant, notamment pour l'écriture de pièces de théâtre et de chansons ?
+Quelle romancière française a fait ses débuts en 1985 avec « Sirène » ?
 
 ###### Description
 
@@ -44,3 +42,9 @@ Fille du célèbre chanteur et compositeur [[Roger Nimier]], elle s'est lancée 
 Un fait peu connu est qu'elle est également auteure de livres pour enfants, ce qui témoigne de sa polyvalence et de sa capacité à toucher différents publics. 
 
 Elle est membre de l'Académie Goncourt depuis 2021, succédant à [[Patrick Rambaud]], un poste prestigieux qui relève son influence dans le monde littéraire français.
+
+###### Archives questions
+
+Quelle écrivaine française, fille de [[Roger Nimier]], a fait ses débuts littéraires remarqués avec "[[Sirène]]" publié en 1985 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de l'[[Académie Goncourt]] depuis 2019 est également connu pour ses collaborations avec le monde du spectacle vivant, notamment pour l'écriture de pièces de théâtre et de chansons ? <!-- cm003 archivée 2026-11-23 -->

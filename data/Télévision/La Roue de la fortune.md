@@ -27,11 +27,9 @@ culture_g_justification: "Jeu télévisé français très connu, mais ses appari
 
 ###### Questions
 
-Dans quelle émission de télévision française, diffusée pour la première fois en 1987, les candidats tournent-ils une roue multicolore pour gagner des prix, en répondant à des énigmes de mots de passe ?
+Dans quel jeu de [[TF1]], lancé le 5 janvier 1987, les candidats tournent-ils une roue pour proposer les lettres d'une énigme ?
 
-Quel jeu télévisé emblématique, qui a vu le célèbre animateur [[Christophe Dechavanne]] reprendre les rênes en 2006, est basé sur l'émission américaine [[Wheel of Fortune]] ?
-
-Dans quel programme télévisé les téléspectateurs ont-ils pu apercevoir l'écran interactif tactile nommé le [[Puzzle Board]] lors de son introduction au cours des années 2010 en France ?
+Quel jeu télévisé, adapté d'un jeu américain de [[NBC]], a été relancé sur [[TF1]] en 2006 avec [[Christophe Dechavanne]] ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Animée par des personnalités célèbres telles que [[Michel Robbe]], [[Christo
 Un fait étonnant est que l'adaptation française a été l'une des premières versions internationales à introduire des cases comme la "Banqueroute" et le "Mystère", ouvrant la voie à des variantes dans d'autres pays.
 
 Un record peu connu est que l'émission a survécu à plusieurs interruptions, mais a su renaître à chaque fois, notamment en [[2006]] et [[2012]], avec des formules modernisées et des décors renouvelés pour capter un public toujours curieux.
+
+###### Archives questions
+
+Quel jeu télévisé emblématique, qui a vu le célèbre animateur [[Christophe Dechavanne]] reprendre les rênes en 2006, est basé sur l'émission américaine [[Wheel of Fortune]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle émission de télévision française, diffusée pour la première fois en 1987, les candidats tournent-ils une roue multicolore pour gagner des prix, en répondant à des énigmes de mots de passe ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel programme télévisé les téléspectateurs ont-ils pu apercevoir l'écran interactif tactile nommé le [[Puzzle Board]] lors de son introduction au cours des années 2010 en France ? <!-- cm003 archivée 2026-11-23 -->

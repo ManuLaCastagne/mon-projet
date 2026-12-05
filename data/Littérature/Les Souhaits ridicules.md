@@ -30,12 +30,18 @@ culture_g_justification: "Conte authentique de Perrault mais nettement moins con
 
 ###### Questions
 
-Dans quel conte écrit par [[Charles Perrault]] en 1693, un bûcheron et sa femme obtiennent trois vœux, menant à des conséquences inattendues et ridicules ?
+Dans quel conte de [[Charles Perrault]], paru en 1693 dans « [[Le Mercure galant]] », [[Jupiter (mythologie)|Jupiter]] accorde-t-il trois vœux à un bûcheron ?
 
-Quel récit de [[Charles Perrault]], publié au XVIIème siècle, explore le thème des vœux imprudents en offrant à ses protagonistes un saucisson mal employé ?
-
-Dans quel ouvrage de [[Charles Perrault]], un personnage exprime un vœu absurde pour se retrouver avec une saucisse collée à son nez, illustrant une leçon sur la prudence et le désir ?
+Dans quel conte de [[Charles Perrault]] un bûcheron gaspille-t-il un vœu pour une aune de boudin ?
 
 ###### Description
 
 Les contes des [[Souhaits Ridicules]], attribués à [[Charles Perrault]], remontent à l'année 1693 et s'intègrent dans le recueil des "Histoires ou Contes du temps passé", publié pour la première fois en 1697. Ces récits racontent l'histoire cocasse d'un bûcheron, nommé généralement [[Pierre]], à qui un génie accorde trois souhaits, que lui et sa femme gaspillent d'une manière hilarante et absurde. Un fait étonnant peu connu est que ce conte a inspiré de nombreuses adaptations, dont un film muet en 1900 par [[George Méliès]], connu pour être le pionnier du cinéma à effets spéciaux. Un aspect remarquable des "Souhaits Ridicules" est leur critique subtile de l'insouciance humaine face aux choses vraiment importantes de la vie, ce qui reflète admirablement l'esprit satirique des œuvres de [[Charles Perrault]].
+
+###### Archives questions
+
+Dans quel conte écrit par [[Charles Perrault]] en 1693, un bûcheron et sa femme obtiennent trois vœux, menant à des conséquences inattendues et ridicules ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel récit de [[Charles Perrault]], publié au XVIIème siècle, explore le thème des vœux imprudents en offrant à ses protagonistes un saucisson mal employé ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel ouvrage de [[Charles Perrault]], un personnage exprime un vœu absurde pour se retrouver avec une saucisse collée à son nez, illustrant une leçon sur la prudence et le désir ? <!-- cm003 archivée 2026-11-23 -->

@@ -26,9 +26,7 @@ culture_g_justification: "Personnalité de téléréalité principalement connue
 
 ###### Questions
 
-Quelle personnalité de la télé-réalité a été fiancée à [[Laurent Correia]] en 2018 et est connue pour son rôle principal dans l'émission "[[La Villa: La Bataille des Couples]]" ? <!-- score: 3 -->
-
-Quel membre de la famille [[Correia]] a été au centre de l'émission télévisée "[[JLC Family]]" diffusée pour la première fois en 2019 sur [[TFX]] ?
+Quelle influenceuse est, avec son mari Laurent, au cœur de la téléréalité « JLC Family » ?
 
 Quelle influenceuse française a publié son autobiographie intitulée "[[Tout Simplement Jazz]]" en 2020 ?
 
@@ -41,3 +39,9 @@ En 2019, elle a lancé sa propre téléréalité intitulée "[[La JLC Family]]",
 Fait étonnant : [[Jazz Correia]] et son mari, [[Laurent Correia]], ont été les premiers influenceurs français à atteindre un million d'abonnés sur une plateforme de streaming de jeux vidéo, en utilisant [[Twitch]] de façon inédite pour des diffusions autres que des jeux. 
 
 Elle est également mère de trois enfants, l'aînée, [[Chelsea]], étant née en 2017.
+
+###### Archives questions
+
+Quelle personnalité de la télé-réalité a été fiancée à [[Laurent Correia]] en 2018 et est connue pour son rôle principal dans l'émission "[[La Villa: La Bataille des Couples]]" ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel membre de la famille [[Correia]] a été au centre de l'émission télévisée "[[JLC Family]]" diffusée pour la première fois en 2019 sur [[TFX]] ? <!-- cm003 remplacée 2026-11-23 -->

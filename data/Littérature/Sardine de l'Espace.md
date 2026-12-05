@@ -29,11 +29,9 @@ culture_g_justification: "Série de bande dessinée jeunesse reconnue mais relat
 
 ###### Questions
 
-Dans quelle bande dessinée créée par [[Emmanuel Guibert]] et [[Joann Sfar]] suit-on les aventures intergalactiques d'une jeune héroïne combattant l'injustice à travers les étoiles depuis 1999 ?
+Quelle série de bande dessinée, dessinée en partie par [[Joann Sfar]], a été éditée par Bayard de 2002 à 2005, puis par [[Dargaud]] ?
 
-Quel personnage de l'univers de la bande dessinée jeunesse française apparue pour la première fois en 1999 porte le nom d'un petit poisson réputé pour explorer l'espace dans ses voyages interstellaires ?
-
-Dans quelle série, publiée initialement par [[Bayard Jeunesse]] et illustrée par [[Emmanuel Guibert]], peut-on suivre les péripéties d'une capitaine courageuse et de son équipage dans un vaisseau spatial en forme de poiscaille ?
+Quelle série de bande dessinée, scénarisée par [[Emmanuel Guibert]] et [[Mathieu Sapin]], a été adaptée en série d'animation diffusée à partir de 2020 ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Dans cet univers foisonnant, on suit les péripéties de [[Sardine]], une fillet
 Fait étonnant : la série détient le record du plus grand nombre de chapitres pour une bande dessinée de ce genre, avec plus de 330 chapitres, ce qui en fait une œuvre particulièrement prolifique. 
 
 Le style graphique et le ton irrévérencieux de [[Joann Sfar]] ont par ailleurs joué un rôle majeur dans l'expansion de la bande dessinée française pour la jeunesse au début des années 2000.
+
+###### Archives questions
+
+Quel personnage de l'univers de la bande dessinée jeunesse française apparue pour la première fois en 1999 porte le nom d'un petit poisson réputé pour explorer l'espace dans ses voyages interstellaires ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle bande dessinée créée par [[Emmanuel Guibert]] et [[Joann Sfar]] suit-on les aventures intergalactiques d'une jeune héroïne combattant l'injustice à travers les étoiles depuis 1999 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série, publiée initialement par [[Bayard Jeunesse]] et illustrée par [[Emmanuel Guibert]], peut-on suivre les péripéties d'une capitaine courageuse et de son équipage dans un vaisseau spatial en forme de poiscaille ? <!-- cm003 archivée 2026-11-23 -->

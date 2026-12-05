@@ -25,11 +25,11 @@ culture_g_justification: "Icône de la peinture américaine, souvent interrogée
 
 ###### Questions
 
-Quel tableau emblématique de [[Grant Wood]] de 1930 montre un fermier tenant une fourche devant une maison au style de la [[Gothic Revival]] ?
+Quel tableau de [[Grant Wood]], peint en 1930, montre un fermier tenant une fourche à côté d'une femme en tablier ?
 
 Quelle oeuvre d'art célèbre ayant été exposée pour la première fois lors de l'exposition annuelle de l'[[Art Institute of Chicago]] en 1930 est un symbole de la culture rurale américaine des années 1930 ? <!-- score: 4 -->
 
-Quel tableau américain a inspiré de nombreuses parodies et représente un couple, souvent pris pour des maris et femmes, devant un bâtiment au style caractéristique des États-Unis des années 1920 et 1930 ?
+Quel tableau souvent parodié montre un fermier et sa fille, souvent pris à tort pour un couple marié ?
 
 ###### Description
 
@@ -40,3 +40,9 @@ Quel tableau américain a inspiré de nombreuses parodies et représente un coup
 Fait étonnant, très peu connu : la femme représentée dans le tableau est en réalité la sœur de [[Grant Wood]], [[Nan Wood Graham]], et non la femme du fermier, ce qui est une interprétation commune mais incorrecte de l'œuvre.
 
 Le tableau a été exposé pour la première fois à l'[[Art Institute of Chicago]], où il a remporté la médaille d'or et un prix en espèces de 300 dollars, contribuant ainsi à propulser [[Grant Wood]] sur la scène artistique nationale.
+
+###### Archives questions
+
+Quel tableau emblématique de [[Grant Wood]] de 1930 montre un fermier tenant une fourche devant une maison au style de la [[Gothic Revival]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tableau américain a inspiré de nombreuses parodies et représente un couple, souvent pris pour des maris et femmes, devant un bâtiment au style caractéristique des États-Unis des années 1920 et 1930 ? <!-- cm003 remplacée 2026-11-23 -->

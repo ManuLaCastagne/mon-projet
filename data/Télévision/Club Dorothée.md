@@ -27,12 +27,20 @@ culture_g_justification: "Institution de la télévision jeunesse française aya
 
 ###### Questions
 
-Quel programme télévisé pour enfants, diffusé de [[1987]] à [[1997]], a introduit les dessins animés japonais en France tels que [[Dragon Ball]] et [[Les Chevaliers du Zodiaque]] ?
+Quelle émission jeunesse de TF1 a diffusé « [[Dragon Ball]] » et « [[Les Chevaliers du Zodiaque]] » à la fin des années 1980 ?
 
-Quel show jeunesse, présenté par [[Dorothée]], était connu pour ses concerts et sa musique, en plus de ses séries animées, et a organisé un concert au [[Parc des Princes]] en [[1992]] ?
+Quelle émission jeunesse de [[TF1]], produite par [[AB Productions]], a été diffusée du 2 septembre 1987 au 31 août 1997 ?
 
-Quel programme télévisé a vu le départ controversé de la chaîne [[TF1]] en [[1997]], marquant la fin d'une époque pour des millions d'enfants français ?
+Quelle émission jeunesse réunissait les animateurs Jacky, [[Ariane Carletti]], [[François Corbier]] et [[Patrick Simpson-Jones]] ?
 
 ###### Description
 
 [[Club Dorothée]] est une émission télévisée française emblématique, diffusée sur [[TF1]] de 1987 à 1997. Animée principalement par [[Dorothée]], elle a marqué plusieurs générations en proposant des dessins animés japonais, des séries et des émissions pour enfants. Peu de gens savent que le [[Club Dorothée]] détient le record d'audience pour une émission jeunesse en France, avec plus de 50 % de parts de marché à son apogée dans les années 1990. En 1993, l'émission a atteint son point culminant, diffusant plus de 28 heures de programmes par semaine.
+
+###### Archives questions
+
+Quel show jeunesse, présenté par [[Dorothée]], était connu pour ses concerts et sa musique, en plus de ses séries animées, et a organisé un concert au [[Parc des Princes]] en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé pour enfants, diffusé de [[1987]] à [[1997]], a introduit les dessins animés japonais en France tels que [[Dragon Ball]] et [[Les Chevaliers du Zodiaque]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé a vu le départ controversé de la chaîne [[TF1]] en [[1997]], marquant la fin d'une époque pour des millions d'enfants français ? <!-- cm003 remplacée 2026-11-23 -->

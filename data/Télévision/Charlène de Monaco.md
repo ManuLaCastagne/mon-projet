@@ -27,11 +27,9 @@ culture_g_justification: "Personnalité princière et ancienne sportive olympiqu
 
 ###### Questions
 
-Quelle princesse a représenté [[Afrique du Sud]] aux [[Jeux olympiques]] de [[Sydney]] en 2000 ?
+Quelle princesse a représenté l'[[Afrique du Sud]] aux [[Jeux olympiques]] de [[Sydney]] en 2000 ?
 
-Quelle princesse monégasque a nagé en finale du 4×100 mètres nage libre lors des [[Jeux du Commonwealth]] de 1998 ?
-
-Quelle personnalité s'est mariée avec le [[Albert II]] de [[Monaco]] en 2011 ?
+Quelle ancienne nageuse sud-africaine a épousé en 2011 le prince souverain [[Albert II (prince de Monaco)|Albert II]] ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Avant de se consacrer à ses devoirs princiers, elle a eu une carrière sportive
 Un fait étonnant sur [[Charlène]] est qu'elle détient le record d'être la première membre de la famille princière monégasque à avoir traversé à la nage le fleuve [[Murray]] en Australie, défi qu'elle a relevé en 2008 pour une œuvre caritative. 
 
 Sa mère, [[Lynette Wittstock]], et son frère, [[Gareth Wittstock]], résident également à Monaco, où ils sont activement impliqués dans diverses activités associatives et caritatives.
+
+###### Archives questions
+
+Quelle personnalité s'est mariée avec le [[Albert II]] de [[Monaco]] en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle princesse a représenté [[Afrique du Sud]] aux [[Jeux olympiques]] de [[Sydney]] en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle princesse monégasque a nagé en finale du 4×100 mètres nage libre lors des [[Jeux du Commonwealth]] de 1998 ? <!-- cm003 archivée 2026-11-23 -->

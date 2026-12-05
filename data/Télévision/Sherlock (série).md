@@ -29,9 +29,9 @@ culture_g_justification: "Série britannique très reconnue, exploitable par ses
 
 Dans quelle série britannique, commencée en [[2010]], l'acteur [[Benedict Cumberbatch]] interprète-t-il une version moderne du célèbre détective créé par [[Arthur Conan Doyle]] ?
 
-Quelle série télévisée, diffusée pour la première fois sur [[BBC One]] en [[2010]], réinvente-t-elle le duo iconique formé par [[Sherlock Holmes]] et [[John Watson]] au XXIe siècle ?
+Quelle série britannique, diffusée à partir de 2010 sur [[BBC One]], transpose au XXIe siècle les enquêtes du détective d'[[Arthur Conan Doyle]] ?
 
-Dans quelle adaptation télévisée, le quartier londonien de [[Baker Street]] est-il actualisé et exploité pour raconter les enquêtes du célèbre détective consultant depuis [[2010]] ? <!-- score: 7 -->
+Quelle série créée par [[Mark Gatiss]] et [[Steven Moffat]] donne le rôle du docteur Watson à [[Martin Freeman]] ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Un fait peu connu concernant la série est qu'après seulement trois épisodes d
 "Sherlock" a également reçu plusieurs récompenses, dont l'[[Emmy Award]] de la meilleure mini-série en 2014 pour l'épisode "His Last Vow".
 
 Le tournage de la série se déroulait principalement à [[Londres]], bien qu'une partie ait été réalisée à [[Cardiff]], au [[Pays de Galles]], pour tirer parti de ses paysages urbains variés.
+
+###### Archives questions
+
+Quelle série télévisée, diffusée pour la première fois sur [[BBC One]] en [[2010]], réinvente-t-elle le duo iconique formé par [[Sherlock Holmes]] et [[John Watson]] au XXIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle adaptation télévisée, le quartier londonien de [[Baker Street]] est-il actualisé et exploité pour raconter les enquêtes du célèbre détective consultant depuis [[2010]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

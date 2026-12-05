@@ -29,11 +29,9 @@ culture_g_justification: "Monologue théâtral reconnu de Süskind, mais trop é
 
 ###### Questions
 
-Dans quel monologue publié en 1981 par [[Patrick Süskind]], un musicien exprime-t-il sa frustration envers sa vie et son instrument dans le huis clos de sa chambre?
+Quelle pièce pour un seul comédien, écrite en 1981 par l'auteur du « [[Le Parfum|Parfum]] », a été jouée en France par [[Jacques Villeret]] ?
 
-Quel ouvrage de [[Patrick Süskind]] met en scène un musicien d'orchestre qui développe une obsession pour son instrument, écrit initialement pour être joué au [[Théâtre]]?
-
-Dans quelle œuvre littéraire de [[Patrick Süskind]] un musicien d'orchestre révèle-t-il au public son amour non déclaré pour une chanteuse d'opéra, lors d'un monologue introspectif?
+Dans quelle pièce de 1981 un musicien d'orchestre confie-t-il son amour secret pour une jeune chanteuse lyrique, Sarah ?
 
 ###### Description
 
@@ -44,3 +42,11 @@ Cette pièce monologue explore la vie d’un contrebassiste désabusé, qui livr
 Fait étonnant : bien que le texte soit consacré à un instrument souvent relégué à l'arrière-plan de l'orchestre, [[La Contrebasse]] a connu un immense succès, étant traduite dans plus de 20 langues et jouée dans de nombreux pays à travers le monde. 
 
 Ce succès de [[Patrick Süskind]], illustré par la large diffusion de la pièce malgré sa simplicité apparente, démontre l'habileté de l'auteur à rendre fascinant un sujet aussi singulier.
+
+###### Archives questions
+
+Dans quel monologue publié en 1981 par [[Patrick Süskind]], un musicien exprime-t-il sa frustration envers sa vie et son instrument dans le huis clos de sa chambre? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage de [[Patrick Süskind]] met en scène un musicien d'orchestre qui développe une obsession pour son instrument, écrit initialement pour être joué au [[Théâtre]]? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle œuvre littéraire de [[Patrick Süskind]] un musicien d'orchestre révèle-t-il au public son amour non déclaré pour une chanteuse d'opéra, lors d'un monologue introspectif? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Conte bien identifié des Lettres de mon moulin, offra
 
 ###### Questions
 
-Dans quel conte de [[Alphonse Daudet]], publié en 1875, un festin de Noël impromptu perturbe la célébration des messes et mène à une conséquence tragique pour le personnage principal ? 
+Quel récit de Noël d'[[Alphonse Daudet]], paru en 1875 dans les « [[Contes du lundi]] », a été intégré en 1879 aux « [[Lettres de mon moulin]] » ?
 
 Comment se nomme le récit de [[Lettres de mon moulin]] où le curé [[Dom Balaguère]] est si pressé par l'idée d'un repas somptueux qu'il bâcle son devoir religieux ?
 
-Quel est le titre de l'œuvre où un curé est distrait par les mets succulents préparés par son sacristain [[Garrigou]], entraînant un dénouement inattendu ?
+Dans quel récit le diable prend-il les traits du jeune sacristain [[Garrigou]] pour tenter un prêtre gourmand la nuit de Noël ?
 
 ###### Description
 
@@ -44,3 +44,9 @@ Ce conte se déroule dans un cadre provençal, avec le Père [[Gontran]] le pers
 Un fait surprenant à propos de cette œuvre est que [[Alphonse Daudet]] se serait inspiré d'une véritable tradition provençale pour concevoir le festin qui captive tant son personnage principal. 
 
 Bien que moins connue que d'autres œuvres d'[[Alphonse Daudet]], cette nouvelle a gagné une place de choix dans le patrimoine littéraire français, faisant même l'objet d'adaptations théâtrales et télévisées au fil des années.
+
+###### Archives questions
+
+Dans quel conte de [[Alphonse Daudet]], publié en 1875, un festin de Noël impromptu perturbe la célébration des messes et mène à une conséquence tragique pour le personnage principal ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de l'œuvre où un curé est distrait par les mets succulents préparés par son sacristain [[Garrigou]], entraînant un dénouement inattendu ? <!-- cm003 remplacée 2026-11-23 -->

@@ -29,11 +29,11 @@ culture_g_justification: "Classique humoristique anglophone régulièrement cit�
 
 ###### Questions
 
-Quel livre humoristique, écrit par l'auteur britannique [[Jerome K. Jerome]] et publié en 1889, décrit un voyage en bateau sur la [[Tamise]] entrepris par trois amis et un chien ? 
+Quel roman comique de [[Jerome K. Jerome]], paru en 1889, raconte la remontée de la [[Tamise]] par trois amis et un chien ?
 
-Quelle œuvre littéraire de la fin du XIXe siècle, souvent considérée comme une satire des guides de voyage, a été écrite par [[Jerome K. Jerome]] et met en scène [[Harris]], [[George]], [[J.]] et un chien nommé [[Montmorency]] ? 
+Quel roman de [[Jerome K. Jerome]] met en scène le narrateur J., ses amis George et Harris, et le chien Montmorency ?
 
-Quel roman, publié pour la première fois en 1889, comporte un passage célèbre décrivant la difficulté de naviguer près de [[Hampton Court Palace]], écrit par l'auteur britannique [[Jerome K. Jerome]] ?
+Dans quel roman de 1889 Harris se perd-il avec des touristes dans le labyrinthe de [[Hampton Court Palace|Hampton Court]] ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ L'histoire suit les mésaventures de trois amis, [[Jerome]], [[George]] et [[Har
 Un fait étonnant est qu'à sa sortie, le livre a reçu des critiques mitigées, avec certains lecteurs qui espéraient un manuel de voyage plus sérieux, mais il est depuis devenu un classique intemporel ayant jamais été épuisé, un exploit remarquable. 
 
 Environ 50 ans après sa publication, en 1937, [[Jerome K. Jerome]] tourne une adaptation cinématographique officielle de l'œuvre, illustrant la longévité et l'impact du récit dans la culture populaire.
+
+###### Archives questions
+
+Quel livre humoristique, écrit par l'auteur britannique [[Jerome K. Jerome]] et publié en 1889, décrit un voyage en bateau sur la [[Tamise]] entrepris par trois amis et un chien ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre littéraire de la fin du XIXe siècle, souvent considérée comme une satire des guides de voyage, a été écrite par [[Jerome K. Jerome]] et met en scène [[Harris]], [[George]], [[J.]] et un chien nommé [[Montmorency]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roman, publié pour la première fois en 1889, comporte un passage célèbre décrivant la difficulté de naviguer près de [[Hampton Court Palace]], écrit par l'auteur britannique [[Jerome K. Jerome]] ? <!-- cm003 remplacée 2026-11-23 -->

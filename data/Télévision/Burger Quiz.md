@@ -32,7 +32,7 @@ Quel jeu télévisé, créé par [[Alain Chabat]] en 2001, mélangeait humour et
 
 Quel programme télévisé a connu un retour inattendu en 2018 après une absence de près de 16 ans, avec des invités célèbres participant à des épreuves loufoques ?
 
-Dans quelle émission culte de [[Canal+]], les participants devaient-ils accumuler des [[Miams]] pour obtenir un "Burger de la mort" ?
+Dans quel jeu de [[Canal+]] les équipes « Ketchup » et « Mayo » tentent-elles d'atteindre 25 Miams ?
 
 ###### Description
 
@@ -43,3 +43,7 @@ L'émission a été principalement animée par [[Alain Chabat]], offrant son hum
 Un fait étonnant peu connu concerne la victoire de l'équipe "Ketchup" à l'issue de la toute première émission, marquant un record de 32 000 miams, jamais égalé depuis. 
 
 En plus de [[Chabat]], de nombreuses célébrités ont animé le jeu, comme [[Gérard Darmon]] et [[Alexandra Lamy]], ajoutant leur touche personnelle à cet univers décalé.
+
+###### Archives questions
+
+Dans quelle émission culte de [[Canal+]], les participants devaient-ils accumuler des [[Miams]] pour obtenir un "Burger de la mort" ? <!-- cm003 remplacée 2026-11-23 -->

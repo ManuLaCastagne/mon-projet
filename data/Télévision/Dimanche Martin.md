@@ -27,11 +27,9 @@ culture_g_justification: "Émission familiale importante dans l’histoire de la
 
 ###### Questions
 
-Quelle animatrice a présenté l'émission télévisée [[Les Animaux du Monde]] sur [[Antenne 2]] de [[1978]] à [[1981]] ? <!-- score: 10 -->
+Quel rendez-vous dominical d'[[Antenne 2]], lancé le 21 décembre 1980, intégrait « [[Incroyable mais vrai !]] » ?
 
-Quel est le nom de l'épouse de [[Jacques Martin]] qui a co-animé l'émission [[Incroyable mais vrai !]] pendant les années [[1990]] ?
-
-Qui était la présentatrice qui a fait ses débuts dans l'émission [[Les Jeux de 20 heures]] sur [[FR3]] ?
+Quel bloc de programmes dominical, conçu et présenté par l'animateur de « [[L'École des fans]] », a été diffusé de 1980 à 1998 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Le programme, toujours diffusé en direct le dimanche, combinait des sketches, d
 Peu connu du grand public, un fait étonnant est qu'au milieu des années 1980, "Dimanche Martin" détenait le record du programme dominical le plus regardé avec plus de 10 millions de téléspectateurs, surclassant même les actualités de l'époque. 
 
 Le show a vu défiler des personnalités légendaires comme [[Louis de Funès]], faisant de cette émission un passage incontournable pour les artistes de l'époque.
+
+###### Archives questions
+
+Quel est le nom de l'épouse de [[Jacques Martin]] qui a co-animé l'émission [[Incroyable mais vrai !]] pendant les années [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle animatrice a présenté l'émission télévisée [[Les Animaux du Monde]] sur [[Antenne 2]] de [[1978]] à [[1981]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui était la présentatrice qui a fait ses débuts dans l'émission [[Les Jeux de 20 heures]] sur [[FR3]] ? <!-- cm003 archivée 2026-11-23 -->

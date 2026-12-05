@@ -29,11 +29,7 @@ culture_g_justification: "Roman de Marcel Aymé connu pour sa satire rurale et s
 
 ###### Questions
 
-Dans quel roman de [[Marcel Aymé]], publié en 1933, un certain [[Follavoine]] est amant de cette fameuse jument colorée ? 
-
-Quel livre, considéré comme une satire de la société rurale, a valu à [[Marcel Aymé]] le [[Prix Renaudot]] en 1933 ?
-
-Quel ouvrage ayant inspiré le film du même nom réalisé par [[Claude Autant-Lara]] en 1959 narre l'histoire d'une figure équestre particulière ?
+Quel roman de [[Marcel Aymé]], paru en 1933, a été adapté au cinéma par [[Claude Autant-Lara]] en 1959 ?
 
 ###### Description
 
@@ -44,3 +40,11 @@ L'histoire se déroule dans le contexte rural du [[XIXe siècle]], offrant une s
 Fait étonnant : [[La Jument verte]] est restée sur la liste des meilleurs ventes de romans en France pendant plusieurs mois consécutifs après sa sortie, un exploit rare pour l'époque.
 
 Son adaptation au cinéma par [[Claude Autant-Lara]] en 1959 a renforcé sa notoriété, illustrant la capacité du roman à traverser les décennies tout en conservant son humour mordant.
+
+###### Archives questions
+
+Dans quel roman de [[Marcel Aymé]], publié en 1933, un certain [[Follavoine]] est amant de cette fameuse jument colorée ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre, considéré comme une satire de la société rurale, a valu à [[Marcel Aymé]] le [[Prix Renaudot]] en 1933 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ouvrage ayant inspiré le film du même nom réalisé par [[Claude Autant-Lara]] en 1959 narre l'histoire d'une figure équestre particulière ? <!-- cm003 archivée 2026-11-23 -->

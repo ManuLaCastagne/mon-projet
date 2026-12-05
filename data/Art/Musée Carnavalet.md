@@ -32,9 +32,7 @@ culture_g_justification: "Le Carnavalet est un musée parisien important pour l'
 
 Dans quel [[musée parisien]] peut-on découvrir des objets et documents relatant l'histoire de [[Paris]] du [[Moyen Âge]] à nos jours, fondé en 1880 ?  
 
-Quel [[musée]] est installé dans deux hôtels particuliers, l'[[Hôtel Carnavalet]] et l'[[Hôtel Le Peletier de Saint-Fargeau]] depuis sa réouverture après rénovation en 2021 ?  
-
-Où peut-on voir le célèbre tableau « [[La Révolution]] » de [[Georges Édel]] qui représente l'assaut de la [[Bastille]] le [[14 juillet 1789]] ?
+Quel musée du Marais réunit l'hôtel Le Peletier de Saint-Fargeau et un hôtel voisin, reliés par une galerie ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Installé dans deux hôtels particuliers contigus, l'hôtel [[Carnavalet]] et l'
 Un fait étonnant peu connu est que la collection du musée intègre des enseignes de magasins datant du XVIIIe siècle, enrichissant l'expérience de visite par une plongée dans le quotidien des Parisiens d'autrefois.
 
 Après une rénovation qui a duré cinq ans, le [[Musée Carnavalet]] a rouvert au public en 2021, offrant un parcours repensé et moderne tout en célébrant le riche patrimoine de [[Paris]].
+
+###### Archives questions
+
+Quel [[musée]] est installé dans deux hôtels particuliers, l'[[Hôtel Carnavalet]] et l'[[Hôtel Le Peletier de Saint-Fargeau]] depuis sa réouverture après rénovation en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Où peut-on voir le célèbre tableau « [[La Révolution]] » de [[Georges Édel]] qui représente l'assaut de la [[Bastille]] le [[14 juillet 1789]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,11 +27,9 @@ culture_g_justification: "Humoriste française majeure de la scène contemporain
 
 ###### Questions
 
-Quel humoriste, connue pour ses imitations, a animé la 41ᵉ cérémonie des [[César]] en [[2016]] sur [[Canal+]] ?
+Quelle humoriste a présenté la cérémonie des [[César du cinéma|César]] en 2016 puis en 2020 ?
 
-Quelle comédienne est apparue dans l'émission [[On n'est pas couché]] en utilisant le personnage récurrent de [[Brigitte]], une spécialiste des relations humaines et de l'épanouissement personnel ? <!-- score: 6 -->
-
-Quel artiste a lancé son spectacle intitulé [[Madame Foresti]] en [[2019]], un one-woman-show encensé par la critique ?
+Quelle humoriste, née en 1973 à [[Vénissieux]], a débuté en 1998 avec le trio des Taupes Models ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ En 2009, elle a marqué les esprits en devenant la première femme à recevoir l
 Peu de gens le savent, mais [[Florence Foresti]] détient le record de l'émission « [[Taratata]] » pour avoir interprété le plus grand nombre de pastiches musicaux en une seule soirée, une performance qui a démontré son talent autant dans la comédie que dans la musique.
 
 En 2016, elle a également été l'une des plus jeunes personnalités à avoir présenté la cérémonie des [[César]], confirmant ainsi son statut incontournable dans le paysage audiovisuel français.
+
+###### Archives questions
+
+Quel artiste a lancé son spectacle intitulé [[Madame Foresti]] en [[2019]], un one-woman-show encensé par la critique ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel humoriste, connue pour ses imitations, a animé la 41ᵉ cérémonie des [[César]] en [[2016]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle comédienne est apparue dans l'émission [[On n'est pas couché]] en utilisant le personnage récurrent de [[Brigitte]], une spécialiste des relations humaines et de l'épanouissement personnel ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -30,11 +30,11 @@ culture_g_justification: "Barnum est une figure classique du spectacle et de l'e
 
 ###### Questions
 
-Quel célèbre showman a fondé le [[Barnum & Bailey Circus]] en 1881, devenant ainsi une figure emblématique du divertissement ambulant aux [[États-Unis]] ? <!-- score: 4 -->
+Quel entrepreneur de spectacles américain, né en 1810 à Bethel, a fondé un célèbre cirque en 1871 ?
 
-Quel entrepreneur est à l'origine de la célèbre phrase "There's a sucker born every minute", souvent attribuée à tort, et a joué un rôle crucial dans la promotion du [[musée américain de Barnum]] en 1841 ? 
+Quel entrepreneur ouvrit à New York l'« American Museum », qui exhibait curiosités et freak shows ?
 
-Qui est l'auteur de l'autobiographie publiée en 1855 sous le titre "[[The Life of P.T. Barnum, Written by Himself]]", un livre qui devint l'un des premiers best-sellers américains ?
+Quel homme de cirque américain, mort en 1891 à Bridgeport, publia son autobiographie dès 1855 ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Il a fondé en 1871 "The [[Greatest Show on Earth]]", un cirque qui ne s'arrêta
 Fait étonnant : Barnum a exposé en 1842 dans son "American Museum" la sirène des Fidji, un faux fabriqué à partir du corps d'un poisson et du torse d'un singe, suscitant l'intérêt du public avec ce qui est considéré comme l'un des premiers exemples de canular publicitaire. 
 
 Son influence persiste encore aujourd'hui, comme le souligne le biopic à succès de 2017, [[The Greatest Showman]], qui s'inspire de sa vie et de ses extravagances.
+
+###### Archives questions
+
+Quel célèbre showman a fondé le [[Barnum & Bailey Circus]] en 1881, devenant ainsi une figure emblématique du divertissement ambulant aux [[États-Unis]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel entrepreneur est à l'origine de la célèbre phrase "There's a sucker born every minute", souvent attribuée à tort, et a joué un rôle crucial dans la promotion du [[musée américain de Barnum]] en 1841 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'auteur de l'autobiographie publiée en 1855 sous le titre "[[The Life of P.T. Barnum, Written by Himself]]", un livre qui devint l'un des premiers best-sellers américains ? <!-- cm003 remplacée 2026-11-23 -->

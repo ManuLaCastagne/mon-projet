@@ -29,9 +29,9 @@ culture_g_justification: "Roman récompensé et lié à l’histoire coloniale f
 
 ###### Questions
 
-Quel roman de [[Jean-Christophe Rufin]] publié en 2001 mêle aventures, découvertes et intrigues diplomatiques dans le [[Brésil]] de la [[Renaissance]]?
+Quel roman de [[Jean-Christophe Rufin]], paru chez [[Éditions Gallimard|Gallimard]] en 2001, a reçu le [[prix Goncourt]] ?
 
-Quel livre a remporté le [[Prix Goncourt des lycéens]] en 2001, abordant la tentative française de colonisation du [[Brésil]] à travers les yeux de deux jeunes orphelins?
+Quel roman historique de 2001 suit deux jeunes orphelins embarqués dans l'aventure de la France antarctique ?
 
 Dans quel ouvrage, [[Jean-Christophe Rufin]] explore-t-il les aventures maritimes de la [[France Antarctique]] au [[XVIe siècle]], mettant en scène [[Nicolas Durand de Villegagnon]]?
 
@@ -44,3 +44,9 @@ Le livre s'inspire de la véritable mission menée par [[Nicolas Durand de Ville
 Un fait étonnant peu connu est que ce roman a reçu le prestigieux prix [[prix Goncourt]] en 2001, faisant de Jean-Christophe Rufin l'un des auteurs les plus rapidement récompensés par ce prix majeur après la publication d'un premier roman. 
 
 Rouge Brésil dépeint non seulement les enjeux politiques et religieux de cette période, mais également les aventures de deux jeunes personnages, [[Just]] et [[Colombe]], envoyés dans cette expédition périlleuse.
+
+###### Archives questions
+
+Quel roman de [[Jean-Christophe Rufin]] publié en 2001 mêle aventures, découvertes et intrigues diplomatiques dans le [[Brésil]] de la [[Renaissance]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre a remporté le [[Prix Goncourt des lycéens]] en 2001, abordant la tentative française de colonisation du [[Brésil]] à travers les yeux de deux jeunes orphelins? <!-- cm003 remplacée 2026-11-23 -->

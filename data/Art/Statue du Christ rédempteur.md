@@ -28,7 +28,7 @@ culture_g_justification: "Le Christ Rédempteur est un monument mondialement emb
 
 ###### Questions
 
-Quelle célèbre statue située au sommet du mont [[Corcovado]] dans la ville de [[Rio de Janeiro]] a été inaugurée en 1931 ?
+Quel monument, au sommet du [[Corcovado]] à [[Rio de Janeiro]], a été inauguré en 1931 ?
 
 Quelle œuvre d'art mesurant 38 mètres de haut, dont la construction a été proposée pour la première fois en 1859 par le prêtre [[Pedro Maria Boss]], symbolise la paix et l'accueil au [[Brésil]] ?
 
@@ -43,3 +43,7 @@ Conçue par le sculpteur français [[Paul Landowski]] et réalisée en collabora
 Peu de gens savent que cette statue faisait partie des propositions pour une installation à l'[[Exposition internationale de 1924]] à [[Paris]], avant d'être finalement érigée sur le [[Corcovado]]. 
 
 Considérée comme l'une des sept nouvelles merveilles du monde depuis 2007, la statue est régulièrement visitée par près de deux millions de personnes chaque année.
+
+###### Archives questions
+
+Quelle célèbre statue située au sommet du mont [[Corcovado]] dans la ville de [[Rio de Janeiro]] a été inaugurée en 1931 ? <!-- cm003 remplacée 2026-11-23 -->

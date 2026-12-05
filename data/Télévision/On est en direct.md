@@ -26,11 +26,9 @@ culture_g_justification: "Émission récente de débat et d’interviews, encore
 
 ###### Questions
 
-Quelle émission de [[France 2]] a été lancée en 2020 et propose des interviews en direct avec des personnalités ? 
+Quel talk-show de [[France 2]], coanimé par [[Léa Salamé]] lors de sa seconde saison, a été diffusé de 2020 à 2022 ?
 
 Dans quelle émission de [[Laurent Ruquier]] peut-on retrouver des débats d'actualité retransmis en temps réel chaque samedi soir ? 
-
-Quel programme télévisé diffusé pour la première fois en 2020 invite des invités à réagir à des événements récents tout en étant diffusé sur [[France 2]] ?
 
 ###### Description
 
@@ -39,3 +37,9 @@ Quel programme télévisé diffusé pour la première fois en 2020 invite des in
 Une particularité étonnante de [[On est en direct]] est que l'émission, en octobre 2020, a reçu le chanteur [[Benjamin Biolay]] pour un live en direct, marquant la première performance musicale en public restreint sur un plateau télévisé français depuis le début de la pandémie de COVID-19. 
 
 L'émission s'est terminée le 2 juillet 2022, marquant la fin d'une nouvelle ère pour les talk-shows du samedi soir sur [[France 2]].
+
+###### Archives questions
+
+Quelle émission de [[France 2]] a été lancée en 2020 et propose des interviews en direct avec des personnalités ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé diffusé pour la première fois en 2020 invite des invités à réagir à des événements récents tout en étant diffusé sur [[France 2]] ? <!-- cm003 archivée 2026-11-23 -->

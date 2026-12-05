@@ -29,9 +29,9 @@ culture_g_justification: "Château ligérien pittoresque associé à La Belle au
 
 ###### Questions
 
-Quel château a inspiré [[Charles Perrault]] pour écrire le conte de [[La Belle au bois dormant]] publié en 1697 ?
+Quelle demeure d'[[Indre-et-Loire]] aurait inspiré à [[Charles Perrault]] le décor de « [[La Belle au bois dormant]] » ?
 
-Quel château de la [[Vallée de la Loire]], connu pour son allure de conte de fées, est souvent associé à l'œuvre littéraire de [[Charles Perrault]] et son célèbre conte de 1697 ?
+Quel monument historique d'[[Indre-et-Loire]], domaine privé ouvert à la visite, appartient au 7e duc de Blacas ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Construit au XVe siècle, ce château a été successivement embelli par les fam
 Un fait étonnant concernant le Château d'Ussé est qu'il abrite un ancien donjon restauré où [[Vauban]], célèbre ingénieur militaire, séjourna au XVIIe siècle pour planifier une partie de ses fortifications.
 
 En 1941, le Château d'Ussé fut classé monument historique, permettant ainsi de préserver son histoire riche et pleine de magie pour les générations futures.
+
+###### Archives questions
+
+Quel château a inspiré [[Charles Perrault]] pour écrire le conte de [[La Belle au bois dormant]] publié en 1697 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel château de la [[Vallée de la Loire]], connu pour son allure de conte de fées, est souvent associé à l'œuvre littéraire de [[Charles Perrault]] et son célèbre conte de 1697 ? <!-- cm003 remplacée 2026-11-23 -->

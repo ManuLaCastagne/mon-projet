@@ -28,15 +28,15 @@ culture_g_justification: "Figure incontournable de l’impressionnisme, associé
 
 ###### Questions
 
-Quel peintre fut l'élève du compositeur [[Charles Gounod]] ?
+Quel peintre, enfant, chanta dans le chœur de l'église Saint-Eustache dirigé par [[Charles Gounod]] ?
 
-Qui a réalisé en 1868 la toile "Lise à l'ombrelle" ? <!-- score: 4 -->
+Qui a peint « Lise à l'ombrelle », remarquée au Salon de 1868 ?
 
 Qui a participé en 1874 à la première exposition des Impressionnistes, et réalisa par la suite des tableaux comme "La Balançoire", "Madame Charpentier et ses enfants", "Le Bal du Moulin de la Galette" ?
 
-Quel peintre a collaboré avec [[Frédéric Bazille]] et [[Claude Monet]] sur des projets dont l'œuvre célèbre "La Grenouillère" en 1869 ?
+Quel peintre a travaillé côte à côte avec [[Claude Monet]] à La Grenouillère, sur les bords de Seine, en 1869 ?
 
-Quel artiste célèbre pour ses portraits a vu l'un de ses fils, [[Jean Renoir]], devenir un réalisateur renommé du cinéma français au [[XXe siècle]] ?
+Quel peintre impressionniste, né à Limoges en 1841, est le père du cinéaste de « [[La Grande Illusion]] » ?
 
 Qui est le peintre français, membre fondateur du mouvement [[impressionniste]], qui a continué à peindre malgré ses graves douleurs articulaires dues à la polyarthrite rhumatoïde, diagnostiquée vers 1903 ?
 
@@ -49,3 +49,13 @@ Bien que reconnu pour ses tableaux débordant de lumière et de couleurs, il a c
 Un fait surprenant sur [[Renoir]] est qu'en dépit de son succès en tant que peintre, il a été contraint d'arrêter la sculpture jusqu'à l'âge de 73 ans en raison de l'arthrite, nécessitant l'aide d'un assistant pour achever ses œuvres en trois dimensions. 
 
 Parmi ses chefs-d'œuvre les plus célèbres figure "Bal du moulin de la Galette", peint en 1876, une toile qui illustre la vie parisienne et qui est souvent citée dans les quiz pour sa vente record de 78,1 millions de dollars en 1990, un prix exorbitant pour l'époque.
+
+###### Archives questions
+
+Quel artiste célèbre pour ses portraits a vu l'un de ses fils, [[Jean Renoir]], devenir un réalisateur renommé du cinéma français au [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre fut l'élève du compositeur [[Charles Gounod]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a réalisé en 1868 la toile "Lise à l'ombrelle" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre a collaboré avec [[Frédéric Bazille]] et [[Claude Monet]] sur des projets dont l'œuvre célèbre "La Grenouillère" en 1869 ? <!-- cm003 remplacée 2026-11-23 -->

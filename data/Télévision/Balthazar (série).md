@@ -29,9 +29,7 @@ culture_g_justification: "Série policière française populaire, mais ses possi
 
 Dans quelle série télévisée française de [[2018]] suit-on un médecin légiste brillant qui utilise des méthodes peu conventionnelles pour résoudre des enquêtes, incarné par [[Tomer Sisley]] ?
 
-Quel programme télévisé présente un personnage principal nommé [[Raphaël Balthazar]], dont l'histoire personnelle complexe est explorée tout au long des saisons diffusées sur [[TF1]] ?
-
-Dans quelle série, depuis [[2018]], suit-on les aventures d'un légiste brillant, connu pour converser avec les morts, tout en traitant des affaires de sa propre vie personnelle ? <!-- score: 4 -->
+Quelle série franco-belge, créée par Clothilde Jamin et Clélia Constantine, a été diffusée sur [[TF1]] de 2018 à 2023 ?
 
 ###### Description
 
@@ -42,3 +40,9 @@ Diffusée sur la chaîne [[TF1]], elle a su captiver un large public grâce à s
 Un fait étonnant à propos de la série est qu'elle a été parmi les programmes de fiction les plus regardés sur la télévision française en [[2019]], rassemblant près de 7 millions de téléspectateurs lors de certains épisodes, un record pour une série médicale-policier de cette époque. 
 
 [[Hélène de Fougerolles]] joue également un rôle principal dans la série, incarnant l'intrépide commissaire [[Hélène Bach]], aux côtés de Balthazar, afin de résoudre de mystérieuses affaires criminelles.
+
+###### Archives questions
+
+Quel programme télévisé présente un personnage principal nommé [[Raphaël Balthazar]], dont l'histoire personnelle complexe est explorée tout au long des saisons diffusées sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série, depuis [[2018]], suit-on les aventures d'un légiste brillant, connu pour converser avec les morts, tout en traitant des affaires de sa propre vie personnelle ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

@@ -26,9 +26,7 @@ culture_g_justification: "Émission d’investigation très identifiable, utile 
 
 ###### Questions
 
-Quelle émission d'investigation diffusée sur [[France 2]] est présentée par [[Élise Lucet]] depuis 2012?
-
-Quel programme de télévision a révélé en 2016 des malversations financières concernant des firmes telles que [[McDonald's]] et [[Apple]]?
+Quel magazine de [[France 2]], présenté par [[Élise Lucet]] depuis 2012, enquête sur le « monde merveilleux des affaires » ?
 
 Quelle émission française a étudié en 2017 les conditions de travail au sein de [[Lidl]] et [[Free]] dans son enquête sur les méthodes de management?
 
@@ -41,3 +39,9 @@ Elle est réputée pour ses investigations approfondies et son ton incisif, mett
 Un fait étonnant concernant [[Cash Investigation]] est qu'un de ses épisodes, diffusé en 2018, portant sur l'évasion fiscale a permis de récupérer indirectement plusieurs millions d'euros pour le [[Trésor Public français]], une première pour une émission de télévision. 
 
 Ce programme a également remporté le prix Impact du [[Dig Awards]] en 2016, soulignant son influence sur le journalisme d'investigation.
+
+###### Archives questions
+
+Quelle émission d'investigation diffusée sur [[France 2]] est présentée par [[Élise Lucet]] depuis 2012? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme de télévision a révélé en 2016 des malversations financières concernant des firmes telles que [[McDonald's]] et [[Apple]]? <!-- cm003 archivée 2026-11-23 -->

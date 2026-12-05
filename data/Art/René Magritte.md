@@ -32,9 +32,7 @@ culture_g_justification: "Magritte est un représentant majeur du surréalisme, 
 
 Quel artiste belge, né en 1898, a créé le tableau célèbre intitulé « [[La Trahison des images]] » où est inscrit « Ceci n'est pas une pipe » ?
 
-Quel peintre surréaliste, lié au mouvement de [[Bruxelles]] en 1926, est connu pour ses œuvres représentant des scènes familières avec des éléments énigmatiques, souvent en utilisant des figures d'hommes en costume et chapeau melon ?
-
-Quel est le nom de l'artiste qui, en 1967, a vu l'inspiration de ses œuvres influencer des artistes pop, notamment dans l'iconographie de l'album « [[Magritte: The True Art of Belonging]] » promoteur par [[Paul Simonon]] de [[The Clash]] ?
+Quel surréaliste belge, mort en 1967 à Schaerbeek, a souvent peint des hommes en costume et chapeau melon ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Une œuvre célèbre de [[Magritte]] est "La Trahison des images" (1929), où il
 Un fait étonnant est que [[René Magritte]] a travaillé comme dessinateur de papiers peints à Bruxelles avant de devenir un artiste reconnu, une expérience qui a influencé ses motifs et textures caractéristiques. 
 
 [[Magritte]] est décédé en 1967 à Bruxelles, laissant derrière lui un héritage artistique qui continue de fasciner et d'inspirer dans le monde entier.
+
+###### Archives questions
+
+Quel est le nom de l'artiste qui, en 1967, a vu l'inspiration de ses œuvres influencer des artistes pop, notamment dans l'iconographie de l'album « [[Magritte: The True Art of Belonging]] » promoteur par [[Paul Simonon]] de [[The Clash]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel peintre surréaliste, lié au mouvement de [[Bruxelles]] en 1926, est connu pour ses œuvres représentant des scènes familières avec des éléments énigmatiques, souvent en utilisant des figures d'hommes en costume et chapeau melon ? <!-- cm003 remplacée 2026-11-23 -->

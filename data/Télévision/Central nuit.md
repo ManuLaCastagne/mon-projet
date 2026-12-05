@@ -27,7 +27,7 @@ culture_g_justification: "Série policière française secondaire, susceptible d
 
 ###### Questions
 
-Dans quelle série télévisée française, diffusée sur [[France 2]] entre [[2001]] et [[2009]], peut-on suivre les enquêtes de la brigade de nuit du commissariat central de [[Lyon]] ? 
+Quelle série policière de [[France 2]], cocréée par [[Olivier Marchal]], a été diffusée de 2001 à 2010 ?
 
 Quel programme a vu le comédien [[Michel Creton]] incarner le rôle du commissaire [[Victor Franklin]] pendant plusieurs saisons ? 
 
@@ -42,3 +42,7 @@ Le rôle principal de [[Victor]] est interprété par [[Michel Creton]], un acte
 Un fait étonnant concernant [[Central nuit]] est que certains épisodes ont été tournés dans des conditions réelles de brouillard à [[Paris]], accentuant l'atmosphère mystérieuse de la série — une caractéristique rarement rencontrée dans les séries télévisées de l'époque. 
 
 La série a été acclamée pour son réalisme et son approche humaine des problèmes quotidiens, à tel point qu'elle a été nominée plusieurs fois pour le [[Festival de la fiction TV de La Rochelle]].
+
+###### Archives questions
+
+Dans quelle série télévisée française, diffusée sur [[France 2]] entre [[2001]] et [[2009]], peut-on suivre les enquêtes de la brigade de nuit du commissariat central de [[Lyon]] ? <!-- cm003 remplacée 2026-11-23 -->

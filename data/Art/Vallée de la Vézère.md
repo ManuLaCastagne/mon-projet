@@ -30,11 +30,9 @@ culture_g_justification: "Important foyer de préhistoire et d’art pariétal, 
 
 ###### Questions
 
-Dans quelle vallée française classée en 1979 au patrimoine mondial de l'[[UNESCO]] par l'importance de ses sites préhistoriques a-t-on découvert la célèbre [[grotte de Lascaux]] ?
+Dans quel ensemble de sites de la [[Dordogne]], inscrit en 1979 au patrimoine mondial, a-t-on découvert la [[grotte de Lascaux]] ?
 
-Quel site préhistorique majeur situé dans la [[région Nouvelle-Aquitaine]], connu pour ses remarquables abris et grottes ornées, abrite des vestiges archéologiques datant de l'ère [[Paléolithique]] ?
-
-Où se trouve la vallée, souvent surnommée la « [[vallée de l'Homme]] », reconnue pour la concentration exceptionnelle de sites archéologiques et artistiques humains remontant jusqu'à [[40 000 ans]] ?
+Quel ensemble de sites préhistoriques du Périgord noir regroupe Lascaux, Les Eyzies et La Madeleine ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ En 1979, cette vallée a été inscrite au patrimoine mondial de l'[[UNESCO]] en
 Un fait étonnant est que la grotte de [[Font-de-Gaume]], découverte en 1901, abrite la dernière grotte ornée polychrome encore ouverte au public en France, offrant un aperçu rare du talent artistique des Cro-Magnons. 
 
 Il est intéressant de noter que certaines peintures de la vallée, datant jusqu'à 15 000 ans avant notre ère, présentent des techniques avancées, comme l'utilisation de pigments naturels mélangés à des liants pour créer des effets de relief et de profondeur.
+
+###### Archives questions
+
+Dans quelle vallée française classée en 1979 au patrimoine mondial de l'[[UNESCO]] par l'importance de ses sites préhistoriques a-t-on découvert la célèbre [[grotte de Lascaux]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Où se trouve la vallée, souvent surnommée la « [[vallée de l'Homme]] », reconnue pour la concentration exceptionnelle de sites archéologiques et artistiques humains remontant jusqu'à [[40 000 ans]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel site préhistorique majeur situé dans la [[région Nouvelle-Aquitaine]], connu pour ses remarquables abris et grottes ornées, abrite des vestiges archéologiques datant de l'ère [[Paléolithique]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,11 +26,9 @@ culture_g_justification: "Personnalité médiatique internationale associée aux
 
 ###### Questions
 
-Elle est devenue la plus jeune milliardaire autodidacte selon [[Forbes]] en 2019. <!-- score: 3 -->
+Quelle vedette de la téléréalité, née le 10 août 1997 à Los Angeles, a longtemps été la femme la plus suivie sur [[Instagram]] ?
 
-Quel membre de la famille [[Kardashian-Jenner]] a fondé l'entreprise de cosmétiques [[Kylie Cosmetics]] en 2015 ?
-
-Qui a été la personnalité la plus suivie sur [[Instagram]] avant d'être dépassée par [[Cristiano Ronaldo]] en 2018 ?
+Quelle vedette de la téléréalité, demi-sœur de [[Kim Kardashian]], a fondé une marque de cosmétiques en 2015 ?
 
 ###### Description
 
@@ -41,3 +39,11 @@ Elle est la fondatrice et propriétaire de [[Kylie Cosmetics]], une entreprise q
 Fait surprenant, en 2019, Kylie a été désignée par le magazine [[Forbes]] comme la plus jeune milliardaire autodidacte de l’histoire, à seulement 21 ans, mais sa qualification a soulevé beaucoup de débats. 
 
 Elle fait partie du clan Kardashian-Jenner, incluant ses célèbres demi-sœurs [[Kim Kardashian]], [[Kourtney Kardashian]] et [[Khloé Kardashian]], formant ainsi une famille au centre de l'attention médiatique mondiale.
+
+###### Archives questions
+
+Quel membre de la famille [[Kardashian-Jenner]] a fondé l'entreprise de cosmétiques [[Kylie Cosmetics]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Elle est devenue la plus jeune milliardaire autodidacte selon [[Forbes]] en 2019. <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été la personnalité la plus suivie sur [[Instagram]] avant d'être dépassée par [[Cristiano Ronaldo]] en 2018 ? <!-- cm003 archivée 2026-11-23 -->

@@ -33,7 +33,7 @@ culture_g_justification: "Alain-Fournier est fortement associé au Grand Meaulne
 
 Quel est le nom de l'auteur du roman classique [[Le Grand Meaulnes]] publié en 1913 ?
 
-Quel écrivain français, célèbre pour son seul roman publié, utilisait un pseudonyme alors que son véritable nom étant [[Henri Alban Fournier]] ? <!-- score: 5 -->
+Quel écrivain, né en 1886 à [[La Chapelle-d'Angillon]] et mort au combat en septembre 1914, n'a achevé qu'un seul roman ?
 ###### Description
 
 Né en 1886, [[Alain-Fournier]], de son vrai nom [[Henri-Alban Fournier]], est surtout connu pour son roman emblématique, [[Le Grand Meaulnes]], publié en 1913. 
@@ -43,3 +43,7 @@ Ce chef-d'œuvre littéraire, unique en son genre, a marqué un tournant dans la
 Fait étonnant : [[Alain-Fournier]] était passionné par le monde maritime et envisageait même de devenir officier de marine, mais il renonça à ses ambitions nautiques en raison de sa mauvaise vue.  
 
 Il est mort tragiquement à l'âge de 27 ans, en 1914, au début de la Première Guerre mondiale, laissant son œuvre inachevée et marquée par cette carrière littéraire météorique.
+
+###### Archives questions
+
+Quel écrivain français, célèbre pour son seul roman publié, utilisait un pseudonyme alors que son véritable nom étant [[Henri Alban Fournier]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -30,11 +30,9 @@ culture_g_justification: "Dynastie emblématique du cirque français liée au Ci
 
 ###### Questions
 
-Quelle entreprise fondée en 1895 par [[Gustave Fratellini]] et [[Joseph Bouglione]] est reconnue pour avoir popularisé le cirque en France ?
+Quelle dynastie de circassiens a vu certains de ses membres fonder le cirque Romanès ?
 
 Quel groupe familial, propriétaire du [[Cirque d'Hiver]], a produit de nombreux spectacles de cirque emblématiques depuis les années 1930 ?
-
-Quelle famille célèbre est associée à la création du spectacle "Voyage dans le temps", présenté pour la première fois en 1999 au [[Cirque d'Hiver Bouglione]] ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ En 1934, [[Joseph Bouglione]] a acquis le prestigieux Cirque d'Hiver à Paris, u
 Un fait étonnant est que la [[Famille Bouglione]] a hébergé le lion "Spido", qui a été la star du film "Le Dernier Round", sorti en 1953, et était connu pour être l'un des rares lions à avoir été dressé à marcher en équilibre sur une corde raide. 
 
 Leur influence s'étend au-delà des frontières françaises, et ils sont considérés comme des pionniers de l'art du cirque moderne, continuant à fasciner le public avec leurs spectacles époustouflants depuis plus d'un siècle.
+
+###### Archives questions
+
+Quelle entreprise fondée en 1895 par [[Gustave Fratellini]] et [[Joseph Bouglione]] est reconnue pour avoir popularisé le cirque en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle famille célèbre est associée à la création du spectacle "Voyage dans le temps", présenté pour la première fois en 1999 au [[Cirque d'Hiver Bouglione]] ? <!-- cm003 archivée 2026-11-23 -->

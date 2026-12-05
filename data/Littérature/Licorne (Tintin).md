@@ -29,11 +29,11 @@ culture_g_justification: "Objet central d’un album très célèbre de Tintin, 
 
 ###### Questions
 
-Dans quel album des [[Aventures de Tintin et Milou]], publié en 1943, découvre-t-on le bateau nommé la [[Licorne]] ?
+Quel vaisseau de la flotte de [[Louis XIV]], dans l'œuvre d'[[Hergé]], est attaqué par le pirate [[Rackham le Rouge]] ?
 
-Quel est le nom du navire commandé par l'ancêtre du [[Capitaine Haddock]], les [[Chevalier François de Hadoque]], dans [[Le Secret de la Licorne]] ?
+Quel navire du XVIIe siècle était commandé par le chevalier François de Hadoque, ancêtre du capitaine [[Haddock]] ?
 
-Quelle maquette de trois-mâts contient à l'origine des indices menant au trésor de la [[Licorne]] dans l'œuvre d'[[Hergé]] ?
+Quel trois-mâts a pour répliques trois maquettes cachant chacune un parchemin dans leur mât ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Ce navire est au cœur de l'intrigue passionnante des albums "Le Secret de la Li
 Un fait étonnant est que le vaisseau a été inspiré par un authentique modèle de navire de guerre appelé "La Couronne", exposé au musée de la marine à Paris ; Hergé a précisé qu'il contenait une prétendue couronne cachée au fond de l'océan, bien qu'il n'ait jamais existé de trésor lié en réalité. 
 
 [[Hergé]] a notamment utilisé une technique de réplique pour dessiner les détails minutieux du navire, ce qui lui a permis d'être l'un des premiers auteurs de bande dessinée à exiger autant de réalité historique et de précision dans ses œuvres.
+
+###### Archives questions
+
+Dans quel album des [[Aventures de Tintin et Milou]], publié en 1943, découvre-t-on le bateau nommé la [[Licorne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du navire commandé par l'ancêtre du [[Capitaine Haddock]], les [[Chevalier François de Hadoque]], dans [[Le Secret de la Licorne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle maquette de trois-mâts contient à l'origine des indices menant au trésor de la [[Licorne]] dans l'œuvre d'[[Hergé]] ? <!-- cm003 remplacée 2026-11-23 -->

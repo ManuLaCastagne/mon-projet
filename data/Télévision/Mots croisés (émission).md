@@ -25,11 +25,9 @@ culture_g_justification: "Émission de débat politique durablement identifiée 
 
 ###### Questions
 
-Quelle émission française emblématique, animée par [[Jacques Capelovici]], était basée sur un jeu de mots et diffusée sur [[FR3]] à partir de 1989 jusqu'en 1997 ?
+Quel programme de débat de [[France 2]], diffusé de 1997 à 2015, a été animé par [[Yves Calvi]] ?
 
-Quel jeu télévisé français, dont le succès était tel qu'il a enregistré 2300 épisodes entre 1989 et 1997, a introduit des millions de téléspectateurs aux défis linguistiques ?
-
-Quel programme télévisé a popularisé la passion des grilles de mots dans les foyers français avec son célèbre présentateur surnommé [[Maître Capello]] ?
+Quel programme politique de France 2 a d'abord été présenté par [[Arlette Chabot]], à partir de 1997 ?
 
 ###### Description
 
@@ -40,3 +38,11 @@ L'émission, connue pour sa capacité à attirer des personnalités de premier p
 Fait étonnant, l'émission a réussi à rassembler des audiences records, atteignant jusqu'à 3,5 millions de téléspectateurs lors d'épisodes clé, ce qui était exceptionnel pour une émission de ce genre à l'époque. 
 
 "Mots croisés" a tiré sa révérence le 23 mars 2015, après presque 18 ans de diffusion ininterrompue, devenant ainsi l'un des programmes de débat politique les plus durables de la télévision française.
+
+###### Archives questions
+
+Quelle émission française emblématique, animée par [[Jacques Capelovici]], était basée sur un jeu de mots et diffusée sur [[FR3]] à partir de 1989 jusqu'en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel jeu télévisé français, dont le succès était tel qu'il a enregistré 2300 épisodes entre 1989 et 1997, a introduit des millions de téléspectateurs aux défis linguistiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé a popularisé la passion des grilles de mots dans les foyers français avec son célèbre présentateur surnommé [[Maître Capello]] ? <!-- cm003 archivée 2026-11-23 -->

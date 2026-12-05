@@ -27,11 +27,7 @@ culture_g_justification: "Figure médiatique française immédiatement associée
 
 ###### Questions
 
-Quel était le nom de scène de [[Germaine Soleil]], célèbre astrologue française qui est apparue régulièrement à la télévision à partir de [[1970]] ?
-
-Qui était l'astrologue devenue célèbre pour son émission quotidienne à la radio sur [[RTL]] dès [[1977]] et qui portait souvent des turbans colorés ?
-
-Quel personnage médiatique a été parodié dans les années [[1980]] par [[Les Inconnus]] et qui est devenu synonyme de prédictions astrologiques en France ?
+Quelle astrologue française, née en 1913 à Paris, est morte en 1996 à [[Levallois-Perret]] ?
 
 ###### Description
 
@@ -42,3 +38,11 @@ Née en [[1913]], elle est devenue une figure incontournable des années 1980 av
 Un fait étonnant concernant Madame Soleil est qu'en 1989, elle a été élue "femme la plus crédible de France" dans un sondage réalisé par l'Ifop, un honneur souvent réservé à des journalistes ou personnalités politiques. 
 
 Elle a poursuivi ses prédictions et conseils astrologiques jusqu'à sa mort en [[1996]], laissant un héritage inoubliable dans le domaine de l'astrologie médiatique français.
+
+###### Archives questions
+
+Quel était le nom de scène de [[Germaine Soleil]], célèbre astrologue française qui est apparue régulièrement à la télévision à partir de [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui était l'astrologue devenue célèbre pour son émission quotidienne à la radio sur [[RTL]] dès [[1977]] et qui portait souvent des turbans colorés ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage médiatique a été parodié dans les années [[1980]] par [[Les Inconnus]] et qui est devenu synonyme de prédictions astrologiques en France ? <!-- cm003 archivée 2026-11-23 -->

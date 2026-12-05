@@ -30,7 +30,7 @@ culture_g_justification: "Le musée d'Orsay est une référence majeure des quiz
 
 ###### Questions
 
-Quel musée parisien, installé dans l'ancienne [[gare d'Orsay]] depuis 1986, abrite l'une des plus grandes collections d'œuvres d'[[art impressionniste]] au monde ?
+Quel musée parisien, inauguré en 1986, occupe une ancienne gare construite par [[Victor Laloux]] ?
 
 Dans quel établissement, situé sur la rive gauche de la [[Seine]], peut-on admirer des chefs-d'œuvre de [[Monet]], [[Van Gogh]] et [[Renoir]], datant principalement de la période de 1848 à 1914 ?
 
@@ -39,3 +39,7 @@ Quel musée, inauguré par le président [[François Mitterrand]] en 1986, est r
 ###### Description
 
 Le [[Musée d'Orsay]], situé à [[Paris]], est un célèbre musée d'art qui se consacre principalement à l'art occidental de la période allant de 1848 à 1914. Installé dans l'ancienne gare d'Orsay, ce bâtiment remarquable a été reconverti en musée et a ouvert ses portes au public en 1986. Fait étonnant, le [[Musée d'Orsay]] abrite la plus grande collection de peintures impressionnistes au monde, dont certaines œuvres majeures de [[Claude Monet]], [[Edouard Manet]] et [[Vincent van Gogh]]. En 1971, le bâtiment a failli être démoli, et l'idée de le transformer en musée a émergé seulement à la fin des années 1970, une décision qui a contribué à préserver ce joyau architectural.
+
+###### Archives questions
+
+Quel musée parisien, installé dans l'ancienne [[gare d'Orsay]] depuis 1986, abrite l'une des plus grandes collections d'œuvres d'[[art impressionniste]] au monde ? <!-- cm003 remplacée 2026-11-23 -->

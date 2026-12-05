@@ -31,7 +31,7 @@ culture_g_justification: "Œuvre de Karen Blixen connue aussi par son adaptation
 
 Quel film de Gabriel Axel, sorti en 1987, est une adaptation de la nouvelle éponyme de [[Karen Blixen]] et a remporté l'[[Oscar du meilleur film étranger]] en 1988 ?
 
-Quel chef-d'œuvre littéraire met en scène le personnage de [[Babette Hersant]], une réfugiée française qui organise un dîner somptueux, marquant un tournant décisif dans la vie des habitants d'un village norvégien ?
+Dans quel récit de [[Karen Blixen]], une Française réfugiée après la [[Commune de Paris]] dépense-t-elle son gain à la loterie pour offrir un dîner somptueux ?
 
 Quel ouvrage publié en 1958 par [[Karen Blixen]] explore les thèmes du sacrifice, de l'art culinaire et de la rédemption à travers l'histoire d'un somptueux repas préparé par une cuisinière talentueuse ? <!-- score: 4 -->
 
@@ -44,3 +44,7 @@ Ce récit enchanteur se déroule dans un petit village danois du XIXe siècle et
 Un fait étonnant à propos de [[Le Festin de Babette]] est qu'il a été adapté en film en 1987 par le réalisateur [[Gabriel Axel]], remportant l'[[Oscar du meilleur film en langue étrangère]] en 1988, ce qui en fit le premier film danois à obtenir cette distinction. 
 
 Connu pour sa somptueuse représentation d'un repas opulent, ce film a notamment éveillé l'intérêt du public pour la gastronomie nordique bien avant que cette cuisine ne devienne tendance au XXIe siècle.
+
+###### Archives questions
+
+Quel chef-d'œuvre littéraire met en scène le personnage de [[Babette Hersant]], une réfugiée française qui organise un dîner somptueux, marquant un tournant décisif dans la vie des habitants d'un village norvégien ? <!-- cm003 remplacée 2026-11-23 -->

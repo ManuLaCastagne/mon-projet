@@ -30,11 +30,9 @@ culture_g_justification: "Dessinatrice devenue très connue par l’attentat de 
 
 ###### Questions
 
-Quel est le pseudonyme utilisé par [[Corinne Rey]], la dessinatrice qui a travaillé pour le journal [[Charlie Hebdo]] en 2015 ?
+Sous quel pseudonyme [[Corinne Rey]], née en 1982 à [[Annemasse]], signe-t-elle ses dessins de presse ?
 
-Quelle dessinatrice française a remporté le [[Prix Varenne]] en 2009 pour son travail sur [[Charlie Hebdo]] ?
-
-Quelle célèbre dessinatrice a été prise en otage lors de l'attentat de [[Charlie Hebdo]] le 7 janvier 2015, mais a survécu en ignorant les terroristes [[Saïd Kouachi]] et [[Chérif Kouachi]] ?
+Quelle illustratrice de « [[Charlie Hebdo]] » a été contrainte par les frères [[Chérif Kouachi|Kouachi]] de composer le code d'entrée des locaux du journal, le 7 janvier 2015 ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Elle a survécu à l'attaque tragique contre le siège de la rédaction le 7 jan
 Coco a étudié à l'[[École nationale supérieure des Arts Décoratifs]] de Paris, où elle a affiné son style distinctif qui mêle humour caustique et critique sociale. 
 
 Fait étonnant : Coco détient le record d'être la première femme à avoir occupé le poste de rédactrice en chef du numéro spécial du journal satirique en janvier 2015, ce qui en fait une pionnière dans un milieu majoritairement masculin.
+
+###### Archives questions
+
+Quel est le pseudonyme utilisé par [[Corinne Rey]], la dessinatrice qui a travaillé pour le journal [[Charlie Hebdo]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle dessinatrice française a remporté le [[Prix Varenne]] en 2009 pour son travail sur [[Charlie Hebdo]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle célèbre dessinatrice a été prise en otage lors de l'attentat de [[Charlie Hebdo]] le 7 janvier 2015, mais a survécu en ignorant les terroristes [[Saïd Kouachi]] et [[Chérif Kouachi]] ? <!-- cm003 remplacée 2026-11-23 -->

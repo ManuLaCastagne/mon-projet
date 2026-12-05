@@ -25,9 +25,9 @@ culture_g_justification: "Talk-show majeur de Canal+, exploitable par ses animat
 
 ###### Questions
 
-Quel programme télévisé français diffusé de [[2004]] à [[2015]] sur [[Canal+]] a été présenté par des animateurs comme [[Michel Denisot]], [[Maïtena Biraben]] et [[Antoine de Caunes]]? <!-- score: 4 -->
+Quel talk-show de [[Canal+]], lancé en 2004, a été présenté successivement par [[Michel Denisot]], [[Antoine de Caunes]] et [[Maïtena Biraben]] ?
 
-Quel talk-show quotidien a été connu pour son segment humoristique "Le Petit Journal" avant qu'il ne devienne une émission à part entière en [[2011]]? <!-- score: 4 -->
+Quel talk-show quotidien de [[Canal+]] a vu la séquence de [[Yann Barthès]] devenir un programme autonome en 2011 ?
 
 ###### Description
 
@@ -38,3 +38,9 @@ L'émission a su mêler actualité, culture et humour, attirant de nombreuses pe
 Un fait étonnant à mentionner est que lors de sa diffusion en direct le 7 mai [[2012]], jour de l'élection présidentielle française, l'émission a atteint un pic d'audience record de plus de 3,7 millions de téléspectateurs, un chiffre exceptionnel pour une chaîne cryptée. 
 
 [[Le Grand Journal]] a marqué l'histoire de la télévision française par son format innovant et sa capacité à captiver un public varié pendant plus d'une décennie.
+
+###### Archives questions
+
+Quel talk-show quotidien a été connu pour son segment humoristique "Le Petit Journal" avant qu'il ne devienne une émission à part entière en [[2011]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé français diffusé de [[2004]] à [[2015]] sur [[Canal+]] a été présenté par des animateurs comme [[Michel Denisot]], [[Maïtena Biraben]] et [[Antoine de Caunes]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

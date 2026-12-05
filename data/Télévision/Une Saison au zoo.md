@@ -29,9 +29,7 @@ culture_g_justification: "Programme apprécié consacré à un zoo, mais dont le
 
 Quel programme télévisé, lancé en [[2014]], suit le quotidien du [[zoo de La Flèche]] et ses soigneurs ? <!-- score: 4 -->
 
-Dans quelle émission les équipes de tournage ont-elles célébré la naissance de bébés [[lémuriens]] et [[tigres blancs]], captivant ainsi les téléspectateurs ?
-
-Quel documentaire télévisé français a atteint sa dixième saison en [[2019]], devenant un incontournable pour les fans d'animaux et de vie sauvage ?
+Quelle série documentaire de [[France 4]], diffusée de 2014 à 2022, suit le quotidien du zoo de [[La Flèche]] ?
 
 ###### Description
 
@@ -42,3 +40,9 @@ Produite par [[Banijay Productions]], elle met en lumière le travail des soigne
 Un fait peu connu est que l'émission a battu un record en atteignant près de 500 000 téléspectateurs par épisode lors de sa douzième saison, un score remarquable pour une chaîne numérique comme [[France 4]]. 
 
 Le programme a également su attirer l'attention grâce à son approche éducative et divertissante, sensibilisant le public à la préservation des espèces menacées.
+
+###### Archives questions
+
+Quel documentaire télévisé français a atteint sa dixième saison en [[2019]], devenant un incontournable pour les fans d'animaux et de vie sauvage ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle émission les équipes de tournage ont-elles célébré la naissance de bébés [[lémuriens]] et [[tigres blancs]], captivant ainsi les téléspectateurs ? <!-- cm003 archivée 2026-11-23 -->

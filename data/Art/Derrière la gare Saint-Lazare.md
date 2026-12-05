@@ -28,11 +28,7 @@ culture_g_justification: "Photographie emblématique de Cartier-Bresson, utile p
 
 ###### Questions
 
-Quelle célèbre photographie en noir et blanc prise par [[Henri Cartier-Bresson]] en 1932 fait partie de ses œuvres emblématiques et capture un moment décisif près de [[la gare Saint-Lazare]] ?
-
 Dans quel célèbre cliché, pris par [[Henri Cartier-Bresson]], peut-on voir un homme sautant par-dessus une flaque d'eau, immortalisé derrière une gare parisienne en 1932 ?
-
-Quel lieu parisien est immortalisé dans le célèbre cliché pris par [[Henri Cartier-Bresson]] où un homme semble voler au-dessus d'une flaque d'eau en 1932 ?
 
 ###### Description
 
@@ -43,3 +39,9 @@ Ce cliché, capturé à l'extérieur de la [[gare Saint-Lazare]] à [[Paris]], r
 Fait intriguant, cette image a été réalisée avec un appareil [[Leica]], sans recadrage ultérieur, ce qui témoigne de l'incroyable capacité du photographe à saisir la parfaite composition en un seul clic. 
 
 En outre, bien que souvent associée au mouvement surréaliste, l'œuvre n'a pas été mise en scène, ce qui accentue l'habileté du photographe à capturer l'imprévu, une prouesse souvent discutée dans les cercles artistiques et qui pourrait constituer une question dans un quiz télévisé.
+
+###### Archives questions
+
+Quelle célèbre photographie en noir et blanc prise par [[Henri Cartier-Bresson]] en 1932 fait partie de ses œuvres emblématiques et capture un moment décisif près de [[la gare Saint-Lazare]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel lieu parisien est immortalisé dans le célèbre cliché pris par [[Henri Cartier-Bresson]] où un homme semble voler au-dessus d'une flaque d'eau en 1932 ? <!-- cm003 archivée 2026-11-23 -->

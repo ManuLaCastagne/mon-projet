@@ -25,11 +25,11 @@ culture_g_justification: "Grand classique des variétés françaises associé à
 
 ###### Questions
 
-Dans quelle émission télévisée française, diffusée initialement en [[1982]], les plus grandes célébrités internationales de la musique ont-elles été invitées à Paris ?
+Quel programme de variétés présenté par [[Michel Drucker]] était réalisé en direct du pavillon Gabriel, à Paris ?
 
 Quel programme de divertissement, animé par [[Michel Drucker]], a été diffusé chaque samedi soir entre [[1982]] et [[1990]], devenant un rendez-vous incontournable du petit écran ?
 
-Quelle émission emblématique de la télévision française a été filmée sur la célèbre avenue parisienne, accueillant des artistes comme [[Madonna]] ou [[Johnny Hallyday]] ?
+Quel programme de variétés d'[[Antenne 2]] avait un générique de 1989 conçu par [[Étienne Robial]] et chorégraphié par Redha ?
 
 ###### Description
 
@@ -40,3 +40,9 @@ Elle est rapidement devenue un rendez-vous incontournable pour les téléspectat
 Fait étonnant, le record d'audience de l'émission a été atteint le 11 juin 1988, avec plus de 14 millions de téléspectateurs, ce qui en fait l'une des émissions de variétés les plus regardées de l'époque. 
 
 Après sa première diffusion jusqu'en 1990, "Champs-Élysées" a fait l'objet de plusieurs retours, notamment en 2010 et 2011, témoignant de son statut emblématique dans l'univers télévisuel français.
+
+###### Archives questions
+
+Dans quelle émission télévisée française, diffusée initialement en [[1982]], les plus grandes célébrités internationales de la musique ont-elles été invitées à Paris ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission emblématique de la télévision française a été filmée sur la célèbre avenue parisienne, accueillant des artistes comme [[Madonna]] ou [[Johnny Hallyday]] ? <!-- cm003 remplacée 2026-11-23 -->

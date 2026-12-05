@@ -30,11 +30,11 @@ culture_g_justification: "Sculpture contemporaine très reconnaissable, utile po
 
 ###### Questions
 
-Quel est le nom de la sculpture géante représentant une araignée créée par [[Louise Bourgeois]] en 1999 ? <!-- score: 6 -->
+Quelle araignée géante de [[Louise Bourgeois]], créée en 1999, est dédiée à la mère de l'artiste ?
   
-Quelle sculpture monumentale est située devant le [[Musée Guggenheim]] de [[Bilbao]] depuis l'année 2001 ?  
+Quelle œuvre monumentale en forme d'araignée se dresse devant le [[Musée Guggenheim Bilbao|musée Guggenheim de Bilbao]] ?
   
-Quel chef-d'œuvre en forme d'araignée mesure plus de dix mètres de hauteur et est visible au [[Musée des beaux-arts du Canada]] depuis 2005 ?
+Quelle araignée monumentale de Louise Bourgeois est exposée devant le [[Musée des beaux-arts du Canada]], à Ottawa ?
 
 ###### Description
 
@@ -45,3 +45,11 @@ Cette œuvre imposante, mesurant plus de 10 mètres de hauteur et réalisée en 
 Fait étonnant, "Maman" est considérée comme l'une des sculptures les plus grandes jamais réalisées par une artiste féminine, et elle symbolise à la fois la protection, la maternité et la trahison.
 
 En 2008, une version de "Maman" a été vendue aux enchères pour plus de 10,7 millions de dollars, établissant à l'époque un record pour une sculpture d'une artiste féminine.
+
+###### Archives questions
+
+Quel est le nom de la sculpture géante représentant une araignée créée par [[Louise Bourgeois]] en 1999 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle sculpture monumentale est située devant le [[Musée Guggenheim]] de [[Bilbao]] depuis l'année 2001 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chef-d'œuvre en forme d'araignée mesure plus de dix mètres de hauteur et est visible au [[Musée des beaux-arts du Canada]] depuis 2005 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -33,9 +33,7 @@ Dans quel roman de [[Daniel Pennac]] publié en 1985 retrouve-t-on le premier vo
 
 Quel roman paru en 1985 est le 1er volet de la série de Daniel Pennac dont le héros est Benjamin Malaussène ?
 
-Quel livre qui fait partie de la série de la [[Saga Malaussène]] démarre avec une explosion mystérieuse au grand magasin [[Au Bonheur Parisien]] et capte l'attention par son mélange de comédie et de polar ? <!-- score: 4 -->
-
-Dans quel ouvrage littéraire le personnage principal Benjamin Malaussène doit-il naviguer à travers une série de catastrophes au sein du grand magasin [[Au Bonheur Parisien]] ?
+Dans quel roman de [[Daniel Pennac]], dont le titre s'inspire d'un roman d'[[Émile Zola]], des bombes explosent-elles dans un grand magasin ?
 
 ###### Description
 
@@ -46,3 +44,9 @@ Le livre est le premier volume de ce qui deviendra la [[saga Malaussène]], une 
 Un fait étonnant à noter est que malgré son succès international, [[Au bonheur des ogres]] a été porté à l'écran en 2013, soit pratiquement trois décennies après sa publication, ce qui est relativement inhabituel pour des ouvrages de son calibre. 
 
 L'action du roman se situe principalement dans le quartier de [[Belleville]] à [[Paris]], un choix qui souligne l'attachement de [[Pennac]] à la diversité culturelle et sociale foisonnante de la capitale française.
+
+###### Archives questions
+
+Quel livre qui fait partie de la série de la [[Saga Malaussène]] démarre avec une explosion mystérieuse au grand magasin [[Au Bonheur Parisien]] et capte l'attention par son mélange de comédie et de polar ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel ouvrage littéraire le personnage principal Benjamin Malaussène doit-il naviguer à travers une série de catastrophes au sein du grand magasin [[Au Bonheur Parisien]] ? <!-- cm003 remplacée 2026-11-23 -->

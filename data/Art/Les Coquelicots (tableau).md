@@ -30,11 +30,9 @@ culture_g_justification: "Tableau impressionniste populaire de Monet, mais gén�
 
 ###### Questions
 
-Quel tableau, peint par [[Claude Monet]] en 1873, représente un champ de coquelicots et se trouve aujourd'hui au [[Musée d'Orsay]] à [[Paris]] ? 
+Quelle toile de [[Claude Monet]], terminée en 1873, montre une promenade dans un champ fleuri de rouge ?
 
 Comment s'intitule le chef-d'œuvre de [[Claude Monet]], réalisé en 1873, qui illustre la jolie scène d'une prairie en fleurs, affiché au [[Musée d'Orsay]] ?
-
-Quel est le nom du tableau créé par [[Claude Monet]] en 1873, représentant un paysage champêtre printanier et exposé dans le célèbre [[Musée d'Orsay]] ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Cette œuvre met en évidence l'habileté de Monet à saisir la lumière naturel
 Un fait étonnant et peu connu à propos de ce tableau est qu'il fut l'une des œuvres exposées lors de la toute première exposition impressionniste à Paris en 1874, un événement qui a marqué un tournant décisif dans l'histoire de l'art.
 
 Intéressant également, ce tableau est aujourd'hui conservé au musée d'Orsay à [[Paris]], un lieu incontournable pour les amateurs d'art du monde entier.
+
+###### Archives questions
+
+Quel tableau, peint par [[Claude Monet]] en 1873, représente un champ de coquelicots et se trouve aujourd'hui au [[Musée d'Orsay]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du tableau créé par [[Claude Monet]] en 1873, représentant un paysage champêtre printanier et exposé dans le célèbre [[Musée d'Orsay]] ? <!-- cm003 archivée 2026-11-23 -->

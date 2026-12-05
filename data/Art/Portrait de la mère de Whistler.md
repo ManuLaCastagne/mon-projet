@@ -5,4 +5,8 @@ culture_g_justification: "Le tableau de Whistler est très reconnaissable et sou
 
 ###### Questions
 
-Quel est l'autre nom de la peinture "[[Arrangement en gris et noir n°1]]" peinte en 1871 par [[James Abbott McNeill Whistler]] ?
+Sous quel autre nom connaît-on l'« Arrangement en gris et noir n° 1 », peint en 1871 et conservé au [[musée d'Orsay]] ?
+
+###### Archives questions
+
+Quel est l'autre nom de la peinture "[[Arrangement en gris et noir n°1]]" peinte en 1871 par [[James Abbott McNeill Whistler]] ? <!-- cm003 remplacée 2026-11-23 -->

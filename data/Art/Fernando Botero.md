@@ -30,11 +30,9 @@ culture_g_justification: "Botero est immédiatement identifiable par ses formes 
 
 ###### Questions
 
-Quel artiste colombien, connu pour ses sculptures aux formes arrondies, a créé une série d'œuvres en 2005 inspirées des abus dans la prison d'[[Abou Ghraib]] ?
+Quel artiste colombien a consacré en 2005 une série d'œuvres aux sévices de la prison d'[[Abou Ghraib]] ?
 
-Quel peintre et sculpteur célèbre pour ses personnages aux proportions exagérément larges et voluptueuses est né à [[Medellín]], en [[Colombie]], en 1932 ?
-
-Quel artiste a réalisé la sculpture monumentale intitulée "[[Cheval de Botero]]", installée à Paris, devant le [[Musée d'Orsay]], en 1992 ?
+Quel peintre et sculpteur, né à [[Medellín]] en 1932 et mort en 2023, peint des personnages aux formes rondes et voluptueuses ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Un fait étonnant est que sa sculpture monumentale intitulée "Cheval", réalis�
 La signature artistique de [[Botero]] est parfois qualifiée de "boterismo", et elle évoque une critique subtile de la société par le biais de ses formes généreuses et humoristiques. 
 
 En 2005, il a créé une série d'œuvres provocatrices dénonçant les abus dans la prison d'[[Abou Ghraib]], illustrant son engagement pour les droits de l'homme à travers son art.
+
+###### Archives questions
+
+Quel artiste a réalisé la sculpture monumentale intitulée "[[Cheval de Botero]]", installée à Paris, devant le [[Musée d'Orsay]], en 1992 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel artiste colombien, connu pour ses sculptures aux formes arrondies, a créé une série d'œuvres en 2005 inspirées des abus dans la prison d'[[Abou Ghraib]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre et sculpteur célèbre pour ses personnages aux proportions exagérément larges et voluptueuses est né à [[Medellín]], en [[Colombie]], en 1932 ? <!-- cm003 remplacée 2026-11-23 -->
