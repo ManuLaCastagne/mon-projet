@@ -27,7 +27,7 @@ culture_g_justification: "Série d’espionnage classique liée à la Guerre fro
 
 ###### Questions
 
-Dans quelle série télévisée des années 1960 deux agents secrets, [[Napoleon Solo]] et [[Illya Kuryakin]], travaillent-ils pour l'organisation [[U.N.C.L.E.]] ?
+Dans quelle série des années 1960 deux espions, [[Napoleon Solo]] et [[Illya Kuryakin]], travaillent-ils pour l'organisation U.N.C.L.E. ?
 
 Quel programme télévisé américain, diffusé pour la première fois en [[1964]], a connu une adaptation cinématographique en [[2015]] réalisée par [[Guy Ritchie]] ?
 
@@ -42,3 +42,7 @@ Elle mettait en vedette [[Robert Vaughn]] dans le rôle de [[Napoleon Solo]] et 
 Fait étonnant, l'acteur [[David McCallum]] est devenu si populaire grâce à son rôle que son personnage, [[Illya Kuryakin]], a reçu plus de 70 000 lettres de fans en un seul mois — un record impressionnant à l'époque pour un personnage de série télévisée. 
 
 La série a inspiré un film éponyme en [[2015]], réalisé par [[Guy Ritchie]] et mettant en vedette [[Henry Cavill]] et [[Armie Hammer]].
+
+###### Archives questions
+
+Dans quelle série télévisée des années 1960 deux agents secrets, [[Napoleon Solo]] et [[Illya Kuryakin]], travaillent-ils pour l'organisation [[U.N.C.L.E.]] ? <!-- cm003 remplacée 2026-11-23 -->

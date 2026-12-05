@@ -27,9 +27,9 @@ culture_g_justification: "Émission jeunesse nostalgique de TF1, connue des gén
 
 ###### Questions
 
-Dans quelle émission jeunesse des années 1980 pouvait-on retrouver les mascottes [[Cococinel]] et [[Isidore]] ? 
+Dans quel programme jeunesse des années 1980 trouvait-on les lapins Isidore et Clémentine, puis le hérisson Arsinoé ?
 
-Quel programme télévisé diffusé sur [[TF1]] a marqué les vacances des enfants entre [[1980]] et [[1987]] ? 
+Quel programme jeunesse de [[TF1]], diffusé de 1980 à 1987, a succédé à « Acilion et sa bande » ?
 
 Dans quelle émission a-t-on pu écouter la voix de [[Claude Pierrard]] en tant que présentateur ?
 
@@ -42,3 +42,9 @@ Ce programme aimait captiver les enfants pendant les vacances scolaires en leur 
 Fait surprenant, [[Croque-Vacances]] a accueilli la première diffusion française de la célèbre série animée "[[Les Schtroumpfs]]", ce qui a marqué un tournant dans le public cible de libertés d’horaires dédiées aux enfants. 
 
 Moins connu, [[Croque-Vacances]] a organisé un événement spécial lors duquel un spectateur a été sélectionné pour avoir une journée complète avec [[Claude Pierrard]] et l’équipe des marionnettes, une initiative rare pour l’époque, témoignage de l'engagement de l’émission auprès de son jeune public.
+
+###### Archives questions
+
+Quel programme télévisé diffusé sur [[TF1]] a marqué les vacances des enfants entre [[1980]] et [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle émission jeunesse des années 1980 pouvait-on retrouver les mascottes [[Cococinel]] et [[Isidore]] ? <!-- cm003 remplacée 2026-11-23 -->

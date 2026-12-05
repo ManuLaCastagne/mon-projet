@@ -27,11 +27,9 @@ culture_g_justification: "Présentateur de journaux télévisés connu du public
 
 ###### Questions
 
-Quel présentateur de [[journal télévisé]], occupant une place importante sur [[France 2]], a remplacé [[David Pujadas]] à partir de l'année [[2017]] ?
+Quel journaliste a présenté sur France 2 le magazine économique « Tout compte fait » de 2015 à 2020 ?
 
-Quel journaliste, reconnu pour son rôle d'intervieweur lors de l'émission spéciale "Vous avez la parole" en [[2020]], partage son prénom avec [[Julian Assange]] ?
-
-Qui a été élu animateur préféré des Français en [[2022]], après son retour sur [[France 2]] pour le [[journal de 13 heures]] ?
+Quel journaliste, né à [[Blois]] en 1980, présente le journal de 13 heures de [[France 2]] depuis le 4 janvier 2021 ?
 
 ###### Description
 
@@ -42,3 +40,11 @@ Il a commencé sa carrière à [[Bloomberg TV]] avant de rejoindre [[i>Télé]] 
 En 2011, il devient le joker du journal télévisé de 20 heures de [[France 2]], avant d'être titularisé comme présentateur du 13 heures de la chaîne en 2021. 
 
 Un fait étonnant sur [[Julian Bugier]] est qu'il a participé au marathon de [[New York]] en 2018, terminant la course en un temps impressionnant de 3 heures et 36 minutes, un exploit peu connu qui illustre sa passion pour le sport.
+
+###### Archives questions
+
+Quel journaliste, reconnu pour son rôle d'intervieweur lors de l'émission spéciale "Vous avez la parole" en [[2020]], partage son prénom avec [[Julian Assange]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel présentateur de [[journal télévisé]], occupant une place importante sur [[France 2]], a remplacé [[David Pujadas]] à partir de l'année [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été élu animateur préféré des Français en [[2022]], après son retour sur [[France 2]] pour le [[journal de 13 heures]] ? <!-- cm003 archivée 2026-11-23 -->

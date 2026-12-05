@@ -29,7 +29,7 @@ culture_g_justification: "Série policière française de longue durée, mais es
 
 Quelle série policière française, diffusée pour la première fois en [[1999]] sur [[France 2]], met en scène les enquêtes du juge [[Nicolas Rovère]] et de la lieutenant [[Chantal Lechat]] ?
 
-Quel programme télévisé a pour décor principal le [[Palais de Justice]] de [[Paris]] et a vu apparaitre son dernier épisode en [[2017]] après 18 ans de diffusion ?
+Quelle série policière de [[France 2]], diffusée de 1999 à 2017, tire son nom d'une voie de l'île de la Cité ?
 ###### Description
 
 [[Boulevard du Palais]] est une série télévisée policière française diffusée sur [[France 2]] de 1999 à 2017, mettant en scène le duo du juge [[Nadia Lintz]] et du légiste [[Philippe Rovère]]. 
@@ -39,3 +39,7 @@ Elle est connue pour ses décors authentiques, filmés principalement au Palais 
 Fait étonnant, c'est l'une des rares séries à avoir eu trois interprètes différents pour le rôle principal féminin : [[Anne Richard]], [[Florence Pernel]] et [[Sandrine Bonnaire]]. 
 
 Avec ses 20 saisons, "Boulevard du Palais" détient le record de longévité parmi les séries policières françaises, ayant permis à de nombreux acteurs de passage de se faire un nom, comme [[Michaël Youn]] dans un épisode en 2001.
+
+###### Archives questions
+
+Quel programme télévisé a pour décor principal le [[Palais de Justice]] de [[Paris]] et a vu apparaitre son dernier épisode en [[2017]] après 18 ans de diffusion ? <!-- cm003 remplacée 2026-11-23 -->

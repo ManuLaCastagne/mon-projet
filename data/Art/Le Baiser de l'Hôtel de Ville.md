@@ -30,11 +30,9 @@ culture_g_justification: "Photographie iconique de Doisneau, elle permet des que
 
 ###### Questions
 
-Dans quelle célèbre photographie noir et blanc de 1950, prise par [[Robert Doisneau]], peut-on voir un couple s'embrasser passionnément dans une rue parisienne, devenue une icône de [[l'amour en ville]] ?
+Quelle photographie en noir et blanc de [[Robert Doisneau]], prise en 1950, montre un couple s'embrassant en marchant sur un trottoir ?
 
-Quel cliché emblématique, immortalisé à proximité de l'[[Hôtel de Ville de Paris]], a été publié pour la première fois dans le magazine [[Life]] en 1950, captivant l'imaginaire collectif par sa scène romantique ?
-
-Quel chef-d'œuvre photographique, ressuscitant l'esprit de [[Paris]] d'après-guerre et célèbre pour sa spontanéité orchestrée, a été pris par [[Robert Doisneau]] en 1950, et représente un couple s'embrassant au milieu d'une foule urbaine ?
+Quelle photographie, parue dans le magazine « [[Life]] » en 1950, montre un couple s'embrassant devant une terrasse de café parisienne ?
 
 ###### Description
 
@@ -45,3 +43,11 @@ Ce cliché est devenu une icône romantique mais a également été au cœur d'u
 Un fait étonnant est que la photographie originale signée a été vendue aux enchères pour une somme record de 155 000 euros en 2005, témoignant de sa valeur artistique et historique. 
 
 Aujourd'hui, "Le Baiser de l'Hôtel de Ville" continue d'être un symbole universel de l'amour et de l'art photographique du XXe siècle, conservant sa magie malgré la controverse qui l'entoure.
+
+###### Archives questions
+
+Quel cliché emblématique, immortalisé à proximité de l'[[Hôtel de Ville de Paris]], a été publié pour la première fois dans le magazine [[Life]] en 1950, captivant l'imaginaire collectif par sa scène romantique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle célèbre photographie noir et blanc de 1950, prise par [[Robert Doisneau]], peut-on voir un couple s'embrasser passionnément dans une rue parisienne, devenue une icône de [[l'amour en ville]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chef-d'œuvre photographique, ressuscitant l'esprit de [[Paris]] d'après-guerre et célèbre pour sa spontanéité orchestrée, a été pris par [[Robert Doisneau]] en 1950, et représente un couple s'embrassant au milieu d'une foule urbaine ? <!-- cm003 archivée 2026-11-23 -->

@@ -26,7 +26,7 @@ culture_g_justification: "Personnalité récente de télé-réalité et influenc
 
 ###### Questions
 
-Quelle star des réseaux sociaux, connue pour avoir commencé sa carrière en participant à [[Les Princes de l'amour]], est aussi le fils du présentateur [[Benjamin Castaldi]] ?
+Quel candidat de téléréalité, révélé par « [[Les Princes de l'amour]] », est le fils de l'animateur de « [[Loft Story]] » ?
 ###### Description
 
 [[Simon Castaldi]], né en 2000, est le fils du célèbre animateur de télévision [[Benjamin Castaldi]] et de l'animatrice [[Valérie Sapienza]]. Il s'est fait connaître en participant à l'émission de télé-réalité "[[Les Princes et les Princesses de l'Amour]]" en 2020, marquant ses débuts dans le monde de la télévision.
@@ -34,3 +34,7 @@ Quelle star des réseaux sociaux, connue pour avoir commencé sa carrière en pa
 En dehors des caméras, il a étudié à [[l'École Supérieure de Gestion]], prouvant qu'il valorise l'éducation en parallèle de sa carrière médiatique.
 
 Fait étonnant, en 2021, lors de sa participation à l'émission "[[Objectif Reste du Monde]]", il a été le plus jeune concurrent à remporter trois épreuves consécutives lors de la même semaine, un record qui intrigue les amateurs de jeux télévisés et passionnés de télé-réalité.
+
+###### Archives questions
+
+Quelle star des réseaux sociaux, connue pour avoir commencé sa carrière en participant à [[Les Princes de l'amour]], est aussi le fils du présentateur [[Benjamin Castaldi]] ? <!-- cm003 remplacée 2026-11-23 -->
