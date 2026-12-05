@@ -39,4 +39,4 @@ Quel compositeur d'opéras, dont l'image et les œuvres ont servi pendant l'unif
 
 Plusieurs de ses airs sont entrés dans la culture populaire : « La donna è mobile » de « Rigoletto », le « Brindisi » de [[La Traviata]], le « Va, pensiero » de « [[Nabucco]] » et la « [[Marche triomphale]] » d'[[Aïda]]. 
 
-Peu engagé politiquement, il laisse utiliser son image et ses œuvres pendant l'unification italienne et reste associé au Risorgimento, aux côtés de Giuseppe Garibaldi et de Camillo Cavour. Pendant le [[Risorgimento]], le cri « Viva V.E.R.D.I. ! » signifie aussi « Victor-Emmanuel Roi d'Italie » par le roi [[Victor-Emmanuel II]].
+*Peu* engagé politiquement, il laisse utiliser son image et ses œuvres pendant l'unification italienne et reste associé au Risorgimento, aux côtés de Giuseppe Garibaldi et de Camillo Cavour. Pendant le [[Risorgimento]], le cri « Viva V.E.R.D.I. ! » signifie aussi « Victor-Emmanuel Roi d'Italie » par le roi [[Victor-Emmanuel II]].
