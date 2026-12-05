@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Sport/Hristo Stoichkov.md",
+                "file": "Musique/Giuseppe Verdi.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/La Favorite.md",
+                "file": "Musique/Giuseppe Verdi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "La Favorite"
+              "title": "Giuseppe Verdi"
             }
           }
         ],
@@ -334,7 +334,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -351,6 +352,10 @@
   },
   "active": "31fedab33136307e",
   "lastOpenFiles": [
+    "Culture générale/Garibaldi.md",
+    "Musique/Giuseppe Verdi.md",
+    "Histoire/Victor-Emmanuel II.md",
+    "Cinéma/La Favorite.md",
     "Sport/Hristo Stoichkov.md",
     "Cinéma/Des gens comme les autres.md",
     "Sport/Nadia Comaneci.md",
@@ -373,10 +378,6 @@
     "Histoire/Eva Perón.md",
     "Art/Œufs de Fabergé.md",
     "Art/Édouard Vuillard.md",
-    "Art/Théâtre national populaire.md",
-    "Art/Miss.Tic.md",
-    "Art/Joan Miró.md",
-    "Art/Antoni Tàpies.md",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
