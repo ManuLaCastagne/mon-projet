@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Américain
   - Années_1980
@@ -7,23 +7,23 @@ tags:
 date:
   - 1960/08/17
 debut: 1960
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Oscars du meilleur acteur
-indice_2 : 
+indice_2:
   - Harvey Milk
-indice_3 : 
+indice_3:
   - Into the Wild
-indice_4 : 
+indice_4:
   - Dead Man Walking
-indice_5 : 
+indice_5:
   - Mystic River
-indice_6 : 
+indice_6:
   - réalisateur et acteur
 questions:
- - En 2008, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska?
+  - En 2008, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska?
 culture_g_score: 80
-culture_g_justification: "Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables."
+culture_g_justification: Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables.
 revue_claude: 2026-11-23
 ---
 ![Image de Sean Penn](https://upload.wikimedia.org/wikipedia/commons/6/67/Superpower_%282023%29-61147.jpg)
@@ -34,7 +34,7 @@ Quel acteur joue le condamné à mort Matthew Poncelet face à [[Susan Sarandon]
 
 Quel acteur reçoit en 2012 le Peace Summit Award des lauréats du prix Nobel de la paix pour son action en [[Haïti]] après le séisme ?
 
-Quel acteur réalise [[Into the Wild]] (2007), d'après l'histoire de [[Christopher McCandless]] ?
+En 2008, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska d'après l'histoire de [[Christopher McCandless]] ?
 
 ###### Description
 

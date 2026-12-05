@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Télévision/Droit de réponse.md",
+                "file": "Cinéma/Sean Penn.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Télévision/Droit de réponse.md",
+                "file": "Cinéma/Sean Penn.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Droit de réponse"
+              "title": "Sean Penn"
             }
           }
         ],
@@ -366,6 +366,11 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Cinéma/Thelma et Louise.md",
+    "attachments/Pasted image 20261205185607.png",
+    "Cinéma/Charlize Theron.md",
+    "Littérature/Le Horla.md",
+    "Télévision/Droit de réponse.md",
     "attachments/Pasted image 20261205184456.png",
     "Histoire/Révolution des oeillets.md",
     "attachments/Pasted image 20261205184059.png",
@@ -393,19 +398,14 @@
     "Sport/Ingemar Stenmark.md",
     "Sport/Innsbruck 1976.md",
     "Télévision/Mélanie Dedigama.md",
-    "Cinéma/Luchino Visconti.md",
-    "Géographie/Mont Whitney.md",
-    "Cinéma/Keira Knightley.md",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "attachments/Pasted image 20261004162756.png",
     "attachments/Pasted image 20261004114857.png",
     "attachments/Pasted image 20261002105739.png",
-    "attachments/Pasted image 20261002105737.png",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
     "Culture générale/Sans titre 2.base",
-    "attachments/Pasted image 20260917201129.png",
     "Frises/Scores Culture G.base",
     "Frises/Base de données n°1.base",
     "Culture générale/Sans titre.base",
