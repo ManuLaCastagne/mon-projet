@@ -1,22 +1,20 @@
 ---
-tags: 
+tags:
   - Animaux
-indice_1 : 
+indice_1:
   - Serpent
-indice_2 : 
+indice_2:
   - Colubridae
-indice_3 : 
+indice_3:
   - Squamata
-indice_4 : 
+indice_4:
   - Europe
-indice_5 : 
+indice_5:
   - Serpent d'eau
-indice_6 : 
+indice_6:
   - Symbolisme de la transformation
-questions:
- - Ou dans des zones de broussailles où j'aime me chauffer au soleil. Mesurant parfois 2 m, je suis considérée comme inoffensive. Serpent à pupille ronde.
 culture_g_score: 64
-culture_g_justification: "Serpent courant souvent opposé à la vipère, utile pour des questions de zoologie et de distinction des espèces, mais assez limité."
+culture_g_justification: Serpent courant souvent opposé à la vipère, utile pour des questions de zoologie et de distinction des espèces, mais assez limité.
 ---
 ![Image de Couleuvre](https://upload.wikimedia.org/wikipedia/commons/7/79/Couleuvre_Mus%C3%A9e.jpg)
 
@@ -24,7 +22,7 @@ culture_g_justification: "Serpent courant souvent opposé à la vipère, utile p
 
 Quel animal a inspiré [[Bruce Springsteen]] pour son célèbre morceau "Tunnel of Love" sorti en 1987 ?
 
-Quel reptile commun a surpris les chercheurs en 2022 en s'avérant jouer un rôle clé dans le contrôle biologique des populations de [[campagnol]]s dans les régions agricoles de [[France]] ?
+Quel [[colubridé]] aime se chauffer au soleil, mesure parfois 2 m, est un serpent à écailles lisses et pupilles rondes à la différence de la [[vipère]] ?
 
 Quel serpent est connu pour sa capacité à nager et qui, en 2019, a été identifié comme l'une des menaces pour la biodiversité des [[îles Galápagos]] ?
 
