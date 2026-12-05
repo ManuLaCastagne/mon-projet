@@ -47,7 +47,7 @@ créés par l'application : étiquette `signalement` **ou** corps contenant le m
 (`gh api "repos/ManuLaCastagne/culture-max/issues?state=open&per_page=100"`, en écartant les demandes de fusion) et garder
 ceux qui portent l'un ou l'autre.
 Chaque ligne du corps a la forme `- [type] Thème/Fiche · jeu TV? · « question ou précision »`, type ∈ fausse, mal posée,
-pas pertinente, image, date, description, nom, création, enrichir (voir « Enrichissements demandés par le PO »). Une précision du PO apparaît sous la forme `précision : …` :
+pas pertinente, image, date, description, nom, création, enrichir (voir « Enrichissements demandés par le PO »), indice (voir « Indices de « Qui suis-je ? » »). Une précision du PO apparaît sous la forme `précision : …` :
 c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lot de 100 et passent en premier.
 
 - `fausse` / `mal posée` (question de la section `###### Questions`) : vérifier, puis `corriger` ou `reecrire`
@@ -106,6 +106,21 @@ qui contredirait une règle du coffre) : ne rien modifier et poser **une questio
 ligne. Les fiches modifiées passent par les contrôles, la QA d'un agent séparé et une PR dédiée `cm043/enrichissements-AAAA-MM-JJ`
 (fusion selon la règle des PR de fiches). Compte rendu dans le ticket, ligne par ligne : fait (geste, fiche), question au PO,
 ou impossible (raison).
+
+## Indices de « Qui suis-je ? » (CM-050)
+
+Le jeu « Qui suis-je ? » révèle les clés `indice_1` à `indice_6` de l'en-tête **dans l'ordre**. Ils doivent aller du plus
+vague au plus précis, et aucun ne doit donner la réponse avant les derniers. Règle : on **permute**, on ne réécrit pas.
+Aucun indice n'est modifié, ajouté ni supprimé ; le module `indices.py` le garantit (le reste de la fiche est conservé à l'octet près).
+
+- Signalement `- [indice] Thème/Fiche · « indice N trop révélateur : … »` (`indices.lire(ligne)`) : appliquer
+  `indices.mettre_en_dernier(texte, indice)`, sans recherche web. Ces lignes ne comptent pas dans les 100 questions
+  d'un lot et passent dans la même PR que les fiches du lot. Si l'indice n'est plus dans la fiche, le dire dans le ticket.
+- Lot ordinaire : pour chaque fiche traitée, relire ses indices et, s'ils ne vont pas du vague au précis, appliquer
+  `indices.reordonner(texte, ordre)`. En tête, les indices génériques (domaine, époque, pays, métier) ; à la fin, ceux qui
+  désignent presque à coup sûr la réponse (nom d'un proche, œuvre la plus célèbre, mot du nom de la fiche). Aucune recherche
+  web pour cela : c'est un tri à la lecture. Dans le doute, laisser l'ordre tel quel.
+- Compte rendu : nombre de fiches réordonnées dans le commentaire du lot.
 
 ## Questions d'origine des jeux TV (CM-024, règles du PO du 24/11/2026)
 
