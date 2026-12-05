@@ -23,7 +23,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Émission française culte associée à Michel Polac, aux débats télévisés et à une controverse majeure de l’histoire des médias."
 ---
-![Image de Droit de réponse](https://upload.wikimedia.org/wikipedia/commons/0/0b/NA_droit_de_r%C3%A9ponse_1.pdf)
+![[Pasted image 20261205184456.png]]
 
 ###### Questions
 

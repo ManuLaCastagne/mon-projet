@@ -23,8 +23,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Révolution majeure de l’histoire portugaise, utile pour la dictature, la décolonisation, l’armée et la démocratisation européenne."
 ---
-![Image de Révolution des oeillets](https://upload.wikimedia.org/wikipedia/commons/f/fa/Plaque_rue_de_la_R%C3%A9volution_des_%C5%92illets%2C_Nantes.jpg)
-
+![[Pasted image 20261205184059.png]]
 ###### Questions
 
 Quel événement historique a eu lieu au [[Portugal]] en [[1974]], mettant fin à la dictature de [[l'Estado Novo]] sans effusion de sang ?
