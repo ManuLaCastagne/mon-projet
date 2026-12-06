@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Marius et Jeannette.md",
+                "file": "Cinéma/Scream.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -168,7 +168,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Marius et Jeannette"
+              "title": "Graphique de Scream"
             }
           },
           {
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Marius et Jeannette.md",
+                "file": "Cinéma/Scream.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Marius et Jeannette"
+              "title": "Scream"
             }
           }
         ],
@@ -346,8 +346,10 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "028c50878b1df9c9",
+  "active": "b3f1a0221f6d5019",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261206173312.png",
+    "Cinéma/Marius et Jeannette.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
@@ -380,11 +382,9 @@
     "Histoire/Salvador Allende.md",
     "Histoire/Robert Badinter.md",
     "Histoire/Rigoberta Menchú.md",
-    "Histoire/Légion d'honneur.md",
     "Frises/Scores Culture G.base",
     "attachments/Pasted image 20261004162756.png",
     "attachments/Pasted image 20261004114857.png",
-    "attachments/Pasted image 20261002105739.png",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
     "Frises/Base de données n°1.base",

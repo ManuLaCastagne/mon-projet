@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Origine_:_États-Unis
   - Années_1990
@@ -7,26 +7,25 @@ tags:
 date:
   - 1996/12/20
 debut: 1996
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Ghostface
-indice_2 : 
+indice_2:
   - Masque
-indice_3 : 
+indice_3:
   - Wes Craven
-indice_4 : 
+indice_4:
   - Sidney Prescott
-indice_5 : 
+indice_5:
   - Téléphone
-indice_6 : 
+indice_6:
   - Couteau
 questions:
- - En 1996, dans quel film de Wes Craven un tueur en série se déguise-t-il  afin de commettre ses meurtres?
+  - En 1996, dans quel film de Wes Craven un tueur en série se déguise-t-il  afin de commettre ses meurtres?
 culture_g_score: 76
-culture_g_justification: "Film culte du cinéma d'horreur, régulièrement interrogé grâce à Ghostface, Wes Craven, ses acteurs et son renouvellement du slasher."
+culture_g_justification: Film culte du cinéma d'horreur, régulièrement interrogé grâce à Ghostface, Wes Craven, ses acteurs et son renouvellement du slasher.
 ---
-![Image de Scream](https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Scream_Pastel.jpg)
-
+![[Pasted image 20261206173312.png]]
 ###### Questions
 
 Quel film d'horreur réalisé en 1996 par [[Wes Craven]] a revitalisé le genre du slasher avec ses références métatextuelles ?
