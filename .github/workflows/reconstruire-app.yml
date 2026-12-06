@@ -1,6 +1,9 @@
 # CM-046 : quand le coffre change sur main (fiches ou facettes), demander à Cloudflare de reconstruire l'application
 # Culture Max, pour que les fiches de la nuit arrivent sur l'iPhone sans attendre une fusion dans culture-max.
 #
+# CM-056 : « MAJ auto du coffre » pousse toutes les 10 minutes. Chaque exécution attend 3 minutes avant d'appeler
+# Cloudflare et annule la précédente encore en attente : une rafale de commits ne déclenche qu'une reconstruction.
+#
 # Réglage unique (par le PO) : créer un « Deploy Hook » dans Cloudflare (Workers & Pages > culture-max > Settings >
 # Builds > Deploy Hooks, branche main) et enregistrer son adresse comme secret CULTUREMAX_DEPLOY_HOOK de ce dépôt
 # (Settings > Secrets and variables > Actions). L'adresse est un secret : elle ne doit jamais apparaître dans le dépôt.
@@ -16,8 +19,10 @@ concurrency:
 jobs:
   declencher:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 6
     steps:
+      - name: Attendre la fin d'une éventuelle rafale de commits
+        run: sleep 180
       - name: Déclencher la construction Cloudflare
         env:
           CROCHET: ${{ secrets.CULTUREMAX_DEPLOY_HOOK }}
