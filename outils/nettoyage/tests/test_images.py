@@ -30,3 +30,15 @@ def test_ajout_si_aucune_image():
     t = images.poser_image_choisie(SANS, "Suits", "Suits_logo.png")
     assert t.startswith("---\ntags:\n  - Cinéma\n---\n![Image de Suits](https://upload.wikimedia.org/wikipedia/commons/")
     assert t.endswith("\n\n###### Questions\n\nQ ?\n")
+
+
+def test_image_collee_remplacee_par_le_choix_du_po():
+    """CM-058 : l'image collée dans Obsidian est mise en commentaire, la choisie posée ; rien n'est supprimé."""
+    t = "---\ntags:\n  - Cinéma\n---\n![[Pasted image 20261206173312.png]]\n###### Questions\n\nQuel film ?\n"
+    n = images.poser_image_choisie(t, "Scream", "Scream_poster.jpg")
+    assert "<!-- image remplacée (cm058, choix du PO) : ![[Pasted image 20261206173312.png]] -->" in n
+    assert "![Image de Scream](https://upload.wikimedia.org/wikipedia/commons/" in n and "Scream_poster.jpg)" in n
+    assert n.count("![[Pasted image") == 1 and n.endswith("###### Questions\n\nQuel film ?\n")
+    # une image collée après les questions n'est pas touchée
+    t2 = "---\n---\n###### Questions\n\nQ ?\n![[Pasted image 1.png]]\n"
+    assert "![[Pasted image 1.png]]\n" in images.poser_image_choisie(t2, "X", "X.jpg").split("-->")[-1]
