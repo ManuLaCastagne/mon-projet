@@ -14,7 +14,7 @@ import re
 
 import certifier_tv as ct
 
-LIGNE = re.compile(r"^- \[enrichir\] (?P<theme>[^/\n]+)/(?P<fiche>[^·\n]+?)(?P<tv> · jeu TV)? · « (?P<question>.*) » · intention : « (?P<intention>.*) »\s*$")
+LIGNE = re.compile(r"^- \[enrichir\] (?P<theme>[^/\n]+)/(?P<fiche>[^·\n]+?)(?P<tv> · jeu TV)?(?: · « (?P<question>.*) »)? · intention : « (?P<intention>.*) »\s*$")
 
 
 def marque(date: str | None = None) -> str:

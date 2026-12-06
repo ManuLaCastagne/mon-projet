@@ -56,3 +56,9 @@ def test_description_creee_si_absente():
     sans = FICHE.split("###### Description")[0]
     t = en.ajouter_a_description(sans, "Paragraphe.", "2026-12-03")
     assert t.endswith("###### Description\n\nParagraphe. <!-- cm043 enrichissement 2026-12-03 -->\n")
+
+
+def test_lire_enrichissement_de_fiche_sans_question():
+    """CM-054 : enrichissement depuis la vue fiche, sans question."""
+    d = en.lire("- [enrichir] Anatomie/Ganglion · intention : « Ajouter le lien avec Hippocrate »")
+    assert d["fiche"] == "Ganglion" and d["question"] is None and d["intention"] == "Ajouter le lien avec Hippocrate"

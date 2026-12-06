@@ -83,7 +83,8 @@ c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lo
 
 Le PO note une intention en quelques mots depuis une question de l'application (« Enrichir »). Elle arrive dans les
 tickets de signalements : `- [enrichir] Thème/Fiche · jeu TV? · « question » · intention : « … »`
-(`enrichir.lire(ligne)` en extrait les champs). **Au plus 20 enrichissements par nuit**, traités après les créations et avant
+(`enrichir.lire(ligne)` en extrait les champs). Depuis CM-054, le PO peut aussi enrichir une **fiche entière** depuis la vue
+fiche : la ligne n'a alors pas de « question » (`question` vaut None) et l'intention porte sur la fiche. **Au plus 20 enrichissements par nuit**, traités après les créations et avant
 les lots de nettoyage ; ils ne comptent pas dans les 100 questions d'un lot. Principe : le PO exprime une intention, la session
 prend en charge son intégration. Un fait ajouté est toujours sourcé (Wikipédia FR brut ou Wikidata par curl) ; jamais
 d'invention, jamais de suppression.
