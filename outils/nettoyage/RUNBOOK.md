@@ -123,6 +123,21 @@ Aucun indice n'est modifié, ajouté ni supprimé ; le module `indices.py` le ga
   web pour cela : c'est un tri à la lecture. Dans le doute, laisser l'ordre tel quel.
 - Compte rendu : nombre de fiches réordonnées dans le commentaire du lot.
 
+## Listes = tiroirs du jeu (CM-055, décision du PO du 06/12/2026)
+
+Chaque fichier du dossier `data/Listes` est un tiroir de l'application : chaque ligne qui commence par un lien `[[Membre]]`
+(puce facultative) est un membre ; le texte après `:` est son annotation, qui sert d'indice dans le jeu ; un titre `##`
+regroupe les membres qui suivent. Les listes appartiennent au PO : ne jamais réordonner, réécrire ni retirer un membre.
+
+- Enrichissement qui demande une liste (« créer la liste des pierres précieuses », « tiroir des clupéidés ») : créer
+  `data/Listes/<Nom au pluriel>.md` (titre `# <Nom>`), une ligne par membre `- [[Membre]] : <annotation courte et sourcée>`
+  (date, auteur, caractéristique distinctive… jamais le nom du membre lui-même), groupes `##` si la liste est longue.
+  Membres : d'abord les fiches existantes du coffre qui en relèvent (recherche par nom, alias, tags, description), puis les
+  incontournables qui n'ont pas de fiche, à proposer en `[création]` dans le compte rendu du ticket (pas de création
+  automatique au-delà du plafond de la nuit). Un fait non sourcé n'est jamais écrit. Passe dans la PR des créations.
+- Liste existante vide (`Miss France.md`, etc.) : ne rien y écrire sans demande du PO ; la signaler une fois dans le
+  résumé de nuit comme tiroir possible.
+
 ## Questions d'origine des jeux TV (CM-024, règles du PO du 24/11/2026)
 
 Ces questions viennent de vraies émissions et de cinq ans de révisions : elles ne sont jamais effacées.
