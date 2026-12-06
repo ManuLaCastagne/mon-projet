@@ -26,10 +26,21 @@ def url_originale(nom: str) -> str:
     return f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{quote(nom, safe='')}"
 
 
+COLLEE = re.compile(r"^!\[\[[^\]]+?\.(?:png|jpe?g|gif|webp|avif)(?:\|[^\]]*)?\]\][ \t]*$", re.M | re.I)
+
+
 def poser_image_choisie(texte: str, titre: str, nom: str) -> str:
-    """Remplace l'image de tête (ancienne gardée en commentaire) ou l'ajoute juste après l'en-tête."""
+    """Remplace l'image de tête (ancienne gardée en commentaire) ou l'ajoute juste après l'en-tête.
+
+    CM-058 : une image collée dans Obsidian (`![[Pasted image ….png]]`) passe avant l'image distante dans l'application ;
+    quand le PO en choisit une autre, la ligne collée est donc mise en commentaire (jamais supprimée), comme l'ancienne
+    image distante.
+    """
     url = url_originale(nom)
-    avant = texte.partition("###### Questions")[0]
+    avant, sep, apres = texte.partition("###### Questions")
+    if COLLEE.search(avant):
+        avant = COLLEE.sub(lambda m: f"<!-- image remplacée (cm058, choix du PO) : {m.group(0).strip()} -->", avant)
+        texte = avant + sep + apres
     if re.search(r"^!\[[^\]]*\]\(https://[^)\s]+\)", avant, re.M):
         return remplacer_image(texte, url).replace("<!-- image remplacée (cm020) :", "<!-- image remplacée (cm037, choix du PO) :", 1)
     m = re.match(r"---\n.*?\n---\n", texte, re.S)
