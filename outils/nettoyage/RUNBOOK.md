@@ -214,7 +214,7 @@ de questions, sur une branche `cm034/verification` et une demande de fusion déd
 
 Le PO demande des fiches depuis l'application ; elles arrivent dans les tickets `signalement` sous la forme
 `- [création] Thème/Nom · « précision »` (thème et précision facultatifs ; le thème est celui de la fiche d'où vient la
-demande ou celui choisi par le PO). Décisions du PO du 25/11/2026 : **au plus 10 créations par nuit**, traitées avant le
+demande ou celui choisi par le PO). Décisions du PO du 25/11/2026 : **au plus 25 créations par nuit** (plafond relevé de 10 à 25 le 06/12/2026), traitées avant le
 reste ; fusion selon la règle des PR de fiches (tests verts et QA approuvée). **Tant que la tâche planifiée n'a pas été mise à
 jour avec l'accord explicite du PO, la session de nuit ne crée pas de fiche** : elle laisse les lignes [création] dans le
 ticket et le signale dans son résumé.
