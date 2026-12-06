@@ -9,15 +9,15 @@ fin: 1785
 indice_1 : 
   - Affaire de grande escroquerie au XVIIIe siècle
 indice_2 : 
-  - impliquant Marie-Antoinette
+  - scandale de la Cour de France
 indice_3 : 
   - un précieux bijou
 indice_4 : 
-  - Cardinal de Rohan
-indice_5 : 
   - escrocs Jeanne de La Motte
+indice_5 : 
+  - impliquant Marie-Antoinette
 indice_6 : 
-  - scandale de la Cour de France
+  - Cardinal de Rohan
 questions:
  - Causé par le souhait du cardinal de Rohan d'améliorer ses relations avec la reine, je contribuai à déconsidérer Marie-Antoinette. Affaire d'escroquerie, ayant eu pour objet une parure de diamants, je suis…
 culture_g_score: 80
@@ -29,11 +29,11 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel scandale a éclaté en France à la fin du [[XVIIIe siècle]], impliquant une tentative d'escroquerie dans laquelle [[Marie-Antoinette]] a été faussement accusée d'avoir acheté un collier en diamants de grande valeur ?
+Quelle escroquerie de 1785 a compromis [[Marie-Antoinette]], au nom de qui le cardinal de Rohan croyait acheter une parure de diamants ?
 
-Quelle affaire célèbre, ayant débuté en [[1785]], a contribué à ternir la réputation de la monarchie française à la veille de la [[Révolution française]] en raison de la controverse autour d'un bijou somptueux ?
+Quel scandale, jugé par le Parlement de Paris en 1786, a terni la réputation de la monarchie à la veille de la Révolution ?
 
-Quel événement, impliquant le cardinal de [[Rohan]], [[Madame de La Motte]] et un précieux collier fabriqué par [[Charles-Auguste Boehmer]] et [[Paul Bassenge]], a eu des répercussions majeures sur l'opinion publique française dans les années 1780 ?
+Quel scandale implique le cardinal de [[Rohan]], [[Madame de La Motte]] et une parure de diamants réalisée par les joailliers Boehmer et Bassenge ?
 
 ###### Description
 
@@ -44,3 +44,11 @@ Le collier, composé de 647 diamants, était initialement destiné à la [[Comte
 Fait surprenant, l'affaire s'est soldée par un procès en 1785, après lequel la réputation de [[Marie-Antoinette]] fut notablement ternie, bien qu'elle fût innocente, ce qui peut être considéré comme l'une des raisons contributives à l'impopularité qui mena à la [[Révolution française]]. 
 
 Un fait peu connu est que le vrai collier n'a jamais été retrouvé, malgré la tentative des escrocs de le vendre à l'étranger, rendant encore plus mystérieux le dénouement de cette sombre histoire.
+
+###### Archives questions
+
+Quel scandale a éclaté en France à la fin du [[XVIIIe siècle]], impliquant une tentative d'escroquerie dans laquelle [[Marie-Antoinette]] a été faussement accusée d'avoir acheté un collier en diamants de grande valeur ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle affaire célèbre, ayant débuté en [[1785]], a contribué à ternir la réputation de la monarchie française à la veille de la [[Révolution française]] en raison de la controverse autour d'un bijou somptueux ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel événement, impliquant le cardinal de [[Rohan]], [[Madame de La Motte]] et un précieux collier fabriqué par [[Charles-Auguste Boehmer]] et [[Paul Bassenge]], a eu des répercussions majeures sur l'opinion publique française dans les années 1780 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,12 +22,13 @@ questions:
  - En 1584, quel tsar de Russie, fils de Vassili III s'écroule mort au début d'une partie d'échecs ?
 culture_g_score: 80
 culture_g_justification: "Premier tsar de Russie, fréquemment associé à l’opritchnina, à l’expansion russe, à Kazan et à la légende de la violence politique."
+revue_claude: 2026-12-06
 ---
 ![Image de Ivan le Terrible 1](https://upload.wikimedia.org/wikipedia/commons/7/71/Ivan_the_Terrible_and_Harsey.jpg)
 
 ###### Questions
 
-Quel monarque russe, surnommé "le Terrible", fut couronné premier Tsar de Russie en [[1547]] ?
+Quel grand-prince de Moscou fut couronné en 1547 premier tsar de Russie ?
 
 Quel souverain a instauré l'[[opritchnina]], un régime de terreur avec une police secrète, en [[1565]] ? <!-- score: 6 -->
 
@@ -42,3 +43,7 @@ Ce qui est étonnant, c'est qu'il est devenu prince de [[Moscou]] à l'âge de s
 Un record notable repose sur son règne, qui a duré jusqu'en [[1584]], faisant de lui l'un des dirigeants les plus influents de l'époque, marqué par sa réputation de cruauté. 
 
 Un fait peu connu est qu'en [[1552]], il a mené personnellement une campagne militaire victorieuse contre le [[Khanat de Kazan]], une victoire qui a ouvert la voie à l'expansion du territoire russe en direction de la [[Sibérie]].
+
+###### Archives questions
+
+Quel monarque russe, surnommé "le Terrible", fut couronné premier Tsar de Russie en [[1547]] ? <!-- cm003 remplacée 2026-11-23 -->

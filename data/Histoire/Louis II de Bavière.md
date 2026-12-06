@@ -22,12 +22,13 @@ questions:
  - Roi de Bavière retrouvé  mort dans le lac de Starnberg le lendemain de mon arrestation au château  de Neuschwanstein…
 culture_g_score: 72
 culture_g_justification: "Louis II associe monarchie bavaroise, Neuschwanstein, Wagner, romantisme et mort mystérieuse, malgré une fréquence modérée."
+revue_claude: 2026-12-06
 ---
 ![Image de Louis II de Bavière](https://upload.wikimedia.org/wikipedia/commons/d/d0/33_phot._des_ch%C3%A2teaux_favoris_de_Louis_II_de_Bavi%C3%A8re_par_Hugues_Krafft%2C_donateur_en_1887_-_btv1b85537713_%2807_of_33%29.jpg)
 
 ###### Questions
 
-Quel roi de [[Bavière]], connu pour ses châteaux de conte de fées, a commandé la construction du château de [[Neuschwanstein]] qui a débuté en [[1869]]?
+Quel roi fit construire à partir de 1869, dans les Alpes, le château de [[Neuschwanstein]] ?
 
 Quel monarque bavarois, né en [[1845]], était un proche ami et mécène du compositeur [[Richard Wagner]]?
 
@@ -42,3 +43,7 @@ Réputé pour son amour des arts et de l'architecture, il est à l'origine de la
 Un fait étonnant concernant [[Louis II]] est qu'il ne vit jamais l'achèvement de son projet monumental, le château de [[Neuschwanstein]], car il est mort en des circonstances mystérieuses en 1886, dans le lac de [[Starnberg]]. 
 
 Enfin, la gestion controversée de son règne conduisit à sa destitution pour cause de présumée instabilité mentale, faisant de lui l'un des monarques les plus romantiques et énigmatiques de l'histoire européenne.
+
+###### Archives questions
+
+Quel roi de [[Bavière]], connu pour ses châteaux de conte de fées, a commandé la construction du château de [[Neuschwanstein]] qui a débuté en [[1869]]? <!-- cm003 remplacée 2026-11-23 -->

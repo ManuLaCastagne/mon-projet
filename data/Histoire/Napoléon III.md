@@ -7,19 +7,20 @@ tags:
 debut: 1808
 fin: 1873
 indice_1 : 
-  - Louis-Napoléon Bonaparte
-indice_2 : 
   - Second Empire
+indice_2 : 
+  - modernisation de Paris
 indice_3 : 
-  - neveu de Napoléon Ier
+  - Guerre franco-prussienne
 indice_4 : 
   - proclamé empereur en 1852
 indice_5 : 
-  - modernisation de Paris
+  - neveu de Napoléon Ier
 indice_6 : 
-  - Guerre franco-prussienne
+  - Louis-Napoléon Bonaparte
 culture_g_score: 80
 culture_g_justification: "Empereur du Second Empire associé à Sedan, à Haussmann, à la modernisation économique et à la politique française du XIXe siècle."
+revue_claude: 2026-12-06
 ---
 ![Image de Napoléon III](https://upload.wikimedia.org/wikipedia/commons/c/c0/Napoleon_III_by_Mayer_%26_Pierson_c1860_%28cropped%29.png)
 

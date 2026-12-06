@@ -9,19 +9,20 @@ fin: 1919
 indice_1 : 
   - Philanthrope américain
 indice_2 : 
-  - Père de l'industrie sidérurgique aux États-Unis
-indice_3 : 
-  - Fondateur de Carnegie Steel Company
-indice_4 : 
   - Originaire d'Écosse
-indice_5 : 
+indice_3 : 
+  - Père de l'industrie sidérurgique aux États-Unis
+indice_4 : 
   - Réputé pour ses dons aux bibliothèques publiques
-indice_6 : 
+indice_5 : 
   - Auteur de l'essai The Gospel of Wealth
+indice_6 : 
+  - Fondateur de Carnegie Steel Company
 questions:
  - Philanthropique. A l'origine de nombreuses fondations, j'ai créé aux Etats-Unis quelque 2500 bibliothèques ainsi que la salle de concert new-yorkaise dite hall, qui porte mon nom. Je suis...
 culture_g_score: 72
 culture_g_justification: "Magnat de l’acier et grand philanthrope, Carnegie relie industrialisation, richesse, bibliothèques et capitalisme américain."
+revue_claude: 2026-12-06
 ---
 ![Image de Andrew Carnegie](https://upload.wikimedia.org/wikipedia/commons/0/09/Andrew_Carnegie%2C_three-quarter_length_portrait%2C_seated%2C_facing_slightly_left%2C_1913-crop.jpg)
 
