@@ -20,6 +20,7 @@ indice_6:
   - Michael Schumacher
 culture_g_score: 72
 culture_g_justification: Champion du monde de Formule 1 en 2016 et fils de Keke Rosberg, il constitue une référence régulière mais assez circonscrite.
+revue_claude: 2026-12-06
 ---
 ![Image de Nico Rosberg](https://upload.wikimedia.org/wikipedia/commons/2/2a/Heidfeld_and_Rosberg_-_2008_Melb_GP.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: Champion du monde de Formule 1 en 2016 et fils de Keke 
 
 Quel pilote de Formule 1 a remporté le championnat du monde en [[2016]] en battant son coéquipier Lewis Hamilton chez [[Mercedes]] ?
 
-En 2016, quel pilote de formule 1 allemand a dû attendre le dernier Grand Prix de la saison pour être sacré champion du monde ?
-
-Quel fils de l'ancien champion du monde de Formule 1 [[Keke Rosberg]] a pris sa retraite du sport automobile quelques jours seulement après avoir remporté le titre mondial ?
+Quel pilote allemand a annoncé sa retraite cinq jours après avoir été sacré champion du monde de Formule 1 en 2016 ?
 
 Quel pilote allemand est né en [[1985]] à [[Wiesbaden]] et a couru en Formule 1 de [[2006]] à [[2016]] ?
 
@@ -42,3 +41,9 @@ Fils du célèbre champion du monde de [[Formule 1]] [[Keke Rosberg]], il commen
 En 2016, après une lutte acharnée avec son coéquipier [[Lewis Hamilton]], il décroche le titre de champion du monde de [[Formule 1]] puis annonce brusquement sa retraite dans la foulée, un fait rare pour un champion en titre. 
 
 Un fait surprenant est que [[Nico Rosberg]] est devenu seulement le deuxième pilote de l'histoire, après [[Damon Hill]], à suivre les traces de son père en remportant le championnat du monde de [[F1]].
+
+###### Archives questions
+
+Quel fils de l'ancien champion du monde de Formule 1 [[Keke Rosberg]] a pris sa retraite du sport automobile quelques jours seulement après avoir remporté le titre mondial ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2016, quel pilote de formule 1 allemand a dû attendre le dernier Grand Prix de la saison pour être sacré champion du monde ? <!-- cm003 archivée 2026-11-23 -->
