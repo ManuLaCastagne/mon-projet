@@ -24,12 +24,13 @@ questions:
  - Quelle chanson des The Beatles dont le titre est un nom inventé évoque la tristesse, la solitude ?
 culture_g_score: 97
 culture_g_justification: "Chanson incontournable des Beatles, très fréquente grâce à son histoire, son écriture, son arrangement classique et l’album Revolver."
+revue_claude: 2026-12-06
 ---
 ![Image de Eleanor Rigby](https://upload.wikimedia.org/wikipedia/commons/c/c3/Eleanor_Rigby_2018-1.jpg)
 
 ###### Questions
 
-Quelle chanson des [[Beatles]], sortie en 1966, raconte l'histoire d'une femme solitaire et d'un prêtre dévoué ?
+Quelle chanson des [[Beatles]], parue en 1966, dépeint une femme solitaire qui ramasse le riz dans une église après un mariage et un prêtre, le père McKenzie, qui écrit un sermon que personne n'entendra ?
 
 Quel morceau, comprenant un arrangement de [[musique de chambre]], a été enregistré par [[Paul McCartney]] et un double quatuor à cordes pour l'album [[Revolver]] ?
 
@@ -44,3 +45,7 @@ C'est une des premières chansons des [[Beatles]] à intégrer des instruments c
 Fait étonnant, le nom [[Eleanor Rigby]] a été découvert sur une tombe dans le cimetière de [[St. Peter's Church]] à [[Woolton]], près de [[Musique/Liverpool]], bien que [[Paul McCartney]] ait affirmé avoir inventé le nom sans rapport direct avec cette personne réelle. 
 
 En 1984, un sac contenant des documents bancaires appartenant à une [[E. Rigby]] a été mis aux enchères et s'est vendu pour environ 250 000 livres, suscitant un intérêt certain dans le cadre du mystère entourant l'origine du nom.
+
+###### Archives questions
+
+Quelle chanson des [[Beatles]], sortie en 1966, raconte l'histoire d'une femme solitaire et d'un prêtre dévoué ? <!-- cm003 remplacée 2026-11-23 -->

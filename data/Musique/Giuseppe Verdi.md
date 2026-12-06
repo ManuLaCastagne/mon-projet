@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 96
 culture_g_justification: Figure incontournable de l’opéra et de l’histoire culturelle italienne, Verdi revient très souvent à travers ses œuvres, le Risorgimento et sa biographie.
 creation: cm033
-revue_claude: 2026-12-03
+revue_claude: 2026-12-06
 ---
 ![](https://upload.wikimedia.org/wikipedia/commons/7/7b/Garibaldi_%281866%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
 

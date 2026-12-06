@@ -20,9 +20,10 @@ indice_6:
   - révolte
 culture_g_score: 73
 culture_g_justification: "Best-seller et manifeste associé à Stéphane Hessel et aux mouvements des Indignados, il offre plusieurs entrées historiques et citoyennes malgré une portée littéraire limitée."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-06
 ---
-![Image de Indignez-vous !](https://upload.wikimedia.org/wikipedia/commons/b/b2/Indignez-vous%21_%285755136858%29.jpg)
+![Image de Indignez-vous !](https://upload.wikimedia.org/wikipedia/commons/e/ee/St%C3%A9phane_Hessel%2C_2012_%28cropped%29.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b2/Indignez-vous%21_%285755136858%29.jpg -->
 
 ###### Questions
 

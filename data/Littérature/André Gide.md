@@ -22,8 +22,10 @@ indice_6:
   - voyage au Congo belge
 culture_g_score: 87
 culture_g_justification: "Gide est une figure majeure de la littérature française, du Nobel, de la NRF et des débats intellectuels du XXe siècle."
+revue_claude: 2026-12-06
 ---
-![Image de André Gide](https://upload.wikimedia.org/wikipedia/commons/9/93/Groupe_avec_Andr%C3%A9_Gide_vers_1880.jpg)
+![Image de André Gide](https://upload.wikimedia.org/wikipedia/commons/1/16/Andr%C3%A9_Gide_1947.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/93/Groupe_avec_Andr%C3%A9_Gide_vers_1880.jpg -->
 
 ###### Questions
 

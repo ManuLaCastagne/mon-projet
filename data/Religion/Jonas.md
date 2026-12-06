@@ -18,8 +18,10 @@ indice_6:
   - hébreu
 culture_g_score: 73
 culture_g_justification: "Figure biblique très reconnaissable, fréquemment mobilisée autour de Ninive, du grand poisson et de la fuite devant Dieu."
+revue_claude: 2026-12-06
 ---
-![Image de Jonas](https://upload.wikimedia.org/wikipedia/commons/2/25/Jonas_Avy%C5%BEius%2C_1973.jpg)
+![Image de Jonas](https://upload.wikimedia.org/wikipedia/commons/4/44/Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/25/Jonas_Avy%C5%BEius%2C_1973.jpg -->
 
 ###### Questions
 

@@ -24,8 +24,10 @@ questions:
  - En 1948, dans quelle chanson d'Yves Montand pour Louis Armstrong entend-on "bras dessus, bras dessous" ?
 culture_g_score: 77
 culture_g_justification: "Standard français et jazz international, régulièrement interrogé par son interprète, ses auteurs, ses reprises et son histoire."
+revue_claude: 2026-12-06
 ---
-![Image de C'est si bon](https://upload.wikimedia.org/wikipedia/commons/0/07/C%27est_Si_Bon_on_Palmetto_Ave.jpg)
+![Image de C'est si bon](https://upload.wikimedia.org/wikipedia/commons/d/d6/Montand_Harcourt_1948_2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/07/C%27est_Si_Bon_on_Palmetto_Ave.jpg -->
 
 ###### Questions
 

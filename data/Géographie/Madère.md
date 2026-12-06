@@ -23,8 +23,10 @@ indice_6:
   - montagnes et forêts verdoyantes
 culture_g_score: 64
 culture_g_justification: Archipel connu pour Cristiano Ronaldo, Funchal, le vin, les fleurs et les découvertes portugaises, avec une fréquence quiz bonne mais ciblée.
+revue_claude: 2026-12-06
 ---
-![Image de Madère](https://upload.wikimedia.org/wikipedia/commons/5/53/Muri%C3%B3n_%28Gymnothorax_unicolor%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_49.jpg)
+![Image de Madère](https://upload.wikimedia.org/wikipedia/commons/8/8e/Santa_Maria_de_Colombo_%28replica%29_in_the_port_of_Funchal._Madeira%2C_Portugal_in_November_2022.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/53/Muri%C3%B3n_%28Gymnothorax_unicolor%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_49.jpg -->
 
 ![[Carte_Madère.png]]
 ###### Questions

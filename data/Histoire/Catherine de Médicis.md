@@ -22,8 +22,10 @@ questions:
  - Quelle reine de France mariée en 1533 au futur Henri II a apporté à notre cuisine...
 culture_g_score: 91
 culture_g_justification: "Reine et régente centrale des guerres de Religion, associée aux Valois, à la Renaissance française et à de nombreux récits historiques."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-06
 ---
+![Image de Catherine de Médicis](https://upload.wikimedia.org/wikipedia/commons/0/01/Catherine_de_M%C3%A9dicis_-_entourage_de_Fran%C3%A7ois_Clouet.jpg)
+
 <!-- image archivée (cm037), signalée par le PO : https://upload.wikimedia.org/wikipedia/commons/b/be/Henri_II_et_Catherine_de_M%C3%A9dicis_edit.JPG -->
 
 ###### Questions

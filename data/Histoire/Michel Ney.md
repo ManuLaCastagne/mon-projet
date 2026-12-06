@@ -22,8 +22,10 @@ questions:
  - Qui était surnommé "le brave des braves" en 1815 parce qu'il ne voulait pas qu'on bande ses yeux pendant son exécution ?
 culture_g_score: 72
 culture_g_justification: "Maréchal emblématique de Napoléon, régulièrement associé à la retraite de Russie, Waterloo et son exécution."
+revue_claude: 2026-12-06
 ---
-![Image de Michel Ney](https://upload.wikimedia.org/wikipedia/commons/3/30/Carri%C3%A8re_Michel_Ney_socle_statue.jpg)
+![Image de Michel Ney](https://upload.wikimedia.org/wikipedia/commons/2/21/Portrait_of_Michel_Ney_attributed_to_Charles_Meynier.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/30/Carri%C3%A8re_Michel_Ney_socle_statue.jpg -->
 
 ###### Questions
 

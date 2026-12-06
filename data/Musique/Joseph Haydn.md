@@ -24,9 +24,10 @@ questions:
   - Quel compositeur autrichien réalisa la symphonie "Les Adieux" à la fin de laquelle les instrumentistes cessent de jouer les uns après les autres ?
 culture_g_score: 84
 culture_g_justification: "Compositeur classique fondamental, associé à la symphonie, au quatuor, à Mozart, à Beethoven et à plusieurs œuvres célèbres."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-06
 ---
-![Image de Joseph Haydn](https://upload.wikimedia.org/wikipedia/commons/3/3e/Haydn_Kaiserlied_Reinschrift.jpg)
+![Image de Joseph Haydn](https://upload.wikimedia.org/wikipedia/commons/6/69/Joseph_Haydn%2C_m%C3%A5lning_av_Thomas_Hardy_fr%C3%A5n_1792.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/3e/Haydn_Kaiserlied_Reinschrift.jpg -->
 
 ###### Questions
 

@@ -7,21 +7,22 @@ tags:
 debut: 1758
 fin: 1805
 indice_1 : 
-  - Bataille de Trafalgar
-indice_2 : 
   - Royal Navy
-indice_3 : 
-  - HMS Victory
-indice_4 : 
+indice_2 : 
   - œil droit perdu
-indice_5 : 
+indice_3 : 
   - bras droit amputé
-indice_6 : 
+indice_4 : 
+  - HMS Victory
+indice_5 : 
   - victoire contre Napoléon
+indice_6 : 
+  - Bataille de Trafalgar
 questions:
  - Qui a remporté Histoire/Trafalgar face à Napoléon ?
 culture_g_score: 97
 culture_g_justification: "Héros naval britannique incontournable, associé à Trafalgar, aux guerres napoléoniennes et à l'histoire maritime mondiale."
+revue_claude: 2026-12-06
 ---
 ![Image de Amiral Nelson](https://upload.wikimedia.org/wikipedia/commons/7/72/HoratioNelson1.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Héros naval britannique incontournable, associé à T
 
 Quel célèbre commandant britannique a reçu une blessure mortelle à la bataille de [[Trafalgar]] en [[1805]] tout en assurant la victoire de [[Grande-Bretagne]] contre la flotte franco-espagnole ?
 
-Quel personnage historique a eu un navire baptisé en son honneur, le [[HMS Victory]], qui est devenu le navire amiral de la flotte britannique sous son commandement pendant la bataille décisive de [[Copenhague]] en [[1801]] ?
+Quel officier de la Royal Navy a perdu l'usage de son œil droit au siège de Calvi, en Corse, en 1794 ?
 
-Quel amiral, célèbre pour sa bravoure et son génie naval, a participé et survécu à la bataille du [[Nile]] en [[1798]], infligeant une défaite cuisante aux forces de [[Napoléon Bonaparte]] en [[Égypte]] ?
+Quel officier de marine britannique a détruit la flotte française en rade d'Aboukir, lors de la bataille du Nil, en 1798 ?
 
 ###### Description
 
@@ -40,3 +41,9 @@ L'[[Amiral Horatio Nelson]] est une figure emblématique de la [[Royal Navy]] br
 Fait étonnant, peu connu : avant de devenir un héros national, l'Amiral Nelson avait perdu son bras droit lors de la bataille de [[Ténériffe]] en 1797 et il a continué à commander avec brio et détermination malgré son handicap.
 
 La victoire de Trafalgar a renforcé la suprématie navale britannique, et l'héroïsme de Nelson a été immortalisé par des monuments, notamment la [[Colonne Nelson]] à [[Londres]].
+
+###### Archives questions
+
+Quel personnage historique a eu un navire baptisé en son honneur, le [[HMS Victory]], qui est devenu le navire amiral de la flotte britannique sous son commandement pendant la bataille décisive de [[Copenhague]] en [[1801]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel amiral, célèbre pour sa bravoure et son génie naval, a participé et survécu à la bataille du [[Nile]] en [[1798]], infligeant une défaite cuisante aux forces de [[Napoléon Bonaparte]] en [[Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->

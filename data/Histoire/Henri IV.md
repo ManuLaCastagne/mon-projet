@@ -20,8 +20,10 @@ indice_6 :
   - dynastie des Bourbons
 culture_g_score: 97
 culture_g_justification: "Roi de France extrêmement classique, associé aux guerres de Religion, à l’édit de Nantes, à Ravaillac et à la dynastie Bourbon."
+revue_claude: 2026-12-06
 ---
-![Image de Henri IV](https://upload.wikimedia.org/wikipedia/commons/1/17/Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg)
+![Image de Henri IV](https://upload.wikimedia.org/wikipedia/commons/d/da/King_Henry_IV_of_France.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/17/Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg -->
 
 ###### Questions
 
