@@ -11,23 +11,24 @@ indice_1 :
 indice_2 : 
   - Parti libéral du Canada
 indice_3 : 
-  - garçonnet à la Maison-Blanche
-indice_4 : 
-  - fils de Pierre Elliott Trudeau
-indice_5 : 
-  - élu en 2015
-indice_6 : 
   - né en 1971
+indice_4 : 
+  - élu en 2015
+indice_5 : 
+  - garçonnet à la Maison-Blanche
+indice_6 : 
+  - fils de Pierre Elliott Trudeau
 questions:
  - Quel Premier ministre du Canada, au pouvoir depuis 2015...
 culture_g_score: 64
 culture_g_justification: "Premier ministre canadien contemporain très connu, mais ses occurrences restent surtout liées à quelques faits politiques récents."
+revue_claude: 2026-12-06
 ---
 ![Image de Justin Trudeau](https://upload.wikimedia.org/wikipedia/commons/3/32/Prime_Minister_Trudeau%27s_message_on_Christmas_2023_%280m29s%29_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel [[Premier ministre canadien]], élu pour la première fois en [[2015]], est le fils de [[Pierre Elliott Trudeau]] ?
+Quel Premier ministre du Canada, élu en 2015, est le fils d'un autre Premier ministre canadien ?
 
 Quel leader politique a initié la légalisation du [[cannabis]] au [[Canada]] en [[2018]] ?
 
@@ -42,3 +43,7 @@ Il a été réélu en 2019 et 2021, perpétuant une tradition familiale en polit
 Fait étonnant : Justin Trudeau a été enseignant avant d'entamer sa carrière politique, ce qui est assez rare chez les dirigeants mondiaux, démontrant son engagement envers l'éducation et la jeunesse.
 
 En 2017, lors des célébrations du 150e anniversaire de la fédération du Canada, Trudeau a accueilli plus de 500 000 personnes à [[Ottawa]], marquant une des plus grandes célébrations de l'histoire du pays.
+
+###### Archives questions
+
+Quel [[Premier ministre canadien]], élu pour la première fois en [[2015]], est le fils de [[Pierre Elliott Trudeau]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,7 @@ questions:
  - Ayant mis fin à la guerre de Sept Ans en 1763, j'ai permis à la France de rentrer en possession de la Martinique et de la Guadeloupe mais je lui fis perdre la Louisiane et le Canada. Traité devant mon nom au fait que j'ai été signé dans la capitale française...
 culture_g_score: 71
 culture_g_justification: "Dénomination couvrant plusieurs accords majeurs, notamment l’indépendance américaine, mais son ambiguïté limite la précision de l’apprentissage."
+revue_claude: 2026-12-06
 ---
 ![Image de Traité de Paris](https://upload.wikimedia.org/wikipedia/commons/b/bd/Trait%C3%A9_de_la_Police_-_3._Troisi%C3%A8me_plan_de_la_ville_de_Paris_-_Paris_Mus%C3%A9es.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Dénomination couvrant plusieurs accords majeurs, nota
 
 Quel est le nom de l'accord signé en [[1783]] qui mit fin à la [[Guerre d'indépendance des États-Unis]] ?
 
-Quel est l'accord signé en [[1815]] qui redessina les frontières européennes après la défaite de [[Napoléon]] lors des [[Cent-Jours]] ?
-
-Sous quel traité, signé en [[1951]], la France céda des territoires occupés en [[Asie]] après sa défaite à la [[bataille de Điện Biên Phủ]] ? <!-- score: 4 -->
+Quel accord, signé le 20 novembre 1815, fixa les conditions de paix imposées à la France après les [[Cent-Jours]] ?
 
 ###### Description
 
@@ -42,3 +41,9 @@ Une autre version majeure du [[Traité de Paris]] est celui de 1763, qui a marqu
 Fait étonnant, le [[Traité de Paris]] de 1814 a restauré la monarchie en France après l'abdication de [[Napoléon Bonaparte]], mais peu de gens savent qu'un autre traité sous le même nom a été signé seulement un an plus tard, en 1815, suite aux Cent-Jours.
 
 Ainsi, le terme "[[Traité de Paris]]" ne fait pas référence à un événement unique, mais à plusieurs accords cruciaux dans l'histoire mondiale, souvent signés au château de [[Versailles]] ou au [[Palais des Tuileries]].
+
+###### Archives questions
+
+Sous quel traité, signé en [[1951]], la France céda des territoires occupés en [[Asie]] après sa défaite à la [[bataille de Điện Biên Phủ]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel est l'accord signé en [[1815]] qui redessina les frontières européennes après la défaite de [[Napoléon]] lors des [[Cent-Jours]] ? <!-- cm003 remplacée 2026-11-23 -->
