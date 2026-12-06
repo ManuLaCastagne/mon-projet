@@ -7,31 +7,28 @@ tags:
 debut: 1770
 fin: 1794
 indice_1 : 
-  - épouse d'un révolutionnaire français
-indice_2 : 
   - témoin clé de la Révolution française
-indice_3 : 
-  - née Anne-Lucile-Philippe Laridon-Duplessis
-indice_4 : 
+indice_2 : 
   - liée au Club des Cordeliers
-indice_5 : 
+indice_3 : 
   - exécutée durant la Terreur
-indice_6 : 
+indice_4 : 
+  - épouse d'un révolutionnaire français
+indice_5 : 
   - mère du fils de Camille Desmoulins
+indice_6 : 
+  - née Anne-Lucile-Philippe Laridon-Duplessis
 questions:
  - Quelle épouse du fondateur du "Vieux Cordelier" prénommé Camille est condamnée pour avoir protesté ?
 culture_g_score: 39
 culture_g_justification: "Épouse de Camille Desmoulins et victime de la Terreur, Lucile reste une figure secondaire aux possibilités de question limitées."
+revue_claude: 2026-12-06
 ---
 ![Image de Lucile Desmoulins](https://upload.wikimedia.org/wikipedia/commons/f/f4/LucileDesmoulins.jpg)
 
 ###### Questions
 
-Quel était le nom de naissance de celle qui fut l'épouse de [[Camille Desmoulins]], célèbre figure de la [[Révolution française]], en 1790 ?
-
-Quelle femme, liée à un révolutionnaire exécuté en 1794, fut également guillotinée le même jour, le 13 avril de cette même année ? <!-- score: 3 -->
-
-Qui a inspiré [[Fragonard]] pour le personnage de [[Lubin]] dans l'opéra-comique ''Les Moissonneurs'' en 1787, lui-même inspiré par sa beauté captivante ?
+Quelle femme fut guillotinée le 13 avril 1794, huit jours après son mari, journaliste de la Révolution ?
 
 ###### Description
 
@@ -42,3 +39,11 @@ Née le 18 janvier 1770, elle était un témoin direct des bouleversements polit
 Un fait étonnant est que [[Lucile Desmoulins]] est l'une des rares femmes de cette époque dont le nom est gravé sur le mur du cimetière des [[Errancis]], où elle a été enterrée après son exécution le 13 avril 1794. 
 
 Elle est souvent décrite comme le soutien indéfectible de son mari, dont les écrits, notamment dans le journal "Le Vieux Cordelier," ont influencé de nombreux événements révolutionnaires.
+
+###### Archives questions
+
+Quel était le nom de naissance de celle qui fut l'épouse de [[Camille Desmoulins]], célèbre figure de la [[Révolution française]], en 1790 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle femme, liée à un révolutionnaire exécuté en 1794, fut également guillotinée le même jour, le 13 avril de cette même année ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a inspiré [[Fragonard]] pour le personnage de [[Lubin]] dans l'opéra-comique ''Les Moissonneurs'' en 1787, lui-même inspiré par sa beauté captivante ? <!-- cm003 archivée 2026-11-23 -->
