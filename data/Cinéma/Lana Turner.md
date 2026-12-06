@@ -9,19 +9,20 @@ date:
 debut: 1921
 fin: 1995
 indice_1:
-  - Le facteur sonne toujours deux fois
-indice_2:
   - icône glamour de Hollywood
-indice_3:
+indice_2:
   - découverte dans un bar laitier
-indice_4:
+indice_3:
   - Peyton Place
-indice_5:
+indice_4:
   - actrice des années 1940 et 1950
-indice_6:
+indice_5:
   - scandale avec Johnny Stompanato
+indice_6:
+  - Le facteur sonne toujours deux fois
 culture_g_score: 71
 culture_g_justification: "Grande actrice hollywoodienne liée au film noir, à Bogart et à un fait divers célèbre, mais moins centrale que les icônes absolues du cinéma."
+revue_claude: 2026-12-06
 ---
 ![Image de Lana Turner](https://upload.wikimedia.org/wikipedia/commons/7/76/Lana_Turner_1940s_portrait.jpg)
 

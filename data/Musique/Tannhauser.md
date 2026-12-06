@@ -24,10 +24,12 @@ questions:
  - Mon ouverture dure 14mn de Richard Wagner.
 culture_g_score: 80
 culture_g_justification: "Opéra classique de Wagner, utile pour les liens entre mythologie germanique, romantisme, scandale parisien et histoire de la musique."
+revue_claude: 2026-12-06
 ---
 
 
-![Image de Tannhauser](https://upload.wikimedia.org/wikipedia/commons/a/aa/Codex_Manesse_Tannh%C3%A4user.jpg)
+![Image de Tannhauser](https://upload.wikimedia.org/wikipedia/commons/9/94/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg_%28Richard_Wagner%29_-_LABW_-_Generallandesarchiv_Karlsruhe_57-3_Nr._8315.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/aa/Codex_Manesse_Tannh%C3%A4user.jpg -->
 
 ###### Questions
 

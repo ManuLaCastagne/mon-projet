@@ -9,21 +9,22 @@ date:
 debut: 1970
 fin: 
 indice_1 : 
-  - September
-indice_2 : 
-  - Boogie Wonderland
-indice_3 : 
   - Années 70
-indice_4 : 
+indice_2 : 
   - Groupe de funk
-indice_5 : 
+indice_3 : 
   - Maurice White
-indice_6 : 
+indice_4 : 
   - Hits disco
+indice_5 : 
+  - September
+indice_6 : 
+  - Boogie Wonderland
 questions:
  - Groupe de funk américain ayant sorti l'album "The Need of love" en 1971, je dois mon originalité à mon éclectisme et ma section de cuivres...
 culture_g_score: 80
 culture_g_justification: "Groupe essentiel du funk et de la soul, régulièrement interrogé à travers «September», Maurice White, ses albums et ses récompenses."
+revue_claude: 2026-12-06
 ---
 ![Image de Earth, Wind and Fire](https://upload.wikimedia.org/wikipedia/commons/d/d1/Earth_Wind_and_Fire_1970s_press_photo.jpg)
 

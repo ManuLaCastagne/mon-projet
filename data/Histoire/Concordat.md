@@ -22,9 +22,11 @@ questions:
  - Quelle convention signée en 1801 par le pape et Napoléon Bonaparte inscrit la Toussaint comme 4ème jour férié ?
 culture_g_score: 81
 culture_g_justification: "Notion historique et institutionnelle très rentable, surtout grâce au Concordat de 1801 et aux relations entre États et Église."
+revue_claude: 2026-12-06
 ---
 
-![Image de Concordat](https://upload.wikimedia.org/wikipedia/commons/5/58/MarrydelValpacelli.jpg)
+![Image de Concordat](https://upload.wikimedia.org/wikipedia/commons/e/e3/Signature_du_Concordat.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/58/MarrydelValpacelli.jpg -->
 
 ###### Questions
 

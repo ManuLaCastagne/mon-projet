@@ -25,8 +25,10 @@ questions:
  - Quel artiste américain, représentant souvent des personnages solitaires dans un univers urbain est l'auteur de la toile "Nighthawks"?
 culture_g_score: 80
 culture_g_justification: "Hopper est une référence majeure de la peinture américaine, associée à Nighthawks, à la solitude urbaine et à l'imaginaire des États-Unis."
+revue_claude: 2026-12-06
 ---
-![Image de Edward Hopper](https://upload.wikimedia.org/wikipedia/commons/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg)
+![Image de Edward Hopper](https://upload.wikimedia.org/wikipedia/commons/b/b7/Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg -->
 
 ###### Questions
 

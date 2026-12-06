@@ -6,7 +6,8 @@ tags:
   - Années_1960
 date:
   - 1991/10/24
-debut: 1991
+debut: 1964
+debut_archive_cm030: 1991
 fin: 
 indice_1 : 
   - The Temptations
@@ -24,6 +25,7 @@ questions:
  - En 1965, quelle chanson, interprétée par les Temptations et reprise par Otis Redding...
 culture_g_score: 77
 culture_g_justification: "Grand classique de la Motown, utile pour les Temptations, Smokey Robinson, la soul et l’histoire de la musique américaine."
+revue_claude: 2026-12-06
 ---
 ![Image de My Girl](https://upload.wikimedia.org/wikipedia/commons/6/6e/Karen_Padaung_Girl_Portrait.jpg)
 

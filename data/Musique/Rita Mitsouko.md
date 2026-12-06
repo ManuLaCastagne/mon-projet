@@ -6,7 +6,8 @@ tags:
   - XXe
 date:
   - 1980/01/01
-debut: 1980
+debut: 1979
+debut_archive_cm030: 1980
 fin: 
 indice_1 : 
   - Fred Chichin
@@ -24,6 +25,7 @@ questions:
  - En 2007, à quel duo doit-on le titre "Ding Dang Dong" dans lequel Catherine Ringer...
 culture_g_score: 77
 culture_g_justification: "Duo essentiel de la pop-rock française, fréquemment associé à Catherine Ringer, Fred Chichin et au tube «Marcia Baïla»."
+revue_claude: 2026-12-06
 ---
 ![Image de Rita Mitsouko](https://upload.wikimedia.org/wikipedia/commons/7/70/Les_Rita_Mitsouko_f7682607.jpg)
 

@@ -22,8 +22,10 @@ indice_6:
   - Risorgimento
 culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre littéraire et cinématographique associé au Risorgimento, à la Sicile, à Lampedusa, à Visconti et au prince Salina."
+revue_claude: 2026-12-06
 ---
-![Image de Le Guépard](https://upload.wikimedia.org/wikipedia/commons/5/5c/Cheetah_Brothers_AdF.jpg)
+![Image de Le Guépard](https://upload.wikimedia.org/wikipedia/commons/d/d5/Gattopardo-Girotti.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5c/Cheetah_Brothers_AdF.jpg -->
 
 ###### Questions
 

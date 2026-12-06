@@ -25,8 +25,10 @@ questions:
  - Qui est ce philosophe et humaniste hollandais né en 1469, auteur de l'"Eloge de la folie", qui est ici représenté par Hans Holbein ?
 culture_g_score: 84
 culture_g_justification: "Humaniste européen majeur, Érasme relie Renaissance, imprimerie, christianisme, critique sociale et prémices de la Réforme."
+revue_claude: 2026-12-06
 ---
-![Image de Érasme](https://upload.wikimedia.org/wikipedia/commons/d/dd/Metrostation_Erasmus_2023_1.jpg)
+![Image de Érasme](https://upload.wikimedia.org/wikipedia/commons/3/30/Holbein-erasmus.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/dd/Metrostation_Erasmus_2023_1.jpg -->
 
 ###### Questions
 

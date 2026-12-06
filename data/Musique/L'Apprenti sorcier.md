@@ -6,7 +6,8 @@ tags:
   - XIXe
 date:
   - 1997/10/10
-debut: 1997
+debut: 1897
+debut_archive_cm030: 1997
 fin: 
 indice_1 : 
   - Baguette
@@ -24,6 +25,7 @@ questions:
  - Quel pièce instrumentale de Paul Dukas...
 culture_g_score: 81
 culture_g_justification: "Œuvre classique rendue mondialement mémorable par Fantasia, reliant Paul Dukas, Goethe, la musique symphonique et l’animation Disney."
+revue_claude: 2026-12-06
 ---
 ![Image de Apprenti sorcier](https://upload.wikimedia.org/wikipedia/commons/f/ff/Peter_Grant_signing_%282460034252%29.jpg)
 

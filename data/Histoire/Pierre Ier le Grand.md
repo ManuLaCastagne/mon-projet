@@ -9,29 +9,31 @@ fin: 1725
 indice_1 : 
   - Russie
 indice_2 : 
-  - modernisation
-indice_3 : 
   - Tsar
+indice_3 : 
+  - modernisation
 indice_4 : 
-  - Saint-Pétersbourg
+  - impérial
 indice_5 : 
   - Grande Ambassade
 indice_6 : 
-  - impérial
+  - Saint-Pétersbourg
 questions:
  - Annexant les provinces suédoises de la Baltique après ma victoire à Poltava...
 culture_g_score: 100
 culture_g_justification: "Pierre le Grand est une figure incontournable de l’histoire russe, des réformes, de l’expansion européenne et de la fondation de Saint-Pétersbourg."
+revue_claude: 2026-12-06
 ---
-![Image de Pierre Ier le Grand](https://upload.wikimedia.org/wikipedia/commons/5/56/L%27Empire_russe_et_son_expansion_de_Pierre_Ier_le_Grand_%C3%A0_Nicolas_Ier_de_Russie_-_btv1b53136327k.jpg)
+![Image de Pierre Ier le Grand](https://upload.wikimedia.org/wikipedia/commons/d/d6/Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/56/L%27Empire_russe_et_son_expansion_de_Pierre_Ier_le_Grand_%C3%A0_Nicolas_Ier_de_Russie_-_btv1b53136327k.jpg -->
 
 ###### Questions
 
-Quel tsar de Russie a créé la première flotte militaire moderne de son pays en [[1696]] ?
+Quel tsar a pris aux Ottomans la forteresse d'Azov en 1696, grâce à une flotte construite à Voronej ?
 
 Quel réformateur russe a fondé la ville de [[Saint-Pétersbourg]] en [[1703]] pour donner à la Russie un accès à la mer Baltique ?
 
-Quel monarque russe a voyagé incognito en [[1697]] sous le nom de "[[Pierre Mikhaïlovitch]]" pour étudier les techniques navales et industrielles en [[Europe occidentale]] ?
+Quel tsar a voyagé incognito en Europe occidentale en 1697, lors de la Grande Ambassade, pour étudier la construction navale ?
 
 ###### Description
 
@@ -42,3 +44,9 @@ Son règne, de 1682 à 1725, fut marqué par des réformes radicales, notamment 
 Un fait étonnant souvent méconnu est que [[Pierre Ier]] mesurait environ 2 mètres, ce qui en faisait un géant pour son époque, contribuant à son aura et présence impressionnantes. 
 
 Il est également célèbre pour sa "Grande Ambassade", un voyage de deux ans débuté en 1697 à travers l'Europe occidentale, au cours duquel il travailla incognito dans un chantier naval néerlandais pour apprendre les techniques navales de pointe.
+
+###### Archives questions
+
+Quel monarque russe a voyagé incognito en [[1697]] sous le nom de "[[Pierre Mikhaïlovitch]]" pour étudier les techniques navales et industrielles en [[Europe occidentale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel tsar de Russie a créé la première flotte militaire moderne de son pays en [[1696]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -9,21 +9,22 @@ date:
 debut: 1978
 fin: 
 indice_1 : 
-  - Chic
-indice_2 : 
   - disco
-indice_3 : 
+indice_2 : 
   - Nile Rodgers
-indice_4 : 
+indice_3 : 
   - 1978
-indice_5 : 
+indice_4 : 
   - tube
-indice_6 : 
+indice_5 : 
   - Dance Dance Dance
+indice_6 : 
+  - Chic
 questions:
  - Tube disco enregistré en 1978, je suis né de la frustration de mes auteurs, Bernard Edwards et Nile Rodgers, qui avaient été refoulés à l'entrée d'un club prestigieux pour le nouvel an.  Chanson dont les paroles en anglais proposent de découvrir une nouvelle danse, mon titre évoque, en français, un synonyme du mot argent alors qu'en anglais...
 culture_g_score: 73
 culture_g_justification: "Standard disco de Chic, rentable pour les questions sur Nile Rodgers, le funk, le disco et les grands succès américains."
+revue_claude: 2026-12-06
 ---
 ![Image de Le Freak](https://upload.wikimedia.org/wikipedia/commons/6/61/Nekane_Le_Freak_%282004%29.jpg)
 

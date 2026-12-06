@@ -22,8 +22,10 @@ indice_6:
   - Réside à Rochefort
 culture_g_score: 72
 culture_g_justification: "Écrivain voyageur et académicien associé à plusieurs classiques comme Pêcheur d’Islande et à une forte dimension historique et exotique."
+revue_claude: 2026-12-06
 ---
-![Image de Pierre Loti](https://upload.wikimedia.org/wikipedia/commons/c/cd/20110711_Pierre_Loti_hill_view_Istanbul_Turkey_Panorama.jpg)
+![Image de Pierre Loti](https://upload.wikimedia.org/wikipedia/commons/8/89/Pierre_Loti_en_acad%C3%A9micien.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/cd/20110711_Pierre_Loti_hill_view_Istanbul_Turkey_Panorama.jpg -->
 
 ###### Questions
 
