@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Scream.md",
+                "file": "Cinéma/Kathryn Bigelow.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -168,7 +168,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Scream"
+              "title": "Graphique de Kathryn Bigelow"
             }
           },
           {
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Scream.md",
+                "file": "Cinéma/Kathryn Bigelow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Scream"
+              "title": "Kathryn Bigelow"
             }
           }
         ],
@@ -348,6 +348,9 @@
   },
   "active": "b3f1a0221f6d5019",
   "lastOpenFiles": [
+    "Cinéma/Jurassic Park.md",
+    "Cinéma/Borsalino.md",
+    "Cinéma/Scream.md",
     "attachments/Pasted image 20261206173312.png",
     "Cinéma/Marius et Jeannette.md",
     "attachments/Pasted image 20261205191027.png",
@@ -380,11 +383,8 @@
     "Littérature/Doukipudonktan.md",
     "Littérature/Carlos Ruiz Zafón.md",
     "Histoire/Salvador Allende.md",
-    "Histoire/Robert Badinter.md",
-    "Histoire/Rigoberta Menchú.md",
     "Frises/Scores Culture G.base",
     "attachments/Pasted image 20261004162756.png",
-    "attachments/Pasted image 20261004114857.png",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
     "Frises/Base de données n°1.base",
