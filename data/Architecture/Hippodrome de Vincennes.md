@@ -25,16 +25,13 @@ questions:
  - Hippodrome parisien spécialisé dans les épreuves de trot, à différencier de l'hippodrome de Longchamp pour le galop…
 culture_g_score: 60
 culture_g_justification: "L’hippodrome de Vincennes est un repère sportif français associé au trot et au Prix d’Amérique, avec une rentabilité correcte mais sectorielle."
+revue_claude: 2026-12-07
 ---
 ![Image de Hippodrome de Vincennes](https://upload.wikimedia.org/wikipedia/commons/9/96/Hippodrome_de_Vincennes_-_Restaurant.jpg)
 
 ###### Questions
 
-Quel [[hippodrome]] parisien, inauguré en 1863, est spécialisé dans les courses de [[trot attelé]] et a été reconstruit en 1971 après avoir été détruit pendant la [[Seconde Guerre mondiale]] ?
-
-Quel site emblématique accueille chaque année le prestigieux [[Prix d'Amérique]] depuis 1920, considéré comme l'une des courses de trot attelé les plus importantes au monde ?
-
-Dans quel [[hippodrome]] se trouve la plus grande piste de trot en France, mesurant [[1 975 mètres]], et est connu pour sa fameuse ligne droite d'arrivée longue de [[300 mètres]] ?
+Quel champ de courses parisien, consacré au trot, accueille chaque année depuis 1920 le [[Prix d'Amérique]] ?
 
 ###### Description
 
@@ -43,3 +40,11 @@ L'[[Hippodrome de Vincennes]], situé à [[Paris]], a été inauguré en 1863, o
 Un fait étonnant est qu'il abrite la plus grande piste de trot en cendrée d'[[Europe]], mesurant environ 1 975 mètres, ce qui constitue un record impressionnant. 
 
 Chaque année, l'hippodrome accueille le célèbre [[Prix d'Amérique]], une course créée en 1920 et souvent considérée comme le championnat du monde de trot attelé.
+
+###### Archives questions
+
+Quel [[hippodrome]] parisien, inauguré en 1863, est spécialisé dans les courses de [[trot attelé]] et a été reconstruit en 1971 après avoir été détruit pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel [[hippodrome]] se trouve la plus grande piste de trot en France, mesurant [[1 975 mètres]], et est connu pour sa fameuse ligne droite d'arrivée longue de [[300 mètres]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel site emblématique accueille chaque année le prestigieux [[Prix d'Amérique]] depuis 1920, considéré comme l'une des courses de trot attelé les plus importantes au monde ? <!-- cm003 remplacée 2026-11-23 -->
