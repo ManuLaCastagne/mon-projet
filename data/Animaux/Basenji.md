@@ -1,29 +1,29 @@
 ---
-tags: 
+tags:
   - Animaux
-indice_1 : 
+indice_1:
   - Chien
-indice_2 : 
+indice_2:
   - Canis lupus familiaris
-indice_3 : 
+indice_3:
   - Carnivora
-indice_4 : 
+indice_4:
   - Afrique centrale
-indice_5 : 
+indice_5:
   - Chien qui aboie pas
-indice_6 : 
+indice_6:
   - Chien des Pharaons
-questions:
- - Quel chien originaire d'Afrique centrale, ayant la particularité d'émettre un glapissement et de ne jamais aboyer, est doté d'un poil court et fauve?
 culture_g_score: 40
-culture_g_justification: "Le Basenji possède quelques traits distinctifs mémorables, sans être une référence canine incontournable."
+culture_g_justification: Le Basenji possède quelques traits distinctifs mémorables, sans être une référence canine incontournable.
 revue_claude: 2026-12-07
 ---
 ![Image de Basenji, le terrier Nyam-Nyam, le terrier du Congo]()
 
 ###### Questions
 
-Quelle race de chien d'Afrique centrale tire son nom d'une expression lingala signifiant « chien des sauvages » ?
+Quel chien originaire d'Afrique centrale, ayant la particularité d'émettre un glapissement et de ne jamais aboyer, est doté d'un poil court et fauve ?
+
+Quelle race de chien d'Afrique centrale aussi appelé terrier Nyam-Nyam ou terrier du Congo tire son nom d'une expression lingala signifiant « chien des sauvages » ?
 
 ###### Description
 
