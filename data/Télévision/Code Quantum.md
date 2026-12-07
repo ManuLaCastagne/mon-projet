@@ -23,8 +23,7 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Série de science-fiction très mémorable, offrant des entrées par le voyage temporel, ses acteurs et ses intrigues historiques."
 ---
-![Image de Code Quantum](https://upload.wikimedia.org/wikipedia/commons/2/20/Dense_coding_quantum_circuit.svg)
-
+![[Pasted image 20261207224255.png]]
 ###### Questions
 
 Quel [[série télévisée]] des années [[1980]] met en scène le personnage du [[docteur Sam Beckett]] voyageant dans le temps pour corriger des erreurs historiques ?
