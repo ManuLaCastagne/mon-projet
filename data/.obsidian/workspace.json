@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Télévision/Code Quantum.md",
+                "file": "Cinéma/Les Affranchis.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Télévision/Code Quantum.md",
+                "file": "Cinéma/Les Affranchis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Code Quantum"
+              "title": "Les Affranchis"
             }
           }
         ],
@@ -350,6 +350,8 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261207224905.png",
+    "Télévision/Code Quantum.md",
     "attachments/Pasted image 20261207224255.png",
     "Listes/Laines à tricoter.md",
     "Listes/première femme.md",
@@ -377,7 +379,6 @@
     "Géographie/Mer d'Oman.md",
     "Géographie/Chaville.md",
     "Cinéma/Vittorio De Sica.md",
-    "Cinéma/The Reader.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
@@ -385,7 +386,6 @@
     "attachments/Pasted image 20261205183147.png",
     "attachments/Pasted image 20261205183122.png",
     "attachments/Pasted image 20261205182412.png",
-    "attachments/Pasted image 20261126180602.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
