@@ -25,7 +25,8 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Personnage majeur de DC et film à succès, fréquemment relié aux super-héros, à Gal Gadot, à Patty Jenkins et au cinéma contemporain."
 ---
-![Image de Wonder Woman](https://upload.wikimedia.org/wikipedia/commons/4/43/Clematis_%27Princess_Diana%27_02.JPG)
+![Image de Wonder Woman](https://upload.wikimedia.org/wikipedia/commons/6/6b/Lynda_Carter_Wonder_Woman_black_and_white.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/43/Clematis_%27Princess_Diana%27_02.JPG -->
 
 ###### Questions
 

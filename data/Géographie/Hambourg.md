@@ -26,6 +26,7 @@ questions:
  - Quelle grande ville allemande est surnommée la reine de la Hanse ?
 culture_g_score: 80
 culture_g_justification: "Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle."
+revue_claude: 2026-12-07
 ---
 ![Image de Hambourg](https://upload.wikimedia.org/wikipedia/commons/5/54/Landungsbr%C3%BCcken_Hamburg.jpg)
 
@@ -36,8 +37,6 @@ Quelle ville allemande est surnommée la "porte du monde" en raison de son port,
 
 Dans quelle ville allemande la célèbre salle de concert [[Elbphilharmonie]], reconnaissable par sa structure en forme de vagues, a-t-elle ouvert ses portes au public en 2017 ?
 
-Dans quelle ville d'[[Allemagne]] s'est tenue l'[[Exposition Universelle de 1863]], marquant la première participation officielle des [[États-Unis]] avec un pavillon dédié ?
-
 ###### Description
 
 [[Hambourg]] est une ville-État située dans le nord de l'[[Allemagne]], traversée par le fleuve [[Elbe]], et elle est le plus grand port du pays. 
@@ -47,3 +46,7 @@ Elle abrite également le [[Lac de l'Alster]], un plan d'eau artificiel en plein
 Un fait étonnant est que [[Hambourg]] est souvent appelée la "Venise du Nord" avec plus de 2 300 ponts, ce qui en fait la ville avec le plus de ponts en [[Europe]], surclassant [[Amsterdam]] et [[Venise]].
 
 Fondée en [[808]] par [[Charlemagne]], la ville a une longue histoire commerciale florissante, notamment en tant que membre de la ligue hanséatique.
+
+###### Archives questions
+
+Dans quelle ville d'[[Allemagne]] s'est tenue l'[[Exposition Universelle de 1863]], marquant la première participation officielle des [[États-Unis]] avec un pavillon dédié ? <!-- cm003 archivée 2026-11-23 -->

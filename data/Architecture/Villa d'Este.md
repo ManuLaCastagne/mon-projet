@@ -25,16 +25,13 @@ questions:
  - Demeure que fit construire  le cardinal Hippolyte II en 1550, j'ai été dessinée par le Napolitain Pirro Ligorio et décorée dans le style maniériste. D'un aspect extérieur simple, j'ai été agrémentée de jardins somptueux avec des jets d'eau et des fontaines...
 culture_g_score: 68
 culture_g_justification: "Villa et jardins de la Renaissance très importants pour l’histoire des jardins, l’architecture italienne, Tivoli et l’UNESCO."
+revue_claude: 2026-12-07
 ---
 ![Image de Villa d'Este](https://upload.wikimedia.org/wikipedia/commons/0/02/Fresco_of_hall_of_Apollo_in_Villa_d%27Este_%28Tivoli%29.jpg)
 
 ###### Questions
 
-Quel chef-d'œuvre de la Renaissance italienne, inscrit au patrimoine mondial de l'[[UNESCO]] en 2001, est célèbre pour ses jardins et ses fontaines étagées à [[Tivoli]] ? 
-
-Quel édifice, construit à partir de 1550 par le cardinal [[Ippolito II d'Este]], est renommé pour sa restauration du style antique et inclut une des premières utilisations du motif de grottes artificielles ? 
-
-Quel monument historique est connu pour son influence sur le design des jardins européens à partir du [[XVIe siècle]], notamment à travers ses jeux d'eau innovants et son architecture paysagère avant-gardiste ?
+Quelle demeure de [[Tivoli]], inscrite au patrimoine mondial en 2001, possède des jardins en terrasses ornés de fontaines ?
 
 ###### Description
 
@@ -45,3 +42,11 @@ Commandée par le cardinal [[Ippolito II d'Este]], elle est renommée pour ses j
 Ce qui la distingue particulièrement est sa [[Fontaine de l'Orgue]], inaugurée en 1571, qui est l'une des premières fontaines musicales mécaniques au monde.  
 
 L'une des merveilles de ce site est son usage impressionnant de l'eau, exploité grâce à un système gravitationnel complexe qui ne nécessite aucune pompe, un exploit incroyable pour son époque.
+
+###### Archives questions
+
+Quel édifice, construit à partir de 1550 par le cardinal [[Ippolito II d'Este]], est renommé pour sa restauration du style antique et inclut une des premières utilisations du motif de grottes artificielles ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel monument historique est connu pour son influence sur le design des jardins européens à partir du [[XVIe siècle]], notamment à travers ses jeux d'eau innovants et son architecture paysagère avant-gardiste ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel chef-d'œuvre de la Renaissance italienne, inscrit au patrimoine mondial de l'[[UNESCO]] en 2001, est célèbre pour ses jardins et ses fontaines étagées à [[Tivoli]] ? <!-- cm003 remplacée 2026-11-23 -->

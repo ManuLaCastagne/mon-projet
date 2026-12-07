@@ -22,6 +22,7 @@ indice_6 :
   - Le Nom de la rose
 culture_g_score: 84
 culture_g_justification: "Interprète historique de James Bond et acteur oscarisé, offrant de nombreux angles sur le cinéma britannique et hollywoodien."
+revue_claude: 2026-12-07
 ---
 ![Image de Sean Connery](https://upload.wikimedia.org/wikipedia/commons/d/d9/Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Interprète historique de James Bond et acteur oscaris
 
 En 1964, qui joue aux côtés de [[Tippi Hedren]] dans [[Pas de printemps pour Marnie]] ?
 
-Quel acteur écossais a refusé un rôle dans le film "Le Seigneur des anneaux" en 2001, affirmant ne pas avoir compris le scénario malgré une offre de rémunération par pourcentage sur les recettes totales ?
-
-Quel acteur, connu pour avoir interprété [[James Bond]], a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son rôle dans "[[Les Incorruptibles]]" en 1988 ?
+Quel interprète de [[James Bond]] a reçu en 1988 l'Oscar du meilleur second rôle pour « [[Les Incorruptibles]] » ?
 
 ###### Description
 
@@ -44,3 +43,9 @@ Connery a remporté un [[Oscar]] du meilleur acteur dans un second rôle en 1988
 Il a également joué le père d'[[Harrison Ford]] dans la série [[Indiana Jones]].
 
 Ses contributions au cinéma ont été récompensées par un titre de [[Chevalier]] de la [[Reine Élisabeth II]] en l'an 2000, l'élevant ainsi au rang de [[Sir Sean Connery]].
+
+###### Archives questions
+
+Quel acteur, connu pour avoir interprété [[James Bond]], a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son rôle dans "[[Les Incorruptibles]]" en 1988 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur écossais a refusé un rôle dans le film "Le Seigneur des anneaux" en 2001, affirmant ne pas avoir compris le scénario malgré une offre de rémunération par pourcentage sur les recettes totales ? <!-- cm003 archivée 2026-11-23 -->

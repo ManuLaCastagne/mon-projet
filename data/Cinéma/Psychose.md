@@ -25,7 +25,8 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Classique universel d’Hitchcock, associé à la scène de la douche, à la musique de Herrmann, au suspense et à l’histoire du cinéma."
 ---
-![Image de Psychose](https://upload.wikimedia.org/wikipedia/commons/4/4f/Benighted_Coolness%27tival_2007_01.jpg)
+![Image de Psychose](https://upload.wikimedia.org/wikipedia/commons/6/61/Hitchcock_Leigh_Psycho.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4f/Benighted_Coolness%27tival_2007_01.jpg -->
 
 ###### Questions
 

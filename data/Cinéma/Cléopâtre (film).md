@@ -24,7 +24,8 @@ culture_g_score: 84
 culture_g_justification: "Blockbuster historique mythique, régulièrement associé à Elizabeth Taylor, Mankiewicz, Burton, l’Égypte et ses problèmes de production."
 revue_claude: 2026-12-03
 ---
-![Image de Cléopâtre (film)](https://upload.wikimedia.org/wikipedia/commons/9/94/Cl%C3%A9op%C3%A2tre_-_film_de_Henri_Andreani_-_sc%C3%A9nario_-_btv1b6407715p_%282_of_2%29.jpg)
+![Image de Cléopâtre (film)](https://upload.wikimedia.org/wikipedia/commons/1/18/Taylor_and_Burton_Cleopatra.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/94/Cl%C3%A9op%C3%A2tre_-_film_de_Henri_Andreani_-_sc%C3%A9nario_-_btv1b6407715p_%282_of_2%29.jpg -->
 
 ###### Questions
 

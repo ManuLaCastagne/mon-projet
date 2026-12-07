@@ -23,16 +23,15 @@ questions:
  - Quel principal satellite naturel de Saturne est le seul satellite connu du système solaire à posséder une atmosphère ?
 culture_g_score: 80
 culture_g_justification: "Satellite exceptionnel et fréquemment questionné pour son atmosphère, ses lacs de méthane, Saturne et les missions Cassini-Huygens."
+revue_claude: 2026-12-07
 ---
 ![Image de Titan (satellite)](https://upload.wikimedia.org/wikipedia/commons/3/3e/Titan_poster.svg)
 
 ###### Questions
 
-Quel est le seul satellite du [[Système solaire]] connu pour avoir une atmosphère dense et des lacs liquides en surface, principalement composés de méthane, observés pour la première fois par la sonde [[Cassini]] en 2004 ?
+Quelle lune de [[Saturne]] possède une atmosphère dense et des lacs d'hydrocarbures liquides ?
 
-Quel satellite de [[Saturne]] a été visité par la sonde [[Huygens]] en janvier 2005, marquant la première fois qu'un atterrisseur se posait avec succès sur le sol d'un corps céleste du système solaire externe ?
-
-Quel est le nom du satellite, découvert en 1655 par [[Christiaan Huygens]], et qui est le deuxième plus grand satellite naturel du [[Système solaire]], avec une taille légèrement inférieure à celle de [[Ganymède (satellite)]], de [[Jupiter]] ?
+Sur quelle lune de [[Saturne]] la sonde Huygens s'est-elle posée en janvier 2005 ?
 
 ###### Description
 
@@ -41,3 +40,11 @@ Quel est le nom du satellite, découvert en 1655 par [[Christiaan Huygens]], et 
 Une particularité notable de [[Titan (satellite)]] est qu'il est le seul autre corps céleste, en dehors de la Terre, où des rivières, des lacs et des mers de liquides stables ont été découverts, bien que ceux-ci soient constitués de méthane et d'éthane. En 2005, la sonde spatiale [[Huygens]], issue de la mission [[Cassini-Huygens]], a atterri sur Titan, marquant le premier et jusqu'à présent le seul atterrissage d'une sonde sur le sol d'une lune dans le système extérieur.
 
 Titan est également capable de produire de la pluie de méthane, alimentant ses étendues liquides et simulant un cycle hydrologique rappelant celui de la Terre, mais avec du méthane à la place de l'eau.
+
+###### Archives questions
+
+Quel est le seul satellite du [[Système solaire]] connu pour avoir une atmosphère dense et des lacs liquides en surface, principalement composés de méthane, observés pour la première fois par la sonde [[Cassini]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel satellite de [[Saturne]] a été visité par la sonde [[Huygens]] en janvier 2005, marquant la première fois qu'un atterrisseur se posait avec succès sur le sol d'un corps céleste du système solaire externe ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du satellite, découvert en 1655 par [[Christiaan Huygens]], et qui est le deuxième plus grand satellite naturel du [[Système solaire]], avec une taille légèrement inférieure à celle de [[Ganymède (satellite)]], de [[Jupiter]] ? <!-- cm003 archivée 2026-11-23 -->

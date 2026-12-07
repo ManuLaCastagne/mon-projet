@@ -22,16 +22,11 @@ questions:
  - Quel phénomène lumineux, durant lequel le soleil est visible 24h/24 est obsvervable dans les régions au-delà du cercle polaire arctique ?
 culture_g_score: 64
 culture_g_justification: "Phénomène géographique facilement identifiable et assez classique, mais offrant un nombre limité d'angles indépendants."
+revue_claude: 2026-12-07
 ---
 ![Image de Soleil de minuit](https://upload.wikimedia.org/wikipedia/commons/8/84/Anders_Fredrik_Skj%C3%B6ldebrand_-_Le_Cap_Nord_au_Soleil_de_Minuit_-_NMH_A_20-1971-46_-_Nationalmuseum.jpg)
 
 ###### Questions
-
-Quel phénomène naturel se produit dans les régions proches du [[cercle polaire arctique]] pendant l'été, permettant au [[jour]] de se poursuivre pendant 24 heures ?
-
-Comment appelle-t-on l'événement qui permet à des endroits comme [[Nordkapp]] en [[Norvège]] de connaître une lumière constante du 12 mai au 29 juillet ?
-
-Quel est le terme utilisé pour décrire le phénomène auquel on peut assister à [[Svalbard]], où le [[soleil]] ne se couche pas pendant plusieurs semaines, surtout entre avril et août ?
 
 ###### Description
 
@@ -42,3 +37,11 @@ Ce phénomène impressionnant se produit pendant les mois d'été, lorsque le So
 Un fait étonnant concernant le Soleil de minuit est qu'à [[Barrow]], en [[Alaska]], le Soleil ne se couche pas du tout pendant environ 82 jours consécutifs, créant une période constante de lumière du jour. 
 
 La première expédition scientifique documentant ce phénomène remonte à l'année [[1769]], menée par l’astronome [[Joseph Banks]] lors de son voyage avec le capitaine [[James Cook]] dans l'océan Pacifique.
+
+###### Archives questions
+
+Quel est le terme utilisé pour décrire le phénomène auquel on peut assister à [[Svalbard]], où le [[soleil]] ne se couche pas pendant plusieurs semaines, surtout entre avril et août ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel phénomène naturel se produit dans les régions proches du [[cercle polaire arctique]] pendant l'été, permettant au [[jour]] de se poursuivre pendant 24 heures ? <!-- cm003 archivée 2026-11-23 -->
+
+Comment appelle-t-on l'événement qui permet à des endroits comme [[Nordkapp]] en [[Norvège]] de connaître une lumière constante du 12 mai au 29 juillet ? <!-- cm003 archivée 2026-11-23 -->

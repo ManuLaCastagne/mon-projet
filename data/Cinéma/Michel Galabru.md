@@ -25,7 +25,7 @@ questions:
  - En 1976, dans "Le Juge et l'Assassin" de Bertrand Tavernier...
 culture_g_score: 84
 culture_g_justification: "Acteur très populaire en France, mémorable par Les Gendarmes, La Cage aux folles et une carrière extrêmement prolifique."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-07
 ---
 ![Image de Michel Galabru](https://upload.wikimedia.org/wikipedia/commons/e/eb/Michel_Galabru.jpg)
 
@@ -33,9 +33,7 @@ revue_claude: 2026-12-01
 
 Quel acteur a remporté le César du meilleur acteur en 1977 pour son rôle dans le film [[Le Juge et l'Assassin]] ?
 
-Quel membre de la troupe du [[Théâtre national populaire]] sous la direction de [[Jean Vilar]] de 1950 à 1963 a joué le rôle du [[Français]] dans le film mythique [[La Cage aux Folles]] sorti en 1978 ?
-
-Quel acteur français, célèbre pour avoir incarné le personnage de [[l'adjudant Gerber]] dans la série de films des [[Gendarmes de Saint-Tropez]], a également participé à plus de [[250 films]] dans sa carrière ?
+Quel acteur a incarné l'adjudant Gerber dans la série des « Gendarme » de Saint-Tropez ?
 
 ###### Description
 
@@ -45,3 +43,9 @@ Il est surtout connu pour son rôle du maréchal des logis-chef [[Ludovic Crucho
 
 
 En 1977, il remporte le [[César du meilleur acteur]] pour sa performance dans le film dramatique "[[Le Juge et l'Assassin]]", réalisé par [[Bertrand Tavernier]]. Au cours de sa carrière, Michel Galabru a joué dans plus de 250 films, et son influence perdure dans le paysage culturel français bien après son décès le 4 janvier 2016 à Paris.
+
+###### Archives questions
+
+Quel acteur français, célèbre pour avoir incarné le personnage de [[l'adjudant Gerber]] dans la série de films des [[Gendarmes de Saint-Tropez]], a également participé à plus de [[250 films]] dans sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre de la troupe du [[Théâtre national populaire]] sous la direction de [[Jean Vilar]] de 1950 à 1963 a joué le rôle du [[Français]] dans le film mythique [[La Cage aux Folles]] sorti en 1978 ? <!-- cm003 archivée 2026-11-23 -->

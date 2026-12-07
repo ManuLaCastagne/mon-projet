@@ -25,17 +25,15 @@ questions:
 culture_g_score: 88
 culture_g_justification: "Schönbrunn est un symbole des Habsbourg et de Vienne, fréquemment interrogé en histoire, architecture, monarchie et patrimoine."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-07
 ---
 ![Image de Palais de Schonbrunn](https://upload.wikimedia.org/wikipedia/commons/5/5a/Schoenbrunn_Palace_as_seen_from_Neptune_Fountain%2C_September_2016.jpg)
 
 ###### Questions
 
-Dans quel palais autrichien la famille de l'impératrice [[Marie-Thérèse]] a-t-elle passé tous ses étés à partir de 1745 ?
+Quelle résidence d'été des [[Habsbourg]], à [[Vienne]], est inscrite au patrimoine mondial depuis 1996 ?
 
-Quel complexe architectural viennois était la résidence d'été de la famille impériale des [[Habsbourg]] et a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1996 ?
-
-Dans quel lieu emblématique de la capitale autrichienne se trouve la [[Gloriette]], construite en 1775, offrant une vue spectaculaire sur la ville de [[Vienne]] ?
+Dans quel domaine impérial de [[Vienne]] se dresse la [[Gloriette]], construite en 1775 ?
 
 ###### Description
 
@@ -50,6 +48,12 @@ Fait étonnant : le parc du [[Palais de Schönbrunn]] abrite le plus ancien zoo 
 ###### Archives questions
 
 Dans quel palais autrichien l'impératrice [[Marie-Thérèse]] a-t-elle passé ses étés à partir de 1743 ? <!-- cm034 corrigée 2026-11-25 -->
+
+Dans quel palais autrichien la famille de l'impératrice [[Marie-Thérèse]] a-t-elle passé tous ses étés à partir de 1745 ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel lieu emblématique de la capitale autrichienne se trouve la [[Gloriette]], construite en 1775, offrant une vue spectaculaire sur la ville de [[Vienne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel complexe architectural viennois était la résidence d'été de la famille impériale des [[Habsbourg]] et a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

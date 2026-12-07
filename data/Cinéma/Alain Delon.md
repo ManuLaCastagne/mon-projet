@@ -23,16 +23,17 @@ indice_6:
   - César d'honneur
 culture_g_score: 84
 culture_g_justification: "Grande figure du cinéma français et international, régulièrement mobilisée à travers ses films emblématiques, ses partenaires et les récompenses."
+revue_claude: 2026-12-07
 ---
 ![Image de Alain Delon](https://upload.wikimedia.org/wikipedia/commons/c/c8/Alain_Delon_1961.jpg)
 
 ###### Questions
 
-Quel acteur français incarne le tueur à gages Jef Costello dans [[Le Samouraï]] de [[Jean-Pierre Melville]] en 1967, l’un de ses rôles les plus emblématiques ?
+Quel acteur français incarne le tueur à gages Jef Costello dans « [[Le Samouraï]] » de [[Jean-Pierre Melville]], en 1967 ?
 
 Quel acteur partage l’affiche avec Jean-Paul Belmondo dans [[Borsalino]] (1970), où les deux monstres sacrés du cinéma français incarnent des gangsters du Marseille des années 1930 ?
 
-Quel acteur français, mort en août 2024 à 88 ans, a reçu la Palme d’honneur au Festival de Cannes en 2019 et a notamment tourné dans [[Plein Soleil]], [[Rocco et ses frères]], [[Le Guépard]] et [[La Piscine]] ?
+Quel acteur français, mort en août 2024, avait reçu la Palme d'honneur au Festival de Cannes en 2019 ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Il a collaboré avec des réalisateurs prestigieux, comme [[Luchino Visconti]] d
 Fait surprenant à son sujet, [[Alain Delon]] a remporté un Prix Spécial de la Palme d'Or à [[Cannes]] en 2019, faisant de lui l'un des rares acteurs à avoir reçu une telle reconnaissance sans compétition officielle dédiée cette année-là. 
 
 Par ailleurs, il a également été un partenaire commercial pionnier, lançant sa propre ligne de produits sous la marque "Alain Delon" dès 1978, allant du parfum à la mode masculine, un phénomène inhabituel pour un acteur à l'époque.
+
+###### Archives questions
+
+Quel acteur français, mort en août 2024 à 88 ans, a reçu la Palme d’honneur au Festival de Cannes en 2019 et a notamment tourné dans [[Plein Soleil]], [[Rocco et ses frères]], [[Le Guépard]] et [[La Piscine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur français incarne le tueur à gages Jef Costello dans [[Le Samouraï]] de [[Jean-Pierre Melville]] en 1967, l’un de ses rôles les plus emblématiques ? <!-- cm003 remplacée 2026-11-23 -->

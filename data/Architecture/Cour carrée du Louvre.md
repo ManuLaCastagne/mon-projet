@@ -22,16 +22,11 @@ questions:
  - Espace intérieur du Louvre devant mon nom à ma forme géométrique…
 culture_g_score: 51
 culture_g_justification: "Partie célèbre du Louvre, mais généralement moins interrogée comme sujet autonome que le musée et ses œuvres."
+revue_claude: 2026-12-07
 ---
 ![Image de Cour carrée du Louvre](https://upload.wikimedia.org/wikipedia/commons/8/8c/Cour_Carr%C3%A9e%2C_Louvre_Museum%2C_2_April_2009.jpg)
 
 ###### Questions
-
-Quelle partie du [[Louvre]] a été construite sous le règne de [[Louis XIV]] et dont l'achèvement a été supervisé par l'architecte français [[Louis Le Vau]] dans les années 1660 ?
-
-Quel espace architectural du [[Louvre]] a connu des rénovations majeures à partir de l'année 1964 sous la direction de l'architecte [[André Malraux]], faisant partie d'un projet de modernisation du musée ?
-
-Quelle cour du [[Louvre]], conçue pour la première fois au [[XVIe siècle]], est réputée pour être l'un des plus anciens projets d'urbanisme du [[Paris]] moderne et a été achevée en 1678 ?
 
 ###### Description
 
@@ -42,3 +37,11 @@ Sa construction a été initiée sous le règne de [[François Ier]] en 1546 et 
 Un fait étonnant peu connu est que, avec ses 160 mètres de chaque côté, la Cour Carrée était l'une des plus grandes cours closes d'Europe à l'époque de sa finalisation.
 
 Elle a également servi de toile de fond à de nombreux films célèbres, ajoutant ainsi une dimension cinématographique à son riche patrimoine historique.
+
+###### Archives questions
+
+Quelle partie du [[Louvre]] a été construite sous le règne de [[Louis XIV]] et dont l'achèvement a été supervisé par l'architecte français [[Louis Le Vau]] dans les années 1660 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel espace architectural du [[Louvre]] a connu des rénovations majeures à partir de l'année 1964 sous la direction de l'architecte [[André Malraux]], faisant partie d'un projet de modernisation du musée ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle cour du [[Louvre]], conçue pour la première fois au [[XVIe siècle]], est réputée pour être l'un des plus anciens projets d'urbanisme du [[Paris]] moderne et a été achevée en 1678 ? <!-- cm003 archivée 2026-11-23 -->
