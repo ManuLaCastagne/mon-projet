@@ -25,6 +25,7 @@ questions:
  - Repeint en 1998 avec de la peinture rouge poinsettia ou rouge Gauguin, j'enjambe la...
 culture_g_score: 64
 culture_g_justification: "Ouvrage d’art notable associé à Gustave Eiffel et à l’ingénierie française, mais nettement moins fréquent que la tour qui porte son nom."
+revue_claude: 2026-12-07
 ---
 ![Image de Viaduc de Garabit](https://upload.wikimedia.org/wikipedia/commons/f/f2/00_0526_Viaduc_de_Garabit_-_D%C3%A9partement_Cantal%2C_Frankreich.jpg)
 
@@ -32,9 +33,7 @@ culture_g_justification: "Ouvrage d’art notable associé à Gustave Eiffel et 
 
 Quel ouvrage en France fut conçu par le célèbre ingénieur [[Gustave Eiffel]] en 1884, avant la construction de la [[Histoire/Tour Eiffel]] ? <!-- score: 4 -->
 
-Quel viaduc, situé dans le [[Cantal]], est considéré comme une prouesse d'ingénierie de la fin du [[XIXe siècle]] avec une longueur totale de 564 mètres ?
-
-Quel pont métallique, achevé en 1884, traverse la [[Truyère]] et fut l'une des constructions les plus audacieuses de son temps ?
+Quel pont ferroviaire métallique, achevé en 1884, franchit la [[Truyère]] dans le [[Cantal]] ?
 
 ###### Description
 
@@ -45,3 +44,9 @@ Le [[Viaduc de Garabit]], une prouesse d'ingénierie, a été construit par [[Gu
 Un fait étonnant est que la teinte rouge initiale du viaduc, choisie par Eiffel, était censée le rendre visible même par mauvais temps, une décision esthétique audacieuse pour l'époque. 
 
 Aujourd'hui, le viaduc est non seulement un monument historique classé depuis 2017, mais il continue également d'impressionner par son arche principale de 165 mètres, qui s'élève à 122 mètres au-dessus de la rivière.
+
+###### Archives questions
+
+Quel viaduc, situé dans le [[Cantal]], est considéré comme une prouesse d'ingénierie de la fin du [[XIXe siècle]] avec une longueur totale de 564 mètres ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel pont métallique, achevé en 1884, traverse la [[Truyère]] et fut l'une des constructions les plus audacieuses de son temps ? <!-- cm003 remplacée 2026-11-23 -->

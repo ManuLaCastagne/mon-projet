@@ -23,6 +23,7 @@ indice_6 :
   - bataille d'Austerlitz
 culture_g_score: 68
 culture_g_justification: "Monument napoléonien parisien utile pour Austerlitz, la Commune, la colonne de Trajan et l’histoire de Paris."
+revue_claude: 2026-12-07
 ---
 ![Image de Colonne Vendôme](https://upload.wikimedia.org/wikipedia/commons/2/26/Colonne_Vend%C3%B4me_D%C3%A9tails.jpg)
 
@@ -30,9 +31,9 @@ culture_g_justification: "Monument napoléonien parisien utile pour Austerlitz, 
 
 Quel monument parisien, commandé par [[Napoléon Bonaparte]] en 1806, commémore la victoire de la bataille d'[[Austerlitz]] ?
 
-Quelle structure de Paris, érigée en hommage à l'armée et conçue pour ressembler à la colonne de Trajan à Rome, a été terminée en 1810 ?
+Quel monument parisien, inspiré de celui de Trajan à Rome, a été achevé en 1810 ?
 
-Quel édifice, ayant remplacé une statue de [[Louis XIV]], a été renversé en 1871 lors de la [[Commune de Paris]] avant d'être restauré par [[Napoléon III]] ?
+Quel monument parisien, abattu en 1871 sous la [[Commune de Paris]], a été relevé sous la Troisième République ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Cette structure impressionnante a été inspirée par la [[colonne de Trajan]] �
 Peu de gens savent que la colonne a été renversée en 1871 pendant la [[Commune de Paris]], avant d'être reconstruite en 1873, ce qui est un fait étonnant pour un quiz.
 
 Au sommet trône une statue de [[Napoléon]], habillé en empereur romain, renforçant le lien entre l'empire français et l'histoire de la Rome antique.
+
+###### Archives questions
+
+Quelle structure de Paris, érigée en hommage à l'armée et conçue pour ressembler à la colonne de Trajan à Rome, a été terminée en 1810 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel édifice, ayant remplacé une statue de [[Louis XIV]], a été renversé en 1871 lors de la [[Commune de Paris]] avant d'être restauré par [[Napoléon III]] ? <!-- cm003 remplacée 2026-11-23 -->
