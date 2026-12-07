@@ -13,14 +13,14 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Kathryn Bigelow.md",
+                "file": "Musique/Sonny & Cher.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
-                  "localJumps": 2,
-                  "localBacklinks": false,
+                  "localJumps": 1,
+                  "localBacklinks": true,
                   "localForelinks": true,
-                  "localInterlinks": true,
+                  "localInterlinks": false,
                   "showTags": false,
                   "showAttachments": false,
                   "hideUnresolved": false,
@@ -163,26 +163,26 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 179,
-                  "scale": 1.1520769813131357,
+                  "scale": 2.0058340814994073,
                   "close": false
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graphique de Kathryn Bigelow"
+              "title": "Graphe local"
             }
           },
           {
-            "id": "b3f1a0221f6d5019",
+            "id": "4b4a1ded1233cb8f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Kathryn Bigelow.md",
+                "file": "Musique/Sonny & Cher.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kathryn Bigelow"
+              "title": "Sonny & Cher"
             }
           }
         ],
@@ -205,8 +205,10 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
-                "autoReveal": false
+                "sortOrder": "byModifiedTime",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorateur de fichiers"
@@ -218,7 +220,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "clupéi",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -239,11 +241,13 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 258.5
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "08fb69aeffa85077",
@@ -307,13 +311,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Musique/Manureva.md",
+                "file": "Sport/Hristo Stoichkov.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Plan de Manureva"
+              "title": "Plan"
             }
           },
           {
@@ -331,14 +335,15 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "bases:Créer une nouvelle base": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
@@ -346,13 +351,34 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "b3f1a0221f6d5019",
+  "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
-    "Cinéma/Jurassic Park.md",
-    "Cinéma/Borsalino.md",
-    "Cinéma/Scream.md",
     "attachments/Pasted image 20261206173312.png",
-    "Cinéma/Marius et Jeannette.md",
+    "Télévision/William Shatner.md",
+    "Télévision/Michel Polac.md",
+    "Musique/Richard Wagner.md",
+    "Littérature/Éloge de la folie.md",
+    "Littérature/La Trilogie Nikopol.md",
+    "Histoire/François Ravaillac.md",
+    "Géographie/Mer d'Oman.md",
+    "Géographie/Chaville.md",
+    "Cinéma/Vittorio De Sica.md",
+    "Cinéma/The Reader.md",
+    "Cinéma/The Boy from Oz.md",
+    "Cinéma/Rush Hour.md",
+    "Cinéma/La Fureur de vivre.md",
+    "Cinéma/Geena Davis.md",
+    "Cinéma/Ethan Hawke.md",
+    "Art/Nighthawks.md",
+    "Sport/Maurice Garin.md",
+    "Littérature/La Ferme des animaux.md",
+    "Histoire/Camerone.md",
+    "Cinéma/Rencontres du troisième type.md",
+    "Cinéma/Jeremy Renner.md",
+    "Cinéma/Henri-Georges Clouzot.md",
+    "Art/Grant Wood.md",
+    "Sport/Abebe Bikila.md",
+    "Animaux/Couleuvre.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
@@ -361,35 +387,14 @@
     "attachments/Pasted image 20261205183122.png",
     "attachments/Pasted image 20261205182412.png",
     "attachments/Pasted image 20261126180602.png",
-    "Télévision/Élise Lucet.md",
-    "Sport/Équipe de France.md",
-    "Sport/Maurice Garin.md",
-    "Sport/Björn Borg.md",
-    "Sport/Abebe Bikila.md",
-    "Sciences/NASA.md",
-    "Sciences/Alexandre Popov.md",
-    "Religion/Thérèse d'Avila.md",
-    "Mythologie/Zeus.md",
-    "Mythologie/Athéna.md",
-    "Musique/Sammy Davis Jr..md",
-    "Musique/Grammy Award.md",
-    "Littérature/Élisabeth Badinter.md",
-    "Littérature/Truman Capote.md",
-    "Littérature/Le Horla.md",
-    "Littérature/La Ferme des animaux.md",
-    "Littérature/L'Élégance du hérisson.md",
-    "Littérature/L'Appel de la forêt.md",
-    "Littérature/Georg Wilhelm Friedrich Hegel.md",
-    "Littérature/Doukipudonktan.md",
-    "Littérature/Carlos Ruiz Zafón.md",
-    "Histoire/Salvador Allende.md",
-    "Frises/Scores Culture G.base",
+    "Culture_G",
     "attachments/Pasted image 20261004162756.png",
+    "attachments/Pasted image 20261004114857.png",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
-    "Frises/Base de données n°1.base",
     "Culture générale/Sans titre 2.base",
-    "Frises/Notes.base",
+    "Frises/Scores Culture G.base",
+    "Frises/Base de données n°1.base",
     "Culture générale/Sans titre.base",
     "Culture générale/Sans titre 1.base",
     "Sans titre.canvas"
