@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Hawkeye.md",
+                "file": "Listes/Laines à tricoter.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Hawkeye.md",
+                "file": "Listes/Laines à tricoter.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hawkeye"
+              "title": "Laines à tricoter"
             }
           }
         ],
@@ -241,13 +241,11 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "08fb69aeffa85077",
@@ -352,6 +350,13 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Listes/première femme.md",
+    "Listes/os.md",
+    "Listes/Miss France.md",
+    "Listes/Locution latine.md",
+    "Listes/Grands crus français.md",
+    "Listes/aucun César.md",
+    "Cinéma/Hawkeye.md",
     "attachments/Pasted image 20261207212607.png",
     "Animaux/Basenji.md",
     "Architecture/Pont Charles.md",
@@ -373,12 +378,6 @@
     "Cinéma/The Reader.md",
     "Cinéma/The Boy from Oz.md",
     "Cinéma/Rush Hour.md",
-    "Cinéma/La Fureur de vivre.md",
-    "Cinéma/Geena Davis.md",
-    "Cinéma/Ethan Hawke.md",
-    "Art/Nighthawks.md",
-    "Sport/Maurice Garin.md",
-    "Littérature/La Ferme des animaux.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
@@ -388,7 +387,6 @@
     "attachments/Pasted image 20261205182412.png",
     "attachments/Pasted image 20261126180602.png",
     "Culture_G",
-    "attachments/Pasted image 20261004162756.png",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
     "Culture générale/Sans titre 2.base",
