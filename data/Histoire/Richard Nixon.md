@@ -23,7 +23,8 @@ questions:
 culture_g_score: 92
 culture_g_justification: "Président américain incontournable, associé au Watergate, à la Chine, à la guerre froide et à de nombreux épisodes politiques."
 ---
-![Image de Richard Nixon](https://upload.wikimedia.org/wikipedia/commons/b/b4/Letter_of_Resignation_of_Richard_M._Nixon%2C_1974.jpg)
+![Image de Richard Nixon](https://upload.wikimedia.org/wikipedia/commons/3/39/Richard_M._Nixon%2C_ca._1935_-_1982_-_NARA_-_530679.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b4/Letter_of_Resignation_of_Richard_M._Nixon%2C_1974.jpg -->
 
 ###### Questions
 

@@ -26,7 +26,8 @@ culture_g_score: 71
 culture_g_justification: "Film français reconnu, intéressant à la croisée du cinéma, de Dumas et de l'histoire des guerres de Religion."
 ---
 
-![Image de La Reine Margot](https://upload.wikimedia.org/wikipedia/commons/5/5f/La_Reine_Margot_%281914%29.jpg)
+![Image de La Reine Margot](https://upload.wikimedia.org/wikipedia/commons/f/f5/La_Reine_Margot_Dominique_Blanc_and_Isabelle_Adjani_oil_c.81x100cm1996.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5f/La_Reine_Margot_%281914%29.jpg -->
 
 ###### Questions
 

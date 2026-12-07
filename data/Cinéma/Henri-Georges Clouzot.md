@@ -22,6 +22,7 @@ culture_g_justification: "Grand cinéaste français des années 1950, auteur du 
 creation: cm033
 revue_claude: 2026-12-06
 ---
+![Image de Henri-Georges Clouzot](https://upload.wikimedia.org/wikipedia/commons/9/93/Henri-Georges_and_Vera_Clouzot_1953.jpg)
 
 ###### Questions
 

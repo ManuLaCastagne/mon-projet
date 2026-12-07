@@ -26,7 +26,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Comédie très connue reliant John Cleese, les Monty Python, Kevin Kline, les Oscars et plusieurs scènes cultes."
 ---
-![Image de Un Poisson nommé Wanda](https://upload.wikimedia.org/wikipedia/commons/2/26/New_Port_Aquarium_-_Cincinnati_%283041794441%29.jpg)
+![Image de Un Poisson nommé Wanda](https://upload.wikimedia.org/wikipedia/commons/3/31/Jamie_Lee_Curtis_1989b.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/26/New_Port_Aquarium_-_Cincinnati_%283041794441%29.jpg -->
 
 ###### Questions
 

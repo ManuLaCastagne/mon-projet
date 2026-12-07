@@ -26,6 +26,7 @@ questions:
  - Quel sommet est surnommé le Géant de Provence ou encore Mont Chauve ?
 culture_g_score: 73
 culture_g_justification: "Sommet très connu en France grâce au Tour de France, à la Provence et à son surnom de Géant de Provence."
+revue_claude: 2026-12-07
 ---
 ![Image de Mont Ventoux](https://upload.wikimedia.org/wikipedia/commons/e/ea/Ombre_du_Mont_Ventoux_sur_lui_m%C3%AAme.jpg)
 
@@ -36,8 +37,6 @@ Quel sommet est surnommé le "Géant de Provence" et culmine à 1912 mètres d'a
 
 Quel lieu a accueilli une étape mythique du [[Tour de France]] pour la première fois en 1951 ?
 
-Quel sommet emblématique a été classé réserve de biosphère par l'[[UNESCO]] en 1990 ?
-
 ###### Description
 
 Le [[Mont Ventoux]], souvent surnommé le "Géant de [[Provence]]", culmine à 1 909 mètres d'altitude, dominant majestueusement les paysages environnants.
@@ -47,3 +46,7 @@ Situé dans le département de [[Vaucluse]], il est célèbre pour ses condition
 Un fait étonnant à propos du Mont Ventoux est qu'il est le théâtre d'une course de vélo d'une difficulté légendaire depuis 1908, le rendant célèbre dans le monde entier avant même son intégration dans les étapes du [[Tour de France]] en 1951.  
 
 Par ailleurs, sa faune et sa flore abritent des espèces rares comme la Rosalie des Alpes et le lis martagon, rendant ce lieu aussi précieux pour les naturalistes que pour les amoureux de cyclisme.
+
+###### Archives questions
+
+Quel sommet emblématique a été classé réserve de biosphère par l'[[UNESCO]] en 1990 ? <!-- cm003 archivée 2026-11-23 -->

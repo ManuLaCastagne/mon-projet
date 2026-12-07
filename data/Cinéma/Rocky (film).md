@@ -20,12 +20,13 @@ indice_6 :
   - Mickey Goldmill
 culture_g_score: 96
 culture_g_justification: "Film emblématique lié au sport, aux Oscars, à Stallone et à une franchise très présente dans la culture populaire."
+revue_claude: 2026-12-07
 ---
 ![Image de Rocky (film)](https://upload.wikimedia.org/wikipedia/commons/7/71/Rocky_Logo.svg)
 
 ###### Questions
 
-Dans quel film de [[Sylvester Stallone]], sorti en [[1976]], un boxeur amateur de [[Philadelphie]] a-t-il l'opportunité de combattre le champion du monde des poids lourds, [[Apollo Creed]] ?
+Dans quel film de [[John G. Avildsen]], écrit et interprété par [[Sylvester Stallone]] en 1976, un boxeur amateur de [[Philadelphie]] affronte-t-il le champion du monde [[Apollo Creed]] ?
 
 Quel film, réalisé par [[John G. Avildsen]], a remporté l'[[Oscar du meilleur film]] en [[1977]] malgré un petit budget de production et a lancé une franchise cinématographique durable ? <!-- score: 4 -->
 
@@ -39,3 +40,7 @@ Ce long métrage a été tourné principalement à [[Philadelphie]], ville de na
 Un fait étonnant et peu connu est que [[Sylvester Stallone]] a écrit le scénario du film en seulement trois jours, un exploit remarquable qui a contribué à démarquer le projet à Hollywood. 
 
 De plus, le film détient un record impressionnant : il a été réalisé avec un budget modeste de seulement 1,1 million de dollars, mais a généré plus de 225 millions de dollars de recettes mondiales.
+
+###### Archives questions
+
+Dans quel film de [[Sylvester Stallone]], sorti en [[1976]], un boxeur amateur de [[Philadelphie]] a-t-il l'opportunité de combattre le champion du monde des poids lourds, [[Apollo Creed]] ? <!-- cm003 remplacée 2026-11-23 -->
