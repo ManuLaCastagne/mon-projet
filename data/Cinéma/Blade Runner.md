@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Los_Angeles
   - Années_1980
@@ -7,30 +7,29 @@ tags:
 date:
   - 1982/06/25
 debut: 1982
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Ridley Scott
-indice_2 : 
+indice_2:
   - 1982
-indice_3 : 
+indice_3:
   - Philip K. Dick
-indice_4 : 
+indice_4:
   - Los Angeles 2019
-indice_5 : 
+indice_5:
   - réplicants
-indice_6 : 
+indice_6:
   - Deckard
-questions:
- - En 1982, dans quel film de Ridley Scott un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants?
 culture_g_score: 80
-culture_g_justification: "Classique majeur de la science-fiction, régulièrement interrogé pour Ridley Scott, Philip K. Dick, les réplicants et ses différentes versions."
+culture_g_justification: Classique majeur de la science-fiction, régulièrement interrogé pour Ridley Scott, Philip K. Dick, les réplicants et ses différentes versions.
 revue_claude: 2026-11-23
 ---
-![Image de Blade Runner](https://upload.wikimedia.org/wikipedia/commons/8/81/Leon_from_Blade_Runner.jpg)
-
+![[Pasted image 20261208134503.png]]
 ###### Questions
 
 Dans quel film de [[Ridley Scott]] sorti en 1982 les décors sont-ils inspirés de l'œuvre de [[Edward Hopper]], notamment de son tableau "Nighthawks" ?
+
+En 1982, dans quel film de Ridley Scott un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants ?
 
 Quel long-métrage de science-fiction culte, basé sur le roman de [[Philip K. Dick]], a connu plusieurs versions différentes depuis sa sortie initiale en 1982, y compris une "Final Cut" en 2007 ?
 

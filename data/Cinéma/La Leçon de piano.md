@@ -25,8 +25,7 @@ culture_g_justification: "Film majeur de Jane Campion, régulièrement associé 
 verifie_cm034: "2026-11-25"
 revue_claude: 2026-11-25
 ---
-![Image de la Leçon de piano](https://upload.wikimedia.org/wikipedia/commons/3/3a/La_Le%C3%A7on_de_piano%2C_par_Henri_Matisse.jpg)
-
+![[Pasted image 20261208135022.png]]
 ###### Questions
 
 Quel film de [[Jane Campion]] a remporté la [[Palme d'or]] au [[Festival de Cannes]] en [[1993]] ? <!-- score: 7 -->
