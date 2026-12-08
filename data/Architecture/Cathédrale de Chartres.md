@@ -47,6 +47,8 @@ Un fait étonnant sur la cathédrale est qu'elle possède la plus grande façade
 
 Son célèbre labyrinthe au sol, daté de 1205, attire des visiteurs du monde entier, offrant un parcours spirituel qui s'étend sur 261 mètres une fois déployé.
 
+La cathédrale abrite une relique que la tradition identifie comme le voile de la Vierge, ou « Sainte Tunique », donnée en 876 par [[Charles le Chauve]], petit-fils de [[Charlemagne]]. Selon le récit de l'incendie de 1194, des clercs l'auraient mise à l'abri dans le martyrium dit chapelle Saint-Lubin ; elle fait de Chartres un grand lieu de pèlerinage marial. <!-- cm043 enrichissement 2026-12-08 -->
+
 ###### Archives questions
 
 Quelle est la [[cathédrale]], connue pour ses extraordinaires vitraux, qui a été principalement reconstruite entre 1194 et 1220 après avoir été presque entièrement détruite par un incendie ? <!-- cm003 remplacée 2026-11-23 -->

@@ -35,6 +35,8 @@ Quel film épique a remporté l'Oscar du meilleur film en 2001, mettant en vedet
 
 Dans quel film de 2000, la célèbre chanson "[[Now We Are Free]]" de [[Hans Zimmer]] et [[Lisa Gerrard]] est-elle utilisée pour sa bande originale ?
 
+Dans quel film de 2000 [[Joaquin Phoenix]] incarne-t-il l'empereur [[Commode]], fils de [[Marc Aurèle]], qui étouffe son père pour prendre le pouvoir ? <!-- cm043 enrichissement 2026-12-08 -->
+
 ###### Description
 
 Le film [[Gladiator]], réalisé par [[Ridley Scott]], est sorti en 2000 et a immédiatement captivé le public avec son récit épique et ses scènes de combat spectaculaires. 

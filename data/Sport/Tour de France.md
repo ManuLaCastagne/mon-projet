@@ -43,3 +43,5 @@ La première édition du Tour a été gagnée par [[Maurice Garin]], un cycliste
 Fait étonnant, lors de l'édition de [[1926]], il s'agissait du parcours le plus long de l'histoire du Tour avec une distance de 5 745 kilomètres, un record qui n'a jamais été battu depuis.  
 
 Le [[Tour de France]] attire des millions de spectateurs chaque année, tant sur les routes françaises que derrière les écrans à travers le monde, captivant les amateurs de cyclisme par son intensité et son histoire fascinante.
+
+Cinq coureurs ont remporté cinq fois l'épreuve : [[Jacques Anquetil]] (1957, puis 1961 à 1964), [[Eddy Merckx]] (1969 à 1972, puis 1974), [[Bernard Hinault]] (1978, 1979, 1981, 1982 et 1985), [[Miguel Indurain]] (1991 à 1995) et [[Tadej Pogačar]] (2020, 2021, 2024, 2025 et 2026). Les sept victoires de [[Lance Armstrong]], de 1999 à 2005, lui ont été retirées en 2012. <!-- cm043 enrichissement 2026-12-08 -->

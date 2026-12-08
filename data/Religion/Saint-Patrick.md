@@ -40,3 +40,5 @@ Bien qu'il soit le saint patron de l'[[Irlande]], son origine britannique est so
 Un fait étonnant à propos de [[Saint-Patrick]] est qu'il aurait utilisé le trèfle pour expliquer la [[Sainte Trinité]], ce qui a contribué à faire du trèfle un symbole national irlandais fort. 
 
 En 432 après J.-C., il aurait ramené le christianisme en [[Irlande]] et cette mission a été d'une importance capitale dans la diffusion de la chrétienté sur l'île.
+
+La [[Cathédrale Saint-Patrick de New York]], qui lui est dédiée, a pour première pierre un bloc de pierre de Caen posé en 1858 ; l'édifice, achevé en 1878, est consacré en 1879. <!-- cm043 enrichissement 2026-12-08 -->
