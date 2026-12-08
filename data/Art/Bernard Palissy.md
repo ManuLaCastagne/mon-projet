@@ -40,4 +40,4 @@ Il est particulièrement célèbre pour avoir découvert un procédé de glaçur
 
 L'un de ses chefs-d'œuvre, la série des "[[rustiques figulines]]", consistait en des pièces ornées de représentations de plantes et d'animaux moulés directement à partir de la nature, utilisant sa technique innovante de glaçure pour capter leur essence.
 
-Fait étonnant, après avoir passé une grande partie de sa vie à faire face à des dettes et à l'adversité, [[Bernard Palissy]] fut finalement emprisonné comme hérétique à la prison de la Bastille, où il mourut en 1590, intensifiant la fascination pour son histoire et son œuvre.
+Fait étonnant, après avoir passé une grande partie de sa vie à faire face à des dettes et à l'adversité, [[Bernard Palissy]] fut finalement emprisonné comme hérétique à la prison de la [[Bastille]], où il mourut en 1590, intensifiant la fascination pour son histoire et son œuvre.

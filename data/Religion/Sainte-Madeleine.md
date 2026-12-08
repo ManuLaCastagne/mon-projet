@@ -33,7 +33,7 @@ revue_claude: 2026-12-07
 
 [[Sainte-Madeleine]], également connue sous le nom de [[Marie-Madeleine]], est née dans la ville de [[Magdala]] en [[Palestine]]. 
 
-Une figure importante du Nouveau Testament, elle est souvent identifiée comme la première personne à avoir vu [[Jésus]] ressuscité, un fait relaté dans les Évangiles qui souligne son rôle crucial dans le christianisme. 
+Une figure importante du [[Nouveau Testament]], elle est souvent identifiée comme la première personne à avoir vu [[Jésus]] ressuscité, un fait relaté dans les Évangiles qui souligne son rôle crucial dans le christianisme. 
 
 Fait étonnant : en 1279, ses reliques auraient été exhumées dans un village français nommé [[Saint-Maximin-la-Sainte-Baume]], ce qui en fait un lieu de pèlerinage majeur. 
 

@@ -38,7 +38,7 @@ Quel chanteur et acteur joue César Soubeyran dans [[Jean de Florette]] et [[Man
 
 ###### Description
 
-[[Yves Montand]], né [[Ivo Livi]] en 1921, est une figure emblématique du cinéma français et international. En 1960, il joue dans le film "La Vérité" réalisé par [[Henri-Georges Clouzot]], aux côtés de [[Brigitte Bardot]]. Montand atteint une audience internationale grâce à son rôle dans "Nous irons tous au paradis" de [[Yves Robert]] en 1977. En 1980, il choque et séduit le public en interprétant le personnage de [[Philippe Noiret]] dans le film "Coup de torchon", dirigé par [[Bertrand Tavernier]].
+[[Yves Montand]], né [[Ivo Livi]] en 1921, est une figure emblématique du cinéma français et international. En 1960, il joue dans le film "La Vérité" réalisé par [[Henri-Georges Clouzot]], aux côtés de [[Brigitte Bardot]]. Montand atteint une audience internationale grâce à son rôle dans "Nous irons tous au paradis" de [[Yves Robert]] en 1977. En 1980, il choque et séduit le public en interprétant le personnage de [[Philippe Noiret]] dans le film "[[Coup de torchon]]", dirigé par [[Bertrand Tavernier]].
 
 ###### Archives questions
 

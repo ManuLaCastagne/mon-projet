@@ -29,7 +29,7 @@ culture_g_justification: "Succès identifiable de Gérald de Palmas, mais réfé
 
 ###### Questions
 
-Quel est le titre de la chanson de Gérald de Palmas qui partage son nom avec un célèbre roman de [[Jack Kerouac]] publié en 1957 ?
+Quel est le titre de la chanson de [[Gérald de Palmas]] qui partage son nom avec un célèbre roman de [[Jack Kerouac]] publié en 1957 ?
 
 Quelle chanson, pour laquelle mon interprète a reçu la Victoire de la musique de la révélation masculine en 1995, figure sur son 1er album, intitulé "La Dernière année" ?
 

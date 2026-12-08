@@ -28,7 +28,7 @@ Quelle épice, utilisée dans certaines [[cuisines]] d'[[Afrique du Nord]] et d'
 
 ###### Description
 
-Le [[cubèbe]], également connu sous le nom de "[[poivre à queue]]", est une épice originaire des îles de la Sonde et plus particulièrement présente en [[Indonésie]]. 
+Le [[cubèbe]], également connu sous le nom de "[[poivre à queue]]", est une épice originaire des [[îles de la Sonde]] et plus particulièrement présente en [[Indonésie]]. 
 
 Cette épice était particulièrement prisée au Moyen Âge, notamment à [[Venise]], où elle était utilisée à la fois en cuisine et comme médicament. 
 

@@ -35,7 +35,7 @@ Quel artiste a sorti son premier album intitulé "[[À bout de rêves]]" en 2016
 
 ###### Description
 
-[[Slimane]] a connu un immense succès en remportant la cinquième saison de "The Voice : La Plus Belle Voix" en 2016, ce qui a marqué le début de sa carrière musicale grand public. 
+[[Slimane]] a connu un immense succès en remportant la cinquième saison de "[[The Voice]] : La Plus Belle Voix" en 2016, ce qui a marqué le début de sa carrière musicale grand public. 
 
 Né le 13 octobre 1989, Slimane Nebchi, de son vrai nom, est un artiste polyglotte, maîtrisant non seulement le français mais aussi l'anglais et l'arabe. 
 

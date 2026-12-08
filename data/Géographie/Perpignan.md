@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Dans quelle ville se trouve la gare que Salvador Dalí qualifiait de « centre du monde » ?
 
-Quelle ville, ancienne capitale continentale du royaume de Majorque, est dans le Roussillon devenu français en 1659 ?
+Quelle ville, ancienne capitale continentale du royaume de [[Majorque]], est dans le Roussillon devenu français en 1659 ?
 
 ###### Description
 

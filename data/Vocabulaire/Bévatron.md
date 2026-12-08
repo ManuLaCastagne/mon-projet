@@ -24,7 +24,7 @@ Dans quelle installation de [[Berkeley]] a été réalisée la première collisi
 
 Quel accélérateur de particules a été utilisé par [[Owen Chamberlain]] et [[Emilio Segrè]] pour leur découverte qui leur a valu le [[Prix Nobel de Physique]] en 1959 ?
 
-Quel appareil de [[physique nucléaire]] a été nommé d'après une unité de mesure d'énergie, le [[bév]], et a été utilisé pour étudier les particules subatomiques au milieu du 20e siècle ?
+Quel appareil de [[physique nucléaire]] a été nommé d'après une [[Unité de mesure|unité de mesure]] d'énergie, le [[bév]], et a été utilisé pour étudier les particules subatomiques au milieu du 20e siècle ?
 
 ###### Description
 

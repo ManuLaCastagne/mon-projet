@@ -34,7 +34,7 @@ Quelle ligne imaginaire de longitude zéro passe par l'Observatoire royal, dans 
 
 Le [[Méridien de Greenwich]] est une ligne imaginaire qui a été établie lors de la Conférence internationale du méridien en [[1884]] pour servir de référence mondiale en matière de longitude zéro. Il traverse l'observatoire de [[Greenwich]] à [[Londres]], marquant un point crucial pour la navigation et la cartographie mondiale.
 
-Un fait étonnant est que lors de la fête du Nouvel An en [[1933]], un groupe de joggeurs a été le premier à inaugurer une course de 5 km le long du Méridien de Greenwich, une tradition qui persiste encore aujourd'hui.
+Un fait étonnant est que lors de la fête du [[Nouvel an|Nouvel An]] en [[1933]], un groupe de joggeurs a été le premier à inaugurer une course de 5 km le long du Méridien de Greenwich, une tradition qui persiste encore aujourd'hui.
 
 Le méridien passe également par la ville de [[Brighton]], qui est souvent moins associée à cet événement majeur de la géographie mondiale, mais reste une étape historique sur son tracé.
 

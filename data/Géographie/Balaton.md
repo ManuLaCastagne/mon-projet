@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 
 Quel est le plus grand lac d'eau douce d'[[Europe centrale]] qui est une destination touristique populaire en [[Hongrie]] ? 
 
-Sur quel lac de [[Hongrie]] se court depuis 1934 le Kékszalag, ou « Ruban bleu », une régate de tour du lac ?
+Sur quel lac de [[Hongrie]] se court depuis 1934 le Kékszalag, ou « [[Ruban bleu]] », une régate de tour du lac ?
 
 Quel lac hongrois est presque coupé en deux par la presqu'île de [[Tihany]], qui abrite une abbaye bénédictine ?
 
@@ -45,7 +45,7 @@ Situé en [[Hongrie]], le lac [[Balaton]] est le plus grand lac d'eau douce d'Eu
 
 Il s'élève à une altitude de 104 mètres au-dessus du niveau de la mer et sa profondeur moyenne est d'environ 3,2 mètres, ce qui le rend assez peu profond malgré sa vaste taille. 
 
-Cet immense lac, fréquemment désigné comme la "mer hongroise", est entouré de charmants villages viticoles, notamment [[Badacsony]], connu pour ses cépages uniques et ses paysages volcaniques. 
+Cet immense lac, fréquemment désigné comme la "mer hongroise", est entouré de charmants villages viticoles, notamment [[Badacsony]], connu pour ses [[Cépages|cépages]] uniques et ses paysages volcaniques. 
 
 Fait étonnant, le lac [[Balaton]] a accueilli les championnats du monde de natation en 1992, marquant l'histoire par ses eaux exceptionnellement chaudes pouvant atteindre jusqu'à 27 degrés Celsius durant l'été, une particularité unique pour un lac européen de cette taille.
 

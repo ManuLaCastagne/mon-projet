@@ -30,7 +30,7 @@ culture_g_justification: "Poète et penseur français classique, fréquemment as
 
 ###### Questions
 
-Quel célèbre écrivain français, connu pour son œuvre poétique, a donné son nom à l'Université de Montpellier fondée en 1970 ?
+Quel célèbre écrivain français, connu pour son œuvre poétique, a donné son nom à l'Université de [[Montpellier]] fondée en 1970 ?
 
 Qui est l'auteur de la phrase célèbre "Le [[cimetière marin]]", parue dans la revue [[Nouvelle Revue Française]] en 1920, qui interroge sur le lien entre le temps et l'éternité ?
 

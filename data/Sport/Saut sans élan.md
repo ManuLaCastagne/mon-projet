@@ -35,7 +35,7 @@ Quel type de saut, popularisé par des athlètes comme [[Ray Ewry]], a permis à
 
 ###### Description
 
-Le saut sans élan est une discipline athlétique relativement méconnue qui était autrefois présente aux Jeux olympiques, mais qui est désormais non pratiquée dans les compétitions internationales modernes. Un fait étonnant est que le record mondial du saut en longueur sans élan, établi par [[Ray Ewry]], est de 3,47 mètres et a été atteint aux [[Jeux olympiques]] de [[1904]] à Saint-Louis. P
+Le saut sans élan est une discipline athlétique relativement méconnue qui était autrefois présente aux Jeux olympiques, mais qui est désormais non pratiquée dans les compétitions internationales modernes. Un fait étonnant est que le record mondial du saut en longueur sans élan, établi par [[Ray Ewry]], est de 3,47 mètres et a été atteint aux [[Jeux olympiques]] de [[1904]] à [[Saint-Louis]]. P
 
 Pour ces exploits, [[Ewry]], qui est né à [[LaFayette]] dans l'[[Indiana]], a également remporté huit médailles d'or olympiques en saut sans élan, ce qui le classe parmi les athlètes les plus titrés de sa discipline. 
 

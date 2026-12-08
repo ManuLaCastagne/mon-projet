@@ -34,7 +34,7 @@ Quelle grotte, surnommée la "[[chapelle Sixtine de l'art pariétal]]", renferme
 
 [[Lascaux]] est une grotte située à [[Montignac]] dans la région de la [[Dordogne]], en France, célèbre pour ses peintures rupestres datant du Paléolithique supérieur, environ 17 000 ans avant notre ère. 
 
-Découverte par hasard en septembre 1940 par quatre adolescents, dont [[Marcel Ravidat]], elle est souvent surnommée la "Chapelle Sixtine de la Préhistoire" en raison de la qualité et de la quantité de ses œuvres d'art. 
+Découverte par hasard en septembre 1940 par quatre adolescents, dont [[Marcel Ravidat]], elle est souvent surnommée la "[[Chapelle Sixtine]] de la Préhistoire" en raison de la qualité et de la quantité de ses œuvres d'art. 
 
 Un fait étonnant à propos de cette grotte est qu'elle abrite plus de 600 peintures et près de 1 500 gravures, ce qui en fait l'un des ensembles artistiques préhistoriques les plus riches et les plus complets au monde. 
 

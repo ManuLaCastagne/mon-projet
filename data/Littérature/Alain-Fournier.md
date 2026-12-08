@@ -43,7 +43,7 @@ Ce chef-d'œuvre littéraire, unique en son genre, a marqué un tournant dans la
 
 Fait étonnant : [[Alain-Fournier]] était passionné par le monde maritime et envisageait même de devenir officier de marine, mais il renonça à ses ambitions nautiques en raison de sa mauvaise vue.  
 
-Il est mort tragiquement à l'âge de 27 ans, en 1914, au début de la Première Guerre mondiale, laissant son œuvre inachevée et marquée par cette carrière littéraire météorique.
+Il est mort tragiquement à l'âge de 27 ans, en 1914, au début de la [[Première Guerre mondiale]], laissant son œuvre inachevée et marquée par cette carrière littéraire météorique.
 
 ###### Archives questions
 

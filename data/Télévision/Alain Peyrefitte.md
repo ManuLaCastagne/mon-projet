@@ -41,4 +41,4 @@ Entre 1973 et 1974, il a assuré le poste de ministre de l'Information sous la p
 
 Un fait étonnant souvent méconnu est qu'il a joué un rôle crucial dans la création de [[TF1]], la première chaîne de télévision française, transformant ainsi le panorama médiatique du pays. 
 
-En 1985, [[Alain Peyrefitte]] a également été élu à l'Académie française, reconnaissant son influence non seulement en politique mais aussi dans la culture et les médias en France.
+En 1985, [[Alain Peyrefitte]] a également été élu à l'[[Académie française]], reconnaissant son influence non seulement en politique mais aussi dans la culture et les médias en France.

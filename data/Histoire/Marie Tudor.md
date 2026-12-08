@@ -29,7 +29,7 @@ culture_g_justification: "Marie la Sanglante est un repère fréquent sur les Tu
 
 Quel monarque anglais, ayant régné de [[1553]] à [[1558]], est surnommé "Bloody Mary" en raison des persécutions religieuses sous son règne ?  
 
-Qui a été la première femme à monter sur le trône d'Angleterre en tant que reine régnante, succédant à [[Édouard VI]] ?
+Qui a été la [[première femme]] à monter sur le trône d'Angleterre en tant que reine régnante, succédant à [[Édouard VI]] ?
 
 Quel membre de la dynastie des [[Tudor]] a épousé [[Philippe II d'Espagne]] en [[1554]], tentant de renforcer l'alliance entre l'Angleterre et l'Espagne ?
 

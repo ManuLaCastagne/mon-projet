@@ -32,7 +32,7 @@ Quel monastère, fondé en 909 ou 910 près de [[Mâcon]], devint aux Xe et XIe 
 
 Quel monastère bourguignon, dirigé à partir de 927 par saint Odon, a étendu sa réforme à de nombreuses maisons d'Europe ?
 
-Quel monastère possédait, avant la reconstruction de Saint-Pierre de Rome, la plus grande église de la chrétienté ?
+Quel monastère possédait, avant la reconstruction de [[Saint-Pierre de Rome]], la plus grande église de la chrétienté ?
 
 ###### Description
 
@@ -42,7 +42,7 @@ Elle fut longtemps la plus grande église de la chrétienté, avant d'être surp
 
 Ce qui est étonnant, c'est que jusqu'au XVème siècle, l'abbaye était le siège de la plus grande communauté monastique du monde, comptant près de 10 000 moines à travers ses dépendances. 
 
-En [[1790]], lors de la Révolution française, l'abbaye fut largement détruite, mais elle reste aujourd'hui un symbole de l'influence spirituelle et culturelle de l'ordre clunisien.
+En [[1790]], lors de la [[Révolution Française|Révolution française]], l'abbaye fut largement détruite, mais elle reste aujourd'hui un symbole de l'influence spirituelle et culturelle de l'ordre clunisien.
 
 ###### Archives questions
 

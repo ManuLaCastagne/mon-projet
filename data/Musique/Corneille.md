@@ -42,7 +42,7 @@ Quel chanteur a composé « Il était temps », chanson défendue par [[Virginie
 
 Corneille, de son vrai nom Cornelius Nyungura, est un auteur-compositeur-interprète canado-rwandais de RnB, né le 24 mars 1977 à [[Fribourg-en-Brisgau]], en Allemagne de l'Ouest, de parents rwandais ; il grandit à [[Kigali]]. 
 
-Il se fait connaître avec l'album « [[Parce qu'on vient de loin]] », paru au Canada le 10 septembre 2002 puis en France en 2003, et les chansons « Avec classe », « Parce qu'on vient de loin » et « Seul au monde ». 
+Il se fait connaître avec l'album « [[Parce qu'on vient de loin]] », paru au Canada le 10 septembre 2002 puis en France en 2003, et les chansons « Avec classe », « Parce qu'on vient de loin » et « [[Seul au monde]] ». 
 
 En 2006, à la demande de France Télévisions, il écrit et compose la chanson représentant la France au Concours [[Eurovision]] à Athènes ; c'est finalement « Il était temps », composée en urgence, que chante [[Virginie Pouchain]], qui se classe 22e.
 

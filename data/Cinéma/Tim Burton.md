@@ -27,7 +27,7 @@ culture_g_justification: "Réalisateur mondialement identifiable dont les films,
 
 ###### Questions
 
-Qui a dirigé dans de nombreux films son comédien fétiche Johnny Depp ?
+Qui a dirigé dans de nombreux films son comédien fétiche [[Johnny Depp]] ?
 
 Qui a réalisé ce film sorti en 1994, dans lequel [[Johnny Depp]] incarne-t-il le réalisateur culte de série B [[Ed Wood]] ? <!-- score: 5 -->
 

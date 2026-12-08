@@ -41,6 +41,6 @@ Laurent Mauvignier, né en 1967 à [[Tours]], est un écrivain français remarqu
 
 Il est notamment connu pour ses romans qui explorent des thématiques contemporaines, et son livre ''[[Des hommes]]'', publié en 2009, a été particulièrement salué pour sa représentation poignante des séquelles laissées par la guerre d'Algérie sur ses soldats.
 
-Fait étonnant : Mauvignier a été co-scénariste du film ''[[Les Fragments d'Antonin]]'', réalisé par [[Gabriel Le Bomin]] en 2006, une œuvre qui retrace la vie d'un soldat traumatisé par la Première Guerre mondiale.
+Fait étonnant : Mauvignier a été co-scénariste du film ''[[Les Fragments d'Antonin]]'', réalisé par [[Gabriel Le Bomin]] en 2006, une œuvre qui retrace la vie d'un soldat traumatisé par la [[Première Guerre mondiale]].
 
 En 2022, il publie ''[[Histoires de la nuit]]'', un thriller littéraire qui témoigne de son habileté à jongler entre différents genres narratifs, marquant ainsi sa première incursion dans ce style.

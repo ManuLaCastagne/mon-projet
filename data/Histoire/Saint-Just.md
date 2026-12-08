@@ -35,7 +35,7 @@ Qui est surnommé "l'Archange de la [[Révolution]]" et fut élu député à la 
 
 ###### Description
 
-[[Louis Antoine de Saint-Just]], souvent surnommé "l'Archange de la Terreur", était une figure emblématique de la Révolution française, né en [[1767]] à [[Decize]]. 
+[[Louis Antoine de Saint-Just]], souvent surnommé "l'Archange de la Terreur", était une figure emblématique de la [[Révolution Française|Révolution française]], né en [[1767]] à [[Decize]]. 
 
 À seulement 25 ans, il devint l'un des membres les plus influents du [[Comité de salut public]] en [[1793]], aux côtés de [[Maximilien Robespierre]]. 
 

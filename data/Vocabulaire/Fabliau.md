@@ -22,7 +22,7 @@ indice_6 :
 
 Quel type de conte satirique narrait souvent des aventures de personnages de la vie quotidienne au XIIIe siècle ?
 
-Quel genre littéraire médiéval a influencé les écrivains comme [[Geoffrey Chaucer]] dans ses "Contes de Canterbury" ?
+Quel genre littéraire médiéval a influencé les écrivains comme [[Geoffrey Chaucer]] dans ses "Contes de [[Canterbury]]" ?
 
 ###### Description
 

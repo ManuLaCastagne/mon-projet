@@ -34,5 +34,5 @@ culture_g_justification: "Station balnéaire emblématique fréquemment associé
 Quelle ville côtière française sert de port d'escale à des [[yachts luxueux]] et accueille des parties de pétanque sur sa [[place des Lys]] ? <!-- score: 4 -->
 ###### Description
 [[Saint-Tropez 1]], petite ville côtière du sud de la France, est mondialement reconnue pour son rôle emblématique dans le cinéma, particulièrement depuis le tournage du film "[[Et Dieu... créa la femme]]" en 1956, qui a propulsé [[Brigitte Bardot]] au rang de star internationale. 
-Le village a également servi de décor à la série de films humoristiques "Les gendarmes", débutant par "Le Gendarme de Saint-Tropez" sorti en 1964, avec [[Louis de Funès]] en tête d'affiche. 
+Le village a également servi de décor à la série de films humoristiques "Les gendarmes", débutant par "Le [[Gendarme de Saint-Tropez]]" sorti en 1964, avec [[Louis de Funès]] en tête d'affiche. 
 En 1995, "[[Une année en Provence]]", une série télévisée inspirée du livre de [[Peter Mayle]], a contribué à renforcer l'image romantique et glamour de la région. Saint-Tropez continue d'attirer cinéastes et célébrités, solidifiant son statut de lieu de villégiature prisé et de patrimoine culturel cinématographique.

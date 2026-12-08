@@ -50,7 +50,7 @@ Elle est alimentée par plusieurs grands fleuves, dont le [[Danube]], ce qui en 
 
 Un fait étonnant concernant la [[Mer Noire]] est qu'elle possède la plus grande zone anoxique (sans oxygène) d'eau stratifiée dans le monde, couvrant environ 90% de sa profondeur totale, ce qui rend la plupart de ses eaux profondes pratiquement dépourvues de vie marine. 
 
-Dans les années 1960, des analyses au carbone 14 de sédiments ont révélé que la mer Noire était, il y a près de 8 000 ans, un lac d'eau douce, avant que des eaux salées venues de la Méditerranée ne s'y déversent par le Bosphore, bouleversant son écosystème.
+Dans les années 1960, des analyses au carbone 14 de sédiments ont révélé que la mer Noire était, il y a près de 8 000 ans, un lac d'eau douce, avant que des eaux salées venues de la Méditerranée ne s'y déversent par le [[Bosphore]], bouleversant son écosystème.
 
 ###### Archives questions
 

@@ -35,7 +35,7 @@ Qui a interprété le rôle de [[Coco Hernandez]] dans la série originale basé
 
 [[Irene Cara]] était une chanteuse et actrice américaine qui a marqué les années 80 avec sa voix puissante et ses performances inoubliables.
 
-Elle est surtout reconnue pour ses contributions aux bandes originales des films [[Fame]] (1980) et [[Flashdance]] (1983), où elle a notamment interprété le célèbre titre "Flashdance... What a Feeling", qui lui a valu l'[[Oscar]] de la meilleure chanson originale en 1984.
+Elle est surtout reconnue pour ses contributions aux bandes originales des films [[Fame]] (1980) et [[Flashdance]] (1983), où elle a notamment interprété le célèbre titre "[[Flashdance... What a Feeling]]", qui lui a valu l'[[Oscar]] de la meilleure chanson originale en 1984.
 
 Ce qui est moins connu, c'est qu'à l'âge de trois ans, [[Irene Cara]] a participé à l'émission télévisée [[Ted Mack's Amateur Hour]], démontrant ainsi des aptitudes précoces pour la scène.
 

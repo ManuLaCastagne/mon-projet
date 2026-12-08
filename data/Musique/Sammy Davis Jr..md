@@ -44,7 +44,7 @@ Quel artiste perdit un œil dans un accident de voiture en 1954, avant de se con
 
 En 1956, il a été remarqué pour son rôle dans la comédie musicale de [[Broadway]] intitulée "[[Mr. Wonderful]]", qui a solidifié sa réputation de chanteur et danseur exceptionnel. 
 
-Fait surprenant, Sammy Davis Jr. a été la première personne d'origine afro-américaine à recevoir un contrat à grande échelle de Las Vegas en 1959, ouvrant la voie à une plus grande représentation des minorités dans l'industrie du spectacle. 
+Fait surprenant, Sammy Davis Jr. a été la première personne d'origine afro-américaine à recevoir un contrat à grande échelle de [[Las Vegas]] en 1959, ouvrant la voie à une plus grande représentation des minorités dans l'industrie du spectacle. 
 
 Son amitié avec [[Elvis Presley]] a été une source d'inspiration, et en 1961, il a enregistré la célèbre chanson "What Kind of Fool Am I?" qui a connu un immense succès.
 

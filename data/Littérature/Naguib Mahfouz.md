@@ -41,6 +41,6 @@ Quel écrivain célèbre a survécu à une tentative d'assassinat en 1994 à cau
 
 Son œuvre la plus célèbre est probablement la trilogie du Caire, publiée entre 1956 et 1957, qui dépeint la vie de trois générations d'une famille égyptienne. 
 
-En 1988, il devient le premier écrivain de langue arabe à recevoir le prix Nobel de littérature. 
+En 1988, il devient le premier écrivain de langue arabe à recevoir le [[Prix Nobel de littérature|prix Nobel de littérature]]. 
 
 Un fait étonnant est que [[Naguib Mahfouz]] a survécu à une tentative d'assassinat en 1994, lorsque son militantisme pour la liberté d'expression a conduit un extrémiste à le poignarder dans le cou.

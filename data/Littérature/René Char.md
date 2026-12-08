@@ -41,6 +41,6 @@ Quel écrivain a été élu membre de l'Académie [[Mallarmé]] en 1953, devenan
 
 Ami de [[Paul Éluard]], il a également côtoyé [[André Breton]], bien qu'il se soit éloigné du surréalisme au début des années 1930 pour suivre un chemin plus personnel dans sa poésie.
 
-Fait peu connu, [[René Char]] a été intégré au programme de cryptographie des Forces françaises combattantes durant la Seconde Guerre mondiale, utilisant son talent pour transformer des messages en codes incassables.
+Fait peu connu, [[René Char]] a été intégré au programme de cryptographie des Forces françaises combattantes durant la [[Seconde Guerre mondiale]], utilisant son talent pour transformer des messages en codes incassables.
 
 Il est décédé en 1988, laissant derrière lui une œuvre qui continue d'influencer les générations de poètes et écrivains français.

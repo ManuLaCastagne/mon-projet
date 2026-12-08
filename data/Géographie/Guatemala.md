@@ -35,7 +35,7 @@ Quel pays d'Amérique centrale abrite les ruines mayas de Tikal, dans le Petén 
 
 ###### Description
 
-Le [[Guatemala]], pays d'Amérique centrale, est riche en histoire et en culture, avec une géographie qui s'étend des montagnes des [[Cuchumatanes]] aux plages du [[Pacifique]]. Fondée en 1524, sa capitale, [[Guatemala City]], est devenue un centre économique et culturel majeur. Le site archéologique de [[Tikal]], qui fait partie du [[Parc national de Tikal]] inscrit au patrimoine mondial de l'[[UNESCO]] en 1979, est l'un des plus importants vestiges de la civilisation maya. En 1944, la "Révolution d'Octobre" a marqué une période de réformes sociales et économiques, transformant profondément la structure politique du pays.
+Le [[Guatemala]], pays d'Amérique centrale, est riche en histoire et en culture, avec une géographie qui s'étend des montagnes des [[Cuchumatanes]] aux plages du [[Pacifique]]. Fondée en 1524, sa capitale, [[Guatemala City]], est devenue un centre économique et culturel majeur. Le site archéologique de [[Tikal]], qui fait partie du [[Parc national de Tikal]] inscrit au patrimoine mondial de l'[[UNESCO]] en 1979, est l'un des plus importants vestiges de la civilisation maya. En 1944, la "[[Révolution d'Octobre]]" a marqué une période de réformes sociales et économiques, transformant profondément la structure politique du pays.
 
 ###### Archives questions
 

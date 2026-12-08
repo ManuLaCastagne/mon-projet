@@ -26,7 +26,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel fondateur de la Croix-Rouge est mort en 1910 à l'hospice de [[Heiden]], en Suisse ?
+Quel fondateur de la [[Croix-Rouge]] est mort en 1910 à l'hospice de [[Heiden]], en Suisse ?
 
 Quel Suisse a partagé en 1901 le premier [[prix Nobel de la paix]] avec [[Frédéric Passy]] ?
 

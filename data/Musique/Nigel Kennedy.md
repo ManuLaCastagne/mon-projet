@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel violoniste britannique a vendu plus de deux millions d'exemplaires de son enregistrement des « Quatre Saisons » de [[Antonio Vivaldi|Vivaldi]], paru en 1989 ?
+Quel violoniste britannique a vendu plus de deux millions d'exemplaires de son enregistrement des « [[Quatre Saisons]] » de [[Antonio Vivaldi|Vivaldi]], paru en 1989 ?
 
 Quel musicien célèbre a fréquenté la [[Yehudi Menuhin School]] avant de continuer ses études à la [[Juilliard School]] à [[New York]] sous la tutelle de [[Dorothy DeLay]] ?
 
@@ -38,7 +38,7 @@ Quel musicien célèbre a fréquenté la [[Yehudi Menuhin School]] avant de cont
 
 [[Nigel Kennedy]] est un violoniste britannique né en 1956, reconnu pour sa virtuosité et ses interprétations novatrices dans le domaine de la musique classique. 
 
-Il s'est illustré notamment grâce à son enregistrement des "Quatre Saisons" de [[Antonio Vivaldi]] en 1989, qui est devenu l'album de musique classique le plus vendu de tous les temps, un record notable dans l'industrie musicale. 
+Il s'est illustré notamment grâce à son enregistrement des "[[Quatre Saisons]]" de [[Antonio Vivaldi]] en 1989, qui est devenu l'album de musique classique le plus vendu de tous les temps, un record notable dans l'industrie musicale. 
 
 Toujours original et souvent excentrique, [[Nigel Kennedy]] a étudié à la [[Juilliard School]] à New York sous la direction de [[Dorothy DeLay]], avant de se forger une carrière unique en mêlant classique, jazz et rock. 
 

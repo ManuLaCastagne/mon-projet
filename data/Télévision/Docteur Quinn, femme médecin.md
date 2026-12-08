@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 Quelle série américaine, créée par Beth Sullivan, a été diffusée sur [[CBS]] du 1er janvier 1993 au 16 mai 1998 ?
 
-Quelle série met en scène [[Jane Seymour]] en praticienne venue de Boston s'installer à Colorado Springs dans les années 1860 ?
+Quelle série met en scène [[Jane Seymour]] en praticienne venue de [[Boston]] s'installer à Colorado Springs dans les années 1860 ?
 
 Quel show télévisé est reconnu pour son engagement en faveur des droits des femmes et des [[Amérindiens]], à travers les aventures de son héroïne incarnée par [[Jane Seymour]] ? <!-- score: 4 -->
 

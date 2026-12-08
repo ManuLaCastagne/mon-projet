@@ -34,7 +34,7 @@ Dans quelle ville italienne se trouve la cathédrale Santa Maria del Fiore, le �
 
 Quelle ville abrite la galerie des Offices, palais édifié de 1560 à 1581 sur ordre de Cosme Ier de Médicis ?
 
-Dans quelle ville naît Dante Alighieri, auteur de la « [[Divine Comédie]] » ?
+Dans quelle ville naît [[Dante Alighieri]], auteur de la « [[Divine Comédie]] » ?
 
 ###### Description
 

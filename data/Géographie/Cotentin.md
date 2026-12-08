@@ -43,7 +43,7 @@ Sur quelle presqu'île se trouve [[Utah Beach]], plage du débarquement du 6 jui
 
 Le [[Cotentin]], situé dans la région de la [[Normandie]], est une péninsule française baignée par la [[Manche]]. 
 
-Cette région est célèbre pour son paysage de bocages et ses falaises spectaculaires, s'étendant sur environ 100 kilomètres, de la Baie du Mont-Saint-Michel jusqu'à la Baie de Seine. 
+Cette région est célèbre pour son paysage de bocages et ses falaises spectaculaires, s'étendant sur environ 100 kilomètres, de la Baie du [[Mont-Saint-Michel]] jusqu'à la Baie de Seine. 
 
 Une curiosité géographique du Cotentin est l'île anglo-normande de [[Tatihou]], qui, avec son fort construit en 1694, inscrit en tant que site au patrimoine mondial de l'UNESCO depuis 2008, est parfois accessible à pied à marée basse grâce au phénomène d'estran. 
 

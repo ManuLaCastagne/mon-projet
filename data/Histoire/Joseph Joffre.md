@@ -40,7 +40,7 @@ Quel général français, né en 1852 à Rivesaltes, commandait en chef l'armée
 
 Il est surtout connu pour son rôle décisif dans la victoire de la [[Bataille de la Marne]] en [[1914]], qui a marqué un tournant majeur en stoppant l'avancée allemande vers [[Paris]]. 
 
-Fait étonnant, [[Joseph Joffre]] a été le premier à recevoir le titre honorifique de "Maréchal de France" en [[1916]], une distinction qui n'avait pas été attribuée depuis plus de 60 ans, la dernière en date remontant à [[1852]]. 
+Fait étonnant, [[Joseph Joffre]] a été le premier à recevoir le titre honorifique de "[[Maréchal de France]]" en [[1916]], une distinction qui n'avait pas été attribuée depuis plus de 60 ans, la dernière en date remontant à [[1852]]. 
 
 De plus, il est intéressant de noter que [[Joseph Joffre]] était surnommé "Papa Joffre" pour sa bienveillance et son calme imperturbable malgré les pressions de la guerre, faisant de lui une figure paternelle rassurante pour ses troupes.
 

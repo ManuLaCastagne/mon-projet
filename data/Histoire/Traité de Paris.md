@@ -38,7 +38,7 @@ Le [[Traité de Paris]] est en réalité le nom donné à plusieurs accords hist
 
 Une autre version majeure du [[Traité de Paris]] est celui de 1763, qui a marqué la fin de la guerre de Sept Ans et a redéfini de manière significative les territoires coloniaux entre la France, le [[Royaume-Uni]] et l'[[Espagne]].
 
-Fait étonnant, le [[Traité de Paris]] de 1814 a restauré la monarchie en France après l'abdication de [[Napoléon Bonaparte]], mais peu de gens savent qu'un autre traité sous le même nom a été signé seulement un an plus tard, en 1815, suite aux Cent-Jours.
+Fait étonnant, le [[Traité de Paris]] de 1814 a restauré la monarchie en France après l'abdication de [[Napoléon Bonaparte]], mais peu de gens savent qu'un autre traité sous le même nom a été signé seulement un an plus tard, en 1815, suite aux [[Cent-Jours]].
 
 Ainsi, le terme "[[Traité de Paris]]" ne fait pas référence à un événement unique, mais à plusieurs accords cruciaux dans l'histoire mondiale, souvent signés au château de [[Versailles]] ou au [[Palais des Tuileries]].
 

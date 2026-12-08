@@ -38,7 +38,7 @@ Quelle actrice belge a reçu le César du meilleur espoir féminin pour « [[L'A
 
 ###### Description
 
-[[Cécile de France]] est une actrice belge née le 17 juillet 1975 à [[Namur]]. Elle se fait internationalement connaître grâce à son rôle dans le film français [[L'Auberge espagnole]], réalisé par [[Cédric Klapisch]] et sorti en 2002. En 2012, elle reçoit le [[César de la meilleure actrice dans un second rôle]] pour sa performance dans le film [[Les Poupées russes]], suite de L'Auberge espagnole. Au fil de sa carrière, [[Cécile de France]] a collaboré avec de prestigieux réalisateurs, dont [[Clint Eastwood]] pour le film [[Au-delà]], sorti en 2010.
+[[Cécile de France]] est une actrice belge née le 17 juillet 1975 à [[Namur]]. Elle se fait internationalement connaître grâce à son rôle dans le film français [[L'Auberge espagnole]], réalisé par [[Cédric Klapisch]] et sorti en 2002. En 2012, elle reçoit le [[César de la meilleure actrice dans un second rôle]] pour sa performance dans le film [[Les Poupées russes]], suite de L'[[Auberge espagnole]]. Au fil de sa carrière, [[Cécile de France]] a collaboré avec de prestigieux réalisateurs, dont [[Clint Eastwood]] pour le film [[Au-delà]], sorti en 2010.
 
 ###### Archives questions
 

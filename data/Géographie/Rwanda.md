@@ -44,6 +44,6 @@ Quel pays a pour capitale [[Kigali]], une ville reconnue pour avoir été nommé
 
 Entouré par l'[[Ouganda]], le [[Burundi]], la [[Tanzanie]] et la [[République Démocratique du Congo]], il s'étend sur une superficie d'environ 26 338 km². 
 
-Un fait étonnant est que le [[Lac Kivu]], l'un des Grands Lacs d'Afrique partagés avec la [[République Démocratique du Congo]], est l'un des rares lacs méromictiques du monde, contenant de grandes quantités de méthane dissous, ce qui en fait à la fois une ressource énergétique potentielle et un danger naturel. 
+Un fait étonnant est que le [[Lac Kivu]], l'un des [[Grands lacs|Grands Lacs]] d'Afrique partagés avec la [[République Démocratique du Congo]], est l'un des rares lacs méromictiques du monde, contenant de grandes quantités de méthane dissous, ce qui en fait à la fois une ressource énergétique potentielle et un danger naturel. 
 
 En 2008, le Rwanda est devenu le premier pays au monde à avoir un parlement composé à majorité féminine, les femmes représentant alors 56% des sièges.

@@ -27,7 +27,7 @@ culture_g_justification: "Groupe majeur de la new wave et du rock gothique, asso
 
 ###### Questions
 
-De quel groupe de rock britannique Robert Smith est célèbre pour son rouge à lèvres et sa coiffure noir corbeau ?
+De quel groupe de rock britannique [[Robert Smith]] est célèbre pour son rouge à lèvres et sa coiffure noir corbeau ?
 
 Quel groupe chante "[[Lullaby]]" en 1989 ?
 

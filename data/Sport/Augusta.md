@@ -30,13 +30,13 @@ revue_claude: 2026-12-02
 
 Quelle ville américaine, située sur le fleuve Savannah, est la troisième municipalité de l'État de Géorgie ?
 
-Dans quelle ville de Géorgie, aux États-Unis, se dispute chaque année le Masters de golf ?
+Dans quelle ville de Géorgie, aux États-Unis, se dispute chaque année le [[Masters de golf]] ?
 
 ###### Description
 
 [[Augusta National Golf Club]] est un célèbre parcours de golf situé à [[Augusta]], dans l'État de [[Géorgie]] aux [[États-Unis]], connu pour accueillir chaque année le prestigieux [[Masters Tournament]] depuis 1934. 
 
-La ville d'[[Augusta]] a été fondée en 1736 et est aussi réputée pour être le lieu de naissance de l'ancien président des États-Unis, [[Woodrow Wilson]], né en 1856. 
+La ville d'[[Augusta]] a été fondée en 1736 et est aussi réputée pour être le lieu de naissance de l'ancien [[Président des États-Unis|président des États-Unis]], [[Woodrow Wilson]], né en 1856. 
 
 Un fait étonnant sur l'[[Augusta National Golf Club]] est qu'il était exclusivement réservé aux hommes jusqu'en 2012, lorsque les premières femmes membres, dont l'ancienne secrétaire d'État [[Condoleezza Rice]], ont été admises. 
 

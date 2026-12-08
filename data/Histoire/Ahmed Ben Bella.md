@@ -38,7 +38,7 @@ Quel homme politique a cofondé le [[Front de Libération Nationale]] (FLN) en [
 
 [[Ahmed Ben Bella]] est né en 1916 dans le village de [[Marnia]] en [[Algérie]], et il devient le premier président de la République algérienne après l'indépendance en 1962. 
 
-Ancien soldat de l'armée française pendant la Seconde Guerre mondiale, il reçoit la Médaille militaire et la Croix de guerre pour sa bravoure, une distinction qui peut surprendre, car il prit ensuite les armes contre la France pendant la guerre d'indépendance algérienne. 
+Ancien soldat de l'armée française pendant la [[Seconde Guerre mondiale]], il reçoit la Médaille militaire et la Croix de guerre pour sa bravoure, une distinction qui peut surprendre, car il prit ensuite les armes contre la France pendant la guerre d'indépendance algérienne. 
 
 En 1965, après trois ans de présidence, [[Ahmed Ben Bella]] est renversé par un coup d'État orchestré par le ministre de la Défense, [[Houari Boumédiène]], un événement marquant de l'histoire politique algérienne. 
 

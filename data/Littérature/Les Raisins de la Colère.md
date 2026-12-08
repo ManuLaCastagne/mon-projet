@@ -38,7 +38,7 @@ Quel livre est fréquemment cité comme l'un des grands classiques de la littér
 
 ###### Description
 
-Le roman *[[Les Raisins de la Colère]]*, publié en 1939 par l'écrivain américain [[John Steinbeck]], dépeint la migration de la famille [[Joad]] de l'Oklahoma vers la Californie durant la Grande Dépression. 
+Le roman *[[Les Raisins de la Colère]]*, publié en 1939 par l'écrivain américain [[John Steinbeck]], dépeint la migration de la famille [[Joad]] de l'[[Oklahoma]] vers la Californie durant la Grande Dépression. 
 
 Une des particularités remarquables de l'œuvre est que Steinbeck a reçu le [[Prix Pulitzer]] en 1940 pour ce livre, soulignant la portée sociale et le réalisme poignant de sa narration.
 

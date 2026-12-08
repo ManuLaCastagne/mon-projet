@@ -29,7 +29,7 @@ culture_g_justification: "Actrice liée à un jalon historique majeur des Oscars
 
 Quelle actrice, en 1940, est devenue la [[première femme]] Afro-Américaine à remporter un [[Oscar]] pour son rôle dans [[Autant en emporte le vent]] ? 
 
-En 1940, qui devint la première Afro-Américaine à remporter un Oscar grâce à son rôle dans Autant en emporte le vent, marquant ainsi une avancée significative vers la diversité dans le cinéma américain ?
+En 1940, qui devint la première Afro-Américaine à remporter un Oscar grâce à son rôle dans [[Autant en emporte le vent]], marquant ainsi une avancée significative vers la diversité dans le cinéma américain ?
 
 Qui a interprété le personnage de [[Mammy]] dans un célèbre film de 1939 et a fait l'histoire en recevant le [[Academy Award]] du meilleur second rôle féminin ? 
 

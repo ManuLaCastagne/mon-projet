@@ -32,11 +32,11 @@ revue_claude: 2026-12-03
 
 Dans quel film de 1979 [[Clint Eastwood]] incarne-t-il le détenu [[Frank Morris]] ?
 
-Quel film de [[Don Siegel]], sorti en 1979, raconte l'évasion d'une prison de la baie de San Francisco ?
+Quel film de [[Don Siegel]], sorti en 1979, raconte l'évasion d'une prison de la baie de [[San Francisco]] ?
 
 ###### Description
 
-[[L'Évadé d'Alcatraz]] est un film dramatique et policier réalisé par [[Don Siegel]] en 1979, basé sur la véritable évasion de la prison d'Alcatraz en 1962. Le long-métrage met en vedette [[Clint Eastwood]], qui incarne le personnage de [[Frank Morris]], un détenu ingénieux planifiant sa fuite de la redoutable institution pénitentiaire. Située sur une île au large de [[San Francisco]], Alcatraz était considérée comme une prison à toute épreuve avant cet événement spectaculaire. Le scénario du film est inspiré d'un livre non-fictionnel écrit par [[J. Campbell Bruce]], qui relate en détail cette audacieuse évasion.
+[[L'Évadé d'Alcatraz]] est un film dramatique et policier réalisé par [[Don Siegel]] en 1979, basé sur la véritable évasion de la prison d'[[Alcatraz]] en 1962. Le long-métrage met en vedette [[Clint Eastwood]], qui incarne le personnage de [[Frank Morris]], un détenu ingénieux planifiant sa fuite de la redoutable institution pénitentiaire. Située sur une île au large de [[San Francisco]], Alcatraz était considérée comme une prison à toute épreuve avant cet événement spectaculaire. Le scénario du film est inspiré d'un livre non-fictionnel écrit par [[J. Campbell Bruce]], qui relate en détail cette audacieuse évasion.
 
 ###### Archives questions
 

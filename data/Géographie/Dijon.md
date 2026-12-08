@@ -40,7 +40,7 @@ Quelle ville de la [[Côte-d'Or]] a donné son nom à une moutarde forte prépar
 
 ###### Description
 
-[[Dijon]] est la préfecture de la région Bourgogne-Franche-Comté et est située dans l'est de la France. 
+[[Dijon]] est la préfecture de la région [[Bourgogne-Franche-Comté]] et est située dans l'est de la France. 
 
 Elle est célèbre pour ses toits polychromes en tuiles vernissées, visibles depuis la Tour [[Philippe le Bon]], qui s'élève à 46 mètres et offre un panorama exceptionnel sur la ville. 
 

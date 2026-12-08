@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 Quelle ville est le point de départ de la Via Podiensis, l'un des quatre chemins de Compostelle français ?
 
-Quelle ville est la préfecture de la Haute-Loire ?
+Quelle ville est la préfecture de la [[Haute-Loire]] ?
 
 ###### Description
 

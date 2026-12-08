@@ -37,6 +37,6 @@ La trilogie cinématographique du [[Seigneur des Anneaux]], réalisée par [[Pet
 
 La saga, basée sur les romans de [[J.R.R. Tolkien]], s'est étalée de [[2001]] à [[2003]] avec chaque film sortant respectivement en décembre de ces années. 
 
-Un fait étonnant est que la trilogie cumule un total de 17 [[Oscars]], dont 11 pour "Le Retour du Roi" (2003), ce qui en fait l'un des films les plus récompensés aux [[Oscars]] de l'histoire, à égalité avec "Ben-Hur" (1959) et "Titanic" (1997). 
+Un fait étonnant est que la trilogie cumule un total de 17 [[Oscars]], dont 11 pour "Le Retour du Roi" (2003), ce qui en fait l'un des films les plus récompensés aux [[Oscars]] de l'histoire, à égalité avec "[[Ben-Hur]]" (1959) et "[[Titanic]]" (1997). 
 
 De plus, lors du tournage, le célèbre acteur [[Viggo Mortensen]], incarnant Aragorn, a conservé son épée même en dehors des heures de tournage pour mieux s'immerger dans son rôle.

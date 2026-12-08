@@ -40,6 +40,6 @@ Quel livre raconte l'histoire d'une gouvernante orpheline et de son amour pour [
 
 L'œuvre, innovante pour son époque, aborde des thèmes tels que la critique sociale, la recherche d'identité et l'émancipation des femmes, marquant un tournant dans la littérature victorienne. 
 
-Un fait étonnant à propos de [[Jane Eyre]] est qu'il a été interdit en **1848** par le bureau de l'avocat en chef de Boston, en Amérique, car il était jugé "immoral". 
+Un fait étonnant à propos de [[Jane Eyre]] est qu'il a été interdit en **1848** par le bureau de l'avocat en chef de [[Boston]], en Amérique, car il était jugé "immoral". 
 
 Ce roman est resté, à travers les siècles, un incontournable des programmes scolaires et a connu de nombreuses adaptations cinématographiques et théâtrales.

@@ -36,7 +36,7 @@ Qui est le membre du [[NSDAP]] né en [[1908]] à [[Zwittau]], en [[Autriche-Hon
 
 ###### Description
 
-[[Oscar Schindler]] fut un industriel allemand, né en 1908, célèbre pour avoir sauvé environ 1 200 Juifs pendant la Seconde Guerre mondiale en les employant dans son usine d'émail à [[Cracovie]], en [[Pologne]].
+[[Oscar Schindler]] fut un industriel allemand, né en 1908, célèbre pour avoir sauvé environ 1 200 Juifs pendant la [[Seconde Guerre mondiale]] en les employant dans son usine d'émail à [[Cracovie]], en [[Pologne]].
 
 Ce qui est peu connu, c’est que [[Schindler]] a dépensé l’essentiel de sa fortune, estimée en millions de Reichsmarks, pour assurer la sécurité et la survie de ses ouvriers, allant même jusqu'à soudoyer des officiers nazis.
 

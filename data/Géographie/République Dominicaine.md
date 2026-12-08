@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_République Dominicaine.png]]
 ###### Questions
 
-Dans quel pays actuel Christophe Colomb établit-il, au retour de son deuxième voyage, la colonie de La Isabela ?
+Dans quel pays actuel [[Christophe Colomb]] établit-il, au retour de son deuxième voyage, la colonie de La Isabela ?
 
 ###### Description
 

@@ -28,13 +28,13 @@ En 1785, quel roi de [[Prusse]] conclut un traité d'amitié et de commerce avec
 
 Quel roi de Prusse affronta l'Autriche, la France et la Russie pendant la [[guerre de Sept Ans]] ?
 
-Quel roi de [[Prusse]] fit construire près de Potsdam le château de Sans-Souci, achevé en 1747 ?
+Quel roi de [[Prusse]] fit construire près de [[Potsdam]] le château de [[Sans-Souci]], achevé en 1747 ?
 
 ###### Description
 
 [[Frédéric II]], également connu sous le nom de [[Frédéric le Grand]], fut roi de [[Prusse]] de 1740 à 1786, marquant l'histoire par son règne éclairé et ses réformes administratives et militaires. 
 
-Né le 24 janvier 1712 à [[Berlin]], il est célèbre pour avoir modernisé l'armée prussienne et pour son rôle central dans la Guerre de Sept Ans (1756-1763), où il s'opposa à plusieurs puissances européennes tout en préservant et même agrandissant son royaume. 
+Né le 24 janvier 1712 à [[Berlin]], il est célèbre pour avoir modernisé l'armée prussienne et pour son rôle central dans la [[Guerre de Sept Ans]] (1756-1763), où il s'opposa à plusieurs puissances européennes tout en préservant et même agrandissant son royaume. 
 
 Fait étonnant, peu connu : [[Frédéric II]] était un flûtiste accompli, ayant même composé plus de 100 sonates et 4 symphonies, ce qui est exceptionnel pour un monarque de son époque, soulignant son amour profond pour les arts et la culture. Il était aussi ami de [[Voltaire]].
 

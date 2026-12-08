@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Fort-de-France.png]]
 ###### Questions
 
-Quelle ville de Martinique l'éruption de la montagne Pelée en 1902, en dévastant Saint-Pierre, consacre-t-elle comme capitale ?
+Quelle ville de [[Martinique]] l'éruption de la montagne Pelée en 1902, en dévastant Saint-Pierre, consacre-t-elle comme capitale ?
 
 ###### Description
 

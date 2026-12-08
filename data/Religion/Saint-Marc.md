@@ -35,7 +35,7 @@ Quelle figure chrétienne est souvent représentée avec un [[lion]], symbolisan
 
 ###### Description
 
-[[Saint-Marc]], aussi connu sous le nom de [[Marc l’Évangéliste]], est traditionnellement considéré comme l'auteur de l'un des quatre évangiles canoniques du Nouveau Testament. Il serait né vers l'an 5 dans la ville de [[Cyrène]], située dans l'actuelle [[Libye]]. 
+[[Saint-Marc]], aussi connu sous le nom de [[Marc l’Évangéliste]], est traditionnellement considéré comme l'auteur de l'un des quatre évangiles canoniques du [[Nouveau Testament]]. Il serait né vers l'an 5 dans la ville de [[Cyrène]], située dans l'actuelle [[Libye]]. 
 
 Un fait étonnant à propos de [[Saint-Marc]] est qu'il est également reconnu comme le fondateur de l'église d'[[Alexandrie]], devenant ainsi le saint patron de cette ville et de toute l'Égypte chrétienne. 
 

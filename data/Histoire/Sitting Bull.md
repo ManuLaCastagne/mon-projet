@@ -39,6 +39,6 @@ Qui est le chef légendaire de la tribu [[Hunkpapa Lakota]] qui s'est illustré 
 
 Il est surtout connu pour sa participation à la bataille de [[Little Bighorn]] en 1876, où une coalition de tribus indigènes a infligé une défaite humiliante au 7e régiment de cavalerie du général [[George A. Custer]]. 
 
-Un fait étonnant à retenir est que [[Sitting Bull]] a rejoint le spectacle itinérant de [[Buffalo Bill Cody]], le "Buffalo Bill's Wild West", en 1885, parcourant les États-Unis en tant qu'attraction vivante et gagnant 50 dollars par semaine, une somme considérable pour l'époque. 
+Un fait étonnant à retenir est que [[Sitting Bull]] a rejoint le spectacle itinérant de [[Buffalo Bill Cody]], le "[[Buffalo Bill]]'s Wild West", en 1885, parcourant les États-Unis en tant qu'attraction vivante et gagnant 50 dollars par semaine, une somme considérable pour l'époque. 
 
 Sitting Bull a ensuite été tué en 1890 lors d'une arrestation, marquant un tournant douloureux dans l'histoire des relations entre les États-Unis et les communautés indigènes.

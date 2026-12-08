@@ -41,6 +41,6 @@ Dans quelle ville se trouve le château de [[Louis XI]], un édifice historique 
 
 Elle est réputée pour être le lieu de naissance du célèbre compositeur [[Hector Berlioz]], né en 1803, dont la maison natale est désormais un musée dédié à sa vie et son œuvre. 
 
-Un fait étonnant sur [[La Côte-Saint-André]] est qu'elle est la seule ville de France où le concours national de charcuterie s'est tenu sans interruption depuis 1921, même durant la Seconde Guerre mondiale, ce qui en fait un événement unique en son genre. 
+Un fait étonnant sur [[La Côte-Saint-André]] est qu'elle est la seule ville de France où le concours national de charcuterie s'est tenu sans interruption depuis 1921, même durant la [[Seconde Guerre mondiale]], ce qui en fait un événement unique en son genre. 
 
 En outre, cette commune est traversée par la [[Bourbre]], une rivière qui serpente à travers le paysage vallonné, offrant des panoramas propices aux randonnées et à la découverte du patrimoine naturel de la région.

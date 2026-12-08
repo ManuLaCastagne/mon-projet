@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel chanteur a créé le rôle de Phœbus dans la comédie musicale « Notre-Dame de Paris » en 1998 ?
+Quel chanteur a créé le rôle de Phœbus dans la comédie musicale « [[Notre-Dame de Paris]] » en 1998 ?
 
 Quel chanteur a représenté la France au [[Concours Eurovision de la chanson]] en 1993 avec la chanson "Mama Corsica" ?
 

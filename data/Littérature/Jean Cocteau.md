@@ -43,6 +43,6 @@ Quel membre de [[Les Six]] a écrit le livret pour l'opéra [[Oedipus rex]] de [
 
 On se souvient particulièrement de lui pour son film poétique "La Belle et la Bête" sorti en 1946, ainsi que pour ses pièces de théâtre influentes comme "Les Parents terribles" en 1938. 
 
-Un fait étonnant à son sujet est que [[Jean Cocteau]] a été élu membre de l'Académie française en 1955, ce qui est remarquable compte tenu de sa réputation d'artiste avant-gardiste. 
+Un fait étonnant à son sujet est que [[Jean Cocteau]] a été élu membre de l'[[Académie française]] en 1955, ce qui est remarquable compte tenu de sa réputation d'artiste avant-gardiste. 
 
 Il a également noué des liens notables avec d'autres grandes figures de son époque, notamment l'amitié féconde avec le compositeur [[Igor Stravinsky]].

@@ -35,7 +35,7 @@ Quel acteur américain a pratiqué la danse classique et a utilisé ses talents 
 
 [[Patrick Swayze]], né le 18 août 1952 à [[Houston]], au [[Texas]], est rapidement devenu une figure emblématique du cinéma américain, notamment grâce à ses rôles dans des films cultes des années 1980. 
 
-Avant de connaître le succès à [[Hollywood]], il s'est d'abord distingué par ses talents de danseur, ce qui lui a permis d'incarner le rôle inoubliable de Johnny Castle dans "Dirty Dancing" en 1987. 
+Avant de connaître le succès à [[Hollywood]], il s'est d'abord distingué par ses talents de danseur, ce qui lui a permis d'incarner le rôle inoubliable de [[Johnny Castle]] dans "[[Dirty Dancing]]" en 1987. 
 
 Fait étonnant, il a été désigné par le magazine People comme l'"homme le plus sexy de l'année" en 1991, un titre prestigieux dans l'industrie du divertissement. 
 

@@ -32,4 +32,4 @@ La marque la plus emblématique, [[Disaronno]], trouve ses origines dans la rég
 
 Selon la légende, une aubergiste de [[Saronno]] aurait offert cette recette comme symbole d'amour et de gratitude au peintre [[Bernardino Luini]], un élève de [[Léonard de Vinci]]. 
 
-L'[[Amaretto]] est souvent utilisé dans la fabrication de cocktails comme le [[Godfather]] ou dans les desserts pour apporter une pointe d'originalité au goût.
+L'[[Amaretto]] est souvent utilisé dans la fabrication de [[Cocktails|cocktails]] comme le [[Godfather]] ou dans les desserts pour apporter une pointe d'originalité au goût.

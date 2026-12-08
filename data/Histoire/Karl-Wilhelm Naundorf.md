@@ -36,7 +36,7 @@ Quel personnage historique a suscité des débats interminables sur sa véritabl
 
 ###### Description
 
-[[Karl-Wilhelm Naundorf]] fut un prétendant controversé au trône de France au XIXe siècle, se présentant comme le véritable [[Louis XVII]], le dauphin supposément mort en captivité pendant la Révolution française. 
+[[Karl-Wilhelm Naundorf]] fut un prétendant controversé au trône de France au XIXe siècle, se présentant comme le véritable [[Louis XVII]], le dauphin supposément mort en captivité pendant la [[Révolution Française|Révolution française]]. 
 
 En 1836, Naundorf, qui réussit à rassembler autour de lui de nombreux partisans, engagea une bataille juridique contre des membres de la Maison de [[Bourbon]] pour prouver son identité, mais sans succès. 
 

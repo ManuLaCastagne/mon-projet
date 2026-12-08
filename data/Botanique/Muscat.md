@@ -20,7 +20,7 @@ culture_g_justification: "Le muscat est un cépage et un vin connus, mobilisable
 
 ###### Questions
 
-Quel fruit peut être de [[Hambourg]], d'automnelle, ou d'Alexandrie et est originaire d'Asie mineure ?
+Quel fruit peut être de [[Hambourg]], d'automnelle, ou d'[[Alexandrie]] et est originaire d'Asie mineure ?
 
 ###### Description
 

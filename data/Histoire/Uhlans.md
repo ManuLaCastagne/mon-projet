@@ -31,7 +31,7 @@ Quel était le nom des soldats de cavalerie légère polonaise au service de l'[
 
 Comment appelle-t-on le régiment créé par [[Napoléon Bonaparte]] en 1807 et intégré à la [[Grande Armée]], inspiré des cavaliers légers de République des Deux Nations ?
 
-Quel type d'unités de cavalerie, célèbres dans les guerres napoléoniennes et plus tard dans l'armée allemande lors de la Première Guerre mondiale, est lié à la tradition militaire de l'[[Empire austro-hongrois]] ?
+Quel type d'unités de cavalerie, célèbres dans les guerres napoléoniennes et plus tard dans l'armée allemande lors de la [[Première Guerre mondiale]], est lié à la tradition militaire de l'[[Empire austro-hongrois]] ?
 
 ###### Description
 

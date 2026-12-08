@@ -26,7 +26,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle auteure-compositrice-interprète, née en 1982 à Neuilly-sur-Seine, a sorti en 2012 son premier album, « Places » ?
+Quelle auteure-compositrice-interprète, née en 1982 à [[Neuilly-sur-Seine]], a sorti en 2012 son premier album, « Places » ?
 
 Quelle chanteuse franco-britannique a reçu en 2013 la Victoire de la musique de l'artiste interprète féminine ?
 

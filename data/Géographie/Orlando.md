@@ -31,7 +31,7 @@ culture_g_justification: "Ville directement associée à Disney World, aux parcs
 
 Quelle ville abrite le parc à thème [[Walt Disney World Resort]], ouvert en 1971 ? <!-- score: 4 -->
 
-Quelle ville de Floride comptant une cinquantaine de lacs et abrite un parc aquatique sur le thème de [[Walt Disney]] ?
+Quelle ville de [[Floride]] comptant une cinquantaine de lacs et abrite un parc aquatique sur le thème de [[Walt Disney]] ?
 
 Quelle ville américaine est surnommée "The City Beautiful", en partie grâce à son lac emblématique, le [[Lake Eola]] ?
 

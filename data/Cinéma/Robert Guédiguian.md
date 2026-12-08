@@ -32,7 +32,7 @@ revue_claude: 2026-11-24
 
 Quel cinéaste marseillais connaît le succès en 1997 avec « [[Marius et Jeannette]] », tourné à [[L'Estaque]] ?
 
-Quel réalisateur présente « [[Les Neiges du Kilimandjaro]] » dans la section Un certain regard du Festival de Cannes 2011 ?
+Quel réalisateur présente « [[Les Neiges du Kilimandjaro]] » dans la section Un certain regard du [[Festival de Cannes]] 2011 ?
 
 Quel réalisateur, époux de l'actrice [[Ariane Ascaride]], tourne l'essentiel de ses films à [[Marseille]] ?
 
@@ -44,7 +44,7 @@ En 1980, il réalise son premier long-métrage, [[Dernier été]], qui marque le
 
 Le film [[Marius et Jeannette]], sorti en 1997, remporte le César du meilleur second rôle féminin pour [[Pascale Roberts]] et devient un succès populaire qui lance véritablement sa carrière.  
 
-Guédiguian est également connu pour des œuvres telles que [[La Ville est tranquille]] (2000) et [[Les Neiges du Kilimandjaro]] (2011), ce dernier ayant remporté le prix Lux du Parlement européen.
+Guédiguian est également connu pour des œuvres telles que [[La Ville est tranquille]] (2000) et [[Les Neiges du Kilimandjaro]] (2011), ce dernier ayant remporté le prix Lux du [[Parlement européen]].
 
 ###### Archives questions
 

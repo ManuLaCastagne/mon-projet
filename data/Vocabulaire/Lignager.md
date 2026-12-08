@@ -32,4 +32,4 @@ Le terme "Lignager" se réfère à un système social et historique où la filia
 
 Dans certaines cultures africaines, le lignage joue encore un rôle crucial, régissant les droits de succession et les responsabilités familiales, comme cela a été étudié par l'anthropologue [[Claude Lévi-Strauss]]. 
 
-Des romans célèbres, tels que « Cent ans de solitude » de [[Gabriel García Márquez]], illustrent également comment le lignage peut influencer les dynamiques familiales et les destins individuels au fil des générations.
+Des romans célèbres, tels que « [[Cent Ans de solitude|Cent ans de solitude]] » de [[Gabriel García Márquez]], illustrent également comment le lignage peut influencer les dynamiques familiales et les destins individuels au fil des générations.

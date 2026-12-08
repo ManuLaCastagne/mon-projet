@@ -29,7 +29,7 @@ Quel pape est à l'origine du lancement de la [[Première Croisade]] lors du [[C
 
 Quel était le nom du pape qui succéda à [[Grégoire VII]] en [[1088]] et joua un rôle clé dans le renforcement de la réforme grégorienne ?
 
-Quel souverain pontife a été le premier à séjourner au Palais des Papes de [[Bénévent]] en tant que légat pontifical avant son élection au trône de Saint Pierre ?
+Quel souverain pontife a été le premier à séjourner au [[Palais des Papes]] de [[Bénévent]] en tant que légat pontifical avant son élection au trône de Saint Pierre ?
 
 ###### Description
 

@@ -43,4 +43,4 @@ Une particularité notable de cette zone est la diversité impressionnante de la
 
 En 1960, une année surnommée "l'année de l'Afrique", pas moins de 17 pays d'[[Afrique noire]] ont accédé à l'indépendance, transformant ainsi significativement la carte politique du continent. 
 
-Fait étonnant, le Kilimandjaro en [[Tanzanie]], avec ses 5 895 mètres, détient le record de la plus haute montagne d'[[Afrique]], mais peu savent qu'un certain Hans Meyer fut le premier Européen à atteindre son sommet en 1889, contribuant alors à sa renommée mondiale.
+Fait étonnant, le [[Kilimandjaro]] en [[Tanzanie]], avec ses 5 895 mètres, détient le record de la plus haute montagne d'[[Afrique]], mais peu savent qu'un certain Hans Meyer fut le premier Européen à atteindre son sommet en 1889, contribuant alors à sa renommée mondiale.

@@ -37,7 +37,7 @@ Ancien employé de banque devenu militaire, qui a reçu la [[Légion d'honneur]]
 
 [[Philippe Kieffer]] fut un héros de la [[Seconde Guerre mondiale]] et est surtout connu pour son rôle clé lors du [[Débarquement de Normandie]] le 6 juin 1944, où il mena avec courage le 1er Bataillon de Fusiliers Marins Commandos. 
 
-Né en [[Haïti]] en 1899 et ayant grandi en [[Nouvelle-Angleterre]], Kieffer a rejoint les Forces françaises libres en 1940, malgré ses 41 ans, un âge inhabituel pour débuter une carrière militaire intensive. 
+Né en [[Haïti]] en 1899 et ayant grandi en [[Nouvelle-Angleterre]], Kieffer a rejoint les [[Forces Françaises Libres|Forces françaises libres]] en 1940, malgré ses 41 ans, un âge inhabituel pour débuter une carrière militaire intensive. 
 
 Un fait peu connu et étonnant est sa capacité à convaincre le commandement britannique de créer des unités de commandos marine à la française, ce qu'il réussit en 1941, marquant ainsi le début des célèbres [[Commandos Kieffer]]. 
 

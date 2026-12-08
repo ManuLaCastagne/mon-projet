@@ -40,7 +40,7 @@ Les [[Yesmen]] sont un groupe d'activistes et satiristes fondé par [[Andy Bichl
 
 En 2004, ils ont réussi à tromper la chaîne de télévision [[BBC News]] en se faisant passer pour des porte-parole de [[Dow Chemical Company]] et ont annoncé, en direct, que la compagnie allait indemniser les victimes de la catastrophe de [[Bhopal]], ce qui a provoqué une chute temporaire de 4,2 % de l'action de la société. 
 
-Un fait étonnant concernant les [[Yesmen]] est leur capacité à organiser des canulars à grande échelle ; par exemple, en 2009, lors de la Conférence sur le climat de Copenhague, ils ont distribué 100 000 faux exemplaires du [[New York Times]] annonçant la fin des combustibles fossiles.
+Un fait étonnant concernant les [[Yesmen]] est leur capacité à organiser des canulars à grande échelle ; par exemple, en 2009, lors de la Conférence sur le climat de [[Copenhague]], ils ont distribué 100 000 faux exemplaires du [[New York Times]] annonçant la fin des combustibles fossiles.
 
 En 2010, le documentaire "[[The Yes Men Fix the World]]" a remporté le prix de l'Audience au [[Festival du film de Berlin]], consolidant leur influence dans l'art de la supercherie au service de la critique politique et économique.
 

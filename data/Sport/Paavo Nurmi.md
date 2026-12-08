@@ -38,7 +38,7 @@ Quel sportif légendaire de [[Finlande]] a remporté cinq médailles d'or lors d
 
 [[Paavo Nurmi]] est né à [[Turku]], en [[Finlande]], le 13 juin 1897, et est souvent considéré comme l'un des plus grands athlètes de l'histoire de l'athlétisme. 
 
-Il a remporté un total de neuf médailles d'or et trois médailles d'argent aux Jeux olympiques entre 1920 et 1928, un exploit rare qui solidifie son statut légendaire. 
+Il a remporté un total de neuf médailles d'or et trois médailles d'argent aux [[Jeux Olympiques|Jeux olympiques]] entre 1920 et 1928, un exploit rare qui solidifie son statut légendaire. 
 
 Un fait étonnant est que [[Paavo Nurmi]] a établi 22 records du monde en courses de moyenne et longue distance en l'espace de seulement 45 jours entre 1924 et 1925. 
 

@@ -27,15 +27,15 @@ culture_g_justification: "Responsable du FMI puis de la BCE, elle est une réfé
 
 ###### Questions
 
-Quelle ancienne ministre française, née en 1956 à [[Paris]], est devenue la première femme à diriger le [[Fonds monétaire international]] ([[FMI]]) en juillet [[2011]] ? <!-- score: 6 -->
+Quelle ancienne ministre française, née en 1956 à [[Paris]], est devenue la [[première femme]] à diriger le [[Fonds monétaire international]] ([[FMI]]) en juillet [[2011]] ? <!-- score: 6 -->
 
-Quelle personnalité politique a été la première femme à occuper le poste de président de la [[Banque Centrale Européenne]] ([[BCE]]) à partir de novembre [[2019]] ? 
+Quelle personnalité politique a été la [[première femme]] à occuper le poste de président de la [[Banque Centrale Européenne]] ([[BCE]]) à partir de novembre [[2019]] ? 
 
 Qui a été élue « femme la plus puissante du monde » par le magazine [[Forbes]] dans la catégorie des organisations internationales en [[2012]] et [[2013]] ?
 
 ###### Description
 
-[[Christine Lagarde]], née en [[1956]], est une personnalité politico-économique française qui a marqué l’histoire par sa trajectoire remarquable, en devenant la première femme à diriger le [[Fonds monétaire international]] (FMI) de [[2011]] à [[2019]]. 
+[[Christine Lagarde]], née en [[1956]], est une personnalité politico-économique française qui a marqué l’histoire par sa trajectoire remarquable, en devenant la [[première femme]] à diriger le [[Fonds monétaire international]] (FMI) de [[2011]] à [[2019]]. 
 
 Avant cela, elle avait été ministre déléguée au Commerce extérieur, puis ministre de l'Agriculture et de la Pêche, et enfin ministre de l'Économie, de l'Industrie et de l'Emploi sous la présidence de [[Nicolas Sarkozy]], de [[2007]] à [[2011]]. 
 

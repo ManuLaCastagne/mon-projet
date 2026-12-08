@@ -27,7 +27,7 @@ culture_g_justification: "MacArthur est un grand classique de la Seconde Guerre 
 
 ###### Questions
 
-Quel général américain, reconnu pour son rôle clé dans la campagne du Pacifique pendant la Seconde Guerre mondiale, a officiellement accepté la reddition japonaise lors d'une cérémonie le 2 septembre [[1945]] à bord du cuirassé [[USS Missouri]] ?
+Quel général américain, reconnu pour son rôle clé dans la campagne du Pacifique pendant la [[Seconde Guerre mondiale]], a officiellement accepté la reddition japonaise lors d'une cérémonie le 2 septembre [[1945]] à bord du cuirassé [[USS Missouri]] ?
 
 Quel général a été démis de ses fonctions par le président américain [[Harry S. Truman]] en [[1951]] en raison de désaccords sur la conduite de la guerre de [[Corée]] ? <!-- score: 5 -->
 
@@ -35,7 +35,7 @@ Quel militaire remporta la [[Médaille d'Honneur]] pour ses services exceptionne
 
 ###### Description
 
-[[Douglas MacArthur]] est un général américain né en 1880 qui a joué un rôle crucial pendant la Seconde Guerre mondiale dans le théâtre du Pacifique. 
+[[Douglas MacArthur]] est un général américain né en 1880 qui a joué un rôle crucial pendant la [[Seconde Guerre mondiale]] dans le théâtre du Pacifique. 
 
 En 1942, lorsque les forces japonaises envahissent les Philippines, [[MacArthur]] est contraint de se retirer mais promet de revenir, ce qu'il accomplira en 1944 lors de la libération des Philippines, une campagne décisive de la guerre. 
 

@@ -29,7 +29,7 @@ culture_g_justification: "Auteur policier reconnu grâce à Kurt Wallander, mais
 
 Quel romancier suédois, connu pour sa série de romans policiers mettant en scène l'inspecteur [[Kurt Wallander]], a publié son premier livre intitulé [[Bergsprängaren]] en 1973 ?
 
-Quel écrivain suédois est le créateur du personnage du commissaire Kurt Wallander en 2005, héros de "La Muraille invisible" et de "L'Homme qui souriait" ?
+Quel écrivain suédois est le créateur du personnage du commissaire [[Kurt Wallander]] en 2005, héros de "La Muraille invisible" et de "L'Homme qui souriait" ?
 
 Quel auteur a non seulement connu le succès avec son œuvre littéraire, mais a également fondé le [[Teatro Avenida]] au [[Mozambique]] dans les années 1980 ? <!-- score: 3 -->
 ###### Description

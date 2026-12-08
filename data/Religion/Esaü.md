@@ -35,7 +35,7 @@ Quel personnage biblique est réputé pour sa couleur de cheveux rouge et sa pil
 
 ###### Description
 
-[[Ésaü]], figure emblématique de la [[Bible]], est né à [[Béthel]], une ville importante au sein des récits de l'Ancien Testament. Connu comme le frère jumeau de [[Jacob]], il est célèbre pour avoir vendu son droit d'aînesse en échange d'un simple plat de lentilles, un acte souvent cité dans la culture populaire pour illustrer la notion de « mauvais échange ».
+[[Ésaü]], figure emblématique de la [[Bible]], est né à [[Béthel]], une ville importante au sein des récits de l'[[Ancien Testament]]. Connu comme le frère jumeau de [[Jacob]], il est célèbre pour avoir vendu son droit d'aînesse en échange d'un simple plat de lentilles, un acte souvent cité dans la culture populaire pour illustrer la notion de « mauvais échange ».
 
 Malgré sa vulnérabilité à des moments cruciaux, [[Ésaü]] a joué un rôle clé dans la lignée des [[Édomites]], un peuple qui a eu des interactions conflictuelles et commerciales significatives avec les [[Israélites]].
 

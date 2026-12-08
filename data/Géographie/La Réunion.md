@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle île française de l'océan Indien, où se trouve le Piton de la Fournaise, voit son parc national inscrit au patrimoine mondial de l'UNESCO en 2010 ?
+Quelle île française de l'océan Indien, où se trouve le [[Piton de la Fournaise]], voit son parc national inscrit au patrimoine mondial de l'UNESCO en 2010 ?
 
 Quel département d'outre-mer français, à l'ouest-sud-ouest de l'île Maurice, a pour point culminant le [[piton des Neiges]], plus haut sommet de l'océan Indien ?
 

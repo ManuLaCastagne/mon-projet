@@ -42,6 +42,6 @@ Quel avocat et homme politique français a défendu la loi instaurant l'abolitio
 
 Il a été nommé Garde des Sceaux, Ministre de la Justice, en juin 1981 et a immédiatement œuvré pour cette abolition, réussissant à faire passer cette loi historique le 30 septembre de la même année. 
 
-Peu de gens savent que [[Robert Badinter]] a également été un pionnier dans la création du Conseil Constitutionnel français, mais un fait encore plus étonnant est sa participation active à la négociation des [[Accords de Matignon]] en 1988 pour résoudre la crise de la Nouvelle-Calédonie. 
+Peu de gens savent que [[Robert Badinter]] a également été un pionnier dans la création du Conseil Constitutionnel français, mais un fait encore plus étonnant est sa participation active à la négociation des [[Accords de Matignon]] en 1988 pour résoudre la crise de la [[Nouvelle-Calédonie]]. 
 
 En dehors de sa carrière politique, il a aussi marqué l'histoire en présidant la [[Commission des lois]] du [[Sénat]] de 2011 à 2014, ce qui en fait le seul ancien Garde des Sceaux à avoir occupé de telles fonctions législatives.

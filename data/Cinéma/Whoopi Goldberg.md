@@ -29,7 +29,7 @@ Quelle actrice, née Caryn Elaine Johnson, a été révélée par « La Couleur 
 
 Quelle actrice a reçu l'Oscar du meilleur second rôle féminin pour « [[Ghost]] » (1990), aux côtés de [[Demi Moore]] et [[Patrick Swayze]] ?
 
-Quelle actrice tient le premier rôle de « Sister Act » (1992) et de sa suite, sortie en 1993 ?
+Quelle actrice tient le premier rôle de « [[Sister Act]] » (1992) et de sa suite, sortie en 1993 ?
 
 Quelle actrice américaine fait partie des rares artistes à avoir remporté un Emmy, un Grammy, un Oscar et un Tony ?
 
@@ -37,4 +37,4 @@ Quelle actrice américaine fait partie des rares artistes à avoir remporté un 
 
 [[Whoopi Goldberg]], née Caryn Elaine Johnson le 13 novembre 1955 à New York, est une actrice, humoriste, chanteuse et productrice américaine. Elle devient célèbre en 1985 avec le rôle de Celie dans « La Couleur pourpre » de [[Steven Spielberg]], qui lui vaut une nomination à l'Oscar.
 
-Son rôle dans « [[Ghost]] » (1990) lui vaut l'Oscar du meilleur second rôle féminin ; elle tient ensuite le premier rôle de « Sister Act » (1992). Elle présente par ailleurs l'émission « The View » sur ABC et fait partie des rares artistes lauréats d'un Emmy, d'un Grammy, d'un Oscar et d'un Tony.
+Son rôle dans « [[Ghost]] » (1990) lui vaut l'Oscar du meilleur second rôle féminin ; elle tient ensuite le premier rôle de « [[Sister Act]] » (1992). Elle présente par ailleurs l'émission « The View » sur ABC et fait partie des rares artistes lauréats d'un Emmy, d'un Grammy, d'un Oscar et d'un Tony.

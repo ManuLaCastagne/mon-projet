@@ -39,4 +39,4 @@ Elle est principalement connue pour avoir été l'animatrice du célèbre jeu t�
 
 Un fait étonnant est qu'elle a écrit plusieurs livres, dont un best-seller en 2008 intitulé "Puisque les cigognes ont perdu mon adresse", abordant son combat contre l'infertilité, montrant une facette plus personnelle et émotive de sa personnalité médiatique. 
 
-En 2018, elle a remporté la première saison de l'émission "Mask Singer" sur [[TF1]], en interprétant des titres cachée sous un déguisement, prouvant son talent vocal et sa capacité à surprendre le public.
+En 2018, elle a remporté la première saison de l'émission "[[Mask Singer]]" sur [[TF1]], en interprétant des titres cachée sous un déguisement, prouvant son talent vocal et sa capacité à surprendre le public.

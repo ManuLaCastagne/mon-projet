@@ -37,7 +37,7 @@ Quel allié des [[British Whigs]] a signé le traité de [[La Haye]] en [[1717]]
 
 [[Philippe d'Orléans]], aussi connu sous le nom de [[Philippe Égalité]], est né le 13 avril 1747 à [[Saint-Cloud]] et fut un membre influent de la famille royale française au XVIIIe siècle. 
 
-Bien qu'il soit le cousin du roi [[Louis XVI]], il a joué un rôle clé dans la Révolution française, votant même en faveur de l'exécution du roi en 1793, ce qui constitue un fait étonnant puisqu'il allait ainsi à l'encontre de sa propre famille. 
+Bien qu'il soit le cousin du roi [[Louis XVI]], il a joué un rôle clé dans la [[Révolution Française|Révolution française]], votant même en faveur de l'exécution du roi en 1793, ce qui constitue un fait étonnant puisqu'il allait ainsi à l'encontre de sa propre famille. 
 
 Après avoir pris part aux événements révolutionnaires, [[Philippe d'Orléans]] devient président du Conseil exécutif provisoire en 1792, position qui témoigne de son implication dans la politique bien qu'il fasse finalement face à l'exécution par guillotine le 6 novembre 1793. 
 

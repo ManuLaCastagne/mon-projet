@@ -25,7 +25,7 @@ culture_g_justification: "Victoire franco-américaine décisive de la guerre d�
 
 ###### Questions
 
-En 1781, quelle bataille les Franco-Américains de George Washington et Rochambeau remportent-ils sur l'armée britannique de Cornwallis?
+En 1781, quelle bataille les Franco-Américains de [[George Washington]] et Rochambeau remportent-ils sur l'armée britannique de Cornwallis?
 
 Quel événement de l’année [[1781]] a officiellement marqué la fin des opérations militaires significatives pendant la [[Révolution américaine]] ?
 

@@ -35,7 +35,7 @@ Qui a remporté le [[Ballon d'or africain]] en [[1973]], devenant l'un des premi
 
 ###### Description
 
-[[Eusébio da Silva Ferreira]], plus connu sous le nom de [[Eusébio]], est né à [[Lourenço Marques]] en 1942, une ville qui est aujourd'hui connue sous le nom de Maputo, capitale du Mozambique. 
+[[Eusébio da Silva Ferreira]], plus connu sous le nom de [[Eusébio]], est né à [[Lourenço Marques]] en 1942, une ville qui est aujourd'hui connue sous le nom de [[Maputo]], capitale du Mozambique. 
 
 Surnommé la "Panthère Noire", [[Eusébio]] est célèbre pour son impressionnante carrière de footballeur au sein du club portugais [[Benfica]], où il évolua de 1960 à 1975, et où il a remporté 11 championnats nationaux. 
 

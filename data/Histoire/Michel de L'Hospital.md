@@ -29,15 +29,15 @@ culture_g_justification: "Chancelier important des guerres de Religion, mais rel
 
 Quel homme d'État français a été nommé [[chancelier]] de France en [[1560]] sous le règne de [[Charles IX]] et a joué un rôle clé dans la tentative de réconciliation entre [[catholiques]] et [[protestants]] durant les [[guerres de religion]] ?
 
-Sous quel chancelier de France, nommé en [[1560]], a-t-on vu la promulgation de l'[[édit de janvier]] en [[1562]], un texte tolérant provisoirement le culte [[protestant]] en dehors des villes fortifiées ?
+Sous quel [[chancelier]] de France, nommé en [[1560]], a-t-on vu la promulgation de l'[[édit de janvier]] en [[1562]], un texte tolérant provisoirement le culte [[protestant]] en dehors des villes fortifiées ?
 
-Quel chancelier de France, servant sous [[Charles IX]], a pris des mesures significatives pour limiter le pouvoir des [[parlements]], en particulier avec l'abolition des remontrances en [[1566]] ?
+Quel [[chancelier]] de France, servant sous [[Charles IX]], a pris des mesures significatives pour limiter le pouvoir des [[parlements]], en particulier avec l'abolition des remontrances en [[1566]] ?
 
 ###### Description
 
-[[Michel de L'Hospital]] (1507-1573) était un homme d'État et juriste français, connu pour avoir occupé le poste de chancelier de France sous le règne de [[Charles IX]] de 1560 à 1568. 
+[[Michel de L'Hospital]] (1507-1573) était un homme d'État et juriste français, connu pour avoir occupé le poste de [[chancelier]] de France sous le règne de [[Charles IX]] de 1560 à 1568. 
 
-Il est reconnu pour ses efforts en faveur de la paix religieuse pendant les Guerres de Religion, ayant contribué à la rédaction de l'Édit de [[Juillet 1561]], destiné à promouvoir la tolérance entre catholiques et protestants. 
+Il est reconnu pour ses efforts en faveur de la paix religieuse pendant les [[Guerres de Religion]], ayant contribué à la rédaction de l'Édit de [[Juillet 1561]], destiné à promouvoir la tolérance entre catholiques et protestants. 
 
 Un fait étonnant à son sujet est qu'il a été l'un des rares chanceliers de France à démissionner volontairement de sa fonction, en 1568, afin de ne pas avoir à soutenir des mesures militaires contre les protestants, ce qui était contraire à ses principes de paix et de modération. 
 

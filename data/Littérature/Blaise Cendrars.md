@@ -36,6 +36,6 @@ Quel auteur du recueil de poésie "[[La Prose du Transsibérien et de la petite 
 
 Il a mené une vie d'aventure qui lui a inspiré de nombreux écrits, comme ses voyages en [[Amérique du Sud]] qui l'ont poussé à écrire « L'Or », un roman basé sur la vie de [[John Sutter]], célèbre pour la découverte d'or en Californie.  
 
-Fait étonnant, durant la Première Guerre mondiale, [[Blaise Cendrars]] s'engage volontairement dans la [[Légion étrangère]] et perd son bras droit lors de la bataille de [[Champagne]] en 1915, devenant ainsi l'un des premiers écrivains handicapés de guerre à continuer à écrire.  
+Fait étonnant, durant la [[Première Guerre mondiale]], [[Blaise Cendrars]] s'engage volontairement dans la [[Légion étrangère]] et perd son bras droit lors de la bataille de [[Champagne]] en 1915, devenant ainsi l'un des premiers écrivains handicapés de guerre à continuer à écrire.  
 
 Dans les années 1920, il s'installe à [[Paris]], où il fréquente les cercles littéraires et artistiques en pleine effervescence, côtoyant des figures emblématiques comme [[Guillaume Apollinaire]] et [[Fernand Léger]], ce qui consolide sa place dans l'avant-garde littéraire de l'époque.

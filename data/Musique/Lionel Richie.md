@@ -40,7 +40,7 @@ Quel chanteur a reçu l'Oscar de la meilleure chanson en 1986 pour « Say You, S
 
 Il s'est d'abord fait connaître en tant que membre des [[Commodores]], un groupe de soul qui a marqué les années 1970, avant de débuter une carrière solo à succès dans les années 1980. 
 
-Un fait étonnant sur [[Lionel Richie]] est qu'il a coécrit la chanson « We Are the World » avec [[Michael Jackson]] en 1985, qui reste l'un des singles les plus vendus de tous les temps. 
+Un fait étonnant sur [[Lionel Richie]] est qu'il a coécrit la chanson « [[We are the world|We Are the World]] » avec [[Michael Jackson]] en 1985, qui reste l'un des singles les plus vendus de tous les temps. 
 
 Par ailleurs, lors des [[Grammy Awards]] de 1985, il a remporté le prix de l'Album de l'année pour « Can't Slow Down », confirmant ainsi sa place parmi les icônes musicales de son époque.
 

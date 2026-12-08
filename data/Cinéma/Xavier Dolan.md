@@ -32,15 +32,15 @@ Quel cinéaste québécois a réalisé à 20 ans « [[J'ai tué ma mère]] », p
 
 Quel cinéaste québécois a remporté le prix du jury à Cannes en 2014 pour « [[Mommy (film)|Mommy]] », ex aequo avec [[Jean-Luc Godard]] ?
 
-Quel réalisateur québécois a remporté le Grand Prix du Festival de Cannes 2016 pour « [[Juste la fin du monde (film)|Juste la fin du monde]] », adapté de [[Jean-Luc Lagarce]] ?
+Quel réalisateur québécois a remporté le [[Grand Prix du Festival de Cannes]] 2016 pour « [[Juste la fin du monde (film)|Juste la fin du monde]] », adapté de [[Jean-Luc Lagarce]] ?
 
 Quel cinéaste québécois a doublé [[Ron Weasley]] dans la version québécoise des films « [[Harry Potter]] » ?
 
 ###### Description
 
-[[Xavier Dolan]], né le 20 mars 1989 à Montréal, est un réalisateur, scénariste et acteur du [[Québec]] qui a fait sensation dans le monde du cinéma dès son premier film. 
+[[Xavier Dolan]], né le 20 mars 1989 à [[Montréal]], est un réalisateur, scénariste et acteur du [[Québec]] qui a fait sensation dans le monde du cinéma dès son premier film. 
 
-En 2009, à seulement 20 ans, il réalise et joue dans [[J'ai tué ma mère]], qui est présenté à la [[Quinzaine des réalisateurs]] à Cannes et remporte trois prix. Son film de 2014, [[Mommy]], remporte le [[Prix du Jury]] au Festival de Cannes et est acclamé pour sa narration puissante et son style visuel audacieux. 
+En 2009, à seulement 20 ans, il réalise et joue dans [[J'ai tué ma mère]], qui est présenté à la [[Quinzaine des réalisateurs]] à Cannes et remporte trois prix. Son film de 2014, [[Mommy]], remporte le [[Prix du Jury]] au [[Festival de Cannes]] et est acclamé pour sa narration puissante et son style visuel audacieux. 
 
 En 2016, il réalise son premier long métrage en anglais, [[Juste la fin du monde]], qui reçoit le [[Grand Prix du Jury]] à Cannes et comprend un casting impressionnant avec des acteurs comme [[Marion Cotillard]] et [[Vincent Cassel]].
 

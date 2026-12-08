@@ -35,7 +35,7 @@ Dans quelle série une scène finale ambiguë en [[2007]] a-t-elle suscité de n
 
 ###### Description
 
-[[Les Soprano]], diffusée pour la première fois en [[1999]] sur [[HBO]], est une série considérée comme un pilier de la renaissance télévisuelle des années 2000. Créée par [[David Chase]], elle suit les tribulations de [[Tony Soprano]], un mafieux du New Jersey tentant de concilier ses responsabilités criminelles et familiales. 
+[[Les Soprano]], diffusée pour la première fois en [[1999]] sur [[HBO]], est une série considérée comme un pilier de la renaissance télévisuelle des années 2000. Créée par [[David Chase]], elle suit les tribulations de [[Tony Soprano]], un mafieux du [[New Jersey]] tentant de concilier ses responsabilités criminelles et familiales. 
 
 Un fait étonnant est que lors de la [[61e cérémonie des Emmy Awards]] en [[2008]], [[Les Soprano]] a établi un record en devenant la première série dramatique du câble à remporter le prix de la "Meilleure série dramatique". 
 

@@ -40,7 +40,7 @@ Quel écrivain donne en 1972 une suite à son roman le plus célèbre avec [[Cri
 
 [[Hervé Bazin]], né en 1911, est un célèbre écrivain français connu pour ses œuvres poignantes explorant les dynamiques familiales compliquées. 
 
-L’un de ses romans les plus célèbres, "La Vipère au poing", publié en 1948, dépeint la relation tumultueuse entre un enfant et sa mère, ses personnages étant inspirés par sa propre enfance. 
+L’un de ses romans les plus célèbres, "La [[Vipère au poing]]", publié en 1948, dépeint la relation tumultueuse entre un enfant et sa mère, ses personnages étant inspirés par sa propre enfance. 
 
 Ce qui est moins connu, c’est que [[Hervé Bazin]] a également été président de l’[[Académie Goncourt]] de 1973 à 1996, détournant ainsi l’attention des projecteurs habituellement concentrée sur ses écrits. 
 

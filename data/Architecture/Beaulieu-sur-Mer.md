@@ -30,7 +30,7 @@ culture_g_justification: "Beaulieu-sur-Mer est une commune touristique notable p
 
 ###### Questions
 
-Dans quelle commune de la Côte d'Azur peut-on visiter la [[Villa Kerylos]], un somptueux palais de style grec antique, construit entre 1902 et 1908 ?
+Dans quelle commune de la [[Côte d'Azur]] peut-on visiter la [[Villa Kerylos]], un somptueux palais de style grec antique, construit entre 1902 et 1908 ?
 
 Quel lieu touristique de la côte méditerranéenne abrite la célèbre [[Villa Ephrussi de Rothschild]], un chef-d'œuvre d'architecture de la Belle Époque bâti entre [[Mutinerie de Potemkine]] et 1912 ?
 
@@ -38,10 +38,10 @@ Où se situe l'impressionnant ensemble immobilier connu sous le nom de [[La Roto
 
 ###### Description
 
-[[Beaulieu-sur-Mer]], charmante commune de la Côte d'Azur, est réputée pour son architecture Belle Époque, notamment à travers la somptueuse [[Villa Kérylos]].  
+[[Beaulieu-sur-Mer]], charmante commune de la [[Côte d'Azur]], est réputée pour son architecture Belle Époque, notamment à travers la somptueuse [[Villa Kérylos]].  
 
 Construite entre 1902 et 1908, cette villa est une reconstitution unique et précise d'une demeure de la Grèce antique, conjuguant tradition et modernité.  
 
 Fait étonnant : en 2009, [[Beaulieu-sur-Mer]] a établi le record du plus grand nombre de yachts accueillis simultanément dans son port, notamment lors du Monaco Yacht Show.  
 
-La ville abrite également l'incontournable [[Casino de Beaulieu]], qui, depuis son inauguration en 1929, constitue un exemple parfait de l'Art déco sur la Riviera française.
+La ville abrite également l'incontournable [[Casino de Beaulieu]], qui, depuis son inauguration en 1929, constitue un exemple parfait de l'Art déco sur la [[Riviera]] française.

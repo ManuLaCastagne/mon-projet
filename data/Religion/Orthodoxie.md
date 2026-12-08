@@ -25,7 +25,7 @@ culture_g_justification: "Grande branche du christianisme, l'orthodoxie est fré
 
 ###### Questions
 
-Quel courant chrétien a été officiellement séparé de l'Église catholique après le [[Grand Schisme]] de [[1054]] ?
+Quel courant chrétien a été officiellement séparé de l'[[Église catholique]] après le [[Grand Schisme]] de [[1054]] ?
 
 Quelle branche du christianisme observe le calendrier julien pour de nombreuses fêtes religieuses, occasionnant des différences de dates avec le calendrier grégorien utilisé par d'autres Églises ?
 

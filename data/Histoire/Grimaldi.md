@@ -37,6 +37,6 @@ La dynastie [[Grimaldi]], fondée en 1297, règne sur la principauté de [[Monac
 
 Une anecdote peu connue est que, lors de leur installation à Monaco, c'est [[François Grimaldi]], déguisé en moine, qui prit le contrôle du rocher par une ruse audacieuse le 8 janvier 1297. 
 
-Depuis cette date, la famille [[Grimaldi]] a su maintenir son influence, malgré les bouleversements politiques européens, notamment lors de la Révolution française, période durant laquelle Monaco fut annexée par la France entre 1793 et 1814. 
+Depuis cette date, la famille [[Grimaldi]] a su maintenir son influence, malgré les bouleversements politiques européens, notamment lors de la [[Révolution Française|Révolution française]], période durant laquelle Monaco fut annexée par la France entre 1793 et 1814. 
 
 [[Rainier III]], l'un des grands princes de la dynastie, a régné de 1949 à 2005, marquant l'histoire par un record de 56 ans de règne, au cours duquel il a transformé Monaco en un centre international de luxe et de jeux de hasard.

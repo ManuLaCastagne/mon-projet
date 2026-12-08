@@ -32,7 +32,7 @@ Quel était le nom de la femme américaine divorcée pour laquelle le roi [[Édo
 
 Sous quel nom est connue la mondaine américaine née Bessie Warfield en 1896, qui épousa le duc de Windsor ?
 
-Quelle duchesse de Windsor rencontra Adolf Hitler avec son mari, lors d'une visite en Allemagne en octobre 1937 ?
+Quelle duchesse de Windsor rencontra [[Adolf Hitler]] avec son mari, lors d'une visite en Allemagne en octobre 1937 ?
 
 ###### Description
 

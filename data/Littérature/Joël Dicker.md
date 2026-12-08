@@ -39,7 +39,7 @@ Qui est l'auteur dont le livre [[Le Livre des Baltimore]] a été décrit comme 
 
 [[Joël Dicker]] est un écrivain suisse, réputé pour ses œuvres captivantes et ses intrigues complexes. 
 
-Né en 1985 à Genève, il est devenu célèbre en 2012 grâce à son roman « La Vérité sur l’affaire Harry Quebert », qui a obtenu le Grand Prix du roman de l'Académie française ainsi que le Prix Goncourt des lycéens. 
+Né en 1985 à Genève, il est devenu célèbre en 2012 grâce à son roman « La Vérité sur l’affaire Harry Quebert », qui a obtenu le Grand Prix du roman de l'[[Académie française]] ainsi que le [[Prix Goncourt]] des lycéens. 
 
 Fait étonnant, peu de gens savent que [[Joël Dicker]] a été le plus jeune lauréat du Prix de la Fondation de l'Écriture pour la Diversité Linguistique en 2010, pour son roman « Les Derniers Jours de nos Pères », très peu connu du grand public. 
 

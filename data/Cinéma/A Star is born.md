@@ -30,7 +30,7 @@ culture_g_justification: "Remake récent très connu grâce à Lady Gaga, Bradle
 
 Quel film réalisé en 2018 par [[Bradley Cooper]] avec [[Lady Gaga]] dans le rôle principal est inspiré d'un classique de [[Hollywood]] ?
 
-Quel film fait le lien entre George Cukor, Judy Garland et Bradley Cooper, Lady Gaga ?
+Quel film fait le lien entre [[George Cukor]], [[Judy Garland]] et [[Bradley Cooper]], [[Lady Gaga]] ?
 
 En 1954, quel film de [[George Cukor]] avec [[Judy Garland]] raconte la chute d'un acteur de cinéma et l'ascension de la jeune fille dont il est amoureux ?
 

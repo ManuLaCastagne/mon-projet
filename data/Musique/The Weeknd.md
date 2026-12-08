@@ -37,7 +37,7 @@ Quel chanteur a changé son nom de scène de [[Abel Tesfaye]] et a sorti son pre
 
 ###### Description
 
-[[The Weeknd]], de son vrai nom [[Abel Makkonen Tesfaye]], est un artiste canadien né à Toronto en 1990, qui a révolutionné le monde de la musique pop et R&B avec son style unique et ses mélodies captivantes. 
+[[The Weeknd]], de son vrai nom [[Abel Makkonen Tesfaye]], est un artiste canadien né à [[Toronto]] en 1990, qui a révolutionné le monde de la musique pop et R&B avec son style unique et ses mélodies captivantes. 
 
 À ses débuts, il a attiré l'attention par ses mixtapes autoproduites comme "House of Balloons", publiées gratuitement sur [[YouTube]] en 2011, une stratégie audacieuse qui a rapidement propulsé sa popularité. 
 

@@ -30,7 +30,7 @@ Quel cinéaste français, fils d'un célèbre peintre impressionniste, a réalis
 
 Quel réalisateur français a signé « La Grande Illusion » en 1937 ?
 
-Quel cinéaste français, mort à Beverly Hills en 1979, a tourné à Hollywood dans les années 1940 ?
+Quel cinéaste français, mort à [[Beverly Hills]] en 1979, a tourné à Hollywood dans les années 1940 ?
 
 ###### Description
 

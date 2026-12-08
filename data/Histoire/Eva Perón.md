@@ -42,7 +42,7 @@ Quelle première dame argentine a créé en 1948 une fondation d'aide sociale qu
 
 En utilisant sa position, elle a établi une influence significative sur les politiques sociales à travers la Fondation Eva Perón, cherchant à améliorer les conditions de vie des pauvres et des travailleurs. 
 
-Fait étonnant, elle est devenue en [[1951]] la première femme à être proposée comme candidate à la vice-présidence de l'Argentine, bien que sa candidature ait été retirée pour des raisons de santé sous la pression des militaires. 
+Fait étonnant, elle est devenue en [[1951]] la [[première femme]] à être proposée comme candidate à la vice-présidence de l'Argentine, bien que sa candidature ait été retirée pour des raisons de santé sous la pression des militaires. 
 
 Bien qu'elle ne soit jamais officiellement investie de ce titre, le peuple l'a surnommée "Evita", et elle a été sanctifiée par beaucoup, ses souvenirs restant vénérés des décennies après sa mort à l'âge de 33 ans.
 

@@ -41,6 +41,6 @@ Quelle œuvre musicale a été écrite pendant la [[Guerre d'Algérie]] et est d
 
 Bien que souvent attribuée à tort à [[Félix Leclerc]] en raison de son style distinctif, c'est [[Gilles Vigneault]] qui la popularise réellement en l'intégrant à ses répertoires au fil des décennies. 
 
-Fait surprenant : lors de l'[[Expo 67]] à Montréal, cet hymne est interprété simultanément par une chorale de 2 000 personnes, établissant un record pour le plus grand nombre de choristes ayant chanté cette chanson en même temps. 
+Fait surprenant : lors de l'[[Expo 67]] à [[Montréal]], cet hymne est interprété simultanément par une chorale de 2 000 personnes, établissant un record pour le plus grand nombre de choristes ayant chanté cette chanson en même temps. 
 
 Bien que la version originale ait été écrite en français, elle a été traduite en plusieurs langues, illustrant ainsi son impact à travers le monde.

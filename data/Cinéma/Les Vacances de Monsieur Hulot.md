@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Quel film de [[Jacques Tati]], sorti en 1953, se déroule dans une station balnéaire ?
 
-Quel film de Jacques Tati a été tourné à Saint-Marc-sur-Mer en 1951 et 1952 ?
+Quel film de Jacques Tati a été tourné à [[Saint-Marc]]-sur-Mer en 1951 et 1952 ?
 
 ###### Description
 

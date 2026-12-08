@@ -36,7 +36,7 @@ Quel film italien de 1997 a reçu en 1999 l'Oscar du meilleur film en langue ét
 
 ###### Description
 
-[[La Vie est belle]] est un film italo-français réalisé par [[Roberto Benigni]] en 1997, qui raconte l'histoire touchante d'un père juif utilisant l'humour pour protéger son fils des horreurs d'un camp de concentration pendant la Seconde Guerre mondiale. 
+[[La Vie est belle]] est un film italo-français réalisé par [[Roberto Benigni]] en 1997, qui raconte l'histoire touchante d'un père juif utilisant l'humour pour protéger son fils des horreurs d'un camp de concentration pendant la [[Seconde Guerre mondiale]]. 
 
 Ce film a remporté trois [[Oscars]] en 1999, dont celui du Meilleur acteur pour [[Roberto Benigni]], qui est devenu le premier acteur non anglophone à remporter ce prix. 
 

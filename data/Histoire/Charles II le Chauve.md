@@ -37,8 +37,8 @@ Quel monarque a régné sur l'[[Aquitaine]] avant de devenir roi des [[Francs oc
 
 [[Charles II le Chauve]] était un roi de Francie occidentale, ayant régné de [[843]] à [[877]], et un empereur d'Occident couronné en [[875]]. 
 
-Fils de [[Louis le Pieux]] et petit-fils de [[Charlemagne]], il est surtout connu pour avoir participé au Traité de Verdun en [[843]], qui a divisé l'Empire carolingien en trois royaumes distincts. 
+Fils de [[Louis le Pieux]] et petit-fils de [[Charlemagne]], il est surtout connu pour avoir participé au [[Traité de Verdun]] en [[843]], qui a divisé l'Empire carolingien en trois royaumes distincts. 
 
 Fait étonnant, contrairement à ce que son surnom pourrait laisser supposer, [[Charles II le Chauve]] n'était pas chauve mais aurait, selon certaines sources, choisi ce surnom pour montrer son humilité. 
 
-De plus, il a été le premier souverain à introduire le serment de fidélité obligatoire, nommé "serment de Strasbourg", une innovation politique majeure de l'époque.
+De plus, il a été le premier souverain à introduire le serment de fidélité obligatoire, nommé "serment de [[Strasbourg]]", une innovation politique majeure de l'époque.

@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Dans quel département se trouve Le Puy-en-Velay, départ de la Via Podiensis vers Saint-Jacques-de-Compostelle ?
+Dans quel département se trouve Le [[Puy-en-Velay]], départ de la Via Podiensis vers Saint-Jacques-de-Compostelle ?
 
 Dans quel département se trouve la source de la [[Loire]], le plus long fleuve de France, qui prend naissance au [[Mont Gerbier-de-Jonc]] ?
 

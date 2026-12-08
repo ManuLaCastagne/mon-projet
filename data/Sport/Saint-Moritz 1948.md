@@ -27,11 +27,11 @@ culture_g_justification: "Jeux d’hiver historiques par leur retour après la g
 
 ###### Questions
 
-Quelle a été la première édition des Jeux olympiques d'hiver à être diffusée à la télévision, bien que de manière limitée, en Suisse et en Allemagne ?
+Quelle a été la première édition des [[Jeux olympiques d'hiver]] à être diffusée à la télévision, bien que de manière limitée, en Suisse et en Allemagne ?
 
 Quel événement multisport a marqué le retour de [[la Suisse]] sur le devant de la scène olympique, notamment avec l'ouverture d'un nouveau tremplin de saut à ski ?
 
-Lorsqu'elle a accueilli les Jeux olympiques d'hiver en 1948, quelle ville a vu [[Gretchen Fraser]] devenir la première Américaine à remporter une médaille d'or en ski alpin ?
+Lorsqu'elle a accueilli les [[Jeux olympiques d'hiver]] en 1948, quelle ville a vu [[Gretchen Fraser]] devenir la première Américaine à remporter une médaille d'or en ski alpin ?
 
 ###### Description
 

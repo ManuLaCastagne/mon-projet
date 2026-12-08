@@ -24,7 +24,7 @@ Quel mouvement politique, apparu en [[France]] dans les années 1950, a été fo
 
 Quel terme désigne un courant de pensée populiste et anti-élitiste, né dans le [[Lot]], qui a influencé la scène politique française avant de décliner après les élections de 1956?
 
-Comment appelle-t-on le phénomène politique qui a vu [[Jean-Marie Le Pen]] faire ses débuts comme député à l'Assemblée nationale française sous la bannière de l'[[Union de Défense des Commerçants et Artisans]]?
+Comment appelle-t-on le phénomène politique qui a vu [[Jean-Marie Le Pen]] faire ses débuts comme député à l'[[Assemblée Nationale|Assemblée nationale]] française sous la bannière de l'[[Union de Défense des Commerçants et Artisans]]?
 
 ###### Description
 

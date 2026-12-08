@@ -41,4 +41,4 @@ Son mandat, poursuivi jusqu'en [[2001]], a été marqué par une forte croissanc
 
 Un fait étonnant est que [[Bill Clinton]] est le plus jeune gouverneur de l'histoire de l'[[Arkansas]], ayant été élu pour la première fois à seulement 32 ans, en [[1978]].
 
-Passionné de musique, il est également connu pour ses compétences en saxophone, un talent qu'il a démontré lors de l'émission "The Arsenio Hall Show" en [[1992]].
+Passionné de musique, il est également connu pour ses compétences en saxophone, un talent qu'il a démontré lors de l'émission "The [[Arsenio Hall]] Show" en [[1992]].

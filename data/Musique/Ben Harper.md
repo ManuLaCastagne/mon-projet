@@ -29,7 +29,7 @@ culture_g_justification: "Musicien reconnu pour ses fusions de genres et quelque
 
 ###### Questions
 
-Quel artiste a remporté le Grammy Award du meilleur album de blues contemporain en 2005 pour son album "[[There Will Be a Light]]", en collaboration avec [[The Blind Boys of Alabama]] ?
+Quel artiste a remporté le [[Grammy Award]] du meilleur album de blues contemporain en 2005 pour son album "[[There Will Be a Light]]", en collaboration avec [[The Blind Boys of Alabama]] ?
 
 Quel musicien a débuté avec son premier album intitulé "[[Welcome to the Cruel World]]" en 1994, un ouvrage qui a propulsé sa carrière dans le monde entier ?
 

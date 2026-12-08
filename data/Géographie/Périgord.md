@@ -29,7 +29,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Dans quelle province historique, terre de truffes noires, le château de [[Beynac]] domine-t-il la vallée de la Dordogne ?
+Dans quelle province historique, terre de truffes noires, le château de [[Beynac]] domine-t-il la vallée de la [[Dordogne]] ?
 
 Dans quelle province historique la grotte ornée de [[Lascaux]] a-t-elle été découverte en septembre [[1940]] ?
 

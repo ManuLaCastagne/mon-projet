@@ -38,7 +38,7 @@ Quelle actrice chante les tubes d'[[ABBA]] dans la comédie musicale [[Mamma Mia
 
 ###### Description
 
-[[Meryl Streep]], souvent considérée comme l'une des plus grandes actrices de tous les temps, a débuté sa carrière cinématographique en 1977 avec le film "Julia". Elle a remporté son premier Oscar en 1980 pour son rôle dans [[Kramer contre Kramer]] aux côtés de [[Dustin Hoffman]]. En 1985, elle a joué dans le film emblématique "Out of Africa", qui lui a valu une reconnaissance internationale aux côtés de [[Robert Redford]]. En 2012, elle a décroché son troisième Oscar pour son interprétation de [[Margaret Thatcher]] dans "The Iron Lady".
+[[Meryl Streep]], souvent considérée comme l'une des plus grandes actrices de tous les temps, a débuté sa carrière cinématographique en 1977 avec le film "Julia". Elle a remporté son premier Oscar en 1980 pour son rôle dans [[Kramer contre Kramer]] aux côtés de [[Dustin Hoffman]]. En 1985, elle a joué dans le film emblématique "[[Out of Africa]]", qui lui a valu une reconnaissance internationale aux côtés de [[Robert Redford]]. En 2012, elle a décroché son troisième Oscar pour son interprétation de [[Margaret Thatcher]] dans "The Iron Lady".
 
 ###### Archives questions
 

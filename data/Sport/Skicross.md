@@ -36,7 +36,7 @@ Quelle discipline du ski freestyle est entrée au programme olympique aux Jeux d
 
 Le [[skicross]] est une discipline passionnante du ski alpin, introduite pour la première fois comme sport officiel aux [[Jeux Olympiques d'hiver]] de [[Vancouver]] en [[2010]]. 
 
-Cette discipline est née dans les années 1990 à [[Altenmarkt]], une ville situadae dans la région de Salzbourg en [[Autriche]], connue pour ses paysages alpins remarquables. 
+Cette discipline est née dans les années 1990 à [[Altenmarkt]], une ville situadae dans la région de [[Salzbourg]] en [[Autriche]], connue pour ses paysages alpins remarquables. 
 
 Un fait étonnant peu connu est que le [[skicross]] ne consiste pas seulement à dévaler une piste à grande vitesse, mais comporte également une série de sauts, de bosses et de virages serrés, influencés par le motocross. 
 

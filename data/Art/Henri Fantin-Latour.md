@@ -42,6 +42,6 @@ Qui est l'artiste ayant réalisé le tableau « [[Hommage à Delacroix]] » en 1
 
 Il a été fortement influencé par ses amitiés avec des artistes majeurs tels que [[Edouard Manet]] et [[Edgar Degas]], qui ont encouragé son art novateur à une époque où le mouvement impressionniste prenait de l'ampleur. 
 
-Fait étonnant, [[Henri Fantin-Latour]] est également connu pour avoir refusé à plusieurs reprises la Légion d'honneur, un acte inhabituel pour un artiste de son calibre, traduisant son désir de rester loin des honneurs officiels. 
+Fait étonnant, [[Henri Fantin-Latour]] est également connu pour avoir refusé à plusieurs reprises la [[Légion d'honneur]], un acte inhabituel pour un artiste de son calibre, traduisant son désir de rester loin des honneurs officiels. 
 
 Décédé en 1904, il laisse derrière lui un riche héritage artistique souvent célébré dans d'importantes expositions et rétrospectives, conservé par des institutions prestigieuses telles que le [[Musée d'Orsay]] à [[Paris]].

@@ -39,7 +39,7 @@ Qui est l'auteur du roman satirique [[Solar]], publié en 2010, et considéré p
 
 [[Ian McEwan]], éminent écrivain britannique, est né le 21 juin 1948 à [[Aldershot]], en Angleterre. 
 
-En 1998, il remporte le [[Booker Prize]] pour son roman "Amsterdam", consolidant sa réputation comme l'une des plumes les plus acérées de sa génération. 
+En 1998, il remporte le [[Booker Prize]] pour son roman "[[Amsterdam]]", consolidant sa réputation comme l'une des plumes les plus acérées de sa génération. 
 
 Un fait surprenant à son sujet est qu'il est surnommé "Ian Macabre" en raison de ses débuts littéraires et de leurs thèmes souvent sombres et inquiétants. 
 

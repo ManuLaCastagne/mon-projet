@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle île parisienne, berceau de la ville, abrite la cathédrale Notre-Dame et la Sainte-Chapelle ?
+Quelle île parisienne, berceau de la ville, abrite la cathédrale Notre-Dame et la [[Sainte-Chapelle]] ?
 
 Quelle île parisienne l'évêque Gozlin défend-il en 885 contre les Vikings de Sigfried ?
 

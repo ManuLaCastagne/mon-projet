@@ -33,7 +33,7 @@ revue_claude: 2026-12-01
 
 Quel artiste italien, né à [[Turin]] en 1957, a relancé l'art scénique du [[transformisme]] ?
 
-Quel transformiste a reçu le Molière 2000 du meilleur one-man-show pour « L'Homme aux mille visages » ?
+Quel transformiste a reçu le [[Molière]] 2000 du meilleur one-man-show pour « L'Homme aux mille visages » ?
 
 ###### Description
 

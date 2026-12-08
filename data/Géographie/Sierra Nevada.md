@@ -34,7 +34,7 @@ revue_claude: 2026-12-03
 ![[Carte_Sierra Nevada.png]]
 ###### Questions
 
-Dans quelle chaîne de Californie se trouve le [[Mont Whitney]], plus haut sommet des États-Unis hors Alaska ?
+Dans quelle chaîne de Californie se trouve le [[Mont Whitney]], plus haut sommet des États-Unis hors [[Alaska]] ?
 
 Quel massif montagneux est connu pour son parc national, [[Yosemite]], qui a été officiellement protégé en 1890 et qui accueille des millions de visiteurs chaque année ?
 

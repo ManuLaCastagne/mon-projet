@@ -32,7 +32,7 @@ Quel acteur joue le condamné à mort Matthew Poncelet face à [[Susan Sarandon]
 
 Quel acteur reçoit en 2012 le Peace Summit Award des lauréats du prix Nobel de la paix pour son action en [[Haïti]] après le séisme ?
 
-En 2007, à quel acteur américain doit-on le film "Into the wild" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en Alaska d'après l'histoire de [[Christopher McCandless]] ?
+En 2007, à quel acteur américain doit-on le film "[[Into the Wild|Into the wild]]" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en [[Alaska]] d'après l'histoire de [[Christopher McCandless]] ?
 
 ###### Description
 

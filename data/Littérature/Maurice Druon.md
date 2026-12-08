@@ -25,7 +25,7 @@ culture_g_justification: "Auteur des Rois maudits et du Chant des Partisans, uti
 
 ###### Questions
 
-Quel écrivain français, co-auteur des paroles de l'hymne de la [[Résistance française]] "Le Chant des Partisans" avec son oncle [[Joseph Kessel]], est né en [[1918]] ?
+Quel écrivain français, co-auteur des paroles de l'hymne de la [[Résistance française]] "Le [[Chant des partisans|Chant des Partisans]]" avec son oncle [[Joseph Kessel]], est né en [[1918]] ?
 
 Quel célèbre auteur, connu pour sa saga historique "Les Rois maudits", a également été élu à l'[[Académie française]] en [[1966]] ?
 
@@ -37,6 +37,6 @@ Qui a servi en tant que ministre de la Culture sous le gouvernement de [[Georges
 
 Célèbre pour sa série de romans historiques "Les Rois maudits", publiée entre 1955 et 1977, [[Maurice Druon]] a su captiver ses lecteurs par son habileté à mêler histoires réelles et intrigues complexes. 
 
-Peu de gens savent qu'il fut nommé Secrétaire perpétuel de l'Académie française en 1985, une distinction rarement accordée à quelqu'un d'aussi jeune dans cette prestigieuse institution. 
+Peu de gens savent qu'il fut nommé Secrétaire perpétuel de l'[[Académie française]] en 1985, une distinction rarement accordée à quelqu'un d'aussi jeune dans cette prestigieuse institution. 
 
-Il était également l'un des co-auteurs des paroles de "Le Chant des Partisans", l'hymne de la Résistance française pendant la Seconde Guerre mondiale, un fait moins souvent mis en avant dans les discussions sur son œuvre littéraire.
+Il était également l'un des co-auteurs des paroles de "Le [[Chant des partisans|Chant des Partisans]]", l'hymne de la Résistance française pendant la [[Seconde Guerre mondiale]], un fait moins souvent mis en avant dans les discussions sur son œuvre littéraire.

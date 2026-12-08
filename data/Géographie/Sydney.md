@@ -45,7 +45,7 @@ Bien que [[Sydney]] ne soit pas la capitale de l'[[Australie]], elle est fréque
 
 Un fait étonnant : [[Sydney]] abrite le pont [[Harbour Bridge]], qui permet aux visiteurs aventuriers de grimper jusqu'au sommet, offrant une vue panoramique à 134 mètres au-dessus de l'eau. 
 
-En 2000, [[Sydney]] a accueilli les [[Jeux olympiques d'été]], qui ont été décrits par le président du Comité olympique international de l'époque, [[Juan Antonio Samaranch]], comme étant "les meilleurs Jeux olympiques jamais organisés".
+En 2000, [[Sydney]] a accueilli les [[Jeux olympiques d'été]], qui ont été décrits par le président du Comité olympique international de l'époque, [[Juan Antonio Samaranch]], comme étant "les meilleurs [[Jeux Olympiques|Jeux olympiques]] jamais organisés".
 
 ###### Archives questions
 

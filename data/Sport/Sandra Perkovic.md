@@ -39,7 +39,7 @@ Quelle athlète croate a été championne olympique du lancer du disque à [[Lon
 
 [[Sandra Perkovic]] est une athlète croate spécialisée dans le lancer du disque, reconnue pour sa domination dans cette discipline à l'échelle mondiale. Elle a remporté sa première médaille d'or aux [[Jeux Olympiques]] de [[Londres]] en 2012, puis a réussi l'exploit de conserver son titre quatre ans plus tard lors des [[Jeux Olympiques]] de [[Rio de Janeiro]] en 2016.
 
-Un fait étonnant est qu'elle a été la première femme à remporter cinq titres consécutifs de championne d'Europe de lancer du disque de 2010 à 2018, un record inégalé à ce jour dans l'histoire de l'athlétisme européen.
+Un fait étonnant est qu'elle a été la [[première femme]] à remporter cinq titres consécutifs de championne d'Europe de lancer du disque de 2010 à 2018, un record inégalé à ce jour dans l'histoire de l'athlétisme européen.
 
 Dans son entourage personnel et professionnel, elle a souvent été associée à son entraîneur de longue date, [[Edis Elkasevic]], qui a joué un rôle crucial dans le développement de sa carrière et de ses performances exceptionnelles.
 

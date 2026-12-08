@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 En 1980, dans le film "[[Le Chef d'orchestre]]", quel cinéaste polonais met en scène un musicien qui retourne dans la patrie d'où il s'est...
 
-Quel cinéaste polonais réalise « L'Homme de marbre » (1977) puis sa suite, « [[L'Homme de fer]] », Palme d'or 1981 ?
+Quel cinéaste polonais réalise « L'Homme de marbre » (1977) puis sa suite, « [[L'Homme de fer]] », [[Palme d'or]] 1981 ?
 
 Quel réalisateur polonais reçoit un Oscar d'honneur en 2000 pour l'ensemble de sa carrière ?
 
@@ -42,11 +42,11 @@ Quel cinéaste polonais, formé à l'École nationale de cinéma de Łódź, tou
 
 [[Andrzej Wajda]] est un cinéaste polonais renommé, né en 1926 et décédé en 2016, reconnu pour ses œuvres qui explorent l'histoire et la société polonaise. 
 
-Il a remporté la Palme d'Or au Festival de Cannes en 1981 pour son film [[L'Homme de fer (film)]], qui revient sur la lutte ouvrière en Pologne. 
+Il a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 1981 pour son film [[L'Homme de fer (film)]], qui revient sur la lutte ouvrière en Pologne. 
 
 En 2000, l'[[Académie des Oscars]] lui a décerné un Oscar d'honneur pour l'ensemble de sa carrière, soulignant son impact durable sur le cinéma mondial. 
 
-Parmi ses films les plus notables, on trouve également [[Cendres et diamant]] sorti en 1958, considéré comme un chef-d'œuvre du cinéma polonais et un film emblématique de la période post-Seconde Guerre mondiale.
+Parmi ses films les plus notables, on trouve également [[Cendres et diamant]] sorti en 1958, considéré comme un chef-d'œuvre du cinéma polonais et un film emblématique de la période post-[[Seconde Guerre mondiale]].
 
 ###### Archives questions
 

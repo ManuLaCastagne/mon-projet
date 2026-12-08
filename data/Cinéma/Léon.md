@@ -29,7 +29,7 @@ culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à
 
 ###### Questions
 
-En 1994, dans quel film de Luc Besson un tueur à gages, incarné par Jean Reno...
+En 1994, dans quel film de [[Luc Besson]] un tueur à gages, incarné par Jean Reno...
 
 ###### Description
 

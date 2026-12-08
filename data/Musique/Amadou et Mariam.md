@@ -38,10 +38,10 @@ Quel couple de musiciens aveugles de [[Bamako]] s'est produit lors de la cérém
 
 ###### Description
 
-[[Amadou et Mariam]], duo de musiciens maliens, se sont rencontrés pour la première fois en 1975 à l'Institut des Jeunes Aveugles de Bamako, une école qui a joué un rôle crucial dans leur parcours artistique.  
+[[Amadou et Mariam]], duo de musiciens maliens, se sont rencontrés pour la première fois en 1975 à l'Institut des Jeunes Aveugles de [[Bamako]], une école qui a joué un rôle crucial dans leur parcours artistique.  
   
 Ils ont acquis une renommée internationale avec l'album [[Dimanche à Bamako]], produit par [[Manu Chao]], sorti en 2004, qui a reçu une Victoire de la Musique en 2005.  
 
 Peu de gens savent que [[Amadou et Mariam]] ont été invités à se produire lors de la cérémonie d'ouverture de la Coupe du Monde de la FIFA 2006 en Allemagne, partageant ainsi la scène avec des artistes de renommée mondiale comme [[Shakira]].  
 
-En dehors de leur carrière musicale, [[Mariam Doumbia]] et [[Amadou Bagayoko]] se sont consacrés à des causes humanitaires, notamment en tant qu'ambassadeurs pour le Programme alimentaire mondial depuis 2014.
+En dehors de leur carrière musicale, [[Mariam Doumbia]] et [[Amadou Bagayoko]] se sont consacrés à des causes humanitaires, notamment en tant qu'ambassadeurs pour le [[Programme alimentaire mondial]] depuis 2014.

@@ -37,6 +37,6 @@ Quel religieux sud-africain, connu pour son engagement en faveur des droits de l
 
 Il est mieux connu pour son opposition à l'apartheid, mais un fait moins connu est qu'il a reçu le prix Nobel de la paix en 1984, devenant ainsi le premier Sud-Africain noir à recevoir ce prestigieux prix. 
 
-Tutu a également servi comme Archevêque de [[Cape Town]], et il a été le premier africain noir à occuper ce poste dans l'Église anglicane d'Afrique du Sud en 1986. 
+Tutu a également servi comme Archevêque de [[Cape Town]], et il a été le [[premier Africain|premier africain]] noir à occuper ce poste dans l'Église anglicane d'Afrique du Sud en 1986. 
 
 En plus de ses réalisations ecclésiastiques, [[Desmond Tutu]] détient le record d'être une des rares personnalités à présider avec succès la [[Commission Vérité et Réconciliation]] dans son pays, qui a été créée en 1995 pour faciliter la transition vers une démocratie post-apartheid.

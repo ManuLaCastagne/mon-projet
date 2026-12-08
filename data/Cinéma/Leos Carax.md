@@ -34,11 +34,11 @@ Quel réalisateur français signe en 1984 son premier long métrage, « [[Boy Me
 
 Quel cinéaste a formé son pseudonyme à partir de l'anagramme de ses prénoms, Alex et Oscar ?
 
-Quel réalisateur reçoit le prix de la mise en scène au Festival de Cannes 2021 pour « [[Annette]] » ?
+Quel réalisateur reçoit le prix de la mise en scène au [[Festival de Cannes]] 2021 pour « [[Annette]] » ?
 
 ###### Description
 
-[[Leos Carax]] est un réalisateur français reconnu pour son style visuel distinctif et poétique, né en 1960. Il a attiré l'attention du public avec son deuxième long-métrage, [[Mauvais Sang]], sorti en 1986, qui mettait en vedette [[Denis Lavant]], un acteur souvent associé à son œuvre. En 1991, Carax a renforcé sa réputation avec [[Les Amants du Pont-Neuf]], un film marquant pour ses scènes audacieuses tournées sur un pont reconstitué à coût exorbitant. En 2012, [[Holy Motors]] a été acclamé pour sa narration novatrice et a participé à la sélection officielle du Festival de Cannes, confirmant Carax comme un pionnier du cinéma moderne.
+[[Leos Carax]] est un réalisateur français reconnu pour son style visuel distinctif et poétique, né en 1960. Il a attiré l'attention du public avec son deuxième long-métrage, [[Mauvais Sang]], sorti en 1986, qui mettait en vedette [[Denis Lavant]], un acteur souvent associé à son œuvre. En 1991, Carax a renforcé sa réputation avec [[Les Amants du Pont-Neuf]], un film marquant pour ses scènes audacieuses tournées sur un pont reconstitué à coût exorbitant. En 2012, [[Holy Motors]] a été acclamé pour sa narration novatrice et a participé à la sélection officielle du [[Festival de Cannes]], confirmant Carax comme un pionnier du cinéma moderne.
 
 ###### Archives questions
 

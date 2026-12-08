@@ -33,13 +33,13 @@ revue_claude: 2026-12-04
 
 Dans quelle série littéraire, écrite par [[Émile Zola]] entre 1871 et 1893, retrouve-t-on une enquête sociale de la société du [[Second Empire français]] à travers vingt romans interconnectés ? <!-- score: 6 -->
 
-Quel cycle romanesque porte le sous-titre « Histoire naturelle et sociale d'une famille sous le Second Empire » ?
+Quel cycle romanesque porte le sous-titre « Histoire naturelle et sociale d'une famille sous le [[Second Empire]] » ?
 
 Comment s'appelle la saga littéraire, incluant des romans comme [[Germinal]] publié en 1885 et [[Nana]] en 1880, qui analyse la fresque sociale de l'époque à travers la descendance de deux familles ?
 
 ###### Description
 
-[[Les Rougon-Macquart]] est une série de vingt romans écrits par [[Émile Zola]], publiés entre 1871 et 1893, qui dépeignent l'histoire de deux branches familiales pendant le Second Empire en France. 
+[[Les Rougon-Macquart]] est une série de vingt romans écrits par [[Émile Zola]], publiés entre 1871 et 1893, qui dépeignent l'histoire de deux branches familiales pendant le [[Second Empire]] en France. 
 
 La saga commence avec le livre "La Fortune des [[Rougon]]" et se termine par "Le Docteur Pascal", offrant une synthèse des différents thèmes abordés dans l'œuvre. 
 

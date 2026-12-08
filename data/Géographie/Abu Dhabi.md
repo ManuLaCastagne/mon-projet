@@ -32,7 +32,7 @@ Quel est le lieu de la première ouverture du Louvre hors de France en 2017? <!-
 
 Dans quelle ville est située la tour la plus inclinée du monde achevée en 2010, plus que la tour de [[Pise]] ?
 
-J'ai accueilli en 2006 un site de l'université Paris-Sorbonne et en 2017 une antenne du musée du Louvre.
+J'ai accueilli en 2006 un site de l'université Paris-[[Sorbonne]] et en 2017 une antenne du musée du Louvre.
 
 ###### Description
 

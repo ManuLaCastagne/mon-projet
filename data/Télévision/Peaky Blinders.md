@@ -37,7 +37,7 @@ Dans quelle série, diffusée pour la première fois en [[2013]] sur [[BBC Two]]
 
 [[Peaky Blinders]] est une série télévisée britannique créée par [[Steven Knight]], qui a été diffusée pour la première fois en [[2013]]. 
 
-Elle est centrée sur la famille [[Shelby]], un clan de gangsters opérant à [[Birmingham]] au lendemain de la Première Guerre mondiale, et met en vedette [[Cillian Murphy]] dans le rôle principal de [[Thomas Shelby]]. 
+Elle est centrée sur la famille [[Shelby]], un clan de gangsters opérant à [[Birmingham]] au lendemain de la [[Première Guerre mondiale]], et met en vedette [[Cillian Murphy]] dans le rôle principal de [[Thomas Shelby]]. 
 
 Fait étonnant : Lors de sa cinquième saison, diffusée en [[2019]], le premier épisode a attiré un impressionnant nombre de téléspectateurs record pour une première diffusion sur la [[BBC One]] depuis sa création, avec 6,2 millions de spectateurs.
 

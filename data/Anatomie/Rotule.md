@@ -5,5 +5,5 @@ culture_g_justification: "Os très familier et parfois demandé, mais limité à
 
 ###### Questions 
 
-Quel os de la partie antérieure du genou, également appelé patella...
+Quel [[os]] de la partie antérieure du genou, également appelé patella...
 

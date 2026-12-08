@@ -32,7 +32,7 @@ revue_claude: 2026-11-23
 
 Quelle actrice fraco-allemande est à l'affiche de "[[La Fille inconnue]]" des [[frères Dardenne]] et de "[[120 battements par minute]]" ?
 
-Qui jouait en 2019 le rôle d'Héloïse dans "Portrait de la jeune fille en feu" de [[Céline Sciamma]] ?
+Qui jouait en 2019 le rôle d'Héloïse dans "[[Portrait de la jeune fille en feu]]" de [[Céline Sciamma]] ?
 
 Quelle actrice a reçu le [[César de la meilleure actrice dans un second rôle]] pour [[Suzanne]] en 2014, puis le [[César de la meilleure actrice]] pour [[Les Combattants]] en 2015 ?
 

@@ -46,7 +46,7 @@ Elle a été fondée en 1595, ce qui en fait une ville riche en histoire et en p
 
 Les amateurs de vin connaissent [[Bandol]] pour ses vins AOC, notamment ses rouges puissants et ses rosés réputés ; en effet, le premier vin AOC de [[Bandol]] a été reconnu en 1941. 
 
-Fait étonnant : [[Bandol]] a abrité le tout premier casino permanent de la Côte d'Azur, ouvert en 1934, un attrait qui a contribué à sa réputation de destination touristique prestigieuse.
+Fait étonnant : [[Bandol]] a abrité le tout premier casino permanent de la [[Côte d'Azur]], ouvert en 1934, un attrait qui a contribué à sa réputation de destination touristique prestigieuse.
 
 ###### Archives questions
 

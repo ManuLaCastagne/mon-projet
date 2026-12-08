@@ -40,7 +40,7 @@ Il est connu pour avoir reçu des stigmates, des marques sur son corps correspon
 
 Un fait étonnant est que [[Padre Pio]] aurait possédé le don de bilocation, c'est-à-dire la capacité d'être présent à deux endroits en même temps, un phénomène rarissime qui a alimenté les récits miraculeux autour de sa vie.
 
-En 2002, il a été canonisé par le [[Pape Jean-Paul II]], devenant ainsi [[Saint Padre Pio]], reconnu pour sa dévotion et ses contributions spirituelles à l'Église catholique.
+En 2002, il a été canonisé par le [[Pape Jean-Paul II]], devenant ainsi [[Saint Padre Pio]], reconnu pour sa dévotion et ses contributions spirituelles à l'[[Église catholique]].
 
 ###### Archives questions
 

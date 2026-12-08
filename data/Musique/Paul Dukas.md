@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 Quel compositeur français a écrit le poème symphonique « [[L'Apprenti sorcier]] » ?
 
-Quel compositeur est l'auteur de l'opéra « Ariane et Barbe-Bleue » et du ballet « La Péri » ?
+Quel compositeur est l'auteur de l'opéra « Ariane et [[Barbe-Bleue]] » et du ballet « La Péri » ?
 
 Quel compositeur perfectionniste, né à Paris en 1865, a enseigné la composition au Conservatoire de Paris à la fin de sa vie ?
 
@@ -36,4 +36,4 @@ Quel compositeur perfectionniste, né à Paris en 1865, a enseigné la compositi
 
 [[Paul Dukas]] (1865-1935), né et mort à Paris, est un compositeur français. Perfectionniste et exigeant, il abandonne nombre de ses projets et ne publie qu'une poignée d'œuvres.
 
-Son poème symphonique « [[L'Apprenti sorcier]] » éclipse parfois ses autres œuvres : l'opéra « Ariane et Barbe-Bleue », une symphonie, une sonate pour piano et le ballet « La Péri ». Critique musical, il devient à la fin de sa vie professeur de composition au Conservatoire de Paris et à l'École normale de musique.
+Son poème symphonique « [[L'Apprenti sorcier]] » éclipse parfois ses autres œuvres : l'opéra « Ariane et [[Barbe-Bleue]] », une symphonie, une sonate pour piano et le ballet « La Péri ». Critique musical, il devient à la fin de sa vie professeur de composition au Conservatoire de Paris et à l'École normale de musique.

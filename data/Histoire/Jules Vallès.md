@@ -26,7 +26,7 @@ culture_g_justification: "Jules Vallès permet de relier littérature, journalis
 
 ###### Questions
 
-Quel écrivain et journaliste français né au [[Puy-en-Velay ]]en 1832 a été nommé membre de la Commune de Paris qu'il défendit dans le journal révolutionnaire "Le Cri du peuple" en 1871 ?
+Quel écrivain et journaliste français né au [[Puy-en-Velay ]]en 1832 a été nommé membre de la [[Commune de Paris]] qu'il défendit dans le journal révolutionnaire "Le Cri du peuple" en 1871 ?
 
 Quel acteur clé de la [[Commune de Paris]] a écrit « L'Enfant », un roman autobiographique publié en [[1879]] qui évoque son enfance difficile sous le [[Second Empire]] ?
 
@@ -40,4 +40,4 @@ Il est célèbre pour sa trilogie autobiographique [[L'Enfant, Le Bachelier et L
 
 Fait étonnant, [[Jules Vallès]] a fondé le journal révolutionnaire "[[Le Cri du Peuple]]" en 1871, où il publia des articles défendant les idées de la Commune, défiant ouvertement le gouvernement en place. 
 
-Condamné par contumace à la déportation en Nouvelle-Calédonie, il réussit à s'exiler à [[Londres]] avant de revenir en France en 1880 grâce à une amnistie générale.
+Condamné par contumace à la déportation en [[Nouvelle-Calédonie]], il réussit à s'exiler à [[Londres]] avant de revenir en France en 1880 grâce à une amnistie générale.

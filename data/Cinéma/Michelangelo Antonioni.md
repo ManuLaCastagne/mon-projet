@@ -30,7 +30,7 @@ culture_g_justification: "Réalisateur central du cinéma moderne italien, ouvra
 
 ###### Questions
 
-Quel réalisateur italien a remporté le [[Grand Prix du Jury]] au Festival de Cannes en 1967 pour son film [[Blow-Up]] qui explore la frontière entre réalité et illusion ? 
+Quel réalisateur italien a remporté le [[Grand Prix du Jury]] au [[Festival de Cannes]] en 1967 pour son film [[Blow-Up]] qui explore la frontière entre réalité et illusion ? 
 
 Quel réalisateur a collaboré avec [[Pink Floyd]], [[The Doors]] et [[The Grateful Dead]] pour la bande originale de son film expérimental [[Zabriskie Point]], sorti en 1970 ?
 
@@ -38,7 +38,7 @@ Quel cinéaste a marqué l'histoire de la télévision en réalisant le film doc
 
 ###### Description
 
-[[Michelangelo Antonioni]] est un réalisateur italien emblématique, né le 29 septembre 1912 à [[Ferrare]]. Il est surtout reconnu pour sa contribution au cinéma moderne, notamment avec ses chefs-d'œuvre tels que [[L'Avventura]] (1960), qui a reçu le Prix du Jury au Festival de Cannes en 1960. 
+[[Michelangelo Antonioni]] est un réalisateur italien emblématique, né le 29 septembre 1912 à [[Ferrare]]. Il est surtout reconnu pour sa contribution au cinéma moderne, notamment avec ses chefs-d'œuvre tels que [[L'Avventura]] (1960), qui a reçu le Prix du Jury au [[Festival de Cannes]] en 1960. 
 
 En 1966, il a marqué l'histoire du cinéma avec [[Blow-Up]], une exploration saisissante de la perception et de la réalité, qui a remporté la [[Palme d'or]] au Festival de Cannes la même année. 
 

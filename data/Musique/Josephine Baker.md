@@ -34,7 +34,7 @@ Quelle artiste tient le rôle-titre du film « [[Zouzou]] », sorti en 1934 aux 
 
 Quelle artiste prit la parole en uniforme de la France libre lors de la [[Marche sur Washington]] en 1963 ?
 
-Quelle artiste est entrée au [[Panthéon]] le 30 novembre 2021, première femme noire à y être honorée ?
+Quelle artiste est entrée au [[Panthéon]] le 30 novembre 2021, [[première femme]] noire à y être honorée ?
 
 ###### Description
 
@@ -44,7 +44,7 @@ Née en 1906 à St. Louis, [[Missouri (état)]], elle est devenue une icône à 
 
 En 1937, elle a acquis la nationalité française, embrassant pleinement la culture de son pays d'adoption. 
 
-Fait étonnant : en 1961, [[Joséphine Baker]] est devenue la première femme américaine à recevoir la Croix de la Légion d'honneur pour ses efforts dans la Résistance française durant la [[Seconde Guerre mondiale]].
+Fait étonnant : en 1961, [[Joséphine Baker]] est devenue la [[première femme]] américaine à recevoir la Croix de la [[Légion d'honneur]] pour ses efforts dans la Résistance française durant la [[Seconde Guerre mondiale]].
 
 ###### Archives questions
 

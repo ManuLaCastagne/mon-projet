@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Chili.png]]
 ###### Questions
 
-Quel pays d'Amérique du Sud a pour capitale Santiago, fondée en 1541 par Pedro de Valdivia ?
+Quel pays d'Amérique du Sud a pour capitale [[Santiago]], fondée en 1541 par Pedro de Valdivia ?
 
 Quel pays possède l'île de Pâques, située à 3 000 km de ses côtes dans le Pacifique, depuis 1888 ?
 

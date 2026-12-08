@@ -31,7 +31,7 @@ revue_claude: 2026-12-06
 
 Quel prisonnier au visage dissimulé, arrivé à la [[Bastille]] en 1698 avec le gouverneur Saint-Mars, y mourut en 1703 sans que son identité soit connue ?
 
-Quel prisonnier d'État [[Voltaire]] a-t-il rendu célèbre en 1751 dans « Le Siècle de Louis XIV » ?
+Quel prisonnier d'État [[Voltaire]] a-t-il rendu célèbre en 1751 dans « Le Siècle de [[Louis XIV]] » ?
 
 ###### Description
 

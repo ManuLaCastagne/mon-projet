@@ -31,7 +31,7 @@ revue_claude: 2026-11-25
 
 Sur quelle île des [[îles Canaries]] s'étendent les dunes du parc naturel de [[Corralejo]] ?
 
-Quelle île des Canaries est la plus proche des côtes africaines, à une centaine de kilomètres du [[Maroc]] ?
+Quelle île des [[Canaries]] est la plus proche des côtes africaines, à une centaine de kilomètres du [[Maroc]] ?
 
 ###### Description
 

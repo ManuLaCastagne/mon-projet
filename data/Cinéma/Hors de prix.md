@@ -33,7 +33,7 @@ Quel film français de 2006 réalisé par [[Pierre Salvadori]] met en scène [[A
 
 Dans quelle comédie romantique se déroule une scène mémorable où le personnage principal joué par [[Gad Elmaleh]] prétend être millionnaire pour séduire [[Audrey Tautou]] ?
 
-Quel long-métrage, ayant pour cadre la Côte d'Azur et sorti en 2006, associe le luxe des hôtels cinq étoiles à une intrigue autour de l'identité et de la séduction ?
+Quel long-métrage, ayant pour cadre la [[Côte d'Azur]] et sorti en 2006, associe le luxe des hôtels cinq étoiles à une intrigue autour de l'identité et de la séduction ?
 
 ###### Description
 

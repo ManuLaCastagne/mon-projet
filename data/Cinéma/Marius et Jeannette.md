@@ -26,7 +26,7 @@ culture_g_justification: Film français reconnu mais relativement périphérique
 ---
 ###### Questions
 
-En 1997, dans quel film de Robert Guédiguian Ariane Ascaride partage-t-elle une petite cour avec ses voisins, qui sont également des amis dans le quartier de l'Estaque à [[Marseille]] ? <!-- score: 3 -->
+En 1997, dans quel film de [[Robert Guédiguian]] [[Ariane Ascaride]] partage-t-elle une petite cour avec ses voisins, qui sont également des amis dans le quartier de l'Estaque à [[Marseille]] ? <!-- score: 3 -->
 
 ###### Description
 

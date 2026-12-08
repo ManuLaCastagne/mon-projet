@@ -27,7 +27,7 @@ culture_g_justification: "Personnage très identifiable du Tour de France, grâc
 
 ###### Questions
 
-Quel cycliste français, bien connu pour son attitude médiatique, a été impliqué dans l'affaire de dopage de l'équipe [[Festina]] lors du Tour de France [[1998]] ?
+Quel cycliste français, bien connu pour son attitude médiatique, a été impliqué dans l'affaire de dopage de l'équipe [[Festina]] lors du [[Tour de France]] [[1998]] ?
 
 Quel coureur a porté à sept reprises le maillot à pois distinctif du meilleur grimpeur au [[Tour de France]], devenant une figure emblématique de cette compétition ?
 

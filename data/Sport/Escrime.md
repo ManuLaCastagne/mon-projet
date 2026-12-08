@@ -28,7 +28,7 @@ culture_g_justification: "Discipline olympique ancienne et structurée, l’escr
 
 ###### Questions
 
-Quel sport a été le premier à introduire la catégorie féminine aux Jeux olympiques modernes lors des jeux de [[Paris]] en [[1924]] ?
+Quel sport a été le premier à introduire la catégorie féminine aux [[Jeux Olympiques|Jeux olympiques]] modernes lors des jeux de [[Paris]] en [[1924]] ?
 
 Quel sport est pratiqué par [[Pierre de Coubertin]], le rénovateur des [[Jeux olympiques modernes]] ?
 

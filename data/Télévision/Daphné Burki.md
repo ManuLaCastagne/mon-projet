@@ -39,6 +39,6 @@ Quelle personnalité de la télévision a rejoint [[France 2]] en [[2017]] pour 
 
 Elle a animé plusieurs émissions, notamment sur la chaîne [[Canal+]], où elle a été à la tête de l'émission emblématique "[[Le Grand Journal]]" en 2015. 
 
-Fait étonnant, elle est devenue la première femme à présenter seule l'émission "[[La Nouvelle Édition]]" en 2012, un rôle auparavant tenu par [[Ali Baddou]]. 
+Fait étonnant, elle est devenue la [[première femme]] à présenter seule l'émission "[[La Nouvelle Édition]]" en 2012, un rôle auparavant tenu par [[Ali Baddou]]. 
 
 En plus de sa carrière à la télévision, [[Daphné Bürki]] est également reconnue pour son style avant-gardiste et sa passion pour la mode, ayant même travaillé un temps comme styliste pour [[John Galliano]].

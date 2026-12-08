@@ -33,7 +33,7 @@ De quelle commune de [[Saône-et-Loire]] située près de Chalon-sur-Saône, le 
 
 Dans quelle ville française, anciennement un centre industriel charbonnier, a-t-on découvert en 1869 une impressionnante concentration de fossiles de reptiles du Permien, dont une partie est aujourd'hui conservée au musée des [[Caraïbes]] ? <!-- score: 5 -->
 
-Dans quelle ville de Bourgogne-Franche-Comté, active depuis 1978, trouve-t-on le célèbre [[Centre paléontologique]] qui étudie les spécimens minéralogiques et fossiles locaux ?
+Dans quelle ville de [[Bourgogne-Franche-Comté]], active depuis 1978, trouve-t-on le célèbre [[Centre paléontologique]] qui étudie les spécimens minéralogiques et fossiles locaux ?
 
 Dans quelle commune a-t-on construit en 1853 le premier [[puits Plichon]], marquant le début de l'essor majeur de l'industrie minière aujourd'hui commémorée au [[Musée de la Mine]] ?
 

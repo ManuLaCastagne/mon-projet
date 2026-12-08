@@ -43,4 +43,4 @@ Derrière son allure de géant, se cache aussi un fait étonnant : il possédait
 
 En 1892, il compose son célèbre "Prélude en do dièse mineur", une œuvre qui, bien que relativement courte, lui valut une renommée internationale à seulement 19 ans. 
 
-Exilé en 1917 à la suite de la Révolution russe, il continua à mettre la passion russe dans ses œuvres tout en découvrant une inspiration nouvelle sur le continent américain.
+Exilé en 1917 à la suite de la [[Révolution russe]], il continua à mettre la passion russe dans ses œuvres tout en découvrant une inspiration nouvelle sur le continent américain.

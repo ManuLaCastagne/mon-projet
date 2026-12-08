@@ -29,9 +29,9 @@ culture_g_justification: "Film d'auteur primé et discuté pour sa représentati
 
 ###### Questions
 
-Quel film réalisé par [[Alain Guiraudie]] a remporté le prix de la mise en scène dans la section [[Un Certain Regard]] du Festival de Cannes en 2013 ?
+Quel film réalisé par [[Alain Guiraudie]] a remporté le prix de la mise en scène dans la section [[Un Certain Regard]] du [[Festival de Cannes]] en 2013 ?
 
-Dans quel film de 2013 une plage au bord d'un lac devient-elle le théâtre de rencontres amoureuses et criminelles, gagnant le [[Queer Palm]] au Festival de Cannes ?
+Dans quel film de 2013 une plage au bord d'un lac devient-elle le théâtre de rencontres amoureuses et criminelles, gagnant le [[Queer Palm]] au [[Festival de Cannes]] ?
 
 Quel film a été au cœur d'une controverse en raison de ses scènes explicites, tout en étant acclamé pour son exploration de la sexualité et de la solitude, réalisé par [[Alain Guiraudie]] et sorti en 2013 ?
 

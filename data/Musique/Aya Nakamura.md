@@ -36,7 +36,7 @@ Quelle chanteuse a donné son propre nom de scène à son deuxième album, sorti
 
 ###### Description
 
-[[Aya Nakamura]] est une chanteuse d'origine malienne née le 10 mai 1995 à Bamako, qui s'est imposée sur la scène musicale française avec son style unique mêlant pop urbaine et afrobeat. 
+[[Aya Nakamura]] est une chanteuse d'origine malienne née le 10 mai 1995 à [[Bamako]], qui s'est imposée sur la scène musicale française avec son style unique mêlant pop urbaine et afrobeat. 
 
 Son véritable nom est [[Aya Danioko]], et elle a pris son nom de scène en s'inspirant du personnage de la série télévisée américaine "Heroes", [[Hiro Nakamura]], qui a le pouvoir de manipuler le temps.
 

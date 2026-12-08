@@ -28,6 +28,6 @@ culture_g_justification: "Plante liée au café, à la cuisine et aux fleurs sau
 
 La chicorée, dont le nom scientifique est *[[Cichorium intybus]]*, appartient à la famille des [[Asteracées]] et trouve son origine en Europe. 
 
-Cette plante herbacée est reconnaissable à ses fleurs d’un bleu intense qui fleurissent durant l'été, souvent surnommée "Barbe-de-capucin" ou "indigo", elle se dresse en bordure des chemins et dans les champs. 
+Cette plante herbacée est reconnaissable à ses fleurs d’un bleu intense qui fleurissent durant l'été, souvent surnommée "[[Barbe-de-capucin]]" ou "indigo", elle se dresse en bordure des chemins et dans les champs. 
 
 En langage des fleurs, la chicorée symbolise la "frugalité", tandis que ses racines torréfiées sont utilisées pour préparer un substitut de café.

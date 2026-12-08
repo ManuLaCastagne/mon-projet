@@ -26,7 +26,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Sous quel autre nom connaît-on aussi Louis-Philippe Joseph duc d'Orléans, député à la [[Convention]] ?
+Sous quel autre nom connaît-on aussi [[Louis-Philippe]] Joseph duc d'Orléans, député à la [[Convention]] ?
 
 Quel membre de la famille royale française a voté pour l'exécution de [[Louis XVI]] en [[1793]] ?
 
@@ -38,7 +38,7 @@ Qui était le père du futur roi [[Louis-Philippe]] et a été guillotiné en [[
 
 [[Philippe Égalité]], de son vrai nom [[Louis-Philippe II d'Orléans]], est né en 1747 et était un membre de la famille royale française, portant le titre de duc d'[[Orléans]]. 
 
-Il a acquis son surnom "Égalité" pour son soutien à la Révolution française, allant jusqu'à voter pour l'exécution de son cousin, le roi [[Louis XVI]], en 1793. 
+Il a acquis son surnom "Égalité" pour son soutien à la [[Révolution Française|Révolution française]], allant jusqu'à voter pour l'exécution de son cousin, le roi [[Louis XVI]], en 1793. 
 
 Fait étonnant : malgré son origine royale, Philippe Égalité fut l'un des rares princes du sang à embrasser les idéaux républicains, ce qui est exceptionnel étant donné qu'il a été guillotiné en 1793, la même année que le roi. 
 

@@ -29,7 +29,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quel archipel de l'Insulinde se divise traditionnellement en grandes et petites îles, et comprend Sumatra et Java ?
+Quel archipel de l'Insulinde se divise traditionnellement en grandes et petites îles, et comprend [[Sumatra]] et Java ?
 
 Quel archipel tire son nom du pays des Sundanais, dans l'ouest de l'île de Java ?
 

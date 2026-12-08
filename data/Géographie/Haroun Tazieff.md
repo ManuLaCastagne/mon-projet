@@ -42,7 +42,7 @@ Quel auteur du livre "Cratères en feu", publié en 1951, est reconnu pour ses r
 
 [[Haroun Tazieff]] est un célèbre volcanologue et géologue français, connu pour ses études approfondies des volcans actifs à travers le monde. 
 
-Né en 1914, à [[Varsovie]], il a commencé sa carrière de volcanologue après la Seconde Guerre mondiale et a rapidement acquis une réputation internationale. 
+Né en 1914, à [[Varsovie]], il a commencé sa carrière de volcanologue après la [[Seconde Guerre mondiale]] et a rapidement acquis une réputation internationale. 
 
 En 1973, il a dirigé l'équipe qui a exploré le cratère du [[volcan]] [[Nyiragongo]] en République démocratique du Congo, une mission périlleuse qui a dévoilé pour la première fois au monde un [[lac de lave actif]] atteignant des températures extrêmes. 
 

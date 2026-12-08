@@ -39,4 +39,4 @@ Quel [[pape]] est impliqué dans un conflit célèbre avec [[Philippe IV le Bel]
 
 Peu souvent mentionné, [[Boniface VIII]] est le seul pape à avoir été représenté dans le fameux poème "La Divine Comédie" de [[Dante Alighieri]] avant même son décès, ce qui fut une source de grand scandale à l'époque. 
 
-Bien que son pontificat ait été marqué par des conflits avec [[Philippe le Bel]], son influence reste indéniable dans l'histoire de l'Église catholique.
+Bien que son pontificat ait été marqué par des conflits avec [[Philippe le Bel]], son influence reste indéniable dans l'histoire de l'[[Église catholique]].

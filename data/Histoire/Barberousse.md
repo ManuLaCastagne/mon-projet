@@ -36,8 +36,8 @@ Quel célèbre corsaire qui combattait sous le drapeau ottoman a été vaincu lo
 
 ###### Description
 
-[[Barberousse]] est le surnom de [[Khayr ad-Din]], un célèbre corsaire et amiral ottoman du XVIe siècle, qui mena des expéditions maritimes audacieuses en Méditerranée. En 1529, il conquiert la ville d'Alger, qui devient la base de ses opérations maritimes, renforçant le pouvoir ottoman dans la région. 
+[[Barberousse]] est le surnom de [[Khayr ad-Din]], un célèbre corsaire et amiral ottoman du XVIe siècle, qui mena des expéditions maritimes audacieuses en Méditerranée. En 1529, il conquiert la ville d'[[Alger]], qui devient la base de ses opérations maritimes, renforçant le pouvoir ottoman dans la région. 
 
 Un fait étonnant à propos de [[Khayr ad-Din]] est qu'il réussit en 1538, lors de la bataille de Prévéza, à infliger une défaite retentissante à la flotte chrétienne de la Sainte Ligue, malgré un net désavantage numérique. 
 
-Son habileté à naviguer et à mener des batailles maritimes a permis à l'Empire ottoman de dominer la Méditerranée orientale pendant plusieurs décennies.
+Son habileté à naviguer et à mener des batailles maritimes a permis à l'[[Empire ottoman]] de dominer la Méditerranée orientale pendant plusieurs décennies.

@@ -41,7 +41,7 @@ Quel centre historique, situé au bord de la rivière [[Vienne]], a été le th�
 
 [[Chinon]] est une charmante commune située dans le département d'[[Indre-et-Loire]], dans la région [[Centre-Val de Loire]], en [[France]]. 
 
-Surplombant la Vienne, la forteresse royale de Chinon a notamment accueilli [[Jeanne d'Arc]] en 1429, lors de sa rencontre célèbre avec le dauphin Charles VII. 
+Surplombant la Vienne, la forteresse royale de Chinon a notamment accueilli [[Jeanne d'Arc]] en 1429, lors de sa rencontre célèbre avec le dauphin [[Charles VII]]. 
 
 Ce qui est particulièrement étonnant à [[Chinon]], c'est que c'est l'une des premières villes d'Europe où l'on a utilisé l'électricité pour l'éclairage public, avec des essais dès 1882. 
 

@@ -43,4 +43,4 @@ Originaire de [[Sherbrooke]] au [[Québec]], Garou est également un guitariste 
 
 Un fait étonnant à propos de Garou est qu'il détient le record de l'artiste francophone ayant vendu le plus d'albums en seulement trois jours grâce à son album "Seul" sorti en 2000. 
 
-En 2012, il a également marqué l'audimat français en devenant l'un des coachs emblématiques de l'émission télévisée "The Voice : La Plus Belle Voix", diffusée sur [[TF1]].
+En 2012, il a également marqué l'audimat français en devenant l'un des coachs emblématiques de l'émission télévisée "[[The Voice]] : La Plus Belle Voix", diffusée sur [[TF1]].

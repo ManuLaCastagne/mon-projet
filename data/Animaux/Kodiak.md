@@ -23,7 +23,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quelle sous-espèce d'ours brun, endémique d'un archipel du sud-ouest de l'Alaska, rivalise avec l'ours blanc pour le titre de plus grand ursidé ?
+Quelle sous-espèce d'ours brun, endémique d'un archipel du sud-ouest de l'[[Alaska]], rivalise avec l'ours blanc pour le titre de plus grand ursidé ?
 
 ###### Description
 

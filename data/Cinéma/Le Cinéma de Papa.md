@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel film de Claude Berri, tourné en 1970, est sorti en 1971 ?
+Quel film de [[Claude Berri]], tourné en 1970, est sorti en 1971 ?
 
 ###### Description
 

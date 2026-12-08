@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 
 Quel massif volcanique de Provence, aux roches rouges de rhyolite, se dresse entre [[Saint-Raphaël (Var)|Saint-Raphaël]] et [[Mandelieu-la-Napoule]] ?
 
-Quel massif la corniche d'Or longe-t-elle entre Saint-Raphaël et [[Théoule-sur-Mer]] ?
+Quel massif la corniche d'Or longe-t-elle entre [[Saint-Raphaël]] et [[Théoule-sur-Mer]] ?
 
 ###### Description
 

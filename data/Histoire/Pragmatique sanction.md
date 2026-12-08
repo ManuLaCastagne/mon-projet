@@ -27,7 +27,7 @@ culture_g_justification: "Acte important de la succession des Habsbourg, mais as
 
 Quelle décision juridique de [[1713]] a établi la succession au trône d'[[Autriche]] en permettant à [[Marie-Thérèse]] de devenir impératrice ?
 
-En 1713, par quel acte l'empereur d'Allemagne Charles VI assura-t-il sa succession à sa fille Marie-Thérèse ? <!-- score: 4 -->
+En 1713, par quel acte l'empereur d'Allemagne [[Charles VI]] assura-t-il sa succession à sa fille Marie-Thérèse ? <!-- score: 4 -->
 
 ###### Description
 
@@ -35,6 +35,6 @@ La [[Pragmatique Sanction]] est un décret émis en [[1713]] par l'empereur du S
 
 Une particularité peu connue est que, bien que la [[Pragmatique Sanction]] ait été reconnue par la plupart des puissances européennes, elle n'a pas empêché le déclenchement de la [[Guerre de la Succession d'Autriche]], car beaucoup de dirigeants européens, dont [[Frédéric II de Prusse]], ont contesté la validité de sa succession. 
 
-La [[Pragmatique Sanction]] est aussi un document exceptionnel par son ambition diplomatique, car elle a été acceptée par des puissances comme [[Grande-Bretagne]] et France, soulignant la stratégie diplomatique de Charles VI pour assurer la paix après sa révision. 
+La [[Pragmatique Sanction]] est aussi un document exceptionnel par son ambition diplomatique, car elle a été acceptée par des puissances comme [[Grande-Bretagne]] et France, soulignant la stratégie diplomatique de [[Charles VI]] pour assurer la paix après sa révision. 
 
 Fait surprenant, l'un des soutiens de la [[Pragmatique Sanction]], [[Philippe V d'Espagne]], est en réalité un bourbon dont la France était initialement rivale, ce qui révèle le jeu complexe des alliances de l'époque.

@@ -29,7 +29,7 @@ culture_g_justification: "Film très célèbre associé à Robin Williams, à Pe
 
 ###### Questions
 
-Quel film de 1989 mettant en vedette [[Robin Williams]] explore le thème de la pression académique dans un prestigieux internat de la Nouvelle-Angleterre ?
+Quel film de 1989 mettant en vedette [[Robin Williams]] explore le thème de la pression académique dans un prestigieux internat de la [[Nouvelle-Angleterre]] ?
 
 Dans quel film le personnage de [[John Keating]], interprété par [[Robin Williams]], encourage-t-il ses étudiants à adopter la devise [[Carpe diem]] ?
 

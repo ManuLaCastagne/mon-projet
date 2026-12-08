@@ -35,7 +35,7 @@ revue_claude: 2026-12-08
 
 Dans quelle île italienne se dresse l'Etna, point culminant de l'île à 3 403 mètres ?
 
-Quelle île italienne voit, à partir du VIIIe siècle av. J.-C., les Phéniciens fonder Palerme et les Grecs coloniser sa côte est ?
+Quelle île italienne voit, à partir du VIIIe siècle av. J.-C., les Phéniciens fonder [[Palerme]] et les Grecs coloniser sa côte est ?
 
 ###### Description
 

@@ -30,7 +30,7 @@ culture_g_justification: "Star internationale omniprésente dans les quiz grâce
 
 Quel acteur hollywoodien, connu pour ses cascades impressionnantes, a commencé à pratiquer l'escalade en 1999 durant le tournage de [[Mission Impossible 2]] ?
 
-En 2017, quel acteur américain s'est blessé sur le tournage de "[[Fallout]]", le 6e volet de "Mission Impossible"?
+En 2017, quel acteur américain s'est blessé sur le tournage de "[[Fallout]]", le 6e volet de "[[Mission Impossible]]"?
 
 En 1994, qui joue dans une adaptation littéraire d'[[Anne Rice]] aux côtés de [[Brad Pitt]] et [[Kirsten Dunst]] dans [[Entretien avec un vampire]] ?
 

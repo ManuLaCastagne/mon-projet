@@ -29,7 +29,7 @@ culture_g_justification: "Roman court et classique de la littérature française
 
 ###### Questions
 
-Dans quel roman de [[Raymond Radiguet]], publié en 1923, l'histoire d'un amour adolescent pendant la Première Guerre mondiale est-elle explorée à travers un regard audacieux et scandaleux pour l'époque ?
+Dans quel roman de [[Raymond Radiguet]], publié en 1923, l'histoire d'un amour adolescent pendant la [[Première Guerre mondiale]] est-elle explorée à travers un regard audacieux et scandaleux pour l'époque ?
 
 Quel ouvrage écrit par [[Raymond Radiguet]], devenu un symbole de la littérature française des années 1920, décrit les relations complexes d'un jeune homme nommé [[François]] et une femme mariée, [[Marthe]] ?
 
@@ -39,6 +39,6 @@ Dans quel célèbre roman, l'auteur [[Raymond Radiguet]], à seulement 17 ans lo
 
 [[Le Diable au Corps]], écrit par [[Raymond Radiguet]], est un roman français publié en 1923. Ce qui rend ce livre particulièrement remarquable est que son auteur n'avait que [[20 ans]] lors de sa publication, soulignant ainsi son incroyable précocité littéraire. 
 
-Le roman, qui explore les complexités de l'amour adolescent durant la Première Guerre mondiale, a remporté un succès à la fois critique et commercial, jetant les bases de la carrière prometteuse que [[Radiguet]] n'aura malheureusement pas le temps de développer, puisqu'il décède la même année de la grippe à l'âge de 20 ans.
+Le roman, qui explore les complexités de l'amour adolescent durant la [[Première Guerre mondiale]], a remporté un succès à la fois critique et commercial, jetant les bases de la carrière prometteuse que [[Radiguet]] n'aura malheureusement pas le temps de développer, puisqu'il décède la même année de la grippe à l'âge de 20 ans.
 
 Un fait étonnant peu connu est que [[Le Diable au Corps]] a été adapté au cinéma à plusieurs reprises, dont une version notable sortie en 1947 réalisée par [[Claude Autant-Lara]], qui a valu à son actrice principale, [[Michèle Morgan]], une reconnaissance internationale, marquant ainsi l'impact durable de l'œuvre dans le domaine artistique.

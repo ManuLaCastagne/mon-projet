@@ -35,7 +35,7 @@ Quelle série française culte des années [[1970]] met en scène des détective
 
 ###### Description
 
-[[Les Brigades du Tigre]] est une série télévisée française diffusée entre [[1974]] et [[1983]], qui plonge les téléspectateurs dans les enquêtes de la police mobile sous la Troisième République.
+[[Les Brigades du Tigre]] est une série télévisée française diffusée entre [[1974]] et [[1983]], qui plonge les téléspectateurs dans les enquêtes de la police mobile sous la [[Troisième République]].
 
 Créée par [[Claude Desailly]], la série met en scène le commissaire [[Valentin]] et ses collègues, incarnés par [[Jean-Paul Tribout]] et [[Pierre Maguelon]], qui traquent le crime avec des méthodes modernes pour l'époque, inspirées des véritables brigades créées par [[George Clemenceau]].
 

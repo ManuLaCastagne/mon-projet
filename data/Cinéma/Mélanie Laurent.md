@@ -32,7 +32,7 @@ Quelle actrice a reçu le César du meilleur espoir féminin en 2007 pour « [[J
 
 Quelle actrice française incarne Shosanna Dreyfus, propriétaire d'un cinéma parisien, dans « [[Inglourious Basterds]] » de [[Quentin Tarantino]] ?
 
-Quelle actrice a coréalisé avec [[Cyril Dion]] le documentaire « [[Demain (film, 2015)|Demain]] », César du meilleur film documentaire en 2016 ?
+Quelle actrice a coréalisé avec [[Cyril Dion]] le documentaire « [[Demain (film, 2015)|Demain]] », [[César du meilleur film]] documentaire en 2016 ?
 
 Quelle actrice joue une jeune violoniste soliste dans « [[Le Concert]] » de [[Radu Mihăileanu]], en 2009 ?
 

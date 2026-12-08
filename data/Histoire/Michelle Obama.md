@@ -37,7 +37,7 @@ Quelle ancienne [[Première Dame des États-Unis]], devenue une figure inspirant
 
 [[Michelle Obama]] est née le 17 janvier 1964 à [[Chicago]], dans l'[[Illinois]], et est devenue une figure emblématique en tant que Première dame des [[États-Unis]] de 2009 à 2017. 
 
-Avant de rejoindre la Maison-Blanche, elle a obtenu un diplôme en droit à l'[[Université de Harvard]] en 1988, après avoir également suivi des études à l'[[Université de Princeton]]. 
+Avant de rejoindre la [[Maison-Blanche]], elle a obtenu un diplôme en droit à l'[[Université de Harvard]] en 1988, après avoir également suivi des études à l'[[Université de Princeton]]. 
 
 Un fait étonnant concernant [[Michelle Obama]] est qu'elle est devenue la première Première dame à diffuser en direct sur [[Snapchat]] en 2016, utilisant ainsi les réseaux sociaux pour sensibiliser le public à des initiatives en faveur de l'éducation des filles dans le monde. 
 

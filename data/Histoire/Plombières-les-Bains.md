@@ -30,7 +30,7 @@ revue_claude: 2026-12-01
 
 Dans quelle station thermale des [[Vosges]] [[Napoléon III]] et [[Camillo Cavour]] ont-ils conclu en 1858 une entente secrète contre l'Autriche ?
 
-Dans quelle station thermale des Vosges [[Joséphine de Beauharnais]] venait-elle prendre les eaux sous le Directoire et le Consulat ?
+Dans quelle station thermale des [[Vosges]] [[Joséphine de Beauharnais]] venait-elle prendre les eaux sous le Directoire et le Consulat ?
 
 ###### Description
 

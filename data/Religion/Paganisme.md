@@ -35,6 +35,6 @@ Quel nom donne-t-on aux pratiques religieuses ancestrales, souvent en opposition
 
 Le [[Paganisme]] désigne un ensemble de traditions spirituelles polythéistes qui étaient pratiquées avant la montée des grandes religions monothéistes comme le [[Christianisme]] et l'[[Islam]]. Une ville notable dans l'histoire du paganisme est [[Rome]], où de nombreuses divinités étaient révérées avant que le christianisme ne devienne la religion officielle de l'Empire romain en 380 ap. J.-C. 
 
-Un fait étonnant est que les Jeux Olympiques de l'Antiquité, qui ont débuté en 776 av. J.-C., étaient originellement des célébrations païennes en l'honneur de [[Zeus]], le roi des dieux de la [[mythologie grecque]]. 
+Un fait étonnant est que les [[Jeux Olympiques]] de l'Antiquité, qui ont débuté en 776 av. J.-C., étaient originellement des célébrations païennes en l'honneur de [[Zeus]], le roi des dieux de la [[mythologie grecque]]. 
 
 De façon intrigante, certaines pratiques païennes ont survécu à travers le temps et ont même été intégrées dans des traditions chrétiennes, comme l'idée de la fête de [[Noël]] qui coïncide avec les anciennes célébrations du solstice d'hiver.

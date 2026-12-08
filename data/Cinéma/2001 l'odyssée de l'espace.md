@@ -31,7 +31,7 @@ Quel film réalisé par [[Stanley Kubrick]], sorti en 1968, est une adaptation l
 
 Quel film de 1968 débute dans le désert, à l'aube de l'humanité, lorsque des primates découvrent un monolithe noir sur fond de [[Richard Strauss]] ?
 
-Quel film culte de la science-fiction comporte une séquence mémorable où un os jeté en l'air se transforme en vaisseau spatial, symbolisant le progrès technologique de l'humanité ?
+Quel film culte de la science-fiction comporte une séquence mémorable où un [[os]] jeté en l'air se transforme en vaisseau spatial, symbolisant le progrès technologique de l'humanité ?
 
 Quel film présente le personnage de [[HAL 9000]], une intelligence artificielle défectueuse, et explore les thèmes de l'évolution et de la technologie ?
 

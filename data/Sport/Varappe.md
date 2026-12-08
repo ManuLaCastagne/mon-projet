@@ -35,7 +35,7 @@ Quel sport, souvent pratiqué en extérieur sur des sites naturels, a connu des 
 
 ###### Description
 
-La varappe, aussi connue sous le terme d'escalade libre, est une discipline exigeante qui a vu le jour dans les montagnes environnantes de [[Chamonix]], une ville emblématique située au pied du Mont-Blanc. 
+La varappe, aussi connue sous le terme d'escalade libre, est une discipline exigeante qui a vu le jour dans les montagnes environnantes de [[Chamonix]], une ville emblématique située au pied du [[Mont-blanc|Mont-Blanc]]. 
 
 Un fait étonnant est que la varappe a été incluse pour la première fois comme épreuve officielle aux [[Jeux olympiques de Tokyo]] en [[2020]], marquant un tournant significatif pour ce sport émergeant sur la scène internationale. 
 

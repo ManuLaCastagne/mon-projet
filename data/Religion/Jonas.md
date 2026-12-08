@@ -33,7 +33,7 @@ Quel personnage biblique est envoyé par [[Dieu]] pour avertir la ville de [[Nin
 
 ###### Description
 
-[[Jonas]] est une figure centrale du Livre de [[Jonas]], l'un des livres prophétiques de l'Ancien Testament, écrit aux alentours du Ve siècle avant Jésus-Christ. 
+[[Jonas]] est une figure centrale du Livre de [[Jonas]], l'un des livres prophétiques de l'[[Ancien Testament]], écrit aux alentours du Ve siècle avant Jésus-Christ. 
 
 Il est surtout connu pour avoir été avalé par un grand poisson, souvent associé à une baleine, après avoir tenté de fuir la mission divine qui lui avait été confiée à [[Ninive]]. 
 

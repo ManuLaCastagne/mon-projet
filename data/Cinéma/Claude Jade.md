@@ -27,9 +27,9 @@ culture_g_justification: "Actrice durablement associée à la saga Antoine Doine
 
 ###### Questions
 
-En 1970, quelle comédienne incarne la femme de [[Jean-Pierre Léaud]] dans "Domicile conjugal"? <!-- score: 2 -->
+En 1970, quelle comédienne incarne la femme de [[Jean-Pierre Léaud]] dans "[[Domicile conjugal]]"? <!-- score: 2 -->
 
-Qui incarne le personnage de [[Christine Darbon]] dans "Baisers volés" de Truffaut en 1968 ?
+Qui incarne le personnage de [[Christine Darbon]] dans "[[Baisers volés]]" de Truffaut en 1968 ?
 
 Dans un téléfilm de 1977, quelle actrice joue le rôle principal de [[Véronique d'Hergemont]], dans une adaptation du roman de [[Maurice Leblanc]], [[L'Île aux trente cercueils]] ?
 

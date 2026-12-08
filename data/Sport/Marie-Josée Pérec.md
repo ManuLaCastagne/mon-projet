@@ -28,7 +28,7 @@ culture_g_justification: "Une des plus grandes athlètes françaises, régulièr
 
 ###### Questions
 
-Quel athlète française a remporté trois médailles d'or olympiques en athlétisme, notamment aux Jeux olympiques d'été de [[Barcelone 1992]] et d'[[Atlanta 1996]] ?
+Quel athlète française a remporté trois médailles d'or olympiques en athlétisme, notamment aux [[Jeux Olympiques|Jeux olympiques]] d'été de [[Barcelone 1992]] et d'[[Atlanta 1996]] ?
 
 Quel sportive a obtenu le 400 mètres aux championnats du monde d'athlétisme en [[1991]] à [[Tokyo]], marquant une percée majeure dans sa carrière internationale ?
 

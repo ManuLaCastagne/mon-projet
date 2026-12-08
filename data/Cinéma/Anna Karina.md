@@ -42,4 +42,4 @@ Elle a rencontré Godard en 1960 et a débuté avec lui dans le film "Le Petit S
 
 Elle est particulièrement reconnue pour son rôle dans "[[Pierrot le Fou]]" en 1965 aux côtés de [[Jean-Paul Belmondo]]. 
 
-En 1961, elle a remporté le Prix de la Meilleure Actrice au Festival de Berlin pour son rôle dans "Une femme est une femme", confirmant son statut de muse de la Nouvelle Vague.
+En 1961, elle a remporté le Prix de la Meilleure Actrice au Festival de Berlin pour son rôle dans "Une femme est une femme", confirmant son statut de muse de la [[Nouvelle Vague]].

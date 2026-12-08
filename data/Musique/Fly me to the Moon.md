@@ -41,6 +41,6 @@ Quel morceau emblématique, enregistré par [[Kaye Ballard]] pour la première f
 
 Avant de devenir un standard de jazz incontournable, la chanson portait le titre original de "In Other Words" et a été interprétée pour la première fois par [[Kaye Ballard]] en 1954. 
 
-Fait étonnant : l'enregistrement de [[Fly Me to the Moon]] par [[Frank Sinatra]] a été la première musique diffusée sur la Lune, lors de la mission [[Apollo 10]] en 1969, servant ainsi de précurseur à l'atterrissage lunaire d’Apollo 11. 
+Fait étonnant : l'enregistrement de [[Fly Me to the Moon]] par [[Frank Sinatra]] a été la première musique diffusée sur la Lune, lors de la mission [[Apollo 10]] en 1969, servant ainsi de précurseur à l'atterrissage lunaire d’[[Apollo 11]]. 
 
 En plus de Sinatra, la chanson a connu d'autres interprétations notables par des artistes tels que [[Tony Bennett]], [[Peggy Lee]], et [[Julie London]], conservant ainsi sa popularité à travers les décennies.

@@ -37,6 +37,6 @@ Quel souverain légendaire est connu pour avoir reçu de [[Hermès]] un bélier 
 
 Il est principalement reconnu pour le conflit avec son frère [[Thyeste]], qui a abouti à l'acte macabre où Atrée a servi les enfants de Thyeste en repas, marquant une vengeance cruelle et légendaire.
 
-Fait étonnant, Aurait-on jamais imaginé que le nom d’Atrée serait lié à un tombeau si monumental que l’on croyait qu’il s’agissait du tombeau d’Agamemnon, roi de Mycènes, avant d'établir à la fin du XIXe siècle qu'il s'agissait probablement de la tombe d'Atrée lui-même ?
+Fait étonnant, Aurait-on jamais imaginé que le nom d’Atrée serait lié à un tombeau si monumental que l’on croyait qu’il s’agissait du tombeau d’Agamemnon, roi de [[Mycènes]], avant d'établir à la fin du XIXe siècle qu'il s'agissait probablement de la tombe d'Atrée lui-même ?
 
 Le tholos, appelé le [[Trésor d'Atrée]], est une structure architecturale de plus de 3 300 ans, encore visible aujourd’hui, témoignant de la grandeur des récits mythologiques associés à cette époque.

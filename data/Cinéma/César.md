@@ -36,7 +36,7 @@ Quelle récompense du cinéma français, créée en 1976, prend la forme d'une c
 
 ###### Description
 
-Les César du cinéma ont vu le jour en France en 1976 et constituent une cérémonie prestigieuse récompensant les meilleures œuvres et talents du cinéma français. Inspirés par les Oscars américains, les statuettes sont nommées d'après le sculpteur [[César Baldaccini]], créateur du trophée. La première édition, présidée par l'immense réalisateur [[Jean Gabin]], a vu le film "[[L'Histoire d'Adèle H.]]", réalisé par [[François Truffaut]], obtenir le César du meilleur film. Depuis, des personnalités comme [[Juliette Binoche]] et [[Daniel Auteuil]] y ont remporté plusieurs distinctions, consolidant leur renommée internationale.
+Les César du cinéma ont vu le jour en France en 1976 et constituent une cérémonie prestigieuse récompensant les meilleures œuvres et talents du cinéma français. Inspirés par les Oscars américains, les statuettes sont nommées d'après le sculpteur [[César Baldaccini]], créateur du trophée. La première édition, présidée par l'immense réalisateur [[Jean Gabin]], a vu le film "[[L'Histoire d'Adèle H.]]", réalisé par [[François Truffaut]], obtenir le [[César du meilleur film]]. Depuis, des personnalités comme [[Juliette Binoche]] et [[Daniel Auteuil]] y ont remporté plusieurs distinctions, consolidant leur renommée internationale.
 
 ###### Archives questions
 

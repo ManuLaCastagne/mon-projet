@@ -33,7 +33,7 @@ Quel film de 2003 présente une multitude d'histoires d'amour croisant des perso
 
 Quel film de [[Richard Curtis]] inclut une scène mémorable où le personnage de [[Andrew Lincoln]] brandit des pancartes pour déclarer son amour, devenant une icône des films de Noël ?
 
-Dans quel film [[Bill Nighy]] interprète-t-il une version humoristique de la chanson "Love Is All Around", rebaptisée "Christmas Is All Around", ajoutant une touche comique et musicale à l'intrigue du film ?
+Dans quel film [[Bill Nighy]] interprète-t-il une version humoristique de la chanson "[[Love is All|Love Is All]] Around", rebaptisée "Christmas Is All Around", ajoutant une touche comique et musicale à l'intrigue du film ?
 
 ###### Description
 

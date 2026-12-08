@@ -28,7 +28,7 @@ revue_claude: 2026-11-23
 
 ###### Questions
 
-Quel acteur est révélé par la série [[Le Prince de Bel-Air]], où il joue un adolescent de Philadelphie envoyé chez son oncle à Los Angeles ?
+Quel acteur est révélé par la série [[Le Prince de Bel-Air]], où il joue un adolescent de [[Philadelphie]] envoyé chez son oncle à Los Angeles ?
 
 Quel acteur joue le pilote Steven Hiller dans [[Independence Day]] (1996) de [[Roland Emmerich]] ?
 

@@ -35,9 +35,9 @@ Quel mari de la [[reine Élisabeth II]], connu pour son franc-parler, a pris sa 
 
 ###### Description
 
-[[Prince Philip]], duc d’Édimbourg, est né en 1921 sur l’île de Corfou en Grèce, alors qu’il faisait partie de la famille royale grecque, avant que sa famille ne soit exilée peu après sa naissance en 1922. 
+[[Prince Philip]], duc d’[[Édimbourg]], est né en 1921 sur l’île de Corfou en Grèce, alors qu’il faisait partie de la famille royale grecque, avant que sa famille ne soit exilée peu après sa naissance en 1922. 
 
-À l’âge de 18 ans, il a rejoint la Royal Navy britannique en 1939, où il a servi pendant la Seconde Guerre mondiale, participant notamment à la bataille de Crète en 1941. 
+À l’âge de 18 ans, il a rejoint la [[Royal Navy]] britannique en 1939, où il a servi pendant la [[Seconde Guerre mondiale]], participant notamment à la bataille de Crète en 1941. 
 
 Célèbre pour son mariage avec la future reine [[Élisabeth II]] en 1947, il est resté marié à la souveraine pendant plus de 73 ans, jusqu’à son décès en 2021, ce qui constitue un record au sein de la monarchie britannique.
 

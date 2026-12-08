@@ -31,7 +31,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quel triptyque de [[Hieronymus Bosch]], le plus souvent daté de 1490 à 1500, aurait été commandé par Henri de Nassau-Breda ?
+Quel triptyque de [[Hieronymus Bosch]], le plus souvent daté de 1490 à 1500, aurait été commandé par Henri de [[Nassau]]-Breda ?
 
 Quel triptyque célèbre, exposé au [[Musée du Prado]] à [[Madrid]], offre une vision unique et détaillée du paradis et de l'enfer selon [[Hieronymus Bosch]] ?
 

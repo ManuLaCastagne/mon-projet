@@ -40,7 +40,7 @@ Les [[Accords Salt II]], signés le 18 juin [[1979]], étaient un traité de con
 
 Un fait étonnant à propos des Accords Salt II est qu'il a conduit à une situation où, bien que le traité n'ait jamais été officiellement en vigueur, les deux superpuissances ont tout de même respecté ses termes pendant plusieurs années, jusqu'à ce que le président [[Ronald Reagan]] décide de ne plus s'y conformer en [[1986]].
 
-Les négociations entourant Salt II ont duré sept ans pour essayer de limiter chaque côté à 2 250 véhicules de lancement stratégique, ce qui montre la complexité et la réticence des deux pays à réduire leur arsenal pendant la période de Guerre froide.
+Les négociations entourant Salt II ont duré sept ans pour essayer de limiter chaque côté à 2 250 véhicules de lancement stratégique, ce qui montre la complexité et la réticence des deux pays à réduire leur arsenal pendant la période de [[Guerre froide]].
 
 ###### Archives questions
 

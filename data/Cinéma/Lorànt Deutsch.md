@@ -40,7 +40,7 @@ Quel acteur a écrit « [[Métronome]] », histoire de Paris racontée au fil de
 
 Il partage l'affiche avec l'actrice [[Élodie Bouchez]] dans le film "[[Innocents: The Dreamers]]" de [[Bernardo Bertolucci]], sorti en 2003, qui explore la relation complexe entre trois jeunes pendant les événements de mai 1968 en France.
 
-En 2005, Lorànt Deutsch incarne le rôle principal dans le film "[[Les Âmes grises]]", une adaptation du roman éponyme de [[Philippe Claudel]], se déroulant durant la Première Guerre mondiale.
+En 2005, Lorànt Deutsch incarne le rôle principal dans le film "[[Les Âmes grises]]", une adaptation du roman éponyme de [[Philippe Claudel]], se déroulant durant la [[Première Guerre mondiale]].
 
 Il prête également sa voix au personnage principal du film d'animation "[[Astérix et les Vikings]]" de 2006, où Astérix et Obélix doivent sauver le neveu du chef du village gaulois.
 

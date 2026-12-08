@@ -7,5 +7,5 @@ culture_g_justification: "Os bien connu et régulièrement identifiable dans les
 ---
 ###### Questions 
 
-En anatomie, quel os de la partie antérieure de la poitrine, désigné par un mot latin, s'articule avec les cartilages costaux et les clavicules? 
+En anatomie, quel [[os]] de la partie antérieure de la poitrine, désigné par un mot latin, s'articule avec les cartilages costaux et les clavicules? 
 

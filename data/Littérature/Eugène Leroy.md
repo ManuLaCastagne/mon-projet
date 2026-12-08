@@ -41,6 +41,6 @@ Quel romancier, souvent comparé à [[Proust]] pour son style intimiste, a été
 
 Bien que principalement reconnu pour sa carrière artistique, peu de gens savent qu'il a obtenu un baccalauréat en philosophie en 1928, avant de se tourner résolument vers la peinture. 
 
-Pendant la Seconde Guerre mondiale, [[Eugène Leroy]] a enseigné au lycée de [[Dunkerque]], jonglant entre son métier de professeur et sa passion pour l'art. 
+Pendant la [[Seconde Guerre mondiale]], [[Eugène Leroy]] a enseigné au lycée de [[Dunkerque]], jonglant entre son métier de professeur et sa passion pour l'art. 
 
-En 1995, quelques années avant sa mort en 2000, il a été nommé chevalier de la Légion d'honneur, soulignant ainsi la reconnaissance officielle de l'impact de son travail dans le monde de l'art contemporain.
+En 1995, quelques années avant sa mort en 2000, il a été nommé [[Chevalier de la Légion d'honneur|chevalier de la Légion d'honneur]], soulignant ainsi la reconnaissance officielle de l'impact de son travail dans le monde de l'art contemporain.

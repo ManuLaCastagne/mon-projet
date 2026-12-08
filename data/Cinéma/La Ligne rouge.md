@@ -40,7 +40,7 @@ Quel film de [[Terrence Malick]] vaut à [[Hans Zimmer]] une nomination à l'Osc
 
 [[La Ligne rouge]] est un film réalisé par [[Terrence Malick]], sorti en 1998, qui explore les horreurs et les dilemmes moraux de la guerre. 
 
-Basé sur le roman éponyme de [[James Jones]], ce long-métrage se déroule pendant la [[bataille de Guadalcanal]], une confrontation cruciale du théâtre du Pacifique lors de la Seconde Guerre mondiale, en 1942. 
+Basé sur le roman éponyme de [[James Jones]], ce long-métrage se déroule pendant la [[bataille de Guadalcanal]], une confrontation cruciale du théâtre du Pacifique lors de la [[Seconde Guerre mondiale]], en 1942. 
 
 Le film a été nominé pour sept Oscars, y compris celui du meilleur film, et se distingue par son casting d'ensemble impressionnant, comprenant des acteurs renommés tels que [[Sean Penn]] ou [[Georges Clooney]].
 

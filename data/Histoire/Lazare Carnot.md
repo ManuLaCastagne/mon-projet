@@ -27,7 +27,7 @@ culture_g_justification: "Lazare Carnot relie Révolution française, Comité de
 
 ###### Questions
 
-Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la Révolution française et a réformé l'armée française en 1793 ?
+Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la [[Révolution Française|Révolution française]] et a réformé l'armée française en 1793 ?
 
 Quel membre de la [[Convention nationale]], lié à l'essor de la [[polytechnique]], a été exilé après la chute de [[Napoléon Bonaparte]] et a fini ses jours en tant que professeur en [[Prusse]] ?
 
@@ -35,7 +35,7 @@ Quel ingénieur, mathématicien et politicien, membre éminent du [[Comité de S
 
 ###### Description
 
-[[Lazare Carnot]] (1753-1823) était un homme politique et ingénieur militaire français, souvent surnommé l'« Organisateur de la Victoire » pour son rôle crucial au sein du Comité de Salut Public pendant la [[Révolution française]] en 1793. 
+[[Lazare Carnot]] (1753-1823) était un homme politique et ingénieur militaire français, souvent surnommé l'« Organisateur de la Victoire » pour son rôle crucial au sein du [[Comité de salut public|Comité de Salut Public]] pendant la [[Révolution française]] en 1793. 
 
 Une de ses réalisations les moins connues est son influence sur les fortifications, ayant conçu celles de la ville de [[Anvers]] en 1814, qui furent, un temps, considérées comme imprenables. 
 

@@ -31,7 +31,7 @@ Quel prêtre et homme politique a dénoncé le concept de [[vandalisme]] de ceux
 
 ###### Description
 
-[[Abbé Grégoire]], de son vrai nom [[Henri Grégoire]], est né en 1750 et a été l'une des figures emblématiques de la Révolution française en défendant l'abolition des privilèges et l'émancipation des Juifs. 
+[[Abbé Grégoire]], de son vrai nom [[Henri Grégoire]], est né en 1750 et a été l'une des figures emblématiques de la [[Révolution Française|Révolution française]] en défendant l'abolition des privilèges et l'émancipation des Juifs. 
 
 En tant que fervent promoteur de l'éducation pour tous, il a joué un rôle crucial dans la création du Conservatoire des arts et métiers en 1794, une institution dédiée à la formation technique et scientifique.
 

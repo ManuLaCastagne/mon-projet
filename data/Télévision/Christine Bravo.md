@@ -34,8 +34,8 @@ Qui a commencé sa carrière à la télévision en devenant chroniqueuse dans l'
 
 [[Christine Bravo]] est une animatrice et chroniqueuse française bien connue, née le 13 mai 1956 à [[Paris]]. 
 
-Elle a animé plusieurs émissions populaires, dont "Frou-Frou" de 1992 à 1994, une émission à succès diffusée sur [[France 2]] qui mettait en avant des sujets féminins. 
+Elle a animé plusieurs émissions populaires, dont "[[Frou-frou|Frou-Frou]]" de 1992 à 1994, une émission à succès diffusée sur [[France 2]] qui mettait en avant des sujets féminins. 
 
-Un fait étonnant à propos de [[Christine Bravo]] est qu'elle a eu un passage d’un an comme institutrice en Seine-Saint-Denis, avant de se lancer dans sa carrière télévisée. 
+Un fait étonnant à propos de [[Christine Bravo]] est qu'elle a eu un passage d’un an comme institutrice en [[Seine-Saint-Denis]], avant de se lancer dans sa carrière télévisée. 
 
 En 1996, elle a également participé à la création du talk-show "Union Libre", une émission marquante pour ses débats enflammés et son approche originale des cultures européennes.

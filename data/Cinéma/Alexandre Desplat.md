@@ -34,6 +34,6 @@ Quel artiste franco-grec a composé la bande originale du film [[Harry Potter et
 
 ###### Description
 
-[[Alexandre Desplat]] est un compositeur franco-grec renommé dans le monde du [[cinéma]], ayant travaillé avec des réalisateurs emblématiques tels que [[Wes Anderson]], [[Roman Polanski]] et [[Guillermo del Toro]]. En 2015, il a remporté son premier [[Oscar]] pour la bande originale du film "The Grand Budapest Hotel", réalisé par [[Wes Anderson]]. 
+[[Alexandre Desplat]] est un compositeur franco-grec renommé dans le monde du [[cinéma]], ayant travaillé avec des réalisateurs emblématiques tels que [[Wes Anderson]], [[Roman Polanski]] et [[Guillermo del Toro]]. En 2015, il a remporté son premier [[Oscar]] pour la bande originale du film "The Grand [[Budapest]] Hotel", réalisé par [[Wes Anderson]]. 
 
 Un fait étonnant est qu'il détient le record du plus grand nombre de nominations aux [[Golden Globe Awards]] pour un compositeur français, avec dix nominations à son actif. Né en 1961 à [[Paris]], [[Alexandre Desplat]] a également étudié la musique au [[Conservatoire de Paris]], ce qui a fortement influencé son style de composition orchestral.

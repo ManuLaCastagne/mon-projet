@@ -35,7 +35,7 @@ Quelle personnalité sportive française a été couronnée championne du monde 
 
 ###### Description
 
-[[Jean-François Lamour]], né le 2 février 1956 à [[Paris]], est un ancien escrimeur de haut niveau et homme politique français. Il a marqué l'histoire de l'escrime en obtenant deux médailles d'or aux Jeux olympiques dans la discipline du sabre, en 1984 à [[Los Angeles]] et en 1988 à [[Séoul]].
+[[Jean-François Lamour]], né le 2 février 1956 à [[Paris]], est un ancien escrimeur de haut niveau et homme politique français. Il a marqué l'histoire de l'escrime en obtenant deux médailles d'or aux [[Jeux Olympiques|Jeux olympiques]] dans la discipline du sabre, en 1984 à [[Los Angeles]] et en 1988 à [[Séoul]].
 
 Un fait surprenant est que [[Jean-François Lamour]] détenait également le record du monde du nombre de coupes du monde remportées, avec un total impressionnant de 11 victoires individuelles en Coupe du monde dans les années 1980.
 

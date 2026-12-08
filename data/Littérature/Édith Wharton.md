@@ -29,9 +29,9 @@ culture_g_justification: "Romancière américaine primée et liée à Henry Jame
 
 ###### Questions
 
-Quelle auteure américaine, première femme à recevoir le [[Prix Pulitzer]] en 1921, a écrit le roman "[[Le Temps de l'innocence]]" ?
+Quelle auteure américaine, [[première femme]] à recevoir le [[Prix Pulitzer]] en 1921, a écrit le roman "[[Le Temps de l'innocence]]" ?
 
-Quelle romancière née en 1862 à [[New York]] est connue pour être la première femme à recevoir un diplôme honorifique de l'[[Université de Yale]] en 1923 ?
+Quelle romancière née en 1862 à [[New York]] est connue pour être la [[première femme]] à recevoir un diplôme honorifique de l'[[Université de Yale]] en 1923 ?
 
 Quelle autrice, amie de [[Henry James]], est réputée pour son roman "[[Chez les heureux du monde]]", publié en 1905 ?
 
@@ -39,7 +39,7 @@ Quelle autrice, amie de [[Henry James]], est réputée pour son roman "[[Chez le
 
 [[Édith Wharton]] est une romancière américaine renommée, née en 1862 à [[New York]] et décédée en 1937 à [[Saint-Brice-sous-Forêt]], en France. 
 
-En 1921, elle devint la première femme à recevoir le [[Prix Pulitzer]] pour son roman emblématique, [[The Age of Innocence]], qui explore la haute société new-yorkaise du XIXe siècle. 
+En 1921, elle devint la [[première femme]] à recevoir le [[Prix Pulitzer]] pour son roman emblématique, [[The Age of Innocence]], qui explore la haute société new-yorkaise du XIXe siècle. 
 
 Fait étonnant, peu connu : [[Édith Wharton]] possédait une telle passion pour les voyages qu'elle a écrit la majorité de son œuvre littéraire en résidence alternée entre sa maison en France et diverses destinations européennes. 
 

@@ -35,7 +35,7 @@ Quel pivot de basket-ball détient le record du plus grand nombre de rebonds lor
 
 ###### Description
 
-L'athlète français [[Rudy Gobert]] est né à [[Saint-Quentin]] en 1992, une ville située dans le département de l'Aisne en [[France]]. 
+L'athlète français [[Rudy Gobert]] est né à [[Saint-Quentin]] en 1992, une ville située dans le département de l'[[Aisne]] en [[France]]. 
 
 Mesurant 2,16 mètres, il est l'un des basketteurs les plus marquants de la [[NBA]], évoluant principalement au poste de pivot depuis son entrée dans la ligue en 2013 avec les [[Utah Jazz]]. 
 

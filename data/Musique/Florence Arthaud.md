@@ -34,7 +34,7 @@ Quel est le nom de la navigatrice qui a participé au clip de la chanson "[[Capi
 Comment s'appelle la navigatrice reconnue qui a inspiré [[Bernard Lavilliers]] pour sa chanson "[[La grande marée]]" sortie en 1994 ? <!-- score: 4 -->
 ###### Description
 
-[[Florence Arthaud]], surnommée "la Petite Fiancée de l'Atlantique", est une navigatrice française célèbre pour avoir remporté la [[Route du Rhum]] en 1990, devenant ainsi la première femme à réaliser cet exploit. 
+[[Florence Arthaud]], surnommée "la Petite Fiancée de l'Atlantique", est une navigatrice française célèbre pour avoir remporté la [[Route du Rhum]] en 1990, devenant ainsi la [[première femme]] à réaliser cet exploit. 
 
 Née à [[Boulogne-Billancourt]] en 1957, elle a commencé à naviguer dès son plus jeune âge, influencée par son père, éditeur et amateur de voile.
 

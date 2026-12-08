@@ -41,6 +41,6 @@ Qui a été révélée au public grâce à l'émission de télévision pour enfa
 
 Son single "Genie in a Bottle" a immédiatement propulsé [[Christina Aguilera]] au sommet des charts internationaux, établissant son succès planétaire.
 
-Fait étonnant, peu connu : en 2001, [[Christina Aguilera]] a remporté un Grammy Award pour la meilleure collaboration vocale pop grâce au morceau "Lady Marmalade", enregistrée avec [[Lil' Kim]], [[Mýa]], et [[Pink]], ce qui l'a placée parmi les rares artistes à avoir obtenu cette distinction pour une chanson collaborative.
+Fait étonnant, peu connu : en 2001, [[Christina Aguilera]] a remporté un [[Grammy Award]] pour la meilleure collaboration vocale pop grâce au morceau "[[Lady Marmalade]]", enregistrée avec [[Lil' Kim]], [[Mýa]], et [[Pink]], ce qui l'a placée parmi les rares artistes à avoir obtenu cette distinction pour une chanson collaborative.
 
-Outre sa carrière musicale, [[Christina Aguilera]] a également décroché une place de coach dans l'émission "The Voice" en 2011, démontrant son influence continue et son caractère déterminant dans l'industrie du divertissement.
+Outre sa carrière musicale, [[Christina Aguilera]] a également décroché une place de coach dans l'émission "[[The Voice]]" en 2011, démontrant son influence continue et son caractère déterminant dans l'industrie du divertissement.

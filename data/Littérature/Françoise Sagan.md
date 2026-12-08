@@ -27,7 +27,7 @@ culture_g_justification: "Figure emblématique de la littérature française d�
 
 ###### Questions
 
-Qui a emprunté son nom d'autrice à un roman de Marcel Proust ?
+Qui a emprunté son nom d'autrice à un roman de [[Marcel Proust]] ?
 
 Quel célèbre écrivain français a publié son premier roman, [[Bonjour tristesse]], en 1954 à l'âge de 18 ans ?
 

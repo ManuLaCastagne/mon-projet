@@ -30,7 +30,7 @@ revue_claude: 2026-12-01
 
 Quel ministre de [[Louis XVI]] a publié en 1781 le « Compte rendu au roi », révélant l'état des finances royales ?
 
-Quel ministre des Finances, dont le renvoi le 11 juillet 1789 a précipité la prise de la Bastille, était le père de [[Madame de Staël]] ?
+Quel ministre des Finances, dont le renvoi le 11 juillet 1789 a précipité la prise de la [[Bastille]], était le père de [[Madame de Staël]] ?
 
 Quel banquier genevois, ministre des Finances de [[Louis XVI]], partage son nom avec un hôpital pédiatrique de [[Paris]] fondé par son épouse ?
 

@@ -39,8 +39,8 @@ Quel écrivain, né sous le nom de [[Roman Kacew]] en 1914 à [[Vilnius]], est d
 
 [[Romain Gary]], né [[Roman Kacew]] en 1914 à [[Vilnius]], est un auteur français célèbre pour avoir remporté deux fois le [[Prix Goncourt]], ce qui est une exception puisque ce prix prestigieux ne peut normalement être attribué qu'une seule fois à un même écrivain. 
 
-Il l'a d'abord remporté en 1956 pour son roman "Les Racines du ciel" et de nouveau, sous le pseudonyme d'[[Émile Ajar]], en 1975 avec "La Vie devant soi". 
+Il l'a d'abord remporté en 1956 pour son roman "Les Racines du ciel" et de nouveau, sous le pseudonyme d'[[Émile Ajar]], en 1975 avec "La [[Vie devant soi]]". 
 
 Non seulement ce double prix constitue un record, mais le mystère entourant ses identités littéraires a entretenu un suspense littéraire avec l'une des plus grandes mystifications du XXe siècle.
 
-En dehors de sa carrière littéraire, [[Romain Gary]] a également été aviateur pendant la Seconde Guerre mondiale, ce qui alimente ses œuvres d'un riche arrière-plan personnel et historique.
+En dehors de sa carrière littéraire, [[Romain Gary]] a également été aviateur pendant la [[Seconde Guerre mondiale]], ce qui alimente ses œuvres d'un riche arrière-plan personnel et historique.

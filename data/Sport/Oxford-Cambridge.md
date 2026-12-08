@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quelle course d'aviron annuelle oppose depuis 1829 deux universités anglaises sur la Tamise ?
+Quelle course d'aviron annuelle oppose depuis 1829 deux universités anglaises sur la [[Tamise]] ?
 
 Quel affrontement universitaire anglais de rugby, disputé depuis 1872, s'est longtemps joué à [[Twickenham Stadium]] ?
 

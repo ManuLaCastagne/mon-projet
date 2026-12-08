@@ -32,7 +32,7 @@ culture_g_justification: "Chanson très connue de Cabrel et de la variété fran
 
 Quelle chanson de [[Francis Cabrel]], sortie en 1994, explore le thème de l'amour éternel à travers trois temps différents ?
 
-Quel titre emblématique de l'album [[Samedi soir sur la Terre]] a renforcé le statut de Francis Cabrel comme l'un des plus grands auteurs-compositeurs-interprètes français ?
+Quel titre emblématique de l'album [[Samedi soir sur la Terre]] a renforcé le statut de [[Francis Cabrel]] comme l'un des plus grands auteurs-compositeurs-interprètes français ?
 
 Quelle chanson de [[Francis Cabrel]] a été utilisée dans le film [[La Belle Verte]] de [[Coline Serreau]] en 1996 comme bande originale pour ses paroles émouvantes ? <!-- score: 4 -->
 

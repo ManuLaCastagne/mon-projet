@@ -26,7 +26,7 @@ culture_g_justification: "Groupe féminin central de la Motown, relié à Diana 
 
 ###### Questions
 
-Quel célèbre groupe féminin fondé en 1959 à Détroit a popularisé la chanson « [[Where Did Our Love Go]] » en 1964? <!-- score: 4 -->
+Quel célèbre groupe féminin fondé en 1959 à [[Détroit]] a popularisé la chanson « [[Where Did Our Love Go]] » en 1964? <!-- score: 4 -->
 
 Dans les années 60, quel groupe vocal [[Diana Ross]] a-t-elle formé avec notamment Mary Wilson, disparue en février 2021 ?
 

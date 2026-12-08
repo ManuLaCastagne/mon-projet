@@ -41,7 +41,7 @@ Quel architecte a conçu la tour de béton armé qui porte son nom près de la g
 
 [[Auguste Perret]] fut un architecte français renommé, né en 1874 et décédé en 1954, pionnier dans l'utilisation du béton armé. En 1923, il acheva la construction du [[Théâtre des Champs-Élysées]] à [[Paris]], une œuvre majeure qui fut l'un des premiers bâtiments où le béton armé était exposé et non dissimulé par des ornements traditionnels. 
 
-Fait étonnant : en 1945, lorsqu'une grande partie du [[Havre]] fut détruite pendant la Seconde Guerre mondiale, [[Auguste Perret]] fut chargé de la reconstruction de la ville, une tâche monumentale qui aboutit au classement du centre reconstruit du [[Havre]] au patrimoine mondial de l'UNESCO en 2005. 
+Fait étonnant : en 1945, lorsqu'une grande partie du [[Havre]] fut détruite pendant la [[Seconde Guerre mondiale]], [[Auguste Perret]] fut chargé de la reconstruction de la ville, une tâche monumentale qui aboutit au classement du centre reconstruit du [[Havre]] au patrimoine mondial de l'UNESCO en 2005. 
 
 Enfin, son influence s'étendit bien au-delà de la France, son approche moderniste inspirant de nombreux architectes contemporains, marquant ainsi le début d'une nouvelle ère dans l'architecture moderne.
 

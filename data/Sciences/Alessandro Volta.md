@@ -26,7 +26,7 @@ indice_6 :
 
 Quelle personnalité italienne est à l'origine de l'invention de la pile voltaïque en [[1800]], permettant la création du courant continu fiable pour la première fois ?
 
-Quel physicien italien du [[18e siècle]] a donné son nom à l'unité de mesure de la tension électrique dans le système international d'unités, le [[volt]] ?
+Quel physicien italien du [[18e siècle]] a donné son nom à l'[[Unité de mesure|unité de mesure]] de la tension électrique dans le système international d'unités, le [[volt]] ?
 
 ###### Description
 

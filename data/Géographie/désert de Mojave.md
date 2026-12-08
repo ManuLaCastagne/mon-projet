@@ -29,7 +29,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle étendue aride d'environ 40 000 km², surtout dans le sud de la Californie mais débordant sur le Nevada et l'Arizona, abrite la ville de [[Las Vegas]] ?
+Quelle étendue aride d'environ 40 000 km², surtout dans le sud de la Californie mais débordant sur le Nevada et l'[[Arizona]], abrite la ville de [[Las Vegas]] ?
 
 Dans quelle région aride se trouve la vallée de la Mort, où l'on a relevé 56,7 °C le 10 juillet 1913 ?
 

@@ -36,7 +36,7 @@ Dans quel roman d'[[Alexandre Dumas]] un marin évadé déterre-t-il le trésor 
 
 Le roman [[Le Comte de Monte-Cristo]], écrit par [[Alexandre Dumas]] et publié entre 1844 et 1846, est une œuvre phare de la littérature française qui raconte l'histoire de [[Edmond Dantès]], un marin injustement emprisonné. 
 
-Incarcéré au Château d'If, il parvient à s'évader après quatorze années de captivité, grâce à un plan audacieux, et découvre un fabuleux trésor sur l'île de Monte-Cristo. 
+Incarcéré au [[Château d'If]], il parvient à s'évader après quatorze années de captivité, grâce à un plan audacieux, et découvre un fabuleux trésor sur l'île de Monte-Cristo. 
 
 Ce trésor lui permet de se créer une nouvelle identité en devenant le puissant [[Le Comte de Monte-Cristo]], avec pour objectif de se venger de ceux qui l'ont trahi et emprisonné. 
 

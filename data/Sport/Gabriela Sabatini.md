@@ -35,6 +35,6 @@ Quelle légende du tennis a lancé une marque de parfum à son nom en [[1989]] ?
 
 ###### Description
 
-[[Gabriela Sabatini]] est une légende du tennis féminin originaire de Buenos Aires, où elle est née le 16 mai 1970. Étonnamment, elle a été la première joueuse de tennis féminine à remporter une médaille d'argent dans l'histoire des Jeux olympiques modernes pour son pays, un exploit qu'elle a accompli aux [[Jeux olympiques de Séoul]] en [[1988]]. 
+[[Gabriela Sabatini]] est une légende du tennis féminin originaire de [[Buenos Aires]], où elle est née le 16 mai 1970. Étonnamment, elle a été la première joueuse de tennis féminine à remporter une médaille d'argent dans l'histoire des [[Jeux Olympiques|Jeux olympiques]] modernes pour son pays, un exploit qu'elle a accompli aux [[Jeux olympiques de Séoul]] en [[1988]]. 
 
 Elle est surtout connue pour sa victoire impressionnante à l'[[US Open]] en [[1990]], lorsqu'elle a battu [[Steffi Graf]] en finale. En 1989, elle a également reçu le prestigieux prix du [[WTA Player Service Award]], récompensant son esprit sportif et son professionnalisme sur le circuit.

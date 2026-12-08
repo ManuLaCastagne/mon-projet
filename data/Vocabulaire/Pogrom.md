@@ -22,7 +22,7 @@ indice_6 :
 
 Quel terme est utilisé pour décrire les attaques violentes et souvent meurtrières contre les populations juives dans le [[Russie]] impériale, particulièrement à la fin du XIXe et début du XXe siècle ?
 
-Comment appelle-t-on les vagues de violences antisémites qui ont marqué l'histoire avec des incidents notables à [[Kiev]], [[Odessa]] et d'autres villes de l'Empire russe avant la Première Guerre mondiale ?
+Comment appelle-t-on les vagues de violences antisémites qui ont marqué l'histoire avec des incidents notables à [[Kiev]], [[Odessa]] et d'autres villes de l'Empire russe avant la [[Première Guerre mondiale]] ?
 
 Quel mot issu du russe signifie littéralement "destruction" ou "dévaster" et est employé pour désigner les émeutes antisémites organisées qui ont eu lieu en [[Europe]] de l'Est ?
 

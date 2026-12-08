@@ -27,9 +27,9 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Dans quelle région française la côte de granit rose s'étend-elle de Perros-Guirec à Trébeurden ?
+Dans quelle région française la côte de granit rose s'étend-elle de [[Perros-Guirec]] à Trébeurden ?
 
-Dans quelle région française se trouve la forêt de Paimpont, souvent identifiée à la Brocéliande des légendes arthuriennes ?
+Dans quelle région française se trouve la forêt de [[Paimpont]], souvent identifiée à la Brocéliande des légendes arthuriennes ?
 
 ###### Description
 

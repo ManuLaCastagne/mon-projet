@@ -41,4 +41,4 @@ Avant cela, il avait une carrière militaire impressionnante, s'illustrant lors 
 
 Fait étonnant, après sa carrière militaire, le Duc devint deux fois Premier ministre du [[Royaume-Uni]], d'abord de 1828 à 1830 puis brièvement en 1834, ce qui démontre sa capacité à exceller dans des domaines très variés. 
 
-Un record associé à ses exploits est que la chaussure emblématique, la "Wellington Boot", tire son nom de cet homme exceptionnel, devenue extrêmement populaire dès le début du XIXe siècle grâce à son influence.
+Un record associé à ses exploits est que la chaussure emblématique, la "[[Wellington]] Boot", tire son nom de cet homme exceptionnel, devenue extrêmement populaire dès le début du XIXe siècle grâce à son influence.

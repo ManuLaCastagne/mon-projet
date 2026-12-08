@@ -27,7 +27,7 @@ culture_g_justification: "Écrivaine très rentable grâce à L’Amant, au prix
 
 ###### Questions
 
-En 1950, quelle romancière évoque la vie d'une famille en Indochine dans "[[Un Barrage contre le Pacifique]]" ?
+En 1950, quelle romancière évoque la vie d'une famille en [[Indochine]] dans "[[Un Barrage contre le Pacifique]]" ?
 
 Quel auteur, né en 1914, à [[Saigon]], a écrit le roman [[L'Amant]] qui a remporté le [[Prix Goncourt]] en 1984 ? 
 
@@ -37,7 +37,7 @@ Quel célèbre auteur français a publié les œuvres [[Le Vice-consul]] en 1966
 
 ###### Description
 
-[[Marguerite Duras]] est une romancière, dramaturge et scénariste française, née le 4 avril 1914 à [[Saigon]], alors en Indochine française. 
+[[Marguerite Duras]] est une romancière, dramaturge et scénariste française, née le 4 avril 1914 à [[Saigon]], alors en [[Indochine]] française. 
 
 Elle est notamment connue pour son œuvre emblématique, "[[L'Amant]]", publiée en 1984, qui remporte le [[Prix Goncourt]] la même année.
 

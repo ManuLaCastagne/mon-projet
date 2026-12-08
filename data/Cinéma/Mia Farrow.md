@@ -29,7 +29,7 @@ culture_g_justification: "Actrice connue par Rosemary’s Baby, Woody Allen, Sin
 
 Dans Rosemary's Baby de [[Roman Polanski]] sorti en 1968, qui incarne une jeune femme enceinte vivant à [[New York]], convaincue que sa grossesse cache quelque chose de sinistre ? <!-- score: 5 -->
 
-En 1991, quelle actrice principale du film "[[Alice]]", fut la [[muse]] de Woody Allen ?
+En 1991, quelle actrice principale du film "[[Alice]]", fut la [[muse]] de [[Woody Allen]] ?
 
 En 1992, qui se sépare du réalisateur [[Woody Allen]], l'accusant de comportements inappropriés avec leur fille adoptive de sept ans, Dylan ? <!-- score: 5 -->
 

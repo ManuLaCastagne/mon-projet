@@ -33,8 +33,8 @@ Quel acteur, connu pour ses rôles comiques, a commencé sa carrière en tant qu
 
 Quel acteur a incarné le personnage principal de la série de films parodiques "Y a-t-il un flic pour sauver..." à partir de 1988 ?
 
-Qui a interprété Frank Drebin dans le film "Y a-t-il un pilote dans l'avion ?" en 1980 ? <!-- score: 2 -->
+Qui a interprété Frank Drebin dans le film "[[Y a-t-il un pilote dans l'avion]] ?" en 1980 ? <!-- score: 2 -->
 
 ###### Description
 
-[[Leslie Nielsen]] est un acteur canadien, né le 11 février 1926 à [[Regina]], dans la province de [[Saskatchewan]]. Il est devenu célèbre pour ses rôles dans les films humoristiques tels que [["Y a-t-il un pilote dans l'avion ?"]] en 1980 et la série de films [["Y a-t-il un flic..."]] commencée en 1988 avec [["Y a-t-il un flic pour sauver la reine ?"]]. Avant sa carrière dans la comédie, Nielsen a joué dans de nombreux films et séries télévisées dans les années 1950 et 1960, incluant le rôle du commandant [[John J. Adams]] dans [["Planète interdite"]] (1956). Leslie Nielsen est décédé le 28 novembre 2010 à [[Fort Lauderdale]], en Floride, laissant derrière lui une légende de la comédie parodique.
+[[Leslie Nielsen]] est un acteur canadien, né le 11 février 1926 à [[Regina]], dans la province de [[Saskatchewan]]. Il est devenu célèbre pour ses rôles dans les films humoristiques tels que [["Y a-t-il un pilote dans l'avion ?"]] en 1980 et la série de films [["Y a-t-il un flic..."]] commencée en 1988 avec [["Y a-t-il un flic pour sauver la reine ?"]]. Avant sa carrière dans la comédie, Nielsen a joué dans de nombreux films et séries télévisées dans les années 1950 et 1960, incluant le rôle du commandant [[John J. Adams]] dans [["Planète interdite"]] (1956). Leslie Nielsen est décédé le 28 novembre 2010 à [[Fort Lauderdale]], en [[Floride]], laissant derrière lui une légende de la comédie parodique.

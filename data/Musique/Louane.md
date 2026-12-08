@@ -30,7 +30,7 @@ culture_g_justification: "Personnalité très connue de la chanson et du cinéma
 
 ###### Questions
 
-Quel est le nom de l'artiste qui a remporté le [[César]] du Meilleur Espoir Féminin en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
+Quel est le nom de l'artiste qui a remporté le [[César]] du [[Meilleur Espoir Féminin]] en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
 
 Quelle chanteuse originaire d'[[Hénin-Beaumont]] a participé en 2009 à "[[L'école des stars]]" avant de se faire remarquer dans "[[The Voice]]" à 17 ans?
 
@@ -40,7 +40,7 @@ Quel est le nom de l'interprète de la chanson "[[Jour 1]]", extraite de l'album
 
 ###### Description
 
-[[Louane]] Emera, connue principalement sous son prénom de scène, a commencé sa carrière dans la musique en participant à « The Voice : la plus belle voix » en 2013, où elle a atteint les demi-finales.
+[[Louane]] Emera, connue principalement sous son prénom de scène, a commencé sa carrière dans la musique en participant à « [[The Voice]] : la plus belle voix » en 2013, où elle a atteint les demi-finales.
 
 Née à [[Hénin-Beaumont]] en 1996, [[Louane]] a su conquérir le cœur du grand public français avec son premier album « Chambre 12 », sorti en 2015, qui a été certifié disque de diamant en seulement quatre mois.
 

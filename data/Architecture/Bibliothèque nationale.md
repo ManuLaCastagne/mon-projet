@@ -33,7 +33,7 @@ revue_claude: 2026-12-07
 
 Quel bâtiment parisien, achevé en 1995 par [[Dominique Perrault]], compte quatre tours d'angle en forme de livres ouverts ?
 
-Quelle institution française doit à l'ordonnance de Montpellier, signée par [[François Ier]] en 1537, l'origine du dépôt légal ?
+Quelle institution française doit à l'ordonnance de [[Montpellier]], signée par [[François Ier]] en 1537, l'origine du dépôt légal ?
 
 ###### Description
 

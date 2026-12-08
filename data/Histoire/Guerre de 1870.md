@@ -35,7 +35,7 @@ Quel événement est déclenché par la dépêche d'[[Ems]] controversée en [[1
 
 ###### Description
 
-La [[Guerre de 1870]], également connue sous le nom de [[Guerre franco-prussienne]], est un conflit qui s'est déroulé entre [[la France]] et les États allemands dirigés par la [[Prusse]] de [[juillet 1870]] à [[mai 1871]]. Le conflit a abouti à la défaite de [[la France]] et à la chute du Second Empire dirigé par [[Napoléon III]], menant à la proclamation de l'Empire allemand le 18 janvier 1871.
+La [[Guerre de 1870]], également connue sous le nom de [[Guerre franco-prussienne]], est un conflit qui s'est déroulé entre [[la France]] et les États allemands dirigés par la [[Prusse]] de [[juillet 1870]] à [[mai 1871]]. Le conflit a abouti à la défaite de [[la France]] et à la chute du [[Second Empire]] dirigé par [[Napoléon III]], menant à la proclamation de l'Empire allemand le 18 janvier 1871.
 
 En un fait peu connu, le célèbre siège de [[Paris]] a duré environ quatre mois jusqu'en [[janvier 1871]], au cours duquel les habitants de la capitale ont dû abattre et consommer les animaux du [[Jardin des Plantes]], y compris les éléphants [[Castor]] et [[Pollux]], pour survivre. 
 

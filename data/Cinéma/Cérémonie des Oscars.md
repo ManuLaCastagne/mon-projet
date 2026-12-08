@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quelles récompenses, remises chaque année depuis 1929 par l'Academy of Motion Picture Arts and Sciences, saluent le cinéma ?
 
-Lors de quelle remise de prix [[Hattie McDaniel]] est-elle devenue en 1940 la première Afro-Américaine récompensée, pour « Autant en emporte le vent » ?
+Lors de quelle remise de prix [[Hattie McDaniel]] est-elle devenue en 1940 la première Afro-Américaine récompensée, pour « [[Autant en emporte le vent]] » ?
 
 ###### Description
 

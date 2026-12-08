@@ -35,7 +35,7 @@ Question : Nous sommes reliées par une passerelle vitrée entre les 41e et 42e 
 ![[Carte_Tours Petronas.png]]
 ###### Questions
 
-Quelles tours jumelles de Kuala Lumpur, conçues par l'architecte argentin [[César Pelli]], sont les plus hautes tours jumelles du monde ?
+Quelles tours jumelles de [[Kuala Lumpur]], conçues par l'architecte argentin [[César Pelli]], sont les plus hautes tours jumelles du monde ?
 
 Quels gratte-ciel de Malaisie ont dépassé en 1998 la tour Sears de Chicago comme plus hauts immeubles du monde ?
 

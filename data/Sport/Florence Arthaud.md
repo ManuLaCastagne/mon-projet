@@ -27,7 +27,7 @@ culture_g_justification: "Navigatrice française emblématique, Arthaud est fré
 
 ###### Questions
 
-Quel marin a été la première femme à remporter la [[Route du Rhum]] en [[1990]] ?
+Quel marin a été la [[première femme]] à remporter la [[Route du Rhum]] en [[1990]] ?
 
 Quel navigateur est connu comme "la petite fiancée de l'[[Atlantique]]" suite à sa victoire historique en solitaire en [[1990]] ?
 

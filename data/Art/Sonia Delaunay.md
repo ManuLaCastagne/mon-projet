@@ -31,9 +31,9 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quelle artiste a été, en 1964, la première femme exposée de son vivant au [[Musée du Louvre|Louvre]] ?
+Quelle artiste a été, en 1964, la [[première femme]] exposée de son vivant au [[Musée du Louvre|Louvre]] ?
 
-Quelle artiste a conçu en 1918 les costumes du ballet « Cléopâtre » pour les Ballets russes de [[Serge de Diaghilev]] ?
+Quelle artiste a conçu en 1918 les costumes du ballet « Cléopâtre » pour les [[Ballets Russes|Ballets russes]] de [[Serge de Diaghilev]] ?
 
 Quelle artiste, née en 1885 dans l'Empire russe, a cofondé l'[[orphisme]] avec son mari Robert ?
 
@@ -43,7 +43,7 @@ Quelle artiste, née en 1885 dans l'Empire russe, a cofondé l'[[orphisme]] avec
 
 En 1910, elle épouse le peintre [[Robert Delaunay]], avec qui elle fonde le mouvement artistique connu sous le nom de "Simultanéisme", qui exploite les contrastes de couleurs pour créer des effets visuels dynamiques. 
 
-Fait étonnant, elle est la première femme à recevoir une exposition rétrospective de son vivant au [[Musée du Louvre]] en 1964, ce qui était alors un véritable exploit pour une artiste féminine. 
+Fait étonnant, elle est la [[première femme]] à recevoir une exposition rétrospective de son vivant au [[Musée du Louvre]] en 1964, ce qui était alors un véritable exploit pour une artiste féminine. 
 
 [[Sonia Delaunay]] est également connue pour avoir appliqué ses théories de couleur à la mode et au design textile, influençant ainsi des domaines bien au-delà de la peinture traditionnelle.
 

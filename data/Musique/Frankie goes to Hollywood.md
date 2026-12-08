@@ -41,7 +41,7 @@ Quel groupe a connu un phénoménal succès international avec leur album "[[Wel
 
 ###### Description
 
-[[Frankie Goes to Hollywood]] est un groupe britannique formé en 1980 à Liverpool, qui a rapidement marqué l'histoire de la musique pop avec son style provocateur et ses morceaux emblématiques. 
+[[Frankie Goes to Hollywood]] est un groupe britannique formé en 1980 à [[Liverpool]], qui a rapidement marqué l'histoire de la musique pop avec son style provocateur et ses morceaux emblématiques. 
 
 Leur single "[[Relax]]", sorti en 1983, a connu un succès fulgurant malgré (ou peut-être à cause de) sa censure de la BBC, atteignant finalement la première place des charts britanniques.
 

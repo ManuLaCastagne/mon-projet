@@ -38,7 +38,7 @@ Qui dirige l'[[Institut Lumière]] de [[Lyon]] et a lancé en 2009 le [[Festival
 
 ###### Description
 
-[[Thierry Frémaux]] est un personnage influent dans le monde du [[cinéma]] français et international. Né en 1960, il est principalement connu pour son rôle de délégué général du prestigieux Festival de Cannes, poste qu'il occupe depuis 2007 après avoir été directeur artistique depuis 2001. En parallèle, Thierry Frémaux est également directeur de l'[[Institut Lumière]] à [[Lyon]], où il s'efforce de préserver et promouvoir l'héritage cinématographique initié par les frères [[lumière]]. Sa contribution notable au 7ème art lui a valu d'être fait Chevalier de la [[Légion d'honneur]] en 2012, reconnaissant ainsi son impact significatif sur la scène culturelle internationale.
+[[Thierry Frémaux]] est un personnage influent dans le monde du [[cinéma]] français et international. Né en 1960, il est principalement connu pour son rôle de délégué général du prestigieux [[Festival de Cannes]], poste qu'il occupe depuis 2007 après avoir été directeur artistique depuis 2001. En parallèle, Thierry Frémaux est également directeur de l'[[Institut Lumière]] à [[Lyon]], où il s'efforce de préserver et promouvoir l'héritage cinématographique initié par les frères [[lumière]]. Sa contribution notable au 7ème art lui a valu d'être fait Chevalier de la [[Légion d'honneur]] en 2012, reconnaissant ainsi son impact significatif sur la scène culturelle internationale.
 
 ###### Archives questions
 

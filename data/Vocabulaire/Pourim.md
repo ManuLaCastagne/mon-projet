@@ -31,7 +31,7 @@ Quel est le nom de la fête juive où les enfants se déguisent pour commémorer
 
 ###### Description
 
-Pourim est une [[fête juive]] célébrant la délivrance des Juifs dans l'Empire perse, tel que relaté dans le Livre d'Esther. 
+Pourim est une [[fête juive]] célébrant la délivrance des Juifs dans l'[[Empire perse]], tel que relaté dans le Livre d'Esther. 
 
 Elle commémore les événements où [[Esther]], reine de Perse, et son cousin [[Mardochée]] ont déjoué le complot d'[[Haman]] visant à exterminer le peuple juif. 
 

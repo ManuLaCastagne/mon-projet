@@ -27,17 +27,17 @@ culture_g_justification: "Septuple champion du monde et première grande star no
 
 ###### Questions
 
-Quel pilote de Formule 1 britannique a enregistré un disque avec [[Christina Aguilera]] ?
+Quel pilote de [[Formule 1]] britannique a enregistré un disque avec [[Christina Aguilera]] ?
 
-Quel pilote de Formule 1 britannique a remporté son premier championnat du monde avec [[McLaren]] en [[2008]] ?
+Quel pilote de [[Formule 1]] britannique a remporté son premier championnat du monde avec [[McLaren]] en [[2008]] ?
 
-Quel pilote de [[Mercedes]] a égalé le record de [[Michael Schumacher]] avec sept titres de champion du monde de Formule 1 en [[2020]] ?
+Quel pilote de [[Mercedes]] a égalé le record de [[Michael Schumacher]] avec sept titres de champion du monde de [[Formule 1]] en [[2020]] ?
 
-Quel célèbre pilote de Formule 1 a effectué un tour de piste sur le circuit du [[Nürburgring Nordschleife]] à bord d'une [[Mercedes-AMG One]] en [[2023]] ?
+Quel célèbre pilote de [[Formule 1]] a effectué un tour de piste sur le circuit du [[Nürburgring Nordschleife]] à bord d'une [[Mercedes-AMG One]] en [[2023]] ?
 
 ###### Description
 
-[[Lewis Hamilton]], pilote de Formule 1 britannique de renom, est né à [[Stevenage]] le 7 janvier 1985 en [[Angleterre]].  
+[[Lewis Hamilton]], pilote de [[Formule 1]] britannique de renom, est né à [[Stevenage]] le 7 janvier 1985 en [[Angleterre]].  
   
 Il a débuté sa carrière en F1 avec l'écurie [[McLaren]] en 2007, remportant son premier championnat du monde dès l'année suivante en 2008.  
   

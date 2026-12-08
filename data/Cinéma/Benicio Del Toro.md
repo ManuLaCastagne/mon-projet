@@ -38,7 +38,7 @@ Quel acteur reçoit le prix d'interprétation masculine à Cannes en 2008 pour s
 
 ###### Description
 
-[[Benicio Del Toro]] est un acteur portoricain renommé pour ses rôles intenses et variés dans l'industrie cinématographique. Il a remporté un Oscar du meilleur acteur dans un second rôle en 2001 pour son interprétation dans le film "[[Traffic]]", réalisé par [[Steven Soderbergh]]. Del Toro est également célèbre pour son rôle du charismatique [[Dr. Gonzo]] dans "[[Las Vegas Parano]]" sorti en 1998, aux côtés de [[Johnny Depp]]. En 2008, il incarne le révolutionnaire [[Ernesto "Che" Guevara]] dans "[[Che]]", un film en deux parties qui lui a valu le prix d'interprétation masculine au Festival de Cannes.
+[[Benicio Del Toro]] est un acteur portoricain renommé pour ses rôles intenses et variés dans l'industrie cinématographique. Il a remporté un Oscar du meilleur acteur dans un second rôle en 2001 pour son interprétation dans le film "[[Traffic]]", réalisé par [[Steven Soderbergh]]. Del Toro est également célèbre pour son rôle du charismatique [[Dr. Gonzo]] dans "[[Las Vegas Parano]]" sorti en 1998, aux côtés de [[Johnny Depp]]. En 2008, il incarne le révolutionnaire [[Ernesto "Che" Guevara]] dans "[[Che]]", un film en deux parties qui lui a valu le prix d'interprétation masculine au [[Festival de Cannes]].
 
 ###### Archives questions
 

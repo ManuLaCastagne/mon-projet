@@ -34,7 +34,7 @@ Quelle Première dame des États-Unis, née Pierce à Flushing en 1925, a épous
 
 ###### Description
 
-[[Barbara Bush]], née le 8 juin 1925, était l'épouse de [[George H. W. Bush]], 41e président des États-Unis, et elle a été Première dame de 1989 à 1993. 
+[[Barbara Bush]], née le 8 juin 1925, était l'épouse de [[George H. W. Bush]], 41e [[Président des États-Unis|président des États-Unis]], et elle a été Première dame de 1989 à 1993. 
 
 Un fait étonnant et peu connu est qu'elle est l'une des rares femmes à avoir été à la fois la femme d'un président et la mère d'un autre, [[George W. Bush]], devenu le 43e président des États-Unis en 2001. 
 

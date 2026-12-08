@@ -28,7 +28,7 @@ culture_g_justification: "Magazine emblématique de M6, régulièrement interrog
 
 ###### Questions
 
-Emission de télévision française diffusée pour la 1re fois le 7 mars 1993 en soirée, je dois la musique de mon générique à [[Michel Jonasz]]. M'intéressant tous les 15 jours, à des sujets de société à travers des reportages, j'ai été notamment animée par [[Mélissa Theuriau]], depuis ma création par Patrick de Carolis...
+Emission de télévision française diffusée pour la 1re fois le 7 mars 1993 en soirée, je dois la musique de mon générique à [[Michel Jonasz]]. M'intéressant tous les 15 jours, à des sujets de société à travers des reportages, j'ai été notamment animée par [[Mélissa Theuriau]], depuis ma création par [[Patrick de Carolis]]...
 
 Quel programme de [[M6]], lancé en 1993, est connu pour ses enquêtes et reportages d'investigation sur des sujets de société variés ?
 ###### Description

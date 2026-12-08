@@ -29,13 +29,13 @@ Quel [[pape]], successeur de [[Sixte IV]], a été élu en l'année 1484 et est 
 
 Quel souverain pontife régnait lors de la publication de la bulle papale [[Summis desiderantes affectibus]] en 1484, qui a renforcé les pratiques inquisitoriales contre la sorcellerie ?
 
-Quel chef de l'Église catholique est décédé en 1492 et fut le premier pape officiellement reconnu pour avoir eu plusieurs enfants illégitimes en tant que cardinal ?
+Quel chef de l'[[Église catholique]] est décédé en 1492 et fut le premier pape officiellement reconnu pour avoir eu plusieurs enfants illégitimes en tant que cardinal ?
 
 ###### Description
 
 [[Innocent VIII]], né le 21 août 1432 à [[Gênes]], en Italie, est devenu pape en 1484 et a régné jusqu'à sa mort en 1492. 
 
-Il est connu pour avoir été le premier pape à officialiser l'usage de la dette publique, empruntant des fonds pour financer ses projets, un fait étonnant qui marque un tournant économique au sein de l'Église catholique. 
+Il est connu pour avoir été le premier pape à officialiser l'usage de la dette publique, empruntant des fonds pour financer ses projets, un fait étonnant qui marque un tournant économique au sein de l'[[Église catholique]]. 
 
 En 1492, en reconnaissance de son règne, une sculpture funéraire en marbre a été réalisée par [[Antonio del Pollaiuolo]] qui marqua l'histoire comme le premier tombeau papal sur lequel le gisant était représenté à la fois vivant et mort. 
 

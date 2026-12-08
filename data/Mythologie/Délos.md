@@ -26,9 +26,9 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Sur quelle île des Cyclades [[Léto]] a-t-elle donné naissance à [[Apollon]] et à [[Artémis]] ?
+Sur quelle île des [[Cyclades]] [[Léto]] a-t-elle donné naissance à [[Apollon]] et à [[Artémis]] ?
 
-Quelle petite île des Cyclades, voisine de Mykonos, est inscrite au patrimoine mondial depuis 1990 ?
+Quelle petite île des [[Cyclades]], voisine de [[Mykonos]], est inscrite au patrimoine mondial depuis 1990 ?
 
 ###### Description
 

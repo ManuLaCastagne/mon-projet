@@ -43,7 +43,7 @@ Quelle sainte catholique, figure centrale de la [[Contre-Réforme]], a été can
 
 Elle a vécu au XVIe siècle et est connue pour sa profonde spiritualité et ses visions mystiques, ayant été canonisée en 1622 par le pape [[Grégoire XV]]. 
 
-Un fait étonnant à propos de [[Thérèse]] est qu'elle fut la première femme nommée [[Docteure de l'Église]], titre que lui conféra [[Paul VI]] en 1970, plus de 450 ans après sa naissance. 
+Un fait étonnant à propos de [[Thérèse]] est qu'elle fut la [[première femme]] nommée [[Docteure de l'Église]], titre que lui conféra [[Paul VI]] en 1970, plus de 450 ans après sa naissance. 
 
 En plus de ses écrits spirituels, [[Thérèse d'Avila|Sainte-Thérèse-d'Avila]] est aussi notable pour avoir fondé 17 couvents de carmélites réformées de son vivant.
 

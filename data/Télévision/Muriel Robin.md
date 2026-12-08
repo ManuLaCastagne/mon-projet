@@ -38,7 +38,7 @@ Quelle humoriste reçoit en 2007 un [[International Emmy Award]] pour [[Marie Be
 
 [[Muriel Robin]] commence sa carrière à la télévision dans les années 1990 et se fait connaître du grand public grâce à ses performances dans des sketches humoristiques, notamment son adaptation du célèbre monologue "La Réunification de [[Fernand Raynaud]]". 
 
-En 2006, elle devient la première femme à se voir attribuer la Victoire de la Musique pour ses spectacles d'humour, un record soulignant son impact considérable dans le paysage comique français. 
+En 2006, elle devient la [[première femme]] à se voir attribuer la Victoire de la Musique pour ses spectacles d'humour, un record soulignant son impact considérable dans le paysage comique français. 
 
 [[Muriel Robin]] est également reconnue pour son rôle dans des téléfilms à succès comme "Le Premier Oublié" de 2019, où elle joue aux côtés de [[Matt Pokora]]. 
 

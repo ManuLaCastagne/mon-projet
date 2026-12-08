@@ -31,11 +31,11 @@ Quel [[chancelier ouest-allemand]], en fonction de [[1974]] à [[1982]], était 
 
 Quel leader politique a dirigé la [[République fédérale d'Allemagne]] durant l'époque du [[terrorisme de la Fraction Armée Rouge]] et a pris des mesures drastiques en [[1977]] pour résoudre la [[crise des otages de la Lufthansa]]?
 
-Quel politicien a joué un rôle clé dans la réponse de l'[[Allemagne de l'Ouest]] à la [[crise du pétrole de 1973]], alors qu'il était ministre des [[Finances]], avant de devenir chancelier?
+Quel politicien a joué un rôle clé dans la réponse de l'[[Allemagne de l'Ouest]] à la [[crise du pétrole de 1973]], alors qu'il était ministre des [[Finances]], avant de devenir [[chancelier]]?
 
 ###### Description
 
-[[Helmut Schmidt]] est né en 1918 à [[Hambourg]], en [[Allemagne]], et a occupé le poste de Chancelier fédéral de 1974 à 1982, succédant à [[Willy Brandt]].  
+[[Helmut Schmidt]] est né en 1918 à [[Hambourg]], en [[Allemagne]], et a occupé le poste de [[chancelier|Chancelier]] fédéral de 1974 à 1982, succédant à [[Willy Brandt]].  
 
 Son mandat a été marqué par une gestion habile des crises économiques des années 1970, poursuivant des politiques d'austérité budgétaire pour stabiliser l'économie allemande.  
 

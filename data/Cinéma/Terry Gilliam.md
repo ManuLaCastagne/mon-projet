@@ -32,7 +32,7 @@ Quel réalisateur américain, naturalisé britannique en 1968, renonce à la nat
 
 Quel ancien membre des [[Monty Python]] coécrit avec [[Tom Stoppard]] le scénario de « [[Brazil]] » (1985) ?
 
-Quel membre des [[Monty Python]] est né en 1940 à [[Minneapolis]], dans le Minnesota ?
+Quel membre des [[Monty Python]] est né en 1940 à [[Minneapolis]], dans le [[Minnesota]] ?
 
 ###### Description
 

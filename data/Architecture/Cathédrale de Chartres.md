@@ -37,11 +37,11 @@ Quel sanctuaire gothique d'[[Eure-et-Loir]] a été reconstruit pour l'essentiel
 
 Quel sanctuaire de la [[Beauce]], inscrit au patrimoine mondial en 1979, possède un labyrinthe dessiné sur le sol de sa nef ?
 
-Quel sanctuaire gothique de la Beauce a reçu au début du XVIe siècle une flèche nord de style flamboyant, œuvre de Jehan de Beauce ?
+Quel sanctuaire gothique de la [[Beauce]] a reçu au début du XVIe siècle une flèche nord de style flamboyant, œuvre de Jehan de Beauce ?
 
 ###### Description
 
-La [[Cathédrale de Chartres]], située à [[Chartres]] dans le département d'Eure-et-Loir en France, est un chef-d'œuvre de l'architecture gothique dont la construction principale s'est effectuée entre 1194 et 1220. 
+La [[Cathédrale de Chartres]], située à [[Chartres]] dans le département d'[[Eure-et-Loir]] en France, est un chef-d'œuvre de l'architecture gothique dont la construction principale s'est effectuée entre 1194 et 1220. 
 
 Inscrite au patrimoine mondial de l'UNESCO, elle est réputée pour ses magnifiques vitraux, dont 80 % sont d'origine et datent du [[XIIIe siècle]], représentant une surface totale impressionnante de 2 600 mètres carrés. 
 

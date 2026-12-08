@@ -37,7 +37,7 @@ Quelle ancienne championne olympique a sauté au cou de son frère Florent, vain
 
 ###### Description
 
-[[Laure Manaudou]] est une nageuse française qui a marqué l'histoire du sport en devenant, en 2004, la première femme française à remporter une médaille d'or olympique en natation lors des Jeux olympiques d'été d'[[Athènes]].
+[[Laure Manaudou]] est une nageuse française qui a marqué l'histoire du sport en devenant, en 2004, la [[première femme]] française à remporter une médaille d'or olympique en natation lors des [[Jeux Olympiques|Jeux olympiques]] d'été d'[[Athènes]].
 
 Elle a également établi un record du monde en 2006, à [[Shanghai]], sur le 400 mètres nage libre avec un temps de 4 minutes, améliorant le précédent record qui tenait depuis près de dix-neuf ans.
 

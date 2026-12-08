@@ -27,7 +27,7 @@ culture_g_justification: "Diplomate important de l’ONU et de la Francophonie, 
 
 ###### Questions
 
-Quel homme politique égyptien a été le premier Africain à occuper le poste de [[Secrétaire général des Nations unies]] de [[1992]] à [[1996]] ? <!-- score: 4 -->
+Quel homme politique égyptien a été le [[premier Africain]] à occuper le poste de [[Secrétaire général des Nations unies]] de [[1992]] à [[1996]] ? <!-- score: 4 -->
 
 Quel diplomate a contribué à la négociation de l'accord de [[Camp David]] de [[1978]] entre [[Israël]] et [[Égypte]] avant de devenir une figure importante des [[Nations Unies]] ?  
 
@@ -37,7 +37,7 @@ Quel haut fonctionnaire a été Secrétaire général de la [[Francophonie]] ent
 
 [[Boutros Boutros-Ghali]] était un diplomate égyptien qui a servi comme sixième Secrétaire général des [[Nations Unies]] de 1992 à 1996. 
 
-Il a été le premier Africain et le premier Arabe à occuper ce poste. 
+Il a été le [[premier Africain]] et le premier Arabe à occuper ce poste. 
 
 Un fait étonnant à propos de [[Boutros Boutros-Ghali]] est qu'il fut le premier Secrétaire général de l'ONU à ne pas obtenir de second mandat, sa candidature ayant été bloquée par un veto des [[États-Unis]] en 1996. 
 

@@ -29,7 +29,7 @@ culture_g_justification: "Personnage majeur de la bande dessinée franco-belge, 
 
 ###### Questions
 
-Dans la bande dessinée de Jean Van Hamme, quel héros est à la tête du [[groupe "W"]] ? <!-- score: 6 -->
+Dans la bande dessinée de [[Jean Van Hamme]], quel héros est à la tête du [[groupe "W"]] ? <!-- score: 6 -->
 
 Quel personnage de bande dessinée créé par [[Jean Van Hamme]] en 1990 devient héritier d'un empire financier après la mort de son père adoptif Nerio?
 

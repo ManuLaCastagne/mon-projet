@@ -45,7 +45,7 @@ Quel peintre a eu une période de création artistique appelée la [[période bl
 
 [[Pablo Picasso]], né en [[Espagne]] en 1881, est l'un des artistes les plus influents du XXe siècle, connu pour avoir cofondé le mouvement artistique du cubisme aux côtés de [[Georges Braque]]. 
 
-En 1937, il crée l'une de ses œuvres les plus célèbres, "Guernica", une puissante dénonciation des horreurs de la guerre civile espagnole, exposée au [[Musée Reina Sofía]] à [[Madrid]]. 
+En 1937, il crée l'une de ses œuvres les plus célèbres, "[[Guernica]]", une puissante dénonciation des horreurs de la guerre civile espagnole, exposée au [[Musée Reina Sofía]] à [[Madrid]]. 
 
 Une information étonnante est que Picasso avait un nom de baptême particulièrement long : [[Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Mártir Patricio Ruiz y Picasso]]. 
 

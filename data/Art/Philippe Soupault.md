@@ -39,7 +39,7 @@ Quel poète a écrit avec [[André Breton]] « [[Les Champs magnétiques]] » (1
 
 En plus de sa contribution littéraire, il est connu pour avoir écrit avec [[André Breton]] le premier texte automatique intitulé "Les Champs magnétiques", qui est considéré comme l'une des œuvres fondatrices du surréalisme. 
 
-Un fait étonnant sur [[Philippe Soupault]], souvent méconnu, est qu'il fut aussi un pionnier de la radio en France, dirigeant la station "Radio-Tunis" dans les années 1930, ce qui lui permit d'explorer des moyens de communication modernes pour l'époque. 
+Un fait étonnant sur [[Philippe Soupault]], souvent méconnu, est qu'il fut aussi un pionnier de la radio en France, dirigeant la station "Radio-[[Tunis]]" dans les années 1930, ce qui lui permit d'explorer des moyens de communication modernes pour l'époque. 
 
 Décédé en 1990, il a laissé derrière lui une œuvre prolifique, influençant plusieurs générations de poètes et écrivains, et reste une figure centrale du surréalisme français.
 

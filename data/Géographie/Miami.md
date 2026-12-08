@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 ![[Carte_Miami.png]]
 ###### Questions
 
-En 2019, dans quelle ville de Floride s'est tenue une foire d'art contemporain au cours de laquelle une [[banane]] a été vendue 120 000 dollars?
+En 2019, dans quelle ville de [[Floride]] s'est tenue une foire d'art contemporain au cours de laquelle une [[banane]] a été vendue 120 000 dollars?
 
 Quelle ville de [[Floride]] fut officiellement fondée en [[1896]], peu après l'arrivée du chemin de fer de [[Henry Flagler]] ?
 

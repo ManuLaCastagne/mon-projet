@@ -45,7 +45,7 @@ Après la séparation du groupe, il s'est lancé avec succès dans une carrière
 
 Fait étonnant, M Pokora est le seul artiste masculin français à avoir remporté trois fois le [[NRJ Music Award]] de l"artiste masculin francophone de l'année", notamment en 2011, 2013 et 2015, ce qui le place aux côtés des plus grandes personnalités de la chanson française. 
 
-En plus de sa carrière musicale, il a également fait ses débuts au cinéma, jouant dans le film "Robin des Bois, Ne Renoncez Jamais" (2013), une adaptation moderne de la célèbre légende.
+En plus de sa carrière musicale, il a également fait ses débuts au cinéma, jouant dans le film "[[Robin des Bois]], Ne Renoncez Jamais" (2013), une adaptation moderne de la célèbre légende.
 
 ###### Archives questions
 

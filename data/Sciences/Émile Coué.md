@@ -35,7 +35,7 @@ Qui a fondé, en 1913, la Société Lorraine de psychologie appliquée, se conce
 
 ###### Description
 
-[[Émile Coué]] est né le 26 février 1857 à [[Troyes]], une ville de la région Grand Est en France.
+[[Émile Coué]] est né le 26 février 1857 à [[Troyes]], une ville de la région [[Grand Est]] en France.
 
 Psychologue et pharmacien de formation, il est surtout célèbre pour avoir développé la méthode connue sous le nom de méthode Coué, qui repose sur l'autosuggestion consciente et positive.
 

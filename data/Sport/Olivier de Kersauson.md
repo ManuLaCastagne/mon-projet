@@ -27,7 +27,7 @@ culture_g_justification: "Navigateur français médiatique et détenteur de reco
 
 ###### Questions
 
-Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée Jules Verne en battant le record du tour du monde à la voile ?
+Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée [[Jules Verne]] en battant le record du tour du monde à la voile ?
 
 Quel skipper, connu pour ses exploits sur multicoques et ses participations à de nombreuses courses, a été chroniqué régulièrement sur [[Europe 1]] depuis 1980 ?
 
@@ -35,7 +35,7 @@ Quel marin breton a marqué l'histoire de la navigation en participant à la [[C
 
 ###### Description
 
-[[Olivier de Kersauson]] est né le 20 juillet 1944 à [[Bonnetable]], une petite ville du département de la Sarthe, en [[France]]. 
+[[Olivier de Kersauson]] est né le 20 juillet 1944 à [[Bonnetable]], une petite ville du département de la [[Sarthe]], en [[France]]. 
 
 Célèbre navigateur, il a remporté des courses prestigieuses comme la [[Whitbread Round the World Race]] en 1986, ce qui a contribué à asseoir sa réputation dans le monde maritime. 
 

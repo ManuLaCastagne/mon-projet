@@ -28,7 +28,7 @@ culture_g_justification: "Palais rococo associé à Frédéric II et à Potsdam,
 
 ###### Questions
 
-Quel ancien palais d'été de Frédéric II a été construit au XVIIIe siècle à Potsdam dans un style proche de celui du [[Petit Trianon]] de Versailles ?
+Quel ancien palais d'été de [[Frédéric II]] a été construit au XVIIIe siècle à [[Potsdam]] dans un style proche de celui du [[Petit Trianon]] de Versailles ?
 
 Quel est le nom du palais [[prussien]] construit par [[Frédéric II de Prusse]] entre 1745 et 1747, situé à [[Potsdam]] et souvent comparé au [[Château de Versailles]] pour son architecture majestueuse? 
 

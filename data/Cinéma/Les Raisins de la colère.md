@@ -40,7 +40,7 @@ Quel film, salué pour sa représentation réaliste des difficultés économique
 
 Le film [[Les Raisins de la colère]], adapté du roman éponyme de [[John Steinbeck]], est sorti en 1940 et a été réalisé par [[John Ford]]. 
 
-L'histoire suit la famille [[Joad]], obligée de quitter l'Oklahoma en raison de la Grande Dépression, une période difficile pour de nombreux Américains dans les années 1930. 
+L'histoire suit la famille [[Joad]], obligée de quitter l'[[Oklahoma]] en raison de la Grande Dépression, une période difficile pour de nombreux Américains dans les années 1930. 
 
 Le rôle principal, celui de [[Tom Joad]], est brillamment interprété par [[Henry Fonda]], ce qui lui vaudra une nomination à l'Oscar du meilleur acteur. 
 

@@ -33,7 +33,7 @@ Quel animateur a remporté le [[Laurier de la télévision]] pour l'émission "[
 
 ###### Description
 
-[[Stéphane Marie]] est le célèbre animateur de l'émission de jardinage "Silence, ça pousse !", diffusée sur [[France 5]] depuis 1998, où il partage sa passion pour la botanique aux côtés de [[Carole Tolila]]. 
+[[Stéphane Marie]] est le célèbre animateur de l'émission de jardinage "[[Silence, ça pousse]] !", diffusée sur [[France 5]] depuis 1998, où il partage sa passion pour la botanique aux côtés de [[Carole Tolila]]. 
 
 Originaire de [[Barneville-Carteret]], un petit village du département de la [[Manche]], cet amoureux de la nature utilise ses compétences en architecture paysagère pour transformer les jardins des téléspectateurs. 
 

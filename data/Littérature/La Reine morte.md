@@ -39,7 +39,7 @@ Quelle pièce, mettant en scène les tensions entre amour et devoir royal dans l
 
 [[La Reine morte]] est une pièce de théâtre écrite par [[Henry de Montherlant]], créée en 1942, qui raconte l'histoire tragique de l'infante [[Inés de Castro]] et son destin tumultueux au cœur de la cour portugaise du XIVe siècle. 
 
-Un fait peu connu est que lors de sa première, la pièce a été jouée au [[Théâtre de l'Athénée]] à Paris, en pleine Seconde Guerre mondiale, marquant un défi courageux aux tumultes de l'époque.
+Un fait peu connu est que lors de sa première, la pièce a été jouée au [[Théâtre de l'Athénée]] à Paris, en pleine [[Seconde Guerre mondiale]], marquant un défi courageux aux tumultes de l'époque.
 
 Bien que l'histoire se déroule au Portugal, [[Montherlant]] n'a jamais visité ce pays avant d'écrire sa pièce, ce qui souligne la grande imagination et la recherche minutieuse de l'auteur pour recréer un contexte historique précis. 
 

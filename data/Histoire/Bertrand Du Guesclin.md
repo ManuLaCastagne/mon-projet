@@ -27,7 +27,7 @@ culture_g_justification: "Grand chef militaire de la guerre de Cent Ans, utile p
 
 ###### Questions
 
-Quel célèbre chef militaire français, également connu sous le nom d'«[[aigle de [[Bretagne]]]]», s'est illustré lors de la [[Guerre de Cent Ans]] et a été fait connétable de France par le roi [[Charles V de France|Charles V]] en [[1370]] ?
+Quel célèbre chef militaire français, également connu sous le nom d'«[[aigle de [[Bretagne]]]]», s'est illustré lors de la [[Guerre de Cent Ans]] et a été fait [[connétable de France]] par le roi [[Charles V de France|Charles V]] en [[1370]] ?
 
 Quel héros breton, célèbre pour sa laideur légendaire mais reconnu pour son génie militaire, a été capturé par les troupes anglaises lors de la [[bataille de [[Auray]]]] en [[1364]] ?
 
@@ -37,7 +37,7 @@ Quel personnage historique est entré dans la légende pour avoir remporté la [
 
 [[Bertrand Du Guesclin]] est né en 1320 à [[La Motte-Broons]], près de [[Dinan]], en [[Bretagne]]. 
 
-Il est célèbre pour son rôle primordial durant la Guerre de Cent Ans, où il s'illustre comme connétable de France à partir de 1370, sous le règne du roi [[Charles V le Sage]]. 
+Il est célèbre pour son rôle primordial durant la [[Guerre de Cent Ans]], où il s'illustre comme [[connétable de France]] à partir de 1370, sous le règne du roi [[Charles V le Sage]]. 
 
 Un fait étonnant à son sujet est qu'il a commencé sa carrière militaire en tant que simple chevalier errant qui fut moqué pour son apparence physique, avant de devenir l'un des plus grands chefs militaires de son époque - un véritable exploit, compte tenu des standards médiévaux nobles. 
 

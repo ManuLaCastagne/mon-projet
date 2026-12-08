@@ -28,7 +28,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quelle course des premiers Jeux olympiques modernes, à [[Athènes]] en 1896, fut remportée par le Grec Spyridon Louis ?
+Quelle course des premiers [[Jeux Olympiques|Jeux olympiques]] modernes, à [[Athènes]] en 1896, fut remportée par le Grec Spyridon Louis ?
 
 Quelle épreuve d'athlétisme commémore la course d'un messager grec venu annoncer une victoire sur les Perses en 490 av. J.-C. ?
 
@@ -38,7 +38,7 @@ Quelle épreuve a vu sa distance fixée à 42,195 km, longueur de la course des 
 
 Le [[marathon]] est une course à pied de longue distance d'une longueur traditionnelle de 42,195 kilomètres, inspirée de l'exploit légendaire du messager grec [[Phidippidès]] en 490 avant J.-C., après la bataille de [[Marathon]]. 
 
-La première édition des Jeux olympiques modernes, tenue à [[Athènes]] en 1896, a vu la victoire du coureur grec [[Spyrídon Loúis]] avec un temps de 2 heures, 58 minutes et 50 secondes. 
+La première édition des [[Jeux Olympiques|Jeux olympiques]] modernes, tenue à [[Athènes]] en 1896, a vu la victoire du coureur grec [[Spyrídon Loúis]] avec un temps de 2 heures, 58 minutes et 50 secondes. 
 
 Fait étonnant : lors du [[marathon]] de [[Boston]] en 1981, l'athlète [[Rosie Ruiz]] fut disqualifiée pour avoir triché en prenant le métro pendant une partie du parcours, un scandale qui a marqué l'histoire des marathons. 
 

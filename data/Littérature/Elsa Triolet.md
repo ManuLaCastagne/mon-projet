@@ -39,8 +39,8 @@ Qui était l'épouse de [[Louis Aragon]] et a influencé sa poésie tout en éta
 
 [[Elsa Triolet]], née [[Ella Kagan]] en 1896 en [[Russie]], est une écrivaine française notable, à la fois pour ses œuvres littéraires que pour son influence culturelle dans diverses cercles artistiques et littéraires. 
 
-Elle est surtout reconnue pour avoir été la première femme à recevoir le [[Prix Goncourt]], en 1945, pour son roman *Le premier accroc coûte deux cents francs*, un honneur qui a marqué l'histoire littéraire française. 
+Elle est surtout reconnue pour avoir été la [[première femme]] à recevoir le [[Prix Goncourt]], en 1945, pour son roman *Le premier accroc coûte deux cents francs*, un honneur qui a marqué l'histoire littéraire française. 
 
 Fait étonnant, elle a également été l'une des muses de l'artiste [[Marc Chagall]], qui a étudié avec son frère [[Yvan Kagan]], peignant des œuvres inspirées par la famille Kagan. 
 
-En 1928, elle a épousé le poète [[Louis Aragon]], avec qui elle a formé un couple littéraire emblématique, alliant poésie, engagement politique et résistance pendant la Seconde Guerre mondiale.
+En 1928, elle a épousé le poète [[Louis Aragon]], avec qui elle a formé un couple littéraire emblématique, alliant poésie, engagement politique et résistance pendant la [[Seconde Guerre mondiale]].

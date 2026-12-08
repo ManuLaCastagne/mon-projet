@@ -35,7 +35,7 @@ Quelle personnalité a créé en 2025 la marque lifestyle As Ever, après avoir 
 
 [[Meghan Markle]], actrice américaine, est née le 4 août 1981 à [[Los Angeles]].
 
-Elle est devenue mondialement célèbre après son mariage avec le [[prince Harry]] du [[Royaume-Uni]] le 19 mai 2018, devenant la duchesse de Sussex. 
+Elle est devenue mondialement célèbre après son mariage avec le [[prince Harry]] du [[Royaume-Uni]] le 19 mai 2018, devenant la duchesse de [[Sussex]]. 
 
 Un fait étonnant et peu connu à son sujet est qu'elle a été la première personne de l'histoire britannique moderne à intégrer la famille royale tout en étant membre d'une [[église protestante]] et ayant des ancêtres africains, remettant ainsi en question certaines traditions séculaires. 
 

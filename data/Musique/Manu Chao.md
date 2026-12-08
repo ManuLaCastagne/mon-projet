@@ -35,9 +35,9 @@ Quel chanteur a enregistré « Bongo Bong » et « Je ne t'aime plus » sur son 
 
 Quel chanteur a interprété « Me gustas tú » en 2001, sur l'album « Próxima Estación: Esperanza » ?
 
-Quel chanteur a fondé en 1987 la Mano Negra avec son frère Antoine et son cousin Santiago Casariego ?
+Quel chanteur a fondé en 1987 la [[Mano Negra]] avec son frère Antoine et son cousin [[Santiago]] Casariego ?
 
-Quel artiste, ancien leader de la Mano Negra, évoque l'exil dans « Desaparecido » et dans « Clandestino », titre de son premier album solo sorti en 1998 ? <!-- source: tv -->
+Quel artiste, ancien leader de la [[Mano Negra]], évoque l'exil dans « Desaparecido » et dans « Clandestino », titre de son premier album solo sorti en 1998 ? <!-- source: tv -->
 
 ###### Description
 

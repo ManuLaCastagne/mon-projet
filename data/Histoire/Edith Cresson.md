@@ -27,11 +27,11 @@ culture_g_justification: "Première femme Premier ministre en France, repère po
 
 ###### Questions
 
-Quel [[Premier ministre]] de France a été la première femme à occuper ce poste, nommée en [[1991]] par le [[Président]] [[François Mitterrand]] ? 
+Quel [[Premier ministre]] de France a été la [[première femme]] à occuper ce poste, nommée en [[1991]] par le [[Président]] [[François Mitterrand]] ? 
 
 Quelle politique française, en fonction de [[1991]] à [[1992]], a été la première et seule femme à avoir dirigé le gouvernement français jusqu'à aujourd'hui ? <!-- score: 9 -->
 
-Qui a été [[Commissaire européen]] à la [[Recherche, Science et Développement technologique]] à partir de [[1995]] après avoir été la première femme [[Premier ministre]] en France ?
+Qui a été [[Commissaire européen]] à la [[Recherche, Science et Développement technologique]] à partir de [[1995]] après avoir été la [[première femme]] [[Premier ministre]] en France ?
 
 ###### Description
 

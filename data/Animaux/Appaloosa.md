@@ -27,7 +27,7 @@ Quelle race de cheval, originaire de [[Amérique du Nord]] et reconnue pour ses 
 
 Quelle race de chevaux à robe souvent tachetée a été sélectionnée par les Nez-Percés, près de la rivière Palouse ?
 
-Quelle race de chevaux est devenue en 1975 le cheval officiel de l'État de l'Idaho ?
+Quelle race de chevaux est devenue en 1975 le cheval officiel de l'État de l'[[Idaho]] ?
 
 ###### Description
 

@@ -37,7 +37,7 @@ Quel musicien, né sous le nom de [[Casimir Zoba]], a acquis une renommée inter
 
 [[Zao]], de son vrai nom [[Casimir Zoba]], est un chanteur et musicien congolais, né en [[Brazzaville]] en 1953. 
 
-Il est surtout connu pour son tube "Ancien Combattant", sorti en 1984, qui a marqué l'histoire de la musique africaine avec ses paroles engagées et satiriques. 
+Il est surtout connu pour son tube "[[Ancien combattant|Ancien Combattant]]", sorti en 1984, qui a marqué l'histoire de la musique africaine avec ses paroles engagées et satiriques. 
 
 Fait étonnant, peu de gens savent que Zao est diplômé en psychologie, ce qui nourrit la profondeur de ses textes souvent analytiques et critiques. 
 

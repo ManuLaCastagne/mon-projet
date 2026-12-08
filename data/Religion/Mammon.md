@@ -35,7 +35,7 @@ Dans la [[Divine Comédie]] de [[Dante Alighieri]], quel démon est utilisé pou
 
 ###### Description
 
-Dans la tradition chrétienne, [[Mammon]] est souvent personnifié comme un démon ou une entité symbolisant la richesse et l'avidité matérielle. Bien que [[Mammon]] n'ait pas de ville de naissance au sens propre, il trouve ses racines et mentions dans les écrits du Nouveau Testament, notamment dans l'évangile selon [[Matthieu]] (daté autour de 80 apr. J.-C.) qui met en garde contre le fait de servir à la fois Dieu et l'argent.
+Dans la tradition chrétienne, [[Mammon]] est souvent personnifié comme un démon ou une entité symbolisant la richesse et l'avidité matérielle. Bien que [[Mammon]] n'ait pas de ville de naissance au sens propre, il trouve ses racines et mentions dans les écrits du [[Nouveau Testament]], notamment dans l'évangile selon [[Matthieu]] (daté autour de 80 apr. J.-C.) qui met en garde contre le fait de servir à la fois Dieu et l'argent.
 
 Peu de gens savent que le concept de [[Mammon]] a été amplement utilisé au Moyen Âge pour dénoncer les dérives financières de l'époque, et il apparaît dans des œuvres telles que "Le Paradis perdu" de [[John Milton]], publié en 1667, où [[Mammon]] est dépeint comme un démon épris des trésors de la terre. 
 

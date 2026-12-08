@@ -39,6 +39,6 @@ Quel ancien champion de judo a été nommé membre du Comité International Olym
 
 Il a remporté le championnat du monde de judo à quatre reprises, et ce succès en 1981 à [[Maastricht]] lui a permis d'établir un record impressionnant de 203 victoires consécutives, sans aucune défaite, de 1977 à 1985.  
 
-En 1984, il a décroché la médaille d'or aux Jeux olympiques de [[Los Angeles]], malgré une blessure au mollet, prouvant son incroyable détermination et résilience.  
+En 1984, il a décroché la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]], malgré une blessure au mollet, prouvant son incroyable détermination et résilience.  
 
 Yamashita a également été nommé président du [[Comité olympique japonais]] en 2019, consolidant ainsi son influence durable dans le monde du sport.

@@ -41,7 +41,7 @@ Quel groupe d'artistes a publié en 1912 un almanach à son nom, avec des contri
 
 Le [[Cavalier bleu]] est un mouvement artistique fondé à [[Munich]] en 1911 par [[Wassily Kandinsky]] et [[Franz Marc]]. 
 
-Ce groupe, bien que dissout en 1914 en raison de la Première Guerre mondiale, a joué un rôle crucial dans le développement de l'art abstrait en Europe. 
+Ce groupe, bien que dissout en 1914 en raison de la [[Première Guerre mondiale]], a joué un rôle crucial dans le développement de l'art abstrait en Europe. 
 
 Un fait étonnant peu connu est que malgré sa courte existence, le [[Cavalier bleu]] a organisé une exposition itinérante en 1912 qui a visité plusieurs villes allemandes et a inclus des œuvres de célèbres artistes comme [[Paul Klee]] et [[August Macke]]. 
 

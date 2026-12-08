@@ -42,7 +42,7 @@ Quelle est la ville la plus éloignée de [[Washington, D.C.]] lorsqu'on voyage 
 
 [[Honolulu]], la capitale de l'État d'[[Géographie/Hawaï]], est située sur la côte sud-est de l'île d'[[Oahu]] et est connue pour sa plage emblématique, [[Waikiki]], qui attire des millions de touristes chaque année.  
 
-En 1941, [[Honolulu]] a été le théâtre de l'attaque surprise sur la base militaire de [[Pearl Harbor]], un événement clé qui a précipité l'entrée des États-Unis dans la Seconde Guerre mondiale.  
+En 1941, [[Honolulu]] a été le théâtre de l'attaque surprise sur la base militaire de [[Pearl Harbor]], un événement clé qui a précipité l'entrée des États-Unis dans la [[Seconde Guerre mondiale]].  
 
 Fait étonnant, [[Honolulu]] abrite le seul palais royal sur le sol américain, le [[Palais ʻIolani]], qui a été la résidence officielle des monarques hawaïens jusqu'en 1893, date de la chute de la monarchie hawaïenne.  
 

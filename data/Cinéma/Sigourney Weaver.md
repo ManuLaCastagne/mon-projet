@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Quelle actrice incarne la zoologiste [[Dian Fossey]] dans « [[Gorilles dans la brume]] » de [[Michael Apted]] ?
 
-Quelle actrice incarne Ellen Ripley dans « [[Alien]] » (1979) de [[Ridley Scott]] et ses suites ?
+Quelle actrice incarne [[Ellen Ripley]] dans « [[Alien]] » (1979) de [[Ridley Scott]] et ses suites ?
 
 Quelle actrice joue la scientifique Grace Augustine dans « [[Avatar]] » de [[James Cameron]] ?
 

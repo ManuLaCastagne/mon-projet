@@ -26,6 +26,6 @@ Quelle est cette fleur de couleur blanche, très odorante, dont les premiers bou
 
 Le tiaré, connu scientifiquement sous le nom de [[Gardenia taitensis]], appartient à la famille botanique des [[Rubiacées]] et est originaire des îles du [[Pacifique]], notamment la [[Polynésie française]].  
 
-Cette fleur emblématique, souvent utilisée dans les couronnes traditionnelles polynésiennes, est aussi appelée "fleur de Tahiti" et dégage un parfum envoûtant ; elle fleurit généralement toute l'année dans les climats tropicaux.  
+Cette fleur emblématique, souvent utilisée dans les couronnes traditionnelles polynésiennes, est aussi appelée "fleur de [[Tahiti]]" et dégage un parfum envoûtant ; elle fleurit généralement toute l'année dans les climats tropicaux.  
 
 Dans le langage des fleurs, le tiare symbolise à la fois la pureté et la liberté ; en plus de son utilisation ornementale, il est aussi prisé pour la création d'huiles essentielles et de produits cosmétiques.

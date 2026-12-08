@@ -35,9 +35,9 @@ Quel rugbyman anglais a rejoint le club français [[Rugby Club Toulonnais]] en [
 
 ###### Description
 
-[[Johnny Wilkinson]] est un joueur de rugby anglais légendaire, né le 25 mai 1979 à [[Frimley]], une ville du Surrey. 
+[[Johnny Wilkinson]] est un joueur de rugby anglais légendaire, né le 25 mai 1979 à [[Frimley]], une ville du [[Surrey]]. 
 
-Il est surtout connu pour avoir marqué le drop de la victoire lors de la finale de la Coupe du Monde de rugby en 2003, offrant ainsi à l'[[Angleterre]] son premier titre mondial de rugby. 
+Il est surtout connu pour avoir marqué le drop de la victoire lors de la finale de la [[Coupe du Monde de rugby]] en 2003, offrant ainsi à l'[[Angleterre]] son premier titre mondial de rugby. 
 
 Un fait étonnant à son sujet est qu'il est ambidextre, ce qui lui permettait de botter des deux pieds lors des matchs, une rareté dans le monde du rugby professionnel. 
 

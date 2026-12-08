@@ -30,9 +30,9 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle île britannique accueille en 1970 un festival de 600 000 spectateurs, où se produisent Jimi Hendrix et The Who ?
+Quelle île britannique accueille en 1970 un festival de 600 000 spectateurs, où se produisent [[Jimi Hendrix]] et [[The Who]] ?
 
-Sur quelle île de la Manche la reine Victoria fait-elle construire en 1847 sa résidence d'Osborne House ?
+Sur quelle île de la Manche la reine Victoria fait-elle construire en 1847 sa résidence d'[[Osborne]] House ?
 
 ###### Description
 

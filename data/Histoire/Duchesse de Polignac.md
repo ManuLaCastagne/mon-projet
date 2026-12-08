@@ -39,6 +39,6 @@ Quel membre influent de la cour française, réputé pour son rôle dans la [[so
 
 En 1782, elle fut nommée surintendante de la Maison de la reine, une position influente qui attira souvent la jalousie et le mécontentement de la cour française. 
 
-Fait étonnant, peu connu : la duchesse a réussi à quitter la France juste avant la Révolution, en 1789, échappant de ce fait à la vague d'arrestations qui suivit la prise de la Bastille, un sort tragique que beaucoup d'autres n'ont pas évité. 
+Fait étonnant, peu connu : la duchesse a réussi à quitter la France juste avant la Révolution, en 1789, échappant de ce fait à la vague d'arrestations qui suivit la prise de la [[Bastille]], un sort tragique que beaucoup d'autres n'ont pas évité. 
 
 Elle mourut en exil à Vienne, en [[Autriche]], en 1793, la même année que l'exécution de [[Louis XVI]] et de [[Marie-Antoinette]], confirmant ainsi l'impact profond des bouleversements révolutionnaires sur les cercles les plus proches de la royauté.

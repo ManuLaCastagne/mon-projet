@@ -41,7 +41,7 @@ Quel duo versaillais a composé la bande originale du film « [[The Virgin Suici
 
 Leur premier album studio, intitulé [[Moon Safari]], a été publié en 1998 et a reçu un succès international, notamment grâce au tube incontournable "Sexy Boy". 
 
-Un fait surprenant à propos de [[Air]] est que l'une de leurs compositions, "Alone in Kyoto", figure dans le film culte "[[Lost in Translation]]", réalisé par [[Sofia Coppola]], lequel a contribué à populariser leur musique hors des frontières françaises. 
+Un fait surprenant à propos de [[Air]] est que l'une de leurs compositions, "Alone in [[Kyoto]]", figure dans le film culte "[[Lost in Translation]]", réalisé par [[Sofia Coppola]], lequel a contribué à populariser leur musique hors des frontières françaises. 
 
 En 2005, [[Air]] a également atteint une notoriété remarquable en participant à la bande-son de "Talkie Walkie", qui a été un succès sur le plan commercial et critique, établissant le groupe comme l'un des pionniers de la French Touch.
 

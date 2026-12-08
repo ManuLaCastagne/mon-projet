@@ -21,7 +21,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle tunique longue était portée en Perse, au Maghreb et dans l'Empire ottoman ?
+Quelle tunique longue était portée en Perse, au Maghreb et dans l'[[Empire ottoman]] ?
 
 ###### Description
 

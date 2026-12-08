@@ -39,7 +39,7 @@ Quelle œuvre a inspiré différentes adaptations cinématographiques et télév
 
 [[La Garçonne]] est un roman écrit par [[Victor Margueritte]] et publié pour la première fois en 1922. 
 
-Ce livre a fait scandale à sa sortie en raison de son exploration des mœurs sexuelles et de l'émancipation féminine, ce qui a conduit [[Victor Margueritte]] à être déchu de la Légion d'honneur la même année. 
+Ce livre a fait scandale à sa sortie en raison de son exploration des mœurs sexuelles et de l'émancipation féminine, ce qui a conduit [[Victor Margueritte]] à être déchu de la [[Légion d'honneur]] la même année. 
 
 Un fait étonnant est que le livre s'est vendu à plus de 700 000 exemplaires en l'espace de deux ans, un record exceptionnel pour l'époque. 
 

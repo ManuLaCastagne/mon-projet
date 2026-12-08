@@ -35,7 +35,7 @@ Quelle foi monothéiste, pratiquée par environ 1,3 milliard de personnes dans l
 
 Le [[Catholicisme]] est une branche majeure du christianisme qui tire ses racines de l'enseignement de [[Jésus]] au Ier siècle, avec une influence spirituelle et culturelle considérable à travers le monde. 
 
-C'est à [[Rome]], au cœur de l'[[Empire romain]], que le siège de l'Église catholique, le [[Vatican]], a été établi, où le pape exerce son pontificat depuis des siècles. 
+C'est à [[Rome]], au cœur de l'[[Empire romain]], que le siège de l'[[Église catholique]], le [[Vatican]], a été établi, où le pape exerce son pontificat depuis des siècles. 
 
 Fait peu connu, la [[Cathédrale Notre-Dame de la Paix]] à [[Yamoussoukro]], en [[Côte d'Ivoire]], est considérée comme la plus grande église catholique du monde, une construction achevée en 1989, qui peut accueillir jusqu'à 18 000 fidèles, bien que, dans les faits, la capacité de places assises soit plus modeste. 
 

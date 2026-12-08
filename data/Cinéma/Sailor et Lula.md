@@ -27,11 +27,11 @@ culture_g_justification: "Film culte de David Lynch et Palme d'or, exploitable p
 
 ###### Questions
 
-Quel film de David Lynch avec Nicolas Cage et Laura Dern raconte la cavale d'un couple et obtient la Palme d'or à Cannes ?
+Quel film de [[David Lynch]] avec [[Nicolas Cage]] et [[Laura Dern]] raconte la cavale d'un couple et obtient la [[Palme d'or]] à Cannes ?
 
 Dans quel film de [[David Lynch]], sorti en 1990, [[Nicholas Cage]] et [[Laura Dern]] jouent-ils des amants fuyant la justice ?
 
-Quel film, récompensé de la [[Palme d'or]] au Festival de Cannes en 1990, est connu pour mêler le road movie avec des éléments de conte de fées moderne ?
+Quel film, récompensé de la [[Palme d'or]] au [[Festival de Cannes]] en 1990, est connu pour mêler le road movie avec des éléments de conte de fées moderne ?
 
 Quel long-métrage basé sur le roman de [[Barry Gifford]] présente une bande originale marquante composée par [[Angelo Badalamenti]] ?
 

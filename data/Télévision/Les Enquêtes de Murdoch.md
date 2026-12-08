@@ -28,7 +28,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Dans quelle série canadienne, diffusée depuis 2008, un détective de Toronto use-t-il de méthodes scientifiques en avance sur leur temps, dans la ville victorienne ?
+Dans quelle série canadienne, diffusée depuis 2008, un détective de [[Toronto]] use-t-il de méthodes scientifiques en avance sur leur temps, dans la ville victorienne ?
 
 Dans quelle série canadienne, créée par Maureen Jennings, le détective croise-t-il parfois [[Nikola Tesla]] ou [[Arthur Conan Doyle]] ?
 

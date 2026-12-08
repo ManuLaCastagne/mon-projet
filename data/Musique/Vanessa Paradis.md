@@ -43,4 +43,4 @@ En 1990, elle a collaboré avec le célèbre compositeur [[Serge Gainsbourg]] su
 
 Fait étonnant : elle est la première artiste féminine française à avoir simultanément trois albums certifiés disques de platine, une réalisation impressionnante qui souligne son succès international.
 
-Au-delà de sa carrière musicale, elle a également connu la gloire en tant qu'actrice, avec des rôles notables dans des films tels que "Noce Blanche" en 1989, récompensé par le [[César]] du meilleur espoir féminin.
+Au-delà de sa carrière musicale, elle a également connu la gloire en tant qu'actrice, avec des rôles notables dans des films tels que "[[Noce blanche|Noce Blanche]]" en 1989, récompensé par le [[César]] du meilleur espoir féminin.

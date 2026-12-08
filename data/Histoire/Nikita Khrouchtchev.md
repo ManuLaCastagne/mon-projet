@@ -35,7 +35,7 @@ Quel homme politique a visité les [[États-Unis]] en [[1959]], devenant le prem
 
 [[Nikita Khrouchtchev]] a été le leader de l'[[Union soviétique]] de 1953 à 1964, succédant à [[Joseph Staline]] après sa mort. 
 
-En 1960, un fait étonnant s'est produit à l'Assemblée générale des [[Nations Unies]] à [[New York]] : Khrouchtchev a provoqué un scandale en frappant son soulier sur son pupitre pour protester contre une déclaration de la délégation philippine critiquant les politiques soviétiques en Europe de l'Est. 
+En 1960, un fait étonnant s'est produit à l'[[Assemblée Générale|Assemblée générale]] des [[Nations Unies]] à [[New York]] : Khrouchtchev a provoqué un scandale en frappant son soulier sur son pupitre pour protester contre une déclaration de la délégation philippine critiquant les politiques soviétiques en Europe de l'Est. 
 
 Il a introduit plusieurs réformes économiques et politiques notables au sein de l'Union soviétique, marquant une certaine déstalinisation, notamment pendant la période du "Dégel de Khrouchtchev".
 

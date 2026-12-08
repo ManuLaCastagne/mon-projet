@@ -26,11 +26,11 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel pilote de Formule 1 a remporté le championnat du monde en [[2016]] en battant son coéquipier Lewis Hamilton chez [[Mercedes]] ?
+Quel pilote de [[Formule 1]] a remporté le championnat du monde en [[2016]] en battant son coéquipier [[Lewis Hamilton]] chez [[Mercedes]] ?
 
-Quel pilote allemand a annoncé sa retraite cinq jours après avoir été sacré champion du monde de Formule 1 en 2016 ?
+Quel pilote allemand a annoncé sa retraite cinq jours après avoir été sacré champion du monde de [[Formule 1]] en 2016 ?
 
-Quel pilote allemand est né en [[1985]] à [[Wiesbaden]] et a couru en Formule 1 de [[2006]] à [[2016]] ?
+Quel pilote allemand est né en [[1985]] à [[Wiesbaden]] et a couru en [[Formule 1]] de [[2006]] à [[2016]] ?
 
 ###### Description
 

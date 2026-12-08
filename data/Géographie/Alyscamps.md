@@ -30,11 +30,11 @@ culture_g_justification: "Nécropole antique d’Arles à forte valeur patrimoni
 ![[Carte_Alyscamps.png]]
 ###### Questions
 
-Quel site emblématique de la ville d'Arles, connu pour son allée bordée de sarcophages, a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1981 ?
+Quel site emblématique de la ville d'[[Arles]], connu pour son allée bordée de sarcophages, a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1981 ?
 
 Quel lieu de sépulture, mentionné par [[Dante Alighieri]] dans la ''Divine Comédie'', a inspiré de nombreux artistes dont [[Vincent van Gogh]] et [[Paul Gauguin]] lors de leur séjour en [[Provence]] en 1888 ?
 
-Quel cimetière, utilisé depuis l'[[Antiquité romaine]] et célèbre pour ses tombeaux chrétiens datant du IVe siècle, se trouve à Arles et a accueilli des personnalités notables de l'histoire provençale ?
+Quel cimetière, utilisé depuis l'[[Antiquité romaine]] et célèbre pour ses tombeaux chrétiens datant du IVe siècle, se trouve à [[Arles]] et a accueilli des personnalités notables de l'histoire provençale ?
 
 ###### Description
 

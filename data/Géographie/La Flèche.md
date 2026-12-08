@@ -30,7 +30,7 @@ culture_g_justification: "La Flèche est principalement associée au Prytanée n
 ![[Carte_Flèche.png]]
 ###### Questions
 
-Quelle commune de la Sarthe abrite le Prytanée national militaire...
+Quelle commune de la [[Sarthe]] abrite le [[Prytanée National Militaire|Prytanée national militaire]]...
 ###### Description
 
 [[La Flèche]] est une charmante commune française située dans le département de la [[Sarthe]], en région [[Pays de la Loire]]. 

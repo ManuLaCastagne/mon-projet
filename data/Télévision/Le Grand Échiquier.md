@@ -36,7 +36,7 @@ Lors de quelle émission, diffusée pour la première fois en 1958, le public a-
 
 Le [[Grand Échiquier]] est une émission télévisée française emblématique créée par [[Jacques Chancel]] et diffusée pour la première fois en 1972 sur [[Antenne 2]]. 
 
-Connu pour sa durée exceptionnelle, chaque épisode pouvait durer jusqu'à quatre heures, ce qui permettait de créer un véritable événement autour de la culture et des arts. 
+Connu pour sa durée exceptionnelle, chaque épisode pouvait durer jusqu'à [[quatre heures]], ce qui permettait de créer un véritable événement autour de la culture et des arts. 
 
 Un fait étonnant est que l'émission a été l'une des premières à accueillir des artistes de prestigieux milieux culturels très divers, allant de l'opéra au jazz, sur un même plateau. 
 

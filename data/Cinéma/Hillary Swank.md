@@ -27,7 +27,7 @@ culture_g_justification: "Actrice oscarisée connue pour deux films majeurs, mai
 
 ###### Questions
 
-Quelle comédienne a obtenu deux Oscars pour "Boys Don't Cry" et "Million dollar baby" ?
+Quelle comédienne a obtenu deux Oscars pour "[[Boys Don't Cry]]" et "[[Million Dollar Baby|Million dollar baby]]" ?
 
 Quel acteur américain a remporté l'Oscar de la meilleure actrice en 2000 pour son rôle dans le film [[Boys Don't Cry]] ?
 

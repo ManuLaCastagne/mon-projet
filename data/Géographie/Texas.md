@@ -29,7 +29,7 @@ revue_claude: 2026-12-08
 
 Quel État américain, surnommé le « Lone Star State », fut une éphémère république indépendante avant son rattachement aux États-Unis en 1845 ?
 
-Quel État américain est le deuxième plus vaste du pays, derrière l'Alaska ?
+Quel État américain est le deuxième plus vaste du pays, derrière l'[[Alaska]] ?
 
 ###### Description
 

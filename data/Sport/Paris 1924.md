@@ -29,7 +29,7 @@ culture_g_justification: "Les Jeux de Paris 1924 relient histoire olympique, spo
 
 Dans quelle ville et en quelle année ont eu lieu les [[Jeux olympiques]] d'été qui ont vu la participation  d'une [[première femme]] à une discipline d'athlétisme ?
 
-Quelle édition des [[Jeux olympiques d'été]] a eu la particularité d'être la dernière avant une interruption de 12 ans à cause de la Seconde Guerre mondiale ?
+Quelle édition des [[Jeux olympiques d'été]] a eu la particularité d'être la dernière avant une interruption de 12 ans à cause de la [[Seconde Guerre mondiale]] ?
 
 À quelle occasion la France a-t-elle accueilli pour la première fois des épreuves de [[paris hippiques]] aux [[Jeux olympiques]] ?
 

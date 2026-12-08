@@ -30,9 +30,9 @@ revue_claude: 2026-12-06
 
 En quelle année et dans quelle ville ont eu lieu les premiers [[Jeux Olympiques]] où le [[saut en hauteur]] avec la technique du [[Fosbury Flop]] a été utilisé pour remporter une médaille d'or ? 
 
-Lors de quels Jeux olympiques [[Tommie Smith]] et [[John Carlos]] ont-ils levé le poing ganté sur le podium du 200 mètres ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] [[Tommie Smith]] et [[John Carlos]] ont-ils levé le poing ganté sur le podium du 200 mètres ?
 
-Quels Jeux olympiques se sont disputés à 2 240 mètres d'altitude, ce qui a favorisé les records en sprint et en sauts ?
+Quels [[Jeux Olympiques|Jeux olympiques]] se sont disputés à 2 240 mètres d'altitude, ce qui a favorisé les records en sprint et en sauts ?
 
 ###### Description
 

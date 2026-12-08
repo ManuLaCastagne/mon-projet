@@ -28,7 +28,7 @@ revue_claude: 2026-11-26
 
 ###### Questions
 
-À quel personnage [[Beaumarchais]] fait-il dire « Je me presse de rire de tout, de peur d'être obligé d'en pleurer » ?
+À quel personnage [[Beaumarchais]] fait-il dire « [[Je me presse de rire de tout, de peur d'être obligé d'en pleurer]] » ?
 
 Quel héros sévillan de [[Beaumarchais]] réapparaît en 1792 dans « [[La Mère coupable]] », dernier volet de sa trilogie ?
 

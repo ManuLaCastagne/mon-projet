@@ -25,7 +25,7 @@ culture_g_justification: "Grande figure du cinéma et de la comédie musicale, r
 
 ###### Questions
 
-Quelle actrice est la fille de Judy Garland et d'un réalisateur italien ?
+Quelle actrice est la fille de [[Judy Garland]] et d'un réalisateur italien ?
 
 Qui a remporté l'[[Oscar]] de la meilleure actrice pour son rôle dans le film [[Cabaret]] ?
 

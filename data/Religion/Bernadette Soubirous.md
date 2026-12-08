@@ -30,19 +30,19 @@ revue_claude: 2026-12-03
 
 Quelle jeune fille de Lourdes affirma avoir vu dix-huit apparitions mariales à la grotte de Massabielle en 1858 ?
 
-Quelle voyante de Lourdes rapporta que l'apparition s'était présentée comme « l'Immaculée Conception » ?
+Quelle voyante de Lourdes rapporta que l'apparition s'était présentée comme « l'[[Immaculée Conception]] » ?
 
 Quelle religieuse française, morte à Nevers en 1879, a été canonisée en 1933 par [[Pie XI]] ?
 
 ###### Description
 
-[[Bernadette Soubirous]] est née le 7 janvier 1844 à [[Lourdes]], une petite ville des Hautes-Pyrénées en France, connue aujourd'hui pour ses apparitions mariales. 
+[[Bernadette Soubirous]] est née le 7 janvier 1844 à [[Lourdes]], une petite ville des [[Hautes-Pyrénées]] en France, connue aujourd'hui pour ses apparitions mariales. 
 
-Elle a affirmé avoir été témoin de dix-huit apparitions de la Vierge Marie entre le 11 février et le 16 juillet 1858, à la grotte de Massabielle, transformant Lourdes en un lieu de pèlerinage majeur. 
+Elle a affirmé avoir été témoin de dix-huit apparitions de la [[Vierge Marie]] entre le 11 février et le 16 juillet 1858, à la grotte de Massabielle, transformant Lourdes en un lieu de pèlerinage majeur. 
 
 Fait intrigant et peu connu, Bernadette est devenue religieuse au couvent Saint-Gildard à [[Nevers]] en 1866, et a passé le reste de sa vie là-bas, loin de sa ville natale emblématique. 
 
-Elle a été canonisée par le pape [[Pie XI]] en 1933, devenant ainsi une sainte de l'Église catholique, et son corps est resté incorruptible, ce qui a attiré l'attention de nombreux fidèles et curieux à travers le monde.
+Elle a été canonisée par le pape [[Pie XI]] en 1933, devenant ainsi une sainte de l'[[Église catholique]], et son corps est resté incorruptible, ce qui a attiré l'attention de nombreux fidèles et curieux à travers le monde.
 
 ###### Archives questions
 

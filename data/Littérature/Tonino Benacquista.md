@@ -46,7 +46,7 @@ Il s'est fait connaître par ses romans noirs, tels que "Saga", publié en 1997,
 
 Un fait étonnant à propos de [[Tonino Benacquista]] est qu'à ses débuts, il a travaillé comme surveillant de nuit dans un hôtel parisien, ce qui lui a inspiré son roman "La Commedia des ratés", publié en 1991 et récompensé par le Grand Prix de littérature policière. 
 
-En dehors de ses romans, [[Benacquista]] a également collaboré avec le réalisateur [[Jacques Audiard]] sur le scénario du film "Sur mes lèvres", sorti en 2001, qui a connu un grand succès critique et a reçu plusieurs César, dont celui du meilleur scénario original.
+En dehors de ses romans, [[Benacquista]] a également collaboré avec le réalisateur [[Jacques Audiard]] sur le scénario du film "[[Sur mes lèvres]]", sorti en 2001, qui a connu un grand succès critique et a reçu plusieurs César, dont celui du meilleur scénario original.
 
 ###### Archives questions
 

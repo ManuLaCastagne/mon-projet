@@ -27,7 +27,7 @@ culture_g_justification: "Les tableaux-pièges et les Nouveaux Réalistes offren
 
 ###### Questions
 
-A quel artiste suisse d'origine roumaine, né le 27 mars 1930, doit-on la série des "Tableaux-pièges" dans les années 60 ?
+A quel artiste suisse d'origine roumaine, né le 27 mars 1930, doit-on la série des "[[Tableaux-pièges]]" dans les années 60 ?
 
 ###### Description
 

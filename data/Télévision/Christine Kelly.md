@@ -27,7 +27,7 @@ culture_g_justification: "Journaliste et personnalité médiatique associée au 
 
 Quel membre du [[Conseil Supérieur de l'Audiovisuel]] a rejoint l'équipe de l'émission [[Touche pas à mon poste !]] en [[2014]] ? <!-- score: 5 -->
 
-Qui a été la première femme à présenter l'émission [[La Grande Librairie]] sur [[France 5]] en [[2023]] ? 
+Qui a été la [[première femme]] à présenter l'émission [[La Grande Librairie]] sur [[France 5]] en [[2023]] ? 
 
 Quel ancien membre du [[CSA]] a animé le programme politique [[Face à l'info]] sur [[CNews]] à partir de [[2019]] ?
 

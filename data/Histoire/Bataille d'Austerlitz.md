@@ -32,7 +32,7 @@ Quel événement historique, survenu le 2 décembre [[1805]], est souvent consid
 
 Quelle bataille, livrée en Moravie le 2 décembre 1805, est aussi appelée « bataille des Trois Empereurs » ?
 
-Quelle victoire de [[Napoléon Ier]] a conduit, à la fin de 1805, au traité de Presbourg signé avec l'Autriche ?
+Quelle victoire de [[Napoléon Ier]] a conduit, à la fin de 1805, au traité de [[Presbourg]] signé avec l'Autriche ?
 
 ###### Description
 

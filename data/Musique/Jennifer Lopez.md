@@ -40,7 +40,7 @@ Quelle chanteuse a lancé sa carrière musicale en 1999 avec l'album « On the 6
 
 [[Jennifer Lopez]] est une artiste aux multiples talents, ayant commencé sa carrière musicale avec l'album "On the 6" en 1999, qui la propulsa au sommet des charts internationaux.
 
-En 2001, elle devient la première femme à avoir simultanément le film numéro un au box-office avec "The Wedding Planner" et l'album numéro un au Billboard 200 avec "J.Lo", un fait encore rarement égalé.
+En 2001, elle devient la [[première femme]] à avoir simultanément le film numéro un au box-office avec "The Wedding Planner" et l'album numéro un au Billboard 200 avec "J.Lo", un fait encore rarement égalé.
 
 Moins connu du grand public, [[Jennifer Lopez]] a également enregistré un titre en espagnol, "Qué Hiciste", qui est devenu un succès énorme en 2007, atteignant la première place des charts en Espagne.
 

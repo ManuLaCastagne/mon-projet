@@ -35,7 +35,7 @@ Quel sportif a remporté la [[Solitaire du Figaro]] à trois reprises, en [[1992
 
 ###### Description
 
-[[Michel Desjoyeaux]] est un navigateur français né le 16 juillet 1965 à [[Concarneau]], une ville côtière du département du Finistère en [[Bretagne]]. 
+[[Michel Desjoyeaux]] est un navigateur français né le 16 juillet 1965 à [[Concarneau]], une ville côtière du département du [[Finistère]] en [[Bretagne]]. 
 
 Il est particulièrement célèbre pour avoir remporté deux fois le [[Vendée Globe]], surnommé l'« Everest des mers », en [[2001]] et [[2009]], un exploit qu'aucun autre concurrent n'avait réussi auparavant.
 

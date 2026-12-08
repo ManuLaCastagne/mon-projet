@@ -42,7 +42,7 @@ Quel site naturel, réputé pour ses sentiers de randonnée et ses paysages maje
 
 Le [[Ballon d'Alsace]] est un sommet emblématique du massif des [[Vosges]], culminant à 1 247 mètres d'altitude, situé à la frontière des régions [[Grand Est]] et [[Bourgogne-Franche-Comté]]. 
 
-Ce site est accessible depuis des siècles et fut incorporé à la célèbre [[Route des Crêtes]], établie en 1914 pour des raisons stratégiques durant la Première Guerre mondiale. 
+Ce site est accessible depuis des siècles et fut incorporé à la célèbre [[Route des Crêtes]], établie en 1914 pour des raisons stratégiques durant la [[Première Guerre mondiale]]. 
 
 Fait étonnant, le [[Ballon d'Alsace]] fut le premier sommet non-alpin à être inclus dans le parcours du [[Tour de France]], lors de sa deuxième édition en 1905. 
 

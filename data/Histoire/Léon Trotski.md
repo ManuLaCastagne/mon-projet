@@ -36,7 +36,7 @@ Quel intellectuel marxiste a été l'auteur du livre "[[La Révolution permanent
 
 ###### Description
 
-[[Léon Trotski]], né en 1879, était un révolutionnaire marxiste et théoricien politique qui a joué un rôle clé dans la Révolution russe de 1917, aux côtés de [[Vladimir Lénine]].
+[[Léon Trotski]], né en 1879, était un révolutionnaire marxiste et théoricien politique qui a joué un rôle clé dans la [[Révolution russe]] de 1917, aux côtés de [[Vladimir Lénine]].
 
 Fondant l'[[Armée rouge]] en 1918, il a contribué à consolider le pouvoir bolchevik face aux forces blanches anti-révolutionnaires.
 

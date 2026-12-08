@@ -42,4 +42,4 @@ Il a été l'un des premiers clubs à introduire et promouvoir des sports encore
 
 Un fait étonnant à propos du [[Racing Club de France]] est qu'il a remporté le championnat national de football en 1936, ce qui en fait le premier club à avoir décroché un doublé championnat-coupe la même année.
 
-En 1897, le club a déménagé son siège et ses installations dans le Bois de Boulogne, illustrant ainsi sa capacité à s'adapter et à évoluer avec le développement des infrastructures sportives à [[Paris]].
+En 1897, le club a déménagé son siège et ses installations dans le [[Bois de Boulogne]], illustrant ainsi sa capacité à s'adapter et à évoluer avec le développement des infrastructures sportives à [[Paris]].

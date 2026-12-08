@@ -29,7 +29,7 @@ culture_g_justification: "Guitariste emblématique des Rolling Stones, avec de n
 
 ###### Questions
 
-Quel célèbre guitariste des [[Rolling Stones]] a survécu en 1965 à un accident où il a été électrocuté en touchant son micro lors d'un concert à Madison Square Garden ? 
+Quel célèbre guitariste des [[Rolling Stones]] a survécu en 1965 à un accident où il a été électrocuté en touchant son micro lors d'un concert à [[Madison Square Garden]] ? 
 
 Quel membre des [[Rolling Stones]] a inspiré le célèbre personnage du capitaine [[Jack Sparrow]] incarné par [[Johnny Depp]] dans le film [[Pirates des Caraïbes]] ?
 

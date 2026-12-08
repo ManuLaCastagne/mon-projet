@@ -40,6 +40,6 @@ Quel écrivain a choqué le milieu littéraire de [[XIXe siècle]] avec son roma
 
 Il est particulièrement connu pour son recueil de nouvelles intitulé "[[Les Diaboliques]]", publié en 1874, qui a fait scandale à l'époque pour son exploration des thèmes de l'immoralité et du surnaturel. 
 
-Fait étonnant, Barbey d'Aurevilly n'a jamais dû racheter sa demeure de [[Saint-Sauveur-le-Vicomte]], car elle fut sauvée par le baron [[Jean de Guerne]] après la publication des "Diaboliques", une action lui permettant de préserver son héritage littéraire. 
+Fait étonnant, [[Barbey d'Aurevilly]] n'a jamais dû racheter sa demeure de [[Saint-Sauveur-le-Vicomte]], car elle fut sauvée par le baron [[Jean de Guerne]] après la publication des "Diaboliques", une action lui permettant de préserver son héritage littéraire. 
 
 Décédé en 1889, sa tombe au cimetière de [[Montparnasse]] est devenue un lieu de pèlerinage pour les amateurs de littérature et de mystères gothiques, et certains affirment même y avoir ressenti des présences mystérieuses, une légende parfaitement en phase avec l'aura de ses œuvres.

@@ -40,7 +40,7 @@ Pour quelle harpiste [[Albert Roussel]] a-t-il écrit son « [[Impromptu (Rousse
 
 [[Lily Laskine]], née en 1893, est une harpiste française renommée qui a marqué l’histoire de la musique classique par son talent exceptionnel. Elle est née la même année qu'une autre Lili : [[Lili Boulanger]].
 
-En 1934, elle devient la première femme harpiste à intégrer l'Orchestre national de France, un exploit significatif à une époque où les orchestres sont dominés par les hommes. 
+En 1934, elle devient la [[première femme]] harpiste à intégrer l'Orchestre national de France, un exploit significatif à une époque où les orchestres sont dominés par les hommes. 
 
 Fait étonnant, peu connu : [[Lily Laskine]] a enregistré plus de 100 œuvres pour la radio dans les années 1930 et 1940, faisant d'elle l'une des harpistes les plus prolifiques de son époque. 
 

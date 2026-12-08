@@ -37,7 +37,7 @@ Quelle athlète est surnommée la "Queen of the Track" et a réussi à concourir
 
 [[Merlene Ottey]] est une athlète extraordinaire née à [[Hanover]], en [[Jamaïque]], qui a marqué l'histoire de l'athlétisme par sa longévité et ses performances exceptionnelles.
 
-Au cours de sa carrière, elle a participé à sept Jeux olympiques consécutifs de 1980 à 2004, un record de longévité qui reste impressionnant dans le monde du sport.
+Au cours de sa carrière, elle a participé à sept [[Jeux Olympiques|Jeux olympiques]] consécutifs de 1980 à 2004, un record de longévité qui reste impressionnant dans le monde du sport.
 
 Un fait peu connu est qu'elle est devenue la plus vieille sprinteuse à participer à une finale olympique lorsqu'elle a pris part à la finale du relais [[4 × 100 mètres]] en 2000 à l'âge de 40 ans.
 

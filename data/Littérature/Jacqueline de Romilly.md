@@ -31,7 +31,7 @@ culture_g_justification: "Jacqueline de Romilly est une grande helléniste et ac
 
 Quelle femme est devenue en 1988 la première à occuper une chaire au [[Collège de France]] dédiée à la langue et à la littérature grecques anciennes ?
 
-Qui était la première femme élue à l'[[Académie des Inscriptions et Belles-Lettres]] en 1975, avant de devenir la deuxième femme académicienne à l'[[Académie française]] en 1988 ?
+Qui était la [[première femme]] élue à l'[[Académie des Inscriptions et Belles-Lettres]] en 1975, avant de devenir la deuxième femme académicienne à l'[[Académie française]] en 1988 ?
 
 Quelle figure notable de la littérature française du [[XXe siècle]] a été faite citoyenne d'honneur de la ville d'[[Athènes]] en 1995, grâce à ses contributions majeures aux études grecques ?
 
@@ -39,7 +39,7 @@ Quelle figure notable de la littérature française du [[XXe siècle]] a été f
 
 [[Jacqueline de Romilly]], de son vrai nom [[Jacqueline David]], est née le 26 mars 1913 à [[Chartres]] et s'impose comme l'une des grandes spécialistes modernes de la civilisation grecque antique. 
 
-Lorsqu'elle devient la première femme professeur au Collège de France en 1973, c'est un moment historique, renforçant son statut d'avant-gardiste dans le monde académique. 
+Lorsqu'elle devient la [[première femme]] professeur au [[Collège de France]] en 1973, c'est un moment historique, renforçant son statut d'avant-gardiste dans le monde académique. 
 
 Un fait étonnant, souvent méconnu, est qu'elle fut la deuxième femme à entrer à l'[[Académie française]] en 1988, après [[Marguerite Yourcenar]], symbolisant une nouvelle ère d'inclusion dans cette prestigieuse institution. 
 

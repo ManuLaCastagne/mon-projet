@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel écrivain rédigea en 1785, emprisonné à la Bastille, « Les Cent Vingt Journées de Sodome » ?
+Quel écrivain rédigea en 1785, emprisonné à la [[Bastille]], « Les Cent Vingt Journées de Sodome » ?
 
 ###### Description
 

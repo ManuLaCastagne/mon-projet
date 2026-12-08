@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel banquier et homme d'État surnommé « le Magnifique » dirigea Florence de 1469 à sa mort, en 1492 ?
 
-Quel mécène florentin a protégé [[Sandro Botticelli]] et accueilli le jeune Michel-Ange dans son palais ?
+Quel mécène florentin a protégé [[Sandro Botticelli]] et accueilli le jeune [[Michel-Ange]] dans son palais ?
 
 Quel dirigeant florentin survécut, blessé, à la [[Conjuration des Pazzi|conjuration des Pazzi]] en 1478, où son frère Julien fut tué ?
 
@@ -42,7 +42,7 @@ Il est surtout célèbre pour son mécénat des arts, ayant soutenu des artistes
 
 Un fait étonnant à propos de [[Laurent de Médicis]] est qu'il a survécu à une attaque lors de la [[Conjuration des Pazzi]] en [[1478]], où son frère [[Giuliano]] a été assassiné devant lui, mais Laurent a échappé miraculeusement avec seulement une légère blessure au cou. 
 
-Sous sa gouvernance, Florence est devenue l'une des villes les plus prospères d'Europe, réussissant à maintenir une paix relative lors de guerres italiennes contre des puissances telles que Naples et Venise.
+Sous sa gouvernance, Florence est devenue l'une des villes les plus prospères d'Europe, réussissant à maintenir une paix relative lors de guerres italiennes contre des puissances telles que [[Naples]] et Venise.
 
 ###### Archives questions
 

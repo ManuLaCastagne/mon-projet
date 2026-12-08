@@ -28,17 +28,17 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel prince a participé en bobsleigh à cinq Jeux olympiques d'hiver, de 1988 à 2002 ?
+Quel prince a participé en bobsleigh à cinq [[Jeux olympiques d'hiver]], de 1988 à 2002 ?
 
 Quel souverain a mené en avril 2006 une expédition en traîneau au pôle Nord pour alerter sur le réchauffement climatique ?
 
-Quel prince a épousé en 2011 la nageuse sud-africaine Charlène Wittstock ?
+Quel prince a épousé en 2011 la nageuse sud-africaine [[Charlène Wittstock]] ?
 
 ###### Description
 
 [[Albert II]] de [[Monaco]], né le 14 mars 1958, est l'actuel souverain de la Principauté de Monaco depuis la mort de son père, [[Rainier III]], en 2005.
 
-Diplômé en 1981 de l'Université [[Amherst]] dans le Massachusetts en sciences politiques, il a ensuite servi dans la [[marine]] française, atteignant le grade de capitaine de corvette en 1985.
+Diplômé en 1981 de l'Université [[Amherst]] dans le [[Massachusetts]] en sciences politiques, il a ensuite servi dans la [[marine]] française, atteignant le grade de capitaine de corvette en 1985.
 
 En 2006, il est devenu le premier chef d'État en fonction à se rendre au [[Pôle Nord]], où il a planté le drapeau de Monaco, marquant un engagement en faveur des causes environnementales.
 

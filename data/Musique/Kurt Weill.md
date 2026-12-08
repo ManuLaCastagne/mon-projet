@@ -37,6 +37,6 @@ Quel compositeur influent de la scène musicale du XXe siècle a quitté [[l'All
 
 Il est principalement connu pour ses collaborations avec le dramaturge [[Bertolt Brecht]], notamment sur des œuvres comme "L'Opéra de quat'sous", créée en 1928. 
 
-Un fait étonnant sur [[Kurt Weill]] est qu'il a aussi écrit une symphonie intitulée "Symphonie n°1", surnommée "Berliner Symphonie", en 1921, qui est beaucoup moins connue que ses œuvres théâtrales. 
+Un fait étonnant sur [[Kurt Weill]] est qu'il a aussi écrit une symphonie intitulée "[[Symphonie n°1]]", surnommée "Berliner Symphonie", en 1921, qui est beaucoup moins connue que ses œuvres théâtrales. 
 
 Après avoir fui le régime nazi, [[Kurt Weill]] s'est installé aux [[États-Unis]], où il a continué à composer et a obtenu la citoyenneté américaine en 1943.

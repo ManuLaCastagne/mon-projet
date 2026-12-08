@@ -31,7 +31,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel film réalisé par [[Henri-Georges Clouzot]] en 1953 a remporté à la fois la [[Palme d'or]] au Festival de Cannes et l'[[Ours d'or]] au [[Festival de Berlin]] la même année ?
+Quel film réalisé par [[Henri-Georges Clouzot]] en 1953 a remporté à la fois la [[Palme d'or]] au [[Festival de Cannes]] et l'[[Ours d'or]] au [[Festival de Berlin]] la même année ?
 
 Dans quel film culte des années 1950, trouve-t-on une scène de tension extrême où des camions transportent de la nitroglycérine à travers les montagnes sud-américaines ?
 
@@ -39,4 +39,4 @@ Quel film populaire basé sur un roman de [[Georges Arnaud]] met en vedette les 
 
 ###### Description
 
-[[La Salaire de la peur]] est un film culte réalisé par [[Henri-Georges Clouzot]], sorti en 1953. Basé sur le roman de [[Georges Arnaud]] publié en 1950, ce thriller relate le périlleux périple de quatre hommes chargés de transporter de la nitroglycérine à travers une jungle d'Amérique du Sud. Le film a remporté deux prestigieux prix : la [[Palme d'or]] au Festival de Cannes et l'[[Ours d'Or]] au [[Festival de Berlin]] en 1953. Ce chef-d'œuvre du cinéma français est souvent salué pour sa mise en scène tendue et ses performances d'acteurs, notamment celle de [[Yves Montand]] dans le rôle principal.
+[[La Salaire de la peur]] est un film culte réalisé par [[Henri-Georges Clouzot]], sorti en 1953. Basé sur le roman de [[Georges Arnaud]] publié en 1950, ce thriller relate le périlleux périple de quatre hommes chargés de transporter de la nitroglycérine à travers une jungle d'Amérique du Sud. Le film a remporté deux prestigieux prix : la [[Palme d'or]] au [[Festival de Cannes]] et l'[[Ours d'Or]] au [[Festival de Berlin]] en 1953. Ce chef-d'œuvre du cinéma français est souvent salué pour sa mise en scène tendue et ses performances d'acteurs, notamment celle de [[Yves Montand]] dans le rôle principal.

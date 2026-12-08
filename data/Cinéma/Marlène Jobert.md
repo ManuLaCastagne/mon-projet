@@ -31,7 +31,7 @@ culture_g_justification: "Actrice française populaire, surtout utile par quelqu
 
 Quel actrice française, née en 1940, a également écrit de nombreux livres pour enfants et est la mère de [[Eva Green]] ?
 
-Quelle actrice a joué dans le film [[Le Passager de la pluie]] de [[René Clément]] en 1970, qui a remporté un Golden Globe pour le meilleur film en langue étrangère ?
+Quelle actrice a joué dans le film [[Le Passager de la pluie]] de [[René Clément]] en 1970, qui a remporté un [[Golden Globe]] pour le meilleur film en langue étrangère ?
 
 Quel célèbre actrice française a sorti un album intitulé [[C'est un rêve]] en 2007, composé de chansons et de contes pour enfants ?
 

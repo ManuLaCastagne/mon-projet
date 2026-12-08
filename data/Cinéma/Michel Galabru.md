@@ -33,7 +33,7 @@ revue_claude: 2026-12-07
 
 Quel acteur a remporté le César du meilleur acteur en 1977 pour son rôle dans le film [[Le Juge et l'Assassin]] ?
 
-Quel acteur a incarné l'adjudant Gerber dans la série des « Gendarme » de Saint-Tropez ?
+Quel acteur a incarné l'adjudant Gerber dans la série des « Gendarme » de [[Saint-Tropez]] ?
 
 ###### Description
 

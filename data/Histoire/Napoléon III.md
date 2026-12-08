@@ -40,4 +40,4 @@ Son règne est marqué par la modernisation économique du pays, notamment par l
 
 Un fait étonnant et peu connu est que [[Napoléon III]] fut le premier souverain français à se marier par amour en épousant [[Eugénie de Montijo]], ce qui était très inédit pour un monarque de l'époque.
 
-Il est finalement capturé lors de la défaite de [[Sedan]] en [[1870]], ce qui provoque la chute du Second Empire et l'instauration de la Troisième République en France.
+Il est finalement capturé lors de la défaite de [[Sedan]] en [[1870]], ce qui provoque la chute du [[Second Empire]] et l'instauration de la [[Troisième République]] en France.

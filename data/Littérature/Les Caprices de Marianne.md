@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 Quelle œuvre de [[Alfred de Musset]], publiée en 1833, est une pièce de théâtre en deux actes qui explore les thèmes de l'amour à [[Naples]] ?
 
-A la fin de quelle pièce d'Alfred de Musset Octave dit-il : "je ne vous aime pas" ?
+A la fin de quelle pièce d'[[Alfred de Musset]] Octave dit-il : "je ne vous aime pas" ?
 
 Quelle pièce de [[Alfred de Musset]], écrite en 1833, met en scène un amour tragique où le personnage de Cœlio est amoureux d'une femme mariée, et sollicite l'aide de son ami Octave ?
 

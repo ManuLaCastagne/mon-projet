@@ -34,7 +34,7 @@ culture_g_justification: "Fleuve majeur de France, associé aux châteaux, aux v
 
 Quel est le fleuve le plus long de France, s'étendant sur une distance de 1 006 kilomètres ? 
 
-Quel département français, créé en 1790 lors de la Révolution française, est nommé d'après le fleuve qui traverse des grandes villes comme [[Saint-Étienne]] et [[Roanne]] ?
+Quel département français, créé en 1790 lors de la [[Révolution Française|Révolution française]], est nommé d'après le fleuve qui traverse des grandes villes comme [[Saint-Étienne]] et [[Roanne]] ?
 
 Quelle région viticole, inscrite au patrimoine mondial de l'[[UNESCO]] depuis 2000, est célèbre pour ses châteaux et est traversée par quel fleuve ?
 

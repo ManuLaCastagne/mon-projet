@@ -40,7 +40,7 @@ Quel journaliste, né à [[Neuilly-sur-Seine]] en 1951, a pour demi-frère le ch
 
 Il a été rédacteur en chef de l'émission légendaire "Télématin", démontrant son solide savoir-faire dans la gestion de programmes télévisés matinales.
 
-Un fait étonnant est que [[Gérard Leclerc]] a remporté en 1985 le prestigieux Prix Richelieu, décerné pour l'ensemble de ses travaux, ce qui démontre sa contribution intellectuelle significative aux médias français.
+Un fait étonnant est que [[Gérard Leclerc]] a remporté en 1985 le prestigieux Prix [[Richelieu]], décerné pour l'ensemble de ses travaux, ce qui démontre sa contribution intellectuelle significative aux médias français.
 
 En 1997, il devient directeur général de la chaîne de télévision parlementaire, [[La Chaîne Parlementaire (LCP)]], renforçant sa carrière en politique et médias, ce qui avait enrichi son profil de journaliste respecté.
 

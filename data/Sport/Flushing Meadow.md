@@ -28,7 +28,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Dans quel parc de New York, situé dans le Queens, se dispute depuis 1978 le tournoi de tennis de l'US Open ?
+Dans quel parc de New York, situé dans le [[Queens]], se dispute depuis 1978 le tournoi de tennis de l'US Open ?
 
 Quel parc public de New York, créé pour l'Exposition internationale de 1939, est le quatrième plus grand de la ville ?
 

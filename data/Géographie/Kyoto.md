@@ -44,4 +44,4 @@ Entourée par les montagnes, la ville offre un paysage unique qui a inspiré de 
 
 En 794, [[Kyoto]] est devenue la capitale impériale, un statut qu'elle a conservé jusqu'en 1868 avant d'être remplacée par [[Tokyo]].
 
-Fait étonnant : bien que Kyoto ait été l'une des principales cibles potentielles pour les bombardements atomiques pendant la Seconde Guerre mondiale, elle a été retirée de la liste des cibles par le secrétaire d'État américain [[Henry L. Stimson]], impressionné par sa beauté et son patrimoine culturel.
+Fait étonnant : bien que Kyoto ait été l'une des principales cibles potentielles pour les bombardements atomiques pendant la [[Seconde Guerre mondiale]], elle a été retirée de la liste des cibles par le secrétaire d'État américain [[Henry L. Stimson]], impressionné par sa beauté et son patrimoine culturel.

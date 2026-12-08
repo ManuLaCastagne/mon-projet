@@ -30,7 +30,7 @@ Quel est le terme gascon utilisé pour désigner une petite colline ou une élé
 
 Le mot "Tauzin" est d'origine gasconne et peut être traduit par "petit bois" ou "bosquet". 
 
-Il est souvent utilisé comme toponyme en [[Gironde]], notamment pour désigner des lieux ou des quartiers, comme le quartier Saint-Augustin - Tauzin - Alphonse Dupeux à [[Bordeaux]]. 
+Il est souvent utilisé comme toponyme en [[Gironde]], notamment pour désigner des lieux ou des quartiers, comme le quartier [[Saint-Augustin]] - Tauzin - Alphonse Dupeux à [[Bordeaux]]. 
 
 Dans l'histoire locale, certains espaces naturels ou bâtis empruntant ce nom ont joué un rôle important dans le développement urbain de [[Bordeaux]]. 
 

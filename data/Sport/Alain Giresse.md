@@ -35,7 +35,7 @@ Quel entraîneur, ancien international français, a dirigé l'équipe nationale 
 
 ###### Description
 
-[[Alain Giresse]] est un célèbre footballeur français, né le 2 août 1952 à [[Langoiran]], en Gironde. 
+[[Alain Giresse]] est un célèbre footballeur français, né le 2 août 1952 à [[Langoiran]], en [[Gironde]]. 
 
 Il a joué principalement au poste de milieu de terrain pour les clubs des [[Girondins de Bordeaux]] et de [[Olympique de Marseille]], avec un total impressionnant de 592 matchs au sein de la première division française de 1970 à 1988. 
 

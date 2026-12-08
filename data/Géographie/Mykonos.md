@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Mykonos.png]]
 ###### Questions
 
-Sur quelle île des [[Cyclades]] se trouve le quartier de la « Petite Venise », aux maisons bâties au ras de l'eau ?
+Sur quelle île des [[Cyclades]] se trouve le quartier de la « [[Petite Venise]] », aux maisons bâties au ras de l'eau ?
 
 Sur quelle île voisine de [[Délos]] les moulins à vent de Kato Mili dominent-ils la ville principale ?
 

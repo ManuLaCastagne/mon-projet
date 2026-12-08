@@ -32,7 +32,7 @@ Quel animal a été célébré pour ses services durant la [[Seconde Guerre mond
 
 La [[mule]] est un animal hybride issu du croisement entre un âne mâle et une jument, combinant la rusticité de l'âne avec la robustesse du cheval. 
 
-Connue pour sa capacité à transporter de lourdes charges, la [[mule]] est également réputée pour sa grande endurance, pouvant parcourir de longues distances pendant les guerres notamment depuis le Moyen Âge jusqu'à la Première Guerre mondiale. 
+Connue pour sa capacité à transporter de lourdes charges, la [[mule]] est également réputée pour sa grande endurance, pouvant parcourir de longues distances pendant les guerres notamment depuis le Moyen Âge jusqu'à la [[Première Guerre mondiale]]. 
 
 Un fait étonnant est que la [[mule]] a un record de saut en hauteur, ayant atteint 1,47 mètre en 1997, un exploit réalisé par une mule nommée [[Smoky Joe]] en Californie, surprenant pour un animal souvent considéré comme têtu et peu agile. 
 

@@ -32,7 +32,7 @@ culture_g_justification: "Enclave espagnole régulièrement interrogée pour sa 
 ![[Carte_Ceuta.png]]
 ###### Questions
 
-Quelle ville a été reconnue comme possession permanente de l'Espagne dans le Traité de Lisbonne en 1668, bien qu'elle soit géographiquement située sur le continent africain ? 
+Quelle ville a été reconnue comme possession permanente de l'Espagne dans le Traité de [[Lisbonne]] en 1668, bien qu'elle soit géographiquement située sur le continent africain ? 
 
 Quel est le nom de l'enclave espagnole jouxtant le [[Détroit de Gibraltar]] qui est séparée du reste de l'Espagne par le [[Détroit de Gibraltar]] mais faisant partie intégrante de l'Union européenne ?
 

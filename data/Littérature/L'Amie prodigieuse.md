@@ -37,7 +37,7 @@ Quel est le titre du premier tome de la quadrilogie napolitaine, traduit en fran
 
 ###### Description
 
-[[L'Amie prodigieuse]], écrite par [[Elena Ferrante]], est le premier tome d'une série littéraire qui explore l'amitié complexe entre deux femmes, [[Elena Greco]] et [[Lila Cerullo]], dans un quartier pauvre de [[Naples]] après la Seconde Guerre mondiale. 
+[[L'Amie prodigieuse]], écrite par [[Elena Ferrante]], est le premier tome d'une série littéraire qui explore l'amitié complexe entre deux femmes, [[Elena Greco]] et [[Lila Cerullo]], dans un quartier pauvre de [[Naples]] après la [[Seconde Guerre mondiale]]. 
 
 Cette saga, dont le premier volume a été publié en 2011, a connu un succès international et a été traduite dans de nombreuses langues, capturant l'attention de lecteurs du monde entier. 
 

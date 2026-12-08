@@ -41,7 +41,7 @@ Quel écrivain, né à Paris en 1966 et ayant passé une partie de sa jeunesse a
 
 David Diop, né le 24 février 1966 à [[Paris]], est un enseignant-chercheur et écrivain français ; il a passé une partie de sa jeunesse au [[Sénégal]]. 
 
-En 2018, il a remporté le prestigieux [[Prix Goncourt des lycéens]] pour son roman "Frère d'âme", qui met en lumière les expériences des tirailleurs sénégalais pendant la Première Guerre mondiale. 
+En 2018, il a remporté le prestigieux [[Prix Goncourt des lycéens]] pour son roman "Frère d'âme", qui met en lumière les expériences des tirailleurs sénégalais pendant la [[Première Guerre mondiale]]. 
 
 En 2021, la traduction anglaise de « Frère d'âme », At Night All Blood Is Black, lui vaut l'[[International Booker Prize]]. 
 

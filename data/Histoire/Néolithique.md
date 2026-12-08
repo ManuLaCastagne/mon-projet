@@ -38,6 +38,6 @@ Le **Néolithique** est une période charnière de l'histoire qui s'étend appro
 
 C'est à cette époque que sont apparues les premières grandes innovations, comme la poterie, la domestication des animaux et l'usage avancé du travail de la pierre, qui ont permis de former des sociétés plus structurées et de véritables villages. 
 
-Un fait étonnant du Néolithique est la construction de [[Göbekli Tepe]], en Turquie, considéré comme le plus ancien temple connu au monde, datant d'environ -9 600 avant notre ère, ce qui précède Stonehenge d'environ 6 000 ans. 
+Un fait étonnant du Néolithique est la construction de [[Göbekli Tepe]], en Turquie, considéré comme le plus ancien temple connu au monde, datant d'environ -9 600 avant notre ère, ce qui précède [[Stonehenge]] d'environ 6 000 ans. 
 
 Cet édifice bouleverse notre compréhension des sociétés néolithiques, suggérant l'existence de rituels complexes bien avant l'apparition des premières cités-États comme [Uruk], qui est aussi emblématique de cette période de transformations.

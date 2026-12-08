@@ -41,6 +41,6 @@ Quel célèbre éditeur a fondé l'atelier d'impression le plus remarquable de [
 
 En [[1539]], il devint l'imprimeur royal pour le latin et fut ainsi chargé de publier des ouvrages de haute qualité pour [[François Ier]], ce qui renforça sa réputation au-delà des frontières françaises.
 
-Bien que largement connu pour son Dictionarium Latinum, un de ses accomplissements les plus surprenants est qu'il fut le premier à diviser le Nouveau Testament en versets en [[1551]], une innovation qui demeure standard aujourd'hui dans l'édition biblique. 
+Bien que largement connu pour son Dictionarium Latinum, un de ses accomplissements les plus surprenants est qu'il fut le premier à diviser le [[Nouveau Testament]] en versets en [[1551]], une innovation qui demeure standard aujourd'hui dans l'édition biblique. 
 
 Après avoir subi de fortes pressions de la faculté de théologie de Paris pour ses sympathies envers la Réforme protestante, il quitta Paris et s'installa à Genève en [[1550]], où il continua son travail d'imprimeur jusqu'à sa mort en [[1559]].

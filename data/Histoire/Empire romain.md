@@ -36,6 +36,6 @@ Quel empire [[Théodose Ier]] a-t-il partagé entre ses deux fils à sa mort, en
 
 L'[[Empire romain]] désigne la période de l'histoire de [[Rome]] où le pouvoir est exercé par un empereur. Il commence en 27 avant J.-C., lorsque [[Octave]], vainqueur des guerres civiles, reçoit du Sénat le titre d'[[Auguste]].
 
-Les deux premiers siècles sont ceux de la [[pax romana]] : l'Empire atteint sa plus grande extension sous [[Trajan]], en 117, de la Bretagne à la Mésopotamie, autour de la Méditerranée devenue « mare nostrum ».
+Les deux premiers siècles sont ceux de la [[pax romana]] : l'Empire atteint sa plus grande extension sous [[Trajan]], en 117, de la Bretagne à la [[Mésopotamie]], autour de la Méditerranée devenue « mare nostrum ».
 
 Au IVe siècle, [[Constantin Ier]] fonde [[Constantinople]], et à la mort de [[Théodose Ier]] en 395 l'Empire est partagé en deux. L'Empire d'Occident disparaît en 476 avec la déposition de [[Romulus Augustule]] ; l'Empire d'Orient, dit [[Empire byzantin]], dure jusqu'à la prise de Constantinople par les Ottomans en 1453.

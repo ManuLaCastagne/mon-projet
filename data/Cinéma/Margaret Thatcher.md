@@ -35,7 +35,7 @@ Quelle Première ministre britannique [[Meryl Streep]] incarne-t-elle en 2011, r
 Quelle Première ministre britannique, au pouvoir de 1979 à 1990, est surnommée la « Dame de fer » ?
 ###### Description
 
-La figure emblématique de [[Margaret Thatcher]], première femme Premier ministre du [[Royaume-Uni]], a été magistralement interprétée par [[Meryl Streep]] dans le film "[[The Iron Lady]]" sorti en 2011. Ce rôle a valu à [[Meryl Streep]] l'Oscar de la meilleure actrice pour sa performance en incarnant cette politicienne influente.
+La figure emblématique de [[Margaret Thatcher]], [[première femme]] Premier ministre du [[Royaume-Uni]], a été magistralement interprétée par [[Meryl Streep]] dans le film "[[The Iron Lady]]" sorti en 2011. Ce rôle a valu à [[Meryl Streep]] l'Oscar de la meilleure actrice pour sa performance en incarnant cette politicienne influente.
 
 La réalisation de ce film, dirigée par [[Phyllida Lloyd]], offre un regard intime et complexe sur la vie personnelle et politique de [[Margaret Thatcher]], soulignant son ascension au pouvoir de 1979 à 1990.
 

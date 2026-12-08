@@ -40,7 +40,7 @@ Quel sculpteur bourguignon, dont l'œuvre puise son inspiration dans une observa
 
 [[François Pompon]] est un sculpteur français né le 9 mai 1855 à [[Saulieu]] et décédé le 6 mai 1933 à [[Paris]]. 
 
-Il est célèbre pour ses sculptures animales épurées, notamment son célèbre « Ours blanc », exposé au [[Musée d'Orsay]]. 
+Il est célèbre pour ses sculptures animales épurées, notamment son célèbre « [[Ours blanc]] », exposé au [[Musée d'Orsay]]. 
 
 Fait étonnant, peu de gens savent que [[François Pompon]] a travaillé dans l'atelier de [[Auguste Rodin]] pendant plusieurs années, en 1890, avant de se consacrer à sa propre carrière artistique. 
 

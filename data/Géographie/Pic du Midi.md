@@ -45,7 +45,7 @@ Reconnu pour son observatoire astronomique, le site a accueilli ses premières o
 
 Un fait étonnant est que le [[Pic du Midi]] abrite un histophotographe réalisé en 1908, destiné à capturer les éclipses solaires avec une précision exceptionnelle, ce qui a contribué à affirmer sa renommée internationale.
 
-Accessible depuis 1952 grâce à un téléphérique construit pour les Jeux Olympiques d'été de 1924 prévus à [[Chamonix]], le [[Pic du Midi]] attire de nombreux visiteurs pour ses vues panoramiques spectaculaires.
+Accessible depuis 1952 grâce à un téléphérique construit pour les [[Jeux Olympiques]] d'été de 1924 prévus à [[Chamonix]], le [[Pic du Midi]] attire de nombreux visiteurs pour ses vues panoramiques spectaculaires.
 
 ###### Archives questions
 

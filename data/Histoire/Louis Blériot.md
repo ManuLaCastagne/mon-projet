@@ -40,7 +40,7 @@ Cet exploit a été accompli à bord du [[Blériot XI]], un monoplan de sa propr
 
 Fait étonnant, en 1907, [[Louis Blériot]] détenait également le record mondial du plus long vol en ligne droite, parcourant 41,3 kilomètres. 
 
-En plus de ses exploits en vol, [[Blériot]] a contribué significativement à l'industrie aéronautique avec la création de sa propre entreprise, la [[Blériot Aéronautique]], influençant la fabrication d'avions pendant la Première Guerre mondiale.
+En plus de ses exploits en vol, [[Blériot]] a contribué significativement à l'industrie aéronautique avec la création de sa propre entreprise, la [[Blériot Aéronautique]], influençant la fabrication d'avions pendant la [[Première Guerre mondiale]].
 
 ###### Archives questions
 

@@ -30,7 +30,7 @@ revue_claude: 2026-11-26
 
 ###### Questions
 
-Quelle chanteuse a obtenu un double disque d'or avec l'album « La Charmeuse de serpents », porté en 1991 par « [[Tout c'qui nous sépare]] » ?
+Quelle chanteuse a obtenu un double disque d'or avec l'album « La [[Charmeuse de serpents]] », porté en 1991 par « [[Tout c'qui nous sépare]] » ?
 
 Quelle chanteuse, produite par [[Jay Alanski]], a reçu en 1992 la Victoire de la musique de la révélation variétés féminine ?
 

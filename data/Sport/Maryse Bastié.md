@@ -27,7 +27,7 @@ culture_g_justification: "Pionnière française de l’aviation et détentrice d
 
 ###### Questions
 
-En [[1930]], quelle aviatrice française a établi un record en traversant l'Atlantique Sud en solo, devenant la première femme à accomplir cet exploit ?
+En [[1930]], quelle aviatrice française a établi un record en traversant l'Atlantique Sud en solo, devenant la [[première femme]] à accomplir cet exploit ?
 
 Quel pionnier de l'aviation féminine française a battu le record du monde féminin de durée de vol en [[1931]] en restant en l'air pendant plus de 30 heures ?
 
@@ -37,7 +37,7 @@ Qui a remporté la prestigieuse [[Coupe Hélène Boucher]] en [[1935]] pour ses 
 
 [[Maryse Bastié]] est née le 27 février 1898 à [[Limoges]], en France. 
 
-Pionnière de l'aviation, elle a établi plusieurs records, dont le célèbre vol de 1937 où elle devient la première femme à traverser l'Atlantique Sud en solo, en 12 heures et 5 minutes. 
+Pionnière de l'aviation, elle a établi plusieurs records, dont le célèbre vol de 1937 où elle devient la [[première femme]] à traverser l'Atlantique Sud en solo, en 12 heures et 5 minutes. 
 
 En 1931, elle établit un autre record en effectuant un vol de 37 heures et 55 minutes, devenant ainsi la femme ayant passé le plus de temps dans les airs en un seul vol à l'époque. 
 

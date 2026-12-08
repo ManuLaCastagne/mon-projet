@@ -35,9 +35,9 @@ Quelle expression est employée pour décrire les sympathisants secrets du [[ré
 
 ###### Description
 
-La notion de "cinquième colonne" remonte à la Guerre civile espagnole en 1936, lorsque [[Emilio Mola]], un général nationaliste, a déclaré que quatre colonnes de troupes attaquaient [[Madrid]], tandis qu'une "cinquième colonne" d'insurgés se trouvait déjà à l'intérieur de la ville.  
+La notion de "cinquième colonne" remonte à la [[Guerre civile espagnole]] en 1936, lorsque [[Emilio Mola]], un général nationaliste, a déclaré que quatre colonnes de troupes attaquaient [[Madrid]], tandis qu'une "cinquième colonne" d'insurgés se trouvait déjà à l'intérieur de la ville.  
 
-Ce terme, désormais utilisé pour désigner des groupes subversifs ou traîtres opérant de manière clandestine dans une nation de l'intérieur, a vu son usage se populariser durant la Seconde Guerre mondiale pour qualifier les espions nazis en [[Europe]] et aux [[États-Unis]].  
+Ce terme, désormais utilisé pour désigner des groupes subversifs ou traîtres opérant de manière clandestine dans une nation de l'intérieur, a vu son usage se populariser durant la [[Seconde Guerre mondiale]] pour qualifier les espions nazis en [[Europe]] et aux [[États-Unis]].  
 
 Un fait peu connu est qu'en 1940, l'Allemagne nazie aurait employé des "cinquièmes colonnes" pour préparer discrètement l'invasion réussie du [[Danemark]] et de la [[Norvège]] en une seule journée.  
 

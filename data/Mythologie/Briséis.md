@@ -39,4 +39,4 @@ Capturée par [[Achille]], elle fut l'objet d'un différend célèbre entre ce d
 
 Fait étonnant, contrairement à de nombreux personnages mythologiques, Briséis aurait obtenu sa liberté après la chute de Troie et aurait vécu paisiblement avec [[Achille]], bien que peu mentionnée dans les récits postérieurs. 
 
-Le rôle de Briséis dans la mythologie illustre comment les enjeux personnels et les affronts pouvaient avoir des impacts considérables dans les récits épiques de l'[[Antiquité grecque]], influençant grandement le cours des événements décrits autour de l'année approximative 1200 avant J.-C., durant la guerre de Troie.
+Le rôle de Briséis dans la mythologie illustre comment les enjeux personnels et les affronts pouvaient avoir des impacts considérables dans les récits épiques de l'[[Antiquité grecque]], influençant grandement le cours des événements décrits autour de l'année approximative 1200 avant J.-C., durant la [[guerre de Troie]].

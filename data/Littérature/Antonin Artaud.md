@@ -31,7 +31,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quel poète, interné à [[Rodez]] pendant la Seconde Guerre mondiale, y subit des séries d'électrochocs ?
+Quel poète, interné à [[Rodez]] pendant la [[Seconde Guerre mondiale]], y subit des séries d'électrochocs ?
 
 Quel théoricien du « théâtre de la cruauté » publie [[Le Théâtre et son double]] en 1938 ?
 

@@ -39,6 +39,6 @@ Qui a guidé l'équipe de [[volley-ball]] de [[France]] à une victoire historiq
 
 Un fait étonnant sur [[Laurent Tillie]] est qu'il a conduit l'équipe nationale à remporter le Championnat d'Europe en 2015, marquant une étape importante dans l'histoire du volleyball français. 
 
-Avant sa carrière d'entraîneur, il a été un joueur accompli, ayant participé aux Jeux olympiques de 1988 avec l'équipe de France en tant que joueur, affichant ainsi une riche carrière internationale. 
+Avant sa carrière d'entraîneur, il a été un joueur accompli, ayant participé aux [[Jeux Olympiques|Jeux olympiques]] de 1988 avec l'équipe de France en tant que joueur, affichant ainsi une riche carrière internationale. 
 
 Ce n'est pas seulement sa carrière sur le terrain qui surprend, mais aussi son héritage familial, car [[Laurent Tillie]] est le fils du célèbre basketteur [[Guy Tillie]] et le père de l'international de volleyball [[Kévin Tillie]].

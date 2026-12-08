@@ -29,7 +29,7 @@ culture_g_justification: "Figure majeure de la Négritude, de la poésie francop
 
 ###### Questions
 
-Quel écrivain franco-sénégalais a été élu à l'[[Académie française]] en 1983, devenant ainsi le premier Africain à y siéger ? 
+Quel écrivain franco-sénégalais a été élu à l'[[Académie française]] en 1983, devenant ainsi le [[premier Africain]] à y siéger ? 
 
 Quel fondateur du mouvement littéraire de la [[Négritude]] en 1930 est également reconnu pour sa poésie reflétant à la fois les racines africaines et l'héritage français ? 
 
@@ -39,7 +39,7 @@ Quel poète, né en 1906 à [[Joal]], est un auteur du recueil "Chants d'ombre" 
 
 [[Léopold Sédar Senghor]], né en 1906 à [[Joal]], au [[Sénégal]], est une figure majeure du mouvement littéraire de la ''[[Négritude]]'', qu'il a cofondé avec [[Aimé Césaire]] et [[Léon Damas]]. 
 
-En 1983, il devient le premier Africain à siéger à l'[[Académie française]], un fait marquant et peu connu qui ajoute à son extraordinaire parcours littéraire.
+En 1983, il devient le [[premier Africain]] à siéger à l'[[Académie française]], un fait marquant et peu connu qui ajoute à son extraordinaire parcours littéraire.
 
 En plus de sa carrière littéraire, [[Senghor]] a aussi été le premier président du [[Sénégal]] de 1960 à 1980, illustrant une carrière harmonieuse mêlant politique et poésie.
 

@@ -29,7 +29,7 @@ Dans quelle série télévisée américaine apparaît le personnage de [[Barracu
 
 Quel programme télévisé a débuté en [[1983]] et met en scène une équipe de mercenaires anciens combattants de [[Vietnam]] ? <!-- score: 4 -->
 
-Comment s'appelle la série télévisée où l'on peut souvent entendre la fameuse phrase « [[J'adore quand un plan se déroule sans accroc 1]] » prononcée par Hannibal Smith ?
+Comment s'appelle la série télévisée où l'on peut souvent entendre la fameuse phrase « [[J'adore quand un plan se déroule sans accroc 1]] » prononcée par [[Hannibal Smith]] ?
 
 ###### Description
 

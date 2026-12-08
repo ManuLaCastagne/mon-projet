@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel sport équestre, au programme olympique depuis les Jeux de Stockholm en 1912, combine dressage, cross et saut d'obstacles ?
+Quel sport équestre, au programme olympique depuis les Jeux de [[Stockholm]] en 1912, combine dressage, cross et saut d'obstacles ?
 
 Dans quel sport d'équitation le couple cavalier-cheval doit-il démontrer des compétences en maniabilité, endurance et technique au cours de trois épreuves distinctes ?
 

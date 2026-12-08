@@ -34,13 +34,13 @@ revue_claude: 2026-12-05
 
 Quel tableau de 1854 montre un peintre réaliste saluant son mécène [[Alfred Bruyas]] et son domestique sur un chemin ?
 
-Quel tableau de 1854, aussi appelé « La Rencontre », est conservé au [[musée Fabre]] de Montpellier ?
+Quel tableau de 1854, aussi appelé « La Rencontre », est conservé au [[musée Fabre]] de [[Montpellier]] ?
 
 ###### Description
 
 "[[Bonjour Monsieur Courbet]]" est une célèbre peinture réalisée en 1854 par le peintre français [[Gustave Courbet]]. 
 
-Cette œuvre, exposée pour la première fois en 1855, représente une rencontre fortuite entre [[Courbet]] lui-même, son mécène [[Alfred Bruyas]], et son serviteur lors d'une promenade à Montpellier. 
+Cette œuvre, exposée pour la première fois en 1855, représente une rencontre fortuite entre [[Courbet]] lui-même, son mécène [[Alfred Bruyas]], et son serviteur lors d'une promenade à [[Montpellier]]. 
 
 Fait étonnant : la toile a été la source de nombreuses controverses car elle dépeint [[Courbet]] dans une posture décontractée et informelle, ce qui était extrêmement inhabituel pour un artiste de renom à cette époque, défiant ainsi les conventions artistiques du XIXe siècle. 
 

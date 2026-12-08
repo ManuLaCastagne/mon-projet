@@ -44,4 +44,4 @@ Parmi ses œuvres emblématiques, on compte le [[Musée Guggenheim (Bilbao)]] in
 
 Un fait étonnant sur [[Gehry]] est qu'il est aussi l'architecte du [[Stata Center]] du [[MIT]] à [[Cambridge, Massachusetts]], un bâtiment si innovant que certains éléments nécessitèrent des modifications après son ouverture en 2004 en raison de problèmes structurels inattendus comme des infiltrations et l'accumulation de glace. 
 
-En 2014, [[Frank Gehry]] a également conçu la Fondation Louis Vuitton à [[Paris]], renforçant sa réputation internationale en tant qu'architecte capable de transformer des visions avant-gardistes en réalisations concrètes.
+En 2014, [[Frank Gehry]] a également conçu la [[Fondation Louis Vuitton]] à [[Paris]], renforçant sa réputation internationale en tant qu'architecte capable de transformer des visions avant-gardistes en réalisations concrètes.

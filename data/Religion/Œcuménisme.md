@@ -35,7 +35,7 @@ Quel terme désigne le processus de rapprochement et de coopération entre diff�
 
 ###### Description
 
-L'[[œcuménisme]] est un mouvement interconfessionnel qui vise à promouvoir l'unité et la coopération entre les différentes branches du christianisme. L'un de ses grands pionniers est l'archevêque [[Nathan Söderblom]], né en 1866 à [[Trönö]], une localité suédoise, qui a joué un rôle crucial en organisant la célèbre Conférence œcuménique de 1925 à Stockholm.
+L'[[œcuménisme]] est un mouvement interconfessionnel qui vise à promouvoir l'unité et la coopération entre les différentes branches du christianisme. L'un de ses grands pionniers est l'archevêque [[Nathan Söderblom]], né en 1866 à [[Trönö]], une localité suédoise, qui a joué un rôle crucial en organisant la célèbre Conférence œcuménique de 1925 à [[Stockholm]].
 
 Un fait étonnant sur l'[[œcuménisme]] est qu'en 1964, le [[Pape Paul VI]] et le patriarche [[Athenagoras Ier]] se sont rencontrés pour la première fois après 910 ans de séparation entre les églises catholique et orthodoxe, lors d'une rencontre historique à Jérusalem. 
 

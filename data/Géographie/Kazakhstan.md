@@ -32,7 +32,7 @@ culture_g_justification: "Grand pays d’Asie centrale fréquemment associé à 
 ![[Carte_Kazakhstan.png]]
 ###### Questions
 
-Dans quel pays se trouve le [[cosmodrome]] de Baïkonour, le plus ancien et le plus grand des centres de lancement spatial, utilisé depuis 1955 ? <!-- score: 3 -->
+Dans quel pays se trouve le [[cosmodrome]] de [[Baïkonour]], le plus ancien et le plus grand des centres de lancement spatial, utilisé depuis 1955 ? <!-- score: 3 -->
 
 Quel pays d'Asie centrale, dont la capitale est [[Astana]], est le plus grand des pays enclavés du monde ?
 
@@ -42,7 +42,7 @@ Quel État a une frontière commune avec la [[Mer Caspienne]] et abrite le cél�
 
 [[Le Kazakhstan]] est le neuvième plus grand pays au monde, s'étendant sur environ 2,7 millions de kilomètres carrés, et partage des frontières avec la [[Russie]], la [[Chine]], le [[Kirghizistan]], l'[[Ouzbékistan]] et le [[Turkménistan]].
 
-Sa capitale, [[Noursoultan]], anciennement connue sous le nom d'Astana jusqu'en 2019, est célèbre pour son architecture futuriste et son rôle central dans les efforts de modernisation du pays.
+Sa capitale, [[Noursoultan]], anciennement connue sous le nom d'[[Astana]] jusqu'en 2019, est célèbre pour son architecture futuriste et son rôle central dans les efforts de modernisation du pays.
 
 Ce pays, qui compte une population d'environ 19 millions d'habitants en 2023, abrite le [[Cosmodrome de Baïkonour]], la première et plus grande installation de lancement spatial au monde, opérationnelle depuis 1957 et notamment utilisée par les missions soviétiques et russes.
 

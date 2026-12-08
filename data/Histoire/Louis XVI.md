@@ -37,7 +37,7 @@ Quel monarque est à l'origine de l'établissement de l'[[Système métrique]] e
 
 [[Louis XVI]], né en 1754 et mort en 1793, est devenu roi de France en 1774 suite au décès de son grand-père, [[Louis XV]]. 
 
-Il est surtout connu pour avoir été le dernier monarque de l'[[Ancien Régime]] avant la Révolution française, ayant été guillotiné le 21 janvier 1793. 
+Il est surtout connu pour avoir été le dernier monarque de l'[[Ancien Régime]] avant la [[Révolution Française|Révolution française]], ayant été guillotiné le 21 janvier 1793. 
 
 Un fait étonnant à son sujet est qu'il a appris à lire à l'âge de quatre ans, ce qui était exceptionnellement tôt pour un prince de son époque. 
 

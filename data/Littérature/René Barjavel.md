@@ -45,7 +45,7 @@ Il est célèbre pour son roman "[[La Nuit des temps]]", publié en 1968, qui ex
 
 Fait étonnant : Barjavel a été l'un des premiers auteurs à théoriser le concept de paradoxe temporel avec son récit "[[Le Voyageur imprudent]]", publié en 1944, bien avant que cette idée ne soit popularisée au cinéma et dans d'autres œuvres littéraires.
 
-En plus de sa carrière littéraire, il a été scénariste et dialoguiste de cinéma, notamment pour la série des films de [[Don Camillo]] avec Fernandel.
+En plus de sa carrière littéraire, il a été scénariste et dialoguiste de cinéma, notamment pour la série des films de [[Don Camillo]] avec [[Fernandel]].
 
 ###### Archives questions
 

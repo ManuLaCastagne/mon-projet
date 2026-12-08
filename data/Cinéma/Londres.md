@@ -37,7 +37,7 @@ Dans quelle ville [[Charlie Chaplin]], né en 1889, a-t-il fait ses débuts au [
 
 [[Londres]] est une ville emblématique et un cadre privilégié pour de nombreux films, attirant des cinéastes depuis des décennies. Un exemple célèbre est [[Coup de foudre à Notting Hill]], sorti en 1999, qui a propulsé ce quartier charmant sous les projecteurs grâce à l'alchimie entre [[Julia Roberts]] et [[Hugh Grant]]. 
 
-Un autre film emblématique est [[Skyfall]], le 23e opus de la saga [[James Bond]], sorti en 2012, qui met en scène des lieux emblématiques de Londres comme le quartier de Westminster et le siège du [[MI6]]. 
+Un autre film emblématique est [[Skyfall]], le 23e opus de la saga [[James Bond]], sorti en 2012, qui met en scène des lieux emblématiques de Londres comme le quartier de [[Westminster]] et le siège du [[MI6]]. 
 
 Enfin, le film [[V for Vendetta]], sorti en 2005, propose une vision dystopique de Londres, avec des scènes mémorables autour de l'emblématique [[Big Ben]] et du [[Parlement britannique]].
 

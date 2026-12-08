@@ -34,7 +34,7 @@ Quel acteur connu pour avoir incarné [[Dracula]] a également enregistré un al
 
 Quel grand acteur britannique, célèbre pour son rôle de [[Saruman]] dans [[Le Seigneur des Anneaux]], a tourné dans plus de 280 films avant sa mort en 2015 ? <!-- score: 0 -->
 
-Quel acteur a été anobli par la [[Reine Elizabeth II]] en 2009 et a travaillé comme espion pour les services secrets britanniques pendant la Seconde Guerre mondiale ?
+Quel acteur a été anobli par la [[Reine Elizabeth II]] en 2009 et a travaillé comme espion pour les services secrets britanniques pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

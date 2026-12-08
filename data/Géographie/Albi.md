@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Quelle ville française est classée au patrimoine mondial de l'[[UNESCO]] depuis [[2010]] pour son ensemble épiscopal, comprenant la [[cathédrale Sainte-Cécile]] et le [[palais de la Berbie]] ?
 
-Dans quelle ville du Tarn naît le peintre Henri de Toulouse-Lautrec, en 1864 ?
+Dans quelle ville du Tarn naît le peintre [[Henri de Toulouse-Lautrec]], en 1864 ?
 
 Dans quelle ville se trouve le [[musée Toulouse-Lautrec]], qui abrite la plus grande collection publique au monde d'œuvres de [[Henri de Toulouse-Lautrec]] ?
 

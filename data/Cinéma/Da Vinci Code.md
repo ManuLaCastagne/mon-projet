@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 Quel film de [[Ron Howard]] (2006), adapté de [[Dan Brown]], confie à [[Tom Hanks]] le rôle de Robert Langdon ?
 
-Dans quel film de [[Ron Howard]] la figure assise à la droite de Jésus dans « [[La Cène]] » serait-elle Marie-Madeleine ?
+Dans quel film de [[Ron Howard]] la figure assise à la droite de Jésus dans « [[La Cène]] » serait-elle [[Marie-Madeleine]] ?
 
 Quel film fait l'ouverture du [[Festival de Cannes]] 2006, le jour même de sa sortie en France ?
 
@@ -38,7 +38,7 @@ Quel film fait l'ouverture du [[Festival de Cannes]] 2006, le jour même de sa s
 
 Sorti en 2006, le film *[[Da Vinci Code]]* est une adaptation du roman éponyme de [[Dan Brown]], et il a été réalisé par [[Ron Howard]]. Le film met en vedette [[Tom Hanks]] dans le rôle du professeur [[Robert Langdon]] et [[Audrey Tautou]] dans le rôle de [[Sophie Neveu]]. 
 
-L'histoire tourne autour d'un mystère complexe mêlant art, religion avec l'église parisienne de [[Saint Sulpice]] et secrets historiques, alors que les personnages principaux tentent de résoudre une énigme qui pourrait changer le cours de l'histoire. La première mondiale du film a eu lieu au Festival de Cannes en mai 2006, marquant le début d'un succès commercial international.
+L'histoire tourne autour d'un mystère complexe mêlant art, religion avec l'église parisienne de [[Saint Sulpice]] et secrets historiques, alors que les personnages principaux tentent de résoudre une énigme qui pourrait changer le cours de l'histoire. La première mondiale du film a eu lieu au [[Festival de Cannes]] en mai 2006, marquant le début d'un succès commercial international.
 
 ###### Archives questions
 

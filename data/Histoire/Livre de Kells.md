@@ -36,6 +36,6 @@ Le [[Livre de Kells]] est un manuscrit enluminé de style insulaire, produit par
 
 Bien que souvent associé à l'[[Irlande]], il est possible que le manuscrit ait été initié sur l'île d'[[Iona]], en [[Écosse]], avant d'être achevé à [[Kells]]. 
 
-Ce chef-d'œuvre de l'art médiéval est essentiellement une copie en latin des quatre Évangiles du Nouveau Testament, mais il est célèbre pour ses illustrations complexes et colorées, qui couvrent une variété de motifs allant des symboles chrétiens aux créatures fantastiques. 
+Ce chef-d'œuvre de l'art médiéval est essentiellement une copie en latin des quatre Évangiles du [[Nouveau Testament]], mais il est célèbre pour ses illustrations complexes et colorées, qui couvrent une variété de motifs allant des symboles chrétiens aux créatures fantastiques. 
 
 Fait étonnant : le [[Livre de Kells]] détient le record de l'époque médiévale pour le seul manuscrit où une page entière est dédiée uniquement à la première lettre du mot "incipit" dans l'Évangile selon [[Jean]].

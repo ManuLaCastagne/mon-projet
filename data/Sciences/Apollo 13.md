@@ -29,7 +29,7 @@ culture_g_justification: "Mission spatiale célèbre par son accident, sa dimens
 
 Quelle mission de la [[NASA]], lancée en [[1970]], est connue pour la spectaculaire survie de son équipage après une explosion en plein vol ?
 
-Quel vol spatial, destiné initialement à alunir, a dû être annulé après une panne majeure à bord, et est devenu célèbre sous le slogan "Houston, nous avons un problème" ?
+Quel vol spatial, destiné initialement à alunir, a dû être annulé après une panne majeure à bord, et est devenu célèbre sous le slogan "[[Houston]], nous avons un problème" ?
 
 Quelle mission avec les astronautes [[Jim Lovell]], [[Jack Swigert]], et [[Fred Haise]], a fait l'objet d'un célèbre film hollywoodien en [[1995]] réalisé par [[Ron Howard]] ?
 

@@ -42,4 +42,4 @@ Né le 18 août 1830 à [[Vienne]], il accéda au trône impérial à seulement 
 
 Un fait étonnant et peu connu est que sa relation avec sa célèbre épouse, l'Impératrice [[Élisabeth d'Autriche]], surnommée [[Sissi]], fut souvent distante, et elle passait de longues périodes loin de la cour pour voyager à travers l'Europe. 
 
-Sous son règne, l'Empire austro-hongrois fut témoin d'événements majeurs tels que la signature du compromis austro-hongrois en 1867, qui transforma l'empire en une double monarchie jusqu'à sa dissolution à la fin de la Première Guerre mondiale, en 1918.
+Sous son règne, l'Empire austro-hongrois fut témoin d'événements majeurs tels que la signature du compromis austro-hongrois en 1867, qui transforma l'empire en une double monarchie jusqu'à sa dissolution à la fin de la [[Première Guerre mondiale]], en 1918.

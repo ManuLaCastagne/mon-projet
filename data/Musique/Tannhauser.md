@@ -44,4 +44,4 @@ L'intrigue se déroule dans le cadre médiéval du [[Wartburg]], un château en 
 
 Fait peu connu, [[Richard Wagner]] a introduit dans [[Tannhäuser]] l'utilisation du trait orchestral appelé le "leitmotiv", qui deviendra une de ses signatures, afin d'illustrer musicalement les personnages et les idées, une innovation qui influencera fortement la musique classique et de film par la suite.
 
-Une production mémorable a eu lieu en 1861 à l'[[Opéra de Paris]], connue pour l'intervention houleuse de l'empereur Napoléon III, car il a imposé un ballet au deuxième acte contre la volonté de [[Wagner]], ce qui a provoqué un tollé parmi le public mondain de l'époque.
+Une production mémorable a eu lieu en 1861 à l'[[Opéra de Paris]], connue pour l'intervention houleuse de l'empereur [[Napoléon III]], car il a imposé un ballet au deuxième acte contre la volonté de [[Wagner]], ce qui a provoqué un tollé parmi le public mondain de l'époque.

@@ -40,7 +40,7 @@ De quelle collection de vulgarisation « Les Étapes de la biologie » de [[Maur
 
 La collection [[Que sais-je]] est une série de livres de poche publiés par les éditions [[Presses Universitaires de France]], souvent abrégées en PUF, depuis 1941. 
 
-Elle a été créée par [[Paul Angoulvent]], en pleine Seconde Guerre mondiale, avec l'ambition de rendre accessible la connaissance dans divers domaines au grand public. 
+Elle a été créée par [[Paul Angoulvent]], en pleine [[Seconde Guerre mondiale]], avec l'ambition de rendre accessible la connaissance dans divers domaines au grand public. 
 
 Fait peu connu, c'est la plus vaste collection du monde en nombre de titres publiés, avec plus de 4 000 numéros distincts à son actif, ce qui pourrait en faire une catégorie de choix dans un quiz littéraire. 
 

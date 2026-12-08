@@ -37,7 +37,7 @@ Qui est le père de l'actuelle [[reine Élisabeth II]], ayant régné de [[1936]
 
 [[George VI]] est né le 14 décembre 1895 et a régné en tant que roi du [[Royaume-Uni]] de 1936 à 1952, succédant à son frère [[Édouard VIII]] après l'abdication inattendue de ce dernier. 
 
-En 1939, il devient le premier monarque britannique à visiter les États-Unis, renforçant ainsi les relations anglo-américaines à la veille de la Seconde Guerre mondiale. 
+En 1939, il devient le premier monarque britannique à visiter les États-Unis, renforçant ainsi les relations anglo-américaines à la veille de la [[Seconde Guerre mondiale]]. 
 
 Un fait étonnant est que [[George VI]] était initialement sujet à un bégaiement sévère, qu'il a surmonté en grande partie grâce à l'aide de son orthophoniste, [[Lionel Logue]], ce qui a inspiré le film à succès "Le Discours d'un roi". 
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel dirigeant a succédé à Steve Jobs à la tête d'[[Apple]] en août 2011 ?
+Quel dirigeant a succédé à [[Steve Jobs]] à la tête d'[[Apple]] en août 2011 ?
 
 Quel PDG ouvertement gay d'une grande entreprise technologique a fait son coming out public en 2014 ? 
 

@@ -28,7 +28,7 @@ culture_g_justification: "Comédien populaire associé à plusieurs comédies et
 
 ###### Questions
 
-Qui détient le record du nombre de personnages joués dans un seul film : "La Nuit au musée" en 2014 avec six personnages différents ?
+Qui détient le record du nombre de personnages joués dans un seul film : "La [[Nuit au musée]]" en 2014 avec six personnages différents ?
 
 En 2001, qui joue le personnage principal dans Zoolander dans lequel il cherche à retrouver sa place dans l'univers impitoyable de la mode après un lavage de cerveau ? 
 

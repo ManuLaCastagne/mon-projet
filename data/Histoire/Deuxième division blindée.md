@@ -36,7 +36,7 @@ Quelle unité a été formée en [[1943]] à [[Temara]], au [[Maroc]], et a part
 
 ###### Description
 
-La [[Deuxième Division Blindée]], souvent abrégée en 2e DB, fut une unité emblématique de l'armée française durant la Seconde Guerre mondiale, commandée par le célèbre Général [[Philippe Leclerc]]. 
+La [[Deuxième Division Blindée]], souvent abrégée en 2e DB, fut une unité emblématique de l'armée française durant la [[Seconde Guerre mondiale]], commandée par le célèbre Général [[Philippe Leclerc]]. 
 
 Créée en 1943, cette division joua un rôle crucial dans la libération de [[Paris]] en août 1944, marquant ainsi un tournant majeur dans la libération de la France occupée par les forces allemandes. 
 

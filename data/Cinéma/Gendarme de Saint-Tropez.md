@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Quel film sorti en 1964 a propulsé [[Louis de Funès]] au rang de star grâce à son rôle de [[gendarme]] dans une célèbre station balnéaire ? 
 
-Dans quel film de 1964 le maréchal des logis-chef Ludovic Cruchot est-il muté sur la Côte d'Azur ?
+Dans quel film de 1964 le maréchal des logis-chef Ludovic Cruchot est-il muté sur la [[Côte d'Azur]] ?
 
 ###### Description
 

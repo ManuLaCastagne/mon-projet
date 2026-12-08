@@ -37,7 +37,7 @@ Quel avocat est célèbre pour avoir préparé les réquisitoires dans de nombre
 
 ###### Description
 
-[[Antoine Quentin Fouquier-Tinville]] était un personnage central de la Révolution française, connu pour son rôle en tant qu'accusateur public au Tribunal révolutionnaire entre 1793 et 1795. 
+[[Antoine Quentin Fouquier-Tinville]] était un personnage central de la [[Révolution Française|Révolution française]], connu pour son rôle en tant qu'accusateur public au Tribunal révolutionnaire entre 1793 et 1795. 
 
 Né le 10 juin 1746, [[Fouquier-Tinville]] est tristement célèbre pour avoir orchestré les procès de nombreuses figures révolutionnaires, ainsi que pour la condamnation de [[Marie-Antoinette]], exécutée le 16 octobre 1793. 
 

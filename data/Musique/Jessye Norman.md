@@ -39,6 +39,6 @@ En 2009, quel artiste a reçu la [[Médaille présidentielle de la Liberté]], u
 
 Née le 15 septembre 1945 à [[Augusta]], en [[Géorgie (USA)]], elle est devenue l'une des chanteuses classiques les plus célèbres du XXe siècle après avoir remporté le concours international de musique de l'[[ARD]] à [[Munich]] en 1968. 
 
-Un fait étonnant à son sujet est qu'elle est l'une des rares artistes à avoir interprété lors de la célébration du 200e anniversaire de la Révolution française en 1989, chantant "La Marseillaise" à l'[[avenue des Champs-Élysées]] à [[Paris]]. 
+Un fait étonnant à son sujet est qu'elle est l'une des rares artistes à avoir interprété lors de la célébration du 200e anniversaire de la [[Révolution Française|Révolution française]] en 1989, chantant "La Marseillaise" à l'[[avenue des Champs-Élysées]] à [[Paris]]. 
 
 Jessye Norman a également été honorée avec la Médaille nationale des arts par le président [[Barack Obama]] en 2009, ce qui souligne son impact et sa contribution exceptionnelle à la musique classique.

@@ -41,6 +41,6 @@ La chanson "[[Les Roses Blanches]]" est une œuvre touchante interprétée par [
 
 Bien que moins connue que d'autres chansons de la même époque, elle a joué un rôle symbolique fort dans l'entre-deux-guerres en France, rappelant les thèmes de la piété filiale et de la tristesse. 
 
-Un fait étonnant est que "Les Roses Blanches" a connu un regain de popularité en 1994 grâce au groupe [[Gipsy Kings]], dépassant les frontières du genre musical et atteignant même certains charts européens. 
+Un fait étonnant est que "Les [[Roses]] Blanches" a connu un regain de popularité en 1994 grâce au groupe [[Gipsy Kings]], dépassant les frontières du genre musical et atteignant même certains charts européens. 
 
 Ce morceau continue d'être repris dans de nombreuses œuvres contemporaines et reste un incontournable des émissions de radio dédiées à la chanson française nostalgique.

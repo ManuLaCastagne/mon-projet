@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Quel acteur reçoit l'Oscar du meilleur acteur pour le rôle de Marty Pilletti dans « [[Marty]] » de Delbert Mann ?
 
-Quel acteur, né Ermes Effron Borgnino en 1917 à Hamden (Connecticut), joue dans « [[New York 1997]] » de [[John Carpenter]] ?
+Quel acteur, né Ermes Effron Borgnino en 1917 à Hamden ([[Connecticut]]), joue dans « [[New York 1997]] » de [[John Carpenter]] ?
 
 Quel acteur prête sa voix à l'Homme-Sirène, super-héros vieillissant du dessin animé « [[Bob l'éponge]] » ?
 

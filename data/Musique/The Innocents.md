@@ -39,7 +39,7 @@ Quel groupe a enregistré l'album intitulé [[Fous à lier]] qui a atteint un su
 
 [[The Innocents]] est un groupe français de pop rock fondé à la fin des années 1980, et il a connu un succès notable au début des années 1990. 
 
-Le groupe a marqué les esprits avec des titres comme "L'Autre Finistère" et a remporté la [[Victoire de la Musique]] du Groupe de l'année en 1996. 
+Le groupe a marqué les esprits avec des titres comme "L'Autre [[Finistère]]" et a remporté la [[Victoire de la Musique]] du Groupe de l'année en 1996. 
 
 Un fait étonnant peu connu à leur sujet est qu'ils détiennent le record du groupe français ayant le plus grand nombre de nominations aux Victoires de la Musique sans en avoir remporté une dans la catégorie meilleur album. 
 

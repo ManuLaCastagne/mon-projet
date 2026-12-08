@@ -42,7 +42,7 @@ Le célèbre auteur-compositeur-interprète [[Georges Brassens]] est né le 22 o
 
 Avec sa poésie raffinée et son style unique, il a marqué l'histoire de la chanson française et a souvent joué avec des mots provocateurs. 
 
-Un fait étonnant est que [[Georges Brassens]] a remporté le grand prix de poésie de l'Académie française en 1967, une distinction plutôt rare pour un musicien populaire. 
+Un fait étonnant est que [[Georges Brassens]] a remporté le grand prix de poésie de l'[[Académie française]] en 1967, une distinction plutôt rare pour un musicien populaire. 
 
 Il est décédé le 29 octobre 1981, laissant derrière lui un héritage immense avec des titres tels que "Le Gorille" et "Les Copains d'abord", marquant ainsi plusieurs générations.
 

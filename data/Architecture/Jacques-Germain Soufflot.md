@@ -35,7 +35,7 @@ Quel architecte néoclassique a conçu l'hôtel-Dieu de Lyon ?
 
 Quel architecte français a conçu l'église Sainte-Geneviève de Paris, devenue le Panthéon ?
 
-Quel architecte néoclassique est né en 1713 à Irancy, dans l'Yonne ?
+Quel architecte néoclassique est né en 1713 à Irancy, dans l'[[Yonne]] ?
 
 ###### Description
 
@@ -43,7 +43,7 @@ Quel architecte néoclassique est né en 1713 à Irancy, dans l'Yonne ?
 
 Il est surtout célèbre pour la conception de l’église Sainte-Geneviève, actuellement connue sous le nom de [[Panthéon de Paris]], un projet qu'il débuta en 1755 et qui ne fut achevé qu'après sa mort en 1789. 
 
-Un fait étonnant, souvent méconnu, est que Soufflot fut l'un des premiers architectes à intégrer la technique révolutionnaire de la croix de Saint-André dans sa construction, afin d’améliorer la stabilité des édifices en réduisant le poids des structures. 
+Un fait étonnant, souvent méconnu, est que Soufflot fut l'un des premiers architectes à intégrer la technique révolutionnaire de la croix de [[Saint-André]] dans sa construction, afin d’améliorer la stabilité des édifices en réduisant le poids des structures. 
 
 En matière de formation, Soufflot a notamment étudié à l'[[Académie Royale d'Architecture]] dès 1740, ce qui a grandement influencé ses réalisations et sa vision novatrice du design architectural.
 

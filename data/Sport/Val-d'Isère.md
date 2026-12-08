@@ -37,7 +37,7 @@ Quelle station de ski est connue pour avoir formé plusieurs champions dans le d
 
 [[Val-d'Isère]] est une station de sports d'hiver renommée située dans le département de la [[Savoie]], en [[France]], réputée pour accueillir des compétitions de ski alpin prestigieuses, notamment la [[Coupe du Monde de ski alpin]]. 
 
-C'est aussi dans cette région que le légendaire skieur français [[Jean-Claude Killy]], originaire de [[Saint-Cloud]], a perfectionné son talent avant de remporter trois médailles d'or aux Jeux olympiques d'hiver de 1968. 
+C'est aussi dans cette région que le légendaire skieur français [[Jean-Claude Killy]], originaire de [[Saint-Cloud]], a perfectionné son talent avant de remporter trois médailles d'or aux [[Jeux olympiques d'hiver]] de 1968. 
 
 Fait intéressant, [[Val-d'Isère]] a été une pionnière dans l'ouverture de son domaine skiable aux non-skieurs grâce à un téléphérique accessible aux piétons dès 1938, un concept alors novateur pour les stations alpines. 
 

@@ -36,7 +36,7 @@ Ce vol audacieux a été effectué à bord du [[Blériot XI]], un monoplan de sa
 
 Un fait étonnant est que [[Louis Blériot]] a conçu avec succès l'appareil après avoir essuyé plusieurs essais infructueux, démontrant une ténacité remarquable pour l'époque. 
 
-En 1936, il est nommé commandeur de la Légion d'honneur, une distinction qui souligne son indéfectible contribution au monde de l'aviation.
+En 1936, il est nommé commandeur de la [[Légion d'honneur]], une distinction qui souligne son indéfectible contribution au monde de l'aviation.
 
 ###### Archives questions
 

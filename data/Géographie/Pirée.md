@@ -32,7 +32,7 @@ culture_g_justification: "Grand port historique d’Athènes, le Pirée intervie
 ![[Carte_Pirée.png]]
 ###### Questions
 
-Quelle ville, considérée comme le berceau des Jeux Olympiques modernes, a accueilli les premiers Jeux Olympiques en 1896 ?
+Quelle ville, considérée comme le berceau des [[Jeux Olympiques]] modernes, a accueilli les premiers Jeux Olympiques en 1896 ?
 
 Quelle ville héberge le siège de la Cour suprême de Grèce, connue sous le nom de [[Areopagus]] ou [[Areios Pagos]] ?
 

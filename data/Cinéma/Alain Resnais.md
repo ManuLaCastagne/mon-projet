@@ -34,7 +34,7 @@ Quel réalisateur est mort en mars 2014, quelques semaines avant la sortie de so
 
 Quel réalisateur a remporté le [[Lion d'or]] à la [[Mostra de Venise]] en 1961 avec [[L'année dernière à Marienbad]] ?
 
-Quel réalisateur a tourné [[Providence]], César du meilleur film en 1978 ?
+Quel réalisateur a tourné [[Providence]], [[César du meilleur film]] en 1978 ?
 
 Quel réalisateur né à [[Vannes]] en 1922 a signé [[Hiroshima mon amour]] (1959) sur un scénario de [[Marguerite Duras]] ?
 

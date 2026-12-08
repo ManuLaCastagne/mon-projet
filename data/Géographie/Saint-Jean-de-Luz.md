@@ -30,9 +30,9 @@ revue_claude: 2026-12-08
 ![[Carte_Saint-Jean-de-Luz.png]]
 ###### Questions
 
-Dans quelle ville Louis XIV épouse-t-il l'infante Marie-Thérèse d'Autriche, le 9 juin 1660 ?
+Dans quelle ville [[Louis XIV]] épouse-t-il l'infante [[Marie-Thérèse d'Autriche]], le 9 juin 1660 ?
 
-Dans quelle ville des Pyrénées-Atlantiques Louis XIV réside-t-il en 1660 dans la maison Lohobiague ?
+Dans quelle ville des Pyrénées-Atlantiques [[Louis XIV]] réside-t-il en 1660 dans la maison Lohobiague ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ culture_g_justification: "Chimiste important et associé à plusieurs découvert
 
 ###### Questions
 
-Quel scientifique britannique a découvert huit éléments chimiques, dont le [[sodium]] et le [[potassium]], au début du XIXe siècle ?
+Quel scientifique britannique a découvert huit [[Éléments chimiques|éléments chimiques]], dont le [[sodium]] et le [[potassium]], au début du XIXe siècle ?
 
 Quel pionnier de la chimie a inventé la lampe de sécurité pour mineurs, connue sous le nom de [[lampe de Davy]], en [[1815]] ?
 

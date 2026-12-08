@@ -38,7 +38,7 @@ Quel héros de l'[[Iliade]] d'[[Homère]], plus grand défenseur de [[Troie]], a
 
 [[Hector]], fils de [[Priam]] et d'[[Hécube]], est l'un des plus grands héros de la [[mythologie grecque]], souvent cité pour sa bravoure et son rôle clé dans la défense de [[Troie]]. 
 
-Bien que non divin, Hector est parfois comparé aux dieux pour ses prouesses guerrières et est reconnu pour avoir tué [[Patrocle]], le meilleur ami d'[[Achille]], lors de la guerre de Troie. 
+Bien que non divin, Hector est parfois comparé aux dieux pour ses prouesses guerrières et est reconnu pour avoir tué [[Patrocle]], le meilleur ami d'[[Achille]], lors de la [[guerre de Troie]]. 
 
 Le [[Xanthos]] prophétique, cheval immortel qui annonce à [[Achille]] sa mort prochaine, appartient à Achille ; Hector possède lui aussi un cheval du même nom. 
 

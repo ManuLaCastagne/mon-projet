@@ -33,7 +33,7 @@ Qui est l'auteur dont une célèbre anecdote raconte qu'il a inscrit une toile �
 
 ###### Description
 
-[[Roland Dorgelès]], né [[Roland Lecavelé]] à [[Amiens]] en 1885, est un écrivain français qui s’est illustré pendant et après la Première Guerre mondiale. 
+[[Roland Dorgelès]], né [[Roland Lecavelé]] à [[Amiens]] en 1885, est un écrivain français qui s’est illustré pendant et après la [[Première Guerre mondiale]]. 
 
 Son œuvre la plus célèbre, "[[Les Croix de bois]]", publiée en 1919, lui valut une reconnaissance immédiate et est souvent citée parmi les témoignages littéraires les plus poignants de la Grande Guerre. 
 

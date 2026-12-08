@@ -39,7 +39,7 @@ Quel écrivain a écrit le célèbre recueil de poèmes intitulé "Les Amours" e
 
 [[Pierre de Ronsard]], poète emblématique de la Renaissance française, est né en 1524 et a été une figure de proue de la [[Pléiade]], un groupe de poètes qui ambitionnait de transformer la poésie française. 
 
-Connue pour sa contribution majeure à la poésie amoureuse, son œuvre “Sonnets pour Hélène” est dédiée à [[Hélène de Surgères]], une dame d'honneur de la reine de France, qu'il a courtisée sans succès et à qui il a écrit en vieillissant pour magnifier la beauté et la fugacité de la jeunesse. 
+Connue pour sa contribution majeure à la poésie amoureuse, son œuvre “[[Sonnets pour Hélène]]” est dédiée à [[Hélène de Surgères]], une dame d'honneur de la reine de France, qu'il a courtisée sans succès et à qui il a écrit en vieillissant pour magnifier la beauté et la fugacité de la jeunesse. 
 
 Un fait étonnant sur [[Pierre de Ronsard]] est qu'en 1571, il fut atteint de surdité en raison d'une attaque de la peste, ce qui ne l'empêcha pas de continuer à écrire jusqu’à sa mort en 1585. 
 

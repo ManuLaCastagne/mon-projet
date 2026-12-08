@@ -41,7 +41,7 @@ Quel peintre de la [[Sécession viennoise]] a peint en 1899 « [[Nuda Veritas]] 
 
 [[Gustav Klimt]] est un peintre emblématique du mouvement Art nouveau, né le 14 juillet 1862 à [[Baumgarten]], un faubourg de [[Vienne]]. 
 
-Il est surtout célèbre pour ses œuvres telles que "Le Baiser" et "Portrait d'Adele Bloch-Bauer I", qui se distinguent par leur utilisation innovante de la feuille d'or. 
+Il est surtout célèbre pour ses œuvres telles que "Le Baiser" et "Portrait d'[[Adele]] Bloch-Bauer I", qui se distinguent par leur utilisation innovante de la feuille d'or. 
 
 Un fait peu connu sur [[Klimt]] est qu'en 1911, il a remporté le premier prix à l'Exposition internationale d'art de [[Rome]], un hommage rarement accordé à des artistes vivant alors, notamment grâce à son dessin "La Vie et la Mort". 
 

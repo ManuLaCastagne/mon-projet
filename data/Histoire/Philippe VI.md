@@ -41,4 +41,4 @@ Son accession au trône en 1328 marqua la fin de la dynastie directe des [[Capé
 
 Un fait étonnant concernant [[Philippe VI]] est qu'il est le seul roi de France à avoir commandité la construction d'une grande bibliothèque pour les étudiants de l'université de [[Paris]], posant ainsi des bases pour la future Bibliothèque royale. 
 
-Peu de gens savent qu'en 1346, il perdit la célèbre bataille de [[Crécy]], un revers qui marqua la première grande victoire anglaise de la Guerre de Cent Ans sous le règne d'[[Édouard III d'Angleterre]].
+Peu de gens savent qu'en 1346, il perdit la célèbre bataille de [[Crécy]], un revers qui marqua la première grande victoire anglaise de la [[Guerre de Cent Ans]] sous le règne d'[[Édouard III d'Angleterre]].

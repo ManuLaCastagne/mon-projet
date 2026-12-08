@@ -39,7 +39,7 @@ Quel film, nominé pour l'[[Oscar du meilleur film en langue étrangère]] en 20
 
 Le film [[Indigènes]], réalisé par [[Rachid Bouchareb]] et sorti en 2006, relate l’histoire méconnue des soldats nord-africains ayant combattu pour libérer la France pendant la [[Seconde Guerre mondiale]]. 
 
-Il met en lumière des personnages interprétés par des acteurs emblématiques tels que [[Jamel Debbouze]], [[Sami Bouajila]], [[Roschdy Zem]], [[Samy Naceri]], et [[Bernard Blancan]], qui ont tous reçu un [[Prix d'interprétation masculine]] collectif au Festival de Cannes de la même année. 
+Il met en lumière des personnages interprétés par des acteurs emblématiques tels que [[Jamel Debbouze]], [[Sami Bouajila]], [[Roschdy Zem]], [[Samy Naceri]], et [[Bernard Blancan]], qui ont tous reçu un [[Prix d'interprétation masculine]] collectif au [[Festival de Cannes]] de la même année. 
 
 Ce film historique a également été nommé pour l’[[Oscar du meilleur film en langue étrangère]] en 2007, témoignant de son impact à l’international. 
 

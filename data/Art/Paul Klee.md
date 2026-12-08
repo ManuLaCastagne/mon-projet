@@ -45,4 +45,4 @@ Bien que ses œuvres soient souvent considérées comme abstraites, [[Paul Klee]
 
 En 1935, il a été diagnostiqué avec une sclérodermie, une maladie rare qui a limité sa production, mais il a néanmoins réalisé environ 500 œuvres en 1939, l'année avant sa mort. 
 
-Fait étonnant : [[Paul Klee]] avait une passion pour la musique, héritée de sa famille de musiciens, et jouait du violon dans l'orchestre symphonique de Berne avant de se consacrer entièrement à la peinture.
+Fait étonnant : [[Paul Klee]] avait une passion pour la musique, héritée de sa famille de musiciens, et jouait du violon dans l'orchestre symphonique de [[Berne]] avant de se consacrer entièrement à la peinture.

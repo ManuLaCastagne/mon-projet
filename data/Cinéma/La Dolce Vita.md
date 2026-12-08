@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel film signe la première collaboration de Marcello Mastroianni avec Federico Fellini ?
+Quel film signe la première collaboration de [[Marcello Mastroianni]] avec [[Federico Fellini]] ?
 
 Quel film de [[Federico Fellini]] a remporté la [[Palme d'or]] à Cannes en 1960 ?
 
@@ -42,7 +42,7 @@ Le film met en scène [[Marcello Mastroianni]] dans le rôle de Marcello Rubini,
 
 L'œuvre est célèbre pour sa séquence dans la [[Fontaine de Trevi]], où [[Anita Ekberg]], incarnant Sylvia, danse gracieusement dans les eaux, créant une scène iconique du cinéma. 
 
-[[La Dolce Vita]] a reçu la [[Palme d'Or]] au Festival de Cannes en 1960, consacrant Fellini comme l'un des maîtres du cinéma italien.
+[[La Dolce Vita]] a reçu la [[Palme d'Or]] au [[Festival de Cannes]] en 1960, consacrant Fellini comme l'un des maîtres du cinéma italien.
 
 ###### Archives questions
 

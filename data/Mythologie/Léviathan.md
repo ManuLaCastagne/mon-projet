@@ -39,4 +39,4 @@ Dans la mythologie, le [[Léviathan]] est une créature marine colossale mention
 
 Un fait étonnant à propos du [[Léviathan]] est qu'il aurait été si grand qu'il pouvait envelopper la terre entière de son corps, ce qui en fait l'une des créatures les plus imposantes jamais imaginées par l'humanité. 
 
-En 1875, [[Jules Verne]] mentionne le Léviathan dans son roman "Vingt mille lieues sous les mers", prouvant l'intérêt persistant pour ce mythe à travers les siècles.
+En 1875, [[Jules Verne]] mentionne le Léviathan dans son roman "[[Vingt mille lieues sous les mers]]", prouvant l'intérêt persistant pour ce mythe à travers les siècles.

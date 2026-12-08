@@ -39,7 +39,7 @@ Quel membre de la famille [[Habsbourg-Lorraine]], née en [[1755]] à [[Vienne, 
 
 [[Marie-Antoinette]], née le 2 novembre [[1755]] à [[Vienne]], était la fille de l'impératrice [[Marie-Thérèse d'Autriche]] et de l'empereur [[François Ier du Saint-Empire]]. 
 
-Elle est devenue reine de France en épousant [[Louis XVI]] le 16 mai [[1770]] et a été exécutée pendant la Révolution française le 16 octobre [[1793]] à Paris. 
+Elle est devenue reine de France en épousant [[Louis XVI]] le 16 mai [[1770]] et a été exécutée pendant la [[Révolution Française|Révolution française]] le 16 octobre [[1793]] à Paris. 
 
 Fait étonnant, peu connu : [[Marie-Antoinette]] était passionnée par la mode et a popularisé le style de la "[[pouf]]" avec des coiffures extravagantes, atteignant parfois jusqu'à un mètre de hauteur, qui nécessitaient des heures de préparation et de nombreux accessoires. 
 

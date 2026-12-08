@@ -42,7 +42,7 @@ Un fait étonnant à propos de [[Charlie Puth]] est qu'il possède une oreille a
 
 Avant de devenir célèbre, il a débuté sur [[YouTube]] en 2009 avec sa chaîne intitulée « Charlie's Vlogs », où il postait des reprises de chansons populaires. 
 
-En 2015, il a également sorti son premier single solo « Marvin Gaye », en duo avec [[Meghan Trainor]], qui a rapidement atteint la première place des charts au Royaume-Uni.
+En 2015, il a également sorti son premier single solo « [[Marvin Gaye]] », en duo avec [[Meghan Trainor]], qui a rapidement atteint la première place des charts au Royaume-Uni.
 
 ###### Archives questions
 

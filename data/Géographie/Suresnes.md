@@ -39,7 +39,7 @@ Dans quelle ville se trouve le cimetière où repose l'écrivain et explorateur 
 
 [[Suresnes]] est une commune située dans les [[Hauts-de-Seine]], en région [[Île-de-France]], et elle fait partie de la métropole du [[Grand Paris]]. 
 
-Un fait étonnant concernant [[Suresnes]] est qu'elle abrite le [[Cimetière américain de Suresnes]], unique cimetière américain en Île-de-France, inauguré en [[1919]] et contenant des sépultures de soldats morts pendant la Première et la Seconde Guerre mondiale. 
+Un fait étonnant concernant [[Suresnes]] est qu'elle abrite le [[Cimetière américain de Suresnes]], unique cimetière américain en Île-de-France, inauguré en [[1919]] et contenant des sépultures de soldats morts pendant la Première et la [[Seconde Guerre mondiale]]. 
 
 Pour les passionnés d'aviation, [[Suresnes]] est également connue pour abriter l'ancien aérodrome de [[Saint-Cloud]] de [[1930]] à [[1953]], utilisé par les pionniers de l'aviation civile. 
 

@@ -39,6 +39,6 @@ Qui a été présidente de la [[Société internationale sur le SIDA]] de [[2012
 
 Elle a reçu le prix Nobel de physiologie ou médecine en 2008, partageant cette reconnaissance avec [[Luc Montagnier]], pour leurs travaux ayant ouvert la voie à de nouveaux traitements contre le SIDA. 
 
-Un fait étonnant sur [[Françoise Barré-Sinoussi]] est qu'elle fut la première femme française à recevoir un prix Nobel en physiologie ou médecine depuis [[Marie Curie]]. 
+Un fait étonnant sur [[Françoise Barré-Sinoussi]] est qu'elle fut la [[première femme]] française à recevoir un prix Nobel en physiologie ou médecine depuis [[Marie Curie]]. 
 
 Son engagement continue de s'étendre au-delà des laboratoires, puisqu'elle a également joué un rôle clé dans le soutien de nombreuses initiatives internationales pour accélérer la recherche sur le VIH/SIDA.

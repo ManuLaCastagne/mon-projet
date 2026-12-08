@@ -39,6 +39,6 @@ Quel roi a permis la restitution de l'[[Agenais]] à la France lors du traité d
 
 Monté sur le trône en [[1322]], il règne pendant six ans marqués par des réformes administratives destinées à renforcer le pouvoir central et améliorer le système fiscal.  
 
-Fait étonnant, Charles IV est le seul roi de France à être couronné avec la Couronne de fer des Lombards en [[Monza]] lors de son voyage en [[Italie]], ce qui marque un rapprochement exceptionnel auprès du Saint-Empire.  
+Fait étonnant, [[Charles IV]] est le seul roi de France à être couronné avec la Couronne de fer des Lombards en [[Monza]] lors de son voyage en [[Italie]], ce qui marque un rapprochement exceptionnel auprès du Saint-Empire.  
 
 Son règne s'achève abruptement en [[1328]] sans héritier mâle, ce qui mène à la guerre de Cent Ans en raison de la crise de succession et marque la fin de la lignée directe capétienne.

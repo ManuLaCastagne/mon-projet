@@ -26,7 +26,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle actrice française est née en 1973 à [[Vannes]], dans le Morbihan ?
+Quelle actrice française est née en 1973 à [[Vannes]], dans le [[Morbihan]] ?
 
 Quelle actrice incarne la capitaine Bach, partenaire du médecin légiste de [[Balthazar (série télévisée)|Balthazar]], à partir de 2018 ?
 

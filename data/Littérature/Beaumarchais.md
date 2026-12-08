@@ -29,7 +29,7 @@ culture_g_justification: "Dramaturge classique associé à deux pièces incontou
 
 ###### Questions
 
-Quel dramaturge français est l'auteur des célèbres pièces "Le Barbier de Séville" et "Le Mariage de Figaro", publiées respectivement en 1775 et 1784 ?
+Quel dramaturge français est l'auteur des célèbres pièces "Le Barbier de [[Séville]]" et "Le Mariage de Figaro", publiées respectivement en 1775 et 1784 ?
 
 Qui a non seulement écrit des œuvres littéraires, mais a aussi été impliqué dans la vente d'armes pour soutenir l'[[Amerique|Indépendance des États-Unis]] dans les années 1770 ?
 

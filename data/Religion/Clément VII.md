@@ -31,7 +31,7 @@ Quel pape a excommunié [[Henry VIII]] en [[1533]] après que ce dernier a deman
 
 Quel pape a connu le [[Sacco di Roma]], le sac de [[Rome]] par les troupes impériales de [[Charles Quint]], en [[1527]]?
 
-Quel pape a refusé d'accorder l'annulation du mariage entre [[Henri VIII d'Angleterre]] et [[Catherine d'Aragon]], déclenchant ainsi la séparation avec l'Église catholique romaine et la création de l'[[Église anglicane]]?
+Quel pape a refusé d'accorder l'annulation du mariage entre [[Henri VIII d'Angleterre]] et [[Catherine d'Aragon]], déclenchant ainsi la séparation avec l'[[Église catholique]] romaine et la création de l'[[Église anglicane]]?
 
 ###### Description
 

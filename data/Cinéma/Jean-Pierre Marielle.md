@@ -27,7 +27,7 @@ culture_g_justification: "Acteur français très estimé et associé à quelques
 
 ###### Questions
 
-Qui prononce la célèbre réplique sur sa passion pour [[la peinture]] et les femmes dans "Les Galettes de Pont-Aven" ?
+Qui prononce la célèbre réplique sur sa passion pour [[la peinture]] et les femmes dans "Les Galettes de [[Pont-Aven]]" ?
 ###### Description
 
 [[Jean-Pierre Marielle]] est un acteur français né en 1932 à [[Dijon]], connu pour sa voix grave et son charisme unique, qui lui ont permis de s'imposer dans le cinéma français. 

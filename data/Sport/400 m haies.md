@@ -37,7 +37,7 @@ Quelle épreuve a été ajoutée au programme olympique pour les femmes en 1984 
 
 Le [[400 m haies]] est une discipline passionnante d'athlétisme qui exige à la fois vitesse et technique, née à [[Oxford]] en Angleterre au XIXe siècle. 
 
-Un fait étonnant peu connu est que le record du monde masculin actuel, de 45,94 secondes, a été établi par [[Karsten Warholm]] en 2021 lors des Jeux olympiques de [[Tokyo]]. 
+Un fait étonnant peu connu est que le record du monde masculin actuel, de 45,94 secondes, a été établi par [[Karsten Warholm]] en 2021 lors des [[Jeux Olympiques|Jeux olympiques]] de [[Tokyo]]. 
 
 Le premier champion olympique de cette discipline, lors des Jeux de [[Paris]] en 1900, était [[John Walter Beardsley Tewksbury]], un athlète américain. 
 

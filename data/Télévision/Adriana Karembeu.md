@@ -41,4 +41,4 @@ Née le 17 septembre 1971 à [[Brevnov]] en [[Tchécoslovaquie]], elle a commenc
 
 En 1998, elle a épousé le célèbre footballeur [[Christian Karembeu]], ce qui l'a propulsée au-devant de la scène médiatique. 
 
-Adriana a également participé à l'émission "Danse avec les stars" en 2011, illustrant sa polyvalence et son charisme à travers différents formats télévisés.
+Adriana a également participé à l'émission "[[Danse avec les stars]]" en 2011, illustrant sa polyvalence et son charisme à travers différents formats télévisés.

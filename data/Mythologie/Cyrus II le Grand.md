@@ -35,7 +35,7 @@ Quel personnage des récits anciens a inspiré le [[Cylindre de Cyrus]], un arte
 
 [[Cyrus II le Grand]], également connu sous le nom de [[Cyrus le Grand]], fut le fondateur de l'[[Empire achéménide]] entre 559 av. J.-C. et 530 av. J.-C., unifiant pour la première fois plusieurs territoires sous une seule domination. 
 
-Sa politique de tolérance et de respect envers les cultures et religions locales fut mise en évidence lorsqu'il libéra les [[Juifs]] de leur captivité à Babylone en 539 av. J.-C., un acte souvent considéré comme le premier [[décret des droits de l'homme]] connu. 
+Sa politique de tolérance et de respect envers les cultures et religions locales fut mise en évidence lorsqu'il libéra les [[Juifs]] de leur captivité à [[Babylone]] en 539 av. J.-C., un acte souvent considéré comme le premier [[décret des droits de l'homme]] connu. 
 
 [[Pasargades]], l'une des premières villes qu'il fonda, abrite aujourd'hui le mausolée de Cyrus, connu pour son architecture unique et toujours intacte après plus de 2500 ans. 
 

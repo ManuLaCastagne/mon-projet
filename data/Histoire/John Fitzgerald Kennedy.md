@@ -33,7 +33,7 @@ Quel président américain a prononcé le célèbre discours en 1963 à Berlin-O
 
 Quel président américain, élu en 1960, est connu pour avoir institué le programme spatial [[Apollo]] qui a abouti à ce que des astronautes marchent sur la Lune pour la première fois en 1969 ?
 
-Quel président des États-Unis, en fonction lors de la [[crise des missiles de Cuba]] en 1962, a évité une guerre nucléaire avec l'[[URSS]] par des négociations diplomatiques ?
+Quel [[Président des États-Unis|président des États-Unis]], en fonction lors de la [[crise des missiles de Cuba]] en 1962, a évité une guerre nucléaire avec l'[[URSS]] par des négociations diplomatiques ?
 
 ###### Description
 

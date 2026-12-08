@@ -33,7 +33,7 @@ Quelle actrice a joué dans le film historique épique [[Moulin Rouge !]] réali
 
 ###### Description
 
-[[Nicole Kidman]], née le 20 juin 1967 à Honolulu, est une actrice et productrice renommée d'origine australienne qui a débuté sa carrière sur grand écran dans les années 1980. 
+[[Nicole Kidman]], née le 20 juin 1967 à [[Honolulu]], est une actrice et productrice renommée d'origine australienne qui a débuté sa carrière sur grand écran dans les années 1980. 
 
 Elle est devenue mondialement célèbre grâce à son rôle dans le film "Jours de Tonnerre" en 1990, où elle a partagé l'affiche avec [[Tom Cruise]], qu'elle a épousé la même année. 
 

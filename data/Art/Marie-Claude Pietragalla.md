@@ -37,6 +37,6 @@ Qui a  co-fondé la compagnie de danse [[Le Théâtre du Corps]] avec [[Julien D
 
 [[Marie-Claude Pietragalla]] est une danseuse et chorégraphe française reconnue pour son influence dans le monde de la danse contemporaine. Elle a intégré le [[Ballet de l'Opéra de Paris]] en 1979, devenant première danseuse en 1988, puis danseuse étoile en 1990 sous la direction de [[Rudolf Noureev]].
 
-En 1998, elle quitte l'Opéra de Paris pour diriger le [[Ballet national de Marseille]], où elle devient une figure emblématique de l'innovation artistique.
+En 1998, elle quitte l'[[Opéra de Paris]] pour diriger le [[Ballet national de Marseille]], où elle devient une figure emblématique de l'innovation artistique.
 
 Fait étonnant, peu connu : elle a posé nue en couverture du magazine "Lui" en 1998, un acte audacieux pour une danseuse étoile et qui a marqué les esprits à l'époque.

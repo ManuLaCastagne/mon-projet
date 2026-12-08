@@ -44,6 +44,6 @@ Le [[Mont Parnasse]], situé en [[Grèce]], est une montagne célèbre de la ré
 
 Connu pour être le refuge mythique des [[Muses]] dans la [[mythologie grecque]], il culmine à 2 457 mètres, ce qui en fait l'un des plus hauts sommets de la Grèce centrale. 
 
-Fait étonnant, c'est sur le Mont Parnasse que l'historique Assemblée nationale des Philomuses a été fondée en 1820, un mouvement ayant contribué à la révolution grecque contre l'Empire ottoman. 
+Fait étonnant, c'est sur le Mont Parnasse que l'historique [[Assemblée Nationale|Assemblée nationale]] des Philomuses a été fondée en 1820, un mouvement ayant contribué à la révolution grecque contre l'[[Empire ottoman]]. 
 
 En hiver, son versant occidental abrite l'une des stations de ski les plus populaires du pays, [[Parnasse-Arachova]], attirant chaque année de nombreux visiteurs.

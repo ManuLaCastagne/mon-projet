@@ -40,7 +40,7 @@ Qui est l'auteur des statues équestres en marbre commandées par [[Louis XV]] p
 
 [[Guillaume Coustou]] fut un sculpteur français renommé, né en 1677 à [[Lyon]] et mort en 1746 à [[Paris]], qui se distingua par ses œuvres monumentales et sa contribution majeure à l'art [[baroque]]. 
 
-Il est surtout célèbre pour avoir sculpté les célèbres "Chevaux de Marly", commandés par le roi [[Louis XV]] en 1739, qui sont aujourd'hui visibles au [[Musée du Louvre]]. 
+Il est surtout célèbre pour avoir sculpté les célèbres "[[Chevaux de Marly]]", commandés par le roi [[Louis XV]] en 1739, qui sont aujourd'hui visibles au [[Musée du Louvre]]. 
 
 Un fait étonnant concernant [[Guillaume Coustou]] est qu'il a remporté le prestigieux [[Prix de Rome]] en 1697, mais n'a pu l'accepter immédiatement à cause d'un différend avec l'[[Académie royale de peinture et de sculpture]] concernant son style audacieux. 
 

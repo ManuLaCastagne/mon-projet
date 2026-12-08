@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel ingénieur, directeur des eaux et égouts de [[Paris]] sous Napoléon III, a modernisé le réseau d'égouts de la capitale ?
+Quel ingénieur, directeur des eaux et égouts de [[Paris]] sous [[Napoléon III]], a modernisé le réseau d'égouts de la capitale ?
 
 Quel ingénieur le préfet Haussmann a-t-il chargé, à partir de 1854, de moderniser l'approvisionnement en eau de [[Paris]] ?
 

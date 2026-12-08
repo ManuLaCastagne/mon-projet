@@ -40,6 +40,6 @@ Quel écrivain et penseur politique du XIXe siècle est connu pour son roman psy
 
 Il a notamment joué un rôle clé lors des [[Cent-Jours]], en soutenant brièvement l'empereur [[Napoléon Bonaparte]] en 1815 avant de se retourner contre lui après sa défaite à [[Waterloo]].
 
-Fait surprenant, [[Benjamin Constant]] détient le record du plus long discours jamais prononcé à la [[Chambre des députés]], en 1820 ; ce discours, qui portait sur le procès de [[Lavoisier]] et la Révolution française, dura plus de sept heures. 
+Fait surprenant, [[Benjamin Constant]] détient le record du plus long discours jamais prononcé à la [[Chambre des députés]], en 1820 ; ce discours, qui portait sur le procès de [[Lavoisier]] et la [[Révolution Française|Révolution française]], dura plus de sept heures. 
 
 Auteur prolifique, Constant est également célèbre pour son roman "Adolphe", publié en 1816, qui est souvent considéré comme précurseur des romans psychologiques modernes.

@@ -37,7 +37,7 @@ Quel ancien champion de natation est connu pour son retrait de la compétition i
 
 [[Yannick Agnel]] est un nageur français né à [[Nîmes]] le 9 juin 1992. 
 
-Il a acquis une renommée internationale en remportant deux médailles d'or aux Jeux olympiques de [[Londres]] en 2012, dans les épreuves du 200 mètres nage libre et du relais 4 x 100 mètres nage libre.
+Il a acquis une renommée internationale en remportant deux médailles d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Londres]] en 2012, dans les épreuves du 200 mètres nage libre et du relais 4 x 100 mètres nage libre.
 
 Un fait étonnant peu connu est qu'il a établi un record du monde du 400 mètres nage libre en petit bassin, avec un temps de 3 minutes 32.25 secondes, le 15 novembre 2012. 
 

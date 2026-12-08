@@ -39,6 +39,6 @@ Quel animateur a fait ses débuts en tant que DJ avant de devenir une figure emb
 
 Connue pour son style dynamique et sa phrase culte "Salut les p'tits clous", son passage sur le "Top 50" a marqué une génération de téléspectateurs et a contribué à populariser de nombreux artistes francophones et internationaux. 
 
-Un fait étonnant souvent méconnu est que [[Marc Toesca]] a également travaillé comme acteur de doublage, prêtant sa voix au personnage de "Sébastien", joué par l'acteur [[Billy Warlock]] dans le soap opera "Alerte à Malibu" entre 1991 et 1993. 
+Un fait étonnant souvent méconnu est que [[Marc Toesca]] a également travaillé comme acteur de doublage, prêtant sa voix au personnage de "Sébastien", joué par l'acteur [[Billy Warlock]] dans le soap opera "[[Alerte à Malibu]]" entre 1991 et 1993. 
 
 En plus de sa carrière à la télévision, il a été impliqué dans plusieurs projets radiophoniques et notamment à [[Europe 2]], contribuant à définir le paysage médiatique musical en France durant les années 1980 et 1990.

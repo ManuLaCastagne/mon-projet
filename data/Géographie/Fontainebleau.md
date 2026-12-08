@@ -43,7 +43,7 @@ Quel château a donné son nom à une école de peinture maniériste du XVIe si�
 
 [[Fontainebleau]], située au cœur de la région [[Île-de-France]], est entourée par sa célèbre forêt qui s'étend sur environ 25 000 hectares et attire de nombreux amateurs de randonnée et d'escalade.  
 
-Le château de [[Fontainebleau]], ancienne résidence des rois de France, a vu le jour au XIIe siècle et a été transformé par [[François Ier]] au XVIe siècle, faisant de lui un chef-d'œuvre de la Renaissance française.  
+Le château de [[Fontainebleau]], ancienne résidence des [[Rois de France|rois de France]], a vu le jour au XIIe siècle et a été transformé par [[François Ier]] au XVIe siècle, faisant de lui un chef-d'œuvre de la Renaissance française.  
 
 Fait peu connu, la forêt de [[Fontainebleau]] abrite une grande variété de biodiversité, dont 7 espèces endémiques qu’on ne trouve nulle part ailleurs en France, ce qui en fait un site naturel exceptionnel.  
 

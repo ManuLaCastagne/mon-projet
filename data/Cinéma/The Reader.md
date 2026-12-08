@@ -35,6 +35,6 @@ Dans quel film de 2008 un étudiant en droit découvre-t-il que la femme qu'il a
 
 ###### Description
 
-[[The Reader]] est un film dramatique américain de [[Stephen Daldry]], sorti en 2008, adapté du roman « Der Vorleser » (« Le Liseur ») de l'écrivain allemand Bernhard Schlink. [[Kate Winslet]] y reçoit l'Oscar, le BAFTA et le Golden Globe ; [[Ralph Fiennes]] joue Michael Berg adulte.
+[[The Reader]] est un film dramatique américain de [[Stephen Daldry]], sorti en 2008, adapté du roman « Der Vorleser » (« Le Liseur ») de l'écrivain allemand Bernhard Schlink. [[Kate Winslet]] y reçoit l'Oscar, le BAFTA et le [[Golden Globe]] ; [[Ralph Fiennes]] joue Michael Berg adulte.
 
 En Allemagne de l'Ouest, en 1958, le lycéen Michael Berg vit une liaison avec Hanna Schmitz, une contrôleuse de tramway qui lui demande de lui faire la lecture. En 1966, devenu étudiant en droit, il la retrouve dans le box des accusées d'un procès d'anciennes gardiennes SS d'Auschwitz.

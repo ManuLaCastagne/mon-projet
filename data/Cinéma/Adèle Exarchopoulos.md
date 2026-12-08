@@ -29,7 +29,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle actrice reçoit la Palme d'or 2013 aux côtés de [[Léa Seydoux]] et d'[[Abdellatif Kechiche]], grâce à une dérogation obtenue par le président du jury [[Steven Spielberg]] ?
+Quelle actrice reçoit la [[Palme d'or]] 2013 aux côtés de [[Léa Seydoux]] et d'[[Abdellatif Kechiche]], grâce à une dérogation obtenue par le président du jury [[Steven Spielberg]] ?
 
 Quelle actrice reçoit en 2024 le César de la meilleure actrice dans un second rôle pour « [[Je verrai toujours vos visages]] » de Jeanne Herry ?
 

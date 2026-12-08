@@ -31,8 +31,8 @@ Quel navire a secouru les passagers du [[RMS Titanic]] après son naufrage en [[
 
 Quel paquebot britannique, lancé en [[1903]], a reçu un avertissement des icebergs du [[RMS Titanic]] mais n’a pas pu transmettre le message à temps ?
 
-Quel bateau a été coulé lors de la Première Guerre mondiale en [[1918]] par un sous-marin allemand, après avoir été célèbre pour son sauvetage des personnes du [[Titanic]] ?
+Quel bateau a été coulé lors de la [[Première Guerre mondiale]] en [[1918]] par un sous-marin allemand, après avoir été célèbre pour son sauvetage des personnes du [[Titanic]] ?
 
 ###### Description
 
-Le [[RMS Carpathia]] est un navire transatlantique britannique célèbre pour avoir secouru les survivants du [[Titanic]] après son naufrage en 1912. Construit par la société [[Swan Hunter]] à [[Newcastle upon Tyne]], le Carpathia est lancé en 1902 et mesure environ 170 mètres de long. Un fait étonnant peu connu est que le Carpathia a été le premier navire à recevoir le signal de détresse SOS du [[Titanic]], arrivant sur les lieux environ quatre heures après l'impact de l'iceberg. En 1918, en pleine Première Guerre mondiale, il est coulé par un sous-marin allemand U-55, prouvant tragiquement la vulnérabilité des navires à la guerre sous-marine.
+Le [[RMS Carpathia]] est un navire transatlantique britannique célèbre pour avoir secouru les survivants du [[Titanic]] après son naufrage en 1912. Construit par la société [[Swan Hunter]] à [[Newcastle upon Tyne]], le Carpathia est lancé en 1902 et mesure environ 170 mètres de long. Un fait étonnant peu connu est que le Carpathia a été le premier navire à recevoir le signal de détresse SOS du [[Titanic]], arrivant sur les lieux environ [[quatre heures]] après l'impact de l'iceberg. En 1918, en pleine [[Première Guerre mondiale]], il est coulé par un sous-marin allemand U-55, prouvant tragiquement la vulnérabilité des navires à la guerre sous-marine.

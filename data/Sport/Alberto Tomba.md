@@ -37,7 +37,7 @@ Quel athlète a été surnommé "La Bomba" pour son explosion dans les compétit
 
 [[Alberto Tomba]] est un skieur alpin italien né à [[Bologne]] le 19 décembre 1966, qui a dominé les disciplines techniques dans les années 1980 et 1990. 
 
-Il a remporté trois médailles d'or aux Jeux Olympiques : deux en 1988 à [[Calgary]] en slalom et géant, et une en 1992 à [[Albertville]] en géant. 
+Il a remporté trois médailles d'or aux [[Jeux Olympiques]] : deux en 1988 à [[Calgary]] en slalom et géant, et une en 1992 à [[Albertville]] en géant. 
 
 Un fait étonnant est qu'il a gagné ses premières compétitions alors qu'il servait dans l'armée italienne, apportant une fierté nationale en uniformant ses succès militaires et sportifs. 
 

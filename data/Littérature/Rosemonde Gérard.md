@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle poétesse publie en 1889 le recueil [[Les Pipeaux]], couronné par l'Académie française ?
+Quelle poétesse publie en 1889 le recueil [[Les Pipeaux]], couronné par l'[[Académie française]] ?
 
 Quelle poétesse épouse en 1890 [[Edmond Rostand]], avec [[Jules Massenet]] pour témoin ?
 

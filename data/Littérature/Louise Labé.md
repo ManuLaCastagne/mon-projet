@@ -39,7 +39,7 @@ Quel nom porte la poétesse lyonnaise qui aurait participé à une joute poétiq
 
 [[Louise Labé]], née vers 1524 à [[Lyon]], est une figure emblématique de la Renaissance française, connue pour sa poésie intense et son style passionné. 
 
-Surnommée "La Belle Cordière", elle a activement participé à des mouvements littéraires de son époque, se démarquant par son audace dans un milieu dominé par les hommes. 
+Surnommée "La [[Belle Cordière]]", elle a activement participé à des mouvements littéraires de son époque, se démarquant par son audace dans un milieu dominé par les hommes. 
 
 Un fait étonnant : [[Louise Labé]] a peut-être vu son œuvre réduite dans une affaire controversée autour de son auteur présumé, [[Olivier de Magny]], un poète qui aurait pu être son amant. 
 

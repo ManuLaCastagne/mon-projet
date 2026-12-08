@@ -35,9 +35,9 @@ Quel vétéran de la [[Première Guerre mondiale]] a reçu la [[Légion d'honneu
 
 ###### Description
 
-[[Lazare Ponticelli]], né le 7 décembre 1897 à [[Bettola]] en Italie, est connu pour être le dernier poilu français survivant de la Première Guerre mondiale. 
+[[Lazare Ponticelli]], né le 7 décembre 1897 à [[Bettola]] en Italie, est connu pour être le dernier poilu français survivant de la [[Première Guerre mondiale]]. 
 
-Émigré en France à l'âge de neuf ans, il s'engage volontairement dans la Légion étrangère en 1914, à seulement 16 ans, après avoi falsifié son âge pour participer à la guerre. 
+Émigré en France à l'âge de neuf ans, il s'engage volontairement dans la [[Légion étrangère]] en 1914, à seulement 16 ans, après avoi falsifié son âge pour participer à la guerre. 
 
 Un fait étonnant est qu'il a connu une longévité exceptionnelle et a vécu jusqu'à l'âge de 110 ans, s'éteignant le 12 mars 2008 à [[Le Kremlin-Bicêtre]], devenant ainsi le dernier vétéran de la Grande Guerre à disparaître. 
 

@@ -30,7 +30,7 @@ culture_g_justification: "Pilote et fondateur de McLaren, il relie Formule 1, in
 
 Quel pilote de course néo-zélandais a fondé l'écurie de [[Formule 1]] qui a remporté son premier Grand Prix en [[1966]] ? 
 
-Qui est le plus jeune pilote à avoir remporté une course de [[Grand Prix]] de Formule 1 à l'âge de 22 ans et 104 jours lors du [[Grand Prix des États-Unis]] en [[1959]] ? <!-- score: 4 -->
+Qui est le plus jeune pilote à avoir remporté une course de [[Grand Prix]] de [[Formule 1]] à l'âge de 22 ans et 104 jours lors du [[Grand Prix des États-Unis]] en [[1959]] ? <!-- score: 4 -->
 
 Quelle légende du sport automobile, décédée en [[1970]] lors d'un accident sur le circuit de [[Goodwood]], a laissé un héritage durable dans le monde de la [[Formule 1]] grâce à l'écurie qui porte encore son nom aujourd'hui ?
 
@@ -38,7 +38,7 @@ Quelle légende du sport automobile, décédée en [[1970]] lors d'un accident s
 
 [[Bruce McLaren]] est né à [[Auckland]], en [[Nouvelle-Zélande]], le 30 août 1937, et est devenu l'un des noms les plus emblématiques de la course automobile. 
 
-Fondateur de l'écurie [[McLaren]], il a réussi à gagner son premier Grand Prix de Formule 1 en 1959 à l'âge de 22 ans, ce qui faisait de lui, à l'époque, le plus jeune vainqueur d'un Grand Prix. 
+Fondateur de l'écurie [[McLaren]], il a réussi à gagner son premier Grand Prix de [[Formule 1]] en 1959 à l'âge de 22 ans, ce qui faisait de lui, à l'époque, le plus jeune vainqueur d'un Grand Prix. 
 
 Un fait étonnant est qu'il a remporté sa première course à l'âge de 15 ans, alors qu'il était encore adolescent, sur une voiture qu'il avait lui-même réparée. 
 

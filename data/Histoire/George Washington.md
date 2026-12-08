@@ -28,7 +28,7 @@ culture_g_justification: "Père fondateur et premier président des États-Unis,
 
 Quel personnage historique a refusé en [[1782]] de devenir roi des [[États-Unis d'Amérique]] après la guerre d'indépendance ?
 
-Qui fut unanimement élu premier président des États-Unis par le [[Collège électoral]] américain en [[1789]] ?
+Qui fut unanimement élu premier [[Président des États-Unis|président des États-Unis]] par le [[Collège électoral]] américain en [[1789]] ?
 
 Quel est le seul président américain à ne pas avoir résidé à la [[Maison Blanche]], parce que sa construction s'est achevée en [[1800]] ? <!-- score: 7 -->
 

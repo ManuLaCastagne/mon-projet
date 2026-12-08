@@ -46,4 +46,4 @@ La ville a été officiellement incorporée en 1886, se transformant rapidement 
 
 Un fait étonnant est que le [[Stanley Park]] de Vancouver, inauguré en 1888, est l'un des plus grands parcs urbains d'Amérique du Nord, surpassant même [[Central Park]] à [[New York]] en termes de superficie. 
 
-Vancouver a accueilli les Jeux olympiques d'hiver de 2010, un événement qui a renforcé son statut sur la scène internationale.
+Vancouver a accueilli les [[Jeux olympiques d'hiver]] de 2010, un événement qui a renforcé son statut sur la scène internationale.

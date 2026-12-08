@@ -41,6 +41,6 @@ Quel acteur et réalisateur, connu pour son film [[Citizen Kane]], a également 
 
 Il est surtout connu pour son adaptation radiophonique de "La Guerre des Mondes" en 1938, qui a provoqué une panique parmi certains auditeurs persuadés que des extraterrestres avaient réellement envahi la Terre. 
 
-Un fait étonnant à propos de [[Littérature/Orson Welles]] est qu’il est devenu, à l'âge de 25 ans seulement, le plus jeune réalisateur à recevoir une nomination aux [[Oscars]] pour le meilleur réalisateur, grâce à son chef-d'œuvre "Citizen Kane" sorti en 1941. 
+Un fait étonnant à propos de [[Littérature/Orson Welles]] est qu’il est devenu, à l'âge de 25 ans seulement, le plus jeune réalisateur à recevoir une nomination aux [[Oscars]] pour le meilleur réalisateur, grâce à son chef-d'œuvre "[[Citizen Kane]]" sorti en 1941. 
 
 Bien que "Citizen Kane" soit souvent considéré comme l'un des plus grands films de tous les temps, il n'a remporté qu'un seul [[Oscar]], pour le meilleur scénario original, co-écrit par [[Littérature/Orson Welles]] et [[Herman J. Mankiewicz]].

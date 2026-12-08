@@ -36,7 +36,7 @@ Quel écrivain a été honoré par la France en 2020 pour ses œuvres littérair
 
 ###### Description
 
-[[Maurice Genevoix]] est un écrivain français reconnu notamment pour son œuvre monumentale sur la Première Guerre mondiale intitulée "Ceux de 14", publiée initialement en 1949 sous forme d'une compilation de cinq volumes. 
+[[Maurice Genevoix]] est un écrivain français reconnu notamment pour son œuvre monumentale sur la [[Première Guerre mondiale]] intitulée "Ceux de 14", publiée initialement en 1949 sous forme d'une compilation de cinq volumes. 
 
 Né le 29 novembre 1890 à Decize, il s'est illustré par son style descriptif captivant et son engagement à retranscrire avec authenticité les horreurs et les espoirs des poilus.
 

@@ -28,7 +28,7 @@ culture_g_justification: "L'Abbé Prévost est principalement retenu pour Manon 
 
 ###### Questions
 
-En 1731, à quel écrivain doit-on "Mémoires et aventures d'un homme de qualité", comprenant "L'Histoire du chevalier des Grieux et de Manon Lescaut"?
+En 1731, à quel écrivain doit-on "Mémoires et aventures d'un homme de qualité", comprenant "L'Histoire du chevalier des Grieux et de [[Manon Lescaut]]"?
 
 Quel auteur français, moine bénédictin, est célèbre pour son roman publié en 1731, intitulé "L'Histoire du chevalier des Grieux et de [[Manon Lescaut]]" ?
 

@@ -33,7 +33,7 @@ Quelle est la religion fondée sur les enseignements du prophète [[Mahomet]], q
 
 ###### Description
 
-L'[[Islam]] est une religion monothéiste fondée au VIIe siècle à [[La Mecque]], ville où est né le prophète [[Mahomet]] en 570, et c'est dans cette ville que se situe le lieu le plus sacré de cette foi, la Kaaba. 
+L'[[Islam]] est une religion monothéiste fondée au VIIe siècle à [[La Mecque]], ville où est né le prophète [[Mahomet]] en 570, et c'est dans cette ville que se situe le lieu le plus sacré de cette foi, la [[Kaaba]]. 
 
 Un fait étonnant concernant l'islam est que c'est la religion ayant connu l'une des croissances les plus rapides au niveau mondial au cours du XXe siècle, notamment en dépassant la barre d'un milliard de fidèles avant l'an 2000. 
 

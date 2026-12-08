@@ -29,7 +29,7 @@ culture_g_justification: "La Reine Margot permet d’aborder les guerres de Reli
 
 Quel mariage historique, célébré en août [[1572]] à Paris, a été suivi de controverses et de violences connues sous le nom de [[Massacre de la Saint-Barthélemy]] ?
 
-Quelle reine de France, surnommée la "Reine Margot", a vu son mariage avec [[Henri de Navarre]] annulé en [[1599]], bien qu'elle soit restée influente à la cour royale ?
+Quelle reine de France, surnommée la "[[Reine Margot]]", a vu son mariage avec [[Henri de Navarre]] annulé en [[1599]], bien qu'elle soit restée influente à la cour royale ?
 
 Quelle sœur du roi [[Charles IX de France]] a joué un rôle majeur dans les négociations diplomatiques entre [[catholiques]] et [[protestants]] au XVIᵉ siècle, devenant l'une des figures emblématiques des guerres de religion en France ?
 
@@ -39,6 +39,6 @@ Quelle sœur du roi [[Charles IX de France]] a joué un rôle majeur dans les n�
 
 Son union avec [[Henri de Navarre]] est tristement célèbre pour avoir été célébrée peu avant le massacre de la Saint-Barthélemy, survenu dans la nuit du 23 au 24 août 1572, un événement tragique qui a entraîné la mort de milliers de protestants en France.
 
-Marguerite, souvent appelée la « Reine Margot », a été emprisonnée pendant presque 20 ans dans le château d'Usson, où elle a brillamment transformé sa captivité en une cour intellectuelle dynamique.
+Marguerite, souvent appelée la « [[Reine Margot]] », a été emprisonnée pendant presque 20 ans dans le château d'Usson, où elle a brillamment transformé sa captivité en une cour intellectuelle dynamique.
 
 Un fait étonnant est qu'elle est l'auteur de mémoires publiées en 1628, qui font de Marguerite l'une des premières femmes de l'histoire française à avoir publié un récit autobiographique, offrant un regard précieux sur les intrigues de la cour des [[Valois]] et les enjeux politiques de son époque.

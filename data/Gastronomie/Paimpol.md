@@ -5,5 +5,5 @@ culture_g_justification: "La commune et la variété de haricot constituent une 
 
 ###### Questions 
 
-Quelle commune des Côtes-d'Armor est associée à une variété de haricot demi-sec de type coco...
+Quelle commune des [[Côtes-d'Armor]] est associée à une variété de haricot demi-sec de type coco...
 

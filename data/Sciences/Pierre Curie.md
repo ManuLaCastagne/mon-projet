@@ -31,7 +31,7 @@ Quel célèbre scientifique français a découvert, avec [[Marie Curie]], la rad
 
 Quel physicien a découvert l'effet piézoélectrique avec son frère [[Jacques Curie]] en [[1880]], qui permet de convertir des déformations mécaniques en électricité ?
 
-Quel scientifique a donné son nom à l'unité de mesure de la radioactivité, le curie, en reconnaissance de ses contributions, notamment dans l'étude du radium et du polonium avec sa femme, en [[1900]] ?
+Quel scientifique a donné son nom à l'[[Unité de mesure|unité de mesure]] de la radioactivité, le curie, en reconnaissance de ses contributions, notamment dans l'étude du radium et du polonium avec sa femme, en [[1900]] ?
 
 ###### Description
 

@@ -32,7 +32,7 @@ revue_claude: 2026-11-24
 
 Pour quel film de 2000 [[Bérénice Bejo]] a-t-elle été nommée au César dont l'intitulé est précisément le titre du film ?
 
-Dans quelle comédie de 2000 [[Gérard Jugnot]] joue-t-il Yvon Rance, coiffeur de [[Cancale]] ?
+Dans quelle comédie de 2000 [[Gérard Jugnot]] joue-t-il Yvon [[Rance]], coiffeur de [[Cancale]] ?
 
 ###### Description
 

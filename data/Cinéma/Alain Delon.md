@@ -31,9 +31,9 @@ revue_claude: 2026-12-07
 
 Quel acteur français incarne le tueur à gages Jef Costello dans « [[Le Samouraï]] » de [[Jean-Pierre Melville]], en 1967 ?
 
-Quel acteur partage l’affiche avec Jean-Paul Belmondo dans [[Borsalino]] (1970), où les deux monstres sacrés du cinéma français incarnent des gangsters du Marseille des années 1930 ?
+Quel acteur partage l’affiche avec [[Jean-Paul Belmondo]] dans [[Borsalino]] (1970), où les deux monstres sacrés du cinéma français incarnent des gangsters du Marseille des années 1930 ?
 
-Quel acteur français, mort en août 2024, avait reçu la Palme d'honneur au Festival de Cannes en 2019 ?
+Quel acteur français, mort en août 2024, avait reçu la Palme d'honneur au [[Festival de Cannes]] en 2019 ?
 
 ###### Description
 
@@ -41,7 +41,7 @@ Quel acteur français, mort en août 2024, avait reçu la Palme d'honneur au Fes
 
 Il a collaboré avec des réalisateurs prestigieux, comme [[Luchino Visconti]] dans "Le Guépard" sorti en 1963, où il partage l'écran avec [[Burt Lancaster]] et [[Claudia Cardinale]]. 
 
-Fait surprenant à son sujet, [[Alain Delon]] a remporté un Prix Spécial de la Palme d'Or à [[Cannes]] en 2019, faisant de lui l'un des rares acteurs à avoir reçu une telle reconnaissance sans compétition officielle dédiée cette année-là. 
+Fait surprenant à son sujet, [[Alain Delon]] a remporté un Prix Spécial de la [[Palme d'or|Palme d'Or]] à [[Cannes]] en 2019, faisant de lui l'un des rares acteurs à avoir reçu une telle reconnaissance sans compétition officielle dédiée cette année-là. 
 
 Par ailleurs, il a également été un partenaire commercial pionnier, lançant sa propre ligne de produits sous la marque "Alain Delon" dès 1978, allant du parfum à la mode masculine, un phénomène inhabituel pour un acteur à l'époque.
 

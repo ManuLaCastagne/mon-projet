@@ -27,7 +27,7 @@ Comment appelle-t-on aussi la "[[barbe de Saint Pierre]]", une excroissance qui 
 
 ###### Description
 
-Le "Bédégar", également connu sous le nom de "barbe de Saint Pierre", est une excroissance spongieuse formée sur les rosiers sauvages, causée par une piqûre de l'insecte cynips. 
+Le "Bédégar", également connu sous le nom de "[[barbe de Saint Pierre]]", est une excroissance spongieuse formée sur les rosiers sauvages, causée par une piqûre de l'insecte cynips. 
 
 Ce phénomène fascinant a souvent intrigué les botanistes et naturalistes, notamment [[Charles De Geer]], qui a mené des recherches approfondies sur les galles et leur formation. 
 

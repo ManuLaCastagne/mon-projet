@@ -38,7 +38,7 @@ Quel officier de marine a mis au point en 1943, avec l'ingénieur [[Émile Gagna
 
 Fondateur de la célèbre équipe des [[Mousquemers]], il a co-inventé en 1943 avec [[Émile Gagnan]] le scaphandre autonome moderne, révolutionnant la plongée sous-marine. 
 
-Un fait étonnant et peu connu est que le navire de recherche de Cousteau, la [[Calypso]], a été à l'origine un dragueur de mines britannique pendant la Seconde Guerre mondiale avant d'être transformé en laboratoire flottant. 
+Un fait étonnant et peu connu est que le navire de recherche de Cousteau, la [[Calypso]], a été à l'origine un dragueur de mines britannique pendant la [[Seconde Guerre mondiale]] avant d'être transformé en laboratoire flottant. 
 
 En 1960, il a également mené une campagne réussie pour protéger la mer Méditerranée de la décharge de déchets radioactifs, mettant en lumière son engagement précoce pour la préservation de l'environnement.
 

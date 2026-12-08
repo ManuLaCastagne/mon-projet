@@ -33,6 +33,6 @@ Quel surnom a été donné à l'équipe masculine de basketball des [[États-Uni
 
 La "Dream Team", surnommée ainsi pour l'équipe nationale de basket-ball des États-Unis, a surtout marqué les esprits lors des [[Jeux olympiques de Barcelone]] en [[1992]]. Elle est composée de joueurs emblématiques tels que [[Michael Jordan]], [[Magic Johnson]] et [[Larry Bird]], réaffirmant la domination du basket américain.
 
-En effet, l'inclusion de joueurs professionnels de la [[NBA]] aux Jeux olympiques était une première, rendant ce groupe légendaire. 
+En effet, l'inclusion de joueurs professionnels de la [[NBA]] aux [[Jeux Olympiques|Jeux olympiques]] était une première, rendant ce groupe légendaire. 
 
 Fait étonnant, la "Dream Team" a remporté ses matchs avec une moyenne d'écart de 43,8 points par match, un record inégalé dans l'histoire des Jeux.

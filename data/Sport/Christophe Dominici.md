@@ -37,7 +37,7 @@ Quel ancien joueur de rugby est devenu une figure emblématique aux [[Barbarians
 
 [[Christophe Dominici]] est né le 20 mai 1972 à [[Toulon]], en France, et est devenu une figure emblématique du rugby français grâce à sa carrière exceptionnelle en tant qu'ailier. 
 
-Il a été particulièrement célèbre pour ses exploits avec l'équipe nationale, notamment lors de la Coupe du Monde de rugby en 1999 où son essai mémorable face à la [[Nouvelle-Zélande]] durant la demi-finale a marqué les esprits. 
+Il a été particulièrement célèbre pour ses exploits avec l'équipe nationale, notamment lors de la [[Coupe du Monde de rugby]] en 1999 où son essai mémorable face à la [[Nouvelle-Zélande]] durant la demi-finale a marqué les esprits. 
 
 Un fait étonnant et peu connu le concernant est qu'il a débuté sa carrière professionnelle en jouant au football avant de se tourner définitivement vers le rugby à l'âge de 17 ans. 
 

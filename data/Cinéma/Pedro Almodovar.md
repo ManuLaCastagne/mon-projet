@@ -33,7 +33,7 @@ Quel célèbre réalisateur espagnol a remporté l'Oscar du meilleur film étran
 
 Quel cinéaste a décidé de recréer une version fictive de son enfance dans les années 1960, notamment dans son film autobiographique "[[Douleur et Gloire]]", sorti en 2019 ?
 
-Quel metteur en scène a été nommé à la tête du jury du Festival de Cannes en 1992, devenant ainsi le premier [[Espagnol]] à recevoir cet honneur ?
+Quel metteur en scène a été nommé à la tête du jury du [[Festival de Cannes]] en 1992, devenant ainsi le premier [[Espagnol]] à recevoir cet honneur ?
 
 ###### Description
 

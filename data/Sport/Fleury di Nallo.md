@@ -31,7 +31,7 @@ Quel joueur a marqué le tout premier but de l'histoire de [[l'Olympique Lyonnai
 
 Quel attaquant français a inscrit 222 buts pour [[l'Olympique Lyonnais]] entre [[1960]] et [[1974]], faisant de lui le meilleur buteur de l'histoire du [[club]] ?
 
-Qui a été surnommé le "Petit Prince de [[Gerland]]" en raison de ses performances exceptionnelles avec [[l'Olympique Lyonnais]] dans les années [[1960]] ? <!-- score: 9 -->
+Qui a été surnommé le "[[Petit Prince]] de [[Gerland]]" en raison de ses performances exceptionnelles avec [[l'Olympique Lyonnais]] dans les années [[1960]] ? <!-- score: 9 -->
 
 ###### Description
 

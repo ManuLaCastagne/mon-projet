@@ -32,7 +32,7 @@ Quelle actrice joue Marla Singer dans [[Fight Club]] (1999) de [[David Fincher]]
 
 Quelle actrice incarne la Reine rouge dans [[Alice au pays des merveilles]] (2010) de [[Tim Burton]] ?
 
-Quelle actrice incarne l'épouse du roi George VI dans [[Le Discours d'un roi]] (2010) de [[Tom Hooper]] ?
+Quelle actrice incarne l'épouse du roi [[George VI]] dans [[Le Discours d'un roi]] (2010) de [[Tom Hooper]] ?
 
 ###### Description
 

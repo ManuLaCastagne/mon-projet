@@ -41,6 +41,6 @@ Quel livre, contenant des poèmes tels que "L’Albatros" et "Spleen", a fait l'
 
 Lors de sa sortie, le livre a suscité un scandale majeur qui a abouti à un procès retentissant, conduisant à la condamnation de [[Baudelaire]] ainsi que son éditeur à une amende et à la censure de six poèmes pour offense à la morale publique et religieuse. 
 
-Fait étonnant, peu de gens savent que c'est Napoléon III lui-même qui a présidé à la censure de certains poèmes, les considérant scandaleux pour leur époque. 
+Fait étonnant, peu de gens savent que c'est [[Napoléon III]] lui-même qui a présidé à la censure de certains poèmes, les considérant scandaleux pour leur époque. 
 
 En dépit de la controverse initiale, ce chef-d'œuvre est désormais considéré comme un pilier fondamental de la poésie française et a inspiré de nombreux artistes au fil des ans.

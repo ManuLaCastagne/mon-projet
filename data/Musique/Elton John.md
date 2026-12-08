@@ -33,7 +33,7 @@ Quel artiste britannique a vendu plus de 300 millions de disques depuis le débu
 
 En 1982, à quel chanteur britannique doit-on la chanson "[[Blue Eyes]]"?
 
-Quel chanteur a interprété la chanson "Candle in the Wind 1997", modifiée en hommage à [[Princesse Diana]] après son décès, et a battu des records de ventes cette année-là ?
+Quel chanteur a interprété la chanson "[[Candle in the Wind]] 1997", modifiée en hommage à [[Princesse Diana]] après son décès, et a battu des records de ventes cette année-là ?
 
 Quel musicien a coécrit avec [[Tim Rice]] les chansons du film d'animation "[[Le Roi Lion]]", pour lequel il a remporté l'[[Oscar]] de la meilleure chanson originale en 1995 ?
 

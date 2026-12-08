@@ -30,11 +30,11 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice incarne [[Mia Wallace]], qui danse sur You Never Can Tell de [[Chuck Berry]] dans Pulp Fiction (1994) ?
+Quelle actrice incarne [[Mia Wallace]], qui danse sur You Never Can Tell de [[Chuck Berry]] dans [[Pulp Fiction]] (1994) ?
 
-Quelle actrice incarne la Mariée, Beatrix Kiddo, dans Kill Bill de [[Quentin Tarantino]] (2003) ?
+Quelle actrice incarne la Mariée, Beatrix Kiddo, dans [[Kill Bill]] de [[Quentin Tarantino]] (2003) ?
 
-Quelle actrice a donné la réplique à [[Ethan Hawke]], qu'elle a épousé en 1998, dans Bienvenue à Gattaca d'[[Andrew Niccol]] (1997) ?
+Quelle actrice a donné la réplique à [[Ethan Hawke]], qu'elle a épousé en 1998, dans [[Bienvenue à Gattaca]] d'[[Andrew Niccol]] (1997) ?
 
 ###### Description
 

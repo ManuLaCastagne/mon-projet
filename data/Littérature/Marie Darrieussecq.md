@@ -41,6 +41,6 @@ Quel membre de l'[[Académie Goncourt]], élue en 2020, est également connue po
 
 Née le 3 janvier 1969 à [[Bayonne]], elle devient célèbre en 1996 avec la publication de son premier roman, "[[Truismes]]", qui s'est écoulé à plus de 300,000 exemplaires, un succès colossal pour une œuvre littéraire d'un auteur débutant. 
 
-Un fait étonnant est que [[Marie Darrieussecq]] a été la première femme à recevoir à la fois le prix Médicis et le prix des Prix pour son roman "Il faut beaucoup aimer les hommes" en 2013. 
+Un fait étonnant est que [[Marie Darrieussecq]] a été la [[première femme]] à recevoir à la fois le prix Médicis et le prix des Prix pour son roman "Il faut beaucoup aimer les hommes" en 2013. 
 
 Elle est également reconnue pour sa capacité à mêler thèmes sociaux et fiction dans ses écrits, abordant souvent les questions de l'identité et de la transformation.

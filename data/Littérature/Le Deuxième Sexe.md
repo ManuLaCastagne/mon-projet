@@ -41,6 +41,6 @@ Publié en 1949, *Le Deuxième Sexe* est un ouvrage fondamental de la philosophe
 
 Considéré comme l'un des textes fondateurs du féminisme contemporain, ce livre a provoqué un véritable scandale à sa sortie, en raison de son approche alors révolutionnaire des rôles de genre et de la sexualité. 
 
-Ce qui est peu connu, c’est que l'œuvre a été initialement censurée par le Vatican en 1956, figurant au sein de l'[[Index Librorum Prohibitorum]], une liste d'ouvrages interdits par l'Église catholique.
+Ce qui est peu connu, c’est que l'œuvre a été initialement censurée par le Vatican en 1956, figurant au sein de l'[[Index Librorum Prohibitorum]], une liste d'ouvrages interdits par l'[[Église catholique]].
 
 En 1999, pour célébrer son cinquantième anniversaire, *Le Deuxième Sexe* a été désigné comme l'un des 100 livres du siècle par l'hebdomadaire français [[Le Monde (journal)]], soulignant son impact durable sur la pensée moderne.

@@ -37,7 +37,7 @@ Qui a écrit une série de quatre livres dont le premier, publié en 1989, débu
 
 ###### Description
 
-[[Dan Simmons]] est un écrivain américain de science-fiction, horreur et fantasy, né le 4 avril 1948 à [[Peoria]], dans l'Illinois. 
+[[Dan Simmons]] est un écrivain américain de science-fiction, horreur et fantasy, né le 4 avril 1948 à [[Peoria]], dans l'[[Illinois]]. 
 
 Il est particulièrement célèbre pour son cycle "Hyperion", dont le premier tome a été publié en 1989, et qui a remporté le [[Prix Hugo]] du meilleur roman en 1990. 
 

@@ -39,9 +39,9 @@ Quel peintre vénitien a décoré dès 1553 les plafonds de la salle du Conseil 
 
 ###### Description
 
-[[Paolo Caliari]], connu sous le nom de [[Véronèse]], est un peintre italien de la Renaissance, célèbre pour ses œuvres grandioses et ses compositions riches en couleur. Né en 1528 à [[Vérone]], Véronèse est principalement reconnu pour ses peintures religieuses et mythologiques, notamment son imposante toile « Les Noces de Cana », réalisée en 1563, qui est l'un des plus grands tableaux exposés au [[Louvre]].
+[[Paolo Caliari]], connu sous le nom de [[Véronèse]], est un peintre italien de la Renaissance, célèbre pour ses œuvres grandioses et ses compositions riches en couleur. Né en 1528 à [[Vérone]], Véronèse est principalement reconnu pour ses peintures religieuses et mythologiques, notamment son imposante toile « Les [[Noces de Cana]] », réalisée en 1563, qui est l'un des plus grands tableaux exposés au [[Louvre]].
 
-Un fait étonnant est que sa fresque « L'Allégorie de la Bataille de Lépante », créée en 1573 pour le Palais des Doges, mesure près de 10 mètres de large. [[Véronèse]] a été convoqué par l'Inquisition en raison des libertés qu'il a prises dans la représentation de scènes bibliques, mais il a évité la censure en changeant simplement le titre de l'une de ses œuvres contestées.
+Un fait étonnant est que sa fresque « L'Allégorie de la Bataille de Lépante », créée en 1573 pour le [[Palais des Doges]], mesure près de 10 mètres de large. [[Véronèse]] a été convoqué par l'Inquisition en raison des libertés qu'il a prises dans la représentation de scènes bibliques, mais il a évité la censure en changeant simplement le titre de l'une de ses œuvres contestées.
 
 ###### Archives questions
 

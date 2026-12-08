@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Gers.png]]
 ###### Questions
 
-Dans quel département se trouve [[Larressingle]], village fortifié surnommé la « petite Carcassonne » ?
+Dans quel département se trouve [[Larressingle]], village fortifié surnommé la « petite [[Carcassonne]] » ?
 
 Dans quel département est principalement élaboré le [[Floc de Gascogne]], apéritif d'armagnac et de moût de raisin classé AOC en 1990 ?
 

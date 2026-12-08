@@ -39,7 +39,7 @@ Quel écrivain a cofondé en 1909 la [[Nouvelle Revue Française]], une revue li
 
 [[André Gide]] est un écrivain français né en 1869 à [[Paris]], connu pour son engagement littéraire et ses écrits influents qui ont marqué le XXe siècle. 
 
-En 1947, il reçoit le [[Prix Nobel de littérature]] pour son œuvre riche en réflexions sur la morale et l'authenticité, devenant ainsi le premier Français à obtenir cette distinction après la Seconde Guerre mondiale. 
+En 1947, il reçoit le [[Prix Nobel de littérature]] pour son œuvre riche en réflexions sur la morale et l'authenticité, devenant ainsi le premier Français à obtenir cette distinction après la [[Seconde Guerre mondiale]]. 
 
 Fait étonnant, peu connu du grand public, il est un des rares lauréats du Prix Nobel de littérature à avoir refusé de devenir membre de l'[[Académie française]], une institution prestigieuse qu'il considérait en désaccord avec sa quête de liberté. 
 

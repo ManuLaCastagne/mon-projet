@@ -33,6 +33,6 @@ Quel film porte le nom du procédé qui consiste à tourner en plein jour des sc
 
 ###### Description
 
-[[La Nuit Américaine|La Nuit américaine]] est une comédie dramatique franco-italienne réalisée par [[François Truffaut]], présentée au Festival de Cannes le 14 mai 1973 et sortie en France le 24 mai 1973. Truffaut y joue Ferrand, un réalisateur sourd d'une oreille qui tourne aux studios de la Victorine, à Nice, un mélodrame intitulé « Je vous présente Paméla ».
+[[La Nuit Américaine|La Nuit américaine]] est une comédie dramatique franco-italienne réalisée par [[François Truffaut]], présentée au [[Festival de Cannes]] le 14 mai 1973 et sortie en France le 24 mai 1973. Truffaut y joue Ferrand, un réalisateur sourd d'une oreille qui tourne aux studios de la Victorine, à Nice, un mélodrame intitulé « Je vous présente Paméla ».
 
-Autour de lui gravitent les acteurs du tournage, joués par [[Jean-Pierre Léaud]], Jacqueline Bisset, Jean-Pierre Aumont et Valentina Cortese, ainsi que [[Nathalie Baye]] en scripte. Le titre reprend le nom du procédé qui consiste à filmer de jour des scènes de nuit. La musique est de Georges Delerue. Le film reçoit l'Oscar du meilleur film étranger en 1974.
+Autour de lui gravitent les acteurs du tournage, joués par [[Jean-Pierre Léaud]], [[Jacqueline Bisset]], Jean-Pierre Aumont et Valentina Cortese, ainsi que [[Nathalie Baye]] en scripte. Le titre reprend le nom du procédé qui consiste à filmer de jour des scènes de nuit. La musique est de Georges Delerue. Le film reçoit l'Oscar du meilleur film étranger en 1974.

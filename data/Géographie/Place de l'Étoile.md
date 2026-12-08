@@ -37,7 +37,7 @@ Quel lieu géographique de la capitale française a vu l'inauguration de l'[[Arc
 
 ###### Description
 
-La [[Place de l'Étoile]], officiellement renommée [[Place Charles de Gaulle]] en 1970, est située à Paris, en [[France]], et est célèbre pour son immense rond-point autour de l’Arc de triomphe construit entre 1806 et 1836. 
+La [[Place de l'Étoile]], officiellement renommée [[Place Charles de Gaulle]] en 1970, est située à Paris, en [[France]], et est célèbre pour son immense rond-point autour de l’[[Arc de Triomphe|Arc de triomphe]] construit entre 1806 et 1836. 
 
 Elle est le lieu de convergence de douze grandes avenues, dont l'avenue des [[Champs-Élysées]], formant un emblème urbain unique et complexe en matière de circulation, connu pour être l'un des plus grands ronds-points du monde. 
 

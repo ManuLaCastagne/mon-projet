@@ -35,7 +35,7 @@ Quel chef d'État français est le seul à avoir été arrêté à [[Boulogne-su
 
 ###### Description
 
-[[Louis Napoléon Bonaparte]], connu sous le nom de [[Napoléon III]], a été emprisonné au château de [[Ham]] dans l'Aisne après son échec de coup d'État à Boulogne-sur-Mer en 1840. 
+[[Louis Napoléon Bonaparte]], connu sous le nom de [[Napoléon III]], a été emprisonné au château de [[Ham]] dans l'[[Aisne]] après son échec de coup d'État à [[Boulogne-sur-Mer]] en 1840. 
 
 Durant ses six années de captivité, de 1840 à 1846, il a passé son temps à écrire, notamment son célèbre texte "L'Extinction du Paupérisme", qui a grandement influencé ses politiques sociales plus tard. 
 

@@ -40,7 +40,7 @@ Dans quel département se trouve [[Giverny]], où [[Claude Monet]] vécut de 188
 
 Quel département normand porte le nom d'une rivière née dans le [[Perche]], qui se jette dans la [[Seine]] près de [[Pont-de-l'Arche]] ?
 
-Dans quel département normand se trouve Louviers, ville de la chanson « Sur la route de Louviers » ? <!-- source: tv -->
+Dans quel département normand se trouve Louviers, ville de la chanson « [[Sur la route de Louviers]] » ? <!-- source: tv -->
 
 ###### Description
 

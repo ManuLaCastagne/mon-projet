@@ -29,7 +29,7 @@ culture_g_justification: "Film important de Terrence Malick, régulièrement mob
 
 ###### Questions
 
-Quel film réalisé par [[Terrence Malick]] a remporté le [[Prix de la mise en scène]] au Festival de Cannes en 1979 ?
+Quel film réalisé par [[Terrence Malick]] a remporté le [[Prix de la mise en scène]] au [[Festival de Cannes]] en 1979 ?
 
 Dans quel film de sorti en 1978, les personnages principaux travaillent dans les champs de [[blé du Midwest]] durant l'ère de la [[Grande Dépression]] ?
 

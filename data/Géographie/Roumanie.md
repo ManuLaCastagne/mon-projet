@@ -36,7 +36,7 @@ revue_claude: 2026-12-08
 
 Dans quel pays se trouve le château de Bran, dit « de Dracula » ?
 
-Dans quel pays le delta du Danube accueille-t-il pélicans blancs et pélicans frisés ?
+Dans quel pays le delta du [[Danube]] accueille-t-il pélicans blancs et pélicans frisés ?
 
 Dans quel pays se trouve la mine de sel de Turda, en Transylvanie ?
 

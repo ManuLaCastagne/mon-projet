@@ -32,7 +32,7 @@ culture_g_justification: "Département breton identifiable par Saint-Brieuc, son
 ![[Carte_Côtes-d'Armor.png]]
 ###### Questions
 
-Quel département français, créé en 1790 lors de la Révolution française, se trouve dans la région [[Bretagne]] et est bordé par la [[Manche]] au nord?
+Quel département français, créé en 1790 lors de la [[Révolution Française|Révolution française]], se trouve dans la région [[Bretagne]] et est bordé par la [[Manche]] au nord?
 
 Dans quel département se trouve l'abbaye de [[Beauport]], monument historique fondé en 1202 près de la ville de [[Paimpol]]?
 

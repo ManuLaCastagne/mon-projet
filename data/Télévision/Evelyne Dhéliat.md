@@ -41,4 +41,4 @@ Née à [[Cologne]] en [[1948]], elle a débuté sa carrière à la [[ORTF]] en 
 
 Fait étonnant, [[Évelyne Dhéliat]] détient le record de longévité en tant que présentatrice météo sur une même chaîne de télévision en France, un exploit qui renforce son statut iconique. 
 
-En plus de son travail à la télévision, elle a également reçu la Légion d'honneur en [[2014]], soulignant ainsi sa contribution significative au paysage médiatique français.
+En plus de son travail à la télévision, elle a également reçu la [[Légion d'honneur]] en [[2014]], soulignant ainsi sa contribution significative au paysage médiatique français.

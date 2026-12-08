@@ -28,7 +28,7 @@ culture_g_justification: "Personnage international emblématique des Muppets, fr
 
 ###### Questions
 
-Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers Kermit la grenouille?
+Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers [[Kermit la grenouille]]?
 
 Quel personnage est interprété par [[Frank Oz]] et a même publié un album disco intitulé "Miss Piggy's Aerobique Exercise Workout Album" en [[1982]]? <!-- score: 6 -->
 
@@ -36,7 +36,7 @@ Quel personnage a joué aux côtés de [[Michael Caine]] dans le film "The Muppe
 
 ###### Description
 
-[[Piggy la Cochonne]] est l'un des personnages principaux des [[Muppets]], une célèbre franchise américaine créée par [[Jim Henson]] en 1955, bien que Piggy elle-même ait fait sa première apparition en 1976 dans l'émission "The Muppet Show". 
+[[Piggy la Cochonne]] est l'un des personnages principaux des [[Muppets]], une célèbre franchise américaine créée par [[Jim Henson]] en 1955, bien que Piggy elle-même ait fait sa première apparition en 1976 dans l'émission "The [[Muppet Show]]". 
 
 Reconnue pour sa passion dévorante pour [[Kermit la grenouille]], Piggy est aussi célèbre pour son style glamour et sa personnalité flamboyante, souvent le cœur des intrigues et des gags de la série. 
 

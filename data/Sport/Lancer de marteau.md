@@ -35,7 +35,7 @@ Quel événement sportif a été inclus pour la première fois au [[Raymond Inte
 
 ###### Description
 
-Le lancer de marteau est une discipline emblématique de l'athlétisme, nécessitant force et technique, qui a été officiellement intégrée aux Jeux olympiques dès l'édition de [[1900]] à [[Paris]]. 
+Le lancer de marteau est une discipline emblématique de l'athlétisme, nécessitant force et technique, qui a été officiellement intégrée aux [[Jeux Olympiques|Jeux olympiques]] dès l'édition de [[1900]] à [[Paris]]. 
 
 Une figure légendaire de ce sport est [[Yuriy Sedykh]], né à [[Nouvel Ananyevo]] en [[1945]], qui a établi le record du monde avec un lancer de 86,74 mètres lors des Championnats d'Europe de [[1986]] à [[Stuttgart]], un record qui tient toujours à ce jour.
 

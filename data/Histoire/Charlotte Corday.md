@@ -31,7 +31,7 @@ Qui a été exécuté le 17 juillet 1793 à Paris après avoir été jugé pour 
 
 ###### Description
 
-[[Charlotte Corday]], de son nom complet [[Marie-Anne Charlotte de Corday d'Armont]], est née en 1768 à [[Saint-Saturnin-des-Ligneries]], en [[Normandie]], et est célèbre pour avoir assassiné [[Jean-Paul Marat]] le 13 juillet 1793, lors de la Révolution française. 
+[[Charlotte Corday]], de son nom complet [[Marie-Anne Charlotte de Corday d'Armont]], est née en 1768 à [[Saint-Saturnin-des-Ligneries]], en [[Normandie]], et est célèbre pour avoir assassiné [[Jean-Paul Marat]] le 13 juillet 1793, lors de la [[Révolution Française|Révolution française]]. 
 
 Cultivée et influencée par les idées des philosophes des Lumières, elle a vu dans le meurtre de [[Marat]] un moyen d'arrêter la tyrannie et la violence de la [[Terreur]], mais fut arrêtée et exécutée par guillotine à [[Paris]] seulement quatre jours plus tard, soit le 17 juillet 1793. 
 

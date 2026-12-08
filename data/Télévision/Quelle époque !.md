@@ -29,7 +29,7 @@ culture_g_justification: "Talk-show contemporain connu du public français, mais
 
 ###### Description
 
-L'émission "Quelle époque !" animée par [[Léa Salamé]], a été lancée sur [[France 2]] en 2022, succédant à "On est en direct" de [[Laurent Ruquier]]. 
+L'émission "Quelle époque !" animée par [[Léa Salamé]], a été lancée sur [[France 2]] en 2022, succédant à "[[On est en direct]]" de [[Laurent Ruquier]]. 
 
 Chaque samedi soir, l'émission offre un mélange distinctif de débats d'actualité, d'interviews et de segments humoristiques, attirant un large public avec ses invités diversifiés. 
 

@@ -30,7 +30,7 @@ De 1679 à 1682, quel scandale criminel mêlant empoisonnements et messes noires
 
 Quel scandale a conduit en 1679 à l'arrestation de Catherine Monvoisin, dite La Voisin, brûlée vive en 1680 ?
 
-Quel scandale du règne de Louis XIV a compromis la favorite [[Madame de Montespan]], soupçonnée d'avoir eu recours à La Voisin ?
+Quel scandale du règne de [[Louis XIV]] a compromis la favorite [[Madame de Montespan]], soupçonnée d'avoir eu recours à La Voisin ?
 
 ###### Description
 

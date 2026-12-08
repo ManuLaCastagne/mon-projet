@@ -28,13 +28,13 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle doctrine, proclamée comme dogme par le pape [[Pie IX]] en [[1854]], stipule que la Vierge Marie a été conçue sans la tache du péché originel ?
+Quelle doctrine, proclamée comme dogme par le pape [[Pie IX]] en [[1854]], stipule que la [[Vierge Marie]] a été conçue sans la tache du péché originel ?
 
 Quelle fête catholique du 8 décembre célèbre [[Marie]] préservée du péché originel dès le premier instant de son existence ?
 
 ###### Description
 
-L'Immaculée Conception est un dogme de l'Église catholique qui affirme que la Vierge Marie, la mère de [[Jésus]], a été conçue sans le péché originel. Ce concept a été officiellement proclamé comme dogme par le pape [[Pie IX]] en 1854 dans la bulle papale "Ineffabilis Deus". Le sanctuaire de [[Lourdes]], en [[France]], est d'ailleurs un lieu étroitement lié à l'Immaculée Conception parce que la Vierge Marie y est apparue à [[Bernadette Soubirous]] en 1858, se présentant comme l'Immaculée Conception. Fait étonnant, la date de la fête de l'Immaculée Conception le 8 décembre a été instaurée précieusement neuf mois avant la célébration de la Nativité de Marie, le 8 septembre, soulignant ainsi son importance chronologique et théologique dans le calendrier catholique.
+L'Immaculée Conception est un dogme de l'[[Église catholique]] qui affirme que la [[Vierge Marie]], la mère de [[Jésus]], a été conçue sans le péché originel. Ce concept a été officiellement proclamé comme dogme par le pape [[Pie IX]] en 1854 dans la bulle papale "Ineffabilis Deus". Le sanctuaire de [[Lourdes]], en [[France]], est d'ailleurs un lieu étroitement lié à l'Immaculée Conception parce que la Vierge Marie y est apparue à [[Bernadette Soubirous]] en 1858, se présentant comme l'Immaculée Conception. Fait étonnant, la date de la fête de l'Immaculée Conception le 8 décembre a été instaurée précieusement neuf mois avant la célébration de la Nativité de Marie, le 8 septembre, soulignant ainsi son importance chronologique et théologique dans le calendrier catholique.
 
 ###### Archives questions
 

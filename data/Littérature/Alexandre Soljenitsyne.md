@@ -39,7 +39,7 @@ Qui est l'auteur de "[[Une journée d'Ivan Denissovitch]]", publié pour la prem
 
 [[Alexandre Soljenitsyne]] est un écrivain et dissident russe, célèbre pour son œuvre qui critique le régime soviétique, parmi lesquelles se trouve le roman emblématique "[[L'Archipel du Goulag]]", publié en 1973. 
 
-Né en 1918 à [[Kislovodsk]], il sert dans l'Armée Rouge pendant la Seconde Guerre mondiale mais est arrêté en 1945 pour avoir critiqué [[Staline]] dans des lettres privées. 
+Né en 1918 à [[Kislovodsk]], il sert dans l'Armée Rouge pendant la [[Seconde Guerre mondiale]] mais est arrêté en 1945 pour avoir critiqué [[Staline]] dans des lettres privées. 
 
 Un fait étonnant est que Soljenitsyne a été l'un des rares auteurs de sa génération à recevoir le [[Prix Nobel de littérature]] en 1970, alors qu'il était encore interdit de publication dans son propre pays. 
 

@@ -41,6 +41,6 @@ La musique [[Raï]] trouve ses origines à [[Oran]], en [[Algérie]], où elle s
 
 Un des figures emblématiques du Raï, [[Cheb Khaled]], a connu un succès international avec la chanson "Didi" qui est sortie en 1992 et a été un tube en [[Europe]] et au [[Moyen-Orient]]. 
 
-Fait étonnant, la première femme à percer dans ce genre musical était [[Chaba Fadela]], qui a sorti un album avec son mari en 1979, faisant d'elle une pionnière du Raï moderne avec son titre "Ana Ma H'lali Ennoum". 
+Fait étonnant, la [[première femme]] à percer dans ce genre musical était [[Chaba Fadela]], qui a sorti un album avec son mari en 1979, faisant d'elle une pionnière du Raï moderne avec son titre "Ana Ma H'lali Ennoum". 
 
 En 2004, le World Music Award a attribué à [[Cheb Mami]] le prix du meilleur artiste du monde arabe, soulignant ainsi l'influence mondiale de ce style musical.

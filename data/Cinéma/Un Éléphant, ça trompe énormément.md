@@ -26,7 +26,7 @@ culture_g_justification: "Comédie française populaire liée à Yves Robert, à
 ![[Pasted image 20250503232734.png]]
 ###### Questions
 
-En 1976, dans quel film Guy Bedos, Claude Brasseur, Victor Lanoux et Jean Rochefort traversent-ils ensemble la crise de la quarantaine ?
+En 1976, dans quel film [[Guy Bedos]], [[Claude Brasseur]], [[Victor Lanoux]] et [[Jean Rochefort]] traversent-ils ensemble la crise de la quarantaine ?
 
 Quel film français réalisé par [[Yves Robert]] en 1976 met en scène les aventures amoureuses d'un groupe d'amis parisiens, dont l'un cache sa liaison extraconjugale?
 

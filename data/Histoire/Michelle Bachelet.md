@@ -35,7 +35,7 @@ Quelle personnalité politique a dirigé à deux reprises la présidence du [[Ch
 
 ###### Description
 
-[[Michelle Bachelet]] est la [[première femme]] politique chilienne née en 1951 à Santiago, qui est devenue la première femme à occuper la présidence du [[Chili]] en [[2006]], et elle l'a reprise pour un second mandat en [[2014]].
+[[Michelle Bachelet]] est la [[première femme]] politique chilienne née en 1951 à [[Santiago]], qui est devenue la première femme à occuper la présidence du [[Chili]] en [[2006]], et elle l'a reprise pour un second mandat en [[2014]].
 
 Issu d'une famille marquée par la dictature de [[Augusto Pinochet]], son père a été emprisonné et est mort sous la torture, tandis que [[Michelle Bachelet]] elle-même a été détenue et exilée avant de revenir pour s'engager pleinement en politique.
 

@@ -36,7 +36,7 @@ Quelle personnalité connue pour sa franchise dans [[Les Grandes Gueules]] a dé
 
 [[Raymond Aabou]] est une personnalité médiatique française reconnue pour sa participation à l'émission de radio et télévision [[«Touche Pas à Mon Poste!»]] présentée par [[Cyril Hanouna]] depuis 2016. 
 
-Il est né en 1980, à [[Courbevoie]], dans les Hauts-de-Seine, et s'est d'abord fait un nom en tant que chroniqueur grâce à son humour décapant et ses remarques spontanées. 
+Il est né en 1980, à [[Courbevoie]], dans les [[Hauts-de-Seine]], et s'est d'abord fait un nom en tant que chroniqueur grâce à son humour décapant et ses remarques spontanées. 
 
 Un fait étonnant peu connu est que Raymond a commencé sa carrière dans le transport, travaillant comme chauffeur-livreur pendant plusieurs années avant de se tourner vers le monde des médias. 
 

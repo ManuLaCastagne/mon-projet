@@ -29,7 +29,7 @@ revue_claude: 2026-12-08
 ![[Pasted image 20250419113452.png]]
 ###### Questions
 
-En 1981, dans quel film de John Landis, se passant en Grande-Bretagne, un homme se transforme-t-il en un lycanthrope ?
+En 1981, dans quel film de [[John Landis]], se passant en Grande-Bretagne, un homme se transforme-t-il en un lycanthrope ?
 
 Quel film de [[John Landis]], sorti en 1981, a remporté l'[[Oscar des meilleurs maquillages]] à sa toute première édition ?  
 

@@ -27,7 +27,7 @@ culture_g_justification: "Chanson classique de Brassens, mais nettement moins so
 
 ###### Questions
 
-Dans quelle chanson de Georges Brassens dit-il "La lumière que je préfère, c'est celle de vos yeux jaloux" ?
+Dans quelle chanson de [[Georges Brassens]] dit-il "La lumière que je préfère, c'est celle de vos yeux jaloux" ?
 
 ###### Description
 

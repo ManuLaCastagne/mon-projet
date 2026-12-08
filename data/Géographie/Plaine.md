@@ -31,7 +31,7 @@ revue_claude: 2026-11-25
 ![[Carte_Plaine.png]]
 ###### Questions
 
-Quel type de relief désigne la Beauce, vaste étendue plane et basse au sud-ouest de [[Paris]] ?
+Quel type de relief désigne la [[Beauce]], vaste étendue plane et basse au sud-ouest de [[Paris]] ?
 
 Quel type de relief, plat et de basse altitude, couvre la [[pampa]] argentine ?
 

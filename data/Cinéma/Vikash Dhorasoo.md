@@ -32,7 +32,7 @@ revue_claude: 2026-11-24
 
 Quel milieu du [[Paris Saint-Germain]] marque en finale de la Coupe de France 2006, remportée 2-1 contre l'[[Olympique de Marseille]] ?
 
-Quel footballeur a filmé en Super 8 sa Coupe du monde 2006 de remplaçant pour le documentaire « [[Substitute]] » de [[Fred Poulet]] ?
+Quel footballeur a filmé en Super 8 sa [[Coupe du Monde 2006|Coupe du monde 2006]] de remplaçant pour le documentaire « [[Substitute]] » de [[Fred Poulet]] ?
 
 Quel ancien international mène en 2020 la liste « Décidons Paris ! » dans le 18e arrondissement de Paris ?
 

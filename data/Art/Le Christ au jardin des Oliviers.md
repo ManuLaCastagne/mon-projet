@@ -31,7 +31,7 @@ revue_claude: 2026-12-06
 
 Dans quel tableau de 1889, [[Paul Gauguin]] prête-t-il ses propres traits et des cheveux roux à [[Jésus]] priant la nuit avant son arrestation ?
 
-Quel épisode des Évangiles, peint par Andrea Mantegna comme par Giovanni Bellini, montre Jésus priant à Gethsémani pendant que ses disciples dorment ?
+Quel épisode des Évangiles, peint par Andrea Mantegna comme par Giovanni Bellini, montre Jésus priant à [[Gethsémani]] pendant que ses disciples dorment ?
 
 ###### Description
 

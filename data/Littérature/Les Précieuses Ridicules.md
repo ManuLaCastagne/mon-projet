@@ -28,9 +28,9 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Dans quelle pièce Molière dit-il que les violons sont les âmes des pieds car ils font danser ?
+Dans quelle pièce [[Molière]] dit-il que les violons sont les âmes des pieds car ils font danser ?
 
-En 1659, dans quelle pièce de Molière deux jeunes bourgeoises n'aspirent qu'à être entourées de beaux esprits ?
+En 1659, dans quelle pièce de [[Molière]] deux jeunes bourgeoises n'aspirent qu'à être entourées de beaux esprits ?
 
 Quelle comédie de [[Molière]] a été représentée pour la première fois au théâtre du Petit-Bourbon en novembre 1659 ?
 

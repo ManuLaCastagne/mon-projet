@@ -33,7 +33,7 @@ revue_claude: 2026-12-05
 
 Quel célèbre ingénieur et designer automobile, né en 1881, a commencé sa carrière dans le domaine de l'art, se formant auprès de l'Académie des Beaux-Arts de [[Milan]] avant de concevoir des voitures légendaires ?
 
-Quel pionnier de l'automobile, mort en 1947 à Neuilly-sur-Seine, avait pour père le créateur de meubles Carlo ?
+Quel pionnier de l'automobile, mort en 1947 à [[Neuilly-sur-Seine]], avait pour père le créateur de meubles Carlo ?
 
 ###### Description
 

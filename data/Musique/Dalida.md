@@ -40,7 +40,7 @@ Quelle chanteuse a enregistré en 1974 « [[Gigi l'Amoroso]] », long titre mêl
 
 [[Dalida]], née [[Iolanda Cristina Gigliotti]] en 1933, est une chanteuse et actrice d'origine italienne qui a marqué la scène musicale française. 
 
-En 1961, elle devient la première femme à recevoir un disque d'or, récompensant la vente de plus de 400 000 exemplaires de son album. 
+En 1961, elle devient la [[première femme]] à recevoir un disque d'or, récompensant la vente de plus de 400 000 exemplaires de son album. 
 
 En 1981, [[Dalida]] entre dans l'histoire en tant que première artiste féminine à atteindre le record de 45 disques d'or, un exploit inégalé à l'époque. 
 

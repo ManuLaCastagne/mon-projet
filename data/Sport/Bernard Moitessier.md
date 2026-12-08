@@ -35,7 +35,7 @@ Qui a influencé le monde de la voile en refusant la course à la victoire pour 
 
 ###### Description
 
-[[Bernard Moitessier]] est né le 10 avril 1925 à [[Hanoï]], à l'époque en Indochine française, et est connu pour être un navigateur célèbre ayant participé à la première course autour du monde en solitaire sans escale, le [[Golden Globe Challenge]].
+[[Bernard Moitessier]] est né le 10 avril 1925 à [[Hanoï]], à l'époque en [[Indochine]] française, et est connu pour être un navigateur célèbre ayant participé à la première course autour du monde en solitaire sans escale, le [[Golden Globe Challenge]].
 
 En 1968, lors de cette compétition mythique, [[Moitessier]] établit un fait étonnant en décidant de ne pas finir la course malgré sa position avantageuse, choisissant à la place de continuer à naviguer jusqu'à [[Tahiti]] pour des raisons personnelles et spirituelles.
 

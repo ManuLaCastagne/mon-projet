@@ -32,7 +32,7 @@ culture_g_justification: "Oscar Niemeyer est une figure majeure de l’architect
 
 Quel architecte brésilien, célèbre pour son utilisation audacieuse du béton armé, a conçu le bâtiment des [[Nations Unies]] à [[New York]] en collaboration avec [[Le Corbusier]] en 1947 ?
 
-Quel visionnaire de l'architecture a dessiné le [[Complexe Culturel de la République]] à [[Brasília]], inauguré en 2006, comprenant la Bibliothèque nationale du Brésil et le Musée national, symbolisant le visage moderne de la capitale brésilienne ?
+Quel visionnaire de l'architecture a dessiné le [[Complexe Culturel de la République]] à [[Brasília]], inauguré en 2006, comprenant la [[Bibliothèque nationale]] du Brésil et le Musée national, symbolisant le visage moderne de la capitale brésilienne ?
 
 Quel architecte a créé le [[Centre Culturel Le Havre]] appelé aussi [["Le Volcan"]], une des œuvres majeures en France, inaugurée en 1982, représentant son style unique et l'usage de formes curvilignes ?
 

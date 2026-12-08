@@ -25,7 +25,7 @@ culture_g_justification: "Théoricien majeur de l’anarchisme, Bakounine est ut
 
 ###### Questions
 
-Quel révolutionnaire russe, disparu à Berne en 1876, est considéré comme l'un des grands théoriciens de l'[[anarchisme]] ?
+Quel révolutionnaire russe, disparu à [[Berne]] en 1876, est considéré comme l'un des grands théoriciens de l'[[anarchisme]] ?
 
 Quel penseur politique russe, né en [[1814]], est considéré comme le père fondateur de l'anarchisme moderne et a eu une influence majeure au sein de la [[Première Internationale]] ?
 

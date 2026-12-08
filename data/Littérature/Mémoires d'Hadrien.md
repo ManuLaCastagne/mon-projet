@@ -27,7 +27,7 @@ culture_g_justification: "Roman majeur du XXe siècle, utile pour Yourcenar, l�
 
 Quel livre, publié en [[1951]], a été écrit par [[Marguerite Yourcenar]] et adopte la forme d'une lettre adressée par l'empereur [[Hadrien]] à son petit-fils adoptif, [[Marc Aurèle]] ?
 
-Quelle œuvre, entrée dans l'histoire de la littérature française, a joué un rôle majeur dans l'élection de [[Marguerite Yourcenar]] à l'[[Académie française]] en [[1980]], faisant d'elle la première femme à y siéger ?
+Quelle œuvre, entrée dans l'histoire de la littérature française, a joué un rôle majeur dans l'élection de [[Marguerite Yourcenar]] à l'[[Académie française]] en [[1980]], faisant d'elle la [[première femme]] à y siéger ?
 
 Quel roman, considéré comme un chef-d'œuvre de la littérature du XXe siècle, explore les réflexions philosophiques et introspectives de l'empereur romain [[Hadrien]] sur sa vie, sa condition et son règne ?
 
@@ -39,4 +39,4 @@ L'auteure, née à [[Bruxelles]] en [[1903]], narre les réflexions fictives de 
 
 Un fait peu connu est que Marguerite Yourcenar a travaillé sur ce livre pendant près de trois décennies, la publication étant en partie retardée par la perte des premiers manuscrits dans un incendie, ce qui témoigne de sa persévérance et de sa détermination littéraire. 
 
-L'œuvre fut un succès international immédiat, traduite en plusieurs langues, et contribua grandement à l'admission de [[Marguerite Yourcenar]] à l'[[Académie française]] en [[1980]], un événement marquant puisqu'elle fut la première femme à y siéger.
+L'œuvre fut un succès international immédiat, traduite en plusieurs langues, et contribua grandement à l'admission de [[Marguerite Yourcenar]] à l'[[Académie française]] en [[1980]], un événement marquant puisqu'elle fut la [[première femme]] à y siéger.

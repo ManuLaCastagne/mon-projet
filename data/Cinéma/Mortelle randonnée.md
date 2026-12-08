@@ -33,7 +33,7 @@ Quel film réalisé en 1983 par [[Claude Miller]] met en vedette [[Michel Serrau
 
 Dans quel film de 1983 l'actrice [[Isabelle Adjani]] joue-t-elle le rôle de [[Catherine]], une meurtrière en série traquée par un détective privé ?
 
-Quel thriller psychologique français de 1983, explorant des thèmes sombres tels que l'obsession et la solitude, a été présenté au Festival de Cannes sans être en compétition officielle ?
+Quel thriller psychologique français de 1983, explorant des thèmes sombres tels que l'obsession et la solitude, a été présenté au [[Festival de Cannes]] sans être en compétition officielle ?
 
 ###### Description
 

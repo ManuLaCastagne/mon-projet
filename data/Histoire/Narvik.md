@@ -35,7 +35,7 @@ Quel lieu a vu une importante bataille navale en [[1940]], impliquant notamment 
 
 ###### Description
 
-[[Narvik]], située en [[Norvège]], est principalement connue pour avoir été le théâtre d'une importante bataille pendant la Seconde Guerre mondiale en 1940. 
+[[Narvik]], située en [[Norvège]], est principalement connue pour avoir été le théâtre d'une importante bataille pendant la [[Seconde Guerre mondiale]] en 1940. 
 
 Cette bataille a vu les forces alliées, comprenant entre autres la France et le [[Royaume-Uni]], tenter de déloger les forces allemandes de cette ville stratégique, notamment pour son port libre de glace permettant l'exportation de minerai de fer essentiel pour l'Allemagne. 
 

@@ -37,7 +37,7 @@ Quel sport, connu pour ses matchs physiques et tactiques, a un championnat mondi
 
 Le [[Water-polo]] est un sport collectif aquatique, dont les origines remontent à la fin du XIXe siècle dans la ville de [[Londres]]. 
 
-Il a été intégré pour la première fois au programme des Jeux Olympiques d'été en [[1900]], faisant partie des plus anciens sports collectifs présents aux Olympiades. 
+Il a été intégré pour la première fois au programme des [[Jeux Olympiques]] d'été en [[1900]], faisant partie des plus anciens sports collectifs présents aux Olympiades. 
 
 Fait étonnant, l'édition des Jeux de [[1928]] à [[Amsterdam]] a marqué l’histoire en voyant l'équipe d'[[Hongrie]] gagner la médaille d'or, une domination qui allait perdurer durant plusieurs décennies. 
 

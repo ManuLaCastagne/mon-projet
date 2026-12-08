@@ -27,9 +27,9 @@ culture_g_justification: "Claudie Haigneré est un repère de l’astronautique 
 
 ###### Questions
 
-Quel astronaute français a été la première femme européenne à commander une mission spatiale à bord de la Station spatiale internationale (ISS) en [[2001]] ?
+Quel astronaute français a été la [[première femme]] européenne à commander une mission spatiale à bord de la Station spatiale internationale (ISS) en [[2001]] ?
 
-Quel scientifique a intégré l’[[Agence spatiale européenne]] (ESA) en [[1999]], devenant ainsi la première femme française astronaute dans l'organisation ?
+Quel scientifique a intégré l’[[Agence spatiale européenne]] (ESA) en [[1999]], devenant ainsi la [[première femme]] française astronaute dans l'organisation ?
 
 Quelle personne a effectué une mission à bord de la station orbitale [[Mir]] en [[1996]], devenant la première Européenne à y séjourner ?
 
@@ -37,7 +37,7 @@ Quelle personne a effectué une mission à bord de la station orbitale [[Mir]] e
 
 [[Claudie Haigneré]], née [[le Creusot]] le 13 mai 1957, est une ancienne astronaute et médecin française reconnue pour ses contributions exceptionnelles au domaine spatial. 
 
-En 1996, elle devient la première femme européenne à visiter la station spatiale russe [[Mir]], marquant un jalon important dans l'histoire de l'exploration spatiale européenne. 
+En 1996, elle devient la [[première femme]] européenne à visiter la station spatiale russe [[Mir]], marquant un jalon important dans l'histoire de l'exploration spatiale européenne. 
 
 Peu connu, elle détient également le record impressionnant de 25 000 heures de vol cumulées dans divers aéronefs, ce qui témoigne d'une carrière remarquablement polyvalente. 
 

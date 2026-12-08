@@ -34,7 +34,7 @@ Dans quel film sorti en 2003 et mettant en vedette [[Nicole Kidman]], [[Jude Law
 
 Quel film réalisé par [[Anthony Minghella]] a été partiellement tourné dans les [[Carpates]] en [[Roumanie]] pour représenter la [[Caroline du Nord]] durant la [[Guerre de Sécession]] ?
 
-En 2004, quel film d'Anthony Minghella met en scène Nicole Kidman et Jude Law pendant la Guerre de Sécession ?
+En 2004, quel film d'Anthony Minghella met en scène [[Nicole Kidman]] et [[Jude Law]] pendant la [[Guerre de Sécession]] ?
 
 Quel film raconte l'histoire d'un soldat nommé [[Inman]], qui déserte l'armée confédérée pour retourner près de sa bien-aimée [[Ada]] pendant la [[Guerre de Sécession]] ?
 

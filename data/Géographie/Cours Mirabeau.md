@@ -32,11 +32,11 @@ revue_claude: 2026-12-08
 ![[Carte_Cours Mirabeau.png]]
 ###### Questions
 
-Quelle promenade d'Aix-en-Provence, ordonnée par le parlement de Provence en 1649 et 1651, est jalonnée de fontaines achevées en 1696 ?
+Quelle promenade d'[[Aix-en-Provence]], ordonnée par le parlement de Provence en 1649 et 1651, est jalonnée de fontaines achevées en 1696 ?
 
-Quelle promenade d'Aix-en-Provence, longue de 440 mètres et large de 42, est requalifiée en 2002 ?
+Quelle promenade d'[[Aix-en-Provence]], longue de 440 mètres et large de 42, est requalifiée en 2002 ?
 
-Quelle promenade d'Aix-en-Provence accueille la fontaine du Roi René, autrefois fontaine de la Pyramide ?
+Quelle promenade d'[[Aix-en-Provence]] accueille la fontaine du Roi René, autrefois fontaine de la Pyramide ?
 
 ###### Description
 

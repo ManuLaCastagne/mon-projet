@@ -30,7 +30,7 @@ revue_claude: 2026-11-23
 
 Quel acteur incarne le général Maximus dans [[Gladiator]] (2000) de [[Ridley Scott]] ?
 
-Quel acteur, capitaine Jack Aubrey dans [[Master and Commander]], reçoit en 2020 un Golden Globe pour son rôle de [[Roger Ailes]] dans la série [[The Loudest Voice]] ?
+Quel acteur, capitaine Jack Aubrey dans [[Master and Commander]], reçoit en 2020 un [[Golden Globe]] pour son rôle de [[Roger Ailes]] dans la série [[The Loudest Voice]] ?
 
 Quel acteur né en [[Nouvelle-Zélande]] joue l'inspecteur Javert dans [[Les Misérables]] (2012) de [[Tom Hooper]] ?
 

@@ -37,7 +37,7 @@ Quel membre des [[Bourbons]] est monté sur le trône de France à l'âge de 59 
 
 ###### Description
 
-[[Louis XVIII]] est né le 17 novembre 1755 et est devenu roi de France après la chute de [[Napoléon Ier]], lors de la Première Restauration en 1814, consolidant ainsi son règne après le bref épisode des Cent-Jours en 1815. 
+[[Louis XVIII]] est né le 17 novembre 1755 et est devenu roi de France après la chute de [[Napoléon Ier]], lors de la Première Restauration en 1814, consolidant ainsi son règne après le bref épisode des [[Cent-Jours]] en 1815. 
 
 Surnommé le "roi légèrement en surpoids" en raison de ses problèmes de santé et de sa prise de poids, ce qui est assez curieux, c’est qu’il a passé une partie de sa jeunesse en exil, notamment en [[Prusse]], en [[Russie]] et en [[Angleterre]], avant de retrouver le trône.
 

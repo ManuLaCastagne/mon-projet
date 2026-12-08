@@ -26,7 +26,7 @@ culture_g_justification: "Chef-d’œuvre de Scorsese et de De Niro, régulière
 ![[Pasted image 20250421155038.png]]
 ###### Questions
 
-De quel film avec Robert de Niro est tirée la réplique "[[You fucked my wife]]" ?
+De quel film avec [[Robert De Niro|Robert de Niro]] est tirée la réplique "[[You fucked my wife]]" ?
 
 Dans quel film [[Robert De Niro]] a remporté l'[[Oscar du meilleur acteur]] en 1981 pour son interprétation d'un boxeur célèbre ?
 

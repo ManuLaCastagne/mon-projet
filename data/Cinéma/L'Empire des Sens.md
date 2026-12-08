@@ -33,7 +33,7 @@ Quelle œuvre cinématographique de [[Nagisa Ōshima]], sortie en 1976, est souv
 
 Quel film japonais, inspiré d'une histoire vraie survenue dans le [[Japon]] des années 1930, a choqué les audiences internationales par son exploration sans retenue de la sexualité ?
 
-Quel long métrage, connu pour sa représentation non simulée de la passion charnelle, a vu ses bobines être saisies lors du Festival de Cannes en 1976 ?
+Quel long métrage, connu pour sa représentation non simulée de la passion charnelle, a vu ses bobines être saisies lors du [[Festival de Cannes]] en 1976 ?
 
 ###### Description
 

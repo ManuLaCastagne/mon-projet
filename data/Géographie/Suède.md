@@ -33,7 +33,7 @@ culture_g_justification: "Pays très rentable grâce à Stockholm, ABBA, IKEA, l
 
 Quel pays a décidé en 1967 de changer le sens de la circulation de la gauche vers la droite avec la réforme appelée [[Dagen H]] ?
 
-Quel pays a offert à l'humanité [[ABBA]], le célèbre groupe pop qui a remporté l'[[Eurovision Song Contest]] en 1974 avec la chanson "Waterloo" ?
+Quel pays a offert à l'humanité [[ABBA]], le célèbre groupe pop qui a remporté l'[[Eurovision Song Contest]] en 1974 avec la chanson "[[Waterloo]]" ?
 
 Quel pays a conçu et donné naissance au constructeur phare de meubles [[IKEA]], fondé par [[Ingvar Kamprad]] en 1943 ?
 
@@ -43,6 +43,6 @@ Quel pays a conçu et donné naissance au constructeur phare de meubles [[IKEA]]
 
 Sa capitale, [[Stockholm]], est bâtie sur 14 îles et est connue pour être l'une des villes les plus propres et écologiques au monde. 
 
-Un fait étonnant sur la [[Suède]] est qu'elle est le pays d'origine de [[Alfred Nobel]], qui a créé les prestigieux prix Nobel en 1895, mais peu de gens savent que les habitants de la ville de [[Haparanda]] peuvent célébrer le Nouvel An deux fois puisqu'elle est située à cheval sur deux fuseaux horaires. 
+Un fait étonnant sur la [[Suède]] est qu'elle est le pays d'origine de [[Alfred Nobel]], qui a créé les prestigieux prix Nobel en 1895, mais peu de gens savent que les habitants de la ville de [[Haparanda]] peuvent célébrer le [[Nouvel an|Nouvel An]] deux fois puisqu'elle est située à cheval sur deux fuseaux horaires. 
 
 La [[Suède]] a également le record du plus long tunnel routier sous-marin du pays, le tunnel de [[Götatunneln]], long de 1 520 mètres, inauguré en 2006.

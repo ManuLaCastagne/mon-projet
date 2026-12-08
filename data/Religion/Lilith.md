@@ -39,6 +39,6 @@ Quel personnage mythologique est mentionné dans les textes de la [[Kabbale]] et
 
 Sa "ville de naissance" pourrait être associée aux anciennes cités mésopotamiennes, telles qu'[[Uruk]], qui est mentionnée dans certains textes cunéiformes antiques, une des plus grandes villes de l'époque de [[Gilgamesh]]. 
 
-Un fait étonnant concernant [[Lilith]] est qu'elle est considérée par certaines traditions juives médiévales comme la première femme d'[[Adam]], avant [[Ève]], ayant été créée en même temps que lui selon certaines interprétations cabbalistiques. 
+Un fait étonnant concernant [[Lilith]] est qu'elle est considérée par certaines traditions juives médiévales comme la [[première femme]] d'[[Adam]], avant [[Ève]], ayant été créée en même temps que lui selon certaines interprétations cabbalistiques. 
 
 Dans la Kabbale, elle est souvent représentée comme un symbole de rébellion et de liberté, ayant refusé de se soumettre à [[Adam]], une histoire qui aurait émergé autour du VIIIe siècle.

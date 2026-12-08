@@ -42,4 +42,4 @@ Popularisé principalement dans les années 1980, il est surtout connu pour avoi
 
 Un fait étonnant est que l'émission fut si influente qu'elle permit au rappeur [[Kool Herc]], considéré comme l'un des pionniers du hip-hop aux États-Unis, de se produire en France pour la première fois lors de l'un de ses épisodes. 
 
-En 2009, [[Sidney]] a été décoré de la Légion d'honneur, marquant ainsi la reconnaissance de son influence culturelle sur la scène musicale française.
+En 2009, [[Sidney]] a été décoré de la [[Légion d'honneur]], marquant ainsi la reconnaissance de son influence culturelle sur la scène musicale française.

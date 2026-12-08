@@ -37,7 +37,7 @@ Quel land autrichien est bordé au nord par la Bavière et au sud par la provinc
 
 Le [[Tyrol]] est une région historiquement riche située dans les [[Alpes orientales]], divisée entre l'[[Autriche]] et le [[nord de l'Italie]]. 
 
-En 1919, à la suite du traité de Saint-Germain-en-Laye, le Tyrol du Sud a été cédé à l'Italie, tandis que le Tyrol du Nord et le Tyrol de l'Est sont restés autrichiens. 
+En 1919, à la suite du traité de [[Saint-Germain-en-Laye]], le Tyrol du Sud a été cédé à l'Italie, tandis que le Tyrol du Nord et le Tyrol de l'Est sont restés autrichiens. 
 
 Une particularité fascinante est que le Tyrol abrite le [[Pont suspendu d'Holzleiten]], construit en 1890, alors l'un des plus grands ponts suspendus en bois d'Europe. 
 

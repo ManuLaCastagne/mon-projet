@@ -27,7 +27,7 @@ culture_g_justification: "Grand classique de Thomas Hardy, fréquemment associé
 
 ###### Questions
 
-Dans quel roman de Thomas Hardy une jeune fille, séduite puis abandonnée, devient-elle une meurtrière ?
+Dans quel roman de [[Thomas Hardy]] une jeune fille, séduite puis abandonnée, devient-elle une meurtrière ?
 
 Quel roman de [[Thomas Hardy]], publié en 1891, raconte l'histoire tragique de [[Tess Durbeyfield]] et met en lumière les injustices sociales et sexuelles de l'époque victorienne ? 
 

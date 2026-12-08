@@ -31,7 +31,7 @@ Quel scientifique italien, né en [[1608]] à [[Faenza]], est connu pour avoir i
 
 Quel élève de [[Galilée]] a démontré l'existence du vide, allant à l'encontre de la croyance dominante de l'époque, en réalisant l'expérience avec un tube rempli de mercure ?
 
-Quel mathématicien et physicien italien a donné son nom à une unité de mesure de pression utilisée dans la météorologie et la physique des fluides, en hommage à ses contributions scientifiques ?
+Quel mathématicien et physicien italien a donné son nom à une [[Unité de mesure|unité de mesure]] de pression utilisée dans la météorologie et la physique des fluides, en hommage à ses contributions scientifiques ?
 
 ###### Description
 

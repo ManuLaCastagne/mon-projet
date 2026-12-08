@@ -41,7 +41,7 @@ Quel collectif musical a contribué à la popularité de la culture bretonne gr�
 
 [[Tri Yann]] est un groupe de musique bretonne fondé en 1971 à [[Nantes]], et son nom est dérivé des trois membres fondateurs qui partagent tous le prénom [[Jean]] (Jean Chocun, Jean-Paul Corbineau et Jean-Louis Jossic). 
 
-Connus pour leur fusion unique de la musique traditionnelle celtique avec des influences modernes, ils ont marqué leur première grande apparition publique en 1972 lors du Festival Interceltique de Lorient. 
+Connus pour leur fusion unique de la musique traditionnelle celtique avec des influences modernes, ils ont marqué leur première grande apparition publique en 1972 lors du [[Festival Interceltique]] de [[Lorient]]. 
 
 Un fait étonnant est que Tri Yann détient le record du plus long concert donné par un groupe breton avec un spectacle qui a duré plus de cinq heures à l'Olympia en 1996, un exploit rarement égalé dans l’histoire de la musique bretonne. 
 

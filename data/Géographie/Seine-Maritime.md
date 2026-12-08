@@ -41,7 +41,7 @@ La ville de [[Rouen]], chef-lieu du département, est célèbre pour sa cathédr
 
 Un fait étonnant sur la [[Seine-Maritime]] est qu'elle possède le pont levant le plus haut d'Europe, le [[Pont Gustave-Flaubert]], inauguré en 2008, qui peut s'élever de 55 mètres pour laisser passer les navires. 
 
-Le département regroupe également des sites historiques iconiques comme [[Dieppe]], où se déroula un important débarquement allié en 1942 pendant la Seconde Guerre mondiale.
+Le département regroupe également des sites historiques iconiques comme [[Dieppe]], où se déroula un important débarquement allié en 1942 pendant la [[Seconde Guerre mondiale]].
 
 ###### Archives questions
 

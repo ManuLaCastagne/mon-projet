@@ -27,7 +27,7 @@ culture_g_justification: "Figure incontournable de la culture française, à la 
 
 ###### Questions
 
-En 1939, quel cinéaste d'Aubagne... <!-- score: 7 -->
+En 1939, quel cinéaste d'[[Aubagne]]... <!-- score: 7 -->
 
 Quel cinéaste a été le premier à être élu à l’[[Académie française]] en 1946, reconnaissant ainsi pleinement le [[cinéma]] comme un art à part entière ?
 

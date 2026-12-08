@@ -29,7 +29,7 @@ culture_g_justification: "Film français primé à Cannes et aux César, utile p
 
 ###### Questions
 
-Quel film réalisé par [[Houda Benyamina]] a remporté la [[Caméra d'or]] au Festival de Cannes en 2016 ?
+Quel film réalisé par [[Houda Benyamina]] a remporté la [[Caméra d'or]] au [[Festival de Cannes]] en 2016 ?
 
 Dans quel film sorti en 2016 retrouve-t-on les actrices [[Oulaya Amamra]] et [[Déborah Lukumuena]] jouant des rôles principaux de jeunes femmes issues d'un milieu défavorisé ?
 
@@ -37,4 +37,4 @@ Quel film a été diffusé sur [[Netflix]] après avoir remporté le [[Prix Lumi
 
 ###### Description
 
-[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. Le film a été récompensé par la [[Caméra d'or]] au Festival de Cannes la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.
+[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. Le film a été récompensé par la [[Caméra d'or]] au [[Festival de Cannes]] la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.

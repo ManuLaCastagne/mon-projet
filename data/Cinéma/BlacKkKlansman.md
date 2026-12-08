@@ -29,7 +29,7 @@ culture_g_justification: "Film de Spike Lee fondé sur un fait historique, utile
 
 ###### Questions
 
-Quel film réalisé par [[Spike Lee]] en 2018 a remporté le [[Grand Prix du jury]] au Festival de Cannes ? <!-- score: 4 -->
+Quel film réalisé par [[Spike Lee]] en 2018 a remporté le [[Grand Prix du jury]] au [[Festival de Cannes]] ? <!-- score: 4 -->
 
 Quelle œuvre cinématographique raconte l'histoire vraie de [[Ron Stallworth]], un policier afro-américain s'infiltrant dans le [[Ku Klux Klan]] dans les années 1970 ?
 
@@ -41,6 +41,6 @@ Le film [[BlacKkKlansman]], réalisé par [[Spike Lee]], est sorti en 2018 et es
 
 Dans cette œuvre, [[John David Washington]] incarne [[Ron Stallworth]] qui, dans les années 1970, réussit à infiltrer le [[Ku Klux Klan]] grâce à des appels téléphoniques ingénieusement menés. 
 
-Le film a été présenté en première mondiale au Festival de Cannes 2018, où il a remporté le [[Grand Prix du Jury]].
+Le film a été présenté en première mondiale au [[Festival de Cannes]] 2018, où il a remporté le [[Grand Prix du Jury]].
 
 Avec une bande sonore marquante et une critique sociale incisive, [[BlacKkKlansman]] a également remporté l'Oscar du meilleur scénario adapté en 2019.

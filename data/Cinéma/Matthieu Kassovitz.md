@@ -28,7 +28,7 @@ culture_g_justification: "Même figure que Mathieu Kassovitz, incontournable sur
 
 ###### Questions
 
-Quel réalisateur a remporté le César du meilleur film pour "[[La Haine]]" en 1996 ?
+Quel réalisateur a remporté le [[César du meilleur film]] pour "[[La Haine]]" en 1996 ?
 
 Quel acteur incarne le personnage de [[Nino Quincampoix]] dans le film "[[Le Fabuleux Destin d'Amélie Poulain]]" sorti en 2001 ?
 
@@ -38,7 +38,7 @@ Quel cinéaste a dirigé le film "[[L'Ordre et la Morale]]" sorti en 2011 inspir
 
 [[Matthieu Kassovitz]] est un acteur et réalisateur français renommé, né le 3 août 1967 à Paris. 
 
-Il est notamment connu pour son film culte [[La Haine]], sorti en 1995, qui a obtenu le Prix de la mise en scène au Festival de Cannes la même année. 
+Il est notamment connu pour son film culte [[La Haine]], sorti en 1995, qui a obtenu le Prix de la mise en scène au [[Festival de Cannes]] la même année. 
 
 En 2000, il a réalisé le thriller psychologique [[Les Rivières pourpres]], qui a connu un grand succès en France et à l'international. 
 

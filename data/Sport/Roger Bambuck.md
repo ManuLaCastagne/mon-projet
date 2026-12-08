@@ -37,7 +37,7 @@ Quel ancien sprinteur a été le dernier Français à établir un record mondial
 
 [[Roger Bambuck]] est un ancien sprinteur français, né le 22 novembre 1945 à [[Pointe-à-Pitre]], en [[Guadeloupe]]. 
 
-Connu pour sa participation aux Jeux olympiques de 1968 à [[Mexico]], il a établi plusieurs records, dont celui du relais 4x100 mètres avec l'équipe de France. 
+Connu pour sa participation aux [[Jeux Olympiques|Jeux olympiques]] de 1968 à [[Mexico]], il a établi plusieurs records, dont celui du relais 4x100 mètres avec l'équipe de France. 
 
 Fait peu connu, [[Roger Bambuck]] a été le dernier Européen à détenir le record du monde du 100 mètres, l'ayant égalé en 1968 avec un temps de 10,0 secondes avant l'hégémonie des sprinteurs américains. 
 

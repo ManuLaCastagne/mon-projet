@@ -34,7 +34,7 @@ culture_g_justification: "Département français bien identifiable, utile pour q
 
 Quel département français possède une pointe extrême à l'ouest appelée [[Pointe du Raz]] dans la région de [[Bretagne]] ?
 
-Quel département français, créé en 1790 lors de la Révolution française, porte un nom signifiant "fin de la terre" en breton ?
+Quel département français, créé en 1790 lors de la [[Révolution Française|Révolution française]], porte un nom signifiant "fin de la terre" en breton ?
 
 Quel département français est le lieu du [[Festival de Cornouaille]], un événement culturel important qui célèbre la culture bretonne chaque été depuis 1923 ? <!-- score: 4 -->
 

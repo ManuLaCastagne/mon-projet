@@ -38,7 +38,7 @@ Quel acteur a été passionné par la course automobile, finissant deuxième aux
 
 Acteur emblématique du cinéma américain, il a été nominé aux [[Oscars]] à dix reprises et a finalement remporté la statuette du Meilleur acteur en 1987 pour son rôle dans "La Couleur de l'argent". 
 
-Peu de gens savent qu'il a également été un coureur automobile talentueux, finissant en deuxième position aux 24 Heures du Mans en 1979 à l'âge de 54 ans. 
+Peu de gens savent qu'il a également été un coureur automobile talentueux, finissant en deuxième position aux [[24 Heures du Mans]] en 1979 à l'âge de 54 ans. 
 
 En plus de sa carrière cinématographique et sportive, [[Paul Newman]] a cofondé une entreprise d'alimentation en 1982, [[Newman's Own]], dont les bénéfices sont intégralement reversés à des œuvres caritatives, dépassant les 550 millions de dollars de dons en 2020.
 

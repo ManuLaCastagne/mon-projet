@@ -35,7 +35,7 @@ revue_claude: 2026-12-04
 
 Dans quel pays se trouve la moitié orientale de l'île de [[Nouvelle-Guinée]], une région partagée avec l'[[Indonésie]], et connu pour sa topographie montagneuse et son incroyable biodiversité ?
 
-Quel pays d'Océanie, dont la capitale est Port Moresby, a obtenu son indépendance de l'Australie en 1975 ?
+Quel pays d'Océanie, dont la capitale est [[Port Moresby]], a obtenu son indépendance de l'Australie en 1975 ?
 
 ###### Description
 

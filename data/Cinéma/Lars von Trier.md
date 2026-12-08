@@ -29,7 +29,7 @@ culture_g_justification: "Réalisateur majeur du cinéma contemporain, utile pou
 
 ###### Questions
 
-Quel réalisateur danois controversé a été interdit du Festival de Cannes en 2011 après avoir fait des commentaires polémiques lors de la conférence de presse de son film [[Melancholia]] ?
+Quel réalisateur danois controversé a été interdit du [[Festival de Cannes]] en 2011 après avoir fait des commentaires polémiques lors de la conférence de presse de son film [[Melancholia]] ?
 
 Quel cinéaste a avoué célébrer ses phobies en les intégrant dans ses films, notamment la peur de voler, ce qui l'empêche fréquemment d'assister à des festivals en dehors de [[Danemark]] ?
 
@@ -37,4 +37,4 @@ Qui est le co-fondateur du mouvement cinématographique [[Dogme 95]], qui a cher
 
 ###### Description
 
-[[Lars von Trier]] est un réalisateur danois reconnu pour son style audacieux et souvent provocateur. Né en 1956, il s'est fait connaître avec son film acclamé "[[Breaking the Waves]]" en 1996, qui a remporté le Grand Prix du Festival de Cannes. En 1995, il a cofondé le mouvement [[Dogme 95]] avec [[Thomas Vinterberg]], prônant un cinéma plus pur et centré sur l'histoire et les performances des acteurs. Son œuvre, incluant des films marquants comme "[[Dancer in the Dark]]" (2000) et "[[Melancholia]]" (2011), est caractérisée par une exploration des émotions humaines profondes et complexes.
+[[Lars von Trier]] est un réalisateur danois reconnu pour son style audacieux et souvent provocateur. Né en 1956, il s'est fait connaître avec son film acclamé "[[Breaking the Waves]]" en 1996, qui a remporté le [[Grand Prix du Festival de Cannes]]. En 1995, il a cofondé le mouvement [[Dogme 95]] avec [[Thomas Vinterberg]], prônant un cinéma plus pur et centré sur l'histoire et les performances des acteurs. Son œuvre, incluant des films marquants comme "[[Dancer in the Dark]]" (2000) et "[[Melancholia]]" (2011), est caractérisée par une exploration des émotions humaines profondes et complexes.

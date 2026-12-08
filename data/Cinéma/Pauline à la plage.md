@@ -34,7 +34,7 @@ Quel film d'Éric Rohmer est le troisième volet du cycle « Comédies et Prover
 
 Dans quel film d'Éric Rohmer de 1983 [[Arielle Dombasle]] joue-t-elle Marion, une styliste parisienne ?
 
-Quel film d'Éric Rohmer a pour exergue la maxime « Qui trop parloit, il se mesfait », tirée de Chrétien de Troyes ?
+Quel film d'Éric Rohmer a pour exergue la maxime « Qui trop parloit, il se mesfait », tirée de [[Chrétien de Troyes]] ?
 
 ###### Description
 

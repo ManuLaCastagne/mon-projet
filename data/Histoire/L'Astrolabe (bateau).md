@@ -41,7 +41,7 @@ Quelle gabare, autrefois nommée l'Autruche, fut reclassée en frégate pour l'e
 
 Quel bâtiment scientifique, aux côtés de la [[Boussole]], a disparu mystérieusement en [[1788]] après avoir quitté [[Botany Bay]] ?
 
-Quel navire de l'expédition de La Pérouse, commandé par [[Paul Fleuriot de Langle]], disparut à [[Vanikoro]], où le capitaine [[Peter Dillon]] découvrit en 1827 le lieu de l'échouage ?
+Quel navire de l'expédition de La [[Pérouse]], commandé par [[Paul Fleuriot de Langle]], disparut à [[Vanikoro]], où le capitaine [[Peter Dillon]] découvrit en 1827 le lieu de l'échouage ?
 
 ###### Description
 
@@ -51,7 +51,7 @@ Construite à l'arsenal du Havre et lancée en 1781 sous le nom d'Autruche, elle
 
 Fleuriot de Langle meurt en décembre 1787 ; Robert Sutton de Clonard prend le commandement en janvier 1788, jusqu'au naufrage. 
 
-En 1827, le capitaine [[Peter Dillon]] découvre à Vanikoro le lieu de l'échouage. En souvenir de la frégate, [[Jules Dumont d'Urville]] rebaptise Astrolabe la corvette [[La Coquille]], avec laquelle il part sur la trace de La Pérouse.
+En 1827, le capitaine [[Peter Dillon]] découvre à Vanikoro le lieu de l'échouage. En souvenir de la frégate, [[Jules Dumont d'Urville]] rebaptise Astrolabe la corvette [[La Coquille]], avec laquelle il part sur la trace de La [[Pérouse]].
 
 ###### Archives questions
 

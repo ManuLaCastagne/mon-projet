@@ -41,4 +41,4 @@ Au Moyen Âge, les scellés étaient fréquemment utilisés par les [[Rois]] et 
 
 Un fait étonnant est que le plus grand sceau jamais découvert mesurait près de 30 centimètres de diamètre et a été utilisé par le roi [[Henri VIII]] d'Angleterre au début des années [[1500]], constituant ainsi un véritable record d'époque. 
 
-En [[1790]], durant la Révolution française, les scellés jouèrent un rôle déterminant pour empêcher le vol et la dispersion des biens et documents des personnes jugées ennemies de l'État.
+En [[1790]], durant la [[Révolution Française|Révolution française]], les scellés jouèrent un rôle déterminant pour empêcher le vol et la dispersion des biens et documents des personnes jugées ennemies de l'État.

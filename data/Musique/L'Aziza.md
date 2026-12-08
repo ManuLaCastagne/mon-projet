@@ -39,6 +39,6 @@ Quel hit, figurant sur l'album [[Sauver l'amour]] de 1985, traite des thèmes de
 
 [[L'Aziza]] est une chanson emblématique de [[Daniel Balavoine]], sortie en 1985. Célébrant les origines nord-africaines de sa compagne, cette œuvre musicale est reconnue pour son engagement contre le racisme et sa promotion de la tolérance. 
 
-Fait étonnant : en 1986, après le décès tragique de [[Daniel Balavoine]] lors d'un accident d'hélicoptère pendant le Paris-Dakar, [[L'Aziza]] a atteint la première place du Top 50, hommage posthume à l'artiste qui a marqué l'année du lancement de l'émission. 
+Fait étonnant : en 1986, après le décès tragique de [[Daniel Balavoine]] lors d'un accident d'hélicoptère pendant le [[Paris-Dakar]], [[L'Aziza]] a atteint la première place du Top 50, hommage posthume à l'artiste qui a marqué l'année du lancement de l'émission. 
 
 En 1986, [[L'Aziza]] a également remporté la Victoire de la musique de la meilleure chanson, confirmant son statut incontournable dans le paysage musical français.

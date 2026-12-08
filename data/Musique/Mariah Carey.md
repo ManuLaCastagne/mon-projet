@@ -40,7 +40,7 @@ Quelle chanteuse a obtenu en 2008 avec « Touch My Body » son dix-huitième num
 
 [[Mariah Carey]], née le 27 mars 1969, est une chanteuse, auteure-compositrice et productrice américaine réputée pour sa voix exceptionnelle et sa large tessiture, souvent surnommée la "Songbird Supreme".
 
-En 1990, elle a sorti son premier album éponyme, qui a lancé sa carrière avec des succès tels que "Vision of Love", et qui lui a valu de remporter le Grammy Award du meilleur nouvel artiste en 1991.
+En 1990, elle a sorti son premier album éponyme, qui a lancé sa carrière avec des succès tels que "Vision of Love", et qui lui a valu de remporter le [[Grammy Award]] du meilleur nouvel artiste en 1991.
 
 Un fait étonnant est qu'elle détient le record pour être la seule artiste à avoir une chanson numéro un du Billboard Hot 100 pour chaque année de la décennie 1990, un exploit sans précédent dans l'histoire de la musique pop.
 

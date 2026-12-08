@@ -48,7 +48,7 @@ Elle est particulièrement connue pour sa [[cathédrale Saint-Étienne]], dont l
 
 Un fait étonnant concernant [[Meaux]] est que son célèbre [[brie de Meaux]] a été couronné "Roi des fromages" au Congrès de [[Vienne]] en 1815, un titre qui témoigne de sa renommée à l'échelle européenne.
 
-La ville possède également le [[Musée de la Grande Guerre]], inauguré en 2011, qui est l'un des plus grands musées d'Europe consacrés à la Première Guerre mondiale.
+La ville possède également le [[Musée de la Grande Guerre]], inauguré en 2011, qui est l'un des plus grands musées d'Europe consacrés à la [[Première Guerre mondiale]].
 
 ###### Archives questions
 

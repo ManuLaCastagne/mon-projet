@@ -43,4 +43,4 @@ Il était initialement moine avant de se consacrer à des études de médecine, 
 
 Un fait étonnant sur Rabelais est qu'il a été l'un des premiers auteurs à intégrer une forme précoce de la carte géographique de l'[[Amérique]] dans son récit "Pantagruel", reflétant son intérêt pour les découvertes du [[Nouveau Monde]]. 
 
-En 1553, l'année de sa mort à [[Paris]], ses écrits étaient déjà si controversés qu'ils ont été interdits par la Sorbonne et mis à l'Index par l'Église catholique.
+En 1553, l'année de sa mort à [[Paris]], ses écrits étaient déjà si controversés qu'ils ont été interdits par la [[Sorbonne]] et mis à l'Index par l'[[Église catholique]].

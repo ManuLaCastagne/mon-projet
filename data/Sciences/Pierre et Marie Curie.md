@@ -42,7 +42,7 @@ Ils se rencontrent à Paris en 1894, avant de se marier en 1895, formant ainsi u
 
 Un fait étonnant et peu connu est que [[Marie Curie]] est la seule personne à avoir remporté deux prix Nobel dans deux disciplines scientifiques distinctes : physique en 1903 avec [[Pierre Curie]] et chimie en 1911. 
 
-En 1906, après le décès tragique de [[Pierre Curie]], [[Marie Curie]] devient la première femme à enseigner à l'[[Université de Paris]].
+En 1906, après le décès tragique de [[Pierre Curie]], [[Marie Curie]] devient la [[première femme]] à enseigner à l'[[Université de Paris]].
 
 ###### Archives questions
 

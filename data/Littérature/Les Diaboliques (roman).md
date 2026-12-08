@@ -34,8 +34,8 @@ Quel film de 1952 provient d'un ouvrage littéraire coécrit par [[Pierre Boilea
 
 [[Les Diaboliques]] est un recueil de nouvelles publié en 1874 par l'écrivain français [[Jules Barbey d'Aurevilly]], qui explore les thèmes de la passion et de la transgression morale. 
 
-Ce livre est souvent cité pour son style flamboyant et provocateur, marquant une opposition à la littérature réaliste de son temps, et il a fait sensation à sa sortie au point d'être menacé d'interdiction par l'Église catholique.
+Ce livre est souvent cité pour son style flamboyant et provocateur, marquant une opposition à la littérature réaliste de son temps, et il a fait sensation à sa sortie au point d'être menacé d'interdiction par l'[[Église catholique]].
 
-Un fait étonnant est que les histoires de [[Les Diaboliques]] ont provoqué une telle réaction de la Société des Gens de Lettres de l'époque que Barbey d'Aurevilly a été exclu des salons littéraires parisiens pendant un certain temps. 
+Un fait étonnant est que les histoires de [[Les Diaboliques]] ont provoqué une telle réaction de la Société des Gens de Lettres de l'époque que [[Barbey d'Aurevilly]] a été exclu des salons littéraires parisiens pendant un certain temps. 
 
 En dépit de cette controverse, le recueil a inspiré de nombreux écrivains et a même contribué à forger le style décadent, influençant ultérieurement des auteurs tels que [[Joris-Karl Huysmans]].

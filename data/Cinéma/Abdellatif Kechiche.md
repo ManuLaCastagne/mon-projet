@@ -39,7 +39,7 @@ Quel cinéaste tient en 1984, comme acteur, le premier rôle du « Thé à la me
 
 Ce film remporte quatre [[Césars]] en 2005, dont celui du meilleur film et du meilleur réalisateur, propulsant Kechiche sous les feux des projecteurs. 
 
-Il acquiert une reconnaissance internationale avec « [[La Vie d'Adèle]] », qui remporte la [[Palme d'or]] au Festival de Cannes en 2013. 
+Il acquiert une reconnaissance internationale avec « [[La Vie d'Adèle]] », qui remporte la [[Palme d'or]] au [[Festival de Cannes]] en 2013. 
 
 Connu pour son style réaliste et ses explorations de thèmes complexes, [[Kechiche]] a influencé le cinéma contemporain avec son approche unique de la narration et de la direction d'acteurs.
 

@@ -28,7 +28,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice joue Elvira Hancock, l'épouse de Tony Montana, dans [[Scarface]] de [[Brian De Palma]] (1983) ?
+Quelle actrice joue Elvira Hancock, l'épouse de Tony [[Montana]], dans [[Scarface]] de [[Brian De Palma]] (1983) ?
 
 Quelle actrice incarne Catwoman dans [[Batman : Le Défi]] de [[Tim Burton]] (1992) ?
 

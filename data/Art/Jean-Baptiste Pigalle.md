@@ -35,7 +35,7 @@ Quel sculpteur français, né à Paris en 1714, a donné son nom à une place et
 
 Quel sculpteur a représenté [[Voltaire]] nu, en vieillard, dans un marbre achevé en 1776 et conservé au Louvre ?
 
-Quel sculpteur a réalisé le mausolée du maréchal [[Maurice de Saxe]] dans l'église Saint-Thomas de Strasbourg ?
+Quel sculpteur a réalisé le mausolée du maréchal [[Maurice de Saxe]] dans l'église [[Saint-Thomas]] de [[Strasbourg]] ?
 
 ###### Description
 
@@ -43,7 +43,7 @@ Quel sculpteur a réalisé le mausolée du maréchal [[Maurice de Saxe]] dans l'
 
 Formé à l'Académie royale de peinture et de sculpture, [[Pigalle]] a su se distinguer avec des œuvres comme la sculpture en marbre de [[Voltaire nu]], réalisée en 1776, qui est aujourd'hui conservée au musée du Louvre. 
 
-Fait étonnant, [[Jean-Baptiste Pigalle]] a été choisi pour réaliser le monument funéraire de [[Maurice de Saxe]], l'un des rares sculpteurs à l'époque à bénéficier d'un tel honneur, ce qui témoigne de sa grande renommée ; ce monument est situé dans l'église Saint-Thomas à [[Strasbourg]]. 
+Fait étonnant, [[Jean-Baptiste Pigalle]] a été choisi pour réaliser le monument funéraire de [[Maurice de Saxe]], l'un des rares sculpteurs à l'époque à bénéficier d'un tel honneur, ce qui témoigne de sa grande renommée ; ce monument est situé dans l'église [[Saint-Thomas]] à [[Strasbourg]]. 
 
 Peu connu, mais impressionnant, [[Pigalle]] a réalisé son chef-d'œuvre, "L'Amour et l'Amitié", en seulement cinq ans, de 1755 à 1760, une rapidité exceptionnelle pour une œuvre de cette envergure à l'époque.
 

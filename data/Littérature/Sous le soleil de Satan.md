@@ -41,6 +41,6 @@ Quel livre a été sélectionné pour le prix [[Femina]], mais finalement refus�
 
 Ce roman explore la lutte intérieure du prêtre [[Donissan]], opposé aux forces du bien et du mal, et cet ouvrage illustre l'expérience mystique complexe du clergé à travers des paysages spirituels et psychologiques. 
 
-Fait étonnant : le roman a été adapté au cinéma en 1987 par le réalisateur [[Maurice Pialat]], et ce film a remporté la Palme d'Or au [[Festival de Cannes]] la même année, malgré une réception publique controversée durant laquelle le public a hué le film lors de la projection. 
+Fait étonnant : le roman a été adapté au cinéma en 1987 par le réalisateur [[Maurice Pialat]], et ce film a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] la même année, malgré une réception publique controversée durant laquelle le public a hué le film lors de la projection. 
 
 Bernanos, avec "Sous le soleil de Satan", a marqué la littérature française en mêlant des éléments théologiques profonds avec une narration intense, ce qui a consolidé son statut de pilier de la littérature catholique du XXe siècle.

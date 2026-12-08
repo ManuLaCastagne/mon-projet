@@ -34,7 +34,7 @@ Le [[tantale (élément)]] est un métal rare et ductile, découvert en 1802 par
 
 Il est particulièrement prisé pour sa résistance à la corrosion, surtout dans des environnements acides, ce qui en fait un composant précieux dans l'industrie électronique pour la fabrication de condensateurs. 
 
-Un fait étonnant concernant le tantale est sa capacité à rester solide à des températures extrêmement élevées, avec un point de fusion de 3017 °C, l'un des plus élevés parmi tous les éléments chimiques. 
+Un fait étonnant concernant le tantale est sa capacité à rester solide à des températures extrêmement élevées, avec un point de fusion de 3017 °C, l'un des plus élevés parmi tous les [[Éléments chimiques|éléments chimiques]]. 
 
 D'ailleurs, en 1940, le tantale a même été utilisé pour créer des filaments dans les premières versions de lampes à incandescence, avant d'être remplacé par le tungstène en raison de sa disponibilité limitée.
 

@@ -41,7 +41,7 @@ Quelle île de [[Polynésie française]] accueillit de [[1942]] à [[1946]] une 
 
 [[Bora-bora]], perle de l'archipel de la [[Société]] en [[Polynésie française]], est une île volcanique entourée d'un superbe lagon aux eaux turquoise. 
 
-Bien que son nom évoque un lieu isolé, elle fut touchée par le monde moderne lorsque les États-Unis y installèrent une base militaire en 1942 pendant la Seconde Guerre mondiale, sans qu'aucun coup de feu n'y soit tiré. 
+Bien que son nom évoque un lieu isolé, elle fut touchée par le monde moderne lorsque les États-Unis y installèrent une base militaire en 1942 pendant la [[Seconde Guerre mondiale]], sans qu'aucun coup de feu n'y soit tiré. 
 
 Son point culminant, le mont [[Otemanu]], s'élève à 727 mètres et offre une vue imprenable sur le lagon et l'océan. 
 

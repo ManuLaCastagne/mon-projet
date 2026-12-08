@@ -39,7 +39,7 @@ Quel célèbre artiste a intenté un procès en 1878 contre le critique d'art [[
 
 [[James Abbott McNeill Whistler]] était un peintre et graveur américain, né en 1843 à [[Lowell]], dans le [[Massachusetts]]. 
 
-Il est surtout célèbre pour son œuvre intitulée "Arrangement en gris et noir n°1", mieux connue sous le nom de "[[Portrait de la mère de Whistler]]", peinte en 1871. 
+Il est surtout célèbre pour son œuvre intitulée "[[Arrangement en gris et noir n°1]]", mieux connue sous le nom de "[[Portrait de la mère de Whistler]]", peinte en 1871. 
 
 Un fait étonnant à propos de [[Whistler]] est qu'il a une fois poursuivi un critique pour diffamation après une critique particulièrement sévère, un procès qu'il a gagné, mais qui ne lui a octroyé qu'un farthing symbolique en dommages et intérêts. 
 

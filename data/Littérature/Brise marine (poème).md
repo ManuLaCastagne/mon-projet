@@ -41,4 +41,4 @@ Le poème Brise marine a été écrit par [[Stéphane Mallarmé]], poète majeur
 
 Le texte explore le désir d'évasion et l'appel du large avec une musicalité et une profondeur caractéristiques de Mallarmé, se démarquant par sa capacité à évoquer une totalité de l'expérience humaine dans une forme aussi concise. 
 
-En 1909, soit bien après la première publication, [[Claude Debussy]], le compositeur impressionniste, s'en est inspiré pour créer une composition intitulée "Prélude à l'Après-midi d'un faune", avec des résonances qui amplifient l'aspect mystérieux et rêveur du poème.
+En 1909, soit bien après la première publication, [[Claude Debussy]], le compositeur impressionniste, s'en est inspiré pour créer une composition intitulée "Prélude à l'[[Après-midi]] d'un faune", avec des résonances qui amplifient l'aspect mystérieux et rêveur du poème.

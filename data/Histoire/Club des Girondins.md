@@ -19,7 +19,7 @@ culture_g_justification: "Faction essentielle pour comprendre les conflits polit
 ---
 ###### Questions
 
-Quel était le groupe révolutionnaire fondé par [[Condorcet]] en [[1792]] qui s'opposait aux Montagnards pendant la Révolution française ?
+Quel était le groupe révolutionnaire fondé par [[Condorcet]] en [[1792]] qui s'opposait aux Montagnards pendant la [[Révolution Française|Révolution française]] ?
 
 Quel club politique, créé à [[Bordeaux]], a joué un rôle déterminant dans la chute de la monarchie française avant d'être dissous en [[1793]] ?
 

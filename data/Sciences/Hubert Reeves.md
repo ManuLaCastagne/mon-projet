@@ -41,4 +41,4 @@ Bien que largement reconnu pour ses contributions à la vulgarisation scientifiq
 
 Il a étudié et obtenu son doctorat en astrophysique à l'Université Cornell aux [[États-Unis]] en 1960, sous la direction du célèbre astrophysicien [[Edwin Salpeter]].  
 
-En 2001, [[Hubert Reeves]] a été nommé Commandeur de la Légion d'honneur en [[France]], une reconnaissance des plus hautes distinctions pour ses efforts en faveur de l'écologie et de la science.
+En 2001, [[Hubert Reeves]] a été nommé Commandeur de la [[Légion d'honneur]] en [[France]], une reconnaissance des plus hautes distinctions pour ses efforts en faveur de l'écologie et de la science.

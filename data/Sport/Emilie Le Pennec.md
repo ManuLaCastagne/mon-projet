@@ -37,7 +37,7 @@ Quel talent français a remporté l'or mondial en gymnastique artistique à la p
 
 [[Émilie Le Pennec]] est une gymnaste artistique française née le 31 décembre 1987 à [[La Garenne-Colombes]]. 
 
-Elle est devenue célèbre en remportant la médaille d'or aux barres asymétriques lors des Jeux olympiques d'été de 2004 à [[Athènes]], faisant d'elle la première gymnaste française à remporter un tel titre olympique dans cette discipline. 
+Elle est devenue célèbre en remportant la médaille d'or aux barres asymétriques lors des [[Jeux Olympiques|Jeux olympiques]] d'été de 2004 à [[Athènes]], faisant d'elle la première gymnaste française à remporter un tel titre olympique dans cette discipline. 
 
 Un fait étonnant est qu’elle a obtenu cette victoire à l'âge de seulement 16 ans, un exploit qui reste gravé dans l'histoire de la gymnastique française. 
 

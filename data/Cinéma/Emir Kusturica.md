@@ -37,7 +37,7 @@ Quel réalisateur a été fait [[Chevalier]] de la [[Légion d'honneur]] en Fran
 
 [[Emir Kusturica]] est un cinéaste et musicien serbe né en 1954 à [[Sarajevo]], en [[Bosnie-Herzégovine]], réputé pour son style cinématographique éclatant et son habileté à explorer les complexités culturelles des Balkans. 
 
-Il a remporté deux fois la Palme d'Or au [[Festival de Cannes]], en 1985 pour le film "[[Papa est en voyage d'affaires]]" et en 1995 pour "[[Underground]]", un exploit rare et prestigieux.
+Il a remporté deux fois la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]], en 1985 pour le film "[[Papa est en voyage d'affaires]]" et en 1995 pour "[[Underground]]", un exploit rare et prestigieux.
 
 En dehors du cinéma, Kusturica est aussi le fondateur du village culturel et touristique [[Drvengrad]] en Serbie, qu'il a conçu et construit de ses propres mains à partir de 2003.
 

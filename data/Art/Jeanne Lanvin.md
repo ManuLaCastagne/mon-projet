@@ -42,4 +42,4 @@ Bien que souvent associée à la haute couture, elle se diversifia très tôt en
 
 Fait étonnant, en 1909, [[Jeanne Lanvin]] fut l'une des premières créatrices à adhérer à la Chambre Syndicale de la Haute Couture, ce qui la plaça parmi les maisons reconnues pour leur savoir-faire exceptionnel. 
 
-En 1938, elle reçut la Légion d'honneur en récompense de sa contribution exceptionnelle à l'industrie de la mode française.
+En 1938, elle reçut la [[Légion d'honneur]] en récompense de sa contribution exceptionnelle à l'industrie de la mode française.

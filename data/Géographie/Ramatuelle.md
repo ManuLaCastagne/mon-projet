@@ -40,6 +40,6 @@ Quel village est connu pour ses plages telles que [[Plage de Pampelonne]], qui o
 
 C'est aussi là que l'acteur célèbre [[Christian Dior]] a choisi de s'installer et de construire sa maison de vacances, "Les Rhumbs", en 1956. 
 
-Un fait surprenant sur [[Ramatuelle]] est qu'à la fin du mois d'août 1944, elle fut l'une des premières communes de [[France]] libérées lors de la Seconde Guerre mondiale, grâce à l'opération Dragoon. 
+Un fait surprenant sur [[Ramatuelle]] est qu'à la fin du mois d'août 1944, elle fut l'une des premières communes de [[France]] libérées lors de la [[Seconde Guerre mondiale]], grâce à l'opération Dragoon. 
 
 La population locale participe chaque année au festival de théâtre et de musique de [[Ramatuelle]], fondé par l'acteur [[Jean-Claude Brialy]] en 1985, attirant de nombreux amateurs d'art et de spectacle vivant.

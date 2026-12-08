@@ -37,6 +37,6 @@ Quelle figure mythologique, ayant donné son nom à un trouble psychologique dé
 
 Selon la légende, [[Narcisse]] ignorait les avances d'[[Écho]], une nymphe éprise de lui, ce qui entraîna sa punition par la déesse [[Némésis]], qui le condamna à se languir de son propre reflet. 
 
-Un fait moins connu est que la fleur de narcisse, associée à [[Narcisse]], est devenue un symbole universel d'amour de soi et est également utilisée dans diverses cultures pour représenter le Nouvel An persian, célébré autour du 21 mars chaque année. 
+Un fait moins connu est que la fleur de narcisse, associée à [[Narcisse]], est devenue un symbole universel d'amour de soi et est également utilisée dans diverses cultures pour représenter le [[Nouvel an|Nouvel An]] persian, célébré autour du 21 mars chaque année. 
 
 La première mention écrite de l'histoire de [[Narcisse]] remonte aux poèmes d'[[Ovide]] dans ses "Métamorphoses", publiés autour de l'an 8 après J.-C., consolidant ainsi le mythe dans la culture occidentale pour les siècles à venir.

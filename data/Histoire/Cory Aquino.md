@@ -36,7 +36,7 @@ Quelle femme, veuve du sénateur assassiné [[Benigno "Ninoy" Aquino Jr.]], est 
 
 ###### Description
 
-[[Cory Aquino]], née [[Maria Corazon Cojuangco Aquino]] le 25 janvier 1933, est devenue la première femme présidente des [[Philippines]] en succédant à [[Ferdinand Marcos]] après la Révolution du pouvoir populaire de 1986, également connue sous le nom de révolution EDSA. 
+[[Cory Aquino]], née [[Maria Corazon Cojuangco Aquino]] le 25 janvier 1933, est devenue la [[première femme]] présidente des [[Philippines]] en succédant à [[Ferdinand Marcos]] après la Révolution du pouvoir populaire de 1986, également connue sous le nom de révolution EDSA. 
 
 Avant de prendre ses fonctions présidentielles, elle était une figure politique relativement fraîche, ayant été poussée sur le devant de la scène après l'assassinat de son mari, [[Benigno Aquino Jr.]], en 1983. 
 

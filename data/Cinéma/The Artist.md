@@ -33,7 +33,7 @@ Quel film muet récent a remporté cinq Oscars, dont celui du [[Meilleur Film]],
 
 Quel long métrage français, hommage à l'âge d'or du [[cinéma Hollywoodien]] des années 1920, a valu à [[Jean Dujardin]] l'[[Oscar du Meilleur Acteur]] en 2012 ? <!-- score: 8 -->
 
-Quel film a remporté le Grand Prix du [[Fédération internationale des critiques de cinéma (FIPRESCI)]] au Festival de Cannes en 2011, soulignant la prouesse de [[Michel Hazanavicius]] en tant que réalisateur ?
+Quel film a remporté le Grand Prix du [[Fédération internationale des critiques de cinéma (FIPRESCI)]] au [[Festival de Cannes]] en 2011, soulignant la prouesse de [[Michel Hazanavicius]] en tant que réalisateur ?
 
 ###### Description
 

@@ -33,9 +33,9 @@ Quel personnage historique a été le principal architecte de la [[modernisation
 
 ###### Description
 
-[[Mustafa Kemal Atatürk]], né en 1881 à [[Salonique]], dans l'Empire ottoman, est le fondateur et premier président de la République de [[Turquie]], proclamée en 1923. 
+[[Mustafa Kemal Atatürk]], né en 1881 à [[Salonique]], dans l'[[Empire ottoman]], est le fondateur et premier président de la République de [[Turquie]], proclamée en 1923. 
 
-Avant cela, il s'est illustré en tant que commandant militaire lors de la bataille des Dardanelles en 1915, une victoire cruciale pour l'Empire ottoman pendant la Première Guerre mondiale. 
+Avant cela, il s'est illustré en tant que commandant militaire lors de la bataille des Dardanelles en 1915, une victoire cruciale pour l'Empire ottoman pendant la [[Première Guerre mondiale]]. 
 
 En tant que président, [[Atatürk]] a lancé une série de réformes radicales visant à moderniser et laïciser la [[Turquie]], notamment l'adoption de l'alphabet latin en 1928 pour remplacer l'alphabet arabe traditionnel. 
 

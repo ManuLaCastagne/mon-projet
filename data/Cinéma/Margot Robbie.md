@@ -28,7 +28,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice joue [[Naomi Lapaglia]], seconde épouse de Jordan Belfort, dans Le Loup de Wall Street de [[Martin Scorsese]] (2013) ?
+Quelle actrice joue [[Naomi Lapaglia]], seconde épouse de Jordan Belfort, dans Le Loup de [[Wall Street]] de [[Martin Scorsese]] (2013) ?
 
 Quelle actrice australienne incarne la patineuse [[Tonya Harding]] dans [[Moi, Tonya]] (2017) ?
 

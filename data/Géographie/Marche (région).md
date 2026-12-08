@@ -29,10 +29,10 @@ culture_g_justification: "Ancienne province française pouvant faire l'objet d'u
 ![[Carte_Marche (région).png]]
 ###### Questions
 
-Quelle ancienne province de France correspond à la Creuse actuelle ?
+Quelle ancienne province de France correspond à la [[Creuse]] actuelle ?
 ###### Description
 
-La région de la [[Marche]] est une zone historique située au centre de la France, bien que son existence administrative ait pris fin à la Révolution française, en 1790, lorsqu'elle fut intégrée principalement aux départements de la [[Creuse]] et de la [[Haute-Vienne]]. 
+La région de la [[Marche]] est une zone historique située au centre de la France, bien que son existence administrative ait pris fin à la [[Révolution Française|Révolution française]], en 1790, lorsqu'elle fut intégrée principalement aux départements de la [[Creuse]] et de la [[Haute-Vienne]]. 
 
 Elle est souvent méconnue, mais la [[Marche]] abrite des paysages pittoresques et a joué un rôle important lors de la [[Guerre de Cent Ans]], en étant le théâtre de nombreux conflits entre les royaumes de France et d'[[Angleterre]].
 

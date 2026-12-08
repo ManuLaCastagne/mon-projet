@@ -42,7 +42,7 @@ Dans quel département le célèbre festival de montgolfières, [[Les Montgolfia
 
 Le département du [[Haut-Rhin]], situé dans la région [[Grand Est]] en France, est bordé par le [[Rhin]] à l'est et partage une frontière avec l'Allemagne et la Suisse, ce qui en fait une zone de carrefour européen stratégique. 
 
-La ville de [[Colmar]], qui est la préfecture du département, est réputée pour ses canaux pittoresques et sa vieille ville magnifiquement préservée, souvent surnommée la "Petite Venise". 
+La ville de [[Colmar]], qui est la préfecture du département, est réputée pour ses canaux pittoresques et sa vieille ville magnifiquement préservée, souvent surnommée la "[[Petite Venise]]". 
 
 Un fait étonnant est que [[Mulhouse]], une autre ville notable du département, abrite la Cité de l'Automobile, qui est le plus grand musée automobile du monde avec plus de 500 modèles exposés, une collection entamée déjà en 1957. 
 

@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel compositeur fit jouer sa « Water Music » sur la Tamise en 1717, pour le roi [[George Ier (roi de Grande-Bretagne)|George Ier]] ?
+Quel compositeur fit jouer sa « Water Music » sur la [[Tamise]] en 1717, pour le roi [[George Ier (roi de Grande-Bretagne)|George Ier]] ?
 
 Quel compositeur né à Halle en 1685 fut naturalisé britannique en 1727 ?
 

@@ -31,7 +31,7 @@ Dans quelle ville italienne [[Ezra Pound]], célèbre poète moderniste, a-t-il 
 
 Quel fut le lieu où [[Leopold II]], grand-duc de Toscane, a signé l'armistice avec les troupes franco-piémontaises, mettant fin à la courte guerre d'indépendance italienne en [[1859]] ?
 
-En [[1495]], quelle ville a accueilli le [[Condottiere]] [[Prospero Colonna]] après sa libération par le roi Charles VIII de France, qui l'avait capturé lors de la [[Bataille de Fornoue]] ?
+En [[1495]], quelle ville a accueilli le [[Condottiere]] [[Prospero Colonna]] après sa libération par le roi [[Charles VIII]] de France, qui l'avait capturé lors de la [[Bataille de Fornoue]] ?
 
 ###### Description
 

@@ -35,11 +35,11 @@ Quel acteur passe à la réalisation en 2015 avec « Un peu, beaucoup, aveuglém
 
 Quel acteur reçoit en 2005 le César du meilleur second rôle pour « Mensonges et trahisons et plus si affinités... » ?
 
-Quel acteur reprend en 2008, après [[Christian Clavier]], le rôle d'Astérix dans « Astérix aux Jeux olympiques » ?
+Quel acteur reprend en 2008, après [[Christian Clavier]], le rôle d'Astérix dans « [[Astérix aux Jeux olympiques]] » ?
 
 ###### Description
 
-[[Clovis Cornillac]] est un acteur français né le 16 août 1967 à [[Lyon]], et il est reconnu pour sa polyvalence dans le monde du cinéma. Il a remporté le [[César du meilleur espoir masculin]] en 2005 pour son rôle dans "[[Mensonges et trahisons et plus si affinités...]]", un film d'[[Édouard Baer]]. En 2008, [[Clovis Cornillac]] a marqué les esprits en incarnant [[Astérix]] dans "Astérix aux Jeux olympiques", succédant à [[Christian Clavier]] dans ce rôle emblématique. En plus de son travail devant la caméra, il est également passé derrière, réalisant son premier film, "Un peu, beaucoup, aveuglément", sorti en 2015.
+[[Clovis Cornillac]] est un acteur français né le 16 août 1967 à [[Lyon]], et il est reconnu pour sa polyvalence dans le monde du cinéma. Il a remporté le [[César du meilleur espoir masculin]] en 2005 pour son rôle dans "[[Mensonges et trahisons et plus si affinités...]]", un film d'[[Édouard Baer]]. En 2008, [[Clovis Cornillac]] a marqué les esprits en incarnant [[Astérix]] dans "[[Astérix aux Jeux olympiques]]", succédant à [[Christian Clavier]] dans ce rôle emblématique. En plus de son travail devant la caméra, il est également passé derrière, réalisant son premier film, "Un peu, beaucoup, aveuglément", sorti en 2015.
 
 ###### Archives questions
 

@@ -34,4 +34,4 @@ Ces populations, traditionnellement nomades, sont connues pour leur élevage de 
 
 L'événement de la [[Tunguska]] en [[1908]], une mystérieuse explosion aérienne au-dessus de la taïga sibérienne, a attiré l'attention internationale sur cette région et suscité de nombreuses théories scientifiques et populaires. 
 
-Dans la littérature, l'écrivain [[Jules Verne]] mentionne les Toungouses dans son roman "Michel Strogoff", mettant en lumière leurs coutumes et leur vie quotidienne.
+Dans la littérature, l'écrivain [[Jules Verne]] mentionne les Toungouses dans son roman "[[Michel Strogoff]]", mettant en lumière leurs coutumes et leur vie quotidienne.

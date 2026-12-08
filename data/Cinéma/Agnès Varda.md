@@ -41,4 +41,4 @@ Qui a réalisé le film emblématique "[[Cléo de 5 à 7]]" en 1962, une œuvre 
 
 En 1962, elle réalise « [[Cléo de 5 à 7]] », avec la musique de [[Michel Legrand]], un film qui suit une jeune chanteuse à travers les rues de Paris dans l'attente des résultats d'un examen médical. 
 
-Elle a reçu un [[Oscar d'honneur]] en 2017 pour l'ensemble de sa carrière, devenant ainsi la première femme réalisatrice à recevoir cet honneur. En 2008, son documentaire « [[Les Plages d'Agnès]] » a remporté le [[César du meilleur film documentaire]], consolidant sa réputation de pionnière dans le domaine du cinéma documentaire.
+Elle a reçu un [[Oscar d'honneur]] en 2017 pour l'ensemble de sa carrière, devenant ainsi la [[première femme]] réalisatrice à recevoir cet honneur. En 2008, son documentaire « [[Les Plages d'Agnès]] » a remporté le [[César du meilleur film documentaire]], consolidant sa réputation de pionnière dans le domaine du cinéma documentaire.

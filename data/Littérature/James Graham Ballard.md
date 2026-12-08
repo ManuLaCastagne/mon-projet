@@ -41,6 +41,6 @@ Quel auteur a été interné dans un camp japonais pendant la [[Seconde Guerre m
 
 Dans ses romans, notamment "Crash" publié en 1973, Ballard explore l'obsession pour la technologie et la déshumanisation, thèmes qui lui confèrent une place unique dans la littérature du XXème siècle. 
 
-Un fait étonnant à son sujet est sa nomination au prix Booker Prize en 1984 pour son livre semi-autobiographique "[[Empire of the Sun]]", basé sur son expérience dans un camp de prisonniers japonais durant la Seconde Guerre mondiale.
+Un fait étonnant à son sujet est sa nomination au prix Booker Prize en 1984 pour son livre semi-autobiographique "[[Empire of the Sun]]", basé sur son expérience dans un camp de prisonniers japonais durant la [[Seconde Guerre mondiale]].
 
 [[James Graham Ballard]] est également l'auteur du mot "ballardien", qui est utilisé pour décrire une situation dystopique de déshumanisation technologique, soulignant son impact durable sur la culture et la langue.

@@ -35,7 +35,7 @@ Qui a été récompensée du prix de la meilleure animatrice de talk-show aux [[
 
 ###### Description
 
-[[Anne-Elisabeth Lemoine]] est une journaliste et animatrice française née en [[1970]], connue pour sa carrière dans le monde de la télévision, en particulier en tant que présentatrice de l'émission "C à vous" sur [[France 5]] depuis [[2017]]. 
+[[Anne-Elisabeth Lemoine]] est une journaliste et animatrice française née en [[1970]], connue pour sa carrière dans le monde de la télévision, en particulier en tant que présentatrice de l'émission "[[C à vous]]" sur [[France 5]] depuis [[2017]]. 
 
 Avant cela, elle a acquis de l'expérience en tant que chroniqueuse pour diverses émissions telles que "La Matinale" de [[Canal+]] et "C l'Hebdo". 
 

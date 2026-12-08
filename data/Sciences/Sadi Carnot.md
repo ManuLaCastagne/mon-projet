@@ -38,7 +38,7 @@ Quel physicien a montré que le rendement maximal d'une machine thermique dépen
 
 [[Sadi Carnot]] est né le 1er juin 1796 à [[Paris]], une ville qui fut un épicentre intellectuel majeur de son temps. 
 
-Fils de [[Lazare Carnot]], surnommé "l'organisateur de la victoire" pendant la Révolution française, il a hérité d'une passion pour les sciences et a significativement influencé la thermodynamique moderne grâce à ses travaux sur le cycle thermodynamique, connu sous le nom de cycle de [[Carnot]], décrivant l'efficacité maximale d'une machine à vapeur. 
+Fils de [[Lazare Carnot]], surnommé "l'organisateur de la victoire" pendant la [[Révolution Française|Révolution française]], il a hérité d'une passion pour les sciences et a significativement influencé la thermodynamique moderne grâce à ses travaux sur le cycle thermodynamique, connu sous le nom de cycle de [[Carnot]], décrivant l'efficacité maximale d'une machine à vapeur. 
 
 Un fait surprenant sur [[Sadi Carnot]] est qu'il est décédé à seulement 36 ans, en 1832, mais a laissé un impact durable dans le domaine de la physique, suffisamment pour être parfois surnommé le "précurseur de la thermodynamique". 
 

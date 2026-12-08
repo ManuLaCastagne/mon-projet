@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel droit les Suissesses n'ont-elles obtenu au niveau fédéral qu'en 1971 ?
 
-Quel droit l'ordonnance du 21 avril 1944, signée à Alger par le gouvernement provisoire du général de Gaulle, accorde-t-elle aux Françaises ?
+Quel droit l'ordonnance du 21 avril 1944, signée à [[Alger]] par le gouvernement provisoire du général de Gaulle, accorde-t-elle aux Françaises ?
 
 Quel droit l'article premier d'une convention de l'ONU adoptée en 1952 garantit-il aux citoyennes, à toutes les élections et à égalité avec les hommes ?
 
@@ -38,7 +38,7 @@ Quel droit l'article premier d'une convention de l'ONU adoptée en 1952 garantit
 
 Le droit de vote des femmes, un jalon crucial dans la lutte pour l'égalité des sexes, fut accordé en France en [[1944]], bien plus tard que dans de nombreux autres pays tels que la [[Nouvelle-Zélande]], qui fut la première à l'accorder en [[1893]]. 
 
-Fait étonnant : en [[1979]], [[Simone Veil]] est devenue la première femme élue présidente du Parlement européen, illustrant les premiers impacts, près de 35 ans après ce tournant législatif en France, dans la représentation politique des femmes. 
+Fait étonnant : en [[1979]], [[Simone Veil]] est devenue la [[première femme]] élue présidente du [[Parlement européen]], illustrant les premiers impacts, près de 35 ans après ce tournant législatif en France, dans la représentation politique des femmes. 
 
 En [[Suisse]], bien que généralement perçue comme avant-gardiste sur de nombreux sujets, le droit de vote des femmes à l'échelle fédérale ne fut obtenu qu'en [[1971]], un des derniers en [[Europe]]. 
 

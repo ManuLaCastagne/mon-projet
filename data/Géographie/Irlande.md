@@ -42,7 +42,7 @@ Quel pays, souvent surnommé l'[[île émeraude]], compte deux sites du [[patrim
 
 Quel pays a interdit, le 29 mars 2004, de fumer dans tous les lieux de travail fermés, pubs compris ?
 
-Quel pays européen a vu l'élection de [[Mary Robinson]] comme première femme présidente en 1990, marquant une étape majeure dans l'histoire politique du pays ?
+Quel pays européen a vu l'élection de [[Mary Robinson]] comme [[première femme]] présidente en 1990, marquant une étape majeure dans l'histoire politique du pays ?
 
 ###### Description
 

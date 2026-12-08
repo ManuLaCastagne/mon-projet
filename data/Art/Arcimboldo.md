@@ -35,7 +35,7 @@ Quel peintre milanais rejoint en 1562 la cour des Habsbourg, au service de l'emp
 
 Quel peintre du XVIe siècle, auteur de portraits faits de fruits, de légumes ou de fleurs, a été redécouvert par les [[surréaliste|surréalistes]] ?
 
-Quel peintre a réalisé la série « Les Quatre Saisons », dont l'« Hiver » de 1563 est conservé au [[Kunsthistorisches Museum]] de [[Vienne]] ?
+Quel peintre a réalisé la série « Les [[Quatre Saisons]] », dont l'« Hiver » de 1563 est conservé au [[Kunsthistorisches Museum]] de [[Vienne]] ?
 
 ###### Description
 
@@ -43,7 +43,7 @@ Quel peintre a réalisé la série « Les Quatre Saisons », dont l'« Hiver » 
 
 Il a débuté sa carrière en tant que concepteur de vitraux pour la cathédrale de [[Milan]] avant de devenir le peintre de cour de l'empereur [[Ferdinand I]] à [[Vienne]] en 1562. 
 
-Un fait étonnant est que la série de tableaux des "Quatre Saisons", réalisée par [[Arcimboldo]], a été offerte à l'empereur [[Maximilien II]] en 1569, symbolisant l'harmonie entre nature et humanité selon la théorie des humeurs.
+Un fait étonnant est que la série de tableaux des "[[Quatre Saisons]]", réalisée par [[Arcimboldo]], a été offerte à l'empereur [[Maximilien II]] en 1569, symbolisant l'harmonie entre nature et humanité selon la théorie des humeurs.
 
 Bien que largement oublié après sa mort en 1593, [[Arcimboldo]] a été redécouvert au XXe siècle et est aujourd'hui considéré comme un précurseur du surréalisme, influençant des artistes comme [[Salvador Dalí]].
 

@@ -26,7 +26,7 @@ culture_g_justification: "Comédie emblématique de Molière, très fréquemment
 
 ###### Questions
 
-Quelle pièce est une comédie-ballet en trois actes représentée en 1673 et la dernière comédie écrite par Molière ? <!-- score: 3 -->
+Quelle pièce est une comédie-ballet en trois actes représentée en 1673 et la dernière comédie écrite par [[Molière]] ? <!-- score: 3 -->
 
 Dans quelle pièce de [[Molière]] représentée pour la première fois en [[1673]], le personnage principal, [[Argan]], simule-t-il la maladie pour attirer l'attention de son entourage ?
 

@@ -43,4 +43,4 @@ Elle est notamment l'auteur du roman à succès "Hygiène de l'assassin", publi�
 
 Un fait étonnant à propos d'Amélie Nothomb est qu'elle a établi un record en participant à chaque édition de la [[Rentrée littéraire]] depuis ses débuts, publiant un nouveau livre chaque année, un exploit rare dans le monde de la littérature.
 
-Par ailleurs, son roman "Stupeur et tremblements", publié en 1999, lui a valu le Grand Prix du roman de l'Académie française, renforçant sa réputation de figure incontournable de la littérature contemporaine.
+Par ailleurs, son roman "[[Stupeur et tremblements]]", publié en 1999, lui a valu le Grand Prix du roman de l'[[Académie française]], renforçant sa réputation de figure incontournable de la littérature contemporaine.

@@ -33,7 +33,7 @@ revue_claude: 2026-12-02
 
 Quelle abbatiale romane, construite entre 1120 et 1140, voit chaque solstice d'été ses vitraux projeter une ligne de points lumineux dans la nef ?
 
-Quelle basilique romane de l'Yonne, étape vers Saint-Jacques-de-Compostelle, est inscrite au patrimoine mondial depuis 1979 ?
+Quelle basilique romane de l'[[Yonne]], étape vers Saint-Jacques-de-Compostelle, est inscrite au patrimoine mondial depuis 1979 ?
 
 Près de quelle basilique bourguignonne Bernard de Clairvaux a-t-il prêché la deuxième croisade en 1146 ?
 

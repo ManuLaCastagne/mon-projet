@@ -36,7 +36,7 @@ Quel artiste, ayant collaboré avec [[Andy Warhol]] dans les années 1980, a vu 
 
 Quel ancien membre du collectif [[SAMO]] à [[New York]], connu pour ses œuvres fusionnant art abstrait et art de rue, est décédé tragiquement en 1988 à l'âge de 27 ans ? <!-- score: 4 -->
 
-Quel peintre et dessinateur talentueux d'origine haïtienne et portoricaine, a été le premier Afro-Américain à s'imposer sur la scène internationale de l'art contemporain dans les années 1980 ?
+Quel peintre et dessinateur talentueux d'origine haïtienne et portoricaine, a été le [[premier Afro-Américain]] à s'imposer sur la scène internationale de l'art contemporain dans les années 1980 ?
 
 ###### Description
 

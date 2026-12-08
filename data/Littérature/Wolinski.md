@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quel dessinateur de [[Charlie Hebdo]], né à Tunis en 1934, est tué dans l'attentat du 7 janvier 2015 ?
+Quel dessinateur de [[Charlie Hebdo]], né à [[Tunis]] en 1934, est tué dans l'attentat du 7 janvier 2015 ?
 
 Quel dessinateur de presse reçoit le [[Grand prix de la ville d'Angoulême]] en 2005 ?
 
@@ -38,7 +38,7 @@ Quel dessinateur fut rédacteur en chef de [[Charlie Mensuel]] ?
 
 ###### Description
 
-[[Georges Wolinski]], né en 1934 à Tunis, était un dessinateur de presse et scénariste français bien connu pour son engagement et son humour satirique, notamment à travers le journal [[Charlie Hebdo]].  
+[[Georges Wolinski]], né en 1934 à [[Tunis]], était un dessinateur de presse et scénariste français bien connu pour son engagement et son humour satirique, notamment à travers le journal [[Charlie Hebdo]].  
 
 Il a également contribué à d'autres publications comme [[Hara-Kiri]] et [[L’Humanité]], et a remporté le Grand Prix de la ville d'Angoulême en 2005.  
 

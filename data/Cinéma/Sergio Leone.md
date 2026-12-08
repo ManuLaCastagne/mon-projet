@@ -40,6 +40,6 @@ Quel metteur en scène a assisté [[Akira Kurosawa]] sur le tournage de [[Les Se
 
 Il a initié ce renouveau avec "[[Pour une poignée de dollars]]" en 1964, un film qui marquait également la première collaboration avec l'acteur [[Clint Eastwood]]. 
 
-En 1968, Leone a réalisé "Il était une fois dans l'Ouest", un chef-d'œuvre du [[western spaghetti]], qui est souvent cité dans les quiz de cinéphiles pour sa bande sonore inoubliable composée par [[Ennio Morricone]]. 
+En 1968, Leone a réalisé "[[Il était une fois dans l'Ouest]]", un chef-d'œuvre du [[western spaghetti]], qui est souvent cité dans les quiz de cinéphiles pour sa bande sonore inoubliable composée par [[Ennio Morricone]]. 
 
 Le dernier film de sa carrière, "[[Il était une fois en Amérique]]" sorti en 1984, témoigne de son talent pour mettre en scène des histoires épiques, mêlant habillement la brutalité et la beauté cinématographique. [[Robert De Niro]] y traverse les époques du cinéma.

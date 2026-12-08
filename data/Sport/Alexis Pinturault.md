@@ -29,9 +29,9 @@ culture_g_justification: "Skieur français de premier plan, utile pour les quest
 
 En 2019, quel skieur alpin français a remporté la coupe du monde de combiné pour la quatrième fois de sa carrière ?
 
-Quel sportif a remporté la médaille d'argent dans le combiné alpin masculin aux Jeux olympiques de [[Pyeongchang]] en [[2018]] ?
+Quel sportif a remporté la médaille d'argent dans le combiné alpin masculin aux [[Jeux Olympiques|Jeux olympiques]] de [[Pyeongchang]] en [[2018]] ?
 
-Quel skieur a été désigné porte-drapeau de la délégation française aux Jeux olympiques d'hiver de [[Pékin]] en [[2022]] ?
+Quel skieur a été désigné porte-drapeau de la délégation française aux [[Jeux olympiques d'hiver]] de [[Pékin]] en [[2022]] ?
 
 ###### Description
 

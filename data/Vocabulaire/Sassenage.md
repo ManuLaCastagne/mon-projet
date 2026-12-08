@@ -21,9 +21,9 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle commune de l'Isère, au nord-ouest de Grenoble, était le siège d'une des quatre baronnies du Dauphiné ?
+Quelle commune de l'[[Isère]], au nord-ouest de Grenoble, était le siège d'une des quatre baronnies du Dauphiné ?
 
-Quelle commune de l'Isère abrite les cuves associées à la légende de la fée Mélusine ?
+Quelle commune de l'[[Isère]] abrite les cuves associées à la légende de la fée Mélusine ?
 
 ###### Description
 

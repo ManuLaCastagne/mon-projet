@@ -37,7 +37,7 @@ Quel mont est le site de la [[Grotte de l'Ascension]], où, selon la tradition c
 
 Le [[Mont des Oliviers]] est une colline située à l'est de la vieille ville de [[Jérusalem]], une ville d'importance capitale pour le christianisme, le judaïsme et l'islam.
 
-Ce site est mentionné dans la Bible, notamment dans le Nouveau Testament, où [[Jésus]] aurait prié avant sa crucifixion, événement qui aurait eu lieu vers l'an 30 de notre ère.
+Ce site est mentionné dans la Bible, notamment dans le [[Nouveau Testament]], où [[Jésus]] aurait prié avant sa crucifixion, événement qui aurait eu lieu vers l'an 30 de notre ère.
 
 Un fait étonnant peu connu est que le [[Mont des Oliviers]] abrite le plus ancien cimetière juif du monde encore en activité, avec des tombes datant de plus de 3 000 ans, soit environ 1000 avant notre ère.
 

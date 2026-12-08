@@ -38,7 +38,7 @@ Quel service français a émis le 1er janvier 1849 son premier timbre, à l'effi
 
 La naissance de la Poste en France remonte au règne de [[Louis XI]] en [[1464]], lorsqu’il fonde les « relais de poste » pour transporter le courrier royal.
 
-[[La Poste française]] a connu une transformation majeure en [[1791]] lorsque le système fut ouvert au public sous la Révolution française, permettant ainsi à chaque citoyen de communiquer par écrit, une première mondiale pour l’époque.
+[[La Poste française]] a connu une transformation majeure en [[1791]] lorsque le système fut ouvert au public sous la [[Révolution Française|Révolution française]], permettant ainsi à chaque citoyen de communiquer par écrit, une première mondiale pour l’époque.
 
 Un fait étonnant est que l’un des plus anciens bureaux de poste toujours en activité dans le monde se trouve à [[Sanquhar]], en [[Écosse]], ouvert depuis [[1712]] et détient le record du bureau de poste le plus ancien encore en service.
 

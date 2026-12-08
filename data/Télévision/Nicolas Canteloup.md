@@ -25,7 +25,7 @@ culture_g_justification: "Imitateur très connu grâce aux Guignols et à C'est 
 
 ###### Questions
 
-Humoriste français né en 1963, débutant comme moniteur d'[[équitation]] dans un club de vacances, j'entre aux "Les Guignols de l'info" où j'imite notamment Richard Virenque avant de participer à l'émission "Vivement dimanche".
+Humoriste français né en 1963, débutant comme moniteur d'[[équitation]] dans un club de vacances, j'entre aux "Les Guignols de l'info" où j'imite notamment [[Richard Virenque]] avant de participer à l'émission "Vivement dimanche".
 
 Qui a incarné un président de la République fictif dans la série télévisée "[[L'Empereur]]" en [[2016]] sur [[M6]] ?
 

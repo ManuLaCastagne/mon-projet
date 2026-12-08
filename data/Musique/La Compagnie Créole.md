@@ -31,7 +31,7 @@ culture_g_justification: "Groupe très identifiable par ses tubes festifs et les
 
 Quel groupe musical, formé en 1982, est connu pour ses tubes festifs tels que "Ça fait rire les oiseaux" et "Le bal masqué", et véhicule une ambiance joviale et colorée inspirée des [[Antilles]] ?
 
-Quel groupe a sorti l'album "Vive le Douanier Rousseau !" en 1983, réputé pour son succès commercial et pour avoir renforcé la popularité de la [[musique zouk]] en France ?
+Quel groupe a sorti l'album "Vive le [[Douanier Rousseau]] !" en 1983, réputé pour son succès commercial et pour avoir renforcé la popularité de la [[musique zouk]] en France ?
 
 Quel groupe français est devenu célèbre grâce à sa performance lors d'événements emblématiques tels que le [[carnaval de Paris]] et a marqué les esprits lors des célébrations du [[Bicentenaire de la Révolution française]] en 1989 ?
 

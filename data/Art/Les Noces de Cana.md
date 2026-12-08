@@ -45,7 +45,7 @@ Quelle immense toile de [[Véronèse]] (1562-1563), peinte pour le réfectoire d
 
 [[Les Noces de Cana]], chef-d'œuvre réalisé par [[Paolo Veronese]] en 1563, est une gigantesque peinture de 6,77 mètres sur 9,94 mètres, occupant pratiquement tout un mur au [[Louvre]]. 
 
-Ce tableau représente le célèbre banquet des Noces de Cana où [[Jésus]] a accompli le miracle de transformer l'eau en vin, une scène hébergée dans le réfectoire du monastère de San Giorgio Maggiore à [[Venise]] jusqu'en 1797.
+Ce tableau représente le célèbre banquet des [[Noces de Cana]] où [[Jésus]] a accompli le miracle de transformer l'eau en vin, une scène hébergée dans le réfectoire du monastère de San Giorgio Maggiore à [[Venise]] jusqu'en 1797.
 
 Un fait étonnant peu connu est qu'après avoir été capturé par les troupes de [[Napoléon Bonaparte]] en 1797, le tableau a été découpé en plusieurs morceaux pour être transporté à Paris, une opération qui aurait pu le détruire à jamais. 
 

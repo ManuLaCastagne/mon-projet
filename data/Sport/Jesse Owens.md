@@ -25,11 +25,11 @@ culture_g_justification: "Jesse Owens est une figure universelle, au croisement 
 
 ###### Questions
 
-Quel athlète a remporté quatre médailles d'or aux Jeux olympiques de [[Berlin 1936]] ?
+Quel athlète a remporté quatre médailles d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Berlin 1936]] ?
 
 En 1936 à Berlin, quel athlète américain réussit l'exploit de remporter 4 titres olympiques en sprint dans le 100 m ?
 
-Qui est devenu célèbre pour avoir contredit la théorie de la supériorité aryenne de [[Adolf Hitler]] lors des Jeux olympiques de [[Berlin]]?
+Qui est devenu célèbre pour avoir contredit la théorie de la supériorité aryenne de [[Adolf Hitler]] lors des [[Jeux Olympiques|Jeux olympiques]] de [[Berlin]]?
 
 ###### Description
 

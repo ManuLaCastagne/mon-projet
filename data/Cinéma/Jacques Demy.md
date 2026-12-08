@@ -29,7 +29,7 @@ culture_g_justification: "Grand réalisateur français associé à plusieurs cla
 
 ###### Questions
 
-Quel réalisateur français a remporté la Palme d'or au Festival de Cannes en 1964 pour son film "[[Les Parapluies de Cherbourg]]" ? <!-- score: 6 -->
+Quel réalisateur français a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 1964 pour son film "[[Les Parapluies de Cherbourg]]" ? <!-- score: 6 -->
 
 Quel cinéaste a été l'époux de la célèbre réalisatrice [[Agnès Varda]], avec qui il a partagé sa vie de 1958 jusqu'à son décès en 1990 ?
 
@@ -37,10 +37,10 @@ Quel artiste est particulièrement reconnu pour ses comédies musicales colorée
 
 ###### Description
 
-[[Jacques Demy]] était un réalisateur emblématique de la Nouvelle Vague française, né le 5 juin 1931 à [[Pontchâteau]] et ayant réalisé des films reconnus tant pour leur style visuel que pour leur audace narrative.  
+[[Jacques Demy]] était un réalisateur emblématique de la [[Nouvelle Vague]] française, né le 5 juin 1931 à [[Pontchâteau]] et ayant réalisé des films reconnus tant pour leur style visuel que pour leur audace narrative.  
 
 Il a collaboré étroitement avec sa femme, [[Agnès Varda]], également une figure majeure du cinéma, et leurs œuvres sont souvent étudiées pour leur approche unique du réalisme magique.  
 
 Un fait étonnant à propos de [[Jacques Demy]] est qu'il a été l'un des premiers cinéastes français à réaliser un film en utilisant exclusivement le langage des signes, avec le court métrage "L'arbre" en 1964, un exploit qui était très inhabituel à l'époque.  
 
-Sa comédie musicale "Les Parapluies de [[Cherbourg]]", sortie en 1964, a remporté la Palme d'Or au festival de Cannes, marquant l'histoire du cinéma par son intégralité en dialogues chantés.
+Sa comédie musicale "Les Parapluies de [[Cherbourg]]", sortie en 1964, a remporté la [[Palme d'or|Palme d'Or]] au festival de Cannes, marquant l'histoire du cinéma par son intégralité en dialogues chantés.

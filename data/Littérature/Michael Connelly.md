@@ -39,7 +39,7 @@ En 2005, quel auteur de bestseller a reçu le prix [[Gumshoe Award]] pour [[The 
 
 [[Michael Connelly]] est un auteur américain prolifique, principalement connu pour ses romans policiers mettant en scène le détective [[Harry Bosch]]. 
 
-Né en 1956, Connelly a grandi en Floride et a développé une passion pour l'écriture après avoir découvert le travail de [[Raymond Chandler]], une influence majeure dans sa carrière littéraire. 
+Né en 1956, Connelly a grandi en [[Floride]] et a développé une passion pour l'écriture après avoir découvert le travail de [[Raymond Chandler]], une influence majeure dans sa carrière littéraire. 
 
 Fait étonnant, avant de devenir écrivain à plein temps, Michael Connelly a travaillé comme journaliste et a été finaliste pour le [[Prix Pulitzer]] en 1995 pour sa couverture des émeutes de [[Los Angeles]] en 1992. 
 

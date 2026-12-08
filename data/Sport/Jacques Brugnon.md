@@ -27,7 +27,7 @@ culture_g_justification: "Membre des Quatre Mousquetaires, Brugnon est historiqu
 
 ###### Questions
 
-Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux Jeux olympiques de [[Paris]] en [[1924]] ?
+Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ?
 
 Quel joueur français de tennis a remporté le [[tournoi de Wimbledon]] en double masculin quatre fois entre [[1926]] et [[1932]] ?
 
@@ -37,7 +37,7 @@ Quel partenaire de double de [[Henri Cochet]] a contribué à l'essor du tennis 
 
 [[Jacques Brugnon]], né à [[Paris]] en 1895, fut l'un des célèbres "Quatre Mousquetaires" du tennis français, aux côtés de [[Jean Borotra]], [[Henri Cochet]] et [[René Lacoste]].
 
-En 1926, Brugnon remporta son premier tournoi du Grand Chelem en double à Roland-Garros, établissant ainsi sa réputation sur la scène internationale.
+En 1926, Brugnon remporta son premier tournoi du Grand Chelem en double à [[Roland-Garros]], établissant ainsi sa réputation sur la scène internationale.
 
 Fait étonnant, Brugnon est également reconnu pour avoir remporté huit titres du Grand Chelem en double messieurs, une performance remarquable pour l'époque.
 

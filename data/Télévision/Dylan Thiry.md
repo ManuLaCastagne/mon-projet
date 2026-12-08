@@ -27,7 +27,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quel candidat de télé-réalité luxembourgeois, né à [[Arlon]] en 1994, est éliminé de « Koh-Lanta : Cambodge » au bout de trois jours en 2017 ?
+Quel candidat de télé-réalité luxembourgeois, né à [[Arlon]] en 1994, est éliminé de « [[Koh-Lanta]] : Cambodge » au bout de trois jours en 2017 ?
 
 ###### Description
 

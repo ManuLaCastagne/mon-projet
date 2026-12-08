@@ -41,6 +41,6 @@ Qui est devenu lauréat du [[Booker Prize]] en 1980 pour son roman [[Rites de Pa
 
 Ce livre, qui explore la nature humaine à travers l'histoire d'enfants naufragés sur une île déserte, a valu à Golding une renommée internationale et a été adapté plusieurs fois en film. 
 
-Ce qui est moins connu, c'est que Golding a remporté le prix Nobel de littérature en 1983, devenant ainsi l'un des rares écrivains britanniques à recevoir cette distinction prestigieuse au XXe siècle. 
+Ce qui est moins connu, c'est que Golding a remporté le [[Prix Nobel de littérature|prix Nobel de littérature]] en 1983, devenant ainsi l'un des rares écrivains britanniques à recevoir cette distinction prestigieuse au XXe siècle. 
 
 De plus, [[William Golding]] a une connexion surprenante avec la ville de [[Salisbury]], où il a enseigné à l'école Bishop Wordsworth, une expérience qui a fortement influencé ses écrits, y compris les thèmes éducatifs et sociaux de ses œuvres.

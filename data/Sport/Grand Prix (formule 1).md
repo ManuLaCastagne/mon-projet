@@ -34,7 +34,7 @@ Quel type de course automobile est né en 1906 dans la [[Sarthe]], avec l'épreu
 
 Le [[Grand Prix (Formule 1)]] est une compétition automobile prestigieuse qui a vu le jour à [[Le Mans]] en 1906, marquant ainsi le début de ce qui allait devenir un phénomène mondial. 
 
-En 1950, le premier championnat du monde de Formule 1 a été organisé par la [[Fédération Internationale de l'Automobile (FIA)]], et depuis, des pilotes légendaires comme [[Ayrton Senna]] et [[Lewis Hamilton]] ont marqué l'histoire de cette discipline.
+En 1950, le premier championnat du monde de [[Formule 1]] a été organisé par la [[Fédération Internationale de l'Automobile (FIA)]], et depuis, des pilotes légendaires comme [[Ayrton Senna]] et [[Lewis Hamilton]] ont marqué l'histoire de cette discipline.
 
 Fait étonnant, le [[Grand Prix de Monaco]], qui se tient dans les rues de [[Monaco]], est l'un des circuits les plus difficiles et emblématiques, célèbre pour ses virages serrés et son tunnel unique.
 

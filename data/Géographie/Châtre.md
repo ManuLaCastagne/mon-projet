@@ -30,7 +30,7 @@ culture_g_justification: "Petite commune de l’Indre dont les repères historiq
 ![[Carte_Châtre.png]]
 ###### Questions
 
-Quelle commune, située dans le département de l'Indre abrite le [[musée George Sand]] et de la Vallée noire"? <!-- score: 5 -->
+Quelle commune, située dans le département de l'[[Indre]] abrite le [[musée George Sand]] et de la Vallée noire"? <!-- score: 5 -->
 
 Dans quel bourg, connu pour son château du [[XVIIe siècle]] et ses anciennes halles, se tient tous les semestres la [[Foire aux Châvres]] attirant de nombreux visiteurs et exposants ?
 

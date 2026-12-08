@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 Quelle humoriste joue dans [[Les Seigneurs (film, 2012)|Les Seigneurs]] et dans [[Qu'est-ce qu'on a encore fait au Bon Dieu ?]] ?
 
-Quelle humoriste née à Abidjan joue dans le film québécois [[Congorama]] (2006) ?
+Quelle humoriste née à [[Abidjan]] joue dans le film québécois [[Congorama]] (2006) ?
 
 ###### Description
 
@@ -38,7 +38,7 @@ Quelle humoriste née à Abidjan joue dans le film québécois [[Congorama]] (20
 
 Elle débute sur la scène humoristique française dans les années 2000, se distinguant par sa participation régulière à l'émission "[[Jamel Comedy Club]]" en 2006, qui est un tremplin pour de nombreux talents. 
 
-En 2017, [[Claudia Tagbo]] devient la première femme à remporté le prestigieux "Prix du Meilleur One Woman Show" au festival du rire de [[Marrakech]]. 
+En 2017, [[Claudia Tagbo]] devient la [[première femme]] à remporté le prestigieux "Prix du Meilleur One Woman Show" au festival du rire de [[Marrakech]]. 
 
 Elle a également fait des apparitions remarquées dans des séries télévisées telles que "[[Munch]]", où elle incarne le rôle d'une avocate en quête de justice à partir de 2016.
 

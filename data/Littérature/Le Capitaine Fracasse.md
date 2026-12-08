@@ -25,7 +25,7 @@ culture_g_justification: "Roman de cape et d’épée reconnu de Théophile Gaut
 
 ###### Questions
 
-En 1863, quel roman de cape et d'épée de Théophile Gautier raconte les aventures d'une troupe de comédiens ambulants ?
+En 1863, quel roman de cape et d'épée de [[Théophile Gautier]] raconte les aventures d'une troupe de comédiens ambulants ?
 
 Quel roman publié pour la première fois en 1863 est une œuvre majeure de [[Théophile Gautier]] où un noble désargenté devient un acteur itinérant ?
 

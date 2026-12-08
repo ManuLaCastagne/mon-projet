@@ -31,7 +31,7 @@ Quel est le nom de la femme politique [[colombienne]] qui a été enlevée par l
 
 Qui a été candidate à l'élection présidentielle [[colombienne]] en [[2002]], avant son enlèvement le 23 février de la même année ?
 
-Quel est le nom de la politicienne franco-colombienne qui a reçu la Légion d'honneur française en [[2008]] après sa libération par l'[[armée colombienne]] ?
+Quel est le nom de la politicienne franco-colombienne qui a reçu la [[Légion d'honneur]] française en [[2008]] après sa libération par l'[[armée colombienne]] ?
 
 ###### Description
 

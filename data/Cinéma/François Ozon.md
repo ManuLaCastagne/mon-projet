@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-A l'exemple du drame avec "[[Frantz]]", du thriller avec "Swimming pool" et de la comédie avec "[[Potiche]]". Ayant sorti en juillet 2020 "[[Eté 85]]"... <!-- score: 4 -->
+A l'exemple du drame avec "[[Frantz]]", du thriller avec "[[Swimming Pool|Swimming pool]]" et de la comédie avec "[[Potiche]]". Ayant sorti en juillet 2020 "[[Eté 85]]"... <!-- score: 4 -->
 
 Quel réalisateur français adapte [[Rainer Werner Fassbinder]] dans [[Peter von Kant]] (2022) et signe [[Grâce à Dieu]] (2019) ?
 

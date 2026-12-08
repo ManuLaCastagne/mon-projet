@@ -30,7 +30,7 @@ revue_claude: 2026-12-04
 
 Quel écrivain anglais du XIXe siècle a vu son roman [[Jude l'Obscur]] susciter un vif scandale par son contenu controversé lors de sa publication en 1895, le poussant à abandonner l'écriture de fiction ?
 
-Quel auteur de Tess d'Urberville, publié en 1891, a d'abord travaillé comme architecte avant de se consacrer pleinement à la littérature ? <!-- score: 4 -->
+Quel auteur de [[Tess d'Urberville]], publié en 1891, a d'abord travaillé comme architecte avant de se consacrer pleinement à la littérature ? <!-- score: 4 -->
 
 Quel écrivain anglais situe la plupart de ses romans dans un Wessex imaginaire ?
 

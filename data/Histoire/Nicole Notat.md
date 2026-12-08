@@ -29,7 +29,7 @@ culture_g_justification: "Dirigeante syndicale importante dans l’histoire soci
 
 ###### Questions
 
-Qui est devenue la première femme à diriger la [[Confédération Française Démocratique du Travail]] ([[CFDT]]) en [[1992]] ? <!-- score: 3 -->
+Qui est devenue la [[première femme]] à diriger la [[Confédération Française Démocratique du Travail]] ([[CFDT]]) en [[1992]] ? <!-- score: 3 -->
 
 Qui a reçu la [[Légion d'honneur]] en [[2014]] pour sa contribution au [[dialogue social en France]] ?  
 
@@ -37,7 +37,7 @@ Qui a fondé [[Vigeo Eiris]], une agence spécialisée dans le [[rating social]]
 
 ###### Description
 
-[[Nicole Notat]] est une figure notable de l'histoire du syndicalisme français, ayant dirigé la [[Confédération française démocratique du travail]] ([[CFDT]]) de 1992 à 2002. Elle est devenue la première femme à prendre la tête de cette organisation, ce qui marque un tournant historique pour la représentation féminine dans les syndicats majeurs en France.
+[[Nicole Notat]] est une figure notable de l'histoire du syndicalisme français, ayant dirigé la [[Confédération française démocratique du travail]] ([[CFDT]]) de 1992 à 2002. Elle est devenue la [[première femme]] à prendre la tête de cette organisation, ce qui marque un tournant historique pour la représentation féminine dans les syndicats majeurs en France.
 
 En 1995, lors des grandes grèves contre la réforme des retraites, elle se distingue par son soutien à certaines réformes proposées par le gouvernement [[Juppé]], ce qui suscita des débats houleux au sein du syndicat.
 

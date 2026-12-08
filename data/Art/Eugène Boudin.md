@@ -38,7 +38,7 @@ Quelle figure majeure de l'art, originaire de [[Honfleur]], est connu pour avoir
 
 ###### Description
 
-[[Eugène Boudin]] est un peintre français né en 1824 à Honfleur, célèbre pour ses paysages marins et ses représentations de plages, qui ont grandement influencé le mouvement impressionniste. 
+[[Eugène Boudin]] est un peintre français né en 1824 à [[Honfleur]], célèbre pour ses paysages marins et ses représentations de plages, qui ont grandement influencé le mouvement impressionniste. 
 
 Bien qu'il soit surtout connu pour ses scènes de bord de mer en Normandie, beaucoup ignorent qu'il a exposé aux côtés de [[Claude Monet]] lors de la première exposition des impressionnistes en 1874. 
 

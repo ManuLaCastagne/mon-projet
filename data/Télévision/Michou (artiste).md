@@ -26,7 +26,7 @@ revue_claude: 2026-12-05
 ![Image de Michou]()
 ###### Questions
 
-Quel meneur de revue a ouvert en 1956, à Montmartre, un cabaret de transformistes ?
+Quel meneur de revue a ouvert en 1956, à [[Montmartre]], un cabaret de transformistes ?
 
 Quel roi des nuits de [[Montmartre]], toujours vêtu de bleu et portant des lunettes bleues, est mort en 2020 ?
 
@@ -38,7 +38,7 @@ Il a acquis une renommée internationale grâce à son cabaret transformiste "Ch
 
 Un fait étonnant sur [[Michou (artiste)]] est qu'il a tenu la barre de son cabaret pendant 63 ans, jusqu'à sa disparition en janvier 2020, établissant ainsi un record de longévité dans la gestion d'un établissement de ce type. 
 
-Très apprécié dans le milieu artistique, [[Michou (artiste)]] a contribué à la popularisation du transformisme en France, et il a été décoré de la Légion d'honneur en 2005 par le ministre de la Culture de l'époque, [[Renaud Donnedieu de Vabres]].
+Très apprécié dans le milieu artistique, [[Michou (artiste)]] a contribué à la popularisation du transformisme en France, et il a été décoré de la [[Légion d'honneur]] en 2005 par le ministre de la Culture de l'époque, [[Renaud Donnedieu de Vabres]].
 
 ###### Archives questions
 

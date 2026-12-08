@@ -28,7 +28,7 @@ revue_claude: 2026-12-05
 
 Quel tableau de [[Nicolas Poussin]] montre des pâtres déchiffrant l'inscription « Et in Arcadia ego » sur un tombeau ?
 
-Quelle peinture pastorale de Nicolas Poussin, conservée au Louvre, existe en deux versions ?
+Quelle peinture pastorale de [[Nicolas Poussin]], conservée au Louvre, existe en deux versions ?
 
 ###### Description
 

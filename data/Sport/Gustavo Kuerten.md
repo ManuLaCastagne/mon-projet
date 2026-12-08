@@ -27,7 +27,7 @@ culture_g_justification: "Grande figure du tennis, fréquemment associée à Rol
 
 Quel joueur de tennis brésilien a remporté pour la première fois le tournoi de [[Roland-Garros]] en [[1997]], marquant le début de sa renommée internationale ?
 
-Quel joueur de tennis est célèbre pour avoir dessiné un cœur sur la terre battue avec sa raquette après sa victoire à Roland-Garros en [[2001]] ?
+Quel joueur de tennis est célèbre pour avoir dessiné un cœur sur la terre battue avec sa raquette après sa victoire à [[Roland-Garros]] en [[2001]] ?
 
 Qui est devenu le numéro un mondial du tennis masculin pour la première fois le [[4 décembre 2000]], une réalisation unique pour un joueur brésilien dans l’histoire du tennis ?
 

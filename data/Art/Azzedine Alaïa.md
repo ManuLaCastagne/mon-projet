@@ -38,7 +38,7 @@ Quel créateur de mode a refusé de suivre les calendriers officiels de la mode 
 
 ###### Description
 
-[[Azzedine Alaïa]], né en 1940 à Tunis, était un couturier franco-tunisien dont les créations ont révolutionné l'industrie de la mode. 
+[[Azzedine Alaïa]], né en 1940 à [[Tunis]], était un couturier franco-tunisien dont les créations ont révolutionné l'industrie de la mode. 
 
 Après avoir étudié la sculpture à l'École des Beaux-Arts de Tunis, [[Alaïa]] a déménagé à Paris en 1957, où il a travaillé pour des maisons prestigieuses telles que [[Christian Dior]] et [[Guy Laroche]] avant d'ouvrir son propre atelier.
 

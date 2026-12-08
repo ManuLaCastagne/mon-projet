@@ -21,4 +21,4 @@ Quel adjectif est relatif à Jargeau, une commune française située dans le dé
 
 ###### Description
 
-Relatif à Jargeau, commune française située dans le département du Loiret.
+Relatif à Jargeau, commune française située dans le département du [[Loiret]].

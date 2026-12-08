@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel personnage de l'État, en la personne d'Alain Poher, a assuré l'intérim de la présidence de la République en 1969 puis en 1974 ?
+Quel personnage de l'État, en la personne d'[[Alain Poher]], a assuré l'intérim de la présidence de la République en 1969 puis en 1974 ?
 
 Qui exerce provisoirement les fonctions du chef de l'État en cas de vacance de la présidence de la République, selon la Constitution de 1958 ?
 

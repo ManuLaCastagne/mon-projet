@@ -35,8 +35,8 @@ Quel homme politique a été emprisonné à [[Feldafing]] en [[Allemagne]] penda
 
 ###### Description
 
-[[Édouard Daladier]], né en [[1884]] et mort en [[1970]], était un homme politique français ayant joué un rôle majeur durant la Troisième République. Il est surtout connu pour avoir été le signataire des Accords de Munich en [[1938]], un acte controversé visant à apaiser [[Adolf Hitler]] en lui cédant les Sudètes, partie de la [[Tchécoslovaquie]].
+[[Édouard Daladier]], né en [[1884]] et mort en [[1970]], était un homme politique français ayant joué un rôle majeur durant la [[Troisième République]]. Il est surtout connu pour avoir été le signataire des Accords de Munich en [[1938]], un acte controversé visant à apaiser [[Adolf Hitler]] en lui cédant les Sudètes, partie de la [[Tchécoslovaquie]].
 
 Un fait étonnant à son propos est que, malgré son association avec les Accords de Munich, Daladier, surnommé "le Taureau du Vaucluse" en raison de son caractère déterminé, avait prédit que cet acte ne garantirait pas la paix face à [[l’Allemagne nazie]]. 
 
-En [[1939]], c'est sous son gouvernement que la France a déclaré la guerre à l'Allemagne, marquant ainsi l'entrée du pays dans la Seconde Guerre mondiale.
+En [[1939]], c'est sous son gouvernement que la France a déclaré la guerre à l'Allemagne, marquant ainsi l'entrée du pays dans la [[Seconde Guerre mondiale]].

@@ -38,6 +38,6 @@ Dans la mythologie, quel amant de [[Nana]] a été transformé en pin après avo
 
 Il était l'amant de [[Cybele]], la déesse mère, et son culte s'est étendu jusqu'à Rome aux alentours du IIe siècle av. J.-C., où il est célébré lors des festivités du [[Megalesia]] chaque mois d'avril. 
 
-Un aspect peu connu de [[Attis]] est qu'il est souvent représenté avec un bonnet phrygien, symbole qui sera plus tard adopté par les révolutionnaires lors de la Révolution française en 1789. 
+Un aspect peu connu de [[Attis]] est qu'il est souvent représenté avec un bonnet phrygien, symbole qui sera plus tard adopté par les révolutionnaires lors de la [[Révolution Française|Révolution française]] en 1789. 
 
 Selon la légende, pour montrer sa dévotion à [[Cybele]], [[Attis]] se serait castré sous un pin, et cet arbre est devenu un symbole sacré dans son culte et ses célébrations.

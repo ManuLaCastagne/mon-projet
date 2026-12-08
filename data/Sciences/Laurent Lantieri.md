@@ -39,6 +39,6 @@ Qui est renommé pour ses contributions à la chirurgie reconstructrice à l'[[H
 
 En [[2010]], il a marqué l'histoire de la médecine en réalisant la première greffe totale de visage au monde, y compris les paupières et les canaux lacrymaux, une prouesse peu connue. 
 
-Il est professeur de chirurgie plastique à l'hôpital [[Georges-Pompidou]] à [[Paris]] et a été décoré de la Légion d'honneur pour ses contributions exceptionnelles à la médecine. 
+Il est professeur de chirurgie plastique à l'hôpital [[Georges-Pompidou]] à [[Paris]] et a été décoré de la [[Légion d'honneur]] pour ses contributions exceptionnelles à la médecine. 
 
 Un autre fait étonnant est qu'il a participé à plus de 130 interventions de greffes et de reconstruction faciale, consolidant sa réputation internationale dans ce domaine.

@@ -31,7 +31,7 @@ revue_claude: 2026-12-06
 
 Quel film réalisé par [[Ang Lee]] en 2012 a été récompensé par quatre Oscars, dont celui du meilleur réalisateur ?  
 
-En 2012, quel film d'Ang Lee raconte les aventures d'un jeune indien unique rescapé d'un naufrage ?
+En 2012, quel film d'[[Ang Lee]] raconte les aventures d'un jeune indien unique rescapé d'un naufrage ?
 
 Dans quel film un adolescent nommé [[Pi Patel]] et un tigre du Bengale appelé [[Richard Parker]] survivent-ils ensemble sur un bateau de sauvetage en plein milieu de l'[[Océan Pacifique]] ?  
 

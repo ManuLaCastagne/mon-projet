@@ -37,7 +37,7 @@ Quel champion de saut à la perche a été le premier à franchir la barre des 5
 
 [[Pierre Quinon]] est né à [[Lyon]] le 20 février 1962 et est devenu une figure emblématique de l'athlétisme français.
 
-Il a remporté la médaille d'or en saut à la perche aux Jeux olympiques de [[Los Angeles]] en 1984, réalisant un saut de 5,75 mètres.
+Il a remporté la médaille d'or en saut à la perche aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]] en 1984, réalisant un saut de 5,75 mètres.
 
 Fait étonnant, le 28 août 1983, [[Pierre Quinon]] a établi un nouveau record du monde en passant la barre des 5,82 mètres à [[Cologne]], devenant ainsi le premier Français à détenir ce record.
 

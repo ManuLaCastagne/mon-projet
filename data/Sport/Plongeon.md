@@ -37,6 +37,6 @@ Quel sport requiert une discipline spécifique pratiquée depuis des plateformes
 
 Le [[Plongeon]] est un sport aquatique qui consiste à sauter dans l'eau à partir d'une plateforme ou d'un tremplin, en réalisant des figures acrobatiques. Historiquement, ce sport a débuté au XIXe siècle à [[Stockholm]], une des premières villes à accueillir des compétitions organisées de plongeon. 
 
-Un fait peu connu est que, lors des Jeux Olympiques de [[Los Angeles]] en 1984, [[Greg Louganis]] a marqué l'histoire en réalisant un score parfait en finale, une performance rarissime dans ce sport. 
+Un fait peu connu est que, lors des [[Jeux Olympiques]] de [[Los Angeles]] en 1984, [[Greg Louganis]] a marqué l'histoire en réalisant un score parfait en finale, une performance rarissime dans ce sport. 
 
 Un autre record marquant date de 2009, lorsque le plongeon le plus haut jamais enregistré a été réalisé à 58,8 mètres par le cascadeur suisse [[Oliver Favre]] à [[Lausanne]].

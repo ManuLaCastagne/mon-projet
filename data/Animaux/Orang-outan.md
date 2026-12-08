@@ -24,7 +24,7 @@ culture_g_justification: "Grand singe asiatique très important en zoologie et e
 
 Quel animal [[primate]] a été observé en 2008 utilisant des outils tels que des feuilles pour produire un sifflement afin de repousser les prédateurs en [[Indonésie]] ?
 
-Quel grand singe à la fourrure rousse dont le nom signifie [[homme des bois]] en [[malais]], vit dans les forêts de Sumatra et de Bornéo ?
+Quel grand singe à la fourrure rousse dont le nom signifie [[homme des bois]] en [[malais]], vit dans les forêts de [[Sumatra]] et de Bornéo ?
 
 ###### Description
 

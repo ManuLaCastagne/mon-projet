@@ -43,7 +43,7 @@ Quelle femme [[Jacques-Louis David]] peint-il en 1800, allongée sur une méridi
 
 Connue pour sa beauté éblouissante et ses salons littéraires, elle a rassemblé autour d'elle des esprits brillants de l'époque, tels que [[Châteaubriand]] et [[Benjamin Constant]].
 
-Fait peu connu, elle a été l'une des rares femmes à recevoir une proposition de mariage de Napoléon Bonaparte, qu'elle a poliment refusée, un événement qui témoigne de son influence exceptionnelle dans les cercles mondains.
+Fait peu connu, elle a été l'une des rares femmes à recevoir une proposition de mariage de [[Napoléon Bonaparte]], qu'elle a poliment refusée, un événement qui témoigne de son influence exceptionnelle dans les cercles mondains.
 
 Elle a passé ses dernières années au sein de l'[[Abbaye-aux-Bois]] à Paris, où elle est décédée en 1849, continuant d'inspirer des générations avec son charme et son esprit.
 

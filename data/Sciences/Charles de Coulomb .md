@@ -27,7 +27,7 @@ culture_g_justification: "Coulomb est un classique de physique grâce à son uni
 
 ###### Questions
 
-Quel physicien français a donné son nom à l'unité de mesure de la charge électrique, établi en [[SI]] en [[1881]] ?
+Quel physicien français a donné son nom à l'[[Unité de mesure|unité de mesure]] de la charge électrique, établi en [[SI]] en [[1881]] ?
 
 Quel scientifique a formulé la loi qui décrit la force entre deux charges électriques, fondée sur ses travaux de [[1785]] sur l'électricité et le magnétisme ?
 

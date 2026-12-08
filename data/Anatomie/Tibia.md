@@ -7,5 +7,5 @@ culture_g_justification: "Os majeur de la jambe, connu et régulièrement exploi
 ---
 ###### Questions
 
-Quel os de la jambe, tirant son nom du latin signifiant [[flûte]], est situé...
+Quel [[os]] de la jambe, tirant son nom du latin signifiant [[flûte]], est situé...
 

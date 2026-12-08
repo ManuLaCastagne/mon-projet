@@ -38,7 +38,7 @@ Quel quartier de [[Fort-de-France]], né autour d'un dépôt pétrolier, donne s
 
 ###### Description
 
-[[Texaco]], roman emblématique de [[Patrick Chamoiseau]], a été publié en 1992 et a remporté le prestigieux Prix Goncourt la même année, marquant ainsi un tournant dans la littérature antillaise. 
+[[Texaco]], roman emblématique de [[Patrick Chamoiseau]], a été publié en 1992 et a remporté le prestigieux [[Prix Goncourt]] la même année, marquant ainsi un tournant dans la littérature antillaise. 
 
 L'intrigue, centrée sur l'histoire de [[Marie-Sophie Laborieux]], explore les luttes et les espoirs des habitants de [[Fort-de-France]] à travers le XXe siècle, notamment en se focalisant sur le quartier éponyme nommé d'après une station-service de la célèbre compagnie pétrolière. 
 

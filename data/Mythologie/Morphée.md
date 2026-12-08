@@ -27,7 +27,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel fils d'[[Hypnos]] prend, dans les « Métamorphoses » d'Ovide, la forme de Céyx pour annoncer sa mort à Alcyone ?
+Quel fils d'[[Hypnos]] prend, dans les « Métamorphoses » d'[[Ovide]], la forme de Céyx pour annoncer sa mort à Alcyone ?
 
 Quelle divinité grecque des rêves a donné l'expression « être dans les bras de » quelqu'un pour dire dormir ?
 

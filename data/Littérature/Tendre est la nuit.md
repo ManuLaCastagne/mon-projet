@@ -26,7 +26,7 @@ culture_g_justification: "Roman important de Fitzgerald, permettant des question
 
 ###### Questions
 
-Quel roman sur la Côte d'Azur dans un univers huppé raconte la rencontre de Rosemary Hoyt, une jeune et belle actrice, avec les Diver, un couple formé par un psychologue et une riche héritière dépressive ?
+Quel roman sur la [[Côte d'Azur]] dans un univers huppé raconte la rencontre de Rosemary Hoyt, une jeune et belle actrice, avec les Diver, un couple formé par un psychologue et une riche héritière dépressive ?
 
 Dans quel roman de [[Francis Scott Fitzgerald]], publié pour la première fois en 1934, le personnage de [[Dick Diver]] lutte avec sa carrière de psychiatre inspirée par [[Carl Gustav Jung]] ?
 

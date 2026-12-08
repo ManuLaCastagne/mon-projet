@@ -35,7 +35,7 @@ Quel as de l'aviation capturé par les [[Japonais]] en [[1944]] est devenu cél�
 
 ###### Description
 
-[[Gregory Boyington]], surnommé "Pappy", est un célèbre pilote américain de la Seconde Guerre mondiale, né en 1912 et connu pour avoir dirigé l'escadron de chasse des [[Black Sheep]].
+[[Gregory Boyington]], surnommé "Pappy", est un célèbre pilote américain de la [[Seconde Guerre mondiale]], né en 1912 et connu pour avoir dirigé l'escadron de chasse des [[Black Sheep]].
 
 Il a servi dans le [[Corps des Marines des États-Unis]] et est crédité de 26 victoires aériennes alors qu'il opérait dans le Pacifique entre 1943 et 1944.
 

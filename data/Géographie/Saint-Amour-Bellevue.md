@@ -39,7 +39,7 @@ Quelle commune de [[Saône-et-Loire]] produit le seul cru du [[Beaujolais]] situ
 
 [[Saint-Amour-Bellevue]] est un charmant village situé en [[Bourgogne-Franche-Comté]], plus précisément dans le département de [[Saône-et-Loire]]. 
 
-Bien qu'il ne compte qu'environ 500 habitants, [[Saint-Amour-Bellevue]] est célèbre pour son vignoble produisant l'un des dix crus du Beaujolais, appelé simplement "Saint-Amour", qui attire les œnophiles du monde entier notamment en février, période idéale pour son dégustation. 
+Bien qu'il ne compte qu'environ 500 habitants, [[Saint-Amour-Bellevue]] est célèbre pour son vignoble produisant l'un des dix crus du [[Beaujolais]], appelé simplement "Saint-Amour", qui attire les œnophiles du monde entier notamment en février, période idéale pour son dégustation. 
 
 Dans les alentours, on trouve le pittoresque [[Mont de Brouilly]], offrant des vues panoramiques sur les collines environnantes qui sont parfaites pour les randonnées. 
 

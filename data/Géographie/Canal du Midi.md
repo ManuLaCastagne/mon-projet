@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Canal du Midi.png]]
 ###### Questions
 
-Quel canal Louis XIV autorise-t-il par un édit royal d'octobre 1666 ?
+Quel canal [[Louis XIV]] autorise-t-il par un édit royal d'octobre 1666 ?
 
 Quel canal, ouvert à la navigation le 15 mai 1681, passe sous la colline par la voûte de Malpas, près de Béziers ?
 

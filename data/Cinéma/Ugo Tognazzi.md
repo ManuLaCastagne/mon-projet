@@ -29,7 +29,7 @@ culture_g_justification: "Acteur majeur de la commedia all’italiana, il est r�
 
 En 1978, quel acteur italien incarne Renato dans la comédie "La Cage aux folles"?
 
-Quel acteur italien, célèbre pour son rôle dans le film "[[La Grande Bouffe]]" de 1973, a remporté le prix d'interprétation masculine au Festival de Cannes de 1981 ? 
+Quel acteur italien, célèbre pour son rôle dans le film "[[La Grande Bouffe]]" de 1973, a remporté le prix d'interprétation masculine au [[Festival de Cannes]] de 1981 ? 
 
 Quel réalisateur a co-créé le mouvement cinématographique [[Commedia all'italiana]] avec [[Mario Monicelli]] et [[Dino Risi]] ? <!-- score: 4 -->
 

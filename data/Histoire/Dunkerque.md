@@ -41,6 +41,6 @@ Près de 338 000 soldats alliés ont été évacués des plages de [[Dunkerque]]
 
 Un fait peu connu est que l'opération Dynamo a permis l'évacuation d'environ 700 navires de différentes tailles, constituant ainsi l'une des plus grandes opérations d'évacuation de l'histoire militaire. 
 
-Lors de la même journée du 25 juin 1658, quelle ville portuaire du nord de la France, patrie de Jean Bart, fut espagnole le matin, française le midi et anglaise le soir parce que ce jour-là, Henri de La Tour d'Auvergne, [[vicomte de Turenne]], a pris la ville aux Espagnols durant la [[Bataille des Dunes]]. Le soir même, [[Louis XIV]] a remis la ville à [[Oliver Cromwell]], provisoirement son allié. Donc la ville a été espagnole le matin, française le midi et anglaise le soir.
+Lors de la même journée du 25 juin 1658, quelle ville portuaire du nord de la France, patrie de [[Jean Bart]], fut espagnole le matin, française le midi et anglaise le soir parce que ce jour-là, Henri de La Tour d'Auvergne, [[vicomte de Turenne]], a pris la ville aux Espagnols durant la [[Bataille des Dunes]]. Le soir même, [[Louis XIV]] a remis la ville à [[Oliver Cromwell]], provisoirement son allié. Donc la ville a été espagnole le matin, française le midi et anglaise le soir.
 
 Aujourd'hui, [[Dunkerque]] est aussi reconnue pour son port, étant le troisième plus grand de France après ceux de [[Marseille]] et [[Le Havre]], soulignant son importance économique contemporaine.

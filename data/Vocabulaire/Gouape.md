@@ -30,7 +30,7 @@ Comment appelle-t-on une personne considérée comme un vaurien ou un voyou de b
 
 Le terme "une gouape" est utilisé pour désigner un individu menant une vie désordonnée ou de conduite douteuse, souvent associé à la délinquance ou à la bohème urbaine. 
 
-Historiquement, ce mot a été popularisé au XXe siècle par l'écrivain [[Louis-Ferdinand Céline]], connu pour ses portraits réalistes et sans concessions des marges de la société à travers des œuvres comme "Voyage au bout de la nuit". 
+Historiquement, ce mot a été popularisé au XXe siècle par l'écrivain [[Louis-Ferdinand Céline]], connu pour ses portraits réalistes et sans concessions des marges de la société à travers des œuvres comme "[[Voyage au bout de la nuit]]". 
 
 Dans le domaine de la chanson française, le chanteur [[Renaud]] a également contribué à ancrer ce terme dans la culture populaire avec ses paroles riches en argot et ses personnages de malfrats au grand cœur. 
 

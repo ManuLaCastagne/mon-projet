@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quelle chanteuse de jazz fut, lors de la première cérémonie des [[Grammy Awards]] en 1959, la première femme afro-américaine récompensée ?
+Quelle chanteuse de jazz fut, lors de la première cérémonie des [[Grammy Awards]] en 1959, la [[première femme]] afro-américaine récompensée ?
 
 Quelle chanteuse inaugura en 1956 sa série des « Songbooks » avec un double album consacré à [[Cole Porter]] ?
 
@@ -42,7 +42,7 @@ Quelle chanteuse fut révélée par l'orchestre de [[Chick Webb]], avec lequel e
 
 Longtemps surnommée la "First Lady of Song", Ella est devenue célèbre pour sa voix inégalée et sa capacité impressionnante à improviser, notamment grâce à sa maîtrise du scat, une technique de chant jazz. 
 
-En 1958, elle est devenue la première femme afro-américaine à remporter un [[Grammy Award]], et elle a finalement raflé au cours de sa carrière pas moins de 13 Grammy Awards, un exploit exceptionnel pour l'époque. 
+En 1958, elle est devenue la [[première femme]] afro-américaine à remporter un [[Grammy Award]], et elle a finalement raflé au cours de sa carrière pas moins de 13 Grammy Awards, un exploit exceptionnel pour l'époque. 
 
 Fait étonnant : en 1960, son album "[[Ella in Berlin: Mack the Knife]]" a remporté le Grammy du meilleur album vocal féminin, bien qu'elle ait oublié les paroles d'une chanson lors de l'enregistrement en direct ; elle a improvisé avec brio, un moment devenu légendaire dans l'histoire de la musique.
 

@@ -34,7 +34,7 @@ Quelle actrice suisse a incarné [[Honey Ryder]] dans « [[James Bond 007 contre
 
 Quelle actrice sort de la mer en bikini blanc, un couteau à la ceinture, dans une scène de 1962 face à [[Sean Connery]] ?
 
-Quelle actrice, déjà James Bond girl en 1962, incarne Vesper Lynd dans la parodie « [[Casino Royale (film, 1967)|Casino Royale]] » de 1967 ?
+Quelle actrice, déjà [[James Bond]] girl en 1962, incarne Vesper Lynd dans la parodie « [[Casino Royale (film, 1967)|Casino Royale]] » de 1967 ?
 
 Quelle actrice affronte [[Marcello Mastroianni]] dans « [[La Dixième Victime]] » (1965) d'[[Elio Petri]], où les chasses à l'homme sont légalisées ?
 

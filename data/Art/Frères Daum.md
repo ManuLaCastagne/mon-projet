@@ -34,7 +34,7 @@ Quel duo de maîtres verriers français est célèbre pour avoir influencé le m
 
 Quel nom est associé à la création de vitreries iconiques lors de l'[[Exposition Universelle]] de 1900 à Paris, où l'on pouvait admirer des œuvres en verre coloré et acidulé ?
 
-Quels artistes sont connus pour avoir perfectionné le procédé du verre multicouche gravé à Nancy dans les années 1880 et 1890, contribuant ainsi à la réputation mondiale de cette ville ?
+Quels artistes sont connus pour avoir perfectionné le procédé du verre multicouche gravé à [[Nancy]] dans les années 1880 et 1890, contribuant ainsi à la réputation mondiale de cette ville ?
 
 ###### Description
 

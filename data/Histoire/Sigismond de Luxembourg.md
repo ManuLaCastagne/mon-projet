@@ -37,7 +37,7 @@ Quel roi de [[Hongrie]] a été capturé et emprisonné par les Hussites lors de
 
 [[Sigismond de Luxembourg]], né en 1368, fut l'un des souverains européens les plus influents de la fin du Moyen Âge, accédant au titre d'empereur romain germanique en 1433. 
 
-Son règne fut marqué par son rôle déterminant dans la fin du Grand Schisme d'Occident avec le Concile de Constance (1414-1418), qui permit de rétablir l'unité de l'église catholique après plusieurs décennies de crise. 
+Son règne fut marqué par son rôle déterminant dans la fin du Grand Schisme d'Occident avec le Concile de [[Constance]] (1414-1418), qui permit de rétablir l'unité de l'église catholique après plusieurs décennies de crise. 
 
 Fait étonnant et peu connu, [[Sigismond]] est la seule personne à avoir été simultanément roi de Hongrie, de Croatie, et de Bohême, unifiant ainsi une vaste région d'Europe centrale sous son contrôle. 
 

@@ -34,7 +34,7 @@ Quelle ville de la Loire a longtemps été surnommée la ville « de l'arme, du 
 
 ###### Description
 
-[[Sainte-Etienne]], située dans la région Auvergne-Rhône-Alpes, a joué un rôle majeur dans la Révolution industrielle française grâce à son développement précoce de l'industrie textile et surtout métallurgique au XIXe siècle. 
+[[Sainte-Etienne]], située dans la région Auvergne-Rhône-Alpes, a joué un rôle majeur dans la [[Révolution industrielle]] française grâce à son développement précoce de l'industrie textile et surtout métallurgique au XIXe siècle. 
 
 En 1820, la création de la première ligne de chemin de fer continentale qui reliait [[Saint-Étienne]] à [[Andrézieux-Bouthéon]] a marqué un tournant pour le transport et l'économie de la ville. 
 

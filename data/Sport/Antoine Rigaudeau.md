@@ -24,7 +24,7 @@ culture_g_justification: "Grand basketteur français des années 1990-2000, surt
 ![[Pasted image 20250503191055.png]]
 ###### Questions
 
-Quel basketteur, champion d'Europe avec le club de Vertus Bologne en 1998, a été surnommé le Roi par les Italiens ?
+Quel basketteur, champion d'Europe avec le club de Vertus [[Bologne]] en 1998, a été surnommé le Roi par les Italiens ?
 
 Quel joueur de basket-ball français fut surnommé le "Roi" et a contribué significativement à l'obtention de la médaille d'argent par l'équipe de [[France]] aux [[Jeux Olympiques]] de [[Sydney 2000]] ?
 

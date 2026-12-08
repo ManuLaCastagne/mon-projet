@@ -37,7 +37,7 @@ Quel athlète a été sacré champion du monde de décathlon à [[Londres]] en [
 
 [[Kevin Mayer]] est un athlète français spécialisé dans le décathlon, né le 10 février 1992 à [[Argenteuil]]. 
 
-Il a remporté la médaille d'argent aux Jeux olympiques de [[Rio de Janeiro]] en 2016. 
+Il a remporté la médaille d'argent aux [[Jeux Olympiques|Jeux olympiques]] de [[Rio de Janeiro]] en 2016. 
 
 Fait étonnant, il détient le record du monde du décathlon avec un total de 9126 points, réalisé en septembre 2018 à [[Talence]]. 
 

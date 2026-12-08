@@ -30,7 +30,7 @@ Quel pays d'Asie centrale, totalement enclavé, est bordé par le Kazakhstan, la
 
 Quel pays partage la vallée du Fergana avec l'Ouzbékistan et le Tadjikistan, et y possède la ville d'Och ?
 
-Quel pays d'Asie centrale a pour capitale Bichkek ?
+Quel pays d'Asie centrale a pour capitale [[Bichkek]] ?
 
 ###### Description
 

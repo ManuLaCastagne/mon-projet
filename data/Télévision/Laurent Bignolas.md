@@ -40,7 +40,7 @@ Quel journaliste remplace [[Audrey Pulvar]] à la présentation du 19/20 de Fran
 
 Il a commencé sa carrière en tant que correspondant régional pour [[France 3]] en 1982, avant de devenir l'un des visages emblématiques de l'émission « [[Faut pas rêver]] » qu'il a co-animée à partir de 1999. 
 
-Fait étonnant : [[Laurent Bignolas]] a été nominé au festival de la télévision de Monte-Carlo pour le prix de la meilleure émission d'actualité en 2003, un exploit rare pour un présentateur français. 
+Fait étonnant : [[Laurent Bignolas]] a été nominé au festival de la télévision de [[Monte-Carlo]] pour le prix de la meilleure émission d'actualité en 2003, un exploit rare pour un présentateur français. 
 
 En 2017, il a pris les rênes de l'émission matinale « [[Télématin]] » sur [[France 2]], succédant à [[William Leymergie]].
 

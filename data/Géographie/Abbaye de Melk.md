@@ -33,7 +33,7 @@ Quelle [[abbaye]] autrichienne, fondée en 1089, est devenue un important centre
 
 Quel site religieux, inscrit au [[patrimoine mondial de l'UNESCO]] en 2000, est réputé pour son architecture [[baroque]] époustouflante et sa collection de manuscrits précieux ?  
 
-De quel monastère bénédictin de Basse-Autriche vient Adso, le narrateur du « Nom de la rose » d'Umberto Eco ?
+De quel monastère bénédictin de Basse-Autriche vient Adso, le narrateur du « Nom de la rose » d'[[Umberto Eco]] ?
 
 ###### Description
 

@@ -37,7 +37,7 @@ Dans quel département se trouve [[Sedan]], où les Allemands percèrent le fron
 
 Quel département a pour préfecture [[Charleville-Mézières]], ville natale d'[[Arthur Rimbaud]] ?
 
-Quel département, créé en 1790 lors de la Révolution française, tient son nom d'une chaîne de montagnes qui s'étend principalement entre la [[Belgique]], le [[Luxembourg]] et la France ? <!-- score: 6 -->
+Quel département, créé en 1790 lors de la [[Révolution Française|Révolution française]], tient son nom d'une chaîne de montagnes qui s'étend principalement entre la [[Belgique]], le [[Luxembourg]] et la France ? <!-- score: 6 -->
 
 ###### Description
 

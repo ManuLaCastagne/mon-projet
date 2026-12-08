@@ -29,7 +29,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle ville a été le lieu d'inhumation traditionnel des rois de France depuis que [[Dagobert I]] y a été enterré en [[639]] ?
+Quelle ville a été le lieu d'inhumation traditionnel des [[Rois de France|rois de France]] depuis que [[Dagobert I]] y a été enterré en [[639]] ?
 
 Quel lieu a été associé à la première église gothique, construite sous la direction de [[l'abbé Suger]] au XIIe siècle, en [[1144]] précisément ?
 
@@ -41,7 +41,7 @@ En 1144, cette basilique devient le premier édifice religieux à utiliser syst�
 
 Un fait étonnant et peu connu est que la nécropole royale de [[Saint-Denis]] abrite la dernière demeure de la plupart des rois et reines de France, comptant jusqu'à 42 rois, 32 reines, et 63 princes et princesses, ce qui en fait le site funéraire royal le plus important en termes de nombre de sépultures en Europe. 
 
-En 1793, lors de la Révolution française, une grande partie des tombes royales sont profanées, et les corps des monarques sont exhumés, un événement peu glorieux mais crucial dans l'histoire tumultueuse de [[Saint-Denis]] et de la France.
+En 1793, lors de la [[Révolution Française|Révolution française]], une grande partie des tombes royales sont profanées, et les corps des monarques sont exhumés, un événement peu glorieux mais crucial dans l'histoire tumultueuse de [[Saint-Denis]] et de la France.
 
 ###### Archives questions
 

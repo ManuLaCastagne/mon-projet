@@ -35,6 +35,6 @@ Quel nom porte l'accord signé en [[1990]], qui a élargi la coopération en mat
 
 ###### Description
 
-Le village de [[Schengen]], situé au Luxembourg, est devenu célèbre pour l'accord signé le 14 juin 1985, qui a marqué le début de la suppression des contrôles aux frontières entre plusieurs pays européens. Il est étonnant de noter que l'accord a été signé à bord d'un bateau, le MS Princesse Marie-Astrid, flottant sur la rivière Moselle, à la frontière entre le Luxembourg, la France et l'Allemagne. 
+Le village de [[Schengen]], situé au Luxembourg, est devenu célèbre pour l'accord signé le 14 juin 1985, qui a marqué le début de la suppression des contrôles aux frontières entre plusieurs pays européens. Il est étonnant de noter que l'accord a été signé à bord d'un bateau, le MS Princesse Marie-Astrid, flottant sur la rivière [[Moselle]], à la frontière entre le Luxembourg, la France et l'Allemagne. 
 
 D'abord mis en œuvre en 1995, l'[[espace Schengen]] est passé de cinq pays signataires initiaux à 26 membres en 2023, formant ainsi l'une des plus grandes zones sans frontières au monde. Le village de [[Schengen]], malgré son importance historique, ne compte que quelques centaines d'habitants, ce qui contraste fortement avec son influence sur la régulation des mouvements transfrontaliers européens.

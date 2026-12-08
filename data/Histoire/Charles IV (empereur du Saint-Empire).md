@@ -28,9 +28,9 @@ revue_claude: 2026-12-06
 
 Quel souverain du XIVe siècle a promulgué la [[Bulle d'or de 1356|Bulle d'or]], qui confie l'élection du roi des Romains à sept princes électeurs ?
 
-Quel souverain a fondé en 1348 à Prague la plus ancienne université d'Europe centrale ?
+Quel souverain a fondé en 1348 à [[Prague]] la plus ancienne université d'Europe centrale ?
 
-Quel roi de Bohême a lancé en 1357 à Prague la construction du pont de pierre qui porte aujourd'hui son prénom ?
+Quel roi de Bohême a lancé en 1357 à [[Prague]] la construction du pont de pierre qui porte aujourd'hui son prénom ?
 
 ###### Description
 

@@ -37,7 +37,7 @@ Quel trio de chanteuses bretonnes a développé une nouvelle technique de [[kan 
 
 Les [[Sœurs Goadec]], originaires de [[Bretagne]], sont un trio emblématique célèbre pour leur interprétation du chant traditionnel breton, particulièrement le "kan ha diskan". 
 
-Un fait étonnant est qu'en 1973, lors du [[Festival Interceltique]] de Lorient, elles ont chanté devant une audience de plus de 10 000 personnes, établissant un record pour un groupe de chant a cappella en langue bretonne. 
+Un fait étonnant est qu'en 1973, lors du [[Festival Interceltique]] de [[Lorient]], elles ont chanté devant une audience de plus de 10 000 personnes, établissant un record pour un groupe de chant a cappella en langue bretonne. 
 
 Malgré leur disparition, l'héritage des [[Sœurs Goadec]] perdure, influençant encore aujourd’hui de nombreux musiciens et chanteurs bretons contemporains.
 

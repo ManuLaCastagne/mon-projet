@@ -32,9 +32,9 @@ revue_claude: 2026-11-25
 
 Quel chanteur australien a mené le groupe post-punk [[The Birthday Party]] avant de former les Bad Seeds ?
 
-Quel chanteur a enregistré en 1995 le duo « Where the Wild Roses Grow » avec [[Kylie Minogue]] ?
+Quel chanteur a enregistré en 1995 le duo « Where the Wild [[Roses]] Grow » avec [[Kylie Minogue]] ?
 
-Quel chanteur a composé avec [[Warren Ellis (musicien)|Warren Ellis]] la musique de « L'Assassinat de Jesse James par le lâche Robert Ford » en 2007 ?
+Quel chanteur a composé avec [[Warren Ellis (musicien)|Warren Ellis]] la musique de « L'Assassinat de [[Jesse James]] par le lâche Robert Ford » en 2007 ?
 
 ###### Description
 

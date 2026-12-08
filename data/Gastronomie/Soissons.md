@@ -5,5 +5,5 @@ culture_g_justification: "Le haricot de Soissons fournit une association locale 
 
 ###### Questions 
 
-A quelle ville de l'Aisne  associe-t-on un gros haricot blanc ?
+A quelle ville de l'[[Aisne]]  associe-t-on un gros haricot blanc ?
 

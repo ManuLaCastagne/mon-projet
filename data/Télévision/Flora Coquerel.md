@@ -28,9 +28,9 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle Miss France 2014, née à [[Mont-Saint-Aignan]], a la double nationalité française et béninoise ?
+Quelle [[Miss France]] 2014, née à [[Mont-Saint-Aignan]], a la double nationalité française et béninoise ?
 
-Quelle Miss France est devenue Miss World France le 14 décembre 2014 ?
+Quelle [[Miss France]] est devenue Miss World France le 14 décembre 2014 ?
 
 ###### Description
 

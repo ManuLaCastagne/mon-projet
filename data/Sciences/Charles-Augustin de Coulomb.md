@@ -35,7 +35,7 @@ Quel scientifique a été nommé intendant des eaux et fontaines de [[France]] e
 
 [[Charles-Augustin de Coulomb]] est né à [[Angoulême]], en 1736, et il est principalement connu pour avoir formulé la loi de Coulomb, qui décrit la force de l'interaction entre deux charges électriques. 
 
-Avant de se consacrer entièrement à la physique, il a d'abord travaillé comme ingénieur militaire et a passé neuf années en Martinique à la construction de forts pour l’armée française. 
+Avant de se consacrer entièrement à la physique, il a d'abord travaillé comme ingénieur militaire et a passé neuf années en [[Martinique]] à la construction de forts pour l’armée française. 
 
 Un fait étonnant est que Coulomb a non seulement laissé son nom à l'unité de charge électrique, mais il a aussi été un pionnier dans l'étude de la tribologie, la science du frottement, dont ses travaux ont jeté les premières bases théoriques en 1785. 
 

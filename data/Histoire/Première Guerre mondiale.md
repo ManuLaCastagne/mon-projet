@@ -30,7 +30,7 @@ Quel événement a entraîné la création de la [[Société des Nations]] en [[
 
 Quel conflit a été le théâtre de la célèbre bataille de [[Verdun]] en [[1916]] ?  
 
-Quel conflit l'assassinat de l'archiduc François-Ferdinand par [[Gavrilo Princip]], à Sarajevo le 28 juin 1914, a-t-il déclenché ?
+Quel conflit l'assassinat de l'archiduc François-Ferdinand par [[Gavrilo Princip]], à [[Sarajevo]] le 28 juin 1914, a-t-il déclenché ?
 
 ###### Description
 

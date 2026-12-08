@@ -37,7 +37,7 @@ En [[2001]], qui a animé l'émission de parodie "La Boucherie" diffusée sur [[
 
 [[Eric Judor]] et [[Ramzy Bedia]], connus sous le nom de scène d'Eric et Ramzy, sont un duo comique français qui a marqué les années 2000 avec leur série télévisée à succès "[[H]]," diffusée pour la première fois en 1998. 
 
-Tous deux se sont illustrés par leur humour décalé et absurde, propulsant leur carrière avec des films comme "La Tour Montparnasse Infernale," sorti en 2001. 
+Tous deux se sont illustrés par leur humour décalé et absurde, propulsant leur carrière avec des films comme "La [[Tour Montparnasse]] Infernale," sorti en 2001. 
 
 En 2000, ils ont été les premiers humoristes à remplir le Zénith de Paris avec un spectacle de one-man-show, réussissant cet exploit alors que ce type de performance était traditionnellement réservée aux concerts de musique. 
 

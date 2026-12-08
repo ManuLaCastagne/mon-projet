@@ -35,8 +35,8 @@ Quel événement, qui s'est déroulé en octobre 1917 selon le calendrier julien
 
 La [[Révolution russe]] de 1917 fut un événement majeur qui bouleversa le cours de l'histoire mondiale, marquant la fin de la dynastie des [[Romanov]] après plus de trois siècles de règne. 
 
-En février 1917, l'[[Empereur Nicolas II]] abdiqua suite à des troubles sociaux et à l'insatisfaction croissante envers la gestion de la Première Guerre mondiale, conduisant à l'instauration d'un gouvernement provisoire. 
+En février 1917, l'[[Empereur Nicolas II]] abdiqua suite à des troubles sociaux et à l'insatisfaction croissante envers la gestion de la [[Première Guerre mondiale]], conduisant à l'instauration d'un gouvernement provisoire. 
 
 Cependant, c'est en octobre 1917 que les [[bolcheviks]], dirigés par [[Vladimir Lénine]], prirent le pouvoir lors de la révolution d'Octobre, créant ainsi la première république socialiste de l'histoire. 
 
-Fait étonnant, peu connu : le plan de l'insurrection bolchevik a été si bien orchestré que la prise du Palais d'Hiver à [[Saint-Pétersbourg]] s'est déroulée presque sans résistance, et ce n'est qu'après coup, lorsqu'aucun soldat de l'Armée rouge n'a été tué lors de cette opération, que beaucoup à travers [[Russie]] réalisèrent la portée de cet événement.
+Fait étonnant, peu connu : le plan de l'insurrection bolchevik a été si bien orchestré que la prise du [[Palais d'Hiver]] à [[Saint-Pétersbourg]] s'est déroulée presque sans résistance, et ce n'est qu'après coup, lorsqu'aucun soldat de l'Armée rouge n'a été tué lors de cette opération, que beaucoup à travers [[Russie]] réalisèrent la portée de cet événement.

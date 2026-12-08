@@ -27,13 +27,13 @@ culture_g_justification: "Orateur majeur de la Révolution française, réguliè
 
 En 1792, lors d'un discours prononcé à la législative, quel révolutionnaire réclame "[[de l'audace, encore de l'audace, toujours de l'audace]]" ?
 
-Quel orateur de la Révolution française, né en [[1759]], a joué un rôle-clé en tant que membre du [[Comité de salut public]] avant d'être exécuté en [[1794]] ?  
+Quel orateur de la [[Révolution Française|Révolution française]], né en [[1759]], a joué un rôle-clé en tant que membre du [[Comité de salut public]] avant d'être exécuté en [[1794]] ?  
 
 Quel révolutionnaire, ayant étudié au [[Collège des Quatre-Nations]], fut une figure centrale dans la chute de la [[monarchie française]] avant d'être guillotiné le 5 avril [[1794]] ?
 
 ###### Description
 
-[[Georges Jacques Danton]] était une figure centrale de la Révolution française, connu pour son rôle dans le renversement de la monarchie en 1792. 
+[[Georges Jacques Danton]] était une figure centrale de la [[Révolution Française|Révolution française]], connu pour son rôle dans le renversement de la monarchie en 1792. 
 
 En tant que membre influent du [[Comité de salut public]], Danton a joué un rôle clé dans l'établissement de la [[Première République française]]. 
 

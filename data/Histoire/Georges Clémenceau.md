@@ -35,7 +35,7 @@ Qui a été deux fois président du Conseil sous la [[Troisième République]], 
 
 ###### Description
 
-[[Georges Clémenceau]], surnommé le "Tigre", a joué un rôle déterminant en tant que Premier ministre de la France pendant la Première Guerre mondiale, notamment entre 1917 et 1920. 
+[[Georges Clémenceau]], surnommé le "Tigre", a joué un rôle déterminant en tant que Premier ministre de la France pendant la [[Première Guerre mondiale]], notamment entre 1917 et 1920. 
 
 Avant de devenir une figure politique majeure, il a été médecin, un parcours peu commun qu'il a commencé en 1865 après avoir obtenu son diplôme de l'École de médecine de [[Paris]]. 
 

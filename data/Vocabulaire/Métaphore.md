@@ -29,7 +29,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle figure de style Victor Hugo emploie-t-il en appelant la lune « cette faucille d'or dans le champ des étoiles » ?
+Quelle figure de style [[Victor Hugo]] emploie-t-il en appelant la lune « cette faucille d'or dans le champ des étoiles » ?
 
 Quelle figure de style fondée sur l'analogie désigne une chose par une autre qui lui ressemble, sans outil de comparaison ?
 

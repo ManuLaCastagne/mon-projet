@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quelle mini-série d'[[Ingmar Bergman]], diffusée en 1973, raconte la désintégration du mariage de Marianne et Johan ?
 
-De quelle œuvre d'[[Ingmar Bergman]] une mini-série de 2021 avec Jessica Chastain et Oscar Isaac est-elle le remake ?
+De quelle œuvre d'[[Ingmar Bergman]] une mini-série de 2021 avec [[Jessica Chastain]] et Oscar Isaac est-elle le remake ?
 
 ###### Description
 

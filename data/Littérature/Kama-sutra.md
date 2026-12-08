@@ -43,4 +43,4 @@ Peu de gens savent que sur les 1250 versets que contient le [[Kama-sutra]], seul
 
 Le manuscrit a été introduit en Occident par [[Richard Francis Burton]] en 1883, qui a traduit le texte depuis le [[sanskrit]] avec une précision surprenante pour son époque. 
 
-En Inde, le [[Kama-sutra]] figure parmi les trois textes essentiels de la littérature sanskrite classique, les deux autres étant l'[[Arthashastra]] sur la politique et le [[Manusmriti]] sur la loi, ce qui en fait un pilier fondamental de la compréhension de la culture indienne antique.
+[[En Inde]], le [[Kama-sutra]] figure parmi les trois textes essentiels de la littérature sanskrite classique, les deux autres étant l'[[Arthashastra]] sur la politique et le [[Manusmriti]] sur la loi, ce qui en fait un pilier fondamental de la compréhension de la culture indienne antique.

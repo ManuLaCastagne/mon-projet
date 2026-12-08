@@ -27,7 +27,7 @@ culture_g_justification: "Artiste britannique singulière, associée à plusieur
 
 Quelle chanteuse britannique a sorti l'album [[Hounds of Love]] en [[1985]], qui a ensuite connu un regain de popularité grâce à la série [[Stranger Things]] ?
 
-Quelle artiste a marqué l'histoire en devenant la première femme à atteindre la première place des charts britanniques dès la sortie de son single "[[Wuthering Heights]]" en [[1978]] ?
+Quelle artiste a marqué l'histoire en devenant la [[première femme]] à atteindre la première place des charts britanniques dès la sortie de son single "[[Wuthering Heights]]" en [[1978]] ?
 
 Qui est l'interprète de la chanson "[[Running Up That Hill (A Deal with God)]]", qui a reçu une nouvelle reconnaissance internationale en [[2022]] ?
 
@@ -35,7 +35,7 @@ Qui est l'interprète de la chanson "[[Running Up That Hill (A Deal with God)]]"
 
 [[Kate Bush]], née à [[Bexleyheath]] en 1958, est une artiste britannique emblématique qui a révolutionné la musique pop avec son style original et sa voix saisissante. 
 
-Elle est devenue célèbre en 1978 à l'âge de seulement 19 ans avec la sortie de son single "Wuthering Heights", inspiré par le roman du même nom d'[[Emily Brontë]], faisant d'elle la première femme artiste au Royaume-Uni à atteindre la première place des charts avec un titre écrit par elle-même. 
+Elle est devenue célèbre en 1978 à l'âge de seulement 19 ans avec la sortie de son single "Wuthering Heights", inspiré par le roman du même nom d'[[Emily Brontë]], faisant d'elle la [[première femme]] artiste au Royaume-Uni à atteindre la première place des charts avec un titre écrit par elle-même. 
 
 En 1985, elle a sorti l'album "Hounds of Love", qui contient le célèbre titre "Running Up That Hill", un morceau qui a connu une résurgence spectaculaire dans les charts mondiaux après avoir été présenté dans la série "[[Stranger Things]]" en 2022. 
 

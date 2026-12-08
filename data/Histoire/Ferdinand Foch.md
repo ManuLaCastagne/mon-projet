@@ -36,7 +36,7 @@ Quel stratège a vu sa statue érigée sur la place du [[Trocadéro]] à [[Paris
 
 ###### Description
 
-[[Ferdinand Foch]] est né le 2 octobre 1851 à [[Tarbes]], en France, et est devenu l'un des stratèges militaires les plus renommés de la Première Guerre mondiale. 
+[[Ferdinand Foch]] est né le 2 octobre 1851 à [[Tarbes]], en France, et est devenu l'un des stratèges militaires les plus renommés de la [[Première Guerre mondiale]]. 
 
 En 1918, il a été nommé commandant suprême des forces alliées sur le front occidental, dirigeant ensemble les armées de divers pays pour contrer l'offensive allemande. 
 

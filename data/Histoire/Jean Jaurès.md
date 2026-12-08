@@ -41,4 +41,4 @@ En 1904, il fonde le journal [[L'Humanité]] avec [[Octave Mirbeau]] dont il est
 
 Un fait étonnant et peu connu est que [[Jean Jaurès]] a été l'un des rares députés à avoir obtenu un doctorat de philosophie, accomplissement qu'il réalise à seulement 24 ans avec une thèse sur la réalité du monde sensible. 
 
-Il est tristement célèbre pour avoir été assassiné à [[Paris]] le 31 juillet 1914, juste avant le début de la Première Guerre mondiale, par [[Raoul Villain]], un acte qui provoqua une onde de choc en France et marqua profondément l'histoire politique du pays.
+Il est tristement célèbre pour avoir été assassiné à [[Paris]] le 31 juillet 1914, juste avant le début de la [[Première Guerre mondiale]], par [[Raoul Villain]], un acte qui provoqua une onde de choc en France et marqua profondément l'histoire politique du pays.

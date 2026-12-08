@@ -25,7 +25,7 @@ culture_g_justification: "Acteur important de la Monarchie de Juillet, de l’en
 
 ###### Questions
 
-En 1843, quel ministre de Louis-Philippe prononça "[[Enrichissez-vous]]" ? <!-- score: 4 -->
+En 1843, quel ministre de [[Louis-Philippe]] prononça "[[Enrichissez-vous]]" ? <!-- score: 4 -->
 
 Quel historien et homme politique français, né en [[1787]] à [[Nîmes]], est connu pour avoir été le ministre de l'Éducation qui a instauré l'école primaire gratuite au début des années [[1830]] ?
 
@@ -37,7 +37,7 @@ Quel écrivain et penseur politique, auteur d'une monumentale "Histoire de la [[
 
 [[François Guizot]] est un homme politique et historien français important du XIXe siècle, né en [[1787]] et décédé en [[1874]]. 
 
-Il a joué un rôle majeur sous la Monarchie de Juillet, notamment en tant que ministre de l'Instruction publique de [[1832]] à [[1837]] et ministre des Affaires étrangères de [[1840]] à [[1848]] sous le règne de [[Louis-Philippe]]. 
+Il a joué un rôle majeur sous la [[Monarchie de Juillet]], notamment en tant que ministre de l'Instruction publique de [[1832]] à [[1837]] et ministre des Affaires étrangères de [[1840]] à [[1848]] sous le règne de [[Louis-Philippe]]. 
 
 Un fait étonnant est qu'il est à l'origine de la loi de [[1833]] qui instaure l'obligation pour chaque commune française de financer au moins une école primaire, marquant ainsi un tournant fondamental dans l'éducation en France. 
 

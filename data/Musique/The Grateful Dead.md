@@ -40,6 +40,6 @@ Quel groupe a obtenu un volant pour la [[NASA]] dans la navette spatiale [[Disco
 
 Leur musique, reconnaissable par ses longues improvisations et ses influences variées, a marqué l'histoire du rock, notamment grâce à l'album emblématique "American Beauty", sorti en 1970. 
 
-Un fait étonnant est que le groupe a battu un record en 1985 pour le plus grand nombre de spectateurs lors d'un concert gratuit, attirant plus de 500 000 personnes dans le parc Golden Gate de [[San Francisco]]. 
+Un fait étonnant est que le groupe a battu un record en 1985 pour le plus grand nombre de spectateurs lors d'un concert gratuit, attirant plus de 500 000 personnes dans le parc [[Golden Gate]] de [[San Francisco]]. 
 
 Composé de membres iconiques comme [[Phil Lesh]] et [[Bob Weir]], le groupe a continué à se produire jusqu'en 1995, maintenant ainsi une base de fans dévoués, souvent appelés les "Deadheads".
