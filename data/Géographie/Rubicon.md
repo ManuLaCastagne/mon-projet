@@ -26,6 +26,7 @@ questions:
  - Quel cours d'eau séparant l'Italie de la Gaule cisalpine a-t-il franchi avec son armée sans l'aval du Sénat ?
 culture_g_score: 77
 culture_g_justification: "Le Rubicon est un repère historique classique, directement lié à César, à la guerre civile romaine et à l’expression « franchir le Rubicon »."
+revue_claude: 2026-12-08
 ---
 ![Image de Rubicon](https://upload.wikimedia.org/wikipedia/commons/0/05/Rubicon_%28rivi%C3%A8re%29.png)
 
@@ -34,9 +35,7 @@ culture_g_justification: "Le Rubicon est un repère historique classique, direct
 
 Quel cours d'eau a été traversé par [[Jules César]] en [[49 av. J.-C.]], marquant le début d'une guerre civile dans la [[République romaine]] ?
 
-Quel fleuve en [[Italie]] a vu sa signification historique changer le 10 janvier [[49 av. J.-C.]] lorsque [[Jules César]] a prononcé la célèbre phrase « [[Alea jacta est]] » ?
-
-Quelle rivière italienne était considérée comme la frontière entre [[l'Italie]] et la [[Province cisalpine]] durant l'époque de la [[République romaine]] et a été traversée par [[Jules César]] en violation de la loi romaine ?
+Quel cours d'eau Jules César franchit-il en lançant, selon Suétone, « Alea jacta est » ?
 
 ###### Description
 
@@ -47,3 +46,9 @@ Il prend sa source à proximité de [[Cesena]] et rejoint la [[Mare Adriaticum]]
 Ce cours d'eau est célèbre pour avoir été traversé par [[Jules César]] en 49 avant J.-C., un acte décisif dans l'histoire romaine qui marqua le début de la guerre civile romaine. 
 
 Fait étonnant : le Rubicon actuel a été identifié et officiellement nommé en 1933 ; auparavant, l'identification du Rubicon antique était sujette à débat parmi les historiens.
+
+###### Archives questions
+
+Quelle rivière italienne était considérée comme la frontière entre [[l'Italie]] et la [[Province cisalpine]] durant l'époque de la [[République romaine]] et a été traversée par [[Jules César]] en violation de la loi romaine ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel fleuve en [[Italie]] a vu sa signification historique changer le 10 janvier [[49 av. J.-C.]] lorsque [[Jules César]] a prononcé la célèbre phrase « [[Alea jacta est]] » ? <!-- cm003 remplacée 2026-11-23 -->

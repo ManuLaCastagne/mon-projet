@@ -26,17 +26,14 @@ questions:
  - Région australe  d'Amérique du Sud, traversée par la cordillère des Andes et bordée par la Terre de Feu.
 culture_g_score: 80
 culture_g_justification: "Région spectaculaire et classique des quiz, associée à l’Argentine, au Chili, aux Andes, aux glaciers et à l’exploration australe."
+revue_claude: 2026-12-08
 ---
 ![Image de Patagonie](https://upload.wikimedia.org/wikipedia/commons/7/7e/Carduelis_magellanica_MHNT228.jpg)
 
 ![[Carte_Patagonie.png]]
 ###### Questions
 
-Dans quelle région se trouve le parc national [[Torres del Paine]], célèbre pour ses paysages de montagne spectaculaires et ses formations rocheuses distinctives, établi en [[Chili]] en 1959 ?
-
-Quelle vaste région abrite la [[Route 40]], l'une des plus longues routes du monde qui traverse l'[[Argentine]] du nord au sud, offrant des vues imprenables sur les [[Andes]] et des paysages diversifiés depuis son ouverture en 1935 ?
-
-Quelle région à cheval sur l'[[Argentine]] et le [[Chili]] est connue pour ses extraordinaires vestiges fossiles, incluant ceux du [[Titanosaure]], le plus grand dinosaure jamais découvert, mis au jour en 2014 ?
+Dans quelle région d'Amérique du Sud se trouve le parc national chilien Torres del Paine ?
 
 ###### Description
 
@@ -47,3 +44,11 @@ Connue pour ses paysages à couper le souffle, elle abrite la célèbre [[Régio
 En 1978, le [[Parc national de Torres del Paine]], situé au Chili, a été déclaré réserve de biosphère par l'[[UNESCO]], mettant en valeur son écosystème exceptionnel et sa biodiversité unique. 
 
 Le vent en [[Patagonie]] peut atteindre des vitesses impressionnantes, et il est mentionné que dans les zones ouvertes, les rafales peuvent parfois dépasser 100 km/h, rendant cette région célèbre pour son climat venteux.
+
+###### Archives questions
+
+Quelle région à cheval sur l'[[Argentine]] et le [[Chili]] est connue pour ses extraordinaires vestiges fossiles, incluant ceux du [[Titanosaure]], le plus grand dinosaure jamais découvert, mis au jour en 2014 ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle région se trouve le parc national [[Torres del Paine]], célèbre pour ses paysages de montagne spectaculaires et ses formations rocheuses distinctives, établi en [[Chili]] en 1959 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle vaste région abrite la [[Route 40]], l'une des plus longues routes du monde qui traverse l'[[Argentine]] du nord au sud, offrant des vues imprenables sur les [[Andes]] et des paysages diversifiés depuis son ouverture en 1935 ? <!-- cm003 archivée 2026-11-23 -->
