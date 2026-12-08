@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Espagne
   - Années_2000
@@ -7,25 +7,23 @@ tags:
 date:
   - 2006/10/11
 debut: 2006
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - film de Guillermo del Toro
-indice_2 : 
+indice_2:
   - 2006
-indice_3 : 
+indice_3:
   - monde souterrain
-indice_4 : 
+indice_4:
   - guerre civile espagnole
-indice_5 : 
+indice_5:
   - faune mythologique
-indice_6 : 
+indice_6:
   - Ofelia
-questions:
- - En 2006, dans quel film de Guillermo del Toro, se passant en 1944 en Culture_G/Espagne, une fillette découvre-t-elle...
 culture_g_score: 80
-culture_g_justification: "Œuvre majeure de Guillermo del Toro, à la croisée du fantastique, de l’histoire espagnole, des Oscars et du cinéma mondial."
+culture_g_justification: Œuvre majeure de Guillermo del Toro, à la croisée du fantastique, de l’histoire espagnole, des Oscars et du cinéma mondial.
 ---
-![Image de Le Labyrinthe de Pan](https://upload.wikimedia.org/wikipedia/commons/5/5e/Le_Labyrinthe_de_Versailles%2C_LDUT724.jpg)
+![[Pasted image 20261208140802.png]]
 
 ###### Questions
 
