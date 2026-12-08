@@ -20,8 +20,7 @@ indice_6 :
 culture_g_score: 73
 culture_g_justification: "Succès majeur de l’horreur contemporaine, régulièrement mobilisable via James Wan, les Warren, la maison hantée et sa franchise."
 ---
-![Image de Conjuring]()
-
+![[Pasted image 20261208141305.png]]
 ###### Questions
 
 Dans quel film sorti en [[2013]], réalisé par [[James Wan]], peut-on retrouver les personnages basés sur les démonologues réels Ed et Lorraine Warren enquêtant sur la famille Perron ?
@@ -32,10 +31,10 @@ Quel film, basé sur des événements paranormaux des années [[1970]], a connu 
 
 ###### Description
 
-[[The Conjuring]] est un film sorti en [[2013]], réalisé par [[James Wan]]. 
+[[Conjuring]] est un film sorti en [[2013]], réalisé par [[James Wan]]. 
 
 Ce long métrage met en scène les acteurs [[Vera Farmiga]] et [[Patrick Wilson]] dans les rôles des enquêteurs paranormaux [[Ed]] et [[Lorraine Warren]]. 
 
 Il s’inspire des dossiers réels des [[Warren]] et se distingue par une atmosphère tendue, privilégiant les apparitions surnaturelles plutôt que les effets gore. 
 
-Produit aux [[États-Unis]], [[The Conjuring]] a connu un énorme succès au box-office, générant plusieurs centaines de millions de dollars et lançant une franchise d’horreur commerciale.
+Produit aux [[États-Unis]], [[Conjuring]] a connu un énorme succès au box-office, générant plusieurs centaines de millions de dollars et lançant une franchise d’horreur commerciale.

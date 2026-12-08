@@ -21,8 +21,7 @@ indice_6 :
 culture_g_score: 84
 culture_g_justification: "Enquête emblématique issue d’Agatha Christie, exploitable par Poirot, ses adaptations, son casting prestigieux et le roman policier."
 ---
-![Image de Le Crime de l'Orient-Express]()
-
+![[Pasted image 20261208142017.png]]
 ###### Questions
 
 Quel film réalisé par [[Sidney Lumet]] en [[1974]] est basé sur le roman éponyme d'[[Agatha Christie]] et met en scène le détective belge [[Hercule Poirot]] ?
