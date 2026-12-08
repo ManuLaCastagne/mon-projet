@@ -20,7 +20,8 @@ culture_g_score: 80
 culture_g_justification: "Reine mythologique associée à une constellation très identifiable, au récit de Persée et à l’astronomie ancienne."
 revue_claude: 2026-12-02
 ---
-![Image de Cassiopée](https://upload.wikimedia.org/wikipedia/commons/a/a7/Cassiop%C3%A9e_au_festival_fiert%C3%A9_Montr%C3%A9al_2019.png)
+![Image de Cassiopée](https://upload.wikimedia.org/wikipedia/commons/8/80/Pers%C3%A9e_et_Androm%C3%A8de%2C_par_Pierre_Mignard.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a7/Cassiop%C3%A9e_au_festival_fiert%C3%A9_Montr%C3%A9al_2019.png -->
 
 ###### Questions
 

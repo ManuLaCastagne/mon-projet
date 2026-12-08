@@ -24,16 +24,13 @@ indice_6 :
   - Baloutchistan
 culture_g_score: 80
 culture_g_justification: "Grand pays d’Asie du Sud fréquemment lié à la partition de l’Inde, à Islamabad, au cricket, à l’islam et à la géopolitique."
+revue_claude: 2026-12-08
 ---
 ![[Carte_Pakistan.png]]
 
 ###### Questions
 
-Dans quel pays se trouve le [[Ranikot Fort]], souvent considéré comme le plus grand fort du monde avec un périmètre d'environ 26 kilomètres ?
-
-Le [[Karakoram Highway]], considéré comme l'une des plus hautes routes pavées du monde, relie la Chine à quel pays ?
-
-Le [[Pakistani Rupee]] est la monnaie officielle de quel pays asiatique depuis son indépendance en [[1947]] ?
+Quel pays, fondé le 14 août 1947 par la Ligue musulmane, proclame la république en 1956 ?
 
 ###### Description
 
@@ -44,3 +41,11 @@ Fondé en [[1947]] à la suite de la partition de l'[[Inde]] britannique, il est
 La capitale, [[Islamabad]], a été construite dans les années [[1960]] pour remplacer [[Karachi]] comme capitale administrative. 
 
 Fait étonnant, [[Pakistan]] abrite le plus grand glacier du monde en dehors des régions polaires, le glacier [[Siachen]], dans le massif du [[Karakoram]].
+
+###### Archives questions
+
+Dans quel pays se trouve le [[Ranikot Fort]], souvent considéré comme le plus grand fort du monde avec un périmètre d'environ 26 kilomètres ? <!-- cm003 archivée 2026-11-23 -->
+
+Le [[Karakoram Highway]], considéré comme l'une des plus hautes routes pavées du monde, relie la Chine à quel pays ? <!-- cm003 archivée 2026-11-23 -->
+
+Le [[Pakistani Rupee]] est la monnaie officielle de quel pays asiatique depuis son indépendance en [[1947]] ? <!-- cm003 remplacée 2026-11-23 -->

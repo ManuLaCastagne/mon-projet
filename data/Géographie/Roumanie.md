@@ -26,7 +26,7 @@ questions:
  - Pays de 237 500 km2 abritant les sources des rivières Somes et Mures, mon drapeau est proche de ceux d'Andorre et du Tchad. Dominé par les monts de Fagaras qui culminent à 2543 m d'altitude, j'ai notamment des frontières communes avec la Serbie et la Moldavie et suis bordé au sud-est par la mer Noire. Etat...
 culture_g_score: 80
 culture_g_justification: "Pays européen régulièrement interrogé pour Dracula, les Carpates, le Danube, l’histoire communiste et sa géographie régionale."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-08
 ---
 ![Image de Roumanie](https://upload.wikimedia.org/wikipedia/commons/7/73/Flag_of_Romania.svg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Apuseni._%2841412826664%29.jpg -->
@@ -34,11 +34,11 @@ revue_claude: 2026-12-06
 ![[Carte_Roumanie.png]]
 ###### Questions
 
-Quelle est la patrie d'origine du [[château de Bran]], célèbre pour sa légende associée à [[Dracula]], situé dans les [[Carpates]]?
+Dans quel pays se trouve le château de Bran, dit « de Dracula » ?
 
-Dans quel pays se trouve le [[Delta du Danube]], l'un des écosystèmes les plus préservés d'Europe, classé au patrimoine mondial de l'[[UNESCO]] depuis 1991?
+Dans quel pays le delta du Danube accueille-t-il pélicans blancs et pélicans frisés ?
 
-Quel pays est connu pour abriter le plus grand glaiserie de [[sel]] en [[Europe]], la [[salina Turda]], reconvertie en parc d'attractions souterrain?
+Dans quel pays se trouve la mine de sel de Turda, en Transylvanie ?
 
 ###### Description
 
@@ -49,3 +49,11 @@ Le pays est renommé pour les spectaculaires [[Monts Carpathes]], qui occupent e
 Fait surprenant, le [[Palais du Parlement]] de [[Bucarest]], inauguré en 1997, est le deuxième plus grand bâtiment administratif du monde après le [[Pentagone]], mesurant environ 330 000 mètres carrés. 
 
 Les vestiges antiques de [[Sarmizegetusa Regia]], l'ancienne capitale des [[Daces]], fondée au Ier siècle avant J.-C., offrent un aperçu fascinant de la civilisation pré-romaine de la région.
+
+###### Archives questions
+
+Quelle est la patrie d'origine du [[château de Bran]], célèbre pour sa légende associée à [[Dracula]], situé dans les [[Carpates]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays est connu pour abriter le plus grand glaiserie de [[sel]] en [[Europe]], la [[salina Turda]], reconvertie en parc d'attractions souterrain? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel pays se trouve le [[Delta du Danube]], l'un des écosystèmes les plus préservés d'Europe, classé au patrimoine mondial de l'[[UNESCO]] depuis 1991? <!-- cm003 remplacée 2026-11-23 -->

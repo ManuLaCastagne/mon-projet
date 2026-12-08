@@ -26,17 +26,18 @@ questions:
  - Quelles célèbres calanques corses sont notamment surmontées d'un promontoire en pierre appelé le château fort ?
 culture_g_score: 56
 culture_g_justification: "Les Calanques de Piana sont un site naturel corse emblématique, surtout mobilisé dans des questions de patrimoine et de paysages."
+revue_claude: 2026-12-08
 ---
 ![Image de Calanques de Piana](https://upload.wikimedia.org/wikipedia/commons/5/54/02_Calanche_Piana.jpg)
 
 ![[Carte_Calanques de Piana.png]]
 ###### Questions
 
-Quels paysages spectaculaires de [[Corse]] inscrits au [[patrimoine mondial de l'UNESCO]] depuis 1983 sont célèbres pour leurs formations rocheuses impressionnantes ?
+Quel site corse, dominant la rive sud du golfe de Porto, est inscrit en mars 1983 au patrimoine mondial avec ce golfe, le golfe de Girolata et la réserve de Scandola ?
 
-Quel site naturel français, situé sur la côte ouest de la [[Corse]], est réputé pour ses falaises de granit rose et ses vues panoramiques sur le golfe de [[Porto]] ?
+Quel site corse Maupassant décrit-il comme d'« étonnants rochers de granit rose, hauts de quatre cents mètres » ?
 
-Comment s'appelle le lieu emblématique de [[Piana]], figurant parmi les [[Grand Sites de France]], connu pour ses rochers aux formes sculptées par l'érosion ?
+Quel site corse s'étend sur la rive sud du golfe de Porto, de l'anse de Dardo au pont de Cavallaghju ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Ces formations rocheuses de granit, à la fois abruptes et tourmentées, s'éten
 Inscrites au patrimoine mondial de l'[[UNESCO]] depuis 1983, elles attirent chaque année des milliers de visiteurs enamourés par ces panoramas uniques.
 
 Fait étonnant : la [[petite cala di Piana]] est l'endroit exact où la scène finale du film français de 1957 "Le Salaire de la peur" a été tournée, offrant une touche cinématographique à ce site naturel d'exception.
+
+###### Archives questions
+
+Comment s'appelle le lieu emblématique de [[Piana]], figurant parmi les [[Grand Sites de France]], connu pour ses rochers aux formes sculptées par l'érosion ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quels paysages spectaculaires de [[Corse]] inscrits au [[patrimoine mondial de l'UNESCO]] depuis 1983 sont célèbres pour leurs formations rocheuses impressionnantes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel site naturel français, situé sur la côte ouest de la [[Corse]], est réputé pour ses falaises de granit rose et ses vues panoramiques sur le golfe de [[Porto]] ? <!-- cm003 remplacée 2026-11-23 -->

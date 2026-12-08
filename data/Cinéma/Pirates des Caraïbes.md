@@ -20,7 +20,7 @@ indice_6 :
   - Tortuga
 culture_g_score: 93
 culture_g_justification: "Franchise mondiale incontournable, mobilisable par Disney, Johnny Depp, les pirates, les attractions, les musiques et le cinéma à grand spectacle."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-08
 ---
 ![Image de Pirates des Caraïbes](https://upload.wikimedia.org/wikipedia/commons/f/f2/AIRSTAR_lighting_balloons_Tournage_Pirates_Des_Cara%C3%AFbes_Mal%C3%A9diction_Black_Pearl.jpg)
 
@@ -28,7 +28,7 @@ revue_claude: 2026-12-03
 
 Quel film de 2003, réalisé par [[Gore Verbinski]], révèle [[Johnny Depp]] dans le rôle de [[Jack Sparrow]] ?
 
-Quelle franchise de films Disney s'inspire d'une attraction des parcs Disney ?
+Quelle saga de films de [[Walt Disney Pictures]], lancée en 2003, reprend le thème d'une attraction ouverte en 1967 à [[Disneyland]], en Californie ?
 
 ###### Description
 
@@ -47,3 +47,5 @@ Quel film de 2003 a révélé l'incroyable duo de [[Johnny Depp]] en [[Jack Spar
 Quel succès cinématographique de [[Disney]] sorti en 2003, inspiré d'une attraction de parc, a marqué le début d'une franchise centrée sur des aventures maritimes ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quel film de [[Gore Verbinski]] sorti en 2003 peut-on suivre les péripéties d'une équipe à la recherche du légendaire [[Black Pearl]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle franchise de films Disney s'inspire d'une attraction des parcs Disney ? <!-- cm003 remplacée 2026-11-23 -->

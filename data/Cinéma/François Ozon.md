@@ -24,7 +24,7 @@ questions:
   - A l'exemple du drame avec "Frantz", du thriller avec "Swimming pool" et de la comédie avec "Potiche". Ayant sorti en juillet 2020 "Eté 85"...
 culture_g_score: 80
 culture_g_justification: "Réalisateur français contemporain prolifique, identifiable par plusieurs genres, films connus, controverses et récompenses."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-08
 ---
 ![Image de François Ozon](https://upload.wikimedia.org/wikipedia/commons/8/84/Fran%C3%A7ois_Ozon.jpg)
 
@@ -34,7 +34,7 @@ A l'exemple du drame avec "[[Frantz]]", du thriller avec "Swimming pool" et de l
 
 Quel réalisateur français adapte [[Rainer Werner Fassbinder]] dans [[Peter von Kant]] (2022) et signe [[Grâce à Dieu]] (2019) ?
 
-Quel réalisateur français a réalisé des films tels que [[8 femmes]], [[Swimming Pool]] et [[Grâce à Dieu]] qui ont marqué le cinéma au début du XXIe siècle ?
+Quel réalisateur français reçoit avec les actrices de « [[8 femmes]] » l'Ours d'argent de la meilleure contribution artistique à Berlin en 2002 ?
 
 ###### Description
 
@@ -51,3 +51,5 @@ Un autre film marquant de sa carrière est [[Dans la maison]], sorti en 2012, qu
 Dans quel domaine [[François Ozon]] s'est-il fait connaître pour ses œuvres et ses contributions majeures depuis ses débuts ? <!-- cm003 remplacée 2026-11-23 -->
 
 À quel cinéaste doit-on attribuer l'influence significative sur le paysage du [[cinéma français]] contemporain depuis son premier long métrage en 1998 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel réalisateur français a réalisé des films tels que [[8 femmes]], [[Swimming Pool]] et [[Grâce à Dieu]] qui ont marqué le cinéma au début du XXIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,7 +25,7 @@ questions:
   - En 2016, dans quel pays se déroule l'action du film "Les 33" qui relate le fait divers au cours duquel des mineurs ont été pris au piège dans une mine?
 culture_g_score: 80
 culture_g_justification: Pays sud-américain fréquemment mobilisé grâce à l’Atacama, l’île de Pâques, la Patagonie, les Andes et son histoire minière.
-revue_claude: 2026-11-24
+revue_claude: 2026-12-08
 ---
 ![Image de Chili](https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/f/f8/VitorJubini_MercadoDaVilaRubim_Vitoria_ES_%2839182859020%29_%28square_crop%29.jpg -->
@@ -33,11 +33,11 @@ revue_claude: 2026-11-24
 ![[Carte_Chili.png]]
 ###### Questions
 
-Quel pays d'Amérique du Sud abrite le [[Désert d'Atacama]], l'un des endroits les plus arides du monde, où certaines stations météorologiques n'ont pas enregistré de pluie depuis les années 1970 ?
+Quel pays d'Amérique du Sud a pour capitale Santiago, fondée en 1541 par Pedro de Valdivia ?
 
-Quel pays compte parmi ses territoires insulaires l'[[Île de Pâques]], une île isolée de l'océan Pacifique célèbre pour ses statues monumentales, les [[moai]], annexée en 1888 ?
+Quel pays possède l'île de Pâques, située à 3 000 km de ses côtes dans le Pacifique, depuis 1888 ?
 
-Quel pays possède une région appelée [[Patagonie]] qui s'étend sur plus de [[756,000]] km², partagée avec l'[[Argentine]], et qui est connue pour ses paysages spectaculaires et sa biodiversité unique ?
+Quel pays de 756 102 km² forme une étroite bande allant du désert d'Atacama au cap Horn ?
 
 En 2016, dans quel pays se déroule l'action du film "[[Les 33]]" qui relate le fait divers au cours duquel des mineurs ont été pris au piège dans une mine?
 
@@ -51,3 +51,10 @@ Malgré sa longue étendue de plus de 4 300 km du nord au sud, le [[Chili]] a un
 
 Fait étonnant: le désert d'[[Atacama]] au nord du [[Chili]] est connu comme le lieu le plus aride de la planète, certaines de ses régions n'ayant jamais enregistré de pluie depuis le début des relevés météorologiques.
 
+###### Archives questions
+
+Quel pays possède une région appelée [[Patagonie]] qui s'étend sur plus de [[756,000]] km², partagée avec l'[[Argentine]], et qui est connue pour ses paysages spectaculaires et sa biodiversité unique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays d'Amérique du Sud abrite le [[Désert d'Atacama]], l'un des endroits les plus arides du monde, où certaines stations météorologiques n'ont pas enregistré de pluie depuis les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays compte parmi ses territoires insulaires l'[[Île de Pâques]], une île isolée de l'océan Pacifique célèbre pour ses statues monumentales, les [[moai]], annexée en 1888 ? <!-- cm003 remplacée 2026-11-23 -->

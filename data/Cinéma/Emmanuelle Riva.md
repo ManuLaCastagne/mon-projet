@@ -22,16 +22,17 @@ indice_6 :
   - Michael Haneke
 culture_g_score: 80
 culture_g_justification: "Carrière remarquable reliant Hiroshima mon amour, Marguerite Duras, Alain Resnais, Michael Haneke et un record aux Oscars."
+revue_claude: 2026-12-08
 ---
 ![Image de Emmanuelle Riva](https://upload.wikimedia.org/wikipedia/commons/f/fb/Emmanuelle_Riva_Cannes_2012.jpg)
 
 ###### Questions
 
-Quelle actrice française a été nommée pour un [[Oscar]] en 2013 à l'âge de 85 ans, devenant ainsi la personne la plus âgée à être nommée dans la catégorie de la meilleur actrice pour son rôle dans le film [[Amour]] de [[Michael Haneke]] ? 
+Quelle actrice française, née en 1927, reçoit le César de la meilleure actrice pour « [[Amour]] » de [[Michael Haneke]] ?
 
-Qui a joué l'amour à 40 ans d'écart dans un film de Resnais et d'Haneke ?
+Quelle actrice reçoit la Coupe Volpi de la meilleure interprétation féminine à la [[Mostra de Venise]] pour « Thérèse Desqueyroux » de [[Georges Franju]] ?
 
-Qui joue le personnage principal féminin incarné dans l'adaptation cinématographique de l'œuvre littéraire de [[Marguerite Duras]] en 1959 ?
+Quelle actrice tient le premier rôle féminin de « [[Hiroshima mon amour]] » (1959) d'[[Alain Resnais]], sur un scénario de [[Marguerite Duras]] ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En 2013, elle devient la personne la plus âgée à remporter le César de la Me
 Elle a eu une longue carrière, mais a également laissé une empreinte dans le domaine littéraire en publiant plusieurs recueils de poésie, démontrant un talent artistique multidimensionnel. 
 
 Parmi ses autres performances notables, elle a joué dans [[Léon Morin, prêtre]] de [[Jean-Pierre Melville]] en 1961, prouvant sa capacité à marquer chaque décennie par sa présence à l'écran.
+
+###### Archives questions
+
+Quelle actrice française a été nommée pour un [[Oscar]] en 2013 à l'âge de 85 ans, devenant ainsi la personne la plus âgée à être nommée dans la catégorie de la meilleur actrice pour son rôle dans le film [[Amour]] de [[Michael Haneke]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a joué l'amour à 40 ans d'écart dans un film de Resnais et d'Haneke ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui joue le personnage principal féminin incarné dans l'adaptation cinématographique de l'œuvre littéraire de [[Marguerite Duras]] en 1959 ? <!-- cm003 remplacée 2026-11-23 -->

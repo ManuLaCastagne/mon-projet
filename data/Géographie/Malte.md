@@ -24,6 +24,7 @@ questions:
  - Quel Etat et archipel de la Méditerranée, situé à 80 km au sud de la Sicile, occupe une superficie de 240 km2?
 culture_g_score: 80
 culture_g_justification: "État méditerranéen très rentable pour les chevaliers de Saint-Jean, l’histoire militaire, l’Union européenne, ses mégalithes et sa position stratégique."
+revue_claude: 2026-12-08
 ---
 ![Image de Malte](https://upload.wikimedia.org/wikipedia/commons/a/a2/Schleswig%2C_Gedenktafel_f%C3%BCr_Malte_L.jpg)
 
@@ -34,7 +35,7 @@ Quel pays insulaire d'Europe a rejoint l'Union européenne en 2004, devenant ain
 
 Logeant la plus ancienne structure mégalithique indépendante au monde, quel pays possède le site de [[Ġgantija]] sur l'île de [[Gozo]], daté d'environ 3600 av. J.-C. ?
 
-Quel pays méditerranéen a fait de la croix à huit pointes un symbole emblématique, cette croix étant souvent associée aux hospitaliers depuis le [[XIIIe siècle]] ?
+Quel archipel méditerranéen de 316 km² se compose de huit îles, dont quatre habitées ?
 
 ###### Description
 
@@ -45,3 +46,7 @@ L'archipel se compose principalement de trois îles : [[Malte]], [[Gozo]] et [[C
 La capitale, [[La Valette]], a été fondée par les [[Chevaliers de l'Ordre de Saint-Jean de Jérusalem]] en 1566 et est célèbre pour son architecture fortifiée remarquable inscrite au patrimoine mondial de l'UNESCO. 
 
 Un fait étonnant : [[Mdina]], l'ancienne capitale de Malte, est souvent appelée "la ville silencieuse" et ne compte actuellement qu'environ 300 habitants, bien qu'elle ait été la ville principale à l'époque médiévale.
+
+###### Archives questions
+
+Quel pays méditerranéen a fait de la croix à huit pointes un symbole emblématique, cette croix étant souvent associée aux hospitaliers depuis le [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

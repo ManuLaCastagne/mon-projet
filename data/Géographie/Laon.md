@@ -27,17 +27,14 @@ questions:
  - Quelle ville française, située sur une butte dominant la plaine environnante, est le chef-lieu du département de l'Aisne?
 culture_g_score: 52
 culture_g_justification: "Laon est surtout mobilisée pour sa cathédrale, ses fortifications et son rôle médiéval, ce qui en fait une connaissance française intermédiaire."
+revue_claude: 2026-12-08
 ---
 ![Image de Laon](https://upload.wikimedia.org/wikipedia/commons/5/56/Laon_Cathedral_Interior_04.JPG)
 
 ![[Carte_Laon.png]]
 ###### Questions
 
-Quelle ville, connue pour sa [[cathédrale de style gothique]], fut la capitale du [[Royaume de France]] jusqu'en [[987]] ?
-
-Quelle commune, fondée par les [[Romains]] et anciennement appelée [[Castrum Laudunense]], se distingue par ses remparts fortifiés médiévaux visibles depuis 1998 ?
-
-Dans quelle cité, située en [[Hauts-de-France]], a-t-on découvert en [[708]] un sanctuaire dédié à [[Saint-Martin]] ?
+Quelle ville doit à sa cathédrale, au sommet de sa butte, le surnom de « Montagne couronnée » ?
 
 ###### Description
 
@@ -48,3 +45,11 @@ Sa célèbre [[Cathédrale de Laon]], construite entre 1155 et 1235, est un chef
 Fait étonnant : la ville de Laon possède le chemin de ronde le plus long d'Europe encore en place, mesurant environ 14 kilomètres, et il est accessible gratuitement aux visiteurs. 
 
 En [[979]], [[Laon]] fut la scène d'un événement historique majeur lorsque le roi [[Lothaire]] y sacra son fils [[Louis V]] roi de Francie occidentale, une tradition de continuité du pouvoir qui marquait les esprits.
+
+###### Archives questions
+
+Quelle ville, connue pour sa [[cathédrale de style gothique]], fut la capitale du [[Royaume de France]] jusqu'en [[987]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle cité, située en [[Hauts-de-France]], a-t-on découvert en [[708]] un sanctuaire dédié à [[Saint-Martin]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle commune, fondée par les [[Romains]] et anciennement appelée [[Castrum Laudunense]], se distingue par ses remparts fortifiés médiévaux visibles depuis 1998 ? <!-- cm003 archivée 2026-11-23 -->

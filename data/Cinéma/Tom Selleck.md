@@ -20,6 +20,7 @@ indice_6 :
   - Moustache
 culture_g_score: 64
 culture_g_justification: "Acteur durablement identifié à Magnum et à quelques comédies populaires, mais moins transversal que les grandes stars de cinéma."
+revue_claude: 2026-12-08
 ---
 ![Image de Tom Selleck]()
 
@@ -27,9 +28,9 @@ culture_g_justification: "Acteur durablement identifié à Magnum et à quelques
 
 Quel acteur interprète le rôle principal de [[Thomas Magnum]] dans la série télévisée [[Magnum, P.I.]] lancée en [[1980]] ?
 
-Quel acteur a refusé le rôle de [[Indiana Jones]] dans [[Les Aventuriers de l'arche perdue]] en [[1981]], qui est ensuite revenu à [[Harrison Ford]] ?
+Quel acteur, repéré par [[Steven Spielberg]] et [[George Lucas]] pour jouer [[Indiana Jones]], doit y renoncer car le tournage de sa série ne peut pas être retardé ?
 
-Quel acteur, connu pour sa prestation dans [[Trois Hommes et un bébé]] de [[1987]], a également fait une apparition dans la série télévisée populaire [[Friends]] dans les années 1990 ?
+Quel acteur joue Richard Burke, petit ami de Monica, dans la série « [[Friends]] » ?
 
 ###### Description
 
@@ -40,3 +41,9 @@ Il est mondialement reconnu pour son rôle emblématique de [[Thomas Magnum]] da
 Peu connu du grand public, [[Tom Selleck]] a possédé une licence de pilote d’hélicoptère, un fait qui l'a aidé dans son rôle dans [[Magnum, P.I.]]. 
 
 En 1987, il a partagé l'affiche avec [[Steve Guttenberg]] et [[Ted Danson]] dans le film à succès "[[Trois hommes et un bébé]]", qui est devenu le film le plus rentable aux États-Unis cette année-là.
+
+###### Archives questions
+
+Quel acteur, connu pour sa prestation dans [[Trois Hommes et un bébé]] de [[1987]], a également fait une apparition dans la série télévisée populaire [[Friends]] dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a refusé le rôle de [[Indiana Jones]] dans [[Les Aventuriers de l'arche perdue]] en [[1981]], qui est ensuite revenu à [[Harrison Ford]] ? <!-- cm003 remplacée 2026-11-23 -->
