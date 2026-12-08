@@ -27,7 +27,7 @@ culture_g_justification: "Figure importante du rallye féminin, mais principalem
 
 ###### Questions
 
-Qui est devenue en [[1982]] la première femme à remporter une manche de [[Championnat du monde des rallyes]] lors du [[Rallye de Sanremo]] ? <!-- score: 4 -->
+Qui est devenue en [[1982]] la [[première femme]] à remporter une manche de [[Championnat du monde des rallyes]] lors du [[Rallye de Sanremo]] ? <!-- score: 4 -->
 
 Qui a cofondé en [[1988]] la course de côtes [[Race of Champions]] pour célébrer les pilotes de rallye à travers le monde ?
 
@@ -39,6 +39,6 @@ Quelle pilote française a terminé deuxième au classement général du [[Champ
 
 Elle est particulièrement célèbre pour être la première et seule femme à avoir remporté une manche du Championnat du monde des rallyes, notamment le Rallye de [[Sanremo]] en [[1981]]. 
 
-Un fait peu connu est qu'en [[1982]], elle a failli devenir la première femme championne du monde des rallyes, terminant deuxième au classement général derrière [[Walter Röhrl]]. 
+Un fait peu connu est qu'en [[1982]], elle a failli devenir la [[première femme]] championne du monde des rallyes, terminant deuxième au classement général derrière [[Walter Röhrl]]. 
 
 De plus, elle est devenue une figure emblématique du sport automobile en étant cofondatrice de l'[[International Female Drivers' Association]] en 2011, soulignant son engagement pour encourager et soutenir les femmes dans le sport automobile.

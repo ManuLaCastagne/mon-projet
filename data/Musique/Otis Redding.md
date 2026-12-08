@@ -41,6 +41,6 @@ Quel artiste a été introduit à titre posthume au [[Rock and Roll Hall of Fame
 
 Né en 1941, il est souvent surnommé le « roi de la soul » et est l'auteur de l'inoubliable chanson "[[Sittin' On the Dock of the Bay]]", sortie de façon posthume en 1968. 
 
-Fait étonnant : [[Otis Redding]] est devenu le premier artiste de soul à remporter un Grammy Award pour une chanson posthume avec "[[Sittin' On the Dock of the Bay]]", un record qui marque l'histoire de la musique. 
+Fait étonnant : [[Otis Redding]] est devenu le premier artiste de soul à remporter un [[Grammy Award]] pour une chanson posthume avec "[[Sittin' On the Dock of the Bay]]", un record qui marque l'histoire de la musique. 
 
 Tragiquement, sa carrière a été interrompue par un accident d'avion en décembre 1967, à l'âge de 26 ans, ce qui a choqué ses fans et marqué la fin prématurée d'une carrière légendaire.

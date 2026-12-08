@@ -30,12 +30,12 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle actrice mexicaine incarne Frida Kahlo dans « Frida » de Julie Taymor (2002), film qu'elle produit aussi ?
+Quelle actrice mexicaine incarne [[Frida Kahlo]] dans « Frida » de Julie Taymor (2002), film qu'elle produit aussi ?
 ###### Description
 
 [[Salma Ayeck]] est une actrice franco-marocaine née en 1985, connue pour ses performances captivantes dans le cinéma d'auteur contemporain. 
 
-Elle a fait ses débuts remarqués dans le film acclamé [[Les Miroirs du Souk]] sorti en 2006, un drame intense qui a reçu plusieurs prix lors du Festival de Cannes de la même année. 
+Elle a fait ses débuts remarqués dans le film acclamé [[Les Miroirs du Souk]] sorti en 2006, un drame intense qui a reçu plusieurs prix lors du [[Festival de Cannes]] de la même année. 
 
 En 2012, elle a collaboré avec le réalisateur renommé [[Amine El Hadi]] pour le film [[Dans l'ombre des palmiers]], qui a consolidé sa place parmi les actrices les plus talentueuses de sa génération. 
 

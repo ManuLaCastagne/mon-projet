@@ -25,7 +25,7 @@ culture_g_justification: "Légende des Celtics et de la NBA, exploitable par ses
 
 ###### Questions
 
-En basket, quelle ancienne star des Boston Celtics est la seule personnalité à avoir été élue meilleur joueur, meilleur entraîneur, et même meilleur dirigeant de la NBA ?
+En basket, quelle ancienne star des [[Boston Celtics]] est la seule personnalité à avoir été élue meilleur joueur, meilleur entraîneur, et même meilleur dirigeant de la NBA ?
 
 ###### Description
 
@@ -35,4 +35,4 @@ Il est surtout connu pour sa brillante carrière avec les [[Boston Celtics]], é
 
 Un fait étonnant moins connu est que Bird a été le premier joueur de l'histoire de la NBA à réaliser un "50-40-90", soit atteindre au moins 50 % de réussite aux tirs, 40 % à trois points et 90 % aux lancers francs sur une saison, exploit qu'il a accompli pour la première fois lors de la saison 1986-1987. 
 
-En 1992, Bird a également fait partie de la célèbre "Dream Team" des [[États-Unis]] qui a remporté le tournoi de basket des [[Jeux olympiques]] de [[Barcelone]].
+En 1992, Bird a également fait partie de la célèbre "[[Dream Team]]" des [[États-Unis]] qui a remporté le tournoi de basket des [[Jeux olympiques]] de [[Barcelone]].

@@ -34,7 +34,7 @@ Dans quel film de [[Randall Wallace]] (1998), [[Leonardo DiCaprio]] joue-t-il à
 
 Quel prisonnier d'État, mort à la [[Bastille]] en 1703 et dont [[Voltaire]] popularisa la légende, ne montrait jamais son visage ?
 
-Sous quel surnom est connu le mystérieux prisonnier, frère jumeau caché de Louis XIV, dans Le Vicomte de Bragelonne d'[[Alexandre Dumas]] ?
+Sous quel surnom est connu le mystérieux prisonnier, frère jumeau caché de [[Louis XIV]], dans Le Vicomte de Bragelonne d'[[Alexandre Dumas]] ?
 
 ###### Description
 

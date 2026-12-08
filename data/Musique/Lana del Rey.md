@@ -34,7 +34,7 @@ Quelle chanteuse a sorti en 2012 l'album « Born to Die », qui contient « Vide
 
 Quelle chanteuse américaine est née Elizabeth Woolridge Grant ?
 
-Quelle chanteuse a écrit « Young and Beautiful » pour le film « Gatsby le Magnifique » de [[Baz Luhrmann]] en 2013 ?
+Quelle chanteuse a écrit « Young and Beautiful » pour le film « [[Gatsby le Magnifique]] » de [[Baz Luhrmann]] en 2013 ?
 
 ###### Description
 

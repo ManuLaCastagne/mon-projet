@@ -33,7 +33,7 @@ Dans quelle ville pouvez-vous visiter la réplique de la [[Statue de la Liberté
 
 Quel endroit en [[Alsace]] possède le musée [[Unterlinden]], où se trouve le célèbre [[Retable d'Issenheim]], une œuvre du début du XVIe siècle réalisée par [[Matthias Grünewald]] ?
 
-Quelle ville française a pour quartier la "Petite Venise" et est traversé par la Lauch ?
+Quelle ville française a pour quartier la "[[Petite Venise]]" et est traversé par la [[Lauch]] ?
 ###### Description
 
 [[Colmar]], située dans la région française du [[Grand Est]], est surnommée la "capitale des vins d'Alsace" en raison de sa proximité avec les vignobles réputés de la [[Route des Vins d'Alsace]].

@@ -5,5 +5,5 @@ culture_g_justification: "Os connu et régulièrement utilisé dans des question
 
 ###### Questions 
 
-Dans les mouvement de pronation et de supination, quel os de l'avant-bras tourne autour du cubitus ?
+Dans les mouvement de pronation et de supination, quel [[os]] de l'avant-bras tourne autour du cubitus ?
 

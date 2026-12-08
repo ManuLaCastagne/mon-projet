@@ -33,7 +33,7 @@ Quel acteur français a reçu le César du meilleur espoir masculin en 1996 pour
 
 Quel acteur et chanteur français, né à Paris en 1971, est mort à Garches en 2008 ?
 
-Quel acteur tient le rôle principal de « Pola X » de Leos Carax, sorti en 1999 ?
+Quel acteur tient le rôle principal de « Pola X » de [[Leos Carax]], sorti en 1999 ?
 
 ###### Description
 

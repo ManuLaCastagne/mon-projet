@@ -39,7 +39,7 @@ Quel poète, célèbre pour son œuvre "[[Éve]]", a fondé en 1900 la revue soc
 
 ###### Description
 
-[[Charles Péguy]] était un écrivain et poète français, né le 7 janvier 1873 à [[Orléans]] et mort le 5 septembre 1914 à [[Villeroy]], en plein début de la Première Guerre mondiale. 
+[[Charles Péguy]] était un écrivain et poète français, né le 7 janvier 1873 à [[Orléans]] et mort le 5 septembre 1914 à [[Villeroy]], en plein début de la [[Première Guerre mondiale]]. 
 
 Bien que souvent associé au [[Catholicisme]], [[Péguy]] a d'abord été un ardent socialiste dans sa jeunesse, marquant un parcours littéraire qui a influencé de nombreux écrivains du XXe siècle, dont [[Albert Camus]]. 
 

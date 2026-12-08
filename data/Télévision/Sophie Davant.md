@@ -31,6 +31,6 @@ Quel est le nom de la présentatrice qui anime l'émission [[Affaire conclue]] s
 
 [[Sophie Davant]] est une animatrice de télévision française née en 1963 à [[Bordeaux]]. 
 
-Elle est surtout connue pour avoir présenté l'émission "C'est au programme" sur [[France 2]] pendant près de 20 ans, de 1998 à 2019, et "Affaire conclue" depuis 2017. 
+Elle est surtout connue pour avoir présenté l'émission "C'est au programme" sur [[France 2]] pendant près de 20 ans, de 1998 à 2019, et "[[Affaire conclue]]" depuis 2017. 
 
 Elle a également co-animé plusieurs éditions du [[Téléthon]], renforçant son image d'animatrice engagée auprès du public.

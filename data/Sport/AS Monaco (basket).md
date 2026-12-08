@@ -32,7 +32,7 @@ Quel club de la Principauté a remporté en 2021 l'Eurocoupe, premier trophée e
 
 ###### Description
 
-[[AS Monaco Basket]], souvent abrégé en Roca Team, est un club de basket-ball basé en Principauté de [[Monaco]], qui a été fondé en 1928. Bien que le club ait connu plusieurs succès nationaux, c'est après la seconde guerre mondiale qu'il commence à s'illustrer plus largement, notamment en accédant pour la première fois à la première division française en 1973. Fait étonnant, [[AS Monaco Basket]] a remporté en 2018 et 2021 la [[Basketball Champions League]], marquant ainsi son empreinte sur la scène européenne malgré la petite taille de la principauté. Contrairement à ce que l'on pourrait croire, [[Monaco]], célèbre pour son Grand Prix de Formule 1, est aussi une ville de naissance majeure pour des talents sportifs variés, y compris dans le basket-ball.
+[[AS Monaco Basket]], souvent abrégé en Roca Team, est un club de basket-ball basé en Principauté de [[Monaco]], qui a été fondé en 1928. Bien que le club ait connu plusieurs succès nationaux, c'est après la seconde guerre mondiale qu'il commence à s'illustrer plus largement, notamment en accédant pour la première fois à la première division française en 1973. Fait étonnant, [[AS Monaco Basket]] a remporté en 2018 et 2021 la [[Basketball Champions League]], marquant ainsi son empreinte sur la scène européenne malgré la petite taille de la principauté. Contrairement à ce que l'on pourrait croire, [[Monaco]], célèbre pour son Grand Prix de [[Formule 1]], est aussi une ville de naissance majeure pour des talents sportifs variés, y compris dans le basket-ball.
 
 ###### Archives questions
 

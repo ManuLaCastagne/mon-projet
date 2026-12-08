@@ -32,7 +32,7 @@ Quel dirigeant français a été président de la [[Fédération Internationale 
 
 [[Jean Todt]] est né à [[Pierrefort]], en France, le 25 février 1946. 
 
-Connu dans le monde du sport automobile, il a notamment dirigé la Scuderia [[Ferrari]] en tant que directeur de l'écurie de Formule 1, remportant six titres de champion du monde des constructeurs de 1999 à 2004. 
+Connu dans le monde du sport automobile, il a notamment dirigé la Scuderia [[Ferrari]] en tant que directeur de l'écurie de [[Formule 1]], remportant six titres de champion du monde des constructeurs de 1999 à 2004. 
 
 Un fait étonnant à son sujet est qu'avant sa brillante carrière dans la gestion d'écuries de course, [[Jean Todt]] a débuté comme copilote de rallye, remportant en 1981 le titre de champion du monde des rallyes en tant que copilote avec le pilote [[Guy Fréquelin]]. 
 

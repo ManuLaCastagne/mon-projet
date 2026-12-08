@@ -41,4 +41,4 @@ Il a eu l'honneur de jouer dans quatre pays différents tout au long de sa carri
 
 Il est également célèbre pour être le premier joueur de première ligne français à atteindre le cap des 100 sélections avec l'équipe nationale, accomplissement qu'il a réalisé en 2007. 
 
-Fait peu connu : [[Christian Califano]] a aussi participé à l'édition 2008 de l'émission "Pékin Express", démontrant ainsi ses talents bien au-delà des terrains de rugby.
+Fait peu connu : [[Christian Califano]] a aussi participé à l'édition 2008 de l'émission "[[Pékin Express]]", démontrant ainsi ses talents bien au-delà des terrains de rugby.

@@ -43,7 +43,7 @@ Dans quelle ville [[Jeanne d'Arc]] fit-elle sacrer [[Charles VII]] le 17 juillet
 
 [[Reims]] se situe dans le département de la [[Géographie/Marne]] en région [[Grand Est]] en France, et est souvent surnommée la "cité des sacres". 
 
-Elle est célèbre pour sa [[Cathédrale Notre-Dame de Reims]], un chef-d'œuvre de l'architecture gothique, où 33 rois de France ont été couronnés, dont le premier fut [[Louis VIII le Lion]] en 1223. 
+Elle est célèbre pour sa [[Cathédrale Notre-Dame de Reims]], un chef-d'œuvre de l'architecture gothique, où 33 [[Rois de France|rois de France]] ont été couronnés, dont le premier fut [[Louis VIII le Lion]] en 1223. 
 
 Un fait étonnant sur Reims est qu'elle abrite, dans ses sous-sols, près de 250 kilomètres de caves à champagne, ce qui en fait la capitale mondiale du champagne, avec des noms prestigieux comme [[Veuve Clicquot]] et [[Taittinger]]. 
 

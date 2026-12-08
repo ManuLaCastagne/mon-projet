@@ -25,7 +25,7 @@ culture_g_justification: "Film Marvel important pour l'introduction de Doctor St
 
 ###### Questions
 
-Quel personnage incarné par Benedict Cumberbatch a fait ses débuts dans l'univers cinématographique [[Marvel]] en 2016, sous la direction de [[Scott Derrickson]] ?
+Quel personnage incarné par [[Benedict Cumberbatch]] a fait ses débuts dans l'univers cinématographique [[Marvel]] en 2016, sous la direction de [[Scott Derrickson]] ?
 
 Quel film réalisé par [[Sam Raimi]] en 2022 explore les dimensions parallèles d'un univers connecté mettant en scène des super-héros ?
 

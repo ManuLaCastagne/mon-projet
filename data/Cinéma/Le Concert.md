@@ -31,7 +31,7 @@ culture_g_justification: "Le concert cinéma relie musique et projection, mais r
 
 Quel événement annuel a été créé en 2007 par l'Orchestre Philharmonique de Radio France et permet de découvrir des chefs-d'œuvre du cinéma avec une interprétation musicale en direct ? 
 
-Comment s'appelle la représentation spéciale organisée au Festival de Cannes de 2005, où le film [[Le Seigneur des Anneaux]] a été accompagné par une performance live de l'orchestre ? 
+Comment s'appelle la représentation spéciale organisée au [[Festival de Cannes]] de 2005, où le film [[Le Seigneur des Anneaux]] a été accompagné par une performance live de l'orchestre ? 
 
 Quel spectacle alliant musique et cinéma en direct met en scène depuis 2011 des classiques comme [[Star Wars]], [[Harry Potter]] et [[Indiana Jones]] pour une expérience immersive unique ?
 

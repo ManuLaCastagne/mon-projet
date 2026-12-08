@@ -35,10 +35,10 @@ Quel sport de combat, dont le nom se traduit par "la voie des pieds et des poing
 
 ###### Description
 
-Le [[Taekwondo]] est un art martial d'origine coréenne qui a vu le jour dans la ville de [[Seoul]] après la fin de la Seconde Guerre mondiale, en [[1945]].
+Le [[Taekwondo]] est un art martial d'origine coréenne qui a vu le jour dans la ville de [[Seoul]] après la fin de la [[Seconde Guerre mondiale]], en [[1945]].
 
 Ce sport combine des techniques de combat, de défense personnelle, des exercices physiques ainsi que de la méditation.
 
-Étonnamment, le [[Taekwondo]] a été inclus pour la première fois comme sport olympique en [[2000]], lors des Jeux olympiques de [[Sydney]].
+Étonnamment, le [[Taekwondo]] a été inclus pour la première fois comme sport olympique en [[2000]], lors des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]].
 
 D'un point de vue des records, [[Steven Lopez]], un célèbre pratiquant américano-cubain, est le premier à avoir remporté trois titres consécutifs de champion du monde entre [[2001]] et [[2005]].

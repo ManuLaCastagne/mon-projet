@@ -41,6 +41,6 @@ En 1978, quel écrivain a remporté le [[Prix Goncourt]] avec son roman [[Rue de
 
 Il a remporté le [[Prix Nobel de Littérature]] en 2014, et avait déjà été récompensé par le [[Prix Goncourt]] en 1978 pour son roman "[[Rue des Boutiques Obscures]]". 
 
-Fait étonnant, [[Patrick Modiano]] détient le record français du plus jeune auteur à avoir reçu le [[Grand Prix du Roman]] de l'Académie française, qu'il a obtenu en 1972 à seulement 27 ans pour son œuvre "[[Les Boulevards de ceinture]]".
+Fait étonnant, [[Patrick Modiano]] détient le record français du plus jeune auteur à avoir reçu le [[Grand Prix du Roman]] de l'[[Académie française]], qu'il a obtenu en 1972 à seulement 27 ans pour son œuvre "[[Les Boulevards de ceinture]]".
 
 Son écriture particulière, caractérisée par des phrases courtes et une atmosphère énigmatique, continue de fasciner un large public à travers le monde.

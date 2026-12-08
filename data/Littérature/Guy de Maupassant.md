@@ -41,7 +41,7 @@ Qui est l'auteur prolifique du célèbre roman "[[Bel-Ami]]", publié en 1885, q
 
 [[Guy de Maupassant]] est un écrivain français né le 5 août 1850 à [[Tourville-sur-Arques]], en Normandie, et mort le 6 juillet 1893 à [[Paris]]. 
 
-Il est particulièrement connu pour ses nouvelles, dont "Boule de Suif", publiée en 1880, qui est souvent considérée comme un chef-d'œuvre de la littérature réaliste. 
+Il est particulièrement connu pour ses nouvelles, dont "[[Boule de Suif]]", publiée en 1880, qui est souvent considérée comme un chef-d'œuvre de la littérature réaliste. 
 
 Un fait peu connu sur [[Maupassant]] est qu'il a écrit environ 300 nouvelles, 6 romans, 3 récits de voyage et une pièce de théâtre, ce qui témoigne de sa prolifique carrière littéraire. 
 

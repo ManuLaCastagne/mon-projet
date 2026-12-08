@@ -41,7 +41,7 @@ Quelle ville anatolienne, appelée Ancyre dans l'Antiquité, fut la capitale de 
 
 ###### Description
 
-[[Ankara]], capitale de la [[Turquie]], est située au centre de l’Anatolie centrale, une région caractérisée par ses plateaux ondulés et ses collines. Elle est devenue la capitale du pays en 1923, succédant à [[Istanbul]] après la guerre d'indépendance turque. Ce changement, effectué sous la direction de [[Mustafa Kemal Atatürk]], visait à mieux centrer le pouvoir politique au cœur du pays nouvellement républicain. Ankara est également réputée pour le [[Mausolée d'Atatürk]], achevé en 1953, qui est un monument emblématique honorant le fondateur de la République turque.
+[[Ankara]], capitale de la [[Turquie]], est située au centre de l’[[Anatolie]] centrale, une région caractérisée par ses plateaux ondulés et ses collines. Elle est devenue la capitale du pays en 1923, succédant à [[Istanbul]] après la guerre d'indépendance turque. Ce changement, effectué sous la direction de [[Mustafa Kemal Atatürk]], visait à mieux centrer le pouvoir politique au cœur du pays nouvellement républicain. Ankara est également réputée pour le [[Mausolée d'Atatürk]], achevé en 1953, qui est un monument emblématique honorant le fondateur de la République turque.
 
 ###### Archives questions
 

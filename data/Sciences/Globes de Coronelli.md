@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle paire de sphères géantes, terrestre et céleste, a été réalisée à Paris de 1681 à 1683 pour Louis XIV et se trouve à la [[Bibliothèque nationale de France]] ?
+Quelle paire de sphères géantes, terrestre et céleste, a été réalisée à Paris de 1681 à 1683 pour [[Louis XIV]] et se trouve à la [[Bibliothèque nationale de France]] ?
 
 ###### Description
 

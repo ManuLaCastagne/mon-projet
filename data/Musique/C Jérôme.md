@@ -27,7 +27,7 @@ culture_g_justification: "Chanteur populaire des années 1970 identifiable par q
 
 ###### Questions
 
-Sous quel nom connaît-on mieux le chanteur Claude Dhotel qui a interprété des succès comme "La petite fille 73", "Kiss me" et "C'est moi" ?
+Sous quel nom connaît-on mieux le chanteur [[Claude Dhotel]] qui a interprété des succès comme "La petite fille 73", "Kiss me" et "C'est moi" ?
 ###### Description
 
 Le chanteur français [[C Jérôme]], de son vrai nom [[Claude Dhotel]], a connu un succès fulgurant dans les années 1970 grâce à des titres populaires tels que "Kiss Me" et "C’est moi". 

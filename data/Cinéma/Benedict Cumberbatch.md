@@ -27,7 +27,7 @@ Quel acteur a incarné un célèbre détective dans la série télévisée brita
 
 Dans quel film de l'univers [[Marvel]] retrouve-t-on l'acteur qui prête sa voix et sa silhouette à [[Smaug]] dans [[Le Hobbit]] ?
 
-Quel acteur a été nommé à l'[[Oscar du meilleur acteur]] pour son rôle dans [[The Imitation Game]] en 2015 en interprétant Alan Turing ?
+Quel acteur a été nommé à l'[[Oscar du meilleur acteur]] pour son rôle dans [[The Imitation Game]] en 2015 en interprétant [[Alan Turing]] ?
 
 ###### Description
 

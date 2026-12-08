@@ -41,7 +41,7 @@ Quel sanctuaire gothique de la Beauce a reçu au début du XVIe siècle une flè
 
 ###### Description
 
-La [[Cathédrale de Chartres]], située à [[Chartres]] dans le département d'Eure-et-Loir en France, est un chef-d'œuvre de l'architecture gothique dont la construction principale s'est effectuée entre 1194 et 1220. 
+La [[Cathédrale de Chartres]], située à [[Chartres]] dans le département d'[[Eure-et-Loir]] en France, est un chef-d'œuvre de l'architecture gothique dont la construction principale s'est effectuée entre 1194 et 1220. 
 
 Inscrite au patrimoine mondial de l'UNESCO, elle est réputée pour ses magnifiques vitraux, dont 80 % sont d'origine et datent du [[XIIIe siècle]], représentant une surface totale impressionnante de 2 600 mètres carrés. 
 

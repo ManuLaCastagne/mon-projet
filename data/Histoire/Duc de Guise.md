@@ -37,7 +37,7 @@ Qui était le chef militaire lors de la célèbre [[Bataille de Saint-Denis]] en
 
 Le titre de [[Duc de Guise]] a été créé en 1528 par [[François Ier]] pour honorer [[Claude de Lorraine]], premier à être investi de ce titre. 
 
-Le duc [[Henri Ier de Guise]], connu pour son rôle prépondérant dans la [[Sainte Ligue Catholique]], a orchestré le célèbre massacre de la [[Saint-Barthélemy]] en 1572, un événement marquant des Guerres de Religion en France. 
+Le duc [[Henri Ier de Guise]], connu pour son rôle prépondérant dans la [[Sainte Ligue Catholique]], a orchestré le célèbre massacre de la [[Saint-Barthélemy]] en 1572, un événement marquant des [[Guerres de Religion]] en France. 
 
 Un fait étonnant et peu connu est que le duc [[Henri III de Guise]], petit-fils de Claude de Lorraine, fut assassiné au château de Blois sur ordre de [[Henri III]] le 23 décembre 1588, marquant l'un des rares cas de meurtre politique commandité par un roi de France. 
 

@@ -31,7 +31,7 @@ revue_claude: 2026-11-23
 
 Dans les 4 premières saisons de la série "[[21 Jump Street]]", quel acteur américain incarne l'officier Tom Hanson ?
 
-Qui incarne le rôle du chocolatier Willy Wonka en 2005 dans le film de Tim Burton ?
+Qui incarne le rôle du chocolatier Willy Wonka en 2005 dans le film de [[Tim Burton]] ?
 
 En 1993, qui a joué aux côtés de [[Leonardo DiCaprio]] dans le film réalisé par [[Lasse Hallström]] : [[Gilbert Grape]] ?
 
@@ -47,11 +47,11 @@ Johnny Depp a été nommé à trois reprises aux Oscars du cinéma, la première
 
 Ses relations notable sont :
 
-- **Winona Ryder** (1989–1993) : Actrice avec qui il a été fiancé. Depp s’était fait tatouer “Winona Forever”, qu’il a ensuite modifié en “Wino Forever” après leur rupture. 
+- **[[Winona Ryder]]** (1989–1993) : Actrice avec qui il a été fiancé. Depp s’était fait tatouer “Winona Forever”, qu’il a ensuite modifié en “Wino Forever” après leur rupture. 
     
-- **Kate Moss** (1994–1998) : Mannequin britannique. Leur relation passionnée a souvent fait la une des tabloïds. 
+- **[[Kate Moss]]** (1994–1998) : Mannequin britannique. Leur relation passionnée a souvent fait la une des tabloïds. 
     
-- **Vanessa Paradis** (1998–2012) : Chanteuse et actrice française. Ils ont eu deux enfants ensemble : Lily-Rose (1999) et Jack (2002). Bien qu’ils ne se soient jamais mariés, leur relation a duré 14 ans.
+- **[[Vanessa Paradis]]** (1998–2012) : Chanteuse et actrice française. Ils ont eu deux enfants ensemble : Lily-Rose (1999) et Jack (2002). Bien qu’ils ne se soient jamais mariés, leur relation a duré 14 ans.
 
 ###### Archives questions
 

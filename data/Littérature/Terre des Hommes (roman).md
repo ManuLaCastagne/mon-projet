@@ -40,4 +40,4 @@ Ce livre est notamment célèbre pour le récit poignant du crash dans le déser
 
 Un fait étonnant est que ce roman pensé par le [[Grand Prix du Roman de l'Académie française]] l'année de sa sortie, confirmant le statut de [[Saint-Exupéry]] comme l'un des auteurs les plus respectés de son temps. 
 
-En 1944, [[Antoine de Saint-Exupéry]] a disparu mystérieusement lors d'un vol de reconnaissance pendant la Seconde Guerre mondiale, un mystère qui a seulement trouvé une réponse partielle en 1998 lorsque des débris de son avion ont été retrouvés au large de [[Marseille]].
+En 1944, [[Antoine de Saint-Exupéry]] a disparu mystérieusement lors d'un vol de reconnaissance pendant la [[Seconde Guerre mondiale]], un mystère qui a seulement trouvé une réponse partielle en 1998 lorsque des débris de son avion ont été retrouvés au large de [[Marseille]].

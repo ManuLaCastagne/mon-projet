@@ -26,7 +26,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel sport de combat des Jeux olympiques antiques autorisait presque toutes les techniques, sauf de mettre le doigt dans l'œil de l'adversaire ?
+Quel sport de combat des [[Jeux Olympiques|Jeux olympiques]] antiques autorisait presque toutes les techniques, sauf de mettre le doigt dans l'œil de l'adversaire ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ Quel auteur possédait une maison transformée en musée en 1950 à Rochefort , 
 
 Quel pseudonyme l'écrivain [[Julien Viaud]] a-t-il adopté pour signer ses œuvres littéraires, notamment le roman [[Aziyadé]] paru en 1879 ?
 
-Quel auteur de "Pêcheur d'Islande" a été élu en 1891 au fauteuil numéro 13 par l'Académie française, un honneur rare pour un auteur de son époque ?
+Quel auteur de "[[Pêcheur d'Islande]]" a été élu en 1891 au fauteuil numéro 13 par l'[[Académie française]], un honneur rare pour un auteur de son époque ?
 
 ###### Description
 

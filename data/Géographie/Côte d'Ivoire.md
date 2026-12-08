@@ -32,7 +32,7 @@ culture_g_justification: "Pays ouest-africain rentable grâce au cacao, à Yamou
 ![[Carte_Côte d'Ivoire.png]]
 ###### Questions
 
-Quel pays africain abrite la basilique Notre-Dame de la Paix, qui est considérée comme l'une des plus grandes églises du monde, construite à [[Yamoussoukro]] en 1989 ?
+Quel pays africain abrite la basilique [[Notre-Dame de la paix|Notre-Dame de la Paix]], qui est considérée comme l'une des plus grandes églises du monde, construite à [[Yamoussoukro]] en 1989 ?
 
 Dans quel pays se trouve le parc national de [[Taï]], un site inscrit au patrimoine mondial de l'[[UNESCO]] en 1982, connu pour sa biodiversité exceptionnelle et étant l'un des derniers sanctuaires pour les chimpanzés pygmées ?
 

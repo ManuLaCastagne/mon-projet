@@ -44,4 +44,4 @@ Reconstruite sous [[Napoléon III]], la façade actuelle date de 1889, et ce bâ
 
 Un fait étonnant est que la grande coupole centrale de [[La Sorbonne]] abrite un pendule de [[Foucault]], qui est l'un des rares pendules fonctionnants en dehors du [[Panthéon]]. 
 
-Dans son histoire, l'université a accueilli de nombreux penseurs célèbres, tels que [[Marie Curie]], qui y enseigna et devint la première femme à recevoir deux prix Nobel, en 1903 et 1911.
+Dans son histoire, l'université a accueilli de nombreux penseurs célèbres, tels que [[Marie Curie]], qui y enseigna et devint la [[première femme]] à recevoir deux prix Nobel, en 1903 et 1911.

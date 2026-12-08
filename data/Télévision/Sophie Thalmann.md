@@ -28,7 +28,7 @@ culture_g_justification: "Miss France 1998 et animatrice occasionnelle, connue m
 
 Quelle [[Miss France]] a dit a [[Jean-Pierre Foucault]] qu'elle allait prendre sa place à la TV ? <!-- score: 4 -->
 
-Quelle Miss France 1998 a présenté "Combien ça coûte ?" diffusée sur [[TF1]] ?
+Quelle [[Miss France]] 1998 a présenté "Combien ça coûte ?" diffusée sur [[TF1]] ?
 ###### Description
 
 [[Sophie Thalmann]], née le 7 mai 1976 à [[Bar-le-Duc]], est une personnalité française connue pour ses apparitions à la télévision et son titre de [[Miss France 1998]]. 

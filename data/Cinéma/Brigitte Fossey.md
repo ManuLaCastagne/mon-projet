@@ -31,7 +31,7 @@ Quel jeune fille a joué dans le film de guerre français «[[Jeux interdits]]»
 Quelle actrice française a pris part au film «[[La Boum]]» réalisé par [[Claude Pinoteau]] en [[1980]], incarnant le rôle de la mère de [[Sophie Marceau]] ?
 ###### Description
 
-[[Brigitte Fossey]] est née à [[Tourcoing]], dans le nord de la France, en 1946, et elle a commencé sa carrière très jeune dans le film iconique "Jeux interdits" en 1952, alors qu'elle avait seulement 6 ans. 
+[[Brigitte Fossey]] est née à [[Tourcoing]], dans le nord de la France, en 1946, et elle a commencé sa carrière très jeune dans le film iconique "[[Jeux interdits]]" en 1952, alors qu'elle avait seulement 6 ans. 
 
 Après une pause pour ses études, elle est revenue sur le devant de la scène en devenant l'une des figures marquantes du cinéma français dans les années 1970 et 1980, notamment grâce à des rôles dans des films comme "La Boum" et "[[Le Grand Meaulnes]]". 
 

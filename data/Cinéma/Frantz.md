@@ -25,7 +25,7 @@ culture_g_justification: "Film notable de François Ozon sur la mémoire de la P
 
 ###### Questions
 
-Quel film réalisé par [[François Ozon]] aborde le thème de la réconciliation franco-allemande et se déroule après la Première Guerre mondiale, sorti en [[2016]] ?
+Quel film réalisé par [[François Ozon]] aborde le thème de la réconciliation franco-allemande et se déroule après la [[Première Guerre mondiale]], sorti en [[2016]] ?
 
 Quel est le titre du film dramatique en noir et blanc qui a valu à [[Pierre Niney]] une nomination au [[César du meilleur acteur]] en [[2017]] ?
 
@@ -33,7 +33,7 @@ Quel film, dont le scénario est inspiré de [[L’Œuvre]] d'[[Ernst Lubitsch]]
 
 ###### Description
 
-[[Frantz]] est un film réalisé par [[François Ozon]] sorti en [[2016]], qui se déroule juste après la Première Guerre mondiale. L'histoire suit [[Anna]], une jeune Allemande née à [[Quedlinburg]], en deuil après la mort de son fiancé [[Frantz]], lorsqu'elle rencontre un mystérieux Français, [[Adrien]], venu fleurir la tombe de ce dernier. 
+[[Frantz]] est un film réalisé par [[François Ozon]] sorti en [[2016]], qui se déroule juste après la [[Première Guerre mondiale]]. L'histoire suit [[Anna]], une jeune Allemande née à [[Quedlinburg]], en deuil après la mort de son fiancé [[Frantz]], lorsqu'elle rencontre un mystérieux Français, [[Adrien]], venu fleurir la tombe de ce dernier. 
 
 Un fait surprenant sur "Frantz" est que le film a été tourné en noir et blanc, à l'exception de certaines scènes en couleur qui viennent accentuer des moments clés, une approche rare pour un film contemporain. 
 

@@ -30,9 +30,9 @@ revue_claude: 2026-11-26
 
 ###### Questions
 
-Quel ténor français est allé étudier le chant à Naples en 1921 auprès de [[Fernando De Lucia]] ?
+Quel ténor français est allé étudier le chant à [[Naples]] en 1921 auprès de [[Fernando De Lucia]] ?
 
-Quel ténor français a chanté pour la première fois au [[Metropolitan Opera]] de New York en 1931, dans « Roméo et Juliette », « Faust » et « Aida » ?
+Quel ténor français a chanté pour la première fois au [[Metropolitan Opera]] de New York en 1931, dans « [[Roméo et Juliette]] », « Faust » et « Aida » ?
 
 Quel ténor français a fait ses adieux à la scène en 1953 à l'[[Opéra-Comique]] dans « [[Pagliacci|Paillasse]] » ?
 

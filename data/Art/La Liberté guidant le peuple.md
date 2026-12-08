@@ -35,7 +35,7 @@ Quel tableau de [[Eugène Delacroix]], peint en 1830, représente une scène sym
 
 Quel tableau, présenté au Salon de 1831 sous le titre « Scènes de barricades », montre un gamin brandissant deux pistolets ?
 
-Quel tableau de 1830, où l'on aperçoit au loin les tours de [[Cathédrale Notre-Dame de Paris|Notre-Dame]], s'inspire des Trois Glorieuses ?
+Quel tableau de 1830, où l'on aperçoit au loin les tours de [[Cathédrale Notre-Dame de Paris|Notre-Dame]], s'inspire des [[Trois Glorieuses]] ?
 
 ###### Description
 

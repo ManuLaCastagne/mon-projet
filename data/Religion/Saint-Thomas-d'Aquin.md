@@ -40,7 +40,7 @@ Il a rejoint l'ordre des dominicains à l'âge de 19 ans, en 1244, ce qui a fort
 
 Un fait étonnant à propos de [[Saint-Thomas-d'Aquin]] est qu'il aurait dicté jusqu'à quatre œuvres simultanément à quatre secrétaires différents, une capacité qui témoigne de son génie intellectuel prodigieux. 
 
-Il est mort en 1274, et la rapidité avec laquelle il a été canonisé, en 1323 par le pape [[Jean XXII]], est un record pour l'époque, montrant l'impact considérable de son enseignement sur l'Église catholique.
+Il est mort en 1274, et la rapidité avec laquelle il a été canonisé, en 1323 par le pape [[Jean XXII]], est un record pour l'époque, montrant l'impact considérable de son enseignement sur l'[[Église catholique]].
 
 ###### Archives questions
 

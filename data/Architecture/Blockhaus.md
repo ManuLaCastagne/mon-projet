@@ -35,9 +35,9 @@ Quel mot d'origine allemande désigne une casemate ?
 
 ###### Description
 
-Les [[Blockhaus]] sont des structures en béton armé, souvent utilisées pour la défense militaire, et très répandues sur la côte atlantique d'Europe, particulièrement en France avec le [[Mur de l'Atlantique]] construit sous les ordres de [[Hitler]] pendant la Seconde Guerre mondiale.
+Les [[Blockhaus]] sont des structures en béton armé, souvent utilisées pour la défense militaire, et très répandues sur la côte atlantique d'Europe, particulièrement en France avec le [[Mur de l'Atlantique]] construit sous les ordres de [[Hitler]] pendant la [[Seconde Guerre mondiale]].
 
-Un exemple étonnant est le [[Blockhaus d'Éperlecques]], situé dans le Pas-de-Calais, qui est le plus grand blockhaus d'Europe continentale, construit entre 1943 et 1944 comme base de lancement pour les fusées [[V2]] lors du conflit mondial.
+Un exemple étonnant est le [[Blockhaus d'Éperlecques]], situé dans le [[Pas-de-Calais]], qui est le plus grand blockhaus d'Europe continentale, construit entre 1943 et 1944 comme base de lancement pour les fusées [[V2]] lors du conflit mondial.
 
 Le Blockhaus de la [[Hohenzollern]] a été construit en 1920 par l’ingénieur allemand [[Leo Winkel]], et il est fameux pour avoir survécu aux bombardements alliés sans subir de dommages majeurs, prouvant ainsi la résistance et l'ingéniosité de ces constructions.
 

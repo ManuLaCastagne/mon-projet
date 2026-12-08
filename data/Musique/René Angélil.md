@@ -39,8 +39,8 @@ Qui était l'époux et le manager de [[Céline Dion]] pendant sa carrière music
 
 [[René Angélil]] est une figure emblématique du monde de la musique, notamment reconnu comme le talentueux manager et mari de la chanteuse [[Céline Dion]]. 
 
-Né à Montréal en 1942, il a commencé sa carrière musicale dans les années 1960 avec le groupe [[Les Baronets]], avant de se consacrer avec succès à la gestion de talents. 
+Né à [[Montréal]] en 1942, il a commencé sa carrière musicale dans les années 1960 avec le groupe [[Les Baronets]], avant de se consacrer avec succès à la gestion de talents. 
 
-Un fait étonnant sur René est qu'il aurait misé l'avenir de [[Céline Dion]] sur une table de poker à Las Vegas en 1981, persuadé du potentiel hors du commun de la jeune chanteuse. Ce pari audacieux s'est avéré payant puisqu'il l'a accompagnée vers une carrière internationale couronnée de succès. 
+Un fait étonnant sur René est qu'il aurait misé l'avenir de [[Céline Dion]] sur une table de poker à [[Las Vegas]] en 1981, persuadé du potentiel hors du commun de la jeune chanteuse. Ce pari audacieux s'est avéré payant puisqu'il l'a accompagnée vers une carrière internationale couronnée de succès. 
 
 Il a été décoré de l'Ordre du Canada en 2013, soulignant son influence notable sur l'industrie musicale à travers le monde.

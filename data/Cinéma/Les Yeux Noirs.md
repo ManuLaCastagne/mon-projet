@@ -35,7 +35,7 @@ Les Yeux Noirs est une œuvre cinématographique réalisée par [[Nikita Mikhalk
 
 Basé sur plusieurs nouvelles d’[[Anton Tchekhov]], ce film raconte l'histoire d'un homme marié, [[Romano]], interprété par [[Marcello Mastroianni]], qui tombe amoureux d'une jeune Russe nommée [[Anna]]. 
 
-Grâce à sa performance remarquable, [[Marcello Mastroianni]] a été récompensé du prix du meilleur acteur au Festival de Cannes en 1987. 
+Grâce à sa performance remarquable, [[Marcello Mastroianni]] a été récompensé du prix du meilleur acteur au [[Festival de Cannes]] en 1987. 
 
 La musique du film, qui accentue l’émotion des scènes romantiques et mélancoliques, a été composée par [[Francis Lai]], ajoutant ainsi une touche inoubliable à cette œuvre poignante.
 

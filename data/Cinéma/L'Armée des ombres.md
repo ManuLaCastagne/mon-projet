@@ -29,7 +29,7 @@ culture_g_justification: "Chef-d'œuvre du cinéma français et référence sur 
 
 ###### Questions
 
-Quel film réalisé par [[Jean-Pierre Melville]] en 1969, largement considéré comme un chef-d'œuvre du cinéma français, met en scène la Résistance intérieure française pendant la Seconde Guerre mondiale ?
+Quel film réalisé par [[Jean-Pierre Melville]] en 1969, largement considéré comme un chef-d'œuvre du cinéma français, met en scène la Résistance intérieure française pendant la [[Seconde Guerre mondiale]] ?
 
 Dans quel film de 1969 [[Lino Ventura]] interprète-t-il le personnage principal, un ancien ingénieur qui rejoint les Forces françaises de l'intérieur pour lutter contre l'occupation nazie ?
 

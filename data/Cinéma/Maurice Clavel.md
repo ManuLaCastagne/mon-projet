@@ -32,7 +32,7 @@ Quel écrivain quitte le plateau d'« [[À armes égales]] » en décembre 1971 
 
 Quel écrivain fonde en 1971 avec [[Jean-Paul Sartre]] l'Agence de presse Libération, prélude au quotidien lancé en 1973 ?
 
-Quel chef des FFI d'Eure-et-Loir accueille de Gaulle sur le parvis de la [[cathédrale de Chartres]] en 1944 ?
+Quel chef des FFI d'[[Eure-et-Loir]] accueille de Gaulle sur le parvis de la [[cathédrale de Chartres]] en 1944 ?
 
 Quel écrivain a coadapté et codialogué « [[Les Mariés de l'an II]] » (1971) de [[Jean-Paul Rappeneau]] ?
 
@@ -42,7 +42,7 @@ Quel écrivain a coadapté et codialogué « [[Les Mariés de l'an II]] » (1971
 
 En tant que critique de cinéma, il a souvent partagé ses réflexions sur l'industrie cinématographique au sein de l'émission [[Littérature/Le Masque et la Plume]], diffusée sur [[France Inter]]. 
 
-En 1971, Clavel s'est fait remarquer lors du Festival de Cannes en quittant la cérémonie en protestation contre la censure, marquant ainsi son engagement pour la liberté d'expression. 
+En 1971, Clavel s'est fait remarquer lors du [[Festival de Cannes]] en quittant la cérémonie en protestation contre la censure, marquant ainsi son engagement pour la liberté d'expression. 
 
 Sa carrière littéraire et médiatique a été influencée par ses études à l'[[École Normale Supérieure]] et sa proximité avec des figures du monde intellectuel français telles que [[Jean-Paul Sartre]].
 

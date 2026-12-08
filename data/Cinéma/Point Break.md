@@ -28,7 +28,7 @@ culture_g_justification: "Film culte associant surf, cambriolage, Keanu Reeves, 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/20pRUfg97l53zVfBX0b8Ox" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
-En 1991, quel film avec Patrick Swayze se déroule dans le milieu des surfeurs de Los Angeles où Keanu Reeves, le policier, essaie de s'infiltrer ?
+En 1991, quel film avec [[Patrick Swayze]] se déroule dans le milieu des surfeurs de Los Angeles où [[Keanu Reeves]], le policier, essaie de s'infiltrer ?
 
 Dans quel film culte réalisé par [[Kathryn Bigelow]] peut-on voir [[Keanu Reeves]] incarner un agent du [[FBI]] infiltré parmi des surfeurs en 1991 ?
 

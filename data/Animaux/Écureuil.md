@@ -24,7 +24,7 @@ culture_g_justification: "Animal familier et présent dans plusieurs anecdotes, 
 
 Quel animal a été impliqué dans l'interruption de l'événement sportif [[Championnat de Wimbledon]] en 2017 en se promenant sur le court central ?
 
-Dans quel animal retrouve-t-on un os surnommé "baculum" qui est souvent long et visible à travers la peau chez certaines espèces de [[Rongeurs]] ?
+Dans quel animal retrouve-t-on un [[os]] surnommé "baculum" qui est souvent long et visible à travers la peau chez certaines espèces de [[Rongeurs]] ?
 
 Quel animal, associé au phénomène de "l'éruption de la population" dans les [[Îles Galápagos]] en 2006, a suscité l'intérêt des chercheurs en raison de son impact sur l'écosystème local ?
 

@@ -31,7 +31,7 @@ culture_g_justification: "Actrice française contemporaine identifiable par Dix 
 
 Dans [[Antoinette dans les Cévennes]], film de [[Caroline Vignal]] de 2020, qui joue le rôle principal ce qui lui a valu le [[César de la Meilleure Actrice]] en 2021 ? 
 
-Quelle actrice originaire d'[[Orléans]] fut partenaire de [[Cécile de France]] dans "Mademoiselle de Jonquières" et de [[Virginie Efira]] dans "Reine Victoria" et "Sybil" ?
+Quelle actrice originaire d'[[Orléans]] fut partenaire de [[Cécile de France]] dans "Mademoiselle de Jonquières" et de [[Virginie Efira]] dans "[[Reine Victoria]]" et "Sybil" ?
 
 Dans [[Dix pour cent]], diffusé entre 2015 et 2020, qui joue le rôle de [[Noémie Leclerc]], une assistante maladroite et attachante ?
 

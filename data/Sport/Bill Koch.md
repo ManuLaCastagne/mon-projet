@@ -37,7 +37,7 @@ Quel skieur a révolutionné le [[ski de fond]] en introduisant la technique du 
 
 [[Bill Koch]] est un skieur de fond américain né à [[Brattleboro]], dans l'État du [[Vermont]], le 7 juin 1955. 
 
-Il est devenu célèbre en 1976 en remportant la médaille d'argent lors des Jeux olympiques d'hiver d'[[Innsbruck]], devenant ainsi le premier Américain à monter sur le podium en ski de fond. 
+Il est devenu célèbre en 1976 en remportant la médaille d'argent lors des [[Jeux olympiques d'hiver]] d'[[Innsbruck]], devenant ainsi le premier Américain à monter sur le podium en ski de fond. 
 
 Un fait étonnant à propos de [[Bill Koch]] est qu'il a introduit la technique de patinage dans les compétitions de ski de fond, ce qui a révolutionné la discipline au cours des années 1980. 
 

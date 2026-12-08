@@ -4,5 +4,5 @@ culture_g_justification: "Os important et assez classique en anatomie, avec cepe
 ---
 ###### Questions 
 
-En anatomie, quel nom porte l'os unique du bras qui s'articule à l'omoplate ?
+En anatomie, quel nom porte l'[[os]] unique du bras qui s'articule à l'omoplate ?
 

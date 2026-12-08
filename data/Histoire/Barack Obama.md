@@ -37,7 +37,7 @@ Quel président des [[États-Unis]] a été en fonction lors de l'élimination d
 
 ###### Description
 
-[[Barack Obama]] est né le 4 août 1961 à [[Honolulu]], dans l'État d'[[Hawaï]], aux [[États-Unis]], et a été le 44e président des États-Unis de 2009 à 2017. 
+[[Barack Obama]] est né le 4 août 1961 à [[Honolulu]], dans l'État d'[[Hawaï]], aux [[États-Unis]], et a été le 44e [[Président des États-Unis|président des États-Unis]] de 2009 à 2017. 
 
 Il est le premier président afro-américain de l'histoire des [[États-Unis]], élu à la présidence pour la première fois en novembre 2008. 
 

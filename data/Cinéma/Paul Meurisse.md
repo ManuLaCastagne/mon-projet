@@ -38,7 +38,7 @@ Quel acteur incarne le commissaire Blot dans « [[Le Deuxième Souffle]] » de [
 
 ###### Description
 
-[[Paul Meurisse]] était un acteur français emblématique, né le 21 décembre 1912 à [[Dunkerque]] et décédé le 19 janvier 1979 à [[Neuilly-sur-Seine]]. Il a laissé une empreinte durable dans le cinéma français, notamment grâce à son rôle marquant dans le film à suspense "Les [[Les Diaboliques (roman)]]" de [[Henri-Georges Clouzot]] en 1955, aux côtés de [[Simone Signoret]] et [[Véra Clouzot]]. En 1963, Meurisse a également brillé dans le rôle de l'inspecteur [[Vogel]] dans "Mélodie en sous-sol" réalisé par [[Henri Verneuil]], avec [[Jean Gabin]] et [[Alain Delon]]. Sa carrière s'étend sur plus de quatre décennies, durant lesquelles il a apporté sa touche distinctive à des classiques du cinéma français, incarnant souvent des personnages subtils et complexes.
+[[Paul Meurisse]] était un acteur français emblématique, né le 21 décembre 1912 à [[Dunkerque]] et décédé le 19 janvier 1979 à [[Neuilly-sur-Seine]]. Il a laissé une empreinte durable dans le cinéma français, notamment grâce à son rôle marquant dans le film à suspense "Les [[Les Diaboliques (roman)]]" de [[Henri-Georges Clouzot]] en 1955, aux côtés de [[Simone Signoret]] et [[Véra Clouzot]]. En 1963, Meurisse a également brillé dans le rôle de l'inspecteur [[Vogel]] dans "[[Mélodie en sous-sol]]" réalisé par [[Henri Verneuil]], avec [[Jean Gabin]] et [[Alain Delon]]. Sa carrière s'étend sur plus de quatre décennies, durant lesquelles il a apporté sa touche distinctive à des classiques du cinéma français, incarnant souvent des personnages subtils et complexes.
 
 ###### Archives questions
 

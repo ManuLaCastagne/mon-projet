@@ -29,11 +29,11 @@ culture_g_justification: "Écrivaine liée au Nobel et à Nils Holgersson, const
 
 ###### Questions
 
-Quelle auteure suédoise a été la première femme à recevoir le [[Prix Nobel de littérature]] en 1909 ? <!-- score: 4 -->
+Quelle auteure suédoise a été la [[première femme]] à recevoir le [[Prix Nobel de littérature]] en 1909 ? <!-- score: 4 -->
 
 Quelle écrivaine a écrit le classique pour enfants "[[Le Merveilleux Voyage de Nils Holgersson à travers la Suède]]", publié pour la première fois en 1906 ?
 
-Qui a été la première femme à être élue à l'[[Académie suédoise]], reconnue pour son œuvre littéraire en 1914 ? <!-- score: 4 -->
+Qui a été la [[première femme]] à être élue à l'[[Académie suédoise]], reconnue pour son œuvre littéraire en 1914 ? <!-- score: 4 -->
 
 ###### Description
 

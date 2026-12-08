@@ -34,7 +34,7 @@ Quel prince de [[Monaco]], homonyme contemporain d'un roi Belge, est connu pour 
 
 [[Albert Ier]] de [[Belgique]], né en [[1875]] et mort en [[1934]], a été le troisième roi des Belges, régnant de [[1909]] jusqu'à sa mort. 
 
-Il est souvent surnommé le "roi soldat" pour son rôle actif et son leadership lors de la Première Guerre mondiale, notamment lors de la défense héroïque de son pays face à l'invasion allemande. 
+Il est souvent surnommé le "roi soldat" pour son rôle actif et son leadership lors de la [[Première Guerre mondiale]], notamment lors de la défense héroïque de son pays face à l'invasion allemande. 
 
 Un fait étonnant le concernant est sa passion pour l'alpinisme ; il est décédé des suites d'une chute lors d'une ascension d'une paroi rocheuse à [[Marche-les-Dames]], en [[1934]], ce qui en fait un des rares monarques de l'époque à être mort accidentellement pendant une activité sportive. 
 

@@ -33,7 +33,7 @@ Dans l'[[Ancien Testament]], quelle histoire illustre le récit d'un homme doté
 
 ###### Description
 
-[[Samson]] est un personnage légendaire, célèbre pour sa force prodigieuse, que l’on retrouve dans le Livre des Juges de l'Ancien Testament datant du VIIIe siècle avant J.-C. 
+[[Samson]] est un personnage légendaire, célèbre pour sa force prodigieuse, que l’on retrouve dans le Livre des Juges de l'[[Ancien Testament]] datant du VIIIe siècle avant J.-C. 
 
 Issu de la tribu d'Israël des [[Danites]], Samson est souvent dépeint comme un héros imprévisible, dont la force est indissociable de ses cheveux non coupés, qui constituent le secret de sa puissance. 
 

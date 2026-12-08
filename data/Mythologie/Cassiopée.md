@@ -37,7 +37,7 @@ Elle prétendait être plus belle que les [[Néréides]], ce qui entraîna la co
 
 En guise de rédemption, elle fut placée par les dieux parmi les constellations, où elle est visible en forme de "[[W]]" dans le ciel nocturne, notamment durant le mois de septembre. 
 
-Un fait étonnant est que Cassiopée est l'une des rares constellations qui soit représentée visiblement inversée à mesure que la Terre tourne, suggérant que de tous les personnages mythiques constellés, Cassiopée est la seule qui subit un tourniquet céleste annuel complet dès lors qu’elle est observable près du Pôle Nord.
+Un fait étonnant est que Cassiopée est l'une des rares constellations qui soit représentée visiblement inversée à mesure que la Terre tourne, suggérant que de tous les personnages mythiques constellés, Cassiopée est la seule qui subit un tourniquet céleste annuel complet dès lors qu’elle est observable près du [[Pôle Nord]].
 
 ###### Archives questions
 

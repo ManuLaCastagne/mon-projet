@@ -29,7 +29,7 @@ culture_g_justification: "Grand second rôle du cinéma français, associé à d
 
 ###### Questions
 
-Quel acteur français a joué dans plus de 200 films et a été décoré de la Légion d'honneur en 1989 ? 
+Quel acteur français a joué dans plus de 200 films et a été décoré de la [[Légion d'honneur]] en 1989 ? 
 
 Quel célèbre acteur, né en 1916 à [[Buenos Aires]], est reconnu pour ses rôles dans des films comme "[[Les Tontons flingueurs]]" et "[[Les Grandes familles]]" ? 
 

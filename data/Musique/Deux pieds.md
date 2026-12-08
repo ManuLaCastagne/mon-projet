@@ -30,7 +30,7 @@ revue_claude: 2026-11-26
 
 ###### Questions
 
-Quelle chanson de [[Thomas Fersen]] figure en deuxième piste de l'album « [[Pièce montée des grands jours]] » (2003), entre « Diane de Poitiers » et « Saint-Jean-du-Doigt » ?
+Quelle chanson de [[Thomas Fersen]] figure en deuxième piste de l'album « [[Pièce montée des grands jours]] » (2003), entre « [[Diane de Poitiers]] » et « Saint-Jean-du-Doigt » ?
 
 ###### Description
 

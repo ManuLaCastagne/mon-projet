@@ -5,5 +5,5 @@ culture_g_justification: "Terme de morphologie osseuse précis, surtout pertinen
 
 ###### Questions 
 
-Quel nom donne-t-on à la surface convexe atriculaire ovoïde d'un os ?
+Quel nom donne-t-on à la surface convexe atriculaire ovoïde d'un [[os]] ?
 

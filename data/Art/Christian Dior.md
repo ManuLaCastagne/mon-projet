@@ -30,7 +30,7 @@ culture_g_justification: "Christian Dior est une référence majeure de la mode,
 
 ###### Questions
 
-Quel couturier légendaire a introduit la silhouette du [[New Look]] en 1947, révolutionnant la mode féminine après la Seconde Guerre mondiale ?
+Quel couturier légendaire a introduit la silhouette du [[New Look]] en 1947, révolutionnant la mode féminine après la [[Seconde Guerre mondiale]] ?
 
 Qui a fondé la célèbre maison de couture française portant son nom en 1946, et est devenu l'une des figures les plus influentes de l'industrie de la mode ?
 
@@ -42,6 +42,6 @@ Quel designer a habillé des stars comme [[Marlene Dietrich]] et [[Ava Gardner]]
 
 Le succès fulgurant de sa première collection, baptisée "New Look" en 1947, a révolutionné la mode féminine de l'époque avec son style caractérisé par des jupes longues et des tailles cintrées. 
 
-Fait étonnant peu connu, lorsque [[Christian Dior]] a lancé son parfum iconique "Miss Dior" en 1947, le nom a été inspiré par sa sœur, [[Catherine Dior]], une figure héroïque de la Résistance française pendant la Seconde Guerre mondiale. 
+Fait étonnant peu connu, lorsque [[Christian Dior]] a lancé son parfum iconique "Miss Dior" en 1947, le nom a été inspiré par sa sœur, [[Catherine Dior]], une figure héroïque de la Résistance française pendant la [[Seconde Guerre mondiale]]. 
 
-Bien que [[Christian Dior]] soit décédé prématurément en 1957, sa maison a continué d'influencer la mode sous la direction de créateurs célèbres comme [[Yves Saint Laurent]] et plus récemment [[Maria Grazia Chiuri]], première femme à diriger les créations de [[Dior]].
+Bien que [[Christian Dior]] soit décédé prématurément en 1957, sa maison a continué d'influencer la mode sous la direction de créateurs célèbres comme [[Yves Saint Laurent]] et plus récemment [[Maria Grazia Chiuri]], [[première femme]] à diriger les créations de [[Dior]].

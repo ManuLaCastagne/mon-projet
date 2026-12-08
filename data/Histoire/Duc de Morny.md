@@ -33,7 +33,7 @@ Quel fils naturel de la [[reine Hortense]], demi-frère de [[Napoléon III]], n�
 
 Quel duc, co-fondateur de [[Le Figaro (journal)]] s'adonnant à la spéculation et aux mondanités, a fondé Deauville en 1860 ? <!-- score: 1 -->
 
-Quel principal conseiller de son demi-frère Napoléon III, l'a aidé dans le coup d'Etat du 2 décembre 1851 ? 
+Quel principal conseiller de son demi-frère [[Napoléon III]], l'a aidé dans le coup d'Etat du 2 décembre 1851 ? 
 ###### Description
 
 [[Charles Auguste Louis Joseph de Morny]], plus connu sous le nom de [[Duc de Morny]], était un prestigieux homme politique et entrepreneur français du XIXe siècle, né en [[1811]] et mort en [[1865]]. 

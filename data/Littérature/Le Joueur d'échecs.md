@@ -27,12 +27,12 @@ culture_g_justification: "Nouvelle célèbre de Stefan Zweig, exploitable par le
 
 ###### Questions
 
-Dans quelle oeuvre de Stefan Zweig un ancien avocat raconte comment il dut sa survie à la pratique d'un jeu de stratégie alors qu'il avait été arrêté par les nazis ?
+Dans quelle oeuvre de [[Stefan Zweig]] un ancien avocat raconte comment il dut sa survie à la pratique d'un jeu de stratégie alors qu'il avait été arrêté par les nazis ?
 
 Quel livre [[Stefan Zweig]] a-t-il écrit en 1942, se basant sur la psychologie et le drame lié au monde des [[échecs]] ?
 
 ###### Description
 
-Le Joueur d’échecs (en allemand : Schachnovelle), également intitulé Nouvelle du jeu d'échecs dans certaines traductions, est un roman court de Stefan Zweig, publié à titre posthume en 1943. C'est la dernière œuvre de Stefan Zweig, qui l'a écrite au Brésil pendant les derniers mois de sa vie, avant son suicide.
+Le Joueur d’échecs (en allemand : Schachnovelle), également intitulé Nouvelle du jeu d'échecs dans certaines traductions, est un roman court de [[Stefan Zweig]], publié à titre posthume en 1943. C'est la dernière œuvre de Stefan Zweig, qui l'a écrite au Brésil pendant les derniers mois de sa vie, avant son suicide.
 
 Sur un paquebot voyageant de [[New York]] à [[Buenos Aires]], se rencontrent deux joueurs d’échecs que tout sépare : le champion du monde en titre, d’origine modeste et tacticien redoutable, et un aristocrate autrichien qui n’a pu pratiquer le jeu que mentalement, isolé dans une prison nazie pendant l'occupation allemande de l'[[Autriche]].

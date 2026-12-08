@@ -32,19 +32,19 @@ revue_claude: 2026-11-24
 
 Quelle actrice fait ses débuts en 1977 dans « [[Cet obscur objet du désir]] » de [[Luis Buñuel]], rôle partagé avec [[Ángela Molina]] ?
 
-Quelle actrice française incarne la James Bond girl Melina Havelock dans « [[Rien que pour vos yeux]] » (1981) ?
+Quelle actrice française incarne la [[James Bond]] girl Melina Havelock dans « [[Rien que pour vos yeux]] » (1981) ?
 
 Quelle actrice a reçu le César de la meilleure actrice en 1990 pour « [[Trop belle pour toi]] » de [[Bertrand Blier]] ?
 
 ###### Description
 
-[[Carole Bouquet]] est une actrice française reconnue pour sa beauté hypnotique et son talent remarquable, notamment dans le film de [[Luis Buñuel]] "Cet obscur objet du désir" sorti en 1977. 
+[[Carole Bouquet]] est une actrice française reconnue pour sa beauté hypnotique et son talent remarquable, notamment dans le film de [[Luis Buñuel]] "[[Cet Obscur Objet du désir|Cet obscur objet du désir]]" sorti en 1977. 
 
 Elle a remporté le César de la meilleure actrice en 1990 pour son rôle dans "Trop belle pour toi" d’[[Bertrand Blier]], ce qui a solidifié sa place parmi les grandes actrices du cinéma français. 
 
 En 1989, elle est devenue l'emblème de la marque de luxe [[Chanel]] en incarnant le célèbre parfum [[Chanel N°5]], une campagne qui a renforcé son statut d'icône glamoureuse mondiale. 
 
-Carole Bouquet a fait une incursion dans le cinéma international, comme avec sa participation au James Bond "For Your Eyes Only" ("Rien que pour vos yeux") en 1981, où elle a joué aux côtés de [[Roger Moore]].
+Carole Bouquet a fait une incursion dans le cinéma international, comme avec sa participation au [[James Bond]] "For Your Eyes Only" ("Rien que pour vos yeux") en 1981, où elle a joué aux côtés de [[Roger Moore]].
 
 ###### Archives questions
 

@@ -39,7 +39,7 @@ Quel auteur, également connu pour son travail dans le cinéma et le théâtre, 
 
 [[Marcel Aymé]], né en 1902 à [[Joigny]], est un écrivain français renommé pour son approche unique du réalisme et du fantastique. 
 
-Il est surtout connu pour ses œuvres telles que "Le Passe-Muraille" et "La Jument verte", mais un fait étonnant concernant [[Marcel Aymé]] est qu'il a failli être Prix Goncourt en 1929 pour son roman "La Table aux crevés", lauréat la même année du Prix Renaudot. 
+Il est surtout connu pour ses œuvres telles que "Le Passe-Muraille" et "La Jument verte", mais un fait étonnant concernant [[Marcel Aymé]] est qu'il a failli être [[Prix Goncourt]] en 1929 pour son roman "La Table aux crevés", lauréat la même année du Prix Renaudot. 
 
 Contrairement à de nombreux écrivains de son époque, [[Marcel Aymé]] a également fait carrière au cinéma et au théâtre, adaptant lui-même plusieurs de ses œuvres pour l'écran et la scène, montrant ainsi sa polyvalence artistique. 
 

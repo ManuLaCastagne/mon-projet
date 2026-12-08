@@ -32,7 +32,7 @@ Quel biathlète français, porte-drapeau de la France aux Jeux de [[Pyeongchang]
 
 Quel biathlète français est le seul à avoir remporté sept fois le classement général de la Coupe du monde, de 2012 à 2018 ?
 
-Quel biathlète est le sportif français le plus titré de l'histoire des Jeux olympiques, été et hiver confondus ?
+Quel biathlète est le sportif français le plus titré de l'histoire des [[Jeux Olympiques|Jeux olympiques]], été et hiver confondus ?
 
 ###### Description
 
@@ -42,7 +42,7 @@ Connu pour son palmarès impressionnant, il a remporté sept fois consécutiveme
 
 Un fait étonnant à son sujet est qu'en 2017, [[Martin Fourcade]] est devenu le premier biathlète à décrocher six médailles d'or lors des championnats du monde de biathlon en une seule édition. 
 
-Il a également été porte-drapeau de l'équipe de [[France]] lors des Jeux olympiques d'hiver de [[Pyeongchang]] en 2018, où il a ajouté trois médailles d'or à son palmarès.
+Il a également été porte-drapeau de l'équipe de [[France]] lors des [[Jeux olympiques d'hiver]] de [[Pyeongchang]] en 2018, où il a ajouté trois médailles d'or à son palmarès.
 
 ###### Archives questions
 

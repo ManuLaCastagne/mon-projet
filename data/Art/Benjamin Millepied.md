@@ -42,6 +42,6 @@ Quel danseur a cofondé la compagnie de danse [[LA Dance Project]] à [[Los Ange
 
 Il a rejoint le [[New York City Ballet]] en 1995 et est devenu premier danseur en 2002, une ascension rapide qui témoigne de son talent exceptionnel. 
 
-En 2010, il a chorégraphié le film "Black Swan" de [[Darren Aronofsky]], où il a notamment rencontré sa future épouse, l'actrice [[Natalie Portman]], une information souvent méconnue mais cruciale de sa carrière. 
+En 2010, il a chorégraphié le film "[[Black Swan]]" de [[Darren Aronofsky]], où il a notamment rencontré sa future épouse, l'actrice [[Natalie Portman]], une information souvent méconnue mais cruciale de sa carrière. 
 
 Fait surprenant, en 2016, Benjamin Millepied a démissionné de son poste de directeur de la danse à l'[[Opéra de Paris]] après seulement un an, illustrant sa quête constante d'innovation et de liberté artistique.

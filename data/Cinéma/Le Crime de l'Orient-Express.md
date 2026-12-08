@@ -27,7 +27,7 @@ culture_g_justification: "Enquête emblématique issue d’Agatha Christie, expl
 
 Quel film réalisé par [[Sidney Lumet]] en [[1974]] est basé sur le roman éponyme d'[[Agatha Christie]] et met en scène le détective belge [[Hercule Poirot]] ?
 
-Dans quel film de [[1974]] peut-on voir l'acteur [[Albert Finney]] incarner le célèbre détective Hercule Poirot, avec une distribution comprenant [[Lauren Bacall]], [[Ingrid Bergman]] et [[Sean Connery]] ?
+Dans quel film de [[1974]] peut-on voir l'acteur [[Albert Finney]] incarner le célèbre détective [[Hercule Poirot]], avec une distribution comprenant [[Lauren Bacall]], [[Ingrid Bergman]] et [[Sean Connery]] ?
 
 Quel film a été réalisé une nouvelle fois en [[2017]] par [[Kenneth Branagh]], qui incarne aussi [[Hercule Poirot]], et où l'on retrouve des acteurs comme [[Johnny Depp]], [[Daisy Ridley]] et [[Michelle Pfeiffer]] ?
 

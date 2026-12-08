@@ -34,7 +34,7 @@ Quel auteur a remporté le [[Prix Goncourt]] en 2009 pour le roman "Trois femmes
 
 Quel écrivain français, né le [[4 juin 1967]] à [[Pithiviers]], a publié son premier livre "Quant au riche avenir" à l'âge de [[17 ans]] ?
 
-Quel dramaturge a vu sa pièce "Papa doit manger" entrer au répertoire de la [[Comédie-Française]] en 2012, devenant ainsi la première femme noire de l'histoire à y être jouée ?
+Quel dramaturge a vu sa pièce "Papa doit manger" entrer au répertoire de la [[Comédie-Française]] en 2012, devenant ainsi la [[première femme]] noire de l'histoire à y être jouée ?
 
 ###### Description
 
@@ -42,6 +42,6 @@ Quel dramaturge a vu sa pièce "Papa doit manger" entrer au répertoire de la [[
 
 Elle a publié son premier roman, "Quant au riche avenir", à seulement 17 ans, en 1985, illustrant son immense talent précoce dans le domaine littéraire.
 
-[[Marie Ndiaye]] est devenue en 2009 la première femme noire à recevoir le prestigieux [[Prix Goncourt]] pour son roman "Trois femmes puissantes".
+[[Marie Ndiaye]] est devenue en 2009 la [[première femme]] noire à recevoir le prestigieux [[Prix Goncourt]] pour son roman "Trois femmes puissantes".
 
 Un fait étonnant sur elle est qu'elle a remporté le [[Prix Femina]] à deux reprises, un exploit rare, d'abord pour "Rosie Carpe" en 2001, puis à nouveau pour la pièce de théâtre "Papa doit manger" en 2003, ce dernier ouvrage faisant d'elle le premier auteur vivant à entrer dans la [[Comédie-Française]].

@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quels Jeux olympiques d'été ont ramené en 2004 les Jeux en Grèce, plus d'un siècle après 1896 ?
+Quels [[Jeux Olympiques|Jeux olympiques]] d'été ont ramené en 2004 les Jeux en Grèce, plus d'un siècle après 1896 ?
 
 ###### Description
 

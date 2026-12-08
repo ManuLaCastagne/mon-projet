@@ -27,7 +27,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel roi capétien, fils d'Hugues Capet, a régné de 996 à 1031 ?
+Quel roi capétien, fils d'[[Hugues Capet]], a régné de 996 à 1031 ?
 
 ###### Description
 

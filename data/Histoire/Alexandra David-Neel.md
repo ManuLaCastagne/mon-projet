@@ -27,7 +27,7 @@ culture_g_justification: "Exploratrice, écrivaine et orientaliste associée à 
 
 ###### Questions
 
-Quelle aventurière française est connue pour avoir été la première femme occidentale à entrer dans la ville de [[Lhassa]], capitale du [[Tibet]], déguisée en pèlerine en [[1924]] ? 
+Quelle aventurière française est connue pour avoir été la [[première femme]] occidentale à entrer dans la ville de [[Lhassa]], capitale du [[Tibet]], déguisée en pèlerine en [[1924]] ? 
 
 Quel écrivain et explorateur a écrit le livre célèbre "Voyage d'une Parisienne à [[Lhassa]]", détaillant son incroyable périple d'exploration à travers l'Asie dans les années [[1920]] ?
 
@@ -37,8 +37,8 @@ Quel personnage féminin important est reconnu comme pionnière des études orie
 
 [[Alexandra David-Neel]] est une exploratrice, orientaliste et écrivaine franco-belge, née en [[1868]], connue pour ses voyages audacieux en [[Asie]] au début du XXème siècle. 
 
-En [[1924]], elle devient célèbre pour être la première femme occidentale à entrer dans la cité interdite de [[Lhassa]], au [[Tibet]], une prouesse exceptionnellement risquée à l'époque. 
+En [[1924]], elle devient célèbre pour être la [[première femme]] occidentale à entrer dans la cité interdite de [[Lhassa]], au [[Tibet]], une prouesse exceptionnellement risquée à l'époque. 
 
 Maître du [[Bouddhisme]] et traductrice accomplie du [[Tibétain]], elle est également reconnue pour son œuvre littéraire, ayant écrit plus de trente livres sur ses aventures et ses études spirituelles. 
 
-Un fait peu connu est qu'elle a été faite Chevalier de la Légion d'honneur en [[1933]], prouvant l'impact exceptionnel de son travail malgré les barrières culturelles et géographiques de son temps.
+Un fait peu connu est qu'elle a été faite [[Chevalier de la Légion d'honneur]] en [[1933]], prouvant l'impact exceptionnel de son travail malgré les barrières culturelles et géographiques de son temps.

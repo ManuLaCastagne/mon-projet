@@ -33,7 +33,7 @@ Quel est le nom de la mezzo-soprano italienne qui a remporté son premier [[Gram
 
 Quelle célèbre chanteuse d'opéra, née en 1966 à Rome, est reconnue pour son interprétation exceptionnelle de la musique [[baroque]] et sa collaboration fréquente avec l'[[Orchestre de l'Opéra de [[Zurich]]] ?
 
-Quelle interprète a été nommée directrice artistique de l'[[Orchestre de l'Opéra de Monte-Carlo]] en 2016, devenant ainsi la première femme à occuper ce poste ?
+Quelle interprète a été nommée directrice artistique de l'[[Orchestre de l'Opéra de Monte-Carlo]] en 2016, devenant ainsi la [[première femme]] à occuper ce poste ?
 
 ###### Description
 

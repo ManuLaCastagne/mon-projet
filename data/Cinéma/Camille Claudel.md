@@ -32,7 +32,7 @@ revue_claude: 2026-11-24
 
 Quel film de [[Bruno Nuytten]] (1988) offre à [[Isabelle Adjani]] le rôle de la sculptrice élève d'[[Auguste Rodin]] ?
 
-Quel film a remporté le César du meilleur film en 1989 ?
+Quel film a remporté le [[César du meilleur film]] en 1989 ?
 
 Dans quel film de 1988 [[Gérard Depardieu]] incarne-t-il le sculpteur [[Auguste Rodin]] ?
 

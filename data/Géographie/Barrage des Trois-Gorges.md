@@ -33,7 +33,7 @@ revue_claude: 2026-12-04
 ![[Carte_Barrage des Trois-Gorges.png]]
 ###### Questions
 
-Quel ouvrage sur le Yangzi Jiang, mis en service par étapes de 2003 à 2012, est la plus grande centrale hydroélectrique du monde ?
+Quel ouvrage sur le [[Yangzi Jiang]], mis en service par étapes de 2003 à 2012, est la plus grande centrale hydroélectrique du monde ?
 
 ###### Description
 

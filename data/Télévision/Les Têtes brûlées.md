@@ -33,9 +33,9 @@ Quelle série dramatique nécessite l'utilisation de véritables avions de comba
 
 ###### Description
 
-[[Les Têtes brûlées]] est une série télévisée américaine diffusée à l'origine entre [[1976]] et [[1978]], se déroulant pendant la Seconde Guerre mondiale et suivant les aventures d'un groupe de pilotes de chasse américains sur une base de l'US Marine Corps dans le Pacifique Sud. 
+[[Les Têtes brûlées]] est une série télévisée américaine diffusée à l'origine entre [[1976]] et [[1978]], se déroulant pendant la [[Seconde Guerre mondiale]] et suivant les aventures d'un groupe de pilotes de chasse américains sur une base de l'US Marine Corps dans le Pacifique Sud. 
 
-Elle met en avant le personnage charismatique de [[Gregory "Pappy" Boyington]], joué par [[Robert Conrad]], qui lui a valu une nomination pour le Golden Globe du meilleur acteur en 1977.
+Elle met en avant le personnage charismatique de [[Gregory "Pappy" Boyington]], joué par [[Robert Conrad]], qui lui a valu une nomination pour le [[Golden Globe]] du meilleur acteur en 1977.
 
 Fait étonnant : la série a en partie été tournée sur l'aéroport de [[Indian Dunes]] en Californie, un choix inhabituel, puisque cet aéroport n'était pas spécialisé dans les productions télévisées de ce genre.
 

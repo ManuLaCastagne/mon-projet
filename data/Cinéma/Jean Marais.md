@@ -27,7 +27,7 @@ culture_g_justification: "Figure majeure du cinéma fantastique et de cape et d�
 
 ###### Questions
 
-Quel acteur, lancé au théâtre par Jean Cocteau, a effectué de nombreuses cascades dans des films de cape et d'épée comme "Le Capitan"?
+Quel acteur, lancé au théâtre par [[Jean Cocteau]], a effectué de nombreuses cascades dans des films de cape et d'épée comme "Le Capitan"?
 
 En 1960, quel jeune premier joue dans "[[Le Capitaine Fracasse]]" ?
 

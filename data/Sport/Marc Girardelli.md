@@ -32,7 +32,7 @@ Qui est le seul skieur alpin à avoir remporté des courses de Coupe du monde da
 
 [[Marc Girardelli]] est un ancien skieur alpin, né le 18 juillet 1963 à [[Lustenau]], en [[Autriche]], mais il a notamment couru pour le [[Luxembourg]], un choix inhabituel pour un athlète de son niveau. 
 
-Girardelli a remporté la Coupe du monde générale de ski alpin à cinq reprises (1985, 1986, 1989, 1991 et 1993), mais étonnamment, il n'a jamais remporté de médaille d'or aux Jeux olympiques, malgré son incroyable palmarès. 
+Girardelli a remporté la Coupe du monde générale de ski alpin à cinq reprises (1985, 1986, 1989, 1991 et 1993), mais étonnamment, il n'a jamais remporté de médaille d'or aux [[Jeux Olympiques|Jeux olympiques]], malgré son incroyable palmarès. 
 
 Un fait peu connu est que malgré sa dominance en ski alpin, il a dû affronter de nombreuses blessures tout au long de sa carrière, témoignant de sa résilience et de son endurance. 
 

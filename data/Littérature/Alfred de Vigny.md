@@ -43,4 +43,4 @@ En 1835, il publie son chef-d'œuvre poétique, "Les Destinées", qui explore le
 
 Fait étonnant peu connu, [[Alfred de Vigny]] a laissé une profonde empreinte sur la littérature française tout en écrivant seulement trois romans au cours de sa vie, preuve de son impact remarquable comparativement à ses contemporains prolifiques.
 
-Décédé en 1863, il a été enterré au cimetière de Montmartre à Paris, où sa tombe est encore aujourd'hui un lieu de visite pour les passionnés de littérature et les curieux.
+Décédé en 1863, il a été enterré au cimetière de [[Montmartre]] à Paris, où sa tombe est encore aujourd'hui un lieu de visite pour les passionnés de littérature et les curieux.

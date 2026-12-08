@@ -35,10 +35,10 @@ Quel animateur a créé l'émission [[C ce soir]] en [[2020]] sur [[France 5]] ?
 
 ###### Description
 
-[[Karim Rissouli]] est un journaliste et animateur de télévision français né en 1981, connu pour son rôle de présentateur dans l'émission politique et sociétale "C Politique" diffusée sur [[France 5]] depuis 2016. 
+[[Karim Rissouli]] est un journaliste et animateur de télévision français né en 1981, connu pour son rôle de présentateur dans l'émission politique et sociétale "[[C politique|C Politique]]" diffusée sur [[France 5]] depuis 2016. 
 
 Avant de rejoindre [[France Télévisions]], il a travaillé pour [[Canal+]] dans l'émission "Le Grand Journal" où il était en charge des questions politiques. 
 
-Un fait étonnant à propos de [[Karim Rissouli]] est qu'il a débuté sa carrière de journaliste en collaborant avec [[Jean-Michel Blanquer]], l'ancien ministre de l'Éducation nationale, lorsqu'il était étudiant à Sciences Po Paris. 
+Un fait étonnant à propos de [[Karim Rissouli]] est qu'il a débuté sa carrière de journaliste en collaborant avec [[Jean-Michel Blanquer]], l'ancien ministre de l'Éducation nationale, lorsqu'il était étudiant à [[Sciences Po]] Paris. 
 
 Diplômé en 2002 de cet institut prestigieux, sa trajectoire professionnelle exemplaire et ses analyses politiques perspicaces font de lui une figure incontournable du paysage médiatique français.

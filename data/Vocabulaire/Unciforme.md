@@ -20,12 +20,12 @@ indice_6 :
 
 ###### Questions
 
-Quel os du poignet humain est aussi connu sous le nom scientifique de l'os [[hamatum]] ?
+Quel [[os]] du poignet humain est aussi connu sous le nom scientifique de l'os [[hamatum]] ?
 
-Quel terme désigne pour un os en forme de crochet ?
+Quel terme désigne pour un [[os]] en forme de crochet ?
 
 ###### Description
 
 Le terme "Unciforme" est un adjectif utilisé principalement en anatomie pour décrire une structure en forme de crochet ou de griffe. 
 
-Il est couramment associé à l'os cunéiforme et à une structure spécifique nommée "os hamatum" dans le poignet, cette dernière parfois appelée os unciforme par les spécialistes. 
+Il est couramment associé à l'[[os]] cunéiforme et à une structure spécifique nommée "os hamatum" dans le poignet, cette dernière parfois appelée os unciforme par les spécialistes. 

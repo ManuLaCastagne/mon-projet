@@ -37,7 +37,7 @@ Quel visage de la télévision a fait ses débuts en tant qu'animatrice sur [[MT
 
 [[Alessandra Sublet]] est une animatrice et productrice française née le 5 octobre 1976 à [[Lyon]], connue pour ses talents de présentation et sa personnalité pétillante. 
 
-Elle a animé l'émission de télévision "C à vous" sur [[France 5]] de 2009 à 2013, où elle s'est distinguée par son charme et son professionnalisme. 
+Elle a animé l'émission de télévision "[[C à vous]]" sur [[France 5]] de 2009 à 2013, où elle s'est distinguée par son charme et son professionnalisme. 
 
 Fait étonnant, en 2003, elle a participé à la couverture de la [[Coupe du monde de rugby]] en Australie pour [[France Télévisions]], un événement sportif de grande envergure qui témoigne de sa polyvalence dès ses débuts. 
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle émission présentée par Pierre Tchernia et Jacques Rouland, lancée en 1967 sur l'ORTF, était consacrée au septième art ?
+Quelle émission présentée par [[Pierre Tchernia]] et Jacques Rouland, lancée en 1967 sur l'ORTF, était consacrée au septième art ?
 
 ###### Description
 

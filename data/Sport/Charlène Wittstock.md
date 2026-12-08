@@ -33,7 +33,7 @@ Quelle épouse du prince [[Albert II de Monaco]] s'engage pour l'éducation de l
 
 ###### Description
 
-[[Charlène Wittstock]], née le 25 janvier 1978 à [[Bulawayo]], est une ancienne nageuse olympique qui a représenté l'Afrique du Sud lors des Jeux olympiques de [[Sydney]] en 2000.
+[[Charlène Wittstock]], née le 25 janvier 1978 à [[Bulawayo]], est une ancienne nageuse olympique qui a représenté l'Afrique du Sud lors des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000.
 
 Avant de devenir [[Princesse de Monaco]] par son mariage avec le [[Prince Albert II]] en 2011, elle a remporté trois médailles d'or et une d'argent aux Jeux africains de 1999.
 

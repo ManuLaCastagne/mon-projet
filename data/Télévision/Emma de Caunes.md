@@ -41,4 +41,4 @@ Elle se fait connaître du grand public en animant l'émission musicale "La Musi
 
 Fille du célèbre acteur et réalisateur [[Antoine de Caunes]], elle compte parmi ses exploits d'avoir prêté sa voix au personnage de [[Margot]] dans la série animée "[[Lascars]]", diffusée pour la première fois en 2000. 
 
-Fait étonnant : Emma de Caunes a remporté en 1998 le [[César]] du Meilleur Espoir Féminin pour son rôle dans le film "Un frère", devançant ainsi de futures grandes actrices du cinéma français.
+Fait étonnant : Emma de Caunes a remporté en 1998 le [[César]] du [[Meilleur Espoir Féminin]] pour son rôle dans le film "Un frère", devançant ainsi de futures grandes actrices du cinéma français.

@@ -31,7 +31,7 @@ culture_g_justification: "Maire emblématique de Marseille et figure socialiste,
 
 Quel homme politique français a prononcé la phrase célèbre : "Taisez-vous, [[Elkabbach]] !" lors d'un débat télévisé en [[1984]] ?
 
-Quelle figure politique marseillaise a initié la confrontation en duel avec [[René Ribière]] à l'Assemblée nationale française en [[1967]] ?
+Quelle figure politique marseillaise a initié la confrontation en duel avec [[René Ribière]] à l'[[Assemblée Nationale|Assemblée nationale]] française en [[1967]] ?
 
 Quel maire emblématique de [[Marseille]], en poste de [[1953]] à [[1986]], a profondément marqué l'évolution de la ville au cours de son mandat ?
 

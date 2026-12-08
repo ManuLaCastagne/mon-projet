@@ -41,4 +41,4 @@ Surnommé "Le magicien" pour sa capacité à créer des coups imprévisibles, il
 
 Il est également l'un des rares joueurs à avoir remporté des titres en simple et en double sur les trois surfaces principales du tennis. 
 
-Enfin, [[Fabrice Santoro]] a remporté la Coupe Davis avec [[l'équipe de France]] en 1991 et 2001, et sa capacité à durer face à de nombreux adversaires classés parmi les meilleurs au monde reste un fait marquant de sa carrière.
+Enfin, [[Fabrice Santoro]] a remporté la [[Coupe Davis]] avec [[l'équipe de France]] en 1991 et 2001, et sa capacité à durer face à de nombreux adversaires classés parmi les meilleurs au monde reste un fait marquant de sa carrière.

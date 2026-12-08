@@ -41,6 +41,6 @@ Quelle cloche emblématique de [[Londres]] a survécu aux bombardements de la [[
 
 Contrairement à l'idée reçue, ce n'est pas le monument lui-même, la [[tour Elizabeth]], qui est nommé Big Ben, mais bien la cloche de 13,7 tonnes.  
 
-Un fait étonnant est que Big Ben a sonné sans interruption même lors de la Seconde Guerre mondiale, malgré les bombardements sur Londres, une prouesse qui témoigne de la robustesse de l'architecture victorienne.  
+Un fait étonnant est que Big Ben a sonné sans interruption même lors de la [[Seconde Guerre mondiale]], malgré les bombardements sur Londres, une prouesse qui témoigne de la robustesse de l'architecture victorienne.  
 
 La tour, achevée exactement en 1858, mesure 96 mètres de haut, et offre une vue impressionnante sur Londres, étant l'un des monuments les plus photographiés au monde.

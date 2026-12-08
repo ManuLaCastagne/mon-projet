@@ -37,7 +37,7 @@ Quel compositeur français a influencé le développement du [[jazz]] moderne en
 
 ###### Description
 
-[[Claude Debussy]] est un compositeur français né le 22 août 1862 à Saint-Germain-en-Laye, connu pour avoir été l'une des figures de proue du mouvement impressionniste en musique. 
+[[Claude Debussy]] est un compositeur français né le 22 août 1862 à [[Saint-Germain-en-Laye]], connu pour avoir été l'une des figures de proue du mouvement impressionniste en musique. 
 
 Sa célèbre œuvre "Prélude à l'après-midi d'un faune", composée en 1894, marque une rupture avec la tradition romantique et inaugure un nouveau langage musical. 
 

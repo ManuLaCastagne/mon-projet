@@ -31,7 +31,7 @@ Quel conseiller de [[Philippe IV le Bel]] a organisé l'arrestation du Pape [[Bo
 
 Quel personnage historique est connu pour avoir joué un rôle clé dans la suppression des [[Templiers]] en [[1307]] ?
 
-Qui fut nommé chancelier du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ?
+Qui fut nommé [[chancelier]] du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ?
 
 ###### Description
 

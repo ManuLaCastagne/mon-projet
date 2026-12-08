@@ -37,7 +37,7 @@ Qui est resté détenteur du record du monde de saut en longueur pendant près d
 
 [[Bob Beamon]] est né le 29 août 1946 à [[South Jamaica]], un quartier du [[Queens]] à [[New York]]. 
 
-Lors des Jeux olympiques d'été de [[1968]] à [[Mexico]], il a établi un record du monde incroyable dans le saut en longueur avec un bond de 8,90 mètres, battant l'ancien record de 55 centimètres. 
+Lors des [[Jeux Olympiques|Jeux olympiques]] d'été de [[1968]] à [[Mexico]], il a établi un record du monde incroyable dans le saut en longueur avec un bond de 8,90 mètres, battant l'ancien record de 55 centimètres. 
 
 Ce record est resté invaincu pendant près de 23 ans, jusqu'à ce que [[Mike Powell]] le dépasse en [[1991]]. 
 

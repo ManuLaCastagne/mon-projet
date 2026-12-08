@@ -27,7 +27,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel astre du système solaire a été survolé pour la première fois par la sonde Mariner 10, en 1974 ?
+Quel astre du système solaire a été survolé pour la première fois par la sonde [[Mariner 10]], en 1974 ?
 
 Quel astre a une orbite si excentrique que sa distance au [[Soleil]] varie d'environ 46 à 70 millions de kilomètres ?
 

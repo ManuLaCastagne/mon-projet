@@ -28,7 +28,7 @@ culture_g_justification: "Alexandre Lagoya est important dans la guitare classiq
 
 Quel guitariste égyptien naturalisé français, disparu en 1999, s'est produit durant plusieurs années en duo avec sa femme [[Ida Presti]] ?
 
-Quel célèbre guitariste franco-égyptien est né à Alexandrie en 1924 ? <!-- score: 5 -->
+Quel célèbre guitariste franco-égyptien est né à [[Alexandrie]] en 1924 ? <!-- score: 5 -->
 
 ###### Description
 

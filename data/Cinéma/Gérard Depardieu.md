@@ -28,11 +28,11 @@ revue_claude: 2026-11-23
 
 ###### Questions
 
-Quel acteur français incarne Christophe Colomb dans [[1492 : Christophe Colomb]] (1992) de [[Ridley Scott]] ?
+Quel acteur français incarne [[Christophe Colomb]] dans [[1492 : Christophe Colomb]] (1992) de [[Ridley Scott]] ?
 
 Quel acteur forme avec [[Pierre Richard]] le duo de [[La Chèvre]] (1981), [[Les Compères]] et [[Les Fugitifs]] de [[Francis Veber]] ?
 
-Quel acteur incarne l'abbé Donissan dans [[Sous le soleil de Satan]] de [[Maurice Pialat]], Palme d'or 1987 ?
+Quel acteur incarne l'abbé Donissan dans [[Sous le soleil de Satan]] de [[Maurice Pialat]], [[Palme d'or]] 1987 ?
 
 ###### Description
 

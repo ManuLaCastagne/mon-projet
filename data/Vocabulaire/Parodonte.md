@@ -26,7 +26,7 @@ Quel est le nom du tissu qui est souvent la cible principale dans les maladies d
 
 ###### Description
 
-Le terme "Parodonte" désigne l'ensemble des tissus de soutien de la dent, incluant l'os alvéolaire, le cément, le ligament parodontal et la gencive. 
+Le terme "Parodonte" désigne l'ensemble des tissus de soutien de la dent, incluant l'[[os]] alvéolaire, le cément, le ligament parodontal et la gencive. 
 
 Ce mot est essentiel en [[odontologie]] car les maladies parodontales, telles que la gingivite et la parodontite, affectent une grande partie de la population mondiale. 
 

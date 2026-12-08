@@ -37,7 +37,7 @@ Dans quelle [[forêt]] peut-on trouver la [[Clairière de Rethondes]], célèbre
 
 La [[Forêt de Compiègne]], située dans le département de l'Oise, est l'une des plus vastes forêts domaniales de France avec ses 14 417 hectares. 
 
-Elle fut le théâtre de nombreux événements historiques, notamment l'armistice du 11 novembre [[1918]], marquant la fin de la Première Guerre mondiale, signé dans un wagon de train mythique. 
+Elle fut le théâtre de nombreux événements historiques, notamment l'armistice du 11 novembre [[1918]], marquant la fin de la [[Première Guerre mondiale]], signé dans un wagon de train mythique. 
 
 Un fait étonnant est que cette même forêt fut choisie pour signer un autre armistice, celui du 22 juin [[1940]], entre la France et l’[[Allemagne nazie]], créant ainsi une curieuse répétition historique dans le même clairière. 
 

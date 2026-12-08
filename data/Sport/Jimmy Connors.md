@@ -35,7 +35,7 @@ Qui est le célèbre joueur de tennis qui a remporté l'[[US Open]] masculin à 
 
 ###### Description
 
-[[Jimmy Connors]], né à [[Belleville]], dans l'Illinois, le 2 septembre 1952, est une légende du tennis américain connue pour sa ténacité et son style de jeu unique. 
+[[Jimmy Connors]], né à [[Belleville]], dans l'[[Illinois]], le 2 septembre 1952, est une légende du tennis américain connue pour sa ténacité et son style de jeu unique. 
 
 En 1974, il réalise l'exploit exceptionnel de remporter trois des quatre tournois du Grand Chelem, à savoir l'Open d'Australie, Wimbledon et l'US Open, un exploit qui reste l'une des performances les plus dominantes en simple masculin. 
 

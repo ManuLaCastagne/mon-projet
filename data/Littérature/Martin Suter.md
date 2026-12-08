@@ -29,7 +29,7 @@ culture_g_justification: "Romancier suisse germanophone reconnu, mais rarement m
 
 En 1997, quel écrivain suisse germanophone publie, à 49 ans, son 1er roman intitulé "[[Small World]]" ?
 
-Quel auteur, né en 1948 à Zurich, est également connu pour son travail dans le domaine de la publicité en plus de ses œuvres littéraires ?
+Quel auteur, né en 1948 à [[Zurich]], est également connu pour son travail dans le domaine de la publicité en plus de ses œuvres littéraires ?
 
 Quel romancier a remporté le [[Prix Goncourt des lycéens]] en 2011 pour son œuvre "[[L'Origine]]"?
 

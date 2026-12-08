@@ -41,6 +41,6 @@ Qui a écrit le livre [["Une désolation"]] en 1999, dans lequel un père adress
 
 Son œuvre la plus célèbre, "[[Art]]", a été créée en 1994 et a remporté à la fois le [[Molière]] et le prestigieux [[Laurence Olivier Award]], la consacrant sur la scène internationale. 
 
-Fait étonnant : [[Yasmina Reza]] a remporté le [[Prix Renaudot]] en 2016 pour son roman "[[Babylone]]", une distinction notable car elle est également la première femme à avoir reçu ce prix depuis trois ans. 
+Fait étonnant : [[Yasmina Reza]] a remporté le [[Prix Renaudot]] en 2016 pour son roman "[[Babylone]]", une distinction notable car elle est également la [[première femme]] à avoir reçu ce prix depuis trois ans. 
 
 Une autre particularité de sa carrière est sa capacité à transformer des scènes épurées en moments de tension dramatique intense, une technique qui inspire aussi bien le monde du théâtre que le cinéma.

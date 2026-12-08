@@ -39,10 +39,10 @@ Quel auteur de la pièce [[Hernani]], qui a provoqué une célèbre bataille lit
 
 ###### Description
 
-[[Victor Hugo]], né le 26 février 1802 à [[Besançon]], est l'un des écrivains les plus emblématiques de la littérature française, connu notamment pour ses œuvres magistrales comme "Les Misérables" et "Notre-Dame de Paris". 
+[[Victor Hugo]], né le 26 février 1802 à [[Besançon]], est l'un des écrivains les plus emblématiques de la littérature française, connu notamment pour ses œuvres magistrales comme "Les Misérables" et "[[Notre-Dame de Paris]]". 
 
 Il s’est exilé volontairement de France en 1851 après le coup d'État de [[Napoléon III]], et pendant son exil à [[Guernesey]], il a écrit certains de ses chefs-d'œuvre les plus influents. 
 
-Un fait peu connu sur [[Victor Hugo]] est qu'il a été proposé pour le Prix Nobel de littérature en 1901, bien que décédé depuis seize ans, ce qui est extrêmement rare car le prix n'est attribué qu’aux vivants. 
+Un fait peu connu sur [[Victor Hugo]] est qu'il a été proposé pour le [[Prix Nobel de littérature]] en 1901, bien que décédé depuis seize ans, ce qui est extrêmement rare car le prix n'est attribué qu’aux vivants. 
 
 En 1881, une célébration grandiose est organisée pour ses 79 ans, où plus de 600 000 personnes défilent devant sa maison à [[Paris]], démontrant son immense popularité de son vivant.

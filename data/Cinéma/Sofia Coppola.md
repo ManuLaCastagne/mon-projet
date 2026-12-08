@@ -40,7 +40,7 @@ Qui a réalisé [[Virgin Suicides]] en 1999, "[[Lost In Translation]]" en 2003 e
 
 Elle est la fille du célèbre réalisateur [[Francis Ford Coppola]], ce qui l'a plongée très tôt dans l'univers du cinéma. Son film le plus acclamé, [[Lost in Translation]], sorti en 2003, lui a valu l'Oscar du meilleur scénario original. 
 
-Elle est également devenue la deuxième femme à remporter le prix de la meilleure réalisation au Festival de Cannes en 2017, avec son adaptation de [[Les Proies]].
+Elle est également devenue la deuxième femme à remporter le prix de la meilleure réalisation au [[Festival de Cannes]] en 2017, avec son adaptation de [[Les Proies]].
 
 ###### Archives questions
 

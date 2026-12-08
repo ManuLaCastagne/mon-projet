@@ -42,7 +42,7 @@ Ce pasteur baptiste est surtout connu pour son discours "I Have a Dream" prononc
 
 En [[1964]], il est devenu le plus jeune lauréat du prix [[Nobel de la Paix]] à seulement 35 ans, en reconnaissance de ses efforts pour mettre fin à la ségrégation raciale et promouvoir l'égalité.
 
-Fait peu connu, [[Martin Luther King]] a été nommé pour un Grammy Award en [[1971]], à titre posthume, pour son album enregistré de discours et d'hommages intitulé "Why I Oppose the War in Vietnam".
+Fait peu connu, [[Martin Luther King]] a été nommé pour un [[Grammy Award]] en [[1971]], à titre posthume, pour son album enregistré de discours et d'hommages intitulé "Why I Oppose the War in Vietnam".
 
 ###### Archives questions
 

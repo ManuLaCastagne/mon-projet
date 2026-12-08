@@ -38,4 +38,4 @@ Quelle capitale européenne a été presque entièrement reconstruite après avo
 
 ###### Description
 
-[[Minsk]] est la capitale de la [[Biélorussie]], située sur les rives des rivières [[Niamiha]] et [[Svislotch]]. Fondée en 1067, c'est l'un des plus anciens centres urbains d'Europe de l'Est. Minsk a été presque entièrement reconstruite après la Seconde Guerre mondiale, notamment à partir de 1944, suivant les principes de l'architecture stalinienne. Elle accueille le siège de la [[Communauté des États Indépendants]] (CEI) depuis 1991, marquant son importance politique et diplomatique dans la région.
+[[Minsk]] est la capitale de la [[Biélorussie]], située sur les rives des rivières [[Niamiha]] et [[Svislotch]]. Fondée en 1067, c'est l'un des plus anciens centres urbains d'Europe de l'Est. Minsk a été presque entièrement reconstruite après la [[Seconde Guerre mondiale]], notamment à partir de 1944, suivant les principes de l'architecture stalinienne. Elle accueille le siège de la [[Communauté des États Indépendants]] (CEI) depuis 1991, marquant son importance politique et diplomatique dans la région.

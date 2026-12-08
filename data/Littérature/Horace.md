@@ -29,7 +29,7 @@ culture_g_justification: "Poète latin majeur, associé à Carpe diem, aux Odes,
 
 ###### Questions
 
-Quel poète romain, né en [[65 av. J.-C.]], est célèbre pour sa maxime "Carpe Diem" dans ses [[Odes]] ?
+Quel poète romain, né en [[65 av. J.-C.]], est célèbre pour sa maxime "[[Carpe diem|Carpe Diem]]" dans ses [[Odes]] ?
 
 Quel écrivain, ami de [[Mécène]] et acteur majeur de la littérature augustéenne, a contribué à l'établissement des [[genres littéraires]] latins avec son recueil intitulé "[[Satires]]" publié en [[35 av. J.-C.]] ?
 

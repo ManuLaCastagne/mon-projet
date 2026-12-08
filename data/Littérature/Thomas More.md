@@ -41,6 +41,6 @@ Quel conseiller d’[[Henri VIII d'Angleterre]] a rédigé un livre important en
 
 En dehors de sa carrière littéraire, il a servi comme Lord Chancellor sous [[Henri VIII]], jouant un rôle central dans les affaires politiques de l'Angleterre jusqu'à ce qu'il refuse de reconnaître le roi comme chef suprême de l'Église d'Angleterre, ce qui a mené à sa chute. 
 
-Un fait étonnant à propos de [[Thomas More]] est qu'il a été canonisé par l'Église catholique en 1935, devenant ainsi l'un des rares hommes d'État anglais à avoir reçu cet honneur. 
+Un fait étonnant à propos de [[Thomas More]] est qu'il a été canonisé par l'[[Église catholique]] en 1935, devenant ainsi l'un des rares hommes d'État anglais à avoir reçu cet honneur. 
 
 Sa condamnation et son exécution pour trahison font de lui un personnage emblématique de la lutte pour la liberté de conscience et ont inspiré de nombreuses œuvres littéraires et dramatiques.

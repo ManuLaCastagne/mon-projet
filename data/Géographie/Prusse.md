@@ -37,6 +37,6 @@ Quelle région historique possédait comme capitale [[Königsberg]] avant d'êtr
 
 Un fait étonnant est que le [[Royaume de Prusse]] avait, dès [[1717]], établi un système d'éducation obligatoire pour les enfants, devenant ainsi l'un des premiers États au monde à mettre en place un tel système d'enseignement universel. 
 
-Son influence s'est étendue bien au-delà de ses frontières lorsque le chancelier [[Otto von Bismarck]] a utilisé la puissance prussienne pour unifier les États allemands sous l'égide de la Prusse. 
+Son influence s'est étendue bien au-delà de ses frontières lorsque le [[chancelier]] [[Otto von Bismarck]] a utilisé la puissance prussienne pour unifier les États allemands sous l'égide de la Prusse. 
 
 La ville de [[Berlin]], aujourd'hui la capitale de l'[[Allemagne]], est devenue la capitale du Royaume de Prusse en [[1701]], marquant le début d'une ère de croissance culturelle et économique.

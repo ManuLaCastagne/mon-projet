@@ -38,7 +38,7 @@ Quel tsar a été couronné en 1896, lors de fêtes endeuillées par la bouscula
 
 Malgré une période de règne tumultueuse, qui débuta en 1894 et s'acheva en 1917 avec sa destitution lors de la [[révolution de février]], il est souvent méconnu que [[Nicolas II]] et sa famille détiennent le record du plus grand nombre de demandes de canonisation en [[Russie]], avant d'être finalement canonisés par l'Église orthodoxe en 2000. 
 
-Lors de son règne, il a été témoin de désastres retentissants tels que la défaite russe lors de la guerre russo-japonaise de 1904-1905 et le Dimanche rouge en 1905, ce qui a favorisé le développement de mouvements révolutionnaires. 
+Lors de son règne, il a été témoin de désastres retentissants tels que la défaite russe lors de la guerre russo-japonaise de 1904-1905 et le [[Dimanche rouge]] en 1905, ce qui a favorisé le développement de mouvements révolutionnaires. 
 
 [[Nicolas II]] et sa famille furent tragiquement exécutés par les bolcheviks en 1918, marquant la fin de la dynastie des [[Romanov]] après plus de trois siècles de règne en [[Russie]].
 

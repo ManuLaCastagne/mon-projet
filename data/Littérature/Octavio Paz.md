@@ -37,7 +37,7 @@ Quel célèbre écrivain a été ambassadeur du [[Mexique]] en [[Inde]] entre 19
 
 ###### Description
 
-[[Octavio Paz]] était un poète et essayiste mexicain renommé, né en 1914 à [[Mexico]] et lauréat du prix Nobel de littérature en 1990.  
+[[Octavio Paz]] était un poète et essayiste mexicain renommé, né en 1914 à [[Mexico]] et lauréat du [[Prix Nobel de littérature|prix Nobel de littérature]] en 1990.  
 
 Il est l'une des figures majeures de la littérature latino-américaine du XXe siècle et est principalement connu pour son œuvre "Le Labyrinthe de la solitude", publiée pour la première fois en 1950.  
 

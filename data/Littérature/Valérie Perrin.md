@@ -35,7 +35,7 @@ Quel écrivain a été désigné comme l'un des talents à suivre de la littéra
 
 [[Valérie Perrin]], née en [[1967]] à [[Remiremont]] dans les [[Vosges]], est une auteure et photographe française reconnue pour son talent littéraire remarquable. 
 
-Elle a reçu le prestigieux Prix Maison de la Presse en [[2018]] pour son roman "Changer l'eau des fleurs", qui est devenu un best-seller traduit dans plus de trente langues. 
+Elle a reçu le prestigieux Prix Maison de la Presse en [[2018]] pour son roman "[[Changer l'eau des fleurs]]", qui est devenu un best-seller traduit dans plus de trente langues. 
 
 Un fait étonnant, que peu de gens connaissent, est que [[Valérie Perrin]] travaille souvent en complicité avec son partenaire [[Claude Lelouch]], pour qui elle a été photographe de plateau, apportant ainsi un regard singulier sur ses œuvres. 
 

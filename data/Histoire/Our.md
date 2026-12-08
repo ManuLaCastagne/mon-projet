@@ -41,4 +41,4 @@ Un fait étonnant à propos de l'[[Our]] est qu'elle traverse physiquement le [[
 
 En 1350, un pont enjambant l'[[Our]] a été érigé pour relier directement le château de [[Vianden]] à l'[[Allemagne]], facilitant ainsi des échanges commerciaux et culturels dont les traces subsistent encore aujourd'hui.
 
-En outre, lors de la [[Bataille des Ardennes]] en décembre 1944, cette rivière a été un obstacle stratégique important pour les forces alliées cherchant à repousser les Allemands, marquant un tournant décisif dans l'issue de la Seconde Guerre mondiale en Europe.
+En outre, lors de la [[Bataille des Ardennes]] en décembre 1944, cette rivière a été un obstacle stratégique important pour les forces alliées cherchant à repousser les Allemands, marquant un tournant décisif dans l'issue de la [[Seconde Guerre mondiale]] en Europe.

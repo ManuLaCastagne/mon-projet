@@ -38,7 +38,7 @@ En 2013, il remporte son premier championnat du monde des rallyes (WRC), amorça
 
 Un fait étonnant sur [[Sébastien Ogier]] est qu'il est le seul pilote, aux côtés de [[Sébastien Loeb]], à avoir remporté le championnat WRC avec deux constructeurs différents, à savoir [[Volkswagen]] et [[Toyota]].
 
-Un autre élément notable de sa carrière est qu'en 2019, il a été nommé Chevalier de la Légion d'honneur, reconnaissance rare pour un pilote de rallye.
+Un autre élément notable de sa carrière est qu'en 2019, il a été nommé [[Chevalier de la Légion d'honneur]], reconnaissance rare pour un pilote de rallye.
 
 ###### Archives questions
 

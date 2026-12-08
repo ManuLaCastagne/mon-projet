@@ -42,6 +42,6 @@ Quelle île est la plus occidentale des [[îles du Ponant]] et a intégré la [[
 
 Elle est accessible principalement par bateau depuis le port de [[Fromentine]], avec un temps de traversée d'environ 30 minutes, et son port principal est [[Port-Joinville]]. 
 
-Fait étonnant, l'île a été le lieu de détention du maréchal [[Philippe Pétain]] après la Seconde Guerre mondiale, qui y a vécu en captivité à partir de 1945 jusqu'à sa mort en 1951, dans le fort de [[Pierre-Levée]]. 
+Fait étonnant, l'île a été le lieu de détention du maréchal [[Philippe Pétain]] après la [[Seconde Guerre mondiale]], qui y a vécu en captivité à partir de 1945 jusqu'à sa mort en 1951, dans le fort de [[Pierre-Levée]]. 
 
 De plus, en 1893, l'Île d'Yeu a été l'un des premiers endroits en [[France]] à bénéficier d'un service de mise en réseau téléphonique, la plaçant à l'avant-garde des innovations technologiques de l'époque.

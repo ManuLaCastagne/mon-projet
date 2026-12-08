@@ -36,7 +36,7 @@ Quelle impératrice, née [[Alix de Hesse-Darmstadt]], était une petite-fille d
 
 ###### Description
 
-[[Alexandra Fedorovna]], née Princesse [[Alix de Hesse-Darmstadt]], est née le 6 juin 1872 à [[Darmstadt, Allemagne]], et est devenue impératrice de [[Russie]] après son mariage avec l'empereur [[Nicolas II]] en 1894. Elle a été l'une des dernières impératrices avant la fin tragique de la dynastie des [[Romanov]] en 1918, assassinée avec sa famille pendant la Révolution russe.
+[[Alexandra Fedorovna]], née Princesse [[Alix de Hesse-Darmstadt]], est née le 6 juin 1872 à [[Darmstadt, Allemagne]], et est devenue impératrice de [[Russie]] après son mariage avec l'empereur [[Nicolas II]] en 1894. Elle a été l'une des dernières impératrices avant la fin tragique de la dynastie des [[Romanov]] en 1918, assassinée avec sa famille pendant la [[Révolution russe]].
 
 Étonnamment, elle était une fervente admiratrice et mécène du mystique [[Raspoutine]], croyant en ses prétendus pouvoirs de guérisseur pour aider son fils hémophile, le tsarévitch [[Alexis Nikolaïevitch]]. 
 

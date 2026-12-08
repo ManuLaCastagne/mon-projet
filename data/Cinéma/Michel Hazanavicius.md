@@ -29,7 +29,7 @@ Quel réalisateur français a remporté le [[Oscar du meilleur réalisateur]] en
 
 Qui est le réalisateur du film français "[[OSS 117 : Le Caire, nid d'espions]]" sorti en [[2006]] ?
 
-Quel réalisateur a reçu le [[César du meilleur film]] pour "The Artist" en [[2012]] ?
+Quel réalisateur a reçu le [[César du meilleur film]] pour "[[The Artist]]" en [[2012]] ?
 
 ###### Description
 
@@ -39,4 +39,4 @@ Il s'est fait mondialement connaître en 2011 grâce à son film muet en noir et
 
 Avant sa carrière cinématographique, il a travaillé à la télévision pour l'émission "[[Les Nuls]]" sur [[Canal+]], et a réalisé des spots publicitaires pour financer ses premières productions. 
 
-Un fait étonnant : en 2012, [[Michel Hazanavicius]] a été élevé au rang de Chevalier de la Légion d'honneur, récompense prestigieuse qu'il a obtenue la même année que son triomphe aux Oscars.
+Un fait étonnant : en 2012, [[Michel Hazanavicius]] a été élevé au rang de [[Chevalier de la Légion d'honneur]], récompense prestigieuse qu'il a obtenue la même année que son triomphe aux Oscars.

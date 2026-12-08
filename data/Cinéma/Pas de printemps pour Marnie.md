@@ -30,7 +30,7 @@ culture_g_justification: "Film important d’Hitchcock, exploitable par son intr
 
 Quel film réalisé par [[Alfred Hitchcock]] en 1964 met en scène [[Tippi Hedren]] dans le rôle principal après son apparition dans [[Les Oiseaux]] ? <!-- score: 4 -->
 
-En 1964, dans quel film d'Alfred Hitchcock l'héroïne, incarnée par Tippi Hedren, ne supporte-t-elle pas la vue du rouge?
+En 1964, dans quel film d'[[Alfred Hitchcock]] l'héroïne, incarnée par [[Tippi Hedren]], ne supporte-t-elle pas la vue du rouge?
 
 Dans quel long-métrage de [[suspense]] sorti en 1964 une femme kleptomane est-elle confrontée à son passé troublant ?
 

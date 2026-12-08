@@ -38,8 +38,8 @@ Quelle ville, surnommée « la cité aux cinq ports », est située sur la côte
 
 [[Lorient]], située en [[Bretagne]] dans le département du [[Morbihan]], est une ville portuaire fondée en [[1666]] par la [[Compagnie française des Indes orientales]]. 
 
-Un fait étonnant sur [[Lorient]] est qu'elle a été presque entièrement reconstruite après la Seconde Guerre mondiale, car elle a subi d'importantes destructions en 1943 en raison de son rôle stratégique en tant que base sous-marine allemande. 
+Un fait étonnant sur [[Lorient]] est qu'elle a été presque entièrement reconstruite après la [[Seconde Guerre mondiale]], car elle a subi d'importantes destructions en 1943 en raison de son rôle stratégique en tant que base sous-marine allemande. 
 
-Un autre aspect remarquable est que [[Lorient]] accueille depuis [[1971]] le Festival Interceltique, un événement culturel majeur qui célèbre les cultures celtes et attire chaque année des milliers de visiteurs du monde entier. 
+Un autre aspect remarquable est que [[Lorient]] accueille depuis [[1971]] le [[Festival Interceltique]], un événement culturel majeur qui célèbre les cultures celtes et attire chaque année des milliers de visiteurs du monde entier. 
 
 C'est également la ville de naissance du célèbre écrivain et académicien français [[Jean-Paul Ollivier]], né en [[1944]], connu pour ses travaux sur l'histoire du [[Tour de France]].

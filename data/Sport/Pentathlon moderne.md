@@ -33,7 +33,7 @@ Quelle discipline olympique unique comprend depuis [[2000]] un événement combi
 
 ###### Description
 
-Le [[Pentathlon moderne]] est un sport combiné qui a été introduit aux Jeux olympiques pour la première fois en [[1912]], à [[Stockholm 1912]], grâce à l'initiative de [[Pierre de Coubertin]]. 
+Le [[Pentathlon moderne]] est un sport combiné qui a été introduit aux [[Jeux Olympiques|Jeux olympiques]] pour la première fois en [[1912]], à [[Stockholm 1912]], grâce à l'initiative de [[Pierre de Coubertin]]. 
 
 Composé de cinq disciplines (tir, escrime, natation, équitation et course à pied), il vise à refléter les compétences polyvalentes d'un messager militaire.
 

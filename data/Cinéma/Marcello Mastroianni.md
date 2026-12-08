@@ -33,7 +33,7 @@ Quel acteur italien a reçu deux fois le prix d'interprétation masculine au [[F
 
 ###### Description
 
-[[Marcello Mastroianni]] (1924-1996) est un acteur italien, né à Fontana Liri, dans le Latium, et mort à [[Paris]].
+[[Marcello Mastroianni]] (1924-1996) est un acteur italien, né à Fontana Liri, dans le [[Latium]], et mort à [[Paris]].
 
 Il tourne sept films avec [[Federico Fellini]], dont [[La Dolce Vita]] (1960), avec la scène de la [[Fontaine de Trevi]], et [[Huit et demi]] (1963), et douze films avec [[Sophia Loren]]. Il est nommé trois fois à l'Oscar du meilleur acteur, pour [[Divorce à l'italienne]] (1961), Une journée particulière (1977) et Les Yeux noirs (1987).
 

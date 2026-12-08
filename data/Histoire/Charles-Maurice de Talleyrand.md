@@ -46,7 +46,7 @@ Quel diplomate a vendu, pour le compte de [[Napoléon Bonaparte]], le territoire
 
 Son talent pour la diplomatie lui a valu de rester un personnage central malgré les bouleversements politiques de son époque, servant des dirigeants aussi divers que [[Louis XVI]], [[Napol[[Charles-Maurice de Talleyrand]]], et [[Louis XVIII]].
 
-Fait étonnant, lors du Congrès de Vienne en 1815, il réussit à rétablir la France à la table des grandes puissances européennes malgré la défaite napoléonienne, un exploit salué par ses contemporains comme un véritable tour de force diplomatique.
+Fait étonnant, lors du [[Congrès de Vienne]] en 1815, il réussit à rétablir la France à la table des grandes puissances européennes malgré la défaite napoléonienne, un exploit salué par ses contemporains comme un véritable tour de force diplomatique.
 
 Un aspect moins connu de [[Talleyrand]] est qu'il fut ordonné prêtre, bien qu'il ait peu suivi les contraintes de cette vocation, ce qui ne l'empêcha pas de devenir l'évêque d'[[Autun]] avant de se tourner vers la politique et de renoncer à sa fonction ecclésiastique.
 
@@ -66,6 +66,6 @@ Qui est le ministre français, connu pour sa résilience politique, qui a servi 
 
 Né en [[1754]], il devient évêque d'[[Autun]] avant de se tourner vers la politique, et joue un rôle clé lors du [[Congrès de Vienne]] en [[1815]], où il parvient à positionner la France parmi les grandes puissances malgré sa défaite militaire. 
 
-Un fait fascinant peu connu est que [[Talleyrand]] a survécu à six changements de régime différents et a servi sous Louis XVI, la Révolution française, Napoléon Bonaparte, Louis XVIII, Charles X, et Louis-Philippe, un exploit remarquable de longévité et d'adaptation politique. 
+Un fait fascinant peu connu est que [[Talleyrand]] a survécu à six changements de régime différents et a servi sous [[Louis XVI]], la Révolution française, Napoléon Bonaparte, [[Louis XVIII]], Charles X, et Louis-Philippe, un exploit remarquable de longévité et d'adaptation politique. 
 
 On dit de lui qu'il avait une démarche boiteuse, conséquence d'une chute pendant son enfance, fait qui ne l’a pas empêché de gravir les échelons du pouvoir et de devenir l'un des plus grands diplomates de son temps, surnommé parfois le "diable boiteux".

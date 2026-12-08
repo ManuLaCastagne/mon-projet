@@ -38,9 +38,9 @@ Quels patineurs ont dansé sur la glace pour le Canada jusqu'en 1985, puis pour 
 
 [[Paul Duchesnay]] et [[Isabelle Duchesnay]] sont deux célèbres patineurs artistiques sur glace, nés respectivement à [[Metz]] en 1961 et à [[Aylmer]] au Québec en 1963. 
 
-Ces deux athlètes franco-canadiens se sont distingués en danse sur glace par leur style novateur et audacieux, qui les a menés à remporter la médaille d'argent aux Jeux olympiques d'hiver de 1992 à [[Albertville]]. 
+Ces deux athlètes franco-canadiens se sont distingués en danse sur glace par leur style novateur et audacieux, qui les a menés à remporter la médaille d'argent aux [[Jeux olympiques d'hiver]] de 1992 à [[Albertville]]. 
 
-Fait étonnant, ils ont été les champions du monde en 1991 grâce à une routine inspirée du film "West Side Story", ce qui est peu courant pour une telle compétition. 
+Fait étonnant, ils ont été les champions du monde en 1991 grâce à une routine inspirée du film "[[West Side Story]]", ce qui est peu courant pour une telle compétition. 
 
 De plus, ils ont marqué l'histoire en devenant le premier duo frère-sœur à participer ensemble à des compétitions olympiques de patinage.
 

@@ -27,7 +27,7 @@ culture_g_justification: "Série télévisée emblématique des années 1980, fr
 
 ###### Questions
 
-Dans quelle série américaine des années 80 Tom Selleck interprète-t-il le rôle d'un détective privé ?
+Dans quelle série américaine des années 80 [[Tom Selleck]] interprète-t-il le rôle d'un détective privé ?
 
 Quelle série télévisée populaire dans les années 1980, mettant en vedette [[Tom Selleck]], partage son titre avec une marque de glaces célèbre composée de chocolat et de vanille ?
 
@@ -35,5 +35,5 @@ Quelle série télévisée populaire dans les années 1980, mettant en vedette [
 
 Ancien combattant de la guerre du Vietnam, Navy Seal puis lieutenant de vaisseau à l'Office of Naval Intelligence, Thomas Sullivan Magnum IV s'occupe désormais de la sécurité d'une des propriétés du célèbre écrivain de romans policiers Robin Masters située à Oahu dans l'archipel d'[[Hawaï]].
 
-En France, la série est diffusée à partir du 13 décembre 1981 dans Dimanche Martin sur Antenne 2. Rediffusion et épisodes inédits en 1988 sur M6 jusqu'au début 1992. Rediffusion sur Antenne 2/France 2, France 3, TF1, France 4, 13e rue, Jimmy et TV Breizh, ainsi qu'au Québec à partir du 5 septembre 1984 sur TVA.
+En France, la série est diffusée à partir du 13 décembre 1981 dans [[Dimanche Martin]] sur Antenne 2. Rediffusion et épisodes inédits en 1988 sur M6 jusqu'au début 1992. Rediffusion sur Antenne 2/France 2, France 3, TF1, [[France 4]], 13e rue, Jimmy et TV Breizh, ainsi qu'au Québec à partir du 5 septembre 1984 sur TVA.
 

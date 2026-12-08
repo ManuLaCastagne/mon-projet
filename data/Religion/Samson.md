@@ -44,7 +44,7 @@ Il est célèbre pour sa force surhumaine, un don qui lui était attribué tant 
 
 Selon le livre des Juges, livré aux Philistins par les Judéens, il défait ses liens et, armé d'une mâchoire d'âne, terrasse mille Philistins. 
 
-Son histoire a inspiré de nombreuses œuvres, dont l'opéra Samson et Dalila de [[Camille Saint-Saëns]] (1877) et le téléfilm Samson et Dalila de [[Nicolas Roeg]] (1996).
+Son histoire a inspiré de nombreuses œuvres, dont l'opéra [[Samson et Dalila]] de [[Camille Saint-Saëns]] (1877) et le téléfilm Samson et Dalila de [[Nicolas Roeg]] (1996).
 
 ###### Archives description
 

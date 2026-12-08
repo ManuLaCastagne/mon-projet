@@ -28,11 +28,11 @@ culture_g_justification: "Pont parisien historique pouvant servir à des questio
 ![[Carte_Pont au Change.png]]
 ###### Questions
 
-A Paris, quel pont, reliant l'île de la Cité à la place du Châtelet, doit son nom aux conversions monétaires qui s'y faisaient au XIIe siècle?
+A Paris, quel pont, reliant l'[[île de la Cité]] à la [[place du Châtelet]], doit son nom aux conversions monétaires qui s'y faisaient au XIIe siècle?
 
 Quel pont parisien, reconstruit en 1858, doit son nom à l'utilisation qu'en faisaient autrefois les changeurs de monnaie, facilitant ainsi le commerce dans la capitale ?
 
-Sur quel pont de [[Paris]], autrefois utilisé par les changeurs, Napoléon Bonaparte a-t-il ordonné de placer deux statues de [[Henri IV]] en 1814? <!-- score: 7 -->
+Sur quel pont de [[Paris]], autrefois utilisé par les changeurs, [[Napoléon Bonaparte]] a-t-il ordonné de placer deux statues de [[Henri IV]] en 1814? <!-- score: 7 -->
 
 Quel pont parisien, célèbre pour avoir été le lieu où [[Louis-Philippe]] a inauguré un nouveau système d'éclairage en 1830, est souvent associé au commerce d'argent et au négoce ?
 

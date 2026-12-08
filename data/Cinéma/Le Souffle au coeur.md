@@ -37,4 +37,4 @@ Dans quel long métrage le jeune [[Benoît Ferreux]] fait-il ses débuts au cin�
 
 ###### Description
 
-[[Le Souffle au cœur]] est un film réalisé par [[Louis Malle]] et sorti en 1971. Ce long-métrage met en scène [[Benoît Ferreux]] dans le rôle de [[Laurent Chevalier]], un adolescent vivant avec sa famille dans les années 1950 en France. Le film a été projeté pour la première fois au Festival de Cannes en 1971, ce qui l'a rapidement propulsé sous les projecteurs internationaux. [[Le Souffle au cœur]] a été nominé pour l'Oscar du meilleur scénario original en 1973, soulignant ainsi l'originalité et l'audace de son récit.
+[[Le Souffle au cœur]] est un film réalisé par [[Louis Malle]] et sorti en 1971. Ce long-métrage met en scène [[Benoît Ferreux]] dans le rôle de [[Laurent Chevalier]], un adolescent vivant avec sa famille dans les années 1950 en France. Le film a été projeté pour la première fois au [[Festival de Cannes]] en 1971, ce qui l'a rapidement propulsé sous les projecteurs internationaux. [[Le Souffle au cœur]] a été nominé pour l'Oscar du meilleur scénario original en 1973, soulignant ainsi l'originalité et l'audace de son récit.

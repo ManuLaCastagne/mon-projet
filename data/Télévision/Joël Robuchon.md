@@ -30,7 +30,7 @@ culture_g_justification: "Chef français mondialement reconnu, mobilisable en ga
 
 Quel chef cuisinier a lancé l'émission télévisée [[Bon Appétit Bien Sûr]] en [[2000]] ? <!-- score: 6 -->
 
-Qui a remporté le titre de Meilleur Ouvrier de France en [[1976]] et est devenu une personnalité de la télévision française ?
+Qui a remporté le titre de [[Meilleur ouvrier de France|Meilleur Ouvrier de France]] en [[1976]] et est devenu une personnalité de la télévision française ?
 
 Quel chef étoilé est apparu comme juré dans l'édition française de l'émission [[MasterChef]] en [[2010]] ?
 

@@ -28,7 +28,7 @@ Quel est le terme utilisé pour désigner les lettres papales qui, depuis le [[p
 
 ###### Description
 
-Les décrétales sont des lettres papales contenant des décisions juridiques importantes de l'Église catholique, souvent émises à la demande de particuliers ou d'institutions souhaitant obtenir un règlement spécifique. Elles ont joué un rôle crucial dans le développement du droit canonique, notamment au cours du Moyen Âge. 
+Les décrétales sont des lettres papales contenant des décisions juridiques importantes de l'[[Église catholique]], souvent émises à la demande de particuliers ou d'institutions souhaitant obtenir un règlement spécifique. Elles ont joué un rôle crucial dans le développement du droit canonique, notamment au cours du Moyen Âge. 
 
 [[Grégoire IX]], l'un des papes les plus influents dans l'histoire de ces lettres, a ordonné la compilation des décrétales au XIIIe siècle, ce qui a abouti à la célèbre collection appelée les "Décrétales de [[Grégoire IX]]". 
 

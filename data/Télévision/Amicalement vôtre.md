@@ -24,7 +24,7 @@ culture_g_justification: "Série culte de la télévision française, fréquemme
 ![[Pasted image 20250530143205.png]]
 ###### Questions
 
-Dans quelle série un Américain d'origine modeste nommé Danny Wilde ayant fait fortune dans le pétrole, a été doublé par Michel Roux dans la version française, forme un duo avec un lord anglais, Brett Sinclair ?
+Dans quelle série un Américain d'origine modeste nommé [[Danny Wilde]] ayant fait fortune dans le pétrole, a été doublé par [[Michel Roux]] dans la version française, forme un duo avec un lord anglais, [[Brett Sinclair]] ?
 
 Dans quelle série télévisée diffusée pour la première fois en [[1971]], les personnages de [[Brett Sinclair]] et [[Danny Wilde]] vivent-ils des aventures pleines de suspense et d'humour sous la direction du [[juge Felton]] ?
 

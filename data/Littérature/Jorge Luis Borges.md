@@ -36,7 +36,7 @@ Quel auteur a publié en 1942 avec [[Adolfo Bioy Casares]], sous le pseudonyme c
 
 [[Jorge Luis Borges]] est né le 24 août 1899 à [[Buenos Aires]], la capitale de l'[[Argentine]]. 
 
-Célèbre pour son influence sur la littérature moderne et pour ses récits empreints de fantastique, il a aussi été nommé directeur de la Bibliothèque nationale d'[[Argentine]] en 1955, un poste prestigieux qu'il a occupé même après avoir perdu la vue. 
+Célèbre pour son influence sur la littérature moderne et pour ses récits empreints de fantastique, il a aussi été nommé directeur de la [[Bibliothèque nationale]] d'[[Argentine]] en 1955, un poste prestigieux qu'il a occupé même après avoir perdu la vue. 
 
 Un fait étonnant concernant [[Borges]] est qu'il n'a pas reçu le [[Prix Nobel de Littérature]], malgré le fait qu'il soit souvent considéré comme l'un des écrivains les plus influents du XXe siècle; cette omission est souvent discutée dans les milieux littéraires. 
 

@@ -39,6 +39,6 @@ Quel personnage historique, dont le nom de scène signifie "œil de l'aube" en [
 
 Elle a captivé le public par ses performances innovantes et audacieuses à partir de [[Mutinerie de Potemkine]], mélangeant danse orientale et mystère autour de son personnage.
 
-Pendant la Première Guerre mondiale, elle a été accusée d'être une espionne au service de l'[[Allemagne]] et a été fusillée en 1917, bien que des débats persistent sur la véracité de ces accusations.
+Pendant la [[Première Guerre mondiale]], elle a été accusée d'être une espionne au service de l'[[Allemagne]] et a été fusillée en 1917, bien que des débats persistent sur la véracité de ces accusations.
 
 Un fait étonnant peu connu à propos de [[Mata Hari]] est qu’elle a prétendu avoir des visions divines de sa future célébrité, ce qui ajoutait une note mystique à sa réputation et pourrait être une question intrigante lors d'un quiz de culture générale.

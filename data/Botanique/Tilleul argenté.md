@@ -27,7 +27,7 @@ Quel arbre des Balkans doit son nom au dessous blanc et brillant de ses feuilles
 
 Le [[Tilleul argenté]], connu scientifiquement sous le nom de *Tilia tomentosa*, appartient à la famille botanique des [[Malvacées]] et trouve son origine dans les régions méridionales de l'Europe, principalement dans les Balkans et l'Asie mineure. 
 
-[[Tilleul argenté]] a une apparence notable avec ses feuilles vert foncé recouvertes d'un duvet argenté sur la face inférieure, et il fleurit durant l'été, libérant un parfum agréable et suave ; il est aussi connu sous l'appellation de tilleul à petites feuilles ou tilleul de Hongrie. 
+[[Tilleul argenté]] a une apparence notable avec ses feuilles vert foncé recouvertes d'un duvet argenté sur la face inférieure, et il fleurit durant l'été, libérant un parfum agréable et suave ; il est aussi connu sous l'appellation de tilleul à petites feuilles ou [[tilleul de Hongrie]]. 
 
 En langage des fleurs, ce tilleul symbolise l'amour fidèle et romantique, et ses fleurs sont souvent utilisées pour préparer des infusions apaisantes et relaxantes.
 

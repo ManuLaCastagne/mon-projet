@@ -29,7 +29,7 @@ culture_g_justification: "Écrivain nobélisé et auteur de Disgrâce, important
 
 Quel écrivain sud-africain, né en 1940, a remporté le [[Prix Nobel de littérature]] en 2003 ?
 
-Quel écrivain secret décrit les rapports de pouvoir de mon pays dans des oeuvres sans complaisance comme "Disgrâce" et "Vers l'âge d'homme" et fut Lauréat du Prix Nobel de littérature en 2003 ?
+Quel écrivain secret décrit les rapports de pouvoir de mon pays dans des oeuvres sans complaisance comme "Disgrâce" et "Vers l'âge d'homme" et fut Lauréat du [[Prix Nobel de littérature]] en 2003 ?
 
 Quel auteur, la première personne à avoir reçu deux fois le [[Booker Prize]], l'a remporté pour les livres [[Disgrace]] (1999) et [[Life & Times of Michael K]] (1983) ?
 

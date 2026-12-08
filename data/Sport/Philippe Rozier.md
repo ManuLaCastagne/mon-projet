@@ -32,7 +32,7 @@ Quel cavalier français a remporté la médaille d'or par équipe en saut d'obst
 
 [[Philippe Rozier]] est un cavalier français né le 5 février 1963 à [[Melun]], en [[Seine-et-Marne]], qui s'est illustré dans le monde du saut d'obstacles.
 
-Il a remporté une médaille d'or par équipe aux Jeux olympiques de [[Rio de Janeiro]] en 2016, marquant ainsi l'un des sommets de sa carrière sportive internationale.
+Il a remporté une médaille d'or par équipe aux [[Jeux Olympiques|Jeux olympiques]] de [[Rio de Janeiro]] en 2016, marquant ainsi l'un des sommets de sa carrière sportive internationale.
 
 Fait étonnant, [[Philippe Rozier]] est issu d'une famille de cavaliers renommés : son père, [[Marcel Rozier]], a également été médaillé olympique, obtenant l'or par équipe lors des Jeux olympiques de [[Montréal]] en 1976.
 

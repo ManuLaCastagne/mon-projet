@@ -37,7 +37,7 @@ Quel était le sobriquet souvent utilisé par ses coéquipiers pour parler de [[
 
 [[Guy Boiteux]], né à [[Sète]] en [[1927]], est un ancien athlète français spécialisé dans le 400 mètres nage libre. 
 
-Il s'est illustré lors des Jeux Olympiques de [[Helsinki]] en [[1952]], où il a remporté une médaille de bronze, marquant un moment historique pour la natation française.
+Il s'est illustré lors des [[Jeux Olympiques]] de [[Helsinki]] en [[1952]], où il a remporté une médaille de bronze, marquant un moment historique pour la natation française.
 
 Fait étonnant : Il est l'un des rares nageurs français à avoir décroché une médaille olympique dans cette discipline à cette époque, un exploit qui restera longtemps inégalé.
 

@@ -36,7 +36,7 @@ Dans quel département se trouve l'[[Observatoire du Pic du Midi]], célèbre po
 
 Quel département est traversé par le [[Tour de France]] depuis ses débuts, notamment par le col du [[Tourmalet]], pour la première fois en 1910 ?
 
-Dans quel département peut-on visiter le célèbre sanctuaire de [[Lourdes]], où des millions de pèlerins affluent chaque année depuis l'apparition de la Vierge Marie à [[Bernadette Soubirous]] en 1858 ?
+Dans quel département peut-on visiter le célèbre sanctuaire de [[Lourdes]], où des millions de pèlerins affluent chaque année depuis l'apparition de la [[Vierge Marie]] à [[Bernadette Soubirous]] en 1858 ?
 
 ###### Description
 

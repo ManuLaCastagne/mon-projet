@@ -38,7 +38,7 @@ Quel acteur incarne Popaul, le boucher meurtrier, face à [[Stéphane Audran]] d
 
 ###### Description
 
-[[Jean Yanne]], acteur, réalisateur et humoriste français, s'est illustré dans le cinéma avec son style satirique et son humour grinçant. En 1972, il remporte le Prix d'interprétation masculine au Festival de Cannes pour son rôle dans "Nous ne vieillirons pas ensemble", un film réalisé par [[Maurice Pialat]]. Il est également connu pour son long métrage "Tout le monde il est beau, tout le monde il est gentil", sorti en 1972, qui critique les médias et la société de l'époque. Tout au long de sa carrière, [[Jean Yanne]] a collaboré avec des réalisateurs renommés tels que [[Claude Chabrol]], ajoutant une touche unique et provocante à chacun de ses projets.
+[[Jean Yanne]], acteur, réalisateur et humoriste français, s'est illustré dans le cinéma avec son style satirique et son humour grinçant. En 1972, il remporte le Prix d'interprétation masculine au [[Festival de Cannes]] pour son rôle dans "Nous ne vieillirons pas ensemble", un film réalisé par [[Maurice Pialat]]. Il est également connu pour son long métrage "Tout le monde il est beau, tout le monde il est gentil", sorti en 1972, qui critique les médias et la société de l'époque. Tout au long de sa carrière, [[Jean Yanne]] a collaboré avec des réalisateurs renommés tels que [[Claude Chabrol]], ajoutant une touche unique et provocante à chacun de ses projets.
 
 ###### Archives questions
 

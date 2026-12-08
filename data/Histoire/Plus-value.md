@@ -29,7 +29,7 @@ culture_g_justification: "Concept économique et marxiste classique, également 
 
 Quel terme économique, utilisé dès le XVIIe siècle, décrit l'enrichissement tiré de l'exploitation du travail selon la théorie de Karl [[Marx]], et est connu pour désigner l'augmentation de la valeur des biens immobiliers au fil du temps ?
 
-Quel concept central dans la théorie marxiste, développé par [[David Ricardo]] en 1817 et popularisé par Karl Marx, se réfère au surcroît de valeur produit par la force de travail salarié dans le système capitaliste ?
+Quel concept central dans la théorie marxiste, développé par [[David Ricardo]] en 1817 et popularisé par [[Karl Marx]], se réfère au surcroît de valeur produit par la force de travail salarié dans le système capitaliste ?
 
 Durant la Révolution française, quel terme désigne la hausse de la valeur des biens confisqués à la [[noblesse]] et au [[clergé]], souvent en rapport avec la vente des biens nationaux, qui débute en 1789 ?
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Dans quelle ville [[yougoslave]], actuellement capitale de la [[Bosnie-Herzégovine]], ont eu lieu les [[Jeux olympiques d'hiver]] de 1984 ?
 
-Quels Jeux olympiques d'hiver ont été les premiers organisés dans un pays socialiste, la Yougoslavie, en 1984 ?
+Quels [[Jeux olympiques d'hiver]] ont été les premiers organisés dans un pays socialiste, la Yougoslavie, en 1984 ?
 
 ###### Description
 

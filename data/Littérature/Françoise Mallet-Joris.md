@@ -44,7 +44,7 @@ Quelle écrivaine belge et française a siégé à l'[[Académie Goncourt]] de 1
 
 Un fait étonnant sur elle est qu'à seulement 19 ans, elle a publié son premier roman sous un pseudonyme pour éviter le scandale, car sa mère, [[Suzanne Lilar]], était une figure influente de la littérature et de la société belge.
 
-Enfin, elle a reçu le grand prix de l'Académie française pour l'ensemble de son œuvre en 1990, consacrant ainsi une carrière littéraire marquée par la constance et l'innovation.
+Enfin, elle a reçu le grand prix de l'[[Académie française]] pour l'ensemble de son œuvre en 1990, consacrant ainsi une carrière littéraire marquée par la constance et l'innovation.
 
 ###### Archives questions
 

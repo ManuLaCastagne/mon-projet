@@ -31,7 +31,7 @@ Quel sport a été introduit aux [[Jeux Olympiques]] d'hiver pour la première f
 
 Quel sport se déroule sur une piste de 400 mètres similaire à celles utilisées pour l'[[athlétisme]] ?  
 
-Quel sport a vu l'[[athlète]] [[Eric Heiden]] remporter cinq médailles d'or lors des Jeux Olympiques d'hiver de [[1980]] à [[Lake Placid]] ?
+Quel sport a vu l'[[athlète]] [[Eric Heiden]] remporter cinq médailles d'or lors des [[Jeux olympiques d'hiver|Jeux Olympiques d'hiver]] de [[1980]] à [[Lake Placid]] ?
 
 ###### Description
 
@@ -41,4 +41,4 @@ La ville de naissance de ce sport est [[Amsterdam]], aux [[Pays-Bas]], où la pr
 
 Un fait étonnant est que le record de vitesse atteint par un patineur de vitesse sur une surface de glace plane est de 103 km/h, un exploit réalisé par le Néerlandais [[Kjeld Nuis]] en 2018.  
 
-Le patinage de vitesse est également un événement olympique depuis [[1924]], date des premiers Jeux olympiques d'hiver organisés à [[Chamonix]].
+Le patinage de vitesse est également un événement olympique depuis [[1924]], date des premiers [[Jeux olympiques d'hiver]] organisés à [[Chamonix]].

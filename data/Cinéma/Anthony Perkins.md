@@ -30,7 +30,7 @@ Quel acteur américain incarne Norman Bates dans « [[Psychose]] » d'[[Alfred H
 
 Quel acteur est nommé à l'Oscar du meilleur second rôle en 1957 pour « [[La Loi du Seigneur]] » de [[William Wyler]], aux côtés de [[Gary Cooper]] ?
 
-Quel acteur joue Joseph K. dans « Le Procès », adaptation de [[Franz Kafka]] par [[Orson Welles]] (1962) ?
+Quel acteur joue [[Joseph K.]] dans « Le Procès », adaptation de [[Franz Kafka]] par [[Orson Welles]] (1962) ?
 
 ###### Description
 

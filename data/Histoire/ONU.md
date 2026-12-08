@@ -35,7 +35,7 @@ Quel est le nom de l'entité qui a supervisé la création des [[Objectifs de d�
 
 ###### Description
 
-L'[[Organisation des Nations Unies]] ([[Histoire/ONU]]) a été fondée le 24 octobre 1945 après la Seconde Guerre mondiale, avec pour objectif principal de maintenir la paix et la sécurité internationales. 
+L'[[Organisation des Nations Unies]] ([[Histoire/ONU]]) a été fondée le 24 octobre 1945 après la [[Seconde Guerre mondiale]], avec pour objectif principal de maintenir la paix et la sécurité internationales. 
 
 Son siège est situé à [[New York]], bien que la première assemblée générale ait eu lieu à [[Londres]] en 1946. 
 

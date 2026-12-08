@@ -27,15 +27,15 @@ culture_g_justification: "Chancelier central de la réunification allemande, ré
 
 ###### Questions
 
-Quel chancelier allemand a supervisé la [[Réunification allemande]] en [[1990]] ?
+Quel [[chancelier]] allemand a supervisé la [[Réunification allemande]] en [[1990]] ?
 
 Quel dirigeant politique a été élu président du parti de [[l'Union chrétienne-démocrate d'Allemagne]] ([[CDU]]) en [[1973]] et est resté en fonction pendant 25 ans ?
 
-Qui était le chancelier de [[RFA]] le plus longtemps en fonction, de [[1982]] à [[1998]] ?
+Qui était le [[chancelier]] de [[RFA]] le plus longtemps en fonction, de [[1982]] à [[1998]] ?
 
 ###### Description
 
-[[Helmut Kohl]] était un homme politique allemand, membre de la [[CDU]] (Union chrétienne-démocrate), et chancelier fédéral de l'Allemagne de 1982 à 1998, ce qui fait de lui le chancelier ayant occupé ce poste le plus longtemps en Allemagne après la Seconde Guerre mondiale, avec seize années au pouvoir. 
+[[Helmut Kohl]] était un homme politique allemand, membre de la [[CDU]] (Union chrétienne-démocrate), et [[chancelier]] fédéral de l'Allemagne de 1982 à 1998, ce qui fait de lui le chancelier ayant occupé ce poste le plus longtemps en Allemagne après la [[Seconde Guerre mondiale]], avec seize années au pouvoir. 
 
 Il est surtout reconnu pour son rôle déterminant dans la réunification allemande en 1990, période pendant laquelle il a travaillé à consolider la RFA et la RDA sous un seul gouvernement fédéral. 
 

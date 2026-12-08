@@ -35,7 +35,7 @@ Quel [[pape]] est connu pour avoir écrit l'encyclique [[Pacem in Terris]] en [[
 
 [[Jean XXIII]], né [[Angelo Giuseppe Roncalli]], est venu au monde à [[Sotto il Monte]], un village près de [[Bergame]] en Italie, le 25 novembre 1881. 
 
-Devenu pape en 1958, il a convoqué le concile œcuménique Vatican II, un événement historique dans l'Église catholique qui visait à moderniser l'Église et qui s'est déroulé de 1962 à 1965. 
+Devenu pape en 1958, il a convoqué le concile œcuménique Vatican II, un événement historique dans l'[[Église catholique]] qui visait à moderniser l'Église et qui s'est déroulé de 1962 à 1965. 
 
 Un fait étonnant au sujet de [[Jean XXIII]] est qu'il a été le premier pape à recevoir le prestigieux prix Balzan pour l'humanité, la paix et la fraternité entre les peuples en 1963. 
 

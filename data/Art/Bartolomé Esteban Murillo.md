@@ -28,7 +28,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-A quel peintre du siècle d'or espagnol né à Séville, doit-on ce portrait intitulé "Garçon avec un chien", parmi les nombreux tableaux d'enfants des rues qu'il a réalisés?
+A quel peintre du siècle d'or espagnol né à [[Séville]], doit-on ce portrait intitulé "Garçon avec un chien", parmi les nombreux tableaux d'enfants des rues qu'il a réalisés?
 
 Quel peintre sévillan a peint « Le Jeune Mendiant », conservé au [[musée du Louvre]] ?
 

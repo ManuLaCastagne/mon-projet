@@ -43,6 +43,6 @@ Quel célèbre peintre mural français a participé à l'Exposition Internationa
 
 Pionnier du mouvement cubiste avec [[Georges Braque]] et [[Pablo Picasso]], il est également connu pour son style aux formes mécaniques et épurées, devenant célèbre avec son œuvre "La noce" en 1911. 
 
-Fait étonnant, [[Fernand Léger]] a remporté le Grand Prix à la Biennale de [[Venise]] en 1946, ce qui souligne sa reconnaissance internationale inattendue après la Seconde Guerre mondiale. 
+Fait étonnant, [[Fernand Léger]] a remporté le Grand Prix à la Biennale de [[Venise]] en 1946, ce qui souligne sa reconnaissance internationale inattendue après la [[Seconde Guerre mondiale]]. 
 
 Par ailleurs, il a été le premier artiste à introduire une mosaïque murale monumentale dans l’[[Université de Caracas]] en 1954, marquant une étape impressionnante dans l'histoire de l'art mural.

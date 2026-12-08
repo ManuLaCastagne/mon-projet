@@ -35,7 +35,7 @@ Quel groupe a remporté le [[BRIT Award]] du meilleur groupe britannique en 1984
 
 Le groupe [[Eurythmics]], fondé en 1980 par [[Annie Lennox]] et [[Dave Stewart]], est l'une des formations musicales les plus emblématiques de l'ère [[new wave]]. 
 
-Avec leur hit "Sweet Dreams (Are Made of This)" sorti en 1983, ils ont propulsé leur carrière à l'international, transformant Annie Lennox en icône grâce à son style androgyne et sa voix unique. 
+Avec leur hit "[[Sweet Dreams (Are Made of This)]]" sorti en 1983, ils ont propulsé leur carrière à l'international, transformant Annie Lennox en icône grâce à son style androgyne et sa voix unique. 
 
 Un fait peu connu est que leur album "Touch", également sorti en 1983, est devenu le tout premier album britannique à atteindre la première place des classements américains grâce à une campagne publicitaire ingénieuse qui incluait des vidéos novatrices. 
 

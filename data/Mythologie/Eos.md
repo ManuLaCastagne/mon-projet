@@ -39,4 +39,4 @@ Fille des titans [[Hypérion]] et [[Théia]], elle est la sœur de [[Hélios]], 
 
 Un fait étonnant peu connu est que [[Eos]] a été mariée à [[Tithon]], un prince troyen, à qui elle a accordé l'immortalité, mais elle a oublié de demander la jeunesse éternelle pour lui, le condamnant ainsi à vieillir éternellement. 
 
-Dans la littérature, elle est souvent associée à des poètes, y compris [[Hésiode]], qui ont mentionné ses larmes pour son fils [[Mémnon]], tué par [[Achille]] lors de la guerre de Troie, celles-ci devenant la rosée du matin.
+Dans la littérature, elle est souvent associée à des poètes, y compris [[Hésiode]], qui ont mentionné ses larmes pour son fils [[Mémnon]], tué par [[Achille]] lors de la [[guerre de Troie]], celles-ci devenant la rosée du matin.

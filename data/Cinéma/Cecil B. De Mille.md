@@ -29,7 +29,7 @@ culture_g_justification: "Pionnier majeur du cinéma hollywoodien, régulièreme
 
 ###### Questions
 
-Quel est le lieu où [[Alice Guy-Blaché]], la première femme réalisatrice au monde, a donné ses premières projections de films dans les années 1890 ?
+Quel est le lieu où [[Alice Guy-Blaché]], la [[première femme]] réalisatrice au monde, a donné ses premières projections de films dans les années 1890 ?
 
 Quelle célèbre salle de cinéma, inaugurée en 1924, a accueilli la première projection de [[Ben-Hur: A Tale of the Christ]] ?
 

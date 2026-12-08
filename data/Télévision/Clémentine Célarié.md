@@ -38,7 +38,7 @@ Quelle actrice est nommée au César en 1992 pour [[Nocturne indien (film)|Noctu
 
 Connue pour ses nombreux rôles dans des séries et téléfilms, elle a également participé avec succès à l'émission culte «[[Nulle part ailleurs]]» sur [[Canal+]] dans les années [[1980]]. 
 
-Un fait étonnant est que [[Clémentine Célarié]] a été la première femme à se produire au [[Crazy Horse]], célèbre cabaret parisien, en [[1995]], un exploit pour une actrice de son époque. 
+Un fait étonnant est que [[Clémentine Célarié]] a été la [[première femme]] à se produire au [[Crazy Horse]], célèbre cabaret parisien, en [[1995]], un exploit pour une actrice de son époque. 
 
 En plus de la télévision, elle a aussi brillé au cinéma, comme dans le film «[[Les Misérables]]» sorti en [[2012]], où elle interprétait le rôle de [[Madame Thénardier]].
 

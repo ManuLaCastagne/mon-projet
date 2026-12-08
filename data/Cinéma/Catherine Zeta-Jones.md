@@ -27,11 +27,11 @@ culture_g_justification: "Actrice internationale souvent associée à Zorro, Chi
 
 ###### Questions
 
-Quelle actrice, née au pays de Galles, partage avec Antonio Banderas l'affiche du film "[[Le Masque de Zorro]]" ?
+Quelle actrice, née au pays de Galles, partage avec [[Antonio Banderas]] l'affiche du film "[[Le Masque de Zorro]]" ?
 
 Quelle actrice a remporté l'Oscar de la meilleure actrice dans un second rôle pour son interprétation de [[Velma Kelly]] dans [[Chicago]] ? <!-- score: 5 -->
 
-Qui s'est mariée avec Michael Douglas en 2000 après avoir joué ensemble dans le film [[Traffic]] ?
+Qui s'est mariée avec [[Michael Douglas]] en 2000 après avoir joué ensemble dans le film [[Traffic]] ?
 
 ###### Description
 

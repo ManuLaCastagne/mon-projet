@@ -36,7 +36,7 @@ Quel cinéaste a dirigé sa fille dans le film oscarisé [[Le Justicier]] sorti 
 
 [[John Huston]] était un réalisateur emblématique du [[cinéma]] américain, connu pour sa vision unique et son style narratif marquant. 
 
-C'est **John Huston** qui a l'idée originale de demander à Charlie Chaplin de jouer le rôle de Noé. Chaplin a refusé, n'aimant pas l'idée d'apparaître dans un film dirigé par un autre réalisateur. Le rôle a également été offert à Alec Guinness. John Huston décide finalement d'interpréter lui-même le rôle de Noé.
+C'est **John Huston** qui a l'idée originale de demander à [[Charlie Chaplin]] de jouer le rôle de Noé. Chaplin a refusé, n'aimant pas l'idée d'apparaître dans un film dirigé par un autre réalisateur. Le rôle a également été offert à [[Alec Guinness]]. John Huston décide finalement d'interpréter lui-même le rôle de Noé.
 
 Il a réalisé son premier film, [[Le Faucon maltais]], en 1941, qui est devenu un classique du film noir, mettant en vedette [[Humphrey Bogart]]. 
 

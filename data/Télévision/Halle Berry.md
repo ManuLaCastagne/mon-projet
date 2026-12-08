@@ -27,11 +27,11 @@ culture_g_justification: "Actrice hollywoodienne mondialement connue, particuli�
 
 ###### Questions
 
-Quel mannequin a été le premier afro-américain à représenter les États-Unis au concours de [[Miss World]] en [[1986]] ?
+Quel mannequin a été le [[premier Afro-Américain|premier afro-américain]] à représenter les États-Unis au concours de [[Miss World]] en [[1986]] ?
 
 Qui a incarné la tempétueuse [[Storm]] dans la saga [[X-Men]] à partir de l'année [[2000]] ?
 
-Quelle actrice est devenue la première femme afro-américaine à remporter l'[[Oscar de la meilleure actrice]] pour son rôle dans [[À l'ombre de la haine]] en [[2002]] ?
+Quelle actrice est devenue la [[première femme]] afro-américaine à remporter l'[[Oscar de la meilleure actrice]] pour son rôle dans [[À l'ombre de la haine]] en [[2002]] ?
 
 ###### Description
 
@@ -39,6 +39,6 @@ Quelle actrice est devenue la première femme afro-américaine à remporter l'[[
 
 En 1989, elle a fait ses débuts dans la série télévisée [[Living Dolls]], un spin-off de [[Who's the Boss?]], qui a marqué le début de son ascension professionnelle. 
 
-Un fait étonnant à propos de [[Halle Berry]] est qu'elle a été la toute première femme [[Afro-Américaine]] à remporter l'[[Oscar]] de la meilleure actrice en 2002 pour son rôle dans [[Monster's Ball]]. 
+Un fait étonnant à propos de [[Halle Berry]] est qu'elle a été la toute [[première femme]] [[Afro-Américaine]] à remporter l'[[Oscar]] de la meilleure actrice en 2002 pour son rôle dans [[Monster's Ball]]. 
 
 En plus de ses exploits au cinéma, elle a également participé à des émissions télévisées comme [[Extant]], une série de science-fiction produite par [[Steven Spielberg]], diffusée entre 2014 et 2015.

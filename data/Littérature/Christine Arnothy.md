@@ -39,7 +39,7 @@ Quelle écrivaine d'origine [[hongroise]], ayant survécu aux horreurs de la [[S
 
 [[Christine Arnothy]] est une écrivaine franco-hongroise née en 1930 à [[Budapest]], dont le talent littéraire s'illustre notamment par son ouvrage autobiographique "J'ai quinze ans et je ne veux pas mourir", publié en 1955. 
 
-Ce livre poignant est basé sur son expérience personnelle pendant le siège de [[Budapest]] durant la Seconde Guerre mondiale, ce qui lui a permis de remporter le prestigieux Prix des [[Deux Magots]] en 1954, avant même la publication officielle du livre.
+Ce livre poignant est basé sur son expérience personnelle pendant le siège de [[Budapest]] durant la [[Seconde Guerre mondiale]], ce qui lui a permis de remporter le prestigieux Prix des [[Deux Magots]] en 1954, avant même la publication officielle du livre.
 
 En plus de ses récits autobiographiques, elle a écrit de nombreux romans et essais qui ont marqué la littérature du XXᵉ siècle, confirmant ainsi sa réputation internationale grâce à des traductions dans plus de vingt langues.
 

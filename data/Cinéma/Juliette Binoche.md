@@ -38,7 +38,7 @@ Quelle actrice reçoit le prix d'interprétation féminine à Cannes en 2010 pou
 
 ###### Description
 
-[[Juliette Binoche]] est une actrice française de renom qui a connu une carrière internationale florissante. Elle a remporté l'Oscar de la meilleure actrice dans un second rôle pour son interprétation dans [[Le Patient anglais]] en 1997. Binoche a également été saluée pour son rôle dans le film [[Trois couleurs : Bleu]] de [[Krzysztof Kieślowski]], sorti en 1993, où elle incarne une femme en deuil cherchant à se reconstruire. En 2010, elle reçoit le prix d'interprétation féminine au Festival de Cannes pour son rôle dans [[Copie conforme]], réalisé par [[Abbas Kiarostami]].
+[[Juliette Binoche]] est une actrice française de renom qui a connu une carrière internationale florissante. Elle a remporté l'Oscar de la meilleure actrice dans un second rôle pour son interprétation dans [[Le Patient anglais]] en 1997. Binoche a également été saluée pour son rôle dans le film [[Trois couleurs : Bleu]] de [[Krzysztof Kieślowski]], sorti en 1993, où elle incarne une femme en deuil cherchant à se reconstruire. En 2010, elle reçoit le prix d'interprétation féminine au [[Festival de Cannes]] pour son rôle dans [[Copie conforme]], réalisé par [[Abbas Kiarostami]].
 
 ###### Archives questions
 

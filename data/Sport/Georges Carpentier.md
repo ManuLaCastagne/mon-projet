@@ -31,7 +31,7 @@ En 1921, quel boxeur français est devenu le premier champion du monde de boxe d
 
 Quel célèbre boxeur français a combattu [[Jack Dempsey]] lors du premier match de boxe diffusé à la radio en direct, en 1921, à [[Jersey City]] ?
 
-Quel champion français de boxe, né en 1894 à [[Lens]], a été décoré de la [[Croix de guerre 1914-1918]] pour ses actes de bravoure pendant la Première Guerre mondiale ?
+Quel champion français de boxe, né en 1894 à [[Lens]], a été décoré de la [[Croix de guerre 1914-1918]] pour ses actes de bravoure pendant la [[Première Guerre mondiale]] ?
 
 ###### Description
 

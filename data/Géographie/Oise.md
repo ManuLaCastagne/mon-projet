@@ -34,7 +34,7 @@ culture_g_justification: "Département français utile pour Chantilly, Compiègn
 
 Quelle est le département où se trouve le château de [[Chantilly]], célèbre pour sa bibliothèque abritant les manuscrits des [[Très Riches Heures du duc de Berry]] ?
 
-Quel département héberge la forêt de [[Compiègne]], où s'est déroulée la signature de l'armistice du 11 novembre 1918 mettant fin à la Première Guerre mondiale ?
+Quel département héberge la forêt de [[Compiègne]], où s'est déroulée la signature de l'armistice du 11 novembre 1918 mettant fin à la [[Première Guerre mondiale]] ?
 
 Dans quel département peut-on visiter la [[Cathédrale Saint-Pierre de Beauvais]], connue pour être la cathédrale gothique la plus haute du monde avec une hauteur de voûte atteignant 48 mètres ?
 

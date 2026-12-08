@@ -37,7 +37,7 @@ Quel ancien champion de ski est devenu un pionnier dans la création de la stati
 
 [[Jean Vuarnet]] est né le 18 janvier 1933 à [[Le Bardo]], en [[Tunisie]], bien qu'il soit souvent associé aux Alpes françaises où il a développé ses talents de skieur.
 
-Champion olympique de descente lors des Jeux olympiques d'hiver de 1960 à [[Squaw Valley]], il est réputé pour avoir introduit la technique du "ski en position de l'œuf", une position aérodynamique qui a révolutionné ce sport.
+Champion olympique de descente lors des [[Jeux olympiques d'hiver]] de 1960 à [[Squaw Valley]], il est réputé pour avoir introduit la technique du "ski en position de l'œuf", une position aérodynamique qui a révolutionné ce sport.
 
 Après sa carrière sportive, il a cofondé la station de ski d'[[Avoriaz]] en 1966, faisant de lui un pionnier non seulement sur les pistes, mais aussi dans le développement de l'industrie du ski.
 

@@ -29,7 +29,7 @@ culture_g_justification: "Prière chrétienne universellement connue, le Notre-P
 
 ###### Questions
 
-Selon le catéchisme de l'Église catholique, quelle prière est souvent récitée pour obtenir l'indulgence plénière lors du sacrement de la Pénitence ? <!-- score: 5 -->
+Selon le catéchisme de l'[[Église catholique]], quelle prière est souvent récitée pour obtenir l'indulgence plénière lors du sacrement de la Pénitence ? <!-- score: 5 -->
 ###### Description
 
 La prière du [[Notre-Père]], souvent attribuée à [[Jésus]], trouve ses origines dans la ville de [[Jérusalem]], où elle fut prononcée pour la première fois selon les Évangiles. 

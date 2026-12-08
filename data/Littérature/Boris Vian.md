@@ -42,7 +42,7 @@ Ce que beaucoup ignorent, c'est que [[Boris Vian]] a également été un trompet
 
 C'était un grand ami de [[Henri Salvador]].
 
-Il est aussi étonnant de savoir qu'en 1956, il a établi un record en traduisant et publiant un roman entier, "J'irai cracher sur vos tombes", sous le faux nom de [[Sullivan]], en un temps record de seulement dix jours.
+Il est aussi étonnant de savoir qu'en 1956, il a établi un record en traduisant et publiant un roman entier, "[[J'irai cracher sur vos tombes]]", sous le faux nom de [[Sullivan]], en un temps record de seulement dix jours.
 
 ###### Archives questions
 

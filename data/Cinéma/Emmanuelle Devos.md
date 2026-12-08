@@ -38,7 +38,7 @@ Quelle actrice française siégeait en 2012 au jury du [[Festival de Cannes]] pr
 
 ###### Description
 
-[[Emmanuelle Devos]] est une actrice française renommée, née le 10 mai 1964 à [[Puteaux]], en région parisienne. Elle a remporté le [[César de la meilleure actrice]] en 2002 pour son rôle dans le film "Sur mes lèvres" réalisé par [[Jacques Audiard]]. Emmanuelle Devos a également travaillé avec de nombreux réalisateurs de renom tels que [[Arnaud Desplechin]], avec qui elle a collaboré à plusieurs reprises, notamment dans "[[Rois et Reine]]" sorti en 2004. En 2020, elle a tenu le rôle principal dans "Tout s’est bien passé," un film réalisé par [[François Ozon]].
+[[Emmanuelle Devos]] est une actrice française renommée, née le 10 mai 1964 à [[Puteaux]], en région parisienne. Elle a remporté le [[César de la meilleure actrice]] en 2002 pour son rôle dans le film "[[Sur mes lèvres]]" réalisé par [[Jacques Audiard]]. Emmanuelle Devos a également travaillé avec de nombreux réalisateurs de renom tels que [[Arnaud Desplechin]], avec qui elle a collaboré à plusieurs reprises, notamment dans "[[Rois et Reine]]" sorti en 2004. En 2020, elle a tenu le rôle principal dans "Tout s’est bien passé," un film réalisé par [[François Ozon]].
 
 ###### Archives questions
 

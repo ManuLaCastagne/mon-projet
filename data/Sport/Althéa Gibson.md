@@ -32,13 +32,13 @@ Quelle joueuse de tennis américaine est devenue en 1956, à [[Roland-Garros]], 
 
 Quelle joueuse américaine a réussi en 1957 et en 1958 le doublé [[Wimbledon]]-Internationaux des États-Unis ?
 
-Quelle joueuse de tennis américaine, intronisée à l'[[International Tennis Hall of Fame]] en 1971, a aussi été la première femme noire à disputer une compétition nationale de golf ?
+Quelle joueuse de tennis américaine, intronisée à l'[[International Tennis Hall of Fame]] en 1971, a aussi été la [[première femme]] noire à disputer une compétition nationale de golf ?
 
 ###### Description
 
 [[Althéa Gibson]] est née à [[Silver]], en Caroline du Sud, le 25 août 1927.
 
-Elle est devenue la première femme noire à remporter un titre du Grand Chelem en tennis, en s'imposant à [[Roland-Garros]] en 1956.
+Elle est devenue la [[première femme]] noire à remporter un titre du Grand Chelem en tennis, en s'imposant à [[Roland-Garros]] en 1956.
 
 Un fait étonnant est qu'avant sa carrière professionnelle en tennis, elle fut également une joueuse accomplie de golf, devenant la première femme afro-américaine à rejoindre la [[Ladies Professional Golf Association]] (LPGA) en 1964.
 

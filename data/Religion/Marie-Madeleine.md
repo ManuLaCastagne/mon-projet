@@ -35,9 +35,9 @@ Quelle figure biblique a été officiellement déclarée par le pape [[François
 
 ###### Description
 
-[[Marie-Madeleine]], figure incontournable du Nouveau Testament, est traditionnellement identifiée comme une fervente disciple de [[Jésus]]. Bien qu'aucune source biblique ne précise son lieu de naissance, les textes apocryphes et certaines traditions la situent à [[Magdala]], un village situé près des rives du lac de [[Tibériade]] en [[Galilée]].
+[[Marie-Madeleine]], figure incontournable du [[Nouveau Testament]], est traditionnellement identifiée comme une fervente disciple de [[Jésus]]. Bien qu'aucune source biblique ne précise son lieu de naissance, les textes apocryphes et certaines traditions la situent à [[Magdala]], un village situé près des rives du lac de [[Tibériade]] en [[Galilée]].
 
-Un fait étonnant souvent ignoré concernant [[Marie-Madeleine]] est sa réhabilitation par l'Église catholique en 1969, après des siècles d'assimilation erronée avec une pécheresse repentante.
+Un fait étonnant souvent ignoré concernant [[Marie-Madeleine]] est sa réhabilitation par l'[[Église catholique]] en 1969, après des siècles d'assimilation erronée avec une pécheresse repentante.
 
 Selon les Évangiles, elle a eu l'honneur d'être la première à rencontrer [[Jésus]] ressuscité, sa fidélité étant donc récompensée d'une manière exceptionnelle en devenant témoin du plus grand miracle chrétien.
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Dans quelle ville se sont déroulés les premiers [[Jeux olympiques]] d'hiver après l'accession au pouvoir de [[Adolf Hitler]] en 1933 ?
 
-Quels Jeux olympiques d'hiver, organisés en Bavière en 1936, ont été les derniers avant la Seconde Guerre mondiale ?
+Quels [[Jeux olympiques d'hiver]], organisés en Bavière en 1936, ont été les derniers avant la [[Seconde Guerre mondiale]] ?
 
 Où ont eu lieu les premiers [[Jeux olympiques]] d'hiver où le [[ski alpin]] a été inclus comme discipline olympique pour la première fois en 1936 ?
 

@@ -35,7 +35,7 @@ Quel pilote légendaire a gagné 24 des 51 Grands Prix auxquels il a participé 
 
 ###### Description
 
-[[Juan Manuel Fangio]] est né le 24 juin 1911 à [[Balcarce]], en [[Argentine]], et est l'une des figures emblématiques de la Formule 1. 
+[[Juan Manuel Fangio]] est né le 24 juin 1911 à [[Balcarce]], en [[Argentine]], et est l'une des figures emblématiques de la [[Formule 1]]. 
 
 Au cours de sa carrière, [[Fangio]] a remporté le championnat du monde de Formule 1 à cinq reprises, en 1951, 1954, 1955, 1956 et 1957, un record qui a tenu pendant 46 ans jusqu'à ce qu'il soit dépassé par [[Michael Schumacher]] en 2003. 
 

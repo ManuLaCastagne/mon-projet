@@ -44,4 +44,4 @@ Cette œuvre représente une scène conviviale se déroulant sur la terrasse de 
 
 Un fait étonnant peu connu est que ce tableau est resté dans la famille de l'artiste jusqu'en 1923, année où il a été vendu pour la première fois et acquis par le célèbre collectionneur [[Duncan Phillips]], devenant ainsi un chef-d'œuvre central de la Phillips Collection à [[Washington D.C.]]. 
 
-Le tableau figure également dans certains jeux télévisés pour la distinction des visages d'époques révélant que quatre des personnages représentés étaient des modèles professionnels bien connus du Montmartre artistique de l'époque.
+Le tableau figure également dans certains jeux télévisés pour la distinction des visages d'époques révélant que quatre des personnages représentés étaient des modèles professionnels bien connus du [[Montmartre]] artistique de l'époque.

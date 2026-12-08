@@ -39,6 +39,6 @@ Quel capitaine emblématique de l'équipe de [[France]] a guidé son équipe à 
 
 Il a marqué les esprits en battant le record du monde du 100 mètres en 1952 avec un temps exceptionnel de 10,2 secondes, un record qui a tenu pendant plusieurs années. 
 
-Peu de gens savent qu'il a également participé aux Jeux olympiques de 1956 à [[Melbourne]], où il a atteint les demi-finales du 200 mètres. 
+Peu de gens savent qu'il a également participé aux [[Jeux Olympiques|Jeux olympiques]] de 1956 à [[Melbourne]], où il a atteint les demi-finales du 200 mètres. 
 
 En dehors des pistes, [[Henri Lacoste]] a consacré sa vie à l'entraînement des jeunes athlètes, contribuant à développer plusieurs talents olympiques français dans les décennies suivantes.

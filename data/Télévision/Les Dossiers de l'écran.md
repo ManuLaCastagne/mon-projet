@@ -25,7 +25,7 @@ culture_g_justification: "Grande émission française associée à l'histoire de
 
 ###### Questions
 
-En 1984, dans quelle émission à la suite du film "[[Le Choix des Armes]]" Armand Jammot reçoit-il Yves Montand comme unique invité ?
+En 1984, dans quelle émission à la suite du film "[[Le Choix des Armes]]" [[Armand Jammot]] reçoit-il [[Yves Montand]] comme unique invité ?
 
 Quel programme télévisé français, diffusé de [[1967]] à [[1991]], combinait la projection d'un film avec un débat en direct ?
 

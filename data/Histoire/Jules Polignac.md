@@ -39,7 +39,7 @@ Qui est le duc ayant joué un rôle déterminant dans le gouvernement français 
 
 [[Jules de Polignac]], né en 1780 à [[Versailles]], fut un homme politique influent sous le règne de [[Charles X]] en France, occupant notamment le poste de président du Conseil des ministres de 1829 à 1830. 
 
-Ce personnage controversé est surtout connu pour son rôle central dans l'adoption des Ordonnances de [[Saint-Cloud]] en 1830, qui provoquèrent les Trois Glorieuses et menèrent à la chute de la monarchie de [[Charles X]]. 
+Ce personnage controversé est surtout connu pour son rôle central dans l'adoption des Ordonnances de [[Saint-Cloud]] en 1830, qui provoquèrent les [[Trois Glorieuses]] et menèrent à la chute de la monarchie de [[Charles X]]. 
 
 Il est intéressant de noter que malgré ses échecs politiques en France, [[Jules de Polignac]] résida plus tard aux [[États-Unis]] où il devint, selon certaines sources, l'un des promoteurs méconnus de la ville de [[Chicago]], bien qu'il n'ait jamais eu de rôle officiel dans son développement. 
 

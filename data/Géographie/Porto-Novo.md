@@ -31,7 +31,7 @@ revue_claude: 2026-12-08
 ![[Carte_Porto-Novo.png]]
 ###### Questions
 
-Quelle ville est la capitale du Bénin, à 30 km de Cotonou, sa capitale économique ?
+Quelle ville est la capitale du Bénin, à 30 km de [[Cotonou]], sa capitale économique ?
 
 ###### Description
 

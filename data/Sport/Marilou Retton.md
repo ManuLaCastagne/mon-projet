@@ -37,7 +37,7 @@ Quel(le) athlète a été le premier(e) à apparaître sur une boîte de [[Kello
 
 [[Marilou Retton]], née le 24 janvier 1968 à [[Fairmont]], en [[Virginie-Occidentale]], est une ancienne gymnaste américaine qui a marqué l'histoire du sport. 
 
-Elle est devenue la première Américaine à remporter la médaille d'or au concours général féminin des Jeux olympiques de [[Los Angeles]] en 1984, une réalisation qui a inspiré une génération de jeunes athlètes. 
+Elle est devenue la première Américaine à remporter la médaille d'or au concours général féminin des [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]] en 1984, une réalisation qui a inspiré une génération de jeunes athlètes. 
 
 Un fait étonnant à son sujet est qu'elle a failli abandonner sa carrière avant ces Jeux à cause d'une opération du genou subie seulement cinq semaines avant la compétition. 
 

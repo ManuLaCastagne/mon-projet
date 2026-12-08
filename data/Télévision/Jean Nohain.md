@@ -28,7 +28,7 @@ revue_claude: 2026-11-30
 
 Quel animateur, né Jean Legrand en 1900, avait pour parrain [[Alfred Jarry]] ?
 
-Quel parolier écrit en 1935 « Puisque vous partez en voyage », chanté par [[Mireille (compositrice-interprète)|Mireille]] et [[Jean Sablon]] ?
+Quel parolier écrit en 1935 « [[Puisque vous partez en voyage]] », chanté par [[Mireille (compositrice-interprète)|Mireille]] et [[Jean Sablon]] ?
 
 Quel animateur pionnier de la télévision est le frère de l'acteur [[Claude Dauphin (acteur)|Claude Dauphin]] ?
 

@@ -33,7 +33,7 @@ Quel journaliste a créé et présenté le talk-show intitulé [[Vie privée, vi
 
 ###### Description
 
-[[Philippe Gildas]], né [[Philippe Leprêtre]] en 1935 à [[Auray]], est une figure emblématique de la télévision française, principalement connu pour sa présentation de l'émission populaire "Nulle Part Ailleurs" sur [[Canal+]] de 1987 à 1997. 
+[[Philippe Gildas]], né [[Philippe Leprêtre]] en 1935 à [[Auray]], est une figure emblématique de la télévision française, principalement connu pour sa présentation de l'émission populaire "[[Nulle Part Ailleurs]]" sur [[Canal+]] de 1987 à 1997. 
 
 Avant de devenir un visage familier de la télévision, [[Philippe Gildas]] a commencé sa carrière en tant que journaliste et a notamment travaillé pour la radio [[Europe 1]]. 
 

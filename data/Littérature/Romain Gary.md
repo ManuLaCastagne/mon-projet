@@ -43,4 +43,4 @@ Il l'a d'abord remporté en 1956 pour son roman "Les Racines du ciel" et de nouv
 
 Non seulement ce double prix constitue un record, mais le mystère entourant ses identités littéraires a entretenu un suspense littéraire avec l'une des plus grandes mystifications du XXe siècle.
 
-En dehors de sa carrière littéraire, [[Romain Gary]] a également été aviateur pendant la Seconde Guerre mondiale, ce qui alimente ses œuvres d'un riche arrière-plan personnel et historique.
+En dehors de sa carrière littéraire, [[Romain Gary]] a également été aviateur pendant la [[Seconde Guerre mondiale]], ce qui alimente ses œuvres d'un riche arrière-plan personnel et historique.

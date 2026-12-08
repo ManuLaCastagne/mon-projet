@@ -43,4 +43,4 @@ Il a débuté sa formation musicale au Conservatoire de Paris, où il est entré
 
 Fait étonnant, [[Renaud Capuçon]] a eu l'honneur de jouer sur un violon exceptionnel, le "Guarneri del Gesù" de 1737, un instrument estimé à plusieurs millions d'euros, ce qui pourrait constituer la question d’un quiz demandant quel violoniste français a joué sur cet instrument rare. 
 
-Son influence dans le monde de la musique classique est telle qu’en 2011, il a été nommé "Chevalier de la Légion d'honneur", une des plus hautes distinctions françaises.
+Son influence dans le monde de la musique classique est telle qu’en 2011, il a été nommé "[[Chevalier de la Légion d'honneur]]", une des plus hautes distinctions françaises.

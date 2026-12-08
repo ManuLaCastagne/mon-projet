@@ -26,7 +26,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quelle cousine germaine de Louis XIV, fille de Gaston d'Orléans, était surnommée « la Grande Mademoiselle » ?
+Quelle cousine germaine de [[Louis XIV]], fille de Gaston d'Orléans, était surnommée « la Grande Mademoiselle » ?
 
 Sous quel titre est connue la fille de Gaston d'Orléans née au Louvre en 1627, qui transmit la principauté de Dombes au duc du Maine ?
 

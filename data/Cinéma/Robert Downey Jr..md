@@ -33,7 +33,7 @@ Quel acteur a interprété [[Tony Stark]] dans le film [[Iron Man]], qui a lanc�
 
 ###### Description
 
-[[Robert Downey Jr.]] est un acteur américain né en 1965, célèbre pour son interprétation de [[Tony Stark]] dans l'univers cinématographique [[Marvel]], débutant ce rôle en 2008 avec le film "Iron Man".  
+[[Robert Downey Jr.]] est un acteur américain né en 1965, célèbre pour son interprétation de [[Tony Stark]] dans l'univers cinématographique [[Marvel]], débutant ce rôle en 2008 avec le film "[[Iron Man]]".  
 
 Il a été nommé pour l'[[Oscar du meilleur acteur]] pour son rôle dans "Chaplin" en 1992, preuve de la diversité et de la profondeur de ses talents d'acteur.  
 

@@ -37,6 +37,6 @@ Qui a servi en tant que ministre de la Culture sous le gouvernement de [[Georges
 
 Célèbre pour sa série de romans historiques "Les Rois maudits", publiée entre 1955 et 1977, [[Maurice Druon]] a su captiver ses lecteurs par son habileté à mêler histoires réelles et intrigues complexes. 
 
-Peu de gens savent qu'il fut nommé Secrétaire perpétuel de l'Académie française en 1985, une distinction rarement accordée à quelqu'un d'aussi jeune dans cette prestigieuse institution. 
+Peu de gens savent qu'il fut nommé Secrétaire perpétuel de l'[[Académie française]] en 1985, une distinction rarement accordée à quelqu'un d'aussi jeune dans cette prestigieuse institution. 
 
-Il était également l'un des co-auteurs des paroles de "Le Chant des Partisans", l'hymne de la Résistance française pendant la Seconde Guerre mondiale, un fait moins souvent mis en avant dans les discussions sur son œuvre littéraire.
+Il était également l'un des co-auteurs des paroles de "Le Chant des Partisans", l'hymne de la Résistance française pendant la [[Seconde Guerre mondiale]], un fait moins souvent mis en avant dans les discussions sur son œuvre littéraire.

@@ -29,7 +29,7 @@ Quel illustrateur de bande dessinée, connu pour avoir co-créé la série "[[As
 
 Quel auteur de bande dessinée, qui a pris seul la suite de [[René Goscinny]] après [[1977]], est également connu pour avoir inventé le personnage de [[Tanguy et Laverdure]] ?
 
-Quel dessinateur a été fait Chevalier de la Légion d'honneur en [[1985]] pour sa contribution à la culture française, notamment à travers les aventures d'[[Astérix]] ?
+Quel dessinateur a été fait [[Chevalier de la Légion d'honneur]] en [[1985]] pour sa contribution à la culture française, notamment à travers les aventures d'[[Astérix]] ?
 
 ###### Description
 

@@ -41,4 +41,4 @@ Cette stratégie, officialisée par le décret de Berlin du 21 novembre 1806, av
 
 En 1810, malgré les efforts de [[Napoléon Ier]], le blocus montre des failles, notamment en raison du commerce de contrebande qui prospère et de l'incapacité d'[[Alexandre Ier de Russie]] à se conformer pleinement aux restrictions, ce qui conduit à la rupture entre les deux empereurs. 
 
-Fait étonnant, peu connu, le blocus a particulièrement frappé l'économie portugaise, où l'on estime que les guerres napoléoniennes, y compris les effets du blocus, ont fait chuter la population de Lisbonne de 25 % entre 1807 et 1811.
+Fait étonnant, peu connu, le blocus a particulièrement frappé l'économie portugaise, où l'on estime que les guerres napoléoniennes, y compris les effets du blocus, ont fait chuter la population de [[Lisbonne]] de 25 % entre 1807 et 1811.

@@ -39,7 +39,7 @@ Quel membre de la famille royale française, connu pour sa passion pour [[l'art]
 
 Le titre de [[duc de Berry]] a été porté par plusieurs membres de la famille royale française, notamment par [[Jean de France]], fils du roi [[Jean II le Bon]], né en [[1340]]. 
 
-Reconnu pour son mécénat, [[Jean de Berry]] est devenu célèbre grâce aux "Très Riches Heures du Duc de Berry", un manuscrit enluminé qui est aujourd'hui l'un des chefs-d'œuvre de l'art médiéval, achevé en [[1416]]. 
+Reconnu pour son mécénat, [[Jean de Berry]] est devenu célèbre grâce aux "[[Très Riches Heures du duc de Berry|Très Riches Heures du Duc de Berry]]", un manuscrit enluminé qui est aujourd'hui l'un des chefs-d'œuvre de l'art médiéval, achevé en [[1416]]. 
 
 Un fait étonnant est que [[Jean de Berry]] a accumulé des dettes colossales, malgré son immense richesse, en raison de ses dépenses somptuaires pour l'art et l'architecture, un détail souvent méconnu du grand public. 
 

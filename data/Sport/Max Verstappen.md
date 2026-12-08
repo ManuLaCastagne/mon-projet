@@ -33,7 +33,7 @@ Quel pilote a surpassé le record du plus grand nombre de courses gagnées en un
 
 ###### Description
 
-[[Max Verstappen]] est un pilote de Formule 1 né le 30 septembre 1997 à [[Hasselt]], en [[Belgique]], bien qu'il coure sous licence néerlandaise. 
+[[Max Verstappen]] est un pilote de [[Formule 1]] né le 30 septembre 1997 à [[Hasselt]], en [[Belgique]], bien qu'il coure sous licence néerlandaise. 
 
 Fils du célèbre pilote [[Jos Verstappen]] et de la championne de karting [[Sophie Kumpen]], Max a impressionné le monde du sport automobile en devenant le plus jeune vainqueur d'un Grand Prix à l'âge de 18 ans et 227 jours lors du [[Grand Prix d'Espagne]] en 2016. 
 

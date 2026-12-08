@@ -37,7 +37,7 @@ Quel spécialiste du demi-fond est souvent surnommé le "Roi du 800 mètres" pou
 
 [[David Rudisha]] est un athlète kényan né à [[Kajiado]], une ville du sud du [[Kenya]], célèbre pour ses performances exceptionnelles en athlétisme. 
 
-Il est particulièrement reconnu pour avoir établi le record du monde du 800 mètres en 2012 lors des Jeux olympiques de [[Londres]], avec un temps incroyable de 1 minute, 40 secondes et 91 centièmes, sans lièvre, un fait rare dans ce type de compétition. 
+Il est particulièrement reconnu pour avoir établi le record du monde du 800 mètres en 2012 lors des [[Jeux Olympiques|Jeux olympiques]] de [[Londres]], avec un temps incroyable de 1 minute, 40 secondes et 91 centièmes, sans lièvre, un fait rare dans ce type de compétition. 
 
 Peu de gens savent que [[David Rudisha]] est le fils de [[Daniel Rudisha]], un ancien médaillé d'argent olympique au relais 4x400 mètres, ce qui montre que la vitesse est une affaire de famille. 
 

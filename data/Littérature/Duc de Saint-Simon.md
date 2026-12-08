@@ -28,7 +28,7 @@ culture_g_justification: "Mémorialiste majeur pour la connaissance de la cour d
 
 ###### Questions
 
-Quel écrivain, ayant dépeint, dans ses "Mémoires", la vie à la cour de Louis XIV, s'est engagé à 16 ans comme mousquetaire ?
+Quel écrivain, ayant dépeint, dans ses "Mémoires", la vie à la cour de [[Louis XIV]], s'est engagé à 16 ans comme mousquetaire ?
 
 Quel mémorialiste, célèbre pour ses écrits décrivant la cour de [[Louis XIV]], a rédigé ses mémoires entre 1691 et 1723?
 

@@ -27,7 +27,7 @@ culture_g_justification: "Navigateur français médiatique et détenteur de reco
 
 ###### Questions
 
-Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée Jules Verne en battant le record du tour du monde à la voile ?
+Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée [[Jules Verne]] en battant le record du tour du monde à la voile ?
 
 Quel skipper, connu pour ses exploits sur multicoques et ses participations à de nombreuses courses, a été chroniqué régulièrement sur [[Europe 1]] depuis 1980 ?
 

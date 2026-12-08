@@ -29,7 +29,7 @@ culture_g_justification: "Compositeur majeur du romantisme français, Berlioz es
 
 ###### Questions
 
-Quel compositeur français a écrit la Symphonie fantastique en 1830, une œuvre considérée comme une des premières grandes représentations musicales du [[romantisme]] ?
+Quel compositeur français a écrit la [[Symphonie Fantastique|Symphonie fantastique]] en 1830, une œuvre considérée comme une des premières grandes représentations musicales du [[romantisme]] ?
 
 Quel musicien est reconnu pour avoir publié un grand traité d'[[instrumentation]] et d'[[orchestration]] modernes en 1844, influençant considérablement l'art de l'orchestration ?
 

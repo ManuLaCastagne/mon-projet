@@ -27,7 +27,7 @@ culture_g_justification: "Julie Christie est une actrice majeure du cinéma brit
 
 ###### Questions
 
-En 1966, quelle actrice interprète les rôles de Clarisse et de Linda dans "Fahrenheit 451", issu du livre de Ray Bradbury ? <!-- score: 3 -->
+En 1966, quelle actrice interprète les rôles de Clarisse et de Linda dans "[[Fahrenheit 451]]", issu du livre de [[Ray Bradbury]] ? <!-- score: 3 -->
 
 Quel rôle féminin du [[Docteur Jivago]] sorti en 1965 a remporté l'[[Oscar de la meilleure actrice]] pour son rôle révolutionnaire ?
 

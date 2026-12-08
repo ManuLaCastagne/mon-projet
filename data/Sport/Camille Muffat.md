@@ -37,7 +37,7 @@ Quelle athlète a mis fin à sa carrière sportive en [[2014]], après avoir bri
 
 [[Camille Muffat]], nageuse talentueuse française, est née le 28 octobre 1989 à [[Nice]], une ville côtière réputée pour son lien avec le sport nautique. 
 
-Elle a marqué l'histoire des Jeux olympiques de [[Londres 2012]] en remportant trois médailles, dont l'or sur le 400 mètres nage libre, devenant ainsi l'une des rares nageuses françaises à réaliser cet exploit. 
+Elle a marqué l'histoire des [[Jeux Olympiques|Jeux olympiques]] de [[Londres 2012]] en remportant trois médailles, dont l'or sur le 400 mètres nage libre, devenant ainsi l'une des rares nageuses françaises à réaliser cet exploit. 
 
 Un fait étonnant sur [[Camille Muffat]] est qu'elle détenait à un moment le record du monde du 800 mètres nage libre en petit bassin, un record qu'elle a établi en 2012, ce qui illustre sa polyvalence en natation. 
 

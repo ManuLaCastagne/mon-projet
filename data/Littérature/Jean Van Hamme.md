@@ -37,7 +37,7 @@ Quel scénariste lance en 1984 avec [[William Vance]] la série [[XIII (bande de
 
 Quel scénariste signe en 1996 « [[L'Affaire Francis Blake]] », premier album de [[Blake et Mortimer]] paru après la mort d'[[Edgar P. Jacobs]] ?
 
-En 2021, quel scénariste de BD belge publie, avec Philippe Berthet, le premier tome de « La Fortune des Winczlav », qui raconte l'histoire de la famille dont Largo Winch est devenu l'héritier ? <!-- source: tv -->
+En 2021, quel scénariste de BD belge publie, avec Philippe Berthet, le premier tome de « La Fortune des Winczlav », qui raconte l'histoire de la famille dont [[Largo Winch]] est devenu l'héritier ? <!-- source: tv -->
 
 ###### Description
 
@@ -47,7 +47,7 @@ Il commence sa carrière dans l'industrie pétrolière avant de se lancer pleine
 
 Fait étonnant, peu connu, [[Jean Van Hamme]] a obtenu son diplôme de l'École de Commerce Solvay et, en 1968, il a brièvement été directeur chez [[Philips]], mentionnant souvent que ces expériences ont nourri sa compréhension des intrigues financières et des politiques d'entreprise, éléments qu'il exploite remarquablement bien dans [[Largo Winch]]. 
 
-En 2005, son travail acharné et son talent lui valent d'être fait Chevalier de la Légion d'honneur en France, une reconnaissance rarement accordée à des auteurs de bande dessinée.
+En 2005, son travail acharné et son talent lui valent d'être fait [[Chevalier de la Légion d'honneur]] en France, une reconnaissance rarement accordée à des auteurs de bande dessinée.
 
 ###### Archives questions
 

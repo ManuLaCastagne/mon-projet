@@ -31,13 +31,13 @@ Quelle boxeuse française est devenue championne du monde WBA des super-légers 
 
 Qui a remporté le premier championnat du monde féminin de boxe française en [[2005]] ?
 
-Quelle sportive a été la première femme à remporter le titre de championne du monde de boxe anglaise dans deux fédérations différentes en [[2009]] ?
+Quelle sportive a été la [[première femme]] à remporter le titre de championne du monde de boxe anglaise dans deux fédérations différentes en [[2009]] ?
 
 ###### Description
 
 [[Myriam Lamare]] est une boxeuse française née le 1er janvier 1975 à [[Marseille]].  
 
-Elle a marqué l'histoire de la boxe en devenant la première femme française à remporter un titre de championne du monde de boxe anglaise en novembre 2004.  
+Elle a marqué l'histoire de la boxe en devenant la [[première femme]] française à remporter un titre de championne du monde de boxe anglaise en novembre 2004.  
 
 En plus de sa carrière en boxe anglaise, [[Myriam Lamare]] a également participé à la cage en MMA et a gagné un combat professionnel, démontrant sa polyvalence dans les sports de combat.  
 

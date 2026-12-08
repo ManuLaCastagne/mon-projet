@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Golfe du Lion.png]]
 ###### Questions
 
-Quel golfe de la Méditerranée s'étend du cap de Creus, en Catalogne, au cap Sicié, dans le Var ?
+Quel golfe de la Méditerranée s'étend du cap de Creus, en [[Catalogne]], au cap Sicié, dans le Var ?
 
 ###### Description
 

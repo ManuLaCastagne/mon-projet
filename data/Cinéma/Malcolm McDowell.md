@@ -29,7 +29,7 @@ culture_g_justification: "Acteur durablement identifié à Alex dans Orange méc
 
 En 1971, qui incarne le personnage emblématique d'[[Alex DeLarge]] dans [[Orange Mécanique]] ? <!-- score: 5 -->
 
-Quel acteur a obtenu son 1er rôle muet en 2011 dans le film "The Artist", de Michel Hazanavicius et a souvent joué des personnages enfiévrés comme dans "If..." ?
+Quel acteur a obtenu son 1er rôle muet en 2011 dans le film "[[The Artist]]", de [[Michel Hazanavicius]] et a souvent joué des personnages enfiévrés comme dans "If..." ?
 
 Qui a joué [[Caligula]] en 1979 dans un péplum érotico-pornographique italo-américain du même nom ?
 
@@ -39,7 +39,7 @@ En 1973, qui incarne un personnage inspiré du joueur de flûte de [[Hamelin]] d
 
 [[Malcolm McDowell]] est un acteur britannique emblématique, célèbre pour son rôle marquant d'Alex DeLarge dans le film culte [[Orange Mécanique]] réalisé par [[Stanley Kubrick]] en 1971. 
 
-Né en 1943 à [[Leeds]], en [[Angleterre]], il a débuté sa carrière cinématographique avec [[if....]] en 1968, un film dirigé par [[Lindsay Anderson]] qui a remporté la Palme d'Or au Festival de Cannes. 
+Né en 1943 à [[Leeds]], en [[Angleterre]], il a débuté sa carrière cinématographique avec [[if....]] en 1968, un film dirigé par [[Lindsay Anderson]] qui a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]]. 
 
 Au fil des décennies, [[McDowell]] a également suscité l'attention pour ses performances dans des films comme [[Caligula]] en 1979, un film controversé de [[Tinto Brass]], et [[The Artist]] en 2011, qui a remporté l'Oscar du meilleur film. 
 

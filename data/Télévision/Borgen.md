@@ -31,13 +31,13 @@ Quelle série danoise a été diffusée pour la première fois en [[2010]] et qu
 
 Quelle série télévisée dramatique, souvent surnommée le [[The West Wing]] danois, a gagné un [[Prix Peabody]] en [[2014]] pour son traitement des thèmes politiques et sociaux ?
 
-Quel programme télévisé explore les coulisses de la politique danoise via le personnage de [[Birgitte Nyborg]], première femme à devenir Premier ministre du Danemark dans la série ? <!-- score: 6 -->
+Quel programme télévisé explore les coulisses de la politique danoise via le personnage de [[Birgitte Nyborg]], [[première femme]] à devenir Premier ministre du Danemark dans la série ? <!-- score: 6 -->
 
 ###### Description
 
 [[Borgen]] est une série télévisée danoise créée par [[Adam Price]] et diffusée pour la première fois en [[2010]]. 
 
-Elle suit le parcours de [[Birgitte Nyborg]], interprétée par [[Sidse Babett Knudsen]], qui devient la première femme Premier ministre du Danemark. 
+Elle suit le parcours de [[Birgitte Nyborg]], interprétée par [[Sidse Babett Knudsen]], qui devient la [[première femme]] Premier ministre du Danemark. 
 
 Un fait étonnant à noter est que [[Borgen]] a été la première série non-anglophone à remporter le [[BAFTA]] de la meilleure série internationale en [[2012]]. 
 

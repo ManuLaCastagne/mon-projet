@@ -40,7 +40,7 @@ Qui a composé en 1932 la musique de « [[Couchés dans le foin]] », sur des pa
 
 Elle a cofondé le célèbre cabaret parisien [[Le Petit Conservatoire de la chanson]], qui a vu le jour en 1955 et a formé de nombreux artistes français tels que [[Yves Duteil]] et [[Françoise Hardy]]. 
 
-Fait étonnant, Mireille a été la toute première femme à devenir membre du prestigieux [[Conseil supérieur de la chanson française]] en 1967, un exploit remarquable à une époque où l'industrie musicale était largement dominée par les hommes. 
+Fait étonnant, Mireille a été la toute [[première femme]] à devenir membre du prestigieux [[Conseil supérieur de la chanson française]] en 1967, un exploit remarquable à une époque où l'industrie musicale était largement dominée par les hommes. 
 
 Lorsqu'elle est décédée en 1996, elle avait composé plus de 300 chansons, dont beaucoup restent des classiques de la chanson française.
 

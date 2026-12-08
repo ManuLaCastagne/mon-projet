@@ -29,7 +29,7 @@ culture_g_justification: "Deuxième ville de Lituanie et ancienne capitale provi
 ![[Carte_Kaunas.png]]
 ###### Questions
 
-Quel nom d'une ville de Lituanie, arrosé par le Niémen, fait songer, lorsqu'il est mal prononcé en français, à une insulte?
+Quel nom d'une ville de Lituanie, arrosé par le [[Niémen]], fait songer, lorsqu'il est mal prononcé en français, à une insulte?
 
 Quelle ville de Lituanie possède le plus grand port fluvial des pays baltes ?
 

@@ -37,7 +37,7 @@ Quelle animatrice a été membre du jury pour l'élection de [[Miss France]] en 
 
 [[Laurence Ferrari]], née le 5 juillet 1966 à [[Aix-les-Bains]], est une journaliste et présentatrice emblématique de la télévision française. 
 
-Elle est notamment reconnue pour avoir été la première femme à présenter le journal de 20 heures de [[TF1]] en semaine, en succédant à [[Patrick Poivre d'Arvor]] en 2008. 
+Elle est notamment reconnue pour avoir été la [[première femme]] à présenter le journal de 20 heures de [[TF1]] en semaine, en succédant à [[Patrick Poivre d'Arvor]] en 2008. 
 
 Fait étonnant, en 2012, elle détient un record pour avoir interviewé quatre candidats à l'élection présidentielle le même soir dans un dispositif inédit sur [[TF1]], démontrant sa capacité à gérer des situations journalistiques complexes. 
 

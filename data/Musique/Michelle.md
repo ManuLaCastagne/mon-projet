@@ -38,7 +38,7 @@ Quelle chanson de [[John Lennon]] et [[Paul McCartney]] a reçu le Grammy de la 
 
 [[Michelle]] est une ballade des [[Beatles]] sortie en 1965 sur l’album [[Rubber Soul]].  
 Elle a été principalement composée par [[Paul McCartney]], avec une participation de [[John Lennon]].  
-La chanson a remporté le Grammy Award de la chanson de l’année en 1967, un fait rare pour un titre partiellement en français.  
+La chanson a remporté le [[Grammy Award]] de la chanson de l’année en 1967, un fait rare pour un titre partiellement en français.  
 Elle reste l’un des morceaux emblématiques du groupe, régulièrement reprise dans la culture populaire et utilisée dans de nombreux hommages aux [[Beatles]].  
 
 ###### Archives questions

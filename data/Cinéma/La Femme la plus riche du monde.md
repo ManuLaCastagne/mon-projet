@@ -25,7 +25,7 @@ culture_g_justification: "Production de 2025 inspirée d'une affaire connue, mai
 
 ###### Questions
 
-En 2025, quel film réalisé par Thierry Klifa met en scène Isabelle Huppert dans le rôle de [[Liliane Bettencourt]] ?
+En 2025, quel film réalisé par Thierry Klifa met en scène [[Isabelle Huppert]] dans le rôle de [[Liliane Bettencourt]] ?
 
 ###### Description
 

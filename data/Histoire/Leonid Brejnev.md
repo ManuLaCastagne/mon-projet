@@ -36,7 +36,7 @@ Quel secrétaire général du Parti communiste soviétique a pris en plus, en 19
 
 ###### Description
 
-[[Leonid Brejnev]] a été le secrétaire général du [[Parti communiste de l'Union soviétique]] de 1964 à 1982, jouant un rôle clé pendant la Guerre froide. 
+[[Leonid Brejnev]] a été le secrétaire général du [[Parti communiste de l'Union soviétique]] de 1964 à 1982, jouant un rôle clé pendant la [[Guerre froide]]. 
 
 Il est remarquable pour avoir dirigé l'[[URSS]] pendant la période de la Stagnation, où l'expansion économique a ralenti, ce qui a mené à des difficultés internes croissantes. 
 

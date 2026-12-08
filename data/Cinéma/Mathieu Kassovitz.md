@@ -38,6 +38,6 @@ Quel cinéaste a fondé en [[2000]] la société de production [[MNP Entreprise]
 
 Il s'impose sur la scène internationale avec le film "[[La Haine]]" en 1995, qui lui vaut le prix de la mise en scène au Festival de [[Cannes]] la même année. 
 
-Un fait étonnant est que Kassovitz a prêté sa voix pour doubler le personnage principal dans la version française du film culte "Fight Club" en 1999. 
+Un fait étonnant est que Kassovitz a prêté sa voix pour doubler le personnage principal dans la version française du film culte "[[Fight club|Fight Club]]" en 1999. 
 
 Cinéphiles et amateurs de quiz savent aussi que [[Mathieu Kassovitz]] a été nommé pour le meilleur acteur lors des [[César]] en 2009 pour son rôle dans le film "[[L'Ordre et la morale]]" qu'il a également réalisé.

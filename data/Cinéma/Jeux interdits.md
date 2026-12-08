@@ -37,7 +37,7 @@ Dans quel film [[Brigitte Fossey]] joue-t-elle Paulette, fillette de cinq ans qu
 
 ###### Description
 
-[[Jeux interdits]], réalisé par [[René Clément]], est un film dramatique français sorti en 1952. Il raconte l’histoire poignante de [[Paulette]], une jeune orpheline de 5 ans, interprétée par [[Brigitte Fossey]], qui se lie d’amitié avec [[Michel Dollez]], joué par [[Georges Poujouly]], alors qu'ils créent un cimetière imaginaire pendant la Seconde Guerre mondiale. 
+[[Jeux interdits]], réalisé par [[René Clément]], est un film dramatique français sorti en 1952. Il raconte l’histoire poignante de [[Paulette]], une jeune orpheline de 5 ans, interprétée par [[Brigitte Fossey]], qui se lie d’amitié avec [[Michel Dollez]], joué par [[Georges Poujouly]], alors qu'ils créent un cimetière imaginaire pendant la [[Seconde Guerre mondiale]]. 
 
 Le film a remporté le [[Lion d'or]] au [[Festival de Venise]] la même année de sa sortie, affirmant son impact significatif dans le monde cinématographique. La bande originale, composée par [[Narciso Yepes]], est notamment célèbre pour son utilisation de guitare classique, créant une atmosphère inoubliable.
 

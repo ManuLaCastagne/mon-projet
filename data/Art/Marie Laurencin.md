@@ -35,7 +35,7 @@ Quelle peintre a été la compagne de [[Guillaume Apollinaire]] de 1907 à 1912 
 
 Quelle peintre, née à [[Paris]] en 1883, a fréquenté le [[Bateau-Lavoir]] de [[Pablo Picasso]] ?
 
-Quelle peintre a créé les décors et costumes du ballet « [[Les Biches]] », monté par les Ballets russes de [[Serge Diaghilev]] en 1924 ?
+Quelle peintre a créé les décors et costumes du ballet « [[Les Biches]] », monté par les [[Ballets Russes|Ballets russes]] de [[Serge Diaghilev]] en 1924 ?
 
 ###### Description
 

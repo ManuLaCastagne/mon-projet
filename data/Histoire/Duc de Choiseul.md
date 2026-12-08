@@ -36,7 +36,7 @@ Quel duc célèbre pour ses réformes militaires, a travaillé à la modernisati
 
 [[Étienne François, duc de Choiseul]] (1719-1785) fut un homme d'État influent sous le règne de [[Louis XV]], jouant un rôle clé dans la politique extérieure de la France au XVIIIe siècle. 
 
-Nommé secrétaire d'État aux Affaires étrangères en 1758, il négocia des alliances importantes, telles que le Traité de Paris en 1763, qui mit fin à la guerre de Sept Ans. 
+Nommé secrétaire d'État aux Affaires étrangères en 1758, il négocia des alliances importantes, telles que le [[Traité de Paris]] en 1763, qui mit fin à la guerre de Sept Ans. 
 
 Fait étonnant, le duc de Choiseul possédait une impressionnante collection d'art, et son goût exceptionnel influença le retour en grâce du style [[rococo]], lui valant même d'être surnommé "le ministre des arts". 
 

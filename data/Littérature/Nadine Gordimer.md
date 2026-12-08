@@ -39,7 +39,7 @@ Quel membre du [[Congrès national africain]] a longtemps vécu à [[Johannesbur
 
 [[Nadine Gordimer]] était une écrivaine sud-africaine de renom, née le 20 novembre 1923 à [[Springs]], une petite ville de la province du [[Gauteng]]. 
 
-Elle a reçu le [[Prix Nobel de littérature]] en 1991, devenant ainsi la première femme africaine à recevoir cette prestigieuse distinction. 
+Elle a reçu le [[Prix Nobel de littérature]] en 1991, devenant ainsi la [[première femme]] africaine à recevoir cette prestigieuse distinction. 
 
 Fait étonnant : son livre "Burger's Daughter" a été censuré en [[Afrique du Sud]] pendant plusieurs mois après sa publication en 1979, en raison de son contenu politiquement sensible. 
 

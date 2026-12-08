@@ -31,7 +31,7 @@ Quelle actrice joue Sucettalanis, la suivante de Cléopâtre, dans « [[Astérix
 Quelle actrice française, née en [[1970]] à [[Boulogne-Billancourt]], a été révélée grâce à son rôle dans la troupe des [[Robins des Bois]] ?
 ###### Description
 
-[[Marina Foïs]] est née à [[Boulogne-Billancourt]] en 1970, une commune française des Hauts-de-Seine. 
+[[Marina Foïs]] est née à [[Boulogne-Billancourt]] en 1970, une commune française des [[Hauts-de-Seine]]. 
 
 Elle a d'abord gagné en notoriété avec la troupe des [[Robins des Bois]], qui eut son apogée à la fin des années 1990. 
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-08
 
 Quelle ville, fondée en 1434, est la capitale du Cambodge ?
 
-Quelle capitale est bâtie au confluent du Tonlé Sap et du Mékong ?
+Quelle capitale est bâtie au confluent du [[Tonlé Sap]] et du [[Mékong]] ?
 
 Quelle capitale, surnommée la « Perle de l'Asie » dans les années 1920, se développe sous l'impulsion de la France ?
 

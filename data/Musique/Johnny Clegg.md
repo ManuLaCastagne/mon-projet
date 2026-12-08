@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quel chanteur a écrit avec [[Savuka]] « Asimbonanga », hommage à [[Nelson Mandela]] paru en 1987 ?
 
-Quel chanteur, surnommé le « Zoulou blanc », fonda le groupe [[Juluka]] avec Sipho Mchunu ?
+Quel chanteur, surnommé le « [[Zoulou blanc]] », fonda le groupe [[Juluka]] avec Sipho Mchunu ?
 
 ###### Description
 

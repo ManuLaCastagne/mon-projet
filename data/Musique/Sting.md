@@ -43,6 +43,6 @@ Quel chanteur et compositeur a remporté un [[Grammy Award]] en 1987 pour la cha
 
 Il a acquis une renommée internationale en tant que chanteur et bassiste du groupe [[The Police]], fondé en 1977, avant de se lancer dans une brillante carrière solo. 
 
-En 1987, [[Sting]] devient le premier et le seul musicien à recevoir simultanément un Brit Award, un Grammy Award, et un Golden Globe pour des projets distincts. 
+En 1987, [[Sting]] devient le premier et le seul musicien à recevoir simultanément un Brit Award, un [[Grammy Award]], et un [[Golden Globe]] pour des projets distincts. 
 
 Fait étonnant, [[Sting]], également fervent défenseur de l'environnement, a créé la [[Rainforest Foundation]] en 1989 avec sa femme [[Trudie Styler]], pour protéger les forêts tropicales et leurs habitants autochtones.

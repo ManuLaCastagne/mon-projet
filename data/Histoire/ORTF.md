@@ -31,7 +31,7 @@ Quel organisme a été créé en [[1964]] pour succéder à la [[Radiodiffusion-
 
 Quelle organisation a diffusé la première émission télévisée en couleur en [[1967]] en France, marquant une avancée technologique majeure pour le pays ?
 
-Comment s'appelait la structure publique qui a été responsable de la première retransmission en direct des Jeux Olympiques à la télévision française lors des [[Jeux Olympiques d'été de 1968]] à [[Mexico]] ?
+Comment s'appelait la structure publique qui a été responsable de la première retransmission en direct des [[Jeux Olympiques]] à la télévision française lors des [[Jeux Olympiques d'été de 1968]] à [[Mexico]] ?
 
 ###### Description
 

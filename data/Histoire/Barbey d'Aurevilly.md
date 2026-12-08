@@ -41,4 +41,4 @@ Une particularité étonnante de [[Barbey d'Aurevilly]] est qu’il portait excl
 
 Son œuvre la plus célèbre, "Les Diaboliques", parue en 1874, constitue un recueil de nouvelles qui explore des thèmes controversés tels que l'immoralité et le surnaturel. 
 
-En 1872, [[Barbey d'Aurevilly]] fut également nommé commandeur de la Légion d'honneur, une reconnaissance qui témoigne de son influence dans le monde des lettres françaises.
+En 1872, [[Barbey d'Aurevilly]] fut également nommé commandeur de la [[Légion d'honneur]], une reconnaissance qui témoigne de son influence dans le monde des lettres françaises.

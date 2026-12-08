@@ -28,9 +28,9 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quelle nageuse sud-africaine, née à Bulawayo en 1978, a participé aux Jeux olympiques de [[Sydney]] en 2000 ?
+Quelle nageuse sud-africaine, née à Bulawayo en 1978, a participé aux [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000 ?
 
-Quelle ancienne nageuse sud-africaine est devenue princesse de [[Monaco]] en épousant le prince Albert II en 2011 ?
+Quelle ancienne nageuse sud-africaine est devenue princesse de [[Monaco]] en épousant le prince [[Albert II]] en 2011 ?
 
 ###### Description
 

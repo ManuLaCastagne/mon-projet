@@ -41,6 +41,6 @@ Quel auteur, connu pour ses récits sur les difficultés des travailleurs migran
 
 Il est surtout célèbre pour ses œuvres telles que "Les Raisins de la colère" et "À l'est d'Éden". 
 
-Un fait étonnant à propos de Steinbeck est qu'il a remporté le Prix Nobel de littérature en 1962, malgré certaines critiques qui estimaient que son style était trop simple. 
+Un fait étonnant à propos de Steinbeck est qu'il a remporté le [[Prix Nobel de littérature]] en 1962, malgré certaines critiques qui estimaient que son style était trop simple. 
 
 En 1940, il a également reçu le [[Prix Pulitzer]] pour "Les Raisins de la colère", confirmant ainsi son impact durable sur la littérature américaine.

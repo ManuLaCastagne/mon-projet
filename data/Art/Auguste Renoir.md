@@ -33,7 +33,7 @@ Quel peintre, enfant, chanta dans le chœur de l'église Saint-Eustache dirigé 
 
 Qui a peint « Lise à l'ombrelle », remarquée au Salon de 1868 ?
 
-Qui a participé en 1874 à la première exposition des Impressionnistes, et réalisa par la suite des tableaux comme "La Balançoire", "Madame Charpentier et ses enfants", "Le Bal du Moulin de la Galette" ?
+Qui a participé en 1874 à la première exposition des Impressionnistes, et réalisa par la suite des tableaux comme "La Balançoire", "[[Madame Charpentier et ses enfants]]", "Le Bal du Moulin de la Galette" ?
 
 Quel peintre a travaillé côte à côte avec [[Claude Monet]] à La Grenouillère, sur les bords de Seine, en 1869 ?
 
@@ -51,7 +51,7 @@ Un fait surprenant sur [[Renoir]] est qu'en dépit de son succès en tant que pe
 
 Parmi ses chefs-d'œuvre les plus célèbres figure "Bal du moulin de la Galette", peint en 1876, une toile qui illustre la vie parisienne et qui est souvent citée dans les quiz pour sa vente record de 78,1 millions de dollars en 1990, un prix exorbitant pour l'époque.
 
-Il est le père de l'acteur [[Pierre Renoir]], du cinéaste [[Jean Renoir]], né en 1894, et de Claude, né en 1901. Blessé pendant la Première Guerre mondiale, Jean recueille ensuite les souvenirs de son père, qu'il raconte dans un livre paru en 1962 sous le titre « Renoir », réédité sous le titre « Pierre-Auguste Renoir, mon père ». <!-- cm043 enrichissement 2026-12-08 -->
+Il est le père de l'acteur [[Pierre Renoir]], du cinéaste [[Jean Renoir]], né en 1894, et de Claude, né en 1901. Blessé pendant la [[Première Guerre mondiale]], Jean recueille ensuite les souvenirs de son père, qu'il raconte dans un livre paru en 1962 sous le titre « Renoir », réédité sous le titre « Pierre-Auguste Renoir, mon père ». <!-- cm043 enrichissement 2026-12-08 -->
 
 ###### Archives questions
 

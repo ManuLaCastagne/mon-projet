@@ -34,7 +34,7 @@ Dans quel film peut-on voir une romance entre une femme de ménage et une créat
 
 [[La Forme de l'eau]] est un film de [[Guillermo del Toro]], sorti en 2017, qui mêle habillement les genres de la fantasy, du drame et du romance. 
 
-L'histoire se déroule en 1962, en pleine Guerre froide, et suit [[Elisa Esposito]], une femme de ménage muette travaillant dans un laboratoire gouvernemental secret de [[Baltimore]]. 
+L'histoire se déroule en 1962, en pleine [[Guerre froide]], et suit [[Elisa Esposito]], une femme de ménage muette travaillant dans un laboratoire gouvernemental secret de [[Baltimore]]. 
 
 Le film a été largement acclamé pour ses visuels somptueux et sa narration originale, remportant l'[[Oscar du meilleur film]] en 2018. 
 

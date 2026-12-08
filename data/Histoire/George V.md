@@ -29,7 +29,7 @@ culture_g_justification: "Roi britannique associé à la Première Guerre mondia
 
 Quel roi du Royaume-Uni a changé le nom de la Maison royale de [[Saxe-Cobourg et Gotha]] à [[Windsor]] en juillet [[1917]] ?
 
-Quel souverain a régné pendant à la fois la Première Guerre mondiale et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 -->
+Quel souverain a régné pendant à la fois la [[Première Guerre mondiale]] et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 -->
 
 Quel roi du Royaume-Uni a été le premier monarque britannique à délivrer un message de Noël radiodiffusé en [[1932]] ?
 
@@ -37,7 +37,7 @@ Quel roi du Royaume-Uni a été le premier monarque britannique à délivrer un 
 
 [[George V]] est né le 3 juin 1865 et est devenu roi du Royaume-Uni le 6 mai 1910, succédant ainsi à son père [[Édouard VII]].  
 
-Durant son règne, il fut témoin de nombreux événements majeurs tels que la Première Guerre mondiale, au cours de laquelle il changea le nom de la maison royale de Saxe-Cobourg et Gotha en [[Maison de Windsor]] en 1917 afin de distancier la monarchie britannique de ses liens allemands.  
+Durant son règne, il fut témoin de nombreux événements majeurs tels que la [[Première Guerre mondiale]], au cours de laquelle il changea le nom de la maison royale de Saxe-Cobourg et Gotha en [[Maison de Windsor]] en 1917 afin de distancier la monarchie britannique de ses liens allemands.  
 
 Un fait étonnant de son règne est qu'il fut le premier monarque britannique à donner une adresse de Noël à la radio, en 1932, une tradition qui se poursuit encore aujourd'hui.  
 

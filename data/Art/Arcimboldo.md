@@ -43,7 +43,7 @@ Quel peintre a réalisé la série « Les Quatre Saisons », dont l'« Hiver » 
 
 Il a débuté sa carrière en tant que concepteur de vitraux pour la cathédrale de [[Milan]] avant de devenir le peintre de cour de l'empereur [[Ferdinand I]] à [[Vienne]] en 1562. 
 
-Un fait étonnant est que la série de tableaux des "Quatre Saisons", réalisée par [[Arcimboldo]], a été offerte à l'empereur [[Maximilien II]] en 1569, symbolisant l'harmonie entre nature et humanité selon la théorie des humeurs.
+Un fait étonnant est que la série de tableaux des "[[Quatre Saisons]]", réalisée par [[Arcimboldo]], a été offerte à l'empereur [[Maximilien II]] en 1569, symbolisant l'harmonie entre nature et humanité selon la théorie des humeurs.
 
 Bien que largement oublié après sa mort en 1593, [[Arcimboldo]] a été redécouvert au XXe siècle et est aujourd'hui considéré comme un précurseur du surréalisme, influençant des artistes comme [[Salvador Dalí]].
 

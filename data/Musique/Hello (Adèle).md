@@ -29,7 +29,7 @@ culture_g_justification: "Tube mondial immédiatement reconnaissable, souvent in
 
 ###### Questions
 
-Dans quel titre sorti en 2015 [[Adèle]] chante-t-elle une chanson de rupture ayant reçu un Grammy Award en 2017 ?
+Dans quel titre sorti en 2015 [[Adèle]] chante-t-elle une chanson de rupture ayant reçu un [[Grammy Award]] en 2017 ?
 
 Quel single de 2015 de [[Adèle]] a atteint le numéro un dans plus de 30 pays et a marqué son retour après quatre ans d'absence ?
 

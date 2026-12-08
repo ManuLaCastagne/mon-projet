@@ -39,4 +39,4 @@ Quel est le nom de la présentatrice qui a coanimé le magazine "[[Envoyé spéc
 
 Un fait étonnant à propos de [[Patricia Loison]] est qu'elle a effectué la première partie de sa carrière au Japon, travaillant pour [[NHK]], l'un des plus grands réseaux de télévision japonais, une expérience rare pour une journaliste française. 
 
-En 2020, elle intègre l'équipe de l'émission "Envoyé spécial" sur [[France 2]], continuant ainsi sa carrière dans le journalisme d'investigation.
+En 2020, elle intègre l'équipe de l'émission "[[Envoyé Spécial|Envoyé spécial]]" sur [[France 2]], continuant ainsi sa carrière dans le journalisme d'investigation.

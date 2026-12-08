@@ -32,9 +32,9 @@ revue_claude: 2026-12-03
 
 Quel est le film de [[Georges Méliès]] sorti en 1902, connu comme l'un des premiers films de science-fiction de l'histoire ?
 
-Quel film muet de 1902, qui passe pour la première œuvre de science-fiction au cinéma, s'inspire de Jules Verne et de H. G. Wells ?
+Quel film muet de 1902, qui passe pour la première œuvre de science-fiction au cinéma, s'inspire de [[Jules Verne]] et de H. G. Wells ?
 
-Quel film de Georges Méliès, sorti en 1902, montre un obus s'enfonçant dans l'œil de la Lune ?
+Quel film de [[Georges Méliès]], sorti en 1902, montre un obus s'enfonçant dans l'œil de la Lune ?
 
 ###### Description
 

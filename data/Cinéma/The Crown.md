@@ -31,7 +31,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Dans quelle série [[Claire Foy]], [[Olivia Colman]] puis [[Imelda Staunton]] incarnent-elles successivement la reine Elizabeth II ?
+Dans quelle série [[Claire Foy]], [[Olivia Colman]] puis [[Imelda Staunton]] incarnent-elles successivement la reine [[Elizabeth II]] ?
 
 Quelle série [[Netflix]] créée par [[Peter Morgan]] retrace le règne d'[[Elizabeth II]] à partir de son mariage en 1947 ?
 

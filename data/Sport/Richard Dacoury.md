@@ -40,6 +40,6 @@ Quel ancien joueur professionnel de [[Basketball]] a contribué à la victoire d
 
 Il a remporté neuf titres de champion de France, mais peu de gens savent qu'il détient aussi le record de huit participations à la finale de la Coupe européenne, remportant la prestigieuse [[Coupe Korać]] en 1982/1983 et 1987/1988 avec Limoges. 
 
-[[Dacoury]] a également eu l'honneur de porter le maillot de l'équipe nationale, avec laquelle il a participé aux Jeux Olympiques de [[Séoul]] en 1988. 
+[[Dacoury]] a également eu l'honneur de porter le maillot de l'équipe nationale, avec laquelle il a participé aux [[Jeux Olympiques]] de [[Séoul]] en 1988. 
 
 En 1993, il a contribué de manière décisive à la victoire historique de son équipe en [[Euroligue]], faisant du [[Limoges CSP]] le premier club français à décrocher ce titre.

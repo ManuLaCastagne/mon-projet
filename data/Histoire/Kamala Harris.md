@@ -27,7 +27,7 @@ culture_g_justification: "Kamala Harris est une figure politique contemporaine t
 
 ###### Questions
 
-Quelle est la première femme devenue [[Vice-présidente]] des [[États-Unis]] en 2021 ?
+Quelle est la [[première femme]] devenue [[Vice-présidente]] des [[États-Unis]] en 2021 ?
 
 Qui est la première personne d'origine [[afro-américaine]] et [[asiatique-américaine]] à accéder au poste de [[Vice-président des États-Unis]] en 2021 ?
 
@@ -35,7 +35,7 @@ Quel membre du [[Parti démocrate]] a été élu [[Vice-président des États-Un
 
 ###### Description
 
-[[Kamala Harris]] est née le 20 octobre 1964 à [[Oakland]], en [[Géographie/Californie]], et elle a marqué l'histoire en devenant la première femme, la première Afro-Américaine et la première personne d'origine sud-asiatique à occuper le poste de vice-présidente des [[États-Unis]] en 2021.  
+[[Kamala Harris]] est née le 20 octobre 1964 à [[Oakland]], en [[Géographie/Californie]], et elle a marqué l'histoire en devenant la [[première femme]], la première Afro-Américaine et la première personne d'origine sud-asiatique à occuper le poste de vice-présidente des [[États-Unis]] en 2021.  
 
 Avant de devenir vice-présidente, elle a été élue procureure générale de l'[[État de Californie]] en 2010, devenant ainsi la première femme noire à occuper ce poste.  
 

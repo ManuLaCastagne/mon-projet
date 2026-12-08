@@ -28,7 +28,7 @@ culture_g_justification: "Tableau emblématique de van Eyck, riche en entrées s
 
 ###### Questions
 
-QEn 1434, quel couple fortuné de la bourgeoisie commerçante des Flandres est peint par Jan Van Eyck, aujourd'hui conservée à la National Gallery de Londres ?
+QEn 1434, quel couple fortuné de la bourgeoisie commerçante des Flandres est peint par [[Jan Van Eyck]], aujourd'hui conservée à la [[National Gallery]] de Londres ?
 
 uel chef-d'œuvre de [[Jan van Eyck]], réalisé en 1434, est connu pour ses détails remarquablement réalistes, notamment dans le reflet du miroir convexe ?
 

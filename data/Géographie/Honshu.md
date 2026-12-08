@@ -44,6 +44,6 @@ Sur quelle île du Japon peut-on trouver la ville historique de [[Kyoto]], ancie
 
 Sa surface de 227 962 kilomètres carrés en fait une île plus grande que le Royaume-Uni, ce qui peut surprendre ceux qui assimilent principalement Honshu à une terre montagneuse.  
 
-En 1945, c'est sur cette île que la ville d'[[Hiroshima]] a été tristement marquée par le largage d'une bombe atomique, événement-clé de la fin de la Seconde Guerre mondiale.  
+En 1945, c'est sur cette île que la ville d'[[Hiroshima]] a été tristement marquée par le largage d'une bombe atomique, événement-clé de la fin de la [[Seconde Guerre mondiale]].  
 
 Honshu détient le record du plus grand séisme jamais enregistré au Japon, avec le tremblement de terre du Tōhoku du 11 mars 2011, qui a atteint une magnitude de 9,0 sur l'échelle de Richter.

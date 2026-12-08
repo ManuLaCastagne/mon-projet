@@ -37,7 +37,7 @@ Qui est le seul homme politique d'[[Outre-mer]] à être inhumé au [[Panthéon]
 
 [[Félix Éboué]] est né le 26 décembre 1884 à [[Cayenne]] en [[Guyane française]], et fut l'un des premiers administrateurs coloniaux noirs de l'[[Empire colonial français]]. 
 
-Il est particulièrement connu pour son ralliement à la [[France libre]] lors de la Seconde Guerre mondiale, devenant en 1940 le premier gouverneur d'une colonie à rejoindre le général [[Charles de Gaulle]], un acte qui renforça la légitimité du mouvement gaulliste. 
+Il est particulièrement connu pour son ralliement à la [[France libre]] lors de la [[Seconde Guerre mondiale]], devenant en 1940 le premier gouverneur d'une colonie à rejoindre le général [[Charles de Gaulle]], un acte qui renforça la légitimité du mouvement gaulliste. 
 
 Un fait étonnant le concernant est qu'il est le premier administrateur colonial d’ascendance africaine à être inhumé au [[Panthéon]], dès 1949, honorant ainsi son engagement pour la République. 
 

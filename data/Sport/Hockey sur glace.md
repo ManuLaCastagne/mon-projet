@@ -38,7 +38,7 @@ Quelle discipline sportive utilise le [[trophée Stanley]], créé en [[1892]] p
 
 Le [[Hockey sur glace]] est un sport d'équipe populaire, marqué par son dynamisme et sa rapidité, qui s'est d'abord développé au Canada dans la ville de [[Montréal]], où le premier match documenté a eu lieu en 1875. 
 
-Un fait étonnant est que le hockey sur glace fut intégré aux Jeux olympiques pour la première fois en 1920, mais il est intéressant de noter qu'à l'origine, cet événement faisait partie des Jeux olympiques d'été, tenus à [[Anvers]]. 
+Un fait étonnant est que le hockey sur glace fut intégré aux [[Jeux Olympiques|Jeux olympiques]] pour la première fois en 1920, mais il est intéressant de noter qu'à l'origine, cet événement faisait partie des Jeux olympiques d'été, tenus à [[Anvers]]. 
 
 Aujourd'hui, le [[Championnat du monde de hockey sur glace]] est organisé par la [[Fédération internationale de hockey sur glace]] (IIHF) et se déroule chaque année, rassemblant les meilleures équipes nationales du monde. 
 

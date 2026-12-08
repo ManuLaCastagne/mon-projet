@@ -35,7 +35,7 @@ Quel membre du [[Parti républicain]] a suscité la peur de l'infiltration commu
 
 ###### Description
 
-[[Joseph McCarthy]] était un sénateur américain du Wisconsin, connu pour sa campagne anti-communiste dans les années 1950, souvent appelée le [[maccarthysme]]. 
+[[Joseph McCarthy]] était un sénateur américain du [[Wisconsin]], connu pour sa campagne anti-communiste dans les années 1950, souvent appelée le [[maccarthysme]]. 
 
 Il est devenu célèbre après avoir proclamé en 1950 qu'il détenait une liste de 205 communistes infiltrés dans le Département d'État des États-Unis.
 

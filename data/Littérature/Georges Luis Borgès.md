@@ -38,7 +38,7 @@ Quel auteur célèbre pour ses nouvelles a co-écrit en 1940 le recueil intitul�
 
 ###### Description
 
-[[Georges Luis Borges]] est un écrivain et poète argentin, né le 24 août 1899 à Buenos Aires. 
+[[Georges Luis Borges]] est un écrivain et poète argentin, né le 24 août 1899 à [[Buenos Aires]]. 
 
 Connu pour ses récits courts et ses fictions mêlant des éléments de labyrinthe, de miroir et de bibliothèque, [[Borges]] a profondément influencé la littérature du XXe siècle avec son œuvre majeure, "Fictions", publiée en 1944. 
 

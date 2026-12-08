@@ -31,7 +31,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel poète français, exilé aux États-Unis pendant la Seconde Guerre mondiale, a reçu le prix Nobel de littérature en 1960 ?
+Quel poète français, exilé aux États-Unis pendant la [[Seconde Guerre mondiale]], a reçu le [[Prix Nobel de littérature|prix Nobel de littérature]] en 1960 ?
 
 Sous quel pseudonyme le diplomate [[Alexis Leger]], secrétaire général du Quai d'Orsay de 1933 à 1940, a-t-il publié sa poésie ?
 

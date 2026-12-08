@@ -32,7 +32,7 @@ culture_g_justification: "Ville préfectorale française pouvant servir à quelq
 Quelle ville lorraine a vu naître en [[1511]] le célèbre humaniste [[Guillaume de Greef]], connu pour son influence durant la [[Renaissance]] ? 
 ###### Description
 
-[[Bar-le-Duc]], située dans la région du Grand Est en France, possède une riche histoire remontant au XIIe siècle en tant que capitale du comté de [[Bar]].  
+[[Bar-le-Duc]], située dans la région du [[Grand Est]] en France, possède une riche histoire remontant au XIIe siècle en tant que capitale du comté de [[Bar]].  
 
 En 1354, elle intègre l'éphémère duché de [[Bar]], un territoire autonome avant son rattachement à la France en 1766.  
 

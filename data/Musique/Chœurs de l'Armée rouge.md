@@ -39,7 +39,7 @@ Quel ensemble ayant perdu plusieurs de ses membres dans un tragique accident d'a
 
 Les [[Chœurs de l'Armée rouge]] sont un ensemble musical prestigieux fondé en 1928, composé principalement de soldats russes, qui a su marier chants traditionnels russes et compositions savantes pour donner des performances dynamiques à travers le monde. 
 
-Sous la direction captivante d'[[Alexandre Alexandrov]], le créateur de l'hymne national soviétique, l'ensemble a acquis une renommée internationale et a surmonté de nombreuses épreuves, notamment pendant les années difficiles de la Seconde Guerre mondiale. 
+Sous la direction captivante d'[[Alexandre Alexandrov]], le créateur de l'hymne national soviétique, l'ensemble a acquis une renommée internationale et a surmonté de nombreuses épreuves, notamment pendant les années difficiles de la [[Seconde Guerre mondiale]]. 
 
 Un fait impressionnant et peu connu est que les [[Chœurs de l'Armée rouge]] ont battu un record en 1937, lors de l'exposition universelle de Paris, en obtenant le grand prix tant convoité pour leur exceptionnelle prestation musicale. 
 

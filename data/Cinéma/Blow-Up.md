@@ -28,7 +28,7 @@ revue_claude: 2026-12-08
 
 Dans quel film de [[Michelangelo Antonioni]], réalisé en [[1966]], un photographe découvre-t-il un possible meurtre en agrandissant des photos qu'il a prises dans un parc à [[Londres]] ?
 
-Quel film de [[Michelangelo Antonioni]], tourné dans le Londres des années 1960, remporte la Palme d'or à Cannes en 1967 ?
+Quel film de [[Michelangelo Antonioni]], tourné dans le Londres des années 1960, remporte la [[Palme d'or]] à Cannes en 1967 ?
 
 Quel film d'[[Michelangelo Antonioni]] (1966) s'inspire de la nouvelle « Les Fils de la Vierge » de [[Julio Cortázar]] ?
 
@@ -38,7 +38,7 @@ Quel film d'[[Michelangelo Antonioni]] (1966) s'inspire de la nouvelle « Les Fi
 
 Le film a été tourné principalement à [[Londres]], la ville où de nombreux acteurs principaux du film ont vu leur carrière se développer. 
 
-Un fait étonnant est que c'est le premier film britannique à remporter la Palme d'or au Festival de [[Cannes]] en [[1967]], malgré sa production italienne et son réalisateur italien. 
+Un fait étonnant est que c'est le premier film britannique à remporter la [[Palme d'or]] au Festival de [[Cannes]] en [[1967]], malgré sa production italienne et son réalisateur italien. 
 
 Basé partiellement sur une nouvelle de [[Julio Cortázar]], le film explore la frontière entre la réalité et l'illusion à travers l'enquête d'un photographe sur un possible meurtre qu'il aurait capturé par hasard.
 

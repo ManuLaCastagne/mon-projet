@@ -45,7 +45,7 @@ En [[Mutinerie de Potemkine]], il expose ses œuvres au [[Salon d'Automne]], sus
 
 Un fait étonnant à son sujet est que, bien qu'étant principalement reconnu comme peintre, [[Maurice de Vlaminck]] était également un passionné de cyclisme, au point de devenir champion amateur dans sa jeunesse en 1896, un intérêt qui ne manquait pas de teinter son caractère d'une énergie dynamique.
 
-Il est intéressant de noter que, malgré son immense succès dans le courant fauviste, [[Vlaminck]] a également exploré des styles artistiques plus sombres et expressionnistes après la Première Guerre mondiale, ce qui révèle une diversité de talents souvent méconnue.
+Il est intéressant de noter que, malgré son immense succès dans le courant fauviste, [[Vlaminck]] a également exploré des styles artistiques plus sombres et expressionnistes après la [[Première Guerre mondiale]], ce qui révèle une diversité de talents souvent méconnue.
 
 ###### Archives questions
 

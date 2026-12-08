@@ -33,7 +33,7 @@ Dans quelle chanson de [[Lio]], sortie en 1980, l'interprète-t-elle l'un de ses
 
 En quelle année [[Lio]] a-t-elle sorti son album studio intitulé [[Amour toujours]], qui inclut le titre "Les brunes comptent pas pour des prunes" ?
 
-Quelle célèbre chanteuse d'origine portugaise a marqué les années 1980 en France avec le tube "Banana Split" ?
+Quelle célèbre chanteuse d'origine portugaise a marqué les années 1980 en France avec le tube "[[Banana split|Banana Split]]" ?
 
 ###### Description
 

@@ -29,7 +29,7 @@ culture_g_justification: "Film d'auteur récompensé à Cannes, utile pour Malic
 
 ###### Questions
 
-Quel film de [[Terrence Malick]] a remporté la [[Palme d'or]] au Festival de Cannes en 2011 ? <!-- score: 4 -->
+Quel film de [[Terrence Malick]] a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 2011 ? <!-- score: 4 -->
 
 Quel long-métrage de [[Brad Pitt]] et [[Jessica Chastain]], sorti en 2011, explore les thèmes de l'existence humaine et de l'univers avec une narration non linéaire ?
 
@@ -37,4 +37,4 @@ Quel film, connu pour ses impressionnantes séquences sur la création de l'univ
 
 ###### Description
 
-[[The Tree of Life]], réalisé par [[Terrence Malick]], est un film sorti en 2011 qui explore des thèmes philosophiques à travers l'histoire d'une famille texane dans les années 1950. Le film a remporté la [[Palme d'Or]] au Festival de Cannes la même année, faisant de [[Malick]] un réalisateur de renom. [[Brad Pitt]] et [[Jessica Chastain]] tiennent les rôles principaux, incarnant les parents dans cette narration qui mêle réalisme et séquences oniriques. La musique, composée par [[Alexandre Desplat]], contribue à l'ambiance contemplative et magistrale du film.
+[[The Tree of Life]], réalisé par [[Terrence Malick]], est un film sorti en 2011 qui explore des thèmes philosophiques à travers l'histoire d'une famille texane dans les années 1950. Le film a remporté la [[Palme d'Or]] au [[Festival de Cannes]] la même année, faisant de [[Malick]] un réalisateur de renom. [[Brad Pitt]] et [[Jessica Chastain]] tiennent les rôles principaux, incarnant les parents dans cette narration qui mêle réalisme et séquences oniriques. La musique, composée par [[Alexandre Desplat]], contribue à l'ambiance contemplative et magistrale du film.

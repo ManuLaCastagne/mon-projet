@@ -36,7 +36,7 @@ Quel acteur canadien incarne le chauffeur cascadeur de [[Drive]] (2011) et le pi
 
 ###### Description
 
-[[Ryan Gosling]] est un acteur canadien né le 12 novembre 1980 à [[London]], Ontario. Il a obtenu une reconnaissance internationale grâce à son rôle dans le film romantique [[The Notebook]] en 2004, aux côtés de [[Rachel McAdams]]. Peu de gens savent que [[Ryan Gosling]] a été membre du [[Mickey Mouse Club]] entre 1993 et 1995, aux côtés d'autres futurs talents comme [[Britney Spears]] et [[Justin Timberlake]]. En 2016, il a remporté le [[Golden Globe]] du meilleur acteur dans une comédie pour son rôle dans le film musical [[La La Land]], réalisé par [[Damien Chazelle]].
+[[Ryan Gosling]] est un acteur canadien né le 12 novembre 1980 à [[London]], [[Ontario]]. Il a obtenu une reconnaissance internationale grâce à son rôle dans le film romantique [[The Notebook]] en 2004, aux côtés de [[Rachel McAdams]]. Peu de gens savent que [[Ryan Gosling]] a été membre du [[Mickey Mouse Club]] entre 1993 et 1995, aux côtés d'autres futurs talents comme [[Britney Spears]] et [[Justin Timberlake]]. En 2016, il a remporté le [[Golden Globe]] du meilleur acteur dans une comédie pour son rôle dans le film musical [[La La Land]], réalisé par [[Damien Chazelle]].
 
 ###### Archives questions
 

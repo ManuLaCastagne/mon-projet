@@ -35,7 +35,7 @@ Quel est le nom du rassemblement diplomatique organisé près de [[Calais]], où
 
 ###### Description
 
-Le [[Camp du Drap d'or]] est une rencontre diplomatique somptueuse qui a eu lieu entre le 7 et le 24 juin [[1520]], réunissant les rois de France et d'[[Angleterre]], respectivement [[François Ier]] et [[Henri VIII]], non loin de [[Calais]]. 
+Le [[Camp du Drap d'or]] est une rencontre diplomatique somptueuse qui a eu lieu entre le 7 et le 24 juin [[1520]], réunissant les [[Rois de France|rois de France]] et d'[[Angleterre]], respectivement [[François Ier]] et [[Henri VIII]], non loin de [[Calais]]. 
 
 Durant cet événement, les deux souverains ont rivalisé de magnificence en dressant des pavillons dorés et somptueux, d'où le nom de cet événement historique. 
 

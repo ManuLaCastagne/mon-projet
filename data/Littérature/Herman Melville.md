@@ -43,4 +43,4 @@ Avant de se consacrer entièrement à l'écriture, Melville a travaillé comme m
 
 Il est étonnant de noter que lors de sa publication initiale, [[Moby Dick]] a reçu peu de reconnaissance et succès commercial, plongeant Melville dans l'oubli jusqu'à ce que le roman soit redécouvert au début du XXe siècle, devenant un pilier de la littérature américaine. 
 
-En 1921, soit cent ans après sa naissance, la statue commémorative de Melville fut érigée à [[New Bedford]] dans le Massachusetts, symbolisant finalement la reconnaissance de son génie littéraire bien après sa mort en 1891.
+En 1921, soit cent ans après sa naissance, la statue commémorative de Melville fut érigée à [[New Bedford]] dans le [[Massachusetts]], symbolisant finalement la reconnaissance de son génie littéraire bien après sa mort en 1891.

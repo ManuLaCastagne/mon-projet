@@ -33,7 +33,7 @@ revue_claude: 2026-12-04
 ![[Carte_Mer de Béring.png]]
 ###### Questions
 
-Quelle mer bordière du Pacifique s'étend entre le Kamtchatka et l'Alaska, des îles Aléoutiennes jusqu'au cercle polaire ?
+Quelle mer bordière du Pacifique s'étend entre le [[Kamtchatka]] et l'[[Alaska]], des îles Aléoutiennes jusqu'au cercle polaire ?
 
 Quelle mer du nord du Pacifique porte le nom d'un explorateur danois au service de la Russie ?
 

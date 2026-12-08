@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 Quelle actrice française, née en 1927, reçoit le César de la meilleure actrice pour « [[Amour]] » de [[Michael Haneke]] ?
 
-Quelle actrice reçoit la Coupe Volpi de la meilleure interprétation féminine à la [[Mostra de Venise]] pour « Thérèse Desqueyroux » de [[Georges Franju]] ?
+Quelle actrice reçoit la Coupe Volpi de la meilleure interprétation féminine à la [[Mostra de Venise]] pour « [[Thérèse Desqueyroux]] » de [[Georges Franju]] ?
 
 Quelle actrice tient le premier rôle féminin de « [[Hiroshima mon amour]] » (1959) d'[[Alain Resnais]], sur un scénario de [[Marguerite Duras]] ?
 

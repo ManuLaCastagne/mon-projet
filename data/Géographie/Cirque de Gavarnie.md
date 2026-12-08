@@ -32,7 +32,7 @@ revue_claude: 2026-12-04
 
 Quel site naturel inscrit au patrimoine mondial de l'[[UNESCO]] avec les [[Pyrénées - Mont Perdu]] de [[1997]] est situé dans le département des [[Hautes-Pyrénées]] ?
 
-Quel amphithéâtre naturel des Hautes-Pyrénées Victor Hugo a-t-il comparé à un « Colosseum de la nature » ?
+Quel amphithéâtre naturel des Hautes-Pyrénées [[Victor Hugo]] a-t-il comparé à un « Colosseum de la nature » ?
 
 ###### Description
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle journaliste italienne a épousé en 2015 Pierre Casiraghi, fils de la princesse Caroline de Monaco ?
+Quelle journaliste italienne a épousé en 2015 [[Pierre Casiraghi]], fils de la princesse [[Caroline de Monaco]] ?
 
 ###### Description
 

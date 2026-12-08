@@ -41,4 +41,4 @@ Avant son élection à la présidence, il a occupé le poste de Ministre de l'É
 
 Un fait étonnant est qu'il a été l'un des plus jeunes présidents de la République, accédant à la fonction à l'âge de 48 ans. 
 
-Après sa présidence, il est resté actif sur la scène politique française et a été élu à l'Académie française en 2003, occupant le fauteuil numéro 16 autrefois détenu par [[Léopold Sédar Senghor]].
+Après sa présidence, il est resté actif sur la scène politique française et a été élu à l'[[Académie française]] en 2003, occupant le fauteuil numéro 16 autrefois détenu par [[Léopold Sédar Senghor]].

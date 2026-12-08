@@ -26,7 +26,7 @@ culture_g_justification: "Film reconnu de Jacques Audiard et de Marion Cotillard
 
 Quel film de 2012 réalisé par [[Jacques Audiard]] raconte l'histoire d'une dresseuse d'orques victime d'un accident et d'un vétéran de la boxe thaïlandaise ?
 
-Quel film met en vedette [[Marion Cotillard]] et [[Matthias Schoenaerts]] et a été nominé pour la Palme d'Or au [[Festival de Cannes]] en 2012 ?
+Quel film met en vedette [[Marion Cotillard]] et [[Matthias Schoenaerts]] et a été nominé pour la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 2012 ?
 
 Quel drame français est inspiré d'un recueil de nouvelles éponyme de [[Craig Davidson]] et explore la relation entre un homme et une femme marquée par un événement tragique ?
 

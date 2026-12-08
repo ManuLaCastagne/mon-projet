@@ -33,7 +33,7 @@ Quelle chanson de [[Serge Gainsbourg]], sortie en 1960, est devenue célèbre gr
 
 Quel titre interprété par [[Serge Gainsbourg]] a été écrit spécifiquement pour le film éponyme, un film dramatique français sorti en 1960 mettant en vedette [[Bernadette Lafont]] et [[François Brion]] ?
 
-Quelle œuvre musicale de 1960, interprétée par [[Serge Gainsbourg]], associe la musique à l'émergence de la Nouvelle Vague dans le cinéma français, particulièrement avec le film de [[Jacques Doniol-Valcroze]] ?
+Quelle œuvre musicale de 1960, interprétée par [[Serge Gainsbourg]], associe la musique à l'émergence de la [[Nouvelle Vague]] dans le cinéma français, particulièrement avec le film de [[Jacques Doniol-Valcroze]] ?
 
 ###### Description
 

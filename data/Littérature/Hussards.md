@@ -33,7 +33,7 @@ Quel terme désigne le courant littéraire français qui se caractérisait par s
 
 ###### Description
 
-Le mouvement littéraire des "Hussards" émerge après la Seconde Guerre mondiale, avec des écrivains tels que [[Roger Nimier]], [[Antoine Blondin]] et [[Jacques Laurent]], qui s'opposent aux tendances existentialistes dominantes de l'époque. 
+Le mouvement littéraire des "Hussards" émerge après la [[Seconde Guerre mondiale]], avec des écrivains tels que [[Roger Nimier]], [[Antoine Blondin]] et [[Jacques Laurent]], qui s'opposent aux tendances existentialistes dominantes de l'époque. 
 
 [[Roger Nimier]], né à [[Paris]] en 1925, est considéré comme l'une des figures emblématiques des "Hussards" et publie le roman « Le Hussard bleu » en 1950, à seulement 25 ans. 
 

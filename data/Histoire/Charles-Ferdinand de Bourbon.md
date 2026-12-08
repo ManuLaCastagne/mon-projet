@@ -33,7 +33,7 @@ Quel prétendant légitimiste au trône de France, parfois surnommé le "[[duc d
 
 ###### Description
 
-[[Charles-Ferdinand de Bourbon]], également connu comme le duc de Berry, est né le 24 janvier 1778 et était le fils du comte d'Artois, futur [[Charles X]] de France. 
+[[Charles-Ferdinand de Bourbon]], également connu comme le [[duc de Berry]], est né le 24 janvier 1778 et était le fils du comte d'Artois, futur [[Charles X]] de France. 
 
 Il est surtout connu pour avoir été l'un des leaders de la branche ultra-royaliste de la monarchie française pendant la période de la [[Restauration]], cherchant à restaurer les pouvoirs de l'Ancien Régime. 
 

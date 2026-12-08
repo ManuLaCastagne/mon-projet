@@ -36,7 +36,7 @@ Quel missionnaire écossais mourut en 1873 à Chitambo, dans l'actuelle Zambie, 
 
 [[David Livingstone]] était un célèbre explorateur et missionnaire né en [[Écosse]] en [[1813]] et dont les voyages inlassables à travers le continent africain ont eu une grande influence au XIXᵉ siècle. 
 
-En [[1855]], il a été le premier Européen à observer les spectaculaires [[chutes Victoria]], sur le fleuve Zambèze, qu'il a nommées en l'honneur de la [[reine Victoria]]. 
+En [[1855]], il a été le premier Européen à observer les spectaculaires [[chutes Victoria]], sur le fleuve [[Zambèze]], qu'il a nommées en l'honneur de la [[reine Victoria]]. 
 
 Un fait étonnant est qu'il a disparu du monde occidental pendant six ans, jusqu'à ce que le journaliste [[Henry Morton Stanley]] le retrouve en [[1871]] en lui adressant les célèbres mots : "Dr. Livingstone, I presume?". 
 

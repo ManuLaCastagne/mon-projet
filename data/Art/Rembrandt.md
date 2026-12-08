@@ -29,7 +29,7 @@ culture_g_justification: "Rembrandt est un maître universel de la peinture, abo
 
 ###### Questions
 
-Quel peintre exécuta "[[La Fuite en Egypte]]" conservée au musée de Tours, quelques années avant sa "Ronde de Nuit" ? <!-- score: 3 -->
+Quel peintre exécuta "[[La Fuite en Egypte]]" conservée au musée de Tours, quelques années avant sa "[[Ronde de Nuit]]" ? <!-- score: 3 -->
 
 Quel artiste né en 1606 à [[Leyde]] a perdu la majorité de sa richesse malgré un succès considérable au cours de sa vie, en partie à cause de son goût pour les collections d'art hors de prix ?
 

@@ -39,6 +39,6 @@ Sous quel pseudonyme un écrivain engagé, mort en [[1936]], a-t-il publié des 
 
 En 1902, il rejoint l'Académie impériale des sciences de Russie, mais sa nomination est annulée par le tsar en raison de ses opinions politiques radicales. 
 
-Un fait étonnant sur Gorki est que, bien qu'il ait été nommé plusieurs fois au prix Nobel de littérature, il ne l'a jamais remporté malgré sa popularité mondiale. 
+Un fait étonnant sur Gorki est que, bien qu'il ait été nommé plusieurs fois au [[Prix Nobel de littérature|prix Nobel de littérature]], il ne l'a jamais remporté malgré sa popularité mondiale. 
 
 Il est aussi célèbre pour avoir écrit "Les Bas-fonds" et collaboré avec des personnalités comme [[Lénine]], ce qui lui valut un retour en grâce en Union soviétique avant sa mort en 1936.

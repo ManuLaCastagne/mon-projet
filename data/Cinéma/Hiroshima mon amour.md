@@ -25,7 +25,7 @@ culture_g_justification: "Œuvre majeure de Resnais et du cinéma moderne, explo
 
 ###### Questions
 
-Quel film réalisé en [[1959]] par [[Alain Resnais]] est considéré comme une œuvre majeure du cinéma de la Nouvelle Vague ?
+Quel film réalisé en [[1959]] par [[Alain Resnais]] est considéré comme une œuvre majeure du cinéma de la [[Nouvelle Vague]] ?
 
 Quelle œuvre cinématographique voit une co-scénarisation entre le réalisateur [[Alain Resnais]] et l’écrivaine [[Marguerite Duras]] ?
 
@@ -33,10 +33,10 @@ Dans quel film, sorti en [[1959]], une actrice française et un acteur japonais 
 
 ###### Description
 
-[[Hiroshima mon amour]] est un film emblématique réalisé par [[Alain Resnais]], sorti en [[1959]], qui marque l'une des premières œuvres majeures du cinéma de la Nouvelle Vague. 
+[[Hiroshima mon amour]] est un film emblématique réalisé par [[Alain Resnais]], sorti en [[1959]], qui marque l'une des premières œuvres majeures du cinéma de la [[Nouvelle Vague]]. 
 
 L'actrice principale, [[Emmanuelle Riva]], est née à Cheniménil, une petite commune des Vosges en France. 
 
-Le film a été écrit par [[Marguerite Duras]], célèbre écrivain et scénariste française, et a été projeté pour la première fois lors du Festival de Cannes la même année, suscitant un important engouement critique. 
+Le film a été écrit par [[Marguerite Duras]], célèbre écrivain et scénariste française, et a été projeté pour la première fois lors du [[Festival de Cannes]] la même année, suscitant un important engouement critique. 
 
 Un fait étonnant est que [[Hiroshima mon amour]] fut l'un des premiers films à traiter directement des conséquences psychologiques des bombardements atomiques sur le Japon, un sujet qui était à l'époque généralement évité au cinéma.

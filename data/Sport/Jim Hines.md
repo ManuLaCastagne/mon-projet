@@ -27,9 +27,9 @@ culture_g_justification: "Premier homme sous les dix secondes au 100 mètres, Hi
 
 ###### Questions
 
-Quel athlète est devenu le premier homme à courir le 100 mètres en moins de dix secondes lors des Jeux olympiques de [[1968]] à [[Mexico]] ?
+Quel athlète est devenu le premier homme à courir le 100 mètres en moins de dix secondes lors des [[Jeux Olympiques|Jeux olympiques]] de [[1968]] à [[Mexico]] ?
 
-Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux Jeux olympiques d'[[été 1968]] ?
+Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux [[Jeux Olympiques|Jeux olympiques]] d'[[été 1968]] ?
 
 Qui a été le champion olympique du 100 mètres et a établi un record du monde légendaire en [[1968]] ?
 
@@ -37,7 +37,7 @@ Qui a été le champion olympique du 100 mètres et a établi un record du monde
 
 [[Jim Hines]] est un ancien athlète américain, né à [[Dumas]] au [[Texas]] en 1946, qui s'est illustré dans le sprint. 
 
-Il est célèbre pour être le premier homme à franchir la barrière des 10 secondes au 100 mètres lors des Jeux olympiques de [[Mexico]] en 1968, en réalisant un temps de 9,95 secondes. 
+Il est célèbre pour être le premier homme à franchir la barrière des 10 secondes au 100 mètres lors des [[Jeux Olympiques|Jeux olympiques]] de [[Mexico]] en 1968, en réalisant un temps de 9,95 secondes. 
 
 Un fait étonnant à son sujet est qu'il a brièvement joué comme wide receiver pour les [[Miami Dolphins]] dans la [[National Football League]] après sa carrière olympique. 
 

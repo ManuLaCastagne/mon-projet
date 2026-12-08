@@ -40,6 +40,6 @@ Quelle personnalité espagnole du XVe siècle a instauré l'[[Inquisition espagn
 
 Elle est surtout connue pour avoir achevé la [[Reconquista]] en soutenant son mari, [[Ferdinand II d'Aragon]], lors de la prise de [[Grenade]] en [[1492]], marquant la fin de la présence musulmane dans la péninsule ibérique. 
 
-Un fait étonnant et peu connu est qu'[[Isabelle]] a autorisé la création du célèbre tribunal de l'[[Inquisition]] en [[1478]], mais elle a également financé Christophe Colomb, permettant ainsi la découverte du Nouveau Monde en [[1492]], une décision qui a changé le cours de l'histoire mondiale. 
+Un fait étonnant et peu connu est qu'[[Isabelle]] a autorisé la création du célèbre tribunal de l'[[Inquisition]] en [[1478]], mais elle a également financé [[Christophe Colomb]], permettant ainsi la découverte du Nouveau Monde en [[1492]], une décision qui a changé le cours de l'histoire mondiale. 
 
 Elle a reçu le titre de « Servante de Dieu » par l'[[Église catholique]] en [[1974]], la première étape sur la voie de la canonisation, pour ses efforts de réforme religieuse et ses contributions à la foi catholique.

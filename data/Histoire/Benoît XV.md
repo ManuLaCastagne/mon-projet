@@ -29,13 +29,13 @@ culture_g_justification: "Pape de la Première Guerre mondiale connu pour ses ap
 
 Quel pape a tenté en vain de négocier la paix durant la [[Première Guerre mondiale]] et dont le pontificat a débuté en [[1914]] ? 
 
-Quel ancien archevêque de [[Bologne]] est devenu le 258ème pape de l'Église catholique en succédant à [[Pie X]] en [[1914]] ? 
+Quel ancien archevêque de [[Bologne]] est devenu le 258ème pape de l'[[Église catholique]] en succédant à [[Pie X]] en [[1914]] ? 
 
-Quel dirigeant de l'Église catholique est mort en [[1922]] et est connu pour ses efforts diplomatiques pendant la [[Première Guerre mondiale]] ?
+Quel dirigeant de l'[[Église catholique]] est mort en [[1922]] et est connu pour ses efforts diplomatiques pendant la [[Première Guerre mondiale]] ?
 
 ###### Description
 
-[[Benoît XV]], né sous le nom de [[Giacomo della Chiesa]], est devenu pape en 1914, au début de la Première Guerre mondiale, et a exercé jusqu'à sa mort en 1922. 
+[[Benoît XV]], né sous le nom de [[Giacomo della Chiesa]], est devenu pape en 1914, au début de la [[Première Guerre mondiale]], et a exercé jusqu'à sa mort en 1922. 
 
 Ce pape est surtout connu pour ses efforts en faveur de la paix durant ce conflit, publiant la célèbre exhortation « Dès le début » en 1917, qui appelait à une réconciliation sans vainqueurs ni vaincus. 
 

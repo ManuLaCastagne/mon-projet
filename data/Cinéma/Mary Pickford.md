@@ -33,7 +33,7 @@ Quelle actrice, surnommée "[[America's Sweetheart]]", a cofondé en 1919 la mai
 
 Qui est l'actrice canadienne devenue en 1927 l'une des 36 personnes à avoir sa signature immortalisée dans le [[TCL Chinese Theatre]] de [[Hollywood]] ?
 
-Quelle pionnière du cinéma muet a été la première femme à remporter un Oscar d'honneur pour ses contributions exceptionnelles à l'industrie cinématographique en 1976 ?
+Quelle pionnière du cinéma muet a été la [[première femme]] à remporter un Oscar d'honneur pour ses contributions exceptionnelles à l'industrie cinématographique en 1976 ?
 
 ###### Description
 

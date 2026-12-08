@@ -35,7 +35,7 @@ Quel [[pape]] a régné de 1334 à 1342 et est connu pour avoir déplacé le si�
 
 [[Benoît XII]], né sous le nom de [[Jacques Fournier]], a vu le jour en 1285 dans la ville de [[Savin]], située en [[France]]. 
 
-Il est devenu le 197e pape de l'Église catholique, succédant à [[Jean XXII]] en 1334. 
+Il est devenu le 197e pape de l'[[Église catholique]], succédant à [[Jean XXII]] en 1334. 
 
 Fait peu connu, [[Benoît XII]] a été le premier pape à s'installer de façon permanente au [[Palais des Papes]] d'[[Avignon]], renforçant ainsi la période de la papauté d'[[Avignon]], de 1309 à 1377. 
 

@@ -30,11 +30,11 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Lors de quels Jeux olympiques [[Nadia Comăneci]] a-t-elle obtenu le premier 10 de l'histoire de la gymnastique olympique ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] [[Nadia Comăneci]] a-t-elle obtenu le premier 10 de l'histoire de la gymnastique olympique ?
 
 ###### Description
 
-Les Jeux olympiques d'été de 1976 ont eu lieu à [[Montréal]], marquant la première fois que ce prestigieux événement était organisé au [[Canada]]. La cérémonie d'ouverture s'est déroulée le 17 juillet au [[Stade olympique de Montréal]], une infrastructure spécialement construite pour l'occasion. Une performance mémorable fut celle de la gymnaste [[Nadia Comăneci]] de [[Roumanie]], qui a obtenu le premier score parfait de 10.0 aux barres asymétriques dans l'histoire des Jeux olympiques. Ces Jeux ont également été marqués par la forte participation des pays africains à un boycott en raison de la présence de la [[Nouvelle-Zélande]], dont l'équipe de rugby avait joué en [[Afrique du Sud]] sous apartheid l'année précédente.
+Les [[Jeux Olympiques|Jeux olympiques]] d'été de 1976 ont eu lieu à [[Montréal]], marquant la première fois que ce prestigieux événement était organisé au [[Canada]]. La cérémonie d'ouverture s'est déroulée le 17 juillet au [[Stade olympique de Montréal]], une infrastructure spécialement construite pour l'occasion. Une performance mémorable fut celle de la gymnaste [[Nadia Comăneci]] de [[Roumanie]], qui a obtenu le premier score parfait de 10.0 aux barres asymétriques dans l'histoire des Jeux olympiques. Ces Jeux ont également été marqués par la forte participation des pays africains à un boycott en raison de la présence de la [[Nouvelle-Zélande]], dont l'équipe de rugby avait joué en [[Afrique du Sud]] sous apartheid l'année précédente.
 
 ###### Archives questions
 

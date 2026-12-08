@@ -33,7 +33,7 @@ Quel est l'endroit dont l'attaque a suscité une réplique immédiate sous la fo
 
 ###### Description
 
-L'attaque de [[Pearl Harbor]] s'est déroulée le [[7 décembre 1941]] lorsque les forces aériennes de l'[[Empire du Japon]] ont lancé une offensive surprise contre la base navale américaine située à Hawaï. 
+L'attaque de [[Pearl Harbor]] s'est déroulée le [[7 décembre 1941]] lorsque les forces aériennes de l'[[Empire du Japon]] ont lancé une offensive surprise contre la base navale américaine située à [[Hawaï]]. 
 
 Cet événement a précipité l'entrée des [[États-Unis]] dans la [[Seconde Guerre mondiale]] le lendemain, marquant un tournant majeur dans l'histoire du conflit. 
 

@@ -40,7 +40,7 @@ Quelle figure éminente du XXe siècle, célèbre pour sa réflexion sur la myth
 
 Il est surtout célèbre pour avoir été l'une des figures majeures du structuralisme, une approche qu'il a appliquée à l'étude des mythes et des sociétés, en déconstruisant leurs structures sous-jacentes. 
 
-Élu à l'Académie française en mai 1973, il est le premier académicien de l'histoire de l'institution à fêter son centenaire, en 2008.
+Élu à l'[[Académie française]] en mai 1973, il est le premier académicien de l'histoire de l'institution à fêter son centenaire, en 2008.
 
 Dans « [[Tristes Tropiques]] », publié en 1955, il revient sur ses travaux de terrain auprès de peuples indigènes du [[Brésil]], entre autobiographie, méditation philosophique et témoignage ethnographique.
 

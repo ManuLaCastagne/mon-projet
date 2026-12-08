@@ -29,7 +29,7 @@ culture_g_justification: "Championne de funboard et personnalité médiatique, J
 
 Quelle personnalité française, née en 1963, est devenue championne du monde de funboard en 1984, en marquant l'histoire de ce sport extrême ?
 
-En 1991, qui a été la première femme à réussir une traversée de l'Atlantique sur une planche à voile, illustrant ainsi son talent dans le monde du windsurf ? <!-- score: 4 -->
+En 1991, qui a été la [[première femme]] à réussir une traversée de l'Atlantique sur une planche à voile, illustrant ainsi son talent dans le monde du windsurf ? <!-- score: 4 -->
 
 Quelle athlète, autrefois mannequin, a été liée à l'univers de la mode tout en dominant le monde du windsurf au cours des années 1980 et 1990 ?
 

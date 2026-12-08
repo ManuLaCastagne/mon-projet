@@ -31,7 +31,7 @@ culture_g_justification: "Comédie dramatique française dotée d’un casting n
 
 Quel film réalisé en 2002 par [[Michel Blanc]] a réuni des acteurs comme [[Charlotte Rampling]], [[Carole Bouquet]] et [[Jacques Dutronc]] dans une comédie dramatique française basée sur un roman de [[Joseph Connolly]] ?
 
-Quel titre de film, parfois inscrit comme une critique de la société moderne et qui a obtenu en 2003 le César de la meilleure actrice dans un second rôle pour [[Karin Viard]], explore les relations complexes entre différents couples lors de vacances sur la Côte d'Azur ?
+Quel titre de film, parfois inscrit comme une critique de la société moderne et qui a obtenu en 2003 le César de la meilleure actrice dans un second rôle pour [[Karin Viard]], explore les relations complexes entre différents couples lors de vacances sur la [[Côte d'Azur]] ?
 
 Quelle œuvre cinématographique française, souvent décrite pour sa capacité à mêler habilement humour et émotion, commence avec des vacances chaotiques à [[Le Touquet-Paris-Plage]] ?
 

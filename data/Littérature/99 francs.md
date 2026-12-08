@@ -28,7 +28,7 @@ culture_g_justification: "Roman contemporain identifiable par Beigbeder, la publ
 
 Quel est le titre du roman publié par [[Frédéric Beigbeder]] en 2000 qui explore le monde impitoyable de la publicité à travers les yeux de son personnage principal, [[Octave Parango]] ?
 
-Avant le passage à l'euro, sous quel titre a été publité le livre "14 euros 99" de Frédéric Beigbeder ?
+Avant le passage à l'euro, sous quel titre a été publité le livre "14 euros 99" de [[Frédéric Beigbeder]] ?
 
 Quel livre de Beigbeder a été adapté au cinéma avec [[Jean Dujardin]] en rôle-titre ?
 ###### Description

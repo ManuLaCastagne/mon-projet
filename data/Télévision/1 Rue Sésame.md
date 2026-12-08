@@ -34,7 +34,7 @@ Quelle émission jeunesse de [[TF1]], coproduite avec le Children's Television W
 
 ###### Description
 
-[[1 Rue Sésame]] est l'adaptation française de la célèbre émission américaine pour enfants [[Sesame Street]], diffusée pour la première fois en [[France]] en [[1978]]. C'est la seconde adapatation de "Sesame street" en 1974. Ont suivi "Sésame ouvre-toi" en 1992 et "5 rue Sésame" en 2005 sur France 5.
+[[1 Rue Sésame]] est l'adaptation française de la célèbre émission américaine pour enfants [[Sesame Street]], diffusée pour la première fois en [[France]] en [[1978]]. C'est la seconde adapatation de "Sesame street" en 1974. Ont suivi "Sésame ouvre-toi" en 1992 et "5 rue Sésame" en 2005 sur [[France 5]].
 
 L'émission a été conçue pour offrir une approche éducative à travers des sketches humoristiques et des marionnettes, avec des personnages emblématiques tels que [[Toccata]], souvent mémorisé pour son apparence à la fois colorée et attachante. 
 

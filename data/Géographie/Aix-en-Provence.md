@@ -28,7 +28,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle ville des Bouches-du-Rhône accueille chaque année depuis 1948 le Festival d'art lyrique ?
+Quelle ville des Bouches-du-Rhône accueille chaque année depuis 1948 le [[Festival d'art lyrique]] ?
 
 Quelle commune française fut le lieu de naissance du célèbre artiste [[Paul Cézanne]] en [[1839]] ?
 

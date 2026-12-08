@@ -37,7 +37,7 @@ Quel dirigeant a joué un rôle clé dans la crise des [[Missiles de Cuba]] en [
 
 [[Fidel Castro]], figure emblématique de la révolution cubaine, est né en [[1926]] à [[Birán]], Cuba, et il a accédé au pouvoir en [[1959]] après le renversement du régime de [[Fulgencio Batista]].  
 
-En tant que dirigeant de Cuba, Castro a établi un État communiste et a maintenu des relations étroites avec l'[[Union soviétique]] pendant toute la durée de la Guerre froide.  
+En tant que dirigeant de Cuba, Castro a établi un État communiste et a maintenu des relations étroites avec l'[[Union soviétique]] pendant toute la durée de la [[Guerre froide]].  
 
 Un fait étonnant à propos de Fidel Castro est qu'il détient le record du discours le plus long jamais prononcé aux [[Nations Unies]], durant 4 heures et 29 minutes, en [[1960]].  
 

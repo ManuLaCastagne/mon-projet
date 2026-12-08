@@ -36,7 +36,7 @@ Quel animateur a produit et présenté « [[Coco-Boy]] » sur [[TF1]] au début 
 
 ###### Description
 
-[[Stéphane Collaro]], né le 20 mai 1943 à Neuilly-sur-Seine, est une figure emblématique de la télévision française, célèbre pour ses talents à la fois d'animateur et de comique. 
+[[Stéphane Collaro]], né le 20 mai 1943 à [[Neuilly-sur-Seine]], est une figure emblématique de la télévision française, célèbre pour ses talents à la fois d'animateur et de comique. 
 
 Il a consolidé sa notoriété dans les années 1980 avec l'émission "Cocoricocoboy" sur TF1, un programme humoristique qui mélangeait sketchs et parodies, diffusé de 1984 à 1987. 
 

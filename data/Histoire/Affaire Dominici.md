@@ -32,7 +32,7 @@ Sous quel nom est connu le triple meurtre de trois Britanniques, dont Sir Jack D
 
 Dans quel dossier criminel le patriarche de la ferme de la Grand'Terre, à Lurs, fut-il condamné à mort en 1954 ?
 
-Quel dossier criminel s'est conclu par la commutation de la peine de mort du principal accusé par René Coty en 1957, puis par sa libération en 1960 ?
+Quel dossier criminel s'est conclu par la commutation de la peine de mort du principal accusé par [[René Coty]] en 1957, puis par sa libération en 1960 ?
 
 ###### Description
 

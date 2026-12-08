@@ -32,7 +32,7 @@ Quel docteur de l'Église, né vers 345 à Stridon, est fêté le 30 septembre ?
 
 ###### Description
 
-[[Saint-Jérôme]], né à Stridon, située dans l'actuelle Croatie, en 347, est surtout connu pour sa traduction de la Bible en latin, appelée la Vulgate, qui est devenue le texte de référence pour l'Église catholique pendant plusieurs siècles. 
+[[Saint-Jérôme]], né à Stridon, située dans l'actuelle Croatie, en 347, est surtout connu pour sa traduction de la Bible en latin, appelée la Vulgate, qui est devenue le texte de référence pour l'[[Église catholique]] pendant plusieurs siècles. 
 
 Un fait étonnant à propos de [[Saint-Jérôme]] est qu'il a passé cinq ans en ermite dans le désert de Chalcis, en Syrie, pour se consacrer à la méditation et à l'étude, ce qui influença profondément sa pensée théologique. 
 

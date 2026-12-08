@@ -29,7 +29,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel film de [[Jane Campion]] a remporté la Palme d'or au [[Festival de Cannes]] en [[1993]] ? <!-- score: 7 -->
+Quel film de [[Jane Campion]] a remporté la [[Palme d'or]] au [[Festival de Cannes]] en [[1993]] ? <!-- score: 7 -->
 
 Dans quel film la performance d'[[Holly Hunter]] lui a valu l'[[Oscar]] de la meilleure actrice en [[1994]] ?
 
@@ -37,7 +37,7 @@ Quel film sorti en [[1993]], avec [[Holly Hunter]] et [[Anna Paquin]], raconte l
 
 ###### Description
 
-[[La Leçon de piano]] est un film dramatique réalisé par [[Jane Campion]], sorti en [[1993]]. Le film raconte l'histoire passionnée d'une femme muette, interprétée par [[Holly Hunter]], qui arrive en [[Nouvelle-Zélande]] avec sa fille et son piano pour épouser un homme qu'elle n'a jamais rencontré. [[Holly Hunter]] a remporté l'[[Oscar]] de la meilleure actrice pour ce rôle, tandis que [[Jane Campion]], née à [[Wellington]], devenait la première femme à recevoir la Palme d'or. Un fait étonnant est que le film a également permis à [[Anna Paquin]], alors âgée de seulement 11 ans, de devenir en [[1994]] la deuxième plus jeune lauréate de l'Oscar du meilleur second rôle féminin.
+[[La Leçon de piano]] est un film dramatique réalisé par [[Jane Campion]], sorti en [[1993]]. Le film raconte l'histoire passionnée d'une femme muette, interprétée par [[Holly Hunter]], qui arrive en [[Nouvelle-Zélande]] avec sa fille et son piano pour épouser un homme qu'elle n'a jamais rencontré. [[Holly Hunter]] a remporté l'[[Oscar]] de la meilleure actrice pour ce rôle, tandis que [[Jane Campion]], née à [[Wellington]], devenait la [[première femme]] à recevoir la [[Palme d'or]]. Un fait étonnant est que le film a également permis à [[Anna Paquin]], alors âgée de seulement 11 ans, de devenir en [[1994]] la deuxième plus jeune lauréate de l'Oscar du meilleur second rôle féminin.
 
 ###### Archives questions
 

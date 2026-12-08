@@ -37,4 +37,4 @@ Quelle série télévisée a remis au goût du jour en [[2005]] les aventures a�
 
 Cette série emblématique est basée sur une bande dessinée du même nom, créée par [[Jean-Michel Charlier]] et [[Albert Uderzo]], qui demeurent des figures phares de la bande dessinée franco-belge. Fait étonnant, c'est à [[Nancy]], la ville de naissance d'[[Ernest Laverdure]], que se déroule une grande partie des intrigues aériennes, bien que les épisodes soient principalement tournés sur la base aérienne 112 de [[Reims]]. 
 
-En 2005, "Les Chevaliers du ciel" est adapté au cinéma sous le titre "Sky Fighters", devenant le premier film européen à inclure des séquences aériennes en direct tournées depuis un jet militaire, un record jusqu'alors détenu par le film "Top Gun".
+En 2005, "Les Chevaliers du ciel" est adapté au cinéma sous le titre "Sky Fighters", devenant le premier film européen à inclure des séquences aériennes en direct tournées depuis un jet militaire, un record jusqu'alors détenu par le film "[[Top Gun]]".

@@ -26,17 +26,17 @@ culture_g_justification: "Chancelier allemand associé à l’Agenda 2010, aux r
 
 ###### Questions
 
-Quel est le premier chancelier allemand à participer aux commémorations du débarquement en Normandie ?
+Quel est le premier [[chancelier]] allemand à participer aux commémorations du débarquement en Normandie ?
 
-Quel ancien chancelier allemand, ayant dirigé le pays de [[1998]] à [[2005]], est connu pour son implication dans l'approfondissement des relations économiques avec la [[Russie]] ? <!-- score: 4 -->
+Quel ancien [[chancelier]] allemand, ayant dirigé le pays de [[1998]] à [[2005]], est connu pour son implication dans l'approfondissement des relations économiques avec la [[Russie]] ? <!-- score: 4 -->
 
 Quel politicien allemand, né en [[1944]] à [[Mossberg]], a joué un rôle clé dans les réformes économiques du pays à travers le programme connu sous le nom d'[[Agenda 2010]] ?
 
-Quel leader du [[Parti social-démocrate d'Allemagne]] (SPD) a succédé à [[Helmut Kohl]] en tant que chancelier, avant d'être remplacé par [[Angela Merkel]] en [[2005]] ? <!-- score: 6 -->
+Quel leader du [[Parti social-démocrate d'Allemagne]] (SPD) a succédé à [[Helmut Kohl]] en tant que [[chancelier]], avant d'être remplacé par [[Angela Merkel]] en [[2005]] ? <!-- score: 6 -->
 
 ###### Description
 
-[[Gerhard Schröder]], né le 7 avril 1944 à [[Mossenberg]], est une figure politique allemande notable pour son rôle en tant que Chancelier fédéral d'Allemagne de 1998 à 2005. 
+[[Gerhard Schröder]], né le 7 avril 1944 à [[Mossenberg]], est une figure politique allemande notable pour son rôle en tant que [[chancelier|Chancelier]] fédéral d'Allemagne de 1998 à 2005. 
 
 Avant d'atteindre le sommet de sa carrière politique, il a travaillé comme vendeur dans un magasin avant de poursuivre des études de droit, illustrant son ascension sociale notable depuis un milieu modeste. 
 

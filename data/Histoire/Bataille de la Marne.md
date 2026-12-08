@@ -27,15 +27,15 @@ culture_g_justification: "Bataille fondatrice de la Première Guerre mondiale, c
 
 ###### Questions
 
-Quel événement majeur de la Première Guerre mondiale, prenant place en [[1914]], a vu l'armée [[Française]] stopper l'avance allemande à proximité de [[Paris]] ? <!-- score: 4 -->
+Quel événement majeur de la [[Première Guerre mondiale]], prenant place en [[1914]], a vu l'armée [[Française]] stopper l'avance allemande à proximité de [[Paris]] ? <!-- score: 4 -->
 
-Quel affrontement décisif de la Première Guerre mondiale a eu lieu du 6 au 12 septembre [[1914]], marquant un tournant crucial en arrêtant les forces de [[l'Empire Allemand]] à proximité de la capitale française ?
+Quel affrontement décisif de la [[Première Guerre mondiale]] a eu lieu du 6 au 12 septembre [[1914]], marquant un tournant crucial en arrêtant les forces de [[l'Empire Allemand]] à proximité de la capitale française ?
 
 Quelle célèbre bataille de septembre [[1914]], orchestrée par le [[Maréchal Joffre]], est connue pour avoir utilisé des taxis parisiens pour transporter les troupes françaises vers le front ?
 
 ###### Description
 
-La [[Bataille de la Marne]] s'est déroulée du 5 au 12 septembre [[1914]], marquant un tournant crucial lors de la Première Guerre mondiale en permettant à l'armée française et aux forces britanniques de repousser l'avancée allemande vers [[Paris]]. 
+La [[Bataille de la Marne]] s'est déroulée du 5 au 12 septembre [[1914]], marquant un tournant crucial lors de la [[Première Guerre mondiale]] en permettant à l'armée française et aux forces britanniques de repousser l'avancée allemande vers [[Paris]]. 
 
 Un fait étonnant peu connu est que près de 600 taxis parisiens, surnommés les "taxis de la Marne", ont été réquisitionnés pour transporter environ 6 000 soldats jusqu'au front, un acte symbolique qui a galvanisé le moral des troupes et des civils.
 

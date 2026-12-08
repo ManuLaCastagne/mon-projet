@@ -31,4 +31,4 @@ Dans quel film le réalisateur [[Nicolas Bedos]] met-il en scène une parodie de
 
 [[OSS 117 Alerte rouge en Afrique noire]] est un film français réalisé par [[Nicolas Bedos]], sorti en [[2021]]. Le film met en scène [[Jean Dujardin]] dans le rôle de l'agent [[OSS 117]], un personnage tiré d'une série de romans d'espionnage, créé par l'écrivain [[Jean Bruce]]. 
 
-Le lieu de naissance de [[Jean Dujardin]] est [[Rueil-Malmaison]], une ville située dans les Hauts-de-Seine en [[France]].
+Le lieu de naissance de [[Jean Dujardin]] est [[Rueil-Malmaison]], une ville située dans les [[Hauts-de-Seine]] en [[France]].

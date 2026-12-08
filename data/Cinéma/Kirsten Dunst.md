@@ -42,7 +42,7 @@ Quelle actrice incarne [[Mary Jane Watson]] face à [[Tobey Maguire]] dans le «
 
 En 2002, elle devient mondialement célèbre en interprétant [[Mary Jane Watson]] dans "[[Spider-Man]]", réalisé par [[Sam Raimi]], un rôle qu'elle reprendra dans les deux sequels de 2004 et 2007. 
 
-L'année 2011 marque un tournant dans sa carrière avec sa performance acclamée dans "[[Melancholia]]", réalisé par [[Lars von Trier]], pour lequel elle remporte le prix d'interprétation féminine au Festival de Cannes. 
+L'année 2011 marque un tournant dans sa carrière avec sa performance acclamée dans "[[Melancholia]]", réalisé par [[Lars von Trier]], pour lequel elle remporte le prix d'interprétation féminine au [[Festival de Cannes]]. 
 
 En 2015, elle brille à nouveau dans la série télévisée [[Fargo (film)]], jouant le rôle de [[Peggy Blumquist]], et reçoit une nomination au [[Golden Globe]] pour sa performance exceptionnelle.
 

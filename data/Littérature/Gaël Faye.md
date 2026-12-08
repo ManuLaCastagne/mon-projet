@@ -29,9 +29,9 @@ culture_g_justification: "Écrivain et musicien franco-rwandais connu pour Petit
 
 ###### Questions
 
-Quel est le nom de l'auteur qui a remporté le [[Prix Goncourt des Lycéens]] en 2016 avec son roman intitulé "Petit Pays" ?
+Quel est le nom de l'auteur qui a remporté le [[Prix Goncourt des Lycéens]] en 2016 avec son roman intitulé "[[Petit Pays]]" ?
 
-Qui est le musicien et écrivain franco-rwandais né en 1982 qui a utilisé ses expériences personnelles pour écrire un roman salué par la critique littéraire "Petit Pays" ?
+Qui est le musicien et écrivain franco-rwandais né en 1982 qui a utilisé ses expériences personnelles pour écrire un roman salué par la critique littéraire "[[Petit Pays]]" ?
 
 Quel est le nom de l'auteur qui a été finaliste au [[Prix Goncourt]] en 2016, célèbre pour sa carrière dans la poésie slam et l'écriture de romans ?
 

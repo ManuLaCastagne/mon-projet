@@ -28,7 +28,7 @@ culture_g_justification: "Jordaens est un peintre baroque flamand significatif, 
 
 ###### Questions
 
-Au XVIIe siècle, à quel peintre flamand né à Anvers la toile "[[Le Roi boit]]" montrant une scène d'inspiration populaire ?
+Au XVIIe siècle, à quel peintre flamand né à [[Anvers]] la toile "[[Le Roi boit]]" montrant une scène d'inspiration populaire ?
 
 Quel célèbre peintre flamand, né en 1593, est souvent associé au mouvement [[baroque]] aux côtés de [[Pierre Paul Rubens]] et [[Antoine van Dyck]] ?
 

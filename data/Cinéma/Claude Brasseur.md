@@ -27,7 +27,7 @@ culture_g_justification: "Acteur populaire du cinéma français, régulièrement
 
 Quel acteur a remporté le [[César du meilleur acteur]] en [[1977]] pour son rôle dans « [[Un éléphant, ça trompe énormément]] » ? <!-- score: 4 -->
 
-Quel comédien a incarné le personnage de [[Jacques]], le père de Sophie Marceau, dans le film à succès « [[La Boum]] » sorti en [[1980]] ?
+Quel comédien a incarné le personnage de [[Jacques]], le père de [[Sophie Marceau]], dans le film à succès « [[La Boum]] » sorti en [[1980]] ?
 
 Qui est le fils de l'actrice [[Odette Joyeux]] et a débuté sa carrière cinématographique dans le film « [[La Foire aux cancres]] » en [[1963]] ?
 

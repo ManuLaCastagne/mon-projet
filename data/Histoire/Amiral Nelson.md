@@ -30,9 +30,9 @@ revue_claude: 2026-12-06
 
 Quel célèbre commandant britannique a reçu une blessure mortelle à la bataille de [[Trafalgar]] en [[1805]] tout en assurant la victoire de [[Grande-Bretagne]] contre la flotte franco-espagnole ?
 
-Quel officier de la Royal Navy a perdu l'usage de son œil droit au siège de Calvi, en Corse, en 1794 ?
+Quel officier de la [[Royal Navy]] a perdu l'usage de son œil droit au siège de Calvi, en Corse, en 1794 ?
 
-Quel officier de marine britannique a détruit la flotte française en rade d'Aboukir, lors de la bataille du Nil, en 1798 ?
+Quel officier de marine britannique a détruit la flotte française en rade d'[[Aboukir]], lors de la bataille du Nil, en 1798 ?
 
 ###### Description
 

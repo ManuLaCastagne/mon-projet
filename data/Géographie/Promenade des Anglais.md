@@ -42,7 +42,7 @@ Quel lieu emblématique du [[sud de la France]] a été conçu pour les riches a
 
 La [[Promenade des Anglais]] est une célèbre avenue située à [[Nice]], s'étendant le long de la [[Baie des Anges]] sur environ 7 kilomètres. 
 
-Inaugurée en 1824, elle est devenue un symbole de la Côte d'Azur, attirant des visiteurs du monde entier pour sa vue imprenable sur la mer Méditerranée. 
+Inaugurée en 1824, elle est devenue un symbole de la [[Côte d'Azur]], attirant des visiteurs du monde entier pour sa vue imprenable sur la mer Méditerranée. 
 
 Fait intéressant : avant la promenade, cette zone était simplement une plage sauvage, et son aménagement a été financé par des hivernants anglais, d'où son nom. 
 

@@ -39,6 +39,6 @@ Dans quel ouvrage d'[[André Gide]], publié pour la première fois en 1897, les
 
 Dans cet ouvrage, Gide adresse des exhortations à un lecteur imaginaire nommé [[Nathan]], l'invitant à embrasser la beauté du monde dans sa diversité et ses richesses naturelles.
 
-Un fait étonnant méconnu est que le livre fut longtemps boudé par ses contemporains, mais a connu une véritable popularité après la Première Guerre mondiale, devenant par la suite l'un des textes qui inspireraont le mouvement du surréalisme.
+Un fait étonnant méconnu est que le livre fut longtemps boudé par ses contemporains, mais a connu une véritable popularité après la [[Première Guerre mondiale]], devenant par la suite l'un des textes qui inspireraont le mouvement du surréalisme.
 
 En 1951, Gide fut le premier écrivain français à recevoir le [[Prix Nobel de littérature]] principalement grâce à l'impact grandissant d'œuvres comme [[La Nourriture Terrestre]] dans la littérature du XXe siècle.

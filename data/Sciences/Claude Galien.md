@@ -36,7 +36,7 @@ Quel médecin et philosophe grec, né à Pergame, s'installe à Rome en 162 ap. 
 
 Qui est l'auteur du traité intitulé "[[De Usu Partium]]" (Utilité des parties), une somme sur l'anatomie et la physiologie humaines écrite au IIe siècle après J.-C. ?
 
-Quel médecin célèbre, souvent associé à l'établissement des bases de la médecine expérimentale, a servi comme médecin personnel de plusieurs empereurs romains, dont [[Marc Aurèle]], à partir du deuxième siècle après J.-C. ?
+Quel médecin célèbre, souvent associé à l'établissement des bases de la médecine expérimentale, a servi comme médecin personnel de plusieurs [[Empereurs romains|empereurs romains]], dont [[Marc Aurèle]], à partir du deuxième siècle après J.-C. ?
 
 ###### Description
 

@@ -35,10 +35,10 @@ Quel acteur est apparu dans le téléfilm [[Sherlock Holmes à New York]] en [[1
 
 ###### Description
 
-Patrick [[Macnee]] est un acteur britannique principalement connu pour son rôle emblématique de [[John Steed]] dans la série télévisée [[The Avengers]] (connue sous le nom de "Chapeau melon et bottes de cuir" en France), qui a été diffusée de 1961 à 1969. 
+Patrick [[Macnee]] est un acteur britannique principalement connu pour son rôle emblématique de [[John Steed]] dans la série télévisée [[The Avengers]] (connue sous le nom de "[[Chapeau melon et bottes de cuir]]" en France), qui a été diffusée de 1961 à 1969. 
 
-[[Macnee]] a également fait des apparitions dans plus de 150 autres productions télévisées et cinématographiques tout au long de sa carrière, y compris un rôle mémorable dans le film de [[James Bond]], "Dangereusement vôtre", en 1985. 
+[[Macnee]] a également fait des apparitions dans plus de 150 autres productions télévisées et cinématographiques tout au long de sa carrière, y compris un rôle mémorable dans le film de [[James Bond]], "[[Dangereusement vôtre]]", en 1985. 
 
-Fait peu connu, [[Patrick Macnee]] n'a pas seulement été acteur; pendant la Seconde Guerre mondiale, il a servi dans la Royal Navy et a même participé au débarquement de Normandie en [[1944]] en tant qu'officier, avant d'être démobilisé en [[1946]]. 
+Fait peu connu, [[Patrick Macnee]] n'a pas seulement été acteur; pendant la [[Seconde Guerre mondiale]], il a servi dans la [[Royal Navy]] et a même participé au débarquement de Normandie en [[1944]] en tant qu'officier, avant d'être démobilisé en [[1946]]. 
 
 Bien qu'il ait souvent été associé aux accessoires élégants de [[John Steed]], tels que le chapeau melon, [[Macnee]] lui-même a toujours insisté pour ne jamais porter une arme à l'écran dans "The Avengers", une préférence qui a contribué à la stylisation unique du personnage qu'il incarnait.

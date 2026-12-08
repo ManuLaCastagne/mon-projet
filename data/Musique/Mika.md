@@ -30,15 +30,15 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel chanteur a rejoint en 2014 le jury de « The Voice » sur [[TF1]] ?
+Quel chanteur a rejoint en 2014 le jury de « [[The Voice]] » sur [[TF1]] ?
 
-Quel chanteur né à [[Beyrouth]] a connu un succès mondial en 2007 avec « Grace Kelly » ?
+Quel chanteur né à [[Beyrouth]] a connu un succès mondial en 2007 avec « [[Grace Kelly]] » ?
 
 ###### Description
 
 [[Mika]], de son vrai nom [[Michael Holbrook Penniman Jr.]], est un chanteur-compositeur d'origine libano-britannique, né le 18 août 1983 à [[Beyrouth]], au [[Liban]]. 
 
-Son premier album, "[[Life in Cartoon Motion]]", sorti en 2007, a connu un succès mondial avec des hits comme "Grace Kelly" et s'est vendu à plus de 5,6 millions d'exemplaires. 
+Son premier album, "[[Life in Cartoon Motion]]", sorti en 2007, a connu un succès mondial avec des hits comme "[[Grace Kelly]]" et s'est vendu à plus de 5,6 millions d'exemplaires. 
 
 Fait étonnant, [[Mika]] détient le record de l'artiste avec le plus de nominations aux [[World Music Awards]] de 2007, atteignant un total de douze nominations en une seule année.
 

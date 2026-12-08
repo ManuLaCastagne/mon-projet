@@ -44,7 +44,7 @@ Le groupe a été cofondé par les frères [[Duane Allman]] et [[Gregg Allman]],
 
 Un fait étonnant est que leur album intitulé ''[[At Fillmore East]]'', enregistré en 1971, est souvent considéré comme l'un des plus grands albums live de tous les temps, et il a été certifié disque d'or la même année, seulement quelques mois après sa sortie. 
 
-Après la mort tragique de [[Duane Allman]] en 1971, le groupe réussit toutefois à maintenir sa popularité et a remporté un Grammy Award pour la meilleure performance instrumentale rock avec "Jessica" en 1996.
+Après la mort tragique de [[Duane Allman]] en 1971, le groupe réussit toutefois à maintenir sa popularité et a remporté un [[Grammy Award]] pour la meilleure performance instrumentale rock avec "Jessica" en 1996.
 
 ###### Archives questions
 

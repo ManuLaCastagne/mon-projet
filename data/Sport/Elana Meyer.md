@@ -35,8 +35,8 @@ Quelle athlète sud-africaine a été la première à participer à un marathon 
 
 [[Elana Meyer]] est une ancienne athlète sud-africaine de haut niveau spécialisée dans les courses de fond, née le 10 octobre 1966 à [[Albertinia]]. 
 
-Bien qu'elle ait souvent été dans l'ombre des grandes stars internationales, elle a tout de même réussi l'exploit de décrocher la médaille d'argent lors des Jeux olympiques d'été de [[Barcelone]] en [[1992]], représentant alors une Afrique du Sud réintégrée aux compétitions internationales.
+Bien qu'elle ait souvent été dans l'ombre des grandes stars internationales, elle a tout de même réussi l'exploit de décrocher la médaille d'argent lors des [[Jeux Olympiques|Jeux olympiques]] d'été de [[Barcelone]] en [[1992]], représentant alors une Afrique du Sud réintégrée aux compétitions internationales.
 
-Fait étonnant, en [[1991]], elle a battu le record du monde du 15 kilomètres sur route, devenant la première femme à courir la distance en moins de 46 minutes.
+Fait étonnant, en [[1991]], elle a battu le record du monde du 15 kilomètres sur route, devenant la [[première femme]] à courir la distance en moins de 46 minutes.
 
 Après sa carrière sportive, [[Elana Meyer]] s'est engagée dans des projets visant à promouvoir le sport en Afrique du Sud, contribuant à la création de l'événement sportif populaire connu sous le nom de [[Cape Town Marathon]].

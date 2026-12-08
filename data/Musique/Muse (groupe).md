@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel trio britannique a écrit « Survival », chanson officielle des Jeux olympiques de Londres en 2012 ?
+Quel trio britannique a écrit « Survival », chanson officielle des [[Jeux Olympiques|Jeux olympiques]] de Londres en 2012 ?
 
 Quelle formation britannique a obtenu en 2015 son premier numéro un aux États-Unis avec l'album « Drones » ?
 

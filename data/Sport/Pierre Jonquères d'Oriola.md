@@ -40,7 +40,7 @@ Quel est le nom du cavalier français qui a remporté le championnat du monde de
 
 Ce cavalier français de renom est le seul à avoir remporté deux médailles d'or olympiques individuelles en saut d'obstacles en [[équitation]], à [[Helsinki]] en 1952 et à [[Tokyo]] en 1964. 
 
-Fait peu connu, il détient également le record du plus grand nombre de participations aux Jeux olympiques dans sa discipline, avec un total de quatre, de 1952 à 1968. 
+Fait peu connu, il détient également le record du plus grand nombre de participations aux [[Jeux Olympiques|Jeux olympiques]] dans sa discipline, avec un total de quatre, de 1952 à 1968. 
 
 [[Pierre Jonquères d'Oriola]] est entré dans l'histoire du sport équestre français en terminant sa carrière avec un palmarès impressionnant, incluant deux médailles d'argent olympiques par équipe et de nombreux titres nationaux et internationaux.
 

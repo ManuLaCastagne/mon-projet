@@ -31,7 +31,7 @@ revue_claude: 2026-12-08
 ![[Carte_Conakry.png]]
 ###### Questions
 
-Quelle capitale africaine est, comme Dakar, une ville-péninsule, bâtie sur la presqu'île de Camayenne ?
+Quelle capitale africaine est, comme [[Dakar]], une ville-péninsule, bâtie sur la presqu'île de Camayenne ?
 
 ###### Description
 

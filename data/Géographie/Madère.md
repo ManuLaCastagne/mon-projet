@@ -31,13 +31,13 @@ revue_claude: 2026-12-06
 ![[Carte_Madère.png]]
 ###### Questions
 
-Dans quel territoire autonome du [[Portugal]] a été établie la première ligne de téléphérique en 1999, reliant Funchal à [[Monte]] ?
+Dans quel territoire autonome du [[Portugal]] a été établie la première ligne de téléphérique en 1999, reliant [[Funchal]] à [[Monte]] ?
 
 De quel archipel est originaire [[Cristiano Ronaldo]] ?
 
 Quel archipel est situé à 100 km au nord des Canaries ?
 
-Quelle île appartenant au Portugal et ayant Funchal pour capitale a laissé son nom à un vin et à une sauce ?
+Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ?
 
 Quel archipel de l'[[océan Atlantique]] est reconnu comme étant le lieu de naissance du célèbre [[Football]]eur [[Cristiano Ronaldo]] en 1985 ? <!-- score: 4 -->
 

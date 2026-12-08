@@ -35,7 +35,7 @@ Quel sportif a débuté sa carrière en [[Formule 1]] avec l'écurie [[Manor Rac
 
 ###### Description
 
-[[Esteban Ocon]], né à [[Évreux]] le 17 septembre 1996, est un pilote de Formule 1 français connu pour sa ténacité sur la piste. 
+[[Esteban Ocon]], né à [[Évreux]] le 17 septembre 1996, est un pilote de [[Formule 1]] français connu pour sa ténacité sur la piste. 
 
 Il entre dans l'histoire en 2021 en remportant son premier Grand Prix de Formule 1 en Hongrie sous des conditions météo difficiles, devenant ainsi le 14e Français à décrocher une victoire en F1. 
 

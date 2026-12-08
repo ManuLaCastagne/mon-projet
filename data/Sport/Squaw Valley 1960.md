@@ -27,7 +27,7 @@ culture_g_justification: "Édition olympique d’hiver surtout retenue pour Walt
 
 ###### Questions
 
-Quel lieu a accueilli les Jeux olympiques d'hiver en 1960 ? 
+Quel lieu a accueilli les [[Jeux olympiques d'hiver]] en 1960 ? 
 
 À quel événement [[Jean Vuarnet]] a-t-il remporté la médaille d'or en [[descente]] en 1960 ?
 

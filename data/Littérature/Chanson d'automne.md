@@ -34,7 +34,7 @@ Quel [[terza rima]] de Verlaine finit par ces mots "Et je m'en vais au vent mauv
 
 Quel œuvre poétique, publiée initialement en 1866, dans le recueil [[Poèmes saturniens]], est particulièrement renommée pour ses premiers vers évoquant la mélancolie de l'automne et a été reprise dans de nombreux contextes culturels ? <!-- score: 4 -->
 
-Quel poème a été diffusé en code par la [[BBC]] pour les réseaux de la [[Résistance]] en 1944, marquant un moment clé de la Seconde Guerre mondiale, et a été écrit par le poète symboliste [[Paul Verlaine]] ?
+Quel poème a été diffusé en code par la [[BBC]] pour les réseaux de la [[Résistance]] en 1944, marquant un moment clé de la [[Seconde Guerre mondiale]], et a été écrit par le poète symboliste [[Paul Verlaine]] ?
 
 ###### Description
 

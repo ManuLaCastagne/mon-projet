@@ -38,7 +38,7 @@ Quelle actrice joue une jeune femme laide et gentille qui décide de se venger d
 
 ###### Description
 
-[[Marilou Berry]] est une actrice et réalisatrice française née le 1er février 1983 à Paris. Elle est la fille de l'actrice [[Josiane Balasko]] et du sculpteur [[Philippe Berry]], et la nièce du réalisateur [[Richard Berry]]. Elle a débuté au cinéma en 2004 avec un rôle marquant dans le film "[[Comme une image]]" de [[Agnès Jaoui]], qui a remporté le Prix du scénario au Festival de Cannes de la même année. En 2018, elle a réalisé son premier long-métrage, "[[Quand on crie au loup]]", offrant une nouvelle démonstration de son talent polyvalent dans l'industrie cinématographique.
+[[Marilou Berry]] est une actrice et réalisatrice française née le 1er février 1983 à Paris. Elle est la fille de l'actrice [[Josiane Balasko]] et du sculpteur [[Philippe Berry]], et la nièce du réalisateur [[Richard Berry]]. Elle a débuté au cinéma en 2004 avec un rôle marquant dans le film "[[Comme une image]]" de [[Agnès Jaoui]], qui a remporté le Prix du scénario au [[Festival de Cannes]] de la même année. En 2018, elle a réalisé son premier long-métrage, "[[Quand on crie au loup]]", offrant une nouvelle démonstration de son talent polyvalent dans l'industrie cinématographique.
 
 ###### Archives questions
 

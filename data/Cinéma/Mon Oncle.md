@@ -31,7 +31,7 @@ culture_g_justification: "Classique majeur de Jacques Tati, riche en questions s
 
 Quel film réalisé par [[Jacques Tati]] en 1958 a reçu l'[[Oscar du meilleur film étranger]] en 1959 ?
 
-Quel long métrage mettant en scène le personnage de [[Monsieur Hulot]] a aidé [[Jacques Lagrange]] à remporter le [[prix de la Commission Supérieure Technique]] au Festival de Cannes en 1958 ?
+Quel long métrage mettant en scène le personnage de [[Monsieur Hulot]] a aidé [[Jacques Lagrange]] à remporter le [[prix de la Commission Supérieure Technique]] au [[Festival de Cannes]] en 1958 ?
 
 Dans quel film, sorti en 1958, la célèbre mélodie du compositeur [[Franck Barcellini]] a-t-elle contribué à l'atmosphère unique de la bande sonore ?
 

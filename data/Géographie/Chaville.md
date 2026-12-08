@@ -22,14 +22,14 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Dans quelle commune des Hauts-de-Seine, entre Paris et Versailles, Louvois fit-il construire un château inspiré du Versailles de Louis XIII ?
+Dans quelle commune des [[Hauts-de-Seine]], entre Paris et Versailles, Louvois fit-il construire un château inspiré du Versailles de [[Louis XIII]] ?
 
 Quelle commune de la banlieue ouest de Paris, couverte à 44 % de forêts, est bordée par les forêts de Meudon et de Fausses-Reposes ?
 
-Quelle commune des Hauts-de-Seine est desservie par trois gares portant son nom, sur les lignes L, N et C du réseau francilien ?
+Quelle commune des [[Hauts-de-Seine]] est desservie par trois gares portant son nom, sur les lignes L, N et C du réseau francilien ?
 
 ###### Description
 
-[[Chaville]] est une commune française des Hauts-de-Seine, en Île-de-France, située dans la banlieue ouest de Paris, sur l'ancienne route royale de Paris à Versailles, à 5 km du château de Versailles. Son territoire est couvert à 44 % de forêts : la forêt de Meudon et la forêt de Fausses-Reposes, héritage des chasses des rois de France.
+[[Chaville]] est une commune française des [[Hauts-de-Seine]], en Île-de-France, située dans la banlieue ouest de Paris, sur l'ancienne route royale de Paris à Versailles, à 5 km du château de Versailles. Son territoire est couvert à 44 % de forêts : la forêt de Meudon et la forêt de Fausses-Reposes, héritage des chasses des [[Rois de France|rois de France]].
 
-En 1654, le chancelier Michel Le Tellier est seigneur de Chaville ; son fils, [[Louvois]], ministre de la guerre de [[Louis XIV]], y fait construire un château inspiré du Versailles de Louis XIII, vendu et détruit sous la Révolution. Au XIXe siècle et au début du XXe, les chemins de fer et le tramway y attirent les Parisiens le dimanche, dans ses forêts et ses guinguettes.
+En 1654, le [[chancelier]] Michel Le Tellier est seigneur de Chaville ; son fils, [[Louvois]], ministre de la guerre de [[Louis XIV]], y fait construire un château inspiré du Versailles de [[Louis XIII]], vendu et détruit sous la Révolution. Au XIXe siècle et au début du XXe, les chemins de fer et le tramway y attirent les Parisiens le dimanche, dans ses forêts et ses guinguettes.

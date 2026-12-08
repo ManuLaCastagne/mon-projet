@@ -39,6 +39,6 @@ Quel athlète tchèque est reconnu pour avoir été le premier à lancer le jave
 
 Il détient toujours le record du monde du lancer de javelot, établi à 98,48 mètres le 25 mai 1996 à [[Iéna]], en [[Allemagne]]. 
 
-Un fait étonnant est que [[Jan Zelezny]] a remporté trois médailles d'or consécutives aux Jeux olympiques d'été, en 1992 à [[Barcelone]], 1996 à [[Atlanta]] et 2000 à [[Sydney]], exploit que seul Jonas Edman a accompli mais dans une discipline différente. 
+Un fait étonnant est que [[Jan Zelezny]] a remporté trois médailles d'or consécutives aux [[Jeux Olympiques|Jeux olympiques]] d'été, en 1992 à [[Barcelone]], 1996 à [[Atlanta]] et 2000 à [[Sydney]], exploit que seul Jonas Edman a accompli mais dans une discipline différente. 
 
 En plus de ses performances sportives, il a également été élu membre du Comité olympique international en 1999, illustrant son influence importante dans le monde du sport.

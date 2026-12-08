@@ -28,7 +28,7 @@ culture_g_justification: Figure incontournable de la littérature mondiale, asso
 
 ###### Questions
 
-Quel écrivain anglais auteur de "David Copperfield", a laissé inachevé celui intitulé "Le Mystère d'Edwin Drood" ?
+Quel écrivain anglais auteur de "[[David Copperfield]]", a laissé inachevé celui intitulé "Le Mystère d'Edwin Drood" ?
 
 Quel écrivain a créé un personnage appelé [[Tiny Tim]] dans son ouvrage publié pour la première fois en 1843, afin de sensibiliser à la pauvreté et aux inégalités sociales de l'époque victorienne ? 
 

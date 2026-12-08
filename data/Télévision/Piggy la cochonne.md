@@ -28,7 +28,7 @@ culture_g_justification: "Personnage international emblématique des Muppets, fr
 
 ###### Questions
 
-Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers Kermit la grenouille?
+Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers [[Kermit la grenouille]]?
 
 Quel personnage est interprété par [[Frank Oz]] et a même publié un album disco intitulé "Miss Piggy's Aerobique Exercise Workout Album" en [[1982]]? <!-- score: 6 -->
 

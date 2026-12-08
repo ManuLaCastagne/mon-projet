@@ -32,7 +32,7 @@ culture_g_justification: "Capitale européenne classique, utile pour la Finlande
 ![[Carte_Helsinki.png]]
 ###### Questions
 
-Quelle ville a accueilli les {{Jeux Olympiques d'été de 1952}} qui ont marqué l'apparition des premières compétitions de football féminin en démonstration ?
+Quelle ville a accueilli les {{[[Jeux Olympiques]] d'été de 1952}} qui ont marqué l'apparition des premières compétitions de football féminin en démonstration ?
 
 Dans quelle capitale européenne, située sur la côte du golfe de [[Finlande]], peut-on admirer la célèbre [[Cathédrale luthérienne]] datant de 1852 ?
 

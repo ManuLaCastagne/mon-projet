@@ -26,7 +26,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-En 2014, quelle ancienne Reine des Belges épouse de Baudouin Ier, a disparu à 86 ans ?
+En 2014, quelle ancienne Reine des Belges épouse de [[Baudouin Ier]], a disparu à 86 ans ?
 
 Quel était le prénom de la reine qui a épousé le roi [[Baudouin Ier]] de Belgique en [[1960]] ?
 

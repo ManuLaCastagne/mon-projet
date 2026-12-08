@@ -38,7 +38,7 @@ Quelle ville du Missouri est fondée en 1764 par des colons français, près du 
 
 [[Saint-Louis]], située au Sénégal, est une ville emblématique connue pour son riche héritage colonial et ses charmantes architectures, classée au patrimoine mondial de l'UNESCO depuis 2000. 
 
-Fondée en 1659, c'est l'une des plus anciennes villes coloniales sur la côte ouest de l'Afrique et a été la capitale de l'Afrique-Occidentale française jusqu'en 1902, avant que Dakar ne prenne le relais. 
+Fondée en 1659, c'est l'une des plus anciennes villes coloniales sur la côte ouest de l'Afrique et a été la capitale de l'Afrique-Occidentale française jusqu'en 1902, avant que [[Dakar]] ne prenne le relais. 
 
 Un fait étonnant sur [[Saint-Louis]] est que la ville abrite le célèbre pont [[Faidherbe]], qui fut conçu par des ingénieurs de l'équipe de [[Gustave Eiffel]]. Mesurant 507 mètres de long, ce pont a été amazoneusement transporté par sections de [[France]] jusqu'à [[Saint-Louis]] pour son assemblage en 1897. 
 

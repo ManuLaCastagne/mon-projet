@@ -30,7 +30,7 @@ culture_g_justification: "Rosa Bonheur est une artiste française importante, pa
 
 ###### Questions
 
-Quel peintre française a été la première femme à recevoir la [[Légion d'honneur]] en 1865, célèbre pour ses peintures animalières distinctes ?  
+Quel peintre française a été la [[première femme]] à recevoir la [[Légion d'honneur]] en 1865, célèbre pour ses peintures animalières distinctes ?  
 
 Qui est l'artiste célébrée pour sa peinture monumentale "Le Marché aux chevaux" exposée pour la première fois en 1853 et pour avoir défié les conventions de genre de son époque ?  
 
@@ -42,6 +42,6 @@ Quelle peintre a dû obtenir une permission spéciale pour porter des vêtements
 
 En 1853, elle a obtenu une renommée internationale avec son monumental tableau "Le Marché aux chevaux", qui fait partie de la collection du [[Metropolitan Museum of Art]] à [[New York]]. 
 
-Fait étonnant : [[Rosa Bonheur]] a été la première femme artiste à recevoir la Légion d'honneur en 1865, un honneur qui a été étendu l'année suivante avec sa promotion au rang d'officier. 
+Fait étonnant : [[Rosa Bonheur]] a été la [[première femme]] artiste à recevoir la [[Légion d'honneur]] en 1865, un honneur qui a été étendu l'année suivante avec sa promotion au rang d'officier. 
 
 Malgré les obstacles liés à son genre, elle a réussi à vivre de son art et a acquis une immense propriété à [[By]], près de [[Fontainebleau]], où elle est décédée en 1899.

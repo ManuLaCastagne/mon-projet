@@ -35,7 +35,7 @@ Quel présentateur a proposé en [[2020]] un film intitulé "[[J'irai mourir dan
 
 [[Antoine de Maximy]] est un réalisateur et animateur de télévision français, né le 21 mai 1959 à [[Lyon]]. 
 
-Il est principalement connu pour sa série documentaire "J'irai dormir chez vous", lancée en 2004, où il voyage seul avec ses caméras pour découvrir des pays à travers la rencontre spontanée avec leurs habitants. 
+Il est principalement connu pour sa série documentaire "[[J'irai dormir chez vous]]", lancée en 2004, où il voyage seul avec ses caméras pour découvrir des pays à travers la rencontre spontanée avec leurs habitants. 
 
 Fait étonnant : avant sa carrière télévisuelle, [[Antoine de Maximy]] a participé à plusieurs expéditions scientifiques et a même travaillé comme plongeur sous-marin pour le parc zoologique marin "[[Réserve Cousteau]]". 
 

@@ -37,6 +37,6 @@ Qui a assuré la présentation de l'émission "[[La Nouvelle Édition]]" sur [[C
 
 Avant cela, il avait contribué à la création de l'émission littéraire "Paris Dernière" sur [[Paris Première]], qu'il a animée de [[2006]] à [[2010]]. 
 
-Fait surprenant, avant de percer dans le journalisme télévisé, Xavier de Moulins a participé à l'émission de télé-réalité "Loft Story" sous le pseudonyme de "Xavier", une information peu connue du grand public ! 
+Fait surprenant, avant de percer dans le journalisme télévisé, Xavier de Moulins a participé à l'émission de télé-réalité "[[Loft Story]]" sous le pseudonyme de "Xavier", une information peu connue du grand public ! 
 
 En plus de sa carrière à la télévision, il est aussi écrivain et a publié plusieurs romans, le premier étant "Un coup à prendre" en [[2011]], une œuvre qui explore son propre parcours personnel et professionnel.

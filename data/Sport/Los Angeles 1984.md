@@ -41,4 +41,4 @@ Ces Jeux se sont déroulés dans un contexte particulier, avec le boycott de plu
 
 L'emblématique [[Los Angeles Memorial Coliseum]] a été le cœur de ces jeux, accueillant aussi bien les cérémonies d'ouverture et de clôture que plusieurs compétitions. 
 
-Parmi les moments mémorables, on compte les exploits du gymnaste américain [[Peter Vidmar]] et les performances remarquables de l'athlète [[Carl Lewis]], qui a égalé les prouesses de Jesse Owens aux [[Jeux olympiques de Berlin 1936]] en remportant quatre médailles d'or.
+Parmi les moments mémorables, on compte les exploits du gymnaste américain [[Peter Vidmar]] et les performances remarquables de l'athlète [[Carl Lewis]], qui a égalé les prouesses de [[Jesse Owens]] aux [[Jeux olympiques de Berlin 1936]] en remportant quatre médailles d'or.

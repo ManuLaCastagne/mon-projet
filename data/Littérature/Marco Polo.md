@@ -39,7 +39,7 @@ Quel explorateur, né en 1254, a influencé les récits d'aventure et les explor
 
 [[Marco Polo]], né en 1254 à [[Venise]], est un célèbre marchand et explorateur dont les récits ont profondément influencé la perception occidentale de l'Asie. 
 
-Son œuvre majeure, "[[Le Livre des merveilles]]", rédigée vers 1298 alors qu'il était emprisonné à Gênes, décrit ses voyages extraordinaires à travers l'Asie, et notamment sa rencontre avec [[Kubilaï Khan]], l'empereur mongol, qu'il servit pendant environ 17 ans. 
+Son œuvre majeure, "[[Le Livre des merveilles]]", rédigée vers 1298 alors qu'il était emprisonné à [[Gênes]], décrit ses voyages extraordinaires à travers l'Asie, et notamment sa rencontre avec [[Kubilaï Khan]], l'empereur mongol, qu'il servit pendant environ 17 ans. 
 
 Un fait étonnant peu connu est que Marco Polo n’a probablement jamais mentionné la [[Grande Muraille de Chine]] dans ses écrits, un oubli intriguant qui suscite encore aujourd'hui des débats parmi les historiens.
 

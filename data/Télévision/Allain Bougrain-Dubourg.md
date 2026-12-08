@@ -40,4 +40,4 @@ Il a débuté sa carrière télévisuelle en [[1974]] avec l'émission à succè
 
 Fait étonnant, Bougrain-Dubourg a détenu le record de l'émission animalière la plus longtemps diffusée sur la télévision française, avec "Ushuaïa Nature" qui a rencontré un large succès à partir de [[1998]], bien qu'il fût d'abord exclu de la production de cette dernière. 
 
-En [[2004]], il a été honoré par le titre de Chevalier de la Légion d'honneur pour son dévouement exceptionnel à la cause environnementale.
+En [[2004]], il a été honoré par le titre de [[Chevalier de la Légion d'honneur]] pour son dévouement exceptionnel à la cause environnementale.

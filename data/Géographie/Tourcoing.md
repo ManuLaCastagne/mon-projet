@@ -44,6 +44,6 @@ Dans quelle commune du [[Nord]] a été ouvert, en 2000, un site culturel innova
 
 Elle est réputée pour son riche patrimoine industriel, en particulier dans le secteur textile, qui a connu un essor important au XIXe siècle. 
 
-Un fait étonnant est que [[Tourcoing]] abrite l'église [[Saint-Christophe]], qui possède la plus grande cloche du [[Nord]] appelée « Jeanne D'Arc », fondue en 1925 et pesant pas moins de 5,5 tonnes. 
+Un fait étonnant est que [[Tourcoing]] abrite l'église [[Saint-Christophe]], qui possède la plus grande cloche du [[Nord]] appelée « [[Jeanne d'Arc|Jeanne D'Arc]] », fondue en 1925 et pesant pas moins de 5,5 tonnes. 
 
 La ville a également la particularité de faire partie de l'Eurométropole [[Lille]]-[[Kortrijk]]-[[Tournai]], première structure de coopération transfrontalière en [[Europe]] créée en 2008.

@@ -40,4 +40,4 @@ En 2017, il est devenu le joueur le plus cher de l'histoire du football lorsqu'i
 
 Un fait étonnant à propos de [[Neymar]] est qu'il était déjà une star montante à 17 ans, lorsqu'il a marqué son 100e but en carrière professionnelle, une prouesse rarement atteinte à un si jeune âge. 
 
-[[Neymar]] est également connu pour son rôle clé dans l'équipe nationale du [[Brésil]], remportant la médaille d'or aux Jeux olympiques de [[Rio]] en 2016, ce qui a été une première pour le pays dans le tournoi de football masculin.
+[[Neymar]] est également connu pour son rôle clé dans l'équipe nationale du [[Brésil]], remportant la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Rio]] en 2016, ce qui a été une première pour le pays dans le tournoi de football masculin.

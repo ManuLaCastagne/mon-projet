@@ -36,7 +36,7 @@ Dans quelle discipline sportive [[Bjarte Engen Vik]] a-t-il remporté la médail
 
 Le combiné nordique est un sport d'hiver qui combine deux disciplines : le saut à ski et le ski de fond. [[Christian Dold]], né à [[Oberstdorf]] en [[1956]], a contribué à populariser cette discipline qui a fait ses débuts olympiques en [[1924]] lors des Jeux de [[Chamonix]]. 
 
-Un fait étonnant est que [[Norvège]], une nation dominante dans ce sport, a remporté la première médaille d'or olympique en combiné nordique en [[1948]], après l'interruption des Jeux due à la Seconde Guerre mondiale. 
+Un fait étonnant est que [[Norvège]], une nation dominante dans ce sport, a remporté la première médaille d'or olympique en combiné nordique en [[1948]], après l'interruption des Jeux due à la [[Seconde Guerre mondiale]]. 
 
 Le record du plus grand nombre de victoires en Coupe du Monde est détenu par [[Bjørn Dæhlie]], bien qu'il soit principalement un fondeur, illustrant la polyvalence parfois requise sur le circuit de ski nordique.
 

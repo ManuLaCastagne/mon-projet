@@ -43,4 +43,4 @@ Il fit ses débuts avec le célèbre [[Louis Armstrong]] en 1930, avant de se jo
 
 Fait étonnant pour les amateurs de records : en 1992, [[Lionel Hampton]] se produisit au [[Montreux Jazz Festival]] où il établit un record en jouant avec un orchestre de 80 vibraphonistes, une performance unique dans l'histoire du jazz. 
 
-Enfin, au-delà de son talent pour la musique, [[Lionel Hampton]] se démarqua par son engagement social, fondant en 1981 une institution éducative, le [[Lionel Hampton Jazz Festival]] à l'Université de l'Idaho, qui devient l'un des plus grands festivals de jazz éducatif aux États-Unis.
+Enfin, au-delà de son talent pour la musique, [[Lionel Hampton]] se démarqua par son engagement social, fondant en 1981 une institution éducative, le [[Lionel Hampton Jazz Festival]] à l'Université de l'[[Idaho]], qui devient l'un des plus grands festivals de jazz éducatif aux États-Unis.

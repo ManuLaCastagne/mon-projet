@@ -41,4 +41,4 @@ En 1990, sa série télévisée [[Twin Peaks]] a révolutionné le petit écran 
 
 Peu de gens le savent, mais il a débuté sa formation artistique en tant que peintre à la [[Pennsylvania Academy of Fine Arts]], bien avant de se lancer dans le cinéma. 
 
-Un fait étonnant : [[David Lynch]] a été nominé à la Palme d'or au [[Festival de Cannes]] quatre fois, mais il ne l'a remportée qu'en 1990 pour [[Sailor et Lula]].
+Un fait étonnant : [[David Lynch]] a été nominé à la [[Palme d'or]] au [[Festival de Cannes]] quatre fois, mais il ne l'a remportée qu'en 1990 pour [[Sailor et Lula]].

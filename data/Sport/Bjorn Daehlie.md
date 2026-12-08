@@ -37,7 +37,7 @@ Quel sportif détient le record du plus grand nombre de titres de champion du mo
 
 [[Bjorn Daehlie]], né à [[Elverum]] en Norvège le 19 juin 1967, est l'un des skieurs de fond les plus couronnés de l'histoire. 
 
-Au cours de sa carrière, il a remporté 8 médailles d'or olympiques et 4 médailles d'argent, principalement lors des Jeux olympiques d'hiver entre 1992 et 1998, faisant de lui l'un des athlètes les plus titrés des Jeux. 
+Au cours de sa carrière, il a remporté 8 médailles d'or olympiques et 4 médailles d'argent, principalement lors des [[Jeux olympiques d'hiver]] entre 1992 et 1998, faisant de lui l'un des athlètes les plus titrés des Jeux. 
 
 Un fait étonnant à propos de [[Bjorn Daehlie]] est qu'il a également remporté 9 titres de champion du monde en ski de fond, solidifiant encore plus son statut de légende dans ce sport. 
 

@@ -39,7 +39,7 @@ Quelle écrivaine, ayant remporté le [[Prix Goncourt]] en 1966 pour son livre "
 
 [[Edmonde Charles-Roux]] était une femme de lettres française incontournable, née le 17 avril 1920 à [[Neuilly-sur-Seine]] et décédée le 20 janvier 2016 à [[Marseille]]. 
 
-Elle s'illustre particulièrement dans les années 1960 lorsqu'elle remporte le [[Prix Goncourt]] en 1966 avec son roman "Oublier Palerme", une œuvre qui explore la nostalgie et l'identité. 
+Elle s'illustre particulièrement dans les années 1960 lorsqu'elle remporte le [[Prix Goncourt]] en 1966 avec son roman "[[Oublier Palerme]]", une œuvre qui explore la nostalgie et l'identité. 
 
 Un fait surprenant à son sujet est qu'elle a été rédactrice en chef du célèbre magazine de mode [[Vogue Paris]] entre 1954 et 1966, marquant une époque durant laquelle elle a contribué à révolutionner le monde de la mode avec une ouverture artistique nouvelle. 
 

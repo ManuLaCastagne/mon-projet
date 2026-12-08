@@ -35,7 +35,7 @@ Quel patriarche a été soumis à une grande épreuve divine au [[Mont Moriah]] 
 
 ###### Description
 
-[[Isaac]], fils d'[[Abraham]] et de [[Sarah]], est une figure centrale de la religion juive, chrétienne et islamique, né à [[Béeer Shéva]], une ville située dans le désert du Néguev en Israël. 
+[[Isaac]], fils d'[[Abraham]] et de [[Sarah]], est une figure centrale de la religion juive, chrétienne et islamique, né à [[Béeer Shéva]], une ville située dans le désert du [[Néguev]] en Israël. 
 
 Un fait étonnant à propos d'[[Isaac]] est qu'il est le seul des patriarches bibliques à ne jamais avoir quitté la terre de Canaan, ce qui symbolise son rôle unique dans la promesse divine transmise par son père. 
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Chartres.png]]
 ###### Questions
 
-Quelle ville d'Eure-et-Loir voit sa cathédrale gothique inscrite en 1979 au patrimoine mondial de l'UNESCO ?
+Quelle ville d'[[Eure-et-Loir]] voit sa cathédrale gothique inscrite en 1979 au patrimoine mondial de l'UNESCO ?
 
 Quelle ville devient un grand lieu de pèlerinage grâce au Voile de la Vierge, offert en 876 par Charles le Chauve ?
 

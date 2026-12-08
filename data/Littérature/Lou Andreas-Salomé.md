@@ -41,6 +41,6 @@ Qui est l'auteur du livre "[[Ma Vie]]" publié en 1973, qui retrace son parcours
 
 Elle a entretenu des liens étroits avec des figures intellectuelles comme [[Friedrich Nietzsche]], [[Sigmund Freud]], et le poète [[Rainer Maria Rilke]], devenant ainsi une figure centrale des cercles intellectuels de l'époque. 
 
-Fait surprenant, elle est souvent considérée comme la première femme psychanalyste, ayant intégré le cercle de [[Sigmund Freud]] en 1911, bien qu'elle ne soit pas médecin.
+Fait surprenant, elle est souvent considérée comme la [[première femme]] psychanalyste, ayant intégré le cercle de [[Sigmund Freud]] en 1911, bien qu'elle ne soit pas médecin.
 
 Son influence s'est étendue jusqu'à sa mort en 1937 à Göttingen, rajoutant une touche profondément humaine aux débats philosophiques et littéraires de son temps.

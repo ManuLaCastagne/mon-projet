@@ -30,7 +30,7 @@ Quel agent explosif est associé au quartier de la [[Courneuve]] où il a été 
 
 La mélinite est un puissant explosif à base d'acide picrique, développé à la fin du XIXe siècle par le chimiste français [[Eugène Turpin]]. 
 
-Elle a été largement utilisée par l'armée française, notamment pendant la Première Guerre mondiale, pour son efficacité et sa puissance dévastatrice. 
+Elle a été largement utilisée par l'armée française, notamment pendant la [[Première Guerre mondiale]], pour son efficacité et sa puissance dévastatrice. 
 
 Le nom "Mélinite" trouve son origine dans le mot grec "melinos", signifiant "jaune", en référence à la couleur de l'acide picrique. 
 

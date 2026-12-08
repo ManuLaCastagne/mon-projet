@@ -42,7 +42,7 @@ Ce style a joué un rôle majeur dans le développement de la salsa et a gagné 
 
 Un fait étonnant concernant le Son est que l'une de ses chansons emblématiques, "Chan Chan" de [[Compay Segundo]], a été créée en 1987, devenant un classique malgré sa relative nouveauté comparée à d'autres standards du genre. 
 
-Un autre aspect remarquable est que le Buena Vista Social Club, un collectif de musiciens réunis par [[Ry Cooder]] en 1996, a relancé l'intérêt mondial pour le Son, contribuant à le faire connaître à une nouvelle génération.
+Un autre aspect remarquable est que le [[Buena Vista Social Club]], un collectif de musiciens réunis par [[Ry Cooder]] en 1996, a relancé l'intérêt mondial pour le Son, contribuant à le faire connaître à une nouvelle génération.
 
 ###### Archives questions
 

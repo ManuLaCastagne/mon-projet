@@ -40,6 +40,6 @@ Où se trouve l'un des premiers [[chrétiennes mégalithiques]] de [[France]], c
 
 Célèbre pour sa charmante halle en bois du XVe siècle, elle a été classée monument historique par arrêté en 1923. 
 
-Un fait étonnant à propos de [[Milly-la-Forêt]] est que Jean Cocteau, l'illustre poète et cinéaste, a vécu dans le village, et il y est enterré depuis 1963 dans la chapelle Saint-Blaise-des-Simples qu'il avait lui-même décorée. 
+Un fait étonnant à propos de [[Milly-la-Forêt]] est que [[Jean Cocteau]], l'illustre poète et cinéaste, a vécu dans le village, et il y est enterré depuis 1963 dans la chapelle Saint-Blaise-des-Simples qu'il avait lui-même décorée. 
 
 Le village est également entouré par la majestueuse [[Forêt de Fontainebleau]], ce qui en fait un écrin de verdure et un lieu prisé pour les randonnées et les activités de plein air.

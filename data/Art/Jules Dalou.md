@@ -45,7 +45,7 @@ Il est notamment célèbre pour son œuvre monumentale, le « Triomphe de la Ré
 
 Fait étonnant, [[Dalou]] fut exilé en [[Angleterre]] après sa participation à la [[Commune de Paris]] en 1871, ce qui influença fortement sa carrière artistique. 
 
-En 1890, il fut nommé chevalier de la Légion d'honneur, récompensant ainsi son immense contribution à la sculpture française.
+En 1890, il fut nommé [[Chevalier de la Légion d'honneur|chevalier de la Légion d'honneur]], récompensant ainsi son immense contribution à la sculpture française.
 
 ###### Archives questions
 

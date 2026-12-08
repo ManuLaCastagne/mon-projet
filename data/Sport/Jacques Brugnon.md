@@ -27,7 +27,7 @@ culture_g_justification: "Membre des Quatre Mousquetaires, Brugnon est historiqu
 
 ###### Questions
 
-Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux Jeux olympiques de [[Paris]] en [[1924]] ?
+Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ?
 
 Quel joueur français de tennis a remporté le [[tournoi de Wimbledon]] en double masculin quatre fois entre [[1926]] et [[1932]] ?
 

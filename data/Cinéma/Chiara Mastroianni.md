@@ -31,7 +31,7 @@ revue_claude: 2026-12-03
 
 Quelle actrice a obtenu sa première nomination aux César en 1994 pour « Ma saison préférée » d'André Téchiné ?
 
-Quelle comédienne a travaillé à plusieurs reprises avec le réalisateur Christophe Honoré notamment dans "[[Les Bien-Aimés]]" film musical sorti en 2011 ?
+Quelle comédienne a travaillé à plusieurs reprises avec le réalisateur [[Christophe Honoré]] notamment dans "[[Les Bien-Aimés]]" film musical sorti en 2011 ?
 ###### Description
 
 [[Chiara Mastroianni]], actrice franco-italienne née en 1972, est la fille des célèbres acteurs [[Catherine Deneuve]] et [[Marcello Mastroianni]]. 
@@ -40,7 +40,7 @@ Elle a fait ses débuts à l'écran en 1993 dans le film [["Ma saison préféré
 
 En 2012, elle a remporté le Prix d'interprétation féminine Un certain regard pour son rôle dans le film "[[Les Bien-Aimés]]" de [[Christophe Honoré]], où elle joue aux côtés de [[Ludivine Sagnier]] et de [[Miloš Forman]].
 
-En 2019, sa prestation dans "Chambre 212" lui a valu le [[Prix d'interprétation féminine]] dans la section Un Certain Regard au Festival de Cannes, soulignant son talent et sa versatilité artistique.
+En 2019, sa prestation dans "Chambre 212" lui a valu le [[Prix d'interprétation féminine]] dans la section Un Certain Regard au [[Festival de Cannes]], soulignant son talent et sa versatilité artistique.
 
 ###### Archives questions
 

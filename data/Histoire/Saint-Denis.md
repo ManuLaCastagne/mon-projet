@@ -29,7 +29,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle ville a été le lieu d'inhumation traditionnel des rois de France depuis que [[Dagobert I]] y a été enterré en [[639]] ?
+Quelle ville a été le lieu d'inhumation traditionnel des [[Rois de France|rois de France]] depuis que [[Dagobert I]] y a été enterré en [[639]] ?
 
 Quel lieu a été associé à la première église gothique, construite sous la direction de [[l'abbé Suger]] au XIIe siècle, en [[1144]] précisément ?
 

@@ -31,7 +31,7 @@ Quelle poétesse franco-roumaine, née en 1876, est devenue la [[première femme
 
 Quel membre influent de la société littéraire parisienne du début du [[XXe siècle]] a été l'un des premiers auteurs publiés par [[Gallimard]] en 1909 ?
 
-Quel auteur de talent, connu pour ses liens avec [[Marcel Proust]] et [[André Gide]], a été la première femme à avoir son siège à l'[[Académie royale de langue et de littérature françaises de Belgique]] en 1921 ?
+Quel auteur de talent, connu pour ses liens avec [[Marcel Proust]] et [[André Gide]], a été la [[première femme]] à avoir son siège à l'[[Académie royale de langue et de littérature françaises de Belgique]] en 1921 ?
 
 ###### Description
 
@@ -39,6 +39,6 @@ Quel auteur de talent, connu pour ses liens avec [[Marcel Proust]] et [[André G
 
 Elle est surtout connue pour son recueil de poèmes "Le Cœur innombrable" publié en 1901, qui a immédiatement fasciné le milieu littéraire français de l'époque. 
 
-Fait étonnant, elle a été la première femme à devenir commandeur de la Légion d'honneur en 1931, une reconnaissance rare pour une femme de lettres à cette époque. 
+Fait étonnant, elle a été la [[première femme]] à devenir commandeur de la [[Légion d'honneur]] en 1931, une reconnaissance rare pour une femme de lettres à cette époque. 
 
 Anna de Noailles a entretenu des amitiés avec des personnalités illustres telles que [[Marcel Proust]] et [[Jean Cocteau]], et a été une figure centrale des cercles littéraires et artistiques parisiens du début du XXe siècle.

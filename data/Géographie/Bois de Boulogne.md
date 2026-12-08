@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Bois de Boulogne.png]]
 ###### Questions
 
-Quel bois, cédé en 1852 par Napoléon III à la ville de Paris, est deux fois et demie plus grand que Central Park ?
+Quel bois, cédé en 1852 par [[Napoléon III]] à la ville de Paris, est deux fois et demie plus grand que Central Park ?
 
 Quel bois parisien abrite le jardin des serres d'Auteuil et l'hippodrome de Longchamp ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel personnage de fiction, créé par Blake Edwards et Maurice Richlin en 1963, est surtout interprété par [[Peter Sellers]] ?
+Quel personnage de fiction, créé par [[Blake Edwards]] et Maurice Richlin en 1963, est surtout interprété par [[Peter Sellers]] ?
 
 ###### Description
 

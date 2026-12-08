@@ -31,4 +31,4 @@ Quel animateur de télévision français est devenu le visage emblématique de l
 Quel agent immobilier est également devenu acteur de théâtre et a joué dans la pièce [[A gauche en sortant de l'ascenseur]] en 2014 ?
 ###### Description
 
-[[Stéphane Plaza]] est un animateur et agent immobilier français, né en 1970 à [[Suresnes]], qui s'est fait connaître grâce à l'émission "Recherche appartement ou maison" diffusée depuis 2006 sur [[M6]].
+[[Stéphane Plaza]] est un animateur et agent immobilier français, né en 1970 à [[Suresnes]], qui s'est fait connaître grâce à l'émission "[[Recherche appartement ou maison]]" diffusée depuis 2006 sur [[M6]].

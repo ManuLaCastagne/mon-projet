@@ -37,7 +37,7 @@ Quel écrivain, marié à [[Zelda Sayre]], s'est installé sur la [[Riviera fran
 
 ###### Description
 
-[[Francis Scott Fitzgerald]], souvent associé à l'ère du jazz et à la "génération perdue", est né en 1896 à Saint Paul, Minnesota. 
+[[Francis Scott Fitzgerald]], souvent associé à l'ère du jazz et à la "génération perdue", est né en 1896 à Saint Paul, [[Minnesota]]. 
 
 Il est surtout célèbre pour son roman emblématique, [[The Great Gatsby]], publié en 1925, qui explore les excès et le désenchantement de l'Amérique des années folles. 
 

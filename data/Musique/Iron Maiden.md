@@ -28,7 +28,7 @@ culture_g_justification: "Groupe emblématique du heavy metal, exploitable par s
 
 ###### Questions
 
-Quel groupe de hard britannique dont le chanteur est Bruce Dickinson porte un nom faisant référence à un instrument de torture médiéval ?
+Quel groupe de hard britannique dont le chanteur est [[Bruce Dickinson]] porte un nom faisant référence à un instrument de torture médiéval ?
 
 Quel groupe britannique de [[heavy metal]], formé à [[Londres]] en 1975, est connu pour sa mascotte emblématique [[Eddie]] ?
 

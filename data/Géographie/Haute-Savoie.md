@@ -43,7 +43,7 @@ Quel département abrite la [[route des Grandes Alpes]], une célèbre route tou
 
 La [[Haute-Savoie]], département situé dans la région Auvergne-Rhône-Alpes, est renommée pour ses paysages montagneux époustouflants, abritant des portions du massif du [[Mont-Blanc]], le sommet culminant de l'Europe occidentale à 4 808 mètres.
 
-En 1924, la ville de [[Chamonix]] a accueilli les premiers Jeux olympiques d'hiver, faisant d'elle une destination internationale prisée pour les sports d'hiver et une ville chargée d'histoire sportive.
+En 1924, la ville de [[Chamonix]] a accueilli les premiers [[Jeux olympiques d'hiver]], faisant d'elle une destination internationale prisée pour les sports d'hiver et une ville chargée d'histoire sportive.
 
 [[Annecy]], souvent surnommée la "Venise des Alpes" grâce à ses canaux pittoresques et son lac cristallin, est également le siège d'organisations telles que le Bureau International des Poids et Mesures, un fait peu connu de sa contribution scientifique au niveau mondial.
 

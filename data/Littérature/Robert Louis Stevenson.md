@@ -39,7 +39,7 @@ Qui a écrit le célèbre recueil de poèmes "[[A Child's Garden of Verses]]" en
 
 ###### Description
 
-[[Robert Louis Stevenson]] est un écrivain écossais né en 1850 à Édimbourg, surtout connu pour ses romans d'aventures tels que "[[L'Île au trésor]]" et "[[L'Étrange cas du Dr Jekyll et de Mr Hyde]]". 
+[[Robert Louis Stevenson]] est un écrivain écossais né en 1850 à [[Édimbourg]], surtout connu pour ses romans d'aventures tels que "[[L'Île au trésor]]" et "[[L'Étrange cas du Dr Jekyll et de Mr Hyde]]". 
 
 Ce qui est peu connu, c'est que Stevenson a écrit une bonne partie de ses œuvres tout en voyageant, puisqu'il a passé plus d'une trentaine d'années de sa vie à explorer le monde, notamment les [[îles du Pacifique]], où il s'est installé en 1888. 
 

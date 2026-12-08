@@ -27,7 +27,7 @@ culture_g_justification: "Succès mondial et oscarisé, ce film fournit de nombr
 
 ###### Questions
 
-Se déroulant en Germanie à la fin du règne de l'empereur Marc-Aurèle au IIe siècle de notre ère. Réalisé par Ridley Scott, avec Russell Crowe dans le rôle de Maximus, le fameux gladiateur, je suis…
+Se déroulant en Germanie à la fin du règne de l'empereur Marc-Aurèle au IIe siècle de notre ère. Réalisé par [[Ridley Scott]], avec [[Russell Crowe]] dans le rôle de Maximus, le fameux gladiateur, je suis…
 
 Dans quel film de [[Ridley Scott]], sorti en 2000, [[Russell Crowe]] incarne-t-il le personnage du général romain [[Maximus Decimus Meridius]] ?
 

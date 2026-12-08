@@ -34,7 +34,7 @@ Quelle cité ionienne, fondée au Xe siècle av. J.-C. par des colons grecs, est
 
 [[Éphèse]] était une ancienne cité grecque située sur la côte de l'actuelle [[Turquie]], célèbre pour abriter l'une des Sept Merveilles du monde antique : le [[Temple d'Artémis]], construit en 550 av. J.-C. 
 
-En tant que centre religieux et commercial, elle était un point de convergence pour de nombreux cultes, et c'est ici, selon les Actes du Nouveau Testament, que l'apôtre [[Paul]] aurait prêché dans les années 50.
+En tant que centre religieux et commercial, elle était un point de convergence pour de nombreux cultes, et c'est ici, selon les Actes du [[Nouveau Testament]], que l'apôtre [[Paul]] aurait prêché dans les années 50.
 
 Un fait étonnant est que la bibliothèque de [[Celsus]], édifiée en 110 apr. J.-C., abritait plus de 12 000 rouleaux, faisant d'elle l'une des plus grandes bibliothèques de l'Antiquité après celles d'[[Alexandrie]] et de [[Pergame]]. 
 

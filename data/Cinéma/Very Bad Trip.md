@@ -33,7 +33,7 @@ Quel film de [[Todd Phillips]], sorti en 2009, est devenu un phénomène mondial
 
 Dans quel film de 2009 [[Mike Tyson]] joue-t-il son propre rôle ?
 
-Quel long-métrage a remporté le [[Golden Globe]] du meilleur film musical ou comédie en 2010, mettant en scène trois amis se réveillant sans souvenirs après une nuit à Las Vegas ?
+Quel long-métrage a remporté le [[Golden Globe]] du meilleur film musical ou comédie en 2010, mettant en scène trois amis se réveillant sans souvenirs après une nuit à [[Las Vegas]] ?
 
 Dans quelle comédie cinématographique démarrant avec un enterrement de vie de garçon apprend-on que [[Bradley Cooper]], [[Ed Helms]] et [[Zach Galifianakis]] sont en quête de retrouver leur ami disparu ?
 

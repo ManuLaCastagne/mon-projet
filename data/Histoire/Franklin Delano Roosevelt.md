@@ -27,7 +27,7 @@ culture_g_justification: "Président américain fondamental, lié au New Deal, �
 
 Qui a inspiré le nom du "[[Teddy Bear]]" ?
 
-Quel président des États-Unis a signé le [[New Deal]] durant la [[Grande Dépression]] en [[1933]] ?
+Quel [[Président des États-Unis|président des États-Unis]] a signé le [[New Deal]] durant la [[Grande Dépression]] en [[1933]] ?
 
 Quel homme politique américain est élu Président des Etats-Unis en 1933?
 

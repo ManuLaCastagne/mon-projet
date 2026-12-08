@@ -36,7 +36,7 @@ Quel artiste américain a influencé des générations de musiciens avec son sty
 
 [[Chuck Berry]], né à [[Saint-Louis]] en 1926, est largement reconnu comme l'un des pionniers du rock 'n' roll. 
 
-Son style unique mélant rythme et blues a non seulement influencé des générations de musiciens, mais l'iconique riff d'introduction de "Johnny B. Goode" a marqué l'histoire du genre musical. 
+Son style unique mélant rythme et blues a non seulement influencé des générations de musiciens, mais l'iconique riff d'introduction de "[[Johnny B. Goode]]" a marqué l'histoire du genre musical. 
 
 Un fait étonnant : avant de devenir une légende de la musique, il a passé trois ans en prison dès l'âge de 18 ans pour vol à main armée, une période qui l'a toutefois motivé à approfondir sa passion pour la guitare et l'écriture. 
 

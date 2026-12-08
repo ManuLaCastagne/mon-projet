@@ -39,6 +39,6 @@ Qui a reçu le [[Prix Jean Borotra]] en [[1996]] pour son esprit sportif et son 
 
 Il a remporté le titre de champion junior de [[Roland-Garros]] en 1985, ce qui a marqué le début prometteur de sa carrière sur le circuit professionnel. 
 
-Fait moins connu, [[Arnaud Boetsch]] est aussi célèbre pour sa victoire décisive en finale de la Coupe Davis en 1996, où il a sauvé trois balles de match contre l'équipe suédoise, scellant ainsi le troisième sacre de la [[France]] dans cette compétition prestigieuse. 
+Fait moins connu, [[Arnaud Boetsch]] est aussi célèbre pour sa victoire décisive en finale de la [[Coupe Davis]] en 1996, où il a sauvé trois balles de match contre l'équipe suédoise, scellant ainsi le troisième sacre de la [[France]] dans cette compétition prestigieuse. 
 
 Après sa retraite sportive en 1999, il est devenu directeur de la communication pour [[Rolex]], illustrant sa transition réussie du sport à une carrière dans le domaine du luxe.

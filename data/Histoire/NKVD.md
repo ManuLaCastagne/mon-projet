@@ -39,6 +39,6 @@ Le [[NKVD]], ou « Commissariat du Peuple aux Affaires Intérieures », était l
 
 Sous la direction de [[Lavrenti Beria]], elle jouait un rôle crucial dans la mise en œuvre des purges staliniennes, notamment lors de la Grande Terreur de 1936-1938, causant la disparition de centaines de milliers de personnes. 
 
-Un fait peu connu est que le [[NKVD]] ne se contentait pas de réprimer, mais était aussi responsable de l'entraînement et de la coordination des partisans soviétiques antisoviétiques pendant la Seconde Guerre mondiale, ayant une influence stratégique massive derrière les lignes ennemies. 
+Un fait peu connu est que le [[NKVD]] ne se contentait pas de réprimer, mais était aussi responsable de l'entraînement et de la coordination des partisans soviétiques antisoviétiques pendant la [[Seconde Guerre mondiale]], ayant une influence stratégique massive derrière les lignes ennemies. 
 
 En 1940, l'agence a également été impliquée dans l’exécution de milliers de membres de l’élite militaire et intellectuelle polonaise lors du massacre de Katyn, des événements qui ne seront officiellement reconnus par la Russie qu'en 1990.

@@ -41,4 +41,4 @@ Il remporte le titre de champion du monde en 1965 après avoir décroché quatre
 
 Fait peu connu, il est également médecin et a prêté serment en tant que ministre de la Jeunesse et des Sports sous le gouvernement de [[Laurent Fabius]] de 1984 à 1986. 
 
-En tant que dernier porteur de la flamme olympique, [[Alain Calmat]] a illuminé la vasque lors des Jeux olympiques d'hiver de 1968 à [[Grenoble]], devenant ainsi une icône de l'événement.
+En tant que dernier porteur de la flamme olympique, [[Alain Calmat]] a illuminé la vasque lors des [[Jeux olympiques d'hiver]] de 1968 à [[Grenoble]], devenant ainsi une icône de l'événement.

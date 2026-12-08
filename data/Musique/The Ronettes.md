@@ -37,6 +37,6 @@ Quel groupe, originaire de [[New York]], a influencé des générations de music
 
 Le groupe se composait principalement de [[Veronica Bennett]], également connue sous le nom de [[Ronnie Spector]], sa sœur [[Estelle Bennett]] et leur cousine [[Nedra Talley]]. 
 
-Fait étonnant, les [[Ronettes]], sous la direction du célèbre producteur [[Phil Spector]], ont enregistré le hit mondial "Be My Baby" en 1963, qui est souvent considéré comme une des plus grandes chansons de l'histoire du rock et a marqué l'apogée de la technique de production "Wall of Sound". 
+Fait étonnant, les [[Ronettes]], sous la direction du célèbre producteur [[Phil Spector]], ont enregistré le hit mondial "[[Be my Baby|Be My Baby]]" en 1963, qui est souvent considéré comme une des plus grandes chansons de l'histoire du rock et a marqué l'apogée de la technique de production "Wall of Sound". 
 
 En 2007, les [[Ronettes]] ont été intronisées au [[Rock and Roll Hall of Fame]], honorant leur influence durable dans l'industrie musicale.

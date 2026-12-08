@@ -29,16 +29,16 @@ culture_g_justification: "Prix Nobel et figure majeure de la littérature afro-a
 
 ###### Questions
 
-L'autrice afro-américaine qui a remporté le [[Prix Nobel de littérature]] en 1993, devient ainsi la première femme afro-américaine à recevoir cette distinction.
+L'autrice afro-américaine qui a remporté le [[Prix Nobel de littérature]] en 1993, devient ainsi la [[première femme]] afro-américaine à recevoir cette distinction.
 
 Quelle célèbre autrice a publié son premier roman, "[[The Bluest Eye]]", en 1970, et a ensuite reçu le [[Prix Pulitzer]] pour son roman "[[Beloved]]" ?
 
-Qui fut nommée sur la chaire [[Robert F. Goheen]] d'humanités à l'[[Université de Princeton]] en 1989, devenant la première femme afro-américaine à détenir ce poste ?
+Qui fut nommée sur la chaire [[Robert F. Goheen]] d'humanités à l'[[Université de Princeton]] en 1989, devenant la [[première femme]] afro-américaine à détenir ce poste ?
 
 ###### Description
 
 [[Toni Morrison]] était une écrivaine américaine renommée, née en 1931, qui a laissé une empreinte indélébile sur le monde de la littérature avec des œuvres poignantes telles que "[[Beloved]]" et "[[Song of Solomon]]".  
-Elle a été la première femme afro-américaine à recevoir le Prix [[Nobel]] de littérature en 1993, une reconnaissance prestigieuse qui a confirmé son influence littéraire mondiale.  
+Elle a été la [[première femme]] afro-américaine à recevoir le Prix [[Nobel]] de littérature en 1993, une reconnaissance prestigieuse qui a confirmé son influence littéraire mondiale.  
 
 Un fait étonnant à propos de [[Toni Morrison]] est qu'elle a décidé d'utiliser un pseudonyme pour ses écrits, son nom de naissance étant [[Chloe Ardelia Wofford]], et "Toni" vient d'un diminutif de son nom de baptême, "Anthony".  
 

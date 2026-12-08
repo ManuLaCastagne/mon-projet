@@ -28,7 +28,7 @@ culture_g_justification: "Film récent récompensé aux César, susceptible d'ap
 
 En 2021, quel film réalisé par [[Albert Dupontel]] a remporté le [[César]] du meilleur film et a valu à [[Virginie Efira]] une nomination pour le [[César]] de la meilleure actrice ?
 
-Dans quel long métrage Virginie Efira incarne-t-elle une femme gravement malade qui part à la recherche de l’enfant qu’elle a été contrainte d’abandonner à sa naissance, aidée par un informaticien joué par Albert Dupontel ?
+Dans quel long métrage [[Virginie Efira]] incarne-t-elle une femme gravement malade qui part à la recherche de l’enfant qu’elle a été contrainte d’abandonner à sa naissance, aidée par un informaticien joué par [[Albert Dupontel]] ?
 
 ###### Description
 

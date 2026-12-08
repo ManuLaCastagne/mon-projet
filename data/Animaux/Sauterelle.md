@@ -22,7 +22,7 @@ culture_g_justification: "Insecte familier associé aux bonds, aux chants et aux
 
 ###### Questions
 
-Quel animal peut produire un son en frottant ses ailes postérieures ou ses pattes, et a été étudié pour cette capacité par Charles Darwin dans les [[Années 1830]] ?
+Quel animal peut produire un son en frottant ses ailes postérieures ou ses pattes, et a été étudié pour cette capacité par [[Charles Darwin]] dans les [[Années 1830]] ?
 
 Dans le film d'animation [[Le Criquet]], sorti en [[1986]], quel est l'animal-protagoniste qui cherche un nouvel endroit pour vivre ?
 

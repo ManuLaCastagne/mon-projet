@@ -37,7 +37,7 @@ Quelle émission, sujette à plusieurs interruptions et reprises, permet de suiv
 
 Ce programme est un élément clé de la démocratie parlementaire française, ayant lieu chaque année parlementaire, généralement le mardi et le mercredi, et donne lieu à des échanges souvent vifs et passionnés. 
 
-Un fait étonnant est que c'est l'une des rares émissions télévisées à se dérouler intégralement dans l'enceinte de l'Assemblée nationale, offrant ainsi aux téléspectateurs un accès direct aux débats au cœur de la politique française.
+Un fait étonnant est que c'est l'une des rares émissions télévisées à se dérouler intégralement dans l'enceinte de l'[[Assemblée Nationale|Assemblée nationale]], offrant ainsi aux téléspectateurs un accès direct aux débats au cœur de la politique française.
 
 À noter que le format actuel de "Questions au gouvernement" a été instauré en [[1995]], et cette émission est complétée par une diffusion en direct sur d'autres chaînes, comme [[LCP]] et [[France Info]].
 

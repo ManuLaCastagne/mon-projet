@@ -29,7 +29,7 @@ culture_g_justification: "Film contemporain très identifiable par Nicolas Windi
 
 ###### Questions
 
-Quel film réalisé par [[Nicolas Winding Refn]] a remporté le prix de la mise en scène au Festival de Cannes en 2011 ? <!-- score: 4 -->
+Quel film réalisé par [[Nicolas Winding Refn]] a remporté le prix de la mise en scène au [[Festival de Cannes]] en 2011 ? <!-- score: 4 -->
 
 Dans quel film la bande originale a-t-elle été composée par [[Cliff Martinez]], renforçant son ambiance synthwave dès sa sortie en 2011 ?
 

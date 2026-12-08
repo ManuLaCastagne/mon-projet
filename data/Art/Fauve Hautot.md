@@ -42,6 +42,6 @@ Qui a joué le rôle d'une professeur de danse dans la comédie musicale [[Satur
 
 Elle est surtout connue pour sa participation à l'émission de télévision [[Danse avec les stars]] sur [[TF1]], où elle a marqué les téléspectateurs par son talent et sa chevelure rousse flamboyante depuis 2011. 
 
-En 2012, elle réalise un record en devenant la première femme à remporter le concours de Danse avec les stars en France en tant que partenaire avec le chanteur [[Emmanuel Moire]]. 
+En 2012, elle réalise un record en devenant la [[première femme]] à remporter le concours de Danse avec les stars en France en tant que partenaire avec le chanteur [[Emmanuel Moire]]. 
 
 En dehors de la danse, [[Fauve Hautot]] a également diversifié ses activités en participant à des projets artistiques variés, notamment au cinéma dans le film "Les Nouvelles Aventures de Cendrillon".

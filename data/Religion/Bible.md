@@ -38,7 +38,7 @@ Quel ouvrage, achevé vers l'an 100 apr. J.-C., inclut le récit de [[Moses]] me
 
 La [[Bible]] est un ensemble de textes sacrés des religions juive et chrétienne, majoritairement écrits entre le XIIIᵉ siècle av. J.-C. et le IIᵉ siècle ap. J.-C. 
 
-La ville de [[Babylone]], qui est aujourd'hui une partie de l'Irak moderne, apparaît de manière significative dans le récit biblique, notamment dans l'Ancien Testament.
+La ville de [[Babylone]], qui est aujourd'hui une partie de l'Irak moderne, apparaît de manière significative dans le récit biblique, notamment dans l'[[Ancien Testament]].
 
 Un fait étonnant est que la [[Bible]] est le livre le plus traduit au monde, ayant été traduit dans plus de 3 000 langues et dialectes, selon les statistiques récentes.
 

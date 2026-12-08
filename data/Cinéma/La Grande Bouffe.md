@@ -38,7 +38,7 @@ Quel film remporte le prix FIPRESCI au [[Festival de Cannes]] 1973, ex æquo ave
 
 ###### Description
 
-Le film "La Grande Bouffe", réalisé par [[Marco Ferreri]] en 1973, est une œuvre culte du cinéma italien qui explore la [[surconsommation]] et la décadence. Ce film réunit des acteurs iconiques tels que [[Marcello Mastroianni]], [[Michel Piccoli]], [[Ugo Tognazzi]], et [[Philippe Noiret]], qui incarnent quatre amis décidant de se retirer dans une villa pour manger jusqu'à en mourir. Présenté en avant-première au Festival de Cannes la même année, le film a suscité des réactions mitigées mais est devenu un symbole de provocation et de controverse. 
+Le film "La Grande Bouffe", réalisé par [[Marco Ferreri]] en 1973, est une œuvre culte du cinéma italien qui explore la [[surconsommation]] et la décadence. Ce film réunit des acteurs iconiques tels que [[Marcello Mastroianni]], [[Michel Piccoli]], [[Ugo Tognazzi]], et [[Philippe Noiret]], qui incarnent quatre amis décidant de se retirer dans une villa pour manger jusqu'à en mourir. Présenté en avant-première au [[Festival de Cannes]] la même année, le film a suscité des réactions mitigées mais est devenu un symbole de provocation et de controverse. 
 
 La musique du film a été composée par [[Philippe Sarde]], ajoutant une dimension supplémentaire à l'immersion dans cet univers outrancier.
 

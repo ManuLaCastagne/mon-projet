@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 Quel acteur français partage avec [[Anouk Aimée]] l'affiche d'« Un homme et une femme » de [[Claude Lelouch]], en 1966 ?
 
-Quel acteur a reçu en 2013 le [[César du meilleur acteur]] pour « Amour » de Michael Haneke ?
+Quel acteur a reçu en 2013 le [[César du meilleur acteur]] pour « Amour » de [[Michael Haneke]] ?
 
 Quel acteur partage l'affiche avec [[Brigitte Bardot]] dans « Et Dieu… créa la femme » de [[Roger Vadim]], en 1956 ?
 

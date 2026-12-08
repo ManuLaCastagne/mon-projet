@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Au moment de l'opération [[Overlord]], en 1944, quel général américain surnommé « Ike » commande en chef les forces alliées ?
 
-Quel président des États-Unis, en fonction de 1953 à 1961, a lancé en 1956 la construction du réseau d'autoroutes inter-États ?
+Quel [[Président des États-Unis|président des États-Unis]], en fonction de 1953 à 1961, a lancé en 1956 la construction du réseau d'autoroutes inter-États ?
 
 Quel président américain a proclamé en 1957 une doctrine promettant une aide aux pays du [[Moyen-Orient]] menacés par le communisme ?
 

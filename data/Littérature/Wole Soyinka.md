@@ -39,7 +39,7 @@ En 1967, quel dramaturge et poète fut emprisonné pendant 27 mois par le gouver
 
 [[Wole Soyinka]] est un écrivain et dramaturge nigérian né le 13 juillet 1934. 
 
-En 1986, il devient le premier Africain à recevoir le [[Prix Nobel de littérature]], marquant un tournant historique pour la reconnaissance de la littérature africaine sur la scène mondiale. 
+En 1986, il devient le [[premier Africain]] à recevoir le [[Prix Nobel de littérature]], marquant un tournant historique pour la reconnaissance de la littérature africaine sur la scène mondiale. 
 
 Fait surprenant, peu de gens savent qu'avant sa carrière littéraire, [[Wole Soyinka]] a été emprisonné en 1967 pendant 27 mois lors de la [[guerre du Biafra]]  pour avoir tenté de négocier un cessez-le-feu, démontrant son engagement envers la paix et la justice. 
 

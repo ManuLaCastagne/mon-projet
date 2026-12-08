@@ -29,13 +29,13 @@ culture_g_justification: "Classique de Cimino et du cinéma sur le Viêt Nam, fr
 
 Quel film de [[Michael Cimino]], réalisé en 1978, met en scène la guerre du [[Viêt Nam]] et explore les effets psychologiques de celle-ci sur trois ouvriers sidérurgistes américains ? 
 
-Dans quel film primé aux [[Oscars]] en 1979 Robert De Niro, [[Christopher Walken]], et [[Meryl Streep]] jouent les rôles principaux dans une histoire complexe qui manipule le thème de la roulette russe ? 
+Dans quel film primé aux [[Oscars]] en 1979 [[Robert De Niro]], [[Christopher Walken]], et [[Meryl Streep]] jouent les rôles principaux dans une histoire complexe qui manipule le thème de la roulette russe ? 
 
 Quel long métrage a remporté cinq [[Oscars]], dont celui du meilleur film, lors de la 51ème cérémonie en 1979, et présente une analyse poignante des répercussions de la guerre sur les soldats américains ?
 
 ###### Description
 
-[[Voyage au bout de l'enfer]], aussi connu sous son titre original [[The Deer Hunter]], est un film américain réalisé par [[Michael Cimino]] et sorti en 1978. Le film explore les effets de la guerre du Vietnam à travers les vies de trois amis originaires d'une petite ville de Pennsylvanie, incarnés par [[Robert De Niro]], [[Christopher Walken]] et [[John Savage]].
+[[Voyage au bout de l'enfer]], aussi connu sous son titre original [[The Deer Hunter]], est un film américain réalisé par [[Michael Cimino]] et sorti en 1978. Le film explore les effets de la guerre du Vietnam à travers les vies de trois amis originaires d'une petite ville de [[Pennsylvanie]], incarnés par [[Robert De Niro]], [[Christopher Walken]] et [[John Savage]].
 
 Un fait étonnant est que [[Christopher Walken]] a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son interprétation de [[Nick]], un ancien combattant tourmenté, marquant ainsi sa première victoire aux [[Oscars]] en 1979. 
 

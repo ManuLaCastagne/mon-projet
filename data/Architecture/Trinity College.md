@@ -29,7 +29,7 @@ culture_g_justification: "Université historique associée à Dublin, au Livre d
 
 ###### Questions
 
-Quel célèbre établissement universitaire de Dublin, fondé en [[1592]], possède une bibliothèque célèbre conçue par [[Thomas Burgh]] datant du début du [[XVIIIe siècle]] ?
+Quel célèbre établissement universitaire de [[Dublin]], fondé en [[1592]], possède une bibliothèque célèbre conçue par [[Thomas Burgh]] datant du début du [[XVIIIe siècle]] ?
 
 Quel monument architectural d'[[Irlande]], hébergeant le [[Livre de Kells]] depuis [[1661]], attire des milliers de visiteurs chaque année à la recherche de ses trésors littéraires ?
 

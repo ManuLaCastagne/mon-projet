@@ -34,6 +34,6 @@ L'[[Entente cordiale]] est un accord diplomatique conclu en [[1904]] entre le [[
 
 Un fait étonnant et peu connu est que cet accord a été signé par le chercheur et diplomate britannique sir [[Arthur Nicolson]], qui a joué un rôle clé en consolant les relations entre les deux pays, avant qu'il ne devienne le chef du Foreign Office. 
 
-Cet accord marque un tournant décisif dans l'histoire, car il permet à la France et au [[Royaume-Uni]] d'accroître leur coopération militaire, aboutissant finalement à leur alliance durant la Première Guerre mondiale. 
+Cet accord marque un tournant décisif dans l'histoire, car il permet à la France et au [[Royaume-Uni]] d'accroître leur coopération militaire, aboutissant finalement à leur alliance durant la [[Première Guerre mondiale]]. 
 
 L'[[Entente cordiale]] a non seulement redéfini les relations franco-britanniques, mais elle a également influencé le cours de l'histoire européenne, servant de fondement à la [[Triple-Entente]] avec la [[Russie]] en [[1907]].

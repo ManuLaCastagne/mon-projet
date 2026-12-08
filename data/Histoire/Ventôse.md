@@ -35,7 +35,7 @@ Quel mois du [[Calendrier républicain français]] a été nommé d'après un ph
 
 ###### Description
 
-[[Ventôse]] est le sixième mois du calendrier républicain français, mis en place à la suite de la Révolution française, et il s'étend approximativement du 19 février au 20 mars. 
+[[Ventôse]] est le sixième [[Mois du calendrier républicain|mois du calendrier républicain]] français, mis en place à la suite de la Révolution française, et il s'étend approximativement du 19 février au 20 mars. 
 
 Ce mois tire son nom du mot latin "ventosus", qui signifie "venteux", reflétant les conditions climatiques typiques en France à cette période de l'année.
 

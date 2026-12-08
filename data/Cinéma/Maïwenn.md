@@ -27,9 +27,9 @@ culture_g_justification: "Actrice et réalisatrice française régulièrement qu
 
 ###### Questions
 
-Qui a joué le rôle-titre du film "La Gamine" face à Johnny Hallyday ?
+Qui a joué le rôle-titre du film "La Gamine" face à [[Johnny Hallyday]] ?
 
-Qui incarne une cantatrice dans "Le Cinquième Elément" de Luc Besson qui a mis fin à son mariage après cinq ans de vie commune ? 
+Qui incarne une cantatrice dans "Le Cinquième Elément" de [[Luc Besson]] qui a mis fin à son mariage après cinq ans de vie commune ? 
 
 Quel est le nom de la personnalité ayant été en couple avec le chanteur [[Mathieu Chedid]] au début des années 2000 et ayant abordé la complexité des relations amoureuses dans son film « [[Mon Roi]] », sorti en 2015 ?
 
@@ -39,13 +39,13 @@ En 2020, quelle comédienne réalise "[[ADN (film)]]", quelques années après a
 
 Qui a fait ses débuts d'actrice dès l'âge de 10 ans dans le film "[[L'Été meurtrier]]" (1983), aux côtés de [[Isabelle Adjani]] et [[Alain Souchon]] ?
 
-Avec quel actrice Luc Besson, qui a joué pour lui dans [[Le Cinquième Élément]], a-t-elle été mariée entre 1992 et 1997 date de sortie du film ? <!-- score: 4 -->
+Avec quel actrice [[Luc Besson]], qui a joué pour lui dans [[Le Cinquième Élément]], a-t-elle été mariée entre 1992 et 1997 date de sortie du film ? <!-- score: 4 -->
 
 ###### Description
 
 [[Maïwenn]], de son nom complet [[Maïwenn Le Besco]], est une réalisatrice, scénariste et actrice française née le 17 avril 1976 à [[Les Lilas]], en [[Seine-Saint-Denis]].  
 
-Elle a reçu le prestigieux César du meilleur réalisateur en 2012 pour son film "[[Polisse]]", qui a également remporté le [[Prix du Jury]] au Festival de Cannes la même année.   
+Elle a reçu le prestigieux César du meilleur réalisateur en 2012 pour son film "[[Polisse]]", qui a également remporté le [[Prix du Jury]] au [[Festival de Cannes]] la même année.   
 
 En 2015, son long métrage "[[Mon Roi]]", mettant en vedette [[Vincent Cassel]] et [[Emmanuelle Bercot]], a valu à la dernière le [[Prix d'interprétation féminine]] à Cannes.
 

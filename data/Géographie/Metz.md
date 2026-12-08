@@ -46,4 +46,4 @@ La ville est traversée par la [[Moselle]] et offre une richesse architecturale 
 
 Un fait peu connu est que Metz détient le record du nombre de jours totaux de marché avec son marché couvert, datant de 1831, qui figure parmi les plus anciens encore en activité en France. 
 
-En 1940, pendant la Seconde Guerre mondiale, Metz fut annexée par l'Allemagne nazie avant d'être libérée par les Alliés en 1944.
+En 1940, pendant la [[Seconde Guerre mondiale]], Metz fut annexée par l'Allemagne nazie avant d'être libérée par les Alliés en 1944.

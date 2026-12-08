@@ -35,7 +35,7 @@ Quel est le nom de scène de [[Louise Weber]], la célèbre danseuse du [[Moulin
 
 Quelle danseuse de cancan a quitté le Moulin-Rouge en 1895 pour monter une baraque foraine décorée par Toulouse-Lautrec ?
 
-Quelle danseuse figure sur la première affiche de [[Henri de Toulouse-Lautrec]], réalisée en 1891 pour un cabaret de Montmartre ?
+Quelle danseuse figure sur la première affiche de [[Henri de Toulouse-Lautrec]], réalisée en 1891 pour un cabaret de [[Montmartre]] ?
 
 ###### Description
 

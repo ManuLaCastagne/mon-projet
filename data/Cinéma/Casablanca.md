@@ -40,7 +40,7 @@ Dans quel film de [[Michael Curtiz]] (1942), [[Humphrey Bogart]] tient-il le Ric
 
 Le film [[Casablanca]] est un chef-d'œuvre du cinéma américain réalisé par [[Michael Curtiz]] et sorti en 1942. 
 
-L'histoire se déroule pendant la Seconde Guerre mondiale et met en scène [[Humphrey Bogart]] dans le rôle de [[Rick Blaine]], un expatrié américain cynique qui gère un café populaire à [[Casablanca]], au [[Maroc]].
+L'histoire se déroule pendant la [[Seconde Guerre mondiale]] et met en scène [[Humphrey Bogart]] dans le rôle de [[Rick Blaine]], un expatrié américain cynique qui gère un café populaire à [[Casablanca]], au [[Maroc]].
 
 L'intrigue tourne autour de l'amour compliqué entre Rick et [[Ilsa Lund]], incarnée par [[Ingrid Bergman]], une ancienne amante qui refait surface dans sa vie. 
 

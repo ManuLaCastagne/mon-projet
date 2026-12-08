@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Quelle comédie autobiographique de 2013, adaptée de sa pièce, raconte le rapport d'un sociétaire de la Comédie-Française à sa mère ?
 
-Quel film a reçu le César du meilleur film en 2014 ?
+Quel film a reçu le [[César du meilleur film]] en 2014 ?
 
 ###### Description
 

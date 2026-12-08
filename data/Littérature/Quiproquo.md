@@ -32,7 +32,7 @@ revue_claude: 2026-11-30
 
 Quel procédé comique est à l'œuvre quand [[Sébastien]] est pris pour sa sœur [[Viola]] déguisée en homme, dans [[La Nuit des rois]] ?
 
-Quel mot, issu d'une locution latine signifiant « quelque chose pour quelque chose », désigne une méprise sur une personne ou une chose ?
+Quel mot, issu d'une [[Locution latine|locution latine]] signifiant « quelque chose pour quelque chose », désigne une méprise sur une personne ou une chose ?
 
 Quel procédé, ressort des [[Les Ménechmes|Ménechmes]] de [[Plaute]], consiste à prendre une personne pour une autre ?
 

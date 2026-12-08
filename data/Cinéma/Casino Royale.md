@@ -32,7 +32,7 @@ Quel film de [[James Bond]], réalisé par [[Martin Campbell]] en 2006, réintro
 
 Quel roman de [[Ian Fleming]] publié en 1953 a été adapté en un film de [[James Bond]] et marque la première apparition à l'écran du personnage de [[Vesper Lynd]] joué par [[Eva Green]] ?
 
-Quel James Bond de 2006 marque les débuts de [[Daniel Craig]] et se joue autour d'une partie de poker au [[Monténégro]] ?
+Quel [[James Bond]] de 2006 marque les débuts de [[Daniel Craig]] et se joue autour d'une partie de poker au [[Monténégro]] ?
 
 ###### Description
 

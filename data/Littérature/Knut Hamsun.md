@@ -43,4 +43,4 @@ En 1920, il a été récompensé par le [[Prix Nobel de littérature]] pour son 
 
 Fait étonnant, Knut Hamsun est connu pour avoir brûlé tous ses manuscrits, une habitude qu'il a également illustrée en envoyant des copies de ses œuvres à ses amis littéraires avec les pages collées. 
 
-Malgré ses contributions importantes à la littérature, Hamsun reste une figure controversée en raison de son soutien affiché au régime nazi durant la Seconde Guerre mondiale.
+Malgré ses contributions importantes à la littérature, Hamsun reste une figure controversée en raison de son soutien affiché au régime nazi durant la [[Seconde Guerre mondiale]].

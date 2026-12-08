@@ -25,7 +25,7 @@ culture_g_justification: "L'éruption de 79, Pompéi et Pline le Jeune forment u
 
 ###### Questions
 
-Quel événement catastrophique, survenu en [[79 après J.-C.]], a enseveli les villes de Stabies, [[Pompéi]] et [[Herculanum]] sous des tonnes de cendres volcaniques ?
+Quel événement catastrophique, survenu en [[79 après J.-C.]], a enseveli les villes de [[Stabies]], [[Pompéi]] et [[Herculanum]] sous des tonnes de cendres volcaniques ?
 
 Quelle catastrophe naturelle est à l'origine de la redécouverte archéologique de vestiges bien conservés en [[Italie]] à partir du [[XVIIIe siècle]] ?
 

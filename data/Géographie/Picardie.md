@@ -40,6 +40,6 @@ En quelle région de France l'ancien site industriel et lieu historique des cham
 
 Avec sa capitale historique à [[Amiens]], cette région est célèbre pour sa cathédrale gothique majeure construite entre 1220 et 1270, un exemple impressionnant de l'architecture médiévale. 
 
-Un fait étonnant est que la région de [[Picardie]] abrite le plus grand cimetière militaire français de la Première Guerre mondiale, [[Notre-Dame-de-Lorette]], qui contient environ 40 000 tombes. 
+Un fait étonnant est que la région de [[Picardie]] abrite le plus grand cimetière militaire français de la [[Première Guerre mondiale]], [[Notre-Dame-de-Lorette]], qui contient environ 40 000 tombes. 
 
 Une anecdote inhabituelle est que le village de [[Noyon]] en [[Picardie]] est le lieu de naissance de [[Jean Calvin]] en 1509, l'une des figures majeures de la Réforme protestante.

@@ -35,9 +35,9 @@ Qui est l'auteur du roman historique "[[Mémoires d'Hadrien]]", publié pour la 
 
 ###### Description
 
-[[Marguerite Yourcenar]] est née en 1903 à [[Bruxelles]], mais elle a grandi principalement en France, avant de devenir la première femme à être élue à l'[[Académie française]] en 1980, ce qui marque un tournant dans l'histoire de cette institution.  
+[[Marguerite Yourcenar]] est née en 1903 à [[Bruxelles]], mais elle a grandi principalement en France, avant de devenir la [[première femme]] à être élue à l'[[Académie française]] en 1980, ce qui marque un tournant dans l'histoire de cette institution.  
   
-Elle est notamment célèbre pour son roman historique "Mémoires d'Hadrien", publié en 1951, une œuvre qui se glisse dans la peau de l'empereur [[Hadrien]] pour explorer les thèmes du pouvoir et de la mortalité.  
+Elle est notamment célèbre pour son roman historique "[[Mémoires d'Hadrien]]", publié en 1951, une œuvre qui se glisse dans la peau de l'empereur [[Hadrien]] pour explorer les thèmes du pouvoir et de la mortalité.  
 
 Fait étonnant, peu de gens savent que Yourcenar a été parmi les premières à utiliser l'anagramme pour ses pseudonymes littéraires, transformant son nom de naissance Marguerite de Crayencour en un nom de plume à la sonorité plus accessible.  
 

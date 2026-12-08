@@ -43,7 +43,7 @@ Dans quelle ville [[Guillaume Ier (empereur allemand)|Guillaume Ier]] fut-il pro
 
 [[Versailles]] est une ville située dans le département des [[Yvelines]], en région Île-de-France, à une vingtaine de kilomètres au sud-ouest de [[Paris]]. 
 
-Cette ville est surtout célèbre pour son château, le [[Château de Versailles]], qui a été la résidence de plusieurs rois de France et est un exemple parfait de l'architecture classique française, construit sous le règne de [[Louis XIV]] à partir de 1661. 
+Cette ville est surtout célèbre pour son château, le [[Château de Versailles]], qui a été la résidence de plusieurs [[Rois de France|rois de France]] et est un exemple parfait de l'architecture classique française, construit sous le règne de [[Louis XIV]] à partir de 1661. 
 
 Fait étonnant, peu connu : les [[Jardins de Versailles]], qui couvrent environ 800 hectares, étaient autrefois plus grands que le parc actuel et ont nécessité environ 40 ans de travail, principalement sous la direction d'[[André Le Nôtre]], pour atteindre leur splendeur vers 1700. 
 

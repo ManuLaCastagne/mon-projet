@@ -27,7 +27,7 @@ culture_g_justification: "Écrivain et journaliste récompensé, connu par plusi
 
 ###### Questions
 
-En 2019, quel journaliste et écrivain français, Prix Médicis en 2006 pour "Une promesse", publie le roman "Une joie féroce"?
+En 2019, quel journaliste et écrivain français, [[Prix Médicis]] en 2006 pour "Une promesse", publie le roman "Une joie féroce"?
 
 Quel écrivain français, ancien grand reporter pour [[Libération]], a remporté le [[prix Albert-Londres]] en 1988 pour ses reportages sur l'[[Irlande du Nord]] et le [[Liban]] ?
 

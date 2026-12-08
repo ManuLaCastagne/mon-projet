@@ -27,7 +27,7 @@ culture_g_justification: "Présidente argentine et figure du péronisme contempo
 
 ###### Questions
 
-Quelle première dame argentine a succédé à son époux à la présidence en [[2007]], devenant ainsi la première femme élue présidente d'[[Argentine]] ?  
+Quelle première dame argentine a succédé à son époux à la présidence en [[2007]], devenant ainsi la [[première femme]] élue présidente d'[[Argentine]] ?  
 
 Qui était en poste en tant que présidente d'[[Argentine]] lors de la nationalisation de [[YPF]], principale compagnie pétrolière du pays, en [[2012]] ? <!-- score: 3 -->
 
@@ -35,7 +35,7 @@ Quelle leader politique a survécu à une tentative d'assassinat en [[2022]], lo
 
 ###### Description
 
-[[Cristina Kirchner]], de son nom complet [[Cristina Fernández de Kirchner]], est une figure politique argentine née le 19 février 1953, qui a servi comme présidente de la [[République argentine]] de 2007 à 2015. En tant qu'ancienne Première Dame, sous la présidence de son mari [[Néstor Kirchner]], elle a succédé à celui-ci, devenant ainsi la première femme à être élue et réélue présidente d'Argentine.
+[[Cristina Kirchner]], de son nom complet [[Cristina Fernández de Kirchner]], est une figure politique argentine née le 19 février 1953, qui a servi comme présidente de la [[République argentine]] de 2007 à 2015. En tant qu'ancienne Première Dame, sous la présidence de son mari [[Néstor Kirchner]], elle a succédé à celui-ci, devenant ainsi la [[première femme]] à être élue et réélue présidente d'Argentine.
 
 Un fait étonnant est qu'elle a également été la première femme en [[Amérique latine]] à succéder immédiatement à son mari à la présidence, un événement exceptionnel dans l'histoire politique du continent.
 

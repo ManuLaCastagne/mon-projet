@@ -38,7 +38,7 @@ Quel skieur français a remporté le classement général de la Coupe du monde d
 
 [[Edgar Grospiron]] est un champion de ski acrobatique français, né le 17 mars 1969 à [[Le Bourg-Saint-Maurice]]. 
 
-Il a remporté la première médaille d'or olympique de l'histoire du ski de bosses aux Jeux olympiques d'hiver de [[Albertville]] en 1992. 
+Il a remporté la première médaille d'or olympique de l'histoire du ski de bosses aux [[Jeux olympiques d'hiver]] de [[Albertville]] en 1992. 
 
 En plus de ses exploits olympiques, [[Edgar Grospiron]] a été couronné à trois reprises champion du monde de ski de bosses, en 1989, 1991 et 1995. 
 

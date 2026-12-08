@@ -25,7 +25,7 @@ culture_g_justification: "Figure historique mondiale incontournable, permettant 
 
 ###### Questions
 
-Quel célèbre [[général macédonien]], né en 356 av. J.-C. à [[Pella]], a été incarné par [[Colin Farrell]] dans un film de 2004 réalisé par [[Oliver Stone]] après avoir été incarné par Richard Burton en 1956 ? 
+Quel célèbre [[général macédonien]], né en 356 av. J.-C. à [[Pella]], a été incarné par [[Colin Farrell]] dans un film de 2004 réalisé par [[Oliver Stone]] après avoir été incarné par [[Richard Burton]] en 1956 ? 
 
 ###### Description
 

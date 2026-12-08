@@ -37,7 +37,7 @@ Quel sportif a été élu "Athlète de l'année" en [[Norvège]] en [[2002]] sui
 
 [[Ole Einar Bjørndalen]] est né le 27 janvier 1974 à [[Drammen]], une ville située en Norvège. 
 
-Il est souvent surnommé le "roi du biathlon" en raison de ses performances exceptionnelles, avec 13 médailles olympiques à son actif, ce qui fait de lui le biathlète le plus décoré de l'histoire des Jeux olympiques d'hiver. 
+Il est souvent surnommé le "roi du biathlon" en raison de ses performances exceptionnelles, avec 13 médailles olympiques à son actif, ce qui fait de lui le biathlète le plus décoré de l'histoire des [[Jeux olympiques d'hiver]]. 
 
 Un fait étonnant est qu'il a également remporté six médailles d'or dans un seul Championnat du monde, en 2005, un exploit qui est resté inégalé dans le biathlon jusqu'à ce jour. 
 

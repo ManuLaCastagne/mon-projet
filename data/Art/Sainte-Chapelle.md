@@ -31,7 +31,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quel édifice de l'île de la Cité a été bâti à la demande de saint Louis pour abriter la Couronne d'épines ?
+Quel édifice de l'[[île de la Cité]] a été bâti à la demande de saint Louis pour abriter la Couronne d'épines ?
 
 Quel monument parisien, conçu comme une vaste châsse presque entièrement vitrée, possède environ 618 m² de vitraux ?
 

@@ -38,7 +38,7 @@ Quel athlète, connu pour son rôle dans le film [[Tarzan the Ape Man]] de [[193
 
 [[Johannes Weissmuller]], plus connu sous le nom de [[Johnny Weissmuller]], est né le 2 juin 1904 à [[Freidorf]], une localité qui fait aujourd'hui partie de [[Timișoara]] en Roumanie. 
 
-Avant de devenir célèbre pour son rôle cinématographique de [[Tarzan]], Weissmuller s'est illustré comme nageur en remportant cinq médailles d'or lors des Jeux Olympiques de 1924 à [[Paris]] et de 1928 à [[Amsterdam]]. 
+Avant de devenir célèbre pour son rôle cinématographique de [[Tarzan]], Weissmuller s'est illustré comme nageur en remportant cinq médailles d'or lors des [[Jeux Olympiques]] de 1924 à [[Paris]] et de 1928 à [[Amsterdam]]. 
 
 Un fait étonnant est qu'il a également établi un record du monde en nage libre sur 100 mètres en 1922, devenant ainsi le premier homme à nager cette distance en moins d'une minute. 
 

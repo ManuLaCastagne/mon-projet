@@ -42,6 +42,6 @@ Quel peintre a réalisé une version innovante de la [[Vierge à l'Enfant]], ég
 
 Il est particulièrement célèbre pour avoir introduit la technique de la peinture à l'huile en France, acquise lors de son voyage en [[Italie]], où il a étudié les œuvres de [[Fra Angelico]] et [[Masaccio]]. 
 
-Un fait étonnant sur [[Jean Fouquet]] est qu'il a été le premier artiste à réaliser une œuvre avec un modèle en état de grossesse, à savoir son célèbre diptyque "La Vierge à l'Enfant entourée d'anges" où la Vierge Marie serait inspirée par [[Agnès Sorel]], favorite de [[Charles VII]]. 
+Un fait étonnant sur [[Jean Fouquet]] est qu'il a été le premier artiste à réaliser une œuvre avec un modèle en état de grossesse, à savoir son célèbre diptyque "La Vierge à l'Enfant entourée d'anges" où la [[Vierge Marie]] serait inspirée par [[Agnès Sorel]], favorite de [[Charles VII]]. 
 
 En 1452, [[Jean Fouquet]] est entre autres connu pour avoir exécuté le portrait de [[Charles VII]], qui reste l'un des premiers exemples de portrait royal indépendant en Europe.

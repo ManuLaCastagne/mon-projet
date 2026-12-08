@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel édifice gothique de l'île de la Cité, consacré en 1248, a été bâti pour abriter la [[Couronne d'épines]] ?
+Quel édifice gothique de l'[[île de la Cité]], consacré en 1248, a été bâti pour abriter la [[Couronne d'épines]] ?
 
 ###### Description
 

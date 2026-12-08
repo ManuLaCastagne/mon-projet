@@ -30,13 +30,13 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle championne des États-Unis de nage libre en 1939 se prépare aux Jeux olympiques de 1940, annulés à cause de la guerre ?
+Quelle championne des États-Unis de nage libre en 1939 se prépare aux [[Jeux Olympiques|Jeux olympiques]] de 1940, annulés à cause de la guerre ?
 
 Quelle nageuse, engagée par la [[MGM]], devient la vedette de comédies musicales à ballets aquatiques ?
 
 ###### Description
 
-[[Esther Williams]] était une actrice et nageuse américaine renommée, née le 8 août 1921 à [[Inglewood]], Californie. Elle est devenue célèbre dans les années 1940 et 1950 grâce à ses performances dans des films aquatiques produits par la [[MGM]], notamment dans "[[La Duchesse des bas-fonds]]" sorti en 1944. Sa carrière cinématographique a véritablement décollé avec le succès de "[[Ziegfeld Follies]]" en 1946, où elle a ébloui le public avec ses talents de nageuse synchronisée. En plus de ses exploits au cinéma, [[Esther Williams]] a également été une championne de natation au sein des équipes du collège, avant que le déclenchement de la Seconde Guerre mondiale en 1939 n'ait mis fin à ses espoirs de participer aux Jeux olympiques.
+[[Esther Williams]] était une actrice et nageuse américaine renommée, née le 8 août 1921 à [[Inglewood]], Californie. Elle est devenue célèbre dans les années 1940 et 1950 grâce à ses performances dans des films aquatiques produits par la [[MGM]], notamment dans "[[La Duchesse des bas-fonds]]" sorti en 1944. Sa carrière cinématographique a véritablement décollé avec le succès de "[[Ziegfeld Follies]]" en 1946, où elle a ébloui le public avec ses talents de nageuse synchronisée. En plus de ses exploits au cinéma, [[Esther Williams]] a également été une championne de natation au sein des équipes du collège, avant que le déclenchement de la [[Seconde Guerre mondiale]] en 1939 n'ait mis fin à ses espoirs de participer aux [[Jeux Olympiques|Jeux olympiques]].
 
 ###### Archives questions
 

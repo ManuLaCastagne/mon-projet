@@ -40,7 +40,7 @@ Quel quartier d'[[Antibes]] est célèbre pour avoir inspiré de nombreux artist
 
 ###### Description
 
-[[Juan-Les-Pins]] est une station balnéaire située sur la Côte d'Azur, faisant partie de la commune d'[[Antibes]], et elle est réputée pour ses magnifiques plages de sable fin et son ambiance animée. 
+[[Juan-Les-Pins]] est une station balnéaire située sur la [[Côte d'Azur]], faisant partie de la commune d'[[Antibes]], et elle est réputée pour ses magnifiques plages de sable fin et son ambiance animée. 
 
 Cette ville est surtout célèbre pour son [[Festival de Jazz de Juan-Les-Pins]], inauguré en 1960, qui accueille chaque année des artistes de renommée internationale, et c'est l'un des plus anciens festivals de jazz d'Europe. 
 

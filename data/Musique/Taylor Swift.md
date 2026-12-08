@@ -29,7 +29,7 @@ culture_g_justification: "Artiste contemporaine mondialement célèbre, fréquem
 
 Quelle artiste a vendu plus d'un million d'exemplaires de son album 1989 dans sa première semaine de sortie en 2014 ?
 
-Qui est la première femme à avoir remporté deux fois le prix de l'[[Album de l'année]] aux [[Grammy Awards]] en 2016 ?
+Qui est la [[première femme]] à avoir remporté deux fois le prix de l'[[Album de l'année]] aux [[Grammy Awards]] en 2016 ?
 
 Quel artiste a été nommée [[Artiste de la Décennie]] aux [[American Music Awards]] en 2019 ?
 

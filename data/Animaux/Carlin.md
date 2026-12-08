@@ -36,4 +36,4 @@ Introduit en [[Angleterre]] par [[Guillaume III d'Orange]] et la reine [[Marie I
 
 Un fait étonnant est que le [[Carlin]] est souvent cité comme ayant inspiré un record peu commun : c'est l'une des quelques races de chiens qui apparaissent le plus souvent aux côtés de personnages célèbres dans des peintures d'époque, dont certaines remontent au milieu du XVIIIe siècle. 
 
-Il a également été un acteur mémorable au cinéma, notamment dans des films comme "Men in Black" où il s'appelle [[Frank]], ce qui a popularisé la race auprès du grand public moderne.
+Il a également été un acteur mémorable au cinéma, notamment dans des films comme "[[Men in Black]]" où il s'appelle [[Frank]], ce qui a popularisé la race auprès du grand public moderne.

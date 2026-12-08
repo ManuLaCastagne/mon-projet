@@ -29,7 +29,7 @@ culture_g_justification: "Philosophe incontournable, associé à Dieu est mort, 
 
 ###### Questions
 
-Quel philosophe, célèbre pour l'expression « Dieu est mort », a publié l'ouvrage [[Ainsi parlait Zarathoustra]] entre 1883 et 1885 ?
+Quel philosophe, célèbre pour l'expression « [[Dieu est mort]] », a publié l'ouvrage [[Ainsi parlait Zarathoustra]] entre 1883 et 1885 ?
 
 Quel auteur a introduit le concept de [[l'éternel retour]] dans son livre [[La Naissance de la tragédie]] en 1872 ?
 

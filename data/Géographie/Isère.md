@@ -36,7 +36,7 @@ Quelle région française abrite le [[Pont de Claix]], un ouvrage d'art datant d
 
 Dans quel département se trouve la [[Chartreuse]] de [[Saint-Pierre-de-Chartreuse]], un monastère encore en fonction depuis sa fondation en 1084 par [[Saint Bruno]] ?
 
-Quel département abrite le village de [[Villard-de-Lans]], qui a été le lieu de la cérémonie d'ouverture des Jeux Olympiques d'hiver en France en 1968 ?
+Quel département abrite le village de [[Villard-de-Lans]], qui a été le lieu de la cérémonie d'ouverture des [[Jeux olympiques d'hiver|Jeux Olympiques d'hiver]] en France en 1968 ?
 
 ###### Description
 
@@ -46,4 +46,4 @@ La ville de [[Grenoble]], souvent appelée la "capitale des Alpes", est le chef-
 
 Un fait surprenant sur l'[[Isère]] est qu'elle abrite la centrale hydroélectrique de [[Grand'Maison]], la plus puissante de France et d'Europe avec une capacité de production électrique de 1 800 MW, inaugurée en 1985.  
 
-Par ailleurs, le massif du [[Vercors]] dans l'[[Isère]] a joué un rôle crucial pendant la Seconde Guerre mondiale en tant que bastion de la résistance française, notamment lors de l'été 1944.
+Par ailleurs, le massif du [[Vercors]] dans l'[[Isère]] a joué un rôle crucial pendant la [[Seconde Guerre mondiale]] en tant que bastion de la résistance française, notamment lors de l'été 1944.

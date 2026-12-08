@@ -27,7 +27,7 @@ culture_g_justification: "Film important de Kechiche, récompensé aux César et
 
 ###### Questions
 
-En 2007, quel film d'Abdellatif Kechiche, ayant permis à Hafsia Herzi d'obtenir le César du Meilleur Espoir Féminin, a-t-il coproduit ?
+En 2007, quel film d'[[Abdellatif Kechiche]], ayant permis à Hafsia Herzi d'obtenir le César du [[Meilleur Espoir Féminin]], a-t-il coproduit ?
 
 Quel long métrage explore le rêve d'un homme âgé de transformer un vieux bateau en restaurant de couscous à [[Sète]] ?
 

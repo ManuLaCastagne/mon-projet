@@ -30,7 +30,7 @@ culture_g_justification: "Capitale de l'Inde fréquemment mobilisée en géograp
 ![[Carte_New Delhi.png]]
 ###### Questions
 
-Dans quelle ville [[Indira Gandhi]], première femme Premier ministre de l'[[Inde]], a-t-elle été assassinée en 1984 ?
+Dans quelle ville [[Indira Gandhi]], [[première femme]] Premier ministre de l'[[Inde]], a-t-elle été assassinée en 1984 ?
 
 Quel est le lieu de naissance de l'[[Indian Institute of Technology]], une série d'institutions publiques d'enseignement supérieur et de recherche en Inde, qui a ouvert ses portes en 1961 ?
 

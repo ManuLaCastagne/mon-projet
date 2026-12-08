@@ -34,9 +34,9 @@ Quel acteur, né à [[Saint-Mandé]] en 1968, a grandi dans le Gers à [[Saint-P
 
 [[Frédéric Diefenthal]] est un acteur français né en [[1968]], surtout connu pour son rôle de [[Émilien Coutant-Kerbalec]] dans la série de films "Taxi", dont le premier volet est sorti en [[1998]].
 
-Il a débuté sa carrière à la télévision dans les années 1990, captivant le public avec des participations dans des séries telles que "Sous le soleil".
+Il a débuté sa carrière à la télévision dans les années 1990, captivant le public avec des participations dans des séries telles que "[[Sous le soleil]]".
 
-Un fait étonnant sur [[Frédéric Diefenthal]] est qu'il a participé à l'émission "Danse avec les stars" en [[2019]], atteignant la 8ème position, bien qu'il ne soit pas particulièrement connu pour ses talents de danseur.
+Un fait étonnant sur [[Frédéric Diefenthal]] est qu'il a participé à l'émission "[[Danse avec les stars]]" en [[2019]], atteignant la 8ème position, bien qu'il ne soit pas particulièrement connu pour ses talents de danseur.
 
 En plus de sa carrière d'acteur, il est également engagé dans la production, ayant co-produit le film "Disparition inquiétante" en [[2018]].
 

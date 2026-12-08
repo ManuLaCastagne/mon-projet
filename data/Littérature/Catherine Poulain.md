@@ -32,7 +32,7 @@ revue_claude: 2026-11-30
 
 Quelle romancière raconte dans [[Le Grand Marin]] (2016) ses années de marin-pêcheur en [[Alaska]] ?
   
-Quelle romancière, expulsée d'Alaska en 2003, est ensuite devenue bergère en France ?
+Quelle romancière, expulsée d'[[Alaska]] en 2003, est ensuite devenue bergère en France ?
   
 Quelle romancière reçoit le [[prix Joseph-Kessel]] pour [[Le Grand Marin]] ?
 

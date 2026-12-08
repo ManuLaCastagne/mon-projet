@@ -30,5 +30,5 @@ Entre [[1674]] et [[1680]], quelle maîtresse royale a été compromise dans l'a
 Qui était la dame d'honneur et favorite de [[Louis XIV]] connue pour avoir eu une longue rivalité avec [[Madame de Maintenon]] au sein de la cour de France ? <!-- score: 4 -->
 ###### Description
 [[Françoise-Athénaïs de Rochechouart de Mortemart]], plus connue sous le nom de [[Marquise de Montespan]], fut une des maîtresses les plus influentes du roi [[Louis XIV]] au XVIIe siècle. En 1667, elle devient dame d'honneur de la reine, [[Marie-Thérèse d'Autriche]], ce qui marque le début de son ascension à la cour. 
-Fait peu connu, la marquise avait une fascination pour les sciences occultes, et en 1679, elle fut impliquée dans l'« Affaire des poisons », un scandale de sorcellerie à la cour de France. 
+Fait peu connu, la marquise avait une fascination pour les sciences occultes, et en 1679, elle fut impliquée dans l'« [[Affaire des Poisons|Affaire des poisons]] », un scandale de sorcellerie à la cour de France. 
 Malgré sa disgrâce en 1691, [[Madame de Montespan]] conserva ses résidences somptueuses jusqu'à sa mort en 1707, ayant eu sept enfants avec le roi, dont plusieurs furent légitimés.

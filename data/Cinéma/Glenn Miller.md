@@ -38,7 +38,7 @@ Quel chef d'orchestre reçoit en 1942 le premier disque d'or de l'histoire pour 
 
 ###### Description
 
-[[Glenn Miller]] était un célèbre tromboniste, arrangeur et chef d'orchestre américain dont l'influence s'est étendue au cinéma des années 1940. En 1941, il a fait une apparition notable dans le film "[[Sun Valley Serenade]]", où son orchestre a interprété des morceaux phares tels que "[[Chattanooga Choo Choo]]". Après sa disparition en 1944 durant la Seconde Guerre mondiale, sa vie et sa carrière ont été immortalisées dans le film biographique "[[The Glenn Miller Story]]" sorti en 1954 avec [[James Stewart]] dans le rôle-titre. L'empreinte de [[Glenn Miller]] sur la musique de film de l'époque reste indéniable, marquant une synergie unique entre les Big Bands et le grand écran.
+[[Glenn Miller]] était un célèbre tromboniste, arrangeur et chef d'orchestre américain dont l'influence s'est étendue au cinéma des années 1940. En 1941, il a fait une apparition notable dans le film "[[Sun Valley Serenade]]", où son orchestre a interprété des morceaux phares tels que "[[Chattanooga Choo Choo]]". Après sa disparition en 1944 durant la [[Seconde Guerre mondiale]], sa vie et sa carrière ont été immortalisées dans le film biographique "[[The Glenn Miller Story]]" sorti en 1954 avec [[James Stewart]] dans le rôle-titre. L'empreinte de [[Glenn Miller]] sur la musique de film de l'époque reste indéniable, marquant une synergie unique entre les Big Bands et le grand écran.
 
 ###### Archives questions
 

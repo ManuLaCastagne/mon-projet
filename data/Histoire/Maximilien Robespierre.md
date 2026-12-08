@@ -35,7 +35,7 @@ Quel avocat, né à [[Arras]] en [[1758]], est devenu une figure emblématique d
 
 [[Maximilien Robespierre]], né en 1758 à [[Arras]], est une figure emblématique de la [[Révolution française]] et l'un des leaders du mouvement révolutionnaire. 
 
-En 1793, il est un des principaux instigateurs du [[Règne de la Terreur]], période durant laquelle le Comité de salut public, dont il est membre, prononce de nombreuses condamnations à mort pour protéger la République naissante. 
+En 1793, il est un des principaux instigateurs du [[Règne de la Terreur]], période durant laquelle le [[Comité de salut public]], dont il est membre, prononce de nombreuses condamnations à mort pour protéger la République naissante. 
 
 Fait peu connu, avant d'être surnommé "l'Incorruptible", Robespierre a défendu l'abolition de la peine de mort dans un discours en 1791, une position qui a radicalement changé par la suite. 
 

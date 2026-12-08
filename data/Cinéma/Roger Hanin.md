@@ -28,7 +28,7 @@ culture_g_justification: "Acteur français associé à Navarro, au cinéma popul
 
 ###### Questions
 
-Quel acteur né à Alger réalisé le film [[Train d'enfer]], qui traite du thème du racisme en France ? <!-- score: 5 -->
+Quel acteur né à [[Alger]] réalisé le film [[Train d'enfer]], qui traite du thème du racisme en France ? <!-- score: 5 -->
 
 Quel acteur est le beau-frère de l'ancien président français [[François Mitterrand]] à partir de l'année 1981 ? <!-- score: 5 -->
 

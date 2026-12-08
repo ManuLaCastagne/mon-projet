@@ -37,8 +37,8 @@ Quelle sportive est notoire pour son rôle dans le film télévisé [[Carmen on 
 
 [[Katarina Witt]] est née à [[Staaken]], un quartier de [[Berlin]], le 3 décembre 1965. 
 
-Elle a remporté la médaille d'or en patinage artistique aux Jeux olympiques d'hiver de [[Sarajevo]] en 1984 et répété cet exploit lors des Jeux de [[Calgary]] en 1988. 
+Elle a remporté la médaille d'or en patinage artistique aux [[Jeux olympiques d'hiver]] de [[Sarajevo]] en 1984 et répété cet exploit lors des Jeux de [[Calgary]] en 1988. 
 
 Fait étonnant : [[Katarina Witt]] est devenue l'une des rares patineuses de l'histoire à avoir une carrière aussi réussie à l'Est comme à l'Ouest, étant passée du statut d'icône de l'Allemagne de l'Est à celui de célébrité internationale. 
 
-En 1988, elle a également reçu la prestigieuse Coupe du Monde de Patinage Artistique, devenant ainsi la première femme à être double championne olympique en patinage depuis [[Sonja Henie]], dans les années 1930.
+En 1988, elle a également reçu la prestigieuse Coupe du Monde de Patinage Artistique, devenant ainsi la [[première femme]] à être double championne olympique en patinage depuis [[Sonja Henie]], dans les années 1930.

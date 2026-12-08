@@ -39,4 +39,4 @@ Il a remporté un total impressionnant de 86 victoires en Coupe du Monde entre 1
 
 Un fait étonnant est qu'à cause de sa domination, les règles ont été modifiées dans le circuit pour limiter l'impact des spécialistes, afin d'encourager les skieurs polyvalents.
 
-Malgré sa carrière remarquable, il n'a jamais remporté de médaille olympique lors de sa première participation à [[Innsbruck 1976]], mais il a remporté deux médailles d'or aux Jeux olympiques de 1980 à [[Lake Placid]].
+Malgré sa carrière remarquable, il n'a jamais remporté de médaille olympique lors de sa première participation à [[Innsbruck 1976]], mais il a remporté deux médailles d'or aux [[Jeux Olympiques|Jeux olympiques]] de 1980 à [[Lake Placid]].

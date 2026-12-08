@@ -38,7 +38,7 @@ Qui a occupé à 11 reprises le poste de [[Président du Conseil]] sous la [[Tro
 
 [[Aristide Briand]] est né le 28 mars 1862 à [[Nantes]], et il est devenu l'une des figures politiques marquantes de la [[Troisième République française]]. 
 
-Homme d'État engagé dans la paix, il a reçu le [[prix Nobel de la paix]] en 1926, conjointement avec [[Gustav Stresemann]], pour leur travail sur la réconciliation franco-allemande après la Première Guerre mondiale. 
+Homme d'État engagé dans la paix, il a reçu le [[prix Nobel de la paix]] en 1926, conjointement avec [[Gustav Stresemann]], pour leur travail sur la réconciliation franco-allemande après la [[Première Guerre mondiale]]. 
 
 Fait étonnant, [[Briand]] détient le record d'avoir été nommé ministre à 25 reprises et a occupé le poste de Président du Conseil en onze occasions différentes entre 1909 et 1931, ce qui est exceptionnel dans l'histoire politique française. 
 

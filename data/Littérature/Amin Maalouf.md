@@ -32,10 +32,10 @@ Quel écrivain franco-libanais, connu pour ses romans riches en histoire et en c
 
 Quel écrivain est connu pour son ouvrage magistral, "[[Léon l'Africain]]", publié en 1986, qui raconte l'histoire captivante d'un explorateur du XVIe siècle ?
 
-Quel écrivain libanais a été élu à l'Académie française en 2011, 25 ans après avoir rencontré son 1er succès en librairie, avec le roman "Léon l'Africain" ?
+Quel écrivain libanais a été élu à l'[[Académie française]] en 2011, 25 ans après avoir rencontré son 1er succès en librairie, avec le roman "Léon l'Africain" ?
 ###### Description
 
-[[Amin Maalouf]] est un écrivain franco-libanais renommé, né en 1949 à [[Beyrouth]], au [[Liban]], et membre de l'Académie française depuis 2011. 
+[[Amin Maalouf]] est un écrivain franco-libanais renommé, né en 1949 à [[Beyrouth]], au [[Liban]], et membre de l'[[Académie française]] depuis 2011. 
 
 Il est principalement connu pour son ouvrage magistral, "[[Léon l'Africain]]", publié en 1986, qui raconte l'histoire captivante d'un explorateur du XVIe siècle. 
 

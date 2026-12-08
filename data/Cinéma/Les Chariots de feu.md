@@ -38,7 +38,7 @@ Quel film britannique de 1981 a remporté l'[[Oscar du meilleur film]] lors de l
 
 ###### Description
 
-[[Les Chariots de feu]] est un film britannique de 1981, réalisé par [[Hugh Hudson]], qui retrace l'histoire inspirante de deux athlètes britanniques participant aux Jeux olympiques de Paris en 1924. 
+[[Les Chariots de feu]] est un film britannique de 1981, réalisé par [[Hugh Hudson]], qui retrace l'histoire inspirante de deux athlètes britanniques participant aux [[Jeux Olympiques|Jeux olympiques]] de Paris en 1924. 
 
 L'œuvre met en avant [[Harold Abrahams]] et [[Eric Liddell]], chacun motivé par des convictions personnelles et religieuses très fortes, sublimées par la composition musicale inoubliable de [[Vangelis]], qui a d'ailleurs remporté l'[[Oscar de la meilleure musique originale]].
 

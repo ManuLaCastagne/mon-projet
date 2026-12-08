@@ -29,7 +29,7 @@ culture_g_justification: "Épisode important de la révolution russe de 1905, ma
 
 Quel événement tragique survenu le 9 janvier [[1905]] à [[Saint-Pétersbourg]] a conduit à une répression violente des manifestants pacifiques par les troupes impériales russes?
 
-Quel événement a marqué le début de la Révolution russe de [[1905]], en provoquant une onde de choc à travers l'Empire russe et en mettant en lumière la brutalité du régime tsariste?
+Quel événement a marqué le début de la [[Révolution russe]] de [[1905]], en provoquant une onde de choc à travers l'Empire russe et en mettant en lumière la brutalité du régime tsariste?
 
 Quel jour spécifique est devenu un symbole puissant de la lutte ouvrière en Russie après que la garde impériale ait ouvert le feu sur une marche pacifique dirigée par le prêtre [[Georgy Gapon]]?
 
@@ -37,7 +37,7 @@ Quel jour spécifique est devenu un symbole puissant de la lutte ouvrière en Ru
 
 Le [[Dimanche rouge]] désigne la journée du 22 janvier 1905, où une manifestation pacifique d'ouvriers et de paysans, menée par le prêtre [[Georgy Gapone]], a été violemment réprimée par l'armée impériale russe à [[Saint-Pétersbourg]]. 
 
-Cet événement a constitué un tournant majeur dans l'histoire de la Russie, marquant le début de la Révolution russe de 1905, qui a vu des millions de Russes se soulever contre le régime autocratique des [[Romanov]]. 
+Cet événement a constitué un tournant majeur dans l'histoire de la Russie, marquant le début de la [[Révolution russe]] de 1905, qui a vu des millions de Russes se soulever contre le régime autocratique des [[Romanov]]. 
 
 Un fait étonnant, souvent méconnu, est que le tsar [[Nicolas II]] n'était pas présent au [[Palais d'Hiver]] lors de la manifestation, bien qu'il fût le principal destinataire des pétitions des manifestants, ce qui a considérablement exacerbé leur colère. 
 

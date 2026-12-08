@@ -31,7 +31,7 @@ Quel film ayant reçu le [[César]] du meilleur film lors de la première céré
 
 Quel film a pour actrice principale [[Romy Schneider]], incarnant le personnage de [[Clara]], la femme d’un chirurgien aux événements tragiques ? <!-- score: 5 -->
 
-Dans quel long-métrage sorti en 1975, [[Philippe Noiret]] joue-t-il le rôle du docteur [[Julien Dandieu]] cherchant à venger la mort de sa famille pendant la Seconde Guerre mondiale ?
+Dans quel long-métrage sorti en 1975, [[Philippe Noiret]] joue-t-il le rôle du docteur [[Julien Dandieu]] cherchant à venger la mort de sa famille pendant la [[Seconde Guerre mondiale]] ?
 
 Quel film dramatique a été tourné dans le [[château de Bonaguil]] et est connu pour avoir été l'un des plus grands succès du cinéma français des années 1970 ? <!-- score: 3 -->
 ###### Description

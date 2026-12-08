@@ -26,9 +26,9 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle actrice a reçu en 2018 le César de la meilleure actrice dans un second rôle pour « Petit Paysan » ?
+Quelle actrice a reçu en 2018 le César de la meilleure actrice dans un second rôle pour « [[Petit Paysan]] » ?
 
-Quelle actrice française, née en 1985 à Boulogne-Billancourt, est la fille d'Anny Duperey ?
+Quelle actrice française, née en 1985 à Boulogne-Billancourt, est la fille d'[[Anny Duperey]] ?
 
 ###### Description
 
@@ -36,7 +36,7 @@ Quelle actrice française, née en 1985 à Boulogne-Billancourt, est la fille d'
 
 Issue d'une famille d'artistes, elle est la fille de [[Bernard Giraudeau]] et d'[[Anny Duperey]], ce qui l'a naturellement conduite vers une carrière dans le cinéma. 
 
-Un fait étonnant à propos de [[Sara Giraudeau]] est qu'elle a remporté le César du meilleur espoir féminin en 2018 pour son rôle dans le film "Petit Paysan", marquant ainsi ses débuts impressionnants sur la scène cinématographique française. 
+Un fait étonnant à propos de [[Sara Giraudeau]] est qu'elle a remporté le César du meilleur espoir féminin en 2018 pour son rôle dans le film "[[Petit Paysan]]", marquant ainsi ses débuts impressionnants sur la scène cinématographique française. 
 
 Ce succès l'a propulsée au-devant de la scène, et elle est depuis devenue une figure incontournable du cinéma français.
 

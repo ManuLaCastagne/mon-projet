@@ -44,6 +44,6 @@ Quel architecte a participé à la conception du [[Musée d'Orsay]] en 1986, un 
 
 Son œuvre est souvent caractérisée par une approche de l'architecture respectueuse de l’écologie et du patrimoine, un trait rare à son époque qui a contribué à sa renommée. 
 
-Un fait étonnant qui pourrait surprendre est sa collaboration avec [[Borja Huidobro]] sur la Bibliothèque nationale de France - site [[François-Mitterrand]], gagnée à l'issue d’un concours international en 1989. 
+Un fait étonnant qui pourrait surprendre est sa collaboration avec [[Borja Huidobro]] sur la [[Bibliothèque nationale]] de France - site [[François-Mitterrand]], gagnée à l'issue d’un concours international en 1989. 
 
 En plus de ses réalisations architecturales, [[Chemetov]] est également reconnu pour son engagement pédagogique à l'[[École nationale supérieure des Beaux-Arts]] de [[Paris]], où il a influencé de nombreuses générations d'architectes depuis 1970.

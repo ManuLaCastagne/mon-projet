@@ -36,7 +36,7 @@ Quel texte a ouvert cinq ports chinois, dont Canton et Shanghai, au commerce bri
 
 ###### Description
 
-Le [[Traité de Nankin]] a été signé le 29 août 1842 entre le [[Royaume-Uni]] et la [[Chine]], marquant la fin de la Première Guerre de l'opium. 
+Le [[Traité de Nankin]] a été signé le 29 août 1842 entre le [[Royaume-Uni]] et la [[Chine]], marquant la fin de la Première [[Guerre de l'Opium|Guerre de l'opium]]. 
 
 Ce traité a contraint la Chine à céder [[Hong Kong]] au Royaume-Uni, inaugurant une ère de concessions territoriales. 
 

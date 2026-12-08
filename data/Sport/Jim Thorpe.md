@@ -25,7 +25,7 @@ culture_g_justification: "Champion olympique controversé, athlète polyvalent e
 
 ###### Questions
 
-Quel athlète américain a remporté les épreuves du pentathlon et du décathlon aux Jeux Olympiques de [[Stockholm 1912]] avant de se voir retirer ses médailles pour des raisons de statut amateur ?
+Quel athlète américain a remporté les épreuves du pentathlon et du décathlon aux [[Jeux Olympiques]] de [[Stockholm 1912]] avant de se voir retirer ses médailles pour des raisons de statut amateur ?
 
 Quel athlète, aujourd'hui réhabilité, fut déchu en 1913 de son titre olympique de décathlon en raison d'une violation des règles d'amateurisme ?
 

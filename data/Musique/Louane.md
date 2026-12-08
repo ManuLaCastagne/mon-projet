@@ -30,7 +30,7 @@ culture_g_justification: "Personnalité très connue de la chanson et du cinéma
 
 ###### Questions
 
-Quel est le nom de l'artiste qui a remporté le [[César]] du Meilleur Espoir Féminin en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
+Quel est le nom de l'artiste qui a remporté le [[César]] du [[Meilleur Espoir Féminin]] en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
 
 Quelle chanteuse originaire d'[[Hénin-Beaumont]] a participé en 2009 à "[[L'école des stars]]" avant de se faire remarquer dans "[[The Voice]]" à 17 ans?
 

@@ -36,6 +36,6 @@ Quelle religieuse de la [[Congrégation des Filles de la Charité]] a eu des vis
 
 Elle est connue pour avoir eu des apparitions de la [[Vierge Marie]] en 1830, alors qu'elle était novice dans la communauté des Filles de la Charité à [[Paris]]. 
 
-Un fait étonnant concernant [[Sainte-Catherine Labouré]] est que son corps fut retrouvé intact lors de son exhumation en 1933, soit 57 ans après sa mort, ce qui est souvent considéré comme un signe de sa sainteté par l'Église catholique. 
+Un fait étonnant concernant [[Sainte-Catherine Labouré]] est que son corps fut retrouvé intact lors de son exhumation en 1933, soit 57 ans après sa mort, ce qui est souvent considéré comme un signe de sa sainteté par l'[[Église catholique]]. 
 
 Elle a été canonisée par le pape [[Pie XII]] en 1947, et sa fête est célébrée le 28 novembre.

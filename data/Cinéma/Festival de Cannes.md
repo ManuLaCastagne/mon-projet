@@ -5,7 +5,7 @@ revue_claude: 2026-12-03
 ---
 ###### Questions
 
-Quelle manifestation de cinéma, fondée en 1939 d'après une idée de Philippe Erlanger soumise à Jean Zay, vit sa première édition annulée par la guerre ?
+Quelle manifestation de cinéma, fondée en 1939 d'après une idée de Philippe Erlanger soumise à [[Jean Zay]], vit sa première édition annulée par la guerre ?
 ###### Description
 
 Le **festival de Cannes** a été fondé en 1946. Son principal initiateur est **[[Jean Zay]]**, ministre de l’Éducation nationale et des Beaux-Arts en France dans les années 1930. Il a eu l’idée de créer un festival international du film pour concurrencer la Mostra de Venise, dont les prix étaient de plus en plus influencés par les régimes fascistes.

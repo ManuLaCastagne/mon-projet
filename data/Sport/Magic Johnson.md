@@ -29,7 +29,7 @@ culture_g_justification: "Icône mondiale du basket, de la NBA et de la Dream Te
 
 Quel basketteur, champion olympique avec la [[Dream Team]] en 1992 et comptant parmi les meilleurs passeurs de la NBA était surnommé "Magic" ?
 
-Quel joueur de [[Basketball]] américain des [[Los Angeles Lakers]] a fait un retour inattendu aux [[Jeux olympiques]] de [[1992]] dans l'équipe surnommée la "Dream Team" après avoir annoncé sa retraite en [[1991]] ?
+Quel joueur de [[Basketball]] américain des [[Los Angeles Lakers]] a fait un retour inattendu aux [[Jeux olympiques]] de [[1992]] dans l'équipe surnommée la "[[Dream Team]]" après avoir annoncé sa retraite en [[1991]] ?
 
 Quel célèbre athlète a été nommé au [[NBA All-Star Game MVP]] deux fois, en [[1990]] et [[1992]], malgré avoir pris sa retraite entre ces deux événements ?
 

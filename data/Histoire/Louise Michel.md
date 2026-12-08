@@ -35,7 +35,7 @@ Qui est cette célèbre anarchiste française qui s'est engagée dans la lutte s
 
 ###### Description
 
-[[Louise Michel]], figure emblématique de la Commune de Paris, a joué un rôle déterminant en tant que militante anarchiste et féministe au cours du XIXe siècle. 
+[[Louise Michel]], figure emblématique de la [[Commune de Paris]], a joué un rôle déterminant en tant que militante anarchiste et féministe au cours du XIXe siècle. 
 
 Née le 29 mai [[1830]], elle fut l'une des rares femmes à prendre activement part aux événements de [[1871]], se battant avec les Communards sur les barricades et refusant toute amnistie lors de sa déportation en [[Nouvelle-Calédonie]]. 
 

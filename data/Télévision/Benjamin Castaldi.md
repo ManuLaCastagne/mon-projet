@@ -29,7 +29,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quel animateur de télévision et de radio rend hommage à Simone Signoret et [[Yves Montand]] auprès desquels il a grandi, dans le livre "Je vous ai tant aimés..." paru en février 2021 ? <!-- score: 7 -->
+Quel animateur de télévision et de radio rend hommage à [[Simone Signoret]] et [[Yves Montand]] auprès desquels il a grandi, dans le livre "Je vous ai tant aimés..." paru en février 2021 ? <!-- score: 7 -->
 
 Quel animateur présente sur [[M6]] les deux saisons de [[Loft Story (France)|Loft Story]], en 2001 et 2002 ?
 

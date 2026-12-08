@@ -34,7 +34,7 @@ Quel signal noir et blanc, agité à l'arrivée, marque la fin d'une course auto
 
 Le "drapeau à damier", souvent associé à la course automobile, est principalement utilisé pour signaler la fin d'une compétition. Il est devenu célèbre grâce aux courses organisées sur le circuit de [[NASCAR]] aux [[États-Unis]] ainsi qu'aux prestigieux [[Grand Prix de Formule 1]]. Une curiosité méconnue est que l'origine d'utilisation de ce drapeau remonterait à une course automobile à [[Grosse Pointe]], près de [[Détroit]], en [[1906]], bien que la pratique se soit répandue officiellement beaucoup plus tard dans les années 1930. 
 
-En [[1971]], [[Joyce Wilson]], la première femme à agiter le drapeau à damier dans une grande course, a fait ses débuts à [[Sebring International Raceway]], prouvant que le sport automobile n'était pas seulement une affaire d'hommes.
+En [[1971]], [[Joyce Wilson]], la [[première femme]] à agiter le drapeau à damier dans une grande course, a fait ses débuts à [[Sebring International Raceway]], prouvant que le sport automobile n'était pas seulement une affaire d'hommes.
 
 ###### Archives questions
 

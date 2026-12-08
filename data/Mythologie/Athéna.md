@@ -34,6 +34,6 @@ Quelle divinité, qui offrit l'olivier pour l'emporter sur [[Poséidon]], devint
 
 [[Athéna]] est la déesse grecque de la sagesse, de la stratégie guerrière et des arts, fille de [[Zeus]] et de [[Métis]]. Selon le mythe, [[Zeus]] avala [[Métis]] enceinte, et la déesse jaillit plus tard tout armée de son crâne.
 
-Elle disputa à [[Poséidon]] la protection de l'Attique : il fit jaillir une source salée, elle fit pousser un olivier, et les Athéniens la choisirent. Le [[Parthénon]], sur l'[[Acropole]], lui était dédié ; on la surnomme aussi Pallas, et son animal est la chouette.
+Elle disputa à [[Poséidon]] la protection de l'[[Attique]] : il fit jaillir une source salée, elle fit pousser un olivier, et les Athéniens la choisirent. Le [[Parthénon]], sur l'[[Acropole]], lui était dédié ; on la surnomme aussi Pallas, et son animal est la chouette.
 
 Protectrice des héros, elle guide [[Ulysse]] dans l'[[Odyssée]] et aide [[Persée]] à vaincre [[Méduse]], dont la tête orne ensuite son égide. Les Romains l'ont assimilée à [[Minerve]].

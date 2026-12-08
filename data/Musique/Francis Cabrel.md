@@ -45,7 +45,7 @@ Originaire d'[[Astaffort]], un petit village dans le sud-ouest de la France, Cab
 
 En 1994, son album *[[Samedi soir sur la Terre]]* a connu un succès phénoménal : certifié disque de diamant, il s'est vendu à plus de trois millions d'exemplaires, ce qui en fait l'un des albums les plus vendus de l'histoire de la musique française. 
 
-Un fait étonnant est que [[Francis Cabrel]], qui a appris l'anglais en traduisant les chansons de [[Bob Dylan]], n'a jamais enregistré de chanson en anglais ; il a reçu en 2010 la Grande médaille de la chanson française de l'Académie française.
+Un fait étonnant est que [[Francis Cabrel]], qui a appris l'anglais en traduisant les chansons de [[Bob Dylan]], n'a jamais enregistré de chanson en anglais ; il a reçu en 2010 la Grande médaille de la chanson française de l'[[Académie française]].
 
 ###### Archives questions
 

@@ -32,7 +32,7 @@ culture_g_justification: "Classique universel d’Hitchcock, associé à la scè
 
 Dans quel film sorti en 1960 et réalisé par [[Alfred Hitchcock]] célèbre-t-on la scène iconique de la douche avec [[Janet Leigh]] ?
 
-En 1960, dans quel thriller d'Alfred Hitchcock Anthony Perkins incarne-t-il un célibataire schizophrène et meurtrier ?
+En 1960, dans quel thriller d'[[Alfred Hitchcock]] [[Anthony Perkins]] incarne-t-il un célibataire schizophrène et meurtrier ?
 
 Dans quel chef-d'œuvre du cinéma noir et blanc utilise-t-on pour la première fois une musique de [[Bernard Herrmann]] marquante, notamment avec le son strident des cordes pendant une scène de meurtre ?
 

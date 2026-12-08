@@ -30,7 +30,7 @@ Dans quelle célèbre série de films français réalisée par [[Robert Lamoureu
 
 Quel film est devenu culte en 1973 en mettant en scène les inoubliables personnages de [[Chaudard]], [[Tassin]] et [[Pithivier]] ?
 
-Dans quelle série de films se déroulant pendant la Seconde Guerre mondiale Pierre Mondy incarne-t-il le sergent-chef [[Chaudard]] ?
+Dans quelle série de films se déroulant pendant la [[Seconde Guerre mondiale]] [[Pierre Mondy]] incarne-t-il le sergent-chef [[Chaudard]] ?
 
 ###### Description
 

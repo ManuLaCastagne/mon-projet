@@ -29,7 +29,7 @@ culture_g_justification: "Lieu mémoriel important de la Résistance française,
 
 ###### Questions
 
-Quel haut lieu de mémoire est traversé par un sentier historique ouvert en 2003, retraçant les événements marquants de la vie de milliers de résistants pendant la Seconde Guerre mondiale, situé à l'ouest de [[Paris]] ?
+Quel haut lieu de mémoire est traversé par un sentier historique ouvert en 2003, retraçant les événements marquants de la vie de milliers de résistants pendant la [[Seconde Guerre mondiale]], situé à l'ouest de [[Paris]] ?
 
 Quel site, situé à [[Suresnes]], a joué un rôle clé en France depuis sa construction en 1841 comme fort militaire, et est connu pour sa vue panoramique sur la capitale française ?
 
@@ -37,7 +37,7 @@ Quel monument commémoratif a été inauguré en 1960 par le président [[Charle
 
 ###### Description
 
-Le [[Mont Valérien]], situé à [[Suresnes]] dans les Hauts-de-Seine, est célèbre pour être le point culminant de la proche banlieue parisienne avec ses 162 mètres d'altitude.
+Le [[Mont Valérien]], situé à [[Suresnes]] dans les [[Hauts-de-Seine]], est célèbre pour être le point culminant de la proche banlieue parisienne avec ses 162 mètres d'altitude.
 
 Il est connu pour son mémorial dédié aux soldats morts pour la France, inauguré en 1960 par le président [[Charles de Gaulle]].
 

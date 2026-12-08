@@ -37,7 +37,7 @@ Quel auteur a participé à la [[Seconde Guerre mondiale]] dans la [[Résistance
 
 ###### Description
 
-[[Samuel Beckett]] est un dramaturge et écrivain irlandais né le 13 avril 1906 à Dublin et mort le 22 décembre 1989 à Paris. 
+[[Samuel Beckett]] est un dramaturge et écrivain irlandais né le 13 avril 1906 à [[Dublin]] et mort le 22 décembre 1989 à Paris. 
 
 Connu pour ses œuvres absurdes et minimalistes, il remporte le [[Prix Nobel de littérature]] en 1969 pour ses écrits qui, selon le jury, "ont transformé la misère de l'homme moderne en sa grandeur". 
 

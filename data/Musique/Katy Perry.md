@@ -34,7 +34,7 @@ Quelle chanteuse a percé en 2008 avec « I Kissed a Girl » ?
 
 Quelle chanteuse américaine a interprété la chanson "[[Firework]]" sortie en 2010 ? <!-- score: 8 -->
 
-Quelle chanteuse a été la première femme à placer cinq singles d'un même album en tête du [[Billboard Hot 100]] ?
+Quelle chanteuse a été la [[première femme]] à placer cinq singles d'un même album en tête du [[Billboard Hot 100]] ?
 
 ###### Description
 

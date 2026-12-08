@@ -32,7 +32,7 @@ Dans quel film de [[James Bond]], sorti en 1964, [[Sean Connery]] incarne-t-il l
 
 Quel long-métrage introduit la célèbre chanson interprétée par [[Shirley Bassey]], indissociable du film de [[James Bond]], diffusée pour la première fois en 1964 ?
 
-Dans quel James Bond de 1964 l'agent 007 est-il menacé par un laser et affronte-t-il l'homme de main [[Oddjob]] ?
+Dans quel [[James Bond]] de 1964 l'agent 007 est-il menacé par un laser et affronte-t-il l'homme de main [[Oddjob]] ?
 
 ###### Description
 

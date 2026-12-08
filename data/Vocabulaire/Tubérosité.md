@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quelle partie osseuse est souvent site d'attache pour les muscles, notamment sur l'os [[humérus]] ou le [[tibia]] ?
+Quelle partie osseuse est souvent site d'attache pour les muscles, notamment sur l'[[os]] [[humérus]] ou le [[tibia]] ?
 ###### Description
 
 La tubérosité est une caractéristique anatomique se présentant comme une proéminence ou une saillie osseuse notable, souvent essentielle pour l'attachement des muscles et des ligaments. 

@@ -43,4 +43,4 @@ Un fait étonnant et peu connu est que le record du monde masculin, établi par 
 
 La technique du lancer a évolué au fil des décennies, passant d'un lancer frontal à un lancer en rotation, augmentant ainsi les distances atteintes. 
 
-Un autre exploit remarquable est que la [[Soviétique]] [[Nina Ponomareva]] a été la première femme à remporter une médaille d'or olympique en lancer du disque en 1952 à [[Helsinki]].
+Un autre exploit remarquable est que la [[Soviétique]] [[Nina Ponomareva]] a été la [[première femme]] à remporter une médaille d'or olympique en lancer du disque en 1952 à [[Helsinki]].

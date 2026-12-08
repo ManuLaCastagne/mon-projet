@@ -36,7 +36,7 @@ Quel chef des troupes impériales a été tué en 1527 au début du sac de [[Rom
 
 ###### Description
 
-Le [[Connétable de Bourbon]], né [[Charles III de Bourbon]] en [[1490]], était un noble influent et ambitieux qui devint l'un des rares hommes à porter simultanément les titres de connétable de France et de duc de Bourbon. 
+Le [[Connétable de Bourbon]], né [[Charles III de Bourbon]] en [[1490]], était un noble influent et ambitieux qui devint l'un des rares hommes à porter simultanément les titres de [[connétable de France]] et de duc de Bourbon. 
 
 En [[1523]], s'opposant à [[François Ier]], il trahit son roi et passa au service de [[Charles Quint]], ce qui fut considéré comme une trahison retentissante à l'époque. 
 

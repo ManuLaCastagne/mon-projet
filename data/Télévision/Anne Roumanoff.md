@@ -27,7 +27,7 @@ culture_g_justification: "Humoriste française populaire et reconnaissable, surt
 
 ###### Questions
 
-De 1991 à 1997, quelle humoriste participe tous les dimanches matin à l'émission [[Rien à cirer]] sur France Inter présentée par [[Laurent Ruquier]] aux côtés notamment de [[Laurent Gerra]] ? <!-- score: 5 -->
+De 1991 à 1997, quelle humoriste participe tous les dimanches matin à l'émission [[Rien à cirer]] sur [[France Inter]] présentée par [[Laurent Ruquier]] aux côtés notamment de [[Laurent Gerra]] ? <!-- score: 5 -->
 ###### Description
 
 [[Anne Roumanoff]] est une humoriste et comédienne française très populaire, dont la carrière à la télévision a débuté dans les années 1980. 

@@ -35,7 +35,7 @@ revue_claude: 2026-12-08
 
 Quel cours d'eau a été traversé par [[Jules César]] en [[49 av. J.-C.]], marquant le début d'une guerre civile dans la [[République romaine]] ?
 
-Quel cours d'eau Jules César franchit-il en lançant, selon Suétone, « Alea jacta est » ?
+Quel cours d'eau [[Jules César]] franchit-il en lançant, selon Suétone, « Alea jacta est » ?
 
 ###### Description
 

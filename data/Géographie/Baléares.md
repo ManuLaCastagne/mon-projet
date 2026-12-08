@@ -34,7 +34,7 @@ revue_claude: 2026-12-08
 ![[Carte_Baléares.png]]
 ###### Questions
 
-Quelle communauté autonome espagnole a pour capitale Palma, sur l'île de Majorque ?
+Quelle communauté autonome espagnole a pour capitale Palma, sur l'île de [[Majorque]] ?
 
 ###### Description
 

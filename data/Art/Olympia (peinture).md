@@ -27,7 +27,7 @@ culture_g_justification: "Olympia est un tableau incontournable de Manet, centra
 
 ###### Questions
 
-En 1863, dans quel tableau Edouard Manet peint-il une femme nue allongée sur un lit, au côté d'une servante qui lui apporte des fleurs? <!-- score: 6 -->
+En 1863, dans quel tableau [[Edouard Manet]] peint-il une femme nue allongée sur un lit, au côté d'une servante qui lui apporte des fleurs? <!-- score: 6 -->
 
 Quel tableau célèbre du [[XIXe siècle]] représente une femme nue allongée sur un lit et un chat noir à ses pieds ?
 

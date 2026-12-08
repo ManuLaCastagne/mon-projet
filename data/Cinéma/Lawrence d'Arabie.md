@@ -39,7 +39,7 @@ Lors de la production de quel film l'acteur [[Peter O'Toole]] a-t-il gagné une 
 
 ###### Description
 
-[[Lawrence d'Arabie]] est un film réalisé par [[David Lean]] et sorti en 1962, mettant en vedette [[Peter O'Toole]] dans le rôle principal. Ce chef-d'œuvre cinématographique retrace la vie de [[T. E. Lawrence]], un officier britannique qui a joué un rôle clé lors de la Révolte arabe contre l'Empire ottoman pendant la Première Guerre mondiale.
+[[Lawrence d'Arabie]] est un film réalisé par [[David Lean]] et sorti en 1962, mettant en vedette [[Peter O'Toole]] dans le rôle principal. Ce chef-d'œuvre cinématographique retrace la vie de [[T. E. Lawrence]], un officier britannique qui a joué un rôle clé lors de la Révolte arabe contre l'Empire ottoman pendant la [[Première Guerre mondiale]].
 
 Aux [[Golden Globes]] 1963, le film remporte six prix, dont ceux du meilleur film dramatique et du meilleur réalisateur ; [[Omar Sharif]] et [[Peter O'Toole]] y partagent la révélation masculine de l'année.
 

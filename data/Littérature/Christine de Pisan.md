@@ -31,7 +31,7 @@ culture_g_justification: "Pionnière de l’écriture féminine et figure du Moy
 
 Quel auteur féministe a écrit [[La Cité des dames]] en 1405, une œuvre qui défie les stéréotypes sexistes de son époque en Europe médiévale ?
 
-Quelle poétesse et philosophe née en 1364 à [[Venise]], a passé la majeure partie de sa vie en France, devenant la première femme en Europe à vivre de sa plume ? <!-- score: 5 -->
+Quelle poétesse et philosophe née en 1364 à [[Venise]], a passé la majeure partie de sa vie en France, devenant la [[première femme]] en Europe à vivre de sa plume ? <!-- score: 5 -->
 
 Qui est l'autrice du célèbre poème en l'honneur de [[Jeanne d'Arc]], écrit en 1429, et considérée comme l'une des premières femmes écrivaines professionnelles de l'histoire occidentale ? <!-- score: 6 -->
 

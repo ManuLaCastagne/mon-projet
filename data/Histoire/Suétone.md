@@ -29,7 +29,7 @@ culture_g_justification: "Biographe romain classique, surtout rentable grâce au
 
 Quel historien romain, célèbre pour ses biographies des [[douze premiers empereurs]] de [[Rome]], a écrit "La vie des douze Césars" en [[121]] après J.-C. ?
 
-Quel écrivain, né sous le règne de l'empereur [[Néron]] en [[69]] après J.-C., est connu pour ses œuvres qui ont influencé la perception moderne de la vie des empereurs romains ? <!-- score: 4 -->
+Quel écrivain, né sous le règne de l'empereur [[Néron]] en [[69]] après J.-C., est connu pour ses œuvres qui ont influencé la perception moderne de la vie des [[Empereurs romains|empereurs romains]] ? <!-- score: 4 -->
 
 Quel biographe, secrétaire de l'empereur [[Hadrien]], a été prié d'écrire des commentaires sur la cour impériale et les premiers grands chefs de l'État ?
 
@@ -37,7 +37,7 @@ Quel biographe, secrétaire de l'empereur [[Hadrien]], a été prié d'écrire d
 
 [[Svétoni]], souvent connu sous le nom de Suétone, est un historien et biographe romain né en 69 ap. J.-C. et mort après 122 ap. J.-C. 
 
-Il est principalement célèbre pour son ouvrage "Les Douze Césars", qui offre des biographies détaillées des empereurs romains de [[Jules César]] à [[Domitien]]. 
+Il est principalement célèbre pour son ouvrage "Les Douze Césars", qui offre des biographies détaillées des [[Empereurs romains|empereurs romains]] de [[Jules César]] à [[Domitien]]. 
 
 Un fait étonnant à son sujet est que, bien que connu pour ses travaux littéraires sur les vies des empereurs, Suétone a aussi été secrétaire privé de l'empereur [[Hadrien]], position influente qui lui permettait un accès direct aux archives impériales. 
 

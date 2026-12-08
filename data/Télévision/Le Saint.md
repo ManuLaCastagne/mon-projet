@@ -36,7 +36,7 @@ Quelle série adapte les aventures de [[Simon Templar]], imaginées par le roman
 
 ###### Description
 
-[[Le Saint]], série télévisée britannique emblématique, a été diffusée pour la première fois entre [[1962]] et [[1969]], captivant les téléspectateurs avec les aventures du charismatique Simon Templar, un justicier au grand cœur. 
+[[Le Saint]], série télévisée britannique emblématique, a été diffusée pour la première fois entre [[1962]] et [[1969]], captivant les téléspectateurs avec les aventures du charismatique [[Simon Templar]], un justicier au grand cœur. 
 
 L'acteur [[Roger Moore]] a incarné le célèbre personnage, devenant ainsi une véritable icône avant d'endosser le rôle de [[James Bond]] dans les années 1970. 
 

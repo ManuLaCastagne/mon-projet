@@ -29,7 +29,7 @@ culture_g_justification: "Discipline olympique classique associée à Jesse Owen
 
 Quel sport pratiquait [[Bob Beamon]] lorsqu'il a établi un record du monde incroyable de 8,90 mètres aux [[Jeux olympiques d'été]] de [[1968]] à [[Mexico]] ?
 
-Dans quelle discipline [[Jesse Owens]] a-t-il remporté la médaille d'or aux Jeux olympiques de [[Berlin]] en [[1936]] avec un saut de 8,06 mètres, établissant un record olympique ?
+Dans quelle discipline [[Jesse Owens]] a-t-il remporté la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Berlin]] en [[1936]] avec un saut de 8,06 mètres, établissant un record olympique ?
 
 Lors de sa carrière sportive, dans quelle épreuve [[Jackie Joyner-Kersee]] a-t-elle excédé les 7 mètres, devenant ainsi une légende des [[Jeux olympiques]] et des [[Championnats du monde d'athlétisme]] ?
 

@@ -26,17 +26,17 @@ culture_g_justification: "Journaliste de guerre remarquable et épouse d’Hemin
 
 Quelle journaliste, célèbre pour avoir couvert presque tous les événements majeurs du XXe siècle, fut également reconnue pour être une des rares à décrire la libération du camp de [[Dachau]] en [[1945]] ?
 
-Quelle journaliste, ayant été la seule femme à couvrir le débarquement de Normandie, a été l'épouse d'Ernest Hemingway ?
+Quelle journaliste, ayant été la seule femme à couvrir le débarquement de Normandie, a été l'épouse d'[[Ernest Hemingway]] ?
 
 Qui a demandé le retrait de son nom, en [[1998]], de l'association des reporters de guerre pour mettre en avant l'indépendance journalistique au lieu de sa relation avec [[Ernest Hemingway]] ? <!-- score: 4 -->
 
-Quelle figure emblématique est devenue la première femme correspondante à couvrir le [[Débarquement de Normandie]] en [[1944]], en montant clandestinement sur un navire-hôpital ?
+Quelle figure emblématique est devenue la [[première femme]] correspondante à couvrir le [[Débarquement de Normandie]] en [[1944]], en montant clandestinement sur un navire-hôpital ?
 
 ###### Description
 
 [[Martha Gellhorn]] était une journaliste et correspondante de guerre américaine, née en 1908 et décédée en 1998, qui s'est distinguée par sa couverture de nombreux conflits au cours du XXe siècle. 
 
-Elle a écrit des reportages durant la guerre civile espagnole, la Seconde Guerre mondiale, le Viêt Nam et bien d'autres, devenant ainsi l'une des premières femmes à s'imposer dans le journalisme de guerre. 
+Elle a écrit des reportages durant la guerre civile espagnole, la [[Seconde Guerre mondiale]], le Viêt Nam et bien d'autres, devenant ainsi l'une des premières femmes à s'imposer dans le journalisme de guerre. 
 
 Un fait peu connu est qu'elle a été la seule femme à débarquer sur les plages de Normandie le 6 juin 1944, se cachant dans les toilettes d'un navire-hôpital pour couvrir cet événement historique. 
 

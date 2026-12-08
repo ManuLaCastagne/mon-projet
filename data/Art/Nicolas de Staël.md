@@ -39,7 +39,7 @@ Quel peintre, connu pour ses œuvres abstraites et ses innovations dans le domai
 
 [[Nicolas de Staël]] est un peintre d'origine russe qui a marqué l'art du XXe siècle avec son style unique mêlant abstraction et figuration. 
 
-Né en 1914 à Saint-Pétersbourg, il émigre en France en 1938, où son œuvre gagne en notoriété après la Seconde Guerre mondiale. 
+Né en 1914 à Saint-Pétersbourg, il émigre en France en 1938, où son œuvre gagne en notoriété après la [[Seconde Guerre mondiale]]. 
 
 Fait étonnant, en 1954, lors d'une exposition à [[New York]], il vend toutes les toiles exposées en une seule journée, un exploit rare à l'époque. 
 

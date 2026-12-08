@@ -41,4 +41,4 @@ En 1990, Sinéad O'Connor a une courte aventure avec [[Anthony Kiedis]], le chan
 
 Fait étonnant, en 1992, [[Sinéad O'Connor]] a déchiré une photo du [[Pape Jean-Paul II]] lors de l'émission [[Saturday Night Live]], provoquant une vaste controverse mondiale qui a fortement impacté sa carrière. 
 
-Elle a également été la première femme à remporter le [[Prix de la Meilleure Interprète Internationale]] aux [[MTV Video Music Awards]] en 1990, un exploit rare pour une artiste de cette époque.
+Elle a également été la [[première femme]] à remporter le [[Prix de la Meilleure Interprète Internationale]] aux [[MTV Video Music Awards]] en 1990, un exploit rare pour une artiste de cette époque.

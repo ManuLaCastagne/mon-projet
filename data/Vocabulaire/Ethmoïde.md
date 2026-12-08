@@ -24,7 +24,7 @@ Quel [[os]], situé entre les [[cavités nasales]] et le [[cerveau]], est crucia
 
 ###### Description
 
-L'[[ethmoïde]] est un os de la base du crâne, situé entre les cavités nasales et la partie antérieure du cerveau. 
+L'[[ethmoïde]] est un [[os]] de la base du crâne, situé entre les cavités nasales et la partie antérieure du cerveau. 
 
 Il joue un rôle essentiel dans le soutien des structures nasales et dans la séparation de la fosse nasale de la cavité crânienne. 
 

@@ -29,7 +29,7 @@ culture_g_justification: "Pionnière française de l'aviation, régulièrement c
 
 Quelle aviatrice française établit un record de vitesse en 1934 en atteignant 445 km/h ?
 
-Qui est devenue la première femme à recevoir à titre posthume la Médaille de l'Aéronautique en 1936 pour ses réalisations dans l'aviation ?
+Qui est devenue la [[première femme]] à recevoir à titre posthume la Médaille de l'Aéronautique en 1936 pour ses réalisations dans l'aviation ?
 
 Quelle pionnière de l'aviation a réussi à battre huit records du monde entre 1933 et [[1934]] ?
 
@@ -39,6 +39,6 @@ Quelle pionnière de l'aviation a réussi à battre huit records du monde entre 
 
 En 1934, elle établit un record mondial de vitesse sur 1000 kilomètres à bord d'un [[Caudron Rafale C.450]], atteignant une vitesse moyenne de 409 km/h. 
 
-Peu savent que la même année, [[Hélène Boucher]] devint la première femme à remporter le prestigieux diplôme de "Pilote de chasse" délivré par l'Aéro-Club de [[France]], un exploit qui suscita l'admiration internationale. 
+Peu savent que la même année, [[Hélène Boucher]] devint la [[première femme]] à remporter le prestigieux diplôme de "Pilote de chasse" délivré par l'Aéro-Club de [[France]], un exploit qui suscita l'admiration internationale. 
 
 Malheureusement, sa carrière fut tragiquement interrompue lorsqu'elle perdit la vie dans un accident d'avion le 30 novembre 1934, à seulement 26 ans.

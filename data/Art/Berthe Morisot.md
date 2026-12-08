@@ -31,7 +31,7 @@ Quelle peintre ayant pris une part importante au mouvement impressionniste, éta
 
 Quel membre féminin du groupe des [[Impressionnistes]], née en 1841 à [[Bourges]], a réalisé des œuvres qui figuraient dans presque toutes les expositions du mouvement entre 1874 et 1886 ?
 
-Quelle peintre, mariée en 1874 à Eugène [[Manet]], le frère d'[[Edouard Manet]], a été la première femme à intégrer le groupe des [[Impressionnistes]] ?
+Quelle peintre, mariée en 1874 à Eugène [[Manet]], le frère d'[[Edouard Manet]], a été la [[première femme]] à intégrer le groupe des [[Impressionnistes]] ?
 
 Qui a été l'artiste dont le tableau "Jeune Fille Étendue" a atteint un prix de vente record pour une femme peintre lors de sa vente aux enchères en 2013 ?
 

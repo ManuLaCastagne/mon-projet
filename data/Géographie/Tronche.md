@@ -41,7 +41,7 @@ Dans quelle commune de l'[[Isère]] le musée Hébert occupe-t-il la maison fami
 
 Le village de [[Tronche]] est situé dans le département de l'[[Isère]], dans la région [[Auvergne-Rhône-Alpes]], et bénéficie d'une vue imprenable sur la chaîne de montagnes de [[Belledonne]]. 
 
-Un fait étonnant, et peu connu, est que [[Tronche]] abrite également le plus grand cimetière militaire américain de la Première Guerre mondiale en France, situé dans la nécropole nationale de [[Saint-Pierre-de-Mésage]], à quelques kilomètres de là, où sont enterrés plus de 2 930 soldats, inaugurée officiellement en 1923. 
+Un fait étonnant, et peu connu, est que [[Tronche]] abrite également le plus grand cimetière militaire américain de la [[Première Guerre mondiale]] en France, situé dans la nécropole nationale de [[Saint-Pierre-de-Mésage]], à quelques kilomètres de là, où sont enterrés plus de 2 930 soldats, inaugurée officiellement en 1923. 
 
 Cet endroit pittoresque est aussi remarquable pour son jardin botanique, nommé l'[[Arboretum de la Balme]], où l'on peut découvrir plus de 300 espèces de plantes provenant du monde entier. 
 

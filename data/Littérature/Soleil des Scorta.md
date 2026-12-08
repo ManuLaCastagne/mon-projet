@@ -38,7 +38,7 @@ Quel roman de [[Laurent Gaudé]] a pour cadre le village de Montepuccio, dans le
 
 ###### Description
 
-[[Soleil des Scorta]] est un roman de [[Laurent Gaudé]], publié en 2004, qui a remporté le prestigieux Prix Goncourt la même année. 
+[[Soleil des Scorta]] est un roman de [[Laurent Gaudé]], publié en 2004, qui a remporté le prestigieux [[Prix Goncourt]] la même année. 
 
 Située en Italie, l'histoire de la famille Scorta s'étend sur près d'un siècle et met en lumière les épreuves et les réussites de cette lignée dans le petit village de [[Montepuccio]]. 
 

@@ -34,7 +34,7 @@ Quel accord a cédé le Roussillon à la France et prévu le mariage de [[Louis 
 
 ###### Description
 
-Le [[Traité des Pyrénées]] a été signé le 7 novembre 1659 entre [[Louis XIV]] de France et le [[roi Philippe IV d'Espagne]], marquant la fin de la guerre de Trente Ans entre la France et l'Espagne. 
+Le [[Traité des Pyrénées]] a été signé le 7 novembre 1659 entre [[Louis XIV]] de France et le [[roi Philippe IV d'Espagne]], marquant la fin de la [[guerre de Trente Ans]] entre la France et l'Espagne. 
 
 Cet accord historique a permis à la France d'annexer le Roussillon et une partie de la Cerdagne, déplaçant ainsi la frontière entre les deux royaumes au travers des [[Pyrénées]], comme le suggère le nom du traité. 
 

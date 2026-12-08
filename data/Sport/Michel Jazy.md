@@ -37,7 +37,7 @@ Quel légendaire athlète a décroché le titre européen du 5000 mètres à [[B
 
 [[Michel Jazy]] est un athlète français renommé, né à [[Lille]] le 13 juin 1936. 
 
-C'est sur la scène internationale qu'il se distingue en remportant la médaille d'argent au 1500 mètres aux Jeux olympiques de [[Rome]] en 1960. 
+C'est sur la scène internationale qu'il se distingue en remportant la médaille d'argent au 1500 mètres aux [[Jeux Olympiques|Jeux olympiques]] de [[Rome]] en 1960. 
 
 Un fait étonnant à propos de [[Michel Jazy]] est qu'il a établi un record du monde en 1965 sur le 2000 mètres avec un temps impressionnant de 4 minutes 56 secondes 2/10, une performance rarement égalée. 
 

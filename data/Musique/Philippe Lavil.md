@@ -28,7 +28,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel chanteur a interprété « Kolé séré » en duo avec [[Jocelyne Béroard]] en 1986 ?
+Quel chanteur a interprété « [[Kolé séré]] » en duo avec [[Jocelyne Béroard]] en 1986 ?
 
 Quel chanteur né en [[Martinique]] a connu le succès en 1982 avec « Il tape sur des bambous » ?
 

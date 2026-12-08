@@ -41,7 +41,7 @@ Chef-lieu du département, la ville de [[Laon]] est perchée sur une colline qui
 
 [[La Thiérache]], une région naturelle de l'Aisne, est connue pour ses églises fortifiées uniques, dont certaines datent du XVIe siècle, élément architectural typique conçu pour protéger les habitants des envahisseurs. 
 
-Fait étonnant : en 2012, le village de [[Rozoy-sur-Serre]] dans l'Aisne a planté un arbre commémoratif en l'honneur de [[Amelia Earhart]], l'aviatrice américaine qui s'est posée près de là en 1928 lors de son retour triomphal après avoir été la première femme à traverser l'[[Océan Atlantique]] en avion en équipage.
+Fait étonnant : en 2012, le village de [[Rozoy-sur-Serre]] dans l'Aisne a planté un arbre commémoratif en l'honneur de [[Amelia Earhart]], l'aviatrice américaine qui s'est posée près de là en 1928 lors de son retour triomphal après avoir été la [[première femme]] à traverser l'[[Océan Atlantique]] en avion en équipage.
 
 ###### Archives questions
 

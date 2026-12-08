@@ -32,11 +32,11 @@ revue_claude: 2026-11-24
 
 Quel acteur incarne Bambino aux côtés de [[Terence Hill]] dans On l'appelle Trinita (1970) ?
 
-Quel acteur italien, de son vrai nom Carlo Pedersoli, a nagé pour l'Italie aux Jeux olympiques d'[[Helsinki]] en 1952 ?
+Quel acteur italien, de son vrai nom Carlo Pedersoli, a nagé pour l'Italie aux [[Jeux Olympiques|Jeux olympiques]] d'[[Helsinki]] en 1952 ?
 
 ###### Description
 
-[[Bud Spencer]], de son vrai nom Carlo Pedersoli, est né le 31 octobre 1929 à [[Naples]], en [[Italie]]. Il est surtout connu pour ses rôles dans des comédies d'action aux côtés de [[Terence Hill]], avec qui il forme un duo iconique du cinéma italien, débutant dans les années 1960 et culminant avec des films comme "[[Trinita]]" en 1970. Spencer, également champion de natation, a participé aux Jeux olympiques de [[Helsinki]] en 1952 et de [[Melbourne]] en 1956, avant de débuter sa carrière d'acteur. Il est décédé le 27 juin 2016 à Rome, laissant derrière lui une filmographie riche et diversifiée qui continue de captiver des générations de fans à travers le monde.
+[[Bud Spencer]], de son vrai nom Carlo Pedersoli, est né le 31 octobre 1929 à [[Naples]], en [[Italie]]. Il est surtout connu pour ses rôles dans des comédies d'action aux côtés de [[Terence Hill]], avec qui il forme un duo iconique du cinéma italien, débutant dans les années 1960 et culminant avec des films comme "[[Trinita]]" en 1970. Spencer, également champion de natation, a participé aux [[Jeux Olympiques|Jeux olympiques]] de [[Helsinki]] en 1952 et de [[Melbourne]] en 1956, avant de débuter sa carrière d'acteur. Il est décédé le 27 juin 2016 à Rome, laissant derrière lui une filmographie riche et diversifiée qui continue de captiver des générations de fans à travers le monde.
 
 ###### Archives questions
 

@@ -35,7 +35,7 @@ Quel ingénieur, mathématicien et politicien, membre éminent du [[Comité de S
 
 ###### Description
 
-[[Lazare Carnot]] (1753-1823) était un homme politique et ingénieur militaire français, souvent surnommé l'« Organisateur de la Victoire » pour son rôle crucial au sein du Comité de Salut Public pendant la [[Révolution française]] en 1793. 
+[[Lazare Carnot]] (1753-1823) était un homme politique et ingénieur militaire français, souvent surnommé l'« Organisateur de la Victoire » pour son rôle crucial au sein du [[Comité de salut public|Comité de Salut Public]] pendant la [[Révolution française]] en 1793. 
 
 Une de ses réalisations les moins connues est son influence sur les fortifications, ayant conçu celles de la ville de [[Anvers]] en 1814, qui furent, un temps, considérées comme imprenables. 
 

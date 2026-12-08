@@ -28,7 +28,7 @@ culture_g_justification: "Grande puissance mondiale et vaste pays, très fréque
 
 Quel pays revendique la ville la plus septentrionale d'Amérique, [[Alert]], située à seulement 817 kilomètres du [[Pôle Nord]] ?
 
-De quel vaste pays d'Amérique du Nord Mickael Jean, une ancienne journaliste, a-t-elle été la première femme gouverneur général de l'OIF ?
+De quel vaste pays d'Amérique du Nord Mickael Jean, une ancienne journaliste, a-t-elle été la [[première femme]] gouverneur général de l'OIF ?
 
 Quel pays possède un drapeau surnommé "l'[[unifolié]]" ?
 

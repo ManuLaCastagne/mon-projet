@@ -38,7 +38,7 @@ Quelle autrice de bande dessinée réalise en 2014 « [[The Voices]] », film qu
 
 ###### Description
 
-[[Marjane Satrapi]] est une réalisatrice et auteure franco-iranienne, renommée pour son film d'animation "[[Persepolis]]" sorti en 2007, qui est une adaptation de sa propre bande dessinée autobiographique. Ce film a été acclamé par la critique et a remporté le Prix du Jury au Festival de Cannes en 2007. Elle a également réalisé le film "[[Poulet aux prunes]]" en 2011, basé sur une autre de ses bandes dessinées, qui raconte l'histoire d'un musicien à [[Téhéran]] dans les années 1950. En 2020, [[Marjane Satrapi]] a dirigé "[[Radioactive]]", un biopic sur [[Marie Curie]], mettant en lumière la vie et les découvertes de la célèbre scientifique dans le domaine de la radioactivité.
+[[Marjane Satrapi]] est une réalisatrice et auteure franco-iranienne, renommée pour son film d'animation "[[Persepolis]]" sorti en 2007, qui est une adaptation de sa propre bande dessinée autobiographique. Ce film a été acclamé par la critique et a remporté le Prix du Jury au [[Festival de Cannes]] en 2007. Elle a également réalisé le film "[[Poulet aux prunes]]" en 2011, basé sur une autre de ses bandes dessinées, qui raconte l'histoire d'un musicien à [[Téhéran]] dans les années 1950. En 2020, [[Marjane Satrapi]] a dirigé "[[Radioactive]]", un biopic sur [[Marie Curie]], mettant en lumière la vie et les découvertes de la célèbre scientifique dans le domaine de la radioactivité.
 
 ###### Archives questions
 

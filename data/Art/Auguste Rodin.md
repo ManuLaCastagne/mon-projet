@@ -42,6 +42,6 @@ Quel sculpteur, souvent en partenariat avec [[Camille Claudel]], a été au cent
 
 Après plusieurs échecs pour intégrer l'École des Beaux-Arts de Paris, il commence sa carrière en travaillant pour d'autres sculpteurs avant de se faire remarquer pour ses œuvres personnelles.
 
-Un fait étonnant est que [[Auguste Rodin]] a refusé d'accepter la Légion d'honneur en 1875, la plus haute distinction française, affirmant qu'il ne voulait pas être associé à quelque récompense que ce soit avant que son art ne parle de lui-même.
+Un fait étonnant est que [[Auguste Rodin]] a refusé d'accepter la [[Légion d'honneur]] en 1875, la plus haute distinction française, affirmant qu'il ne voulait pas être associé à quelque récompense que ce soit avant que son art ne parle de lui-même.
 
 Une de ses œuvres les plus notoires reste "Le Penseur", réalisée d'abord en 1880, et qui a été exposée dans de nombreuses collections du monde entier, confirmant son statut d'icône culturelle.

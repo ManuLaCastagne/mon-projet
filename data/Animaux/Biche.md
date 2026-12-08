@@ -36,4 +36,4 @@ Les biches jouent un rôle crucial dans les écosystèmes en régulant la végé
 
 Un fait étonnant est que les biches, tout comme les cerfs, subissent une mue biannuelle de leur pelage, mais c'est le changement de couleur et d'épaisseur au fil des saisons qui est le plus marquant, garantissant une adaptation optimale aux températures extérieures. 
 
-Il est intéressant de noter qu'en 1971, une biche a survécu à une chute spectaculaire de plus de 30 mètres au Wyoming, devenant une des rares histoires documentées de survie à une telle chute dans le règne animal.
+Il est intéressant de noter qu'en 1971, une biche a survécu à une chute spectaculaire de plus de 30 mètres au [[Wyoming]], devenant une des rares histoires documentées de survie à une telle chute dans le règne animal.

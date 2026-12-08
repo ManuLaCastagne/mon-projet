@@ -32,7 +32,7 @@ Quel long-métrage, inspiré d'un livre de [[Elizabeth McNeill]] publié en 1978
 
 Dans quel film des années 80 trouve-t-on une bande originale avec des morceaux de [[Joe Cocker]] et de [[Bryan Ferry]], contribuant à son atmosphère envoûtante ?
 
-Quel film de 1986 comprend une célèbre scène de strip-tease effectué sur la chanson "You can leave your hat on" de Joe Cocker ?
+Quel film de 1986 comprend une célèbre scène de strip-tease effectué sur la chanson "[[You Can Leave Your Hat On|You can leave your hat on]]" de [[Joe Cocker]] ?
 
 ###### Description
 

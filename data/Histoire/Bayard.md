@@ -34,7 +34,7 @@ Quel militaire et homme d'armes mort en [[1524]] lors de la campagne d'[[Italie]
 
 ###### Description
 
-[[Bayard]], surnommé le "Chevalier sans peur et sans reproche", est une figure emblématique de l'histoire de France, né en [[1476]] à [[Pontcharra]] et mort en [[1524]]. 
+[[Bayard]], surnommé le "[[Chevalier sans peur et sans reproche]]", est une figure emblématique de l'histoire de France, né en [[1476]] à [[Pontcharra]] et mort en [[1524]]. 
 
 Il a servi sous le règne de [[Charles VIII]], [[Louis XII]] et [[François Ier]], se distinguant notamment lors des guerres d'Italie, ce qui témoigne de sa loyauté et de sa bravoure à travers plusieurs règnes successifs. 
 

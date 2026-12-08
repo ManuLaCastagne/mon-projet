@@ -37,7 +37,7 @@ Quel athlète a établi un record en remportant le [[Tour des Flandres]] à deux
 
 [[Mathieu van der Poel]] est né à [[Capelle aan den IJssel]], aux Pays-Bas, le 19 janvier 1995 et est un coureur cycliste d'origine néerlandaise réputé pour ses performances en cyclo-cross, VTT et cyclisme sur route. 
 
-Descendant d'une famille emblématique dans le monde du cyclisme, il est le petit-fils de [[Raymond Poulidor]], une légende du Tour de France, et le fils d'[[Adrie van der Poel]], champion de cyclo-cross. 
+Descendant d'une famille emblématique dans le monde du cyclisme, il est le petit-fils de [[Raymond Poulidor]], une légende du [[Tour de France]], et le fils d'[[Adrie van der Poel]], champion de cyclo-cross. 
 
 En 2019, [[Mathieu van der Poel]] a réalisé un exploit notable en remportant l'[[Amstel Gold Race]] après avoir comblé un écart de plus de 30 secondes dans les derniers kilomètres, une performance rare dans les classiques cyclistes modernes. 
 

@@ -29,7 +29,7 @@ culture_g_justification: "Groupe phare de la Motown et de la soul, associé à d
 
 ###### Questions
 
-Quel groupe légendaire de [[Motown]], formé en 1960, est connu pour ses succès comme "My Girl" et fait partie des classiques indémodables du [[R&B]] ?
+Quel groupe légendaire de [[Motown]], formé en 1960, est connu pour ses succès comme "[[My Girl]]" et fait partie des classiques indémodables du [[R&B]] ?
 
 Quel groupe a été le premier de [[Motown]] à remporter un [[Grammy Award]] en 1969 avec leur chanson "Cloud Nine" ?
 

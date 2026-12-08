@@ -35,6 +35,6 @@ Quelle pionnière de la télévision française a été la première speakerine 
 
 Elle marqua l'histoire en devenant la première speakerine de télévision en France en 1949, ouvrant la voie à de nombreuses femmes dans le domaine audiovisuel. 
 
-Un fait étonnant à propos de [[Jacqueline Joubert]] est qu'elle fut également la première femme à réaliser l'émission culte de l'époque, le [[Télé Dimanche]], en 1953. 
+Un fait étonnant à propos de [[Jacqueline Joubert]] est qu'elle fut également la [[première femme]] à réaliser l'émission culte de l'époque, le [[Télé Dimanche]], en 1953. 
 
 Après avoir quitté son rôle de speakerine, elle contribua à l'émergence de grands programmes télévisés pour la jeunesse, notamment en tant que directrice des programmes jeunesse à l'[[ORTF]] et plus tard à [[Antenne 2]], lançant des émissions emblématiques telles que [[Récré A2]] dans les années 1970.

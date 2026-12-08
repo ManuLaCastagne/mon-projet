@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Quel État américain abrite la [[Vallée de la Mort]], le point le plus bas d'Amérique du Nord, situé à 86 mètres sous le niveau de la mer ?
 
-Dans quel État américain se trouve le General Sherman, séquoia géant du parc national de Sequoia ?
+Dans quel État américain se trouve le [[General Sherman]], séquoia géant du parc national de Sequoia ?
 
 Dans quel État américain la découverte d'or à Sutter's Mill, en 1848, déclenche-t-elle une ruée ?
 

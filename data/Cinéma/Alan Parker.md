@@ -30,7 +30,7 @@ revue_claude: 2026-11-23
 
 ###### Questions
 
-En 1978, à quel réalisateur doit-on 'Midnight Express' se déroulant dans une prison d'Istanbul ?
+En 1978, à quel réalisateur doit-on '[[Midnight Express]]' se déroulant dans une prison d'[[Istanbul]] ?
 
 En 1980, qui a réalisé [[Fame]], un film musical acclamé qui a même donné naissance à une série télévisée populaire ? <!-- score: 2 -->
 

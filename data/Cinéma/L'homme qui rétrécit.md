@@ -21,7 +21,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Dans quel film de 2025 Jean Dujardin rétrécit-il ?
+Dans quel film de 2025 [[Jean Dujardin]] rétrécit-il ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ culture_g_justification: "Roman majeur de Giono, régulièrement relié au chol�
 
 ###### Questions
 
-En 1951, quel roman de Jean Giono met en scène le colonel Angelo Pardi dans la Provence du 19e siècle touchée par le choléra ?
+En 1951, quel roman de [[Jean Giono]] met en scène le colonel Angelo Pardi dans la Provence du 19e siècle touchée par le choléra ?
 
 Quel roman de [[Jean Giono]], publié en 1951, raconte les péripéties de [[Angelo Pardi]] pendant une épidémie de choléra en [[Provence]] ?
 

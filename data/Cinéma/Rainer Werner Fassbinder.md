@@ -38,7 +38,7 @@ Quel cinéaste allemand reçoit l'Ours d'or en 1982 pour « Le Secret de Veronik
 
 ###### Description
 
-[[Rainer Werner Fassbinder]] a été une figure emblématique du cinéma allemand, laissant une empreinte indélébile avec sa filmographie prolifique, notamment durant les années 1970. Né en 1945, il a réalisé plus de 40 films avant sa mort prématurée en 1982. Son œuvre phare, "[[Le Mariage de Maria Braun]]" sorti en 1979, explore les conséquences de la Seconde Guerre mondiale sur la société allemande. Collaborant souvent avec l'actrice [[Hanna Schygulla]], Fassbinder a su créer un style visuel unique et des récits poignants, soulevant des questions sociales et politiques.
+[[Rainer Werner Fassbinder]] a été une figure emblématique du cinéma allemand, laissant une empreinte indélébile avec sa filmographie prolifique, notamment durant les années 1970. Né en 1945, il a réalisé plus de 40 films avant sa mort prématurée en 1982. Son œuvre phare, "[[Le Mariage de Maria Braun]]" sorti en 1979, explore les conséquences de la [[Seconde Guerre mondiale]] sur la société allemande. Collaborant souvent avec l'actrice [[Hanna Schygulla]], Fassbinder a su créer un style visuel unique et des récits poignants, soulevant des questions sociales et politiques.
 
 ###### Archives questions
 

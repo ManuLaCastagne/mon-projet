@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Dans quel film de 1979 [[Clint Eastwood]] incarne-t-il le détenu [[Frank Morris]] ?
 
-Quel film de [[Don Siegel]], sorti en 1979, raconte l'évasion d'une prison de la baie de San Francisco ?
+Quel film de [[Don Siegel]], sorti en 1979, raconte l'évasion d'une prison de la baie de [[San Francisco]] ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ culture_g_justification: "Assassin de Trotski identifié par un épisode spectac
 
 Quel est le nom de l'assassin de [[Léon Trotski]] en [[1940]] ?
 
-Le 20 août 1940, quel agent secret, envoyé par l'URSS, gagne la confiance de Léon Trotski et assassine ce dernier au Mexique ?
+Le 20 août 1940, quel agent secret, envoyé par l'URSS, gagne la confiance de [[Léon Trotski]] et assassine ce dernier au Mexique ?
 
 Qui a été décoré de l'[[Ordre de Lénine]] par [[Josef Staline]] pour le meurtre de [[Trotski]] ?
 

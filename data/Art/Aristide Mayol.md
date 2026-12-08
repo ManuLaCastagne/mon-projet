@@ -30,7 +30,7 @@ culture_g_justification: "Sculpteur important de la modernité française, mais 
 
 ###### Questions
 
-Quel sculpteur français, célèbre pour ses représentations de figures féminines, a été choisi en 1923 pour réaliser un monument commémorant les disparus de la Première Guerre mondiale à [[Port-Vendres]] ? 
+Quel sculpteur français, célèbre pour ses représentations de figures féminines, a été choisi en 1923 pour réaliser un monument commémorant les disparus de la [[Première Guerre mondiale]] à [[Port-Vendres]] ? 
 
 Quel artiste a vu son œuvre [[La Méditerranée]] acquis par l'État français en 1896 pour le [[Musée du Luxembourg]], marquant un tournant dans sa carrière ?
 

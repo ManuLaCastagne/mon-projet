@@ -28,10 +28,10 @@ culture_g_justification: "Film français récompensé à Cannes et associé à A
 
 ###### Questions
 
-Quel film réalisé par [[Robin Campillo]] en 2017 avec Adèle Haenel a remporté le Grand Prix du Festival de Cannes ?
+Quel film réalisé par [[Robin Campillo]] en 2017 avec [[Adèle Haenel]] a remporté le [[Grand Prix du Festival de Cannes]] ?
 
 Dans quel long-métrage français de 2017 réalisé par Robin Campillo le groupe activiste [[Act Up-Paris]] luttant contre le SIDA est-il mis en lumière à travers les années 1990 ?
 
 ###### Description
 
-[[120 battements par minute]] est un film dramatique français réalisé par [[Robin Campillo]], sorti en 2017. Ce long-métrage retrace le combat du groupe militant [[Act Up-Paris]] dans les années 1990 pour sensibiliser à l'épidémie de [[SIDA]] en France. Le film a été présenté au Festival de Cannes en 2017, où il a remporté le [[Grand Prix du Festival de Cannes]]. Parmi les acteurs principaux, on retrouve [[Nahuel Pérez Biscayart]], [[Arnaud Valois]] et [[Adèle Haenel]], tous salués pour leurs performances poignantes.
+[[120 battements par minute]] est un film dramatique français réalisé par [[Robin Campillo]], sorti en 2017. Ce long-métrage retrace le combat du groupe militant [[Act Up-Paris]] dans les années 1990 pour sensibiliser à l'épidémie de [[SIDA]] en France. Le film a été présenté au [[Festival de Cannes]] en 2017, où il a remporté le [[Grand Prix du Festival de Cannes]]. Parmi les acteurs principaux, on retrouve [[Nahuel Pérez Biscayart]], [[Arnaud Valois]] et [[Adèle Haenel]], tous salués pour leurs performances poignantes.

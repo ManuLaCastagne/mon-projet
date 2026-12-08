@@ -40,7 +40,7 @@ Quelle ville a vu la naissance du compositeur célèbre [[Fryderyk Chopin]] en [
 
 [[Gdansk]] est une ville portuaire située au nord de la [[Pologne]], sur la côte de la mer [[Baltique]], connue pour être un centre économique et culturel majeur de la région. 
 
-Historiquement, [[Gdansk]] a été un point de convergence important, étant un membre clé de la Ligue hanséatique au Moyen Âge, et a joué un rôle stratégique pendant la Seconde Guerre mondiale, marquée par le début du conflit en 1939 lors de l'attaque allemande sur la ville. 
+Historiquement, [[Gdansk]] a été un point de convergence important, étant un membre clé de la Ligue hanséatique au Moyen Âge, et a joué un rôle stratégique pendant la [[Seconde Guerre mondiale]], marquée par le début du conflit en 1939 lors de l'attaque allemande sur la ville. 
 
 Un fait étonnant que peu connaissent est que [[Gdansk]] abrite le plus grand chantier naval d'Europe, où [[Lech Wałęsa]] et le mouvement [[Solidarnosc]] ont pris naissance en 1980, influençant le mouvement antisoviétique dans toute l'Europe de l'Est. 
 

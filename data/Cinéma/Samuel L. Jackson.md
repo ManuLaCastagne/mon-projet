@@ -31,7 +31,7 @@ culture_g_justification: Même référence que Samuel L. Jackson, incontournable
 
 Qui joue dans l'univers cinématographique de [[Marvel]] pour la première fois en 2008 en tant que [[Nick Fury]], le directeur de [[S.H.I.E.L.D.]] dans le film [[Iron Man]] ? <!-- score: 5 -->
 
-Quel acteur afro-américain né en 1948, a tourné dans de nombreux films de Quentin Tarantino, notamment dans "[[Jackie Brown]]" et "[[Les Huit Salopards]]" ?
+Quel acteur afro-américain né en 1948, a tourné dans de nombreux films de [[Quentin Tarantino]], notamment dans "[[Jackie Brown]]" et "[[Les Huit Salopards]]" ?
 ###### Description
 
 [[Samuel L. Jackson]], acteur emblématique du [[cinéma]] américain, a été découvert par le public dans les années 1990 grâce à ses rôles marquants dans des films tels que [[Pulp Fiction]] en 1994, réalisé par [[Quentin Tarantino]]. 

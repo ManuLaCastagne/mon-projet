@@ -29,13 +29,13 @@ culture_g_justification: "Classique d'aventure hollywoodien porté par Bogart et
 
 Quel film réalisé par [[John Huston]] en 1951 mettant en scène [[Humphrey Bogart]] et [[Katharine Hepburn]] a été tourné en grande partie en Afrique et raconte l'histoire d'un bateau naviguant sur une rivière africaine pendant la [[Première Guerre mondiale]] ?
 
-En 1952, dans quel film de John Huston dont l'action se déroule en [[Afrique]], Humphrey Bogart incarne-t-il le capitaine d'un vieux bateau ?
+En 1952, dans quel film de [[John Huston]] dont l'action se déroule en [[Afrique]], [[Humphrey Bogart]] incarne-t-il le capitaine d'un vieux bateau ?
 
 Quel film centré sur l'odyssée d'un bateau à vapeur sur une rivière dans la jungle africaine a permis à [[Humphrey Bogart]] de remporter l'Oscar du meilleur acteur en 1952 ? <!-- score: 3 -->
 
 ###### Description
 
-[[African Queen]] est un film d'aventure sorti en 1951, réalisé par [[John Huston]]. L'intrigue se déroule au début de la Première Guerre mondiale, en 1914, et suit le voyage périlleux de l'héroïne [[Rose Sayer]], interprétée par [[Katharine Hepburn]], et du capitaine [[Charlie Allnut]], incarné par [[Humphrey Bogart]], à bord d'un petit bateau sur une rivière africaine.
+[[African Queen]] est un film d'aventure sorti en 1951, réalisé par [[John Huston]]. L'intrigue se déroule au début de la [[Première Guerre mondiale]], en 1914, et suit le voyage périlleux de l'héroïne [[Rose Sayer]], interprétée par [[Katharine Hepburn]], et du capitaine [[Charlie Allnut]], incarné par [[Humphrey Bogart]], à bord d'un petit bateau sur une rivière africaine.
 
 [[Humphrey Bogart]] a d'ailleurs remporté l'[[Oscar du meilleur acteur]] pour son rôle dans ce film en 1952, marquant son unique victoire aux Oscars tout au long de sa carrière. 
 

@@ -45,6 +45,6 @@ Quelle île est le site du village pittoresque de [[Oia]], célèbre pour ses co
 
 Le principal village de l'île, [[Fira]], offre une vue imprenable sur la mer Égée et se compose de maisons blanchies à la chaux, typiques de l'architecture des Cyclades. 
 
-Un fait étonnant sur [[Santorin]] est qu'elle abrite l'un des plus vieux vignobles du monde; en effet, la tradition viticole sur l'île remonte à plus de 3 500 ans, avec des cépages uniques comme l'Assyrtiko.
+Un fait étonnant sur [[Santorin]] est qu'elle abrite l'un des plus vieux vignobles du monde; en effet, la tradition viticole sur l'île remonte à plus de 3 500 ans, avec des [[Cépages|cépages]] uniques comme l'Assyrtiko.
 
 En 1956, un séisme de magnitude 7,7 a frappé l'île, causant des dommages significatifs et forçant de nombreuses familles à quitter [[Santorin]], un événement qui a marqué durablement l'histoire contemporaine de l'île.

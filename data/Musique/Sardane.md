@@ -39,7 +39,7 @@ Quel genre musical collectif, se dansant en [[ronde]], est joué lors de grands 
 
 La [[Sardane]] est une danse traditionnelle catalane qui se pratique en rond sur une musique éponyme. 
 
-Cette musique, qui accompagne la danse, utilise des instruments spécifiques tels que la [[tenora]] et le [[flaviol]], les deux étant des éléments cruciaux de la [[cobla]], l'ensemble instrumental traditionnel en Catalogne. 
+Cette musique, qui accompagne la danse, utilise des instruments spécifiques tels que la [[tenora]] et le [[flaviol]], les deux étant des éléments cruciaux de la [[cobla]], l'ensemble instrumental traditionnel en [[Catalogne]]. 
 
 Un fait étonnant à propos de la Sardane est qu'elle a été déclarée "danse nationale de la Catalogne" dès le début du XXe siècle, précisément en 1906, témoignant de son importance culturelle dans la région. 
 

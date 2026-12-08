@@ -34,7 +34,7 @@ Qui était surnommé "The Brockton Blockbuster" et a participé à son dernier c
 Quel boxeur né en 1923 a inspiré la série de films [[Rocky (film)]] ?
 ###### Description
 
-[[Rocky Marciano]], né le 1er septembre 1923 à [[Brockton]], dans l'État du Massachusetts, est une véritable légende de la boxe. 
+[[Rocky Marciano]], né le 1er septembre 1923 à [[Brockton]], dans l'État du [[Massachusetts]], est une véritable légende de la boxe. 
 
 Il est le seul champion du monde poids lourd à avoir pris sa retraite invaincu, avec un record impressionnant de 49 victoires, dont 43 par KO, de 1947 à 1955. 
 

@@ -37,7 +37,7 @@ Qui a été intronisé au [[Temple de la renommée UCI]] en [[2002]], étant not
 
 Le cycliste sur piste français [[Daniel Morelon]] est né à [[Bourg-en-Bresse]] le 24 juillet 1944. 
 
-Il est particulièrement célèbre pour ses performances aux Jeux Olympiques, où il a remporté trois médailles d'or en 1968 à [[Mexico]] et en 1972 à [[Munich]]. 
+Il est particulièrement célèbre pour ses performances aux [[Jeux Olympiques]], où il a remporté trois médailles d'or en 1968 à [[Mexico]] et en 1972 à [[Munich]]. 
 
 Un fait étonnant est que Morelon, en plus de ses exploits olympiques, a également été entraîneur national de la Chine en 2000, contribuant au développement du cyclisme en Asie. 
 

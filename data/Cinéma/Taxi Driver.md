@@ -39,6 +39,6 @@ Quel succès cinématographique des années 70 a été nominé pour quatre [[Osc
 
 Ce film a propulsé [[Robert De Niro]] au rang de superstar grâce à sa performance intense dans le rôle de [[Travis Bickle]], un vétéran du [[Vietnam]] devenu chauffeur de taxi. 
 
-Fait étonnant, lors du [[Festival de Cannes]] en 1976, [[Taxi Driver]] a obtenu la Palme d'Or alors que sa victoire a déclenché une vive polémique, certains membres du jury s'étant montrés perplexes quant à sa violence. 
+Fait étonnant, lors du [[Festival de Cannes]] en 1976, [[Taxi Driver]] a obtenu la [[Palme d'or|Palme d'Or]] alors que sa victoire a déclenché une vive polémique, certains membres du jury s'étant montrés perplexes quant à sa violence. 
 
 Une autre anecdote notable est que la réplique mythique "You talkin' to me?" de [[De Niro]] a été improvisée, devenant depuis l'une des citations les plus célèbres du cinéma.

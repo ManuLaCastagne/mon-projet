@@ -30,7 +30,7 @@ revue_claude: 2026-12-01
 
 Quel nom a pris en 1619 la seigneurie tourangelle de Maillé, érigée en duché pour [[Charles d'Albert]] ?
 
-Quel favori de [[Louis XIII]] est devenu connétable de France en 1621 ?
+Quel favori de [[Louis XIII]] est devenu [[connétable de France]] en 1621 ?
 
 ###### Description
 

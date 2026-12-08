@@ -41,6 +41,6 @@ Quelle artiste a été la [[première femme]] à se produire à l'[[Olympia (sal
 
 Elle a adopté le nom de scène [[Barbara]] en 1958, en hommage à sa grand-mère paternelle, et est devenue célèbre grâce à des titres inoubliables tels que "[[L'Aigle noir]]" et "[[Nantes]]". 
 
-Fait étonnant, peu connu : elle a été la première femme à obtenir, en 1996, le Grand Prix National de la Chanson du Ministère de la Culture, soulignant son impact durable sur la musique française.
+Fait étonnant, peu connu : elle a été la [[première femme]] à obtenir, en 1996, le Grand Prix National de la Chanson du Ministère de la Culture, soulignant son impact durable sur la musique française.
 
 Elle a influencé de nombreux artistes, et sa discographie reste une référence, notamment son album "Barbara chante Barbara" sorti en 1964, qui a consolidé sa renommée.

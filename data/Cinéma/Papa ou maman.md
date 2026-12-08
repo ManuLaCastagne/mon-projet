@@ -27,7 +27,7 @@ culture_g_justification: "Comédie française populaire et reconnaissable par so
 
 ###### Questions
 
-En 2015, dans quel film Marina Foïs et Laurent Lafitte incarnent-ils 2 parents qui se séparent mais qui ne souhaitent pas avoir la garde de leurs enfants, ce qui est un présupposé un peu étonnant ?
+En 2015, dans quel film [[Marina Foïs]] et [[Laurent Lafitte]] incarnent-ils 2 parents qui se séparent mais qui ne souhaitent pas avoir la garde de leurs enfants, ce qui est un présupposé un peu étonnant ?
 
 Quel film français sorti en 2015 met en scène un couple en pleine procédure de divorce qui se bat pour ne pas avoir la garde de leurs enfants ?
 

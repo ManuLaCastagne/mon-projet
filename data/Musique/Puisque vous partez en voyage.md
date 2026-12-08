@@ -26,7 +26,7 @@ culture_g_justification: "Classique de la chanson française surtout utile pour 
 ![[Pasted image 20250505192929.png]]
 ###### Questions
 
-En 2000, quelle chanson composée dans les années 30 par Mireille et Jean Nohain, [[Françoise Hardy]] et [[Jacques Dutronc]] ont-ils reprise en duo ?
+En 2000, quelle chanson composée dans les années 30 par Mireille et [[Jean Nohain]], [[Françoise Hardy]] et [[Jacques Dutronc]] ont-ils reprise en duo ?
 
 ###### Description
 

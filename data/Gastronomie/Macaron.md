@@ -8,5 +8,5 @@ culture_g_justification: "Pâtisserie mondialement connue, associée à la Franc
 ---
 ###### Questions 
 
-Petit gâteau dont le nom d'origine italienne désigne aussi un insigne, ma recette aurait été apportée en France par Catherine de Médicis.
+Petit gâteau dont le nom d'origine italienne désigne aussi un insigne, ma recette aurait été apportée en France par [[Catherine de Médicis]].
 

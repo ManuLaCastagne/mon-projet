@@ -29,7 +29,7 @@ Quel personnage légendaire, représentant la bravoure excessive, a inspiré le 
 
 ###### Description
 
-Le mot "Rodomont" est une [[antonomase]] trouve son origine dans la littérature épique italienne, notamment dans le poème "Orlando furioso" écrit par [[Ludovico Ariosto]]. 
+Le mot "Rodomont" est une [[antonomase]] trouve son origine dans la littérature épique italienne, notamment dans le poème "[[Orlando furioso]]" écrit par [[Ludovico Ariosto]]. 
 
 Dans cette œuvre, Rodomont est un personnage de guerrier sarrasin, célèbre pour sa bravoure mais aussi pour ses fanfaronnades et son manque de modestie.
 

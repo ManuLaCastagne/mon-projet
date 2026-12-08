@@ -37,7 +37,7 @@ Quelle artiste a été membre du groupe [[Destiny's Child]] avant de lancer sa c
 
 [[Beyoncé]] Knowles, née en 1981 à [[Houston]], est une artiste polyvalente et influente, reconnue mondialement pour sa carrière musicale et ses performances scéniques spectaculaires. 
 
-En 2013, elle est devenue la première femme noire de l'histoire à remporter le prestigieux prix International Artist à la cérémonie des [[American Music Awards]]. 
+En 2013, elle est devenue la [[première femme]] noire de l'histoire à remporter le prestigieux prix International Artist à la cérémonie des [[American Music Awards]]. 
 
 Mariée à [[Jay-Z]] depuis 2008, le couple est souvent désigné sous le nom de [[The Carters]] et est connu pour ses contributions significatives à l'industrie musicale et ses œuvres caritatives. 
 

@@ -35,7 +35,7 @@ Quel fils de [[Jacob]] est né après que [[Rachel]] ait longtemps été stéril
 
 ###### Description
 
-[[Benjamin]], fils cadet de [[Jacob]] et de [[Rachel]], est une figure emblématique de l'Ancien Testament, dont la naissance est liée à la ville de [[Bethléem]] autour de 1700 avant Jésus-Christ. 
+[[Benjamin]], fils cadet de [[Jacob]] et de [[Rachel]], est une figure emblématique de l'[[Ancien Testament]], dont la naissance est liée à la ville de [[Bethléem]] autour de 1700 avant Jésus-Christ. 
 
 Un fait intriguant à propos de [[Benjamin]] est qu'il est l'ancêtre de la tribu d'Israël portant son nom, qui sera impliquée dans le premier conflit interne mentionné dans la Bible, notoire pour son intensité et ses conséquences sur les autres tribus. 
 

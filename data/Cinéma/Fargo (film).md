@@ -24,14 +24,14 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel film des [[Frères Coen]], sorti en 1996, met en scène [[Frances McDormand]] en cheffe de police enceinte qui enquête dans le Minnesota ?
+Quel film des [[Frères Coen]], sorti en 1996, met en scène [[Frances McDormand]] en cheffe de police enceinte qui enquête dans le [[Minnesota]] ?
 
-Pour quel film Joel Coen a-t-il reçu le prix de la mise en scène au Festival de Cannes 1996 ?
+Pour quel film Joel Coen a-t-il reçu le prix de la mise en scène au [[Festival de Cannes]] 1996 ?
 
 Dans quel film un vendeur de voitures joué par [[William H. Macy]] engage-t-il deux malfrats pour faire enlever sa femme ?
 
 ###### Description
 
-[[Fargo (film)|Fargo]] est un film américano-britannique coécrit et coréalisé par les [[Frères Coen]], sorti en 1996. [[Frances McDormand]] y incarne une cheffe de la police locale, enceinte, qui enquête sur des meurtres commis près de Brainerd, dans le Minnesota.
+[[Fargo (film)|Fargo]] est un film américano-britannique coécrit et coréalisé par les [[Frères Coen]], sorti en 1996. [[Frances McDormand]] y incarne une cheffe de la police locale, enceinte, qui enquête sur des meurtres commis près de Brainerd, dans le [[Minnesota]].
 
 L'enquête la mène à un directeur commercial de concession automobile ([[William H. Macy]]) qui a engagé deux malfrats ([[Steve Buscemi]] et Peter Stormare) pour faire enlever sa femme et réclamer une rançon à son beau-père. Le titre vient de la ville de Fargo, où se déroule la première scène. Présenté à Cannes en 1996, le film vaut à Joel Coen le prix de la mise en scène ; il entre au National Film Registry en 2006.

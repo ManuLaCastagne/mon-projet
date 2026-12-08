@@ -39,6 +39,6 @@ Quel militaire est connu pour avoir sécurisé la position française dans le [[
 
 Il est surtout connu pour son rôle en tant que gouverneur général de [[Madagascar]] de 1896 à 1905, où il mit en place une politique de pacification et de développement des infrastructures. 
 
-Un fait étonnant concernant [[Joseph Gallieni]] est qu'il a joué un rôle crucial lors de la Première Guerre mondiale, notamment dans la bataille de la [[Culture générale/Marne]] en 1914, où sa décision d'utiliser les taxis parisiens pour transporter des troupes renforts est créditée d'avoir aidé à arrêter l'avance allemande.
+Un fait étonnant concernant [[Joseph Gallieni]] est qu'il a joué un rôle crucial lors de la [[Première Guerre mondiale]], notamment dans la bataille de la [[Culture générale/Marne]] en 1914, où sa décision d'utiliser les taxis parisiens pour transporter des troupes renforts est créditée d'avoir aidé à arrêter l'avance allemande.
 
 En reconnaissance de ses contributions, [[Joseph Gallieni]] a été posthumément nommé maréchal de France en 1921, une distinction rarement accordée à titre posthume.

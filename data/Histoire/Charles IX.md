@@ -27,7 +27,7 @@ culture_g_justification: "Roi associé à la Saint-Barthélemy, à l’édit de 
 
 ###### Questions
 
-Quel roi de France a instauré l'édit de [[Roussillon]] qui a fixé la date du Nouvel An au 1er janvier à partir de [[1564]] ? 
+Quel roi de France a instauré l'édit de [[Roussillon]] qui a fixé la date du [[Nouvel an|Nouvel An]] au 1er janvier à partir de [[1564]] ? 
 
 Quel monarque a été impliqué dans les événements tragiques de la [[Saint-Barthélemy]] en [[1572]] ? 
 

@@ -38,6 +38,6 @@ Quel membre de la famille royale a épousé l'actrice américaine [[Meghan Markl
 
 Membre de la famille royale britannique, duc de [[Sussex]], il a servi dans l'armée britannique pendant dix ans, ayant notamment été déployé en [[Afghanistan]] en 2007 et 2008. 
 
-Un fait étonnant à son sujet est qu'il est devenu le premier membre de la famille royale à visiter le Pôle Nord en 2011, une aventure dans le cadre d'une expédition caritative. 
+Un fait étonnant à son sujet est qu'il est devenu le premier membre de la famille royale à visiter le [[Pôle Nord]] en 2011, une aventure dans le cadre d'une expédition caritative. 
 
 En 2018, il a épousé [[Meghan Markle]], actrice américaine, lors d'une cérémonie suivie dans le monde entier, marquant ainsi une nouvelle ère pour la monarchie britannique.

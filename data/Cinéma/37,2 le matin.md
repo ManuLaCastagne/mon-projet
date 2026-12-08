@@ -28,7 +28,7 @@ Quel film réalisé par [[Jean-Jacques Beineix]] en [[1986]] est basé sur le ro
 
 Quel long-métrage, mettant en vedette [[Béatrice Dalle]] et [[Jean-Hugues Anglade]], a été nominé pour le [[César]] du meilleur film en [[1987]] ?
 
-Quel long métrage français, nommé à l’Oscar du meilleur film en langue étrangère en 1987, doit son titre à la température corporelle supposée de son héroïne Betty lorsqu’elle est amoureuse, selon une croyance évoquée dans le roman de Philippe Djian ?
+Quel long métrage français, nommé à l’Oscar du meilleur film en langue étrangère en 1987, doit son titre à la température corporelle supposée de son héroïne Betty lorsqu’elle est amoureuse, selon une croyance évoquée dans le roman de [[Philippe Djian]] ?
 
 ###### Description
 

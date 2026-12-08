@@ -44,6 +44,6 @@ Dans quel pays se trouve le sommet le plus haut du continent océanique, le [[Mo
 
 La capitale de la [[Nouvelle-Zélande]] est [[Wellington]], bien que la plus grande ville soit [[Auckland]], connue pour sa tour emblématique, la [[Sky Tower]]. 
 
-Un fait étonnant à propos de la [[Nouvelle-Zélande]] est que son décalage horaire peut la faire être l'un des premiers pays à accueillir le Nouvel An, car elle est positionnée près de la ligne internationale de changement de date. 
+Un fait étonnant à propos de la [[Nouvelle-Zélande]] est que son décalage horaire peut la faire être l'un des premiers pays à accueillir le [[Nouvel an|Nouvel An]], car elle est positionnée près de la ligne internationale de changement de date. 
 
 En 1893, la [[Nouvelle-Zélande]] est devenue le premier pays au monde à accorder le droit de vote aux femmes, une avancée majeure pour les droits civiques à l’époque.

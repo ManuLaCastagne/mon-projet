@@ -38,7 +38,7 @@ Quel groupe de punk rock français, formé en 1983, est mené par un chanteur lo
 
 Les [[Wampas]] sont un groupe de punk rock français fondé en 1983 par le charismatique chanteur [[Didier Wampas]]. 
 
-Connu pour son style excentrique et ses performances scéniques déjantées, le groupe a su se forger un public fidèle grâce à des titres iconiques comme "Manu Chao" et "Rimini". 
+Connu pour son style excentrique et ses performances scéniques déjantées, le groupe a su se forger un public fidèle grâce à des titres iconiques comme "[[Manu Chao]]" et "Rimini". 
 
 Fait étonnant : en 2003, leur album "Never trust a guy who after having been a punk, is now playing electro" a inclus un titre, "Chirac en prison", qui a suscité des remous politiques à l'époque et alimenté le débat public. 
 

@@ -36,7 +36,7 @@ Quel sport équestre désigne-t-on par le sigle CSO ?
 
 Le [[Saut d'obstacles]], une discipline spectaculaire de l'[[équitation]], est né au XIXe siècle et a été particulièrement popularisé par le Concours de [[Paris]] dès 1866.  
 
-Un fait étonnant est que le cavalier italien [[Piero d'Inzeo]] a participé à huit Jeux olympiques consécutifs de 1948 à 1976, un record très difficile à égaler dans ce sport exigeant.  
+Un fait étonnant est que le cavalier italien [[Piero d'Inzeo]] a participé à huit [[Jeux Olympiques|Jeux olympiques]] consécutifs de 1948 à 1976, un record très difficile à égaler dans ce sport exigeant.  
 
 Parmi les villes marquantes pour ce sport, [[Hickstead]] en Angleterre est célèbre pour son prestigieux concours, réputé comme un équivalent équestre du [[Wimbledon]].  
 

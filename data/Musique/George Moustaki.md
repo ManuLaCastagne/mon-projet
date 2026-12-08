@@ -38,10 +38,10 @@ Quel musicien a été un grand ami et collaborateur de [[Serge Reggiani]], contr
 
 ###### Description
 
-[[George Moustaki]] était un auteur-compositeur-interprète, né le 3 mai 1934 à Alexandrie, qui a marqué la chanson française avec son style poétique et dépouillé. 
+[[George Moustaki]] était un auteur-compositeur-interprète, né le 3 mai 1934 à [[Alexandrie]], qui a marqué la chanson française avec son style poétique et dépouillé. 
 
 Il a collaboré avec de nombreux artistes de renom tels que [[Édith Piaf]] pour qui il a écrit la célèbre chanson "Milord" en 1959. 
 
 Fait étonnant, [[George Moustaki]] a enregistré son album "Le Métèque" entièrement en une seule journée, en 1969, ce qui est peu commun dans l'industrie musicale. 
 
-En 1973, il a remporté le Grand Prix de l'Académie Charles Cros, consacrant ainsi son impact durable sur la musique francophone.
+En 1973, il a remporté le Grand Prix de l'Académie [[Charles Cros]], consacrant ainsi son impact durable sur la musique francophone.

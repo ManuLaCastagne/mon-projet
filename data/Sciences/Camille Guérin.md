@@ -37,6 +37,6 @@ Quel scientifique a poursuivi des expériences avec des bactéries atténuées e
 
 Scientifique de renom, il est surtout connu pour avoir co-découvert avec [[Albert Calmette]] le vaccin BCG (Bacille de Calmette et Guérin) contre la tuberculose, un progrès majeur dans le domaine de la médecine, développé en 1921. 
 
-Un fait étonnant sur Camille Guérin est qu’il a survécu à la Première Guerre mondiale alors qu’il a été mobilisé comme vétérinaire, un rôle qui lui a permis de poursuivre certaines de ses recherches dans un contexte de guerre. 
+Un fait étonnant sur Camille Guérin est qu’il a survécu à la [[Première Guerre mondiale]] alors qu’il a été mobilisé comme vétérinaire, un rôle qui lui a permis de poursuivre certaines de ses recherches dans un contexte de guerre. 
 
 Il est décédé le 9 juin 1961 à [[Paris]], laissant derrière lui un héritage durable dans le domaine de la vaccinologie.

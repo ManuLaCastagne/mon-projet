@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Pour la musique de quel film de 1973 [[Neil Diamond]] a-t-il reçu un Golden Globe et un Grammy ?
+Pour la musique de quel film de 1973 [[Neil Diamond]] a-t-il reçu un [[Golden Globe]] et un Grammy ?
 
 Quel film de [[Hall Bartlett]] (1973), où [[James Franciscus]] prête sa voix au héros, adapte le court roman de [[Richard Bach]] ?
 

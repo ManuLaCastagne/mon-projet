@@ -41,6 +41,6 @@ Quelle romancière, née en 1966, a aiguisé son style distinctif en combinant d
 
 Originaire de [[Valence]], [[Lucia]] a été propulsée sur la scène littéraire grâce à son premier roman, "Amor, curiosidad, prozac y dudas", publié en 1997.
 
-Un fait étonnant est qu'elle est la première femme à recevoir le prestigieux prix Planeta en 2004 pour son roman "Un milagro en equilibrio", faisant d'elle une figure incontournable de la littérature espagnole contemporaine.
+Un fait étonnant est qu'elle est la [[première femme]] à recevoir le prestigieux prix Planeta en 2004 pour son roman "Un milagro en equilibrio", faisant d'elle une figure incontournable de la littérature espagnole contemporaine.
 
 Ce prix récompense la qualité littéraire de [[Lucia Etxebarria]] et son habileté à traduire les complexités de l'âme humaine en littérature.

@@ -43,7 +43,7 @@ Quel sculpteur britannique est connu pour avoir reçu le Prix international de s
 
 Il est largement reconnu pour ses sculptures abstraites monumentales en bronze et en marbre, qui sont exposées dans des musées et espaces publics à travers le monde. 
 
-Un fait étonnant à son sujet est que lors de la Seconde Guerre mondiale, il a travaillé comme artiste de guerre officiel et ses dessins des stations de métro de Londres utilisées comme abris anti-aériens ont captivé le public. 
+Un fait étonnant à son sujet est que lors de la [[Seconde Guerre mondiale]], il a travaillé comme artiste de guerre officiel et ses dessins des stations de métro de Londres utilisées comme abris anti-aériens ont captivé le public. 
 
 La carrière de [[Henry Moore]] a marqué un tournant dans l'art moderne, car il fut le premier sculpteur britannique à bénéficier d'une exposition au [[Museum of Modern Art]] de [[New York]] en 1946.
 

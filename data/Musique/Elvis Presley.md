@@ -43,7 +43,7 @@ Qui est devenu sergent dans l'armée américaine en 1960 après avoir interrompu
 
 [[Elvis Presley]] est une icône incontournable de la musique rock'n'roll, ayant lancé sa carrière en 1954 avec le label [[Sun Records]]. 
 
-Bien que ses débuts aient eu lieu à [[Memphis]], c'est en 1956 qu'il atteint la célébrité internationale grâce à son single "Heartbreak Hotel", devenant un succès fulgurant. 
+Bien que ses débuts aient eu lieu à [[Memphis]], c'est en 1956 qu'il atteint la célébrité internationale grâce à son single "[[Heartbreak Hotel]]", devenant un succès fulgurant. 
 
 Fait étonnant, [[Elvis]] est également reconnu pour avoir tenu le record du plus grand nombre d'albums certifiés or et platine par la [[RIAA]] jusqu'à ce jour dans la catégorie rock masculin. 
 

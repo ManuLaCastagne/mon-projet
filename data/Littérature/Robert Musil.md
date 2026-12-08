@@ -39,7 +39,7 @@ Quel auteur autrichien est né en 1880 à [[Klagenfurt]] et a connu une carrièr
 
 [[Robert Musil]] est né le 6 novembre 1880 à [[Klagenfurt]], en [[Autriche]], et est souvent associé à la modernité littéraire aux côtés d'autres grands noms tels que [[Franz Kafka]] et [[Marcel Proust]]. 
 
-Son œuvre la plus emblématique, [[L'Homme sans qualités]], est un roman inachevé publié en 1930, qui explore les complexités de la vie et de la société à la veille de la Première Guerre mondiale.
+Son œuvre la plus emblématique, [[L'Homme sans qualités]], est un roman inachevé publié en 1930, qui explore les complexités de la vie et de la société à la veille de la [[Première Guerre mondiale]].
 
 Fait étonnant, Robert Musil a d'abord été ingénieur, ayant obtenu un diplôme en mécanique en 1901 à l'[[Université Technique de Berlin]], avant de se tourner vers la littérature, ce qui reflète une rare combinaison de compétences.
 

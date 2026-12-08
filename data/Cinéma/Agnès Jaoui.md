@@ -29,7 +29,7 @@ culture_g_justification: "Figure importante du cinéma français, exploitable pa
 
 A quelle actrice doit-on la réalisation des films "Le Goût des autres" en 2001 et "Place publique" en 2018 ?
 
-Quelle actrice, scénariste et réalisatrice, connue pour sa collaboration avec Jean-Pierre Bacri ? Ils ont adapté ensemble leurs propres pièces de théâtre et ont travaillé pour [[Alain Resnais]].
+Quelle actrice, scénariste et réalisatrice, connue pour sa collaboration avec [[Jean-Pierre Bacri]] ? Ils ont adapté ensemble leurs propres pièces de théâtre et ont travaillé pour [[Alain Resnais]].
 
 ###### Description
 

@@ -33,4 +33,4 @@ Quel est le nom de l'athlète qui, lors de [[Montréal 1976]], a obtenu le premi
 
 [[Nadia Comaneci]] est née à [[Onești]], en Roumanie, le 12 novembre 1961. 
 
-Elle est devenue une légende du sport en 1976, à l'âge de 14 ans, lors des Jeux olympiques d'été de [[Montréal]], en obtenant le premier score parfait de 10.0 en gymnastique. 
+Elle est devenue une légende du sport en 1976, à l'âge de 14 ans, lors des [[Jeux Olympiques|Jeux olympiques]] d'été de [[Montréal]], en obtenant le premier score parfait de 10.0 en gymnastique. 
