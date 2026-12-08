@@ -37,6 +37,6 @@ Quel joueur, ayant évolué de 1965 à 1986, a remporté neuf fois le championna
 
 Cet athlète exceptionnel a passé la majeure partie de sa carrière en tant que joueur et entraîneur à l'[[ASVEL]], un club situé à [[Villeurbanne]], remportant au total huit titres de Champion de France entre 1966 et 1981. 
 
-Fait étonnant, [[Alain Gilles]] a été élu meilleur joueur français du siècle par la Fédération Française de [[Basket-ball|Basket-Ball]] en 2004, une distinction honorifique soulignant son impact durable sur le sport. 
+Fait étonnant, [[Alain Gilles]] a été élu meilleur joueur français du siècle par la Fédération Française de Basket-Ball en 2004, une distinction honorifique soulignant son impact durable sur le sport. 
 
 Peu de gens savent qu'il a également représenté l'équipe de France de basketball à 159 reprises, marquant un total de 2 514 points au cours de sa carrière internationale.

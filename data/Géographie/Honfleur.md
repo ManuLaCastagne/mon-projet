@@ -30,9 +30,9 @@ revue_claude: 2026-12-08
 ![[Carte_Honfleur.png]]
 ###### Questions
 
-Quelle commune du [[Calvados]] possède une église Sainte-Catherine bâtie en bois après la guerre de Cent Ans ?
+Quelle commune du Calvados possède une église Sainte-Catherine bâtie en bois après la guerre de Cent Ans ?
 
-Quel port du [[Calvados]], aux maisons couvertes d'ardoises, a été maintes fois peint par Courbet, Boudin, Monet et Jongkind ?
+Quel port du Calvados, aux maisons couvertes d'ardoises, a été maintes fois peint par Courbet, Boudin, Monet et Jongkind ?
 
 De quel port normand Samuel de Champlain part-il pour des voyages, dont l'un aboutit à la fondation de Québec ?
 ###### Description

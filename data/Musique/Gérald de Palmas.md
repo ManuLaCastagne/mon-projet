@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel chanteur né à [[La Réunion]] a connu son premier succès en 1994 avec « [[Sur la route]] » ?
+Quel chanteur né à [[La Réunion]] a connu son premier succès en 1994 avec « Sur la route » ?
 
 Quel chanteur a écrit pour [[Johnny Hallyday]] la chanson « Marie » en 2002 ?
 

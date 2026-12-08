@@ -41,6 +41,6 @@ Quel figure emblématique de la bourgeoisie française, condamné en 1451 et emp
 
 Né en 1395 à [[Bourges]], il devint en 1436 le Grand Argentier de France, une position clé qui lui permit d'accumuler une immense fortune et d’initier de vastes réseaux commerciaux à travers l'Europe et la Méditerranée. 
 
-Un fait étonnant à propos de [[Jacques Cœur]] est qu'il fut l'un des premiers Européens à établir des relations commerciales avec l'[[Empire ottoman]], à une époque où de telles entreprises étaient rares, marquant ainsi un tournant dans les échanges orient-occident.
+Un fait étonnant à propos de [[Jacques Cœur]] est qu'il fut l'un des premiers Européens à établir des relations commerciales avec l'Empire ottoman, à une époque où de telles entreprises étaient rares, marquant ainsi un tournant dans les échanges orient-occident.
 
 En 1451, cependant, sa chute fut aussi spectaculaire que son ascension, puisqu'il fut arrêté et emprisonné sur l'ordre du roi, soupçonné de malversations et de trahison, événement survenu trois ans avant sa mort en exil en 1456.

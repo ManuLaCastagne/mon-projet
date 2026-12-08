@@ -35,7 +35,7 @@ Quel prêtre de l'abbaye de [[Brno]], dont les recherches ont été ignorées à
 
 ###### Description
 
-[[Gregor Mendel]], né à [[Heinzendorf]] (actuellement [[Hynčice]], [[République Tchèque|République tchèque]]) en 1822, est reconnu comme le père de la génétique moderne grâce à ses expériences sur les plants de pois. 
+[[Gregor Mendel]], né à [[Heinzendorf]] (actuellement [[Hynčice]], République tchèque) en 1822, est reconnu comme le père de la génétique moderne grâce à ses expériences sur les plants de pois. 
 
 En 1865, il présente ses travaux qui demeureront largement méconnus jusqu'au début du XXe siècle, principalement parce qu'ils ont été publiés dans un obscur journal savant local. 
 

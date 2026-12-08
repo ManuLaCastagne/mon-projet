@@ -43,7 +43,7 @@ Le [[Château de Grignan]], situé dans la [[Drôme]], en France, est un impress
 
 Connu pour avoir été la résidence de [[Madame de Sévigné]], le château est mentionné dans ses célèbres lettres, notamment en 1694, l’année de sa dernière visite avant sa mort. 
 
-Un fait étonnant est que ce château, malgré sa longue histoire, a été partiellement détruit à la [[Révolution Française|Révolution française]] en 1793, avant d'être magnifiquement restauré au début du XXe siècle, ce qui est relativement rare pour les résidences nobles françaises partiellement ruinées à cette période. 
+Un fait étonnant est que ce château, malgré sa longue histoire, a été partiellement détruit à la Révolution française en 1793, avant d'être magnifiquement restauré au début du XXe siècle, ce qui est relativement rare pour les résidences nobles françaises partiellement ruinées à cette période. 
 
 Depuis 1979, le Château de Grignan abrite chaque été les [[Fêtes Nocturnes]], des représentations théâtrales en plein air qui attirent des milliers de visiteurs, combinant ainsi histoire et culture vivante.
 

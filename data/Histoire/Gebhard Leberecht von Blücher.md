@@ -39,6 +39,6 @@ Quel maréchal prussien, né en [[1742]], a conduit un audacieux franchissement 
 
 Né en [[1742]] à [[Rostock]], il s'illustre par sa détermination sur le champ de bataille et reçoit le surnom de "Marschall Vorwärts" en raison de sa tendance à avancer audacieusement ses troupes. 
 
-Un fait étonnant peu connu est que [[Blücher]], à l'âge avancé de 72 ans, a continué à mener ses troupes avec succès, notamment en volant littéralement au secours de [[Wellington]] à [[Waterloo]], ce qui est remarquable pour cet âge et cette époque. 
+Un fait étonnant peu connu est que [[Blücher]], à l'âge avancé de 72 ans, a continué à mener ses troupes avec succès, notamment en volant littéralement au secours de [[Wellington]] à Waterloo, ce qui est remarquable pour cet âge et cette époque. 
 
 Sa carrière a connu plusieurs revirements, notamment en [[1806]] lorsque ses forces sont vaincues à [[Auerstaedt]], mais il reste une figure emblématique de la résilience militaire prussienne.

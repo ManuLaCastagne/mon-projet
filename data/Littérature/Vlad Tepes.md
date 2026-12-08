@@ -39,7 +39,7 @@ Quel héros national roumain a servi de modèle pour le comte de [[Transylvanie]
 
 [[Vlad Tepes]], également connu sous le surnom de [[Vlad l'Empaleur]], est une figure historique reconnue pour sa cruauté et son règne de terreur en [[Valachie]] au cours du XVe siècle. 
 
-Il est né en 1431 à [[Sighișoara]], une ville aujourd'hui située en [[Roumanie]], marquant ainsi ses débuts dans une époque tourmentée par les combats incessants contre l'[[Empire ottoman]]. 
+Il est né en 1431 à [[Sighișoara]], une ville aujourd'hui située en [[Roumanie]], marquant ainsi ses débuts dans une époque tourmentée par les combats incessants contre l'Empire ottoman. 
 
 Fait étonnant, peu connu : en 1462, lors de l'une de ses défenses les plus notoires, Vlad a utilisé une habile stratégie psychologique en alignant les corps empalés de ses ennemis le long de la route principale vers [[Târgoviște]], réussissant ainsi à faire reculer une armée ottomane entière, marquée par la vue horrifiante. 
 

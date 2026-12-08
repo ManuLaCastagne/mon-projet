@@ -34,7 +34,7 @@ Quel récit de [[Colette]], paru en 1930, est consacré à sa mère ?
 
 Quel surnom porte Sidonie Landoy, mère de [[Colette]] ?
 
-Quel livre de [[Colette]] comprend trois parties, consacrées à sa mère, au « Capitaine » son père et aux « Sauvages » ses frères ?
+Quel livre de Colette comprend trois parties, consacrées à sa mère, au « Capitaine » son père et aux « Sauvages » ses frères ?
 
 ###### Description
 

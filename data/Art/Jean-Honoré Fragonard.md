@@ -42,6 +42,6 @@ Quel peintre français, lié au mouvement rococo, a initié sa carrière en tant
 
 Formé à l'Académie royale de peinture et de sculpture, il est surtout connu pour son tableau phare, "Les Hasards heureux de l'escarpolette", créé en 1767, qui incarne le plaisir et la gaieté de cette époque. 
 
-Fait étonnant : malgré le succès de sa carrière, [[Jean-Honoré Fragonard]] est contraint d'arrêter de peindre des sujets frivoles après la [[Révolution Française|Révolution française]], car ces thèmes deviennent impopulaires, et se tourne vers des illustrations littéraires. 
+Fait étonnant : malgré le succès de sa carrière, [[Jean-Honoré Fragonard]] est contraint d'arrêter de peindre des sujets frivoles après la Révolution française, car ces thèmes deviennent impopulaires, et se tourne vers des illustrations littéraires. 
 
 Un autre aspect intriguant est que pendant sa période moins connue, il a produit des esquisses pour le roman "[[Paul et Virginie]]" de [[Jacques-Henri Bernardin de Saint-Pierre]], ce qui a permis de redécouvrir son travail sous un jour nouveau au début du XIXe siècle.

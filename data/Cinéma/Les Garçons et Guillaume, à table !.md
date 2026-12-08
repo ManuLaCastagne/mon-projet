@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle comédie autobiographique de 2013, adaptée de sa pièce, raconte le rapport d'un sociétaire de la [[Comédie-Française]] à sa mère ?
+Quelle comédie autobiographique de 2013, adaptée de sa pièce, raconte le rapport d'un sociétaire de la Comédie-Française à sa mère ?
 
 Quel film a reçu le [[César du meilleur film]] en 2014 ?
 

@@ -28,15 +28,15 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel chef militaire de la Révolution, à la tête de l'armée de la [[Moselle]], a repris Wissembourg et débloqué Landau en décembre 1793 ?
+Quel chef militaire de la Révolution, à la tête de l'armée de la Moselle, a repris Wissembourg et débloqué Landau en décembre 1793 ?
 
-Quel officier, né à Versailles en 1768 et mort de la tuberculose à Wetzlar en 1797, a pacifié la [[Vendée]] ?
+Quel officier, né à Versailles en 1768 et mort de la tuberculose à Wetzlar en 1797, a pacifié la Vendée ?
 
 Quel officier républicain a repoussé à Quiberon, en 1795, le débarquement des émigrés soutenus par les Britanniques ?
 
 ###### Description
 
-[[Lazare Hoche]], né en 1768, est un général français ayant joué un rôle clé pendant les guerres de la [[Révolution Française|Révolution française]].
+[[Lazare Hoche]], né en 1768, est un général français ayant joué un rôle clé pendant les guerres de la Révolution française.
 
 Il est notamment célèbre pour sa victoire en [[1793]] lors de la bataille de [[Wissembourg]], où il réussit à repousser les coalitions prussiennes et autrichiennes.
 

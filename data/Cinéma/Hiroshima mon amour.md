@@ -35,7 +35,7 @@ Dans quel film, sorti en [[1959]], une actrice française et un acteur japonais 
 
 [[Hiroshima mon amour]] est un film emblématique réalisé par [[Alain Resnais]], sorti en [[1959]], qui marque l'une des premières œuvres majeures du cinéma de la [[Nouvelle Vague]]. 
 
-L'actrice principale, [[Emmanuelle Riva]], est née à Cheniménil, une petite commune des [[Vosges]] en France. 
+L'actrice principale, [[Emmanuelle Riva]], est née à Cheniménil, une petite commune des Vosges en France. 
 
 Le film a été écrit par [[Marguerite Duras]], célèbre écrivain et scénariste française, et a été projeté pour la première fois lors du [[Festival de Cannes]] la même année, suscitant un important engouement critique. 
 

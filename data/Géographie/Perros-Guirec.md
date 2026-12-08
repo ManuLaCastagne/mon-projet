@@ -45,4 +45,4 @@ Un fait étonnant : en 1912, [[Perros-Guirec]] a vu le débarquement des premiè
 
 La ville abrite également l'[[Archipel des Sept-Îles]], l'une des plus importantes réserves ornithologiques de France, où chaque année, plus de 20 000 couples d'oiseaux viennent nidifier. 
 
-En vous promenant sur le [[Sentier]] des Douaniers, long de 13 kilomètres, vous pourrez admirer les impressionnantes sculptures de granit, formées par l'érosion au fil des siècles.
+En vous promenant sur le Sentier des Douaniers, long de 13 kilomètres, vous pourrez admirer les impressionnantes sculptures de granit, formées par l'érosion au fil des siècles.

@@ -40,7 +40,7 @@ Quel roman de Mauriac est porté à l'écran en 1962 par [[Georges Franju]], ave
 
 Le roman "[[Thérèse Desqueyroux]]" a été écrit par [[François Mauriac]] et publié en 1927, il est souvent considéré comme une œuvre emblématique du roman psychologique du XXe siècle. 
 
-Situé dans les [[Landes]], le livre explore les tourments intérieurs de son héroïne, [[Thérèse Desqueyroux]], une femme prisonnière d'un mariage malheureux avec [[Bernard Desqueyroux]]. 
+Situé dans les Landes, le livre explore les tourments intérieurs de son héroïne, [[Thérèse Desqueyroux]], une femme prisonnière d'un mariage malheureux avec [[Bernard Desqueyroux]]. 
 
 Fait étonnant, [[Mauriac]] s'est inspiré d'un fait divers réel pour créer son personnage principal : l'affaire célèbre de [[Henriette Canaby]], qui avait tenté d'empoisonner son mari dans les années 1920. 
 

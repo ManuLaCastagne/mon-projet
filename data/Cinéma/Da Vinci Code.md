@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 Quel film de [[Ron Howard]] (2006), adapté de [[Dan Brown]], confie à [[Tom Hanks]] le rôle de Robert Langdon ?
 
-Dans quel film de [[Ron Howard]] la figure assise à la droite de Jésus dans « [[La Cène]] » serait-elle [[Marie-Madeleine]] ?
+Dans quel film de [[Ron Howard]] la figure assise à la droite de Jésus dans « [[La Cène]] » serait-elle Marie-Madeleine ?
 
 Quel film fait l'ouverture du [[Festival de Cannes]] 2006, le jour même de sa sortie en France ?
 

@@ -33,7 +33,7 @@ Quel monument parisien, commandé par [[Napoléon Bonaparte]] en 1806, commémor
 
 Quel monument parisien, inspiré de celui de Trajan à Rome, a été achevé en 1810 ?
 
-Quel monument parisien, abattu en 1871 sous la [[Commune de Paris]], a été relevé sous la [[Troisième République]] ?
+Quel monument parisien, abattu en 1871 sous la [[Commune de Paris]], a été relevé sous la Troisième République ?
 
 ###### Description
 

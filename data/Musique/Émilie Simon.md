@@ -38,7 +38,7 @@ Quelle compositrice a signé l'album « [[Franky Knight]] », utilisé comme ban
 
 ###### Description
 
-[[Émilie Simon]] est une chanteuse et compositrice française talentueuse, née à [[Montpellier]] en 1978. 
+[[Émilie Simon]] est une chanteuse et compositrice française talentueuse, née à Montpellier en 1978. 
 
 Elle s'est fait connaître en 2003 avec son premier album éponyme, qui a obtenu la Victoire de l'album électronique / groove de l'année. 
 

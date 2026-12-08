@@ -25,7 +25,7 @@ culture_g_justification: "Surnom classique de la guerre de Cent Ans, associé à
 
 ###### Questions
 
-Quel nom a-t-on donné au fils d'[[Edouard III]] qui battit [[Jean le Bon]] à [[Poitiers]] au XIVe ?
+Quel nom a-t-on donné au fils d'[[Edouard III]] qui battit [[Jean le Bon]] à Poitiers au XIVe ?
 
 Quel surnom a été donné à [[Édouard de Woodstock]], fils aîné d'[[Édouard III d'Angleterre]], qui s'est distingué lors de la [[Bataille de Poitiers]] en [[1356]] ?
 

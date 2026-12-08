@@ -25,7 +25,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel acteur néo-zélandais né en [[1947]] à [[Omagh]] en [[Irlande du Nord]] s'est distingué dans le rôle du paléontologue Dr. Alan Grant dans un film célèbre de [[1993]] ?
+Quel acteur néo-zélandais né en [[1947]] à [[Omagh]] en Irlande du Nord s'est distingué dans le rôle du paléontologue Dr. Alan Grant dans un film célèbre de [[1993]] ?
 
 Quel acteur néo-zélandais, né en 1947 à Omagh en [[Irlande du Nord]], révèle au grand public le personnage du paléontologue Alan Grant dans le film [[Jurassic Park]] réalisé par [[Steven Spielberg]] et sorti en 1993, adaptation d’un roman de [[Michael Crichton]] ?
 

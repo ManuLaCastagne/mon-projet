@@ -42,6 +42,6 @@ Quel peintre a été élu membre de l'[[Académie des Beaux-Arts]] en 1796, apr�
 
 Il devint le peintre préféré de [[Napoléon Bonaparte]], réalisant de nombreuses toiles historiques à sa gloire, comme le célèbre "[[Le Sacre de Napoléon]]" en 1807. 
 
-Fait surprenant, Jacques-Louis David a été emprisonné à la prison du Luxembourg après la chute de [[Maximilien Robespierre]], bien qu'il ait été un fervent soutien de la [[Révolution Française|Révolution française]]. 
+Fait surprenant, Jacques-Louis David a été emprisonné à la prison du Luxembourg après la chute de [[Maximilien Robespierre]], bien qu'il ait été un fervent soutien de la Révolution française. 
 
-En 1815, après la défaite de [[Napoléon]] à [[Waterloo]], David s'exile volontairement à Bruxelles où il continue à peindre jusqu'à sa mort, laissant une empreinte durable sur l'art de son époque.
+En 1815, après la défaite de [[Napoléon]] à Waterloo, David s'exile volontairement à Bruxelles où il continue à peindre jusqu'à sa mort, laissant une empreinte durable sur l'art de son époque.

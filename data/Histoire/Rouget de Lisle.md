@@ -37,6 +37,6 @@ Quel personnage historique a donné naissance au chant devenu hymne national de 
 
 Officier du génie de profession, il a écrit ce chant emblématique en une seule nuit, ce qui est souvent souligné comme un exploit notable dans les récits historiques. 
 
-Fait surprenant, [[Rouget de Lisle]] n'a jamais été engagé dans les combats lors de la [[Révolution Française|Révolution française]], malgré sa carrière militaire. 
+Fait surprenant, [[Rouget de Lisle]] n'a jamais été engagé dans les combats lors de la Révolution française, malgré sa carrière militaire. 
 
 Après avoir perdu la faveur sous l'Empire du fait de ses opinions royalistes, il meurt dans une relative obscurité en 1836, sans jamais avoir pleinement bénéficié de la reconnaissance pour son œuvre phare lors de son vivant.

@@ -42,7 +42,7 @@ Dans quelle place, conçue par l'architecte [[Claude Chastillon]], les célèbre
 
 La [[Place des Vosges]], située dans le quartier du [[Marais]] à [[Paris]], est la plus ancienne place planifiée de la capitale française, inaugurée en 1612. 
 
-Initialement appelée "Place Royale", elle a été rebaptisée en l'honneur du département des [[Vosges]], le premier à avoir payé les impôts pour soutenir la [[Révolution Française|Révolution française]]. 
+Initialement appelée "Place Royale", elle a été rebaptisée en l'honneur du département des [[Vosges]], le premier à avoir payé les impôts pour soutenir la Révolution française. 
 
 Fait étonnant, peu connu, la Place des Vosges abrite la maison où est décédé le célèbre écrivain [[Victor Hugo]] en 1885, au numéro 6, qui est aujourd'hui un musée dédié à sa mémoire. 
 

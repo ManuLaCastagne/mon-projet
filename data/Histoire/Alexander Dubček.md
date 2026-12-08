@@ -36,7 +36,7 @@ Quel leader réformiste a été écarté de la scène politique après avoir ten
 
 ###### Description
 
-[[Alexander Dubček]] était une figure emblématique du Printemps de [[Prague]], un mouvement de réforme politique en [[Tchécoslovaquie]] en 1968, visant à instaurer le "socialisme à visage humain". 
+[[Alexander Dubček]] était une figure emblématique du Printemps de Prague, un mouvement de réforme politique en [[Tchécoslovaquie]] en 1968, visant à instaurer le "socialisme à visage humain". 
 
 Né en 1921, [[Dubček]] a passé une partie de son enfance en [[Union soviétique]], une expérience marquante qui l'a fortement influencé dans sa vision politique.
 

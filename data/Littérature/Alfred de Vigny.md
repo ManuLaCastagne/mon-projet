@@ -31,7 +31,7 @@ culture_g_justification: "Poète, dramaturge et romancier romantique, Vigny est 
 
 Quel écrivain français, né en 1797, a publié le recueil de poèmes "Les Destinées", qui est resté inachevé à sa mort en 1863 ?
 
-Qui a écrit le roman historique "[[Cinq-Mars]]", publié en 1826, qui raconte la conspiration contre [[Louis XIII]] et le [[Cardinal de Richelieu]] ?
+Qui a écrit le roman historique "Cinq-Mars", publié en 1826, qui raconte la conspiration contre [[Louis XIII]] et le [[Cardinal de Richelieu]] ?
 
 Quel poète et dramaturge a publié "Chatterton" en 1835, une pièce de théâtre qui a popularisé le thème du poète maudit, influençant ainsi la littérature romantique française ?
 

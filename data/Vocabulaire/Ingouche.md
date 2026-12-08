@@ -21,7 +21,7 @@ indice_6 :
 
 ###### Questions
 
-Quelle langue, apparentée au tchétchène, est parlée principalement dans le nord du [[Caucase]], et a une écriture en alphabet cyrillique ?
+Quelle langue, apparentée au tchétchène, est parlée principalement dans le nord du Caucase, et a une écriture en alphabet cyrillique ?
 
 Comment nomme-t-on la population de la république de [[Tchétchénie]] voisine, qui partagent des racines linguistiques et culturelles avec les Tchétchènes, mais ont une identité distincte ?
 

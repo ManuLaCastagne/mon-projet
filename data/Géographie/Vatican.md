@@ -32,7 +32,7 @@ culture_g_justification: "Micro-État universellement connu, central pour la pap
 ![[Carte_Vatican.png]]
 ###### Questions
 
-Quel pays indépendant, situé en Europe, a été officiellement fondé en 1929 par les Accords du [[Latran]] ? 
+Quel pays indépendant, situé en Europe, a été officiellement fondé en 1929 par les Accords du Latran ? 
 
 Quel micro-État enclavé est le siège spirituel de l'[[Église catholique]] et abrite la célèbre chapelle Sixtine ? 
 

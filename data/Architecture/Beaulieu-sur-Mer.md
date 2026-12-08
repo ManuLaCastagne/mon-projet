@@ -44,4 +44,4 @@ Construite entre 1902 et 1908, cette villa est une reconstitution unique et pré
 
 Fait étonnant : en 2009, [[Beaulieu-sur-Mer]] a établi le record du plus grand nombre de yachts accueillis simultanément dans son port, notamment lors du Monaco Yacht Show.  
 
-La ville abrite également l'incontournable [[Casino de Beaulieu]], qui, depuis son inauguration en 1929, constitue un exemple parfait de l'Art déco sur la [[Riviera]] française.
+La ville abrite également l'incontournable [[Casino de Beaulieu]], qui, depuis son inauguration en 1929, constitue un exemple parfait de l'Art déco sur la Riviera française.

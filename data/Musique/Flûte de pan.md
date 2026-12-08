@@ -41,6 +41,6 @@ La [[flûte de pan]], également appelée [[syrinx]], est un instrument de musiq
 
 Traditionnellement associée aux cultures d’Amérique du Sud comme le [[Pérou]] et la [[Bolivie]], elle possède des résonances uniques et est souvent jouée lors des festivals locaux. 
 
-Un fait étonnant sur la flûte de pan est qu'en 2003, le musicien roumain [[Gheorghe Zamfir]], connu pour sa maîtrise de cet instrument, a battu un record en interprétant une pièce musicale pendant plus de [[quatre heures]] lors d'un concert à [[Bucarest]]. 
+Un fait étonnant sur la flûte de pan est qu'en 2003, le musicien roumain [[Gheorghe Zamfir]], connu pour sa maîtrise de cet instrument, a battu un record en interprétant une pièce musicale pendant plus de quatre heures lors d'un concert à [[Bucarest]]. 
 
 Les recherches archéologiques ont montré que cet instrument était déjà utilisé dans les civilisations anciennes, puisque des flûtes de pan ont été découvertes dans des sépultures datant de 2000 av. J.-C. en [[Chine]].

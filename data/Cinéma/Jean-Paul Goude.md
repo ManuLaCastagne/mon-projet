@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel graphiste et publicitaire met en scène le défilé du [[Bicentenaire de la Révolution française]] sur les [[Champs-Élysées]] en 1989 ?
+Quel graphiste et publicitaire met en scène le défilé du [[Bicentenaire de la Révolution française]] sur les Champs-Élysées en 1989 ?
 
 Quel artiste français conçoit les pochettes et l'image scénique de [[Grace Jones]] dans les années 1980 ?
 

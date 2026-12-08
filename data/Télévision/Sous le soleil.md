@@ -28,7 +28,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Dans quelle série de TF1, lancée en 1996 et située à [[Saint-Tropez]], suit-on Laure, Caroline et Jessica ?
+Dans quelle série de TF1, lancée en 1996 et située à Saint-Tropez, suit-on Laure, Caroline et Jessica ?
 
 Quelle série de [[TF1]], créée par Olivier Brémond et [[Pascal Breton]], compte 480 épisodes diffusés de 1996 à 2008 ?
 

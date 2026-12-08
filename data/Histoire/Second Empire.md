@@ -40,4 +40,4 @@ Instauré après le coup d'État du 2 décembre 1851, il a permis à [[Napoléon
 
 Un fait étonnant du Second Empire est que [[Napoléon III]] fut le premier chef d'État français à effectuer un voyage diplomatique aux États-Unis en 1861, marquant une ouverture internationale notable pour l'époque. 
 
-Le régime prit fin avec la défaite de [[Napoléon III]] lors de la bataille de Sedan en 1870, conduisant à l'abolition de l'empire et à la proclamation de la [[Troisième République]] le 4 septembre 1870.
+Le régime prit fin avec la défaite de [[Napoléon III]] lors de la bataille de Sedan en 1870, conduisant à l'abolition de l'empire et à la proclamation de la Troisième République le 4 septembre 1870.

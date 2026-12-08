@@ -36,4 +36,4 @@ Quel film, où [[Natalie Wood]] joue Judy, est sorti en salle après la mort de 
 
 [[La Fureur de vivre]] (titre original : « Rebel Without a Cause ») est un film américain réalisé par [[Nicholas Ray]] et sorti en 1955. Il dépeint la jeunesse des classes moyennes américaines des années 1950 et a acquis au fil du temps le statut de film culte.
 
-[[James Dean]] y joue Jim Stark, un lycéen de 17 ans qui arrive à Los Angeles et affronte Buzz Gunderson, chef d'une bande du lycée, d'abord au couteau puis dans une course de voitures où Buzz trouve la mort. [[Natalie Wood]] joue Judy et Sal Mineo, [[Platon]]. James Dean meurt dans un accident de voiture avant la sortie du film, qui fixe son image d'adolescent éternel.
+[[James Dean]] y joue Jim Stark, un lycéen de 17 ans qui arrive à Los Angeles et affronte Buzz Gunderson, chef d'une bande du lycée, d'abord au couteau puis dans une course de voitures où Buzz trouve la mort. [[Natalie Wood]] joue Judy et Sal Mineo, Platon. James Dean meurt dans un accident de voiture avant la sortie du film, qui fixe son image d'adolescent éternel.

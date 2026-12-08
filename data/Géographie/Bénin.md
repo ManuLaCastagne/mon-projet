@@ -29,7 +29,7 @@ culture_g_justification: "Le Bénin est un pays d’Afrique de l’Ouest assez r
 ![[Carte_Bénin.png]]
 ###### Questions
 
-Quel Etat d'Afrique occidentale, ayant pour capitale [[Porto-Novo]], était appelé [[Dahomey]] ?
+Quel Etat d'Afrique occidentale, ayant pour capitale [[Porto-Novo]], était appelé Dahomey ?
 
 Quel pays d'Afrique de l'Ouest, qui a pour capitale [[Porto-Novo]], est le lieu d'origine du culte [[vaudou]] institué en 1992 comme religion officielle?
 

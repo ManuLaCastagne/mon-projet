@@ -40,4 +40,4 @@ Il est célèbre pour sa trilogie autobiographique [[L'Enfant, Le Bachelier et L
 
 Fait étonnant, [[Jules Vallès]] a fondé le journal révolutionnaire "[[Le Cri du Peuple]]" en 1871, où il publia des articles défendant les idées de la Commune, défiant ouvertement le gouvernement en place. 
 
-Condamné par contumace à la déportation en [[Nouvelle-Calédonie]], il réussit à s'exiler à [[Londres]] avant de revenir en France en 1880 grâce à une amnistie générale.
+Condamné par contumace à la déportation en Nouvelle-Calédonie, il réussit à s'exiler à [[Londres]] avant de revenir en France en 1880 grâce à une amnistie générale.

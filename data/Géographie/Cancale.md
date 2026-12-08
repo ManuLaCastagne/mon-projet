@@ -46,4 +46,4 @@ Ce petit port de charme attire aussi les touristes pour ses paysages côtiers sp
 
 Fait étonnant, Cancale a été officiellement couronnée "Site Remarquable du Goût" en 1994, une distinction qui reconnaît l'excellence culinaire locale, la reliant ainsi à des traditions gastronomiques séculaires. 
 
-De plus, ce village est un excellent point de départ pour explorer le sentier de grande randonnée GR34, connu sous le nom de [[Sentier]] des Douaniers, qui offre environ 2 000 kilomètres de promenades le long du littoral breton.
+De plus, ce village est un excellent point de départ pour explorer le sentier de grande randonnée GR34, connu sous le nom de Sentier des Douaniers, qui offre environ 2 000 kilomètres de promenades le long du littoral breton.

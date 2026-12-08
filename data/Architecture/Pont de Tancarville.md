@@ -31,7 +31,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel pont suspendu franchit la Seine entre la [[Seine-Maritime]] et Marais-Vernier, dans l'Eure ?
+Quel pont suspendu franchit la Seine entre la Seine-Maritime et Marais-Vernier, dans l'Eure ?
 
 ###### Description
 

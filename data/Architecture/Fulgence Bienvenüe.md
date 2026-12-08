@@ -33,7 +33,7 @@ revue_claude: 2026-12-02
 
 Quel ingénieur breton, surnommé le « père du métro », a dirigé la construction du métro de Paris ?
 
-Quel ingénieur, amputé du bras gauche en 1881, a donné son nom en 1933 à une station de métro de [[Montparnasse]] ?
+Quel ingénieur, amputé du bras gauche en 1881, a donné son nom en 1933 à une station de métro de Montparnasse ?
 
 ###### Description
 

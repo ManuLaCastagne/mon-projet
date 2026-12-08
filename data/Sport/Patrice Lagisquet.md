@@ -37,7 +37,7 @@ Quel célèbre rugbyman français a participé à la finale de la [[Coupe du Mon
 
 [[Patrice Lagisquet]], né le 4 mai 1962 à [[Arcachon]], est un ancien joueur de rugby à XV français, célèbre pour son poste d'ailier dans le [[Biarritz Olympique]] et l'équipe nationale de [[France]]. 
 
-Surnommé le "génie du Haut-[[Béarn]]", il a contribué à mener l'équipe de France à trois victoires dans le [[Tournoi des Cinq Nations]] en 1986, 1987 et 1989. 
+Surnommé le "génie du Haut-Béarn", il a contribué à mener l'équipe de France à trois victoires dans le [[Tournoi des Cinq Nations]] en 1986, 1987 et 1989. 
 
 Ce qui est moins connu, c'est qu'il détient le record du plus grand nombre d'essais marqués (11) lors d'une seule édition du championnat de France en 1990, un exploit marquant dans sa carrière sportive.
 

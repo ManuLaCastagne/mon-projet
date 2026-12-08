@@ -39,7 +39,7 @@ Quel sculpteur, exilé à [[Londres]] après la [[Commune de Paris]], n'est rent
 
 ###### Description
 
-[[Jules Dalou]] était un sculpteur français né en 1838 et mort en 1902, reconnu pour ses contributions majeures à l'art monumental de la [[Troisième République]]. 
+[[Jules Dalou]] était un sculpteur français né en 1838 et mort en 1902, reconnu pour ses contributions majeures à l'art monumental de la Troisième République. 
 
 Il est notamment célèbre pour son œuvre monumentale, le « Triomphe de la République », créée en 1879, qui trône aujourd'hui sur la place de la Nation à [[Paris]]. 
 

@@ -37,7 +37,7 @@ Quel membre influent de la société parisienne a été couronnée par [[Napolé
 
 [[Joséphine de Beauharnais]], née [[Marie Josèphe Rose Tascher de La Pagerie]] en 1763, est surtout connue pour avoir été la première épouse de [[Napoléon Bonaparte]] et l'impératrice des Français entre 1804 et 1809. 
 
-Avant d'épouser Napoléon, elle avait été mariée en 1779 à [[Alexandre de Beauharnais]], un aristocrate français, qui sera guillotiné en 1794 pendant la [[Révolution Française|Révolution française]]. 
+Avant d'épouser Napoléon, elle avait été mariée en 1779 à [[Alexandre de Beauharnais]], un aristocrate français, qui sera guillotiné en 1794 pendant la Révolution française. 
 
 Un fait peu connu est que Joséphine, passionnée de botanique, a introduit les roses en vogue à la [[Malmaison]], et contribué à la création d'une rose spécifique : la "Souvenir de la Malmaison". 
 

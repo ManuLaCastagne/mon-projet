@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel prince pyrénéen surnommé Fébus, né à Orthez en 1331, était comte de Foix et seigneur de [[Béarn]] ?
+Quel prince pyrénéen surnommé Fébus, né à Orthez en 1331, était comte de Foix et seigneur de Béarn ?
 
 Quel prince pyrénéen du XIVe siècle est l'auteur du [[Livre de la chasse]], manuscrit illustré consacré à la vénerie ?
 
@@ -38,7 +38,7 @@ Quel comte de [[Foix]] a revendiqué en 1347 la souveraineté du [[Béarn]], où
 
 [[Gaston III de Foix]], plus connu sous le nom de [[Gaston Fébus]], fut un seigneur au caractère exceptionnel, né en [[1331]] et décédé en [[1391]]. 
 
-Comte de Foix et vicomte de [[Béarn]], il est célèbre pour avoir refusé, en [[1362]] lors de la bataille de Launac, de décapiter ses captifs, démontrant une clémence peu commune pour l'époque. 
+Comte de Foix et vicomte de Béarn, il est célèbre pour avoir refusé, en [[1362]] lors de la bataille de Launac, de décapiter ses captifs, démontrant une clémence peu commune pour l'époque. 
 
 Un fait étonnant le concernant est qu'il a passé une bonne partie de son règne à fortifier ses terres et a même écrit un traité sur la chasse, intitulé "Le Livre de chasse", qui était, à l'époque, un best-seller en Europe médiévale. 
 

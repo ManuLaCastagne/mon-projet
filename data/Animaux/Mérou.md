@@ -27,7 +27,7 @@ Quel poisson de la famille des serranidés a pour espèce la plus connue Epineph
 
 ###### Description
 
-Le mérou est un poisson de grande taille appartenant à la famille des [[Serranidae]], souvent observé dans les récifs coralliens et les eaux côtières tropicales. Ces poissons robustes peuvent atteindre plusieurs mètres de long et certains, comme le mérou géant, peuvent peser jusqu'à 400 kg. Un fait étonnant est qu'un mérou tacheté de [[Miami]] a établi un record en 1961 en étant capturé pesant environ 308 kg.
+Le mérou est un poisson de grande taille appartenant à la famille des [[Serranidae]], souvent observé dans les récifs coralliens et les eaux côtières tropicales. Ces poissons robustes peuvent atteindre plusieurs mètres de long et certains, comme le mérou géant, peuvent peser jusqu'à 400 kg. Un fait étonnant est qu'un mérou tacheté de Miami a établi un record en 1961 en étant capturé pesant environ 308 kg.
 
 De plus, des espèces de mérou comme le [[Mérou de Nassau]] sont protégées dans de nombreuses régions, notamment par la [[Convention sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction]] depuis 1996, en raison de leur vulnérabilité à la surpêche.
 

@@ -25,6 +25,6 @@ Quel fruit à noyau poussant sur un arbre de la famille des rosacées a donné s
 
 La prune, fruit du prunier, est scientifiquement connue sous le nom de [[Prunus domestica]] et appartient à la famille botanique des [[Rosacées]]. 
 
-Originaire des régions d’Europe, d’Asie occidentale et du [[Caucase]], la prune est souvent associée à la fertilité et à l'abondance dans le langage des fleurs. 
+Originaire des régions d’Europe, d’Asie occidentale et du Caucase, la prune est souvent associée à la fertilité et à l'abondance dans le langage des fleurs. 
 
 Connue également sous d'autres appellations comme damson ou quetsche selon les variétés, la prune est réputée pour sa floraison au printemps et sa riche utilisation en cuisine, notamment dans la confection de confitures, tartes et même de boissons alcoolisées comme la [[slivovitz]].

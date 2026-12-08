@@ -28,7 +28,7 @@ revue_claude: 2026-12-02
 
 Quel personnage grec fut condamné à une faim et une soif éternelles, l'eau et les fruits se dérobant dès qu'il voulait les atteindre ?
 
-Quel roi de [[Lydie]] servit son fils [[Pélops]] en repas aux dieux pour éprouver leur divinité ?
+Quel roi de Lydie servit son fils [[Pélops]] en repas aux dieux pour éprouver leur divinité ?
 
 ###### Description
 

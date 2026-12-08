@@ -35,7 +35,7 @@ Quel empire, sous le règne de [[Sargon II]] en [[722 avant J.-C.]], a déporté
 
 ###### Description
 
-L'[[Assyrie]] était une région et une civilisation antique, qui prenait place dans le nord de l'actuel [[Irak]], et a existé principalement entre 2500 et 609 avant notre ère. À son apogée, sous le règne du roi [[Assurbanipal]] de 668 à 627 av. J.-C., l'[[Assyrie]] contrôlait non seulement la [[Mésopotamie]], mais aussi l'Égypte et des parties de [[Turquie]] et de [[Perse]]. 
+L'[[Assyrie]] était une région et une civilisation antique, qui prenait place dans le nord de l'actuel [[Irak]], et a existé principalement entre 2500 et 609 avant notre ère. À son apogée, sous le règne du roi [[Assurbanipal]] de 668 à 627 av. J.-C., l'[[Assyrie]] contrôlait non seulement la Mésopotamie, mais aussi l'Égypte et des parties de [[Turquie]] et de [[Perse]]. 
    
 Un fait étonnant est que la bibliothèque d'[[Assurbanipal]] à [[Ninive]] était l'une des plus vastes de son temps, renfermant plus de 30 000 tablettes d'argile contenant des textes littéraires, scientifiques et juridiques donc certaines ont été découvertes en parfait état de conservation. 
 

@@ -36,7 +36,7 @@ revue_claude: 2026-11-25
 
 Quelle ville a été la première du Canada à accueillir les [[Jeux Olympiques]] d'été, en 1976 ?
 
-Dans quelle ville le [[Métro]] a-t-il été inauguré le 14 octobre 1966, douze ans après celui de [[Toronto]] ?
+Dans quelle ville le [[Métro]] a-t-il été inauguré le 14 octobre 1966, douze ans après celui de Toronto ?
 
 Quelle ville abrite le [[Mont Royal]], qui lui a inspiré son nom, et dont le parc, aménagé par [[Frederick Law Olmsted]], a été inauguré en 1876 ?
 

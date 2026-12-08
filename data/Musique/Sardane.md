@@ -43,4 +43,4 @@ Cette musique, qui accompagne la danse, utilise des instruments spécifiques tel
 
 Un fait étonnant à propos de la Sardane est qu'elle a été déclarée "danse nationale de la Catalogne" dès le début du XXe siècle, précisément en 1906, témoignant de son importance culturelle dans la région. 
 
-Enfin, une performance remarquable a eu lieu en 2014 lorsque plus de 13 000 danseurs se sont rassemblés à [[Perpignan]] pour réaliser la plus grande Sardane jamais dansée, établissant ainsi un record impressionnant.
+Enfin, une performance remarquable a eu lieu en 2014 lorsque plus de 13 000 danseurs se sont rassemblés à Perpignan pour réaliser la plus grande Sardane jamais dansée, établissant ainsi un record impressionnant.

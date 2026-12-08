@@ -41,4 +41,4 @@ Ce n'est qu'en [[1579]], avec l'ordonnance de [[Blois]], qu'ils sont élargis po
 
 Un fait étonnant est que le plus ancien registre paroissial encore conservé en France date de [[1303]], dans la commune d'[[Givry]], bien avant leur institutionnalisation officielle. 
 
-Jusqu'à [[1792]], ces registres paroissiaux étaient exclusivement tenus par les prêtres avant que l'État ne prenne le relais avec la création des registres d'état civil, lors de la [[Révolution Française|Révolution française]].
+Jusqu'à [[1792]], ces registres paroissiaux étaient exclusivement tenus par les prêtres avant que l'État ne prenne le relais avec la création des registres d'état civil, lors de la Révolution française.

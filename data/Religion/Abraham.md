@@ -35,7 +35,7 @@ Dans le contexte de la religion [[Christianisme]], quel personnage biblique est 
 
 ###### Description
 
-[[Abraham]] est une figure centrale dans les traditions religieuses juive, chrétienne et islamique, et est traditionnellement considéré comme étant né à [[Ur]] en [[Mésopotamie]], aujourd'hui dans l'Irak moderne, autour de 1813 av. J.-C. 
+[[Abraham]] est une figure centrale dans les traditions religieuses juive, chrétienne et islamique, et est traditionnellement considéré comme étant né à [[Ur]] en Mésopotamie, aujourd'hui dans l'Irak moderne, autour de 1813 av. J.-C. 
 
 Un fait étonnant à son sujet est que [[Abraham]] est reconnu comme le père d'une lignée qui aurait donné naissance à trois grandes religions monothéistes : le judaïsme, le christianisme et l'islam, ce qui le rend unique dans l'histoire religieuse mondiale. 
 

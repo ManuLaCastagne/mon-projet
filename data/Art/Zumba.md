@@ -42,6 +42,6 @@ La [[Zumba]] est un programme de fitness d'origine colombienne qui combine des m
 
 Étonnamment, la Zumba est pratiquée par plus de 15 millions de personnes chaque semaine dans 180 pays, ce qui en fait l'un des programmes de fitness les plus populaires au monde. 
 
-En 2001, [[Zumba Fitness, LLC]] a été fondée à [[Miami]], en [[Floride]], pour promouvoir cette discipline à travers le globe. 
+En 2001, [[Zumba Fitness, LLC]] a été fondée à Miami, en [[Floride]], pour promouvoir cette discipline à travers le globe. 
 
-Un fait peu connu est que la Zumba détient un record mondial pour avoir organisé le plus grand cours de danse collective en 2012, réunissant plus de 6 671 participants à une session unique à [[Guadalajara]], au [[Mexique]].
+Un fait peu connu est que la Zumba détient un record mondial pour avoir organisé le plus grand cours de danse collective en 2012, réunissant plus de 6 671 participants à une session unique à Guadalajara, au [[Mexique]].

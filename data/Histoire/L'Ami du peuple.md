@@ -34,7 +34,7 @@ Quel journal révolutionnaire disparut après l'assassinat de son rédacteur par
 
 ###### Description
 
-[[L'Ami du peuple]] est un journal révolutionnaire fondé par [[Jean-Paul Marat]] en [[1789]], au début de la [[Révolution Française|Révolution française]]. 
+[[L'Ami du peuple]] est un journal révolutionnaire fondé par [[Jean-Paul Marat]] en [[1789]], au début de la Révolution française. 
 
 Publié jusqu'en [[1793]], il était connu pour ses critiques acerbes contre les ennemis de la Révolution, notamment la monarchie et les aristocrates. 
 

@@ -32,7 +32,7 @@ Quel type de bateau, constitué d'une seule coque, s'oppose aux catamarans et au
 
 ###### Description
 
-Un [[monocoque]] est un type de bateau à voile conçu pour n'avoir qu'une seule coque, par opposition aux multicoques. Cette conception est particulièrement populaire dans des courses de renommée mondiale telles que le [[Vendée]] Globe, qui part des [[Sables-d'Olonne]] depuis 1989. En 2016, [[Armel Le Cléac'h]] a établi un record impressionnant en remportant cette course en seulement 74 jours, 3 heures, 35 minutes et 46 secondes, un exploit qui a tenu jusqu'en 2021. Fait étonnant, le [[monocoque]] utilisé dans cette victoire a été conçu en 2015 par le célèbre architecte naval [[VPLP Design]], démontrant l'importance de l'innovation technologique dans le domaine.
+Un [[monocoque]] est un type de bateau à voile conçu pour n'avoir qu'une seule coque, par opposition aux multicoques. Cette conception est particulièrement populaire dans des courses de renommée mondiale telles que le Vendée Globe, qui part des [[Sables-d'Olonne]] depuis 1989. En 2016, [[Armel Le Cléac'h]] a établi un record impressionnant en remportant cette course en seulement 74 jours, 3 heures, 35 minutes et 46 secondes, un exploit qui a tenu jusqu'en 2021. Fait étonnant, le [[monocoque]] utilisé dans cette victoire a été conçu en 2015 par le célèbre architecte naval [[VPLP Design]], démontrant l'importance de l'innovation technologique dans le domaine.
 
 ###### Archives questions
 

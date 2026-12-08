@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel banquier et homme d'État surnommé « le Magnifique » dirigea Florence de 1469 à sa mort, en 1492 ?
 
-Quel mécène florentin a protégé [[Sandro Botticelli]] et accueilli le jeune [[Michel-Ange]] dans son palais ?
+Quel mécène florentin a protégé [[Sandro Botticelli]] et accueilli le jeune Michel-Ange dans son palais ?
 
 Quel dirigeant florentin survécut, blessé, à la [[Conjuration des Pazzi|conjuration des Pazzi]] en 1478, où son frère Julien fut tué ?
 

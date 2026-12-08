@@ -31,7 +31,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quelle composition de [[Paul Cézanne]], dont une version est conservée à [[Philadelphie]], montre des femmes nues se baignant dans un paysage ?
+Quelle composition de [[Paul Cézanne]], dont une version est conservée à Philadelphie, montre des femmes nues se baignant dans un paysage ?
 
 ###### Description
 

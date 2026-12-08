@@ -33,7 +33,7 @@ Quel acteur incarne le scientifique Seth Brundle dans La Mouche de [[David Crone
 
 Quel acteur, né en 1952 à [[Pittsburgh]], a joué dans des films emblématiques tels que [[Jurassic Park]] et [[Independence Day]]? <!-- score: 3 -->
 
-Quel acteur joue l'avocat Vilmos [[Kovacs]] dans The Grand [[Budapest]] Hotel de [[Wes Anderson]] (2014) ?
+Quel acteur joue l'avocat Vilmos [[Kovacs]] dans The Grand Budapest Hotel de [[Wes Anderson]] (2014) ?
 
 ###### Description
 

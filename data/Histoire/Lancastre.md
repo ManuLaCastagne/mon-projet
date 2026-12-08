@@ -39,6 +39,6 @@ La maison de [[Lancastre]] est une branche cadette de la dynastie des Plantagen�
 
 Cette guerre civile, débutée en [[1455]], opposait les [[Lancastre]] aux [[York]] pour la couronne d'Angleterre et s'acheva en [[1487]] avec la victoire des [[Tudor]] à la bataille de [[Bosworth]], qui amena [[Henri VII]] sur le trône.
 
-Un fait étonnant est que la rosace rouge, symbole du clan de [[Lancastre]], est à l’origine du terme "War of the [[Roses]]" bien qu'elle ait été officiellement adoptée comme emblème par les [[Lancastre]] seulement plus tard au XVIe siècle, après la fin du conflit.
+Un fait étonnant est que la rosace rouge, symbole du clan de [[Lancastre]], est à l’origine du terme "War of the Roses" bien qu'elle ait été officiellement adoptée comme emblème par les [[Lancastre]] seulement plus tard au XVIe siècle, après la fin du conflit.
 
 Aujourd'hui encore, l'héritage des [[Lancastre]] est visible dans la ville anglaise de [[Lancaster]], qui tire son nom de la famille et où se dresse le château de [[Lancaster]], un bâtiment médiéval datant du XIe siècle.

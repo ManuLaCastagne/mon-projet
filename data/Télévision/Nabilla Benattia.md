@@ -31,6 +31,6 @@ Dans une émission de [[Canal+]] en 2013, qui a prononcé la célèbre phrase "N
 En 2016, qui a été la première célébrité française issue de la télé-réalité à être invitée au prestigieux événement du [[Met Gala]] à [[New York]] ?
 ###### Description
 
-[[Nabilla Benattia]] est une personnalité médiatique française, née le 5 février 1992 à [[Ambilly]], en [[Haute-Savoie]]. Elle s'est révélée au public en 2013 grâce à sa participation à l'émission de télé-réalité "[[Les Anges de la téléréalité]]" où elle a lancé la célèbre phrase "Non mais allô quoi !" qui est devenue un phénomène viral en France.
+[[Nabilla Benattia]] est une personnalité médiatique française, née le 5 février 1992 à [[Ambilly]], en Haute-Savoie. Elle s'est révélée au public en 2013 grâce à sa participation à l'émission de télé-réalité "[[Les Anges de la téléréalité]]" où elle a lancé la célèbre phrase "Non mais allô quoi !" qui est devenue un phénomène viral en France.
 
 En 2014, Nabilla a été impliquée dans une affaire judiciaire très médiatisée suite à une altercation avec son compagnon de l'époque, [[Thomas Vergara]], un fait qui a intensément captivé l'attention des médias pendant plusieurs années.

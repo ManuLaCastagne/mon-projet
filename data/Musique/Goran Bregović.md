@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quel musicien a composé la musique d'« Underground » d'[[Emir Kusturica]], [[Palme d'or]] 1995 ?
 
-Quel compositeur a signé avec [[Iggy Pop]] la bande originale d'« [[Arizona]] Dream » en 1993 ?
+Quel compositeur a signé avec [[Iggy Pop]] la bande originale d'« Arizona Dream » en 1993 ?
 
 Quel ancien leader du groupe [[Bijelo Dugme]] a fondé l'Orchestre des mariages et des enterrements ?
 

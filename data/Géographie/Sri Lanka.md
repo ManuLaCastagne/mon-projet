@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Sri Lanka.png]]
 ###### Questions
 
-Quel pays insulaire de l'océan Indien s'appelait [[Ceylan]] jusqu'en [[1972]] ?
+Quel pays insulaire de l'océan Indien s'appelait Ceylan jusqu'en [[1972]] ?
 
 Dans quel pays se dresse le rocher de [[Sigirîya]], forteresse du roi Kashyapa Ier au Ve siècle ?
 

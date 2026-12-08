@@ -36,7 +36,7 @@ Quel réalisateur a dirigé le film "[[After]]" sorti en 2013, mettant en scène
 
 [[Géraldine Maillet]], née en 1972, est une écrivaine, réalisatrice et chroniqueuse française reconnue pour sa participation régulière à l'émission [[Touche pas à mon poste !]] depuis 2016. 
 
-En plus de sa carrière à la télévision, elle a publié plusieurs romans, dont le premier intitulé "Une rose pour [[Manhattan]]" en 1999. 
+En plus de sa carrière à la télévision, elle a publié plusieurs romans, dont le premier intitulé "Une rose pour Manhattan" en 1999. 
 
 Fait étonnant : elle a également réalisé un film nommé "After", avec [[Julie Gayet]], qui est sorti en 2012, illustrant ainsi sa polyvalence dans le domaine artistique. 
 

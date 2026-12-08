@@ -41,4 +41,4 @@ En 2008, il a battu son propre record du monde du marathon avec un temps de 2 he
 
 Fait fascinant, il avait l'habitude de courir 10 kilomètres pour se rendre à l'école chaque matin, ce qui a renforcé sa condition physique dès son plus jeune âge. 
 
-Reconnu pour sa domination dans les courses de fond, [[Haile Gebrselassie]] a remporté sa première médaille d'or olympique sur 10 000 mètres aux [[Jeux Olympiques]] d'[[Atlanta]] en 1996.
+Reconnu pour sa domination dans les courses de fond, [[Haile Gebrselassie]] a remporté sa première médaille d'or olympique sur 10 000 mètres aux [[Jeux Olympiques]] d'Atlanta en 1996.

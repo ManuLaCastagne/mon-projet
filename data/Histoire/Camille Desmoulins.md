@@ -35,7 +35,7 @@ Quel personnage clé de la [[Révolution française]], allié de [[Georges Danto
 
 ###### Description
 
-[[Camille Desmoulins]] est né en 1760 à [[Guise]], dans l'[[Aisne]], et est devenu l'une des figures emblématiques de la [[Révolution française]]. 
+[[Camille Desmoulins]] est né en 1760 à [[Guise]], dans l'Aisne, et est devenu l'une des figures emblématiques de la [[Révolution française]]. 
 
 Avocat de formation, il est surtout connu pour avoir appelé à l'insurrection le 12 juillet 1789, deux jours avant la prise de la [[Bastille]], en montant sur une table au Palais-Royal. 
 

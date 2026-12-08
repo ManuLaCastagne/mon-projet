@@ -37,7 +37,7 @@ Quel membre de la famille [[Orléans]] a émigré aux [[États-Unis]] à la suit
 
 [[Louis-Philippe]], né en 1773, fut roi des [[Français]] de 1830 à 1848, à la tête de la monarchie de Juillet et se distinguant par son surnom de "Roi-citoyen" en raison de ses tendances libérales. 
 
-Ce monarque révolutionnaire avait, étonnamment, vécu une partie de sa vie en exil aux [[États-Unis]] entre 1796 et 1800, où il enseigna dans une école de [[Boston]], un fait souvent méconnu qui pourrait surprendre dans un quiz. 
+Ce monarque révolutionnaire avait, étonnamment, vécu une partie de sa vie en exil aux [[États-Unis]] entre 1796 et 1800, où il enseigna dans une école de Boston, un fait souvent méconnu qui pourrait surprendre dans un quiz. 
 
 Son règne prit fin lors de la [[révolution de février]] 1848, où des mouvements populaires eurent raison de son pouvoir, le forçant à abdiquer en faveur de son petit-fils, [[Philippe]], et choisissant finalement l'exil en [[Royaume-Uni]].
 

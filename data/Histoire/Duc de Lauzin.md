@@ -39,6 +39,6 @@ Le [[Duc de Lauzin]], connu sous son nom complet [[Antoine Nompar de Caumont]], 
 
 Bien qu'il ait été fiancé à [[Mademoiselle de Montpensier]], l'une des plus riches héritières de France, leurs fiançailles furent rompues en [[1670]] sur ordre du roi, marquant un revirement soudain de son destin social. 
 
-En [[1671]], il fut emprisonné à la [[Bastille]], puis au château de Pignerol, sur la base de soupçons politiques, et y resta incarcéré pendant dix longues années, jusque [[1681]]. 
+En [[1671]], il fut emprisonné à la Bastille, puis au château de Pignerol, sur la base de soupçons politiques, et y resta incarcéré pendant dix longues années, jusque [[1681]]. 
 
 Un fait étonnant est que le [[Duc de Lauzin]] fut finalement élevé au rang de duc seulement après sa libération, en [[1692]], bien après le début de sa chute en disgrâce.

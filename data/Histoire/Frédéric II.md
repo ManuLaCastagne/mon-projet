@@ -28,7 +28,7 @@ En 1785, quel roi de [[Prusse]] conclut un traité d'amitié et de commerce avec
 
 Quel roi de Prusse affronta l'Autriche, la France et la Russie pendant la [[guerre de Sept Ans]] ?
 
-Quel roi de [[Prusse]] fit construire près de [[Potsdam]] le château de [[Sans-Souci]], achevé en 1747 ?
+Quel roi de [[Prusse]] fit construire près de [[Potsdam]] le château de Sans-Souci, achevé en 1747 ?
 
 ###### Description
 

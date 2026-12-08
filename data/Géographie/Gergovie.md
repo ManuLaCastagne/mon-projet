@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quel oppidum des Arvernes, au sud de [[Clermont-Ferrand]], est identifié depuis le XIXe siècle à la localité appelée Merdogne jusqu'en 1865 ?
+Quel oppidum des Arvernes, au sud de Clermont-Ferrand, est identifié depuis le XIXe siècle à la localité appelée Merdogne jusqu'en 1865 ?
 
 ###### Description
 

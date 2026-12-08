@@ -32,7 +32,7 @@ culture_g_justification: "Île touristique majeure des Baléares, utile pour l�
 ![[Carte_Majorque.png]]
 ###### Questions
 
-Quelle île a été le lieu de résidence de l'archiduc [[Ludwig Salvator d'Autriche]] qui a écrit une encyclopédie sur les îles [[Baléares]] dans les années 1860 ?
+Quelle île a été le lieu de résidence de l'archiduc [[Ludwig Salvator d'Autriche]] qui a écrit une encyclopédie sur les îles Baléares dans les années 1860 ?
 
 Quel territoire méditerranéen a servi de refuge à l'écrivain [[Robert Graves]], où il s'est installé en 1929 pour écrire de nombreux ouvrages ?
 

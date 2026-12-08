@@ -29,7 +29,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice incarne [[Michelle "MJ" Jones]] dans [[Spider-man|Spider-Man]]: Homecoming (2017) ?
+Quelle actrice incarne [[Michelle "MJ" Jones]] dans Spider-Man: Homecoming (2017) ?
 
 Quelle actrice a remporté un [[Emmy Award]] en 2020 pour son rôle dans la série [[Euphoria]]?  
 

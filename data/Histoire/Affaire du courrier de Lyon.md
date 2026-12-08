@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quelle attaque de la malle-poste [[Paris-Lyon]], près de Vert-[[Saint-Denis]] en avril 1796, a coûté la vie à deux postillons ?
+Quelle attaque de la malle-poste Paris-Lyon, près de Vert-Saint-Denis en avril 1796, a coûté la vie à deux postillons ?
 
 Quel crime de 1796 a conduit à l'exécution de Joseph Lesurques, que l'on a longtemps tenue pour une erreur judiciaire ?
 

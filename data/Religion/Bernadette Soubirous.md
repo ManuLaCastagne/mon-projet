@@ -36,7 +36,7 @@ Quelle religieuse française, morte à Nevers en 1879, a été canonisée en 193
 
 ###### Description
 
-[[Bernadette Soubirous]] est née le 7 janvier 1844 à [[Lourdes]], une petite ville des [[Hautes-Pyrénées]] en France, connue aujourd'hui pour ses apparitions mariales. 
+[[Bernadette Soubirous]] est née le 7 janvier 1844 à [[Lourdes]], une petite ville des Hautes-Pyrénées en France, connue aujourd'hui pour ses apparitions mariales. 
 
 Elle a affirmé avoir été témoin de dix-huit apparitions de la [[Vierge Marie]] entre le 11 février et le 16 juillet 1858, à la grotte de Massabielle, transformant Lourdes en un lieu de pèlerinage majeur. 
 

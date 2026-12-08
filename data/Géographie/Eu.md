@@ -22,7 +22,7 @@ culture_g_justification: "Petite commune normande connue pour quelques épisodes
 ![[Carte_Eu.png]]
 ###### Questions
 
-De quelle commune de [[Seine-Maritime]] les Eudois sont les habitants ?
+De quelle commune de Seine-Maritime les Eudois sont les habitants ?
 ###### Description
 
 [[Eu]], située dans le département de la [[Seine-Maritime]] en région [[Normandie]], est une ville qui a la particularité d'avoir été une résidence royale au XIXe siècle. Deux châteaux se sont succédé à [[Eu]], et le plus célèbre est le château de la renaissance du XVIe siècle, qui a accueilli la [[Reine Victoria]] et [[Louis-Philippe]] lors de la première rencontre diplomatique officielle entre la France et l’[[Angleterre]] en 1843. 

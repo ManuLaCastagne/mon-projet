@@ -35,7 +35,7 @@ Qui a été récompensé par le [[7 d'Or]] du meilleur animateur en [[1994]] ?
 
 [[Michel Drucker]], né en 1942, est un animateur emblématique de la télévision française, dont la carrière a débuté en 1964 avec l'émission "Télé Dimanche" sur [[ORTF]]. 
 
-Au fil des décennies, il est devenu une figure incontournable grâce à des émissions phares comme "[[Champs-Élysées]]" et "Vivement dimanche", diffusées respectivement à partir de 1982 et 1998 sur [[Antenne 2]] et [[France 2]]. 
+Au fil des décennies, il est devenu une figure incontournable grâce à des émissions phares comme "Champs-Élysées" et "Vivement dimanche", diffusées respectivement à partir de 1982 et 1998 sur [[Antenne 2]] et [[France 2]]. 
 
 Un fait étonnant concernant [[Michel Drucker]] est qu'il détient un record pour avoir animé la plus longue durée à l'antenne de manière continue à travers une carrière télévisuelle s'étalant sur plus de 60 ans. 
 

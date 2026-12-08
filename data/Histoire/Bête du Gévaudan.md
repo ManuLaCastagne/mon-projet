@@ -25,7 +25,7 @@ culture_g_justification: "Légende historique française très reconnaissable, g
 
 ###### Questions
 
-Quel animal légendaire, ayant semé la terreur entre 1764 et 1767, est associé avec des attaques dans un ancienne province de la [[Lozère]] ?
+Quel animal légendaire, ayant semé la terreur entre 1764 et 1767, est associé avec des attaques dans un ancienne province de la Lozère ?
 
 Quelle créature, responsable d'une série d'attaques mortelles dans le [[Royaume de France]] du XVIIIe siècle, a été traquée sans relâche jusqu'à sa supposée élimination le 19 juin 1767 par [[Jean Chastel]] ?
 

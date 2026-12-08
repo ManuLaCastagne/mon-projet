@@ -28,7 +28,7 @@ revue_claude: 2026-12-08
 
 Dans quel pays se trouve le glacier Perito Moreno, en [[Patagonie]] ?
 
-Quel pays sud-américain abrite, dans sa région appelée [[Mésopotamie]], les chutes d'Iguazú ?
+Quel pays sud-américain abrite, dans sa région appelée Mésopotamie, les chutes d'Iguazú ?
 
 Dans quel pays se trouve Ushuaïa, en [[Terre de Feu]] ?
 

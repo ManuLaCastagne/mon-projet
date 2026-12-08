@@ -36,7 +36,7 @@ Quelle œuvre inachevée, commencée en 1790 par [[Jacques-Louis David]], illust
 
 ###### Description
 
-[[Le Serment du Jeu de paume]] est un célèbre tableau peint par [[Jacques-Louis David]] en 1791, représentant un moment clé de la [[Révolution Française|Révolution française]] survenu le 20 juin 1789. 
+[[Le Serment du Jeu de paume]] est un célèbre tableau peint par [[Jacques-Louis David]] en 1791, représentant un moment clé de la Révolution française survenu le 20 juin 1789. 
 
 Ce chef-d'œuvre illustre le serment prêté par les députés du [[Tiers État]], qui s'engagent à ne pas se séparer avant d'avoir donné une constitution à la France, marquant ainsi une étape décisive vers l'établissement de la souveraineté nationale. 
 

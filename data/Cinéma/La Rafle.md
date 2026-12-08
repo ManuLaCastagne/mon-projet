@@ -32,9 +32,9 @@ revue_claude: 2026-11-23
 
 Dans quel film de 2010 [[Jean Reno]] incarne-t-il un médecin juif soignant les familles parquées au [[Vélodrome d'Hiver]] ?
 
-Quel film français de 2010 s'inspire du témoignage de Joseph Weismann, arrêté enfant à Paris en juillet 1942 puis évadé d'un camp du [[Loiret]] ?
+Quel film français de 2010 s'inspire du témoignage de Joseph Weismann, arrêté enfant à Paris en juillet 1942 puis évadé d'un camp du Loiret ?
 
-Quel film de [[Roselyne Bosch]] (2010) montre [[Mélanie Laurent]] en infirmière de la [[Croix-Rouge]] suivant des enfants juifs jusqu'au camp de [[Beaune-la-Rolande]] ?
+Quel film de [[Roselyne Bosch]] (2010) montre [[Mélanie Laurent]] en infirmière de la Croix-Rouge suivant des enfants juifs jusqu'au camp de [[Beaune-la-Rolande]] ?
 
 ###### Description
 

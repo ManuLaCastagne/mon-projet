@@ -40,7 +40,7 @@ Elle est rapidement devenue un rendez-vous incontournable pour les téléspectat
 
 Fait étonnant, le record d'audience de l'émission a été atteint le 11 juin 1988, avec plus de 14 millions de téléspectateurs, ce qui en fait l'une des émissions de variétés les plus regardées de l'époque. 
 
-Après sa première diffusion jusqu'en 1990, "[[Champs-Élysées]]" a fait l'objet de plusieurs retours, notamment en 2010 et 2011, témoignant de son statut emblématique dans l'univers télévisuel français.
+Après sa première diffusion jusqu'en 1990, "Champs-Élysées" a fait l'objet de plusieurs retours, notamment en 2010 et 2011, témoignant de son statut emblématique dans l'univers télévisuel français.
 
 ###### Archives questions
 

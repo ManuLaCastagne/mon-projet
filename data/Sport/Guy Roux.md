@@ -35,6 +35,6 @@ Quel ancien entraîneur a établi un record en tant que technicien ayant passé 
 
 ###### Description
 
-[[Guy Roux]], né le 18 octobre 1938 à [[Colmar]], est un entraîneur de football français emblématique, principalement associé au club de l'[[AJ Auxerre]], qu'il a dirigé pendant plus de quatre décennies. Il est entré dans l'histoire en restant entraîneur de l'AJ [[Auxerre]] de 1961 à 2005, une longévité exceptionnelle qui en fait l'un des plus longs mandats dans l'histoire du football mondial. 
+[[Guy Roux]], né le 18 octobre 1938 à [[Colmar]], est un entraîneur de football français emblématique, principalement associé au club de l'[[AJ Auxerre]], qu'il a dirigé pendant plus de quatre décennies. Il est entré dans l'histoire en restant entraîneur de l'AJ Auxerre de 1961 à 2005, une longévité exceptionnelle qui en fait l'un des plus longs mandats dans l'histoire du football mondial. 
 
 Un fait étonnant le concernant est qu'il a été licencié de son propre club en 2001 pour ne pas avoir respecté la règle imposant aux entraîneurs de la Ligue 1 de porter un badge autour du cou pendant les matchs, un événement rare et inhabituel dans le monde du sport. [[Guy Roux]] a aussi marqué les esprits par son rôle dans le développement de jeunes joueurs, tels que [[Éric Cantona]] et [[Laurent Blanc]], qui ont tous deux marqué l'histoire du football français.

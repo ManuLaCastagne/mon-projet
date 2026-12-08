@@ -36,7 +36,7 @@ Quel est le nom du cavalier français qui a remporté le championnat du monde de
 
 ###### Description
 
-[[Pierre Jonquères d'Oriola]] est né le 1er février 1920 à [[Corneilla-del-Vercol]], dans le département des [[Pyrénées-orientales|Pyrénées-Orientales]]. 
+[[Pierre Jonquères d'Oriola]] est né le 1er février 1920 à [[Corneilla-del-Vercol]], dans le département des Pyrénées-Orientales. 
 
 Ce cavalier français de renom est le seul à avoir remporté deux médailles d'or olympiques individuelles en saut d'obstacles en [[équitation]], à [[Helsinki]] en 1952 et à [[Tokyo]] en 1964. 
 

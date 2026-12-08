@@ -35,7 +35,7 @@ Lequel des clubs de [[Ligue Butagaz Énergie]] a remporté le [[Final Four de la
 
 ###### Description
 
-Le [[Brest Bretagne Handball]], souvent abrégé en [[BBH]], est un club féminin de handball basé à [[Brest]], ville de naissance située dans le département du [[Finistère]], en France.
+Le [[Brest Bretagne Handball]], souvent abrégé en [[BBH]], est un club féminin de handball basé à [[Brest]], ville de naissance située dans le département du Finistère, en France.
 
 Fondé en 2004, le club a connu une ascension fulgurante, atteignant la finale de la coupe d'Europe en 2016, soit seulement douze ans après sa création, un exploit rare et remarquable.
 

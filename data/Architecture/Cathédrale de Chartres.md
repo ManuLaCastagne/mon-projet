@@ -37,7 +37,7 @@ Quel sanctuaire gothique d'[[Eure-et-Loir]] a été reconstruit pour l'essentiel
 
 Quel sanctuaire de la [[Beauce]], inscrit au patrimoine mondial en 1979, possède un labyrinthe dessiné sur le sol de sa nef ?
 
-Quel sanctuaire gothique de la [[Beauce]] a reçu au début du XVIe siècle une flèche nord de style flamboyant, œuvre de Jehan de Beauce ?
+Quel sanctuaire gothique de la Beauce a reçu au début du XVIe siècle une flèche nord de style flamboyant, œuvre de Jehan de Beauce ?
 
 ###### Description
 

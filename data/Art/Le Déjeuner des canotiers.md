@@ -32,7 +32,7 @@ culture_g_justification: "Tableau impressionniste majeur et reconnaissable, mais
 
 Quel tableau peint par [[Pierre-Auguste Renoir]] en 1881 met en scène une scène conviviale sur la terrasse de la maison [[Fournaise]] à [[Chatou]] ?
 
-Quel chef-d'œuvre impressionniste, conservé aujourd'hui à la [[Phillips Collection]] à [[Washington]], représente des amis de Pierre-[[Auguste Renoir]] et a été achevé en 1881 ?
+Quel chef-d'œuvre impressionniste, conservé aujourd'hui à la [[Phillips Collection]] à [[Washington]], représente des amis de Pierre-Auguste Renoir et a été achevé en 1881 ?
 
 Quel tableau célèbre, majoritairement réalisé en 1881, présente des personnages identifiés comme [[Gustave Caillebotte]], [[Aline Charigot]], et [[Alphonse Fournaise]] sur une péniche-restauration ?
 

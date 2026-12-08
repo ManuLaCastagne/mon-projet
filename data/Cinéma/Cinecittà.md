@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel complexe de studios de cinéma, inauguré à [[Rome]] en 1937, est surnommé « Hollywood-sur-[[Tibre]] » ?
+Quel complexe de studios de cinéma, inauguré à [[Rome]] en 1937, est surnommé « Hollywood-sur-Tibre » ?
 
 Dans quels studios romains [[Federico Fellini]] a-t-il fait reconstituer la via Veneto pour [[La Dolce Vita]] (1960) ?
 

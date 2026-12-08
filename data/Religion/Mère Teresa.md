@@ -37,7 +37,7 @@ Quelle religieuse d'origine [[albanaise]] a été canonisée par le [[pape Fran�
 
 ###### Description
 
-[[Mère Teresa]], de son vrai nom [[Anjezë Gonxhe Bojaxhiu]], est née le 26 août 1910 à [[Skopje]], une ville qui faisait alors partie de l'[[Empire ottoman]], aujourd'hui en [[Macédoine du Nord]]. 
+[[Mère Teresa]], de son vrai nom [[Anjezë Gonxhe Bojaxhiu]], est née le 26 août 1910 à [[Skopje]], une ville qui faisait alors partie de l'Empire ottoman, aujourd'hui en [[Macédoine du Nord]]. 
 
 En 1950, elle fonde la congrégation des Missionnaires de la Charité à [[Calcutta]], dans le but d'aider les plus pauvres parmi les pauvres et de leur offrir dignité et amour. 
 

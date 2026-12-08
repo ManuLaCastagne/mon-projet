@@ -5,5 +5,5 @@ culture_g_justification: "Fromage français AOP reconnu, utile pour des question
 
 ###### Questions 
 
-Quel [[fromage]] AOP au lait de vache, originaire des monts d'[[Aubrac]], doit son nom à une bourgade de l'[[Aveyron]]?
+Quel [[fromage]] AOP au lait de vache, originaire des monts d'[[Aubrac]], doit son nom à une bourgade de l'Aveyron?
 

@@ -33,7 +33,7 @@ culture_g_justification: "Pays très rentable grâce à Stockholm, ABBA, IKEA, l
 
 Quel pays a décidé en 1967 de changer le sens de la circulation de la gauche vers la droite avec la réforme appelée [[Dagen H]] ?
 
-Quel pays a offert à l'humanité [[ABBA]], le célèbre groupe pop qui a remporté l'[[Eurovision Song Contest]] en 1974 avec la chanson "[[Waterloo]]" ?
+Quel pays a offert à l'humanité [[ABBA]], le célèbre groupe pop qui a remporté l'[[Eurovision Song Contest]] en 1974 avec la chanson "Waterloo" ?
 
 Quel pays a conçu et donné naissance au constructeur phare de meubles [[IKEA]], fondé par [[Ingvar Kamprad]] en 1943 ?
 

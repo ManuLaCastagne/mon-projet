@@ -31,7 +31,7 @@ revue_claude: 2026-12-08
 ![[Carte_Meurthe-et-Moselle.png]]
 ###### Questions
 
-Quel département, créé le 7 septembre 1871 après le traité de Francfort, a pour préfecture [[Nancy]] ?
+Quel département, créé le 7 septembre 1871 après le traité de Francfort, a pour préfecture Nancy ?
 
 Quel département a pour sous-préfectures Lunéville, Toul et Val de Briey ?
 

@@ -36,7 +36,7 @@ Quel stade de [[Cardiff]], inauguré en 1999, est doté d'un toit rétractable ?
 
 ###### Description
 
-Le [[Millennium Stadium]], officiellement connu sous le nom de [[Principality Stadium]], est situé à [[Cardiff]], capitale du [[Pays de Galles]], et a été inauguré en [[1999]].
+Le [[Millennium Stadium]], officiellement connu sous le nom de [[Principality Stadium]], est situé à [[Cardiff]], capitale du Pays de Galles, et a été inauguré en [[1999]].
 
 Avec une capacité de plus de 74 000 places, il est célèbre pour son toit rétractable, une caractéristique rare parmi les stades européens au moment de son ouverture.
 

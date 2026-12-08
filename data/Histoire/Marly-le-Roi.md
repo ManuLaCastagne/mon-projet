@@ -41,4 +41,4 @@ Ce château était un lieu de villégiature privé apprécié du Roi Soleil, qui
 
 Un fait étonnant et peu connu est que le parc de Marly abritait une des premières "machines élévatrices" - la Machine de Marly, construite en 1684, qui était considérée à l'époque comme une merveille technologique, capable de pomper l'eau de la [[Seine]] pour la redistribuer aux jardins et fontaines du château. 
 
-Bien que le château d'origine ait été détruit à la [[Révolution Française]], son parc ainsi que quelques pavillons subsistent et forment aujourd'hui le domaine national de [[Marly-le-Roi]], classé monument historique.
+Bien que le château d'origine ait été détruit à la Révolution Française, son parc ainsi que quelques pavillons subsistent et forment aujourd'hui le domaine national de [[Marly-le-Roi]], classé monument historique.

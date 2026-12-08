@@ -39,6 +39,6 @@ Quel programme télévisé créé par [[Jacques Solness]] mettait en scène une 
 
 Le programme, qui combinait des sketches humoristiques et des débats d'actualité, a duré jusqu'en [[1964]], marquant une période de trois ans d'antenne. 
 
-Un fait étonnant est que [[Pierre Tchernia]], l'un des animateurs, a plus tard été surnommé "[[Monsieur Cinéma]]", indiquant sa grande influence dans le monde de la télévision française au-delà de cette émission. 
+Un fait étonnant est que [[Pierre Tchernia]], l'un des animateurs, a plus tard été surnommé "Monsieur Cinéma", indiquant sa grande influence dans le monde de la télévision française au-delà de cette émission. 
 
 [[La Boîte à sel]] est considérée comme l'un des premiers exemples d'émission de télévision française combinant humour et actualité, un format qui inspirera de nombreux programmes futurs.

@@ -35,7 +35,7 @@ revue_claude: 2026-12-08
 
 Quel archipel grec de la mer Égée compte environ 250 îles, dont 24 seulement sont habitées ?
 
-Quel archipel grec entre dans la première ligue de [[Délos]] en 478-477 av. J.-C. ?
+Quel archipel grec entre dans la première ligue de Délos en 478-477 av. J.-C. ?
 
 ###### Description
 

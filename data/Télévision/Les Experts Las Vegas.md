@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 Quelle série américaine de criminalistique, créée par [[Anthony E. Zuiker]], a été diffusée sur [[CBS]] de 2000 à 2015 ?
 
-Quelle série américaine, consacrée à la police scientifique du Nevada, a donné naissance à des séries dérivées situées à [[Miami]] et à [[Manhattan]] ?
+Quelle série américaine, consacrée à la police scientifique du Nevada, a donné naissance à des séries dérivées situées à Miami et à Manhattan ?
 
 ###### Description
 

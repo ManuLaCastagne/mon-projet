@@ -35,7 +35,7 @@ revue_claude: 2026-12-01
 
 Quelle pochoiriste a été arrêtée et condamnée en 1997 pour avoir peint ses figures et ses jeux de mots sur les murs de Paris ?
 
-Quelle pochoiriste, née à [[Paris]] en 1956, a investi dès 1985 les murs de [[Ménilmontant]], de [[Montmartre]] et de la Butte-aux-Cailles ?
+Quelle pochoiriste, née à [[Paris]] en 1956, a investi dès 1985 les murs de Ménilmontant, de [[Montmartre]] et de la Butte-aux-Cailles ?
 
 ###### Description
 

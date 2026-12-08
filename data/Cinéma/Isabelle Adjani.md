@@ -25,7 +25,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle actrice a reçu le César de la meilleure actrice pour « Possession », « [[L'Été meurtrier]] », « [[Camille Claudel]] », « [[La Reine Margot]] » et « La Journée de la jupe » ?
+Quelle actrice a reçu le César de la meilleure actrice pour « Possession », « [[L'Été meurtrier]] », « Camille Claudel », « [[La Reine Margot]] » et « La Journée de la jupe » ?
 
 Quelle actrice est entrée à la [[Comédie-Française]] en 1972, à dix-sept ans ?
 
@@ -35,4 +35,4 @@ Quelle actrice française a été nommée à l'Oscar de la meilleure actrice pou
 
 [[Isabelle Adjani]], née en 1955 à Paris, est une actrice et chanteuse française. Elle débute au cinéma à quatorze ans et entre à dix-sept ans à la [[Comédie-Française]], en 1972.
 
-Elle reçoit cinq fois le César de la meilleure actrice, pour « Possession », « [[L'Été meurtrier]] », « [[Camille Claudel]] », « [[La Reine Margot]] » et « La Journée de la jupe ». Elle est nommée deux fois à l'Oscar de la meilleure actrice, pour « L'Histoire d'Adèle H. » et « Camille Claudel », et obtient le prix d'interprétation féminine à Cannes pour « Possession » et « Quartet ».
+Elle reçoit cinq fois le César de la meilleure actrice, pour « Possession », « [[L'Été meurtrier]] », « Camille Claudel », « [[La Reine Margot]] » et « La Journée de la jupe ». Elle est nommée deux fois à l'Oscar de la meilleure actrice, pour « L'Histoire d'Adèle H. » et « Camille Claudel », et obtient le prix d'interprétation féminine à Cannes pour « Possession » et « Quartet ».

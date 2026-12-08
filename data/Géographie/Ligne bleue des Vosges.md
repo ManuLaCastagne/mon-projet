@@ -47,4 +47,4 @@ La [[Ligne bleue des Vosges]] est une expression poétique désignant la chaîne
 
 Ce surnom est attribué au léger brouillard qui, vu de la plaine alsacienne, donne une teinte bleutée à cette chaîne montagneuse, contribuant à son charme mystique et à son intérêt pour les passionnés de géographie et d'histoire. 
 
-Fait étonnant : le terme "Ligne bleue des Vosges" a été popularisé après le traité de [[Francfort]] de 1871, quand l'Alsace-[[Moselle]] fut annexée par l'Empire Allemand, et la ligne devint un symbole de la perte territoriale française, illustrant la nostalgie de la [[Troisième République]] pour ces régions.
+Fait étonnant : le terme "Ligne bleue des Vosges" a été popularisé après le traité de [[Francfort]] de 1871, quand l'Alsace-Moselle fut annexée par l'Empire Allemand, et la ligne devint un symbole de la perte territoriale française, illustrant la nostalgie de la [[Troisième République]] pour ces régions.

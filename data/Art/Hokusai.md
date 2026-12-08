@@ -39,7 +39,7 @@ Quel artiste japonais a signé ses œuvres de plus de trente noms au cours de sa
 
 ###### Description
 
-[[Hokusai]], né en 1760 à [[Edo]], aujourd'hui [[Tokyo]], est un artiste japonais de renom, particulièrement célèbre pour sa série d'estampes "[[Trente]]-six vues du mont [[Fuji]]", créée entre 1830 et 1833. 
+[[Hokusai]], né en 1760 à [[Edo]], aujourd'hui [[Tokyo]], est un artiste japonais de renom, particulièrement célèbre pour sa série d'estampes "Trente-six vues du mont [[Fuji]]", créée entre 1830 et 1833. 
 
 L'une de ses œuvres les plus célèbres, "La Grande Vague de [[Kanagawa]]", est souvent considérée comme un chef-d'œuvre de l'art japonais et a influencé de nombreux artistes en Occident, dont [[Vincent van Gogh]] et [[Claude Monet]].
 

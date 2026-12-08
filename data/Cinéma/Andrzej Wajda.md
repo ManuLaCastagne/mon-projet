@@ -46,7 +46,7 @@ Il a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 1981 po
 
 En 2000, l'[[Académie des Oscars]] lui a décerné un Oscar d'honneur pour l'ensemble de sa carrière, soulignant son impact durable sur le cinéma mondial. 
 
-Parmi ses films les plus notables, on trouve également [[Cendres et diamant]] sorti en 1958, considéré comme un chef-d'œuvre du cinéma polonais et un film emblématique de la période post-[[Seconde Guerre mondiale]].
+Parmi ses films les plus notables, on trouve également [[Cendres et diamant]] sorti en 1958, considéré comme un chef-d'œuvre du cinéma polonais et un film emblématique de la période post-Seconde Guerre mondiale.
 
 ###### Archives questions
 

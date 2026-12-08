@@ -35,7 +35,7 @@ Dans quel territoire autonome du [[Portugal]] a été établie la première lign
 
 De quel archipel est originaire [[Cristiano Ronaldo]] ?
 
-Quel archipel est situé à 100 km au nord des [[Canaries]] ?
+Quel archipel est situé à 100 km au nord des Canaries ?
 
 Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ?
 

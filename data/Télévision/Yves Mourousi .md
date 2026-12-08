@@ -40,6 +40,6 @@ Quel animateur a organisé un téléthon exceptionnel pour le 40e anniversaire d
 
 Né en 1942, il s'est distingué par son style dynamique et innovant, incluant des interviews surprenantes et directes avec des figures comme [[Valéry Giscard d'Estaing]].
 
-Un fait étonnant est qu'en 1984, lors des célébrations du quarantième anniversaire de la libération de Paris, [[Yves Mourousi]] a eu l'audace de faire atterrir un hélicoptère sur les [[Champs-Élysées]], un événement spectaculaire qui a marqué les esprits.
+Un fait étonnant est qu'en 1984, lors des célébrations du quarantième anniversaire de la libération de Paris, [[Yves Mourousi]] a eu l'audace de faire atterrir un hélicoptère sur les Champs-Élysées, un événement spectaculaire qui a marqué les esprits.
 
 Il a également marqué sa carrière en remportant plusieurs sept d'or, une prestigieuse récompense dans le domaine de la télévision française, illustrant la reconnaissance de ses pairs et des téléspectateurs.

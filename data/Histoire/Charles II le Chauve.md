@@ -41,4 +41,4 @@ Fils de [[Louis le Pieux]] et petit-fils de [[Charlemagne]], il est surtout conn
 
 Fait étonnant, contrairement à ce que son surnom pourrait laisser supposer, [[Charles II le Chauve]] n'était pas chauve mais aurait, selon certaines sources, choisi ce surnom pour montrer son humilité. 
 
-De plus, il a été le premier souverain à introduire le serment de fidélité obligatoire, nommé "serment de [[Strasbourg]]", une innovation politique majeure de l'époque.
+De plus, il a été le premier souverain à introduire le serment de fidélité obligatoire, nommé "serment de Strasbourg", une innovation politique majeure de l'époque.

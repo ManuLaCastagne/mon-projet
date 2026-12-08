@@ -35,7 +35,7 @@ Quel est le nom de l'organisation qui, en [[1995]], a célébré le tricentenair
 
 ###### Description
 
-La [[Comédie-Française]], fondée en [[1680]] sous le règne de [[Louis XIV]], est la plus ancienne troupe de théâtre encore en activité au monde, connue sous le nom de "La Maison de [[Molière]]". 
+La [[Comédie-Française]], fondée en [[1680]] sous le règne de [[Louis XIV]], est la plus ancienne troupe de théâtre encore en activité au monde, connue sous le nom de "La Maison de Molière". 
 
 Elle tire son origine de la fusion de deux troupes rivales : celle de l'Hôtel de Bourgogne et celle de la rue Guénégaud, constituant une institution unique dédiée à la préservation du répertoire français classique. 
 

@@ -27,7 +27,7 @@ culture_g_justification: "Pionnier important de la métallurgie industrielle, ma
 
 Quel innovateur a employé pour la première fois le coke au lieu du charbon de bois pour fondre le minerai de fer en [[1709]], révolutionnant ainsi la production de fonte en [[Angleterre]]?
 
-Quel pionnier de la métallurgie a permis une percée dans la [[Révolution industrielle]] en concevant un procédé de fabrication de la [[fonte]] moins coûteux et plus efficace au début du [[18ème siècle]]?
+Quel pionnier de la métallurgie a permis une percée dans la Révolution industrielle en concevant un procédé de fabrication de la [[fonte]] moins coûteux et plus efficace au début du [[18ème siècle]]?
 
 Quel métallurgiste a joué un rôle clé en établissant une méthode de réduction directe du fer, contribuant à l'expansion du secteur métallurgique, et ce, grâce à une technique développée en [[1709]] à [[Coalbrookdale]]?
 
@@ -35,7 +35,7 @@ Quel métallurgiste a joué un rôle clé en établissant une méthode de réduc
 
 [[Abraham Darby]] est né à [[Wrington]], en [[Angleterre]], en 1678. 
 
-Pionnier dans l'industrie métallurgique, il a révolutionné la fabrication du fer en utilisant du coke au lieu du charbon de bois dès 1709, une technique qui a significativement réduit les coûts de production et ouvert la voie à la [[Révolution industrielle]]. 
+Pionnier dans l'industrie métallurgique, il a révolutionné la fabrication du fer en utilisant du coke au lieu du charbon de bois dès 1709, une technique qui a significativement réduit les coûts de production et ouvert la voie à la Révolution industrielle. 
 
 Un fait étonnant est que [[Abraham Darby]] fut le premier à réaliser la coulée de fer dans des moules en sable pour produire en masse des casseroles, ce qui a marqué un tournant dans la production d'objets en fonte. 
 

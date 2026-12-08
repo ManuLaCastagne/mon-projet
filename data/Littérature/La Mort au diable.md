@@ -34,7 +34,7 @@ revue_claude: 2026-11-30
 
 La nouvelle "La Mort au diable" de [[Pierre Mac Orlan]] est parue pour la première fois en 1934. 
 
-Dans cette œuvre, l'auteur transporte le lecteur dans un univers où la mort se mélange étroitement avec des éléments d'aventure et de fantastique, typiques de l'écriture de Mac [[Orlan]]. 
+Dans cette œuvre, l'auteur transporte le lecteur dans un univers où la mort se mélange étroitement avec des éléments d'aventure et de fantastique, typiques de l'écriture de Mac Orlan. 
 
 Un fait étonnant est que cette nouvelle a été l'une des inspirations pour la célèbre chanson "Les cloches de [[Corneville]]" écrite par [[Robert Planquette]], démontrant l'influence littéraire de [[Mac Orlan]] sur d'autres formes culturelles de l'époque. 
 

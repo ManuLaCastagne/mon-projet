@@ -42,9 +42,9 @@ Johann Strauss, souvent désigné par le surnom de [[Le Roi de la Valse]], est u
 
 Fils de [[Johann Strauss I]], il a surmonté l'opposition de son père pour devenir l'un des compositeurs les plus influents du XIXe siècle. 
 
-Parmi ses œuvres célèbres, on retrouve "Le Beau [[Danube]] Bleu", composé en 1867, qui symbolise la quintessence de la musique viennoise. 
+Parmi ses œuvres célèbres, on retrouve "Le Beau Danube Bleu", composé en 1867, qui symbolise la quintessence de la musique viennoise. 
 
-Un fait étonnant est qu'en 1874, année de la première de son opérette "La [[Chauve-souris|Chauve-Souris]]", Johann Strauss a dirigé un orchestre de plus de 100 musiciens lors d'un bal à [[Boston]], établissant ainsi un record pour l'époque en termes de taille d'orchestre dirigée par un seul conducteur.
+Un fait étonnant est qu'en 1874, année de la première de son opérette "La Chauve-Souris", Johann Strauss a dirigé un orchestre de plus de 100 musiciens lors d'un bal à Boston, établissant ainsi un record pour l'époque en termes de taille d'orchestre dirigée par un seul conducteur.
 
 ###### Archives questions
 

@@ -27,7 +27,7 @@ culture_g_justification: "Lazare Carnot relie Révolution française, Comité de
 
 ###### Questions
 
-Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la [[Révolution Française|Révolution française]] et a réformé l'armée française en 1793 ?
+Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la Révolution française et a réformé l'armée française en 1793 ?
 
 Quel membre de la [[Convention nationale]], lié à l'essor de la [[polytechnique]], a été exilé après la chute de [[Napoléon Bonaparte]] et a fini ses jours en tant que professeur en [[Prusse]] ?
 

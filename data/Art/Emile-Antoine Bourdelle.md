@@ -28,7 +28,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quel sculpteur, né à Montauban en 1861, a donné son nom au musée installé dans son ancien atelier de [[Montparnasse]] ?
+Quel sculpteur, né à Montauban en 1861, a donné son nom au musée installé dans son ancien atelier de Montparnasse ?
 
 Quel sculpteur, praticien d'[[Auguste Rodin]], a eu [[Alberto Giacometti]] pour élève ?
 

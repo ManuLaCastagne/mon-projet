@@ -5,5 +5,5 @@ culture_g_justification: "Le bonbon de Nancy est une référence régionale asse
 
 ###### Questions 
 
-Quel bonbon de forme carrée aromatisé avec une essence naturelle d'agrumes est associé à la ville de [[Nancy]]?
+Quel bonbon de forme carrée aromatisé avec une essence naturelle d'agrumes est associé à la ville de Nancy?
 

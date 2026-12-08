@@ -38,7 +38,7 @@ Quel acteur incarne [[Norman Osborn]], alias le [[Bouffon vert]], dans [[Spider-
 
 [[Willem Dafoe]], acteur américain né en 1955, est célèbre pour sa polyvalence et son implication dans des rôles marquants tels que celui du sergent [[Elias]] dans le film "Platoon" de 1986. 
 
-En 2001, il a incarné l'iconique [[Green Goblin]] dans "[[Spider-man|Spider-Man]]" de [[Sam Raimi]], impressionnant les spectateurs par sa performance mémorable. 
+En 2001, il a incarné l'iconique [[Green Goblin]] dans "Spider-Man" de [[Sam Raimi]], impressionnant les spectateurs par sa performance mémorable. 
 
 Fait étonnant, il détient le record pour le rôle de [[Jésus]] dans "La Dernière Tentation du Christ" de [[Martin Scorsese]], film controversé sorti en 1988, qui lui a valu d'affronter des critiques virulentes. 
 

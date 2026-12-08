@@ -20,7 +20,7 @@ culture_g_justification: "Oiseau lié à la mythologie romaine, à la culture po
 
 ###### Questions
 
-Selon [[Ovide]], quel animal a nourri [[Remus et Romulus]] comme l'oiseau du dieu [[Mars]] ?
+Selon Ovide, quel animal a nourri [[Remus et Romulus]] comme l'oiseau du dieu [[Mars]] ?
 
 Quel oiseau, au travers de son célèbre cri, a inspiré certains [[dessins animés]] comme ceux de [[Woody Woodpecker]], qui fit sa première apparition en 1940 ?
 

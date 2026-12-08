@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 Quel duo comique, fondé en 1994 par [[Vincent Dubois (humoriste)|Vincent Dubois]] et [[Jean-Christian Fraiscinet]], incarne une fermière et son fils ?
 
-Quel duo comique est basé à [[Descartes (Indre-et-Loire)|Descartes]], en [[Indre]]-et-Loire ?
+Quel duo comique est basé à [[Descartes (Indre-et-Loire)|Descartes]], en Indre-et-Loire ?
 
 ###### Description
 

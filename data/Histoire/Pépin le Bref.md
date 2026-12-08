@@ -37,7 +37,7 @@ Quel roi des [[Francs]] a été le premier à être sacré par le [[pape Zachari
 
 [[Pépin le Bref]], fils de [[Charles Martel]], est un personnage central de l'histoire des Francs, devenant roi des [[Francs]] en 751 après avoir déposé le dernier roi mérovingien. 
 
-Son règne est marqué par un fait peu connu : il est le premier roi franc à être sacré à trois reprises, une première fois à Soissons en 751, puis à nouveau à [[Saint-Denis]] en 754, en présence du pape [[Étienne II]], établissant ainsi une nouvelle légitimité divine au pouvoir royal. 
+Son règne est marqué par un fait peu connu : il est le premier roi franc à être sacré à trois reprises, une première fois à Soissons en 751, puis à nouveau à Saint-Denis en 754, en présence du pape [[Étienne II]], établissant ainsi une nouvelle légitimité divine au pouvoir royal. 
 
 Durant son règne, [[Pépin le Bref]] mène plusieurs campagnes militaires, notamment contre les [[Lombards]], et offre en 756 au pape le territoire qui deviendra finalement l'État pontifical, consolidant le pouvoir temporaire de l'[[Église catholique]].
 

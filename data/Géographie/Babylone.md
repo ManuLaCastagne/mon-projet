@@ -34,11 +34,11 @@ revue_claude: 2026-12-08
 ![[Carte_Babylone.png]]
 ###### Questions
 
-Quelle cité de [[Mésopotamie]] connaît son apogée au VIe siècle av. J.-C. sous le règne de [[Nabuchodonosor II]] ?
+Quelle cité de Mésopotamie connaît son apogée au VIe siècle av. J.-C. sous le règne de [[Nabuchodonosor II]] ?
 
-Quelle cité de [[Mésopotamie]] aurait abrité des jardins suspendus dont l'emplacement n'a jamais été identifié ?
+Quelle cité de Mésopotamie aurait abrité des jardins suspendus dont l'emplacement n'a jamais été identifié ?
 
-Quelle ville antique de [[Mésopotamie]], capitale du roi Nabonide, est prise en 539 av. J.-C. par le roi perse Cyrus II ?
+Quelle ville antique de Mésopotamie, capitale du roi Nabonide, est prise en 539 av. J.-C. par le roi perse Cyrus II ?
 
 ###### Description
 

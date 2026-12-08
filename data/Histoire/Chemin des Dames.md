@@ -35,7 +35,7 @@ Quel nom porte le front qui a vu l'utilisation massive des [[tactiques d'infante
 
 ###### Description
 
-Le [[Chemin des Dames]] est une crête située dans le département de l'[[Aisne]], en France, qui fut le théâtre de combats acharnés pendant la [[Première Guerre mondiale]], notamment en 1917 lors de l'offensive du [[Général Nivelle]].  
+Le [[Chemin des Dames]] est une crête située dans le département de l'Aisne, en France, qui fut le théâtre de combats acharnés pendant la [[Première Guerre mondiale]], notamment en 1917 lors de l'offensive du [[Général Nivelle]].  
 
 Cette bataille est tristement célèbre pour son échec retentissant, causant près de 200 000 pertes françaises en l'espace de quelques semaines.  
 

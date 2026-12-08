@@ -35,6 +35,6 @@ Quel saint, né en 1581 à [[Pouy]] en [[Gascogne]], a été le conseiller spiri
 
 ###### Description
 
-[[Saint-Vincent de Paul]] est né à [[Pouy]], un petit village du sud de la [[France]], en 1581. Bien que connu principalement pour sa charité et son dévouement envers les pauvres, il fut capturé par des pirates et vendu comme esclave à [[Tunis]] en 1605, avant de s'échapper deux ans plus tard.
+[[Saint-Vincent de Paul]] est né à [[Pouy]], un petit village du sud de la [[France]], en 1581. Bien que connu principalement pour sa charité et son dévouement envers les pauvres, il fut capturé par des pirates et vendu comme esclave à Tunis en 1605, avant de s'échapper deux ans plus tard.
 
 En 1617, il fonda les [[Filles de la Charité]] avec [[Louise de Marillac]], marquant une étape importante dans le développement de l'assistance sociale chrétienne. [[Saint-Vincent de Paul]] a été canonisé en 1737 et est fêté le 27 septembre, jour devenu emblématique pour les œuvres caritatives à travers le monde.

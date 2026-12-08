@@ -35,7 +35,7 @@ Quel marin breton a marqué l'histoire de la navigation en participant à la [[C
 
 ###### Description
 
-[[Olivier de Kersauson]] est né le 20 juillet 1944 à [[Bonnetable]], une petite ville du département de la [[Sarthe]], en [[France]]. 
+[[Olivier de Kersauson]] est né le 20 juillet 1944 à [[Bonnetable]], une petite ville du département de la Sarthe, en [[France]]. 
 
 Célèbre navigateur, il a remporté des courses prestigieuses comme la [[Whitbread Round the World Race]] en 1986, ce qui a contribué à asseoir sa réputation dans le monde maritime. 
 

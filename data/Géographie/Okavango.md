@@ -23,7 +23,7 @@ culture_g_justification: "Cours d'eau et delta emblématiques, très rentables p
 
 ###### Questions
 
-Quelle fleuve d'Afrique achève son cours dans le désert du [[Kalahari]] au Botswana ?
+Quelle fleuve d'Afrique achève son cours dans le désert du Kalahari au Botswana ?
 
 Quelle rivière du [[Botswana]], alimentant un delta intérieur célèbre en raison de son expansion dans le [[Kalahari]], a vu son flux être étudié pour la première fois par des Européens au cours de l'année 1849 ? 
 

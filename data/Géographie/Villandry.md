@@ -29,9 +29,9 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quel château d'[[Indre]]-et-Loire, pratiquement achevé en 1536 par Jean Le Breton, voit [[François Ier]] venir à de nombreuses reprises suivre ses travaux ?
+Quel château d'Indre-et-Loire, pratiquement achevé en 1536 par Jean Le Breton, voit [[François Ier]] venir à de nombreuses reprises suivre ses travaux ?
 
-Quelle commune d'[[Indre]]-et-Loire abrite un château dont les jardins sont reconstitués dès 1906 par le docteur Joachim Carvallo ?
+Quelle commune d'Indre-et-Loire abrite un château dont les jardins sont reconstitués dès 1906 par le docteur Joachim Carvallo ?
 
 Quel château de la Loire, inscrit monument historique en 1927, est classé le 4 septembre 1934 ?
 

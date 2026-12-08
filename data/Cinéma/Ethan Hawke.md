@@ -35,4 +35,4 @@ Quel acteur né à Austin en 1970 a joué dans « [[Bienvenue à Gattaca]] » et
 
 [[Ethan Hawke]], né en 1970 à Austin (Texas), est un acteur, écrivain, réalisateur et scénariste américain. Il débute à quatorze ans dans « Explorers » de Joe Dante, aux côtés de River Phoenix, puis se fait connaître en 1989 face à [[Robin Williams]] dans « [[Le Cercle des poètes disparus]] ».
 
-Sa filmographie compte « [[Bienvenue à Gattaca]] », « [[Croc-Blanc]] », « Training Day », « Boyhood » et « The Northman ». Collaborateur fétiche de [[Richard Linklater]], il est nommé deux fois à l'Oscar du meilleur scénario adapté (« Before Sunset », « Before Midnight ») et deux fois à celui du meilleur second rôle (« Training Day », « Boyhood »). Il joue aussi au théâtre à Broadway.
+Sa filmographie compte « [[Bienvenue à Gattaca]] », « Croc-Blanc », « Training Day », « Boyhood » et « The Northman ». Collaborateur fétiche de [[Richard Linklater]], il est nommé deux fois à l'Oscar du meilleur scénario adapté (« Before Sunset », « Before Midnight ») et deux fois à celui du meilleur second rôle (« Training Day », « Boyhood »). Il joue aussi au théâtre à Broadway.

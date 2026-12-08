@@ -41,7 +41,7 @@ Quel bâtiment parisien a ouvert sa célèbre [[Pyramide]] en 1989, conçue par 
 
 Le [[Louvre]], est le plus grand musée d'art au monde avec une superficie de 72 735 mètres carrés, offrant une vaste collection d'œuvres d'art de multiples civilisations.
 
-Construit initialement en 1190 par [[Philippe Auguste]] comme forteresse, il a été transformé en musée en 1793, après la [[Révolution Française|Révolution française]].
+Construit initialement en 1190 par [[Philippe Auguste]] comme forteresse, il a été transformé en musée en 1793, après la Révolution française.
 
 Un fait peu connu est que le [[Louvre]] détient le record de la plus ancienne structure conservée à ce jour à Paris, un élément des fondations du donjon de [[Philippe Auguste]], datant de la fin du XIIe siècle.
 

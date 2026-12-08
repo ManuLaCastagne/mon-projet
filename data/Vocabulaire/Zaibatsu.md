@@ -25,7 +25,7 @@ Quel mot est utilisé pour décrire les groupes d'entreprises familiaux qui ont 
 
 ###### Description
 
-Le terme "Zaibatsu" désigne de puissantes entreprises familiales qui ont joué un rôle central dans l'économie japonaise de la période pré-[[Seconde Guerre mondiale]]. 
+Le terme "Zaibatsu" désigne de puissantes entreprises familiales qui ont joué un rôle central dans l'économie japonaise de la période pré-Seconde Guerre mondiale. 
 
 Ces conglomérats, tels que [[Mitsubishi]], [[Mitsui]], [[Sumitomo]] et [[Yasuda]], contrôlaient de vastes pans de l'industrie et de la finance au Japon, influençant ainsi les politiques économiques et politiques du pays. 
 

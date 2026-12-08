@@ -26,7 +26,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel père de l'Église latine, mort à [[Bethléem]] en 420, a traduit la Bible en latin, version appelée la [[Vulgate]] ?
+Quel père de l'Église latine, mort à Bethléem en 420, a traduit la Bible en latin, version appelée la [[Vulgate]] ?
 
 Quel docteur de l'Église, né vers 345 à Stridon, est fêté le 30 septembre ?
 
@@ -38,7 +38,7 @@ Un fait étonnant à propos de [[Saint-Jérôme]] est qu'il a passé cinq ans en
 
 En 382, [[Saint-Jérôme]] fut appelé à Rome par le pape [[Damasus I]] pour devenir son secrétaire, et c'est à cette époque qu'il entreprit la tâche monumentale de traduire les Écritures. 
 
-Pour les amateurs de quiz, il est intéressant de noter que la fête de [[Saint-Jérôme]] est célébrée le 30 septembre, jour qui marque non seulement sa mort en 420 à [[Bethléem]], mais aussi son immense contribution à la théologie chrétienne.
+Pour les amateurs de quiz, il est intéressant de noter que la fête de [[Saint-Jérôme]] est célébrée le 30 septembre, jour qui marque non seulement sa mort en 420 à Bethléem, mais aussi son immense contribution à la théologie chrétienne.
 
 ###### Archives questions
 

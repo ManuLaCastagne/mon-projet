@@ -37,7 +37,7 @@ Quel ancien sportif professionnel, après sa carrière de rugby, a fait ses déb
 
 [[Sébastien Chabal]] est un ancien joueur de rugby à XV français, connu pour sa puissance physique et son charisme sur le terrain, né à [[Valence]] le 8 décembre 1977. 
 
-Il a débuté sa carrière professionnelle avec le club de [[Bourgoin-Jallieu]] en 1998, avant de devenir une figure emblématique du [[Racing 92]] et des [[Sale Sharks]] en [[Angleterre]]. 
+Il a débuté sa carrière professionnelle avec le club de Bourgoin-Jallieu en 1998, avant de devenir une figure emblématique du [[Racing 92]] et des [[Sale Sharks]] en [[Angleterre]]. 
 
 Un fait étonnant sur [[Sébastien Chabal]] est qu'il détient le record du plaquage le plus rapide, mesuré à 1.15 seconde, contre l'équipe des [[All Blacks]] en 2007. 
 

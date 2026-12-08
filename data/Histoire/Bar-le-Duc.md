@@ -38,4 +38,4 @@ En 1354, elle intègre l'éphémère duché de [[Bar]], un territoire autonome a
 
 Fait étonnant, [[Bar-le-Duc]] est réputée pour sa confiture de groseilles épépinées à la main avec une plume d'oie, une tradition artisanale remontant à 1344.  
 
-Un record historique attribué à la ville, l’église Saint-Étienne abrite les restes de [[René II]] de Lorraine, vainqueur de la Bataille de [[Nancy]] en 1477 qui marque la fin du duché de [[Bourgogne]].
+Un record historique attribué à la ville, l’église Saint-Étienne abrite les restes de [[René II]] de Lorraine, vainqueur de la Bataille de Nancy en 1477 qui marque la fin du duché de [[Bourgogne]].

@@ -39,6 +39,6 @@ Qui a eu pour nom de naissance [[Marie-Thérèse-Louise de Savoie-Carignan]] ava
 
 En 1770, elle épouse [[Louis Alexandre de Bourbon]], le prince de Lamballe, mais la mort prématurée de ce dernier en 1768 la laisse veuve à l'âge de 19 ans. 
 
-Fait étonnant : elle détient le record peu enviable d'être la première victime de la Terreur pendant la [[Révolution Française|Révolution française]], ayant été sauvagement assassinée en septembre 1792, à l'âge de 43 ans. 
+Fait étonnant : elle détient le record peu enviable d'être la première victime de la Terreur pendant la Révolution française, ayant été sauvagement assassinée en septembre 1792, à l'âge de 43 ans. 
 
 La tragique mort de la [[Princesse de Lamballe]] est devenue emblématique de la brutalité de la période révolutionnaire, marquant profondément l'histoire de l'aristocratie française.

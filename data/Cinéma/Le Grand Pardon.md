@@ -29,7 +29,7 @@ Quel film français de [[1982]], réalisé par [[Alexandre Arcady]], met en scè
 
 Dans quel film de gangsters d'[[Alexandre Arcady]] [[Jean-Louis Trintignant]] joue-t-il le commissaire Duche ?
 
-Dans quel film de 1982 [[Roger Hanin]] incarne-t-il le chef d'un clan pied-noir, rôle qu'il reprend dix ans plus tard dans une suite tournée à [[Miami]] ?
+Dans quel film de 1982 [[Roger Hanin]] incarne-t-il le chef d'un clan pied-noir, rôle qu'il reprend dix ans plus tard dans une suite tournée à Miami ?
 
 ###### Description
 

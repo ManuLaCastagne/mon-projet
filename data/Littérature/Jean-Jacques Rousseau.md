@@ -39,7 +39,7 @@ Qui a écrit [[Les Confessions]], une autobiographie publiée entre 1782 et 1789
 
 ###### Description
 
-[[Jean-Jacques Rousseau]] est un écrivain, philosophe et musicien genevois, né le 28 juin 1712, connu pour ses œuvres influentes comme "[[Du Contrat social]]" et "[[Émile ou De l’éducation]]", qui ont fortement inspiré la [[Révolution Française|Révolution française]].  
+[[Jean-Jacques Rousseau]] est un écrivain, philosophe et musicien genevois, né le 28 juin 1712, connu pour ses œuvres influentes comme "[[Du Contrat social]]" et "[[Émile ou De l’éducation]]", qui ont fortement inspiré la Révolution française.  
 
 En 1749, Rousseau remporte un concours organisé par l'[[Académie de Dijon]] avec son "Discours sur les sciences et les arts", où il soutient que le progrès scientifique et artistique a corrompu les mœurs humaines.  
 

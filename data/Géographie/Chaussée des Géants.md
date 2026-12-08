@@ -28,7 +28,7 @@ culture_g_justification: "Site naturel emblématique, régulièrement interrogé
 ![[Carte_Chaussée des Géants.png]]
 ###### Questions
 
-Quel site naturel d'[[Irlande du Nord]] est formé de colonnes de basalte apparues lors d'activités volcaniques datant du tertiaire ?
+Quel site naturel d'Irlande du Nord est formé de colonnes de basalte apparues lors d'activités volcaniques datant du tertiaire ?
 
 Dans quel site inscrit au patrimoine mondial de l'[[UNESCO]] en 1986, peut-on observer environ 40 000 colonnes de basalte formées par une ancienne éruption volcanique il y a environ 60 millions d'années ? 
 

@@ -41,7 +41,7 @@ Quelle ville ivoirienne accueille depuis [[1993]] le Marché des arts du spectac
 
 ###### Description
 
-[[Abidjan]], la capitale économique de la [[Côte d'Ivoire]], est souvent surnommée le "[[Manhattan]] des tropiques" en raison de son impressionnante skyline et de ses nombreux gratte-ciel modernes. 
+[[Abidjan]], la capitale économique de la [[Côte d'Ivoire]], est souvent surnommée le "Manhattan des tropiques" en raison de son impressionnante skyline et de ses nombreux gratte-ciel modernes. 
 
 Située sur la côte Atlantique, en bordure de la lagune [[Ébrié]], la ville s'étend sur dix communes distinctes, parmi lesquelles [[Yopougon]], la plus grande de toutes. 
 

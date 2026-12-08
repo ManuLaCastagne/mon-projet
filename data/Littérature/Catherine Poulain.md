@@ -44,7 +44,7 @@ Elle s'est fait connaître en 2016 avec son premier roman, "Le Grand Marin", qui
 
 Fait étonnant, Catherine Poulain a travaillé clandestinement en [[Alaska]] pendant presque une décennie, ses années en mer imprégnant fortement son écriture et son style narratif puissant. 
 
-Elle a également remporté plusieurs distinctions littéraires pour "Le Grand Marin", notamment le Prix du roman [[Ouest-France]] Étonnants Voyageurs et le Prix Joseph-Kessel, consolidant son statut d'auteure incontournable dans la littérature française contemporaine.
+Elle a également remporté plusieurs distinctions littéraires pour "Le Grand Marin", notamment le Prix du roman Ouest-France Étonnants Voyageurs et le Prix Joseph-Kessel, consolidant son statut d'auteure incontournable dans la littérature française contemporaine.
 
 ###### Archives questions
 

@@ -33,7 +33,7 @@ Quel titre de publication a été repris par les partisans de [[Georges Danton]]
 
 ###### Description
 
-[[Camille Desmoulins]] fonde le journal révolutionnaire « [[Le Vieux Cordelier]] » en [[1793]], à l'apogée de la [[Révolution Française|Révolution française]]. 
+[[Camille Desmoulins]] fonde le journal révolutionnaire « [[Le Vieux Cordelier]] » en [[1793]], à l'apogée de la Révolution française. 
 
 Ce journal, initialement soutenu par les [[Montagnards]], se distingue par sa critique croissante du [[Comité de salut public]] et de sa politique de la Terreur. 
 

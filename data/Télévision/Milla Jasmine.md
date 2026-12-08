@@ -27,7 +27,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quelle candidate de téléréalité a participé en 2016 à la huitième saison des [[Les Anges de la téléréalité|Anges de la téléréalité]], tournée à [[Miami]] ?
+Quelle candidate de téléréalité a participé en 2016 à la huitième saison des [[Les Anges de la téléréalité|Anges de la téléréalité]], tournée à Miami ?
 ###### Description
 
 [[Milla Jasmine]] est une personnalité de la téléréalité française, née le 1er juin 1989 à [[Versailles]]. 

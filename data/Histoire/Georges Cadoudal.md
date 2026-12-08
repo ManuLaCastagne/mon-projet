@@ -35,7 +35,7 @@ Quel personnage historique a donné son nom à un type de chapeau porté par les
 
 ###### Description
 
-[[Georges Cadoudal]], né le 1er janvier 1771 à [[Auray]] et mort le 25 juin 1804 à [[Paris]], est une figure emblématique de la Chouannerie, mouvement contre-révolutionnaire qui s'est opposé activement à la [[Révolution Française|Révolution française]]. 
+[[Georges Cadoudal]], né le 1er janvier 1771 à [[Auray]] et mort le 25 juin 1804 à [[Paris]], est une figure emblématique de la Chouannerie, mouvement contre-révolutionnaire qui s'est opposé activement à la Révolution française. 
 
 Chef charismatique des chouans, il a orchestré plusieurs rébellions dans l'Ouest de la France, et en 1803, il a tenté un coup d'État audacieux pour renverser le gouvernement de [[Napoléon Bonaparte]]. 
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 
 Quelle ville est la capitale de Sainte-Lucie, dans les Petites Antilles ?
 
-Quelle commune de l'Hérault, à 12 km à l'est de [[Montpellier]], possède un château reconstruit à partir de 1520 ?
+Quelle commune de l'Hérault, à 12 km à l'est de Montpellier, possède un château reconstruit à partir de 1520 ?
 
 ###### Description
 

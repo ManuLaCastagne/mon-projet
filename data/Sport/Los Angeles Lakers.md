@@ -32,7 +32,7 @@ Quel club de [[NBA]] a remporté le titre en 2010 en battant les [[Boston Celtic
 
 Quelle équipe a vu la légende du basket [[Kobe Bryant]] jouer pendant toute sa carrière qui s'est achevée en 2016? <!-- score: 5 -->
 
-Quelle franchise de la NBA, née à [[Minneapolis]], s'est installée en Californie en 1960 ?
+Quelle franchise de la NBA, née à Minneapolis, s'est installée en Californie en 1960 ?
 
 ###### Description
 

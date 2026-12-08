@@ -30,7 +30,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Quelle province historique compte les châteaux d'[[Amboise]], de Chenonceau et d'[[Azay-le-Rideau]] ?
+Quelle province historique compte les châteaux d'Amboise, de Chenonceau et d'[[Azay-le-Rideau]] ?
 
 ###### Description
 

@@ -36,7 +36,7 @@ Quel auteur de [[livres politiques et environnementaux]], cofondateur de la cha�
 
 ###### Description
 
-[[Al Gore]], de son nom complet [[Albert Arnold Gore Jr.]], est un homme politique américain né en [[1948]] qui a été vice-[[Président des États-Unis|président des États-Unis]] de [[1993]] à [[2001]], sous la présidence de [[Bill Clinton]]. 
+[[Al Gore]], de son nom complet [[Albert Arnold Gore Jr.]], est un homme politique américain né en [[1948]] qui a été vice-président des États-Unis de [[1993]] à [[2001]], sous la présidence de [[Bill Clinton]]. 
 
 Connu pour son engagement en faveur de l'environnement, il a remporté le [[Prix Nobel de la Paix]] en [[2007]] conjointement avec le [[Groupe d'experts intergouvernemental sur l'évolution du climat]] (GIEC) pour leurs efforts sur la sensibilisation au changement climatique. 
 

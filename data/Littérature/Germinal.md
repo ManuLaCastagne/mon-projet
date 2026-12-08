@@ -41,6 +41,6 @@ Dans quel livre, ayant pour personnage principal [[Étienne Lantier]], trouve-t-
 
 L'histoire se déroule dans le nord de la France, décrivant la vie des mineurs avec une intensité et un réalisme saisissants, notamment dans la ville fictive de [[Montsou]]. 
 
-Un fait peu connu est que le lancement de [[Germinal]] coïncide avec la création de la [[Troisième République]] en France, période de changements politiques significatifs, ce qui accentue la résonance sociale de l'œuvre. 
+Un fait peu connu est que le lancement de [[Germinal]] coïncide avec la création de la Troisième République en France, période de changements politiques significatifs, ce qui accentue la résonance sociale de l'œuvre. 
 
 En 1993, [[Germinal]] a été adapté en un film à grand succès, réalisé par [[Claude Berri]], avec [[Gérard Depardieu]] et [[Miou-Miou]], illustrant l'impact durable de cette œuvre sur la culture française.

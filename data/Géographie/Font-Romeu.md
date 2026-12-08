@@ -35,7 +35,7 @@ culture_g_justification: "Station pyrénéenne connue surtout pour les sports d�
 
 Dans quelle station de sports d'hiver des [[Pyrénées]] françaises a été installée en 1967 la première installation de production de neige artificielle en [[Europe]] ? <!-- score: 4 -->
 
-Quel village de la région [[Occitanie]], abritant le Centre National d'Entraînement en [[Altitude]] (CNEA) pour les athlètes français, est situé à une altitude de [[1 800 mètres]] ?
+Quel village de la région [[Occitanie]], abritant le Centre National d'Entraînement en Altitude (CNEA) pour les athlètes français, est situé à une altitude de [[1 800 mètres]] ?
 
 Où peut-on trouver un site de concentration de [[centrales solaires]] expérimentales, établi dans les années 1940, qui a permis des avancées dans le domaine de l'énergie solaire ?
 

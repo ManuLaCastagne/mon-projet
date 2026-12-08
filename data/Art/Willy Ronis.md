@@ -33,7 +33,7 @@ revue_claude: 2026-12-01
 
 Quel photographe humaniste a pris en 1952 « Le Petit Parisien », un garçon courant avec une baguette sous le bras ?
 
-Quel photographe a saisi en 1957 « Les Amoureux de la [[Bastille]] », couple enlacé au sommet de la colonne de Juillet ?
+Quel photographe a saisi en 1957 « Les Amoureux de la Bastille », couple enlacé au sommet de la colonne de Juillet ?
 
 Quel photographe a pris en 1949 « Nu provençal », sa femme Marie-Anne se lavant à [[Gordes]] ?
 

@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Quelle actrice reçoit le César de la meilleure actrice dans un second rôle pour « [[L'Effrontée]] » de [[Claude Miller]] ?
 
-Quelle actrice tient son premier rôle dans le court métrage « [[Les Mistons]] » de [[François Truffaut]], tourné à [[Nîmes]] en 1957 ?
+Quelle actrice tient son premier rôle dans le court métrage « [[Les Mistons]] » de [[François Truffaut]], tourné à Nîmes en 1957 ?
 
 Quelle actrice nîmoise épouse à 18 ans l'acteur [[Gérard Blain]] et le suit à Paris ?
 

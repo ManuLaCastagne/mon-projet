@@ -28,7 +28,7 @@ Quelle actrice britannique incarne Elizabeth Swann dans la saga [[Pirates des Ca
 
 Quelle actrice a obtenu sa première nomination à l'Oscar de la meilleure actrice pour « [[Orgueil et préjugés|Orgueil et Préjugés]] », réalisé par [[Joe Wright]] en 2005 ?
 
-Quelle actrice joue le rôle-titre de « [[Colette]] » (2018) et celui de Joan Clarke dans « Imitation Game » (2014) ?
+Quelle actrice joue le rôle-titre de « Colette » (2018) et celui de Joan Clarke dans « Imitation Game » (2014) ?
 
 ###### Description
 

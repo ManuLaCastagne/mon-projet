@@ -27,7 +27,7 @@ culture_g_justification: "Recueil majeur de Prévert, régulièrement interrogé
 
 ###### Questions
 
-Quel recueil paru en 1946 est célèbre pour "Le Cancre" et "[[Barbara]]" ?
+Quel recueil paru en 1946 est célèbre pour "Le Cancre" et "Barbara" ?
 
 Quel recueil de poèmes de [[Jacques Prévert]], paru en 1946, est connu pour sa rupture avec les conventions littéraires traditionnelles ?
 

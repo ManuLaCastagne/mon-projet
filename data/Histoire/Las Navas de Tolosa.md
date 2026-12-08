@@ -25,7 +25,7 @@ culture_g_justification: "Las Navas de Tolosa est une bataille importante de la 
 
 ###### Questions
 
-En juillet 1212, quelle bataille, remportée par les rois d'Aragon, de Castille et de [[Navarre]] sur les Almohades a préparé la reconquête de l'Andalousie ?
+En juillet 1212, quelle bataille, remportée par les rois d'Aragon, de Castille et de Navarre sur les Almohades a préparé la reconquête de l'Andalousie ?
 
 Dans quelle bataille, survenue en [[1212]], les troupes chrétiennes se sont-elles alliées pour affronter les forces almohades lors de la [[Reconquista]] en [[Espagne]] ?
 
@@ -37,7 +37,7 @@ Quelle célèbre bataille a opposé les troupes de [[Alphonse VIII de Castille]]
 
 La bataille de [[Las Navas de Tolosa]] s'est déroulée le 16 juillet 1212, marquant une étape cruciale de la [[Reconquista]] où les forces chrétiennes ont infligé une défaite décisive aux armées musulmanes dirigées par le calife [[Muhammad an-Nasir]]. 
 
-Cette bataille a rassemblé des troupes sous le commandement des rois [[Alphonse VIII]] de Castille, [[Sancho VII]] de [[Navarre]] et [[Pierre II]] d'Aragon, avec la participation de nombreux grands seigneurs et chevaliers européens. 
+Cette bataille a rassemblé des troupes sous le commandement des rois [[Alphonse VIII]] de Castille, [[Sancho VII]] de Navarre et [[Pierre II]] d'Aragon, avec la participation de nombreux grands seigneurs et chevaliers européens. 
 
 Fait étonnant, l'un des aspects clés de leur victoire a été l'utilisation d'un passage secret à travers les montagnes, révélé par un berger local, un détail stratégique qui souligne l'importance des connaissances locales dans les batailles médiévales. 
 

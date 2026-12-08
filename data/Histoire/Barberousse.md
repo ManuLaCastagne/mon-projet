@@ -40,4 +40,4 @@ Quel célèbre corsaire qui combattait sous le drapeau ottoman a été vaincu lo
 
 Un fait étonnant à propos de [[Khayr ad-Din]] est qu'il réussit en 1538, lors de la bataille de Prévéza, à infliger une défaite retentissante à la flotte chrétienne de la Sainte Ligue, malgré un net désavantage numérique. 
 
-Son habileté à naviguer et à mener des batailles maritimes a permis à l'[[Empire ottoman]] de dominer la Méditerranée orientale pendant plusieurs décennies.
+Son habileté à naviguer et à mener des batailles maritimes a permis à l'Empire ottoman de dominer la Méditerranée orientale pendant plusieurs décennies.

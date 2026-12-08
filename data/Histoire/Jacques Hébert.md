@@ -29,7 +29,7 @@ culture_g_justification: "Personnage secondaire mais utile pour les quiz sur la 
 
 Quel journaliste révolutionnaire français, fondateur du journal [[Le Père Duchesne]], a été exécuté en [[1794]] en même temps que plusieurs de ses partisans hébertistes ?
 
-Quel homme politique influent de la [[Révolution Française|Révolution française]] a dirigé le club des [[Cordeliers]] et plaidé pour l'égalité sociale avant d'être guillotiné ?
+Quel homme politique influent de la Révolution française a dirigé le club des [[Cordeliers]] et plaidé pour l'égalité sociale avant d'être guillotiné ?
 
 Quel éditeur célèbre pour ses idées radicales et son opposition à la [[Terreur]] a stimulé l'opinion publique par ses écrits entre [[1791]] et [[1794]] ?
 

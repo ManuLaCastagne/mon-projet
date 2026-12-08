@@ -33,11 +33,11 @@ revue_claude: 2026-12-08
 ![[Carte_Calanques de Piana.png]]
 ###### Questions
 
-Quel site corse, dominant la rive sud du golfe de [[Porto]], est inscrit en mars 1983 au patrimoine mondial avec ce golfe, le golfe de Girolata et la réserve de Scandola ?
+Quel site corse, dominant la rive sud du golfe de Porto, est inscrit en mars 1983 au patrimoine mondial avec ce golfe, le golfe de Girolata et la réserve de Scandola ?
 
 Quel site corse Maupassant décrit-il comme d'« étonnants rochers de granit rose, hauts de quatre cents mètres » ?
 
-Quel site corse s'étend sur la rive sud du golfe de [[Porto]], de l'anse de Dardo au pont de Cavallaghju ?
+Quel site corse s'étend sur la rive sud du golfe de Porto, de l'anse de Dardo au pont de Cavallaghju ?
 
 ###### Description
 

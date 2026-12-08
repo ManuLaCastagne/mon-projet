@@ -42,7 +42,7 @@ Elle fut longtemps la plus grande église de la chrétienté, avant d'être surp
 
 Ce qui est étonnant, c'est que jusqu'au XVème siècle, l'abbaye était le siège de la plus grande communauté monastique du monde, comptant près de 10 000 moines à travers ses dépendances. 
 
-En [[1790]], lors de la [[Révolution Française|Révolution française]], l'abbaye fut largement détruite, mais elle reste aujourd'hui un symbole de l'influence spirituelle et culturelle de l'ordre clunisien.
+En [[1790]], lors de la Révolution française, l'abbaye fut largement détruite, mais elle reste aujourd'hui un symbole de l'influence spirituelle et culturelle de l'ordre clunisien.
 
 ###### Archives questions
 

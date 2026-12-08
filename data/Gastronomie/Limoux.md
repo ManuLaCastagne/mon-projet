@@ -5,5 +5,5 @@ culture_g_justification: "Le vin de Limoux peut apparaître dans des questions s
 
 ###### Questions 
 
-Quel célèbre vin blanc mousseux du [[Sud-Ouest]], obtenu à partir du cépage mauzac, est produit dans [[l'Aude]] près de [[Carcassonne]]?
+Quel célèbre vin blanc mousseux du [[Sud-Ouest]], obtenu à partir du cépage mauzac, est produit dans [[l'Aude]] près de Carcassonne?
 

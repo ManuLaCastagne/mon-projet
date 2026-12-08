@@ -35,7 +35,7 @@ Quelle araignée géante de [[Louise Bourgeois]], créée en 1999, est dédiée 
   
 Quelle œuvre monumentale en forme d'araignée se dresse devant le [[Musée Guggenheim Bilbao|musée Guggenheim de Bilbao]] ?
   
-Quelle araignée monumentale de [[Louise Bourgeois]] est exposée devant le [[Musée des beaux-arts du Canada]], à [[Ottawa]] ?
+Quelle araignée monumentale de [[Louise Bourgeois]] est exposée devant le [[Musée des beaux-arts du Canada]], à Ottawa ?
 
 ###### Description
 

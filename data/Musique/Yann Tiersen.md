@@ -45,4 +45,4 @@ En 1995, il a sorti son premier album, "[[La Valse des monstres]]", qui a imméd
 
 Un fait étonnant concernant [[Yann Tiersen]] est qu'il joue non seulement du piano et du violon, mais aussi d'instruments moins conventionnels comme le [[toy piano]] et le [[xylophone]], ce qui lui permet de créer des ambiances sonores uniques. 
 
-En 2019, il a ouvert un centre d'art et de musique sur l'île d'[[Ouessant]], où il vit, soulignant son engagement envers la créativité et la communauté locale.
+En 2019, il a ouvert un centre d'art et de musique sur l'île d'Ouessant, où il vit, soulignant son engagement envers la créativité et la communauté locale.

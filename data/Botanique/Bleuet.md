@@ -28,6 +28,6 @@ Quel terme dérivé du mot "bleu" désigne la [[centaurée]] des moissons ?
 
 Le "Bleuet", scientifiquement connu sous le nom de [[Centaurea cyanus]], appartient à la famille botanique des [[Asteracées]], et est originaire d'[[Europe]]. 
 
-Reconnue pour ses petites fleurs bleu vif, cette plante fleurit principalement en été, et porte également les noms de "bluet" ou "fleur de la [[Saint-Louis]]" ; elle symbolise la délicatesse et la timidité dans le langage des fleurs. 
+Reconnue pour ses petites fleurs bleu vif, cette plante fleurit principalement en été, et porte également les noms de "bluet" ou "fleur de la Saint-Louis" ; elle symbolise la délicatesse et la timidité dans le langage des fleurs. 
 
 En plus de son rôle ornemental, le bleuet a été utilisé historiquement pour ses propriétés médicinales, et pendant la [[Première Guerre mondiale]], il est devenu un symbole de mémoire et de solidarité pour les soldats blessés français.

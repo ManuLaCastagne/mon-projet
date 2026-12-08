@@ -5,5 +5,5 @@ culture_g_justification: "Spécialité méditerranéenne distinctive, mais surto
 
 ###### Questions 
 
-Quel spécialité de [[Martigues]]…
+Quel spécialité de Martigues…
 

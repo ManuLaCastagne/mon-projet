@@ -5,4 +5,4 @@ culture_g_justification: "Fleuve européen associé à la Meuse, à Verdun et à
 
 ###### Questions
 
-Quel fleuve traverse la ville de [[Verdun]] ?
+Quel fleuve traverse la ville de Verdun ?

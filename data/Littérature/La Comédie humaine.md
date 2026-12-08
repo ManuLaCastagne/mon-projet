@@ -31,7 +31,7 @@ culture_g_justification: "Projet littéraire monumental de Balzac, La Comédie h
 
 Quelle œuvre, initiée par [[Honoré de Balzac]] en 1834, vise à dépeindre tous les aspects de la société française du XIXe siècle à travers plus de 90 romans, récits et essais ?
 
-Quel cycle littéraire, composé d'œuvres comme [[Le Père Goriot]] et [[Eugénie Grandet]], explore les relations sociales de la France post-napoléonienne sous la Restauration et la [[Monarchie de Juillet]] ?
+Quel cycle littéraire, composé d'œuvres comme [[Le Père Goriot]] et [[Eugénie Grandet]], explore les relations sociales de la France post-napoléonienne sous la Restauration et la Monarchie de Juillet ?
 
 Quel projet littéraire ambitieux, publié jusqu'à la mort de son auteur en 1850, est souvent comparé à une gigantesque fresque sociale et est considéré comme précurseur de la sociologie littéraire ?
 

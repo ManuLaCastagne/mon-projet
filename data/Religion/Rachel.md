@@ -35,7 +35,7 @@ Quel est le prénom de la mère de [[Joseph]] et [[Benjamin]], les deux fils qui
 
 ###### Description
 
-[[Rachel]] est une figure biblique majeure, née à [[Haran]], une ville de l'ancienne [[Mésopotamie]], vers le début du second millénaire avant J.-C. 
+[[Rachel]] est une figure biblique majeure, née à [[Haran]], une ville de l'ancienne Mésopotamie, vers le début du second millénaire avant J.-C. 
 
 Elle est surtout connue pour être l'épouse bien-aimée de [[Jacob]], ce qui constitue un des récits centraux de l'[[Ancien Testament]]. 
 

@@ -40,7 +40,7 @@ Elle était réputée pour son influence en matière de mode, ayant popularisé 
 
 Fait étonnant, elle a survécu à trois tentatives d'assassinat tout au long de son règne, dont l'attentat d'Orsini en 1858, ce qui est remarquable dans l'histoire des têtes couronnées de cette époque. 
 
-Après la chute du [[Second Empire]] en 1870, elle s'est exilée au [[Royaume-Uni]] et y est décédée à l'âge de 94 ans, le 11 juillet 1920, à sa résidence de [[Farnborough]], ce qui fit d'elle une des plus longues survivantes des impératrices françaises.
+Après la chute du Second Empire en 1870, elle s'est exilée au [[Royaume-Uni]] et y est décédée à l'âge de 94 ans, le 11 juillet 1920, à sa résidence de [[Farnborough]], ce qui fit d'elle une des plus longues survivantes des impératrices françaises.
 
 ###### Archives questions
 

@@ -28,7 +28,7 @@ culture_g_justification: "Skipper français lié au Vendée Globe et à des fait
 
 Quel skipper a établi une prouesse en 2023 en étant atteint d'un cancer ? <!-- score: 5 -->
 
-Lors du [[Vendée]] Globe 2020-2021, qui passe en premier la ligne d’arrivée mais finit officiellement 2e derrière [[Yannick Bestaven]] qui bénéficie d'une compensation de 10 h 15 min pour sa participation au sauvetage de [[Kevin Escoffier]] ?
+Lors du Vendée Globe 2020-2021, qui passe en premier la ligne d’arrivée mais finit officiellement 2e derrière [[Yannick Bestaven]] qui bénéficie d'une compensation de 10 h 15 min pour sa participation au sauvetage de [[Kevin Escoffier]] ?
 
 Quel navigateur havrais remporte le [[Vendée Globe]] 2024-2025 dans un temps de 64 jours, 19 heures, 22 minutes et 49 secondes, établissant un nouveau record ?
 

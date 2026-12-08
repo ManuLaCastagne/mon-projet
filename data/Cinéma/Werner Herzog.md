@@ -31,7 +31,7 @@ culture_g_justification: "Cinéaste majeur du cinéma allemand et documentaire, 
 
 Quel réalisateur allemand a réalisé en 1982 le film "[[Fitzcarraldo]]" qui nécessitait de déplacer un bateau entier au-dessus d'une colline dans la jungle péruvienne ?
 
-Quel cinéaste a été invité en 1995 à diriger un opéra de [[Rossini]], "Il Viaggio a [[Reims]]", bien qu'il soit généralement connu pour ses travaux cinématographiques ?
+Quel cinéaste a été invité en 1995 à diriger un opéra de [[Rossini]], "Il Viaggio a Reims", bien qu'il soit généralement connu pour ses travaux cinématographiques ?
 
 Quel réalisateur a été la cible d'un coup de feu lors d'une interview en 2006 par [[Mark Kermode]] et a continué l'entretien sans être perturbé par cet incident ?
 

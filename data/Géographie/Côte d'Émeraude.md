@@ -31,7 +31,7 @@ culture_g_justification: "Littoral breton touristique et patrimonial, mais moins
 ![[Carte_Côte d'Émeraude.png]]
 ###### Questions
 
-Quelle [[Pierre précieuse]] donne son nom au littoral breton comprenant le [[Cap-Fréhel]] ?
+Quelle [[Pierre précieuse]] donne son nom au littoral breton comprenant le Cap-Fréhel ?
 
 Quel nom porte la côte située dans le [[nord de la Bretagne]], entre [[Cap-Fréhel]] et [[Saint-Malo]], célèbre pour ses plages de sable fin et ses paysages pittoresques ? 
 

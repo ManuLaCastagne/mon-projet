@@ -35,7 +35,7 @@ Quelle sportive a été élue [[Sportive de l'année]] en [[2021]] par le magazi
 
 ###### Description
 
-[[Perrine Laffont]] est née à [[Lavelanet]], dans le département de l'[[Ariège]] en 1998. 
+[[Perrine Laffont]] est née à [[Lavelanet]], dans le département de l'Ariège en 1998. 
 
 Elle a remporté sa première médaille d'or olympique en ski de bosses aux [[Jeux olympiques d'hiver de 2018]] à [[Pyeongchang]], à seulement 19 ans, devenant ainsi l'une des plus jeunes championnes olympiques françaises. 
 

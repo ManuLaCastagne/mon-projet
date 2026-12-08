@@ -29,7 +29,7 @@ culture_g_justification: Écrivain universellement connu, à la fois fondateur d
 
 Quel célèbre écrivain américain connu pour ses œuvres macabres et mystérieuses a été le premier à utiliser le terme de "[[détective]]" dans le genre de la fiction avec sa nouvelle "[[The Murders in the Rue Morgue]]" publiée en 1841 ?
 
-Quel écrivain originaire de [[Boston]] est surnommé le "[[maître du macabre]]" ?
+Quel écrivain originaire de Boston est surnommé le "[[maître du macabre]]" ?
 
 De quel écrivain américain [[Charles Baudelaire]] a-t-il traduit certaines œuvres comme "[[Les Histoires Extraordinaires]]" ?
 

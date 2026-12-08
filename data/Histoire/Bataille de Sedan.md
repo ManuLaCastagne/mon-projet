@@ -35,7 +35,7 @@ Quel événement historique s'est déroulé près de la ville de [[Sedan]] et a 
 
 ###### Description
 
-La [[Bataille de Sedan]] a eu lieu le 1er septembre [[1870]] et a marqué une défaite décisive pour le [[Second Empire]] français lors de la [[Guerre franco-prussienne]]. 
+La [[Bataille de Sedan]] a eu lieu le 1er septembre [[1870]] et a marqué une défaite décisive pour le Second Empire français lors de la [[Guerre franco-prussienne]]. 
 
 Elle a conduit à la capture de l'empereur [[Napoléon III]], un événement crucial qui a précipité la fin de son règne et la proclamation de la [[Troisième République]] en France. 
 

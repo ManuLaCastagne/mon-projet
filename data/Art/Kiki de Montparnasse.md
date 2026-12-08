@@ -39,7 +39,7 @@ Quelle muse des années folles, née à Châtillon-sur-Seine en 1901, est morte 
 
 ###### Description
 
-[[Kiki de Montparnasse]], de son vrai nom [[Alice Prin]], est une figure emblématique du quartier artistique de [[Montparnasse]] à Paris dans les années 1920. 
+[[Kiki de Montparnasse]], de son vrai nom [[Alice Prin]], est une figure emblématique du quartier artistique de Montparnasse à Paris dans les années 1920. 
 
 Muse et amante du célèbre photographe [[Man Ray]], elle a posé pour certaines des photos les plus iconiques de l'art moderne, tout en poursuivant une carrière de chanteuse, actrice, et peintre. 
 

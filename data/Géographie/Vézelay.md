@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 ![[Carte_Vézelay.png]]
 ###### Questions
 
-Quel village bourguignon voit sa basilique Sainte-[[Marie-Madeleine]] et sa colline classées au patrimoine mondial de l'UNESCO en 1979 ?
+Quel village bourguignon voit sa basilique Sainte-Marie-Madeleine et sa colline classées au patrimoine mondial de l'UNESCO en 1979 ?
 
 Quel village bourguignon est le point de départ de la Via Lemovicensis, voie du pèlerinage de Saint-Jacques-de-Compostelle ?
 

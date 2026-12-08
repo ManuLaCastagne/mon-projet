@@ -37,6 +37,6 @@ Quel était le pseudonyme sous lequel [[Jeanne Bécu]] est devenue une figure in
 
 [[Jeanne Bécu]], connue sous le titre de [[Comtesse du Barry]], est née le 19 août 1743 à [[Vaucouleurs]], en France. Elle devint la dernière favorite officielle du roi [[Louis XV]] et fut introduite à la cour en 1769, suscitant de nombreuses jalousies et intrigues.
 
-Un fait étonnant est que la Comtesse du Barry fut exécutée lors de la [[Révolution Française|Révolution française]], le 8 décembre 1793, marquant ainsi une fin tragique pour celle qui avait été l'une des femmes les plus influentes de son temps.
+Un fait étonnant est que la Comtesse du Barry fut exécutée lors de la Révolution française, le 8 décembre 1793, marquant ainsi une fin tragique pour celle qui avait été l'une des femmes les plus influentes de son temps.
 
 Particularité moins connue, elle fut l'une des rares favorites royales à avoir été issue de milieu modeste, étant la fille illégitime d'une couturière, ce qui ne l'empêcha pas de jouer un rôle significatif dans la vie politique et culturelle de la cour de [[Versailles]].

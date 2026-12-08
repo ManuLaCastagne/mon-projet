@@ -34,7 +34,7 @@ Comment appelle-t-on la période qui a été célèbre pour ses cabarets tels qu
 
 La [[Belle Époque]] est une période de l'histoire française et européenne qui s'étend de 1871 à 1914, caractérisée par une prospérité économique, des avancées technologiques et un bouillonnement culturel. 
 
-Cette époque a vu la montée en puissance de figures emblématiques telles que [[Gustave Eiffel]], dont la [[Tour Eiffel]], achevée en 1889, est rapidement devenue un symbole iconique de Paris. 
+Cette époque a vu la montée en puissance de figures emblématiques telles que [[Gustave Eiffel]], dont la Tour Eiffel, achevée en 1889, est rapidement devenue un symbole iconique de Paris. 
 
 Fait étonnant : c'est durant la [[Belle Époque]] que le célèbre cabaret [[Moulin Rouge]] a ouvert ses portes en 1889, et parmi ses spectacles, on pouvait admirer la danse mythique du French Cancan qui attirait des spectateurs du monde entier, faisant de cet établissement un centre névralgique du divertissement parisien. 
 

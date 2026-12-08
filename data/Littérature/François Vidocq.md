@@ -39,7 +39,7 @@ Quel personnage historique a fondé la première agence de détectives privés e
 
 [[François Vidocq]] est une figure légendaire de l'histoire policière française, célèbre pour avoir fondé en 1811 la première police de sûreté organisée au monde. 
 
-Né en 1775 à [[Arras]], ce personnage complexe a connu une vie tumultueuse, passant des années en prison avant de devenir un redoutable enquêteur. 
+Né en 1775 à Arras, ce personnage complexe a connu une vie tumultueuse, passant des années en prison avant de devenir un redoutable enquêteur. 
 
 Un fait étonnant est que Vidocq, grâce à ses déguisements et à son habileté, a réussi à se faire passer pour quinze ans plus jeune lors de son engagement en tant qu'agent de sécurité, malgré un passé de criminel notoire. 
 

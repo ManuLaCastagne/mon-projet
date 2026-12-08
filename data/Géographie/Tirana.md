@@ -39,7 +39,7 @@ Quelle capitale des [[Balkans]] fut Capitale européenne de la jeunesse en [[202
 
 ###### Description
 
-[[Tirana]], la capitale de [[l'Albanie]], est située dans le centre du pays et est le cœur vibrant de la vie politique, économique et culturelle. Fondée en 1614 par [[Sulejman Bargjini]], un général ottoman, la ville est devenue la capitale du pays en 1920. Parmi les sites emblématiques de [[Tirana]], on trouve la [[Place Skanderbeg]], qui est un hommage au héros national [[Gjergj Kastrioti]], mieux connu sous le nom de [[Scanderbeg]], une figure clé de la résistance albanaise contre l'[[Empire ottoman]] au [[XVe siècle]]. Depuis le début des années 1990, après la chute du régime communiste, [[Tirana]] a connu une transformation rapide, reflétant un mélange dynamique de styles architecturaux des différentes époques de son histoire.
+[[Tirana]], la capitale de [[l'Albanie]], est située dans le centre du pays et est le cœur vibrant de la vie politique, économique et culturelle. Fondée en 1614 par [[Sulejman Bargjini]], un général ottoman, la ville est devenue la capitale du pays en 1920. Parmi les sites emblématiques de [[Tirana]], on trouve la [[Place Skanderbeg]], qui est un hommage au héros national [[Gjergj Kastrioti]], mieux connu sous le nom de [[Scanderbeg]], une figure clé de la résistance albanaise contre l'Empire ottoman au [[XVe siècle]]. Depuis le début des années 1990, après la chute du régime communiste, [[Tirana]] a connu une transformation rapide, reflétant un mélange dynamique de styles architecturaux des différentes époques de son histoire.
 
 ###### Archives questions
 

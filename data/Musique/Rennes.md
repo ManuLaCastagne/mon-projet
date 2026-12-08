@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Dans quelle ville les Rencontres Trans Musicales sont-elles nées en 1979 ?
 
-Dans quelle ville bretonne s'est formé en 1982 le groupe qui prit en 1984 le nom de [[Niagara]] ?
+Dans quelle ville bretonne s'est formé en 1982 le groupe qui prit en 1984 le nom de Niagara ?
 
 ###### Description
 

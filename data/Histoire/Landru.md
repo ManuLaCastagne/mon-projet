@@ -35,7 +35,7 @@ Quel homme, rendu célèbre par un procès en [[1921]], est connu pour avoir uti
 
 ###### Description
 
-[[Henri Désiré Landru]], souvent surnommé le "[[Barbe-Bleue]] de Gambais", est un criminel français reconnu pour avoir assassiné au moins dix femmes entre 1915 et 1919. 
+[[Henri Désiré Landru]], souvent surnommé le "Barbe-Bleue de Gambais", est un criminel français reconnu pour avoir assassiné au moins dix femmes entre 1915 et 1919. 
 
 Il a attiré ses victimes, principalement des veuves de guerre, par le biais de petites annonces matrimoniales avant de les dépouiller de leurs biens et de faire disparaître leurs corps. 
 

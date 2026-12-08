@@ -27,7 +27,7 @@ culture_g_justification: "Père de la chimie moderne, incontournable pour la nom
 
 ###### Questions
 
-Quel scientifique français a été guillotiné pendant la [[Révolution Française|Révolution française]] en [[1794]], ayant auparavant révolutionné la chimie avec la loi de la conservation de la masse ?
+Quel scientifique français a été guillotiné pendant la Révolution française en [[1794]], ayant auparavant révolutionné la chimie avec la loi de la conservation de la masse ?
 
 Quel est le nom de la figure marquante de la chimie moderne qui a collaboré avec [[Pierre-Simon Laplace]] pour démontrer que la respiration est un processus de combustion ?
 

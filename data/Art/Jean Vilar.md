@@ -31,7 +31,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel acteur et metteur en scène a fondé le festival d'[[Avignon]] et a été nommé directeur du [[Théâtre national populaire]] en 1951 ? <!-- score: 5 -->
+Quel acteur et metteur en scène a fondé le festival d'Avignon et a été nommé directeur du [[Théâtre national populaire]] en 1951 ? <!-- score: 5 -->
 ###### Description
 
 [[Jean Vilar]], né en 1912, est une figure emblématique du théâtre français, ayant fondé le [[Festival d'Avignon]] en 1947, qui est aujourd'hui l'un des plus prestigieux festivals d'art dramatique au monde. 

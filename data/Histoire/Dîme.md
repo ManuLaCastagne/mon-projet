@@ -30,7 +30,7 @@ culture_g_justification: "Notion importante de l’Ancien Régime et de la Révo
 
 Quel prélèvement obligatoire, représentant généralement un dixième de la récolte, était instauré au Moyen Âge en France pour financer l'[[Église]] catholique jusqu'à son abolition par l'[[Assemblée Nationale|Assemblée nationale]] constituante en [[1789]] ? <!-- score: 8 -->
 
-Quel impôt, aboli par la [[Révolution Française|Révolution française]] et rétabli un court moment lors de la [[Restauration]] en [[1824]], visait à soutenir financièrement le clergé en lui versant une part des productions agricoles ?
+Quel impôt, aboli par la Révolution française et rétabli un court moment lors de la [[Restauration]] en [[1824]], visait à soutenir financièrement le clergé en lui versant une part des productions agricoles ?
 
 Comment nommait-on dans l'[[Ancien Régime]] l'impôt qui, jusqu'à la fin du XVIIIe siècle, était perçu par les institutions religieuses et seigneuriales pour subvenir à leurs besoins économiques et cultuels ?
 

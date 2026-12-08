@@ -33,7 +33,7 @@ revue_claude: 2026-12-02
 ![[Carte_Maison carrée.png]]
 ###### Questions
 
-Quel temple romain de [[Nîmes]], dédié aux petits-fils d'Auguste, est le temple romain le mieux conservé au monde ?
+Quel temple romain de Nîmes, dédié aux petits-fils d'Auguste, est le temple romain le mieux conservé au monde ?
 
 Quel temple romain a servi de modèle à [[Thomas Jefferson]] pour le Capitole de l'État de Virginie ?
 

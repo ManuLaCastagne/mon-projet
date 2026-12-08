@@ -39,7 +39,7 @@ Dans quel pays africain le [[Gorée Institute]], un centre de recherche importan
 
 Le [[Sénégal]], situé en Afrique de l'Ouest, est bordé par l'océan Atlantique à l'ouest, partageant des frontières avec la [[Mauritanie]], le [[Mali]], la [[Guinée]] et la [[Guinée-Bissau]], ainsi qu'avec la [[Gambie]] qui forme une enclave à l'intérieur du pays.
 
-La capitale, [[Dakar]], est une métropole dynamique et le point de départ du célèbre rallye [[Paris-Dakar]], qui a eu lieu pour la première fois en 1979.
+La capitale, [[Dakar]], est une métropole dynamique et le point de départ du célèbre rallye Paris-Dakar, qui a eu lieu pour la première fois en 1979.
 
 Un fait étonnant et peu connu est que le [[Lac Retba]], situé près de Dakar, est célèbre pour sa couleur rose, due à la forte concentration de sel et à la présence de certaines bactéries produisant des pigments rouges, ce qui en fait un des rares lacs au monde à avoir cette teinte unique.
 

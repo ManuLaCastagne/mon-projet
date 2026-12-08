@@ -37,7 +37,7 @@ Quel célèbre musicien, connu pour jouer un violon [[Guarnerius]] datant de 173
 
 ###### Description
 
-[[Renaud Capuçon]] est un violoniste français de renommée internationale, né le 27 janvier 1976 à [[Chambéry]]. 
+[[Renaud Capuçon]] est un violoniste français de renommée internationale, né le 27 janvier 1976 à Chambéry. 
 
 Il a débuté sa formation musicale au Conservatoire de Paris, où il est entré à l'âge de 14 ans, en 1990, un parcours qui l’a conduit à jouer auprès de prestigieuses institutions musicales. 
 

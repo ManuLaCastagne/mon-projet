@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-En 1762, quelle souveraine, mère de [[Marie-Antoinette]], reçoit le jeune Mozart au château de Schönbrunn ?
+En 1762, quelle souveraine, mère de Marie-Antoinette, reçoit le jeune Mozart au château de Schönbrunn ?
 
 Quelle souveraine, née en 1717, épousa en 1736 [[François Iᵉʳ de Lorraine|François-Étienne de Lorraine]] et eut seize enfants ?
 

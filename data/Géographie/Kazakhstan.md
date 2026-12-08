@@ -32,7 +32,7 @@ culture_g_justification: "Grand pays d’Asie centrale fréquemment associé à 
 ![[Carte_Kazakhstan.png]]
 ###### Questions
 
-Dans quel pays se trouve le [[cosmodrome]] de [[Baïkonour]], le plus ancien et le plus grand des centres de lancement spatial, utilisé depuis 1955 ? <!-- score: 3 -->
+Dans quel pays se trouve le [[cosmodrome]] de Baïkonour, le plus ancien et le plus grand des centres de lancement spatial, utilisé depuis 1955 ? <!-- score: 3 -->
 
 Quel pays d'Asie centrale, dont la capitale est [[Astana]], est le plus grand des pays enclavés du monde ?
 

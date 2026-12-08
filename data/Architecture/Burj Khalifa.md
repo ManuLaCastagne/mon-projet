@@ -29,7 +29,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel gratte-ciel de [[Dubaï]], conçu par l'architecte américain [[Adrian Smith]], culmine à 828 mètres ?
+Quel gratte-ciel de Dubaï, conçu par l'architecte américain [[Adrian Smith]], culmine à 828 mètres ?
 
 Quel bâtiment détient le record mondial pour le plus grand nombre d'étages, avec un total de 163 niveaux, depuis son achèvement en 2010 ?
 

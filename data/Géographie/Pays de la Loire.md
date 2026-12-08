@@ -33,9 +33,9 @@ revue_claude: 2026-12-08
 ![[Carte_Pays de la Loire.png]]
 ###### Questions
 
-Quelle région française possède, le long de ses 368 km de côte atlantique, les îles de [[Noirmoutier]] et d'Yeu ?
+Quelle région française possède, le long de ses 368 km de côte atlantique, les îles de Noirmoutier et d'Yeu ?
 
-Dans quelle région se tient chaque année, à [[Clisson]], le Hellfest, plus gros festival de musique metal de France ?
+Dans quelle région se tient chaque année, à Clisson, le Hellfest, plus gros festival de musique metal de France ?
 
 ###### Description
 

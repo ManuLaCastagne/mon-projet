@@ -31,7 +31,7 @@ culture_g_justification: "Azay-le-Rideau est un château classique de la Renaiss
 
 Quel château est désigné par un nom composé situé entre [[Tours]] et [[Chinon]] ? <!-- score: 5 -->
 
-Quel château, situé sur une île au milieu de l'[[Indre]], a été construit entre 1518 et 1527 pendant la Renaissance française ? <!-- score: 3 -->
+Quel château, situé sur une île au milieu de l'Indre, a été construit entre 1518 et 1527 pendant la Renaissance française ? <!-- score: 3 -->
 
 ###### Description
 

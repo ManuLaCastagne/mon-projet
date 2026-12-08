@@ -35,7 +35,7 @@ Quel ministre des Travaux publics a pris une décision majeure en [[1880]] perme
 
 ###### Description
 
-[[Charles de Freycinet]] était un homme politique français important de la [[Troisième République]], qui a occupé à quatre reprises le poste de Président du Conseil entre 1879 et 1892. 
+[[Charles de Freycinet]] était un homme politique français important de la Troisième République, qui a occupé à quatre reprises le poste de Président du Conseil entre 1879 et 1892. 
 
 Ingénieur de formation, il a joué un rôle clé dans la modernisation de l'infrastructure ferroviaire française, notamment avec le plan [[Freycinet]], lancé en 1878, qui visait à développer un réseau de chemins de fer secondaires. 
 

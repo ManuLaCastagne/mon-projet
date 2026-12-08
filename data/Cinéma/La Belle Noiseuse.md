@@ -44,7 +44,7 @@ Dans quel film de [[Jacques Rivette]] retrouve-t-on le personnage central du pei
 
 Le film met en vedette [[Michel Piccoli]] et [[Emmanuelle Béart]], et explore les thèmes de la création artistique et de la relation complexe entre un peintre et sa muse. 
 
-Un fait étonnant est que ce film dure [[quatre heures]], ce qui en fait l'un des films les plus longs jamais présentés en compétition à Cannes. 
+Un fait étonnant est que ce film dure quatre heures, ce qui en fait l'un des films les plus longs jamais présentés en compétition à Cannes. 
 
 [[La Belle Noiseuse]] est librement inspiré de la nouvelle "Le Chef-d'œuvre inconnu" d'[[Honoré de Balzac]].
 
@@ -60,4 +60,4 @@ Quel film d'une durée exceptionnelle de [[quatre heures]], explorant les thème
 
 ###### Description
 
-[[L Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991. Ce drame français explore la relation complexe entre un peintre, [[Édouard Frenhofer]], interprété par [[Michel Piccoli]], et son modèle, [[Marianne (journal)]], incarnée par [[Emmanuelle Béart]]. Le film a été présenté au [[Festival de Cannes]] en 1991, remportant le prestigieux [[Grand Prix du Jury]]. [[L Belle Noiseuse]] est notamment connu pour sa durée exceptionnelle de [[quatre heures]] et sa mise en scène méticuleuse, qui met en lumière le processus artistique.
+[[L Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991. Ce drame français explore la relation complexe entre un peintre, [[Édouard Frenhofer]], interprété par [[Michel Piccoli]], et son modèle, [[Marianne (journal)]], incarnée par [[Emmanuelle Béart]]. Le film a été présenté au [[Festival de Cannes]] en 1991, remportant le prestigieux [[Grand Prix du Jury]]. [[L Belle Noiseuse]] est notamment connu pour sa durée exceptionnelle de quatre heures et sa mise en scène méticuleuse, qui met en lumière le processus artistique.

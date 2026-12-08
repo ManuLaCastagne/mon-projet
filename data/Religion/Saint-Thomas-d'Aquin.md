@@ -36,7 +36,7 @@ Quel théologien, canonisé en 1323, a cherché à concilier la foi chrétienne 
 
 [[Saint-Thomas-d'Aquin]], né en 1225 à [[Roccasecca]], en Italie, est une figure emblématique de la théologie chrétienne et un philosophe incontournable du Moyen Âge. 
 
-Il a rejoint l'ordre des dominicains à l'âge de 19 ans, en 1244, ce qui a fortement influencé sa pensée et son œuvre, notamment la célèbre "[[Somme]] théologique". 
+Il a rejoint l'ordre des dominicains à l'âge de 19 ans, en 1244, ce qui a fortement influencé sa pensée et son œuvre, notamment la célèbre "Somme théologique". 
 
 Un fait étonnant à propos de [[Saint-Thomas-d'Aquin]] est qu'il aurait dicté jusqu'à quatre œuvres simultanément à quatre secrétaires différents, une capacité qui témoigne de son génie intellectuel prodigieux. 
 

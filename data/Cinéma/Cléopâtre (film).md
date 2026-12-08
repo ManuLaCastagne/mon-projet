@@ -29,7 +29,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel film de [[Joseph L. Mankiewicz]], sorti en 1963 et long de plus de [[quatre heures]], compte parmi les plus chers de l'histoire ?
+Quel film de [[Joseph L. Mankiewicz]], sorti en 1963 et long de plus de quatre heures, compte parmi les plus chers de l'histoire ?
 
 Dans quel film de 1963 [[Richard Burton]] incarne-t-il [[Marc Antoine]] ?
 

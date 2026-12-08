@@ -32,7 +32,7 @@ Quel texte, signé en 1842, a mis fin à la première [[guerre de l'opium]] entr
 
 Quel accord a conduit à la cession de l'[[île de Hong Kong]] à la [[Couronne britannique]] ?
 
-Quel texte a ouvert cinq ports chinois, dont Canton et [[Shanghai]], au commerce britannique ?
+Quel texte a ouvert cinq ports chinois, dont Canton et Shanghai, au commerce britannique ?
 
 ###### Description
 

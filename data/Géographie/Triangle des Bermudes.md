@@ -33,7 +33,7 @@ revue_claude: 2026-12-04
 ![[Carte_Triangle des Bermudes.png]]
 ###### Questions
 
-Quelle zone de l'Atlantique, entre [[Miami]], [[Porto]] Rico et un archipel britannique, serait selon une croyance répandue le théâtre de nombreuses disparitions ?
+Quelle zone de l'Atlantique, entre Miami, Porto Rico et un archipel britannique, serait selon une croyance répandue le théâtre de nombreuses disparitions ?
 
 Dans quelle zone de l'Atlantique les cinq avions du vol 19 ont-ils disparu lors d'un exercice en 1945 ?
 

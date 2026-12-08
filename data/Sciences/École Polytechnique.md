@@ -33,7 +33,7 @@ Quel établissement est souvent appelé "<<l'[[X]]>>", notamment en raison de so
 
 ###### Description
 
-L'[[École Polytechnique]], souvent surnommée "l'X", est une institution prestigieuse située à [[Palaiseau]], en [[Île-de-France]], et elle fut fondée en [[1794]] pendant la [[Révolution Française|Révolution française]]. 
+L'[[École Polytechnique]], souvent surnommée "l'X", est une institution prestigieuse située à [[Palaiseau]], en [[Île-de-France]], et elle fut fondée en [[1794]] pendant la Révolution française. 
 
 Bien que son campus actuel se trouve à [[Palaiseau]], l'école était initialement située à [[Paris]] avant de déménager en [[1976]]. 
 

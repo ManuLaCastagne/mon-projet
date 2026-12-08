@@ -32,7 +32,7 @@ Quelle frégate a conduit [[Gilbert du Motier, marquis de La Fayette|La Fayette]
 
 Quelle frégate française, reconstruite à l'identique à [[Rochefort]], a traversé l'Atlantique jusqu'aux [[États-Unis]] en 2015 ?
 
-Quelle frégate de la classe Concorde, construite à l'arsenal de [[Rochefort]], a coulé en 1793 sur le plateau du Four, au large du Croisic ?
+Quelle frégate de la classe Concorde, construite à l'arsenal de Rochefort, a coulé en 1793 sur le plateau du Four, au large du Croisic ?
 
 ###### Description
 

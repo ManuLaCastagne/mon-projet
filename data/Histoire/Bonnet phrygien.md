@@ -35,7 +35,7 @@ Comment s'appelle le symbole de la liberté souvent associé aux libertés révo
 
 ###### Description
 
-Le [[bonnet phrygien]] est un symbole emblématique associé à la liberté et à la [[Révolution Française|Révolution française]], particulièrement popularisé à partir de 1789. 
+Le [[bonnet phrygien]] est un symbole emblématique associé à la liberté et à la Révolution française, particulièrement popularisé à partir de 1789. 
 
 Cet accessoire trouve ses origines dans l'Antiquité, où il était porté par les esclaves affranchis de [[Rome]] et symbolisait déjà la liberté, bien avant qu'il ne devienne l'emblème de [[Marianne (journal)]], l'incarnation de la République française. 
 

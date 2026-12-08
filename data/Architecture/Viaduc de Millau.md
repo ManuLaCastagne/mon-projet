@@ -38,7 +38,7 @@ Quel pont célèbre, achevé en 2004, détient le record de la plus longue pile 
 
 ###### Description
 
-Le [[Viaduc de Millau]], situé dans le département de l'[[Aveyron]] en France, est l'un des chefs-d'œuvre de l'architecture moderne, conçu par l'ingénieur français [[Michel Virlogeux]] et dessiné par l'architecte britannique [[Norman Foster]]. 
+Le [[Viaduc de Millau]], situé dans le département de l'Aveyron en France, est l'un des chefs-d'œuvre de l'architecture moderne, conçu par l'ingénieur français [[Michel Virlogeux]] et dessiné par l'architecte britannique [[Norman Foster]]. 
 
 Inauguré en 2004, il détient le record du plus haut pilier de pont du monde, avec une hauteur culminant à 343 mètres au-dessus du sol, ce qui en fait un édifice plus haut que la [[Histoire/Tour Eiffel]]. 
 

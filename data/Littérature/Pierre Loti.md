@@ -29,7 +29,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel auteur possédait une maison transformée en musée en 1950 à [[Rochefort]] , célèbre pour son intérieur exotique inspiré de ses voyages ? <!-- score: 5 -->
+Quel auteur possédait une maison transformée en musée en 1950 à Rochefort , célèbre pour son intérieur exotique inspiré de ses voyages ? <!-- score: 5 -->
 
 Quel pseudonyme l'écrivain [[Julien Viaud]] a-t-il adopté pour signer ses œuvres littéraires, notamment le roman [[Aziyadé]] paru en 1879 ?
 

@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quelle chanteuse a épousé [[Johnny Hallyday]] en 1965 ?
 
-Quelle chanteuse d'origine bulgare a chanté « La [[Maritza]] » en 1968 ?
+Quelle chanteuse d'origine bulgare a chanté « La Maritza » en 1968 ?
 
 Quelle chanteuse a interprété « Comme un garçon » en 1967 ?
 

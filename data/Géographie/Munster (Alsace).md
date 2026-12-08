@@ -33,7 +33,7 @@ revue_claude: 2026-12-04
 ![[Carte_Munster (Alsace).png]]
 ###### Questions
 
-Quel fromage à pâte molle et à croûte lavée tire son nom d'une ville du [[Haut-Rhin]] ?
+Quel fromage à pâte molle et à croûte lavée tire son nom d'une ville du Haut-Rhin ?
 
 ###### Description
 

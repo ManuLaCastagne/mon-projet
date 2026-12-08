@@ -28,7 +28,7 @@ culture_g_justification: "Pionnier majeur du cinéma, Méliès permet de répond
 
 Quel pionnier du cinéma a réalisé le film de science-fiction emblématique [[Le Voyage dans la Lune]] en 1902 ?
 
-En 1897, quel pionnier français du 7e art a fait construire à [[Montreuil]]-sous-Bois le premier studio de cinéma ?
+En 1897, quel pionnier français du 7e art a fait construire à Montreuil-sous-Bois le premier studio de cinéma ?
 
 Quel cinéaste, auparavant magicien, a utilisé les premières techniques d'effets spéciaux au cinéma avec des films comme [[L'Homme à la tête de caoutchouc]] en 1901 ?
 
