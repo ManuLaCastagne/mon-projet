@@ -29,7 +29,13 @@ CONTINENTS = {"Afrique", "Amérique", "Asie", "Europe", "Océanie", "Antarctique
 PERIODES = {"Préhistoire", "Antiquité", "Moyen Âge", "Moyen-Âge", "Haut Moyen Âge", "Bas Moyen Âge", "Renaissance",
             "Temps modernes", "Époque moderne", "Époque contemporaine", "Ancien Régime", "Belle Époque", "Années folles",
             "Antiquité tardive", "Âge du bronze", "Âge du fer", "Néolithique", "Paléolithique"}
-EXCLUS = {"Grand Prix", "Seconde", "César"}  # trop ambigus, signalés par le PO ou l'analyse du 08/12/2026
+EXCLUS = {"Grand Prix", "Seconde", "César", "quatre heures", "Révolution Française"}  # ambigus (PO, QA du 08/12/2026)
+NATIONS = {"Angleterre", "Écosse", "Pays de Galles", "Irlande du Nord", "Grande-Bretagne", "URSS", "Union soviétique",
+           "Empire ottoman", "Empire romain", "Saint-Empire romain germanique", "Indochine", "Prusse", "Yougoslavie",
+           "Tchécoslovaquie", "Allemagne de l'Est", "RDA", "RFA", "République tchèque", "Tchéquie",
+           "République dominicaine", "Corée du Nord", "Corée du Sud"}  # nations constitutives et États historiques : dimensions
+PERIODES |= {"Premier Empire", "Second Empire", "Troisième République", "Quatrième République", "Cinquième République",
+             "Restauration", "Monarchie de Juillet", "Révolution industrielle", "Trente Glorieuses"}  # trop ambigus, signalés par le PO ou l'analyse du 08/12/2026
 SIECLE = re.compile(r"^(?:[IVXLC]+(?:e|er|ème)|\d+(?:e|er|ème))\s+(?:siècle|millénaire)|^Années[ _]?\d|^\d{1,4}$|"
                     r"^\d{1,4}\s*(?:av|ap)\.?", re.I)
 ARTICLE = re.compile(r"^(?:le|la|les|l['’]|un|une|des|du|de|au|aux)\s|^l['’]", re.I)
@@ -59,7 +65,7 @@ def _liste_prop(entete: str, cle: str) -> list[str]:
 
 
 def _norm(t: str) -> str:
-    return unicodedata.normalize("NFC", t).lower()
+    return unicodedata.normalize("NFC", t).replace("’", "'").lower()
 
 
 def fiches_du_coffre(data: str):
@@ -77,8 +83,11 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
     """Concepts liables → {forme écrite: {"cible": nom de la fiche ou de la liste, "seul": mot seul ?}} + rapport."""
     facettes = facettes or {}
     natures = {x.get("nom"): x.get("nature") for x in facettes.values() if isinstance(x, dict)}
-    pays = {p for x in facettes.values() if isinstance(x, dict) for p in (x.get("pays") or []) + (x.get("nationalites") or [])}
+    pays = {_norm(p) for x in facettes.values() if isinstance(x, dict) for p in (x.get("pays") or []) + (x.get("nationalites") or [])}
+    pays |= {_norm(p) for p in NATIONS}
+    rattache = {x.get("nom") for x in facettes.values() if isinstance(x, dict) and x.get("statut") == "rattachée"}
     formes: dict[str, set[str]] = {}
+    chemins: dict[str, set[str]] = {}
     props: dict[str, dict] = {}
     for theme, rel in fiches_du_coffre(data):
         nom = os.path.basename(rel)[:-3]
@@ -87,6 +96,7 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
         for forme in [nom] + _liste_prop(entete, "aliases") + _liste_prop(entete, "alias"):
             if forme:
                 formes.setdefault(forme, set()).add(nom)
+                chemins.setdefault(_norm(forme), set()).add(rel)  # homonymes : même nom (casse comprise) dans deux dossiers
     # fréquence d'un lieu = nombre de fiches qui le citent (lien ou texte), pour la règle « dimension »
     est_lieu = lambda n: natures.get(n) == "lieu" or props[n]["theme"] == "Géographie"
     lieux = [n for n in props if not props[n]["liste"] and est_lieu(n) and len(n) >= 3]
@@ -95,18 +105,19 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
         rx = re.compile(r"(?<![\w])(" + "|".join(sorted(map(re.escape, lieux), key=len, reverse=True)) + r")(?![\w])")
         for _, rel in fiches_du_coffre(data):
             soi = os.path.basename(rel)[:-3]
-            df.update({m for m in rx.findall(open(os.path.join(data, rel), encoding="utf-8").read()) if m != soi})
+            texte = open(os.path.join(data, rel), encoding="utf-8").read().replace("’", "'")
+            df.update({m for m in rx.findall(texte) if m != soi})
     voc, dims, ecartes = {}, set(), Counter()
     for forme, cibles in formes.items():
         cible = next(iter(cibles))
         p = props[cible]
-        if len(cibles) > 1:
+        if len(cibles) > 1 or len(chemins.get(_norm(forme), ())) > 1:
             ecartes["homonymes"] += 1
             continue
         if p["liens"] == "non" or forme in EXCLUS:
             ecartes["exclus"] += 1
             continue
-        dimension = (SIECLE.search(forme) or forme in CONTINENTS or forme in PERIODES or forme in pays
+        dimension = (SIECLE.search(forme) or forme in CONTINENTS or forme in PERIODES or _norm(forme) in pays
                      or (est_lieu(cible) and df[cible] >= SEUIL_DIMENSION))
         if p["dimension"] == "oui":
             dimension = True
@@ -115,25 +126,28 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
         if dimension and not p["liste"]:
             dims.add(cible)
             continue
-        seul = " " not in forme and "-" not in forme
+        # « mot seul » : un mot, ou deux mots joints par un trait d'union (Saint-Louis, Champs-Élysées) ; seulement un lieu
+        # confirmé par Wikidata ET rangé en Géographie (pas de coquille, pas de personne : « prix Molière », « Indochine »)
+        seul = " " not in forme and forme.count("-") <= 1
         if p["liste"]:
             ok = len(forme) >= 2
         elif seul:
-            ok = len(forme) >= 5 and forme[0].isupper() and (est_lieu(cible) or natures.get(cible) == "personne")
+            ok = (len(forme) >= 5 and forme[0].isupper() and natures.get(cible) == "lieu" and cible in rattache
+                  and props[cible]["theme"] == "Géographie")
         else:
             ok = len(forme) >= 6 and not ARTICLE.match(forme) and any(c.isupper() for c in forme)
         if not ok:
             ecartes["ambigus"] += 1
             continue
         voc[forme] = {"cible": cible, "seul": seul and not p["liste"], "liste": p["liste"]}
-    par_type = lambda n: SIECLE.search(n) or n in CONTINENTS or n in PERIODES or n in pays
+    par_type = lambda n: SIECLE.search(n) or n in CONTINENTS or n in PERIODES or _norm(n) in pays
     limites = sorted((n, df[n]) for n in lieux if 25 <= df[n] < 50 and props[n]["dimension"] is None and not par_type(n))
     return {"voc": voc, "dimensions": dims, "ecartes": ecartes, "limites": limites, "df": df}
 
 
 def _motif(voc: dict) -> re.Pattern:
     formes = sorted(voc, key=len, reverse=True)
-    return re.compile(r"(?<![\w\[])(" + "|".join(re.escape(f) for f in formes) + r")(?![\w\]])", re.I)
+    return re.compile(r"(?<![\w\[-])(" + "|".join(re.escape(f) for f in formes) + r")(?![\w\]-])", re.I)
 
 
 def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja: set[str]) -> tuple[str, list[str]]:
@@ -155,6 +169,10 @@ def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja
                 continue
             avant = masque[:m.start()].rstrip(" «\"'(")
             if not avant or avant[-1] in ".!?:\n":
+                continue
+            # partie d'un nom plus long : « Osborne House », « Sentier des Douaniers », « prix Molière », « Somme théologique »
+            if re.match(r"\s+(?:(?:de|des|du|d'|la|le)\s+)?[A-ZÀ-Ý]|\s+théologique", masque[m.end():]) or \
+                    re.search(r"(?:prix|Prix|saint|Saint|sainte|Sainte|quartier)\s*$", avant):
                 continue
         lien = f"[[{texte}]]" if texte == cible else f"[[{cible}|{texte}]]"
         morceaux += [zone[pos:m.start()], lien]

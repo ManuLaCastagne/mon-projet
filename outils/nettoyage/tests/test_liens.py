@@ -17,12 +17,21 @@ def coffre(tmp_path):
         ("Cinéma", "Le Prénom", "---\n---\n###### Questions\n\nQuel film ?\n"),
         ("Histoire", "Valentina Terechkova", "---\n---\n###### Questions\n\nQui fut la première femme dans l'espace, et la [[première femme]] cosmonaute ?\n\nLe prénom de la Première femme dans l'espace ?\n"),
         ("Listes", "première femme", ""),
+        ("Géographie", "Trente", "---\n---\n###### Questions\n\nQuelle ville ?\n"),
+        ("Géographie", "Indre", "---\n---\n###### Questions\n\nQuel département ?\n"),
+        ("Géographie", "République Tchèque", "---\n---\n###### Questions\n\nQuel pays ?\n"),
+        ("Géographie", "Tour Eiffel", "---\n---\n###### Questions\n\nQuel monument ?\n"),
+        ("Architecture", "Tour Eiffel", "---\n---\n###### Questions\n\nQuel monument ?\n"),
         ("Listes", "quatre heures", "---\nliens: non\n---\n"),
     ]:
         (d / theme).mkdir(parents=True, exist_ok=True)
         (d / theme / f"{nom}.md").write_text(texte, encoding="utf-8")
-    fac = {"Géographie/Beauce": {"nom": "Beauce", "nature": "lieu"}, "Géographie/Rome": {"nom": "Rome", "nature": "lieu"},
-           "Géographie/Eure-et-Loir": {"nom": "Eure-et-Loir", "nature": "lieu"}, "x": {"nom": "x", "pays": ["France"]}}
+    fac = {"Géographie/Beauce": {"nom": "Beauce", "nature": "lieu", "statut": "rattachée"},
+           "Géographie/Rome": {"nom": "Rome", "nature": "lieu", "statut": "rattachée"},
+           "Géographie/Eure-et-Loir": {"nom": "Eure-et-Loir", "nature": "lieu", "statut": "rattachée"},
+           "Géographie/Trente": {"nom": "Trente", "nature": "lieu", "statut": "rattachée"},
+           "Géographie/Indre": {"nom": "Indre", "nature": "lieu", "statut": "rattachée"},
+           "x": {"nom": "x", "pays": ["République tchèque"]}}
     return d, fac
 
 
@@ -56,3 +65,12 @@ def test_mot_seul_en_debut_de_phrase_non_lie(tmp_path):
     v = li.vocabulaire(str(d), fac)
     t, posees = li.lier_fiche("---\n---\n###### Description\nBeauce est une plaine. On cultive la Beauce.\n", "Blé", v)
     assert t.endswith("Beauce est une plaine. On cultive la [[Beauce]].\n") and posees == ["Beauce"]
+
+
+def test_corrections_qa(tmp_path):
+    """QA du 08/12/2026 : pas de morceau de nom composé, pas d'homonymes de dossiers, pays quelle que soit la casse."""
+    d, fac = coffre(tmp_path)
+    v = li.vocabulaire(str(d), fac)
+    assert "Tour Eiffel" not in v["voc"] and "République Tchèque" not in v["voc"]
+    t, posees = li.lier_fiche("---\n---\n###### Description\nLes Trente-six vues ; un château d'Indre-et-Loire ; la ville de Trente.\n", "Hokusai", v)
+    assert posees == ["Trente"] and "[[Trente]]-six" not in t and "[[Indre]]" not in t
