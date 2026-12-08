@@ -141,6 +141,25 @@ regroupe les membres qui suivent. Les listes appartiennent au PO : ne jamais ré
 - Liste existante vide (`Miss France.md`, etc.) : ne rien y écrire sans demande du PO ; la signaler une fois dans le
   résumé de nuit comme tiroir possible.
 
+## Repère « revue par Claude » (CM-048, décision du PO du 05/12/2026)
+
+Toute fiche que la nuit vérifie ou modifie (lot, signalement, enrichissement, indices, image, date, création) reçoit la
+propriété `revue_claude: AAAA-MM-JJ` dans son en-tête : `python3 -I $O/revue.py marquer data <fiche.md> …` (chemins
+relatifs à `data`). Le tag `Certifié` appartient au PO : ne jamais l'ajouter ni le retirer. L'application affiche
+✋ (certifiée par le PO), ⭐ (revue par Claude) ou 🤝 (les deux).
+
+## Liens entre concepts (CM-060, décision du PO du 08/12/2026)
+
+Principe : **un lien relie deux concepts ; une dimension (où, quand) se range dans une propriété.** Toute question créée
+ou réécrite, toute phrase ajoutée à une description relie ses concepts clés par `[[…]]` : personnes, œuvres, lieux précis,
+institutions, événements, et les concepts des listes du dossier `Listes` (« première femme », « Palme d'or ») même sans
+fiche. Ne jamais lier une dimension : siècles, décennies, années, pays, continents, grandes périodes, ni une ville ou une
+région citée par 30 fiches ou plus (Londres, Rome, Bordeaux…), sauf `dimension: non` dans la fiche du lieu, décidé par le
+PO. Une ville moins citée (lieu de naissance « un peu exotique ») est liée même sans fiche : elle apparaît dans l'app
+comme fiche à créer, et le PO décide. Jamais de lien vers la fiche elle-même, jamais dans une question un lien qui donne
+la réponse. `liens.py appliquer` pose les cas sûrs ; la session ajoute à la main ceux qui demandent du jugement
+(homonymes, mots seuls ambigus), sans retirer aucun lien existant.
+
 ## Questions d'origine des jeux TV (CM-024, règles du PO du 24/11/2026)
 
 Ces questions viennent de vraies émissions et de cinq ans de révisions : elles ne sont jamais effacées.
@@ -179,6 +198,10 @@ Ces questions viennent de vraies émissions et de cinq ans de révisions : elles
    supplémentaire → verdict `ecarter` et ajout à la liste « Écartées pour doute ». Refaire l'étape 4.
 6. Appliquer et vérifier :
    - `python3 -I $O/appliquer.py /tmp/lot_final.json data` (doit finir sans assertion)
+   - `python3 -I $O/liens.py appliquer data <fiches du lot…>` (chemins relatifs à `data`) : pose les liens sûrs dans les
+     questions et descriptions des fiches du lot (CM-060, sans jeton)
+   - `python3 -I $O/revue.py marquer data /tmp/lot_final.json` : pose `revue_claude: <date du jour>` dans l'en-tête de
+     chaque fiche du lot, **y compris celles dont toutes les questions sont gardées** (CM-048, repère ⭐ dans l'application)
    - `cd $O && python3 -m pytest -q -p no:cacheprovider` (tous les tests passent)
    - relancer l'audit et vérifier que le nombre de questions jouables a baissé exactement du nombre d'archivées.
    - vérifier qu'aucune fiche touchée n'a un frontmatter invalide (le coffre en compte 0 depuis le 24/11/2026) :
