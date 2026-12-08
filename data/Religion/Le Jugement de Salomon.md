@@ -38,6 +38,8 @@ Fait étonnant, peu connu : la ville de [[Jérusalem]], lieu où se déroulent l
 
 Pour les amateurs de quiz, sachez que le "Jugement de [[Salomon]]" a non seulement influencé des récits juridiques et moraux à travers les siècles, mais il est aussi évoqué dans le contexte de l'histoire de la culture juridique mondiale, en référence à la justice pénétrante et équilibrée.
 
+L'épisode a inspiré de nombreux peintres : [[Raphaël]] en a tiré une fresque, et [[Nicolas Poussin]] un tableau peint à Rome en 1649 pour le banquier Jean Pointel, entré dans les collections de [[Louis XIV]] en 1685 et conservé au [[musée du Louvre]]. <!-- cm043 enrichissement 2026-12-08 -->
+
 ###### Archives questions
 
 Quelle histoire biblique relatée dans le Premier Livre des [[Rois]], dans l'[[Ancien Testament]], narre la sagesse de [[Salomon]] confronté à deux femmes se disputant un enfant ? <!-- cm003 remplacée 2026-11-23 -->

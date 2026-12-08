@@ -34,6 +34,8 @@ Quelle actrice australienne incarne la patineuse [[Tonya Harding]] dans [[Moi, T
 
 Quelle actrice a été nommée à l'Oscar du meilleur second rôle féminin pour [[Bombshell]] (2019), aux côtés de [[Nicole Kidman]] ?
 
+Quelle actrice tient le rôle-titre de « [[Barbie (film)|Barbie]] » (2023) de [[Greta Gerwig]], film qu'elle coproduit avec sa société [[LuckyChap Entertainment]] ? <!-- cm043 enrichissement 2026-12-08 -->
+
 ###### Description
 
 [[Margot Robbie]], actrice australienne née en 1990, s'est fait connaître mondialement grâce à son rôle mémorable dans le film "[[Le Loup de Wall Street]]" aux côtés de [[Leonardo DiCaprio]] en 2013. 
