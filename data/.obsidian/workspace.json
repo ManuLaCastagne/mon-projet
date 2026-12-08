@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Les Affranchis.md",
+                "file": "Architecture/Cathédrale de Chartres.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Les Affranchis.md",
+                "file": "Architecture/Cathédrale de Chartres.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Les Affranchis"
+              "title": "Cathédrale de Chartres"
             }
           }
         ],
@@ -350,6 +350,13 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Art/Auguste Renoir.md",
+    "Art/Le Radeau de la Méduse.md",
+    "Anatomie/Artère cubitale.md",
+    "Cinéma/Les Affranchis.md",
+    "Vocabulaire/Présure.md",
+    "Télévision/Les Deschiens.md",
+    "Cinéma/L'Exorciste.md",
     "attachments/Pasted image 20261207224905.png",
     "Télévision/Code Quantum.md",
     "attachments/Pasted image 20261207224255.png",
@@ -373,19 +380,12 @@
     "Télévision/William Shatner.md",
     "Télévision/Michel Polac.md",
     "Musique/Richard Wagner.md",
-    "Littérature/Éloge de la folie.md",
-    "Littérature/La Trilogie Nikopol.md",
-    "Histoire/François Ravaillac.md",
-    "Géographie/Mer d'Oman.md",
-    "Géographie/Chaville.md",
-    "Cinéma/Vittorio De Sica.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
     "attachments/Pasted image 20261205184059.png",
     "attachments/Pasted image 20261205183147.png",
     "attachments/Pasted image 20261205183122.png",
-    "attachments/Pasted image 20261205182412.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
