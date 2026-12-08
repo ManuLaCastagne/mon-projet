@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/La Leçon de piano.md",
+                "file": "Cinéma/La Boum.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/La Leçon de piano.md",
+                "file": "Cinéma/La Boum.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "La Leçon de piano"
+              "title": "La Boum"
             }
           }
         ],
@@ -364,6 +364,8 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261208135322.png",
+    "Cinéma/La Leçon de piano.md",
     "attachments/Pasted image 20261208135022.png",
     "Cinéma/Blade Runner.md",
     "attachments/Pasted image 20261208134503.png",
@@ -395,11 +397,9 @@
     "attachments/Pasted image 20261207224905.png",
     "Télévision/Code Quantum.md",
     "attachments/Pasted image 20261207224255.png",
-    "Listes/Laines à tricoter.md",
     "attachments/Pasted image 20261207212607.png",
     "attachments/Pasted image 20261206173312.png",
     "attachments/Pasted image 20261205191027.png",
-    "attachments/Pasted image 20261205185607.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
