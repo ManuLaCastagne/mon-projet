@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Listes/Prix Nobel français de littérature.md",
+                "file": "Cinéma/The Boy from Oz.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Listes/Prix Nobel français de littérature.md",
+                "file": "Cinéma/The Boy from Oz.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prix Nobel français de littérature"
+              "title": "The Boy from Oz"
             }
           }
         ],
@@ -364,8 +364,13 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
-    "Littérature/Jean-Paul Sartre.md",
+    "attachments/Pasted image 20261208134023.png",
+    "Cinéma/Billy Elliot.md",
+    "attachments/Pasted image 20261208133722.png",
+    "Cinéma/Very Bad Trip.md",
+    "attachments/Pasted image 20261208133506.png",
     "Listes/Prix Nobel français de littérature.md",
+    "Littérature/Jean-Paul Sartre.md",
     "Listes/Prix Nobel de littérature.md",
     "Sport/Gilles Villeneuve.md",
     "Listes/Circuits automobiles.md",
@@ -389,17 +394,12 @@
     "Listes/Laines à tricoter.md",
     "Listes/première femme.md",
     "Listes/os.md",
-    "Listes/Miss France.md",
-    "Listes/Locution latine.md",
-    "Listes/Grands crus français.md",
     "attachments/Pasted image 20261207212607.png",
     "attachments/Pasted image 20261206173312.png",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
     "attachments/Pasted image 20261205184059.png",
-    "attachments/Pasted image 20261205183147.png",
-    "attachments/Pasted image 20261205183122.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",

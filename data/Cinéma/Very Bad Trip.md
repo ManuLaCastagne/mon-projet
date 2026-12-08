@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - États-Unis
   - Années_2000
@@ -7,26 +7,23 @@ tags:
 date:
   - 2009/06/05
 debut: 2009
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Las Vegas
-indice_2 : 
+indice_2:
   - enterrement de vie de garçon
-indice_3 : 
+indice_3:
   - lendemain de fête
-indice_4 : 
+indice_4:
   - tigre dans la salle de bain
-indice_5 : 
+indice_5:
   - Stu perd une dent
-indice_6 : 
+indice_6:
   - Phil et Alan
-questions:
- - En 2009, pour quel film évoquant un enterrement de vie de garçon, avec Bradley Cooper...
 culture_g_score: 73
-culture_g_justification: "Comédie populaire mondiale facilement mobilisable par son casting, Las Vegas, Mike Tyson, son succès et ses récompenses."
+culture_g_justification: Comédie populaire mondiale facilement mobilisable par son casting, Las Vegas, Mike Tyson, son succès et ses récompenses.
 ---
-![Image de Very Bad Trip](https://upload.wikimedia.org/wikipedia/commons/c/cd/Bastiaan_has_a_bad_trip_after_drinking_DXM_-_Drugslab.webm)
-
+![[Pasted image 20261208133506.png]]
 ###### Questions
 
 Quel film de [[Todd Phillips]], sorti en 2009, est devenu un phénomène mondial en récoltant plus de 467 millions de dollars au box-office ?
