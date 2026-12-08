@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Listes/Circuits automobiles.md",
+                "file": "Listes/Prix Nobel français de littérature.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -163,7 +163,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 179,
-                  "scale": 2.0058340814994073,
+                  "scale": 1.1611725137001823,
                   "close": false
                 }
               },
@@ -184,9 +184,23 @@
               "icon": "lucide-file",
               "title": "Circuits automobiles"
             }
+          },
+          {
+            "id": "d8019716ed13c276",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Listes/Prix Nobel français de littérature.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Prix Nobel français de littérature"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -245,7 +259,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 217.82421875
   },
   "right": {
     "id": "08fb69aeffa85077",
@@ -348,10 +362,14 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "4b4a1ded1233cb8f",
+  "active": "d8019716ed13c276",
   "lastOpenFiles": [
-    "Listes/Moyens mnémotechniques - Orthographe.md",
+    "Littérature/Jean-Paul Sartre.md",
+    "Listes/Prix Nobel français de littérature.md",
+    "Listes/Prix Nobel de littérature.md",
+    "Sport/Gilles Villeneuve.md",
     "Listes/Circuits automobiles.md",
+    "Listes/Moyens mnémotechniques - Orthographe.md",
     "Listes/quatre heures.md",
     "Architecture/Maison carrée.md",
     "Anatomie/Pisiforme.md",
@@ -374,11 +392,7 @@
     "Listes/Miss France.md",
     "Listes/Locution latine.md",
     "Listes/Grands crus français.md",
-    "Listes/aucun César.md",
-    "Cinéma/Hawkeye.md",
     "attachments/Pasted image 20261207212607.png",
-    "Animaux/Basenji.md",
-    "Architecture/Pont Charles.md",
     "attachments/Pasted image 20261206173312.png",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",

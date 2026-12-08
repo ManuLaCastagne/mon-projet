@@ -12,5 +12,5 @@
 [[Samuel Beckett]] : 1969 *(irlandais d’expression française)*  
 [[Claude Simon]] : 1985  
 [[Gao Xingjian]] : 2000 *(écrit en français, naturalisé français)*  
-[[J. M. G. Le Clézio]] : 2008  
+[[Jean-Marie Gustave Le Clézio]] : 2008  
 [[Annie Ernaux]] : 2022
