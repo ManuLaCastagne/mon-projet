@@ -26,17 +26,16 @@ questions:
  - Dans quelle ville du département d'Eure-et-Loire peut-on visiter la maison Picassiette ?
 culture_g_score: 80
 culture_g_justification: "Ville patrimoniale majeure grâce à sa cathédrale gothique, au pèlerinage marial et à l’histoire religieuse médiévale."
+revue_claude: 2026-12-08
 ---
 ![Image de Chartres](https://upload.wikimedia.org/wikipedia/commons/b/b8/Chartres_RosetteNord_121_DSC08241.jpg)
 
 ![[Carte_Chartres.png]]
 ###### Questions
 
-Quelle ville, célèbre pour sa [[cathédrale]] classée au [[patrimoine mondial de l'UNESCO]] depuis 1979, est souvent considérée comme un exemple exceptionnel de l'architecture gothique en France ?
+Quelle ville d'Eure-et-Loir voit sa cathédrale gothique inscrite en 1979 au patrimoine mondial de l'UNESCO ?
 
-Quel lieu de pèlerinage médiéval en France, accueillait des pèlerins venant honorer une relique de la [[Vierge Marie]], attirant des visiteurs de toute l'[[Europe]] à partir du [[XIIIe siècle]] ?
-
-Quelle ville est le siège du [[Parc naturel régional du Perche]], créé en 1998, et est connue pour ses paysages bucoliques et ses manoirs historiques ?
+Quelle ville devient un grand lieu de pèlerinage grâce au Voile de la Vierge, offert en 876 par Charles le Chauve ?
 
 ###### Description
 
@@ -47,3 +46,11 @@ En dehors de son patrimoine religieux, Chartres est traversée par l'[[Eure]], u
 Un fait étonnant sur Chartres est qu'elle abrite le plus grand lambris de France, long de 113 mètres, installé dans les combles de sa cathédrale, un exploit d'ingénierie médiévale resté inégalé. 
 
 Enfin, Chartres s'entoure d'une campagne pittoresque et est souvent appelée la "capitale de la lumière et du parfum", en raison de ses célèbres festivals de lumière, comme le [[Chartres en Lumières]], qui attirent chaque année un nombre impressionnant de visiteurs depuis son lancement en 2003.
+
+###### Archives questions
+
+Quelle ville, célèbre pour sa [[cathédrale]] classée au [[patrimoine mondial de l'UNESCO]] depuis 1979, est souvent considérée comme un exemple exceptionnel de l'architecture gothique en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu de pèlerinage médiéval en France, accueillait des pèlerins venant honorer une relique de la [[Vierge Marie]], attirant des visiteurs de toute l'[[Europe]] à partir du [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville est le siège du [[Parc naturel régional du Perche]], créé en 1998, et est connue pour ses paysages bucoliques et ses manoirs historiques ? <!-- cm003 archivée 2026-11-23 -->

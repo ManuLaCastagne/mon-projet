@@ -21,14 +21,15 @@ indice_6:
   - Big Bend National Park
 culture_g_score: 92
 culture_g_justification: "État américain extrêmement emblématique, riche en angles historiques, politiques, économiques, spatiaux, culturels et géographiques."
+revue_claude: 2026-12-08
 ---
 ![[Carte_Texas.png]]
 
 ###### Questions
 
-Quel État est surnommé le "[[Lone Star State]]", en référence à sa lutte pour l'indépendance et qui a brièvement été une nation indépendante entre [[1836]] et [[1845]] ? <!-- score: 4 -->
+Quel État américain, surnommé le « Lone Star State », fut une éphémère république indépendante avant son rattachement aux États-Unis en 1845 ?
 
-Dans quel État se trouve la ville de [[Houston]], célèbre pour abriter le [[Johnson Space Center]] de la [[NASA]], lieu de contrôle des missions spatiales américaines depuis [[1961]] ?
+Quel État américain est le deuxième plus vaste du pays, derrière l'Alaska ?
 
 ###### Description
 
@@ -39,3 +40,9 @@ Un fait étonnant concernant cet État est qu'il abrite le plus grand ranch des 
 Le [[Texas]] a rejoint l'Union en [[1845]], devenant ainsi le 28ème État des [[États-Unis]]. 
 
 Une particularité climatique du [[Texas]] est qu'il possède trois des dix villes américaines les plus exposées aux cyclones, avec [[Houston]], [[Galveston]], et [[Brownsville]], ce qui en fait une région fréquemment touchée par ces phénomènes météorologiques extrêmes.
+
+###### Archives questions
+
+Dans quel État se trouve la ville de [[Houston]], célèbre pour abriter le [[Johnson Space Center]] de la [[NASA]], lieu de contrôle des missions spatiales américaines depuis [[1961]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel État est surnommé le "[[Lone Star State]]", en référence à sa lutte pour l'indépendance et qui a brièvement été une nation indépendante entre [[1836]] et [[1845]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
