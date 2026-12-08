@@ -29,11 +29,19 @@ CONTINENTS = {"Afrique", "Amérique", "Asie", "Europe", "Océanie", "Antarctique
 PERIODES = {"Préhistoire", "Antiquité", "Moyen Âge", "Moyen-Âge", "Haut Moyen Âge", "Bas Moyen Âge", "Renaissance",
             "Temps modernes", "Époque moderne", "Époque contemporaine", "Ancien Régime", "Belle Époque", "Années folles",
             "Antiquité tardive", "Âge du bronze", "Âge du fer", "Néolithique", "Paléolithique"}
-EXCLUS = {"Grand Prix", "Seconde", "César", "quatre heures", "Révolution Française"}  # ambigus (PO, QA du 08/12/2026)
+EXCLUS = {"Grand Prix", "Seconde", "César", "quatre heures", "Révolution Française",
+          # relecture QA n° 2 : fiche d'une œuvre ou d'un lieu dont le nom sert aussi à autre chose
+          "Sixième sens", "Seul au monde", "Petit Prince", "Ancien combattant", "Queen Mary", "Ruban bleu", "Tout va",
+          "Love is All", "En Inde", "Montana", "Wellington", "Babylone", "Barbe-de-capucin", "Charles IV"}
+# souverains homonymes d'un pays à l'autre (Charles VI de France / l'empereur) : jamais liés automatiquement
+SOUVERAIN = re.compile(r"^(?:Charles|Henri|Philippe|Jean|Frédéric|Guillaume|Édouard|Jacques|Ferdinand|Pierre|Alexandre|"
+                       r"Nicolas|Paul|Léopold|François|Robert|Richard|Othon|Conrad|Rodolphe|Ludovic|Lothaire|Pépin|"
+                       r"Sanche|Alphonse|Manuel|Michel|Constantin|Basile|Marie|Élisabeth|Catherine|Anne)\s+(?:Ier|Ire|[IVXL]+)$")  # ambigus (PO, QA du 08/12/2026)
 NATIONS = {"Angleterre", "Écosse", "Pays de Galles", "Irlande du Nord", "Grande-Bretagne", "URSS", "Union soviétique",
            "Empire ottoman", "Empire romain", "Saint-Empire romain germanique", "Indochine", "Prusse", "Yougoslavie",
            "Tchécoslovaquie", "Allemagne de l'Est", "RDA", "RFA", "République tchèque", "Tchéquie",
-           "République dominicaine", "Corée du Nord", "Corée du Sud"}  # nations constitutives et États historiques : dimensions
+           "République dominicaine", "Corée du Nord", "Corée du Sud", "Empire perse", "Empire byzantin",
+           "Empire carolingien", "Empire mongol", "Empire austro-hongrois", "Autriche-Hongrie", "Gaule"}  # nations constitutives et États historiques : dimensions
 PERIODES |= {"Premier Empire", "Second Empire", "Troisième République", "Quatrième République", "Cinquième République",
              "Restauration", "Monarchie de Juillet", "Révolution industrielle", "Trente Glorieuses"}  # trop ambigus, signalés par le PO ou l'analyse du 08/12/2026
 SIECLE = re.compile(r"^(?:[IVXLC]+(?:e|er|ème)|\d+(?:e|er|ème))\s+(?:siècle|millénaire)|^Années[ _]?\d|^\d{1,4}$|"
@@ -114,7 +122,7 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
         if len(cibles) > 1 or len(chemins.get(_norm(forme), ())) > 1:
             ecartes["homonymes"] += 1
             continue
-        if p["liens"] == "non" or forme in EXCLUS:
+        if p["liens"] == "non" or forme in EXCLUS or cible in EXCLUS or SOUVERAIN.match(forme):
             ecartes["exclus"] += 1
             continue
         dimension = (SIECLE.search(forme) or forme in CONTINENTS or forme in PERIODES or _norm(forme) in pays
@@ -172,7 +180,16 @@ def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja
                 continue
             # partie d'un nom plus long : « Osborne House », « Sentier des Douaniers », « prix Molière », « Somme théologique »
             if re.match(r"\s+(?:(?:de|des|du|d'|la|le)\s+)?[A-ZÀ-Ý]|\s+théologique", masque[m.end():]) or \
-                    re.search(r"(?:prix|Prix|saint|Saint|sainte|Sainte|quartier)\s*$", avant):
+                    re.search(r"(?:prix|Prix|saint|Saint|sainte|Sainte|quartier|[A-ZÀ-Ý][a-zà-ÿ]+(?: des| de| d')?)\s*$", avant):
+                # … ou précédé d'un mot à majuscule (« Tony Montana », « Prince des Asturies », « Muscat d'Alexandrie »)
+                continue
+        # dans un titre entre guillemets (« Tout va très bien Madame la Marquise »), seul le titre entier peut être lié
+        ligne_avant = masque[:m.start()].rsplit("\n", 1)[-1]
+        if (ligne_avant.count("«") > ligne_avant.count("»") or ligne_avant.count('"') % 2 == 1
+                or ligne_avant.count("“") > ligne_avant.count("”")):
+            ouvrant = max(ligne_avant.rfind("«"), ligne_avant.rfind('"'), ligne_avant.rfind("“"))
+            fin = masque[m.end():]
+            if ligne_avant[ouvrant + 1:].strip() or not re.match(r"\s*[»\"”]", fin):
                 continue
         lien = f"[[{texte}]]" if texte == cible else f"[[{cible}|{texte}]]"
         morceaux += [zone[pos:m.start()], lien]

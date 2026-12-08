@@ -74,3 +74,16 @@ def test_corrections_qa(tmp_path):
     assert "Tour Eiffel" not in v["voc"] and "République Tchèque" not in v["voc"]
     t, posees = li.lier_fiche("---\n---\n###### Description\nLes Trente-six vues ; un château d'Indre-et-Loire ; la ville de Trente.\n", "Hokusai", v)
     assert posees == ["Trente"] and "[[Trente]]-six" not in t and "[[Indre]]" not in t
+
+
+def test_corrections_qa_2(tmp_path):
+    """QA n° 2 : titre entre guillemets, mot seul précédé d'un prénom, souverains homonymes."""
+    d, fac = coffre(tmp_path)
+    (d / "Histoire" / "Charles VI.md").write_text("---\n---\n###### Questions\n\nQuel roi ?\n", encoding="utf-8")
+    (d / "Musique" ).mkdir()
+    (d / "Musique" / "Beauce en fête.md").write_text("---\n---\n###### Questions\n\nQuelle chanson ?\n", encoding="utf-8")
+    v = li.vocabulaire(str(d), fac)
+    assert "Charles VI" not in v["voc"]
+    t, posees = li.lier_fiche("---\n---\n###### Description\nIl chanta « Beauce en fête ce soir » avec Jean Beauce, puis « Beauce en fête » dans la Beauce.\n", "X", v)
+    assert posees == ["Beauce en fête", "Beauce"]
+    assert "« [[Beauce en fête]] »" in t and "Jean Beauce" in t and "dans la [[Beauce]]" in t
