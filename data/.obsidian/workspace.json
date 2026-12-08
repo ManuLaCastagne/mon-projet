@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Architecture/Cathédrale de Chartres.md",
+                "file": "Architecture/Maison carrée.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Architecture/Cathédrale de Chartres.md",
+                "file": "Architecture/Maison carrée.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cathédrale de Chartres"
+              "title": "Maison carrée"
             }
           }
         ],
@@ -350,6 +350,10 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Anatomie/Pisiforme.md",
+    "Anatomie/Métatarse.md",
+    "Anatomie/Calcanéum.md",
+    "Architecture/Cathédrale de Chartres.md",
     "Art/Auguste Renoir.md",
     "Art/Le Radeau de la Méduse.md",
     "Anatomie/Artère cubitale.md",
@@ -375,11 +379,7 @@
     "Anatomie/Sommeil paradoxal.md",
     "Anatomie/Muscles lisses.md",
     "Géographie/Pennsylvanie.md",
-    "Musique/Sonny & Cher.md",
     "attachments/Pasted image 20261206173312.png",
-    "Télévision/William Shatner.md",
-    "Télévision/Michel Polac.md",
-    "Musique/Richard Wagner.md",
     "attachments/Pasted image 20261205191027.png",
     "attachments/Pasted image 20261205185607.png",
     "attachments/Pasted image 20261205184456.png",
