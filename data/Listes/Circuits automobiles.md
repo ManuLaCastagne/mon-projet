@@ -13,7 +13,7 @@
 
 ## Grands circuits internationaux
 
-- [[Circuit Paul-Ricard]] — France, Le Castellet (Var) ; Grand Prix de France, ligne droite du Mistral.
+- [[Circuit Paul-Ricard]] — France, [[Le Castellet]] (Var) ; Grand Prix de France, ligne droite du Mistral.
 - [[Circuit de Nevers Magny-Cours]] — France, Nièvre ; Grand Prix de France de 1991 à 2008.
 - [[Circuit d'Interlagos]] — Brésil, São Paulo ; autodrome José Carlos Pace, Grand Prix du Brésil puis de São Paulo.
 - [[Circuit Gilles-Villeneuve]] — Canada, Montréal ; Grand Prix du Canada, situé sur l'île Notre-Dame.
