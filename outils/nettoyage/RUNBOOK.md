@@ -240,7 +240,10 @@ ticket et le signale dans son résumé.
 
 Pour chaque demande, dans l'ordre du ticket :
 1. **Anti-doublon** : `find data -iname "<Nom>.md"`, alias (`aliases:` des frontmatters), variantes évidentes (article, accents,
-   singulier/pluriel, nom complet). Si la fiche existe : ne rien créer, répondre « existe déjà sous Thème/Nom » dans le ticket.
+   singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer, répondre « existe déjà sous
+   Thème/Nom » dans le ticket. **Si la fiche existe mais est vide** (en-tête seul, sans question ni description, ex.
+   `Cinéma/Oliver Stone.md`, décision du PO du 08/12/2026) : la **compléter sur place** (étape 3, même chemin, même nom),
+   sans la déplacer, sans en créer une seconde, en gardant tout ce que son en-tête contient déjà ; compte rendu « complétée ».
 2. **Homonymie** : si le nom désigne plusieurs concepts et que la précision ou le thème ne tranchent pas, ne rien créer et
    poser la question au PO dans le ticket.
 3. **Création** au format du coffre (comme le pilote CM-023) : frontmatter (tags, debut/fin si pertinent — fin vide pour une
@@ -251,4 +254,4 @@ Pour chaque demande, dans l'ordre du ticket :
    explication dans le ticket.
 4. Contrôles (YAML, fuites, tournures d'IA, doublons, construction de culture-max), QA par un agent séparé, PR dédiée
    `cm033/creations-AAAA-MM-JJ`.
-5. Compte rendu dans le ticket, ligne par ligne : créée (chemin), existe déjà (chemin), ou question au PO.
+5. Compte rendu dans le ticket, ligne par ligne : créée (chemin), complétée (chemin), existe déjà (chemin), ou question au PO.
