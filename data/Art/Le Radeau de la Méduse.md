@@ -24,7 +24,8 @@ indice_6 :
 culture_g_score: 97
 culture_g_justification: "Chef-d’œuvre incontournable du romantisme français, au croisement de l’art, de l’histoire maritime, de la critique politique et du Louvre."
 ---
-![Image de Le Radeau de la Méduse](https://upload.wikimedia.org/wikipedia/commons/8/87/Mus%C3%A9e_Ingres-Bourdelle_-_Etude_de_dos_pour_Le_Radeau_de_La_M%C3%A9duse_%28d%27apr%C3%A8s_le_mod%C3%A8le_Joseph%29_1818-1819_-_Th%C3%A9odore_G%C3%A9ricault_MID.55.4.1_Jodonde06070001419.jpg)
+![Image de Le Radeau de la Méduse](https://upload.wikimedia.org/wikipedia/commons/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/87/Mus%C3%A9e_Ingres-Bourdelle_-_Etude_de_dos_pour_Le_Radeau_de_La_M%C3%A9duse_%28d%27apr%C3%A8s_le_mod%C3%A8le_Joseph%29_1818-1819_-_Th%C3%A9odore_G%C3%A9ricault_MID.55.4.1_Jodonde06070001419.jpg -->
 
 ###### Questions
 
