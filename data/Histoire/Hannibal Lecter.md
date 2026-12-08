@@ -27,7 +27,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel personnage a été incarné par [[Brian Cox]] dans « Le [[Sixième sens|Sixième Sens]] » de [[Michael Mann]] (1986) ?
+Quel personnage a été incarné par [[Brian Cox]] dans « Le Sixième Sens » de [[Michael Mann]] (1986) ?
 
 Quel personnage a valu à [[Anthony Hopkins]] l'[[Oscar du meilleur acteur]] en 1992, pour « Le Silence des agneaux » ?
 

@@ -30,7 +30,7 @@ culture_g_justification: "Le pseudonyme est une connaissance très rentable pour
 
 ###### Questions
 
-Quel pseudonyme différent de [[Romain Gary]] a été utilisé pour remporter le [[Prix Goncourt]] en 1975 pour le livre "La [[Vie devant soi]]" ?
+Quel pseudonyme différent de [[Romain Gary]] a été utilisé pour remporter le [[Prix Goncourt]] en 1975 pour le livre "La Vie devant soi" ?
 
 Quel nom d'auteur fictif a été créé par [[Romain Gary]] pour publier des œuvres et tromper l'[[Académie française]] en remportant deux fois le [[Prix Goncourt]] ?
 

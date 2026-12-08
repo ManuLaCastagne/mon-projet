@@ -35,7 +35,7 @@ Quel ancien [[ministre de la Défense]] a joué un rôle crucial dans la fin de 
 
 [[Pierre Messmer]] est né à [[Vincennes]] le 20 mars 1916, une ville située en région parisienne, connue pour son château historique. 
 
-[[Ancien combattant]] de la France libre pendant la [[Seconde Guerre mondiale]], il devient Premier ministre de [[Georges Pompidou]] de 1972 à 1974, après avoir occupé divers postes ministériels sous la présidence de [[Charles de Gaulle]]. 
+Ancien combattant de la France libre pendant la [[Seconde Guerre mondiale]], il devient Premier ministre de [[Georges Pompidou]] de 1972 à 1974, après avoir occupé divers postes ministériels sous la présidence de [[Charles de Gaulle]]. 
 
 Un fait étonnant est que [[Pierre Messmer]] détient le record de longévité des anciens chefs de gouvernement français, ayant vécu jusqu'à l'âge de 91 ans, avant de décéder en 2007. 
 

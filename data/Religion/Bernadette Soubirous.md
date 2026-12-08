@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quelle jeune fille de Lourdes affirma avoir vu dix-huit apparitions mariales à la grotte de Massabielle en 1858 ?
 
-Quelle voyante de Lourdes rapporta que l'apparition s'était présentée comme « l'[[Immaculée Conception]] » ?
+Quelle voyante de Lourdes rapporta que l'apparition s'était présentée comme « l'Immaculée Conception » ?
 
 Quelle religieuse française, morte à Nevers en 1879, a été canonisée en 1933 par [[Pie XI]] ?
 

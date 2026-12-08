@@ -43,4 +43,4 @@ Connu pour ses œuvres profondes et symboliques, telles que "La Maison de [[Bern
 
 Un fait étonnant sur lui est qu'il a été l'un des premiers à introduire des motifs andalous dans le théâtre en Espagne, un mois avant sa mort tragique en août 1936, son ami et artiste [[Salvador Dalí]] a déclaré qu'il était l'un des plus grands poètes du siècle. 
 
-En 1930, il a passé un an à [[New York]], où il a été profondément influencé par le mouvement artistique de la Renaissance de [[Harlem]], ce qui a inspiré son recueil de poèmes "Poeta en Nueva York".
+En 1930, il a passé un an à [[New York]], où il a été profondément influencé par le mouvement artistique de la Renaissance de Harlem, ce qui a inspiré son recueil de poèmes "Poeta en Nueva York".

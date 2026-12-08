@@ -34,7 +34,7 @@ Quel acteur célèbre, connu pour son rôle dans [[Lawrence d'Arabie]], a été 
 
 Quel acteur publiquement reconnu a prêté sa voix à des livres audio et enregistré en 1987 le récit classique de [[Jonathan Swift]], [[Les Voyages de Gulliver]] ?
 
-Quel acteur irlandais renommé a écrit deux volumes de mémoires à succès, intitulés "Loitering With Intent: The Child" (publié en 1992) et "Loitering With Intent: [[The Apprentice]]" (publié en 1997) ?
+Quel acteur irlandais renommé a écrit deux volumes de mémoires à succès, intitulés "Loitering With Intent: The Child" (publié en 1992) et "Loitering With Intent: The Apprentice" (publié en 1997) ?
 
 ###### Description
 
@@ -42,6 +42,6 @@ Quel acteur irlandais renommé a écrit deux volumes de mémoires à succès, in
 
 Remarquablement, O'Toole détient le record du plus grand nombre de nominations (huit) aux Oscars sans remporter la statuette, une série de nominations qui commence en 1963 pour [[Lawrence d'Arabie]] et se termine en 2007 avec [[Venus]], et ce n'est qu'en 2003 qu'il reçoit un Oscar d'honneur pour l'ensemble de sa carrière.
 
-Sa carrière littéraire est également notable, O'Toole ayant écrit deux volumes autobiographiques, le premier étant "Loitering with Intent: The Child" publié en 1992 et le second, "Loitering with Intent: [[The Apprentice]]", en 1996, offrant un aperçu fascinant de son parcours unique dans le monde du spectacle.
+Sa carrière littéraire est également notable, O'Toole ayant écrit deux volumes autobiographiques, le premier étant "Loitering with Intent: The Child" publié en 1992 et le second, "Loitering with Intent: The Apprentice", en 1996, offrant un aperçu fascinant de son parcours unique dans le monde du spectacle.
 
 Avec sa personnalité excentrique et ses talents multiples, [[Peter O'Toole]] a laissé une empreinte indélébile non seulement dans le cinéma mais aussi dans les œuvres littéraires qui capturent ses expériences et ses réflexions avec une plume aussi charismatique que lui-même.

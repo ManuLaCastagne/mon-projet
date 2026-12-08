@@ -38,7 +38,7 @@ Quel couple de musiciens aveugles de [[Bamako]] s'est produit lors de la cérém
 
 ###### Description
 
-[[Amadou et Mariam]], duo de musiciens maliens, se sont rencontrés pour la première fois en 1975 à l'Institut des Jeunes Aveugles de [[Bamako]], une école qui a joué un rôle crucial dans leur parcours artistique.  
+[[Amadou et Mariam]], duo de musiciens maliens, se sont rencontrés pour la première fois en 1975 à l'Institut des Jeunes Aveugles de Bamako, une école qui a joué un rôle crucial dans leur parcours artistique.  
   
 Ils ont acquis une renommée internationale avec l'album [[Dimanche à Bamako]], produit par [[Manu Chao]], sorti en 2004, qui a reçu une Victoire de la Musique en 2005.  
 

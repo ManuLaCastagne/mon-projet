@@ -40,7 +40,7 @@ Quel est le nom de l'interprète de la chanson "[[Jour 1]]", extraite de l'album
 
 ###### Description
 
-[[Louane]] Emera, connue principalement sous son prénom de scène, a commencé sa carrière dans la musique en participant à « [[The Voice]] : la plus belle voix » en 2013, où elle a atteint les demi-finales.
+[[Louane]] Emera, connue principalement sous son prénom de scène, a commencé sa carrière dans la musique en participant à « The Voice : la plus belle voix » en 2013, où elle a atteint les demi-finales.
 
 Née à [[Hénin-Beaumont]] en 1996, [[Louane]] a su conquérir le cœur du grand public français avec son premier album « Chambre 12 », sorti en 2015, qui a été certifié disque de diamant en seulement quatre mois.
 

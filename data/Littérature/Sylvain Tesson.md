@@ -29,7 +29,7 @@ culture_g_justification: "Écrivain et aventurier français contemporain réguli
 
 ###### Questions
 
-Quel écrivain français, connu pour ses récits d'aventures, a remporté le [[Prix Renaudot]] en 2019 pour son livre "La [[Panthère des neiges]]"? 
+Quel écrivain français, connu pour ses récits d'aventures, a remporté le [[Prix Renaudot]] en 2019 pour son livre "La Panthère des neiges"? 
 
 Quel auteur a vécu dans une cabane en [[Sibérie]] pendant six mois afin de rédiger "Dans les forêts de Sibérie," une aventure qui lui valut le [[Prix Médicis Essai]] en 2011?
 

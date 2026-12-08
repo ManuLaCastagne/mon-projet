@@ -45,4 +45,4 @@ Bien que souvent associé au [[Catholicisme]], [[Péguy]] a d'abord été un ard
 
 Un fait étonnant est que [[Charles Péguy]] a tenu une revue appelée "Les Cahiers de la Quinzaine", qui a publié 237 volumes entre 1900 et 1914, établissant ainsi un record impressionnant pour une revue littéraire de l'époque. 
 
-[[Péguy]] est surtout célèbre pour ses longs poèmes épiques tels que "Eve" et "Le Mystère de la charité de [[Jeanne d'Arc]]", où il mêle religion, patriotisme et philosophie, une combinaison qui en a fait une figure incontournable de la littérature française.
+[[Péguy]] est surtout célèbre pour ses longs poèmes épiques tels que "Eve" et "Le Mystère de la charité de Jeanne d'Arc", où il mêle religion, patriotisme et philosophie, une combinaison qui en a fait une figure incontournable de la littérature française.

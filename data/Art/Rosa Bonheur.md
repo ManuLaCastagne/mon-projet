@@ -32,7 +32,7 @@ culture_g_justification: "Rosa Bonheur est une artiste française importante, pa
 
 Quel peintre française a été la [[première femme]] à recevoir la [[Légion d'honneur]] en 1865, célèbre pour ses peintures animalières distinctes ?  
 
-Qui est l'artiste célébrée pour sa peinture monumentale "Le [[Marché aux chevaux]]" exposée pour la première fois en 1853 et pour avoir défié les conventions de genre de son époque ?  
+Qui est l'artiste célébrée pour sa peinture monumentale "Le Marché aux chevaux" exposée pour la première fois en 1853 et pour avoir défié les conventions de genre de son époque ?  
 
 Quelle peintre a dû obtenir une permission spéciale pour porter des vêtements masculins afin de visiter des foires aux bestiaux pour ses études d'art au [[XIXe siècle]] ?
 
@@ -40,7 +40,7 @@ Quelle peintre a dû obtenir une permission spéciale pour porter des vêtements
 
 [[Rosa Bonheur]], née en 1822 à Bordeaux, est l'une des peintres françaises les plus renommées du XIXe siècle, surtout connue pour ses représentations réalistes d'animaux. 
 
-En 1853, elle a obtenu une renommée internationale avec son monumental tableau "Le [[Marché aux chevaux]]", qui fait partie de la collection du [[Metropolitan Museum of Art]] à [[New York]]. 
+En 1853, elle a obtenu une renommée internationale avec son monumental tableau "Le Marché aux chevaux", qui fait partie de la collection du [[Metropolitan Museum of Art]] à [[New York]]. 
 
 Fait étonnant : [[Rosa Bonheur]] a été la [[première femme]] artiste à recevoir la [[Légion d'honneur]] en 1865, un honneur qui a été étendu l'année suivante avec sa promotion au rang d'officier. 
 

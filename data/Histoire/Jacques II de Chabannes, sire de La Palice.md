@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel officier, qualifié de « second Hector » par l'historiographe de [[Louis XII]], a servi [[Charles VIII]], Louis XII et [[François Ier]] dans les guerres d'Italie ?
+Quel officier, qualifié de « second Hector » par l'historiographe de [[Louis XII]], a servi Charles VIII, Louis XII et François Ier dans les guerres d'Italie ?
 
 Quel maréchal de France, tué à la bataille de Pavie en 1525, a donné son nom aux « lapalissades » ?
 

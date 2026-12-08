@@ -35,7 +35,7 @@ revue_claude: 2026-12-01
 
 Quel peintre catalan a créé en 1984 à [[Barcelone]] une fondation à son nom, installée dans un bâtiment de [[Lluís Domènech i Montaner]] ?
 
-Quel artiste catalan a reçu en 1990 le prix Prince des [[Asturies]] des arts ?
+Quel artiste catalan a reçu en 1990 le prix Prince des Asturies des arts ?
 
 Quel artiste catalan a cofondé en 1948 le groupe d'avant-garde « Dau al Set » avec le poète [[Joan Brossa]] ?
 

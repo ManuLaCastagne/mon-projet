@@ -34,7 +34,7 @@ Quel compositeur viennois, né en 1825, était surnommé le « roi de la valse �
 
 Quel compositeur a créé à Vienne en 1874 l'opérette « [[La Chauve-Souris]] » ?
 
-Quel compositeur dirigea ses valses à l'Exposition universelle de [[Paris]] en 1867, où « Le Beau [[Danube]] bleu » connut un triomphe ?
+Quel compositeur dirigea ses valses à l'Exposition universelle de [[Paris]] en 1867, où « Le Beau Danube bleu » connut un triomphe ?
 
 ###### Description
 

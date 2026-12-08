@@ -25,7 +25,7 @@ culture_g_justification: "Institution militaire majeure de l’histoire britanni
 
 ###### Questions
 
-Dans quel corps de l'armée britannique au sein duquel il prit le commandement du HMS [[Wellington]] le roi [[Charles III]] s'est-il illustré ? <!-- score: 6 -->
+Dans quel corps de l'armée britannique au sein duquel il prit le commandement du HMS Wellington le roi [[Charles III]] s'est-il illustré ? <!-- score: 6 -->
 
 Quel corps militaire a adopté une politique de rationnement de [[citron]]s et de [[lime]]s à partir de [[1795]] pour combattre le [[scorbut]] dans ses rangs ?  
 

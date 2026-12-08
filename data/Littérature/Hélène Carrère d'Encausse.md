@@ -35,7 +35,7 @@ Quelle intellectuelle française d'origine géorgienne est devenue la [[premièr
 
 Elle est devenue la [[première femme]] à occuper la fonction de Secrétaire perpétuel de l'[[Académie française]] en 1999, un rôle prestigieux qu'elle a rempli en modernisant l'institution jusqu'à sa mort en 2023.
 
-Peu de gens savent qu'elle était la mère de [[Emmanuel Carrère]], un écrivain célèbre qui a reçu le prestigieux prix Prince des [[Asturies]] en 2014.
+Peu de gens savent qu'elle était la mère de [[Emmanuel Carrère]], un écrivain célèbre qui a reçu le prestigieux prix Prince des Asturies en 2014.
 
 Fait étonnant, [[Hélène Carrère d'Encausse]] était l'une des rares académiciennes qui, bien qu'étant française, avait des racines géorgiennes, une particularité qui a enrichi sa perspective sur l'histoire de l'Europe de l'Est.
 

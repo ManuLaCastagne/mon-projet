@@ -38,7 +38,7 @@ Quel acteur incarne le courtier [[Jordan Belfort]] dans [[Le Loup de Wall Street
 
 [[Leonardo DiCaprio]], né en 1974 à [[Los Angeles]], est un acteur américain reconnu pour ses rôles dans de nombreux films à succès, tels que "Titanic" en 1997 et "Inception" en 2010. 
 
-Acteur fétiche du réalisateur [[Martin Scorsese]], il a collaboré avec lui sur cinq films, dont "The Aviator" en 2004 et "The Wolf of [[Wall Street]]" en 2013. 
+Acteur fétiche du réalisateur [[Martin Scorsese]], il a collaboré avec lui sur cinq films, dont "The Aviator" en 2004 et "The Wolf of Wall Street" en 2013. 
 
 Un fait étonnant à propos de [[DiCaprio]] est qu'il a été nommé six fois pour l'Oscar avant de finalement remporter sa première statuette en 2016 pour "[[The Revenant]]", un film où il a bravé des conditions de tournage extrêmes. 
 

@@ -39,7 +39,7 @@ Qui a remporté le [[Grand Prix du Disque]] de l'[[Académie Charles-Cros]] pour
 
 [[Pascal Danel]] est un chanteur et compositeur français, né le 31 mars 1944 à [[Paris]]. 
 
-Sa carrière décolle dans les années 1960, avec des succès comme « Les Neiges du [[Kilimandjaro]] », qui atteint la première place des hits-parades en 1966. 
+Sa carrière décolle dans les années 1960, avec des succès comme « Les Neiges du Kilimandjaro », qui atteint la première place des hits-parades en 1966. 
 
 Fait étonnant, ce titre devient l’un des plus grands succès francophones de l’époque et se vend à plus de deux millions d'exemplaires, assurant à [[Pascal Danel]] une reconnaissance internationale. 
 

@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 
 Quel est le plus grand lac d'eau douce d'[[Europe centrale]] qui est une destination touristique populaire en [[Hongrie]] ? 
 
-Sur quel lac de [[Hongrie]] se court depuis 1934 le Kékszalag, ou « [[Ruban bleu]] », une régate de tour du lac ?
+Sur quel lac de [[Hongrie]] se court depuis 1934 le Kékszalag, ou « Ruban bleu », une régate de tour du lac ?
 
 Quel lac hongrois est presque coupé en deux par la presqu'île de [[Tihany]], qui abrite une abbaye bénédictine ?
 

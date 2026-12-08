@@ -31,7 +31,7 @@ culture_g_justification: "Pays voisin et référence européenne majeure, très 
 
 Dans quel pays européen les ambulances sont-elles jaunes ?
 
-Quel pays européen a décidé de représenter depuis 2014 le portrait du roi [[Philippe Ier]] sur ses pièces ?
+Quel pays européen a décidé de représenter depuis 2014 le portrait du roi Philippe Ier sur ses pièces ?
 
 Quel pays européen est le seul à être composé de trois régions : [[Flandre]], [[Wallonie]] et [[Bruxelles-Capitale]] ?
 

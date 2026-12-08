@@ -35,6 +35,6 @@ Quelle actrice a joué la [[première femme]] présidente des États-Unis dans l
 
 ###### Description
 
-[[Geena Davis]], née Virginia Elizabeth Davis le 21 janvier 1956 à Wareham ([[Massachusetts]]), est une actrice, productrice et scénariste américaine, ancienne mannequin. Repérée par [[Sydney Pollack]], elle débute dans « [[Tootsie]] » en 1982, puis joue dans « [[La Mouche]] » et « [[Beetlejuice]] ».
+[[Geena Davis]], née Virginia Elizabeth Davis le 21 janvier 1956 à Wareham (Massachusetts), est une actrice, productrice et scénariste américaine, ancienne mannequin. Repérée par [[Sydney Pollack]], elle débute dans « [[Tootsie]] » en 1982, puis joue dans « [[La Mouche]] » et « [[Beetlejuice]] ».
 
 Elle reçoit l'Oscar du meilleur second rôle féminin pour « Voyageur malgré lui » (1988) et une nomination à l'Oscar de la meilleure actrice pour « [[Thelma et Louise]] » (1991). Archère de haut niveau, elle tente en 1999 de se qualifier pour les [[Jeux Olympiques|Jeux olympiques]] de Sydney. En 2006, son rôle de présidente des États-Unis dans « Commander in Chief » lui vaut un [[Golden Globe]].

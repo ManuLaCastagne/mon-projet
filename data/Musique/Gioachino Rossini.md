@@ -33,7 +33,7 @@ Quel compositeur d'opéras connu pour ses œuvres comiques est né le 29 févrie
 
 Quel compositeur et gourmet italien est célèbre pour avoir composé l'ouverture de l'opéra [[Guillaume Tell]], sa dernière œuvre majeure avant sa longue retraite à l'âge de 37 ans ?
 
-Quel célèbre compositeur a écrit l'opéra Le Barbier de [[Séville]], créé en 1816, qui est aujourd'hui considéré comme l'un des chefs-d'œuvre du [[bel canto]] ?
+Quel célèbre compositeur a écrit l'opéra Le Barbier de Séville, créé en 1816, qui est aujourd'hui considéré comme l'un des chefs-d'œuvre du [[bel canto]] ?
 
 ###### Description
 

@@ -35,7 +35,7 @@ Quel peintre milanais rejoint en 1562 la cour des Habsbourg, au service de l'emp
 
 Quel peintre du XVIe siècle, auteur de portraits faits de fruits, de légumes ou de fleurs, a été redécouvert par les [[surréaliste|surréalistes]] ?
 
-Quel peintre a réalisé la série « Les [[Quatre Saisons]] », dont l'« Hiver » de 1563 est conservé au [[Kunsthistorisches Museum]] de [[Vienne]] ?
+Quel peintre a réalisé la série « Les Quatre Saisons », dont l'« Hiver » de 1563 est conservé au [[Kunsthistorisches Museum]] de [[Vienne]] ?
 
 ###### Description
 

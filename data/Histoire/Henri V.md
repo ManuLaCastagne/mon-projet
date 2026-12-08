@@ -25,7 +25,7 @@ culture_g_justification: "Roi anglais associé à Azincourt, au traité de Troye
 
 ###### Questions
 
-Quel prétendant au trône d'Angleterre et fils du roi [[Henri IV]] a dirigé les troupes anglaises lors de la célèbre bataille d'[[Azincourt]] en [[1415]], marquant un tournant majeur dans la [[Guerre de Cent Ans]] ?
+Quel prétendant au trône d'Angleterre et fils du roi Henri IV a dirigé les troupes anglaises lors de la célèbre bataille d'[[Azincourt]] en [[1415]], marquant un tournant majeur dans la [[Guerre de Cent Ans]] ?
 
 Quel roi d'Angleterre, couronné en [[1420]] selon le [[traité de Troyes]], devait hériter du trône de France à la mort de [[Charles VI]], mais qui est mort prématurément en [[1422]], bouleversant les plans de succession ?
 

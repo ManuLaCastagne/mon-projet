@@ -27,7 +27,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel titre portait [[Philippe le Bon]], signataire en 1435 du [[traité d'Arras]] avec [[Charles VII]] ?
+Quel titre portait [[Philippe le Bon]], signataire en 1435 du [[traité d'Arras]] avec Charles VII ?
 
 Quel titre portait [[Charles le Téméraire]], tué devant Nancy en 1477 ?
 

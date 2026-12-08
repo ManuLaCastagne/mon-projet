@@ -27,7 +27,7 @@ culture_g_justification: "Émission culturelle historique intéressante pour les
 
 ###### Questions
 
-Quel programme télévisé français, animé par [[Michel Field]], a été diffusé pour la première fois en [[1992]] sur [[France 2]] et a remplacé l'émission "L'[[Assiette anglaise]]" ?
+Quel programme télévisé français, animé par [[Michel Field]], a été diffusé pour la première fois en [[1992]] sur [[France 2]] et a remplacé l'émission "L'Assiette anglaise" ?
 
 Quel talk-show nocturne, célèbre pour ses discussions intellectuelles et culturelles, a accueilli des invités prestigieux tels que [[Marguerite Duras]] et [[Bernard Pivot]] entre [[1992]] et [[1996]] ?
 

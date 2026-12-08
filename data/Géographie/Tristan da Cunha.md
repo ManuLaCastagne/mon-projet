@@ -42,6 +42,6 @@ Dans quel endroit, en 1938, a-t-on découvert une colonie de [[manchots]] aux al
 
 La capitale, [[Edinburgh of the Seven Seas]], se trouve sur l'île principale du même nom, et l'archipel fait officiellement partie du territoire britannique d'outre-mer de [[Sainte-Hélène, Ascension et Tristan da Cunha]]. 
 
-Fait étonnant, l'archipel a été évacué totalement en 1961 à la suite de l'éruption du volcan [[Queen Mary]]'s Peak, marquant une année rare où les habitants ont temporairement résidé en [[Angleterre]] avant de revenir en 1963. 
+Fait étonnant, l'archipel a été évacué totalement en 1961 à la suite de l'éruption du volcan Queen Mary's Peak, marquant une année rare où les habitants ont temporairement résidé en [[Angleterre]] avant de revenir en 1963. 
 
 La région est également célèbre pour sa faune unique, notamment pour être un habitat de reproduction de l'albatros à nez jaune de l'Atlantique, une espèce vulnérable.

@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel est le conflit au cours duquel la célèbre [[bataille de Marathon]] a eu lieu en [[490 av. J.-C.]] ?
 
-Quels conflits ont opposé les cités grecques, dont [[Athènes]] et [[Sparte]], à l'[[Empire perse]] de [[Darius Ier]] puis de [[Xerxès Ier]] ?
+Quels conflits ont opposé les cités grecques, dont [[Athènes]] et [[Sparte]], à l'Empire perse de [[Darius Ier]] puis de [[Xerxès Ier]] ?
 
 Quel est le nom des conflits lors desquels la [[bataille des Thermopyles]] s'est déroulée en [[480 av. J.-C.]], opposant les forces grecques à l'Empire [[perse]] ?
 

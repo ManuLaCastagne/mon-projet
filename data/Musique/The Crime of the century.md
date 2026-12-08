@@ -41,6 +41,6 @@ Quel album du groupe [[Supertramp]], publié en 1974, a été produit par [[Ken 
 
 Marquée par des titres emblématiques comme "Dreamer" et "School", cette œuvre signe un véritable tournant pour le groupe grâce à son mélange de rock progressif et de pop accessible. 
 
-Un fait étonnant est que cet album a été mixé aux fameux studios [[Trident]] à Londres, où [[David Bowie]] a également enregistré son album "The Rise and Fall of [[Ziggy Stardust]] and the Spiders from Mars". 
+Un fait étonnant est que cet album a été mixé aux fameux studios [[Trident]] à Londres, où [[David Bowie]] a également enregistré son album "The Rise and Fall of Ziggy Stardust and the Spiders from Mars". 
 
 "The Crime of the Century" est souvent cité comme l'album ayant permis à [[Supertramp]] d'atteindre la célébrité mondiale, marquant le début d'une décennie de succès internationaux pour le groupe.

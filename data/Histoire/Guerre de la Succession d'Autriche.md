@@ -26,7 +26,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel conflit européen a éclaté en 1740, lorsque plusieurs États ont contesté l'héritage de Marie-Thérèse, fille de l'empereur [[Charles VI]] ?
+Quel conflit européen a éclaté en 1740, lorsque plusieurs États ont contesté l'héritage de Marie-Thérèse, fille de l'empereur Charles VI ?
 
 Quel conflit a conduit la [[Prusse]] à s'emparer de la [[Silésie]] en [[1742]], marquant une étape importante dans l'expansion prussienne ?
 

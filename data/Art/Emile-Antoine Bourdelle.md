@@ -38,7 +38,7 @@ Quel sculpteur a créé l'« [[Héraklès archer]] » vers 1909 ?
 
 [[Emile-Antoine Bourdelle]], né en 1861 à [[Montauban]], est un sculpteur français de renom qui a fortement influencé l'art moderne. Il devient l’assistant influent du célèbre [[Auguste Rodin]] en 1893, ce qui marque un tournant crucial dans sa carrière artistique.
 
-Un fait étonnant à propos de [[Bourdelle]] est qu'il réalise l’impressionnante sculpture du "Monument aux Combattants et Défenseurs du [[Tarn-et-Garonne]]" en 1902, une prouesse technique pour l'époque en raison de sa taille monumentale. 
+Un fait étonnant à propos de [[Bourdelle]] est qu'il réalise l’impressionnante sculpture du "Monument aux Combattants et Défenseurs du Tarn-et-Garonne" en 1902, une prouesse technique pour l'époque en raison de sa taille monumentale. 
 
 En 1909, il ouvre son propre atelier à [[Paris]] qui deviendra un lieu d'apprentissage influent pour de nombreux futurs artistes, démontrant ainsi son impact durable sur le monde de la sculpture.
 

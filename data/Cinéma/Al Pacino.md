@@ -30,7 +30,7 @@ culture_g_justification: "Acteur universellement célèbre grâce au Parrain, à
 
 Quel acteur américain incarne [[Michael Corleone]] dans la trilogie [[Le Parrain]] de [[Francis Ford Coppola]], rôle qui l’a imposé comme l’une des grandes figures du cinéma des années 1970 ?
 
-Quel acteur interprète le gangster cubain Tony [[Montana]] dans Scarface de [[Brian De Palma]] en 1983, personnage devenu célèbre notamment pour la réplique « Say hello to my little friend! » ?
+Quel acteur interprète le gangster cubain Tony Montana dans Scarface de [[Brian De Palma]] en 1983, personnage devenu célèbre notamment pour la réplique « Say hello to my little friend! » ?
 
 Quel acteur, huit fois nommé à l’Oscar du meilleur acteur, a finalement remporté la statuette en 1993 pour son rôle de Frank Slade, lieutenant-colonel aveugle et irascible, dans Le Temps d’un week-end ([[Scent of a Woman]]) ?
 

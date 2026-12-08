@@ -27,7 +27,7 @@ culture_g_justification: "Champion majeur du ski nautique, mais personnalité tr
 
 ###### Questions
 
-Quel athlète surnommé le "[[Petit Prince]] du Ski Nautique" a remporté son premier championnat du monde à l'âge de 15 ans en [[1980]] ?
+Quel athlète surnommé le "Petit Prince du Ski Nautique" a remporté son premier championnat du monde à l'âge de 15 ans en [[1980]] ?
 
 Quel compétiteur français détient le record de 12 titres de champion du monde de ski nautique obtenus entre [[1980]] et [[1993]] ?
 

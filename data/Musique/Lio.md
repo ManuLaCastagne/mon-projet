@@ -39,7 +39,7 @@ Quelle célèbre chanteuse d'origine portugaise a marqué les années 1980 en Fr
 
 [[Lio]], de son vrai nom [[Vanda Maria Ribeiro Furtado Tavares de Vasconcelos]], est une chanteuse et actrice belge d'origine portugaise, qui est devenue célèbre dans les années 80 grâce à ses tubes pop entraînants.
 
-Elle a débuté sa carrière en 1979 à seulement 17 ans avec le single emblématique "Le [[Banana split|Banana Split]]", qui s'est vendu à plus de deux millions d'exemplaires.
+Elle a débuté sa carrière en 1979 à seulement 17 ans avec le single emblématique "Le Banana Split", qui s'est vendu à plus de deux millions d'exemplaires.
 
 Un fait étonnant et peu connu concernant [[Lio]] est qu'elle a inspiré le personnage principal de la bande dessinée "Moi, je" du célèbre dessinateur belge [[Philippe Vuillemin]], ce qui est un exemple rare de l'impact culturel d'une chanteuse sur le neuvième art.
 

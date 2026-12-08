@@ -31,7 +31,7 @@ culture_g_justification: "Figure notable de la chanson et du cinéma français d
 
 Quel célèbre chef d'orchestre français, né en 1908, est apparu dans le film "[[Miroir]]" de [[Raymond Rouleau]] en 1947 avec sa troupe des [[Collégiens]] ?
 
-Quel musicien, dont la chanson "(([[Tout va]] très bien Madame la Marquise))" est devenue emblématique, a contribué à la bande originale du film "[[Nous irons à Paris]]" sorti en 1950 ?
+Quel musicien, dont la chanson "((Tout va très bien Madame la Marquise))" est devenue emblématique, a contribué à la bande originale du film "[[Nous irons à Paris]]" sorti en 1950 ?
 
 Quel artiste était non seulement connu pour sa musique, mais a aussi fait une apparition dans le film "((Le Bateau à soupe))" en 1948 réalisé par [[Maurice Gleize]] ?
 

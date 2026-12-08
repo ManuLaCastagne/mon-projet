@@ -36,7 +36,7 @@ En 1978, quelle chanteuse évoque la disparition de [[Brian Jones]], le guitaris
 
 Quelle chanteuse a enregistré avec [[Serge Gainsbourg]] « [[Je t'aime... moi non plus]] », condamnée par le Vatican en 1969 ?
 
-Quelle chanteuse a interprété en 1983 « Baby Alone in [[Babylone]] », sur une mélodie empruntée à [[Johannes Brahms]] ?
+Quelle chanteuse a interprété en 1983 « Baby Alone in Babylone », sur une mélodie empruntée à [[Johannes Brahms]] ?
 
 Quelle chanteuse britannique a sorti en 1973 son premier album solo, « Di doo dah » ?
 
@@ -44,7 +44,7 @@ Quelle chanteuse britannique a sorti en 1973 son premier album solo, « Di doo d
 
 La carrière musicale de [[Jane Birkin]] est intrinsèquement liée à sa collaboration avec [[Serge Gainsbourg]], avec qui elle a enregistré le célèbre titre "Je t'aime... moi non plus" en 1969. 
 
-En tant que chanteuse solo, elle a publié plusieurs albums à succès, dont "Baby Alone in [[Babylone]]" en 1983, qui a renforcé son image d'icône de la chanson française. 
+En tant que chanteuse solo, elle a publié plusieurs albums à succès, dont "Baby Alone in Babylone" en 1983, qui a renforcé son image d'icône de la chanson française. 
 
 Un fait étonnant est que Jane Birkin est entrée au Livre Guinness des records en 1984 pour avoir été la première chanteuse à utiliser le mot "extralucide" dans une chanson populaire, ce qui est rarement mentionné dans les quiz de culture générale. 
 

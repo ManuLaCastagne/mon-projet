@@ -46,7 +46,7 @@ Bien qu'il soit souvent associé à l'[[art baroque]], ses œuvres se distinguen
 
 Fait étonnant, Murillo est l'un des rares artistes de son époque à avoir formé un grand nombre d'élèves et d'assistants, contribuant ainsi de manière significative à l'école sévillane de peinture, et l'année de sa mort en 1682, il était le peintre le plus célèbre d'Espagne. 
 
-Parmi ses œuvres les plus fameuses, on trouve "L'[[Immaculée Conception]]", une peinture datant de 1678 et qui est devenue l'un des symboles artistiques de la ville de [[Séville]].
+Parmi ses œuvres les plus fameuses, on trouve "L'Immaculée Conception", une peinture datant de 1678 et qui est devenue l'un des symboles artistiques de la ville de [[Séville]].
 
 ###### Archives questions
 

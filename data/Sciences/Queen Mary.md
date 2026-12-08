@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quel paquebot transatlantique, en service de 1936 à 1967, est aujourd'hui un hôtel-musée amarré à Long Beach, en Californie ?
 
-Quel paquebot de la Cunard a regagné le [[Ruban bleu]] en août 1938, record qu'il conserva jusqu'en 1952 ?
+Quel paquebot de la Cunard a regagné le Ruban bleu en août 1938, record qu'il conserva jusqu'en 1952 ?
 
 Quel paquebot britannique, construit au chantier John Brown en Écosse, a été lancé en septembre 1934 ?
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel monument du jardin du Luxembourg, orné d'un bassin, a été commandé vers 1630 par la veuve d'[[Henri IV]] à l'ingénieur florentin Tommaso Francini ?
+Quel monument du jardin du Luxembourg, orné d'un bassin, a été commandé vers 1630 par la veuve d'Henri IV à l'ingénieur florentin Tommaso Francini ?
 
 Quel ouvrage parisien abrite le groupe sculpté « Polyphème surprenant Galatée dans les bras d'Acis » d'Auguste Ottin ?
 

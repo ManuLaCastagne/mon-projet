@@ -36,7 +36,7 @@ Quel poète anglais, mort en 1400, repose dans ce qui deviendra le Coin des poè
 
 [[Geoffrey Chaucer]] est né vers 1343 à [[Londres]], une ville qui a grandement influencé son œuvre et sa carrière en tant que poète et fonctionnaire. 
 
-Également connu sous le surnom de "père de la littérature anglaise", Chaucer a écrit "Les Contes de [[Canterbury]]" entre 1387 et 1400, une œuvre majeure qui a contribué à rendre l'anglais vernaculaire respecté au sein des cercles littéraires.
+Également connu sous le surnom de "père de la littérature anglaise", Chaucer a écrit "Les Contes de Canterbury" entre 1387 et 1400, une œuvre majeure qui a contribué à rendre l'anglais vernaculaire respecté au sein des cercles littéraires.
 
 Un fait étonnant est que Chaucer a été le premier poète à être enterré dans le "Coin des poètes" à l'[[abbaye de Westminster]], un lieu qui est devenu par la suite un sanctuaire pour d'autres éminents écrivains britanniques.
 

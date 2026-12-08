@@ -32,7 +32,7 @@ culture_g_justification: "Territoire très identifiable par les casinos, l’hé
 ![[Carte_Macao.png]]
 ###### Questions
 
-Quelle région administrative spéciale de [[Chine]], surnommée le "[[Las Vegas]] de l'Orient", a été le dernier territoire européen en Asie avant son retour à la souveraineté chinoise en 1999 ?
+Quelle région administrative spéciale de [[Chine]], surnommée le "Las Vegas de l'Orient", a été le dernier territoire européen en Asie avant son retour à la souveraineté chinoise en 1999 ?
 
 Quel territoire densément peuplé, reconnu pour sa cuisine mélangeant influences portugaise et chinoise, était administré par le [[Portugal]] pendant plus de 400 ans jusqu'à son transfert à la [[Chine]] en 1999 ?
 

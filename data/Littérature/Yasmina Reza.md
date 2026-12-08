@@ -29,7 +29,7 @@ culture_g_justification: "Autrice de la pièce internationale Art et de plusieur
 
 Quel auteure explore les conséquences de l'acquisition d'un tableau blanc pour une somme exorbitante par un groupe d'amis dans "Art" ? <!-- score: 5 -->
 
-Recevant un Molière en 1987 pour "Conversations après un enterrement", je mets en scène en 2008 ma propre pièce, "Le Dieu du carnage". Prix Renaudot pour "[[Babylone]]", je publie en 2021 le roman "Serge" et reste associée au succès international de la pièce "Art".
+Recevant un Molière en 1987 pour "Conversations après un enterrement", je mets en scène en 2008 ma propre pièce, "Le Dieu du carnage". Prix Renaudot pour "Babylone", je publie en 2021 le roman "Serge" et reste associée au succès international de la pièce "Art".
 
 Quel autrice de la pièce [["Art"]] née en 1959 a remporté le [[prix Molière]] du meilleur auteur en 1995 ? <!-- score: 5 -->
 

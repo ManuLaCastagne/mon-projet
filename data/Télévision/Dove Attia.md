@@ -41,4 +41,4 @@ Avant sa carrière dans le spectacle, il a obtenu un diplôme d'ingénieur de l'
 
 Un fait étonnant est qu'il a également été professeur de mathématiques au prestigieux [[Lycée Louis-le-Grand]] à [[Paris]], où il enseignait avant de se tourner vers l'industrie du divertissement.
 
-Son succès en tant que producteur est indéniable, notamment avec des spectacles comme "Les [[Dix Commandements]]" et "Le Roi Soleil", qui ont connu un immense succès, confirmant sa capacité à transformer ses rêves en réalités scéniques depuis le début des années 2000.
+Son succès en tant que producteur est indéniable, notamment avec des spectacles comme "Les Dix Commandements" et "Le Roi Soleil", qui ont connu un immense succès, confirmant sa capacité à transformer ses rêves en réalités scéniques depuis le début des années 2000.

@@ -39,4 +39,4 @@ On les retrouve également dans les récits médiévaux comme ceux de [[Chrétie
 
 Dans la mythologie nordique, il existe deux types d'elfes : les [[elfes de lumière]] ([[Ljósálfar]]) habitant [[Álfheimr]], et les [[elfes noirs]] ([[Dökkálfar]]) vivant sous terre, dans une dimension sombre et mystérieuse. 
 
-Fait étonnant peu connu : les [[elves de lumière]] ont inspiré [[J.R.R. Tolkien]] pour la création de ses propres elfes dans "Le [[Seigneur des Anneaux]]", publié pour la première fois en 1954, et selon certaines sagas, ils seraient immortels tant qu'ils restent dans leur royaume.
+Fait étonnant peu connu : les [[elves de lumière]] ont inspiré [[J.R.R. Tolkien]] pour la création de ses propres elfes dans "Le Seigneur des Anneaux", publié pour la première fois en 1954, et selon certaines sagas, ils seraient immortels tant qu'ils restent dans leur royaume.
