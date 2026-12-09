@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Simone_Signoret
   - France
@@ -8,26 +8,26 @@ date:
   - 1921/03/25
 debut: 1921
 fin: 1985
-indice_1 : 
+indice_1:
   - La Mort en direct
-indice_2 : 
+indice_2:
   - Les Diaboliques
-indice_3 : 
+indice_3:
   - Oscar de la meilleure actrice
-indice_4 : 
+indice_4:
   - Casque d'or
-indice_5 : 
+indice_5:
   - Montand
-indice_6 : 
+indice_6:
   - La Vie devant soi
-questions:
- - En 1973, dans "Les Granges brûlées",  actrice qui joue avec sa fille C. Allégret.
 culture_g_score: 80
-culture_g_justification: "Figure centrale du cinéma français, première Française oscarisée et épouse d’Yves Montand, elle offre de nombreux repères réutilisables."
+culture_g_justification: Figure centrale du cinéma français, première Française oscarisée et épouse d’Yves Montand, elle offre de nombreux repères réutilisables.
 ---
 ![Image de Simone Signoret](https://upload.wikimedia.org/wikipedia/commons/0/0b/Simone_Signoret.jpg)
 
 ###### Questions
+
+En 1973, dans "[[Les Granges brûlées]]", quelle actrice joue avec sa fille [[Catherine Allégret]] ?
 
 Quelle actrice française a été la première à recevoir l'[[Oscar de la meilleure actrice]] en 1960 pour le film [[Les Chemins de la haute ville]] ?
 

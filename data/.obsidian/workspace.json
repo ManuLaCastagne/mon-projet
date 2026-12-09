@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Gastronomie/Coco de Paimpol.md",
+                "file": "Cinéma/Simone Signoret.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gastronomie/Coco de Paimpol.md",
+                "file": "Cinéma/Simone Signoret.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Coco de Paimpol"
+              "title": "Simone Signoret"
             }
           }
         ],
@@ -364,6 +364,10 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "Cinéma/Philippe Noiret.md",
+    "Cinéma/La Vie et rien d'autre.md",
+    "Gastronomie/Coco de Paimpol.md",
+    "Culture générale/Noiret.md",
     "Cinéma/Tommy Lee Jones.md",
     "Géographie/Côte de Lumière.md",
     "Cinéma/Louis Malle.md",
@@ -395,10 +399,6 @@
     "Listes/Prix Nobel de littérature.md",
     "Sport/Gilles Villeneuve.md",
     "Listes/Circuits automobiles.md",
-    "Listes/Moyens mnémotechniques - Orthographe.md",
-    "Listes/quatre heures.md",
-    "Architecture/Maison carrée.md",
-    "Anatomie/Pisiforme.md",
     "attachments/Pasted image 20261207224905.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
