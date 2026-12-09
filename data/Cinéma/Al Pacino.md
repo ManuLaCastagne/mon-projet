@@ -23,6 +23,7 @@ indice_6:
   - Un après-midi de chien
 culture_g_score: 97
 culture_g_justification: "Acteur universellement célèbre grâce au Parrain, à Scarface, aux Oscars et à une filmographie emblématique."
+revue_claude: 2026-12-09
 ---
 ![Image de Al Pacino](https://upload.wikimedia.org/wikipedia/commons/3/3e/Al_Pacino_2016_%2830401544240%29.jpg)
 
@@ -43,3 +44,5 @@ En 1993, il reçoit l'[[Oscar]] du meilleur acteur pour sa performance dans "[[S
 Un fait étonnant est qu'il a refusé le rôle principal de [[Star Wars]], celui de [[Han Solo]], offrant ainsi une opportunité à [[Harrison Ford]] de se démarquer. 
 
 [[Pacino]] a débuté sa carrière sur scène et a rejoint l'[[Actors Studio]] en 1966, où il a été formé par [[Lee Strasberg]], devenant un maître de la Méthode [[Stanislavski]].
+
+Il naît le 25 avril 1940 dans le quartier d'East Harlem, à [[Manhattan]] (New York), de parents italo-américains. <!-- cm043 enrichissement 2026-12-09 -->
