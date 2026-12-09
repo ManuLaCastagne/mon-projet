@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Simone Signoret.md",
+                "file": "Cinéma/Kramer contre Kramer.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Simone Signoret.md",
+                "file": "Cinéma/Kramer contre Kramer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Simone Signoret"
+              "title": "Kramer contre Kramer"
             }
           }
         ],
@@ -364,6 +364,8 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261209180530.png",
+    "Cinéma/Simone Signoret.md",
     "Cinéma/Philippe Noiret.md",
     "Cinéma/La Vie et rien d'autre.md",
     "Gastronomie/Coco de Paimpol.md",
@@ -397,8 +399,6 @@
     "Listes/Prix Nobel français de littérature.md",
     "Littérature/Jean-Paul Sartre.md",
     "Listes/Prix Nobel de littérature.md",
-    "Sport/Gilles Villeneuve.md",
-    "Listes/Circuits automobiles.md",
     "attachments/Pasted image 20261207224905.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
