@@ -24,17 +24,16 @@ questions:
  - Dans quel drame de William Shakespeare s'achevant sur les mots "nous ne vivrons jamais si longtemps", un vieux souverain provoque-t-il une guerre fratricide ?
 culture_g_score: 84
 culture_g_justification: "Tragédie shakespearienne majeure, fréquemment interrogée par ses personnages, son intrigue, ses thèmes et ses adaptations."
+revue_claude: 2026-12-09
 ---
 
 ![Image de Le Roi Lear](https://upload.wikimedia.org/wikipedia/commons/b/bc/Le_roi_Lear_dans_la_temp%C3%AAte.JPG)
 
 ###### Questions
 
-Quel est le titre de la pièce de [[William Shakespeare]], écrite en 1606, qui explore la tragédie familiale d'un monarque vieillissant partageant son royaume entre ses filles ?
+Dans quelle pièce de [[William Shakespeare]] un vieux roi partage-t-il son royaume entre ses filles ?
 
-Quelle œuvre de [[Shakespeare]], souvent associée à une tempête dévastatrice, a été interprétée pour la première fois au [[Globe Theatre]] de [[Londres]] en 1606 ? <!-- score: 2 -->
-
-Dans quelle pièce de 1606, un roi désillusionné cherche-t-il à évaluer l'affection de ses trois filles, ce qui entraîne sa chute tragique ?
+Quelle tragédie de [[William Shakespeare]] est jouée pour la première fois le 26 décembre 1606 ?
 
 ###### Description
 
@@ -45,3 +44,11 @@ Cette œuvre explore les thèmes de la folie, de l'ingratitude et de la rédempt
 Fait peu connu, il existe une mention dans l'histoire du théâtre que la première représentation de cette pièce sur scène s'est tenue devant le roi [[James I]] lors des festivités de la veille de Noël en 1606, une rareté pour une pièce de Shakespeare.  
 
 Enfin, [[Le Roi Lear]] est renommé pour posséder l'une des scènes finales les plus tragiques et marquantes, souvent critiquée pour sa noirceur extrême et son traitement sans concession des personnages principaux.
+
+###### Archives questions
+
+Quelle œuvre de [[Shakespeare]], souvent associée à une tempête dévastatrice, a été interprétée pour la première fois au [[Globe Theatre]] de [[Londres]] en 1606 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de la pièce de [[William Shakespeare]], écrite en 1606, qui explore la tragédie familiale d'un monarque vieillissant partageant son royaume entre ses filles ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle pièce de 1606, un roi désillusionné cherche-t-il à évaluer l'affection de ses trois filles, ce qui entraîne sa chute tragique ? <!-- cm003 archivée 2026-11-23 -->

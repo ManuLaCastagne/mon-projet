@@ -24,16 +24,17 @@ questions:
  - Quel écrivain américain est l'auteur, en 1937, du roman "Des souris et des hommes"?
 culture_g_score: 97
 culture_g_justification: "Steinbeck est un classique mondial associé à la Grande Dépression, au Prix Nobel, aux travailleurs migrants et à plusieurs romans incontournables."
+revue_claude: 2026-12-09
 ---
 ![Image de John Steinbeck](https://upload.wikimedia.org/wikipedia/commons/d/d7/John_Steinbeck_1939_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel écrivain, connu pour avoir remporté le [[Prix Nobel de littérature]] en 1962, est célèbre pour ses œuvres dépeignant la vie au temps de la [[Grande Dépression]] aux [[États-Unis]] ?
+Quel écrivain américain, dont les romans se déroulent surtout pendant la Grande Dépression, reçoit le [[Prix Nobel de littérature|prix Nobel de littérature]] en 1962 ?
 
-Quelle personnalité a écrit le roman ''[[Grapes of Wrath]]'' en 1939, qui a reçu le [[Prix Pulitzer]] en 1940 et raconte le périple d'une famille de fermiers appauvris quittant l'[[Oklahoma]] pour la [[Sport/Californie]] pendant la [[Grande Dépression]] ?
+Quel écrivain reçoit le prix Pulitzer pour « Les Raisins de la colère », paru en 1939 ?
 
-Quel auteur, connu pour ses récits sur les difficultés des travailleurs migrants en [[Sport/Californie]], a écrit ''[[Of Mice and Men]]'' en 1937, qui explore les thèmes de l'amitié et du rêve américain ?
+Quel écrivain américain publie en 1937 « [[Des souris et des hommes]] » ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Il est surtout célèbre pour ses œuvres telles que "Les Raisins de la colère"
 Un fait étonnant à propos de Steinbeck est qu'il a remporté le [[Prix Nobel de littérature]] en 1962, malgré certaines critiques qui estimaient que son style était trop simple. 
 
 En 1940, il a également reçu le [[Prix Pulitzer]] pour "Les Raisins de la colère", confirmant ainsi son impact durable sur la littérature américaine.
+
+###### Archives questions
+
+Quel écrivain, connu pour avoir remporté le [[Prix Nobel de littérature]] en 1962, est célèbre pour ses œuvres dépeignant la vie au temps de la [[Grande Dépression]] aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité a écrit le roman ''[[Grapes of Wrath]]'' en 1939, qui a reçu le [[Prix Pulitzer]] en 1940 et raconte le périple d'une famille de fermiers appauvris quittant l'[[Oklahoma]] pour la [[Sport/Californie]] pendant la [[Grande Dépression]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, connu pour ses récits sur les difficultés des travailleurs migrants en [[Sport/Californie]], a écrit ''[[Of Mice and Men]]'' en 1937, qui explore les thèmes de l'amitié et du rêve américain ? <!-- cm003 remplacée 2026-11-23 -->

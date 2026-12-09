@@ -22,6 +22,7 @@ indice_6:
   - ministre des Affaires étrangères de Louis XVIII
 culture_g_score: 80
 culture_g_justification: "Grande figure du romantisme français, également écrivain politique et diplomate, offrant de nombreux repères littéraires et historiques."
+revue_claude: 2026-12-09
 ---
 ![Image de Châteaubriand](https://upload.wikimedia.org/wikipedia/commons/5/55/Chateaubriand_by_Aim%C3%A9_Millet.JPG)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Grande figure du romantisme français, également écr
 
 En 1801, à quel écrivain et poète français doit-on le roman "Atala" dont l'héroïne est une jeune Indienne ? <!-- score: 4 -->
 
-Quel écrivain français, né en 1768, est considéré comme le précurseur du romantisme en France, notamment grâce à son ouvrage intitulé "[[Génie du Christianisme]]" ?
+Quel écrivain publie en 1802 le « [[Génie du christianisme]] » ?
 
-Quel auteur fut nommé ministre d'[[Affaires étrangères]] sous le règne de [[Louis XVIII]] et joue un rôle diplomatique clé durant la [[Restauration]] ?
+Quel écrivain est ministre des Affaires étrangères de 1822 à 1824, sous la Restauration ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Une anecdote surprenante sur [[Chateaubriand]] est qu'il détient le record du p
 Son œuvre autobiographique, "[[Mémoires d'outre-tombe]]", publiée à titre posthume en 1849-1850, est souvent considérée comme l'un des chefs-d'œuvre de la littérature française, traversant les époques avec une perspicacité remarquable sur les événements de son siècle. 
 
 Enfin, [[Chateaubriand]] a aussi mené une carrière politique fascinante, ayant servi comme ambassadeur et ministre sous [[Napoléon]], puis sous la [[Restauration]], ce qui témoigne de sa capacité unique à naviguer parmi les régimes changeants de la France du XIXe siècle.
+
+###### Archives questions
+
+Quel écrivain français, né en 1768, est considéré comme le précurseur du romantisme en France, notamment grâce à son ouvrage intitulé "[[Génie du Christianisme]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur fut nommé ministre d'[[Affaires étrangères]] sous le règne de [[Louis XVIII]] et joue un rôle diplomatique clé durant la [[Restauration]] ? <!-- cm003 remplacée 2026-11-23 -->

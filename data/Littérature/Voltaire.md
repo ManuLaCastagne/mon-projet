@@ -20,6 +20,7 @@ indice_6 :
   - Lettres philosophiques
 culture_g_score: 100
 culture_g_justification: "Figure fondamentale des Lumières, associée à Candide, à la philosophie, aux combats politiques et à de nombreuses formules célèbres."
+revue_claude: 2026-12-09
 ---
 ![Image de Voltaire](https://upload.wikimedia.org/wikipedia/commons/6/66/Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_%281694-1778%29_en_1718_-_P208_-_Mus%C3%A9e_Carnavalet_-_2.jpg)
 
@@ -27,11 +28,11 @@ culture_g_justification: "Figure fondamentale des Lumières, associée à Candid
 
 Qui a écrit : "[[Si Dieu n'existait pas, il faudrait l'inventer]]" ?
 
-Quel auteur, né en [[1694]], est souvent associé à l'ouvrage satirique "[[Candide]]", publié en [[1759]] ?
+Quel philosophe né en 1694 publie « [[Candide]] » en 1759 ?
 
-Quel célèbre philosophe, ayant vécu au [[XVIIIe siècle]], a été emprisonné à plusieurs reprises, notamment à la [[Bastille]], pour ses écrits critiques envers la monarchie et l'Église ?
+Quel philosophe des Lumières est envoyé deux fois à la [[Bastille]] dans sa jeunesse ?
 
-Qui a acheté le [[château de Ferney]] en [[1758]], où il a passé les vingt dernières années de sa vie en devenant un promoteur des idées des [[Lumières]] ?
+Quel philosophe des Lumières acquiert le domaine de [[château de Ferney|Ferney]], à la frontière entre le royaume de France et la république de Genève ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Connu pour ses œuvres telles que "[[Candide]]" et "[[Zadig]]", [[Voltaire]] a u
 Un fait étonnant est qu'il a réussi à devenir l'un des hommes les plus riches d'Europe grâce à son implication dans le commerce des billets de loterie, un exploit remarquable pour un écrivain au XVIIIe siècle. 
 
 [[Voltaire]] est mort en 1778, laissant derrière lui un héritage littéraire et philosophique qui continue d'influencer la pensée moderne.
+
+###### Archives questions
+
+Quel auteur, né en [[1694]], est souvent associé à l'ouvrage satirique "[[Candide]]", publié en [[1759]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre philosophe, ayant vécu au [[XVIIIe siècle]], a été emprisonné à plusieurs reprises, notamment à la [[Bastille]], pour ses écrits critiques envers la monarchie et l'Église ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a acheté le [[château de Ferney]] en [[1758]], où il a passé les vingt dernières années de sa vie en devenant un promoteur des idées des [[Lumières]] ? <!-- cm003 remplacée 2026-11-23 -->
