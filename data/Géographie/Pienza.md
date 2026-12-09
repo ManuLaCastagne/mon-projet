@@ -25,16 +25,17 @@ questions:
   - En Toscane, dans quelle cité idéale imaginée par Pie II a-t-on copié le palais de Florence ?
 culture_g_score: 32
 culture_g_justification: "Ville italienne remarquable pour l’urbanisme de la Renaissance, mais rarement interrogée hors de questions spécialisées."
+revue_claude: 2026-12-09
 ---
 ![Image de Pienza](https://upload.wikimedia.org/wikipedia/commons/e/ea/Pienza_italy.jpg)
 
 ###### Questions
 
-Quelle ville a été entièrement rénovée en 1459 sous les ordres du [[Pape Pie II]], constituant un exemple précoce de la planification urbaine de la [[Renaissance]] ? 
+Quelle ville toscane le pape [[Pie II]] fait-il transformer à partir de 1459 en ville modèle de la [[Renaissance]] ?
 
-Quel projet ambitieux a transformé la ville natale de [[Enea Silvio Piccolomini]] en un modèle de cité idéale de la [[Renaissance]] chrétienne au [[XVe siècle]] ?
+Quelle ville de Toscane, anciennement nommée Corsignano, est la ville natale d'[[Enea Silvio Piccolomini]], futur pape [[Pie II]] ?
 
-Dans quelle ville l'architecte [[Bernardo Rossellino]] a-t-il appliqué les principes de la conception urbaine idéale à la demande d'un pape en 1462 ?
+Pour quelle ville le pape [[Pie II]] confie-t-il à l'architecte [[Bernardo Rossellino]] un programme destiné à en faire une ville modèle ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Ce projet ambitieux fut commandé par [[Pape Pie II]], né [[Enea Silvio Piccolo
 Un fait étonnant peu connu est que [[Pienza]] a été l'une des premières villes construites selon un plan architectural unifié, ce qui a conduit à son inscription au patrimoine mondial de l'UNESCO en 1996. 
 
 L'église principale de [[Pienza]], la [[Cathédrale Santa Maria Assunta]], possède une caractéristique inhabituelle : son orientation a été calculée de manière à laisser entrer la lumière naturelle de manière optimale durant le solstice d'été.
+
+###### Archives questions
+
+Quel projet ambitieux a transformé la ville natale de [[Enea Silvio Piccolomini]] en un modèle de cité idéale de la [[Renaissance]] chrétienne au [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville a été entièrement rénovée en 1459 sous les ordres du [[Pape Pie II]], constituant un exemple précoce de la planification urbaine de la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville l'architecte [[Bernardo Rossellino]] a-t-il appliqué les principes de la conception urbaine idéale à la demande d'un pape en 1462 ? <!-- cm003 remplacée 2026-11-23 -->

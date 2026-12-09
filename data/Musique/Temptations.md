@@ -24,12 +24,13 @@ questions:
  - En 1972, quelle formation de soul music formée autour d'Otis Williams connaît le succès avec "Papa was a rolling stone"?
 culture_g_score: 80
 culture_g_justification: "Groupe phare de la Motown et de la soul, associé à des tubes, des membres célèbres et une histoire musicale riche."
+revue_claude: 2026-12-09
 ---
 ![Image de Temptations](https://upload.wikimedia.org/wikipedia/commons/2/2f/The_Temptations_on_the_Ed_Sullivan_Show.JPG)
 
 ###### Questions
 
-Quel groupe légendaire de [[Motown]], formé en 1960, est connu pour ses succès comme "[[My Girl]]" et fait partie des classiques indémodables du [[R&B]] ?
+Quel groupe de [[Motown]] chante « [[My Girl]] » ?
 
 Quel groupe a été le premier de [[Motown]] à remporter un [[Grammy Award]] en 1969 avec leur chanson "Cloud Nine" ?
 
@@ -44,3 +45,7 @@ Leur chanson phare, [[My Girl]], lancée en 1964, continue d'être un classique 
 Fait étonnant : les [[Temptations]] détiennent le record du groupe ayant le plus de changements de membres dans l'histoire de la musique, avec plus de 20 membres différents depuis leur formation. 
 
 En 1989, les [[Temptations]] ont été intronisés au [[Rock and Roll Hall of Fame]], consolidant leur statut légendaire dans l'industrie musicale.
+
+###### Archives questions
+
+Quel groupe légendaire de [[Motown]], formé en 1960, est connu pour ses succès comme "[[My Girl]]" et fait partie des classiques indémodables du [[R&B]] ? <!-- cm003 remplacée 2026-11-23 -->

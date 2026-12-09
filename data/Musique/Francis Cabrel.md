@@ -25,17 +25,17 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Auteur-compositeur français très populaire, régulièrement interrogé par ses albums, ses chansons et ses influences folk."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-09
 ---
 ![Image de Francis Cabrel](https://upload.wikimedia.org/wikipedia/commons/e/ef/Francis_Cabrel_Brussels.jpg)
 
 ###### Questions
 
-Quel chanteur français a sorti en 1994 l'album "[[Samedi soir sur la Terre]]", certifié disque de diamant et vendu à plus de 3 millions d'exemplaires ?
+Quel chanteur français sort en 1994 l'album « [[Samedi soir sur la Terre]] » ?
 
 Quel chanteur a remporté en juin 1974 le concours de chanson de [[Sud Radio]], à Toulouse, avec [[Petite Marie]], titre sorti en disque en 1977 ?
 
-Quel chanteur français s'est inspiré du [[rock folk]] américain, notamment de [[Bob Dylan]], pour créer un style distinctif dès son premier album "[[Les Murs de Poussière]]" en 1977 ?
+Quel chanteur français sort en 1977 son premier album, « [[Les Murs de poussière]] » ?
 
 ###### Description
 
@@ -52,6 +52,10 @@ Un fait étonnant est que [[Francis Cabrel]], qui a appris l'anglais en traduisa
 Quel chanteur français a sorti l'album "[[Samedi soir sur la Terre]]" en 1994, qui est devenu l'un des plus grands succès commerciaux de sa carrière avec plus de 4 millions d'exemplaires vendus ? <!-- cm034 corrigée 2026-11-25 -->
 
 Qui est l'artiste derrière la chanson [[Petite Marie]], premièrement sortie en 1977, qui a contribué à lancer sa carrière grâce à la victoire au concours de [[Sud Radio]] ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel chanteur français s'est inspiré du [[rock folk]] américain, notamment de [[Bob Dylan]], pour créer un style distinctif dès son premier album "[[Les Murs de Poussière]]" en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chanteur français a sorti en 1994 l'album "[[Samedi soir sur la Terre]]", certifié disque de diamant et vendu à plus de 3 millions d'exemplaires ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 
