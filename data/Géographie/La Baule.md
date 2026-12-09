@@ -24,20 +24,19 @@ indice_6:
   - Presqu'île de Guérande
 culture_g_score: 44
 culture_g_justification: "Station balnéaire française connue surtout pour sa plage et son architecture, La Baule offre des possibilités de quiz relativement limitées."
+revue_claude: 2026-12-09
 ---
 ![Image de Baule](https://upload.wikimedia.org/wikipedia/commons/6/6b/Eglise_de_Baule.jpg)
 
 ###### Questions
 
-Quelle grande station balnéaire de la Loire-Atlantique, possède un nom est officiellement lié à celui d'Escoublac ?
+Quelle station balnéaire de [[Loire-Atlantique]] forme une commune avec Escoublac ?
 
-Quelle grande station balnéaire de la Loire-Atlantique est située sur la [[côte d'Amour]] vers la presqu'île de [[Guérande]] ?
+Quelle station balnéaire de [[Loire-Atlantique]], sur la [[côte d'Amour]], se situe entre Le Pouliguen et Pornichet ?
 
-Quelle ville de [[Loire-Atlantique]] abrite une des plus grandes plages d'Europe, s'étendant sur environ 9 kilomètres, et est réputée comme station balnéaire depuis le début du XXe siècle, en particulier après l'ouverture de la ligne de chemin de fer en 1879 ?
+Quelle station balnéaire de [[Loire-Atlantique]] doit son essor à l'arrivée du chemin de fer en 1879 et à sa plage d'environ 9 kilomètres ?
 
-Quel lieu trouvé dans la région des [[Pays de la Loire]] est connu pour son incroyable architecture [[Belle Époque]] et [[Art déco]], avec des villas célèbres telles que la [[Villa Ker Souveraine]], datant de 1913 ?
-
-Quelle destination touristique française a reçu son premier [[Casino]] en 1911, contribuant ainsi à la renommée de la station balnéaire, et est mentionnée dans plusieurs œuvres littéraires de l'écrivain [[Marcel Proust]] ?
+Quelle station balnéaire de [[Loire-Atlantique]] possède de nombreuses villas de la [[Belle Époque]] et de style [[Art déco]] ?
 
 ###### Description
 
@@ -48,3 +47,15 @@ Quelle destination touristique française a reçu son premier [[Casino]] en 1911
 Un fait peu connu est que [[La Baule]] a été le théâtre, en 1337, des prémices de la [[guerre de Cent Ans]] : c'est ici que des tractations stratégiques ont influencé la suite des événements historiques. 
 
 Qualifiée de "petit trésor" de la [[Vallée de la Loire]], elle continue d'attirer les curieux grâce à ses monuments historiques et sa richesse culturelle.
+
+###### Archives questions
+
+Quel lieu trouvé dans la région des [[Pays de la Loire]] est connu pour son incroyable architecture [[Belle Époque]] et [[Art déco]], avec des villas célèbres telles que la [[Villa Ker Souveraine]], datant de 1913 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville de [[Loire-Atlantique]] abrite une des plus grandes plages d'Europe, s'étendant sur environ 9 kilomètres, et est réputée comme station balnéaire depuis le début du XXe siècle, en particulier après l'ouverture de la ligne de chemin de fer en 1879 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle destination touristique française a reçu son premier [[Casino]] en 1911, contribuant ainsi à la renommée de la station balnéaire, et est mentionnée dans plusieurs œuvres littéraires de l'écrivain [[Marcel Proust]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle grande station balnéaire de la Loire-Atlantique, possède un nom est officiellement lié à celui d'Escoublac ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle grande station balnéaire de la Loire-Atlantique est située sur la [[côte d'Amour]] vers la presqu'île de [[Guérande]] ? <!-- cm003 remplacée 2026-11-23 -->

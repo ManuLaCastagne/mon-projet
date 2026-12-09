@@ -26,7 +26,8 @@ culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma, liée à la jeunesse rebelle, à trois films majeurs et à sa mort prématurée."
 revue_claude: 2026-11-23
 ---
-![Image de James Dean](https://upload.wikimedia.org/wikipedia/commons/d/db/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_James_Dean_--_2012_--_4997.jpg)
+![Image de James Dean](https://upload.wikimedia.org/wikipedia/commons/e/e6/James_Dean_in_Rebel_Without_a_Cause.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/db/Los_Angeles_%28California%2C_USA%29%2C_Hollywood_Boulevard%2C_James_Dean_--_2012_--_4997.jpg -->
 
 ###### Questions
 

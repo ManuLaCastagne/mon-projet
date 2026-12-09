@@ -21,7 +21,8 @@ indice_6:
 culture_g_score: 76
 culture_g_justification: "Film Marvel important pour l'introduction de Doctor Strange, les acteurs, les pouvoirs et la continuité de l'univers partagé."
 ---
-![Image de Docteur Strange](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Docteur_strange_%28cropped%29.jpg/1280px-Docteur_strange_%28cropped%29.jpg)
+![Image de Docteur Strange](https://upload.wikimedia.org/wikipedia/commons/0/0e/Dr._Strange_%2830689697642%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Docteur_strange_%28cropped%29.jpg/1280px-Docteur_strange_%28cropped%29.jpg -->
 
 ###### Questions
 

@@ -25,7 +25,8 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Film étroitement associé à Elvis Presley et à un numéro musical mythique, avec des liens vers le rock et la culture populaire."
 ---
-![Image de Le Rock du bagne](https://upload.wikimedia.org/wikipedia/commons/c/cb/Jailhouse_Rock_%281957%29_Trailer.ogv)
+![Image de Le Rock du bagne](https://upload.wikimedia.org/wikipedia/commons/9/9f/Jailhouse_Rock_%281957_poster_-_one-sheet%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/cb/Jailhouse_Rock_%281957%29_Trailer.ogv -->
 
 ###### Questions
 

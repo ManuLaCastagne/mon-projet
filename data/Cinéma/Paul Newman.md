@@ -20,13 +20,11 @@ indice_6 :
   - L'Héritière
 culture_g_score: 85
 culture_g_justification: "Immense acteur américain associé à de nombreux classiques, à l'Oscar, à la philanthropie et au sport automobile, offrant un excellent rendement de mémorisation."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-09
 ---
 ![Image de Paul Newman](https://upload.wikimedia.org/wikipedia/commons/6/67/Paul_Newman_-_1958.jpg)
 
 ###### Questions
-
-Quel acteur américain reversait tous les bénéfices de sa marque de produits alimentaires à des œuvres de charité ?
 
 Quel acteur a remporté l'[[Oscar]] du meilleur acteur pour son rôle dans le film "[[La Couleur de l'argent]]" réalisé par [[Martin Scorsese]] en [[1986]]?
 
@@ -45,3 +43,5 @@ En plus de sa carrière cinématographique et sportive, [[Paul Newman]] a cofond
 ###### Archives questions
 
 Quel acteur a créé sa propre marque de produits alimentaires, [[Newman's Own]], en [[1982]], et a reversé tous les bénéfices à des œuvres de charité? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur américain reversait tous les bénéfices de sa marque de produits alimentaires à des œuvres de charité ? <!-- cm003 archivée 2026-11-23 -->

@@ -26,17 +26,18 @@ questions:
  - Quelle rivière française affluent du Rhin, traverse la ville de Strasbourg ?
 culture_g_score: 40
 culture_g_justification: "Rivière alsacienne d'intérêt régional, susceptible d'apparaître occasionnellement mais avec peu d'angles généralistes."
+revue_claude: 2026-12-09
 ---
 ![Image de Ill](https://upload.wikimedia.org/wikipedia/commons/5/50/Ill_seen_from_the_Illsteg_01.jpg)
 
 ![[Carte_Ill.png]]
 ###### Questions
 
-Dans quel [[état des États-Unis]] a été fondée la ville d'[[Ill, Illinois]] en 1839 ?
+Quelle rivière d'Alsace prend sa source sur les pentes du Glaserberg, près de Winkel, puis contourne [[Ferrette]] ?
 
-Quelle ville surnommée "Petite [[Ill, Illinois]]" est connue pour ses abondants [[musées]] d'[[art]] moderne et de [[science]] ?
+Quelle rivière, principal cours d'eau d'Alsace, prend sa source dans les contreforts du Jura et coule dans le Haut-Rhin et le Bas-Rhin ?
 
-Quel [[Ill, Illinois]] est souvent associé à la musique de [[blues]] et a accueilli le célèbre festival de [[Lollapalooza]] en 1991 ?
+Quel affluent gauche du [[Rhin]], long d'environ 217 km, traverse [[Strasbourg]] ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Avec une longueur de 217 kilomètres, elle prend sa source à Winkel, au pied de
 Un fait étonnant est que, malgré sa taille modeste, elle a subi des crues historiques, notamment celle de 1998 qui a inondé plusieurs quartiers de [[Strasbourg]]. 
 
 De plus, le nom "Ill" est célèbre pour être orthographié avec trois lettres identiques, un cas assez rare en toponymie française.
+
+###### Archives questions
+
+Quelle ville surnommée "Petite [[Ill, Illinois]]" est connue pour ses abondants [[musées]] d'[[art]] moderne et de [[science]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[Ill, Illinois]] est souvent associé à la musique de [[blues]] et a accueilli le célèbre festival de [[Lollapalooza]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel [[état des États-Unis]] a été fondée la ville d'[[Ill, Illinois]] en 1839 ? <!-- cm003 remplacée 2026-11-23 -->

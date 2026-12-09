@@ -25,7 +25,8 @@ questions:
 culture_g_score: 77
 culture_g_justification: "Film français exceptionnellement récompensé aux Oscars, souvent questionné via Hazanavicius, Dujardin, le muet et Hollywood."
 ---
-![Image de The Artist](https://upload.wikimedia.org/wikipedia/commons/a/a6/Artist_busy_in_make_up_for_Dashavatara_folk_theatre.jpg)
+![Image de The Artist](https://upload.wikimedia.org/wikipedia/commons/7/75/BEJO_Berenice-24x30-2007b.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a6/Artist_busy_in_make_up_for_Dashavatara_folk_theatre.jpg -->
 
 ###### Questions
 

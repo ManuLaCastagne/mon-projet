@@ -21,6 +21,8 @@ indice_6 :
 culture_g_score: 100
 culture_g_justification: "Grand thème historique mondial reliant commerce, géographie, empires, religions, échanges culturels et exploration."
 ---
+![Image de Route de la Soie](https://upload.wikimedia.org/wikipedia/commons/6/6f/Caravane_sur_la_Route_de_la_soie_-_Atlas_catalan.jpg)
+
 ![Image de Route de la Soie]()
 
 ###### Questions

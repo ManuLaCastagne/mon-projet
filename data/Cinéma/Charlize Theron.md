@@ -22,7 +22,7 @@ indice_6:
   - égérie de Dior
 culture_g_score: 73
 culture_g_justification: Actrice très connue grâce à Monster, Mad Max et Hollywood, avec plusieurs indices immédiatement rentables en quiz.
-revue_claude: 2026-11-24
+revue_claude: 2026-12-09
 ---
 ![Image de Charlize Theron](https://upload.wikimedia.org/wikipedia/commons/5/5d/Charlize-theron-IMG_6045.jpg)
 
@@ -32,7 +32,6 @@ Quelle actrice sud-africaine a remporté l'[[Oscar de la meilleure actrice]] en 
 
 Quelle égérie de [[Christian Dior]] incarne l'Imperator [[Furiosa]] dans [[Mad Max: Fury Road ]]de [[George Miller]] (2015) ?
 
-Quelle actrice prête sa voix au personnage de Singe dans Kubo et l'Armure magique, film du studio d'animation [[Laika]] (2016) ?
 ###### Description
 
 [[Charlize Theron]] est une actrice et productrice renommée originaire d'[[Afrique du Sud]], devenue célèbre pour son rôle dans le film « [[The Devil's Advocate]] » en 1997, aux côtés de [[Keanu Reeves]] et [[Al Pacino]]. Elle a remporté un Oscar de la meilleure actrice en 2004 pour sa brillante performance dans « [[Monster]] », incarnant la criminelle [[Aileen Wuornos]]. 
@@ -46,3 +45,5 @@ Quel rôle iconique a valu à [[Charlize Theron]] de remporter l'[[Oscar de la m
 Quel film d'animation produit par [[Laika]] en 2016 voit [[Charlize Theron]] prêter sa voix à un personnage nommé [[Monkey]], marquant sa contribution à ce genre cinématographique ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle actrice a joué dans un film réalisé par [[George Miller]] en 2015 en tant que [[Furiosa]], un personnage ayant marqué la saga post-apocalyptique [[Mad Max]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle actrice prête sa voix au personnage de Singe dans Kubo et l'Armure magique, film du studio d'animation [[Laika]] (2016) ? <!-- cm003 archivée 2026-11-23 -->
