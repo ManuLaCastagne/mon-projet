@@ -41,7 +41,7 @@ Quelle femme [[Jacques-Louis David]] peint-il en 1800, allongée sur une méridi
 
 [[Jeanne-Françoise Julie Adélaïde Récamier]], plus connue sous le nom de [[Madame Récamier]], est une célèbre figure de la société parisienne du XIXe siècle, née en 1777 à [[Lyon]]. 
 
-Connue pour sa beauté éblouissante et ses salons littéraires, elle a rassemblé autour d'elle des esprits brillants de l'époque, tels que [[Châteaubriand]] et [[Benjamin Constant]].
+Connue pour sa beauté éblouissante et ses salons littéraires, elle a rassemblé autour d'elle des esprits brillants de l'époque, tels que [[Chateaubriand]] et [[Benjamin Constant]].
 
 Fait peu connu, elle a été l'une des rares femmes à recevoir une proposition de mariage de [[Napoléon Bonaparte]], qu'elle a poliment refusée, un événement qui témoigne de son influence exceptionnelle dans les cercles mondains.
 

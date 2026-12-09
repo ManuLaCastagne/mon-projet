@@ -38,7 +38,7 @@ Dans quel récit de [[Chateaubriand]] l'héroïne s'empoisonne-t-elle pour ne pa
 
 ###### Description
 
-[[Atala]] est un court roman publié en 1801 par [[Châteaubriand]], un écrivain majeur du romantisme français. 
+[[Atala]] est un court roman publié en 1801 par [[Chateaubriand]], un écrivain majeur du romantisme français. 
 
 L'histoire se déroule en Amérique du Nord et met en scène l'amour tragique de [[Atala]], une jeune fille chrétienne, et [[Chactas]], un Amérindien, introduisant ainsi un exotisme captivant dans la littérature française de l'époque. 
 

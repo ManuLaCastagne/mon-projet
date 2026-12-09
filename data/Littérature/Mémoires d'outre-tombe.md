@@ -29,15 +29,15 @@ culture_g_justification: "Grande œuvre autobiographique de Chateaubriand, explo
 
 ###### Questions
 
-Quel ouvrage posthume de [[Châteaubriand]], publié initialement en 1849-1850, offre un témoignage unique sur la période de la [[Révolution française]] et l'[[Empire]] ? <!-- score: 6 -->
+Quel ouvrage posthume de [[Chateaubriand]], publié initialement en 1849-1850, offre un témoignage unique sur la période de la [[Révolution française]] et l'[[Empire]] ? <!-- score: 6 -->
 
-Quel livre, considéré comme un chef-d'œuvre de la littérature française du XIXe siècle, fut rédigé entre 1809 et 1841 par [[Châteaubriand]] et couvre une large part de sa vie, même après sa propre mort ?
+Quel livre, considéré comme un chef-d'œuvre de la littérature française du XIXe siècle, fut rédigé entre 1809 et 1841 par [[Chateaubriand]] et couvre une large part de sa vie, même après sa propre mort ?
 
-Quel ouvrage autobiographique de [[Châteaubriand]] a été structuré comme un récit introspectif et spirituel empreint de réflexions sur l'histoire et la politique de son époque ?
+Quel ouvrage autobiographique de [[Chateaubriand]] a été structuré comme un récit introspectif et spirituel empreint de réflexions sur l'histoire et la politique de son époque ?
 
 ###### Description
 
-[[Mémoires d'outre-tombe]] est une œuvre magistrale de [[Châteaubriand]], publiée à titre posthume en [[1849-1850]], qui offre un regard introspectif et romantique sur sa vie et sur les événements historiques qu'il a traversés.
+[[Mémoires d'outre-tombe]] est une œuvre magistrale de [[Chateaubriand]], publiée à titre posthume en [[1849-1850]], qui offre un regard introspectif et romantique sur sa vie et sur les événements historiques qu'il a traversés.
 
 L'auteur, considéré comme l'un des précurseurs du romantisme en France, a commencé à rédiger ces mémoires dès 1809, soit quarante ans avant leur publication, démontrant ainsi une patience et une dévotion remarquables à son projet littéraire.
 
