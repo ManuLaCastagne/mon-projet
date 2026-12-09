@@ -32,7 +32,7 @@ Dans quel film de 1979 [[Dustin Hoffman]] et [[Meryl Streep]] jouent-ils un coup
 
 Quel long-métrage a permis à [[Meryl Streep]] de remporter son premier [[Oscar de la meilleure actrice dans un second rôle]] ?
 
-Quel long métrage de Robert Benton met en scène un publicitaire quitté par sa femme qui se retrouve seul pour élever son fils ?
+Quel long métrage de Robert Benton *met* en scène un publicitaire quitté par sa femme qui se retrouve seul pour élever son fils ?
 
 ###### Description
 

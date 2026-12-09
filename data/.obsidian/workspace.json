@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Kramer contre Kramer.md",
+                "file": "Cinéma/Le Cercle des poètes disparus.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Kramer contre Kramer.md",
+                "file": "Cinéma/Le Cercle des poètes disparus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kramer contre Kramer"
+              "title": "Le Cercle des poètes disparus"
             }
           }
         ],
@@ -364,6 +364,10 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261209181311.png",
+    "Cinéma/Ethan Hawke.md",
+    "attachments/Pasted image 20261209181146.png",
+    "Cinéma/Kramer contre Kramer.md",
     "attachments/Pasted image 20261209180530.png",
     "Cinéma/Simone Signoret.md",
     "Cinéma/Philippe Noiret.md",
@@ -395,11 +399,7 @@
     "Cinéma/Billy Elliot.md",
     "attachments/Pasted image 20261208133722.png",
     "Cinéma/Very Bad Trip.md",
-    "attachments/Pasted image 20261208133506.png",
     "Listes/Prix Nobel français de littérature.md",
-    "Littérature/Jean-Paul Sartre.md",
-    "Listes/Prix Nobel de littérature.md",
-    "attachments/Pasted image 20261207224905.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
