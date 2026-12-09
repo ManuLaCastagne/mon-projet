@@ -25,7 +25,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Succès important associé à DiCaprio, Iñárritu, aux Oscars, à Hugh Glass et au thème de la survie."
 ---
-![Image de The Revenant](https://upload.wikimedia.org/wikipedia/commons/8/87/For%C3%AAt_de_Cr%C3%A9cy_%28Somme%29_Le_Revenant_%282%29.JPG)
+![[Pasted image 20261209182542.png]]
 
 ###### Questions
 
@@ -37,4 +37,10 @@ Quel film, inspiré de l'histoire vraie du trappeur [[Hugh Glass]], met en scèn
 
 ###### Description
 
-[[The Revenant]] est un film épique réalisé par [[Alejandro González Iñárritu]], sorti en 2015, qui explore le thème de la survie et de la vengeance dans les paysages glacés du XIXe siècle en Amérique du Nord. Le rôle principal de [[Hugh Glass]], un trappeur laissé pour mort par ses compagnons après une attaque d'ours, est interprété par [[Leonardo DiCaprio]], une performance qui lui a valu son premier [[Oscar du Meilleur Acteur]] en 2016. Le film, également récompensé par l'[[Oscar du Meilleur Réalisateur]] pour Iñárritu, se distingue par sa cinématographie spectaculaire, grâce au travail du directeur de la photographie [[Emmanuel Lubezki]]. Inspiré par le roman éponyme de [[Michael Punke]], The Revenant souligne la détermination implacable de Glass à survivre dans une nature hostile et à retrouver [[John Fitzgerald]], joué par [[Tom Hardy]], pour obtenir justice.
+[[The Revenant]] est un film épique réalisé par [[Alejandro González Iñárritu]], sorti en 2015, qui explore le thème de la survie et de la vengeance dans les paysages glacés du XIXe siècle en Amérique du Nord. 
+
+Le rôle principal de [[Hugh Glass]], un trappeur laissé pour mort par ses compagnons après une attaque d'ours, est interprété par [[Leonardo DiCaprio]], une performance qui lui a valu son premier [[Oscar du Meilleur Acteur]] en 2016. 
+
+Le film, également récompensé par l'[[Oscar du Meilleur Réalisateur]] pour Iñárritu, se distingue par sa cinématographie spectaculaire, grâce au travail du directeur de la photographie [[Emmanuel Lubezki]]. 
+
+Inspiré par le roman éponyme de [[Michael Punke]], The Revenant souligne la détermination implacable de Glass à survivre dans une nature hostile et à retrouver [[John Fitzgerald]], joué par [[Tom Hardy]], pour obtenir justice.
