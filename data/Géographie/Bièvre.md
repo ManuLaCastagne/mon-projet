@@ -34,9 +34,9 @@ revue_claude: 2026-12-09
 ![[Carte_Bièvre.png]]
 ###### Questions
 
-Quelle rivière, ancienne deuxième rivière de [[Paris]], y est entièrement recouverte depuis 1912 ?
+Quelle rivière, ancienne deuxième rivière de Paris, y est entièrement recouverte depuis 1912 ?
 
-Quelle rivière, qui prend sa source à Guyancourt, traversait autrefois les 13e et 5e arrondissements de [[Paris]] avant de se jeter dans la [[Seine]] ?
+Quelle rivière, qui prend sa source à Guyancourt, traversait autrefois les 13e et 5e arrondissements de Paris avant de se jeter dans la [[Seine]] ?
 
 ###### Description
 
@@ -55,3 +55,7 @@ Quel affluent de la [[Seine]], connu pour ses tanneries célébrées au [[Moyen 
 Quelle rivière de [[Paris]] a donné son nom à un arrondissement avant d'être majoritairement recouverte dans les années 1950 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle rivière parisienne, disparue de la surface au XXe siècle, a été intégrée dans les rénovations urbaines sous [[Haussmann]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle rivière, ancienne deuxième rivière de [[Paris]], y est entièrement recouverte depuis 1912 ? <!-- cm043 corrigée 2026-12-09 -->
+
+Quelle rivière, qui prend sa source à Guyancourt, traversait autrefois les 13e et 5e arrondissements de [[Paris]] avant de se jeter dans la [[Seine]] ? <!-- cm043 corrigée 2026-12-09 -->

@@ -28,7 +28,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quelle comédie musicale composée par [[Andrew Lloyd Webber]], créée en 1981 à [[Londres]], est tirée de poèmes de [[T. S. Eliot]] ?
+Quelle comédie musicale composée par [[Andrew Lloyd Webber]], créée en 1981 à Londres, est tirée de poèmes de [[T. S. Eliot]] ?
 
 ###### Description
 
@@ -45,3 +45,5 @@ En 1998, une production vidéo de la comédie musicale a été réalisée pour c
 Quel album du groupe [[The Cure]], sorti en 1983, est notamment connu pour son single intitulé « [[The Lovecats]] » ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->
 
 Dans quelle comédie musicale, produite par [[Andrew Lloyd Webber]] et créée en 1981 à [[Londres]], les personnages principaux sont des chats de gouttière ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle comédie musicale composée par [[Andrew Lloyd Webber]], créée en 1981 à [[Londres]], est tirée de poèmes de [[T. S. Eliot]] ? <!-- cm043 corrigée 2026-12-09 -->

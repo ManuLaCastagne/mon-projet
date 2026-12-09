@@ -26,7 +26,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel genre musical né en [[Jamaïque]] à la fin des années 1950 précède le [[rocksteady]] et le [[reggae]] ?
+Quel genre musical né en Jamaïque à la fin des années 1950 précède le [[rocksteady]] et le [[reggae]] ?
 
 Quel genre musical connaît un renouveau en Angleterre à la fin des années 1970 avec le mouvement [[2-tone]] ?
 
@@ -49,3 +49,5 @@ Quel est le nom du genre musical qui combine des influences du [[jazz]], du [[rh
 Quel genre musical, originaire de [[Jamaïque]] à la fin des années 1950, est repris par un [[meme]] célèbre ? <!-- cm003 archivée 2026-11-23 -->
 
 Comment s'appelle le style de musique qui a connu une renaissance et une popularisation durant le mouvement [[2-tone]] en [[Angleterre]] dans les années 1970 et 1980? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel genre musical né en [[Jamaïque]] à la fin des années 1950 précède le [[rocksteady]] et le [[reggae]] ? <!-- cm043 corrigée 2026-12-09 -->

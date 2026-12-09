@@ -31,7 +31,7 @@ revue_claude: 2026-12-09
 
 Quel groupe de hard britannique dont le chanteur est [[Bruce Dickinson]] porte un nom faisant référence à un instrument de torture médiéval ?
 
-Quel groupe britannique de [[heavy metal]], formé à [[Londres]] en 1975, a pour mascotte un mort-vivant nommé [[Eddie]] ?
+Quel groupe britannique de [[heavy metal]], formé à Londres en 1975, a pour mascotte un mort-vivant nommé [[Eddie]] ?
 
 Quel groupe est fondé par le bassiste [[Steve Harris]] en décembre 1975 ?
 
@@ -50,3 +50,5 @@ Un fait étonnant sur le groupe est qu'en 2008, [[Iron Maiden]] a effectué une 
 Quel groupe britannique de [[heavy metal]], formé à [[Londres]] en 1975, est connu pour sa mascotte emblématique [[Eddie]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel groupe a été formé par le bassiste [[Steve Harris]] en décembre 1975 et est considéré comme un pionnier de la [[New Wave of British Heavy Metal]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe britannique de [[heavy metal]], formé à [[Londres]] en 1975, a pour mascotte un mort-vivant nommé [[Eddie]] ? <!-- cm043 corrigée 2026-12-09 -->

@@ -29,7 +29,7 @@ revue_claude: 2026-12-09
 ![[Carte_Golfe de Trieste.png]]
 ###### Questions
 
-Quel petit golfe peu profond, à l'extrémité nord de la mer Adriatique, est bordé par l'[[Italie]], la [[Slovénie]] et quelques kilomètres de côtes croates ?
+Quel petit golfe peu profond, à l'extrémité nord de la mer Adriatique, est bordé par l'Italie, la Slovénie et quelques kilomètres de côtes croates ?
 
 ###### Description
 
@@ -48,3 +48,5 @@ Quel est le [[bras de mer]] situé à la frontière entre l'[[Italie]] et la [[S
 En 2020, quel [[golfe]] a été identifié par [[l'UNESCO]] pour sa diversité de [[patrimoine architectural]] et [[culturel]], notamment dans sa ville portuaire éponyme ? <!-- cm003 archivée 2026-11-23 -->
 
 Quel est le nom du [[golfe]] qui renferme la [[Réserve Naturelle de la Val Rosandra]], classée site d'importance communautaire par l'[[Union Européenne]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel petit golfe peu profond, à l'extrémité nord de la mer Adriatique, est bordé par l'[[Italie]], la [[Slovénie]] et quelques kilomètres de côtes croates ? <!-- cm043 corrigée 2026-12-09 -->

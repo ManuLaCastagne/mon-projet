@@ -30,7 +30,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel label est fondé en Jamaïque en 1959 par [[Chris Blackwell]], avant de transférer son siège à [[Londres]] en 1962 ?
+Quel label est fondé en Jamaïque en 1959 par [[Chris Blackwell]], avant de transférer son siège à Londres en 1962 ?
 
 Quel label a été acquis par [[Universal Music Group]] en 1998, renforçant sa position en tant que leader dans l'industrie musicale internationale ?
 
@@ -49,3 +49,5 @@ Fait étonnant : en 1977, lorsque [[Bob Marley]] survécut à une tentative d'as
 ###### Archives questions
 
 Quel label a été fondé par [[Chris Blackwell]] en 1959 à [[Jamaïque]] avant de s'installer à [[Londres]], devenant célèbre pour avoir signé des artistes comme [[Bob Marley]] et [[U2]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel label est fondé en Jamaïque en 1959 par [[Chris Blackwell]], avant de transférer son siège à [[Londres]] en 1962 ? <!-- cm043 corrigée 2026-12-09 -->

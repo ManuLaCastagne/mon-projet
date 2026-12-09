@@ -32,7 +32,7 @@ revue_claude: 2026-12-09
 
 Quelle chanson de [[Bob Marley]] évoque une cour du ghetto de Trenchtown, où il a grandi ?
 
-Quelle chanson de [[Bob Marley]] est connue surtout par sa version enregistrée en public au [[Lyceum Theatre]] de [[Londres]] en 1975 ?
+Quelle chanson de [[Bob Marley]] est connue surtout par sa version enregistrée en public au [[Lyceum Theatre]] de Londres en 1975 ?
 
 Quel morceau se trouve sur l'album [[Natty Dread]], considéré comme une des œuvres majeures du groupe [[Bob Marley]] & [[The Wailers]] sorti en 1974 ?
 
@@ -51,3 +51,5 @@ La version en public de cette chanson, enregistrée en 1975 lors du concert au [
 Quelle chanson légendaire de [[Bob Marley]] & [[The Wailers]], sortie en 1974, évoque les souvenirs d'enfance et l'espoir dans les moments difficiles ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel titre, immortalisé lors d'un enregistrement live au [[Lyceum Theatre]] de [[Londres]] en 1975, est devenu un hymne pour de nombreuses générations à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson de [[Bob Marley]] est connue surtout par sa version enregistrée en public au [[Lyceum Theatre]] de [[Londres]] en 1975 ? <!-- cm043 corrigée 2026-12-09 -->
