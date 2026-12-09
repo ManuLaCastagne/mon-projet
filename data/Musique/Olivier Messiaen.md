@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Olivier Messaien
 tags: 
   - Musique
   - Paris
@@ -21,7 +23,7 @@ indice_6 :
 revue_claude: 2026-12-09
 ---
 
-![Image de Olivier Messaien]()
+![Image de Olivier Messiaen]()
 
 ###### Questions
 
@@ -31,7 +33,7 @@ Quel compositeur devient à 22 ans organiste de l'église de la Trinité à Pari
 
 ###### Description
 
-[[Olivier Messiaen]] est un compositeur, organiste et pédagogue français, né le 10 décembre 1908 à [[Avignon]] et mort le 27 avril 1992 à [[Clichy]].
+Olivier Messiaen est un compositeur, organiste et pédagogue français, né le 10 décembre 1908 à [[Avignon]] et mort le 27 avril 1992 à [[Clichy]].
 
 Il étudie au [[Conservatoire de Paris]], où il devient ensuite professeur d’harmonie, d’analyse musicale et de composition.
 
@@ -46,3 +48,7 @@ Quel professeur du [[Conservatoire de Paris]], actif à partir de [[1941]], est 
 Quel compositeur français, né le [[10 décembre 1908]], a influencé la musique moderne par sa synesthésie musicale et son amour des [[chants d’oiseaux]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Qui est devenu organiste titulaire de l’église de la [[Sainte-Trinité (Paris)]] en [[1931]] et a marqué sa carrière par une profonde spiritualité catholique ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+[[Olivier Messiaen]] est un compositeur, organiste et pédagogue français, né le 10 décembre 1908 à [[Avignon]] et mort le 27 avril 1992 à [[Clichy]]. <!-- cm043 corrigée 2026-12-09 -->
