@@ -29,7 +29,7 @@ culture_g_justification: "Acteur-réalisateur très connu, exploitable via Good 
 
 ###### Questions
 
-Quel acteur a tenté d'apaiser le scandale des [[emails secrets de la CIA]] en 2012 en réalisant le film [[Argo]] ?
+Quel acteur a tenté d'apaiser le scandale des [[emails secrets de la CIA]] en 2012 en réalisant le film [[Argo (film)|Argo]] ?
 
 Qui a remporté l'Oscar du meilleur scénario original en 1998 pour le film [[Good Will Hunting]] co-écrit avec [[Matt Damon]] ?
 
@@ -37,4 +37,4 @@ Quel célèbre acteur a été choisi pour incarner [[Batman]] dans le film [[Bat
 
 ###### Description
 
-[[Ben Affleck]] est un acteur, réalisateur et scénariste américain né en 1972 qui a acquis une notoriété mondiale avec son rôle dans le film [[Good Will Hunting]], sorti en 1997, qu'il a coécrit avec son ami d'enfance [[Matt Damon]]. Ce film leur a valu l'[[Oscar du meilleur scénario original]] la même année. Il a aussi été acclamé pour sa performance dans [[Argo]], un film qu'il a réalisé et qui a remporté l'[[Oscar du meilleur film]] en 2013. Ces dernières années, [[Affleck]] s'est distingué en incarnant [[Batman]] dans des films du [[DC Extended Universe]], débutant avec [[Batman v Superman: L'Aube de la justice]] en 2016.
+[[Ben Affleck]] est un acteur, réalisateur et scénariste américain né en 1972 qui a acquis une notoriété mondiale avec son rôle dans le film [[Good Will Hunting]], sorti en 1997, qu'il a coécrit avec son ami d'enfance [[Matt Damon]]. Ce film leur a valu l'[[Oscar du meilleur scénario original]] la même année. Il a aussi été acclamé pour sa performance dans [[Argo (film)|Argo]], un film qu'il a réalisé et qui a remporté l'[[Oscar du meilleur film]] en 2013. Ces dernières années, [[Affleck]] s'est distingué en incarnant [[Batman]] dans des films du [[DC Extended Universe]], débutant avec [[Batman v Superman: L'Aube de la justice]] en 2016.
