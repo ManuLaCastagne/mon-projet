@@ -154,7 +154,8 @@ Principe : **un lien relie deux concepts ; une dimension (où, quand) se range d
 ou réécrite, toute phrase ajoutée à une description relie ses concepts clés par `[[…]]` : personnes, œuvres, lieux précis,
 institutions, événements, et les concepts des listes du dossier `Listes` (« première femme », « Palme d'or ») même sans
 fiche. Ne jamais lier une dimension : siècles, décennies, années, pays, continents, grandes périodes, ni une ville ou une
-région citée par 30 fiches ou plus (Londres, Rome, Bordeaux…), sauf `dimension: non` dans la fiche du lieu, décidé par le
+région citée par 50 fiches ou plus (Londres, Rome…), seuil relevé de 30 à 50 par le PO le 10/12/2026 (Côte d'Azur et
+lieux cités par 25 à 49 fiches = concepts), sauf `dimension: non` dans la fiche du lieu, décidé par le
 PO. Une ville moins citée (lieu de naissance « un peu exotique ») est liée même sans fiche : elle apparaît dans l'app
 comme fiche à créer, et le PO décide. Jamais de lien vers la fiche elle-même, jamais dans une question un lien qui donne
 la réponse. `liens.py appliquer` pose les cas sûrs ; la session ajoute à la main ceux qui demandent du jugement
