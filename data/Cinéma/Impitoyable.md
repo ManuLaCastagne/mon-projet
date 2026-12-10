@@ -36,6 +36,6 @@ Quel film de 1992, dédié à [[Sergio Leone]] et [[Don Siegel]], raconte commen
 
 ###### Description
 
-Impitoyable (« Unforgiven », « Impardonnable » au Québec) est un western américain produit et réalisé par [[Clint Eastwood]], sorti en 1992. Eastwood y joue William Munny, ancien tueur retiré à la réputation sinistre qui se lance dans la chasse d'un criminel ; [[Gene Hackman]], [[Morgan Freeman]] et Richard Harris lui donnent la réplique. L'histoire se déroule en 1880 à Big Whiskey, petite ville du Wyoming.
+Impitoyable (« Unforgiven », « Impardonnable » au Québec) est un western américain produit et réalisé par [[Clint Eastwood]], sorti en 1992. Eastwood y joue William Munny, ancien tueur retiré à la réputation sinistre qui se lance dans la chasse d'un criminel ; [[Gene Hackman]], [[Morgan Freeman]] et Richard Harris lui donnent la réplique. L'histoire se déroule en 1880 à Big Whiskey, petite ville du [[Wyoming]].
 
 Le film remporte quatre Oscars : meilleur film et meilleur réalisateur pour Eastwood, meilleur acteur dans un second rôle pour Hackman et meilleur montage pour Joel Cox. C'est le troisième western à recevoir l'Oscar du meilleur film, après « La Ruée vers l'Ouest » (1931) et « [[Danse avec les loups]] » (1990). Eastwood le dédie à [[Sergio Leone]] et à [[Don Siegel]].

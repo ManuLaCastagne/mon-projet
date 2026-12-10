@@ -30,7 +30,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel écrivain russe d'origine ukrainienne, mort à Moscou en 1852, est l'auteur du roman « [[Les Âmes mortes]] » ?
+Quel écrivain russe d'origine ukrainienne, mort à [[Moscou]] en 1852, est l'auteur du roman « [[Les Âmes mortes]] » ?
 
 De quel écrivain [[Fiodor Dostoïevski]] aurait-il dit : « Nous sommes tous sortis du Manteau » ?
 
@@ -44,7 +44,7 @@ Connu principalement pour son œuvre satirique, Gogol a marqué la littérature 
 
 Un fait étonnant et peu connu est que Gogol avait une telle peur d'être enterré vivant qu'il laissait des instructions explicites sur son enterrement dans ses notes personnelles, une peur qui s'est accentuée après une étrange maladie ayant provoqué des périodes de catalepsie.
 
-Décédé le 4 mars 1852, [[Nicolas Gogol]] repose à Moscou au cimetière de Novodievitchi, un lieu choisi par de nombreuses figures emblématiques de l'histoire russe pour leur dernier repos.
+Décédé le 4 mars 1852, [[Nicolas Gogol]] repose à [[Moscou]] au cimetière de Novodievitchi, un lieu choisi par de nombreuses figures emblématiques de l'histoire russe pour leur dernier repos.
 
 ###### Archives questions
 

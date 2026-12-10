@@ -26,7 +26,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel petit-fils de [[Louis XIV]] monta sur le trône à Madrid en 1700, par le testament de Charles II ?
+Quel petit-fils de [[Louis XIV]] monta sur le trône à [[Madrid]] en 1700, par le testament de Charles II ?
 
 Quel monarque espagnol, premier de la [[Maison de Bourbon]] à régner en [[Espagne]], abdique temporairement en [[1724]] en faveur de son fils [[Louis Ier]] avant de reprendre le trône la même année après la mort de ce dernier ?
 

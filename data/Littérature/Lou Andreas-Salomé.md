@@ -37,7 +37,7 @@ Qui est l'auteur du livre "[[Ma Vie]]" publié en 1973, qui retrace son parcours
 
 ###### Description
 
-[[Lou Andreas-Salomé]] était une femme de lettres russe d'origine allemande, née en 1861 à Saint-Pétersbourg, et reconnue pour ses contributions philosophiques et littéraires ainsi que pour ses relations avec d'éminents penseurs de son temps. 
+[[Lou Andreas-Salomé]] était une femme de lettres russe d'origine allemande, née en 1861 à [[Saint-Pétersbourg]], et reconnue pour ses contributions philosophiques et littéraires ainsi que pour ses relations avec d'éminents penseurs de son temps. 
 
 Elle a entretenu des liens étroits avec des figures intellectuelles comme [[Friedrich Nietzsche]], [[Sigmund Freud]], et le poète [[Rainer Maria Rilke]], devenant ainsi une figure centrale des cercles intellectuels de l'époque. 
 

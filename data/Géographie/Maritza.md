@@ -34,7 +34,7 @@ Quelle rivière forme la frontière naturelle entre la [[Bulgarie]] et la [[Grè
 
 Quel cours d'eau prend sa source dans le [[Massif des Rhodopes]] en [[Bulgarie]] et a pour affluents principaux l'[[Arda]] et la [[Tundzha]] ?
 
-Quel fleuve d'environ 480 kilomètres traverse les Balkans et est également connu sous le nom de [[Evros]] en [[Grèce]] ?
+Quel fleuve d'environ 480 kilomètres traverse les [[Balkans]] et est également connu sous le nom de [[Evros]] en [[Grèce]] ?
 
 ###### Description
 

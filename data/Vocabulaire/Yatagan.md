@@ -34,4 +34,4 @@ Principalement utilisé entre le XVIe et le XIXe siècle, il est souvent associ�
 
 Le design distinctif du *yatagan* est devenu un symbole de l’artisanat des armuriers turcs, particulièrement ceux de la ville de [[Bursa]] et de [[Istanbul]]. 
 
-De nos jours, le *yatagan* est non seulement un objet d'intérêt pour les collectionneurs d'armes anciennes, mais il trouve aussi sa place dans l'art et la littérature, illustrant souvent les récits sur l’histoire et la culture des Balkans et de l'[[Anatolie]].
+De nos jours, le *yatagan* est non seulement un objet d'intérêt pour les collectionneurs d'armes anciennes, mais il trouve aussi sa place dans l'art et la littérature, illustrant souvent les récits sur l’histoire et la culture des [[Balkans]] et de l'[[Anatolie]].

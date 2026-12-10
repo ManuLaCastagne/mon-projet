@@ -26,7 +26,7 @@ culture_g_justification: Film très célèbre associé à Robin Williams, à Pet
 ![[Pasted image 20261209181311.png]]
 ###### Questions
 
-En 1990, dans quel film un professeur de lettres anglaises, joué par Robin Williams, encourage-t-il ses étudiants à toujours refuser l'ordre établi ?
+En 1990, dans quel film un professeur de lettres anglaises, joué par [[Robin Williams]], encourage-t-il ses étudiants à toujours refuser l'ordre établi ?
 
 Quel film de 1989 mettant en vedette [[Robin Williams]] explore le thème de la pression académique dans un prestigieux internat de la [[Nouvelle-Angleterre]] ?
 

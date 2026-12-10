@@ -29,7 +29,7 @@ revue_claude: 2026-12-10
 
 Quel film de [[David O. Russell]], sorti en 2015, raconte l'histoire de l'inventrice du balai-serpillière auto-essorant Miracle Mop ?
 
-Pour quel film [[Jennifer Lawrence]] remporte-t-elle en 2016 le Golden Globe de la meilleure actrice dans un film musical ou une comédie ?
+Pour quel film [[Jennifer Lawrence]] remporte-t-elle en 2016 le [[Golden Globe]] de la meilleure actrice dans un film musical ou une comédie ?
 
 Dans quel film [[Bradley Cooper]] joue-t-il Neil Walker, dirigeant de la chaîne de télé-achat QVC, face à [[Jennifer Lawrence]] ?
 
@@ -37,4 +37,4 @@ Dans quel film [[Bradley Cooper]] joue-t-il Neil Walker, dirigeant de la chaîne
 
 Joy est un film américain réalisé par [[David O. Russell]] et sorti en 2015, écrit par Russell et Annie Mumolo. Il raconte l'histoire de [[Joy Mangano]], mère célibataire de deux enfants, inventrice du balai-serpillière auto-essorant Miracle Mop dans les années 1990, qui finit par présenter elle-même son produit à la télévision, sur la chaîne de télé-achat QVC.
 
-[[Jennifer Lawrence]] y tient le rôle principal, aux côtés de [[Bradley Cooper]] et de [[Robert De Niro]]. Le rôle lui vaut le Golden Globe 2016 de la meilleure actrice dans un film musical ou une comédie et une nomination à l'Oscar de la meilleure actrice.
+[[Jennifer Lawrence]] y tient le rôle principal, aux côtés de [[Bradley Cooper]] et de [[Robert De Niro]]. Le rôle lui vaut le [[Golden Globe]] 2016 de la meilleure actrice dans un film musical ou une comédie et une nomination à l'Oscar de la meilleure actrice.

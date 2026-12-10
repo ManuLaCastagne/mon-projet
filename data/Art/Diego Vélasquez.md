@@ -29,11 +29,11 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel peintre, installé à Madrid à 24 ans, est nommé peintre du roi Philippe IV d'Espagne ?
+Quel peintre, installé à [[Madrid]] à 24 ans, est nommé peintre du roi Philippe IV d'Espagne ?
 
 Quel peintre sévillan, né en 1599, est l'auteur des « [[Les Ménines|Ménines]] » et des « Fileuses » ?
 
-Quel peintre espagnol, mort à Madrid en 1660, est l'auteur de « [[Vénus à son miroir]] » ?
+Quel peintre espagnol, mort à [[Madrid]] en 1660, est l'auteur de « [[Vénus à son miroir]] » ?
 
 ###### Description
 

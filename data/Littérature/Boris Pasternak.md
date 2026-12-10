@@ -32,7 +32,7 @@ revue_claude: 2026-12-09
 
 Quel écrivain russe, lauréat du [[prix Nobel de littérature]] en 1958, est contraint de le décliner ?
 
-Quel poète russe né en 1890 se rapproche du groupe futuriste de Moscou en 1914 ?
+Quel poète russe né en 1890 se rapproche du groupe futuriste de [[Moscou]] en 1914 ?
 
 Quel écrivain voit son roman « Le Docteur Jivago » publié en Italie en novembre 1957 par Feltrinelli ?
 

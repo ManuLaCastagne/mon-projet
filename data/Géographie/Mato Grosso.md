@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 
 Quel État brésilien a pour capitale [[Cuiabá]] ?
 
-Quel État brésilien, dont le nom signifie « forêt épaisse », s'étend du [[Pantanal]] au sud de l'Amazonie ?
+Quel État brésilien, dont le nom signifie « forêt épaisse », s'étend du [[Pantanal]] au sud de l'[[Amazonie]] ?
 
 ###### Description
 

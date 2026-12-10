@@ -28,7 +28,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel philosophe né à Genève en 1712 voit son corps transféré au [[Panthéon de Paris|Panthéon]] en 1794 ?
+Quel philosophe né à [[Genève]] en 1712 voit son corps transféré au [[Panthéon de Paris|Panthéon]] en 1794 ?
 
 Quel philosophe écrit « Émile ou De l'éducation » et « Les Rêveries du promeneur solitaire » ?
 

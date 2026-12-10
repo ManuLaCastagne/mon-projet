@@ -35,7 +35,7 @@ Frère de l'influenceuse [[Kenza Sadoun El Glaoui]], il a su se démarquer en co
 
 Fait intéressant, Diego partage une passion pour la plongée en apnée et détient le record personnel du plus long séjour sous l'eau sans assistance pendant plus de trois minutes, un exploit rarement mis en avant dans ses apparitions publiques. 
 
-Depuis 2019, Diego est également connu pour sa relation passée avec l'animatrice de télévision française [[Iris Mittenaere]], Miss Univers 2016, avec qui il forme un couple très médiatisé. Depuis août 2024, il s'épanouit en effet dans les bras de Maxime Teissier, une étudiante vétérinaire à Madrid et jeune mannequin.
+Depuis 2019, Diego est également connu pour sa relation passée avec l'animatrice de télévision française [[Iris Mittenaere]], Miss Univers 2016, avec qui il forme un couple très médiatisé. Depuis août 2024, il s'épanouit en effet dans les bras de Maxime Teissier, une étudiante vétérinaire à [[Madrid]] et jeune mannequin.
 
 ###### Archives questions
 

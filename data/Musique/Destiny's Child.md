@@ -34,7 +34,7 @@ Quel groupe a remporté deux [[Grammy Awards]] en 2001 pour la chanson "Say My N
 Quel groupe s'est formé à [[Houston]], [[Texas]] en 1990 et a popularisé le genre [[R&B]] à la fin des années 1990 et au début des années 2000 ?
 ###### Description
 
-[[Destiny's Child]] est un groupe féminin de R&B formé en 1990 à [[Houston]], Texas, qui a connu une ascension fulgurante dans les années 1990 et 2000. 
+[[Destiny's Child]] est un groupe féminin de R&B formé en 1990 à [[Houston]], [[Texas]], qui a connu une ascension fulgurante dans les années 1990 et 2000. 
 
 Composé à sa formation de [[Beyoncé Knowles]], [[Kelly Rowland]] et [[Michelle Williams]], le groupe a vendu plus de 60 millions de disques dans le monde. 
 

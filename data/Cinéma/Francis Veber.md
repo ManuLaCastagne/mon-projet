@@ -33,6 +33,6 @@ Quel auteur de comédies, petit-neveu de [[Tristan Bernard]], a scénarisé « [
 
 ###### Description
 
-Francis Veber, né le 28 juillet 1937 à Neuilly-sur-Seine, est un réalisateur, scénariste, dialoguiste, producteur et dramaturge français, petit-neveu de [[Tristan Bernard]]. Il est surtout connu pour ses comédies à grand succès, qu'il en ait signé le scénario (« [[Le Grand Blond avec une chaussure noire]] », « [[L'Emmerdeur]] ») ou aussi la réalisation (« [[La Chèvre]] », « [[Les Compères]] », « Les Fugitifs », « Le Placard »).
+Francis Veber, né le 28 juillet 1937 à [[Neuilly-sur-Seine]], est un réalisateur, scénariste, dialoguiste, producteur et dramaturge français, petit-neveu de [[Tristan Bernard]]. Il est surtout connu pour ses comédies à grand succès, qu'il en ait signé le scénario (« [[Le Grand Blond avec une chaussure noire]] », « [[L'Emmerdeur]] ») ou aussi la réalisation (« [[La Chèvre]] », « [[Les Compères]] », « Les Fugitifs », « Le Placard »).
 
 Installé aux États-Unis depuis les années 1980, il revient en France avec la pièce « [[Le Dîner de cons]] » (1993), puis son adaptation au cinéma (1998), l'un de ses plus grands succès.

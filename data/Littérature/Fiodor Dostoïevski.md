@@ -37,7 +37,7 @@ Quel auteur de renommée mondiale a remporté une somme significative en jouant 
 
 ###### Description
 
-[[Fiodor Dostoïevski]] est né à Moscou en 1821 et est largement considéré comme l'un des plus grands écrivains du XIXe siècle, célèbre pour ses œuvres traitant des complexités psychologiques et des dilemmes moraux.  
+[[Fiodor Dostoïevski]] est né à [[Moscou]] en 1821 et est largement considéré comme l'un des plus grands écrivains du XIXe siècle, célèbre pour ses œuvres traitant des complexités psychologiques et des dilemmes moraux.  
   
 En 1849, Dostoïevski fut arrêté pour son association avec le cercle intellectuel de [[Petrachevski]], un groupe qui discutait de réformes politiques, et il fut condamné à mort avant que sa sentence ne soit commuée en travaux forcés en Sibérie, une expérience qui influença profondément son écriture.  
   

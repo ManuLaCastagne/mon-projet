@@ -31,7 +31,7 @@ Quel film réalisé par [[François Truffaut]] en 1980 a remporté dix César lo
 
 Dans quel film [[Catherine Deneuve]] joue-t-elle le rôle principal de [[Marion Steiner]] dans un contexte historique de l'occupation allemande en France pendant la [[Seconde Guerre mondiale]] ?
 
-En 1980, dans quel film de François Truffaut se déroulant pendant l'occupation entend-on [[Rina Ketty]] interpréter "Sombrero et mantilles" ?
+En 1980, dans quel film de [[François Truffaut]] se déroulant pendant l'occupation entend-on [[Rina Ketty]] interpréter "Sombrero et mantilles" ?
 
 ###### Description
 

@@ -36,7 +36,7 @@ Qui a affronté [[Muhammad Ali]] lors du légendaire combat surnommé le « [[Ru
 
 ###### Description
 
-[[George Foreman]] est né à [[Marshall]], une ville du Texas, en 1949. En plus d'être un boxeur de renom, il a étonnamment remporté deux fois le titre de champion du monde poids lourds, une première fois en 1973 et une seconde à l'âge de 45 ans en 1994, ce qui en fait le plus vieux champion du monde poids lourds de l'histoire.
+[[George Foreman]] est né à [[Marshall]], une ville du [[Texas]], en 1949. En plus d'être un boxeur de renom, il a étonnamment remporté deux fois le titre de champion du monde poids lourds, une première fois en 1973 et une seconde à l'âge de 45 ans en 1994, ce qui en fait le plus vieux champion du monde poids lourds de l'histoire.
 
 Après sa retraite sportive initiale, [[George Foreman]] est devenu célèbre en dehors des rings pour avoir commercialisé le « [[George Foreman Grill]] », un appareil de cuisson devenu très populaire. Fait rare pour un sportif, il a réussi à transformer son nom en une marque reconnue mondialement, générant ainsi plus de revenus que durant toute sa carrière de boxeur.
 

@@ -27,7 +27,7 @@ culture_g_justification: "Grand écrivain russe associé aux Bas-fonds, à La M�
 
 ###### Questions
 
-Quel célèbre écrivain russe, né en [[1868]], a écrit la pièce de théâtre "Les Bas-fonds" qui a été jouée pour la première fois en 1902 à Moscou? <!-- score: 4 -->
+Quel célèbre écrivain russe, né en [[1868]], a écrit la pièce de théâtre "Les Bas-fonds" qui a été jouée pour la première fois en 1902 à [[Moscou]]? <!-- score: 4 -->
 
 Quel auteur prolifique, connu pour son engagement politique, a vu ses œuvres inclure le roman "Ma vie d'enfant" qui décrit sa jeunesse difficile?
 

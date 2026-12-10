@@ -37,7 +37,7 @@ Quelle région, à partir des années [[2010]], a vu son taux de croissance éco
 
 ###### Description
 
-L'[[Afrique noire]], également connue sous le nom d'Afrique subsaharienne, désigne la région du continent située au sud du Sahara, séparée des régions du Maghreb et du Sahel. 
+L'[[Afrique noire]], également connue sous le nom d'Afrique subsaharienne, désigne la région du continent située au sud du [[Sahara]], séparée des régions du Maghreb et du Sahel. 
 
 Une particularité notable de cette zone est la diversité impressionnante de langues, avec plus de 2 000 langues différentes parlées à travers ses nombreux pays, dont les plus célèbres incluent la [[Nigéria]], la [[République démocratique du Congo]] et le [[Kenya]]. 
 

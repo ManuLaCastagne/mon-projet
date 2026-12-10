@@ -32,7 +32,7 @@ Quel philosophe né en 1694 publie « [[Candide]] » en 1759 ?
 
 Quel philosophe des Lumières est envoyé deux fois à la [[Bastille]] dans sa jeunesse ?
 
-Quel philosophe des Lumières acquiert le domaine de [[château de Ferney|Ferney]], à la frontière entre le royaume de France et la république de Genève ?
+Quel philosophe des Lumières acquiert le domaine de [[château de Ferney|Ferney]], à la frontière entre le royaume de France et la république de [[Genève]] ?
 
 ###### Description
 

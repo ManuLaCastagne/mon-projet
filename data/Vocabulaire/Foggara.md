@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le système traditionnel de gestion de l'eau utilisé dans les oasis du Sahara, notamment en [[Algérie]], permettant de transporter l'eau depuis des sources souterraines jusqu'aux champs agricoles ?
+Quel est le système traditionnel de gestion de l'eau utilisé dans les oasis du [[Sahara]], notamment en [[Algérie]], permettant de transporter l'eau depuis des sources souterraines jusqu'aux champs agricoles ?
 
 Comment s'appelle la technique ancestrale, similaire aux [[Qanat]] d'Iran, employée dans les zones arides pour gérer l'irrigation par la construction de galeries souterraines ?
 
