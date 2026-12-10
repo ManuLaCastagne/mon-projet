@@ -21,8 +21,7 @@ indice_6 :
 culture_g_score: 93
 culture_g_justification: "Comédie fantastique emblématique des années 1980, exploitable à travers son casting, sa chanson, ses personnages et son succès."
 ---
-![Image de Ghostbusters]()
-
+![[Pasted image 20261210121129.png]]
 ###### Questions
 
 Dans quel film de [[1984]] peut-on entendre la célèbre phrase « Who you gonna call » ?
