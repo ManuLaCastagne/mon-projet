@@ -18,7 +18,7 @@ indice_4:
 indice_5:
   - Monsummano Terme
 indice_6:
-  - Senlis
+  - La Bicyclette
 culture_g_score: 88
 culture_g_justification: Grande figure franco-italienne reliant chanson, cinéma, théâtre, politique, Hollywood et plusieurs films français emblématiques.
 revue_claude: 2026-12-06
@@ -26,6 +26,8 @@ revue_claude: 2026-12-06
 ![Image de Yves Montand](https://upload.wikimedia.org/wikipedia/commons/8/85/Yves_Montand_in_ons_land_voor_optreden_in_Koninklijke_Schouwburg_te_Den_Haag%2C_Bestanddeelnr_917-4144_%28cropped%29.jpg)
 
 ###### Questions
+
+Qui a chanté "La Bicyclette", titre changé en raison d'une chanson de [[Bourvil]] au titre initialement identique ?
 
 Qui a joué dans "[[Z]]" réalisé par [[Costa-Gavras]] en 1969 le rôle principal à travers le personnage du député Grigoris Lambrakis ? <!-- score: 5 -->
 
