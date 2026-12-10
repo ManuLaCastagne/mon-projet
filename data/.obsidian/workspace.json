@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Le Dernier Métro.md",
+                "file": "Vocabulaire/Farfadet.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Listes/Circuits automobiles.md",
+                "file": "Vocabulaire/Farfadet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Circuits automobiles"
+              "title": "Farfadet"
             }
           },
           {
@@ -191,16 +191,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Le Dernier Métro.md",
+                "file": "Vocabulaire/Codes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Le Dernier Métro"
+              "title": "Codes"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -362,8 +362,14 @@
       "obsidian-map-view:Open map view": false
     }
   },
-  "active": "d8019716ed13c276",
+  "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261210125952.png",
+    "Listes/Circuits automobiles.md",
+    "Vocabulaire/Farfadet.md",
+    "Vocabulaire/Codes.md",
+    "Vocabulaire/Codex Atlanticus.md",
+    "Cinéma/Le Dernier Métro.md",
     "attachments/Pasted image 20261210123511.png",
     "Cinéma/Le Mépris.md",
     "attachments/Pasted image 20261210122829.png",
@@ -393,13 +399,7 @@
     "Cinéma/Brokeback Mountain.md",
     "Musique/Olivier Messiaen.md",
     "Littérature/Georges Perec.md",
-    "Littérature/Chateaubriand.md",
-    "Cinéma/Whiplash.md",
-    "Cinéma/Vol au-dessus d'un nid de coucou.md",
-    "Cinéma/Vin Diesel.md",
-    "Cinéma/Scarface.md",
     "attachments/Pasted image 20261209182851.png",
-    "attachments/Pasted image 20261209182542.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
