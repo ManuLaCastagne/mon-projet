@@ -29,6 +29,8 @@ culture_g_justification: "Premier tsar de Russie et figure emblématique du XVIe
 
 Quel tsar de [[Russie]], connu pour être le premier à porter ce titre, a dirigé le pays de [[1547]] à [[1584]] ?
 
+En 1584, quel tsar de Russie, fils de [[Vassili III]] s'écroule mort au début d'une partie d'échecs ?
+
 Quel dirigeant controversé, célèbre pour son règne marqué par la terreur et sa création de la [[police secrète]] des [[opritchniki]], a été couronné en [[Moscou]] ?
 
 Quel souverain russe du XVIe siècle, à la personnalité complexe, est réputé pour avoir tué son propre fils lors d'une querelle en [[1581]] ?
