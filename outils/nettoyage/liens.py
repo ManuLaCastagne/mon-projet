@@ -22,7 +22,7 @@ import sys
 import unicodedata
 from collections import Counter
 
-SEUIL_DIMENSION = 30
+SEUIL_DIMENSION = 50  # décision du PO du 10/12/2026 : les lieux cités par 25 à 49 fiches (Côte d'Azur…) sont des concepts
 CONTINENTS = {"Afrique", "Amérique", "Asie", "Europe", "Océanie", "Antarctique", "Amérique du Nord", "Amérique du Sud",
               "Amérique centrale", "Amérique latine", "Afrique du Nord", "Afrique subsaharienne", "Europe de l'Est",
               "Moyen-Orient", "Proche-Orient", "Extrême-Orient", "Asie centrale", "Asie du Sud-Est", "Occident", "Orient"}
@@ -149,7 +149,7 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
             continue
         voc[forme] = {"cible": cible, "seul": seul and not p["liste"], "liste": p["liste"]}
     par_type = lambda n: SIECLE.search(n) or n in CONTINENTS or n in PERIODES or _norm(n) in pays
-    limites = sorted((n, df[n]) for n in lieux if 25 <= df[n] < 50 and props[n]["dimension"] is None and not par_type(n))
+    limites = sorted((n, df[n]) for n in lieux if SEUIL_DIMENSION - 10 <= df[n] < SEUIL_DIMENSION and props[n]["dimension"] is None and not par_type(n))
     return {"voc": voc, "dimensions": dims, "ecartes": ecartes, "limites": limites, "df": df}
 
 
@@ -274,7 +274,7 @@ def principal(argv: list[str]) -> int:
     print(f"{total} liens {'posés' if argv[1] == 'appliquer' else 'à poser'} dans {modifiees} fiches")
     print("Les plus fréquents :", ", ".join(f"{c} ({n})" for c, n in compte.most_common(25)))
     if vocab["limites"]:
-        print("Lieux à trancher par le PO (25 à 49 citations, `dimension: oui|non`) :",
+        print(f"Lieux proches du seuil ({SEUIL_DIMENSION - 10} à {SEUIL_DIMENSION - 1} citations, concepts ; `dimension: oui` pour en faire une dimension) :",
               ", ".join(f"{n} ({d})" for n, d in vocab["limites"]))
     return 0
 
