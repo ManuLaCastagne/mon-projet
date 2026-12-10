@@ -21,7 +21,7 @@ culture_g_justification: "Film majeur des frères Coen, fréquemment cité pour 
 creation: cm033
 revue_claude: 2026-12-07
 ---
-
+![[Pasted image 20261210203704.png]]
 ###### Questions
 
 Quel film des [[Frères Coen]], sorti en 1996, met en scène [[Frances McDormand]] en cheffe de police enceinte qui enquête dans le [[Minnesota]] ?

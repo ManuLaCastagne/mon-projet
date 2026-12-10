@@ -32,7 +32,7 @@ En 2016, quel artiste américain connaît un succès planétaire avec son tube "
 
 Qui a joué le rôle de [[Sean Parker]], le cofondateur de [[Napster]], dans The Social Network sorti en 2010 ?
 
-En 2002 dans son a, qui chante "[[Rock your body]]" ?
+En 2002 dans son album Justified, qui chante "[[Rock your body]]" ?
 
 ###### Description
 

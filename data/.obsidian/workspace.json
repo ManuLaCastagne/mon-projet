@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Musique/Justin Timberlake.md",
+                "file": "Cinéma/Monsieur Klein.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Musique/Justin Timberlake.md",
+                "file": "Cinéma/Monsieur Klein.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Justin Timberlake"
+              "title": "Monsieur Klein"
             }
           },
           {
@@ -378,6 +378,16 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "attachments/Pasted image 20261210204032.png",
+    "Cinéma/La Mort aux Trousses.md",
+    "attachments/Pasted image 20261210203756.png",
+    "Cinéma/Fargo (film).md",
+    "attachments/Pasted image 20261210203704.png",
+    "Cinéma/Natalie Portman.md",
+    "Histoire/Margaret Thatcher.md",
+    "Cinéma/La Chèvre.md",
+    "attachments/Pasted image 20261210203240.png",
+    "Musique/Justin Timberlake.md",
     "Musique/Josephine Baker.md",
     "Sciences/Nikola Tesla.md",
     "Musique/Henri Duparc.md",
@@ -398,22 +408,12 @@
     "Listes/Circuits automobiles.md",
     "Vocabulaire/Codes.md",
     "Vocabulaire/Codex Atlanticus.md",
-    "Cinéma/Le Dernier Métro.md",
     "attachments/Pasted image 20261210123511.png",
-    "Cinéma/Le Mépris.md",
     "attachments/Pasted image 20261210122829.png",
-    "Cinéma/À bout de souffle.md",
     "attachments/Pasted image 20261210122718.png",
-    "Cinéma/Hiroshima mon amour.md",
     "attachments/Pasted image 20261210122610.png",
-    "Listes/Moyens mnémotechniques - Culture générale.md",
-    "Cinéma/Al Pacino.md",
-    "Cinéma/Le Parrain.md",
     "attachments/Pasted image 20261210121129.png",
     "attachments/Pasted image 20261210121049.png",
-    "attachments/Pasted image 20261210120702.png",
-    "attachments/Pasted image 20261210120540.png",
-    "attachments/Pasted image 20261210115619.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",

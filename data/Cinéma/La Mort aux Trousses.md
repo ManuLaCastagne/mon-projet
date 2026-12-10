@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - États-Unis
   - Années_1950
@@ -7,31 +7,31 @@ tags:
 date:
   - 1959/07/08
 debut: 1959
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Alfred Hitchcock
-indice_2 : 
+indice_2:
   - Cary Grant
-indice_3 : 
+indice_3:
   - espionnage
-indice_4 : 
+indice_4:
   - film de 1959
-indice_5 : 
+indice_5:
   - Mount Rushmore
-indice_6 : 
+indice_6:
   - avion poursuivant
-questions:
- - En 1959, dans quel film d'A.Hitchcock, Cary Grant recontre-t-il Eva Marie Saint dans un train allant vers Chicago?
 culture_g_score: 97
-culture_g_justification: "Chef-d'œuvre universel d'Hitchcock, associé à Cary Grant, à une scène culte et à de nombreux repères du cinéma classique."
+culture_g_justification: Chef-d'œuvre universel d'Hitchcock, associé à Cary Grant, à une scène culte et à de nombreux repères du cinéma classique.
 ---
-![Image de Mort aux Trousses](https://upload.wikimedia.org/wikipedia/commons/d/d9/Nxnwsign.jpg)
+![[Pasted image 20261210203756.png]]
 
 ###### Questions
 
 Quel film de [[Alfred Hitchcock]] a une scène célèbre où [[Cary Grant]] est poursuivi par un avion en 1959 ?
 
 Dans quel long-métrage de 1959 un personnage joué par [[Cary Grant]] est-il kidnappé après avoir été pris pour quelqu'un d'autre lors d’un dîner dans un grand hôtel de New York ?
+
+En 1959, dans quel film d'A.Hitchcock, Cary Grant recontre-t-il Eva Marie Saint dans un train allant vers [[Chicago]] ?
 
 Quelle œuvre cinématographique de 1959 marque le début du célèbre thème musical composé par [[Bernard Herrmann]] pour le générique qui accompagne les aventures rocambolesques de [[Roger Thornhill]] ?
 

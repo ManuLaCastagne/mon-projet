@@ -27,7 +27,7 @@ questions_tv_archivees:
   - En 1981, dans quel film un détective privé fait-il équipe avec le malchanceux François Perrin afin de retrouver une jeune femme kidnappée?
 revue_claude: 2026-11-24
 ---
-![Image de La Chèvre](https://upload.wikimedia.org/wikipedia/commons/3/3e/Arr%C3%AAt_La_Ch%C3%A8vre_vers_Terrasse.jpg)
+![[Pasted image 20261210203240.png]]
 
 ###### Questions
 

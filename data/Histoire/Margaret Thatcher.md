@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Royaume-Uni
   - Années_1980
@@ -8,22 +8,20 @@ date:
   - 1925/10/13
 debut: 1925
 fin: 2013
-indice_1 : 
+indice_1:
   - The Iron Lady
-indice_2 : 
+indice_2:
   - Meryl Streep
-indice_3 : 
+indice_3:
   - Première femme Premier ministre du Royaume-Uni
-indice_4 : 
+indice_4:
   - Scènes de vie politique
-indice_5 : 
+indice_5:
   - Biopic
-indice_6 : 
+indice_6:
   - Oscar de la meilleure actrice
-questions:
- - Dans la 4e saison de la série "Cinéma/The Crown", sortie en 2020, quelle Première ministre britannique est incarnée par l'actrice américaine...
 culture_g_score: 100
-culture_g_justification: "Première femme Premier ministre britannique et figure historique mondiale, très rentable pour la politique, l’histoire, le Royaume-Uni et la culture populaire."
+culture_g_justification: Première femme Premier ministre britannique et figure historique mondiale, très rentable pour la politique, l’histoire, le Royaume-Uni et la culture populaire.
 revue_claude: 2026-11-23
 ---
 ![Image de Margaret Thatcher](https://upload.wikimedia.org/wikipedia/commons/f/ff/Thatcher-loc.jpg)
