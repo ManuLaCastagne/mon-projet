@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Musique
   - Américaine
   - Années_1920
@@ -8,22 +8,22 @@ date:
   - 1906/06/03
 debut: 1906
 fin: 1975
-indice_1 : 
+indice_1:
   - Chanteuse de jazz
-indice_2 : 
+indice_2:
   - Amérique à Paris
-indice_3 : 
+indice_3:
   - Danse des bananes
-indice_4 : 
+indice_4:
   - Folies Bergère
-indice_5 : 
+indice_5:
   - La Revue Nègre
-indice_6 : 
+indice_6:
   - Résistante française
 questions:
- - Dans les années 20, quelle artiste de music-hall originaire du Missouri apparaissait sur scène avec une ceinture de bananes autour des hanches?
+  - Dans les années 20, quelle artiste de music-hall originaire du Missouri apparaissait sur scène avec une ceinture de bananes autour des hanches?
 culture_g_score: 92
-culture_g_justification: "Figure mondiale et francophone exceptionnelle, à la fois artiste, résistante, personnalité antiraciste et symbole culturel du XXe siècle."
+culture_g_justification: Figure mondiale et francophone exceptionnelle, à la fois artiste, résistante, personnalité antiraciste et symbole culturel du XXe siècle.
 revue_claude: 2026-11-25
 ---
 ![Image de Josephine Baker](https://upload.wikimedia.org/wikipedia/commons/5/59/Jos%C3%A9phine_Baker_par_Jean_Chassaing.jpg)
@@ -32,10 +32,11 @@ revue_claude: 2026-11-25
 
 Quelle artiste tient le rôle-titre du film « [[Zouzou]] », sorti en 1934 aux côtés de [[Jean Gabin]] ?
 
-Quelle artiste prit la parole en uniforme de la France libre lors de la [[Marche sur Washington]] en 1963 ?
+Dans les années 20, quelle artiste de music-hall originaire du Missouri apparaissait sur scène avec une ceinture de bananes autour des hanches ?
 
 Quelle artiste est entrée au [[Panthéon]] le 30 novembre 2021, [[première femme]] noire à y être honorée ?
 
+Qui a acheté le [[château des Milandes]] en [[Dordogne]] pour y réunir ses 12 enfants adoptifs aux quatre coins du monde, sa "tribu Arc-en-ciel" ?
 ###### Description
 
 [[Joséphine Baker]] était une chanteuse, danseuse et actrice franco-américaine qui a marqué l'histoire de la musique et du spectacle au XXe siècle. 
