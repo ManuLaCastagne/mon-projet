@@ -21,6 +21,7 @@ indice_6 :
   - français d'origine marocaine
 culture_g_score: 20
 culture_g_justification: "Chroniqueur médiatique contemporain très spécialisé, dont les références reposent surtout sur quelques émissions récentes."
+revue_claude: 2026-12-10
 ---
 ![Image de Raymond Aabou]()
 
