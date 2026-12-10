@@ -5,6 +5,8 @@ tags:
   - France
   - Italie
   - XXIe
+aliases:
+  - Copie conforme
 debut: 2010
 fin: 
 indice_1:
@@ -37,6 +39,6 @@ Quel film du réalisateur iranien Abbas Kiarostami, parlé en anglais, en italie
 
 Copie conforme est un film dramatique franco-belgo-italo-iranien écrit et réalisé par Abbas Kiarostami, sorti en 2010. Il réunit [[Juliette Binoche]], le chanteur d'opéra William Shimell et Jean-Claude Carrière.
 
-Le film se déroule en Toscane et mêle l'anglais, l'italien et le français. Juliette Binoche y joue une galeriste, et le film tient beaucoup au jeu d'interprétation qu'il laisse au spectateur.
+Le film se déroule en Toscane et mêle l'anglais, l'italien et le français. Juliette Binoche y joue une galeriste.
 
 Présenté en compétition au [[Festival de Cannes]] 2010, il vaut à Juliette Binoche le prix d'interprétation féminine.
