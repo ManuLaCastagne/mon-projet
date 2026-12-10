@@ -39,10 +39,6 @@ Quel psychiatre et tueur en série, créé par [[Thomas Harris]], apparaît pour
 
 Ce personnage est rendu iconique par l'interprétation de [[Anthony Hopkins]] dans le film "Le Silence des Agneaux" de [[1991]], qui lui a valu l'Oscar du meilleur acteur. 
 
-Un fait étonnant est que dans ce film, [[Anthony Hopkins]] n'apparaît à l'écran que pendant un peu plus de 16 minutes, une des performances les plus courtes à avoir jamais remporté cet Oscar. 
-
-En [[2001]], le personnage fait son retour dans le film "Hannibal", basé sur le roman homonyme de [[Thomas Harris]], poursuivant le récit des aventures sinistres de ce médecin reconnnu, mais téméraire.
-
 ###### Archives questions
 
 Dans quel roman publié en [[1981]] par [[Thomas Harris]], peut-on découvrir pour la première fois le personnage emblématique de [[Hannibal Lecter]] ? <!-- cm003 remplacée 2026-11-23 -->

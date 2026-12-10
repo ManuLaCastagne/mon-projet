@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - États-Unis
   - Années_1990
@@ -7,29 +7,28 @@ tags:
 date:
   - 1991/02/13
 debut: 1991
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Hannibal Lecter
-indice_2 : 
+indice_2:
   - Clarice Starling
-indice_3 : 
+indice_3:
   - film de 1991
-indice_4 : 
+indice_4:
   - thriller psychologique
-indice_5 : 
+indice_5:
   - Buffalo Bill
-indice_6 : 
+indice_6:
   - Anthony Hopkins
-questions:
- - En 1991, dans quel film de Jonathan Demme avec Jodie Foster, Anthony Hopkins incarne-t-il l'inquiétant Hannibal Lecter?
 culture_g_score: 100
-culture_g_justification: "Classique universel du thriller, incontournable pour les Oscars, Hannibal Lecter, Jodie Foster, Anthony Hopkins et le cinéma policier."
+culture_g_justification: Classique universel du thriller, incontournable pour les Oscars, Hannibal Lecter, Jodie Foster, Anthony Hopkins et le cinéma policier.
 ---
-![Image de Le Silence des agneaux](https://upload.wikimedia.org/wikipedia/commons/e/e9/Jaloux_-_Le_reste_est_silence%2C_1910.djvu)
-
+![[Pasted image 20261210115619.png]]
 ###### Questions
 
 Quel film de [[Jonathan Demme]] a remporté l'Oscar du meilleur film en 1992 ?
+
+En 1991, dans quel film de Jonathan Demme avec Jodie Foster, Anthony Hopkins incarne-t-il l'inquiétant Hannibal Lecter ?
 
 Quel thriller psychologique sorti en 1991 met en scène le personnage du [[Docteur Hannibal Lecter]], interprété par [[Anthony Hopkins]] ?
 
