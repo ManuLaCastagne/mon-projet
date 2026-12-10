@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Musique/Josephine Baker.md",
+                "file": "Musique/Justin Timberlake.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Musique/Josephine Baker.md",
+                "file": "Musique/Justin Timberlake.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Josephine Baker"
+              "title": "Justin Timberlake"
             }
           },
           {
@@ -378,6 +378,7 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
+    "Musique/Josephine Baker.md",
     "Sciences/Nikola Tesla.md",
     "Musique/Henri Duparc.md",
     "Littérature/Un tramway nommé Désir.md",
@@ -408,7 +409,6 @@
     "Listes/Moyens mnémotechniques - Culture générale.md",
     "Cinéma/Al Pacino.md",
     "Cinéma/Le Parrain.md",
-    "Cinéma/Ghostbusters.md",
     "attachments/Pasted image 20261210121129.png",
     "attachments/Pasted image 20261210121049.png",
     "attachments/Pasted image 20261210120702.png",

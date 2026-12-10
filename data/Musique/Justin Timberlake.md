@@ -32,6 +32,8 @@ En 2016, quel artiste américain connaît un succès planétaire avec son tube "
 
 Qui a joué le rôle de [[Sean Parker]], le cofondateur de [[Napster]], dans The Social Network sorti en 2010 ?
 
+En 2002 dans son a, qui chante "[[Rock your body]]" ?
+
 ###### Description
 
 [[Justin Timberlake]], né en 1981, a commencé sa carrière musicale en tant que membre du boys band [[NSYNC]], qui a connu un succès mondial à la fin des années 1990 et au début des années 2000. 
