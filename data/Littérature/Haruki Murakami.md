@@ -24,16 +24,17 @@ questions:
  - A quel écrivain japonais, auteur de "Kafka sur le rivage", doit-on le roman "Au sud de la frontière, à l'ouest du soleil"...
 culture_g_score: 68
 culture_g_justification: "Écrivain japonais mondialement reconnu, utile pour la littérature contemporaine, le réalisme magique, la traduction et la culture japonaise."
+revue_claude: 2026-12-10
 ---
 ![Image de Haruki Murakami](https://upload.wikimedia.org/wikipedia/commons/e/ee/Haruki_Murakami_2018.jpg)
 
 ###### Questions
 
-Quel auteur japonais a couru son premier marathon à l’âge de 33 ans, ce qui a inspiré son livre autobiographique "Autoportrait de l'auteur en coureur de fond" publié en 2007 ? 
+Quel écrivain japonais, passionné de marathon, publie en 2007 l'essai autobiographique « Autoportrait de l'auteur en coureur de fond » ?
 
 Quel écrivain a traduit en japonais des œuvres de [[F. Scott Fitzgerald]] et [[Raymond Carver]], et est aussi célèbre pour des romans comme "[[Kafka sur le rivage]]" et "1Q84" ? 
 
-Quel romancier a ouvert un [[jazz-bar]] appelé [[Peter Cat]] à [[Tokyo]] en 1974, avant de se consacrer pleinement à l'écriture ?
+Quel romancier japonais tient de 1974 à 1981 un bar de jazz, le Peter Cat, à Tokyo ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Avant de se consacrer à l'écriture, il a dirigé un club de jazz à [[Tokyo]] 
 Un fait étonnant à son sujet est qu'il a commencé à écrire relativement tard, à l'âge de 29 ans, une décision prise subitement après avoir eu une révélation en assistant à un match de baseball en 1978. 
 
 [[Haruki Murakami]] détient également un record pour avoir couru plus de 30 marathons, ce qui atteste de sa passion pour la course à pied, souvent mentionnée dans ses œuvres autobiographiques.
+
+###### Archives questions
+
+Quel romancier a ouvert un [[jazz-bar]] appelé [[Peter Cat]] à [[Tokyo]] en 1974, avant de se consacrer pleinement à l'écriture ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur japonais a couru son premier marathon à l’âge de 33 ans, ce qui a inspiré son livre autobiographique "Autoportrait de l'auteur en coureur de fond" publié en 2007 ? <!-- cm003 remplacée 2026-11-23 -->

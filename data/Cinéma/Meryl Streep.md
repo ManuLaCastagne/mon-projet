@@ -26,7 +26,8 @@ culture_g_score: 100
 culture_g_justification: "Actrice de référence mondiale, offrant une multitude d’entrées par ses films, ses Oscars, ses rôles et son parcours."
 revue_claude: 2026-11-23
 ---
-![Image de Meryl Streep](https://upload.wikimedia.org/wikipedia/commons/a/a3/Meryl_Streep_by_Jack_Mitchell.jpg)
+![Image de Meryl Streep](https://upload.wikimedia.org/wikipedia/commons/0/0a/Meryl_Streep_December_2018_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a3/Meryl_Streep_by_Jack_Mitchell.jpg -->
 
 ###### Questions
 

@@ -13,17 +13,17 @@ tags:
 indice_1 : 
   - Île d'Émeraude
 indice_2 : 
-  - Dublin
-indice_3 : 
   - "Falaises de Moher"
+indice_3 : 
+  - Shannon
 indice_3_archive_cm034:
   - "Chaussée des Géants"
 indice_4 : 
-  - Shannon
-indice_5 : 
   - Connemara
-indice_6 : 
+indice_5 : 
   - Galway
+indice_6 : 
+  - Dublin
 questions:
  - En décembre 1921, à quel Etat le traité de Londres donne-t-il naissance ?
 culture_g_score: 80

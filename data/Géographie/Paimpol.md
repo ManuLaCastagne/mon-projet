@@ -28,9 +28,10 @@ culture_g_score: 40
 culture_g_justification: "Port breton associé à La Paimpolaise et aux chants marins, avec une portée principalement régionale et touristique."
 revue_claude: 2026-12-09
 ---
-![Image de Paimpol](https://upload.wikimedia.org/wikipedia/commons/b/bd/Paimpol_2012.JPG)
+![Image de Paimpol](https://upload.wikimedia.org/wikipedia/commons/6/63/Coco_de_paimpol_grain.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/Paimpol_2012.JPG -->
 
-![[Carte_Paimpol.png]]
+<!-- image remplacée (cm058, choix du PO) : ![[Carte_Paimpol.png]] -->
 ###### Questions
 
 Dans quelle ville bretonne se tient tous les deux ans le Festival du chant de marin ?

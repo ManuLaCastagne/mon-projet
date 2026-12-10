@@ -24,6 +24,7 @@ questions:
  - Quel dramaturge irlandais...
 culture_g_score: 80
 culture_g_justification: "Figure majeure du théâtre de l’absurde, associée à En attendant Godot, au Nobel et à la Résistance."
+revue_claude: 2026-12-10
 ---
 ![Image de Samuel Beckett](https://upload.wikimedia.org/wikipedia/commons/0/09/Samuel_Beckett%2C_Pic%2C_1.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Figure majeure du théâtre de l’absurde, associée 
 
 Quel écrivain, lauréat du [[Prix Nobel de littérature]] en 1969, est connu pour avoir écrit en français et en anglais, notamment le chef-d'œuvre [[En attendant Godot]] ?
 
-Quel dramaturge, né en 1906 et mort en 1989, a travaillé comme secrétaire personnel pour le célèbre écrivain [[James Joyce]] à [[Paris]] dans les années 1920 ?
+Quel dramaturge irlandais, né en 1906 et mort en 1989, est introduit à Paris dans le cercle des intimes de [[James Joyce]] ?
 
-Quel auteur a participé à la [[Seconde Guerre mondiale]] dans la [[Résistance française]], tout en poursuivant une carrière littéraire prolifique ?
+Quel dramaturge irlandais a reçu la croix de guerre 1939-1945 et la médaille de la Résistance ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Connu pour ses œuvres absurdes et minimalistes, il remporte le [[Prix Nobel de 
 Un fait étonnant peu connu est que [[Beckett]] a travaillé comme secrétaire pour le célèbre écrivain [[James Joyce]], une expérience qui a fortement influencé son style littéraire. 
 
 En 1953, il publie la pièce emblématique [[En attendant Godot]], qui devient un pilier du théâtre de l'absurde et est souvent décrite comme une œuvre révolutionnaire du XXe siècle.
+
+###### Archives questions
+
+Quel dramaturge, né en 1906 et mort en 1989, a travaillé comme secrétaire personnel pour le célèbre écrivain [[James Joyce]] à [[Paris]] dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a participé à la [[Seconde Guerre mondiale]] dans la [[Résistance française]], tout en poursuivant une carrière littéraire prolifique ? <!-- cm003 remplacée 2026-11-23 -->
