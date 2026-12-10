@@ -147,7 +147,7 @@ def vocabulaire(data: str, facettes: dict | None = None) -> dict:
         if not ok:
             ecartes["ambigus"] += 1
             continue
-        voc[forme] = {"cible": cible, "seul": seul and not p["liste"], "liste": p["liste"]}
+        voc[forme] = {"cible": cible, "seul": seul and not p["liste"], "liste": p["liste"], "lieu": bool(est_lieu(cible))}
     par_type = lambda n: SIECLE.search(n) or n in CONTINENTS or n in PERIODES or _norm(n) in pays
     limites = sorted((n, df[n]) for n in lieux if SEUIL_DIMENSION - 10 <= df[n] < SEUIL_DIMENSION and props[n]["dimension"] is None and not par_type(n))
     return {"voc": voc, "dimensions": dims, "ecartes": ecartes, "limites": limites, "df": df}
@@ -171,6 +171,9 @@ def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja
         cible = info["cible"]
         if _norm(cible) in soi or _norm(cible) in deja:
             continue
+        # un lieu suivi d'un qualificatif désigne une autre entité : « Sahara occidental », « Pacifique Sud » (10/12/2026)
+        if info.get("lieu") and re.match(r"\s+(?:occidental|oriental|septentrional|méridional|central|du Nord|du Sud|Nord|Sud)e?s?\b", masque[m.end():]):
+            continue
         if info["seul"] or (not info["liste"] and texte != forme and texte[0].isupper() != forme[0].isupper()):
             # mot seul : casse exacte, et pas en début de phrase (« Beauce » oui, « Orange » en tête de phrase non)
             if texte != forme:
@@ -190,6 +193,9 @@ def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja
             ouvrant = max(ligne_avant.rfind("«"), ligne_avant.rfind('"'), ligne_avant.rfind("“"))
             fin = masque[m.end():]
             if ligne_avant[ouvrant + 1:].strip() or not re.match(r"\s*[»\"”]", fin):
+                continue
+            # un titre entier qui porte le nom d'un lieu est une œuvre (« Atlantic City » de Louis Malle), pas le lieu
+            if info.get("lieu"):
                 continue
         lien = f"[[{texte}]]" if texte == cible else f"[[{cible}|{texte}]]"
         morceaux += [zone[pos:m.start()], lien]

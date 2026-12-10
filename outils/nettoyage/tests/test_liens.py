@@ -87,3 +87,13 @@ def test_corrections_qa_2(tmp_path):
     t, posees = li.lier_fiche("---\n---\n###### Description\nIl chanta « Beauce en fête ce soir » avec Jean Beauce, puis « Beauce en fête » dans la Beauce.\n", "X", v)
     assert posees == ["Beauce en fête", "Beauce"]
     assert "« [[Beauce en fête]] »" in t and "Jean Beauce" in t and "dans la [[Beauce]]" in t
+
+
+def test_lieu_qualifie_et_titre_homonyme(tmp_path):
+    """PO du 10/12/2026 : « Sahara occidental » n'est pas le Sahara ; « Atlantic City » (film de Louis Malle) n'est pas la ville."""
+    d, fac = coffre(tmp_path)
+    (d / "Géographie" / "Atlantic City.md").write_text("---\n---\n###### Questions\n\nQuelle station balnéaire ?\n", encoding="utf-8")
+    v = li.vocabulaire(str(d), fac)
+    t, posees = li.lier_fiche("---\n---\n###### Description\nAu large de la Beauce occidentale ; Lion d'or pour « Atlantic City » ; un casino d'Atlantic City.\n", "X", v)
+    assert "[[Beauce]] occidentale" not in t and "« Atlantic City »" in t and "d'[[Atlantic City]]" in t
+    assert posees == ["Atlantic City"]
