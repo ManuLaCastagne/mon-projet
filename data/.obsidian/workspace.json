@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Joy.md",
+                "file": "Cinéma/Yves Montand.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Joy.md",
+                "file": "Cinéma/Yves Montand.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Joy"
+              "title": "Yves Montand"
             }
           }
         ],
@@ -364,6 +364,8 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "Musique/L'Apprenti sorcier.md",
+    "Cinéma/Joy.md",
     "Cinéma/Brokeback Mountain.md",
     "Musique/Olivier Messiaen.md",
     "Littérature/Georges Perec.md",
@@ -373,7 +375,6 @@
     "Cinéma/Vin Diesel.md",
     "Cinéma/Scarface.md",
     "Cinéma/Lino Ventura.md",
-    "Cinéma/Joy.md",
     "Cinéma/Impitoyable.md",
     "Cinéma/Francis Veber.md",
     "Cinéma/Colin Firth.md",
@@ -398,7 +399,6 @@
     "attachments/Pasted image 20261209180530.png",
     "Cinéma/Simone Signoret.md",
     "Cinéma/Philippe Noiret.md",
-    "Cinéma/La Vie et rien d'autre.md",
     "attachments/Pasted image 20261208142017.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",

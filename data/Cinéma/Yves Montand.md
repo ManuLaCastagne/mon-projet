@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Italie
   - Années_1940
@@ -8,22 +8,22 @@ date:
   - 1921/10/13
 debut: 1921
 fin: 1991
-indice_1 : 
+indice_1:
   - Adjani
-indice_2 : 
+indice_2:
   - Jean de Florette
-indice_3 : 
+indice_3:
   - Manon des Sources
-indice_4 : 
+indice_4:
   - Le Salaire de la peur
-indice_5 : 
+indice_5:
   - grand écran
-indice_6 : 
-  - Yves Montand
+indice_6:
+  - Ivo Livi
 questions:
- - Dans un sketch de 1950, quel acteur dicte à une téléphoniste jouée par Simone Signoret un télégramme destiné à celle qu'il aime ?
+  - Dans un sketch de 1950, quel acteur dicte à une téléphoniste jouée par Simone Signoret un télégramme destiné à celle qu'il aime ?
 culture_g_score: 88
-culture_g_justification: "Grande figure franco-italienne reliant chanson, cinéma, théâtre, politique, Hollywood et plusieurs films français emblématiques."
+culture_g_justification: Grande figure franco-italienne reliant chanson, cinéma, théâtre, politique, Hollywood et plusieurs films français emblématiques.
 revue_claude: 2026-12-06
 ---
 ![Image de Yves Montand](https://upload.wikimedia.org/wikipedia/commons/8/85/Yves_Montand_in_ons_land_voor_optreden_in_Koninklijke_Schouwburg_te_Den_Haag%2C_Bestanddeelnr_917-4144_%28cropped%29.jpg)
