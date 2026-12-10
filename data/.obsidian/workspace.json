@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Al Pacino.md",
+                "file": "Cinéma/Le Mépris.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Al Pacino.md",
+                "file": "Cinéma/Le Mépris.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Al Pacino"
+              "title": "Le Mépris"
             }
           }
         ],
@@ -364,8 +364,14 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
-    "Cinéma/Le Parrain.md",
+    "attachments/Pasted image 20261210122829.png",
+    "Cinéma/À bout de souffle.md",
+    "attachments/Pasted image 20261210122718.png",
+    "Cinéma/Hiroshima mon amour.md",
+    "attachments/Pasted image 20261210122610.png",
+    "Listes/Moyens mnémotechniques - Culture générale.md",
     "Cinéma/Al Pacino.md",
+    "Cinéma/Le Parrain.md",
     "Cinéma/Ghostbusters.md",
     "attachments/Pasted image 20261210121129.png",
     "attachments/Pasted image 20261210121049.png",
@@ -391,15 +397,9 @@
     "Cinéma/Vin Diesel.md",
     "Cinéma/Scarface.md",
     "Cinéma/Lino Ventura.md",
-    "Cinéma/Impitoyable.md",
-    "Cinéma/Francis Veber.md",
-    "Cinéma/Colin Firth.md",
-    "Cinéma/Black Swan.md",
     "attachments/Pasted image 20261209182851.png",
     "attachments/Pasted image 20261209182542.png",
     "attachments/Pasted image 20261209182442.png",
-    "attachments/Pasted image 20261209182231.png",
-    "attachments/Pasted image 20261209181824.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",

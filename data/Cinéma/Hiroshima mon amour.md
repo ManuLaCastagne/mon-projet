@@ -22,7 +22,7 @@ culture_g_score: 71
 culture_g_justification: "Œuvre majeure de Resnais et du cinéma moderne, exploitable par plusieurs angles historiques, littéraires et cinématographiques."
 revue_claude: 2026-12-09
 ---
-![Image de Hiroshima mon amour](https://upload.wikimedia.org/wikipedia/commons/e/e1/Plaque_Hiroshima_mon_amour-2.jpg)
+![[Pasted image 20261210122610.png]]
 
 ###### Questions
 
