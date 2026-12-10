@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - États-Unis
   - Années_1990
@@ -7,28 +7,28 @@ tags:
 date:
   - 1999/10/15
 debut: 1999
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Tyler Durden
-indice_2 : 
+indice_2:
   - Savon
-indice_3 : 
+indice_3:
   - Edward Norton
-indice_4 : 
+indice_4:
   - Règles
-indice_5 : 
+indice_5:
   - Helena Bonham Carter
-indice_6 : 
+indice_6:
   - David Fincher
-questions:
- - En 1999, dans quel film de David Fincher avec Edward Norton et Brad Pitt des hommes se battent dans un club pour se libérer de leurs pulsions violentes ?
 culture_g_score: 80
-culture_g_justification: "Film culte de Fincher, régulièrement interrogé pour ses acteurs, ses thèmes, ses répliques, son adaptation et sa réception."
+culture_g_justification: Film culte de Fincher, régulièrement interrogé pour ses acteurs, ses thèmes, ses répliques, son adaptation et sa réception.
 revue_claude: 2026-11-23
 ---
-![Image de Fight club](https://upload.wikimedia.org/wikipedia/commons/c/cf/Fight_Club_Soap_%286624162303%29.jpg)
+![[Pasted image 20261209181711.png]]
 
 ###### Questions
+
+En 1999, dans quel film de David Fincher avec Edward Norton et Brad Pitt des hommes se battent dans un club pour se libérer de leurs pulsions violentes ?
 
 Dans quel film de [[David Fincher]] sorti en 1999, le personnage principal se moque du monde en vendant du savon dans une scène mémorable qui inclut une citation hilarante sur les ordinateurs aussi bruyants qu'une [[mouche]] ?
 

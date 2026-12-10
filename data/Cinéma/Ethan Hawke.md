@@ -22,7 +22,7 @@ culture_g_justification: "Acteur connu du grand public (Le Cercle des poètes di
 creation: cm033
 revue_claude: 2026-12-07
 ---
-
+![[Pasted image 20261209181146.png]]
 ###### Questions
 
 Quel acteur américain a débuté au cinéma à quatorze ans dans « Explorers » de Joe Dante, aux côtés de River Phoenix ?
@@ -33,6 +33,6 @@ Quel acteur né à Austin en 1970 a joué dans « [[Bienvenue à Gattaca]] » et
 
 ###### Description
 
-[[Ethan Hawke]], né en 1970 à Austin (Texas), est un acteur, écrivain, réalisateur et scénariste américain. Il débute à quatorze ans dans « Explorers » de Joe Dante, aux côtés de River Phoenix, puis se fait connaître en 1989 face à [[Robin Williams]] dans « [[Le Cercle des poètes disparus]] ».
+[[Ethan Hawke]], né en 1970 à [[Austin]] (Texas), est un acteur, écrivain, réalisateur et scénariste américain. Il débute à quatorze ans dans « Explorers » de Joe Dante, aux côtés de River Phoenix, puis se fait connaître en 1989 face à [[Robin Williams]] dans « [[Le Cercle des poètes disparus]] ».
 
 Sa filmographie compte « [[Bienvenue à Gattaca]] », « Croc-Blanc », « Training Day », « Boyhood » et « The Northman ». Collaborateur fétiche de [[Richard Linklater]], il est nommé deux fois à l'Oscar du meilleur scénario adapté (« Before Sunset », « Before Midnight ») et deux fois à celui du meilleur second rôle (« Training Day », « Boyhood »). Il joue aussi au théâtre à Broadway.
