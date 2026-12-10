@@ -23,16 +23,15 @@ questions:
   - Héroïne d'une série d'animation américaine. On m'a décerné, en 2015, le prix d'une fondation récompensant les femmes pionnières dans leur domaine. Doublée par Micheline Dax, je suis une marionnette.
 culture_g_score: 73
 culture_g_justification: "Personnage international emblématique des Muppets, fréquemment identifiable par Kermit, Frank Oz et ses apparitions à l’écran."
+revue_claude: 2026-12-10
 ---
 ![Image de Piggy la cochonne](https://upload.wikimedia.org/wikipedia/commons/8/8c/Call_her_MISS_Piggy_%2837318368150%29.jpg)
 
 ###### Questions
 
-Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers [[Kermit la grenouille]]?
+Quelle marionnette des Muppets, créée en 1974, est l'épouse de [[Kermit la grenouille]] ?
 
-Quel personnage est interprété par [[Frank Oz]] et a même publié un album disco intitulé "Miss Piggy's Aerobique Exercise Workout Album" en [[1982]]? <!-- score: 6 -->
-
-Quel personnage a joué aux côtés de [[Michael Caine]] dans le film "The Muppet Christmas Carol" sorti en [[1992]]?
+Quelle diva des Muppets a eu pour voix françaises [[Micheline Dax]] puis [[Claire Nadeau]] ?
 
 ###### Description
 
@@ -43,3 +42,11 @@ Reconnue pour sa passion dévorante pour [[Kermit la grenouille]], Piggy est aus
 Fait étonnant : [[Piggy la Cochonne]] est devenue si iconique qu'en 1979, elle a été sur la couverture du magazine [[People]], un privilège qui, à l'époque, était rare pour un personnage de fiction. 
 
 Bien qu'elle soit une marionnette, [[Piggy la Cochonne]] a été interprétée comme une véritable diva hollywoodienne, avec des aspirations à un Oscar et des performances mémorables qui l'ont installée dans la culture populaire mondiale.
+
+###### Archives questions
+
+Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers [[Kermit la grenouille]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage est interprété par [[Frank Oz]] et a même publié un album disco intitulé "Miss Piggy's Aerobique Exercise Workout Album" en [[1982]]? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage a joué aux côtés de [[Michael Caine]] dans le film "The Muppet Christmas Carol" sorti en [[1992]]? <!-- cm003 archivée 2026-11-23 -->
