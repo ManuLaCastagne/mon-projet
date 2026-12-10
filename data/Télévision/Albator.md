@@ -21,7 +21,7 @@ indice_6 :
 culture_g_score: 84
 culture_g_justification: "Personnage culte de l’animation francophone, exploitable par son créateur, son univers, sa diffusion française et la culture populaire."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-10
 ---
 ![Image de Albator](https://upload.wikimedia.org/wikipedia/commons/e/e6/Harlock_Jolly_Roger.svg)
 
@@ -29,9 +29,9 @@ revue_claude: 2026-11-25
 
 Quel pirate de l'espace, créé par [[Leiji Matsumoto]], a conquis les écrans français en [[1980]] avec un dessin animé culte dont le thème principal est la lutte contre les [[Sylvidres]] ?
 
-Quel capitaine du vaisseau [[Arcadia]] reste l'un des personnages les plus emblématiques des années [[1980]] dans l'univers des [[anime]] et a marqué des générations de téléspectateurs en France ?
+Quel capitaine pirate, créé par [[Leiji Matsumoto]] en 1969, commande le vaisseau Arcadia ?
 
-Quel personnage aux cicatrices emblématiques est le héros d'une série d'animation qui a fêté ses 40 ans en [[2018]] et continue de fasciner pour ses aventures interstellaires ?
+Quel pirate de l'espace porte une cicatrice sur le visage et un cache-œil sur l'œil droit, masqué par sa mèche de cheveux ?
 
 ###### Description
 
@@ -46,6 +46,10 @@ En [[2013]], un film d'animation en 3D intitulé "Albator, Corsaire de l'Espace"
 ###### Archives questions
 
 Quel pirate de l'espace, créé par [[Leiji Matsumoto]], a conquis les écrans français en [[1978]] avec un dessin animé culte dont le thème principal est la lutte contre les [[Sylvidres]] ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel capitaine du vaisseau [[Arcadia]] reste l'un des personnages les plus emblématiques des années [[1980]] dans l'univers des [[anime]] et a marqué des générations de téléspectateurs en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage aux cicatrices emblématiques est le héros d'une série d'animation qui a fêté ses 40 ans en [[2018]] et continue de fasciner pour ses aventures interstellaires ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

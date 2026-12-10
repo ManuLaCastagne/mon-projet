@@ -24,16 +24,17 @@ questions:
  - En publiant, en 1992, "Les Egouts de Los Angeles", quel écrivain américain a inauguré les enquêtes mettant en scène le policier Harry Bosch?
 culture_g_score: 47
 culture_g_justification: "Auteur policier reconnu pouvant servir pour quelques questions sur le roman noir américain, mais restant secondaire dans une culture générale large."
+revue_claude: 2026-12-10
 ---
 ![Image de Michael Connelly](https://upload.wikimedia.org/wikipedia/commons/4/4a/Michael_connelly_2007.jpg)
 
 ###### Questions
 
-[[Quel auteur]], connu pour ses romans policiers, a vu son premier livre, "[[Les Égouts de Los Angeles]]", publié en 1992 et introduisant le personnage emblématique de [[Harry Bosch]] ?
+Quel auteur publie en 1992 « [[Les Égouts de Los Angeles]] », polar où apparaît pour la première fois [[Harry Bosch]] ?
 
-[[Quel écrivain américain]], célèbre pour ses intrigues judiciaires et policières, a travaillé pour le [[Los Angeles Times]] comme journaliste avant de se consacrer pleinement à l'écriture de romans ?
+Quel romancier américain fut chroniqueur judiciaire pour le « [[Los Angeles Times]] » avant de se lancer dans l'écriture ?
 
-En 2005, quel auteur de bestseller a reçu le prix [[Gumshoe Award]] pour [[The Narrows]], un roman mettant en scène à la fois [[Harry Bosch]] et [[Terry McCaleb]] ?
+Quel auteur reçoit le grand prix de littérature policière du roman étranger pour « [[Créance de sang]] » (1997) ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Né en 1956, Connelly a grandi en [[Floride]] et a développé une passion pour 
 Fait étonnant, avant de devenir écrivain à plein temps, Michael Connelly a travaillé comme journaliste et a été finaliste pour le [[Prix Pulitzer]] en 1995 pour sa couverture des émeutes de [[Los Angeles]] en 1992. 
 
 Ses romans ont été traduits en 40 langues, et ils se vendent à des millions d'exemplaires à travers le monde, confirmant ainsi son statut d'auteur incontournable du genre policier.
+
+###### Archives questions
+
+[[Quel auteur]], connu pour ses romans policiers, a vu son premier livre, "[[Les Égouts de Los Angeles]]", publié en 1992 et introduisant le personnage emblématique de [[Harry Bosch]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Quel écrivain américain]], célèbre pour ses intrigues judiciaires et policières, a travaillé pour le [[Los Angeles Times]] comme journaliste avant de se consacrer pleinement à l'écriture de romans ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2005, quel auteur de bestseller a reçu le prix [[Gumshoe Award]] pour [[The Narrows]], un roman mettant en scène à la fois [[Harry Bosch]] et [[Terry McCaleb]] ? <!-- cm003 remplacée 2026-11-23 -->

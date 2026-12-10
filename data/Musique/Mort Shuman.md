@@ -24,16 +24,15 @@ questions:
  - C'est une adaptation anglaise de "La Chanson de Jacky" qui figurait dans une comédie musicale consacrée aux compositions de Jacques Brel, montée à New York en 1968.  Quel chanteur américain, prénommé Mortimer, est à l'origine de cette comédie musicale restée à l'affiche plusieurs années à Greenwich Village?
 culture_g_score: 52
 culture_g_justification: "Auteur-compositeur lié à Elvis Presley et à la chanson française, intéressant mais assez secondaire dans les quiz généralistes."
+revue_claude: 2026-12-09
 ---
 ![Image de Mort Shuman](https://upload.wikimedia.org/wikipedia/commons/e/e5/ConcertgebouwMuseumpleinAmsterdam.jpg)
 
 ###### Questions
 
-Quel artiste a coécrit avec [[Doc Pomus]] de nombreux succès pour [[Elvis Presley]], notamment "[[Viva Las Vegas]]" en 1964 ? <!-- score: 4 -->
+Quel compositeur écrit avec [[Doc Pomus]] « Viva Las Vegas » pour [[Elvis Presley]] ?
 
-Quel compositeur et interprète a écrit la bande originale du film français "[[Les Choses de la vie]]" en 1970, réalisé par [[Claude Sautet]] ?
-
-Quel chanteur américain a interprété en français la célèbre chanson "[[Le Lac Majeur]]" sortie en 1972 ?
+Quel chanteur américain interprète « Le Lac Majeur », sur un texte d'[[Étienne Roda-Gil]] ?
 
 ###### Description
 
@@ -44,3 +43,11 @@ Il a coécrit plusieurs classiques du répertoire de [[Elvis Presley]] tels que 
 Un fait étonnant est que [[Mort Shuman]] a également marqué l'histoire de la chanson française en traduisant et adaptant les comédies musicales de [[Jacques Brel]], contribuant ainsi à leur succès international, ce qui est souvent méconnu. 
 
 Il est décédé en 1991, laissant derrière lui un héritage musical impressionnant, marqué par des titres inoubliables et des collaborations prestigieuses avec des artistes comme [[Gilbert Bécaud]].
+
+###### Archives questions
+
+Quel artiste a coécrit avec [[Doc Pomus]] de nombreux succès pour [[Elvis Presley]], notamment "[[Viva Las Vegas]]" en 1964 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur et interprète a écrit la bande originale du film français "[[Les Choses de la vie]]" en 1970, réalisé par [[Claude Sautet]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel chanteur américain a interprété en français la célèbre chanson "[[Le Lac Majeur]]" sortie en 1972 ? <!-- cm003 remplacée 2026-11-23 -->

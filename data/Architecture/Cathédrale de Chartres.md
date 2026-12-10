@@ -25,13 +25,13 @@ questions:
   - Quelle cathédrale Charles Péguy évoque-t-il en écrivant "votre tour beauceronne, c'est l'épi le plus dur qui soit jamais monté vers le ciel"?
 culture_g_score: 80
 culture_g_justification: Chef-d’œuvre gothique français très classique, exploitable par l’histoire, l’architecture, le patrimoine UNESCO et les vitraux.
-revue_claude: 2026-12-07
+revue_claude: 2026-12-09
 ---
 ![Image de Cathédrale de Chartres](https://upload.wikimedia.org/wikipedia/commons/3/31/Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg)
 
 ###### Questions
 
-Quelle cathédrale [[Charles Péguy]] évoque-t-il en écrivant "votre tour beauceronne, c'est l'épi le plus dur qui soit jamais monté vers le ciel"?
+Quel édifice est le but du pèlerinage accompli par [[Charles Péguy]] en juin 1912 ?
 
 Quel sanctuaire gothique d'[[Eure-et-Loir]] a été reconstruit pour l'essentiel entre 1194 et 1220, après un incendie ?
 
@@ -54,3 +54,5 @@ Quelle est la [[cathédrale]], connue pour ses extraordinaires vitraux, qui a é
 Quel monument est souvent cité comme un exemple parfait de l'[[architecture gothique]] française, notamment grâce à la restauration de ses flèches réalisée au [[XVIe siècle]] par [[Jean Texier]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel édifice religieux, classé au [[patrimoine mondial de l'UNESCO]] en 1979, possède un [[labyrinthe]] au sol que les pèlerins utilisaient pour la méditation et la prière au [[Moyen Âge]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle cathédrale [[Charles Péguy]] évoque-t-il en écrivant "votre tour beauceronne, c'est l'épi le plus dur qui soit jamais monté vers le ciel"? <!-- cm003 remplacée 2026-11-23 -->

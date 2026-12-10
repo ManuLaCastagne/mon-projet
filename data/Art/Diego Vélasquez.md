@@ -23,16 +23,17 @@ indice_6:
   - portraits royaux
 culture_g_score: 88
 culture_g_justification: "Vélasquez, auteur des Ménines et peintre de la cour de Philippe IV, est une figure majeure de la peinture européenne régulièrement questionnée."
+revue_claude: 2026-12-10
 ---
 ![Image de Diego Vélasquez](https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg)
 
 ###### Questions
 
-[[Velazquez]] est connu pour avoir été le peintre à la cour de quel roi d'[[Espagne]] durant les années 1623 à 1660 ?
+Quel peintre, installé à Madrid à 24 ans, est nommé peintre du roi Philippe IV d'Espagne ?
 
-Quel artiste, connu pour son chef-d'œuvre "[[Les Ménines]]" peint en 1656, est considéré comme l'un des plus grands peintres de l'[[âge d'or espagnol]] ?
+Quel peintre sévillan, né en 1599, est l'auteur des « [[Les Ménines|Ménines]] » et des « Fileuses » ?
 
-Qui est l'artiste espagnol dont le tableau "[[Vénus à son miroir]]" a été l'une des rares représentations nues autorisées à son époque, réalisée entre 1647 et 1651 ?
+Quel peintre espagnol, mort à Madrid en 1660, est l'auteur de « [[Vénus à son miroir]] » ?
 
 ###### Description
 
@@ -44,3 +45,10 @@ Fait étonnant rarement évoqué, [[Diego Vélasquez]] fut aussi chargé d'organ
 
 Il meurt à [[Madrid]] en 1660, laissant derrière lui une influence durable sur de nombreux peintres futurs, dont [[Edouard Manet]], qui le qualifia de "peintre des peintres".
 
+###### Archives questions
+
+Quel artiste, connu pour son chef-d'œuvre "[[Les Ménines]]" peint en 1656, est considéré comme l'un des plus grands peintres de l'[[âge d'or espagnol]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Velazquez]] est connu pour avoir été le peintre à la cour de quel roi d'[[Espagne]] durant les années 1623 à 1660 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'artiste espagnol dont le tableau "[[Vénus à son miroir]]" a été l'une des rares représentations nues autorisées à son époque, réalisée entre 1647 et 1651 ? <!-- cm003 remplacée 2026-11-23 -->

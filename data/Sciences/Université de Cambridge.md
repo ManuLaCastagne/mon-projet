@@ -21,7 +21,8 @@ indice_6 :
 culture_g_score: 92
 culture_g_justification: "Institution mondiale majeure, riche en angles historiques, scientifiques, universitaires et biographiques, de Darwin à la découverte de l'ADN."
 ---
-![Image de Université de Cambridge](https://upload.wikimedia.org/wikipedia/commons/8/8c/Cambridge_10_Years.png)
+![Image de Université de Cambridge](https://upload.wikimedia.org/wikipedia/commons/4/41/St_John%27s_College_Second_Court%2C_Cambridge%2C_UK_-_Diliff.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8c/Cambridge_10_Years.png -->
 
 ###### Questions
 

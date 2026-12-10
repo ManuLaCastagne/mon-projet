@@ -20,9 +20,10 @@ culture_g_score: 88
 culture_g_justification: "Explorateur incontournable des grandes découvertes, de la route maritime vers l’Inde et de l’expansion portugaise."
 revue_claude: 2026-12-08
 ---
-![Image de Vasco de Gama](https://upload.wikimedia.org/wikipedia/commons/2/28/Ponte_Vasco_da_Gama_25.jpg)
+![Image de Vasco de Gama](https://upload.wikimedia.org/wikipedia/commons/e/ea/Estatua_de_Vasco_de_Gama%2C_Sines%2C_Portugal%2C_2021-09-12%2C_DD_53.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/28/Ponte_Vasco_da_Gama_25.jpg -->
 
-![[Carte_Vasco de Gama.png]]
+<!-- image remplacée (cm058, choix du PO) : ![[Carte_Vasco de Gama.png]] -->
 ###### Questions
 
 Quel explorateur portugais est le premier Européen à atteindre les Indes par la mer, en 1498 ?

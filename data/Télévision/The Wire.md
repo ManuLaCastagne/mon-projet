@@ -22,13 +22,14 @@ questions:
  - De quelle série américaine lancée dans les années 2000 et centrée sur la ville de Baltimore et sa criminalité...
 culture_g_score: 83
 culture_g_justification: "Série majeure de HBO, souvent citée parmi les meilleures de l’histoire et riche en angles politiques, sociaux, urbains et cinématographiques."
+revue_claude: 2026-12-10
 ---
 
 ![Image de The Wire](https://upload.wikimedia.org/wikipedia/commons/e/e0/Birds_on_the_wire_-_crop.jpg)
 
 ###### Questions
 
-Dans quelle série télévisée, diffusée pour la première fois en [[2002]], le personnage de [[Omar Little]] joue-t-il un rôle de hors-la-loi charismatique et redéfinit-il les stéréotypes des héros de la télévision ?
+Dans quelle série d'[[HBO]], lancée en 2002, [[Michael K. Williams]] incarne-t-il le personnage d'Omar Little ?
 
 Quel programme télévisé acclamé, se déroulant dans la ville de [[Baltimore]], est connu pour son exploration approfondie des institutions américaines, y compris le trafic de drogue, la bureaucratie, et le système scolaire, et a été diffusé sur [[HBO]] de [[2002]] à [[2008]] ?
 
@@ -43,3 +44,7 @@ La série se déroule à [[Baltimore]], une ville qui est dépeinte à travers d
 Fait étonnant : bien que devenue culte, [[The Wire]] n'a jamais remporté d'[[Emmy Award]], ce qui est surprenant étant donné son influence et son succès critique. 
 
 Le programme a introduit des acteurs tels que [[Idris Elba]] et [[Michael K. Williams]], qui ont ensuite connu une carrière florissante à Hollywood.
+
+###### Archives questions
+
+Dans quelle série télévisée, diffusée pour la première fois en [[2002]], le personnage de [[Omar Little]] joue-t-il un rôle de hors-la-loi charismatique et redéfinit-il les stéréotypes des héros de la télévision ? <!-- cm003 remplacée 2026-11-23 -->

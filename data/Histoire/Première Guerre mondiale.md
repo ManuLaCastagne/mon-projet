@@ -22,7 +22,8 @@ culture_g_score: 100
 culture_g_justification: "Conflit mondial incontournable, reliant histoire politique, militaire, diplomatique, géographique et sociale."
 revue_claude: 2026-12-06
 ---
-![Image de Première Guerre mondiale](https://upload.wikimedia.org/wikipedia/commons/7/7c/Monument_aux_morts_des_Premi%C3%A8re_et_Seconde_Guerres_mondiales_%28Dieffenthal%29.jpg)
+![Image de Première Guerre mondiale](https://upload.wikimedia.org/wikipedia/commons/1/1e/Monument_aux_morts_de_la_Premi%C3%A8re_Guerre_mondiale_%28Widensolen%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7c/Monument_aux_morts_des_Premi%C3%A8re_et_Seconde_Guerres_mondiales_%28Dieffenthal%29.jpg -->
 
 ###### Questions
 

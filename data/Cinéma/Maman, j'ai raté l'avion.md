@@ -25,7 +25,8 @@ questions:
 culture_g_score: 93
 culture_g_justification: "Même film culte de Noël, dont le succès, les records, le réalisateur et les personnages fournissent de nombreux indices quiz."
 ---
-![Image de Maman, j'ai raté l'avion](https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg)
+![Image de Maman, j'ai raté l'avion](https://upload.wikimedia.org/wikipedia/commons/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bf/Home_Alone_House.jpg -->
 
 ###### Questions
 

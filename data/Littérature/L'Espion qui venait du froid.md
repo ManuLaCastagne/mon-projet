@@ -21,15 +21,16 @@ indice_6:
   - Guerre froide
 culture_g_score: 80
 culture_g_justification: "Classique majeur du roman d’espionnage, régulièrement associé à John le Carré, à la guerre froide et à son adaptation avec Richard Burton."
+revue_claude: 2026-12-09
 ---
 ![[Pasted image 20260131112159.png]]
 ###### Questions
 
-En quel [[roman d'espionnage]] publié en [[1963]] un agent britannique désabusé est-il poussé vers une opération dangereuse pendant la [[Guerre froide]] ?
+Quel roman d'espionnage de [[John le Carré]] paraît en 1963 ?
 
 Quel ouvrage de [[John le Carré]], publié au début des [[années 1960]], explore l’amoralité et la réalité des services de renseignement pendant la [[Guerre froide]] ?
 
-Quel livre, adapté au cinéma en [[1965]] par [[Martin Ritt]] avec [[Richard Burton]] dans le rôle principal, a transformé la littérature d’espionnage moderne par son réalisme sombre ?
+Quel roman de [[John le Carré]] est adapté au cinéma en 1965 par Martin Ritt, avec [[Richard Burton]] ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Un fait étonnant est que l'ouvrage a été adapté en film seulement deux ans a
 
 
 Le roman a reçu le prestigieux [[Edgar Award]] du meilleur roman en [[1965]], établissant un record en étant le premier livre d'espionnage à obtenir cette distinction.
+
+###### Archives questions
+
+Quel livre, adapté au cinéma en [[1965]] par [[Martin Ritt]] avec [[Richard Burton]] dans le rôle principal, a transformé la littérature d’espionnage moderne par son réalisme sombre ? <!-- cm003 remplacée 2026-11-23 -->
+
+En quel [[roman d'espionnage]] publié en [[1963]] un agent britannique désabusé est-il poussé vers une opération dangereuse pendant la [[Guerre froide]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,7 +26,8 @@ culture_g_score: 80
 culture_g_justification: "Classique français fréquemment relié à Louis Malle, Jeanne Moreau, Miles Davis et la Nouvelle Vague."
 revue_claude: 2026-12-08
 ---
-![Image de Ascenseur pour l'échafaud](https://upload.wikimedia.org/wikipedia/commons/2/22/Kinema-Junpo-1959-February-Special-4.jpg)
+![Image de Ascenseur pour l'échafaud](https://upload.wikimedia.org/wikipedia/commons/e/e9/Swing-Journal-1958-September-1.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/22/Kinema-Junpo-1959-February-Special-4.jpg -->
 
 ###### Questions
 

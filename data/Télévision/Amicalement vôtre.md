@@ -20,17 +20,18 @@ indice_6:
   - duo d'enquêteurs
 culture_g_score: 73
 culture_g_justification: "Série culte de la télévision française, fréquemment interrogée à travers son duo, ses acteurs, son titre original et sa musique."
+revue_claude: 2026-12-10
 ---
 ![[Pasted image 20250530143205.png]]
 ###### Questions
 
-Dans quelle série un Américain d'origine modeste nommé [[Danny Wilde]] ayant fait fortune dans le pétrole, a été doublé par [[Michel Roux]] dans la version française, forme un duo avec un lord anglais, [[Brett Sinclair]] ?
+Dans quelle série [[Tony Curtis]], doublé en français par [[Michel Roux (acteur)|Michel Roux]], incarne-t-il [[Danny Wilde]] ?
 
-Dans quelle série télévisée diffusée pour la première fois en [[1971]], les personnages de [[Brett Sinclair]] et [[Danny Wilde]] vivent-ils des aventures pleines de suspense et d'humour sous la direction du [[juge Felton]] ?
+Quelle série britannique, créée par [[Robert S. Baker]], est diffusée du 17 septembre 1971 au 25 février 1972 ?
 
 Quel programme, dont le titre original est "[[The Persuaders!]]", a marqué les esprits grâce à son duo d'acteurs, [[Roger Moore]] et [[Tony Curtis]], dans les années [[1970]] ?
 
-Quel feuilleton, célèbre pour sa bande originale composée par [[John Barry]], mettait en scène deux aristocrates aux styles de vie opposés unis pour résoudre des mystères ?
+Dans quelle série [[Danny Wilde]] roule-t-il en Dino 246 GT ?
 
 ###### Description
 
@@ -41,3 +42,11 @@ Ce duo iconique parcourt le monde pour résoudre des enquêtes mêlant glamour, 
 Un fait étonnant concernant "Amicalement vôtre" est qu'elle n'a duré qu'une seule saison avec un total de 24 épisodes, malgré sa grande popularité et son statut culte, notamment en [[France]]. 
 
 La série est également entrée dans l'histoire grâce à son générique mémorable composé par [[John Barry]], qui est également connu pour son travail sur les films de [[James Bond]], autre lien notable avec [[Roger Moore]] qui incarnera plus tard l'agent 007.
+
+###### Archives questions
+
+Dans quelle série un Américain d'origine modeste nommé [[Danny Wilde]] ayant fait fortune dans le pétrole, a été doublé par [[Michel Roux]] dans la version française, forme un duo avec un lord anglais, [[Brett Sinclair]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série télévisée diffusée pour la première fois en [[1971]], les personnages de [[Brett Sinclair]] et [[Danny Wilde]] vivent-ils des aventures pleines de suspense et d'humour sous la direction du [[juge Felton]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel feuilleton, célèbre pour sa bande originale composée par [[John Barry]], mettait en scène deux aristocrates aux styles de vie opposés unis pour résoudre des mystères ? <!-- cm003 remplacée 2026-11-23 -->

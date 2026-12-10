@@ -25,6 +25,7 @@ questions:
  - De quel sculpteur italien, né en 1757, Louvre conserve-t-il les statues "L'Amour et Psyché" ainsi que "Psyché ranimée par le baiser de l'Amour" ?
 culture_g_score: 80
 culture_g_justification: "Principal sculpteur du néoclassicisme, associé à Napoléon, au Louvre et à plusieurs œuvres très célèbres comme Psyché et Cupidon."
+revue_claude: 2026-12-10
 ---
 ![Image de Antonio Canova](https://upload.wikimedia.org/wikipedia/commons/b/b8/Artgate_Fondazione_Cariplo_-_Canova_Antonio%2C_Allegoria_della_Giustizia.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Principal sculpteur du néoclassicisme, associé à Na
 Quel sculpteur né en 1757 dans la région de [[Vénétie]] en [[Italie]] est souvent considéré comme le plus grand représentant du [[néoclassicisme]] ?
 
 Quel artiste a réalisé la célèbre sculpture de [[Psyché ranimée par le baiser de l'Amour]] en [[1787-1793]], exposée au [[musée du Louvre]] à [[Paris]] ?
-
-Quel maître du marbre a été nommé dans une position particulière par [[Napoléon Bonaparte]] en 1802, devenant ainsi "[[Inspecteur général des Beaux-Arts]]" du [[Premier Empire]] ?
 
 ###### Description
 
@@ -45,3 +44,7 @@ Il est célèbre pour ses œuvres en marbre d'une grande finesse, telles que [[P
 Un fait étonnant sur [[Antonio Canova]] est qu'il a conçu un tombeau pour [[Napoléon Bonaparte]], bien qu'il n'ait jamais été utilisé pour son corps. 
 
 Il a été nommé marquis par [[le Pape Pie VII]] en 1815, ce qui est rare pour un artiste, soulignant ainsi son importance et son prestige dans le monde de l'art de l'époque.
+
+###### Archives questions
+
+Quel maître du marbre a été nommé dans une position particulière par [[Napoléon Bonaparte]] en 1802, devenant ainsi "[[Inspecteur général des Beaux-Arts]]" du [[Premier Empire]] ? <!-- cm003 archivée 2026-11-23 -->

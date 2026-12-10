@@ -24,16 +24,17 @@ questions:
  - Quel écrivain russe est l'auteur du roman "Taras Boulba" qui a donné son nom à une oeuvre de Janacek "Rhapsodie" ?
 culture_g_score: 80
 culture_g_justification: "Classique russe associé aux Âmes mortes, au Manteau et au Revizor, offrant des entrées littéraires, historiques et satiriques variées."
+revue_claude: 2026-12-10
 ---
 ![Image de Nicolas Gogol](https://upload.wikimedia.org/wikipedia/commons/0/0a/GRW153_Gogol_signature.png)
 
 ###### Questions
 
-Quel auteur de [[littérature russe]], né en 1809 et mort en 1852, est connu pour ses récits où se mêlent le réalisme et le fantastique, notamment dans son œuvre maîtresse, [[Les Âmes mortes]] ?
+Quel écrivain russe d'origine ukrainienne, mort à Moscou en 1852, est l'auteur du roman « [[Les Âmes mortes]] » ?
 
-Qui est l'écrivain dont la nouvelle [[Le Manteau]] parue en 1842 a largement influencé la littérature russe, y compris des auteurs comme [[Fiodor Dostoïevski]] ?
+De quel écrivain [[Fiodor Dostoïevski]] aurait-il dit : « Nous sommes tous sortis du Manteau » ?
 
-Quel dramaturge est connu pour sa pièce de théâtre [[Le Revizor]], jouée pour la première fois en 1836 et qui fait une critique acerbe de la bureaucratie et de la corruption dans la Russie tsariste ?
+Quel écrivain russe est l'auteur de la pièce « [[Le Revizor]] » (1836), dont le sujet lui avait été fourni par [[Alexandre Pouchkine]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Connu principalement pour son œuvre satirique, Gogol a marqué la littérature 
 Un fait étonnant et peu connu est que Gogol avait une telle peur d'être enterré vivant qu'il laissait des instructions explicites sur son enterrement dans ses notes personnelles, une peur qui s'est accentuée après une étrange maladie ayant provoqué des périodes de catalepsie.
 
 Décédé le 4 mars 1852, [[Nicolas Gogol]] repose à Moscou au cimetière de Novodievitchi, un lieu choisi par de nombreuses figures emblématiques de l'histoire russe pour leur dernier repos.
+
+###### Archives questions
+
+Quel auteur de [[littérature russe]], né en 1809 et mort en 1852, est connu pour ses récits où se mêlent le réalisme et le fantastique, notamment dans son œuvre maîtresse, [[Les Âmes mortes]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel dramaturge est connu pour sa pièce de théâtre [[Le Revizor]], jouée pour la première fois en 1836 et qui fait une critique acerbe de la bureaucratie et de la corruption dans la Russie tsariste ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'écrivain dont la nouvelle [[Le Manteau]] parue en 1842 a largement influencé la littérature russe, y compris des auteurs comme [[Fiodor Dostoïevski]] ? <!-- cm003 remplacée 2026-11-23 -->

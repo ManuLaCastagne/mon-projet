@@ -23,16 +23,15 @@ indice_6 :
   - Berry
 culture_g_score: 23
 culture_g_justification: "Département français très périphérique, principalement interrogé à travers quelques communes ou sites touristiques précis."
+revue_claude: 2026-12-09
 ---
 ![[Carte_Indre.png]]
 
 ###### Questions
 
-Dans quel département français les [[Châteaux de la Loire]] situés à [[Valençay]] et [[Bouges]] se trouvent-ils, sachant qu'ils ont été construits respectivement en [[1803]] et au [[XVIIIe siècle]] ?
+Dans quel département se trouvent les châteaux de [[Valençay]] et de Bouges ?
 
-Quel département de la région [[Centre-Val de Loire]] abrite le [[Parc naturel régional de la Brenne]], connu pour sa biodiversité exceptionnelle et déclaré parc naturel en [[Culture générale/1989]] ?
-
-Dans quel département français peut-on traverser le village de [[Saint-Benoît-du-Sault]], classé parmi les "Plus Beaux Villages de France" depuis l'année [[1985]] ?
+Dans quel département du [[Centre-Val de Loire]] se trouve le parc naturel régional de la [[Brenne]] ?
 
 ###### Description
 
@@ -43,3 +42,11 @@ La ville de [[Châteauroux]], chef-lieu de l'Indre, abrite le château Raoul, un
 Un fait étonnant qui pourrait surprendre les amateurs de records : le département de l'Indre est le seul en France à ne posséder aucun point culminant atteignant 500 mètres, son point le plus élevé étant à seulement 459 mètres à [[Crozant]].
 
 Par ailleurs, l'Indre est le berceau de [[George Sand]], célèbre écrivaine française, qui vécut de 1804 à 1876, et dont la maison se trouve à [[Nohant-Vic]], un lieu qui attire de nombreux visiteurs chaque année.
+
+###### Archives questions
+
+Quel département de la région [[Centre-Val de Loire]] abrite le [[Parc naturel régional de la Brenne]], connu pour sa biodiversité exceptionnelle et déclaré parc naturel en [[Culture générale/1989]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel département français les [[Châteaux de la Loire]] situés à [[Valençay]] et [[Bouges]] se trouvent-ils, sachant qu'ils ont été construits respectivement en [[1803]] et au [[XVIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel département français peut-on traverser le village de [[Saint-Benoît-du-Sault]], classé parmi les "Plus Beaux Villages de France" depuis l'année [[1985]] ? <!-- cm003 archivée 2026-11-23 -->

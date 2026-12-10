@@ -22,16 +22,15 @@ questions:
  - A partir de 85, dans quelle série française, avec Jean-Marc Thibault et Marthe Villalonga, Rosy Varte...
 culture_g_score: 44
 culture_g_justification: "Sitcom française populaire des années 1980-1990, intéressante pour l'histoire télévisuelle mais devenue relativement secondaire."
+revue_claude: 2026-12-10
 ---
 ![Image de Maguy](https://upload.wikimedia.org/wikipedia/commons/4/4b/Maguy_Marin.jpg)
 
 ###### Questions
 
-Dans quelle série télévisée française, diffusée de [[1985]] à [[1994]], [[Rosy Varte]] incarne-t-elle le personnage principal dans un décor typique de la banlieue parisienne ?
+Dans quelle série, diffusée de 1985 à 1994, [[Rosy Varte]] incarne-t-elle le personnage-titre ?
 
-Quel programme télévisé est connu pour être la première série française à avoir dépassé les [[300 épisodes]], marquant ainsi un tournant dans l'histoire de la télévision hexagonale ? <!-- score: 4 -->
-
-Quelle série est souvent créditée pour avoir introduit le format de la sitcom américaine dans la télévision française, tout en s'ancrant dans le quotidien de la classe moyenne française des années [[1980]] ?
+Quelle sitcom française, adaptée de la série américaine « Maude », compte 333 épisodes ?
 
 ###### Description
 
@@ -42,3 +41,11 @@ Avec [[Rosy Varte]] dans le rôle-titre, la série a totalisé [[333]] épisodes
 Cette sitcom familiale a été inspirée par une série américaine intitulée [[Maude]], mais a su se démarquer grâce à son humour typiquement français et à des personnages très caractérisés. 
 
 Un fait étonnant est que [[Rosy Varte]], qui incarnait [[Maguy]], avait presque 60 ans au début du tournage, ce qui est rarement vu pour une série de ce genre, centrée sur un personnage féminin aussi énergique.
+
+###### Archives questions
+
+Quel programme télévisé est connu pour être la première série française à avoir dépassé les [[300 épisodes]], marquant ainsi un tournant dans l'histoire de la télévision hexagonale ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle série télévisée française, diffusée de [[1985]] à [[1994]], [[Rosy Varte]] incarne-t-elle le personnage principal dans un décor typique de la banlieue parisienne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle série est souvent créditée pour avoir introduit le format de la sitcom américaine dans la télévision française, tout en s'ancrant dans le quotidien de la classe moyenne française des années [[1980]] ? <!-- cm003 archivée 2026-11-23 -->

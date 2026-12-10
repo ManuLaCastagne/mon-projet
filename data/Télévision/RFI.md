@@ -23,7 +23,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Média international majeur de la francophonie, relié à la radio, à France Médias Monde, aux langues et à l’actualité mondiale."
 ---
-![Image de RFI](https://upload.wikimedia.org/wikipedia/commons/a/ab/APV_Rfi_9R2.jpg)
+![Image de RFI](https://upload.wikimedia.org/wikipedia/commons/6/6a/Stagiaire_10e_%C3%A9dition_Bourse_Ghislaine_Dupont_et_Claude_Verlon_%C3%A0_Abidjan_en_2023_03.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ab/APV_Rfi_9R2.jpg -->
 
 ###### Questions
 

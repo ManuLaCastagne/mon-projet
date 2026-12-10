@@ -24,7 +24,8 @@ culture_g_score: 84
 culture_g_justification: "Bataille navale majeure de l’ère napoléonienne, associée à Nelson, à la suprématie britannique et à l’Arc de triomphe."
 revue_claude: 2026-12-01
 ---
-![Image de Trafalgar](https://upload.wikimedia.org/wikipedia/commons/c/c7/Ichs.jpg)
+![Image de Trafalgar](https://upload.wikimedia.org/wikipedia/commons/2/29/Turner%2C_The_Battle_of_Trafalgar_%281822%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c7/Ichs.jpg -->
 
 ###### Questions
 

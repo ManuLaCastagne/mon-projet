@@ -24,17 +24,16 @@ questions:
  - Quelle nécropole d'Arles, célèbre pour son allée des sarcophages qui doit son nom au latin signifiant Champs Elysées ?
 culture_g_score: 31
 culture_g_justification: "Nécropole antique d’Arles à forte valeur patrimoniale, mais sujet très spécialisé et peu rentable pour un généraliste."
+revue_claude: 2026-12-09
 ---
 ![Image de Alyscamps](https://upload.wikimedia.org/wikipedia/commons/e/e3/Les_Alyscamps_Arles.JPG)
 
 ![[Carte_Alyscamps.png]]
 ###### Questions
 
-Quel site emblématique de la ville d'Arles, connu pour son allée bordée de sarcophages, a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1981 ?
+Quelle nécropole antique d'Arles, peinte par [[Vincent van Gogh]] et [[Paul Gauguin]] à l'automne 1888, est bordée d'une allée de sarcophages ?
 
-Quel lieu de sépulture, mentionné par [[Dante Alighieri]] dans la ''Divine Comédie'', a inspiré de nombreux artistes dont [[Vincent van Gogh]] et [[Paul Gauguin]] lors de leur séjour en [[Provence]] en 1888 ?
-
-Quel cimetière, utilisé depuis l'[[Antiquité romaine]] et célèbre pour ses tombeaux chrétiens datant du IVe siècle, se trouve à Arles et a accueilli des personnalités notables de l'histoire provençale ?
+À quelle nécropole d'Arles [[Dante Alighieri]] fait-il allusion au chant IX de l'Enfer de la « Divine Comédie » ?
 
 ###### Description
 
@@ -45,3 +44,11 @@ Datant de l'époque romaine, ce site funéraire a été en usage pendant plus de
 Un fait étonnant concernant les Alyscamps est que la seule tombe classée monument historique est la "Chapelle Saints-Honorat-et-Saturnin," sculptée directement dans le roc et datant du IVe siècle, ce qui en fait l'un des plus anciens complexes funéraires chrétiens toujours existants en France. 
 
 Les [[Alyscamps]] furent également une source d'inspiration pour de nombreux artistes, y compris [[Vincent van Gogh]], qui a peint plusieurs tableaux du site en 1888, souvent aux côtés de [[Paul Gauguin]], témoignant de la beauté mélancolique de ce lieu.
+
+###### Archives questions
+
+Quel site emblématique de la ville d'Arles, connu pour son allée bordée de sarcophages, a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu de sépulture, mentionné par [[Dante Alighieri]] dans la ''Divine Comédie'', a inspiré de nombreux artistes dont [[Vincent van Gogh]] et [[Paul Gauguin]] lors de leur séjour en [[Provence]] en 1888 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel cimetière, utilisé depuis l'[[Antiquité romaine]] et célèbre pour ses tombeaux chrétiens datant du IVe siècle, se trouve à Arles et a accueilli des personnalités notables de l'histoire provençale ? <!-- cm003 archivée 2026-11-23 -->

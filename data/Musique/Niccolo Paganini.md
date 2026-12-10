@@ -24,17 +24,16 @@ questions:
  - Quel compositeur et virtuose italien né en 1782, auteur de "24 Caprices pour violon seul", a révolutionné l'art du violon?
 culture_g_score: 68
 culture_g_justification: "Grand virtuose du violon et compositeur romantique, souvent interrogé à travers ses Caprices, sa légende et son influence."
+revue_claude: 2026-12-09
 ---
 
 ![Image de Niccolo Paganini](https://upload.wikimedia.org/wikipedia/commons/f/f7/NiccoloPaganini.jpeg)
 
 ###### Questions
 
-Quel violoniste et compositeur italien du [[XIXe siècle]] était surnommé le "diable du violon" en raison de ses techniques de jeu incroyables et de sa légende entourant un pacte avec le diable, étant né en 1782 et mort en 1840 ?
+Quel violoniste italien, né en 1782 et mort en 1840, était pris par certains pour l'incarnation du diable ?
 
-Quel musicien a révolutionné la technique du violon avec ses [[24 Caprices pour violon]] publiés en 1819, qui sont encore considérés comme l'une des œuvres les plus difficiles du répertoire violonistique ? <!-- score: 8 -->
-
-Quel compositeur et violoniste a introduit l'idée de l'artiste virtuose moderne et a inspiré des compositeurs comme [[Franz Liszt]] et [[Frédéric Chopin]] avec ses performances spectaculaires et ses compositions innovantes ?
+Quel violoniste compose les « Vingt-quatre Caprices pour violon seul », jugés injouables à leur parution ?
 
 ###### Description
 
@@ -45,3 +44,11 @@ Il est célèbre pour ses [[24 Caprices]] pour violon solo, une série de pièce
 Un fait étonnant est que Paganini aurait été capable, grâce à sa flexibilité articulaire légendaire, de jouer sur son violon même avec une seule corde, un exploit qui a contribué à alimenter la rumeur selon laquelle il aurait vendu son âme pour acquérir ses talents musicaux extraordinaires. 
 
 Paganini a influencé une multitude d'artistes et compositeurs, dont [[Franz Liszt]], et il est décédé le 27 mai 1840, laissant derrière lui une légende qui continue de fasciner le monde de la musique classique.
+
+###### Archives questions
+
+Quel musicien a révolutionné la technique du violon avec ses [[24 Caprices pour violon]] publiés en 1819, qui sont encore considérés comme l'une des œuvres les plus difficiles du répertoire violonistique ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel violoniste et compositeur italien du [[XIXe siècle]] était surnommé le "diable du violon" en raison de ses techniques de jeu incroyables et de sa légende entourant un pacte avec le diable, étant né en 1782 et mort en 1840 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur et violoniste a introduit l'idée de l'artiste virtuose moderne et a inspiré des compositeurs comme [[Franz Liszt]] et [[Frédéric Chopin]] avec ses performances spectaculaires et ses compositions innovantes ? <!-- cm003 archivée 2026-11-23 -->
