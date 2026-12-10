@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Brokeback Mountain.md",
+                "file": "Cinéma/Joy.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Brokeback Mountain.md",
+                "file": "Cinéma/Joy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Brokeback Mountain"
+              "title": "Joy"
             }
           }
         ],
@@ -364,6 +364,19 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
+    "Cinéma/Brokeback Mountain.md",
+    "Musique/Olivier Messiaen.md",
+    "Littérature/Georges Perec.md",
+    "Littérature/Chateaubriand.md",
+    "Cinéma/Whiplash.md",
+    "Cinéma/Vol au-dessus d'un nid de coucou.md",
+    "Cinéma/Vin Diesel.md",
+    "Cinéma/Scarface.md",
+    "Cinéma/Lino Ventura.md",
+    "Cinéma/Joy.md",
+    "Cinéma/Impitoyable.md",
+    "Cinéma/Francis Veber.md",
+    "Cinéma/Colin Firth.md",
     "Cinéma/Black Swan.md",
     "attachments/Pasted image 20261209182851.png",
     "Cinéma/The Revenant.md",
@@ -386,20 +399,7 @@
     "Cinéma/Simone Signoret.md",
     "Cinéma/Philippe Noiret.md",
     "Cinéma/La Vie et rien d'autre.md",
-    "Gastronomie/Coco de Paimpol.md",
-    "Culture générale/Noiret.md",
-    "Géographie/Côte de Lumière.md",
-    "Cinéma/Louis Malle.md",
-    "Cinéma/Ewan McGregor.md",
-    "Cinéma/Annabelle.md",
-    "Architecture/Palais de l'Électricité.md",
-    "Architecture/Gherkin.md",
-    "Cinéma/Le Crime de l'Orient-Express.md",
     "attachments/Pasted image 20261208142017.png",
-    "Cinéma/Conjuring.md",
-    "Culture générale/système autoroutier inter-États.md",
-    "Cinéma/Le Labyrinthe de Pan.md",
-    "Cinéma/La Boum.md",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",
