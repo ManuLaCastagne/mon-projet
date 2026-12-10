@@ -4,6 +4,9 @@ tags:
   - États-Unis
   - Années_1920
   - XXe
+aliases:
+  - Oscars
+  - Oscar
 date:
   - 1929/05/16
 debut: 1929
