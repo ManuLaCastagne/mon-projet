@@ -37,7 +37,7 @@ Quel peintre est connu pour son tableau "[[Le Chariot de foin]]", une œuvre all
 
 [[Jérôme Bosch]], peintre néerlandais, est né en 1450 à [[Hertogenbosch]], une ville à laquelle il doit son nom. 
 
-Il est surtout connu pour ses œuvres à la fois fantastiques et moralisatrices, comme le célèbre triptyque "Le Jardin des délices" créé entre 1490 et 1510, qui se trouve aujourd'hui au [[Musée du Prado]] à Madrid. 
+Il est surtout connu pour ses œuvres à la fois fantastiques et moralisatrices, comme le célèbre triptyque "Le Jardin des délices" créé entre 1490 et 1510, qui se trouve aujourd'hui au [[Musée du Prado]] à [[Madrid]]. 
 
 Un fait étonnant à propos de [[Jérôme Bosch]] est qu'il est l'un des rares artistes de son époque à avoir laissé très peu de documents personnels, rendant sa biographie mystérieuse et sujette à nombreuses spéculations. 
 

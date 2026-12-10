@@ -39,7 +39,7 @@ Quel long métrage, basé sur un roman de [[James Leo Herlihy]], met en scène l
 
 [[Macadam Cow-boy]] (VO : Midnight Cowboy), réalisé par [[John Schlesinger]], est un film dramatique emblématique sorti en 1969. 
 
-Il met en vedette [[Jon Voight]] dans le rôle de [[Joe Buck]], un jeune homme du Texas qui se rend à New York avec des rêves de devenir gigolo, et [[Dustin Hoffman]] dans le rôle de [[Ratso Rizzo]], un escroc de petite envergure. 
+Il met en vedette [[Jon Voight]] dans le rôle de [[Joe Buck]], un jeune homme du [[Texas]] qui se rend à New York avec des rêves de devenir gigolo, et [[Dustin Hoffman]] dans le rôle de [[Ratso Rizzo]], un escroc de petite envergure. 
 
 Fait étonnant, [[Macadam Cow-boy]] a remporté l'Oscar du meilleur film, malgré sa classification X, devenant ainsi le seul film avec cette restriction à remporter ce prix. 
 

@@ -29,7 +29,7 @@ revue_claude: 2026-11-23
 
 Dans quel film de [[Ridley Scott]] sorti en 1982 les décors sont-ils inspirés de l'œuvre de [[Edward Hopper]], notamment de son tableau "Nighthawks" ?
 
-En 1982, dans quel film de Ridley Scott un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants ?
+En 1982, dans quel film de [[Ridley Scott]] un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants ?
 
 Quel long-métrage de science-fiction culte, basé sur le roman de [[Philip K. Dick]], a connu plusieurs versions différentes depuis sa sortie initiale en 1982, y compris une "Final Cut" en 2007 ?
 

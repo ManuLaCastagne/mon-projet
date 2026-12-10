@@ -27,7 +27,7 @@ culture_g_justification: "Figure majeure de la IVe République, utile pour l’I
 
 ###### Questions
 
-En [[1954]], quel homme politique français a dirigé les négociations conduisant à la fin de la guerre d'Indochine avec les accords de Genève ?
+En [[1954]], quel homme politique français a dirigé les négociations conduisant à la fin de la guerre d'Indochine avec les accords de [[Genève]] ?
 
 Quel ancien président du [[Conseil des Ministres]] français a instauré le décret du 15 septembre [[1954]] fixant la consommation de [[vin]] à la cantine pour les enfants des écoles primaires à conditions précises ?
 
@@ -39,4 +39,4 @@ Quel ancien président du [[Conseil des Ministres]] français a instauré le dé
 
 Un fait notable et souvent méconnu est qu'en 1944, il s'évade de la prison de Clermont-Ferrand où il était détenu par le régime de Vichy, ce qui témoigne de son engagement résolu contre le nazisme et la collaboration de l'État français.
 
-Durant son gouvernement, il réussit l’exploit de négocier la fin de la guerre d'Indochine, signant les accords de Genève en 1954, ce qui mit fin à huit années de conflit.
+Durant son gouvernement, il réussit l’exploit de négocier la fin de la guerre d'Indochine, signant les accords de [[Genève]] en 1954, ce qui mit fin à huit années de conflit.

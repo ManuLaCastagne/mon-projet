@@ -36,7 +36,7 @@ Quel fleuve russe arrose Iaroslavl, Kazan, Samara et Volgograd ?
 
 Quel fleuve est relié au Don par un canal qui permet d'atteindre la mer Noire ?
 
-Quel fleuve prend sa source dans les collines de Valdaï, entre Moscou et Saint-Pétersbourg, et se jette dans la mer Caspienne ?
+Quel fleuve prend sa source dans les collines de Valdaï, entre [[Moscou]] et [[Saint-Pétersbourg]], et se jette dans la mer Caspienne ?
 
 ###### Description
 

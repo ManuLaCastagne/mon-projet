@@ -33,7 +33,7 @@ Quelle capitale s'appelait Titograd de [[1946]] à [[1992]] ?
 
 ###### Description
 
-[[Podgorica]] est la capitale et la plus grande ville du [[Monténégro]], située au cœur des Balkans. Historiquement, elle a été connue sous le nom de [[Titograd]] de 1946 à 1992, en l'honneur du président yougoslave [[Josip Broz Tito]]. La ville est traversée par la rivière [[Morača]], offrant un cadre pittoresque et abritant de nombreux sites culturels et historiques. En 2006, [[Podgorica]] est devenue la capitale d'un [[Monténégro]] indépendant, après le référendum qui a officialisé la séparation d'avec la [[Serbie]].
+[[Podgorica]] est la capitale et la plus grande ville du [[Monténégro]], située au cœur des [[Balkans]]. Historiquement, elle a été connue sous le nom de [[Titograd]] de 1946 à 1992, en l'honneur du président yougoslave [[Josip Broz Tito]]. La ville est traversée par la rivière [[Morača]], offrant un cadre pittoresque et abritant de nombreux sites culturels et historiques. En 2006, [[Podgorica]] est devenue la capitale d'un [[Monténégro]] indépendant, après le référendum qui a officialisé la séparation d'avec la [[Serbie]].
 
 ###### Archives questions
 

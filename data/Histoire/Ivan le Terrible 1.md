@@ -28,11 +28,11 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel grand-prince de Moscou fut couronné en 1547 premier tsar de Russie ?
+Quel grand-prince de [[Moscou]] fut couronné en 1547 premier tsar de Russie ?
 
 Quel souverain a instauré l'[[opritchnina]], un régime de terreur avec une police secrète, en [[1565]] ? <!-- score: 6 -->
 
-Quel dirigeant a commandé la construction de la [[Cathédrale Saint-Basile-le-Bienheureux]] à Moscou pour célébrer la conquête de [[Kazan]] en [[1552]] ?
+Quel dirigeant a commandé la construction de la [[Cathédrale Saint-Basile-le-Bienheureux]] à [[Moscou]] pour célébrer la conquête de [[Kazan]] en [[1552]] ?
 
 ###### Description
 

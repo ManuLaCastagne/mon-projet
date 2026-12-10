@@ -20,7 +20,7 @@ culture_g_justification: "Plante emblématique des bassins, liée au lotus, à l
 
 ###### Questions
 
-Quelle plante comporte une variété, la Victoria d'Amazonie, dont les feuilles évoquent de grands moules à tarte ?
+Quelle plante comporte une variété, la Victoria d'[[Amazonie]], dont les feuilles évoquent de grands moules à tarte ?
 
 Quelle plante se prénomme aussi "lotus d'eau" ou "lys d'eau" ?
 

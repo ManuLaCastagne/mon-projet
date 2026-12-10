@@ -30,7 +30,7 @@ culture_g_justification: "L’Escurial est un grand site historique et architect
 
 ###### Questions
 
-A la fois palais et monastère, situé en Espagne au pied de la [[Sierra de Guadarrama]], mon plan en forme de gril rappelle le martyr de saint Laurent. Palais construit sur les ordres de Philippe II au nord-ouest de Madrid.
+A la fois palais et monastère, situé en Espagne au pied de la [[Sierra de Guadarrama]], mon plan en forme de gril rappelle le martyr de saint Laurent. Palais construit sur les ordres de Philippe II au nord-ouest de [[Madrid]].
 
 Quel bâtiment, construit entre 1563 et 1584, est souvent considéré comme un chef-d'œuvre de l'architecture de la Renaissance en [[Espagne]] ?
 

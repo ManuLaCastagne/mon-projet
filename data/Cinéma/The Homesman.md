@@ -35,7 +35,7 @@ Quel long métrage, basé sur le roman éponyme de [[Glendon Swarthout]], prése
 
 [[The Homesman]], réalisé par [[Tommy Lee Jones]] en [[2014]], est un western dramatique qui raconte l'histoire poignante d'une pionnière, jouée par [[Hilary Swank]], chargée de transporter trois femmes souffrant de troubles mentaux à travers le Nebraska. 
 
-Bien que [[Tommy Lee Jones]] soit né à [[San Saba]], une petite ville du Texas, il a pourtant choisi de situer le tournage dans les vastes paysages du [[Nouveau-Mexique]], dans le but de capturer l'essence sauvage et inhospitalière de l'Ouest américain.
+Bien que [[Tommy Lee Jones]] soit né à [[San Saba]], une petite ville du [[Texas]], il a pourtant choisi de situer le tournage dans les vastes paysages du [[Nouveau-Mexique]], dans le but de capturer l'essence sauvage et inhospitalière de l'Ouest américain.
 
 Un fait étonnant peu connu est que le film a été présenté en compétition officielle au [[Festival de Cannes]] en [[2014]], mais il est passé relativement inaperçu en raison de la forte compétition cette année-là.
 

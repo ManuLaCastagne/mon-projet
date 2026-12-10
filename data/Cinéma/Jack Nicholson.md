@@ -37,7 +37,7 @@ Quel acteur a refusé un rôle majeur dans le film [[Le Parrain]] de [[Francis F
 
 [[Jack Nicholson]] est un acteur, réalisateur et scénariste américain, né le 22 avril 1937 à [[Neptune City]], dans le [[New Jersey]]. 
 
-Il a remporté trois [[Oscars]] tout au long de sa carrière, ce qui le place parmi les acteurs les plus récompensés de cette cérémonie avec ses victoires pour "Vol au-dessus d'un nid de coucou" en 1976, "Tendres Passions" en 1984, et "Pour le pire et pour le meilleur" en 1998. 
+Il a remporté trois [[Oscars]] tout au long de sa carrière, ce qui le place parmi les acteurs les plus récompensés de cette cérémonie avec ses victoires pour "[[Vol au-dessus d'un nid de coucou]]" en 1976, "Tendres Passions" en 1984, et "Pour le pire et pour le meilleur" en 1998. 
 
 Un fait étonnant à propos de [[Jack Nicholson]] est qu'il a découvert à l'âge de 37 ans que la femme qu'il croyait être sa sœur, [[June Nicholson]], était en fait sa mère, un secret révélé par la revue [[Time]] en 1974. 
 

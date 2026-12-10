@@ -27,7 +27,7 @@ culture_g_justification: "Imprimeur et humaniste important de la Renaissance fra
 
 ###### Questions
 
-Quel humaniste et imprimeur français mort à Genève en 1559 est l'auteur d'un trésor de la langue latine ?
+Quel humaniste et imprimeur français mort à [[Genève]] en 1559 est l'auteur d'un trésor de la langue latine ?
 
 Quel imprimeur français renommé du XVIème siècle, connu pour sa traduction de la [[Bible]] en langue française, a été poursuivi en 1550 par la [[Sorbonne]] pour ses opinions réformistes ? 
 
@@ -43,4 +43,4 @@ En [[1539]], il devint l'imprimeur royal pour le latin et fut ainsi chargé de p
 
 Bien que largement connu pour son Dictionarium Latinum, un de ses accomplissements les plus surprenants est qu'il fut le premier à diviser le [[Nouveau Testament]] en versets en [[1551]], une innovation qui demeure standard aujourd'hui dans l'édition biblique. 
 
-Après avoir subi de fortes pressions de la faculté de théologie de Paris pour ses sympathies envers la Réforme protestante, il quitta Paris et s'installa à Genève en [[1550]], où il continua son travail d'imprimeur jusqu'à sa mort en [[1559]].
+Après avoir subi de fortes pressions de la faculté de théologie de Paris pour ses sympathies envers la Réforme protestante, il quitta Paris et s'installa à [[Genève]] en [[1550]], où il continua son travail d'imprimeur jusqu'à sa mort en [[1559]].

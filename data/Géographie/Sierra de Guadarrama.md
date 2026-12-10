@@ -31,7 +31,7 @@ revue_claude: 2026-12-09
 ![[Carte_Sierra de Guadarrama.png]]
 ###### Questions
 
-Quel massif montagneux, partagé entre la communauté de Madrid et la Castille-et-León, est devenu parc national en 2013 ?
+Quel massif montagneux, partagé entre la communauté de [[Madrid]] et la Castille-et-León, est devenu parc national en 2013 ?
 
 Quelle chaîne de montagnes espagnole [[Antonio Machado]] a-t-il célébrée dans d'innombrables poèmes ?
 

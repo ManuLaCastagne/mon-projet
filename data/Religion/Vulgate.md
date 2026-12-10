@@ -35,6 +35,6 @@ Quel est le nom de la traduction de la [[Bible]] qui a été la source principal
 
 ###### Description
 
-La [[Vulgate]] est la traduction latine de la Bible réalisée principalement par [[Jérôme de Stridon]] entre 382 et 405 après J.-C., un pilier essentiel du christianisme occidental. Né à [[Stridon]], une ville dont l'emplacement exact est incertain mais qui se situait quelque part dans les Balkans, Jérôme a été missionné par le pape [[Damase Ier]] pour créer ce texte, lequel allait devenir la version officielle des Écritures pour l'[[Église catholique]] romaine.
+La [[Vulgate]] est la traduction latine de la Bible réalisée principalement par [[Jérôme de Stridon]] entre 382 et 405 après J.-C., un pilier essentiel du christianisme occidental. Né à [[Stridon]], une ville dont l'emplacement exact est incertain mais qui se situait quelque part dans les [[Balkans]], Jérôme a été missionné par le pape [[Damase Ier]] pour créer ce texte, lequel allait devenir la version officielle des Écritures pour l'[[Église catholique]] romaine.
 
 Un fait surprenant concernant la [[Vulgate]] est qu'elle fut exprimée pour la première fois dans un langage plus simple et courant pour le peuple, ce qui lui a valu son nom signifiant "édition pour le peuple". En 1546, lors du [[Concile de Trente]], l'Église catholique déclara la [[Vulgate]] comme la seule version authentique de la Bible, marquant ainsi un tournant décisif dans l'histoire des textes religieux.

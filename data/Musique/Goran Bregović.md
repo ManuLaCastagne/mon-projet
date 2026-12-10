@@ -40,7 +40,7 @@ Quel ancien leader du groupe [[Bijelo Dugme]] a fondé l'Orchestre des mariages 
 
 [[Goran Bregović]] est un musicien et compositeur bosniaque particulièrement renommé pour ses contributions au cinéma, notamment pour ses bandes originales des films d'[[Emir Kusturica]] tels que "Le Temps des Gitans" en 1988. 
 
-En 1995, il a enregistré l'album "Underground" qui a connu un succès mondial et a fait de [[Goran Bregović]] une figure emblématique de la musique des Balkans. 
+En 1995, il a enregistré l'album "Underground" qui a connu un succès mondial et a fait de [[Goran Bregović]] une figure emblématique de la musique des [[Balkans]]. 
 
 Fait étonnant : en 1974, avant sa carrière solo, Goran a fondé le groupe de rock yougoslave [[Bijelo Dugme]], qui est devenu l'un des groupes les plus populaires en Yougoslavie et il a vendu plus de 4 millions d'albums, ce qui constitue un record dans l'ex-Yougoslavie. 
 

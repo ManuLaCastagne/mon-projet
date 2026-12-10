@@ -28,7 +28,7 @@ culture_g_justification: Classique universel du thriller, incontournable pour le
 
 Quel film de [[Jonathan Demme]] a remporté l'Oscar du meilleur film en 1992 ?
 
-En 1991, dans quel film de Jonathan Demme avec Jodie Foster, Anthony Hopkins incarne-t-il l'inquiétant Hannibal Lecter ?
+En 1991, dans quel film de Jonathan Demme avec [[Jodie Foster]], [[Anthony Hopkins]] incarne-t-il l'inquiétant [[Hannibal Lecter]] ?
 
 Quel thriller psychologique sorti en 1991 met en scène le personnage du [[Docteur Hannibal Lecter]], interprété par [[Anthony Hopkins]] ?
 

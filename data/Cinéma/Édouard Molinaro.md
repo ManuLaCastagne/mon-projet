@@ -35,6 +35,6 @@ Quel réalisateur, nommé en 1980 aux Oscars du meilleur réalisateur et du meil
 
 ###### Description
 
-Édouard Molinaro, né le 13 mai 1928 à Bordeaux et mort le 7 décembre 2013 à Paris, est un réalisateur et scénariste français qui alterne très tôt cinéma et télévision. Il doit ses plus grands succès à des comédies comme « Mon oncle Benjamin » (1969) avec [[Jacques Brel]] et Claude Jade.
+Édouard Molinaro, né le 13 mai 1928 à Bordeaux et mort le 7 décembre 2013 à Paris, est un réalisateur et scénariste français qui alterne très tôt cinéma et télévision. Il doit ses plus grands succès à des comédies comme « Mon oncle Benjamin » (1969) avec [[Jacques Brel]] et [[Claude Jade]].
 
-Sa carrière est marquée par de nombreuses adaptations théâtrales, dont « Oscar » avec [[Louis de Funès]] dont deux scénarisées par [[Francis Veber]] : « [[L'Emmerdeur]] » (1973), avec Brel et [[Lino Ventura]], et « [[La Cage aux folles]] », adaptée de la pièce de Jean Poiret, avec [[Michel Serrault]] et [[Ugo Tognazzi]], grand succès en France, en Belgique et aux États-Unis. Il est nommé en 1980 aux Oscars du meilleur réalisateur et du meilleur scénario adapté.
+Sa carrière est marquée par de nombreuses adaptations théâtrales, dont « Oscar » avec [[Louis de Funès]] dont deux scénarisées par [[Francis Veber]] : « [[L'Emmerdeur]] » (1973), avec Brel et [[Lino Ventura]], et « [[La Cage aux folles]] », adaptée de la pièce de [[Jean Poiret]], avec [[Michel Serrault]] et [[Ugo Tognazzi]], grand succès en France, en Belgique et aux États-Unis. Il est nommé en 1980 aux Oscars du meilleur réalisateur et du meilleur scénario adapté.

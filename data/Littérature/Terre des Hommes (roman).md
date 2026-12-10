@@ -28,7 +28,7 @@ culture_g_justification: "Œuvre importante de Saint-Exupéry, utile pour l’av
 
 ###### Questions
 
-Quel livre de [[Antoine de Saint-Exupéry]], publié en 1939, tire son titre du chapitre III de [[Pensées]] de [[Blaise Pascal]] et relate de son crash dans le Sahara ? <!-- score: 3 -->
+Quel livre de [[Antoine de Saint-Exupéry]], publié en 1939, tire son titre du chapitre III de [[Pensées]] de [[Blaise Pascal]] et relate de son crash dans le [[Sahara]] ? <!-- score: 3 -->
 
 Dans quel ouvrage trouve-t-on une célèbre citation de [[Saint-Exupéry]] qui débute par "[[Être homme, c'est précisément être responsable]]" ?
 

@@ -33,7 +33,7 @@ Quel chorégraphe a largement contribué à l'âge d'or du [[Ballet Impérial Ru
 
 Quel danseur français, né en 1818, s'est installé en [[Russie]] pour y devenir maître de ballet en chef du [[Théâtre Mariinsky]] à [[Saint-Pétersbourg]] ?
 
-De 1869 à 1904, quel danseur et chorégraphe français fut maître de ballet au Théâtre impérial de Saint-Pétersbourg ?
+De 1869 à 1904, quel danseur et chorégraphe français fut maître de ballet au Théâtre impérial de [[Saint-Pétersbourg]] ?
 
 Quel artiste est à l'origine de la production de plus de 50 ballets dont [[La Bayadère]] en 1877, marquant un tournant dans l'histoire du [[ballet classique]] ? <!-- score: 3 -->
 

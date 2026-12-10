@@ -32,7 +32,7 @@ culture_g_justification: "Capitale croate classique pour la géographie europée
 ![[Carte_Zagreb.png]]
 ###### Questions
 
-Quelle ville a été choisie pour accueillir l'exposition universelle de 2024 mettant en avant l'architecture et le développement durable dans les Balkans ?  
+Quelle ville a été choisie pour accueillir l'exposition universelle de 2024 mettant en avant l'architecture et le développement durable dans les [[Balkans]] ?  
 
 Quelle ville est traversée par la rivière [[Sava]], qui est la plus grande rivière de Croatie et l'une des influentes de la région d'Europe du Sud-Est ?  
 

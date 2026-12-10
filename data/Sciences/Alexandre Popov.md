@@ -41,7 +41,7 @@ revue_claude: 2026-11-25
 
 Quel physicien présente le 7 mai 1895, à la Société russe de physique et de chimie de [[Saint-Pétersbourg]], un récepteur capable de détecter les signaux d'un émetteur à étincelles ?
 
-Quel physicien russe installe en juillet 1895, sur les toits de l'Institut forestier de Saint-Pétersbourg, un récepteur qui détecte un orage distant de 50 km ?
+Quel physicien russe installe en juillet 1895, sur les toits de l'Institut forestier de [[Saint-Pétersbourg]], un récepteur qui détecte un orage distant de 50 km ?
 
 Quel physicien russe transmet en mars 1896 des ondes radio entre différents bâtiments du campus de [[Saint-Pétersbourg]] ?
 

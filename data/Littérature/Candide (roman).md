@@ -30,7 +30,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quel conte philosophique de [[Voltaire]], paru à Genève en 1759, s'est vendu à six mille exemplaires en un mois ?
+Quel conte philosophique de [[Voltaire]], paru à [[Genève]] en 1759, s'est vendu à six mille exemplaires en un mois ?
 
 Dans quel conte de [[Voltaire]] le philosophe [[Pangloss]] enseigne-t-il que tout est au mieux dans le meilleur des mondes possibles ?
 

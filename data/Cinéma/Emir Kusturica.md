@@ -35,7 +35,7 @@ Quel réalisateur a été fait [[Chevalier]] de la [[Légion d'honneur]] en Fran
 
 ###### Description
 
-[[Emir Kusturica]] est un cinéaste et musicien serbe né en 1954 à [[Sarajevo]], en [[Bosnie-Herzégovine]], réputé pour son style cinématographique éclatant et son habileté à explorer les complexités culturelles des Balkans. 
+[[Emir Kusturica]] est un cinéaste et musicien serbe né en 1954 à [[Sarajevo]], en [[Bosnie-Herzégovine]], réputé pour son style cinématographique éclatant et son habileté à explorer les complexités culturelles des [[Balkans]]. 
 
 Il a remporté deux fois la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]], en 1985 pour le film "[[Papa est en voyage d'affaires]]" et en 1995 pour "[[Underground]]", un exploit rare et prestigieux.
 

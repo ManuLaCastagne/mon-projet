@@ -30,4 +30,4 @@ Quel est le nom des personnes qui produisent du caoutchouc naturel dans la régi
 
 Le terme "seringuero" désigne les travailleurs qui récoltent le latex des hévéas, des arbres à caoutchouc, dans la forêt amazonienne, notamment au [[Brésil]]. 
 
-Une figure emblématique du mouvement de protection de l'Amazonie et des droits des seringueiros est [[Chico Mendes]], qui a consacré sa vie à la lutte pour les droits des travailleurs et la préservation de la forêt, avant d'être assassiné en 1988. 
+Une figure emblématique du mouvement de protection de l'[[Amazonie]] et des droits des seringueiros est [[Chico Mendes]], qui a consacré sa vie à la lutte pour les droits des travailleurs et la préservation de la forêt, avant d'être assassiné en 1988. 

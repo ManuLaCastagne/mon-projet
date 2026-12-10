@@ -38,6 +38,6 @@ Quel athlète a subi des défaillances physiques lors de l'épreuve du 50 km mar
 
 Il a notamment établi un record du monde du 50 km marche en 2014 à [[Zurich]], avec un temps de 3 heures, 32 minutes et 33 secondes, record qui a longtemps été considéré comme imbattable. 
 
-Un fait étonnant à propos de [[Yohann Diniz]] est qu'il a poursuivi la compétition malgré une sévère déshydratation lors de l'épreuve des Championnats du monde en 2015 à Pékin.
+Un fait étonnant à propos de [[Yohann Diniz]] est qu'il a poursuivi la compétition malgré une sévère déshydratation lors de l'épreuve des Championnats du monde en 2015 à [[Pékin]].
 
 En 2007, il s'est illustré en devenant champion d'Europe de sa discipline, inscrivant ainsi son nom parmi les figures emblématiques de l'athlétisme français.

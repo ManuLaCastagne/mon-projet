@@ -30,7 +30,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel palais impérial de Pékin, construit entre 1406 et 1420 sur ordre de l'empereur Yongle, abrite aujourd'hui le musée du palais ?
+Quel palais impérial de [[Pékin]], construit entre 1406 et 1420 sur ordre de l'empereur Yongle, abrite aujourd'hui le musée du palais ?
 
 ###### Description
 

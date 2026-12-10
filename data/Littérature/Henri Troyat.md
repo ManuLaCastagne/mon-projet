@@ -37,7 +37,7 @@ Quel écrivain prolifique, ayant à son actif plus de 100 ouvrages, a commencé 
 
 ###### Description
 
-[[Henri Troyat]] est un écrivain prolifique de la langue française, rené sous le nom de [[Lev Tarassov]] en 1911, à Moscou. 
+[[Henri Troyat]] est un écrivain prolifique de la langue française, rené sous le nom de [[Lev Tarassov]] en 1911, à [[Moscou]]. 
 
 Fuyant la [[Révolution russe]], sa famille s'installe en France lorsqu'il a neuf ans, où il adaptera son nom et commencera sa longue carrière littéraire. 
 

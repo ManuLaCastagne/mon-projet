@@ -28,7 +28,7 @@ revue_claude: 2026-11-23
 
 ###### Questions
 
-En 1999, dans quel film de David Fincher avec Edward Norton et Brad Pitt des hommes se battent dans un club pour se libérer de leurs pulsions violentes ?
+En 1999, dans quel film de [[David Fincher]] avec [[Edward Norton]] et [[Brad Pitt]] des hommes se battent dans un club pour se libérer de leurs pulsions violentes ?
 
 Dans quel film de [[David Fincher]] sorti en 1999, le personnage principal se moque du monde en vendant du savon dans une scène mémorable qui inclut une citation hilarante sur les ordinateurs aussi bruyants qu'une [[mouche]] ?
 

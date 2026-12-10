@@ -36,7 +36,7 @@ Qui est connu pour avoir parcouru l'Afrique déguisé en Arabe, atteignant [[Tom
 
 [[René Caillé]] est un explorateur français né en 1799, connu pour être le premier Européen à avoir visité Tombouctou et en être revenu vivant, un exploit qu'il réalise en 1828. 
 
-Originaire de [[Mauzé-sur-le-Mignon]], il décide de partir à l'âge de 26 ans en Afrique de l'Ouest, se faisant passer pour un pèlerin musulman afin de pouvoir traverser le dangereux désert du Sahara. 
+Originaire de [[Mauzé-sur-le-Mignon]], il décide de partir à l'âge de 26 ans en Afrique de l'Ouest, se faisant passer pour un pèlerin musulman afin de pouvoir traverser le dangereux désert du [[Sahara]]. 
 
 Un fait étonnant est qu'il finance son périple extraordinaire avec seulement 2000 francs, une somme modique pour l'époque, ce qui souligne son incroyable détermination et débrouillardise. 
 

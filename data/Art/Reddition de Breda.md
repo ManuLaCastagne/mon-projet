@@ -44,4 +44,4 @@ Ce tableau représente la capitulation de la ville de [[Breda]] durant la Guerre
 
 Ce qui est étonnant, c'est que Velázquez n'était jamais allé à [[Breda]], il s'est donc basé sur des récits et des témoignages pour recréer la scène avec un réalisme surprenant. 
 
-En dépit de sa notoriété, il est intéressant de savoir que "Reddition de Breda" faisait partie d'une série de douze tableaux destinés à la décoration du [[Salon de la Real Academia de San Fernando]] à Madrid, ce qui témoigne de l'importance accordée à cet événement historique.
+En dépit de sa notoriété, il est intéressant de savoir que "Reddition de Breda" faisait partie d'une série de douze tableaux destinés à la décoration du [[Salon de la Real Academia de San Fernando]] à [[Madrid]], ce qui témoigne de l'importance accordée à cet événement historique.

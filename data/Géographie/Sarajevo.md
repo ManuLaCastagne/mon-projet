@@ -30,7 +30,7 @@ culture_g_justification: "Ville liée à l’attentat de 1914, aux Jeux olympiqu
 ![[Carte_Sarajevo.png]]
 ###### Questions
 
-Le 28 juin 1914, dans quelle ville des Balkans 'archiduc d'Autriche [[François-Ferdinand de Habsbourg]] a été assassiné ?
+Le 28 juin 1914, dans quelle ville des [[Balkans]] 'archiduc d'Autriche [[François-Ferdinand de Habsbourg]] a été assassiné ?
 
 Dans quelle ville historique se sont tenus les [[Jeux olympiques d'hiver]] de 1984 ? <!-- score: 3 -->
 
