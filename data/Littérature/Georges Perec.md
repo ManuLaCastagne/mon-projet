@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Georges Pérec
 tags: 
   - Littérature
   - France
@@ -38,7 +40,7 @@ Quel écrivain reçoit le prix Médicis 1978 pour « [[La Vie mode d'emploi]] »
 
 ###### Description
 
-[[Georges Pérec]] est un écrivain français incontournable né à Paris en 1936, connu pour ses œuvres où le jeu avec les contraintes formelles occupe une place centrale. 
+Georges Perec est un écrivain français incontournable né à Paris en 1936, connu pour ses œuvres où le jeu avec les contraintes formelles occupe une place centrale.
 
 Membre de l'[[Oulipo]], un collectif d'écrivains et mathématiciens, il a su repousser les limites de la créativité littéraire, notamment avec son livre "La Disparition", publié en 1969, qui ne contient pas la lettre 'e', ce qui constitue une prouesse linguistique impressionnante. 
 
@@ -49,3 +51,7 @@ Il a également remporté le [[Prix Renaudot]] en 1965 avec son premier roman "L
 ###### Archives questions
 
 Quel écrivain expérimental, connu pour son amour des contraintes littéraires, a publié en 1978 le roman [[La Vie mode d'emploi]], considéré comme un chef-d'œuvre du courant oulipien ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+[[Georges Perec]] est un écrivain français incontournable né à Paris en 1936, connu pour ses œuvres où le jeu avec les contraintes formelles occupe une place centrale. <!-- cm043 corrigée 2026-12-10 -->
