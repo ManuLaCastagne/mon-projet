@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Musique
   - Tennessee_Williams
   - États-Unis
@@ -8,22 +8,22 @@ date:
   - 1911/03/26
 debut: 1911
 fin: 1983
-indice_1 : 
+indice_1:
   - Un tramway nommé Désir
-indice_2 : 
+indice_2:
   - La Chatte sur un toit brûlant
-indice_3 : 
+indice_3:
   - La descente d'Orphée
-indice_4 : 
+indice_4:
   - Verre
-indice_5 : 
+indice_5:
   - Écrits pour le théâtre
-indice_6 : 
+indice_6:
   - Le dramaturge américain
 questions:
- - En 1985, quel dramaturge américain Johnny Hallyday évoque-t-il dans "Quelque chose de Tennessee"?
+  - En 1985, quel dramaturge américain Johnny Hallyday évoque-t-il dans "Quelque chose de Tennessee"?
 culture_g_score: 72
-culture_g_justification: "Dramaturge américain majeur, fréquemment relié à plusieurs pièces classiques, au cinéma et à la littérature anglophone."
+culture_g_justification: Dramaturge américain majeur, fréquemment relié à plusieurs pièces classiques, au cinéma et à la littérature anglophone.
 revue_claude: 2026-11-25
 ---
 ![Image de Tennessee Williams](https://upload.wikimedia.org/wikipedia/commons/7/78/Tennessee_Williams_NYWTS.jpg)
@@ -36,6 +36,7 @@ Quel dramaturge a reçu le prix Pulitzer en 1948 pour « [[Un tramway nommé Dé
 
 Quel dramaturge américain a écrit « [[La Chatte sur un toit brûlant]] », prix Pulitzer 1955 ?
 
+En 1985, quel dramaturge américain [[Johnny Hallyday]] évoque-t-il dans "Quelque chose de Tennessee"?
 ###### Description
 
 [[Tennessee Williams]], de son vrai nom Thomas Lanier Williams, est un dramaturge américain né en 1911 à [[Columbus (Mississippi)]]. 

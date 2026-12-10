@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cinéma/Le Silence des agneaux.md",
+                "file": "Littérature/Tennessee Williams.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -191,12 +191,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cinéma/Le Silence des agneaux.md",
+                "file": "Littérature/Tennessee Williams.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Le Silence des agneaux"
+              "title": "Tennessee Williams"
             }
           }
         ],
@@ -364,8 +364,13 @@
   },
   "active": "d8019716ed13c276",
   "lastOpenFiles": [
-    "Histoire/Hannibal Lecter.md",
+    "Cinéma/L'Homme au masque de fer.md",
+    "attachments/Pasted image 20261210120702.png",
+    "Cinéma/Gandhi.md",
+    "Cinéma/Ben Kingsley.md",
+    "attachments/Pasted image 20261210120540.png",
     "Cinéma/Le Silence des agneaux.md",
+    "Histoire/Hannibal Lecter.md",
     "attachments/Pasted image 20261210115619.png",
     "Cinéma/Yves Montand.md",
     "Cinéma/Coup de torchon.md",
@@ -392,14 +397,9 @@
     "Cinéma/Men in Black.md",
     "Cinéma/Tommy Lee Jones.md",
     "attachments/Pasted image 20261209182231.png",
-    "Cinéma/L'Emmerdeur.md",
     "attachments/Pasted image 20261209181824.png",
-    "Cinéma/Fight club.md",
     "attachments/Pasted image 20261209181711.png",
-    "Cinéma/Le Cercle des poètes disparus.md",
     "attachments/Pasted image 20261209181311.png",
-    "attachments/Pasted image 20261209181146.png",
-    "attachments/Pasted image 20261209180530.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",

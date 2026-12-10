@@ -32,7 +32,7 @@ En 1991, dans quel film de Jonathan Demme avec Jodie Foster, Anthony Hopkins inc
 
 Quel thriller psychologique sorti en 1991 met en scène le personnage du [[Docteur Hannibal Lecter]], interprété par [[Anthony Hopkins]] ?
 
-Quel film de [[Jodie Foster]] et [[Anthony Hopkins]] a été couronné par les cinq plus prestigieux Oscars lors de la 64e cérémonie ?
+Quel film de [[Jodie Foster]] et [[Anthony Hopkins]] a été *couronné* par les cinq plus prestigieux Oscars lors de la 64e cérémonie ?
 
 ###### Description
 

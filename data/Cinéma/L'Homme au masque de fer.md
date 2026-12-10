@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - France
   - Années_1990
@@ -7,26 +7,26 @@ tags:
 date:
   - 1998/03/12
 debut: 1998
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Leonardo DiCaprio
-indice_2 : 
+indice_2:
   - Alexandre Dumas
-indice_3 : 
+indice_3:
   - prisonnier mystérieux
-indice_4 : 
+indice_4:
   - jumeau caché
-indice_5 : 
+indice_5:
   - roi Louis XIV
-indice_6 : 
+indice_6:
   - forteresse de l'île Sainte-Marguerite
 questions:
- - En 1998, dans quel film de cape et d'épée, mettant en scène un mystérieux prisonnier au visage dissimulé, DiCaprio incarne-t-il le roi Louis XIV?
+  - En 1998, dans quel film de cape et d'épée, mettant en scène un mystérieux prisonnier au visage dissimulé, DiCaprio incarne-t-il le roi Louis XIV?
 culture_g_score: 72
-culture_g_justification: "Sujet associé à un mystère historique, à Alexandre Dumas, à Louis XIV et à de nombreuses adaptations cinématographiques."
+culture_g_justification: Sujet associé à un mystère historique, à Alexandre Dumas, à Louis XIV et à de nombreuses adaptations cinématographiques.
 revue_claude: 2026-11-24
 ---
-![Image de Homme au masque de fer](https://upload.wikimedia.org/wikipedia/commons/0/0b/L%27HOMME_AU_MASQUE_DE_FER%2C_G.27780.jpg)
+![[Pasted image 20261210120702.png]]
 
 ###### Questions
 
