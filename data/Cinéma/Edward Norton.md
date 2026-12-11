@@ -24,7 +24,7 @@ questions:
  - Dans ce film de David Fincher,  quel acteur américain incarne le narrateur qui deviendra membre du Fight club ?
 culture_g_score: 76
 culture_g_justification: "Acteur associé à plusieurs films très questionnés comme Fight Club, American History X et Moonrise Kingdom."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-11
 ---
 ![Image de Edward Norton](https://upload.wikimedia.org/wikipedia/commons/3/35/Ed_Norton_Shankbone_Metropolitan_Opera_2009.jpg)
 
@@ -36,9 +36,13 @@ Quel acteur passe ses dernières 24 heures de liberté avant la prison dans [[La
 
 Quel acteur prête sa voix au chien Rex dans [[L'Île aux chiens]] (2018) de [[Wes Anderson]] ?
 
+Quel acteur incarne Bruce Banner dans « [[L'Incroyable Hulk (film)|L'Incroyable Hulk]] » (2008) de [[Louis Leterrier]], avant que [[Mark Ruffalo]] ne reprenne le rôle à partir d'« [[Avengers]] » ? <!-- cm043 enrichissement 2026-12-11 -->
+
 ###### Description
 
 [[Edward Norton]] est un acteur, réalisateur et producteur américain né en 1969 à [[Boston]], [[Massachusetts]]. Il se fait connaître du grand public grâce à son rôle dans le film [[Primal Fear]] (Peur Primale) en 1996, pour lequel il reçoit une nomination à l'Oscar du meilleur acteur dans un second rôle. Norton obtient ensuite une renommée mondiale avec son rôle emblématique dans [[Fight Club]] de [[David Fincher]], sorti en 1999. En 2014, il reçoit une nouvelle nomination aux Oscars pour son interprétation dans le film [[Birdman]] d'[[Alejandro González Iñárritu]], affirmant ainsi son statut d'acteur de talent dans le paysage cinématographique contemporain.
+
+En 2008, il incarne Bruce Banner, alias [[Hulk]], dans « [[L'Incroyable Hulk (film)|L'Incroyable Hulk]] » de [[Louis Leterrier]], dont il participe aussi à l'écriture ; la collaboration avec [[Marvel]] s'avère houleuse et, au début des années 2010, Marvel Studios confie le rôle à [[Mark Ruffalo]], qui le reprend à partir d'« [[Avengers]] » (2012). <!-- cm043 enrichissement 2026-12-11 -->
 
 ###### Archives questions
 
