@@ -23,7 +23,8 @@ indice_6 :
 culture_g_score: 80
 culture_g_justification: "Classique américain incontournable, associé à Dustin Hoffman, Mike Nichols, Simon and Garfunkel et aux bouleversements des années 1960."
 ---
-![Image de Le Lauréat](https://upload.wikimedia.org/wikipedia/commons/b/b8/Joachim_de_Laur%C3%A9at_Valli%C3%A8re.jpg)
+![Image de Le Lauréat](https://upload.wikimedia.org/wikipedia/commons/2/25/Charles_Webb_%281963%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b8/Joachim_de_Laur%C3%A9at_Valli%C3%A8re.jpg -->
 
 ###### Questions
 

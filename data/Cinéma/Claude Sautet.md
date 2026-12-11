@@ -25,7 +25,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Cinéaste majeur du cinéma français, fréquemment associé aux Choses de la vie, aux acteurs français et à plusieurs classiques."
 ---
-![Image de Claude Sautet](https://upload.wikimedia.org/wikipedia/commons/4/4c/Claude_Sautet_tombe.jpg)
+![Image de Claude Sautet](https://upload.wikimedia.org/wikipedia/commons/d/d6/Tombe_de_Claude_Sautet_%281924%E2%80%932000%29_4.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4c/Claude_Sautet_tombe.jpg -->
 
 ###### Questions
 

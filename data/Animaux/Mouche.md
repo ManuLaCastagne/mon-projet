@@ -18,7 +18,8 @@ questions:
 culture_g_score: 60
 culture_g_justification: "Insecte universellement familier, mobilisable en génétique et en biomimétisme, mais d’importance culturelle intrinsèque modeste."
 ---
-![Image de Mouche](https://upload.wikimedia.org/wikipedia/commons/d/d8/Yohanna_Petros_Mouche%2C_Jordan_-_Aug_24%2C_2019_02.jpg)
+![Image de Mouche](https://upload.wikimedia.org/wikipedia/commons/0/0a/Mouche_%C3%A0_tete_rouge.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d8/Yohanna_Petros_Mouche%2C_Jordan_-_Aug_24%2C_2019_02.jpg -->
 
 ###### Questions
 

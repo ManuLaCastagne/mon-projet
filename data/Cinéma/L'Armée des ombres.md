@@ -25,7 +25,8 @@ questions:
 culture_g_score: 84
 culture_g_justification: "Chef-d'œuvre du cinéma français et référence sur la Résistance, reliant Melville, Joseph Kessel, la Seconde Guerre mondiale et l'histoire nationale."
 ---
-![Image de L'Armée des ombres](https://upload.wikimedia.org/wikipedia/commons/a/a1/Dirty_Girl_2013_%289439306410%29.jpg)
+![Image de L'Armée des ombres](https://upload.wikimedia.org/wikipedia/commons/a/aa/Lino_Ventura_%E2%80%94_Il_Re_di_Poggioreale.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a1/Dirty_Girl_2013_%289439306410%29.jpg -->
 
 ###### Questions
 

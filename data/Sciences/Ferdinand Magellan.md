@@ -22,7 +22,8 @@ culture_g_score: 97
 culture_g_justification: "Explorateur incontournable, associé à la première circumnavigation, aux Grandes Découvertes, au Pacifique et à l’histoire maritime."
 ---
 
-![Image de Ferdinand Magellan](https://upload.wikimedia.org/wikipedia/commons/b/b6/Magellan_Railcar.JPG)
+![Image de Ferdinand Magellan](https://upload.wikimedia.org/wikipedia/commons/9/9c/Ferdinand_Magellan.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b6/Magellan_Railcar.JPG -->
 
 ###### Questions
 

@@ -25,7 +25,8 @@ questions:
 culture_g_score: 72
 culture_g_justification: "Comédie française culte et souvent citée pour Veber, Villeret, Pignon et ses répliques, mais d’impact surtout national."
 ---
-![Image de Le Dîner de Cons](https://upload.wikimedia.org/wikipedia/commons/a/a2/Genevi%C3%A8ve_Rochette_dans_Le_D%C3%AEner_de_cons.jpg)
+![Image de Le Dîner de Cons](https://upload.wikimedia.org/wikipedia/commons/0/04/Daniel_Pr%C3%A9vost_Jacques_Villeret_C%C3%A9sars.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a2/Genevi%C3%A8ve_Rochette_dans_Le_D%C3%AEner_de_cons.jpg -->
 
 ###### Questions
 

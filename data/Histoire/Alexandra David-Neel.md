@@ -22,6 +22,7 @@ questions:
  - En 1924, quelle exploratrice et écrivaine française est la 1re Européenne à pénétrer à Lhassa?
 culture_g_score: 64
 culture_g_justification: "Exploratrice, écrivaine et orientaliste associée à Lhassa, elle offre des angles géographiques, féminins et littéraires assez rentables."
+revue_claude: 2026-12-11
 ---
 ![Image de Alexandra David-Neel](https://upload.wikimedia.org/wikipedia/commons/8/8c/Alexandra_David-Neels.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Exploratrice, écrivaine et orientaliste associée à 
 
 Quelle aventurière française est connue pour avoir été la [[première femme]] occidentale à entrer dans la ville de [[Lhassa]], capitale du [[Tibet]], déguisée en pèlerine en [[1924]] ? 
 
-Quel écrivain et explorateur a écrit le livre célèbre "Voyage d'une Parisienne à [[Lhassa]]", détaillant son incroyable périple d'exploration à travers l'Asie dans les années [[1920]] ?
+Quelle orientaliste, compagne d'exploration du jeune lama [[Aphur Yongden]], son futur fils adoptif, publie en 1927 le récit de son voyage au [[Tibet]] ?
 
-Quel personnage féminin important est reconnu comme pionnière des études orientales et a obtenu la nationalité française après s'être mariée en [[1904]] avec le pianiste de renommée [[Philippe Neel]] ?
+Quelle exploratrice française, franc-maçonne et bouddhiste, se marie le 4 août 1904 à [[Tunis]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ En [[1924]], elle devient célèbre pour être la [[première femme]] occidental
 Maître du [[Bouddhisme]] et traductrice accomplie du [[Tibétain]], elle est également reconnue pour son œuvre littéraire, ayant écrit plus de trente livres sur ses aventures et ses études spirituelles. 
 
 Un fait peu connu est qu'elle a été faite [[Chevalier de la Légion d'honneur]] en [[1933]], prouvant l'impact exceptionnel de son travail malgré les barrières culturelles et géographiques de son temps.
+
+###### Archives questions
+
+Quel écrivain et explorateur a écrit le livre célèbre "Voyage d'une Parisienne à [[Lhassa]]", détaillant son incroyable périple d'exploration à travers l'Asie dans les années [[1920]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage féminin important est reconnu comme pionnière des études orientales et a obtenu la nationalité française après s'être mariée en [[1904]] avec le pianiste de renommée [[Philippe Neel]] ? <!-- cm003 remplacée 2026-11-23 -->

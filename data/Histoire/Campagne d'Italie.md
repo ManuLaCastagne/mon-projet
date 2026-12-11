@@ -36,7 +36,7 @@ Cette campagne a permis aux Français d'étendre leur influence en Italie et de 
 
 Un fait étonnant est que cette campagne a transformé [[Napoléon Bonaparte]] en héros national et lui a valu son surnom de « Petit Caporal », car il était régnant à seulement 26 ans, ce qui lui a assuré une popularité immense auprès des soldats comme de la population. 
 
-De plus, la campagne a abouti à la signature du traité de [[Campo-Formio]] le 17 octobre [[1797]], consacrant la fin de la [[Première Coalition]] et marquant un tournant décisif dans les guerres de la [[Révolution Française]].
+De plus, la campagne a abouti à la signature du traité de [[Campo-Formio]] le 17 octobre [[1797]], consacrant la fin de la [[Première Coalition]] et marquant un tournant décisif dans les guerres de la [[Révolution française]].
 
 ###### Archives questions
 

@@ -24,7 +24,8 @@ culture_g_score: 73
 culture_g_justification: "Série policière internationale très diffusée, régulièrement interrogée via ses profileurs, ses acteurs, ses personnages et ses intrigues."
 revue_claude: 2026-11-30
 ---
-![Image de Esprits criminels](https://upload.wikimedia.org/wikipedia/commons/6/68/Nos_criminels_%28microforme%29_-_un_mot_sur_la_potence_%28IA_cihm_04142%29.pdf)
+![Image de Esprits criminels](https://upload.wikimedia.org/wikipedia/commons/6/63/MandyPatinkin.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/68/Nos_criminels_%28microforme%29_-_un_mot_sur_la_potence_%28IA_cihm_04142%29.pdf -->
 
 ###### Questions
 

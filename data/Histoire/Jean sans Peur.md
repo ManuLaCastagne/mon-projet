@@ -22,6 +22,7 @@ questions:
  - En 1419, quel Duc de Bourgogne est assassiné lors d'une rencontre avec le futur Charles VII sur le pont de Montereau?
 culture_g_score: 67
 culture_g_justification: "Duc de Bourgogne central dans la guerre civile entre Armagnacs et Bourguignons, mais moins connu que les principales figures de la Guerre de Cent Ans."
+revue_claude: 2026-12-11
 ---
 ![Image de Jean sans Peur](https://upload.wikimedia.org/wikipedia/commons/a/a6/John_duke_of_burgundy.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Duc de Bourgogne central dans la guerre civile entre A
 
 Quel duc de Bourgogne fut assassiné sur le pont de [[Montereau]] en [[1419]] lors d'une rencontre avec le dauphin futur [[Charles VII]] ?
 
-Quel membre de la famille des [[Valois-Bourgogne]], né en [[1371]], est connu pour avoir commandé des troupes lors de la guerre des [[Armagnacs]] et [[Bourguignons]] contre les [[Armagnacs]] ?
+Quel duc de Bourgogne, né à [[Dijon]] le 28 mai 1371, fait assassiner en 1407 son rival [[Louis Ier d'Orléans|Louis d'Orléans]], frère du roi ?
 
 Quel duc, fils de [[Philippe le Hardi]], a gagné son surnom pour son courage lors de la bataille de [[Nicopolis]] en [[1396]] ?
 
@@ -40,3 +41,7 @@ Quel duc, fils de [[Philippe le Hardi]], a gagné son surnom pour son courage lo
 Fait étonnant, peu connu, [[Jean sans Peur]] est également reconnu pour son intérêt pour les sciences occultes et aurait invité des astrologues et alchimistes à sa cour, espérant obtenir un avantage mystique dans ses ambitions politiques. 
 
 Son règne abrupt se termine lorsque [[Jean sans Peur]] est assassiné en 1419 lors d'une réunion de paix supposée avec le [[dauphin Charles]], le futur [[Charles VII]], sur le pont de [[Montereau]], ajoutant une fin dramatique à sa vie déjà tumultueuse.
+
+###### Archives questions
+
+Quel membre de la famille des [[Valois-Bourgogne]], né en [[1371]], est connu pour avoir commandé des troupes lors de la guerre des [[Armagnacs]] et [[Bourguignons]] contre les [[Armagnacs]] ? <!-- cm003 remplacée 2026-11-23 -->

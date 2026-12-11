@@ -23,7 +23,8 @@ indice_6 :
 culture_g_score: 80
 culture_g_justification: "Épisode marquant de James Bond, associé à Adele, Daniel Craig, Javier Bardem et au cinquantenaire de la saga."
 ---
-![Image de Skyfall](https://upload.wikimedia.org/wikipedia/commons/2/2e/Skyfall_script.png)
+![Image de Skyfall](https://upload.wikimedia.org/wikipedia/commons/5/56/Skyfall_%28single%29_logo.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2e/Skyfall_script.png -->
 
 ###### Questions
 

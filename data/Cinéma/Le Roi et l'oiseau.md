@@ -26,7 +26,8 @@ culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre français de l’animation, relié à Prévert, Andersen, Grimault, l’histoire du cinéma et l’influence sur Miyazaki."
 revue_claude: 2026-11-23
 ---
-![Image de Le Roi et l'oiseau](https://upload.wikimedia.org/wikipedia/commons/2/22/Roi_et_l%27Oiseau_Bande_Originale.png)
+![Image de Le Roi et l'oiseau](https://upload.wikimedia.org/wikipedia/commons/7/74/B.Fi%C3%A9v%C3%A9-G%C3%A9meaux_1.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/22/Roi_et_l%27Oiseau_Bande_Originale.png -->
 
 ###### Questions
 

@@ -22,7 +22,8 @@ indice_6:
 culture_g_score: 87
 culture_g_justification: "Maître du surréalisme et du cinéma mondial, ouvrant sur Dalí, l’Espagne, le Mexique, Deneuve et de nombreux films majeurs."
 ---
-![Image de Luis Buñuel](https://upload.wikimedia.org/wikipedia/commons/1/1e/Luis_Bunuel.jpg)
+![Image de Luis Buñuel](https://upload.wikimedia.org/wikipedia/commons/d/df/Luis_Bu%C3%B1uel.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1e/Luis_Bunuel.jpg -->
 
 ###### Questions
 

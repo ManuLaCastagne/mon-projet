@@ -24,7 +24,8 @@ culture_g_score: 73
 culture_g_justification: "Acteur contemporain très exposé grâce à Dune, Marvel et Call Me by Your Name, mais dont l'importance historique reste limitée."
 revue_claude: 2026-12-11
 ---
-![Image de Timothée Chalamet](https://upload.wikimedia.org/wikipedia/commons/8/87/En-us-Timoth%C3%A9e_Chalamet.oga)
+![Image de Timothée Chalamet](https://upload.wikimedia.org/wikipedia/commons/b/bf/Timoth%C3%A9e_Chalamet_2017_Berlinale.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/87/En-us-Timoth%C3%A9e_Chalamet.oga -->
 
 ###### Questions
 

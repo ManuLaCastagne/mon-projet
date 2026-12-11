@@ -25,7 +25,8 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Acteur très identifiable par ses comédies, Kung Fu Panda, School of Rock et son activité musicale avec Tenacious D."
 ---
-![Image de Jack Black](https://upload.wikimedia.org/wikipedia/commons/e/ee/Jack_Black_-_Your_Actions_Save_Lives.ogv)
+![Image de Jack Black](https://upload.wikimedia.org/wikipedia/commons/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ee/Jack_Black_-_Your_Actions_Save_Lives.ogv -->
 
 ###### Questions
 

@@ -23,6 +23,7 @@ questions:
   - Le 11 mai 1745, lors de quelle bataille un officier français aurait-il lancé cette phrase  "Messieurs les Anglais, tirez les premiers!"?
 culture_g_score: 52
 culture_g_justification: "Victoire française de la guerre de Succession d’Autriche, surtout retenue pour la phrase légendaire sur les Anglais."
+revue_claude: 2026-12-11
 ---
 ![Image de Bataille de Fontenoy](https://upload.wikimedia.org/wikipedia/commons/9/96/Bataille_de_fontenoy_03266_Po%C3%ABme.jpg)
 
@@ -32,9 +33,9 @@ Le 11 mai 1745, lors de quelle bataille un officier français aurait-il lancé c
 
 Quel événement militaire s'est déroulé le 11 mai [[1745]] et a marqué une importante victoire française durant la [[Guerre de Succession d'Autriche]] ?
 
-Lors de quelle célèbre confrontation, le maréchal de [[Saxe]] a-t-il brillamment mené les troupes françaises contre les armées alliées de [[Grande-Bretagne]], des [[Pays-Bas autrichiens]] et du [[Saint-Empire]] ?
+Lors de quelle bataille Maurice de Saxe mène-t-il les troupes françaises contre les armées de Grande-Bretagne, des Provinces-Unies et du Hanovre ?
 
-Quel affrontement historique est célèbre pour l'échange de mots entre [[Lord Charles Hay]] et le [[comte d'Auteroche]], illustrant le fair-play des belligérants au milieu d'une bataille en mai [[1745]] ?
+Quelle bataille de 1745 se livre au sud-est de [[Tournai]], dans les [[Pays-Bas autrichiens]], alors que les Français assiègent la ville ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Cette bataille fut un moment décisif pour la France, marquant l'une des victoir
 Un fait étonnant est que, pendant ces affrontements, la tradition veut que le célèbre échange « [[Messieurs les Anglais]], tirez les premiers! » ait eu lieu, soulignant un sens de courtoisie et de bravoure qui caractérisa ce jour.
 
 Cette victoire permit à [[Louis XV]] d'asseoir temporairement son influence sur les [[Pays-Bas autrichiens]], illustrant l'habileté stratégique des forces françaises du XVIIIe siècle.
+
+###### Archives questions
+
+Quel affrontement historique est célèbre pour l'échange de mots entre [[Lord Charles Hay]] et le [[comte d'Auteroche]], illustrant le fair-play des belligérants au milieu d'une bataille en mai [[1745]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Lors de quelle célèbre confrontation, le maréchal de [[Saxe]] a-t-il brillamment mené les troupes françaises contre les armées alliées de [[Grande-Bretagne]], des [[Pays-Bas autrichiens]] et du [[Saint-Empire]] ? <!-- cm003 remplacée 2026-11-23 -->

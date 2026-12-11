@@ -28,7 +28,8 @@ revue_claude: 2026-12-02
 ---
 
 
-![Image de Et Dieu](https://cine-images.com/wp-content/uploads/2022/06/et-dieu-crea-la-femme-photo-exp-1.jpg)
+![Image de Et Dieu](https://upload.wikimedia.org/wikipedia/commons/3/3b/Movieland_Wax_Museum_Postcard_%2852383237277%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://cine-images.com/wp-content/uploads/2022/06/et-dieu-crea-la-femme-photo-exp-1.jpg -->
 
 ###### Questions
 

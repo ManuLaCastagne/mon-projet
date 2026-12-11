@@ -25,7 +25,8 @@ questions:
 culture_g_score: 96
 culture_g_justification: "Président français majeur de la Ve République, associé aux cohabitations, à la construction européenne, au socialisme et à plusieurs affaires d’État."
 ---
-![Image de François Mitterrand](https://upload.wikimedia.org/wikipedia/commons/6/6c/Quai_Fran%C3%A7ois-Mauriac_April_2011.jpg)
+![Image de François Mitterrand](https://upload.wikimedia.org/wikipedia/commons/3/3c/President_Fran%C3%A7ois_Mitterrand_in_1983.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6c/Quai_Fran%C3%A7ois-Mauriac_April_2011.jpg -->
 
 ###### Questions
 

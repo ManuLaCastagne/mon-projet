@@ -24,6 +24,7 @@ culture_g_justification: "Oscar du meilleur réalisateur pour Le Silence des agn
 creation: cm033
 revue_claude: 2026-12-10
 ---
+![Image de Jonathan Demme](https://upload.wikimedia.org/wikipedia/commons/c/ca/Jonathan_Demme_%28May_2015_small%29.JPG)
 
 ###### Questions
 

@@ -21,7 +21,8 @@ indice_6 :
 culture_g_score: 64
 culture_g_justification: "Série de guerre populaire associée à Robert Conrad, aux Corsair et au théâtre du Pacifique, avec une fréquence quiz modérée."
 ---
-![Image de Les Têtes brûlées](https://upload.wikimedia.org/wikipedia/commons/b/ba/Dorothy-m-wheeler-baa-baa-black-sheep-1916.jpg)
+![Image de Les Têtes brûlées](https://upload.wikimedia.org/wikipedia/commons/2/2e/Baa_Baa_Black_Sheep_1976.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/ba/Dorothy-m-wheeler-baa-baa-black-sheep-1916.jpg -->
 
 ###### Questions
 
