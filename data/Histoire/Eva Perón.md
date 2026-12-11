@@ -24,7 +24,7 @@ questions:
  - Quelle Argentine, première dame du pays de 46...
 culture_g_score: 80
 culture_g_justification: "Personnalité emblématique de l’Argentine, connue à la fois par la politique, le féminisme, le péronisme et la culture populaire."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-11
 ---
 ![Image de Eva Perón](https://upload.wikimedia.org/wikipedia/commons/f/f3/Museo_del_Bicentenario_-_%22Retrato_de_Juan_Domingo_Per%C3%B3n_y_Eva_Duarte%22%2C_Numa_Ayrinhac.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-12-01
 
 Quelle première dame argentine, surnommée « Evita », a joué un rôle politique majeur sous la présidence de son mari [[Juan Domingo Perón]] ?
 
-Quelle figure emblématique de l'[[Argentine]] a inspiré une comédie musicale à succès d'[[Andrew Lloyd Webber]] en [[1976]], qui a ensuite été adaptée en film en [[1996]] avec [[Madonna]] dans le rôle-titre ?
+Quelle première dame argentine inspire en 1975 une comédie musicale d'[[Andrew Lloyd Webber]] et [[Tim Rice]], adaptée au cinéma en 1996 avec [[Madonna]] dans le rôle-titre ?
 
 Quelle première dame argentine a créé en 1948 une fondation d'aide sociale qui porta son nom ?
 
@@ -51,3 +51,5 @@ Bien qu'elle ne soit jamais officiellement investie de ce titre, le peuple l'a s
 Qui a été la première dame d'Argentine, dont l'engagement en faveur des droits des femmes et des pauvres a conduit à la mise en place de la [[Fondation Eva Perón]] en [[1948]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel personnage historique argentin, souvent surnommé "Evita", a joué un rôle central dans la politique de son pays durant la présidence de son mari [[Juan Domingo Perón]] entre [[1946]] et [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle figure emblématique de l'[[Argentine]] a inspiré une comédie musicale à succès d'[[Andrew Lloyd Webber]] en [[1976]], qui a ensuite été adaptée en film en [[1996]] avec [[Madonna]] dans le rôle-titre ? <!-- cm003 remplacée 2026-11-23 -->

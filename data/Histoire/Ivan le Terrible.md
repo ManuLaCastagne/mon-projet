@@ -22,6 +22,7 @@ questions:
  - Au 16e siècle,  quel grand prince de Russie, 1er...
 culture_g_score: 80
 culture_g_justification: "Premier tsar de Russie et figure emblématique du XVIe siècle, régulièrement interrogée sur la terreur, l’expansion et la dynastie russe."
+revue_claude: 2026-12-11
 ---
 ![Image de Ivan le Terrible](https://upload.wikimedia.org/wikipedia/commons/7/71/Ivan_the_Terrible_and_Harsey.jpg)
 
@@ -31,7 +32,7 @@ Quel tsar de [[Russie]], connu pour être le premier à porter ce titre, a dirig
 
 En 1584, quel tsar de Russie, fils de [[Vassili III]] s'écroule mort au début d'une partie d'échecs ?
 
-Quel dirigeant controversé, célèbre pour son règne marqué par la terreur et sa création de la [[police secrète]] des [[opritchniki]], a été couronné en [[Moscou]] ?
+Quel tsar constitue en 1565 l'[[opritchnina]], domaine royal administré par sa police spéciale, les [[opritchnik]]i ?
 
 Quel souverain russe du XVIe siècle, à la personnalité complexe, est réputé pour avoir tué son propre fils lors d'une querelle en [[1581]] ?
 
@@ -44,3 +45,7 @@ Il est célèbre pour avoir instauré l'[[Opritchnina]], une politique de terreu
 Un fait étonnant sur [[Ivan le Terrible]] est qu'il a failli établir une alliance inattendue avec l'[[Angleterre]] en 1581, lorsqu'il proposa d'épouser [[Elisabeth Ire]], la reine d'Angleterre, ce qui fut rejeté par la reine. 
 
 [[Ivan le Terrible]] est également connu pour avoir construit la célèbre [[Cathédrale Saint-Basile]] à [[Moscou]] entre 1555 et 1561, laquelle est devenue un symbole iconique de l'architecture russe avec ses dômes multicolores.
+
+###### Archives questions
+
+Quel dirigeant controversé, célèbre pour son règne marqué par la terreur et sa création de la [[police secrète]] des [[opritchniki]], a été couronné en [[Moscou]] ? <!-- cm003 remplacée 2026-11-23 -->
