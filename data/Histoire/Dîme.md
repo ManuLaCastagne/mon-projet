@@ -38,7 +38,7 @@ Comment nommait-on dans l'[[Ancien Régime]] l'impôt qui, jusqu'à la fin du XV
 
 La dîme était un impôt religieux obligatoire prélevé sur les récoltes et le bétail, et elle a joué un rôle significatif dans la société médiévale, principalement entre le IXe et le [[XVIIIe siècle]], en favorisant l'entretien du clergé et des églises. 
 
-Ce système était particulièrement influent dans la France médiévale, où jusqu'à 10 % des revenus des paysans étaient prélevés pour soutenir l'[[Église catholique]], une pratique qui a persisté jusqu'à sa suppression officielle en [[1789]] avec la [[Révolution Française]]. 
+Ce système était particulièrement influent dans la France médiévale, où jusqu'à 10 % des revenus des paysans étaient prélevés pour soutenir l'[[Église catholique]], une pratique qui a persisté jusqu'à sa suppression officielle en [[1789]] avec la [[Révolution française]]. 
 
 Fait surprenant, en [[Angleterre]], la dîme fut si structurée qu'au début du [[XIIe siècle]], un record immobilier a été établi: plus de 30 % des terres cultes du pays étaient sous le contrôle des institutions religieuses, illustrant ainsi le pouvoir économique de l'Église. 
 

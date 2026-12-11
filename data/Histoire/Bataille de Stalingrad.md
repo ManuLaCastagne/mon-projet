@@ -22,16 +22,17 @@ questions:
  - Quelle bataille de la Seconde Guerre mondiale s'est achevée le 2 février 43 par la capitulation de la 6e armée allemande sur le front russe?
 culture_g_score: 100
 culture_g_justification: "Bataille décisive de la Seconde Guerre mondiale, omniprésente dans les quiz sur le nazisme, le front de l'Est et le tournant de la guerre."
+revue_claude: 2026-12-11
 ---
 ![Image de Bataille de Stalingrad](https://upload.wikimedia.org/wikipedia/commons/6/69/Paris%2C_place_de_la_Bataille-de-Stalingrad%2C_mur_d%27enceinte_rappelant_celui_des_fermiers_g%C3%A9n%C3%A9raux_001.jpg)
 
 ###### Questions
 
-Quel événement de la [[Seconde Guerre mondiale]] commencé en 1942 est souvent considéré comme le tournant de la guerre en Europe ?  
+Quelle bataille, tournant stratégique majeur de la [[Seconde Guerre mondiale]], s'achève par la reddition des troupes de [[Friedrich Paulus]] ?
 
-Quelle bataille a duré de juillet 1942 à février 1943 et est célèbre pour son intense combat urbain entre les forces de l'[[Axe (Seconde Guerre mondiale)]] et l'[[Union soviétique]] ?  
+Quelle bataille oppose, du 17 juillet 1942 au 2 février 1943, les forces de l'URSS à celles du [[Troisième Reich]] et de ses alliés ?
 
-Quel conflit, se déroulant de 1942 à 1943, a été l'une des batailles les plus sanglantes de l'histoire et a résulté en une défaite majeure pour les forces nazies lors de l'[[Opération Barbarossa]] ?
+Quelle bataille de la [[Seconde Guerre mondiale]] tue ou blesse environ 1,13 million de soldats soviétiques ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Cette bataille a opposé les forces de l'[[Allemagne nazie]] et de l'[[Union sov
 Fait étonnant, moins connu : en préparation à l'offensive, environ 40 000 femmes ont travaillé comme ouvrières pour renforcer les défenses de Stalingrad, un déploiement sans précédent qui montre l'engagement total de la population soviétique. 
 
 La défaite des forces allemandes à Stalingrad le 2 février 1943 a fragilisé le front de l'Est pour [[Hitler]], ouvrant la voie aux contre-offensives soviétiques ultérieures.
+
+###### Archives questions
+
+Quel événement de la [[Seconde Guerre mondiale]] commencé en 1942 est souvent considéré comme le tournant de la guerre en Europe ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle bataille a duré de juillet 1942 à février 1943 et est célèbre pour son intense combat urbain entre les forces de l'[[Axe (Seconde Guerre mondiale)]] et l'[[Union soviétique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel conflit, se déroulant de 1942 à 1943, a été l'une des batailles les plus sanglantes de l'histoire et a résulté en une défaite majeure pour les forces nazies lors de l'[[Opération Barbarossa]] ? <!-- cm003 remplacée 2026-11-23 -->

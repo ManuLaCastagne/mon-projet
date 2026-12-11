@@ -37,7 +37,7 @@ Quelle institution est à l'origine de la création en [[1985]] du [[Conservatoi
 
 Le [[Conservatoire National des Arts et Métiers]] ([[CNAM]]) a été fondé en [[1794]] à [[Paris]], ville qui a vu naître cette institution dédiée à la promotion des sciences et des techniques. 
 
-Son créateur, l'abbé [[Henri Grégoire]], a voulu rendre accessible à tous les innovations scientifiques et industrielles, à une époque où la France sortait tout juste de la [[Révolution Française]]. 
+Son créateur, l'abbé [[Henri Grégoire]], a voulu rendre accessible à tous les innovations scientifiques et industrielles, à une époque où la France sortait tout juste de la [[Révolution française]]. 
 
 Fait étonnant, peu connu : le [[CNAM]] possède la première bibliothèque entièrement consacrée aux sciences et aux techniques, qui a ouvert ses portes en [[1800]], six ans après sa fondation. 
 

@@ -26,7 +26,8 @@ culture_g_score: 84
 culture_g_justification: "Succès mondial associé à la Shoah, à l’Italie, aux Oscars, à Benigni et à une scène culte, donc très rentable malgré une transversalité limitée au cinéma et à l’histoire."
 revue_claude: 2026-12-03
 ---
-![Image de La Vie est belle (Benigni)](https://upload.wikimedia.org/wikipedia/commons/8/8c/La_vita_%C3%A8_bella_%28film_1943%29.png)
+![Image de La Vie est belle (Benigni)](https://upload.wikimedia.org/wikipedia/commons/6/63/Roberto_Benigni-5765.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8c/La_vita_%C3%A8_bella_%28film_1943%29.png -->
 
 ###### Questions
 

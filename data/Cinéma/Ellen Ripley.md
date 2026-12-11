@@ -23,7 +23,8 @@ indice_6 :
 culture_g_score: 80
 culture_g_justification: "Héroïne emblématique de la saga Alien, régulièrement interrogée à travers Sigourney Weaver, la science-fiction et l’évolution des personnages féminins."
 ---
-![Image de Ellen Ripley](https://upload.wikimedia.org/wikipedia/commons/d/d4/SDCC_2014_-_Ripley_%2814560009118%29.jpg)
+![Image de Ellen Ripley](https://upload.wikimedia.org/wikipedia/commons/1/1a/SDCC_2018_Ellen_Ripley_Cosplayer.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d4/SDCC_2014_-_Ripley_%2814560009118%29.jpg -->
 
 ###### Questions
 

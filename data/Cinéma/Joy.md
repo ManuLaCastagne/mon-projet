@@ -24,6 +24,7 @@ culture_g_justification: "Film récent connu surtout pour Jennifer Lawrence, moi
 creation: cm033
 revue_claude: 2026-12-10
 ---
+![Image de Joy](https://upload.wikimedia.org/wikipedia/commons/1/16/TIFF_2017_Jennifer_Lawrence_%2828436152588%29.jpg)
 
 ###### Questions
 

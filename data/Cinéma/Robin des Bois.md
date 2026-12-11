@@ -25,7 +25,8 @@ questions:
 culture_g_score: 88
 culture_g_justification: "Figure légendaire abondamment exploitée par l'histoire, la littérature, le cinéma, l'animation et la culture populaire."
 ---
-![Image de Robin des Bois](https://upload.wikimedia.org/wikipedia/commons/a/a2/Robin_des_Bois_%28com%C3%A9die_musicale%29_02.JPG)
+![Image de Robin des Bois](https://upload.wikimedia.org/wikipedia/commons/1/14/Robin_des_Bois_%28com%C3%A9die_musicale%29_07.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a2/Robin_des_Bois_%28com%C3%A9die_musicale%29_02.JPG -->
 
 ###### Questions
 

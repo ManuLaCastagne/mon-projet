@@ -21,7 +21,8 @@ indice_6 :
 culture_g_score: 92
 culture_g_justification: "Personnage et franchise mondialement célèbres, régulièrement mobilisés autour de Stallone, du Vietnam, du cinéma d’action et des romans adaptés."
 ---
-![Image de Rambo](https://upload.wikimedia.org/wikipedia/commons/2/2f/Rambo_at_World_Cyber_Games_2005.jpg)
+![Image de Rambo](https://upload.wikimedia.org/wikipedia/commons/a/a0/John_Rambo.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2f/Rambo_at_World_Cyber_Games_2005.jpg -->
 
 ###### Questions
 

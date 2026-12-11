@@ -9,17 +9,17 @@ date:
 debut: 1975
 fin: 
 indice_1 : 
-  - requin
-indice_2 : 
   - Amity Island
-indice_3 : 
+indice_2 : 
   - Steven Spielberg
-indice_4 : 
+indice_3 : 
   - film d'horreur
-indice_5 : 
+indice_4 : 
   - 1975
-indice_6 : 
+indice_5 : 
   - bande originale de John Williams
+indice_6 : 
+  - requin
 questions:
  - En 1975, quel film de Steven Spielberg commence par une scène  où une jeune vacancière se fait happer par un requin...
 culture_g_score: 97

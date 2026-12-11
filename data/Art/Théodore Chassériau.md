@@ -25,16 +25,17 @@ questions:
  - A quel peintre français du XIXe siècle, entré dès l'âge de 11 ans dans l'atelier d'Jean-Auguste-Dominique Ingres, doit-on la grande toile "Le Christ au jardin des Oliviers"?
 culture_g_score: 40
 culture_g_justification: "Chassériau présente un intérêt réel pour le romantisme et l’orientalisme, mais reste une figure assez secondaire du quiz généraliste."
+revue_claude: 2026-12-11
 ---
 ![Image de Théodore Chassériau](https://upload.wikimedia.org/wikipedia/commons/a/a6/Mus%C3%A9e_Ingres-Bourdelle_-_Etude_d%27apr%C3%A8s_le_mod%C3%A8le_Joseph%2C_1839_-_Th%C3%A9odore_Chasseriau_-_Joconde06070001378.jpg)
 
 ###### Questions
 
-Quel peintre [[franco-dominicain]], élève de [[Jean-Auguste-Dominique Ingres]], est connu pour avoir exposé au [[Salon]] de [[Paris]] dès l'âge de [[16 ans]] en 1836 ?
+Quel peintre, élève d'[[Jean-Auguste-Dominique Ingres]], commence à exposer au Salon en 1839 avec « Suzanne au bain » ?
 
-Quel artiste a réalisé l'œuvre monumentale représentant l'[[escalier d'honneur]] du [[Palais de la Légion d'honneur]] entre 1844 et 1848 à [[Paris]] ?
+Quel peintre refuse, faute d'argent, de suivre son maître [[Jean-Auguste-Dominique Ingres]] à Rome lorsque celui-ci dirige la villa Médicis ?
 
-Quel peintre du [[XIXe siècle]] a été fortement influencé par le style [[orientaliste]], notamment visible dans son œuvre "[[Les Deux Sœurs]]" réalisée en 1843 ?
+Quel peintre romantique, né en 1819 à Samaná, dans l'actuelle [[République dominicaine]], meurt à Paris en 1856 ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Quel peintre du [[XIXe siècle]] a été fortement influencé par le style [[ori
 Un fait étonnant, souvent méconnu, est la manière dont [[Théodore Chassériau]] fut l'un des premiers artistes à exposer ses œuvres à la [[National Gallery]] de [[Londres]], bien avant qu'elle ne devienne un site emblématique pour les œuvres étrangères. 
 
 Il laisse derrière lui une impressionnante collection d'œuvres, malgré sa courte vie de 37 ans, marquée par une santé fragile mais un esprit artistique vivace.
+
+###### Archives questions
+
+Quel peintre [[franco-dominicain]], élève de [[Jean-Auguste-Dominique Ingres]], est connu pour avoir exposé au [[Salon]] de [[Paris]] dès l'âge de [[16 ans]] en 1836 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre du [[XIXe siècle]] a été fortement influencé par le style [[orientaliste]], notamment visible dans son œuvre "[[Les Deux Sœurs]]" réalisée en 1843 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a réalisé l'œuvre monumentale représentant l'[[escalier d'honneur]] du [[Palais de la Légion d'honneur]] entre 1844 et 1848 à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

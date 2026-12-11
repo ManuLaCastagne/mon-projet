@@ -25,7 +25,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Documentariste très identifiable par Bowling for Columbine, Fahrenheit 9/11, les Oscars et ses engagements politiques."
 ---
-![Image de Michael Moore](https://upload.wikimedia.org/wikipedia/commons/9/9c/Monte_Michael_Moore.jpg)
+![Image de Michael Moore](https://upload.wikimedia.org/wikipedia/commons/8/8b/Michael_Moore_2011_Shankbone_4.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9c/Monte_Michael_Moore.jpg -->
 
 ###### Questions
 
