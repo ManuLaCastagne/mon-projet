@@ -20,15 +20,15 @@ indice_6:
   - Renaissance anglaise
 culture_g_score: 100
 culture_g_justification: "Reine majeure de l’histoire anglaise, associée à l’Armada, à Shakespeare, à la religion et à l’essor de l’Angleterre."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-11
 ---
 ![Image de Elisabeth Ire](https://upload.wikimedia.org/wikipedia/commons/7/76/En-Elizabeth_I_of_England-combined.ogg)
 
 ###### Questions
 
-Quel monarque anglais, ayant régné de 1558 à 1603, était surnommé la [[Reine Vierge]] et a supervisé l'[[âge d'or]] du [[Royaume d'Angleterre]] ? <!-- score: 6 -->
+Quelle reine d'Angleterre, surnommée la « Reine vierge », règne de 1558 à 1603 ?
 
-Quelle souveraine a établi le premier [[théâtre permanent]] d'[[Angleterre]] appelé le [[Theatre]] en 1576, fondant ainsi l'ère d'[[Elizabethan Theatre]] ?
+Quelle reine d'Angleterre, fille d'[[Henri VIII]] et d'[[Anne Boleyn]], est la dernière souveraine de la [[maison Tudor]] ?
 
 Quelle reine d'Angleterre a vu sa flotte repousser l'[[Armada espagnole]] de [[roi Philippe II d'Espagne|Philippe II]] en 1588 ?
 
@@ -45,3 +45,7 @@ Son testament, rédigé en 1603, est un document fascinant puisqu'il démontre s
 ###### Archives questions
 
 Qui a survécu à l'[[Armada espagnole]] de 1588, renforçant alors son prestige et celui du royaume contre le [[roi Philippe II d'Espagne|Philippe II]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle souveraine a établi le premier [[théâtre permanent]] d'[[Angleterre]] appelé le [[Theatre]] en 1576, fondant ainsi l'ère d'[[Elizabethan Theatre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monarque anglais, ayant régné de 1558 à 1603, était surnommé la [[Reine Vierge]] et a supervisé l'[[âge d'or]] du [[Royaume d'Angleterre]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
