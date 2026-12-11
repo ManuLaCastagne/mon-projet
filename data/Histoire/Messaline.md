@@ -22,6 +22,7 @@ indice_6 :
   - figure de la décadence romaine
 culture_g_score: 60
 culture_g_justification: "Impératrice romaine célèbre pour sa réputation scandaleuse, avec quelques liens vers Claude, Néron et les intrigues impériales."
+revue_claude: 2026-12-11
 ---
 ![Image de Messaline](https://upload.wikimedia.org/wikipedia/commons/0/0b/Messalina_carrying_Britannicus_-_MBA_Lyon_2018%2C_c%C3%B4t%C3%A9_droit.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Impératrice romaine célèbre pour sa réputation sca
 
 Quelle était la troisième épouse de l'empereur romain [[Claude]], célèbre pour sa supposée débauche et exécutée en [[48]] après [[Jésus]] ?
 
-Quel personnage historique est connu pour avoir comploté contre son mari, l'empereur [[Claude]], et est réputé avoir eu de multiples amants dans la [[Rome antique]] ?
+Quelle impératrice, mère de [[Britannicus]] et d'Octavie, est soupçonnée de comploter contre son époux, l'empereur [[Claude (empereur romain)|Claude]] ?
 
-Qui est la femme exécutée en [[48]] après [[Jésus]] pour avoir prétendument conspiré avec [[Gaïus Silius]] contre l'empereur [[Claude]] ? <!-- score: 4 -->
+Quelle épouse de l'empereur Claude, accusée d'un complot avec [[Caius Silius]], est exécutée en 48 ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Célèbre pour sa beauté et sa conduite scandaleuse, [[Messaline]] a été impl
 Un fait étonnant à son sujet est qu'elle aurait participé à un concours de débauche contre une prostituée renommée de Rome, et selon les légendes antiques, aurait passé 24 heures à cohabiter avec 25 partenaires différents pour remporter le défi. 
 
 Son influence sur [[Claude]] a été telle qu'elle parvint à manipuler ses décisions politiques jusqu'à ce qu'elle soit finalement trahie par ses propres alliés et exécutée sur ordre de son époux, à la suite de ses noces illégitimes avec [[Gaius Silius]].
+
+###### Archives questions
+
+Quel personnage historique est connu pour avoir comploté contre son mari, l'empereur [[Claude]], et est réputé avoir eu de multiples amants dans la [[Rome antique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est la femme exécutée en [[48]] après [[Jésus]] pour avoir prétendument conspiré avec [[Gaïus Silius]] contre l'empereur [[Claude]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

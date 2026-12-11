@@ -22,6 +22,7 @@ questions:
  - En 1576, quel est ce duc surnommé le balafré, chef de la ligue catholique ?
 culture_g_score: 60
 culture_g_justification: "Titre lié aux guerres de Religion et à Henri de Guise, intéressant mais surtout mobilisé dans des questions d’histoire moderne française."
+revue_claude: 2026-12-11
 ---
 ![Image de Duc de Guise](https://upload.wikimedia.org/wikipedia/commons/e/e5/La_Rencontre_d%27Henri_III_et_du_duc_de_Guise_-_Pierre-Charles_Comte_-_MBA_Lyon_2014.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Titre lié aux guerres de Religion et à Henri de Guis
 
 Quel noble français, chef de la [[Ligue catholique]] lors des [[Guerres de religion]], a été assassiné lors des [[États généraux de Blois]] en [[1588]] ?
 
-Quel titre était détenu par [[Henri Ier]] qui a failli accéder au trône de France grâce à sa popularité parmi les catholiques au XVIe siècle ?
+Quel titre porte Henri de Lorraine, dit « le Balafré », troisième de sa lignée ?
 
-Qui était le chef militaire lors de la célèbre [[Bataille de Saint-Denis]] en [[1567]], célèbre pour sa stratégie audacieuse pendant les [[Guerres de religion]] françaises ?
+Quel prince lorrain, né en 1550, s'illustre en 1567 à la [[Bataille de Saint-Denis (1567)|bataille de Saint-Denis]], puis à [[Bataille de Jarnac|Jarnac]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Le duc [[Henri Ier de Guise]], connu pour son rôle prépondérant dans la [[Sai
 Un fait étonnant et peu connu est que le duc [[Henri III de Guise]], petit-fils de Claude de Lorraine, fut assassiné au château de Blois sur ordre de [[Henri III]] le 23 décembre 1588, marquant l'un des rares cas de meurtre politique commandité par un roi de France. 
 
 Le dernier titulaire du titre fut [[François Joseph de Guise]], avant que la lignée principale s'éteigne avec sa mort en 1675, mettant ainsi fin à plus de 150 ans d'influence des Guises dans le royaume de France.
+
+###### Archives questions
+
+Qui était le chef militaire lors de la célèbre [[Bataille de Saint-Denis]] en [[1567]], célèbre pour sa stratégie audacieuse pendant les [[Guerres de religion]] françaises ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel titre était détenu par [[Henri Ier]] qui a failli accéder au trône de France grâce à sa popularité parmi les catholiques au XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

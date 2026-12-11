@@ -22,16 +22,17 @@ questions:
  - A quel marchand et financier du XVe siècle, argentier du roi Charles VII, associe-t-on la devise  "A coeur vaillant rien d'impossible"?
 culture_g_score: 60
 culture_g_justification: "Marchand et financier emblématique du règne de Charles VII, utile pour la Guerre de Cent Ans et l’histoire économique mais assez spécialisé."
+revue_claude: 2026-12-11
 ---
 ![Image de Jacques Coeur](https://upload.wikimedia.org/wikipedia/commons/c/c2/Jacques_Coeur%2C_by_follower_of_Jean_Fouquet.jpg)
 
 ###### Questions
 
-Quel [[grand Argentier]] de [[Charles VII]] a été accusé de malversations en [[1451]] et emprisonné au château de [[Lusignan]] ?
+Quel argentier de [[Charles VII]] voit ses rivaux provoquer sa chute en 1451, avant d'être conduit de château en château, de Taillebourg à [[Lusignan]] ?
 
-Quel célèbre marchand français du [[15ème siècle]], connu pour être l'un des premiers à importer les produits de luxe du [[Moyen-Orient]], est décédé en [[1456]] après une carrière remplie de succès mais marquée par la disgrâce ?
+Quel marchand, grand argentier de [[Charles VII]], meurt en 1456 dans l'île de [[Chios]] ?
 
-Quel personnage historique, ayant joué un rôle majeur dans la réorganisation financière de la [[Couronne de France]] au sortir de la [[Guerre de Cent Ans]], est né en [[1395]] à [[Bourges]] ?
+Quel marchand, né vers 1395-1400 à [[Bourges]], y fait construire le palais qui porte son nom ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En [[1440]], il fut nommé argentier du roi, une position qui lui permit de dév
 Fait étonnant : il fut l'un des premiers Européens à introduire la poudre de sucre en provenance du [[Levant]] dans le royaume de France, un ingrédient de luxe à l'époque. 
 
 Accusé à tort de malversations en [[1451]], [[Jacques Coeur]] fut emprisonné, mais s'échappa en [[1455]] pour finir ses jours au service du pape à [[Rome]], où il mourut la même année.
+
+###### Archives questions
+
+Quel célèbre marchand français du [[15ème siècle]], connu pour être l'un des premiers à importer les produits de luxe du [[Moyen-Orient]], est décédé en [[1456]] après une carrière remplie de succès mais marquée par la disgrâce ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[grand Argentier]] de [[Charles VII]] a été accusé de malversations en [[1451]] et emprisonné au château de [[Lusignan]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage historique, ayant joué un rôle majeur dans la réorganisation financière de la [[Couronne de France]] au sortir de la [[Guerre de Cent Ans]], est né en [[1395]] à [[Bourges]] ? <!-- cm003 remplacée 2026-11-23 -->
