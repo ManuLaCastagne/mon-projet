@@ -22,16 +22,17 @@ questions:
  - Quel homme politique, disparu à Saint-Chamond en 1994 à presque 103 ans, a institué le franc lourd...
 culture_g_score: 48
 culture_g_justification: "Ancien président du Conseil et promoteur de l’emprunt Pinay, il est utile pour la IVe République mais reste peu mémorable."
+revue_claude: 2026-12-12
 ---
 ![Image de Antoine Pinay](https://upload.wikimedia.org/wikipedia/commons/e/e9/Antoine_Pinay_1969.jpg)
 
 ###### Questions
 
-Quel homme politique, connu pour son rôle pendant la [[Quatrième République]], a été nommé [[Premier ministre]] de France en [[1952]] ?
+Quel homme politique devient [[Président du Conseil des ministres (France)|président du Conseil]] en mars 1952, sous la présidence de [[Vincent Auriol]] ?
 
-Qui est le ministre des [[Finances]] ayant lancé le célèbre [[emprunt Pinay]] en [[1952]], visant à stabiliser l'économie française et à restaurer la confiance du public ?
+Quel chef du gouvernement lance en 1952 une rente exonérée d'impôt et indexée sur l'or ?
 
-Quel homme d'État français a été impliqué dans la création du [[Nouveau Franc]] en [[1960]], une réforme monétaire visant à redonner de la crédibilité à la monnaie française ?
+Quel ancien président du Conseil, né à [[Saint-Symphorien-sur-Coise]], devient en 1973 le premier [[Médiateur de la République (France)|médiateur de la République]] ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Devenu célèbre pour sa gestion économique, il est notamment l’initiateur de
 Fait étonnant : [[Antoine Pinay]] est le premier et seul ministre d'État sans portefeuille nommé par le général [[Charles de Gaulle]] en 1958, ce qui montre l'importance de son rôle malgré l'absence de responsabilités ministérielles traditionnelles. 
 
 Il a également été maire de la ville de [[Saint-Chamond]] de 1929 à 1977, illustrant une carrière impressionnante sur près de cinq décennies au service de sa commune.
+
+###### Archives questions
+
+Quel homme politique, connu pour son rôle pendant la [[Quatrième République]], a été nommé [[Premier ministre]] de France en [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le ministre des [[Finances]] ayant lancé le célèbre [[emprunt Pinay]] en [[1952]], visant à stabiliser l'économie française et à restaurer la confiance du public ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel homme d'État français a été impliqué dans la création du [[Nouveau Franc]] en [[1960]], une réforme monétaire visant à redonner de la crédibilité à la monnaie française ? <!-- cm003 remplacée 2026-11-23 -->
