@@ -22,12 +22,13 @@ questions:
  - Quel attaquant ayant inscrit 222 buts avec Lyon entre 60 et 74...
 culture_g_score: 40
 culture_g_justification: "Légende historique de l’Olympique lyonnais, il est surtout utile pour des questions locales ou spécialisées sur le football français."
+revue_claude: 2026-12-12
 ---
 ![Image de Fleury di Nallo](https://upload.wikimedia.org/wikipedia/commons/4/46/Fleury_di_Nallo_en_1970.jpg)
 
 ###### Questions
 
-Quel joueur a marqué le tout premier but de l'histoire de [[l'Olympique Lyonnais]] en [[Coupe d'Europe]] en [[1963]] ?
+Quel attaquant a remporté la Coupe de France avec l'[[Olympique lyonnais]] en 1964, 1967 et 1973 ?
 
 Quel attaquant français a inscrit 222 buts pour [[l'Olympique Lyonnais]] entre [[1960]] et [[1974]], faisant de lui le meilleur buteur de l'histoire du [[club]] ?
 
@@ -42,3 +43,7 @@ Ayant joué principalement comme attaquant, il devient une légende de l'[[Olymp
 Un fait étonnant sur [[Fleury di Nallo]] est qu'il a également marqué 6 buts en un seul match de la Coupe de France en 1966 contre le club de [[Limoges FC]], une performance exceptionnelle qui reste gravée dans l'histoire du football français. 
 
 Bien que sa carrière internationale avec l'équipe de France ait été limitée à 10 sélections entre 1962 et 1969, son impact sur le football français, notamment au niveau des records individuels, demeure remarquable.
+
+###### Archives questions
+
+Quel joueur a marqué le tout premier but de l'histoire de [[l'Olympique Lyonnais]] en [[Coupe d'Europe]] en [[1963]] ? <!-- cm003 remplacée 2026-11-23 -->

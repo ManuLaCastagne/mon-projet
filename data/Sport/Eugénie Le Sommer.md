@@ -22,16 +22,17 @@ questions:
  - En septembre 2020, quelle footballeuse a battu le record de Marinette Pichon...
 culture_g_score: 60
 culture_g_justification: "Meilleure buteuse de l’équipe de France, elle est utile dans les quiz sur le football féminin, l’OL et les records nationaux."
+revue_claude: 2026-12-12
 ---
 ![Image de Eugénie Le Sommer](https://upload.wikimedia.org/wikipedia/commons/7/71/Eug%C3%A9nie_Le_Sommer_Coupe_2018_cropped.jpg)
 
 ###### Questions
 
-Quelle joueuse française est devenue la meilleure buteuse de l'histoire de l'équipe de [[France]] en octobre [[2020]] grâce à son 82e but ?
+Quelle joueuse est devenue en septembre 2020 la meilleure buteuse de l'histoire de l'équipe de France, grâce à un doublé contre la Macédoine du Nord ?
 
 Quelle attaquante a signé avec le [[Olympique Lyonnais]] en [[2010]] et a remporté de multiples [[Ligues des Champions UEFA]] ? <!-- score: 7 -->
 
-Quelle footballeuse a marqué son premier but en équipe de [[France]] lors d'un match amical contre la [[Finlande]] en [[2010]] ?
+Quelle attaquante, révélée au [[Stade briochin]] de 2007 à 2010, a ensuite remporté de nombreuses Ligues des champions avec Lyon ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Elle est devenue une figure incontournable de l'équipe nationale française, ay
 Étonnamment, elle détient le record du nombre de buts marqués pour l'équipe nationale féminine française, surpassant la légendaire [[Marinette Pichon]] en 2020. 
 
 En club, [[Eugénie Le Sommer]] a joué un rôle crucial dans le succès de l'[[Olympique Lyonnais]], avec qui elle a remporté plusieurs Ligues des champions de l'UEFA.
+
+###### Archives questions
+
+Quelle footballeuse a marqué son premier but en équipe de [[France]] lors d'un match amical contre la [[Finlande]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle joueuse française est devenue la meilleure buteuse de l'histoire de l'équipe de [[France]] en octobre [[2020]] grâce à son 82e but ? <!-- cm003 remplacée 2026-11-23 -->
