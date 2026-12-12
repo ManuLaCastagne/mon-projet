@@ -21,14 +21,15 @@ indice_6 :
   - AS Monaco
 culture_g_score: 92
 culture_g_justification: "Vedette mondiale du football et champion du monde français, très fréquent dans les questions sur le PSG, les Bleus et les records de jeunesse."
+revue_claude: 2026-12-12
 ---
 ![Image de Kylian Mbappé](https://upload.wikimedia.org/wikipedia/commons/e/e5/Kylian_Mbapp%C3%A9_2018.jpg)
 
 ###### Questions
 
-Quel joueur a marqué quatre buts lors de la [[Coupe du Monde de la FIFA 2018]] en [[Russie]], devenant ainsi le plus jeune joueur depuis [[Pelé]] à accomplir cet exploit ?
+Quel joueur français, buteur à quatre reprises lors de la Coupe du monde 2018, marque en finale face à la Croatie ?
 
-Quel célèbre footballeur a décidé de rester avec l'[[équipe du Paris Saint-Germain FC]] en 2022, malgré des rumeurs de transfert vers le [[Real Madrid]] ?
+Quel attaquant inscrit un triplé en finale de la Coupe du monde 2022, le premier depuis l'Anglais [[Geoff Hurst]] ?
 
 Quel sportif français est devenu le premier athlète à remporter le trophée [[Kopa]] pour le meilleur jeune joueur de moins de 21 ans, introduit lors de la cérémonie du [[Ballon d'Or]] en 2018 ?
 
@@ -41,3 +42,9 @@ Il a rejoint le [[Paris Saint-Germain]] en 2017, devenant rapidement un élémen
 En 2018, à seulement 19 ans, [[Mbappé]] a contribué de manière décisive à la victoire de l'[[équipe de France]] à la [[Coupe du monde]], devenant le plus jeune joueur depuis [[Pelé]] à marquer un but en finale de la compétition. 
 
 Un fait étonnant peu connu est que [[Kylian Mbappé]] est le joueur le plus rapide de l'histoire du football en termes de vitesse maximale atteinte sur un terrain, avec un record à 38 km/h, établi lors d'un match en 2019.
+
+###### Archives questions
+
+Quel joueur a marqué quatre buts lors de la [[Coupe du Monde de la FIFA 2018]] en [[Russie]], devenant ainsi le plus jeune joueur depuis [[Pelé]] à accomplir cet exploit ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre footballeur a décidé de rester avec l'[[équipe du Paris Saint-Germain FC]] en 2022, malgré des rumeurs de transfert vers le [[Real Madrid]] ? <!-- cm003 remplacée 2026-11-23 -->
