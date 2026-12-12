@@ -22,6 +22,7 @@ questions:
  - En 1988, lors des Jeux d'hiver, quel skieur italien était surnommé la Bomba ?
 culture_g_score: 77
 culture_g_justification: "Grand champion olympique de ski alpin, régulièrement associé à l’Italie, aux Jeux d’hiver et aux disciplines techniques."
+revue_claude: 2026-12-12
 ---
 ![Image de Alberto Tomba](https://upload.wikimedia.org/wikipedia/commons/0/0e/Alberto_Tomba.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Grand champion olympique de ski alpin, régulièrement
 
 Quel célèbre skieur italien a remporté trois médailles d'or aux [[Jeux olympiques d'hiver]] de [[Calgary]] en [[1988]] et de [[Albertville]] en [[1992]] ?  
 
-Quel sportif est connu pour avoir défié la puissante équipe d'[[Autriche]] dans les années 1980 et début 1990, spécialiste du [[slalom]] et du [[slalom géant]] avec un style flamboyant ?  
+Quel skieur alpin italien est devenu à [[Albertville]], en 1992, le premier skieur alpin à conserver un titre olympique, en remportant le slalom géant ?
 
 Quel athlète a été surnommé "La Bomba" pour son explosion dans les compétitions de ski alpin, devenant un héros national en [[Italie]] ?
 
@@ -42,3 +43,7 @@ Il a remporté trois médailles d'or aux [[Jeux Olympiques]] : deux en 1988 à [
 Un fait étonnant est qu'il a gagné ses premières compétitions alors qu'il servait dans l'armée italienne, apportant une fierté nationale en uniformant ses succès militaires et sportifs. 
 
 En 1995, [[Tomba]] devient le premier skieur alpin masculin à atteindre la barre des 50 victoires en Coupe du monde, marquant ainsi l'histoire du ski alpin.
+
+###### Archives questions
+
+Quel sportif est connu pour avoir défié la puissante équipe d'[[Autriche]] dans les années 1980 et début 1990, spécialiste du [[slalom]] et du [[slalom géant]] avec un style flamboyant ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,16 +23,17 @@ questions:
  - En cyclisme, quel nom portent les frères Nicolas et Laurent, natifs de Mazamet ?
 culture_g_score: 77
 culture_g_justification: "Figure majeure du cyclisme français, associée à la Vuelta, aux classiques, au maillot à pois et à sa carrière de consultant."
+revue_claude: 2026-12-12
 ---
 ![Image de Laurent Jalabert](https://upload.wikimedia.org/wikipedia/commons/6/65/Laurent_Jalabert_%28Tour_de_France_-_stage_8%29_-_2_%28cropped%29.jpg)
 
 ###### Questions
 
-Quelle personnalité sportive a été désignée [[Champion des Champions Français]] par [[L'Équipe]] en [[1995]] ?
+Quel cycliste surnommé « le Panda » a terminé en tête du classement UCI en 1995, 1996, 1997 et 1999 ?
 
-Quel ancien cycliste a remporté le [[Tour d'Espagne]] en [[1995]], devenant ainsi le premier Français à le faire depuis [[Bernard Hinault]] en [[1978]] ?
+Quel coureur, vainqueur du [[Tour d'Espagne 1995]], y a conservé le maillot ''amarillo'' pour six secondes face à [[Abraham Olano]] après le contre-la-montre de la 7e étape ?
 
-Quel sportif a été victime d'un grave accident en [[1994]] durant la [[Vuelta a España]], mais a réussi à revenir au plus haut niveau dans les années suivantes ?
+Quel coureur a chuté gravement lors de la première étape du [[Tour de France 1994]] à [[Armentières]], après la collision de [[Wilfried Nelissen]] avec un policier ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Il a remporté le classement général de la [[Vuelta a España]] en 1995, ce qu
 Un fait étonnant est qu'il a également été leader du classement mondial UCI pendant deux ans consécutifs, en 1995 et 1996, exploit rare pour un cycliste français à cette époque. 
 
 Après sa carrière cycliste, Jalabert s'est reconverti avec succès en tant que consultant sportif, devenant une voix respectée dans le commentaire de courses cyclistes.
+
+###### Archives questions
+
+Quel ancien cycliste a remporté le [[Tour d'Espagne]] en [[1995]], devenant ainsi le premier Français à le faire depuis [[Bernard Hinault]] en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité sportive a été désignée [[Champion des Champions Français]] par [[L'Équipe]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sportif a été victime d'un grave accident en [[1994]] durant la [[Vuelta a España]], mais a réussi à revenir au plus haut niveau dans les années suivantes ? <!-- cm003 remplacée 2026-11-23 -->
