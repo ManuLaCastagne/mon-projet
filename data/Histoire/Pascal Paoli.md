@@ -22,16 +22,17 @@ questions:
  - Evincé des fonctions de gouverneur à l'initiative de la France, j'avais voulu  réformer l'économie et les institutions à Corte. Patriote corse ayant lutté contre les Génois et les Français…
 culture_g_score: 52
 culture_g_justification: "Leader majeur de l’histoire corse et précurseur du nationalisme, mais relativement périphérique dans la culture générale mondiale."
+revue_claude: 2026-12-12
 ---
 ![Image de Pascal Paoli](https://upload.wikimedia.org/wikipedia/commons/0/0e/Mus%C3%A9e_de_Bastia_Pascal_Paoli_Varese_MEC_84_2_2.jpg)
 
 ###### Questions
 
-Quel leader corse a été élu en [[1755]] comme chef de la [[République]] de [[Corse]] et est connu pour avoir rédigé la première [[constitution démocratique]] de l'époque moderne ? 
+Quel « général de la nation », élu le 14 juillet 1755, rédige presque intégralement la Constitution corse ?
 
-Qui, après l'annexion de la [[Corse]] par la France, est retourné en [[Corse]] en [[1790]] pour une tentative de révolte contre le régime français ?
+Quel général corse sert la France de 1790 à 1793, avant de rallier le royaume anglo-corse en 1794 ?
 
-Quel [[patriote corse]], reconnu pour son influence dans les mouvements révolutionnaires et nationalistes corse, a été dédié un mémorial à [[Morosaglia]] où il est né en [[1725]] ?
+Quel général corse, né à [[Morosaglia]] en 1725, meurt à Londres en 1807 ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En [[1755]], il devint chef de la République corse, mettant en place une Consti
 Fait étonnant : cette Constitution accordait le suffrage universel masculin, un concept révolutionnaire pour ce XVIIIe siècle. 
 
 Après la vente de la Corse à la France par [[Gênes]] en [[1768]], [[Pascal Paoli]] s'exila pendant deux décennies avant de revenir pour diriger l'île sous la protection britannique en [[1794]].
+
+###### Archives questions
+
+Quel leader corse a été élu en [[1755]] comme chef de la [[République]] de [[Corse]] et est connu pour avoir rédigé la première [[constitution démocratique]] de l'époque moderne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui, après l'annexion de la [[Corse]] par la France, est retourné en [[Corse]] en [[1790]] pour une tentative de révolte contre le régime français ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[patriote corse]], reconnu pour son influence dans les mouvements révolutionnaires et nationalistes corse, a été dédié un mémorial à [[Morosaglia]] où il est né en [[1725]] ? <!-- cm003 remplacée 2026-11-23 -->
