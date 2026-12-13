@@ -22,6 +22,7 @@ questions:
  - Quelle princesse de la religion juive, poussée par sa mère Hérodiade, a obtenu de son beau-père, Hérode Antipas, la tête de Saint-Jean-Baptiste ?
 culture_g_score: 76
 culture_g_justification: "Salomé est une figure biblique très présente dans l’art, la littérature et l’imaginaire de la séduction, notamment grâce à Oscar Wilde."
+revue_claude: 2026-12-13
 ---
 
 ![Image de Salomé](https://upload.wikimedia.org/wikipedia/commons/6/6a/Popzangeres_Salome_zal_Spanje_vertegenwoordigen_op_Euro_Songfestival_in_Madrid%2C_Bestanddeelnr_922-1722.jpg)
@@ -30,9 +31,9 @@ culture_g_justification: "Salomé est une figure biblique très présente dans l
 
 Dans le [[Nouveau Testament]], qui est la danseuse ayant demandé la tête de [[Jean le Baptiste]] sous l'influence de sa mère [[Hérodiade]] ? <!-- score: 4 -->
 
-Quelle figure biblique est devenue un symbole de séduction depuis le récit fait par [[Flavius Josèphe]] dans son œuvre « [[Antiquités juives]] » publiée en [[93]] ou [[94]] après Jésus-Christ ?
+Quelle princesse juive du Ier siècle, fille d'[[Hérodiade]], est mentionnée par [[Flavius Josèphe]] ?
 
-Quel personnage féminin, illustré par [[Oscar Wilde]] dans sa pièce de [[1893]], est connue pour sa danse des sept voiles ?
+Quelle héroïne biblique [[Oscar Wilde]] met-il en scène dans sa pièce de 1891 ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Elle est célèbre pour sa danse des sept voiles, un épisode relaté dans le [[
 Fait étonnant, [[Salomé]] est également mentionnée par l'historien [[Flavius Josèphe]], qui raconte qu'elle a été mariée quatre fois, un détail moins connu de sa vie. 
 
 Elle a ainsi traversé des alliances nuptiales notables durant sa vie, souvent avec des membres influents de la royauté herodienne.
+
+###### Archives questions
+
+Quelle figure biblique est devenue un symbole de séduction depuis le récit fait par [[Flavius Josèphe]] dans son œuvre « [[Antiquités juives]] » publiée en [[93]] ou [[94]] après Jésus-Christ ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage féminin, illustré par [[Oscar Wilde]] dans sa pièce de [[1893]], est connue pour sa danse des sept voiles ? <!-- cm003 remplacée 2026-11-23 -->
