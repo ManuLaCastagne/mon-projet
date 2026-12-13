@@ -21,6 +21,7 @@ questions:
  - Durant la guerre de Troie, quel attribut a fait la renommée du guerrier grec Stentor ?
 culture_g_score: 40
 culture_g_justification: "Stentor est surtout connu par l'expression « voix de Stentor » et par un épisode secondaire de l'Iliade."
+revue_claude: 2026-12-13
 ---
 ![Image de Stentor](https://upload.wikimedia.org/wikipedia/commons/5/58/Stentor_coeruleus.png)
 
@@ -28,9 +29,9 @@ culture_g_justification: "Stentor est surtout connu par l'expression « voix de 
 
 Quel personnage de la [[mythologie grecque]] est célèbre pour sa voix tonitruante capable de porter aussi loin que celle de cinquante hommes ensemble ? <!-- score: 7 -->
 
-Dans l'[[Iliade]] d'[[Homère]], quel héraut des [[Achéens]] est connu pour sa voix puissante qui lui permet de rallier les troupes lors de la [[guerre de Troie]], qui a débuté vers [[-1194]] ?
+Dans l'[[Iliade]], sous les traits de quel crieur [[Héra]] encourage-t-elle [[Diomède]] ?
 
-Quel personnage mythologique, dont le nom est utilisé pour désigner une voix extrêmement forte, a un rôle mineur mais significatif dans les récits de l'[[Iliade]] d'[[Homère]] ? <!-- score: 6 -->
+Quel crieur des Grecs fut mis à mort après avoir perdu une joute vocale contre [[Hermès]] ?
 
 ###### Description
 
@@ -41,3 +42,9 @@ Il est mentionné dans l'[[Iliade]] d'[[Homère]], où il sert de héraut pendan
 Un fait étonnant à propos de [[Stentor]] est l'origine de l'expression "voix de stentor", un terme utilisé depuis le XVIIIe siècle pour décrire quelqu'un ayant une voix exceptionnellement forte, un record qui souligne l'empreinte durable de ce personnage mythologique dans la culture populaire.
 
 Malgré son rôle crucial, [[Stentor]] est finalement défait par le dieu messager [[Hermès]] lors d'un concours de cris, montrant ainsi que même ses capacités vocales exceptionnelles avaient leurs limites face aux Olympiens.
+
+###### Archives questions
+
+Dans l'[[Iliade]] d'[[Homère]], quel héraut des [[Achéens]] est connu pour sa voix puissante qui lui permet de rallier les troupes lors de la [[guerre de Troie]], qui a débuté vers [[-1194]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage mythologique, dont le nom est utilisé pour désigner une voix extrêmement forte, a un rôle mineur mais significatif dans les récits de l'[[Iliade]] d'[[Homère]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

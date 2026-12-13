@@ -16,16 +16,17 @@ indice_6 :
   - Jaborandi
 culture_g_score: 27
 culture_g_justification: "Genre végétal sud-américain associé au jaborandi et à la pharmacologie, mais très spécialisé et peu interrogé."
+revue_claude: 2026-12-13
 ---
 ![Image de Pilocarpe](https://upload.wikimedia.org/wikipedia/commons/d/da/LL-Q150_%28fra%29-Bananax47-pilocarpe.wav)
 
 ###### Questions
 
-Quel genre de plante, utilisée en médecine pour son extrait riche en [[alcaloïdes]], est souvent associée à la famille des [[Rutacées]] ?
+À quel genre de la famille des [[Rutaceae|rutacées]] appartiennent les arbustes nommés jaborandis ?
 
-Quel est le nom de la plante dont les feuilles sont utilisées pour produire un extrait stimulant la salivation et la transpiration, particulièrement en cas de sécheresse buccale ?
+De quelle plante tire-t-on un alcaloïde prescrit contre le manque de salivation et la sécheresse buccale ?
 
-Quel arbuste originaire du Brésil et du [[Paraguay]], connu pour sa capacité à traiter le [[Glaucome]], est également appelé sous le nom de [[Jaborandi]] ?
+Quelle plante, appelée jaborandi, fournit l'alcaloïde employé en collyre contre le [[glaucome]] ?
 
 ###### Description
 
@@ -36,3 +37,11 @@ L'une des espèces les plus connues de ce genre est le Pilocarpus microphyllus, 
 [[Pilocarpine]], un alcaloïde extrait du Jaborandi, est largement utilisé dans le traitement du glaucome, en raison de sa capacité à réduire la pression intraoculaire. 
 
 Les peuples autochtones d'Amérique du Sud utilisaient traditionnellement les feuilles de Pilocarpe pour leurs effets diaphorétiques et stimulants, bien avant que la médecine moderne ne s'y intéresse.
+
+###### Archives questions
+
+Quel arbuste originaire du Brésil et du [[Paraguay]], connu pour sa capacité à traiter le [[Glaucome]], est également appelé sous le nom de [[Jaborandi]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel genre de plante, utilisée en médecine pour son extrait riche en [[alcaloïdes]], est souvent associée à la famille des [[Rutacées]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la plante dont les feuilles sont utilisées pour produire un extrait stimulant la salivation et la transpiration, particulièrement en cas de sécheresse buccale ? <!-- cm003 remplacée 2026-11-23 -->

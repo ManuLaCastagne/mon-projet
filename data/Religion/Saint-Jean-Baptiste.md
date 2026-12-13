@@ -20,7 +20,7 @@ indice_6 :
   - Précurseur
 culture_g_score: 88
 culture_g_justification: "Personnage biblique majeur, lié au baptême de Jésus, aux Évangiles, aux fêtes populaires et à de nombreuses représentations artistiques."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-13
 ---
 ![Image de Saint-Jean-Baptiste](https://upload.wikimedia.org/wikipedia/commons/e/ef/Vitrail_de_Sainte_Genevi%C3%A8ve_-_%C3%89glise_Saint-Jean-Baptiste-de-la-Salle_%28Paris%29.jpg)
 
@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel personnage biblique est célébré lors de la fête du 24 juin qui marque le début de l'été dans certaines cultures, notamment au Québec ?
+Quel saint, dont la naissance est fêtée le 24 juin, est le patron du Québec ?
 
 Quel saint, souvent représenté avec un agneau, a baptisé [[Jésus]] dans les eaux du [[Jourdain]] selon le [[Nouveau Testament]] ?
 
@@ -43,3 +43,7 @@ Il est une figure majeure du christianisme, célèbre pour avoir baptisé [[Jés
 Un fait étonnant à son sujet est que sa fête, célébrée le 24 juin, est l'une des rares fêtes de saint à se situer près de la période du solstice d'été, ce qui fait de lui une figure associée à cette période de longs jours depuis des siècles.  
 
 Contrairement à la plupart des saints, la date de sa fête ne correspond pas à sa date de mort, mais à celle de sa naissance, marquant ainsi un cas unique dans le calendrier chrétien.
+
+###### Archives questions
+
+Quel personnage biblique est célébré lors de la fête du 24 juin qui marque le début de l'été dans certaines cultures, notamment au Québec ? <!-- cm003 remplacée 2026-11-23 -->

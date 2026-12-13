@@ -23,6 +23,7 @@ indice_6:
   - Pariser Platz
 culture_g_score: 97
 culture_g_justification: "Symbole mondial de Berlin et de la réunification allemande, très fréquent dans les questions d'histoire, de politique et d'architecture."
+revue_claude: 2026-12-13
 ---
 Question : Quel monument [[berlinois]] construit en 1789 est inspiré des propylées du [[Parthénon]] ?
 
@@ -34,9 +35,9 @@ Question : Quel monument [[berlinois]] construit en 1789 est inspiré des propyl
 
 Quel monument emblématique de [[Berlin]], construit en 1791, a été un symbole de la division de [[l'Allemagne]] pendant la [[Guerre froide]] et se trouve sur la [[Pariser Platz]] ?
 
-Quel monument néoclassique de [[Berlin]] a été le site de la célèbre visite du président américain [[John F. Kennedy]] en 1963 lorsqu'il a prononcé son discours "Ich bin ein Berliner" ?
+Devant quel monument de [[Berlin]] des dirigeants occidentaux, dont [[John F. Kennedy]] en juin 1963, prononçaient-ils des discours en visite à Berlin-Ouest ?
 
-Quel monument situé à l'entrée de l'ancien [[Berlin]] a vu la célèbre performance de [[David Bowie]] en 1987 lorsque deux concerts ont été organisés de part et d'autre du [[Mur de Berlin]] ?
+Quel monument de [[Berlin]], conçu par [[Carl Gotthard Langhans]], s'inspire des Propylées de l'Acropole d'Athènes ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Ce chef-d'œuvre de style néoclassique, conçu par [[Carl Gotthard Langhans]], 
 Fait étonnant, la [[Quadriga]], sculpture au sommet de la porte, a été intégralement enlevée par [[Napoléon Bonaparte]] en 1806 lors de sa victoire sur la Prusse et transportée à [[Paris]], avant d'être restituée à [[Berlin]] en 1814, une véritable épopée qui illustre la symbolique politique du monument. 
 
 Longtemps un symbole de la division pendant la [[Guerre Froide]], la [[Porte de Brandebourg 1]] a retrouvé toute son aura après la chute du [[Mur de Berlin]] en 1989, devenant un symbole puissant de la réunification allemande.
+
+###### Archives questions
+
+Quel monument situé à l'entrée de l'ancien [[Berlin]] a vu la célèbre performance de [[David Bowie]] en 1987 lorsque deux concerts ont été organisés de part et d'autre du [[Mur de Berlin]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monument néoclassique de [[Berlin]] a été le site de la célèbre visite du président américain [[John F. Kennedy]] en 1963 lorsqu'il a prononcé son discours "Ich bin ein Berliner" ? <!-- cm003 remplacée 2026-11-23 -->

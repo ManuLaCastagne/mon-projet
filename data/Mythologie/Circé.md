@@ -20,6 +20,7 @@ questions:
  - Dans "L'Odyssée", un peu de mythologie, quel nom porte cette magicienne qui transforme...
 culture_g_score: 80
 culture_g_justification: "Personnage emblématique de l'Odyssée, associé à la magie, aux métamorphoses et à plusieurs récits antiques."
+revue_claude: 2026-12-13
 ---
 ![Image de Circé](https://upload.wikimedia.org/wikipedia/commons/d/d9/Circe_Offering_the_Cup_to_Odysseus.jpg)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Personnage emblématique de l'Odyssée, associé à la
 
 Quel personnage de la [[mythologie grecque]] vivant sur l'île d'[[Ééa]] est connu pour avoir transformé les compagnons d'[[Ulysse]] en porcs lors de son retour de la [[guerre de Troie]] ?
 
-Quelle enchanteresse de la mythologie est mentionnée dans l'[[Odyssée]], texte attribué à [[Homère]], écrit autour de 800 av. J.-C. ?
+Chez quelle magicienne de l'[[Odyssée]] [[Ulysse]] séjourne-t-il un an, sur l'île d'Ééa ?
 
 Quel personnage mythologique est parfois considéré comme une déesse mineure, fille du dieu du soleil [[Hélios]] et de la nymphe [[Persé]], ayant des pouvoirs magiques reconnus ?
 
@@ -40,3 +41,7 @@ Sur l'île d'[[Ééa]], elle possédait le pouvoir de transformer les hommes en 
 Dans l'[[Odyssée]] d'[[Homère]], écrite aux alentours du VIIIe siècle av. J.-C., [[Ulysse]] parvint à échapper à ses sortilèges grâce à l'aide d'[[Hermès]], qui lui donna une herbe magique, la [[moly]]. 
 
 Un fait surprenant sur [[Circé]] est qu'elle est mentionnée comme ayant eu une durée de vie exceptionnelle, certains mythes suggérant qu'elle a vécu plusieurs siècles, défiant ainsi les lois naturelles de mortalité des mortels.
+
+###### Archives questions
+
+Quelle enchanteresse de la mythologie est mentionnée dans l'[[Odyssée]], texte attribué à [[Homère]], écrit autour de 800 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

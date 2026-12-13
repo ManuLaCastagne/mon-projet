@@ -24,6 +24,7 @@ questions:
   - Quel musée parisien, dédié aux arts et civilisations d'Afrique, d'Asie...
 culture_g_score: 32
 culture_g_justification: "Quai parisien surtout connu par le musée homonyme, dont l’identification précise apporte peu de connaissances indépendantes."
+revue_claude: 2026-12-13
 ---
 ![Image de Quai Branly](https://upload.wikimedia.org/wikipedia/commons/b/ba/Mus%C3%A9e_du_quai_Branly_-_20150801_16h07_%2810629%29.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Quai parisien surtout connu par le musée homonyme, do
 
 Quel musée à Paris, inauguré en 2006, est connu pour abriter des collections d'art et d'objets provenant essentiellement des civilisations d'[[Afrique]], d'[[Asie]], d'[[Océanie]] et des [[Amériques]] ?
 
-Quel lieu parisien, situé près de la [[Architecture/Tour Eiffel]], longé par la [[Seine]] et dont le nom est inspiré d'un quai renommé, a été conçu par l'architecte [[Jean Nouvel]] ?
+Quel musée parisien, proche de la [[Tour Eiffel]], a été conçu par l'architecte [[Jean Nouvel]] ?
 
-Quel endroit, en 2016, a célébré son dixième anniversaire en accueillant une exposition consacrée à l'artiste [[Pablo Picasso]] ?
+Quel musée parisien a pris le nom de [[Jacques Chirac]] le 21 juin 2016, dix ans après son inauguration ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Ce musée est consacré aux arts et civilisations d'Afrique, d'Asie, d'Océanie 
 Fait peu connu, lors de son inauguration, ce musée était l'un des plus grands chantiers culturels en France dans les années 2000, attirant une couverture médiatique mondiale. 
 
 Le bâtiment lui-même, avec sa structure audacieuse conçue par l'architecte [[Jean Nouvel]], s'étend sur 39 000 mètres carrés, et abrite une façade végétalisée qui est devenue un modèle d'architecture écologique en milieu urbain.
+
+###### Archives questions
+
+Quel lieu parisien, situé près de la [[Architecture/Tour Eiffel]], longé par la [[Seine]] et dont le nom est inspiré d'un quai renommé, a été conçu par l'architecte [[Jean Nouvel]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel endroit, en 2016, a célébré son dixième anniversaire en accueillant une exposition consacrée à l'artiste [[Pablo Picasso]] ? <!-- cm003 remplacée 2026-11-23 -->

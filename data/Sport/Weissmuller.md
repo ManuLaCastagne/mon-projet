@@ -22,6 +22,7 @@ questions:
  - Quel ancien nageur américain, 5 fois champion olympique entre 1924 et 1928, a été l'interprète de Tarzan au cinéma?
 culture_g_score: 80
 culture_g_justification: "Figure à double ancrage, champion olympique de natation et interprète emblématique de Tarzan, souvent exploitable en quiz."
+revue_claude: 2026-12-12
 ---
 
 ![Image de Weissmuller](https://upload.wikimedia.org/wikipedia/commons/6/6e/Johny_Weissmuller-publicity.JPG)
@@ -32,7 +33,7 @@ Quel champion olympique de natation a remporté cinq médailles d'or aux [[Jeux 
 
 Quel acteur célèbre a incarné [[Tarzan]] dans douze films entre [[1932]] et [[1948]] et était connu pour son cri emblématique ?
 
-Quel athlète, connu pour son rôle dans le film [[Tarzan the Ape Man]] de [[1932]], a établi 67 records mondiaux de natation tout au long de sa carrière ?
+Quel nageur, interprète de [[Tarzan]] dans ''[[Tarzan, l'homme singe (film, 1932)|Tarzan, l'homme singe]]'' en 1932, a établi vingt-huit records du monde au cours de sa carrière ?
 
 ###### Description
 
@@ -43,3 +44,7 @@ Avant de devenir célèbre pour son rôle cinématographique de [[Tarzan]], Weis
 Un fait étonnant est qu'il a également établi un record du monde en nage libre sur 100 mètres en 1922, devenant ainsi le premier homme à nager cette distance en moins d'une minute. 
 
 En plus de son impressionnante carrière sportive, [[Johnny Weissmuller]] a contribué à populariser la natation de compétition à une époque où ce sport gagnait en reconnaissance mondiale.
+
+###### Archives questions
+
+Quel athlète, connu pour son rôle dans le film [[Tarzan the Ape Man]] de [[1932]], a établi 67 records mondiaux de natation tout au long de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

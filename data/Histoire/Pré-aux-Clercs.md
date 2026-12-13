@@ -22,16 +22,17 @@ questions:
  - Jadis, dans quel lieu, situé à l'ouest de l'abbaye de Saint-Germain-des-Prés, les gentilshommes se donnaient-ils rendez-vous pour s'affronter en duel?
 culture_g_score: 23
 culture_g_justification: "Lieu historique parisien anecdotique, principalement associé à quelques récits de duels de la Renaissance."
+revue_claude: 2026-12-12
 ---
 ![Image de Pré-aux-Clercs](https://upload.wikimedia.org/wikipedia/commons/1/1a/Pr%C3%A9_aux_clercs%2C_G.32541.jpg)
 
 ###### Questions
 
-Quel célèbre quartier de [[Paris]] a été le théâtre de plusieurs duels notoires, notamment celui entre [[Jarnac]] et [[La Châtaigneraie]] en [[1547]] ?
+Dans quelle prairie de la rive gauche de Paris le roi de la Basoche passait-il à l'origine, chaque année, la revue de ses sujets ?
 
-Quel lieu, surnommé le "champ des défis", a accueilli des rixes légendaires à l’époque de [[François Ier]] et servait de zone d'entraînement pour les universitaires au [[XVIe siècle]] ? <!-- score: 3 -->
+Quelle prairie parisienne accueillait à l'origine la montre annuelle de la Basoche, un carrousel auquel [[François Ier de France|François Ier]] voulut assister en 1540 ?
 
-Quelle zone emblématique située entre le quartier latin et le [[Faubourg Saint-Germain]] était un ancien terrain marécageux d'universitaires prisé pour ses libertés en [[1530]] ?
+Quelle prairie parisienne est coupée en deux par le ruisseau de la Noue, dont le cours suit l'actuelle [[rue Bonaparte]] ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En 1521, un célèbre duel a eu lieu entre les étudiants de l'université et le
 Fait étonnant, en 1572, cet endroit a été témoin de préparations secrètes pour le massacre de la [[Saint-Barthélemy]], un événement tragique qui marqua durablement l'histoire de France. 
 
 Le site a progressivement été absorbé par l'expansion urbaine de [[Paris]] et, en 1867, il est devenu une part intégrante du célèbre quartier latin, connu aujourd'hui pour son dynamisme culturel et intellectuel.
+
+###### Archives questions
+
+Quel célèbre quartier de [[Paris]] a été le théâtre de plusieurs duels notoires, notamment celui entre [[Jarnac]] et [[La Châtaigneraie]] en [[1547]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle zone emblématique située entre le quartier latin et le [[Faubourg Saint-Germain]] était un ancien terrain marécageux d'universitaires prisé pour ses libertés en [[1530]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu, surnommé le "champ des défis", a accueilli des rixes légendaires à l’époque de [[François Ier]] et servait de zone d'entraînement pour les universitaires au [[XVIe siècle]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

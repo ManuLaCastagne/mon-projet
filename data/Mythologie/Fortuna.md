@@ -20,6 +20,7 @@ questions:
  - Dans la [[mythologie romaine]], quelle déesse de la Chance et du Hasard, qui tient une corne d'abondance et un gouvernail ?
 culture_g_score: 72
 culture_g_justification: "Personnification romaine de la chance et du destin, riche en symboles et en prolongements historiques."
+revue_claude: 2026-12-13
 ---
 
 

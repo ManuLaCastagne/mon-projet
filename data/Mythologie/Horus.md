@@ -20,12 +20,13 @@ questions:
  - Je suis considéré comme le premier ancêtre du pharaon qui porte mon nom durant plus de 3 000 ans. Dieu égyptien représenté avec une tête de faucon…
 culture_g_score: 88
 culture_g_justification: "Divinité égyptienne fondamentale, associée au pharaon, à Isis et Osiris, à Seth et à l'œil Oudjat."
+revue_claude: 2026-12-13
 ---
 ![Image de Horus](https://upload.wikimedia.org/wikipedia/commons/c/c2/Horus_standing.svg)
 
 ###### Questions
 
-Quel dieu égyptien est souvent représenté avec une tête de faucon et a joué un rôle central dans le règne de [[Pharaon]] en étant considéré comme une incarnation terrestre de ce dernier ? <!-- score: 6 -->
+Quel dieu égyptien à tête de faucon est le dieu protecteur des pharaons ?
 
 Dans la [[mythologie égyptienne]], quel fils d'[[Isis]] et d'[[Osiris]] est connu pour avoir combattu son oncle [[Seth]] pour venger la mort de son père et rétablir l'ordre sur le trône d'Égypte ?
 
@@ -40,3 +41,7 @@ Son œil, connu sous le nom d'[[Œil d'Horus]], est un symbole de protection, de
 Un fait étonnant est que lors de certaines cérémonies, les prêtres égyptiens capturaient des faucons pour les momifier en hommage à [[Horus]], une pratique documentée dès l'époque tardive de 664 à 332 avant J.-C.
 
 Selon le mythe, [[Horus]] aurait combattu son oncle [[Seth]] pour venger la mort de son père [[Osiris]], et il est parfois considéré comme le premier pharaon, légitimant ainsi la succession royale en Égypte.
+
+###### Archives questions
+
+Quel dieu égyptien est souvent représenté avec une tête de faucon et a joué un rôle central dans le règne de [[Pharaon]] en étant considéré comme une incarnation terrestre de ce dernier ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

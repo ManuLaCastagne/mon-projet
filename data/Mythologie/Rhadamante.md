@@ -20,6 +20,7 @@ questions:
  - Quel héros crétois, réputé pour sa sagesse et sa justice devint après sa mort l'un des juges des enfers aux côtés d'Eaque et de Minos?
 culture_g_score: 40
 culture_g_justification: "Juge des Enfers grec associé à Minos et Éaque, Rhadamante est une figure intéressante mais trop spécialisée pour être prioritaire."
+revue_claude: 2026-12-13
 ---
 ![Image de Rhadamante](https://upload.wikimedia.org/wikipedia/commons/5/5d/Rhadamante-Marionnette.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Juge des Enfers grec associé à Minos et Éaque, Rhad
 
 Quel célèbre juge des Enfers, frère de [[Minos]] et fils de [[Zeus]], est connu pour sa légendaire droiture dans la [[mythologie grecque]] ?
 
-Dans quel royaume imaginaire de [[Crète]] ce personnage mythologique, fils d'[[Europe (mythologie)|Europe]], aurait-il régné avant d'être nommé juge des Enfers ?
+Quel fils de [[Zeus]] et d'[[Europe fille d'Agénor|Europe]] dictait avec Minos les lois d'un vaste territoire ?
 
-Quel est le nom du personnage mythologique qui, selon certaines traditions, s'est exilé à [[Béotie]] où il est devenu un législateur célèbre, avant d'être reconnu pour sa sagesse en [[Grèce antique]] ?
+Quel juge des Enfers, exilé en Béotie, y épousa [[Alcmène]], veuve d'Amphitryon ?
 
 ###### Description
 
@@ -40,3 +41,9 @@ Il est le fils de [[Zeus]] et de [[Europe]], ce qui en fait le demi-frère de [[
 Fait étonnant, peu connu, de la vie de [[Rhadamante]] : il est souvent associé à l'établissement des lois crétoises, qui auraient même influencé les célèbres Lois de [[Lycurgue]] à [[Sparte]].
 
 Vivrait-il dans notre époque, l'année exacte de sa contribution dans le 7ème siècle avant notre ère à la justice et à la législation aurait certainement fait de lui une figure incontournable de tout quiz de culture générale.
+
+###### Archives questions
+
+Dans quel royaume imaginaire de [[Crète]] ce personnage mythologique, fils d'[[Europe (mythologie)|Europe]], aurait-il régné avant d'être nommé juge des Enfers ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du personnage mythologique qui, selon certaines traditions, s'est exilé à [[Béotie]] où il est devenu un législateur célèbre, avant d'être reconnu pour sa sagesse en [[Grèce antique]] ? <!-- cm003 remplacée 2026-11-23 -->

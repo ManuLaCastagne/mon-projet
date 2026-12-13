@@ -20,6 +20,7 @@ indice_6 :
   - Papauté médiévale
 culture_g_score: 67
 culture_g_justification: "Pape très puissant du Moyen Âge, utile pour les croisades, les conciles et les rapports entre Église et pouvoirs politiques."
+revue_claude: 2026-12-13
 ---
 ![Image de Innocent III](https://upload.wikimedia.org/wikipedia/commons/e/ee/Pope_Innocent_III_%28Monastery_of_Subiaco%29.jpg)
 
@@ -29,7 +30,7 @@ Quel [[pape]] a convoqué le [[Quatrième Concile du Latran]] en [[1215]], un de
 
 Par quel nom est connu [[Lotario dei Conti di Segni]], élu [[pape]] en [[1198]] et qui a marqué l'histoire par son rôle dans la [[quatrième croisade]] ?
 
-Quel [[pape]] a émis une bulle pontificale en [[1213]] appelant à la [[cinquième croisade]] pour reconquérir [[Jérusalem]] ?
+Sous quel pape la quatrième croisade s'acheva-t-elle par le sac de [[Constantinople]] ?
 
 ###### Description
 
@@ -40,3 +41,7 @@ Quel [[pape]] a émis une bulle pontificale en [[1213]] appelant à la [[cinqui�
 Un fait peu connu est qu'[[Innocent III]] a influencé la [[Magna Carta]] de 1215 en s'opposant à certaines de ses clauses, jouant ainsi un rôle inattendu dans l'histoire juridique anglaise. 
 
 Il a convoqué le [[Quatrième Concile du Latran]] en 1215, qui est célèbre pour avoir établi plusieurs réformes significatives dans l'[[Église catholique]].
+
+###### Archives questions
+
+Quel [[pape]] a émis une bulle pontificale en [[1213]] appelant à la [[cinquième croisade]] pour reconquérir [[Jérusalem]] ? <!-- cm003 remplacée 2026-11-23 -->
