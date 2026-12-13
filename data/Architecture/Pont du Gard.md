@@ -23,15 +23,15 @@ questions:
   - Quel pont-aqueduc situé au sud-ouest d'Uzès et classé par l'Unesco...
 culture_g_score: 97
 culture_g_justification: "Chef-d'œuvre romain mondialement célèbre, très rentable pour les questions sur l'Antiquité, les aqueducs, l'UNESCO et la France."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-13
 ---
 ![Image de Pont du Gard](https://upload.wikimedia.org/wikipedia/commons/4/42/Pont_du_Gard_BLS.jpg)
 
 ###### Questions
 
-Quel [[monument]] français, construit au [[Ier siècle]], est la partie la plus haute d'un aqueduc romain et mesure environ 49 mètres de hauteur ?
+Quel pont romain du Ier siècle, haut de 48 mètres, est la partie monumentale d'un aqueduc menant l'eau à [[Nîmes]] ?
 
-Quel édifice historique, classé au [[patrimoine mondial de l'UNESCO]] en 1985, est situé près de [[Nîmes]] et est considéré comme un chef-d'œuvre de l'[[architecture romaine]] ?
+Quel ouvrage antique situé près de [[Nîmes]] est inscrit au [[patrimoine mondial de l'UNESCO]] depuis 1985 ?
 
 Quel pont-aqueduc romain, bâti sans mortier, enjambe le [[Gardon]] ?
 
@@ -48,3 +48,7 @@ Fait surprenant, ce pont a été utilisé comme source d'eau potable pendant plu
 ###### Archives questions
 
 Quel site, visité par environ 1,4 million de personnes chaque année, a été conçu pour traverser le [[Gardon]] et fut entièrement construit sans l'utilisation de [[mortier]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel édifice historique, classé au [[patrimoine mondial de l'UNESCO]] en 1985, est situé près de [[Nîmes]] et est considéré comme un chef-d'œuvre de l'[[architecture romaine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel [[monument]] français, construit au [[Ier siècle]], est la partie la plus haute d'un aqueduc romain et mesure environ 49 mètres de hauteur ? <!-- cm003 remplacée 2026-11-23 -->

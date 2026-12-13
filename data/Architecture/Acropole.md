@@ -25,6 +25,7 @@ questions:
  - Par d'importantes murailles sur 3 de mes versants. Mon entrée monumentale est appelée Propylées. J'abrite d'anciens sanctuaires comme le temple d'Athéna Niké, l'Erechthéion et le Parthénon. Site sur un plateau rocheux dominant…
 culture_g_score: 100
 culture_g_justification: "L’Acropole, surtout par le Parthénon, est un incontournable de l’Antiquité, de l’architecture, de la Grèce et de l’histoire culturelle."
+revue_claude: 2026-12-13
 ---
 ![Image de Acropole](https://upload.wikimedia.org/wikipedia/commons/5/59/Khartoum-AcropoleHotel-Lobby_RomanDeckert03112016.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "L’Acropole, surtout par le Parthénon, est un incont
 
 Quel célèbre complexe architectural situé sur une colline à [[Athènes]] a été principalement construit au cours du second moitié du [[5e siècle av. J.-C.]] ?
 
-Quel site abrite le [[Parthénon]], érigé entre [[447 av. J.-C.]] et [[432 av. J.-C.]], et est un symbole emblématique du [[monde antique]] ?
+Quel site abrite le [[Parthénon]], édifié entre 447 et 432 av. J.-C. du temps de [[Périclès]] ?
 
 Quel ensemble de temples est lié au nom de [[Périclès]], qui a supervisé sa construction pendant l'âge d'or de [[la Grèce antique]] ?
 
@@ -45,3 +46,7 @@ Fait étonnant, la précision des joints entre les blocs de marbre du [[Parthén
 Inscrite au patrimoine mondial de l'UNESCO en 1987, l'[[Acropole]] est non seulement une prouesse architecturale, mais elle a également servi d'inspiration pour de nombreux bâtiments gouvernementaux à travers le monde.
 
 En 491 avant J.-C., le site subit les destructions des Perses avant d'être brillamment restauré pour devenir le centre religieux et culturel de l'[[Athènes]] antique.
+
+###### Archives questions
+
+Quel site abrite le [[Parthénon]], érigé entre [[447 av. J.-C.]] et [[432 av. J.-C.]], et est un symbole emblématique du [[monde antique]] ? <!-- cm003 remplacée 2026-11-23 -->
