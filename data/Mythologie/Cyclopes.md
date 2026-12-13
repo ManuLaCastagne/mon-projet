@@ -17,6 +17,7 @@ indice_6:
   - géants de la mythologie grecque
 culture_g_score: 80
 culture_g_justification: "Créatures très classiques, reliées à l'Odyssée, aux forges divines et à de nombreuses représentations artistiques."
+revue_claude: 2026-12-13
 ---
 ![Image de Cyclopes](https://upload.wikimedia.org/wikipedia/commons/b/b4/Cyclopes_dorsalis_Gray_1865.png)
 
@@ -24,11 +25,11 @@ culture_g_justification: "Créatures très classiques, reliées à l'Odyssée, a
 
 Dans la [[mythologie grecque]], quels êtres fabuleux pouvant être forgerons, bâtisseurs ou pasteurs, sont pourvus d'un oeil unique au centre du front ?
 
-Quel peuple mythologique figure dans le poème épique "[[L'Odyssée]]" attribué à [[Homère]] qui fut écrit vers [[-800 av. J.-C.]] et qui menace [[Ulysse]] et ses hommes en les emprisonnant dans sa caverne ?
+Quels géants à l'œil unique ne sont cités par [[Homère]] que sous deux races, les ouraniens et les pasteurs ?
 
 Quel groupe de créatures de la [[mythologie grecque]] était connu pour avoir aidé [[Zeus]] en forgeant ses [[foudres]] et qui, selon [[Hésiode]], étaient considérés comme les enfants d'[[Ouranos]] et de [[Gaïa]] ? <!-- score: 4 -->
 
-Quel être légendaire a été vaincu par [[Ulysse]], qui parvint à le tromper et à lui donner le faux nom de "[[Personne]]" pour échapper à sa vengeance, selon les récits datant de la Grèce antique ?
+Quels êtres nés du Ciel et de la Terre deviennent, dans l'[[Odyssée]], des monstres asociaux ?
 
 ###### Description
 
@@ -39,3 +40,9 @@ Selon [[Hésiode]], dans sa [[Théogonie]] composée vers le VIIIe siècle av. J
 Un fait étonnant à propos des Cyclopes est leur réputation d’artisans talentueux ; en effet, dans l'[[Iliade]], [[Homère]] relate qu'ils fabriquèrent les éclairs de [[Zeus]] en échange de leur libération de l'[[Érèbe]], l’obscurité souterraine. 
 
 Cette versatilité et intelligence technique leur permet de figurer parmi les personnages mythologiques marquants, au-delà de leur apparence monstrueuse.
+
+###### Archives questions
+
+Quel peuple mythologique figure dans le poème épique "[[L'Odyssée]]" attribué à [[Homère]] qui fut écrit vers [[-800 av. J.-C.]] et qui menace [[Ulysse]] et ses hommes en les emprisonnant dans sa caverne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel être légendaire a été vaincu par [[Ulysse]], qui parvint à le tromper et à lui donner le faux nom de "[[Personne]]" pour échapper à sa vengeance, selon les récits datant de la Grèce antique ? <!-- cm003 remplacée 2026-11-23 -->
