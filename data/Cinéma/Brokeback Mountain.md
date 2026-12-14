@@ -22,7 +22,7 @@ indice_6:
   - Ang Lee
 culture_g_score: 80
 culture_g_justification: "Film majeur du cinéma contemporain, régulièrement interrogé pour Ang Lee, les Oscars, la représentation LGBT et ses acteurs."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20250629095237.png]]
 ###### Questions

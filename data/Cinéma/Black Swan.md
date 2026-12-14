@@ -19,6 +19,7 @@ indice_6:
   - Ballet
 culture_g_score: 80
 culture_g_justification: Film marquant de Darren Aronofsky, régulièrement interrogé via Natalie Portman, le ballet, Tchaïkovski et la psychologie.
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20261209182851.png]]
 

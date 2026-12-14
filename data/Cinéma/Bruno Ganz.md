@@ -24,13 +24,13 @@ questions:
  - Quel acteur suisse au nom formé de 4 lettres, disparu en 2019, est à l'affiche des films "Les Ailes du désir" et "La Chute"?
 culture_g_score: 80
 culture_g_justification: "Grand acteur européen régulièrement cité pour La Chute, Les Ailes du désir et le cinéma de Wenders et d’Angelopoulos."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Bruno Ganz](https://upload.wikimedia.org/wikipedia/commons/6/68/Bruno_Ganz_2011.jpg)
 
 ###### Questions
 
-[[Quel acteur suisse]] a interprété le rôle d'[[Adolf Hitler]] dans le film [[La Chute]] en 2004 ?
+Quel acteur suisse a interprété [[Adolf Hitler]] dans [[La Chute]] en 2004 ?
 
 Quel acteur suisse joue l'ange Damiel dans [[Les Ailes du désir]] (1987) de [[Wim Wenders]] ?
 
@@ -47,3 +47,5 @@ Bruno Ganz a également reçu le prestigieux [[Iffland-Ring]] en 1996, un honneu
 ###### Archives questions
 
 Dans quel film de [[Wim Wenders]] sorti en 1987 [[Bruno Ganz]] incarne-t-il l'ange [[Damiel]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Quel acteur suisse]] a interprété le rôle d'[[Adolf Hitler]] dans le film [[La Chute]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
