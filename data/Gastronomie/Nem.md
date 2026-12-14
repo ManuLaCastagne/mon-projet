@@ -1,6 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Plat asiatique très connu et régulièrement utilisé comme référence de gastronomie vietnamienne."
+revue_claude: 2026-12-14
 ---
 
 ###### Questions 

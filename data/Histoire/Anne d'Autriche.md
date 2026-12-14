@@ -22,8 +22,10 @@ questions:
  - Quelle reine de France, épouse...
 culture_g_score: 60
 culture_g_justification: "Reine de France, mère de Louis XIV et régente durant la Fronde, elle est un repère utile mais moins central que son fils ou Richelieu."
+revue_claude: 2026-12-14
 ---
-![Image de Anne d'Autriche](https://upload.wikimedia.org/wikipedia/commons/a/a2/Signature_Anne_d_Autriche.png)
+![Image de Anne d'Autriche](https://upload.wikimedia.org/wikipedia/commons/6/6f/Anna_of_Austria_by_Rubens_%281622-1625%2C_Norton_Simon_Museum%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a2/Signature_Anne_d_Autriche.png -->
 
 ###### Questions
 

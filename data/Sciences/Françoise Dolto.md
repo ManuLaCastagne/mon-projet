@@ -22,16 +22,17 @@ questions:
  - A quelle psychiatre et psychanalyste française, disparue en 1988, doit-on la formule   "On ne naît pas parent, on le devient" ? (Evidemment, un petit clin d'oeil à Simone de Beauvoir)
 culture_g_score: 77
 culture_g_justification: "Psychanalyste française très connue, régulièrement citée sur l’enfance, l’éducation, la parentalité et la vulgarisation psychologique."
+revue_claude: 2026-12-14
 ---
 ![Image de Françoise Dolto](https://upload.wikimedia.org/wikipedia/commons/4/43/Revue_Approches%2C_num%C3%A9ro_sp%C3%A9cial_avec_Fran%C3%A7oise_Dolto.pdf)
 
 ###### Questions
 
-Quel psychanalyste a développé la théorie selon laquelle les bébés sont des "personnes à part entière" capables de communication dès la naissance, clarifiée dans ses travaux dès [[1963]] ?
+Quelle psychanalyste est l'autrice de ''L'Image inconsciente du corps'' et d'''Au jeu du désir'' ?
 
 Qui a écrit le livre influent intitulé "[[Le cas Dominique]]" publié en [[1971]], qui présente une étude de cas approfondie sur la psychanalyse d'un enfant ?
 
-Quel spécialiste [[français]] célèbre pour ses travaux en psychanalyse a fondé en [[1979]] le concept de la "[[Cause des Enfants]]" et a promu l'importance de la parole et de l'écoute dans le développement de l'enfance ?
+Quelle psychanalyste française a ouvert en 1979 la première « [[La Maison verte (lieu d'accueil)|Maison verte]] » ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Elle a révolutionné l'approche de la psychanalyse en France, en insistant sur 
 Un fait étonnant peu connu est que [[Françoise Dolto]] était également chanteuse et avait enregistré quelques chansons pour enfants, démontrant ainsi sa passion pour la communication et le lien parental-enfant, ce qui pourrait surprendre ceux qui ne la connaissent que pour ses travaux en psychanalyse. 
 
 Elle a également été la mère de [[Carlos]], célèbre chanteur des années 1970, illustrant une influence culturelle s'étendant au-delà du strict domaine scientifique.
+
+###### Archives questions
+
+Quel spécialiste [[français]] célèbre pour ses travaux en psychanalyse a fondé en [[1979]] le concept de la "[[Cause des Enfants]]" et a promu l'importance de la parole et de l'écoute dans le développement de l'enfance ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel psychanalyste a développé la théorie selon laquelle les bébés sont des "personnes à part entière" capables de communication dès la naissance, clarifiée dans ses travaux dès [[1963]] ? <!-- cm003 remplacée 2026-11-23 -->

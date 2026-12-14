@@ -1,6 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Matière emblématique des côtes baltiques et des bijoux, fréquemment liée aux fossiles, à la préhistoire et à l’électricité statique."
+revue_claude: 2026-12-14
 ---
 
 ###### Questions 

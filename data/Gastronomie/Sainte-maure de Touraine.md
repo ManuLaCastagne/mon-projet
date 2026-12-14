@@ -1,8 +1,9 @@
 ---
 culture_g_score: 40
 culture_g_justification: "Fromage AOP reconnaissable par sa paille, mais surtout utile dans des questions gastronomiques spécialisées."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-14
 ---
+![Image de Sainte-maure de Touraine](https://upload.wikimedia.org/wikipedia/commons/b/b4/Sainte-Maure_de_touraine_04.jpg)
 
 ###### Questions 
 
