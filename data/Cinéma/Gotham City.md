@@ -24,7 +24,7 @@ questions:
  - Ville fictive où se situe le film "Birds of Prey" en 2020. Imaginée en 1941 par les auteurs de BD Bob Kane et Bill Finger. Cité dont les gratte-ciel sont ornés de détails néogothiques.
 culture_g_score: 96
 culture_g_justification: "Lieu fictif central de l’univers Batman, transversal entre comics, cinéma, super-héros, personnages et culture populaire."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Gotham City](https://upload.wikimedia.org/wikipedia/commons/9/95/Batman_moto%2C_MA_Paris_2022_-_Dark_Knight_-_Gotham_City_-_0067.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-11-23
 
 Dans quelle ville imaginaire [[Tim Burton]] fait-il s'affronter [[Batman]] et le [[Joker]] en 1989 ?
 
-Quel lieu fictif, lieu emblématique des crimes et enquête de [[Bruce Wayne]], apparaît également dans le film sorti en 2005 sous la direction de [[Christopher Nolan]] ?
+Quelle ville imaginaire, celle de [[Batman]], [[Christopher Nolan]] a-t-il représentée dans « Batman Begins » (2005) en s'inspirant de l'architecture de Chicago ?
 
 Dans quelle ville imaginaire les spectateurs des films de [[Joel Schumacher]], sortis respectivement en 1995 et 1997, suivent-ils les aventures de [[Batman]] ?
 
@@ -43,3 +43,5 @@ Dans quelle ville imaginaire les spectateurs des films de [[Joel Schumacher]], s
 ###### Archives questions
 
 Dans quel film de [[Tim Burton]] sorti en 1989 peut-on visiter les rues obscures de [[Gotham City]] où [[Batman]] fait face au [[Joker]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu fictif, lieu emblématique des crimes et enquête de [[Bruce Wayne]], apparaît également dans le film sorti en 2005 sous la direction de [[Christopher Nolan]] ? <!-- cm003 remplacée 2026-11-23 -->

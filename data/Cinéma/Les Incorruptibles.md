@@ -21,6 +21,7 @@ indice_6:
   - Sean Connery
 culture_g_score: 85
 culture_g_justification: Classique policier très identifiable par De Palma, Al Capone, la Prohibition, Costner, Connery et sa scène de la gare.
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20250402130507.png]]
 ###### Questions

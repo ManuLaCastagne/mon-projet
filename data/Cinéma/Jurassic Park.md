@@ -19,6 +19,7 @@ indice_6 :
   - Steven Spielberg
 culture_g_score: 93
 culture_g_justification: "Blockbuster incontournable reliant Spielberg, les dinosaures, Michael Crichton, les effets spéciaux et la culture populaire."
+revue_claude: 2026-12-14
 ---
 ![Image de Jurassic Park]()
 

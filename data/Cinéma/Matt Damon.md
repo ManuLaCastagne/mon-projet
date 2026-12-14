@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 84
 culture_g_justification: "Vedette internationale liée à de nombreux films à succès, aux Oscars et à des collaborations cinématographiques célèbres."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-14
 ---
 
 ###### Questions

@@ -22,6 +22,7 @@ indice_6:
   - Le Loup de Wall Street
 culture_g_score: 100
 culture_g_justification: "Cinéaste majeur et très souvent interrogé à travers ses films, ses acteurs, ses récompenses et la conservation du cinéma."
+revue_claude: 2026-12-14
 ---
 ![Image de Martin Scorsese](https://upload.wikimedia.org/wikipedia/commons/5/54/Martin_Scorsese-68749.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Cinéaste majeur et très souvent interrogé à traver
 
 Qui a réalisé "[[New York New York]]" mettant en scène un saxophoniste joué par [[Robert de Niro]] tentant de séduire [[Liza Minnelli]] ?
 
-Quel réalisateur a fondé, en 1990, la [[Film Foundation]], une organisation dédiée à la préservation du patrimoine cinématographique mondial ?
+Quel réalisateur préside la [[The Film Foundation|Film Foundation]], vouée à la préservation du patrimoine cinématographique ?
 
 Quel cinéaste a remporté l'[[Oscar]] du meilleur réalisateur pour le film "[[Les Infiltrés]]" en 2007 après plusieurs nominations sans victoire ?
 
@@ -44,3 +45,7 @@ Parmi ses œuvres les plus célèbres, citons [[Taxi Driver]] (1976), [[Raging B
 Fait peu connu, [[Martin Scorsese]] détient le record du plus grand nombre de nominations au [[Golden Globe]] du meilleur réalisateur, avec un total de 9 nominations, ce qui illustre son influence durable dans l'industrie cinématographique. 
 
 Il a également remporté l'[[Oscar]] du meilleur réalisateur pour [[The Departed]] en 2007, confirmant sa place parmi les plus grands réalisateurs de sa génération.
+
+###### Archives questions
+
+Quel réalisateur a fondé, en 1990, la [[Film Foundation]], une organisation dédiée à la préservation du patrimoine cinématographique mondial ? <!-- cm003 remplacée 2026-11-23 -->

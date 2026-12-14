@@ -20,6 +20,7 @@ indice_6 :
   - True Lies
 culture_g_score: 93
 culture_g_justification: "Star mondiale associée au cinéma d’action, au culturisme et à la politique, avec des repères extrêmement rentables."
+revue_claude: 2026-12-14
 ---
 ![Image de Arnold Schwarzenegger](https://upload.wikimedia.org/wikipedia/commons/e/ef/Gov._Arnold_Schwarzenegger.jpg)
 
@@ -29,7 +30,7 @@ Quel acteur a joué le rôle de [[The Terminator]] dans le film éponyme de [[Ja
 
 Quel culturiste et acteur a interprété le personnage principal dans le film [[Predator]] sorti en [[1987]] ? <!-- score: 7 -->
 
-Quel acteur a reçu un [[Golden Globe]] du meilleur acteur dans un film musical ou une comédie pour son rôle dans [[Junior]] en [[1995]] ?
+Quel acteur a reçu en 1977 le [[Golden Globe]] de la révélation masculine de l'année pour « Stay Hungry » ?
 
 ###### Description
 
@@ -40,3 +41,7 @@ Avant de devenir une star du grand écran, Schwarzenegger a remporté le titre d
 Il s'est fait connaître mondialement grâce à son rôle iconique dans le film [[Terminator]], réalisé par [[James Cameron]] en 1984, qui a solidifié son statut de star internationale. 
 
 Un fait étonnant, souvent méconnu, est qu'[[Arnold Schwarzenegger]] a d'abord lancé une carrière entrepreneuriale réussie dans l'immobilier avant de percer à Hollywood, capitalisant sur sa renommée de bodybuilder pour investir intelligemment dans des propriétés à [[Los Angeles]].
+
+###### Archives questions
+
+Quel acteur a reçu un [[Golden Globe]] du meilleur acteur dans un film musical ou une comédie pour son rôle dans [[Junior]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

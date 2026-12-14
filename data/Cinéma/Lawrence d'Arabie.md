@@ -23,7 +23,7 @@ indice_6 :
   - bande-son Maurice Jarre
 culture_g_score: 100
 culture_g_justification: "Classique mondial du cinéma, abondamment interrogé par son réalisateur, ses acteurs, ses récompenses, son contexte historique et ses scènes célèbres."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-14
 ---
 ![Image de Lawrence d'Arabie](https://upload.wikimedia.org/wikipedia/commons/c/c5/Lawrence_of_arabia_ver3_xxlg.jpg)
 
@@ -31,7 +31,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel film réalisé par [[David Lean]] en 1962 a remporté sept [[Oscars]], dont celui du [[Meilleur Film]], avec [[Peter O'Toole]] dans le rôle-titre ?
+Quel film de [[David Lean]], avec [[Peter O'Toole]], remporta sept Oscars en 1963, dont ceux du meilleur film et du meilleur réalisateur ?
 
 Quel film de [[David Lean]], sur une musique de [[Maurice Jarre]], a été tourné en partie dans le désert du [[Wadi Rum]], en [[Jordanie]] ?
 
@@ -50,6 +50,8 @@ Les séquences de désert ont été tournées en [[Jordanie]], dans le [[Wadi Ru
 Dans quel film la célèbre séquence de l'entrée de [[Lawrence]] dans [[Aqaba]] est-elle réalisée sur une seule prise sans effets spéciaux numériques, illustrant l'innovation cinématographique des années 1960 ? <!-- cm034 corrigée 2026-11-25 -->
 
 Quel film réalisé par [[David Lean]] en 1962 a remporté sept [[Oscars]], dont celui du [[Meilleur Film]], et met en scène [[Peter O'Toole]] dans le rôle de [[Thomas Edward Lawrence]] ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel film réalisé par [[David Lean]] en 1962 a remporté sept [[Oscars]], dont celui du [[Meilleur Film]], avec [[Peter O'Toole]] dans le rôle-titre ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

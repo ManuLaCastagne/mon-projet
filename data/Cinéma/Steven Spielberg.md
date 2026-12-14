@@ -24,15 +24,15 @@ questions:
  - Comme "Pentagon Papers" ou des films de science-fiction comme "Minority, ayant collaboré 4 fois avec Harrison Ford pour la saga des Indiana Jones,  et auteur de "E.T., l'extra-terrestre"…
 culture_g_score: 100
 culture_g_justification: "Réalisateur incontournable dont les films couvrent de nombreux genres et constituent des références majeures du cinéma mondial."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-14
 ---
 ![Image de Steven Spielberg](https://upload.wikimedia.org/wikipedia/commons/2/29/Steven_Spielberg_Masterclass_Cin%C3%A9math%C3%A8que_Fran%C3%A7aise_2_cropped.jpg)
 
 ###### Questions
 
-Quel réalisateur a officié en tant que consultant pour les effets spéciaux de [[Star Wars : Épisode III - La Revanche des Sith]] en 2005 ?
+Quel réalisateur a tourné ''[[Le Monde perdu : Jurassic Park]]'' en 1997 ?
 
-Quel cinéaste possède l'honneur d'avoir deux films classés dans le [[Top 10]] des plus gros succès au box-office mondial en 1993 avec [[Jurassic Park]] et [[La Liste de Schindler]] ? <!-- score: 6 -->
+Quel cinéaste a sorti la même année, en 1993, ''[[Jurassic Park]]'' et ''[[La Liste de Schindler]]'' ?
 
 ###### Description
 
@@ -41,3 +41,7 @@ Quel cinéaste possède l'honneur d'avoir deux films classés dans le [[Top 10]]
 ###### Archives questions
 
 Quel célèbre réalisateur a reçu en 2001 la [[Légion d'honneur]] de la République française pour sa contribution au cinéma ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel cinéaste possède l'honneur d'avoir deux films classés dans le [[Top 10]] des plus gros succès au box-office mondial en 1993 avec [[Jurassic Park]] et [[La Liste de Schindler]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réalisateur a officié en tant que consultant pour les effets spéciaux de [[Star Wars : Épisode III - La Revanche des Sith]] en 2005 ? <!-- cm003 remplacée 2026-11-23 -->

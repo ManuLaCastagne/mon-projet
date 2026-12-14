@@ -23,15 +23,15 @@ indice_6:
   - Thames dans des scènes d'action
 culture_g_score: 92
 culture_g_justification: "Capitale mondiale très fréquemment interrogée, offrant d’innombrables entrées historiques, géographiques, culturelles et artistiques."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-14
 ---
 ![Image de Londres](https://upload.wikimedia.org/wikipedia/commons/4/46/Puente_de_la_Torre%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_092.JPG)
 
 ###### Questions
 
-Quelle ville a accueilli la première projection cinématographique en couleurs publique en 1909, révolutionnant ainsi le [[cinéma]] moderne ?
+Dans quelle ville est né, le 16 avril 1889, [[Charlie Chaplin]], futur Charlot ?
 
-Dans quelle ville [[Charlie Chaplin]], né en 1889, a-t-il fait ses débuts au [[cinéma]] avant de devenir une légende à [[Hollywood]] ?
+Dans quelle ville se déroule « [[Coup de foudre à Notting Hill]] » (1999), avec [[Julia Roberts]] et [[Hugh Grant]] ?
 
 ###### Description
 
@@ -44,3 +44,7 @@ Enfin, le film [[V for Vendetta]], sorti en 2005, propose une vision dystopique 
 ###### Archives questions
 
 Quelle ville est le lieu de résidence de l'un des plus anciens et prestigieux festivals de [[cinéma]], créé en 1957 et connu sous le nom de [[BFI London Film Festival]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle ville a accueilli la première projection cinématographique en couleurs publique en 1909, révolutionnant ainsi le [[cinéma]] moderne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville [[Charlie Chaplin]], né en 1889, a-t-il fait ses débuts au [[cinéma]] avant de devenir une légende à [[Hollywood]] ? <!-- cm003 remplacée 2026-11-23 -->

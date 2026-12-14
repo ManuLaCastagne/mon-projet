@@ -19,7 +19,7 @@ indice_6 :
   - Musical dramatique
 culture_g_score: 80
 culture_g_justification: "Grand classique de la comédie musicale, particulièrement rentable pour les Oscars, Bob Fosse, Liza Minnelli et le contexte de la montée du nazisme."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-14
 ---
 ![Image de Cabaret (film)](https://upload.wikimedia.org/wikipedia/commons/e/e5/Liza_Minnelli_Cabaret_1972_crop.JPG)
 
@@ -27,11 +27,11 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-En [[1973]], quel film a remporté 8 [[Oscars]] sur 10 nominations mais pas celui du [[Meilleur film]] lors de la 45e cérémonie des [[Oscars]] ?
+En 1973, quel film a remporté huit [[Oscars]], dont ceux de la meilleure actrice et du meilleur réalisateur, sans obtenir celui du meilleur film ?
 
 Quel long-métrage de [[1972]], réalisé par [[Bob Fosse]], a pour toile de fond la montée du [[nazisme]] dans le [[Berlin]] des années 1930 ?
 
-Quel film qui a recueilli plus de [[42 millions de dollars]] de recettes mondiales a été ajouté au [[National Film Registry]] de la [[Library of Congress]] en [[1995]] ?
+Quel film de [[Bob Fosse]], inscrit au [[National Film Registry]] en 1995, est tiré d'une comédie musicale inspirée d'« Adieu à Berlin » de Christopher Isherwood ?
 
 ###### Description
 
@@ -42,3 +42,9 @@ Il met en vedette [[Liza Minnelli]], [[Michael York]] et [[Joel Grey]], se déro
 Le film a été produit aux [[États-Unis]] et est connu pour son esthétique distinctive et ses numéros musicaux principalement diégétiques au [[Kit Kat Klub]]. 
 
 [[Cabaret]] a remporté huit [[Oscars]], établissant le record du plus grand nombre de récompenses pour un film n'ayant pas gagné l'[[Oscar du Meilleur Film]].
+
+###### Archives questions
+
+En [[1973]], quel film a remporté 8 [[Oscars]] sur 10 nominations mais pas celui du [[Meilleur film]] lors de la 45e cérémonie des [[Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film qui a recueilli plus de [[42 millions de dollars]] de recettes mondiales a été ajouté au [[National Film Registry]] de la [[Library of Congress]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

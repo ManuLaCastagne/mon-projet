@@ -23,7 +23,7 @@ questions:
   - Dans les 4 premières saisons de la série "21 Jump Street", quel acteur américain incarne l'officier Tom Hanson?
 culture_g_score: 88
 culture_g_justification: "Johnny Depp, ses rôles chez Tim Burton et le personnage de Jack Sparrow en font une réponse très fréquente des quiz de cinéma populaire."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Johnny Depp](https://upload.wikimedia.org/wikipedia/commons/b/b1/Johnny_Depp-2821.jpg)
 
@@ -33,7 +33,7 @@ Dans les 4 premières saisons de la série "[[21 Jump Street]]", quel acteur am�
 
 Qui incarne le rôle du chocolatier Willy Wonka en 2005 dans le film de [[Tim Burton]] ?
 
-En 1993, qui a joué aux côtés de [[Leonardo DiCaprio]] dans le film réalisé par [[Lasse Hallström]] : [[Gilbert Grape]] ?
+Quel acteur a interprété des personnages atypiques dans « Cry-Baby » (1990), [[Gilbert Grape]] (1993) et « Benny et Joon » (1993) ?
 
 Quel acteur est nommé à l'Oscar pour son rôle de Jack Sparrow dans [[Pirates des Caraïbes : La Malédiction du Black Pearl]] (2003) ?
 
@@ -56,3 +56,5 @@ Ses relations notable sont :
 ###### Archives questions
 
 Pour quel film de 2003 [[Johnny Depp]] a-t-il été nommé pour l'[[Oscar du meilleur acteur]] pour son rôle du [[Capitaine Jack Sparrow]]? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1993, qui a joué aux côtés de [[Leonardo DiCaprio]] dans le film réalisé par [[Lasse Hallström]] : [[Gilbert Grape]] ? <!-- cm003 remplacée 2026-11-23 -->

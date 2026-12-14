@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Adaptation très connue d’Anne Rice, reliant le fantastique, Tom Cruise, Brad Pitt, les vampires et la littérature américaine."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-14
 ---
 
 ###### Questions

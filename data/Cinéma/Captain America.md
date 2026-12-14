@@ -22,17 +22,17 @@ indice_6 :
   - Marvel
 culture_g_score: 93
 culture_g_justification: "Super-héros majeur de Marvel, au croisement des comics, de la Seconde Guerre mondiale, du MCU, de Chris Evans et de la culture populaire."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Captain America](https://upload.wikimedia.org/wikipedia/commons/2/2d/Captain_America_at_Earl%27s_Court%2C_London_2014.jpg)
 
 ###### Questions
 
-Quel super-héros de [[Marvel]] a été le premier film de la [[Phase 1 du Marvel Cinematic Universe]] à se dérouler pendant la [[Seconde Guerre mondiale]] ?
+Quel super-héros de Marvel est un jeune homme frêle de Brooklyn transformé en super-soldat durant la [[Seconde Guerre mondiale]] ?
 
 Quel super-héros de [[Marvel]], incarné par [[Chris Evans]], se réveille au XXIe siècle après des décennies passées congelé dans la glace ?
 
-Quel héros a utilisé un bouclier en [[vibranium]] pour la première fois dans le film sorti en 2011, devenant ainsi l'un des symboles emblématiques de l'[[Univers cinématographique Marvel]] ?
+Quel héros reçoit de Stark, dans le film de 2011, un bouclier circulaire en [[vibranium]] ?
 
 ###### Description
 
@@ -47,3 +47,7 @@ En 2019, [[Captain America]] termine son arc narratif principal dans "[[Avengers
 ###### Archives questions
 
 Quel personnage joué par [[Chris Evans]] a été congelé dans la glace et retrouvé des décennies plus tard, relatant une histoire commencée en 2011 avec la sortie du film "[[Captain America: The First Avenger]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel super-héros de [[Marvel]] a été le premier film de la [[Phase 1 du Marvel Cinematic Universe]] à se dérouler pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel héros a utilisé un bouclier en [[vibranium]] pour la première fois dans le film sorti en 2011, devenant ainsi l'un des symboles emblématiques de l'[[Univers cinématographique Marvel]] ? <!-- cm003 remplacée 2026-11-23 -->

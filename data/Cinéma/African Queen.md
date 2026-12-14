@@ -22,15 +22,16 @@ indice_6:
   - aventure
 culture_g_score: 80
 culture_g_justification: "Classique d'aventure hollywoodien porté par Bogart et Hepburn, fréquemment relié aux Oscars, à Huston et à l'Afrique."
+revue_claude: 2026-12-14
 ---
 ![Image de African Queen](https://upload.wikimedia.org/wikipedia/commons/8/85/Katharine_Hepburn_%26_Humphrey_Bogart_African_Queen_reproducrion_photo.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/African_Queen_-_Key_Largo.jpg -->
 
 ###### Questions
 
-Quel film réalisé par [[John Huston]] en 1951 mettant en scène [[Humphrey Bogart]] et [[Katharine Hepburn]] a été tourné en grande partie en Afrique et raconte l'histoire d'un bateau naviguant sur une rivière africaine pendant la [[Première Guerre mondiale]] ?
+Quel film réalisé par [[John Huston]] en 1951, avec [[Humphrey Bogart]] et [[Katharine Hepburn]], se déroule en Afrique orientale allemande au début de la [[Première Guerre mondiale]] ?
 
-En 1952, dans quel film de [[John Huston]] dont l'action se déroule en [[Afrique]], [[Humphrey Bogart]] incarne-t-il le capitaine d'un vieux bateau ?
+Dans quel film Charlie, capturé et emmené à bord du ''Louisa'', est-il condamné à mort pour espionnage ?
 
 Quel film centré sur l'odyssée d'un bateau à vapeur sur une rivière dans la jungle africaine a permis à [[Humphrey Bogart]] de remporter l'Oscar du meilleur acteur en 1952 ? <!-- score: 3 -->
 
@@ -41,3 +42,9 @@ Quel film centré sur l'odyssée d'un bateau à vapeur sur une rivière dans la 
 [[Humphrey Bogart]] a d'ailleurs remporté l'[[Oscar du meilleur acteur]] pour son rôle dans ce film en 1952, marquant son unique victoire aux Oscars tout au long de sa carrière. 
 
 Le film est adapté du roman éponyme écrit par [[C.S. Forester]] en 1935, ce qui ajoute une couche de profondeur historique et littéraire à cette œuvre cinématographique emblématique.
+
+###### Archives questions
+
+Quel film réalisé par [[John Huston]] en 1951 mettant en scène [[Humphrey Bogart]] et [[Katharine Hepburn]] a été tourné en grande partie en Afrique et raconte l'histoire d'un bateau naviguant sur une rivière africaine pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1952, dans quel film de [[John Huston]] dont l'action se déroule en [[Afrique]], [[Humphrey Bogart]] incarne-t-il le capitaine d'un vieux bateau ? <!-- cm003 remplacée 2026-11-23 -->

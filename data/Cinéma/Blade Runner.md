@@ -22,14 +22,14 @@ indice_6:
   - Deckard
 culture_g_score: 80
 culture_g_justification: Classique majeur de la science-fiction, régulièrement interrogé pour Ridley Scott, Philip K. Dick, les réplicants et ses différentes versions.
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20261208134503.png]]
 ###### Questions
 
-Dans quel film de [[Ridley Scott]] sorti en 1982 les décors sont-ils inspirés de l'œuvre de [[Edward Hopper]], notamment de son tableau "Nighthawks" ?
+Dans quel film de [[Ridley Scott]] sorti en 1982 le style rétrofuturiste est-il influencé par le tableau « Nighthawks » d'[[Edward Hopper]] ?
 
-En 1982, dans quel film de [[Ridley Scott]] un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants ?
+En 1982, dans quel film de [[Ridley Scott]] un ancien policier reprend-il du service pour traquer un groupe d'androïdes appelés réplicants ?
 
 Quel long-métrage de science-fiction culte, basé sur le roman de [[Philip K. Dick]], a connu plusieurs versions différentes depuis sa sortie initiale en 1982, y compris une "Final Cut" en 2007 ?
 
@@ -42,3 +42,7 @@ Quel film de [[Ridley Scott]] (1982) montre [[Harrison Ford]] traquant des répl
 ###### Archives questions
 
 Dans quel film dont l'action se déroule en 2019 trouve-t-on des réplicants, des androïdes biologiquement identiques aux humains, qui sont "à la retraite" par un [[Blade Runner]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[Ridley Scott]] sorti en 1982 les décors sont-ils inspirés de l'œuvre de [[Edward Hopper]], notamment de son tableau "Nighthawks" ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1982, dans quel film de [[Ridley Scott]] un ancien policier est-il chargé d'éliminer 4 androïdes appelés répliquants ? <!-- cm003 remplacée 2026-11-23 -->

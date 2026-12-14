@@ -24,16 +24,17 @@ questions:
  - A quel Bernard compositeur américain doit-on les musiques des films d'Alfred Hitchcock...
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur de musiques de films, particulièrement rentable grâce à Hitchcock, Citizen Kane, Taxi Driver et la scène de la douche."
+revue_claude: 2026-12-14
 ---
 ![Image de Bernard Herrmann](https://upload.wikimedia.org/wikipedia/commons/e/ec/Bernard-Herrmann.jpg)
 
 ###### Questions
 
-Quel compositeur a créé la bande originale emblématique du film [[Psycho]] réalisé par [[Alfred Hitchcock]] en 1960 ?
+Quel compositeur a écrit la musique de « Psychose » d'[[Alfred Hitchcock]] (1960), composée uniquement pour des cordes ?
 
-Quel compositeur a collaboré avec [[Cinéma/Orson Welles]] pour la musique du film innovateur [[Citizen Kane]] sorti en 1941 ?
+Quel compositeur a débuté à Hollywood en écrivant la musique de [[Citizen Kane]] d'[[Orson Welles]] ?
 
-Quel compositeur a marqué le film [[Taxi Driver]] avec sa dernière partition avant de décéder en 1975, un long métrage dirigé par [[Martin Scorsese]] en 1976 ?
+Quel compositeur, mort en 1975, a écrit sa dernière partition pour « [[Taxi Driver]] » de [[Martin Scorsese]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Né en 1911 à [[New York]], Herrmann a également composé la musique pour des 
 Un fait étonnant à propos de Herrmann est qu'il a été le premier compositeur à utiliser le theremin dans une partition de film, pour [[The Day the Earth Stood Still]] en 1951, contribuant au son science-fiction qui deviendra emblématique. 
 
 Il a travaillé jusqu'à sa mort en 1975, laissant une empreinte indélébile dans l'histoire du cinéma, avec une carrière qui s'est étendue sur plus de quatre décennies.
+
+###### Archives questions
+
+Quel compositeur a créé la bande originale emblématique du film [[Psycho]] réalisé par [[Alfred Hitchcock]] en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur a marqué le film [[Taxi Driver]] avec sa dernière partition avant de décéder en 1975, un long métrage dirigé par [[Martin Scorsese]] en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur a collaboré avec [[Cinéma/Orson Welles]] pour la musique du film innovateur [[Citizen Kane]] sorti en 1941 ? <!-- cm003 remplacée 2026-11-23 -->

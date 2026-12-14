@@ -24,17 +24,18 @@ questions:
  - Entre 1958 et 1976, quel acteur américain incarnait Dracula ?
 culture_g_score: 80
 culture_g_justification: "Acteur très reconnaissable grâce à Dracula, Saruman et de nombreux rôles fantastiques, avec des prolongements musicaux et historiques."
+revue_claude: 2026-12-14
 ---
 
 ![Image de Christopher Lee](https://upload.wikimedia.org/wikipedia/commons/5/5a/Christopher_Lee_at_the_Berlin_International_Film_Festival_2013.jpg)
 
 ###### Questions
 
-Quel acteur connu pour avoir incarné [[Dracula]] a également enregistré un album de heavy metal en 2010 ? 
+Quel interprète de [[Dracula]] a sorti en 2010, sous le nom de Charlemagne, un album d'opéra métal symphonique ?
 
-Quel grand acteur britannique, célèbre pour son rôle de [[Saruman]] dans [[Le Seigneur des Anneaux]], a tourné dans plus de 280 films avant sa mort en 2015 ? <!-- score: 0 -->
+Quel acteur britannique, interprète de Saruman dans [[Le Seigneur des anneaux]], a tourné dans plus de 225 films avant sa mort en 2015 ?
 
-Quel acteur a été anobli par la [[Reine Elizabeth II]] en 2009 et a travaillé comme espion pour les services secrets britanniques pendant la [[Seconde Guerre mondiale]] ?
+Quel acteur, anobli en 2009, a servi dans les renseignements militaires pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Il a notamment incarné [[Dracula]] dans une série de films produits par la [[H
 En 2001, il a rejoint la saga [[Le Seigneur des Anneaux]] de [[Peter Jackson]], jouant le rôle du puissant [[Saruman]]. 
 
 De plus, [[Christopher Lee]] est apparu dans la saga [[Star Wars]] en tant que [[Comte Dooku]] dans les épisodes II et III, sortis respectivement en 2002 et 2005.
+
+###### Archives questions
+
+Quel acteur connu pour avoir incarné [[Dracula]] a également enregistré un album de heavy metal en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel grand acteur britannique, célèbre pour son rôle de [[Saruman]] dans [[Le Seigneur des Anneaux]], a tourné dans plus de 280 films avant sa mort en 2015 ? <!-- score: 0 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a été anobli par la [[Reine Elizabeth II]] en 2009 et a travaillé comme espion pour les services secrets britanniques pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
