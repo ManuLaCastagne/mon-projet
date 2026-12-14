@@ -20,6 +20,7 @@ indice_6 :
   - thriller aviaire
 culture_g_score: 84
 culture_g_justification: "Grand classique d’Hitchcock, fréquemment interrogé par son réalisateur, Tippi Hedren, Daphne du Maurier et son intrigue fantastique."
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20261209182442.png]]
 

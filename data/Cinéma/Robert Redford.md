@@ -23,21 +23,21 @@ indice_6:
   - récompensé par un Oscar d'honneur
 culture_g_score: 88
 culture_g_justification: "Grande figure du cinéma américain, très souvent mobilisable par ses films cultes, le Sundance Festival et ses activités de réalisateur."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Robert Redford](https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_Redford_%28cropped%29.jpg)
 
 ###### Questions
 
-En 1981, quel acteur décédé en 2025 incarne le directeur d'une prison se mêlant incongnito aux détenus dans le film '[[Brubaker]]' ?
+En 1980, quel acteur mort en 2025 incarne Henry Brubaker dans le film [[Brubaker]] de Stuart Rosenberg ?
 
 Quel acteur a fondé en 1981 le [[Sundance Institute]], une organisation dédiée aux réalisateurs indépendants ?
 
-Quel acteur américain né en 1936 à Santa Monica en [[Californie]], fonde en 1978 le [[Sundance Film Festival]], grand rendez-vous du cinéma indépendant, et réalise le film oscarisé [[Des gens comme les autres]] (1980), pour lequel il obtient l’Oscar du meilleur réalisateur ?
+Quel acteur américain né en 1936 à Santa Monica a fondé le [[Sundance Institute]] et remporté l'Oscar du meilleur réalisateur pour son premier film, [[Des gens comme les autres]] (1980) ?
 
 Quel comédien partage l’affiche avec [[Paul Newman]] dans le western devenu culte [[Butch Cassidy et le Kid]] (1969), puis dans le film d’arnaque [[L’Arnaque]] (1973), tous deux récompensés aux Oscars ?
 
-Quelle star hollywoodienne décédé en 2025 incarne le journaliste Bob Woodward aux côtés de [[Dustin Hoffman]] dans [[Les Hommes du président]] (1976), film consacré au scandale du [[Watergate]] qui entraîne la démission de [[Richard Nixon]] ?
+Quelle star hollywoodienne, morte en 2025, incarne le journaliste Bob Woodward aux côtés de [[Dustin Hoffman]] dans [[Les Hommes du président]] (1976) ?
 
 Quel acteur-réalisateur joue le rôle principal dans le film romantique [[Out of Africa]] (1985) aux côtés de [[Meryl Streep]] et reçoit un Oscar d’honneur en 2002 pour l’ensemble de sa carrière ?
 
@@ -56,3 +56,11 @@ En 1980, [[Robert Redford]] passe derrière la caméra pour réaliser [[Des gens
 En 1981, il fonde le [[Sundance Institute]], dans l’Utah, afin de soutenir les jeunes créateurs indépendants. Cette initiative débouche sur la création du [[Sundance Film Festival]], devenu l’un des festivals de cinéma indépendant les plus influents au monde.
 
 Récompensé par un [[Oscar d’honneur]] en 2002 pour l’ensemble de sa carrière, [[Robert Redford]] demeure une figure incontournable du cinéma américain, autant pour son parcours d’acteur que pour son engagement en faveur du cinéma indépendant.
+
+###### Archives questions
+
+Quel acteur américain né en 1936 à Santa Monica en [[Californie]], fonde en 1978 le [[Sundance Film Festival]], grand rendez-vous du cinéma indépendant, et réalise le film oscarisé [[Des gens comme les autres]] (1980), pour lequel il obtient l’Oscar du meilleur réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle star hollywoodienne décédé en 2025 incarne le journaliste Bob Woodward aux côtés de [[Dustin Hoffman]] dans [[Les Hommes du président]] (1976), film consacré au scandale du [[Watergate]] qui entraîne la démission de [[Richard Nixon]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1981, quel acteur décédé en 2025 incarne le directeur d'une prison se mêlant incongnito aux détenus dans le film '[[Brubaker]]' ? <!-- cm003 remplacée 2026-11-23 -->
