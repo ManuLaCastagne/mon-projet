@@ -22,6 +22,7 @@ indice_6:
   - père de Jane Fonda
 culture_g_score: 100
 culture_g_justification: "Immense acteur américain associé à plusieurs classiques majeurs, dont Les Raisins de la colère, 12 Hommes en colère et Il était une fois dans l’Ouest."
+revue_claude: 2026-12-14
 ---
 
 
@@ -31,9 +32,9 @@ culture_g_justification: "Immense acteur américain associé à plusieurs classi
 
 Dans le film de [[Sergio Leone]] "[[Il était une fois dans l'Ouest]]", quel acteur incarne Frank, bandit loin des personnages qu'il avait l'habitude de jouer ?
 
-En 1981, quel acteur a remporté l'[[Oscar du meilleur acteur]] pour sa performance dans le film [[On Golden Pond]] ou [[La Maison du Lac]] ? <!-- score: 3 -->
+Quel acteur reçut en 1982, quelques mois avant sa mort, l'[[Oscar du meilleur acteur]] pour ''[[La Maison du lac]]'' ?
 
-Dans un film de 1940, co-réalisé par [[John Ford]], qui joue le rôle principal de [[Tom Joad]] ? <!-- score: 5 -->
+Quel acteur joua dans ''[[Les Raisins de la colère (film)|Les Raisins de la colère]]'' de [[John Ford]], sorti en 1940 ?
 
 Quel célèbre acteur, père de [[Jane Fonda]], a été juré numéro 8 dans le classique de 1957 [[12 Angry Men]] ?
 ###### Description
@@ -45,3 +46,9 @@ Il a débuté au cinéma dans les années 1930 et a notamment marqué le public 
 Fonda a également joué dans le film culte [[Douze hommes en colère]] (1957), dans lequel il incarne un juré déterminé à dévoiler la vérité. 
 
 En 1981, il a remporté l'[[Oscar du meilleur acteur]] pour son rôle dans [[La Maison du lac]] où [[Jane Fonda]] joue son partenaire peu de temps avant son décès la même année.
+
+###### Archives questions
+
+En 1981, quel acteur a remporté l'[[Oscar du meilleur acteur]] pour sa performance dans le film [[On Golden Pond]] ou [[La Maison du Lac]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans un film de 1940, co-réalisé par [[John Ford]], qui joue le rôle principal de [[Tom Joad]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

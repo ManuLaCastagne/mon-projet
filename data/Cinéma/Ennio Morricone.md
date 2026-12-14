@@ -23,12 +23,13 @@ indice_6 :
   - Collaboration avec Sergio Leone
 culture_g_score: 100
 culture_g_justification: "Compositeur incontournable de la musique de film, lié à Sergio Leone, au western spaghetti, à de nombreux classiques et aux Oscars."
+revue_claude: 2026-12-14
 ---
 ![Image de Ennio Morricone](https://upload.wikimedia.org/wikipedia/commons/5/5f/Ennio_Morricone_Cannes_2007.jpg)
 
 ###### Questions
 
-Quel célèbre compositeur a reçu un [[Oscar d'honneur]] en 2007 pour sa carrière dans le domaine de la musique de film, avant de remporter un Oscar compétitif plus tard ?
+Quel compositeur italien reçut un [[Oscar d'honneur]] en 2007, avant de remporter l'Oscar de la musique pour ''[[Les Huit Salopards]]'' ?
 
 Qui a composé la bande originale du film classique de 1966, [[Le Bon, la Brute et le Truand]], célèbre pour ses mélodies iconiques dans les films [[westerns spaghettis]] ? <!-- score: 6 -->
 
@@ -43,3 +44,7 @@ Un fait étonnant est que Morricone a vendu plus de 70 millions d'albums à trav
 Il a été nominé six fois aux [[Oscars]] et a finalement remporté son premier Oscar compétitif en 2016 pour le film "[[The Hateful Eight]]" de [[Quentin Tarantino]]. 
 
 Parmi ses collaborations notables, on retrouve aussi son travail avec le réalisateur italien [[Bernardo Bertolucci]], ainsi que ses compositions pour les classiques du cinéma de [[Brian De Palma]].
+
+###### Archives questions
+
+Quel célèbre compositeur a reçu un [[Oscar d'honneur]] en 2007 pour sa carrière dans le domaine de la musique de film, avant de remporter un Oscar compétitif plus tard ? <!-- cm003 remplacée 2026-11-23 -->

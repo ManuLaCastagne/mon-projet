@@ -24,7 +24,7 @@ questions:
  - Quelle localité, située  au nord-ouest de Los Angeles est le principal centre de l'industrie cinématographique américaine?
 culture_g_score: 100
 culture_g_justification: "Référence incontournable du cinéma mondial, liée à l’histoire de Hollywood, aux studios, aux Oscars et à la culture populaire."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Hollywood](https://upload.wikimedia.org/wikipedia/commons/0/00/Hollywood_Sign.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-11-23
 
 Quel quartier de [[Los Angeles]], connu pour son célèbre panneau installé en 1923, est souvent appelé le berceau du [[cinéma américain]] ?
 
-Quel centre de l'industrie cinématographique mondiale a vu le jour après le premier studio de [[Thomas Edison]] construit en [[États-Unis]], et est souvent associé à des productions cinématographiques à grand budget ?
+Dans quel quartier de Los Angeles Nestor Studios fut-il, en 1911, le premier studio de cinéma à s'installer ?
 
 Dans quel quartier de [[Los Angeles]] se tient en 1929 la première cérémonie des Oscars, au Roosevelt Hotel ?
 
@@ -43,3 +43,5 @@ Dans quel quartier de [[Los Angeles]] se tient en 1929 la première cérémonie 
 ###### Archives questions
 
 Quel quartier a accueilli en 1927 la première cérémonie des Oscars organisée au [[Hollywood Roosevelt Hotel]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel centre de l'industrie cinématographique mondiale a vu le jour après le premier studio de [[Thomas Edison]] construit en [[États-Unis]], et est souvent associé à des productions cinématographiques à grand budget ? <!-- cm003 remplacée 2026-11-23 -->
