@@ -24,7 +24,7 @@ questions:
  - En 2016, dans le film "Money Monster", quel acteur incarne un animateur de télévision pris en otage en direct  durant l'émission qu'il présente?
 culture_g_score: 93
 culture_g_justification: "Star internationale mobilisable par Urgences, ses films, sa réalisation, ses engagements et son activité entrepreneuriale."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de George Clooney](https://upload.wikimedia.org/wikipedia/commons/7/73/George_Clooney_66%C3%A8me_Festival_de_Venise_%28Mostra%29_3Alt1.jpg)
 
@@ -32,9 +32,9 @@ revue_claude: 2026-11-23
 
 Quel acteur mène l'évasion de trois bagnards dans [[O'Brother]] (2000) des frères [[Coen]], inspiré de l'[[Odyssée]] ?
 
-Quel acteur a vendu sa marque de tequila [[Casamigos]] pour un montant de 1 milliard de dollars en 2017 ?
+Quel acteur a cofondé la marque de tequila [[Casamigos]], rachetée par Diageo en 2017 pour un milliard de dollars ?
 
-Quel acteur célèbre pour son rôle de [[Doug Ross]] dans la série télévisée "[[Urgences]]" était initialement prévu pour apparaître uniquement dans quatre épisodes mais est finalement resté pendant cinq saisons ? <!-- score: 6 -->
+Quel acteur est devenu célèbre grâce au rôle du docteur [[Doug Ross]] dans la série télévisée « [[Urgences]] » ?
 
 ###### Description
 
@@ -49,3 +49,7 @@ En 2013, [[Gravity]], où il partage la vedette avec [[Sandra Bullock]], a été
 ###### Archives questions
 
 Dans quel film sorti en 2000 [[George Clooney]] incarne-t-il un personnage en quête d'un trésor durant la Grande Dépression, inspiré par l'[[Odyssée]] d'[[Homère]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur célèbre pour son rôle de [[Doug Ross]] dans la série télévisée "[[Urgences]]" était initialement prévu pour apparaître uniquement dans quatre épisodes mais est finalement resté pendant cinq saisons ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a vendu sa marque de tequila [[Casamigos]] pour un montant de 1 milliard de dollars en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

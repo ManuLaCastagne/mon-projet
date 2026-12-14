@@ -22,7 +22,7 @@ indice_6 :
   - The Dark Knight
 culture_g_score: 96
 culture_g_justification: "Compositeur extrêmement fréquent en quiz, reliant musique de film, grands réalisateurs, blockbusters, Oscars et œuvres mondialement connues."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Hans Zimmer](https://upload.wikimedia.org/wikipedia/commons/2/2b/Hans-Zimmer-profile.jpg)
 
@@ -30,7 +30,7 @@ revue_claude: 2026-11-23
 
 Quel compositeur allemand remporte l'Oscar de la meilleure musique en 1995 pour [[Le Roi lion]] ?
 
-Quel compositeur a co-fondé en 1989 le studio [[Remote Control Productions]], connu pour la production de musiques de films à grands succès ?
+Quel compositeur dirige le studio [[Remote Control Productions]], au cœur d'un système de création de musiques de films à Hollywood ?
 
 Qui a collaboré avec le réalisateur [[Christopher Nolan]] pour la bande originale du film [[Inception]] sorti en 2010 ?
 
@@ -47,3 +47,5 @@ Dans les années 1980, Hans Zimmer a également été membre d'un groupe de new 
 ###### Archives questions
 
 En quelle année [[Hans Zimmer]] a-t-il remporté son premier [[Oscar]] pour la meilleure musique de film avec [[Le Roi Lion]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur a co-fondé en 1989 le studio [[Remote Control Productions]], connu pour la production de musiques de films à grands succès ? <!-- cm003 remplacée 2026-11-23 -->

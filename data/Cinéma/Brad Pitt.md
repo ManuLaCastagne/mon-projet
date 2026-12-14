@@ -24,7 +24,7 @@ questions:
  - En 1997, dans "Sept ans au Tibet" de Jean-Jacques Annaud, quel acteur américain incarne un alpiniste autrichien réfugié à Lhassa durant la 2de Guerre mondiale?
 culture_g_score: 93
 culture_g_justification: "Star mondiale régulièrement interrogée à travers ses films cultes, ses collaborations, ses récompenses et son influence sur le cinéma populaire."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Brad Pitt](https://upload.wikimedia.org/wikipedia/commons/9/90/Brad_Pitt-69858.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-11-23
 
 Quel acteur incarne Tyler Durden dans le film de [[David Fincher]] adapté de [[Chuck Palahniuk]] (1999) ?
 
-En 1994, qui joue dans une adaptation littéraire d'[[Anne Rice]] aux côtés de [[Tom Cruise]] et [[Kirsten Dunst]] dans [[Entretien avec un vampire]] ? <!-- score: 2 -->
+Quel acteur a accédé à la notoriété grâce à « [[Entretien avec un vampire]] » (1994) et « Seven » (1995) ?
 
 Quel acteur remporte en 2020 l'Oscar du meilleur second rôle pour [[Once Upon a Time… in Hollywood]] de [[Quentin Tarantino]] ?
 
@@ -45,3 +45,5 @@ Quel acteur remporte en 2020 l'Oscar du meilleur second rôle pour [[Once Upon a
 Dans quel film de [[David Fincher]] de 1999 [[Brad Pitt]] incarne-t-il le personnage de [[Tyler Durden]]? <!-- cm003 remplacée 2026-11-23 -->
 
 Pour quel film de [[Quentin Tarantino]], sorti en 2020, [[Brad Pitt]] a-t-il remporté l'Oscar du meilleur acteur dans un second rôle? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1994, qui joue dans une adaptation littéraire d'[[Anne Rice]] aux côtés de [[Tom Cruise]] et [[Kirsten Dunst]] dans [[Entretien avec un vampire]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

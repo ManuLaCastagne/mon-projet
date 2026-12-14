@@ -20,6 +20,7 @@ indice_6 :
   - Joe Pesci
 culture_g_score: 93
 culture_g_justification: "Classique familial et de Noël universellement reconnu, très fréquent dans les questions sur le cinéma populaire et Macaulay Culkin."
+revue_claude: 2026-12-14
 ---
 ![Image de Maman j'ai raté l'avion](https://upload.wikimedia.org/wikipedia/commons/1/1a/Home_Alone_house_-02-_%289807303134%29.jpg)
 

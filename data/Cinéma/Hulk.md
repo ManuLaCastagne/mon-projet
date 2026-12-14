@@ -22,6 +22,7 @@ indice_6:
   - transformations rageuses
 culture_g_score: 93
 culture_g_justification: "Personnage mondialement célèbre permettant des questions sur Marvel, les comics, le cinéma, la télévision et ses interprètes."
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20250627124856.png]]
 ###### Questions
@@ -30,7 +31,7 @@ Dans quel film de 2003, réalisé par [[Ang Lee]], un scientifique nommé [[Bruc
 
 Quel super-héros, interprété par [[Mark Ruffalo]] depuis 2012, fait partie de l'équipe des [[Avengers]] dans l'univers cinématographique de [[Marvel]] ?
 
-Quel personnage est incarné par [[Lou Ferrigno]] dans la célèbre série télévisée américaine diffusée de 1978 à 1982 qui a popularisé ce héros vert de [[Marvel Comics]] ?
+Quel personnage de [[Marvel Comics]] a été interprété par Bill Bixby et [[Lou Ferrigno]] avant Eric Bana, [[Edward Norton]] et [[Mark Ruffalo]] ?
 
 ###### Description
 
@@ -41,3 +42,7 @@ Au cinéma, le personnage a été incarné par plusieurs acteurs, dont [[Eric Ba
 Un fait étonnant sur [[Hulk]] est qu'il détient le record du plus grand nombre de reprises en animation, ayant été le sujet de multiples séries animées depuis les années 1960, ce qui en fait l'un des personnages de bande dessinée les plus adaptés à la télévision.
 
 Dans le film "[[Hulk]]" de 2003, réalisé par [[Ang Lee]], le réalisateur a utilisé une méthode innovante de split-screens multiples pour donner au film une esthétique de bande dessinée unique.
+
+###### Archives questions
+
+Quel personnage est incarné par [[Lou Ferrigno]] dans la célèbre série télévisée américaine diffusée de 1978 à 1982 qui a popularisé ce héros vert de [[Marvel Comics]] ? <!-- cm003 remplacée 2026-11-23 -->
