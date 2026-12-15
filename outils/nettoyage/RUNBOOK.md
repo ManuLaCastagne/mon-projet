@@ -161,6 +161,49 @@ comme fiche à créer, et le PO décide. Jamais de lien vers la fiche elle-même
 la réponse. `liens.py appliquer` pose les cas sûrs ; la session ajoute à la main ceux qui demandent du jugement
 (homonymes, mots seuls ambigus), sans retirer aucun lien existant.
 
+## Actualité (CM-063, décisions du PO du 15/12/2026)
+
+Le coffre manque de questions d'actualité : les questions citent environ 500 fois chaque année de 2010 à 2019, mais
+seulement 152 fois 2022, puis 37 fois 2025. Les jeux TV interrogent pourtant sur les palmarès et l'actualité récents.
+
+- **Propriété `actualite: AAAA`** dans le frontmatter = année de l'événement. L'application traite la fiche comme d'actualité
+  **pendant 2 ans** (l'année de l'événement et la suivante) : bouton « Actualité », badge « Actu AAAA », mission du jour.
+  Ensuite elle redevient une fiche ordinaire : **ne jamais retirer** la propriété, elle sert d'historique.
+  On la pose sur la fiche dont le sujet est l'événement ou son lauréat (le prix Goncourt 2026 : la fiche du lauréat
+  et celle du livre), et seulement si une question de la fiche porte sur cet événement.
+- **Veille hebdomadaire : au plus 10 fiches par semaine**, la nuit du dimanche au lundi, hors plafond des créations.
+  Créer la fiche ou compléter celle qui existe (questions ajoutées, jamais remplacées), poser `actualite`, sourcer chaque fait
+  (Wikipédia FR d'abord : pages « 2026 en France », « Décès en 2026 », page du prix ou de la compétition). Les
+  connaissances de Claude s'arrêtent mi-2026 : **tout événement postérieur doit être lu en ligne**, jamais supposé.
+  Questions selon les « Règles de rédaction » ; l'année figure dans la question (« Quel roman reçoit le prix Goncourt en 2026 ? »).
+  Passe dans la PR des créations, avec un bloc « Actualité » dans le compte rendu.
+- **Domaines suivis** (sélection proposée au PO le 15/12/2026 ; la fusion de cette section vaut confirmation) :
+  - prix littéraires et culturels : Goncourt, Renaudot, Femina, Médicis, Interallié, Grand prix du roman de l'Académie
+    française, Fauve d'or et Grand prix d'Angoulême, Pritzker ;
+  - cinéma et télévision : César, Oscars, Palme d'or et principaux prix de Cannes, Lion d'or, Ours d'or, Miss France ;
+  - musique : Victoires de la musique, Grammy Awards, Eurovision (gagnant et représentant de la France) ;
+  - les six prix Nobel ;
+  - sport : Ballon d'or ; football (Coupe du monde, Euro, Ligue des champions, champion de France) ; les quatre tournois
+    du Grand Chelem ; Tour de France ; Jeux olympiques et paralympiques (villes hôtes, médaillés français marquants) ;
+    champion du monde de F1 ; Tournoi des Six Nations et Coupe du monde de rugby ; Super Bowl ; finale NBA ;
+    Vendée Globe et Route du Rhum ; records du monde marquants ;
+  - politique et institutions : gouvernement français (Premier ministre, ministères principaux) ; élections majeures en
+    France et à l'étranger, nouveaux chefs d'État et de gouvernement ; pape, secrétaire général de l'ONU, présidences
+    des institutions européennes ;
+  - décès de personnalités connues en France ;
+  - sciences et espace : missions spatiales, grandes découvertes ;
+  - grands événements : catastrophes, inaugurations, expositions, anniversaires célèbres de l'année ;
+  - économie et tech : dirigeants des grandes entreprises, lancements marquants ;
+  - langue : nouveaux mots du Larousse et du Robert, mot de l'année.
+  Priorité, à volume égal : les palmarès tombés dans la semaine, puis les décès, puis le reste.
+- **Rattrapage, une seule fois (première veille)** : `python3 outils/nettoyage/actualite.py candidats data` liste les
+  fiches dont une question cite l'année en cours ou la précédente, sans `actualite` (26 au 15/12/2026 : Milan-Cortina 2026,
+  Travis Kelce, Sagrada Familia…). Poser `actualite` seulement si la question porte sur un événement de cette année
+  (pas pour « achevée en 2026 » si la date n'est qu'une prévision ancienne) ; hors plafond des 10.
+- **Les « actuels » qui périment** : à chaque veille, relire au plus 5 fiches dont une question ou la description affirme
+  un état présent (« actuel », « actuellement », « en poste », « détient le record », « dernier en date ») ; corriger avec
+  source, ou transformer en fait daté (« président de 2017 à 2027 »). Signaler au PO ce qui ne peut pas être tranché.
+
 ## Questions d'origine des jeux TV (CM-024, règles du PO du 24/11/2026)
 
 Ces questions viennent de vraies émissions et de cinq ans de révisions : elles ne sont jamais effacées.
