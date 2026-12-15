@@ -25,16 +25,17 @@ questions:
  - Qui a tourné dans la Géographie/Vallée de la Mort|Vallée de la Mort au nord du désert Mohave, le drame "Zabriskie Point", sorti en 1970 ?
 culture_g_score: 68
 culture_g_justification: "Réalisateur central du cinéma moderne italien, ouvrant plusieurs angles sur Cannes, le cinéma d’auteur, ses films et ses collaborations musicales."
+revue_claude: 2026-12-15
 ---
 ![Image de Michelangelo Antonioni](https://upload.wikimedia.org/wikipedia/commons/c/c0/Michelangelo_Antonioni_portrait_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel réalisateur italien a remporté le [[Grand Prix du Jury]] au [[Festival de Cannes]] en 1967 pour son film [[Blow-Up]] qui explore la frontière entre réalité et illusion ? 
+Quel réalisateur italien remporte la [[Palme d'or]] au [[Festival de Cannes 1967]] pour ''[[Blow-Up]]'' ?
 
-Quel réalisateur a collaboré avec [[Pink Floyd]], [[The Doors]] et [[The Grateful Dead]] pour la bande originale de son film expérimental [[Zabriskie Point]], sorti en 1970 ?
+Quel réalisateur tourne pour [[Carlo Ponti]] trois films en anglais, dont ''[[Zabriskie Point (film)|Zabriskie Point]]'' (1970) sur la contestation des jeunes libertaires américains ?
 
-Quel cinéaste a marqué l'histoire de la télévision en réalisant le film documentaire [[Chung Kuo, Cina]] en 1972, offrant un regard unique sur la Chine de l'époque ?
+Quel cinéaste part en Chine réaliser en 1972 ''[[Chung Kuo, la Chine]]'', documentaire de plus de trois heures sur la révolution culturelle ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Quel cinéaste a marqué l'histoire de la télévision en réalisant le film doc
 En 1966, il a marqué l'histoire du cinéma avec [[Blow-Up]], une exploration saisissante de la perception et de la réalité, qui a remporté la [[Palme d'or]] au Festival de Cannes la même année. 
 
 En 1995, il a reçu un [[Oscar d'Honneur]] pour l'ensemble de sa carrière, soulignant son impact durable sur le septième art.
+
+###### Archives questions
+
+Quel réalisateur italien a remporté le [[Grand Prix du Jury]] au [[Festival de Cannes]] en 1967 pour son film [[Blow-Up]] qui explore la frontière entre réalité et illusion ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réalisateur a collaboré avec [[Pink Floyd]], [[The Doors]] et [[The Grateful Dead]] pour la bande originale de son film expérimental [[Zabriskie Point]], sorti en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel cinéaste a marqué l'histoire de la télévision en réalisant le film documentaire [[Chung Kuo, Cina]] en 1972, offrant un regard unique sur la Chine de l'époque ? <!-- cm003 remplacée 2026-11-23 -->

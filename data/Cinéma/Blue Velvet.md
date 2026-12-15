@@ -24,16 +24,17 @@ questions:
  - En 1987, quel film de David Lynch commence par des images idylliques d'un quartier américain, avec ses maisons et ses jardins bien entretenus?
 culture_g_score: 68
 culture_g_justification: "Film emblématique de David Lynch, souvent cité pour son atmosphère et ses acteurs, mais restant relativement spécialisé dans les quiz généralistes."
+revue_claude: 2026-12-15
 ---
 ![Image de Blue Velvet](https://upload.wikimedia.org/wikipedia/commons/5/5b/Blue_Velvet_Logo.svg)
 
 ###### Questions
 
-Quel film réalisé par [[David Lynch]] en 1986 a été considéré comme un chef-d'œuvre de l'intrigue troublante et a raffermi sa réputation de maître du cinéma surréaliste ?
+Quel film de [[David Lynch]] de 1986 est désigné par Peter Travers, de ''Rolling Stone'', comme le meilleur film des années 1980 ?
 
-Dans quel film [[Isabella Rossellini]] joue-t-elle le rôle mémorable de [[Dorothy Vallens]], une chanteuse de cabaret prise dans un monde de mystère et de danger ?
+Dans quel film [[Isabella Rossellini]] joue-t-elle Dorothy Vallens, une chanteuse liée à une oreille coupée trouvée dans un champ ?
 
-Quel film contient une scène célèbre où un personnage interprété par [[Dennis Hopper]], [[Frank Booth]], utilise un masque à oxygène pour amplifier son caractère menaçant et imprévisible ? <!-- score: 4 -->
+Dans quel film Frank, joué par [[Dennis Hopper]], aspire-t-il du gaz dans un masque ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Quel film contient une scène célèbre où un personnage interprété par [[Den
 L'iconique personnage de [[Dorothy Vallens]], interprété par [[Isabella Rossellini]], chante la chanson éponyme "Blue Velvet", laquelle joue un rôle central dans le film en renforçant son atmosphère à la fois suave et inquiétante.
 
 La performance mémorable de [[Dennis Hopper]] en tant que vilain [[Frank Booth]] lui a valu des éloges pour son interprétation intense et dérangeante, faisant de son personnage l'un des plus emblématiques de l’histoire du cinéma néo-noir.
+
+###### Archives questions
+
+Quel film réalisé par [[David Lynch]] en 1986 a été considéré comme un chef-d'œuvre de l'intrigue troublante et a raffermi sa réputation de maître du cinéma surréaliste ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film [[Isabella Rossellini]] joue-t-elle le rôle mémorable de [[Dorothy Vallens]], une chanteuse de cabaret prise dans un monde de mystère et de danger ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film contient une scène célèbre où un personnage interprété par [[Dennis Hopper]], [[Frank Booth]], utilise un masque à oxygène pour amplifier son caractère menaçant et imprévisible ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
