@@ -22,15 +22,15 @@ indice_6:
   - égérie de Dior
 culture_g_score: 73
 culture_g_justification: Actrice très connue grâce à Monster, Mad Max et Hollywood, avec plusieurs indices immédiatement rentables en quiz.
-revue_claude: 2026-12-09
+revue_claude: 2026-12-15
 ---
 ![Image de Charlize Theron](https://upload.wikimedia.org/wikipedia/commons/5/5d/Charlize-theron-IMG_6045.jpg)
 
 ###### Questions
 
-Quelle actrice sud-africaine a remporté l'[[Oscar de la meilleure actrice]] en 2004 pour son rôle de la tueuse en série [[Aileen Wuornos]] dans Monster et n'a pas hésité à prendre une quinzaine de kilos ?
+Quelle actrice sud-africaine prend 15 kilos pour incarner la tueuse en série [[Aileen Wuornos]] dans ''[[Monster (film, 2003)|Monster]]'', rôle qui lui vaut l'Oscar de la meilleure actrice ?
 
-Quelle égérie de [[Christian Dior]] incarne l'Imperator [[Furiosa]] dans [[Mad Max: Fury Road ]]de [[George Miller]] (2015) ?
+Quelle égérie du parfum ''J'adore'' de Dior joue l'imperator Furiosa dans ''[[Mad Max: Fury Road]]'' de [[George Miller (réalisateur australien)|George Miller]] (2015) ?
 
 ###### Description
 
@@ -47,3 +47,7 @@ Quel film d'animation produit par [[Laika]] en 2016 voit [[Charlize Theron]] pr�
 Quelle actrice a joué dans un film réalisé par [[George Miller]] en 2015 en tant que [[Furiosa]], un personnage ayant marqué la saga post-apocalyptique [[Mad Max]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle actrice prête sa voix au personnage de Singe dans Kubo et l'Armure magique, film du studio d'animation [[Laika]] (2016) ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle égérie de [[Christian Dior]] incarne l'Imperator [[Furiosa]] dans [[Mad Max: Fury Road ]]de [[George Miller]] (2015) ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle actrice sud-africaine a remporté l'[[Oscar de la meilleure actrice]] en 2004 pour son rôle de la tueuse en série [[Aileen Wuornos]] dans Monster et n'a pas hésité à prendre une quinzaine de kilos ? <!-- cm003 remplacée 2026-11-23 -->

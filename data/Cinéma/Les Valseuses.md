@@ -24,7 +24,7 @@ questions:
  - En 1974, dans quel film de Bertrand Blier voit-on Patrick Dewaere pousser Gérard Depardieu dans un Caddie à la poursuite d'une dame?
 culture_g_score: 77
 culture_g_justification: "Film culte et provocateur du cinéma français, régulièrement lié à Blier, Depardieu, Dewaere, Miou-Miou et Mai 68."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-15
 ---
 ![Image de Les Valseuses](https://upload.wikimedia.org/wikipedia/commons/9/94/Going_Places_poster.jpg)
 
@@ -34,7 +34,7 @@ Dans quel film français de 1974, réalisé par [[Bertrand Blier]], les personna
 
 Quel film de 1974 [[Bertrand Blier]] a-t-il tiré de son propre roman, publié deux ans plus tôt ?
 
-Dans quelle œuvre cinématographique le réalisateur [[Bertrand Blier]] a-t-il exploré des thèmes controversés, influençant lourdement le cinéma français des années 1970, tout en lançant des carrières mythiques telles que celle de [[Gérard Depardieu]] ?
+Dans quel film de [[Bertrand Blier]], sur une musique de [[Stéphane Grappelli]], croise-t-on [[Jeanne Moreau]], [[Brigitte Fossey]] et [[Isabelle Huppert]] ?
 
 ###### Description
 
@@ -43,3 +43,5 @@ Dans quelle œuvre cinématographique le réalisateur [[Bertrand Blier]] a-t-il 
 ###### Archives questions
 
 Quel film culte de [[Bertrand Blier]] a provoqué un scandale à sa sortie en 1974, en raison de son langage cru et de ses scènes audacieuses, rebaptisant ainsi la carrière de plusieurs acteurs français de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle œuvre cinématographique le réalisateur [[Bertrand Blier]] a-t-il exploré des thèmes controversés, influençant lourdement le cinéma français des années 1970, tout en lançant des carrières mythiques telles que celle de [[Gérard Depardieu]] ? <!-- cm003 remplacée 2026-11-23 -->

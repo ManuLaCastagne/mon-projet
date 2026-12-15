@@ -36,7 +36,7 @@ questions:
  - En 2011, quel film débute par une course-poursuite dans laquelle Ryan Gosling interprète un chauffeur travaillant pour le compte de braqueurs ?
 culture_g_score: 76
 culture_g_justification: "Film contemporain très identifiable par Nicolas Winding Refn, Ryan Gosling, Cannes et sa bande originale, avec plusieurs angles de quiz."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-15
 ---
 <!-- image archivée (cm043), console Mega Drive sans rapport avec le film : https://upload.wikimedia.org/wikipedia/commons/a/a1/Sega-Mega-Drive-JP-Mk1-Console-Set.jpg -->
 
@@ -46,7 +46,7 @@ Quel thriller avec [[Ryan Gosling]], adapté d'un roman de [[James Sallis]], a v
 
 Dans quel film la bande originale a-t-elle été composée par [[Cliff Martinez]], renforçant son ambiance synthwave dès sa sortie en 2011 ?
 
-Quel film sorti en 2011 a vu [[Ryan Gosling]] incarner un mystérieux conducteur cascadeur devenu célèbre pour sa veste ornée d'un scorpion doré ?
+Quel film de 2011 voit [[Ryan Gosling]] incarner un cascadeur le jour et chauffeur pour criminels la nuit, vêtu d'une veste en satin ornée d'un scorpion doré ?
 
 ###### Description
 
@@ -59,3 +59,5 @@ Le concept de [[Drive Cinéma]] a émergé aux [[États-Unis]] dans les années 
 ###### Archives questions
 
 Quel film réalisé par [[Nicolas Winding Refn]] a remporté le prix de la mise en scène au [[Festival de Cannes]] en 2011 ? <!-- score: 4 --> <!-- cm043 corrigée 2026-12-09 -->
+
+Quel film sorti en 2011 a vu [[Ryan Gosling]] incarner un mystérieux conducteur cascadeur devenu célèbre pour sa veste ornée d'un scorpion doré ? <!-- cm003 remplacée 2026-11-23 -->
