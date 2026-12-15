@@ -22,6 +22,7 @@ indice_6 :
   - réalisateur
 culture_g_score: 80
 culture_g_justification: "Réalisateur associé à Amélie, Delicatessen et Alien, la Résurrection, offrant des repères fréquents sur plusieurs cinémas."
+revue_claude: 2026-12-15
 ---
 ![Image de Jean-Pierre Jeunet](https://upload.wikimedia.org/wikipedia/commons/4/48/Jean-Pierre_Jeunet_M%C3%BCnchen_2014_%28cropped%29.JPG)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Réalisateur associé à Amélie, Delicatessen et Alie
 
 Quel réalisateur français a co-réalisé le film culte [[Delicatessen]] en 1991 avec [[Marc Caro]] ?
 
-Quel réalisateur est connu pour avoir dirigé le film à succès [[Amélie]] sorti en 2001, mettant en scène [[Audrey Tautou]] dans le rôle principal ?
+Quel réalisateur a tourné ''[[Le Fabuleux Destin d'Amélie Poulain]]'' en 2000, avec [[Audrey Tautou]] dans le rôle principal ?
 
 Quel cinéaste a été choisi pour réaliser le film de science-fiction américain [[Alien, la Résurrection]] en 1997, quatrième volet de la célèbre saga [[Alien]] ?
 
@@ -42,3 +43,7 @@ Après avoir acquis une renommée internationale avec le film [[Delicatessen]] e
 Fait étonnant, bien que Jeunet soit connu pour son univers singulier en France, il a également réalisé le film [[Alien, la Résurrection]] en 1997, entrant ainsi dans l'univers de science-fiction hollywoodien de manière surprenante. 
 
 Il a souvent collaboré avec le chef décorateur [[Aline Bonetto]], dont le travail méticuleux contribue grandement à l'esthétique unique de ses films.
+
+###### Archives questions
+
+Quel réalisateur est connu pour avoir dirigé le film à succès [[Amélie]] sorti en 2001, mettant en scène [[Audrey Tautou]] dans le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->

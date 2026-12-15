@@ -19,7 +19,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Film majeur des frères Coen, fréquemment cité pour son intrigue, ses acteurs, ses récompenses et son inscription dans le cinéma américain."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-15
 ---
 ![[Pasted image 20261210203704.png]]
 ###### Questions
