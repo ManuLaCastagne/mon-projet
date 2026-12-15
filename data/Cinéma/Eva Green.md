@@ -24,7 +24,7 @@ questions:
  - James Bond girl dans "Casino Royale", je suis à l'affiche de "Proxima" en 2019. Fille de Marlène Jobert…
 culture_g_score: 76
 culture_g_justification: "Actrice française à carrière internationale, associée à Casino Royale, Tim Burton, Ridley Scott et plusieurs genres populaires."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-15
 ---
 ![Image de Eva Green](https://upload.wikimedia.org/wikipedia/commons/5/59/Eva_Green_%28Headshot%29.jpg)
 
@@ -32,9 +32,9 @@ revue_claude: 2026-11-23
 
 Quelle actrice, fille de [[Marlène Jobert]], débute au cinéma dans [[Innocents : The Dreamers]] de [[Bernardo Bertolucci]] (2003) ?
 
-Quelle actrice française, née en 1980 à Paris, a joué un rôle envoûtant de sorcière dans le film à grand succès de 2007, [[À la croisée des mondes : La Boussole d'or]] ?
+Quelle actrice française née à Paris en 1980, fille de [[Marlène Jobert]], retrouve [[Daniel Craig]] dans ''[[À la croisée des mondes : La Boussole d'or]]'' (2007) ?
 
-Qui a incarné [[Vesper Lynd]], l'agent du [[Service de renseignement britannique]], dans le film de la franchise [[James Bond]] de 2006, [[Casino Royale]] ?
+Qui incarne la [[James Bond]] girl [[Vesper Lynd]] dans ''[[Casino Royale (film, 2006)|Casino Royale]]'' (2006) ?
 
 ###### Description
 
@@ -43,3 +43,7 @@ Qui a incarné [[Vesper Lynd]], l'agent du [[Service de renseignement britanniqu
 ###### Archives questions
 
 Dans quel film de 2006 réalisé par [[Ridley Scott]], l'actrice [[Eva Green]] incarne une enjouée et mystérieuse maîtresse de chai, face à [[Russell Crowe]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a incarné [[Vesper Lynd]], l'agent du [[Service de renseignement britannique]], dans le film de la franchise [[James Bond]] de 2006, [[Casino Royale]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle actrice française, née en 1980 à Paris, a joué un rôle envoûtant de sorcière dans le film à grand succès de 2007, [[À la croisée des mondes : La Boussole d'or]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,7 @@ indice_6:
   - acteur belge
 culture_g_score: 76
 culture_g_justification: "Acteur belge très identifiable par C'est arrivé près de chez vous, ses comédies françaises et son registre iconoclaste."
+revue_claude: 2026-12-15
 ---
 ![Image de Benoît Poelvoorde](https://upload.wikimedia.org/wikipedia/commons/5/57/Beno%C3%AEtPoelvoorde.jpg)
 
@@ -31,9 +32,9 @@ En 2014, dans le film "[[Trois Coeurs]]", quel acteur belge incarne Marc, aux c�
 
 Quel acteur belge a joué dans le film devenu culte intitulé "[[C'est arrivé près de chez vous]]" sorti en 1992 ? <!-- score: 6 -->
 
-Quel acteur a incarné le personnage de [[Jean-Pierre Bronson]] dans le film "[[Les Randonneurs]]" réalisé par [[Philippe Harel]] en 1997 ?
+Quel acteur joue Éric dans ''[[Les Randonneurs]]'' de [[Philippe Harel]], comédie de 1997 qui fait plus de 1,5 million d'entrées ?
 
-Quel acteur a prêté sa voix au personnage de [[Pumbaa]] dans le doublage français du film d'animation [[Le Roi Lion]] réalisé par [[Jon Favreau]] en 2019 ?
+Quel acteur joue [[Dieu]] dans ''[[Le Tout Nouveau Testament]]'' de [[Jaco Van Dormael]] (2015) ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Il se fait connaître du grand public en 1992 avec le film culte "[[C'est arriv�
 En 2004, il reçoit une nomination pour le César du Meilleur Acteur grâce à sa performance dans "[[Podium]]", où il interprète un sosie de [[Claude François]] avec brio. 
 
 En 2010, il joue dans "[[Coco avant Chanel]]", aux côtés de [[Audrey Tautou]], renforçant sa notoriété dans le cinéma international.
+
+###### Archives questions
+
+Quel acteur a incarné le personnage de [[Jean-Pierre Bronson]] dans le film "[[Les Randonneurs]]" réalisé par [[Philippe Harel]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a prêté sa voix au personnage de [[Pumbaa]] dans le doublage français du film d'animation [[Le Roi Lion]] réalisé par [[Jon Favreau]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
