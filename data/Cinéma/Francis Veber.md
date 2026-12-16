@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Auteur de comédies françaises à grand succès, très présent dans les questions de cinéma populaire."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-16
 ---
 
 ###### Questions
