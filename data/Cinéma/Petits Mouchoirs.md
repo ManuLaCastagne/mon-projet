@@ -24,6 +24,7 @@ questions:
  - En 2010, dans quel film Guillaume Canet met-il en scène un groupe d'amis se rendant au Cap-Ferret pour les vacances?
 culture_g_score: 60
 culture_g_justification: "Succès populaire du cinéma français associé à Guillaume Canet et à un casting célèbre, mais d'importance culturelle modérée."
+revue_claude: 2026-12-16
 ---
 ![Image de Petits Mouchoirs](https://upload.wikimedia.org/wikipedia/commons/7/74/Little_White_Lies_3_%285412251409%29.jpg)
 
@@ -31,10 +32,16 @@ culture_g_justification: "Succès populaire du cinéma français associé à Gui
 
 Quel film réalisé par [[Guillaume Canet]] en 2010 met en scène une bande d'amis confrontée à leurs secrets et non-dits pendant des vacances au [[Cap Ferret]] ?
 
-Quel long-métrage français a réuni les acteurs [[Marion Cotillard]], [[François Cluzet]], et [[Jean Dujardin]] dans une histoire tournée principalement dans la région de la [[Nouvelle-Aquitaine]] ?
+Quel film de 2010 réunit [[Marion Cotillard]], [[François Cluzet]] et [[Jean Dujardin]], tourné l'été 2009 en [[Gironde]] ?
 
-Quel film est une comédie dramatique qui a connu un succès commercial important en France, attirant plus de [[5,2 millions]] de spectateurs lors de sa sortie en salles ?
+Quelle comédie dramatique française de 2010 a attiré près de 5,5 millions de spectateurs en salles ?
 
 ###### Description
 
 [[Les Petits Mouchoirs]] est un film réalisé par [[Guillaume Canet]], sorti en 2010. Ce drame français réunit un casting remarquable avec des acteurs tels que [[François Cluzet]], [[Marion Cotillard]] et [[Benoît Magimel]]. L'histoire se concentre sur un groupe d'amis qui, après un événement tragique, partent en vacances à [[Cap Ferret]], un lieu clé qui devient un personnage à part entière du film. [[Les Petits Mouchoirs]] a été un grand succès au box-office français, devenant l'un des films les plus vus de l'année 2010 avec plus de 5 millions d'entrées.
+
+###### Archives questions
+
+Quel long-métrage français a réuni les acteurs [[Marion Cotillard]], [[François Cluzet]], et [[Jean Dujardin]] dans une histoire tournée principalement dans la région de la [[Nouvelle-Aquitaine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film est une comédie dramatique qui a connu un succès commercial important en France, attirant plus de [[5,2 millions]] de spectateurs lors de sa sortie en salles ? <!-- cm003 remplacée 2026-11-23 -->

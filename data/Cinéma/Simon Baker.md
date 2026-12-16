@@ -21,16 +21,17 @@ indice_6:
   - réalisateur de Breath
 culture_g_score: 56
 culture_g_justification: "Son rôle de Patrick Jane dans Mentalist est mémorable, mais sa portée culturelle reste surtout liée à une série."
+revue_claude: 2026-12-16
 ---
 ![Image de Simon Baker](https://upload.wikimedia.org/wikipedia/commons/0/00/Simon_Baker_2013_4.jpg)
 
 ###### Questions
 
-Quel acteur australien, connu pour son rôle dans la série télévisée [[Mentalist]], a fait ses débuts au cinéma en 1997 dans le film LA Confidential réalisé par [[Curtis Hanson]] ?
+Quel acteur australien joue Matt Reynolds dans ''[[L.A. Confidential (film)|L.A. Confidential]]'' de [[Curtis Hanson]] (1997) ?
 
-Qui a remporté le Logie Award du meilleur acteur en 1993 pour son rôle dans la série télévisée australienne [[E Street]] ?
+Quel acteur reçoit en 1993 le Logie Award du nouveau talent le plus populaire pour la série australienne ''[[E Street]]'' ?
 
-Quel acteur, interprétant [[Patrick Jane]] dans [[Mentalist]] depuis 2008, a aussi été réalisateur de plusieurs épisodes de la série à partir de 2010 ?
+Quel acteur, [[Patrick Jane]] dans ''[[Mentalist]]'', réalise en 2017 ''[[Breath (film, 2017)|Breath]]'' d'après le roman de [[Tim Winton]] ?
 
 ###### Description
 
@@ -41,3 +42,11 @@ Avant de devenir célèbre pour son rôle dans la série télévisée [[Mentalis
 En 2004, il a joué aux côtés de [[Anne Hathaway]] et [[Meryl Streep]] dans le film à succès [[Le Diable s'habille en Prada]]. 
 
 En 2011, Baker a non seulement poursuivi sa carrière sur le petit écran, mais il a également consolidé sa présence au cinéma en participant au film [[Margin Call]], qui a été acclamé par la critique.
+
+###### Archives questions
+
+Quel acteur australien, connu pour son rôle dans la série télévisée [[Mentalist]], a fait ses débuts au cinéma en 1997 dans le film LA Confidential réalisé par [[Curtis Hanson]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a remporté le Logie Award du meilleur acteur en 1993 pour son rôle dans la série télévisée australienne [[E Street]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur, interprétant [[Patrick Jane]] dans [[Mentalist]] depuis 2008, a aussi été réalisateur de plusieurs épisodes de la série à partir de 2010 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,7 @@ questions:
   - Quel dramaturge et metteur en scène, nommé en 2002 directeur du théâtre du Rond-Point, a réalisé le film "Musée haut, Musée bas"?
 culture_g_score: 52
 culture_g_justification: "Auteur et metteur en scène lié à la télévision satirique et au théâtre français, mais d’une fréquence quiz modérée."
+revue_claude: 2026-12-16
 ---
 ![Image de Jean-Michel Ribes](https://upload.wikimedia.org/wikipedia/commons/8/8d/Jean-Michel_Ribes_2014.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Auteur et metteur en scène lié à la télévision sa
 
 Quel dramaturge et metteur en scène, nommé en 2002 directeur du [[Théâtre du Rond-Point]], a réalisé le film "[[Musée haut, Musée bas]]"? <!-- score: 4 -->
 
-Quel réalisateur de [[Merci Bernard]] a remporté le prestigieux [[Grand Prix de la Critique]] du [[Festival d'Avignon]] en 1986 grâce à sa pièce "[[Par-delà les marronniers]]" ? <!-- score: 5 -->
+Quel auteur, cocréateur de la série ''[[Merci Bernard]]'', reçoit en 2002 le Molière de l'auteur pour ''[[Théâtre sans animaux]]'' ?
 ###### Description
 
 [[Jean-Michel Ribes]] est un réalisateur et scénariste français, né le 15 décembre 1946 à Paris. 
@@ -41,3 +42,7 @@ Il est connu pour son travail dans le cadre de la série télévisée satirique 
 En 1973, il réalise son premier long métrage intitulé [[Rien ne va plus]], marquant le début d'une carrière cinématographique éclectique. 
 
 Au fil des années, Ribes a acquis une renommée tant pour ses films engagés que pour ses pièces de théâtre, confirmant sa place dans le paysage culturel français.
+
+###### Archives questions
+
+Quel réalisateur de [[Merci Bernard]] a remporté le prestigieux [[Grand Prix de la Critique]] du [[Festival d'Avignon]] en 1986 grâce à sa pièce "[[Par-delà les marronniers]]" ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
