@@ -24,16 +24,17 @@ questions:
  - Quel film de 2014 d'Albert Dupontel a été adapté du Goncourt 2013 ?
 culture_g_score: 60
 culture_g_justification: "Film français reconnu et régulièrement mobilisable via Dupontel, le prix Goncourt, l'après-guerre et les gueules cassées."
+revue_claude: 2026-12-16
 ---
 ![Image de Au revoir là-haut](https://upload.wikimedia.org/wikipedia/commons/9/92/Au-Revoir-La-Haut-Film-Cinema.jpg)
 
 ###### Questions
 
-Quel film réalisé par [[Albert Dupontel]] sorti en 2017 est basé sur le roman de [[Pierre Lemaître]] qui a remporté le [[Prix Goncourt]] en 2013 ?
+Quel film d'[[Albert Dupontel]] (2017) adapte le roman de [[Pierre Lemaitre]], [[prix Goncourt]] 2013 ?
 
-Quel long métrage raconte l'histoire de [[Édouard Péricourt]] et [[Albert Maillard]] avec une intrigue se déroulant après la [[Première Guerre mondiale]], abordant les thèmes de la reconstruction et de l'arnaque aux monuments aux morts ?
+Dans quel film d'après-guerre Albert Maillard et Édouard Péricourt montent-ils une arnaque aux monuments aux morts fictifs ?
 
-Dans quel film les spectateurs peuvent-ils voir la performance de [[Nahuel Pérez Biscayart]] et [[Laurent Lafitte]] dans une adaptation cinématographique saluée pour son esthétique visuelle et son traitement de la thématique des gueules cassées ?
+Dans quel film de 2017 [[Laurent Lafitte]] joue-t-il le lieutenant d'Aulnay-Pradelle, qui lance une dernière offensive malgré l'ordre de cesser les combats ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Situé dans le contexte de l’après [[Première Guerre mondiale]], le film exp
 Le film a remporté cinq César en 2018, dont celui de la meilleure réalisation pour [[Albert Dupontel]]. 
 
 Notablement, la musique du film a été composée par [[Christophe Julien]], qui a contribué à renforcer son atmosphère poignante et expressive.
+
+###### Archives questions
+
+Quel film réalisé par [[Albert Dupontel]] sorti en 2017 est basé sur le roman de [[Pierre Lemaître]] qui a remporté le [[Prix Goncourt]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage raconte l'histoire de [[Édouard Péricourt]] et [[Albert Maillard]] avec une intrigue se déroulant après la [[Première Guerre mondiale]], abordant les thèmes de la reconstruction et de l'arnaque aux monuments aux morts ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film les spectateurs peuvent-ils voir la performance de [[Nahuel Pérez Biscayart]] et [[Laurent Lafitte]] dans une adaptation cinématographique saluée pour son esthétique visuelle et son traitement de la thématique des gueules cassées ? <!-- cm003 remplacée 2026-11-23 -->
