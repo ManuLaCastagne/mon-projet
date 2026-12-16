@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Grande figure du cinéma populaire français, incontournable pour Les Tontons flingueurs et les films policiers."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-16
 ---
 
 ###### Questions
