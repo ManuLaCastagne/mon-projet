@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Adaptation connue de Patricia Highsmith, avec Matt Damon et Jude Law ; souvent comparée à Plein Soleil."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-16
 ---
 
 ###### Questions

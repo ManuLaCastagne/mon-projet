@@ -24,17 +24,26 @@ questions:
  - Sous quel nom connaît-on mieux l'acteur Simon Jacques Eugène Berryer ?
 culture_g_score: 43
 culture_g_justification: "Humoriste et acteur français connu surtout des amateurs de télévision ancienne, avec des angles de quiz assez limités."
+revue_claude: 2026-12-16
 ---
 ![Image de Sim](https://upload.wikimedia.org/wikipedia/commons/a/a3/Sim_panorama.jpg)
 
 ###### Questions
 
-[[Sim]] a-t-il été la première voix de [[Simba]] dans l'adaptation française du film [[Le Roi Lion]] en 1994 ?  
+Quel acteur et humoriste, né en 1926 à [[Cauterets]] et mort en 2009 à [[Fréjus]], est aussi chanteur et parolier ?
 
-Sim a-t-il joué le rôle de [[Louis XV]] dans le film [[Marie-Antoinette]] de [[Sofia Coppola]] sorti en 2006 ?  
+Quel humoriste des ''[[Les Grosses Têtes|Grosses Têtes]]'' incarne de façon parodique la baronne de La Tronche-en-Biais ?
 
-A-t-il participé à l'émission [[La Une est à vous]] à la télévision française en 1973 ?
+Quel acteur joue Agecanonix dans ''[[Astérix et Obélix contre César]]'' (1999) ?
 
 ###### Description
 
 [[Sim]], de son vrai nom [[Simon Berryer]], est un acteur et humoriste français célèbre pour sa participation aux émissions de télévision et ses rôles dans des comédies populaires. Né le 21 juillet 1926 à [[Cauterets]], il a joué dans le film "Mon curé chez les Thaïlandaises" sorti en 1983, qui est resté mémorable pour son humour décalé et son succès au box-office. Il a également été une figure emblématique de l'émission "Les Grosses Têtes" de [[Philippe Bouvard]], où son humour et son esprit ont diverti les auditeurs pendant des années. Sim est décédé le 6 septembre 2009, laissant derrière lui une carrière riche et variée qui a marqué le paysage culturel français.
+
+###### Archives questions
+
+[[Sim]] a-t-il été la première voix de [[Simba]] dans l'adaptation française du film [[Le Roi Lion]] en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sim a-t-il joué le rôle de [[Louis XV]] dans le film [[Marie-Antoinette]] de [[Sofia Coppola]] sorti en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
+
+A-t-il participé à l'émission [[La Une est à vous]] à la télévision française en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
