@@ -26,17 +26,18 @@ questions:
  - On admire ici une vue du parc national de Plitvice, inscrit au patrimoine de l'Unesco et qui abrite 16 lacs entourés de forêts. Dans quel pays...
 culture_g_score: 80
 culture_g_justification: "Pays européen régulièrement interrogé pour Zagreb, l’Adriatique, les Balkans, l’indépendance et les lacs de Plitvice."
+revue_claude: 2026-12-17
 ---
 ![Image de Croatie](https://upload.wikimedia.org/wikipedia/commons/c/c0/Napoleonic_Eagle_%28Illyrian_Provinces%29.svg)
 
 ![[Carte_Croatie.png]]
 ###### Questions
 
-Quelle nation, ayant gagné son indépendance en 1991, abrite les célèbres [[lacs de Plitvice]], site inscrit au [[patrimoine mondial de l'UNESCO]] depuis 1979 ?
+Quel pays déclare son indépendance de la [[Yougoslavie]] le 25 juin 1991 ?
 
-Quel pays d'[[Europe]] a pour capitale [[Zagreb]], une ville ayant accueilli les [[Jeux Universitaires d'Hiver]] en 1987 ?
+Quel pays, dont la capitale est [[Zagreb]], adhère à l'Union européenne en 2013 ?
 
-Depuis 2009, quelle nation est membre du [[Conseil de sécurité des Nations Unies]] en tant que membre non permanent ayant un long littoral sur la mer [[Adriatique]] ?
+Quel pays adhère à l'ONU en 1992 et au Conseil de l'Europe en 1996 ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ La capitale, [[Zagreb]], est le cœur culturel et politique du pays, où l'on tr
 Un fait étonnant est que le parc national des [[lacs de Plitvice]], inscrit au patrimoine mondial de l'UNESCO en 1979, est célèbre pour ses 16 lacs en terrasses reliés entre eux par une série de cascades spectaculaires.
 
 Le record intrigant de la [[Croatie]] est qu'elle possède l'un des littoraux les plus découpés au monde, avec plus de 1 200 îles, seulement 50 d'entre elles étant habitées.
+
+###### Archives questions
+
+Quel pays d'[[Europe]] a pour capitale [[Zagreb]], une ville ayant accueilli les [[Jeux Universitaires d'Hiver]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle nation, ayant gagné son indépendance en 1991, abrite les célèbres [[lacs de Plitvice]], site inscrit au [[patrimoine mondial de l'UNESCO]] depuis 1979 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Depuis 2009, quelle nation est membre du [[Conseil de sécurité des Nations Unies]] en tant que membre non permanent ayant un long littoral sur la mer [[Adriatique]] ? <!-- cm003 remplacée 2026-11-23 -->

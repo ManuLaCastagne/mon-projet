@@ -26,16 +26,16 @@ questions:
  - Quel fleuve d'Europe centrale et orientale né dans la Forêt-Noire forme de vastes marécages dans la plaine de Hongrie ?
 culture_g_score: 80
 culture_g_justification: "Grand fleuve européen fréquemment interrogé pour son parcours, ses pays traversés, son rôle historique et ses paysages."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-17
 ---
 ![Image de Danube](https://upload.wikimedia.org/wikipedia/commons/6/64/Danube_in_Ritopek%2C_Serbia.jpg)
 
 ![[Carte_Danube.png]]
 ###### Questions
 
-Quelle est la rivière qui traverse dix pays européens et qui est la deuxième plus longue d'[[Europe]] après la [[Volga]] ?
+Quel fleuve traverse ou longe dix pays et n'est dépassé en longueur en Europe que par la [[Volga]] ?
 
-Quelle est la rivière qui a été le site du célèbre pont de bateaux construit par [[Trajan]] en l'an [[105]] pour mener ses légions vers la [[Dacie]] ?
+Quel fleuve était franchi par le pont construit par [[Apollodore de Damas]] pour l'empereur [[Trajan]] ?
 
 ###### Description
 
@@ -50,3 +50,7 @@ En 1991, une partie du delta du Danube a été inscrite au patrimoine mondial de
 ###### Archives questions
 
 Quelle est la rivière où la Convention relative à sa protection, signée en 1994, a été la première au monde à établir un plan de gestion pour un bassin fluvial transfrontalier ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle est la rivière qui a été le site du célèbre pont de bateaux construit par [[Trajan]] en l'an [[105]] pour mener ses légions vers la [[Dacie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la rivière qui traverse dix pays européens et qui est la deuxième plus longue d'[[Europe]] après la [[Volga]] ? <!-- cm003 remplacée 2026-11-23 -->

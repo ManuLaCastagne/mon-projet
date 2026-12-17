@@ -26,6 +26,7 @@ questions:
  - Comptant parmi les plus grands pays côtiers d'Afrique de l'Ouest, bordé au sud par le golfe de Guinée et au nord par le Mali et le Burkina Faso, mon économie est en grande partie basée sur les exportations de cacao. Dirigé de 1960 à 93 par Félix Houphouët-Boigny...
 culture_g_score: 80
 culture_g_justification: "Pays ouest-africain rentable grâce au cacao, à Yamoussoukro, à la biodiversité, à la colonisation et aux crises politiques."
+revue_claude: 2026-12-17
 ---
 ![Image de Côte d'Ivoire](https://upload.wikimedia.org/wikipedia/commons/4/45/Ivory_Coast_-_Location_Map_%282013%29_-_CIV_-_UNOCHA.svg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Pays ouest-africain rentable grâce au cacao, à Yamou
 
 Quel pays africain abrite la basilique [[Notre-Dame de la paix|Notre-Dame de la Paix]], qui est considérée comme l'une des plus grandes églises du monde, construite à [[Yamoussoukro]] en 1989 ?
 
-Dans quel pays se trouve le parc national de [[Taï]], un site inscrit au patrimoine mondial de l'[[UNESCO]] en 1982, connu pour sa biodiversité exceptionnelle et étant l'un des derniers sanctuaires pour les chimpanzés pygmées ?
+Dans quel pays se trouve le [[parc national de Taï]], inscrit au patrimoine mondial en 1982 ?
 
-Quel pays est le plus grand producteur mondial de [[cacao]], assurant environ 40 % de la production mondiale, une position qu'il détient depuis plusieurs décennies ?
+Quel pays est le premier producteur mondial de [[cacao]] ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ La capitale politique du pays est [[Yamoussoukro]], même si [[Abidjan]] demeure
 Étonnamment, la Côte d'Ivoire abrite le lac artificiel de [[Kossou]], formé en 1973, qui est l'un des plus vastes d'Afrique de l'Ouest, couvrant environ 1 700 km². 
 
 Avec une superficie totale de 322 463 km², le pays possède également des parcs nationaux remarquables, tels que le parc de [[Taï]], l'une des dernières forêts tropicales primaires d'Afrique.
+
+###### Archives questions
+
+Dans quel pays se trouve le parc national de [[Taï]], un site inscrit au patrimoine mondial de l'[[UNESCO]] en 1982, connu pour sa biodiversité exceptionnelle et étant l'un des derniers sanctuaires pour les chimpanzés pygmées ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays est le plus grand producteur mondial de [[cacao]], assurant environ 40 % de la production mondiale, une position qu'il détient depuis plusieurs décennies ? <!-- cm003 remplacée 2026-11-23 -->

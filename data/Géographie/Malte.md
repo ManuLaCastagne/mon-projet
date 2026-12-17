@@ -24,16 +24,16 @@ questions:
  - Quel Etat et archipel de la Méditerranée, situé à 80 km au sud de la Sicile, occupe une superficie de 240 km2?
 culture_g_score: 80
 culture_g_justification: "État méditerranéen très rentable pour les chevaliers de Saint-Jean, l’histoire militaire, l’Union européenne, ses mégalithes et sa position stratégique."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-17
 ---
 ![Image de Malte](https://upload.wikimedia.org/wikipedia/commons/a/a2/Schleswig%2C_Gedenktafel_f%C3%BCr_Malte_L.jpg)
 
 ![[Carte_Malte.png]]
 ###### Questions
 
-Quel pays insulaire d'Europe a rejoint l'Union européenne en 2004, devenant ainsi l'un des plus petits États membres ?
+Quel pays, entré dans l'Union européenne en 2004, en est le plus petit État membre en superficie comme en population ?
 
-Logeant la plus ancienne structure mégalithique indépendante au monde, quel pays possède le site de [[Ġgantija]] sur l'île de [[Gozo]], daté d'environ 3600 av. J.-C. ?
+Quel pays possède le temple mégalithique de [[Ġgantija]], sur l'île de [[Gozo]], daté de 3600 à 3000 av. J.-C. ?
 
 Quel archipel méditerranéen de 316 km² se compose de huit îles, dont quatre habitées ?
 
@@ -50,3 +50,7 @@ Un fait étonnant : [[Mdina]], l'ancienne capitale de Malte, est souvent appelé
 ###### Archives questions
 
 Quel pays méditerranéen a fait de la croix à huit pointes un symbole emblématique, cette croix étant souvent associée aux hospitaliers depuis le [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays insulaire d'Europe a rejoint l'Union européenne en 2004, devenant ainsi l'un des plus petits États membres ? <!-- cm003 remplacée 2026-11-23 -->
+
+Logeant la plus ancienne structure mégalithique indépendante au monde, quel pays possède le site de [[Ġgantija]] sur l'île de [[Gozo]], daté d'environ 3600 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

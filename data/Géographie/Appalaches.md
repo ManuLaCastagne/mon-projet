@@ -26,17 +26,18 @@ questions:
  - Chaîne de moyenne montagne parcouru sur environ 3 500km par un sentier de randonnée tracé de 1921 à 1937. Je suis couverte de végétation, notamment vers Stratton Mountain. Mon point culminant, le mont Mitchell.
 culture_g_score: 80
 culture_g_justification: "Grande chaîne montagneuse liée à la géographie nord-américaine, aux Appalaches culturelles, aux migrations et à l’histoire des États-Unis."
+revue_claude: 2026-12-17
 ---
 ![Image de Appalaches](https://upload.wikimedia.org/wikipedia/commons/b/b3/Chaudiere-Appalaches_Localisation.svg)
 
 ![[Carte_Appalaches.png]]
 ###### Questions
 
-En [[Amérique du Nord]], quelle chaîne de montagnes s'étend sur environ 2 400 kilomètres de la péninsule de [[Gaspé]] au Canada jusqu'à l'État de [[Alabama]] aux [[États-Unis]] ? 
+Quelle chaîne de montagnes, longue d'environ 3 300 km, s'étend de Terre-Neuve au centre de l'[[Alabama]] ?
 
-Quel système montagneux, formé il y a environ 480 millions d'années au cours de l'[[Orogénèse calédonienne]], traverse plusieurs régions de l'est des [[États-Unis]] et du [[Canada]] ? 
+Quelle chaîne de montagnes nord-américaine culmine au [[mont Mitchell]], à 2 037 m ?
 
-Dans quelle région montagneuse se déroulait la célèbre migration du peuple des [[Cherokees]] connue sous le nom de [[Trail of Tears]] au début des années 1830 ?
+Quelle chaîne nord-américaine voit son cœur métamorphique s'élever lors de la formation de la [[Pangée]] ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Elles atteignirent leur hauteur maximale il y a environ 480 millions d'années, 
 Une curiosité géographique peu connue est que la plus haute montagne des Appalaches, le [[Mount Mitchell]], situé en [[Caroline du Nord]], culmine à 2 037 mètres et détient le record de l'altitude la plus élevée à l'est du fleuve [[Mississippi (état)]]. 
 
 La région est aussi fameuse pour abriter de nombreuses villes fantômes, résultats de la ruée vers le charbon au 19ème et 20ème siècles, évoquant une période passée de l'histoire industrielle des [[États-Unis]].
+
+###### Archives questions
+
+En [[Amérique du Nord]], quelle chaîne de montagnes s'étend sur environ 2 400 kilomètres de la péninsule de [[Gaspé]] au Canada jusqu'à l'État de [[Alabama]] aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel système montagneux, formé il y a environ 480 millions d'années au cours de l'[[Orogénèse calédonienne]], traverse plusieurs régions de l'est des [[États-Unis]] et du [[Canada]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle région montagneuse se déroulait la célèbre migration du peuple des [[Cherokees]] connue sous le nom de [[Trail of Tears]] au début des années 1830 ? <!-- cm003 remplacée 2026-11-23 -->
