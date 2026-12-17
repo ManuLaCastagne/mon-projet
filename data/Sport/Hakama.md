@@ -22,9 +22,10 @@ questions:
  - Dans certains arts martiaux comme l'aïkido, comment appelle-t-on le pantalon large plissé  porté par les pratiquants?
 culture_g_score: 43
 culture_g_justification: "Vêtement japonais reconnaissable dans plusieurs arts martiaux, mais généralement traité comme une connaissance de détail plutôt que comme un sujet sportif majeur."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-17
 ---
-![Image de Hakama](https://upload.wikimedia.org/wikipedia/commons/8/86/HAKAMA_Inc._Logo.png)
+![Image de Hakama](https://upload.wikimedia.org/wikipedia/commons/6/60/Schoolmarm_on_the_graduation_ceremony_1953.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/86/HAKAMA_Inc._Logo.png -->
 
 ###### Questions
 

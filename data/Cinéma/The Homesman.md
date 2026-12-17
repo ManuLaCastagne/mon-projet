@@ -20,16 +20,17 @@ indice_6 :
   - Western dramatique
 culture_g_score: 32
 culture_g_justification: "Western dramatique apprécié mais peu connu du grand public et rarement utilisé comme réponse dans les quiz généralistes."
+revue_claude: 2026-12-17
 ---
 ![Image de The Homesman](https://upload.wikimedia.org/wikipedia/commons/4/46/The-Homesman-logo.png)
 
 ###### Questions
 
-Quel film réalisé par [[Tommy Lee Jones]] en [[2014]] met en scène l'histoire de [[Mary Bee Cuddy]], une femme courageuse qui s'associe avec un charlatan pour transporter trois femmes souffrant de maladies mentales à travers les plaines hostiles de l'[[Ouest américain]] ?
+Quel film réalisé par [[Tommy Lee Jones]] en 2014 suit Mary Bee Cuddy, pionnière qui fait traverser la frontière à trois femmes ayant perdu la raison ?
 
-Dans quel film, dont l'action se déroule au [[XIXe siècle]], assistons-nous à un voyage difficile à travers les plaines du [[Nebraska]], illustrant la thématique de la marginalisation des femmes dans l'Amérique des années [[1850]] ? <!-- score: 4 -->
+Dans quel film, qui débute en 1855 dans les grandes plaines du [[Nebraska]], des femmes doivent-elles être conduites jusqu'en [[Iowa]] ?
 
-Quel long métrage, basé sur le roman éponyme de [[Glendon Swarthout]], présente une performance notable d'[[Hilary Swank]] dans le rôle principal et bénéficie de la participation en tant qu'acteur et réalisateur de [[Tommy Lee Jones]] ?
+Quel film franco-américain adapte un roman de [[Glendon Swarthout]], avec [[Hilary Swank]] dans le rôle principal ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Bien que [[Tommy Lee Jones]] soit né à [[San Saba]], une petite ville du [[Tex
 Un fait étonnant peu connu est que le film a été présenté en compétition officielle au [[Festival de Cannes]] en [[2014]], mais il est passé relativement inaperçu en raison de la forte compétition cette année-là.
 
 De manière surprenante, [[The Homesman]] s'est démarqué par sa profonde exploration des défis mentaux et sociaux de l'époque, un thème rarement abordé avec autant de subtilité dans les westerns traditionnels.
+
+###### Archives questions
+
+Quel film réalisé par [[Tommy Lee Jones]] en [[2014]] met en scène l'histoire de [[Mary Bee Cuddy]], une femme courageuse qui s'associe avec un charlatan pour transporter trois femmes souffrant de maladies mentales à travers les plaines hostiles de l'[[Ouest américain]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film, dont l'action se déroule au [[XIXe siècle]], assistons-nous à un voyage difficile à travers les plaines du [[Nebraska]], illustrant la thématique de la marginalisation des femmes dans l'Amérique des années [[1850]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage, basé sur le roman éponyme de [[Glendon Swarthout]], présente une performance notable d'[[Hilary Swank]] dans le rôle principal et bénéficie de la participation en tant qu'acteur et réalisateur de [[Tommy Lee Jones]] ? <!-- cm003 remplacée 2026-11-23 -->

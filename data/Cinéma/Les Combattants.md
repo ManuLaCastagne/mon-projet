@@ -20,16 +20,17 @@ indice_6 :
   - Comédie dramatique française
 culture_g_score: 40
 culture_g_justification: "Film apprécié et récompensé du cinéma français récent, mais encore peu présent dans les quiz généralistes."
+revue_claude: 2026-12-17
 ---
 ![Image de Les Combattants]()
 
 ###### Questions
 
-Quel film réalisé par [[Thomas Cailley]] en [[2014]] a remporté quatre [[César]] en [[2015]], dont celui du Meilleur Premier Film ?
+Quel film de [[Thomas Cailley]] remporte en 2015 les César du meilleur premier film, de la meilleure actrice et du meilleur espoir masculin ?
 
-Dans quel long-métrage ayant remporté le prix de la [[Quinzaine des réalisateurs]] au [[Festival de Cannes]] en [[2014]] peut-on voir les acteurs [[Adèle Haenel]] et [[Kévin Azaïs]] ?
+Dans quel film, qui remporte en 2014 les trois prix de la [[Quinzaine des réalisateurs]] à Cannes, [[Adèle Haenel]] donne-t-elle la réplique à [[Kévin Azaïs]] ?
 
-Quel film, explorant la dynamique entre un jeune homme et une femme militaire dans le cadre d'un stage de survie, est sorti en [[2014]] et a marqué les débuts de [[Thomas Cailley]] en tant que réalisateur ?
+Dans quel film de 2014 Arnaud rencontre-t-il Madeleine, qui veut intégrer l'armée et se montre obsédée par la fin des temps ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Un fait étonnant à propos de [[Les Combattants]] est qu'il a remporté trois [
 Le succès du film doit beaucoup à la performance des acteurs, notamment [[Adèle Haenel]], qui avait déjà acquis une renommée substantielle avant cette œuvre, ayant vu le jour à [[Paris]].
 
 Ce film est souvent mentionné lors des quiz de culture générale pour son impact sur le cinéma français et pour ces nombreux prix, rendant les distinctions de [[Thomas Cailley]] particulièrement mémorables.
+
+###### Archives questions
+
+Quel film réalisé par [[Thomas Cailley]] en [[2014]] a remporté quatre [[César]] en [[2015]], dont celui du Meilleur Premier Film ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel long-métrage ayant remporté le prix de la [[Quinzaine des réalisateurs]] au [[Festival de Cannes]] en [[2014]] peut-on voir les acteurs [[Adèle Haenel]] et [[Kévin Azaïs]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film, explorant la dynamique entre un jeune homme et une femme militaire dans le cadre d'un stage de survie, est sorti en [[2014]] et a marqué les débuts de [[Thomas Cailley]] en tant que réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
