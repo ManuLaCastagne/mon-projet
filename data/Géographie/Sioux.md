@@ -27,17 +27,18 @@ questions:
  - Peuple indien des grandes plaines d'Amérique du Nord, je compte environ 100 000 individus et me répartit en 43 groupes   santee, tetons, yankton.
 culture_g_score: 80
 culture_g_justification: "Peuple autochtone majeur de l’histoire nord-américaine, lié aux guerres, aux traités et aux Black Hills."
+revue_claude: 2026-12-17
 ---
 ![Image de Sioux](https://upload.wikimedia.org/wikipedia/commons/2/22/Sioux_Indians_MET_DP115231.jpg)
 
 ![[Carte_Sioux.png]]
 ###### Questions
 
-Quelle tribu amérindienne a érigé le célèbre monument des [[Black Hills]] en 1970, situé dans l'État du [[Dakota du Sud]] ?
+Quel peuple compte parmi ses grands chefs [[Sitting Bull]] et Gall ?
 
-Quel peuple amérindien, occupant les Grandes Plaines nord-américaines, est connu pour sa résistance lors de la [[Guerre de la Red Cloud]] de 1866 ?
+Aux côtés des Cheyennes et des Arapahos, quel peuple entre en guerre contre les États-Unis après le massacre de Sand Creek ?
 
-Comment appelle-t-on le groupe autochtone nord-américain qui a signé le traité de Fort Laramie en 1868 avec le gouvernement des États-Unis, reconnaissant leur droit sur les [[Black Hills]] ?
+Quel peuple se voit garantir par un traité signé le 6 novembre 1868 à Fort Laramie la possession des [[Black Hills]] ?
 
 ###### Description
 
@@ -48,3 +49,11 @@ Une partie de la nation Sioux, connue sous le nom des [[Lakotas]], réside dans 
 Un fait étonnant est que les Sioux ont signé le [[Traité de Fort Laramie]] en 1868, qui leur garantissait la propriété des [[Black Hills]], un territoire qu'ils considèrent sacré, bien que ces collines riches en or aient été plus tard prises par le gouvernement américain en violation du traité.
 
 Les [[Black Hills]] offrent un paysage unique où l'on trouve des sites emblématiques, tels que le [[Mont Rushmore]], bien que les Sioux continuent de revendiquer avec force leurs droits sur cette terre sacrée.
+
+###### Archives questions
+
+Quel peuple amérindien, occupant les Grandes Plaines nord-américaines, est connu pour sa résistance lors de la [[Guerre de la Red Cloud]] de 1866 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle tribu amérindienne a érigé le célèbre monument des [[Black Hills]] en 1970, situé dans l'État du [[Dakota du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment appelle-t-on le groupe autochtone nord-américain qui a signé le traité de Fort Laramie en 1868 avec le gouvernement des États-Unis, reconnaissant leur droit sur les [[Black Hills]] ? <!-- cm003 remplacée 2026-11-23 -->

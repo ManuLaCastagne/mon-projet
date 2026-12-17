@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Film majeur de Claude Sautet, primé à Venise et aux César, souvent cité pour le trio Auteuil, Béart, Dussollier."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-16
 ---
 
 ###### Questions

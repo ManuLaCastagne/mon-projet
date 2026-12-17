@@ -24,17 +24,18 @@ questions:
  - Ayant un débit moyen de 55 millions de mètres cubes d'eau par seconde, e prolonge les courants de Floride et des Antilles, longe la côte est. Courant chaud  de l'Atlantique Nord adoucissant le climat de l'Europe occidentale, je suis…
 culture_g_score: 80
 culture_g_justification: "Courant océanique classique des quiz, reliant climat européen, océanographie, circulation atmosphérique et histoire des sciences."
+revue_claude: 2026-12-17
 ---
 ![Image de Gulf Stream](https://upload.wikimedia.org/wikipedia/commons/b/bf/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg)
 
 ![[Carte_Gulf Stream.png]]
 ###### Questions
 
-Quel courant océanique chaud de l'[[océan Atlantique]] influence fortement le climat du [[Nord-Ouest de l'Europe]] et porte le nom d'un ruisseau au sens figuré en anglais ?
+Quel courant chaud peut se traduire en français par « courant du Golfe » ?
 
-Quel phénomène climatique a été étudié en détail pour la première fois par l'océanographe [[Benjamin Franklin]] dans les années 1770 et joue un rôle crucial dans la régulation des températures océaniques et atmosphériques ?
+Quel courant le navigateur [[Juan Ponce de León]] remarque-t-il dès 1513, lors de la découverte de la [[Floride]] ?
 
-Quel courant marin explique en partie pourquoi les côtes de l'[[Europe de l'Ouest]] bénéficient d'un climat plus doux que d'autres régions situées à la même latitude, comme la [[Nouvelle-Écosse]] au [[Canada]] ? <!-- score: 6 -->
+Quel courant marin se disperse dans l'Atlantique au large de la [[Nouvelle-Écosse]] et de [[Terre-Neuve]] ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Il est l'un des plus rapides au monde, avec des vitesses pouvant atteindre jusqu
 Un fait étonnant est que la masse d'eau déplacée par le [[Gulf Stream]] est environ 100 fois supérieure à celle de tous les fleuves du monde réunis, une donnée qui a été vérifiée lors des recherches océanographiques des années 1950. 
 
 Ce courant a été découvert et cartographié pour la première fois par [[Benjamin Franklin]] en 1786, lorsqu'il était en poste comme diplomate en [[Angleterre]].
+
+###### Archives questions
+
+Quel courant marin explique en partie pourquoi les côtes de l'[[Europe de l'Ouest]] bénéficient d'un climat plus doux que d'autres régions situées à la même latitude, comme la [[Nouvelle-Écosse]] au [[Canada]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel courant océanique chaud de l'[[océan Atlantique]] influence fortement le climat du [[Nord-Ouest de l'Europe]] et porte le nom d'un ruisseau au sens figuré en anglais ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel phénomène climatique a été étudié en détail pour la première fois par l'océanographe [[Benjamin Franklin]] dans les années 1770 et joue un rôle crucial dans la régulation des températures océaniques et atmosphériques ? <!-- cm003 remplacée 2026-11-23 -->

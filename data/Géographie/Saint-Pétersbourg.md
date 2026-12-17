@@ -24,6 +24,7 @@ indice_6 :
   - Palais d'Hiver
 culture_g_score: 100
 culture_g_justification: "Grande ville historique mondiale, liée à la Russie impériale, aux révolutions, à l’art et à de nombreux monuments."
+revue_claude: 2026-12-17
 ---
 ![[Carte_Saint-Pétersbourg.png]]
 

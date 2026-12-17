@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Chanson très connue de la bande originale de Dirty Dancing, souvent associée à la scène finale du film."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-16
 ---
 
 ###### Questions

@@ -27,17 +27,18 @@ questions:
  - Fleuve d'Asie occidentale, sur les rives duquel s'élevaient, en Mésopotamie, les villes de Sumer, Our ou encore Babylone, je suis…
 culture_g_score: 88
 culture_g_justification: "Fleuve fondateur de la Mésopotamie, l’Euphrate est très rentable pour les questions sur les civilisations antiques, la Bible et le Moyen-Orient."
+revue_claude: 2026-12-17
 ---
 ![Image de Euphrate](https://upload.wikimedia.org/wikipedia/commons/5/5d/William_Webb_-_Euphrates_-_Google_Art_Project.jpg)
 
 ![[Carte_Euphrate.png]]
 ###### Questions
 
-Quel fleuve mentionné dans la [[Bible]] se situe dans le [[Croissant fertile]] et est considéré comme l'une des sources de la civilisation ancienne ?
+Quel fleuve d'Asie de 2 780 km rejoint le Tigre pour former le [[Chatt-el-Arab]] ?
 
-Voici l'un des principaux cours d'eau qui traverse la [[Mésopotamie]], où se sont développées certaines des premières civilisations humaines. Quel est-il ?
+Quel fleuve voit son volume réduit par les lacs artificiels et le pompage pour l'irrigation, de 28 km³ à l'entrée en Syrie ?
 
-Quel fleuve, associé aux royaumes anciens de [[Babylonie]] et de [[Sumer]], passe par des pays tels que l'[[Irak]] et la [[Syrie]] aujourd'hui ?
+Quel fleuve traverse la [[Turquie]], la [[Syrie]] et l'[[Irak]], avec un débit moyen de 830 m³/s à l'entrée en Syrie ?
 
 ###### Description
 
@@ -48,3 +49,11 @@ Il prend sa source dans les montagnes de l'[[Anatolie]] orientale, en [[Turquie]
 Fait étonnant, le [[Euphrate]] abritait l'une des premières civilisations du monde, celle de [[Sumer]], et en 762, son cours fut crucial dans le choix du site de la fondation de [[Bagdad]], aujourd'hui la capitale irakienne.
 
 En 1990, la construction du gigantesque barrage Atatürk sur le [[Euphrate]] a fait de celui-ci la source d'un immense réservoir, le troisième plus grand en termes de volume en [[Turquie]].
+
+###### Archives questions
+
+Quel fleuve mentionné dans la [[Bible]] se situe dans le [[Croissant fertile]] et est considéré comme l'une des sources de la civilisation ancienne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel fleuve, associé aux royaumes anciens de [[Babylonie]] et de [[Sumer]], passe par des pays tels que l'[[Irak]] et la [[Syrie]] aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
+
+Voici l'un des principaux cours d'eau qui traverse la [[Mésopotamie]], où se sont développées certaines des premières civilisations humaines. Quel est-il ? <!-- cm003 remplacée 2026-11-23 -->

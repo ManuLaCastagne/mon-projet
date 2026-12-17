@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Film d'auteur marquant de Lars von Trier, primé à Cannes et entouré d'une polémique célèbre."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-17
 ---
 
 ###### Questions

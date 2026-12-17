@@ -25,7 +25,7 @@ questions:
  - Dans la série de films, quelle actrice interprète le rôle de Laurette Pic, la femme de Jacky?
 culture_g_score: 51
 culture_g_justification: "Actrice populaire du cinéma français et de Fantômas, mais désormais moins fréquemment interrogée que les grandes vedettes de sa génération."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-16
 ---
 
 
@@ -33,7 +33,7 @@ revue_claude: 2026-12-08
 
 ###### Questions
 
-Dans un film de 1957, qui a joué le rôle de [[Sophie]] aux côtés de [[David Niven]] dans « [[Bonjour tristesse]] » ? <!-- score: 5 -->
+Quelle actrice joue Elsa dans ''[[Bonjour tristesse (film)|Bonjour tristesse]]'' d'[[Otto Preminger]] en 1958 ?
 
 Quelle actrice joue aux côtés de [[Jean Marais]] et [[Louis de Funès]] dans la série des « [[Fantômas]] » d'[[André Hunebelle]] ?
 ###### Description
@@ -43,3 +43,5 @@ Quelle actrice joue aux côtés de [[Jean Marais]] et [[Louis de Funès]] dans l
 ###### Archives questions
 
 Qui incarne le rôle féminin iconique de la saga [[Fantômas]], passant de 1964 à 1967 notamment aux côtés de [[Jean Marais]] et [[Louis de Funès]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans un film de 1957, qui a joué le rôle de [[Sophie]] aux côtés de [[David Niven]] dans « [[Bonjour tristesse]] » ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

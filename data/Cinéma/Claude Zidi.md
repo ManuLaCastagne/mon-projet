@@ -22,6 +22,7 @@ indice_6 :
   - la saga Les Ripoux
 culture_g_score: 60
 culture_g_justification: "Réalisateur de nombreuses comédies populaires françaises, identifiable par Les Sous-doués, Coluche et Astérix."
+revue_claude: 2026-12-16
 ---
 ![Image de Claude Zidi](https://upload.wikimedia.org/wikipedia/commons/3/3e/Guide_Duchemin_1975.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Réalisateur de nombreuses comédies populaires franç
 
 Quel réalisateur français, ayant dirigé le film [[Astérix et Obélix contre César]], a commencé sa carrière en tant que directeur de la photographie avant de devenir célèbre pour ses comédies dans les années 1970 ? 
 
-Quel réalisateur a marqué le cinéma français avec le film [[Les Sous-doués]] sorti en 1980, un succès auprès du public qui lui a permis de continuer à produire des comédies populaires ? <!-- score: 4 -->
+Quel réalisateur signe en 1980 ''[[Les Sous-doués]]'', avec un [[Daniel Auteuil]] encore peu connu, qui attire près de 4 millions de spectateurs ?
 
 Quel cinéaste a réalisé plusieurs collaborations avec l'acteur [[Coluche]], notamment dans le film [[L'Aile ou la Cuisse]] en 1976, qui est devenu un classique de la comédie française ?
 
@@ -42,3 +43,7 @@ Il a commencé sa carrière en tant que directeur de la photographie avant de pa
 Un fait étonnant est que Claude Zidi a réalisé "[[La Totale !]]" en 1991, un film qui a inspiré l'énorme succès international "[[True Lies]]" de [[James Cameron]] sorti en 1994. 
 
 Il est également connu pour ses nombreuses collaborations fructueuses avec des acteurs célèbres comme [[Louis de Funès]] et [[Coluche]], notamment dans "[[L'Aile ou la Cuisse]]" en 1976 et "[[L'Inspecteur la Bavure]]" en 1980.
+
+###### Archives questions
+
+Quel réalisateur a marqué le cinéma français avec le film [[Les Sous-doués]] sorti en 1980, un succès auprès du public qui lui a permis de continuer à produire des comédies populaires ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

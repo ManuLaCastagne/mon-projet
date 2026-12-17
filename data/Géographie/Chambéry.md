@@ -26,17 +26,18 @@ questions:
  - Quelle ville abrite dans la Sainte chapelle du château des ducs de Savoie un carillon de 70...
 culture_g_score: 76
 culture_g_justification: "Ville historique de Savoie, régulièrement liée à la fontaine des Éléphants, au duché et au patrimoine alpin."
+revue_claude: 2026-12-17
 ---
 ![Image de Chambéry](https://upload.wikimedia.org/wikipedia/commons/9/98/Chamb%C3%A9ry_depuis_les_Monts.JPG)
 
 ![[Carte_Chambéry.png]]
 ###### Questions
 
-Dans quelle ville française se trouve la célèbre fontaine des [[Éléphants]], érigée en 1838 pour honorer [[Benoît de Boigne]] ?
+Dans quelle ville française se trouve la célèbre fontaine des [[Fontaine des Éléphants|Éléphants]], érigée en 1838 pour honorer [[Benoît de Boigne]] ?
 
 Quelle ville a été la capitale du duché de [[Savoie]] jusqu'en 1860, avant d'être annexée par la France ?
 
-Dans quelle ville française se trouve le château des [[Ducs de Savoie]], construit au [[XIIIe siècle]], où résidaient autrefois les ducs de [[Savoie]] ?
+Quelle ville [[Jean-Jacques Rousseau]] habite-t-il de 1731 à 1742 ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Cette ville, fondée au XIIIe siècle, est connue pour son architecture médiév
 Un fait surprenant est que [[Chambéry]] héberge [[Les Charmettes]], la maison où [[Jean-Jacques Rousseau]] a passé plusieurs années de sa vie et où il a développé une partie de sa pensée philosophique ; elle est désormais un musée dédié à l'écrivain. 
 
 En 1878, la ville a été pionnière en matière de transport en investissant dans un tramway urbain, l'un des premiers de France, reliant les quartiers entre eux et facilitant ainsi le développement économique et social de [[Chambéry]].
+
+###### Archives questions
+
+Dans quelle ville française se trouve le château des [[Ducs de Savoie]], construit au [[XIIIe siècle]], où résidaient autrefois les ducs de [[Savoie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville française se trouve la célèbre fontaine des [[Éléphants]], érigée en 1838 pour honorer [[Benoît de Boigne]] ? <!-- cm003 remplacée 2026-11-23 -->

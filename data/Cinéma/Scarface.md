@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Film de gangsters culte, cité pour Al Pacino, Brian De Palma et Tony Montana."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-16
 ---
 
 ###### Questions

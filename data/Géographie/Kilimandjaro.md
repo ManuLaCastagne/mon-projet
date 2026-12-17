@@ -26,17 +26,18 @@ questions:
  - Massif dont on peut faire l'ascension par plusieurs itinéraires dont ceux appelés "Shira route" ou "Marangu route", je suis situé dans un parc national classé par l'Unesco.  Composé de 3 principaux cônes volcaniques, mon sommet est recouvert de neiges éternelles...
 culture_g_score: 77
 culture_g_justification: "Sommet emblématique de l’Afrique, le Kilimandjaro revient régulièrement dans les questions de géographie, d’exploration et de records naturels."
+revue_claude: 2026-12-17
 ---
 ![Image de Kilimandjaro](https://upload.wikimedia.org/wikipedia/commons/9/91/Mount_Kilimanjaro.jpg)
 
 ![[Carte_Kilimandjaro.png]]
 ###### Questions
 
-Quelle montagne emblématique d'[[Afrique]] culmine à 5 895 mètres et est située en [[Tanzanie]] ?
+Quelle montagne, qui domine la savane de 4 800 à 5 200 m, est la montagne isolée la plus haute du monde ?
 
 Quel lieu naturel a été escaladé pour la première fois le 6 octobre 1889 par Hans Meyer et Ludwig Purtscheller ?
 
-Quel sommet africain, recouvert d'une calotte glaciaire qui a diminué de 85 % depuis 1912, est une destination populaire pour les randonneurs et les alpinistes ?
+Quel sommet africain voit sa calotte glaciaire passer de 12,1 km² en 1912 à 3,3 km² en 1996 ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Formation volcanique composée de trois sommets distincts, le célèbre sommet [
 Fait étonnant, chaque année les neiges éternelles du Kilimandjaro perdent un peu de leur étendue, et il est estimé qu'elles auront complètement disparu d'ici 2050 si le réchauffement climatique se poursuit à la même vitesse.
 
 En 1889, le premier Européen à atteindre son sommet fut [[Hans Meyer]], accompagné de [[Ludwig Purtscheller]], marquant un jalon dans l'histoire de l'alpinisme.
+
+###### Archives questions
+
+Quelle montagne emblématique d'[[Afrique]] culmine à 5 895 mètres et est située en [[Tanzanie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel sommet africain, recouvert d'une calotte glaciaire qui a diminué de 85 % depuis 1912, est une destination populaire pour les randonneurs et les alpinistes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,17 +27,17 @@ questions:
 culture_g_score: 83
 culture_g_justification: "Région très transversale, utile pour la géographie Europe-Asie, les peuples, les conflits, les montagnes et la géopolitique postsoviétique."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-17
 ---
 ![[Carte_Caucase.png]]
 
 ###### Questions
 
-Quelle chaîne de montagnes est traditionnellement considérée, depuis le XVIIIe siècle, comme une partie de la limite entre l'[[Europe]] et l'[[Asie]] ?
+Quelle chaîne de montagnes, longue de 1 200 km, s'étend du détroit de Kertch à la péninsule d'Abşeron ?
 
-Quelle chaîne de montagnes a été le théâtre des tensions géopolitiques pendant et après la dissolution de l'[[Union soviétique]] en 1991 ?
+Quelle chaîne la géographie européenne considère-t-elle traditionnellement comme séparant l'[[Europe]] de l'[[Asie]] ?
 
-Quel lieu abrite le [[Mont Elbrouz]], considéré comme le plus haut sommet d'[[Europe]], culminant à 5642 mètres ?
+Quelle chaîne de montagnes a pour point culminant l'[[Elbrouz]], à 5 643 m ?
 
 ###### Description
 
@@ -52,6 +52,12 @@ Enfin, le [[Caucase]] a été le théâtre de nombreuses batailles historiques, 
 ###### Archives questions
 
 Quelle région montagneuse est considérée comme la frontière naturelle entre l'[[Europe]] et l'[[Asie]] depuis l'année 1730 ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel lieu abrite le [[Mont Elbrouz]], considéré comme le plus haut sommet d'[[Europe]], culminant à 5642 mètres ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chaîne de montagnes est traditionnellement considérée, depuis le XVIIIe siècle, comme une partie de la limite entre l'[[Europe]] et l'[[Asie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chaîne de montagnes a été le théâtre des tensions géopolitiques pendant et après la dissolution de l'[[Union soviétique]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

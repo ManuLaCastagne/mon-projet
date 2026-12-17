@@ -20,7 +20,7 @@ indice_6 :
   - Gotham City
 culture_g_score: 40
 culture_g_justification: "Film Batman célèbre surtout pour sa mauvaise réputation, avec une valeur de quiz limitée malgré ses acteurs et personnages."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-16
 ---
 ![Image de Batman et Robin](https://upload.wikimedia.org/wikipedia/commons/0/02/Batmanrobin-title.png)
 
@@ -28,11 +28,11 @@ revue_claude: 2026-11-23
 
 En 1997, dans quel film [[Arnold Schwarzenegger]] interprète-t-il le méchant Mr. Freeze ?
 
-En 1997, dans quel film [[Jack Nicholson]] interprète-t-il le Joker ?
+Dans quel film de 1997 [[Uma Thurman]] joue-t-elle Poison Ivy ?
 
 Quel film de [[Joel Schumacher]] (1997), avec [[George Clooney]], oppose le duo masqué de [[Gotham City]] à [[Mr. Freeze]] et [[Poison Ivy]] ?
 
-Quel titre de film est souvent évoqué pour ses performances de [[George Clooney]] et [[Chris O'Donnell]] dans leurs rôles respectifs de justiciers masqués sortis en [[1997]] ?
+Dans quel film de 1997 Victor Fries, ancien scientifique, fait-il régner la terreur par le froid sur [[Gotham City]] ?
 
 ###### Description
 
@@ -47,3 +47,7 @@ Malgré ces critiques, le film a été un succès commercial modeste, rapportant
 ###### Archives questions
 
 Quel duo de super-héros emblématique apparaît dans un film qui a introduit des personnages comme [[Mr. Freeze]] et [[Poison Ivy]] dans l'univers cinématographique en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel titre de film est souvent évoqué pour ses performances de [[George Clooney]] et [[Chris O'Donnell]] dans leurs rôles respectifs de justiciers masqués sortis en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1997, dans quel film [[Jack Nicholson]] interprète-t-il le Joker ? <!-- cm003 remplacée 2026-11-23 -->

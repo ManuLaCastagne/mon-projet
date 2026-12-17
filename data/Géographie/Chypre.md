@@ -26,6 +26,7 @@ questions:
  - Avec Malte, quel Etat insulaire de la Méditerranée orientale a changé sa devise officielle et a adopté l'euro en 2008 ?
 culture_g_score: 80
 culture_g_justification: "Pays méditerranéen très rentable à connaître grâce à sa division politique, Nicosie, l’Union européenne, Aphrodite et ses enjeux énergétiques."
+revue_claude: 2026-12-17
 ---
 ![Image de Chypre](https://upload.wikimedia.org/wikipedia/commons/7/7f/Coast_with_Dome_Hotel%2C_Kyrenia%2C_Northern_Cyprus_03.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Pays méditerranéen très rentable à connaître grâ
 
 Quelle île méditerranéenne est reconnue pour être divisée politiquement depuis 1974 et accueille la « [[Ligne verte]] », surveillée par les [[Nations Unies]] ? 
 
-Quelle nation insulaire, membre de l'[[Union européenne]] depuis 2004, prétend être le lieu de naissance de la déesse [[Aphrodite]], selon la [[mythologie grecque]] ? 
+Quel pays insulaire doit son nom grec « Kupros » au cuivre ?
 
-Quel pays, dont la capitale est [[Nicosie]], a découvert d'importants gisements de gaz naturel dans ses eaux territoriales en 2011 ?
+Quel pays insulaire a pour langues officielles le grec et le turc ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Sa capitale est [[Nicosie]], qui est aujourd'hui la seule capitale au monde à �
 Un fait étonnant concernant Chypre est qu'elle est le pays qui consomme le plus de halloumi par habitant, un fromage chypriote traditionnel qui a gagné en popularité internationale. 
 
 L'île est également réputée pour sa richesse en sites archéologiques, notamment le site antique de [[Kourion]], qui date du XIIe siècle av. J.-C. et offre une vue spectaculaire sur la mer Méditerranée.
+
+###### Archives questions
+
+Quelle nation insulaire, membre de l'[[Union européenne]] depuis 2004, prétend être le lieu de naissance de la déesse [[Aphrodite]], selon la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays, dont la capitale est [[Nicosie]], a découvert d'importants gisements de gaz naturel dans ses eaux territoriales en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
