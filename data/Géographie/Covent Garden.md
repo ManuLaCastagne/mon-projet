@@ -23,16 +23,17 @@ indice_6 :
   - Neal's Yard
 culture_g_score: 76
 culture_g_justification: "Quartier londonien très identifiable grâce à son marché, son opéra, son architecture et ses artistes de rue."
+revue_claude: 2026-12-17
 ---
 ![[Carte_Covent Garden.png]]
 
 ###### Questions
 
-Quel quartier de [[Londres]] a accueilli l'inauguration du fruit et légume le plus célèbre de la capitale britannique en 1670 avant de devenir un centre culturel animé ? <!-- score: 4 -->
+Quel domaine londonien, saisi par Henri VIII, est donné au comte de Bedford en 1552 ?
 
-Quelle place emblématique de [[Londres]], réaménagée par [[Inigo Jones]] au XVIIe siècle, est aujourd'hui un lieu incontournable pour le théâtre et le shopping ?
+Quel quartier le 4e comte de Bedford fait-il aménager par l'architecte Inigo Jones en une place sur le modèle de la Renaissance italienne ?
 
-Quel site londonien, connu pour son marché et ses artistes de rue, abrite également l'opéra royal depuis 1732 ?
+Quel quartier sert de décor à l'ouverture de ''Pygmalion'', où le professeur Higgins rencontre Eliza Doolittle vendant des fleurs ?
 
 ###### Description
 
@@ -41,3 +42,11 @@ Quel site londonien, connu pour son marché et ses artistes de rue, abrite égal
 Un fait étonnant est que c'est dans l'opéra de [[Covent Garden]], ouvert en 1732, que se trouve le premier système de fauteuils avec numérotation permettant de réserver sa place, une innovation pour l'époque. 
 
 De plus, [[Covent Garden]] a vu grandir le célèbre philologue [[Henry Sweet]], né à [[Londres]] en 1845, dont les travaux sur la phonétique ont inspiré le personnage du professeur [[Higgins]] dans "My Fair Lady".
+
+###### Archives questions
+
+Quelle place emblématique de [[Londres]], réaménagée par [[Inigo Jones]] au XVIIe siècle, est aujourd'hui un lieu incontournable pour le théâtre et le shopping ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel site londonien, connu pour son marché et ses artistes de rue, abrite également l'opéra royal depuis 1732 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel quartier de [[Londres]] a accueilli l'inauguration du fruit et légume le plus célèbre de la capitale britannique en 1670 avant de devenir un centre culturel animé ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -26,6 +26,7 @@ questions:
  - Site naturel américain abritant Zabriskie Point, célèbre grâce à un film d'Antonioni. Un des endroits les plus chauds du monde avec un record à 57 degrés.
 culture_g_score: 80
 culture_g_justification: "Lieu emblématique associé aux records de chaleur, au point le plus bas d’Amérique du Nord et à plusieurs curiosités naturelles."
+revue_claude: 2026-12-17
 ---
 ![Image de Vallée de la Mort](https://upload.wikimedia.org/wikipedia/commons/2/2e/Death_Valley_exit_SR190_view_Panamint_Butt_flash_flood_2013.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Lieu emblématique associé aux records de chaleur, au
 
 Quel est le lieu où la température la plus élevée jamais enregistrée sur Terre, soit 56,7 °C, a été relevée en 1913 ?
 
-Quelle région abrite le bassin de [[Badwater]], le point le plus bas d'Amérique du Nord, situé à 86 mètres en dessous du niveau de la mer ?
+Quel site américain reçoit son nom et une protection fédérale le 11 février 1933, sous le président Herbert Hoover ?
 
-Où se trouve le [[Racetrack Playa]], célèbre pour ses pierres qui se déplacent mystérieusement, un phénomène enfin élucidé en 2014 ?
+Dans quel site l'ancien lit de lac asséché de [[Racetrack Playa]] voit-il des blocs de plus de 300 kg se déplacer en laissant une trace ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Entourée des montagnes de [[Panamint Range]] et de [[Black Mountains]], la vall
 Un fait étonnant peu connu est que la [[Vallée de la Mort]] abrite le point le plus bas d’Amérique du Nord à [[Badwater Basin]], à 86 mètres sous le niveau de la mer.
 
 La flore et la faune de cet environnement extrême incluent la présence inattendue de certaines espèces endémiques, comme le poisson devil's hole pupfish, qui a survécu à cet habitat inhospitalier pendant des milliers d'années.
+
+###### Archives questions
+
+Où se trouve le [[Racetrack Playa]], célèbre pour ses pierres qui se déplacent mystérieusement, un phénomène enfin élucidé en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle région abrite le bassin de [[Badwater]], le point le plus bas d'Amérique du Nord, situé à 86 mètres en dessous du niveau de la mer ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,7 +27,7 @@ culture_g_score: 80
 culture_g_justification: "L’Uruguay est un pays sud-américain régulièrement interrogé pour le football, sa capitale, son histoire politique et sa géographie régionale."
 questions_tv_archivees:
   - Quel état d'Amérique du Sud est bordé par l'Atlantique au nord de Punta de l'Este qui marque la limite avec le Rio de la Plata ?
-revue_claude: 2026-11-24
+revue_claude: 2026-12-17
 ---
 ![Image de Uruguay](https://upload.wikimedia.org/wikipedia/commons/f/fe/Flag_of_Uruguay.svg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/3/3f/Venado-Campo-UY-Ozotoceros_bezoarticus.jpg -->
@@ -35,13 +35,13 @@ revue_claude: 2026-11-24
 ![[Carte_Uruguay.png]]
 ###### Questions
 
-Quel est le premier pays au monde à avoir organisé la [[Coupe du Monde de la FIFA]] en 1930 ?
+Quel pays organise et remporte la première Coupe du monde de football, en 1930 ?
 
 Quel pays est devenu en 2013, sous la présidence de [[José Mujica]], le premier au monde à légaliser la production et la vente de cannabis ?
 
-Quel pays possède le plus petit territoire bordant le [[Rio de la Plata]] ?
+Quel pays voit la Céleste participer à 16 des 17 premiers championnats d'Amérique du Sud disputés entre 1916 et 1942 ?
 
-Quel pays d'Amérique du Sud, dont la capitale est [[Montevideo]], voit la station balnéaire de [[Punta del Este]] marquer la limite entre le [[Río de la Plata]] et l'océan Atlantique ?
+Quel pays a vu sa sélection nationale remporter le tournoi de football des [[Jeux Olympiques|Jeux olympiques]] en 1924 et 1928 ?
 
 ###### Description
 
@@ -56,3 +56,9 @@ Avec une population d'environ 3,5 millions d'habitants, l'Uruguay est connu pour
 ###### Archives questions
 
 Quel pays d'[[Amérique du Sud]] a été le premier à autoriser le mariage homosexuel sous le gouvernement de [[José Mujica]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays d'Amérique du Sud, dont la capitale est [[Montevideo]], voit la station balnéaire de [[Punta del Este]] marquer la limite entre le [[Río de la Plata]] et l'océan Atlantique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le premier pays au monde à avoir organisé la [[Coupe du Monde de la FIFA]] en 1930 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays possède le plus petit territoire bordant le [[Rio de la Plata]] ? <!-- cm003 remplacée 2026-11-23 -->
