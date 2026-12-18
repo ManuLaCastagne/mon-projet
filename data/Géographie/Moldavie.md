@@ -26,17 +26,18 @@ questions:
  - Quel pays, situé entre la Roumanie et l'Ukraine, possède un drapeau orné d'une figure représentant un aigle...
 culture_g_score: 67
 culture_g_justification: "Pays européen utile pour les questions sur l’espace post-soviétique, les frontières et la géopolitique régionale."
+revue_claude: 2026-12-18
 ---
 ![Image de Moldavie](https://upload.wikimedia.org/wikipedia/commons/8/8d/Mda_motorcycle.JPG)
 
 ![[Carte_Moldavie.png]]
 ###### Questions
 
-Quel pays est enclavé entre [[Roumanie]] et [[Ukraine]] en [[Europe de l'Est]] et a obtenu son indépendance en 1991 après la dissolution de l'[[Union soviétique]] ?
+Quel pays enclavé entre la [[Roumanie]] et l'[[Ukraine]] proclame son indépendance vis-à-vis de l'[[Union soviétique]] le 27 août 1991 ?
 
-Dans quel pays se trouve la région autonome de [[Gagaouzie]], qui a voté pour l'autonomie en 1994 ?
+Dans quel pays la [[Gagaouzie]] et la [[Transnistrie (État)|Transnistrie]] se déclarent-elles indépendantes en 1991 ?
 
-Quel pays a adopté le [[leu moldave]] comme sa monnaie officielle en 1993 ?
+Quel pays introduit en 1993 une nouvelle monnaie nationale, en pleine crise économique, deux ans après son indépendance vis-à-vis de l'URSS ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Sa capitale, [[Chișinău]], est connue pour ses parcs verdoyants tel que le cé
 C'est en 1991 que la Moldavie s'est officiellement déclarée indépendante de l'[[Union soviétique]], marquant un tournant significatif de son histoire. 
 
 Fait étonnant : la [[Moldavie]] est réputée pour abriter l'un des plus grands réseaux de caves à vin au monde, les caves de [[Cricova]], qui s'étendent sur plus de 120 kilomètres sous terre.
+
+###### Archives questions
+
+Quel pays est enclavé entre [[Roumanie]] et [[Ukraine]] en [[Europe de l'Est]] et a obtenu son indépendance en 1991 après la dissolution de l'[[Union soviétique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel pays se trouve la région autonome de [[Gagaouzie]], qui a voté pour l'autonomie en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays a adopté le [[leu moldave]] comme sa monnaie officielle en 1993 ? <!-- cm003 remplacée 2026-11-23 -->

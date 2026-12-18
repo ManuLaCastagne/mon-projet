@@ -6,24 +6,26 @@ tags:
   - XXe
 date:
   - 1986/08/25
-debut: 1986
+debut: 1939
+debut_archive_cm030: 1986
 fin: 
 indice_1 : 
-  - Graceland
-indice_2 : 
   - Elvis Presley
-indice_3 : 
+indice_2 : 
   - Memphis
-indice_4 : 
+indice_3 : 
   - rock 'n' roll
-indice_5 : 
+indice_4 : 
   - King of Rock
-indice_6 : 
+indice_5 : 
   - Sun Studio
+indice_6 : 
+  - Graceland
 questions:
  - Dans quelle vaste propriété d'Elvis Presley, située...
 culture_g_score: 80
 culture_g_justification: "Résidence emblématique d’Elvis et titre d’un album célèbre de Paul Simon, Graceland permet des questions musicales, historiques et patrimoniales variées."
+revue_claude: 2026-12-18
 ---
 ![Image de Graceland](https://upload.wikimedia.org/wikipedia/commons/8/84/Graceland_front.jpg)
 

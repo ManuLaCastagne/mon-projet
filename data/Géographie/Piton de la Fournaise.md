@@ -23,6 +23,7 @@ indice_6:
   - paysage lunaire
 culture_g_score: 68
 culture_g_justification: "Volcan très actif et emblématique de La Réunion, régulièrement mobilisé en géographie et en sciences, avec des angles néanmoins limités."
+revue_claude: 2026-12-18
 ---
 
 
@@ -31,9 +32,9 @@ culture_g_justification: "Volcan très actif et emblématique de La Réunion, r�
 ![[Carte_Piton de la Fournaise.png]]
 ###### Questions
 
-Quel volcan actif de l'île de La Réunion, est surveillé par un observatoire depuis 79 ?
+Quel volcan de [[La Réunion]] est surveillé par un observatoire volcanologique créé en 1979 ?
 
-Quel volcan actif, situé sur l'île de [[La Réunion]], est considéré comme l'un des plus actifs au monde avec plus de 150 éruptions enregistrées depuis le début du 20ème siècle ?
+Quel volcan est un cône s'élevant au milieu de la caldeira de l'[[Enclos Fouqué]] ?
 ###### Description
 
 Le [[Piton de la Fournaise]], [[volcan]] situé sur l'île de [[La Réunion]], est l'un des volcans les plus actifs au monde, avec une moyenne d'une éruption tous les neuf mois. 
@@ -43,3 +44,9 @@ Il culmine à 2 632 mètres et fait partie des cinq volcans actifs de la ceintur
 Fait étonnant, l'une de ses plus spectaculaires éruptions s'est produite en avril 2007, lorsque la lave a parcouru une distance de plus de 7 km, changeant de manière significative le paysage environnant. 
 
 Depuis sa première éruption documentée en 1640, le Piton de la Fournaise a connu plus de 150 éruptions, ce qui en fait non seulement un point d'intérêt scientifique, mais aussi une attraction touristique fascinante.
+
+###### Archives questions
+
+Quel volcan actif, situé sur l'île de [[La Réunion]], est considéré comme l'un des plus actifs au monde avec plus de 150 éruptions enregistrées depuis le début du 20ème siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel volcan actif de l'île de La Réunion, est surveillé par un observatoire depuis 79 ? <!-- cm003 remplacée 2026-11-23 -->
