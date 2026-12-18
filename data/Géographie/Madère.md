@@ -23,7 +23,7 @@ indice_6:
   - montagnes et forêts verdoyantes
 culture_g_score: 64
 culture_g_justification: Archipel connu pour Cristiano Ronaldo, Funchal, le vin, les fleurs et les découvertes portugaises, avec une fréquence quiz bonne mais ciblée.
-revue_claude: 2026-12-06
+revue_claude: 2026-12-18
 ---
 ![Image de Madère](https://upload.wikimedia.org/wikipedia/commons/8/8e/Santa_Maria_de_Colombo_%28replica%29_in_the_port_of_Funchal._Madeira%2C_Portugal_in_November_2022.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/53/Muri%C3%B3n_%28Gymnothorax_unicolor%29%2C_Madeira%2C_Portugal%2C_2019-05-31%2C_DD_49.jpg -->
@@ -31,17 +31,17 @@ revue_claude: 2026-12-06
 ![[Carte_Madère.png]]
 ###### Questions
 
-Dans quel territoire autonome du [[Portugal]] a été établie la première ligne de téléphérique en 1999, reliant [[Funchal]] à [[Monte]] ?
+Dans quel archipel peut-on randonner le long des levadas, canaux d'irrigation creusés depuis le XVIe siècle ?
 
 De quel archipel est originaire [[Cristiano Ronaldo]] ?
 
-Quel archipel est situé à 100 km au nord des Canaries ?
+Quel archipel portugais est distant de 450 km des îles Canaries et de 647 km du continent africain ?
 
-Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ?
+Quelle île portugaise, qui a pour capitale [[Funchal]], a donné son nom à un vin ?
 
-Quel archipel de l'[[océan Atlantique]] est reconnu comme étant le lieu de naissance du célèbre [[Football]]eur [[Cristiano Ronaldo]] en 1985 ? <!-- score: 4 -->
+Dans quel archipel portugais le Festival des Fleurs a-t-il lieu chaque printemps ?
 
-Quel archipel, connu pour ses festivals de [[fleurs]] et son [[vin fortifié]], a été découvert par les navigateurs portugais en 1419 ?
+Quel archipel, inhabité lors de sa découverte par les Portugais en 1419, est abordé par Zarco, Teixeira et Perestrelo ?
 
 ###### Description
 
@@ -52,3 +52,15 @@ La capitale, [[Funchal]], est située sur la plus grande île de l'archipel, ég
 Un fait étonnant sur [[Madère]] est qu'elle est l'une des régions viticoles les plus anciennes au monde, avec le vin de [[Madère]] qui aurait obtenu son goût distinct grâce au long voyage par mer au XVIIe siècle. 
 
 Un record remarquable de l'archipel est la tour connue sous le nom de [[Cabo Girão]], qui est l'une des plus hautes falaises maritimes d'Europe, culminant à 589 mètres au-dessus du niveau de la mer.
+
+###### Archives questions
+
+Dans quel territoire autonome du [[Portugal]] a été établie la première ligne de téléphérique en 1999, reliant [[Funchal]] à [[Monte]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel archipel de l'[[océan Atlantique]] est reconnu comme étant le lieu de naissance du célèbre [[Football]]eur [[Cristiano Ronaldo]] en 1985 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel archipel, connu pour ses festivals de [[fleurs]] et son [[vin fortifié]], a été découvert par les navigateurs portugais en 1419 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel archipel est situé à 100 km au nord des Canaries ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ? <!-- cm003 remplacée 2026-11-23 -->
