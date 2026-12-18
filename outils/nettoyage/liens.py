@@ -29,6 +29,8 @@ CONTINENTS = {"Afrique", "Amérique", "Asie", "Europe", "Océanie", "Antarctique
 PERIODES = {"Préhistoire", "Antiquité", "Moyen Âge", "Moyen-Âge", "Haut Moyen Âge", "Bas Moyen Âge", "Renaissance",
             "Temps modernes", "Époque moderne", "Époque contemporaine", "Ancien Régime", "Belle Époque", "Années folles",
             "Antiquité tardive", "Âge du bronze", "Âge du fer", "Néolithique", "Paléolithique"}
+# Expressions figées : le nom de lieu qu'elles contiennent ne reçoit jamais de lien (relectures QA du 10/12/2026).
+EXPRESSIONS_FIGEES = re.compile(r"(?i)\b(?:opéra de Pékin|canard laqué de Pékin|communauté de Madrid|Victoria d['’]Amazonie)\b")
 EXCLUS = {"Grand Prix", "Seconde", "César", "quatre heures", "Révolution Française",
           # relecture QA n° 2 : fiche d'une œuvre ou d'un lieu dont le nom sert aussi à autre chose
           "Sixième sens", "Seul au monde", "Petit Prince", "Ancien combattant", "Queen Mary", "Ruban bleu", "Tout va",
@@ -170,6 +172,10 @@ def _poser(zone: str, rx: re.Pattern, voc: dict, cles: dict, soi: set[str], deja
         info = voc[forme]
         cible = info["cible"]
         if _norm(cible) in soi or _norm(cible) in deja:
+            continue
+        # expression figée où le lieu ne désigne pas le lieu : « opéra de Pékin » est un genre théâtral (QA du 10/12/2026,
+        # lien remis par le nettoyage du 14/12)
+        if any(e.start() <= m.start() and m.end() <= e.end() for e in EXPRESSIONS_FIGEES.finditer(masque)):
             continue
         # un lieu suivi d'un qualificatif désigne une autre entité : « Sahara occidental », « Pacifique Sud » (10/12/2026)
         if info.get("lieu") and re.match(r"\s+(?:occidental|oriental|septentrional|méridional|central|du Nord|du Sud|Nord|Sud)e?s?\b", masque[m.end():]):
