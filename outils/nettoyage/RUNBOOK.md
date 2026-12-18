@@ -308,7 +308,10 @@ ticket et le signale dans son résumé.
 Pour chaque demande, dans l'ordre du ticket :
 1. **Anti-doublon** : `find data -iname "<Nom>.md"`, alias (`aliases:` des frontmatters), variantes évidentes (article, accents,
    singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer, répondre « existe déjà sous
-   Thème/Nom » dans le ticket. **Si la fiche existe mais est vide** (en-tête seul, sans question ni description, ex.
+   Thème/Nom » dans le ticket. **Si elle existe sous un autre nom** (« Huit femmes » pour `8 femmes`, « Dien Bien Phu » pour
+   `Bataille de Diên Biên Phu`) : ajouter le nom demandé, tel quel, dans les `aliases:` de la fiche, sauf s'il désigne aussi
+   un autre concept (homonymie : question au PO). L'application reconnaît alors la demande comme satisfaite, et les liens
+   écrits sous ce nom mènent à la fiche (décision du PO du 18/12/2026). Passe dans la PR des créations. **Si la fiche existe mais est vide** (en-tête seul, sans question ni description, ex.
    `Cinéma/Oliver Stone.md`, décision du PO du 08/12/2026) : la **compléter sur place** (étape 3, même chemin, même nom),
    sans la déplacer, sans en créer une seconde, en gardant tout ce que son en-tête contient déjà ; compte rendu « complétée ».
 2. **Homonymie** : si le nom désigne plusieurs concepts et que la précision ou le thème ne tranchent pas, ne rien créer et

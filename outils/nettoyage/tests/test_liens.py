@@ -97,3 +97,13 @@ def test_lieu_qualifie_et_titre_homonyme(tmp_path):
     t, posees = li.lier_fiche("---\n---\n###### Description\nAu large de la Beauce occidentale ; Lion d'or pour « Atlantic City » ; un casino d'Atlantic City.\n", "X", v)
     assert "[[Beauce]] occidentale" not in t and "« Atlantic City »" in t and "d'[[Atlantic City]]" in t
     assert posees == ["Atlantic City"]
+
+
+def test_expressions_figees(tmp_path):
+    """QA du 10/12/2026 : « opéra de Pékin » est un genre théâtral, pas la ville."""
+    d, fac = coffre(tmp_path)
+    (d / "Géographie" / "Pékin.md").write_text("---\n---\n###### Questions\n\nQuelle capitale ?\n", encoding="utf-8")
+    fac["Géographie/Pékin"] = {"nom": "Pékin", "nature": "lieu", "statut": "rattachée"}
+    v = li.vocabulaire(str(d), fac)
+    t, posees = li.lier_fiche("---\n---\n###### Description\nDeux acteurs d'opéra de Pékin, puis un voyage à Pékin.\n", "X", v)
+    assert "opéra de Pékin" in t and "voyage à [[Pékin]]" in t and posees == ["Pékin"]
