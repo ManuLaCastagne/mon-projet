@@ -4,8 +4,6 @@ tags:
   - États-Unis
   - Iran
   - XXIe
-aliases:
-  - Argo (film)
 debut: 2012
 fin: 
 indice_1:
