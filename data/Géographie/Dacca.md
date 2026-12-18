@@ -24,6 +24,7 @@ indice_6 :
   - université fondée en 1921
 culture_g_score: 64
 culture_g_justification: "Capitale d’un pays très peuplé et souvent mobilisée pour le Bangladesh, mais moins fréquente que les grandes capitales asiatiques."
+revue_claude: 2026-12-18
 ---
 ![Image de Dacca](https://upload.wikimedia.org/wikipedia/commons/e/e2/Dhakarushhour_%2854%29.JPG)
 
@@ -32,10 +33,16 @@ culture_g_justification: "Capitale d’un pays très peuplé et souvent mobilis�
 
 Quelle est la capitale du [[Bangladesh]] depuis que ce pays a obtenu son indépendance en 1971 ?
 
-Dans quelle ville se trouve le monument national connu sous le nom de [[Jatiyo Smriti Soudho]], commémorant la guerre de libération du [[Bangladesh]] de 1971 ?
+Quelle mégapole, chef-lieu du [[Pakistan oriental]] en 1956, est située sur la rive gauche de la rivière [[Buriganga]] ?
 
-Dans quelle ville, fondée au [[17ème siècle]] par [[Mughal Subahdar Islam Khan]], trouve-t-on la célèbre université du [[Bangladesh]] inaugurée en 1921 ?
+Quelle ville, capitale des nawabs du [[Bengale]] de 1608 à 1704, porte alors le nom de Jahangir Nagar ?
 
 ###### Description
 
 [[Dacca]], également orthographiée [[Dhaka]], est la capitale du [[Bangladesh]] depuis 1971, année de l'indépendance du pays. Elle est située sur la rive nord du fleuve [[Buriganga]] et est la ville la plus peuplée du pays avec une population qui atteint environ 21 millions d'habitants. Historiquement, Dhaka est connue pour son rôle majeur dans l'industrie du [[mousseline]], un textile de luxe, durant l'époque moghole au XVIIe siècle. La ville abrite des sites historiques notables tels que le [[Lalbagh Fort]], une forteresse inachevée commencée en 1678 par le prince [[Muhammad Azam Shah]].
+
+###### Archives questions
+
+Dans quelle ville, fondée au [[17ème siècle]] par [[Mughal Subahdar Islam Khan]], trouve-t-on la célèbre université du [[Bangladesh]] inaugurée en 1921 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville se trouve le monument national connu sous le nom de [[Jatiyo Smriti Soudho]], commémorant la guerre de libération du [[Bangladesh]] de 1971 ? <!-- cm003 remplacée 2026-11-23 -->

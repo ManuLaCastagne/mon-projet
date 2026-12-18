@@ -23,17 +23,18 @@ questions:
   - Quel bras de mer sépare la Grande-Bretagne à l'est de l'île dont elle porte le nom à l'ouest?
 culture_g_score: 52
 culture_g_justification: "Mer utile pour situer les îles Britanniques et l'Irlande, mais moins fréquente que les grandes mers européennes."
+revue_claude: 2026-12-18
 ---
 ![Image de Mer d'Irlande](https://upload.wikimedia.org/wikipedia/commons/5/52/Photo_on_the_Irish_Sea_outside_Dublin.jpg)
 
 ![[Carte_Mer d'Irlande.png]]
 ###### Questions
 
-Quel plan d'eau sépare principalement [[l'Irlande]] de [[la Grande-Bretagne]]? <!-- score: 7 -->
+Dans quelle mer se trouve l'[[île de Man]], dépendance de la Couronne britannique ?
 
-Quel est le nom de la mer traversée par le [[tunnel de l’île de Man]] proposé en 2019? <!-- score: 4 -->
+Dans quelle mer se trouve l'île d'[[Anglesey]], la plus grande de cette mer, rattachée au pays de Galles ?
 
-Quelle mer est mentionnée dans le contexte des activités commerciales médiévales, notamment la construction du [[port de Chester]] au XIIe siècle?
+Quelle mer communique avec la [[mer Celtique]] par le [[canal Saint-Georges]], au sud ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Elle s'étend sur environ 210 kilomètres de long et 240 kilomètres de large à
 Un fait étonnant à propos de la [[Mer d'Irlande]] est son rôle dans l'émergence d'un phénomène naturel rare : en 2014, une éruption de plancton bioluminescent a illuminé ses eaux, créant une lueur fascinante.
 
 Elle abrite également l'[[Île de Man]], célèbre pour sa course de motos [[TT de l'île de Man]] et sa souveraineté unique, qui n’appartient ni au [[Royaume-Uni]] ni à [[Irlande]], bien qu’elle soit sous la monarchie britannique depuis 1765.
+
+###### Archives questions
+
+Quelle mer est mentionnée dans le contexte des activités commerciales médiévales, notamment la construction du [[port de Chester]] au XIIe siècle? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel plan d'eau sépare principalement [[l'Irlande]] de [[la Grande-Bretagne]]? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de la mer traversée par le [[tunnel de l’île de Man]] proposé en 2019? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

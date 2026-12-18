@@ -23,12 +23,13 @@ indice_6 :
   - Navruz
 culture_g_score: 64
 culture_g_justification: "Pays d’Asie centrale très utile pour la mer d’Aral, la Route de la soie, Samarcande, Tachkent et l’héritage soviétique."
+revue_claude: 2026-12-18
 ---
 ![[Carte_Ouzbékistan.png]]
 
 ###### Questions
 
-Dans quel pays d'[[Asie centrale]] se trouve la [[mer d’Aral]], qui a subi une dramatique réduction de surface depuis les années 1960‑90 à cause de l'irrigation intensive ?
+Quel pays d'Asie centrale est l'un des deux seuls pays doublement enclavés au monde ?
 
 Quel pays a [[Tachkent]] comme capitale et partage ses frontières avec le [[Kazakhstan]], le [[Kirghizistan]], le [[Tadjikistan]], l'[[Afghanistan]] et le [[Turkménistan]] ?
 
@@ -43,3 +44,7 @@ Avec environ 30 millions d'habitants, l'[[Ouzbékistan]] est le pays le plus peu
 Une caractéristique étonnante est que l'[[Ouzbékistan]] est l'un des deux seuls pays au monde, avec le [[Liechtenstein]], à être doublement enclavé, c'est-à-dire entouré uniquement de pays eux-mêmes sans accès direct à la mer.  
 
 Parmi ses villes historiques, [[Samarkand]] est reconnue pour être l'un des centres culturels et économiques antiques, célèbre pour son histoire remontant à plus de 2700 ans.
+
+###### Archives questions
+
+Dans quel pays d'[[Asie centrale]] se trouve la [[mer d’Aral]], qui a subi une dramatique réduction de surface depuis les années 1960‑90 à cause de l'irrigation intensive ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,15 +24,16 @@ questions:
  - Etat d'Afrique australe indépendant depuis le 4 octobre 1966, je m'étends sur 30 355 km2 et compte un peu plus de 2 millions d'habitants. Dirigé par le roi Letsie III depuis 96, je suis un ancien protectorat britannique connu alors sous le nom de Basutholand...
 culture_g_score: 60
 culture_g_justification: "Le Lesotho est un pays classique des quiz grâce à son enclavement, son altitude exceptionnelle et sa situation au sein de l’Afrique du Sud."
+revue_claude: 2026-12-18
 ---
 ![Image de Lesotho](https://upload.wikimedia.org/wikipedia/commons/6/62/Lesotho_adm_location_map.svg)
 
 ![[Carte_Lesotho.png]]
 ###### Questions
 
-Quel pays enclavé en [[Afrique du Sud]] est entièrement situé à une altitude de plus de 1000 mètres au-dessus du niveau de la mer, ce qui en fait le pays avec l'altitude minimale la plus élevée du monde ?
+Quel pays enclavé dans l'[[Afrique du Sud]] a tout son territoire situé à plus de 1 400 m d'altitude ?
 
-Quel pays est devenu indépendant du [[Royaume-Uni]] en 1966 et est l'un des rares minima multinationaux en [[Afrique]] dont la population est majoritairement de l'ethnie [[Basotho]] ?
+Quel pays, indépendant du Royaume-Uni le 4 octobre 1966, doit son nom au peuple des Sothos ?
 
 Quel pays d'[[Afrique]] du Sud a pour monnaie le [[loti]], qui est fixé à parité avec le [[rand]] sud-africain depuis son introduction en 1980 ?
 
@@ -45,3 +46,9 @@ La capitale, [[Maseru]], située dans le nord-ouest du pays, est un point d'entr
 Un fait étonnant est que [[Thabana Ntlenyana]], qui culmine à 3 482 mètres, est le plus haut sommet d'Afrique australe, offrant des paysages spectaculaires et accidentés. 
 
 Bien que l'indépendance du Lesotho ait été obtenue en 1966, il garde des liens étroits avec le [[Commonwealth]], et l'anglais reste l'une de ses langues officielles.
+
+###### Archives questions
+
+Quel pays est devenu indépendant du [[Royaume-Uni]] en 1966 et est l'un des rares minima multinationaux en [[Afrique]] dont la population est majoritairement de l'ethnie [[Basotho]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays enclavé en [[Afrique du Sud]] est entièrement situé à une altitude de plus de 1000 mètres au-dessus du niveau de la mer, ce qui en fait le pays avec l'altitude minimale la plus élevée du monde ? <!-- cm003 remplacée 2026-11-23 -->

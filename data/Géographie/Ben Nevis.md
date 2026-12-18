@@ -23,6 +23,7 @@ indice_6 :
   - Fort William
 culture_g_score: 60
 culture_g_justification: "Point culminant du Royaume-Uni, régulièrement interrogé dans les quiz de géographie britannique et de montagne."
+revue_claude: 2026-12-18
 ---
 ![[Carte_Ben Nevis.png]]
 
@@ -30,9 +31,9 @@ culture_g_justification: "Point culminant du Royaume-Uni, régulièrement interr
 
 Quelle montagne des [[Highlands]] d'[[Écosse]] est le point culminant du [[Royaume-Uni]] avec une altitude de 1 345 m ?  
 
-Quel sommet situé près de [[Fort William]], réputé pour l'escalade hivernale, fait partie des [[Grampian Mountains]] ?  
+Quel sommet proche de [[Fort William (Écosse)|Fort William]], gravi pour la première fois en 1771, fait partie des [[monts Grampians]] ?
 
-Quel lieu, dont le nom gaélique est [[Beinn Nibheis]], est connu pour son patrimoine humain avec des vestiges d'un observatoire météorologique ?
+Quel sommet écossais est coiffé des ruines d'un observatoire météorologique utilisé de 1883 à 1904 ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Il culmine à 1 345 mètres, attirant chaque année des milliers de randonneurs 
 Un fait notable est que [[Ben Nevis]] hébergeait un observatoire météorologique opérationnel entre 1883 et 1904, fournissant les premières données climatologiques de haute montagne en [[Écosse]].  
 
 Le sommet est parfois utilisé pour des événements sportifs extrêmes, comme des marathons, mettant au défi même les athlètes les plus chevronnés.
+
+###### Archives questions
+
+Quel sommet situé près de [[Fort William]], réputé pour l'escalade hivernale, fait partie des [[Grampian Mountains]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu, dont le nom gaélique est [[Beinn Nibheis]], est connu pour son patrimoine humain avec des vestiges d'un observatoire météorologique ? <!-- cm003 remplacée 2026-11-23 -->
