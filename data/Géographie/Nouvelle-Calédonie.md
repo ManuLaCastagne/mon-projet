@@ -24,6 +24,7 @@ questions:
  - Quelle collectivité française, située dans l'océan Pacifique...
 culture_g_score: 60
 culture_g_justification: "Territoire français important pour le Pacifique, le nickel, les Kanak et les récifs classés à l'UNESCO, avec une fréquence de quiz modérée."
+revue_claude: 2026-12-18
 ---
 
 ![Image de Nouvelle-Calédonie](https://upload.wikimedia.org/wikipedia/commons/e/ea/2_gourdes_MHNT_ETH_AC_NC_85_Nouvelle_Cal%C3%A9donie_Sav%C3%A8s.jpg)
@@ -35,7 +36,7 @@ Quel territoire français d'outre-mer, situé dans l'océan Pacifique, a été d
 
 Quelle collectivité spéciale de France, reconnue pour ses importantes réserves de nickel, possède la [[Province Sud]] où se trouve la capitale [[Nouméa]] ?
 
-Quel territoire d'outre-mer, découvert par [[James Cook]] en 1774, est connu pour son mélange unique de cultures kanak, mélamique et européenne ? <!-- score: 7 -->
+Quel territoire du Pacifique est découvert en 1774 par James Cook, lors de son deuxième voyage à bord du ''Resolution'' ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Le territoire est composé de l'île principale, [[Grande Terre]], ainsi que de 
 Fait étonnant, la Nouvelle-Calédonie abrite l'un des plus grands lagons du monde, couvrant une surface de 24 000 km², ce qui en fait un endroit prisé pour la plongée sous-marine. 
 
 La capitale de la Nouvelle-Calédonie est [[Nouméa]], qui a été fondée en 1854 et est souvent surnommée le "Paris du Pacifique" en raison de son ambiance cosmopolite et de ses infrastructures modernes.
+
+###### Archives questions
+
+Quel territoire d'outre-mer, découvert par [[James Cook]] en 1774, est connu pour son mélange unique de cultures kanak, mélamique et européenne ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
