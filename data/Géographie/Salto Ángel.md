@@ -28,14 +28,14 @@ questions:
  - Au Venezuela, quelles chutes d'eau, les plus hautes...
 culture_g_score: 57
 culture_g_justification: "Plus haute chute du monde, régulièrement utilisée comme record géographique et repère vénézuélien, malgré une transversalité limitée."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-18
 ---
 ![Image de Angel Falls](https://upload.wikimedia.org/wikipedia/commons/1/19/Salto_Angel_Dry_Season.jpg)
 
 ![[Carte_Angel Falls.png]]
 ###### Questions
 
-Quelle chute d'eau du [[Venezuela]], haute de 979 mètres, est la plus haute du monde ?
+Quelle chute d'eau du [[Venezuela]], appelée aussi Kerepakupai Vená, aurait une hauteur totale de 979 mètres ?
 
 Quelle chute d'eau porte le nom d'un aviateur américain dont l'avion s'est posé à son sommet en [[1937]] ?
 
@@ -58,3 +58,5 @@ En quelle année l'explorateur [[Jimmie Angel]] a-t-il survolé pour la premièr
 Quel est le [[nom de la chute d'eau]] située au [[Venezuela]], connue pour être la plus haute du monde avec une hauteur de 979 mètres ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel point d'intérêt majeur en [[Amérique du Sud]] est situé dans le [[Parc national de Canaima]] et est inscrit au [[Patrimoine mondial de l'UNESCO]] depuis 1994 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chute d'eau du [[Venezuela]], haute de 979 mètres, est la plus haute du monde ? <!-- cm003 remplacée 2026-11-23 -->
