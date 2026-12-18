@@ -23,16 +23,17 @@ indice_6 :
   - Nabeul
 culture_g_score: 44
 culture_g_justification: "Station touristique tunisienne connue, mais associée à un nombre limité de questions géographiques, historiques et balnéaires."
+revue_claude: 2026-12-18
 ---
 ![[Carte_Hammamet.png]]
 
 ###### Questions
 
-Dans quelle ville tunisienne le célèbre réalisateur italien [[Federico Fellini]] a-t-il tourné des scènes de son film [[La Strada]] en 1954 ? <!-- score: 4 -->
+Quelle station balnéaire tunisienne s'est développée près de l'antique Pupput, agglomération de l'époque romaine ?
 
-Quelle ville de [[Tunisie]] abrite le tombeau de l'ancien président [[Habib Bourguiba]], enterré en 2000 ?
+Quelle ville tunisienne a accueilli des hôtes prestigieux tels que [[Bettino Craxi]], [[Sophia Loren]] et [[Frédéric Mitterrand]] ?
 
-Quelle ville côtière de [[Tunisie]] est devenue un important lieu de retraite pour de nombreux Européens, notamment après la construction d'une célèbre résidence par l'architecte [[Frank Lloyd Wright]] en 1925 ?
+Dans quelle ville tunisienne la villa du milliardaire roumain George Sebastian abrite-t-elle chaque été un festival international ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Historiquement, elle est connue pour avoir été un refuge pour de nombreux arti
 Un fait peu connu est que [[Hammamet]] héberge une médina entourée par des murailles datant du 15ème siècle, ce qui en fait une destination incontournable pour les amateurs d'histoire. 
 
 La ville est également jumelée avec [[Monaco]] depuis 1960, marquant une alliance culturelle et touristique durable entre ces deux destinations prisées.
+
+###### Archives questions
+
+Quelle ville côtière de [[Tunisie]] est devenue un important lieu de retraite pour de nombreux Européens, notamment après la construction d'une célèbre résidence par l'architecte [[Frank Lloyd Wright]] en 1925 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville tunisienne le célèbre réalisateur italien [[Federico Fellini]] a-t-il tourné des scènes de son film [[La Strada]] en 1954 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville de [[Tunisie]] abrite le tombeau de l'ancien président [[Habib Bourguiba]], enterré en 2000 ? <!-- cm003 remplacée 2026-11-23 -->

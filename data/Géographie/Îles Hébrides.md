@@ -25,17 +25,18 @@ questions:
  - A l'ouest de l'Ecosse, quel archipel a pour îles principales Lewis et Skye?
 culture_g_score: 47
 culture_g_justification: "Archipel écossais doté de repères préhistoriques et cinématographiques, mais de fréquence modeste dans les quiz généralistes."
+revue_claude: 2026-12-18
 ---
 ![Image de Îles Hébrides](https://upload.wikimedia.org/wikipedia/commons/5/5a/South_over_the_Quiraing%2C_Isle_of_Skye_-_2.jpg)
 
 ![[Carte_Îles Hébrides.png]]
 ###### Questions
 
-Quel archipel, situé au large de la côte ouest de la [[Écosse]], est connu pour ses paysages sauvages et a inspiré des œuvres littéraires depuis au moins le [[XVIIe siècle]] ?
+Quel archipel écossais a été une grande source d'inspiration de la littérature et de la musique gaéliques ?
 
-Quel groupe d'îles écossaises a été mentionné pour sa biodiversité unique et abrite certaines des plus anciennes structures préhistoriques d'[[Europe]], datant d'environ [[3500 avant J.-C.]] ?
+Quel archipel écossais abrite le cercle de pierres de Calanais (Callanish), dans des îles peuplées dès le Mésolithique ?
 
-Quel ensemble insulaire en [[Atlantique]] a servi de décor naturel pour le tournage du film de science-fiction "[[2001 l'odyssée de l'espace]]" en 1968 ?
+Quel archipel écossais de plus de 150 îles, dont Skye et Mull, se divise en un groupe intérieur et un groupe extérieur ?
 
 ###### Description
 
@@ -46,3 +47,11 @@ Parmi ces îles, [[Lewis et Harris]] est la plus grande, avec une superficie imp
 Un fait étonnant : sur l'île de [[Eigg]], une des [[Hébrides intérieures]], la communauté insulaire a racheté l'île en 1997, devenant l'une des premières îles au monde à fonctionner entièrement grâce à une combinaison d'énergie renouvelable (éolienne, solaire, et hydraulique). 
 
 En 1746, après la célèbre bataille de [[Culloden]], le prince [[Charles Édouard Stuart]], surnommé [[Bonnie Prince Charlie]], s'est caché sur [[South Uist]], l'une des îles des [[Hébrides]] pour tenter d'échapper aux forces britanniques.
+
+###### Archives questions
+
+Quel archipel, situé au large de la côte ouest de la [[Écosse]], est connu pour ses paysages sauvages et a inspiré des œuvres littéraires depuis au moins le [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe d'îles écossaises a été mentionné pour sa biodiversité unique et abrite certaines des plus anciennes structures préhistoriques d'[[Europe]], datant d'environ [[3500 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ensemble insulaire en [[Atlantique]] a servi de décor naturel pour le tournage du film de science-fiction "[[2001 l'odyssée de l'espace]]" en 1968 ? <!-- cm003 remplacée 2026-11-23 -->
