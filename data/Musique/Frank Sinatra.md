@@ -24,6 +24,7 @@ questions:
  - The Hoboken Four,  je suis bientôt recruté dans l'orchestre de Harry James puis dans celui de Tommy Dorsey dont je deviendrai la vedette. Egalement acteur, notamment dans "Tant qu'il y aura des hommes", j'ai interprété, entre autres, les chansons "Fly me to the moon"...
 culture_g_score: 100
 culture_g_justification: "Icône internationale du chant et du cinéma, incontournable pour le jazz vocal, Hollywood, les standards et l'histoire musicale du XXe siècle."
+revue_claude: 2026-12-19
 ---
 ![Image de Frank Sinatra](https://upload.wikimedia.org/wikipedia/commons/c/c2/Frank_Sinatra_by_Gottlieb_c1947-_2.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Icône internationale du chant et du cinéma, incontou
 
 Quel célèbre chanteur a interprété la chanson emblématique "My Way" qui a été adaptée de la chanson française "[[Comme d'habitude]]" en 1969 ?
 
-Quel acteur et chanteur célèbre a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour le film "[[From Here to Eternity]]" en 1954 ?
+Quel chanteur a reçu l'Oscar du meilleur second rôle pour ''[[Tant qu'il y aura des hommes]]'' (''From Here to Eternity'') ?
 
-Quel iconique crooner a sorti l'album "[[Songs for Swingin' Lovers!]]" en 1956, qui inclut le célèbre morceau "[[I've Got You Under My Skin]]" ?
+Quel crooner surnommé « [[The Voice]] » enregistra en janvier 1956 ''I've Got You Under My Skin'' ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Sa carrière décolle véritablement en 1943 lorsqu'il signe avec [[Columbia Rec
 Un fait étonnant le concernant est qu'il a reçu l'[[Oscar]] du meilleur acteur dans un second rôle en 1954 pour son rôle dans le film "[[From Here to Eternity]]", ce qui renforça son statut d'acteur à [[Hollywood]]. 
 
 Enfin, [[Frank Sinatra]] a été l'artiste masculin le plus récompensé aux [[Grammy Awards]] de son vivant, puisqu'il en a remporté 11, dont celui du prestigieux Grammy Legend Award en 1994.
+
+###### Archives questions
+
+Quel acteur et chanteur célèbre a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour le film "[[From Here to Eternity]]" en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel iconique crooner a sorti l'album "[[Songs for Swingin' Lovers!]]" en 1956, qui inclut le célèbre morceau "[[I've Got You Under My Skin]]" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,7 +24,7 @@ questions:
  - Quelle chanson des The Beatles dont le titre est un nom inventé évoque la tristesse, la solitude ?
 culture_g_score: 97
 culture_g_justification: "Chanson incontournable des Beatles, très fréquente grâce à son histoire, son écriture, son arrangement classique et l’album Revolver."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-19
 ---
 ![Image de Eleanor Rigby](https://upload.wikimedia.org/wikipedia/commons/c/c3/Eleanor_Rigby_2018-1.jpg)
 
@@ -34,7 +34,7 @@ Quelle chanson des [[Beatles]], parue en 1966, dépeint une femme solitaire qui 
 
 Quel morceau, comprenant un arrangement de [[musique de chambre]], a été enregistré par [[Paul McCartney]] et un double quatuor à cordes pour l'album [[Revolver]] ?
 
-Quelle œuvre musicale, écrite principalement par [[Paul McCartney]], a été inspirée par une tombe dans le cimetière de [[St Peter's Church]] à [[Woolton]] ?
+Quelle chanson des [[Beatles]] porte le nom d'une femme dont une tombe fut découverte dans les années 1980 au cimetière de l'église Saint-Pierre de Woolton ?
 
 ###### Description
 
@@ -49,3 +49,5 @@ En 1984, un sac contenant des documents bancaires appartenant à une [[E. Rigby]
 ###### Archives questions
 
 Quelle chanson des [[Beatles]], sortie en 1966, raconte l'histoire d'une femme solitaire et d'un prêtre dévoué ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre musicale, écrite principalement par [[Paul McCartney]], a été inspirée par une tombe dans le cimetière de [[St Peter's Church]] à [[Woolton]] ? <!-- cm003 remplacée 2026-11-23 -->
