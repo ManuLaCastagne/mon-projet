@@ -24,16 +24,17 @@ questions:
  - En 1917, dans son ballet "Parade", quel compositeur français utilise des bouteilles accordées selon la hauteur d'eau contenue?
 culture_g_score: 72
 culture_g_justification: "Compositeur français singulier, utile pour l'avant-garde, les mouvements artistiques, le piano et des œuvres devenues célèbres pour leur caractère insolite."
+revue_claude: 2026-12-19
 ---
 ![Image de Erik Satie](https://upload.wikimedia.org/wikipedia/commons/7/77/Satie-erik-4ff9d0bde1749.jpg)
 
 ###### Questions
 
-Quel compositeur français a fondé en 1916 un mouvement artistico-musical appelé [[Les Six]] qui fut influent dans le début du XXe siècle ?
+Quel compositeur est, avec [[Jean Cocteau]], le père spirituel du [[Les Six|groupe des Six]] ?
 
 Quel musicien est connu pour sa pièce inhabituelle, composée en 1893, intitulée [[Vexations]], qui doit être répétée 840 fois de suite pour être interprétée comme il l'avait envisagé ?
 
-Quel compositeur a intégré des éléments avant-gardistes tels que le [[furniture music]] en 1917, préfigurant ainsi la naissance de la musique d'ambiance moderne ?
+Quel compositeur a imaginé la « [[musique d'ameublement]] », avec des pièces comme ''Tapisserie en fer forgé'' ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Il était connu pour son style musical minimaliste et non conventionnel, se dém
 Un fait peu connu sur [[Satie]] est qu'il a fondé sa propre église imaginaire appelée l'[[Église Métropolitaine d'Art de Jésus Conducteur]] en 1893, où il était le seul membre, un acte qui illustre parfaitement son esprit excentrique et ses idées avant-gardistes. 
 
 [[Erik Satie]] est décédé à [[Paris]] le 1er juillet 1925, laissant un héritage musical qui continue d'inspirer de nombreux compositeurs et musiciens à travers le monde.
+
+###### Archives questions
+
+Quel compositeur a intégré des éléments avant-gardistes tels que le [[furniture music]] en 1917, préfigurant ainsi la naissance de la musique d'ambiance moderne ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur français a fondé en 1916 un mouvement artistico-musical appelé [[Les Six]] qui fut influent dans le début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

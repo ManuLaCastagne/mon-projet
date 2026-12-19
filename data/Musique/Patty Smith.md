@@ -20,6 +20,7 @@ indice_6 :
   - CBGB
 culture_g_score: 72
 culture_g_justification: "Figure fondatrice du punk, à la fois musicienne, poète et écrivaine, permettant des questions sur plusieurs pans de la culture contemporaine."
+revue_claude: 2026-12-19
 ---
 ![Image de Patty Smith](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
 
@@ -29,7 +30,7 @@ Quel est le nom de l'artiste qui a fusionné le punk rock et la poésie avec son
 
 Qui est l'auteure du livre "[[Just Kids]]" qui raconte sa relation avec le photographe [[Robert Mapplethorpe]], publié en [[2010]] ?
 
-Quel musicien a été intronisé au [[Rock and Roll Hall of Fame]] en [[2007]] pour ses contributions marquantes à la musique rock et punk ?
+Quelle musicienne est entrée au [[Rock and Roll Hall of Fame]] en 2007 ?
 
 ###### Description
 
@@ -40,3 +41,7 @@ Bien qu'elle soit surtout connue pour son célèbre album "Horses" sorti en 1975
 Un fait étonnant est que [[Patti Smith]], en 2007, est entrée au [[Rock and Roll Hall of Fame]], atteignant ainsi une reconnaissance durable dans l'industrie musicale. 
 
 Elle a également été une fervente activiste, remportant le prestigieux [[Polar Music Prize]] en 2011 pour sa contribution exceptionnelle à la musique.
+
+###### Archives questions
+
+Quel musicien a été intronisé au [[Rock and Roll Hall of Fame]] en [[2007]] pour ses contributions marquantes à la musique rock et punk ? <!-- cm003 remplacée 2026-11-23 -->
