@@ -24,6 +24,7 @@ questions:
  - Quel est ce standard du rock, grâce notamment à la bande originale du film "Fight club" dans laquelle elle figurait en 1999, est interprété par les Pixies ?
 culture_g_score: 76
 culture_g_justification: "Titre culte des Pixies, renforcé par Fight Club, permettant des questions sur le rock alternatif, le cinéma et le groupe."
+revue_claude: 2026-12-19
 ---
 
 ![Image de Where is my mind](https://upload.wikimedia.org/wikipedia/commons/7/7e/Where_is_my_mind%3F.jpg)
@@ -32,9 +33,9 @@ culture_g_justification: "Titre culte des Pixies, renforcé par Fight Club, perm
 
 Quelle chanson des [[Pixies]], sortie en 1988 sur l'album [[Surfer Rosa]], a gagné en popularité après avoir été utilisée dans la scène finale du film [[Fight Club]] ? <!-- score: 3 -->
 
-Quel morceau emblématique de l'ère du rock alternatif, reconnu pour son riff de guitare distinctif, a été produit par [[Steve Albini]] et interprété par les [[Pixies]] ?
+Quel titre des [[Pixies]], produit par [[Steve Albini]], peut se traduire par « Où ai-je la tête ? » ?
 
-Quelle chanson des [[Pixies]] a été inspirée par une expérience sous-marine vécue par [[Black Francis]] à [[Puerto Rico]] ?
+Quelle chanson des [[Pixies]] [[Black Francis]] a-t-il écrite en s'inspirant de ses plongées sous-marines dans les Caraïbes ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Quelle chanson des [[Pixies]] a été inspirée par une expérience sous-marine 
 Le récit de la chanson est inspiré par une expérience de plongée sous-marine vécue par le chanteur [[Black Francis]] lors d'un voyage aux [[Caraïbes]], ajoutant une profondeur surréaliste à son texte. 
 
 En 2013, elle a franchi un cap numérique impressionnant en atteignant plus d'un million de téléchargements aux États-Unis, soulignant son statut culte malgré son succès commercial initial limité.
+
+###### Archives questions
+
+Quel morceau emblématique de l'ère du rock alternatif, reconnu pour son riff de guitare distinctif, a été produit par [[Steve Albini]] et interprété par les [[Pixies]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson des [[Pixies]] a été inspirée par une expérience sous-marine vécue par [[Black Francis]] à [[Puerto Rico]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,7 +24,7 @@ questions:
  - Mon ouverture dure 14mn de Richard Wagner.
 culture_g_score: 80
 culture_g_justification: "Opéra classique de Wagner, utile pour les liens entre mythologie germanique, romantisme, scandale parisien et histoire de la musique."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-19
 ---
 
 
@@ -35,7 +35,7 @@ revue_claude: 2026-12-06
 
 Quel opéra composé par [[Richard Wagner]] en 1845 est inspiré par les légendes des [[Minnesänger]] ? <!-- score: 5 -->
 
-Dans quelle œuvre musicale de [[Richard Wagner]] présentée pour la première fois au [[Royal Theatre]] de [[Dresde]] retrouve-t-on le personnage de [[Vénus]] liée au mythe de mon personnage principal ? <!-- score: 4 -->
+Dans quel opéra de [[Richard Wagner]], créé à [[Dresde]] le 19 octobre 1845, apparaît le personnage de [[Vénus (mythologie)|Vénus]] ?
 ###### Description
 
 L'opéra [[Tannhäuser]] a été composé par [[Richard Wagner]] et sa première représentation a eu lieu à la Königliches Hoftheater de [[Dresde]] en 1845.
@@ -45,3 +45,7 @@ L'intrigue se déroule dans le cadre médiéval du [[Wartburg]], un château en 
 Fait peu connu, [[Richard Wagner]] a introduit dans [[Tannhäuser]] l'utilisation du trait orchestral appelé le "leitmotiv", qui deviendra une de ses signatures, afin d'illustrer musicalement les personnages et les idées, une innovation qui influencera fortement la musique classique et de film par la suite.
 
 Une production mémorable a eu lieu en 1861 à l'[[Opéra de Paris]], connue pour l'intervention houleuse de l'empereur [[Napoléon III]], car il a imposé un ballet au deuxième acte contre la volonté de [[Wagner]], ce qui a provoqué un tollé parmi le public mondain de l'époque.
+
+###### Archives questions
+
+Dans quelle œuvre musicale de [[Richard Wagner]] présentée pour la première fois au [[Royal Theatre]] de [[Dresde]] retrouve-t-on le personnage de [[Vénus]] liée au mythe de mon personnage principal ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
