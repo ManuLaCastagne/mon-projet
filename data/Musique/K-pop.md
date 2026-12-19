@@ -24,6 +24,7 @@ questions:
  - Genre musical apparu dans les années 90, je suis notamment représenté par le groupe Seo Taiji et Boys. Entraînant la présence massive d'adolescents lors d'auditions...
 culture_g_score: 80
 culture_g_justification: "Phénomène culturel mondial permettant des questions sur la Corée du Sud, l’industrie musicale, BTS, les groupes et la mondialisation culturelle."
+revue_claude: 2026-12-19
 ---
 ![Image de K-pop](https://upload.wikimedia.org/wikipedia/commons/c/c1/K-pop_articles_barnstar.jpg)
 
@@ -33,7 +34,7 @@ Quel genre musical sud-coréen est devenu mondialement connu après le succès d
 
 Quel phénomène musical a pris de l'ampleur à partir de l'année 1992 avec la popularité du groupe [[Seo Taiji and Boys]] ?
 
-Quel genre musical intègre des éléments de [[pop]], [[rock]], [[hip-hop]] et [[R&B]] et a conquis le monde grâce à des groupes comme [[BLACKPINK]] et [[EXO]] depuis le début des années 2000 ?
+Quel genre musical sud-coréen compte parmi ses groupes de « troisième génération », apparus après 2012, [[Blackpink|BLACKPINK]] et [[Exo (groupe)|EXO]] ?
 
 ###### Description
 
@@ -44,3 +45,7 @@ Un fait étonnant est que le groupe [[BTS]] a été le premier groupe de K-pop �
 En 2012, la chanson [[Gangnam Style]] de [[PSY]] a brisé les records en devenant la première vidéo sur [[YouTube]] à atteindre un milliard de vues, révolutionnant la popularité de la K-pop en ligne. 
 
 Les groupes de l'agence [[SM Entertainment]], tels que [[EXO]] et [[Super Junior]], ont également joué un rôle crucial en élargissant l'influence de la K-pop en Europe et en Amérique du Sud dès les années 2010.
+
+###### Archives questions
+
+Quel genre musical intègre des éléments de [[pop]], [[rock]], [[hip-hop]] et [[R&B]] et a conquis le monde grâce à des groupes comme [[BLACKPINK]] et [[EXO]] depuis le début des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->
