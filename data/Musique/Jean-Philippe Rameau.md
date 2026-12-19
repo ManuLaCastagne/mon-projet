@@ -24,16 +24,17 @@ questions:
  - Quel compositeur met en musique une succession de tableaux exotiques dédiés à l'amour dans "Les Indes Galantes" ?
 culture_g_score: 80
 culture_g_justification: "Compositeur et théoricien majeur du baroque français, exploitable par ses opéras, ses écrits et la querelle des Bouffons."
+revue_claude: 2026-12-19
 ---
 ![Image de Jean-Philippe Rameau](https://upload.wikimedia.org/wikipedia/commons/9/98/Attribu%C3%A9_%C3%A0_Joseph_Aved%2C_Portrait_de_Jean-Philippe_Rameau_%28vers_1728%29_-_001.jpg)
 
 ###### Questions
 
-Du roi en 1740. Opposé à Rousseau lors de la querelle des Bouffons, je défends le style de l'opéra français hérité de [[Jean-Baptiste Lully]]. Compositeur des "Indes galantes"...
+Quel compositeur des ''[[Les Indes galantes|Indes galantes]]'' fut attaqué lors de la [[querelle des Bouffons]] ?
 
 Quel compositeur français a publié son traité d'harmonie, "[[Traité de l'harmonie réduite à ses principes naturels]]", en 1722 ?
 
-Quel célèbre musicien et compositeur a vu sa première [[opéra]] intitulée "[[Hippolyte et Aricie]]" montée à [[Paris]] en 1733 ?
+Quel compositeur a connu son premier succès sur la scène lyrique avec ''[[Hippolyte et Aricie]]'' en 1733 ?
 
 Quel théoricien de la musique est né à [[Dijon]] en 1683 et a profondément influencé la musique [[baroque]] avec ses compositions et ses écrits ?
 
@@ -46,3 +47,9 @@ Né à [[Dijon]], Rameau a publié en 1722 son traité révolutionnaire, "Trait�
 Fait étonnant : [[Rameau]] a écrit son premier opéra, "[[Hippolyte et Aricie]]", à l'âge avancé de 50 ans, prouvant qu'il est jamais trop tard pour innover et laisser une trace indélébile dans le monde de la musique.  
 
 Un de ses contemporains notables était [[Voltaire]], avec qui Rameau a collaboré sur plusieurs opéras, rencontrant à la fois des succès et des controverses grâce à leurs projets ambitieux et novateurs.
+
+###### Archives questions
+
+Quel célèbre musicien et compositeur a vu sa première [[opéra]] intitulée "[[Hippolyte et Aricie]]" montée à [[Paris]] en 1733 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Du roi en 1740. Opposé à Rousseau lors de la querelle des Bouffons, je défends le style de l'opéra français hérité de [[Jean-Baptiste Lully]]. Compositeur des "Indes galantes"... <!-- cm003 remplacée 2026-11-23 -->

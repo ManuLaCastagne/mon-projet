@@ -22,6 +22,7 @@ indice_6:
   - David Gilmour
 culture_g_score: 100
 culture_g_justification: "Groupe incontournable du rock, associé à des albums, chansons, membres et innovations abondamment interrogés dans les quiz."
+revue_claude: 2026-12-19
 ---
 ![Image de Pink Floyd](https://upload.wikimedia.org/wikipedia/commons/4/42/Montage_du_d%C3%B4me_Pink_Floyd_Dark_Side_of_the_Moon_360.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Groupe incontournable du rock, associé à des albums,
 
 Quel groupe britannique de rock progressif a sorti l'album conceptuel "[[The Dark Side of the Moon]]" en 1973, célèbre pour sa pochette représentant un prisme décomposant la lumière ? <!-- score: 5 -->
 
-Quel groupe a enregistré l'album [[The Wall]] en 1979, intégrant des éléments narratifs inspirés par l'enfance et la vie de [[Roger Waters]] ?
+Quel groupe a sorti en 1979 l'album ''[[The Wall]]'', qui a donné lieu à une adaptation cinématographique ?
 
-Quel groupe a collaboré avec la compagnie [[EMI]] pour publier le premier album quadriphonique au monde avec "[[Atom Heart Mother]]" en 1970 ?
+Quel groupe de rock britannique a tourné, sans aucun public, un concert filmé dans les ruines de [[Pompéi]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Avec des membres emblématiques tels que [[Roger Waters]], [[David Gilmour]], [[
 Un fait étonnant soulignant leur influence, l'album [[The Wall]], sorti en 1979, a inspiré la construction d'un mur à grande échelle lors de leurs concerts, symbolisant des thèmes de séparation et d'isolement, scénario qui a rarement été vu dans des représentations musicales à cette époque. 
 
 En 1994, l'album [[The Division Bell]] a confirmé l'impact durable de [[Pink Floyd]] en atteignant le sommet des charts dans plus de dix pays, prouvant que le groupe avait encore le pouvoir de captiver et d'innover, même après plusieurs décennies dans l'industrie musicale.
+
+###### Archives questions
+
+Quel groupe a enregistré l'album [[The Wall]] en 1979, intégrant des éléments narratifs inspirés par l'enfance et la vie de [[Roger Waters]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe a collaboré avec la compagnie [[EMI]] pour publier le premier album quadriphonique au monde avec "[[Atom Heart Mother]]" en 1970 ? <!-- cm003 remplacée 2026-11-23 -->

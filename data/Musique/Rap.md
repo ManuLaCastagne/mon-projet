@@ -24,12 +24,13 @@ questions:
  - Quel genre musical reprend les codes vestimentaires du hip-hop dont il est une composante ?
 culture_g_score: 100
 culture_g_justification: "Genre musical et mouvement culturel mondial, le rap permet des questions nombreuses sur ses origines, artistes, œuvres, société et évolution."
+revue_claude: 2026-12-19
 ---
 ![Image de Rap](https://upload.wikimedia.org/wikipedia/commons/9/93/Rap_in_Arabic.wav)
 
 ###### Questions
 
-En quelle année le groupe [[Run-D.M.C.]] a-t-il été le premier groupe de [[rap]] à être nommé aux [[Grammy Awards]] ?
+Quel genre musical, dont le chant scandé du MC évoque le [[griot]] africain, a pour ancêtre le plus proche le ''spoken word'' ?
 
 Quel genre musical a été largement influencé par le style et les performances de [[DJ Kool Herc]] durant les block parties dans le [[Bronx]] au début des années 1970 ?
 
@@ -44,3 +45,7 @@ Le rap, qui trouve ses origines à [[New York City]], est devenu un phénomène 
 Fait étonnant, le titre "Rapper's Delight" du groupe [[The Sugarhill Gang]], sorti en 1979, est souvent considéré comme le premier morceau de rap à avoir connu un succès commercial, mais il contient un sample non autorisé de "Good Times" de [[Chic]], ce qui a conduit à un règlement à l'amiable. 
 
 En 2020, le rappeur [[Eminem]] a établi un record impressionnant avec sa chanson "Godzilla", pour laquelle il a réussi à prononcer 229 mots en seulement 30 secondes, démontrant la virtuosité verbale du genre.
+
+###### Archives questions
+
+En quelle année le groupe [[Run-D.M.C.]] a-t-il été le premier groupe de [[rap]] à être nommé aux [[Grammy Awards]] ? <!-- cm003 remplacée 2026-11-23 -->

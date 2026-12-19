@@ -24,16 +24,17 @@ questions:
  - Sous quel pseudonyme connaît-on mieux la chanteuse Isabelle de Truchis de Varennes, interprète des tubes...
 culture_g_score: 76
 culture_g_justification: "Chanteuse et autrice française très connue, exploitable via ses albums, ses textes, les Victoires et The Voice."
+revue_claude: 2026-12-19
 ---
 ![Image de Zazie](https://upload.wikimedia.org/wikipedia/commons/d/d6/Zazie_%C3%A0_Lille_en_mai_2011.jpg)
 
 ###### Questions
 
-Quel membre du jury de l'émission [[The Voice]] France a sorti l'album "[[Made in Love]]" en 1998 ?
+Quelle coach de ''[[The Voice : La Plus Belle Voix|The Voice]]'' en 2015 avait sorti l'album ''[[Made in Love]]'' en 1998 ?
 
 Quelle chanteuse a écrit "[[Rue de la Paix]]" et remporté le prix de la 'Meilleure artiste féminine' aux [[Victoires de la Musique]] en 1998 ?
 
-Quel est le nom de scène d'[[Isabelle de Truchis de Varennes]], qui a également collaboré avec [[Johnny Hallyday]] sur son album "[[Ça ne finira jamais]]" en 2008 ?
+Quel est le nom de scène d'Isabelle de Truchis de Varennes, qui a écrit pour [[Johnny Hallyday]] et [[Florent Pagny]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Elle a commencé sa carrière en solo en 1992 avec l'album "Je, tu, ils", mais c
 Fait étonnant, Zazie détient le record de l'artiste la plus nommée aux [[Victoires de la Musique]], ayant été nommée 40 fois au total, un exploit rare dans l'industrie musicale française. 
 
 Elle a également fait partie, en tant que coach, de plusieurs saisons de l'émission de télévision "[[The Voice]]", contribuant à faire découvrir de nombreux talents au grand public.
+
+###### Archives questions
+
+Quel est le nom de scène d'[[Isabelle de Truchis de Varennes]], qui a également collaboré avec [[Johnny Hallyday]] sur son album "[[Ça ne finira jamais]]" en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre du jury de l'émission [[The Voice]] France a sorti l'album "[[Made in Love]]" en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

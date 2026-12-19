@@ -24,6 +24,7 @@ questions:
  - Qui a arrangé la Marseillaise en 1820 ?
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur du romantisme français, Berlioz est interrogé sur la Symphonie fantastique, l’orchestration, la littérature et la direction."
+revue_claude: 2026-12-19
 ---
 ![Image de Hector Berlioz](https://upload.wikimedia.org/wikipedia/commons/2/28/Berlioz_Petit_BNF_Gallica.png)
 
@@ -33,7 +34,7 @@ Quel compositeur français a écrit la [[Symphonie Fantastique|Symphonie fantast
 
 Quel musicien est reconnu pour avoir publié un grand traité d'[[instrumentation]] et d'[[orchestration]] modernes en 1844, influençant considérablement l'art de l'orchestration ?
 
-Quel compositeur a été le chef d'orchestre du premier concert de l'[[Exposition universelle de Paris]] en 1855, interprétant alors des œuvres à grande échelle dans la capitale française ? <!-- score: 4 -->
+Quel compositeur a vu son ''[[Te Deum (Berlioz)|Te Deum]]'' exécuté à l'inauguration de l'[[exposition universelle de Paris de 1855|Exposition universelle]], le 30 avril 1855 ?
 
 ###### Description
 
@@ -44,3 +45,7 @@ En 1827, alors qu’il découvre les œuvres de [[William Shakespeare]], il tomb
 Un fait étonnant sur [[Berlioz]] est qu'il composa "Grande Messe des morts" en 1837, nécessitant un orchestre colossal comprenant environ 400 musiciens et choristes.
 
 Enfin, son ouvrage "Traité d'instrumentation et d'orchestration" de 1844 est encore largement utilisé de nos jours, témoignant de son impact durable sur l'art musical.
+
+###### Archives questions
+
+Quel compositeur a été le chef d'orchestre du premier concert de l'[[Exposition universelle de Paris]] en 1855, interprétant alors des œuvres à grande échelle dans la capitale française ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

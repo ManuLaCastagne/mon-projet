@@ -26,17 +26,18 @@ questions:
  - Quelle île établie au milieu du Saint-Laurent, près de la ville de Québec, porte un nom évoquant le chef-lieu...
 culture_g_score: 20
 culture_g_justification: "Banlieue d'Ottawa peu connue du public francophone, dont les possibilités de questions sont essentiellement locales."
+revue_claude: 2026-12-19
 ---
 ![Image de Orléans (Canada)](https://upload.wikimedia.org/wikipedia/commons/c/c4/Orl%C3%A9ans_Express_coach_bus_being_towed_on_Nicholas_street.jpg)
 
 ![[Carte_Orléans (Canada).png]]
 ###### Questions
 
-Quelle ville canadienne célèbre pour ses nombreux parcs et espaces verts est située dans la région d'[[Ottawa]], province de l'[[Ontario]] ? <!-- score: 4 -->
+Quelle banlieue d'[[Ottawa]], sur la rive sud de la rivière des Outaouais, se trouve à une quinzaine de kilomètres à l'est du centre-ville ?
 
-Quel quartier, faisant partie de la ville d'[[Ottawa]] depuis 2001, était autrefois une communauté indépendante dans l'est de la province de l'[[Ontario]] ?
+Quelle municipalité, partagée entre les cantons de Cumberland et de Gloucester, fut intégrée à [[Ottawa]] en 2001 ?
 
-Dans quelle banlieue d'[[Ottawa]], située à l'est de la rivière [[Rideau]], trouve-t-on un développement rapide depuis les années 1980 ?
+Quelle communauté francophone de l'est d'[[Ottawa]] était connue à ses débuts par le nom de sa paroisse Saint-Joseph, fondée en 1860 ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Historiquement, Orléans a été annexée à [[Ottawa]] en 2001, ce qui a contri
 Un fait étonnant est qu'une mosaïque géante composée de pelouses peintes dans plusieurs parcs locaux a valu à Orléans de détenir le record de la plus grande mosaïque de pelouses peintes au monde en 2019. 
 
 Avec un mélange unique de cultures et une communauté active, Orléans reste un lieu populaire pour les familles, attirant ceux qui recherchent un environnement accueillant près du centre animé d'[[Ottawa]].
+
+###### Archives questions
+
+Quelle ville canadienne célèbre pour ses nombreux parcs et espaces verts est située dans la région d'[[Ottawa]], province de l'[[Ontario]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel quartier, faisant partie de la ville d'[[Ottawa]] depuis 2001, était autrefois une communauté indépendante dans l'est de la province de l'[[Ontario]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle banlieue d'[[Ottawa]], située à l'est de la rivière [[Rideau]], trouve-t-on un développement rapide depuis les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->
