@@ -24,6 +24,7 @@ questions:
  - Chanteur ayant débuté à 15 ans dans le groupe Les Chocolates aux côtés de mon frère Zvi, je rencontre un grand succès en me produisant avec la troupe du Grand Music-Hall. Remarqué dans un club de Téhéran par Carlos et Sylvie Vartan, produit par Jean Renard qui m'écrit "Laisse-moi t'aimer", je deviens une star grâce à ma voix...
 culture_g_score: 60
 culture_g_justification: "Chanteur très populaire en France dans les années 1970, régulièrement évoqué pour ses succès et sa mort précoce, mais avec une portée limitée."
+revue_claude: 2026-12-19
 ---
 
 ![Image de Mike Brant](https://upload.wikimedia.org/wikipedia/commons/9/9c/Famous_singer_Mike_Brant_performing_at_a_party_given_for_IDF_Disabled_Veterans_Organization_organized_by_Simcha_Holtzberg_at_the_Sheraton_Hotel_%28FL61609728%29_%28cropped%29.jpg)
@@ -33,7 +34,7 @@ culture_g_justification: "Chanteur très populaire en France dans les années 19
 
 Quel chanteur israélien des années 1970 a connu un immense succès en France avec sa chanson "Laisse-moi t'aimer" sortie en 1970 ? <!-- score: 7 -->
 
-Quel artiste, né [[Moshé Michaël Brand]], s'est produit pour la première fois à l'[[(Olympia)]] de [[Paris]] en 1971 ? 
+Quel chanteur, né à [[Nicosie]] en 1947, a grandi à [[Haïfa]], où sa famille s'est installée à son arrivée en Israël ?
 
 En 1975, quel chanteur iconique est décédé tragiquement à l'âge de 28 ans, laissant derrière lui un mystère entourant les circonstances de sa mort ? <!-- score: 4 -->
 
@@ -46,3 +47,7 @@ En 1970, sa carrière décolle en France avec le succès fulgurant de "Laisse-mo
 Fait étonnant, malgré une carrière relativement courte, [[Mike Brant]] a vendu plus d'un million de disques en France en seulement deux ans, illustrant ainsi son incroyable popularité. 
 
 Tragiquement, cette étoile montante de la chanson décède en 1975 à Paris, mais ses chansons continuent de toucher les cœurs du public à travers les générations.
+
+###### Archives questions
+
+Quel artiste, né [[Moshé Michaël Brand]], s'est produit pour la première fois à l'[[(Olympia)]] de [[Paris]] en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
