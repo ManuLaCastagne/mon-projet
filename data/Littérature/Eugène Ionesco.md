@@ -25,7 +25,7 @@ culture_g_score: 96
 culture_g_justification: "Dramaturge incontournable du théâtre de l’absurde, régulièrement associé à Rhinocéros, La Cantatrice chauve et l’Académie française."
 questions_tv_archivees:
   - Faisant apparaître pour la 1re fois mon alter ego, Béranger, dans "Tueur sans gages" en 1959, je suis associé au théâtre de l'absurde, notamment avec "Le Roi se meurt". Auteur né en Roumanie auquel on doit...
-revue_claude: 2026-11-26
+revue_claude: 2026-12-19
 ---
 ![Image de Eugène Ionesco](https://upload.wikimedia.org/wikipedia/commons/8/89/Eugene_Ionesco_01.jpg)
 
@@ -37,7 +37,7 @@ Quel dramaturge d'origine roumaine a vu « [[La Cantatrice chauve]] » créée l
 
 Quel écrivain a été élu à l'[[Académie française]] en 1970 au fauteuil de [[Jean Paulhan]], qui l'avait soutenu dans les années 1950 ?
 
-Faisant apparaître pour la 1re fois mon alter ego, Bérenger, dans "Tueur sans gages" en 1959, je suis associé au théâtre de l'absurde, notamment avec "Le Roi se meurt". Auteur né en Roumanie auquel on doit... <!-- source: tv -->
+Quel dramaturge né à Slatina, en Roumanie, a écrit ''La Leçon'' (1951) et ''Les Chaises'' (1952) ?
 
 ###### Description
 
@@ -56,3 +56,5 @@ Dans quelle pièce de [[théâtre]] écrite par [[Eugène Ionesco]] en 1959 les 
 Quel [[auteur]] d'origine [[roumaine]] a introduit l'[[absurde]] au [[théâtre]] par une œuvre intitulée [[La Cantatrice chauve]], créée en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Qui a été élu à l'[[Académie française]] en 1970 et est célèbre pour ses contributions au [[théâtre de l'absurde]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Faisant apparaître pour la 1re fois mon alter ego, Bérenger, dans "Tueur sans gages" en 1959, je suis associé au théâtre de l'absurde, notamment avec "Le Roi se meurt". Auteur né en Roumanie auquel on doit... <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

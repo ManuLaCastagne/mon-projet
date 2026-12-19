@@ -24,6 +24,7 @@ questions:
  - En 1954, quel écrivain, auteur de "L'Adieu aux Armes" et de "Pour qui sonne le glas" est récompensé par le prix Nobel?
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la littérature mondiale, liée au Nobel, à la guerre, au journalisme, aux voyages et à de nombreux classiques."
+revue_claude: 2026-12-19
 ---
 ![Image de Ernest Hemingway](https://upload.wikimedia.org/wikipedia/commons/9/9f/Ernest_Hemingway_in_Milan_1918_retouched_3.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Figure incontournable de la littérature mondiale, li�
 
 Quel écrivain célèbre a survécu à deux accidents d'avion successifs en 1954 en [[Afrique]] ?
 
-Quel auteur a été recruté par le [[gouvernement américain]] pendant la [[Seconde Guerre mondiale]] pour surveiller les activités du [[réseau d'espionnage]] nazi à [[Géographie/Cuba]] en 1942 ?
+Quel écrivain américain, installé à La Havane dans les années 1930 et 1940, a quitté Cuba en 1959 pour Ketchum, dans l'[[Idaho]] ?
 
-Quel écrivain mythique a remporté le [[Prix Nobel de littérature]] en 1954, la même année où il a survécu à deux accidents d'avion ?
+Quel auteur du ''Vieil Homme et la Mer'' a reçu le prix Pulitzer en 1953 ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ L'une de ses œuvres les plus célèbres, [[Le Vieil Homme et la Mer]], publiée
 Fait étonnant, [[Hemingway]] a survécu à deux écrasements d'avion consécutifs en deux jours seulement en janvier 1954, une mésaventure incroyable à laquelle peu de gens auraient résisté. 
 
 Décédé en 1961, [[Ernest Hemingway]] a laissé derrière lui un héritage littéraire qui continue d'inspirer écrivains et lecteurs à travers le monde.
+
+###### Archives questions
+
+Quel auteur a été recruté par le [[gouvernement américain]] pendant la [[Seconde Guerre mondiale]] pour surveiller les activités du [[réseau d'espionnage]] nazi à [[Géographie/Cuba]] en 1942 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain mythique a remporté le [[Prix Nobel de littérature]] en 1954, la même année où il a survécu à deux accidents d'avion ? <!-- cm003 remplacée 2026-11-23 -->
