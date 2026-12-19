@@ -26,17 +26,18 @@ questions:
  - Quel est ce massif culminant de la Bretagne ?
 culture_g_score: 32
 culture_g_justification: "Massif breton intéressant pour la géographie régionale et les paysages, mais rarement central dans les quiz généralistes."
+revue_claude: 2026-12-19
 ---
 ![Image de Monts d'Arrée](https://upload.wikimedia.org/wikipedia/commons/b/b9/View_along_Monts_d%27Arr%C3%A9e_1.jpg)
 
 ![[Carte_Monts d'Arrée.png]]
 ###### Questions
 
-Dans quel massif situé en [[Bretagne]] se trouve le point culminant de la région, connu sous le nom de Roc'h Ruz, atteignant une altitude de 385 mètres ?
+Quel massif du [[Finistère (département)|Finistère]] a pour point culminant le [[Roc'h Ruz]], à 385 m ?
 
-Quel site naturel a connu un incendie majeur en [[août 2022]], entraînant l'évacuation de plusieurs villages environnants ?
+Quels monts bretons ont vu plus de 1 700 hectares brûler du 18 au 20 juillet 2022 autour du mont Saint-Michel de Brasparts ?
 
-Dans quel lieu emblématique pourrait-on observer une flore et une faune spécifiques à un milieu qui ressemble plus à un paysage de [[Landes]], rare en France métropolitaine ?
+Dans quel massif breton se trouvent les marais de Saint-Michel, ou Yeun Elez, et la réserve du Venec ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Les [[Monts d'Arrée]] se situent au cœur de la région de [[Bretagne]], dans l
 Fait étonnant, ces monts abritent l'un des seuls climats subarctiques présent en France, caractérisé par des températures relativement basses et une bruyère omniprésente.  
 
 De plus, en 1969, une partie de cet écosystème unique a été intégré au [[Parc naturel régional d'Armorique]], renforçant sa protection et sa valorisation patrimoniale.
+
+###### Archives questions
+
+Dans quel lieu emblématique pourrait-on observer une flore et une faune spécifiques à un milieu qui ressemble plus à un paysage de [[Landes]], rare en France métropolitaine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel massif situé en [[Bretagne]] se trouve le point culminant de la région, connu sous le nom de Roc'h Ruz, atteignant une altitude de 385 mètres ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel site naturel a connu un incendie majeur en [[août 2022]], entraînant l'évacuation de plusieurs villages environnants ? <!-- cm003 remplacée 2026-11-23 -->

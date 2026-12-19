@@ -26,17 +26,18 @@ questions:
  - Quel étang des Bouches-du-Rhône est relié à la Méditerranée  par le canal de Caronte?
 culture_g_score: 31
 culture_g_justification: "Plan d’eau régional surtout utile pour des questions locales sur la Provence, l’industrie ou les hydravions."
+revue_claude: 2026-12-19
 ---
 ![Image de Étang de Berre](https://upload.wikimedia.org/wikipedia/commons/8/80/Map_of_the_%C3%89tang_de_Berre_es.svg)
 
 ![[Carte_Étang de Berre.png]]
 ###### Questions
 
-Quel plan d'eau proche de [[Marseille]] est connu pour être l'un des plus grands d'[[Europe]], et abrite une biodiversité riche tout en étant un site industriel majeur?
+Quelle lagune des [[Bouches-du-Rhône]], d'une superficie de 155 km², est la plus grande lagune de France ?
 
-Quel bassin d'eau salée des [[Bouches-du-Rhône]] a joué un rôle stratégique lors de la [[Seconde Guerre mondiale]] en étant utilisé pour des opérations militaires?
+Quelle lagune reçoit depuis 1966 les eaux du canal EDF de la Durance et communique avec la mer par le [[canal de Caronte]] ?
 
-Quel plan d'eau est lié à la création de la [[Société Nationale des Constructions Aéro-Navales]], qui y développa des hydravions à partir de 1920?
+Sur quel plan d'eau [[Henri Fabre (ingénieur)|Henri Fabre]] fit-il décoller le premier hydravion en 1910 ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Ce vaste étang couvre une superficie impressionnante de près de 155 km², soit
 Un fait étonnant est que l'[[Étang de Berre]] détient le record du monde du plus grand étang méditerranéen, ce qui lui confère un rôle écologique majeur dans la région.
 
 En 1912, il a été le témoin du développement industriel quand des installations pétrolières ont vu le jour à [[Martigues]], transformant son entourage et son utilité.
+
+###### Archives questions
+
+Quel plan d'eau proche de [[Marseille]] est connu pour être l'un des plus grands d'[[Europe]], et abrite une biodiversité riche tout en étant un site industriel majeur? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel bassin d'eau salée des [[Bouches-du-Rhône]] a joué un rôle stratégique lors de la [[Seconde Guerre mondiale]] en étant utilisé pour des opérations militaires? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel plan d'eau est lié à la création de la [[Société Nationale des Constructions Aéro-Navales]], qui y développa des hydravions à partir de 1920? <!-- cm003 remplacée 2026-11-23 -->

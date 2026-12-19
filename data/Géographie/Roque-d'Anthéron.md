@@ -27,17 +27,18 @@ questions:
   - Chaque été, quelle commune des Bouches-du-Rhône, habitée par les Rocassiers, accueille un festival international de piano?
 culture_g_score: 40
 culture_g_justification: "La Roque-d’Anthéron est surtout connue pour son festival de piano et l’abbaye de Silvacane, des références culturelles assez spécialisées."
+revue_claude: 2026-12-19
 ---
 ![Image de Roque-d'Anthéron](https://upload.wikimedia.org/wikipedia/commons/f/fd/Festival_La_Roque_d%27Anth%C3%A9ron_Sc%C3%A8ne_principale_2017.jpg)
 
 ![[Carte_Roque-d'Anthéron.png]]
 ###### Questions
 
-Dans quelle commune française se déroule chaque été depuis 1981 le célèbre [[Festival International de Piano]]? <!-- score: 3 -->
+Quel bourg provençal, surnommé « la Mecque du piano », accueille chaque été depuis 1981 un festival international de piano ?
 
-Quel village provençal abrite le [[Parc du Château de Florans]], réputé pour ses concerts en plein air?
+Dans quelle commune des [[Bouches-du-Rhône]] se trouve le château de Florans, devenu une clinique ?
 
-Dans quelle localité trouve-t-on l'[[Abbaye de Silvacane]], datant de 1175, dans la région [[Provence-Alpes-Côte d'Azur]]?
+Quel bourg provençal compte dans son patrimoine l'[[abbaye de Silvacane]] ?
 
 ###### Description
 
@@ -48,3 +49,11 @@ Elle est principalement connue pour son prestigieux [[Festival International de 
 Un fait étonnant à propos de Roque-d'Anthéron : elle abrite un parc animalier unique en France, le [[Grimmland]], qui est exclusivement dédié aux contes et légendes, ce qui en fait une destination familiale captivante et méconnue. 
 
 De plus, la commune se trouve à proximité de nombreux sites touristiques majeurs, tels que le [[Luberon]] et ses célèbres villages perchés, offrant une riche variété d'activités culturelles et de plein air.
+
+###### Archives questions
+
+Quel village provençal abrite le [[Parc du Château de Florans]], réputé pour ses concerts en plein air? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle commune française se déroule chaque été depuis 1981 le célèbre [[Festival International de Piano]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle localité trouve-t-on l'[[Abbaye de Silvacane]], datant de 1175, dans la région [[Provence-Alpes-Côte d'Azur]]? <!-- cm003 remplacée 2026-11-23 -->

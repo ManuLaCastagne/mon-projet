@@ -26,6 +26,7 @@ questions:
   - Quel sommet, situé dans le massif espagnol de la Madaletta, est le point culminant des Pyrénées ?
 culture_g_score: 40
 culture_g_justification: "Plus haut sommet des Pyrénées, repère géographique réel mais trop précis et peu transversal dans les quiz généralistes."
+revue_claude: 2026-12-19
 ---
 ![[Carte_Pic d'Aneto.png]]
 ![[Carte_Pic d'Aneto.png]]
@@ -35,7 +36,7 @@ Quel est le sommet le plus élevé des [[Pyrénées]], culminant à 3 404 mètre
 
 Quel est le nom de la montagne qui a été escaladée pour la première fois en 1842 par [[Platon de Tchihatcheff]] et [[Albert de Franqueville]] ?
 
-Quel point culminant du massif de la [[Maladeta]], souvent confondu avec le [[Mont Perdu]], constitue le sommet le plus haut d'[[Espagne]] hors [[îles Canaries]] ?
+Quel sommet du massif de la [[Maladeta]] est précédé d'une arête très effilée baptisée « pont de Mahomet » ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Son ascension réussie pour la première fois en 1842 par [[Platon de Tchihatche
 Contrairement à ce que l'on pourrait croire, c'est le deuxième sommet le plus proéminent des [[Massifs d'Europe]] après le [[Mont Blanc]], car il s'élève à 2 823 mètres au-dessus de la cuvette topographique dans laquelle il repose, un fait peu connu mais remarquable. 
 
 En 1956, le glacier de l'Aneto était le plus grand des Pyrénées, mais depuis, il a considérablement réduit en raison du réchauffement climatique, illustrant un phénomène global inquiétant.
+
+###### Archives questions
+
+Quel point culminant du massif de la [[Maladeta]], souvent confondu avec le [[Mont Perdu]], constitue le sommet le plus haut d'[[Espagne]] hors [[îles Canaries]] ? <!-- cm003 remplacée 2026-11-23 -->
