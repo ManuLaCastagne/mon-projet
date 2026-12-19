@@ -24,6 +24,7 @@ questions:
  - Quelle chanteuse révélée par la série "Hannah Montana" évoque...
 culture_g_score: 64
 culture_g_justification: "Vedette pop connue pour Hannah Montana et plusieurs succès médiatisés, mais dont l’importance culturelle générale reste modérée."
+revue_claude: 2026-12-19
 ---
 ![Image de Miley Cyrus](https://upload.wikimedia.org/wikipedia/commons/5/52/Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Vedette pop connue pour Hannah Montana et plusieurs su
 
 Quel est le nom de l'artiste dont le single controversé "[[Wrecking Ball]]" a atteint la première place du classement [[Billboard Hot 100]] en 2013 ?
 
-Quel(le) chanteur(se), connu(e) sous le nom de naissance [[Destiny Hope Cyrus]], a lancé sa carrière avec la série télévisée [[Hannah Montana]] sur [[Disney Channel]] en 2006 ?
+Quelle chanteuse, née Destiny Hope Cyrus, a incarné Miley Stewart dans la série ''[[Hannah Montana]]'' de [[Disney Channel]] ?
 
-Quel(le) artiste a choqué le public lors de la cérémonie des [[MTV Video Music Awards]] en 2013 avec sa performance provocante de la chanson "[[We Can't Stop]]" ?
+Quelle chanteuse a fait scandale aux [[MTV Video Music Awards 2013]], l'année de son album ''[[Bangerz]]'' ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ En tant que chanteuse, elle a sorti plusieurs albums à succès, dont "Bangerz" 
 Fait peu connu, Miley Cyrus est devenue la première artiste à avoir à la fois 3 albums vendus à plus d'un million d'exemplaires chacun, avant l'âge de 21 ans. 
 
 Par ailleurs, elle est la fille du célèbre chanteur de musique country [[Billy Ray Cyrus]], ce qui a également contribué à ses débuts précoces dans le monde du spectacle.
+
+###### Archives questions
+
+Quel(le) chanteur(se), connu(e) sous le nom de naissance [[Destiny Hope Cyrus]], a lancé sa carrière avec la série télévisée [[Hannah Montana]] sur [[Disney Channel]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel(le) artiste a choqué le public lors de la cérémonie des [[MTV Video Music Awards]] en 2013 avec sa performance provocante de la chanson "[[We Can't Stop]]" ? <!-- cm003 remplacée 2026-11-23 -->

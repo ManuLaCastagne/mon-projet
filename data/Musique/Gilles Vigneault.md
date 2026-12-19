@@ -24,16 +24,17 @@ questions:
  - Quel poète et chanteur québécois interprète de "Mon pays", "La danse à Saint-Dilon" ou "Tam ti delam", se prénomme Gilles?
 culture_g_score: 60
 culture_g_justification: "Grande figure de la chanson et de la littérature québécoises, utile pour plusieurs questions francophones mais moins centrale au niveau mondial."
+revue_claude: 2026-12-19
 ---
 ![Image de Gilles Vigneault](https://upload.wikimedia.org/wikipedia/commons/e/ee/Gilles_Vigneault_Chantauvent_Natashquan_1989.jpg)
 
 ###### Questions
 
-Quel artiste québécois, né en 1928, a écrit la célèbre chanson "[[Mon pays]]" qui est devenue un symbole culturel au [[Canada]] ?
+Quel chanteur québécois, né à Natashquan en 1928, a écrit ''[[Mon pays (chanson, 1965)|Mon pays]]'' ?
 
-Quel poète et chanteur canadien, dont la carrière a débuté en 1959, est reconnu pour sa contribution exceptionnelle à la musique ainsi qu'à la littérature francophone ?
+Quel poète québécois a publié en 1959 le recueil ''Étraves'' ?
 
-Quel artiste a reçu le [[Grand prix du disque de l'Académie Charles-Cros]] en 1974 pour l'album "[[Du milieu du pont]]" ?
+Quel chanteur a créé ''[[Gens du pays]]'' lors de la fête nationale du Québec du 24 juin 1976 ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Il est particulièrement célèbre pour son poème devenu chanson, "Gens du pays
 Fait étonnant, en 1983, [[Gilles Vigneault]] a établi un record en remplissant le [[Forum de Montréal]] pendant une série de 12 concerts consécutifs, un exploit que peu d'artistes québécois avaient réussi avant lui. 
 
 En reconnaissance de sa contribution à la culture, [[Gilles Vigneault]] a reçu de nombreuses distinctions, y compris le titre de Compagnon de l'Ordre du Canada en 1985, soulignant son influence durable sur la scène musicale québécoise et canadienne.
+
+###### Archives questions
+
+Quel artiste québécois, né en 1928, a écrit la célèbre chanson "[[Mon pays]]" qui est devenue un symbole culturel au [[Canada]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel poète et chanteur canadien, dont la carrière a débuté en 1959, est reconnu pour sa contribution exceptionnelle à la musique ainsi qu'à la littérature francophone ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a reçu le [[Grand prix du disque de l'Académie Charles-Cros]] en 1974 pour l'album "[[Du milieu du pont]]" ? <!-- cm003 remplacée 2026-11-23 -->

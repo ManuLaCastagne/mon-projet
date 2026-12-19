@@ -24,16 +24,17 @@ questions:
  - Quel procédé rythmique consiste à déplacer en le prolongeant un temps faible sur un temps fort?
 culture_g_score: 64
 culture_g_justification: "Notion musicale classique, utile pour comprendre de nombreux exemples en jazz, funk, musique savante et analyse du rythme."
+revue_claude: 2026-12-19
 ---
 ![Image de Syncope](https://upload.wikimedia.org/wikipedia/commons/5/54/Pietro_Longhi_027.jpg)
 
 ###### Questions
 
-Quel terme musical, apparu dans [[le langage musical]] dès le [[XVIe siècle]], décrit un déplacement rythmique par la prolongation d'une note et se retrouve fréquemment dans les œuvres de [[Jean-Sébastien Bach]] ?
+Comment appelle-t-on un son qui commence sur un temps faible et se prolonge sur un temps fort ?
 
-Quel procédé rythmique, utilisé dans le morceau "[[Take Five]]" de [[Dave Brubeck]] en 1959, crée un effet de contre-temps en accentuant les parties faibles de la mesure ?
+Comment nomme-t-on, en solfège, une noire « à cheval » sur deux temps consécutifs ?
 
-Quelle technique musicale est souvent utilisée dans le [[jazz]] et le [[funk]] pour donner un éclat particulier en plaçant un rythme là où l'on ne s'y attend pas dans une pièce, comme dans des morceaux de [[James Brown]] dans les années 1960 ?
+Quel procédé rythmique, très présent dans le funk et le jazz, déplace l'accent attendu et peut donner envie de danser ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Un exemple célèbre de syncope peut être trouvé dans la chanson "[[Take Five]
 Un fait étonnant est que la syncope a été utilisée dans la musique classique avant de se populariser dans le jazz, notablement par [[Frédéric Chopin]], particulièrement dans ses [[Vingt-quatre Préludes, op. 28]], publiés en 1839. 
 
 Saviez-vous que la syncope est un élément central de la [[clave]], un motif rythmique fondamental qui est à la base de nombreux styles de musique latine, enregistrant également des versions qui atteignent des vitesses records dans des performances compétitives ?
+
+###### Archives questions
+
+Quel terme musical, apparu dans [[le langage musical]] dès le [[XVIe siècle]], décrit un déplacement rythmique par la prolongation d'une note et se retrouve fréquemment dans les œuvres de [[Jean-Sébastien Bach]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle technique musicale est souvent utilisée dans le [[jazz]] et le [[funk]] pour donner un éclat particulier en plaçant un rythme là où l'on ne s'y attend pas dans une pièce, comme dans des morceaux de [[James Brown]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel procédé rythmique, utilisé dans le morceau "[[Take Five]]" de [[Dave Brubeck]] en 1959, crée un effet de contre-temps en accentuant les parties faibles de la mesure ? <!-- cm003 remplacée 2026-11-23 -->

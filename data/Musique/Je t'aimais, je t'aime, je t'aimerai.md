@@ -24,6 +24,7 @@ questions:
  - Chanson d'amour française sortie en 1994, reprise en 2018 par Nolwenn Leroy sur son album "Folk", je figurais sur l'album "Samedi soir sur la Terre".
 culture_g_score: 61
 culture_g_justification: "Chanson très connue de Cabrel et de la variété française, mais son potentiel de questions reste principalement musical."
+revue_claude: 2026-12-19
 ---
 
 ![Image de Je t'aimais, je t'aime, je t'aimerai](https://upload.wikimedia.org/wikipedia/commons/5/57/Cabrel.jpg)
@@ -32,9 +33,9 @@ culture_g_justification: "Chanson très connue de Cabrel et de la variété fran
 
 Quelle chanson de [[Francis Cabrel]], sortie en 1994, explore le thème de l'amour éternel à travers trois temps différents ?
 
-Quel titre emblématique de l'album [[Samedi soir sur la Terre]] a renforcé le statut de [[Francis Cabrel]] comme l'un des plus grands auteurs-compositeurs-interprètes français ?
+Quelle chanson extraite de ''[[Samedi soir sur la Terre]]'' est l'un des plus grands succès de [[Francis Cabrel]] ?
 
-Quelle chanson de [[Francis Cabrel]] a été utilisée dans le film [[La Belle Verte]] de [[Coline Serreau]] en 1996 comme bande originale pour ses paroles émouvantes ? <!-- score: 4 -->
+Quel clip de [[Francis Cabrel]] a été tourné en partie dans l'ancienne gare désaffectée de [[Sarrancolin]] ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Elle apparaît sur l'album "[[Samedi soir sur la Terre]]", sorti en 1994, un opu
 Un fait étonnant est que l'album "Samedi soir sur la Terre" est resté classé dans le top 10 des meilleures ventes pendant plus d'un an, ce qui en fait l'un des albums les plus remarquablement persistants dans les classements français de l'époque.
 
 Dans cette chanson, [[Francis Cabrel]] explore les thèmes de l'amour intemporel et universel avec une poésie et une profondeur qui ont touché des générations entières, en faisant l'une des chansons d'amour les plus emblématiques de la chanson française.
+
+###### Archives questions
+
+Quel titre emblématique de l'album [[Samedi soir sur la Terre]] a renforcé le statut de [[Francis Cabrel]] comme l'un des plus grands auteurs-compositeurs-interprètes français ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanson de [[Francis Cabrel]] a été utilisée dans le film [[La Belle Verte]] de [[Coline Serreau]] en 1996 comme bande originale pour ses paroles émouvantes ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
