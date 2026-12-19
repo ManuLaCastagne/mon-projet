@@ -24,12 +24,13 @@ questions:
  - Quel chanteur  et guitariste américain, révélé par le disque "Welcome to the Cruel World" en 1994 a collaboré notamment avec The Innocent Criminals and the Blind Boys of Alabama ?
 culture_g_score: 48
 culture_g_justification: "Musicien reconnu pour ses fusions de genres et quelques collaborations, mais relativement peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-19
 ---
 ![Image de Ben Harper](https://upload.wikimedia.org/wikipedia/commons/4/42/Ben_Harper_FIJM_2003.jpg)
 
 ###### Questions
 
-Quel artiste a remporté le [[Grammy Award]] du meilleur album de blues contemporain en 2005 pour son album "[[There Will Be a Light]]", en collaboration avec [[The Blind Boys of Alabama]] ?
+Quel artiste a reçu en 2014 le Grammy du meilleur album de blues pour ''Get Up!'' ?
 
 Quel musicien a débuté avec son premier album intitulé "[[Welcome to the Cruel World]]" en 1994, un ouvrage qui a propulsé sa carrière dans le monde entier ?
 
@@ -44,3 +45,7 @@ En 1999, il a remporté un **Grammy** avec son groupe [[The Innocent Criminals]]
 Fait étonnant, peu connu : en 2008, Ben Harper a été le premier artiste non-nouvelle zélandais à jouer pour le concert du **Waitangi Day**, une journée nationale très symbolique en [[Nouvelle-Zélande]]. 
 
 Son **talent musical** touche toutes les générations, et depuis son premier album, il a accumulé un large éventail de **fanbase** à travers le monde, avec des ventes dépassant les **millions** d'exemplaires.
+
+###### Archives questions
+
+Quel artiste a remporté le [[Grammy Award]] du meilleur album de blues contemporain en 2005 pour son album "[[There Will Be a Light]]", en collaboration avec [[The Blind Boys of Alabama]] ? <!-- cm003 remplacée 2026-11-23 -->
