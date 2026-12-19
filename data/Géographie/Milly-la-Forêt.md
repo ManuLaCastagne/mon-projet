@@ -23,16 +23,17 @@ indice_6 :
   - Conservatoire National des Plantes
 culture_g_score: 40
 culture_g_justification: "Commune surtout associée à Jean Cocteau et à quelques monuments locaux, donc peu prioritaire pour un généraliste."
+revue_claude: 2026-12-19
 ---
 ![[Carte_Milly-la-Forêt.png]]
 
 ###### Questions
 
-Dans quelle commune française [[Jean Cocteau]] a-t-il résidé de [[1947]] à sa mort en [[1963]] et où il est également enterré?  
+Dans quelle commune de l'[[Essonne]] se trouve la chapelle Saint-Blaise-des-Simples, décorée par [[Jean Cocteau]] ?
 
-Quel village en [[Île-de-France]] abrite un célèbre [[château]] du 12ème siècle et la [[chapelle Saint-Blaise-des-Simples]] décorée par [[Jean Cocteau]] en [[1959]]?  
+Dans quelle commune se dresse [[Le Cyclop]], sculpture monumentale de [[Jean Tinguely]] et [[Niki de Saint Phalle]] ?
 
-Où se trouve l'un des premiers [[chrétiennes mégalithiques]] de [[France]], connu sous le nom de [[polissoir des Bordes]], vieil d'environ [[6000]] ans?
+Quelle commune du Gâtinais, dotée d'une halle médiévale, cultive une menthe poivrée renommée ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Célèbre pour sa charmante halle en bois du XVe siècle, elle a été classée 
 Un fait étonnant à propos de [[Milly-la-Forêt]] est que [[Jean Cocteau]], l'illustre poète et cinéaste, a vécu dans le village, et il y est enterré depuis 1963 dans la chapelle Saint-Blaise-des-Simples qu'il avait lui-même décorée. 
 
 Le village est également entouré par la majestueuse [[Forêt de Fontainebleau]], ce qui en fait un écrin de verdure et un lieu prisé pour les randonnées et les activités de plein air.
+
+###### Archives questions
+
+Dans quelle commune française [[Jean Cocteau]] a-t-il résidé de [[1947]] à sa mort en [[1963]] et où il est également enterré? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel village en [[Île-de-France]] abrite un célèbre [[château]] du 12ème siècle et la [[chapelle Saint-Blaise-des-Simples]] décorée par [[Jean Cocteau]] en [[1959]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Où se trouve l'un des premiers [[chrétiennes mégalithiques]] de [[France]], connu sous le nom de [[polissoir des Bordes]], vieil d'environ [[6000]] ans? <!-- cm003 remplacée 2026-11-23 -->

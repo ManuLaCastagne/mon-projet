@@ -26,17 +26,18 @@ questions:
  - Quel lac du Doubs de plus de 7km de long est le 3e plan d'eau naturel de France ?
 culture_g_score: 41
 culture_g_justification: "Le lac du Der est utile pour la géographie française, les réservoirs et les migrations d’oiseaux, mais reste peu connu hors de ces thèmes."
+revue_claude: 2026-12-19
 ---
 ![Image de Lac du Der](https://upload.wikimedia.org/wikipedia/commons/a/a5/Lac_de_Der_DSC_0062.JPG)
 
 ![[Carte_Lac du Der.png]]
 ###### Questions
 
-Quel est le nom du lac artificiel, créé en 1974, qui est le plus grand lac artificiel de France métropolitaine ?
+Quel lac artificiel, inauguré le 3 janvier 1974, est le plus grand de France métropolitaine par sa superficie ?
 
-Quel lac est une réserve ornithologique d'importance internationale, accueillant des milliers de grues cendrées chaque année lors de leur migration automnale et printanière ?
+Quel lac champenois voit transiter chaque année entre 200 000 et 350 000 grues cendrées ?
 
-Quel est le lac situé dans le département de la [[Haute-Marne]] qui a été conçu pour réguler les crues de la [[Seine]] et de la [[Géographie/Marne]] ?
+Quel lac-réservoir, à la limite de la [[Marne (département)|Marne]] et de la [[Haute-Marne]], a été conçu pour protéger Paris des inondations ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Avec une superficie impressionnante de 48 km², il est non seulement le plus gra
 Le lac tire son nom de l'ancienne abbaye de [[Montier-en-Der]], qui a tristement disparu sous les eaux lors de sa création. 
 
 Un fait étonnant est que le Lac du Der est un lieu incontournable pour l'observation des grues cendrées, abritant parfois jusqu'à 270 000 oiseaux en une seule saison, un phénomène naturel exceptionnel en France.
+
+###### Archives questions
+
+Quel est le lac situé dans le département de la [[Haute-Marne]] qui a été conçu pour réguler les crues de la [[Seine]] et de la [[Géographie/Marne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom du lac artificiel, créé en 1974, qui est le plus grand lac artificiel de France métropolitaine ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lac est une réserve ornithologique d'importance internationale, accueillant des milliers de grues cendrées chaque année lors de leur migration automnale et printanière ? <!-- cm003 remplacée 2026-11-23 -->

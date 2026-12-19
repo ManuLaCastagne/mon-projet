@@ -24,16 +24,17 @@ indice_6 :
   - Saint-Girons
 culture_g_score: 40
 culture_g_justification: "Département pyrénéen intéressant pour la préhistoire et la montagne, mais rarement nécessaire en dehors de questions régionales."
+revue_claude: 2026-12-19
 ---
 ![[Carte_Ariège.png]]
 
 ###### Questions
 
-Quelle est le département français où la grotte de [[Niaux]], célèbre pour ses peintures préhistoriques datant d'environ 13 000 ans avant notre ère, se trouve ?
+Quel département pyrénéen a pour préfecture [[Foix]] ?
 
-Dans quel département se situe le site de [[Bédeilhac-et-Aynat]], connu pour son abri préhistorique et ses dessins datant du [[Paléolithique supérieur]] ?
+Quel département a pour sous-préfectures [[Pamiers]] et Saint-Girons ?
 
-Dans quelle région trouve-t-on le [[Pic de Montcalm]], point culminant des Pyrénées françaises avec ses 3 077 mètres d'altitude, premier gravi en 1807 ?
+Dans quel département se trouvent la [[pique d'Estats]] et le [[pic du Montcalm]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Sa préfecture est [[Foix]], une ville qui a su conserver son riche patrimoine m
 Un fait étonnant concernant l'[[Ariège]] est qu'elle abrite la grotte du [[Mas-d’Azil]], accessible aux voitures par une route traversant sa cavité, une caractéristique unique en [[Europe]]. 
 
 Fondée en [[1790]], l'[[Ariège]] est réputée pour ses paysages naturels préservés, parfaits pour les activités de plein air, en particulier la randonnée et l'escalade, attirant chaque année de nombreux amateurs de nature et adeptes de sports extrêmes.
+
+###### Archives questions
+
+Quelle est le département français où la grotte de [[Niaux]], célèbre pour ses peintures préhistoriques datant d'environ 13 000 ans avant notre ère, se trouve ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel département se situe le site de [[Bédeilhac-et-Aynat]], connu pour son abri préhistorique et ses dessins datant du [[Paléolithique supérieur]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle région trouve-t-on le [[Pic de Montcalm]], point culminant des Pyrénées françaises avec ses 3 077 mètres d'altitude, premier gravi en 1807 ? <!-- cm003 remplacée 2026-11-23 -->
