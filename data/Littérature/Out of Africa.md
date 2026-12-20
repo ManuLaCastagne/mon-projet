@@ -24,6 +24,7 @@ questions:
  - Dans quel récit autobiographique Karen Blixen dit-elle  "J'ai possédé une ferme en Afrique..."
 culture_g_score: 64
 culture_g_justification: "Œuvre littéraire et cinématographique très connue, utile pour relier Karen Blixen, le Kenya et un film oscarisé."
+revue_claude: 2026-12-20
 ---
 ![Image de Out of Africa](https://upload.wikimedia.org/wikipedia/commons/f/f5/1794_Boulton_and_Anville_Wall_Map_of_Africa_%28most_important_18th_cntry_map_of_Africa%29_-_Geographicus_-_Africa2-boulton-1794.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Œuvre littéraire et cinématographique très connue,
 
 Quel livre publié en 1937 par [[Karen Blixen]] est basé sur ses expériences au [[Kenya]] ?
 
-Quel ouvrage autobiographique a obtenu le [[National Book Award]] en 1938 dans la catégorie des livres publiés aux États-Unis ?
+Quel roman autobiographique, signé Isak Dinesen et écrit d'abord en anglais, raconte la vie de son autrice en Afrique orientale britannique de 1913 à 1931 ?
 
 Quel livre a servi de base au film primé par [[Sydney Pollack]] avec [[Meryl Streep]] et [[Robert Redford]] sorti en 1985 ?
 
@@ -44,3 +45,7 @@ Le livre relate les dix-sept années que l'autrice a passées entre 1914 et 1931
 Un fait étonnant concernant cette œuvre est que [[Out of Africa]] a été initialement rédigé en anglais, bien que [[Karen Blixen]] soit danoise, ce qui lui a permis de toucher un public international plus large à sa parution. 
 
 De plus, le livre a été adapté en un film éponyme en 1985, qui a connu un immense succès critique et remporté sept Oscars, consolidant davantage l'impact culturel de cette œuvre littéraire.
+
+###### Archives questions
+
+Quel ouvrage autobiographique a obtenu le [[National Book Award]] en 1938 dans la catégorie des livres publiés aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->

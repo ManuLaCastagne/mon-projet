@@ -24,14 +24,15 @@ questions:
  - Quel écrivain, également inventeur et proche de Verlaine et de Villiers de L'Isle-Adam associe son poème "L'Heure verte" à l'absinthe?
 culture_g_score: 64
 culture_g_justification: "Sujet particulièrement rentable car Charles Cros relie poésie, photographie en couleurs et invention du phonographe, malgré une notoriété modérée."
+revue_claude: 2026-12-20
 ---
 ![Image de Charles Cros](https://upload.wikimedia.org/wikipedia/commons/6/6b/Charles_Cros.jpg)
 
 ###### Questions
 
-Quel poète français a proposé en 1869 le premier procédé de photographie en couleurs, avant même les célèbres frères [[lumière]] ?
+Quel poète français a présenté en 1868, en même temps que [[Louis Ducos du Hauron]], un procédé de photographie en couleurs ?
 
-Qui est l'inventeur et écrivain dont le nom est associé, en 1877, à un précurseur du [[phonoautographe]], un ancêtre du gramophone ?
+Quel poète a déposé le 30 avril 1877 à l'[[Académie des sciences (France)|Académie des sciences]] un mémoire décrivant un appareil de reproduction des sons, le paléophone ?
 
 Quel membre du cercle littéraire des [[Hydropathes]] est connu pour avoir publié en 1873 un recueil de poésie intitulé "Le Coffret de santal" ?
 
@@ -44,3 +45,9 @@ Bien qu'il soit surtout connu comme un poète symboliste, il a soumis en 1869 un
 Un fait étonnant est qu'il a aussi imaginé une méthode, appelée "paléophone", visant à communiquer avec des martiens à l'aide de miroirs géants, montrant ainsi son intérêt pour les sciences et l'exploration spatiale bien avant l'ère moderne. 
 
 Enfin, [[Charles Cros]] s'est éteint en 1888, laissant derrière lui une œuvre poétique marquée par des recueils comme "Le Coffret de Santal", tout en étant reconnu à titre posthume pour ses contributions dans les domaines scientifiques et littéraires.
+
+###### Archives questions
+
+Quel poète français a proposé en 1869 le premier procédé de photographie en couleurs, avant même les célèbres frères [[lumière]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'inventeur et écrivain dont le nom est associé, en 1877, à un précurseur du [[phonoautographe]], un ancêtre du gramophone ? <!-- cm003 remplacée 2026-11-23 -->
