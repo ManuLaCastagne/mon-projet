@@ -22,6 +22,7 @@ indice_6:
   - écrivain et cinéaste
 culture_g_score: 83
 culture_g_justification: "Artiste polyvalent lié à la poésie, au théâtre, au cinéma, à l’opéra et aux arts visuels, Cocteau offre de nombreux angles de questions."
+revue_claude: 2026-12-20
 ---
 ![Image de Jean Cocteau](https://upload.wikimedia.org/wikipedia/commons/a/ae/Jean_Cocteau_b_Meurisse_1923.jpg)
 
@@ -35,7 +36,7 @@ Quel poète et dramaturge français a été élu à l'[[Académie française]] e
 
 Quel auteur du roman [[Les Enfants terribles]] a également réalisé le film [[La Belle et la Bête]] en 1946 ?
 
-Quel membre de [[Les Six]] a écrit le livret pour l'opéra [[Oedipus rex]] de [[Igor Stravinsky]] en 1927 ? <!-- score: 4 -->
+Quel porte-parole du groupe des Six a écrit le livret d'''[[Oedipus rex]]'' d'[[Igor Stravinsky]] en 1927 ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ On se souvient particulièrement de lui pour son film poétique "La Belle et la 
 Un fait étonnant à son sujet est que [[Jean Cocteau]] a été élu membre de l'[[Académie française]] en 1955, ce qui est remarquable compte tenu de sa réputation d'artiste avant-gardiste. 
 
 Il a également noué des liens notables avec d'autres grandes figures de son époque, notamment l'amitié féconde avec le compositeur [[Igor Stravinsky]].
+
+###### Archives questions
+
+Quel membre de [[Les Six]] a écrit le livret pour l'opéra [[Oedipus rex]] de [[Igor Stravinsky]] en 1927 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
