@@ -24,6 +24,7 @@ questions:
  - En avril 2018, quel auteur de BD a publié l'album "The End", un thriller éloigné de Titeuf ?
 culture_g_score: 73
 culture_g_justification: "Créateur de Titeuf, Zep est une référence très identifiable de la bande dessinée francophone et de son histoire récente."
+revue_claude: 2026-12-20
 ---
 ![Image de Zep](https://upload.wikimedia.org/wikipedia/commons/f/f1/Zep_2008.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Créateur de Titeuf, Zep est une référence très ide
 
 Quel est le pseudonyme de l'artiste suisse [[Philippe Chappuis]], connu pour avoir créé la célèbre série de bandes dessinées [[Titeuf]] en 1992 ?
 
-Quel auteur a remporté le [[Grand Prix de la ville d'Angoulême]] en 2004 pour l'ensemble de son œuvre, comprenant notamment la bande dessinée [[Titeuf]] ?
+Quel auteur de bande dessinée a présidé le festival d'Angoulême 2005, où il a invité [[Don Rosa]] ?
 
-Quel dessinateur a collaboré avec le chanteur [[Thomas Fersen]] en 2009 pour illustrer son livre-CD [[Trois petits tours]] ?
+Quel auteur suisse a lancé en 1992, avec les éditions Glénat, le personnage de [[Titeuf]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Il est surtout connu pour avoir créé en 1992 le célèbre personnage de [[Tite
 Fait étonnant, le personnage de Titeuf a valu à Zep le prix du Grand Boum-Ville de Blois en 2004, une distinction qui récompense chaque année un auteur pour l'ensemble de son œuvre, mais il est aussi l'un des rares dessinateurs à avoir vendu plus de 20 millions d'exemplaires dans le monde. 
 
 En 2010, [[Zep]] a diversifié son art en créant la bande dessinée plus mature "Happy Sex", qui explore la sexualité adulte de façon humoristique, brisant ainsi son image associée aux dessins humoristiques pour enfants.
+
+###### Archives questions
+
+Quel auteur a remporté le [[Grand Prix de la ville d'Angoulême]] en 2004 pour l'ensemble de son œuvre, comprenant notamment la bande dessinée [[Titeuf]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel dessinateur a collaboré avec le chanteur [[Thomas Fersen]] en 2009 pour illustrer son livre-CD [[Trois petits tours]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,16 +24,17 @@ questions:
  - Poète,  résistant, auteur  du "Marteau sans maître", de "Fureur et mystère", cherchant l'accord entre forces naturelles et aspirations humaines, je suis…
 culture_g_score: 71
 culture_g_justification: "Poète majeur du XXe siècle, dont la Résistance, le surréalisme et Fureur et mystère offrent plusieurs points d’entrée classiques."
+revue_claude: 2026-12-20
 ---
 ![Image de René Char](https://upload.wikimedia.org/wikipedia/commons/7/7f/C%C3%A9reste_R._C._et_son_chat_1941.jpg)
 
 ###### Questions
 
-Quel poète résistant français, né en 1907 à [[L'Isle-sur-la-Sorgue]], est souvent associé à son pseudonyme de guerre [[Capitaine Alexandre]] ?
+Quel poète, né en 1907 à [[L'Isle-sur-la-Sorgue]], a pris le nom de [[Capitaine Alexandre]] pendant l'Occupation ?
 
-Quel auteur du recueil "[[Fureur et mystère]]", publié en 1948, a joué un rôle important dans le mouvement surréaliste avant de s'en éloigner ?
+Quel auteur du recueil ''[[Fureur et mystère]]'' (1946) a adhéré au groupe surréaliste avant de s'en éloigner ?
 
-Quel écrivain a été élu membre de l'Académie [[Mallarmé]] en 1953, devenant une figure majeure de la poésie française du [[XXe siècle]] ?
+Quel poète [[Albert Camus]] tenait-il pour « notre plus grand poète vivant » ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Ami de [[Paul Éluard]], il a également côtoyé [[André Breton]], bien qu'il 
 Fait peu connu, [[René Char]] a été intégré au programme de cryptographie des Forces françaises combattantes durant la [[Seconde Guerre mondiale]], utilisant son talent pour transformer des messages en codes incassables.
 
 Il est décédé en 1988, laissant derrière lui une œuvre qui continue d'influencer les générations de poètes et écrivains français.
+
+###### Archives questions
+
+Quel poète résistant français, né en 1907 à [[L'Isle-sur-la-Sorgue]], est souvent associé à son pseudonyme de guerre [[Capitaine Alexandre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur du recueil "[[Fureur et mystère]]", publié en 1948, a joué un rôle important dans le mouvement surréaliste avant de s'en éloigner ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain a été élu membre de l'Académie [[Mallarmé]] en 1953, devenant une figure majeure de la poésie française du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
