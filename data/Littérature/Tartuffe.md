@@ -24,6 +24,7 @@ questions:
  - Dans quelle pièce de Molière, le héros avoue-t-il ses sentiments à Elmire ?
 culture_g_score: 97
 culture_g_justification: "Pièce et personnage de Molière absolument incontournables, interrogés sur le théâtre classique, la satire religieuse, la censure et l'hypocrisie."
+revue_claude: 2026-12-20
 ---
 ![Image de Tartuffe](https://upload.wikimedia.org/wikipedia/commons/7/75/Monsiau_-_Moli%C3%A8re_Reading_Tartuffe_at_Ninon_de_Lenclos%27s.jpg)
 
@@ -33,7 +34,7 @@ Dans quelle pièce de théâtre écrite par [[Molière]] en 1664 le personnage p
 
 Quel titre porte l'œuvre qui fut interdite par [[Louis XIV]] en raison de ses attaques contre la fausse dévotion, avant d'être finalement autorisée en 1669 ?
 
-Dans quelle création théâtrale de [[Molière]], le personnage principal incarne-t-il l'hypocrisie religieuse, devenant ainsi un symbole littéraire de la duplicité ?
+Dans quelle comédie de [[Molière]] Orgon accueille-t-il chez lui un faux dévot qui finit par convoiter sa maison ?
 
 ###### Description
 
@@ -44,3 +45,7 @@ La pièce provoqua un scandale à la Cour de [[Louis XIV]] et fut interdite sous
 Fait étonnant, [[Tartuffe]] détient un record en France puisqu'il est la pièce de [[Molière]] la plus jouée à la [[Comédie-Française]], avec des centaines de représentations chaque année depuis sa réintroduction. 
 
 Enfin, ce chef-d'œuvre de [[Molière]] offre une critique acerbe de la fausse dévotion, thème intemporel que le dramaturge traite avec humour et perspicacité.
+
+###### Archives questions
+
+Dans quelle création théâtrale de [[Molière]], le personnage principal incarne-t-il l'hypocrisie religieuse, devenant ainsi un symbole littéraire de la duplicité ? <!-- cm003 remplacée 2026-11-23 -->

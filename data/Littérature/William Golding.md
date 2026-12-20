@@ -24,6 +24,7 @@ questions:
  - A quel écrivain britannique prix Nobel de Littérature en 1983 doit-on "Sa Majesté des mouches" ?
 culture_g_score: 77
 culture_g_justification: "Sa Majesté des mouches et le prix Nobel en font une référence régulièrement mobilisée, avec une transversalité surtout littéraire."
+revue_claude: 2026-12-20
 ---
 ![Image de William Golding](https://upload.wikimedia.org/wikipedia/commons/f/f9/William_Golding_1983.jpg)
 

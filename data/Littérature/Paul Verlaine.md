@@ -24,14 +24,15 @@ questions:
  - En 1881, dans un texte débutant par "Le ciel est par-dessus le toit", quel poète regarde le ciel "si bleu, si calme"?
 culture_g_score: 88
 culture_g_justification: "Poète incontournable de la littérature française, dont l’œuvre, le symbolisme et la relation avec Rimbaud fournissent de nombreux repères."
+revue_claude: 2026-12-20
 ---
 ![Image de Paul Verlaine](https://upload.wikimedia.org/wikipedia/commons/5/5e/Paris_20130811_-_Paul_Verlaine_by_Auguste_de_Niederhausern.jpg)
 
 ###### Questions
 
-Quel poète, né en 1844, est connu pour avoir failli être assassiné par [[Arthur Rimbaud]] lors d'une dispute en 1873 ?
+Quel poète né à [[Metz]] en 1844 a publié les ''[[Poèmes saturniens]]'' en 1866 ?
 
-Quel auteur a été emprisonné en 1873 après avoir blessé son amant avec une arme à feu ?
+Quel poète a blessé [[Arthur Rimbaud]] au poignet d'un coup de revolver, à [[Bruxelles]], le 10 juillet 1873 ?
 
 Quel écrivain symboliste a publié le recueil [[Romances sans paroles]] en 1874 ?
 
@@ -44,3 +45,9 @@ Il a eu une relation passionnée et destructrice avec [[Arthur Rimbaud]], un aut
 Un fait étonnant à son sujet est qu'il a été incarcéré en 1873 à la prison de Mons, en Belgique, pour avoir blessé Rimbaud lors d'une dispute, un événement qui a façonné à la fois sa vie personnelle et son œuvre littéraire. 
 
 Paul Verlaine, malgré son parcours chaotique, a été élu <<Prince des poètes>> en 1894, un titre accordé par ses pairs pour honorer sa contribution exceptionnelle à la littérature française.
+
+###### Archives questions
+
+Quel poète, né en 1844, est connu pour avoir failli être assassiné par [[Arthur Rimbaud]] lors d'une dispute en 1873 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur a été emprisonné en 1873 après avoir blessé son amant avec une arme à feu ? <!-- cm003 remplacée 2026-11-23 -->

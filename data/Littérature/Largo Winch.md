@@ -24,6 +24,7 @@ questions:
  - En 2008, quel personnage de BD créé par Jean Van Hamme a été incarné par Thomas Sisley ?
 culture_g_score: 68
 culture_g_justification: "Personnage majeur de la bande dessinée franco-belge, exploitable par ses auteurs, albums, adaptations et univers financier, sans atteindre les incontournables absolus."
+revue_claude: 2026-12-20
 ---
 ![Image de Largo Winch](https://upload.wikimedia.org/wikipedia/commons/4/4d/Belgique_-_Louvain-la-Neuve_-_Place_des_Sciences_-_Largo_Winch_-_02.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Personnage majeur de la bande dessinée franco-belge, 
 
 Dans la bande dessinée de [[Jean Van Hamme]], quel héros est à la tête du [[groupe "W"]] ? <!-- score: 6 -->
 
-Quel personnage de bande dessinée créé par [[Jean Van Hamme]] en 1990 devient héritier d'un empire financier après la mort de son père adoptif Nerio?
+Quel personnage de [[Jean Van Hamme]], adapté en BD à partir de 1990, hérite de l'empire financier de son père adoptif Nerio ?
 
-Comment s'appelle le protagoniste de la série de romans dont le premier tome s'intitule "[[L'Héritier]]" publié en 1977 par [[Philippe Francq]] et [[Jean Van Hamme]]?
+Quel héros de [[Jean Van Hamme]] apparaît pour la première fois en 1977 dans le roman ''[[L'Héritier]]'' ?
 
 Quel aventurier milliardaire a été incarné par [[Tomer Sisley]] dans les adaptations cinématographiques sorties en 2008 et 2011?
 
@@ -48,3 +49,9 @@ Un fait étonnant à propos de Largo Winch est son adaptation au milieu du ciné
 qui a rapporté plus de deux millions d'entrées, un record pour une adaptation de bande dessinée franco-belge à l'époque. 
 
 Le personnage est souvent comparé à [[James Bond]] grâce à son statut de milliardaire globe-trotter intrigant et ses aventures palpitantes à travers un monde teinté de mystère et de danger.
+
+###### Archives questions
+
+Comment s'appelle le protagoniste de la série de romans dont le premier tome s'intitule "[[L'Héritier]]" publié en 1977 par [[Philippe Francq]] et [[Jean Van Hamme]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage de bande dessinée créé par [[Jean Van Hamme]] en 1990 devient héritier d'un empire financier après la mort de son père adoptif Nerio? <!-- cm003 remplacée 2026-11-23 -->

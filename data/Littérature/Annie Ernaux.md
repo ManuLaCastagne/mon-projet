@@ -24,12 +24,13 @@ questions:
  - A quelle femme de lettres, dont l'oeuvre est pour l'essentiel autobiographique, doit-on les ouvrages intitulés "La Place" et "Mémoire de fille"?
 culture_g_score: 80
 culture_g_justification: "Prix Nobel récent et autrice française majeure, régulièrement interrogée à travers ses œuvres, l’autobiographie et les adaptations."
+revue_claude: 2026-12-20
 ---
 ![Image de Annie Ernaux](https://upload.wikimedia.org/wikipedia/commons/b/b6/Annie_Ernaux_in_2022_%282_av_11%29.jpg)
 
 ###### Questions
 
-Quel écrivain français a remporté le prix [[Nobel de littérature]] en 2022 ?
+Quelle écrivaine française a reçu le prix [[Nobel de littérature]] en 2022 ?
 
 Quel auteur est célèbre pour son autobiographie intitulée "[[Les Années]]", publiée en 2008 ?
 
@@ -44,3 +45,7 @@ Elle a grandi dans un milieu modeste à [[Yvetot]], en Normandie, dont les influ
 Son livre, "Les Années," publié en 2008, est souvent cité comme un chef-d'œuvre de la littérature contemporaine, et il a remporté de nombreux prix, dont le Prix [[Marguerite Duras]]. 
 
 Fait étonnant : elle est devenue la première autrice française à remporter le prestigieux [[Prix Nobel]] de Littérature en 2022, une reconnaissance qui a mis en lumière l'impact durable de son travail littéraire.
+
+###### Archives questions
+
+Quel écrivain français a remporté le prix [[Nobel de littérature]] en 2022 ? <!-- cm003 remplacée 2026-11-23 -->

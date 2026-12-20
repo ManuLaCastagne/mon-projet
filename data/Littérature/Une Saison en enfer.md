@@ -24,12 +24,13 @@ questions:
  - Dans ses magasins en 1901. Autobiographie en prose poétique, j'évoque la crise que le poète a connue dans des textes imagés. Composée après la rupture de mon auteur Arthur Rimbaud avec Paul Verlaine, je suis…
 culture_g_score: 68
 culture_g_justification: "Œuvre majeure de Rimbaud et de la poésie française, régulièrement citée mais moins incontournable que ses figures les plus célèbres."
+revue_claude: 2026-12-20
 ---
 ![Image de Une Saison en enfer](https://upload.wikimedia.org/wikipedia/commons/8/8c/Rimbaud%27s_Saison_en_Enfer_1873.jpg)
 
 ###### Questions
 
-Quel est le titre du recueil poétique écrit par [[Arthur Rimbaud]] publié en 1873, qui représente une rupture avec la poésie traditionnelle de son époque ?
+Quel poème en prose d'[[Arthur Rimbaud]] a été imprimé à Bruxelles en octobre 1873 ?
 
 Quelle œuvre, rédigée principalement en prose, est considérée comme un tournant majeur dans la carrière littéraire de [[Rimbaud]] et qui a été écrite après sa relation tumultueuse avec [[Paul Verlaine]] ?
 
@@ -44,3 +45,7 @@ Ce recueil, qui se divise en huit sections, est considéré comme une exploratio
 Fait étonnant : c'est l'un des rares ouvrages que [[Rimbaud]] ait publiés lui-même, payant de sa poche pour l'impression, ce qui était inhabituel pour un jeune poète de l'époque, alors âgé d'à peine 19 ans. 
 
 Enfin, une anecdote curieuse concernant l'œuvre est que seules quelques dizaines d'exemplaires de la première édition ont réellement été distribuées par l'imprimeur en [[Belgique]], la majorité ayant été détruite, rendant ces rares exemplaires particulièrement précieux pour les collectionneurs aujourd'hui.
+
+###### Archives questions
+
+Quel est le titre du recueil poétique écrit par [[Arthur Rimbaud]] publié en 1873, qui représente une rupture avec la poésie traditionnelle de son époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,17 +24,18 @@ questions:
  - A quel compositeur français doit-on la musique du ballet "Coppélia", créé en 1810...
 culture_g_score: 64
 culture_g_justification: "Compositeur français important grâce à Coppélia et Lakmé, mais moins transversal et moins fréquemment interrogé que les figures centrales du classique."
+revue_claude: 2026-12-19
 ---
 
 ![Image de Léo Delibes](https://upload.wikimedia.org/wikipedia/commons/0/02/Leo_Delibes_1888_BNF_Gallica.jpg)
 
 ###### Questions
 
-Quel compositeur français a collaboré avec [[Jules Barbier]] et [[Michel Carré]] pour créer l'opéra comique [[Lakmé]], présenté pour la première fois en 1883 ? <!-- score: 1 -->
+Quel compositeur a créé en 1883 l'opéra ''[[Lakmé]]'', dont l'« Air des clochettes » est un morceau de bravoure pour soprano ?
 
-Quel créateur de musique de ballet a composé [[Coppélia]], une œuvre souvent louée pour son influence sur le monde du ballet et dont la première a eu lieu en 1870 ?
+Quel compositeur des ballets ''[[Coppélia]]'' et ''[[Sylvia ou la Nymphe de Diane|Sylvia]]'' était admiré par Tchaïkovski ?
 
-Quel compositeur a été un contemporain de [[Georges Bizet]] et a également étudié au [[Conservatoire de Paris]], où il a écrit l'opéra [[Le Roi l'a dit]] en 1873 ?
+Quel compositeur a écrit l'opéra-comique ''[[Le roi l'a dit]]'' (1873), avant ''[[Jean de Nivelle (opéra)|Jean de Nivelle]]'' ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Il connaît un succès retentissant avec son opéra-comique "[[Lakmé]]", créé
 Sa musique pour le ballet "[[Coppélia]]", créé en 1870, est également très appréciée et a posé les jalons futurs pour d'autres compositeurs de ballet renommés, tels que [[Tchaïkovski]].  
 
 Un fait étonnant est que [[Léo Delibes]] fut le premier compositeur de ballet à recevoir, en 1881, la décoration de [[Légion d'honneur]], une distinction qui illustre l'importance de sa contribution à la musique française de l'époque.
+
+###### Archives questions
+
+Quel compositeur français a collaboré avec [[Jules Barbier]] et [[Michel Carré]] pour créer l'opéra comique [[Lakmé]], présenté pour la première fois en 1883 ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur a été un contemporain de [[Georges Bizet]] et a également étudié au [[Conservatoire de Paris]], où il a écrit l'opéra [[Le Roi l'a dit]] en 1873 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel créateur de musique de ballet a composé [[Coppélia]], une œuvre souvent louée pour son influence sur le monde du ballet et dont la première a eu lieu en 1870 ? <!-- cm003 remplacée 2026-11-23 -->

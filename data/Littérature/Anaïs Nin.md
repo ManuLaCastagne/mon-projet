@@ -24,6 +24,7 @@ questions:
  - Quel écrivaine américaine née en France raconte sa relation avec Henry Miller ?
 culture_g_score: 63
 culture_g_justification: "Anaïs Nin offre des liens avec les journaux intimes, la littérature érotique et Henry Miller, mais reste une figure de niche."
+revue_claude: 2026-12-20
 ---
 
 
@@ -31,9 +32,9 @@ culture_g_justification: "Anaïs Nin offre des liens avec les journaux intimes, 
 
 ###### Questions
 
-Quel autrice célèbre pour ses journaux intimes a entretenu une relation amoureuse avec [[Henry Miller]] dans les années 1930 ? <!-- score: 5 -->
+Quelle autrice de journaux intimes, née à [[Neuilly-sur-Seine]] en 1903, devint la maîtresse d'[[Henry Miller]] ?
 
-Quel écrivaine connu pour ses écrits érotiques a été le premier à publier un récit du point de vue féminin avec son ouvrage intitulé "[[Delta of Venus]]" en 1977 ? <!-- score: 5 -->
+Quelle écrivaine a rédigé dans les années 1940, pour un dollar la page, les nouvelles érotiques publiées en 1977 sous le titre « [[Delta of Venus]] » ?
 ###### Description
 
 [[Anaïs Nin]] était une écrivaine franco-américaine célèbre pour ses journaux intimes détaillés, qui offrent un aperçu profond et personnel de sa vie et de son environnement créatif. 
@@ -43,3 +44,9 @@ Née en 1903 à [[Neuilly-sur-Seine]], elle a passé une grande partie de sa jeu
 Un fait étonnant à son sujet est qu'elle fut l'une des premières femmes de l'histoire à publier des écrits érotiques sous son nom, défiant les conventions sociales de son époque, ce qui lui a valu une réputation sulfureuse dans le milieu littéraire. 
 
 Elle est décédée à [[Los Angeles]] en 1977, mais ses œuvres continuent d’influencer et d'inspirer la littérature contemporaine, ajoutant à son héritage durable.
+
+###### Archives questions
+
+Quel autrice célèbre pour ses journaux intimes a entretenu une relation amoureuse avec [[Henry Miller]] dans les années 1930 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivaine connu pour ses écrits érotiques a été le premier à publier un récit du point de vue féminin avec son ouvrage intitulé "[[Delta of Venus]]" en 1977 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

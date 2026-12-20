@@ -25,7 +25,7 @@ culture_g_score: 40
 culture_g_justification: "Groupe indie surtout connu pour quelques titres et pour Beth Ditto, avec une présence occasionnelle dans les quiz musicaux."
 questions_tv_archivees:
   - I heard. Formé de 2 filles et un garçon, dont Hannah Billie à la batterie et Brace Paine à la guitare, je connais le succès avec l'album "Standing in the way of control" ainsi qu'avec le tube "Heavy cross". Groupe séparé depuis 2007...
-revue_claude: 2026-11-26
+revue_claude: 2026-12-19
 ---
 ![Image de Gossip](https://upload.wikimedia.org/wikipedia/commons/0/04/TheGossipSBSR.jpg)
 
@@ -37,7 +37,7 @@ Quel groupe américain a publié en 2009 l'album « [[Music for Men]] », dont l
 
 Quel groupe, dont la chanteuse [[Beth Ditto]] avait annoncé la fin en février 2016, s'est de nouveau réuni en 2023 pour l'album « Real Power » ?
 
-I heard. Formé de 2 filles et un garçon, dont Hannah Blilie à la batterie et Brace Paine à la guitare, je connais le succès avec l'album "Standing in the way of control" ainsi qu'avec le tube "Heavy cross". Groupe dont la séparation est annoncée en 2016... <!-- source: tv -->
+Quel groupe, dont Hannah Blilie a repris la batterie, a enregistré avec elle l'album ''Standing in the Way of Control'' ?
 
 ###### Description
 
@@ -56,3 +56,5 @@ Quel morceau, sorti en 2006, a propulsé [[Gossip]] à la reconnaissance interna
 Quel groupe, formé en 1999 à [[Olympia (salle)]] dans l'[[État de Washington]], est connu pour sa musique influencée par le [[punk]] et le [[dance-rock]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel groupe, mené par la charismatique chanteuse [[Beth Ditto]], a joué un rôle clé dans la montée de la musique [[indie]] au milieu des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->
+
+I heard. Formé de 2 filles et un garçon, dont Hannah Blilie à la batterie et Brace Paine à la guitare, je connais le succès avec l'album "Standing in the way of control" ainsi qu'avec le tube "Heavy cross". Groupe dont la séparation est annoncée en 2016... <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

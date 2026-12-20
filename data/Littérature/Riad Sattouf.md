@@ -20,6 +20,7 @@ indice_6 :
   - Le Petit Nicolas
 culture_g_score: 80
 culture_g_justification: "Auteur contemporain très connu pour L’Arabe du futur, à la croisée de la bande dessinée, de l’autobiographie, du cinéma et de la Syrie."
+revue_claude: 2026-12-20
 ---
 ![Image de Riad Sattouf](https://upload.wikimedia.org/wikipedia/commons/7/71/Riad_Sattouf%2C_2017.jpg)
 
@@ -29,7 +30,7 @@ Quel auteur a remporté le [[Fauve d’Or]] au [[Festival International de la Ba
 
 Quel dessinateur et scénariste a publié la série autobiographique "[[L'Arabe du futur]]" dont le premier tome est sorti en [[2014]] ?
 
-Quel créateur originaire de [[France]] et de [[Syrie]] a reçu le [[Prix Goscinny]] en [[2018]] pour sa contribution à la bande dessinée ?
+Quel auteur a reçu le prix René-Goscinny du meilleur scénario pour le premier album des ''Pauvres Aventures de Jérémie'', paru en 2003 ?
 
 ###### Description
 
@@ -40,3 +41,7 @@ Bien qu'il soit surtout connu pour sa série à succès "[[L'Arabe du futur]]", 
 Fait étonnant, grâce à sa série "L'Arabe du futur", il a été l'un des rares auteurs à avoir remporté à trois reprises le Fauve d'Or au [[Festival d'Angoulême]] en [[2015]], [[2016]] et [[2018]], une distinction prestigieuse rarement obtenue par le même auteur en si peu de temps. 
 
 En plus de son talent pour captiver les lecteurs avec ses récits autobiographiques, [[Riad Sattouf]] s'est distingué par sa capacité à aborder avec humour et sensibilité des thèmes complexes tels que l'enfance, la culture et l'identité.
+
+###### Archives questions
+
+Quel créateur originaire de [[France]] et de [[Syrie]] a reçu le [[Prix Goscinny]] en [[2018]] pour sa contribution à la bande dessinée ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,7 @@ questions:
  - En 1892, quel chansonnier est représenté avec son chapeau et son écharpe rouge par Toulous-Lautrec ?
 culture_g_score: 55
 culture_g_justification: "Aristide Bruant relie chanson réaliste, Montmartre, cabaret et Toulouse-Lautrec, mais reste une référence surtout historique et française."
+revue_claude: 2026-12-19
 ---
 
 ![Image de Aristide Bruant](https://upload.wikimedia.org/wikipedia/commons/0/02/Aristide_Bruant_by_Nadar_ca._1898_bw_restored_cut.jpg)
@@ -32,9 +33,9 @@ culture_g_justification: "Aristide Bruant relie chanson réaliste, Montmartre, c
 
 Qui a popularisé la chanson réaliste dans les cabarets de [[Montmartre]], notamment au [[Chat noir]], à partir des années 1880 ? 
 
-Quel artiste, né en 1851, a été peint par [[Henri de Toulouse-Lautrec]] en tenue de manteau noir et écharpe rouge ?
+Quel chansonnier né en 1851 à Courtenay a été portraituré par [[Henri de Toulouse-Lautrec]] ?
 
-Quel chanteur a ouvert le cabaret [[Le Mirliton]] en 1885, où il a élaboré un style de chanson engagé et ironique ? <!-- score: 2 -->
+Quel chansonnier a baptisé son cabaret le Mirliton, où il insultait copieusement ses clients ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Né en 1851 et décédé en 1925, il a été l’un des pionniers de la chanson 
 Fait étonnant, son costume distinctif — un large chapeau, une longue cape noire et une écharpe rouge — a inspiré de nombreux artistes visuels, notamment [[Henri de Toulouse-Lautrec]], qui l’a immortalisé dans une célèbre série d’affiches. 
 
 En 1886, [[Aristide Bruant]] a également établi un record surprenant en devenant le premier chansonnier à publier un recueil de ses chansons, intitulé "Dans la rue", qui compilait des pièces évoquant la vie des pauvres et des marginaux parisiens.
+
+###### Archives questions
+
+Quel artiste, né en 1851, a été peint par [[Henri de Toulouse-Lautrec]] en tenue de manteau noir et écharpe rouge ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chanteur a ouvert le cabaret [[Le Mirliton]] en 1885, où il a élaboré un style de chanson engagé et ironique ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -25,6 +25,7 @@ questions:
  - Dans la pièce "La Vie est "un songe", quel auteur espagnol du 17e...
 culture_g_score: 97
 culture_g_justification: "Auteur de Don Quichotte, référence mondiale de la littérature, très fréquent dans les questions sur l’Espagne, le roman et le Siècle d’or."
+revue_claude: 2026-12-19
 ---
 ![Image de Miguel de Cervantes](https://upload.wikimedia.org/wikipedia/commons/1/18/Monumento_a_Miguel_de_Cervantes_-_01.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "Auteur de Don Quichotte, référence mondiale de la li
 
 Quel écrivain espagnol, né en 1547, est célèbre pour avoir perdu l'usage de sa main gauche lors de la bataille de [[Lépante]] ?
 
-Qui est l'auteur du roman [[Don Quichotte]], publié pour la première fois en 1605, et qui est considéré comme le premier roman moderne ?
+Qui est l'auteur du roman ''[[Don Quichotte]]'', dont le premier tome paraît en 1605 ?
 
 Quel écrivain espagnol a été capturé par des pirates barbaresques en 1575 et détenu en captivité à [[Alger]] pendant cinq ans avant d'être libéré contre rançon ? <!-- score: 5 -->
 
@@ -45,3 +46,7 @@ Né en septembre 1547, à Alcalá de Henares, Cervantes a mené une vie aventure
 Un fait étonnant à son sujet est qu’il a participé à la célèbre bataille de [[Lépante]] en 1571, où il fut gravement blessé, perdant l'usage de sa main gauche, lui valant le surnom de "le manchot de Lépante". 
 
 Cervantes est décédé en avril 1616, une date qui coïncide de manière curieuse avec le décès de [[William Shakespeare]], bien qu'ils ne soient pas morts le même jour, en raison de l'utilisation de calendriers différents en Espagne et en Angleterre.
+
+###### Archives questions
+
+Qui est l'auteur du roman [[Don Quichotte]], publié pour la première fois en 1605, et qui est considéré comme le premier roman moderne ? <!-- cm003 remplacée 2026-11-23 -->

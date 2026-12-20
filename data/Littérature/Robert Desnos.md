@@ -22,6 +22,7 @@ indice_6:
   - camp de Terezín
 culture_g_score: 72
 culture_g_justification: "Poète surréaliste et résistant associé à La Fourmi, à la déportation et à la poésie de la Résistance."
+revue_claude: 2026-12-20
 ---
 ![Image de Robert Desnos](https://upload.wikimedia.org/wikipedia/commons/0/05/Robert_Desnos.jpg)
 
@@ -31,7 +32,7 @@ A quel poète, mort en 1945, doit-on un célèbre texte débutant par "Une Fourm
 
 Quel poète a été reconnu pour son engagement en faveur de la Résistance durant la [[Seconde Guerre mondiale]], ce qui lui valut d'être déporté à [[Buchenwald]] puis [[Terezin]], où il décède en 1945 ?
 
-Qui a publié en 1923 un recueil de "[[poésie automatique]]" qui témoigne de son engagement avec le mouvement [[surréaliste]] et l'idée des [[rêves éveillés]] ? <!-- score: 5 -->
+Quel poète participait de manière éclatante aux expériences de « sommeils » des surréalistes, répondant endormi aux questions ?
 ###### Description
 
 [[Robert Desnos]] est un poète français emblématique du mouvement surréaliste, né en 1900 à [[Paris]]. 
@@ -41,3 +42,7 @@ Au cours des années 1920, il se distingue par ses séances de "poésie automati
 Un fait étonnant à son sujet est que Desnos fut l'un des seuls surréalistes à être reconnu pour son engagement en faveur de la Résistance durant la [[Seconde Guerre mondiale]], ce qui lui valut d'être déporté à [[Buchenwald]] puis [[Terezin]], où il décède en 1945. 
 
 En plus de son engagement et de sa poésie, il a également travaillé dans le milieu de la radio, où ses émissions ludiques et originales ont conquis les auditeurs des années 1930.
+
+###### Archives questions
+
+Qui a publié en 1923 un recueil de "[[poésie automatique]]" qui témoigne de son engagement avec le mouvement [[surréaliste]] et l'idée des [[rêves éveillés]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

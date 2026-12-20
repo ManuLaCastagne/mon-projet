@@ -22,6 +22,7 @@ indice_6:
   - aventure amoureuse et historique
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Giono, régulièrement relié au choléra, à la Provence historique, à son héros Angelo et à l’adaptation de Rappeneau."
+revue_claude: 2026-12-20
 ---
 ![Image de Le Hussard sur le toit](https://upload.wikimedia.org/wikipedia/commons/1/1c/Le_Correspondant_%28IA_lecorrespondant55unse%29.pdf)
 
@@ -31,7 +32,7 @@ En 1951, quel roman de [[Jean Giono]] met en scène le colonel Angelo Pardi dans
 
 Quel roman de [[Jean Giono]], publié en 1951, raconte les péripéties de [[Angelo Pardi]] pendant une épidémie de choléra en [[Provence]] ?
 
-Dans quel livre retrouve-t-on le personnage d'[[Angelo Pardi]], cavalier piémontais, errant dans le sud de la France au début du XIXe siècle ?
+Dans quel roman Angelo Pardi, jeune aristocrate carbonaro italien, rencontre-t-il Pauline de Théus ?
 
 Quel ouvrage, adapté au cinéma par [[Jean-Paul Rappeneau]] en 1995, se déroule dans le contexte historique des épidémies de choléra de 1832 ?
 
@@ -44,3 +45,7 @@ Le livre suit les aventures du jeune et audacieux hussard italien [[Angelo Pardi
 Ce qui est peu connu, c'est que cette œuvre a inspiré une adaptation cinématographique en 1995, réalisée par [[Jean-Paul Rappeneau]], et ce film a détenu à l'époque le record du budget le plus élevé pour une production française, soit 160 millions de francs français.
 
 *Le Hussard sur le toit* est également célèbre pour ses descriptions visuelles poignantes du paysage provençal, qui témoigne de l'amour de [[Giono]] pour sa région natale, transformant le roman en un hommage littéraire à la beauté et aux défis du Sud de la France.
+
+###### Archives questions
+
+Dans quel livre retrouve-t-on le personnage d'[[Angelo Pardi]], cavalier piémontais, errant dans le sud de la France au début du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

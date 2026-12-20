@@ -24,6 +24,7 @@ questions:
  - En 1977, dans quelle chanson Umberto Tozzi répète-t-il 57 fois  la même déclaration d'amour  en italien?
 culture_g_score: 73
 culture_g_justification: "Tube international d'Umberto Tozzi, régulièrement utilisé pour les questions de chanson italienne, de reprises et de succès multilingues."
+revue_claude: 2026-12-19
 ---
 ![Image de Ti amo](https://upload.wikimedia.org/wikipedia/commons/2/2e/Ti_Amo%2C_Metropol_2009_%2826%29.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Tube international d'Umberto Tozzi, régulièrement ut
 
 Quelle chanson célèbre interprétée par [[Umberto Tozzi]] en 1977 a été un grand succès en [[Italie]] et dans le monde entier ?
 
-Quel titre de chanson du genre [[ballade italienne]], sorti en 1977, a été repris par de nombreux artistes dans plusieurs langues ?
+Quelle chanson d'[[Umberto Tozzi]] a été adaptée en anglais par [[Laura Branigan]] en 1984 ?
 
-Quel hit de 1977 a permis à [[Umberto Tozzi]] de se faire connaître en dehors de l'[[Italie]] et constitue l'une de ses œuvres les plus emblématiques ?
+Quelle chanson d'[[Umberto Tozzi]] a-t-il chantée en duo avec [[Monica Bellucci]] pour le film ''[[Astérix et Obélix : Mission Cléopâtre]]'' (2002) ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Un fait étonnant concernant cette chanson est qu'elle a inspiré une version en
 Elle fut une des premières chansons italiennes à connaître un tel succès hors des frontières de l'Italie, un exploit pour l'époque où les barrières linguistiques étaient plus présentes dans l'industrie musicale. 
 
 Enfin, cette composition illustre parfaitement la capacité de [[Umberto Tozzi]] à créer des mélodies qui transcendent les langues, cimentant ainsi sa réputation d'auteur-compositeur de talent.
+
+###### Archives questions
+
+Quel hit de 1977 a permis à [[Umberto Tozzi]] de se faire connaître en dehors de l'[[Italie]] et constitue l'une de ses œuvres les plus emblématiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel titre de chanson du genre [[ballade italienne]], sorti en 1977, a été repris par de nombreux artistes dans plusieurs langues ? <!-- cm003 remplacée 2026-11-23 -->

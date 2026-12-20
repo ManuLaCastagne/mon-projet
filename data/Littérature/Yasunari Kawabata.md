@@ -22,6 +22,7 @@ indice_6:
   - 1968
 culture_g_score: 64
 culture_g_justification: "Premier Nobel japonais de littérature et auteur de Pays de neige, il est important mais moins immédiatement connu du grand public occidental."
+revue_claude: 2026-12-20
 ---
 ![Image de Yasunari Kawabata](https://upload.wikimedia.org/wikipedia/commons/b/b5/Yasunari_Kawabata_1938.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Premier Nobel japonais de littérature et auteur de Pa
 
 Quel auteur japonais a reçu le [[Prix Nobel de littérature]] en 1968, devenant ainsi le premier écrivain japonais à recevoir cette distinction ?
 
-Qui est l'auteur de [[Pays de neige]], un roman classique de la littérature japonaise publié pour la première fois en 1937 ? <!-- score: 4 -->
+Qui est l'auteur de [[Pays de neige]], roman écrit entre 1935 et 1947 ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Il est également important de noter que malgré sa reconnaissance mondiale, Yas
 [[Yasunari Kawabata]], né en 1899 à [[Osaka]], est un écrivain japonais de renommée internationale, reconnu pour la délicatesse de sa prose et la profondeur de ses thèmes. <!-- cm043 corrigée 2026-12-10 -->
 
 Il est également important de noter que malgré sa reconnaissance mondiale, [[Yasunari Kawabata]] a malheureusement choisi de mettre fin à ses jours en 1972 dans des circonstances qui restent encore aujourd'hui entourées de mystère. <!-- cm043 corrigée 2026-12-10 -->
+
+###### Archives questions
+
+Qui est l'auteur de [[Pays de neige]], un roman classique de la littérature japonaise publié pour la première fois en 1937 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

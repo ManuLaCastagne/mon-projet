@@ -22,6 +22,7 @@ indice_6:
   - auteur américain
 culture_g_score: 67
 culture_g_justification: "Écrivain américain contemporain majeur, relié à plusieurs romans célèbres, au western, au cinéma et au prix Pulitzer, mais moins universel que les classiques anciens."
+revue_claude: 2026-12-20
 ---
 ![Image de Cormac McCarthy](https://upload.wikimedia.org/wikipedia/commons/7/7f/Cormac_McCarthy_%28Child_of_God_author_portrait_-_high-res%29.jpg)
 
@@ -31,7 +32,7 @@ Quel écrivain américain, surtout connu pour son roman post-apocalyptique [[The
 
 Quel auteur, connu pour son style minimaliste et ses dialogues dépouillés, a écrit le roman [[No Country for Old Men]], qui a été adapté en film en 2007 par les [[frères Coen]] ?
 
-Quel romancier de l'œuvre [[Blood Meridian]], considéré comme un chef-d'œuvre par de nombreux critiques littéraires, a été nommé l'un des plus grands écrivains américains contemporains et est décédé en 2023 ? <!-- score: 4 -->
+Quel romancier, auteur de ''[[Méridien de sang]]'', est mort le 13 juin 2023 ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ Il a reçu le [[Prix Pulitzer]] de la fiction en 2007 pour son roman « [[The Ro
 Un fait étonnant est que [[McCarthy]] a vécu en reclus et évité les interviews publiques pendant la majeure partie de sa vie, acceptant seulement de participer à [[Oprah Winfrey]]'s Book Club en 2007, ce qui représente une de ses rares apparitions médiatiques.
 
 Un autre fait notable est que son roman « [[Blood Meridian]] » est souvent cité comme un des meilleurs ouvrages de langue anglaise du 20ème siècle, une reconnaissance qui a solidifié sa place dans le panthéon littéraire.
+
+###### Archives questions
+
+Quel romancier de l'œuvre [[Blood Meridian]], considéré comme un chef-d'œuvre par de nombreux critiques littéraires, a été nommé l'un des plus grands écrivains américains contemporains et est décédé en 2023 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

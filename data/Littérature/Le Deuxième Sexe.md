@@ -24,16 +24,17 @@ questions:
  - Traduit en anglais en 1953, c'est aux Etats-Unis que je gagnerai mon statut de livre fondateur du féminisme...
 culture_g_score: 92
 culture_g_justification: "Essai fondateur de Simone de Beauvoir, central pour le féminisme, la philosophie, la sociologie et l’histoire intellectuelle contemporaine."
+revue_claude: 2026-12-20
 ---
 ![Image de Le Deuxième Sexe](https://upload.wikimedia.org/wikipedia/commons/9/99/Le_deuxi%C3%A8me_sexe.jpg)
 
 ###### Questions
 
-Quel ouvrage publié en 1949 par [[Simone de Beauvoir]] est considéré comme une pierre angulaire du mouvement féministe en explorant la condition féminine?
+Quel essai de [[Simone de Beauvoir]], publié en 1949, s'est vendu à environ 500 000 exemplaires en France ?
 
-Quel livre de [[Simone de Beauvoir]] a été inclus dans la liste des 100 meilleurs livres de non-fiction de tous les temps par le [[Guardian]] en 2011?
+Quel essai de [[Simone de Beauvoir]] contient la phrase « On ne naît pas femme : on le devient » ?
 
-Quel essai philosophique a introduit le célèbre concept de "l'autre" pour décrire la situation des femmes et a été écrit par [[Simone de Beauvoir]]?
+Quel essai de [[Simone de Beauvoir]], paru en deux tomes chez Gallimard, a été inscrit à l'[[Index librorum prohibitorum]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Considéré comme l'un des textes fondateurs du féminisme contemporain, ce livr
 Ce qui est peu connu, c’est que l'œuvre a été initialement censurée par le Vatican en 1956, figurant au sein de l'[[Index Librorum Prohibitorum]], une liste d'ouvrages interdits par l'[[Église catholique]].
 
 En 1999, pour célébrer son cinquantième anniversaire, *Le Deuxième Sexe* a été désigné comme l'un des 100 livres du siècle par l'hebdomadaire français [[Le Monde (journal)]], soulignant son impact durable sur la pensée moderne.
+
+###### Archives questions
+
+Quel ouvrage publié en 1949 par [[Simone de Beauvoir]] est considéré comme une pierre angulaire du mouvement féministe en explorant la condition féminine? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre de [[Simone de Beauvoir]] a été inclus dans la liste des 100 meilleurs livres de non-fiction de tous les temps par le [[Guardian]] en 2011? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel essai philosophique a introduit le célèbre concept de "l'autre" pour décrire la situation des femmes et a été écrit par [[Simone de Beauvoir]]? <!-- cm003 remplacée 2026-11-23 -->
