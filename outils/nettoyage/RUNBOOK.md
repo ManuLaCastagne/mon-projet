@@ -177,6 +177,11 @@ seulement 152 fois 2022, puis 37 fois 2025. Les jeux TV interrogent pourtant sur
   connaissances de Claude s'arrêtent mi-2026 : **tout événement postérieur doit être lu en ligne**, jamais supposé.
   Questions selon les « Règles de rédaction » ; l'année figure dans la question (« Quel roman reçoit le prix Goncourt en 2026 ? »).
   Passe dans la PR des créations, avec un bloc « Actualité » dans le compte rendu.
+  **Pas de conflit avec le nettoyage de la même nuit** (décision du PO du 21/12/2026, après les conflits de #69) : avant de
+  toucher une fiche existante (balise, questions, rattrapage, contrôle des « actuels »), vérifier qu'elle n'est pas modifiée
+  par la branche de nettoyage de la nuit (`git diff --name-only origin/main...origin/cm003/nettoyage`, et la PR de nettoyage
+  encore ouverte s'il y en a une). Si c'est le cas, la laisser pour la veille suivante et la noter dans le compte rendu
+  (« reportée : modifiée par le nettoyage »). Les fiches nouvelles ne sont pas concernées.
 - **Domaines suivis** (sélection proposée au PO le 15/12/2026 ; la fusion de cette section vaut confirmation) :
   - prix littéraires et culturels : Goncourt, Renaudot, Femina, Médicis, Interallié, Grand prix du roman de l'Académie
     française, Fauve d'or et Grand prix d'Angoulême, Pritzker ;
