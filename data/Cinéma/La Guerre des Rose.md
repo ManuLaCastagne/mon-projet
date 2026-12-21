@@ -20,7 +20,8 @@ indice_6:
   - Maison luxueuse
 culture_g_score: 60
 culture_g_justification: "Comédie noire connue pour son trio d'acteurs et sa guerre conjugale, mais moins essentielle que les grands classiques américains."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-21
+actualite: 2025
 ---
 ![[Pasted image 20260113162521.png]]
 ###### Questions
