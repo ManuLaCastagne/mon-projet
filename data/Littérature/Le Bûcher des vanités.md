@@ -24,6 +24,7 @@ questions:
  - Quel roman de Tom Wolfe, publié en 1987, met en scène la chute d'un financier de Wall Street?
 culture_g_score: 59
 culture_g_justification: "Le Bûcher des vanités est un roman américain notable, associé à la satire de Wall Street et à son adaptation cinématographique, mais assez spécialisé."
+revue_claude: 2026-12-21
 ---
 ![Image de Le Bûcher des vanités](https://upload.wikimedia.org/wikipedia/commons/d/d2/A_Bonfire_of_the_Vanities_ot_Another_Reformation_-_JM_Staniforth.png)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Le Bûcher des vanités est un roman américain notabl
 
 Quel roman controversé de [[Tom Wolfe]], publié en 1987, critique la société new-yorkaise des années 1980 à travers le prisme d'un scandale judiciaire?
 
-Quelle œuvre littéraire a inspiré le titre d'un célèbre film de 1990 réalisé par [[Brian De Palma]], avec [[Tom Hanks]] et [[Melanie Griffith]] dans les rôles principaux?
+Quel roman a été adapté au cinéma en 1990 par [[Brian De Palma]], avec [[Tom Hanks]] et [[Melanie Griffith]] ?
 
-Quel livre est reconnu pour son exploration de la cupidité et de l'arrogance dans la finance, souvent comparé au roman [[Les Liaisons dangereuses]] de [[Choderlos de Laclos]] pour sa satire sociale?
+Dans quel roman un trader de [[Wall Street]] voit-il sa vie s'effondrer après un accident de la route dans le [[Bronx]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Le livre est particulièrement célèbre pour sa critique acerbe de l'excès et 
 Fait étonnant : [[Le Bûcher des vanités]] a marqué un record en 1987 en tant que l'un des premiers best-sellers à atteindre le sommet des ventes grâce à une campagne de marketing avant même sa publication, un exploit assez rare à l'époque pour une œuvre de fiction. 
 
 L'œuvre a été immortalisée par une adaptation cinématographique en 1990 réalisée par [[Brian De Palma]], bien que le film n'ait pas rencontré le même succès que le livre.
+
+###### Archives questions
+
+Quelle œuvre littéraire a inspiré le titre d'un célèbre film de 1990 réalisé par [[Brian De Palma]], avec [[Tom Hanks]] et [[Melanie Griffith]] dans les rôles principaux? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel livre est reconnu pour son exploration de la cupidité et de l'arrogance dans la finance, souvent comparé au roman [[Les Liaisons dangereuses]] de [[Choderlos de Laclos]] pour sa satire sociale? <!-- cm003 remplacée 2026-11-23 -->

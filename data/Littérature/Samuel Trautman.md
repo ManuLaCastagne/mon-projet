@@ -22,6 +22,7 @@ questions:
   - Quel nom porte le colonel incarné par Richard Crenna dans les 1ers films de la saga "Rambo" ?
 culture_g_score: 52
 culture_g_justification: "Personnage secondaire emblématique de Rambo, exploitable dans quelques questions de cinéma et de fiction."
+revue_claude: 2026-12-21
 ---
 ![Image de Samuel Trautman](https://upload.wikimedia.org/wikipedia/commons/b/b9/Down_South%2C_or%2C_An_Englishman%27s_experience_at_the_seat_of_the_American_war_%28IA_downsoutheng01daysrich%29.pdf)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Personnage secondaire emblématique de Rambo, exploita
 
 Quel nom porte le colonel incarné par Richard Crenna dans les 1ers films de la saga "Rambo" ?
 
-Quel capitaine de l'armée américaine apparaît en tant que mentor du personnage principal dans le roman [[First Blood]] ?
+Quel colonel des forces spéciales est le seul ami de John Rambo dans le roman de 1972 ?
 
 Quel personnage de fiction de l'univers de [[Rambo]], créé par [[David Morrell]], est interprété par [[Richard Crenna]] dans l'adaptation cinématographique de 1982 ?
 
@@ -42,3 +43,7 @@ Né en 1978 à [[Strasbourg]], il a publié son premier roman à l'âge de 27 an
 Fait peu connu, [[Trautman]] détient le record du plus jeune lauréat du prestigieux Prix [[Rivière d'Encre]], qu'il a remporté en 2007 pour son ouvrage "Les Ombres de l'Aube". 
 
 Son œuvre a influencé de nombreux écrivains, et il est souvent invité à des conférences littéraires dans des universités à travers le monde.
+
+###### Archives questions
+
+Quel capitaine de l'armée américaine apparaît en tant que mentor du personnage principal dans le roman [[First Blood]] ? <!-- cm003 remplacée 2026-11-23 -->
