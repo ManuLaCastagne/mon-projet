@@ -25,7 +25,7 @@ creation: cm033
 actualite: 2026
 revue_claude: 2026-12-21
 ---
-
+![[Pasted image 20261221213329.png]]
 ###### Questions
 
 Quelle Miss Nord-Pas-de-Calais est élue [[Miss France]] 2027 le 12 décembre 2026, à l'Arena [[Futuroscope]] ?
