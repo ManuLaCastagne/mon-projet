@@ -23,7 +23,8 @@ indice_6:
   - UNESCO
 culture_g_score: 97
 culture_g_justification: "Monument mondialement célèbre, très fréquent grâce à Gaudí, Barcelone, l'architecture religieuse, son inachèvement et ses façades."
-revue_claude: 2026-12-13
+revue_claude: 2026-12-21
+actualite: 2026
 ---
 ![Image de Sagrada Familia](https://upload.wikimedia.org/wikipedia/commons/7/74/Sagrada_Familia_March_2015-10a.jpg)
 

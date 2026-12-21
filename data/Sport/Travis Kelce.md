@@ -21,7 +21,8 @@ indice_6 :
   - NFL
 culture_g_score: 64
 culture_g_justification: "Star de la NFL devenue très médiatisée, notamment par son lien avec Taylor Swift, mais encore peu centrale dans la culture générale francophone."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-21
+actualite: 2026
 ---
 ![Image de Travis Kelce](https://upload.wikimedia.org/wikipedia/commons/8/87/Travis_Kelce_2021.jpg)
 

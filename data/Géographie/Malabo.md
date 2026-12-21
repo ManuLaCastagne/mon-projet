@@ -24,7 +24,8 @@ indice_6 :
   - Héberge l'aéroport international de Bioko
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit État africain peu connu, principalement interrogée pour la Guinée équatoriale, Bioko et son passé colonial espagnol."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-21
+actualite: 2026
 ---
 ![Image de Malabo](https://upload.wikimedia.org/wikipedia/commons/6/6d/Calle_Santa_Isabel_in_Toledo._Spain.jpg)
 

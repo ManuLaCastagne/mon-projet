@@ -19,7 +19,8 @@ indice_6:
   - Festival de Cannes 2024
 culture_g_score: 44
 culture_g_justification: "Succès français récent, encore trop contemporain et principalement cinématographique pour constituer une priorité générale."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-21
+actualite: 2025
 ---
 
 ![Image de L'Amour Ouf]()

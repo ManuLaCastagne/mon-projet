@@ -20,6 +20,7 @@ indice_6 :
   - Illustratrice française
 culture_g_score: 23
 culture_g_justification: "Autrice de bande dessinée reconnue dans son milieu, mais encore trop spécialisée pour être prioritaire en culture générale."
+actualite: 2025
 revue_claude: 2026-12-21
 ---
 ![Image de Anouk Ricard](https://upload.wikimedia.org/wikipedia/commons/b/b7/Anouk_Ricard.jpg)
