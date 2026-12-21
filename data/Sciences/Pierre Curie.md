@@ -23,7 +23,8 @@ questions:
 culture_g_score: 97
 culture_g_justification: "Figure scientifique mondialement connue, reliée à Marie Curie, à la radioactivité, à la piézoélectricité et au prix Nobel."
 ---
-![Image de Pierre Curie](https://upload.wikimedia.org/wikipedia/commons/2/23/Nobel_Pierre_et_Marie_Curie_1.jpg)
+![Image de Pierre Curie](https://upload.wikimedia.org/wikipedia/commons/d/db/Pierre_Curie_by_Dujardin_c1906.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/23/Nobel_Pierre_et_Marie_Curie_1.jpg -->
 
 ###### Questions
 

@@ -25,7 +25,7 @@ culture_g_score: 56
 culture_g_justification: "Pionnier essentiel du cinéma comique muet, mais son identification relève davantage de l’histoire du cinéma que de la littérature."
 questions_tv_archivees:
   - Quel acteur comique français ayant connu le succès dès les années 1910, a rejoint Cinéma/Hollywood, y tournant notamment "L'Etroit Mousquetaire", en un seul mot, étroit, en 1922?
-revue_claude: 2026-11-30
+revue_claude: 2026-12-21
 ---
 ![Image de Max Linder](https://upload.wikimedia.org/wikipedia/commons/d/d4/Max_Linder_c1917.jpg)
 
@@ -37,7 +37,7 @@ Quel acteur réalise et joue en 1921 [[Sept Ans de malheur (film, 1921)|Sept Ans
 
 Quel pionnier du burlesque muet, mort en 1925, a inspiré [[Charlie Chaplin]] pour créer [[Charlot]] ?
 
-Quel acteur comique français, célèbre dès les années 1910, part à Hollywood où il tourne notamment [[L'Étroit Mousquetaire]] en 1922 ? <!-- source: tv -->
+Quel acteur comique français repart fin 1919 à [[Hollywood]], où il réalise « [[L'Étroit Mousquetaire]] », qu'il tenait pour son meilleur film ?
 
 ###### Description
 
@@ -56,3 +56,5 @@ Dans quelle nouvelle publiée en 1921 par [[Max Linder]] peut-on découvrir sa f
 Quel ouvrage autobiographique inachevé de [[Max Linder]] révélé au public en 1934 met en lumière ses interactions avec des figures littéraires de son époque ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel court essai de [[Max Linder]] publié en 1914, explore-t-il les parallèles entre les techniques de narration cinématographiques et les styles littéraires modernes de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur comique français, célèbre dès les années 1910, part à Hollywood où il tourne notamment [[L'Étroit Mousquetaire]] en 1922 ? <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

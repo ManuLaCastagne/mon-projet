@@ -24,6 +24,7 @@ questions:
  - Le 2 août 2020, quel écrivain italien, déjà auteur des romans "Montedidio" et "Noyau d'olive", a sorti celui intitulé "Impossible"?
 culture_g_score: 51
 culture_g_justification: "Écrivain italien engagé et polyvalent, mais référence relativement spécialisée malgré ses prix et son parcours singulier."
+revue_claude: 2026-12-21
 ---
 ![Image de Erri de Luca](https://upload.wikimedia.org/wikipedia/commons/c/ce/Erri_De_Luca-Trento_Film_Festival.JPG)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Écrivain italien engagé et polyvalent, mais référe
 
 Quel écrivain italien, ancien ouvrier et militant, a remporté le [[Prix Fémina Étranger]] en 2002 pour son livre « Montedidio » ?
 
-Quel auteur originaire de [[Naples]], connu pour ses engagements politiques, a travaillé comme traducteur de la [[Bible]] en hébreu ancien ?
+Quel écrivain napolitain apprend l'[[hébreu]] pour traduire chaque matin des passages de l'[[Ancien Testament]] ?
 
-Quelle figure littéraire a participé activement à la logistique humanitaire pendant les guerres de l'ex-[[Yougoslavie]] dans les années 1990 tout en poursuivant sa carrière d'écrivain ?
+Quel écrivain italien est chauffeur de camion dans des convois humanitaires pendant la guerre de [[Bosnie-Herzégovine]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Avant de devenir un auteur reconnu, [[de Luca]] a mené une vie riche en expéri
 Il est étonnant de savoir que [[de Luca]] a appris l'hébreu de façon autodidacte avant de traduire certains livres de la Bible, tels que l'Exode, sans jamais avoir pris de cours formel, ce qui est un exploit reconnu dans le milieu littéraire.
 
 En 2013, il est accusé d'incitation au sabotage à cause de ses déclarations sur le projet de ligne ferroviaire à grande vitesse Lyon-Turin, une affaire qui a renforcé son image d'écrivain engagé.
+
+###### Archives questions
+
+Quel auteur originaire de [[Naples]], connu pour ses engagements politiques, a travaillé comme traducteur de la [[Bible]] en hébreu ancien ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle figure littéraire a participé activement à la logistique humanitaire pendant les guerres de l'ex-[[Yougoslavie]] dans les années 1990 tout en poursuivant sa carrière d'écrivain ? <!-- cm003 remplacée 2026-11-23 -->

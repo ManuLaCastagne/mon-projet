@@ -24,6 +24,7 @@ questions:
  - En 1934, quel écrivain américain âgé de 43 ans fait scandale avec son 1er roman "Tropique du Cancer"?
 culture_g_score: 60
 culture_g_justification: "Auteur marquant de la littérature américaine du XXe siècle, utile pour la censure, l'autobiographie et la Beat Generation, sans être incontournable."
+revue_claude: 2026-12-21
 ---
 ![Image de Henry Miller](https://upload.wikimedia.org/wikipedia/commons/0/0f/Henry_Miller_1940.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Auteur marquant de la littérature américaine du XXe 
 
 Dans son roman [[Tropique du Cancer]], publié en 1934, quel auteur explore des thèmes controversés tels que la sexualité et l'errance à Paris ?
 
-Quel écrivain américain, né en 1891 et mort en 1980, est célèbre pour son style autobiographique et ses œuvres souvent censurées aux États-Unis ?
+Quel écrivain américain, né à [[New York]] en 1891 et mort en 1980, a vu tous ses romans censurés pour obscénité aux États-Unis ?
 
-Qui est l'auteur du livre [[Sexus]], publié pour la première fois en 1949, qui fait partie de la trilogie semi-autobiographique censée décrire sa vie à [[New York]] ?
+Quel écrivain publie à Paris en 1949 « Sexus », premier volet de « La Crucifixion en rose » ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Miller, qui a vécu à [[Paris]] dans les années 1930, a dû faire face à la c
 Fait étonnant, le roman "Tropique du Cancer" a été considéré comme un tournant majeur dans la bataille pour la liberté d'expression, et son interdiction a duré 30 ans, de 1934 à 1964. 
 
 En 1976, [[Henry Miller]] a reçu le [[National Institute of Arts and Letters]] Gold Medal for Fiction, reconnaissant son influence durable et son rôle novateur dans la littérature mondiale.
+
+###### Archives questions
+
+Quel écrivain américain, né en 1891 et mort en 1980, est célèbre pour son style autobiographique et ses œuvres souvent censurées aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est l'auteur du livre [[Sexus]], publié pour la première fois en 1949, qui fait partie de la trilogie semi-autobiographique censée décrire sa vie à [[New York]] ? <!-- cm003 remplacée 2026-11-23 -->

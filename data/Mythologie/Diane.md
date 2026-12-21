@@ -17,6 +17,7 @@ indice_6:
   - Artemis
 culture_g_score: 80
 culture_g_justification: "Déesse romaine majeure, identifiable par son équivalence avec Artémis et ses nombreux attributs mythologiques."
+revue_claude: 2026-12-21
 ---
 ![Image de Diane](https://upload.wikimedia.org/wikipedia/commons/6/67/Boucher_Diane_sortant_du_bain_Louvre_2712.jpg)
 
@@ -28,9 +29,9 @@ Quelle déesse latine a été représentée surprise au bain par [[Actéon]] sur
 
 Quel est le nom de la déesse romaine de la chasse, identifiée à [[Artémis]] dans la [[mythologie grecque]] ?
 
-Quelle déesse, sœur jumelle de [[Phoebus]] et assimilée à la Lune, était la protectrice des jeunes filles dans la [[mythologie romaine]] ?
+Quelle déesse, fille de Latone et de [[Jupiter (mythologie)|Jupiter]], est la sœur jumelle d'[[Apollon]] ?
 
-Qui est la déesse vénérée depuis au moins le VIe siècle av. J.-C. dont le temple principal se trouvait sur l'[[Aventin]] à [[Rome]] ? <!-- score: 4 -->
+Quelle déesse romaine était fêtée le 13 août, jour anniversaire de son temple de l'[[Aventin]] ?
 
 ###### Description
 
@@ -42,3 +43,8 @@ Un fait étonnant sur [[Diane]] est que, selon la légende, elle aurait pu accou
 
 Son temple le plus célèbre, le [[Sanctuaire de Diane à Éphèse]], était l'une des [[Sept Merveilles du Monde Antique]], achevé en [[-550]], illustrant l'importance de son culte à travers les siècles.
 
+###### Archives questions
+
+Quelle déesse, sœur jumelle de [[Phoebus]] et assimilée à la Lune, était la protectrice des jeunes filles dans la [[mythologie romaine]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est la déesse vénérée depuis au moins le VIe siècle av. J.-C. dont le temple principal se trouvait sur l'[[Aventin]] à [[Rome]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

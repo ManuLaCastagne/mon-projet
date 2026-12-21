@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Pape contemporain très connu, associé à sa démission exceptionnelle, à Jean-Paul II et à plusieurs enjeux de l’Église moderne."
 revue_claude: 2026-12-03
 ---
-![Image de Benoît XVI](https://upload.wikimedia.org/wikipedia/commons/f/f9/CoA_Benedict_XVI_Florence.jpg)
+![Image de Benoît XVI](https://upload.wikimedia.org/wikipedia/commons/8/80/Papst_Benedikt_XVI_in_Berlin_2011.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f9/CoA_Benedict_XVI_Florence.jpg -->
 
 ###### Questions
 

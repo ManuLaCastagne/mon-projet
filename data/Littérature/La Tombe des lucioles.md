@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 35
 culture_g_justification: "Nouvelle surtout connue par son adaptation animée du Studio Ghibli ; le texte lui-même est moins cité dans les quiz que le film."
 creation: cm033
-revue_claude: 2026-12-14
+revue_claude: 2026-12-21
 ---
 
 ###### Questions
