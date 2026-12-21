@@ -13,7 +13,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Télévision/Shana Mendes.md",
+                "file": "Cinéma/La Couleur pourpre.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -177,12 +177,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Télévision/Shana Mendes.md",
+                "file": "Cinéma/La Couleur pourpre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shana Mendes"
+              "title": "La Couleur pourpre"
             }
           },
           {
@@ -378,8 +378,11 @@
   },
   "active": "4b4a1ded1233cb8f",
   "lastOpenFiles": [
-    "Culture générale/Hinaupoko Devèze.md",
+    "attachments/Pasted image 20261221214143.png",
+    "Cinéma/The Father.md",
+    "attachments/Pasted image 20261221213659.png",
     "Télévision/Shana Mendes.md",
+    "Culture générale/Hinaupoko Devèze.md",
     "attachments/Pasted image 20261221213329.png",
     "Littérature/Anouk Ricard.md",
     "Cinéma/Monsieur Klein.md",
@@ -396,7 +399,6 @@
     "Histoire/Révolution française.md",
     "Cinéma/Usual Suspects.md",
     "Cinéma/Un cœur en hiver.md",
-    "Cinéma/The Father.md",
     "Cinéma/Shakespeare in Love.md",
     "Cinéma/Robert Mitchum.md",
     "Cinéma/Melancholia.md",
@@ -405,7 +407,6 @@
     "Cinéma/Encanto.md",
     "Cinéma/(I've Had) The Time of My Life.md",
     "attachments/Pasted image 20261210204032.png",
-    "Cinéma/La Mort aux Trousses.md",
     "attachments/Pasted image 20261210203756.png",
     "attachments/Pasted image 20261210203704.png",
     "attachments/Pasted image 20261210203240.png",
@@ -413,7 +414,6 @@
     "attachments/Pasted image 20261210123511.png",
     "attachments/Pasted image 20261210122829.png",
     "attachments/Pasted image 20261210122718.png",
-    "attachments/Pasted image 20261210122610.png",
     "Culture_G",
     "Culture générale/Sans titre 4.base",
     "Culture générale/Sans titre 3.base",

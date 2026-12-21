@@ -25,7 +25,7 @@ culture_g_justification: "Film récent largement primé, en particulier pour Ant
 creation: cm033
 revue_claude: 2026-12-11
 ---
-
+![[Pasted image 20261221213659.png]]
 ###### Questions
 
 Quel film de [[Florian Zeller]], sorti en 2020, adapte sa propre pièce de théâtre sur un vieil homme qui perd peu à peu ses repères ?

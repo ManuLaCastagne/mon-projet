@@ -22,8 +22,7 @@ culture_g_score: 80
 culture_g_justification: "Classique de Spielberg et adaptation littéraire majeure, mobilisable autour de la ségrégation, d'Alice Walker, de Whoopi Goldberg et des Oscars."
 revue_claude: 2026-12-08
 ---
-![Image de La Couleur pourpre]()
-
+![[Pasted image 20261221214143.png]]
 ###### Questions
 
 Quel film de [[Steven Spielberg]], sorti en 1985, adapte le roman d'[[Alice Walker]] récompensé par le prix Pulitzer ?
