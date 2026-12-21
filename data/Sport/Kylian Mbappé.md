@@ -21,7 +21,8 @@ indice_6 :
   - AS Monaco
 culture_g_score: 92
 culture_g_justification: "Vedette mondiale du football et champion du monde français, très fréquent dans les questions sur le PSG, les Bleus et les records de jeunesse."
-revue_claude: 2026-12-12
+revue_claude: 2026-12-21
+actualite: 2026
 ---
 ![Image de Kylian Mbappé](https://upload.wikimedia.org/wikipedia/commons/e/e5/Kylian_Mbapp%C3%A9_2018.jpg)
 
@@ -32,6 +33,8 @@ Quel joueur français, buteur à quatre reprises lors de la Coupe du monde 2018,
 Quel attaquant inscrit un triplé en finale de la Coupe du monde 2022, le premier depuis l'Anglais [[Geoff Hurst]] ?
 
 Quel sportif français est devenu le premier athlète à remporter le trophée [[Kopa]] pour le meilleur jeune joueur de moins de 21 ans, introduit lors de la cérémonie du [[Ballon d'Or]] en 2018 ?
+
+Quel attaquant français termine meilleur buteur de la [[Coupe du monde de football 2026]] avec dix buts, avant d'être deuxième du [[Ballon d'or]] 2026 ? <!-- cm063 actualité 2026-12-21 -->
 
 ###### Description
 

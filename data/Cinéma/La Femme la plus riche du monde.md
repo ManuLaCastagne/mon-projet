@@ -20,6 +20,8 @@ indice_6:
   - Actions L'Oréal
 culture_g_score: 20
 culture_g_justification: "Production de 2025 inspirée d'une affaire connue, mais trop récente et trop peu établie pour être rentable dans un entraînement généraliste."
+actualite: 2025
+revue_claude: 2026-12-21
 ---
 ![Image de La Femme la plus riche du monde]()
 

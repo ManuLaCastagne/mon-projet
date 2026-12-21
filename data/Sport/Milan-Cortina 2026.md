@@ -19,6 +19,8 @@ indice_6:
   - stations de ski alpines
 culture_g_score: 47
 culture_g_justification: "Édition olympique récente et identifiable, mais encore peu ancrée dans les quiz et limitée à quelques faits événementiels."
+actualite: 2026
+revue_claude: 2026-12-21
 ---
 ![Image de Milan-Cortina 2026](https://upload.wikimedia.org/wikipedia/commons/f/fc/Milan-Cortina_2026_Winter_Olympics_logo.svg)
 
