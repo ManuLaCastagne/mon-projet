@@ -20,11 +20,12 @@ indice_6:
   - hologramme
 culture_g_score: 76
 culture_g_justification: Série de science-fiction très mémorable, offrant des entrées par le voyage temporel, ses acteurs et ses intrigues historiques.
+revue_claude: 2026-12-21
 ---
 ![[Pasted image 20261207224255.png]]
 ###### Questions
 
-Quel [[série télévisée]] des années [[1980]] met en scène le personnage du [[docteur Sam Beckett]] voyageant dans le temps pour corriger des erreurs historiques ?
+Quelle [[série télévisée]] de la fin des années [[1980]] met en scène le [[docteur Sam Beckett]] voyageant dans le temps pour réparer les erreurs du passé ?
 
 Dans quel programme a-t-on pu voir [[Scott Bakula]] incarner un scientifique effectuant des sauts quantiques pour résoudre des dilemmes à travers différentes périodes du [[XXe siècle]] ?
 
@@ -39,3 +40,7 @@ L'intrigue suit les aventures du Dr. [[Sam Beckett]], interprété par [[Scott B
 Un fait étonnant est que [[Code Quantum]] a obtenu une mention spéciale au [[Primetime Emmy Awards]] pour ses effets visuels en [[Culture générale/1989]], mettant en lumière le caractère innovant de la série à l'époque. 
 
 Peu de gens savent que la série a failli se voir accorder une véritable fin en [[1993]], mais faute de renouvellement, les mots "Dr. Beckett ne retourna jamais chez lui" ont conclu le dernier épisode, laissant les fans en suspens.
+
+###### Archives questions
+
+Quel [[série télévisée]] des années [[1980]] met en scène le personnage du [[docteur Sam Beckett]] voyageant dans le temps pour corriger des erreurs historiques ? <!-- cm003 remplacée 2026-11-23 -->

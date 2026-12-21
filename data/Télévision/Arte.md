@@ -22,6 +22,7 @@ questions:
  - Quelle chaîne de télévision, opérationnelle depuis 1992, est issue...
 culture_g_score: 88
 culture_g_justification: "Chaîne franco-allemande incontournable, ouvrant sur la télévision, la culture européenne, les documentaires et les relations franco-allemandes."
+revue_claude: 2026-12-21
 ---
 ![Image de Arte](https://upload.wikimedia.org/wikipedia/commons/8/82/ARTE_%28Association_Relative_%C3%A0_la_T%C3%A9l%C3%A9vision_Europ%C3%A9enne%29_-_panoramio.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Chaîne franco-allemande incontournable, ouvrant sur l
 
 Quel réseau de télévision, lancé en [[1992]], est connu pour ses programmes culturels et artistiques franco-allemands?
 
-Quelle chaîne, cofinancée par la France et l'Allemagne, a diffusé en [[2009]] la première série faite de 7 courts-métrages tournés uniquement avec un téléphone portable?
+Quelle chaîne, créée le 30 avril 1991 et basée à [[Strasbourg]], succède à la chaîne culturelle La Sept ?
 
-Quel réseau a diffusé en [[2011]], un documentaire interactif unique sur la musique électronique nommé "[[Génération Electro]]"?
+Quel nom de chaîne est l'acronyme d'« Association relative à la télévision européenne » ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Un fait étonnant peu connu est qu'en 1993, [[Arte]] a été la première chaîn
 Les quartiers généraux de [[Arte]] se situent à [[Strasbourg]], ce qui est emblématique de la coopération transfrontalière entre la [[France]] et l'[[Allemagne]]. 
 
 Chaque année, [[Arte]] programme plus de 600 heures de diffusion continue en prime time consacrées à l'histoire, une caractéristique qui distingue la chaîne des autres réseaux européens.
+
+###### Archives questions
+
+Quelle chaîne, cofinancée par la France et l'Allemagne, a diffusé en [[2009]] la première série faite de 7 courts-métrages tournés uniquement avec un téléphone portable? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réseau a diffusé en [[2011]], un documentaire interactif unique sur la musique électronique nommé "[[Génération Electro]]"? <!-- cm003 remplacée 2026-11-23 -->

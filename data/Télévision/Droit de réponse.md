@@ -22,7 +22,7 @@ questions:
  - En 1982, quelle émission fait scandale le jour où Michel Polac reçoit notamment l'équipe de "Charlie Hebdo" au grand complet?
 culture_g_score: 80
 culture_g_justification: "Émission française culte associée à Michel Polac, aux débats télévisés et à une controverse majeure de l’histoire des médias."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-21
 ---
 ![[Pasted image 20261205184456.png]]
 
@@ -30,9 +30,9 @@ revue_claude: 2026-12-07
 
 Quelle émission de débats, présentée en direct par [[Michel Polac]] sur TF1 de 1981 à 1987, a été à l'origine de nombreuses polémiques ?
 
-À quel programme, diffusé sur [[TF1]] jusqu'en [[Culture générale/1989]], pouvait-on envoyer une cassette vidéo pour réagir aux propos des invités en plateau ?
+Quelle émission de débats, réalisée par [[Maurice Dugowson]], est diffusée en direct le samedi à 20 h 30 sur [[TF1]] de 1981 à 1987 ?
 
-Quelle émission culte, présentée par [[Michel Polac]], a été retirée de l'antenne par [[Francis Bouygues]] en [[1987]] à la suite de controverses ?
+Quelle émission de [[Michel Polac]] s'arrête le 19 septembre 1987, après le rachat de [[TF1]] par [[Bouygues]] ?
 
 ###### Description
 
@@ -47,3 +47,7 @@ C'est aussi l'une des premières émissions à permettre au public d'intervenir 
 ###### Archives questions
 
 Quel était le nom de l'émission créée par [[Serge July]] et [[Philippe Gildas]] en [[1987]] pour répondre aux critiques publiées par [[Le Figaro]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle émission culte, présentée par [[Michel Polac]], a été retirée de l'antenne par [[Francis Bouygues]] en [[1987]] à la suite de controverses ? <!-- cm003 remplacée 2026-11-23 -->
+
+À quel programme, diffusé sur [[TF1]] jusqu'en [[Culture générale/1989]], pouvait-on envoyer une cassette vidéo pour réagir aux propos des invités en plateau ? <!-- cm003 remplacée 2026-11-23 -->

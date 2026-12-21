@@ -22,7 +22,7 @@ indice_6 :
   - Humoriste français
 culture_g_score: 76
 culture_g_justification: "Humoriste et acteur très connu, relié à Canal+, à la série H, au cinéma et à la culture populaire française."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-21
 ---
 ![Image de Jamel Debbouze]()
 
