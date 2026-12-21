@@ -24,16 +24,17 @@ questions:
  - En 1950, quel écrivain, auteur de "La Vouivre", décline l'invitation à rejoindre les Immortels, ne se sentant pas l'étoffe d'un académicien?
 culture_g_score: 60
 culture_g_justification: "Auteur français classique grâce au Passe-muraille et aux Contes du chat perché, avec des liens utiles vers le fantastique, Paris et le cinéma."
+revue_claude: 2026-12-21
 ---
 ![Image de Marcel Aymé](https://upload.wikimedia.org/wikipedia/commons/e/ea/Marcel_Aym%C3%A9_1929.jpg)
 
 ###### Questions
 
-Quel auteur, connu pour ses œuvres fantastiques, a écrit le célèbre livre [[Les Contes du chat perché]] en 1934 ? <!-- score: 3 -->
+Quel écrivain né à [[Joigny]] en 1902 est l'auteur des [[Les Contes du chat perché|Contes du chat perché]] ?
 
-Quel écrivain a vu sa nouvelle [[Le Passe-muraille]] publiée pour la première fois en 1943, une histoire qui se déroule dans le quartier de [[Montmartre]] à [[Paris]] ?
+Quel écrivain attaché au quartier Montmartre publie en 1943 le recueil de nouvelles « Le Passe-muraille » ?
 
-Quel auteur, également connu pour son travail dans le cinéma et le théâtre, a remporté le prestigieux [[Grand Prix de littérature de l'Académie française]] en 1950 pour l'ensemble de son œuvre ?
+Quel écrivain refusa la proposition de [[François Mauriac]] de se présenter à l'[[Académie française]], et refusa aussi la [[Légion d'honneur]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Il est surtout connu pour ses œuvres telles que "Le Passe-Muraille" et "La Jume
 Contrairement à de nombreux écrivains de son époque, [[Marcel Aymé]] a également fait carrière au cinéma et au théâtre, adaptant lui-même plusieurs de ses œuvres pour l'écran et la scène, montrant ainsi sa polyvalence artistique. 
 
 Il est décédé en 1967 à [[Paris]], laissant un héritage littéraire riche et varié, influençant de nombreux auteurs et cinéastes contemporains.
+
+###### Archives questions
+
+Quel auteur, connu pour ses œuvres fantastiques, a écrit le célèbre livre [[Les Contes du chat perché]] en 1934 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain a vu sa nouvelle [[Le Passe-muraille]] publiée pour la première fois en 1943, une histoire qui se déroule dans le quartier de [[Montmartre]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, également connu pour son travail dans le cinéma et le théâtre, a remporté le prestigieux [[Grand Prix de littérature de l'Académie française]] en 1950 pour l'ensemble de son œuvre ? <!-- cm003 remplacée 2026-11-23 -->

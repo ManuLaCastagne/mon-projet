@@ -26,7 +26,8 @@ culture_g_score: 80
 culture_g_justification: "Film culte de David Lynch, régulièrement interrogé pour Cannes, sa narration onirique, ses acteurs et son influence cinématographique."
 revue_claude: 2026-12-15
 ---
-![Image de Mulholland Drive](https://upload.wikimedia.org/wikipedia/commons/0/0a/Mulholland_Drive_%285465911964%29.jpg)
+![Image de Mulholland Drive](https://upload.wikimedia.org/wikipedia/commons/6/64/Mulholland_drive%28lynch%29--.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0a/Mulholland_Drive_%285465911964%29.jpg -->
 
 ###### Questions
 

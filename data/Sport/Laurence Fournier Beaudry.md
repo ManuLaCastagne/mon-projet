@@ -24,6 +24,7 @@ creation: cm033
 actualite: 2026
 revue_claude: 2026-12-17
 ---
+![Image de Laurence Fournier Beaudry](https://upload.wikimedia.org/wikipedia/commons/c/c3/2018_EC_Laurence_Fournier_Beaudry_Nikolaj_S%C3%B8rensen_2018-01-19_15-42-31_%282%29_%28cropped%29_-_Fournier_Beaudry.jpg)
 
 ###### Questions
 

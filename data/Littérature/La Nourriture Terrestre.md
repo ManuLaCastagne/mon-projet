@@ -22,16 +22,17 @@ indice_6:
   - Afrique du Nord
 culture_g_score: 60
 culture_g_justification: "Œuvre importante d’André Gide et du symbolisme, mais moins connue du grand public que ses romans les plus célèbres."
+revue_claude: 2026-12-21
 ---
 ![Image de La Nourriture Terrestre](https://upload.wikimedia.org/wikipedia/commons/8/8c/Les_sans_pagEs_%C3%A0_la_Gait%C3%A9_Lyrique_16_mars_2019_-_Computer_Grrrls_11.jpg)
 
 ###### Questions
 
-Quelle œuvre publiée en 1897 par [[André Gide]], explore le thème du désir et influence le mouvement de libération personnelle au début du XXe siècle ?
+Quelle œuvre d'[[André Gide]], qui évoque le désir et l'éveil des sens, met en scène Ménalque et Nathanaël ?
 
-Quel livre, écrit par [[André Gide]], est connu pour ses poèmes en prose et sa promotion de l'hédonisme et de la découverte de soi dans l'édition originale de 1897 ?
+Quel long poème en prose d'[[André Gide]] paraît au [[Mercure de France]] en 1897 ?
 
-Dans quel ouvrage d'[[André Gide]], publié pour la première fois en 1897, les lecteurs suivent-ils un narrateur en quête de réponses spirituelles et sensuelles à travers ses voyages ?
+Quelle œuvre d'[[André Gide]] a connu en 1927 une édition illustrée de bois gravés par Louis Jou ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Dans cet ouvrage, Gide adresse des exhortations à un lecteur imaginaire nommé 
 Un fait étonnant méconnu est que le livre fut longtemps boudé par ses contemporains, mais a connu une véritable popularité après la [[Première Guerre mondiale]], devenant par la suite l'un des textes qui inspireraont le mouvement du surréalisme.
 
 En 1951, Gide fut le premier écrivain français à recevoir le [[Prix Nobel de littérature]] principalement grâce à l'impact grandissant d'œuvres comme [[La Nourriture Terrestre]] dans la littérature du XXe siècle.
+
+###### Archives questions
+
+Quel livre, écrit par [[André Gide]], est connu pour ses poèmes en prose et sa promotion de l'hédonisme et de la découverte de soi dans l'édition originale de 1897 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle œuvre publiée en 1897 par [[André Gide]], explore le thème du désir et influence le mouvement de libération personnelle au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel ouvrage d'[[André Gide]], publié pour la première fois en 1897, les lecteurs suivent-ils un narrateur en quête de réponses spirituelles et sensuelles à travers ses voyages ? <!-- cm003 remplacée 2026-11-23 -->

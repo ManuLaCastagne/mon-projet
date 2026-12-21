@@ -22,7 +22,9 @@ culture_g_score: 73
 culture_g_justification: "Série culte de la télévision française, fréquemment interrogée à travers son duo, ses acteurs, son titre original et sa musique."
 revue_claude: 2026-12-10
 ---
-![[Pasted image 20250530143205.png]]
+![Image de Amicalement vôtre](https://upload.wikimedia.org/wikipedia/commons/9/97/Concorso_Eleganza_Villa_d%27Este_2013_%288846567005%29.jpg)
+
+<!-- image remplacée (cm058, choix du PO) : ![[Pasted image 20250530143205.png]] -->
 ###### Questions
 
 Dans quelle série [[Tony Curtis]], doublé en français par [[Michel Roux (acteur)|Michel Roux]], incarne-t-il [[Danny Wilde]] ?

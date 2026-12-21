@@ -21,6 +21,8 @@ culture_g_score: 76
 culture_g_justification: "Actrice reconnaissable grâce à Jurassic Park, Lynch et Marriage Story, offrant de nombreux indices de filmographie et de récompenses."
 revue_claude: 2026-12-08
 ---
+![Image de Laura Dern](https://upload.wikimedia.org/wikipedia/commons/6/6f/Laura_Dern_Cannes_2013.jpg)
+
 ![Image de Laura Dern]()
 
 ###### Questions
