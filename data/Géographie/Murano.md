@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Murano 1
 description: île dans la lagune de Venise |  célèbre pour le verre artisanal |  près de Venise |  Italie |  canaux et ponts |  ateliers de soufflage de verre |
 latitude: 45.4554971
 longitude: 12.3510992
@@ -54,3 +52,5 @@ Aujourd'hui, bien que l'île demeure un haut lieu d'artisanat, elle attire égal
 Quel archipel de la [[lagune de Venise]] est célèbre pour ses ateliers de [[verre]] depuis le [[XIIIe siècle]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
 
 Quelle île italienne a été séparée de [[Venise]] en 1291 pour réduire les risques d'incendie, en raison de la présence de nombreux fours de verriers ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sur quelle île située au nord de [[Venise]] fabrique-on des objets en verre de qualité ? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->

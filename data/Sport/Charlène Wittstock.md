@@ -21,9 +21,6 @@ indice_6 :
 culture_g_score: 64
 culture_g_justification: "Son statut de princesse de Monaco assure une notoriété élevée, tandis que sa carrière de nageuse fournit quelques questions sportives."
 revue_claude: 2026-12-02
-
-questions:
- - En 2011, quelle ancienne nageuse sud-africaine a épousé le prince Albert II de Monaco ?
 ---
 
 ![Image de Charlène Wittstock](https://upload.wikimedia.org/wikipedia/commons/8/8f/Charlene%2C_Princess_of_Monaco-4.jpg)

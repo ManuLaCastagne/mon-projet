@@ -4,8 +4,6 @@ tags:
   - France
   - Années_1950
   - XXe
-aliases:
-  - Eddie Barclay 1
 date:
   - 1921/01/26
 debut: 1921
@@ -53,3 +51,5 @@ Il a épousé huit femmes tout au long de sa vie, la première en 1945, ce qui l
 Quel célèbre producteur et organisateur de soirées mondaines, célèbre pour ses mariages multiples aux [[Yéyés]] des années 1960, est décédé en 2005 à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans les années 1950, quel producteur français, surnommé le "roi du microsillon", a introduit l'utilisation du 45 tours en France pour populariser des artistes comme [[Charles Aznavour]] et [[Jacques Brel]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans les années 70 et 80, quel producteur était connu pour les nuits blanches qu'il organisait... <!-- fusion 2026-12-22 : reprise de « Eddie Barclay 1 », écartée à la main -->

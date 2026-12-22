@@ -7,28 +7,11 @@ aliases:
 date: 1967
 culture_g_score: 80
 culture_g_justification: "Groupe fondateur du rock alternatif, associé à Andy Warhol, au Velvet Underground et à une influence artistique durable."
-
-debut: 1964
-indice_1 : 
-  - Andy Warhol
-indice_2 : 
-  - Lou Reed
-indice_3 : 
-  - Nico
-indice_5 : 
-  - années 1960
-indice_6 : 
-  - Heroin
-questions:
- - Quel groupe, composé notamment de Lou Reed et de John Cale, doit son nom à un livre consacré aux perversions sexuelles aux Etats-Unis?
 ---
-![Image de The Velvet Underground](https://upload.wikimedia.org/wikipedia/commons/b/b1/Velvet_Underground_1968_by_Billy_Name.png)
 Question : Pour quel groupe de rock [[Andy Warhol]] a-t-il réalisé la pochette de son 1er album, sorti en 1967, sur laquelle est représentée une banane?
 
 
 ###### Questions
-
-Quel groupe a été produit par [[Andy Warhol]] et a vu son premier album sorti en 1967 avec une pochette iconique représentant une banane ?
 
 Quel groupe de rock new-yorkais a sorti en 1968 l'album ''[[White Light/White Heat]]'' ?
 
@@ -49,3 +32,5 @@ Le groupe a été étroitement associé à l'artiste [[Andy Warhol]], qui a prod
 Quel groupe est connu pour avoir influencé divers mouvements musicaux bien qu'ayant enregistré peu de succès commerciaux à sa formation initiale avec [[Lou Reed]] comme membre principal ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel groupe de rock expérimental américain a contribué à populariser l'usage de l'alto électrique dans la musique pop lors de leurs performances dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe a été produit par [[Andy Warhol]] et a vu son premier album sorti en 1967 avec une pochette iconique représentant une banane ? <!-- fusion 2026-12-22 : reprise de « Velvet Underground », doublon -->

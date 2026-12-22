@@ -25,6 +25,8 @@ revue_claude: 2026-12-03
 
 Quelle tunique longue était portée en Perse, au Maghreb et dans l'Empire ottoman ?
 
+Sous quel nom désigne-t-on la robe d'honneur et d'apparat porté par les hommes sous l'empire [[Ottoman]] ?
+
 ###### Description
 
 Le "caftan" est un vêtement traditionnel souvent associé à la culture islamique, particulièrement en [[Maroc]], où il est porté lors d'occasions spéciales comme des mariages ou des cérémonies religieuses. 

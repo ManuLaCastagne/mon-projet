@@ -25,7 +25,7 @@ Quel est l'arbre emblème du Maroc sur lequel on peut observer des chèvres perc
 De quel arbre au feuillage épineux de la famille des saponacées, typique du sud marocain, tire-t-on une huile ?
 ###### Description
 
-L'[[Arganier]], dont le nom scientifique est *[[Argania spinosa]]*, appartient à la famille botanique des [[Sapotacée|Sapotacées]]. 
+L'[[Arganier]], dont le nom scientifique est *[[Argania spinosa]]*, appartient à la famille botanique des [[Sapotacées]]. 
 
 Originaire du sud-ouest du [[Maroc]] et de certaines régions d'Algérie, cet arbre emblématique se distingue par son tronc noueux et ses [[feuilles persistantes]] qui servent de refuge et de source de nourriture à de nombreuses espèces animales. 
 

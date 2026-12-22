@@ -3,26 +3,7 @@ aliases:
   - Nuit au musée
 culture_g_score: 60
 culture_g_justification: "Film familial populaire permettant des questions sur les musées et ses acteurs, mais d'importance culturelle et historique limitée."
-
-date:
-  - 2006/12/22
-debut: 2006
-indice_1:
-  - Ben Stiller
-indice_2:
-  - Smithsonian
-indice_3:
-  - animateur nocturne
-indice_4:
-  - tablette magique
-indice_5:
-  - T. rex squelette
-indice_6:
-  - musée vivant
-questions:
-  - En 2007, dans quelle comédie de Shawn Levy est-il le gardien...
 ---
-![Image de La Nuit au musée](https://upload.wikimedia.org/wikipedia/commons/e/e9/Une_nuit_au_Mus%C3%A9e_du_Louvre_-_Vimeo.webm)
 
 
 ###### Questions

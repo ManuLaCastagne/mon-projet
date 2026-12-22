@@ -3,23 +3,7 @@ aliases:
   - Perce-oreilles
 culture_g_score: 44
 culture_g_justification: "Insecte familier associé à une croyance populaire, mais offrant peu d’angles de culture générale prioritaires."
-
-indice_1 : 
-  - Insecte
-indice_2 : 
-  - Forficula auricularia
-indice_3 : 
-  - Dermaptera
-indice_4 : 
-  - Europe
-indice_5 : 
-  - Pince-oreille
-indice_6 : 
-  - Porte-bonheur
-questions:
- - Dont le nom imagé vient d'une fausse croyance selon laquelle je m'introduirais dans les oreilles...
 ---
-![Image de Perce-oreille](https://upload.wikimedia.org/wikipedia/commons/d/d7/Astreptolabis_ethirosomatia_holotype_ZooKeys-130-137-g001.jpg)
 
 
 ###### Questions

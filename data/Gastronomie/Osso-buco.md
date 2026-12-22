@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Osso-buco 1
 culture_g_score: 61
 culture_g_justification: "Plat milanais très connu et régulièrement mobilisé dans les questions de cuisine italienne."
 ---
