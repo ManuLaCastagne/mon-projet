@@ -19,4 +19,3 @@ date: 2026-12-22
 - [[Siffler sur la colline]]
 - [[Sunny Afternoon]]
 - [[Tommy (album)]]
-- [[Flower of Scotland]]

@@ -1,14 +1,11 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
-- [[Georges Mathieu]]
-- [[Les 101 Dalmatiens]]
-- [[Affaire Dominici]]
 - [[Bob Morane]]
 - [[Boule et Bill]]
 - [[Fahrenheit 451]]

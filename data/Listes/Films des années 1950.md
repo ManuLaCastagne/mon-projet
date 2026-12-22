@@ -17,4 +17,3 @@ date: 2026-12-22
 - [[Un Américain à Paris]]
 - [[Une fille de la province]]
 - [[Vacances romaines]]
-- [[Chantons sous la pluie]]

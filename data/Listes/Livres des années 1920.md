@@ -6,9 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[André Masson]]
-- [[Prohibition]]
-- [[Traité de Versailles]]
 - [[Gatsby le Magnifique]]
 - [[L'Homme au complet marron]]
 - [[La Garçonne]]
@@ -21,4 +18,3 @@ date: 2026-12-22
 - [[Six Personnages en quête d'auteur]]
 - [[Sous le soleil de Satan]]
 - [[Thérèse Desqueyroux]]
-- [[L'Opéra de quat'sous]]

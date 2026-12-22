@@ -6,7 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[Albert II]]
 - [[Au bonheur des ogres]]
 - [[Brèves de comptoir]]
 - [[L'Alchimiste]]
@@ -15,10 +14,3 @@ date: 2026-12-22
 - [[Saga Malaussène]]
 - [[Thorgal]]
 - [[XIII (bande dessinée)]]
-- [[Robert Palmer]]
-- [[Bruno Martini]]
-- [[Henri Michel]]
-- [[Luis Fernandez]]
-- [[Paolo Rossi]]
-- [[Pierre Durand]]
-- [[Gérard Leclerc]]

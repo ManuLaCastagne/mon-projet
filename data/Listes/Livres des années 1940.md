@@ -6,7 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[Alicia Alonso]]
 - [[Alix (bande dessinée)]]
 - [[Blake et Mortimer]]
 - [[L'Écume des jours]]

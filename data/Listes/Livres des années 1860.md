@@ -6,7 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[Louis II de Bavière]]
 - [[Chanson d'automne]]
 - [[Dominique (roman)]]
 - [[Guerre et Paix]]

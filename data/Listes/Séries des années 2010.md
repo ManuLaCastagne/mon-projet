@@ -15,7 +15,6 @@ date: 2026-12-22
 - [[Scream]]
 - [[Stranger Things]]
 - [[The Crown]]
-- [[Salmigondis]]
 - [[Alex Hugo]]
 - [[Baron noir]]
 - [[Candice Renoir]]

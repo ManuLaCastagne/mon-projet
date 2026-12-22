@@ -6,7 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[Traité de Versailles]]
 - [[Corto Maltese]]
 - [[Croc-Blanc]]
 - [[La Vagabonde]]

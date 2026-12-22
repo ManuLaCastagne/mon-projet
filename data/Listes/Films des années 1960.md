@@ -37,6 +37,3 @@ date: 2026-12-22
 - [[Rocco et ses frères]]
 - [[Zorba le Grec]]
 - [[À bout de souffle]]
-- [[L'Eau à la bouche]]
-- [[Echap]]
-- [[Toutes folles de lui]]

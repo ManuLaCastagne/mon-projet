@@ -17,4 +17,3 @@ date: 2026-12-22
 - [[Les Raisins de la colère]]
 - [[Rome, ville ouverte]]
 - [[Une si jolie petite plage]]
-- [[Paris 1900]]

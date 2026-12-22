@@ -6,8 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[Norman Foster]]
-- [[Mur de la honte]]
 - [[Achille Talon]]
 - [[Benoît Brisefer]]
 - [[Cent Ans de solitude]]

@@ -10,8 +10,6 @@ date: 2026-12-22
 - [[L'Homme de l'Atlantide]]
 - [[Scènes de la vie conjugale]]
 - [[Starsky et Hutch]]
-- [[Rémi sans famille]]
-- [[L'Île aux enfants]]
 - [[Amicalement vôtre]]
 - [[Arnold et Willy]]
 - [[Capitaine Flam]]

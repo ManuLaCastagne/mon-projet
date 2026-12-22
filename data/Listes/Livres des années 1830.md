@@ -6,7 +6,6 @@ creation: cm076
 date: 2026-12-22
 ---
 
-- [[La Chartreuse de Parme]]
 - [[Indiana (roman)]]
 - [[La Peau de chagrin]]
 - [[Le Lys dans la vallée]]

@@ -62,6 +62,3 @@ date: 2026-12-22
 - [[Tonnerre sous les tropiques]]
 - [[Trois Enterrements]]
 - [[Very Bad Trip]]
-- [[Qui m'aime me suive]]
-- [[Steak (film)]]
-- [[Toutes folles de lui]]

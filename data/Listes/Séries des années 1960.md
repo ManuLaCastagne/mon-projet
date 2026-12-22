@@ -8,7 +8,6 @@ date: 2026-12-22
 
 - [[Les Sept Mercenaires]]
 - [[Star Trek]]
-- [[Papa Schultz]]
 - [[Chapeau melon et bottes de cuir]]
 - [[L'Homme du Picardie]]
 - [[Le Prisonnier]]
