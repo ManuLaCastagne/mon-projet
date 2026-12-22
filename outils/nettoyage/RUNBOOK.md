@@ -175,7 +175,9 @@ seulement 152 fois 2022, puis 37 fois 2025. Les jeux TV interrogent pourtant sur
   Créer la fiche ou compléter celle qui existe (questions ajoutées, jamais remplacées), poser `actualite`, sourcer chaque fait
   (Wikipédia FR d'abord : pages « 2026 en France », « Décès en 2026 », page du prix ou de la compétition). Les
   connaissances de Claude s'arrêtent mi-2026 : **tout événement postérieur doit être lu en ligne**, jamais supposé.
-  Questions selon les « Règles de rédaction » ; l'année figure dans la question (« Quel roman reçoit le prix Goncourt en 2026 ? »).
+  Questions selon les « Règles de rédaction » ; **l'année figure dans la question d'actualité** (« Quel roman reçoit le prix
+  Goncourt en 2026 ? ») : c'est à elle que l'application reconnaît la question d'actualité. Les autres questions de la fiche
+  (carrière, faits anciens) n'écrivent pas cette année (CM-068, remarque du PO du 22/12/2026).
   Passe dans la PR des créations, avec un bloc « Actualité » dans le compte rendu.
   **Pas de conflit avec le nettoyage de la même nuit** (décision du PO du 21/12/2026, après les conflits de #69) : avant de
   toucher une fiche existante (balise, questions, rattrapage, contrôle des « actuels »), vérifier qu'elle n'est pas modifiée
