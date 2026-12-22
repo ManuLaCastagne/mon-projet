@@ -40,6 +40,8 @@ Quel pays partage avec la [[Bolivie]] le [[Lac Titicaca]], présenté comme le p
 
 En 1911, dans quel pays l'explorateur [[Hiram Bingham]] fit-il connaître au monde la cité inca de [[Machu Picchu]] ?
 
+Au [[XVIIIe]] siècle, dans quel pays un descendant des [[Incas]] du nom de [[Tupac Amaru II]], est-il devenu l'une des figures emblématiques de la résistance aux colons espagnols?
+
 ###### Description
 
 Le [[Pérou]], situé sur la côte ouest de l'[[Amérique du Sud]], est bordé par l'[[Océan Pacifique]] à l'ouest et partagé entre la forêt amazonienne, la cordillère des [[Andes]] et le désert côtier. 

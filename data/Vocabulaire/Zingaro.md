@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom de la compagnie de théâtre équestre fondée par [[Religion/Bartabas]] en 1984 ?
+Quel est le nom de la compagnie de théâtre équestre fondée par [[Bartabas]] en 1984 ?
 
 Quelle compagnie est célèbre pour ses spectacles combinant art équestre, musique et danse, souvent présentés sous chapiteau ?
 
@@ -28,7 +28,7 @@ Quel est le nom associé aux spectacles qui ont révolutionné la mise en scène
 
 ###### Description
 
-Le mot "Zingaro" est principalement associé à la troupe équestre fondée en 1984 par le célèbre écuyer et metteur en scène [[Religion/Bartabas]]. 
+Le mot "Zingaro" est principalement associé à la troupe équestre fondée en 1984 par le célèbre écuyer et metteur en scène [[Bartabas]]. 
 
 La compagnie [[Zingaro]] est connue pour ses spectacles mêlant musique, danse et performances équestres, se produisant dans un théâtre construit sur mesure à [[Aubervilliers]], en périphérie de [[Paris]]. 
 

@@ -49,3 +49,5 @@ Quel terme littéraire désigne un procédé où un personnage s'adresse directe
 Comment appelle-t-on la figure de style utilisée dans le théâtre où un personnage, bien que présent parmi les autres acteurs, est censé ne pas être entendu de ceux-ci lorsqu'il partage secrètement ses idées ou réflexions avec le public ? La réponse est [[Aparté]]. <!-- cm003 archivée 2026-11-23 -->
 
 Dans le domaine de la dramaturgie, quel est le nom donné à l'élément de discours où un acteur de théâtre se parle à lui-même sur scène, à l'insu des autres personnages, afin de créer un lien privilégié avec le spectateur ? La réponse est [[Aparté]]. <!-- cm003 archivée 2026-11-23 -->
+
+Selon les conventions théâtrales, quel discours, proche du monologue, est destiné à n'être entendu que des spectateurs? <!-- fusion 2026-12-22 : reprise de « Aparté », écartée à la main -->

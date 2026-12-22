@@ -51,3 +51,5 @@ Quelle ville est nommée d'après le premier président des [[États-Unis]], Geo
 Quelle ville abrite le monument commémoratif de l'[[Holocauste]], conçu par l'architecte [[Peter Eisenman]] et inauguré en mai 2005, pour honorer les vies perdues pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle capitale nationale peut-on trouver une copie authentique du [[Traité]] de [[Géographie/Versailles]], signé le 28 juin 1919, qui a mis fin officiellement à la Première Guerre mondiale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Début 2020, dans quelle ville des Etats-Unis, abritant le [[Capitole (Washington)]], a-t-on ouvert un nouveau musée des sciences, dédié aux enfants? <!-- fusion 2026-12-22 : reprise de « Washington », contient le nom de la fiche -->

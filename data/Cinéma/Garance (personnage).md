@@ -26,13 +26,11 @@ culture_g_score: 32
 culture_g_justification: "Le sujet désigne ici un élément précis lié au cinéma, trop ambigu et trop peu central pour constituer une priorité d'apprentissage."
 revue_claude: 2026-11-24
 ---
-![Image de Garance](https://upload.wikimedia.org/wikipedia/commons/4/40/Garance_2025-02-27_%28MODIS%29.jpg)
+![Image de Garance (personnage)](https://upload.wikimedia.org/wikipedia/commons/4/40/Garance_2025-02-27_%28MODIS%29.jpg)
 
 ###### Questions
 
 Quel personnage des « [[Les Enfants du paradis]] » est aimé de Baptiste, de [[Frédérick Lemaître]] et de [[Lacenaire]] ?
-
-Quelle plante tinctoriale a donné son nom au rouge des pantalons de l'infanterie française jusqu'en 1914 ?
 
 ###### Description
 
@@ -45,3 +43,5 @@ Dans quel film de [[Jacques Becker]] sorti en 1943, l'actrice [[Cinéma/Garance]
 Quel opéra du compositeur [[Carl Maria von Weber]], créé en 1821, comporte un rôle féminin au caractère bien trempé nommé [[Cinéma/Garance]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle série de romans de [[Frédéric Marchal]], publiée pour la première fois en 2014, l'héroïne s'appelle-t-elle [[Cinéma/Garance]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle plante tinctoriale a donné son nom au rouge des pantalons de l'infanterie française jusqu'en 1914 ? <!-- cm071 déplacée vers « Garance » 2026-12-22 : question sur la couleur -->

@@ -36,7 +36,7 @@ Quel conquistador, gouverneur du Pérou, meurt assassiné à [[Lima]] le 26 juin
 
 [[Francisco Pizarro]], né vers 1478 en [[Espagne]], est un conquistador célèbre pour avoir conquis l'Empire inca au début du XVIe siècle. En 1533, il captura et exécuta l'empereur inca [[Atahualpa]], marquant ainsi la chute de cet empire autrefois puissant. 
 
-Un fait étonnant à son sujet est qu'il était pratiquement analphabète, un détail surprenant étant donné l'ampleur de l'influence qu'il eut sur l'histoire de l'Amérique du Sud. [[Pizarro]] fonda la ville de [[Culture générale/Lima]] en 1535, devenue plus tard la capitale du [[Pérou]].
+Un fait étonnant à son sujet est qu'il était pratiquement analphabète, un détail surprenant étant donné l'ampleur de l'influence qu'il eut sur l'histoire de l'Amérique du Sud. [[Pizarro]] fonda la ville de [[Lima]] en 1535, devenue plus tard la capitale du [[Pérou]].
 
 ###### Archives questions
 

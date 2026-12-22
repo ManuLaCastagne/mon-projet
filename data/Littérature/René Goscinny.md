@@ -47,3 +47,5 @@ Quel scénariste, célèbre pour son esprit satirique, a contribué de manière 
 Quel écrivain né en 1926 est particulièrement connu pour son association avec le dessinateur [[Albert Uderzo]] pour créer une célèbre série de bandes dessinées, tout en ayant aussi été le rédacteur en chef de [[Pilote]] à partir de 1959 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel créateur de [[Astérix le Gaulois]], dont la première apparition a eu lieu en 1961, est également à l'origine du célèbre personnage de [[Lucky Luke]] lors de sa reprise en 1955 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui lisait le [[Petit Larousse]] pour trouver des formules latines ? <!-- fusion 2026-12-22 : reprise de « René Goscinny », écartée à la main -->

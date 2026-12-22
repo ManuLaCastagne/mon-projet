@@ -28,6 +28,9 @@ culture_g_justification: "Laurent Fabius est un repère politique français util
 ###### Questions
 
 Qui a été nommé à l'âge de 37 ans, en 1984, devenant ainsi le plus jeune Premier ministre de la [[Ve République]] française ? <!-- score: 7 -->
+
+Quel homme politique se révéla bon cavalier pour sa 1re apparition télévisée comme candidat à l'émission-jeu "[[La tête et les jambes]]"?
+
 ###### Description
 
 [[Laurent Fabius]] est un homme politique français né en [[1946]], qui a marqué l'histoire en devenant le plus jeune Premier ministre de la [[Cinquième République]], à seulement 37 ans, de [[1984]] à [[1986]].

@@ -27,7 +27,7 @@ culture_g_score: 60
 culture_g_justification: "Film fondé sur le célèbre Miracle sur l’Hudson, utile pour relier cinéma, aviation et Tom Hanks, mais d’ampleur limitée."
 revue_claude: 2026-11-24
 ---
-![Image de Sully](https://upload.wikimedia.org/wikipedia/commons/5/5b/Thomas_Sully_-_Portrait_of_Major_John_Biddle.jpg)
+![Image de Sully (film)](https://upload.wikimedia.org/wikipedia/commons/5/5b/Thomas_Sully_-_Portrait_of_Major_John_Biddle.jpg)
 
 ###### Questions
 

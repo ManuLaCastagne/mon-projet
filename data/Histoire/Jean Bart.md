@@ -43,3 +43,7 @@ En 1694, l'un de ses faits d'armes les plus mémorables fut la capture d'un impo
 Un fait étonnant sur [[Histoire/Jean Bart]] est que malgré ses nombreuses victoires en mer, il n'apprit jamais à lire ni à écrire, ce qui était inhabituel pour une personne de son rang pendant cette période. 
 
 [[Histoire/Jean Bart]] est décédé le 27 avril [[1702]], laissant derrière lui un héritage de bravoure et d'audace qui continue d'alimenter de nombreux ouvrages historiques et inspirer des quiz captivants.
+
+###### Archives questions
+
+Quel corsaire dunkerquois... <!-- fusion 2026-12-22 : reprise de « Jean Bart », écartée à la main -->

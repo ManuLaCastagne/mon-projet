@@ -32,7 +32,7 @@ culture_g_justification: "Ville marocaine patrimoniale associée à Mogador, à 
 ![[Carte_Essaouira.png]]
 ###### Questions
 
-Dans quelle ville marocaine a été tourné en 1952 le film [[Culture générale/Othello]] réalisé par [[Cinéma/Orson Welles]] ?  
+Dans quelle ville marocaine a été tourné en 1952 le film [[Othello]] réalisé par [[Cinéma/Orson Welles]] ?  
   
 Quelle ville portuaire était autrefois appelée [[Mogador]] et a été fortifiée par les ingénieurs européens au XVIIIe siècle ?  
   

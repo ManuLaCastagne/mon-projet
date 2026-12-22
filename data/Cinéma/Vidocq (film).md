@@ -26,7 +26,7 @@ culture_g_score: 60
 culture_g_justification: "Film français de genre identifiable par Depardieu, Pitof, les effets numériques et la figure historique de Vidocq, mais à fréquence modérée."
 revue_claude: 2026-11-25
 ---
-![Image de Vidocq](https://upload.wikimedia.org/wikipedia/commons/f/f0/Eug%C3%A8ne-Fran%C3%A7ois_Vidocq.jpg)
+![Image de Vidocq (film)](https://upload.wikimedia.org/wikipedia/commons/f/f0/Eug%C3%A8ne-Fran%C3%A7ois_Vidocq.jpg)
 
 ###### Questions
 
@@ -38,7 +38,7 @@ Dans quel film de 2001, coécrit par [[Jean-Christophe Grangé]], un enquêteur 
 
 ###### Description
 
-Le film *[[Vidocq]]*, réalisé par [[Pitof]] et sorti en 2001, marque une étape importante dans le cinéma français grâce à son utilisation révolutionnaire des effets spéciaux numériques. [[Gérard Depardieu]] incarne le personnage éponyme, un célèbre détective et ancien bagnard du XIXe siècle, naviguant dans le Paris troublé de 1830.
+Le film *[[Vidocq (film)|Vidocq]]*, réalisé par [[Pitof]] et sorti en 2001, marque une étape importante dans le cinéma français grâce à son utilisation révolutionnaire des effets spéciaux numériques. [[Gérard Depardieu]] incarne le personnage éponyme, un célèbre détective et ancien bagnard du XIXe siècle, naviguant dans le Paris troublé de 1830.
 
 Le film revendique le titre de premier long métrage entièrement tourné avec une caméra numérique haute définition à 24 images par seconde (Sony HDW-F900), un an avant [[Star Wars, épisode II : L'Attaque des clones]] ; ce statut de pionnier a toutefois été contesté. 
 

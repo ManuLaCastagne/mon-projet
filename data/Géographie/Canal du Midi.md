@@ -31,6 +31,8 @@ revue_claude: 2026-12-08
 ![Image de Canal du Midi](https://upload.wikimedia.org/wikipedia/commons/f/f3/Canal_du_Midi%2C_Vias_2018_%2805%29.jpg)
 
 ![[Carte_Canal du Midi.png]]
+Question : En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]...
+
 ###### Questions
 
 Quel canal [[Louis XIV]] autorise-t-il par un édit royal d'octobre 1666 ?
@@ -54,3 +56,5 @@ Quel ouvrage d'ingénierie, finalisé en 1681, est souvent considéré comme le 
 Quelle réalisation de [[Pierre-Paul Riquet]], classée au [[patrimoine mondial de l'UNESCO]] depuis 1996, relie la [[Méditerranée]] à l'[[Atlantique]] en traversant le sud de la France ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel canal, traversant la région de l'[[Occitanie]], inspire le mouvement artistique des [[Impressionnistes]], grâce à ses paysages pittoresques et ses voies d'eau bordées de platanes centenaires ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->
+
+En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]... <!-- fusion 2026-12-22 : reprise de « Canal du Midi », écartée à la main -->

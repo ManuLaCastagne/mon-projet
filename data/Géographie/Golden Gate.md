@@ -55,3 +55,5 @@ Quelle structure, peinte dans une couleur dite "International Orange", est souve
 Quel monument, mesurant environ [[2737 mètres]] de long, a nécessité l'utilisation de câbles fabriqués avec plus de [[128000 kilomètres]] de fil d'acier pour enjamber le [[Golden Gate]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel célèbre pont, ouvert en 1937, est un symbole emblématique de la ville de [[San Francisco]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans des conditions difficiles. Construction de béton et d'acier ouverte à la circulation le 28 mai 1937, j'ai une longueur totale de 2737 m. Pont suspendu, longtemps le plus long du monde... <!-- fusion 2026-12-22 : reprise de « Golden Gate », écartée à la main -->

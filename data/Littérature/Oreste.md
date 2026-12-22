@@ -58,3 +58,5 @@ Dans quelle [[pièce]] d'[[Euripide]] de [[408 av. J.-C.]], [[Oreste]] est-il pr
 Qui est le frère d'[[Électre]] et le fils de [[Clytemnestre]] et [[Agamemnon]], protagoniste des pièces de [[Eschyle]], notamment dans la [[trilogie]] de [[L'Orestie]], achevée en [[458 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel personnage, issu de la [[mythologie grecque]] et immortalisé par de nombreux auteurs, est jugé par un tribunal athénien dans la [[Orestie]], et absous grâce à l'intervention de la déesse [[Athéna]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Ayant appris les circonstances de la mort de son père [[Agamemnon]], quel personnage se vengea en tuant tua sa mère [[Clytemnestre]]  et son amant [[Egisthe]] ? <!-- fusion 2026-12-22 : reprise de « Oreste », écartée à la main -->

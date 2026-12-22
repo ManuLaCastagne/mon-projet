@@ -31,6 +31,8 @@ revue_claude: 2026-12-08
 ![Image de Sicile](https://upload.wikimedia.org/wikipedia/commons/8/84/P1140571_Paris_IV_rue_du_Roi-de-Sicile_rwk.jpg)
 
 ![[Carte_Sicile.png]]
+Question : Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ?
+
 ###### Questions
 
 Dans quelle île italienne se dresse l'Etna, point culminant de l'île à 3 403 mètres ?
@@ -54,3 +56,5 @@ Quelle île est célèbre pour avoir été le site de la [[bataille de l'Eurymé
 Dans quelle île italienne se trouve le volcan actif [[Etna]], l'un des volcans les plus actifs au monde avec sa dernière éruption significative ayant eu lieu en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel territoire, aujourd'hui une région italienne, abritait au [[VIIIe siècle av. J.-C.]] plusieurs colonies de [[Grèce antique]], influençant grandement le développement culturel de cette partie de la [[Méditerranée]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ? <!-- fusion 2026-12-22 : reprise de « Sicile », écartée à la main -->

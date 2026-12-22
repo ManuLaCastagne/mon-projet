@@ -27,6 +27,7 @@ culture_g_justification: "Instrument fortement associé à la Grèce antique, à
 revue_claude: 2026-12-19
 ---
 ![Image de Lyre](https://upload.wikimedia.org/wikipedia/commons/3/36/Heraldic_lyre_transparent.svg)
+Question : De quel instrument de musique à cordes [[Apollon]]...
 
 ###### Questions
 
@@ -53,3 +54,5 @@ Quel instrument à cordes, utilisé dans l'[[Antiquité grecque]], était souven
 Quel instrument symbolique des [[Muses]] était représenté sur les pièces de monnaie de l'[[île de Délos]] au Vᵉ siècle avant [[Jésus]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
 
 Quel instrument, retrouvé lors des fouilles de la cité antique de [[Mésopotamie]] en 1929, est décrit dans les textes datant de 2 500 ans avant [[Jésus]] et était souvent utilisé dans les rituels religieux ? <!-- cm003 remplacée 2026-11-23 -->
+
+De quel instrument de musique à cordes [[Apollon]]... <!-- fusion 2026-12-22 : reprise de « Lyre », écartée à la main -->

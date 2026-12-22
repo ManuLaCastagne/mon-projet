@@ -48,3 +48,5 @@ Quel auteur français, qui a utilisé le pseudonyme [[Saint-John Perse]] et a tr
 Quel [[membre]] de l'[[Académie française]] depuis 1960, connu pour ses talents littéraires, est aussi le lauréat du [[Prix Nobel de littérature]] en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel poète, ayant servi en tant que diplomate français sous le nom de [[Alexis Leger]], a remporté la plus haute distinction littéraire au monde en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel poète et diplomate guadeloupéen de son vrai nom [[Alexis Léger]] est l'auteur des "[[Eloges]]" et "[[Anabase]]" ? <!-- fusion 2026-12-22 : reprise de « Saint-John Perse », écartée à la main -->

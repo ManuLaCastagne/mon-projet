@@ -51,3 +51,5 @@ Fait étonnant : à une époque où très peu de femmes savaient lire ou écrire
 Quel auteur féministe a écrit [[La Cité des dames]] en 1405, une œuvre qui défie les stéréotypes sexistes de son époque en Europe médiévale ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle poétesse et philosophe née en 1364 à [[Venise]], a passé la majeure partie de sa vie en France, devenant la [[première femme]] en Europe à vivre de sa plume ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+En 1429, à quelle femme de lettres françaises doit-on le poème "[[Ditié de Jeanne d'Arc]]", composé à la gloire de [[Charles VII]] et de l'héroïne ? <!-- fusion 2026-12-22 : reprise de « Christine de Pisan », écartée à la main -->

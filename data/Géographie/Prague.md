@@ -39,6 +39,8 @@ Quelle ville sort de sa torpeur avec la révolution de Velours de 1989 ?
 
 Dans quelle ville la première défenestration, en 1419, permet-elle aux hussites de prendre le pouvoir ?
 
+En 1618, quelle ville déclenche la [[Guerre de Trente]] ans ?
+
 ###### Description
 
 [[Prague]], capitale de la République tchèque, est une ville riche en histoire et en architecture, située sur les rives de la [[Vltava]], rivière qui traverse la capitale. La ville est célèbre pour son [[Pont Charles]], une structure gothique construite au XIVe siècle sous le règne de [[Charles IV]], dont la construction a débuté en 1357. Un autre site emblématique est le [[Château de Prague]], qui, depuis le IXe siècle, surplombe majestueusement la ville et est souvent considéré comme le plus grand château ancien du monde. Enfin, la place de la Vieille Ville, avec son [[Horloge astronomique]], installée en 1410, attire chaque année des millions de touristes fascinés par cette merveille médiévale.

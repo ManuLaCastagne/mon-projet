@@ -42,3 +42,7 @@ Par exemple, dans la Chine ancienne, le rouge était synonyme de bonheur et de c
 Un fait étonnant est que la teinture rouge, dérivée de la cochenille, un petit insecte, a été l'une des plus précieuses et coûteuses au XVIe siècle, à tel point qu'elle constituait l'une des principales exportations du [[Mexique]] vers l'[[Espagne]], transformant économiquement ces deux régions. 
 
 En 1964, le premier pays à concevoir véritablement une campagne de sensibilisation à l'importance de donner son sang, souvent associé à la couleur rouge, a été la France, une initiative qui a ensuite inspiré des efforts similaires à travers le monde.
+
+###### Archives questions
+
+Quelle couleur présente le [[Diamant]] contenant des traces d'azote, est très rare ? <!-- fusion 2026-12-22 : reprise de « Rouge », écartée à la main -->

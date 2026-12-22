@@ -50,3 +50,5 @@ Dans quel Palais de [[Versailles]], l'antichambre a-t-elle été utilisée comme
 Quelle fonction symbolique l'antichambre de [[Marbre]] du Palais Royal à [[Paris]] avait-elle entre 1629 et 1697 pour souligner le statut et la puissance de ceux qui y accédaient ? <!-- cm003 archivée 2026-11-23 -->
 
 Dans quel célèbre opéra de [[George Frideric Handel]] créé en 1735 l'action commence-t-elle dans une antichambre majestueuse d'un palais ancien ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel mot tiré de l'italien "[[anticamera]]" désigne la pièce... <!-- fusion 2026-12-22 : reprise de « Antichambre », écartée à la main -->

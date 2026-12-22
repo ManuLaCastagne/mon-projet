@@ -42,3 +42,7 @@ Son siège est situé à [[New York]], bien que la première assemblée généra
 Un fait étonnant est que le [[Liechtenstein]] est le dernier pays européen à avoir rejoint l'ONU en 1990, bien après des nations nouvellement indépendantes. 
 
 Actuellement, l'ONU compte 193 États membres, mais il est intéressant de noter que le [[Vatican]] a un statut d'observateur permanent, sans en être un membre à part entière.
+
+###### Archives questions
+
+Quelle organisation succède à la [[Société des Nations]] le 24 octobre 1945 ? <!-- fusion 2026-12-22 : reprise de « ONU », écartée à la main -->

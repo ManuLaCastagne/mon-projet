@@ -26,7 +26,7 @@ culture_g_score: 71
 culture_g_justification: "Film carcéral marquant fondé sur une histoire vraie, associé à Steve McQueen, Dustin Hoffman et au bagne, avec plusieurs angles classiques."
 revue_claude: 2026-11-24
 ---
-![Image de Papillon](https://upload.wikimedia.org/wikipedia/commons/3/3b/Papillon-dog-black.jpg)
+![Image de Papillon (film)](https://upload.wikimedia.org/wikipedia/commons/3/3b/Papillon-dog-black.jpg)
 
 ###### Questions
 
@@ -38,7 +38,7 @@ Quel film de 2017, avec [[Charlie Hunnam]] et [[Rami Malek]], est le remake d'un
 
 ###### Description
 
-Le film *[[Cinéma/Papillon]]*, sorti en 1973, est une adaptation cinématographique du livre autobiographique écrit par [[Henri Charrière]]. Réalisé par [[Franklin J. Schaffner]], le film met en vedette [[Steve McQueen]] dans le rôle de Charrière, surnommé "Papillon" à cause de son tatouage en forme de papillon. L'histoire suit son évasion audacieuse d'un bagne en Guyane française, et a été tournée dans des lieux exotiques tels que la Jamaïque et l'Espagne. Le film a été bien accueilli par le public et est devenu un classique du cinéma d'aventure de l'époque.
+Le film *[[Papillon (film)]]*, sorti en 1973, est une adaptation cinématographique du livre autobiographique écrit par [[Henri Charrière]]. Réalisé par [[Franklin J. Schaffner]], le film met en vedette [[Steve McQueen]] dans le rôle de Charrière, surnommé "Papillon" à cause de son tatouage en forme de papillon. L'histoire suit son évasion audacieuse d'un bagne en Guyane française, et a été tournée dans des lieux exotiques tels que la Jamaïque et l'Espagne. Le film a été bien accueilli par le public et est devenu un classique du cinéma d'aventure de l'époque.
 
 ###### Archives questions
 

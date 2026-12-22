@@ -25,7 +25,7 @@ questions:
 culture_g_score: 44
 culture_g_justification: "Succès identifiable de Gérald de Palmas, mais référence limitée à la chanson française des années 1990."
 ---
-![Image de Sur la route](https://upload.wikimedia.org/wikipedia/commons/0/03/Seligman.-_Snow_car%2C_sur_la_Route_66.jpg)
+![Image de Sur la route (chanson)](https://upload.wikimedia.org/wikipedia/commons/0/03/Seligman.-_Snow_car%2C_sur_la_Route_66.jpg)
 
 ###### Questions
 
@@ -35,10 +35,10 @@ Quelle chanson, pour laquelle mon interprète a reçu la Victoire de la musique 
 
 ###### Description
 
-[[Sur la route]] est une chanson emblématique de [[Gérald de Palmas]], sortie en 1994, qui a marqué les années 90 par sa mélodie entraînante et ses paroles introspectives. 
+[[Sur la route (chanson)|Sur la route]] est une chanson emblématique de [[Gérald de Palmas]], sortie en 1994, qui a marqué les années 90 par sa mélodie entraînante et ses paroles introspectives. 
 
 Ce titre a fait partie de l'album "[[La Dernière Année]]", lequel a valu à [[Gérald de Palmas]] le [[Victoires de la Musique]] de la Révélation masculine de l'année en 1996. 
 
 De manière assez fascinante, cette chanson a été écrite durant une période de doutes pour l'artiste, alors qu'il pensait presque quitter définitivement l'industrie musicale. 
 
-Fait étonnant : [[Sur la route]] a non seulement relancé la carrière de [[Gérald de Palmas]], mais elle a aussi atteint la possibilité de résonner en dehors de la France, propulsant l'artiste sur la scène internationale.
+Fait étonnant : [[Sur la route (chanson)|Sur la route]] a non seulement relancé la carrière de [[Gérald de Palmas]], mais elle a aussi atteint la possibilité de résonner en dehors de la France, propulsant l'artiste sur la scène internationale.

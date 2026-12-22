@@ -38,6 +38,8 @@ Quel est le nom de la ville construite sur l'ancienne capitale aztèque [[Tenoch
 
 Quelle est la ville qui a été proclamée site du patrimoine mondial par l'[[UNESCO]] en 1987 en raison de son riche héritage architectural ?
 
+En 1981, dans un film évoquant les aventures d'une célèbre automobile, dans quelle capitale latino-américaine 2 amis participent-ils à une course dans "[[La Coccinelle]]" ?
+
 ###### Description
 
 [[Mexico]], officiellement connu comme la [[Ville de Mexico]], est la capitale du [[Mexique]], un pays d'Amérique du Nord. Située dans la vallée de [[Mexico]], cette métropole dynamique a été fondée en 1325 sous le nom de [[Tenochtitlan]] par les [[Aztèques]], et elle s'élève à environ 2 240 mètres au-dessus du niveau de la mer. 

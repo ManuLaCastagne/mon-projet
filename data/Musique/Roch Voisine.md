@@ -40,7 +40,7 @@ Quel chanteur a joué le hockeyeur Danny Ross dans la troisième saison de ''[[L
 
 [[Roch Voisine]], né en 1963 au Nouveau-Brunswick, est un chanteur canadien renommé, célèbre pour ses ballades intemporelles et sa voix suave qui a conquis le cœur d'un large public francophone et anglophone.
 
-En 1989, il sort l'album "[[Culture générale/Hélène]]" qui le propulse au rang de star internationale, l'album se vendant à plus de 3 millions d'exemplaires à travers le monde.
+En 1989, il sort l'album "[[Hélène (chanson)|Hélène]]" qui le propulse au rang de star internationale, l'album se vendant à plus de 3 millions d'exemplaires à travers le monde.
 
 Un fait étonnant à propos de [[Roch Voisine]] est qu'en 1993, il a été le premier non-Européen à remporter le prestigieux Grand Prix de la chanson francophone de l'Académie Charles-Cros, un exploit qui témoigne de son talent et de sa popularité bien au-delà des frontières canadiennes.
 

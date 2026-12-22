@@ -26,7 +26,7 @@ culture_g_score: 60
 culture_g_justification: "Film français notable reliant Camille Claudel, Isabelle Adjani, Bruno Nuytten et l’histoire de la sculpture, sans être un incontournable absolu."
 revue_claude: 2026-11-24
 ---
-![Image de Camille Claudel](https://upload.wikimedia.org/wikipedia/commons/a/af/Camille_Claudel.-_La_Vague_1897-1903_sculpture_en_marbre%2C_onyx%2C_bronze.jpg)
+![Image de Camille Claudel (film)](https://upload.wikimedia.org/wikipedia/commons/a/af/Camille_Claudel.-_La_Vague_1897-1903_sculpture_en_marbre%2C_onyx%2C_bronze.jpg)
 
 ###### Questions
 
@@ -38,7 +38,7 @@ Dans quel film de 1988 [[Gérard Depardieu]] incarne-t-il le sculpteur [[Auguste
 
 ###### Description
 
-Le film "[[Camille Claudel]]", réalisé par [[Bruno Nuytten]], est sorti en 1988 et met en lumière la vie tourmentée de la célèbre sculptrice française. [[Isabelle Adjani]] y incarne le rôle-titre avec une intensité magistrale, prestation qui lui a valu un [[César de la meilleure actrice]] en 1989. Le film explore sa relation complexe et tumultueuse avec [[Auguste Rodin]], décrivant comment leur passion artistique et personnelle a influencé la trajectoire de [[Claudel]]. La musique poignante du film a été composée par [[Gabriel Yared]], renforçant l'atmosphère dramatique de cette œuvre nommée pour l'[[Oscar du meilleur film en langue étrangère]] en 1990.
+Le film "[[Camille Claudel (film)|Camille Claudel]]", réalisé par [[Bruno Nuytten]], est sorti en 1988 et met en lumière la vie tourmentée de la célèbre sculptrice française. [[Isabelle Adjani]] y incarne le rôle-titre avec une intensité magistrale, prestation qui lui a valu un [[César de la meilleure actrice]] en 1989. Le film explore sa relation complexe et tumultueuse avec [[Auguste Rodin]], décrivant comment leur passion artistique et personnelle a influencé la trajectoire de [[Claudel]]. La musique poignante du film a été composée par [[Gabriel Yared]], renforçant l'atmosphère dramatique de cette œuvre nommée pour l'[[Oscar du meilleur film en langue étrangère]] en 1990.
 
 ###### Archives questions
 

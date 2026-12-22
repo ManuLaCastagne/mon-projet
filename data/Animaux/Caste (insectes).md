@@ -18,7 +18,7 @@ questions:
 culture_g_score: 44
 culture_g_justification: "Notion utile pour comprendre les sociétés d’insectes, mais peu fréquente et assez spécialisée en quiz généralistes."
 ---
-![Image de Caste](https://upload.wikimedia.org/wikipedia/commons/1/13/Basor_Dalit_caste.jpg)
+![Image de Caste (insectes)](https://upload.wikimedia.org/wikipedia/commons/1/13/Basor_Dalit_caste.jpg)
 
 ###### Questions
 
@@ -30,6 +30,6 @@ Quel mot désigne les différents groupes hiérarchisés d'individus au sein d'u
 
 ###### Description
 
-La [[Caste]] est un terme qui fait généralement référence à certaines espèces de **fourmis**, notamment [[Atta cephalotes]], connue sous le nom vernaculaire de **fourmi champignonniste**. Cette espèce appartient à l'ordre des [[Hyménoptères]] et à la famille des [[Formicidés]]. Originaire d'Amérique centrale et du Sud, elle joue un rôle crucial dans l'écosystème en cultivant des champignons comme source de nourriture, un comportement fascinant qui illustre l'incroyable complexité des sociétés d'insectes. 
+La [[Caste (insectes)|Caste]] est un terme qui fait généralement référence à certaines espèces de **fourmis**, notamment [[Atta cephalotes]], connue sous le nom vernaculaire de **fourmi champignonniste**. Cette espèce appartient à l'ordre des [[Hyménoptères]] et à la famille des [[Formicidés]]. Originaire d'Amérique centrale et du Sud, elle joue un rôle crucial dans l'écosystème en cultivant des champignons comme source de nourriture, un comportement fascinant qui illustre l'incroyable complexité des sociétés d'insectes. 
 
 Une anecdote marquante est que ces fourmis pratiquent une forme d'agriculture spécialisée depuis des millions d'années, bien avant les humains, ce qui en fait un sujet fréquent et surprenant dans des quiz de jeux télévisés sur les comportements animaux.

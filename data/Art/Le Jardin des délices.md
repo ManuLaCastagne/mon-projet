@@ -43,7 +43,7 @@ Dans quelle peinture complexe et symbolique peut-on trouver des scènes énigmat
 
 Ce chef-d'œuvre est actuellement conservé au [[musée du Prado]] à [[Madrid]], lieu qui attire chaque année des milliers de curieux fascinés par ses détails énigmatiques et ses scènes oniriques.  
 
-Fait étonnant : l'œuvre abrite l'une des premières représentations connues d'une [[Anatomie/Fraise]] dans l'art occidental, symbolisant à la fois la tentation et la fugacité du plaisir, un élément qui pourrait surprendre même les amateurs d'art avertis.  
+Fait étonnant : l'œuvre abrite l'une des premières représentations connues d'une [[Fraise]] dans l'art occidental, symbolisant à la fois la tentation et la fugacité du plaisir, un élément qui pourrait surprendre même les amateurs d'art avertis.  
 
 Chaque panneau du triptyque mesure 220 cm de hauteur, mais c'est le panneau central, souvent cité dans des quiz, qui suscite l'émerveillement avec sa myriade de personnages et de créatures fantastiques, offrant un aperçu fascinant de l'imaginaire débordant de [[Bosch]].
 

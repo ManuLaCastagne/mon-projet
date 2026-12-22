@@ -42,3 +42,7 @@ Dans les années [[1960]], il se démarque par ses créations avant-gardistes en
 Un fait étonnant est qu'il a conçu une robe entièrement réalisée à partir de plaques métalliques pour la chanteuse [[Françoise Hardy]] en [[1968]], marquant l'histoire de la mode grâce à cette originalité. 
 
 En dépit de ses succès dans la mode, [[Histoire/Paco Rabanne]] est aussi connu pour ses prédictions apocalyptiques, affirmant en [[1999]] que l'humanité serait détruite par une station spatiale russe tombant sur Paris, ce qui, bien sûr, ne s’est jamais produit.
+
+###### Archives questions
+
+En 1966, quel couturier présente sa toute première collection intitulée "[[12 robes importables]]" ? <!-- fusion 2026-12-22 : reprise de « Paco Rabanne », écartée à la main -->

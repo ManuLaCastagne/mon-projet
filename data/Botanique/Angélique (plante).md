@@ -18,7 +18,7 @@ questions:
 culture_g_score: 47
 culture_g_justification: "Plante utile pour ses usages culinaires, médicinaux et la spécialité de Niort, sans constituer une référence botanique majeure."
 ---
-![Image de Angélique](https://upload.wikimedia.org/wikipedia/commons/8/85/Coulon-Ang%C3%A9lique.jpg)
+![Image de Angélique (plante)](https://upload.wikimedia.org/wikipedia/commons/8/85/Coulon-Ang%C3%A9lique.jpg)
 
 ###### Questions
 
@@ -26,8 +26,8 @@ Quelle plante des religieuses de [[Niort]] eurent l'idée au XVIIIe siècle de c
 
 ###### Description
 
-L'[[Angélique]], de la famille des [[Apiacées]], est une plante herbacée souvent utilisée en cuisine et en médecine traditionnelle pour ses vertus aromatiques et thérapeutiques. 
+L'[[Angélique (plante)|Angélique]], de la famille des [[Apiacées]], est une plante herbacée souvent utilisée en cuisine et en médecine traditionnelle pour ses vertus aromatiques et thérapeutiques. 
 
-L'[[Angélique]], notamment celle cultivée en [[Poitou]], est réputée pour la confiserie, où elle est traditionnellement confite depuis le XVIIe siècle. 
+L'[[Angélique (plante)|Angélique]], notamment celle cultivée en [[Poitou]], est réputée pour la confiserie, où elle est traditionnellement confite depuis le XVIIe siècle. 
 
 Fait surprenant, l'angélique de [[Niort]] détient le record de la "tige la plus longue", atteignant parfois plus de deux mètres, ce qui en fait une plante exceptionnelle dans le monde végétal.

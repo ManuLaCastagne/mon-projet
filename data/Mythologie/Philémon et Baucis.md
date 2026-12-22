@@ -40,3 +40,7 @@ Ils furent les seuls à accueillir les dieux parmi tous les habitants de leur vi
 En récompense de leur générosité, [[Philémon]] et [[Baucis]] furent transformés en arbres voisins, un chêne et un tilleul, à leur demande pour qu'ils puissent être ensemble pour l'éternité. 
 
 Un fait étonnant est que leur histoire, écrite avant notre ère par [[Ovide]] dans les "Métamorphoses", a inspiré des concepts modernes de fidélité conjugale et de dévouement amoureux que l'on retrouve dans de nombreux récits à travers les siècles.
+
+###### Archives questions
+
+Dans la [[mythologie grecque]], quel couple, transformé par [[Zeus]] et [[Hermès]] en arbres mêlant leurs branches... <!-- fusion 2026-12-22 : reprise de « Philémon et Baucis », écartée à la main -->

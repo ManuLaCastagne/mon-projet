@@ -39,6 +39,10 @@ Quelle est la plus grande ville du [[Canada]] par sa population métropolitaine 
 
 Dans quelle ville canadienne un festival international du film se tient-il chaque septembre depuis [[1976]] ?
 
+Quelle ville abrite la franchise dite des Raptors, seule équipe de basket-ball canadienne à évoluer actuellement dans la NBA ?
+
+Dans quelle ville les [[Maple Leafs]], équipe emblématique de la [[Ligue nationale de hockey]], jouent-ils leurs matchs à domicile ? <!-- score: 4 -->
+
 ###### Description
 
 [[Toronto]] est la plus grande ville du [[Canada]] et l’une des métropoles les plus multiculturelles du monde, située sur la rive nord-est du [[lac Ontario]].
@@ -52,3 +56,17 @@ Chaque année, le [[Festival international du film de Toronto]], lancé en 1976,
 ###### Archives questions
 
 Dans quelle ville canadienne se déroule annuellement le [[festival international du film de Toronto]], l'un des événements cinématographiques les plus prestigieux depuis sa création en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le lieu de création de la [[NBA]] en [[1946]] ? <!-- fusion 2026-12-22 : reprise de « Toronto », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Toronto » -->
+
+[[Toronto]] est une ville dynamique sur la scène sportive nord-américaine, accueillant des équipes de renom comme les [[Toronto Raptors]], qui ont remporté le championnat [[NBA]] en [[2019]]. 
+
+Avec une passion pour le hockey, c'est aussi le domicile des [[Toronto Maple Leafs]], une des équipes les plus anciennes de la [[LNH]], fondée en [[1917]]. 
+
+Fait étonnant, le stade [[Rogers Centre]] a été le premier stade au monde à avoir un toit rétractable, et il a ouvert ses portes en [[1989]]. 
+
+Née à [[Scarborough]], un quartier de Toronto, la célèbre athlète [[Donovan Bailey]] a marqué l’histoire en remportant le 100 mètres aux [[Jeux Olympiques]] d’[[Atlanta]] en [[1996]].

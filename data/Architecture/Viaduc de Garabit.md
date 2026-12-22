@@ -31,7 +31,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel ouvrage en France fut conçu par le célèbre ingénieur [[Gustave Eiffel]] en 1884, avant la construction de la [[Histoire/Tour Eiffel]] ? <!-- score: 4 -->
+Quel ouvrage en France fut conçu par le célèbre ingénieur [[Gustave Eiffel]] en 1884, avant la construction de la [[Tour Eiffel]] ? <!-- score: 4 -->
 
 Quel pont ferroviaire métallique, achevé en 1884, franchit la [[Truyère]] dans le [[Cantal]] ?
 

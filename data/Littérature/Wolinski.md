@@ -27,6 +27,7 @@ culture_g_justification: "Dessinateur emblématique de Charlie Hebdo et victime 
 revue_claude: 2026-11-30
 ---
 ![Image de Wolinski](https://upload.wikimedia.org/wikipedia/commons/a/a7/Salon_du_livre_de_Paris_2011_-_Georges_Wolinski_-_007.JPG)
+Question : Dans les années 80, quel dessinateur et écrivain d'origine polonaise a contribué au lancement...
 
 ###### Questions
 
@@ -53,3 +54,5 @@ Dans quelle célèbre publication française, fondée en 1960, [[Georges Wolinsk
 Quel ancien président français a décoré [[Georges Wolinski]] de l'ordre national de la Légion d'honneur en 2005 pour ses contributions à l'art et à la littérature ? <!-- cm003 remplacée 2026-11-23 -->
 
 En 1968, [[Georges Wolinski]] a participé à la création de quel magazine satirique, inspiré par les événements sociaux et politiques de l'époque, en collaboration avec [[Cavanna]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans les années 80, quel dessinateur et écrivain d'origine polonaise a contribué au lancement... <!-- fusion 2026-12-22 : reprise de « Wolinski », écartée à la main -->

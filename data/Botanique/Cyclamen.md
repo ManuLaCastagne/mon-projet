@@ -24,7 +24,7 @@ Quelle plante de la famille des primulacées compte une variété dite de [[Napl
 
 ###### Description
 
-Le [[Cyclamen]] est une plante ornementale dont le nom scientifique est *Cyclamen persicum* et qui appartient à la famille botanique des [[Botanique/Primulacées]]. 
+Le [[Cyclamen]] est une plante ornementale dont le nom scientifique est *Cyclamen persicum* et qui appartient à la famille botanique des [[Primulacées]]. 
 
 Originaire des régions méditerranéennes, cette plante est souvent associée à l'élégance et à la délicatesse grâce à ses fleurs colorées qui fleurissent principalement en automne et en hiver, et elle est parfois surnommée "violette des Alpes". 
 

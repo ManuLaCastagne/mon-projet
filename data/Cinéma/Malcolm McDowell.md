@@ -42,7 +42,7 @@ En 1973, quel acteur reprend le rôle de Mick Travis dans ''[[Le Meilleur des mo
 
 Né en 1943 à [[Leeds]], en [[Angleterre]], il a débuté sa carrière cinématographique avec [[if....]] en 1968, un film dirigé par [[Lindsay Anderson]] qui a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]]. 
 
-Au fil des décennies, [[McDowell]] a également suscité l'attention pour ses performances dans des films comme [[Caligula]] en 1979, un film controversé de [[Tinto Brass]], et [[The Artist]] en 2011, qui a remporté l'Oscar du meilleur film. 
+Au fil des décennies, [[McDowell]] a également suscité l'attention pour ses performances dans des films comme [[Caligula (film)|Caligula]] en 1979, un film controversé de [[Tinto Brass]], et [[The Artist]] en 2011, qui a remporté l'Oscar du meilleur film. 
 
 Avec une carrière prolifique s'étendant sur plus de cinq décennies, [[McDowell]] a travaillé avec des réalisateurs de renom et est reconnu pour ses rôles souvent intenses et complexes.
 

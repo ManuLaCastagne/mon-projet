@@ -9,4 +9,4 @@ revue_claude: 2026-12-14
 
 Plutôt rare et coûteux, je peux être vendu avec la mention de ligne, mais peut également provenir d'un élevage...
 
-Quel est l'autre nom du poisson nommé [[loup]] ?
+Quel est l'autre nom du poisson nommé [[Loup (poisson)|loup]] ?
