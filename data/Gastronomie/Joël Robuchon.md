@@ -1,6 +1,6 @@
 ---
 tags: 
-  - Télévision
+  - Gastronomie
   - Poitiers
   - Années_1980
   - XXe
