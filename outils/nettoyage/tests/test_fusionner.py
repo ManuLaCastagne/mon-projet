@@ -79,7 +79,7 @@ Vieille question de l'absorbée ? <!-- cm003 remplacée 2026-11-23 -->
 
 
 def test_fusion_contenu():
-    t, r = fu.fusionner_textes(GARDEE, ABSORBEE, "Willem Dafoe", "William Dafoe", "2026-12-22")
+    t, r = fu.fusionner_textes(GARDEE, ABSORBEE, "Willem Dafoe", "William Dafoe", "2026-12-22", entete=True)
     fm = yaml.safe_load(t.split("---")[1])
     assert fm["aliases"] == ["William Dafoe", "W. Dafoe"]
     assert fm["indice_2"] == ["acteur américain"]  # vide : complété
@@ -155,3 +155,26 @@ def test_nom_final(tmp_path):
     assert "Quelle équipe de [[Shaquille O'Neal|Shaquille O'Neil]] ?" in l and "Avec [[Shaquille O'Neal]] et [[Shaquille O'Neal]]." in l
     table = json.load(open(fu.RENOMMAGES, encoding="utf-8"))
     assert {(e["de"], e["vers"]) for e in table["fiches"]} == {("Cinéma/Shaquille O'Neal", "Sport/Shaquille O'Neal"), ("Sport/Shaquille O'Neil", "Sport/Shaquille O'Neal")}
+
+
+def test_fiche_sans_entete():
+    t, r = fu.fusionner_textes("Texte libre sans en-tête.\n", ABSORBEE, "Willem Dafoe", "William Dafoe", "2026-12-22")
+    fm = yaml.safe_load(t.split("---")[1])
+    assert fm["aliases"] == ["William Dafoe", "W. Dafoe"] and "Texte libre sans en-tête." in t
+    t2, _ = fu.fusionner_textes(GARDEE, "Coquille sans en-tête\n", "Willem Dafoe", "Coquille", "2026-12-22")
+    assert yaml.safe_load(t2.split("---")[1])["aliases"] == ["Coquille"]
+
+
+def test_par_defaut_ni_entete_ni_image_et_questions_libres():
+    g = GARDEE.replace("![Image de Willem Dafoe](https://upload.wikimedia.org/a.jpg)\n", "").replace("[[Willem Dafoe]], acteur américain né en 1955, éàü.\n", "")
+    a = ABSORBEE.replace("###### Questions", "Question : Quel acteur joue dans [[Antichrist]] de Lars von Trier ?\n\n###### Questions")
+    t, r = fu.fusionner_textes(g, a, "Willem Dafoe", "William Dafoe", "2026-12-22", archiver_description=True)
+    fm = yaml.safe_load(t.split("---")[1])
+    assert fm["indice_2"] is None and "date" not in fm and "b.jpg" not in t  # en-tête et image non repris par défaut
+    assert "Quel acteur joue dans [[Antichrist]] de Lars von Trier ?" in t.split("###### Questions")[1].split("######")[0]
+    assert r["description"] == "archivée" and not t.split("###### Description")[1].split("######")[0].strip()
+
+
+def test_pas_d_alias_pour_une_copie_numerotee():
+    t, r = fu.fusionner_textes(GARDEE, ABSORBEE.replace("aliases:\n  - W. Dafoe\n", ""), "Willem Dafoe", "Willem Dafoe 1", "2026-12-22")
+    assert r["alias"] == [] and "aliases" not in yaml.safe_load(t.split("---")[1])

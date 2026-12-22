@@ -13,12 +13,16 @@ Règles du PO :
 
 Ce que fait le script, sur la fiche gardée :
 - alias : nom de la fiche absorbée et ses alias ;
-- en-tête : indices vides, dates, debut/fin, image… complétés par ceux de l'absorbée, sans jamais écraser ; un indice qui
-  contient le nom gardé n'est pas repris ; les marqueurs de revue de l'absorbée ne sont pas repris ;
+- en-tête (seulement avec `--entete`, après relecture : les en-têtes des coquilles sont souvent faux) : indices vides,
+  dates, debut/fin, image complétés par ceux de l'absorbée, sans jamais écraser ; un indice qui contient le nom gardé
+  n'est pas repris ; les marqueurs de revue de l'absorbée ne sont pas repris ;
+- alias : pas pour une copie numérotée (« Invalides 1 ») ;
 - questions : celles de l'absorbée sont ajoutées, sauf les doublons (texte proche d'une question gardée, ratio ≥ 0,6) et
   celles qui contiennent le nom gardé, versées dans « Archives questions » avec un commentaire. `--garder` / `--ecarter`
   (rangs dans l'absorbée, à partir de 1) imposent le choix ;
-- description : reprise si la fiche gardée n'en a pas, sinon versée dans « Archives description » ;
+- questions « Question : … » écrites hors section dans l'absorbée (ancien format, que le jeu ignore) : reprises de même ;
+- description : reprise si la fiche gardée n'en a pas (sauf `--archiver-description`), sinon versée dans
+  « Archives description » ;
 - archives et autres sections de l'absorbée ajoutées.
 Dans tout le coffre, les liens vers la fiche absorbée pointent vers la fiche gardée (sauf dans les sections Archives,
 historique exact). Dans les questions, le texte affiché ne change jamais ([[A]] → [[Gardée|A]]) : l'identifiant de la
@@ -56,7 +60,8 @@ def norm(t: str) -> str:
 
 # --- En-tête (édition au niveau du texte, pour préserver la mise en forme du coffre)
 def couper(texte: str):
-    assert texte.startswith("---\n"), "frontmatter absent"
+    if not texte.startswith("---\n"):  # fiche sans en-tête (coquille créée par un lien) : en-tête vide
+        return "", "---\n" + texte
     fin = texte.index("\n---", 3)
     return texte[4:fin + 1], texte[fin + 1:]
 
@@ -82,7 +87,8 @@ def valeurs(lignes):
 
 
 def assembler(bl) -> str:
-    return "\n".join(l for _, lignes in bl for l in lignes).rstrip("\n") + "\n"
+    t = "\n".join(l for _, lignes in bl for l in lignes).rstrip("\n")
+    return t + "\n" if t else ""
 
 
 # --- Corps
@@ -166,7 +172,11 @@ def rediriger(racine, ancien, nouveau, theme_ancien, orthographe, exclure=()):
     return n
 
 
-def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: str, garder=(), ecarter=()):
+QUESTION_LIBRE = re.compile(r"^\s*Question\s*:\s*(.+)$")
+
+
+def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: str, garder=(), ecarter=(),
+                     entete=False, archiver_description=False):
     """Fusion du contenu (pur, testable). → (nouveau texte de la fiche gardée, rapport)."""
     fm_g, corps_g = couper(gardee)
     fm_a, corps_a = couper(absorbee)
@@ -179,7 +189,8 @@ def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: s
     deja = {norm(nom_g)} | {norm(x) for x in (valeurs(cles_g["aliases"]) if "aliases" in cles_g else [])}
     nouveaux = []
     for a in [nom_a] + (valeurs(dict((k, b) for k, b in ba)["aliases"]) if any(k == "aliases" for k, _ in ba) else []):
-        if a and norm(a) not in deja:
+        copie = re.fullmatch(re.escape(norm(nom_g)) + r" \d+", norm(a))  # « Invalides 1 » : pas un alias
+        if a and norm(a) not in deja and not copie:
             deja.add(norm(a))
             nouveaux.append(a)
     if nouveaux:
@@ -197,7 +208,7 @@ def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: s
         rapport["alias"] = nouveaux
 
     # En-tête : compléter sans écraser
-    for k, lignes in ba:
+    for k, lignes in (ba if entete else []):
         if not k or k == "aliases" or k == "tags" or NE_PAS_REPRENDRE.match(k):
             continue
         va = valeurs(lignes)
@@ -218,6 +229,9 @@ def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: s
     sg, sa = sections(corps_g), sections(corps_a)
     qs_g = [l for l in contenu(section(sg, "questions")[1])] if section(sg, "questions") else []
     qs_a = [l for l in contenu(section(sa, "questions")[1])] if section(sa, "questions") else []
+    # « Question : … » écrit hors section (ancien format, ignoré par le jeu) : repris comme question
+    qs_a += [m.group(1).strip() for l in sa[0][1] for m in [QUESTION_LIBRE.match(l)] if m]
+    qs_g = qs_g + [m.group(1).strip() for l in sg[0][1] for m in [QUESTION_LIBRE.match(l)] if m]
     ajout, archive = [], []
     for i, q in enumerate(qs_a, 1):
         if q.lstrip().startswith("!"):
@@ -237,19 +251,19 @@ def fusionner_textes(gardee: str, absorbee: str, nom_g: str, nom_a: str, date: s
     debut_g = sg[0][1]
     a_img = next((m for l in sa[0][1] for m in [img.search(l)] if m and m.group(2)), None)
     g_img = next(((i, m) for i, l in enumerate(debut_g) for m in [img.search(l)] if m), None)
-    if a_img and (g_img is None or not g_img[1].group(2)):
+    if entete and a_img and (g_img is None or not g_img[1].group(2)):
         ligne = f"![Image de {nom_g}]({a_img.group(2)})"
         if g_img:
             debut_g[g_img[0]] = ligne
         else:
-            debut_g.insert(0, ligne)
+            debut_g.insert(1, ligne)  # la ligne 0 est la fin de l'en-tête (« --- »)
         rapport["entete"].append("image")
 
     # Description
     da = contenu(section(sa, "description")[1]) if section(sa, "description") else []
     dg = section(sg, "description")
     if da:
-        if dg is None or not contenu(dg[1]):
+        if not archiver_description and (dg is None or not contenu(dg[1])):
             if dg is None:
                 ajouter(sg, "description", "Description", da)
             else:
@@ -317,6 +331,8 @@ def principal(argv=None) -> int:
     p.add_argument("--orthographe", action="store_true", help="hors questions, le texte affiché des liens devient le nom gardé")
     p.add_argument("--garder", default="", help="rangs (dans l'absorbée) des questions à reprendre malgré tout")
     p.add_argument("--ecarter", default="", help="rangs (dans l'absorbée) des questions à archiver")
+    p.add_argument("--entete", action="store_true", help="compléter l'en-tête (indices, dates, image) depuis l'absorbée")
+    p.add_argument("--archiver-description", action="store_true", help="verser la description de l'absorbée dans les archives même si la gardée n'en a pas")
     p.add_argument("--nom", default="", help="nom final de la fiche gardée (renommage après la fusion)")
     p.add_argument("--date", default=datetime.date.today().isoformat())
     a = p.parse_args(argv)
@@ -327,7 +343,7 @@ def principal(argv=None) -> int:
     nom_g, nom_a = os.path.basename(a.gardee)[:-3], os.path.basename(a.absorbee)[:-3]
     theme_a = a.absorbee.split("/")[1]
     texte, rapport = fusionner_textes(open(a.gardee, encoding="utf-8").read(), open(a.absorbee, encoding="utf-8").read(),
-                                      nom_g, nom_a, a.date, rangs(a.garder), rangs(a.ecarter))
+                                      nom_g, nom_a, a.date, rangs(a.garder), rangs(a.ecarter), a.entete, a.archiver_description)
     open(a.gardee, "w", encoding="utf-8").write(texte)
     archive = os.path.join("archives", "fusions", theme_a, nom_a + ".md")
     if os.path.exists(archive):
@@ -349,6 +365,8 @@ def principal(argv=None) -> int:
         t = open(final, encoding="utf-8").read()
         t = re.sub(r"\n  - " + re.escape(a.nom) + r"(?=\n)", "", t, count=1)
         open(final, "w", encoding="utf-8").write(t)
+        fm_final = blocs(couper(t)[0])
+        rapport["indices_avec_nom"] = [v for k, l in fm_final if k.startswith("indice") for v in valeurs(l) if norm(a.nom) in norm(v)]
     print(json.dumps({"gardee": cle(final), "absorbee": cle(a.absorbee), "archive": archive, "liens": n, **rapport},
                      ensure_ascii=False, indent=1))
     return 0
