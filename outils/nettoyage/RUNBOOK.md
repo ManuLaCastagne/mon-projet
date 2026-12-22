@@ -391,3 +391,19 @@ Chaque nuit, après les signalements, le nettoyage, la veille et les questions l
 4. `python3 -I <outillage>/fiches_pauvres.py completer data/<fiche>.md …` : pose `fiche_complete` et `revue_claude`
    seulement si les critères sont remplis ; une fiche refusée reste à reprendre la nuit suivante.
 5. Compte rendu dans la demande de fusion : fiches complétées, refus et raisons, doublons repérés.
+
+## Tiroirs à vérifier (CM-076, décisions du PO du 22/12/2026)
+
+Un tiroir est une note de `data/Listes` dont l'en-tête porte `tiroir: oui` ; elle ne contient que des liens `[[fiche]]`.
+Les tiroirs choisis par le PO sont créés par `outils/tiroirs/proposer.py ecrire` avec `statut: a_verifier` : leurs
+membres viennent de Wikidata ou des tags, avec des erreurs connues (Frank Sinatra « musicien italien »).
+
+Chaque nuit, après les autres tâches, sur `cm003/nettoyage` : jusqu'à 2 tiroirs `a_verifier`.
+1. Pour chaque membre, vérifier sur une source (Wikipédia FR, `wp_extrait.py`) qu'il appartient vraiment au tiroir
+   (nationalité et métier principal, nature et décennie de sortie, auteur…).
+2. Un membre faux ou douteux n'est jamais supprimé : sa ligne passe dans une section `###### Écartés` en fin de note,
+   avec un commentaire `<!-- cm076 <raison> <date> -->`.
+3. Tous les membres vérifiés : passer `statut: a_verifier` à `statut: verifie` et ajouter `verifie: AAAA-MM-JJ`.
+   L'application ne joue que les tiroirs `verifie`.
+4. Compte rendu dans la demande de fusion : tiroirs vérifiés, membres écartés et raisons.
+
