@@ -21,8 +21,7 @@ culture_g_score: 80
 culture_g_justification: "Premier film marquant de Tarantino, régulièrement interrogé pour son casting, sa structure, sa scène controversée et son influence indépendante."
 revue_claude: 2026-12-08
 ---
-![Image de Reservoir Dogs]()
-
+![[Pasted image 20261222141248.png]]
 ###### Questions
 
 Quel premier long métrage de [[Quentin Tarantino]] (1992) montre un policier torturé sur la chanson « Stuck in the Middle with You » ?

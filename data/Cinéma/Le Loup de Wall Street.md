@@ -26,7 +26,7 @@ culture_g_score: 76
 culture_g_justification: "Film très populaire permettant des questions sur Scorsese, DiCaprio, Wall Street, la finance et les excès des années 1990."
 revue_claude: 2026-12-03
 ---
-![Image de Le Loup de Wall Street](https://upload.wikimedia.org/wikipedia/commons/8/81/Le_Loup_de_Wall_Street_logo.svg)
+![[Pasted image 20261222141503.png]]
 
 ###### Questions
 
