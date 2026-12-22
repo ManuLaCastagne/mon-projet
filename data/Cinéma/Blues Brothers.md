@@ -39,7 +39,7 @@ Quel groupe a enregistré son premier album en 1978 lors de la première partie 
 
 ###### Description
 
-Le film culte [[Blues Brothers (groupe)|Blues Brothers]], sorti en 1980, met en scène [[John Belushi]] dans le rôle de [["Joliet" Jake Blues]] et [[Dan Aykroyd]] dans celui d'[[Elwood Blues]], deux frères déterminés à sauver l'orphelinat de leur enfance grâce à un concert de blues. Ce long-métrage, réalisé par [[John Landis]], est célèbre pour sa bande originale énergique qui comprend notamment le titre "[[Everybody Needs Somebody to Love]]". Le film présente des apparitions de légendes de la musique, telles que [[Aretha Franklin]], [[James Brown]] et [[Ray Charles]], renforçant ainsi son statut de chef-d'œuvre musical. Les [[Blues Brothers (groupe)|Blues Brothers]] ont d'abord pris vie en 1978 lors de l'émission [[Saturday Night Live]], avant de connaître un succès retentissant sur grand écran.
+Le film culte [[Blues Brothers]], sorti en 1980, met en scène [[John Belushi]] dans le rôle de [["Joliet" Jake Blues]] et [[Dan Aykroyd]] dans celui d'[[Elwood Blues]], deux frères déterminés à sauver l'orphelinat de leur enfance grâce à un concert de blues. Ce long-métrage, réalisé par [[John Landis]], est célèbre pour sa bande originale énergique qui comprend notamment le titre "[[Everybody Needs Somebody to Love]]". Le film présente des apparitions de légendes de la musique, telles que [[Aretha Franklin]], [[James Brown]] et [[Ray Charles]], renforçant ainsi son statut de chef-d'œuvre musical. Les [[Blues Brothers]] ont d'abord pris vie en 1978 lors de l'émission [[Saturday Night Live]], avant de connaître un succès retentissant sur grand écran.
 
 ###### Archives questions
 
