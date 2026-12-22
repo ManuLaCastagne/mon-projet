@@ -32,8 +32,6 @@ revue_claude: 2026-11-24
 
 Quel est le titre du film réalisé en 2000 par [[Lasse Hallström]], mettant en vedette [[Juliette Binoche]] et [[Johnny Depp]], qui explore les effets d'une nouvelle chocolaterie sur le village de [[Lansquenet-sous-Tannes]] ?
 
-Sous quel nom de scène le clown d'origine cubaine Rafael Padilla, incarné par [[Omar Sy]] en 2016 dans un film de [[Roschdy Zem]], est-il devenu célèbre ?
-
 Quel est le titre du premier long métrage de [[Claire Denis]], sorti en 1988 et situé au Cameroun ?
 
 ###### Description
@@ -45,3 +43,5 @@ Le film français [[Chocolat (film)|Chocolat]], sorti en 2000, est une comédie 
 Comment se nomme le premier clown noir français, dont l'histoire a été adaptée dans le film intitulé [[Chocolat]], réalisé en 2016 par [[Roschdy Zem]] et mettant en scène [[Omar Sy]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel est le titre du film d'animation d'avant-garde de 1988 réalisé par [[Jan Švankmajer]], qui est une adaptation libre des travaux d'un peintre surréaliste et utilise le chocolat comme une métaphore pour sa narration ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sous quel nom de scène le clown d'origine cubaine Rafael Padilla, incarné par [[Omar Sy]] en 2016 dans un film de [[Roschdy Zem]], est-il devenu célèbre ? <!-- cm071 archivée 2026-12-22 : question sur le clown Chocolat, sans fiche -->

@@ -38,6 +38,8 @@ Quel film remporte le [[Prix du jury du Festival de Cannes|Prix du jury]] au [[F
 
 Dans quel film de 1994 voit-on le [[massacre de la Saint-Barthélemy]], avec [[Daniel Auteuil]] et [[Vincent Perez]] ?
 
+Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ?
+
 ###### Description
 
 [[La Reine Margot]] est un film historique français réalisé par [[Patrice Chéreau]], sorti en 1994. 

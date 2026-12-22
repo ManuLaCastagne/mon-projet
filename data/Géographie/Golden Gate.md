@@ -30,8 +30,6 @@ revue_claude: 2026-11-25
 ![Image de Golden Gate](https://upload.wikimedia.org/wikipedia/commons/d/de/SF_Golden_Gate_Bridge_splash_CA.jpg)
 
 ![[Carte_Golden Gate.png]]
-Question : Dans des conditions difficiles. Construction de béton et d'acier ouverte à la circulation le 28 mai 1937, j'ai une longueur totale de 2737 m. Pont suspendu, longtemps le plus long du monde...
-
 ###### Questions
 
 Quel pont suspendu de [[San Francisco]] a été ouvert à la circulation en [[1937]] ?

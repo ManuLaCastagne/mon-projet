@@ -29,13 +29,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel célèbre livre d'[[Alexandre Dumas]] de 1845 raconte les intrigues de la cour de France du XVIe siècle et met en scène [[Marguerite de Valois]] ?
-
 Quel est le surnom de [[Marguerite de Valois]], la fille de [[Henri II]] de France et de [[Catherine de Médicis]], mariée à [[Henri de Navarre]] le 18 août [[1572]], peu avant le [[Massacre de la Saint-Barthélemy]] ?
-
-Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ?
-
-Quel roman d’[[Alexandre Dumas]] se déroule pendant les [[guerres de Religion]] et prend notamment pour toile de fond le [[massacre de la Saint-Barthélemy]] de 1572 ?
 
 ###### Description
 
@@ -49,6 +43,6 @@ Décédée en [[1615]], [[Marguerite de Valois]] a su traverser des périodes tu
 
 ###### Archives questions
 
-Quel roman historique d’[[Alexandre Dumas]], publié en 1845, a pour héroïne [[Marguerite de Valois]], sœur du roi [[Charles IX]] et épouse du futur [[Henri IV]] ? <!-- fusion 2026-12-22 : reprise de « Reine Margot », écartée à la main -->
+Quel célèbre livre d'[[Alexandre Dumas]] de 1845 raconte les intrigues de la cour de France du XVIe siècle et met en scène [[Marguerite de Valois]] ? <!-- cm071 archivée 2026-12-22 : question sur le roman, déjà dans « La Reine Margot (roman) » -->
 
-Quel roman d’[[Alexandre Dumas]] a été adapté au cinéma en 1994 par [[Patrice Chéreau]], avec [[Isabelle Adjani]] dans le rôle-titre, [[Daniel Auteuil]] en [[Henri de Navarre]] et [[Jean-Hugues Anglade]] en [[Charles IX]] ? <!-- fusion 2026-12-22 : reprise de « Reine Margot », écartée à la main -->
+Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ? <!-- cm071 déplacée vers « La Reine Margot » 2026-12-22 : question sur le film -->

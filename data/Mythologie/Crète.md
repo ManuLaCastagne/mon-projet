@@ -5,8 +5,6 @@ tags:
   - Mythologie
   - Grèce
   - Années_0000
-aliases:
-  - Crête
 indice_1 : 
   - Minotaure
 indice_2 : 

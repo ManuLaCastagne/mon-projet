@@ -34,6 +34,8 @@ De quel médecin grec le disciple et gendre Polybe de Cos aurait-il rédigé le 
 
 Quel médecin grec est l'initiateur d'une méthode d'observation clinique et le fondateur de règles éthiques pour les médecins ?
 
+Quel médecin grec de l'île de [[Cos]], né vers 460 av. J.-C., est surnommé le père de la médecine ?
+
 ###### Description
 
 [[Hippocrate]], souvent considéré comme le père de la médecine, est né vers [[460 av. J.-C.]] sur l'île de [[Cos]], en Grèce. 

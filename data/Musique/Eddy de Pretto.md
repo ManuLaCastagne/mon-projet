@@ -33,7 +33,7 @@ Quel chanteur a reçu le [[Prix Charles-Cros]] en 2018 pour son album [[The Cure
 
 Quel artiste a été nominé pour le prix de l'album révélation de l'année aux [[Victoires de la musique]] 2019 avec son premier album [[The Cure]] ?  
 
-Quel chanteur a fait une apparition dans la série [[Hippocrate (film)|Hippocrate]] diffusée sur [[Canal+]] en 2021 ?
+Quel chanteur a fait une apparition dans la série [[Hippocrate (série)|Hippocrate]] diffusée sur [[Canal+]] en 2021 ?
 
 ###### Description
 

@@ -33,8 +33,6 @@ Quel est le nom de l'organisation qui a adopté en [[1948]] la [[Déclaration un
 
 Quel est le nom de l'entité qui a supervisé la création des [[Objectifs de développement durable]] en [[2015]], un ensemble de 17 objectifs visant à lutter contre le changement climatique et à réduire les inégalités d'ici [[2030]] ?
 
-Quelle organisation succède à la [[Société des Nations]] le 24 octobre 1945 ?
-
 ###### Description
 
 L'[[Organisation des Nations Unies]] ([[Histoire/ONU]]) a été fondée le 24 octobre 1945 après la [[Seconde Guerre mondiale]], avec pour objectif principal de maintenir la paix et la sécurité internationales. 
@@ -44,3 +42,7 @@ Son siège est situé à [[New York]], bien que la première assemblée généra
 Un fait étonnant est que le [[Liechtenstein]] est le dernier pays européen à avoir rejoint l'ONU en 1990, bien après des nations nouvellement indépendantes. 
 
 Actuellement, l'ONU compte 193 États membres, mais il est intéressant de noter que le [[Vatican]] a un statut d'observateur permanent, sans en être un membre à part entière.
+
+###### Archives questions
+
+Quelle organisation succède à la [[Société des Nations]] le 24 octobre 1945 ? <!-- fusion 2026-12-22 : reprise de « ONU », écartée à la main -->

@@ -32,7 +32,7 @@ revue_claude: 2026-12-20
 
 Quel est le titre de la pièce écrite par [[Jean Giraudoux]] en 1935, qui explore les thèmes de la fatalité et de la diplomatie à travers la [[mythologie grecque]] ?
 
-Quelle œuvre dramatique met en scène les personnages mythiques comme [[Culture générale/Hélène]], [[Pâris]] et [[Hector]] dans un récit qui précède le célèbre conflit de l'antiquité, écrite par [[Jean Giraudoux]] ?
+Quelle œuvre dramatique met en scène les personnages mythiques comme [[Hélène]], [[Pâris]] et [[Hector]] dans un récit qui précède le célèbre conflit de l'antiquité, écrite par [[Jean Giraudoux]] ?
 
 Quel drame moderne, créé en 1935 au théâtre de l'[[Athénée]] sous la direction de [[Louis Jouvet]], aborde l'anticipation de la [[guerre de Troie]] par la diplomatie ?
 
@@ -40,7 +40,7 @@ Quel drame moderne, créé en 1935 au théâtre de l'[[Athénée]] sous la direc
 
 La pièce de théâtre [[La Guerre de Troie n'aura pas lieu]] a été écrite par [[Jean Giraudoux]] en 1935, durant une période de pré-Deuxième Guerre mondiale marquée par des tensions internationales grandissantes. 
 
-Elle met en scène des personnages légendaires comme [[Culture générale/Hélène]] et [[Hector]], tout en transposant les enjeux de la célèbre épopée homérique à un contexte moderne, en suggérant que la guerre, souvent inévitable dans les récits anciens, pourrait être prévenue grâce à la diplomatie. 
+Elle met en scène des personnages légendaires comme [[Hélène]] et [[Hector]], tout en transposant les enjeux de la célèbre épopée homérique à un contexte moderne, en suggérant que la guerre, souvent inévitable dans les récits anciens, pourrait être prévenue grâce à la diplomatie. 
 
 Un fait étonnant est que cette œuvre a été adaptée en plusieurs versions à travers le monde et a même influencé des mouvements pacifistes durant les années précédant la [[Seconde Guerre mondiale]], un signe de son impact culturel durable. 
 

@@ -26,8 +26,6 @@ Quel arthropode, connu pour sa capacité à survivre à de fortes radiations, a 
 
 Quel membre du groupe des [[arachnides]], distinct par sa queue segmentée finissant par un aiguillon, est souvent associé à des mythes dans diverses cultures comme le signe du [[zodiaque]] ?
 
-Quel arthropode des régions chaudes possède un aiguillon venimeux au bout de son abdomen? <!-- score: 3 -->
-
 ###### Description
 
 Les [[scorpions]] appartiennent à l'ordre des [[Scorpiones]] et sont présents sur Terre depuis environ 435 millions d'années, survivant ainsi les [[dinosaures]]. 
@@ -37,3 +35,7 @@ On les trouve principalement dans les régions chaudes et arides, et leur capaci
 Un fait étonnant à propos des [[scorpions]] est leur fluorescence sous la lumière ultraviolette : ils brillent d'une teinte bleue-verte, un phénomène découvert par hasard en 1947. 
 
 Il existe environ 2 500 espèces de [[scorpions]], mais seulement une vingtaine produisent un venin potentiellement mortel pour l'humain, le plus dangereux étant le [[Leiurus quinquestriatus]], communément appelé le [[scorpion à queue dorée]].
+
+###### Archives questions
+
+Quel arthropode des régions chaudes possède un aiguillon venimeux au bout de son abdomen? <!-- fusion 2026-12-22 : reprise de « Scorpion », écartée à la main -->

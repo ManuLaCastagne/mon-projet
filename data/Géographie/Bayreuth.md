@@ -38,6 +38,8 @@ Dans quelle ville de [[Franconie]] l'opéra des margraves, joyau baroque, est-il
 
 Dans quelle ville [[Franz Liszt]] est-il mort en [[1886]], pendant le festival de son gendre [[Richard Wagner]] ?
 
+Dans quelle ville [[Richard Wagner]] est-il inhumé, dans le jardin de sa villa Wahnfried ?
+
 En 1882, dans quelle ville a eu lieu la première représentation de l'opéra [[Parsifal]] de [[Richard Wagner]] ?
 
 ###### Description
@@ -63,8 +65,6 @@ Dans quelle ville allemande se tient chaque année depuis 1876 le célèbre [[Fe
 Quelle ville abrite le Théâtre des [[Festivals de Bayreuth]], conçu spécialement pour accueillir les œuvres de [[Richard Wagner]] depuis son ouverture en 1876 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle ville de [[Bavière]] se tient chaque été depuis 1876 un festival consacré à [[Richard Wagner]] ? <!-- fusion 2026-12-22 : reprise de « Bayreuth », doublon -->
-
-Dans quelle ville [[Richard Wagner]] est-il inhumé, dans le jardin de sa villa Wahnfried ? <!-- fusion 2026-12-22 : reprise de « Bayreuth », doublon -->
 
 ###### Archives description
 

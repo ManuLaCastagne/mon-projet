@@ -25,7 +25,6 @@ culture_g_justification: "Corsaire emblématique de Dunkerque et de Louis XIV, p
 ---
 
 ![Image de Jean Bart](https://upload.wikimedia.org/wikipedia/commons/9/94/Jean_Bart_mg_9487.jpg)
-Question : Quel corsaire dunkerquois...
 
 ###### Questions
 

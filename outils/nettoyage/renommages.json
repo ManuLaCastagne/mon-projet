@@ -973,12 +973,6 @@
    "date": "2026-12-22"
   },
   {
-   "de": "Littérature/Reine Margot",
-   "vers": "Histoire/Reine Margot",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
    "de": "Art/René Goscinny",
    "vers": "Littérature/René Goscinny",
    "motif": "fusion",
@@ -1095,6 +1089,12 @@
   {
    "de": "Vocabulaire/Œsophage",
    "vers": "Anatomie/Œsophage",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Mythologie/Oreste",
+   "vers": "Littérature/Oreste",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -1351,12 +1351,6 @@
    "date": "2026-12-22"
   },
   {
-   "de": "Littérature/Oreste",
-   "vers": "Littérature/Oreste (tragédie)",
-   "motif": "homonyme",
-   "date": "2026-12-22"
-  },
-  {
    "de": "Culture générale/Othello",
    "vers": "Culture générale/Othello (jeu)",
    "motif": "homonyme",
@@ -1449,6 +1443,12 @@
   {
    "de": "Vocabulaire/Œillet",
    "vers": "Vocabulaire/Œillet (papeterie)",
+   "motif": "homonyme",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Reine Margot",
+   "vers": "Littérature/La Reine Margot (roman)",
    "motif": "homonyme",
    "date": "2026-12-22"
   }

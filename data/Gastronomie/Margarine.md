@@ -10,4 +10,7 @@ culture_g_justification: "Produit alimentaire très connu, avec des liens utiles
 
 En 1869, quel produit alimentaire a été inventé suite à un concours lancé par [[Napoléon III]] ?
 
-Quelle matière grasse alimentaire est créée en France par le pharmacien [[Hippolyte Mège-Mouriès]] pour remplacer le beurre?
+
+###### Archives questions
+
+Quelle matière grasse alimentaire est créée en France par le pharmacien [[Hippolyte Mège-Mouriès]] pour remplacer le beurre? <!-- fusion 2026-12-22 : reprise de « Margarine », écartée à la main -->
