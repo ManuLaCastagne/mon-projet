@@ -35,7 +35,7 @@ Quel film vaut à Cristian Mungiu sa deuxième Palme d'or, après « 4 mois, 3 s
 
 ###### Description
 
-Fjord est un film dramatique écrit et réalisé par le Roumain Cristian Mungiu, coproduit par la Roumanie, la France, la Norvège, la Suède et le Danemark. Il dure 146 minutes et sort en France le 19 août 2026.
+Fjord est un film dramatique écrit et réalisé par le Roumain Cristian Mungiu, coproduit par la Roumanie, la France, la Norvège, la Suède, le Danemark et la Finlande. Il dure 146 minutes et sort en France le 19 août 2026.
 
 Les Gheorghiu, un couple roumano-norvégien très pieux joué par [[Sebastian Stan]] et [[Renate Reinsve]], s'installent dans un village au bout d'un fjord. Leurs méthodes éducatives éveillent les soupçons des services norvégiens de protection de l'enfance.
 

@@ -32,12 +32,12 @@ Quel écrivain reçoit le prix Renaudot en 2026 pour son roman « Le Palais » (
 
 Quel écrivain, ancien hockeyeur professionnel, part sur les traces de [[Romain Gary]] dans « Un certain M. Piekielny » (2017) ?
 
-Quel écrivain traverse l'[[Iran]] fin 2022, sur les pas de [[Nicolas Bouvier]], et en tire « L'Usure d'un monde » ?
+Quel écrivain traverse l'Iran fin 2022, sur les pas de [[Nicolas Bouvier]], et en tire « L'Usure d'un monde » ?
 
 ###### Description
 
-François-Henri Désérable, né le 6 février 1987 à [[Amiens]], est un écrivain français. Avant d'écrire, il a été joueur professionnel de hockey sur glace.
+François-Henri Désérable, né le 6 février 1987 à [[Amiens]], est un écrivain français. Avant de se consacrer à l'écriture, il a été joueur professionnel de hockey sur glace pendant une dizaine d'années.
 
-Ses livres paraissent chez Gallimard : « Évariste », « Un certain M. Piekielny » (2017), sur la trace d'un personnage de [[Romain Gary]], « Mon maître et mon vainqueur », Grand prix du roman de l'Académie française 2021, et « L'Usure d'un monde » (2023), récit d'un voyage en [[Iran]] pendant la répression des manifestations de fin 2022.
+Ses livres paraissent chez Gallimard : « Évariste », « Un certain M. Piekielny » (2017), sur la trace d'un personnage de [[Romain Gary]], « Mon maître et mon vainqueur », Grand prix du roman de l'Académie française 2021, et « L'Usure d'un monde » (2023), récit d'un voyage en Iran pendant la répression des manifestations de fin 2022.
 
 Le 3 novembre 2026, il reçoit le prix Renaudot pour « Le Palais ».

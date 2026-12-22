@@ -30,7 +30,7 @@ revue_claude: 2026-12-22
 
 Quelle chanteuse remporte l'[[Eurovision]] en 2026 avec la chanson « Bangaranga » ?
 
-Quelle artiste offre à la [[Bulgarie]] sa première victoire à l'Eurovision, en 2026 à [[Vienne]] ?
+Quelle artiste offre à la Bulgarie sa première victoire à l'Eurovision, en 2026 à [[Vienne]] ?
 
 Quelle chanteuse bulgare devance Israël et la Roumanie à la finale de l'Eurovision du 16 mai 2026, avec 516 points ?
 
@@ -38,6 +38,6 @@ Quelle chanteuse bulgare devance Israël et la Roumanie à la finale de l'Eurovi
 
 Dara, de son vrai nom Darina Yotova, est une chanteuse bulgare originaire de [[Varna]].
 
-Le 16 mai 2026, à la Wiener Stadthalle de [[Vienne]], elle remporte la 70e édition du Concours [[Eurovision]] de la chanson avec « Bangaranga » et 516 points, devant Israël et la Roumanie. C'est la première victoire de la [[Bulgarie]] dans le concours, qui se tiendra donc dans ce pays en 2027.
+Le 16 mai 2026, à la Wiener Stadthalle de [[Vienne]], elle remporte la 70e édition du Concours [[Eurovision]] de la chanson avec « Bangaranga » et 516 points, devant Israël et la Roumanie. C'est la première victoire de la Bulgarie dans le concours, qui se tiendra donc dans ce pays en 2027.
 
 La France, représentée par Monroe avec « Regarde ! », termine onzième.
