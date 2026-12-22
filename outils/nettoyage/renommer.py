@@ -7,6 +7,7 @@ Ce que fait le script :
 - `git mv` (jamais suppression puis recréation) ; refuse si le nouveau fichier existe déjà ;
 - ajoute l'ancien nom dans une clé `aliases` du frontmatter (refuse si la clé existe déjà : à traiter à la main) ;
 - met à jour le texte alternatif de l'image (« Image de … ») ;
+- inscrit le renommage dans outils/nettoyage/renommages.json (l'application y reporte l'historique, CM-070) ;
 - remplace les liens [[Ancien nom]] et [[Ancien nom|…]] dans tout le coffre, SAUF dans les sections
   « ###### Archives … », qui restent l'historique exact.
 
@@ -57,4 +58,9 @@ for f in glob.glob("data/**/*.md", recursive=True):
                 ligne = l2
         sortie.append(ligne)
     open(f, "w", encoding="utf-8").write("\n".join(sortie))
+# CM-071 : l'historique de culture-max suit la fiche renommée (CM-070).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fusionner import noter_renommage  # noqa: E402
+import datetime  # noqa: E402
+noter_renommage(".", ancien_chemin[5:-3], nouveau_chemin[5:-3], "renommage", datetime.date.today().isoformat())
 print(f"{ancien} -> {nouveau} : {n} ligne(s) de lien mise(s) à jour")
