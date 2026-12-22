@@ -25,7 +25,7 @@ questions:
 culture_g_score: 60
 culture_g_justification: "Film reconnu de Bertrand Tavernier, intéressant pour le cinéma français, les faits divers historiques et la représentation de la justice."
 ---
-![Image de Le Juge et l'Assassin](https://upload.wikimedia.org/wikipedia/commons/8/84/Banc_place_du_Foiral_-_Privas_-_Ard%C3%A8che_F%C3%A9vrier_2024.jpg)
+![[Pasted image 20261222134500.png]]
 
 ###### Questions
 
@@ -37,4 +37,6 @@ Quel film met en scène [[Philippe Noiret]] dans le rôle d'un juge confronté �
 
 ###### Description
 
-[[Le Juge et l'Assassin]] est un film français sorti en 1976, réalisé par [[Bertrand Tavernier]]. Ce drame historique met en scène [[Philippe Noiret]] dans le rôle du juge [[Rousseau]] et [[Michel Galabru]] dans celui de l'assassin [[Joseph Bouvier]], un personnage inspiré de faits réels. L'intrigue se déroule à la fin du XIXe siècle et explore les tensions entre justice et folie à travers le contexte de la [[Troisième République]] en France. Ce film a remporté deux Césars en 1977, dont celui du meilleur acteur pour [[Michel Galabru]].
+[[Le Juge et l'Assassin]] est un film français sorti en 1976, réalisé par [[Bertrand Tavernier]]. Ce drame historique met en scène [[Philippe Noiret]] dans le rôle du juge [[Rousseau]] et [[Michel Galabru]] dans celui de l'assassin [[Joseph Bouvier]], un personnage inspiré de faits réels. 
+
+L'intrigue se déroule à la fin du XIXe siècle et explore les tensions entre justice et folie à travers le contexte de la [[Troisième République]] en France. Ce film a remporté deux Césars en 1977, dont celui du meilleur acteur pour [[Michel Galabru]].
