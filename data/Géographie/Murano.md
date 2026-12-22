@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Murano 1
 description: île dans la lagune de Venise |  célèbre pour le verre artisanal |  près de Venise |  Italie |  canaux et ponts |  ateliers de soufflage de verre |
 latitude: 45.4554971
 longitude: 12.3510992
@@ -38,6 +36,8 @@ revue_claude: 2026-12-08
 Sur quelle île le Sénat de Venise oblige-t-il les verriers, en 1291, à installer leurs fours, par crainte des incendies ?
 
 Sur quelle île située au nord-est de [[Venise]], renommée pour ses souffleurs de verre, a été inventée la technique du verre en filigrane au [[XVIe siècle]] ?
+
+Sur quelle île située au nord de [[Venise]] fabrique-on des objets en verre de qualité ?
 
 ###### Description
 

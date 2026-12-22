@@ -4,8 +4,6 @@ tags:
   - Huis_clos
   - Jean-Paul_Sartre
   - France
-aliases:
-  - Huis clos
 date:
   - 1944/05/27
 debut: 1944

@@ -24,8 +24,6 @@ questions:
  - En géométrie, combien de côtés possède un chiliogone ?
 culture_g_score: 40
 culture_g_justification: "Le chiliogone est une curiosité géométrique et philosophique, mais il donne lieu à très peu de questions généralistes."
-
-date: 1000
 ---
 ![Image de Chiliogone](https://upload.wikimedia.org/wikipedia/commons/b/b1/Polygon_1000.svg)
 
@@ -36,6 +34,8 @@ Le philosophe [[René Descartes]] a utilisé quel objet géométrique pour illus
 Quel polygone possède 1 000 côtés, souvent cité dans des discussions philosophiques et mathématiques pour questionner notre capacité d'imagination dans les ouvrages de [[Bertrand Russell]] au début du XXe siècle ?  
 
 Dans le domaine de la topologie, quel polytope simple à définir par le nombre de ses côtés a été discuté par le mathématicien [[Rolf Schock]] en [[1964]] pour illustrer des concepts clés de visualisation mentale ?
+
+Quel terme, utilisé à plusieurs reprises par [[Descartes]] dans ses "[[Méditations métaphysiques]]", désigne un polygone à 1000 angles  et à 1000 côtés?
 
 ###### Description
 

@@ -134,8 +134,14 @@
   },
   {
    "de": "Art/Ca' d'Oro",
-   "vers": "Architecture/Ca d'Oro",
+   "vers": "Architecture/Ca' d'Oro",
    "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Architecture/Ca d'Oro",
+   "vers": "Architecture/Ca' d'Oro",
+   "motif": "renommage",
    "date": "2026-12-22"
   },
   {
@@ -159,12 +165,6 @@
   {
    "de": "Sport/Basketball",
    "vers": "Sport/Basket-ball",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
-   "de": "Sport/Grand Prix",
-   "vers": "Sport/Grand Prix (formule 1)",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -236,8 +236,14 @@
   },
   {
    "de": "Botanique/Sapotacées",
-   "vers": "Vocabulaire/Sapotacée",
+   "vers": "Vocabulaire/Sapotacées",
    "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Sapotacée",
+   "vers": "Vocabulaire/Sapotacées",
+   "motif": "renommage",
    "date": "2026-12-22"
   },
   {
@@ -375,12 +381,6 @@
   {
    "de": "Littérature/Le Figaro",
    "vers": "Littérature/Le Figaro (journal)",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
-   "de": "Culture générale/Huis clos",
-   "vers": "Littérature/Huis clos (Sartre)",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -550,6 +550,12 @@
    "de": "Sciences/protéine",
    "vers": "Anatomie/Protéines",
    "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Huis clos",
+   "vers": "Culture générale/Huis clos (droit)",
+   "motif": "renommage",
    "date": "2026-12-22"
   }
  ],

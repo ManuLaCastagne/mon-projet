@@ -12,24 +12,7 @@ questions:
  - Phrase prononcée par J.Gabin dans "Le Quai des brumes" et à laquelle M.Morgan répond en disant  "Embrassez-moi", je suis…
 culture_g_score: 49
 culture_g_justification: "Réplique emblématique du Quai des brumes, assez connue en culture cinématographique française mais correspondant essentiellement à une seule question."
-
-date:
-  - 1938/05/31
-debut: 1938
-indice_1 : 
-  - Jean Gabin
-indice_2 : 
-  - Répliques célèbres
-indice_3 : 
-  - Arletty
-indice_4 : 
-  - Quai des Brumes
-indice_5 : 
-  - Cinéma français
-indice_6 : 
-  - Années 1930
 ---
-![Image de T'as d'beaux yeux, tu sais...](https://upload.wikimedia.org/wikipedia/commons/5/56/D%C3%A9saugiers_-_Chansons_choisies%2C_1861.djvu)
 Question : Phrase prononcée par [[J.Gabin]] dans "[[Le Quai des brumes]]" et à laquelle [[M.Morgan]] répond en disant: "[[Embrassez-moi]]", je suis…
 
 

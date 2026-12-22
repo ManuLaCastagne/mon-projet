@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Invalides 1
 latitude: 48.8601723
 longitude: 2.314497
 location: 48.8601723,2.314497
@@ -41,6 +39,8 @@ Quel édifice de [[Paris]] a été commencé sous le règne de [[Louis XIV]] pou
 Quel monument est surmonté par le célèbre Dôme doré, achevé en 1708, qui brille au cœur de [[Paris]] ?
 
 Quel lieu historique héberge le tombeau de [[Napoléon Bonaparte]], transféré en 1840 sous le règne de [[Louis-Philippe]] ?
+
+En France, à l'issue de la cérémonie d'investiture du chef de l'[[Etat]] nouvellement élu, depuis quelle esplanade tire-t-on 21 coups de canon?
 
 ###### Description
 

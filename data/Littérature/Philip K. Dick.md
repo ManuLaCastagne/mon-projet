@@ -32,7 +32,6 @@ culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."
 revue_claude: 2026-12-20
 ---
-![Image de Philip K. Dick](https://upload.wikimedia.org/wikipedia/commons/c/c7/Richard_Phillips_in_2024.jpg)
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/a/ac/1961_Philipp_SCHWARTZ_%26_dr_WOLFE.png -->
 
 ###### Questions
@@ -68,6 +67,8 @@ Quel écrivain américain a reçu à titre posthume le prix [[Hugo]] en 1963 pou
 Quel auteur de science-fiction a inspiré le film [[Blade Runner]] sorti en 1982, basé sur son roman "[[Les androïdes rêvent-ils de moutons électriques ?]]" ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », doublon -->
 
 Quel écrivain américain, né à Chicago, a reçu le prix [[Hugo]] du meilleur roman à 33 ans pour ''[[Le Maître du Haut Château]]'' ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », écartée à la main -->
+
+En 1969, quel écrivain américain est l'auteur du roman "[[Ubik]]"? <!-- fusion 2026-12-22 : reprise de « Philipp K. Dick », écartée à la main -->
 
 ###### Archives description
 

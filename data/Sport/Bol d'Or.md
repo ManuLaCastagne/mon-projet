@@ -28,7 +28,7 @@ culture_g_justification: "Course française historique connue des amateurs de sp
 
 Quel trophée prestigieux est décerné chaque année depuis 1922 pour la course de moto d'endurance organisée en France sur le circuit [[Paul Ricard]] ? <!-- score: 3 -->
 
-Quel nom porte le championnat de voile prestigieux, remporté par le navigateur suisse [[Ernest Ruetschi]] en 2016, mettant en vedette les embarcations de type [[Grand Prix (formule 1)|Grand Prix]] sur le [[Lac Léman]] ?
+Quel nom porte le championnat de voile prestigieux, remporté par le navigateur suisse [[Ernest Ruetschi]] en 2016, mettant en vedette les embarcations de type [[Grand Prix]] sur le [[Lac Léman]] ?
 
 Quelle course à l'origine réservée aux voitures électriques, remportée pour la première fois en 1901 par [[Camille Jenatzy]], s'est transformée en un prestigieux événement de motonautisme en 1932 ?
 

@@ -26,9 +26,6 @@ indice_6 :
 culture_g_score: 77
 culture_g_justification: "Gratte-ciel emblématique de Dubaï, très fréquent dans les questions sur les records, l’architecture et les Émirats arabes unis."
 revue_claude: 2026-12-02
-
-questions:
- - Quel gratte-ciel de 828 m de haut, construit à Dubai et inauguré début 2010, comporte 160 étages habitables ?
 ---
 ![Image de Burj Khalifa](https://upload.wikimedia.org/wikipedia/commons/e/e0/Burj_dubai_3.11.08.jpg)
 
@@ -37,8 +34,6 @@ questions:
 Quel gratte-ciel de Dubaï, conçu par l'architecte américain [[Adrian Smith]], culmine à 828 mètres ?
 
 Quel bâtiment détient le record mondial pour le plus grand nombre d'étages, avec un total de 163 niveaux, depuis son achèvement en 2010 ?
-
-Quelle tour est devenue en mai 2008 la plus haute structure humaine jamais construite ?
 
 ###### Description
 
@@ -61,6 +56,8 @@ Dans quelle ville des [[Émirats arabes unis]] se trouve le [[Burj al-Khalifa]],
 Quel célèbre édifice a été conçu par l'architecte [[Adrian Smith]] et est situé à [[Dubaï]], mesurant 829,8 mètres lorsqu'on inclut son antenne ? <!-- cm003 archivée 2026-11-23 -->
 
 Quel bâtiment, inauguré en 2010, détient le record du plus haut gratte-ciel du monde avec une hauteur de 828 mètres ? <!-- fusion 2026-12-22 : reprise de « Burj al-Khalifa », écartée à la main -->
+
+Quelle tour est devenue en mai 2008 la plus haute structure humaine jamais construite ? <!-- fusion 2026-12-22 : reprise de « Burj al-Khalifa », écartée à la main -->
 
 ###### Archives description
 

@@ -29,7 +29,7 @@ culture_g_justification: "Pionnière des courses hippiques féminines en France,
 
 Quel jockey de [[courses hippiques]] est devenu connu en [[France]] pour être la [[première femme]] à remporter une course à l'[[hippodrome de Longchamp]] en [[1984]] ?
 
-Quelle ancienne cavalière a fait la une des médias en [[1985]] après être devenue la [[première femme]] à gagner le [[Grand Prix (formule 1)|Grand Prix]] de [[Compiègne]] ?
+Quelle ancienne cavalière a fait la une des médias en [[1985]] après être devenue la [[première femme]] à gagner le [[Grand Prix]] de [[Compiègne]] ?
 
 Quel personnage médiatique a participé à l'[[émission de télé-réalité]] française "[[La Ferme Célébrités]]" en [[2004]] en tant que candidate ?
 

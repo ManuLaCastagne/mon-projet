@@ -3,26 +3,7 @@ aliases:
   - Candide (roman)
 culture_g_score: 97
 culture_g_justification: "Candide est un incontournable de Voltaire, mobilisable en littérature, philosophie, satire, histoire des idées et culture française."
-
-date:
-  - 1759/01/01
-debut: 1759
-indice_1:
-  - Voltaire
-indice_2:
-  - Pangloss
-indice_3:
-  - Eldorado
-indice_4:
-  - Cunégonde
-indice_5:
-  - Leibniz
-indice_6:
-  - satire
-questions:
-  - Formule par laquelle l'auteur nous invite à nous occuper des choses que l'on peut changer, à défaut de vivre dans "le meilleur des mondes possibles", je marque la fin de l'ouvrage après la phrase "Il faut cultiver notre jardin" par le héros de ce contre de Voltaire.
 ---
-![Image de Candide](https://upload.wikimedia.org/wikipedia/commons/1/16/Voltaire_-_Candide_-_Baquoy_-_Moreau.jpg)
 
 ###### Questions
 

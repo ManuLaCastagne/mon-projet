@@ -23,11 +23,6 @@ indice_6 :
 culture_g_score: 88
 culture_g_justification: "Écrivain mondialement influent, ouvrant de nombreuses questions sur la littérature argentine, les labyrinthes, le fantastique et ses œuvres majeures."
 revue_claude: 2026-11-26
-
-date:
-  - 1899/08/24
-questions:
- - Quel écrivain argentin disparu en 1986 a écrit "L'Aleph" ?
 ---
 ![Image de Jorge Luis Borges](https://upload.wikimedia.org/wikipedia/commons/c/cf/Jorge_Luis_Borges_1951%2C_by_Grete_Stern.jpg)
 
