@@ -4,4 +4,4 @@ culture_g_justification: "Figure majeure du naturalisme et de l’affaire Dreyfu
 ---
 ###### Questions
 
-Quel écrivain recevait ses amis dans la maison de [[Médan]] ?
+Quel écrivain recevait ses amis dans la maison de [[Médan]] qui a donné son nom à un de ses recueils [[Les Soirées de Médan]] ?
