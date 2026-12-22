@@ -4,8 +4,6 @@ tags:
   - Chicago_Illinois_États-Unis
   - Années_1970
   - XXe
-aliases:
-  - Patty Smith
 debut: 
 fin: 
 indice_1 : 

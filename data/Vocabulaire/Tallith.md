@@ -2,8 +2,6 @@
 tags: 
   - DCDL
   - Religion
-aliases:
-  - Talith
 indice_1 : 
   - châle de prière
 indice_2 : 

@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Burj al-Khalifa
 latitude: 25.1970336
 longitude: 55.2741329
 location: 25.1970336,55.2741329

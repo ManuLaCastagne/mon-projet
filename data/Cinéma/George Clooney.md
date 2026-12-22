@@ -4,8 +4,6 @@ tags:
   - Lexington_Kentucky_USA
   - Années_1990
   - XXe
-aliases:
-  - Georges Clooney
 date:
   - 1961/05/06
 debut: 1961

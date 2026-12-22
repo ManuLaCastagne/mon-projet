@@ -4,8 +4,6 @@ tags:
   - Paris_France
   - Années_1990
   - XXe
-aliases:
-  - Matthieu Kassovitz
 debut: 1967
 fin: 
 indice_1 : 

@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Marquetterie
 ---
 ###### Questions 
 

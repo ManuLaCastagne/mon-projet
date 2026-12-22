@@ -4,8 +4,6 @@ tags:
   - Grèce_antique
   - Années_-700
   - VIIIe_avant_JC
-aliases:
-  - Lancer de disque
 debut: 
 fin: 
 indice_1 : 

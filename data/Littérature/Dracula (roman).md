@@ -4,8 +4,6 @@ tags:
   - Dracula
   - Bram_Stoker
   - Angleterre
-aliases:
-  - Dracula
 date:
   - 1897/05/26
 debut: 1897

@@ -355,12 +355,6 @@
    "date": "2026-12-22"
   },
   {
-   "de": "Culture générale/Dracula",
-   "vers": "Littérature/Dracula (roman)",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
    "de": "Littérature/Madame de Stael",
    "vers": "Littérature/Madame de Staël",
    "motif": "fusion",
@@ -556,6 +550,12 @@
    "de": "Culture générale/Huis clos",
    "vers": "Culture générale/Huis clos (droit)",
    "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Dracula",
+   "vers": "Littérature/Dracula (personnage)",
+   "motif": "fusion",
    "date": "2026-12-22"
   }
  ],

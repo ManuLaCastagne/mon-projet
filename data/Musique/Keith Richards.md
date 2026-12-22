@@ -4,8 +4,6 @@ tags:
   - Royaume-Uni
   - Années_1960
   - XXe
-aliases:
-  - Keith Richard
 date:
   - 1943/12/18
 debut: 1943

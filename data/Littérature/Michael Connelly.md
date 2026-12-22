@@ -4,8 +4,6 @@ tags:
   - États-Unis
   - Années_1990
   - XXe
-aliases:
-  - Michael Connely
 date:
   - 1956/07/21
 debut: 1956

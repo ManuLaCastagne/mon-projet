@@ -4,8 +4,6 @@ tags:
   - Appleton_-_Wisconsin
   - Années_1980
   - XXe
-aliases:
-  - William Dafoe
 date:
   - 1955/07/22
 debut: 1955

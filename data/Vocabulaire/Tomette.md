@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Tommette
 latitude: 48.8497796
 longitude: 2.2985535
 location: 48.8497796,2.2985535
