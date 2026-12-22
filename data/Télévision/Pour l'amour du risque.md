@@ -4,6 +4,8 @@ tags:
   - États-Unis
   - Années_1980
   - XXe
+aliases:
+  - Hart to Hart
 debut: 1979
 fin: 1996
 indice_1 : 
@@ -24,7 +26,7 @@ culture_g_score: 60
 culture_g_justification: "Série policière américaine connue des amateurs de télévision classique, mais moins incontournable que les grandes séries internationales."
 revue_claude: 2026-12-22
 ---
-![Image de Hart to Hart](https://upload.wikimedia.org/wikipedia/commons/8/8a/Hart-Parr_30-60_%281916%29.jpg)
+![Image de Pour l'amour du risque](https://upload.wikimedia.org/wikipedia/commons/8/8a/Hart-Parr_30-60_%281916%29.jpg)
 
 ###### Questions
 
@@ -36,7 +38,7 @@ Quelle série créée par [[Sidney Sheldon]] et produite par [[Aaron Spelling]] 
 
 ###### Description
 
-[[Hart to Hart]] est une série télévisée américaine diffusée entre [[1979]] et [[1984]], créée par [[Sidney Sheldon]]. La série met en scène le couple glamour [[Jonathan]] et [[Jennifer Hart]], respectivement interprétés par [[Robert Wagner]] et [[Stefanie Powers]], qui mènent des vies de détectives amateurs tout en étant d'éminents millionnaires. 
+[[Pour l'amour du risque|Hart to Hart]] est une série télévisée américaine diffusée entre [[1979]] et [[1984]], créée par [[Sidney Sheldon]]. La série met en scène le couple glamour [[Jonathan]] et [[Jennifer Hart]], respectivement interprétés par [[Robert Wagner]] et [[Stefanie Powers]], qui mènent des vies de détectives amateurs tout en étant d'éminents millionnaires. 
 
 Fait étonnant, l'épisode "One Hart Too Many", diffusé en 1983, fut l'un des premiers à utiliser une intrigue de clonage humain, un thème alors peu courant à la télévision. La série a été produite par [[Aaron Spelling]], un géant de la télévision qui a également produit d'autres séries mémorables comme "[[Dynasty]]".
 

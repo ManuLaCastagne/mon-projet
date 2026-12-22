@@ -4,6 +4,8 @@ tags:
   - Royaume-Uni
   - Années_1890
   - XIXe
+aliases:
+  - Importance of Being Earnest
 debut: 1895
 fin: 
 indice_1 : 
@@ -22,7 +24,7 @@ culture_g_score: 77
 culture_g_justification: "Comédie majeure d’Oscar Wilde, souvent mobilisée en littérature et au théâtre, avec plusieurs angles autour de son auteur, de son intrigue et de son contexte."
 revue_claude: 2026-12-20
 ---
-![Image de Importance of Being Earnest]()
+![Image de L'Importance d'être constant]()
 
 ###### Questions
 
@@ -34,7 +36,7 @@ Dans quelle comédie d'[[Oscar Wilde]] Algernon s'invente-t-il un ami invalide n
 
 ###### Description
 
-[[Importance of Being Earnest]], une comédie écrite par [[Oscar Wilde]], a été créée en 1895 au [[St James's Theatre]] de [[Londres]]. 
+[[L'Importance d'être constant|Importance of Being Earnest]], une comédie écrite par [[Oscar Wilde]], a été créée en 1895 au [[St James's Theatre]] de [[Londres]]. 
 
 Cet ouvrage est souvent perçu comme le summum de la comédie britannique du XIXe siècle et représente brillamment la trivialité des conventions sociales de l'époque victorienne. 
 

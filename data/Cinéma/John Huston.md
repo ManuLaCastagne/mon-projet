@@ -40,6 +40,6 @@ C'est **John Huston** qui a l'idée originale de demander à [[Charlie Chaplin
 
 Il a réalisé son premier film, [[Le Faucon maltais]], en 1941, qui est devenu un classique du film noir, mettant en vedette [[Humphrey Bogart]]. 
 
-En 1951, il a remporté l'Oscar du meilleur réalisateur pour [[African Queen]], un film d'aventure emblématique avec [[Katharine Hepburn]] et [[Humphrey Bogart]]. 
+En 1951, il a remporté l'Oscar du meilleur réalisateur pour [[L'Odyssée de l'African Queen|African Queen]], un film d'aventure emblématique avec [[Katharine Hepburn]] et [[Humphrey Bogart]]. 
 
 Tout au long de sa carrière, il a réalisé plus de 40 films, parmi lesquels [[La Nuit de l'Iguane]] en 1964, consolidant sa place de légende du cinéma.

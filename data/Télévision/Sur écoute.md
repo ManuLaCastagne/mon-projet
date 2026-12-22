@@ -4,6 +4,8 @@ tags:
   - Baltimore
   - Années_2000
   - XXIe
+aliases:
+  - The Wire
 debut: 2002
 fin: 2008
 indice_1 : 
@@ -25,7 +27,7 @@ culture_g_justification: "Série majeure de HBO, souvent citée parmi les meille
 revue_claude: 2026-12-10
 ---
 
-![Image de The Wire](https://upload.wikimedia.org/wikipedia/commons/e/e0/Birds_on_the_wire_-_crop.jpg)
+![Image de Sur écoute](https://upload.wikimedia.org/wikipedia/commons/e/e0/Birds_on_the_wire_-_crop.jpg)
 
 ###### Questions
 
@@ -37,11 +39,11 @@ Dans quelle série dramatique, considérée comme l'une des meilleures de tous l
 
 ###### Description
 
-[[The Wire]] est une série télévisée américaine créée par [[David Simon]] et diffusée sur [[HBO]] de 2002 à 2008. 
+[[Sur écoute|The Wire]] est une série télévisée américaine créée par [[David Simon]] et diffusée sur [[HBO]] de 2002 à 2008. 
 
 La série se déroule à [[Baltimore]], une ville qui est dépeinte à travers différents aspects de la société, tels que le trafic de drogue, le système éducatif et le journalisme. 
 
-Fait étonnant : bien que devenue culte, [[The Wire]] n'a jamais remporté d'[[Emmy Award]], ce qui est surprenant étant donné son influence et son succès critique. 
+Fait étonnant : bien que devenue culte, [[Sur écoute|The Wire]] n'a jamais remporté d'[[Emmy Award]], ce qui est surprenant étant donné son influence et son succès critique. 
 
 Le programme a introduit des acteurs tels que [[Idris Elba]] et [[Michael K. Williams]], qui ont ensuite connu une carrière florissante à Hollywood.
 
