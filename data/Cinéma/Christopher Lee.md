@@ -31,7 +31,7 @@ revue_claude: 2026-12-14
 
 ###### Questions
 
-Quel interprète de [[Dracula (roman)|Dracula]] a sorti en 2010, sous le nom de Charlemagne, un album d'opéra métal symphonique ?
+Quel interprète de [[Dracula (personnage)|Dracula]] a sorti en 2010, sous le nom de Charlemagne, un album d'opéra métal symphonique ?
 
 Quel acteur britannique, interprète de Saruman dans [[Le Seigneur des anneaux]], a tourné dans plus de 225 films avant sa mort en 2015 ?
 
@@ -41,7 +41,7 @@ Quel acteur, anobli en 2009, a servi dans les renseignements militaires pendant 
 
 [[Christopher Lee]] est un acteur britannique iconique, né en 1922, célèbre pour ses rôles dans des films d'horreur et fantastiques. 
 
-Il a notamment incarné [[Dracula (roman)|Dracula]] dans une série de films produits par la [[Hammer Film Productions]] à partir de 1958, marquant ainsi l'histoire du cinéma de genre. 
+Il a notamment incarné [[Dracula (personnage)|Dracula]] dans une série de films produits par la [[Hammer Film Productions]] à partir de 1958, marquant ainsi l'histoire du cinéma de genre. 
 
 En 2001, il a rejoint la saga [[Le Seigneur des Anneaux]] de [[Peter Jackson]], jouant le rôle du puissant [[Saruman]]. 
 

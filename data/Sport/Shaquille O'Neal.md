@@ -4,8 +4,6 @@ tags:
   - Newark_New_Jersey_États-Unis
   - Années_1990
   - XXe
-aliases:
-  - Shaquille O'Neil
 debut: 
 fin: 
 indice_1 : 

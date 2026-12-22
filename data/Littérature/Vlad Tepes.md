@@ -30,7 +30,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel personnage historique a inspiré le personnage de [[Dracula (roman)|Dracula]] dans le roman de [[Bram Stoker]] en 1897 ?
+Quel personnage historique a inspiré le personnage de [[Dracula (personnage)|Dracula]] dans le roman de [[Bram Stoker]] en 1897 ?
 
 Quel prince de [[Valachie]], né en 1431 et mort en 1476 près de [[Bucarest]], était surnommé « l'Empaleur » ?
 

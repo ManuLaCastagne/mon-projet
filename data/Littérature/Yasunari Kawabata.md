@@ -4,8 +4,6 @@ tags:
   - Japon
   - Années_1920
   - XXe
-aliases:
-  - Yasuri Kawabata
 date:
   - 1899/06/14
 debut: 1899

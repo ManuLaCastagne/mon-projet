@@ -4,9 +4,6 @@ tags:
   - États-Unis
   - Années_1960
   - XXe
-aliases:
-  - Philippe K Dick
-  - Philipp K. Dick
 date:
   - "1928/12/16"
 date_archive_cm034:

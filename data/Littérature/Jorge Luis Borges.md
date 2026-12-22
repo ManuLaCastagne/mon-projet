@@ -4,8 +4,6 @@ tags:
   - Argentine
   - Années_1920
   - XXe
-aliases:
-  - Georges Luis Borgès
 debut: 1899
 fin: 1986
 indice_1 : 
