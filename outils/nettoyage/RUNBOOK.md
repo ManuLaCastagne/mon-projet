@@ -344,7 +344,26 @@ Outil : `fusionner.py` (documentation en tête du fichier). Règles :
 - La fiche absorbée est déplacée dans `archives/fusions/<Thème>/`, jamais supprimée. Chaque fusion et chaque renommage
   sont inscrits dans `outils/nettoyage/renommages.json` (sur `main`, avec les fiches) : culture-max y reporte l'historique
   de l'appareil (CM-070). Ne jamais modifier ce fichier à la main.
+- Pas d'alias pour un nom qui n'est qu'une faute d'orthographe (« Georges Clooney », « William Dafoe ») ni pour une copie
+  numérotée (« Invalides 1 ») : décision du PO du 22/12/2026. Gardés : titres en VO, graphies admises (Lafayette, Cafetan),
+  variantes typographiques (Coeur), formes avec ou sans article.
 - Les questions reprises gardent leur texte. Le script écarte les doublons évidents ; Claude relit chaque fiche fusionnée
   et écarte les doublons de sens avec `--ecarter` (rangs dans l'absorbée), puis un agent QA séparé relit le lot.
 - Lots de fusion sur une branche `cm071/fusions-<date>`, base `main` ; fusion selon la règle des PR de fiches.
 
+## Questions « Question : … » invisibles dans le jeu (CM-072, décision du PO du 22/12/2026)
+
+Environ 980 fiches portent des questions écrites « Question : … » en tête du corps, hors de la section `###### Questions` :
+le jeu ne les lit pas. Plus d'un tiers sont tronquées (« … ») ou écrites comme un indice à la première personne.
+
+Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm003/nettoyage` (même demande de fusion) :
+1. `python3 -I <outillage>/questions_libres.py lister 30 --exclure <fiches déjà modifiées cette nuit>` : fiches sans
+   section Questions d'abord, puis par culture_g_score décroissant.
+2. Pour chaque ligne, une décision, vérifiée sur une source (Wikipédia FR, `wp_extrait.py`) :
+   - `deplacer` : question complète, juste, qui ne contient pas le nom de la fiche ;
+   - `corriger` : question tronquée, mal posée, écrite à la première personne ou fautive : proposition réécrite,
+     complète, vérifiée, sans le nom de la fiche, dans le style des questions du coffre ;
+   - `ecarter` : fait faux invérifiable, doublon d'une question de la section Questions, ou pas une question.
+3. `python3 -I <outillage>/questions_libres.py appliquer decisions.json` (essai d'abord avec `--dry-run`). Les lignes
+   d'origine sont recopiées dans « Archives questions » (`cm072 <verdict> <date>`) : rien n'est supprimé.
+4. Compte rendu dans la demande de fusion : fiches traitées, nombre de chaque verdict, fiches restantes.
