@@ -44,6 +44,7 @@ METIERS = {"écrivain": "Écrivains", "acteur": "Acteurs et actrices", "musicien
            "sportif": "Sportifs", "artiste": "Artistes", "homme politique": "Personnalités politiques", "scientifique": "Scientifiques",
            "philosophe": "Philosophes", "journaliste": "Journalistes", "militaire": "Militaires", "dessinateur": "Dessinateurs",
            "compositeur": "Compositeurs", "peintre": "Peintres", "architecte": "Architectes", "explorateur": "Explorateurs"}
+THEME_NATURE = {"film": ("Cinéma",), "série": ("Cinéma", "Télévision"), "œuvre écrite": ("Littérature",), "œuvre musicale": ("Musique",)}
 NATURES = {"film": "Films", "série": "Séries", "œuvre écrite": "Livres", "œuvre musicale": "Chansons et œuvres musicales"}
 
 
@@ -92,6 +93,8 @@ def proposer(racine: str, minimum: int = 8) -> list[dict]:
                     if sc:
                         G[("wikidata", "metier_siecle", m, pays + "|" + sc)].add(k)
         nat = v.get("nature")
+        if nat in NATURES and k.split("/")[0] not in THEME_NATURE[nat]:
+            nat = None  # nature Wikidata incohérente avec le thème de la fiche (rattachement par le nom) : pas d'œuvre
         if nat in NATURES and v.get("annee"):
             G[("wikidata", "decennie", nat, str(v["annee"])[:3] + "0")].add(k)
         for a in (v.get("auteurs") or []) + (v.get("realisateurs") or []):
@@ -149,7 +152,8 @@ def ecrire(racine: str, props: list[dict], ids: list[int], date: str) -> list[st
         chemin = os.path.join(racine, "data", "Listes", o["nom"] + ".md")
         if os.path.exists(chemin):
             raise SystemExit(f"existe déjà : {chemin}")
-        corps = "".join(f"- [[{m.split('/')[-1]}]]\n" for m in o["membres"])
+        homonymes = collections.Counter(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(racine, "data", "**", "*.md"), recursive=True))
+        corps = "".join(f"- [[{m if homonymes[m.split('/')[-1]] > 1 else m.split('/')[-1]}]]\n" for m in o["membres"])  # [[Thème/Nom]] si le nom est ambigu
         open(chemin, "w", encoding="utf-8").write(
             f"---\ntiroir: oui\nstatut: a_verifier\nsource: {' + '.join(o['sources'])}\ncreation: cm076\ndate: {date}\n---\n\n{corps}")
         faits.append(chemin)
