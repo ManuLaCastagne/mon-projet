@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Film emblématique de Lelouch, associé à Cannes, aux Oscars, à ses acteurs et à la chanson « Chabadabada », il est très exploitable en quiz."
 revue_claude: 2026-12-15
 ---
-![Image de Homme et une femme](https://upload.wikimedia.org/wikipedia/commons/4/4b/Un-homme-et-une-femme-1.png)
+![Image de Homme et une femme](https://upload.wikimedia.org/wikipedia/commons/1/10/Un-homme-et-une-femme-2.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4b/Un-homme-et-une-femme-1.png -->
 
 ###### Questions
 
