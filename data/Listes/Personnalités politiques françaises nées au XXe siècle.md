@@ -1,0 +1,46 @@
+---
+tiroir: oui
+statut: a_verifier
+source: wikidata
+creation: cm076
+date: 2026-12-22
+---
+
+- [[Alain Poher]]
+- [[André Santini]]
+- [[Bertrand Delanoë]]
+- [[Christine Albanel]]
+- [[Christine Lagarde]]
+- [[Corinne Lepage]]
+- [[François Mitterrand]]
+- [[Françoise Giroud]]
+- [[Félix Houphouët-Boigny]]
+- [[Gaston Defferre]]
+- [[Georges Marchais]]
+- [[Gisèle Halimi]]
+- [[Jack Lang]]
+- [[Jacques Chaban-Delmas]]
+- [[Jean-Claude Gaudin]]
+- [[José Bové]]
+- [[Laurent Fabius]]
+- [[Maurice Schumann]]
+- [[Michel Debré]]
+- [[Michel Durafour]]
+- [[Michel Rocard]]
+- [[Philippe Séguin]]
+- [[Pierre Mauroy]]
+- [[Pierre Messmer]]
+- [[Raymond Barre]]
+- [[Robert Badinter]]
+- [[Simone Veil]]
+- [[Valéry Giscard d'Estaing]]
+- [[Yvette Chassagne]]
+- [[André Malraux]]
+- [[Alain Calmat]]
+- [[Bernard Amsalem]]
+- [[George Weah]]
+- [[Jean-François Lamour]]
+- [[Laura Flessel]]
+- [[Roger Bambuck]]
+- [[Alain Peyrefitte]]
+- [[Denise Fabre]]
