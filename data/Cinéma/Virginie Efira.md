@@ -25,6 +25,7 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Actrice francophone très présente dans le cinéma contemporain, avec des liens exploitables vers Sciamma, Verhoeven, Triet et plusieurs succès récents."
 revue_claude: 2026-11-24
+actualite: 2026
 ---
 ![Image de Virginie Efira](https://upload.wikimedia.org/wikipedia/commons/8/82/Virginie_Efira_Portrait_2023_%281%29.jpg)
 
@@ -36,6 +37,8 @@ Quelle actrice a reçu le César de la meilleure actrice en 2023 pour Revoir Par
 
 Quelle actrice incarne une religieuse mystique du XVIIe siècle dans [[Benedetta]] de [[Paul Verhoeven]] (2021) ?
 
+Quelle actrice reçoit en 2026 le prix d'interprétation féminine au [[Festival de Cannes]], partagé avec Tao Okamoto, pour « Soudain » de [[Ryūsuke Hamaguchi]] ?
+
 ###### Description
 
 [[Virginie Efira]], actrice belge née en 1977, a considérablement marqué le cinéma francophone par ses performances variées et captivantes. 
@@ -43,6 +46,8 @@ Quelle actrice incarne une religieuse mystique du XVIIe siècle dans [[Benedetta
 Sa carrière a pris un tournant décisif en 2016 grâce à son rôle dans le film "[[Reine Victoria]]", réalisé par [[Justine Triet]], qui lui a valu une nomination pour le [[César de la meilleure actrice]]. 
 
 En 2021, elle a incarné avec brio la figure religieuse controversée dans "Benedetta", un film signé par le célèbre réalisateur [[Paul Verhoeven]]. Au fil des années, [[Virginie Efira]] a collaboré avec des réalisateurs de renom, tels que [[Catherine Corsini]] et [[Albert Dupontel]], renforçant ainsi sa réputation d'artiste polyvalente et talentueuse.
+
+En 2026, elle reçoit le prix d'interprétation féminine au Festival de Cannes, ex aequo avec Tao Okamoto, pour « Soudain » de [[Ryūsuke Hamaguchi]].
 
 ###### Archives questions
 
