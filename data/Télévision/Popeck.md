@@ -22,16 +22,17 @@ questions:
  - A quel humoriste, né en 1936, reconnaissable à son chapeau melon et à son accent yiddish disait "P't'être que ça marchera..." ou "On n'est pas des sauvages, tout d'même!" ?
 culture_g_score: 47
 culture_g_justification: "Humoriste français reconnaissable par son personnage de scène et quelques rôles, mais relativement peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-22
 ---
 ![Image de Popeck](https://upload.wikimedia.org/wikipedia/commons/c/c4/Popeck_en_spectacle_au_CCMP_de_Bures_le_26_03_2010.JPG)
 
 ###### Questions
 
-Quelle personnalité interprète un personnage culte de la série humoristique "[[Palace]]" diffusée en [[1988]] sur [[Canal+]] ?
+Quel humoriste, né Judka Herpstu en 1935 à [[Paris]], débute comme acteur dramatique sous le nom de Jean Herbert ?
 
-Quel humoriste a participé à l'émission "[[Rendez-vous en terre inconnue]]" en [[2013]], voyageant au [[Sénégal]] avec [[Frédéric Lopez]] ? <!-- score: 10 -->
+Quel personnage de vieux grognon à l'accent yiddish, coiffé d'un chapeau melon, répète « On n'est pas des sauvages, tout de même ! » ?
 
-Quel comédien a joué dans le téléfilm français "[[Monsieur Batignole]]" en [[2002]] réalisé par [[Gérard Jugnot]] ?
+Quel humoriste devient connu dans toute la France à partir de 1978, après un succès au Café d'Edgar à Montparnasse ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Quel comédien a joué dans le téléfilm français "[[Monsieur Batignole]]" en 
 Un fait étonnant à propos de [[Popeck]] est qu'il a commencé sa carrière de manière insolite en remportant le cabaret du Théâtre des Trois Baudets en 1968, un tremplin qui a lancé plusieurs artistes célèbres. 
 
 Bien qu'il soit principalement connu pour son travail d'humoriste, [[Popeck]] a également participé à plusieurs émissions de télévision comme "Le Plus Grand Cabaret du monde" de [[Patrick Sébastien]].
+
+###### Archives questions
+
+Quelle personnalité interprète un personnage culte de la série humoristique "[[Palace]]" diffusée en [[1988]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel humoriste a participé à l'émission "[[Rendez-vous en terre inconnue]]" en [[2013]], voyageant au [[Sénégal]] avec [[Frédéric Lopez]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel comédien a joué dans le téléfilm français "[[Monsieur Batignole]]" en [[2002]] réalisé par [[Gérard Jugnot]] ? <!-- cm003 remplacée 2026-11-23 -->

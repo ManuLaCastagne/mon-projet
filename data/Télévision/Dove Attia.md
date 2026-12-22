@@ -22,6 +22,7 @@ questions:
  - Quel producteur de comédies musicales, ancien membre du jury de l'émission "Nouvelle star", a également fait Polytechnique?
 culture_g_score: 48
 culture_g_justification: "Producteur associé à plusieurs comédies musicales et à Nouvelle Star, mais restant une personnalité relativement spécialisée."
+revue_claude: 2026-12-22
 ---
 ![Image de Dove Attia](https://upload.wikimedia.org/wikipedia/commons/7/74/David_ban_au_concert_Mona_Fm_en_2017.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Producteur associé à plusieurs comédies musicales e
 
 Quel producteur de comédies musicales célèbre a été membre du jury de l'émission [[Nouvelle Star]] sur [[M6]] de [[2003]] à [[2007]] ?
 
-Qui a produit la comédie musicale à succès [[Le Roi Soleil]], qui a été jouée pour la première fois en [[2005]] ?
+Quel ancien élève de l'[[École polytechnique (France)|École polytechnique]], fils d'un électricien tunisien, produit en 2005 la comédie musicale « [[Le Roi Soleil]] » ?
 
-Quel ancien professeur d'économie a collaboré avec [[Albert Cohen]] pour créer la comédie musicale [[Les Dix Commandements]] en [[2000]] ?
+Quel producteur, né en 1957 à [[Tunis]], produit en 2000 « Les Dix Commandements » avec [[Albert Cohen (producteur)|Albert Cohen]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Avant sa carrière dans le spectacle, il a obtenu un diplôme d'ingénieur de l'
 Un fait étonnant est qu'il a également été professeur de mathématiques au prestigieux [[Lycée Louis-le-Grand]] à [[Paris]], où il enseignait avant de se tourner vers l'industrie du divertissement.
 
 Son succès en tant que producteur est indéniable, notamment avec des spectacles comme "Les Dix Commandements" et "Le Roi Soleil", qui ont connu un immense succès, confirmant sa capacité à transformer ses rêves en réalités scéniques depuis le début des années 2000.
+
+###### Archives questions
+
+Quel ancien professeur d'économie a collaboré avec [[Albert Cohen]] pour créer la comédie musicale [[Les Dix Commandements]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a produit la comédie musicale à succès [[Le Roi Soleil]], qui a été jouée pour la première fois en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

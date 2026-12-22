@@ -20,16 +20,17 @@ indice_6 :
   - visage emblématique de France Télévisions
 culture_g_score: 44
 culture_g_justification: "Animatrice française identifiable par Les Maternelles, mais dont la portée reste principalement télévisuelle et contemporaine."
+revue_claude: 2026-12-22
 ---
 ![Image de Agathe Lecaron](https://upload.wikimedia.org/wikipedia/commons/9/93/Almanach_agricole_et_commercial_de_J.B._Rolland_%26_fils_pour_l%27an_de_gr%C3%A2ce_1867_%28microforme%29_%28IA_cihm_27625%29.pdf)
 
 ###### Questions
 
-Quelle animatrice a repris les rênes de l'émission [[Les Maternelles]] sur [[France 5]] en [[2016]] ?
+Quelle animatrice reprend en septembre 2016 la présentation de l'émission « [[La Maison des Maternelles|Les Maternelles]] » sur [[France 5]] ?
 
-Qui a été chroniqueuse dans l'émission de [[Marc-Olivier Fogiel]], "[[T'empêches tout le monde de dormir]]", en [[2006]] ?
+Quelle animatrice coprésente depuis 2021 « Bel et bien » avec [[Ali Rebeihi]] sur [[France 2]] ?
 
-Quelle présentatrice a animé le jeu télévisé "[[Incroyable mais vrai]]" sur [[TF1]] en [[2010]] ?
+Quelle animatrice présente sur TMC une nouvelle formule de « [[Incroyable mais vrai !]] » en alternance avec [[Sandra Lou]] ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Elle devient très populaire en France à partir de [[2011]], lorsqu'elle rejoin
 Un fait étonnant à son sujet est qu'elle a animé le jeu télévisé "[[La Bande à Michel]]" sur [[RTL-TVI]] au début de sa carrière, ce qui est peu connu du public français. 
 
 En [[2020]], elle élargit encore son audience en reprenant les commandes de l'émission scientifique "[[C'est toujours pas sorcier]]", destinée à rendre les sciences accessibles aux plus jeunes.
+
+###### Archives questions
+
+Quelle animatrice a repris les rênes de l'émission [[Les Maternelles]] sur [[France 5]] en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été chroniqueuse dans l'émission de [[Marc-Olivier Fogiel]], "[[T'empêches tout le monde de dormir]]", en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle présentatrice a animé le jeu télévisé "[[Incroyable mais vrai]]" sur [[TF1]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
