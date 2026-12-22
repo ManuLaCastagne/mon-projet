@@ -26,8 +26,7 @@ culture_g_score: 80
 culture_g_justification: "Film français majeur sur les banlieues et les tensions sociales, associé à Kassovitz, Cassel, Cannes et plusieurs références historiques contemporaines."
 revue_claude: 2026-12-15
 ---
-![Image de La Haine](https://upload.wikimedia.org/wikipedia/commons/b/bf/Sardou_-_La_haine.djvu)
-
+![[Pasted image 20261222143223.png]]
 ###### Questions
 
 Quel film en noir et blanc de [[Mathieu Kassovitz]], sorti en 1995, suit trois jeunes de cité au lendemain d'une nuit d'émeutes ?
