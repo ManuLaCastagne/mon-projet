@@ -34,8 +34,6 @@ De quel médecin grec le disciple et gendre Polybe de Cos aurait-il rédigé le 
 
 Quel médecin grec est l'initiateur d'une méthode d'observation clinique et le fondateur de règles éthiques pour les médecins ?
 
-Quel médecin grec de l'île de [[Cos]], né vers 460 av. J.-C., est surnommé le père de la médecine ?
-
 ###### Description
 
 [[Hippocrate]], souvent considéré comme le père de la médecine, est né vers [[460 av. J.-C.]] sur l'île de [[Cos]], en Grèce. 
@@ -53,3 +51,5 @@ Quel médecin grec, né vers [[460 av. J.-C.]] sur l'île de [[Cos]], est souven
 Quel corpus, attribué à un praticien de l'Antiquité, forme un ensemble de textes fondamentaux pour la médecine occidentale et inclut le célèbre serment qui porte son nom ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel praticien a apporté une contribution significative à l'enseignement de la médecine en introduisant l'observation clinique directe, et dont l'influence s'est perpétuée à travers le serment éthique encore prononcé lors de l'obtention du diplôme médical ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel médecin grec de l'île de [[Cos]], né vers 460 av. J.-C., est surnommé le père de la médecine ? <!-- cm071 archivée 2026-12-22 : doublon de la question sur Kos (déplacée depuis Hippocrate (film)) -->

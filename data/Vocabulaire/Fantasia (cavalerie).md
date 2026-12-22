@@ -24,7 +24,7 @@ Quel événement évoque la bravoure et l'habilité des cavaliers, souvent prés
 
 ###### Description
 
-La [[Fantasia (cavalerie)]] est une tradition équestre spectaculaire originaire d'Afrique du Nord, notamment d'Algérie, du Maroc et de Tunisie. 
+La [[Fantasia (cavalerie)|Fantasia]] est une tradition équestre spectaculaire originaire d'Afrique du Nord, notamment d'Algérie, du Maroc et de Tunisie. 
 
 Elle met en scène des cavaliers exécutant des charges au galop tout en maniant des fusils traditionnels, sous le regard admiratif des spectateurs. Cette cérémonie, souvent associée aux festivités culturelles et religieuses, a été popularisée en Occident par des peintres et écrivains comme [[Eugène Delacroix]] et [[Pierre Loti]]. 
 
