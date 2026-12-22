@@ -22,12 +22,13 @@ questions:
  - Lors de la campagne des élections européennes 94, quel journaliste fait scandale en proposant des gants de boxe aux participants...
 culture_g_score: 40
 culture_g_justification: "Journaliste surtout retenu pour l’épisode des gants de boxe, connaissance utile mais assez ponctuelle."
+revue_claude: 2026-12-22
 ---
 ![Image de Paul Amar](https://upload.wikimedia.org/wikipedia/commons/f/f6/Maniesh_Paul_snapped_at_the_special_screening_of_Amar_Singh_Chamkila.jpg)
 
 ###### Questions
 
-Quel journaliste a créé un scandale en 1994 avec sa célèbre "affaire des gants de boxe" lors d'un débat sur [[France 2]] entre [[Jean-Marie Le Pen]] et [[Bernard Tapie]] ? <!-- score: 1 -->
+Quel journaliste propose en 1994 des gants de boxe à [[Jean-Marie Le Pen]] et [[Bernard Tapie]] au début d'un débat télévisé ?
 ###### Description
 
 [[Paul Amar]], célèbre journaliste et animateur de télévision français, s'est fait connaître du grand public en présentant le journal télévisé de [[Antenne 2]] entre 1992 et 1994. 
@@ -37,3 +38,7 @@ Né en 1950, il est notamment reconnu pour avoir lancé en 1996 l'émission "Le 
 Peu de gens le savent, mais il est l'un des rares journalistes à avoir interviewé à la fois [[François Mitterrand]] et [[Jean-Marie Le Pen]] de manière consécutive à la télévision française, une série d'entretiens très suivie en 1994. 
 
 En 2011, il a également créé l'émission "Revu et Corrigé", qui a connu un beau succès sur [[France 5]], s'inscrivant comme un programme incontournable de rétrospective hebdomadaire.
+
+###### Archives questions
+
+Quel journaliste a créé un scandale en 1994 avec sa célèbre "affaire des gants de boxe" lors d'un débat sur [[France 2]] entre [[Jean-Marie Le Pen]] et [[Bernard Tapie]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -23,16 +23,17 @@ questions:
  - Quel journaliste présente le magazine culturel "Le doc stupéfiant" sur France 5 lancé en 2016 sur France 2 sous le titre "Stupéfiant!" ?
 culture_g_score: 64
 culture_g_justification: "Journaliste et animatrice française très présente dans l'actualité audiovisuelle, avec plusieurs émissions et interlocuteurs récurrents."
+revue_claude: 2026-12-22
 ---
 ![Image de Léa Salamé](https://upload.wikimedia.org/wikipedia/commons/a/a2/Fr-L%C3%A9a_Salam%C3%A9.ogg)
 
 ###### Questions
 
-En 2022, qui a co-animé le magazine politique "[[L'Émission politique]]" sur [[France 2]] aux côtés de [[Thomas Sotto]] ?
+Quelle journaliste présente « [[L'Émission politique]] » sur [[France 2]] de 2016 à 2019, avec [[David Pujadas]] puis [[Thomas Sotto]] ?
 
 Quelle journaliste d'origine [[libanaise]] a rejoint l'équipe de "[[On n'est pas couché]]" en 2014 en tant que chroniqueuse ?
 
-En 2020, qui a entamé la présentation de l'émission "[[Vous avez la parole]]" sur [[France 2]] succédant à "[[L'Émission politique]]" ?
+Quelle journaliste lance en 2019, sur [[France 2]], le magazine politique « [[Vous avez la parole]] », après avoir présenté « L'Émission politique » ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Elle débute sa carrière à la télévision sur [[France 24]] avant de rejoindr
 En 2014, elle devient co-animatrice de l'émission "On n'est pas couché" aux côtés de [[Laurent Ruquier]], où elle se fait connaître du grand public grâce à ses interviews percutantes.
 
 Fait étonnant : en 2016, elle établit un record en interviewant le Président de la République [[François Hollande]], devenant ainsi la première journaliste politique à mener cette tâche pour l'émission spéciale "Dialogues citoyens".
+
+###### Archives questions
+
+En 2022, qui a co-animé le magazine politique "[[L'Émission politique]]" sur [[France 2]] aux côtés de [[Thomas Sotto]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2020, qui a entamé la présentation de l'émission "[[Vous avez la parole]]" sur [[France 2]] succédant à "[[L'Émission politique]]" ? <!-- cm003 remplacée 2026-11-23 -->

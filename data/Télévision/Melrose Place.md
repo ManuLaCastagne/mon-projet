@@ -20,6 +20,7 @@ indice_6 :
   - Années 1990
 culture_g_score: 55
 culture_g_justification: "Série américaine populaire des années 1990, régulièrement identifiable mais moins incontournable que les grandes séries internationales."
+revue_claude: 2026-12-22
 ---
 ![Image de Melrose Place](https://upload.wikimedia.org/wikipedia/commons/3/31/Melrose_Building_--_Houston.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Série américaine populaire des années 1990, réguli
 
 Quel feuilleton américain créé par [[Darren Star]] a été diffusé sur [[Fox]] de [[1992]] à [[1999]] et est un spin-off de [[Beverly Hills 90210]] ?
 
-Dans quelle série télévisée l'actrice [[Heather Locklear]] a-t-elle interprété le rôle d'[[Amanda Woodward]] à partir de la saison 2 en [[1993]] ?
+Dans quel feuilleton [[Heather Locklear]] joue-t-elle le rôle d'[[Amanda Woodward Burns|Amanda Woodward]] ?
 
-Laquelle de ces séries a introduit le personnage de [[Dr. Michael Mancini]], joué par [[Thomas Calabro]], lors de ses débuts en [[1992]] ?
+Dans quel feuilleton [[Michael Mancini]] et sa femme Jane gèrent-ils d'abord la résidence pour le compte d'un propriétaire ?
 
 ###### Description
 
@@ -40,3 +41,9 @@ Elle se déroule dans une résidence fictive à [[Los Angeles]], réunissant un 
 Un fait étonnant est que la deuxième saison de la série a connu une augmentation spectaculaire de l'audience grâce à l'ajout du personnage de [[Heather Locklear]], devenant un modèle de stratégie dans les séries télé pour booster l'intérêt du public. 
 
 D'ailleurs, [[Melrose Place]] est souvent comparée à sa série sœur [[Beverly Hills]], qui fut lancée deux ans plus tôt, en 1990, par le même créateur.
+
+###### Archives questions
+
+Dans quelle série télévisée l'actrice [[Heather Locklear]] a-t-elle interprété le rôle d'[[Amanda Woodward]] à partir de la saison 2 en [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Laquelle de ces séries a introduit le personnage de [[Dr. Michael Mancini]], joué par [[Thomas Calabro]], lors de ses débuts en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->

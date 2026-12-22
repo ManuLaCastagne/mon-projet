@@ -22,6 +22,7 @@ questions:
  - Qui comme Pierre Dhostel a animé le Téléachat ?
 culture_g_score: 28
 culture_g_justification: "Ancienne animatrice et Miss France, aujourd'hui relativement périphérique dans la culture générale et les quiz télévisés."
+revue_claude: 2026-12-22
 ---
 ![Image de Valérie Pascale](https://upload.wikimedia.org/wikipedia/commons/d/d4/Val%C3%A9rie_Pascal_Miss-France_1986_%28cropped%29.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Ancienne animatrice et Miss France, aujourd'hui relati
 
 Quelle animatrice a été élue [[Miss France]] [[1986]] et a ensuite poursuivi une carrière à la télévision ?
 
-Qui a présenté l'émission culte de [[France 2]], "Les [[Nippones de [[Fort Boyard]]]", en [[1994]] ?
+Quelle animatrice rejoint en septembre 1994 [[Pierre Dhostel]] à la présentation du télé-achat « M6 Boutique » ?
 
-Quel visage emblématique a accueilli les téléspectateurs de l'émission "[[M6]] Boutique" lors de son lancement en [[1988]] ?
+Quelle animatrice présente sur [[M6]] en 1993 l'émission musicale quotidienne « La Vie à pleins tubes » ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Avant de faire sa carrière dans le domaine de la télévision, elle a été cou
 En parallèle de sa carrière télévisuelle, elle a aussi exercé comme mannequin et a écrit des ouvrages sur le bien-être et la santé, ajoutant une corde littéraire à son arc. 
 
 Un fait étonnant à son sujet est qu'elle a animé le célèbre Téléshopping de 1994 à 2018, devenant ainsi l'une des figures les plus durables de l'émission.
+
+###### Archives questions
+
+Qui a présenté l'émission culte de [[France 2]], "Les [[Nippones de [[Fort Boyard]]]", en [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel visage emblématique a accueilli les téléspectateurs de l'émission "[[M6]] Boutique" lors de son lancement en [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->

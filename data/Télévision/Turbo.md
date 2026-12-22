@@ -22,6 +22,7 @@ questions:
  - En 1997, quelle émission Robert Chapatte présentait-il ?
 culture_g_score: 57
 culture_g_justification: "Émission automobile très durable et connue, mais principalement exploitable dans quelques questions liées à la télévision et à l'automobile."
+revue_claude: 2026-12-22
 ---
 ![Image de Turbo](https://upload.wikimedia.org/wikipedia/commons/0/0a/Turbo_petholatus_Voavah.JPG)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Émission automobile très durable et connue, mais pri
 
 Quel est le nom de l'émission automobile lancée par [[Dominique Chapatte]] sur [[M6]] en [[1987]] ?
 
-Quelle émission de télévision a été l'un des premiers programmes sur [[M6]] à être diffusé en [[HD]], dès [[2008]] ?
+Quelle émission automobile est le plus ancien programme encore à l'antenne de [[M6]] ?
 
-Quel programme télévisé automobile a accueilli une variété de spécialistes et d'experts du monde de l'automobile depuis les années [[1980]] ?
+Quelle émission automobile hebdomadaire est présentée par [[Dominique Chapatte]], avec Étienne Bruet et Simon Potée-Gallini ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Le programme a été animé par [[Dominique Chapatte]] depuis ses débuts, ce qu
 [[Turbo]] est également connu pour avoir été le premier magazine automobile diffusé en format numérique sur [[Internet]] dès l'année [[1995]], marquant ainsi une avancée technologique significative à l'époque. 
 
 En 2011, pour célébrer son 25ème anniversaire, l'émission a proposé un numéro spécial retraçant l'évolution de l'automobile, marquant ainsi un record de longévité pour une émission automobile sur une chaîne française.
+
+###### Archives questions
+
+Quelle émission de télévision a été l'un des premiers programmes sur [[M6]] à être diffusé en [[HD]], dès [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel programme télévisé automobile a accueilli une variété de spécialistes et d'experts du monde de l'automobile depuis les années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->
