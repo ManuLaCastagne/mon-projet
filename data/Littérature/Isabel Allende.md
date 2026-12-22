@@ -38,7 +38,7 @@ Quelle écrivaine chilienne s'exile en 1975 avec sa famille au Venezuela, où el
 
 ###### Description
 
-[[Isabel Allende]] est une romancière chilienne, née le 2 août 1942 à [[Culture générale/Lima]], au [[Pérou]]. 
+[[Isabel Allende]] est une romancière chilienne, née le 2 août 1942 à [[Lima]], au [[Pérou]]. 
 
 Connue pour ses récits imprégnés de réalisme magique, elle a percé dans le monde littéraire avec son premier roman, "La maison aux esprits", publié en 1982, qui s'inspire des bouleversements politiques au Chili. 
 

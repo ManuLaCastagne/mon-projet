@@ -33,6 +33,8 @@ Quel titre est attribué à une personne en [[Islam]] qui peut être considéré
 
 En [[1994]], quel terme est souvent utilisé pour désigner le chef religieux d'une communauté musulmane, un rôle parfois litigieux entre divers courants de l'[[Islam]] ?
 
+Par quel mot, tiré de l'arabe signifiant guide, désigne-t-on la personne chargée de conduire la prière dans une mosquée? <!-- score: 4 -->
+
 ###### Description
 
 Un "[[Imam]]" est une figure clé de l'[[Islam]] qui dirige la prière dans les mosquées et joue un rôle majeur dans la guidance spirituelle des musulmans. Le concept d'Imam est varié selon les branches de l'Islam, et par exemple, dans le chiisme, les Imams sont considérés comme infaillibles et descendants directs du Prophète [[Mahomet]]. Un fait peu connu est que l'un des Imams les plus célèbres, [[Imam al-Bukhari]], est né en 810 à [[Bukhara]], une ville située aujourd'hui en [[Ouzbékistan]], et il est réputé pour avoir compilé l'un des recueils de hadiths les plus authentiques de l'histoire islamique, appelé "Sahih al-Bukhari". Dans certaines traditions, les Imams peuvent aussi revendiquer une autorité temporelle, ajoutant une dimension politique à leur rôle, particulièrement notable au cours des périodes de grande instabilité dans l'histoire islamique.

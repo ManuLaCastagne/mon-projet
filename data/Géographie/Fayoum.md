@@ -55,3 +55,5 @@ Quelle région d'Égypte est réputée pour son [[art pariétal]] préhistorique
 Quel gouvernorat de l'Égypte, connu pour son agriculture et son ancienne civilisation, contient les vestiges du temple de [[Sobek]] datant de l'époque gréco-romaine ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle oasis située en [[Égypte]] abrite le célèbre lac Qaroun, un vestige de la préhistoire de la région et une zone humide importante pour la biodiversité ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle région du désert lybique situé à l'ouest du [[Nil]] est célèbre pour ses portraits au regard expressifs qui y ont été découvert en 1820 ? <!-- fusion 2026-12-22 : reprise de « Fayoum », écartée à la main -->

@@ -34,6 +34,8 @@ Dans quel sport [[Wayne Gretzky]] a-t-il marqué 894 buts en saison régulière 
 
 Quelle discipline sportive utilise le [[trophée Stanley]], créé en [[1892]] par [[Lord Stanley]], comme récompense ultime pour le championnat de la [[Ligue nationale de hockey]] (NHL) ?
 
+Dans quel sport une pause entre 2 tiers-temps dure 15 minutes ?
+
 ###### Description
 
 Le [[Hockey sur glace]] est un sport d'équipe populaire, marqué par son dynamisme et sa rapidité, qui s'est d'abord développé au Canada dans la ville de [[Montréal]], où le premier match documenté a eu lieu en 1875. 

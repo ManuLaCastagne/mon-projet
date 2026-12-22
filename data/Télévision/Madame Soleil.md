@@ -30,6 +30,8 @@ revue_claude: 2026-12-05
 
 Quelle astrologue française, née en 1913 à Paris, est morte en 1996 à [[Levallois-Perret]] ?
 
+A partir de 70 et pendant 23 ans, quelle femme a donné un horoscope matinal à la radio?
+
 ###### Description
 
 [[Télévision/Madame Soleil]], de son vrai nom [[Germaine Hanselmann]], est une célèbre astrologue française qui a marqué le monde des médias par ses prédictions à la radio et à la télévision. 

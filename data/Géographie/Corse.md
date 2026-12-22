@@ -56,3 +56,5 @@ Quelle île française située en [[Méditerranée]], connue pour être le berce
 Quelle région insulaire de France, où se trouve la réserve naturelle de [[Scandola]] classée au patrimoine mondial de l'[[UNESCO]] en 1983, est célèbre pour ses paysages montagneux et sa biodiversité ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel territoire, devenu région de France en 1975, comporte également la particularité de disposer de deux préfectures : à [[Ajaccio]] et [[Bastia]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle île de [[Méditerranée]] la farine de châtaigne... <!-- fusion 2026-12-22 : reprise de « Corse », écartée à la main -->

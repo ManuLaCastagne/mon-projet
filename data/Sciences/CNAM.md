@@ -51,3 +51,5 @@ Quelle institution est à l'origine de la création en [[1985]] du [[Conservatoi
 Dans quelle institution fondée en [[1794]] peut-on trouver une collection étonnante d'objets scientifiques et techniques historiques, y compris le premier [[moteur à combustion interne]] de [[Etienne Lenoir]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel établissement, connu pour sa devise "Docet omnia", a été créé durant la [[Révolution française]] pour promouvoir la diffusion des connaissances scientifiques et techniques à l'ensemble de la société dans un souci d'éducation permanente ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acronyme désigne le musée et établissement d'enseignement supérieur fondé en 1794 qui a pour but de promouvoir les sciences et les techniques? <!-- fusion 2026-12-22 : reprise de « CNAM », doublon -->

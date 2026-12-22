@@ -26,7 +26,7 @@ culture_g_score: 60
 culture_g_justification: "Groupe français identifiable par Mathias Malzieu, ses albums et son univers littéraire, avec une fréquence correcte mais limitée."
 revue_claude: 2026-11-25
 ---
-![Image de Dionysos](https://upload.wikimedia.org/wikipedia/commons/8/8a/Dionysos_Louvre_Ma87_n2.jpg)
+![Image de Dionysos (groupe)](https://upload.wikimedia.org/wikipedia/commons/8/8a/Dionysos_Louvre_Ma87_n2.jpg)
 
 ###### Questions
 
@@ -38,13 +38,13 @@ Quel groupe a sorti en 2007 l'album « La Mécanique du cœur », adapté en 201
 
 ###### Description
 
-Le groupe [[Dionysos]], fondé en 1993, est une formation musicale française originaire de [[Valence]], connue pour son style expérimental et énergique, mêlant éléments de rock, de folk et de pop. 
+Le groupe [[Dionysos (groupe)|Dionysos]], fondé en 1993, est une formation musicale française originaire de [[Valence]], connue pour son style expérimental et énergique, mêlant éléments de rock, de folk et de pop. 
 
 Leur album "Western sous la neige", sorti en 2002, a propulsé le groupe sur la scène internationale avec des titres emblématiques comme "Song for a Jedi". 
 
 [[Mathias Malzieu]], le charismatique leader du groupe, est également auteur à succès, ayant écrit plusieurs romans, dont "La Mécanique du cœur" en 2007, qui a été adapté en film d'animation. 
 
-Un fait étonnant concernant [[Dionysos]] est qu'ils détiennent le record du plus long concert non-stop de rock, avec une performance marathonienne de 24 heures réalisée en 2011 à [[Valence]], un exploit musical encore inégalé en France.
+Un fait étonnant concernant [[Dionysos (groupe)|Dionysos]] est qu'ils détiennent le record du plus long concert non-stop de rock, avec une performance marathonienne de 24 heures réalisée en 2011 à [[Valence]], un exploit musical encore inégalé en France.
 
 ###### Archives questions
 

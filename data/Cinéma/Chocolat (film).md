@@ -26,7 +26,7 @@ culture_g_score: 56
 culture_g_justification: "Le film de Lasse Hallström est connu et permet des liens avec Binoche, Depp et la littérature, sans être une œuvre majeure."
 revue_claude: 2026-11-24
 ---
-![Image de Chocolat](https://upload.wikimedia.org/wikipedia/commons/5/5f/Pain_au_chocolat_Luc_Viatour.jpg)
+![Image de Chocolat (film)](https://upload.wikimedia.org/wikipedia/commons/5/5f/Pain_au_chocolat_Luc_Viatour.jpg)
 
 ###### Questions
 
@@ -38,7 +38,7 @@ Quel est le titre du premier long métrage de [[Claire Denis]], sorti en 1988 et
 
 ###### Description
 
-Le film français [[Chocolat]], sorti en 2000, est une comédie dramatique réalisée par [[Lasse Hallström]] et basée sur le roman éponyme de [[Joanne Harris]]. L'intrigue se déroule dans un village français fictif et met en vedette [[Juliette Binoche]] dans le rôle de [[Vianne Rocher]], une chocolatière dont l'apparition bouleverse les normes sociales rigides de la communauté. Ce long-métrage a été nominé pour cinq Oscars lors de la 73e cérémonie en 2001, notamment dans les catégories Meilleur Film et Meilleure Actrice pour [[Juliette Binoche]]. Par ailleurs, la musique du film, composée par [[Rachel Portman]], souligne à merveille l'ambiance chaleureuse et intrigante de l'histoire.
+Le film français [[Chocolat (film)|Chocolat]], sorti en 2000, est une comédie dramatique réalisée par [[Lasse Hallström]] et basée sur le roman éponyme de [[Joanne Harris]]. L'intrigue se déroule dans un village français fictif et met en vedette [[Juliette Binoche]] dans le rôle de [[Vianne Rocher]], une chocolatière dont l'apparition bouleverse les normes sociales rigides de la communauté. Ce long-métrage a été nominé pour cinq Oscars lors de la 73e cérémonie en 2001, notamment dans les catégories Meilleur Film et Meilleure Actrice pour [[Juliette Binoche]]. Par ailleurs, la musique du film, composée par [[Rachel Portman]], souligne à merveille l'ambiance chaleureuse et intrigante de l'histoire.
 
 ###### Archives questions
 

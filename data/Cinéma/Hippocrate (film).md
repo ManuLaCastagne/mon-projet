@@ -26,7 +26,7 @@ culture_g_score: 44
 culture_g_justification: "Film français apprécié et identifiable par son sujet médical, mais encore peu fréquent dans les quiz généralistes."
 revue_claude: 2026-11-24
 ---
-![Image de Hippocrate](https://upload.wikimedia.org/wikipedia/commons/e/e5/Peyron_-_L%27Entretien_de_D%C3%A9mocrite_avec_Hippocrate_%281812%29.png)
+![Image de Hippocrate (film)](https://upload.wikimedia.org/wikipedia/commons/e/e5/Peyron_-_L%27Entretien_de_D%C3%A9mocrite_avec_Hippocrate_%281812%29.png)
 
 ###### Questions
 
@@ -38,7 +38,7 @@ Quel médecin grec de l'île de [[Cos]], né vers 460 av. J.-C., est surnommé l
 
 ###### Description
 
-Le film "[[Hippocrate]]", réalisé par [[Thomas Lilti]], est sorti en 2014 et explore les défis et les dilemmes rencontrés par les jeunes médecins en France. Le protagoniste, [[Benjamin Barois]], incarné par [[Vincent Lacoste]], commence son internat sous la supervision de son père, qui est chef de service. [[Reda Kateb]] joue le rôle d'[[Abdel Rezzak]], un médecin algérien expérimenté qui devient un mentor et un ami pour Benjamin durant cette période éprouvante. Le film a reçu plusieurs nominations aux César, notamment pour le [[César du Meilleur Film]] et a remporté le [[César du Meilleur Second Rôle Masculin]] pour [[Reda Kateb]].
+Le film "[[Hippocrate (film)|Hippocrate]]", réalisé par [[Thomas Lilti]], est sorti en 2014 et explore les défis et les dilemmes rencontrés par les jeunes médecins en France. Le protagoniste, [[Benjamin Barois]], incarné par [[Vincent Lacoste]], commence son internat sous la supervision de son père, qui est chef de service. [[Reda Kateb]] joue le rôle d'[[Abdel Rezzak]], un médecin algérien expérimenté qui devient un mentor et un ami pour Benjamin durant cette période éprouvante. Le film a reçu plusieurs nominations aux César, notamment pour le [[César du Meilleur Film]] et a remporté le [[César du Meilleur Second Rôle Masculin]] pour [[Reda Kateb]].
 
 ###### Archives questions
 

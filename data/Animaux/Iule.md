@@ -28,6 +28,8 @@ Quel animal terrestre est connu pour avoir été le sujet d'une étude par [[Han
 
 Quel arthropode, bien qu'il ressemble superficiellement à de nombreux autres invertébrés, se distingue par la possession de deux paires de pattes par segment corporel, appartenant au super-ordre des [[Juliformia]] ?
 
+Quel mot d'origine grecque porte le myriapode de teinte grise, très commun sous les pierres, qui s'enroule en spirale lorsqu'on le saisit?
+
 ###### Description
 
 Le [[Iule]], appartenant à la classe des myriapodes, est un arthropode réputé pour son corps long et segmenté, recouvert de deux paires de pattes par segment. 

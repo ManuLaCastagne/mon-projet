@@ -26,7 +26,7 @@ culture_g_score: 27
 culture_g_justification: "Salle de cinéma parisienne historique mais référence très spécialisée, nettement moins rentable qu’un film ou un cinéaste célèbre."
 revue_claude: 2026-12-17
 ---
-![Image de Atalante](https://upload.wikimedia.org/wikipedia/commons/0/0b/36_Atalante_orbit_on_01_Jan_2009.png)
+![Image de Atalante (société de production)](https://upload.wikimedia.org/wikipedia/commons/0/0b/36_Atalante_orbit_on_01_Jan_2009.png)
 
 ###### Questions
 

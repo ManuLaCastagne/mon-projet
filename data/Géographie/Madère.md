@@ -64,3 +64,5 @@ Quel archipel, connu pour ses festivals de [[fleurs]] et son [[vin fortifié]], 
 Quel archipel est situé à 100 km au nord des Canaries ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ? <!-- cm003 remplacée 2026-11-23 -->
+
+De quel archipel portugais de l'[[Atlantique]] situé au large des côtes marocaines, la ville de [[Funchal]] en est la capitale ? <!-- fusion 2026-12-22 : reprise de « Madère », écartée à la main -->

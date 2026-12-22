@@ -36,7 +36,7 @@ Quel cabaret parisien a été immortalisé dans le film à succès de [[Baz Luhr
 
 ###### Description
 
-Le [[Moulin-Rouge]] est un cabaret emblématique situé dans le quartier de [[Pigalle]], à [[Paris]], qui a ouvert ses portes en 1889, année de l'Exposition Universelle qui a également vu la construction de la [[Histoire/Tour Eiffel]]. 
+Le [[Moulin-Rouge]] est un cabaret emblématique situé dans le quartier de [[Pigalle]], à [[Paris]], qui a ouvert ses portes en 1889, année de l'Exposition Universelle qui a également vu la construction de la [[Tour Eiffel]]. 
 
 Connu pour son emblématique moulin à vent rouge qui surplombe le bâtiment, le Moulin-Rouge est considéré comme le berceau du [[cancan]] français, une danse de style cabaret qui a fasciné le monde entier.
 

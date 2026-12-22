@@ -34,6 +34,8 @@ Qui a remporté le titre de [[Meilleur ouvrier de France|Meilleur Ouvrier de Fra
 
 Quel chef étoilé est apparu comme juré dans l'édition française de l'émission [[MasterChef]] en [[2010]] ?
 
+Quel cuisinier, ayant présenté l'émission "[[Bon appétit bien sûr]]" à la télévision reste associé à une recette de purée de pommes de terre? 
+
 ###### Description
 
 [[Joël Robuchon]], célèbre chef cuisinier français, a marqué l'histoire de la télévision en animant plusieurs émissions culinaires, dont "Bon Appétit Bien Sûr" diffusée sur [[France 3]] de 2000 à 2009. 

@@ -31,6 +31,8 @@ revue_claude: 2026-12-19
 ![Image de Arques](https://upload.wikimedia.org/wikipedia/commons/5/5d/Arques-la-Bataille_stadhuis.jpg)
 
 ![[Carte_Arques.png]]
+Question : Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]...
+
 ###### Questions
 
 Dans quelle commune du [[Pas-de-Calais]] se trouve l'[[ascenseur à bateaux des Fontinettes]], sur le canal de Neufossé ?
@@ -51,3 +53,5 @@ Enfin, [[Géographie/Arques]] est également traversée par le célèbre canal d
 Quelle commune des [[Hauts-de-France]], connue pour son musée consacré à la verrerie, se trouve à proximité de [[Saint-Omer]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle ville située dans les Hauts-de-France trouve-t-on un château datant du XIIIe siècle comme exemple notable d'architecture médiévale avec sa tour maîtresse quadrangulaire ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]... <!-- fusion 2026-12-22 : reprise de « Arques », écartée à la main -->

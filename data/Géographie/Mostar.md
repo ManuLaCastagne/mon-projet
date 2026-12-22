@@ -56,3 +56,5 @@ Dans quelle ville se trouve le célèbre [[pont de Mostar]], un site classé au 
 Dans laquelle des villes des [[Balkans]] [[l’ancien pont de Mostar]], détruit en 1993 pendant la [[guerre de Bosnie]], a-t-il été reconstruit et rouvert en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel est le nom de la ville de [[Bosnie-Herzégovine]] dont le célèbre pont en arc est appelé [[Stari Most]] et qui attire de nombreux plongeurs chaque année pour l'événement du plongeon ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 1993, quel pont situé dans une ville de [[Bosnie-Herzégovine]] a été détruit... <!-- fusion 2026-12-22 : reprise de « Mostar », écartée à la main -->

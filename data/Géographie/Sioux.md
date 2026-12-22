@@ -32,6 +32,8 @@ revue_claude: 2026-12-17
 ![Image de Sioux](https://upload.wikimedia.org/wikipedia/commons/2/22/Sioux_Indians_MET_DP115231.jpg)
 
 ![[Carte_Sioux.png]]
+Question : [[Peuple]] indien des grandes plaines d'[[Amérique du Nord]], je compte environ 100 000 individus et me répartit en 43 groupes : santee, tetons, yankton.
+
 ###### Questions
 
 Quel peuple compte parmi ses grands chefs [[Sitting Bull]] et Gall ?
@@ -57,3 +59,5 @@ Quel peuple amérindien, occupant les Grandes Plaines nord-américaines, est con
 Quelle tribu amérindienne a érigé le célèbre monument des [[Black Hills]] en 1970, situé dans l'État du [[Dakota du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Comment appelle-t-on le groupe autochtone nord-américain qui a signé le traité de Fort Laramie en 1868 avec le gouvernement des États-Unis, reconnaissant leur droit sur les [[Black Hills]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Peuple]] indien des grandes plaines d'[[Amérique du Nord]], je compte environ 100 000 individus et me répartit en 43 groupes : santee, tetons, yankton. <!-- fusion 2026-12-22 : reprise de « Sioux », écartée à la main -->

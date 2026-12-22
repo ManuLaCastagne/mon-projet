@@ -42,7 +42,7 @@ Quel film biographique de 1982 retrace la marche du sel et la lutte non violente
 
 ###### Description
 
-Le film « [[Gandhi]] », réalisé par [[Richard Attenborough]], est sorti en 1982 et offre une représentation épique de la vie du leader spirituel indien. 
+Le film « [[Gandhi (film)|Gandhi]] », réalisé par [[Richard Attenborough]], est sorti en 1982 et offre une représentation épique de la vie du leader spirituel indien. 
 
 [[Ben Kingsley]] incarne avec brio [[Mahātmā Gandhi]], un rôle qui lui a valu l'Oscar du meilleur acteur. 
 

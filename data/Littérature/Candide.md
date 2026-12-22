@@ -17,7 +17,7 @@ Quel conte de [[Voltaire]] commence dans le château de [[Thunder-ten-Tronckh]],
 
 [[Candide]], publié en 1759, est un conte philosophique de l'écrivain français [[Voltaire]], qui aborde la question de l'optimisme en suivant les mésaventures du jeune [[Candide]] à travers le monde. 
 
-Parmi les nombreux lieux traversés, [[Culture générale/Eldorado]], un pays imaginaire aux richesses infinies, sert de contraste avec le reste du monde, illustrant l'ironie du récit de Voltaire. 
+Parmi les nombreux lieux traversés, [[Eldorado]], un pays imaginaire aux richesses infinies, sert de contraste avec le reste du monde, illustrant l'ironie du récit de Voltaire. 
 
 Un fait peu connu est que lors de sa publication, [[Candide]] a été censuré à cause de ses critiques acerbes envers l'Église et le pouvoir politique, ce qui a conduit Voltaire à le faire imprimer en clandestinité dans plusieurs pays européens.
 

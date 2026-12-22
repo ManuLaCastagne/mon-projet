@@ -35,6 +35,8 @@ Quel monument parisien en fer puddlé a été construit sur le [[Champ-de-Mars]]
 
 Quel monument de [[Paris]] est resté la plus haute construction du monde de 1889 jusqu'à l'achèvement du [[Chrysler Building]] en 1930 ?
 
+En 1925, quel célèbre monument est vendu par [[Victor Lustig]], un escroc ?
+
 ###### Description
 
 [[La Tour Eiffel]] est un monument emblématique situé à [[Paris]], dans le quartier du [[Champ-de-Mars]], et fut inaugurée lors de l'Exposition Universelle de 1889. 

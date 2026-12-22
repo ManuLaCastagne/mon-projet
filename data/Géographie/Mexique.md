@@ -47,3 +47,7 @@ Il compte une diversité géographique impressionnante, allant des déserts de [
 La ville de [[Mexico]] (anciennement [[Tenochtitlán]]) est non seulement la capitale, mais aussi l'une des plus grandes villes du monde, s'étendant sur ce qui fut le lac Texcoco et comprenant d'importants sites archéologiques toujours explorés aujourd'hui. 
 
 Fait étonnant, le [[Mexique]] est le quatrième pays au monde en matière de biodiversité, abritant près de 34,000 espèces de plantes, dont plus de 20 000 sont endémiques – un record pour l'Amérique du Nord.
+
+###### Archives questions
+
+Dans quel pays d'[[Amérique]] l'ancêtre sauvage du maïs a-t-il été domestiqué il y a 9 000 ans dans la [[Sierra Madre del Sur]] ?  <!-- fusion 2026-12-22 : reprise de « Mexique », écartée à la main -->

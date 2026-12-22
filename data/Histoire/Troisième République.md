@@ -27,7 +27,7 @@ culture_g_justification: "Régime central de l’histoire politique française, 
 
 Durant quel régime en France, la célèbre [[Affaire Dreyfus]], qui a divisé la société française, a-t-elle eu lieu à partir de [[1894]] ?
 
-Sous quel gouvernement la [[Histoire/Tour Eiffel]] a-t-elle été achevée et présentée lors de l'[[Exposition Universelle]] de [[Paris]] en [[1889]] ?
+Sous quel gouvernement la [[Tour Eiffel]] a-t-elle été achevée et présentée lors de l'[[Exposition Universelle]] de [[Paris]] en [[1889]] ?
 
 Quel régime a vu l'institutionnalisation des lois sur la séparation des [[Églises]] et de l'[[État]] en [[1905]] ?
 

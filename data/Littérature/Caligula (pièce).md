@@ -32,7 +32,7 @@ culture_g_score: 60
 culture_g_justification: "La pièce de Camus est un classique du théâtre de l’absurde, associé à l’Empire romain, à la tyrannie et à la philosophie, mais demeure moins fréquente que ses œuvres les plus connues."
 revue_claude: 2026-12-21
 ---
-![Image de Caligula](https://upload.wikimedia.org/wikipedia/commons/0/0e/Portrait_Head_of_Caligula_-_Getty_Museum_%2872.AA.155%29.jpg)
+![Image de Caligula (pièce)](https://upload.wikimedia.org/wikipedia/commons/0/0e/Portrait_Head_of_Caligula_-_Getty_Museum_%2872.AA.155%29.jpg)
 
 ###### Questions
 
@@ -44,7 +44,7 @@ Quelle pièce d'[[Albert Camus]] du « cycle de l'absurde » a été créée en 
 
 ###### Description
 
-[[Caligula]] est une pièce de théâtre en quatre actes d'[[Albert Camus]], entamée en 1938 et publiée en mai 1944 chez Gallimard ; elle appartient, avec [[L'Étranger]], [[Le Mythe de Sisyphe]] et [[Le Malentendu]], au « cycle de l'absurde ». 
+[[Caligula (pièce)|Caligula]] est une pièce de théâtre en quatre actes d'[[Albert Camus]], entamée en 1938 et publiée en mai 1944 chez Gallimard ; elle appartient, avec [[L'Étranger]], [[Le Mythe de Sisyphe]] et [[Le Malentendu]], au « cycle de l'absurde ». 
 
 Camus s'inspire de la Vie des douze Césars de [[Suétone]], qu'il lit en 1938, mais il atténue la laideur et la froide cruauté de l'empereur. 
 

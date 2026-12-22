@@ -40,3 +40,7 @@ Les "cirrus" sont des nuages très fins et élevés que l'on peut souvent admire
 Un fait étonnant à propos des cirrus est qu'ils peuvent parfois produire des phénomènes optiques tels que les "parhélies" ou "faux soleils", qui se manifestent lorsque la lumière du soleil est réfractée par les cristaux de glace, donnant l'illusion de plusieurs soleils dans le ciel.  
 
 En 1978, une étude a révélé que les cirrus peuvent couvrir environ 30 % de la planète à tout moment, affectant ainsi le bilan énergétique global de la Terre.
+
+###### Archives questions
+
+Quel mot latin signifiant "[[filament]]" désigne ce nuage...  <!-- fusion 2026-12-22 : reprise de « Cirrus », écartée à la main -->

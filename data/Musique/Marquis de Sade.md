@@ -27,6 +27,7 @@ culture_g_justification: "Figure littéraire sulfureuse associée au sadisme, à
 revue_claude: 2026-11-25
 ---
 ![Image de Marquis de Sade](https://upload.wikimedia.org/wikipedia/commons/2/20/Marquis_de_sade.jpg)
+Question : De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ?
 
 ###### Questions
 
@@ -45,3 +46,5 @@ Bien que son œuvre ait été controversée et souvent censurée, son influence 
 ###### Archives questions
 
 En quelle année la chanson du groupe [[Soft Cell]] intitulée « [[Seedy Films]] » mentionnant [[Marquis de Sade]] est-elle sortie ? (1989) <!-- cm003 remplacée 2026-11-23 -->
+
+De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ? <!-- fusion 2026-12-22 : reprise de « Marquis de Sade », écartée à la main -->

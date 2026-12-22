@@ -39,6 +39,8 @@ Quelle chaîne la géographie européenne considère-t-elle traditionnellement c
 
 Quelle chaîne de montagnes a pour point culminant l'[[Elbrouz]], à 5 643 m ?
 
+Quel chaîne de montagnes légendaire de la [[mythologie grecque]] fut le lieu où [[Prométhée]] fut enchaîné par [[Zeus]] pour avoir donné le feu aux hommes ? <!-- score: 5 -->
+
 ###### Description
 
 Le [[Caucase]] est une région géographique située entre la [[Mer Noire]] et la [[Mer Caspienne]], souvent considérée comme la frontière entre l'[[Europe]] et l'[[Asie]]. 
@@ -62,3 +64,13 @@ Quelle chaîne de montagnes a été le théâtre des tensions géopolitiques pen
 ###### Archives description
 
 Fait étonnant, le [[Mont Elbrouz]], situé dans cette région, est la plus haute montagne d'[[Europe]] avec une altitude de 5 642 mètres et c'est un fait notable car beaucoup le confondent avec les montagnes des [[Alpes]] qui culminent à 4 809 mètres avec le [[Mont Blanc]]. <!-- cm034 corrigée 2026-11-25 -->
+
+<!-- fusion 2026-12-22 : description de « Caucase » -->
+
+[[Caucase]], une région réputée pour sa riche mosaïque culturelle, sert également de berceau à une mythologie foisonnante se distinguant par ses récits héroïques et ses créatures légendaires. 
+
+L'une des figures emblématiques de cette mythologie est [[Amirani]], un héros possédant des similitudes frappantes avec le Titan grec [[Prométhée]] ; tout comme ce dernier, [[Amirani]] aurait défié les dieux en volant le feu sacré pour l'offrir aux hommes. 
+
+Un fait étonnant est que, contrairement à la plupart des récits mythologiques, l'histoire d'[[Amirani]] comporte officiellement une date d'origine : elle aurait été écrite pour la première fois et enregistrée au 4ème siècle. 
+
+En ajoutant à l'attrait mystique de la région, le [[Caucase]] abrite le [[Mont Elbrouz]], séparé par ses deux sommets culminants respectivement à 5 642 et 5 621 mètres, ce qui lui a valu d'être reconnu en tant que plus haute montagne d'Europe par le World Geographical Union en 1952.

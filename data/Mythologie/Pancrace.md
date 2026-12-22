@@ -28,6 +28,8 @@ revue_claude: 2026-12-02
 
 Quel sport de combat des [[Jeux Olympiques|Jeux olympiques]] antiques autorisait presque toutes les techniques, sauf de mettre le doigt dans l'œil de l'adversaire ?
 
+Dans l'[[Antiquité]] grecque, quel combat gymnique autorisant quasiment tous les coups combinait la lutte et le pugilat ?
+
 ###### Description
 
 Le [[Pancrace]] est un sport de combat dans la mythologie qui combine la lutte et la boxe, largement pratiqué lors des [[Jeux olympiques antiques]] de [[Grèce]]. 

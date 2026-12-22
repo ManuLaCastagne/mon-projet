@@ -23,7 +23,7 @@ questions:
 culture_g_score: 60
 culture_g_justification: "La Caravelle aéronautique est un repère de l’histoire de l’aviation française, mais son usage en quiz reste assez ciblé."
 ---
-![Image de Caravelle](https://upload.wikimedia.org/wikipedia/commons/a/a5/Sud-Aviation_SE_210_Caravelle_logo.svg)
+![Image de Caravelle (avion)](https://upload.wikimedia.org/wikipedia/commons/a/a5/Sud-Aviation_SE_210_Caravelle_logo.svg)
 
 ###### Questions
 

@@ -36,6 +36,8 @@ Quel théoricien de la [[pensée complexe]] est l'auteur de la somme ''[[La Mét
 
 Quel philosophe français, né en 1921, est entré dans la [[Résistance intérieure française|Résistance]] en 1942 ?
 
+Quel sociologue français, né en 1921, a publié "[[L'Esprit du temps]]" et "[[La Rumeur d'Orléans]]" ?
+
 ###### Description
 
 [[Edgar Morin]] est un sociologue et philosophe français né le 8 juillet 1921 à [[Paris]].  

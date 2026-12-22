@@ -29,7 +29,7 @@ revue_claude: 2026-11-26
 ---
 
 
-![Image de Oreste](https://upload.wikimedia.org/wikipedia/commons/8/86/H%C3%A4ndel_-_Oreste_-_title_page_of_the_libretto%2C_London_1734.png)
+![Image de Oreste (tragédie)](https://upload.wikimedia.org/wikipedia/commons/8/86/H%C3%A4ndel_-_Oreste_-_title_page_of_the_libretto%2C_London_1734.png)
 
 ###### Questions
 

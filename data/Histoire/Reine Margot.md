@@ -35,6 +35,8 @@ Quel est le surnom de [[Marguerite de Valois]], la fille de [[Henri II]] de Fran
 
 Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ?
 
+Quel roman d’[[Alexandre Dumas]] se déroule pendant les [[guerres de Religion]] et prend notamment pour toile de fond le [[massacre de la Saint-Barthélemy]] de 1572 ?
+
 ###### Description
 
 La « Reine Margot », de son vrai nom [[Marguerite de Valois]], née en [[1553]], a été reine de France en tant que première épouse du roi [[Henri IV]]. Elle est surtout connue pour son mariage en [[1572]], qui a été suivi du massacre de la [[Saint-Barthélemy]], un épisode tragique des guerres de religion en France.
@@ -44,3 +46,9 @@ Bien que son union ait été politiquement motivée pour rapprocher catholiques 
 Fait étonnant : la reine Margot, qui fut capturée et emprisonnée pendant dix-huit ans, a laissé derrière elle des mémoires célèbres où elle décrit avec une rare franchise les intrigues et les scandales de la vie à la cour.
 
 Décédée en [[1615]], [[Marguerite de Valois]] a su traverser des périodes tumultueuses de l’histoire de France tout en laissant un héritage littéraire notable qui continue d’influencer l’image de la Renaissance française.
+
+###### Archives questions
+
+Quel roman historique d’[[Alexandre Dumas]], publié en 1845, a pour héroïne [[Marguerite de Valois]], sœur du roi [[Charles IX]] et épouse du futur [[Henri IV]] ? <!-- fusion 2026-12-22 : reprise de « Reine Margot », écartée à la main -->
+
+Quel roman d’[[Alexandre Dumas]] a été adapté au cinéma en 1994 par [[Patrice Chéreau]], avec [[Isabelle Adjani]] dans le rôle-titre, [[Daniel Auteuil]] en [[Henri de Navarre]] et [[Jean-Hugues Anglade]] en [[Charles IX]] ? <!-- fusion 2026-12-22 : reprise de « Reine Margot », écartée à la main -->

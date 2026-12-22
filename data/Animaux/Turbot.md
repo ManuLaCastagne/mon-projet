@@ -29,6 +29,8 @@ Avec quel poisson plat confond-on souvent la barbue, dont la chair est pourtant 
 
 Quel poisson plat gaucher, qui repose sur sa face droite, porte sur sa face supérieure des tubercules osseux épars ?
 
+Quel poisson au corps plat, pas si "rapide", et appelé "[[faisan de la mer]]", cuit dans une poissonnière allongée ? <!-- score: 3 -->
+
 ###### Description
 
 Le turbot, connu scientifiquement sous le nom de [[Scophthalmus maximus]], est un poisson plat très prisé pour sa chair délicate et savoureuse, évoluant principalement dans les eaux froides de l'[[Atlantique Nord]] et de la [[Mer du Nord]].

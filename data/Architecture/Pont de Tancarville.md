@@ -39,7 +39,7 @@ Le [[Pont de Tancarville]] est un véritable joyau d'[[architecture]] suspendue 
 
 Inauguré en 1959, il est remarquable pour sa portée principale de 608 mètres, ce qui en faisait, à l'époque, le [[pont suspendu le plus long de France]]. 
 
-Un fait étonnant à noter est que, lors de sa construction, une quantité impressionnante de 14 000 tonnes d'acier a été employée, soit presque deux fois le poids de la [[Histoire/Tour Eiffel]]. 
+Un fait étonnant à noter est que, lors de sa construction, une quantité impressionnante de 14 000 tonnes d'acier a été employée, soit presque deux fois le poids de la [[Tour Eiffel]]. 
 
 En plus d'être un exploit technique, le pont possède également un rôle stratégique en reliant les longs trajets nord-sud entre [[Rouen]] et [[Le Havre]].
 

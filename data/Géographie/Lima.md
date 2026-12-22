@@ -39,6 +39,8 @@ Quelle ville est fondée le 18 janvier 1535 par le conquistador [[Francisco Piza
 
 Quelle capitale est la troisième ville la plus peuplée du monde située dans un désert, après Le Caire et [[Bagdad]] ?
 
+Quelle ville du [[Pérou]] abrite le [[Centre international de la pomme de terre]], qui détient une banque génétique de plus de 5000 variétés de ce tubercule?
+
 ###### Description
 
 [[Géographie/Lima]], la capitale du [[Pérou]], a été fondée par [[Francisco Pizarro]] en 1535 et est située sur la côte centrale du pays, face à l'océan Pacifique. Elle est connue pour son architecture coloniale bien préservée, notamment la [[Plaza Mayor de Lima]], qui est inscrite au patrimoine mondial de l'[[UNESCO]] depuis 1988. La ville est un centre culturel et gastronomique de renom, accueillant le prestigieux festival [[Mistura]], qui célèbre la cuisine péruvienne. [[Géographie/Lima]] est également célèbre pour être le site de l'université la plus ancienne des Amériques, l'[[Université nationale majeure de San Marcos]], fondée en 1551.

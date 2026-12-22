@@ -27,6 +27,7 @@ culture_g_score: 76
 culture_g_justification: "Figure très reconnaissable mêlant danse, espionnage et Première Guerre mondiale, Mata Hari fournit de nombreux angles classiques de quiz."
 ---
 ![Image de Mata Hari](https://upload.wikimedia.org/wikipedia/commons/5/5e/Leeuwarden%2C_standbeeld_Mata_Hari_IMG_3625_2018-05-21_10.41.jpg)
+Question : En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne...
 
 ###### Questions
 
@@ -42,3 +43,7 @@ Elle a captivé le public par ses performances innovantes et audacieuses à part
 Pendant la [[Première Guerre mondiale]], elle a été accusée d'être une espionne au service de l'[[Allemagne]] et a été fusillée en 1917, bien que des débats persistent sur la véracité de ces accusations.
 
 Un fait étonnant peu connu à propos de [[Mata Hari]] est qu’elle a prétendu avoir des visions divines de sa future célébrité, ce qui ajoutait une note mystique à sa réputation et pourrait être une question intrigante lors d'un quiz de culture générale.
+
+###### Archives questions
+
+En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne... <!-- fusion 2026-12-22 : reprise de « Mata Hari », écartée à la main -->

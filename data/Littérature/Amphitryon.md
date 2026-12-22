@@ -36,6 +36,8 @@ Quel personnage incarne la figure pathétique du mari trompé dans une comédie 
 
 Quel fils du roi de Tirynthe Alcée, époux d'[[Alcmène]], est le père adoptif d'[[Héraclès]] ?
 
+De quel roi [[Zeus]] prend-il les traits pour séduire son épouse Alcmène?
+
 ###### Description
 
 [[Amphitryon]] est un personnage mythologique grec souvent évoqué dans la littérature, notamment en tant que sujet de la pièce de [[Jean de La Fontaine]] en 1690. 

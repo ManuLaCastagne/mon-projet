@@ -26,7 +26,7 @@ culture_g_score: 32
 culture_g_justification: "Le sujet désigne ici un élément précis lié au cinéma, trop ambigu et trop peu central pour constituer une priorité d'apprentissage."
 revue_claude: 2026-11-24
 ---
-![Image de Garance](https://upload.wikimedia.org/wikipedia/commons/4/40/Garance_2025-02-27_%28MODIS%29.jpg)
+![Image de Garance (personnage)](https://upload.wikimedia.org/wikipedia/commons/4/40/Garance_2025-02-27_%28MODIS%29.jpg)
 
 ###### Questions
 
