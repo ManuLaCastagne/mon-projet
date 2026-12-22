@@ -26,7 +26,7 @@ culture_g_score: 93
 culture_g_justification: "Blockbuster incontournable, utile pour des questions sur Cameron, la 3D, Pandora, les effets spéciaux et les records commerciaux."
 revue_claude: 2026-12-14
 ---
-![Image de Avatar](https://upload.wikimedia.org/wikipedia/commons/6/68/Avatar_Flight_of_Passage_%2833825582954%29.jpg)
+![[Pasted image 20261222132620.png]]
 
 ###### Questions
 
