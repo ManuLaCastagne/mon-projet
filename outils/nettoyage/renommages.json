@@ -715,12 +715,6 @@
    "date": "2026-12-22"
   },
   {
-   "de": "Littérature/Edgar Morin",
-   "vers": "Musique/Edgar Morin",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
    "de": "Culture générale/Eldorado",
    "vers": "Mythologie/Eldorado",
    "motif": "fusion",
@@ -747,12 +741,6 @@
   {
    "de": "Télévision/Florence Aubenas",
    "vers": "Littérature/Florence Aubenas",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
-   "de": "Musique/Glenn Miller",
-   "vers": "Cinéma/Glenn Miller",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -805,12 +793,6 @@
    "date": "2026-12-22"
   },
   {
-   "de": "Gastronomie/Joël Robuchon",
-   "vers": "Télévision/Joël Robuchon",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
    "de": "Télévision/Laurent Fabius",
    "vers": "Histoire/Laurent Fabius",
    "motif": "fusion",
@@ -849,12 +831,6 @@
   {
    "de": "Culture générale/Margarine",
    "vers": "Gastronomie/Margarine",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
-   "de": "Littérature/Marquis de Sade",
-   "vers": "Musique/Marquis de Sade",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -981,12 +957,6 @@
   {
    "de": "Culture générale/Rouge",
    "vers": "Histoire/Rouge",
-   "motif": "fusion",
-   "date": "2026-12-22"
-  },
-  {
-   "de": "Littérature/Saint-John Perse",
-   "vers": "Cinéma/Saint-John Perse",
    "motif": "fusion",
    "date": "2026-12-22"
   },
@@ -1450,6 +1420,96 @@
    "de": "Littérature/Reine Margot",
    "vers": "Littérature/La Reine Margot (roman)",
    "motif": "homonyme",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Edgar Morin",
+   "vers": "Littérature/Edgar Morin",
+   "motif": "changement de thème",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Marquis de Sade",
+   "vers": "Littérature/Marquis de Sade",
+   "motif": "changement de thème",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Saint-John Perse",
+   "vers": "Littérature/Saint-John Perse",
+   "motif": "changement de thème",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Glenn Miller",
+   "vers": "Musique/Glenn Miller",
+   "motif": "changement de thème",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Télévision/Joël Robuchon",
+   "vers": "Gastronomie/Joël Robuchon",
+   "motif": "changement de thème",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/About a Boy",
+   "vers": "Cinéma/Pour un garçon",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/African Queen",
+   "vers": "Cinéma/L'Odyssée de l'African Queen",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Die Hard",
+   "vers": "Cinéma/Piège de cristal",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Cry Freedom",
+   "vers": "Cinéma/Le Cri de la liberté",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/The Odd Life of Timothy Green",
+   "vers": "Cinéma/La Drôle de Vie de Timothy Green",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Télévision/Hart to Hart",
+   "vers": "Télévision/Pour l'amour du risque",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Télévision/The Wire",
+   "vers": "Télévision/Sur écoute",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Importance of Being Earnest",
+   "vers": "Littérature/L'Importance d'être constant",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Orlando furioso",
+   "vers": "Littérature/Roland furieux",
+   "motif": "titre français",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Out of Africa",
+   "vers": "Littérature/La Ferme africaine",
+   "motif": "titre français",
    "date": "2026-12-22"
   }
  ],

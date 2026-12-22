@@ -2,6 +2,8 @@
 tags:
   - film
   - Royaume-Uni
+aliases:
+  - About a Boy
 debut: 2002
 fin:
 indice_1:
@@ -27,7 +29,7 @@ Quel film de 2002 de [[Chris Weitz]] et [[Paul Weitz]], d'après [[Nick Hornby]]
 
 ###### Description
 
-[[About a Boy]] est un film britannique de [[2002]], réalisé par [[Chris Weitz]] et [[Paul Weitz]], avec [[Hugh Grant]], [[Nicholas Hoult]], [[Toni Collette]], et [[Rachel Weisz]] dans les rôles principaux.
+[[Pour un garçon|About a Boy]] est un film britannique de [[2002]], réalisé par [[Chris Weitz]] et [[Paul Weitz]], avec [[Hugh Grant]], [[Nicholas Hoult]], [[Toni Collette]], et [[Rachel Weisz]] dans les rôles principaux.
 
 Adapté du roman éponyme de [[Nick Hornby]], le film est une comédie dramatique centrée sur la relation improbable entre [[Will Freeman]], un célibataire désinvolte, et [[Marcus Brewer]], un garçon introverti.
 

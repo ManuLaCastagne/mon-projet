@@ -3,6 +3,8 @@ tags:
   - États-Unis
   - film
   - action
+aliases:
+  - Die Hard
 debut: 1988
 fin: 
 indice_1 : 
@@ -20,7 +22,7 @@ indice_6 :
 revue_claude: 2026-12-08
 ---
 
-![Image de Die Hard]()
+![Image de Piège de cristal]()
 
 ###### Questions
 
@@ -32,7 +34,7 @@ Quel film d'action de [[1988]], interprété par [[Bruce Willis]] et [[Alan Rick
 
 ###### Description
 
-[[Die Hard]] est un film d’action américain réalisé par [[John McTiernan]], sorti en 1988, avec [[Bruce Willis]] et [[Alan Rickman]] dans les rôles principaux.
+[[Piège de cristal|Die Hard]] est un film d’action américain réalisé par [[John McTiernan]], sorti en 1988, avec [[Bruce Willis]] et [[Alan Rickman]] dans les rôles principaux.
 
 Le film met en scène [[John McClane]], un policier de [[New York]] qui doit affronter un groupe de terroristes lors d'une fête de Noël à [[Los Angeles]].
 

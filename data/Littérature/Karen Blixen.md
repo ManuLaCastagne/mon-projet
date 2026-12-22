@@ -34,7 +34,7 @@ Quelle écrivaine danoise débarque à [[Mombasa]] le 14 janvier 1914 pour explo
 
 Quelle romancière publie en 1934, sous le pseudonyme d'[[Isak Dinesen]], les « [[Sept contes gothiques]] » ?
 
-Quelle autrice danoise a vu « [[La Ferme africaine]] » adapté au cinéma par [[Sydney Pollack]] sous le titre « [[Out of Africa]] » (1985) ?
+Quelle autrice danoise a vu « [[La Ferme africaine]] » adapté au cinéma par [[Sydney Pollack]] sous le titre « [[La Ferme africaine|Out of Africa]] » (1985) ?
 
 ###### Description
 

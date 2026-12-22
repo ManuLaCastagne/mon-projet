@@ -1,6 +1,6 @@
 ---
 tags: 
-  - Musique
+  - Littérature
   - France
   - Années_1980
   - XXe

@@ -4,6 +4,8 @@ tags:
   - Royaume-Uni
   - Années_1950
   - XXe
+aliases:
+  - African Queen
 date:
   - 1951/07/20
 debut: 1951
@@ -24,7 +26,7 @@ culture_g_score: 80
 culture_g_justification: "Classique d'aventure hollywoodien porté par Bogart et Hepburn, fréquemment relié aux Oscars, à Huston et à l'Afrique."
 revue_claude: 2026-12-14
 ---
-![Image de African Queen](https://upload.wikimedia.org/wikipedia/commons/8/85/Katharine_Hepburn_%26_Humphrey_Bogart_African_Queen_reproducrion_photo.jpg)
+![Image de L'Odyssée de l'African Queen](https://upload.wikimedia.org/wikipedia/commons/8/85/Katharine_Hepburn_%26_Humphrey_Bogart_African_Queen_reproducrion_photo.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/African_Queen_-_Key_Largo.jpg -->
 
 ###### Questions
@@ -37,7 +39,7 @@ Quel film centré sur l'odyssée d'un bateau à vapeur sur une rivière dans la 
 
 ###### Description
 
-[[African Queen]] est un film d'aventure sorti en 1951, réalisé par [[John Huston]]. L'intrigue se déroule au début de la [[Première Guerre mondiale]], en 1914, et suit le voyage périlleux de l'héroïne [[Rose Sayer]], interprétée par [[Katharine Hepburn]], et du capitaine [[Charlie Allnut]], incarné par [[Humphrey Bogart]], à bord d'un petit bateau sur une rivière africaine.
+[[L'Odyssée de l'African Queen|African Queen]] est un film d'aventure sorti en 1951, réalisé par [[John Huston]]. L'intrigue se déroule au début de la [[Première Guerre mondiale]], en 1914, et suit le voyage périlleux de l'héroïne [[Rose Sayer]], interprétée par [[Katharine Hepburn]], et du capitaine [[Charlie Allnut]], incarné par [[Humphrey Bogart]], à bord d'un petit bateau sur une rivière africaine.
 
 [[Humphrey Bogart]] a d'ailleurs remporté l'[[Oscar du meilleur acteur]] pour son rôle dans ce film en 1952, marquant son unique victoire aux Oscars tout au long de sa carrière. 
 
