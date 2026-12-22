@@ -2,7 +2,7 @@
 
 Usage (depuis la racine de mon-projet, sur la branche du lot de fusion) :
   python3 -I <outillage>/fusionner.py "data/Thème/Fiche gardée.md" "data/Thème/Fiche absorbée.md" [--orthographe]
-         [--garder 1,3] [--ecarter 2] [--date AAAA-MM-JJ]
+         [--garder 1,3] [--ecarter 2] [--nom "Nom final"] [--date AAAA-MM-JJ]
 
 Règles du PO :
 - nom gardé = titre français (VO en alias), orthographe correcte ; même concept dans deux thèmes : thème qui porte le
@@ -23,6 +23,9 @@ Ce que fait le script, sur la fiche gardée :
 Dans tout le coffre, les liens vers la fiche absorbée pointent vers la fiche gardée (sauf dans les sections Archives,
 historique exact). Dans les questions, le texte affiché ne change jamais ([[A]] → [[Gardée|A]]) : l'identifiant de la
 question reste le même. Ailleurs, `--orthographe` remplace aussi le texte affiché (nom mal orthographié).
+
+`--nom` renomme ensuite la fiche gardée (même dossier) : ancien nom en alias, liens redirigés, renommage inscrit.
+Utile quand le bon thème porte un nom mal orthographié (ex. Sport/Shaquille O'Neil gardée, renommée « Shaquille O'Neal »).
 
 À faire ensuite : relire la fiche gardée (questions et description), lancer les tests, l'audit et le build culture-max.
 """
@@ -285,6 +288,23 @@ def noter_renommage(racine: str, de: str, vers: str, motif: str, date: str):
         f.write("\n")
 
 
+def ajouter_alias(texte: str, nom: str) -> str:
+    fm, corps = couper(texte)
+    bl = blocs(fm)
+    for k, lignes in bl:
+        if k == "aliases":
+            if norm(nom) not in {norm(x) for x in valeurs(lignes)}:
+                if lignes[0].split(":", 1)[1].strip():
+                    lignes[:] = ["aliases:"] + ["  - " + x for x in valeurs(lignes)]
+                while len(lignes) > 1 and not lignes[-1].strip():
+                    lignes.pop()
+                lignes.append("  - " + nom)
+            break
+    else:
+        bl.insert(1 if bl and bl[0][0] == "tags" else 0, ["aliases", ["aliases:", "  - " + nom]])
+    return "---\n" + assembler(bl) + corps
+
+
 def cle(chemin: str) -> str:
     rel = os.path.relpath(chemin, "data") if not os.path.isabs(chemin) else chemin
     return rel[:-3].replace(os.sep, "/")
@@ -297,6 +317,7 @@ def principal(argv=None) -> int:
     p.add_argument("--orthographe", action="store_true", help="hors questions, le texte affiché des liens devient le nom gardé")
     p.add_argument("--garder", default="", help="rangs (dans l'absorbée) des questions à reprendre malgré tout")
     p.add_argument("--ecarter", default="", help="rangs (dans l'absorbée) des questions à archiver")
+    p.add_argument("--nom", default="", help="nom final de la fiche gardée (renommage après la fusion)")
     p.add_argument("--date", default=datetime.date.today().isoformat())
     a = p.parse_args(argv)
     rangs = lambda s: {int(x) for x in s.split(",") if x.strip()}
@@ -315,7 +336,20 @@ def principal(argv=None) -> int:
     subprocess.check_call(["git", "mv", a.absorbee, archive])
     n = rediriger(".", nom_a, nom_g, theme_a, a.orthographe) if (nom_a, theme_a) != (nom_g, a.gardee.split("/")[1]) else 0
     noter_renommage(".", cle(a.absorbee), cle(a.gardee), "fusion", a.date)
-    print(json.dumps({"gardee": cle(a.gardee), "absorbee": cle(a.absorbee), "archive": archive, "liens": n, **rapport},
+    final = a.gardee
+    if a.nom and a.nom != nom_g:
+        final = os.path.join(os.path.dirname(a.gardee), a.nom + ".md")
+        assert not glob.glob(os.path.join("data", "**", glob.escape(a.nom) + ".md"), recursive=True), f"une fiche « {a.nom} » existe déjà"
+        subprocess.check_call(["git", "mv", a.gardee, final])
+        t = ajouter_alias(open(final, encoding="utf-8").read(), nom_g).replace("![Image de " + nom_g + "]", "![Image de " + a.nom + "]")
+        open(final, "w", encoding="utf-8").write(t)
+        n += rediriger(".", nom_g, a.nom, a.gardee.split("/")[1], a.orthographe)
+        noter_renommage(".", cle(a.gardee), cle(final), "renommage", a.date)
+        # l'alias « nom final » éventuellement repris de l'absorbée n'a plus lieu d'être
+        t = open(final, encoding="utf-8").read()
+        t = re.sub(r"\n  - " + re.escape(a.nom) + r"(?=\n)", "", t, count=1)
+        open(final, "w", encoding="utf-8").write(t)
+    print(json.dumps({"gardee": cle(final), "absorbee": cle(a.absorbee), "archive": archive, "liens": n, **rapport},
                      ensure_ascii=False, indent=1))
     return 0
 

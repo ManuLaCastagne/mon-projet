@@ -136,3 +136,22 @@ def test_bout_en_bout(tmp_path):
     table = json.load(open(fu.RENOMMAGES, encoding="utf-8"))
     assert {(e["de"], e["vers"]) for e in table["fiches"]} == {("Cinéma/William Dafoe", "Cinéma/Willem Dafoe"), ("Cinéma/Willem Defoe", "Cinéma/Willem Dafoe")}
     yaml.safe_load(open("data/Cinéma/Willem Dafoe.md", encoding="utf-8").read().split("---")[1])
+
+
+def test_nom_final(tmp_path):
+    os.chdir(tmp_path)
+    subprocess.check_call(["git", "init", "-q"])
+    os.makedirs("data/Sport")
+    os.makedirs("data/Cinéma")
+    open("data/Sport/Shaquille O'Neil.md", "w", encoding="utf-8").write("---\ntags:\n  - Sport\n---\n![Image de Shaquille O'Neil](https://x/a.jpg)\n\n###### Questions\n\nQuel pivot des Lakers ?\n\n###### Description\n\nPivot.\n")
+    open("data/Cinéma/Shaquille O'Neal.md", "w", encoding="utf-8").write("---\ntags:\n  - Cinéma\n---\n\n###### Questions\n\nQuel joueur joue dans Kazaam ?\n")
+    open("data/Sport/Lakers.md", "w", encoding="utf-8").write("---\ntags:\n  - Sport\n---\n\n###### Questions\n\nQuelle équipe de [[Shaquille O'Neil]] ?\n\n###### Description\n\nAvec [[Shaquille O'Neal]] et [[Shaquille O'Neil]].\n")
+    subprocess.check_call(["git", "add", "-A"])
+    assert fu.principal(["data/Sport/Shaquille O'Neil.md", "data/Cinéma/Shaquille O'Neal.md", "--nom", "Shaquille O'Neal", "--orthographe", "--date", "2026-12-22"]) == 0
+    t = open("data/Sport/Shaquille O'Neal.md", encoding="utf-8").read()
+    fm = yaml.safe_load(t.split("---")[1])
+    assert fm["aliases"] == ["Shaquille O'Neil"] and "![Image de Shaquille O'Neal]" in t and "Kazaam" in t
+    l = open("data/Sport/Lakers.md", encoding="utf-8").read()
+    assert "Quelle équipe de [[Shaquille O'Neal|Shaquille O'Neil]] ?" in l and "Avec [[Shaquille O'Neal]] et [[Shaquille O'Neal]]." in l
+    table = json.load(open(fu.RENOMMAGES, encoding="utf-8"))
+    assert {(e["de"], e["vers"]) for e in table["fiches"]} == {("Cinéma/Shaquille O'Neal", "Sport/Shaquille O'Neal"), ("Sport/Shaquille O'Neil", "Sport/Shaquille O'Neal")}
