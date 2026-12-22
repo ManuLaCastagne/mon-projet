@@ -16,7 +16,8 @@ indice_6 :
   - Chasse
 ---
 
-![Image de Airedale](https://upload.wikimedia.org/wikipedia/commons/4/47/BlAirdale.jpg)
+![Image de Airedale](https://upload.wikimedia.org/wikipedia/commons/b/b5/Airedale_terrier_head%2C_Josselin_01.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/47/BlAirdale.jpg -->
 
 ###### Questions
 

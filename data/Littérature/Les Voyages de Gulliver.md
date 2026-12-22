@@ -27,7 +27,8 @@ culture_g_score: 92
 culture_g_justification: "Classique mondial extrêmement transversal, interrogeable par Swift, la satire, Lilliput, les voyages imaginaires et les personnages fantastiques."
 revue_claude: 2026-12-04
 ---
-![Image de Les Voyages de Gulliver](https://upload.wikimedia.org/wikipedia/commons/c/cf/Recueil._%22Les_voyages_de_Gulliver%22_film_de_Max_Fleischer_-_btv1b10516149g_%2801_of_38%29.jpg)
+![Image de Les Voyages de Gulliver](https://upload.wikimedia.org/wikipedia/commons/e/e6/Willmann%2C_Colin%2C_%26_Outhwaite%2C_Gulliver_with_the_Brobdingnag_king_and_queen%2C_cph.3b18902.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/cf/Recueil._%22Les_voyages_de_Gulliver%22_film_de_Max_Fleischer_-_btv1b10516149g_%2801_of_38%29.jpg -->
 
 ###### Questions
 

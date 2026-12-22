@@ -22,6 +22,7 @@ questions:
  - Depuis janvier 2021 sur France 5, quel journaliste présente en semaine l'émission "C ce soir, le débat", en plus de "C politique" le dimanche?
 culture_g_score: 40
 culture_g_justification: "Journaliste politique identifiable par quelques émissions de France 5, mais encore peu incontournable dans la culture générale."
+revue_claude: 2026-12-22
 ---
 ![Image de Karim Rissouli](https://upload.wikimedia.org/wikipedia/commons/c/c9/Karim_Rissouli.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Journaliste politique identifiable par quelques émiss
 
 Quel journaliste français a rejoint l'émission [[C Politique]] sur [[France 5]] en tant que présentateur en [[2016]] ?  
   
-Qui a succédé à [[Bruce Toussaint]] à la présentation de [[C Politique]] ?  
+Quel journaliste, lauréat de la bourse Lauga-Delmas, entre à [[Europe 1]] en 2005 ?
   
-Quel animateur a créé l'émission [[C ce soir]] en [[2020]] sur [[France 5]] ?
+Quel journaliste présente depuis janvier 2021 l'émission de débat d'idées « [[C ce soir]] » sur [[France 5]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Avant de rejoindre [[France Télévisions]], il a travaillé pour [[Canal+]] dan
 Un fait étonnant à propos de [[Karim Rissouli]] est qu'il a débuté sa carrière de journaliste en collaborant avec [[Jean-Michel Blanquer]], l'ancien ministre de l'Éducation nationale, lorsqu'il était étudiant à [[Sciences Po]] Paris. 
 
 Diplômé en 2002 de cet institut prestigieux, sa trajectoire professionnelle exemplaire et ses analyses politiques perspicaces font de lui une figure incontournable du paysage médiatique français.
+
+###### Archives questions
+
+Quel animateur a créé l'émission [[C ce soir]] en [[2020]] sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a succédé à [[Bruce Toussaint]] à la présentation de [[C Politique]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,7 +24,8 @@ verifie_cm034: "2026-11-25"
 revue_claude: 2026-11-25
 ---
 
-![Image de Thot](https://upload.wikimedia.org/wikipedia/commons/f/fa/Lune_Grand_Palais_-_St%C3%A8le_miniature_Paser_et_Thot_-_Louvre_AE_01.jpg)
+![Image de Thot](https://upload.wikimedia.org/wikipedia/commons/6/62/Djehutymooncrown.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fa/Lune_Grand_Palais_-_St%C3%A8le_miniature_Paser_et_Thot_-_Louvre_AE_01.jpg -->
 
 ###### Questions
 

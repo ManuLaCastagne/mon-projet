@@ -25,6 +25,7 @@ creation: cm033
 actualite: 2026
 revue_claude: 2026-12-21
 ---
+![Image de Harry Kane](https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Kane_in_Russia_2.jpg)
 
 ###### Questions
 

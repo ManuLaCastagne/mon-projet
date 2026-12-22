@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Figure majeure de l’Égypte antique, associée à Djéser, à l’architecture, à la médecine et à la divinisation des savants."
 revue_claude: 2026-12-11
 ---
-![Image de Imhotep](https://upload.wikimedia.org/wikipedia/commons/6/6a/Imhotep_Family.png)
+![Image de Imhotep](https://upload.wikimedia.org/wikipedia/commons/8/89/Imhotep-E_3639-IMG_4607-gradient.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6a/Imhotep_Family.png -->
 
 ###### Questions
 
