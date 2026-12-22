@@ -1,11 +1,10 @@
 ---
 description: Brandebourg | Königsberg | Berlin | Vistule | Baltique | Hohenzollern
-latitude: 
-longitude: 
+latitude:
+longitude:
 superficie: 348312
-location: 
+location:
 tags:
-  - GPS_mano
 indice_1:
   - Brandebourg
 indice_2:
@@ -19,9 +18,9 @@ indice_5:
 indice_6:
   - Hohenzollern
 culture_g_score: 84
-culture_g_justification: "Entité historique centrale dans la formation de l’Allemagne, fréquemment liée à Bismarck, au militarisme et aux guerres européennes."
+culture_g_justification: Entité historique centrale dans la formation de l’Allemagne, fréquemment liée à Bismarck, au militarisme et aux guerres européennes.
 ---
-![[Carte_Prusse.png]]
+![[Pasted image 20261222131510.png]]
 
 ###### Questions
 

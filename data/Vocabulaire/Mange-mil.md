@@ -16,7 +16,7 @@ indice_6 :
   - Zonotrichia
 ---
 
-![Image de Mange-mil](https://upload.wikimedia.org/wikipedia/commons/5/50/Mohammad_Gulab_Mangal_USMC-111228-M-PH073-161.jpg)
+
 
 ###### Questions
 
