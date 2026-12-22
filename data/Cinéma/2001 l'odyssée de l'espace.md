@@ -24,8 +24,9 @@ culture_g_score: 100
 culture_g_justification: "Chef-d'œuvre universel de Kubrick, incontournable pour le cinéma, la science-fiction, la musique et l'histoire des techniques."
 revue_claude: 2026-12-14
 ---
-![Image de 2001, l'odyssée de l'espace](https://upload.wikimedia.org/wikipedia/commons/f/f0/Odyss%C3%A9e_de_l%27Espace_2001.jpg)
+![[Pasted image 20261222132959.png]]
 
+![[Pasted image 20261222133049.png]]
 ###### Questions
 
 Quel film réalisé par [[Stanley Kubrick]], sorti en 1968, est une adaptation libre du roman de [[Arthur C. Clarke]] et est considéré comme une œuvre majeure de la science-fiction ?

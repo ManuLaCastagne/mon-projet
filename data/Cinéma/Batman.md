@@ -24,7 +24,7 @@ culture_g_score: 80
 culture_g_justification: "Adaptation emblématique de Burton, rentable pour des questions sur DC, Keaton, le Joker, Gotham et le renouveau du genre."
 revue_claude: 2026-12-14
 ---
-![Image de Batman](https://upload.wikimedia.org/wikipedia/commons/e/e4/San_Diego_Comic-Con_2024_Masquerade_-_Cosplay_of_Batman_3.jpg)
+![[Pasted image 20261222133131.png]]
 
 ###### Questions
 

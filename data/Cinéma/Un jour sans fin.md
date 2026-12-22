@@ -25,7 +25,7 @@ questions:
 culture_g_score: 93
 culture_g_justification: "Comédie culte mondialement connue, associée à Bill Murray, à la Journée de la marmotte, à la boucle temporelle et à de nombreuses références culturelles."
 ---
-![Image de Un jour sans fin](https://upload.wikimedia.org/wikipedia/commons/f/f3/Un_jour_sans_fin_logo.svg)
+![[Pasted image 20261222133601.png]]
 
 ###### Questions
 
