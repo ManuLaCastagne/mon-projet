@@ -1,4 +1,6 @@
 ---
+aliases:
+  - protéine
 culture_g_score: 92
 culture_g_justification: "Notion biologique fondamentale, très transversale et fréquemment exploitable en alimentation, médecine et sciences."
 ---

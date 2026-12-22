@@ -4,6 +4,8 @@ tags:
   - Dracula
   - Bram_Stoker
   - Angleterre
+aliases:
+  - Dracula
 date:
   - 1897/05/26
 debut: 1897
@@ -38,7 +40,7 @@ Quel roman emprunte le nom de son comte au surnom des voïvodes de Valachie [[Vl
 
 ###### Description
 
-Le roman [[Dracula]], publié en 1897 par [[Bram Stoker]], a posé les bases modernes du mythe du vampire en littérature, grâce à son personnage central, le comte [[Dracula]], qui demeure l'une des figures les plus emblématiques de la culture gothique. 
+Le roman [[Dracula (roman)|Dracula]], publié en 1897 par [[Bram Stoker]], a posé les bases modernes du mythe du vampire en littérature, grâce à son personnage central, le comte [[Dracula (roman)|Dracula]], qui demeure l'une des figures les plus emblématiques de la culture gothique. 
 
 Un fait étonnant concernant ce chef-d'œuvre est que [[Bram Stoker]] n'avait jamais visité la Transylvanie, la région où se déroule une grande partie de l'action ; il s'est plutôt inspiré des visites aux bibliothèques de Londres pour rassembler des informations sur la géographie et le folklore. 
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-09
 
 Quel philosophe français refuse en 1964 le [[Prix Nobel de littérature|prix Nobel de littérature]], fidèle à son rejet des honneurs ?
 
-Quel écrivain fait dire à Garcin, dans sa pièce « [[Huis clos]] » (1944) : « L'enfer, c'est les autres » ?
+Quel écrivain fait dire à Garcin, dans sa pièce « [[Huis clos (Sartre)|Huis clos]] » (1944) : « L'enfer, c'est les autres » ?
 
 Quel philosophe publie le roman « [[La Nausée]] » en 1938, puis l'essai « L'Être et le Néant » en 1943 ?
 
@@ -36,4 +36,4 @@ Quel philosophe publie le roman « [[La Nausée]] » en 1938, puis l'essai « L'
 
 [[Jean-Paul Sartre]], né le 21 juin 1905 à Paris et mort le 15 avril 1980 dans la même ville, est un philosophe, écrivain et journaliste français, représentant du courant existentialiste. Il fonde en 1945 la revue « Les Temps modernes », et sa conférence « L'existentialisme est un humanisme », la même année, passe pour le manifeste de ce mouvement.
 
-Son œuvre compte des romans comme « [[La Nausée]] » (1938), des essais philosophiques comme « L'Être et le Néant » (1943), des pièces de théâtre comme « [[Huis clos]] » (1944) et une autobiographie, « Les Mots ». Rejetant les honneurs, il refuse le [[Prix Nobel de littérature|prix Nobel de littérature]] qui lui est décerné le 22 octobre 1964.
+Son œuvre compte des romans comme « [[La Nausée]] » (1938), des essais philosophiques comme « L'Être et le Néant » (1943), des pièces de théâtre comme « [[Huis clos (Sartre)|Huis clos]] » (1944) et une autobiographie, « Les Mots ». Rejetant les honneurs, il refuse le [[Prix Nobel de littérature|prix Nobel de littérature]] qui lui est décerné le 22 octobre 1964.

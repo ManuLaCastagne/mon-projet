@@ -38,7 +38,7 @@ Quel acteur joue le Dr Peter Venkman dans [[SOS Fantômes]] (1984) ?
 
 [[Bill Murray]] est un acteur et humoriste américain né le 21 septembre 1950 à [[Wilmette]], [[Illinois]]. 
 
-Il est devenu une figure emblématique dans le monde du cinéma grâce à ses rôles iconiques dans des films comme "[[Ghostbusters]]" (1984) et "[[Groundhog Day]]" (1993). 
+Il est devenu une figure emblématique dans le monde du cinéma grâce à ses rôles iconiques dans des films comme "[[SOS Fantômes|Ghostbusters]]" (1984) et "[[Groundhog Day]]" (1993). 
 
 Un fait étonnant concernant [[Bill Murray]] est qu'il ne dispose pas d'agent ou de manager, il choisit ses projets en fonction des appels laissés sur une hotline secrète, une pratique qui lui est propre à [[Hollywood]]. 
 

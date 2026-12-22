@@ -4,6 +4,8 @@ tags:
   - France
   - Années_1950
   - XXe
+aliases:
+  - Eddie Barclay 1
 date:
   - 1921/01/26
 debut: 1921

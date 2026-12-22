@@ -44,7 +44,7 @@ Quel site de la réserve des Navajos s'appelle dans leur langue « la vallée de
 
 Fait étonnant : ce site a servi de toile de fond à de nombreux films hollywoodiens, notamment ceux de [[John Ford]] dès 1939, qui ont contribué à populariser la vallée dans le monde entier. 
 
-Bien que [[Monument Valley]] soit souvent associée à [[John Wayne]] et aux films, peu de gens savent qu'elle est intimement liée à la culture des [[Navajo]], qui vivent dans la région depuis des siècles. 
+Bien que [[Monument Valley]] soit souvent associée à [[John Wayne]] et aux films, peu de gens savent qu'elle est intimement liée à la culture des [[Navajos|Navajo]], qui vivent dans la région depuis des siècles. 
 
 Pour les amateurs de records, [[Monument Valley]] est le lieu où se trouve l'un des plus longs plateaux de grès du monde, formé il y a environ 190 millions d'années !
 

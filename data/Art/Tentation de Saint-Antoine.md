@@ -5,6 +5,8 @@ tags:
   - Années_1940
   - XVe
   - QRDLL
+aliases:
+  - La Tentation de Saint-Antoine
 date:
   - 1946/01/00
 debut: 1946

@@ -28,11 +28,11 @@ culture_g_justification: "Plus grand basketteur français de sa génération, tr
 
 ###### Questions
 
-Quel joueur de [[Basketball]] né à [[Bruges]] en 1982 a été le premier Français à remporter un championnat de la [[NBA]] avec les [[San Antonio Spurs]] en 2003 ?
+Quel joueur de [[Basket-ball|Basketball]] né à [[Bruges]] en 1982 a été le premier Français à remporter un championnat de la [[NBA]] avec les [[San Antonio Spurs]] en 2003 ?
 
 Quel athlète a été nommé [[MVP]] des [[Finales NBA]] en 2007 après avoir conduit les [[Spurs]] à la victoire avec l'un des meilleurs pourcentages de tirs de sa carrière ?
 
-Quel ancien joueur professionnel de [[Basketball]] français a été intronisé au [[Naismith Memorial Basketball Hall of Fame]] en 2023 pour ses contributions exceptionnelles sur le terrain ?
+Quel ancien joueur professionnel de [[Basket-ball|Basketball]] français a été intronisé au [[Naismith Memorial Basketball Hall of Fame]] en 2023 pour ses contributions exceptionnelles sur le terrain ?
 
 ###### Description
 

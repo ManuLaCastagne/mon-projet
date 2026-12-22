@@ -23,7 +23,7 @@ indice_6 :
 Quelle plante annuelle, souvent utilisée pour ses fleurs duveteuses de couleur bleue, est connue pour sa capacité à repousser naturellement les moustiques ?
 ###### Description
 
-L'[[Ageratum]] est un genre de plantes de la famille des [[Asteracées]], originaires principalement des régions tropicales et subtropicales d'[[Amérique]]. 
+L'[[Ageratum]] est un genre de plantes de la famille des [[Astéracées]], originaires principalement des régions tropicales et subtropicales d'[[Amérique]]. 
 
 Ces plantes sont souvent appréciées pour leurs fleurs duveteuses de couleur bleue, rose ou blanche, ce qui les rend populaires dans les jardins et les parterres. 
 

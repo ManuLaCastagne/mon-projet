@@ -24,7 +24,7 @@ Quel terme allemand désigne la plante des montagnes d'[[Europe]], aux feuilles 
 
 ###### Description
 
-[[Leontopodium alpinum]], plus communément connu sous le nom d'[[Botanique/Edelweiss]], appartient à la famille botanique des [[Asteracées]].  
+[[Leontopodium alpinum]], plus communément connu sous le nom d'[[Botanique/Edelweiss]], appartient à la famille botanique des [[Astéracées]].  
 
 Cette plante emblématique trouve principalement son origine dans les régions montagneuses d'Europe, notamment les Alpes et les Carpates.  
 

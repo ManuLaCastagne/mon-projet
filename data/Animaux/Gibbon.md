@@ -27,7 +27,7 @@ Comment appelle-t-on couramment les primates de la famille des hylobatidés, aux
 
 ###### Description
 
-Le [[Gibbon]] est un [[primate]] appartenant à la famille des [[Hylobatidés]] et son nom scientifique est _Hylobatidae_ dans l'ordre des [[Primates]], souvent désigné sous le nom vernaculaire de « singe sans queue » pour sa silhouette particulière.
+Le [[Gibbon]] est un [[Primates|primate]] appartenant à la famille des [[Hylobatidés]] et son nom scientifique est _Hylobatidae_ dans l'ordre des [[Primates]], souvent désigné sous le nom vernaculaire de « singe sans queue » pour sa silhouette particulière.
 
 On trouve le [[Gibbon]] principalement dans les régions forestières d'[[Asie du Sud-Est]], notamment dans des pays tels que la [[Thaïlande]], l'[[Indonésie]], et la [[Malaisie]].
 

@@ -28,7 +28,7 @@ culture_g_justification: "Acteur majeur de la fin de l’apartheid et lauréat d
 
 ###### Questions
 
-Quel président sud-africain a reçu le [[prix Nobel de la paix]] en [[1993]] avec [[Nelson Mandela]] pour leur rôle dans la fin de l'[[apartheid]] en [[Afrique du Sud]] ? <!-- score: 1 -->
+Quel président sud-africain a reçu le [[prix Nobel de la paix]] en [[1993]] avec [[Nelson Mandela]] pour leur rôle dans la fin de l'[[Apartheid|apartheid]] en [[Afrique du Sud]] ? <!-- score: 1 -->
 
 Qui a officiellement annoncé la libération de [[Nelson Mandela]] après 27 ans de détention en [[1990]], marquant un tournant majeur dans la politique sud-africaine ?
 

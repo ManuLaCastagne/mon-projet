@@ -37,7 +37,7 @@ Quel écrivain franco-mauricien, né à Nice en 1940, publie « Désert » en 19
 
 Cet auteur prolifique a publié son premier roman, "_Le Procès-verbal_", en 1963, à seulement 23 ans, lequel a remporté le [[Prix Renaudot]] la même année. 
 
-Un fait peu connu est que Le Clézio a passé une partie de sa jeunesse au [[Nigéria]], vivant au contact des peuples autochtones, ce qui a profondément influencé son œuvre. 
+Un fait peu connu est que Le Clézio a passé une partie de sa jeunesse au [[Nigeria|Nigéria]], vivant au contact des peuples autochtones, ce qui a profondément influencé son œuvre. 
 
 Il est également l'un des rares écrivains à avoir participé à des missions de l'[[UNICEF]], notamment en [[Mexique]] et [[Panama]], pour défendre les droits des enfants et des indigènes, alliant ainsi littérature et engagement humanitaire.
 

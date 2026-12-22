@@ -32,13 +32,13 @@ revue_claude: 2026-12-20
 
 Quel écrivain irlandais, né en 1847 à [[Clontarf]] près de [[Dublin]], est mort à Londres en 1912 ?
 
-Quel auteur de ''[[Dracula]]'', ami de l'acteur [[Henry Irving]], a été administrateur du [[Lyceum Theatre (Londres)|Lyceum Theatre]] de Londres ?
+Quel auteur de ''[[Dracula (roman)|Dracula]]'', ami de l'acteur [[Henry Irving]], a été administrateur du [[Lyceum Theatre (Londres)|Lyceum Theatre]] de Londres ?
 
 Quel auteur a travaillé dix ans sur un roman dont le titre reprend le surnom du voïvode valaque [[Vlad l'Empaleur|Vlad Tepes]] ?
 
 ###### Description
 
-[[Bram Stoker]], né en 1847 à [[Clontarf]], un quartier de [[Dublin]], est surtout connu pour son roman emblématique, "[[Dracula]]", publié pour la première fois en 1897. 
+[[Bram Stoker]], né en 1847 à [[Clontarf]], un quartier de [[Dublin]], est surtout connu pour son roman emblématique, "[[Dracula (roman)|Dracula]]", publié pour la première fois en 1897. 
 
 Avant sa carrière littéraire, Stoker a travaillé pendant près de 27 ans comme manager de [[Henry Irving]], un des acteurs les plus célèbres de son époque, au [[Lyceum Theatre]] de [[Londres]]. 
 

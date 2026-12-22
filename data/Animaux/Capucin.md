@@ -30,7 +30,7 @@ Quel primate, apparu pour la première fois sous forme de personnage dans le cé
 
 ###### Description
 
-Le capucin est un [[primate]] du Nouveau Monde appartenant à la famille des [[Cebidae]], renommé pour son intelligence et sa capacité à utiliser des outils, un trait qu'il partage avec très peu de primates. 
+Le capucin est un [[Primates|primate]] du Nouveau Monde appartenant à la famille des [[Cebidae]], renommé pour son intelligence et sa capacité à utiliser des outils, un trait qu'il partage avec très peu de primates. 
 
 On trouve ces singes principalement dans les forêts tropicales d'Amérique centrale et du Sud, où ils intègrent des groupes sociaux complexes et peuvent vivre jusqu'à une quarantaine d'années en captivité. 
 

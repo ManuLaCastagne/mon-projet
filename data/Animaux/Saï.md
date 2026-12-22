@@ -28,7 +28,7 @@ Quel est le type de rhinocéros qui figure parmi les espèces en danger critique
 
 ###### Description
 
-Le [[Saï]], connu scientifiquement sous le nom de ''[[Pithecia]]'', est un [[primate]] de l'ordre des [[Primates]] et appartient à la famille des [[Pitheciidae]]. 
+Le [[Saï]], connu scientifiquement sous le nom de ''[[Pithecia]]'', est un [[Primates|primate]] de l'ordre des [[Primates]] et appartient à la famille des [[Pitheciidae]]. 
 
 Ce singe à face nue évolue principalement dans les forêts tropicales du [[Bassins de l'Amazone]] en [[Amérique du Sud]]. 
 

@@ -2,6 +2,8 @@
 tags: 
   - DCDL
   - Histoire
+aliases:
+  - Cafetan
 indice_1 : 
   - Vêtement traditionnel
 indice_2 : 

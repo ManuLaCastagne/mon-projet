@@ -4,6 +4,8 @@ tags:
   - France
   - Années_1790
   - XVIIIe
+aliases:
+  - Philippe Egalité
 debut: 1747
 fin: 1793
 indice_1:

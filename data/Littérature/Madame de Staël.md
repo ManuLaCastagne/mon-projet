@@ -36,6 +36,8 @@ Quelle femme de lettres, jugée gênante par [[Napoléon Bonaparte]], s'est inst
 
 Qui est cette femme de lettres née en 1766, célèbre pour ses salons littéraires et ses œuvres, notamment le roman "Corinne ou l'Italie" publié en 1807 ?
 
+Qui est née sous le nom d'[[Anne-Louise Germaine Necker]] le 22 avril 1766 et est devenue une figure centrale du groupe intellectuel connu sous le nom de [[Coppet]] ?
+
 ###### Description
 
 [[Madame de Staël]], née [[Anne-Louise-Germaine Necker]], a vu le jour en 1766 à [[Paris]], et elle est devenue une figure emblématique du mouvement littéraire romantique en France. 
@@ -51,3 +53,19 @@ Elle a écrit plusieurs ouvrages majeurs, parmi lesquels « De l'Allemagne », p
 Quel écrivain, connue pour son influence sur le [[romantisme]], a publié en 1807 l'ouvrage "De l'Allemagne" qui a été censuré par [[Napoléon Bonaparte]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle autrice a participé activement à la vie intellectuelle et politique de son temps malgré l'exil imposé par [[Napoléon Bonaparte]] en 1810 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle romancière a écrit [[De l'Allemagne]], livre publié en 1813, qui a joué un rôle crucial dans l'introduction de la littérature allemande en France ? <!-- fusion 2026-12-22 : reprise de « Madame de Stael », écartée à la main -->
+
+Quel écrivain a été exilé par [[Napoléon Bonaparte]] en 1803 pour ses idées politiques et ses écrits influents sur la société et la politique ? <!-- fusion 2026-12-22 : reprise de « Madame de Stael », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Madame de Stael » -->
+
+[[Madame de Staël]], de son nom complet [[Anne-Louise-Germaine Necker]], est née en 1766 et est une figure emblématique de la littérature romantique française. 
+
+Fille de [[Jacques Necker]], ministre des Finances de [[Louis XVI]], elle fut une intellectuelle influente qui a encouragé la diffusion des idées des [[Lumières]]. 
+
+Fait étonnant, en 1810, elle parvint, malgré l’hostilité de [[Napoléon Bonaparte]] à son égard, à publier clandestinement son œuvre monumentale, "De l'Allemagne", qui fut un véritable succès littéraire et un acte de défiance politique. 
+
+En 1817, elle décède à Paris, mais son influence a perduré, marquant durablement les cercles littéraires européens malgré son exil forcé par Napoléon.

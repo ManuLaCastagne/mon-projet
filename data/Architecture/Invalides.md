@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Invalides 1
 latitude: 48.8601723
 longitude: 2.314497
 location: 48.8601723,2.314497

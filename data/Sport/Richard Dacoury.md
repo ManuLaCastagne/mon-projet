@@ -28,11 +28,11 @@ culture_g_justification: "Figure importante du basket français et de Limoges, m
 
 ###### Questions
 
-Quel joueur de [[Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ?
+Quel joueur de [[Basket-ball|Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ?
 
 Qui est cet ancien joueur de [[basket-ball]] français ayant été capitaine de l'équipe de [[Limoges CSP]] lors de leur victoire en [[Euroligue]] en [[1993]] ?
 
-Quel ancien joueur professionnel de [[Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 -->
+Quel ancien joueur professionnel de [[Basket-ball|Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 -->
 
 ###### Description
 

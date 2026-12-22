@@ -26,7 +26,7 @@ culture_g_justification: "Fleur de jardin connue pour ses couleurs et ses papill
 
 ###### Description
 
-La [[Zinnia]] est une plante du genre [[Zinnia]] et appartient à la famille botanique des [[Asteracées]]. 
+La [[Zinnia]] est une plante du genre [[Zinnia]] et appartient à la famille botanique des [[Astéracées]]. 
 
 Originaire principalement du Mexique, la zinnia se distingue par ses fleurs aux couleurs vives et éclatantes, et elle fleurit principalement en été et en automne. 
 

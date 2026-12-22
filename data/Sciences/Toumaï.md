@@ -35,7 +35,7 @@ Dans quel fossile découvert en [[2001]] au [[Tchad]] a-t-on trouvé des caract�
 
 ###### Description
 
-[[Toumaï]], dont le nom scientifique est Sahelanthropus tchadensis, est un fossile de [[primate]] découvert en 2001 par une équipe menée par [[Michel Brunet]] dans le désert du [[Djourab]], au nord du [[Tchad]]. 
+[[Toumaï]], dont le nom scientifique est Sahelanthropus tchadensis, est un fossile de [[Primates|primate]] découvert en 2001 par une équipe menée par [[Michel Brunet]] dans le désert du [[Djourab]], au nord du [[Tchad]]. 
 
 Il est estimé que ce crâne date d'environ 7 millions d'années, faisant de [[Toumaï]] l'un des plus anciens représentants connus de la lignée humaine.
 

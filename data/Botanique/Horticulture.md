@@ -26,7 +26,7 @@ culture_g_justification: "Discipline assez large touchant agriculture, jardins, 
 
 ###### Description
 
-L'horticulture, bien qu'elle ne porte pas un nom scientifique unique en tant que discipline, englobe la culture des plantes à des fins ornementales ou de consommation, souvent issues des familles botaniques des [[Rosacées]], [[Fabacées]] ou [[Asteracées]], et tire ses origines de l'agriculture primitive pratiquée sur tous les continents. 
+L'horticulture, bien qu'elle ne porte pas un nom scientifique unique en tant que discipline, englobe la culture des plantes à des fins ornementales ou de consommation, souvent issues des familles botaniques des [[Rosacées]], [[Fabacées]] ou [[Astéracées]], et tire ses origines de l'agriculture primitive pratiquée sur tous les continents. 
 
 Parmi les plantes couramment cultivées, on trouve la rose (Rosa), qui fleurit principalement au printemps et en été, porte le surnom de "reine des fleurs" et symbolise l'amour en langage floral. 
 

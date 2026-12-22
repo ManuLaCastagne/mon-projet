@@ -22,7 +22,7 @@ indice_6 :
 
 Quelle couche de cellules, souvent riche en protéines, est située sous le [[tégument]] dans certaines graines, comme celles de [[blé]] et de [[maïs]] ?  
   
-Quel composant du grain de [[céréales]] contribue à la teneur en fibres et en [[protéine]] de la farine complète ?  
+Quel composant du grain de [[céréales]] contribue à la teneur en fibres et en [[Protéines|protéine]] de la farine complète ?  
   
 Quelle partie des graines est analysée pour ses implications nutritives et technologiques dans l'industrie agro-alimentaire ?
 

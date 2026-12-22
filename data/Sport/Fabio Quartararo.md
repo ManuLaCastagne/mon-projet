@@ -32,7 +32,7 @@ Quel pilote français est devenu champion du monde de [[MotoGP]] pour la premiè
 
 Quel coureur a mis fin à la domination de [[Marc Marquez]] en remportant le championnat [[MotoGP]] en 2021 ?
 
-Qui est le premier Français à avoir remporté le titre de champion du monde en [[MotoGP]] depuis l'ère moderne des [[Grand Prix]] de moto ?
+Qui est le premier Français à avoir remporté le titre de champion du monde en [[MotoGP]] depuis l'ère moderne des [[Grand Prix (formule 1)|Grand Prix]] de moto ?
 
 ###### Description
 

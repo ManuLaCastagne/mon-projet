@@ -24,7 +24,7 @@ Quelle plante, également appelée [[graine à perroquets]], est cultivée pour 
 
 ###### Description
 
-Le [[Tournesol]], dont le nom scientifique est *Helianthus annuus*, appartient à la famille botanique des [[Asteracées]] et trouve son origine en [[Amérique du Nord]].  
+Le [[Tournesol]], dont le nom scientifique est *Helianthus annuus*, appartient à la famille botanique des [[Astéracées]] et trouve son origine en [[Amérique du Nord]].  
   
 Reconnu pour sa haute tige et ses grandes fleurs jaunes qui suivent la course du soleil, le tournesol fleurit généralement en été et est aussi connu sous le nom de "soleil", symbolisant l'adoration et la loyauté en langage des fleurs.  
   

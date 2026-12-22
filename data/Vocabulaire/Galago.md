@@ -26,7 +26,7 @@ Quel animal est parfois appelé "[[bush baby]]" en raison de son cri distinctif 
 
 ###### Description
 
-Le terme "galago" désigne un petit [[primate]] nocturne connu pour ses grands yeux et ses capacités de saut impressionnantes. 
+Le terme "galago" désigne un petit [[Primates|primate]] nocturne connu pour ses grands yeux et ses capacités de saut impressionnantes. 
 
 Ces créatures sont principalement endémiques à [[Afrique]] subsaharienne, où elles habitent les forêts tropicales. Le galago est parfois appelé "[[bush baby]]" en raison de son cri distinctif qui évoque les pleurs d'un bébé humain. 
 

@@ -28,7 +28,7 @@ Quel animal possède des canines pouvant mesurer jusqu'à 6,5 centimètres, fais
 
 ###### Description
 
-Le [[Mandrill]] est un [[primate]] distinctif reconnu pour la vivacité de ses couleurs et sa présence exclusive dans les forêts tropicales d'Afrique centrale, principalement au [[Gabon]], au [[Cameroun]], et en [[Guinée équatoriale]].  
+Le [[Mandrill]] est un [[Primates|primate]] distinctif reconnu pour la vivacité de ses couleurs et sa présence exclusive dans les forêts tropicales d'Afrique centrale, principalement au [[Gabon]], au [[Cameroun]], et en [[Guinée équatoriale]].  
 
 Avec son visage orné de bandes bleues et rouges, le [[Mandrill]] est souvent considéré comme l'un des mammifères les plus colorés au monde.  
 

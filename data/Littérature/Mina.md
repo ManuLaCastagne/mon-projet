@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle héroïne de [[Dracula]] de [[Bram Stoker]], née Murray, épouse [[Jonathan Harker]] ?
+Quelle héroïne de [[Dracula (roman)|Dracula]] de [[Bram Stoker]], née Murray, épouse [[Jonathan Harker]] ?
 
 ###### Description
 

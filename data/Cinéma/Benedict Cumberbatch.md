@@ -38,4 +38,4 @@ Ce film, produit au [[Royaume-Uni]], raconte l'histoire du mathématicien [[Alan
 
 Le film a été acclamé pour sa reconstitution historique et la performance de Cumberbatch, recevant huit nominations aux [[Oscars]], y compris pour [[Meilleur acteur]].
 
-[[Cumberbatch]] a également interprété le rôle du [[Docteur Strange]] dans l'univers cinématographique [[Marvel]], un personnage clé populaire pour ses pouvoirs mystiques et visuels impressionnants, dont le film original est sorti en [[2016]].
+[[Cumberbatch]] a également interprété le rôle du [[Doctor Strange|Docteur Strange]] dans l'univers cinématographique [[Marvel]], un personnage clé populaire pour ses pouvoirs mystiques et visuels impressionnants, dont le film original est sorti en [[2016]].
