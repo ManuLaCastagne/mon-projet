@@ -26,7 +26,7 @@ culture_g_justification: "Le karité est une référence rentable grâce à ses 
 
 ###### Description
 
-[[Karité]], dont le nom scientifique est [[Vitellaria paradoxa]], appartient à la famille botanique des [[Sapotacée|Sapotacées]] et est originaire des savanes arborées de l'[[Afrique de l'Ouest]].  
+[[Karité]], dont le nom scientifique est [[Vitellaria paradoxa]], appartient à la famille botanique des [[Sapotacées]] et est originaire des savanes arborées de l'[[Afrique de l'Ouest]].  
 
 La floraison du karité a lieu pendant la saison sèche, et l'arbre est souvent surnommé "arbre à beurre" en raison de l'huile précieuse extraite de ses noix, largement utilisée en cosmétique et en gastronomie.  
 

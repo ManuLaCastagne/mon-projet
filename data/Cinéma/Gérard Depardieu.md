@@ -25,9 +25,6 @@ indice_6 :
 culture_g_score: 97
 culture_g_justification: "Figure incontournable du cinéma français et international, liée à de nombreux films, réalisateurs, récompenses et épisodes biographiques."
 revue_claude: 2026-11-23
-
-questions:
- - En 1991, il joue le même personnage que son fils Guillaume dans...
 ---
 ![Image de Gérard Depardieu](https://upload.wikimedia.org/wikipedia/commons/4/4c/Star_of_G%C3%A9rard_Depardieu_on_walk_of_Actor%27s_Fame_of_Vyborg.jpg)
 

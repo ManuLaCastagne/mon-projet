@@ -4,8 +4,6 @@ tags:
   - None
   - Années_1950
   - XXe
-aliases:
-  - Grand Prix
 debut: 1950
 fin: 
 indice_1 : 

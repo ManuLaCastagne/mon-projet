@@ -1,26 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Basilique majeure de Rome et siège historique de l’évêque de Rome, Saint-Jean-de-Latran apparaît régulièrement dans les questions religieuses et historiques."
-
-latitude: 41.8858494
-longitude: 12.5055874
-location: 41.8858494,12.5055874
-debut: 324
-fin: 1735
-indice_1:
-  - Rome
-indice_2:
-  - basilique
-indice_3:
-  - cathédrale du pape
-indice_4:
-  - église mère de l'Église catholique
-indice_5:
-  - façade néoclassique
-indice_6:
-  - cloître médiéval
 ---
-![Image de Saint-Jean-de-Latran](https://upload.wikimedia.org/wikipedia/commons/f/f4/Passage_Saint_Jean_de_Latran._D.57.jpg)
 
 ###### Questions
 

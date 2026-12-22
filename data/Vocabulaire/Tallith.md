@@ -23,6 +23,9 @@ indice_6 :
 ###### Questions
 
 Quel est le châle rituel porté par les hommes juifs lors des prières, souvent blanc avec des rayures bleues ou noires, utilisé pour recouvrir la tête, qui est souvent caractérisé par des franges aux coins appelées [[tsitsit]] ? <!-- score: 4 -->
+
+Quel châle rituel de la [[religion juive]], portant à ses 4 coins les franges appelées [[tsitsit]], notamment utilisé pour les offices du matin ?
+
 ###### Description
 
 Le "Tallith" est un vêtement rituel dans la tradition juive, souvent porté lors des prières du matin et des cérémonies religieuses. Il s'agit généralement d'un châle rectangulaire en laine ou en soie, orné de franges appelées "tzitzit", conformément au commandement biblique mentionné dans le Livre des [[Nombres]]. 

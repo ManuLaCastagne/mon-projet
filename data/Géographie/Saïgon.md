@@ -16,20 +16,16 @@ indice_1 :
 indice_2 : 
   - Hô-Chi-Minh-Ville
 indice_3 : 
-  - Fleuve Saïgon
+  - fleuve du sud du Vietnam
 indice_4 : 
   - Districts urbains
 indice_5 : 
-  - Notre-Dame de Saïgon
+  - cathédrale Notre-Dame et poste centrale
 indice_6 : 
   - Marché Ben Thanh
 culture_g_score: 80
 culture_g_justification: "Saïgon est une référence fréquente de l’histoire de la guerre du Vietnam, de la colonisation française et de l’évolution politique vietnamienne."
-
-questions:
- - En 1859, quelle ville asiatique est prise par des troupes franco-espagnoles avant de devenir le siège du gouvernement de la Cochinchine?
 ---
-![Image de Saïgon](https://upload.wikimedia.org/wikipedia/commons/6/62/Adarga_%28Nymphaea_alba%29%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.jpg)
 ![[Carte_Saigon.png]]
 
 ###### Questions

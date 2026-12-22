@@ -23,11 +23,6 @@ indice_6 :
 culture_g_score: 80
 culture_g_justification: "Figure importante du cinéma français grâce à La Haine, ses rôles d’acteur et plusieurs réalisations marquantes."
 revue_claude: 2026-12-15
-
-date:
-  - 1967/08/03
-questions:
-  - Dans le film "Un illustre inconnu" de Mathieu Delaporte sorti en 2014, quel acteur incarne un homme qui prend l'apparence des personnages qu'il rencontre ?
 ---
 
 ![Image de Mathieu Kassovitz](https://upload.wikimedia.org/wikipedia/commons/5/54/Mathieu_Kassovitz_Cannes_2017.jpg)
