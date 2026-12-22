@@ -22,6 +22,7 @@ questions:
  - Chaîne publique ayant pour slogan "Regardons autrement". J'ai été créée en 2005 et j'ai rejoint la TNT en 2010. Programmant "Les petits plats de Babeth" ou la série "Les îles d'en face"...
 culture_g_score: 52
 culture_g_justification: "Chaîne publique liée à l’outre-mer et à sa disparition de la TNT, intéressante mais moins centrale que les principales chaînes nationales."
+revue_claude: 2026-12-22
 ---
 
 ![Image de France Ô](https://upload.wikimedia.org/wikipedia/commons/4/46/France_%C3%94_2018.svg)
@@ -30,9 +31,9 @@ culture_g_justification: "Chaîne publique liée à l’outre-mer et à sa dispa
 
 Quelle chaîne de télévision, lancée en [[2005]], faisait partie du groupe [[France Télévisions]] et était dédiée à la diversité et à l'outre-mer français avant d'être fermée en [[2020]] ?
 
-Quel canal, reconnu pour avoir diffusé des programmes comme "Les Témoins d'Outre-mer" et "Archipels", a cessé d'émettre définitivement sur la TNT le 31 août [[2020]] ?
+Quelle chaîne de télévision de service public succède sur le câble et le satellite à la chaîne RFO Sat ?
 
-Quel réseau de télévision français, symbolisé par une programmation visant à promouvoir les cultures des départements et territoires d'outre-mer, a été créé en [[2005]] et a tiré sa révérence au profit de contenus numériques sur le site du groupe [[France Télévisions]] ? <!-- score: 9 -->
+Quelle chaîne de télévision consacrée à la France d'outre-mer appartient au réseau La 1re de [[France Télévisions]] ?
 
 ###### Description
 
@@ -43,3 +44,9 @@ Elle appartenait au groupe [[France Télévisions]] et était dédiée à promou
 Un fait étonnant est que cette chaîne a été lancée à l'occasion de l'année des "Outre-mer" proclamée par [[Jacques Chirac]] en [[2005]], ce qui souligne l'importance politique et culturelle accordée par le gouvernement français à cette initiative. 
 
 Malgré ses objectifs ambitieux, [[France Ô]] a connu des audiences relativement basses, ce qui a mené à sa fermeture le 31 août [[2020]].
+
+###### Archives questions
+
+Quel canal, reconnu pour avoir diffusé des programmes comme "Les Témoins d'Outre-mer" et "Archipels", a cessé d'émettre définitivement sur la TNT le 31 août [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réseau de télévision français, symbolisé par une programmation visant à promouvoir les cultures des départements et territoires d'outre-mer, a été créé en [[2005]] et a tiré sa révérence au profit de contenus numériques sur le site du groupe [[France Télévisions]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
