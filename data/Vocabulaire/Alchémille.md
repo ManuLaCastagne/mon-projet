@@ -1,18 +1,5 @@
 ---
-indice_1 : 
-  - Rosacées
-indice_2 : 
-  - Plante médicinale
-indice_3 : 
-  - Rosette de feuilles
-indice_4 : 
-  - Eau céleste
-indice_5 : 
-  - Herboristerie
-indice_6 : 
-  - Alchimie
 ---
-![Image de Alchémille](https://upload.wikimedia.org/wikipedia/commons/9/93/2020_year._Herbarium._Alchemilla_vulgaris._img-007.jpg)
 
 ###### Questions
 

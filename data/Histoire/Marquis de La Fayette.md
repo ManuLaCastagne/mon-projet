@@ -35,8 +35,6 @@ Quel [[aristocrate]] a navigué vers l'[[Amérique]] en [[1777]] sans permission
 
 Qui a été nommé [[commandant de la Garde nationale]] de [[Paris]] en [[1789]] après la [[prise de la Bastille]] ?
 
-Quel militaire français a été invité par [[Histoire/Thomas Jefferson]] à poser la première pierre de l'[[Université de Virginie]] en raison de son statut d'ami proche des [[Pères fondateurs américains]] pendant et après la [[Révolution]] ?
-
 ###### Description
 
 Le [[Marquis de La Fayette]], également connu sous le nom de [[Gilbert du Motier]], est un aristocrate français né en [[1757]] célèbre pour son rôle crucial dans la [[Révolution américaine]] en tant qu’allié de [[George Washington]]. 
@@ -64,3 +62,5 @@ Revenu en France, il a également joué un rôle important lors de la [[Révolut
 Quel jeune aristocrate français, né en [[1757]], a joué un rôle crucial dans la [[Révolution américaine]] en rejoignant les troupes du [[général George Washington]] à l'âge de 19 ans ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
 
 Quel héros de la [[Révolution américaine]] a été nommé général dans l'armée continentale des [[États-Unis]] avant même la déclaration d'indépendance du pays en [[1777]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
+
+Quel militaire français a été invité par [[Histoire/Thomas Jefferson]] à poser la première pierre de l'[[Université de Virginie]] en raison de son statut d'ami proche des [[Pères fondateurs américains]] pendant et après la [[Révolution]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->

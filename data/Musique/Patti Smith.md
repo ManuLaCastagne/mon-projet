@@ -6,7 +6,7 @@ tags:
   - XXe
 aliases:
   - Patty Smith
-debut: 1946
+debut: 
 fin: 
 indice_1 : 
   - Horses
@@ -23,11 +23,6 @@ indice_6 :
 culture_g_score: 72
 culture_g_justification: "Figure fondatrice du punk, à la fois musicienne, poète et écrivaine, permettant des questions sur plusieurs pans de la culture contemporaine."
 revue_claude: 2026-12-19
-
-date:
-  - 1946/12/30
-questions:
- - Dès la fin des années 60, quelle chanteuse de rock américaine, interprète de l'album "Horses", a inspiré le photographe Robert Mapplethorpe?
 ---
 ![Image de Patti Smith](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
 

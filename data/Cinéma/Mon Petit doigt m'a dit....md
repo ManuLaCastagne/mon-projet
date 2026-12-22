@@ -16,22 +16,7 @@ questions:
  - En 2005, quel film de Pascal Thomas, avec André Dussollier et Catherine Frot…
 culture_g_score: 31
 culture_g_justification: "Film policier français relativement confidentiel, principalement utile pour une question sur Pascal Thomas, Agatha Christie ou son casting."
-
-debut: 2005
-indice_1 : 
-  - Hercule Poirot
-indice_2 : 
-  - Agatha Christie
-indice_3 : 
-  - Belisaire Beresford
-indice_4 : 
-  - Prudence Beresford
-indice_5 : 
-  - meurtre mystérieux
-indice_6 : 
-  - enquête policière
 ---
-![Image de Mon Petit doigt m'a dit...](https://upload.wikimedia.org/wikipedia/commons/6/6c/Mon_petit_doigt_m%27a_dit.jpg)
 Question : En 2005, quel film de [[Pascal Thomas]], avec [[André Dussollier]] et Catherine Frot…
 
 

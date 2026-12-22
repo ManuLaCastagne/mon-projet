@@ -14,13 +14,13 @@ indice_5 :
   - Points de contrôle
 indice_6 : 
   - Voitures électriques
-
-culture_g_score: 44
 ---
 
 ![Image de Stop-and-go](https://upload.wikimedia.org/wikipedia/commons/6/6d/Logo_Mader_Stop_and_Go_Mtb_Team.png)
 
 ###### Questions
+
+En [[Formule 1]], quelle pénalité obligeant le pilote à passer par la ligne des stands et à s'arrêter 10 secondes, est désignée par un anglicisme?
 
 ###### Description
 
