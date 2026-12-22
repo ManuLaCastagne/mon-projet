@@ -44,8 +44,8 @@ METIERS = {"écrivain": "Écrivains", "acteur": "Acteurs et actrices", "musicien
            "sportif": "Sportifs", "artiste": "Artistes", "homme politique": "Personnalités politiques", "scientifique": "Scientifiques",
            "philosophe": "Philosophes", "journaliste": "Journalistes", "militaire": "Militaires", "dessinateur": "Dessinateurs",
            "compositeur": "Compositeurs", "peintre": "Peintres", "architecte": "Architectes", "explorateur": "Explorateurs"}
-THEME_NATURE = {"film": ("Cinéma",), "série": ("Cinéma", "Télévision"), "œuvre écrite": ("Littérature",), "œuvre musicale": ("Musique",)}
-NATURES = {"film": "Films", "série": "Séries", "œuvre écrite": "Livres", "œuvre musicale": "Chansons et œuvres musicales"}
+THEME_NATURE = {"film": ("Cinéma",), "série": ("Télévision",), "œuvre écrite": ("Littérature",), "œuvre musicale": ("Musique",)}
+NATURES = {"film": "Films", "série": "Séries et émissions", "œuvre écrite": "Livres et bandes dessinées", "œuvre musicale": "Chansons et œuvres musicales"}
 
 
 def questions_par_fiche(data: str) -> dict:
@@ -99,8 +99,8 @@ def proposer(racine: str, minimum: int = 8) -> list[dict]:
             G[("wikidata", "decennie", nat, str(v["annee"])[:3] + "0")].add(k)
         for a in (v.get("auteurs") or []) + (v.get("realisateurs") or []):
             G[("wikidata", "auteur", nat or "œuvre", a)].add(k)
-        if nat in NATURES:
-            for t in nq[k]["tags"]:
+        if nat in NATURES and not v.get("annee"):  # une seule décennie par œuvre : Wikidata d'abord, sinon les tags
+            for t in nq[k]["tags"][:1]:
                 G[("tags", "decennie", nat, t[7:10] + "0")].add(k)
     out, vus = [], set()
     for cle, membres in G.items():

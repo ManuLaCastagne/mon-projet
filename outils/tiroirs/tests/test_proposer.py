@@ -34,7 +34,7 @@ def test_proposer_et_ecrire(tmp_path):
     noms = {o["nom"]: o for o in props}
     assert set(noms) == {"Écrivains russes", "Films des années 1980"}
     assert len(noms["Écrivains russes"]["membres"]) == 9  # ni la fiche sans question, ni celle « à trancher »
-    assert noms["Films des années 1980"]["sources"] == ["tags", "wikidata"]  # même tiroir par les deux sources : réuni
+    assert noms["Films des années 1980"]["sources"] == ["wikidata"]  # une seule décennie par œuvre (Wikidata d abord)
     assert "Écrivains russes" in pr.rapport(props)
     faits = pr.ecrire(str(tmp_path), props, [noms["Écrivains russes"]["id"]], "2026-12-22")
     t = open(faits[0], encoding="utf-8").read()
