@@ -330,3 +330,19 @@ Pour chaque demande, dans l'ordre du ticket :
 4. Contrôles (YAML, fuites, tournures d'IA, doublons, construction de culture-max), QA par un agent séparé, PR dédiée
    `cm033/creations-AAAA-MM-JJ`.
 5. Compte rendu dans le ticket, ligne par ligne : créée (chemin), complétée (chemin), existe déjà (chemin), ou question au PO.
+
+## Fusion des doublons et renommages (CM-071, décision du PO du 22/12/2026)
+
+Outil : `fusionner.py` (documentation en tête du fichier). Règles :
+- Nom gardé : le titre français, la VO en alias ; l'orthographe correcte. Pour une série de films sans titre exact, Claude
+  choisit le nom (ex. « La 7e Compagnie »).
+- Même concept rangé dans deux thèmes : on garde le thème qui porte le plus de questions, sauf que **Géographie et
+  Architecture l'emportent toujours** (localisation à conserver). Les vrais homonymes ne sont pas fusionnés : ils sont
+  renommés avec une précision entre parenthèses (« Garou (chanteur) ») avec `renommer.py`.
+- La fiche absorbée est déplacée dans `archives/fusions/<Thème>/`, jamais supprimée. Chaque fusion et chaque renommage
+  sont inscrits dans `outils/nettoyage/renommages.json` (sur `main`, avec les fiches) : culture-max y reporte l'historique
+  de l'appareil (CM-070). Ne jamais modifier ce fichier à la main.
+- Les questions reprises gardent leur texte. Le script écarte les doublons évidents ; Claude relit chaque fiche fusionnée
+  et écarte les doublons de sens avec `--ecarter` (rangs dans l'absorbée), puis un agent QA séparé relit le lot.
+- Lots de fusion sur une branche `cm071/fusions-<date>`, base `main` ; fusion selon la règle des PR de fiches.
+
