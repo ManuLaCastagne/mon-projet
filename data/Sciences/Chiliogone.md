@@ -35,8 +35,10 @@ Quel polygone possède 1 000 côtés, souvent cité dans des discussions philoso
 
 Dans le domaine de la topologie, quel polytope simple à définir par le nombre de ses côtés a été discuté par le mathématicien [[Rolf Schock]] en [[1964]] pour illustrer des concepts clés de visualisation mentale ?
 
-Quel terme, utilisé à plusieurs reprises par [[Descartes]] dans ses "[[Méditations métaphysiques]]", désigne un polygone à 1000 angles  et à 1000 côtés?
-
 ###### Description
 
 Le terme **chiliogone** désigne une figure géométrique polygonale ayant mille côtés. Le concept de chiliogone a été popularisé par le philosophe [[René Descartes]], né à [[La Haye en Touraine]] en 1596, qui l'utilisait pour explorer les limites de la perception humaine face aux figures complexes. Fait étonnant, bien que le chiliogone soit théoriquement possible à dessiner, la différence entre un chiliogone et un cercle est imperceptible à l'œil nu, ce qui défie les capacités humaines normales de visualisation et d'illustration précise. Historiquement, le chiliogone est souvent cité dans des questions de culture générale, et sa compréhension trouve son utilité dans les implications philosophiques et mathématiques qui fascinent les amateurs de théories abstraites.
+
+###### Archives questions
+
+Quel terme, utilisé à plusieurs reprises par [[Descartes]] dans ses "[[Méditations métaphysiques]]", désigne un polygone à 1000 angles  et à 1000 côtés? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->

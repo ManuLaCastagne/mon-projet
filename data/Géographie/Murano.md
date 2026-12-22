@@ -37,8 +37,6 @@ Sur quelle île le Sénat de Venise oblige-t-il les verriers, en 1291, à instal
 
 Sur quelle île située au nord-est de [[Venise]], renommée pour ses souffleurs de verre, a été inventée la technique du verre en filigrane au [[XVIe siècle]] ?
 
-Sur quelle île située au nord de [[Venise]] fabrique-on des objets en verre de qualité ?
-
 ###### Description
 
 [[Géographie/Murano]] est une île située dans la [[lagune de Venise]], en [[Italie]], à environ 1,5 kilomètre de la célèbre cité de [[Venise]].  
@@ -54,3 +52,5 @@ Aujourd'hui, bien que l'île demeure un haut lieu d'artisanat, elle attire égal
 Quel archipel de la [[lagune de Venise]] est célèbre pour ses ateliers de [[verre]] depuis le [[XIIIe siècle]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
 
 Quelle île italienne a été séparée de [[Venise]] en 1291 pour réduire les risques d'incendie, en raison de la présence de nombreux fours de verriers ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sur quelle île située au nord de [[Venise]] fabrique-on des objets en verre de qualité ? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->
