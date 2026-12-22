@@ -22,6 +22,7 @@ questions:
  - Quel journaliste, ancien animateur de l'émission "Sex machine", est apparu dans le jury de la "Nouvelle star" avec ses indissociables lunettes noires?
 culture_g_score: 60
 culture_g_justification: "Critique rock reconnu, associé à Rock & Folk et à Nouvelle Star, avec des liens utiles vers la musique et la télévision."
+revue_claude: 2026-12-22
 ---
 
 
@@ -29,7 +30,7 @@ culture_g_justification: "Critique rock reconnu, associé à Rock & Folk et à N
 
 ###### Questions
 
-Quel critique musical né en 1954 est devenu juré emblématique de [[La Nouvelle Star]] lors de la saison 2008 ? <!-- score: 5 -->
+Quel critique musical né en 1954 à Sainte-Menehould est juré de « [[Nouvelle Star]] » sur [[M6]] de 2008 à 2010 ?
 ###### Description
 
 [[Philippe Manoeuvre]] est un critique musical et animateur de télévision français connu pour son rôle de juré dans l'émission "[[Nouvelle Star]]" de 2008 à 2010.  
@@ -39,3 +40,7 @@ Né en [[1954]], il a d'abord marqué le paysage médiatique culturel en tant qu
 Fait étonnant, Philippe Manoeuvre détient le rare privilège d'avoir interviewé en 1980 les quatre membres des [[Beatles]] séparément, un exploit que peu de journalistes ont accompli.  
   
 En [[2014]], il a également animé l'émission "[[La Grand Messe du Rock]]" sur [[OÜI FM]], renforçant sa réputation de légende du journalisme rock en France.
+
+###### Archives questions
+
+Quel critique musical né en 1954 est devenu juré emblématique de [[La Nouvelle Star]] lors de la saison 2008 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
