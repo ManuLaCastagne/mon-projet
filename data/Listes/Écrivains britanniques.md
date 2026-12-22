@@ -1,0 +1,45 @@
+---
+tiroir: oui
+statut: a_verifier
+source: wikidata
+creation: cm076
+date: 2026-12-22
+---
+
+- [[Stanley Kubrick]]
+- [[Andrew Carnegie]]
+- [[Agatha Christie]]
+- [[Aldous Huxley]]
+- [[Barbara Cartland]]
+- [[Bram Stoker]]
+- [[Charles Dickens]]
+- [[Daphné du Maurier]]
+- [[David Lodge]]
+- [[Emily Brontë]]
+- [[Geoffrey Chaucer]]
+- [[George Orwell]]
+- [[Ian McEwan]]
+- [[Isabella Augusta Gregory]]
+- [[James Joyce]]
+- [[Jane Austen]]
+- [[John le Carré]]
+- [[Jonathan Coe]]
+- [[Ken Follett]]
+- [[Lord Byron]]
+- [[Mary Shelley]]
+- [[Nick Hornby]]
+- [[Oscar Wilde]]
+- [[Robert Louis Stevenson]]
+- [[Salman Rushdie]]
+- [[Tatiana de Rosnay]]
+- [[Thomas Hardy]]
+- [[Thomas More]]
+- [[Tracy Chevalier]]
+- [[Virginia Woolf]]
+- [[Walter Scott]]
+- [[William Blake]]
+- [[William Boyd]]
+- [[William Golding]]
+- [[William Shakespeare]]
+- [[Noel Gallagher]]
+- [[Paul McCartney]]
