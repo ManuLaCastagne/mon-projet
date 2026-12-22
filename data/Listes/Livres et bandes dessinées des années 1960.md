@@ -1,13 +1,12 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
 - [[Achille Talon]]
-- [[Benoît Brisefer]]
 - [[Cent Ans de solitude]]
 - [[Corto Maltese]]
 - [[Cubitus]]
@@ -18,4 +17,3 @@ date: 2026-12-22
 - [[Les Tuniques bleues]]
 - [[Oublier Palerme]]
 - [[Paris est une fête]]
-- [[Rahan]]

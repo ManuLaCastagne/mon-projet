@@ -1,7 +1,7 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
@@ -10,7 +10,6 @@ date: 2026-12-22
 - [[Fenêtre sur cour]]
 - [[Jeux interdits]]
 - [[La Chatte sur un toit brûlant]]
-- [[La Môme]]
 - [[Le Pont de la rivière Kwaï]]
 - [[Le Rock du bagne]]
 - [[Les Sept Samouraïs]]

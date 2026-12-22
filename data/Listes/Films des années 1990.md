@@ -1,7 +1,7 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
@@ -52,7 +52,6 @@ date: 2026-12-22
 - [[Point Break]]
 - [[Pulp Fiction]]
 - [[Pédale douce]]
-- [[Rent]]
 - [[Reservoir Dogs]]
 - [[Sailor et Lula]]
 - [[Seven]]

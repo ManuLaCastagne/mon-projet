@@ -1,7 +1,7 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
@@ -24,7 +24,6 @@ date: 2026-12-22
 - [[Le Cerveau]]
 - [[Le Lauréat]]
 - [[Le Mépris]]
-- [[Le Petit Nicolas]]
 - [[Le Poulet]]
 - [[Le Tatoué]]
 - [[Les Oiseaux]]

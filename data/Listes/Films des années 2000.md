@@ -1,7 +1,7 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
@@ -17,7 +17,6 @@ date: 2026-12-22
 - [[Dragon rouge (film)]]
 - [[Embrassez qui vous voudrez]]
 - [[Entre les murs]]
-- [[Escalier C]]
 - [[Eternal Sunshine of the Spotless Mind]]
 - [[Fast and Furious]]
 - [[Gangs of New York]]
@@ -55,7 +54,6 @@ date: 2026-12-22
 - [[Rent]]
 - [[Retour à Cold Mountain]]
 - [[Seuls Two]]
-- [[Seven]]
 - [[Sur mes lèvres]]
 - [[Tanguy]]
 - [[Tigre et Dragon]]

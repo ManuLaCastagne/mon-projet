@@ -1,19 +1,17 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
 - [[Ad Astra]]
-- [[Adieu Berthe]]
 - [[Adolescentes]]
 - [[Au revoir là-haut]]
 - [[Avengers]]
 - [[Babysitting]]
 - [[Black Swan]]
-- [[Black Widow]]
 - [[Chanson douce]]
 - [[Corniche Kennedy]]
 - [[De rouille et d'os]]

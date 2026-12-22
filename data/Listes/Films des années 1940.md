@@ -1,14 +1,13 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
 - [[Casablanca]]
 - [[Citizen Kane]]
-- [[Docteur Petiot]]
 - [[Gilda]]
 - [[L'Aigle à deux têtes]]
 - [[L'Éternel Retour]]

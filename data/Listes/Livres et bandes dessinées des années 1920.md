@@ -1,14 +1,13 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
 - [[Gatsby le Magnifique]]
 - [[L'Homme au complet marron]]
-- [[La Garçonne]]
 - [[La Montagne magique]]
 - [[La Mystérieuse Affaire de Styles]]
 - [[Le Blé en herbe]]

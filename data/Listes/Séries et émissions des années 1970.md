@@ -1,15 +1,11 @@
 ---
 tiroir: oui
 statut: a_verifier
-source: tags + wikidata
+source: wikidata
 creation: cm076
 date: 2026-12-22
 ---
 
-- [[César]]
-- [[L'Homme de l'Atlantide]]
-- [[Scènes de la vie conjugale]]
-- [[Starsky et Hutch]]
 - [[Amicalement vôtre]]
 - [[Arnold et Willy]]
 - [[Capitaine Flam]]
@@ -17,7 +13,5 @@ date: 2026-12-22
 - [[Drôles de dames]]
 - [[Goldorak]]
 - [[La Petite Maison dans la prairie]]
-- [[La Roue de la fortune]]
 - [[Les Gens de Mogador]]
-- [[Sacha Show]]
 - [[Shérif, fais-moi peur]]
