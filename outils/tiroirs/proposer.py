@@ -61,6 +61,21 @@ def questions_par_fiche(data: str) -> dict:
     return nq
 
 
+GROS = 40  # au-delà, un tiroir de personnes est découpé par siècle de naissance (décision du PO du 22/12/2026)
+
+
+def siecle(annee) -> str | None:
+    try:
+        a = int(str(annee)[:4].lstrip("-") or "x") * (-1 if str(annee).startswith("-") else 1)
+    except ValueError:
+        return None
+    if a <= 0:
+        return None
+    n = (a - 1) // 100 + 1
+    romains = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"]
+    return romains[n] + "e" if n < len(romains) else None
+
+
 def proposer(racine: str, minimum: int = 8) -> list[dict]:
     data = os.path.join(racine, "data")
     nq = questions_par_fiche(data)
@@ -73,6 +88,9 @@ def proposer(racine: str, minimum: int = 8) -> list[dict]:
             for pays in v.get("nationalites") or []:
                 if m in METIERS and pays in GENTILES:
                     G[("wikidata", "metier", m, pays)].add(k)
+                    sc = siecle(v.get("naissance"))
+                    if sc:
+                        G[("wikidata", "metier_siecle", m, pays + "|" + sc)].add(k)
         nat = v.get("nature")
         if nat in NATURES and v.get("annee"):
             G[("wikidata", "decennie", nat, str(v["annee"])[:3] + "0")].add(k)
@@ -86,7 +104,14 @@ def proposer(racine: str, minimum: int = 8) -> list[dict]:
         if len(membres) < (6 if cle[1] == "auteur" else minimum):
             continue
         src, genre, a, b = cle
-        if genre == "metier":
+        if genre == "metier" and len(membres) > GROS:
+            continue  # trop gros : remplacé par ses tiroirs par siècle
+        if genre == "metier_siecle":
+            pays, sc = b.split("|")
+            if len(G[(src, "metier", a, pays)]) <= GROS:
+                continue  # le tiroir entier suffit
+            nom = f"{METIERS[a]} {GENTILES[pays][1] if METIERS[a].startswith('Personnalités') else GENTILES[pays][0]} {'nées' if METIERS[a].startswith('Personnalités') else 'nés'} au {sc} siècle"
+        elif genre == "metier":
             nom = f"{METIERS[a]} {GENTILES[b][1] if METIERS[a].startswith('Personnalités') else GENTILES[b][0]}"
         elif genre == "decennie":
             nom = f"{NATURES[a]} des années {b}"

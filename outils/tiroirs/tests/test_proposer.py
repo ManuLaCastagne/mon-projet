@@ -39,3 +39,7 @@ def test_proposer_et_ecrire(tmp_path):
     faits = pr.ecrire(str(tmp_path), props, [noms["Écrivains russes"]["id"]], "2026-12-22")
     t = open(faits[0], encoding="utf-8").read()
     assert t.startswith("---\ntiroir: oui\nstatut: a_verifier\n") and "- [[Auteur 0]]\n" in t and t.count("[[") == 9
+
+
+def test_siecle():
+    assert pr.siecle(1899) == "XIXe" and pr.siecle("1900-05-01") == "XIXe" and pr.siecle(1901) == "XXe" and pr.siecle(None) is None
