@@ -40,7 +40,7 @@ Quel comédien partage l’affiche avec [[Paul Newman]] dans le western devenu c
 
 Quelle star hollywoodienne, morte en 2025, incarne le journaliste Bob Woodward aux côtés de [[Dustin Hoffman]] dans [[Les Hommes du président]] (1976) ?
 
-Quel acteur-réalisateur joue le rôle principal dans le film romantique [[Out of Africa]] (1985) aux côtés de [[Meryl Streep]] et reçoit un Oscar d’honneur en 2002 pour l’ensemble de sa carrière ?
+Quel acteur-réalisateur joue le rôle principal dans le film romantique [[La Ferme africaine|Out of Africa]] (1985) aux côtés de [[Meryl Streep]] et reçoit un Oscar d’honneur en 2002 pour l’ensemble de sa carrière ?
 
 ###### Description
 
@@ -50,7 +50,7 @@ Il accède à une renommée internationale grâce à son rôle de Sundance Kid d
 
 Dans les années 1970, [[Redford]] s’impose également dans un registre plus politique avec [[Les Hommes du président]] (1976), de [[Alan J. Pakula]], aux côtés de [[Dustin Hoffman]]. Il y incarne le journaliste Bob Woodward, enquêtant sur le scandale du [[Watergate]], un rôle souvent cité dans les questions de culture générale sur le cinéma politique américain.
 
-Parmi ses autres films marquants figurent [[Nos plus belles années]] (1973), aux côtés de [[Barbra Streisand]], et [[Out of Africa]] (1985), réalisé par [[Sydney Pollack]] avec [[Meryl Streep]], fresque romantique récompensée par plusieurs Oscars.
+Parmi ses autres films marquants figurent [[Nos plus belles années]] (1973), aux côtés de [[Barbra Streisand]], et [[La Ferme africaine|Out of Africa]] (1985), réalisé par [[Sydney Pollack]] avec [[Meryl Streep]], fresque romantique récompensée par plusieurs Oscars.
 
 En 1980, [[Robert Redford]] passe derrière la caméra pour réaliser [[Des gens comme les autres]], qui lui vaut l’[[Oscar du meilleur réalisateur]]. Il confirme son talent de cinéaste avec [[Et au milieu coule une rivière]] (1992), qui révèle au grand public [[Brad Pitt]], puis avec [[Quiz Show]] (1994), consacré à un scandale télévisuel des années 1950.
 

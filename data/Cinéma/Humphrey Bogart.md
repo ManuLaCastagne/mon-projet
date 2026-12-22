@@ -44,7 +44,7 @@ Quel acteur a reçu en 1952 l'Oscar du meilleur acteur pour « [[L'Odyssée de l
 En 1951, il remporta l'Oscar du meilleur acteur pour son interprétation magistrale dans "The African Queen", aux côtés de [[Katharine Hepburn]]. Son mariage avec l'actrice [[Lauren Bacall]], qu'il rencontra sur le tournage du film "To Have and Have Not" en 1944, devint l'une des romances les plus mythiques d'Hollywood.
 ###### Questions
 
-Quel acteur a remporté l'Oscar du meilleur acteur en 1952 pour son rôle dans [[African Queen]]
+Quel acteur a remporté l'Oscar du meilleur acteur en 1952 pour son rôle dans [[L'Odyssée de l'African Queen|African Queen]]
 
 Quel acteur emblématique né en 1899 est souvent cité pour sa performance légendaire dans le film classique [[Casablanca]] ?
 

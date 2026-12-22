@@ -32,7 +32,7 @@ Quel auteur britannique a écrit « High Fidelity », adapté au cinéma en 2000
 
 Quel écrivain raconte dans « Carton jaune » (1992) sa vie de fervent supporter d'[[Arsenal Football Club|Arsenal]] ?
 
-Quel écrivain a publié le roman [[About a Boy]] en 1998, qui a ensuite été adapté en film avec [[Hugh Grant]] ? <!-- score: 4 -->
+Quel écrivain a publié le roman [[Pour un garçon|About a Boy]] en 1998, qui a ensuite été adapté en film avec [[Hugh Grant]] ? <!-- score: 4 -->
 
 Quel auteur a cofondé l'association [[Ministry of Stories]] en 2010, dédiée à l'écriture créative pour les jeunes, dans l'est de [[Londres]] ?
 
