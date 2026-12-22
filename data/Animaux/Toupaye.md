@@ -27,7 +27,7 @@ Quel animal insectivore est endémique aux [[Régions tropicales]] de [[l'Afriqu
 
 Quel est le nom de l'animal parfois appelé "singe à trompe" découvert scientifiquement pour la première fois en [[1898]] en [[Sierra Leone]] ?
 
-Quel animal nocturne, cousin éloigné du [[primate]], a pour particularité d'être particulièrement doué en camouflage et se cache souvent parmi les branches et le feuillage des [[forêts guinéennes]] ?
+Quel animal nocturne, cousin éloigné du [[Primates|primate]], a pour particularité d'être particulièrement doué en camouflage et se cache souvent parmi les branches et le feuillage des [[forêts guinéennes]] ?
 
 ###### Description
 

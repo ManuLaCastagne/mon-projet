@@ -28,7 +28,7 @@ Quel est le nom du primate qui a été étudié par le primatologue américain [
 
 ###### Description
 
-Le [[saki]] est un [[primate]] appartenant au genre [[Pithecia]], connu sous le nom scientifique de [[Pithecia pithecia]], et il fait partie de l'ordre des [[Primates]] et de la famille des [[Pitheciidae]].
+Le [[saki]] est un [[Primates|primate]] appartenant au genre [[Pithecia]], connu sous le nom scientifique de [[Pithecia pithecia]], et il fait partie de l'ordre des [[Primates]] et de la famille des [[Pitheciidae]].
 
 Il évolue principalement dans les forêts tropicales humides du nord de l'[[Amérique du Sud]], notamment en [[Amazonie]], une région réputée pour sa biodiversité exceptionnelle.
 

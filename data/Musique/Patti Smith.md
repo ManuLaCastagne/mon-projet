@@ -4,7 +4,9 @@ tags:
   - Chicago_Illinois_États-Unis
   - Années_1970
   - XXe
-debut: 
+aliases:
+  - Patty Smith
+debut: 1946
 fin: 
 indice_1 : 
   - Horses
@@ -21,8 +23,13 @@ indice_6 :
 culture_g_score: 72
 culture_g_justification: "Figure fondatrice du punk, à la fois musicienne, poète et écrivaine, permettant des questions sur plusieurs pans de la culture contemporaine."
 revue_claude: 2026-12-19
+
+date:
+  - 1946/12/30
+questions:
+ - Dès la fin des années 60, quelle chanteuse de rock américaine, interprète de l'album "Horses", a inspiré le photographe Robert Mapplethorpe?
 ---
-![Image de Patty Smith](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
+![Image de Patti Smith](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
 
 ###### Questions
 
@@ -45,3 +52,17 @@ Elle a également été une fervente activiste, remportant le prestigieux [[Pola
 ###### Archives questions
 
 Quel musicien a été intronisé au [[Rock and Roll Hall of Fame]] en [[2007]] pour ses contributions marquantes à la musique rock et punk ? <!-- cm003 remplacée 2026-11-23 -->
+
+En 2010, quelle écrivaine a reçu quel prestigieux prix littéraire pour son ouvrage [[Just Kids]] ? <!-- fusion 2026-12-22 : reprise de « Patti Smith », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Patti Smith » -->
+
+[[Patti Smith]] est souvent surnommée la "marraine du punk" grâce à son influence majeure sur la scène musicale des années 1970. 
+
+En 1975, elle sort son premier album, «[[Horses]]», qui devient un pilier dans l'histoire du rock et transforme sa carrière en une légende vivante. 
+
+Fait étonnant : en 2010, [[Patti Smith]] remporte le prestigieux [[National Book Award]] pour son livre de mémoires «[[Just Kids]]», un exploit rare pour un musicien. 
+
+Dans les années 1960, elle fréquente des figures emblématiques de la culture artistique à [[New York]], nouant notamment une amitié mémorable avec le photographe [[Robert Mapplethorpe]].

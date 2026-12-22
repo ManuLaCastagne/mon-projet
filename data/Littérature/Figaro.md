@@ -40,7 +40,7 @@ Quel valet du comte Almaviva prétend, dans une pièce de [[Beaumarchais]] cré�
 
 Figaro est un personnage inventé par [[Pierre-Augustin Caron de Beaumarchais]] à la fin du XVIIIe siècle, héros de trois de ses pièces : « [[Le Barbier de Séville]] » (1775), « [[Le Mariage de Figaro]] » et « [[La Mère coupable]] » (1792). Valet sévillan vif, sentimental et insolent, il dit avoir pour prénom « Anonyme ». Son nom viendrait peut-être de celui de l'auteur, né Caron : le « fils Caron ».
 
-[[Wolfgang Amadeus Mozart]] en tire l'opéra « [[Les Noces de Figaro]] » (1786), et [[Gioachino Rossini]] « [[Le Barbier de Séville (Rossini)|Le Barbier de Séville]] » (1816). Le quotidien [[Le Figaro]], fondé en 1826, met en exergue une réplique de Beaumarchais : « Sans liberté de blâmer, il n'est point d'éloge flatteur ». <!-- cm043 enrichissement 2026-12-21 -->
+[[Wolfgang Amadeus Mozart]] en tire l'opéra « [[Les Noces de Figaro]] » (1786), et [[Gioachino Rossini]] « [[Le Barbier de Séville (Rossini)|Le Barbier de Séville]] » (1816). Le quotidien [[Le Figaro (journal)|Le Figaro]], fondé en 1826, met en exergue une réplique de Beaumarchais : « Sans liberté de blâmer, il n'est point d'éloge flatteur ». <!-- cm043 enrichissement 2026-12-21 -->
 
 ###### Archives questions
 

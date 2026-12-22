@@ -32,7 +32,7 @@ Quel animal diurne de la famille des lémuriens, dont le nom est associé à une
 
 ###### Description
 
-Le maki, ou lémurien, est un [[primate]] endémique à l'île de [[Madagascar]], où on le trouve exclusivement depuis environ 62 millions d'années.
+Le maki, ou lémurien, est un [[Primates|primate]] endémique à l'île de [[Madagascar]], où on le trouve exclusivement depuis environ 62 millions d'années.
 
 Un fait étonnant à propos des makis est que l'espèce du lémur catta de [[Madagascar]] a fait l'objet d'une expérience unique en 2016 qui a révélé leur capacité incroyable à reconnaître des séquences logiques, un talent rare chez les primates non humains.
 

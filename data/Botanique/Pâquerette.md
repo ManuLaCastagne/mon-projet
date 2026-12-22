@@ -26,7 +26,7 @@ Quelle fleur de 10 cm, se multipliant rapidement par émission de stolons dans l
 
 ###### Description
 
-La "Pâquerette", connue scientifiquement sous le nom de [[Bellis perennis]], appartient à la famille des [[Asteracées]] et trouve son origine en [[Europe]] centrale et tempérée. 
+La "Pâquerette", connue scientifiquement sous le nom de [[Bellis perennis]], appartient à la famille des [[Astéracées]] et trouve son origine en [[Europe]] centrale et tempérée. 
 
 Cette petite fleur blanche au cœur jaune, souvent perçue comme un symbole de pureté et d'innocence, fleurit principalement au début du printemps, d’où son nom dérivé de "Pâques"; en langage des fleurs, elle représente l'innocence et l'amour fidèle. 
 

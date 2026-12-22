@@ -26,7 +26,7 @@ culture_g_justification: "Fleur extrêmement familière, mais sa notoriété quo
 
 ###### Description
 
-La "Marguerite", dont le nom scientifique est *[[Leucanthemum vulgare]]*, appartient à la famille botanique des [[Asteracées]] et est originaire des régions tempérées d'[[Europe]] et d'[[Asie]]. 
+La "Marguerite", dont le nom scientifique est *[[Leucanthemum vulgare]]*, appartient à la famille botanique des [[Astéracées]] et est originaire des régions tempérées d'[[Europe]] et d'[[Asie]]. 
 
 Caractérisée par ses pétales blancs entourant un cœur jaune, elle fleurit généralement de la fin du printemps à l'automne, ce qui lui vaut aussi l'appellation de "Marguerite des prés". 
 

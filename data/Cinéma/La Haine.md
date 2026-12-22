@@ -37,7 +37,7 @@ Dans quel film [[Vincent Cassel]], [[Hubert Koundé]] et [[Saïd Taghmaoui]] inc
 
 ###### Description
 
-[[La Haine]] est un film emblématique du cinéma français réalisé par [[Matthieu Kassovitz]] et sorti en 1995. L'histoire suit une journée dans la vie de trois jeunes hommes, [[Vinz]], [[Saïd]] et [[Hubert]], issus de la banlieue parisienne, explorant les tensions sociales et raciales après une nuit d'émeutes. Ce long métrage a remporté le [[César du meilleur film]] en 1996, soulignant son impact critique et culturel. La scène d'ouverture présente une célèbre citation : « C'est l'histoire d'un homme qui tombe d'un immeuble de cinquante étages. »
+[[La Haine]] est un film emblématique du cinéma français réalisé par [[Mathieu Kassovitz]] et sorti en 1995. L'histoire suit une journée dans la vie de trois jeunes hommes, [[Vinz]], [[Saïd]] et [[Hubert]], issus de la banlieue parisienne, explorant les tensions sociales et raciales après une nuit d'émeutes. Ce long métrage a remporté le [[César du meilleur film]] en 1996, soulignant son impact critique et culturel. La scène d'ouverture présente une célèbre citation : « C'est l'histoire d'un homme qui tombe d'un immeuble de cinquante étages. »
 
 ###### Archives questions
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-20
 
 En 1950, quelle romancière évoque la vie d'une famille en Indochine dans "[[Un Barrage contre le Pacifique]]" ?
 
-Quelle romancière, née en 1914 près de [[Saigon]], a reçu le [[Prix Goncourt]] en 1984 pour ''[[L'Amant]]'' ?
+Quelle romancière, née en 1914 près de [[Saïgon|Saigon]], a reçu le [[Prix Goncourt]] en 1984 pour ''[[L'Amant]]'' ?
 
 Quel écrivain a été scénariste du film [[Hiroshima mon amour]] réalisé par [[Alain Resnais]] en 1959 ? <!-- score: 6 -->
 
@@ -38,7 +38,7 @@ Quel célèbre auteur français a publié les œuvres [[Le Vice-consul]] en 1966
 
 ###### Description
 
-[[Marguerite Duras]] est une romancière, dramaturge et scénariste française, née le 4 avril 1914 à [[Saigon]], alors en Indochine française. 
+[[Marguerite Duras]] est une romancière, dramaturge et scénariste française, née le 4 avril 1914 à [[Saïgon]], alors en Indochine française. 
 
 Elle est notamment connue pour son œuvre emblématique, "[[L'Amant]]", publiée en 1984, qui remporte le [[Prix Goncourt]] la même année.
 

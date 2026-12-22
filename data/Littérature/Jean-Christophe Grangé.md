@@ -44,7 +44,7 @@ Avant de devenir romancier, il a travaillé comme journaliste international, ce 
 
 Un fait étonnant peu connu est que son roman "L'Empire des loups", publié en 2003, a été adapté en jeu vidéo, une rareté pour un livre de littérature française. 
 
-Sa capacité à allier science, histoire et fiction dans ses œuvres contribue à son succès durable, tout comme sa collaboration cinématographique avec [[Matthieu Kassovitz]] pour l'adaptation des "Rivières pourpres".
+Sa capacité à allier science, histoire et fiction dans ses œuvres contribue à son succès durable, tout comme sa collaboration cinématographique avec [[Mathieu Kassovitz]] pour l'adaptation des "Rivières pourpres".
 
 ###### Archives questions
 

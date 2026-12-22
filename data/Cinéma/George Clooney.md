@@ -4,6 +4,8 @@ tags:
   - Lexington_Kentucky_USA
   - Années_1990
   - XXe
+aliases:
+  - Georges Clooney
 date:
   - 1961/05/06
 debut: 1961
@@ -36,6 +38,10 @@ Quel acteur a cofondé la marque de tequila [[Casamigos]], rachetée par Diageo 
 
 Quel acteur est devenu célèbre grâce au rôle du docteur [[Doug Ross]] dans la série télévisée « [[Urgences]] » ?
 
+Quel célèbre acteur a fait ses débuts à la réalisation en 2002 avec le film [[Confessions d'un homme dangereux]] ? <!-- score: 4 -->
+
+Qui est le réalisateur du film [[Good Night, and Good Luck.]] qui a reçu six nominations aux [[Oscars]] en 2006 ?
+
 ###### Description
 
 L'acteur américain [[George Clooney]] a acquis une renommée internationale grâce à son rôle du Dr [[Doug Ross]] dans la série télévisée [[Urgences]], diffusée de 1994 à 1999. 
@@ -53,3 +59,11 @@ Dans quel film sorti en 2000 [[George Clooney]] incarne-t-il un personnage en qu
 Quel acteur célèbre pour son rôle de [[Doug Ross]] dans la série télévisée "[[Urgences]]" était initialement prévu pour apparaître uniquement dans quatre épisodes mais est finalement resté pendant cinq saisons ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
 
 Quel acteur a vendu sa marque de tequila [[Casamigos]] pour un montant de 1 milliard de dollars en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur, impliqué dans le scandale des [[Nespresso]] leak en 2019, a joué le rôle principal dans [[Ocean's Eleven]] ? <!-- fusion 2026-12-22 : reprise de « Georges Clooney », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Georges Clooney » -->
+
+[[Georges Clooney]] est un acteur, réalisateur et producteur américain né le 6 mai 1961 à [[Lexington]], dans le [[Kentucky]]. Il s'est fait connaître du grand public grâce à son rôle du docteur [[Doug Ross]] dans la série télévisée "[[Urgences]]" de 1994 à 1999. Un fait étonnant est que [[Georges Clooney]] a été nommé "homme le plus sexy du monde" par le magazine [[People]] à deux reprises, en 1997 et 2006, un exploit rare partagé avec peu de célébrités. En 2006, il a aussi remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son interprétation dans "Syriana", consolidant sa réputation dans l'industrie cinématographique.

@@ -1,0 +1,557 @@
+{
+ "fiches": [
+  {
+   "de": "Cinéma/Mon Petit doigt m'a dit",
+   "vers": "Cinéma/Mon Petit doigt m'a dit...",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/La vérité si je mens",
+   "vers": "Cinéma/La Vérité si je mens !",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/La Nouvelle Vague",
+   "vers": "Cinéma/Nouvelle Vague",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Maman j'ai raté l'avion",
+   "vers": "Cinéma/Maman, j'ai raté l'avion",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Lorant Deutsch",
+   "vers": "Cinéma/Lorànt Deutsch",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Nuit au musée",
+   "vers": "Cinéma/La Nuit au musée",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Guerre du Feu",
+   "vers": "Cinéma/La Guerre du feu",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/T'as d'beaux yeux, tu sais",
+   "vers": "Cinéma/T'as d'beaux yeux, tu sais...",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Monsieur N",
+   "vers": "Cinéma/Monsieur N.",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/La Belle époque",
+   "vers": "Cinéma/La Belle Époque",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Casa de Papel",
+   "vers": "Cinéma/La Casa de papel",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Ghostbusters",
+   "vers": "Cinéma/SOS Fantômes",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Docteur Strange",
+   "vers": "Cinéma/Doctor Strange",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/7e Compagnie",
+   "vers": "Cinéma/La 7e Compagnie",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/La 7ème Compagnie",
+   "vers": "Cinéma/La 7e Compagnie",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Georges Clooney",
+   "vers": "Cinéma/George Clooney",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/William Dafoe",
+   "vers": "Cinéma/Willem Dafoe",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Matthieu Kassovitz",
+   "vers": "Cinéma/Mathieu Kassovitz",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Depardieu",
+   "vers": "Cinéma/Gérard Depardieu",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Cinéma/Shaquille O'Neal",
+   "vers": "Sport/Shaquille O'Neal",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Shaquille O'Neil",
+   "vers": "Sport/Shaquille O'Neal",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Architecture/Saint-Jean de Latran",
+   "vers": "Architecture/Saint-Jean-de-Latran",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Art/Ca' d'Oro",
+   "vers": "Architecture/Ca d'Oro",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Architecture/Burj al-Khalifa",
+   "vers": "Architecture/Burj Khalifa",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Architecture/Invalides 1",
+   "vers": "Architecture/Invalides",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Art/La Tentation de Saint-Antoine",
+   "vers": "Art/Tentation de Saint-Antoine",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Basketball",
+   "vers": "Sport/Basket-ball",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Grand Prix",
+   "vers": "Sport/Grand Prix (formule 1)",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Charlene Wittstock",
+   "vers": "Sport/Charlène Wittstock",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Atletico Madrid",
+   "vers": "Sport/Atlético de Madrid",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Atletico de Madrid",
+   "vers": "Sport/Atlético de Madrid",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sport/Lancer de disque",
+   "vers": "Sport/Lancer du disque",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Stop and go",
+   "vers": "Vocabulaire/Stop-and-go",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/apartheid",
+   "vers": "Vocabulaire/Apartheid",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Alchemille",
+   "vers": "Vocabulaire/Alchémille",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Cafetan",
+   "vers": "Vocabulaire/Caftan",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Canisses",
+   "vers": "Vocabulaire/Canisse",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Tommette",
+   "vers": "Vocabulaire/Tomette",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Talith",
+   "vers": "Vocabulaire/Tallith",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Botanique/Sapotacées",
+   "vers": "Vocabulaire/Sapotacée",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Marqueterie",
+   "vers": "Vocabulaire/Marqueterie",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Vocabulaire/Marquetterie",
+   "vers": "Vocabulaire/Marqueterie",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Géographie/Liège (Belgique)",
+   "vers": "Géographie/Liège",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Saïgon",
+   "vers": "Géographie/Saïgon",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Géographie/Saigon",
+   "vers": "Géographie/Saïgon",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Gastronomie/Touquet",
+   "vers": "Géographie/Le Touquet",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Géographie/Nigéria",
+   "vers": "Géographie/Nigeria",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Géographie/La Ciotat 1",
+   "vers": "Géographie/La Ciotat",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Géographie/Murano 1",
+   "vers": "Géographie/Murano",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Chant du Départ",
+   "vers": "Musique/Chant du départ",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Velvet Underground",
+   "vers": "Musique/The Velvet Underground",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Félix Mendelssohn",
+   "vers": "Musique/Felix Mendelssohn",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Angèle (chanteuse)",
+   "vers": "Musique/Angèle",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Keith Richard",
+   "vers": "Musique/Keith Richards",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Eddie Barclay 1",
+   "vers": "Musique/Eddie Barclay",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Patti Smith",
+   "vers": "Musique/Patti Smith",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Musique/Patty Smith",
+   "vers": "Musique/Patti Smith",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Du Côté de chez Swann",
+   "vers": "Littérature/Du côté de chez Swann (roman)",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Dracula",
+   "vers": "Littérature/Dracula (roman)",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Madame de Stael",
+   "vers": "Littérature/Madame de Staël",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Portrait de Dorian Gray",
+   "vers": "Littérature/Le Portrait de Dorian Gray",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Candide (roman)",
+   "vers": "Littérature/Candide",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Le Figaro",
+   "vers": "Littérature/Le Figaro (journal)",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Huis clos",
+   "vers": "Littérature/Huis clos (Sartre)",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Télévision/Le Masque et la plume",
+   "vers": "Littérature/Le Masque et la Plume",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Canard enchaîné",
+   "vers": "Littérature/Le Canard enchaîné",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/L'Étrange cas du Dr Jekyll et de Mr Hyde",
+   "vers": "Littérature/L'Étrange Cas du docteur Jekyll et de M. Hyde",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Michael Connely",
+   "vers": "Littérature/Michael Connelly",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Philippe K Dick",
+   "vers": "Littérature/Philip K. Dick",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Philipp K. Dick",
+   "vers": "Littérature/Philip K. Dick",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Georges Luis Borgès",
+   "vers": "Littérature/Jorge Luis Borges",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Hubert Selby",
+   "vers": "Littérature/Hubert Selby junior",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Littérature/Yasuri Kawabata",
+   "vers": "Littérature/Yasunari Kawabata",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Mythologie/Eole",
+   "vers": "Mythologie/Éole",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Botanique/Asteracées",
+   "vers": "Botanique/Astéracées",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Pierre Ier, le Grand",
+   "vers": "Histoire/Pierre Ier le Grand",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Marquis de Lafayette",
+   "vers": "Histoire/Marquis de La Fayette",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Philippe Égalité",
+   "vers": "Histoire/Philippe Égalité",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Philippe Egalité",
+   "vers": "Histoire/Philippe Égalité",
+   "motif": "renommage",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Accords Matignon",
+   "vers": "Histoire/Accords de Matignon",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Berthe aux grands pieds",
+   "vers": "Histoire/Berthe au grand pied",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Histoire/Jacques Coeur",
+   "vers": "Histoire/Jacques Cœur",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Assignats",
+   "vers": "Culture générale/Assignat",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Chiliagone",
+   "vers": "Sciences/Chiliogone",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/La garde meurt mais ne se rend pas 1",
+   "vers": "Culture générale/La garde meurt mais ne se rend pas",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/J'adore quand un plan se déroule sans accroc 1",
+   "vers": "Culture générale/J'adore quand un plan se déroule sans accroc",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/marais salant",
+   "vers": "Sciences/Marais salants",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/Navajo",
+   "vers": "Culture générale/Navajos",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Gastronomie/Osso-buco 1",
+   "vers": "Gastronomie/Osso-buco",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Animaux/Perce-oreilles",
+   "vers": "Animaux/Perce-oreille",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Culture générale/primate",
+   "vers": "Animaux/Primates",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  },
+  {
+   "de": "Sciences/protéine",
+   "vers": "Anatomie/Protéines",
+   "motif": "fusion",
+   "date": "2026-12-22"
+  }
+ ],
+ "questions": []
+}

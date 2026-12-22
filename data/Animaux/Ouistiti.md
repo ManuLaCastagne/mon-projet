@@ -22,7 +22,7 @@ culture_g_justification: "Petit primate reconnaissable et présent dans quelques
 
 ###### Questions
 
-Quel petit [[primate]] sud-américain, souvent utilisé dans des recherches sur le comportement, est connu pour sa touffe de poils autour des oreilles?
+Quel petit [[Primates|primate]] sud-américain, souvent utilisé dans des recherches sur le comportement, est connu pour sa touffe de poils autour des oreilles?
 
 Quel animal, dont le nom est souvent utilisé dans une expression française pour demander de sourire lors d'une photo, a connu en [[2009]] un regain de popularité grâce à Internet?
 

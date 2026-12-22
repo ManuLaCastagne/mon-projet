@@ -32,7 +32,7 @@ revue_claude: 2026-12-10
 
 Quelle écrivaine sud-africaine, née en 1923, reçoit le [[prix Nobel de littérature]] en 1991 ?
 
-Quelle romancière sud-africaine, engagée contre l'[[apartheid]], publie « Face to Face » en 1949 ?
+Quelle romancière sud-africaine, engagée contre l'[[Apartheid|apartheid]], publie « Face to Face » en 1949 ?
 
 Quelle romancière sud-africaine situe « A Guest of Honour » (1970), son seul roman qui ne se passe pas en Afrique du Sud, dans un État africain imaginaire ?
 

@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-En 1984, quel [[archevêque]] sud-africain a reçu le [[prix Nobel de la paix]] pour sa lutte pacifique contre l'[[apartheid]] ? 
+En 1984, quel [[archevêque]] sud-africain a reçu le [[prix Nobel de la paix]] pour sa lutte pacifique contre l'[[Apartheid|apartheid]] ? 
 
 Quel archevêque anglican présida la Commission de la vérité et de la réconciliation en Afrique du Sud ?
 

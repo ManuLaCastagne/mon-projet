@@ -22,7 +22,7 @@ culture_g_justification: "Le tarsier est une curiosité zoologique connue pour s
 
 Quel animal, vivant exclusivement dans certaines îles des [[Philippines]], est connu pour avoir des yeux proportionnellement plus grands que son cerveau ?
 
-Quel petit [[primate]], dont les longs doigts sont adaptés pour chasser des insectes, appartient à la famille des [[Tarsiidae]] et a été étudié pour la première fois par [[Karl von Frisch]] en [[1916]] ?
+Quel petit [[Primates|primate]], dont les longs doigts sont adaptés pour chasser des insectes, appartient à la famille des [[Tarsiidae]] et a été étudié pour la première fois par [[Karl von Frisch]] en [[1916]] ?
 
 Quel mammifère, souvent mis en avant pour ses compétences en saut pouvant atteindre cinquante fois la longueur de son corps, vit principalement dans les forêts de [[Bornéo]] et [[Sumatra]] ?
 

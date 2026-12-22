@@ -26,7 +26,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel auteur-compositeur-interprète a remporté le [[Grand Prix]] du [[disque de l'Académie Charles-Cros]] en [[1958]] grâce à sa chanson "[[L'Eau vive]]" ? 
+Quel auteur-compositeur-interprète a remporté le [[Grand Prix (formule 1)|Grand Prix]] du [[disque de l'Académie Charles-Cros]] en [[1958]] grâce à sa chanson "[[L'Eau vive]]" ? 
 
 Quel auteur-compositeur-interprète, né au Caire en 1930, a été reçu à l'École nationale des ponts et chaussées ?
 

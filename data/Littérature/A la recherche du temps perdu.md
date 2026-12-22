@@ -27,7 +27,7 @@ culture_g_justification: "Chef-d'œuvre mondial de Proust, cette œuvre fournit 
 
 ###### Questions
 
-Quel recueil de Proust commence par "[[Du Côté de chez Swann]]" et s'achève par "[[Le Temps retrouvé]]" ?
+Quel recueil de Proust commence par "[[Du côté de chez Swann (roman)|Du Côté de chez Swann]]" et s'achève par "[[Le Temps retrouvé]]" ?
 
 Dans quelle œuvre littéraire, publiée en sept volumes entre 1913 et 1927, un narrateur sans nom raconte ses expériences et réflexions sur des événements de sa vie à [[Combray]] ?
 

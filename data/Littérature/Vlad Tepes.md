@@ -30,7 +30,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel personnage historique a inspiré le personnage de [[Dracula]] dans le roman de [[Bram Stoker]] en 1897 ?
+Quel personnage historique a inspiré le personnage de [[Dracula (roman)|Dracula]] dans le roman de [[Bram Stoker]] en 1897 ?
 
 Quel prince de [[Valachie]], né en 1431 et mort en 1476 près de [[Bucarest]], était surnommé « l'Empaleur » ?
 
@@ -44,7 +44,7 @@ Il est né en 1431 à [[Sighișoara]], une ville aujourd'hui située en [[Rouman
 
 Fait étonnant, peu connu : en 1462, lors de l'une de ses défenses les plus notoires, Vlad a utilisé une habile stratégie psychologique en alignant les corps empalés de ses ennemis le long de la route principale vers [[Târgoviște]], réussissant ainsi à faire reculer une armée ottomane entière, marquée par la vue horrifiante. 
 
-Demeurant une source d'inspiration pour de nombreuses œuvres littéraires, dont le célèbre roman [[Dracula]] de [[Bram Stoker]], Vlad Tepes continue d'alimenter les mythes et fascinera toujours les férus de récits gothiques et historiques.
+Demeurant une source d'inspiration pour de nombreuses œuvres littéraires, dont le célèbre roman [[Dracula (roman)|Dracula]] de [[Bram Stoker]], Vlad Tepes continue d'alimenter les mythes et fascinera toujours les férus de récits gothiques et historiques.
 
 ###### Archives questions
 

@@ -4,6 +4,8 @@ tags:
   - France
   - Années_720
   - VIIIe
+aliases:
+  - Berthe aux grands pieds
 debut: 720
 fin: 783
 indice_1 : 

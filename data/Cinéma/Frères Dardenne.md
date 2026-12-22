@@ -34,7 +34,7 @@ Quels cinéastes belges reçoivent le Grand Prix du [[Festival de Cannes]] 2011 
 
 ###### Description
 
-Les [[Frères Dardenne]], [[Jean-Pierre Dardenne]] né en 1951 et [[Luc Dardenne]] né en 1954, sont deux réalisateurs belges de renommée mondiale, nés à [[Liège (Belgique)]].
+Les [[Frères Dardenne]], [[Jean-Pierre Dardenne]] né en 1951 et [[Luc Dardenne]] né en 1954, sont deux réalisateurs belges de renommée mondiale, nés à [[Liège|Liège (Belgique)]].
 
 Connus pour leur approche réaliste et humaniste du cinéma social, ils ont remporté la [[Palme d'or]] au [[Festival de Cannes]] à deux reprises, en 1999 pour "[[Rosetta]]" et en 2005 pour "L'Enfant". 
 

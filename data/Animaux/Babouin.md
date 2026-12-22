@@ -22,7 +22,7 @@ culture_g_justification: "Primate bien connu, associé à l'Afrique, aux sociét
 
 ###### Questions
 
-En 2009, quel [[primate]] a été découvert utilisant des outils pour creuser afin d'extraire de la nourriture dans une étude menée en [[Éthopie]] par l'Université de [[Stirling]] ?
+En 2009, quel [[Primates|primate]] a été découvert utilisant des outils pour creuser afin d'extraire de la nourriture dans une étude menée en [[Éthopie]] par l'Université de [[Stirling]] ?
 
 Quel animal a été observé en 2011 mettant en place un système de hiérarchie sociale complexe dans le [[Calendar Garden]] du [[Zoo de Sydney]] ?
 

@@ -14,6 +14,8 @@ indice_5 :
   - Points de contrôle
 indice_6 : 
   - Voitures électriques
+
+culture_g_score: 44
 ---
 
 ![Image de Stop-and-go](https://upload.wikimedia.org/wikipedia/commons/6/6d/Logo_Mader_Stop_and_Go_Mtb_Team.png)

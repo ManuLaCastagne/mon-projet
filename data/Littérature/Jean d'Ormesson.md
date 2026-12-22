@@ -44,7 +44,7 @@ Il est né le 16 juin 1925 à [[Paris]] et a été élu à l'[[Académie frança
 
 Fait étonnant, peu connu de beaucoup, [[Jean d'Ormesson]] a été le premier écrivain vivant à être publié de son vivant dans la prestigieuse collection de la ''Bibliothèque de la Pléiade'' en 2015, un honneur généralement réservé aux auteurs classiques. 
 
-Il a également été directeur du journal ''[[Le Figaro]]'' de 1974 à 1977, une période durant laquelle il a profondément marqué le paysage médiatique français.
+Il a également été directeur du journal ''[[Le Figaro (journal)|Le Figaro]]'' de 1974 à 1977, une période durant laquelle il a profondément marqué le paysage médiatique français.
 
 ###### Archives questions
 

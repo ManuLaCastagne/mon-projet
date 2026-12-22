@@ -27,7 +27,7 @@ culture_g_justification: "Pilote français ayant remporté un Grand Prix, il peu
 
 ###### Questions
 
-Quel pilote français a remporté le [[Grand Prix]] de Hongrie en [[Formule 1]] en [[2021]] ?
+Quel pilote français a remporté le [[Grand Prix (formule 1)|Grand Prix]] de Hongrie en [[Formule 1]] en [[2021]] ?
 
 Quel pilote a connu sa première victoire en [[Formule 1]] à bord d'une voiture de l'écurie [[Alpine F1 Team]] ?
 

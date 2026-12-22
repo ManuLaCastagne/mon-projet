@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Murano 1
 description: île dans la lagune de Venise |  célèbre pour le verre artisanal |  près de Venise |  Italie |  canaux et ponts |  ateliers de soufflage de verre |
 latitude: 45.4554971
 longitude: 12.3510992

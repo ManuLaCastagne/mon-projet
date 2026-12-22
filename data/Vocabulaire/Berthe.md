@@ -24,4 +24,4 @@ Quel terme à [[Lyon]] désigne un bidon servant au transport du lait ?
 
 ###### Description
 
-Ce prénom a été porté par plusieurs personnalités historiques, notamment [[Berthe aux grands pieds]], une reine connue pour sa légendaire taille et son influence durant l'époque médiévale. 
+Ce prénom a été porté par plusieurs personnalités historiques, notamment [[Berthe au grand pied|Berthe aux grands pieds]], une reine connue pour sa légendaire taille et son influence durant l'époque médiévale. 

@@ -4,6 +4,8 @@ tags:
   - Canada
   - Années_1980
   - XXe
+aliases:
+  - Guerre du Feu
 date:
   - 1981/12/16
 debut: 1981

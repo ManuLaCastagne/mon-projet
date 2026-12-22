@@ -28,7 +28,7 @@ Quel nom polysémique désigne une figurine grotesque ainsi qu'un ouistiti ?
 
 Le [[marmouset]] est un petit singe de la famille des [[Callitrichidae]], vivant principalement dans les forêts tropicales d'[[Amérique du Sud]]. 
 
-Ce [[primate]], également connu sous le nom de [[ouistiti]], se distingue par sa petite taille, environ 20 centimètres de long sans la queue, et son poids léger d’environ 300 grammes. 
+Ce [[Primates|primate]], également connu sous le nom de [[ouistiti]], se distingue par sa petite taille, environ 20 centimètres de long sans la queue, et son poids léger d’environ 300 grammes. 
 
 Un fait étonnant est que les marmousets peuvent donner naissance à des jumeaux, un phénomène relativement courant chez eux, contrairement à de nombreux autres primates où les naissances multiples sont rares. 
 

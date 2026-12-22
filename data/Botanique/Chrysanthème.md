@@ -26,7 +26,7 @@ culture_g_justification: "Fleur très connue en France pour la Toussaint, avec d
 
 ###### Description
 
-Le [[Chrysanthemum]] est un genre de plantes appartenant à la famille des [[Asteracées]], originaire d'[[Asie]] et du nord-est de l'[[Europe]]. 
+Le [[Chrysanthemum]] est un genre de plantes appartenant à la famille des [[Astéracées]], originaire d'[[Asie]] et du nord-est de l'[[Europe]]. 
 
 Également appelé "Marguerite d'automne" ou "Œillet d'Inde", le chrysanthème se distingue par ses fleurs colorées et sa floraison spectaculaire qui se déroule principalement à l'automne. 
 

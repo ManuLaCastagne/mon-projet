@@ -45,7 +45,7 @@ Il est surtout célèbre pour avoir sculpté les célèbres "[[Chevaux de Marly]
 
 Un fait étonnant concernant [[Guillaume Coustou]] est qu'il a remporté le prestigieux [[Prix de Rome]] en 1697, mais n'a pu l'accepter immédiatement à cause d'un différend avec l'[[Académie royale de peinture et de sculpture]] concernant son style audacieux. 
 
-Une autre œuvre majeure de Coustou, le "Renommée du Roi", trône fièrement aux [[Invalides 1]] à Paris, illustrant son importance dans le patrimoine artistique français.
+Une autre œuvre majeure de Coustou, le "Renommée du Roi", trône fièrement aux [[Invalides|Invalides 1]] à Paris, illustrant son importance dans le patrimoine artistique français.
 
 ###### Archives questions
 

@@ -31,6 +31,6 @@ Quel chroniqueur de [[Touche pas à mon poste]] a escaladé en 2017 la [[Tour Mo
 
 [[Jean-Michel Maire]] est un journaliste et chroniqueur de télévision française, surtout connu pour sa participation à l'émission [[Touche pas à mon poste !]], animée par [[Cyril Hanouna]], depuis 2010. 
 
-Avant d'embrasser sa carrière télévisuelle, [[Jean-Michel Maire]] a travaillé comme journaliste pour des quotidiens prestigieux, tel que [[Le Figaro]], où il a couvert des événements majeurs, comme la [[chute du mur de Berlin]] en 1989. 
+Avant d'embrasser sa carrière télévisuelle, [[Jean-Michel Maire]] a travaillé comme journaliste pour des quotidiens prestigieux, tel que [[Le Figaro (journal)|Le Figaro]], où il a couvert des événements majeurs, comme la [[chute du mur de Berlin]] en 1989. 
 
 En 2014, il a participé à la troisième saison de l'émission de télé-réalité "[[Ice Show]]", une compétition de patinage sur glace animée par [[Stéphane Rotenberg]], où il a montré ses talents méconnus de patineur. 

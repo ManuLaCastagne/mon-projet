@@ -29,7 +29,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel joueur légendaire de [[Basketball]] a remporté un [[Oscar]] en [[2018]] pour le court métrage d'animation "Dear Basketball" basé sur sa lettre de retraite ?
+Quel joueur légendaire de [[Basket-ball|Basketball]] a remporté un [[Oscar]] en [[2018]] pour le court métrage d'animation "Dear Basketball" basé sur sa lettre de retraite ?
 
 Quel joueur NBA inscrit 81 points contre les [[Raptors de Toronto]] le 22 janvier 2006, alors le deuxième meilleur total de l'histoire de la ligue sur un match ?
 

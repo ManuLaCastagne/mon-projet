@@ -24,7 +24,7 @@ Quel est le nom commun d'une plante dont les fleurs jaunes apparaissent avant se
 
 ###### Description
 
-Le mot "tussilage" désigne une plante herbacée connue sous le nom scientifique de *Tussilago farfara*, appartenant à la famille des [[Asteracées]]. 
+Le mot "tussilage" désigne une plante herbacée connue sous le nom scientifique de *Tussilago farfara*, appartenant à la famille des [[Astéracées]]. 
 
 Cette plante est souvent utilisée dans la médecine traditionnelle pour ses propriétés expectorantes et anti-inflammatoires, et on la surnomme parfois « [[pas-d'âne]] » en raison de la forme de ses feuilles. 
 

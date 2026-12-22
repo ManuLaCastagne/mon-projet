@@ -26,7 +26,7 @@ culture_g_justification: "Herbe aromatique bien connue, notamment par la cuisine
 
 ###### Description
 
-L'[[Estragon]], connu scientifiquement sous le nom d'[[Artemisia dracunculus]], appartient à la famille botanique des [[Asteracées]].  
+L'[[Estragon]], connu scientifiquement sous le nom d'[[Artemisia dracunculus]], appartient à la famille botanique des [[Astéracées]].  
 
 Originaire d'[[Asie centrale]] et de la [[Sibérie]], cette plante est souvent utilisée en cuisine pour sa saveur anisée, se caractérise par un feuillage fin et vert, et fleurit généralement en été avec de petites inflorescences jaune pâle.  
 

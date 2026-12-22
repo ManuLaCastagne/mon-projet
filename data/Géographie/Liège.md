@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Liège (Belgique)
 description: Belgique |  Meuse |  Ardent |  Palais des Princes-Évêques |  Gaufres |  Université |
 latitude: 50.6450944
 longitude: 5.5736112

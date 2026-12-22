@@ -34,6 +34,10 @@ Quel acteur joue Tibor Kovacs, jeune virtuose hongrois du football, dans « [[Tr
 
 Quel acteur a écrit « [[Métronome]] », histoire de Paris racontée au fil des stations de métro ?
 
+Quel acteur incarne le jeune [[Jean-Paul Sartre]] dans le téléfilm « Les Amants du Flore » en 2005 ?
+
+Quel acteur et écrivain présente depuis 2018, avec [[Stéphane Bern]], le magazine « Laissez-vous guider » sur France 2 ?
+
 ###### Description
 
 [[Lorànt Deutsch]] est un acteur français reconnu pour ses rôles dans divers films, notamment dans la comédie dramatique "[[Le Ciel, les Oiseaux et... ta mère !]]" de 1999, qui marque un tournant dans sa carrière.
@@ -51,3 +55,19 @@ Dans quel film de 2001, réalisé par [[Luc Besson]], [[Lorànt Deutsch]] interp
 En quelle année [[Lorànt Deutsch]] a-t-il prêté sa voix pour la version française d'un personnage dans le film d'animation [[Cars]] de [[Pixar]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 En 2003, quel acteur français, connu pour son rôle dans le film [[3 zéros]], a également publié un livre sur l'Histoire de Paris ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel comédien incarne le personnage de [[François Pignon]] dans la pièce de théâtre "[[Le Dîner de Cons]]" mise en scène par [[Francis Veber]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur français a joué le rôle principal dans le film "[[Le Coursier]]" sorti en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain passionné par l'histoire et auteur de "[[Métronome]]" publie ce livre en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur, né László Matekovics à [[Alençon]] en 1975, publie « Métronome » en 2009 ? <!-- fusion 2026-12-22 : reprise de « Lorant Deutsch », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Lorant Deutsch » -->
+
+[[Lorant Deutsch]] est un acteur français reconnu pour sa polyvalence au cinéma, ayant commencé sa carrière dans les années 1990. En 2000, il se fait remarquer dans le film [[Le Ciel, les Oiseaux... et ta mère !]] réalisé par [[Djamel Bensalah]], où il incarne le personnage de Poulain. 
+
+Il a également interprété le rôle de [[Jacob]], un des personnages principaux dans le film historique [[Les Amants du Flore]] en 2006, aux côtés de [[Julie Delpy]]. En 2003, il prête sa voix au personnage d'[[Arthur]], le jeune héros de la série animée à succès [[Kaena, La Prophétie]], ouvrant ainsi une nouvelle dimension à sa carrière cinématographique.

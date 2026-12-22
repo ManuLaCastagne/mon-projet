@@ -2,6 +2,8 @@
 tags: 
   - DCDL
   - Architecture
+aliases:
+  - Canisses
 indice_1 : 
   - Roseau
 indice_2 : 
@@ -26,6 +28,8 @@ Quel type de matériau est souvent utilisé en jardinage pour créer des clôtur
 Dans le domaine des aménagements extérieurs, comment appelle-t-on un brise-vue qui fait également office de protection solaire? <!-- score: 5 -->
 
 Par quel terme désigne-t-on une natte de branches, généralement en [[roseau]] ou [[osier]], utilisée pour protéger une terrasse ou un jardin?
+
+Quel mot provençal, dérivé de canne, désigne les tiges de roseaux que l'on assemble pour former des coupe-vent ?
 
 ###### Description
 

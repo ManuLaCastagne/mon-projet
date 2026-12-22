@@ -37,6 +37,6 @@ Quel scientifique français a étudié le [[bacille de Yersin]] et contribué à
 
 Ce qui est moins connu, c'est qu'il fut également un pionnier dans l'étude des sérums antivenimeux, travaillant sur les morsures de serpent en se basant sur les recherches de son ami et collègue, [[Louis Pasteur]].  
 
-En 1894, [[Calmette]] fonda le premier institut Pasteur à l'extérieur de la France, à [[Saigon]], consolidant ainsi son influence internationale dans le domaine médical.  
+En 1894, [[Calmette]] fonda le premier institut Pasteur à l'extérieur de la France, à [[Saïgon]], consolidant ainsi son influence internationale dans le domaine médical.  
 
 Il effectua des recherches approfondies sur les maladies tropicales durant son séjour au [[Vietnam]] et contribua notablement à la lutte contre les épidémies de peste et de choléra, apportant une aide cruciale dans les régions coloniales françaises.

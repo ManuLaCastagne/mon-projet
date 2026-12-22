@@ -4,6 +4,8 @@ tags:
   - États-Unis
   - Années_1890
   - XIXe
+aliases:
+  - Basketball
 debut: 
 fin: 
 indice_1 : 

@@ -42,7 +42,7 @@ Quel film de [[Terrence Malick]] vaut à [[Hans Zimmer]] une nomination à l'Osc
 
 Basé sur le roman éponyme de [[James Jones]], ce long-métrage se déroule pendant la [[bataille de Guadalcanal]], une confrontation cruciale du théâtre du Pacifique lors de la [[Seconde Guerre mondiale]], en 1942. 
 
-Le film a été nominé pour sept Oscars, y compris celui du meilleur film, et se distingue par son casting d'ensemble impressionnant, comprenant des acteurs renommés tels que [[Sean Penn]] ou [[Georges Clooney]].
+Le film a été nominé pour sept Oscars, y compris celui du meilleur film, et se distingue par son casting d'ensemble impressionnant, comprenant des acteurs renommés tels que [[Sean Penn]] ou [[George Clooney]].
 
 Malgré le succès critique, [[La Ligne rouge]] est également connue pour son exploration philosophique et ses longues scènes contemplatives, marquant le retour de [[Terrence Malick]] au cinéma après une absence de 20 ans.
 

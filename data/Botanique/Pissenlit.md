@@ -26,7 +26,7 @@ Appréciée pour mes feuilles cueillies avant la floraison, au moment où elles 
 
 ###### Description
 
-Le pissenlit, connu scientifiquement sous le nom de *Taraxacum officinale*, appartient à la famille des [[Asteracées]], souvent appelée la famille des marguerites. 
+Le pissenlit, connu scientifiquement sous le nom de *Taraxacum officinale*, appartient à la famille des [[Astéracées]], souvent appelée la famille des marguerites. 
 
 Originaire d'[[Europe]] et d'[[Asie]], cette plante vivace est réputée pour sa floraison abondante au printemps et est surnommée par certains "dents de lion" en raison de la forme dentelée de ses feuilles. 
 

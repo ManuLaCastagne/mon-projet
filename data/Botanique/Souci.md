@@ -26,7 +26,7 @@ culture_g_justification: "Plante médicinale et ornementale assez connue, suscep
 
 ###### Description
 
-Le "Souci", connu scientifiquement sous le nom de [[Calendula officinalis]], appartient à la famille botanique des [[Asteracées]] et est originaire de la région méditerranéenne.
+Le "Souci", connu scientifiquement sous le nom de [[Calendula officinalis]], appartient à la famille botanique des [[Astéracées]] et est originaire de la région méditerranéenne.
 
 On reconnaît facilement cette plante à ses fleurs brillantes jaune orangé, qui fleurissent généreusement du printemps jusqu'à l'automne.
 

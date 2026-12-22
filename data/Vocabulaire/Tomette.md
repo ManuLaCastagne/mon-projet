@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Tommette
 latitude: 48.8497796
 longitude: 2.2985535
 location: 48.8497796,2.2985535
@@ -32,6 +34,8 @@ Dans quel type de revêtement de sol, typiquement utilisé dans les maisons prov
 Dans quel quartier historique de [[Lyon]], classé au [[patrimoine mondial de l'UNESCO]] en 1998, peut-on observer de nombreuses constructions utilisant des tomettes en terre cuite locale ?
 
 Quelle ville de France, connue pour être un centre de production de tomettes, abrite l'une des plus anciennes manufactures de tomettes, la fabrique des [[Ets Louis Corviglia]], fondée en 1873 ?
+
+Quel petit carreau rouge de terre cuite ayant fait la réputation de [[Salernes]] est le revêtement de sol le plus typique de la [[Provence]] ?
 
 ###### Description
 

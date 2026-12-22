@@ -24,7 +24,7 @@ culture_g_justification: "Gibbon distinctif par sa poche vocale et ses cris, int
 
 Quel animal, avec une envergure pouvant atteindre 1,5 mètre, est connu pour ses vocalises puissantes grâce à une large poche gutturale, et vit principalement dans les forêts de [[Sumatra]] et de la [[Malaisie]]? 
 
-En 2007, quel [[primate]] arboricole a été classé vulnérable par l'[[Union internationale pour la conservation de la nature (UICN)]] en raison de la perte de son habitat et du trafic illégal d'animaux?
+En 2007, quel [[Primates|primate]] arboricole a été classé vulnérable par l'[[Union internationale pour la conservation de la nature (UICN)]] en raison de la perte de son habitat et du trafic illégal d'animaux?
 
 Quel gibbon, unique pour ses bras extrêmement longs par rapport à sa taille, est souvent confondu avec un singe mais fait partie de la famille des [[Hylobatidae]] et est le seul de cette famille à posséder une telle poche vocale?
 

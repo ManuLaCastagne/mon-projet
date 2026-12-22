@@ -24,7 +24,7 @@ culture_g_justification: "Primate connu pour sa queue préhensile et ses comport
 
 Quel animal, utilisant souvent sa queue comme un cinquième membre, est reconnu pour son agilité dans les forêts denses de [[Amérique du Sud]] et [[Amérique centrale]] ?  
 
-Quel est le [[primate]], identifié en 1820 par le naturaliste allemand [[Heinrich Kuhl]], qui est connu pour sa vocalisation particulière et sa capacité à vivre dans des groupes sociaux complexes ?  
+Quel est le [[Primates|primate]], identifié en 1820 par le naturaliste allemand [[Heinrich Kuhl]], qui est connu pour sa vocalisation particulière et sa capacité à vivre dans des groupes sociaux complexes ?  
 
 Quel animal, qui tire son nom d'un mot [[Espagnol]] signifiant « araignée », fait partie de l'ordre des [[Primates]] et est étudié pour son intelligence et ses comportements sociaux avancés ?
 
