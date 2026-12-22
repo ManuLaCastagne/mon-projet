@@ -146,7 +146,9 @@ regroupe les membres qui suivent. Les listes appartiennent au PO : ne jamais ré
 Toute fiche que la nuit vérifie ou modifie (lot, signalement, enrichissement, indices, image, date, création) reçoit la
 propriété `revue_claude: AAAA-MM-JJ` dans son en-tête : `python3 -I $O/revue.py marquer data <fiche.md> …` (chemins
 relatifs à `data`). Le tag `Certifié` appartient au PO : ne jamais l'ajouter ni le retirer. L'application affiche
-✋ (certifiée par le PO), ⭐ (revue par Claude) ou 🤝 (les deux).
+✋ (certifiée par le PO), ⭐ (au moins une question vérifiée par Claude) ou 🤝 (les deux).
+Depuis CM-074/CM-075 (décision du PO du 22/12/2026), ⭐ ne vaut plus « fiche vérifiée » : seule la propriété
+`fiche_complete` (🌟), posée par `fiches_pauvres.py completer` après une revue de la fiche entière, le signifie.
 
 ## Liens entre concepts (CM-060, décision du PO du 08/12/2026)
 
@@ -367,3 +369,25 @@ Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm00
 3. `python3 -I <outillage>/questions_libres.py appliquer decisions.json` (essai d'abord avec `--dry-run`). Les lignes
    d'origine sont recopiées dans « Archives questions » (`cm072 <verdict> <date>`) : rien n'est supprimé.
 4. Compte rendu dans la demande de fusion : fiches traitées, nombre de chaque verdict, fiches restantes.
+
+## Fiches pauvres et repère « fiche complète » 🌟 (CM-075, décision du PO du 22/12/2026)
+
+Une fiche pauvre a moins de 3 questions, une description de moins de 400 caractères ou des questions « Question : … »
+en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
+
+Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage` :
+1. `python3 -I <outillage>/fiches_pauvres.py lister 20 --exclure <fiches déjà modifiées cette nuit>` : par
+   culture_g_score décroissant.
+2. Si la fiche est le doublon d'une autre (ex. « Château de Versailles » et « Palais de Versailles »), ne pas
+   l'enrichir : la noter dans le compte rendu pour un lot de fusion (CM-071).
+3. Sinon, revue de la fiche entière, chaque fait vérifié sur une source (Wikipédia FR, `wp_extrait.py`) :
+   - questions : au moins 3, justes, sans le nom de la fiche, selon les règles de rédaction ; ajout avec
+     `enrichir.py`, reformulation avec `corriger_faits.py` (l'ancienne version est archivée) ; les lignes
+     « Question : … » passent par `questions_libres.py` ;
+   - description : au moins 400 caractères, avec les personnes, dates et œuvres clés (pour un film : réalisateur,
+     acteurs principaux, année, distinctions) ; liens conformes à CM-060 (pas de pays ni de grande ville-dimension,
+     pas de lien vers une année ni vers la fiche elle-même) ;
+   - indices : les 6, du plus vague au plus précis, sans le nom (`indices.py`).
+4. `python3 -I <outillage>/fiches_pauvres.py completer data/<fiche>.md …` : pose `fiche_complete` et `revue_claude`
+   seulement si les critères sont remplis ; une fiche refusée reste à reprendre la nuit suivante.
+5. Compte rendu dans la demande de fusion : fiches complétées, refus et raisons, doublons repérés.
