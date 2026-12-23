@@ -375,9 +375,19 @@ Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm00
 Une fiche pauvre a moins de 3 questions, une description de moins de 400 caractères ou des questions « Question : … »
 en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
 
-Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage` :
-1. `python3 -I <outillage>/fiches_pauvres.py lister 20 --exclure <fiches déjà modifiées cette nuit>` : par
-   culture_g_score décroissant.
+**Une fiche pauvre n'est garnie que si le PO le demande (CM-082, décision du PO du 23/12/2026).** Une fiche courte peut
+l'être par choix (ex. « Manumission » : une question de vocabulaire, rien de plus) ; la nuit ne garnit plus d'office les
+fiches pauvres et `fiches_pauvres.py lister` ne sert plus à choisir le travail de la nuit (seulement à mesurer). Dans
+l'application, une fiche pauvre s'affiche en ambre ; un toucher la demande. Les demandes arrivent dans les tickets
+`signalement` sous la forme `- [garnir] Thème/Fiche` (pas de question ni d'intention). Une demande `[enrichir]` sur une
+fiche entière pauvre ou une demande `[création]` sur une fiche pauvre existante (règle du 23/12/2026) valent aussi demande
+de garnissage, en gardant les questions du PO.
+
+Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage`, pour chaque
+ligne `[garnir]` des tickets, des plus anciens aux plus récents, **au plus 20 par nuit** (les suivantes attendent la nuit
+d'après ; le ticket n'est fermé qu'une fois toutes ses lignes traitées) :
+1. Retrouver la fiche (renommages CM-070 compris). Si elle n'est plus pauvre (`fiches_pauvres.py completer` la refuserait
+   pour aucune raison, ou elle porte déjà 🌟), répondre « déjà garnie » dans le ticket.
 2. Si la fiche est le doublon d'une autre (ex. « Château de Versailles » et « Palais de Versailles »), ne pas
    l'enrichir : la noter dans le compte rendu pour un lot de fusion (CM-071).
 3. Sinon, revue de la fiche entière, chaque fait vérifié sur une source (Wikipédia FR, `wp_extrait.py`) :
@@ -390,7 +400,8 @@ Chaque nuit, après les signalements, le nettoyage, la veille et les questions l
    - indices : les 6, du plus vague au plus précis, sans le nom (`indices.py`).
 4. `python3 -I <outillage>/fiches_pauvres.py completer data/<fiche>.md …` : pose `fiche_complete` et `revue_claude`
    seulement si les critères sont remplis ; une fiche refusée reste à reprendre la nuit suivante.
-5. Compte rendu dans la demande de fusion : fiches complétées, refus et raisons, doublons repérés.
+5. Compte rendu dans la demande de fusion et dans le ticket : fiches garnies, refus et raisons, doublons repérés. Les
+   questions déjà présentes (souvent tapées par le PO ou tirées d'un jeu télé) sont gardées telles quelles.
 
 ## Tiroirs à vérifier (CM-076, décisions du PO du 22/12/2026)
 
