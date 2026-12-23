@@ -112,3 +112,20 @@ def test_entete_sans_pyyaml(monkeypatch):
     monkeypatch.setattr(F, "yaml", None)
     d = F.lire_entete("tags:\n  - Sport\ndebut: 1972\nindice_1 : \n  - 800 mètres\naliases:\n  - Kip")
     assert d["debut"] == "1972" and d["indice_1"] == ["800 mètres"] and d["aliases"] == ["Kip"] and F.annee(d["debut"]) == 1972
+
+
+def test_completer_lieux_une_seule_valeur_sinon_rien():
+    res = {"A/Watteau": {"statut": "rattachée", "nature": "personne", "wikidata": "Q1"},
+           "A/Double": {"statut": "rattachée", "nature": "personne", "wikidata": "Q2"},
+           "G/Baule": {"statut": "rattachée", "nature": "lieu", "wikidata": "Q3"},
+           "C/Film": {"statut": "rattachée", "nature": "film", "wikidata": "Q4"}}
+    u = lambda q: {"value": f"http://www.wikidata.org/entity/{q}"}
+    lignes = [{"item": u("Q1"), "naissanceLieuLabel": {"value": "Valenciennes"}},
+              {"item": u("Q2"), "naissanceLieuLabel": {"value": "Lyon"}}, {"item": u("Q2"), "naissanceLieuLabel": {"value": "Paris"}},
+              {"item": u("Q3"), "regionLabel": {"value": "Loire-Atlantique"}}]
+    vues = []
+    n = F.completer_lieux(res, lambda r: vues.append(r) or lignes)
+    assert n == 3 and "wd:Q4" not in vues[0]
+    assert res["A/Watteau"]["lieu_naissance"] == "Valenciennes" and res["A/Double"]["lieu_naissance"] is None
+    assert res["G/Baule"]["region"] == "Loire-Atlantique" and "lieux_cherches" not in res["C/Film"]
+    assert F.completer_lieux(res, lambda r: lignes) == 0
