@@ -22,6 +22,9 @@ indice_5 :
   - Moyen-Orient
 indice_6 : 
   - Jordanie
+pays:
+  - "Jordanie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale jordanienne utile pour la géographie du Proche-Orient, mais moins fréquente et moins structurante que les principales capitales de la région."
 revue_claude: 2026-12-18

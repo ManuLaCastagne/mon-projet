@@ -20,6 +20,11 @@ indice_6 :
   - Gaulliste influent
 questions:
  - Quel homme politique, ayant joué un rôle prépondérant dans la Constitution de 1958, a été Premier Ministre sous Charles de Gaulle ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante de la fondation de la Ve République, régulièrement interrogée mais moins incontournable que les principaux chefs d’État français."
 revue_claude: 2026-12-11

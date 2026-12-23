@@ -1,4 +1,7 @@
 ---
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Nom imagé d'une variété de pêche très spécifique, presque uniquement exploitable dans une question de vocabulaire gastronomique."
 ---

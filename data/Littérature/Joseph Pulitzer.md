@@ -23,6 +23,12 @@ indice_6 :
   - Rédacteur influent
 questions:
  - En 1885,  quel journaliste américain associé à un prix littéraire lance une campagne de presse pour financer la construction du socle de la statue de la Liberté ?
+nationalite:
+  - "Hongrie"
+  - "États-Unis"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fondateur des prix Pulitzer et figure importante de la presse américaine, régulièrement présent dans les questions sur le journalisme et les récompenses."
 revue_claude: 2026-12-04

@@ -22,6 +22,12 @@ indice_6 :
   - Posthume
 questions:
  - A quel écrivain suédois, disparu en 2004, doit-on...
+nationalite:
+  - "Suède"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Auteur de Millénium, incontournable pour le thriller nordique, ses personnages et son parcours journalistique."
 revue_claude: 2026-11-30

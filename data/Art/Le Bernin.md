@@ -23,6 +23,12 @@ indice_6 :
   - chapelle Cornaro
 questions:
  - Quel sculpteur italien né en 1598 a réalisé le matelas sur lequel repose la sculpture représentant Hermaphrodite endormi ?
+nationalite:
+  - "Italie"
+metier:
+  - "sculpteur"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Le Bernin est une figure fondamentale du baroque, à la fois sculpteur, architecte et urbaniste, avec de nombreuses œuvres emblématiques à Rome."
 revue_claude: 2026-12-23

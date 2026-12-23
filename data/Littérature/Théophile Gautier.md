@@ -22,6 +22,12 @@ indice_6 :
   - critique d'art
 questions:
  - Vers le milieu du 19e siècle, quel écrivain français a publié "Constantinople" et "Le Roman de la momie" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "critique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Auteur romantique et parnassien associé à l'art pour l'art, à Émaux et Camées et à Mademoiselle de Maupin, avec plusieurs angles littéraires."
 revue_claude: 2026-12-20

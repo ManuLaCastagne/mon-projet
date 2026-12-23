@@ -20,6 +20,12 @@ indice_5:
   - album L'arme de paix
 indice_6:
   - membre du collectif Time Bomb
+nationalite:
+  - "France"
+metier:
+  - "rappeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Rappeur français reconnu pour son écriture, ses albums, le collectif Time Bomb et ses liens avec la littérature et le cinéma."
 revue_claude: 2026-12-04

@@ -22,6 +22,9 @@ indice_6:
   - fjords et montagnes
 questions:
   - Quelle île du Canada, appartenant à l'archipel arctique et également appelée Qikiqtaaluk, est séparée du Groenland par une mer portant son nom?
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Grande île arctique intéressante pour l’exploration et la géographie canadienne, mais rarement prioritaire pour un généraliste."
 revue_claude: 2026-12-18

@@ -22,6 +22,13 @@ indice_6 :
   - films francophones
 questions:
  - Quelle actrice, née en 1999 est la fille de Vanessa Paradis et de Johnny Depp ?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Actrice médiatisée par sa filiation et quelques films, mais encore peu importante et peu transversale pour un quiz généraliste."
 revue_claude: 2026-11-24

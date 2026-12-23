@@ -26,6 +26,9 @@ questions:
  - Quelle côte, comprise entre l'estuaire de la Gironde et l'Géographie/Espagne, correspond au littoral des Landes ?
 
 
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grande façade atlantique française liée aux Landes, au surf, aux plages et à la dune du Pilat, avec une portée surtout touristique."
 revue_claude: 2026-11-25

@@ -20,6 +20,12 @@ indice_5:
   - Mort à 36 ans
 indice_6:
   - Journal intime Le Mausolée des amants
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain et photographe important pour la littérature autobiographique et la mémoire du sida, mais peu fréquent hors de ces angles."
 revue_claude: 2026-12-10

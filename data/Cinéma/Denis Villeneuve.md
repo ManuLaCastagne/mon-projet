@@ -20,6 +20,11 @@ indice_5 :
   - cinéaste canadien
 indice_6 : 
   - science-fiction
+nationalite:
+  - "Canada"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur contemporain majeur, particulièrement rentable grâce à Incendies, Arrival, Blade Runner 2049 et Dune."
 revue_claude: 2026-12-08

@@ -20,6 +20,9 @@ indice_6 :
   - emprisonnée pour escroquerie
 questions:
  - Quelle femme d'affaires est inculpée pour escroquerie trois ans après avoir fondé "La Gazette du Franc et des Nations" ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Son scandale financier illustre l’histoire économique française, mais constitue un sujet de niche peu récurrent."
 ---

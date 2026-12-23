@@ -20,6 +20,11 @@ indice_6 :
   - enquête économique
 questions:
  - Quel producteur, né en 1962, présente "Capital" ?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Créateur et animateur de Capital, il constitue un repère utile à la croisée du journalisme économique et de la télévision."
 revue_claude: 2026-12-22

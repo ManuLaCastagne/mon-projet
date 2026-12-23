@@ -22,6 +22,12 @@ indice_6 :
   - Jeux de société
 questions:
  - Qui a écrit "Jeux de Société" en 1988 excelle dans la satire joyeuse ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "professeur"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Romancier britannique reconnu pour ses satires universitaires, mais rarement incontournable hors des questions littéraires spécialisées."
 revue_claude: 2026-12-21

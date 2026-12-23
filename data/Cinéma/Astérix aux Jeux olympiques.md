@@ -22,6 +22,11 @@ indice_6 :
   - film français
 questions:
  - En 2008, dans quelle comédie avec Alain Delon, Clovis Cornillac et Gérard Depardieu, Amélie Mauresmo apparaît-elle?
+pays:
+  - "Allemagne"
+  - "Belgique"
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film populaire de la franchise Astérix, surtout utile pour quelques questions sur son casting, son budget et ses caméos."
 revue_claude: 2026-12-03

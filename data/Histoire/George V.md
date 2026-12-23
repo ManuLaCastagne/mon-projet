@@ -20,6 +20,12 @@ indice_6 :
   - abdication de son fils Édouard VIII
 questions:
  - A quel roi de Grande-Bretagne, dont il était le cousin, Nicolas II ressemblait-il à un point tel qu'il arrivait qu'on puisse les confondre?
+nationalite:
+  - "Raj britannique"
+  - "Royaume-Uni"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roi britannique associé à la Première Guerre mondiale et à la création de la maison Windsor, avec des angles de quiz assez limités."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - conspirations politiques
 questions:
  - Quel roman de Dumas père, paru en feuilleton dès 1854, met en scène le personnage appelé Salvator, qui s'oppose à la police de Charles X?
+auteur:
+  - "[[Alexandre Dumas]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Roman de Dumas relativement peu connu, dont les possibilités de questions restent limitées malgré son intérêt historique."
 revue_claude: 2026-11-30

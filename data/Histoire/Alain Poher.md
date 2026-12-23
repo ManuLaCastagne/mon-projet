@@ -20,6 +20,11 @@ indice_6 :
   - figure politique de la Cinquième République
 questions:
  - De 1968 à 1992, quel homme d'Etat français est président du Sénat?
+nationalite:
+  - "France"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Personnalité politique française utile pour l'intérim présidentiel et le Sénat, mais nettement moins connue que les grands dirigeants de la Ve République."
 revue_claude: 2026-12-12

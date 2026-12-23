@@ -20,6 +20,13 @@ indice_5:
   - Extase mystique
 indice_6:
   - Réformatrice de l'ordre carmélitain
+nationalite:
+  - "Espagne"
+  - "couronne de Castille"
+metier:
+  - "mystique"
+  - "catholique"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réformatrice du Carmel, mystique et auteure du Château intérieur, Thérèse d’Avila est une référence solide en religion, littérature et art."
 verifie_cm034: "2026-11-25"

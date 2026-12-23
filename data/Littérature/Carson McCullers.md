@@ -22,6 +22,12 @@ indice_6 :
   - membre de la Génération perdue
 questions:
  - En 1940, quelle romancière américaine devient célèbre avec son 1er roman, intitulé "Le coeur est un chasseur solitaire"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière importante du Southern Gothic, mais relativement peu connue du grand public francophone et rarement interrogée hors de questions spécialisées."
 revue_claude: 2026-12-21

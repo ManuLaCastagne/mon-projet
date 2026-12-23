@@ -22,6 +22,13 @@ indice_6 :
   - androgyne
 questions:
  - D'Andy Warhol et surtout de Jean-Paul Goude, j'impose mon physique androgyne, ma coupe en brosse s'imposent dans les années 80 notamment au cinéma dans "James Bond  Dangereusement vôtre". Elle était géniale dans ce rôle.  Chanteuse devenue mondialement célèbre pour ma reprise disco de "La vie en rose", je suis...
+nationalite:
+  - "France"
+  - "Jamaïque"
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Artiste singulière reliant musique, mode, cinéma et culture pop, Grace Jones reste toutefois une référence de second rang dans les quiz généralistes."
 revue_claude: 2026-12-09

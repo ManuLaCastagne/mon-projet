@@ -22,6 +22,12 @@ indice_6 :
   - Bruce Willis
 questions:
  - Quelle actrice, qui joue la fille du personnage incarné par Bruce Willis dans "Armageddon" est la fille du chanteur d'Aerosmith ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice surtout associée à Arwen et à Aerosmith, avec une présence régulière mais secondaire dans les quiz généralistes."
 revue_claude: 2026-11-24

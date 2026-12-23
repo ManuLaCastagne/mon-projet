@@ -16,6 +16,11 @@ indice_5:
   - Confrérie secrète
 indice_6:
   - Adversaire rusé
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur britannique très identifiable par Sherlock, Alan Turing, Marvel et Le Hobbit, avec des passerelles nombreuses."
 revue_claude: 2026-12-15

@@ -20,6 +20,11 @@ indice_5:
   - L'Âme du Mal
 indice_6:
   - Romans à suspense
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur populaire du thriller français, identifiable par La Trilogie du mal, mais encore peu central dans la culture générale classique."
 revue_claude: 2026-12-05

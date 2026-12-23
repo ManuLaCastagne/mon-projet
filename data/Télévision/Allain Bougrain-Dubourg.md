@@ -18,6 +18,12 @@ indice_5:
   - Collaborateur de longue date de France 3
 indice_6:
   - Président de la Ligue pour la protection des oiseaux
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste et défenseur français de la cause animale, régulièrement associé à la télévision animalière et à la LPO."
 revue_claude: 2026-12-22

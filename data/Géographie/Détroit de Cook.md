@@ -24,6 +24,9 @@ indice_6 :
   - passage maritime
 questions:
  - Quel détroit sépare les deux îles de la Nouvelle-Zélande ?
+pays:
+  - "Nouvelle-Zélande"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Repère géographique classique de la Nouvelle-Zélande, mais moins fréquent et moins transversal que les grands détroits mondiaux."
 revue_claude: 2026-12-04

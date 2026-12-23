@@ -18,6 +18,12 @@ indice_5 :
   - acteur français
 indice_6 : 
   - TF1
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur populaire associé à quelques programmes télévisés, mais encore peu rentable hors de ces références précises."
 revue_claude: 2026-12-22

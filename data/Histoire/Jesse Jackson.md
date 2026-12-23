@@ -20,6 +20,12 @@ indice_6 :
   - Conseiller de Martin Luther King
 questions:
  - Quel pasteur compagnon de lutte de MLK a été candidat à la présidence des USA en 1984 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "pasteur"
+  - "politique"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Leader afro-américain des droits civiques et candidat démocrate, il permet des liens avec Martin Luther King, la politique américaine et la lutte contre le racisme."
 revue_claude: 2026-12-01

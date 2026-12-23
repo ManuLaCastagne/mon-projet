@@ -20,6 +20,13 @@ indice_6 :
   - emprisonné après la Seconde Guerre mondiale
 questions:
  - Quel enfant, devenu empereur en 1908 à l'âge de 3 ans, a occupé le pouvoir en Chine jusqu'à la proclamation de la république, en 1912 ?
+nationalite:
+  - "Mandchoukouo"
+  - "République populaire de Chine"
+  - "dynastie Qing"
+metier:
+  - "jardinier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dernier empereur de Chine, il relie la fin de l’empire, la révolution chinoise, le Mandchoukouo et le cinéma."
 ---

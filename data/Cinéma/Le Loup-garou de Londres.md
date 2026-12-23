@@ -22,6 +22,13 @@ indice_6:
   - Londres la nuit
 questions:
   - En 1981, dans quel film de John Landis, se passant en Grande-Bretagne, un homme se transforme-t-il en un lycanthrope?
+realisateur:
+  - "[[John Landis]]"
+pays:
+  - "Australie"
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Classique de l’horreur et du maquillage, relié à John Landis, Michael Jackson, la culture pop et le cinéma de genre."
 revue_claude: 2026-12-08

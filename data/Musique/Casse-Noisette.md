@@ -22,6 +22,9 @@ indice_6 :
   - Danse de la Fée Dragée
 questions:
  - Ballet dont Andy de Groat donna une version modernisée à l'Opéra de Massy en 1995, ma première représentation a eu lieu au théâtre Marinski en 1892.
+auteur:
+  - "[[Piotr Ilitch Tchaïkovski]]"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Ballet extrêmement célèbre de Tchaïkovski, central dans les quiz sur la musique classique, les ballets, les contes et les fêtes de fin d’année."
 revue_claude: 2026-11-25

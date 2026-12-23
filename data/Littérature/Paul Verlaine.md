@@ -22,6 +22,12 @@ indice_6 :
   - Poèmes saturniens
 questions:
  - En 1881, dans un texte débutant par "Le ciel est par-dessus le toit", quel poète regarde le ciel "si bleu, si calme"?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Poète incontournable de la littérature française, dont l’œuvre, le symbolisme et la relation avec Rimbaud fournissent de nombreux repères."
 revue_claude: 2026-12-20

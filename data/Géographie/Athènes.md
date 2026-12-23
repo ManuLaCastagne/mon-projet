@@ -23,6 +23,9 @@ indice_5 :
   - Socrate
 indice_6 : 
   - Platon
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ville fondatrice de la civilisation grecque classique, de la démocratie, de la philosophie, des arts et des Jeux olympiques modernes."
 ---

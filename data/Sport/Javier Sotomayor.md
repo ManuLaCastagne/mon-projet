@@ -20,6 +20,11 @@ indice_6 :
   - Championnats du monde
 questions:
  - En 1988, quel athlète cubain bat pour la 1re fois le record du monde de saut en hauteur avec un bond à 2,43 m ?
+nationalite:
+  - "Cuba"
+metier:
+  - "sauteur en hauteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Son record mondial toujours en vigueur fait de Sotomayor une question classique d’athlétisme, malgré une portée limitée."
 revue_claude: 2026-12-12

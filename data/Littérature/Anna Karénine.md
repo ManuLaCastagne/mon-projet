@@ -22,6 +22,11 @@ indice_6 :
   - Stiva Oblonsky
 questions:
  - Dans quel roman de Léon Tolstoï l'héroïne reçoit-elle une lettre de son mari dans laquelle il ne lui tient pas rigueur d'avoir fauté avec le comte Vronski?
+auteur:
+  - "[[Léon Tolstoï]]"
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Chef-d’œuvre universel de Tolstoï, très rentable grâce à ses liens avec la littérature russe, l’histoire sociale et de nombreuses adaptations."
 revue_claude: 2026-11-26

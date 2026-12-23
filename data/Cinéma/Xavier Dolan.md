@@ -20,6 +20,12 @@ indice_5:
   - Collaboration avec Anne Dorval
 indice_6:
   - Prix du Jury à Cannes
+nationalite:
+  - "Canada"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur québécois très présent dans les quiz francophones grâce à Cannes, ses films, ses activités d'acteur et son lien avec Harry Potter."
 revue_claude: 2026-11-24

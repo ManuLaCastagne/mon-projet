@@ -22,6 +22,9 @@ indice_5 :
   - Karzai
 indice_6 : 
   - 2001
+pays:
+  - "Afghanistan"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale d'un pays au cœur de nombreux conflits contemporains, avec des liens forts à l'Asie centrale, à l'islam et à la géopolitique."
 revue_claude: 2026-11-25

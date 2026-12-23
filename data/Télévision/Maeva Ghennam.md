@@ -19,6 +19,11 @@ indice_5 :
   - réseaux sociaux
 indice_6 : 
   - chirurgie esthétique
+nationalite:
+  - "France"
+metier:
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Personnalité de téléréalité connue dans un public ciblé, offrant surtout des questions biographiques ou liées aux Marseillais."
 revue_claude: 2026-12-01

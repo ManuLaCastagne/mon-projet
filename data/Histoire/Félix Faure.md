@@ -20,6 +20,11 @@ indice_6 :
   - membre du Parti républicain
 questions:
  - Quel président de la République  française est resté dans l'histoire pour être mort à l'Elysée d'épectase ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Président de la IIIe République surtout retenu pour sa mort scandaleuse et l’affaire Dreyfus, avec des angles relativement limités."
 ---

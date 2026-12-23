@@ -18,6 +18,11 @@ indice_5:
   - Famille excentrique
 indice_6:
   - Bouc émissaire
+auteur:
+  - "[[Daniel Pennac]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Saga française identifiable par Daniel Pennac, mêlant roman policier, humour et chronique sociale."
 revue_claude: 2026-12-20

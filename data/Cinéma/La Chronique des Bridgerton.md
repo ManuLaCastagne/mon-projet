@@ -17,6 +17,9 @@ indice_5 :
   - Histoires d'amour
 indice_6 : 
   - Frères et sœurs
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série historique très populaire auprès du public francophone, mais encore trop récente pour être un incontournable durable des quiz."
 revue_claude: 2026-12-16

@@ -20,6 +20,11 @@ indice_5:
   - faux documentaire
 indice_6:
   - Leonard Zelig
+realisateur:
+  - "[[Woody Allen]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film singulier de Woody Allen, intéressant pour le faux documentaire et son procédé de caméléon social, mais peu fréquent."
 ---

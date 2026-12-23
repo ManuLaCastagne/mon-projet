@@ -22,6 +22,12 @@ indice_6 :
   - humour et personnalité pétillante
 questions:
  - En 2015, quelle comédienne réalise le film "Qui c'est les plus forts?", qui met en scène 2 amies sans emploi souhaitant acheter un bar?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Personnalité française identifiable dans la comédie et la réalisation, mais de portée et de fréquence quiz secondaires."
 revue_claude: 2026-11-24

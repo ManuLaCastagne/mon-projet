@@ -23,6 +23,12 @@ indice_6 :
   - école de Moscou
 questions:
  - Egalement appelé saint André l'Iconographe, auteur de l'icône de la Trinité, je suis…
+nationalite:
+  - "grande-principauté de Moscou"
+metier:
+  - "moine"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure majeure de l’iconographie orthodoxe russe, principalement utile pour quelques questions spécialisées sur l’art religieux."
 revue_claude: 2026-12-23

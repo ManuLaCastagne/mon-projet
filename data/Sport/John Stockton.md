@@ -20,6 +20,11 @@ indice_6 :
   - 1992 Jeux olympiques Dream Team
 questions:
  - Avec 15 806 passes décisives à son actif, dans quel sport l'Américain John Stockton est-il le meilleur passeur de l'histoire de la NBA?
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Légende de la NBA et détenteur de records majeurs, mais surtout mobilisé dans des quiz spécialisés en basket."
 revue_claude: 2026-12-02

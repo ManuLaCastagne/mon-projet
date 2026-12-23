@@ -23,6 +23,12 @@ indice_6 :
   - Ami d'André Breton
 questions:
  - Quel peintre et sculpteur né au Havre en 1901,  s'étant, en partie, inspiré des dessins d'enfants pour ses oeuvres, a été le théoricien  de l'art brut ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Dubuffet est un repère important de l’art brut et de l’art contemporain français, avec des œuvres, concepts et controverses identifiables."
 revue_claude: 2026-12-23

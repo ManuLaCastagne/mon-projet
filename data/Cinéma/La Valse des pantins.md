@@ -20,6 +20,11 @@ indice_5 :
   - Jerry Lewis
 indice_6 : 
   - satire sociale
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film important de Scorsese et de la filmographie de De Niro, offrant plusieurs repères cinématographiques mais restant relativement spécialisé."
 revue_claude: 2026-12-08

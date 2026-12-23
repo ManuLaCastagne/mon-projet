@@ -18,6 +18,11 @@ indice_5 :
   - Frères et sœurs dans le métier
 indice_6 : 
   - Acteur et scénariste français
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur fortement associé à Léodagan dans Kaamelott, ce qui le rend utile dans les quiz sur cette série mais moins au-delà."
 revue_claude: 2026-12-22

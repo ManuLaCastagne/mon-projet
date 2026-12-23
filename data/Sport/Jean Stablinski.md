@@ -18,6 +18,12 @@ indice_5:
   - Champion du monde
 indice_6:
   - Carrière professionnelle
+nationalite:
+  - "France"
+  - "Pologne"
+metier:
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Champion du monde et associé à un secteur mythique de Paris-Roubaix, Stablinski demeure toutefois une figure cycliste secondaire."
 ---

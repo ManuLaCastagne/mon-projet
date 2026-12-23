@@ -22,6 +22,9 @@ indice_6 :
   - Eleven
 questions:
  - Dans quelle série américaine, avec Winona Ryder, lancée en...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Série populaire de Netflix, identifiable par les années 1980, le Monde à l’envers, ses personnages et ses références culturelles."
 revue_claude: 2026-12-08

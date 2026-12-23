@@ -19,6 +19,12 @@ indice_5 :
   - lance des défis souvent farfelus
 indice_6 : 
   - a popularisé le darkas
+nationalite:
+  - "France"
+  - "Tunisie"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animateur très médiatisé associé à une émission quotidienne majeure, avec de nombreuses entrées par la télévision et la polémique médiatique."
 revue_claude: 2026-12-22

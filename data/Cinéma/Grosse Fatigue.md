@@ -22,6 +22,11 @@ indice_6 :
   - Caméo de célébrités
 questions:
  - Film français sorti en 1994, je remporte le prix du meilleur scénario au festival de Cannes cette année-là. Film dont l'idée est née d'une mésaventure arrivée à Gérard Jugnot, je traite de l'usurpation d'identité et mets en scène une pléiade de comédiens jouant leur propre rôle, dont Carole Bouquet ou Josiane Balasko.
+realisateur:
+  - "[[Michel Blanc]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française originale sur le sosie et le milieu du spectacle, mais dont la fréquence reste moyenne."
 revue_claude: 2026-12-16

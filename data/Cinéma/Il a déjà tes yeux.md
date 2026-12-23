@@ -22,6 +22,9 @@ indice_6 :
   - différences culturelles et stéréotypes
 questions:
  - En 2017, dans quel film de Lucien Jean-Baptiste, ayant inspiré par la suite une série télévisée, un couple de Noirs adopte-t-il un enfant blanc?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie française à thème social identifiable, mais sa notoriété et sa fréquence dans les quiz restent faibles."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - médecine régénérative
 questions:
  - En 2010, quel chirurgien français a réussi la première greffe totale d'un visage ?
+nationalite:
+  - "France"
+metier:
+  - "chirurgien"
+  - "professeur"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chirurgien associé à une première médicale remarquable, mais dont la notoriété reste limitée hors des quiz médicaux."
 ---

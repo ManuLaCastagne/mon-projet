@@ -20,6 +20,11 @@ indice_5 :
   - La Madeleine à la veilleuse
 indice_6 : 
   - Saint Joseph charpentier
+nationalite:
+  - "duché de Lorraine"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Peintre classique des scènes nocturnes à la bougie, il se rattache à la peinture française, au clair-obscur et à la redécouverte des maîtres anciens."
 revue_claude: 2026-12-23

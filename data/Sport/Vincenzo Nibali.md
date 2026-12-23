@@ -20,6 +20,11 @@ indice_6 :
   - Squalo dello Stretto
 questions:
  - Entre 2013 et 2018. Vainqueur du Tour de France en 2014, je suis...
+nationalite:
+  - "Italie"
+metier:
+  - "coureur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand cycliste italien associé aux trois Grands Tours, régulièrement cité mais moins incontournable que les figures historiques du cyclisme."
 ---

@@ -18,6 +18,9 @@ indice_5 :
   - Dessinateur
 indice_6 : 
   - BD Franco-Belge
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dessinateur d’Astérix depuis 2013, identifiable grâce à une franchise très fréquente, mais restant une figure contemporaine spécialisée."
 revue_claude: 2026-12-10

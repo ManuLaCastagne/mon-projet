@@ -22,6 +22,11 @@ indice_6 :
   - meurtre présumé
 questions:
  - Dans quel film d'Alfred Hitchcock James Stewart incarne-t-il un photographe...
+realisateur:
+  - "[[Alfred Hitchcock]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Classique incontournable d'Hitchcock, fréquemment utilisé pour ses acteurs, son intrigue, sa mise en scène et son réalisateur."
 revue_claude: 2026-12-02

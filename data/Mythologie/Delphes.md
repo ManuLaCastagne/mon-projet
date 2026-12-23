@@ -18,6 +18,9 @@ indice_6 :
   - Omphalos
 questions:
  - Dans quelle ville de Phocide, où un temple lui était dédié, Apollon rendait-il…
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Site majeur de l'Antiquité, incontournable pour l'oracle, Apollon, la Pythie, l'omphalos et le monde grec."
 ---

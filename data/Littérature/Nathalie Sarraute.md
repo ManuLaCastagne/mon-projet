@@ -22,6 +22,13 @@ indice_6 :
   - Suspicion
 questions:
  - A quelle femme de lettres, née en Russie le 18 juillet 1900, doit-on "Enfance" et "Tropisme"?
+nationalite:
+  - "France"
+  - "Russie"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure majeure du Nouveau Roman, utile pour les mouvements littéraires et ses œuvres, mais moins connue du grand public."
 revue_claude: 2026-11-30

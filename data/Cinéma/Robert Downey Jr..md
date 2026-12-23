@@ -20,6 +20,11 @@ indice_5 :
   - acteur américain
 indice_6 : 
   - Avengers
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Vedette mondiale grâce à Iron Man et Marvel, mais aussi intéressante pour Chaplin, sa carrière et son retour au premier plan."
 revue_claude: 2026-12-14

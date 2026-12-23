@@ -22,6 +22,11 @@ indice_6 :
   - Beatrix Kiddo
 questions:
  - En 2003, quelle actrice incarne l'héroïne, experte dans le maniement des sabres, de "Kill Bill" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Son rôle dans Pulp Fiction, ses collaborations avec Tarantino et sa carrière internationale offrent de nombreuses entrées classiques de quiz."
 revue_claude: 2026-11-24

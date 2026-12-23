@@ -23,6 +23,9 @@ indice_6:
   - Manoir de la Seigneurie
 questions:
   - Quel petite île anglo-normande située à l'est de Guernesey est gouvernée par un vassal de la Reine ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Petite dépendance de la Couronne britannique intéressante pour ses particularités politiques et son histoire féodale."
 revue_claude: 2026-12-09

@@ -22,6 +22,12 @@ indice_6 :
   - œuvre majeure Le Cornet à dés
 questions:
  - Ecrivain, auteur du "Laboratoire central", Pablo Picasso était ami ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Poète et artiste lié à Picasso, au cubisme, à Montparnasse et à la persécution des Juifs, mais moins fréquent que les grandes figures littéraires."
 revue_claude: 2026-12-10

@@ -19,6 +19,12 @@ indice_5 :
   - Visage emblématique de M6
 indice_6 : 
   - A travaillé sur Le Bachelor  Le gentleman célibataire
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Présentateur de plusieurs émissions françaises très connues, utile dans les quiz télévisuels mais peu important au-delà de ce domaine."
 revue_claude: 2026-12-10

@@ -21,6 +21,12 @@ indice_5:
   - Scènes religieuses
 indice_6:
   - Couleurs vives
+nationalite:
+  - "Pays-Bas espagnols"
+metier:
+  - "peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Jordaens est un peintre baroque flamand significatif, mais nettement moins fréquent que Rubens ou Van Dyck."
 revue_claude: 2026-12-11

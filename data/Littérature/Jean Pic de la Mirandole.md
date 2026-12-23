@@ -21,6 +21,12 @@ indice_5:
   - 900 Thèses
 indice_6:
   - érudit
+nationalite:
+  - "duché de la Mirandole"
+metier:
+  - "philosophe"
+  - "humaniste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Humaniste emblématique de la Renaissance, Pic de la Mirandole ouvre des questions sur la philosophie, les langues, les Médicis et la dignité humaine."
 revue_claude: 2026-12-04

@@ -22,6 +22,13 @@ indice_6 :
   - réalisateur épique
 questions:
  - Révélé grâce au succès de "Memento", je ne sais pas si vous vous rappelez ce film avec les tatouages...
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Réalisateur contemporain de premier plan, fréquemment interrogé via Batman, Inception, Interstellar, Dunkerque et ses innovations techniques."
 revue_claude: 2026-12-14

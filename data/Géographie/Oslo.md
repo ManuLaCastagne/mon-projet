@@ -24,6 +24,9 @@ indice_6 :
   - Prix Nobel de la Paix
 questions:
  - Quelle capitale d'un Etat européen s'est appelée Christiania pendant 3 siècles, avant de reprendre son nom originel en 1925?
+pays:
+  - "Norvège"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale européenne associée à la Norvège, aux explorations polaires, aux accords de paix et aux Jeux olympiques d’hiver."
 revue_claude: 2026-11-25

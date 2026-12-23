@@ -25,6 +25,9 @@ indice_6 :
   - mont Vésuve
 questions:
  - Partie de la Méditerranée comprise entre la Corse,  la Sardaigne, la Sicile,  la péninsule italienne, aussi appelée la mer d'Etrurie.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Mer méditerranéenne identifiable par ses rapports avec l'Italie, la Corse, la Sardaigne et la Sicile, mais d'usage quiz modéré."
 revue_claude: 2026-12-18

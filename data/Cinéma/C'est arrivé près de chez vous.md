@@ -22,6 +22,11 @@ indice_6 :
   - Ben et le caméraman
 questions:
  - En 1992, dans quelle comédie d'humour noir parodique sur la violence Benoît Poelvoorde incarne-t-il un tueur ?
+realisateur:
+  - "[[Benoît Poelvoorde]]"
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Film culte du cinéma belge et du faux documentaire, régulièrement cité pour Benoît Poelvoorde, son humour noir et son approche controversée des médias."
 revue_claude: 2026-12-15

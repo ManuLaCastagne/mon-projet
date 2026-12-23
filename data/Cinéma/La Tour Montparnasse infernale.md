@@ -22,6 +22,9 @@ indice_6 :
   - terroristes ineptes
 questions:
  - En 2001, dans quel film parodiant notamment "Piège de cristal", incarnent-ils 2 laveurs de carreaux...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française connue surtout par les amateurs du genre, mais peu fréquente et assez limitée à son intrigue et ses interprètes."
 revue_claude: 2026-12-03

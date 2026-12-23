@@ -22,6 +22,13 @@ indice_6 :
   - Tosca
 questions:
  - Sous quel nom connaît-on mieux la cantatrice Maria Kaloghéropoulos...
+nationalite:
+  - "Grèce"
+  - "États-Unis"
+metier:
+  - "lyrique"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "La Divina est une figure mondiale de l'opéra, riche en questions sur les rôles, les compositeurs, sa carrière, Onassis et l'histoire du chant lyrique."
 revue_claude: 2026-12-19

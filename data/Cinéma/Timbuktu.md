@@ -22,6 +22,10 @@ indice_6 :
   - festival
 questions:
  - En 2015, quel long-métrage du cinéaste mauritanien Abderrahmane Sissako, mettant en scène un éleveur touareg, est récompensé par 7 césars dont ceux du meilleur film et du meilleur réalisateur?
+pays:
+  - "France"
+  - "Mauritanie"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Film français majeur sur un sujet contemporain, régulièrement associé à Sissako, aux César, aux Oscars et au Mali."
 revue_claude: 2026-11-24

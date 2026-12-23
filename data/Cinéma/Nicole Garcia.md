@@ -22,6 +22,12 @@ indice_6 :
   - Comédienne à la Comédie-Française
 questions:
  - Quelle actrice, cinéaste, a réalisé le film en 2014 "Un beau dimanche", 10 ans après "Le Fils Préféré" ?
+nationalite:
+  - "France"
+metier:
+  - "réalisatrice"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Actrice et réalisatrice française reconnue, utile pour quelques questions sur le cinéma d’auteur et les César, sans être une référence majeure."
 revue_claude: 2026-11-24

@@ -21,6 +21,9 @@ indice_6:
   - relie Uzès à Nîmes
 questions:
   - Quel pont-aqueduc situé au sud-ouest d'Uzès et classé par l'Unesco...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Chef-d'œuvre romain mondialement célèbre, très rentable pour les questions sur l'Antiquité, les aqueducs, l'UNESCO et la France."
 revue_claude: 2026-12-13

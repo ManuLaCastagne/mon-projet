@@ -22,6 +22,11 @@ indice_6:
   - Memphis
 questions:
   - C'est Aristide Bruant qui interprète ici "Auprès de ma blonde", qui aurait été écrite par André Joubert du Collet, un lieutenant de la marine royale de Louis XIV. En 1967, dans le film "Croisière surprise", quel rockeur interprète une version anglaise de "Auprès de ma blonde"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice du rock et icône américaine, mobilisable sur la musique, le cinéma, l'armée, les États-Unis et la culture populaire."
 revue_claude: 2026-12-19

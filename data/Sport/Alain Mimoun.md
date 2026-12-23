@@ -20,6 +20,12 @@ indice_6 :
   - Kenneth McArthur
 questions:
  - Quel champion olympique du marathon en 1956, disparu en...
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+  - "marathonien"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Champion olympique français emblématique, exploitable en athlétisme, en histoire du sport et dans les questions sur Zatopek."
 revue_claude: 2026-12-02

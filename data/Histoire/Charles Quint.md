@@ -20,6 +20,11 @@ indice_6 :
   - Couronne d'Aragon
 questions:
  - Quel empereur germanique, né en 1500, hérita par sa mère Jeanne la Folle de la Castille, de l'Aragon...
+nationalite:
+  - "Saint-Empire romain germanique"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Souverain central de la Renaissance européenne, reliant Espagne, Habsbourg, Saint-Empire, Réforme, guerres et rivalité avec François Ier."
 revue_claude: 2026-12-06

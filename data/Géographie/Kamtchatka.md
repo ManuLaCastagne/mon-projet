@@ -20,6 +20,9 @@ indice_5:
   - ours bruns
 indice_6:
   - Petropavlovsk-Kamchatski
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Péninsule russe spectaculaire, rentable pour les volcans, les explorations, la faune, la géographie et la culture populaire."
 revue_claude: 2026-12-17

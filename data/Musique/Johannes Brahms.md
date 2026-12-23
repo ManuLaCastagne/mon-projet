@@ -22,6 +22,13 @@ indice_6 :
   - Musique romantique
 questions:
  - En 1888, quel compositeur et pianiste, né à Hambourg et auteur d'un "Requiem allemand"...
+nationalite:
+  - "Allemagne"
+  - "Hambourg"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Compositeur romantique majeur, utile pour des questions sur le Requiem allemand, Schumann, la musique de chambre et la période romantique."
 ---

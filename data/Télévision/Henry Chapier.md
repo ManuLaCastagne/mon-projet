@@ -20,6 +20,12 @@ indice_6 :
   - France 3
 questions:
  - De 1987 à 1994, quel journaliste a présenté l'émission "Le divan"…
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "critique de cinéma"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste et animateur associé au Divan et à l'interview intimiste, avec une place réelle mais assez spécialisée dans la télévision française."
 revue_claude: 2026-12-22

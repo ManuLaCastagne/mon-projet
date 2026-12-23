@@ -18,6 +18,11 @@ indice_5:
   - première femme présidente du Chili
 indice_6:
   - Nations unies
+nationalite:
+  - "Chili"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Première femme présidente du Chili et ancienne responsable de l’ONU, sujet utile mais surtout rattaché à l’histoire politique contemporaine chilienne."
 ---

@@ -18,6 +18,11 @@ indice_5 :
   - Ralph
 indice_6 : 
   - Société patriarcale
+auteur:
+  - "[[George Sand]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Roman important de George Sand sur la condition féminine, mais nettement moins présent dans les quiz que ses autrices et œuvres les plus célèbres."
 revue_claude: 2026-12-05

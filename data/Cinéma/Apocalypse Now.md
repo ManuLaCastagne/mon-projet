@@ -18,6 +18,11 @@ indice_5 :
   - Guerre du Vietnam
 indice_6 : 
   - Colonel Kurtz
+realisateur:
+  - "[[Francis Ford Coppola]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre incontournable sur la guerre du Vietnam, régulièrement interrogé par Coppola, Conrad, ses acteurs, sa musique et ses répliques."
 revue_claude: 2026-12-14

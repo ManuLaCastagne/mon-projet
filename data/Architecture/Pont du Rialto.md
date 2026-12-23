@@ -23,6 +23,9 @@ indice_6 :
   - Antonio da Ponte
 questions:
  - Quel est ce pont de Venise autrefois appelé  pont de la monnaie  car il abritait des boutiques de prêteurs et banquiers ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Monument emblématique de Venise, fréquemment interrogé par son histoire, son architecture, ses boutiques et le Grand Canal."
 ---

@@ -24,6 +24,9 @@ indice_6 :
   - Parc naturel régional
 questions:
  - Dans quelle région française retrouve-t-on des taureaux ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Territoire emblématique de la géographie française, mobilisable via le Rhône, la biodiversité, les flamants, les chevaux et la culture provençale."
 revue_claude: 2026-12-08

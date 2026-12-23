@@ -20,6 +20,11 @@ indice_6 :
   - États-Unis
 questions:
  - En 1839, à quel inventeur américain doit-on la découverte de la vulcanisation du caoutchouc?
+nationalite:
+  - "États-Unis"
+metier:
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Goodyear est surtout retenu pour la vulcanisation du caoutchouc, connaissance utile mais relativement unidimensionnelle."
 ---

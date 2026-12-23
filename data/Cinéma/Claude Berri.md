@@ -22,6 +22,12 @@ indice_6 :
   - Germinal
 questions:
  - Quel cinéaste a réalisé le diptyque "Jean de Florette", "Manon des Sources" ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure très rentable du cinéma français grâce à Jean de Florette, Manon des Sources, la production et l’Oscar du Poulet."
 ---

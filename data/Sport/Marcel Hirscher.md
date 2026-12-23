@@ -18,6 +18,11 @@ indice_5:
   - Record de victoires
 indice_6:
   - Retraite en 2019
+nationalite:
+  - "Autriche"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Champion autrichien exceptionnel, utile pour le ski alpin et ses records, mais encore moins transversal que les grandes figures olympiques.
 ---

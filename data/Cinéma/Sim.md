@@ -22,6 +22,12 @@ indice_6 :
   - script
 questions:
  - Sous quel nom connaît-on mieux l'acteur Simon Jacques Eugène Berryer ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Humoriste et acteur français connu surtout des amateurs de télévision ancienne, avec des angles de quiz assez limités."
 revue_claude: 2026-12-16

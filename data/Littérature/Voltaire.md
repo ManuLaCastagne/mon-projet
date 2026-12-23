@@ -18,6 +18,12 @@ indice_5 :
   - Zadig
 indice_6 : 
   - Lettres philosophiques
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondamentale des Lumières, associée à Candide, à la philosophie, aux combats politiques et à de nombreuses formules célèbres."
 revue_claude: 2026-12-09

@@ -19,6 +19,11 @@ indice_5 :
   - apparition sur France 2
 indice_6 : 
   - connue pour son humour et ses déguisements
+nationalite:
+  - "France"
+metier:
+  - "chroniqueuse"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Chroniqueuse médiatique contemporaine, surtout identifiable par quelques émissions, avec une faible importance culturelle autonome."
 revue_claude: 2026-12-10

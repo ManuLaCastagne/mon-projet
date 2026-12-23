@@ -22,6 +22,12 @@ indice_6 :
   - DJ britannique
 questions:
  - En 2001, quel DJ anglais revisite le french-cancan façon techno dans le film "Moulin-Rouge (film)" de Baz Luhrman?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "producteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "DJ important de la musique électronique, identifiable par plusieurs tubes, son pseudonyme et son passage chez The Housemartins."
 revue_claude: 2026-11-25

@@ -20,6 +20,12 @@ indice_6 :
   - défenseur d'une politique de détente pendant la Guerre froide
 questions:
  - Avec quel chancelier allemand a-t-il jeté les bases pour bâtir une monnaie commune ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "politique"
+  - "ministre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Chancelier important de la RFA, associé au terrorisme de la RAF, à la crise pétrolière, à la construction européenne et à la culture musicale."
 revue_claude: 2026-12-11

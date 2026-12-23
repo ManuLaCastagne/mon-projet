@@ -18,6 +18,12 @@ indice_5 :
   - American Honey
 indice_6 : 
   - Fury
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur identifiable par Transformers et quelques films indépendants, mais d’importance culturelle encore modérée."
 revue_claude: 2026-12-16

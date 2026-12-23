@@ -19,6 +19,9 @@ indice_5:
   - Florence
 indice_6:
   - Véritable nom Paolo di Dono
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Uccello est un peintre classique de la Renaissance, particulièrement rentable pour la perspective, Florence et la Bataille de San Romano."
 revue_claude: 2026-12-23

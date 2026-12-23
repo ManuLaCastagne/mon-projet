@@ -21,6 +21,12 @@ indice_5:
   - maître des compositions dynamiques
 indice_6:
   - atelier prolifique
+nationalite:
+  - "Pays-Bas espagnols"
+metier:
+  - "peintre"
+  - "diplomate"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Rubens est un maître majeur du baroque, mobilisable en peinture, diplomatie, histoire européenne, mythologie et art religieux."
 revue_claude: 2026-12-23

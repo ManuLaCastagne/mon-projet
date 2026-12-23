@@ -22,6 +22,11 @@ indice_6 :
   - Belle
 questions:
  - En octobre 2020, quel chanteur d'origine corse, ayant représenté la France lors du concours de l'Eurovision 1993, a sorti l'album "Un Air de famille"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur populaire associé à Notre-Dame de Paris, à l’Eurovision et aux télé-crochets, avec une importance culturelle toutefois modérée."
 revue_claude: 2026-11-25

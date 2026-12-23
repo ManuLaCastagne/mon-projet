@@ -18,6 +18,11 @@ indice_5:
   - Médailles olympiques
 indice_6:
   - Années 1970-1980
+nationalite:
+  - "Suède"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Recordman historique du ski alpin, Stenmark est une référence utile des quiz sportifs sans être incontournable en culture générale."
 ---

@@ -18,6 +18,12 @@ indice_5 :
   - Ronan Badel
 indice_6 : 
   - Illustratrice française
+nationalite:
+  - "France"
+metier:
+  - "autrice de bande dessinée"
+  - "illustrateur"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Autrice de bande dessinée reconnue dans son milieu, mais encore trop spécialisée pour être prioritaire en culture générale."
 actualite: 2025

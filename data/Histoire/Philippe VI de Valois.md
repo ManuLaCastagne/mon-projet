@@ -20,6 +20,9 @@ indice_6 :
   - Premier roi de la dynastie Valois
 questions:
  - En 1328, quel cousin germain des rois Louis X, Philippe V d'Espagne et Charles IV devient le premier…
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roi marquant par l’avènement des Valois et le début de la guerre de Cent Ans, mais moins mémorable que les souverains ultérieurs."
 revue_claude: 2026-12-06

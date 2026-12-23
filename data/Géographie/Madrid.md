@@ -22,6 +22,9 @@ indice_5 :
   - Real Madrid
 indice_6 : 
   - Flamenco
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale espagnole fréquemment mobilisée pour la monarchie, l’histoire, les musées, le football, la politique et la géographie ibérique."
 revue_claude: 2026-12-17

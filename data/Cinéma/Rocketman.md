@@ -22,6 +22,11 @@ indice_6 :
   - Bohemian Rhapsody comparaison
 questions:
  - En 2019, quel film de Dexter Fletcher raconte la vie d'Elton John?
+pays:
+  - "Canada"
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Biopic connu d'Elton John, utile pour quelques questions de cinéma et de musique, sans être une œuvre incontournable."
 ---

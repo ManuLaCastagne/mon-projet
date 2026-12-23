@@ -22,6 +22,12 @@ indice_6 :
   - Collaborations avec Stomy Bugsy
 questions:
  - En 1996, quel rappeur suscite une vive polémique en évoquant la disparition de Pierre Bérégovoy dans sa chanson "Nirvana"?
+nationalite:
+  - "France"
+metier:
+  - "rappeur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure marquante du rap français, surtout mobilisée autour de «Première Consultation», du Secteur Ä et de ses engagements politiques."
 ---

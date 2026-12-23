@@ -22,6 +22,12 @@ indice_6:
   - Tragiquement disparu en 1572
 questions:
   - A quel sculpteur de la Renaissance né vers 1510 doit-on les nymphe ornant la fontaine des Innocents à Paris ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Goujon est un sculpteur important de la Renaissance française, surtout identifiable par la fontaine des Innocents et le Louvre."
 revue_claude: 2026-12-11

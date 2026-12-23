@@ -23,6 +23,9 @@ indice_6 :
   - Loisirs
 questions:
  - Quel parc de Moscou, dont le nom courant évoque celui d'un écrivain russe, accueille...
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Parc moscovite identifiable par son nom, son histoire soviétique et sa localisation, mais offrant peu d’angles indépendants."
 revue_claude: 2026-11-25

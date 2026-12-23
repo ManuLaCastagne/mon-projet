@@ -20,6 +20,11 @@ indice_5:
   - années 1930
 indice_6:
   - Sous les ponts de Paris
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Compositeur très prolifique du patrimoine français, mais dont le nom demeure peu connu hors de quelques œuvres et films."
 revue_claude: 2026-12-19

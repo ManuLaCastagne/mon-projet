@@ -22,6 +22,14 @@ indice_6 :
   - influencée par l'exil et l'identité
 questions:
  - Quelle femme de lettres franco-égyptienne d'origine libanaise est l'auteure des romans "Le Sixième Jour" et "L'Enfant multiple"?
+nationalite:
+  - "France"
+  - "Liban"
+  - "Égypte"
+metier:
+  - "poétesse"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Andrée Chedid est une autrice francophone importante, utile pour la poésie, la francophonie et sa famille, mais peu fréquente hors de ces angles."
 revue_claude: 2026-12-05

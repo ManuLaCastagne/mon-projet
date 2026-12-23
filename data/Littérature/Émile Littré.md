@@ -22,6 +22,12 @@ indice_6 :
   - Œuvre monumentale lexicographique
 questions:
  - Quel lexicographe, disciple d'Auguste Comte, est l'auteur d'un monumental "Dictionnaire de la langue française" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "lexicographe"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Le Littré constitue une référence lexicographique française classique, utile pour la langue, l’Académie et l’histoire intellectuelle, malgré une fréquence modérée."
 revue_claude: 2026-12-04

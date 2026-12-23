@@ -21,6 +21,9 @@ indice_5:
   - Islande asiatique sommet
 indice_6:
   - Relief Luzon
+pays:
+  - "Philippines"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "L’éruption de 1991 en fait un classique des questions sur les volcans, les catastrophes et le climat, sans être un marronnier absolu."
 revue_claude: 2026-12-18

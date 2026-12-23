@@ -23,6 +23,9 @@ indice_6 :
   - bastion défensif
 questions:
  - Quel ensemble fortifié de Syrie a été construit dès 1142 par l'ordre des chevaliers du Temple…
+pays:
+  - "Syrie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Le Krak des Chevaliers est un exemple majeur d’architecture militaire des Croisades, mais reste moins fréquent que les grands monuments occidentaux."
 revue_claude: 2026-12-13

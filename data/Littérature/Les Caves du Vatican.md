@@ -22,6 +22,11 @@ indice_6 :
   - 1914
 questions:
  - Dans quel roman d'André Gide Amédée Fleurissoir est venu au secours du pape et loge dans un hôtel louche au centre de Rome ?
+auteur:
+  - "[[André Gide]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman important d’André Gide, notamment pour l’acte gratuit et le prix Nobel de son auteur, mais assez spécialisé."
 revue_claude: 2026-12-21

@@ -1,4 +1,7 @@
 ---
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand fleuve nord-américain régulièrement mobilisé en géographie, histoire de l’exploration et culture générale."
 ---

@@ -22,6 +22,12 @@ indice_6 :
   - collaboration avec Wayne Shorter
 questions:
  - De quel compositeur français de jazz, également pianiste virtuose malgré un lourd handicap ?
+nationalite:
+  - "France"
+metier:
+  - "pianiste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pianiste de jazz français marquant, souvent identifié par son handicap et ses collaborations, mais restant un sujet relativement spécialisé."
 revue_claude: 2026-12-19

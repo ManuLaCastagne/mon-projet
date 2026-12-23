@@ -22,6 +22,9 @@ indice_6 :
   - Cadinot
 questions:
  - 1985, Claude Miller, Charlotte Gainsbourg, un piano…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film français classique associé à Claude Miller, Charlotte Gainsbourg et à l'adolescence, régulièrement exploitable dans les quiz francophones."
 revue_claude: 2026-12-16

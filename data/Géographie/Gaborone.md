@@ -22,6 +22,9 @@ indice_5 :
   - près de la frontière sud-africaine
 indice_6 : 
   - rivière Notwane
+pays:
+  - "Botswana"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine utile pour situer le Botswana et quelques institutions régionales, sans être une référence mondiale majeure."
 revue_claude: 2026-11-25

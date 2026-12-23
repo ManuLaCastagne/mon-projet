@@ -21,6 +21,13 @@ indice_6 :
   - présentatrice
 questions:
  - Quel journaliste présente le magazine culturel "Le doc stupéfiant" sur France 5 lancé en 2016 sur France 2 sous le titre "Stupéfiant!" ?
+nationalite:
+  - "France"
+  - "Liban"
+metier:
+  - "journaliste"
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Journaliste et animatrice française très présente dans l'actualité audiovisuelle, avec plusieurs émissions et interlocuteurs récurrents."
 revue_claude: 2026-12-22

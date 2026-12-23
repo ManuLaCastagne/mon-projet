@@ -20,6 +20,12 @@ indice_6 :
   - Père de la taxonomie moderne
 questions:
  - Botaniste surnommé "le Pline du Nord". On me doit une nomenclature binominale des espèces végétales et animales.
+nationalite:
+  - "Suède"
+metier:
+  - "botaniste"
+  - "scientifique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Linné est un incontournable de la classification du vivant, avec des liens fréquents entre biologie, histoire des sciences et nomenclature."
 ---

@@ -21,6 +21,11 @@ indice_6:
   - Jeux Olympiques
 questions:
   - Compatriote Emma Gongora. 1re française devenue championne olympique de boxe en 2016, la même année que mon mari Tony Yoka, je suis...
+nationalite:
+  - "France"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Première championne olympique française de boxe, elle fournit une question identifiable mais peu de réutilisations indépendantes."
 revue_claude: 2026-12-02

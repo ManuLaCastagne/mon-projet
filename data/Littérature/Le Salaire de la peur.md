@@ -22,6 +22,9 @@ indice_6 :
   - Amérique du Sud
 questions:
  - Dans quel roman de Georges Arnaud, Gérard Sturmer convoie-t-il un camion de nitroglycérine contre une importante somme d'argent?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman connu surtout grâce au film de Clouzot, avec quelques liens utiles entre littérature, cinéma et aventure, sans être incontournable."
 revue_claude: 2026-12-21

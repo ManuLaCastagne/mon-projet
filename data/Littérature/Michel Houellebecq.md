@@ -22,6 +22,12 @@ indice_6 :
   - Soumission
 questions:
  - Quel écrivain français, prix Goncourt en 2010, évoque "Questions pour un champion" dans son livre "Plateforme"?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Écrivain français contemporain très médiatisé, régulièrement interrogé pour ses romans, ses polémiques et le prix Goncourt, mais moins incontournable que les grands classiques."
 revue_claude: 2026-12-20

@@ -22,6 +22,12 @@ indice_6 :
   - Métissage culturel
 questions:
  - Dont l'idée est née dans ma ville natale de Bujumbura au Burundi, également écrivain,  récompensé pour mon ouvrage "Petit pays", qui a donné un film.
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain et musicien franco-rwandais connu pour Petit Pays et le Goncourt des lycéens, avec une présence croissante dans les quiz."
 revue_claude: 2026-12-21

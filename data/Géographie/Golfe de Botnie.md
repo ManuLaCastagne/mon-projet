@@ -21,6 +21,10 @@ indice_6:
   - Umeå
 questions:
   - Quel golfe de l'Europe du Nord est situé entre la Suède et la Finlande?
+pays:
+  - "Finlande"
+  - "Suède"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Repère géographique baltique utile pour situer la Suède et la Finlande, mais peu fréquent et peu transversal."
 revue_claude: 2026-12-19

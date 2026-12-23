@@ -23,6 +23,12 @@ indice_6 :
   - jeux de lumière et d'ombres
 questions:
  - Quel artiste américain, représentant souvent des personnages solitaires dans un univers urbain est l'auteur de la toile "Nighthawks"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Hopper est une référence majeure de la peinture américaine, associée à Nighthawks, à la solitude urbaine et à l'imaginaire des États-Unis."
 revue_claude: 2026-12-23

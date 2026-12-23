@@ -20,6 +20,9 @@ indice_6 :
   - championne d'Europe
 questions:
  - Quelle athlète née à Bondy et ayant grandi en Seine-Saint-Denis, a été championne d'Europe du 200 m, en 2002?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sprinteuse française médaillée, surtout pertinente pour quelques questions sur l’athlétisme national et les relais."
 ---

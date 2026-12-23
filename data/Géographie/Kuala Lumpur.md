@@ -22,6 +22,9 @@ indice_5:
   - KLCC Park
 indice_6:
   - Jamek Mosque
+pays:
+  - "Malaisie"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Capitale de la Malaisie immédiatement reconnaissable par les tours Petronas, Kuala Lumpur apparaît dans plusieurs questions de géographie et d’architecture."
 revue_claude: 2026-12-17

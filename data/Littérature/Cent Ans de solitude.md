@@ -21,6 +21,11 @@ indice_5:
   - prix Nobel de littérature 1982
 indice_6:
   - généalogie complexe
+auteur:
+  - "[[Gabriel García Márquez]]"
+pays:
+  - "Argentine"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: Chef-d’œuvre mondial du réalisme magique, fréquemment associé à García Márquez, à la littérature latino-américaine et au prix Nobel.
 revue_claude: 2026-12-09

@@ -22,6 +22,13 @@ indice_6 :
   - Membre du groupe de la Résistance française
 questions:
  - Qui est cette femme de lettres, prix Goncourt en 1944 à propos de laquelle Louis Aragon écrivait que ses yeux rendaient "jaloux le ciel d'après la pluie" ?
+nationalite:
+  - "France"
+  - "Russie"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Écrivaine liée à Aragon, au Goncourt et à la Résistance, offrant plusieurs repères franco-russes malgré une notoriété modérée."
 revue_claude: 2026-12-20

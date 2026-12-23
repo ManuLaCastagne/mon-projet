@@ -20,6 +20,13 @@ indice_5 :
   - Les Dieux du Stade
 indice_6 : 
   - Controverses sur la Seconde Guerre mondiale
+nationalite:
+  - "Allemagne"
+  - "Soudan"
+metier:
+  - "cinéaste"
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure incontournable pour le cinéma de propagande nazie, les Jeux de Berlin, l’esthétique documentaire et les débats sur l’art et la politique."
 revue_claude: 2026-12-15

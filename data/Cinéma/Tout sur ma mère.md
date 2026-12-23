@@ -22,6 +22,10 @@ indice_6 :
   - drame poignant
 questions:
  - En 1999, dans quel film de Pedro Almodovar le jeune Esteban disparaît-il brutalement après avoir entamé une nouvelle sur sa mère...
+pays:
+  - "Espagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Œuvre majeure d'Almodóvar, régulièrement mobilisée via l'Oscar, Penélope Cruz, ses thèmes et ses références théâtrales."
 revue_claude: 2026-12-15

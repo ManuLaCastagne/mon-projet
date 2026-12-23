@@ -22,6 +22,9 @@ indice_5 :
   - phosphate
 indice_6 : 
   - île-État
+pays:
+  - "Nauru"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "District faisant fonction de capitale de Nauru, connaissance très spécifique et rarement demandée hors des quiz sur les micro-États."
 revue_claude: 2026-12-19

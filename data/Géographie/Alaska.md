@@ -22,6 +22,9 @@ indice_6 :
   - Cercle Arctique
 questions:
  - Quel Etat des Etats-Unis est dominé par le mont McKinley, appelé aujourd'hui mont Denali ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "État américain très célèbre, régulièrement associé à l’achat russe, au Denali, à l’Arctique, à l’or et au pétrole."
 ---

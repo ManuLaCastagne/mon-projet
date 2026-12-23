@@ -22,6 +22,12 @@ indice_6 :
   - Multinstrumentiste
 questions:
  - Quelle chanteuse, également connue sous le pseudonyme de Nach, est la plus jeune des 4 enfants de l'interprète de "Ainsi soit-il"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "musical"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Anna Chedid, connue sous le nom de Nach, reste une artiste de la scène française contemporaine peu présente dans les quiz."
 revue_claude: 2026-12-04

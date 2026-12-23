@@ -23,6 +23,9 @@ indice_6 :
   - salon des peintres
 questions:
  - Quel musée parisien installé, depuis 1913, dans un hôtel particulier du boulevard Haussmann, doit son nom au couple d'amateurs d'art à l'origine de ses collections ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Le musée Jacquemart-André est un établissement artistique parisien notable, toutefois moins incontournable que les grands musées nationaux."
 revue_claude: 2026-12-05

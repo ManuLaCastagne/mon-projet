@@ -20,6 +20,11 @@ indice_6 :
   - L'imaginaire, le symbolique et le réel
 questions:
  - Quel psychanalyste, fondateur en 1964 de l'Ecole freudienne de Paris, considérait que l'inconscient devait s'interpréter comme un langage ?
+nationalite:
+  - "France"
+metier:
+  - "psychanalyste"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Lacan est une référence importante de la psychanalyse et de la pensée française, mais ses concepts restent relativement exigeants et spécialisés."
 revue_claude: 2026-12-14

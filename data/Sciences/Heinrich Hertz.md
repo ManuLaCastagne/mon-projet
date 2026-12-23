@@ -18,6 +18,11 @@ indice_5:
   - 1857-1894
 indice_6:
   - Transmission sans fil
+nationalite:
+  - "Hambourg"
+metier:
+  - "physicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Hertz est un repère fréquent reliant ondes électromagnétiques, physique, histoire des sciences et unité de fréquence."
 ---

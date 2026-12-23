@@ -18,6 +18,11 @@ indice_5:
   - Meneur de jeu
 indice_6:
   - Jeux Olympiques de Sydney 2000
+nationalite:
+  - "France"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Grand basketteur français des années 1990-2000, surtout mobilisable pour les Jeux de Sydney et le basket européen."
 ---

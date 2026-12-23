@@ -22,6 +22,12 @@ indice_6 :
   - Metteur en scène et réalisateur français
 questions:
  - A quel metteur en scène et cinéaste français doit-on les films "Ceux qui m'aiment prendront le train" et "La Reine Margot"?
+nationalite:
+  - "France"
+metier:
+  - "metteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure importante à la croisée du théâtre, de l’opéra et du cinéma français, notamment grâce à La Reine Margot et à la Comédie-Française."
 ---

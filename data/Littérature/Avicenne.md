@@ -22,6 +22,10 @@ indice_6 :
   - 980-1037
 questions:
  - A quel médecin et philosophe iranien du Moyen Age doit-on le "Canon de la médecine" ?
+metier:
+  - "médecin"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure fondamentale de la philosophie et de la médecine médiévales, dont le Canon ouvre de nombreux liens historiques et scientifiques."
 revue_claude: 2026-12-20

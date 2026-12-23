@@ -23,6 +23,11 @@ indice_6 :
   - le créateur du personnage de Kador
 questions:
  - Du mensuel "Fluide Glacial" à partir de 77, j'ai abordé le monde politique dans "Monsieur le ministre" et suis le créateur du chien lecteur de Kant nommé Kador. Décrivant un univers quotidien et banal comme dans la série des "Les Bidochon"...
+nationalite:
+  - "France"
+metier:
+  - "créateur"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Créateur des Bidochon, référence identifiable de la bande dessinée humoristique française, mais avec une portée et des angles relativement spécialisés."
 revue_claude: 2026-12-21

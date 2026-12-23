@@ -22,6 +22,10 @@ indice_6 :
   - explosion culinaire
 questions:
  - Je fais une critique féroce de la société de consommation. Comédie de Marco Ferreri avec Marcello Mastroianni, Ugo Tognazzi, Philippe Noiret...
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Œuvre scandaleuse et emblématique du cinéma européen, exploitable par Ferreri, Cannes, la satire sociale et son prestigieux casting."
 revue_claude: 2026-12-08

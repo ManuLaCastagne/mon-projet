@@ -19,6 +19,12 @@ indice_5 :
   - animateur télé
 indice_6 : 
   - aventurier
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animateur emblématique de Koh-Lanta, régulièrement associé à TF1, aux jeux télévisés et à Fort Boyard."
 revue_claude: 2026-12-22

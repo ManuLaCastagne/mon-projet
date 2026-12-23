@@ -20,6 +20,11 @@ indice_5:
   - Rouen
 indice_6:
   - Cathédrale
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure centrale de l'impressionnisme, liée à de nombreuses œuvres, lieux, techniques, influences et épisodes de l'histoire de l'art."
 revue_claude: 2026-12-23

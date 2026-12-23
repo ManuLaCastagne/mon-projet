@@ -20,6 +20,12 @@ indice_6 :
   - 1968
 questions:
  - En 1968, quel homme politique tchéquoslovaque associé au printemps de Prague est nommé 1er secrétaire du PC ?
+nationalite:
+  - "Tchéquie"
+metier:
+  - "politique"
+  - "secrétaire"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure emblématique du Printemps de Prague, il relie guerre froide, communisme et réformes politiques, avec une fréquence classique mais non constante."
 ---

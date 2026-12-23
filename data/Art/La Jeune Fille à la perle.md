@@ -23,6 +23,9 @@ indice_6 :
   - perle accrochée à son oreille
 questions:
  - Quel célèbre tableau de Johannes Vermeer, réalisé vers 1662...
+pays:
+  - "Pays-Bas"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Tableau mondialement identifiable, La Jeune Fille à la perle revient très souvent via Vermeer, le cinéma, la littérature et les musées."
 ---

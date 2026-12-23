@@ -18,6 +18,12 @@ indice_5:
   - Jean-Pierre Bacri
 indice_6:
   - Réalisatrice
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: Actrice française relativement connue, mais sa carrière offre peu de repères incontournables pour les quiz généralistes.
 revue_claude: 2026-12-08

@@ -22,6 +22,11 @@ indice_6 :
   - abbaye de Thélème
 questions:
  - Avec le père, Grandgousier, de quel géant, fils de Gargantua, François Rabelais conte-t-il "les horribles et épouvantables faits et prouesses" dans son 1er roman?
+auteur:
+  - "[[François Rabelais]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Personnage classique de Rabelais et de la littérature française, régulièrement associé à Gargantua, à l’humanisme et à la Renaissance, mais moins autonome que l’auteur."
 revue_claude: 2026-12-20

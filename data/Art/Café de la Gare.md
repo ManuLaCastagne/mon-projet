@@ -23,6 +23,9 @@ indice_6 :
   - Michel Colucci
 questions:
  - En 1969, dans quel café-théâtre, situé sous une ancienne fabrique de ventilateurs, dans le quartier Montparnasse, Coluche a-t-il fait ses débuts?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Lieu fondateur du théâtre et de l’humour français, fréquemment relié à Coluche, Dewaere et plusieurs comédiens célèbres."
 revue_claude: 2026-12-11

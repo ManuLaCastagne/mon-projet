@@ -22,6 +22,11 @@ indice_6 :
   - Poésie engagée
 questions:
  - En 1979, quel chanteur français cite le nom de Bechet dans sa chanson "Elégie à un rat de cave"...
+nationalite:
+  - "France"
+metier:
+  - "auteur-compositeur-interprète"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Monument de la chanson française, fréquemment relié à ses textes, Brassens, la poésie, Sète et la culture populaire du XXe siècle."
 revue_claude: 2026-11-25

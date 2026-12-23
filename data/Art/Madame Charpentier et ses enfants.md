@@ -21,6 +21,9 @@ indice_5 :
   - Collection du Metropolitan Museum of Art
 indice_6 : 
   - Costume bourgeois
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Portrait notable de Renoir, mais son identification précise apporte peu de réponses au-delà de l’impressionnisme et du portrait mondain."
 revue_claude: 2026-12-01

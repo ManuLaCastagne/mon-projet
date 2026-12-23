@@ -22,6 +22,12 @@ indice_6 :
   - The Illusionist
 questions:
  - Dans ce film de David Fincher,  quel acteur américain incarne le narrateur qui deviendra membre du Fight club ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur associé à plusieurs films très questionnés comme Fight Club, American History X et Moonrise Kingdom."
 revue_claude: 2026-12-15

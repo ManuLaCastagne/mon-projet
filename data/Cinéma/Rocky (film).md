@@ -18,6 +18,9 @@ indice_5 :
   - Adrian Pennino
 indice_6 : 
   - Mickey Goldmill
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Film emblématique lié au sport, aux Oscars, à Stallone et à une franchise très présente dans la culture populaire."
 revue_claude: 2026-12-14

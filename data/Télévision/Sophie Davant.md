@@ -19,6 +19,12 @@ indice_5 :
   - a co-animé « Téléthon »
 indice_6 : 
   - journaliste et écrivain
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Animatrice française très connue, associée à plusieurs émissions populaires, mais dont la portée reste surtout télévisuelle."
 ---

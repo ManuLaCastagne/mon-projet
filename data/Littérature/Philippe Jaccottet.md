@@ -22,6 +22,13 @@ indice_6 :
   - élu à l'Académie royale de langue et de littérature françaises de Belgique
 questions:
  - Quel écrivain suisse de langue française, traducteur de Rainer Maria Rilke et d'Homère, est l'auteur du recueil de poésie "Pensées sous les nuages"?
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Poète et traducteur francophone reconnu, mais principalement mobilisé dans des questions spécialisées de littérature contemporaine."
 revue_claude: 2026-12-21

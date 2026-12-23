@@ -20,6 +20,9 @@ indice_6 :
   - affiches
 questions:
  - Quelle affaire, provoquée par l'affichage d'un texte anticatholique sur les lieux publics à Paris en 1534, signe la dissidence entre François Ier et les Luthériens ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Épisode important des guerres de Religion, mais relativement spécialisé et moins fréquent que les grands événements de la Réforme."
 revue_claude: 2026-12-06

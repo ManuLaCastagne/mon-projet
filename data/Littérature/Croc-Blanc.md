@@ -22,6 +22,11 @@ indice_6 :
   - adaptation à la vie humaine
 questions:
  - En 1905, quel roman de Jack London raconte...
+auteur:
+  - "[[Jack London]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique très connu de Jack London, exploitable en littérature jeunesse, aventure, nature, Yukon et adaptations audiovisuelles."
 revue_claude: 2026-12-20

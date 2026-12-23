@@ -18,6 +18,12 @@ indice_5 :
   - Lion d'Or
 indice_6 : 
   - Oscar du Meilleur Réalisateur
+nationalite:
+  - "Taïwan"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Réalisateur international récompensé, associé à Tigre et Dragon, Brokeback Mountain et Gravity, mais moins fréquemment interrogé que les géants du cinéma."
 revue_claude: 2026-12-15

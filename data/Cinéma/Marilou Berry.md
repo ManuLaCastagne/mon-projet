@@ -22,6 +22,12 @@ indice_6 :
   - Tout ce qui brille
 questions:
  - En 2016, quelle actrice, fille de Josiane Balasko, s'est mise en scène dans le film "Joséphine s'arrondit", tiré d'une bande dessinée ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française connue par quelques comédies et par sa filiation avec Josiane Balasko, mais peu incontournable."
 revue_claude: 2026-11-24

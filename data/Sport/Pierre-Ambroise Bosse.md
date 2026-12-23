@@ -18,6 +18,9 @@ indice_5:
   - Record personnel
 indice_6:
   - France
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion du monde français du 800 mètres, connu pour un exploit précis et un épisode médiatique marquant."
 ---

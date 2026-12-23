@@ -20,6 +20,9 @@ indice_6 :
   - bande originale célèbre
 questions:
  - En 1985, dans quelle comédie Eddie Murphy interprète-t-il pour la 1re fois...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Film populaire et régulièrement cité grâce à Eddie Murphy, Axel Foley, son succès commercial et son thème musical."
 verifie_cm034: "2026-11-25"

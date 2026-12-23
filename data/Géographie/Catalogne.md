@@ -22,6 +22,9 @@ indice_5 :
   - Pyrénées
 indice_6 : 
   - Gaudí
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Région européenne fréquemment mobilisée par son autonomie, Barcelone, sa langue, son art et les tensions indépendantistes."
 revue_claude: 2026-12-17

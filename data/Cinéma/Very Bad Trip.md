@@ -20,6 +20,9 @@ indice_5:
   - Stu perd une dent
 indice_6:
   - Phil et Alan
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: Comédie populaire mondiale facilement mobilisable par son casting, Las Vegas, Mike Tyson, son succès et ses récompenses.
 revue_claude: 2026-12-15

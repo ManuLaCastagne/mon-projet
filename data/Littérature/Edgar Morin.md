@@ -22,6 +22,12 @@ indice_6 :
   - influence sur les arts
 questions:
  - Quel sociologue français, né en 1921, a publié "L'Esprit du temps" et "La Rumeur d'Orléans" ?
+nationalite:
+  - "France"
+metier:
+  - "sociologue"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Intellectuel français majeur, rentable pour des questions sur la sociologie, la philosophie, la Résistance et la pensée de la complexité."
 revue_claude: 2026-12-19

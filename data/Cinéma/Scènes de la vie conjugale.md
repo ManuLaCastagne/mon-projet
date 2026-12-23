@@ -20,6 +20,11 @@ indice_5:
   - adaptation séries télévisées
 indice_6:
   - analyse des relations conjugales
+realisateur:
+  - "[[Ingmar Bergman]]"
+pays:
+  - "Suède"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre majeure de Bergman sur le couple et le divorce, offrant des liens avec le cinéma, la télévision et la psychologie des relations."
 revue_claude: 2026-12-03

@@ -21,6 +21,9 @@ indice_5:
   - Sūduva
 indice_6:
   - Žalgiris
+pays:
+  - "Lituanie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Deuxième ville de Lituanie et ancienne capitale provisoire, utile dans quelques questions baltes mais peu incontournable."
 ---

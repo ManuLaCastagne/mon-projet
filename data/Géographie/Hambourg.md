@@ -24,6 +24,9 @@ indice_6 :
   - Reeperbahn
 questions:
  - Quelle grande ville allemande est surnommée la reine de la Hanse ?
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle."
 revue_claude: 2026-12-07

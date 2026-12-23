@@ -20,6 +20,9 @@ indice_6 :
   - patrimoine régional
 questions:
  - Emission de France 3 créée en septembre 2012, diffusée le samedi après-midi, je propose de partir à la rencontre des autres et de leur culture à travers la France.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Émission durable et rentable pour relier gastronomie, régions françaises, patrimoine culinaire et Julie Andrieu."
 revue_claude: 2026-12-22

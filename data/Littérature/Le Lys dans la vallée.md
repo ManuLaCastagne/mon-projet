@@ -22,6 +22,11 @@ indice_6 :
   - Madame de Mortsauf
 questions:
  - Quel roman de Balzac se présente sous la forme d'une lettre dans laquelle Félix de Vandenesse avoue à sa bien-aimée une relation passée?
+auteur:
+  - "[[Honoré de Balzac]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman notable de Balzac et de La Comédie humaine, utile pour le réalisme et les personnages balzaciens, mais moins incontournable que ses œuvres les plus célèbres."
 revue_claude: 2026-12-05

@@ -19,6 +19,12 @@ indice_5:
   - collaborateur avec Auguste Maquet
 indice_6:
   - écrivain de la période romantique
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Dumas est un auteur mondialement célèbre, associé à plusieurs romans incontournables, au romantisme, à l'histoire et aux adaptations.
 revue_claude: 2026-12-04

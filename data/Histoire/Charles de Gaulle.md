@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Le 8 janvier 1959 en France, quel homme politique prend officiellement ses fonctions de président de la République?
  - En finale de la Coupe de France de football 1967, dans les bras de quel Président..
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "militaire"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la France libre, de la Résistance, de la Ve République, de la décolonisation et de la politique internationale."
 revue_claude: 2026-12-01

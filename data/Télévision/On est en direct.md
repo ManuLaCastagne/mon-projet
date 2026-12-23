@@ -19,6 +19,9 @@ indice_5 :
   - diffusion nocturne
 indice_6 : 
   - émissions culturelles
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Émission récente de débat et d’interviews, encore peu installée dans les références classiques des quiz."
 revue_claude: 2026-12-05

@@ -22,6 +22,9 @@ indice_5 :
   - Cerro San Cristóbal
 indice_6 : 
   - Palacio de La Moneda
+pays:
+  - "Chili"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale majeure d’Amérique du Sud, utile pour la géographie, l’histoire chilienne, les Andes et la culture latino-américaine."
 revue_claude: 2026-12-17

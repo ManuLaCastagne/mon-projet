@@ -22,6 +22,11 @@ indice_6 :
   - présence dans comédies et drames
 questions:
  - Quel acteur incarne Raoul ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand second rôle du cinéma français, associé à de nombreux classiques dont Les Tontons flingueurs et à une carrière très longue."
 revue_claude: 2026-12-14

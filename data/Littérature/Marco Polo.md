@@ -20,6 +20,12 @@ indice_5:
   - Kubilai Khan
 indice_6:
   - Le Devisement du Monde
+nationalite:
+  - "république de Venise"
+metier:
+  - "explorateur"
+  - "marchand"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Explorateur universellement célèbre, mobilisable pour l’histoire médiévale, la Chine, la route de la soie, Venise et les récits de voyage."
 revue_claude: 2026-12-09

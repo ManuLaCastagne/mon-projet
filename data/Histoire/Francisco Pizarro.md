@@ -18,6 +18,12 @@ indice_5 :
   - fondation de Lima
 indice_6 : 
   - rivalité avec Diego de Almagro
+nationalite:
+  - "Espagne"
+  - "couronne de Castille"
+metier:
+  - "conquistador"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Conquistador associé à la chute de l’Empire inca, à Atahualpa et à la colonisation espagnole de l’Amérique du Sud."
 revue_claude: 2026-12-11

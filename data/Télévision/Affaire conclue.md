@@ -19,6 +19,9 @@ indice_5 :
   - antiquaires
 indice_6 : 
   - vente
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Émission populaire de France 2, facilement interrogée à travers Sophie Davant, les enchères et les objets anciens."
 revue_claude: 2026-12-05

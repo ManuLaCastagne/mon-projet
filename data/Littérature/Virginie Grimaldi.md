@@ -18,6 +18,12 @@ indice_5:
   - Quand nos souvenirs viendront danser
 indice_6:
   - Tu comprendras quand tu seras plus grande
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "auteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière française populaire auprès du grand public, mais ses œuvres restent peu présentes dans les quiz de culture générale."
 revue_claude: 2026-12-21

@@ -23,6 +23,12 @@ indice_6 :
   - Peintre belge
 questions:
  - A quel artiste né en 1860 à Ostende, considéré comme l'un des précurseurs de l'Art moderne, doit-on les tableaux "Carnaval sur la plage" et "Masques singuliers"?
+nationalite:
+  - "Belgique"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Ensor est un artiste belge important du symbolisme et de l’expressionnisme, reconnaissable par les masques, les squelettes et la satire."
 revue_claude: 2026-12-23

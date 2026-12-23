@@ -20,6 +20,12 @@ indice_5:
   - New York
 indice_6:
   - Paris
+nationalite:
+  - "États-Unis"
+metier:
+  - "aviateur"
+  - "l'aviation"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lindbergh est un pionnier emblématique de l’aviation, régulièrement interrogé sur la traversée de l’Atlantique et l’histoire aéronautique."
 verifie_cm034: "2026-11-25"

@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Pseudonyme de mon 1er mari...
  - Quelle femme de lettres française, née en 1873 et auteure de "Chéri", aimait écrire à l'encre violette?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Écrivaine française majeure, première femme à l’Académie Goncourt, associée à des œuvres classiques, au féminisme et à la vie culturelle du XXe siècle."
 revue_claude: 2026-11-26

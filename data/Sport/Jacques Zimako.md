@@ -20,6 +20,11 @@ indice_6 :
   - Années 1970-1980
 questions:
  - Quel footballeur néo-calédonien, 13 fois sélectionné en équipe de France...
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Premier joueur kanak sélectionné en équipe de France, Zimako constitue une référence historique intéressante mais rarement interrogée."
 revue_claude: 2026-12-12

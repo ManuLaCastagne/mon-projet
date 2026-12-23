@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - A quel écrivain doit-on la pièce "La Ville dont le Prince est un Enfant" ?
  - En 1924, quel écrivain déclare   "Suis le vieux conseil des Grecs. "Sois prudent dans le triomphe" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain et dramaturge reconnu de la littérature française, mais ses œuvres sont aujourd'hui peu présentes dans les quiz généralistes."
 revue_claude: 2026-12-21

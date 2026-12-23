@@ -23,6 +23,11 @@ indice_6:
   - Romaine et Jory
 questions:
   - En 1968, quel écrivain français né le 29 mai 1923 reçoit le prix Goncourt pour son roman "Les Fruits de l'hiver"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Lauréat du Goncourt identifiable par une question littéraire classique, mais écrivain relativement périphérique dans la culture générale."
 revue_claude: 2026-12-21

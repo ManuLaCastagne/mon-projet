@@ -22,6 +22,11 @@ indice_6 :
   - roman surréaliste
 questions:
  - Roman français achevé d'imprimer le 20 mars 1947, j'ai été écrit en 3 mois au dos de formulaires de l'AFNOR, où travaillait mon auteur.  Histoire "entièrement vraie, puisque je l'ai imaginée d'un bout à l'autre", comme l'indique mon auteur dans l'avant-propos, je raconte l'amour de Colin pour Chloé...
+auteur:
+  - "[[Boris Vian]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman emblématique de Boris Vian, il fournit des entrées fréquentes sur l’absurde, la littérature française et la culture populaire."
 revue_claude: 2026-12-20

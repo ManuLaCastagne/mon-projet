@@ -19,6 +19,11 @@ indice_5 :
   - médaillé d'or à Rio
 indice_6 : 
   - surnommé La Conquête
+nationalite:
+  - "France"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Champion olympique français médiatisé, mais dont les occurrences de quiz restent concentrées sur la boxe et Rio 2016."
 ---

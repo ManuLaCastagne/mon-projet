@@ -2,6 +2,12 @@
 tags:
   - France
   - Royauté
+realisateur:
+  - "[[Alain Resnais]]"
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 ---
 
 ###### Questions

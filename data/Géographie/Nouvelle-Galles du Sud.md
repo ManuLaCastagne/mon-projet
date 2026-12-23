@@ -24,6 +24,9 @@ indice_6 :
   - patrimoine mondial de l'UNESCO
 questions:
  - Quel Etat d'Australie, situé sur le littoral oriental, a pour capitale la ville de Sydney?
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "État australien surtout rentable grâce à Sydney, son Opéra, la colonisation britannique et les Blue Mountains."
 revue_claude: 2026-11-25

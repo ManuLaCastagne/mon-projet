@@ -22,6 +22,12 @@ indice_6 :
   - livre publié en 1969
 questions:
  - Quel ancien forçat raconte son expérience du bagne dans "Papillons" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "aventurier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Papillon et son adaptation cinématographique offrent plusieurs repères sur le bagne et l'aventure, malgré une notoriété discutée."
 revue_claude: 2026-12-21

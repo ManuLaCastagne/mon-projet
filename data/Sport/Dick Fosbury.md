@@ -20,6 +20,12 @@ indice_6 :
   - Innovation athlétisme
 questions:
  - Quel américain fut célèbre pour avoir popularisé l'éponyme saut en rouleu dorsal aux JO de Mexique de 68 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "olympique"
+  - "athlète"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Son nom est directement associé à une révolution technique durable de l'athlétisme et à l'or olympique de 1968."
 revue_claude: 2026-12-06

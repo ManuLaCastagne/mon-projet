@@ -24,6 +24,9 @@ indice_6 :
   - stratovolcan
 questions:
  - Quel volcan actif du nord-est de la Sicile culmine à 3345 m?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Volcan européen emblématique, l’Etna est fréquemment associé à la Sicile, aux éruptions, à la volcanologie et à l’UNESCO."
 revue_claude: 2026-12-17

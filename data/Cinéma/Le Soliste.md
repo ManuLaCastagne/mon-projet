@@ -21,6 +21,13 @@ indice_5:
   - Nathaniel Ayers
 indice_6:
   - Robert Downey Jr.
+realisateur:
+  - "[[Joe Wright]]"
+pays:
+  - "France"
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Drame américain fondé sur une histoire vraie, mais relativement peu connu et rarement mobilisé hors de quelques questions de cinéma."
 revue_claude: 2026-12-17

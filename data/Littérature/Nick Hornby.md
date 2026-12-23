@@ -20,6 +20,11 @@ indice_5:
   - critique musicale
 indice_6:
   - style humoristique
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur britannique identifiable par High Fidelity et About a Boy, avec des liens utiles au cinéma et à la musique populaire."
 revue_claude: 2026-12-21

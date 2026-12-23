@@ -20,6 +20,14 @@ indice_6 :
   - vie tragique
 questions:
  - En 1897, quelle jeune femme, née à Genève en 1877, se lance à la découverte de l'Algérie qu'elle parcourt à cheval habillée en cavalier arabe?
+nationalite:
+  - "France"
+  - "Russie"
+  - "Suisse"
+metier:
+  - "écrivain"
+  - "exploratrice"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Exploratrice et écrivaine fascinante mais relativement spécialisée, surtout rencontrée dans des questions sur le Sahara et l’Algérie coloniale."
 revue_claude: 2026-12-12

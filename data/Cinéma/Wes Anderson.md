@@ -20,6 +20,12 @@ indice_5 :
   - Humour décalé
 indice_6 : 
   - Mondes fictifs détaillés
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur contemporain très identifiable par son style, ses acteurs, ses films singuliers, l’animation et sa place dans les festivals."
 revue_claude: 2026-12-15

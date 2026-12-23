@@ -18,6 +18,13 @@ indice_5 :
   - 1828-1910
 indice_6 : 
   - humanitaire
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "fondateur"
+  - "philanthrope"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Fondateur de la Croix-Rouge et premier Nobel de la paix, Dunant offre des repères très réutilisables sur l'humanitaire, Solferino et le droit de la guerre."
 revue_claude: 2026-12-01

@@ -22,6 +22,9 @@ indice_6 :
   - Ascenseur bloqué dans un immeuble
 questions:
  - En 1958, quel film de Louis Malle doit son titre au fait qu'il met en scène un homme qui se retrouve bloqué dans un ascenseur après avoir commis un meurtre ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique français fréquemment relié à Louis Malle, Jeanne Moreau, Miles Davis et la Nouvelle Vague."
 revue_claude: 2026-12-08

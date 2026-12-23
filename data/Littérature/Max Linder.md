@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - acteur silencieux
 questions:
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Pionnier essentiel du cinéma comique muet, mais son identification relève davantage de l’histoire du cinéma que de la littérature."
 questions_tv_archivees:

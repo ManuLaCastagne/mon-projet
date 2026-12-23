@@ -24,6 +24,9 @@ indice_6 :
   - célèbre pour ses baies
 questions:
  - Ile de la Manche située au large des côtes françaises, je forme avec Jersey, Aurigny...
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Île anglo-normande surtout utile pour son statut particulier, son lien avec Victor Hugo et quelques questions institutionnelles."
 revue_claude: 2026-11-25

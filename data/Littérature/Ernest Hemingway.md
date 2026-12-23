@@ -22,6 +22,11 @@ indice_6 :
   - expatriation à Paris
 questions:
  - En 1954, quel écrivain, auteur de "L'Adieu aux Armes" et de "Pour qui sonne le glas" est récompensé par le prix Nobel?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la littérature mondiale, liée au Nobel, à la guerre, au journalisme, aux voyages et à de nombreux classiques."
 revue_claude: 2026-12-19

@@ -20,6 +20,12 @@ indice_6 :
   - Entraîneur
 questions:
  - Quel ancien footballeur, membre du carré magique dans les années 80, est depuis 97 le propriétaire d'un domaine viticole, à Cassis?
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Membre du carré historique des Bleus de 1982-1986 et entraîneur titré, Tigana est une référence très rentable du football français."
 ---

@@ -20,6 +20,9 @@ indice_6 :
   - Les Chevaliers du Zodiaque
 questions:
  - De 87 à 97, quelle émission pour la jeunesse portait un nom comportant le pseudonyme de l'animatrice, Frédérique Hoschedé?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Institution de la télévision jeunesse française ayant popularisé de nombreux anime et marqué durablement plusieurs générations."
 revue_claude: 2026-12-05

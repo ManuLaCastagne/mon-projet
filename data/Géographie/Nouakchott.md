@@ -22,6 +22,9 @@ indice_5 :
   - Ville la plus peuplée de Mauritanie
 indice_6 : 
   - Climat désertique
+pays:
+  - "Mauritanie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale de la Mauritanie utile pour les questions sur les États africains et le Sahara, mais rarement interrogée sous des angles variés."
 ---

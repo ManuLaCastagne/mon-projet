@@ -20,6 +20,12 @@ indice_6 :
   - spectacles musicaux
 questions:
  - Quel chorégraphe français, né en 1971, s'est fait connaître auprès du grand public en étant professeur de danse à la "Star Academy"?
+nationalite:
+  - "France"
+metier:
+  - "chorégraphe"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chorégraphe fortement associé à Star Academy et aux spectacles musicaux, avec une présence régulière mais secondaire dans les quiz."
 revue_claude: 2026-12-22

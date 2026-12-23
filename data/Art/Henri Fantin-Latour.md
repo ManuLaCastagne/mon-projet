@@ -23,6 +23,12 @@ indice_6 :
   - portraitiste de musiciens
 questions:
  - En 1870, quel peintre français  représente un groupe d'artistes de l'époque dont ont Edouard Manet et Auguste Renoir, sur son tableau "Un atelier aux Batignolles" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fantin-Latour est utile pour les natures mortes, les portraits d’artistes et la lithographie, mais reste peu présent dans les quiz généralistes."
 revue_claude: 2026-12-11

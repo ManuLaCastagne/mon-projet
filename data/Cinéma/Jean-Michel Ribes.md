@@ -22,6 +22,12 @@ indice_6:
   - collaborateur de Roland Topor
 questions:
   - Quel dramaturge et metteur en scène, nommé en 2002 directeur du théâtre du Rond-Point, a réalisé le film "Musée haut, Musée bas"?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Auteur et metteur en scène lié à la télévision satirique et au théâtre français, mais d’une fréquence quiz modérée."
 revue_claude: 2026-12-16

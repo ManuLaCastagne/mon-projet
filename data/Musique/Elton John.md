@@ -22,6 +22,12 @@ indice_6:
   - Tiny Dancer
 questions:
   - En 1982, à quel chanteur britannique doit-on la chanson "Blue Eyes"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale de la chanson, associée à de nombreux tubes, films, événements historiques et repères de la culture populaire."
 revue_claude: 2026-12-19

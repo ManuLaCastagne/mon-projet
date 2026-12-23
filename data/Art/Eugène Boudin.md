@@ -23,6 +23,11 @@ indice_6 :
   - mentor de Claude Monet
 questions:
  - En 1872, à quel peintre français, auteur de nombreuses marines, doit-on la toile "Port de Camaret" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Précurseur de l'impressionnisme et mentor de Monet, Boudin est une connaissance classique mais secondaire de l'histoire de l'art."
 revue_claude: 2026-12-11

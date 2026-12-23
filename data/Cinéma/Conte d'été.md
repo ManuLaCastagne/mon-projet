@@ -22,6 +22,9 @@ indice_6 :
   - film de la série Contes des quatre saisons
 questions:
  - En 1996, dans quel film d'Eric Rohmer, Melvil Poupaud incarne-t-il un étudiant qui passe du temps sur la plage de Dinard?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film reconnu d'Éric Rohmer et des Contes des quatre saisons, mais assez rarement interrogé hors des quiz cinéphiles."
 ---

@@ -20,6 +20,11 @@ indice_5:
   - Michel Bouquet
 indice_6:
   - Brigitte Fossey
+realisateur:
+  - "[[René Clément]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Classique majeur du cinéma français sur l'enfance et la guerre, Jeux interdits est régulièrement mobilisable mais reste une œuvre précise."
 revue_claude: 2026-12-08

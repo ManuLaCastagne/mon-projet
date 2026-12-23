@@ -20,6 +20,12 @@ indice_6 :
   - Père de l'anatomie moderne
 questions:
  - Quel médecin de Belgique né à Bruxelles en 1514 est considéré comme le fondateur de l'anatomie moderne ?
+nationalite:
+  - "Pays-Bas des Habsbourg"
+metier:
+  - "médecin"
+  - "anatomiste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Anatomiste fondateur de la médecine moderne, souvent cité avec Galien et la Renaissance, mais moins connu du grand public que les figures scientifiques majeures."
 ---

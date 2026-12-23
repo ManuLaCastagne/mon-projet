@@ -18,6 +18,9 @@ indice_5 :
   - Beaumarchais
 indice_6 : 
   - Opéra-comique
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Œuvre classique associée à Beaumarchais, Figaro, Rossini et l’opéra, offrant de nombreuses entrées fréquentes en culture générale."
 revue_claude: 2026-11-30

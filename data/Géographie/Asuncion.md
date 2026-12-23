@@ -22,6 +22,9 @@ indice_5 :
   - Ñandutí
 indice_6 : 
   - Palacio de los López
+pays:
+  - "Paraguay"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Capitale du Paraguay utile pour la géographie sud-américaine et l’histoire coloniale, mais peu transversale."
 revue_claude: 2026-11-25

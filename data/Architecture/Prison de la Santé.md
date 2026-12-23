@@ -23,6 +23,9 @@ indice_6 :
   - système panoptique
 questions:
  - Bâtiment abritant le seul pénitentiaire de Paris…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Prison parisienne connue par quelques détenus célèbres et son histoire pénitentiaire, mais d'un rendement limité."
 revue_claude: 2026-12-07

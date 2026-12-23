@@ -20,6 +20,12 @@ indice_6 :
   - participation à On n'est pas couché
 questions:
  - Quel ancien étudiant de Sciences Po a fait une carrière dans la fiscalité internationale ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Acteur et humoriste français identifiable par quelques rôles et émissions, mais peu incontournable dans les quiz généralistes."
 revue_claude: 2026-12-05

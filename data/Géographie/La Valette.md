@@ -22,6 +22,9 @@ indice_5 :
   - Grand Siège de 1565
 indice_6 : 
   - port naturel
+pays:
+  - "Malte"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale emblématique de Malte, régulièrement reliée aux chevaliers de Saint-Jean, au siège de 1565 et au patrimoine méditerranéen."
 revue_claude: 2026-12-18

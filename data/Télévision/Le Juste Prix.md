@@ -19,6 +19,9 @@ indice_5 :
 indice_6 : 
   - animateur télévisé
 questions:
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Jeu télévisé très connu, régulièrement interrogé par son concept, ses animateurs, TF1 et son adaptation de The Price Is Right."
 questions_tv_archivees:

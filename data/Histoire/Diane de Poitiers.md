@@ -20,6 +20,11 @@ indice_6 :
   - possédait le château d'Anet
 questions:
  - De 19 ans mon cadet, au point d'éclipser sa femme, Catherine de Médicis.  Il s'en passait, des choses, à l'époque, quand même! Ayant poussé le roi à réprimer le protestantisme, je me retire dans mon Château d'Anet en 1559.
+nationalite:
+  - "France"
+metier:
+  - "maîtresse"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure marquante de la Renaissance française, associée à Henri II, Diane de Poitiers, au château d'Anet et aux rivalités de cour."
 revue_claude: 2026-12-11

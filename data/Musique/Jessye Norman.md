@@ -22,6 +22,9 @@ indice_6:
   - Amazing Grace
 questions:
   - En 1989, à Paris, quelle soprano noire américaine interprète...
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grande soprano du XXe siècle, particulièrement rentable pour l'opéra, la Marseillaise du bicentenaire et les distinctions américaines."
 ---

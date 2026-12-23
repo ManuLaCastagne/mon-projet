@@ -20,6 +20,12 @@ indice_5:
   - Bidon
 indice_6:
   - J'ai dix ans
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "auteur-compositeur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Alain Souchon est une figure importante de la chanson française, associée à de nombreux titres, albums et collaborations."
 ---

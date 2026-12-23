@@ -22,6 +22,12 @@ indice_6 :
   - Thriller
 questions:
  - Créateur du personnage de Robert Langdon et auteur de 6 romans dont 3, "Anges et Démons", "Inferno" et "Da Vinci Code" ont été adaptés au cinéma, je suis...
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Auteur de best-sellers mondiaux très présents dans les quiz grâce à Da Vinci Code, ses intrigues, ses adaptations et ses controverses historiques, malgré une importance littéraire modérée."
 revue_claude: 2026-12-10

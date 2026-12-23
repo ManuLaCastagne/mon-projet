@@ -20,6 +20,12 @@ indice_6 :
   - destituée en 2016
 questions:
  - Quelle économiste engagée contre la dictature militaire de son pays dans les années 1960, devient présidente du Brésil en 2011 ?
+nationalite:
+  - "Brésil"
+metier:
+  - "économiste"
+  - "politique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Première présidente du Brésil et figure de l’impeachment, mais principalement pertinente dans l’histoire politique récente de ce pays."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - condition féminine
 questions:
  - Traduit en anglais en 1953, c'est aux Etats-Unis que je gagnerai mon statut de livre fondateur du féminisme...
+auteur:
+  - "[[Simone de Beauvoir]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Essai fondateur de Simone de Beauvoir, central pour le féminisme, la philosophie, la sociologie et l’histoire intellectuelle contemporaine."
 revue_claude: 2026-12-20

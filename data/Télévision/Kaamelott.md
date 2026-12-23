@@ -20,6 +20,9 @@ indice_6 :
   - Série française
 questions:
  - Me déroulant au 5e siècle dans le royaume de Logres. Je transforme les chevaliers de la Table ronde en héros incompétents. Les dialogues sont savoureux.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Série française culte fréquemment citée pour ses personnages, ses répliques, Alexandre Astier et son adaptation cinématographique."
 revue_claude: 2026-12-21

@@ -20,6 +20,11 @@ indice_6 :
   - nommée en 1981
 questions:
  - En 1981, quel poste de haut fonctionnaire chargé de représenter l'Etat dans le département, quelle fut la première femme préfet ?
+nationalite:
+  - "France"
+metier:
+  - "fonctionnaire"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Pionnière de l’administration française, mais personnalité peu connue dont les apparitions en quiz restent rares et spécialisées."
 ---

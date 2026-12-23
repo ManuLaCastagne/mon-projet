@@ -20,6 +20,11 @@ indice_5 :
   - interdit aux moins de 18 ans
 indice_6 : 
   - polar subversif
+realisateur:
+  - "[[Virginie Despentes]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Œuvre française controversée pouvant apparaître sur la censure et Virginie Despentes, mais rarement dans les quiz généralistes."
 ---

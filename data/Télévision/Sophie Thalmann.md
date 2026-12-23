@@ -18,6 +18,11 @@ indice_5 :
   - France 3
 indice_6 : 
   - TF1
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Miss France 1998 et animatrice occasionnelle, connue mais peu centrale dans la culture générale télévisuelle."
 ---

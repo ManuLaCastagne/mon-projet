@@ -20,6 +20,11 @@ indice_5:
   - Le Crime de l'Orient-Express
 indice_6:
   - Serpico
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur majeur du cinéma américain associé à plusieurs films classiques et à des acteurs célèbres."
 revue_claude: 2026-12-15

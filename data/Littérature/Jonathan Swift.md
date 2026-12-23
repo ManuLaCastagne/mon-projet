@@ -20,6 +20,11 @@ indice_5 :
   - auteur irlandais
 indice_6 : 
   - géant et nains
+nationalite:
+  - "royaume d'Irlande"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Auteur incontournable de la satire et de la littérature anglophone, surtout associé aux Voyages de Gulliver et à de nombreux angles historiques et littéraires."
 revue_claude: 2026-11-26

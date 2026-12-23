@@ -20,6 +20,9 @@ indice_6 :
   - Milieu de terrain
 questions:
  - En football, lors de la coupe du monde féminine de 2019, quel milieu de terrain française était la capitaine des Bleues?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Internationale française importante du football féminin, associée à l’équipe de France, à Lyon et à la Coupe du monde 2015."
 ---

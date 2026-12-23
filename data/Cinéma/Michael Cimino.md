@@ -22,6 +22,12 @@ indice_6 :
   - 5 décembre 2016
 questions:
  - qui a réalisé le film "Voyage au bout de l'enfer" en 1978 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur important de l’histoire hollywoodienne, surtout grâce à Voyage au bout de l’enfer et La Porte du paradis."
 revue_claude: 2026-11-23

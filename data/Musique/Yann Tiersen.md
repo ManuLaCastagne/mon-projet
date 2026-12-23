@@ -22,6 +22,12 @@ indice_6 :
   - multi-instrumentiste
 questions:
  - En 2016, sur l'album "Eusa", nom breton de l'île d'Ouessant, quel chanteur et musicien finistérien...
+nationalite:
+  - "France"
+metier:
+  - "multi-instrumentiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur français très identifié à Amélie Poulain, mais aussi à Good Bye Lenin! et à une approche instrumentale singulière."
 revue_claude: 2026-12-19

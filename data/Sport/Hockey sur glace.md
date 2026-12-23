@@ -20,6 +20,9 @@ indice_6 :
   - Patinoire
 questions:
  - A quel sport associe-t-on la Coupe Stanley...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sport mondial majeur, riche en questions sur les règles, la NHL, la Coupe Stanley, les Jeux olympiques et Wayne Gretzky."
 revue_claude: 2026-12-06

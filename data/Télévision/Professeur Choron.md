@@ -20,6 +20,12 @@ indice_6 :
   - créateur de L'Enragé
 questions:
  - De Jean-Christophe Averty, puis "Merci Bernard" de Jean-Michel Ribes, je me suis mis en scène dans mes fameuses "Fiches bricolage". Créateur avec Cavanna du journal satirique "Hara-Kiri", père de l'humoriste Michèle Bernier…
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure importante de la presse satirique française, liée à Hara-Kiri, Charlie Hebdo, Téléchat et l’humour provocateur."
 revue_claude: 2026-12-22

@@ -18,6 +18,12 @@ indice_5 :
   - Thomas le photographe
 indice_6 : 
   - Mystère d'une photo
+realisateur:
+  - "[[Michelangelo Antonioni]]"
+pays:
+  - "Italie"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre importante d’Antonioni et du cinéma moderne, mobilisable autour de la Palme d’or, du Swinging London et de son intrigue photographique."
 revue_claude: 2026-12-08

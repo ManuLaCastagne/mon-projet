@@ -22,6 +22,9 @@ indice_6 :
   - Deuxième moitié du XVIe siècle
 questions:
  - Quel ouvrage de Ronsard contient le vers  "Cueillez dès aujourd'hui les roses de la vie"?
+auteur:
+  - "[[Pierre de Ronsard]]"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Recueil important de Ronsard, intéressant pour la Pléiade et la poésie de la Renaissance mais assez spécialisé."
 revue_claude: 2026-12-05

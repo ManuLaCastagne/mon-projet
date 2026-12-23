@@ -21,6 +21,12 @@ indice_5:
   - Jean-Pierre Melville
 indice_6:
   - César d'honneur
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure du cinéma français et international, régulièrement mobilisée à travers ses films emblématiques, ses partenaires et les récompenses."
 revue_claude: 2026-12-07

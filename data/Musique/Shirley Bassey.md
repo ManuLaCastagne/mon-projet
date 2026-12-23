@@ -21,6 +21,11 @@ indice_6:
   - voix puissante
 questions:
   - Quelle chanteuse galloise a interprété les chansons des génériques des films "Goldfinger", "Les Diamants sont éternels" et "Moonraker"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Shirley Bassey est une grande interprète internationale, particulièrement rentable grâce aux films de James Bond, aux charts britanniques et à son statut de chanteuse galloise."
 revue_claude: 2026-12-19

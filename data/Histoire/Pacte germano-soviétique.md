@@ -20,6 +20,9 @@ indice_6 :
   - Molotov-Ribbentrop
 questions:
  - Quel pacte signé en 1939, à Moscou, par Molotov et Ribbentrop, était accompagné d'un protocole secret prévoyant le partage de la Pologne?
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Accord décisif de 1939, régulièrement questionné pour ses signataires, ses clauses secrètes et son rôle dans le déclenchement de la guerre."
 revue_claude: 2026-12-06

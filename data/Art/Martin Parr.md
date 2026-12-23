@@ -23,6 +23,11 @@ indice_6 :
   - couleurs vives
 questions:
  - Qui est ce photographe britannique, représenté ici en 1997, tenant l'une de ses oeuvres, qui est célèbre pour des photos de ses compatriotes ou de touristes empreintes d'humour et de dérision?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "photographe"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Photographe contemporain important pour la photographie documentaire et Magnum, mais encore peu incontournable dans les quiz généralistes."
 revue_claude: 2026-12-23

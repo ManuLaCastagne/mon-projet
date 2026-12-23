@@ -20,6 +20,11 @@ indice_6 :
   - Nikola Karabatic
 questions:
  - Pratiqué par mon père au niveau international.  Doté d'un physique me permettant d'être l'un des pivots de handball les plus efficaces en défense...
+nationalite:
+  - "France"
+metier:
+  - "handballeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Handballeur français surtout connu par son club, sa famille et une affaire de paris, avec une portée générale limitée."
 revue_claude: 2026-12-07

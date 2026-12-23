@@ -18,6 +18,9 @@ indice_5 :
   - Comédie romantique
 indice_6 : 
   - Années 1960
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film hollywoodien de 1954 surtout utile pour Grace Kelly et son Oscar, mais rarement interrogé comme œuvre autonome."
 revue_claude: 2026-12-16

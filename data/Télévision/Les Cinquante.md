@@ -19,6 +19,9 @@ indice_5 :
   - épreuves sportives
 indice_6 : 
   - élimination quotidienne
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Émission de téléréalité récente et assez périphérique, susceptible d'apparaître surtout dans des questions liées à la télévision contemporaine."
 ---

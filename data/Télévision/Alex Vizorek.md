@@ -18,6 +18,12 @@ indice_5 :
   - expert en comédie
 indice_6 : 
   - animateur d'émissions culturelles
+nationalite:
+  - "Belgique"
+metier:
+  - "humoriste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Humoriste belge présent dans plusieurs émissions francophones, mais dont la notoriété reste intermédiaire."
 revue_claude: 2026-12-22

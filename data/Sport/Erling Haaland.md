@@ -20,6 +20,11 @@ indice_6 :
   - Attaquant
 questions:
  - Footballeur né le 21 juillet 2000 à Leeds où jouait mon père également footballeur, j'ai été formé à Bryne où j'ai débuté en professionnel...
+nationalite:
+  - "Norvège"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Star mondiale du football actuel, Haaland est fréquemment interrogé pour ses records, ses clubs, sa nationalité et ses performances."
 revue_claude: 2026-12-12

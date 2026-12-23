@@ -20,6 +20,10 @@ indice_5 :
   - film de 2012
 indice_6 : 
   - Sam Mendes
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Épisode marquant de James Bond, associé à Adele, Daniel Craig, Javier Bardem et au cinquantenaire de la saga."
 revue_claude: 2026-12-15

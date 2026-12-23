@@ -22,6 +22,11 @@ indice_6 :
   - adolescence
 questions:
  - Quel roman de Colette, publié en 1923 et se déroulant à la fin d'un été, a pour héros deux adolescents ?
+auteur:
+  - "[[Colette]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman important de Colette sur l’adolescence et l’éveil amoureux, mais moins central dans les quiz que ses œuvres et sa biographie les plus connues."
 revue_claude: 2026-12-21

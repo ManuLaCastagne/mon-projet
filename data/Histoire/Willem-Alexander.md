@@ -18,6 +18,11 @@ indice_5 :
   - épouse Maxima Zorreguieta
 indice_6 : 
   - père de Catharina-Amalia
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roi actuel des Pays-Bas identifiable dans l’actualité monarchique, mais encore peu central et peu rentable dans la culture générale historique."
 revue_claude: 2026-12-01

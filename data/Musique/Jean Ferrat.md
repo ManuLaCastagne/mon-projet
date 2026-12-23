@@ -22,6 +22,12 @@ indice_6 :
   - Les poètes
 questions:
  - En 1961, quel chanteur interprète de chansons poétiques qui contient le titre "Deux enfants au soleil" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "auteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de la chanson engagée, régulièrement interrogée par ses œuvres, ses positions politiques et son parcours."
 ---

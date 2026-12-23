@@ -19,6 +19,11 @@ indice_5:
   - Checkpoint Charlie
 indice_6:
   - Guerre froide
+auteur:
+  - "[[John le Carré]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique majeur du roman d’espionnage, régulièrement associé à John le Carré, à la guerre froide et à son adaptation avec Richard Burton."
 revue_claude: 2026-12-20

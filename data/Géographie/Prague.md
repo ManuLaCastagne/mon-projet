@@ -24,6 +24,9 @@ indice_6 :
   - Vieille Ville
 questions:
  - En 1618, quelle ville déclenche la Guerre de Trente ans ?
+pays:
+  - "Tchéquie"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Capitale européenne majeure, fréquemment interrogée pour son patrimoine, son histoire politique, sa géographie et sa culture."
 revue_claude: 2026-12-08

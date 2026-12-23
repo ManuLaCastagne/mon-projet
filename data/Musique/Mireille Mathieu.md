@@ -20,6 +20,11 @@ indice_5:
   - La Paloma adieu
 indice_6:
   - Acropolis Adieu
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Grande voix de la chanson française, associée à plusieurs tubes, à l’Eurovision et à la variété télévisée, avec une transversalité moyenne."
 revue_claude: 2026-12-19

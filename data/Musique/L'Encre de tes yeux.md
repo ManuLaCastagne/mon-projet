@@ -22,6 +22,9 @@ indice_6 :
   - Elle met de la magie
 questions:
  - 1980. Chanson de Francis Cabrel qui parle d'une partie du visage ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Chanson populaire de Francis Cabrel, utile pour quelques questions sur la variété française et sa discographie, sans forte transversalité."
 revue_claude: 2026-12-19

@@ -22,6 +22,12 @@ indice_6 :
   - Miles Ahead
 questions:
  - A quel trompettiste doit-on la musique du film "Ascenseur pour l'échafaud"...
+nationalite:
+  - "États-Unis"
+metier:
+  - "trompettiste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Géant du jazz, particulièrement rentable pour relier styles, albums, trompette, collaborations et histoire de la musique contemporaine."
 revue_claude: 2026-11-25

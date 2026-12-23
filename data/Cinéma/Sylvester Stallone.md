@@ -17,6 +17,12 @@ indice_5:
   - Cobra
 indice_6:
   - Demolition Man
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Figure mondiale du cinéma populaire, immédiatement associée aux franchises Rocky et Rambo, à l’écriture, à la réalisation et à la culture des années 1980."
 revue_claude: 2026-12-14

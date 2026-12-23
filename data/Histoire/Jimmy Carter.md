@@ -20,6 +20,12 @@ indice_6 :
   - Habitat for Humanity
 questions:
  - En 1977, lors d'une rencontre à Buckingham Palace, quel président américain fait fi du protocole en ne s'inclinant pas devant la reine ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "paix"
+  - "humanitaire"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président américain lié aux crises énergétiques, aux accords de Camp David, au Nobel de la paix et à l’action humanitaire postprésidentielle."
 ---

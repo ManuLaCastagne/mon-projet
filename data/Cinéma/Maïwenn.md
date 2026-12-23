@@ -20,6 +20,12 @@ indice_5:
   - ex-épouse de Luc Besson
 indice_6:
   - festival de Cannes
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice et réalisatrice française régulièrement questionnée pour ses films, ses récompenses et son parcours singulier."
 revue_claude: 2026-12-15

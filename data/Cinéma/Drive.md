@@ -34,6 +34,9 @@ indice_6_archive_cm043:
   - "années 1950"
 questions:
  - En 2011, quel film débute par une course-poursuite dans laquelle Ryan Gosling interprète un chauffeur travaillant pour le compte de braqueurs ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film contemporain très identifiable par Nicolas Winding Refn, Ryan Gosling, Cannes et sa bande originale, avec plusieurs angles de quiz."
 revue_claude: 2026-12-15

@@ -24,6 +24,10 @@ indice_6 :
   - houle
 questions:
  - Associée dans la météo marine aux zones appelées Dogger et Fischer, j'abrite quelques-uns des plus grands ports d'Europe et suis séparée de la Manche par le détroit...
+pays:
+  - "Allemagne"
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer majeure d'Europe du Nord, importante pour les échanges, les ressources, les guerres et les enjeux énergétiques."
 revue_claude: 2026-12-17

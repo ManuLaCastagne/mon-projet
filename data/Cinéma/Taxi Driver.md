@@ -20,6 +20,11 @@ indice_5 :
   - Palme d'or 1976
 indice_6 : 
   - film néo-noir
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Classique mondial du cinéma, très fréquent en quiz grâce à Scorsese, De Niro, ses répliques et son influence culturelle."
 revue_claude: 2026-12-14

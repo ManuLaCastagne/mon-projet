@@ -20,6 +20,9 @@ indice_6 :
   - Henry VII
 questions:
  - Quel nom a-t-on donné à la révolution ayant eu lieu, en 2003 en Géorgie ?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "La rose possède quelques références historiques célèbres, notamment la guerre des Deux-Roses, mais le sujet reste peu structurant."
 revue_claude: 2026-12-01

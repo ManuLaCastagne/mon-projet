@@ -20,6 +20,10 @@ latitude: 45.638455
 longitude: 13.6005982
 superficie: 550
 location: 45.638455,13.6005982
+pays:
+  - "Italie"
+  - "Slovénie"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Golfe régional associé à Trieste et à l’Adriatique, dont la connaissance reste assez spécialisée."
 revue_claude: 2026-12-09

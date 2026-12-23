@@ -22,6 +22,11 @@ indice_6 :
   - rock symphonique
 questions:
  - En 2009, de quel spectacle musical, racontant la vie d'un célèbre compositeur né à Salzbourg, donne-t-on la 1re représentation à Paris?
+realisateur:
+  - "[[Olivier Dahan]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Spectacle musical français très populaire, utile pour la variété contemporaine et Mozart, mais d’importance culturelle moins durable."
 ---

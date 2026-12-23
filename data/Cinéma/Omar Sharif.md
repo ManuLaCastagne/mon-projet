@@ -22,6 +22,12 @@ indice_6 :
   - joueur de bridge
 questions:
  - On me retrouve dans "Le Casse",  "Monsieur Ibrahim et les fleurs du Coran". Devenu populaire grâce à mes rôles dans "Lawrence d'Arabie" et "Docteur Jivago".
+nationalite:
+  - "Égypte"
+metier:
+  - "acteur"
+  - "joueur de bridge"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure du cinéma international, directement associée à Lawrence d'Arabie et au Docteur Jivago, avec de nombreux angles biographiques et cinématographiques."
 ---

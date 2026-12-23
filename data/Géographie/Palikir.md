@@ -20,6 +20,9 @@ indice_5:
   - Climat équatorial
 indice_6:
   - Habitée par les États fédérés de Micronésie
+pays:
+  - "États fédérés de Micronésie"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Capitale d’un petit État insulaire du Pacifique, principalement utile pour une question de capitales très spécialisée."
 revue_claude: 2026-12-19

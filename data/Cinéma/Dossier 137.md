@@ -16,6 +16,9 @@ indice_4:
   - IGPN
 indice_5:
 indice_6:
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Film très récent et encore peu connu, dont les rares questions relèvent surtout de son intrigue et de sa sélection cannoise."
 revue_claude: 2026-12-21

@@ -18,6 +18,12 @@ indice_5:
   - refuse le prix Nobel de littérature en 1964
 indice_6:
   - auteur de « La Nausée » et de « Huis clos »
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Sartre est incontournable pour l’existentialisme, la philosophie, la littérature, l’engagement politique et les débats intellectuels du XXe siècle."
 creation: cm033

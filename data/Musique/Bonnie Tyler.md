@@ -22,6 +22,11 @@ indice_6 :
   - Welsh singer
 questions:
  - En 1977, quelle chanteuse galloise connaît le succès avec le titre "It's a heartache"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteuse identifiée par plusieurs tubes internationaux, mais dont les autres angles restent relativement limités."
 ---

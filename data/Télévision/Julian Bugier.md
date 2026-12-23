@@ -20,6 +20,12 @@ indice_6 :
   - visage emblématique du 13 heures
 questions:
  - En janvier dernier, quel journaliste a succédé à Marie-Sophie Lacarrau...
+nationalite:
+  - "France"
+metier:
+  - "présentateur de journal"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Présentateur de journaux télévisés connu du public français, mais encore peu installé comme référence de quiz généraliste."
 revue_claude: 2026-12-05

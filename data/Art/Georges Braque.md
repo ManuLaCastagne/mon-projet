@@ -22,6 +22,12 @@ indice_6:
   - Estaque
 questions:
   - De 1907 à 1914, avec quel peintre, rencontré grâce à Guillaume Apollinaire, Pablo Picasso participe-t-il à l'aventure...
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Cofondateur du cubisme avec Picasso, Braque ouvre de nombreuses questions sur l’art moderne, le collage, la peinture et la Première Guerre mondiale."
 revue_claude: 2026-12-23

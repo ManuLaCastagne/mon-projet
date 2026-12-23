@@ -4,6 +4,9 @@ tags:
   - Années_1980
   - Canada
 date: 1984
+pays:
+  - "Canada"
+identite: a_verifier
 ---
 
 ###### Questions

@@ -20,6 +20,12 @@ indice_5:
   - langue française riche
 indice_6:
   - père de l'humour satirique
+nationalite:
+  - "France"
+metier:
+  - "humaniste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de l’humanisme et de la Renaissance française, connue par Gargantua, Pantagruel, la satire et la médecine."
 revue_claude: 2026-12-09

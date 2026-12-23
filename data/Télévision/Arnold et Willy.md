@@ -20,6 +20,9 @@ indice_6 :
   - Série des années 80
 questions:
  - Quel feuilleton américain, dont l'un des personnages est Philip Drummond, a un générique dans lequel on entend "acceptons les différences"?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sitcom américaine très reconnaissable en France, principalement interrogée sur son titre original, ses acteurs et ses thèmes sociaux."
 revue_claude: 2026-11-30

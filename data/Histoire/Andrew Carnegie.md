@@ -20,6 +20,13 @@ indice_6 :
   - Fondateur de Carnegie Steel Company
 questions:
  - Philanthropique. A l'origine de nombreuses fondations, j'ai créé aux Etats-Unis quelque 2500 bibliothèques ainsi que la salle de concert new-yorkaise dite hall, qui porte mon nom. Je suis...
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "philanthrope"
+  - "magnat"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Magnat de l’acier et grand philanthrope, Carnegie relie industrialisation, richesse, bibliothèques et capitalisme américain."
 revue_claude: 2026-12-06

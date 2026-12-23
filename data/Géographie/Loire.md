@@ -24,6 +24,9 @@ indice_6 :
   - longueur d'environ 1 012 km
 questions:
  - Fleuve au régime irrégulier, j'occupe un bassin couvrant un 1/5e du territoire français et traverse une vallée jalonnée de nombreux châteaux de la...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fleuve majeur de France, associé aux châteaux, aux vignobles, à la géographie nationale et à plusieurs départements, donc très rentable à apprendre."
 revue_claude: 2026-12-17

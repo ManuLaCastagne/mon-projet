@@ -23,6 +23,11 @@ indice_6 :
 questions:
  - Dans quel ouvrage la fille de Gervaise Macquart qui se prénomme Nana est adulée par les hommes, et est une courtisane qui conduit à la ruine le comte Muffat.
  - Dans la série romanesque d'Emile Zola, quelle blanchisseuse, fille d'Antoine Macquart, apparaît dans "La Fortune des Rougon"...
+auteur:
+  - "[[Émile Zola]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cycle majeur de Zola offrant de nombreuses entrées sur le naturalisme, le Second Empire, l’hérédité et plusieurs romans célèbres."
 revue_claude: 2026-12-04

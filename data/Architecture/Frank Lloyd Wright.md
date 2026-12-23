@@ -23,6 +23,11 @@ indice_6 :
   - Robie House
 questions:
  - A quel architecte américain, maître du courant organique, doit-on le musée Guggenheim de New York?
+nationalite:
+  - "États-Unis"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Architecte majeur du XXe siècle, associé à plusieurs bâtiments célèbres et à l’architecture organique américaine."
 revue_claude: 2026-12-13

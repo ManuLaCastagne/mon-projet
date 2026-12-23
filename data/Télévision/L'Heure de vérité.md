@@ -20,6 +20,9 @@ indice_6 :
   - questions des journalistes
 questions:
  - Quelle émission politique a été présentée par François-Henri de Virieu, à partir de mai 1982?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Émission politique majeure de la télévision française, utile pour relier médias, vie politique et personnalités de la Ve République."
 revue_claude: 2026-12-21

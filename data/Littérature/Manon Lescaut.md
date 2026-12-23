@@ -22,6 +22,9 @@ indice_6 :
   - exil en Louisiane
 questions:
  - En 1731, de quelle héroïne le chevalier des Grieux s'éprend-il dans le roman éponyme de l'Abbé Prévost ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand classique du XVIIIe siècle, associé à l’abbé Prévost, à l’opéra, au mythe amoureux et au roman préromantique."
 ---

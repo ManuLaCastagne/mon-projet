@@ -20,6 +20,11 @@ indice_5 :
   - Mrs. Robinson
 indice_6 : 
   - 1967
+realisateur:
+  - "[[Mike Nichols]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique américain incontournable, associé à Dustin Hoffman, Mike Nichols, Simon and Garfunkel et aux bouleversements des années 1960."
 ---

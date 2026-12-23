@@ -20,6 +20,9 @@ indice_6 :
   - crimes
 questions:
  - Dans quelle série, diffusée sur France 3, Yannick Bisson joue-t-il un inspecteur, prénommé William, qui travaille pour la police de Toronto...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Série policière canadienne connue des amateurs de télévision, mais trop récente et spécialisée pour être une priorité généraliste."
 revue_claude: 2026-12-05

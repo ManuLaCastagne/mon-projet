@@ -20,6 +20,11 @@ indice_5 :
   - réalisateur
 indice_6 : 
   - 1960s-1990s
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisateur important du polar français, identifiable par quelques films célèbres comme La Piscine et Borsalino, mais relativement peu transversal."
 revue_claude: 2026-12-16

@@ -20,6 +20,11 @@ indice_5 :
   - Les Héroïdes
 indice_6 : 
   - littérature antique
+nationalite:
+  - "Rome antique"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Auteur majeur de l’Antiquité, incontournable pour les Métamorphoses, la mythologie, la poésie latine et son exil."
 revue_claude: 2026-11-26

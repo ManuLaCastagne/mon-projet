@@ -22,6 +22,11 @@ indice_6 :
   - Les Années
 questions:
  - A quelle femme de lettres, dont l'oeuvre est pour l'essentiel autobiographique, doit-on les ouvrages intitulés "La Place" et "Mémoire de fille"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Prix Nobel récent et autrice française majeure, régulièrement interrogée à travers ses œuvres, l’autobiographie et les adaptations."
 revue_claude: 2026-12-20

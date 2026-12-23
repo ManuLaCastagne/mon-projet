@@ -21,6 +21,12 @@ indice_6:
   - Dizzy Gillespie
 questions:
   - Quel saxophoniste et compositeur américain de jazz, surnommé Bird, a été le pionnier et le plus grand soliste...
+nationalite:
+  - "États-Unis"
+metier:
+  - "saxophoniste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice du bebop et du jazz moderne, incontournable pour les styles, les collaborations, les œuvres et l’histoire musicale américaine."
 revue_claude: 2026-12-19

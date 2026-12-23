@@ -21,6 +21,12 @@ indice_5:
   - acteur-réalisateur
 indice_6:
   - cinéma français
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français associé à Navarro, au cinéma populaire et à sa relation avec Mitterrand, mais d'importance surtout nationale."
 ---

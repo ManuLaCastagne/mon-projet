@@ -22,6 +22,9 @@ indice_5 :
   - Grande Mosquée al-Jamii
 indice_6 : 
   - artisanat traditionnel
+pays:
+  - "Yémen"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale ancienne et patrimoniale du Yémen, utile en géographie, histoire, architecture et actualité internationale."
 revue_claude: 2026-11-25

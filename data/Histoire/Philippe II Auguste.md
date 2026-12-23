@@ -18,6 +18,9 @@ indice_5:
   - unification de la France
 indice_6:
   - rival de Jean sans Terre
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Roi majeur de l’histoire capétienne, associé à Bouvines, Jean sans Terre, la monarchie centralisée et la troisième croisade."
 revue_claude: 2026-12-11

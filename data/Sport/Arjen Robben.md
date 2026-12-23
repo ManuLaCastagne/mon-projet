@@ -20,6 +20,11 @@ indice_6 :
   - Finale Coupe du Monde 2010
 questions:
  - Quel ailier néerlandais, réputé pour la précision de son pied gauche a remporté 7 titres de champion d'Allemagne avec le Bayern Munich?
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Star néerlandaise du football, régulièrement interrogée via le Bayern, les compétitions européennes et son style de jeu."
 revue_claude: 2026-12-12

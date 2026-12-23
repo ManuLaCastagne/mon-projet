@@ -18,6 +18,9 @@ indice_5 :
   - artistes nationaux et internationaux
 indice_6 : 
   - retour sur de grandes chansons
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Émission musicale emblématique, fréquemment associée à Nagui, aux performances live, aux artistes internationaux et à la télévision française."
 revue_claude: 2026-12-21

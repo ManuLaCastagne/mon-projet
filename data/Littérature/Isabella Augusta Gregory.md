@@ -18,6 +18,12 @@ indice_5 :
   - Celtic Revival
 indice_6 : 
   - Coole Park
+nationalite:
+  - "Irlande"
+  - "Royaume-Uni"
+metier:
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice majeure de la Renaissance irlandaise et cofondatrice de l’Abbey Theatre, Gregory reste toutefois peu connue du joueur généraliste."
 revue_claude: 2026-12-21

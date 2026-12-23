@@ -18,6 +18,11 @@ indice_5 :
   - Stuttgart
 indice_6 : 
   - But contre l'Argentine
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "International français popularisé par son but au Mondial 2018, mais dont les angles restent surtout footballistiques."
 revue_claude: 2026-12-12

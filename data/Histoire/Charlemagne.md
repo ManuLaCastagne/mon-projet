@@ -18,6 +18,11 @@ indice_5 :
   - Missi dominici
 indice_6 : 
   - Capitulaire de Villis
+nationalite:
+  - "royaume des Francs"
+metier:
+  - "souverain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Souverain fondamental du Moyen Âge européen, associé à l’Empire, à l’éducation, à l’Église, aux conquêtes et à la Renaissance carolingienne."
 ---

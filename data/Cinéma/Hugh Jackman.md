@@ -22,6 +22,13 @@ indice_6 :
   - acteur australien
 questions:
  - En 2000, quel acteur australien connaît la consécration en interprétant le rôle de Wolverine dans la série des "X-Men"?
+nationalite:
+  - "Australie"
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur très identifiable par Wolverine, les comédies musicales et les grands films hollywoodiens."
 revue_claude: 2026-12-15

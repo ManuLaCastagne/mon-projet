@@ -24,6 +24,10 @@ indice_6 :
   - zone mystérieuse
 questions:
  - Zone popularisée dès 1974 par un best-seller de Charles Berlitz, je ne suis pas indiquée sur les cartes officielles...
+pays:
+  - "Bahamas"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Le Triangle des Bermudes est très connu et souvent cité, mais son importance repose largement sur un mythe peu structurant."
 revue_claude: 2026-12-04

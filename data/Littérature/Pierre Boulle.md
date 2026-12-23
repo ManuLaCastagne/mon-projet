@@ -22,6 +22,12 @@ indice_6 :
   - adaptation cinématographique
 questions:
  - En 1963, quel écrivain français publie le roman de science-fiction "La Planète des singes"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français associé à deux adaptations cinématographiques célèbres, mais moins incontournable que les grands classiques littéraires."
 revue_claude: 2026-12-21

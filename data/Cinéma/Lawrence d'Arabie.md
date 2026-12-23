@@ -21,6 +21,12 @@ indice_5 :
   - T.E. Lawrence
 indice_6 : 
   - bande-son Maurice Jarre
+realisateur:
+  - "[[David Lean]]"
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Classique mondial du cinéma, abondamment interrogé par son réalisateur, ses acteurs, ses récompenses, son contexte historique et ses scènes célèbres."
 revue_claude: 2026-12-14

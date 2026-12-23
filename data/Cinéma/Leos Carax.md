@@ -22,6 +22,12 @@ indice_6 :
   - Annette avec Adam Driver et Marion Cotillard
 questions:
  - A quel réalisateur français  doit-on le film "Holly Motors", "Les Amants du Pont-Neuf" le film maudit avec des retards, "Mauvais Sang", et "Boy Meets Girl" avec Juliette Binoche ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisateur français reconnu des cinéphiles, mais sa filmographie expérimentale reste peu fréquente dans les quiz généralistes."
 revue_claude: 2026-11-24

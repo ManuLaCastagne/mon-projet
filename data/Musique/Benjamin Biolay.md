@@ -22,6 +22,12 @@ indice_6 :
   - collaboration avec Chiara Mastroianni
 questions:
  - Quel chanteur a interprété avec Vanessa Paradis, dont il a partagé un temps la vie, des titres comme "Le rempart" et "Les roses roses"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur et producteur important de la chanson française contemporaine, régulièrement relié aux Victoires et à Henri Salvador."
 ---

@@ -18,6 +18,12 @@ indice_5 :
   - Prix Maison de la Presse
 indice_6 : 
   - Amour et hasard
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière contemporaine à succès en France, mais encore peu installée dans le socle classique des quiz généralistes."
 revue_claude: 2026-12-21

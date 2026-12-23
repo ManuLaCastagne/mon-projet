@@ -25,6 +25,9 @@ indice_6 :
   - Latitude 34°49′S
 questions:
  - Quel cap, le plus méridional d'Afrique, sépare l'Atlantique de l'Indien ?
+pays:
+  - "Afrique du Sud"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Repère géographique classique de l’Afrique australe, principalement interrogé sur sa position et la rencontre des océans."
 revue_claude: 2026-12-18

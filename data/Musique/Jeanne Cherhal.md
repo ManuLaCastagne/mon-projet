@@ -22,6 +22,12 @@ indice_6 :
   - Victoires de la Musique
 questions:
  - Quelle chanteuse française accompagnant souvent ses chansons au piano est l'auteure des albums "Douze fois par an" "L'eau" et "L'An 40" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteuse française contemporaine reconnue, mais encore peu incontournable et surtout interrogée sur quelques albums et récompenses."
 revue_claude: 2026-11-25

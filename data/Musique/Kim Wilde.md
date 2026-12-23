@@ -20,6 +20,11 @@ indice_5:
   - Cambodia
 indice_6:
   - sœur de Ricky Wilde
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteuse pop britannique fortement associée aux années 1980 et à Kids in America, mais moins centrale que les très grandes icônes du genre."
 ---

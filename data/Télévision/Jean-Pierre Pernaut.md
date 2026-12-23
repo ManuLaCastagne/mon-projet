@@ -20,6 +20,12 @@ indice_6 :
   - auteur de plusieurs livres
 questions:
  - De 1991 à 2010, quel journaliste a présenté l'émission "Combien ça coûte ?"?
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Présentateur emblématique du 13 heures de TF1 pendant plus de trente ans, fréquemment mobilisable dans les questions sur les médias français."
 revue_claude: 2026-12-21

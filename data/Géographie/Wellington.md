@@ -24,6 +24,9 @@ indice_6 :
   - campagne de 1815
 questions:
  - Quel général britannique, ayant reçu le commandement de...
+pays:
+  - "Nouvelle-Zélande"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale néo-zélandaise identifiable par sa géographie, son statut politique et son rôle culturel, mais moins centrale que les grandes capitales mondiales."
 revue_claude: 2026-12-18

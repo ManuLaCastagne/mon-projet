@@ -20,6 +20,11 @@ indice_5 :
   - Née à Lille
 indice_6 : 
   - En scène dès l'adolescence
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française reconnue et césarisée, mais dont les références restent moins nombreuses et moins incontournables pour un généraliste."
 revue_claude: 2026-12-16

@@ -20,6 +20,11 @@ indice_5:
   - Oscar
 indice_6:
   - Actrice galloise
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice internationale souvent associée à Zorro, Chicago et Michael Douglas, mais moins incontournable que les grandes figures du cinéma."
 ---

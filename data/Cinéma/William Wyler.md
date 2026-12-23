@@ -22,6 +22,13 @@ indice_6:
   - trois Oscars du meilleur réalisateur
 questions:
   - Quel réalisateur révèle Audrey Hepburn dans "Vacances romaines" ?
+nationalite:
+  - "Suisse"
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand réalisateur hollywoodien, utile pour relier Ben-Hur, les Oscars, Audrey Hepburn, Bette Davis et l'âge d'or du cinéma américain."
 revue_claude: 2026-12-15

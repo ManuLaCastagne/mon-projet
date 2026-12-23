@@ -20,6 +20,13 @@ indice_5 :
   - Ensemble de 1984
 indice_6 : 
   - Ennio Morricone
+realisateur:
+  - "[[Sergio Leone]]"
+pays:
+  - "France"
+  - "Italie"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Épopée criminelle importante de Sergio Leone, mais moins fréquemment interrogée que ses westerns les plus célèbres."
 revue_claude: 2026-12-04

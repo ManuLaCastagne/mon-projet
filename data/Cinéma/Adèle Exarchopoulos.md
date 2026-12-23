@@ -21,6 +21,11 @@ indice_5:
   - Collaborations avec Abdellatif Kechiche
 indice_6:
   - César du Meilleur espoir féminin
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française très médiatisée, notamment grâce à La Vie d'Adèle et à plusieurs films et récompenses."
 revue_claude: 2026-12-08

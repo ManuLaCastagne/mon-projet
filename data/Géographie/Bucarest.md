@@ -22,6 +22,9 @@ indice_5 :
   - Arc de Triomphe de Bucarest
 indice_6 : 
   - Révolution de 1989
+pays:
+  - "Roumanie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale européenne connue notamment pour le palais du Parlement, Bucarest est un repère régulier de géographie et d’histoire contemporaine."
 revue_claude: 2026-12-08

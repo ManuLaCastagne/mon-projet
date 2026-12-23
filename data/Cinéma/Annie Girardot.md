@@ -22,6 +22,11 @@ indice_6 :
   - Rocco et ses frères
 questions:
  - En 1977, quelle comédienne, disparue en 2011, a reçu le Cinéma/César...
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande actrice française d’une carrière très longue, régulièrement citée à travers ses films, ses César et son parcours."
 revue_claude: 2026-12-07

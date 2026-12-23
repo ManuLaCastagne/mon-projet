@@ -20,6 +20,9 @@ indice_5 :
   - océan Pacifique
 indice_6 : 
   - Betio
+pays:
+  - "Kiribati"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale et atoll du Pacifique liés à une bataille de 1943, mais demeurant très spécialisés en géographie."
 revue_claude: 2026-12-04

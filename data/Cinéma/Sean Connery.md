@@ -20,6 +20,11 @@ indice_5 :
   - 007
 indice_6 : 
   - Le Nom de la rose
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Interprète historique de James Bond et acteur oscarisé, offrant de nombreux angles sur le cinéma britannique et hollywoodien."
 revue_claude: 2026-12-07

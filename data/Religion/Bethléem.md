@@ -20,6 +20,9 @@ indice_6 :
   - Basilique de la Nativité
 questions:
  - Dans quelle ville la Vierge Marie a vu la naissance de Jésus ?
+pays:
+  - "État de Palestine"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Lieu emblématique du christianisme, fréquemment lié à Jésus, Noël, la Bible et au conflit israélo-palestinien."
 verifie_cm034: "2026-11-25"

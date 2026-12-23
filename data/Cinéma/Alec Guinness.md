@@ -20,6 +20,11 @@ indice_5:
   - Le Pont de la rivière Kwaï
 indice_6:
   - Le Bouc émissaire
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur britannique associé à Star Wars, au Pont de la rivière Kwaï et à Noblesse oblige, offrant plusieurs entrées classiques de quiz."
 revue_claude: 2026-12-14

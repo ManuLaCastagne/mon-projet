@@ -23,6 +23,12 @@ indice_6 :
   - exploration des matériaux
 questions:
  - Quel peintre, né à Nîmes en 1936, procède par variations de couleurs et de techniques à partir d'un motif en forme d'osselet, répété sur différents supports?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Figure importante de Supports/Surfaces, mais trop spécialisée pour constituer une priorité d'apprentissage généraliste."
 revue_claude: 2026-12-11

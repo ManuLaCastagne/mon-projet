@@ -22,6 +22,11 @@ indice_6 :
   - impressionnisme français
 questions:
  - après que Gene Kelly l'a vu se produire sur scène, pour quelle célèbre comédie musicale filmée de Vincente Minnelli, se déroulant également dans la capitale française, Georges Guétary a-t-il été engagé?
+realisateur:
+  - "[[Vincente Minnelli]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de la comédie musicale hollywoodienne, il permet d’aborder Gershwin, Gene Kelly, les Oscars, Paris et Vincente Minnelli."
 ---

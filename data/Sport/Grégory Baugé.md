@@ -18,6 +18,12 @@ indice_5:
   - Équipe de France
 indice_6:
   - Médaille d'or
+nationalite:
+  - "France"
+metier:
+  - "piste"
+  - "cycliste"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: Champion français important du sprint sur piste, mais principalement mobilisé dans des questions spécialisées sur le cyclisme et ses palmarès.
 ---

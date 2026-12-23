@@ -22,6 +22,11 @@ indice_6 :
   - Chanteur québécois
 questions:
  - Sous quel nom connaît-on le chanteur québécois à la voix éraillée Pierre... Pierre Garand
+nationalite:
+  - "Canada"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur francophone popularisé par Notre-Dame de Paris et The Voice, avec une notoriété forte mais des angles surtout médiatiques."
 ---

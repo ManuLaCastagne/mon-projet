@@ -18,6 +18,11 @@ indice_5 :
   - New England
 indice_6 : 
   - Avellaneda
+auteur:
+  - "[[Eleanor H. Porter]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman jeunesse connu et à l’origine d’un terme désignant l’optimisme excessif, mais moins central dans les quiz francophones."
 revue_claude: 2026-12-20

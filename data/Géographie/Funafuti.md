@@ -21,6 +21,9 @@ indice_5 :
   - île centrale
 indice_6 : 
   - océan Pacifique
+pays:
+  - "Tuvalu"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un micro-État souvent citée dans les quiz de géographie, mais offrant peu d’angles indépendants."
 revue_claude: 2026-12-19

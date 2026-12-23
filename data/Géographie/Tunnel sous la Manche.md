@@ -22,6 +22,10 @@ indice_6:
   - Folkestone
 questions:
   - Quel tunnel fini en 1994 relie Coquelles à Folkestone ?
+pays:
+  - "France"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Le Tunnel sous la Manche est une réalisation européenne emblématique, régulièrement interrogée par ses dates, ses dimensions, ses pays et sa technique."
 revue_claude: 2026-12-03

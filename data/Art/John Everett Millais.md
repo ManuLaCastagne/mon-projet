@@ -23,6 +23,12 @@ indice_6 :
   - Sir John Millais
 questions:
  - Quel peintre britannique, fondateur de la confrérie préraphaélite est l'auteur vers 1852 du tableau "Ophélie" aujourd'hui conservé à la Tate Britain?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "peintre"
+  - "préraphaélisme"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Millais est un repère du préraphaélisme, principalement grâce à Ophélie, mais demeure moins central que les grands peintres de la Renaissance ou de l’impressionnisme."
 revue_claude: 2026-12-23

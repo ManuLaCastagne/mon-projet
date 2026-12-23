@@ -20,6 +20,11 @@ indice_6 :
   - Hall of Fame
 questions:
  - Quel golfeur australien, né en 1955, vainqueur à 2 reprises du British Open, a été surnommé le Grand Requin blanc ?
+nationalite:
+  - "Australie"
+metier:
+  - "golfeur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Golfeur australien de premier plan, surtout interrogé sur le Masters 1996, le British Open et son surnom, avec une portée généraliste limitée."
 revue_claude: 2026-12-02

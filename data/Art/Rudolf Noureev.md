@@ -23,6 +23,13 @@ indice_6 :
   - L'après-midi d'un faune
 questions:
  - Quel danseur étoile des Ballets Russes de Diaghilev...
+nationalite:
+  - "Autriche"
+  - "Union soviétique"
+metier:
+  - "chorégraphe"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Noureev est une icône mondiale de la danse, utile pour les Ballets, la défection soviétique, l’Opéra de Paris et la culture franco-russe."
 revue_claude: 2026-12-01

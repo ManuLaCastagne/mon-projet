@@ -20,6 +20,12 @@ indice_6 :
   - Jeux Olympiques
 questions:
  - En 1994, lors des Mondiaux de patinage artistique, quelle Française refuse de monter sur le podium...
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "artistique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure française reconnaissable grâce à son geste olympique singulier, mais avec un nombre d’angles de quiz relativement limité."
 ---

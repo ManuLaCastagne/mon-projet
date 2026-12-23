@@ -22,6 +22,11 @@ indice_6 :
   - Adapté de Jean-Patrick Manchette
 questions:
  - Dans quel film, réalisé par Jacques Deray en 1980, Alain Delon interprète-t-il le rôle de Michel Gerfaut?
+realisateur:
+  - "[[Jacques Deray]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Polar d'Alain Delon identifiable dans le cinéma français des années 1980, mais assez peu fréquent et peu transversal."
 ---

@@ -18,6 +18,12 @@ indice_5 :
   - Prix littéraires
 indice_6 : 
   - Nouveau Roman
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Écrivaine et journaliste française contemporaine relativement peu présente dans les quiz généralistes malgré une œuvre abondante."
 revue_claude: 2026-12-21

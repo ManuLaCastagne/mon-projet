@@ -23,6 +23,11 @@ indice_6:
 questions:
   - Film français sorti en 1938,  adapté d'un roman d'Eugène Dabit, j'ai été tourné dans un décor reconstitué en studio. 
   - Débutant par un repas de communion et l'histoire d'amour impossible entre 2 jeunes gens, je me déroule principalement dans un immeuble du canal Saint-Martin, à Paris.
+realisateur:
+  - "[[Marcel Carné]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Classique du réalisme poétique français, surtout connu par Arletty, Marcel Carné et sa réplique emblématique."
 revue_claude: 2026-11-24

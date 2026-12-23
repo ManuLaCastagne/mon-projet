@@ -18,6 +18,12 @@ indice_5:
   - écrivain prolifique
 indice_6:
   - pionnière du journalisme moderne
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste et femme politique notable, utile pour l’histoire des médias et de la condition féminine mais peu incontournable."
 ---

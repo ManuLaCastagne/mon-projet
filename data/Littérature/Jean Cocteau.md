@@ -20,6 +20,12 @@ indice_5:
   - surréalisme
 indice_6:
   - écrivain et cinéaste
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Artiste polyvalent lié à la poésie, au théâtre, au cinéma, à l’opéra et aux arts visuels, Cocteau offre de nombreux angles de questions."
 revue_claude: 2026-12-20

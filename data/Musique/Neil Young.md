@@ -18,6 +18,13 @@ indice_5 :
   - After the Gold Rush
 indice_6 : 
   - Canadian singer-songwriter
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "auteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du folk rock, offrant de nombreux repères sur ses albums, groupes, chansons et l’histoire musicale nord-américaine."
 revue_claude: 2026-12-19

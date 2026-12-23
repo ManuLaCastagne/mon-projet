@@ -22,6 +22,9 @@ indice_5 :
   - Ville verte européenne en 2016
 indice_6 : 
   - Présence d'une université renommée
+pays:
+  - "Slovénie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale slovène identifiable et utile pour la géographie européenne, l’architecture de Plečnik, l’histoire yougoslave et l’écologie urbaine."
 ---

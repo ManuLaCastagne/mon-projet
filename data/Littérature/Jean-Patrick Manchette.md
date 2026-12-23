@@ -22,6 +22,12 @@ indice_6 :
   - adaptation cinématographique
 questions:
  - Mettant en scène dans mes polars des personnages d'anarchistes, de tiers-mondistes ou de cadres paumés, je condamne le terrorisme en 1972 dans "Nada".  Auteur de "La Position du tireur couché"..
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "critique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure fondatrice du néo-polar français, Manchette est utile pour le roman noir et ses adaptations, mais demeure une référence spécialisée."
 revue_claude: 2026-11-30

@@ -22,6 +22,9 @@ indice_5 :
   - côtes d'Afrique de l'Ouest
 indice_6 : 
   - nommé en l'honneur du président américain James Monroe
+pays:
+  - "Liberia"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Liberia utile pour l’histoire de la colonisation afro-américaine, mais rarement interrogée seule."
 ---

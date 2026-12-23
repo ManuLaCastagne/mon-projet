@@ -18,6 +18,12 @@ indice_5:
   - Belge
 indice_6:
   - journaliste
+nationalite:
+  - "Belgique"
+metier:
+  - "journaliste"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Voix médiatique identifiable de la radio et de l’humour politique, mais encore moins canonique que les grandes figures historiques du média."
 revue_claude: 2026-12-10

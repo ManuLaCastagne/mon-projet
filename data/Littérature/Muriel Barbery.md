@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - prix littéraire
 questions:
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Auteure surtout connue pour L’Élégance du hérisson, succès notable mais offrant peu d’angles de culture générale indépendants."
 questions_tv_archivees:

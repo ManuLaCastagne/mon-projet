@@ -18,6 +18,12 @@ indice_5 :
   - assassinat aux ides de mars
 indice_6 : 
   - dictateur perpétuel
+nationalite:
+  - "Rome antique"
+metier:
+  - "politique"
+  - "romain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jules César est un pilier absolu des quiz, couvrant Rome, la République, la Gaule, le calendrier, la littérature, la guerre et l’assassinat politique."
 revue_claude: 2026-12-17

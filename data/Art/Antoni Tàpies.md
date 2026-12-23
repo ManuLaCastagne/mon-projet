@@ -25,6 +25,11 @@ indice_6 :
   - art informel
 questions:
  - A quel peintre barcelonais, disparu en 2012, associe-t-on des oeuvres présentant des objets banals piégés dans l'épaisseur de la matière?
+nationalite:
+  - "Espagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Artiste espagnol important pour la peinture matérialiste contemporaine, mais rarement indispensable à un joueur généraliste."
 revue_claude: 2026-12-01

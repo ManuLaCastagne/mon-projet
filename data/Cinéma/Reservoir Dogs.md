@@ -17,6 +17,11 @@ indice_5 :
   - entrepôt abandonné
 indice_6 : 
   - trahison policière
+realisateur:
+  - "[[Quentin Tarantino]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Premier film marquant de Tarantino, régulièrement interrogé pour son casting, sa structure, sa scène controversée et son influence indépendante."
 revue_claude: 2026-12-08

@@ -22,6 +22,11 @@ indice_6 :
   - vengeance
 questions:
  - En 1847, quel roman d'Emily Bronte se passe sur une lande…
+auteur:
+  - "[[Emily Brontë]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Classique mondial d’Emily Brontë, fréquemment interrogé par ses personnages, son intrigue, son autrice et son contexte victorien."
 revue_claude: 2026-12-20

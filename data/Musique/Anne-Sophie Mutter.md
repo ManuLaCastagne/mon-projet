@@ -18,6 +18,11 @@ indice_5:
   - répertoire classique
 indice_6:
   - Deutsche Grammophon
+nationalite:
+  - "Allemagne"
+metier:
+  - "violoniste"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Anne-Sophie Mutter est une grande violoniste classique, mais ses occurrences concernent surtout un public mélomane averti."
 ---

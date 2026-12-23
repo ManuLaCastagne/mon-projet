@@ -20,6 +20,12 @@ indice_5 :
   - partenaire de Noah Baumbach
 indice_6 : 
   - réalisatrice américaine
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisatrice et actrice contemporaine très connue, désormais exploitable à travers Lady Bird, Barbie, Frances Ha et les Oscars."
 ---

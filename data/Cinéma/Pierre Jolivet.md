@@ -22,6 +22,12 @@ indice_6 :
   - film Le Complexe du Kangourou
 questions:
  - En 1999, quel réalisateur a repris le titre de cette chanson, "Ma petite entreprise" pour un film  avec Vincent Lindon, François Berléand et Roschdy Zem?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Cinéaste français reconnu pour un cinéma social, mais sa notoriété et sa présence dans les quiz restent limitées."
 revue_claude: 2026-12-03

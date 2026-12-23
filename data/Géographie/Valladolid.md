@@ -22,6 +22,9 @@ indice_5 :
   - Université de Valladolid
 indice_6 : 
   - Cathédrale de Valladolid
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Ville historique espagnole utile pour Colomb, Philippe III et l’université, mais moins fréquente que les grandes capitales européennes."
 revue_claude: 2026-12-18

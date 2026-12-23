@@ -20,6 +20,11 @@ indice_5:
   - thriller psychologique
 indice_6:
   - 1964
+realisateur:
+  - "[[Alfred Hitchcock]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Film important d’Hitchcock, exploitable par son intrigue, Tippi Hedren, Winston Graham et Bernard Herrmann, avec une fréquence classique mais non exceptionnelle."
 revue_claude: 2026-12-15

@@ -22,6 +22,9 @@ indice_6:
   - Walt Disney Animation Studios
 questions:
   - En 2016, dans quel film d'animation la jeune lapine Judy Hopps fait-elle son entrée dans la police ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand succès Disney récent, fréquemment interrogé via ses personnages, ses thèmes sociaux, ses récompenses et son animation."
 revue_claude: 2026-12-15

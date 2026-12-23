@@ -19,6 +19,11 @@ indice_5 :
   - livre Glow Up
 indice_6 : 
   - réseaux sociaux
+nationalite:
+  - "France"
+metier:
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Personnalité de téléréalité connue dans un public ciblé, mais très peu rentable pour une culture générale généraliste."
 ---

@@ -16,6 +16,9 @@ indice_5:
   - Richard Gere
 indice_6:
   - Folk rock
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Biopic récent de Bob Dylan utile par son sujet musical et son casting, mais encore moins installé dans les classiques des quiz."
 ---

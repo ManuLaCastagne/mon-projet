@@ -20,6 +20,12 @@ indice_5 :
   - génie dans Aladdin
 indice_6 : 
   - acteur américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Personnalité universellement connue grâce à la comédie, au doublage, à la télévision et à des films majeurs comme Will Hunting."
 revue_claude: 2026-12-14

@@ -20,6 +20,11 @@ indice_5 :
   - The Parisian Bitch
 indice_6 : 
   - Talents Cannes Adami 2013
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française contemporaine connue pour Connasse, Dix pour cent et quelques productions internationales, mais encore modérément présente dans les quiz."
 revue_claude: 2026-11-24

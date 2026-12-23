@@ -21,6 +21,13 @@ indice_6 :
   - ASVEL Basket
 questions:
  - Puis à l'INSEP avant de débuter en professionnel à Paris, j'étais durant ma carrière en NBA qui s'est terminée en 2019...
+nationalite:
+  - "Belgique"
+  - "France"
+  - "États-Unis"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Plus grand basketteur français de sa génération, très rentable pour les questions sur la NBA, la France et le sport contemporain."
 ---

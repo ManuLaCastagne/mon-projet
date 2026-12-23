@@ -20,6 +20,12 @@ indice_5:
   - réplicants
 indice_6:
   - Deckard
+realisateur:
+  - "[[Ridley Scott]]"
+pays:
+  - "Hong Kong"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Classique majeur de la science-fiction, régulièrement interrogé pour Ridley Scott, Philip K. Dick, les réplicants et ses différentes versions.
 revue_claude: 2026-12-14

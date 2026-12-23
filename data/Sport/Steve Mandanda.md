@@ -20,6 +20,12 @@ indice_6 :
   - Euro 2016
 questions:
  - Footballeur français dont les deux frères Parfait et Riffi sont également footballeurs professionnels et occupent le même poste que moi, j'ai débuté en Ligue 1 en 2007.
+nationalite:
+  - "France"
+  - "République démocratique du Congo"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Gardien français très identifié par l’Olympique de Marseille et les Bleus, avec une bonne fréquence de quiz mais une importance internationale limitée."
 ---

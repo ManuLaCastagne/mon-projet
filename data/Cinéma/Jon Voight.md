@@ -22,6 +22,11 @@ indice_6 :
   - Ali
 questions:
  - En 2001, acteur à l'affiche de "Lara Croft   Tomb Raider" où joue sa fille Angelina Jolie.  Le papa d'A. Jolie ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jon Voight est lié à plusieurs films oscarisés et à Angelina Jolie, mais il est moins central dans la culture générale actuelle."
 revue_claude: 2026-12-16

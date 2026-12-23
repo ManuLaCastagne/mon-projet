@@ -22,6 +22,9 @@ indice_6 :
   - Parodie littéraire
 questions:
  - En 2019, de quel magazine de bandes dessinées humoristiques, ayant été lancé par Carali au début des années 80, a-t-on arrêté la publication?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Magazine satirique français connu surtout des amateurs de bande dessinée et rarement mobilisé dans les quiz généralistes."
 revue_claude: 2026-11-30

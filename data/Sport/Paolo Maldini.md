@@ -20,6 +20,12 @@ indice_6 :
   - Ballon d'or Dream Team
 questions:
  - En 2009, après 25 ans passés dans le club de football du Milan AC, quel défenseur italien met un terme à sa carrière professionnelle?
+nationalite:
+  - "Italie"
+metier:
+  - "joueur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Défenseur emblématique et capitaine historique de l’AC Milan, fréquemment cité pour sa longévité, ses titres et les Coupes du monde."
 ---

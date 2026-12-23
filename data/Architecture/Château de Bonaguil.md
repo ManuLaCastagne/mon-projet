@@ -21,6 +21,9 @@ indice_5:
   - Monument historique
 indice_6:
   - Bastion
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Forteresse française remarquable par sa conservation, mais de notoriété et de fréquence limitées dans les quiz généralistes."
 revue_claude: 2026-12-07

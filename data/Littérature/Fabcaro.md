@@ -22,6 +22,11 @@ indice_6 :
   - dessinateur français
 questions:
  - J'ai rencontré le succès avec "Zaï zaï zaï zaï". Auteur en 2018 de la BD "Moins qu'hier, plus que demain"...
+nationalite:
+  - "France"
+metier:
+  - "auteur de bande dessinée"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fabcaro est une figure contemporaine montante de la bande dessinée et du roman, mais encore peu classique dans les quiz généralistes."
 revue_claude: 2026-12-21

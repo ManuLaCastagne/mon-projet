@@ -23,6 +23,9 @@ indice_6 :
   - patrimoine mondial de l'UNESCO
 questions:
  - Demeure que fit construire  le cardinal Hippolyte II en 1550, j'ai été dessinée par le Napolitain Pirro Ligorio et décorée dans le style maniériste. D'un aspect extérieur simple, j'ai été agrémentée de jardins somptueux avec des jets d'eau et des fontaines...
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Villa et jardins de la Renaissance très importants pour l’histoire des jardins, l’architecture italienne, Tivoli et l’UNESCO."
 revue_claude: 2026-12-07

@@ -20,6 +20,9 @@ indice_5:
   - Afrique de l'Est
 indice_6:
   - Rumonge
+pays:
+  - "Burundi"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Ancienne capitale du Burundi, Bujumbura est surtout utile pour une question de géographie politique ou de changement de capitale."
 ---

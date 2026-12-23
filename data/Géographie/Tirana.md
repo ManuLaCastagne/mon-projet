@@ -22,6 +22,9 @@ indice_5 :
   - Adriatique
 indice_6 : 
   - Mont Dajti
+pays:
+  - "Albanie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale européenne bien identifiable, utile pour les Balkans, l’histoire communiste et la géographie politique de l’Albanie."
 revue_claude: 2026-11-25

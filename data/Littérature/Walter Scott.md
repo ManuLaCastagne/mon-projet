@@ -22,6 +22,12 @@ indice_6 :
   - Romantisme
 questions:
  - En 1823, quel écrivain écossais publie "Quentin Durvard" et ivanhoe ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "littéraire"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Pionnier du roman historique, associé à Waverley, Ivanhoé et à l’histoire littéraire européenne, malgré une présence modérée dans les quiz."
 revue_claude: 2026-12-20

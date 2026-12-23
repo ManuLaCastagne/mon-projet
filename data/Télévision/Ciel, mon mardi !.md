@@ -20,6 +20,9 @@ indice_6 :
   - débats humoristiques
 questions:
  - En 1990, de quelle émission Dechavanne fête-t-il la 100e en faisant passer des membres d'une troupe d'improvisation pour des témoins ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Émission phare de Christophe Dechavanne, classique des quiz sur la télévision française et les débats de société."
 revue_claude: 2026-11-30

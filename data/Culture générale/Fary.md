@@ -3,6 +3,11 @@ tags:
   - XXIe
   - Années_2020
 date: 2020
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+identite: a_verifier
 ---
 
 ###### Questions

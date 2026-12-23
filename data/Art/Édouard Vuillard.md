@@ -25,6 +25,12 @@ indice_6 :
   - Fin XIXe siècle
 questions:
  - Quel peintre, membre du groupe des Nabi et prénommé Edouard  est l'auteur de la série des "Jardins publics" en 1894?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "photographe"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Peintre notable des Nabis, Vuillard demeure cependant une connaissance spécialisée, avec une fréquence limitée dans les quiz généralistes."
 revue_claude: 2026-12-01

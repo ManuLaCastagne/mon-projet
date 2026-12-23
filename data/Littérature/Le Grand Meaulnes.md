@@ -19,6 +19,11 @@ indice_5:
   - Fête mystérieuse
 indice_6:
   - Adolescence et quête d'absolu
+auteur:
+  - "[[Alain-Fournier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand classique scolaire de la littérature française, souvent associé à Alain-Fournier et à son atmosphère onirique, mais peu transversal hors littérature."
 ---

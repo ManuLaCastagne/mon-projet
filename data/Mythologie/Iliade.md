@@ -19,6 +19,11 @@ indice_6 :
   - Pâris
 questions:
  - Quel poème en 1924 chants, attribué à Homère, relate un épisode de la guerre de Troie et notamment la mort de Patrocle?
+auteur:
+  - "[[Homère]]"
+pays:
+  - "Grèce antique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’Iliade est une œuvre fondatrice de la littérature mondiale, omniprésente dans les questions sur Homère, Achille, Troie et la civilisation grecque."
 ---

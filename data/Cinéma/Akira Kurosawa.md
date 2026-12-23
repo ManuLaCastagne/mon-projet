@@ -21,6 +21,12 @@ indice_5:
   - Yojimbo
 indice_6:
   - réalisateur emblématique
+nationalite:
+  - "Japon"
+  - "empire du Japon"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure mondiale du cinéma, incontournable pour le cinéma japonais, les samouraïs, les festivals et l'influence sur Hollywood."
 revue_claude: 2026-12-14

@@ -20,6 +20,13 @@ indice_5:
   - Le Sens de la vie
 indice_6:
   - acteur et réalisateur américain naturalisé britannique
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure très identifiable grâce aux Monty Python et à plusieurs films cultes comme Brazil et L'Armée des douze singes."
 revue_claude: 2026-12-08

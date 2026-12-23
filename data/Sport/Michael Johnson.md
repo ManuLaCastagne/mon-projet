@@ -20,6 +20,12 @@ indice_6 :
   - Nike Gold Shoes
 questions:
  - Lors des championnats du monde d'athlétisme à Séville en 1999, quel athlète américain bat le record du 400 m ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "sprinteur"
+  - "athlète"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand sprinteur américain, régulièrement cité pour ses doublés, ses records et ses titres olympiques et mondiaux."
 revue_claude: 2026-12-02

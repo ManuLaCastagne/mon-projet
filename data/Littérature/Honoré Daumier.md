@@ -23,6 +23,12 @@ indice_6 :
   - journal Le Charivari
 questions:
  - Quand on lui a proposé cette distinction, quel célèbre caricaturiste du Culture_G/XIXe siècle a déclaré  "Je prie le gouvernement de me laisser tranquille!"?
+nationalite:
+  - "France"
+metier:
+  - "caricaturiste"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Caricaturiste et peintre majeur du XIXe siècle, utile pour la satire politique et la presse, mais peu pertinent comme sujet littéraire strict."
 revue_claude: 2026-11-30

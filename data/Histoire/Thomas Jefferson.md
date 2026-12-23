@@ -22,6 +22,12 @@ indice_6:
   - Parti républicain-démocrate
 questions:
   - Qui fait de la liberté le concept central des USA ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "politique"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Père fondateur des États-Unis, auteur de la Déclaration d’indépendance et président lié à la Louisiane, à l’architecture et à l’exploration."
 revue_claude: 2026-12-11

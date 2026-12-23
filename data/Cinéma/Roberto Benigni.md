@@ -20,6 +20,12 @@ indice_5 :
   - comédie dramatique
 indice_6 : 
   - Pinocchio
+nationalite:
+  - "Italie"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "La Vie est belle, ses Oscars et son parcours d'acteur-réalisateur en font une référence fréquente du cinéma international."
 revue_claude: 2026-12-15

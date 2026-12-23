@@ -20,6 +20,11 @@ indice_6 :
   - théâtre
 questions:
  - En 1981, quelle actrice est l'assistante sociale Joelle Mazard dans "Pause Café" ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice populaire d'une génération et d'un feuilleton marquant, mais désormais moins fréquemment interrogée que les grandes vedettes françaises."
 ---

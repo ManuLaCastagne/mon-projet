@@ -18,6 +18,11 @@ indice_5 :
   - Prix de l'Académie Charles-Cros
 indice_6 : 
   - Ma petite rue
+nationalite:
+  - "France"
+metier:
+  - "auteur-compositeur-interprète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur de L’Eau vive et figure connue de la chanson française, Guy Béart est utile mais nettement moins incontournable que Piaf ou Brel."
 revue_claude: 2026-12-19

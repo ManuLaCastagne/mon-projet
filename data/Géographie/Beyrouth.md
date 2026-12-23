@@ -22,6 +22,9 @@ indice_5 :
   - corniche du Pigeon Rock
 indice_6 : 
   - cèdre emblématique
+pays:
+  - "Liban"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale moyen-orientale récurrente grâce à la guerre civile libanaise, à son histoire, à sa culture et à l’explosion de 2020."
 revue_claude: 2026-12-17

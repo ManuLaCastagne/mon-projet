@@ -21,6 +21,11 @@ indice_5:
   - célèbre pour le flamenco pop
 indice_6:
   - a chanté en duo avec Maître Gims
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chanteur populaire aisément identifiable par The Voice, Andalouse et le style gipsy-pop, mais encore peu important dans une culture générale historique."
 revue_claude: 2026-12-19

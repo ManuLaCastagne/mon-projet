@@ -20,6 +20,12 @@ indice_5:
   - Le Coeur innombrable
 indice_6:
   - mécène et salonnière influente
+nationalite:
+  - "France"
+metier:
+  - "poétesse"
+  - "salonnière"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Poétesse importante dans la littérature française du début du XXe siècle, mais peu mobilisée hors des questions spécialisées."
 revue_claude: 2026-12-10

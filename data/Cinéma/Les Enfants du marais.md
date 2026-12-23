@@ -18,6 +18,9 @@ indice_5 :
   - 1999
 indice_6 : 
   - André Dussollier
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film populaire de Jean Becker avec des acteurs connus, mais dont les angles de quiz restent principalement cinématographiques."
 revue_claude: 2026-12-16

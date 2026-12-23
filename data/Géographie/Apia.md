@@ -22,6 +22,9 @@ indice_5 :
   - nation insulaire
 indice_6 : 
   - Polynésie
+pays:
+  - "Samoa"
+identite: a_verifier
 culture_g_score: 37
 culture_g_justification: "Capitale des Samoa utile dans les questions de capitales rares, mais très peu transversale et rarement récurrente."
 revue_claude: 2026-12-19

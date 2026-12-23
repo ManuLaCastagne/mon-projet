@@ -20,6 +20,11 @@ indice_5:
   - Oblivion
 indice_6:
   - compositeur argentin
+nationalite:
+  - "Argentine"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Piazzolla est une figure majeure du tango, rentable grâce à Libertango, au nuevo tango, au bandonéon et à ses liens avec Borges et Boulanger."
 revue_claude: 2026-12-09

@@ -18,6 +18,11 @@ indice_5:
   - comédiens ambulants
 indice_6:
   - aventure romanesque
+auteur:
+  - "[[Théophile Gautier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman de cape et d’épée reconnu de Théophile Gautier, mais moins présent dans les quiz généralistes que les grands classiques du genre."
 ---

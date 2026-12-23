@@ -21,6 +21,9 @@ indice_5 :
   - colonne triomphale
 indice_6 : 
   - bataille d'Austerlitz
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Monument napoléonien parisien utile pour Austerlitz, la Commune, la colonne de Trajan et l’histoire de Paris."
 revue_claude: 2026-12-07

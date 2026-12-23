@@ -24,6 +24,9 @@ indice_6 :
   - Église des Érémitiques
 questions:
  - Quelle ville italienne de la région de Vénétie et associée à saint Antoine abrite le plus vieux jardin botanique d'Europe ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ville italienne classique grâce à son université, Giotto, saint Antoine et son patrimoine vénitien, mais moins incontournable que Rome ou Florence."
 revue_claude: 2026-12-18

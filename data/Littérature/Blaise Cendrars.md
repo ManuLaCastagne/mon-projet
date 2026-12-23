@@ -20,6 +20,13 @@ indice_5:
   - pseudonyme inspiré d'une expression signifiant braise
 indice_6:
   - auteur de L'Or
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain important de la poésie moderne et des récits de voyage, mais moins fréquent dans les quiz que les grandes figures littéraires françaises."
 revue_claude: 2026-12-21

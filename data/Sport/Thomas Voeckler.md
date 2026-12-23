@@ -20,6 +20,11 @@ indice_6 :
   - Commentateur TV
 questions:
  - Quel ancien cycliste a porté le maillot jaune pendant 10 jours sur le Tour de France en 2004 et 2011 ?
+nationalite:
+  - "France"
+metier:
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité très rentable pour les questions françaises sur le Tour de France, le maillot jaune et le cyclisme."
 ---

@@ -20,6 +20,11 @@ indice_6 :
   - Numéro 1 mondial
 questions:
  - En mon honneur son prix de la sportivité. Grand spécialiste du double, considéré comme un des meilleurs joueurs de volée de l'histoire, j'ai remporté 6 tournois du Grand Chelem et suis devenu numéro 1 mondial en 90. Vainqueur avec la Suède...
+nationalite:
+  - "Suède"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ancien numéro un mondial et double vainqueur de Wimbledon, classique des quiz de tennis mais moins présent que les très grandes légendes."
 ---

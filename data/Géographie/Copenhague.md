@@ -24,6 +24,9 @@ indice_6 :
   - Jutland
 questions:
  - Fondée au XIIe siècle par l'évêque Absalon, je suis située sur la côte orientale de l'île de Sjaelland sur la Baltique. Ville portuaire, dont la statue de la Petite Sirène constitue le symbole...
+pays:
+  - "Danemark"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale européenne rentable grâce à la Petite Sirène, au Danemark, à son histoire, à son urbanisme et à ses institutions."
 ---

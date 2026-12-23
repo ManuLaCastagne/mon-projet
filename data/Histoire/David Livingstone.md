@@ -20,6 +20,13 @@ indice_6 :
   - rencontre avec Henry Morton Stanley
 questions:
  - Quel missionnaire britannique découvrit les chutes Victoria sur le Zambèze en 1855 ?
+nationalite:
+  - "Royaume-Uni"
+  - "Écosse"
+metier:
+  - "explorateur"
+  - "missionnaire"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Explorateur emblématique de l’Afrique et du mouvement abolitionniste, associé à Stanley, au lac Tanganyika et à une citation célèbre."
 revue_claude: 2026-12-06

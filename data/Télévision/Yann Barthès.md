@@ -18,6 +18,12 @@ indice_5 :
   - producteur
 indice_6 : 
   - animateur télé français
+nationalite:
+  - "France"
+metier:
+  - "producteur"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur contemporain très visible grâce au Petit Journal et à Quotidien, mais d'importance culturelle encore limitée."
 revue_claude: 2026-12-22

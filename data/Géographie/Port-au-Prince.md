@@ -22,6 +22,9 @@ indice_5 :
   - Île d'Hispaniola
 indice_6 : 
   - Champs de Mars
+pays:
+  - "Haïti"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale d'Haïti régulièrement mobilisée par l'histoire de l'indépendance, le séisme de 2010 et les enjeux caribéens."
 ---

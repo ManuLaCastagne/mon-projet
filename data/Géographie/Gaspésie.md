@@ -24,6 +24,9 @@ indice_6 :
   - Ville de Gaspé
 questions:
  - De Restigouche. Région touristique riche en milieux naturels exceptionnels,  je suis bordée au sud par la baie des Chaleurs et au nord par le Saint-Laurent.
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Région québécoise intéressante pour la géographie, l’histoire de Cartier et la littérature, mais secondaire dans les quiz généralistes."
 revue_claude: 2026-11-25

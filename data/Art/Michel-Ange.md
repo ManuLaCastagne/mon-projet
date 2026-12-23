@@ -23,6 +23,11 @@ indice_6 :
   - fresque
 questions:
  - A quel grand artiste  de la Renaissance doit-on les marbres "L'Esclave rebelle" et "L'Esclave mourant" ?
+nationalite:
+  - "République florentine"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Michel-Ange est une figure absolument incontournable, exploitable en peinture, sculpture, architecture, Renaissance, Rome et histoire de l'art."
 revue_claude: 2026-12-23

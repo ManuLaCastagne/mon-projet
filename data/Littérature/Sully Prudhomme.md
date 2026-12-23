@@ -22,6 +22,12 @@ indice_6 :
   - Premier lauréat Nobel français
 questions:
  - En 1901, à quel poète français a-t-on attribué le 1er prix Nobel de littérature de l'histoire ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier lauréat du Nobel de littérature, repère classique mais auteur aujourd’hui nettement moins connu que les grands poètes français."
 ---

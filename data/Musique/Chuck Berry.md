@@ -18,6 +18,12 @@ indice_5 :
   - Guitariste
 indice_6 : 
   - Pionnier du Rock
+nationalite:
+  - "États-Unis"
+metier:
+  - "guitariste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Pionnier incontournable du rock’n’roll, exploitable par Johnny B. Goode, les origines du rock, les influences musicales et Retour vers le futur."
 revue_claude: 2026-12-19

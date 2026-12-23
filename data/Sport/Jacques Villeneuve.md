@@ -20,6 +20,12 @@ indice_6 :
   - Champion du Monde
 questions:
  - te français... -Anquetil.  -En 1997, quel pilote canadien de formule 1 a été sacré champion du monde?
+nationalite:
+  - "Canada"
+metier:
+  - "pilote"
+  - "sportif"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Champion de Formule 1, vainqueur d’Indianapolis et fils de Gilles Villeneuve, Jacques Villeneuve possède plusieurs indices très rentables."
 revue_claude: 2026-12-06

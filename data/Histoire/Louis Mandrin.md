@@ -20,6 +20,11 @@ indice_6 :
   - exécuté en 1755
 questions:
  - Quel contrebandier français, condamné à mort en 1755 pour avoir volé les fonds des collecteur d'impôts pour les redistribuer aux pauvres, est devenu un héros populaire?
+nationalite:
+  - "France"
+metier:
+  - "contrebandier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Contrebandier légendaire de l’histoire française, Mandrin fournit quelques questions classiques mais peu d’usages transversaux."
 ---

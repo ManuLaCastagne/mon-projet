@@ -21,6 +21,11 @@ indice_5:
   - TF1
 indice_6:
   - chorégraphies
+nationalite:
+  - "France"
+metier:
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Danseuse surtout connue pour Danse avec les stars, Elsa Bois reste une personnalité récente et peu exploitable hors de cette émission."
 revue_claude: 2026-12-01

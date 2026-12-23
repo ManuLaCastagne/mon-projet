@@ -24,6 +24,9 @@ indice_6 :
   - Trapani
 questions:
  - Le 11 mai 1860, dans quelle île Garibaldi débarque-t-il avec ses Chemises rouges, à la tête de l'expédition des Mille ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Grande île méditerranéenne, centrale pour l’Antiquité, les volcans, l’histoire italienne, la mafia et la géographie."
 revue_claude: 2026-12-08

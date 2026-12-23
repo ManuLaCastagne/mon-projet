@@ -22,6 +22,9 @@ indice_6 :
   - XIXe siècle
 questions:
  - Autobiographie en quatre parties, m'achevant par   "Il ne me reste qu'à m'asseoir  "au bord de ma fosse,  "après quoi je descendrai  "dans l'éternité." C'est Chateaubriand.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande œuvre autobiographique de Chateaubriand, exploitable en littérature, romantisme, Révolution, Empire et histoire politique."
 revue_claude: 2026-12-20

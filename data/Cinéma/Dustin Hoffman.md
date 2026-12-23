@@ -22,6 +22,11 @@ indice_6 :
   - Lenny
 questions:
  - En 1982, dans "Tootsie" de Pollack, quel acteur incarne un comédien qui se déguise en femme afin de trouver un emploi ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Acteur mondialement reconnu, associé à de nombreux classiques, récompenses et registres cinématographiques très variés."
 revue_claude: 2026-12-14

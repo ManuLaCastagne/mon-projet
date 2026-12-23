@@ -24,6 +24,9 @@ indice_6 :
   - voie navigable
 questions:
  - Quel détroit, dont le nom est issu du grec signifiant passage du boeuf...
+pays:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Détroit stratégique et frontière entre Europe et Asie, le Bosphore intervient en géographie, histoire, mythologie et géopolitique."
 revue_claude: 2026-11-25

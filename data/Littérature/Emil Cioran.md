@@ -22,6 +22,14 @@ indice_6 :
   - exil en France
 questions:
  - Quel essayiste et moraliste d'origine roumaine a dit  "S'il y a quelqu'un qui doit tout à Bach, c'est bien Dieu"?
+nationalite:
+  - "Autriche"
+  - "Roumanie"
+  - "royaume de Roumanie"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Philosophe moraliste très identifiable par son style pessimiste et ses aphorismes, mais moins fréquent que les grandes figures philosophiques."
 revue_claude: 2026-12-20

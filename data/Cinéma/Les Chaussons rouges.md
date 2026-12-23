@@ -22,6 +22,9 @@ indice_6 :
   - obsession
 questions:
  - De quel conte d'Andersen, Marc Lavoine et Fabrice Aboulker se sont-ils inspirés pour créer en 2020 un spectacle musical?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Chef-d’œuvre reconnu de Powell et Pressburger, à la croisée du cinéma, de la danse, de la musique et de Kate Bush."
 revue_claude: 2026-12-15

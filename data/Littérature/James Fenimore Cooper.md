@@ -22,6 +22,12 @@ indice_6 :
   - Cuirassé
 questions:
  - En 1826, quel écrivain évoque la guerre entre Français et Anglais appuyés par leurs alliés indiens dans "Le Dernier des Mohicans" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Cooper est un pionnier du roman d’aventures américain, régulièrement associé au Dernier des Mohicans et à la représentation de la frontière."
 revue_claude: 2026-12-20

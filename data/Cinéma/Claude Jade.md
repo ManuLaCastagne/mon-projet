@@ -20,6 +20,11 @@ indice_5:
   - Domicile conjugal
 indice_6:
   - L'Amour en fuite
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice durablement associée à la saga Antoine Doinel de Truffaut, mais peu fréquemment interrogée en dehors de ce contexte."
 revue_claude: 2026-12-16

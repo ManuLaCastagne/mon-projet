@@ -21,6 +21,9 @@ indice_5 :
   - musée du Louvre
 indice_6 : 
   - romantisme
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Chef-d’œuvre incontournable du romantisme français, au croisement de l’art, de l’histoire maritime, de la critique politique et du Louvre."
 revue_claude: 2026-12-10

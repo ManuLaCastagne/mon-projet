@@ -18,6 +18,10 @@ indice_5 :
   - série télévisée
 indice_6 : 
   - New York
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 11
 culture_g_justification: "Programme de télé-réalité ou série très peu identifié, dont la connaissance n’apporte presque aucun avantage dans les quiz généralistes."
 ---

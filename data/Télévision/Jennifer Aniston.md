@@ -20,6 +20,11 @@ indice_6 :
   - Central Perk
 questions:
  - Dans "Friends", quelle actrice incarne Rachel ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Actrice mondialement identifiée à Rachel de Friends, avec de nombreuses connexions à la télévision, aux récompenses et à la culture populaire."
 revue_claude: 2026-11-30

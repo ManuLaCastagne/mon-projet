@@ -24,6 +24,9 @@ indice_6 :
   - deuxième plus haut sommet d'Équateur après le Chimborazo
 questions:
  - Quel volcan actif des Andes, culmine en Equateur ?
+pays:
+  - "Équateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Volcan équatorien célèbre par sa symétrie et son altitude, mais essentiellement mobilisé dans des questions de géographie spécialisée."
 ---

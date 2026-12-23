@@ -21,6 +21,9 @@ indice_5 :
   - Maison du Faune
 indice_6 : 
   - Fresques de la Villa des Mystères
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Site archéologique universellement célèbre, à la croisée de l’Antiquité romaine, du volcanisme, de l’archéologie et de l’histoire quotidienne."
 revue_claude: 2026-12-17

@@ -22,6 +22,12 @@ indice_6 :
   - Auteur contemporain
 questions:
  - En 2006, 4 ans après le roman "Expiation", quel écrivain britannique publie celui intitulé "Samedi"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "auteur"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain britannique reconnu, il peut être interrogé par ses romans et le prix Booker, mais demeure une référence relativement spécialisée."
 revue_claude: 2026-12-21

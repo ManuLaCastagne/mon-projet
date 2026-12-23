@@ -20,6 +20,11 @@ indice_5 :
   - Fight Club
 indice_6 : 
   - Sweeney Todd
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice très reconnaissable grâce à Harry Potter, Tim Burton et plusieurs films cultes, offrant des angles variés mais non incontournables."
 revue_claude: 2026-11-23

@@ -24,6 +24,9 @@ indice_6 :
   - Inspiration
 questions:
  - Au pied de quel massif montagneux de Grèce, considéré, dans l'Antiquité comme la montagne des Muses, le site de Delphes est-il situé?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Montagne importante dans la mythologie grecque et liée aux Muses, mais le sujet géographique précis reste peu fréquent."
 revue_claude: 2026-12-18

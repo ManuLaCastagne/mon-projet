@@ -18,6 +18,9 @@ indice_5 :
   - Johnny Castle
 indice_6 : 
   - Time of My Life
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Film culte extrêmement populaire, avec chansons, répliques, chorégraphies, acteurs et scènes immédiatement reconnaissables."
 revue_claude: 2026-12-14

@@ -18,6 +18,12 @@ indice_5 :
   - Film 1964
 indice_6 : 
   - Cinéma français
+realisateur:
+  - "[[François Truffaut]]"
+pays:
+  - "France"
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film de Truffaut utile pour la Nouvelle Vague, l'adultère et ses acteurs, mais moins central dans sa filmographie que Les Quatre Cents Coups."
 revue_claude: 2026-12-16

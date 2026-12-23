@@ -22,6 +22,9 @@ indice_6 :
   - tuner culture
 questions:
  - Quelle série de films avec Vin Diesel, comptant 9 longs-métrages en 2019, comporte...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Franchise populaire et très rentable, souvent interrogée par ses épisodes, acteurs et origines, malgré une portée culturelle limitée."
 revue_claude: 2026-11-24

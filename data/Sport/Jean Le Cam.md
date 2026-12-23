@@ -20,6 +20,12 @@ indice_6 :
   - Solitaire du Figaro
 questions:
  - Triple vainqueur de la Solitaire du Figaro entre 94 et 99, j'ai participé pour la 5e fois au Vendée Globe en 2020, où j'ai obtenu la 4e place à bord d'un monocoque plaisamment baptisé "Yes, We Cam".
+nationalite:
+  - "France"
+metier:
+  - "navigateur"
+  - "skipper"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Skipper emblématique du Vendée Globe, Jean Le Cam est régulièrement cité dans la voile française mais reste peu transversal."
 ---

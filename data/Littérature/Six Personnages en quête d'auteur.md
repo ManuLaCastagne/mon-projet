@@ -22,6 +22,11 @@ indice_6 :
   - Sicile
 questions:
  - Dans quelle pièce de Luigi Pirandello, créée en France en 1923, une troupe en pleine répétition est-elle dérangée par l'intrusion de plusieurs personnages?
+auteur:
+  - "[[Luigi Pirandello]]"
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pièce majeure de Pirandello, souvent mobilisée pour le théâtre moderne, la mise en abyme et la frontière entre fiction et réalité."
 revue_claude: 2026-12-04

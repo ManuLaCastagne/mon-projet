@@ -18,6 +18,12 @@ indice_5:
   - Navigation maritime
 indice_6:
   - Conformité des angles
+nationalite:
+  - "Pays-Bas des Habsbourg"
+metier:
+  - "cosmographe"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mercator est un classique des questions de cartographie, de géographie, de navigation et de Renaissance."
 ---

@@ -21,6 +21,13 @@ indice_6:
   - Oiseaux
 questions:
   - En 1964, quel réalisateur le met en scène dans "Pas de printemps "pour Marnie" ?
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Maître universellement célèbre du suspense, dont les films, techniques, acteurs et collaborations sont des marronniers de quiz."
 revue_claude: 2026-12-14

@@ -22,6 +22,12 @@ indice_6 :
   - Écrivain français contemporain
 questions:
  - M'intéressant aux fêlures de l'existence et aux sujets de société comme dans "No et moi", je m'approprie les codes du polar dans "Les Enfants sont rois" paru en 2021 après m'être essayée au thriller psychologique avec "D'après une histoire vraie". Auteure de "Rien ne s'oppose à la nuit"...
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancière française connue pour plusieurs prix et des thèmes autobiographiques, mais sans statut de classique incontournable."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - actrice suisse
 questions:
  - En 1963, dans une scène devenu culte de "James Bond 007 contre Dr No"...
+nationalite:
+  - "Suisse"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Ursula Andress est une figure classique grâce à Honey Ryder dans James Bond, mais sa carrière offre moins d’angles incontournables."
 revue_claude: 2026-11-24

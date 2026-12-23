@@ -22,6 +22,13 @@ indice_6 :
   - écriture en français
 questions:
  - Début 2021, quel écrivain d'origine russe, membre de l'Académie française, a publié le roman "L'Ami arménien"?
+nationalite:
+  - "France"
+  - "Russie"
+  - "Union soviétique"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Makine est un auteur francophone distingué et lié à la Russie, mais ses apparitions dans les quiz généralistes restent occasionnelles."
 revue_claude: 2026-12-21

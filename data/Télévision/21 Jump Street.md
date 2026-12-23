@@ -18,6 +18,9 @@ indice_5 :
   - Lycée
 indice_6 : 
   - Infiltration
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série connue pour avoir révélé Johnny Depp et pour son concept policier, mais d’importance télévisuelle modérée."
 ---

@@ -22,6 +22,11 @@ indice_6:
   - flux capacitor
 questions:
   - En 1985, dans quel film de Robert Zemeckis un inventeur met-il au point…
+realisateur:
+  - "[[Robert Zemeckis]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Trilogie et film cultes mondialement connus, offrant une exceptionnelle variété de questions sur le voyage temporel, les personnages, les objets et le cinéma."
 revue_claude: 2026-12-14

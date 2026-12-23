@@ -18,6 +18,11 @@ indice_5:
   - Membre du Parti du peuple pakistanais
 indice_6:
   - Études à Harvard et Oxford
+nationalite:
+  - "Pakistan"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Première femme Premier ministre d’un pays musulman, figure utile pour la politique pakistanaise, les femmes en politique et le terrorisme."
 ---

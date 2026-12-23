@@ -20,6 +20,12 @@ indice_6 :
   - Méditerranée
 questions:
  - Quel français surnommait-on "homme-dauphin" pour avoir franchi les 105 m en apnée en 1983 ?
+nationalite:
+  - "France"
+metier:
+  - "plongeur"
+  - "apnéiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Célébrité de l’apnée rendue populaire par Le Grand Bleu, Mayol est mémorable mais son champ de questions reste limité."
 revue_claude: 2026-12-02

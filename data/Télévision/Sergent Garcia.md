@@ -20,6 +20,9 @@ indice_6 :
   - Télévision américaine
 questions:
  - Et une stature imposante. Ayant un rôle plutôt comique, comme mon adjoint le caporal Reyes, je suis surpris dans le générique, de voir une lettre...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Personnage comique identifiable de l’univers de Zorro, mais limité à quelques questions sur cette série et ses interprètes."
 revue_claude: 2026-12-05

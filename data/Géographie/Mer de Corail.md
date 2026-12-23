@@ -24,6 +24,10 @@ indice_6 :
   - Grande Barrière de Corail
 questions:
  - Quelle mer, faisant partie de l'océan Pacifique, est située entre l'Australie et la Mélanésie?
+pays:
+  - "Australie"
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Mer connue surtout par la bataille de 1942 et la Grande Barrière de corail, avec plusieurs angles mais une fréquence modérée."
 revue_claude: 2026-12-04

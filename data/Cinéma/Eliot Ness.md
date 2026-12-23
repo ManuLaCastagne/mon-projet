@@ -20,6 +20,9 @@ indice_5 :
   - Les Incorruptibles
 indice_6 : 
   - Kevin Costner
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure liée à la prohibition, à Al Capone et aux Incorruptibles, permettant des questions historiques, policières et cinématographiques."
 revue_claude: 2026-11-23

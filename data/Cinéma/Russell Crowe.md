@@ -20,6 +20,13 @@ indice_5 :
   - Jor-El dans Man of Steel
 indice_6 : 
   - acteur et musicien
+nationalite:
+  - "Australie"
+  - "Nouvelle-Zélande"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur associé à Gladiator, aux adaptations historiques et à plusieurs productions majeures, ce qui le rend régulièrement exploitable."
 revue_claude: 2026-11-23

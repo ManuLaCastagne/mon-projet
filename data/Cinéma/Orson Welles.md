@@ -20,6 +20,12 @@ indice_5:
   - style narratif innovant
 indice_6:
   - jeux sur le mystère et l'illusion
+nationalite:
+  - "États-Unis"
+metier:
+  - "cinéaste"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure et exceptionnellement transversale, Orson Welles relie radio, théâtre, cinéma, littérature, Citizen Kane et l’histoire des médias."
 revue_claude: 2026-12-14

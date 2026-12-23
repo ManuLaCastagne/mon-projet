@@ -19,6 +19,12 @@ indice_5:
   - RRRrrrr!!!
 indice_6:
   - La Cité de la peur
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de l'humour et du cinéma français, liée aux Nuls, à Astérix, à Shrek et à plusieurs films cultes."
 revue_claude: 2026-12-14

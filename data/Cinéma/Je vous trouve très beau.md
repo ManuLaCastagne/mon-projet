@@ -22,6 +22,9 @@ indice_6 :
   - comédie romantique
 questions:
  - En 2005, dans quel film d'Isabelle Mergault, Michel Blanc incarne-t-il un agriculteur veuf qui trouve une compagne grâce à une agence matrimoniale?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Comédie française identifiable par son titre et Michel Blanc, mais peu fréquente et peu structurante dans les quiz."
 revue_claude: 2026-12-17

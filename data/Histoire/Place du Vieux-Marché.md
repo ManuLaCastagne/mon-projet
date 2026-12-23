@@ -20,6 +20,9 @@ indice_6 :
   - procès
 questions:
  - Sur quelle place de Rouen a-t-elle été brûlée vive le 30 mai...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Lieu mémorable par l’exécution de Jeanne d’Arc, généralement mobilisé dans une question unique d’histoire de France."
 ---

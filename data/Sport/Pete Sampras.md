@@ -20,6 +20,11 @@ indice_6 :
   - Service-volée
 questions:
  - Surnommé Pistol Pete, j'ai remporté 14 tournois du Grand Chelem.
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand champion de tennis souvent interrogé pour ses records, ses titres du Grand Chelem et sa rivalité avec Agassi."
 revue_claude: 2026-12-12

@@ -22,6 +22,12 @@ indice_6 :
   - Both Sides of the Gun
 questions:
  - Quel chanteur  et guitariste américain, révélé par le disque "Welcome to the Cruel World" en 1994 a collaboré notamment avec The Innocent Criminals and the Blind Boys of Alabama ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "guitariste"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Musicien reconnu pour ses fusions de genres et quelques collaborations, mais relativement peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-19

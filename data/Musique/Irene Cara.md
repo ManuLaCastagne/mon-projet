@@ -18,6 +18,12 @@ indice_5 :
   - Golden Globe
 indice_6 : 
   - Coco Hernandez
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Irene Cara est une figure très identifiable des bandes originales des années 1980, avec Fame et Flashdance comme principaux points d'entrée."
 revue_claude: 2026-12-09

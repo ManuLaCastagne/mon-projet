@@ -22,6 +22,13 @@ indice_6 :
   - origines italiennes
 questions:
  - Quelle chanteuse, de son vrai nom Yolanda Gigliotti…
+nationalite:
+  - "France"
+  - "Égypte"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande icône de la chanson francophone, fréquemment associée à ses tubes, son parcours international, ses origines et sa carrière d’actrice."
 revue_claude: 2026-11-25

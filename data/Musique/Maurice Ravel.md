@@ -22,6 +22,12 @@ indice_6 :
   - Pavane pour une infante défunte
 questions:
  - En 1930, quel compositeur français achève le "Concerto pour la main gauche", commandé par un pianiste invalide de guerre?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Compositeur français incontournable, associé au Boléro, à l’orchestration, à la musique classique et à plusieurs repères biographiques."
 revue_claude: 2026-12-19

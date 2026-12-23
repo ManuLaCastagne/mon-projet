@@ -18,6 +18,12 @@ indice_5:
   - Sac et Fox Nation
 indice_6:
   - Football américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+  - "joueur"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Champion olympique controversé, athlète polyvalent et pionnier du football américain, Jim Thorpe est particulièrement transversal."
 ---

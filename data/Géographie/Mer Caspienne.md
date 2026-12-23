@@ -24,6 +24,10 @@ indice_6 :
   - située entre Europe et Asie
 questions:
  - Quelle mer à l'est du Géographie/Caucase, plus grande étendue d'eau continentale, est bordée au sud par l'Iran ?
+pays:
+  - "Azerbaïdjan"
+  - "Iran"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Étendue d'eau exceptionnelle par sa taille et son statut de lac, utile en géographie, géopolitique, économie et environnement."
 ---

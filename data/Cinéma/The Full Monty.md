@@ -22,6 +22,10 @@ indice_6 :
   - années 1990
 questions:
  - Succès public de cette comédie sociale, dans la veine réaliste britannique, qui se déroule dans une ville industrielle sinistrée où 6 chômeurs décident de monter un spectacle de strip-tease Au début, tout le monde se moque d'eux et finalement... Inspiré des Chippendales.  Comédie de Peter Cattaneo avec Robert Carlyle, je suis...
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie britannique connue et récompensée, mais dont les possibilités de questions restent assez circonscrites."
 revue_claude: 2026-12-16

@@ -18,6 +18,11 @@ indice_5:
   - Milan-San Remo
 indice_6:
   - Flèche Wallonne
+nationalite:
+  - "Irlande"
+metier:
+  - "cycliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand cycliste des années 1980, remarquable par ses victoires à Paris-Nice et dans les classiques, mais moins connu du grand public actuel."
 ---

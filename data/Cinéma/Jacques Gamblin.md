@@ -20,6 +20,11 @@ indice_5:
   - prix Lumières
 indice_6:
   - Un Petit Boulot
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur français estimé et présent dans plusieurs films connus, mais rarement une réponse prioritaire hors du cinéma français contemporain."
 ---

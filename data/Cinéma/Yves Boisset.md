@@ -18,6 +18,12 @@ indice_5 :
   - Jean Carmet
 indice_6 : 
   - L'Attentat
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Cinéaste français engagé associé à quelques films sociaux et politiques classiques, mais sa fréquence reste occasionnelle."
 ---

@@ -20,6 +20,12 @@ indice_5:
   - Ses livres se vendent à des millions d'exemplaires
 indice_6:
   - Elle a reçu de nombreux prix littéraires
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Reine populaire du suspense, identifiable par ses best-sellers et son succès commercial, mais d’importance culturelle limitée.
 revue_claude: 2026-12-10

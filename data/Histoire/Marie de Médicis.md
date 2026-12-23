@@ -20,6 +20,9 @@ indice_6 :
   - guerre de la Rochelle
 questions:
  - Quelle dame de France impose au XVIe le port du caleçon pour se promener à cheval ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Reine et régente de France, elle relie Henri IV, Louis XIII, la régence, le Luxembourg et Rubens."
 ---

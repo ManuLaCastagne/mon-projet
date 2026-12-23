@@ -21,6 +21,13 @@ indice_6 :
 questions:
  - En 2016, quelle religieuse d'origine albanaise, fut prix Nobel de la paix en 79 ?
  - A quelle religieuse originaire des Balkans doit-on ces mots, "la vie est un défi à relever, un bonheur à mériter, une aventure "à tenter" ?
+nationalite:
+  - "Albanie"
+  - "Inde"
+  - "Turquie"
+metier:
+  - "religieuse"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Personnalité religieuse et humanitaire mondialement connue, associée à Calcutta, au Nobel, aux Missionnaires de la Charité et à la canonisation."
 revue_claude: 2026-12-03

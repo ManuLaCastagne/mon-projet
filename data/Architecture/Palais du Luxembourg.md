@@ -23,6 +23,9 @@ indice_6 :
   - Salomon de Brosse
 questions:
  - Quel palais parisien,  construit de 1615 à 1620 par Salomon de Brosse abrite aujourd'hui le Sénat?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Palais parisien important, associé à Marie de Médicis, au Sénat, à la Révolution et aux jardins du Luxembourg."
 revue_claude: 2026-12-07

@@ -20,6 +20,11 @@ indice_6 :
   - France
 questions:
  - Quelle skieuse handisport a remporté 8 titres paralympiques  4 aux Jeux de Sotchi en 2014, les 4 autres à Pyeongchang en 2018 ?
+nationalite:
+  - "France"
+metier:
+  - "handisport"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Championne française majeure du ski paralympique, mais sujet relativement spécialisé et peu transversal hors du handisport."
 ---

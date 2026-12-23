@@ -20,6 +20,11 @@ indice_5:
   - adaptation de pièce de théâtre
 indice_6:
   - chaleur étouffante
+realisateur:
+  - "[[Richard Brooks]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique hollywoodien lié à Tennessee Williams, Elizabeth Taylor, Paul Newman et au théâtre américain, offrant plusieurs entrées de quiz."
 revue_claude: 2026-11-23

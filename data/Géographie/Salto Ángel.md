@@ -26,6 +26,9 @@ indice_6 :
   - chute d'eau
 questions:
  - Au Venezuela, quelles chutes d'eau, les plus hautes...
+pays:
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Plus haute chute du monde, régulièrement utilisée comme record géographique et repère vénézuélien, malgré une transversalité limitée."
 revue_claude: 2026-12-18

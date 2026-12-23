@@ -22,6 +22,11 @@ indice_6 :
   - René Château
 questions:
  - En 1949, dans quel film d'Yves Allégret, Gérard Philipe revient-il dans un village du littoral du nord de la France où il a vécu dans son enfance?
+realisateur:
+  - "[[Yves Allégret]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Ce titre renvoie à un drame français ancien et peu connu, dont les possibilités de questions restent très limitées."
 revue_claude: 2026-11-24

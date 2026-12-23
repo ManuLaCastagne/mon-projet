@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - ancienne membre des Selena Gomez & the Scene
 questions:
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Selena Gomez est une célébrité très connue à la croisée de la musique, de la télévision et de la culture numérique, mais encore relativement contemporaine."
 questions_tv_archivees:

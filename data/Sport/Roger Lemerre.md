@@ -20,6 +20,12 @@ indice_6 :
   - Football
 questions:
  - Qui était sélectionneur de l'Equipe de France en 2000, vainqueure de l'Euro 2000 face à l'Italie ?
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sélectionneur associé à l’Euro 2000 et à la CAN 2004, utile dans les quiz sportifs francophones mais moins célèbre que les grandes figures du football."
 ---

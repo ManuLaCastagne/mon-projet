@@ -23,6 +23,9 @@ indice_6 :
   - Historical monument
 questions:
  - Université du Quartier latin devant mon nom au théologien Robert de Sorbon, qui m'a fondée.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Institution parisienne mondialement connue, fréquemment liée à l’histoire universitaire, aux sciences, aux lettres et au quartier Latin."
 ---

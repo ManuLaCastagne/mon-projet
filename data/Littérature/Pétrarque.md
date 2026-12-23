@@ -22,6 +22,12 @@ indice_6 :
   - 14ème siècle
 questions:
  - Dans les "Sonnets" composés au XIVe siècle, quel poète italien pleure la mort de sa muse Laure et regrette  sa beauté disparue?
+nationalite:
+  - "République florentine"
+metier:
+  - "poète"
+  - "humaniste"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Poète majeur de l’humanisme et de la Renaissance, associé à Laura, au Canzoniere et à l’influence européenne du pétrarquisme."
 revue_claude: 2026-12-10

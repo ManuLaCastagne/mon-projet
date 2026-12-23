@@ -25,6 +25,9 @@ indice_6 :
   - City of Light
 questions:
  - En Inde, quelle ville sainte de l'hindouisme est également appelée Varanasi ?
+pays:
+  - "Inde"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Bénarès est une cité religieuse et historique majeure, associée au Gange, à l’hindouisme, aux pèlerinages et à la civilisation indienne."
 revue_claude: 2026-11-25

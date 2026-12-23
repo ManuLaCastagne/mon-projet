@@ -24,6 +24,10 @@ indice_6 :
   - Climat extrême et glacial
 questions:
  - On cherche ce massif montagneux partagé entre le Tadjikistan et la Chine...
+pays:
+  - "Afghanistan"
+  - "Inde"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Région montagneuse importante pour la géographie de l’Asie centrale et le « toit du monde », mais peu fréquente comme réponse précise."
 revue_claude: 2026-12-09

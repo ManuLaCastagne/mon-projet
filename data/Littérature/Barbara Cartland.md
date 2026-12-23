@@ -23,6 +23,11 @@ indice_6 :
 questions:
  - Quelle romancière, disparue en 2000 et auteure de plus de 700 livres traduits en une quarantaine de langues, était spécialiste du roman rose?
  - Quelle romancière britannique, disparu en 2000, s'habillait souvent en rose...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Auteure très prolifique et connue dans le roman sentimental, mais sa portée culturelle et sa fréquence quiz restent limitées."
 revue_claude: 2026-11-30

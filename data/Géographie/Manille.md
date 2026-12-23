@@ -22,6 +22,9 @@ indice_5 :
   - langue tagalog largement parlée
 indice_6 : 
   - cathédrale historique
+pays:
+  - "Philippines"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale asiatique majeure, utile pour l’histoire coloniale espagnole et américaine, la Seconde Guerre mondiale, la démographie et la géographie des Philippines."
 revue_claude: 2026-12-17

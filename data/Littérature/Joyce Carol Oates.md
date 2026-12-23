@@ -22,6 +22,12 @@ indice_6 :
   - Née en 1938
 questions:
  - Ecrivaine américaine auteur  des romans "Blonde" et "Les Mystères de Winterthurn".
+nationalite:
+  - "États-Unis"
+metier:
+  - "ecrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Écrivaine américaine très prolifique et reconnue, mais rarement prioritaire dans les quiz francophones généralistes."
 revue_claude: 2026-11-30

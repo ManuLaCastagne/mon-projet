@@ -20,6 +20,13 @@ indice_6 :
   - célèbre pour sa phrase Je ne suis pas convaincu
 questions:
  - Quel producteur de comédies musicales, ancien membre du jury de l'émission "Nouvelle star", a également fait Polytechnique?
+nationalite:
+  - "France"
+  - "Tunisie"
+metier:
+  - "producteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Producteur associé à plusieurs comédies musicales et à Nouvelle Star, mais restant une personnalité relativement spécialisée."
 revue_claude: 2026-12-22

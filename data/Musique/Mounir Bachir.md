@@ -22,6 +22,11 @@ indice_6 :
   - Années 1970
 questions:
  - Quel artiste irakien a popularisé le luth oriental aussi appelé "Oud" ?
+nationalite:
+  - "Irak"
+metier:
+  - "musicien"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Virtuose irakien majeur du oud, pertinent pour la culture musicale arabe mais trop spécialisé pour une priorité généraliste."
 ---

@@ -24,6 +24,9 @@ indice_6 :
   - château royal
 questions:
  - En 1956, quelle ville d'Europe orientale Gilbert Bécaud évoque-t-il dans une chanson parlant d'un pianiste?
+pays:
+  - "Pologne"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Capitale polonaise très rentable pour l’histoire contemporaine, la Seconde Guerre mondiale, Chopin, la politique et la géographie européenne."
 revue_claude: 2026-11-25

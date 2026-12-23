@@ -23,6 +23,12 @@ indice_6 :
   - Musée Soulages
 questions:
  - A quel peintre, né en 1919 à Rodez, associe-t-on le concept d'Outrenoir ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure de l’art abstrait français, Soulages est connu grâce à l’Outrenoir mais ses angles de quiz restent relativement concentrés."
 revue_claude: 2026-12-23

@@ -20,6 +20,9 @@ indice_6 :
   - Abraham
 questions:
  - Quel édifice cubique est situé au centre de la Mosquée al-Harâm ?
+pays:
+  - "Arabie saoudite"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Lieu central de l'islam et du pèlerinage à La Mecque, la Kaaba est un marronnier religieux et géographique majeur."
 ---

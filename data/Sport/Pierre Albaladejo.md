@@ -20,6 +20,11 @@ indice_6 :
   - années 1960
 questions:
  - Quel ancien international français et ancien consultant rugby à la télévision fut surnommé Monsieur Drop ou Bala ?
+nationalite:
+  - "France"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Figure classique du rugby français et du commentaire sportif, mais à fréquence limitée dans les quiz généralistes."
 revue_claude: 2026-12-12

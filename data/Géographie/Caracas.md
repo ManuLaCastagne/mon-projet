@@ -19,6 +19,9 @@ indice_5:
   - fleuve Guaire
 indice_6:
   - mer des Caraïbes
+pays:
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale régulièrement demandée, notamment via le Venezuela et Simón Bolívar, mais avec une portée culturelle plus limitée."
 ---

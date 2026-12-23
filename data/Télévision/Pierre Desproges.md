@@ -20,6 +20,11 @@ indice_6 :
   - chroniqueur télé
 questions:
  - En 1975 pour "Le Petit Rapporteur", quel humoriste interviewe Françoise Sagan en lui demandant   "Comment ça va, la petite santé ?"
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Humoriste majeur de la télévision et de la langue française, régulièrement interrogé sur ses émissions, citations et collaborations."
 revue_claude: 2026-12-21

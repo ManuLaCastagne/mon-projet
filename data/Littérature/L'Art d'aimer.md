@@ -21,6 +21,11 @@ indice_6:
   - conseils amoureux
 questions:
   - Sur les rives de la mer Noire. Ouvrage d'apparence didactique, je mêle expérience personnelle et références littéraires et mythologiques. Oeuvre d'Ovide...
+auteur:
+  - "[[Ovide]]"
+pays:
+  - "Empire romain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Œuvre classique d’Ovide, régulièrement associée à la poésie latine, à la mythologie et aux mœurs amoureuses de Rome."
 revue_claude: 2026-11-30

@@ -22,6 +22,12 @@ indice_6 :
   - Le cadre est souvent l'Australie
 questions:
  - En 1977, à quelle écrivaine australienne doit-on le best-seller "Les oiseaux se cachent pour mourir" ?
+nationalite:
+  - "Australie"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Autrice des Oiseaux se cachent pour mourir, connue aussi pour son parcours scientifique, mais moins centrale que les grands écrivains anglophones."
 revue_claude: 2026-11-30

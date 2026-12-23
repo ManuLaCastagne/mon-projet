@@ -1,4 +1,7 @@
 ---
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Figure majeure de la littérature jeunesse britannique, surtout utile par ses contes animaliers et ses illustrations mondialement diffusées."
 ---

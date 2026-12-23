@@ -22,6 +22,11 @@ indice_6 :
   - The Lonely Shepherd
 questions:
  - En 2003, pour quel film avec Uma Thurman Quentin Tarantino a-t-il emprunté à Bernard Hermann...
+realisateur:
+  - "[[Quentin Tarantino]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Film très célèbre de Tarantino, exploitable à travers le cinéma, sa bande originale, ses personnages, ses références et sa réalisation."
 revue_claude: 2026-12-19

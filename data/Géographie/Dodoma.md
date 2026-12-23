@@ -22,6 +22,9 @@ indice_5 :
   - centre administratif et politique
 indice_6 : 
   - grand projet de modernisation infrastructurelle
+pays:
+  - "Tanzanie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale nationale pouvant tomber dans des questions de géographie africaine, mais nettement moins connue et récurrente que Dar es Salaam."
 revue_claude: 2026-11-25

@@ -23,6 +23,12 @@ indice_6 :
   - Peintures de nuages
 questions:
  - Les paysages de son Suffolk natal doit-on ce tableau montrant le moulin à eau de son père dans la région de Dedham au début du XIXe ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Peintre britannique important pour le paysage et l’influence exercée sur l’impressionnisme, mais moins récurrent que Turner ou les grands peintres français."
 revue_claude: 2026-12-11

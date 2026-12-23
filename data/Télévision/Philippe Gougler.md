@@ -20,6 +20,12 @@ indice_6 :
   - voix off reconnaissable
 questions:
  - 2020, quel journaliste présente une spéciale de l'émission "Des trains pas comme les autres", depuis la Cité du Train de Mulhouse ?
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Animateur apprécié des émissions de voyage, mais principalement connu pour un nombre restreint de programmes."
 revue_claude: 2026-12-22

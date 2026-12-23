@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Quel golfeur américain surnommé "l'ours doré" a gagné trois fois l'open britannique ainsi que quinze autres titres dans le GC américain ?
  - Quel golfeur américain, détenant le record de victoires...
+nationalite:
+  - "États-Unis"
+metier:
+  - "golfeur"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Détenteur emblématique du record de victoires en Majeurs, Nicklaus est une connaissance très rentable des quiz de golf."
 revue_claude: 2026-12-06

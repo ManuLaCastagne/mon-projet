@@ -22,6 +22,9 @@ indice_6 :
   - American Dream
 questions:
  - Dans quel roman de Fitzgerald le narrateur est-il le cousin de David Buchanan ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand classique anglophone associé aux années folles, au rêve américain, à Fitzgerald et à de nombreux symboles littéraires."
 revue_claude: 2026-12-04

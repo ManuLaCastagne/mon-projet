@@ -22,6 +22,9 @@ indice_6 :
   - années 50
 questions:
  - J'évoque à différents âges de la ville l'amitié ambivalente de Rafaella et Elena, toutes 2 issues d'un quartier pauvre de Naples. Saga d'Elena Ferrante ayant fait l'objet d'une adaptation télévisée, je suis
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Premier tome d’une saga internationale et adaptée à la télévision, offrant plusieurs repères sur Elena Ferrante et Naples."
 revue_claude: 2026-12-20

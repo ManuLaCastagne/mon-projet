@@ -22,6 +22,9 @@ indice_6 :
   - frontières canadiennes
 questions:
  - Je suis dominé à l'ouest par les imposants sommets des montagnes Rocheuses. Situé entre le Canada et le Wyoming, je tire mon nom d'un mot espagnol signifiant montagneux…
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "État américain connu pour ses grands espaces et le parc de Glacier, mais secondaire dans l’ensemble des quiz."
 revue_claude: 2026-12-18

@@ -20,6 +20,12 @@ indice_6 :
   - 1743-1803
 questions:
  - Esclave affranchi, je rejoins en 1791 la Révolte des Noirs de Saint-Domingue avant de devenir gouverneur général à vie de...
+nationalite:
+  - "France"
+  - "Saint-Domingue"
+metier:
+  - "gouverneur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure centrale de la révolution haïtienne et de l’abolition de l’esclavage, à la croisée des histoires française, caribéenne et impériale."
 ---

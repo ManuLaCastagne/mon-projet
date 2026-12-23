@@ -20,6 +20,11 @@ indice_6 :
   - Barjots
 questions:
  - Demi-centre réunionnais, élu meilleur joueur du monde en 1995, ce n'est pas rien, je suis considéré comme l'un des meilleurs handballeurs français de l'histoire.
+nationalite:
+  - "France"
+metier:
+  - "handballeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Symbole du handball français et ancien meilleur joueur mondial, Richardson est régulièrement mobilisable dans les questions sportives françaises."
 revue_claude: 2026-12-02

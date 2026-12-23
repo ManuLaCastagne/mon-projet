@@ -22,6 +22,12 @@ indice_6:
   - La Ligne verte
 questions:
   - En 2000, quel acteur américain incarne un gardien de prison confronté à un prisonnier au nom magique dans le film "La Ligne verte" ?
+nationalite:
+  - "Grèce"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Acteur incontournable de Hollywood, associé à Toy Story, Forrest Gump, Philadelphia, aux Oscars et à de nombreux classiques."
 revue_claude: 2026-12-14

@@ -22,6 +22,13 @@ indice_6:
   - Inspiration néoclassique
 questions:
   - Quel peintre disparu en 2001 en Suisse, de son vrai nom Balthazar Klosowski de Rolla ?
+nationalite:
+  - "France"
+  - "Pologne"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: Peintre au style singulier et à la trajectoire institutionnelle notable, mais assez peu fréquent hors des quiz d’histoire de l’art.
 ---

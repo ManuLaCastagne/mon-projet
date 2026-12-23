@@ -20,6 +20,12 @@ indice_5:
   - New York New York
 indice_6:
   - Le Loup de Wall Street
+nationalite:
+  - "Italie"
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Cinéaste majeur et très souvent interrogé à travers ses films, ses acteurs, ses récompenses et la conservation du cinéma."
 revue_claude: 2026-12-14

@@ -20,6 +20,11 @@ indice_6 :
   - Caroline Garcia
 questions:
  - En 2019, quelle joueuse, affectueusement appelée Kiki, remporte avec Caroline...
+nationalite:
+  - "France"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Joueuse française performante en double et en Fed Cup, mais moins incontournable que les principales stars du tennis."
 ---

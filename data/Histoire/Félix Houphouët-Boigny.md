@@ -20,6 +20,13 @@ indice_6 :
   - plantation de cacao
 questions:
  - Quel homme politique africain, plusieurs fois ministre en France, proclama en 1960 l'indépendance de la Côte d'Ivoire ?
+nationalite:
+  - "Côte d'Ivoire"
+  - "France"
+metier:
+  - "politique"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Fondateur de la Côte d’Ivoire indépendante et figure de l’Afrique francophone, utile mais moins central dans les quiz mondiaux."
 revue_claude: 2026-12-11

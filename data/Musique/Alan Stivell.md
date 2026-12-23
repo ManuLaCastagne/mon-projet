@@ -22,6 +22,12 @@ indice_6 :
   - sonorités traditionnelles et modernes
 questions:
  - Dans les années 70, quel musicien et chanteur a fait revivre la culture bretonne en jouant d'une harpe...
+nationalite:
+  - "France"
+metier:
+  - "musicien"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Alan Stivell est un représentant notable du renouveau breton et celtique, mais demeure une référence de quiz plutôt spécialisée."
 revue_claude: 2026-12-19

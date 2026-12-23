@@ -18,6 +18,12 @@ indice_5 :
   - mariage royal
 indice_6 : 
   - Alfred Hitchcock
+nationalite:
+  - "Monaco"
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma et de Monaco, Grace Kelly revient souvent via son Oscar, Hitchcock, son mariage princier et la principauté."
 ---

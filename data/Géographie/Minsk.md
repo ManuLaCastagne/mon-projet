@@ -22,6 +22,9 @@ indice_5 :
   - centre culturel
 indice_6 : 
   - place de l'Indépendance
+pays:
+  - "Biélorussie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale européenne régulièrement interrogée, notamment pour la Biélorussie, la Seconde Guerre mondiale et sa reconstruction."
 revue_claude: 2026-12-17

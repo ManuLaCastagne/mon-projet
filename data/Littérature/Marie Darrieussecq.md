@@ -20,6 +20,12 @@ indice_5:
   - enseigne Ghost Writing
 indice_6:
   - Prix Médicis 2013
+nationalite:
+  - "France"
+metier:
+  - "psychanalyste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Autrice contemporaine connue pour Truismes et plusieurs prix littéraires, mais encore peu incontournable dans la culture générale large."
 revue_claude: 2026-12-21

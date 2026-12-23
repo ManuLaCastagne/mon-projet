@@ -21,6 +21,12 @@ indice_6 :
   - remplaçant de Laurent Delahousse au 20h de France 2
 questions:
  - Je rejoins France 2 où je présente "Complément d'enquête". Remplaçant de Laurent Delahousse pour le "Journal" du dimanche, je suis…
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Journaliste et animateur contemporain reconnaissable dans les médias français, mais encore peu incontournable dans les quiz."
 revue_claude: 2026-12-22

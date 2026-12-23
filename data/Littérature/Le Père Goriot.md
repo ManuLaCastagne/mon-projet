@@ -22,6 +22,11 @@ indice_6 :
   - Liens familiaux et ambition
 questions:
  - Dans quel roman de Balzac Rastignac rencontre-t-il le père de Delphine de Nussinguen à la pension Vauquère ?
+auteur:
+  - "[[Honoré de Balzac]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand classique de Balzac, riche en personnages, thèmes sociaux et repères sur La Comédie humaine, donc très rentable en quiz."
 revue_claude: 2026-12-04

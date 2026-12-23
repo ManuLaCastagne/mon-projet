@@ -22,6 +22,12 @@ indice_6:
   - Cendres et diamant
 questions:
   - En 1980, dans le film "Le Chef d'orchestre", quel cinéaste polonais met en scène un musicien qui retourne dans la patrie d'où il s'est...
+nationalite:
+  - "Pologne"
+metier:
+  - "réalisateur"
+  - "politique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand cinéaste polonais lié à l’histoire politique et artistique de son pays, mais relativement peu présent dans les quiz grand public."
 revue_claude: 2026-12-08

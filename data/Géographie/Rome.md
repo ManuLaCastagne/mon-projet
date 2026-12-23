@@ -22,6 +22,9 @@ indice_5:
   - forums romains
 indice_6:
   - SPQR
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Rome est un sujet exceptionnellement rentable, au carrefour de l’Antiquité, de l’Empire romain, de l’art, de la religion, de la politique et de la géographie."
 revue_claude: 2026-12-17

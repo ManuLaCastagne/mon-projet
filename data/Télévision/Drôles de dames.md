@@ -20,6 +20,9 @@ indice_6 :
   - Los Angeles
 questions:
  - Dans quelle série télévisée créée en 1976 Charlie, patron invisible, donnait ses instructions par téléphone aux 3 héroïnes ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Série culte associée à la télévision américaine des années 1970, à ses héroïnes, à ses adaptations et à la culture populaire."
 revue_claude: 2026-12-21

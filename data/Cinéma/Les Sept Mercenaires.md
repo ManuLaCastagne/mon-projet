@@ -22,6 +22,9 @@ indice_6 :
   - John Sturges
 questions:
  - De "The Magnificent Seven", le western de John Sturges auquel cette chanson fait directement référence?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Western classique très rentable grâce à Kurosawa, son casting, ses suites et le thème cinématographique du remake."
 revue_claude: 2026-12-15

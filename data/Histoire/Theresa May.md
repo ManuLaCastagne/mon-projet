@@ -20,6 +20,11 @@ indice_6 :
   - Margaret Thatcher
 questions:
  - En juillet 2016, on est dans l'histoire très contemporaine, quelle femme politique succède à David Cameron au poste...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Première ministre liée au Brexit et à la politique britannique contemporaine, mais moins incontournable que Thatcher ou Churchill."
 ---

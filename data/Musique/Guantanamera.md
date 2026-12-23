@@ -22,6 +22,9 @@ indice_6 :
   - paroles poétiques
 questions:
  - Reprise dans les années 60 par Joe Dassin et Nana Mouskouri, mon titre peut être traduit par fille de Guantanamo...
+pays:
+  - "Cuba"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chanson cubaine mondialement reprise, Guantanamera relie musique, littérature, histoire cubaine et culture populaire."
 ---

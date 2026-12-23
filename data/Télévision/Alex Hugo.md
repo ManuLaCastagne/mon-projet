@@ -20,6 +20,9 @@ indice_6 :
   - village de Lusagne
 questions:
  - Série avec Lionnel Astier et Samuel le Bihan.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Série policière française durable et populaire, offrant quelques repères sur la fiction télévisée contemporaine."
 revue_claude: 2026-12-22

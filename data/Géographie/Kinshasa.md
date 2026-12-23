@@ -22,6 +22,9 @@ indice_5 :
   - stade des Martyrs
 indice_6 : 
   - quartier de la Gombe
+pays:
+  - "République démocratique du Congo"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande capitale africaine francophone, Kinshasa est liée à la RDC, au fleuve Congo, à la musique et au célèbre combat Ali-Foreman."
 revue_claude: 2026-11-25

@@ -20,6 +20,9 @@ indice_6 :
   - Assise
 questions:
  - Quel religieux italien fondateur de l'ordre des frères Mineur est connu pour avoir manifesté un grand attachement aux animaux ?
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure chrétienne mondialement connue, exploitable à travers l’histoire religieuse, les ordres monastiques, l’art, la paix et l’écologie."
 ---

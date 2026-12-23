@@ -18,6 +18,9 @@ indice_6 :
   - héros de la Grèce antique
 questions:
  - Quel athlète, originaire de Crotone, était un fameux lutteur, vainqueur à 6 reprises...
+metier:
+  - "lutteur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Milon de Crotone est un classique des anecdotes sportives antiques, mais sa présence reste ponctuelle et centrée sur ses exploits de force."
 ---

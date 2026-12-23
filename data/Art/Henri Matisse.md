@@ -23,6 +23,12 @@ indice_6:
   - Nice
 questions:
   - Quel peintre français auteur de "La Danse" a réalisé "Portes-fenêtres à Collioure" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Matisse est une figure fondamentale de l’art moderne, avec le fauvisme, la peinture, les papiers découpés, Jazz et de nombreuses œuvres célèbres."
 ---

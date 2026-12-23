@@ -22,6 +22,11 @@ indice_6 :
   - Créateur d'Amblin Entertainment
 questions:
  - Comme "Pentagon Papers" ou des films de science-fiction comme "Minority, ayant collaboré 4 fois avec Harrison Ford pour la saga des Indiana Jones,  et auteur de "E.T., l'extra-terrestre"…
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Réalisateur incontournable dont les films couvrent de nombreux genres et constituent des références majeures du cinéma mondial."
 revue_claude: 2026-12-14

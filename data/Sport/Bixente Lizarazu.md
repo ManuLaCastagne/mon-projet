@@ -20,6 +20,12 @@ indice_6 :
   - TF1
 questions:
  - Défenseur, vainqueur de la Ligue des champions. Gaucher d'origine basque, devenu consultant pour la télévision et animateur radio.
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Champion du monde 1998 et ancien joueur du Bayern, connu aussi comme consultant, mais moins central que les très grandes vedettes du football."
 revue_claude: 2026-12-12

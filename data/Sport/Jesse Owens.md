@@ -18,6 +18,12 @@ indice_5:
   - Long saut
 indice_6:
   - 100 mètres
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+  - "sprinteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jesse Owens est une figure universelle, au croisement de l’athlétisme, des Jeux de 1936, de l’histoire du nazisme et de la lutte contre le racisme."
 revue_claude: 2026-12-12

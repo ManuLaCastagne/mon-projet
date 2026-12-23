@@ -24,6 +24,9 @@ indice_6 :
   - Picos de Europa
 questions:
  - De quelle communauté autonome du nord de l'Géographie/Espagne, et dont le nom est associé au titre de prince Oviedo était-elle la capitale ?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Région espagnole dotée d’une histoire et d’un patrimoine identifiables, mais moins incontournable que les grandes communautés espagnoles."
 revue_claude: 2026-11-25

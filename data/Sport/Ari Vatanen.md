@@ -20,6 +20,12 @@ indice_6 :
   - Pikes Peak Hill Climb
 questions:
  - Quel pilote finlandais a pris 2 fois le départ du Dakar un 25 décembre...
+nationalite:
+  - "Finlande"
+metier:
+  - "politique"
+  - "pilote de rallye"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pilote associé au rallye, au Paris-Dakar et à la politique européenne, avec une présence occasionnelle dans les quiz sportifs."
 ---

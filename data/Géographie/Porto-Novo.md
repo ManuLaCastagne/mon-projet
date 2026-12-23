@@ -22,6 +22,9 @@ indice_5 :
   - population diverse
 indice_6 : 
   - architecture coloniale
+pays:
+  - "Bénin"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale officielle du Bénin, utile pour l’histoire de l’Afrique de l’Ouest et la colonisation, malgré la prédominance de Cotonou."
 revue_claude: 2026-12-08

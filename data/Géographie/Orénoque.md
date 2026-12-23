@@ -24,6 +24,10 @@ indice_6 :
   - Llanos
 questions:
  - Quel fleuve du Venezuela se jette dans l'Atlantique par un immense delta ?
+pays:
+  - "Colombie"
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand fleuve sud-américain associé au Venezuela, à l’exploration et à l’Amazonie, avec plusieurs angles mais une fréquence modérée."
 revue_claude: 2026-11-25

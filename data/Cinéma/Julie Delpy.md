@@ -22,6 +22,13 @@ indice_6 :
   - Trois couleurs Blanc
 questions:
  - En 2012, dans le film "Two days in New York" quelle actrice et réalisatrice française poursuit une histoire nommée "Two days in Paris" ?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Actrice, scénariste et réalisatrice, Julie Delpy est liée à la trilogie Before et au cinéma franco-américain, offrant plusieurs angles utiles."
 revue_claude: 2026-11-24

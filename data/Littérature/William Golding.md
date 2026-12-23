@@ -22,6 +22,11 @@ indice_6 :
   - la perte de l'innocence
 questions:
  - A quel écrivain britannique prix Nobel de Littérature en 1983 doit-on "Sa Majesté des mouches" ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Sa Majesté des mouches et le prix Nobel en font une référence régulièrement mobilisée, avec une transversalité surtout littéraire."
 revue_claude: 2026-12-20

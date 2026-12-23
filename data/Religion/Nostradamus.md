@@ -20,6 +20,12 @@ indice_6 :
   - Médium
 questions:
  - De quel astrologue et médecin du XVIe siècle les prophéties des "Centuries astrologiques" ont-elles été...
+nationalite:
+  - "France"
+metier:
+  - "astrologue"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 79
 culture_g_justification: "Prophète et astrologue très célèbre dans la culture populaire, Nostradamus revient souvent via les Centuries, les prédictions et la Renaissance française."
 revue_claude: 2026-12-03

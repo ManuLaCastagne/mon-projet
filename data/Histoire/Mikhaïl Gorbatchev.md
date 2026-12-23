@@ -20,6 +20,12 @@ indice_6 :
   - fin de la Guerre Froide
 questions:
  - En 1991, quel dirigeant soviétique a reçu les membres du groupe Scorpions au Kremlin ?
+nationalite:
+  - "Russie"
+  - "Union soviétique"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Dernier dirigeant soviétique, central pour la perestroïka, la glasnost et la fin de la guerre froide, avec de nombreux angles de questions."
 ---

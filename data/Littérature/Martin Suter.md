@@ -20,6 +20,13 @@ indice_5:
   - Le diable de Milan
 indice_6:
   - Business class
+nationalite:
+  - "Espagne"
+  - "Suisse"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Romancier suisse germanophone reconnu, mais rarement mobilisé dans les quiz francophones généralistes."
 revue_claude: 2026-12-21

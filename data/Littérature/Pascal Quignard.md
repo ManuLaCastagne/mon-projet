@@ -22,6 +22,12 @@ indice_6 :
   - Passion pour le violiste Marin Marais
 questions:
  - Quel écrivain auteur de "Tous les matins du monde" a dit   "Le silence est pour les oreilles ce que la nuit est pour les yeux" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain français reconnu et lauréat du Goncourt, mais sa présence dans les questionnaires reste relativement occasionnelle."
 revue_claude: 2026-12-10

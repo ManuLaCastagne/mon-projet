@@ -22,6 +22,11 @@ indice_6 :
   - Adaptations cinématographiques
 questions:
  - A quel écrivain français, auteur de "Banlieue sud-est" doit-on le roman "Paris au mois d'août"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain populaire associé à La Soupe aux choux et à quelques adaptations, mais de portée culturelle générale modérée."
 revue_claude: 2026-12-21

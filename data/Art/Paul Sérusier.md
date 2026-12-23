@@ -23,6 +23,12 @@ indice_6 :
   - Les Nabis
 questions:
  - En 1888, à quel peintre français ayant constitué avec Maurice Denis le groupe des Nabi doit-on la toile "Le Talisman" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Sérusier est un repère utile pour le mouvement nabi, Gauguin, Le Talisman et l'évolution de la peinture française moderne."
 revue_claude: 2026-12-23

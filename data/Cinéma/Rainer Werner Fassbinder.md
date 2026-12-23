@@ -22,6 +22,12 @@ indice_6 :
   - Querelle
 questions:
  - En 1979, quel cinéaste allemand réalise "Le Mariage de Maria Braun" avec Hanna Schygulla ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure du Nouveau cinéma allemand, utile pour ses films, sa prolificité et les courants du cinéma européen, malgré une notoriété grand public modérée."
 revue_claude: 2026-12-08

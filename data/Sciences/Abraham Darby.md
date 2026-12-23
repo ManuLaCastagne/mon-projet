@@ -18,6 +18,11 @@ indice_5 :
   - Angleterre
 indice_6 : 
   - Shropshire
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "métallurgiste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Pionnier important de la métallurgie industrielle, mais principalement utile pour une question spécialisée sur le coke et la fonte."
 ---

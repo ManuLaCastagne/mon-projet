@@ -22,6 +22,9 @@ indice_6 :
   - colorature
 questions:
  - En 2014, dans l'album "Saint-Petersburg", quelle mezzo-soprano italienne interprète des oeuvres jadis commandées par des impératrices?
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Mezzo-soprano majeure du répertoire baroque et bel canto, mais surtout connue des amateurs d’opéra et peu fréquente dans les quiz généralistes."
 revue_claude: 2026-12-19

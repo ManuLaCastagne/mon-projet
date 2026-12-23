@@ -22,6 +22,12 @@ indice_6 :
   - auteur du XIXe siècle
 questions:
  - Travaillant à mon "Histoire des Girondins" alors que je suis député, j'ai proclamé la République à l'Hôtel de Ville de Paris en 1848 en tant que membre du gouvernement provisoire.  Auteur du recueil des "Méditations poétiques" dans lequel figure le poème "Le Lac".
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lamartine est un repère solide du romantisme français et de la vie politique de 1848, avec plusieurs œuvres et angles classiques."
 revue_claude: 2026-11-26

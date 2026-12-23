@@ -20,6 +20,12 @@ indice_6:
   - deux Oscars
 questions:
   - En 1972, à quelle actrice Richard Burton a-t-il offert un diamant pour ses 40 ans ?
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Icône hollywoodienne universelle, associée à Cléopâtre, Richard Burton, plusieurs Oscars et une carrière couvrant toute l’histoire du cinéma classique."
 ---

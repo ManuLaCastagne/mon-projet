@@ -20,6 +20,12 @@ indice_6 :
   - animateur télé
 questions:
  - Animateur à la radio de l'émission "Culture médias". Un des grands spécialistes des médias en France. Il anime toujours une émission sur les médias.
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Chroniqueur et journaliste médiatique identifiable par Canal+, Radio Nova et France Info, mais peu incontournable."
 revue_claude: 2026-11-30

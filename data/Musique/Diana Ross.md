@@ -22,6 +22,12 @@ indice_6 :
   - Upside Down
 questions:
  - Chanteuse avec The Supremes de "Baby love" et "Stop in the name of love".
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande chanteuse américaine liée aux Supremes, au disco et au cinéma, offrant plusieurs angles classiques de questions musicales."
 revue_claude: 2026-12-19

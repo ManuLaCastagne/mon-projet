@@ -21,6 +21,12 @@ indice_5:
   - miroirs et bijoux
 indice_6:
   - influence surréaliste
+nationalite:
+  - "France"
+metier:
+  - "artiste"
+  - "sculptrice"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Claude Lalanne reste une artiste de niche, principalement interrogée à travers quelques sculptures et sa collaboration avec les Lalanne."
 revue_claude: 2026-12-01

@@ -20,6 +20,11 @@ indice_6 :
   - Italie
 questions:
  - Quel cycliste italien,  quintuple vainqueur du Giro, a remporté la 1re édition du championnat du monde sur route disputé en 1927?
+nationalite:
+  - "Italie"
+metier:
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Champion historique du cyclisme italien, intéressant pour le Giro et les records mais peu fréquent hors des quiz spécialisés."
 ---

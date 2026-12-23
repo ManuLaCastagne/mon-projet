@@ -23,6 +23,12 @@ indice_6 :
   - Photomontage
 questions:
  - A quel peintre français de père cubain, proche du mouvement dada, doit-on le tableau "Danse de Saint-Guy" ?
+nationalite:
+  - "France"
+metier:
+  - "artiste peintre"
+  - "poète"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Picabia est une figure importante de Dada et des avant-gardes, mais ses références restent moins accessibles que celles de Duchamp ou Picasso."
 revue_claude: 2026-12-10

@@ -2,6 +2,9 @@
 tags:
   - Religion
   - Inde
+pays:
+  - "Inde"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Fleuve mondialement célèbre, central pour la géographie de l’Inde, l’hindouisme, l’histoire, les villes et les enjeux environnementaux."
 ---

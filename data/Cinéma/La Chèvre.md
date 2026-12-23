@@ -21,6 +21,11 @@ indice_5 :
 indice_6 : 
   - film français
 questions:
+pays:
+  - "France"
+  - "Malte"
+  - "Mexique"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Comédie française très célèbre, rentable grâce au duo Richard-Depardieu, à Francis Veber et à son intrigue de malchance."
 questions_tv_archivees:

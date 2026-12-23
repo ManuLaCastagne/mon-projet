@@ -22,6 +22,11 @@ indice_6 :
   - The House That Jack Built
 questions:
  - A quel réalisateur danois doit-on "Dogville", "Dancer in the Dark" ou "Melancholia" ?
+nationalite:
+  - "royaume de Danemark"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur majeur du cinéma contemporain, utile pour Dogme 95, Cannes, ses films controversés et son style très identifiable."
 revue_claude: 2026-12-15

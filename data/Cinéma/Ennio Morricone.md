@@ -21,6 +21,11 @@ indice_5 :
   - Cinema Paradiso
 indice_6 : 
   - Collaboration avec Sergio Leone
+nationalite:
+  - "Italie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur incontournable de la musique de film, lié à Sergio Leone, au western spaghetti, à de nombreux classiques et aux Oscars."
 revue_claude: 2026-12-14

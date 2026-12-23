@@ -19,6 +19,12 @@ indice_5 :
   - participante à Pékin Express
 indice_6 : 
   - en couple avec un sportif
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+  - "participante"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Ancienne Miss France identifiable par son titre et quelques passages médiatiques, mais peu rentable au-delà de ces repères."
 revue_claude: 2026-12-22

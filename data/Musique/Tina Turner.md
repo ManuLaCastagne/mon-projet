@@ -22,6 +22,13 @@ indice_6 :
   - Private Dancer
 questions:
  - En 1966, quelle chanteuse et danseuse interprète "River Deep Moutain High" avec son mari Ike est surnommée la "grand-mère de la soul music" ?
+nationalite:
+  - "Suisse"
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Icône mondiale du rock et de la pop, fréquemment interrogée pour sa carrière avec Ike Turner, ses tubes et son parcours personnel."
 revue_claude: 2026-12-19

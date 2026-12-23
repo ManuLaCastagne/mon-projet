@@ -18,6 +18,12 @@ indice_5:
   - représentant du courant doctrinaire
 indice_6:
   - acteur majeur des lois de 1833 sur l'instruction primaire
+nationalite:
+  - "France"
+metier:
+  - "historien"
+  - "politique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur important de la Monarchie de Juillet, de l’enseignement et de l’historiographie, mais moins présent dans les quiz généralistes."
 revue_claude: 2026-12-11

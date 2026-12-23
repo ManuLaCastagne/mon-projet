@@ -22,6 +22,12 @@ indice_6 :
   - César de la meilleure actrice
 questions:
  - En 2001, quelle comédienne reçoit le césar du meilleur jeune espoir féminin pour son rôle de Christine Papin dans "Les Blessures assassines" de Jean-Pierre Denis?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française récompensée et associée à quelques rôles marquants, mais de portée plus secondaire dans les quiz généralistes."
 ---

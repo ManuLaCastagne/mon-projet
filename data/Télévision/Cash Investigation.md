@@ -19,6 +19,9 @@ indice_5 :
   - sujets controversés
 indice_6 : 
   - transparence économique
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Émission d’investigation très identifiable, utile pour les médias et les affaires contemporaines, mais moins incontournable qu’un grand programme historique."
 revue_claude: 2026-12-05

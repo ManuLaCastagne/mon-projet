@@ -24,6 +24,9 @@ indice_6 :
   - villas célèbres
 questions:
  - Quel est ce lac très touristique, 3e plus grand lac d'Italie, qui a été, dès la Renaissance, un lieu de villégiature des grandes familles milanaises ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Le lac de Côme est connu pour son paysage, ses célébrités et le cinéma, mais ses usages en quiz restent relativement circonscrits."
 revue_claude: 2026-12-18

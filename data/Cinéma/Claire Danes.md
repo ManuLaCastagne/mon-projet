@@ -22,6 +22,11 @@ indice_6 :
   - Actrice américaine
 questions:
  - Dans Roméo + Juliette de Baz Luhrmann, quelle actrice jouait Juliette avec DiCaprio ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice connue pour Homeland, Roméo + Juliette et Angela, 15 ans, mais moins centrale dans la culture cinématographique générale."
 revue_claude: 2026-11-24

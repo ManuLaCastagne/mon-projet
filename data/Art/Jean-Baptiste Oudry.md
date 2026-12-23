@@ -23,6 +23,12 @@ indice_6 :
   - influencé par la peinture flamande
 questions:
  - A quel peintre français du XVIIIe, principalement animalier, doit-on des tableaux comme "Le Canard blanc" ou "Le Cerf se mirant dans l'eau"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Oudry est un peintre animalier et décorateur royal important, mais son identification repose surtout sur quelques œuvres et fonctions."
 revue_claude: 2026-12-23

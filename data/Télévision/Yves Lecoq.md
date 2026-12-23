@@ -20,6 +20,11 @@ indice_6 :
   - satire politique
 questions:
  - Pendant une trentaine d'années, quel imitateur était l'une des voix des "Guignols", assurant celle de PPD ?
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Imitateur emblématique des Guignols de l'info, régulièrement utile pour des questions sur la satire et la télévision française."
 revue_claude: 2026-11-30

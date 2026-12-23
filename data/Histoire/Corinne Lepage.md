@@ -20,6 +20,12 @@ indice_6:
   - candidate à l'élection présidentielle de 2002
 questions:
   - Quelle avocate française, soucieuse des questions écologiques, a été ministre de l'Environnement de 1995 à 1997 ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "avocate"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Ancienne ministre et militante écologiste identifiable dans la politique française, mais peu centrale dans la culture générale internationale."
 ---

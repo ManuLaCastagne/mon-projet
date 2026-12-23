@@ -23,6 +23,12 @@ indice_6 :
   - fleurs et papillons
 questions:
  - A la fin du XIXe siècle, à quel peintre prénommé Odilon doit-on un ensemble de fusains et de lithos appelé "Les Noirs" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Redon est un représentant important du symbolisme, intéressant pour ses gravures, ses œuvres oniriques, les Nabis et le pastel."
 revue_claude: 2026-12-23

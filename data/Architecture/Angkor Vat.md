@@ -20,6 +20,9 @@ indice_5:
   - Hindouisme
 indice_6:
   - Patrimoine mondial de l'UNESCO
+pays:
+  - "Cambodge"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Angkor Vat est un monument mondialement emblématique, exploitable en histoire, religion, architecture, géographie et patrimoine."
 revue_claude: 2026-12-07

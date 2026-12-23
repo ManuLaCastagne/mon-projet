@@ -20,6 +20,11 @@ indice_6 :
   - LNB
 questions:
  - Quel basketteur français, ayant obtenu 8 titres de champion de France avec le CSP Limoges et un avec le PSG compte 160 sélections avec les Bleus ?
+nationalite:
+  - "France"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure importante du basket français et de Limoges, mais peu connue hors des amateurs de basket national."
 ---

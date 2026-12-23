@@ -22,6 +22,9 @@ indice_6 :
   - Jolan
 questions:
  - Quel héros de BD, créé par Van Hamme et Rosinski, est un guerrier amoureux d'Aaricia, la fille de Gandalf-le-fou, chef des Vikings du Nord ?
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Série majeure de la bande dessinée franco-belge, permettant des questions sur Van Hamme, Rosiński, la mythologie nordique, la science-fiction et les albums."
 revue_claude: 2026-12-20

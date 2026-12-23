@@ -20,6 +20,12 @@ indice_6 :
   - capitulation du Japon
 questions:
  - En 1989, à quel empereur du Japon Akihito succède-t-il?
+nationalite:
+  - "Japon"
+  - "empire du Japon"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur du Japon pendant la Seconde Guerre mondiale, il relie histoire japonaise, capitulation, constitution et relations internationales."
 ---

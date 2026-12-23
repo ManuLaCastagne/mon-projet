@@ -22,6 +22,11 @@ indice_6 :
   - politicien américain et critique sociale
 questions:
  - Quel cinéaste a critiqué les travers de la politique américaine dans des films comme "Fahrenheit 9/11", "Bowling for Columbine" et "Where to invade next?" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Documentariste très identifiable par Bowling for Columbine, Fahrenheit 9/11, les Oscars et ses engagements politiques."
 revue_claude: 2026-12-15

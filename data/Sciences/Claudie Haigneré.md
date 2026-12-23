@@ -20,6 +20,12 @@ indice_6 :
   - médecine aéronautique
 questions:
  - En 1996, quelle spationaute et médecin Française participe à la mission spatiale franco-russe Cassiopée, à bord de la station Mir ?
+nationalite:
+  - "France"
+metier:
+  - "médecin"
+  - "astronaute"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Claudie Haigneré est un repère de l’astronautique française et européenne, mais ses questions restent principalement spatiales."
 revue_claude: 2026-12-14

@@ -18,6 +18,12 @@ indice_5 :
   - Baptiste
 indice_6 : 
   - Ruy Blas
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "mime"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Grande figure du théâtre et du cinéma français, particulièrement utile pour Les Enfants du paradis et l’histoire de la mise en scène."
 revue_claude: 2026-12-16

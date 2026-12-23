@@ -18,6 +18,11 @@ indice_5:
   - ancienne membre du CSA
 indice_6:
   - auteur
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Journaliste et personnalité médiatique associée au CSA et à CNews, mais son intérêt quiz demeure assez contextuel."
 revue_claude: 2026-12-22

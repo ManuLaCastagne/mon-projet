@@ -20,6 +20,11 @@ indice_5:
   - 1980
 indice_6:
   - film biographique
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Chef-d’œuvre de Scorsese et de De Niro, régulièrement interrogé pour la boxe, Jake LaMotta, les Oscars et le cinéma américain."
 revue_claude: 2026-12-14

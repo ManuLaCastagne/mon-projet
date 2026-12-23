@@ -19,6 +19,12 @@ indice_5:
   - roman publié en 1932
 indice_6:
   - exploration de l'usage des technologies
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "critique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Huxley est une référence durable grâce au Meilleur des Mondes, à la dystopie et à plusieurs liens avec la culture scientifique et populaire."
 revue_claude: 2026-12-04

@@ -22,6 +22,9 @@ indice_6 :
   - amour et comédie
 questions:
  - En 2020, dans quel film  une institutrice, incarnée par Laure Calamy, enfile-t-elle une robe en lamé pour chanter avec ses élèves, à la fête de l'école?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Comédie française connue portée par Laure Calamy et son âne, mais encore trop récente et circonscrite pour une priorité élevée."
 revue_claude: 2026-12-03

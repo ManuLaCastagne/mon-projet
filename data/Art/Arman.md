@@ -24,6 +24,13 @@ indice_6 :
 questions:
  - Prenant la nationalité américaine en 1972, 12 ans après avoir été un des cofondateurs du groupe des Nouveaux Réalistes, mon pseudonyme est formé par mon prénom auquel j'ai ôté la lettre D. Auteur d'accumulations...
  - En 1982, quel artiste crée l'oeuvre "Long Term Parking", constituée d'automobiles empilées  sur 18 m de haut et prises dans du béton?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "sculpteur"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Artiste important des Nouveaux Réalistes, mais relativement spécialisé et moins fréquent que les grandes figures de l'art moderne."
 revue_claude: 2026-12-23

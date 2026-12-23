@@ -24,6 +24,9 @@ indice_6 :
   - Courses de pierres mouvantes
 questions:
  - Site naturel américain abritant Zabriskie Point, célèbre grâce à un film d'Antonioni. Un des endroits les plus chauds du monde avec un record à 57 degrés.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lieu emblématique associé aux records de chaleur, au point le plus bas d’Amérique du Nord et à plusieurs curiosités naturelles."
 revue_claude: 2026-12-17

@@ -22,6 +22,9 @@ indice_5 :
   - Estadio Centenario
 indice_6 : 
   - Pocitos
+pays:
+  - "Uruguay"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale sud-américaine classique, utile pour la géographie, l’histoire de l’Uruguay, le Río de la Plata et l’architecture."
 revue_claude: 2026-12-17

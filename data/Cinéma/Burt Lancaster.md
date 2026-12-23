@@ -18,6 +18,11 @@ indice_5 :
   - Oscar du meilleur acteur
 indice_6 : 
   - Birdman of Alcatraz
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande star du cinéma américain et européen, utile pour l’Oscar, Le Guépard, le film noir, le western et l’histoire des studios."
 revue_claude: 2026-12-14

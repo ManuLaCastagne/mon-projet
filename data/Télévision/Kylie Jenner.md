@@ -19,6 +19,9 @@ indice_5 :
   - Stormi
 indice_6 : 
   - Kylie Cosmetics
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnalité médiatique internationale associée aux Kardashian et à Kylie Cosmetics, mais d'importance culturelle générale limitée."
 revue_claude: 2026-12-05

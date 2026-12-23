@@ -19,6 +19,12 @@ indice_5 :
   - ancienne mannequin
 indice_6 : 
   - Une rose pour Manhattan
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Chroniqueuse de TPMP également romancière et réalisatrice, mais encore peu présente dans les références classiques de culture générale."
 revue_claude: 2026-12-22

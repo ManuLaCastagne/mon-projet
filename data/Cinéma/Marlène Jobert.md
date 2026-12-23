@@ -22,6 +22,11 @@ indice_6 :
   - film Le hasard et la violence
 questions:
  - Fin 2020, quelle actrice a revisité l'histoire de "La Belle et la Bête", dans un livre audio enregistré avec sa fille Eva Green?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française populaire, surtout utile par quelques films, sa carrière d’autrice et sa famille artistique."
 revue_claude: 2026-12-16

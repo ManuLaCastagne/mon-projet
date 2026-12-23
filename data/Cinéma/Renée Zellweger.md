@@ -22,6 +22,11 @@ indice_6 :
   - Texas
 questions:
  - En 2020, quelle comédienne américaine a reçu l'oscar de la meilleure actrice pour le film "Judy" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice populaire identifiable par Bridget Jones, Chicago et ses Oscars, offrant plusieurs repères de cinéma américain contemporain."
 revue_claude: 2026-12-21

@@ -22,6 +22,9 @@ indice_6 :
   - nus féminins
 questions:
  - Un film de Joël Séria où Jean-Pierre Marielle est représentant en parapluies.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie culte auprès des amateurs du cinéma français, surtout exploitable par Marielle, Joël Séria et sa dimension érotico-comique."
 ---

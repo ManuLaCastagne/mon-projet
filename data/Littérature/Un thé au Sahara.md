@@ -22,6 +22,9 @@ indice_6 :
   - exploration existentielle
 questions:
  - En 1949, quel roman de Paul Bowles retrace, à partir de la ville d'Oran, la descente vers le Sahara de 3 jeunes Américains?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Roman culte de Paul Bowles, permettant des questions sur la littérature américaine, le Sahara, le voyage, l'altérité et son adaptation cinématographique."
 revue_claude: 2026-12-04

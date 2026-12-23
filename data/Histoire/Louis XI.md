@@ -20,6 +20,11 @@ indice_6 :
   - introduction de la Poste royale
 questions:
  - Quel roi de France, ayant régné de 1461 à...
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XI est un souverain classique, utile pour la construction de l’État, la diplomatie, la poste et la fin du Moyen Âge."
 questions_tv_archivees:

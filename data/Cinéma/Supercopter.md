@@ -22,6 +22,9 @@ indice_6 :
   - Airwolf
 questions:
  - Quelle série américaine des années 80 met en scène le pilote Springfellow Hawke aux commandes d'un prototype d'hélicoptère suréquipé?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Série d’action emblématique des années 1980, reconnaissable en France mais aujourd’hui d’importance culturelle secondaire."
 revue_claude: 2026-11-24

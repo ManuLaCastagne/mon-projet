@@ -20,6 +20,9 @@ indice_6 :
   - conquête britannique
 questions:
  - En 1759, quelle bataille qui marqua la fin de la domination française au Canada vit périr les Français ?
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Site associé à une bataille décisive de la guerre de Sept Ans, utile pour l’histoire franco-britannique et du Québec, mais de portée limitée."
 ---

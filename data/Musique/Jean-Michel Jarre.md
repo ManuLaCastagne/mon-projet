@@ -22,6 +22,12 @@ indice_6 :
   - pionnier de l'électro
 questions:
  - En 1986, quel compositeur français de musique électronique donne un concert spectaculaire à Houston, rendant hommage aux astronautes de Challenger?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pionnier français de la musique électronique, régulièrement mobilisé par Oxygène, ses concerts spectaculaires et ses innovations."
 revue_claude: 2026-12-19

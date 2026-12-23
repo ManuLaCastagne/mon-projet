@@ -22,6 +22,12 @@ indice_6 :
   - Style narratif vibrant
 questions:
  - Cultivant une image de dandy, on me doit "Un Homme, un vrai" et "Moi, Charlotte Simons". Disparu en 2018, je suis…
+nationalite:
+  - "États-Unis"
+metier:
+  - "journaliste"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Journaliste et romancier important du Nouveau journalisme américain, reconnaissable par son costume blanc, ses concepts sociaux et son roman new-yorkais majeur."
 revue_claude: 2026-12-10

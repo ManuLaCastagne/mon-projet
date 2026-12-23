@@ -20,6 +20,13 @@ indice_5:
   - 1990s
 indice_6:
   - Claude M'Barali
+nationalite:
+  - "France"
+  - "Tchad"
+metier:
+  - "rappeur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pionnier majeur du rap français, régulièrement interrogé pour ses albums, ses samples, le jazz rap et l’histoire de la musique francophone."
 revue_claude: 2026-12-09

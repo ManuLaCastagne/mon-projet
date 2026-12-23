@@ -20,6 +20,10 @@ indice_5 :
   - ingénieur
 indice_6 : 
   - Chrome
+nationalite:
+  - "Inde"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Dirigeant reconnaissable de la technologie contemporaine, surtout interrogé pour Google, Alphabet, Chrome et son origine indienne."
 ---

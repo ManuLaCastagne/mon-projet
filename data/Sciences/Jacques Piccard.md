@@ -20,6 +20,12 @@ indice_6 :
   - Fils d'Auguste Piccard
 questions:
  - Le 22 janvier 1960, quel océanographe Suisse descend à près de 11 000 m de profondeur dans la fosse des Mariannes ?
+nationalite:
+  - "Suisse"
+metier:
+  - "océanographe"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jacques Piccard est un repère classique de l’exploration des abysses, mais ses angles de questionnement restent relativement concentrés."
 revue_claude: 2026-12-03

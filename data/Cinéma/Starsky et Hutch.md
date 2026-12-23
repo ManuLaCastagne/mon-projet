@@ -22,6 +22,9 @@ indice_6 :
   - David Soul et Paul Michael Glaser
 questions:
  - En 2004, dans quel film adapté d'une série télévisée forme-t-il avec Owen Wilson un duo de policiers ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Franchise reconnaissable grâce à la série, au film de 2004 et à la Gran Torino, mais d'importance et de fréquence intermédiaires."
 revue_claude: 2026-12-16

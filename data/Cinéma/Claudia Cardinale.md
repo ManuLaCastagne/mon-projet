@@ -22,6 +22,12 @@ indice_6 :
   - icône du cinéma européen
 questions:
  - Quelle actrice italienne à l'affiche du "Guépard"...
+nationalite:
+  - "France"
+  - "Italie"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande actrice internationale reliée à Fellini, Leone, le western spaghetti et plusieurs chefs-d’œuvre du cinéma européen."
 revue_claude: 2026-11-23

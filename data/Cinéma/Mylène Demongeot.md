@@ -23,6 +23,11 @@ indice_6 :
   - actrice française
 questions:
  - Dans la série de films, quelle actrice interprète le rôle de Laurette Pic, la femme de Jacky?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Actrice populaire du cinéma français et de Fantômas, mais désormais moins fréquemment interrogée que les grandes vedettes de sa génération."
 revue_claude: 2026-12-16

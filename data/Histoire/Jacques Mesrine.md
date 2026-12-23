@@ -20,6 +20,11 @@ indice_6 :
   - mort en 1979 à Paris
 questions:
  - Homme célèbre disparu en 1979, je suis né en 1936 le jour de la fête des saints Innocent, décoré de la croix de la valeur militaire.
+nationalite:
+  - "France"
+metier:
+  - "criminel"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Criminel français très médiatisé, retenu pour ses braquages, ses évasions et son surnom, mais à la portée culturelle relativement limitée."
 revue_claude: 2026-12-01

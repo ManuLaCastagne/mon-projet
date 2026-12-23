@@ -18,6 +18,9 @@ indice_5 :
   - Moine chrétien
 indice_6 : 
   - 30 septembre
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "La Vulgate fait de Saint-Jérôme une référence classique en histoire du christianisme, des langues et de la transmission biblique."
 revue_claude: 2026-12-03

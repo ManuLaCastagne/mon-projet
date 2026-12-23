@@ -24,6 +24,9 @@ indice_6 :
   - îles britanniques
 questions:
  - Quel petit archipel britannique est situé à 40 km au large du cap Land's End, entre l'entrée de la Manche et celle du canal de Bristol ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Archipel britannique très secondaire, principalement retenu pour son anecdote diplomatique et ses jardins."
 revue_claude: 2026-12-19

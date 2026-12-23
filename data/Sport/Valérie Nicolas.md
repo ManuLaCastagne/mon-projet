@@ -20,6 +20,9 @@ indice_6 :
   - joueur mondial IHF
 questions:
  - En 2007, lors du Mondial de handball féminin, quelle joueuse française a été élue meilleure gardienne du tournoi, un an avant de mettre un terme à sa carrière ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Championne française de handball reconnue dans son sport, mais peu connue au-delà de quelques références spécialisées."
 ---

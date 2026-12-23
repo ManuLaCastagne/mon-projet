@@ -20,6 +20,12 @@ indice_6 :
   - A.S.O.
 questions:
  - Qui fut nommé Président de la Fédération internationale de l'automobile en 2009 ?
+nationalite:
+  - "France"
+metier:
+  - "copilote de rallye"
+  - "directeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Son parcours de copilote, dirigeant de Ferrari et président de la FIA permet de nombreuses questions indépendantes sur le sport automobile."
 ---

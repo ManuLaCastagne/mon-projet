@@ -20,6 +20,11 @@ indice_6 :
   - assassiné en 1890
 questions:
  - Quel surnom, signifiant en anglais taureau assis, a-t-on donné au chef des Sioux du Dakota au XIXe siècle, de son nom Tatanka Iyotake ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chef"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Chef lakota emblématique, principalement interrogé à propos de Little Bighorn, de la résistance amérindienne et de la conquête de l’Ouest."
 revue_claude: 2026-12-11

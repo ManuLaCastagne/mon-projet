@@ -20,6 +20,11 @@ indice_6 :
   - frère César Borgia
 questions:
  - Fille du cardinal Lenzuoli, le pape Alexandre VI, j'ai été immortalisée par Victor Hugo dans un drame...
+nationalite:
+  - "Italie"
+metier:
+  - "consort"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Lucrèce Borgia est une figure célèbre de la Renaissance, exploitable en histoire politique, papauté, Italie et littérature, mais souvent entourée de mythes."
 revue_claude: 2026-12-06

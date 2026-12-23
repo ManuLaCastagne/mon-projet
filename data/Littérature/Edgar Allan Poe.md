@@ -20,6 +20,12 @@ indice_5:
   - Poète gothique
 indice_6:
   - Inventeur du roman policier
+nationalite:
+  - "États-Unis"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Écrivain universellement connu, à la fois fondateur du récit policier, maître du fantastique et figure de la culture américaine.
 revue_claude: 2026-12-19

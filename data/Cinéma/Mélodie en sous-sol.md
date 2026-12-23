@@ -22,6 +22,10 @@ indice_6 :
   - Lino Ventura initialement prévu
 questions:
  - En 1963, quel film avec Cinéma/Jean Gabin et Alain Delon se termine par une scène au cours de laquelle des billets de banque se retrouvent du fond d'une piscine ?
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Polar français mémorable grâce au duo Gabin-Delon et au casse de Cannes, mais moins incontournable que les grands classiques internationaux."
 revue_claude: 2026-12-16

@@ -21,6 +21,9 @@ indice_5 :
   - Queen Elizabeth II
 indice_6 : 
   - Pigeons
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Trafalgar Square est un repère londonien fréquent, associé à Nelson, à la National Gallery, aux cérémonies et à l’histoire britannique."
 revue_claude: 2026-12-03

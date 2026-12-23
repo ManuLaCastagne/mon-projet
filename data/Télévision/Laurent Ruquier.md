@@ -19,6 +19,11 @@ indice_5 :
   - Originaire du Havre
 indice_6 : 
   - Compagnon de Benoît Petitjean
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur, humoriste, auteur et figure radiophonique très présents dans les quiz consacrés aux médias français."
 revue_claude: 2026-12-21

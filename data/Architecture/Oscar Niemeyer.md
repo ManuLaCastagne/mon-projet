@@ -23,6 +23,11 @@ indice_6 :
   - Unité d'Habitation
 questions:
  - Quel architecte brésilien, disparu en 2012 à 104...
+nationalite:
+  - "Brésil"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Oscar Niemeyer est une figure majeure de l’architecture moderne, liée à Brasília, au béton, au Brésil et à plusieurs réalisations internationales."
 revue_claude: 2026-12-13

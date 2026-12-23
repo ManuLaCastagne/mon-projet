@@ -18,6 +18,9 @@ indice_5 :
   - Syllogisme
 indice_6 : 
   - Physique
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Philosophe central de la pensée occidentale, présent en philosophie, sciences naturelles, logique, politique, éthique et histoire antique."
 revue_claude: 2026-12-13

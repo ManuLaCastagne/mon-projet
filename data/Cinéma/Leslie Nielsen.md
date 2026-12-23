@@ -22,6 +22,12 @@ indice_6 :
   - cheveux blancs
 questions:
  - Jouant le rôle du lieutenant Frank Drebin dans la série "Y a-t-il un flic?" et disparu en 2010, je suis…
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur fortement associé à la parodie et à deux franchises populaires, mais d'importance culturelle et de fréquence intermédiaires."
 revue_claude: 2026-12-16

@@ -23,6 +23,12 @@ indice_6 :
   - pionnier moderne
 questions:
  - Quel architecte, secondé dans ses fonctions par ses frères Gustave et Claude, dirigea la reconstruction du Havre après 1945 ?
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+  - "maître d'œuvre "
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Perret est un architecte français important pour le béton armé et la reconstruction, mais moins connu du grand public."
 revue_claude: 2026-12-07

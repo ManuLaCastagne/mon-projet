@@ -18,6 +18,11 @@ indice_5 :
   - épouse de Pierre Sabbagh
 indice_6 : 
   - présentatrice de variété
+nationalite:
+  - "France"
+metier:
+  - "speakerine"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Pionnière de la télévision française présentant un intérêt historique, mais désormais peu fréquente dans les quiz généralistes."
 revue_claude: 2026-12-22

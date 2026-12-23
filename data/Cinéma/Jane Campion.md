@@ -22,6 +22,12 @@ indice_6 :
   - féminisme dans le cinéma
 questions:
  - En 1993, quelle cinéaste néo-zélandaise est devenue la 1re femme à décrocher la Palme d'or à Cannes avec "La Leçon de piano" ?
+nationalite:
+  - "Nouvelle-Zélande"
+metier:
+  - "réalisatrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisatrice majeure, particulièrement rentable grâce à La Leçon de piano, aux Palmes d’or et à son Oscar historique."
 revue_claude: 2026-11-23

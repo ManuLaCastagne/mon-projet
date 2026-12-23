@@ -20,6 +20,11 @@ indice_6 :
   - 1894-1921
 questions:
  - Dans les années 1920, quel boxeur français…
+nationalite:
+  - "France"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Boxeur français historique, utile pour des questions sur la boxe, la Première Guerre mondiale, Jack Dempsey et les débuts de la radio sportive."
 ---

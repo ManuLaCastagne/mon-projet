@@ -20,6 +20,12 @@ indice_6 :
   - Politique
 questions:
  - Entre 1993 et 2000, quel judoka français a remporté quatre titres de champion du monde et deux titres olympiques ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "judoka"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Judoka français très célèbre, associé à deux titres olympiques, quatre titres mondiaux et une carrière politique."
 ---

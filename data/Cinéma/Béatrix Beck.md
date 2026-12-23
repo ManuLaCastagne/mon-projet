@@ -20,6 +20,12 @@ indice_5 :
   - Écriture intime
 indice_6 : 
   - Adaptation cinématographique
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "poète"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Écrivaine lauréate du Goncourt et liée à Léon Morin, prêtre, mais sa place dans les quiz généralistes demeure limitée."
 revue_claude: 2026-11-24

@@ -22,6 +22,12 @@ indice_6 :
   - voix grave
 questions:
  - A quel chanteur français, spécialiste du slam, doit-on le titre "Les Voyages en train"?
+nationalite:
+  - "France"
+metier:
+  - "slammeur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante de la popularisation du slam en France, connue par plusieurs chansons et collaborations mais encore limitée au champ francophone contemporain."
 revue_claude: 2026-11-25

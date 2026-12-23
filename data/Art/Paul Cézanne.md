@@ -23,6 +23,12 @@ indice_6 :
   - précurseur du cubisme
 questions:
  - Qui a peint "La Sainte-Victoire", près d'Aix-en-Provence ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cézanne est une figure fondamentale de la peinture moderne, fréquemment lié à Aix-en-Provence, à l’impressionnisme, au cubisme et à la montagne Sainte-Victoire."
 revue_claude: 2026-12-01

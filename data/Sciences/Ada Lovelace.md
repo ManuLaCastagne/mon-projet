@@ -18,6 +18,12 @@ indice_5 :
   - XIXe siècle
 indice_6 : 
   - Comtesse de Lovelace
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "poète"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure classique de l’histoire de l’informatique, avec des liens rentables vers Babbage, les mathématiques et le premier programme."
 ---

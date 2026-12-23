@@ -20,6 +20,9 @@ indice_5:
   - Robert Benton
 indice_6:
   - 1979
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Classique oscarisé offrant des questions sur le cinéma américain, Robert Benton, Dustin Hoffman, Meryl Streep et les récompenses.
 ---

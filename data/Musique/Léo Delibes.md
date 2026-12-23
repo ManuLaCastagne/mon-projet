@@ -22,6 +22,11 @@ indice_6 :
   - Opéra
 questions:
  - A quel compositeur français doit-on la musique du ballet "Coppélia", créé en 1810...
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Compositeur français important grâce à Coppélia et Lakmé, mais moins transversal et moins fréquemment interrogé que les figures centrales du classique."
 revue_claude: 2026-12-19

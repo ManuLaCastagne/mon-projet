@@ -24,6 +24,9 @@ indice_6 :
   - mer de Chine méridionale
 questions:
  - Territoire asiatique célèbre pour mes nombreux casinos, j'ai été rétrocédé à la Chine en 1999.
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Territoire très identifiable par les casinos, l’héritage portugais, la rétrocession de 1999, la Chine et sa forte densité urbaine."
 revue_claude: 2026-12-17

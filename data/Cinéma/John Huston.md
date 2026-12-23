@@ -22,6 +22,12 @@ indice_6 :
   - L'Homme qui voulut être roi
 questions:
  - Ma fille Angelica dans "L'honneur des Prizzi" et "Gens de Dublin"...
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur, scénariste et acteur de films majeurs, John Huston possède une carrière très riche, quoique moins connue du grand public francophone."
 ---

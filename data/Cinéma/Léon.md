@@ -22,6 +22,12 @@ indice_6:
   - plante verte
 questions:
   - En 1994, dans quel film de Luc Besson un tueur à gages, incarné par Jean Reno...
+realisateur:
+  - "[[Luc Besson]]"
+pays:
+  - "France"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à Jean Reno, Natalie Portman, Gary Oldman et au cinéma des années 1990."
 ---

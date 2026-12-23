@@ -21,6 +21,12 @@ indice_6:
   - ambassadeur de France au Sénégal
 questions:
   - Quel prix Goncourt fut ancien président de Médecins sans frontières ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Rufin combine littérature, prix Goncourt, Académie française et engagement humanitaire, ce qui le rend utile sans en faire une référence incontournable."
 revue_claude: 2026-12-20

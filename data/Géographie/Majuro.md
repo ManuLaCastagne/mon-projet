@@ -21,6 +21,9 @@ indice_5 :
   - Risque de montée des eaux
 indice_6 : 
   - Ville la plus peuplée des Îles Marshall
+pays:
+  - "Îles Marshall"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale-atoll des Îles Marshall, surtout utile pour la géographie du Pacifique, les essais nucléaires et les effets du changement climatique."
 revue_claude: 2026-12-19

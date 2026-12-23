@@ -22,6 +22,12 @@ indice_6:
   - arrière-petit-fils de Prosper Mérimée
 questions:
   - Proche de l'impératrice Eugénie, que j'avais connue avec sa famille en Culture_G/Espagne en 1830, j'ai consacré de nombreuses années à ma tâche d'inspecteur général des monuments historiques. Auteur de "Colomba" et de "Carmen (roman)", je suis…
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "inspecteur général des monuments historiques"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain associé à Carmen et Colomba, mais aussi au patrimoine, à Notre-Dame et au Second Empire, ce qui le rend assez transversal."
 revue_claude: 2026-12-10

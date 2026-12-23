@@ -20,6 +20,12 @@ indice_6 :
   - Analyse mathématique
 questions:
  - Quel polytechnicien, dernier grand mathématicien universel, effectua des travaux considérés comme l'ébauche de la théorie de la relativité d'Einstein?
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "physicien"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Mathématicien français majeur reliant topologie, physique et théorie du chaos, mais peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-07

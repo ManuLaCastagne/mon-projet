@@ -22,6 +22,10 @@ indice_6 :
   - restaurateur
 questions:
  - En 1963, dans quel film de Gilles Grangier Fernandel et Bourvil incarnent-ils 2 cuisiniers?
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Duo Fernandel-Bourvil très identifiable dans une comédie populaire française, mais avec peu d'angles indépendants de questionnement."
 revue_claude: 2026-12-16

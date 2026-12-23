@@ -20,6 +20,12 @@ indice_6 :
   - adaptation cinématographique de Voyage en barbarie
 questions:
  - De 1999 à 2009, quel journaliste et documentariste a animé l'émission de débats politiques et sociaux intitulée "Ripostes" sur France 5?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Journaliste et réalisateur lié à l’histoire de la télévision politique française, avec une présence toutefois assez spécialisée dans les quiz."
 revue_claude: 2026-12-10

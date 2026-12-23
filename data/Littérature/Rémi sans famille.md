@@ -22,6 +22,9 @@ indice_6 :
   - En famille
 questions:
  - En 1878, littérature, dans quel ouvrage de Hector Malot un jeune orphelin courageux est-il le héros ?
+pays:
+  - "Japon"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de la littérature jeunesse française, connu par son intrigue, ses adaptations et son auteur Hector Malot."
 revue_claude: 2026-12-04

@@ -23,6 +23,9 @@ indice_6 :
   - Dolce Vita
 questions:
  - A Rome, dans quelle fontaine monumentale, adossée au palais Poli, les touristes jettent-ils une pièce en faisant un voeu?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "La fontaine de Trevi est un marronnier mondial des quiz grâce à Rome, au baroque, à la tradition des pièces et à La Dolce Vita."
 revue_claude: 2026-12-07

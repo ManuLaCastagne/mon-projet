@@ -22,6 +22,9 @@ indice_5 :
   - langue portugaise
 indice_6 : 
   - embouchure du fleuve Limpopo
+pays:
+  - "Mozambique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale nationale identifiable et utile pour la géographie de l'Afrique australe, mais rarement centrale dans les quiz généralistes."
 revue_claude: 2026-11-25

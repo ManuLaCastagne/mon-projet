@@ -17,6 +17,13 @@ indice_5:
   - À la poursuite d'Octobre rouge 
 indice_6:
   - L'Homme qui murmurait à l'oreille des chevaux
+nationalite:
+  - "Irlande"
+  - "Nouvelle-Zélande"
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur durablement identifié par Jurassic Park et plusieurs séries populaires, permettant des questions de cinéma et de télévision."
 revue_claude: 2026-12-15

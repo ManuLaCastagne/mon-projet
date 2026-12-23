@@ -18,6 +18,12 @@ indice_5 :
   - Nord Stream
 indice_6 : 
   - Agenda 2010
+nationalite:
+  - "Allemagne"
+metier:
+  - "chancelier d'allemagne"
+  - "politique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chancelier allemand associé à l’Agenda 2010, aux relations avec la Russie et à la transition vers Angela Merkel, mais assez spécialisé."
 revue_claude: 2026-12-11

@@ -20,6 +20,12 @@ indice_5:
   - adaptations Netflix
 indice_6:
   - Ne le dis à personne
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur de thrillers très diffusé en France et souvent adapté, mais d'importance littéraire et historique limitée."
 revue_claude: 2026-12-21

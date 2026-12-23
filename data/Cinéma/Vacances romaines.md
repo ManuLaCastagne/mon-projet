@@ -22,6 +22,11 @@ indice_6 :
   - William Wyler
 questions:
  - Comédie romantique américaine sortie en 1953, je raconte l'histoire d'amour éphémère nouée lors d'une courte escapade entre deux personnages qui taisent leur identité.
+realisateur:
+  - "[[William Wyler]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Classique mondial de William Wyler, incontournable pour Audrey Hepburn, Rome, les Oscars et l'histoire du cinéma."
 revue_claude: 2026-12-14

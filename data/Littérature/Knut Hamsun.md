@@ -22,6 +22,12 @@ indice_6 :
   - Utilisation de la psychologie dans la narration
 questions:
  - A quel écrivain norvégien Prix Nobel de littérature en 1920 et auteur de "La Faim"...
+nationalite:
+  - "Norvège"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Nobélisé et influent dans le roman moderne, mais sa sympathie pour le nazisme constitue l’un des rares angles vraiment récurrents."
 ---

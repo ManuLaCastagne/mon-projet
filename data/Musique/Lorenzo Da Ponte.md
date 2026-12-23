@@ -21,6 +21,12 @@ indice_5:
   - Don Giovanni
 indice_6:
   - opéra
+nationalite:
+  - "république de Venise"
+metier:
+  - "librettiste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: Da Ponte est le librettiste de trois opéras majeurs de Mozart, ce qui le rend très rentable dans les questions croisées sur l'opéra et le XVIIIe siècle.
 ---

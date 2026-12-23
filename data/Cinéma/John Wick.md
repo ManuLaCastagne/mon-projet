@@ -18,6 +18,11 @@ indice_5 :
   - Parabellum
 indice_6 : 
   - Chien
+pays:
+  - "Canada"
+  - "République populaire de Chine"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La franchise John Wick et Keanu Reeves sont des références contemporaines fréquentes, mais les angles restent principalement liés au cinéma d'action."
 revue_claude: 2026-12-15

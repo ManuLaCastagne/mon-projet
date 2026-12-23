@@ -20,6 +20,12 @@ indice_5:
   - The Impossible
 indice_6:
   - Marvel Cinematic Universe
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "danseur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur très connu de la génération récente grâce à Spider-Man, Marvel, Billy Elliot et The Impossible."
 revue_claude: 2026-12-08

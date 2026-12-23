@@ -24,6 +24,9 @@ indice_6 :
   - permet aux navires d'éviter de contourner le Péloponnèse
 questions:
  - Quel canal de Grèce, permettant aux navires de petit tonnage...
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ouvrage célèbre de la géographie grecque et de l’ingénierie, donnant quelques questions classiques mais assez ciblées."
 revue_claude: 2026-12-04

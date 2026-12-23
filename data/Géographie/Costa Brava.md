@@ -24,6 +24,9 @@ indice_6 :
   - criques
 questions:
  - Quel littoral espagnol s'étend de la frontière française à l'embouchure du Rio Tordera ?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Littoral touristique espagnol assez connu, surtout interrogé par sa localisation, ses stations balnéaires et son patrimoine méditerranéen."
 revue_claude: 2026-12-18

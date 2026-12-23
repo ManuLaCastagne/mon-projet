@@ -22,6 +22,12 @@ indice_6 :
   - Les Filles de l'aurore
 questions:
  - Qui chantait "Darjeeling", chanson qui figurait sur l'album "Univers", paru en 1987 ?
+nationalite:
+  - "France"
+metier:
+  - "pianiste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur français reconnu pour le croisement entre pop et classique, mais moins régulièrement mobilisé que les figures majeures."
 revue_claude: 2026-12-21

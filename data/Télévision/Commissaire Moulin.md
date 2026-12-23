@@ -18,6 +18,9 @@ indice_5 :
   - années 1970
 indice_6 : 
   - enquêtes
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Longue série policière française familière au public, mais offrant moins d’angles distincts que les grandes séries internationales."
 revue_claude: 2026-12-10

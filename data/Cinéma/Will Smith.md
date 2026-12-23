@@ -20,6 +20,11 @@ indice_5:
   - Independence Day
 indice_6:
   - La poursuite du bonheur
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star mondiale abondamment interrogée à travers ses films, sa carrière télévisuelle, ses récompenses et plusieurs rôles emblématiques."
 revue_claude: 2026-11-23

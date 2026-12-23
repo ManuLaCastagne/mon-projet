@@ -22,6 +22,9 @@ indice_6 :
   - Soirée imprévue
 questions:
  - En 2014, dans quelle comédie de Philippe Lacheau un homme qui garde le fils  de son patron...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française populaire et identifiable, mais d’importance culturelle et de fréquence quiz relativement modestes."
 ---

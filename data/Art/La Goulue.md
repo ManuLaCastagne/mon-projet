@@ -23,6 +23,11 @@ indice_6 :
   - Louise Weber
 questions:
  - En 1893, quelle danseuse du Moulin-Rouge (théâtre) est immortalisée par Toulouse-Lautrec dans un tableau montrant son entrée en scène?
+nationalite:
+  - "France"
+metier:
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "La Goulue est une figure pittoresque du Moulin-Rouge et de Toulouse-Lautrec, mais son usage en quiz reste surtout anecdotique."
 revue_claude: 2026-12-01

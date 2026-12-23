@@ -23,6 +23,12 @@ indice_6 :
   - Artiste et chanteuse
 questions:
  - Je pose pour le "Nu couché à la toile de Jouy" peint par Foujita. Modèle que Man Ray photographia de dos pour "Le Violon d'Ingres", la fameuse photo de Man Ray.
+nationalite:
+  - "France"
+metier:
+  - "modèle"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Kiki de Montparnasse relie Man Ray, le surréalisme, le Paris artistique des années 1920 et la photographie emblématique."
 revue_claude: 2026-12-05

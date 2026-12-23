@@ -22,6 +22,14 @@ indice_6:
   - Tchécoslovaque
 questions:
   - Quel artiste tchèque, installé à Paris dès 1888, est connu pour ses affiche publicitaires ?
+nationalite:
+  - "Allemagne"
+  - "Autriche"
+  - "Deuxième République tchécoslovaque"
+metier:
+  - "artiste"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste emblématique de l’Art nouveau, associé aux affiches de Sarah Bernhardt, à Paris, aux arts décoratifs et à l’Épopée slave."
 verifie_cm034: "2026-11-25"

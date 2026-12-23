@@ -20,6 +20,11 @@ indice_6 :
   - innovation culinaire.
 questions:
  - Quelle cuisinière, originaire de Valence est actuellement la femme chef la plus étoilée au monde ?
+nationalite:
+  - "France"
+metier:
+  - "chef"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande figure contemporaine de la gastronomie française, liée au Guide Michelin, à la cuisine et à la place des femmes dans la haute cuisine."
 ---

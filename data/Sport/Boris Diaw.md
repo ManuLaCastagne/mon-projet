@@ -20,6 +20,11 @@ indice_6 :
   - MVP EuroBasket 2005
 questions:
  - Quel joueur français, ayant mis un terme à sa carrière sportive en 2018, est le fils de l'ancienne internationale de basket Elisabeth Riffiod ?
+nationalite:
+  - "France"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Joueur français passé par la NBA et champion d'Europe, assez rentable dans les quiz sportifs francophones sans être incontournable."
 ---

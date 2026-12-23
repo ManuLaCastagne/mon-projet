@@ -20,6 +20,12 @@ indice_6 :
   - Hypnose
 questions:
  - Quel médecin français du XIXe, père d'un célèbre explorateur, mène des recherches fondamentales sur l'hystérie et l'hypnotisme ?
+nationalite:
+  - "France"
+metier:
+  - "médecin"
+  - "neurologue"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Charcot relie neurologie, hystérie, Salpêtrière, Freud et maladie portant son nom, ce qui le rend très rentable en quiz."
 revue_claude: 2026-12-07

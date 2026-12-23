@@ -21,6 +21,13 @@ indice_5:
   - album Beirut
 indice_6:
   - collaboration avec Sting
+nationalite:
+  - "France"
+  - "Liban"
+metier:
+  - "musicien"
+  - "trompettiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Trompettiste franco-libanais contemporain connu du public francophone, utile pour des questions musicales et cinématographiques mais encore peu incontournable."
 revue_claude: 2026-12-19

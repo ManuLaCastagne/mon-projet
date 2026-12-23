@@ -24,6 +24,9 @@ indice_6 :
   - pétrole
 questions:
  - Sous quel nom connaît-on la vaste lagune vénézuélienne...
+pays:
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Grande ville vénézuélienne associée au lac et au pétrole, mais référence relativement secondaire des quiz francophones."
 revue_claude: 2026-11-25

@@ -21,6 +21,12 @@ indice_5:
   - Westworld
 indice_6:
   - Congo
+nationalite:
+  - "États-Unis"
+metier:
+  - "médecin"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur très rentable grâce à Jurassic Park, aux techno-thrillers, à Urgences, au cinéma et à ses liens avec les sciences."
 revue_claude: 2026-11-30

@@ -23,6 +23,12 @@ indice_6 :
   - traité d'architecture
 questions:
  - Quel architecte romain du Ier siècle est l'auteur du seul traité d'architecture de l'Antiquité ?
+nationalite:
+  - "Rome antique"
+metier:
+  - "ingénieur"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Auteur antique fondamental, relié à l’architecture romaine, à la Renaissance, à Léonard de Vinci et aux principes classiques du bâti."
 revue_claude: 2026-12-02

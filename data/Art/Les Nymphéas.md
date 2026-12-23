@@ -23,6 +23,9 @@ indice_6 :
   - étang avec des nénuphars
 questions:
  - Quelles peintures impressionnistes monumentales de Claude Monet sont exposées dans 2 salles du musée…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ensemble incontournable de Monet, particulièrement rentable pour l’impressionnisme, Giverny, la lumière, l’Orangerie et l’art monumental."
 revue_claude: 2026-12-01

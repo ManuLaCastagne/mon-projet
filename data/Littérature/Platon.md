@@ -17,6 +17,11 @@ indice_5:
   - Socrate
 indice_6:
   - République
+nationalite:
+  - "Athènes"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Philosophe absolument incontournable, dont les dialogues, l’Académie, les Formes, la République et l’Atlantide alimentent d’innombrables questions."
 revue_claude: 2026-11-26

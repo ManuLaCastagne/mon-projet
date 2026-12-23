@@ -22,6 +22,12 @@ indice_6 :
   - Académie française
 questions:
  - De quel poète dramatique s'est-il entouré pour écrire la tragédie-ballet "Psyché" en 1671 ?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "poète"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure majeure du théâtre classique français, régulièrement interrogée à travers Le Cid, ses tragédies et le Grand Siècle."
 revue_claude: 2026-12-20

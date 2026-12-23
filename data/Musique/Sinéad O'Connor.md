@@ -18,6 +18,9 @@ indice_5 :
   - Bold and Bald
 indice_6 : 
   - I Do Not Want What I Haven't Got
+nationalite:
+  - "Irlande"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sinéad O’Connor combine un tube mondial, une forte personnalité artistique et des épisodes politiques et religieux souvent exploités en quiz."
 ---

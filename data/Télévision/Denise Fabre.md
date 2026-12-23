@@ -18,6 +18,12 @@ indice_5 :
   - longtemps aux côtés de Léon Zitrone
 indice_6 : 
   - a débuté à Télé Monte Carlo
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+  - "politique"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure marquante des speakerines françaises, surtout susceptible d’apparaître dans des questions historiques sur la télévision."
 revue_claude: 2026-12-10

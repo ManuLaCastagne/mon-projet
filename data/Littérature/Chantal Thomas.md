@@ -7,6 +7,11 @@ tags:
   - Années_2000
   - Royauté
 date: 2021
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Romancière et universitaire reconnue, notamment pour Les Adieux à la reine, mais peu susceptible de fournir de nombreuses réponses de quiz."
 ---

@@ -23,6 +23,11 @@ indice_6 :
   - 1940
 questions:
  - Quel film des années 40 avec Henry Fonda, tiré d'une oeuvre de John Steinbeck...
+realisateur:
+  - "[[John Ford]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand classique de John Ford et de la littérature américaine, riche en questions sur Steinbeck, la crise de 1929, les Oscars et le cinéma engagé."
 revue_claude: 2026-12-14

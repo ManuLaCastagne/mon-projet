@@ -21,6 +21,9 @@ indice_6 :
   - Stéphane Rotenberg
 questions:
  - Emission de télé-réalité diffusée dès 2006, avec des sous-titres différents à chaque saison, je fais appel à la débrouillardise et à la rapidité des candidats pour se qualifier et obtenir...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Émission d’aventure durable et très connue, ouvrant sur les animateurs, les pays traversés, les règles et les stratégies."
 ---

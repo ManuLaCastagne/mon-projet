@@ -22,6 +22,9 @@ indice_5:
   - Roi Hérode
 indice_6:
   - Sacrifice rituel
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Édifice central de l’histoire biblique et juive, fréquemment relié à Hérode, Jérusalem, l’Empire romain et sa destruction en 70."
 revue_claude: 2026-11-25

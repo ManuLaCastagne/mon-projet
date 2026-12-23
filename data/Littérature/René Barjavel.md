@@ -22,6 +22,12 @@ indice_6 :
   - philosophie de l'anticipation
 questions:
  - En 1969, quel écrivain français raconte le voyage d'une bande de hippies au Népal dans "Les Chemins de Katmandou"?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur français d’anticipation très rentable grâce à Ravage, La Nuit des temps et ses réflexions sur la technologie et le temps."
 verifie_cm034: "2026-11-25"

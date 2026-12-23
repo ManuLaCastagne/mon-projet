@@ -22,6 +22,9 @@ indice_6 :
   - Les Contes d'hiver
 questions:
  - En 1937, quelle femme de lettre danoise publie le roman "La Ferme africaine" ?
+nationalite:
+  - "royaume de Danemark"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivaine célèbre sous le nom d’Isak Dinesen, fortement associée à La Ferme africaine et au film Out of Africa."
 revue_claude: 2026-11-26

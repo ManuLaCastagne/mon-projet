@@ -22,6 +22,9 @@ indice_6 :
   - film français 2020
 questions:
  - En 2020, dans quel film Isabelle Huppert incarne-t-elle une interprète judiciaire se déguisant pour se faire passer pour une trafiquante de drogue?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Film français récent apprécié mais encore peu installé dans le socle des quiz généralistes."
 revue_claude: 2026-12-17

@@ -23,6 +23,12 @@ indice_6 :
   - Cloisonnisme
 questions:
  - Artiste peignant à la campagne, le dimanche  quand il était employé, avant ses séjours à Pont-Aven, en Polynésie ?
+nationalite:
+  - "France"
+metier:
+  - "artiste"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Gauguin est incontournable pour le postimpressionnisme, Tahiti, les voyages, les œuvres célèbres et les débats sur la modernité artistique."
 revue_claude: 2026-12-23

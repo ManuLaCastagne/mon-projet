@@ -22,6 +22,13 @@ indice_6 :
   - Ada or Ardor
 questions:
  - Quel est cet écrivain américain décédé à Montreux en 1977 ? J'étais responsable dans les années 40 de la collection de lépidoptères du musée de zoologie comparative...
+nationalite:
+  - "Russie"
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur de Lolita, également lié à la littérature russe et américaine, à l’entomologie et aux échecs, ce qui multiplie les angles de question."
 revue_claude: 2026-11-30

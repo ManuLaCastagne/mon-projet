@@ -18,6 +18,11 @@ indice_5 :
   - Seberg
 indice_6 : 
   - Adventureland
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Très connue pour Twilight, mais son intérêt quiz reste principalement centré sur sa carrière cinématographique."
 revue_claude: 2026-12-16

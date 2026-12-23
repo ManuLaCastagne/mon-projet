@@ -20,6 +20,10 @@ indice_6 :
   - Cachette
 questions:
  - Pendant la 2de Guerre mondiale, à Amsterdam, quelle jeune fille...
+nationalite:
+  - "Allemagne"
+  - "apatride"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure universelle de la Shoah, son journal et sa clandestinité constituent des repères extrêmement fréquents et immédiatement réutilisables."
 ---

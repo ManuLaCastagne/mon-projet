@@ -20,6 +20,11 @@ indice_5:
   - Académie Goncourt
 indice_6:
   - Les Cabochards
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain associé aux Croix de bois et à l’anecdote de Boronali, références intéressantes mais relativement peu nombreuses."
 revue_claude: 2026-12-21

@@ -22,6 +22,9 @@ indice_6:
   - Grands travaux de Paris
 questions:
   - Pour honorer une promesse faite à la fin de la guerre, quel homme d'Etat français gravissait chaque année la roche de Solutré?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Président français majeur de la Ve République, associé aux cohabitations, à la construction européenne, au socialisme et à plusieurs affaires d’État."
 ---

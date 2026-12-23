@@ -22,6 +22,10 @@ indice_6:
   - rôles de composition
 questions:
   - En 2020, dans quel film de Marc Fitoussi Karin Viard incarne-t-elle une femme unie à Benjamin Biolay qui joue un prestigieux chef d'orchestre?
+pays:
+  - "Belgique"
+  - "France"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Film français contemporain assez confidentiel, susceptible d’apparaître seulement dans des questions spécialisées."
 revue_claude: 2026-11-24

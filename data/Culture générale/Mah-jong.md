@@ -1,6 +1,9 @@
 ---
 tags:
   - Chine
+pays:
+  - "Chine"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Jeu chinois très connu, ouvrant sur la culture asiatique, les jeux de société, les règles et l'histoire des loisirs."
 ---

@@ -18,6 +18,11 @@ indice_5 :
   - bataille de Cannes
 indice_6 : 
   - ennemi de Rome
+nationalite:
+  - "civilisation carthaginoise"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure légendaire de l'histoire militaire, Hannibal permet de répondre à de nombreuses questions sur Carthage, Rome, les Alpes et la bataille de Cannes."
 revue_claude: 2026-12-11

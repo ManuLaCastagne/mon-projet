@@ -20,6 +20,12 @@ indice_5 :
   - OSS 117
 indice_6 : 
   - Michel Hazanavicius
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Acteur français très rentable grâce à l’Oscar de The Artist, OSS 117, la télévision et plusieurs références populaires."
 revue_claude: 2026-12-15

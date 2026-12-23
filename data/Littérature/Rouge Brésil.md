@@ -22,6 +22,11 @@ indice_6 :
   - roman historique
 questions:
  - En 2001, pour quel roman se passant en Amérique du Sud, à l'époque de la Renaissance, a permis à Rufin de recevoir le Goncourt en 2001 ?
+auteur:
+  - "[[Jean-Christophe Rufin]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Roman récompensé et lié à l’histoire coloniale française, mais encore assez périphérique dans les quiz généralistes."
 revue_claude: 2026-12-05

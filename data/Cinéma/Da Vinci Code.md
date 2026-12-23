@@ -20,6 +20,9 @@ indice_5:
   - mystères religieux
 indice_6:
   - cryptex
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film à immense succès lié à Dan Brown, Tom Hanks et aux controverses religieuses, mais d'importance artistique limitée."
 revue_claude: 2026-12-08

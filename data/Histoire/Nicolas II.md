@@ -18,6 +18,11 @@ indice_5 :
   - révolution russe
 indice_6 : 
   - famille Romanov
+nationalite:
+  - "Russie"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Dernier tsar de Russie, incontournable pour les révolutions russes, la Première Guerre mondiale, les Romanov et l’exécution d’Ekaterinbourg."
 revue_claude: 2026-12-01

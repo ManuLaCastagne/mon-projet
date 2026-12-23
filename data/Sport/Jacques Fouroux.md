@@ -20,6 +20,11 @@ indice_6 :
   - Grand Chelem 1981
 questions:
  - Quel ancien demi de mêlée de rugby, capitaine du XV de France ayant  réalisé le Grand chelem en 1977, fut surnommé Le Petit Caporal?
+nationalite:
+  - "France"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitaine et sélectionneur marquant du rugby français, Fouroux peut être interrogé sur plusieurs périodes mais reste un sujet de niche."
 ---

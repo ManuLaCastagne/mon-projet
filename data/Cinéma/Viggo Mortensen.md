@@ -18,6 +18,13 @@ indice_5 :
   - Eastern Promises
 indice_6 : 
   - Captain Fantastic
+nationalite:
+  - "royaume de Danemark"
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "poète"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Son interprétation d’Aragorn assure une forte présence en quiz, complétée par Captain Fantastic, Green Book et ses activités artistiques."
 revue_claude: 2026-12-15

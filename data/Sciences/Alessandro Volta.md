@@ -18,6 +18,14 @@ indice_5 :
   - Inventeur de la pile voltaïque
 indice_6 : 
   - Volt
+nationalite:
+  - "République cisalpine"
+  - "duché de Milan"
+  - "royaume de Lombardie-Vénétie"
+metier:
+  - "inventeur"
+  - "physicien"
+identite: a_verifier
 ---
 
 ![Image de Alessandro Volta](https://upload.wikimedia.org/wikipedia/commons/5/52/Alessandro_Volta.jpeg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

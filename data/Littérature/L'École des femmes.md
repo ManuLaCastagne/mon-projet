@@ -22,6 +22,11 @@ indice_6 :
   - pièce de théâtre
 questions:
  - On vient d'écouter un extrait de cette chanson très gaie de Renaud, "Le petit chat est mort", chanson extraite de son album "A la Belle de Mai" sorti en 1994. De quelle pièce de Molière est tirée la célèbre phrase "Le petit chat est mort", prononcée par Agnès?
+auteur:
+  - "[[Molière]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "L’École des femmes est une pièce majeure de Molière, régulièrement mobilisée pour le théâtre classique, la satire sociale et les querelles littéraires."
 revue_claude: 2026-12-20

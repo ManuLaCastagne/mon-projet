@@ -23,6 +23,11 @@ indice_6 :
   - œuvres au musée d'Orsay
 questions:
  - A quel peintre français du XIXe siècle, entré dès l'âge de 11 ans dans l'atelier d'Jean-Auguste-Dominique Ingres, doit-on la grande toile "Le Christ au jardin des Oliviers"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Chassériau présente un intérêt réel pour le romantisme et l’orientalisme, mais reste une figure assez secondaire du quiz généraliste."
 revue_claude: 2026-12-11

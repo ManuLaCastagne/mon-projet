@@ -18,6 +18,12 @@ indice_5:
   - fondateur du journal Le Cri du Peuple
 indice_6:
   - militant républicain et socialiste
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Jules Vallès permet de relier littérature, journalisme et Commune de Paris, mais reste une figure secondaire face aux grands écrivains français."
 ---

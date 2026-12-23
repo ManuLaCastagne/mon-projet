@@ -20,6 +20,11 @@ indice_5:
   - bateau de sauvetage
 indice_6:
   - illusion et survie
+realisateur:
+  - "[[Ang Lee]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Succès international oscarisé, reliant Ang Lee, Yann Martel, l'Inde, le naufrage, les effets spéciaux et la littérature contemporaine."
 revue_claude: 2026-12-15

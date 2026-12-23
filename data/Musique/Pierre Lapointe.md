@@ -23,6 +23,12 @@ indice_6:
   - Auteur-compositeur-interprète
 questions:
   - Quel chanteur, né en 1981 au Lac-Saint-Jean, a sorti en 2020 l'album "Chansons hivernales" mêlant humour et mélancolie?
+nationalite:
+  - "Canada"
+metier:
+  - "auteur-compositeur-interprète"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur-compositeur québécois reconnu dans la chanson francophone, mais encore relativement périphérique dans les quiz généralistes."
 revue_claude: 2026-12-19

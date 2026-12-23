@@ -22,6 +22,9 @@ indice_6 :
   - allégorie de la caverne
 questions:
  - La nature des hommes ou la justice, sous forme d'entretiens entre Socrate et différents interlocuteurs.
+auteur:
+  - "[[Platon]]"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Corpus fondamental de la philosophie occidentale, reliant Socrate, l’éthique, la politique, la connaissance et de nombreuses œuvres célèbres."
 revue_claude: 2026-12-04

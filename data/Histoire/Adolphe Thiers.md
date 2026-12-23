@@ -18,6 +18,11 @@ indice_5:
   - répression de la Commune de Paris
 indice_6:
   - ministre sous Louis-Philippe
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur majeur de la France du XIXe siècle, utile pour la Commune, la Troisième République et la politique nationale."
 ---

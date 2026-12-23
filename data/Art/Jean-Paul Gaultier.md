@@ -23,6 +23,12 @@ indice_6 :
   - Haute Couture
 questions:
  - Quel styliste français ayant présenté sa dernière collection haute couture en 2020, a appris à coudre avec sa grand-mère ?
+nationalite:
+  - "France"
+metier:
+  - "grand"
+  - "créateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Créateur français mondialement identifié par la marinière, Madonna et Le Cinquième Élément, Jean-Paul Gaultier est surtout utile dans les thèmes mode et culture populaire."
 ---

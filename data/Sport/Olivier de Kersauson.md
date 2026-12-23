@@ -20,6 +20,11 @@ indice_6 :
   - Mer
 questions:
  - En mai 1989, quel navigateur français, surnommé l'Amiral qui bat le record du monde en solitaire, à bord du trimaran "Un autre regard" ?
+nationalite:
+  - "France"
+metier:
+  - "skipper"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigateur français médiatique et détenteur de records, pertinent pour la voile, les grandes courses et la culture radiophonique."
 ---

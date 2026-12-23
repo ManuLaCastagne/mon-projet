@@ -22,6 +22,12 @@ indice_6 :
   - OKLM
 questions:
  - Seul le palais omnisports de Bercy. Surnommé le Duc de Boulogne, j'ai sorti "Ultra" en mars 2021...
+nationalite:
+  - "France"
+metier:
+  - "rappeur"
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Rappeur central du rap français, souvent interrogé pour Lunatic, ses albums, ses pseudonymes et son influence culturelle."
 revue_claude: 2026-12-09

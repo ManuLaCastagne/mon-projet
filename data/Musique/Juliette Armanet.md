@@ -20,6 +20,12 @@ indice_5:
   - pop française
 indice_6:
   - Victoires de la Musique
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+  - "auteure-compositrice-interprète"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste française contemporaine connue et récompensée, mais encore peu installée comme référence incontournable des quiz."
 ---

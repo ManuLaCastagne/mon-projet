@@ -20,6 +20,12 @@ indice_6 :
   - Rationalisme
 questions:
  - En 1616, quel futur savant et philosophe, né en Touraine dans un village portant...
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure de la philosophie et des sciences, incontournable pour le cogito, le rationalisme, les coordonnées cartésiennes et la méthode."
 revue_claude: 2026-12-14

@@ -23,6 +23,11 @@ indice_6 :
   - œuvres conservées au Louvre
 questions:
  - En 1814, quel peintre a allongé le dos de "La Grande Odalisque" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Ingres est incontournable pour le néoclassicisme, le dessin, La Grande Odalisque, les portraits et la rivalité avec Delacroix."
 revue_claude: 2026-12-23

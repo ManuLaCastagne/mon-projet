@@ -20,6 +20,9 @@ indice_6 :
   - mentionné dans de nombreuses œuvres littéraires
 questions:
  - Jadis, dans quel lieu, situé à l'ouest de l'abbaye de Saint-Germain-des-Prés, les gentilshommes se donnaient-ils rendez-vous pour s'affronter en duel?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Lieu historique parisien anecdotique, principalement associé à quelques récits de duels de la Renaissance."
 revue_claude: 2026-12-12

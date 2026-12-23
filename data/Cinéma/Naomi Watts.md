@@ -20,6 +20,11 @@ indice_5 :
   - Oscar
 indice_6 : 
   - J. Edgar
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice internationale surtout associée à Mulholland Drive, The Ring et The Impossible, avec une présence quiz régulière mais non centrale."
 ---

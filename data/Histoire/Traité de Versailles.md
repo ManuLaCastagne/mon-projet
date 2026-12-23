@@ -20,6 +20,9 @@ indice_6 :
   - signé au Palais de Versailles
 questions:
  - Quel traité signé le 28 juin 1919 dans la galerie des Glaces. A mis fin à la 1re Guerre mondiale ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Traité incontournable de l’après-Première Guerre mondiale, lié aux réparations, à l’Allemagne, à la Société des Nations et aux tensions futures."
 revue_claude: 2026-12-06

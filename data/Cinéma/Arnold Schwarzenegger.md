@@ -18,6 +18,13 @@ indice_5 :
   - Commando
 indice_6 : 
   - True Lies
+nationalite:
+  - "Autriche"
+  - "États-Unis"
+metier:
+  - "politique"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Star mondiale associée au cinéma d’action, au culturisme et à la politique, avec des repères extrêmement rentables."
 revue_claude: 2026-12-14

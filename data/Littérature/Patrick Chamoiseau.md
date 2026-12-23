@@ -22,6 +22,11 @@ indice_6 :
   - Écriture antillaise
 questions:
  - En 2021, quel écrivain, prix Goncourt en 1992 pour son roman "Texaco",  explore la tradition des conteurs antillais dans son essai... ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Écrivain majeur de la littérature antillaise, utile pour le Goncourt, la créolité, la mémoire et l’histoire coloniale."
 revue_claude: 2026-12-10

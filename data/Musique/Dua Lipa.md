@@ -20,6 +20,14 @@ indice_5 :
   - genre pop et dance-pop
 indice_6 : 
   - collaboratrice avec Elton John
+nationalite:
+  - "Albanie"
+  - "Kosovo"
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Star mondiale de la pop contemporaine, régulièrement citée pour ses tubes, ses récompenses, ses origines et ses collaborations."
 ---

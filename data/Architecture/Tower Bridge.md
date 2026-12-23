@@ -23,6 +23,9 @@ indice_6 :
   - deux tours
 questions:
  - Quel pont de Londres, comprenant deux tours qui se lèvent…
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Pont londonien mondialement reconnaissable, souvent opposé à London Bridge, il permet des questions sur Londres, la Tamise, son mécanisme et sa construction."
 revue_claude: 2026-12-07

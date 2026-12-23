@@ -20,6 +20,12 @@ indice_6 :
   - connu pour ses interviews d'écrivains
 questions:
  - Depuis 2008, quel ancien directeur de la rédaction du magazine "Lire" présente "La grande librairie" sur France 5?
+nationalite:
+  - "France"
+metier:
+  - "critique littéraire"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur littéraire bien identifié en France, mais surtout interrogé à travers La Grande Librairie et quelques entretiens célèbres."
 revue_claude: 2026-12-22

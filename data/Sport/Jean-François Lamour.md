@@ -20,6 +20,12 @@ indice_6 :
   - double médaillé d'or
 questions:
  - J'ai été élu champion des champions français par le quotidien "L'Equipe" en 1988. Le dernier indice était  ayant occupé le poste de ministre des Sports de 2002 à 2007.
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "escrimeur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Double champion olympique et ministre des Sports, Lamour relie escrime, Jeux olympiques et politique française."
 ---

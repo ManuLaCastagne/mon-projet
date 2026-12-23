@@ -18,6 +18,11 @@ indice_5:
   - mère de Richard Cœur de Lion
 indice_6:
   - Cour d'Aquitaine
+nationalite:
+  - "duché d'Aquitaine"
+metier:
+  - "femme"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Double reine de France et d’Angleterre, liée aux Plantagenêts, aux croisades et à la culture courtoise, Aliénor est une référence médiévale très rentable."
 revue_claude: 2026-12-06

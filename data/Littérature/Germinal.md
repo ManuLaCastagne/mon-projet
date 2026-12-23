@@ -22,6 +22,11 @@ indice_6 :
   - grève
 questions:
  - En 1885, quel roman d'Emile Zola, 13e du cycle des Rougon-Macquart...
+auteur:
+  - "[[Émile Zola]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Roman incontournable de Zola, mobilisable sur le naturalisme, le monde ouvrier, les grèves, l’histoire sociale et ses adaptations."
 revue_claude: 2026-12-09

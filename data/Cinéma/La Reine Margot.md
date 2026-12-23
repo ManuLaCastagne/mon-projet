@@ -22,6 +22,9 @@ indice_6 :
   - Isabelle Adjani
 questions:
  - En 1994, quel film historique de Patrice Chéreau dans lequel Isabelle Adjani interprète le rôle-titre...
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Film français reconnu, intéressant à la croisée du cinéma, de Dumas et de l'histoire des guerres de Religion."
 revue_claude: 2026-12-15

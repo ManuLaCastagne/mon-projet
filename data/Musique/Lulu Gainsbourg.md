@@ -22,6 +22,11 @@ indice_6 :
   - Collaboration avec Vanessa Paradis
 questions:
  - Quel fils musicien a sorti 'Lady Luck' en 2015 ?
+nationalite:
+  - "France"
+metier:
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Fils de Serge Gainsbourg connu surtout par sa filiation, mais sa carrière personnelle reste trop marginale pour un apprentissage prioritaire."
 revue_claude: 2026-12-04

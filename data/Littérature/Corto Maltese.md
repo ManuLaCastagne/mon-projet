@@ -18,6 +18,9 @@ indice_5 :
   - Errances de Corto Maltese
 indice_6 : 
   - Mer des Caraïbes
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Héros emblématique de la bande dessinée européenne, offrant des repères sur Hugo Pratt, l’aventure, l’histoire et de nombreux albums."
 revue_claude: 2026-12-20

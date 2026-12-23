@@ -22,6 +22,10 @@ indice_6 :
   - Arctique
 questions:
  - 1922, quel film tourné dans le Grand Nord canadien  est l'un des premiers films documentaires de long-métrage ?
+pays:
+  - "France"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Documentaire fondateur de Robert Flaherty, incontournable pour l’histoire du cinéma, le documentaire et les représentations des peuples arctiques."
 revue_claude: 2026-12-08

@@ -22,6 +22,11 @@ indice_6 :
   - Acteur Gallois
 questions:
  - En 1963, quel acteur gallois incarne Marc Antoine, aux côtés de sa future femme, Liz Taylor, dans le film "Cléopâtre"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du théâtre et du cinéma, régulièrement associée à Elizabeth Taylor, Cléopâtre, Shakespeare et ses nombreuses nominations aux Oscars."
 revue_claude: 2026-12-15

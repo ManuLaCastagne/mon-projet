@@ -18,6 +18,9 @@ indice_6 :
   - Cyclades
 questions:
  - Sur quelle île grecque, originellement nommée Astéria, Léto a-t-elle donné naissance à Apollon?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Île sacrée liée à la naissance d'Apollon et d'Artémis, importante archéologiquement mais moins fréquente que Delphes."
 revue_claude: 2026-12-02

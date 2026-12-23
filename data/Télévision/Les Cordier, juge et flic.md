@@ -20,6 +20,9 @@ indice_6 :
   - commissaire et juge
 questions:
  - Dès 92, dans quelle série Pierre Mondy incarne-t-il un policier...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Série policière française durablement connue, principalement utile pour son intrigue familiale, ses acteurs et sa diffusion sur TF1."
 revue_claude: 2026-12-05

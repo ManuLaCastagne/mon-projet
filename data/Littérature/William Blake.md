@@ -22,6 +22,12 @@ indice_6 :
   - Les Chants de l'Expérience
 questions:
  - En 1794, quel artiste britannique, prénommé William, figure l'Eternel en vieillard assis sur un trône de feu dans une oeuvre illustrant un poème?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "artiste"
+  - "poète"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Artiste et poète singulier, connu par plusieurs poèmes et recueils, mais davantage mobilisé dans les quiz anglophones que généralistes francophones."
 revue_claude: 2026-12-20

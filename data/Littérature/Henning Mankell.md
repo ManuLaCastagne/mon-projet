@@ -20,6 +20,11 @@ indice_5:
   - Le Guerrier solitaire
 indice_6:
   - Innan Frosten
+nationalite:
+  - "Suède"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur policier reconnu grâce à Kurt Wallander, mais essentiellement exploitable dans les questions sur le roman noir scandinave."
 revue_claude: 2026-12-21

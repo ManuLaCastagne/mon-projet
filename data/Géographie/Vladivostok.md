@@ -23,6 +23,9 @@ indice_6 :
   - baie de l'Amour
 questions:
  - Quelle ville baignée par la mer du Japon, terminus du Transsibérien, est la plus importante...
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ville russe emblématique par le Pacifique, le Transsibérien, la Flotte du Pacifique et sa proximité avec la Chine et la Corée."
 revue_claude: 2026-12-18

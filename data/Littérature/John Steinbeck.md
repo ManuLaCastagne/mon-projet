@@ -22,6 +22,11 @@ indice_6 :
   - Auteur américain
 questions:
  - Quel écrivain américain est l'auteur, en 1937, du roman "Des souris et des hommes"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Steinbeck est un classique mondial associé à la Grande Dépression, au Prix Nobel, aux travailleurs migrants et à plusieurs romans incontournables."
 revue_claude: 2026-12-09

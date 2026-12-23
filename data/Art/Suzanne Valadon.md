@@ -23,6 +23,12 @@ indice_6 :
   - Mère de Maurice Utrillo
 questions:
  - Quelle artiste, première femme admise à la Société nationale des beaux-arts en 1894 était la mère du peintre Maurice Utrillo ?
+nationalite:
+  - "France"
+metier:
+  - "modèle"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Suzanne Valadon est une artiste importante pour l’histoire de l’art moderne, les femmes artistes, Montmartre et le lien avec Utrillo."
 revue_claude: 2026-12-05

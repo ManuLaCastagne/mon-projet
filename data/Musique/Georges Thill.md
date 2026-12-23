@@ -22,6 +22,11 @@ indice_6 :
   - Interprétations de Puccini
 questions:
  - En 1939, quel ténor français ayant débuté à l'Opéra de Paris dans "Thais" de Massenet, est à l'affiche du film "Louise" d'Abel Gance?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Ténor important dans l’histoire de l’opéra français, mais très peu connu du grand public et rarement mobilisé dans les quiz généralistes."
 revue_claude: 2026-11-26

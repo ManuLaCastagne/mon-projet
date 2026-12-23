@@ -18,6 +18,9 @@ indice_5 :
   - Hallie Kate Eisenberg
 indice_6 : 
   - Peter Hedges
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film apprécié notamment pour le rôle de Leonardo DiCaprio, mais dont les occurrences en quiz restent relativement limitées."
 revue_claude: 2026-12-16

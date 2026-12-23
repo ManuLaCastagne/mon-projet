@@ -23,6 +23,9 @@ indice_6:
   - Torremolinos
 questions:
   - Quel nom signifiant "côte du Soleil" en espagnol…
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Littoral touristique célèbre, mais dont les questions restent principalement centrées sur le tourisme espagnol."
 ---

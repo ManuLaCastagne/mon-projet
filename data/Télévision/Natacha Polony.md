@@ -20,6 +20,11 @@ indice_6 :
   - Critiques des politiques éducatives
 questions:
  - Quelle journaliste, ancienne chroniqueuse de l'émission "On n'est pas couché" est depuis 2018 la directrice de la rédaction de "Marianne (journal)"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Chroniqueuse médiatique identifiable par On n'est pas couché et Marianne, mais d'importance limitée dans une culture générale large."
 revue_claude: 2026-12-10

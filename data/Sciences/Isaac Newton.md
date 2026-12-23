@@ -18,6 +18,9 @@ indice_5:
   - Philosophiæ Naturalis Principia Mathematica
 indice_6:
   - Cambridge
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Newton est une figure absolument incontournable reliant gravitation, optique, mathématiques, astronomie et naissance de la science moderne."
 ---

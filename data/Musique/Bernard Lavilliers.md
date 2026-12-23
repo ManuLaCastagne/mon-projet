@@ -22,6 +22,12 @@ indice_6 :
   - Nuit d'amour
 questions:
  - Citation et question.  "De n'importe quel pays, de n'importe quelle couleur", les paroles sont magnifiques, "la musique est un cri qui vient de l'intérieur". A quel chanteur stéphanois doit-on ces paroles qui figuraient dans le titre "Noir et Blanc" enregistré en 1986 avec le musicien congolais Nzongo Soul?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure durable de la chanson française, interrogée à travers ses albums, ses engagements, ses voyages et ses influences musicales."
 revue_claude: 2026-11-25

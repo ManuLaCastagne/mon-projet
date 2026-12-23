@@ -20,6 +20,9 @@ indice_6 :
   - Ballon d'Or du gardien
 questions:
  - Sélectionné pour la 1re fois 2 ans plus tard en équipe nationale, j'ai disputé 4 Coupes du monde comme goal titulaire de l'Italie...
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Gardien italien très célèbre, exploitable via la Coupe du monde 2006, la Juventus, les records et l'histoire des grands gardiens."
 revue_claude: 2026-12-12

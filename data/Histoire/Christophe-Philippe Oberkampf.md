@@ -18,6 +18,12 @@ indice_5 :
   - travaille à Versailles et à Paris
 indice_6 : 
   - collabore avec Marie-Antoinette
+nationalite:
+  - "France"
+  - "Principauté d'Ansbach"
+metier:
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Industriel associé aux toiles de Jouy et à l’histoire textile française, utile dans quelques questions d’artisanat et d’industrie."
 ---

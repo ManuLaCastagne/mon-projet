@@ -22,6 +22,9 @@ indice_5 :
   - Plage de Ker Châlon
 indice_6 : 
   - Saint-Sauveur
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Île française identifiable par Pétain et quelques repères historiques ou géographiques, sans forte fréquence de quiz."
 revue_claude: 2026-12-19

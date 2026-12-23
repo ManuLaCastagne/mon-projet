@@ -18,6 +18,12 @@ indice_5 :
   - Aladdin Sane
 indice_6 : 
   - Let's Dance
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "musicien"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure et extrêmement transversale de la musique, du cinéma et de la culture populaire, avec de nombreux albums et personnages emblématiques."
 ---

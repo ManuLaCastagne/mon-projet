@@ -22,6 +22,9 @@ indice_6 :
   - film de Jacques Doniol-Valcroze
 questions:
  - En 1960, quelle chanson Serge Gainsbourg composée pour le film homonyme de Jacques Doniol-Valcroze, avec Bernadette Lafont?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Chanson de Gainsbourg liée à un film de la Nouvelle Vague, mais moins connue et moins fréquemment interrogée que ses grands classiques."
 revue_claude: 2026-12-19

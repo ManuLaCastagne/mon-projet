@@ -22,6 +22,9 @@ indice_6 :
   - village occitan médiéval
 questions:
  - En 1982, quel film de Daniel Vigne avec Gérard Depardieu et Nathalie Baye se déroule au début du XVIe ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film français classique fondé sur un fait judiciaire historique, ouvrant sur l’imposture, le XVIe siècle, Depardieu et ses remakes."
 revue_claude: 2026-12-15

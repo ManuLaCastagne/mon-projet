@@ -22,6 +22,9 @@ indice_5 :
   - Aiguillon
 indice_6 : 
   - Quercy
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Rivière française associée à Cahors, au vignoble et à la navigation fluviale, mais trop spécifique pour constituer une priorité généraliste."
 revue_claude: 2026-12-09

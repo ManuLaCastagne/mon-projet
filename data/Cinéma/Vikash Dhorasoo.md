@@ -22,6 +22,13 @@ indice_6 :
   - Réalisateur
 questions:
  - En 2020, quel ancien footballeur international, ayant joué au Havre, a joué son propre rôle dans Tout simplement noir de Jean-Pascal Zadi ?
+nationalite:
+  - "France"
+  - "Maurice"
+metier:
+  - "footballeur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Ancien footballeur français et sujet d’un documentaire original, il reste une connaissance très spécifique et peu rentable."
 revue_claude: 2026-11-24

@@ -20,6 +20,9 @@ indice_6 :
   - série policière
 questions:
  - Dans quelle série, un oenologue...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Série policière française identifiable par le vin et Pierre Arditi, mais peu présente dans les quiz généralistes."
 revue_claude: 2026-12-22

@@ -20,6 +20,9 @@ indice_6 :
   - Luxembourg
 questions:
  - En 1985 puis en 1990, quels accords internationaux sont signés en vue de créer un espace de libre circulation sans...
+pays:
+  - "Luxembourg"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Accord européen très classique, fréquemment associé à la libre circulation, aux frontières et à la construction européenne."
 ---

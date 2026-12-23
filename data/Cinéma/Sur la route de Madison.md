@@ -22,6 +22,11 @@ indice_6 :
   - histoire d'amour
 questions:
  - En 1995, dans quel film Clint Eastwood se met-il en scène dans le rôle d'un photographe ?
+realisateur:
+  - "[[Clint Eastwood]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Drame romantique célèbre de Clint Eastwood avec Meryl Streep, utile pour le cinéma américain mais moins transversal qu’un classique majeur."
 revue_claude: 2026-12-15

@@ -22,6 +22,9 @@ indice_5 :
   - histoire ancienne
 indice_6 : 
   - mosquées
+pays:
+  - "Syrie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale historique et géopolitique du Moyen-Orient, Damas apparaît régulièrement dans les questions sur la Syrie, l’Antiquité et les civilisations anciennes."
 revue_claude: 2026-12-17

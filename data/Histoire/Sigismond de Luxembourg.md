@@ -20,6 +20,12 @@ indice_6 :
   - Ordre de la Toison d'or
 questions:
  - En 1433, quel souverain, devenu roi de Hongrie en 1387, est couronné empereur du Saint Empire romain germanique?
+nationalite:
+  - "Hongrie"
+  - "Saint-Empire romain germanique"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Souverain médiéval important pour le Saint-Empire et le concile de Constance, mais peu fréquent hors des quiz spécialisés."
 ---

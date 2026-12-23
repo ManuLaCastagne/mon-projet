@@ -20,6 +20,12 @@ indice_6 :
   - natif d'Alabama
 questions:
  - En 1937, quel boxeur américain, surnommé le Bombardier noir, devient champion du monde toutes catégories?
+nationalite:
+  - "États-Unis"
+metier:
+  - "boxeur"
+  - "catcheur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande figure de la boxe mondiale, Joe Louis relie sport, histoire des États-Unis, ségrégation et affrontement symbolique avec Max Schmeling."
 ---

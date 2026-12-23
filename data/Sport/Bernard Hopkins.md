@@ -20,6 +20,11 @@ indice_6 :
   - The Executioner
 questions:
  - En 2013, quel boxeur américain devient champion du monde WBC des mi-lourds à 48 ans, battant son propre record établi 2 ans plus tôt?
+nationalite:
+  - "États-Unis"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Champion de boxe doté de records remarquables, mais moins fréquent et moins transversal que les grandes icônes mondiales du sport."
 ---

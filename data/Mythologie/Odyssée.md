@@ -20,6 +20,11 @@ indice_6 :
 questions:
  - Dans quel poème, se rattachant au cycle de la guerre de Troie, Homère raconte-t-il les dangers qu'Ulysse a dû affronter sur mer...
  - Dans quel livre raconte-t-on qu'Ulysse est resté 20 ans...
+auteur:
+  - "[[Homère]]"
+pays:
+  - "Grèce antique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Épopée fondamentale de la littérature mondiale, l’Odyssée ouvre de nombreux angles sur Homère, Ulysse, la mythologie, les voyages et les expressions culturelles."
 ---

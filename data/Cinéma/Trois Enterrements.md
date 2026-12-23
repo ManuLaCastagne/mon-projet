@@ -22,6 +22,13 @@ indice_6 :
   - Promesse à un ami
 questions:
  - En 2005, dans quel film Tommy Lee Jones se met-il en scène dans le rôle d'un homme enquêtant sur le meurtre d'un paysan mexicain?
+realisateur:
+  - "[[Tommy Lee Jones]]"
+pays:
+  - "France"
+  - "Mexique"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Film cannois important, exploitable via Tommy Lee Jones, Guillermo Arriaga, le western et ses récompenses."
 revue_claude: 2026-12-08

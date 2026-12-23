@@ -24,6 +24,9 @@ indice_6 :
   - site naturel protégé
 questions:
  - Falaise la plus septentrionale de France...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Site naturel français assez connu mais offrant surtout des questions limitées au littoral du Pas-de-Calais."
 revue_claude: 2026-12-09

@@ -18,6 +18,11 @@ indice_5 :
   - Cabaret
 indice_6 : 
   - Chanson réaliste
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Interprète incontournable de Parlez-moi d'amour et de la chanson française ancienne, mais avec une notoriété plus limitée que les grandes vedettes nationales."
 ---

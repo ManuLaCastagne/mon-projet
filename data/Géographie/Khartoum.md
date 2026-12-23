@@ -21,6 +21,9 @@ indice_5:
   - Afrique du Nord-Est
 indice_6:
   - désert
+pays:
+  - "Soudan"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Soudan connue pour la confluence des deux Nil et quelques épisodes de l’histoire coloniale et contemporaine."
 ---

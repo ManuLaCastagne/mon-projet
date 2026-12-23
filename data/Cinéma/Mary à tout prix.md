@@ -22,6 +22,9 @@ indice_6 :
   - gel pour cheveux
 questions:
  - En 1998, dans quel film incarne-t-il Ted qui essaie de retrouver son amour de jeunesse ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie américaine connue pour ses scènes cultes, ses acteurs et les frères Farrelly, sans constituer un grand classique incontournable."
 revue_claude: 2026-12-16

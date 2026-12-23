@@ -20,6 +20,9 @@ indice_5 :
   - arcs et flèches
 indice_6 : 
   - agent du S.H.I.E.L.D.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Personnage populaire du MCU, exploitable à travers les Avengers, Jeremy Renner, les comics et la série Disney+."
 revue_claude: 2026-11-23

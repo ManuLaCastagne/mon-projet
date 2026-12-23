@@ -22,6 +22,12 @@ indice_6 :
   - auteur-compositeur-interprète français
 questions:
  - Ayant débuté comme coursier d'Henri Salvador, c'est à partir du milieu des années 70 que je rencontre le succès avec des titres comme "Ma lycéenne", "Mister Hyde" et surtout "J't'aime bien Lili".  Créateur du conte musical dédié à ma fille "Emilie Jolie", disparu en février...
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur d’Émilie Jolie, conte musical français très connu des générations précédentes et régulièrement mobilisé dans les quiz francophones."
 revue_claude: 2026-12-19

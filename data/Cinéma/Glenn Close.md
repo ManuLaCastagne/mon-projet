@@ -23,6 +23,11 @@ indice_6:
   - sept nominations aux Oscars
 questions:
   - En 1988, dans le film "Liaison fatale", quelle actrice harcèle Michael Douglas, avec qui...
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice très reconnue, associée à des films marquants comme Les Liaisons dangereuses, Fatal Attraction et 101 dalmatiens."
 revue_claude: 2026-11-23

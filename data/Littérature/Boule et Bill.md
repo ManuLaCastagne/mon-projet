@@ -22,6 +22,9 @@ indice_6 :
   - aventures humoristiques
 questions:
  - Dès 1959, de quel duo de bande dessinée, formé d'un petit garçon roux et de son cocker le dessinateur Jean Roba a-t-il raconté les péripéties ?
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Boule et Bill est une bande dessinée francophone très connue, mais principalement exploitable par quelques questions sur ses personnages et sa création."
 ---

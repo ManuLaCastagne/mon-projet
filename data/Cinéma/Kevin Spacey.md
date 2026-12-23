@@ -20,6 +20,11 @@ indice_5 :
   - Baby Driver
 indice_6 : 
   - L.A. Confidential
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Les Oscars, Usual Suspects, American Beauty et House of Cards rendent Kevin Spacey fréquemment identifiable, malgré une actualité controversée."
 revue_claude: 2026-12-15

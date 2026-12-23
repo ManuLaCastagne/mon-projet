@@ -23,6 +23,11 @@ indice_6 :
   - squelettes
 questions:
  - A quel peintre belge, né en 1897, dont un musée lui est consacré à Saint-Idesbald, doit-on la toile "La Robe de mariée"?
+nationalite:
+  - "Belgique"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Delvaux est un peintre surréaliste belge important, mais moins fréquent que les grandes figures du mouvement comme Dalí ou Magritte."
 revue_claude: 2026-12-23

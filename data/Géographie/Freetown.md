@@ -22,6 +22,9 @@ indice_5 :
   - fondée en 1792
 indice_6 : 
   - Krio
+pays:
+  - "Sierra Leone"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine identifiable grâce à son histoire liée aux esclaves libérés, mais moins fréquente que les grandes capitales mondiales."
 revue_claude: 2026-12-18

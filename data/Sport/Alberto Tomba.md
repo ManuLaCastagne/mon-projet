@@ -20,6 +20,12 @@ indice_6 :
   - Années 1980-1990
 questions:
  - En 1988, lors des Jeux d'hiver, quel skieur italien était surnommé la Bomba ?
+nationalite:
+  - "Italie"
+metier:
+  - "skieur"
+  - "sportif"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grand champion olympique de ski alpin, régulièrement associé à l’Italie, aux Jeux d’hiver et aux disciplines techniques."
 revue_claude: 2026-12-12

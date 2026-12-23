@@ -19,6 +19,12 @@ indice_5:
   - élégance intemporelle
 indice_6:
   - marque de luxe
+nationalite:
+  - "France"
+metier:
+  - "modiste"
+  - "designer"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Coco Chanel est une figure incontournable de la mode, de la parfumerie, de l'émancipation vestimentaire et de la culture française."
 revue_claude: 2026-12-01

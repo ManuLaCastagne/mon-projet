@@ -20,6 +20,11 @@ indice_6 :
   - vous avez dit culte ?
 questions:
  - Quel animateur d'émissions télévisées a notamment présenté la météo, le jeu "Harry" et plus...
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Animateur et ancien présentateur météo identifiable par le public français, mais rarement une réponse prioritaire de quiz."
 revue_claude: 2026-12-22

@@ -18,6 +18,11 @@ indice_5 :
   - Moi
 indice_6 : 
   - Malala
+nationalite:
+  - "Pakistan"
+metier:
+  - "militante"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Militante, lauréate du Nobel et symbole de l’éducation des filles, elle revient régulièrement dans les quiz contemporains."
 revue_claude: 2026-12-06

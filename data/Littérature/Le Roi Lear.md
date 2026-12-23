@@ -22,6 +22,9 @@ indice_6 :
   - lignées royales
 questions:
  - Dans quel drame de William Shakespeare s'achevant sur les mots "nous ne vivrons jamais si longtemps", un vieux souverain provoque-t-il une guerre fratricide ?
+auteur:
+  - "[[William Shakespeare]]"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Tragédie shakespearienne majeure, fréquemment interrogée par ses personnages, son intrigue, ses thèmes et ses adaptations."
 revue_claude: 2026-12-09

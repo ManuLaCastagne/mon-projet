@@ -20,6 +20,11 @@ indice_6 :
   - proche de Napoléon Bonaparte
 questions:
  - Qui était surnommé "le brave des braves" en 1815 parce qu'il ne voulait pas qu'on bande ses yeux pendant son exécution ?
+nationalite:
+  - "France"
+metier:
+  - "officier"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Maréchal emblématique de Napoléon, régulièrement associé à la retraite de Russie, Waterloo et son exécution."
 revue_claude: 2026-12-11

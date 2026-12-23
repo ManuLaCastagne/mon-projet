@@ -22,6 +22,12 @@ indice_6 :
   - swing
 questions:
  - Le succès grâce à mon style vocal burlesque mêlant argot et onomatopées, je suis l'interprète de "Minnie the Moocher" et "Jumping Jive". Portant dans mon pseudo l'abréviation de mon prénom Cabell...
+nationalite:
+  - "États-Unis"
+metier:
+  - "chef"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure notable du jazz et du swing, exploitable autour du scat, de Minnie the Moocher et de la culture afro-américaine, mais moins incontournable que les grands noms du genre."
 revue_claude: 2026-12-19

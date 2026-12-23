@@ -24,6 +24,9 @@ indice_6 :
   - 2003
 questions:
  - Quel barrage de Chine établi sur le Yang Tsi Kiang, dont les impacts négatifs sur l'environnement pose problème, est le plus puissant du monde ?
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Ouvrage mondialement connu permettant des questions d’ingénierie, d’énergie, d’environnement, de Chine et de déplacements de population."
 revue_claude: 2026-12-04

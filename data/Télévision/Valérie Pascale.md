@@ -20,6 +20,12 @@ indice_6 :
   - animatrice de Téléshopping
 questions:
  - Qui comme Pierre Dhostel a animé le Téléachat ?
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Ancienne animatrice et Miss France, aujourd'hui relativement périphérique dans la culture générale et les quiz télévisés."
 revue_claude: 2026-12-22

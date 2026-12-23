@@ -22,6 +22,12 @@ indice_6 :
   - Astérix et Obélix
 questions:
  - En 2019, dans le film "Au nom de la terre" d'Edouard Bergeon, quel acteur incarne un agriculteur qui peine à faire vivre son exploitation?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur-réalisateur français populaire, associé à plusieurs succès, au cinéma contemporain et aux 24 Heures du Mans."
 revue_claude: 2026-11-23

@@ -18,6 +18,9 @@ indice_5:
   - Golfe du Morbihan
 indice_6:
   - Pointe du Raz
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: La Bretagne est une référence incontournable des quiz francophones, mobilisable en histoire, géographie, culture, légendes, gastronomie et patrimoine.
 revue_claude: 2026-12-08

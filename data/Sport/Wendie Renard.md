@@ -20,6 +20,11 @@ indice_6 :
   - Trophée des Championnes
 questions:
  - En 2020, quelle footballeuse martiniquaise, ayant remporté 7 Ligue des champions avec Lyon, a été désignée meilleure défenseuse de la saison...
+nationalite:
+  - "France"
+metier:
+  - "footballeuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitaine emblématique du football féminin français et lyonnais, connue mais encore moins présente que les grandes vedettes masculines."
 ---

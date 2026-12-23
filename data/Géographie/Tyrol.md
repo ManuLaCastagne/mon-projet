@@ -22,6 +22,10 @@ indice_6 :
   - yodel
 questions:
  - Quel région de l'Ouest de l'Autriche a pour capitale Innsbruck ?
+pays:
+  - "Autriche"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Le Tyrol est un repère alpin classique, utile pour l’histoire austro-italienne, les paysages et les sports d’hiver."
 revue_claude: 2026-12-08

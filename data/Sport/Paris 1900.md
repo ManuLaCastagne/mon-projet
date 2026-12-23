@@ -17,6 +17,9 @@ indice_5:
   - Art Nouveau
 indice_6:
   - première pierre du Petit Palais
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Année particulièrement rentable grâce au croisement entre Jeux olympiques, Exposition universelle, Belle Époque et débuts du métro parisien."
 ---

@@ -22,6 +22,9 @@ indice_6 :
   - Quai de Seine
 questions:
  - En 2021, quel chanteur interprète le titre "Bateaux-Mouches", inspiré d'un travail qu'il a fait...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste contemporain identifiable par «The Cure» et son mélange de rap et de chanson, mais encore peu installé dans les quiz classiques."
 ---

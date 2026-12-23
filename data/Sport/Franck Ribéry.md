@@ -20,6 +20,11 @@ indice_6 :
   - Galatasaray
 questions:
  - Quel footballeur français, natif de Boulogne-sur-Mer...
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Footballeur français très connu, régulièrement associé au Bayern, à l'équipe de France et à plusieurs faits médiatiques, mais moins incontournable que les légendes historiques du football."
 ---

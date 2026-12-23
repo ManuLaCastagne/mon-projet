@@ -20,6 +20,9 @@ indice_6 :
   - Cardinal de Rohan
 questions:
  - Causé par le souhait du cardinal de Rohan d'améliorer ses relations avec la reine, je contribuai à déconsidérer Marie-Antoinette. Affaire d'escroquerie, ayant eu pour objet une parure de diamants, je suis…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Affaire très classique, à la croisée de Marie-Antoinette, de la monarchie, de l’opinion publique et des causes de la Révolution."
 revue_claude: 2026-12-06

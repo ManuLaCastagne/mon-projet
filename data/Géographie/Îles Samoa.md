@@ -20,6 +20,10 @@ indice_5 :
   - Upolu et Savai'i
 indice_6 : 
   - population polynésienne
+pays:
+  - "Samoa"
+  - "Samoa américaines"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Sujet de curiosités géographiques autour de la ligne de changement de date et de la conduite à gauche, mais peu fréquent."
 revue_claude: 2026-12-19

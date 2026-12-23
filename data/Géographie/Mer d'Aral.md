@@ -23,6 +23,10 @@ indice_6 :
   - impact environnemental majeur
 questions:
  - Quelle mer intérieure d'Asie centrale, est partagée entre le Kazakhstan et l'Ouzbékistan ?
+pays:
+  - "Kazakhstan"
+  - "Ouzbékistan"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cas emblématique de catastrophe écologique, régulièrement interrogé avec l'Asie centrale, l'irrigation et la désertification."
 revue_claude: 2026-12-17

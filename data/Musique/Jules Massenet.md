@@ -22,6 +22,12 @@ indice_6 :
   - école de composition
 questions:
  - Quelle famille française compte plusieurs célébrités, dont Béatrice, écrivain, Ariane, animatrice de télévision, Jules, compositeur et il y avait Béatrice, écrivain ?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "professeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Compositeur français important de l’opéra, régulièrement associé à Manon, Thaïs et à la tradition musicale française."
 revue_claude: 2026-12-09

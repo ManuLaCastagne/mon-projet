@@ -20,6 +20,11 @@ indice_6 :
   - Honfleur
 questions:
  - Ayant raconté mon expérience de la guerre dans le livre "Béret vert", j'avais persuadé mes supérieurs de créer une unité de fusiliers marins dont j'avais pris le commandement. Officier dont le commando de Français ayant  débarqué parmi les premiers le 6 juin 1944 en Normandie...
+nationalite:
+  - "France"
+metier:
+  - "officier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Héros français du Débarquement, régulièrement associé aux commandos Kieffer et à la participation française à la Libération."
 ---

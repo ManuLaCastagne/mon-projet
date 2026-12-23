@@ -25,6 +25,12 @@ indice_6 :
   - Période bleue
 questions:
  - En 1905, à quel peintre espagnol doit-on la toile "Les Noces de Pierrette" réalisée pendant sa période bleue?
+nationalite:
+  - "Espagne"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Picasso est une figure universelle, exploitable en cubisme, peinture, guerre, biographies, périodes artistiques et culture du XXe siècle."
 verifie_cm034: "2026-11-25"

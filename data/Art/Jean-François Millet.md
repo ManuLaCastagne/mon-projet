@@ -23,6 +23,11 @@ indice_6 :
   - 19ème siècle
 questions:
  - Quel peintre auteur du "Semeur" en 1851 s'est inspiré de son Cotentin natal ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Millet est fréquemment associé au réalisme rural, à Barbizon, aux Glaneuses, à L’Angélus et à son influence sur Van Gogh."
 revue_claude: 2026-12-06

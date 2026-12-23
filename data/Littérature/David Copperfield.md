@@ -22,6 +22,11 @@ indice_6 :
   - maturité et éducation
 questions:
  - Dans quel roman publié vers 1850 Charles Dickens évoque-t-il sa jeunesse au travers  d'un personnage  placé entre les mains d'un tuteur cruel ?
+auteur:
+  - "[[Charles Dickens]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grand classique de Dickens, fréquemment associé au roman moderne, à l’époque victorienne et à plusieurs personnages célèbres."
 revue_claude: 2026-11-26

@@ -22,6 +22,11 @@ indice_6 :
   - La Chasse
 questions:
  - J'ai joué dans "Royal Affair" et "Michael Kohlhaas". Incarnant des personnages inquiétants dans "Hannibal" et "Casino Royale",  je suis...
+nationalite:
+  - "royaume de Danemark"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur international aisément relié à Hannibal, Star Wars, James Bond et au cinéma danois contemporain."
 revue_claude: 2026-11-24

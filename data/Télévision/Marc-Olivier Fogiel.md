@@ -20,6 +20,12 @@ indice_6 :
   - animateur de radio
 questions:
  - Quel animateur au prénom composé rare a présenté l'émission On ne peut pas plaire à tout le monde?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur de radio"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Animateur et producteur important du paysage audiovisuel français, associé à plusieurs émissions d'interview et de débat."
 revue_claude: 2026-12-22

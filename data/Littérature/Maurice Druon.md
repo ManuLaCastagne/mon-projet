@@ -18,6 +18,12 @@ indice_5 :
   - Prix Goncourt
 indice_6 : 
   - Histoire de France
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur des Rois maudits et du Chant des Partisans, utile pour la littérature, la Résistance, la politique culturelle et l’Académie française."
 revue_claude: 2026-12-20

@@ -20,6 +20,12 @@ indice_6 :
   - Stade Français
 questions:
  - Quel ancien rugbyman, talonneur à Bègles et au Stade Français, est désormais un comédien qui anime...
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "joueur de rugby à xv"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Son parcours de rugbyman, d’acteur et d’animateur offre plusieurs angles, surtout dans les quiz français."
 revue_claude: 2026-12-07

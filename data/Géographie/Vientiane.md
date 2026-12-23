@@ -22,6 +22,9 @@ indice_5 :
   - langue lao
 indice_6 : 
   - Wat Si Saket
+pays:
+  - "Laos"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Laos utile pour la géographie de l’Asie du Sud-Est, le Mékong et la culture bouddhique, mais relativement spécialisée."
 revue_claude: 2026-12-18

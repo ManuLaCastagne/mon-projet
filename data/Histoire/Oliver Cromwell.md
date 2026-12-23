@@ -22,6 +22,13 @@ indice_6 :
   - révolution anglaise
 questions:
  - A sa mort, en 1658, quel homme d'Etat anglais...
+nationalite:
+  - "Commonwealth d'Angleterre"
+  - "Royaume-Uni"
+metier:
+  - "politique"
+  - "chef militaire"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la guerre civile anglaise et de l’abolition de la monarchie, ouvrant sur la politique, la religion et l’histoire britannique."
 ---

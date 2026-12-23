@@ -20,6 +20,12 @@ indice_6 :
   - partisan de la lutte contre le réchauffement climatique
 questions:
  - En 2006, quel homme politique américain présente les dangers du réchauffement climatique dans le documentaire intitulé "Une vérité qui dérange" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "climatique"
+  - "politique"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Son rôle de vice-président, l’élection de 2000 et son engagement climatique fournissent plusieurs angles classiques, sans en faire une figure historique fondamentale."
 ---

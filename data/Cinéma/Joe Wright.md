@@ -17,6 +17,11 @@ indice_5:
   - Orgueil
 indice_6:
   - romance
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Joe Wright est un réalisateur reconnu pour quelques films marquants, mais il reste moins fréquent et moins transversal qu'une grande figure du cinéma."
 revue_claude: 2026-12-21

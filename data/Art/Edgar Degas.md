@@ -23,6 +23,12 @@ indice_6 :
   - peintre français
 questions:
  - Au Salon de 1881, quel artiste présente la version définitive de sa sculpture "Petite Danseuse de 14 ans"...
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Degas est incontournable pour l'impressionnisme, les danseuses, les pastels, les courses hippiques et la modernité picturale."
 revue_claude: 2026-12-10

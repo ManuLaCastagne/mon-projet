@@ -22,6 +22,9 @@ indice_6 :
   - humour corse
 questions:
  - En 2004, quelle comédie policière, dans laquelle Christian Clavier incarne Jack Palmer, constitue l'adaptation...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française populaire liée à Jean Reno, Christian Clavier et à la Corse, mais d'importance culturelle relativement modeste."
 revue_claude: 2026-11-24

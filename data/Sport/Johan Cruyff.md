@@ -20,6 +20,12 @@ indice_6 :
   - Entraîneur légendaire
 questions:
  - Dans les années 70, quel footballeur néerlandais a été le premier à recevoir à trois reprises le ballon d'or ?
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Cruyff est une figure incontournable du football mondial, liée au football total, à l’Ajax, au Barça, au Ballon d’Or et à la tactique moderne."
 revue_claude: 2026-12-12

@@ -25,6 +25,11 @@ indice_6 :
   - Paris
 questions:
  - En 2006, quel best-seller de Muriel Barbery met en scène une concierge...
+auteur:
+  - "[[Muriel Barbery]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Succès littéraire français identifiable par son intrigue et son adaptation, mais encore trop récent pour être une référence incontournable."
 revue_claude: 2026-11-30

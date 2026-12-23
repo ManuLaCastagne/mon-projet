@@ -23,6 +23,9 @@ indice_6 :
   - quartier de la Bastille
 questions:
  - Quel théâtre lyrique parisien, créé par Carlos Ott, est accessible par un large escalier enjambé par un portique revêtu de marbre gris ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "L’Opéra Bastille est un repère culturel parisien associé à l’architecture contemporaine, à l’opéra et au bicentenaire de 1989."
 ---

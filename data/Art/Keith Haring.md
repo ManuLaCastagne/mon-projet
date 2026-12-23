@@ -23,6 +23,9 @@ indice_6 :
   - Crack is Wack mural à New York
 questions:
  - Dans les années 80,  quel artiste américain reconnaissable à ses couleurs vives soulignées d'un trait noir a recouvert de graffitis  les panneaux du métro  de New York ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Haring est une figure très identifiable du street art, avec des liens rentables vers le métro new-yorkais, l’activisme et la culture populaire."
 revue_claude: 2026-12-23

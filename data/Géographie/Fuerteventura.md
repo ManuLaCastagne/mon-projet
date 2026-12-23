@@ -21,6 +21,9 @@ indice_5 :
   - Plage de Sotavento
 indice_6 : 
   - Volcans de Fuerteventura
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Île canarienne assez connue, mobilisable en géographie, tourisme, sports nautiques et environnement."
 revue_claude: 2026-11-25

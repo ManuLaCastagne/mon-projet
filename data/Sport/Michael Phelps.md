@@ -20,6 +20,11 @@ indice_6 :
   - Athlète olympique
 questions:
  - Entre 2004 et 2016, quel nageur américain a établi un record en remportant 28 médailles...
+nationalite:
+  - "États-Unis"
+metier:
+  - "nageur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Détenteur de records olympiques historiques, il constitue un marronnier majeur des quiz sur la natation et les Jeux."
 ---

@@ -21,6 +21,11 @@ indice_5:
   - histoire d'amour controversée
 indice_6:
   - lycéenne et professeur
+realisateur:
+  - "[[Jean-Claude Brisseau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Film français connu pour Vanessa Paradis et son sujet controversé, mais qui fournit peu de connaissances réutilisables."
 revue_claude: 2026-12-16

@@ -20,6 +20,12 @@ indice_5:
   - No Country for Old Men
 indice_6:
   - auteur américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Écrivain américain contemporain majeur, relié à plusieurs romans célèbres, au western, au cinéma et au prix Pulitzer, mais moins universel que les classiques anciens."
 revue_claude: 2026-12-20

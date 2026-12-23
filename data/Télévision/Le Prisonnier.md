@@ -18,6 +18,9 @@ indice_5 :
   - Rover
 indice_6 : 
   - Je ne suis pas un numéro, je suis un homme libre !
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Série britannique culte et intellectuellement marquante, fréquemment mobilisée pour ses thèmes, son univers et son personnage Numéro 6."
 revue_claude: 2026-12-10

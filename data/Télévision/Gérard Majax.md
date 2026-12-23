@@ -18,6 +18,11 @@ indice_5 :
   - invité de nombreuses émissions
 indice_6 : 
   - illusionniste français
+nationalite:
+  - "France"
+metier:
+  - "prestidigitateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Illusionniste populaire de la télévision française, associé à plusieurs émissions et à l'histoire de la magie médiatisée."
 revue_claude: 2026-12-21

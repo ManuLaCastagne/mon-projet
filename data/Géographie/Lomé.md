@@ -22,6 +22,9 @@ indice_5 :
   - marché des féticheurs
 indice_6 : 
   - université de Lomé
+pays:
+  - "Togo"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un État d’Afrique de l’Ouest assez peu interrogé, principalement utile pour identifier le Togo et son littoral."
 revue_claude: 2026-11-25

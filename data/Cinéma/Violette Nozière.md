@@ -25,6 +25,12 @@ indice_6 :
   - Paris des années 30
 questions:
  - En 1978, dans quel film de Claude Chabrol, Isabelle Huppert est-elle une jeune femme acccusée de parricide ?
+realisateur:
+  - "[[Claude Chabrol]]"
+pays:
+  - "Canada"
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de Chabrol fondé sur une affaire criminelle célèbre, utile par Huppert, le fait divers et le cinéma français, mais de portée limitée."
 revue_claude: 2026-11-25

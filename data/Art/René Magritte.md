@@ -23,6 +23,12 @@ indice_6 :
   - peintre belge
 questions:
  - A quel peintre et dessinateur belge, mort à Bruxelles, à qui on doit la toile surréaliste baptisée "Ceci n'est pas une pipe" ?
+nationalite:
+  - "Belgique"
+metier:
+  - "peintre"
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Magritte est un représentant majeur du surréalisme, reconnaissable par plusieurs œuvres emblématiques et de nombreuses références culturelles."
 revue_claude: 2026-12-05

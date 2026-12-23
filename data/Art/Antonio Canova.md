@@ -23,6 +23,11 @@ indice_6 :
   - marbre
 questions:
  - De quel sculpteur italien, né en 1757, Louvre conserve-t-il les statues "L'Amour et Psyché" ainsi que "Psyché ranimée par le baiser de l'Amour" ?
+nationalite:
+  - "république de Venise"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Principal sculpteur du néoclassicisme, associé à Napoléon, au Louvre et à plusieurs œuvres très célèbres comme Psyché et Cupidon."
 revue_claude: 2026-12-10

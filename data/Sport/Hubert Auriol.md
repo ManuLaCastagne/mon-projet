@@ -20,6 +20,11 @@ indice_6 :
   - Afrique
 questions:
  - Découvrant la moto trial et m'engageant dans la compétition dès 73, j'ai été le premier pilote à remporter le Paris-Dakar...
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure historique du Paris-Dakar, exploitable via ses victoires en moto et en auto ainsi que sa direction du rallye."
 ---

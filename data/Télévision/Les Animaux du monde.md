@@ -20,6 +20,9 @@ indice_6 :
   - habitats
 questions:
  - Michel Klein. Illustrée par une musique de Daniel Faure et Jean Musy, je suis célèbre pour mon générique en dessin animé montrant des pingouins, un lion et un toucan.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Documentaire animalier historique et populaire, intéressant pour la télévision française, Frédéric Rossif, Vangelis et la conservation."
 revue_claude: 2026-12-22

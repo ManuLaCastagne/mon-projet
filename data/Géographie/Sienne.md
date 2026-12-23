@@ -1,4 +1,7 @@
 ---
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ville artistique et historique majeure, notamment connue pour la Piazza del Campo et le Palio."
 ---

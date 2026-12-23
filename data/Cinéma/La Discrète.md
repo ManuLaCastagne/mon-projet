@@ -22,6 +22,9 @@ indice_6 :
   - Théâtre et littérature
 questions:
  - En 1990, dans quel film de Christian Vincent, Fabrice Luchini séduit-il une femme...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Film apprécié de la critique et lié à Luchini et aux César, mais trop confidentiel pour constituer une priorité généraliste."
 ---

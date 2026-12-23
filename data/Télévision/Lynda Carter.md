@@ -18,6 +18,12 @@ indice_5 :
   - série télévisée
 indice_6 : 
   - tenue étoilée
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice durablement associée à Wonder Woman, référence de la culture super-héroïque et de la télévision américaine classique."
 revue_claude: 2026-12-10

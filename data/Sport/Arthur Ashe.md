@@ -20,6 +20,11 @@ indice_6 :
   - AIDS activism
 questions:
  - Quel joueur de tennis américain, disparu en 1993, a laissé son nom au court central du tournoi de Flushing Meadows?
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand champion de tennis et figure des droits civiques, fréquemment exploitable dans des questions sportives et historiques."
 revue_claude: 2026-12-12

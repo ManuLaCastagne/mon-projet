@@ -22,6 +22,11 @@ indice_6 :
   - Les Neiges du Kilimandjaro
 questions:
  - En 1966, quel artiste français atteint le sommet des hit-parades avec la chanson "La plage aux romantiques"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteur associé à un tube francophone identifiable, mais dont la carrière offre peu d’angles prioritaires pour la culture générale."
 revue_claude: 2026-12-19

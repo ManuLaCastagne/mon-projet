@@ -21,6 +21,9 @@ indice_6:
   - années 60
 questions:
   - Dans quelle série télé américaine, diffusée dès 1966 en France, Jean-Pierre Stevens est-il souvent ensorcelé par sa belle-mère, Endora?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Sitcom américaine emblématique, aisément interrogée par Samantha, Endora, son générique, ses acteurs et son concept de sorcière."
 revue_claude: 2026-12-05

@@ -22,6 +22,12 @@ indice_6 :
   - La voix de l'exil
 questions:
  - Quelle chanteuse cubaine disparue en 2003, ayant enregistré 8 albums avec Tito Puente, a été  la reine de la salsa ?
+nationalite:
+  - "Cuba"
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Icône internationale de la salsa, permettant des questions sur Cuba, les musiques latines, ses chansons et son surnom de Reine de la salsa."
 revue_claude: 2026-12-19

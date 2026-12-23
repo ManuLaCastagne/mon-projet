@@ -20,6 +20,11 @@ indice_5:
   - Reine du crime
 indice_6:
   - Roman policier
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Agatha Christie est une figure incontournable du roman policier, avec des personnages, œuvres, adaptations et records très fréquemment questionnés."
 ---

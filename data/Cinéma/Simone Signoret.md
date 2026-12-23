@@ -20,6 +20,11 @@ indice_5:
   - Montand
 indice_6:
   - La Vie devant soi
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Figure centrale du cinéma français, première Française oscarisée et épouse d’Yves Montand, elle offre de nombreux repères réutilisables.
 revue_claude: 2026-12-15

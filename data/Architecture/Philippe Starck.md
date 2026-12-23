@@ -20,6 +20,11 @@ indice_6 :
   - contribution au design de l'hôtel Mama Shelter
 questions:
  - A quel designer français, né en 1949, François Mitterrand a-t-il commandé un salon-bibliothèque et une chambre pour décorer les appartements privés de l'Elysée?
+nationalite:
+  - "France"
+metier:
+  - "designer"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Designer très connu, exploitable par ses créations, ses aménagements et la culture populaire, malgré une importance historique modérée."
 revue_claude: 2026-12-02

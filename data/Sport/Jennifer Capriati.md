@@ -20,6 +20,11 @@ indice_6 :
   - Come-back 2001
 questions:
  - En 2001, quelle joueuse de tennis américaine, ayant arrêté sa carrière de 93 à 96, remporte l'Open d'Australie...
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ses débuts précoces, son titre olympique et ses Grands Chelems fournissent plusieurs questions classiques de tennis."
 revue_claude: 2026-12-12

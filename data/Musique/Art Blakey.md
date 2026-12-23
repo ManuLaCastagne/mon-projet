@@ -20,6 +20,11 @@ indice_5:
   - Formation de nombreux jeunes talents
 indice_6:
   - Album Moanin'
+nationalite:
+  - "États-Unis"
+metier:
+  - "batteur de jazz"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Art Blakey est un grand nom du jazz, principalement interrogé à travers les Jazz Messengers et ses musiciens associés."
 revue_claude: 2026-12-19

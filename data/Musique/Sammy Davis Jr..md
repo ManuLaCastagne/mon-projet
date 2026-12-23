@@ -24,6 +24,12 @@ questions:
  - Quel chanteur et acteur afro-américain a imité sur scène de nombreux artistes dont Maurice Chevalier ?
 aliases:
   - Sammy Davis
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Membre du Rat Pack et artiste polyvalent, il permet des questions sur la musique, le cinéma, le spectacle et l'histoire culturelle afro-américaine."
 revue_claude: 2026-11-25

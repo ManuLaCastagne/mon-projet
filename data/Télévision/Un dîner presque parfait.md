@@ -19,6 +19,9 @@ indice_5 :
   - repas et animation
 indice_6 : 
   - voix off hilare
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Émission populaire au concept immédiatement reconnaissable, régulièrement citée dans les quiz de télévision et de cuisine."
 revue_claude: 2026-12-05

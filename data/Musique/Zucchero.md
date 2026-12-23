@@ -22,6 +22,12 @@ indice_6 :
   - Diamante
 questions:
  - Quel chanteur italien, interprète "Diavolo in Me" et en duo "Senza una Donna" avec Paul Young ?
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur italien connu pour ses collaborations et son succès international, mais seulement occasionnel dans les quiz généralistes."
 ---

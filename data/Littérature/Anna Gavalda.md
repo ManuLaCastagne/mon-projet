@@ -22,6 +22,12 @@ indice_6 :
   - Des vies en mieux
 questions:
  - Quelle romancière confie à une jeune célibataire le rôle de la narratrice dans "Echappées belles" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Écrivaine contemporaine assez connue en France, mais ses œuvres restent relativement peu fréquentes dans les quiz généralistes."
 revue_claude: 2026-12-21

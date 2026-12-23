@@ -22,6 +22,11 @@ indice_6 :
   - Décédée à 24 ans
 questions:
  - Avant de mourir à 24 ans, quelle compositrice française dicte son œuvre "Pie Jesu" à sa sœur Nadia ?
+nationalite:
+  - "France"
+metier:
+  - "compositrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Compositrice française majeure et première femme lauréate du Prix de Rome, souvent mobilisée dans les questions sur la musique et la place des femmes."
 revue_claude: 2026-12-04

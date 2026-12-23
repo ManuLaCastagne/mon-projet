@@ -20,6 +20,11 @@ indice_5:
   - réalisateur canadien
 indice_6:
   - drame psychologique
+realisateur:
+  - "[[Xavier Dolan]]"
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film important dans la carrière de Xavier Dolan et associé à Cannes et à son format carré, mais encore relativement spécialisé."
 ---

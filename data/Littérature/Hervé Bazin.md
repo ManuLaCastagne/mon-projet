@@ -22,6 +22,11 @@ indice_6 :
   - Les Bienheureux de la Désolation
 questions:
  - Qui s'inspire de sa mère pour écrire "Vipère au poing" en 1949 ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français associé à Vipère au poing et au personnage de Folcoche, repère classique mais relativement circonscrit."
 revue_claude: 2026-11-30

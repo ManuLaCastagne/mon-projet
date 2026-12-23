@@ -22,6 +22,11 @@ indice_6:
   - début du XXe siècle
 questions:
   - En 1922, dans quelle nouvelle de Stefan Zweig une femme révèle-t-elle à un homme via une lettre la passion qu'elle lui a toujours vouée?
+auteur:
+  - "[[Stefan Zweig]]"
+pays:
+  - "Autriche"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Nouvelle très connue de Zweig, régulièrement associée à l’amour obsessionnel, à la forme épistolaire et à ses adaptations."
 revue_claude: 2026-12-05

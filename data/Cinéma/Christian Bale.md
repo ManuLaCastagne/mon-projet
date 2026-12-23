@@ -20,6 +20,12 @@ indice_5:
   - Méthode de l'Actor's Studio
 indice_6:
   - The Dark Knight
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur majeur du cinéma contemporain, particulièrement rentable grâce à ses transformations, Batman, les Oscars et de nombreux films."
 revue_claude: 2026-12-14

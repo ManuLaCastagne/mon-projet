@@ -22,6 +22,11 @@ indice_6 :
   - Claude Brasseur
 questions:
  - En 1980, dans quel film de Francis Girod inspiré de l'affaire Marthe Hanau Romy Schneider est-elle à la tête…
+realisateur:
+  - "[[Francis Girod]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Film associé à Romy Schneider, Francis Girod et aux Années folles, mais moins présent dans les quiz que les grands classiques français."
 revue_claude: 2026-11-24

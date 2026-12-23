@@ -23,6 +23,12 @@ indice_6 :
   - musée d'Orsay
 questions:
  - Quel peintre français, né en 1867, surnommé par ses amis "le nabi  "très japonard", est l'un des coloristes  post-impressionnistes  les plus subtiles ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Peintre important des Nabis et de la couleur moderne, Bonnard apparaît régulièrement mais demeure moins incontournable que les grands maîtres canoniques."
 revue_claude: 2026-12-23

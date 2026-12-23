@@ -22,6 +22,11 @@ indice_6 :
   - Stax Records
 questions:
  - En 1967, quel chanteur de soul américain interprète "Sitting on the Dock of the Bay", trois jours avant de disparaître dans un accident d'avion ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la soul américaine, associée à des chansons, albums, événements biographiques et distinctions souvent quizables."
 ---

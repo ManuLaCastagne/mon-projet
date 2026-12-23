@@ -20,6 +20,12 @@ indice_5:
   - Comédie-Française
 indice_6:
   - 1664
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Dramaturge français incontournable, dont les pièces, personnages, citations et liens avec le règne de Louis XIV alimentent de nombreux quiz."
 revue_claude: 2026-12-19

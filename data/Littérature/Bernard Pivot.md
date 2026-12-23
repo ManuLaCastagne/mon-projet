@@ -22,6 +22,12 @@ indice_6 :
   - Académie Goncourt
 questions:
  - En janvier 2021, quel journaliste et homme de télévision, ancien président de l'Académie Goncourt, a publié l'ouvrage "... Mais la vie continue"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Animateur emblématique de la vie littéraire française, associé à Apostrophes, au Goncourt et à la célèbre dictée."
 revue_claude: 2026-12-20

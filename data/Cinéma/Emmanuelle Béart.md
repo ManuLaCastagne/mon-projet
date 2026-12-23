@@ -22,6 +22,11 @@ indice_6 :
   - Mission  Impossible
 questions:
  - Quelle actrice française retrouve-t-on à l'affiche des films de Claude Sautet  "Nelly et Monsieur Arnaud" et "Un coeur en hiver". Magnifique film avec Daniel Auteuil ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française très connue, utile pour Manon des sources, Mission impossible et le cinéma d’auteur, mais avec un nombre d’angles limité."
 revue_claude: 2026-11-24

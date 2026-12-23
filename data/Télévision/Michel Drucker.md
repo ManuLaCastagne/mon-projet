@@ -18,6 +18,12 @@ indice_5 :
   - a souvent reçu des personnalités du monde artistique
 indice_6 : 
   - a débuté sa carrière en tant que journaliste sportif
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Figure incontournable de la télévision française depuis les années 1960, associée à de nombreuses émissions et à une carrière exceptionnellement longue."
 revue_claude: 2026-12-21

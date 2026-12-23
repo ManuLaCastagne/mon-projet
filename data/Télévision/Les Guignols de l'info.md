@@ -20,6 +20,9 @@ indice_6 :
   - Philippe Gildas
 questions:
  - De 1988 à 2018, quelle émission initialement intitulée "les Arènes de l'info"...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Institution de la satire française, exploitable sous les angles de la politique, des marionnettes, de Canal+ et de nombreuses imitations."
 revue_claude: 2026-12-10

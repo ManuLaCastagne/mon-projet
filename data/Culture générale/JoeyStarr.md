@@ -4,6 +4,12 @@ tags:
   - Années_2020
   - Royauté
 date: 2020
+nationalite:
+  - "France"
+metier:
+  - "rappeur"
+  - "acteur"
+identite: a_verifier
 ---
 
 ###### Questions

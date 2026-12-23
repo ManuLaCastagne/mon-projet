@@ -18,6 +18,9 @@ indice_5 :
   - Ségrégation scolaire à Little Rock
 indice_6 : 
   - Exploitation des ressources naturelles
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "État américain surtout rentable par Little Rock et la déségrégation, avec une présence limitée dans les quiz généralistes."
 revue_claude: 2026-11-25

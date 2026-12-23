@@ -20,6 +20,12 @@ indice_5 :
   - Leonardo DiCaprio
 indice_6 : 
   - Rose DeWitt Bukater
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Actrice mondialement connue grâce à Titanic et à une carrière récompensée, permettant de nombreuses questions de cinéma."
 revue_claude: 2026-11-23

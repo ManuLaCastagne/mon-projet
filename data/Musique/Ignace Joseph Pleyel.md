@@ -22,6 +22,12 @@ indice_6 :
   - influence sur la musique classique du XIXe siècle
 questions:
  - En 1808, quel compositeur autrichien fonde à Paris une fabrique de pianos?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "éditeur"
+identite: a_verifier
 culture_g_score: 30
 culture_g_justification: "Compositeur, éditeur et facteur de pianos intéressant pour l’histoire musicale, mais trop spécialisé et rarement demandé comme référence autonome."
 revue_claude: 2026-12-04

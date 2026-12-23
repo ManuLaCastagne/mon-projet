@@ -20,6 +20,12 @@ indice_5 :
   - indien
 indice_6 : 
   - transformation numérique
+nationalite:
+  - "Inde"
+  - "États-Unis"
+metier:
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dirigeant technologique contemporain régulièrement cité, mais dont les angles de quiz restent surtout liés à Microsoft et à l'économie numérique."
 ---

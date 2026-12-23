@@ -20,6 +20,11 @@ indice_5:
   - film des années 90
 indice_6:
   - road movie
+realisateur:
+  - "[[David Lynch]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Film culte de David Lynch et Palme d'or, exploitable par ses acteurs, son réalisateur et son esthétique, mais plutôt cinéphile."
 revue_claude: 2026-12-15

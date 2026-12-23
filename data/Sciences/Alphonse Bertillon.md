@@ -20,6 +20,11 @@ indice_6 :
   - Photographie judiciaire
 questions:
  - En 1879, quel scientifique français crée un système d'identification des criminels par leurs mensurations, connu sous le nom de bertillonnage?
+nationalite:
+  - "France"
+metier:
+  - "criminologue"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pionnier de l’identification judiciaire, utile pour des questions sur la police scientifique, l’anthropométrie et les débuts de la criminalistique."
 ---

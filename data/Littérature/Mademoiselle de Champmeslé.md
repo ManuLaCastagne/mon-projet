@@ -22,6 +22,11 @@ indice_6 :
   - Rouen
 questions:
  - Quelle tragédienne française, née à Rouen en 1642, a inspiré à Racine toutes les grandes héroïnes de ses pièces?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Actrice importante dans l’histoire du théâtre racinien, mais son identification et ses rôles restent des connaissances assez spécialisées."
 revue_claude: 2026-11-30

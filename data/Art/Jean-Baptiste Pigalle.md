@@ -23,6 +23,11 @@ indice_6 :
   - collaborateur de Jacques-Germain Soufflot
 questions:
  - A quel scuplteur français, dont le nom a été donné à un quartier parisien, doit-on notamment une statue de Voltaire et un buste de Diderot ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Sculpteur français notable du XVIIIe siècle et éponyme de la place Pigalle, il reste néanmoins une référence artistique assez spécialisée."
 revue_claude: 2026-12-06

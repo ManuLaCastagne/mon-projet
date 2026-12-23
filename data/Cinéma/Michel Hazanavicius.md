@@ -18,6 +18,12 @@ indice_5 :
   - Bérénice Bejo
 indice_6 : 
   - Oscar du meilleur réalisateur
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste français bien établi grâce à The Artist, OSS 117, les Oscars et la renaissance du cinéma muet."
 revue_claude: 2026-12-15

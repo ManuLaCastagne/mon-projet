@@ -23,6 +23,12 @@ indice_6 :
   - Artiste allemand
 questions:
  - Quel artiste allemand, protagoniste majeur de l'avant-garde à partir de la fin des années 1950 a enveloppé de feutre un piano à queue en 1966?
+nationalite:
+  - "Allemagne"
+metier:
+  - "conceptuel"
+  - "professeur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Beuys offre plusieurs angles sur Fluxus, la performance et l’art conceptuel, mais demeure une référence relativement spécialisée."
 revue_claude: 2026-12-23

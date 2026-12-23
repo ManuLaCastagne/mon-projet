@@ -22,6 +22,12 @@ indice_6 :
   - Surhomme
 questions:
  - Quel philosophe allemand du XIXe siècle, auteur du "Gai savoir"...
+nationalite:
+  - "Allemagne"
+metier:
+  - "philosophe"
+  - "philologue"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Philosophe incontournable, associé à Dieu est mort, au surhomme, au nihilisme et à une influence considérable sur la pensée moderne."
 revue_claude: 2026-12-09

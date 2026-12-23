@@ -24,6 +24,9 @@ indice_6 :
   - randonnée
 questions:
  - Massif montagneux séparé des Vosges par la vallée du Rhin, je dois mon nom à l'aspect sombre...
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Massif allemand classique, exploitable en géographie, contes, tourisme, gastronomie et repères européens."
 revue_claude: 2026-12-17

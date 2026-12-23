@@ -22,6 +22,12 @@ indice_6 :
   - La Mort du loup
 questions:
  - Quel poète dit dans "La mort du Loup"   "Seul le silcence est grand."
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Poète, dramaturge et romancier romantique, Vigny est important mais moins fréquemment mobilisé que les figures centrales du mouvement."
 revue_claude: 2026-12-20

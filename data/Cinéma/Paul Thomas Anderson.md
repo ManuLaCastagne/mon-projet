@@ -20,6 +20,12 @@ indice_5 :
   - The Master
 indice_6 : 
   - films souvent acclamés par la critique
+nationalite:
+  - "États-Unis"
+metier:
+  - "scénariste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Cinéaste américain important et associé à Boogie Nights, There Will Be Blood et Radiohead, mais encore relativement spécialisé pour les quiz généralistes."
 revue_claude: 2026-12-16

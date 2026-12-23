@@ -24,6 +24,9 @@ indice_6 :
   - Parc national de Gunung Halu
 questions:
  - Quelle ville d'Indonésie est célèbre pour sa conférence ayant réuni 29 pays ?
+pays:
+  - "Indonésie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "La conférence de 1955 en fait une référence historique et géopolitique utile, au-delà de sa simple dimension urbaine."
 revue_claude: 2026-12-18

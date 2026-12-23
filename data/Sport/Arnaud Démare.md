@@ -20,6 +20,11 @@ indice_6:
   - Giro d'Italia
 questions:
   - En 2020, quel cycliste aptonyme a remporté son 3ème titre de champion de France sur route ?
+nationalite:
+  - "France"
+metier:
+  - "coureur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: Coureur français reconnu pour ses victoires au sprint, mais encore peu récurrent dans les quiz généralistes.
 ---

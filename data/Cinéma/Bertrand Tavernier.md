@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Président de l'institut Louis-Lumière de Lyon, j'ai été récompensé par 4 Cinéma/César durant ma carrière, dont 2 du meilleur réalisateur en 1976 pour "Que la fête commence..." et en 97 pour "Capitaine Conan". Réalisateur de "Coup de torchon", disparu en mars…
  - En 1984, réalisateur donnant à S. Azéma le rôle d'une femme libre...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur français majeur et historien du cinéma, utile via plusieurs films, Cannes, les César et la culture cinéphile."
 revue_claude: 2026-11-24

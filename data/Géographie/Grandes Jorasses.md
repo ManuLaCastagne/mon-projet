@@ -24,6 +24,10 @@ indice_6 :
   - alpinisme
 questions:
  - Quels sommets du massif du Mont-Blanc situés à la frontière franco-italienne dérive du Jura ?
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sommet alpin prestigieux mais spécialisé, surtout interrogé dans des questions de montagne ou d’alpinisme."
 revue_claude: 2026-11-25

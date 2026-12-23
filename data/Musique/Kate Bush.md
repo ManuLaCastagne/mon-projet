@@ -18,6 +18,11 @@ indice_5 :
   - Cloudbusting
 indice_6 : 
   - This Woman's Work
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste britannique singulière, associée à plusieurs chansons, à l’innovation pop et au regain de popularité de Running Up That Hill."
 revue_claude: 2026-12-09

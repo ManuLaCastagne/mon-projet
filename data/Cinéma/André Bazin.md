@@ -17,6 +17,12 @@ indice_5:
   - mentor de François Truffaut
 indice_6:
   - Cahiers du cinéma
+nationalite:
+  - "France"
+metier:
+  - "critique de cinéma"
+  - "théoricien"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Théoricien fondateur de la critique et de la pensée cinématographiques, important mais assez spécialisé dans les quiz généralistes."
 creation: cm033

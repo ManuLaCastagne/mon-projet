@@ -22,6 +22,12 @@ indice_5:
   - Partenaire de Mick Jagger
 indice_6:
   - Influence blues
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "guitariste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Membre fondateur des Rolling Stones, figure incontournable du rock, exploitable par le groupe, ses riffs, sa carrière et la culture musicale des années 1960."
 revue_claude: 2026-12-23

@@ -25,6 +25,9 @@ indice_6 :
   - huile d'olive andalouse
 questions:
  - Fleuve long de 657km, dont le nom signifie "grand fleuve" en arabe, mon bassin s'étend sur 58 000km2.  Bordé sur l'une de mes rives par le parc national de Donana, classé en 94 au patrimoine mondial de l'Unesco, je nais dans la Sierra de Cazorla. Irriguant l'Andalousie...
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Fleuve majeur de l’Andalousie, utile pour des questions sur Séville, l’Espagne méridionale, l’Antiquité et la géographie fluviale."
 revue_claude: 2026-12-18

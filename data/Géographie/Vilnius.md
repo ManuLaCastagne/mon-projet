@@ -22,6 +22,9 @@ indice_6 :
   - capitale européenne
 questions:
  - Quelle ville, rattachée à la Pologne de 1920 à 1939, est l'actuelle capitale de la Lituanie?
+pays:
+  - "Lituanie"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Capitale européenne utile pour la Lituanie, l’UNESCO, l’histoire soviétique et l’élargissement de l’Union européenne."
 revue_claude: 2026-12-18

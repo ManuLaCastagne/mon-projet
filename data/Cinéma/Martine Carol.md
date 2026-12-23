@@ -22,6 +22,11 @@ indice_6 :
   - Figure emblématique du cinéma en Technicolor
 questions:
  - Quelle actrice française, disparue en 1967, reste célèbre pour son rôle dans "Caroline chérie" et celui de Lola Montès?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Star française des années 1950, aujourd’hui surtout mobilisée par quelques films patrimoniaux précis."
 revue_claude: 2026-12-16

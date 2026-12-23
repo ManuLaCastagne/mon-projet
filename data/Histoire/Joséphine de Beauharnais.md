@@ -20,6 +20,9 @@ indice_6 :
   - Château de Malmaison
 questions:
  - Je ne peux donner d'héritier à Napoléon. Impératrice des Français ayant fini ma vie à la Malmaison, je suis…
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Joséphine de Beauharnais est une figure rentable de l’Empire, de la Révolution, de la monarchie napoléonienne et de l’histoire de la Martinique."
 ---

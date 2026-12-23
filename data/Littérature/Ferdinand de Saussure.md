@@ -22,6 +22,11 @@ indice_6 :
   - Genève
 questions:
  - De quel linguiste suisse a-t-on publié en 1916 à titre posthume, le "Cours de linguistique générale" d'après des notes d'étudiants ?
+nationalite:
+  - "Suisse"
+metier:
+  - "linguiste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Fondateur de la linguistique moderne, dont les notions de langue, parole et signe servent de repères dans plusieurs disciplines."
 revue_claude: 2026-12-11

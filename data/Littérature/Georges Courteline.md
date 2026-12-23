@@ -22,6 +22,12 @@ indice_6 :
   - Académie Goncourt
 questions:
  - Avec des comédies comme "Boubouroche", "Messieurs les ronds-de-cuir" ou "La Paix chez soi", quel écrivain a présenté avec ironie l'absurdité de la vie bourgeoise et administrative?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Auteur satirique français classique, mais moins fréquent que les grandes figures théâtrales et littéraires du XIXe siècle."
 revue_claude: 2026-12-05

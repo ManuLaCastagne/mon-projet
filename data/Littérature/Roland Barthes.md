@@ -18,6 +18,12 @@ indice_5 :
   - Sur Racine
 indice_6 : 
   - Fragments d'un discours amoureux
+nationalite:
+  - "France"
+metier:
+  - "critique"
+  - "sémiologue"
+identite: a_verifier
 culture_g_score: 75
 culture_g_justification: "Penseur majeur de la sémiologie et de la critique culturelle, exploitable par Mythologies, la photographie, le structuralisme et le Collège de France."
 revue_claude: 2026-11-30

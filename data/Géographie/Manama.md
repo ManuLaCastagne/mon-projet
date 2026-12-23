@@ -22,6 +22,9 @@ indice_5 :
   - Centre financier du Moyen-Orient
 indice_6 : 
   - Située dans le golfe Persique
+pays:
+  - "Bahreïn"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Bahreïn surtout connue pour la Formule 1, le Golfe et la finance, avec une portée culturelle et historique assez limitée."
 ---

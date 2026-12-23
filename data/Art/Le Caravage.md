@@ -20,6 +20,11 @@ indice_5:
   - Italie
 indice_6:
   - Michelangelo Merisi
+nationalite:
+  - "duché de Milan"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Le Caravage est central pour le baroque et le clair-obscur, tout en ouvrant sur la peinture religieuse, la vie d’artiste et son influence européenne."
 revue_claude: 2026-12-23

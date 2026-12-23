@@ -24,6 +24,9 @@ indice_6 :
   - arcades élégantes
 questions:
  - Quelle place, anciennement appelée place royale, inaugurée...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Monument urbain parisien majeur, lié à l’histoire royale, à l’architecture et à Victor Hugo, mais d’usage quiz relativement ciblé."
 revue_claude: 2026-12-18

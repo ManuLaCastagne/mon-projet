@@ -1,4 +1,7 @@
 ---
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Muscles du visage relativement spécialisés, malgré leur lien avec les expressions faciales."
 ---

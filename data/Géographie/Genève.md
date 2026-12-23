@@ -4,6 +4,9 @@ tags:
   - Années_1900
   - Suisse
 date: 1905
+pays:
+  - "Suisse"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Ville internationale majeure, associée à la Suisse, aux organisations internationales, à l’histoire diplomatique et à divers événements."
 ---

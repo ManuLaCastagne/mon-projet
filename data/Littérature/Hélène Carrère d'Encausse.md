@@ -21,6 +21,11 @@ indice_5:
   - Nobel Alternatif
 indice_6:
   - littérature française
+nationalite:
+  - "France"
+metier:
+  - "historienne"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Historienne de la Russie et première femme secrétaire perpétuelle de l'Académie française, repère intéressant mais peu transversal dans les quiz."
 ---

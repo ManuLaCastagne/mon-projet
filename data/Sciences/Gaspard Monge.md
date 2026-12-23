@@ -21,6 +21,12 @@ indice_5:
   - impliqué dans la Révolution française
 indice_6:
   - associé à l'École polytechnique
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "enseignant"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Mathématicien français important pour la géométrie descriptive et l’École polytechnique, mais d’une notoriété généraliste modérée."
 revue_claude: 2026-12-14

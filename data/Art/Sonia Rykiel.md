@@ -23,6 +23,12 @@ indice_6 :
   - 1968
 questions:
  - En 1964, quelle styliste et créatrice de prêt-à-porter française à la chevelure rousse était surnommée la reine du tricot par la presse américaine ?
+nationalite:
+  - "France"
+metier:
+  - "grand"
+  - "designer"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Sonia Rykiel est une référence importante de la mode française, mais ses occurrences concernent surtout le tricot et la création contemporaine."
 revue_claude: 2026-12-23

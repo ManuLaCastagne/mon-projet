@@ -20,6 +20,11 @@ indice_5 :
   - adaptation de livre
 indice_6 : 
   - année 2008
+realisateur:
+  - "[[Laurent Cantet]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Palme d’or française particulièrement rentable grâce à Laurent Cantet, François Bégaudeau, l’école et les récompenses internationales."
 revue_claude: 2026-12-14

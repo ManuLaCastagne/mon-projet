@@ -18,6 +18,9 @@ indice_6 :
   - île grecque
 questions:
  - Quelle île, constituant son royaume, Ulysse a-t-il retrouvée 20 ans après son voyage ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ithaque est une référence classique de l’Odyssée et d’Ulysse, avec des liens solides entre littérature antique, géographie et mythologie."
 ---

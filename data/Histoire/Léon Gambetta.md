@@ -20,6 +20,13 @@ indice_6 :
   - fondateur de la Ligue des patriotes
 questions:
  - En 1870, en France, après la défaite de Sedan, quel avocat quitte Paris en ballon, quelques semaines après avoir proclamé la République ?
+nationalite:
+  - "France"
+  - "royaume de Sardaigne"
+metier:
+  - "avocat"
+  - "politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Gambetta est un personnage central de la naissance de la Troisième République, de la guerre de 1870 et de l’implantation républicaine."
 ---

@@ -23,6 +23,9 @@ indice_6 :
   - Sites archéologiques
 questions:
  - Quelle vallée, abritant notamment le site de Histoire/Lascaux, a vu ses nombreuses grottes préhistoriques classées en 1979?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Important foyer de préhistoire et d’art pariétal, notamment grâce à Lascaux, avec une fréquence correcte dans les questions patrimoniales."
 revue_claude: 2026-12-05

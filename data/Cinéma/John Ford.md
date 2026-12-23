@@ -18,6 +18,11 @@ indice_5 :
   - Western
 indice_6 : 
   - Quatre Oscars du meilleur réalisateur
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "John Ford est une figure fondamentale du western et de l'histoire du cinéma, associée à plusieurs classiques et à un record d'Oscars."
 revue_claude: 2026-12-14

@@ -22,6 +22,13 @@ indice_6 :
   - Préludes pour piano
 questions:
  - Quel compositeur et pianiste russe, directeur de l'orchestre du Bolchoï de 1904 à 1906, a été l'un des plus grands virtuoses de son temps?
+nationalite:
+  - "Russie"
+  - "États-Unis"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Rachmaninov est un compositeur-pianiste classique très exploitable grâce à ses concertos, à l’émigration russe et à son style romantique."
 revue_claude: 2026-12-19

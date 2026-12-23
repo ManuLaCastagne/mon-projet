@@ -22,6 +22,10 @@ indice_6 :
   - célébrité et anonyme
 questions:
  - En 1999, dans quelle comédie Julia Roberts tombe-t-elle amoureuse d'un libraire londonien incarné par Hugh Grant?
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie romantique très connue, liée à Hugh Grant, Julia Roberts, Richard Curtis et à plusieurs éléments musicaux."
 revue_claude: 2026-12-03

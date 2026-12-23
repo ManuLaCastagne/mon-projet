@@ -21,6 +21,12 @@ indice_5:
   - écrivain du XIXe siècle
 indice_6:
   - George Sand
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Musset est un classique du romantisme français, régulièrement associé à plusieurs œuvres, à George Sand et à l’histoire littéraire."
 revue_claude: 2026-12-09

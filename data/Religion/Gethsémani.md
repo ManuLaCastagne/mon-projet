@@ -18,6 +18,9 @@ indice_5 :
   - Trahison
 indice_6 : 
   - Prière
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Lieu majeur des derniers épisodes de la vie de Jésus, mais généralement limité aux questions sur la Passion."
 ---

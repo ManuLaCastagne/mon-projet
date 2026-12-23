@@ -20,6 +20,12 @@ indice_6 :
   - étudiant à l'École Normale Supérieure
 questions:
  - En 1928, quel député communiste devient rédacteur en chef du journal "L'Humanité"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Personnalité de la gauche communiste française relativement spécialisée, malgré ses liens avec L’Humanité et l’histoire politique."
 ---

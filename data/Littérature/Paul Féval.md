@@ -22,6 +22,11 @@ indice_6 :
   - Les Mystères de Londres
 questions:
  - Entre 1863 et 1875, à quel écrivain doit-on "Les Habits noirs" en 8 volumes ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur classique du roman-feuilleton, utile pour Le Bossu, Les Mystères de Londres et la littérature populaire du XIXe siècle."
 revue_claude: 2026-12-10

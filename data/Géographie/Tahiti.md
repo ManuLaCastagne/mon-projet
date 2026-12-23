@@ -24,6 +24,9 @@ indice_6 :
   - atoll
 questions:
  - Culminant au mont Orohena, je vis essentiellement de la pêche et du tourisme et abrite le musée Paul Gauguin.  Ile du Pacifique constituant le centre économique, politique, social et culturel de toute la Polynésie française, mon chef-lieu est Papeete. Je suis...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Île emblématique de la Polynésie française, associée à Papeete, Gauguin, la colonisation et la géographie du Pacifique."
 revue_claude: 2026-12-18

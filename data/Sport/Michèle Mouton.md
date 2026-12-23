@@ -20,6 +20,11 @@ indice_6 :
   - Pikes Peak International Hill Climb
 questions:
  - Quelle ancienne femme pilote automobile, née en juin 1951, célèbre pour avoir remporté 4 rallyes de Championnat...
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure importante du rallye féminin, mais principalement mobilisée dans quelques questions spécialisées sur le sport automobile."
 ---

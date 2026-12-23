@@ -22,6 +22,12 @@ indice_6 :
   - adaptation roman
 questions:
  - En 1957, quel film de David Lyne évoque le quotidien de prisonniers britanniques en Asie pendant la 2nde Guerre Mondiale ?
+realisateur:
+  - "[[David Lean]]"
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Grand classique mondial, utile pour des questions sur David Lean, la Seconde Guerre mondiale, Pierre Boulle, les Oscars et la Thaïlande."
 revue_claude: 2026-12-07

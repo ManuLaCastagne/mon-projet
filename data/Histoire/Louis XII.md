@@ -20,6 +20,11 @@ indice_6 :
   - succède à Charles VIII
 questions:
  - En 1498, quel roi de France est sacré dans la cathédrale de Reims ?
+nationalite:
+  - "France"
+metier:
+  - "souverain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Louis XII permet d’aborder les guerres d’Italie, Anne de Bretagne, la Bretagne et la monarchie française de la Renaissance."
 ---

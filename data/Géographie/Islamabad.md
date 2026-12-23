@@ -20,6 +20,9 @@ indice_5:
   - Faisal Mosque
 indice_6:
   - Siège gouvernemental
+pays:
+  - "Pakistan"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Pakistan utile pour la géographie politique et quelques repères historiques, mais relativement peu transversale."
 ---

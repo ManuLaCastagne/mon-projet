@@ -22,6 +22,12 @@ indice_6 :
   - transformation
 questions:
  - En 1982, dans quel film de Blake Edwards Julie Andrews se fait-elle passer pour un comte polonais  pour trouver le succès  au music-hall ?
+realisateur:
+  - "[[Blake Edwards]]"
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie musicale reconnue de Blake Edwards, intéressante par Julie Andrews, les thèmes du genre et les Oscars, sans être incontournable."
 ---

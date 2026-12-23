@@ -22,6 +22,12 @@ indice_6 :
   - chanteur français
 questions:
  - En 2019, comédien et chanteur qui a reçu le césar du meilleur acteur, dans "Le Grand bain" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste polyvalent présent dans la musique, le cinéma et la culture populaire, avec plusieurs repères facilement réutilisables."
 revue_claude: 2026-12-19

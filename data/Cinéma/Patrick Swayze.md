@@ -18,6 +18,12 @@ indice_5 :
   - Jennifer Grey
 indice_6 : 
   - Demi Moore
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La notoriété de Dirty Dancing et Ghost en fait une réponse fréquente, avec des liens utiles vers le cinéma populaire, la danse et les années 1980-1990."
 ---

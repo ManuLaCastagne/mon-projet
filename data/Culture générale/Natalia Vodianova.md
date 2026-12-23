@@ -4,6 +4,11 @@ tags:
   - Années_2020
   - Russie
 date: 2020
+nationalite:
+  - "Russie"
+metier:
+  - "modèle"
+identite: a_verifier
 ---
 
 ###### Questions

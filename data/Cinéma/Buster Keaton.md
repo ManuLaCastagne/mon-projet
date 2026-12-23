@@ -22,6 +22,12 @@ indice_6 :
   - slapstick
 questions:
  - 1927, quel acteur et réalisateur américain surnommé "l'homme qui ne rit jamais", se met en scène dans le film "Le Mécano de la Générale" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Pionnier incontournable du cinéma muet et du burlesque, permettant de nombreuses questions sur les cascades, la réalisation, les classiques et l’évolution du cinéma."
 revue_claude: 2026-12-03

@@ -22,6 +22,10 @@ indice_6 :
   - Antiquité grecque
 questions:
  - Fabuliste grec, inspirateur  des "Fables" de La Fontaine, je suis…
+metier:
+  - "fabuliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure fondatrice de la fable, directement associée à des récits célèbres et à l’influence exercée sur La Fontaine."
 revue_claude: 2026-12-20

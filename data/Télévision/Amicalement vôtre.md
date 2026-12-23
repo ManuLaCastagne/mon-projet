@@ -18,6 +18,9 @@ indice_5:
   - aventures
 indice_6:
   - duo d'enquêteurs
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série culte de la télévision française, fréquemment interrogée à travers son duo, ses acteurs, son titre original et sa musique."
 revue_claude: 2026-12-10

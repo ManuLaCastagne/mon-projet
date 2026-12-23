@@ -20,6 +20,11 @@ indice_5:
   - Les années 70 en France
 indice_6:
   - Saturnin dans *Tous les matins du monde*
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur français très estimé et associé à quelques rôles cultes, mais rarement au centre des questions généralistes."
 ---

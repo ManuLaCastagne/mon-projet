@@ -18,6 +18,12 @@ indice_5:
   - documentaires
 indice_6:
   - affaires judiciaires
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste associé à Faites entrer l’accusé et à plusieurs médias, avec une présence correcte mais surtout télévisuelle."
 ---

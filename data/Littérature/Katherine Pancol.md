@@ -22,6 +22,12 @@ indice_6 :
   - 2006
 questions:
  - En 2010, quelle romancière française publie "Les Ecureuils de Central Park sont tristes le lundi" ?
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Autrice de best-sellers français bien identifiés, mais dont l’importance et la fréquence dans les quiz généralistes restent limitées."
 revue_claude: 2026-12-21

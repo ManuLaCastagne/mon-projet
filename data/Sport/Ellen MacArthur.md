@@ -21,6 +21,11 @@ indice_6 :
 questions:
  - En 2002, quelle navigatrice britannique remporte La Route Rhum et a été anoblie par la Reine ?
  - En 2005, année de son record du tour du monde à la voile en solitaire, quelle navigatrice a été anoblie par la reine Elizabeth II ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigatrice connue pour son record du tour du monde et sa fondation, offrant des angles sportifs et environnementaux sans être incontournable."
 revue_claude: 2026-12-02

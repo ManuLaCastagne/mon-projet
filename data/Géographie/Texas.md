@@ -19,6 +19,9 @@ indice_5:
   - Austin
 indice_6:
   - Big Bend National Park
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "État américain extrêmement emblématique, riche en angles historiques, politiques, économiques, spatiaux, culturels et géographiques."
 revue_claude: 2026-12-08

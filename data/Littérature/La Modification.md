@@ -22,6 +22,11 @@ indice_6 :
   - Nouveau Roman
 questions:
  - Quel roman créé uniquement avec "vous" a valu le Renaudot à Michel Butor ?
+auteur:
+  - "[[Michel Butor]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman classique du Nouveau Roman, régulièrement cité pour sa narration à la deuxième personne et son Prix Renaudot."
 revue_claude: 2026-12-10

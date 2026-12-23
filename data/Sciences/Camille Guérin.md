@@ -18,6 +18,11 @@ indice_5 :
   - Vaccination
 indice_6 : 
   - Immunologiste
+nationalite:
+  - "France"
+metier:
+  - "vétérinaire"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Co-inventeur du BCG, Camille Guérin est utile pour l’histoire de la médecine, mais reste moins connu que Calmette ou Pasteur."
 ---

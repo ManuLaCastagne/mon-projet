@@ -19,6 +19,9 @@ indice_5:
   - Nicole Warren
 indice_6:
   - Roman tragique
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman important de Fitzgerald, permettant des questions sur la littérature américaine, les Années folles et la psychiatrie, mais moins célèbre que Gatsby."
 revue_claude: 2026-12-10

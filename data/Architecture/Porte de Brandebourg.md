@@ -21,6 +21,9 @@ indice_5:
   - Quadrige
 indice_6:
   - Pariser Platz
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Symbole mondial de Berlin et de la réunification allemande, très fréquent dans les questions d'histoire, de politique et d'architecture."
 revue_claude: 2026-12-13

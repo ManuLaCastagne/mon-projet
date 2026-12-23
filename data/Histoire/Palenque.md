@@ -18,6 +18,9 @@ indice_5:
   - site archéologique
 indice_6:
   - pyramides
+pays:
+  - "Mexique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Site maya majeur associé à Pakal et au patrimoine mondial, mais moins incontournable que Chichén Itzá ou Tikal."
 revue_claude: 2026-12-11

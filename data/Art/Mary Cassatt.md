@@ -20,6 +20,12 @@ indice_5:
   - Scènes de vie quotidienne
 indice_6:
   - Influence du Japonisme
+nationalite:
+  - "États-Unis"
+metier:
+  - "graveuse"
+  - "artiste peintre"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Figure importante de l’impressionnisme, rentable pour les femmes artistes, Degas, la gravure et les scènes de la vie quotidienne."
 revue_claude: 2026-12-23

@@ -3,6 +3,11 @@ tags:
   - XXe
   - Années_1960
 date: 1963
+nationalite:
+  - "Belgique"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la chanson francophone, dont les œuvres, la vie et l'influence nourrissent de très nombreuses questions."
 ---

@@ -20,6 +20,11 @@ indice_5 :
   - Cinéma français
 indice_6 : 
   - réalisateur
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur associé à Amélie, Delicatessen et Alien, la Résurrection, offrant des repères fréquents sur plusieurs cinémas."
 revue_claude: 2026-12-15

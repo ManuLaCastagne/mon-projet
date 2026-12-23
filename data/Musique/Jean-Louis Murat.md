@@ -22,6 +22,12 @@ indice_6 :
   - Fort Alamo
 questions:
  - En 2020, quel chanteur auvergnat a sorti son 23e album ?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Chanteur français respecté et lié à quelques collaborations célèbres, mais d'une fréquence modeste dans les quiz généralistes."
 revue_claude: 2026-12-09

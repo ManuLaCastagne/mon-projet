@@ -22,6 +22,9 @@ indice_5 :
   - Université du Ghana
 indice_6 : 
   - Marché de Makola
+pays:
+  - "Ghana"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Ghana associée à l'indépendance africaine, à Kwame Nkrumah et à la géographie ouest-africaine."
 ---

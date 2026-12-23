@@ -22,6 +22,11 @@ indice_6 :
   - épouse de Fernand Sardou
 questions:
  - Quelle comédienne, disparue en 1998, célèbre pour sa gouaille, était la grand-mère de l'auteur du roman "Pardonnez nos offenses" ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Actrice française surtout connue dans un cadre familial et théâtral, Jackie Sardou offre très peu de prises aux quiz généralistes."
 revue_claude: 2026-11-30

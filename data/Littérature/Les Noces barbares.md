@@ -22,6 +22,11 @@ indice_6 :
   - enfance difficile
 questions:
  - Mettant en scène Nicole, une femme hantée par ses amours brisées, j'ai pour héros Ludovic, l'enfant de cette dernière, qui s'échappe de l'institution où il a été placé, pour trouver refuge dans un vieux navire échoué. Roman de Yann Queffélec récompensé par...
+auteur:
+  - "[[Yann Queffélec]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Prix Goncourt identifiable, mais titre et auteur demeurent périphériques dans les quiz généralistes."
 revue_claude: 2026-12-21

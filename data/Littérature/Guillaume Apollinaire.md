@@ -22,6 +22,12 @@ indice_6 :
   - La Belle Époque
 questions:
  - Ecrivain français né en 1880, je suis un temps précepteur en Rhénanie et effectue de nombreux voyages à travers l'Allemagne.  Engagé en 1914 pour la durée de la guerre, je suis blessé à la tempe par un éclat d'obus en 1916, ce qui me vaut de subir une trépanation. Auteur de "L'Enchanteur pourrissant" et du "Poète Assassiné", je deviens célèbre...
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de l'avant-garde française, utile pour le surréalisme, les calligrammes, la poésie moderne et la Première Guerre mondiale."
 questions_tv_archivees:

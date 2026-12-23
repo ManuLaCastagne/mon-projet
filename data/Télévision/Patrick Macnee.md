@@ -20,6 +20,12 @@ indice_6 :
   - partenaire d'Emma Peel
 questions:
  - Dans le clip de "Don't look back in anger" du groupe Oasis...
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son rôle de John Steed dans Chapeau melon et bottes de cuir fournit une référence télévisuelle classique, sans forte extension hors de la série."
 revue_claude: 2026-12-10

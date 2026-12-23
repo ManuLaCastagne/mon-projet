@@ -19,6 +19,9 @@ indice_5:
   - 19e siècle
 indice_6:
   - surréalisme
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Œuvre singulière de Lautréamont, souvent citée pour le surréalisme et son influence, mais peu familière au grand public."
 revue_claude: 2026-12-05

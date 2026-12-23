@@ -21,6 +21,10 @@ indice_5 :
   - Cichlidés
 indice_6 : 
   - Rift est-africain
+pays:
+  - "Malawi"
+  - "Mozambique"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Important lac du rift africain connu pour sa biodiversité et ses trois pays riverains, le lac Malawi reste toutefois peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-18

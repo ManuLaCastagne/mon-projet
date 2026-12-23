@@ -24,6 +24,9 @@ indice_6 :
   - Barfleur
 questions:
  - Quelle presqu'île de la Normandie forme la majeure partie de la Manche ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Péninsule normande associée au débarquement, au nucléaire de La Hague et à quelques repères maritimes, mais pas omniprésente."
 revue_claude: 2026-11-25

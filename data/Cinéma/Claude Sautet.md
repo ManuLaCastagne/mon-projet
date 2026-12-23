@@ -22,6 +22,12 @@ indice_6:
   - maestro du cinéma collectif
 questions:
   - A quel cinéaste doit-on les films "Max et les ferrailleurs", "Nelly et monsieur Arnaud"...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Cinéaste majeur du cinéma français, fréquemment associé aux Choses de la vie, aux acteurs français et à plusieurs classiques.
 revue_claude: 2026-12-14

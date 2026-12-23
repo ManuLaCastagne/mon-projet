@@ -22,6 +22,12 @@ indice_6 :
   - Concord
 questions:
  - A quel écrivain américain du Culture_G/XIXe siècle, auteur de "Walden ou la Vie dans les bois", doit-on l'essai intitulé "De la marche"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Auteur central du transcendantalisme, rentable grâce à Walden, la désobéissance civile, l’écologie et l’influence politique de ses idées."
 revue_claude: 2026-12-10

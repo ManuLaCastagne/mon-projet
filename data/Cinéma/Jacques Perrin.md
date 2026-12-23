@@ -20,6 +20,12 @@ indice_5:
   - membre de l'Académie des César
 indice_6:
   - a joué dans Peau d'âne
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: Figure polyvalente du cinéma français, à la fois acteur, producteur et réalisateur de documentaires très connus.
 revue_claude: 2026-12-08

@@ -5,6 +5,11 @@ tags:
   - Années_1910
   - France
 date: 1916
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Le Feu est un témoignage littéraire important sur la Première Guerre mondiale, mais Henri Barbusse reste une référence relativement spécialisée."
 ---

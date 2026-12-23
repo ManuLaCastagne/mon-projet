@@ -21,6 +21,12 @@ indice_5:
   - concerto pour piano
 indice_6:
   - Opéra de Vienne
+nationalite:
+  - "principauté archiépiscopale de Salzbourg"
+metier:
+  - "compositeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Compositeur universellement incontournable, permettant des questions sur le classicisme, les opéras, les œuvres, l’Europe et la biographie musicale.
 revue_claude: 2026-12-04

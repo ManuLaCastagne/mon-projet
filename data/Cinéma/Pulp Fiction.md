@@ -22,6 +22,11 @@ indice_6 :
   - valise mystérieuse
 questions:
  - Contenant la scène culte d'un concours de twist dansé sur le morceau "You never can tell" de Chuck Berry. Je réunis John Travolta et Uma Thurman. Film de Quentin Tarantino, Palme d'or au festival de Cannes.
+realisateur:
+  - "[[Quentin Tarantino]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Film culte de Tarantino, très fréquent dans les quiz grâce à sa Palme d’or, son casting, ses scènes et sa narration non linéaire."
 revue_claude: 2026-12-14

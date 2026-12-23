@@ -24,6 +24,9 @@ indice_6 :
   - Dells du Wisconsin
 questions:
  - On cherche cet Etat du nord des Etats-Unis qui abrite les villes de Milwaukee, Green Bay et Madison..
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "État américain identifiable par le Midwest, les Grands Lacs, Milwaukee et l’industrie, avec une fréquence quiz limitée."
 revue_claude: 2026-12-18

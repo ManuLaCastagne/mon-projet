@@ -22,6 +22,11 @@ indice_6 :
   - écrit sur l'amour et le désir féminin
 questions:
  - On cherche le nom  de cette poétesse française contemporaine de François Ier qui est surnommée la Belle Cordière?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Poétesse classique de la Renaissance française, utile pour la Pléiade, Lyon et l’histoire des femmes en littérature, sans être omniprésente."
 revue_claude: 2026-12-21

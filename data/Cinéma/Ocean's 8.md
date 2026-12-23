@@ -22,6 +22,9 @@ indice_6 :
   - suite de la trilogie Ocean's
 questions:
  - En 2018, dans quelle comédie policière de Gary Ross Sandra Bullock recrute-t-elle une équipe de choc chargée de dérober une rivière de diamants?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film de braquage au casting prestigieux et au lien évident avec la saga Ocean’s, mais relativement secondaire dans la culture cinématographique générale."
 revue_claude: 2026-12-03

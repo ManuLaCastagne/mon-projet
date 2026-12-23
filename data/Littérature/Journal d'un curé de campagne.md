@@ -22,6 +22,9 @@ indice_6 :
   - spiritualité
 questions:
  - On 1936, quel roman de Georges Bernanos débute par la phrase  "Ma paroisse est une paroisse comme les autres"?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman classique de Bernanos, renforcé par l’adaptation de Bresson, mais dont les angles de quiz restent assez concentrés."
 revue_claude: 2026-12-05

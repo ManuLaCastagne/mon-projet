@@ -23,6 +23,12 @@ indice_6 :
   - exilé à Bruxelles
 questions:
  - A quel peintre, grand ordonnateur des fêtes révolutionnaires, doit-on le tableau inachevé "Le Serment du Jeu de paume" ou le Portrait de Madame Récamier ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "politique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "David est incontournable pour le néoclassicisme, la Révolution, Napoléon, la propagande politique et plusieurs tableaux majeurs."
 ---

@@ -20,6 +20,11 @@ indice_6 :
   - Meilleure buteuse
 questions:
  - En septembre 2020, quelle footballeuse a battu le record de Marinette Pichon...
+nationalite:
+  - "France"
+metier:
+  - "footballeuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Meilleure buteuse de l’équipe de France, elle est utile dans les quiz sur le football féminin, l’OL et les records nationaux."
 revue_claude: 2026-12-12

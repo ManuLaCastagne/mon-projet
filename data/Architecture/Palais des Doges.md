@@ -23,6 +23,9 @@ indice_6 :
   - Pont des Soupirs
 questions:
  - A Venise,  quel célèbre palais relié aux anciennes prisons par le Pont des soupirs est également appelé palais ducal?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Monument emblématique de Venise, régulièrement mobilisé via son histoire politique, son architecture, Casanova ou le tourisme."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - a servi de 1993 à 2020
 questions:
  - Quelle avocate et juge américaine née en 1933, a été membre de la cour suprême des Etats-Unis de 1993 à 2020, année de sa disparition?
+nationalite:
+  - "États-Unis"
+metier:
+  - "juge"
+  - "avocate"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Juriste et juge emblématique de l’égalité femmes-hommes, régulièrement interrogée sur la Cour suprême et les droits civiques américains."
 revue_claude: 2026-12-11

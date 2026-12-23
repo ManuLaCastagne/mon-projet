@@ -20,6 +20,11 @@ indice_5 :
   - scénario
 indice_6 : 
   - années 1930
+realisateur:
+  - "[[Elia Kazan]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Œuvre de Kazan reliant Fitzgerald, Hollywood et Robert De Niro, mais moins connue du grand public et peu fréquente en quiz."
 revue_claude: 2026-12-03

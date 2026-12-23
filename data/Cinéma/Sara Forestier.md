@@ -18,6 +18,12 @@ indice_5 :
   - Guillaume Gallienne
 indice_6 : 
   - Emmanuelle Bercot
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice césarisée et associée à L'Esquive et au Nom des gens, mais encore relativement secondaire dans les quiz généralistes."
 ---

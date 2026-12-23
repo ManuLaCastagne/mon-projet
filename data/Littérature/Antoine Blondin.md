@@ -22,6 +22,12 @@ indice_6 :
   - né en 1922
 questions:
  - Quel écrivain et chroniqueur sportif, auteur du roman "Un Singe en hiver", affirmait poétiquement que l'homme "descend du songe" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "littéraire"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Écrivain et chroniqueur sportif intéressant par ses liens avec les Hussards et le cyclisme, mais d’apparition limitée."
 revue_claude: 2026-12-21

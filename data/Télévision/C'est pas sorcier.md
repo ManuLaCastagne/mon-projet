@@ -19,6 +19,9 @@ indice_5:
   - expérience scientifique
 indice_6:
   - simplification des concepts
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Émission éducative française incontournable, très rentable grâce à ses animateurs, ses thèmes scientifiques et sa forte présence dans les quiz."
 revue_claude: 2026-12-21

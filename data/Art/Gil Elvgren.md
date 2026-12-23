@@ -18,6 +18,11 @@ indice_5 :
   - Peinture à l'huile
 indice_6 : 
   - Publicité
+nationalite:
+  - "États-Unis"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Elvgren est une référence de l’illustration pin-up et de la culture visuelle américaine, mais son domaine reste étroit."
 ---

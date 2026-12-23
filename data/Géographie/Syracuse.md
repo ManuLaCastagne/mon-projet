@@ -24,6 +24,9 @@ indice_6 :
   - cathédrale de Syracuse
 questions:
  - n 63, quelle chanson de Bernard Dimey, interprétée notamment par Henri Salvador, a pour titre une ville de Sicile?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande cité grecque puis romaine, fréquemment reliée à Archimède, à la Sicile, à l'Antiquité et au patrimoine de l'UNESCO."
 revue_claude: 2026-12-17

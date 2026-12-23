@@ -19,6 +19,11 @@ indice_5 :
   - Coupe du Monde 2018
 indice_6 : 
   - numéro 7
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Footballeur français très célèbre, lié à la Coupe du monde 2018, à l’Euro 2016 et à plusieurs clubs internationaux."
 revue_claude: 2026-12-02

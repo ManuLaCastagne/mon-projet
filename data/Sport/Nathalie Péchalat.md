@@ -18,6 +18,11 @@ indice_5 :
   - Gala de l'Union
 indice_6 : 
   - Jean Dujardin
+nationalite:
+  - "France"
+metier:
+  - "glace"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Patineuse française reconnue en danse sur glace, mais ses apparitions en quiz restent assez spécialisées."
 ---

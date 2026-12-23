@@ -19,6 +19,9 @@ indice_5 :
   - Brutus
 indice_6 : 
   - sabotage
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Jeu de stratégie récent bénéficiant d'une bonne visibilité française, mais encore peu installé dans les références classiques des quiz."
 ---

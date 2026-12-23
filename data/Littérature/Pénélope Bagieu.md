@@ -22,6 +22,12 @@ indice_6 :
   - féminisme
 questions:
  - Quelle dessinatrice est l'auteure de la BD "Culottées", adaptée en 2020 en série animée par France Télévisions…
+nationalite:
+  - "France"
+metier:
+  - "illustratrice"
+  - "dessinatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Autrice contemporaine populaire grâce à Culottées et Joséphine, avec une présence quiz réelle mais encore limitée par son actualité."
 revue_claude: 2026-12-20

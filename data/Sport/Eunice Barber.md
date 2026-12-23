@@ -18,6 +18,12 @@ indice_5:
   - Sierra Leone
 indice_6:
   - Athlétisme
+nationalite:
+  - "France"
+  - "Sierra Leone"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Championne du monde dans deux épreuves d’athlétisme, elle est significative mais moins fréquente que les grandes figures olympiques mondiales."
 ---

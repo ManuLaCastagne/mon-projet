@@ -18,6 +18,12 @@ indice_5:
   - High Priestess of Soul
 indice_6:
   - Civil Rights Movement
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Icône du jazz, du blues et de la soul, exploitable par ses chansons, son parcours, ses engagements et ses influences."
 revue_claude: 2026-12-09

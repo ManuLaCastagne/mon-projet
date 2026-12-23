@@ -20,6 +20,12 @@ indice_5 :
   - cinématographie sublime
 indice_6 : 
   - peu de films
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur majeur du cinéma américain d'auteur, interrogé sous plusieurs angles mais moins souvent que les cinéastes les plus populaires."
 revue_claude: 2026-12-15

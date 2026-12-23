@@ -22,6 +22,12 @@ indice_6 :
   - chanteur allemand
 questions:
  - En 1999, dans une reprise de "Mambo No 5", quel chanteur incite à danser...
+nationalite:
+  - "Allemagne"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Artiste associé à un tube mondial immédiatement identifiable et à Pérez Prado, mais dont la portée culturelle dépasse peu ce succès."
 revue_claude: 2026-11-25

@@ -18,6 +18,12 @@ indice_5 :
   - M6
 indice_6 : 
   - sketchs
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur immédiatement associé à Caméra Café, avec quelques prolongements vers l'humour, l'animation et la télévision française."
 revue_claude: 2026-12-22

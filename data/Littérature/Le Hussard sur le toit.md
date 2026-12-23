@@ -20,6 +20,11 @@ indice_5:
   - Provence
 indice_6:
   - aventure amoureuse et historique
+auteur:
+  - "[[Jean Giono]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Giono, régulièrement relié au choléra, à la Provence historique, à son héros Angelo et à l’adaptation de Rappeneau."
 revue_claude: 2026-12-20

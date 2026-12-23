@@ -22,6 +22,9 @@ indice_6 :
   - satire sociale
 questions:
  - Quelle bande dessinée, dont le scénario est signé Tonino Benacquista, a pour héros Richard Séléna, un policier obèse?
+auteur:
+  - "[[Tonino Benacquista]]"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Roman graphique et film relativement confidentiels, dont la connaissance répond à très peu de questions généralistes."
 ---

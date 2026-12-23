@@ -18,6 +18,12 @@ indice_5 :
   - Elle l'adore
 indice_6 : 
   - Un héros très discret
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Acteur français identifiable par la Comédie-Française et quelques films populaires, mais rarement une réponse prioritaire de quiz."
 revue_claude: 2026-12-16

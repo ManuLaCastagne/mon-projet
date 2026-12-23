@@ -18,6 +18,12 @@ indice_5 :
   - Père de Venceslas IV
 indice_6 : 
   - Couronné roi des Romains en 1346
+nationalite:
+  - "Saint-Empire romain germanique"
+metier:
+  - "politique"
+  - "souverain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Empereur important pour la Bulle d’or, Prague et l’histoire politique du Saint-Empire, mais peu familier au grand public."
 revue_claude: 2026-12-06

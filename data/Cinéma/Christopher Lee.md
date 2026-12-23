@@ -22,6 +22,11 @@ indice_6 :
   - acteur britannique
 questions:
  - Entre 1958 et 1976, quel acteur américain incarnait Dracula ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur très reconnaissable grâce à Dracula, Saruman et de nombreux rôles fantastiques, avec des prolongements musicaux et historiques."
 revue_claude: 2026-12-14

@@ -20,6 +20,11 @@ indice_5:
   - faune mythologique
 indice_6:
   - Ofelia
+realisateur:
+  - "[[Guillermo del Toro]]"
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Œuvre majeure de Guillermo del Toro, à la croisée du fantastique, de l’histoire espagnole, des Oscars et du cinéma mondial.
 revue_claude: 2026-12-15

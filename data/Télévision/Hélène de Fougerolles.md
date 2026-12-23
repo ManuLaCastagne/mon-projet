@@ -18,6 +18,11 @@ indice_5 :
   - Partenaire de Jean Reno dans Jo
 indice_6 : 
   - Actrice dans Liens de Sang
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Actrice française reconnue pour Balthazar et quelques séries, mais encore peu incontournable et peu transversale dans les quiz."
 revue_claude: 2026-11-30

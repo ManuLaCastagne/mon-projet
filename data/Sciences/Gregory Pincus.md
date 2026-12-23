@@ -20,6 +20,12 @@ indice_6 :
   - Biologiste américain
 questions:
  - En 1956, quel médecin américain crée la pilule contraceptive ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "biologiste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chercheur important dans l’histoire de la contraception, mais nettement moins connu et moins interrogé que la pilule elle-même."
 revue_claude: 2026-12-03

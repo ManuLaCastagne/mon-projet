@@ -22,6 +22,12 @@ indice_6 :
   - Diplomate et écrivain du XIXe et XXe siècle
 questions:
  - Le bonheur n'est pas le but, mais le moyen de la vie" dans "Le soulier de satin" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Auteur, dramaturge, diplomate et académicien, souvent relié à Camille Claudel, au catholicisme et au théâtre français."
 revue_claude: 2026-12-04

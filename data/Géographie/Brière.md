@@ -24,6 +24,9 @@ indice_6:
   - chaland
 questions:
   - En Loire-Atlantique, quelle grande plaine marécageuse est un parc naturel régional depuis 1970 ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "La Brière est un espace naturel français identifiable par ses marais, son parc régional et ses paysages, mais d’importance quiz limitée."
 revue_claude: 2026-11-25

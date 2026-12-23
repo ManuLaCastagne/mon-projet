@@ -23,6 +23,12 @@ indice_6 :
   - grand succès dans les années 1950
 questions:
  - A quel peintre doit-on "Le cirque" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Peintre français très populaire au XXe siècle, notamment pour ses clowns, mais de portée historique et transversale modérée."
 revue_claude: 2026-12-11

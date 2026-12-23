@@ -22,6 +22,11 @@ indice_6 :
   - 1967
 questions:
  - En 2006, à quel écrivain français doit-on "Dans la foule" qui met en scène des spectateurs présents lors de la tragédie du stade du Heysel en 85?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Romancier français contemporain reconnu par plusieurs prix, mais encore peu susceptible d’être une réponse récurrente dans un quiz généraliste."
 revue_claude: 2026-12-21

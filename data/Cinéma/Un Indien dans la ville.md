@@ -22,6 +22,9 @@ indice_6 :
   - tribus amazoniens
 questions:
  - Film de 94 dans lequel Dominique Besnehard incarne un maître de mystique orientale,  je raconte comment un courtier apprend...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Comédie populaire française souvent reconnaissable par Thierry Lhermitte et Mimi-Siku, mais son importance culturelle reste modérée."
 revue_claude: 2026-12-16

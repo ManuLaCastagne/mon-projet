@@ -20,6 +20,11 @@ indice_5:
   - danse
 indice_6:
   - Kalakuta Republic
+nationalite:
+  - "Nigeria"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Pionnier de l'afrobeat et opposant politique, il relie musique africaine, engagement, histoire du Nigeria et culture mondiale."
 ---

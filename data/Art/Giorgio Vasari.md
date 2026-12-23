@@ -23,6 +23,13 @@ indice_6 :
   - historien de l'art
 questions:
  - Quel artiste utilisait ce Schiste argileux se divisant en feuillets fins pour ses oeuvres ?
+nationalite:
+  - "République florentine"
+  - "grand-duché de Toscane"
+metier:
+  - "peintre"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Vasari est central pour l’histoire de l’art de la Renaissance, notamment par ses Vies, son activité d’architecte et la diffusion de la notion de Renaissance."
 revue_claude: 2026-12-23

@@ -22,6 +22,12 @@ indice_6 :
   - Personnage excentrique
 questions:
  - Quelle romancière belge ait sorti un roman par an depuis "Hygiène de l'assassin" paru en 1992 ?
+nationalite:
+  - "Belgique"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Nothomb est une autrice francophone très identifiable par ses romans, ses prix et son expérience japonaise, avec une portée surtout contemporaine."
 ---

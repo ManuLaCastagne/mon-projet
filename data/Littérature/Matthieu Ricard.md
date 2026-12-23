@@ -22,6 +22,12 @@ indice_6 :
   - Plaidoyer pour le bonheur
 questions:
  - En 2008, dans son livre "L'Art de la méditation", quel moine bouddhiste, né à Aix-les-Bains, montre comment progresser dans la maîtrise de soi?
+nationalite:
+  - "France"
+metier:
+  - "traducteur"
+  - "moine bouddhiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnalité médiatique associant bouddhisme, vulgarisation du bonheur, photographie et biologie, mais d’importance littéraire modérée."
 revue_claude: 2026-11-30

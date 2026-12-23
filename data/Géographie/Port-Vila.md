@@ -22,6 +22,9 @@ indice_5 :
   - destination touristique
 indice_6 : 
   - archipel du Pacifique Sud
+pays:
+  - "Vanuatu"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Capitale d’un petit État du Pacifique, généralement rencontrée dans des questions de capitales ou de décolonisation."
 revue_claude: 2026-12-18

@@ -20,6 +20,10 @@ indice_6 :
   - éducation
 questions:
  - Dans quelle série française, créée en 1993, Gérard Klein...
+pays:
+  - "France"
+  - "Suisse"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série française populaire et durable, associée à Gérard Klein, à Victor Novak et à des thèmes sociaux facilement interrogés."
 revue_claude: 2026-12-22

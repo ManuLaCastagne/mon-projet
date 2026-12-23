@@ -22,6 +22,11 @@ indice_6 :
   - né en 1940
 questions:
  - Dans le film "Et la tendresse? Bordel!", quel comédien genevois incarne un séducteur misogyne directeur d'un club de rencontres?
+nationalite:
+  - "Suisse"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Acteur francophone surtout connu dans des cercles cinéphiles ou télévisuels, avec peu de questions généralistes récurrentes."
 ---

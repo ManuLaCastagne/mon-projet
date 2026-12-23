@@ -20,6 +20,12 @@ indice_6 :
   - Biologie moléculaire
 questions:
  - Quel biologiste français, prix Nobel de médecine en 1965, est l'auteur de l'ouvrage "Le Hasard et la nécessité"?
+nationalite:
+  - "France"
+metier:
+  - "biologiste"
+  - "biochimiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Biologiste français nobélisé et auteur influent, Monod est utile en génétique et en philosophie des sciences sans être omniprésent."
 revue_claude: 2026-12-14

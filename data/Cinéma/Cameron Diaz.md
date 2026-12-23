@@ -20,6 +20,12 @@ indice_5 :
   - The Holiday
 indice_6 : 
   - L'Enfer du dimanche
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Actrice populaire associée à plusieurs succès majeurs comme The Mask, Mary à tout prix et Shrek."
 revue_claude: 2026-11-24

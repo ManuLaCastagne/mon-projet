@@ -24,6 +24,9 @@ indice_6 :
   - montagne enneigée proche de l'équateur
 questions:
  - Massif dont on peut faire l'ascension par plusieurs itinéraires dont ceux appelés "Shira route" ou "Marangu route", je suis situé dans un parc national classé par l'Unesco.  Composé de 3 principaux cônes volcaniques, mon sommet est recouvert de neiges éternelles...
+pays:
+  - "Tanzanie"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Sommet emblématique de l’Afrique, le Kilimandjaro revient régulièrement dans les questions de géographie, d’exploration et de records naturels."
 revue_claude: 2026-12-17

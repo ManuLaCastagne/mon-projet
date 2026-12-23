@@ -20,6 +20,11 @@ indice_5:
   - peintre de Louis XV
 indice_6:
   - scènes galantes et mythologiques
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Peintre rococo français classique, régulièrement associé à Boucher, Pompadour, Fragonard et à plusieurs œuvres célèbres."
 revue_claude: 2026-12-23

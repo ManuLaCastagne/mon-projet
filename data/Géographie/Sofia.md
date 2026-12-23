@@ -22,6 +22,9 @@ indice_5 :
   - Lionbridge
 indice_6 : 
   - architecture néoclassique
+pays:
+  - "Bulgarie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale ancienne des Balkans, utile pour la Bulgarie, l’histoire européenne, la religion et la géographie régionale."
 ---

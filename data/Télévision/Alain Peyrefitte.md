@@ -20,6 +20,12 @@ indice_6 :
   - ministre de la Cinquième République
 questions:
  - Qui voyait les JT comme "un miroir qui se promène sur toutes les routes de France et du monde" ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "ministre"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Homme politique, écrivain et ministre important de la Ve République, mais son lien spécifique avec la télévision est secondaire."
 ---

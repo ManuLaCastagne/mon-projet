@@ -18,6 +18,12 @@ indice_5 :
   - Vérité et Réconciliation
 indice_6 : 
   - Archevêque
+nationalite:
+  - "Afrique du Sud"
+metier:
+  - "archevêque"
+  - "militant"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la lutte contre l’apartheid et du Nobel de la paix, utile dans plusieurs thèmes historiques et politiques."
 revue_claude: 2026-12-13

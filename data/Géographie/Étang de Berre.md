@@ -24,6 +24,9 @@ indice_6 :
   - villes comme Martigues et Istres
 questions:
  - Quel étang des Bouches-du-Rhône est relié à la Méditerranée  par le canal de Caronte?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Plan d’eau régional surtout utile pour des questions locales sur la Provence, l’industrie ou les hydravions."
 revue_claude: 2026-12-19

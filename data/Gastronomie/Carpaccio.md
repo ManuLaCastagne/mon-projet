@@ -1,4 +1,7 @@
 ---
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Terme culinaire très classique, associé à la viande crue, à l'Italie et au peintre Vittore Carpaccio."
 ---

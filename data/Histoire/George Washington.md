@@ -18,6 +18,13 @@ indice_5 :
   - Figure sur le billet de un dollar
 indice_6 : 
   - Inauguration en 1789
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "président"
+  - "commandant en chef"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Père fondateur et premier président des États-Unis, incontournable pour l’indépendance américaine, les institutions et la naissance de la république."
 ---

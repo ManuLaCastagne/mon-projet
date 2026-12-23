@@ -20,6 +20,9 @@ indice_6 :
   - amante ambitieuse
 questions:
  - Quelle femme de Néron avait pour habitude de se baigner dans du lait d'ânesse ?
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Épouse de Néron connue surtout par quelques épisodes de l’histoire impériale romaine, donc assez spécialisée."
 revue_claude: 2026-12-12

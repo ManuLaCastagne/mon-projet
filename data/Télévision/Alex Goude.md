@@ -19,6 +19,11 @@ indice_5 :
   - Passionné de sciences
 indice_6 : 
   - Parade Broadway
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Animateur de télévision identifiable par quelques émissions populaires, mais peu rentable au regard de la culture générale large."
 revue_claude: 2026-12-22

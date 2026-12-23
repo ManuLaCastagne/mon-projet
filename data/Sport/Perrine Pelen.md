@@ -20,6 +20,11 @@ indice_6 :
   - Slalom
 questions:
  - En 1984, quelle skieuse française a remporté une médaille d'argent et de bronze à Sarajevo ?
+nationalite:
+  - "France"
+metier:
+  - "alpine"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Skieuse française médaillée olympique, dont la carrière demeure assez peu présente dans la culture générale large."
 revue_claude: 2026-12-02

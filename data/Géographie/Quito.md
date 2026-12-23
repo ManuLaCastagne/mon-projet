@@ -22,6 +22,9 @@ indice_5 :
   - altitude élevée
 indice_6 : 
   - centre historique colonial
+pays:
+  - "Équateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale andine associée à l’Équateur, à l’altitude, à l’UNESCO et à l’histoire coloniale, offrant plusieurs angles classiques de quiz."
 revue_claude: 2026-12-08

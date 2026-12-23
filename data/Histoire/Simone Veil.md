@@ -18,6 +18,12 @@ indice_5:
   - Loi sur l'IVG en 1975
 indice_6:
   - Académicienne française
+nationalite:
+  - "Belgique"
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Personnalité française incontournable, associée à la loi sur l’IVG, à la déportation, à l’Europe et aux droits des femmes."
 ---

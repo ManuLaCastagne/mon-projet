@@ -20,6 +20,12 @@ indice_5:
   - Manet
 indice_6:
   - Danaé
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Peintre centrale de l’impressionnisme, elle permet des liens fréquents avec Manet, les expositions impressionnistes et la place des femmes dans l’art."
 revue_claude: 2026-12-23

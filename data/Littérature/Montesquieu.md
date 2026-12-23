@@ -22,6 +22,12 @@ indice_6 :
   - critique de la monarchie absolue
 questions:
  - En 1748,  pour éviter la censure, quel auteur français publia anonymement à Genève "De l'esprit des lois" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Figure fondamentale des Lumières, associée à la séparation des pouvoirs, aux Lettres persanes et à l’histoire des idées politiques."
 ---

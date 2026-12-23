@@ -20,6 +20,11 @@ indice_6 :
   - Lions britanniques et irlandais
 questions:
  - Quel rugbyman gallois, né en 1947, statufié de son vivant à Cardiff…
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "joueur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Légende du rugby mondial, surtout mobilisée autour du rugby gallois, des Lions britanniques et de son essai emblématique de 1973."
 revue_claude: 2026-12-12

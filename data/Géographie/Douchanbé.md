@@ -22,6 +22,9 @@ indice_5:
   - rivière Vakhsh
 indice_6:
   - Pamir
+pays:
+  - "Tadjikistan"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’Asie centrale identifiable dans les quiz de pays et d’ex-URSS, mais offrant peu d’angles indépendants."
 revue_claude: 2026-12-19

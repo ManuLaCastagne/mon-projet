@@ -20,6 +20,10 @@ indice_6 :
   - émissions télévisées des années 80
 questions:
  - Déclenchant le rire de Denise Fabre, et ponctuant mes tours faussement ratés d'exclamations comme "Décontrachté" et "Y m'énerve"...
+nationalite:
+  - "Espagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Personnage télévisuel très marquant des années 1980, associé à la magie, à l'humour et à plusieurs émissions françaises cultes."
 revue_claude: 2026-11-30

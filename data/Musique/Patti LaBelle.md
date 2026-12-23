@@ -22,6 +22,11 @@ indice_6 :
   - inspiratrice de nombreux artistes contemporains
 questions:
  - En 1975, dans le tube "Lady Marmelade", quelle chanteuse américaine pose cette question  "Voulez-vous..."
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande voix de la soul et du R&B, rendue particulièrement mémorable par Labelle et « Lady Marmalade »."
 revue_claude: 2026-12-04

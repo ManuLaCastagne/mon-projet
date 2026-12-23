@@ -20,6 +20,12 @@ indice_6 :
   - Le Cercle
 questions:
  - En 2002, quel romancier se montre nu à la télévision, tout comme ses invités, lors de son émission "Des livres et moi"?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Écrivain médiatique connu pour 99 Francs et ses activités de critique, mais sa fréquence reste inférieure à celle des grandes figures littéraires."
 revue_claude: 2026-12-10

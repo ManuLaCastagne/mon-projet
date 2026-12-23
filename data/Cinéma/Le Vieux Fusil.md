@@ -21,6 +21,12 @@ indice_5:
   - château de Bruniquel
 indice_6:
   - Robert Enrico
+realisateur:
+  - "[[Robert Enrico]]"
+pays:
+  - "Allemagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand succès du cinéma français, fréquemment associé aux César, à la Résistance, à Romy Schneider, Philippe Noiret et à la vengeance."
 revue_claude: 2026-12-15

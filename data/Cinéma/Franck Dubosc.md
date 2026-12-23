@@ -22,6 +22,12 @@ indice_6 :
   - Astérix aux Jeux Olympiques
 questions:
  - Acteur et humoriste né en 1963, élève au conservatoire de Rouen, j'obtiens en 85 le 1er rôle du film "A nous les garçons".
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Humoriste et acteur français populaire, régulièrement cité pour Camping et ses spectacles, mais d'importance culturelle plus limitée."
 revue_claude: 2026-12-16

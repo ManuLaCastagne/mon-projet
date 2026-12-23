@@ -21,6 +21,11 @@ indice_5:
   - Je t'aime
 indice_6:
   - je t'aime
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur majeur de la modernité cinématographique, associé à plusieurs œuvres classiques mais moins fréquent que les cinéastes les plus populaires."
 revue_claude: 2026-11-24

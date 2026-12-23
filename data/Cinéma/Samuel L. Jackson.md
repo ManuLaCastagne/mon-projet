@@ -20,6 +20,12 @@ indice_5:
   - Star Wars
 indice_6:
   - filmographie impressionnante
+nationalite:
+  - "Gabon"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: Même référence que Samuel L. Jackson, incontournable par Pulp Fiction, Marvel, son immense filmographie et ses records au box-office.
 revue_claude: 2026-12-09

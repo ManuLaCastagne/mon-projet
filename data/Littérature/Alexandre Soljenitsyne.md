@@ -22,6 +22,13 @@ indice_6 :
   - écrivain russe
 questions:
  - Auteur exilé du "Pavillon des cancéreux" et de "L'Archipel du goulag", je m'éteins en 2008 à l'âge de 89 ans, je suis…
+nationalite:
+  - "Russie"
+  - "Russie soviétique"
+  - "Union soviétique"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Soljenitsyne est un repère majeur pour le Goulag, la dissidence soviétique, le prix Nobel et l'histoire du XXe siècle."
 revue_claude: 2026-12-20

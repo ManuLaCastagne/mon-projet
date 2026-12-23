@@ -22,6 +22,12 @@ indice_6 :
   - Dichterliebe Opus 48
 questions:
  - En 1818, quel compositeur allemand écrivit à sa bien-aimée Clara que sa fantaisie était un long cri d'amour vers elle ?
+nationalite:
+  - "royaume de Saxe"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur romantique majeur, utile pour des questions sur Clara Schumann, le piano, les œuvres musicales et son parcours biographique."
 revue_claude: 2026-12-04

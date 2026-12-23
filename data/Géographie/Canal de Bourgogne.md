@@ -3,6 +3,9 @@ tags:
   - XVIIIe
   - XIXe
 date: 1775
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Canal français d’intérêt patrimonial mais rarement mobilisé dans les quiz généralistes en dehors d’une question spécialisée."
 ---

@@ -22,6 +22,9 @@ indice_6 :
   - comédie romantique
 questions:
  - En 1993, dans quel film le personnage incarné par Bill Murray revit-il chaque jour...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Comédie culte mondialement connue, associée à Bill Murray, à la Journée de la marmotte, à la boucle temporelle et à de nombreuses références culturelles."
 ---

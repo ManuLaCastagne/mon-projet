@@ -18,6 +18,11 @@ indice_5:
   - Maillot rose
 indice_6:
   - Royaume-Uni
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "cycliste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Vainqueur ponctuel d’un Grand Tour, il demeure une référence récente et assez étroite du cyclisme britannique."
 ---

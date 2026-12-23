@@ -20,6 +20,11 @@ indice_6 :
   - décès en 2022
 questions:
  - De quelle reine l'avènement au trône d'Espagne, en 1833, alors qu'elle n'avait pas encore 3 ans, a-t-il provoqué une guerre civile dans le pays?
+nationalite:
+  - "Espagne"
+metier:
+  - "dirigeant"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Reine d’Espagne liée aux guerres carlistes et à la révolution de 1868, mais nettement moins présente dans les quiz que son homonyme britannique."
 revue_claude: 2026-12-11

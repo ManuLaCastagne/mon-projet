@@ -19,6 +19,9 @@ indice_5 :
   - expérience sociale
 indice_6 : 
   - experts en relations
+pays:
+  - "Danemark"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Programme de téléréalité bien identifié du paysage audiovisuel français, mais offrant peu d'angles de culture générale indépendants."
 ---

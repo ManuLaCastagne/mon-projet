@@ -23,6 +23,10 @@ indice_6 :
   - sculpteur
 questions:
  - Quelle collectionneuse d'art disparue en 2009, modèle de nombreux artistes, créa une fondation qui porte son nom à Paris ?
+nationalite:
+  - "France"
+  - "royaume de Roumanie"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Muse de Maillol et fondatrice du musée éponyme, Dina Vierny constitue surtout une question biographique ponctuelle."
 revue_claude: 2026-12-01

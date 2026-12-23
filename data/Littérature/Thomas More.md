@@ -22,6 +22,12 @@ indice_6 :
   - critique sociale
 questions:
  - Quel humaniste et homme politique anglais est auteur de "L'Utopie" en 1516 ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "politique"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Humaniste, chancelier et martyr anglais, Thomas More permet de relier Renaissance, politique d'Henri VIII, catholicisme et naissance de la notion d'utopie."
 ---

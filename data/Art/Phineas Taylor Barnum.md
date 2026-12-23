@@ -23,6 +23,9 @@ indice_6 :
   - Musées de curiosités
 questions:
  - Quel imprésario et entrepreneur de spectacles américain est initiateur du cirque à triple piste ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Barnum est une figure classique du spectacle et de l'entrepreneuriat américain, associée au cirque, à la publicité et aux canulars."
 revue_claude: 2026-12-05

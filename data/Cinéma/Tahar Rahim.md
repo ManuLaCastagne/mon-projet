@@ -21,6 +21,11 @@ indice_5:
   - Zodiaque
 indice_6:
   - Mary Magdalene
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: Acteur français révélé par Un prophète et présent dans des productions internationales, avec plusieurs repères cinématographiques et télévisuels.
 revue_claude: 2026-12-15

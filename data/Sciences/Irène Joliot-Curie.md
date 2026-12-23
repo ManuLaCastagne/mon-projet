@@ -20,6 +20,12 @@ indice_6 :
   - Sorbonne
 questions:
  - En 1935, quelle physicienne, fille de Pierre Curie et de Marie Curie, reçoit avec son mari le Nobel de chimie pour avoir découvert la radioactivité artificielle?
+nationalite:
+  - "France"
+metier:
+  - "physicienne"
+  - "chimiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Irène Joliot-Curie est rentable pour les questions sur la famille Curie, les Nobel, la radioactivité et l’histoire scientifique française."
 revue_claude: 2026-12-07

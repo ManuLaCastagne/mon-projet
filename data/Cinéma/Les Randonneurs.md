@@ -22,6 +22,9 @@ indice_6 :
   - Benoît Poelvoorde
 questions:
  - En 1997, dans quel film de Philippe Harel un groupe de promeneurs se disputent-ils en Corse ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie française des années 1990 identifiable par son casting, mais trop secondaire pour constituer une priorité."
 revue_claude: 2026-12-17

@@ -20,6 +20,12 @@ indice_5:
   - Essai sur les droits des femmes
 indice_6:
   - Elle s’est suicidée en 1941
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+  - "auteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du modernisme anglophone, reliée à plusieurs romans, au groupe de Bloomsbury et à la réflexion féministe."
 revue_claude: 2026-12-20

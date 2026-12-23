@@ -20,6 +20,11 @@ indice_6 :
   - FC Girondins de Bordeaux
 questions:
  - Lors d'un match du Mondial 1982, quel défenseur français...
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Sa collision avec Schumacher en 1982 en fait une réponse classique, même si le reste de sa carrière est moins transversal."
 revue_claude: 2026-12-12

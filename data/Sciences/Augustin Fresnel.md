@@ -20,6 +20,12 @@ indice_6 :
   - Théorie de la diffraction
 questions:
  - A quel physicien français doit-on la lentille à échelon pour les phares à la fin du XVIIIe ?
+nationalite:
+  - "France"
+metier:
+  - "physicien"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Physicien majeur de l’optique ondulatoire et des lentilles de phare, mais moins fréquent que les figures scientifiques universellement connues."
 revue_claude: 2026-12-03

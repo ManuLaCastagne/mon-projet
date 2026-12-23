@@ -22,6 +22,9 @@ indice_6 :
   - opéra
 questions:
  - En 1984, quel film de Milos Forman évoque la personnalité et la vie de Mozart, au cours du XVIIIe siècle?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film oscarisé et très classique, à la croisée du cinéma, de la musique, de l’histoire et de la figure de Mozart."
 revue_claude: 2026-12-14

@@ -20,6 +20,11 @@ indice_6 :
   - Top 14
 questions:
  - Quel ancien joueur de rugby évoluant au poste de pilier était surnommé Cali ?
+nationalite:
+  - "France"
+metier:
+  - "joueur de rugby à xv"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue du rugby français, exploitable pour le XV de France, le Tournoi, les clubs et son parcours international."
 revue_claude: 2026-12-12

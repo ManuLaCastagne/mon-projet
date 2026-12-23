@@ -20,6 +20,9 @@ indice_6 :
   - Toutouyoutou
 questions:
  - Quelle émission était présentée par un duo de danseuses prénommées Véronique et Davina ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Émission culte des années 1980, facilement interrogée via Véronique et Davina, le fitness télévisé et son générique célèbre."
 revue_claude: 2026-12-10

@@ -22,6 +22,9 @@ indice_6 :
   - ours brutalement réaliste
 questions:
  - En 2016, pour quel film d'Alejandro Gonzalez Inarritu...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Succès important associé à DiCaprio, Iñárritu, aux Oscars, à Hugh Glass et au thème de la survie."
 ---

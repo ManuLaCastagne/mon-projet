@@ -20,6 +20,11 @@ indice_5 :
   - New York
 indice_6 : 
   - comédie dramatique des années 80
+realisateur:
+  - "[[Sydney Pollack]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Comédie classique et très récompensée, souvent questionnée via Dustin Hoffman, Sydney Pollack, les Oscars et le travestissement."
 ---

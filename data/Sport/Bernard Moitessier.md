@@ -20,6 +20,11 @@ indice_6 :
   - Tahiti
 questions:
  - En 1969, quel navigateur français renonce à la victoire alors qu'il est en tête de la 1re course autour du monde en solitaire sans escale?
+nationalite:
+  - "France"
+metier:
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Navigateur rendu célèbre par son abandon du Golden Globe Challenge et son récit, sujet marquant mais relativement spécialisé."
 ---

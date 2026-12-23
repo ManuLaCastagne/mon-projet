@@ -22,6 +22,12 @@ indice_6 :
   - Patrick Bruel
 questions:
  - En 2000, quelle chanteuse canadienne connaît son plus gros succès en France avec le titre "Parle-moi"?
+nationalite:
+  - "Canada"
+metier:
+  - "chanteuse"
+  - "interprété"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste francophone reconnue au Québec et en France, mais dont les références restent relativement limitées hors de la chanson."
 ---

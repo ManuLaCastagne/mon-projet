@@ -18,6 +18,11 @@ indice_5:
   - Nos Patriotes
 indice_6:
   - Maternelle
+nationalite:
+  - "Belgique"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Actrice belge remarquée dès Rosetta et associée à plusieurs récompenses, mais dont la notoriété reste surtout cinéphile et francophone."
 revue_claude: 2026-12-16

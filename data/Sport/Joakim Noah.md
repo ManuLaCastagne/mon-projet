@@ -20,6 +20,13 @@ indice_6 :
   - France
 questions:
  - Les New York Knicks en 2016 avant de jouer pour les Memphis Grizzlies puis pour les Clippers de Los Angeles.  Fils d'un tennisman, évoluant au poste...
+nationalite:
+  - "France"
+  - "Suède"
+  - "États-Unis"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Joakim Noah est un basketteur français-américain identifiable par la NBA, la NCAA, les Bulls et sa filiation avec Yannick Noah."
 ---

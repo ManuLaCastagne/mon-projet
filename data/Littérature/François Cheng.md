@@ -22,6 +22,13 @@ indice_6 :
   - Cinq méditations sur la beauté
 questions:
  - En 1998, quel écrivain français d'origine chinoise reçoit le prix Fémina, à 69 ans, pour son 1er roman "Le Dit de Tianyi"?
+nationalite:
+  - "France"
+  - "République populaire de Chine"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain et académicien important dans la littérature francophone, mais encore relativement peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-21

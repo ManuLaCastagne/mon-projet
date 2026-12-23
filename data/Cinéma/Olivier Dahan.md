@@ -18,6 +18,12 @@ indice_5 :
   - Édith Piaf
 indice_6 : 
   - réalisateur français
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Réalisateur surtout identifié à La Môme et à Édith Piaf, avec une notoriété concentrée sur quelques œuvres."
 revue_claude: 2026-12-16

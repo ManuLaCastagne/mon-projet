@@ -21,6 +21,11 @@ indice_5:
   - Le Cousin
 indice_6:
   - Gérard Depardieu
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Réalisateur français estimé et associé à quelques classiques, mais moins fréquent et moins transversal que les figures majeures du cinéma."
 revue_claude: 2026-12-16

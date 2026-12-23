@@ -22,6 +22,9 @@ indice_5:
   - entourée par l'Espagne et la France
 indice_6:
   - abrite la Casa de la Vall
+pays:
+  - "Andorre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale d’un micro-État souvent interrogée, mais offrant peu d’angles indépendants au-delà de la géographie pyrénéenne et du tourisme."
 revue_claude: 2026-12-04

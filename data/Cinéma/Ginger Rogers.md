@@ -22,6 +22,12 @@ indice_6 :
   - Top Hat
 questions:
  - Quelle danseuse blonde était la partenaire de Fred Astaire ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de la comédie musicale hollywoodienne, particulièrement rentable grâce à son duo avec Fred Astaire."
 revue_claude: 2026-12-15

@@ -22,6 +22,12 @@ indice_6 :
   - inspirateur du théâtre de l'absurde
 questions:
  - Quel écrivain français écrit en 1947 la pièce "Les Bonnes" inspirée de l'affaire des sœurs Papin ?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "poète"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Écrivain et dramaturge marquant par ses œuvres provocantes, son parcours carcéral et son influence culturelle, Genet reste néanmoins assez spécialisé."
 revue_claude: 2026-12-20

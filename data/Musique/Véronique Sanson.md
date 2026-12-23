@@ -18,6 +18,12 @@ indice_5 :
   - Michel Berger
 indice_6 : 
   - Olympia
+nationalite:
+  - "France"
+metier:
+  - "compositrice"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande auteure-compositrice française, utile pour la chanson, les collaborations internationales, les Victoires et la musique des années 1970."
 revue_claude: 2026-12-19

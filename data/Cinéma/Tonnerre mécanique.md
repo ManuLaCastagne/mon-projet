@@ -20,6 +20,9 @@ indice_5 :
   - Michael Knight
 questions:
  - Dans quelle série le policier Jessie Mach enfourche-t-il une moto équipée de roquettes et d'un système de rayons laser pour mener ses enquêtes?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Série d'action des années 1980 assez oubliée, ne fournissant que quelques repères télévisuels spécialisés."
 ---

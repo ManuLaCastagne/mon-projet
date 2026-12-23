@@ -20,6 +20,11 @@ indice_5:
   - collaboratrice de Burt Bacharach
 indice_6:
   - détentrice de cinq Grammy Awards
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Chanteuse importante de la pop et du jazz, notamment grâce à Bacharach-David, ses tubes et ses récompenses, mais moins incontournable qu’Ella Fitzgerald."
 revue_claude: 2026-12-19

@@ -19,6 +19,12 @@ indice_5 :
   - impliqué dans le monde des médias
 indice_6 : 
   - français d'origine marocaine
+nationalite:
+  - "France"
+metier:
+  - "chroniqueur"
+  - "chauffeur-livreur"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Chroniqueur médiatique contemporain très spécialisé, dont les références reposent surtout sur quelques émissions récentes."
 revue_claude: 2026-12-10

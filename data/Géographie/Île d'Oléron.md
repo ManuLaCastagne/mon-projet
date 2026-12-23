@@ -24,6 +24,9 @@ indice_6 :
   - Saint-Pierre-d'Oléron
 questions:
  - Quelle île de l'océan Atlantique est la plus grande île de France métropolitaine après la Corse?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Grande île touristique française connue pour ses huîtres, ses marais et son pont, mais d’importance générale limitée."
 revue_claude: 2026-12-04

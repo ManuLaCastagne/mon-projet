@@ -22,6 +22,12 @@ indice_6 :
   - Funk et soul bassiste virtuose
 questions:
  - Quelle technique, appelé "slapping" est  associée à ce musicien ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "bassiste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Bassiste funk influent, mais principalement pertinent pour des questions spécialisées sur le funk, le slap et Sly and the Family Stone."
 revue_claude: 2026-12-04

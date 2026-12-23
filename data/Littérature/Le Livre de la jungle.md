@@ -22,6 +22,9 @@ indice_6 :
   - Akela
 questions:
  - Surnommé la grenouille, j'ai survécu, alors que j'étais bébé, à l'attaque d'un campement de bûcherons par un tigre, avant d'être adopté par Raksha...
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Classique mondial de Kipling et de la culture enfantine, abondamment interrogé par ses personnages, ses adaptations, l’Inde et Mowgli."
 revue_claude: 2026-12-19

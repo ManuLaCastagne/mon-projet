@@ -23,6 +23,11 @@ indice_6 :
   - Peintre français
 questions:
  - Quel peintre français, disparu en 1958, à 82 ans, s'étant souvent vanté de n'avoir jamais suivi un cours de peinture, est l'un des maîtres du fauvisme?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Peintre fauve significatif mais moins incontournable que Matisse ou Derain, Vlaminck intervient surtout dans des questions sur le fauvisme."
 revue_claude: 2026-12-01

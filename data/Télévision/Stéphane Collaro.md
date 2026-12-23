@@ -20,6 +20,11 @@ indice_6 :
   - années 1980
 questions:
  - Humoriste exerçant également à la radio, entre 1979 et 1987, je lance plusieurs shows télévisés où l'on retrouve mes compères Philippe Bruneau, Jean Roucas, Guy Montagné et Claire Nadeau entourés des célèbre "Coco Girls"...
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur et humoriste marquant de la télévision française des années 1980, régulièrement mobilisable dans les questions sur les émissions cultes."
 revue_claude: 2026-12-05

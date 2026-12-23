@@ -23,6 +23,13 @@ indice_6:
   - influence de Vitebsk et Paris
 questions:
   - Peintre français d'origine  russe, inspiré par le folklore juif dans les toiles "Moi et le village" ou "Le Violoniste".
+nationalite:
+  - "France"
+  - "Russie"
+  - "Russie soviétique"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Grand artiste du XXe siècle, transversal par la peinture, le judaïsme, le théâtre, les vitraux, Paris, la Russie et l’art public."
 revue_claude: 2026-12-10

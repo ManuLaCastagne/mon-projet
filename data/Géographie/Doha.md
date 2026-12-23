@@ -22,6 +22,9 @@ indice_5 :
   - Musée d'Art Islamique
 indice_6 : 
   - Aspire Zone
+pays:
+  - "Qatar"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Capitale du Qatar, Doha est utile pour les questions sur le Golfe, le pétrole, les événements sportifs et l’urbanisme contemporain."
 ---

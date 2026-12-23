@@ -22,6 +22,9 @@ indice_5 :
   - colline d'argent
 indice_6 : 
   - Comayagüela
+pays:
+  - "Honduras"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Capitale du Honduras utile dans les questions de capitales, mais peu transversale et moins fréquente que les grandes métropoles régionales."
 revue_claude: 2026-12-19

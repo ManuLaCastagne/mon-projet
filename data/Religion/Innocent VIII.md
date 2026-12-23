@@ -18,6 +18,9 @@ indice_5 :
   - 1484-1492
 indice_6 : 
   - Concordat de Tolentino
+metier:
+  - "catholique"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Pape de la fin du XVe siècle associé à la sorcellerie et à quelques controverses, mais rarement prioritaire."
 revue_claude: 2026-12-13

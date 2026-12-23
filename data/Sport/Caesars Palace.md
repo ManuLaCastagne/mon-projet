@@ -20,6 +20,9 @@ indice_6 :
   - Spectacles de lutte
 questions:
  - Quelle ville du Nevada abrite le Caesars Palace, connu pour avoir accueilli de grands combats comme celui ayant opposé...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Hôtel-casino emblématique de Las Vegas associé à la boxe, à la Formule 1 et au poker, avec une fréquence quiz modérée."
 revue_claude: 2026-12-12

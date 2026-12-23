@@ -22,6 +22,12 @@ indice_6 :
   - Le Livre de la déraison souriante
 questions:
  - En 1969, quel écrivain raconte les aventures du jeune Olivier dans le roman "Les Allumettes suédoises"?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur populaire surtout retenu pour Les Allumettes suédoises, avec une notoriété et une fréquence quiz intermédiaires."
 revue_claude: 2026-12-21

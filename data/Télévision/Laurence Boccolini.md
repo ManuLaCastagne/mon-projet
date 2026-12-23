@@ -18,6 +18,9 @@ indice_5 :
   - France 2
 indice_6 : 
   - France Télévisions
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animatrice très identifiable par Le Maillon faible, Mask Singer et plusieurs jeux télévisés français."
 revue_claude: 2026-12-22

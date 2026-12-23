@@ -22,6 +22,12 @@ indice_6 :
   - personnages LGBTQ+
 questions:
  - En 2018, quel écrivain américain évoque son parcours dans l'autobiographie intitulée "Mon Autre Famille", 4 ans après la publication de ses dernières "Chroniques de San Francisco"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Auteur important pour la représentation LGBT et la vie culturelle de San Francisco, mais rarement interrogé en quiz généraliste francophone."
 revue_claude: 2026-12-21

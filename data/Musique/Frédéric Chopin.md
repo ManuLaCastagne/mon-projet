@@ -21,6 +21,14 @@ indice_5 :
 indice_6 : 
   - Études
 questions:
+nationalite:
+  - "France"
+  - "Russie"
+  - "duché de Varsovie"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur incontournable du romantisme, particulièrement rentable pour le piano, la Pologne, Paris, George Sand et un vaste répertoire."
 questions_tv_archivees:

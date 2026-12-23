@@ -18,6 +18,12 @@ indice_5 :
   - culture et entretiens
 indice_6 : 
   - France Inter
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Figure importante de la radio et de la télévision françaises, exploitable à travers plusieurs émissions emblématiques et le journalisme culturel."
 revue_claude: 2026-12-10

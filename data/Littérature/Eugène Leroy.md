@@ -22,6 +22,12 @@ indice_6 :
   - Roman Le Planétarium
 questions:
  - Quel romancier né en 1836, a créé Jacquou le Croquant ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Peintre français reconnu des amateurs d’art, mais référence très spécialisée et rarement interrogée en quiz généraliste."
 revue_claude: 2026-12-21

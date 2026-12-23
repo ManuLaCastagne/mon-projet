@@ -18,6 +18,12 @@ indice_5:
   - Alain Delon
 indice_6:
   - Sylvie Tellier
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Célébrité française bien identifiée grâce au mannequinat, au cinéma et à Marianne, sans être une figure incontournable."
 revue_claude: 2026-12-22

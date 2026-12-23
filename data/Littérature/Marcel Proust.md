@@ -22,6 +22,12 @@ indice_6 :
   - Albertine
 questions:
  - Quel écrivain a été contraint de rester alité pour se consacrer, dès l'âge de 42 ans, à l'écriture de son oeuvre qui comporte le volume "La Prisonnière"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Proust est un incontournable de la littérature française, avec une œuvre, des personnages, des thèmes et des références culturelles abondamment interrogés."
 revue_claude: 2026-12-04

@@ -18,6 +18,12 @@ indice_5 :
   - 1964
 indice_6 : 
   - Oscar pour meilleure histoire originale
+realisateur:
+  - "[[Philippe de Broca]]"
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique d'aventure français très rentable grâce à Belmondo, Philippe de Broca, Tintin, le Brésil et son influence sur Spielberg."
 revue_claude: 2026-12-08

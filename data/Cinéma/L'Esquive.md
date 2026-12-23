@@ -18,6 +18,11 @@ indice_5 :
   - Drame français
 indice_6 : 
   - Banlieue parisienne
+realisateur:
+  - "[[Abdellatif Kechiche]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film césarisé d'Abdellatif Kechiche, très utile pour le cinéma français, Marivaux, la banlieue et Sara Forestier."
 revue_claude: 2026-12-08

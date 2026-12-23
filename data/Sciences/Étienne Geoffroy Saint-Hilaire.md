@@ -18,6 +18,11 @@ indice_5:
   - monogenèse des espèces
 indice_6:
   - Muséum national d'Histoire naturelle
+nationalite:
+  - "France"
+metier:
+  - "naturaliste"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Naturaliste français intéressant pour l’anatomie comparée et l’expédition d’Égypte, mais rarement demandé au niveau généraliste."
 revue_claude: 2026-12-14

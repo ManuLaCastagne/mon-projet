@@ -1,4 +1,7 @@
 ---
+nationalite:
+  - "royaume ptolémaïque"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Césarion est un personnage secondaire de la fin de l’Égypte ptolémaïque, surtout utile dans le contexte de César et Cléopâtre."
 ---

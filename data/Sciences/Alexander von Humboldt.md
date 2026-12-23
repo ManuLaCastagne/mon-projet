@@ -18,6 +18,12 @@ indice_5 :
   - Voyage aux régions équinoxiales du Nouveau Continent
 indice_6 : 
   - Humboldtian Science
+nationalite:
+  - "Allemagne"
+metier:
+  - "naturaliste"
+  - "explorateur"
+identite: a_verifier
 culture_g_score: 75
 culture_g_justification: "Explorateur et naturaliste majeur, utile pour aborder géographie, écologie, climatologie, voyages scientifiques et histoire des sciences."
 ---

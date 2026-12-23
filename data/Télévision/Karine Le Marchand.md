@@ -21,6 +21,11 @@ indice_6 :
   - agriculteurs
 questions:
  - Du Mérite agricole. Présentatrice de "L'Amour est dans le pré" depuis 10 ans...
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Animatrice très connue grâce à L'amour est dans le pré, mais ses possibilités de questions restent surtout centrées sur la télévision."
 revue_claude: 2026-12-22

@@ -22,6 +22,12 @@ indice_6 :
   - Premier homme
 questions:
  - Quel cinéaste américain, fils d'un mathématicien et informaticien français, a reçu en 2018 l'oscar du meilleur réalisateur pour "La La land"?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur contemporain important, associé à Whiplash, La La Land et Babylon ainsi qu'à de nombreux records et récompenses."
 revue_claude: 2026-12-15

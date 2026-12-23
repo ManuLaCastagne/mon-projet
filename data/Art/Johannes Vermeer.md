@@ -21,6 +21,12 @@ indice_5:
   - Delft
 indice_6:
   - XVIIe siècle
+nationalite:
+  - "Provinces-Unies"
+metier:
+  - "peintre"
+  - "marchand d'art"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Vermeer est régulièrement associé à La Jeune Fille à la perle, La Laitière, l’âge d’or néerlandais et la peinture de genre."
 revue_claude: 2026-12-23

@@ -18,6 +18,10 @@ indice_5:
   - marionnette sur un plateau
 indice_6:
   - voyage à travers le monde
+pays:
+  - "France"
+  - "Pologne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnage enfantin ancien et identifiable, utile pour des questions sur l’animation, les marionnettes, Albert Barillé et la chanson."
 revue_claude: 2026-12-05

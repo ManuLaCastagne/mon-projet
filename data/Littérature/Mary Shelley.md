@@ -22,6 +22,12 @@ indice_6 :
   - Romantisme
 questions:
  - En 1818, quelle femme de lettres anglaise publie le roman "Frankenstein ou le Prométhée moderne"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+  - "poète"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Créatrice de Frankenstein, figure incontournable reliant littérature gothique, science-fiction, romantisme, histoire des femmes et culture populaire."
 revue_claude: 2026-12-04

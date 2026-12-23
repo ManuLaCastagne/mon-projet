@@ -20,6 +20,12 @@ indice_5:
   - adaptation de roman
 indice_6:
   - 1961
+realisateur:
+  - "[[Jean-Pierre Melville]]"
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film reconnu de Melville, utile pour croiser littérature et cinéma, mais trop spécialisé pour être une priorité générale."
 revue_claude: 2026-12-03

@@ -18,6 +18,9 @@ indice_5:
   - commerce de cuivre
 indice_6:
   - Kenneth Kaunda
+pays:
+  - "Zambie"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale d’un pays d’Afrique australe régulièrement associée à l’indépendance et à la géographie régionale, avec peu d’angles autonomes."
 ---

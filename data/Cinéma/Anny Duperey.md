@@ -20,6 +20,12 @@ indice_5:
   - Le Grand Pardon
 indice_6:
   - Stavisky
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice et écrivaine française populaire, mais principalement connue dans des contextes télévisuels et cinématographiques assez ciblés."
 revue_claude: 2026-12-16

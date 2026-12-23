@@ -18,6 +18,11 @@ indice_5 :
   - émission dominicale
 indice_6 : 
   - journaliste française
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice durablement associée à Thé ou Café, mais principalement connue dans un registre télévisuel étroit."
 revue_claude: 2026-12-22

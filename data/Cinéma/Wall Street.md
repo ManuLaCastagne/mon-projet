@@ -22,6 +22,11 @@ indice_6 :
   - greed is good
 questions:
  - En 1988, dans quelle comédie dramatique d'Oliver Stone Michael Douglas est-il un puissant homme d'affaires...
+realisateur:
+  - "[[Oliver Stone]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film emblématique d’Oliver Stone, exploitable par la finance, Gordon Gekko, Michael Douglas, Wall Street et la critique du capitalisme."
 revue_claude: 2026-12-15

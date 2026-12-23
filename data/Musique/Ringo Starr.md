@@ -1,4 +1,9 @@
 ---
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "batteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Batteur des Beatles et figure incontournable de la musique populaire, régulièrement interrogé sur le groupe, ses chansons et sa carrière solo."
 revue_claude: 2026-12-09

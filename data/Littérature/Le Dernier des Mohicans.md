@@ -22,6 +22,11 @@ indice_6 :
   - Guerre de la Conquête
 questions:
  - 1826. Quel roman de James Fenimore Cooper se passant au 18e siècle en Amérique du Nord met en scène la jeune Alice Monro ?
+auteur:
+  - "[[James Fenimore Cooper]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique américain connu par son contexte historique, ses adaptations, ses personnages et la représentation des peuples autochtones."
 revue_claude: 2026-12-10

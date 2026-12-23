@@ -18,6 +18,11 @@ indice_5 :
   - Acte Unique Européen
 indice_6 : 
   - Jospin
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ancien Premier ministre associé au RMI, aux accords de Matignon et à la gauche française, offrant plusieurs angles classiques de quiz."
 ---

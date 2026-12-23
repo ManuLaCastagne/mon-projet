@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - Le Grand Pouvoir du Chninkel
 questions:
+nationalite:
+  - "Belgique"
+metier:
+  - "scénariste"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Scénariste majeur de la bande dessinée francophone, Van Hamme est très rentable grâce à XIII, Thorgal, Largo Winch et leurs adaptations."
 questions_tv_archivees:

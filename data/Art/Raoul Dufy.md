@@ -23,6 +23,12 @@ indice_6 :
   - œuvres sur les festivals et la musique
 questions:
  - Quel peintre havrais a peint "La Baie des Anges" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Raoul Dufy est un artiste français classique, utile pour les mouvements picturaux, les arts décoratifs et certaines expositions historiques."
 revue_claude: 2026-12-01

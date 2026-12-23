@@ -20,6 +20,12 @@ indice_6 :
   - Église catholique
 questions:
  - Dans un traité publié en 1543, quel astronome polonais a émis l'hypothèse du mouvement de la Terre et des autres planètes autour du Soleil ?
+nationalite:
+  - "Royaume de Pologne"
+metier:
+  - "astronome"
+  - "chanoine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice de la révolution scientifique, incontournable pour l’héliocentrisme, la Renaissance, l’astronomie et l’histoire des idées."
 revue_claude: 2026-12-14

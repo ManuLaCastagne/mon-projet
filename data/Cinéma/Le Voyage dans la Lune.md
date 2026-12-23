@@ -22,6 +22,13 @@ indice_6 :
   - surface lunaire
 questions:
  - Quelle oeuvre de Georges Méliès, mettant en scène un club d'astronautes, est considéré comme le 1er film de science-fiction ?
+auteur:
+  - "[[Georges Méliès]]"
+realisateur:
+  - "[[Georges Méliès]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Film fondateur du cinéma de science-fiction et des effets spéciaux, immédiatement reconnaissable par son image de la Lune."
 revue_claude: 2026-12-03

@@ -20,6 +20,9 @@ indice_5 :
   - aéroport international Tashkent
 indice_6 : 
   - grand centre économique et culturel
+pays:
+  - "Ouzbékistan"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale d'Asie centrale classique, associée à la route de la soie, à l'Union soviétique et à la géographie de l'Ouzbékistan."
 revue_claude: 2026-11-25

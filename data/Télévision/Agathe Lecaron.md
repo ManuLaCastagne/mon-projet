@@ -18,6 +18,11 @@ indice_5 :
   - carrière dans l'animation jeunesse
 indice_6 : 
   - visage emblématique de France Télévisions
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice française identifiable par Les Maternelles, mais dont la portée reste principalement télévisuelle et contemporaine."
 revue_claude: 2026-12-22

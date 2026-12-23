@@ -20,6 +20,12 @@ indice_6 :
   - ministre de la Jeunesse et des Sports
 questions:
  - Sportif français né en 1940, j'ai été le dernier porteur de la flamme olympique lors des JO de Grenoble en 1968. 3 fois champion d'Europe de patinage artistique entre 1962 et 1964, j'ai été médaillé d'argent lors des Jeux d'Innsbruck avant d'être sacré champion du monde en 1965. Patineur réputé...
+nationalite:
+  - "France"
+metier:
+  - "patineur artistique"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Patineur et ancien ministre français intéressant, mais rarement interrogé hors de quelques repères biographiques."
 ---

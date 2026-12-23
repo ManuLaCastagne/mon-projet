@@ -21,6 +21,11 @@ indice_5:
   - Auteur de la Nouvelle Revue française
 indice_6:
   - Évasion et voyage
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain des Hussards et membre de l’Académie française, mais moins fréquent et moins structurant que les grands romanciers français."
 revue_claude: 2026-12-21

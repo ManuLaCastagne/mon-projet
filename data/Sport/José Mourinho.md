@@ -20,6 +20,11 @@ indice_6 :
   - FC Porto
 questions:
  - Le fils d'un ancien gardien de but international de foot. Adjoint de Bobby Robson puis de Luis Vangal au FC Barcelone...
+nationalite:
+  - "Portugal"
+metier:
+  - "entraîneur de football"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Entraîneur très médiatisé, rentable grâce à ses clubs, ses titres européens, ses rivalités et ses multiples étapes en Europe."
 ---

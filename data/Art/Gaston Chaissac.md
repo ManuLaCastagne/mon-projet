@@ -23,6 +23,12 @@ indice_6 :
   - collages et assemblages
 questions:
  - A quel artiste français, disparu en 1964 à La Roche-sur-Yon, figure importante de l'art brut, doit-on des "Totems" en bois peint?
+nationalite:
+  - "France"
+metier:
+  - "artiste peintre"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Figure originale de l’art brut, Chaissac reste une référence de niche, surtout mobilisée dans des questions spécialisées."
 revue_claude: 2026-12-01

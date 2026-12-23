@@ -1,4 +1,11 @@
 ---
+nationalite:
+  - "France"
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Actrice française identifiable par sa filiation avec Deneuve et Gainsbourg ainsi que par une carrière entre cinéma d’auteur et populaire."
 revue_claude: 2026-12-03

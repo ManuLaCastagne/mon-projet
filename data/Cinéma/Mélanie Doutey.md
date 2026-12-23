@@ -16,6 +16,11 @@ indice_5:
   - Le Grand Bain
 indice_6:
   - El Lobo
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Actrice française identifiable surtout par quelques comédies et séries, avec une faible fréquence dans les quiz généralistes."
 creation: cm033

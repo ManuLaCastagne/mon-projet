@@ -22,6 +22,9 @@ indice_5 :
   - Plaza Bolívar
 indice_6 : 
   - Museo del Oro
+pays:
+  - "Colombie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale d’un grand pays d’Amérique du Sud, Bogota revient dans des questions de géographie, d’altitude, d’histoire et de culture."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - décédé en 2017
 questions:
  - En 1988, quel ancien maire de Saint-Etienne devient ministre de la Fonction publique et des Réformes ? Ancien maire de Saint-Etienne.
+nationalite:
+  - "France"
+metier:
+  - "personnalité politique"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Personnalité politique française secondaire, surtout mobilisée dans une question précise sur la polémique avec Le Pen."
 revue_claude: 2026-12-06

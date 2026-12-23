@@ -23,6 +23,11 @@ indice_6 :
   - influence sur les impressionnistes
 questions:
  - Vers 1725, dans la toile "La Raie", quel peintre a représenté un chat, le poil hérissé...
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Chardin est un peintre français majeur des natures mortes et scènes de genre, utile pour le XVIIIe siècle et l’influence sur l’art moderne."
 revue_claude: 2026-12-23

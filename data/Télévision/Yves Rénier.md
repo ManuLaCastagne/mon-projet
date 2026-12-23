@@ -21,6 +21,13 @@ indice_6 :
 questions:
  - Je me suis surtout fait connaître à la télévision dans "Belphégor" et "Les Globe-trotters" avant d'incarner le commissaire Moulin dans une série dont j'ai réalisé certains épisodes. Acteur disparu…
  - Qui a incarné le Commissaire Moulin à la TV, interprète le jeune André Bellegarde dans "Belphégor" ?
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure durable de la télévision française surtout connue pour Commissaire Moulin, avec quelques repères supplémentaires de réalisation et de cinéma."
 revue_claude: 2026-12-22

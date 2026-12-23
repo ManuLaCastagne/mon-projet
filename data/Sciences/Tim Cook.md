@@ -20,6 +20,11 @@ indice_5 :
   - Alabama
 indice_6 : 
   - 2011
+nationalite:
+  - "États-Unis"
+metier:
+  - "directeur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Dirigeant mondialement identifiable grâce à Apple et Steve Jobs, avec des questions récurrentes sur l'entreprise, l'innovation et son parcours."
 revue_claude: 2026-12-03

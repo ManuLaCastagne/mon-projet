@@ -20,6 +20,11 @@ indice_5:
   - Point Break
 indice_6:
   - cinéma d'action et de guerre
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Réalisatrice historiquement importante comme première femme oscarisée dans cette catégorie, avec plusieurs films connus.
 revue_claude: 2026-12-16

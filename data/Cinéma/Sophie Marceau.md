@@ -20,6 +20,12 @@ indice_5:
   - L'Étudiante
 indice_6:
   - Braveheart
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice française très populaire, liée à La Boum, au cinéma international et à James Bond, avec plusieurs angles immédiatement utiles."
 ---

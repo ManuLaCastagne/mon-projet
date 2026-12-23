@@ -19,6 +19,11 @@ indice_5 :
   - Meilleur buteur de Ligue 1
 indice_6 : 
   - AS Monaco
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Vedette mondiale du football et champion du monde français, très fréquent dans les questions sur le PSG, les Bleus et les records de jeunesse."
 revue_claude: 2026-12-21

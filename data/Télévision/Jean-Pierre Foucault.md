@@ -19,6 +19,11 @@ indice_5 :
   - auteur de Le dictionnaire de ma vie
 indice_6 : 
   - a travaillé sur RTL et TF1
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur historique de radio et de télévision, associé à Qui veut gagner des millions ? et à plusieurs repères du divertissement français."
 revue_claude: 2026-12-21

@@ -22,6 +22,12 @@ indice_6 :
   - Auteur unique
 questions:
  - A quelle femme de lettres doit-on le roman "Les Hauts de Hurlevent" dont l'action se déroule dans les landes du Yorkshire ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+  - "poétesse"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Emily Brontë est une grande figure de la littérature anglaise grâce aux Hauts de Hurlevent, malgré une œuvre personnelle très limitée."
 revue_claude: 2026-11-30

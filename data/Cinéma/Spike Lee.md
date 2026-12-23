@@ -22,6 +22,11 @@ indice_6 :
   - Blackkklansman
 questions:
  - En 1992, à quel réalisateur doit-on le film "Malcolm X" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur important du cinéma afro-américain, abordable par ses films, ses thèmes politiques, ses récompenses et son style visuel."
 revue_claude: 2026-12-08

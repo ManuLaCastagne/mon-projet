@@ -18,6 +18,9 @@ indice_5 :
   - présence marquante sur les réseaux sociaux
 indice_6 : 
   - contenu humoristique et divertissant
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Créateur de contenu connu des jeunes publics, mais encore peu pertinent pour les quiz généralistes au-delà de quelques faits médiatiques."
 revue_claude: 2026-12-05

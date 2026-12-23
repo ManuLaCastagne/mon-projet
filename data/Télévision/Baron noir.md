@@ -20,6 +20,9 @@ indice_6 :
   - Intrigue politique
 questions:
  - Dès 2016, dans quelle série Kad Merad incarne-t-il un homme politique appelé Philippe Rickwaert?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série politique française reconnue, utile pour les questions sur Canal+, la fiction politique et Kad Merad, sans être un classique universel."
 revue_claude: 2026-12-22

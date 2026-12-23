@@ -24,6 +24,9 @@ indice_6 :
   - villages pittoresques
 questions:
  - Quelle île française est reliée au continent par un pont de 3 km de long ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Île touristique française fréquemment reliée à La Rochelle, à son pont, à l’ornithologie et à la pomme de terre primeur."
 revue_claude: 2026-12-18

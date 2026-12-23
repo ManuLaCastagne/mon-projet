@@ -19,6 +19,9 @@ indice_5 :
   - maquillage
 indice_6 : 
   - défilé de mode
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Émission récente et culturellement visible, mais encore moins installée dans les références classiques des quiz généralistes."
 revue_claude: 2026-12-22

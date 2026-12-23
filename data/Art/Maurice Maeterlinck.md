@@ -23,6 +23,12 @@ indice_6 :
   - Poésie
 questions:
  - En 2020, de quel écrivain belge, prix Nobel en 1911, les oeuvres sont-elles tombées dans le domaine public, devenant ainsi libres de droits?
+nationalite:
+  - "Belgique"
+metier:
+  - "écrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Lauréat du Nobel et représentant important du symbolisme, Maeterlinck relie littérature, théâtre, Belgique et imaginaire fantastique."
 revue_claude: 2026-12-10

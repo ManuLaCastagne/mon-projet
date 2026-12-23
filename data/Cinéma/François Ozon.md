@@ -22,6 +22,11 @@ indice_6:
   - Grâce à Dieu
 questions:
   - A l'exemple du drame avec "Frantz", du thriller avec "Swimming pool" et de la comédie avec "Potiche". Ayant sorti en juillet 2020 "Eté 85"...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur français contemporain prolifique, identifiable par plusieurs genres, films connus, controverses et récompenses."
 revue_claude: 2026-12-08

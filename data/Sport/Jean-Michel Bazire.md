@@ -20,6 +20,11 @@ indice_6 :
   - Trotteur
 questions:
  - Début 2019, dans le monde des courses hippiques, quel driver reçoit, pour la 20e fois de sa carrière, la récompense…
+nationalite:
+  - "France"
+metier:
+  - "driver de trot attelé"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Figure importante du trot français, Bazire reste un sujet très spécialisé et peu rentable hors des quiz hippiques."
 revue_claude: 2026-12-02

@@ -20,6 +20,11 @@ indice_5:
   - bel canto
 indice_6:
   - Sémiramis
+nationalite:
+  - "Italie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur du Barbier de Séville et de Guillaume Tell, Rossini est un classique fréquent permettant d’aborder l’opéra, le bel canto et l’Italie."
 revue_claude: 2026-12-19

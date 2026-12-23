@@ -22,6 +22,9 @@ indice_6:
   - Presqu'île
 questions:
   - Située au pied de la Croix-Rousse, mon nom se réfère à un terrain fait de terre de remblai.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Place lyonnaise connue surtout pour la fontaine Bartholdi et son environnement urbain, avec une présence limitée dans les quiz généralistes."
 revue_claude: 2026-12-02

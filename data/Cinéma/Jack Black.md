@@ -22,6 +22,12 @@ indice_6 :
   - Tropic Thunder
 questions:
  - En 2005, dans le "King Kong" de Peter Jackson, quel acteur incarne le réalisateur Carl Denham, qui désire tourner sur la mystérieuse île Skull Island ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur très identifiable par ses comédies, Kung Fu Panda, School of Rock et son activité musicale avec Tenacious D."
 revue_claude: 2026-12-15

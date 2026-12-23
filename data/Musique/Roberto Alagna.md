@@ -22,6 +22,10 @@ indice_6 :
   - Placido Domingo
 questions:
  - En 2018, quel ténor franco-italien a chanté sur scène avec sa femme...
+nationalite:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ténor franco-italien reconnu dans l'opéra et les médias francophones, mais dont les questions restent relativement spécialisées."
 revue_claude: 2026-12-19

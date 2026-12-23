@@ -20,6 +20,9 @@ indice_6 :
   - Gaston Dominici accusé
 questions:
  - Affaire portant sur l'assassinat d'une famille de touristes anglais en Provence.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Affaire criminelle française célèbre dans l’histoire judiciaire, mais ses possibilités d’interrogation restent assez limitées."
 revue_claude: 2026-12-06

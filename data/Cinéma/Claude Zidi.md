@@ -20,6 +20,12 @@ indice_5 :
   - réalisateur de Les Sous-doués
 indice_6 : 
   - la saga Les Ripoux
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "directeur de la photographie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur de nombreuses comédies populaires françaises, identifiable par Les Sous-doués, Coluche et Astérix."
 revue_claude: 2026-12-16

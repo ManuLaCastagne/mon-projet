@@ -20,6 +20,9 @@ indice_6 :
   - médecine de l'époque viktorienne
 questions:
  - Dans quelle série des années 1990 se déroulant au XVIIIe dans l'Ouest américain Jane Seymour joue le docteur éponyme ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Série populaire des années 1990, régulièrement reconnaissable grâce à Jane Seymour, son cadre western et ses thèmes sociaux."
 revue_claude: 2026-12-05

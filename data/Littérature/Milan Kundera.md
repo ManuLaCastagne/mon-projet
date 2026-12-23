@@ -22,6 +22,14 @@ indice_6 :
   - Le Livre du rire et de l'oubli
 questions:
  - En 1995, quel écrivain d'origine tchécoslovaque déplore la fascination de l'homme pour la vitesse, dans son roman "La Lenteur"?
+nationalite:
+  - "France"
+  - "Tchéquie"
+  - "apatride"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand romancier européen associé à L’Insoutenable Légèreté de l’être, à la Tchécoslovaquie et à l’exil, souvent exploitable sous plusieurs angles."
 revue_claude: 2026-12-20

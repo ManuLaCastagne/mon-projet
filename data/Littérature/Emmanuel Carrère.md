@@ -21,6 +21,12 @@ indice_5:
   - La Moustache
 indice_6:
   - écrivain et réalisateur
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain français important, à la croisée de la littérature, du journalisme, du cinéma et de la biographie historique."
 revue_claude: 2026-12-09

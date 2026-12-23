@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Ecrivain dont la pièce  "Six personnages en quête d'auteur" explore le théâtre dans le théâtre.
  - A quel écrivain italien, né en Sicile au Culture_G/XIXe siècle, doit-on la pièce "6 personnages en quête d'auteur"...
+nationalite:
+  - "Italie"
+metier:
+  - "ecrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dramaturge italien majeur, régulièrement questionné pour le Nobel, le théâtre moderne, l’identité et Six personnages en quête d’auteur."
 revue_claude: 2026-12-20

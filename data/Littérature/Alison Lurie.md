@@ -20,6 +20,12 @@ indice_5:
   - The War Between the Tates
 indice_6:
   - enseignante à l'université de Cornell
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Romancière américaine récompensée par le Pulitzer, Alison Lurie reste une référence relativement spécialisée dans les quiz francophones."
 ---

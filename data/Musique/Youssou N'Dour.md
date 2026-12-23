@@ -22,6 +22,12 @@ indice_6 :
   - Grammy Award pour 'Egypt'
 questions:
  - Artiste sénégalais interprète en 1994 avec Neneh Cherry, du tube "Seven Seconds", en 2012, j'ai été nommé ministre de la Culture et du Tourisme dans mon...
+nationalite:
+  - "Sénégal"
+metier:
+  - "ministre"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste africain majeur, utile pour le mbalax, la world music, les collaborations internationales et la Coupe du monde 1998."
 verifie_cm034: "2026-11-25"

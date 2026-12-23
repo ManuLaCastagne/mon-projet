@@ -18,6 +18,12 @@ indice_5 :
   - Auguste
 indice_6 : 
   - Patavium
+nationalite:
+  - "Rome antique"
+metier:
+  - "historien"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Historien fondateur pour la connaissance légendaire de Rome, incontournable sur l'Antiquité, les origines romaines, l'historiographie et l'influence politique."
 revue_claude: 2026-12-20

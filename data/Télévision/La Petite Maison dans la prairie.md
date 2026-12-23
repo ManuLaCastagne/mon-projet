@@ -21,6 +21,9 @@ indice_6 :
 questions:
  - Quelle série télévisée américaine se déroulant au XIXe siècle dans le village de Walnut Grove, raconte le quotidien de 2 familles  les Oleson et les Ingalls ?
  - Série créée en 1974 dont les 205 épisodes continuent d'être rediffusés en France actuellement. Quel prénom porte la petite dernière de la famille Ingalls que l'on voit tomber dans l'herbe lors du générique? (Carrie)
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Série populaire et durable, régulièrement mobilisée via ses personnages, son univers, ses acteurs et son origine littéraire."
 revue_claude: 2026-12-21

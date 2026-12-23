@@ -22,6 +22,11 @@ indice_6 :
   - Sherman McCoy
 questions:
  - Quel roman de Tom Wolfe, publié en 1987, met en scène la chute d'un financier de Wall Street?
+auteur:
+  - "[[Tom Wolfe]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Le Bûcher des vanités est un roman américain notable, associé à la satire de Wall Street et à son adaptation cinématographique, mais assez spécialisé."
 revue_claude: 2026-12-21

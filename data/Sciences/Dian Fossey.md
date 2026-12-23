@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Scientifique américaine née en 1932, je débute comme ergothérapeute pour enfants handicapés puis pars en Afrique après la lecture...
  - Quelle primatologue américaine étudia le gorille de montagnes au Rwanda ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "primatologue"
+  - "éthologue"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure de la primatologie et de la protection des gorilles, fréquemment associée à Gorilles dans la brume et au braconnage."
 ---

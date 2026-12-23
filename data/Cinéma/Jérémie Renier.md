@@ -21,6 +21,11 @@ indice_6:
   - carrière commencée jeune avec La Promesse
 questions:
   - Acteur belge incarnant Pierre Berger dans "Saint Laurent", Claude François dans "Cloclo". Révélé par "La promesse".
+nationalite:
+  - "Belgique"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Jérémie Renier est reconnu dans le cinéma francophone et pour Cloclo, mais demeure une référence assez spécialisée pour un généraliste."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - Kaiser Franz
 questions:
  - Quel ex-footballeur allemand fut surnommé le Kaiser...
+nationalite:
+  - "Allemagne"
+metier:
+  - "footballeur"
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du football allemand, interrogée sur les Coupes du monde, le poste de libéro, le Ballon d'or et ses fonctions dirigeantes."
 ---

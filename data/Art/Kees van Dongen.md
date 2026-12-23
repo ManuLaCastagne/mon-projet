@@ -24,6 +24,12 @@ indice_6 :
 questions:
  - Quel portraitiste français d'origine néerlandaise, né en 1877 est l'auteur des tableaux "Femme au chapeau vert" et "Femme à l'éventail"?
  - Quel peintre français, d'origine néerlandaise, a contribué à rapprocher les fauves des expressionnistes allemands?
+nationalite:
+  - "France"
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Kees van Dongen est utile pour le fauvisme et la peinture parisienne, mais demeure une connaissance de niche."
 revue_claude: 2026-12-11

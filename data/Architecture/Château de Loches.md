@@ -1,4 +1,7 @@
 ---
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Château lié à l’emprisonnement de Ludovic Sforza, connaissance historique intéressante mais très ponctuelle."
 ---

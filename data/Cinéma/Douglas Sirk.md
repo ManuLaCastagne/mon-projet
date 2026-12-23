@@ -22,6 +22,12 @@ indice_6 :
   - Influences sur Fassbinder
 questions:
  - En 1958, quel réalisateur américain évoque l'amitié de 2 veuves,  une Blanche et une Noire, dans le film "Mirage de la vie"?
+nationalite:
+  - "Allemagne"
+  - "royaume de Danemark"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Réalisateur important de l’âge d’or hollywoodien, mais relativement spécialisé malgré ses liens avec le mélodrame et l’influence de la critique moderne."
 revue_claude: 2026-12-08

@@ -18,6 +18,13 @@ indice_5 :
   - The Gong Show
 indice_6 : 
   - sketchs comiques
+nationalite:
+  - "Canada"
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur comique associé à Shrek, Austin Powers, Wayne's World et Saturday Night Live, offrant de nombreuses entrées dans la culture populaire."
 revue_claude: 2026-12-21

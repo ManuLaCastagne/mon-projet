@@ -22,6 +22,9 @@ indice_5 :
   - siège du gouvernement kosovar
 indice_6 : 
   - université de Pristina
+pays:
+  - "Kosovo"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Capitale du Kosovo régulièrement rencontrée dans l’actualité et la géopolitique balkanique, avec peu d’autres angles majeurs."
 revue_claude: 2026-11-25

@@ -1,4 +1,9 @@
 ---
+realisateur:
+  - "[[Sean Penn]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film devenu culte grâce à son histoire vraie, Sean Penn et son cadre alaskien, sans être un incontournable absolu."
 ---

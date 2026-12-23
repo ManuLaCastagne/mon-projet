@@ -18,6 +18,12 @@ indice_5 :
   - Three Times a Lady
 indice_6 : 
   - Endless Love
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "auteur-compositeur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Chanteur très célèbre grâce aux Commodores, à ses tubes solo, à l'Oscar et à We Are the World, avec de nombreux angles de quiz."
 revue_claude: 2026-11-25

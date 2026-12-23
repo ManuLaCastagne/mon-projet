@@ -20,6 +20,9 @@ indice_6 :
   - générique spatial
 questions:
  - De 1979 à 1987, quelle émission de vulgarisation scientifique a été présentée par les Frères Bogdanov?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Émission pionnière de science-fiction et de vulgarisation technologique, devenue culte mais moins connue des générations récentes."
 revue_claude: 2026-12-10

@@ -24,6 +24,10 @@ indice_6 :
   - Mont des Oliviers
 questions:
  - Ville sainte d'Israël, disait la fin de la question, lieu de pèlerinage pour les 3 religions monothéistes abritant le Mur des lamentations, je suis…
+pays:
+  - "Israël"
+  - "État de Palestine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ville universellement célèbre, au croisement de l’histoire, des religions, de l’archéologie et de la géopolitique contemporaine."
 revue_claude: 2026-12-17

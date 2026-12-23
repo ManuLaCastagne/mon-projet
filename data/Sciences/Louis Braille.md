@@ -20,6 +20,12 @@ indice_6 :
   - point en relief
 questions:
  - Quel inventaire français, touché de cécité à 3 ans…
+nationalite:
+  - "France"
+metier:
+  - "inventeur"
+  - "enseignant"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Inventeur d’un système universellement connu, à la fois historique, scientifique, social et lié à l’accessibilité."
 revue_claude: 2026-12-03

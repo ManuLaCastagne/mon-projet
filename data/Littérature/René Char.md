@@ -22,6 +22,12 @@ indice_6 :
   - Influence sur la poésie moderne
 questions:
  - Poète,  résistant, auteur  du "Marteau sans maître", de "Fureur et mystère", cherchant l'accord entre forces naturelles et aspirations humaines, je suis…
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "résistant"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Poète majeur du XXe siècle, dont la Résistance, le surréalisme et Fureur et mystère offrent plusieurs points d’entrée classiques."
 revue_claude: 2026-12-20

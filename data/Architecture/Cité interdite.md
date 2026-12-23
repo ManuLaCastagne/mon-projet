@@ -22,6 +22,9 @@ indice_6:
   - Trésor architecture chinoise
 questions:
   - Site de forme rectangulaire d'environ 72 ha, édifié à partir de 1406, j'abrite de nombreux bâtiments et un jardin impérial au sein d'une haute muraille, entourée par un large fossé rempli d'eau.  Orné d'un décor de lions et de dragons, je suis doté d'une immense esplanade centrale...
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument impérial chinois incontournable, transversal en histoire, géographie, architecture, culture chinoise et patrimoine mondial."
 revue_claude: 2026-12-02

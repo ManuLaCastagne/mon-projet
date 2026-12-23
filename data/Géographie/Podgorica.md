@@ -20,6 +20,9 @@ indice_5 :
   - siège du gouvernement monténégrin
 indice_6 : 
   - bibliothèque nationale du Monténégro
+pays:
+  - "Monténégro"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale des Balkans utile pour les questions sur le Monténégro et l’ex-Yougoslavie, mais peu présente dans les quiz courants."
 revue_claude: 2026-11-25

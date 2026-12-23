@@ -20,6 +20,12 @@ indice_6 :
   - Andrétti Autosport
 questions:
  - Ayant inscrit 391 points  en 1910 saisons de championnat du monde. J'ai arrêté ma carrière  en décembre 2020 après cet accident  incroyable lors du grand prix de Bahreïn.
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pilote connu pour son accident spectaculaire et sa carrière en Formule 1, avec une portée principalement sportive et médiatique."
 revue_claude: 2026-12-12

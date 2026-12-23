@@ -21,6 +21,13 @@ indice_5:
   - auteur franco-libanais
 indice_6:
   - Académie française
+nationalite:
+  - "France"
+  - "Liban"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Maalouf relie littérature francophone, histoire, monde arabe, prix Goncourt et Académie française, malgré une fréquence quiz intermédiaire."
 revue_claude: 2026-12-20

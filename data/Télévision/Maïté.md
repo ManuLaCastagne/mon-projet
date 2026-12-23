@@ -20,6 +20,11 @@ indice_6:
   - partenaire Micheline
 questions:
   - Dans les années 80, quelle ex-garde-barrière, de son vrai nom Marie-Thérèse Ordonez, a animé "La cuisine des mousquetaires" à la télévision?
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Personnalité emblématique de la télévision culinaire française, souvent reconnaissable dans les quiz mais avec un champ d'interrogation assez circonscrit."
 revue_claude: 2026-12-10

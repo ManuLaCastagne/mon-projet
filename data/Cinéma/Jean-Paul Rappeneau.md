@@ -22,6 +22,12 @@ indice_6 :
   - comédie romantique
 questions:
  - En 1990, quel réalisateur adapte "Cyrano de Bergerac" à l'écran, avec Gérard Depardieu dans le rôle principal?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur de Cyrano de Bergerac et du Hussard sur le toit, important pour le cinéma français mais à angles limités."
 revue_claude: 2026-12-15

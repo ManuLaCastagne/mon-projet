@@ -21,6 +21,9 @@ indice_5:
   - XIXe siècle
 indice_6:
   - Terza Rima
+auteur:
+  - "[[Paul Verlaine]]"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Poème très célèbre de Verlaine, particulièrement rentable grâce à ses vers mémorables, à la Résistance et à l’histoire de la poésie française."
 revue_claude: 2026-12-20

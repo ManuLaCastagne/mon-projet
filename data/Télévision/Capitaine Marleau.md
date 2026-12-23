@@ -20,6 +20,11 @@ indice_6 :
   - capitaine de gendarmerie
 questions:
  - Série télévisée française dont le 1er épisode intitulé "Philippe Muir" a été diffusé en 2015, je confronte à chaque fois mon interprète principale à des acteurs invités tels que, en 2020, Edouard Baer et Virginie Ledoyen. Réalisée par Josée Dayan, je raconte les enquêtes...
+realisateur:
+  - "[[Josée Dayan]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Série française populaire et identifiable, mais encore trop récente et centrée sur un personnage pour être très transversale."
 revue_claude: 2026-12-10

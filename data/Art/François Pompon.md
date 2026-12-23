@@ -23,6 +23,12 @@ indice_6 :
   - Musée d'Orsay
 questions:
  - A quel artiste français, né en 1855 et connu pour ses sculptures animalières, doit-on une célèbre statuette en bronze figurant une panthère noire ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+  - "artiste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sculpteur animalier identifiable par l’Ours blanc, mais encore assez spécialisé dans les quiz généralistes."
 revue_claude: 2026-12-11

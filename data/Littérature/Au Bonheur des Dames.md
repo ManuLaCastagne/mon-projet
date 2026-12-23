@@ -22,6 +22,11 @@ indice_6 :
   - modernisation du commerce
 questions:
  - D'Emile Zola. Racontant l'extraordinaire développement d'un grand magasin qui fait péricliter les petites boutiques du quartier….
+auteur:
+  - "[[Émile Zola]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Zola, très rentable pour la littérature, le naturalisme, la société industrielle et l’histoire des grands magasins."
 revue_claude: 2026-11-26

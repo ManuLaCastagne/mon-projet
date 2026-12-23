@@ -20,6 +20,11 @@ indice_6 :
   - justice
 questions:
  - Quel roi fondateur de l'empire Babylonien en -1800 a créé un code de lois ?
+nationalite:
+  - "Babylonie"
+metier:
+  - "roi"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Roi babylonien universellement repéré grâce à son code, utile pour les questions sur la Mésopotamie, le droit ancien et les premières civilisations."
 revue_claude: 2026-12-11

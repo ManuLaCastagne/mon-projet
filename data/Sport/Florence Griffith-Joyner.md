@@ -20,6 +20,11 @@ indice_6 :
   - États-Unis
 questions:
  - Depuis 1988, quelle sprinteuse américaine détient les records du monde en 100 m et 200 m ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Flo-Jo est une figure classique de l’athlétisme grâce à ses records mondiaux, ses médailles de 1988 et son surnom célèbre."
 ---

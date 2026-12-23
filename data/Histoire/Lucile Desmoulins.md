@@ -20,6 +20,9 @@ indice_6 :
   - née Anne-Lucile-Philippe Laridon-Duplessis
 questions:
  - Quelle épouse du fondateur du "Vieux Cordelier" prénommé Camille est condamnée pour avoir protesté ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Épouse de Camille Desmoulins et victime de la Terreur, Lucile reste une figure secondaire aux possibilités de question limitées."
 revue_claude: 2026-12-06

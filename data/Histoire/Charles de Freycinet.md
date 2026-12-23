@@ -18,6 +18,12 @@ indice_5:
   - plan Freycinet pour le développement du réseau ferroviaire
 indice_6:
   - partisan de l'instruction obligatoire
+nationalite:
+  - "France"
+metier:
+  - "politique"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Homme politique de la Troisième République associé au plan Freycinet, mais personnalité peu connue hors de l’histoire institutionnelle."
 ---

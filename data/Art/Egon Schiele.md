@@ -23,6 +23,12 @@ indice_6 :
   - Figures controversées
 questions:
  - Disparu précocement à 28 ans, j'ai développé une oeuvre où dominent le portrait et le nu, mêlant érotisme et morbidité, exécutés d'un trait tourmenté. Considéré comme l'un des artistes majeurs de l'avant-garde viennoise, je suis avec Gustav Klimt le peintre...
+nationalite:
+  - "Cisleithanie"
+metier:
+  - "peintre"
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Schiele est un peintre expressionniste important, mais ses questions restent surtout centrées sur l'art viennois, la sexualité et sa mort précoce."
 revue_claude: 2026-12-23

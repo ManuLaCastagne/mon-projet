@@ -20,6 +20,11 @@ indice_6 :
   - ancien président de l'Assemblée nationale
 questions:
  - Quel homme politique disparu en 2010, ancien maire d'Epinal, l'a refusée, estimant qu'elle aurait dû revenir à son père, mort au combat ?
+nationalite:
+  - "France"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Personnalité importante de la droite française et des institutions, mais dont la fréquence reste surtout liée à la politique contemporaine française."
 revue_claude: 2026-12-06

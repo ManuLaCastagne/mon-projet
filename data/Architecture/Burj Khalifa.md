@@ -21,6 +21,9 @@ indice_5 :
   - construction commencée en 2004
 indice_6 : 
   - inauguration en 2010
+pays:
+  - "Émirats arabes unis"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Gratte-ciel emblématique de Dubaï, très fréquent dans les questions sur les records, l’architecture et les Émirats arabes unis."
 revue_claude: 2026-12-02

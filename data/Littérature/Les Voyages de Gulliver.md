@@ -23,6 +23,11 @@ indice_6 :
   - voyageur
 questions:
  - Héros d'un roman satirique de Jonathan Swift, je suis…
+auteur:
+  - "[[Jonathan Swift]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Classique mondial extrêmement transversal, interrogeable par Swift, la satire, Lilliput, les voyages imaginaires et les personnages fantastiques."
 revue_claude: 2026-12-04

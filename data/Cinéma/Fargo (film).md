@@ -16,6 +16,10 @@ indice_5:
   - prix de la mise en scène à Cannes
 indice_6:
   - frères Coen
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur des frères Coen, fréquemment cité pour son intrigue, ses acteurs, ses récompenses et son inscription dans le cinéma américain."
 creation: cm033

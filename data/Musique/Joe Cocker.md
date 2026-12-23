@@ -22,6 +22,11 @@ indice_6 :
   - Unchain My Heart
 questions:
  - Quel chanteur britannique à la voix rocailleuse, disparu en 2014, est l'interprète des tubes "You Can Leave Your Hat On" et "Unchain my heart" ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur très identifiable par Woodstock et plusieurs reprises célèbres, mais d’importance et de transversalité limitées au domaine musical."
 revue_claude: 2026-12-19

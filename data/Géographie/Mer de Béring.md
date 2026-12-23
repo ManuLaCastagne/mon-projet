@@ -24,6 +24,10 @@ indice_6 :
   - climat subarctique
 questions:
  - Quelle mer de l'océan Pacifique communique par le détroit du même nom avec l'océan Arctique?
+pays:
+  - "Russie"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Mer associée à Béring, au détroit entre Asie et Amérique, aux explorations et aux ressources halieutiques."
 revue_claude: 2026-12-04

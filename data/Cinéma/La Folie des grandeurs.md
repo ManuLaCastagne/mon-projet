@@ -22,6 +22,13 @@ indice_6 :
   - 1971
 questions:
  - Comédie de 1971 dont la musique composée par Michel Polnareff s'inspire des musiques de western d'Ennio Morricone, j'ai notamment été tournée dans le palais de l'Alhambra à Grenade.
+realisateur:
+  - "[[Gérard Oury]]"
+pays:
+  - "Allemagne"
+  - "Espagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande comédie française réunissant de Funès, Montand, Gérard Oury et Victor Hugo, avec de nombreuses entrées historiques et culturelles."
 revue_claude: 2026-12-15

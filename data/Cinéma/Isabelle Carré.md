@@ -22,6 +22,12 @@ indice_6:
   - Lumière poétique
 questions:
   - En 2020, comédienne qui a publié,  2 ans après "Rêveurs", son 2e roman intitulé "Du Côté des Indiens" ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Actrice française reconnue et césarisée, mais dont les références restent moins fréquentes et moins emblématiques en quiz."
 revue_claude: 2026-12-16

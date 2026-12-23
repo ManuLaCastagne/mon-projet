@@ -20,6 +20,12 @@ indice_5 :
   - Pirates des Caraïbes
 indice_6 : 
   - The Dark Knight
+nationalite:
+  - "Allemagne"
+  - "États-Unis"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Compositeur extrêmement fréquent en quiz, reliant musique de film, grands réalisateurs, blockbusters, Oscars et œuvres mondialement connues."
 revue_claude: 2026-12-14

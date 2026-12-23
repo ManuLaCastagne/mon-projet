@@ -21,6 +21,9 @@ indice_5 :
 indice_6 : 
   - siècle des Lumières
 questions:
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Roman classique français fréquemment relié au romantisme, à l’île Maurice, à l’abolitionnisme et à son adaptation musicale."
 questions_tv_archivees:

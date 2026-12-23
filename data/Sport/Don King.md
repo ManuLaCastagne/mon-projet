@@ -20,6 +20,11 @@ indice_6 :
   - Evander Holyfield
 questions:
  - Quel promoteur de boxe américain, à la coiffure caractéristique...
+nationalite:
+  - "États-Unis"
+metier:
+  - "promoteur de boxe"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Promoteur marquant de la boxe moderne, il apparaît dans quelques questions liées à Ali, Tyson ou aux grands combats, mais reste spécialisé."
 ---

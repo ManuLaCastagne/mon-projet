@@ -22,6 +22,13 @@ indice_6 :
   - mémoire et temps
 questions:
  - En 1961, dans quel film d'Alain Resnais les personnages joués par Delphine Seyrig et Giorgio Albertazzi sont-ils désignés par les lettres A et X ?
+realisateur:
+  - "[[Alain Resnais]]"
+pays:
+  - "Allemagne"
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Film important de la modernité cinématographique, ouvrant sur Resnais, Robbe-Grillet, Venise, la mémoire et l'avant-garde."
 revue_claude: 2026-12-15

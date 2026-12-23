@@ -19,6 +19,11 @@ indice_5 :
   - ancien grand reporter
 indice_6 : 
   - collaborateur de Cyril Hanouna
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chroniqueur surtout associé à une émission précise et à une anecdote médiatique, ce qui offre un rendement culturel très faible."
 ---

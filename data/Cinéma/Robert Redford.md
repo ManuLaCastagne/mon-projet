@@ -21,6 +21,12 @@ indice_5:
   - acteur dans L'Homme qui murmurait à l'oreille des chevaux
 indice_6:
   - récompensé par un Oscar d'honneur
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grande figure du cinéma américain, très souvent mobilisable par ses films cultes, le Sundance Festival et ses activités de réalisateur."
 revue_claude: 2026-12-21

@@ -20,6 +20,11 @@ indice_6 :
   - Cowpox
 questions:
  - Quel médecin britannique a établi le premier vaccin le premier enfant au monde en 1796 en cherchant à immuniser l'homme contre la variole ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "médecin"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Pionnier de la vaccination, incontournable pour les questions sur la variole, l’immunologie et l’histoire de la médecine."
 ---

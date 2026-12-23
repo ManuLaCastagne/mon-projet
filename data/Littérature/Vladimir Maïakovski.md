@@ -20,6 +20,13 @@ indice_5:
   - littérature révolutionnaire
 indice_6:
   - engagé politiquement
+nationalite:
+  - "Russie"
+  - "Russie soviétique"
+  - "République russe"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Poète majeur du futurisme russe et de la révolution, important historiquement mais moins fréquent dans les quiz francophones généralistes."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - Non-sens linguistique
 questions:
  - Quelle pièce de Ionesco représentée dès 1950, se termine par ces cris, "c'est pas par là, c'est par ici".
+auteur:
+  - "[[Eugène Ionesco]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pièce fondatrice du théâtre de l’absurde, elle est une référence fréquente par Ionesco, sa création et ses dialogues célèbres."
 revue_claude: 2026-12-10

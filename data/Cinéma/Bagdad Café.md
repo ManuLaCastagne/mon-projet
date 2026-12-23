@@ -22,6 +22,9 @@ indice_6 :
   - Film 1987
 questions:
  - En 1987, quel film de Percy Adlon avec Marianne Sagebrecht et Jack Palance se déroule dans un motel au bord de la route 66 aux Etats-Unis?
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film culte mais relativement spécialisé, principalement exploitable via Percy Adlon, Calling You et son cadre désertique."
 revue_claude: 2026-12-16

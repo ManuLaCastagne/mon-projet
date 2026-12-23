@@ -18,6 +18,11 @@ indice_5 :
   - comédien français
 indice_6 : 
   - rôle de policier
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Acteur français surtout retenu pour Taxi, avec quelques rôles télévisés, mais une portée culturelle et une réutilisation limitées."
 revue_claude: 2026-11-30

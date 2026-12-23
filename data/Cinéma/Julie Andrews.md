@@ -22,6 +22,12 @@ indice_6 :
   - Oscar de la meilleure actrice 1965
 questions:
  - Actrice ayant notamment prêté ma voix de soprano à la comédie musicale "La Mélodie du bonheur".
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+  - "musicale"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Mary Poppins, La Mélodie du bonheur, les Oscars et sa carrière musicale font de Julie Andrews une référence exceptionnellement transversale."
 revue_claude: 2026-12-11

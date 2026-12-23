@@ -22,6 +22,9 @@ indice_5 :
   - aéroport international Hazrat Shahjalal
 indice_6 : 
   - université fondée en 1921
+pays:
+  - "Bangladesh"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale d’un pays très peuplé et souvent mobilisée pour le Bangladesh, mais moins fréquente que les grandes capitales asiatiques."
 revue_claude: 2026-12-18

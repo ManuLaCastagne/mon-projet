@@ -22,6 +22,12 @@ indice_6 :
   - cinéaste français
 questions:
  - Des années 50 à sa disparition en 2000, quel cinéaste français a fait tourner ses différentes compagnes  Catherine Deneuve, Jane Fonda ou encore Marie-Christine Barrault ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur associé à Et Dieu… créa la femme et à Brigitte Bardot, avec une présence quiz réelle mais assez limitée."
 revue_claude: 2026-12-08

@@ -18,6 +18,11 @@ indice_6 :
   - Parthénon
 questions:
  - A quel homme d'Etat athénien du Ve siècle avant notre ère attribue-t-on la phrase  "Il n'est point de bonheur sans liberté, ni de liberté sans courage"?
+nationalite:
+  - "Athènes"
+metier:
+  - "politique"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Périclès est une figure majeure de l’Athènes classique, au croisement de la démocratie, du Parthénon, de la guerre et de l’âge d’or culturel grec."
 ---
