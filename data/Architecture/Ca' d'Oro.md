@@ -18,7 +18,7 @@ indice_2 :
 indice_3 : 
   - Canal Grande
 indice_4 : 
-  - Fenêtres à arc en plein cintre
+  - fenêtres en arcs gothiques
 indice_5 : 
   - Ornements dorés
 indice_6 : 
@@ -77,3 +77,7 @@ Dans quelle ville italienne peut-on visiter le palais gothique connu sous le nom
 Quel est le nom du palais qui, après avoir survécu à des dommages pendant le [[XVIIIe siècle]] puis restauré, est aujourd'hui un exemple emblématique de l'architecture [[gothique vénitien]] ? <!-- cm003 archivée 2026-11-23 -->
 
 Quel palais vénitien, dont le nom signifie "Maison d'Or", a été transformé en galerie d'art en 1927 suite à la donation de [[Giorgio Franchetti]], permettant d'admirer des œuvres de [[Mantegna]] et [[Titien]] ? <!-- fusion 2026-12-22 : reprise de « Ca' d'Oro », écartée à la main -->
+
+###### Archives en-tête
+
+- Fenêtres à arc en plein cintre <!-- cm071 indice faux (palais gothique) 2026-12-23 -->

@@ -36,4 +36,4 @@ Quel film, dont la musique est signée [[John Barry]], a reçu l'Oscar du meille
 
 Out of Africa (titre français complet : Out of Africa : Souvenirs d'Afrique) est un film américain de [[Sydney Pollack]] sorti en 1985. Il adapte « [[La Ferme africaine]] », récit publié en 1937 par [[Karen Blixen]] sous le nom de plume d'Isak Dinesen.
 
-[[Meryl Streep]] y joue Karen, qui arrive en 1913 au Kenya, alors colonie britannique ; [[Robert Redford]] incarne Denys Finch Hatton et Klaus Maria Brandauer le baron Bror von Blixen-Finecke. La musique est de [[John Barry]]. Le film a reçu l'Oscar du meilleur film.
+[[Meryl Streep]] y joue Karen, qui arrive en 1913 au Kenya, alors sous domination britannique ; [[Robert Redford]] incarne Denys Finch Hatton et Klaus Maria Brandauer le baron Bror von Blixen-Finecke. La musique est de [[John Barry]]. Le film a reçu l'Oscar du meilleur film.

@@ -1,23 +1,23 @@
 ---
 tags: 
   - Sciences
-  - None
+  - France
   - Années_1950
   - XXe
 debut: 
 fin: 
 indice_1 : 
-  - Arrière-train
+  - avion de ligne français
 indice_2 : 
-  - Gouvernail d'étambot
+  - biréacteur
 indice_3 : 
-  - Voile latine
+  - mis en service à la fin des années 1950
 indice_4 : 
-  - Gréement carré
+  - réacteurs à l'arrière du fuselage
 indice_5 : 
-  - Exploration maritime
+  - 279 exemplaires jusqu'en 1973
 indice_6 : 
-  - Christophe Colomb
+  - construit par Sud Aviation
 questions:
  - Avion que l'on voit atterrir dans un plan d'archive, au début du film "OSS 117 Le Caire, nid d'espions", je fus un des 1ers avions de ligne à réaction construits en série.
 culture_g_score: 60
@@ -50,3 +50,7 @@ La particularité de la caravelle était sa capacité à naviguer vent debout gr
 Un fait étonnant est que la caravelle "São Gabriel" de [[Vasco de Gama]] a été utilisée lors de son fameux voyage de découverte de la route maritime vers l'[[Inde]] en 1497.  <!-- cm071 archivée 2026-12-23 : description du navire, pas de l'avion -->
 
 La [[Caravelle]] est un type de navire à voile, principalement utilisé par les explorateurs européens aux XVe et XVIe siècles, notamment par les Portugais et les Espagnols. La conception de la caravelle est attribuée aux chantiers navals de [[Lisbonne]], ville où elle a été perfectionnée pour explorer les côtes d'[[Afrique]].  <!-- cm071 archivée 2026-12-23 : description du navire, pas de l'avion -->
+
+###### Archives en-tête
+
+Anciens indices (le navire) : Arrière-train ; Gouvernail d'étambot ; Voile latine ; Gréement carré ; Exploration maritime ; Christophe Colomb ; tag None remplacé par France <!-- cm071 archivés 2026-12-23 -->

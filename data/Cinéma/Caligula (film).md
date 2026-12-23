@@ -2,12 +2,12 @@
 tags:
   - Cinéma
   - Italie
-  - Royaume-Uni
+  - États-Unis
   - Années_1970
   - XXe
 debut: 1979
 indice_1:
-  - péplum italo-britannique
+  - péplum italo-américain
 indice_2:
   - sorti en 1979
 indice_3:
@@ -33,6 +33,6 @@ Quel film de 1979 a été présenté à Cannes en 2023 dans un nouveau montage, 
 
 ###### Description
 
-Caligula est un film italo-britannique sorti en 1979, produit par Bob Guccione, fondateur du magazine Penthouse, et Franco Rossellini. [[Tinto Brass]] en a tourné l'essentiel, mais l'a désavoué ; [[Gore Vidal]], auteur d'une première version du scénario, a fait retirer son nom.
+Caligula est un film italo-américain sorti en 1979, produit par Bob Guccione, fondateur du magazine Penthouse, et Franco Rossellini. [[Tinto Brass]] en a tourné l'essentiel, mais l'a désavoué ; [[Gore Vidal]], auteur d'une première version du scénario, a fait retirer son nom.
 
 [[Malcolm McDowell]] y joue Caligula, [[Helen Mirren]] Cæsonia, [[Peter O'Toole]] Tibère et [[John Gielgud]] Nerva. Des scènes pornographiques ajoutées après le tournage ont valu au film d'être saisi en Italie pour obscénité. Un nouveau montage, « The Ultimate Cut », a été présenté à Cannes en mai 2023.

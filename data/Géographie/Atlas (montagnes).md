@@ -25,7 +25,7 @@ creation: cm033
 
 Quelle chaîne de montagnes d'environ 2 500 km traverse le Maroc, l'Algérie et la Tunisie ?
 
-Dans quel massif se dresse le djebel Toubkal, qui culmine à 4 167 m ?
+Dans quel ensemble montagneux d'Afrique du Nord se dresse le djebel Toubkal, qui culmine à 4 167 m ?
 
 Quel massif nord-africain, qui comprend des chaînes tellienne et saharienne, porte le nom d'un Titan de la mythologie grecque ?
 
