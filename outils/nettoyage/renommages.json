@@ -1088,7 +1088,7 @@
   },
   {
    "de": "Cinéma/Atalante",
-   "vers": "Cinéma/Atalante (société de production)",
+   "vers": "Cinéma/L'Atalante",
    "motif": "homonyme",
    "date": "2026-12-22"
   },
@@ -1533,6 +1533,12 @@
   {
    "de": "Cinéma/The Witches",
    "vers": "Cinéma/Les Sorcières (film)",
+   "motif": "renommage",
+   "date": "2026-12-23"
+  },
+  {
+   "de": "Cinéma/Atalante (société de production)",
+   "vers": "Cinéma/L'Atalante",
    "motif": "renommage",
    "date": "2026-12-23"
   }
