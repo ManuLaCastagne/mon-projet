@@ -36,7 +36,6 @@ Quel dessinateur de presse reçoit le [[Grand prix de la ville d'Angoulême]] en
 
 Quel dessinateur fut rédacteur en chef de [[Charlie Mensuel]] ?
 
-Quel dessinateur, pilier de « Charlie Hebdo », a été tué lors de l'attentat du 7 janvier 2015 ?
 
 ###### Description
 
@@ -50,6 +49,7 @@ Passionné par l'idée de provoquer la réflexion par l'art, sa carrière fut br
 
 ###### Archives questions
 
+Quel dessinateur, pilier de « Charlie Hebdo », a été tué lors de l'attentat du 7 janvier 2015 ? <!-- cm072 qa 2026-12-23 -->
 Dans quelle célèbre publication française, fondée en 1960, [[Georges Wolinski]] a-t-il régulièrement contribué en tant que dessinateur et écrivain, devenant ainsi une figure marquante jusqu'à sa tragique disparition en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel ancien président français a décoré [[Georges Wolinski]] de l'ordre national de la Légion d'honneur en 2005 pour ses contributions à l'art et à la littérature ? <!-- cm003 remplacée 2026-11-23 -->

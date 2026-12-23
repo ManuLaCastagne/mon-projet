@@ -37,7 +37,7 @@ Quel photographe célèbre a documenté les idoles de [[Salut les copains]] dans
 
 Quel photographe, fils biologique d'[[Henri Salvador]], a été élevé par l'acteur dont il porte le nom ?
 
-Quel photographe a réuni en 1966 des dizaines de chanteurs yéyé pour la « photo du siècle » de [[SLC|Salut les copains]] ? <!-- source: tv -->
+Quel photographe a réuni en 1966 des dizaines de chanteurs yéyé pour la « photo du siècle » de [[SLC|Salut les copains]] ?
 
 ###### Description
 
