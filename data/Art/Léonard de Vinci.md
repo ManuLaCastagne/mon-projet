@@ -22,6 +22,7 @@ indice_6:
   - génie multitalentueux
 culture_g_score: 100
 culture_g_justification: "Figure universelle de la Renaissance, exceptionnellement transversale par ses peintures, inventions, sciences, cartes, anatomie et biographie."
+revue_claude: 2026-12-23
 ---
 ![Image de Léonard de Vinci](https://upload.wikimedia.org/wikipedia/commons/c/c9/Da_Vinci_Studies_of_Embryos_Luc_Viatour.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Figure universelle de la Renaissance, exceptionnelleme
 
 Quel peintre du XVe siècle est né dans un village dont il porte le nom ?
 
-Quel artiste a également conçu une carte topographique extrêmement détaillée du [[Val d'Arno]] datant de 1502 afin de permettre aux Florentins d'attaquer Pise par surprise ?
+Quel artiste évolue autour de 1503 dans les mêmes milieux que [[Nicolas Machiavel]], autour des opérations militaires contre [[Pise]] et du projet de détournement de l'[[Arno]] ?
 
-Qui a conçu la [[Carte d'Imola]] qui illustre le centre de l'[[Italie]], réalisée lors de son travail pour [[César Borgia]] en 1502 ?
+Quel artiste dessine vers 1502 un plan de la ville d'[[Imola]], à l'époque où il réalise des cartes géographiques pour [[César Borgia]] ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Outre ses accomplissements en art et en science, il a conçu un plan détaillé 
 Un fait étonnant à propos de Léonard est qu'il était [[ambidextre]] qu'il a inventé un instrument de musique appelé "viola organista", dont le projet a été dessiné autour de 1488, mais aucun exemplaire n'a été construit de son vivant. 
 
 Léonard de Vinci s'installe à [[Amboise]] en 1516 sous l'invitation du roi [[François Ier]], et il y passe les dernières années de sa vie jusqu’en 1519, où il est enterré au [[Château d'Amboise]].
+
+###### Archives questions
+
+Qui a conçu la [[Carte d'Imola]] qui illustre le centre de l'[[Italie]], réalisée lors de son travail pour [[César Borgia]] en 1502 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a également conçu une carte topographique extrêmement détaillée du [[Val d'Arno]] datant de 1502 afin de permettre aux Florentins d'attaquer Pise par surprise ? <!-- cm003 remplacée 2026-11-23 -->
