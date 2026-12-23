@@ -178,7 +178,7 @@ def pays_nommes(pays: list[str], texte: str) -> list[str]:
     for x in pays:
         for w in (sans_accents(x), ADJECTIFS.get(x, "§")):
             for m in re.finditer(r"(?<![\w-])" + re.escape(w), t):
-                if not re.search(r"(tourne|tournage|se deroule|se passe|situe|action)[\w' ]{0,15}$", t[max(0, m.start() - 30):m.start()]):
+                if not re.search(r"(tourne|tournage|se deroule|se passe|situe|action)[\w' \[]{0,30}$", t[max(0, m.start() - 45):m.start()]):
                     res.append((m.start(), x))
                     break
     vus = []
