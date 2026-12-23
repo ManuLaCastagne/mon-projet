@@ -22,7 +22,6 @@ questions:
  - En 1882, quel médecin allemand découvrit le bacille de la tuberculose...
 nationalite:
   - "Allemagne"
-  - "royaume de Hanovre"
 metier:
   - "bactériologiste"
   - "médecin"

@@ -22,7 +22,6 @@ questions:
  - En 1989, à quel empereur du Japon Akihito succède-t-il?
 nationalite:
   - "Japon"
-  - "empire du Japon"
 metier:
   - "monarque"
 identite: a_verifier

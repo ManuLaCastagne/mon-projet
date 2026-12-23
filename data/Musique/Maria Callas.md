@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Sous quel nom connaît-on mieux la cantatrice Maria Kaloghéropoulos...
 nationalite:
-  - "Grèce"
   - "États-Unis"
+  - "Grèce"
 metier:
   - "lyrique"
   - "acteur"

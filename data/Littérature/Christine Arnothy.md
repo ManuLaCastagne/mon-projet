@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
+  - "écrivaine"
   - "romancière"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Autrice franco-hongroise liée à un récit autobiographique de guerre connu, mais désormais peu fréquente dans les quiz généralistes."

@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - œuvre avec repas
 nationalite:
-  - "Roumanie"
   - "Suisse"
+  - "Roumanie"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Les tableaux-pièges et les Nouveaux Réalistes offrent quelques angles classiques, mais Spoerri demeure peu connu du grand public."

@@ -20,11 +20,6 @@ indice_5 :
   - Lucy
 indice_6 : 
   - Match Point
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Vedette internationale associée à Marvel, Woody Allen et de nombreux succès populaires, avec une forte présence dans les quiz contemporains."
 revue_claude: 2026-11-23

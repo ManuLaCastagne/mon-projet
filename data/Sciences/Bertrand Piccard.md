@@ -19,8 +19,8 @@ indice_5:
 indice_6:
   - Psychiatre et environnementaliste
 nationalite:
-  - "Belgique"
   - "Suisse"
+  - "Belgique"
 metier:
   - "explorateur"
   - "psychiatre"

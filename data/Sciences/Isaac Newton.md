@@ -19,6 +19,7 @@ indice_5:
 indice_6:
   - Cambridge
 nationalite:
+  - "Angleterre"
   - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 100

@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "sculpteur"
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Degas est incontournable pour l'impressionnisme, les danseuses, les pastels, les courses hippiques et la modernité picturale."

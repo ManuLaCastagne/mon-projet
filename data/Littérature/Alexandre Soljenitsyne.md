@@ -24,7 +24,6 @@ questions:
  - Auteur exilé du "Pavillon des cancéreux" et de "L'Archipel du goulag", je m'éteins en 2008 à l'âge de 89 ans, je suis…
 nationalite:
   - "Russie"
-  - "Russie soviétique"
   - "Union soviétique"
 metier:
   - "écrivain"

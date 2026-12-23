@@ -23,7 +23,7 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "actrice"
-  - "compositrice"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice issue de la famille Birkin-Doillon, mais dont les références restent relativement limitées dans la culture générale."

@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "compositrice"
   - "pianiste"
+  - "musicienne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande auteure-compositrice française, utile pour la chanson, les collaborations internationales, les Victoires et la musique des années 1970."

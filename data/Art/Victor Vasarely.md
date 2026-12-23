@@ -24,10 +24,9 @@ indice_6 :
 questions:
  - M'installant à Paris en 1931, je travaille comme graphiste avant de me tourner vers une création picturale abstraite et de participer en 55 à l'exposition "Le Mouvement" avec Jean Tinguely et Calder. Maître de l'art cinétique ayant ma fondation...
 nationalite:
-  - "France"
   - "Hongrie"
+  - "France"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 63

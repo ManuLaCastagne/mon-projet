@@ -22,11 +22,6 @@ indice_6:
   - Golden Globe
 questions:
   - Actrice principale de "Lola" de Jacques Demy, j'ai tourné dans 9 films de Claude Lelouch dont "Un homme et une femme" en 1966.
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Actrice française de premier plan liée à Fellini, Demy et Un homme et une femme, avec plusieurs références classiques."
 revue_claude: 2026-11-24

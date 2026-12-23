@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "olympique"
   - "athlète"
 identite: a_verifier
 culture_g_score: 80

@@ -22,7 +22,7 @@ indice_5:
 indice_6:
   - XVIIe siècle
 nationalite:
-  - "Provinces-Unies"
+  - "Pays-Bas"
 metier:
   - "peintre"
   - "marchand d'art"

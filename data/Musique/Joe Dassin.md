@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Qui chante en 1976  "Ca va pas changer le monde" ?
 nationalite:
-  - "France"
   - "États-Unis"
+  - "France"
 metier:
   - "chanteur"
 identite: a_verifier

@@ -22,11 +22,6 @@ indice_6 :
   - polyvalente dans les genres
 questions:
  - Actrice américaine récompensée pour "Le Choix de Sophie" ou "La dame de fer" ?
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Actrice de référence mondiale, offrant une multitude d’entrées par ses films, ses Oscars, ses rôles et son parcours."
 revue_claude: 2026-11-23

@@ -23,11 +23,10 @@ indice_6 :
 questions:
  - Leader notamment de Blur.
 nationalite:
-  - "Islande"
   - "Royaume-Uni"
+  - "Islande"
 metier:
   - "musicien"
-  - "chanteur"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste important de la pop britannique grâce à Blur et Gorillaz, mais ses activités parallèles restent moins classiques en quiz."

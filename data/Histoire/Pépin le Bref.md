@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Personnage de l'histoire de France né à Jupille en 715, je combats les Aquitains, les Alamans, les Bavarois, les Saxons.
 nationalite:
-  - "royaume des Francs"
+  - "France"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Roi charnière entre Mérovingiens et Carolingiens, utile pour les questions sur les Francs, Charlemagne et l’Église."

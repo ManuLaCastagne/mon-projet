@@ -25,8 +25,8 @@ questions:
 realisateur:
   - "[[Yvan Attal]]"
 pays:
-  - "Belgique"
   - "France"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français récent connu pour Camélia Jordana et son concours d’éloquence, mais aux possibilités de questions assez limitées."

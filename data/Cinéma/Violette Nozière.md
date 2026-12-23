@@ -28,8 +28,8 @@ questions:
 realisateur:
   - "[[Claude Chabrol]]"
 pays:
-  - "Canada"
   - "France"
+  - "Canada"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de Chabrol fondé sur une affaire criminelle célèbre, utile par Huppert, le fait divers et le cinéma français, mais de portée limitée."

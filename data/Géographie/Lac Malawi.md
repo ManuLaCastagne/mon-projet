@@ -23,6 +23,7 @@ indice_6 :
   - Rift est-africain
 pays:
   - "Malawi"
+  - "Tanzanie"
   - "Mozambique"
 identite: a_verifier
 culture_g_score: 52

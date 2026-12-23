@@ -24,7 +24,7 @@ nationalite:
   - "Suède"
 metier:
   - "botaniste"
-  - "scientifique"
+  - "naturaliste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Linné est un incontournable de la classification du vivant, avec des liens fréquents entre biologie, histoire des sciences et nomenclature."

@@ -26,7 +26,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "actrice"
-  - "musicale"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Mary Poppins, La Mélodie du bonheur, les Oscars et sa carrière musicale font de Julie Andrews une référence exceptionnellement transversale."

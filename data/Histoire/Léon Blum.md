@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "politique"
   - "chef de gouvernement"
 identite: a_verifier
 culture_g_score: 80

@@ -23,8 +23,6 @@ indice_6 :
 nationalite:
   - "Inde"
   - "États-Unis"
-metier:
-  - "ingénieur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dirigeant technologique contemporain régulièrement cité, mais dont les angles de quiz restent surtout liés à Microsoft et à l'économie numérique."

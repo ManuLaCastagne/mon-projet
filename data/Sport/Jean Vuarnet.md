@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "skieur"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et acteur du développement d’Avoriaz, Vuarnet est une bonne connaissance du ski et de l’aménagement sportif."

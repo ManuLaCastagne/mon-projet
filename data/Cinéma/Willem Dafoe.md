@@ -20,11 +20,6 @@ indice_5 :
   - collaborations avec Lars von Trier
 indice_6 : 
   - Platoon
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur très identifiable grâce à Spider-Man, Platoon et de nombreux films d'auteur ou populaires, avec une fréquence de quiz régulière mais non incontournable."
 revue_claude: 2026-11-24

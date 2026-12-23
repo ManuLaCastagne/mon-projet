@@ -27,7 +27,6 @@ nationalite:
   - "Italie"
 metier:
   - "chanteur"
-  - "compositeur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Adamo est une figure majeure de la chanson francophone, associée à de nombreux tubes, à la Belgique et à une carrière internationale."

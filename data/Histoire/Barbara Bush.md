@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "président"
-  - "politique"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Première dame américaine connue surtout par sa place dans la dynastie Bush et son action contre l’illettrisme."

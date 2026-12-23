@@ -21,9 +21,8 @@ indice_6:
 realisateur:
   - "[[Jacques Audiard]]"
 pays:
-  - "Belgique"
   - "France"
-  - "Singapour"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film reconnu de Jacques Audiard et de Marion Cotillard, mais qui reste une référence relativement spécialisée du cinéma récent."

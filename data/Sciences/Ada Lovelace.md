@@ -21,8 +21,7 @@ indice_6 :
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "poète"
-  - "mathématicien"
+  - "mathématicienne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure classique de l’histoire de l’informatique, avec des liens rentables vers Babbage, les mathématiques et le premier programme."

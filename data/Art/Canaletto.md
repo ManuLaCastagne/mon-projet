@@ -24,10 +24,9 @@ indice_6 :
 questions:
  - Sous quel pseudonyme connaît-on Giovanni Antonio Canal qui a notamment peint le pont du Rialto à Venise ?
 nationalite:
-  - "république de Venise"
+  - "Italie"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Peintre emblématique des vedute vénitiennes, utile pour l’art du XVIIIe siècle, Venise et la perspective, mais de portée assez spécialisée."

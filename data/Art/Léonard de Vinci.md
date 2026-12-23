@@ -20,11 +20,8 @@ indice_5:
   - Italie
 indice_6:
   - génie multitalentueux
-nationalite:
-  - "République florentine"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle de la Renaissance, exceptionnellement transversale par ses peintures, inventions, sciences, cartes, anatomie et biographie."

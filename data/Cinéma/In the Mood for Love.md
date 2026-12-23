@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - En 2000, quel film de Wong Kar-wai se déroule en 1962 à Hong Kong évoque les sentiments entre Madame Chan et Mister Show ?
 pays:
-  - "France"
   - "Hong Kong"
-  - "Thaïlande"
+  - "France"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Classique moderne du cinéma asiatique, utile pour Wong Kar-wai, Hong Kong, ses acteurs et l’esthétique cinématographique."

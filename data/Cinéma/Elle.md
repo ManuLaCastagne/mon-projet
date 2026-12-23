@@ -18,9 +18,6 @@ indice_5:
   - César du meilleur film
 indice_6:
   - Thriller psychologique
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film reconnu pour Paul Verhoeven et Isabelle Huppert, avec des liens utiles vers la littérature, le cinéma français et les récompenses."
 revue_claude: 2026-11-24

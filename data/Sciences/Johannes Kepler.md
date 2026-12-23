@@ -21,8 +21,7 @@ indice_6 :
 questions:
  - Scientifique allemand connu pour avoir donné mon nom aux 3 lois fondamentales qui régissent le mouvement des planètes...
 nationalite:
-  - "Saint-Empire romain germanique"
-  - "duché de Wurtemberg"
+  - "Allemagne"
 metier:
   - "astronome"
   - "mathématicien"

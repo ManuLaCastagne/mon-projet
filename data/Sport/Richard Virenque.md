@@ -22,8 +22,6 @@ questions:
  - En 2004, quel cycliste remporte pour la 7e fois le classement du meilleur grimpeur du Tour de France ?
 nationalite:
   - "France"
-metier:
-  - "coureur"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Personnage très identifiable du Tour de France, grâce au maillot à pois, à Festina et à sa forte présence médiatique."

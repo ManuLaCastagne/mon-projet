@@ -20,7 +20,6 @@ indice_6 :
   - rivalité avec Diego de Almagro
 nationalite:
   - "Espagne"
-  - "couronne de Castille"
 metier:
   - "conquistador"
 identite: a_verifier

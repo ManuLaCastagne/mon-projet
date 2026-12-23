@@ -22,11 +22,6 @@ indice_6 :
   - Harry Potter et la Coupe de feu
 questions:
  - The Lost City of Z, je joue aux côtés de John David Washington dans "Tenet" en 2020.  Héros de la saga "Twilight" que j'ai marquée en jeune vampire...
-nationalite:
-  - "Royaume-Uni"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur mondialement connu pour Twilight et Batman, avec plusieurs passerelles vers Harry Potter et le cinéma contemporain."
 revue_claude: 2026-11-24

@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - A quel roi de Grande-Bretagne, dont il était le cousin, Nicolas II ressemblait-il à un point tel qu'il arrivait qu'on puisse les confondre?
 nationalite:
-  - "Raj britannique"
   - "Royaume-Uni"
+  - "Inde"
 metier:
   - "monarque"
 identite: a_verifier

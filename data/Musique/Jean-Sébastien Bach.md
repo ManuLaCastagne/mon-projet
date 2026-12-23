@@ -23,8 +23,7 @@ indice_6:
 questions:
   - Qui a écrit la "Messe en si mineur" ?
 nationalite:
-  - "Saint-Empire romain germanique"
-  - "duché de Saxe-Eisenach"
+  - "Allemagne"
 metier:
   - "compositeur"
 identite: a_verifier

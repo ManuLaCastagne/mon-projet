@@ -27,7 +27,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Peintre britannique important pour le paysage et l’influence exercée sur l’impressionnisme, mais moins récurrent que Turner ou les grands peintres français."

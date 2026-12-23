@@ -1,6 +1,4 @@
 ---
-nationalite:
-  - "Empire byzantin"
 metier:
   - "empereur"
 identite: a_verifier

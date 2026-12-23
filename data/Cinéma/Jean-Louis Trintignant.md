@@ -18,11 +18,6 @@ indice_5 :
   - Trois couleurs  Rouge
 indice_6 : 
   - Z
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Acteur majeur du cinéma français, associé à Lelouch, Truffaut, Vadim, Haneke et plusieurs récompenses prestigieuses."
 revue_claude: 2026-12-07

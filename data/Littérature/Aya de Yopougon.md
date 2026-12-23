@@ -22,10 +22,6 @@ indice_6 :
   - humour
 questions:
  - Dans quelle BD créée en 2005, quelle jeune héroïne vit à Abidjan un quartier populaire ?
-pays:
-  - "Côte d'Ivoire"
-  - "France"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Bande dessinée francophone notable par son cadre ivoirien et son succès critique, mais encore moins incontournable que les grands classiques du genre."
 revue_claude: 2026-12-05

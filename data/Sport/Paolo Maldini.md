@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Italie"
 metier:
-  - "joueur"
   - "footballeur"
 identite: a_verifier
 culture_g_score: 92

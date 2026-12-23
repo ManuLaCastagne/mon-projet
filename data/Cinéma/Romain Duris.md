@@ -22,11 +22,6 @@ indice_6 :
   - Exils
 questions:
  - En 2005, quel acteur incarne un agent immobilier véreux voulant devenir pianiste dans "De battre mon cœur s'est arrêté" de Jacques Audiard ?
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français identifiable par L'Auberge espagnole et plusieurs succès nationaux, mais rarement incontournable au-delà du cinéma français."
 revue_claude: 2026-11-24

@@ -20,9 +20,6 @@ indice_5 :
   - Gaston
 indice_6 : 
   - Belle
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Conte universel et classique Disney offrant une exceptionnelle variété de questions sur l'animation, la littérature, la musique, les Oscars et les adaptations."
 revue_claude: 2026-12-07

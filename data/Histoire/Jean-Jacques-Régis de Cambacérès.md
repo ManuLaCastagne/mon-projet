@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "juriste"
-  - "politique"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Acteur majeur de la rédaction du Code civil et des institutions napoléoniennes, il est rentable pour l’histoire politique et juridique française."

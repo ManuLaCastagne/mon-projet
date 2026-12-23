@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
+  - "DJ"
   - "producteur"
-  - "musicien"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "DJ important de la musique électronique, identifiable par plusieurs tubes, son pseudonyme et son passage chez The Housemartins."

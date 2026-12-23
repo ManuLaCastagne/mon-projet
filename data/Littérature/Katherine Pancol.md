@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "romancière"
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Autrice de best-sellers français bien identifiés, mais dont l’importance et la fréquence dans les quiz généralistes restent limitées."

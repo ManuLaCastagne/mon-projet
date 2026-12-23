@@ -22,8 +22,8 @@ indice_5 :
 indice_6 : 
   - existentialisme
 nationalite:
-  - "France"
   - "Suisse"
+  - "France"
 metier:
   - "sculpteur"
   - "peintre"

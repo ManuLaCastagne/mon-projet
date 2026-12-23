@@ -24,6 +24,7 @@ indice_6 :
 pays:
   - "France"
   - "Guernesey"
+  - "Jersey"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Région incontournable grâce au Débarquement, au Mont-Saint-Michel, à l'impressionnisme, à l'histoire médiévale et au patrimoine français."

@@ -23,9 +23,6 @@ questions:
  - Quel empereur d'Autriche, né en 1830, était le neveu et successeur de Ferdinand Ier?
 nationalite:
   - "Autriche"
-  - "Cisleithanie"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Souverain important de l’Autriche-Hongrie, mais moins fréquemment interrogé que les grandes figures des deux guerres mondiales."

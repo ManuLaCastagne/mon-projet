@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "acteur"
-  - "danseur"
+  - "danseuse"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de la comédie musicale hollywoodienne, particulièrement rentable grâce à son duo avec Fred Astaire."

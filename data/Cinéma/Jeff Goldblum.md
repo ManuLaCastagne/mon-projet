@@ -20,11 +20,6 @@ indice_5 :
   - The Grand Budapest Hotel
 indice_6 : 
   - Thor Ragnarok
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur immédiatement associé à Jurassic Park, Independence Day et La Mouche, avec une forte rentabilité dans les quiz de cinéma populaire."
 revue_claude: 2026-11-24

@@ -23,11 +23,6 @@ indice_6 :
   - Fonctionnement souterrain
 questions:
  - A quel ingénieur français né en 1852 et prénommé Fulgence poursuivit à partir de 1886 les travaux d'aménagements de la capitale lancés sous le baron Haussmann ?
-nationalite:
-  - "France"
-metier:
-  - "ingénieur"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Ingénieur lié à la création du métro parisien, mais dont la notoriété reste surtout nationale et spécialisée."
 revue_claude: 2026-12-02

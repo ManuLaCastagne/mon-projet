@@ -41,11 +41,6 @@ indice_6_archive_cm034:
   - "animaux dans les films"
 questions:
  - Quel court métrage lui a permis d'être récompensé aux Oscars ?
-realisateur:
-  - "[[Claude Berri]]"
-pays:
-  - "France"
-identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Court métrage oscarisé de Claude Berri, utile pour les questions sur les Oscars et le cinéma français des années 1960, mais peu connu du grand public."
 culture_g_justification_archive_cm034: "\"Le sujet précis est ambigu et renvoie surtout à des références secondaires ou à un simple élément de titres et de répliques.\""

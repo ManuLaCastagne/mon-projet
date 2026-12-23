@@ -19,8 +19,8 @@ indice_5 :
 indice_6 : 
   - Les Infiltrés
 nationalite:
-  - "Croatie"
   - "États-Unis"
+  - "Croatie"
 metier:
   - "acteur"
   - "producteur"

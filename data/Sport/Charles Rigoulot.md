@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "haltérophile"
-  - "acteur"
+  - "pilote"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion français d'haltérophilie historiquement intéressant, mais peu fréquent en dehors des questions sportives spécialisées."

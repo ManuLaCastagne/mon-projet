@@ -21,7 +21,7 @@ indice_5:
 indice_6:
   - Moyen Âge
 nationalite:
-  - "Pays-Bas septentrionaux"
+  - "Pays-Bas"
 metier:
   - "peintre"
 identite: a_verifier

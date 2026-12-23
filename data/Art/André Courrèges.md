@@ -25,8 +25,6 @@ questions:
  - Couturier français qui révolutionne  la mode avec un style futuriste.
 nationalite:
   - "France"
-metier:
-  - "couturier"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Couturier français emblématique de la mode futuriste des années 1960, avec une présence correcte mais limitée dans les quiz généralistes."

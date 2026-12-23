@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - mort en 1986 à Davenport
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "acteur"
 identite: a_verifier

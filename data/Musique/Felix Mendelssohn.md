@@ -23,8 +23,7 @@ indice_6 :
 questions:
  - Qui était le frère de la compositrice du Culture_G/XIXe Fanny Mendelssohn pour laquelle son père dit   "Renonce à des triomphes qui ne conveinnent pas à ton sexe et cède la place à ton frère"
 nationalite:
-  - "Hambourg"
-  - "royaume de Saxe"
+  - "Allemagne"
 metier:
   - "compositeur"
   - "musicien"

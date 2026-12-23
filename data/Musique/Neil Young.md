@@ -23,7 +23,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteur"
-  - "auteur"
+  - "auteur-compositeur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du folk rock, offrant de nombreux repères sur ses albums, groupes, chansons et l’histoire musicale nord-américaine."

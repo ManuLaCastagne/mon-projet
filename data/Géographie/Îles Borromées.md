@@ -24,9 +24,6 @@ indice_6 :
   - famille Borromeo
 questions:
  - Quel groupe de 4 îles situées sur le Lac Majeur au nord de l'Italie…
-pays:
-  - "Italie"
-identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Archipel touristique notable du lac Majeur, mais rarement interrogé au-delà de sa localisation et de l’Isola Bella."
 revue_claude: 2026-12-09

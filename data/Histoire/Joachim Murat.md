@@ -21,9 +21,8 @@ indice_6 :
 questions:
  - Le 30 mars 1815, quel roi de Naples fait cause commune avec Napoléon et promet l'indépendance aux Italiens ?
 nationalite:
+  - "Italie"
   - "France"
-  - "grand-duché de Berg"
-  - "royaume de Naples"
 metier:
   - "maréchal"
   - "militaire"

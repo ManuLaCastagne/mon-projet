@@ -22,8 +22,6 @@ questions:
  - Quel homme politique, président de la République sud-africaine de 1989 à 1994, à l'origine de l'abolition de l'apartheid ?
 nationalite:
   - "Afrique du Sud"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur majeur de la fin de l’apartheid et lauréat du Nobel avec Mandela, mais connu surtout dans ce cadre historique précis."

@@ -20,13 +20,6 @@ indice_5:
   - productrice de nombreux films
 indice_6:
   - égérie de Dior
-nationalite:
-  - "Afrique du Sud"
-  - "États-Unis"
-metier:
-  - "actrice"
-  - "productrice"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: Actrice très connue grâce à Monster, Mad Max et Hollywood, avec plusieurs indices immédiatement rentables en quiz.
 revue_claude: 2026-12-15

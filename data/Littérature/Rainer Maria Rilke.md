@@ -21,7 +21,7 @@ indice_5:
 indice_6:
   - Sonnettes à Orphée
 nationalite:
-  - "Cisleithanie"
+  - "Autriche"
   - "Tchéquie"
 metier:
   - "poète"

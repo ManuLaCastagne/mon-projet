@@ -22,7 +22,6 @@ nationalite:
   - "France"
 metier:
   - "animatrice"
-  - "politique"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure marquante des speakerines françaises, surtout susceptible d’apparaître dans des questions historiques sur la télévision."

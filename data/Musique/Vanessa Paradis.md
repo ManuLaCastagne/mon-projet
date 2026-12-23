@@ -22,12 +22,6 @@ indice_6 :
   - Prix de la Victoire de la musique
 questions:
  - En 2014, quelle actrice et chanteuse présentant les dents du bonheur donne la réplique à John Turtoureau dans "Apprenti Gigolo" ?
-nationalite:
-  - "France"
-metier:
-  - "chanteuse"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Chanteuse liée à Joe le taxi, au cinéma, à Lenny Kravitz et à la chanson française contemporaine."
 revue_claude: 2026-12-19

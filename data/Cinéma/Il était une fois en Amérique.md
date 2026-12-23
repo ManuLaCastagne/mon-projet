@@ -23,9 +23,8 @@ indice_6 :
 realisateur:
   - "[[Sergio Leone]]"
 pays:
-  - "France"
-  - "Italie"
   - "États-Unis"
+  - "France"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Épopée criminelle importante de Sergio Leone, mais moins fréquemment interrogée que ses westerns les plus célèbres."

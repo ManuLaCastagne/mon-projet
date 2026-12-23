@@ -22,12 +22,6 @@ indice_6 :
   - Azzurro
 questions:
  - M'accompagnant au piano, on me doit le titre le titre "Gelato al limone" et les tubes "Via con me" et "Come di".
-nationalite:
-  - "Italie"
-metier:
-  - "avocat"
-  - "chanteur"
-identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Auteur-compositeur italien original, reconnu pour son croisement entre chanson, jazz et blues, mais relativement peu fréquent en quiz francophones."
 revue_claude: 2026-11-25

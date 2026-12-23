@@ -17,9 +17,6 @@ indice_5:
   - Denzel Washington
 indice_6:
   - premier Oscar du meilleur acteur de Tom Hanks
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Film marquant sur le sida et les discriminations, porté par Tom Hanks et les Oscars, avec une forte portée historique et sociale."
 creation: cm033

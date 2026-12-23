@@ -26,7 +26,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "écrivaine"
-  - "critique"
+  - "essayiste"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Intellectuelle américaine majeure, utile pour les essais, la critique culturelle, la photographie et les débats sur l’art."

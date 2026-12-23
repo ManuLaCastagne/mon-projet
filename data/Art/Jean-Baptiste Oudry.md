@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Oudry est un peintre animalier et décorateur royal important, mais son identification repose surtout sur quelques œuvres et fonctions."

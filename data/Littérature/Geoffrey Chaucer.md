@@ -19,7 +19,7 @@ indice_5 :
 indice_6 : 
   - Father of English Literature
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "poète"
   - "écrivain"

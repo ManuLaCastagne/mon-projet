@@ -22,8 +22,6 @@ questions:
  - Quel leader du parti conservateur, 1er Ministre de GB de 1990 à 1997 ?
 nationalite:
   - "Royaume-Uni"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "John Major est utile pour l’histoire politique britannique et le traité de Maastricht, mais demeure nettement moins fréquent et transversal que Thatcher ou Churchill."

@@ -28,7 +28,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "peintre"
-  - "artiste"
+  - "graffeur"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure majeure de l’art contemporain, Basquiat revient dans les questions sur le street art, Warhol, le marché de l’art et les artistes afro-américains."

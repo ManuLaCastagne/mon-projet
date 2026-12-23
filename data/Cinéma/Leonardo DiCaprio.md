@@ -20,11 +20,6 @@ indice_5 :
   - acteur américain
 indice_6 : 
   - environnementaliste
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Star mondiale offrant de très nombreux angles sur Titanic, Scorsese, les Oscars, Hollywood, ses réalisateurs et sa filmographie."
 revue_claude: 2026-11-23

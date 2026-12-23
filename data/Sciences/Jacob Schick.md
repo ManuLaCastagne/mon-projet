@@ -20,8 +20,8 @@ indice_5 :
 indice_6 : 
   - 20e siècle
 nationalite:
-  - "Canada"
   - "États-Unis"
+  - "Canada"
 metier:
   - "inventeur"
 identite: a_verifier

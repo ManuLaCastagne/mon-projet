@@ -13,12 +13,6 @@ indice_5:
   - Dame des chimpanzés
 indice_6:
   - Conservation et protection des primates
-nationalite:
-  - "Royaume-Uni"
-metier:
-  - "primatologue"
-  - "éthologue"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de la primatologie, fréquemment liée aux chimpanzés, à l'Afrique, à l'éthologie et à la défense animale."
 revue_claude: 2026-12-02

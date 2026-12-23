@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Prix Nobel récent et autrice française majeure, régulièrement interrogée à travers ses œuvres, l’autobiographie et les adaptations."

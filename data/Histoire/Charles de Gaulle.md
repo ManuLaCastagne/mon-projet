@@ -23,9 +23,6 @@ questions:
  - En finale de la Coupe de France de football 1967, dans les bras de quel Président..
 nationalite:
   - "France"
-metier:
-  - "politique"
-  - "militaire"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la France libre, de la Résistance, de la Ve République, de la décolonisation et de la politique internationale."

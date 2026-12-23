@@ -23,7 +23,6 @@ indice_6:
   - introspection et solitude
 nationalite:
   - "Allemagne"
-  - "Poméranie suédoise"
   - "Suède"
 metier:
   - "peintre"

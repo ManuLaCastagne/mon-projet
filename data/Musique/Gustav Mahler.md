@@ -1,7 +1,4 @@
 ---
-nationalite:
-  - "Autriche"
-  - "Cisleithanie"
 metier:
   - "compositeur"
 identite: a_verifier

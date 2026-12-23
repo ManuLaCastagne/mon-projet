@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "actrice"
-  - "animatrice"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française identifiable par quelques comédies et par son passage à la télévision, mais peu centrale culturellement."

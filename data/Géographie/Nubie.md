@@ -25,8 +25,8 @@ indice_6:
 questions:
   - Dans quelle région, s'étendant d'Assouan à Khartoum et comprenant la vallée du Nil, a-t-on déplacé la population lors de la création du lac Nasser?
 pays:
-  - "Soudan"
   - "Égypte"
+  - "Soudan"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Région historique importante pour les royaumes de Koush, Méroé et les relations avec l'Égypte antique, mais moins connue du grand public."

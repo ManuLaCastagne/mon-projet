@@ -26,7 +26,7 @@ nationalite:
   - "Cuba"
   - "États-Unis"
 metier:
-  - "chanteur"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Icône internationale de la salsa, permettant des questions sur Cuba, les musiques latines, ses chansons et son surnom de Reine de la salsa."

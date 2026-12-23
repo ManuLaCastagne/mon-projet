@@ -25,8 +25,8 @@ indice_6 :
 questions:
  - Partie d'une mer ayant fait l'objet dès 2012 d'une campagne d'étude de mon écosystème appelée EcoPelGol, je suis peu profonde et caractérisée par un fond en pente douce.  Golfe présentant un rivage sablonneux et frangé de lagunes comme à Leucate...
 pays:
-  - "Espagne"
   - "France"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Golfe méditerranéen français identifiable par son littoral et ses vents, mais de portée quizique intermédiaire."

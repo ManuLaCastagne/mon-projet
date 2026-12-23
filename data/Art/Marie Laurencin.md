@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "artiste peintre"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Artiste française importante du début du XXe siècle, mais moins fréquemment interrogée que les grandes figures de l’impressionnisme et du cubisme."

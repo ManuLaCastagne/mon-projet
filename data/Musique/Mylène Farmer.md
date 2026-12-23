@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "chanteuse"
-  - "compositeur"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande figure de la chanson française, régulièrement interrogée pour ses albums, ses records et ses tubes, mais moins transversale qu'une figure historique majeure."

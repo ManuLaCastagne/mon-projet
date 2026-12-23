@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "auteur"
   - "romancière"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteure policière française populaire, identifiable par Adamsberg, ses romans à succès et son parcours d’archéozoologue."

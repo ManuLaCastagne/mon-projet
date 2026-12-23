@@ -22,11 +22,6 @@ indice_6 :
   - David O. Russell
 questions:
  - En 2013, quelle actrice, à l'affiche de "Hunger Games", a été récompensée aux Oscars  pour son rôle dans "Happiness Therapy" ?
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Grâce à Hunger Games, à son Oscar et à plusieurs succès populaires, Jennifer Lawrence fournit de nombreux repères de cinéma contemporain."
 revue_claude: 2026-11-23

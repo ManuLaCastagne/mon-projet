@@ -18,9 +18,6 @@ indice_6 :
   - fausse barbe royale
 questions:
  - Quelle reine d'Egypte ayant usurpé le pouvoir durant...
-nationalite:
-  - "Égypte antique"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pharaon exceptionnel par son accession féminine au pouvoir, son expédition à Pount et ses monuments."
 ---

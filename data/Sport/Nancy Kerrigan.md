@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "artistique"
+  - "patineuse artistique"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Son agression liée à l’affaire Tonya Harding et les Jeux de Lillehammer lui donnent une forte présence dans les quiz sportifs et médiatiques."

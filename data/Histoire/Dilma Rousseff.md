@@ -24,7 +24,6 @@ nationalite:
   - "Brésil"
 metier:
   - "économiste"
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Première présidente du Brésil et figure de l’impeachment, mais principalement pertinente dans l’histoire politique récente de ce pays."

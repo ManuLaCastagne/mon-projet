@@ -17,9 +17,6 @@ indice_5 :
   - Claude Pinoteau
 indice_6 : 
   - Collège français
-pays:
-  - "Australie"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français connu pour Ventura, Adjani et le conflit générationnel, mais nettement moins central que les autres classiques de Pinoteau."
 revue_claude: 2026-12-16

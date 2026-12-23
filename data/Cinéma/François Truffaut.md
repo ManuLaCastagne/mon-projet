@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "acteur"
-  - "critique de cinéma"
+  - "réalisateur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure de la Nouvelle Vague et du cinéma mondial, dont les films, écrits, critiques et collaborations ouvrent de nombreux angles."

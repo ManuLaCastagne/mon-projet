@@ -23,9 +23,8 @@ indice_6 :
 realisateur:
   - "[[Sergio Leone]]"
 pays:
-  - "Allemagne"
   - "Espagne"
-  - "Italie"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Western fondateur de Sergio Leone, utile pour Clint Eastwood, Morricone, Kurosawa, le western spaghetti et l'histoire du cinéma."

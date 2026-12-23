@@ -24,11 +24,6 @@ indice_6 :
   - Bruxelles
 questions:
  - En 1973, quel artiste rend hommage à la capitale de la Belgique, dans une chanson débutant par  "Bruxelles, ma belle"?
-nationalite:
-  - "Pays-Bas"
-metier:
-  - "chanteur"
-identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Chanteur francophone apprécié des amateurs, mais sa présence dans les quiz généralistes reste très occasionnelle."
 ---

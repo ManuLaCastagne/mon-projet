@@ -20,11 +20,6 @@ indice_5 :
   - rôle dans Ceci n'est pas un exercice de Philip K. Dick
 indice_6 : 
   - co-vedette avec Pierre Niney dans Ce qui nous lie
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français contemporain en vue, utile pour quelques films et séries populaires mais encore moins incontournable historiquement."
 revue_claude: 2026-11-24

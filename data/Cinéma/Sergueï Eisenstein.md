@@ -1,6 +1,5 @@
 ---
 nationalite:
-  - "Russie"
   - "Union soviétique"
 identite: a_verifier
 culture_g_score: 84

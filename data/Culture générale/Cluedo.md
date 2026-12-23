@@ -19,9 +19,6 @@ indice_5 :
   - revolver
 indice_6 : 
   - Miss Scarlett
-pays:
-  - "Royaume-Uni"
-identite: a_verifier
 ---
 
 

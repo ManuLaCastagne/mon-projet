@@ -20,10 +20,6 @@ indice_5:
   - rock français
 indice_6:
   - J'ai demandé à la lune
-pays:
-  - "Birmanie"
-  - "Cambodge"
-identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Groupe majeur de la chanson et du rock français, régulièrement interrogé à travers ses tubes, albums et concerts."
 revue_claude: 2026-12-09

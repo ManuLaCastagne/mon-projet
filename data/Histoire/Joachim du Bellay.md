@@ -22,7 +22,7 @@ nationalite:
   - "France"
 metier:
   - "poète"
-  - "littéraire"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Poète classique de la Pléiade, du Bellay est régulièrement associé aux Regrets et à la Défense de la langue française, avec une portée surtout littéraire."

@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "navigateur"
+  - "navigatrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Navigatrice française emblématique, Arthaud est fréquemment associée à la Route du Rhum, à ses records et à son destin tragique."

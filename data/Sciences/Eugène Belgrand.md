@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "ingénieur"
-  - "directeur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Ingénieur important dans l’histoire de Paris, mais principalement mobilisé par des questions locales sur l’eau et les égouts."

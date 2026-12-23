@@ -25,9 +25,8 @@ questions:
 realisateur:
   - "[[Gérard Oury]]"
 pays:
-  - "Allemagne"
-  - "Espagne"
   - "France"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande comédie française réunissant de Funès, Montand, Gérard Oury et Victor Hugo, avec de nombreuses entrées historiques et culturelles."

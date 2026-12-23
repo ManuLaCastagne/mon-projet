@@ -24,7 +24,7 @@ questions:
  - En 1958, quel réalisateur américain évoque l'amitié de 2 veuves,  une Blanche et une Noire, dans le film "Mirage de la vie"?
 nationalite:
   - "Allemagne"
-  - "royaume de Danemark"
+  - "Danemark"
 metier:
   - "réalisateur"
 identite: a_verifier

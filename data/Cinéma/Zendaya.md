@@ -20,12 +20,6 @@ indice_5 :
   - mode
 indice_6 : 
   - Malcolm & Marie
-nationalite:
-  - "États-Unis"
-metier:
-  - "chanteuse"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité contemporaine très visible grâce à Marvel, Euphoria et la musique, avec une forte probabilité de questions de culture populaire."
 revue_claude: 2026-11-24

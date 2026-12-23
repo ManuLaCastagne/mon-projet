@@ -23,10 +23,9 @@ indice_6 :
 questions:
  - A quel compositeur anglais doit-on en 1689 l'opéra "Didon et Enée" ?
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "compositeur"
-  - "organiste"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Purcell est un compositeur baroque majeur, notamment grâce à Didon et Énée, mais demeure moins fréquent que Bach, Mozart ou Haendel."

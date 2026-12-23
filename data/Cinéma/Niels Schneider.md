@@ -20,12 +20,6 @@ indice_5 :
   - frères acteurs Guillaume et Aliocha
 indice_6 : 
   - film Diamant Noir
-nationalite:
-  - "Canada"
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Acteur franco-canadien remarqué dans le cinéma québécois et français, mais encore trop spécialisé pour être fréquent dans les quiz généralistes."
 revue_claude: 2026-11-24

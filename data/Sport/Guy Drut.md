@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "athlète"
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et ancien responsable sportif, utile pour des questions d'athlétisme, de politique sportive et de Jeux de Montréal."

@@ -24,7 +24,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteur"
-  - "musicien"
+  - "auteur-compositeur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure absolument incontournable, reliant chanson, littérature, protest song, histoire américaine, folk et rock."

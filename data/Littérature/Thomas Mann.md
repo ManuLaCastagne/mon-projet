@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - A quel écrivain allemand, Prix Nobel de littérature en 1929, doit-on le récit "Mort à Venise"?
 nationalite:
-  - "Reich allemand"
-  - "Tchéquie"
   - "États-Unis"
+  - "Tchéquie"
 metier:
   - "écrivain"
   - "romancier"

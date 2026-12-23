@@ -22,8 +22,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
+  - "youtubeuse"
   - "influenceuse"
-  - "youtubeur"
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Influenceuse spécialisée dans le fitness et le développement personnel, très peu rentable pour la culture générale classique."

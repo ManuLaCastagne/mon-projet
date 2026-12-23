@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 2010, dans quel film le jeune Dave Lizewski se fabrique-t-il un déguisement vert...
 pays:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film de super-héros connu des amateurs de cinéma contemporain, mais encore assez secondaire dans les quiz généralistes."

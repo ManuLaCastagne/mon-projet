@@ -18,12 +18,6 @@ indice_5 :
   - série Catherine et Liliane
 indice_6 : 
   - Canal+
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-  - "humoriste"
-identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Artiste polyvalent connu pour Catherine, ses sketches et le film Guy, avec plusieurs entrées entre télévision, cinéma et humour."
 revue_claude: 2026-12-22

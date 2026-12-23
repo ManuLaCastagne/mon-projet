@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "cavalier"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Cavalier français exceptionnel dans l’histoire olympique, mais relativement peu connu du grand public actuel."

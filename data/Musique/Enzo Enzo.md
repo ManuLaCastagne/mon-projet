@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "chanteur"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Interprète associée à un succès précis de la chanson française, avec une notoriété et une fréquence de quiz limitées."

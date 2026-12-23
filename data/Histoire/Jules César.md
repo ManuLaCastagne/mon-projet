@@ -21,8 +21,7 @@ indice_6 :
 nationalite:
   - "Rome antique"
 metier:
-  - "politique"
-  - "romain"
+  - "militaire"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jules César est un pilier absolu des quiz, couvrant Rome, la République, la Gaule, le calendrier, la littérature, la guerre et l’assassinat politique."

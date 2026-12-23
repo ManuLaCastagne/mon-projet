@@ -19,11 +19,7 @@ indice_5:
 indice_6:
   - Discours à l'ONU avec une chaussure
 nationalite:
-  - "Russie"
-  - "Russie soviétique"
   - "Union soviétique"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dirigeant soviétique associé à la déstalinisation, à la crise de Cuba, à Berlin et à des anecdotes célèbres de la guerre froide."

@@ -28,7 +28,6 @@ nationalite:
   - "Chili"
 metier:
   - "président"
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président chilien central pour la guerre froide, le marxisme démocratique, le coup d’État de 1973 et l’histoire latino-américaine."

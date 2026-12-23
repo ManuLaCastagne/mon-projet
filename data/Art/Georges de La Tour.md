@@ -20,8 +20,6 @@ indice_5 :
   - La Madeleine à la veilleuse
 indice_6 : 
   - Saint Joseph charpentier
-nationalite:
-  - "duché de Lorraine"
 metier:
   - "peintre"
 identite: a_verifier

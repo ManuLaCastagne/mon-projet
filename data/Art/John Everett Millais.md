@@ -27,7 +27,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "peintre"
-  - "préraphaélisme"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Millais est un repère du préraphaélisme, principalement grâce à Ophélie, mais demeure moins central que les grands peintres de la Renaissance ou de l’impressionnisme."

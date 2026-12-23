@@ -27,7 +27,8 @@ questions:
  - C'est une réplique de la porte d'Ishtar. Dans quelle ville...
 pays:
   - "Babylonie"
-  - "Empire achéménide"
+  - "Irak"
+  - "empire néo-babylonien"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Référence incontournable de l’Antiquité et de la Mésopotamie, associée à Nabuchodonosor, aux jardins suspendus et aux empires anciens."

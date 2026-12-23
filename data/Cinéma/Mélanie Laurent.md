@@ -20,12 +20,6 @@ indice_5:
   - réalisateur
 indice_6:
   - Now You See Me
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Actrice et réalisatrice française associée à plusieurs films populaires, à Tarantino et au documentaire Demain, ce qui offre des angles variés."
 revue_claude: 2026-11-24

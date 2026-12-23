@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - Début 2021, quel écrivain d'origine russe, membre de l'Académie française, a publié le roman "L'Ami arménien"?
 nationalite:
-  - "France"
   - "Russie"
-  - "Union soviétique"
+  - "France"
 metier:
   - "écrivain"
 identite: a_verifier

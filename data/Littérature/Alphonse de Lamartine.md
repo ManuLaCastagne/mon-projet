@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "poète"
-  - "politique"
+  - "ministre des Affaires étrangères"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lamartine est un repère solide du romantisme français et de la vie politique de 1848, avec plusieurs œuvres et angles classiques."

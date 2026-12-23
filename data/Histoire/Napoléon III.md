@@ -20,8 +20,6 @@ indice_6 :
   - Louis-Napoléon Bonaparte
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur du Second Empire associé à Sedan, à Haussmann, à la modernisation économique et à la politique française du XIXe siècle."

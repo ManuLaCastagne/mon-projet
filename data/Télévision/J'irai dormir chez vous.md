@@ -20,11 +20,6 @@ indice_6 :
   - voyage chez l'habitant
 questions:
  - Dans quelle émission télé, diffusée sur France 5, l'aventurier Antoine de Maximy...
-realisateur:
-  - "[[Antoine de Maximy]]"
-pays:
-  - "France"
-identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Émission française identifiable et régulièrement interrogée, mais ses angles restent surtout liés à la télévision et au voyage."
 revue_claude: 2026-12-22

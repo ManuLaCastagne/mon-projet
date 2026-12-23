@@ -27,7 +27,7 @@ nationalite:
   - "Canada"
 metier:
   - "auteur-compositeur-interprète"
-  - "compositeur"
+  - "chanteur"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur-compositeur québécois reconnu dans la chanson francophone, mais encore relativement périphérique dans les quiz généralistes."

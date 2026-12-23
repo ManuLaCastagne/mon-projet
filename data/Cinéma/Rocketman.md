@@ -23,7 +23,6 @@ indice_6 :
 questions:
  - En 2019, quel film de Dexter Fletcher raconte la vie d'Elton John?
 pays:
-  - "Canada"
   - "Royaume-Uni"
   - "États-Unis"
 identite: a_verifier

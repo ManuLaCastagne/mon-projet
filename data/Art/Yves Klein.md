@@ -28,7 +28,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Artiste contemporain français très identifiable par le bleu Klein, les monochromes, les performances et le Nouveau Réalisme."

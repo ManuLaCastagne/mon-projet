@@ -19,10 +19,9 @@ indice_5 :
 indice_6 : 
   - Philosophe du Siècle des Lumières
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "philosophe"
-  - "politique"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Locke est fondamental pour l’empirisme, la philosophie politique, les droits naturels, les Lumières et l’histoire intellectuelle des États-Unis."

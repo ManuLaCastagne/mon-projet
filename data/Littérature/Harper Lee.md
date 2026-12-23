@@ -24,7 +24,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "romancière"
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: Harper Lee est fortement associée à un roman majeur, au prix Pulitzer, aux droits civiques et à Truman Capote.

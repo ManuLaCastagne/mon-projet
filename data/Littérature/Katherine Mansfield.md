@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "Nouvelle-Zélande"
 metier:
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grande nouvelliste moderniste, particulièrement utile pour The Garden Party et la littérature anglophone du début du XXe siècle."

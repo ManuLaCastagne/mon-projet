@@ -19,10 +19,8 @@ indice_5 :
 indice_6 : 
   - Plan Schuman
 nationalite:
-  - "Allemagne"
   - "France"
-metier:
-  - "politique"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Père fondateur de l’Europe, directement associé à la déclaration Schuman, à la CECA et à la réconciliation franco-allemande."

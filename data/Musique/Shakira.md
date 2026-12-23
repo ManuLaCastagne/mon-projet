@@ -26,7 +26,7 @@ nationalite:
   - "Colombie"
   - "Espagne"
 metier:
-  - "chanteur"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Shakira est une vedette mondiale régulièrement interrogée à travers ses tubes, ses origines colombiennes, le football et sa carrière internationale."

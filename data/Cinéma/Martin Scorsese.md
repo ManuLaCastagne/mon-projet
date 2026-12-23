@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - Le Loup de Wall Street
 nationalite:
-  - "Italie"
   - "États-Unis"
+  - "Italie"
 metier:
   - "réalisateur"
 identite: a_verifier

@@ -24,7 +24,6 @@ questions:
  - A partir de 1951, quel écrivain américain d'origine russe publie le cycle de science-fiction "Fondation"?
  - Ecrivain américain d'origine russe, on me doit notamment le cycle intitulé "Fondation", que j'ai voulu comme "un roman historique du futur", je suis…
 nationalite:
-  - "Russie soviétique"
   - "États-Unis"
 metier:
   - "écrivain"

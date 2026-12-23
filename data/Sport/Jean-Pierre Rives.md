@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "sculpteur"
-  - "joueur de rugby à xv"
+  - "joueur de rugby à XV"
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Capitaine emblématique du XV de France, double vainqueur du Grand Chelem et artiste, Rives offre plusieurs angles distincts."

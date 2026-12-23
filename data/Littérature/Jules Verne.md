@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "ecrivain"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure de la littérature d’aventure et de l’anticipation, dont les romans, personnages, voyages et adaptations sont extrêmement interrogés."

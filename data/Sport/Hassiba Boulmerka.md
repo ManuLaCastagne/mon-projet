@@ -24,7 +24,6 @@ nationalite:
   - "Algérie"
 metier:
   - "athlète"
-  - "coureuse"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Championne algérienne marquante, utile pour les Jeux de 1992, l'athlétisme africain et l'histoire du 1 500 mètres, mais peu transversale."

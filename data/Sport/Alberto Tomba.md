@@ -24,7 +24,6 @@ nationalite:
   - "Italie"
 metier:
   - "skieur"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grand champion olympique de ski alpin, régulièrement associé à l’Italie, aux Jeux d’hiver et aux disciplines techniques."

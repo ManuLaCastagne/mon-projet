@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "réalisateur"
-  - "acteur"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur français associé à Le Nom de la rose, L’Ours et La Guerre du feu, avec plusieurs portes d’entrée internationales."

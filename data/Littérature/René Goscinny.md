@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "scénariste"
-  - "créateur"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure centrale de la bande dessinée franco-belge, créateur ou scénariste d’Astérix, Lucky Luke et Iznogoud, omniprésent dans les quiz."

@@ -21,8 +21,9 @@ indice_5:
 indice_6:
   - biodiversité marine
 pays:
+  - "Érythrée"
   - "Arabie saoudite"
-  - "Djibouti"
+  - "Soudan"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Mer incontournable reliant Afrique et Arabie, associée à la Bible, au canal de Suez, au commerce et à la géopolitique."

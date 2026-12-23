@@ -20,8 +20,6 @@ indice_6 :
   - Hémicycle
 questions:
  - A quel philosophe grec, à l'origine de la maïeutique ou "art d'accoucher les esprits", a dit   "connais-toi toi-même" ?
-nationalite:
-  - "Athènes"
 metier:
   - "philosophe"
 identite: a_verifier

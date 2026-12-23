@@ -24,7 +24,6 @@ indice_6:
 nationalite:
   - "France"
 metier:
-  - "artiste"
   - "sculptrice"
 identite: a_verifier
 culture_g_score: 27

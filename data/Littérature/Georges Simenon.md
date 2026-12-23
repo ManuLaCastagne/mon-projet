@@ -21,8 +21,8 @@ indice_6:
 nationalite:
   - "Belgique"
 metier:
-  - "auteur"
   - "romancier"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur très connu grâce à Maigret, à sa production exceptionnelle et à sa place dans le roman policier francophone."

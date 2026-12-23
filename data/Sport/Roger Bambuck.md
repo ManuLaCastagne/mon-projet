@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "athlète"
-  - "politique"
+  - "sprinteur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Athlète français important mais relativement spécialisé, surtout mobilisé dans des questions précises sur l’athlétisme et sa carrière politique."

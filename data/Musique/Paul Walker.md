@@ -26,7 +26,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "acteur"
-  - "marin"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur mondialement connu grâce à Fast and Furious et à sa mort prématurée, mais d’importance culturelle relativement limitée."

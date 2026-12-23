@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "poète"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain français surtout connu pour Le Diable au corps et sa mort précoce, avec une présence classique mais assez limitée."

@@ -22,8 +22,6 @@ questions:
  - En 1920, sous le pontificat de quel pape a-t-elle été canonisée?
 nationalite:
   - "Italie"
-metier:
-  - "catholique"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Pape de la Première Guerre mondiale connu pour ses appels à la paix, mais moins fréquemment cité que plusieurs autres papes."

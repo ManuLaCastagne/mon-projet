@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "patineur de vitesse"
-  - "orthopédiste"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Exploit olympique exceptionnel et reconversion sportive intéressants, mais sujet moins fréquent que les grandes figures mondiales du sport."

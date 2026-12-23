@@ -18,9 +18,6 @@ indice_5 :
   - Perle Noire
 indice_6 : 
   - Tortuga
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Franchise mondiale incontournable, mobilisable par Disney, Johnny Depp, les pirates, les attractions, les musiques et le cinéma à grand spectacle."
 revue_claude: 2026-12-08

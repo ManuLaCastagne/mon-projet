@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - De 2003 à 2006, quel boxeur français d'origine iranienne a été champion du monde WBA dans la catégorie super-coq ?
 nationalite:
-  - "France"
   - "Iran"
+  - "France"
 metier:
   - "boxeur"
 identite: a_verifier

@@ -19,12 +19,6 @@ indice_5:
   - défenseur de la Russie médiévale
 indice_6:
   - canonisé par l'Église orthodoxe russe
-nationalite:
-  - "Rus' de Kiev"
-  - "principauté de Vladimir-Souzdal"
-metier:
-  - "militaire"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prince russe important, associé à des batailles, à l’orthodoxie et aux œuvres d’Eisenstein et Prokofiev, mais moins fréquent que les grandes figures historiques."
 revue_claude: 2026-12-11

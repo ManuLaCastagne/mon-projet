@@ -23,6 +23,7 @@ indice_6 :
 pays:
   - "Samoa"
   - "Samoa américaines"
+  - "États-Unis"
 identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Sujet de curiosités géographiques autour de la ligne de changement de date et de la conduite à gauche, mais peu fréquent."

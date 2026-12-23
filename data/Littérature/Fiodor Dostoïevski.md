@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "Russie"
 metier:
-  - "ecrivain"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Écrivain mondialement incontournable, ouvrant de nombreuses questions sur ses romans, sa psychologie, sa vie et la littérature russe."

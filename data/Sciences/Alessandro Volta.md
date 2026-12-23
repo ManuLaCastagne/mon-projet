@@ -19,9 +19,7 @@ indice_5 :
 indice_6 : 
   - Volt
 nationalite:
-  - "République cisalpine"
-  - "duché de Milan"
-  - "royaume de Lombardie-Vénétie"
+  - "Italie"
 metier:
   - "inventeur"
   - "physicien"

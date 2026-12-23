@@ -21,8 +21,6 @@ indice_6 :
   - surnommé Djoker
 nationalite:
   - "Serbie"
-  - "Serbie-et-Monténégro"
-  - "république fédérale de Yougoslavie"
 metier:
   - "joueur de tennis"
 identite: a_verifier

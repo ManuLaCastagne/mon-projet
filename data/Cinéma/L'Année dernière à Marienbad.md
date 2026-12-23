@@ -25,9 +25,8 @@ questions:
 realisateur:
   - "[[Alain Resnais]]"
 pays:
-  - "Allemagne"
   - "France"
-  - "Italie"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Film important de la modernité cinématographique, ouvrant sur Resnais, Robbe-Grillet, Venise, la mémoire et l'avant-garde."

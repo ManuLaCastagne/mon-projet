@@ -21,7 +21,7 @@ indice_5:
 indice_6:
   - Le Devisement du Monde
 nationalite:
-  - "république de Venise"
+  - "Italie"
 metier:
   - "explorateur"
   - "marchand"

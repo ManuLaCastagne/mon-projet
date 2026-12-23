@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "athlète"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Exploit olympique spectaculaire et durablement célèbre, fréquemment utilisé pour interroger le saut en longueur et Mexico 1968."

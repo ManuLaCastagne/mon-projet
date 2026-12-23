@@ -16,12 +16,6 @@ indice_5:
   - Lisbonne
 indice_6:
   - expéditions maritimes
-nationalite:
-  - "royaume de Portugal"
-metier:
-  - "explorateur"
-  - "navigateur"
-identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Explorateur incontournable des grandes découvertes, de la route maritime vers l’Inde et de l’expansion portugaise."
 revue_claude: 2026-12-08

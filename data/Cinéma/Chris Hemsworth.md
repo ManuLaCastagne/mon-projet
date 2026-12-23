@@ -20,11 +20,6 @@ indice_5 :
   - mari d'Elsa Pataky
 indice_6 : 
   - originaire de Melbourne
-nationalite:
-  - "Australie"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur très identifiable par Thor, Marvel et quelques franchises internationales, ce qui le rend régulièrement exploitable."
 revue_claude: 2026-11-24

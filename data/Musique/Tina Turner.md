@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1966, quelle chanteuse et danseuse interprète "River Deep Moutain High" avec son mari Ike est surnommée la "grand-mère de la soul music" ?
 nationalite:
-  - "Suisse"
   - "États-Unis"
+  - "Suisse"
 metier:
   - "chanteuse"
   - "danseuse"

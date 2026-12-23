@@ -25,7 +25,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Hockney permet des questions sur le pop art, la Californie, le portrait et l'art numérique, même s'il reste moins fréquent que les maîtres classiques."

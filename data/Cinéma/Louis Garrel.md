@@ -20,12 +20,6 @@ indice_5:
   - acteur français
 indice_6:
   - son père est Philippe Garrel
-nationalite:
-  - "France"
-metier:
-  - "réalisateur"
-  - "acteur"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français reconnu du cinéma d’auteur et lié à plusieurs réalisateurs et films contemporains assez classiques."
 revue_claude: 2026-11-24

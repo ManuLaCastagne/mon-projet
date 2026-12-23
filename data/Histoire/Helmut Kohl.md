@@ -24,7 +24,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "chancelier"
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chancelier central de la réunification allemande, régulièrement mobilisé dans les quiz sur la guerre froide, l'Europe et l'Allemagne contemporaine."

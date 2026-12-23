@@ -27,7 +27,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "sculpteur"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Moore est un sculpteur moderne majeur, régulièrement associé aux figures allongées, aux formes abstraites et aux sculptures monumentales."

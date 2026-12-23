@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "auteur"
   - "écrivain"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain et scénariste britannique reconnu, notamment pour Un Anglais sous les tropiques et James Bond, mais de notoriété limitée."

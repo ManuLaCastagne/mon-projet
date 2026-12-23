@@ -24,7 +24,6 @@ questions:
  - En 1888, quel compositeur et pianiste, né à Hambourg et auteur d'un "Requiem allemand"...
 nationalite:
   - "Allemagne"
-  - "Hambourg"
 metier:
   - "compositeur"
   - "pianiste"

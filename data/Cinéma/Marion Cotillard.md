@@ -19,11 +19,6 @@ indice_5:
   - Guillaume Canet
 indice_6:
   - Deux jours
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice française oscarisée et internationale, très rentable pour La Môme, Nolan, Hollywood et les récompenses."
 revue_claude: 2026-12-23

@@ -22,12 +22,6 @@ indice_6 :
   - acteur américain
 questions:
  - Qui joue un face à face avec Robert de Niro dans "Angel Heart" autour d'un oeuf dur ?
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "boxeur"
-identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Acteur américain identifiable par The Wrestler et 9 semaines 1/2, mais sa portée culturelle et sa fréquence généraliste restent limitées."
 revue_claude: 2026-11-24

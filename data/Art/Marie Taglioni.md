@@ -27,7 +27,6 @@ nationalite:
   - "Italie"
 metier:
   - "danseuse"
-  - "classique"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pionnière incontournable du ballet romantique et des pointes, utile pour La Sylphide et l’histoire de la danse, mais dans un domaine spécialisé."

@@ -22,8 +22,6 @@ questions:
  - Quel homme politique entre en fonction en 1954 et succède à Vincent Auriol…
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Président français de transition, surtout utile pour les questions sur la fin de la IVe République et le retour de De Gaulle."

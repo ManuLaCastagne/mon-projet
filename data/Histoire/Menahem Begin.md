@@ -23,9 +23,6 @@ questions:
 nationalite:
   - "Israël"
   - "Pologne"
-  - "Russie"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Dirigeant important du conflit israélo-arabe, particulièrement rentable pour les accords de Camp David et l’histoire d’Israël."

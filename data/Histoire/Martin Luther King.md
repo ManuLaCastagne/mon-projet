@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "pasteur"
-  - "paix"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle des droits civiques, immédiatement reliée à la ségrégation, au discours de 1963, au Nobel et à son assassinat."

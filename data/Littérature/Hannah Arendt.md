@@ -23,12 +23,11 @@ indice_6 :
 questions:
  - En 2013, quel philosophe juive allemande, auteure des "Origines du totalitarisme", est l'héroïne d'un film de Margarethe von Trotta ?
 nationalite:
-  - "Prusse"
-  - "apatride"
   - "États-Unis"
+  - "Prusse"
 metier:
   - "philosophe"
-  - "théoricien politique"
+  - "théoricienne politique"
 identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Penseuse majeure du XXe siècle, fréquemment mobilisée sur le totalitarisme, Eichmann, la banalité du mal, la politique et la philosophie."

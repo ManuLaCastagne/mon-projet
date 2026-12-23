@@ -25,7 +25,6 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "politique"
   - "architecte"
 identite: a_verifier
 culture_g_score: 92

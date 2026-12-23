@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quelle artiste, surnommée la Reine de la nuit...
 nationalite:
-  - "Belgique"
   - "France"
+  - "Belgique"
 metier:
   - "chanteuse"
 identite: a_verifier

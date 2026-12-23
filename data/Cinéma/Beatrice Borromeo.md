@@ -24,7 +24,7 @@ nationalite:
   - "Italie"
 metier:
   - "journaliste"
-  - "politique"
+  - "mannequin"
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Personnalité médiatique et documentariste surtout connue dans un cadre mondain ou spécialisé, rarement comme référence cinématographique."

@@ -22,8 +22,7 @@ indice_6:
   - engagé politiquement
 nationalite:
   - "Russie"
-  - "Russie soviétique"
-  - "République russe"
+  - "Union soviétique"
 metier:
   - "poète"
 identite: a_verifier

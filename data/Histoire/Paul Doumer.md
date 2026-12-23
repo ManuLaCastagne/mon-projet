@@ -22,8 +22,6 @@ questions:
  - En mai 1931, quel homme politique est élu président de la République française?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Président de la IIIe République associé à son assassinat et à l’Indochine, mais globalement moins prioritaire que les chefs d’État plus marquants."

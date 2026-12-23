@@ -25,7 +25,6 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "auteur"
   - "réalisateur"
 identite: a_verifier
 culture_g_score: 67

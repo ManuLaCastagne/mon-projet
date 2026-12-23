@@ -21,9 +21,8 @@ indice_5 :
 indice_6 : 
   - Emir Kusturica and The No Smoking Orchestra
 nationalite:
-  - "France"
   - "Serbie"
-  - "république fédérative socialiste de Yougoslavie"
+  - "France"
 metier:
   - "réalisateur"
   - "musicien"

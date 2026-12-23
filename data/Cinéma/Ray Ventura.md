@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "musicien"
-  - "chef"
+  - "compositeur"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Figure notable de la chanson et du cinéma français d’avant-guerre, mais désormais assez spécialisée et peu fréquente dans les quiz généralistes."

@@ -24,7 +24,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "actrice"
-  - "classique"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande actrice britannique associée à plusieurs classiques, notamment Le Roi et moi, Tant qu'il y aura des hommes et Les Innocents."

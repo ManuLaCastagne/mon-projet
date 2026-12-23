@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Compositeur de la bande originale du film "Harold et Maude", j'ai reçu un disque d'or aux Etats-Unis pour l'album "Tea for the Tillerman" dont est extrait le tube "Wild World". Interprète de la chanson "My Lady D'Arbanville", ayant adopté le nom de Yusuf Islam en 1978, je suis...
 nationalite:
-  - "Grèce"
   - "Royaume-Uni"
+  - "Grèce"
 metier:
   - "compositeur"
   - "chanteur"

@@ -21,7 +21,7 @@ indice_5:
 indice_6:
   - Michelangelo Merisi
 nationalite:
-  - "duché de Milan"
+  - "Italie"
 metier:
   - "peintre"
 identite: a_verifier

@@ -29,7 +29,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "acteur"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône absolue du cinéma américain, associée à de nombreux classiques, au film noir, à Hollywood et à l’histoire des Oscars."

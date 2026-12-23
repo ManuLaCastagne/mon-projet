@@ -17,12 +17,6 @@ indice_5 :
   - réalisateur Spielberg
 indice_6 : 
   - tournage 1993
-nationalite:
-  - "États-Unis"
-metier:
-  - "réalisateur"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice reconnaissable grâce à Jurassic Park, Lynch et Marriage Story, offrant de nombreux indices de filmographie et de récompenses."
 revue_claude: 2026-12-08

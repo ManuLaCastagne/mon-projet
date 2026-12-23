@@ -23,8 +23,6 @@ questions:
  - Le 21 septembre 1920, quel président de la République française, élu quelques mois plus tôt, doit démissionner pour raisons de santé?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Président français surtout retenu pour les épisodes insolites de son bref mandat, ce qui le rend quizable mais peu structurant."

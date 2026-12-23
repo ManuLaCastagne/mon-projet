@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "paix"
   - "humanitaire"
 identite: a_verifier
 culture_g_score: 80

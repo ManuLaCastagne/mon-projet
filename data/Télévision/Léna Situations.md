@@ -20,8 +20,8 @@ indice_5:
 indice_6:
   - créatrice de contenu
 nationalite:
-  - "Algérie"
   - "France"
+  - "Algérie"
 metier:
   - "blogueuse"
   - "influenceuse"

@@ -20,8 +20,6 @@ indice_5:
   - philosophe des Lumières
 indice_6:
   - rêveur solitaire
-nationalite:
-  - "République de Genève"
 metier:
   - "philosophe"
   - "écrivain"

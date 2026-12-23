@@ -20,8 +20,6 @@ indice_6 :
   - Pape
 nationalite:
   - "Italie"
-metier:
-  - "catholique"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Pape important pour les rapports entre pouvoir pontifical et monarchie française, mais surtout connu dans des questions médiévales spécialisées."

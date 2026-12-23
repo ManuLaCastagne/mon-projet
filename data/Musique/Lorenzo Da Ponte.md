@@ -22,7 +22,7 @@ indice_5:
 indice_6:
   - opéra
 nationalite:
-  - "république de Venise"
+  - "Italie"
 metier:
   - "librettiste"
   - "écrivain"

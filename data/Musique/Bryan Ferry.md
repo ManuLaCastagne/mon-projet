@@ -26,7 +26,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteur"
-  - "compositeur"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Chanteur de Roxy Music et artiste solo important, avec des liens vers le glam, l’art rock et la pop britannique."

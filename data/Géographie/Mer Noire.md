@@ -27,8 +27,9 @@ indice_6_archive_cm034:
 questions:
  - Communiquant avec la Méditerranée à travers la mer de Marmara par les détroits du Bosphore et des Dardanelles.
 pays:
-  - "Abkhazie"
-  - "Bulgarie"
+  - "Russie"
+  - "Ukraine"
+  - "Turquie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer stratégique fréquemment liée à la géographie européenne, à la Russie, à la Crimée et à plusieurs conflits."

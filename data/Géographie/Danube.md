@@ -25,8 +25,9 @@ indice_6 :
 questions:
  - Quel fleuve d'Europe centrale et orientale né dans la Forêt-Noire forme de vastes marécages dans la plaine de Hongrie ?
 pays:
+  - "Hongrie"
   - "Allemagne"
-  - "Autriche"
+  - "Roumanie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand fleuve européen fréquemment interrogé pour son parcours, ses pays traversés, son rôle historique et ses paysages."

@@ -6,7 +6,6 @@ date: 2019
 nationalite:
   - "France"
   - "Israël"
-  - "Pays-Bas"
 metier:
   - "chanteuse"
 identite: a_verifier

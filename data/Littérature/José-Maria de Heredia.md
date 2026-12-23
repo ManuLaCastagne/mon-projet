@@ -21,11 +21,10 @@ indice_5:
 indice_6:
   - né à Cuba
 nationalite:
-  - "Espagne"
   - "France"
+  - "Espagne"
 metier:
   - "poète"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Poète parnassien important et académicien, mais principalement utile pour quelques questions spécialisées sur Les Trophées."

@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
+  - "réalisatrice"
   - "scénariste"
-  - "réalisateur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisatrice et scénariste reconnue, interrogée à la fois pour ses films, son Oscar, Cannes et sa filiation avec Coppola."

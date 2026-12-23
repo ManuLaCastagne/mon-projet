@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Juliette Binoche relie cinéma français et international, avec des récompenses majeures et de nombreux films susceptibles d'être interrogés."

@@ -23,11 +23,9 @@ indice_6:
 questions:
   - Quel artiste tchèque, installé à Paris dès 1888, est connu pour ses affiche publicitaires ?
 nationalite:
+  - "Tchéquie"
   - "Allemagne"
-  - "Autriche"
-  - "Deuxième République tchécoslovaque"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 80

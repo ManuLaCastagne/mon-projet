@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - She, Elvis Costello. C'est une chanson qui figurait sur la bande originale du film "Coup de foudre à Notting Hill", qui a connu un succès international en 1999. Jean-François voulait me dire ça donc je l'ai interrompu car voici la question  En 74, quel grand nom de la chanson française a co-écrit et interprété ce titre pour la série britannique "Seven Faces of woman"?
 nationalite:
-  - "Arménie"
   - "France"
+  - "Arménie"
 metier:
   - "chanteur"
   - "acteur"

@@ -24,7 +24,7 @@ nationalite:
   - "Italie"
 metier:
   - "réalisateur"
-  - "auteur"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste italien important, relié à plusieurs œuvres célèbres, aux Oscars, au cinéma d'auteur et à la controverse."

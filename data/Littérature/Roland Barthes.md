@@ -21,7 +21,6 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "critique"
   - "sémiologue"
 identite: a_verifier
 culture_g_score: 75

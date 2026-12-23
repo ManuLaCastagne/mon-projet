@@ -25,8 +25,8 @@ indice_6 :
 questions:
  - J'abrite le cap Horn et la ville la plus australe du monde, Ushuaïa.
 pays:
-  - "Argentine"
   - "Chili"
+  - "Argentine"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Région australe emblématique, associée à Magellan, au cap Horn, à l'Argentine, au Chili et aux explorations."

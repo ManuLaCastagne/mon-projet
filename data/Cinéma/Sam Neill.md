@@ -18,9 +18,8 @@ indice_5:
 indice_6:
   - L'Homme qui murmurait à l'oreille des chevaux
 nationalite:
-  - "Irlande"
   - "Nouvelle-Zélande"
-  - "Royaume-Uni"
+  - "Irlande"
 metier:
   - "acteur"
 identite: a_verifier

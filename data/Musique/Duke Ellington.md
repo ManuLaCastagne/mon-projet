@@ -26,7 +26,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "pianiste"
-  - "jazz"
+  - "compositeur"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure fondamentale du jazz, particulièrement rentable grâce à ses compositions, son orchestre, ses festivals, ses distinctions et son influence."

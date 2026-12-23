@@ -22,7 +22,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "sculpteur"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Calder est une référence importante pour les mobiles, l’art cinétique et la sculpture moderne, avec plusieurs angles artistiques distincts."

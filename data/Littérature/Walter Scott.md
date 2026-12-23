@@ -26,7 +26,7 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "écrivain"
-  - "littéraire"
+  - "poète"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Pionnier du roman historique, associé à Waverley, Ivanhoé et à l’histoire littéraire européenne, malgré une présence modérée dans les quiz."

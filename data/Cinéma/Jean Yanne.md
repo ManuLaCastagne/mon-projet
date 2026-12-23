@@ -22,12 +22,6 @@ indice_6 :
   - Lauréat du Prix Jean Gabin en 1978
 questions:
  - Quel réalisateur chante dans son film en 1972 "Tout le monde il est beau, tout le monde il est gentil" ?
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Personnalité polyvalente du cinéma et de l’humour français, utile pour ses satires, ses films et ses collaborations."
 revue_claude: 2026-11-24

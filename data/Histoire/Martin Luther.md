@@ -19,11 +19,9 @@ indice_5 :
 indice_6 : 
   - excommunication par l'Église catholique
 nationalite:
-  - "Saint-Empire romain germanique"
-  - "électorat de Saxe"
+  - "Allemagne"
 metier:
-  - "catholique"
-  - "réformateur"
+  - "théologien"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Père de la Réforme protestante, il est incontournable pour l’histoire religieuse, politique, européenne, linguistique et intellectuelle."

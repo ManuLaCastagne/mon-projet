@@ -23,7 +23,7 @@ indice_6:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "ecrivain"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand écrivain victorien, régulièrement rencontré grâce à Tess, Jude l'Obscur, la poésie et les adaptations, avec des liens historiques et sociaux."

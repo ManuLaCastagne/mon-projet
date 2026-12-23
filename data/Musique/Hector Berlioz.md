@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "compositeur"
-  - "chef"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur du romantisme français, Berlioz est interrogé sur la Symphonie fantastique, l’orchestration, la littérature et la direction."

@@ -21,8 +21,8 @@ indice_5 :
 indice_6 : 
   - perfectionnisme légendaire
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "réalisateur"
   - "cinéaste"

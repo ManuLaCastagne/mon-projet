@@ -22,7 +22,6 @@ questions:
  - Quel mathématicien allemand, créateur avec Dedekind de la théorie des ensembles a dit  "l'essence des mathématiques, c'est la liberté!"?
 nationalite:
   - "Allemagne"
-  - "Reich allemand"
 metier:
   - "mathématicien"
 identite: a_verifier

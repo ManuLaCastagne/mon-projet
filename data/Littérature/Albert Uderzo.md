@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "créateur"
   - "dessinateur"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Co-créateur d'Astérix, Uderzo est incontournable pour la bande dessinée francophone, ses personnages, albums et collaborations."

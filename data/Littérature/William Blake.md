@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "artiste"
   - "poète"
+  - "graveur"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Artiste et poète singulier, connu par plusieurs poèmes et recueils, mais davantage mobilisé dans les quiz anglophones que généralistes francophones."

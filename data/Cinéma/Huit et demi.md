@@ -21,8 +21,8 @@ indice_6 :
 realisateur:
   - "[[Federico Fellini]]"
 pays:
-  - "France"
   - "Italie"
+  - "France"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Chef-d’œuvre de Fellini souvent cité en histoire du cinéma, avec des liens au cinéma italien, à la mise en scène et à Mastroianni."

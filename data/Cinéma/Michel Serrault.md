@@ -22,11 +22,6 @@ indice_6 :
   - acteur comique et dramatique
 questions:
  - Avec quel acteur Jean Poiret a-t-il longtemps formé un duo comique, notamment dans la pièce...
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Acteur très emblématique du cinéma français, fréquemment lié à La Cage aux folles, aux César et à des registres variés."
 revue_claude: 2026-11-24

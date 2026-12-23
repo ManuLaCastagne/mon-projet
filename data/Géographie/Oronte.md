@@ -25,8 +25,9 @@ indice_6 :
 questions:
  - Quel fleuve du Proche-Orient nait au Liban dans la Bekaa, au nord du seuil de Baalbek, et se jette dans la Méditerranée en arrosant Antakya ?
 pays:
-  - "Liban"
   - "Syrie"
+  - "Liban"
+  - "Turquie"
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Fleuve historique du Proche-Orient, utile pour quelques questions régionales mais rarement central dans les quiz généralistes."

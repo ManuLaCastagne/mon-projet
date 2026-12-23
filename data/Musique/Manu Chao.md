@@ -22,8 +22,8 @@ indice_6 :
   - Mano Negra
 questions:
 nationalite:
-  - "Espagne"
   - "France"
+  - "Espagne"
 metier:
   - "chanteur"
 identite: a_verifier

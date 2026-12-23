@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "scénariste"
   - "réalisateur"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur au style singulier, questionnable par ses films, ses clips, Björk et ses collaborations internationales."

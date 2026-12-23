@@ -24,7 +24,7 @@ nationalite:
   - "Canada"
 metier:
   - "ministre"
-  - "politique"
+  - "enseignant"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Premier ministre canadien contemporain très connu, mais ses occurrences restent surtout liées à quelques faits politiques récents."

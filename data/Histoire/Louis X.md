@@ -22,7 +22,7 @@ questions:
  - Quel roi, dit le Hutin, n'a régné que 2 courtes années sur la France...
 nationalite:
   - "France"
-  - "royaume de Navarre"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Roi capétien de courte durée, surtout retenu pour l’ordonnance de 1315 et sa succession problématique."

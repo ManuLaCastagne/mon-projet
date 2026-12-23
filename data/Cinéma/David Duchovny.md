@@ -25,7 +25,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "acteur"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur fortement identifiable par X-Files et Californication, mais avec une importance culturelle plus limitée hors télévision."

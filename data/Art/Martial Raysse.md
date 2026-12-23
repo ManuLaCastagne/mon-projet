@@ -3,8 +3,6 @@ tags:
   - France
 nationalite:
   - "France"
-metier:
-  - "artiste"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Artiste reconnu du Nouveau Réalisme, mais rarement demandé en dehors de questions spécialisées sur l’art contemporain français."

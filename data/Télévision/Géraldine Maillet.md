@@ -22,8 +22,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
+  - "réalisatrice"
   - "mannequin"
-  - "écrivaine"
 identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Chroniqueuse de TPMP également romancière et réalisatrice, mais encore peu présente dans les références classiques de culture générale."

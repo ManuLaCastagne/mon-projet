@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - Quel humaniste et homme politique anglais est auteur de "L'Utopie" en 1516 ?
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
-  - "politique"
   - "écrivain"
 identite: a_verifier
 culture_g_score: 84

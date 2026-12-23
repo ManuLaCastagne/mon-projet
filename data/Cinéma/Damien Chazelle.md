@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quel cinéaste américain, fils d'un mathématicien et informaticien français, a reçu en 2018 l'oscar du meilleur réalisateur pour "La La land"?
 nationalite:
-  - "France"
   - "États-Unis"
+  - "France"
 metier:
   - "réalisateur"
 identite: a_verifier

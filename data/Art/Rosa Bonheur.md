@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Rosa Bonheur est une artiste française importante, particulièrement rentable pour la peinture animalière, les femmes artistes et l’histoire sociale."

@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Quel feld-maréchal prussien intervint de façon décisive à Bataille de Waterloo ?
 nationalite:
-  - "Allemagne"
   - "Suède"
+  - "Allemagne"
 metier:
   - "commandant"
   - "militaire"

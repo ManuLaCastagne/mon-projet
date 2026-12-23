@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acrobatique"
+  - "skieuse"
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Championne olympique française connue, mais principalement exploitable dans des questions sur le ski de bosses."

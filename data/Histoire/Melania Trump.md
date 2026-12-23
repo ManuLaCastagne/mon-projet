@@ -22,7 +22,6 @@ questions:
  - Le 20 janvier 2017, quelle ancienne mannequin, née en Slovénie en 1970, devient la 47e Première Dame des Etats-Unis?
 nationalite:
   - "Slovénie"
-  - "république fédérative socialiste de Yougoslavie"
   - "États-Unis"
 metier:
   - "mannequin"

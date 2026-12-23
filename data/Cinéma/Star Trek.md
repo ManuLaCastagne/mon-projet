@@ -20,9 +20,6 @@ indice_5 :
   - voyages interstellaires
 indice_6 : 
   - Starfleet
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Franchise fondamentale de la science-fiction, exploitable par ses séries, films, personnages, technologies, acteurs et créateur."
 revue_claude: 2026-12-07

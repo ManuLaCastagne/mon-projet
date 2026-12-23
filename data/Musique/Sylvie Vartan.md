@@ -22,12 +22,6 @@ indice_6 :
   - Nicolas
 questions:
  - Dans le tube de 76, quelle chanteuse pose la question  "Qu'est-ce qui fait pleurer les blondes"?
-nationalite:
-  - "Bulgarie"
-  - "France"
-metier:
-  - "chanteuse"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du yé-yé et de la chanson française, reliée à de nombreux artistes, émissions et succès."
 revue_claude: 2026-11-25

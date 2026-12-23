@@ -26,7 +26,7 @@ nationalite:
   - "Pologne"
 metier:
   - "réalisateur"
-  - "politique"
+  - "metteur en scène"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand cinéaste polonais lié à l’histoire politique et artistique de son pays, mais relativement peu présent dans les quiz grand public."

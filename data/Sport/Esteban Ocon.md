@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "pilote de formule 1"
+  - "pilote de Formule 1"
 identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Pilote français ayant remporté un Grand Prix, il peut apparaître dans les quiz de Formule 1 mais reste une personnalité récente et spécialisée."

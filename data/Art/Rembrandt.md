@@ -22,10 +22,9 @@ indice_5:
 indice_6:
   - Leçons d'anatomie
 nationalite:
-  - "Provinces-Unies"
+  - "Pays-Bas"
 metier:
   - "peintre"
-  - "maître"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Rembrandt est un maître universel de la peinture, abondamment interrogé à travers ses portraits, gravures, œuvres bibliques et son époque."

@@ -20,9 +20,6 @@ indice_6 :
   - Mike Myers
 questions:
  - En 1997, quelle saga parodie les films d'espionnage avec Mike Myers qui s'oppose au Dr. d'Enfer ?
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnage cinématographique très populaire, régulièrement mobilisé pour la parodie de James Bond, ses personnages et ses répliques."
 revue_claude: 2026-12-10

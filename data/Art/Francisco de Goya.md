@@ -25,7 +25,7 @@ nationalite:
   - "Espagne"
 metier:
   - "peintre"
-  - "artiste"
+  - "graveur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Goya est une figure fondamentale de la peinture européenne, de la cour d'Espagne, des guerres, de la gravure et des Peintures noires."

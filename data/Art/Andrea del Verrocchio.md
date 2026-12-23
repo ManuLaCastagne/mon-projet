@@ -23,8 +23,6 @@ indice_6 :
   - Atelier florentin
 questions:
  - A partir de 1469, quel peintre italien, dont il a rejoint l'atelier, l'initie à la peinture et à la sculpture?
-nationalite:
-  - "République florentine"
 metier:
   - "sculpteur"
   - "peintre"

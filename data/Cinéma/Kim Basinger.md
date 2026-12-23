@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
+  - "actrice"
   - "mannequin"
-  - "acteur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice américaine très connue, associée à Batman, L.A. Confidential et à un Oscar, mais relativement peu transversale hors du cinéma."

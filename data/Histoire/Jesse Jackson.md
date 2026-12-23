@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "pasteur"
-  - "politique"
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Leader afro-américain des droits civiques et candidat démocrate, il permet des liens avec Martin Luther King, la politique américaine et la lutte contre le racisme."

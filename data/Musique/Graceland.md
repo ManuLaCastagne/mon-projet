@@ -23,9 +23,6 @@ indice_6 :
   - Graceland
 questions:
  - Dans quelle vaste propriété d'Elvis Presley, située...
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Résidence emblématique d’Elvis et titre d’un album célèbre de Paul Simon, Graceland permet des questions musicales, historiques et patrimoniales variées."
 revue_claude: 2026-12-19

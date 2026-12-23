@@ -22,8 +22,6 @@ questions:
  - En 1793, quelle femme politique aurait dit devant l'échafaud   "O liberté, que de crimes on commet en ton nom !"
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnalité notable des Girondins et de la Révolution, surtout interrogée à travers son salon et sa citation célèbre."

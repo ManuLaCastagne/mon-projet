@@ -21,9 +21,7 @@ indice_6 :
 questions:
  - Quel enfant, devenu empereur en 1908 à l'âge de 3 ans, a occupé le pouvoir en Chine jusqu'à la proclamation de la république, en 1912 ?
 nationalite:
-  - "Mandchoukouo"
-  - "République populaire de Chine"
-  - "dynastie Qing"
+  - "Chine"
 metier:
   - "jardinier"
 identite: a_verifier

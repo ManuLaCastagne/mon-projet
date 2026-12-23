@@ -20,8 +20,6 @@ indice_6 :
   - Saint Pie V
 nationalite:
   - "Italie"
-metier:
-  - "catholique"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Pape utile pour la Réforme catholique, Lépante et les relations avec l'Angleterre, mais peu connu hors des quiz historiques spécialisés."

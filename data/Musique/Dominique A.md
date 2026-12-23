@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "auteur-compositeur-interprète"
-  - "compositeur"
+  - "chanteur"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Artiste important de la nouvelle chanson française, mais principalement connu des amateurs du genre et peu fréquent dans les quiz généralistes."

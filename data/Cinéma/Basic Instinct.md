@@ -25,8 +25,8 @@ questions:
 realisateur:
   - "[[Paul Verhoeven]]"
 pays:
-  - "France"
   - "États-Unis"
+  - "France"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Thriller très connu et souvent questionné pour Verhoeven, Sharon Stone, sa scène célèbre et la controverse sexuelle."

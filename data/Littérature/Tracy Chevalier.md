@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1999, quelle écrivaine née à Culture_G/Washington rencontre le succès dès la parution de son 2e roman "La Jeune Fille à la perle"?
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "écrivaine"
   - "romancière"

@@ -24,8 +24,7 @@ indice_6 :
 questions:
  - Quel artiste utilisait ce Schiste argileux se divisant en feuillets fins pour ses oeuvres ?
 nationalite:
-  - "République florentine"
-  - "grand-duché de Toscane"
+  - "Italie"
 metier:
   - "peintre"
   - "architecte"

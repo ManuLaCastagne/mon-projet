@@ -26,7 +26,7 @@ nationalite:
   - "Allemagne"
   - "Suisse"
 metier:
-  - "nobel"
+  - "Nobel"
   - "écrivain"
 identite: a_verifier
 culture_g_score: 80

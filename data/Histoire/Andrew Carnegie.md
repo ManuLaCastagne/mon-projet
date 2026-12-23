@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Philanthropique. A l'origine de nombreuses fondations, j'ai créé aux Etats-Unis quelque 2500 bibliothèques ainsi que la salle de concert new-yorkaise dite hall, qui porte mon nom. Je suis...
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "philanthrope"
   - "magnat"

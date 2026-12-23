@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 2007, dans quelle comédie Simon Pegg incarne-t-il un excellent policier muté dans un village...
 pays:
-  - "France"
   - "Royaume-Uni"
+  - "France"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Comédie britannique culte chez les cinéphiles, avec plusieurs liens au cinéma de genre, mais une fréquence généraliste modérée."

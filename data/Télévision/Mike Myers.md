@@ -19,7 +19,6 @@ indice_5 :
 indice_6 : 
   - sketchs comiques
 nationalite:
-  - "Canada"
   - "Royaume-Uni"
   - "États-Unis"
 metier:

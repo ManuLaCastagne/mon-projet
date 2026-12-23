@@ -23,8 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "joueur de rugby à xv"
-  - "sportif"
+  - "joueur de rugby à XV"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Rugbyman français très médiatisé, identifiable par son surnom et la Coupe du monde 2007, mais d’importance surtout nationale."

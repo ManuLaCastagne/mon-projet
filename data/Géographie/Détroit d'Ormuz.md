@@ -43,6 +43,7 @@ indice_6_archive_cm034:
 pays:
   - "Iran"
   - "Oman"
+  - "Émirats arabes unis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Détroit stratégique majeur du commerce pétrolier et des tensions du Golfe, régulièrement mobilisé dans les questions de géopolitique."

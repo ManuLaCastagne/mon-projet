@@ -26,8 +26,9 @@ indice_6 :
 questions:
  - Fleuve d'Asie occidentale, sur les rives duquel s'élevaient, en Mésopotamie, les villes de Sumer, Our ou encore Babylone, je suis…
 pays:
-  - "Irak"
   - "Syrie"
+  - "Irak"
+  - "Turquie"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Fleuve fondateur de la Mésopotamie, l’Euphrate est très rentable pour les questions sur les civilisations antiques, la Bible et le Moyen-Orient."

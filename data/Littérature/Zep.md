@@ -24,8 +24,6 @@ questions:
  - En avril 2018, quel auteur de BD a publié l'album "The End", un thriller éloigné de Titeuf ?
 nationalite:
   - "Suisse"
-metier:
-  - "créateur"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Créateur de Titeuf, Zep est une référence très identifiable de la bande dessinée francophone et de son histoire récente."

@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "littéraire"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain français contemporain identifiable par ses romans intimes et leurs adaptations, mais de fréquence modérée dans les quiz."

@@ -22,11 +22,6 @@ indice_6 :
   - Fathom
 questions:
  - En 1954, quelle actrice, en maillot de bain noir, échange un baiser passionné avec Burt Lancaster dans le film "Tant qu'il y aura des hommes"?
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Icône populaire du cinéma des années 1960, surtout connue pour quelques rôles et son image, avec une fréquence de quiz intermédiaire."
 revue_claude: 2026-11-24

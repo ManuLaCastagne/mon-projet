@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "journaliste"
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Autrice et journaliste contemporaine relativement confidentielle, dont les œuvres offrent peu de prises aux quiz généralistes."

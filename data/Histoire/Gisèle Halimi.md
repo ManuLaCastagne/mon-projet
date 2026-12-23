@@ -21,9 +21,8 @@ indice_6 :
 questions:
  - En 1971, quelle avocate née en Tunisie, fonde avec notamment Simone de Beauvoir le mouvement Choisir la cause des femmes?
 nationalite:
-  - "France"
   - "Tunisie"
-  - "protectorat français de Tunisie"
+  - "France"
 metier:
   - "avocate"
   - "féministe"

@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "socialiste"
-  - "politique"
+  - "pacifiste"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grande figure du socialisme et du pacifisme français, associée à L’Humanité, à la SFIO et à son assassinat en 1914."

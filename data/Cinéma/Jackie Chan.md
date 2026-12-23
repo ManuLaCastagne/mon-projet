@@ -22,14 +22,6 @@ indice_6 :
   - Police Story
 questions:
  - Quel acteur hongkongais interprète le rôle de l'inspecteur Lee dans la série de films "Rush Hour" ?
-nationalite:
-  - "Hong Kong britannique"
-  - "République populaire de Chine"
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "cascadeur"
-identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Star mondiale du cinéma d’action, très rentable par ses cascades, ses arts martiaux, Hong Kong, Hollywood et sa longue carrière."
 revue_claude: 2026-12-14

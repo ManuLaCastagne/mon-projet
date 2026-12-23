@@ -23,7 +23,7 @@ questions:
  - En 1622, quel roi de France crée la 1re compagnie de mousquetaires, afin d'assurer sa protection?
 nationalite:
   - "France"
-  - "royaume de Navarre"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XIII est fréquemment associé à Richelieu, la monarchie absolue, les guerres de religion et la prise de La Rochelle."

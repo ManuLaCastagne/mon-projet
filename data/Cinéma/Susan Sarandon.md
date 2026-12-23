@@ -22,11 +22,6 @@ indice_6 :
   - Ennio Morricone
 questions:
  - Connue du grand public pour mes rôles dans "The Rocky Horror Picture Show", "Les Sorcières d'Eastwick" et "Thelma et Louise", road-movie, avec la belle scène à la fin.
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice américaine liée à Thelma et Louise, Dead Man Walking et Rocky Horror, offrant plusieurs références cinématographiques solides."
 revue_claude: 2026-11-23

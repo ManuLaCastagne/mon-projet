@@ -22,13 +22,6 @@ indice_6:
   - Voix sensuelle
 questions:
   - En 1978, quelle chanteuse évoque la disparition de Brian Jones, le guitariste des Rolling Stones, dans le titre "Ex-fan des sixties"?
-nationalite:
-  - "France"
-  - "Royaume-Uni"
-metier:
-  - "actrice"
-  - "chanteuse"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnalité franco-britannique très rentable grâce à Gainsbourg, au cinéma, à ses enfants et à plusieurs chansons célèbres."
 revue_claude: 2026-11-25

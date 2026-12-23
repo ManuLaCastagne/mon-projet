@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "compositeur"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Compositeur français important de l’opéra, régulièrement associé à Manon, Thaïs et à la tradition musicale française."

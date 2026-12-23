@@ -22,7 +22,6 @@ nationalite:
   - "France"
 metier:
   - "romancière"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière française populaire auprès du grand public, mais ses œuvres restent peu présentes dans les quiz de culture générale."

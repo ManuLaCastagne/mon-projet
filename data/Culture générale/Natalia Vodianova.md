@@ -6,8 +6,6 @@ tags:
 date: 2020
 nationalite:
   - "Russie"
-metier:
-  - "modèle"
 identite: a_verifier
 ---
 

@@ -24,7 +24,7 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "navigateur"
+  - "navigatrice"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigatrice connue pour son record du tour du monde et sa fondation, offrant des angles sportifs et environnementaux sans être incontournable."

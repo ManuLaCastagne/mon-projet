@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "compositeur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur français durablement connu pour plusieurs standards et son activité d’acteur, mais d’importance surtout nationale."

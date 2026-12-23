@@ -21,8 +21,7 @@ indice_6 :
 nationalite:
   - "Allemagne"
 metier:
-  - "chancelier d'allemagne"
-  - "politique"
+  - "chancelier d'Allemagne"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chancelier allemand associé à l’Agenda 2010, aux relations avec la Russie et à la transition vers Angela Merkel, mais assez spécialisé."

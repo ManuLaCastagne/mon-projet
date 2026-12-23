@@ -25,10 +25,9 @@ questions:
  - A quel peintre suisse, disparu en 1940, ayant enseigné au Bauhaus, doit-on la formule   "L'art ne reproduit pas le visible, il rend visible" ?
  - Quel peintre né près de Berne, auteur dès 1923 de la série des "carrés magiques" ?
 nationalite:
-  - "Allemagne"
   - "Suisse"
+  - "Allemagne"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 72

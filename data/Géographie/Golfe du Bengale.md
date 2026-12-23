@@ -16,6 +16,7 @@ indice_5:
 indice_6:
   - Bangladesh
 pays:
+  - "Inde"
   - "Bangladesh"
   - "Birmanie"
 identite: a_verifier

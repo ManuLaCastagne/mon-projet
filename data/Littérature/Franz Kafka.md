@@ -1,6 +1,5 @@
 ---
 nationalite:
-  - "Cisleithanie"
   - "Tchéquie"
 metier:
   - "écrivain"

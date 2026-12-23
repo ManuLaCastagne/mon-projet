@@ -22,13 +22,6 @@ indice_6 :
   - Crossroads
 questions:
  - Quel autre musicien, dont elle deviendra la femme après son divorce avec G.Harrison, a composé pour P.Boyd la chanson "Layla"?
-nationalite:
-  - "Royaume-Uni"
-  - "États-Unis"
-metier:
-  - "guitariste"
-  - "musicien"
-identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Guitariste majeur du rock et du blues, lié à plusieurs groupes, à une longue carrière solo et à des chansons emblématiques."
 revue_claude: 2026-11-25

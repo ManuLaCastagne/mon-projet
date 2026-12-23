@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "littéraire"
+  - "critique"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Représentant important du Nouveau Roman, principalement mobilisé autour de La Modification, de Mobile et de l’expérimentation narrative."

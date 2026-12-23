@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "acteur"
-  - "politique"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Président américain très fréquent, mobilisable sur la guerre froide, le cinéma, la politique intérieure, Berlin et les relations internationales."

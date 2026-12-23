@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "physicien"
   - "scientifique"
+  - "physicien"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Le compteur Geiger fournit une référence scientifique assez classique, mais principalement limitée à la radioactivité et à la physique nucléaire."

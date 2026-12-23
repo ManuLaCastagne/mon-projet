@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "auteur"
   - "écrivain"
+  - "romancier"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain britannique reconnu, il peut être interrogé par ses romans et le prix Booker, mais demeure une référence relativement spécialisée."

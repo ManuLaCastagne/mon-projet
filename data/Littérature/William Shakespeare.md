@@ -25,7 +25,7 @@ questions:
   - En avril 1616, quel poète dramatique s'éteint dans sa ville natale de Stratford-on-Avon, en Angleterre?
   - A la fin du XVIe siècle, quel poète dramatique anglais signe notamment les pièces "La Mégère apprivoisée" et "Beaucoup de bruit pour rien" ?
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "dramaturge"
   - "poète"

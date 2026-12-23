@@ -17,8 +17,9 @@ indice_5:
 indice_6:
   - delta intérieur
 pays:
-  - "Angola"
   - "Botswana"
+  - "Angola"
+  - "Namibie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cours d'eau et delta emblématiques, très rentables pour la géographie africaine, la biodiversité, le Botswana et les déserts."

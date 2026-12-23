@@ -20,9 +20,6 @@ indice_6 :
   - noir et blanc
 questions:
  - A partir de 1955, quelle émission télévisée humoristique est présentée notamment par Robert Rocca et Jacques Grello?
-pays:
-  - "France"
-identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Ancienne émission de télévision très peu connue, susceptible d'apparaître seulement dans des questions spécialisées sur les programmes historiques."
 ---

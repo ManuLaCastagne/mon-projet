@@ -25,8 +25,8 @@ questions:
 realisateur:
   - "[[Woody Allen]]"
 pays:
-  - "Espagne"
   - "États-Unis"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film connu de Woody Allen, rentable pour ses références littéraires et historiques parisiennes, mais généralement limité à quelques angles."

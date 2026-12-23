@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "politique"
   - "anti-communiste"
 identite: a_verifier
 culture_g_score: 80

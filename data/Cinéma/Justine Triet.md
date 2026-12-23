@@ -22,11 +22,6 @@ indice_6 :
   - Sibyl
 questions:
  - En 2009, après avoir dirigé Virginie Efira 3 ans plus tôt dans le film "Reine Victoria", quelle réalisatrice la met à nouveau en scène dans "Sibyl"?
-nationalite:
-  - "France"
-metier:
-  - "réalisatrice"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "La Palme d'or d'Anatomie d'une chute rend Justine Triet actuelle et quizable, mais sa carrière reste encore relativement courte."
 revue_claude: 2026-11-24

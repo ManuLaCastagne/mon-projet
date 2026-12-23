@@ -21,10 +21,8 @@ indice_6 :
 questions:
  - En 1965, quel pape a clos le 2e concile du Vatican ?
 nationalite:
-  - "Italie"
   - "Vatican"
-metier:
-  - "catholique"
+  - "Italie"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pape important de l'après-Concile Vatican II, surtout interrogé sur Humanae Vitae, les voyages pontificaux et les transformations de l'Église."

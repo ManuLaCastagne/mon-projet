@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "commentateur sportif"
-  - "sportif"
+  - "entraîneur"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Ancien capitaine des Verts et commentateur de Téléfoot, Larqué relie football historique, télévision et culture populaire française."

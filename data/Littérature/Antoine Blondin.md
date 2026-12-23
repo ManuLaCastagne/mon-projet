@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "littéraire"
+  - "romancier"
 identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Écrivain et chroniqueur sportif intéressant par ses liens avec les Hussards et le cyclisme, mais d’apparition limitée."

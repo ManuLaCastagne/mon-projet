@@ -17,8 +17,6 @@ indice_5:
   - Socrate
 indice_6:
   - République
-nationalite:
-  - "Athènes"
 metier:
   - "philosophe"
 identite: a_verifier

@@ -14,9 +14,6 @@ indice_5:
   - Sheepdogs
 indice_6:
   - Animal emblématique des îles
-pays:
-  - "Royaume-Uni"
-identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Archipel et race de poney associés à l’Écosse, avec quelques angles géographiques et animaliers mais une portée limitée."
 ---

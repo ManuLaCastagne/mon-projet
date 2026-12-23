@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quel chanteur déclare   "Avec le temps va, tout s'en va" ?
 nationalite:
-  - "France"
   - "Monaco"
+  - "France"
 metier:
   - "poète"
   - "chanteur"

@@ -26,7 +26,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "acteur"
-  - "réalisateur"
+  - "musicien"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur très identifiable par ses comédies, Kung Fu Panda, School of Rock et son activité musicale avec Tenacious D."

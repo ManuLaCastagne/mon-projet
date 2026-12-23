@@ -24,7 +24,7 @@ nationalite:
   - "Suisse"
 metier:
   - "youtubeuse"
-  - "numérique"
+  - "influenceuse"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Youtubeuse pionnière et candidate de téléréalité connue, mais sa notoriété reste liée à la culture numérique récente."

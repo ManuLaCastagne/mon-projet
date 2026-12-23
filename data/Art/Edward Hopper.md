@@ -27,7 +27,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "peintre"
-  - "artiste"
+  - "dessinateur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Hopper est une référence majeure de la peinture américaine, associée à Nighthawks, à la solitude urbaine et à l'imaginaire des États-Unis."

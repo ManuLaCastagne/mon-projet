@@ -20,12 +20,6 @@ indice_5 :
   - Grammy Awards
 indice_6 : 
   - When We All Fall Asleep
-nationalite:
-  - "États-Unis"
-metier:
-  - "chanteuse"
-  - "compositrice"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste contemporaine mondialement connue, rentable pour ses Grammy Awards, ses albums, James Bond et la pop actuelle."
 revue_claude: 2026-11-25

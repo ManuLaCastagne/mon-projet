@@ -24,7 +24,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "actrice"
-  - "scénariste"
+  - "réalisatrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisatrice et actrice contemporaine très connue, désormais exploitable à travers Lady Bird, Barbie, Frances Ha et les Oscars."

@@ -25,7 +25,6 @@ questions:
 realisateur:
   - "[[John Landis]]"
 pays:
-  - "Australie"
   - "Royaume-Uni"
   - "États-Unis"
 identite: a_verifier

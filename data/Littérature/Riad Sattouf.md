@@ -19,8 +19,8 @@ indice_5 :
 indice_6 : 
   - Le Petit Nicolas
 nationalite:
-  - "France"
   - "Syrie"
+  - "France"
 metier:
   - "dessinateur"
   - "scénariste"

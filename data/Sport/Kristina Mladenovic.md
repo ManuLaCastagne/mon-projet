@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "joueur"
+  - "joueuse de tennis"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Joueuse française performante en double et en Fed Cup, mais moins incontournable que les principales stars du tennis."

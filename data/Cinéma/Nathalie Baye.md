@@ -22,11 +22,6 @@ indice_6 :
   - François Truffaut
 questions:
  - Mère de l'actrice Laura Smet, à l'affiche de la série télé "Dix pour cent" et en 2020, du film "Garçon chiffon", je suis…
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande actrice française liée aux César, au cinéma de Truffaut et à Johnny Hallyday, mais moins universelle que les figures centrales du cinéma."
 revue_claude: 2026-11-24

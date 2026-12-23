@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "acteur"
 identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Chanteur français identifiable par «Suzette» et ses influences rétro, mais d’importance et de fréquence limitées dans la culture générale."

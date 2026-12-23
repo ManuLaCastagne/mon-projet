@@ -25,10 +25,8 @@ questions:
 nationalite:
   - "Inde"
   - "Royaume-Uni"
-  - "États-Unis"
 metier:
   - "écrivain"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain mondialement repéré par Les Versets sataniques, la fatwa et le Booker Prize, offrant plusieurs angles de quiz."

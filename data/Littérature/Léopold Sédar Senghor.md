@@ -23,11 +23,11 @@ indice_6 :
 questions:
  - Poète sénégalais...
 nationalite:
-  - "France"
   - "Sénégal"
+  - "France"
 metier:
   - "poète"
-  - "politique"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Négritude, de la poésie francophone et de la politique sénégalaise, avec de nombreux liens historiques et culturels."

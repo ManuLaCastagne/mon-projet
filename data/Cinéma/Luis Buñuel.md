@@ -20,8 +20,8 @@ indice_5:
 indice_6:
   - Maître du surréalisme au cinéma
 nationalite:
-  - "Espagne"
   - "Mexique"
+  - "Espagne"
 metier:
   - "réalisateur"
 identite: a_verifier

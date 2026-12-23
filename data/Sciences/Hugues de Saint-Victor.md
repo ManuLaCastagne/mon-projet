@@ -20,7 +20,6 @@ indice_6 :
   - École de Saint-Victor
 nationalite:
   - "France"
-  - "duché de Saxe"
 metier:
   - "théologien"
   - "philosophe"

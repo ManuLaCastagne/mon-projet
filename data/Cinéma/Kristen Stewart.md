@@ -21,7 +21,7 @@ indice_6 :
 nationalite:
   - "États-Unis"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Très connue pour Twilight, mais son intérêt quiz reste principalement centré sur sa carrière cinématographique."

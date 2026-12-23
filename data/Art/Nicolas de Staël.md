@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - Le Concert
 nationalite:
-  - "France"
   - "Russie"
+  - "France"
 metier:
   - "peintre"
 identite: a_verifier

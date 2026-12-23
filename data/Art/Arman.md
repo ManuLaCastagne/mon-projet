@@ -29,7 +29,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "sculpteur"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Artiste important des Nouveaux Réalistes, mais relativement spécialisé et moins fréquent que les grandes figures de l'art moderne."

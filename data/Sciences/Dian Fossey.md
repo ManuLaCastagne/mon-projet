@@ -25,7 +25,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "primatologue"
-  - "éthologue"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure de la primatologie et de la protection des gorilles, fréquemment associée à Gorilles dans la brume et au braconnage."

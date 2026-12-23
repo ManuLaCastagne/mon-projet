@@ -22,8 +22,6 @@ questions:
  - En 2011, lors du Mondial de rugby à XV, quel capitaine de la sélection néo-zélandaise devient le 1er All Black à atteindre les 100...
 nationalite:
   - "Nouvelle-Zélande"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende des All Blacks et double champion du monde, régulièrement interrogée sur le rugby international et ses records."

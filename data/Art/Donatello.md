@@ -23,11 +23,8 @@ indice_6 :
   - Saint Georges
 questions:
  - A quel sculpteur italien, protégé de Cosme de Médicis, doit-on cette statue équestre représentant le condottiere Gattamelata ?
-nationalite:
-  - "République florentine"
 metier:
   - "sculpteur"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Donatello est un grand sculpteur de la Renaissance, associé à David, au relief et aux débuts de la sculpture moderne."

@@ -19,7 +19,7 @@ indice_5:
 indice_6:
   - Conformité des angles
 nationalite:
-  - "Pays-Bas des Habsbourg"
+  - "Belgique"
 metier:
   - "cosmographe"
   - "mathématicien"

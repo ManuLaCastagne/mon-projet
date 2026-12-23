@@ -26,7 +26,7 @@ nationalite:
   - "Espagne"
 metier:
   - "compositeur"
-  - "chef"
+  - "gambiste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Musicien important de la musique ancienne et de la viole de gambe, mais relativement spécialisé dans les quiz généralistes."

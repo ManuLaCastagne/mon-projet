@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteuse"
-  - "compositrice"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Artiste contemporaine mondialement célèbre, fréquemment citée pour ses albums, records, récompenses et évolutions musicales."

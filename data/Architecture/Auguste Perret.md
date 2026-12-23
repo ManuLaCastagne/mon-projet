@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "architecte"
-  - "maître d'œuvre "
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Perret est un architecte français important pour le béton armé et la reconstruction, mais moins connu du grand public."

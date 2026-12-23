@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quel dramaturge irlandais...
 nationalite:
-  - "France"
   - "Irlande"
+  - "France"
 metier:
   - "dramaturge"
   - "écrivain"

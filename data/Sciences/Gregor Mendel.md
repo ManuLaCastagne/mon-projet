@@ -22,10 +22,9 @@ questions:
  - Quel religieux et botaniste autrichien…
 nationalite:
   - "Autriche"
-  - "Cisleithanie"
 metier:
   - "botaniste"
-  - "catholique"
+  - "prêtre"
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Père de la génétique, incontournable pour l’hérédité, les expériences sur les pois et l’histoire de la biologie."

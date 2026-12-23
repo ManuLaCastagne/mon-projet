@@ -24,8 +24,8 @@ nationalite:
   - "Tchéquie"
   - "États-Unis"
 metier:
-  - "entraîneur"
   - "joueur de tennis"
+  - "entraîneur"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Lendl est une figure majeure du tennis, exploitable par ses records, ses titres du Grand Chelem et son rôle d’entraîneur."

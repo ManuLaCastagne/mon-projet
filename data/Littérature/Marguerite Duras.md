@@ -23,8 +23,8 @@ indice_6:
 nationalite:
   - "France"
 metier:
+  - "écrivaine"
   - "romancière"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Écrivaine très rentable grâce à L’Amant, au prix Goncourt, à l’Indochine, au théâtre et au scénario d’Hiroshima mon amour."

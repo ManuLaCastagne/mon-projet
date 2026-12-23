@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "joueur de rugby à xv"
+  - "joueur de rugby à XV"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue du rugby français, exploitable pour le XV de France, le Tournoi, les clubs et son parcours international."

@@ -21,10 +21,9 @@ indice_6 :
 questions:
  - En 2019, quelle sportive américaine décroche son 5e titre mondial depuis 2013 au concours général individuel des Mondiaux de gymnastique?
 nationalite:
-  - "Belize"
   - "États-Unis"
+  - "Belize"
 metier:
-  - "sportive"
   - "gymnaste"
 identite: a_verifier
 culture_g_score: 97

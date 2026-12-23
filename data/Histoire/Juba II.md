@@ -1,6 +1,5 @@
 ---
 nationalite:
-  - "Numidie"
   - "Rome antique"
 identite: a_verifier
 culture_g_score: 47

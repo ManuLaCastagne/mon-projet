@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure de l’art abstrait français, Soulages est connu grâce à l’Outrenoir mais ses angles de quiz restent relativement concentrés."

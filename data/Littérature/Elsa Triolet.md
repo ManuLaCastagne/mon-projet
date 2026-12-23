@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Qui est cette femme de lettres, prix Goncourt en 1944 à propos de laquelle Louis Aragon écrivait que ses yeux rendaient "jaloux le ciel d'après la pluie" ?
 nationalite:
-  - "France"
   - "Russie"
+  - "France"
 metier:
   - "romancière"
   - "écrivaine"

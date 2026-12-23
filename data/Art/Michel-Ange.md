@@ -23,8 +23,6 @@ indice_6 :
   - fresque
 questions:
  - A quel grand artiste  de la Renaissance doit-on les marbres "L'Esclave rebelle" et "L'Esclave mourant" ?
-nationalite:
-  - "République florentine"
 metier:
   - "sculpteur"
 identite: a_verifier

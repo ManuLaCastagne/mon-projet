@@ -26,7 +26,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteuse"
-  - "compositrice"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Star mondiale de la pop et du chant, très rentable pour ses records, ses tubes, Noël, la soul-pop et l’industrie musicale américaine."

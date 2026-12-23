@@ -19,8 +19,8 @@ indice_5:
 indice_6:
   - voyage à travers le monde
 pays:
-  - "France"
   - "Pologne"
+  - "France"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnage enfantin ancien et identifiable, utile pour des questions sur l’animation, les marionnettes, Albert Barillé et la chanson."

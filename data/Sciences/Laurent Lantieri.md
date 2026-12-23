@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "chirurgien"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chirurgien associé à une première médicale remarquable, mais dont la notoriété reste limitée hors des quiz médicaux."

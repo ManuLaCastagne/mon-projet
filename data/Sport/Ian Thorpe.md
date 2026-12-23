@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Australie"
 metier:
-  - "sportif"
   - "nageur"
 identite: a_verifier
 culture_g_score: 60

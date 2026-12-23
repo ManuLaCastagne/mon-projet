@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Belgique"
 metier:
-  - "créateur"
   - "dessinateur"
+  - "chroniqueur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Créateur belge du Chat, régulièrement présent dans les questions de bande dessinée, d’humour et de culture francophone."

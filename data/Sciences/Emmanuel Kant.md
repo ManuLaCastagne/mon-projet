@@ -24,7 +24,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "philosophe"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Philosophe fondamental, interrogé à travers la connaissance, la morale, les Lumières, la métaphysique et l’histoire des idées."

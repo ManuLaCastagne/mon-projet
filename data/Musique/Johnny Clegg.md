@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Chanteur ayant lutté contre l'apartheid, disparu en 2019…
 nationalite:
-  - "Afrique du Sud"
   - "Royaume-Uni"
+  - "Afrique du Sud"
 metier:
   - "musicien"
   - "anthropologue"

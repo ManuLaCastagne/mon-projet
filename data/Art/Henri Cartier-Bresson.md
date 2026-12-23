@@ -28,7 +28,6 @@ nationalite:
   - "France"
 metier:
   - "photographe"
-  - "peintre"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Photographe incontournable du XXe siècle, Cartier-Bresson permet des questions sur Magnum, le photojournalisme, la photographie de rue et le « moment décisif »."

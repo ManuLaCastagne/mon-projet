@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Figure importante de la Nouvelle Vague et du cinéma français, avec des liens utiles vers Truffaut, Chabrol et le féminisme."

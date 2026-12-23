@@ -21,8 +21,8 @@ indice_5 :
 indice_6 : 
   - Léon
 nationalite:
-  - "Israël"
   - "États-Unis"
+  - "Israël"
 metier:
   - "actrice"
 identite: a_verifier

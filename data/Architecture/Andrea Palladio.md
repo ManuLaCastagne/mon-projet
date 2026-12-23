@@ -1,6 +1,6 @@
 ---
 nationalite:
-  - "république de Venise"
+  - "Italie"
 metier:
   - "architecte"
 identite: a_verifier

@@ -22,7 +22,6 @@ nationalite:
   - "Rome antique"
 metier:
   - "militaire"
-  - "politique"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Général romain important, principalement connu par la deuxième guerre punique, Hannibal et la bataille de Zama.

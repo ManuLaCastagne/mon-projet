@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "résistant"
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Maire emblématique de Marseille et figure socialiste, surtout mobilisé par des anecdotes politiques et l’histoire municipale."

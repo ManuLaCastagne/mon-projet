@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "compositeur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteur populaire des années 1980-1990, principalement retenu pour quelques tubes et collaborations."

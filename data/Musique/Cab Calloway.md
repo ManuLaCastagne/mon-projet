@@ -25,7 +25,6 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "chef"
   - "chanteur"
 identite: a_verifier
 culture_g_score: 60

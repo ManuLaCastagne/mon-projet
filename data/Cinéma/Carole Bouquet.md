@@ -22,11 +22,6 @@ indice_6:
   - collaboration avec Luis Buñuel
 questions:
   - Actrice ayant été la James Bond girl de "Rien que pour vos yeux". Elle a joué pour Bunuel, B.Blier.
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française connue pour Buñuel, James Bond et Trop belle pour toi, avec une présence régulière mais pas centrale dans les quiz."
 revue_claude: 2026-11-24

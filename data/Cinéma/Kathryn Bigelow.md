@@ -23,7 +23,7 @@ indice_6:
 nationalite:
   - "États-Unis"
 metier:
-  - "réalisateur"
+  - "réalisatrice"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Réalisatrice historiquement importante comme première femme oscarisée dans cette catégorie, avec plusieurs films connus.

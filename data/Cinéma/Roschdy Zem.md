@@ -22,13 +22,6 @@ indice_6 :
   - acteur et réalisateur français
 questions:
  - En 2006, quel acteur réalise son 1er film intitulé "Mauvaise Foi", dans lequel il incarne le compagnon de Cécile de France?
-nationalite:
-  - "France"
-  - "Maroc"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur et réalisateur français récompensé, mais dont les repères restent surtout utiles dans le cadre du cinéma français contemporain."
 revue_claude: 2026-11-24

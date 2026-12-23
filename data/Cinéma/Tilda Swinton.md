@@ -26,7 +26,6 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "actrice"
-  - "réalisateur"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Actrice reconnue aux choix éclectiques, exploitable via Orlando, l'Oscar, Wes Anderson et les grandes franchises contemporaines."

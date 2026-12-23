@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "France"
   - "Suède"
-  - "États-Unis"
 metier:
   - "joueur de basket-ball"
 identite: a_verifier

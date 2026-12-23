@@ -24,8 +24,6 @@ questions:
  - 1880. Quel écrivain et journaliste a mis en scène le menuisier Geppetto dans "Les Aventures de Pinocchio" ?
 nationalite:
   - "Italie"
-  - "Provinces-Unies d'Italie centrale"
-  - "grand-duché de Toscane"
 metier:
   - "écrivain"
   - "journaliste"

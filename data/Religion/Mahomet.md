@@ -20,9 +20,6 @@ indice_6 :
   - Sunna
 questions:
  - Quel prophète, désigné par un nom signifiant le Louangé en arabe, a reçu aux alentours de 610 la 1re révélation du Coran?
-metier:
-  - "prophète"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Fondateur de l'islam et figure historique mondiale, Mahomet est incontournable pour les questions religieuses, historiques, géographiques et civilisationnelles."
 revue_claude: 2026-12-03

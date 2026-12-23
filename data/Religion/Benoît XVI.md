@@ -22,10 +22,7 @@ questions:
  - En 2005, sous quel nom le cardinal Joseph Ratzinger devient-il pape?
 nationalite:
   - "Allemagne"
-  - "Italie"
   - "Vatican"
-metier:
-  - "catholique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pape contemporain très connu, associé à sa démission exceptionnelle, à Jean-Paul II et à plusieurs enjeux de l’Église moderne."

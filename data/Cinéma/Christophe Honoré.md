@@ -22,12 +22,6 @@ indice_6 :
   - Cinéma français contemporain
 questions:
  - A quel réalisateur français né en 1970 doit-on les films "Les Chansons d'amour", "La Belle Personne" et "Les Bien-aimés" ?
-nationalite:
-  - "France"
-metier:
-  - "réalisateur"
-  - "scénariste"
-identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Réalisateur important du cinéma français contemporain, mais encore relativement spécialisé dans les quiz généralistes."
 revue_claude: 2026-11-24

@@ -27,7 +27,7 @@ nationalite:
   - "Pays-Bas"
 metier:
   - "danseuse"
-  - "exotique"
+  - "espionne"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Figure très reconnaissable mêlant danse, espionnage et Première Guerre mondiale, Mata Hari fournit de nombreux angles classiques de quiz."

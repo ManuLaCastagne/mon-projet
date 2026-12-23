@@ -24,7 +24,7 @@ indice_6 :
 questions:
  - J'ai peint de nombreuses oeuvres religieuses dont "Le Martyre de sainte Catherine" et "Le Paradis", réalisées pour le Palais des Doges. Peintre vénitien devant mon surnom à la profession de teinturier...
 nationalite:
-  - "république de Venise"
+  - "Italie"
 metier:
   - "peintre"
 identite: a_verifier

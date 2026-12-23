@@ -19,9 +19,6 @@ indice_5:
   - Louis de Pointe du Lac et Lestat de Lioncourt
 indice_6:
   - Tom Cruise, Brad Pitt et Kirsten Dunst
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Adaptation très connue d’Anne Rice, reliant le fantastique, Tom Cruise, Brad Pitt, les vampires et la littérature américaine."
 creation: cm033

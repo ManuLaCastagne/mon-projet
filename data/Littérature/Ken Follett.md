@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1990, quel écrivain né à Cardiff acquiert une renommée internationale grâce à la fresque historique intitulée "Les Piliers de la terre"?
 nationalite:
-  - "France"
   - "Royaume-Uni"
+  - "France"
 metier:
   - "écrivain"
   - "journaliste"

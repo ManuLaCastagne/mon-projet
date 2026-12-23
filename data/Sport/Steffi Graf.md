@@ -23,8 +23,7 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "sportif"
-  - "joueur"
+  - "joueuse de tennis"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Légende du tennis mondial associée au Golden Slam, aux records du Grand Chelem et à l’histoire du sport féminin."

@@ -24,9 +24,6 @@ indice_6 :
   - vestiges celtiques
 questions:
  - Quel archipel d'Irlande est formé des îles d'Inis Mor, Inis Meain et Inis Oirr ?
-pays:
-  - "Irlande"
-identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Archipel irlandais intéressant pour la culture gaélique, les forts préhistoriques et l’artisanat, mais peu incontournable."
 revue_claude: 2026-12-19

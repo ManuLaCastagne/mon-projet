@@ -23,7 +23,6 @@ indice_6 :
 questions:
  - Quel écrivaine américaine née en France raconte sa relation avec Henry Miller ?
 nationalite:
-  - "Cuba"
   - "France"
   - "États-Unis"
 metier:

@@ -23,10 +23,8 @@ indice_6 :
 questions:
  - A sa mort, en 1658, quel homme d'Etat anglais...
 nationalite:
-  - "Commonwealth d'Angleterre"
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
-  - "politique"
   - "chef militaire"
 identite: a_verifier
 culture_g_score: 84

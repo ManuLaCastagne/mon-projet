@@ -22,7 +22,7 @@ indice_5:
 indice_6:
   - Couleurs vives
 nationalite:
-  - "Pays-Bas espagnols"
+  - "Belgique"
 metier:
   - "peintre"
   - "graveur"

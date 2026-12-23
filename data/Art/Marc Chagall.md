@@ -24,9 +24,8 @@ indice_6:
 questions:
   - Peintre français d'origine  russe, inspiré par le folklore juif dans les toiles "Moi et le village" ou "Le Violoniste".
 nationalite:
-  - "France"
   - "Russie"
-  - "Russie soviétique"
+  - "France"
 metier:
   - "peintre"
 identite: a_verifier

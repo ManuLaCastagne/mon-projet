@@ -20,12 +20,6 @@ indice_6 :
   - Invité de MasterChef
 questions:
  - Quel cuisinier poitevin, disparu en 2018, a sublimé la purée de pommes de terre avec une recette onctueuse et beurrée, créée en 1981 ?
-nationalite:
-  - "France"
-metier:
-  - "chef"
-  - "cuisinier"
-identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Chef français mondialement reconnu, mobilisable en gastronomie, dans les distinctions culinaires et à la télévision."
 ---

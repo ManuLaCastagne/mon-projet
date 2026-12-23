@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "parolier"
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chanteur à textes reconnu dans un cercle spécialisé, mais très peu présent dans les quiz généralistes."

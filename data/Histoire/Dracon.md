@@ -20,8 +20,6 @@ indice_6 :
   - code de lois
 questions:
  - Quel législateur athénien rédigea vers 621 avant notre ère un code des lois resté célèbre pour la rigueur des pénalités?
-nationalite:
-  - "Athènes"
 metier:
   - "législateur"
 identite: a_verifier

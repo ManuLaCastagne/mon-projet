@@ -26,7 +26,7 @@ nationalite:
   - "Canada"
 metier:
   - "chanteuse"
-  - "interprété"
+  - "interprète"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste francophone reconnue au Québec et en France, mais dont les références restent relativement limitées hors de la chanson."

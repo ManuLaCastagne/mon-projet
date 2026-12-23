@@ -20,11 +20,6 @@ indice_5 :
   - Interstellar
 indice_6 : 
   - Batman  The Dark Knight Rises
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Actrice américaine très connue grâce à des films populaires, à un Oscar et à des rôles variés facilement réutilisables en quiz."
 revue_claude: 2026-11-24

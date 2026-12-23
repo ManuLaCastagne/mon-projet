@@ -27,10 +27,9 @@ questions:
 nationalite:
   - "Allemagne"
   - "Cuba"
-  - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "sculpteur"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Figure notable du dadaïsme et du surréalisme, offrant plusieurs liens artistiques mais restant moins incontournable que Dalí ou Picasso."

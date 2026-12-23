@@ -19,9 +19,6 @@ indice_5:
   - 18 îles
 indice_6:
   - Moutons
-pays:
-  - "royaume de Danemark"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Archipel autonome original, utile pour des questions sur le Danemark, l’Atlantique Nord, la monnaie et la géographie insulaire."
 revue_claude: 2026-12-18

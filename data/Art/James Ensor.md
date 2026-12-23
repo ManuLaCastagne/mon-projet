@@ -27,7 +27,7 @@ nationalite:
   - "Belgique"
 metier:
   - "peintre"
-  - "artiste"
+  - "graveur"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Ensor est un artiste belge important du symbolisme et de l’expressionnisme, reconnaissable par les masques, les squelettes et la satire."

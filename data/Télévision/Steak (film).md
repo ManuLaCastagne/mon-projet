@@ -24,8 +24,8 @@ questions:
 realisateur:
   - "[[Quentin Dupieux]]"
 pays:
-  - "Canada"
   - "France"
+  - "Canada"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie absurde de Quentin Dupieux appréciée des cinéphiles, mais trop spécialisée pour offrir un rendement généraliste élevé."

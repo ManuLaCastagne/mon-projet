@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "compositeur"
   - "claveciniste"
+  - "compositeur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur et théoricien majeur du baroque français, exploitable par ses opéras, ses écrits et la querelle des Bouffons."

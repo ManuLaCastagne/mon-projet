@@ -26,8 +26,8 @@ questions:
 nationalite:
   - "Japon"
 metier:
-  - "artiste"
   - "peintre"
+  - "graveur"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Hokusai est universellement associé à La Grande Vague, aux estampes japonaises, au mont Fuji et à l’influence du japonisme."

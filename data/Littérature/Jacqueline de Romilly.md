@@ -27,7 +27,6 @@ nationalite:
   - "Grèce"
 metier:
   - "helléniste"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Jacqueline de Romilly est une grande helléniste et académicienne, mais son profil demeure surtout pertinent pour des questions spécialisées."

@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "vététiste"
-  - "coureur"
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion olympique et mondial dominant du VTT, mais sujet relativement circonscrit à une discipline sportive spécialisée."

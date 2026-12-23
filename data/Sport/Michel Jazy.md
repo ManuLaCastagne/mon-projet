@@ -23,8 +23,6 @@ questions:
 nationalite:
   - "France"
   - "Pologne"
-metier:
-  - "coureur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante de l’athlétisme français, utile pour les records, le 1500 mètres et les championnats européens, sans être universelle."

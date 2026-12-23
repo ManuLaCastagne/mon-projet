@@ -24,11 +24,10 @@ questions:
  - En 1931, cinéma, quelle actrice allemande joue une passagère d'un train attaquée par des rebelles chinois dans le film "Shanghai Express" ?
 nationalite:
   - "Allemagne"
-  - "Reich allemand"
   - "États-Unis"
 metier:
+  - "actrice"
   - "chanteuse"
-  - "acteur"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Icône internationale du cinéma, exploitable via Hollywood, l’Allemagne, la musique et l’histoire du XXe siècle."

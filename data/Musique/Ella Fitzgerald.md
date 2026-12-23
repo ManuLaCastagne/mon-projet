@@ -26,7 +26,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteuse"
-  - "compositeur"
 identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "L’une des plus grandes voix du jazz, très rentable grâce à ses standards, ses collaborations, ses Grammy Awards et son histoire musicale."

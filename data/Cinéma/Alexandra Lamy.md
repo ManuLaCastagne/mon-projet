@@ -22,11 +22,6 @@ indice_6 :
   - Jeux d’enfants
 questions:
  - A l'affiche de comédies comme "Retour chez ma mère" et "Chamboultout" d'Eric Lavaine en 2019...
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française populaire, surtout identifiable par Un gars, une fille et quelques comédies, avec une portée culturelle modérée."
 revue_claude: 2026-11-24

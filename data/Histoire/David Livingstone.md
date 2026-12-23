@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Quel missionnaire britannique découvrit les chutes Victoria sur le Zambèze en 1855 ?
 nationalite:
-  - "Royaume-Uni"
   - "Écosse"
+  - "Royaume-Uni"
 metier:
   - "explorateur"
   - "missionnaire"

@@ -25,8 +25,8 @@ questions:
 realisateur:
   - "[[Alan Parker]]"
 pays:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Classique très identifiable du cinéma des années 1970, mobilisable sur Alan Parker, Oliver Stone, les Oscars, la Turquie et sa musique."

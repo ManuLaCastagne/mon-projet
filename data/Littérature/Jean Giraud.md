@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "scénariste"
-  - "western"
+  - "dessinateur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Jean Giraud, alias Mœbius, est une figure majeure de la bande dessinée grâce à Blueberry, à son univers graphique et à ses liens avec la science-fiction."

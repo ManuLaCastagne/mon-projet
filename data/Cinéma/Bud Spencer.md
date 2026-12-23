@@ -22,12 +22,6 @@ indice_6 :
   - duo d'acteurs
 questions:
  - Sous quel nom le champion de natation italien des années 50 Carlo Pedersoli a formé plus tard un célèbre duo de cinéma avec Terence Hill ?
-nationalite:
-  - "Italie"
-metier:
-  - "acteur"
-  - "nageur"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Vedette populaire du cinéma italien et du duo avec Terence Hill, avec des passerelles vers la natation, le western comique et sa biographie atypique."
 revue_claude: 2026-11-24

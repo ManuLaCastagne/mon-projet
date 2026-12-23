@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
+  - "illustratrice"
   - "autrice de bande dessinée"
-  - "illustrateur"
 identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Autrice de bande dessinée reconnue dans son milieu, mais encore trop spécialisée pour être prioritaire en culture générale."

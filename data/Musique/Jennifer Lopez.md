@@ -22,12 +22,6 @@ indice_6 :
   - Latine pop music icon
 questions:
  - Nous sommes en 2001, c'est de la musique, quelle chanteuse d'origine portoricaine...
-nationalite:
-  - "États-Unis"
-metier:
-  - "chanteuse"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star internationale à la fois chanteuse, actrice et personnalité médiatique, offrant de nombreux angles malgré une importance artistique inégale."
 revue_claude: 2026-11-25

@@ -22,11 +22,6 @@ indice_6 :
   - À l'origine
 questions:
  - A l'affiche des "Parfums" en 2020, j'ai incarné Simone Veil pour la télévision, je suis…
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice importante du cinéma français, notamment grâce à Sur mes lèvres et aux César, mais moins connue du grand public que les grandes vedettes."
 revue_claude: 2026-11-24

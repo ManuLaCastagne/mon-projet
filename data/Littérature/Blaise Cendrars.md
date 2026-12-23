@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - auteur de L'Or
 nationalite:
-  - "France"
   - "Suisse"
+  - "France"
 metier:
   - "poète"
   - "écrivain"

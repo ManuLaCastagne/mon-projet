@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "humoriste"
   - "journaliste"
+  - "humoriste"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure importante de la presse satirique française, liée à Hara-Kiri, Charlie Hebdo, Téléchat et l’humour provocateur."

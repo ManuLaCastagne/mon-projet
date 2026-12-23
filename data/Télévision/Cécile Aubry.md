@@ -22,7 +22,7 @@ nationalite:
   - "France"
 metier:
   - "scénariste"
-  - "actrice"
+  - "réalisatrice"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Créatrice de Belle et Sébastien et de Poly, importante pour la télévision jeunesse française, mais moins connue que ses œuvres."

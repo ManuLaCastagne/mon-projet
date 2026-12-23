@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - En inscrivant son 16ème but en finale de Coupe du Monde 2014, quel attaquant allemand devient le recordman de l'épreuve ?
 nationalite:
-  - "Allemagne"
   - "Pologne"
+  - "Allemagne"
 metier:
   - "footballeur"
   - "charpentier"

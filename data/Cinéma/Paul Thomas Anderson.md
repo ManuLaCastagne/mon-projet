@@ -23,7 +23,7 @@ indice_6 :
 nationalite:
   - "États-Unis"
 metier:
-  - "scénariste"
+  - "cinéaste"
   - "réalisateur"
 identite: a_verifier
 culture_g_score: 60

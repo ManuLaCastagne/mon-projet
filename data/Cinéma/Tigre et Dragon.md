@@ -25,9 +25,8 @@ questions:
 realisateur:
   - "[[Ang Lee]]"
 pays:
-  - "Hong Kong"
-  - "République populaire de Chine"
   - "Taïwan"
+  - "États-Unis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand succès international du cinéma asiatique, utile pour Ang Lee, le wuxia, les Oscars et ses acteurs."

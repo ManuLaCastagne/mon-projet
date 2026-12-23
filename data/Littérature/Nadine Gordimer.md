@@ -26,7 +26,7 @@ nationalite:
   - "Afrique du Sud"
 metier:
   - "romancière"
-  - "écrivain"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel sud-africain associé à l’apartheid et à une œuvre engagée, régulièrement mobilisé mais moins central que les Nobel les plus célèbres."

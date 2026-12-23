@@ -22,9 +22,6 @@ questions:
   - Quel basketteur, champion olympique avec la Dream Team en 1992 et comptant parmi les meilleurs passeurs de la NBA était surnommé "Magic" ?
 nationalite:
   - "États-Unis"
-metier:
-  - "joueur"
-  - "sida"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du basket, de la NBA et de la Dream Team, également liée à l’histoire médiatique du VIH."

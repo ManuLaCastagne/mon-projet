@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Entre 2013 et 2017, quel cycliste britannique né au Kenya remporte quatre fois le Tour de France ?
 nationalite:
-  - "Kenya"
   - "Royaume-Uni"
+  - "Kenya"
 metier:
   - "coureur cycliste"
 identite: a_verifier

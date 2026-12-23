@@ -23,7 +23,6 @@ indice_6:
   - exilé au Brésil
 nationalite:
   - "Autriche"
-  - "Cisleithanie"
 metier:
   - "écrivain"
   - "biographe"

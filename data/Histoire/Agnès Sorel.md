@@ -25,7 +25,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "dame"
   - "maîtresse royale"
 identite: a_verifier
 culture_g_score: 48

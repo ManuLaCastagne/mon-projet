@@ -21,7 +21,6 @@ indice_6:
 nationalite:
   - "États-Unis"
 metier:
-  - "joueur"
   - "entraîneur"
 identite: a_verifier
 culture_g_score: 85

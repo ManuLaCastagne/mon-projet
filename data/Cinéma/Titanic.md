@@ -20,9 +20,6 @@ indice_5 :
   - 1997
 indice_6 : 
   - naufrage
-pays:
-  - "Royaume-Uni"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Phénomène cinématographique mondial et marronnier majeur, relié au naufrage, à Cameron, aux Oscars, au box-office et à ses acteurs."
 revue_claude: 2026-12-14

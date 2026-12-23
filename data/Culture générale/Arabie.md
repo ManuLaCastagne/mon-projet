@@ -27,7 +27,8 @@ questions:
 revue_claude: 2026-12-02
 pays:
   - "Arabie saoudite"
-  - "Bahreïn"
+  - "Émirats arabes unis"
+  - "Yémen"
 identite: a_verifier
 ---
 

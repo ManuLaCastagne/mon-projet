@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Afrique du Sud"
   - "Canada"
-  - "États-Unis"
 metier:
   - "ingénieur"
   - "entrepreneur"

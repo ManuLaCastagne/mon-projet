@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - Maléfique
 nationalite:
-  - "Cambodge"
   - "États-Unis"
+  - "Cambodge"
 metier:
   - "actrice"
 identite: a_verifier

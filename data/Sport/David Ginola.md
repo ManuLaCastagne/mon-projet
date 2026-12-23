@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "footballeur"
-  - "animateur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Footballeur français très médiatique, identifiable par le PSG, la Premier League, l'équipe de France et son incident de 1993."

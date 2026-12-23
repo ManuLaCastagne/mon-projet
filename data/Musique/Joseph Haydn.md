@@ -22,11 +22,6 @@ indice_6:
   - service des Esterházy
 questions:
   - Quel compositeur autrichien réalisa la symphonie "Les Adieux" à la fin de laquelle les instrumentistes cessent de jouer les uns après les autres ?
-nationalite:
-  - "Saint-Empire romain germanique"
-metier:
-  - "compositeur"
-identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Compositeur classique fondamental, associé à la symphonie, au quatuor, à Mozart, à Beethoven et à plusieurs œuvres célèbres."
 revue_claude: 2026-12-06

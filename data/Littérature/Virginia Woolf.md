@@ -24,7 +24,7 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "romancière"
-  - "auteur"
+  - "écrivaine"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du modernisme anglophone, reliée à plusieurs romans, au groupe de Bloomsbury et à la réflexion féministe."

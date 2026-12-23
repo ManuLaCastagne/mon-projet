@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Auteur classique associé au naturalisme, à la décadence et à À rebours, assez rentable pour les questions de littérature française."

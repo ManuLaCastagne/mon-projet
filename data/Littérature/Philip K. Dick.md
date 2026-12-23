@@ -29,7 +29,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "écrivain"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."

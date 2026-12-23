@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "animateur"
+  - "animatrice de radio"
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Animatrice connue de C à vous et de plusieurs programmes, avec une notoriété correcte mais une importance culturelle limitée."

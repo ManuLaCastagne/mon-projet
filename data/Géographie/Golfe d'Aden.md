@@ -25,8 +25,9 @@ indice_6 :
 questions:
  - Quel golfe de l'océan Indien se trouve entre la côte méridionale de l'Arabie et la péninsule africaine des Somalis?
 pays:
-  - "Djibouti"
+  - "Yémen"
   - "Somalie"
+  - "Djibouti"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Zone maritime stratégique fréquemment liée au commerce mondial, à la piraterie, au Yémen, à la Somalie et aux tensions internationales."

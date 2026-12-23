@@ -24,7 +24,6 @@ questions:
  - Sous quel nom connaît-on mieux le chanteur Charles Gardés, né à Toulouse en 1890 et qui a popularisé le tango dans le monde entier?
 nationalite:
   - "Argentine"
-  - "France"
   - "Uruguay"
 metier:
   - "chanteur"

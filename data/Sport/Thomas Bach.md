@@ -20,8 +20,6 @@ indice_6 :
   - International Olympic Committee
 nationalite:
   - "Allemagne"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Président du CIO et ancien champion olympique, offrant des entrées institutionnelles et sportives, malgré une notoriété personnelle modérée."

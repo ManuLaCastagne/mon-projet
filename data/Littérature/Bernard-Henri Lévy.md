@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "ecrivain"
   - "philosophe"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Intellectuel médiatique très connu en France, mais ses nombreuses activités produisent surtout des questions biographiques ou politiques ciblées."

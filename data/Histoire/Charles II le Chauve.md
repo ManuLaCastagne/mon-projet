@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Par le France signé en 840 avec ses frères, quel fils de Louis Ier le Pieux et de Judith de Bavière devient roi de la Francia Occidentalis ?
 nationalite:
-  - "Francie occidentale"
+  - "France"
 metier:
   - "monarque"
 identite: a_verifier

@@ -25,7 +25,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de l’impressionnisme, associée à de nombreuses œuvres, artistes, courants, techniques et repères historiques."

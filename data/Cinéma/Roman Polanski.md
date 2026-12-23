@@ -1,7 +1,7 @@
 ---
 nationalite:
-  - "France"
   - "Pologne"
+  - "France"
 metier:
   - "cinéaste"
 identite: a_verifier

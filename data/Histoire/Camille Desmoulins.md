@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "journaliste"
-  - "politique"
+  - "révolutionnaire"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Acteur de la Révolution française relié à la prise de la Bastille, au journalisme, à Danton et à la Terreur."

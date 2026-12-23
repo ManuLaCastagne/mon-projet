@@ -22,7 +22,7 @@ indice_5:
 indice_6:
   - Opéra de Vienne
 nationalite:
-  - "principauté archiépiscopale de Salzbourg"
+  - "Autriche"
 metier:
   - "compositeur"
   - "musicien"

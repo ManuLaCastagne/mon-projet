@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "ecrivaine"
+  - "écrivaine"
   - "romancière"
 identite: a_verifier
 culture_g_score: 55

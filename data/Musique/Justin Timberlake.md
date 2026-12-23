@@ -21,8 +21,6 @@ indice_6:
   - The 20/20 Experience
 nationalite:
   - "États-Unis"
-metier:
-  - "acteur"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Sa carrière dans NSYNC, en solo, au cinéma et dans la pop internationale fournit plusieurs angles de questions indépendants."

@@ -19,10 +19,8 @@ indice_5:
 indice_6:
   - Académicienne française
 nationalite:
-  - "Belgique"
   - "France"
-metier:
-  - "politique"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Personnalité française incontournable, associée à la loi sur l’IVG, à la déportation, à l’Europe et aux droits des femmes."

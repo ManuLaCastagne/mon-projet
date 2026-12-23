@@ -1,7 +1,7 @@
 ---
 nationalite:
   - "France"
-  - "royaume de Danemark"
+  - "Danemark"
 metier:
   - "peintre"
 identite: a_verifier

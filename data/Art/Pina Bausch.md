@@ -23,12 +23,6 @@ indice_6 :
   - Café Müller
 questions:
  - En 2007, quelle danseuse et chorégraphe allemande reçut le Lion d'or ?
-nationalite:
-  - "Allemagne"
-metier:
-  - "chorégraphe"
-  - "danseuse"
-identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pina Bausch est une grande figure de la danse contemporaine, mais ses questions concernent surtout un domaine culturel précis."
 revue_claude: 2026-12-01

@@ -22,11 +22,6 @@ indice_6 :
   - Le cinéma européen
 questions:
  - Quel acteur suisse au nom formé de 4 lettres, disparu en 2019, est à l'affiche des films "Les Ailes du désir" et "La Chute"?
-nationalite:
-  - "Suisse"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand acteur européen régulièrement cité pour La Chute, Les Ailes du désir et le cinéma de Wenders et d’Angelopoulos."
 revue_claude: 2026-12-14

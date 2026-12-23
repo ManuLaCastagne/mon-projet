@@ -24,7 +24,6 @@ questions:
  - Quel poète écrivain portugais né en 1888 n'ayant quasiment jamais signé ses œuvres est l'auteur de "Odes de Ricardo Reis" ?
 nationalite:
   - "Portugal"
-  - "royaume de Portugal"
 metier:
   - "poète"
   - "écrivain"

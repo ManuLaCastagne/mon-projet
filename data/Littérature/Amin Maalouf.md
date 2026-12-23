@@ -22,8 +22,8 @@ indice_5:
 indice_6:
   - Académie française
 nationalite:
-  - "France"
   - "Liban"
+  - "France"
 metier:
   - "écrivain"
   - "journaliste"

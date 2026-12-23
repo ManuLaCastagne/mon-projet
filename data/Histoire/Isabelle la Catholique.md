@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Par quelle reine Colomb a-t-il été mandaté en septembre 1493 ?
 nationalite:
-  - "couronne de Castille"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Reine de Castille associée à Colomb, à la Reconquista, à l’unification espagnole et à l’Inquisition, ce qui la rend très rentable."

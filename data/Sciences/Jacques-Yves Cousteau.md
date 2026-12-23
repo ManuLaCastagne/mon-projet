@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "océanographe"
-  - "ingénieur"
+  - "officier"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Cousteau est une figure francophone incontournable des quiz sur l’océan, la plongée, le cinéma documentaire et l’écologie."

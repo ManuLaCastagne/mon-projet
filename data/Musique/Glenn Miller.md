@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "chef"
   - "musicien"
+  - "tromboniste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chef d’orchestre emblématique du swing, lié à des standards célèbres, à une disparition mystérieuse et à l’histoire musicale de la guerre."

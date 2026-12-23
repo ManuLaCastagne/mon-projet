@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "ministre"
-  - "politique"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Ancien président du Conseil et promoteur de l’emprunt Pinay, il est utile pour la IVe République mais reste peu mémorable."

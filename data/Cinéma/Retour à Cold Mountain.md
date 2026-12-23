@@ -23,8 +23,8 @@ indice_6:
 questions:
   - En 2004, quel film d'Anthony Minghella met en scène Nicole Kidman et Jude Law pendant la Guerre de Sécession ?
 pays:
-  - "Italie"
   - "États-Unis"
+  - "Italie"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Drame historique reconnu grâce à son casting, ses Oscars et son cadre de guerre de Sécession, mais de portée plus limitée que les grands classiques."

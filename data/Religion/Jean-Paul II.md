@@ -22,7 +22,6 @@ nationalite:
   - "Pologne"
 metier:
   - "pape"
-  - "catholique"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Pape mondialement célèbre, lié à la guerre froide, à la Pologne, à l’attentat, au dialogue interreligieux et à l’histoire contemporaine."

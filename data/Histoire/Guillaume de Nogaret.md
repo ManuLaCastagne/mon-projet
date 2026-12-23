@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "juriste"
-  - "politique"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Conseiller important de Philippe le Bel, mais principalement utile pour quelques questions spécialisées sur Boniface VIII et les Templiers."

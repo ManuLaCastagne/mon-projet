@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "éditeur"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Créateur de SAS et figure populaire du roman d'espionnage, mais principalement utile pour quelques questions sur cette série."

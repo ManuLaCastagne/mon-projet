@@ -26,7 +26,6 @@ realisateur:
   - "[[Michel Blanc]]"
 pays:
   - "France"
-  - "Italie"
   - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 40

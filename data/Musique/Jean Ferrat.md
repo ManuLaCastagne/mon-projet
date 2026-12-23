@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "auteur"
+  - "auteur-compositeur-interprète"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de la chanson engagée, régulièrement interrogée par ses œuvres, ses positions politiques et son parcours."

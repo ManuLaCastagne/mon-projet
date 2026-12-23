@@ -22,12 +22,6 @@ indice_6 :
   - A joué dans Sept ans de réflexion
 questions:
  - Quelle star hollywoodienne disparue en 1962 avouait...
-nationalite:
-  - "États-Unis"
-metier:
-  - "chanteuse"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du cinéma et de la culture populaire, offrant des questions très fréquentes sur ses films, sa vie, son identité et Kennedy."
 revue_claude: 2026-11-23

@@ -22,9 +22,6 @@ indice_6 :
   - aventure et mystère
 questions:
  - Dans quelle BD créée par Fernand Dineur en 1938 retrouve-t-on deux partenaires ?
-pays:
-  - "Belgique"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Duo ancien de la bande dessinée belge, surtout utile pour des questions de création, d'auteurs et d'albums, avec une portée générale modeste."
 revue_claude: 2026-11-30

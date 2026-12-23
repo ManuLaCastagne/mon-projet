@@ -22,7 +22,7 @@ nationalite:
   - "France"
 metier:
   - "acteur"
-  - "mime"
+  - "metteur en scène"
 identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Grande figure du théâtre et du cinéma français, particulièrement utile pour Les Enfants du paradis et l’histoire de la mise en scène."

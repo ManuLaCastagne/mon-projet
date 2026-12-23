@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "gouverneur"
-  - "politique"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Président américain très connu, exploitable via la politique américaine, les scandales, la diplomatie et la culture populaire, sans être un marronnier absolu."

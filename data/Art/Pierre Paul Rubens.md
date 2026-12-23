@@ -22,7 +22,7 @@ indice_5:
 indice_6:
   - atelier prolifique
 nationalite:
-  - "Pays-Bas espagnols"
+  - "Belgique"
 metier:
   - "peintre"
   - "diplomate"

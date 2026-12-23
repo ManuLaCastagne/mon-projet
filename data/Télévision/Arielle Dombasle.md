@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - En 1993, quelle actrice portait une robe rose pâle très décolletée dans le dos lorsqu'elle s'est unie à Bernard-Henri Lévy?
 nationalite:
-  - "France"
   - "États-Unis"
+  - "France"
 metier:
   - "actrice"
   - "chanteuse"

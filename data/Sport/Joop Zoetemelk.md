@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "Pays-Bas"
 metier:
-  - "coureur"
+  - "coureur cycliste"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Vainqueur du Tour et champion du monde, il demeure toutefois nettement moins fréquent que les grandes figures du cyclisme."

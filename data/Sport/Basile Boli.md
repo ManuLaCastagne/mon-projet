@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Footballeur français ayant enregistré la chanson "We've got a feeling" avec l'un de mes partenaires de club, j'ai terminé ma carrière en 1997 dans le club japonais des Urawa Red Diamonds.
 nationalite:
-  - "Côte d'Ivoire"
   - "France"
+  - "Côte d'Ivoire"
 metier:
   - "footballeur"
 identite: a_verifier

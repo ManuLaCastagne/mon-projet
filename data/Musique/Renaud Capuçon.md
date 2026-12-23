@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "violoniste"
-  - "chef"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Violoniste français médiatique et reconnu, mais encore relativement spécialisé malgré ses liens avec l'opéra, les orchestres et la vie culturelle."

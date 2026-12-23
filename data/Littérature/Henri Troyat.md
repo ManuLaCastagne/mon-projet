@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - A quel écrivain français d'origine russe doit-on les cycles "Tant que la terre durera" et "Les Moissons" ?
 nationalite:
-  - "France"
   - "Russie"
+  - "France"
 metier:
   - "écrivain"
 identite: a_verifier

@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Tchéquie"
 metier:
-  - "politique"
   - "secrétaire"
 identite: a_verifier
 culture_g_score: 64

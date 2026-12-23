@@ -1,6 +1,6 @@
 ---
 nationalite:
-  - "royaume de Bohême"
+  - "Tchéquie"
 metier:
   - "chef militaire"
 identite: a_verifier

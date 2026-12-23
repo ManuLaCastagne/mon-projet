@@ -23,11 +23,11 @@ indice_6 :
 questions:
  - Quel chanteur américain, auteur des albums "Innervisions" et "Songs in the key of life", a reçu 25 Grammy Awards au cours de sa carrière ?
 nationalite:
-  - "Ghana"
   - "États-Unis"
+  - "Ghana"
 metier:
   - "pianiste"
-  - "musicien"
+  - "chanteur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Stevie Wonder est une légende mondiale de la soul et de la pop, abondamment interrogée pour ses chansons, Motown, ses récompenses et son handicap."

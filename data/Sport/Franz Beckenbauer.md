@@ -24,7 +24,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "footballeur"
-  - "entraîneur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du football allemand, interrogée sur les Coupes du monde, le poste de libéro, le Ballon d'or et ses fonctions dirigeantes."

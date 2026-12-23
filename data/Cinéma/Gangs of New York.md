@@ -25,9 +25,8 @@ questions:
 realisateur:
   - "[[Martin Scorsese]]"
 pays:
-  - "Allemagne"
   - "Italie"
-  - "Pays-Bas"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film ambitieux de Scorsese avec un casting prestigieux et un cadre historique identifiable, mais moins incontournable que ses plus grands classiques."

@@ -22,11 +22,6 @@ indice_6 :
   - Rantanplan
 questions:
  - Quel personnage de bande dessinée, créé en 1946, est présenté comme l'homme qui tire plus vite...
-auteur:
-  - "[[René Goscinny]]"
-pays:
-  - "Belgique"
-identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Personnage incontournable de la BD francophone, offrant une multitude de questions sur Morris, Goscinny, les albums, les Dalton et l’Ouest américain."
 revue_claude: 2026-11-26

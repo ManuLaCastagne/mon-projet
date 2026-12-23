@@ -23,12 +23,10 @@ indice_6 :
 questions:
  - Quel écrivain irlandais du Culture_G/XIXe, auteur du "Portrait de Dorian Gray", mesurait 1,90 m?
 nationalite:
-  - "France"
   - "Irlande"
   - "Royaume-Uni"
 metier:
   - "écrivain"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Écrivain universellement célèbre, exploitable par ses œuvres, son théâtre, l’époque victorienne, ses aphorismes et son procès, même si son importance reste surtout littéraire."

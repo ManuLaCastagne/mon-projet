@@ -26,7 +26,6 @@ nationalite:
   - "Argentine"
 metier:
   - "actrice"
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnalité emblématique de l’Argentine, connue à la fois par la politique, le féminisme, le péronisme et la culture populaire."

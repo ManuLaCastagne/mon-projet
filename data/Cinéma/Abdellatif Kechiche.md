@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - style réaliste
 nationalite:
-  - "France"
   - "Tunisie"
+  - "France"
 metier:
   - "réalisateur"
   - "acteur"

@@ -20,12 +20,6 @@ indice_5 :
   - acteur américain
 indice_6 : 
   - Saturday Night Live
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "humoriste"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur emblématique associé à Un jour sans fin, Ghostbusters, Lost in Translation et une importante carrière comique."
 revue_claude: 2026-12-14

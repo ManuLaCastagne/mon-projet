@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "ingénieur"
-  - "architecte"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure classique de l'histoire technique française grâce au Canal du Midi, mais principalement cantonnée à cet accomplissement."

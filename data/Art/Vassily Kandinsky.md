@@ -24,11 +24,9 @@ indice_6 :
 questions:
  - Quel peintre russe a peint en 1922…
 nationalite:
-  - "Allemagne"
-  - "France"
   - "Russie"
+  - "Allemagne"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 83

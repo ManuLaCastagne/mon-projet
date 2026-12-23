@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fantin-Latour est utile pour les natures mortes, les portraits d’artistes et la lithographie, mais reste peu présent dans les quiz généralistes."

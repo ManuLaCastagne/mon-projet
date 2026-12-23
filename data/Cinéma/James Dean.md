@@ -22,11 +22,6 @@ indice_6:
   - symbole de la rébellion jeunesse
 questions:
   - En 1955, quelle star américaine du cinéma meurt à l'âge de 24 ans dans un accident de voiture...
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma, liée à la jeunesse rebelle, à trois films majeurs et à sa mort prématurée."
 revue_claude: 2026-12-14

@@ -29,7 +29,7 @@ nationalite:
   - "Espagne"
 metier:
   - "peintre"
-  - "artiste"
+  - "sculpteur"
 identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Miró est une figure centrale de l’art moderne, exploitable via le surréalisme, la peinture, la sculpture, la céramique et l’art public."

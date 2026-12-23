@@ -22,11 +22,6 @@ indice_6:
   - musique française
 questions:
   - En 1995, quel artiste français se souvient avec nostalgie de son ami Johnny Hess, avec qui il a débuté dans la chanson "Johnny, tu me manques"?
-nationalite:
-  - "France"
-metier:
-  - "chanteur"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondamentale de la chanson française, liée à de nombreux standards, à l’histoire de la variété, au jazz et aux reprises internationales."
 revue_claude: 2026-11-25

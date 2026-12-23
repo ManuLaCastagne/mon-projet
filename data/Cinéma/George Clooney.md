@@ -22,13 +22,6 @@ indice_6 :
   - Palme d'or
 questions:
  - En 2016, dans le film "Money Monster", quel acteur incarne un animateur de télévision pris en otage en direct  durant l'émission qu'il présente?
-nationalite:
-  - "France"
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Star internationale mobilisable par Urgences, ses films, sa réalisation, ses engagements et son activité entrepreneuriale."
 revue_claude: 2026-12-14

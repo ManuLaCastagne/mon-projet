@@ -21,7 +21,7 @@ indice_6 :
 nationalite:
   - "États-Unis"
 metier:
-  - "criminel"
+  - "criminelle"
   - "gourou"
 identite: a_verifier
 culture_g_score: 75

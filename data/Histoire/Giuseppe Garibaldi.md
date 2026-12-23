@@ -21,11 +21,9 @@ indice_6 :
 questions:
  - Lors d'une expédition menée en 1860, contre le royaume des Deux-Siciles, qui était le chef placé à la tête d'une troupe d'un millier de volontaires?
 nationalite:
-  - "France"
   - "Italie"
-  - "Pérou"
+  - "France"
 metier:
-  - "politique"
   - "militaire"
 identite: a_verifier
 culture_g_score: 80

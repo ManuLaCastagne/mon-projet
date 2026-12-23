@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quelle chanteuse, de son vrai nom Yolanda Gigliotti…
 nationalite:
-  - "France"
   - "Égypte"
+  - "France"
 metier:
   - "chanteuse"
   - "actrice"

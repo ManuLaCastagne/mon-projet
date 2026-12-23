@@ -19,9 +19,8 @@ indice_5:
 indice_6:
   - Voiture à pédales
 pays:
-  - "Belgique"
-  - "Canada"
   - "France"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film d’animation français original et nommé aux Oscars, utile pour Sylvain Chomet, le Tour de France et son style visuel."

@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - A quel Allemand doit-on le premier... ?
 nationalite:
-  - "Saint-Empire romain germanique"
+  - "Allemagne"
 metier:
   - "inventeur"
 identite: a_verifier

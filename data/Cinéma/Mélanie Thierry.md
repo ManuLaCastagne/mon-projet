@@ -22,12 +22,6 @@ indice_6 :
   - La Danseuse
 questions:
  - Quelle actrice, interprétant le rôle-titre du film "La Princesse de Montpensier" en 2010, a pratiqué le vélocross au cours de sa jeunesse?
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-  - "mannequin"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française récompensée et présente dans quelques films connus, mais référence encore peu centrale pour un joueur généraliste."
 revue_claude: 2026-11-24

@@ -23,7 +23,6 @@ nationalite:
   - "France"
 metier:
   - "journaliste"
-  - "politique"
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Journaliste de télévision relativement peu connu, dont les principaux repères produisent peu de questions généralistes."

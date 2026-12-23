@@ -20,8 +20,8 @@ indice_5 :
 indice_6 : 
   - mariage à Chantilly
 nationalite:
-  - "France"
   - "Suisse"
+  - "France"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Personnalité médiatique associée à une phrase devenue phénomène populaire, à la téléréalité et à plusieurs épisodes médiatiques."

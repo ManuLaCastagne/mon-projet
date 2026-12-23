@@ -19,13 +19,6 @@ indice_5:
   - Monsummano Terme
 indice_6:
   - La Bicyclette
-nationalite:
-  - "France"
-  - "Italie"
-metier:
-  - "acteur"
-  - "chanteur"
-identite: a_verifier
 culture_g_score: 88
 culture_g_justification: Grande figure franco-italienne reliant chanson, cinéma, théâtre, politique, Hollywood et plusieurs films français emblématiques.
 revue_claude: 2026-12-06

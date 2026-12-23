@@ -22,8 +22,6 @@ questions:
  - Aux Etats-Unis, quel président élu en 1860 est célèbre pour son combat contre l'esclavage et figure sur les pièces de 1 cent  et sur les billets de 5 dollars ?
 nationalite:
   - "États-Unis"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure mondiale incontournable, permettant de couvrir la guerre de Sécession, l’abolition, la présidence américaine et l’histoire politique."

@@ -23,8 +23,7 @@ indice_6 :
 questions:
  - De quel musicien allemand, disparu en 1827, peut-on expliquer la composition de "La Sonate au clair de lune" par des...
 nationalite:
-  - "Autriche"
-  - "électorat de Cologne"
+  - "Allemagne"
 metier:
   - "compositeur"
 identite: a_verifier

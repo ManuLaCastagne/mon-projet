@@ -23,7 +23,6 @@ indice_6:
   - réalisateur emblématique
 nationalite:
   - "Japon"
-  - "empire du Japon"
 metier:
   - "réalisateur"
 identite: a_verifier

@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "écrivaine"
-  - "poète"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Écrivaine lauréate du Goncourt et liée à Léon Morin, prêtre, mais sa place dans les quiz généralistes demeure limitée."

@@ -21,9 +21,8 @@ indice_5 :
 indice_6 : 
   - collaboratrice avec Elton John
 nationalite:
-  - "Albanie"
-  - "Kosovo"
   - "Royaume-Uni"
+  - "Albanie"
 metier:
   - "chanteuse"
   - "mannequin"

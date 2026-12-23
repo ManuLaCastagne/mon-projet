@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "animateur"
   - "acteur"
+  - "animateur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur populaire associé à quelques programmes télévisés, mais encore peu rentable hors de ces références précises."

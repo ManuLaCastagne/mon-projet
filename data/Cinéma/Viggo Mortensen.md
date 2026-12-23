@@ -19,8 +19,8 @@ indice_5 :
 indice_6 : 
   - Captain Fantastic
 nationalite:
-  - "royaume de Danemark"
   - "États-Unis"
+  - "Danemark"
 metier:
   - "acteur"
   - "poète"

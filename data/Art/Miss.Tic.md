@@ -27,8 +27,6 @@ questions:
  - Quelle représentante de l'art urbain née en 1956, est associée à des dessins de femmes au pochoir, accompagnés d'inscriptions comme "Fais de moi ce que je veux" ou "L'art et la vie ne font qu'un" ?
 nationalite:
   - "France"
-metier:
-  - "artiste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Miss Tic est une figure identifiable du street art parisien, mais ses apparitions dans les quiz restent occasionnelles et centrées sur quelques faits."

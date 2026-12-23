@@ -23,8 +23,7 @@ questions:
 nationalite:
   - "Luxembourg"
 metier:
-  - "politique"
-  - "ministre des finances"
+  - "ministre des Finances"
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Ancien Premier ministre luxembourgeois et président de la Commission européenne, il est utile pour l’Union européenne mais demeure une figure récente spécialisée."

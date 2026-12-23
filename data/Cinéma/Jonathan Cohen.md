@@ -22,11 +22,6 @@ indice_6 :
   - Coexister
 questions:
  - Débutant à l'écran dans un petit rôle de vendeur dans "Comme t'y es belle!", je tourne dans la série télé "Mafiosa" avant d'incarner Hassan dans "Les Invincibles". Enchaînant les comédies dont "Papa ou maman..."
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure importante de l'humour et des séries françaises récentes, Jonathan Cohen est rentable dans les quiz francophones contemporains mais encore récent."
 revue_claude: 2026-11-24

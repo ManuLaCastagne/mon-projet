@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Quelle fille du roi de Pologne, ayant eu 10 enfants avec le roi Histoire/Louis XV, a eu plusieurs rivales...
 nationalite:
+  - "Pologne"
   - "France"
-  - "république des Deux Nations"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Reine de France utile pour Louis XV, la Pologne et la monarchie, mais moins incontournable que les grandes souveraines françaises."

@@ -21,8 +21,6 @@ indice_5:
   - 900 Thèses
 indice_6:
   - érudit
-nationalite:
-  - "duché de la Mirandole"
 metier:
   - "philosophe"
   - "humaniste"

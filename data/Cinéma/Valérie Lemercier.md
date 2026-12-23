@@ -23,12 +23,6 @@ indice_6 :
 questions:
  - A quelle actrice originaire de Dieppe doit-on la réalisation des films "Quadrille", "Le Derrière" et "Palais Royal!"?
  - En 1999, quelle humoriste se met en scène dans le film intitulé "Le Derrière", avec Claude Rich...
-nationalite:
-  - "France"
-metier:
-  - "réalisatrice"
-  - "actrice"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Personnalité polyvalente du cinéma et de l’humour français, exploitable par Les Visiteurs, Aline, les César et sa carrière télévisuelle."
 revue_claude: 2026-11-24

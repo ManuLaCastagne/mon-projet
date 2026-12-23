@@ -1,7 +1,7 @@
 ---
 nationalite:
-  - "France"
   - "Royaume-Uni"
+  - "France"
 metier:
   - "actrice"
 identite: a_verifier

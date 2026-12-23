@@ -26,7 +26,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française fortement associée à Nikita et à son César, ce qui fournit quelques repères classiques mais assez concentrés."

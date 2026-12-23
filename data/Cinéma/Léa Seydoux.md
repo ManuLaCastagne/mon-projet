@@ -22,11 +22,6 @@ indice_6 :
   - actrice française
 questions:
  - En 2015, dans le film 007 "Spectre", quelle actrice française...
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française internationale associée à James Bond, Tarantino, La Vie d’Adèle et plusieurs repères cinématographiques contemporains."
 revue_claude: 2026-11-24

@@ -23,7 +23,6 @@ questions:
 pays:
   - "France"
   - "Russie soviétique"
-  - "République soviétique chinoise"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’Internationale est un hymne mondial incontournable, à la croisée de la musique, de la Commune, du socialisme, du mouvement ouvrier et de la politique."

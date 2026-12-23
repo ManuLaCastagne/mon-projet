@@ -23,12 +23,11 @@ indice_6 :
 questions:
  - Quel écrivain choisit Emile Ajar comme pseudo évoque sa mère ?
 nationalite:
-  - "Deuxième République de Pologne"
   - "France"
-  - "Russie"
+  - "Pologne"
 metier:
   - "écrivain"
-  - "français"
+  - "aviateur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure exceptionnelle de la littérature française, liée au double Goncourt, à Émile Ajar, à la guerre, au cinéma et à de nombreux romans."

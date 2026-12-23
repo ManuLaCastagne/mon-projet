@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "économiste"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Économiste français connu pour ses travaux sur les inégalités, mais ses questions restent principalement liées à un ouvrage et à la macroéconomie."

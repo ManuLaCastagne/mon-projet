@@ -27,7 +27,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "architecte"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Fondateur du Bauhaus et figure centrale de l’architecture moderne, ouvrant sur le design, l’enseignement, l’Allemagne et les États-Unis."

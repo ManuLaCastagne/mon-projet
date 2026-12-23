@@ -22,9 +22,6 @@ indice_6 :
   - chanson
 questions:
  - Titre dont une version française a été écrite par Alain Boublil, mes paroles évoquant une bataille décrivent une capitulation sans condition devant l'amour.
-pays:
-  - "Belgique"
-identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Chanson d’ABBA très connue, permettant de croiser Eurovision, pop suédoise et référence à la bataille napoléonienne."
 ---

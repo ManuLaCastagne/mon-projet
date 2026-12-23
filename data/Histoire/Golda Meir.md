@@ -20,7 +20,6 @@ indice_6:
   - 20ème siècle
 nationalite:
   - "Israël"
-  - "Palestine mandataire"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Première ministre israélienne très connue, utile pour les questions sur Israël, la guerre du Kippour, le sionisme et les femmes dirigeantes."

@@ -19,7 +19,7 @@ indice_5 :
 indice_6 : 
   - Bishop of Cloyne
 nationalite:
-  - "royaume d'Irlande"
+  - "Irlande"
 metier:
   - "philosophe"
   - "évêque"

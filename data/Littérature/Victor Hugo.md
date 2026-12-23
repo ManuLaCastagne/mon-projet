@@ -28,7 +28,6 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "politique"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la littérature, de l’histoire politique et de la culture françaises, avec une œuvre abondamment interrogée."

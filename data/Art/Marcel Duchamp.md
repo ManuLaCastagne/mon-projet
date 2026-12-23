@@ -26,8 +26,6 @@ questions:
 nationalite:
   - "France"
   - "États-Unis"
-metier:
-  - "artiste"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Duchamp est central pour comprendre l’art moderne et contemporain, avec des entrées multiples sur les ready-mades, le dadaïsme et l’avant-garde."

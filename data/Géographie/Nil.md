@@ -25,7 +25,8 @@ indice_6 :
 questions:
  - Fleuve évoqué en 2012 dans le titre d'un roman du scoliastique Mukassonga, j'étais mentionné au Ve siècle avant notre ère par Hérodote.
 pays:
-  - "Burundi"
+  - "Égypte"
+  - "Soudan"
   - "Ouganda"
 identite: a_verifier
 culture_g_score: 100

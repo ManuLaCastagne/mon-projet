@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Quel roi, frère de Richard Coeur de Lion...
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "monarque"
 identite: a_verifier

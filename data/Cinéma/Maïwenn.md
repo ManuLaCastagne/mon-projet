@@ -23,8 +23,8 @@ indice_6:
 nationalite:
   - "France"
 metier:
+  - "réalisatrice"
   - "actrice"
-  - "scénariste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice et réalisatrice française régulièrement questionnée pour ses films, ses récompenses et son parcours singulier."

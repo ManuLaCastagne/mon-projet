@@ -24,7 +24,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "boxeur"
+  - "boxeuse"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Première championne olympique française de boxe, elle fournit une question identifiable mais peu de réutilisations indépendantes."

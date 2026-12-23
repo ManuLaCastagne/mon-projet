@@ -24,7 +24,7 @@ indice_6 :
 questions:
  - Egalement appelé saint André l'Iconographe, auteur de l'icône de la Trinité, je suis…
 nationalite:
-  - "grande-principauté de Moscou"
+  - "Russie"
 metier:
   - "moine"
   - "peintre"

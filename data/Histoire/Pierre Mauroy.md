@@ -22,8 +22,6 @@ questions:
  - Quel homme politique, maire de Lille, devient son premier Premier ministre ?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier ministre associé au tournant social de 1981 et à François Mitterrand, mais moins transversal que les grandes figures de la Ve République."

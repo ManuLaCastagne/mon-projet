@@ -21,7 +21,7 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "glace"
+  - "danseuse sur glace"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Patineuse française reconnue en danse sur glace, mais ses apparitions en quiz restent assez spécialisées."

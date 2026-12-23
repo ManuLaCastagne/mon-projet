@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Au début des années 70, quel chanteur commence l'une de ses chansons aux accents autobiographiques par les mots  "C'est moi, c'est l'Italien"?
 nationalite:
-  - "France"
   - "Italie"
+  - "France"
 metier:
   - "acteur"
   - "chanteur"

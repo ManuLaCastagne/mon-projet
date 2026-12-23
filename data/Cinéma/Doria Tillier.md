@@ -20,11 +20,6 @@ indice_5:
   - Monsieur & Madame Adelman
 indice_6:
   - César de la meilleure actrice
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Actrice et ancienne présentatrice météo identifiable, mais encore peu présente dans les quiz généralistes hors de quelques films récents."
 revue_claude: 2026-11-24

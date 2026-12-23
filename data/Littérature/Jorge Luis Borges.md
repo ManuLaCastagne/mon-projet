@@ -22,7 +22,7 @@ nationalite:
   - "Argentine"
 metier:
   - "écrivain"
-  - "littéraire"
+  - "poète"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Écrivain mondialement influent, ouvrant de nombreuses questions sur la littérature argentine, les labyrinthes, le fantastique et ses œuvres majeures."

@@ -20,11 +20,6 @@ indice_6 :
   - arts martiaux
 questions:
  - A quelle série animée créée par Akira Toriyama associe-t-on le personnage de Son Gokû?
-auteur:
-  - "[[Akira Toriyama]]"
-pays:
-  - "Japon"
-identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Franchise mondiale incontournable, ouvrant de très nombreux angles sur le manga, l’animation, les personnages et la culture populaire."
 revue_claude: 2026-11-30

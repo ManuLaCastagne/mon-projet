@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "économiste"
-  - "politique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier ministre et économiste français classique, principalement mobilisé dans les questions sur la Ve République et Giscard."

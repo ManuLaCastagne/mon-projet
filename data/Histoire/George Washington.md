@@ -19,8 +19,8 @@ indice_5 :
 indice_6 : 
   - Inauguration en 1789
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "président"
   - "commandant en chef"

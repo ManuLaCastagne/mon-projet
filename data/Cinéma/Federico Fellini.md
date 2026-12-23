@@ -24,7 +24,6 @@ nationalite:
   - "Italie"
 metier:
   - "réalisateur"
-  - "auteur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur fondamental du cinéma italien, associé à plusieurs titres classiques et à des thèmes récurrents de la culture cinématographique."

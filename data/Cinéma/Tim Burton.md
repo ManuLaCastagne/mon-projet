@@ -24,7 +24,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "réalisateur"
-  - "producteur"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Réalisateur mondialement identifiable dont les films, collaborateurs, personnages et univers visuel fournissent de nombreux sujets de quiz."

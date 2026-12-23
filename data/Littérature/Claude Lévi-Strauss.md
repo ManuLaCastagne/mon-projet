@@ -24,8 +24,8 @@ indice_6 :
 questions:
  - Quel anthropologue, auteur de "Tristes Tropiques", s'est éteint en 2009 à l'âge de 100 ans?
 nationalite:
-  - "Belgique"
   - "France"
+  - "Belgique"
 metier:
   - "anthropologue"
   - "philosophe"

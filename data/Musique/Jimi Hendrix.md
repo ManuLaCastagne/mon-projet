@@ -22,12 +22,6 @@ indice_6 :
   - Stratocaster
 questions:
  - Quel musicien gaucher américain, interprète de "Purple Haze" en 1967...
-nationalite:
-  - "États-Unis"
-metier:
-  - "guitariste"
-  - "musicien"
-identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Guitariste mythique et marronnier musical, associé à Woodstock, au rock, aux États-Unis, à la guitare électrique et aux Animals."
 revue_claude: 2026-11-25

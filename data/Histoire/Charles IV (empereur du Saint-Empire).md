@@ -18,10 +18,7 @@ indice_5 :
   - Père de Venceslas IV
 indice_6 : 
   - Couronné roi des Romains en 1346
-nationalite:
-  - "Saint-Empire romain germanique"
 metier:
-  - "politique"
   - "souverain"
 identite: a_verifier
 culture_g_score: 67

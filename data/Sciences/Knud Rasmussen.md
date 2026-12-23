@@ -19,7 +19,7 @@ indice_5 :
 indice_6 : 
   - Globetrotter
 nationalite:
-  - "royaume de Danemark"
+  - "Danemark"
 metier:
   - "explorateur"
   - "ethnologue"

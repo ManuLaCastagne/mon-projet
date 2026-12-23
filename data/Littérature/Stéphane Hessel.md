@@ -20,7 +20,6 @@ indice_6:
   - Indignez-vous !
 nationalite:
   - "Allemagne"
-  - "Laarbeek"
 metier:
   - "diplomate"
   - "résistant"

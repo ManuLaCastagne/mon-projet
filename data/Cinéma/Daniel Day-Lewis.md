@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quel comédien britannique a été récompensé par 3 Oscar du meilleur acteur pour ses rôles dans "My Left Foot", "There will be blood" et "Lincoln", où il incarnait l'ancien Président américain ?
 nationalite:
-  - "Irlande"
   - "Royaume-Uni"
+  - "Irlande"
 metier:
   - "acteur"
 identite: a_verifier

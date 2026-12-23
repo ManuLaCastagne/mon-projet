@@ -20,8 +20,6 @@ indice_6:
   - Gisele Bündchen
 nationalite:
   - "États-Unis"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende du football américain, fréquemment associée aux Patriots, aux Super Bowls et à sa carrière exceptionnelle."

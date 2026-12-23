@@ -25,6 +25,7 @@ indice_6 :
 questions:
  - Chaîne de moyenne montagne parcouru sur environ 3 500km par un sentier de randonnée tracé de 1921 à 1937. Je suis couverte de végétation, notamment vers Stratton Mountain. Mon point culminant, le mont Mitchell.
 pays:
+  - "États-Unis"
   - "Canada"
   - "France"
 identite: a_verifier

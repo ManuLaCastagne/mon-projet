@@ -1,7 +1,7 @@
 ---
 nationalite:
   - "France"
-  - "grand-duché de Toscane"
+  - "Italie"
 metier:
   - "compositeur"
 identite: a_verifier

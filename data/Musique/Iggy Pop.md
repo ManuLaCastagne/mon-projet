@@ -26,7 +26,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteur"
-  - "musicien"
+  - "musicien de rock"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du punk et des Stooges, Iggy Pop ouvre de nombreux angles sur le rock, les collaborations et le cinéma."

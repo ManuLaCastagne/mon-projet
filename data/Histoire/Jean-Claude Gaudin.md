@@ -22,8 +22,6 @@ questions:
  - Qui fut maire de Marseille de 1995 à 2020 ?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Longtemps maire de Marseille et acteur de la politique française, il reste surtout pertinent dans des questions politiques contemporaines ciblées."

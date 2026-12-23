@@ -1,9 +1,6 @@
 ---
 tags:
   - Chine
-nationalite:
-  - "État de Lu"
-identite: a_verifier
 ---
 
 ###### Questions

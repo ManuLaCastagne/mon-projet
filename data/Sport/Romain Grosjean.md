@@ -21,8 +21,8 @@ indice_6 :
 questions:
  - Ayant inscrit 391 points  en 1910 saisons de championnat du monde. J'ai arrêté ma carrière  en décembre 2020 après cet accident  incroyable lors du grand prix de Bahreïn.
 nationalite:
-  - "France"
   - "Suisse"
+  - "France"
 metier:
   - "pilote"
 identite: a_verifier

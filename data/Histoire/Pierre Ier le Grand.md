@@ -22,9 +22,6 @@ questions:
  - Annexant les provinces suédoises de la Baltique après ma victoire à Poltava...
 nationalite:
   - "Russie"
-  - "tsarat de Moscou"
-metier:
-  - "souverain"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Pierre le Grand est une figure incontournable de l’histoire russe, des réformes, de l’expansion européenne et de la fondation de Saint-Pétersbourg."

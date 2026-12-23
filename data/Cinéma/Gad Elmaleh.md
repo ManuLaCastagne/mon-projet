@@ -23,9 +23,8 @@ indice_6:
 questions:
   - En 2012, quel comédien et humoriste incarne un directeur de banque  sans scrupules, dans le film "Le Capital" de Costa-Gavras?
 nationalite:
-  - "Canada"
-  - "France"
   - "Maroc"
+  - "France"
 metier:
   - "acteur"
   - "réalisateur"

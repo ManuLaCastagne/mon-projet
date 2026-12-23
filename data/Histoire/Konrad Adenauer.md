@@ -24,7 +24,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "chancelier"
-  - "politique"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure fondatrice de l’Allemagne fédérale, rentable pour les questions sur l’après-guerre, l’Europe et la reconstruction allemande."

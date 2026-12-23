@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "chanteur"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette pop connue pour Hannah Montana et plusieurs succès médiatisés, mais dont l’importance culturelle générale reste modérée."

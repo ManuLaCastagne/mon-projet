@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Qui a réalisé "Le Dernier Nabab" adapté de Francis Scott Fitzgerald avec Jack Nicholson en guise de syndicaliste et Robert de Niro en puissant producteur hollywoodien ?
 nationalite:
-  - "Grèce"
   - "États-Unis"
+  - "Grèce"
 metier:
   - "réalisateur"
   - "producteur"

@@ -27,6 +27,7 @@ questions:
 pays:
   - "France"
   - "Italie"
+  - "Suisse"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Le massif du Mont-Blanc renvoie à un sommet emblématique, à l'alpinisme, aux frontières et à de nombreux repères géographiques."

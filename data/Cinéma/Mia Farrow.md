@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "actrice"
-  - "musicien"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice connue par Rosemary’s Baby, Woody Allen, Sinatra et une vie médiatique souvent exploitée par les quiz."

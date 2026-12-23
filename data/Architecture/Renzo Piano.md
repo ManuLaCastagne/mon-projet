@@ -22,8 +22,8 @@ indice_5:
 indice_6:
   - influence italienne
 nationalite:
-  - "France"
   - "Italie"
+  - "France"
 metier:
   - "architecte"
 identite: a_verifier

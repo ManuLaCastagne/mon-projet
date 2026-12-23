@@ -22,7 +22,7 @@ nationalite:
   - "France"
 metier:
   - "historien"
-  - "politique"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur important de la Monarchie de Juillet, de l’enseignement et de l’historiographie, mais moins présent dans les quiz généralistes."

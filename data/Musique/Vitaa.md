@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "chanteur"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Chanteuse populaire, liée à Diam’s, à Slimane et à plusieurs émissions et succès majeurs de la variété francophone."

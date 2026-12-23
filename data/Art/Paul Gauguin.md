@@ -26,7 +26,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 89

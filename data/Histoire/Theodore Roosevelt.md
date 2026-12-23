@@ -20,9 +20,6 @@ indice_6:
   - mont Rushmore
 nationalite:
   - "États-Unis"
-metier:
-  - "politique"
-  - "scientifique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président américain très connu, associé au progressisme, au Nobel, à la diplomatie, à l’expédition scientifique et à l’attentat de 1912."

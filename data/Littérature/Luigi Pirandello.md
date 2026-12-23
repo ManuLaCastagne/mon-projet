@@ -26,7 +26,7 @@ questions:
 nationalite:
   - "Italie"
 metier:
-  - "ecrivain"
+  - "écrivain"
   - "dramaturge"
 identite: a_verifier
 culture_g_score: 80

@@ -24,8 +24,6 @@ questions:
  - De quel ancien Président des Etats-Unis, en exercice de 2009 à 2017, l'Américain Reginald Brown est-il le sosie le plus en emblématique?
 nationalite:
   - "États-Unis"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Président américain mondialement connu, associé à l’histoire politique récente, au Nobel, à la santé et aux relations internationales."

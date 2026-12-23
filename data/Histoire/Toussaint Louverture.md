@@ -22,7 +22,6 @@ questions:
  - Esclave affranchi, je rejoins en 1791 la Révolte des Noirs de Saint-Domingue avant de devenir gouverneur général à vie de...
 nationalite:
   - "France"
-  - "Saint-Domingue"
 metier:
   - "gouverneur"
 identite: a_verifier

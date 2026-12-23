@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "auteur"
   - "réalisateur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Auteur de La Grande Illusion et de La Règle du jeu, figure fondamentale du cinéma mondial et de l’histoire culturelle française."

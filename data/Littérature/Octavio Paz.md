@@ -24,7 +24,6 @@ questions:
  - On cherche un écrivain mexicain, Prix Nobel de littérature en 1990. "Pierre de soleil" ?
 nationalite:
   - "Mexique"
-  - "Seconde République espagnole"
 metier:
   - "poète"
   - "écrivain"

@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "entraîneur"
-  - "politique"
+  - "dirigeant"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue du rugby français également liée à la politique, mais dont la fréquence reste principalement nationale et sportive."

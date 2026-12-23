@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "politique"
   - "ministre"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Homme politique, écrivain et ministre important de la Ve République, mais son lien spécifique avec la télévision est secondaire."

@@ -18,8 +18,6 @@ indice_6 :
   - Influence sur l'historiographie
 questions:
  - Ainsi que l'Egypte pour rédiger mes histoires. Qui constituent le plus ancien texte complet en prose. Considéré comme le père de l'Histoire, je suis…
-nationalite:
-  - "Halicarnasse"
 metier:
   - "historien"
 identite: a_verifier

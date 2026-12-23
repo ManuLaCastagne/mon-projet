@@ -20,8 +20,6 @@ indice_6 :
   - a étudié la nature et le cosmos
 questions:
  - Au Ve siècle avant notre ère, quel philosophe grec né à Grigente décrivit le feu comme un des 4 éléments ?
-nationalite:
-  - "Agrigente"
 metier:
   - "philosophe"
 identite: a_verifier

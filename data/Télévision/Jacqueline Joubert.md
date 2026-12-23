@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "speakerine"
-  - "animateur"
+  - "animatrice"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Pionnière de la télévision française, elle peut être citée dans quelques questions historiques sur l'audiovisuel, sans être une figure majeure du grand public."

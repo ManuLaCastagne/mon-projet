@@ -5,7 +5,6 @@ tags:
 nationalite:
   - "Pologne"
   - "Russie"
-  - "Union soviétique"
 metier:
   - "danseur"
   - "chorégraphe"

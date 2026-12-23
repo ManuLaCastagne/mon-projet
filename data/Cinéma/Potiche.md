@@ -23,8 +23,8 @@ indice_6:
 realisateur:
   - "[[François Ozon]]"
 pays:
-  - "Belgique"
   - "France"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de François Ozon régulièrement associé à Deneuve, Luchini, Depardieu et à l'émancipation féminine, sans être un classique incontournable."

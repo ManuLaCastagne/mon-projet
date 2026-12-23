@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - En 2009, dans quel film, avec Mélanie Laurent...
 pays:
-  - "Belgique"
   - "France"
-  - "Italie"
+  - "Belgique"
 identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Le concert cinéma relie musique et projection, mais reste un concept culturel assez marginal dans les quiz généralistes."

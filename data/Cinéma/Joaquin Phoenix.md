@@ -22,12 +22,6 @@ indice_6 :
   - Walk the Line
 questions:
  - En 2019, quel acteur américain a perdu plus de 20 kg pour incarner le rôle-titre du film "Joker"?
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ses rôles dans Gladiator et Joker, ses Oscars et ses collaborations offrent à Joaquin Phoenix de nombreux angles de questions cinématographiques."
 revue_claude: 2026-11-23

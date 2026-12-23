@@ -22,9 +22,6 @@ indice_6 :
   - couple de petits bourgeois
 questions:
  - Quel couple de bandes dessinées, formé de Raymonde et Robert possède un chien grand lecteur de Kant prénommé Kador ?
-auteur:
-  - "[[Christian Binet]]"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Série emblématique de la bande dessinée humoristique française, régulièrement identifiable mais avec des angles culturels assez circonscrits."
 revue_claude: 2026-12-21

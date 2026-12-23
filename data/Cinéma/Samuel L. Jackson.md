@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - filmographie impressionnante
 nationalite:
-  - "Gabon"
   - "États-Unis"
+  - "Gabon"
 metier:
   - "acteur"
 identite: a_verifier

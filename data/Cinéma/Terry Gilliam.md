@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - acteur et réalisateur américain naturalisé britannique
 nationalite:
-  - "Royaume-Uni"
   - "États-Unis"
+  - "Royaume-Uni"
 metier:
   - "acteur"
   - "réalisateur"

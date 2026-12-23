@@ -22,8 +22,6 @@ questions:
  - Quel rugbyman, star des All Blacks, inscrit 15 essais en deux finales de coupe du monde 1995 et 1999 ?
 nationalite:
   - "Nouvelle-Zélande"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Icône mondiale du rugby, associée à la Coupe du monde 1995, aux All Blacks et à un parcours personnel marquant."

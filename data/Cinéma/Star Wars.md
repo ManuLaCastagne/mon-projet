@@ -20,9 +20,6 @@ indice_6:
   - Yoda
 questions:
   - Dans quelle saga cinématographique, lancée en 1977 par George Lucas, la "prophétie de l'Elu" est-elle d'une grande importance?
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Saga cinématographique universellement célèbre, au croisement de la science-fiction, de la culture populaire, de la technique et de l’histoire du cinéma."
 revue_claude: 2026-12-14

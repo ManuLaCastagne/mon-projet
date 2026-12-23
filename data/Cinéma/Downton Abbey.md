@@ -22,9 +22,6 @@ indice_6 :
   - film de 2019
 questions:
  - Quelle série télévisée britannique, diffusée dès 2011 en France, met en scène la famille Crawley dans son château du Yorkshire?
-pays:
-  - "Royaume-Uni"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film dérivé d’une série très connue, mais le long-métrage précis est moins fréquent et moins important que la série elle-même."
 revue_claude: 2026-12-03

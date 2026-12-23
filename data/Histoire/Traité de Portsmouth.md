@@ -1,7 +1,4 @@
 ---
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Traité classique de la guerre russo-japonaise et de la médiation de Roosevelt, mais d’usage quiz assez ponctuel."
 ---

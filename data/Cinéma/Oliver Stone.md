@@ -1,7 +1,7 @@
 ---
 nationalite:
-  - "France"
   - "États-Unis"
+  - "France"
 metier:
   - "réalisateur"
 identite: a_verifier

@@ -22,7 +22,6 @@ nationalite:
   - "Italie"
 metier:
   - "pape"
-  - "catholique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pape associé au concile Vatican II et à Pacem in Terris, deux repères récurrents de l’histoire contemporaine de l’Église."

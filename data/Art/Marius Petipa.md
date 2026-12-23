@@ -22,8 +22,8 @@ indice_5:
 indice_6:
   - Ballet impérial russe
 nationalite:
-  - "France"
   - "Russie"
+  - "France"
 metier:
   - "chorégraphe"
   - "danseur"

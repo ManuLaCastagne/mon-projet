@@ -24,7 +24,6 @@ questions:
  - n 1824, quel compositeur autrichien dédié à son ami le baron Carl von Schonstein, doté d'une voix de baryton, les lieder de "La Belle Meunière"?
 nationalite:
   - "Autriche"
-  - "archiduché d'Autriche"
 metier:
   - "pianiste"
   - "compositeur"

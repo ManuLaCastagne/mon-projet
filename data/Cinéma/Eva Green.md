@@ -22,11 +22,6 @@ indice_6 :
   - The Dreamers
 questions:
  - James Bond girl dans "Casino Royale", je suis à l'affiche de "Proxima" en 2019. Fille de Marlène Jobert…
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice française à carrière internationale, associée à Casino Royale, Tim Burton, Ridley Scott et plusieurs genres populaires."
 revue_claude: 2026-12-15

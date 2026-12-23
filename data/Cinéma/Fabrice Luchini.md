@@ -22,11 +22,6 @@ indice_6 :
   - Les Femmes du 6e étage
 questions:
  - Dans les années 90,  quel acteur français retrouvait-on à la fois à l'affiche des comédies "Rien sur Robert" et "Riens du tout" ?
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur français très identifiable par son éloquence, la littérature, le théâtre et plusieurs comédies ou films d’auteur célèbres."
 revue_claude: 2026-11-23

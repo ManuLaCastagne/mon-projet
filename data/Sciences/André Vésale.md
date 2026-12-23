@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Quel médecin de Belgique né à Bruxelles en 1514 est considéré comme le fondateur de l'anatomie moderne ?
 nationalite:
-  - "Pays-Bas des Habsbourg"
+  - "Belgique"
 metier:
   - "médecin"
   - "anatomiste"

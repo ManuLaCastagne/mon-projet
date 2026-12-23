@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Peintre français reconnu des amateurs d’art, mais référence très spécialisée et rarement interrogée en quiz généraliste."

@@ -22,12 +22,6 @@ indice_6 :
   - Écrit sur la famille et l'amour
 questions:
  - En 2009, quelle fille d'écrivain publie "La Gaieté" ?
-nationalite:
-  - "France"
-metier:
-  - "romancière"
-  - "écrivain"
-identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Romancière contemporaine identifiable par quelques titres autobiographiques, mais peu présente dans la culture générale prioritaire."
 revue_claude: 2026-11-30

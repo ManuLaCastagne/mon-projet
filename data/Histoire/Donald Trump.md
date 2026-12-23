@@ -22,7 +22,7 @@ nationalite:
   - "États-Unis"
 metier:
   - "magnat"
-  - "immobilier"
+  - "personnalité politique"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Personnalité politique et médiatique omniprésente, permettant de nombreuses questions sur la présidence américaine et la politique contemporaine."

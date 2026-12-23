@@ -21,8 +21,8 @@ indice_6 :
 nationalite:
   - "Suède"
 metier:
-  - "actrice"
   - "scénariste"
+  - "réalisateur"
 identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Monument du cinéma mondial, associé à de nombreux films, à la condition humaine, au cinéma suédois et à la mise en scène."

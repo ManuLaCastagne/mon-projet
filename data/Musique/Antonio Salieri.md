@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - C'est un extrait de l'opéra "L'Europa riconosciuta" joué en 1778 lors de l'inauguration de la Scala de Milan. A quel compositeur italien, connu pour sa rivalité avec Mozart…
 nationalite:
+  - "Italie"
   - "Autriche"
-  - "république de Venise"
 metier:
   - "compositeur"
   - "maître de chapelle"

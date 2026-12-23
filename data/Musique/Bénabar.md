@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "auteur-compositeur-interprète"
-  - "compositeur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur populaire de la chanson française, régulièrement associé aux Victoires, aux Enfoirés et à quelques albums connus."

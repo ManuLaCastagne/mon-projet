@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1998, quel écrivain français d'origine chinoise reçoit le prix Fémina, à 69 ans, pour son 1er roman "Le Dit de Tianyi"?
 nationalite:
+  - "Chine"
   - "France"
-  - "République populaire de Chine"
 metier:
   - "écrivain"
   - "poète"

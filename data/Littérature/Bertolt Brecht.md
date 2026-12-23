@@ -21,7 +21,6 @@ indice_6 :
 nationalite:
   - "Allemagne"
   - "Autriche"
-  - "Reich allemand"
 metier:
   - "dramaturge"
   - "écrivain"

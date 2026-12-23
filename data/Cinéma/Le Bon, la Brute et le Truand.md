@@ -23,9 +23,8 @@ indice_6 :
 realisateur:
   - "[[Sergio Leone]]"
 pays:
-  - "Allemagne"
-  - "Espagne"
   - "Italie"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Western spaghetti universellement célèbre, constamment exploité pour Leone, Eastwood, Morricone, le genre et l’histoire du cinéma."

@@ -23,8 +23,8 @@ indice_6:
 nationalite:
   - "Italie"
 metier:
-  - "acteur"
   - "réalisateur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur majeur de la commedia all’italiana, il est régulièrement relié à La Cage aux folles et à La Grande Bouffe, sans être une figure universelle."

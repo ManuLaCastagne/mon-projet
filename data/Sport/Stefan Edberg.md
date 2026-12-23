@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "Suède"
 metier:
-  - "joueur"
+  - "joueur de tennis"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ancien numéro un mondial et double vainqueur de Wimbledon, classique des quiz de tennis mais moins présent que les très grandes légendes."

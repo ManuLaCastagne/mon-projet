@@ -26,7 +26,6 @@ questions:
 nationalite:
   - "Colombie"
   - "France"
-  - "Italie"
 metier:
   - "sculpteur"
   - "peintre"

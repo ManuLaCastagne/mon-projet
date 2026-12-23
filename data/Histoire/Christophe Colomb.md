@@ -20,7 +20,7 @@ indice_5 :
 indice_6 : 
   - traversée de l'Atlantique
 nationalite:
-  - "république de Gênes"
+  - "Italie"
 metier:
   - "marin"
   - "explorateur"

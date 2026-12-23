@@ -22,8 +22,6 @@ questions:
  - Entre 1954 et 1964, quel cycliste espagnol surnommé l'Aigle de Tolède a remporté à 6 reprises le classement du meilleur grimpeur du Tour de France?
 nationalite:
   - "Espagne"
-metier:
-  - "coureur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand grimpeur du Tour de France, Bahamontes est une référence historique du cyclisme mais demeure moins fréquent que les champions les plus célèbres."

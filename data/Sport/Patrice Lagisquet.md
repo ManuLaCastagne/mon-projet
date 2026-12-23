@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "joueur de rugby à xv"
+  - "joueur de rugby à XV"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Ancien international français marquant, mais sa notoriété et ses apparitions dans les quiz restent limitées au rugby."

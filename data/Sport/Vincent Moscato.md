@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
+  - "acteur"
   - "animateur"
-  - "joueur de rugby à xv"
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Son parcours de rugbyman, d’acteur et d’animateur offre plusieurs angles, surtout dans les quiz français."

@@ -25,9 +25,8 @@ questions:
 realisateur:
   - "[[Emir Kusturica]]"
 pays:
-  - "Allemagne"
-  - "France"
   - "Serbie"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film connu de Kusturica dans les cercles cinéphiles, avec quelques questions sur son réalisateur, ses récompenses et sa musique."

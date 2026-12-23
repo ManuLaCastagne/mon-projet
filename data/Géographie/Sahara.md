@@ -18,6 +18,7 @@ indice_6:
 pays:
   - "Algérie"
   - "Mali"
+  - "Maroc"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Plus grand désert chaud du monde, le Sahara est très présent dans les questions de géographie africaine et de records."

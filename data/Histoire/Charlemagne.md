@@ -19,7 +19,7 @@ indice_5 :
 indice_6 : 
   - Capitulaire de Villis
 nationalite:
-  - "royaume des Francs"
+  - "France"
 metier:
   - "souverain"
 identite: a_verifier

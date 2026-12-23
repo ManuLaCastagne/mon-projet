@@ -21,12 +21,11 @@ indice_5:
 indice_6:
   - Mishima ou la Vision du vide
 nationalite:
-  - "Belgique"
   - "France"
-  - "États-Unis"
+  - "Belgique"
 metier:
+  - "écrivaine"
   - "romancière"
-  - "littéraire"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Autrice majeure du XXe siècle, particulièrement utile pour Mémoires d’Hadrien, l’Académie française et la littérature historique."

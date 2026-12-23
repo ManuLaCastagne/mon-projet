@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1965, quel cinéaste français d'origine grecque connaît le succès avec "Compartiment tueurs", son premier film ?
 nationalite:
-  - "France"
   - "Grèce"
+  - "France"
 metier:
   - "réalisateur"
 identite: a_verifier

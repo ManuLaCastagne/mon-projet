@@ -21,11 +21,6 @@ indice_5:
   - cinéma engagé
 indice_6:
   - Festival de Cannes
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 44
 culture_g_justification: Actrice reconnue du cinéma français, surtout pertinente par ses collaborations avec Guédiguian et ses récompenses.
 revue_claude: 2026-11-24

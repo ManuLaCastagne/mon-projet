@@ -22,8 +22,6 @@ questions:
  - En France, quel petit-fils d'esclaves a été président du Sénat pendant 22 ans, de 1947 à 1968 ?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Homme politique anticolonialiste important mais discret dans la mémoire collective, principalement utile pour l’histoire du Sénat et de l’outre-mer."

@@ -20,9 +20,6 @@ indice_5:
   - Téléphone
 indice_6:
   - Couteau
-pays:
-  - "États-Unis"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: Film culte du cinéma d'horreur, régulièrement interrogé grâce à Ghostface, Wes Craven, ses acteurs et son renouvellement du slasher.
 ---

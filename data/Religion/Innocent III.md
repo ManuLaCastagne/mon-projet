@@ -18,9 +18,6 @@ indice_5 :
   - Lothaire de Segni
 indice_6 : 
   - Papauté médiévale
-metier:
-  - "catholique"
-identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Pape très puissant du Moyen Âge, utile pour les croisades, les conciles et les rapports entre Église et pouvoirs politiques."
 revue_claude: 2026-12-13

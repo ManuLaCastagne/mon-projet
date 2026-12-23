@@ -22,7 +22,7 @@ nationalite:
   - "Allemagne"
   - "Finlande"
 metier:
-  - "pilote de formule 1"
+  - "pilote de Formule 1"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: Champion du monde de Formule 1 en 2016 et fils de Keke Rosberg, il constitue une référence régulière mais assez circonscrite.

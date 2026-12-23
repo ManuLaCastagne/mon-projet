@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "politique"
   - "ministre"
 identite: a_verifier
 culture_g_score: 67

@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acteur"
-  - "réalisateur"
+  - "actrice"
+  - "réalisatrice"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Actrice et animatrice liée à Canal+ et à une famille médiatique célèbre, avec une présence modérée dans les quiz."

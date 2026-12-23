@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
+  - "réalisatrice"
   - "romancière"
-  - "scénariste"
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Réalisatrice française singulière, utile pour le cinéma d’auteur, la représentation de la sexualité et plusieurs œuvres controversées, mais peu grand public."

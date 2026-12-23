@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "chanteuse"
-  - "actrice"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteuse française contemporaine reconnue, mais encore peu incontournable et surtout interrogée sur quelques albums et récompenses."

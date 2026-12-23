@@ -25,7 +25,6 @@ questions:
 pays:
   - "Grèce"
   - "Royaume-Uni"
-  - "États-Unis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique international lié à Anthony Quinn, au sirtaki, à la Grèce, à Kazantzákis et à une musique célèbre."

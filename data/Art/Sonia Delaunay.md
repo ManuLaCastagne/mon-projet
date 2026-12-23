@@ -26,8 +26,6 @@ questions:
 nationalite:
   - "France"
   - "Russie"
-metier:
-  - "peintre"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Sonia Delaunay offre des liens rentables avec l’abstraction, l’Orphisme, la couleur, la mode et les Ballets russes."

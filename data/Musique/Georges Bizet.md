@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "compositeur"
-  - "chef"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur de Carmen, œuvre lyrique majeure et très fréquente, Bizet ouvre plusieurs angles sur l’opéra, la musique française et le romantisme."

@@ -4,8 +4,8 @@ tags:
   - Années_2010
 date: 2019
 nationalite:
-  - "Espagne"
   - "France"
+  - "Espagne"
 metier:
   - "chorégraphe"
 identite: a_verifier

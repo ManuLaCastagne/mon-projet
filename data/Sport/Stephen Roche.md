@@ -20,8 +20,6 @@ indice_6:
   - Maillot Arc-en-ciel
 nationalite:
   - "Irlande"
-metier:
-  - "cycliste"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Cycliste notable grâce à son triplé exceptionnel de 1987, mais moins connu et moins souvent interrogé que les principales légendes du cyclisme."

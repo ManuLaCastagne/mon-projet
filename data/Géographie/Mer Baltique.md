@@ -25,8 +25,9 @@ indice_6 :
 questions:
  - Je suis une mer semi-fermée et très fréquentée, qui fait l'objet d'une surexploitation de ses ressources halieutiques. Mer d'Europe septentrionale à la faible...
 pays:
+  - "Suède"
+  - "Pologne"
   - "Allemagne"
-  - "Danemark"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer bien identifiée d'Europe du Nord, liée à de nombreux pays, à la géopolitique, à l'environnement et à l'histoire."

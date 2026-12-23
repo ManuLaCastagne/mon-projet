@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Seurat est le principal repère du pointillisme et de la division des couleurs, avec une œuvre emblématique facilement mobilisable en quiz."

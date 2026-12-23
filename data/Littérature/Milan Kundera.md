@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - En 1995, quel écrivain d'origine tchécoslovaque déplore la fascination de l'homme pour la vitesse, dans son roman "La Lenteur"?
 nationalite:
-  - "France"
   - "Tchéquie"
-  - "apatride"
+  - "France"
 metier:
   - "romancier"
   - "écrivain"

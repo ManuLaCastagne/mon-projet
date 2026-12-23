@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 1981, dans quel film  de Hugh Hudson la musique de Vangelis accompagne-t-elle une scène où des sportifs courent le long d'une plage?
 pays:
-  - "Australie"
   - "Royaume-Uni"
+  - "Australie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique sportif britannique très rentable par ses Oscars, Vangelis, les Jeux de 1924 et son thème du dépassement de soi."

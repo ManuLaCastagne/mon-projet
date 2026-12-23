@@ -21,7 +21,7 @@ indice_6 :
 questions:
  - Dans la matinée du 19 mai 1536, quelle épouse d'Henri VIII d'Angleterre et mère de la future Elisabeth Ire est exécutée ?
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Son mariage avec Henri VIII, son exécution et son rôle dans la rupture avec Rome en font une figure très classique de l’histoire anglaise."

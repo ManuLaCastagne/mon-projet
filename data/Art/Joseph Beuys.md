@@ -27,7 +27,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "conceptuel"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Beuys offre plusieurs angles sur Fluxus, la performance et l’art conceptuel, mais demeure une référence relativement spécialisée."

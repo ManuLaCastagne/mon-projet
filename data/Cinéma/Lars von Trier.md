@@ -23,7 +23,7 @@ indice_6 :
 questions:
  - A quel réalisateur danois doit-on "Dogville", "Dancer in the Dark" ou "Melancholia" ?
 nationalite:
-  - "royaume de Danemark"
+  - "Danemark"
 metier:
   - "réalisateur"
 identite: a_verifier

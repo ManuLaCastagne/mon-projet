@@ -22,12 +22,6 @@ indice_6 :
   - Disco and pop genre
 questions:
  - Quelle chanteuse australienne est l'interprète des tubes "Can't get you out of my head" et "I should be so lucky" ?
-nationalite:
-  - "Australie"
-  - "Royaume-Uni"
-metier:
-  - "chanteuse"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Icône internationale de la pop, régulièrement interrogée sur ses tubes, l’Australie, les classements et sa longévité artistique."
 revue_claude: 2026-11-25

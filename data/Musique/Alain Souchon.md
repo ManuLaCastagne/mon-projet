@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "auteur-compositeur"
+  - "auteur-compositeur-interprète"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Alain Souchon est une figure importante de la chanson française, associée à de nombreux titres, albums et collaborations."

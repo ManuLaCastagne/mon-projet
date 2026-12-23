@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "sportif"
   - "patineur artistique"
+  - "animateur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Patineur français très médiatique, régulièrement associé aux Jeux olympiques et à ses programmes spectaculaires."

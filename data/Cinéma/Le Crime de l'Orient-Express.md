@@ -18,11 +18,6 @@ indice_5 :
   - Johnny Depp
 indice_6 : 
   - Train
-auteur:
-  - "[[Agatha Christie]]"
-pays:
-  - "Royaume-Uni"
-identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Enquête emblématique issue d’Agatha Christie, exploitable par Poirot, ses adaptations, son casting prestigieux et le roman policier."
 revue_claude: 2026-12-14

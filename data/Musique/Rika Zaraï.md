@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Chanteuse née en 1938, j'arrive à Paris en 1960 où je fais la première partie de Jacques Brel à l'Olympia. Interprète israélienne...
 nationalite:
-  - "France"
   - "Israël"
+  - "France"
 metier:
   - "chanteuse"
 identite: a_verifier

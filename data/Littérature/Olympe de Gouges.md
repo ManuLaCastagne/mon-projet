@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "écrivaine"
-  - "politique"
+  - "dramaturge"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Révolution française et de l’histoire du féminisme, fréquemment interrogée autour de sa Déclaration et de son exécution."

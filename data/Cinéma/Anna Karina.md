@@ -21,11 +21,10 @@ indice_5:
 indice_6:
   - Alphaville
 nationalite:
+  - "Danemark"
   - "France"
-  - "royaume de Danemark"
 metier:
   - "actrice"
-  - "réalisateur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure emblématique de la Nouvelle Vague, reliée à Godard, Gainsbourg, la musique et plusieurs films classiques."

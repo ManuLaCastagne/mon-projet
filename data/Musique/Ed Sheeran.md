@@ -26,7 +26,7 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "chanteur"
-  - "auteur-compositeur"
+  - "auteur-compositeur-interprète"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chanteur pop mondialement connu, fréquemment associé à «Shape of You», ses records, ses albums et ses distinctions."

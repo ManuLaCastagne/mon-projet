@@ -22,12 +22,6 @@ indice_6 :
   - comédies cultes
 questions:
  - Comédien et réalisateur ayant joué avec son fils dans "Meilleur Espoir Féminin", "Les Bronzé 3"...
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Membre emblématique du Splendid et acteur de grands succès populaires, particulièrement utile pour les questions sur la comédie française."
 revue_claude: 2026-11-23

@@ -22,8 +22,6 @@ questions:
  - Quel cycliste espagnol a remporté 5 fois le Tour de France de suite entre 1991 et 1995 ?
 nationalite:
   - "Espagne"
-metier:
-  - "cycliste"
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Ses cinq Tours de France consécutifs en font une référence classique du cyclisme, avec toutefois des angles assez concentrés."

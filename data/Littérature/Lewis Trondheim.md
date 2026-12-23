@@ -26,7 +26,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "éditeur"
   - "dessinateur"
 identite: a_verifier
 culture_g_score: 52

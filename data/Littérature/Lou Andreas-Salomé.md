@@ -22,11 +22,9 @@ indice_6 :
   - inspiratrice de Freud
 questions:
  - Quelle femme de lettres allemande, née en 1861, a été l'amie de Nietzsche et de Rilke?
-nationalite:
-  - "Reich allemand"
 metier:
+  - "écrivaine"
   - "psychanalyste"
-  - "écrivain"
 identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Figure à la croisée de la littérature, de la psychanalyse et de Nietzsche, mais relativement peu connue hors des quiz spécialisés."

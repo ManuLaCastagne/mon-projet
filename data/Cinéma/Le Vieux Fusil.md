@@ -24,8 +24,8 @@ indice_6:
 realisateur:
   - "[[Robert Enrico]]"
 pays:
-  - "Allemagne"
   - "France"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand succès du cinéma français, fréquemment associé aux César, à la Résistance, à Romy Schneider, Philippe Noiret et à la vengeance."

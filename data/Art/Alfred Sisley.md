@@ -24,8 +24,8 @@ indice_6 :
 questions:
  - A quel peintre impressionniste britannique mort en 1899 doit-on "La Neige à Louveciennes" ?
 nationalite:
-  - "France"
   - "Royaume-Uni"
+  - "France"
 metier:
   - "peintre"
 identite: a_verifier

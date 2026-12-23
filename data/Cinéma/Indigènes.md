@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - En 2006, quel film de Rachid Bouchareb raconte le parcours de 4 soldats originaires d'Afrique du Nord se battant pour la France en 1943 ?
 pays:
-  - "Algérie"
-  - "Belgique"
   - "France"
+  - "Algérie"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film important sur les soldats nord-africains de la Seconde Guerre mondiale, avec une portée historique et politique notable."

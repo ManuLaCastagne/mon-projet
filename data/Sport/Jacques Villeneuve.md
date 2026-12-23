@@ -24,7 +24,6 @@ nationalite:
   - "Canada"
 metier:
   - "pilote"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Champion de Formule 1, vainqueur d’Indianapolis et fils de Gilles Villeneuve, Jacques Villeneuve possède plusieurs indices très rentables."

@@ -23,7 +23,6 @@ questions:
  - De 1920 à 1928, quel athlète, spécialiste du fond et du demi-fond et surnommé le Finlandais volant, a obtenu 12 médailles olympiques?
 nationalite:
   - "Finlande"
-  - "grand-duché de Finlande"
 metier:
   - "coureur de fond"
   - "athlète"

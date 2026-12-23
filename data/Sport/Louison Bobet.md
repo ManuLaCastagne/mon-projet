@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "coureur cycliste"
-  - "sportif"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand champion français du Tour de France, utile pour des questions de cyclisme et d’histoire du sport, sans être universellement connu."

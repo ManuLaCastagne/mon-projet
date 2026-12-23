@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
+  - "animatrice"
   - "productrice de télévision"
-  - "animateur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice de variétés connue du public français, mais dont la fréquence et la portée dépassent rarement le cadre télévisuel national."

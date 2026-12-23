@@ -22,8 +22,8 @@ indice_5:
 indice_6:
   - collaboration avec Sting
 nationalite:
-  - "France"
   - "Liban"
+  - "France"
 metier:
   - "musicien"
   - "trompettiste"

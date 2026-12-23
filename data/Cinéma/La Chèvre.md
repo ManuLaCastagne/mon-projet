@@ -23,7 +23,6 @@ indice_6 :
 questions:
 pays:
   - "France"
-  - "Malte"
   - "Mexique"
 identite: a_verifier
 culture_g_score: 77

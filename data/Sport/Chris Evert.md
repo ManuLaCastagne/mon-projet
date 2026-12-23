@@ -21,7 +21,7 @@ indice_6:
 nationalite:
   - "États-Unis"
 metier:
-  - "joueur de tennis"
+  - "joueuse de tennis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande championne de tennis, régulièrement citée pour ses titres du Grand Chelem, sa rivalité avec Navrátilová et ses records sur terre battue."

@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Figure importante de Supports/Surfaces, mais trop spécialisée pour constituer une priorité d'apprentissage généraliste."

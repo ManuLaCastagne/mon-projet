@@ -24,7 +24,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "procureure"
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Kamala Harris est une figure politique contemporaine très connue, régulièrement associée à la vice-présidence américaine, à Biden et aux enjeux de représentation."

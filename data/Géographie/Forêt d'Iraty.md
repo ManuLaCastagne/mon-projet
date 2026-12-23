@@ -25,8 +25,8 @@ indice_6 :
 questions:
  - Quelle forêt du Pays basque, située entre la France et l'Espagne constitue la plus grande hêtraie d'Europe?
 pays:
-  - "Espagne"
   - "France"
+  - "Espagne"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Grande forêt basque présentant un intérêt naturel réel, mais rarement mobilisée dans les quiz généralistes."

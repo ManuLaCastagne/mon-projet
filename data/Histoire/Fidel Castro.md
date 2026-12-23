@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "Cuba"
 metier:
-  - "politique"
   - "révolutionnaire"
+  - "chef d'État"
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Dirigeant majeur de la guerre froide et de la révolution cubaine, associé à de nombreux thèmes historiques et géopolitiques."

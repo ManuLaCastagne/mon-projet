@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cézanne est une figure fondamentale de la peinture moderne, fréquemment lié à Aix-en-Provence, à l’impressionnisme, au cubisme et à la montagne Sainte-Victoire."

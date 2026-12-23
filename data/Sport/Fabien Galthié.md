@@ -22,8 +22,6 @@ questions:
  - J'ai été sacré champion de France en tant que joueur puis comme entraîneur du Stade Français. Entraîneur de Montpellier entre 2010 et 2014...
 nationalite:
   - "France"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure du rugby français comme joueur et sélectionneur, il permet des questions sur les clubs, le XV de France et les compétitions."

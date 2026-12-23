@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "graveur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Redon est un représentant important du symbolisme, intéressant pour ses gravures, ses œuvres oniriques, les Nabis et le pastel."

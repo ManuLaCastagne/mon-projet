@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "Royaume-Uni"
 metier:
-  - "professeur"
   - "romancier"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Romancier britannique reconnu pour ses satires universitaires, mais rarement incontournable hors des questions littéraires spécialisées."

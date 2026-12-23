@@ -19,7 +19,7 @@ indice_5 :
 indice_6 : 
   - dynastie Tudor
 nationalite:
-  - "Royaume-Uni"
+  - "Angleterre"
 metier:
   - "monarque"
 identite: a_verifier

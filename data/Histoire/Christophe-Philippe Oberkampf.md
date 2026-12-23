@@ -20,7 +20,6 @@ indice_6 :
   - collabore avec Marie-Antoinette
 nationalite:
   - "France"
-  - "Principauté d'Ansbach"
 metier:
   - "entrepreneur"
 identite: a_verifier

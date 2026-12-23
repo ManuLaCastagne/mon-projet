@@ -20,8 +20,6 @@ indice_6 :
   - Quanta Cura
 nationalite:
   - "Italie"
-metier:
-  - "catholique"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pie IX est un pape historiquement important grâce à l'Immaculée Conception, Vatican I et la question des États pontificaux."

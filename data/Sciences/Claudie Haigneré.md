@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "médecin"
   - "astronaute"
+  - "médecin"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Claudie Haigneré est un repère de l’astronautique française et européenne, mais ses questions restent principalement spatiales."

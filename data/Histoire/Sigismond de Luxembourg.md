@@ -22,7 +22,6 @@ questions:
  - En 1433, quel souverain, devenu roi de Hongrie en 1387, est couronné empereur du Saint Empire romain germanique?
 nationalite:
   - "Hongrie"
-  - "Saint-Empire romain germanique"
 metier:
   - "monarque"
 identite: a_verifier

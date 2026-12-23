@@ -27,7 +27,6 @@ nationalite:
   - "Égypte"
 metier:
   - "réalisateur"
-  - "acteur"
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Cinéaste majeur du monde arabe, utile pour le cinéma égyptien, Cannes et la culture arabo-islamique, mais peu fréquent chez les généralistes."

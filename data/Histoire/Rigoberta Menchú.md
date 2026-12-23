@@ -26,7 +26,6 @@ nationalite:
   - "Guatemala"
 metier:
   - "écrivain"
-  - "politique"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel de la paix et figure des peuples autochtones, connue surtout à travers l’histoire contemporaine de l’Amérique latine."

@@ -24,7 +24,6 @@ nationalite:
   - "Côte d'Ivoire"
   - "France"
 metier:
-  - "politique"
   - "médecin"
 identite: a_verifier
 culture_g_score: 64

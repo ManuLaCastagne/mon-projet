@@ -25,7 +25,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "compositeur"
   - "chanteur"
 identite: a_verifier
 culture_g_score: 60

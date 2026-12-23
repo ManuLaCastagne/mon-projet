@@ -24,14 +24,6 @@ indice_6 :
   - passionné de volcanisme
 questions:
  - Quel géologue français d'origine russe spécialiste des volcans, fut secrétaire d'Etat chargé de la prévention des risques naturels majeurs ?
-nationalite:
-  - "Belgique"
-  - "France"
-  - "Russie"
-metier:
-  - "volcanologue"
-  - "géologue"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Volcanologue français connu du grand public et utile pour des questions sur les volcans, les documentaires et l’exploration scientifique."
 revue_claude: 2026-12-18

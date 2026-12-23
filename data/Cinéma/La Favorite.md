@@ -15,9 +15,8 @@ indice_4:
 indice_5:
 indice_6:
 pays:
-  - "Irlande"
   - "Royaume-Uni"
-  - "États-Unis"
+  - "Irlande"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Film d'auteur bien récompensé, exploitable par le cinéma, les Oscars et l'histoire britannique, mais de notoriété intermédiaire.

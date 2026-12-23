@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "poétesse"
-  - "écrivain"
+  - "dramaturge"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Poétesse surtout connue par association avec Edmond Rostand, mais rarement interrogée en culture générale."

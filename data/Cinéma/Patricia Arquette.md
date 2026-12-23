@@ -22,11 +22,6 @@ indice_6 :
   - Film Stigmata
 questions:
  - Quelle comédienne américaine, prénommée Patricia, incarne le personnage...
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Actrice américaine liée à Lynch, Scorsese, Boyhood et aux Oscars, avec plusieurs repères utiles malgré une notoriété inférieure aux grandes stars."
 revue_claude: 2026-11-24

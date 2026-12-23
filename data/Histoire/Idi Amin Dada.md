@@ -21,9 +21,8 @@ indice_6 :
 questions:
  - En 2007, quel chef d'état d'Ouganda Forest Whitaker incarne-t-il dans "Le Dernier roi d'Ecosse" ?
 nationalite:
-  - "Arabie saoudite"
   - "Ouganda"
-  - "Protectorat de l'Ouganda"
+  - "Arabie saoudite"
 metier:
   - "officier"
   - "militaire"

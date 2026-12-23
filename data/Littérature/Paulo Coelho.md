@@ -22,11 +22,6 @@ indice_6 :
   - succès international
 questions:
  - Quel écrivain brésilien est l'auteur du best-seller "L'Alchimiste"…
-nationalite:
-  - "Brésil"
-metier:
-  - "écrivain"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Auteur de L’Alchimiste, succès mondial très fréquent en quiz et relié à la littérature brésilienne, aux ventes et à la spiritualité."
 revue_claude: 2026-11-30

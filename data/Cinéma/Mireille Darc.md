@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice populaire du cinéma français, notamment grâce à Lautner, Delon et sa célèbre apparition dans Le Grand Blond, avec une fréquence moyenne."

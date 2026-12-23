@@ -25,7 +25,7 @@ nationalite:
   - "Royaume-Uni"
 metier:
   - "écrivain"
-  - "auteur"
+  - "romancier"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Figure incontournable de la littérature mondiale, associée à de nombreux romans, personnages, enjeux sociaux et repères de l’époque victorienne.

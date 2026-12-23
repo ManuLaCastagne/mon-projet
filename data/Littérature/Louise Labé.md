@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "poète"
+  - "poétesse"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Poétesse classique de la Renaissance française, utile pour la Pléiade, Lyon et l’histoire des femmes en littérature, sans être omniprésente."

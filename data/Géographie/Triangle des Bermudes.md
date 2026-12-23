@@ -25,8 +25,9 @@ indice_6 :
 questions:
  - Zone popularisée dès 1974 par un best-seller de Charles Berlitz, je ne suis pas indiquée sur les cartes officielles...
 pays:
-  - "Bahamas"
+  - "États-Unis"
   - "Royaume-Uni"
+  - "Bahamas"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Le Triangle des Bermudes est très connu et souvent cité, mais son importance repose largement sur un mythe peu structurant."

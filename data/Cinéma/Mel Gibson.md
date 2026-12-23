@@ -23,8 +23,8 @@ indice_6:
 questions:
   - En 2011, dans le film "Le Complexe du castor", quel acteur incarne un homme qui utilise une marionnette...
 nationalite:
-  - "Irlande"
   - "États-Unis"
+  - "Irlande"
 metier:
   - "réalisateur"
   - "acteur"

@@ -23,8 +23,6 @@ indice_6 :
   - fresques
 questions:
  - De quel célèbre peintre italien de la Renaissance, auteur de "La Belle Jardinière", Eugène Delacroix disait-il qu'il conversait avec les dieux ?
-nationalite:
-  - "Saint-Empire romain germanique"
 metier:
   - "peintre"
 identite: a_verifier

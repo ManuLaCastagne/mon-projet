@@ -25,8 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "chanteur"
-  - "musical"
+  - "chanteuse"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Anna Chedid, connue sous le nom de Nach, reste une artiste de la scène française contemporaine peu présente dans les quiz."

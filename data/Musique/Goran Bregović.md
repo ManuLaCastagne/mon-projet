@@ -22,12 +22,6 @@ indice_6 :
   - Emir Kusturica
 questions:
  - Quel musicien  né à Sarajevo a composé la bande originale de ce film, "Le Temps des Gitans" ou "Chat noir, chat blanc"
-nationalite:
-  - "France"
-metier:
-  - "compositeur"
-  - "musicien"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Compositeur reconnu pour ses bandes originales et ses collaborations avec Kusturica, il offre plusieurs angles mais demeure moins central que les grands compositeurs de cinéma."
 revue_claude: 2026-11-25

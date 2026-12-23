@@ -26,7 +26,7 @@ nationalite:
   - "Finlande"
 metier:
   - "écrivain"
-  - "satirique"
+  - "journaliste"
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Auteur finlandais traduit et apprécié, mais connu surtout d’un public de lecteurs et peu présent dans les quiz généralistes."

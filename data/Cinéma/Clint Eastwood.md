@@ -26,12 +26,6 @@ indice_6 :
   - Dirty Harry
 questions:
  - En 1972, dans le film "Un Frisson dans la nuit", quel acteur incarne un programmateur...
-nationalite:
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du western et du cinéma américain, offrant de très nombreux angles sur Leone, la réalisation, les Oscars et ses classiques."
 verifie_cm034: "2026-11-25"

@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "poète"
-  - "ecrivain"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Poète engagé des guerres de Religion, important pour la littérature de la Renaissance et le protestantisme, mais relativement spécialisé."

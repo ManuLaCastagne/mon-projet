@@ -23,7 +23,7 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "artistique"
+  - "patineuse artistique"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Double championne olympique de la RDA, elle constitue une référence durable du patinage artistique et du sport est-allemand."

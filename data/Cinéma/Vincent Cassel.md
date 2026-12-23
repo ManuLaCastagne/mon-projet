@@ -1,7 +1,7 @@
 ---
 nationalite:
-  - "Brésil"
   - "France"
+  - "Brésil"
 metier:
   - "acteur"
 identite: a_verifier

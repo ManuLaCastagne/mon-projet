@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "metteur"
+  - "metteur en scène"
   - "réalisateur"
 identite: a_verifier
 culture_g_score: 72

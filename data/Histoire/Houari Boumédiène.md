@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "Algérie"
 metier:
-  - "politique"
   - "militaire"
 identite: a_verifier
 culture_g_score: 60

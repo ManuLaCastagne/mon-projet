@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "textile"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Raoul Dufy est un artiste français classique, utile pour les mouvements picturaux, les arts décoratifs et certaines expositions historiques."

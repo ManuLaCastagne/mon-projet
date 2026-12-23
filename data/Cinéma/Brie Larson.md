@@ -22,7 +22,7 @@ nationalite:
   - "Canada"
   - "États-Unis"
 metier:
-  - "acteur"
+  - "actrice"
   - "réalisateur"
 identite: a_verifier
 culture_g_score: 64

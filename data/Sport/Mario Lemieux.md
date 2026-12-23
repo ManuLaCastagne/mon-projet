@@ -23,8 +23,6 @@ questions:
 nationalite:
   - "Canada"
   - "États-Unis"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Légende du hockey sur glace, associée aux Penguins, à des records spectaculaires et à une histoire originale de propriétaire de club."

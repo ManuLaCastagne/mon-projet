@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - En 2001, dans quelle comédie romantique tirée d'un roman d'Helen Fielding Renée Zellweger incarne-t-elle une célibataire qui tombe amoureuse?
 pays:
-  - "France"
   - "Royaume-Uni"
-  - "États-Unis"
+  - "France"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Comédie romantique emblématique reliant littérature, cinéma britannique, culture populaire et plusieurs acteurs très connus."

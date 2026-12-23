@@ -24,7 +24,6 @@ questions:
 pays:
   - "Angleterre"
   - "France"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "La Tapisserie de Bayeux est un artefact historique et artistique incontournable, lié à Guillaume le Conquérant, Hastings, la broderie et le patrimoine mondial."

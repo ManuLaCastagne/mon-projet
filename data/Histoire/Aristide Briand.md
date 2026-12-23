@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "politique"
   - "ministre"
 identite: a_verifier
 culture_g_score: 68

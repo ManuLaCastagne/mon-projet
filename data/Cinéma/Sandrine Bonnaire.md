@@ -22,12 +22,6 @@ indice_6 :
   - Confidences pour confidences
 questions:
  - A quelle actrice  française doit-on le documentaire "Elle s'appelle Sabine" réalisé en 2008, et consacré à sa sœur ?
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-  - "réalisatrice"
-identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Actrice française majeure révélée par Pialat et Varda, régulièrement associée aux César et au cinéma d'auteur."
 revue_claude: 2026-11-24

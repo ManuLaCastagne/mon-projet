@@ -24,7 +24,7 @@ nationalite:
   - "Rome antique"
 metier:
   - "philosophe"
-  - "politique"
+  - "dramaturge"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du stoïcisme et de la Rome impériale, exploitable en philosophie, littérature, politique et histoire de Néron."

@@ -20,13 +20,6 @@ indice_5 :
   - Bruce Almighty
 indice_6 : 
   - Dumb and Dumber
-nationalite:
-  - "Canada"
-  - "États-Unis"
-metier:
-  - "acteur"
-  - "humoriste"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "La célébrité de Jim Carrey, de ses comédies et de films comme The Truman Show le rend très rentable dans les quiz de cinéma populaire."
 revue_claude: 2026-11-23

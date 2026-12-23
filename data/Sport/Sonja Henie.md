@@ -24,7 +24,7 @@ nationalite:
   - "Norvège"
   - "États-Unis"
 metier:
-  - "artistique"
+  - "patineuse artistique"
   - "actrice"
 identite: a_verifier
 culture_g_score: 60

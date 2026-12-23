@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "écrivain"
-  - "politique"
+  - "journaliste"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Résistant et ministre de la Ve République, il fournit quelques repères sur la France libre mais reste une figure secondaire."

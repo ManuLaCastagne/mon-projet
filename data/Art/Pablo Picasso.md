@@ -29,7 +29,6 @@ nationalite:
   - "Espagne"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Picasso est une figure universelle, exploitable en cubisme, peinture, guerre, biographies, périodes artistiques et culture du XXe siècle."

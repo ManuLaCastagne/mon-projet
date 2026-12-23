@@ -21,12 +21,8 @@ indice_5:
 indice_6:
   - enregistrements célèbres
 nationalite:
-  - "Allemagne"
   - "Autriche"
-  - "Cisleithanie"
-metier:
-  - "chef"
-  - "directeur"
+  - "Allemagne"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Chef d’orchestre mondialement reconnu, Karajan est utile pour l’histoire de la musique classique et des enregistrements, mais moins souvent interrogé que les compositeurs."

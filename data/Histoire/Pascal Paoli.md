@@ -21,11 +21,7 @@ indice_6 :
 questions:
  - Evincé des fonctions de gouverneur à l'initiative de la France, j'avais voulu  réformer l'économie et les institutions à Corte. Patriote corse ayant lutté contre les Génois et les Français…
 nationalite:
-  - "République corse"
-  - "république de Gênes"
-metier:
-  - "général"
-  - "politique"
+  - "Italie"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Leader majeur de l’histoire corse et précurseur du nationalisme, mais relativement périphérique dans la culture générale mondiale."

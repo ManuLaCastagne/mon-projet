@@ -26,7 +26,6 @@ nationalite:
   - "Allemagne"
 metier:
   - "compositeur"
-  - "chef"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur du tournant des XIXe et XXe siècles, interrogé à travers ses opéras, poèmes symphoniques, Nietzsche et le cinéma."

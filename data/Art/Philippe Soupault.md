@@ -21,12 +21,6 @@ indice_5 :
   - collaboration avec André Breton
 indice_6 : 
   - influence dadaïste
-nationalite:
-  - "France"
-metier:
-  - "poète"
-  - "écrivain"
-identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Soupault est important pour la naissance du surréalisme et l'écriture automatique, mais reste nettement moins connu que Breton ou Aragon."
 revue_claude: 2026-12-01

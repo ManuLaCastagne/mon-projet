@@ -22,8 +22,9 @@ indice_5 :
 indice_6 : 
   - Mozambique
 pays:
-  - "Angola"
   - "Mozambique"
+  - "Zambie"
+  - "Zimbabwe"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fleuve africain très identifiable grâce aux chutes Victoria, à la Zambie, au Zimbabwe et à la géographie de l’Afrique australe."

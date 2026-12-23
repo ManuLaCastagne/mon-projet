@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - Quelle femme de lettres franco-égyptienne d'origine libanaise est l'auteure des romans "Le Sixième Jour" et "L'Enfant multiple"?
 nationalite:
-  - "France"
-  - "Liban"
   - "Égypte"
+  - "Liban"
 metier:
   - "poétesse"
   - "romancière"

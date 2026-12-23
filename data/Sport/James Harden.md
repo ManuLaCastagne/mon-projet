@@ -22,8 +22,6 @@ questions:
  - On cherche maintenant un basketteur américain, comptant parmi les meilleurs mrqueurs de la NBA, membre des Houston Rockets, surnommé "The Beard" ?
 nationalite:
   - "États-Unis"
-metier:
-  - "joueur"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Star contemporaine de la NBA, Harden revient par ses récompenses, ses équipes, ses records et ses transferts."

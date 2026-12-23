@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "physicien"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Nobel français de physique, Cohen-Tannoudji est important en physique quantique mais reste peu connu du grand public."

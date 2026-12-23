@@ -21,8 +21,6 @@ questions:
   - En 1810, quel ministre de la Police fut disgrâcié pour avoir parlé avec la Grande-Bretagne ?
 nationalite:
   - "France"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Fouché constitue une figure intéressante de la Révolution, de la Terreur, de l’Empire et de la police politique, mais reste moins connu du grand public."

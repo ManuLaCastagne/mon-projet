@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Un film de James Mangold qui évoque la compétition automobile.
 pays:
-  - "France"
   - "États-Unis"
+  - "France"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film récent et populaire, utile pour des questions sur Le Mans, Ford, Ferrari, le sport automobile et ses acteurs."

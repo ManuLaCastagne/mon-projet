@@ -24,7 +24,6 @@ nationalite:
   - "Suisse"
 metier:
   - "océanographe"
-  - "inventeur"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jacques Piccard est un repère classique de l’exploration des abysses, mais ses angles de questionnement restent relativement concentrés."

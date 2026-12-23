@@ -21,12 +21,10 @@ indice_6 :
 questions:
  - En août, quelle grande figure de la révolution russe est assassinée au Mexique à l'instigation de Staline ?
 nationalite:
-  - "Mexique"
   - "Russie"
-  - "Russie soviétique"
+  - "Mexique"
 metier:
   - "révolutionnaire"
-  - "politique"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Trotski est une figure majeure de la Révolution russe, de l’Armée rouge, du marxisme et de la rivalité avec Staline."

@@ -24,7 +24,6 @@ nationalite:
   - "France"
 metier:
   - "économiste"
-  - "professeur"
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Jean Tirole est un économiste français connu grâce au Nobel, mais ses thèmes restent moins fréquents et moins accessibles dans les quiz généralistes."

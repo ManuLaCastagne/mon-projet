@@ -22,11 +22,6 @@ indice_6:
   - Le Deuxième Souffle de Jean-Pierre Melville
 questions:
   - En 1955, quel acteur interprète l'époux de Véra Clouzot et l'amant de Simone Signoret dans le film "Les Diaboliques"?
-nationalite:
-  - "France"
-metier:
-  - "acteur"
-identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Acteur classique du cinéma français, notamment grâce aux Diaboliques et à sa carrière théâtrale, mais aujourd'hui moins connu du grand public.
 revue_claude: 2026-11-24

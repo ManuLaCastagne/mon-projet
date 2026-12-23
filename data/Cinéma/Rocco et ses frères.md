@@ -25,8 +25,8 @@ questions:
 realisateur:
   - "[[Luchino Visconti]]"
 pays:
-  - "France"
   - "Italie"
+  - "France"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique important du néoréalisme italien et de la filmographie de Visconti, mais relativement spécialisé dans les quiz généralistes."

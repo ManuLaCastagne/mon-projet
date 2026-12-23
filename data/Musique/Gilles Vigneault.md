@@ -26,7 +26,7 @@ nationalite:
   - "Canada"
 metier:
   - "poète"
-  - "auteur-compositeur"
+  - "auteur-compositeur-interprète"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grande figure de la chanson et de la littérature québécoises, utile pour plusieurs questions francophones mais moins centrale au niveau mondial."

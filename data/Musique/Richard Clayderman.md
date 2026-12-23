@@ -26,8 +26,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "musical"
   - "pianiste"
+  - "musicien"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Pianiste connu internationalement pour Ballade pour Adeline, mais dont les usages en quiz restent concentrés sur ce succès."

@@ -25,8 +25,6 @@ questions:
  - Dans les années 90, quelle artiste stéphanoise fit de son corps le matériau de son travail à travers différentes opérations de chirurgie esthétique?
 nationalite:
   - "France"
-metier:
-  - "artiste"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Orlan est une artiste contemporaine marquante pour l'art corporel et la performance, mais demeure une référence spécialisée."

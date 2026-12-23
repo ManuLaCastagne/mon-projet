@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "ministre"
-  - "catholique"
+  - "évêque"
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Conseiller principal de Louis XV, Fleury éclaire la régence et la politique française du XVIIIe siècle, mais reste une figure peu connue."

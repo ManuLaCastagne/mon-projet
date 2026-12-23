@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - Quel compositeur d'origine grecque a utilisé des procédés mathématiques pour composer son oeuvre "Metastasis"...
 nationalite:
-  - "France"
   - "Grèce"
+  - "France"
 metier:
   - "architecte"
   - "compositeur"

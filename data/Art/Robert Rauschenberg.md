@@ -23,10 +23,9 @@ indice_6:
 questions:
   - En 1952, quel artiste américain, célèbre pour ses "combine paintings", participe au 1er happening historique au Black Mountain College ?
 nationalite:
-  - "Allemagne"
   - "États-Unis"
+  - "Allemagne"
 metier:
-  - "artiste"
   - "peintre"
 identite: a_verifier
 culture_g_score: 67

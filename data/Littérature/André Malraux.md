@@ -24,7 +24,7 @@ nationalite:
   - "France"
 metier:
   - "résistant"
-  - "politique"
+  - "écrivain"
 identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Malraux relie littérature, guerre, politique, art, archéologie et gaullisme, ce qui en fait une référence très transversale."

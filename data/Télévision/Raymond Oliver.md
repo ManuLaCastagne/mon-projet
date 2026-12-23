@@ -22,8 +22,6 @@ questions:
  - De 1954 à 1968, à la télévision, quel chef réputé présentait "Art et magie de la cuisine" aux côtés de Catherine Langeais ?
 nationalite:
   - "France"
-metier:
-  - "chef"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pionnier de la cuisine télévisée et grand chef français, intéressant à la croisée de la gastronomie et de l’histoire des médias."

@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - 1991. Film de T. Angelopoulos avec Jeanne Moreau et Marcello Mastroianni dont le titre comporte le nom d'un oiseau ?
 pays:
-  - "France"
   - "Grèce"
-  - "Italie"
+  - "France"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Œuvre estimée de Theo Angelopoulos, mais très spécialisée et peu rentable pour un joueur généraliste non cinéphile."

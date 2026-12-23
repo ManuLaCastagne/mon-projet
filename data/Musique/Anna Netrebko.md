@@ -23,8 +23,8 @@ indice_6 :
 questions:
  - En 2020, aux Victoires de la musique classique, à quelle soprano russe a-t-on décerné une victoire d'honneur pour l'ensemble...
 nationalite:
-  - "Autriche"
   - "Russie"
+  - "Autriche"
 metier:
   - "chanteuse"
   - "lyrique"

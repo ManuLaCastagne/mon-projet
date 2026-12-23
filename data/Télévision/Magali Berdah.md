@@ -21,8 +21,6 @@ indice_6 :
   - autobiographie Ma vie en réalité
 nationalite:
   - "France"
-metier:
-  - "agent"
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Personnalité récente de l'influence et de la téléréalité, dont la notoriété médiatique ne se traduit pas encore par une forte rentabilité quiz."

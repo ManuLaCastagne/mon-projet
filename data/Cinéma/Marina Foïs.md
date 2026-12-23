@@ -18,11 +18,6 @@ indice_5 :
   - 30 ans de carrière
 indice_6 : 
   - Le petit locataire
-nationalite:
-  - "France"
-metier:
-  - "actrice"
-identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice française populaire grâce aux Robins des Bois et à quelques films, mais d’importance générale modérée."
 revue_claude: 2026-11-24

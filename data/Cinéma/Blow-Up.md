@@ -21,8 +21,8 @@ indice_6 :
 realisateur:
   - "[[Michelangelo Antonioni]]"
 pays:
-  - "Italie"
   - "Royaume-Uni"
+  - "Italie"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre importante d’Antonioni et du cinéma moderne, mobilisable autour de la Palme d’or, du Swinging London et de son intrigue photographique."

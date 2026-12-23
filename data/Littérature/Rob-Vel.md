@@ -23,7 +23,6 @@ indice_6 :
 nationalite:
   - "France"
 metier:
-  - "créateur"
   - "dessinateur"
 identite: a_verifier
 culture_g_score: 52

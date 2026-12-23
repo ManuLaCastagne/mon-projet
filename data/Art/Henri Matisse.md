@@ -27,7 +27,7 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
+  - "sculpteur"
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Matisse est une figure fondamentale de l’art moderne, avec le fauvisme, la peinture, les papiers découpés, Jazz et de nombreuses œuvres célèbres."

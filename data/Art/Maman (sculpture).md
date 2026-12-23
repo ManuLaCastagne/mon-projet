@@ -26,7 +26,6 @@ questions:
 pays:
   - "Canada"
   - "Espagne"
-  - "Japon"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Sculpture contemporaine très reconnaissable, utile pour Louise Bourgeois, l’art public et le thème de l’araignée, mais à angles limités."

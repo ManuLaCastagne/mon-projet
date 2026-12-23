@@ -24,8 +24,6 @@ questions:
  - Quelle femme de lettres américaine, disparue en 1995, est l'auteure des romans "Monsieur Ripley" et "L'Inconnu du Nord-Express" ?
 nationalite:
   - "États-Unis"
-metier:
-  - "écrivaine"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure importante du roman noir, reliée à Tom Ripley, Hitchcock, Carol et plusieurs adaptations cinématographiques."

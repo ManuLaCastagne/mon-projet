@@ -23,9 +23,8 @@ indice_6 :
 questions:
  - Qui se déroule dans un collège paramilitaire, qui me valut la notoriété.  Me racontant en partie dans "La Tante Julia et le scribrouillard", prix Nobel en 2010, je suis...
 nationalite:
-  - "Espagne"
   - "Pérou"
-  - "République dominicaine"
+  - "Espagne"
 metier:
   - "romancier"
   - "essayiste"

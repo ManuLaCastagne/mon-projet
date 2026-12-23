@@ -20,8 +20,6 @@ indice_6:
   - Keffieh
 nationalite:
   - "État de Palestine"
-metier:
-  - "politique"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Leader palestinien incontournable pour comprendre le conflit israélo-palestinien, l’OLP, les accords d’Oslo et la diplomatie internationale.

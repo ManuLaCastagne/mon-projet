@@ -24,7 +24,7 @@ questions:
  - Ayant tour à tour été serviteur d'un cardinal italien, soldat lors de la bataille de Lépante et prisonnier au bagne d'Alger, quelle vie, je suis considéré comme la figure majeure de la littérature espagnole.  Ayant publié les "Nouvelles exemplaires" en 1613, je suis l'auteur de "Don Quichotte de la Manche", "Don Quixote de la Mancha".
  - Dans la pièce "La Vie est "un songe", quel auteur espagnol du 17e...
 nationalite:
-  - "couronne de Castille"
+  - "Espagne"
 metier:
   - "soldat"
   - "écrivain"

@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "peintre"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Sérusier est un repère utile pour le mouvement nabi, Gauguin, Le Talisman et l'évolution de la peinture française moderne."

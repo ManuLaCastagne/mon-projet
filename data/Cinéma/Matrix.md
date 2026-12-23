@@ -19,8 +19,8 @@ indice_5 :
 indice_6 : 
   - Wachowski
 pays:
-  - "Australie"
   - "États-Unis"
+  - "Australie"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Film emblématique abordable par la science-fiction, la philosophie, les effets spéciaux, ses acteurs et ses répliques."

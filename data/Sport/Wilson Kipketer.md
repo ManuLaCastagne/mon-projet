@@ -21,10 +21,9 @@ indice_6 :
 questions:
  - Entre 95 et 99, quel athlète danois d'origine kenyane a remporté trois titres de champion du monde du 800m ?
 nationalite:
-  - "royaume de Danemark"
+  - "Danemark"
 metier:
   - "athlète"
-  - "coureur"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Coureur de 800 mètres important historiquement, mais connu surtout des amateurs d’athlétisme."

@@ -18,12 +18,6 @@ indice_5 :
   - Platane
 indice_6 : 
   - Comédies télévisées
-nationalite:
-  - "France"
-metier:
-  - "comique"
-  - "humoriste"
-identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Humoriste et acteur populaire, associé à Éric et Ramzy, H, Canal+ et plusieurs productions françaises."
 revue_claude: 2026-11-30

@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "pianiste"
-  - "auteur-compositeur"
+  - "auteur-compositeur-interprète"
+  - "compositeur"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Compositeur central de la variété française, régulièrement associé à France Gall, Starmania, ses tubes et l’histoire de la chanson des années 1970-1980."

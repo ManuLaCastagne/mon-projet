@@ -27,7 +27,6 @@ nationalite:
   - "France"
 metier:
   - "sculpteur"
-  - "artiste"
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Sculpteur significatif de la Troisième République, Dalou est surtout utile pour quelques œuvres monumentales et l’histoire de la sculpture française."

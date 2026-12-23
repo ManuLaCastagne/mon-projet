@@ -23,7 +23,7 @@ indice_6:
 nationalite:
   - "France"
 metier:
-  - "acteur"
+  - "actrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Figure centrale du cinéma français, première Française oscarisée et épouse d’Yves Montand, elle offre de nombreux repères réutilisables.

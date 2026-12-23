@@ -21,8 +21,8 @@ indice_5:
 indice_6:
   - Business class
 nationalite:
-  - "Espagne"
   - "Suisse"
+  - "Espagne"
 metier:
   - "romancier"
   - "écrivain"

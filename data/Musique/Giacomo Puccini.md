@@ -5,7 +5,6 @@ tags:
 date: 1896
 nationalite:
   - "Italie"
-  - "grand-duché de Toscane"
 metier:
   - "compositeur"
 identite: a_verifier

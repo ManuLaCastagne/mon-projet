@@ -20,12 +20,6 @@ indice_5 :
   - comédienne américaine
 indice_6 : 
   - Le Lauréat
-nationalite:
-  - "États-Unis"
-metier:
-  - "actrice"
-  - "réalisateur"
-identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Actrice majeure du cinéma américain, facilement associée à Mrs. Robinson, à l’Oscar et à Mel Brooks."
 revue_claude: 2026-11-24

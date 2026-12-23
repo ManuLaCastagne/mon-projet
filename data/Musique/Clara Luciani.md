@@ -26,7 +26,6 @@ nationalite:
   - "France"
 metier:
   - "chanteuse"
-  - "compositrice"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteuse contemporaine connue pour La Grenade et ses récompenses, mais encore peu incontournable et surtout limitée à la variété francophone récente."
