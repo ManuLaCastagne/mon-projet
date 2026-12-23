@@ -7,7 +7,7 @@ tags:
 date:
   - 1948/07/06
 debut: 1948
-fin: 
+fin: 2026
 indice_1 : 
   - Le Petit Lieutenant
 indice_2 : 
@@ -30,6 +30,7 @@ identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande actrice française liée aux César, au cinéma de Truffaut et à Johnny Hallyday, mais moins universelle que les figures centrales du cinéma."
 revue_claude: 2026-11-24
+actualite: 2026
 ---
 ![Image de Nathalie Baye](https://upload.wikimedia.org/wikipedia/commons/8/80/BAYE_Nathalie-24x30-1994.jpg)
 
@@ -40,6 +41,8 @@ Quelle actrice joue Joëlle, la scripte, dans [[La Nuit américaine]] de [[Fran�
 Quelle actrice a reçu le César de la meilleure actrice en 1983 pour [[La Balance]] puis en 2006 pour [[Le Petit Lieutenant]] ?
 
 Quelle actrice a partagé la vie de [[Johnny Hallyday]] de 1982 à 1986, avec qui elle a eu [[Laura Smet]] ?
+
+Quelle actrice aux quatre César, mère de [[Laura Smet]], meurt le 17 avril 2026 à Paris, à 77 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

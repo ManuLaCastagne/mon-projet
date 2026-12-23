@@ -7,7 +7,7 @@ tags:
 date:
   - 1951/06/08
 debut: 1951
-fin: 
+fin: 2026
 indice_1 : 
   - Total Eclipse of the Heart
 indice_2 : 
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteuse identifiée par plusieurs tubes internationaux, mais dont les autres angles restent relativement limités."
+actualite: 2026
 ---
 ![Image de Bonnie Tyler](https://upload.wikimedia.org/wikipedia/commons/b/b9/Bonnie_Tyler%2C_ESC2013_press_conference_02_%28cropped%29.jpg)
 
@@ -39,6 +40,8 @@ Quel artiste a représenté le [[Royaume-Uni]] à l'[[Eurovision]] en 2013 avec 
 Qui est la chanteuse galloise qui a sorti le succès mondial "Total Eclipse of the Heart" en 1983 ?
 
 Quelle chanteuse a collaboré avec [[Meat Loaf]] sur le single "Holding Out for a Hero" en 1984 ? <!-- score: 3 -->
+
+Quelle chanteuse galloise à la voix rauque, révélée en 1977 par « It's a Heartache », meurt le 8 juillet 2026 dans un hôpital du Portugal, à 75 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 
