@@ -113,17 +113,23 @@ ou impossible (raison).
 
 ## Indices de « Qui suis-je ? » (CM-050)
 
-Le jeu « Qui suis-je ? » révèle les clés `indice_1` à `indice_6` de l'en-tête **dans l'ordre**. Ils doivent aller du plus
-vague au plus précis, et aucun ne doit donner la réponse avant les derniers. Règle : on **permute**, on ne réécrit pas.
+**Règle révisée le 23/12/2026 (CM-079, revue d'usage du PO)** : un indice vague (« peintre de l'élégance mélancolique »)
+n'élimine rien et rend le jeu frustrant. Chaque indice doit être **précis**, et ils vont **du plus difficile au plus
+facile**, comme à la télévision : d'abord un fait rare mais décisif, à la fin le classique que tout le monde connaît
+(œuvre la plus célèbre, nom d'un proche). Le jeu ouvre désormais la partie sur la fiche d'identité (CM-078 : nationalité,
+métier, année et lieu de naissance) ; les indices ne la répètent pas. Le jeu révèle `indice_1` à `indice_6` dans l'ordre,
+en remontant toutefois ceux que les questions de la fiche ne citent pas. Règle : on **permute**, on ne réécrit pas.
 Aucun indice n'est modifié, ajouté ni supprimé ; le module `indices.py` le garantit (le reste de la fiche est conservé à l'octet près).
 
 - Signalement `- [indice] Thème/Fiche · « indice N trop révélateur : … »` (`indices.lire(ligne)`) : appliquer
   `indices.mettre_en_dernier(texte, indice)`, sans recherche web. Ces lignes ne comptent pas dans les 100 questions
   d'un lot et passent dans la même PR que les fiches du lot. Si l'indice n'est plus dans la fiche, le dire dans le ticket.
-- Lot ordinaire : pour chaque fiche traitée, relire ses indices et, s'ils ne vont pas du vague au précis, appliquer
-  `indices.reordonner(texte, ordre)`. En tête, les indices génériques (domaine, époque, pays, métier) ; à la fin, ceux qui
-  désignent presque à coup sûr la réponse (nom d'un proche, œuvre la plus célèbre, mot du nom de la fiche). Aucune recherche
-  web pour cela : c'est un tri à la lecture. Dans le doute, laisser l'ordre tel quel.
+- Lot ordinaire : pour chaque fiche traitée, relire ses indices et, s'ils ne vont pas du plus difficile au plus facile,
+  appliquer `indices.reordonner(texte, ordre)`. En tête, les faits précis mais peu connus (une œuvre secondaire, un lieu,
+  une date, un élève, un prix) ; à la fin, ceux qui désignent presque à coup sûr la réponse (nom d'un proche, œuvre la plus
+  célèbre, mot du nom de la fiche). Un indice générique (domaine, époque, pays, métier) répète la fiche d'identité : il
+  passe en dernier parmi les difficiles, et se signale au PO s'il n'apporte rien. Aucune recherche web pour cela : c'est un
+  tri à la lecture. Dans le doute, laisser l'ordre tel quel.
 - Compte rendu : nombre de fiches réordonnées dans le commentaire du lot.
 
 ## Listes = tiroirs du jeu (CM-055, décision du PO du 06/12/2026)
@@ -387,7 +393,7 @@ Chaque nuit, après les signalements, le nettoyage, la veille et les questions l
    - description : au moins 400 caractères, avec les personnes, dates et œuvres clés (pour un film : réalisateur,
      acteurs principaux, année, distinctions) ; liens conformes à CM-060 (pas de pays ni de grande ville-dimension,
      pas de lien vers une année ni vers la fiche elle-même) ;
-   - indices : les 6, du plus vague au plus précis, sans le nom (`indices.py`).
+   - indices : les 6, précis, du plus difficile au plus facile, sans le nom ni la fiche d'identité (`indices.py`, CM-079).
 4. `python3 -I <outillage>/fiches_pauvres.py completer data/<fiche>.md …` : pose `fiche_complete` et `revue_claude`
    seulement si les critères sont remplis ; une fiche refusée reste à reprendre la nuit suivante.
 5. Compte rendu dans la demande de fusion : fiches complétées, refus et raisons, doublons repérés.
