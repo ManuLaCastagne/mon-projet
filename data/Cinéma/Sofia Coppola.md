@@ -26,7 +26,8 @@ culture_g_score: 80
 culture_g_justification: "Réalisatrice et scénariste reconnue, interrogée à la fois pour ses films, son Oscar, Cannes et sa filiation avec Coppola."
 revue_claude: 2026-12-03
 ---
-![Image de Sofia Coppola](https://upload.wikimedia.org/wikipedia/commons/5/5d/Sofia_Coppola_1999.jpg)
+![Image de Sofia Coppola](https://upload.wikimedia.org/wikipedia/commons/c/c5/Sofia_Coppola_and_Marc_Jacobs-3157.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5d/Sofia_Coppola_1999.jpg -->
 
 ###### Questions
 

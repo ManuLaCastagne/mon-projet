@@ -22,6 +22,8 @@ culture_g_justification: "Actrice française reconnue et césarisée, mais princ
 revue_claude: 2026-12-21
 actualite: 2026
 ---
+![Image de Léa Drucker](https://upload.wikimedia.org/wikipedia/commons/5/5c/L%C3%A9a_Drucker_2013.jpg)
+
 ![Image de Léa Drucker]()
 
 ###### Questions

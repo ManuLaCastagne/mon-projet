@@ -27,7 +27,8 @@ culture_g_score: 84
 culture_g_justification: "Acteur très populaire en France, mémorable par Les Gendarmes, La Cage aux folles et une carrière extrêmement prolifique."
 revue_claude: 2026-12-07
 ---
-![Image de Michel Galabru](https://upload.wikimedia.org/wikipedia/commons/e/eb/Michel_Galabru.jpg)
+![Image de Michel Galabru](https://upload.wikimedia.org/wikipedia/commons/9/9d/Michel_Galabru%2C_1966%2C_Studio_Harcourt.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/eb/Michel_Galabru.jpg -->
 
 ###### Questions
 

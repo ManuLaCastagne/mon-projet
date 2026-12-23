@@ -21,7 +21,7 @@ indice_6:
   - Deux jours
 culture_g_score: 80
 culture_g_justification: "Actrice française oscarisée et internationale, très rentable pour La Môme, Nolan, Hollywood et les récompenses."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-23
 ---
 
 ![Image de Marion Cotillard](https://upload.wikimedia.org/wikipedia/commons/5/59/Marion_Cotillard_at_2019_Cannes.jpg)
@@ -30,9 +30,9 @@ revue_claude: 2026-12-03
 
 Quelle actrice française, ayant entamé en 2009 une carrière hollywoodienne avec le film "[[Public Enemies]]" est également à l'affiche de "[[The Immigrant]]" ? <!-- score: 3 -->
 
-Dans quel film de [[Christopher Nolan]], sorti en 2010, a-t-elle interprété le personnage complexe de [[Mal Cobb]] qui évolue dans les rêves ?
+Quelle actrice française seconde [[Leonardo DiCaprio]] dans « [[Inception]] », film de [[Christopher Nolan]] sorti en 2010 ?
 
-Dans le film [[La Môme]] quelle actrice a reçu l'[[Oscar de la meilleure actrice]] en 2008, faisant d'elle la première actrice française à remporter cet Oscar pour un film entièrement en langue française ?
+Quelle actrice reçoit en 2008 l'[[Oscar de la meilleure actrice]] pour « [[La Môme]] », une première pour une Française dans un film en langue française ?
 
 ###### Description
 
@@ -47,3 +47,7 @@ En 2012, elle a été saluée pour sa performance dans le film "[[De rouille et 
 ###### Archives questions
 
 Dans quel clip, réalisé par [[David Bowie]] en 2013, est-elle apparue aux côtés de l'artiste, mêlant musique et cinéma d'une manière audacieuse ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel film de [[Christopher Nolan]], sorti en 2010, a-t-elle interprété le personnage complexe de [[Mal Cobb]] qui évolue dans les rêves ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans le film [[La Môme]] quelle actrice a reçu l'[[Oscar de la meilleure actrice]] en 2008, faisant d'elle la première actrice française à remporter cet Oscar pour un film entièrement en langue française ? <!-- cm003 remplacée 2026-11-23 -->

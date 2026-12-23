@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 100
 culture_g_justification: "Figure universelle du cinéma hollywoodien, particulièrement rentable grâce à Hitchcock, aux comédies romantiques, aux films d’aventure et à son identité de star."
 creation: cm033
-revue_claude: 2026-12-22
+revue_claude: 2026-12-23
 ---
 
 ###### Questions

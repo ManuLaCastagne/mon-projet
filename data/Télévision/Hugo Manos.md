@@ -21,6 +21,7 @@ indice_6 :
   - relation avec les médias
 culture_g_score: 20
 culture_g_justification: "Chroniqueur et influenceur récent principalement connu d'un public de téléréalité, avec une faible rentabilité en culture générale."
+revue_claude: 2026-12-23
 ---
 ![Image de Hugo Manos]()
 
@@ -28,9 +29,9 @@ culture_g_justification: "Chroniqueur et influenceur récent principalement conn
 
 Quel influenceur et chroniqueur de télévision est en couple avec [[Laurent Ruquier]] depuis 2018 ?
 
-Quel candidat a été révélé au public grâce à l'émission de télé-réalité [[Les Anges]] en 2018 ? <!-- score: 4 -->
+Quel influenceur devient en 2017 le parrain des candidats des « Vacances des anges 2 », sur [[NRJ12]] ?
 
-Quel ancien entraîneur de sport, maintenant chroniqueur sur [[TPMP People]], est connu pour être un proche collaborateur de [[NT1]] ?
+Quel entrepreneur, créateur en 2016 de salles de fitness d'électrostimulation, devient début 2022 chroniqueur de l'émission « [[TPMP People]] » ?
 
 ###### Description
 
@@ -41,3 +42,9 @@ Avant de rejoindre cette célèbre émission, [[Hugo Manos]] était connu pour a
 Fait étonnant peu connu : en 2002, [[Hugo Manos]] a été couronné "Mr. Gay Europe", ce qui a marqué le début de sa notoriété publique dans le milieu LGBTQ+. 
 
 En dehors de ses apparitions télévisuelles, [[Hugo Manos]] est également entrepreneur et a fondé une entreprise de conseil en image et communication.
+
+###### Archives questions
+
+Quel ancien entraîneur de sport, maintenant chroniqueur sur [[TPMP People]], est connu pour être un proche collaborateur de [[NT1]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel candidat a été révélé au public grâce à l'émission de télé-réalité [[Les Anges]] en 2018 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -26,7 +26,7 @@ culture_g_score: 60
 culture_g_justification: "Chanteur francophone identifié par Parce qu’on vient de loin et son parcours rwandais, mais d’une portée plus limitée que les grands classiques de la chanson."
 questions_tv_archivees:
   - Quel corvidé voisin du corbeau peut être "noir" ou "mantelé" ?
-revue_claude: 2026-11-25
+revue_claude: 2026-12-23
 ---
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/d/df/Pierre_Corneille_Lemaire_Louvre.jpg -->
 
@@ -34,7 +34,7 @@ revue_claude: 2026-11-25
 
 Quel chanteur d'origine rwandaise a remporté en 2005 le NRJ Music Award du clip de l'année pour « [[Parce qu'on vient de loin (chanson)|Parce qu'on vient de loin]] » ?
 
-Quel artiste a composé la chanson « Parce qu'on vient de loin », sortie en 2002, qui raconte son parcours et son exil ?
+Quel artiste, né en 1977 à [[Fribourg-en-Brisgau]] de parents rwandais, survit au génocide des Tutsis en 1994 avant de s'installer à [[Montréal]] ?
 
 Quel chanteur a composé « Il était temps », chanson défendue par [[Virginie Pouchain]] pour la France au Concours Eurovision 2006 à [[Athènes]] ?
 
@@ -53,6 +53,8 @@ La même année, il participe au single caritatif « [[L'Or de nos vies]] » de 
 Quel chanteur d'origine rwandaise a remporté le NRJ Music Award de la Révélation francophone en 2005 ? <!-- cm034 corrigée 2026-11-25 -->
 
 Qui a participé en 2006 à la tournée « [[Night of the Proms]] », combinant musique pop et musique classique ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel artiste a composé la chanson « Parce qu'on vient de loin », sortie en 2002, qui raconte son parcours et son exil ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

@@ -24,16 +24,17 @@ indice_6:
   - Influence blues
 culture_g_score: 84
 culture_g_justification: "Membre fondateur des Rolling Stones, figure incontournable du rock, exploitable par le groupe, ses riffs, sa carrière et la culture musicale des années 1960."
+revue_claude: 2026-12-23
 ---
 ![Image de Keith Richards](https://upload.wikimedia.org/wikipedia/commons/d/d5/Keith_Richards_and_Ron_Finestone.jpg)
 
 ###### Questions
 
-Quel cofondateur et guitariste des Stones a donné le prénom de Dandelion à la fille qu'il a eue en 1972 avec la mannequin [[Anita Pallenberg]] ? (C'est drôle car il a appelé sa fille Pissenlit. Ca ne l'a pas trop fait rire car elle a changé son prénom après. Elle l'a échangé, troqué pour celui d'Angela.)
+Quel guitariste des [[Rolling Stones]] a eu en 1972 avec [[Anita Pallenberg]] une fille prénommée Dandelion ?
 
 Quel guitariste des [[The Rolling Stones|Rolling Stones]], né à [[Dartford]] le 18 décembre 1943, forme avec [[Mick Jagger]] le duo de compositeurs surnommé « The Glimmer Twins » ?
 
-Quel membre des [[Rolling Stones]] a inspiré le célèbre personnage du capitaine [[Jack Sparrow]] incarné par [[Johnny Depp]] dans le film [[Pirates des Caraïbes]] ?
+De quel membre des [[The Rolling Stones|Rolling Stones]] [[Johnny Depp]] s'inspire-t-il pour l'accoutrement du capitaine [[Jack Sparrow]] ?
 
 Quel musicien a joué Teague Sparrow, père du célèbre pirate, dans ''[[Pirates des Caraïbes : Jusqu'au bout du monde]]'' en 2007 ?
 
@@ -64,3 +65,7 @@ En plus de sa carrière musicale, [[Keith Richards]] a exploré le monde du cin�
 Quel célèbre guitariste des [[Rolling Stones]] a survécu en 1965 à un accident où il a été électrocuté en touchant son micro lors d'un concert à [[Madison Square Garden]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel guitariste légendaire aurait, selon la légende, inhalé les cendres de son père mélangées avec de la cocaïne en 2002 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre des [[Rolling Stones]] a inspiré le célèbre personnage du capitaine [[Jack Sparrow]] incarné par [[Johnny Depp]] dans le film [[Pirates des Caraïbes]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel cofondateur et guitariste des Stones a donné le prénom de Dandelion à la fille qu'il a eue en 1972 avec la mannequin [[Anita Pallenberg]] ? (C'est drôle car il a appelé sa fille Pissenlit. Ca ne l'a pas trop fait rire car elle a changé son prénom après. Elle l'a échangé, troqué pour celui d'Angela.) <!-- cm003 remplacée 2026-11-23 -->

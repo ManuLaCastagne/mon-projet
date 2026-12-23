@@ -27,7 +27,8 @@ questions:
 culture_g_score: 93
 culture_g_justification: "Comédie fantastique culte, identifiable par ses personnages, sa chanson, ses suites et son influence durable sur la culture populaire."
 ---
-![Image de SOS Fantômes](https://upload.wikimedia.org/wikipedia/commons/5/57/Ghostbusters_%28franchise_text_logo%29.svg)
+![Image de SOS Fantômes](https://upload.wikimedia.org/wikipedia/commons/3/34/Ghostbusters_1984_Cast_Collage_2.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/57/Ghostbusters_%28franchise_text_logo%29.svg -->
 
 ###### Questions
 

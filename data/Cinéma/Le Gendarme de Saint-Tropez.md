@@ -24,13 +24,13 @@ questions:
  - En 1964, dans quel film de Jean Girault se déroulant dans le Var Louis de Funès incarne-t-il...
 culture_g_score: 81
 culture_g_justification: "Classique populaire du cinéma comique français, fortement associé à Louis de Funès, à Cruchot et à une série de films célèbres."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-23
 ---
 ![[Pasted image 20261222134133.png]]
 
 ###### Questions
 
-Quel film sorti en 1964 a propulsé [[Louis de Funès]] au rang de star grâce à son rôle de [[gendarme]] dans une célèbre station balnéaire ? 
+Quel film comique de [[Jean Girault]], imaginé par [[Richard Balducci]], sort en 1964 avec [[Louis de Funès]] ?
 
 Dans quel film de 1964 le maréchal des logis-chef Ludovic Cruchot est-il muté sur la [[Côte d'Azur]] ?
 
@@ -43,3 +43,5 @@ Le [[Le Gendarme de Saint-Tropez]] est un film comique français réalisé par [
 Dans quel film retrouve-t-on le personnage iconique de [[Cruchot]], interprété avec brio par un acteur français de [[comédie]], vivant des aventures dans une ville côtière mythique de [[Provence-Alpes-Côte d'Azur]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel long métrage, réalisé par [[Jean Girault]], présente une scène culte où les personnages jouent de la [[musique]] avec des tapettes à mouche ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film sorti en 1964 a propulsé [[Louis de Funès]] au rang de star grâce à son rôle de [[gendarme]] dans une célèbre station balnéaire ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,7 +26,8 @@ culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre du cinéma muet, très rentable pour les questions sur Buster Keaton, le burlesque, le rail et la guerre de Sécession."
 revue_claude: 2026-12-03
 ---
-![Image de Le Mécano de la Générale](https://upload.wikimedia.org/wikipedia/commons/0/08/Cin%C3%A9-concert_-_Accompagnement_par_le_Quatuor_Prima_Vista_du_film_silencieux_%22Le_M%C3%A9cano_de_la_G%C3%A9n%C3%A9rale%22_%28The_General_%281926%29%29.jpg)
+![Image de Le Mécano de la Générale](https://upload.wikimedia.org/wikipedia/commons/0/0d/The_General%2C_front.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/08/Cin%C3%A9-concert_-_Accompagnement_par_le_Quatuor_Prima_Vista_du_film_silencieux_%22Le_M%C3%A9cano_de_la_G%C3%A9n%C3%A9rale%22_%28The_General_%281926%29%29.jpg -->
 
 ###### Questions
 

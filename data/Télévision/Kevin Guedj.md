@@ -21,6 +21,7 @@ indice_6 :
   - Sud de la France
 culture_g_score: 24
 culture_g_justification: "Candidat de téléréalité principalement connu des amateurs du genre, sans réelle portée dans les quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Kevin Guedj]()
 
@@ -29,8 +30,6 @@ culture_g_justification: "Candidat de téléréalité principalement connu des a
 Quel candidat a été révélé par l'émission [[Les Marseillais]] en 2015 avant de devenir une personnalité incontournable de la télé-réalité française ?
 
 Quel membre emblématique de [[Les Guedj]], couple iconique de la télé-réalité, s'est marié avec [[Carla Moreau]] en 2020 ?
-
-Quel ancien participant des [[Marseillais]] a publié sa propre émission intitulée [[La Mif]] en 2022 pour partager sa vie de famille avec le public ?
 
 ###### Description
 
@@ -41,3 +40,7 @@ Il s'est rapidement distingué par sa relation tumultueuse avec [[Carla Moreau]]
 Un fait étonnant à propos de [[Kevin Guedj]] est qu'il détient le record d'avoir participé à plus de dix saisons d'affilée des "Marseillais", ce qui en fait l'un des candidats les plus présents dans cette émission. 
 
 En dehors de la télé-réalité, [[Kevin Guedj]] a tenté d'entreprendre dans la restauration en ouvrant un restaurant à Marseille en 2017, bien que son aventure culinaire n'ait pas été pérenne sur le long terme.
+
+###### Archives questions
+
+Quel ancien participant des [[Marseillais]] a publié sa propre émission intitulée [[La Mif]] en 2022 pour partager sa vie de famille avec le public ? <!-- cm003 archivée 2026-11-23 -->

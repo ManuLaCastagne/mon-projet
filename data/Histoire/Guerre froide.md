@@ -23,7 +23,8 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Période incontournable des quiz, reliant géopolitique, idéologies, crises, conquête spatiale, espionnage et histoire contemporaine."
 ---
-![Image de Guerre froide](https://upload.wikimedia.org/wikipedia/commons/9/9e/Guerre_froide_band_klub_1.jpg)
+![Image de Guerre froide](https://upload.wikimedia.org/wikipedia/commons/d/dc/Carte_guerre_froide_europe.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9e/Guerre_froide_band_klub_1.jpg -->
 
 ###### Questions
 

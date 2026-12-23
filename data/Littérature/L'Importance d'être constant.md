@@ -22,13 +22,13 @@ indice_6 :
   - Double vie
 culture_g_score: 77
 culture_g_justification: "Comédie majeure d’Oscar Wilde, souvent mobilisée en littérature et au théâtre, avec plusieurs angles autour de son auteur, de son intrigue et de son contexte."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-23
 ---
 ![Image de L'Importance d'être constant]()
 
 ###### Questions
 
-Quel est le titre de la pièce de théâtre comique écrite par [[Oscar Wilde]], représentée pour la première fois en [[1895]] à Londres, qui traite des thèmes de la dualité et de l'identité?
+Quelle comédie d'[[Oscar Wilde]], créée à Londres en 1895, repose sur un quiproquo autour du prénom du frère imaginaire de Jack ?
 
 Quelle comédie d'[[Oscar Wilde]] a été créée le 14 février [[1895]] au [[St James's Theatre]] ?
 
@@ -49,3 +49,5 @@ Né à [[Dublin]] en 1854, [[Wilde]] a écrit cette pièce à une période où s
 Quel est le nom de la dernière comédie écrite par [[Oscar Wilde]] qui se moque des conventions sociales de l'époque victorienne et a été jouée pour la première fois au [[St James's Theatre]] en février [[1895]]? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel est le titre de la célèbre œuvre d'[[Oscar Wilde]], souvent qualifiée de parfaite comédie de mœurs, qui a pour sous-titre [[A Trivial Comedy for Serious People]]? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de la pièce de théâtre comique écrite par [[Oscar Wilde]], représentée pour la première fois en [[1895]] à Londres, qui traite des thèmes de la dualité et de l'identité? <!-- cm003 remplacée 2026-11-23 -->

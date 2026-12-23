@@ -20,17 +20,17 @@ indice_6 :
   - CBGB
 culture_g_score: 72
 culture_g_justification: "Figure fondatrice du punk, à la fois musicienne, poète et écrivaine, permettant des questions sur plusieurs pans de la culture contemporaine."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-23
 ---
 ![Image de Patti Smith](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
 
 ###### Questions
 
-Quel est le nom de l'artiste qui a fusionné le punk rock et la poésie avec son album révolutionnaire "Horses" en [[1975]] ?
+Quelle chanteuse sort en 1975 son premier album, « Horses », produit par [[John Cale]] ?
 
-Qui est l'auteure du livre "[[Just Kids]]" qui raconte sa relation avec le photographe [[Robert Mapplethorpe]], publié en [[2010]] ?
+Quelle chanteuse publie fin 2010 « Just Kids », récit autobiographique de sa jeunesse avec le photographe [[Robert Mapplethorpe]] ?
 
-Quelle musicienne est entrée au [[Rock and Roll Hall of Fame]] en 2007 ?
+Quelle musicienne entre au [[Rock and Roll Hall of Fame]] en 2007 en jouant « Gimme Shelter » des [[Rolling Stones]] ?
 
 ###### Description
 
@@ -47,6 +47,12 @@ Elle a également été une fervente activiste, remportant le prestigieux [[Pola
 Quel musicien a été intronisé au [[Rock and Roll Hall of Fame]] en [[2007]] pour ses contributions marquantes à la musique rock et punk ? <!-- cm003 remplacée 2026-11-23 -->
 
 En 2010, quelle écrivaine a reçu quel prestigieux prix littéraire pour son ouvrage [[Just Kids]] ? <!-- fusion 2026-12-22 : reprise de « Patti Smith », écartée à la main -->
+
+Qui est l'auteure du livre "[[Just Kids]]" qui raconte sa relation avec le photographe [[Robert Mapplethorpe]], publié en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'artiste qui a fusionné le punk rock et la poésie avec son album révolutionnaire "Horses" en [[1975]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle musicienne est entrée au [[Rock and Roll Hall of Fame]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

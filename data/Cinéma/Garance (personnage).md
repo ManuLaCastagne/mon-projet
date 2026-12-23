@@ -24,13 +24,13 @@ questions:
  - En 1945, dans le film "Les Enfants du Paradis", à quel personnage incarné par Arletty doit-on la réplique  "vous avez la tête trop chaude pour moi, Pierre-François, et le coeur trop froid. Je crains les courants d'air." ?
 culture_g_score: 32
 culture_g_justification: "Le sujet désigne ici un élément précis lié au cinéma, trop ambigu et trop peu central pour constituer une priorité d'apprentissage."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-23
 ---
 ![Image de Garance (personnage)](https://upload.wikimedia.org/wikipedia/commons/4/40/Garance_2025-02-27_%28MODIS%29.jpg)
 
 ###### Questions
 
-Quel personnage des « [[Les Enfants du paradis]] » est aimé de Baptiste, de [[Frédérick Lemaître]] et de [[Lacenaire]] ?
+Quelle héroïne des « [[Les Enfants du paradis|Enfants du paradis]] » entame une liaison avec [[Frédérick Lemaître]] et est aimée du mime Baptiste ?
 
 ###### Description
 
@@ -45,3 +45,5 @@ Quel opéra du compositeur [[Carl Maria von Weber]], créé en 1821, comporte un
 Dans quelle série de romans de [[Frédéric Marchal]], publiée pour la première fois en 2014, l'héroïne s'appelle-t-elle [[Cinéma/Garance]] ? <!-- cm003 archivée 2026-11-23 -->
 
 Quelle plante tinctoriale a donné son nom au rouge des pantalons de l'infanterie française jusqu'en 1914 ? <!-- cm071 déplacée vers « Garance » 2026-12-22 : question sur la couleur -->
+
+Quel personnage des « [[Les Enfants du paradis]] » est aimé de Baptiste, de [[Frédérick Lemaître]] et de [[Lacenaire]] ? <!-- cm003 remplacée 2026-11-23 -->
