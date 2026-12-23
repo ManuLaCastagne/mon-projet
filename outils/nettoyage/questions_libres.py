@@ -64,9 +64,9 @@ def appliquer_fiche(texte: str, decisions: list[dict], date: str) -> tuple[str, 
     """→ (nouveau texte, erreurs). Aucune modification si une décision ne retrouve pas sa ligne."""
     erreurs = []
     lignes = texte.split("\n")
-    fin_entete = 0
+    fin_entete = -1  # fiche sans en-tête : on cherche dès la première ligne
     if lignes and lignes[0] == "---":
-        fin_entete = next((i for i in range(1, len(lignes)) if lignes[i] == "---"), 0)
+        fin_entete = next((i for i in range(1, len(lignes)) if lignes[i] == "---"), -1)
     premiere_section = next((i for i in range(fin_entete + 1, len(lignes)) if lignes[i].startswith("###### ")), len(lignes))
     a_retirer, nouvelles, archives = set(), [], []
     for d in decisions:

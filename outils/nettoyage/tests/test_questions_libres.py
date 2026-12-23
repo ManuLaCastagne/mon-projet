@@ -95,3 +95,8 @@ def test_principal(tmp_path):
     assert open("data/Cinéma/Le Daim.md", encoding="utf-8").read() == SANS
     assert ql.principal(["appliquer", "d.json", "--date", "2026-12-23"]) == 0
     assert "###### Questions" in open("data/Cinéma/Le Daim.md", encoding="utf-8").read()
+
+
+def test_fiche_sans_entete():
+    t, err = ql.appliquer_fiche("Question : Quel numéro pour le [[SAMU]] ?\n", [{"ligne": "Quel numéro pour le [[SAMU]] ?", "verdict": "deplacer"}], "2026-12-23")
+    assert not err and "###### Questions\n\nQuel numéro pour le [[SAMU]] ?" in t and t.index("###### Questions") < t.index("###### Archives questions")
