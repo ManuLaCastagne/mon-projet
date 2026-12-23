@@ -26,7 +26,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre du XVIIIe pictural créé les "[[Fêtes Galantes]]" ?
+Quel peintre du XVIIIe siècle a créé le genre pictural des [[Fêtes galantes]] ?
 
 Quel peintre né à Valenciennes présente en 1717 « [[Le Pèlerinage à l'île de Cythère]] » comme morceau de réception à l'Académie royale ? <!-- cm075 2026-12-23 -->
 
