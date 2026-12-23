@@ -6,5 +6,11 @@ date: 1996
 culture_g_score: 31
 culture_g_justification: "Ville allemande intéressante pour l’urbanisme durable, mais cette référence reste spécialisée et peu fréquente."
 ---
-Question : En 1996, dans quel pays le premier écoquartier du monde a-t-il été bâti ?
 
+###### Questions
+
+En 1996, dans quel pays le premier écoquartier du monde a-t-il été bâti ?
+
+###### Archives questions
+
+Question : En 1996, dans quel pays le premier écoquartier du monde a-t-il été bâti ? <!-- cm072 deplacer 2026-12-23 -->

@@ -17,8 +17,10 @@ questions:
 culture_g_score: 31
 culture_g_justification: "Film historique français peu connu, principalement exploitable pour identifier Philippe Torreton dans le rôle de Napoléon."
 ---
-Question : En 2003, dans quel film [[Philippe Torreton]] incarne-t-il l'empereur déchu [[Napoléon Bonaparte]] lors de son séjour à Sainte-Hélène?
 
+###### Questions
+
+En 2003, dans quel film [[Philippe Torreton]] incarne-t-il l'empereur déchu [[Napoléon Bonaparte]] lors de son séjour à Sainte-Hélène?
 
 ###### Archives description
 
@@ -39,3 +41,5 @@ Quel est le titre du film réalisé par [[Antoine de Caunes]] sorti en 2003 qui 
 Quel long-métrage met en scène [[Philippe Torreton]] dans le rôle principal et s'inspire des mémoires d'un célèbre empereur français, sorti au début du XXIe siècle ? <!-- fusion 2026-12-22 : reprise de « Monsieur N », écartée à la main -->
 
 Quelle œuvre cinématographique française, centrée sur un personnage historique, a été présentée au festival de [[Cannes]] dans la sélection officielle de 2003 ? <!-- fusion 2026-12-22 : reprise de « Monsieur N », écartée à la main -->
+
+Question : En 2003, dans quel film [[Philippe Torreton]] incarne-t-il l'empereur déchu [[Napoléon Bonaparte]] lors de son séjour à Sainte-Hélène? <!-- cm072 deplacer 2026-12-23 -->

@@ -5,5 +5,11 @@ tags:
   - Canada
 date: 1984
 ---
-Question : Quel cirque canadien a été créé en 1984 par [[Guy Laliberté]], ce magnifique cirque avec ses spectacles très modernes et poétiques, à l'occasion du 450e anniversaire de l'arrivée de [[Jacques Cartier]] au Québec?
 
+###### Questions
+
+Quel cirque canadien a été créé en 1984 par [[Guy Laliberté]], ce magnifique cirque avec ses spectacles très modernes et poétiques, à l'occasion du 450e anniversaire de l'arrivée de [[Jacques Cartier]] au Québec?
+
+###### Archives questions
+
+Question : Quel cirque canadien a été créé en 1984 par [[Guy Laliberté]], ce magnifique cirque avec ses spectacles très modernes et poétiques, à l'occasion du 450e anniversaire de l'arrivée de [[Jacques Cartier]] au Québec? <!-- cm072 deplacer 2026-12-23 -->
