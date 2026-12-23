@@ -7,5 +7,11 @@ tags:
   - Nobel
 date: 2020
 ---
-Question : En 2020, quel organisme des [[Nations unies]], dont le nom est abrégé en [[PAM]], a été distingué par le [[prix Nobel de la paix]] : 97 millions de personnes aidées dans 88 pays en 2019 ?
 
+###### Questions
+
+En 2020, quel organisme des [[Nations unies]], dont le nom est abrégé en [[PAM]], a été distingué par le [[prix Nobel de la paix]] : 97 millions de personnes aidées dans 88 pays en 2019 ?
+
+###### Archives questions
+
+Question : En 2020, quel organisme des [[Nations unies]], dont le nom est abrégé en [[PAM]], a été distingué par le [[prix Nobel de la paix]] : 97 millions de personnes aidées dans 88 pays en 2019 ? <!-- cm072 deplacer 2026-12-23 -->

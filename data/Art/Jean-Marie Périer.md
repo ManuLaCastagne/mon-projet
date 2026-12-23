@@ -28,8 +28,6 @@ culture_g_score: 55
 culture_g_justification: "Jean-Marie Périer est très utile pour la photographie des années yé-yé et Salut les copains, mais son champ reste principalement musical et générationnel."
 revue_claude: 2026-12-05
 ---
-Question : Quel photographe a pris en 1966 plus de 40 chanteurs yéyé désigné au journal [[SLC]] ?
-
 
 ![Image de Jean-Marie Périer](https://upload.wikimedia.org/wikipedia/commons/6/69/Jean-Marie_P%C3%A9rier_2024.jpg)
 
@@ -38,6 +36,8 @@ Question : Quel photographe a pris en 1966 plus de 40 chanteurs yéyé désigné
 Quel photographe célèbre a documenté les idoles de [[Salut les copains]] dans les années 1960 avec des clichés emblématiques de [[Johnny Hallyday]] et [[Françoise Hardy]] ?
 
 Quel photographe, fils biologique d'[[Henri Salvador]], a été élevé par l'acteur dont il porte le nom ?
+
+Quel photographe a pris en 1966 plus de 40 chanteurs yéyé désigné au journal [[SLC]] ?
 
 ###### Description
 
@@ -54,3 +54,5 @@ En 1990, il a fait une pause dans la photographie pour se consacrer à la réali
 Quel fils de [[Henri Salvador]], bien qu'élevé par l'acteur [[François Périer]], est connu pour ses photographies iconiques des stars yé-yé des années 1960 et 1970 en France ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel réalisateur d'origine française a dirigé des clips pour [[Paul McCartney]] et [[À la recherche de Jacques Brel]], tout en étant réputé pour ses photographies de la scène musicale des [[années 1960]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Question : Quel photographe a pris en 1966 plus de 40 chanteurs yéyé désigné au journal [[SLC]] ? <!-- cm072 deplacer 2026-12-23 -->

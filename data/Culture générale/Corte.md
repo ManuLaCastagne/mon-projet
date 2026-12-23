@@ -3,5 +3,11 @@ tags:
   - Danse
   - Espagne
 ---
-Question : Quelle figure du tango consiste en une pause dans la danse doit son nom à l'espagnol signifiant "[[coupure]]" ?
 
+###### Questions
+
+Quelle figure du tango consiste en une pause dans la danse doit son nom à l'espagnol signifiant "[[coupure]]" ?
+
+###### Archives questions
+
+Question : Quelle figure du tango consiste en une pause dans la danse doit son nom à l'espagnol signifiant "[[coupure]]" ? <!-- cm072 deplacer 2026-12-23 -->

@@ -5,5 +5,11 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure très identifiable de la sculpture française, associée à Rodin, à ses œuvres célèbres et à une biographie souvent questionnée."
 ---
-Question : A quelle sculptrice, internée durant les 30 dernières années de sa vie, doit-on les bronzes "[[La Valse]]" et "[[L'Age mûr]]" ?
 
+###### Questions
+
+A quelle sculptrice, internée durant les 30 dernières années de sa vie, doit-on les bronzes "[[La Valse]]" et "[[L'Age mûr]]" ?
+
+###### Archives questions
+
+Question : A quelle sculptrice, internée durant les 30 dernières années de sa vie, doit-on les bronzes "[[La Valse]]" et "[[L'Age mûr]]" ? <!-- cm072 deplacer 2026-12-23 -->
