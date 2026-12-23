@@ -6,7 +6,7 @@ tags:
   - XXIe
   - Certifié
 debut: 1984
-fin:
+fin: 2026
 indice_1:
   - Vendée Globe
 indice_2:
@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Skipper français lié au Vendée Globe et à des faits récents, avec une présence quiz correcte mais encore limitée dans le temps."
+actualite: 2026
 ---
 ![Image de Charlie Dalin](https://upload.wikimedia.org/wikipedia/commons/8/88/Charlie_Dalin.jpg)
 
@@ -38,6 +39,9 @@ Lors du Vendée Globe 2020-2021, qui passe en premier la ligne d’arrivée mais
 Quel navigateur havrais remporte le [[Vendée Globe]] 2024-2025 dans un temps de 64 jours, 19 heures, 22 minutes et 49 secondes, établissant un nouveau record ?
 
 Quel marin a mené l'[[IMOCA]] [[Apivia]] à la victoire en temps réel lors de la [[Transat Jacques Vabre]] [[2019]] en établissant un record de vitesse sur cette course de classe ? <!-- score: 2 -->
+
+Quel vainqueur du [[Vendée Globe]] 2024-2025 meurt d'un cancer à [[Quimper]] dans la nuit du 10 au 11 juin 2026, à 42 ans ? <!-- cm063 actualité 2026-12-23 -->
+
 ###### Description
 
 [[Charlie Dalin]] est un navigateur français, né à [[Le Havre]] en [[1984]]. 
