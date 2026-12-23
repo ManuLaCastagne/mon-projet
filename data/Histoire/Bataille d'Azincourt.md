@@ -23,7 +23,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Bataille emblématique de la guerre de Cent Ans, des archers anglais, d’Henri V et de la littérature shakespearienne."
 ---
-![Image de Bataille d'Azincourt](https://upload.wikimedia.org/wikipedia/commons/7/7a/Sch%C3%A9ma_bataille_d%27Azincourt_ca.svg)
+![Image de Bataille d'Azincourt](https://upload.wikimedia.org/wikipedia/commons/b/b9/Battle_of_Agincourt%2C_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7a/Sch%C3%A9ma_bataille_d%27Azincourt_ca.svg -->
 
 ###### Questions
 

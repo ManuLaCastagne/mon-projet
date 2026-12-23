@@ -21,7 +21,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure centrale du mythe du Minotaure, reliée à Thésée, au labyrinthe, à Naxos et à une constellation."
 ---
-![Image de Ariane](https://upload.wikimedia.org/wikipedia/commons/a/ae/Ariane_Sorriso.jpg)
+![Image de Ariane](https://upload.wikimedia.org/wikipedia/commons/b/b6/Ariane_-_Mus%C3%A9e_du_Louvre_AGER_S_5916.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ae/Ariane_Sorriso.jpg -->
 
 ###### Questions
 

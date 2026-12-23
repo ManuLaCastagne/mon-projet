@@ -25,7 +25,7 @@ questions:
   - En 2016, dans quel film Tom Hanks joue-t-il le pilote Chesley Sullenberger, qui a posé son appareil endommagé sur le fleuve Hudson en 2009?
 culture_g_score: 60
 culture_g_justification: "Film fondé sur le célèbre Miracle sur l’Hudson, utile pour relier cinéma, aviation et Tom Hanks, mais d’ampleur limitée."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-23
 ---
 ![Image de Sully (film)](https://upload.wikimedia.org/wikipedia/commons/5/5b/Thomas_Sully_-_Portrait_of_Major_John_Biddle.jpg)
 
@@ -35,7 +35,7 @@ Dans quel film de [[Clint Eastwood]], sorti en 2016, l'acteur [[Tom Hanks]] inca
 
 Dans quel film de 2016 [[Aaron Eckhart]] joue-t-il le copilote Jeff Skiles, face à [[Tom Hanks]] ?
 
-Quel long métrage de [[Warner Bros. Pictures]] retrace l'incident surnommé le "Miracle sur l'Hudson" impliquant le vol [[US Airways]] 1549 et réalisé par [[Clint Eastwood]] ?
+Quel film retrace l'amerrissage forcé du vol [[US Airways]] 1549 sur le [[fleuve Hudson]] en janvier 2009 ?
 
 ###### Description
 
@@ -50,3 +50,5 @@ Chaque année, le [[Cinéma]] accueille le célèbre [[Festival du Film de Paris
 ###### Archives questions
 
 Quel événement aérien, survenu en 2009, est au cœur du film intitulé [[Sully]], mettant en avant une manœuvre de sauvetage spectaculaire à New York ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage de [[Warner Bros. Pictures]] retrace l'incident surnommé le "Miracle sur l'Hudson" impliquant le vol [[US Airways]] 1549 et réalisé par [[Clint Eastwood]] ? <!-- cm003 remplacée 2026-11-23 -->

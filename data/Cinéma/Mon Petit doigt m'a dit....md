@@ -16,6 +16,7 @@ questions:
  - En 2005, quel film de Pascal Thomas, avec André Dussollier et Catherine Frot…
 culture_g_score: 31
 culture_g_justification: "Film policier français relativement confidentiel, principalement utile pour une question sur Pascal Thomas, Agatha Christie ou son casting."
+revue_claude: 2026-12-23
 ---
 Question : En 2005, quel film de [[Pascal Thomas]], avec [[André Dussollier]] et Catherine Frot…
 

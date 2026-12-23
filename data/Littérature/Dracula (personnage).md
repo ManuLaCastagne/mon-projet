@@ -20,7 +20,7 @@ indice_6 :
 culture_g_score: 85
 culture_g_justification: "Personnage de fiction parmi les plus célèbres au monde, incarné au cinéma par Bela Lugosi, Christopher Lee et Gary Oldman."
 creation: cm033
-revue_claude: 2026-12-22
+revue_claude: 2026-12-23
 ---
 
 ###### Questions

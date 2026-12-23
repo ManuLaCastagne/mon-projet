@@ -24,13 +24,13 @@ questions:
  - Quelle série américaine des années 80 décrit les aventures des justiciers milliardaires Jonathan et Jennifer Hart?
 culture_g_score: 60
 culture_g_justification: "Série policière américaine connue des amateurs de télévision classique, mais moins incontournable que les grandes séries internationales."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-23
 ---
 ![Image de Pour l'amour du risque](https://upload.wikimedia.org/wikipedia/commons/8/8a/Hart-Parr_30-60_%281916%29.jpg)
 
 ###### Questions
 
-Quel est le titre de la série télévisée américaine créée par [[Sidney Sheldon]] en [[1979]] mettant en scène un couple de détectives privés riches vivant des aventures rocambolesques ?
+Quelle série américaine, diffusée sur ABC de 1979 à 1984, arrive en France en 1982 sur TF1 dans l'émission « La clé est sous le paillasson » ?
 
 Quelle série a été diffusée pour la première fois le [[25 août 1979]] et met en vedette [[Robert Wagner]] et [[Stefanie Powers]] dans les rôles principaux ?
 
@@ -45,3 +45,5 @@ Fait étonnant, l'épisode "One Hart Too Many", diffusé en 1983, fut l'un des p
 ###### Archives questions
 
 Quel est le nom de la série qui a été adaptée en romans par [[Marti Bauman]] après sa diffusion initiale et qui a duré cinq saisons jusqu'en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le titre de la série télévisée américaine créée par [[Sidney Sheldon]] en [[1979]] mettant en scène un couple de détectives privés riches vivant des aventures rocambolesques ? <!-- cm003 remplacée 2026-11-23 -->

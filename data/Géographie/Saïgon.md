@@ -25,18 +25,19 @@ indice_6 :
   - Marché Ben Thanh
 culture_g_score: 80
 culture_g_justification: "Saïgon est une référence fréquente de l’histoire de la guerre du Vietnam, de la colonisation française et de l’évolution politique vietnamienne."
+revue_claude: 2026-12-23
 ---
 ![[Carte_Saigon.png]]
 
 ###### Questions
 
-Quelle était la capitale de l'[[Indochine française]] de 1950 à 1954 ?
+Quelle ville devient en 1955, après la partition du pays, la capitale de la république du Viêt Nam ?
 
 Quelle ville a été renommée [[Hô Chi Minh-Ville]] en 1976 à la suite de la réunification du [[Vietnam]] ?
 
-Quel port vietnamien majeur a été sous le contrôle des forces américaines pendant la [[Guerre du Vietnam]] ?
+La prise de quelle ville par l'armée nord-vietnamienne et le Viet Cong, le 30 avril 1975, marque-t-elle la fin de la guerre du Viêt Nam ?
 
-Quel port important de l'[[ancienne Indochine française]] a été le centre de l'administration coloniale pour la [[Cochinchine]] jusqu'à ce que les Français quittent le [[Viêtnam]] en [[1954]] ?
+Quelle ville fut la capitale de la colonie de Cochinchine, puis celle de l'[[Indochine française]] de 1887 à 1901 ?
 
 ###### Description
 
@@ -65,3 +66,9 @@ Enfin, en 1975, l'offensive finale de l'armée nord-vietnamienne provoque la chu
 Quelle ville du [[Viêtnam]] a été rebaptisée [[Hô Chi Minh-Ville]] en [[1976]] après la fin de la [[guerre du Viêtnam]] ? <!-- fusion 2026-12-22 : reprise de « Saïgon », doublon -->
 
 En quelle ville, en [[1968]], une offensive majeure connue sous le nom de l'[[Offensive du Têt]] a-t-elle commencé, marquant un tournant significatif dans la [[guerre du Viêtnam]] ? <!-- fusion 2026-12-22 : reprise de « Saïgon », écartée à la main -->
+
+Quel port important de l'[[ancienne Indochine française]] a été le centre de l'administration coloniale pour la [[Cochinchine]] jusqu'à ce que les Français quittent le [[Viêtnam]] en [[1954]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle était la capitale de l'[[Indochine française]] de 1950 à 1954 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel port vietnamien majeur a été sous le contrôle des forces américaines pendant la [[Guerre du Vietnam]] ? <!-- cm003 remplacée 2026-11-23 -->

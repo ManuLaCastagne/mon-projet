@@ -23,7 +23,7 @@ culture_g_score: 35
 culture_g_justification: "Gagnante de l'Eurovision 2026, première victoire bulgare."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2026-12-23
 ---
 
 ###### Questions

@@ -24,7 +24,7 @@ questions:
  - En 1954, dans le film d'Anthony Mann "Romance inachevée", quel chef d'un célèbre big band de jazz est incarné par James Stewart?
 culture_g_score: 80
 culture_g_justification: "Chef d’orchestre emblématique du swing, lié à des standards célèbres, à une disparition mystérieuse et à l’histoire musicale de la guerre."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-23
 ---
 ![Image de Glenn Miller](https://upload.wikimedia.org/wikipedia/commons/1/1d/Glenn_Miller_Billboard.jpg)
 
@@ -32,9 +32,9 @@ revue_claude: 2026-11-23
 
 Quel chef d'orchestre de swing, auteur de « [[Moonlight Serenade]] », disparaît en décembre 1944 lors d'un vol au-dessus de la Manche ?
 
-Quel chef d'orchestre est incarné par [[James Stewart]] dans [[Romance inachevée]] (1954) d'[[Anthony Mann]] ?
+Quel chef d'orchestre est incarné par [[James Stewart]] dans « [[Romance inachevée]] » (1953) d'[[Anthony Mann]] ?
 
-Quel chef d'orchestre reçoit en 1942 le premier disque d'or de l'histoire pour « [[Chattanooga Choo Choo]] » ?
+Quel chef d'orchestre de big band compte parmi ses succès « [[Chattanooga Choo Choo]] » et « Tuxedo Junction » ?
 
 A quel musicien de jazz, tromboniste et chef d'orchestre disparu en 1944, doit-on le standard "[[In the Mood]]"?
 
@@ -49,3 +49,7 @@ Quel tromboniste renommé a dirigé un groupe qui a été représenté dans le f
 Quel célèbre musicien de jazz, auteur de l'inoubliable "[[In the Mood]]", a disparu mystérieusement lors d'un vol de la [[RAF]] en 1944 pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel compositeur américain a vendu plus de disques que [[Elvis Presley]] ou [[Les Beatles]] en 1942, grâce à des morceaux emblématiques tels que "[[Chattanooga Choo Choo]]" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chef d'orchestre est incarné par [[James Stewart]] dans [[Romance inachevée]] (1954) d'[[Anthony Mann]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chef d'orchestre reçoit en 1942 le premier disque d'or de l'histoire pour « [[Chattanooga Choo Choo]] » ? <!-- cm003 remplacée 2026-11-23 -->
