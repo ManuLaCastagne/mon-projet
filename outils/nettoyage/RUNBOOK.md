@@ -407,3 +407,22 @@ Chaque nuit, après les autres tâches, sur `cm003/nettoyage` : jusqu'à 2 tiroi
    L'application ne joue que les tiroirs `verifie`.
 4. Compte rendu dans la demande de fusion : tiroirs vérifiés, membres écartés et raisons.
 
+
+## Fiche d'identité (CM-078, décision du PO du 23/12/2026)
+
+Les fiches portent dans leur en-tête des propriétés d'identité : `nationalite`, `metier`, `lieu_naissance` (personnes),
+`auteur`, `realisateur`, `pays` (œuvres), `pays`, `region` (lieux). Elles viennent des facettes Wikidata (CM-044) par
+`outils/facettes/identite.py`, avec `identite: a_verifier`. Les dates restent dans `debut` / `fin`.
+
+Chaque nuit, après les fiches pauvres, sur `cm003/nettoyage` :
+1. Collecte (réseau) : `python3 -I outils/facettes/facettes.py --increment outils/facettes/resultats/facettes_coffre.json
+   --lieux 300` (lieu de naissance des personnes, région des lieux ; 300 fiches au plus), puis
+   `python3 -I outils/facettes/identite.py ecrire`. Le script n'écrase jamais une clé présente : une correction du PO ou
+   de la nuit reste.
+2. Vérification de 30 fiches `identite: a_verifier`, par culture_g_score décroissant, sur Wikipédia FR :
+   - une valeur fausse est corrigée dans l'en-tête ; l'ancienne valeur va dans « ###### Archives en-tête » avec
+     `<!-- cm078 corrigée AAAA-MM-JJ : motif -->` ;
+   - métier : un ou deux, ceux qui font la notoriété de la personne, au masculin ou au féminin selon la personne ;
+     nationalité : celle que retiendrait un quiz (pays moderne) ;
+   - une fiche dont tout est juste passe à `identite: verifiee`.
+3. Compte rendu dans la demande de fusion : fiches complétées, vérifiées, corrections et leurs motifs.
