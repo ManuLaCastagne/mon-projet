@@ -22,6 +22,12 @@ indice_6 :
   - Gone Girl
 questions:
  - En 2012, dans le film "Argo", quel acteur américain se met en scène dans le rôle d'un agent de la CIA spécialiste des exfiltrations?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur-réalisateur très connu, exploitable via Good Will Hunting, Argo, Batman, les Oscars et Hollywood."
 ---

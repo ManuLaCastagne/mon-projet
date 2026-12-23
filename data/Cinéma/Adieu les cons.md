@@ -20,6 +20,11 @@ indice_5 :
   - satire sociale
 indice_6 : 
   - infertilité et recherche de l'enfant
+realisateur:
+  - "[[Albert Dupontel]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Film récent récompensé aux César, susceptible d'apparaître ponctuellement dans les quiz de cinéma français."
 revue_claude: 2026-12-16

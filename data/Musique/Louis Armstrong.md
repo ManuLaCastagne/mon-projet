@@ -18,6 +18,12 @@ indice_5 :
   - Trompette
 indice_6 : 
   - Ella Fitzgerald
+nationalite:
+  - "États-Unis"
+metier:
+  - "trompettiste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du jazz, incontournable pour la trompette, le scat, La Nouvelle-Orléans, les standards et l'histoire de la musique populaire."
 revue_claude: 2026-12-19

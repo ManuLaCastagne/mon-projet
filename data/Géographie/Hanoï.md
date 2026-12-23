@@ -29,6 +29,9 @@ indice_6:
   - capitale asiatique
 questions:
   - Ancienne capitale du Tonkin puis siège du gouvernement général de l'Indochine française, je suis la capitale du Viêt Nam.
+pays:
+  - "Vietnam"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Capitale asiatique bien connue, régulièrement associée au Viêt Nam, à la guerre d'Indochine et à son patrimoine historique."
 revue_claude: 2026-12-08

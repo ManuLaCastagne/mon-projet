@@ -21,6 +21,12 @@ indice_5:
   - Un conte de deux villes
 indice_6:
   - Grand écrivain anglais
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Figure incontournable de la littérature mondiale, associée à de nombreux romans, personnages, enjeux sociaux et repères de l’époque victorienne.
 revue_claude: 2026-12-19

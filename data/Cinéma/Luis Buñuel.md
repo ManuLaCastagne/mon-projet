@@ -19,6 +19,12 @@ indice_5:
   - Exilé au Mexique pendant la guerre civile
 indice_6:
   - Maître du surréalisme au cinéma
+nationalite:
+  - "Mexique"
+  - "Espagne"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Maître du surréalisme et du cinéma mondial, ouvrant sur Dalí, l’Espagne, le Mexique, Deneuve et de nombreux films majeurs."
 revue_claude: 2026-12-14

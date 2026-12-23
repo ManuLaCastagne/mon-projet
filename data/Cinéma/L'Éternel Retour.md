@@ -22,6 +22,9 @@ indice_6 :
   - Histoire de Punxsutawney
 questions:
  - En 1943, quel film inspiré du mythe de Tristan et Yseult réunit Jean Marais et Madeleine Sologne ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Œuvre notable du cinéma français sous l'Occupation, intéressante pour Cocteau, le mythe d'Orphée et Jean Marais, mais peu fréquente."
 revue_claude: 2026-12-16

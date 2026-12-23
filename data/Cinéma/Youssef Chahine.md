@@ -23,6 +23,11 @@ indice_6 :
   - Le Destin
 questions:
  - Cinéaste engagé ayant dénoncé la corruption dans "Le moineau". Cinéaste égyptien auteur de "Adieu Bonaparte". J'ai lancé Omar Sharif et mis en scène Dalida.
+nationalite:
+  - "Égypte"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Cinéaste majeur du monde arabe, utile pour le cinéma égyptien, Cannes et la culture arabo-islamique, mais peu fréquent chez les généralistes."
 revue_claude: 2026-12-16

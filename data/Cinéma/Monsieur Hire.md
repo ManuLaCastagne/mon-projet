@@ -22,6 +22,11 @@ indice_6 :
   - Roselyne Bosch
 questions:
  - En 1989, dans quel film Michel Blanc, dans le rôle d'un célibataire solitaire, observe-t-il sa voisine, incarnée par Sandrine Bonnaire?
+realisateur:
+  - "[[Patrice Leconte]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Adaptation solide de Simenon avec Michel Blanc, utile pour le cinéma français et la littérature policière, mais rarement incontournable."
 revue_claude: 2026-11-24

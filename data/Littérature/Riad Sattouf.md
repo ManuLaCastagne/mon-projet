@@ -18,6 +18,13 @@ indice_5 :
   - Retour au collège
 indice_6 : 
   - Le Petit Nicolas
+nationalite:
+  - "Syrie"
+  - "France"
+metier:
+  - "dessinateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur contemporain très connu pour L’Arabe du futur, à la croisée de la bande dessinée, de l’autobiographie, du cinéma et de la Syrie."
 revue_claude: 2026-12-20

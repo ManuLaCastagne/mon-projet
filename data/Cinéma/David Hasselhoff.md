@@ -18,6 +18,12 @@ indice_5 :
   - Spongebob
 indice_6 : 
   - Sharknado 3
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Célébrité télévisuelle internationale grâce à K 2000 et Alerte à Malibu, avec quelques prolongements musicaux et cinématographiques."
 revue_claude: 2026-12-16

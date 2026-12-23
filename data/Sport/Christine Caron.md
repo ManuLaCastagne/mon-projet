@@ -20,6 +20,11 @@ indice_6 :
   - papillon
 questions:
  - Lors des JO de 64 à Tokyo, quelle nageuse française décroche la médaille d'argent du 100m dos ?
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Nageuse française emblématique des années 1960, connue pour ses records, son surnom et sa médaille olympique."
 ---

@@ -19,6 +19,12 @@ indice_5 :
   - Schick Dry Shaver Inc.
 indice_6 : 
   - 20e siècle
+nationalite:
+  - "États-Unis"
+  - "Canada"
+metier:
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Inventeur associé au rasoir électrique, Jacob Schick peut faire l’objet d’une question ponctuelle mais offre peu de rendement général."
 revue_claude: 2026-12-07

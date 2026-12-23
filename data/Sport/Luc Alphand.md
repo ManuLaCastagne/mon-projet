@@ -18,6 +18,12 @@ indice_5:
   - Paris-Dakar
 indice_6:
   - Vitesse
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son double parcours en ski alpin et en rallye fournit plusieurs angles, mais il demeure une référence sportive secondaire."
 ---

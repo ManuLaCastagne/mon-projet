@@ -22,6 +22,12 @@ indice_6 :
   - réalisateur français
 questions:
  - A quel réalisateur français doit-on les 3 films de la série?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Réalisateur de comédies populaires comme Camping, mais d’importance limitée et surtout pertinente dans le cinéma français contemporain."
 revue_claude: 2026-12-16

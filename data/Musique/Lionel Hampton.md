@@ -22,6 +22,12 @@ indice_6 :
   - Flying Home
 questions:
  - Quel pianiste, batteur et chef d'orchestre américain, né en avril 1908, a été le 1er utilisateur du vibraphone pour le jazz?
+nationalite:
+  - "États-Unis"
+metier:
+  - "vibraphoniste"
+  - "percussionniste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand vibraphoniste de l'histoire du jazz, utile pour les questions sur Benny Goodman, le swing et l'instrument, mais moins connu hors de ce domaine."
 revue_claude: 2026-12-09

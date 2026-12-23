@@ -23,6 +23,11 @@ indice_6 :
   - Noir et blanc
 questions:
  - A quel photographe parisien doit-on "Le baiser de l'Hôtel de ville" ?
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Doisneau est une référence incontournable de la photographie française, associée à des images, des lieux et des thèmes sociaux facilement mobilisables."
 ---

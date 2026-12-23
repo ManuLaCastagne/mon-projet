@@ -22,6 +22,11 @@ indice_6 :
   - Pelléas et Mélisande
 questions:
  - Quel compositeur français dédie à sa fille en 1908, appelée affectueusement Chouchou, la suite de pièces pour piano "Children's corner"?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur français fondamental, central pour l’impressionnisme musical, plusieurs œuvres célèbres, la modernité harmonique et l’histoire de la musique."
 revue_claude: 2026-12-19

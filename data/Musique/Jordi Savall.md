@@ -22,6 +22,12 @@ indice_6 :
   - Compositeur et chef d'orchestre
 questions:
  - Quel gambiste espagnol se produisait avec sa femme et ses enfants chanteurs ?
+nationalite:
+  - "Espagne"
+metier:
+  - "compositeur"
+  - "gambiste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Musicien important de la musique ancienne et de la viole de gambe, mais relativement spécialisé dans les quiz généralistes."
 revue_claude: 2026-12-19

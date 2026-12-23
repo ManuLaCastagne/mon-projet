@@ -23,6 +23,11 @@ indice_6 :
   - sculpture impressionniste
 questions:
  - A quel célèbre artiste français doit-on la sculpture en bronze intitulée "Les bourgeois de Calais" ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Sculpteur universellement célèbre, relié au Penseur, à Camille Claudel, à la sculpture moderne et à de nombreuses œuvres emblématiques."
 revue_claude: 2026-12-23

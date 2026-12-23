@@ -20,6 +20,11 @@ indice_6 :
   - AS Cannes
 questions:
  - Quel sélectionneur de l'équipe de France de volley-ball entre 2012 et 2021 était le prédécesseur de Andrea Giani qui avait son fils Kévin Tillie qui jouait dans son équipe ?
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Entraîneur important du volley français, mais sujet peu connu du grand public et limité à un domaine sportif étroit."
 ---

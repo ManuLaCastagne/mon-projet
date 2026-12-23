@@ -22,6 +22,11 @@ indice_6 :
   - voyage nocturne
 questions:
  - Quelle oeuvre de Kafka débute par  "Lorsque Gregor Samsa..."
+auteur:
+  - "[[Franz Kafka]]"
+pays:
+  - "Autriche"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "La Métamorphose est une œuvre mondiale de Kafka, immédiatement exploitable pour la littérature, l’absurde, l’aliénation et la culture européenne."
 revue_claude: 2026-12-04

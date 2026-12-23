@@ -23,6 +23,9 @@ indice_6 :
   - course de trot
 questions:
  - Hippodrome parisien spécialisé dans les épreuves de trot, à différencier de l'hippodrome de Longchamp pour le galop…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "L’hippodrome de Vincennes est un repère sportif français associé au trot et au Prix d’Amérique, avec une rentabilité correcte mais sectorielle."
 revue_claude: 2026-12-07

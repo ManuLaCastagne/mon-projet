@@ -20,6 +20,9 @@ indice_6 :
   - cité ensevelie sous la cendre
 questions:
  - En l'an 79, avec Stabies, Oplontis, Pompéi, quelle autre cité de l'Italie ancienne fut ensevelie par l' éruption du Vésuve ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Site antique majeur souvent rapproché de Pompéi, mais offrant moins de questions indépendantes que sa voisine plus célèbre."
 ---

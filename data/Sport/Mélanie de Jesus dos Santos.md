@@ -20,6 +20,11 @@ indice_6 :
   - sol
 questions:
  - Epreuve ayant permis à la française Mélanie de Jesus dos Santos de devenir championne d'Europe en 2018, je suis un exercice...
+nationalite:
+  - "France"
+metier:
+  - "gymnaste artistique"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Gymnaste française de premier plan mais encore récente et principalement interrogée dans le cadre de la gymnastique européenne."
 ---

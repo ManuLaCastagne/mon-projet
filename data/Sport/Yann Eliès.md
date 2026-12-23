@@ -20,6 +20,12 @@ indice_6 :
   - Course au large
 questions:
  - En 2015, quel navigateur français remporte pour la 3e fois la Solitaire du Figaro ?
+nationalite:
+  - "France"
+metier:
+  - "skipper"
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Navigateur français connu dans le milieu de la course au large, avec une présence limitée dans les quiz généralistes."
 ---

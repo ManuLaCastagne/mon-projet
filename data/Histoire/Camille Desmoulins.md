@@ -20,6 +20,12 @@ indice_6 :
   - Discours de la Lanterne aux Parisiens
 questions:
  - Je m'éloigne ensuite de Robespierre et de sa politique de terreur.  Exposant mes idées dans le journal "Le Vieux Cordelier", je suis jugé avec Danton puis exécuté, comme beaucoup à cette époque, en 1794.
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "révolutionnaire"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Acteur de la Révolution française relié à la prise de la Bastille, au journalisme, à Danton et à la Terreur."
 ---

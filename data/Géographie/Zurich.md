@@ -21,6 +21,9 @@ indice_5:
   - Uetliberg
 indice_6:
   - ETHZ
+pays:
+  - "Suisse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande ville suisse rentable pour la finance, la géographie alpine, l’histoire économique et les institutions internationales."
 revue_claude: 2026-11-25

@@ -20,6 +20,11 @@ indice_4:
 indice_5:
   - Ancien avocat
 indice_6:
+auteur:
+  - "[[Stefan Zweig]]"
+pays:
+  - "Argentine"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nouvelle célèbre de Stefan Zweig, exploitable par les échecs, le nazisme, la psychologie, l’exil et la biographie de l’auteur."
 ---

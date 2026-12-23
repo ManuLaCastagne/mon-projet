@@ -20,6 +20,12 @@ indice_5 :
   - né à Armentières
 indice_6 : 
   - compagnon de Line Renaud dans La Ch'tite Famille
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité très connue en France grâce à Bienvenue chez les Ch'tis, à la fois humoriste, acteur et réalisateur."
 revue_claude: 2026-12-11

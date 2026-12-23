@@ -18,6 +18,12 @@ indice_5 :
   - participe à des téléfilms français
 indice_6 : 
   - a joué dans des adaptations télévisées de pièces de théâtre
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Acteur important du théâtre et du cinéma français, avec une carrière variée mais une fréquence de quiz modérée."
 revue_claude: 2026-12-22

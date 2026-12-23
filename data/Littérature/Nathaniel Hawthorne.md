@@ -22,6 +22,12 @@ indice_6 :
   - Young Goodman Brown
 questions:
  - En 1850, quel écrivain américain trace le portrait de l'Amérique puritaine des pionniers dans "La Lettre écarlate"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Auteur américain classique de La Lettre écarlate, régulièrement interrogé sur le puritanisme, Salem et la littérature américaine."
 revue_claude: 2026-11-30

@@ -22,6 +22,12 @@ indice_6 :
   - influence précolombienne
 questions:
  - On cherche un écrivain mexicain, Prix Nobel de littérature en 1990. "Pierre de soleil" ?
+nationalite:
+  - "Mexique"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Prix Nobel mexicain, utile pour la poésie, l’identité latino-américaine, la diplomatie et les relations culturelles avec l’Inde."
 revue_claude: 2026-12-20

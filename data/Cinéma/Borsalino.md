@@ -18,6 +18,11 @@ indice_5 :
   - Ennio Morricone
 indice_6 : 
   - Jacques Deray
+realisateur:
+  - "[[Jacques Deray]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film culte du cinéma français réunissant Belmondo et Delon, avec des liens utiles au polar, à Marseille et à la musique."
 revue_claude: 2026-12-16

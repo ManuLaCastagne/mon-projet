@@ -23,6 +23,11 @@ indice_6 :
   - surréalisme
 questions:
  - En 1941, dans son "Autoportrait en collier d'épines et colibri", quelle artiste mexicaine...
+nationalite:
+  - "Mexique"
+metier:
+  - "artiste peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Frida Kahlo est une figure majeure et très interrogée de l’art moderne, grâce à ses autoportraits, sa biographie, le Mexique et Diego Rivera."
 revue_claude: 2026-12-23

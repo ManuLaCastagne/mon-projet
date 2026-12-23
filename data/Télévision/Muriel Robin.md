@@ -20,6 +20,11 @@ indice_6 :
   - humoriste et comédienne connue pour ses sketches
 questions:
  - Je poursuis ma carrière au cinéma et à la télévision avec "Marie Besnard, l'empoisonneuse" et plus récemment "Jacqueline Sauvage  c'était lui ou moi".
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Humoriste et comédienne française populaire, surtout utile pour les questions de spectacle, de télévision et de cinéma."
 revue_claude: 2026-11-30

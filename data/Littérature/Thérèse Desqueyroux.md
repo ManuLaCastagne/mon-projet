@@ -22,6 +22,9 @@ indice_6 :
   - adaptation cinématographique par Claude Miller en 2012
 questions:
  - Dans quel roman de François Mauriac l'héroïne se remémore-t-elle sa jeunesse passée avec Anne de la Trave ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman classique de Mauriac, régulièrement interrogé pour son intrigue criminelle, son contexte provincial et ses thèmes de liberté et de normes sociales."
 revue_claude: 2026-11-30

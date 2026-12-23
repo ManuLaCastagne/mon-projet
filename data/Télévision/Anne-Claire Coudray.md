@@ -19,6 +19,12 @@ indice_5:
 indice_6:
   - visage familier du JT du week-end
 debut: 1977
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Présentatrice connue du JT de TF1, mais correspondant surtout à une question biographique ou télévisuelle précise."
 revue_claude: 2026-12-05

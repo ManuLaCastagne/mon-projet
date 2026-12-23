@@ -20,6 +20,12 @@ indice_6 :
   - émission Hors Champs
 questions:
  - Journaliste et productrice française ayant grandi en Afrique. Titulaire d'une maîtrise de philo et d'un doctorat en histoire, j'entre à France Culture en 1974 comme journaliste. Je présente "Le Cercle de minuit".
+nationalite:
+  - "France"
+metier:
+  - "animatrice de radio"
+  - "productrice"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Figure reconnue du journalisme culturel et de la radio, mais surtout pertinente dans des questions spécialisées sur les médias français."
 revue_claude: 2026-11-30

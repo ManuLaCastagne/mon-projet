@@ -24,6 +24,9 @@ indice_6 :
   - Jazz
 questions:
  - Connaissiez-vous le zydeco?  Maintenant, vous connaissez car ce qu'on vient d'entendre, c'est un artiste américain qui s'appelle Clifton Chenier. Il chante un air de zydeco, qui est une musique née de la fusion du blues, du rhythm and blues et du folklore cajun d'origine française. C'est ce qu'on vient d'entendre.  Voici la question  dans quel Etat du sud...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "État américain très rentable grâce à la Louisiane française, l’achat de 1803, La Nouvelle-Orléans, le Mississippi, les bayous et la culture créole."
 revue_claude: 2026-12-17

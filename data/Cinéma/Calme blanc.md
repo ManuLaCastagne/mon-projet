@@ -22,6 +22,10 @@ indice_6 :
   - film de 1989
 questions:
  - En 1989, dans quel thriller de Philip Noyce Nicole Kidman et Sam Neill en croisière sur l'océan doivent affronter un psycopathe ?
+pays:
+  - "Australie"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Thriller maritime apprécié mais relativement discret, qui fournit surtout quelques questions sur Phillip Noyce, Nicole Kidman et son intrigue."
 revue_claude: 2026-12-16

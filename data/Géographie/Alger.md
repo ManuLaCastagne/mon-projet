@@ -22,6 +22,9 @@ indice_5 :
   - Aéroport Houari Boumédiène
 indice_6 : 
   - Grand Poste d'Alger
+pays:
+  - "Algérie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Maghreb régulièrement mobilisée en géographie et en histoire coloniale, mais moins incontournable que les grandes capitales mondiales."
 revue_claude: 2026-11-25

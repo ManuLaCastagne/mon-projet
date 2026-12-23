@@ -23,6 +23,9 @@ indice_6 :
   - tigre de Sumatra
 questions:
  - Quelle île indonésienne située à l'ouest de Java (danse) abrite les villes de Medan ?
+pays:
+  - "Indonésie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande île indonésienne associée au tsunami de 2004, au volcan Toba, aux orangs-outans et à une forte biodiversité."
 revue_claude: 2026-11-25

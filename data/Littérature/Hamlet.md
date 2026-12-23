@@ -22,6 +22,11 @@ indice_6 :
   - pièce de théâtre
 questions:
  - Quelle pièce de William Shakespeare commence par une sentinelle du château d'Elsinore   "Qui est là ?"
+auteur:
+  - "[[William Shakespeare]]"
+pays:
+  - "Angleterre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Tragédie universelle de Shakespeare, riche en personnages, citations, thèmes, adaptations, histoire du théâtre et références culturelles."
 revue_claude: 2026-12-19

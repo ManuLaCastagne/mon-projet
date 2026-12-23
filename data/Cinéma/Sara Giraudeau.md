@@ -18,6 +18,11 @@ indice_5 :
   - Simon Buret
 indice_6 : 
   - Emmanuelle Béart
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française récompensée et liée à une famille artistique connue, mais encore peu fréquente comme réponse autonome de quiz."
 revue_claude: 2026-12-03

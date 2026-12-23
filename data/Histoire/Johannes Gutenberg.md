@@ -20,6 +20,11 @@ indice_6 :
   - caractères mobiles
 questions:
  - A quel Allemand doit-on le premier... ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Gutenberg est une référence absolument incontournable, interrogée sur l’imprimerie, la diffusion des savoirs, la Renaissance, la Bible et l’histoire des techniques."
 ---

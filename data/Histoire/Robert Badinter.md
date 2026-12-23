@@ -22,6 +22,12 @@ indice_6 :
   - Réforme judiciaire
 questions:
  - Quel avocat et garde des Sceaux...
+nationalite:
+  - "France"
+metier:
+  - "avocat"
+  - "ministre"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Robert Badinter est une référence fréquente grâce à l’abolition de la peine de mort, à la justice et à la politique française contemporaine."
 revue_claude: 2026-11-30

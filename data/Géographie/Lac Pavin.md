@@ -24,6 +24,9 @@ indice_6 :
   - écosystème unique
 questions:
  - Quel lac du Massif central, situé près de Besse, à 1197 m d'altitude, est établi dans un cratère?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Lac volcanique français doté de quelques particularités géologiques et légendaires, le lac Pavin demeure un sujet régional."
 revue_claude: 2026-11-25

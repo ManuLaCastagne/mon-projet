@@ -22,6 +22,9 @@ indice_5 :
   - fleuve Bouregreg
 indice_6 : 
   - médina
+pays:
+  - "Maroc"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale marocaine classique, utile pour l'histoire du Maroc, l'architecture islamique, la diplomatie et la géographie nord-africaine."
 revue_claude: 2026-12-18

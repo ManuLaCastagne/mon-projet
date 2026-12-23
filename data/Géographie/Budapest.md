@@ -22,6 +22,9 @@ indice_5 :
   - Pont des Chaînes
 indice_6 : 
   - Goulasch
+pays:
+  - "Hongrie"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Budapest est une grande capitale européenne très rentable grâce à son histoire, au Danube, aux bains, à l’architecture et à la musique."
 revue_claude: 2026-12-17

@@ -18,6 +18,12 @@ indice_5 :
   - The Sands of Windee
 indice_6 : 
   - The Bone is Pointed
+nationalite:
+  - "Australie"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Arthur Upfield est un auteur policier reconnu dans un cadre restreint, mais très rarement mobilisé dans les quiz francophones généralistes."
 revue_claude: 2026-12-10

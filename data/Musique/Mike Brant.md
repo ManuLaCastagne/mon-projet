@@ -22,6 +22,11 @@ indice_6 :
   - C'est ma prière
 questions:
  - Chanteur ayant débuté à 15 ans dans le groupe Les Chocolates aux côtés de mon frère Zvi, je rencontre un grand succès en me produisant avec la troupe du Grand Music-Hall. Remarqué dans un club de Téhéran par Carlos et Sylvie Vartan, produit par Jean Renard qui m'écrit "Laisse-moi t'aimer", je deviens une star grâce à ma voix...
+nationalite:
+  - "Israël"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur très populaire en France dans les années 1970, régulièrement évoqué pour ses succès et sa mort précoce, mais avec une portée limitée."
 revue_claude: 2026-12-19

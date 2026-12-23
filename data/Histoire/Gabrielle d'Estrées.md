@@ -20,6 +20,9 @@ indice_6 :
   - intrigues à la cour de France
 questions:
  - Quelle favorite d'Henri IV la marquise de Monceau surnommée la presque Reine serait à l'origine de la conversion du roi au catholicisme ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Favorite d’Henri IV associée à un tableau célèbre et à la cour de France, mais avec une portée historique assez spécialisée."
 revue_claude: 2026-12-11

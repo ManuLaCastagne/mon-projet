@@ -20,6 +20,12 @@ indice_5 :
   - Amour et cinéma
 indice_6 : 
   - caméra à la main
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur français très connu, exploitable via Un homme et une femme, Cannes, les Oscars, ses méthodes de tournage et sa filmographie."
 revue_claude: 2026-12-14

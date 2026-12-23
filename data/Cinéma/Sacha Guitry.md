@@ -22,6 +22,12 @@ indice_6 :
   - célèbre pour ses pièces de théâtre
 questions:
  - En 1939, à quel comédien, cinéaste et dramaturge français doit-on le film "Ils étaient neuf célibataires"?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Figure majeure réunissant théâtre, cinéma, écriture, mise en scène et histoire culturelle française, avec de nombreux angles de questionnement."
 revue_claude: 2026-12-14

@@ -19,6 +19,11 @@ indice_5 :
   - chaîne gaming
 indice_6 : 
   - nom réel est Inès
+nationalite:
+  - "France"
+metier:
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Créateur de contenu très connu du jeune public, mais encore peu stabilisé comme référence de quiz généraliste."
 revue_claude: 2026-12-22

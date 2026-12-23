@@ -22,6 +22,12 @@ indice_6 :
   - Saint-Pétersbourg
 questions:
  - Quel écrivain russe est l'auteur du roman "Taras Boulba" qui a donné son nom à une oeuvre de Janacek "Rhapsodie" ?
+nationalite:
+  - "Russie"
+metier:
+  - "écrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique russe associé aux Âmes mortes, au Manteau et au Revizor, offrant des entrées littéraires, historiques et satiriques variées."
 revue_claude: 2026-12-10

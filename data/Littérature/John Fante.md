@@ -20,6 +20,12 @@ indice_5:
   - Le Vin de la jeunesse
 indice_6:
   - Demande à la poussière
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "John Fante est influent dans la littérature américaine et auprès de Bukowski, mais reste peu connu et peu interrogé hors des amateurs spécialisés."
 revue_claude: 2026-11-30

@@ -22,6 +22,13 @@ indice_6 :
   - Cheveux noirs et blonds
 questions:
  - En 1985, quelle chanteuse française connaît le succès avec le titre "Johnny Johnny"...
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Ses tubes des années 1980 sont des repères efficaces de la variété française, même si sa portée culturelle reste limitée."
 ---

@@ -22,6 +22,9 @@ indice_5 :
   - siège du gouvernement
 indice_6 : 
   - Illimani
+pays:
+  - "Bolivie"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Capitale administrative de la Bolivie célèbre pour son altitude, La Paz revient dans les questions sur les capitales, les Andes et l’histoire politique du pays."
 revue_claude: 2026-12-17

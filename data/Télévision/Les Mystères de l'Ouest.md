@@ -20,6 +20,9 @@ indice_6 :
   - Technologie rétro-futuriste
 questions:
  - Avec James West et Artemuse Gordon. Je mets en scène des personnages étonnants comme le nain Miguelito Loveless.  Série dont les héros sont les agents secrets A.Gordon et J.West, je suis…
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique américain mêlant western et espionnage, régulièrement mobilisé dans les quiz sur les séries et leurs acteurs."
 revue_claude: 2026-12-22

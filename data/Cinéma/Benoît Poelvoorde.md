@@ -20,6 +20,11 @@ indice_5:
   - Le Tout Nouveau Testament
 indice_6:
   - acteur belge
+nationalite:
+  - "Belgique"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur belge très identifiable par C'est arrivé près de chez vous, ses comédies françaises et son registre iconoclaste."
 revue_claude: 2026-12-15

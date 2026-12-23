@@ -20,6 +20,9 @@ indice_6 :
   - Team Sky
 questions:
  - En 1965, deux ans avant de trouver la mort à la suite d'une défaillance sur le Ventoux, est sacré champion du Tour ?
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sa mort au mont Ventoux constitue un classique du cyclisme, mais limite principalement le sujet à quelques repères sportifs et historiques."
 ---

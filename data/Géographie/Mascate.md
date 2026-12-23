@@ -22,6 +22,9 @@ indice_5 :
   - souks traditionnels
 indice_6 : 
   - Grande Mosquée du Sultan Qaboos
+pays:
+  - "Oman"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale d'Oman associée au golfe d'Oman, au commerce maritime et à la modernisation du sultanat."
 revue_claude: 2026-12-18

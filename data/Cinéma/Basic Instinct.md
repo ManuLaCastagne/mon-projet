@@ -22,6 +22,11 @@ indice_6 :
   - année 1992
 questions:
  - Film de Paul Verhoeven avec Sharon Stone et Michael Douglas.
+realisateur:
+  - "[[Paul Verhoeven]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Thriller très connu et souvent questionné pour Verhoeven, Sharon Stone, sa scène célèbre et la controverse sexuelle."
 revue_claude: 2026-11-23

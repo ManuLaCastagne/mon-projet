@@ -20,6 +20,11 @@ indice_5:
   - vision de l'enfer
 indice_6:
   - Moyen Âge
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Bosch est une référence forte de la peinture ancienne grâce au Jardin des délices, à ses visions fantastiques et à l’art flamand."
 revue_claude: 2026-12-23

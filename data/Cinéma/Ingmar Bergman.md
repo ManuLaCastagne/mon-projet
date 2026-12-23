@@ -18,6 +18,12 @@ indice_5 :
   - Scénariste
 indice_6 : 
   - Réalisateur suédois
+nationalite:
+  - "Suède"
+metier:
+  - "scénariste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Monument du cinéma mondial, associé à de nombreux films, à la condition humaine, au cinéma suédois et à la mise en scène."
 revue_claude: 2026-12-07

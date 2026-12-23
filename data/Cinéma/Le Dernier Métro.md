@@ -20,6 +20,11 @@ indice_5:
   - Occupation allemande
 indice_6:
   - théâtre à Paris
+realisateur:
+  - "[[François Truffaut]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Film majeur de Truffaut, riche en repères sur l’Occupation, le théâtre, les César, Deneuve et l’histoire du cinéma français.
 revue_claude: 2026-12-15

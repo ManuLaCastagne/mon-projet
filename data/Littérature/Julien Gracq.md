@@ -22,6 +22,12 @@ indice_6 :
   - Château d'Argol
 questions:
  - Quel écrivain français, de son vrai nom Louis Poirier et auteur du "Rivage des Syrtes" a toujours refusé d'être édité ?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Auteur reconnu du XXe siècle, notamment pour son refus du Goncourt et son style onirique, avec une fréquence de quiz modérée."
 revue_claude: 2026-12-05

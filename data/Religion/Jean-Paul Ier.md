@@ -18,6 +18,10 @@ indice_5 :
   - 33 jours
 indice_6 : 
   - Vatican
+nationalite:
+  - "Italie"
+  - "Vatican"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pontificat très bref et mémorable, mais avec peu d’angles indépendants au-delà de sa durée et de son surnom."
 ---

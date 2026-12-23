@@ -22,6 +22,9 @@ indice_6 :
   - retour surprise
 questions:
  - En 2018, dans quelle comédie de Laurent Tirard, se déroulant durant le Premier Empire, Jean Dujardin incarne-t-il un héros d'opérette?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Comédie française identifiable grâce à Dujardin et Laurent, mais son rendement reste limité à quelques repères de cinéma contemporain."
 revue_claude: 2026-12-16

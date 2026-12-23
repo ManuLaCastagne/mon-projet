@@ -22,6 +22,11 @@ indice_6 :
   - Hispaniola
 questions:
  - Dans quel roman de Robert Louis Stevenson, Durisdeer réclame-t-il toujours de l'argent...
+auteur:
+  - "[[Robert Louis Stevenson]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand classique du roman d’aventures, il est régulièrement reconnu par Stevenson, Jim Hawkins, Long John Silver et ses adaptations."
 revue_claude: 2026-12-04

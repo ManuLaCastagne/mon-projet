@@ -22,6 +22,9 @@ indice_5 :
   - Inde des Caraïbes
 indice_6 : 
   - Queen's Park Oval
+pays:
+  - "Trinité-et-Tobago"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Capitale caribéenne intéressante pour l’histoire coloniale et la CARICOM, mais rarement proposée hors des quiz spécialisés."
 ---

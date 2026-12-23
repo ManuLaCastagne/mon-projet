@@ -22,6 +22,12 @@ indice_6 :
   - Colombien
 questions:
  - On vient d'entendre "Les sabots d'Hélène", chanson de Georges Brassens bien sûr, dont on commémore en 2021 les 40 ans de la disparition. Dans un texte publié juste après  la mort du chanteur, quel Prix Nobel de littérature colombien considérait que G.Brassens était le plus grand poète français de son temps?
+nationalite:
+  - "Colombie"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Écrivain mondialement incontournable, lié au réalisme magique, à Cent ans de solitude, au Nobel et à l’histoire latino-américaine."
 revue_claude: 2026-12-09

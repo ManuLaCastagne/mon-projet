@@ -23,6 +23,12 @@ indice_6 :
   - Boujenah
 questions:
  - Depuis 2007, quel comédien et humoriste est le directeur artistique du festival de Ramatuelle?
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Acteur et humoriste connu du public francophone, Boujenah reste surtout une question de cinéma ou de spectacle assez ponctuelle."
 revue_claude: 2026-12-01

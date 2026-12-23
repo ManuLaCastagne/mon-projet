@@ -21,6 +21,10 @@ indice_6 :
 questions:
  - Durant la 1re moitié du XVIIe siècle, quel roi de France, fils de Marie de Médicis, a gouverné le pays avec Cardinal de Richelieu, son principal...
  - En 1622, quel roi de France crée la 1re compagnie de mousquetaires, afin d'assurer sa protection?
+nationalite:
+  - "France"
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XIII est fréquemment associé à Richelieu, la monarchie absolue, les guerres de religion et la prise de La Rochelle."
 revue_claude: 2026-12-06

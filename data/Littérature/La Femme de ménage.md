@@ -18,6 +18,9 @@ indice_5:
   - Mari délicieux
 indice_6:
   - Littérature américaine
+auteur:
+  - "[[Freida McFadden]]"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Best-seller récent de Freida McFadden, il peut être cité ponctuellement mais n’a pas encore une importance culturelle établie."
 ---

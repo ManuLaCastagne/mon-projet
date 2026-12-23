@@ -21,6 +21,12 @@ indice_5:
   - lumières et cieux
 indice_6:
   - introspection et solitude
+nationalite:
+  - "Allemagne"
+  - "Suède"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du romantisme allemand, ses paysages et la notion de sublime sont des repères fréquents de l’histoire de l’art."
 revue_claude: 2026-12-10

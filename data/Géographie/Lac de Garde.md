@@ -24,6 +24,9 @@ indice_6 :
   - région Lombardie
 questions:
  - Quel lac glaciaire italien est le plus grand du pays ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Plus grand lac d’Italie et lieu touristique majeur, le lac de Garde est une bonne connaissance géographique sans être prioritaire."
 revue_claude: 2026-12-08

@@ -18,6 +18,11 @@ indice_5 :
   - Florence Foster Jenkins
 indice_6 : 
   - High Fidelity
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Réalisateur britannique associé à plusieurs adaptations et films prestigieux, mais moins central que les grands noms du cinéma."
 revue_claude: 2026-12-16

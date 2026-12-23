@@ -20,6 +20,9 @@ indice_6 :
   - Grandes Purges
 questions:
  - En 1934, quelle police politique soviétique désignée par un sigle de 4 lettres, remplace la Tchéka ?
+pays:
+  - "Union soviétique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Organe central de la répression stalinienne, utile pour les questions sur les purges, les déportations et l’histoire soviétique."
 ---

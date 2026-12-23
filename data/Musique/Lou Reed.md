@@ -22,6 +22,12 @@ indice_6 :
   - rock alternatif
 questions:
  - En 1973, quel artiste américain évoque James Dean dans sa chanson "Walk on the wild side"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "musicien"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure centrale du rock, exploitable par Velvet Underground, Andy Warhol, ses albums et ses chansons, avec une forte récurrence dans les quiz musicaux."
 revue_claude: 2026-12-19

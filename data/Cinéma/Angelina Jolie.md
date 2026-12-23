@@ -20,6 +20,12 @@ indice_5:
   - Humanitaire
 indice_6:
   - Maléfique
+nationalite:
+  - "États-Unis"
+  - "Cambodge"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Star mondiale identifiable par ses films, son Oscar et son engagement humanitaire, offrant de nombreux angles de questions."
 ---

@@ -17,6 +17,11 @@ indice_5 :
   - Chorégraphies de Bob Fosse
 indice_6 : 
   - Musical dramatique
+realisateur:
+  - "[[Bob Fosse]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand classique de la comédie musicale, particulièrement rentable pour les Oscars, Bob Fosse, Liza Minnelli et le contexte de la montée du nazisme."
 revue_claude: 2026-12-14

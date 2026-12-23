@@ -20,6 +20,11 @@ indice_6 :
   - Antifasciste
 questions:
  - En juin 1936, quel homme politique français succède à Albert Sarraut à la présidence du Conseil?
+nationalite:
+  - "France"
+metier:
+  - "chef de gouvernement"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Léon Blum est une référence majeure du Front populaire, des réformes sociales, du socialisme français et de la Seconde Guerre mondiale."
 ---

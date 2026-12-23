@@ -20,6 +20,12 @@ indice_5:
   - mort en 1955
 indice_6:
   - Le Concert
+nationalite:
+  - "Russie"
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Nicolas de Staël est un peintre important du XXe siècle, mais sa présence en quiz reste limitée à l'art moderne et à quelques œuvres."
 revue_claude: 2026-12-23

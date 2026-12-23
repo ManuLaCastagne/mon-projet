@@ -18,6 +18,9 @@ indice_5:
   - Daniel Gélin
 indice_6:
   - portrait de la vie de famille française
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: Série familiale française historique et marquante pour la télévision, mais aujourd'hui moins fréquente que les grandes séries internationales.
 revue_claude: 2026-12-22

@@ -22,6 +22,12 @@ indice_6 :
   - famille du Sud d'Italie
 questions:
  - En 1961, dans quel film de Luchino Visconti, avec Alain Delon, une mère et ses 4 fils...
+realisateur:
+  - "[[Luchino Visconti]]"
+pays:
+  - "Italie"
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique important du néoréalisme italien et de la filmographie de Visconti, mais relativement spécialisé dans les quiz généralistes."
 revue_claude: 2026-12-08

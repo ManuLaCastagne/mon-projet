@@ -22,6 +22,11 @@ indice_6 :
   - hommage
 questions:
  - Juste après sa disparition en 2013, à quel acteur américain, ayant tourné dans "Fast and Furious", le rappeur RZA a-t-il dédié la chanson "Destiny Bends"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur mondialement connu grâce à Fast and Furious et à sa mort prématurée, mais d’importance culturelle relativement limitée."
 revue_claude: 2026-12-19

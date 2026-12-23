@@ -20,6 +20,11 @@ indice_6 :
   - franc fort
 questions:
  - Quel homme politique, disparu à Saint-Chamond en 1994 à presque 103 ans, a institué le franc lourd...
+nationalite:
+  - "France"
+metier:
+  - "ministre"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Ancien président du Conseil et promoteur de l’emprunt Pinay, il est utile pour la IVe République mais reste peu mémorable."
 revue_claude: 2026-12-12

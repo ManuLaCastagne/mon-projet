@@ -20,6 +20,9 @@ indice_6 :
   - Crassus
 questions:
  - Quel homme politique romain forme avec Cinéma/César et Crassus un célèbre triumvirat ?
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure de la République romaine, liée à César, au triumvirat, aux conquêtes et à la guerre civile."
 ---

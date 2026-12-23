@@ -24,6 +24,9 @@ indice_6:
   - Paysage désertique
 questions:
   - Quel site naturel du nord de l'Arizona, visible dans "La Charge héroïque" de John Ford, est un territoire sacré pour les Indiens...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Site naturel et cinématographique iconique, Monument Valley apparaît dans des questions de géographie, de paysages et de cinéma."
 revue_claude: 2026-12-13

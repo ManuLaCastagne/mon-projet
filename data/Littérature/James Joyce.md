@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - De quel écrivain irlandais, auteur du roman "Ulysse" en 1922, peut-on voir la statue  dans une rue de Dublin ?
  - A quel auteur d'"Ulysse"...
+nationalite:
+  - "Irlande"
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Auteur majeur du modernisme, Joyce permet des questions nombreuses sur Ulysse, Dubliners, l’Irlande, la structure narrative et l’histoire littéraire."
 revue_claude: 2026-12-09

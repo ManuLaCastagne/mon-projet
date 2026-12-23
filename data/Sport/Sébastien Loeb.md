@@ -20,6 +20,11 @@ indice_6 :
   - Rallye Dakar
 questions:
  - J'ai obtenu mon 1er titre mondial WRC en 2004 et dominé dès lors les rallyes, aussi bien sur asphalte que sur terre. Pilote alsacien, ayant réussi l'exploit de décrocher, entre 2004 et 2012, neuf titres consécutifs de champion du monde des rallyes.
+nationalite:
+  - "France"
+metier:
+  - "pilote de rallye"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Recordman exceptionnel du rallye, régulièrement interrogé avec des entrées sur le WRC, le Dakar et les grandes courses automobiles."
 revue_claude: 2026-12-03

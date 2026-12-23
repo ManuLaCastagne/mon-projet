@@ -20,6 +20,12 @@ indice_6 :
   - Harmonices Mundi
 questions:
  - Scientifique allemand connu pour avoir donné mon nom aux 3 lois fondamentales qui régissent le mouvement des planètes...
+nationalite:
+  - "Allemagne"
+metier:
+  - "astronome"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Kepler est un grand classique de l’astronomie et de la révolution scientifique grâce à ses lois, Tycho Brahe et les orbites elliptiques."
 revue_claude: 2026-12-14

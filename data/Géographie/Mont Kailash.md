@@ -24,6 +24,9 @@ indice_6 :
   - bouddhisme et hindouisme
 questions:
  - Quelle montagne sacrée du Tibet contient la source du Brahmapoutre et de l'Indus ?
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Sommet sacré majeur de plusieurs religions asiatiques, mais assez rarement requis dans les quiz généralistes."
 revue_claude: 2026-12-18

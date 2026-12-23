@@ -19,6 +19,9 @@ indice_5 :
   - buzzer rouge
 indice_6 : 
   - Golden Buzzer
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grand programme de divertissement durable et très identifiable, régulièrement mobilisable via ses jurés, ses candidats et son format Got Talent."
 ---

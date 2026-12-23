@@ -23,6 +23,12 @@ indice_6 :
   - Passionné de nautisme et de jardins
 questions:
  - En 1876, quel artiste français représente les transformations de Paris en réalisant notamment cette toile, "Le Pont de l'Europe"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "collectionneur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Caillebotte est un peintre impressionniste et mécène important, mais moins connu et moins fréquemment interrogé que Monet, Renoir ou Manet."
 revue_claude: 2026-12-11

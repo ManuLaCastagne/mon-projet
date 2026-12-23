@@ -23,6 +23,9 @@ indice_6 :
   - fresques
 questions:
  - De quel célèbre peintre italien de la Renaissance, auteur de "La Belle Jardinière", Eugène Delacroix disait-il qu'il conversait avec les dieux ?
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Raphaël est l’un des maîtres incontournables de la Haute Renaissance, avec de multiples œuvres et liens vers l’histoire de l’art, le Vatican et l’Italie."
 revue_claude: 2026-12-05

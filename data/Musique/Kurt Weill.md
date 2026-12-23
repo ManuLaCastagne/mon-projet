@@ -18,6 +18,12 @@ indice_5 :
   - Broadway
 indice_6 : 
   - Marianna Weill
+nationalite:
+  - "Allemagne"
+  - "États-Unis"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Compositeur important du XXe siècle, à la croisée de l’opéra, du théâtre musical, de Brecht, de Broadway et de l’exil européen."
 revue_claude: 2026-12-09

@@ -22,6 +22,11 @@ indice_6 :
   - première lauréate du concours Rostropovitch
 questions:
  - Quelle violoncelliste française ayant reçu une Victoire de la musique classique en 1994 qui doit son nom à un toponyme désignant une terre en friche ?
+nationalite:
+  - "France"
+metier:
+  - "violoncelliste"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Anne Gastinel est une interprète reconnue du violoncelle français, mais son profil demeure très spécialisé."
 revue_claude: 2026-12-19

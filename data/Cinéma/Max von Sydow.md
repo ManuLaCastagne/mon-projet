@@ -18,6 +18,12 @@ indice_5 :
   - Acteur suédois
 indice_6 : 
   - Star Wars  Le Réveil de la Force
+nationalite:
+  - "Suède"
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand acteur international associé à Bergman, L’Exorciste, Flash Gordon et de nombreuses œuvres patrimoniales."
 revue_claude: 2026-11-23

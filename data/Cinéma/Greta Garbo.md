@@ -22,6 +22,12 @@ indice_6 :
   - retraite à 36 ans
 questions:
  - Quelle artiste suédoise est surnommée "la Divine", dont Fellini disait qu'elle était l'initiatrice d'une religion, le cinéma ?
+nationalite:
+  - "Suède"
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Mythe incontournable du cinéma muet et hollywoodien, associé à de nombreux films, surnoms, ruptures de carrière et repères historiques."
 revue_claude: 2026-12-14

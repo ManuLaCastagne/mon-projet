@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Dans les années 20, quel coureur de fond finlandais est entré dans l'histoire des JO en obtenant 12 médailles ?
  - De 1920 à 1928, quel athlète, spécialiste du fond et du demi-fond et surnommé le Finlandais volant, a obtenu 12 médailles olympiques?
+nationalite:
+  - "Finlande"
+metier:
+  - "coureur de fond"
+  - "athlète"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Légende de l’athlétisme olympique, associée à neuf titres, aux Jeux de Paris 1924 et à l’histoire du sport moderne."
 ---

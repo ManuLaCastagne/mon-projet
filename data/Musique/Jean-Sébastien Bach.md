@@ -22,6 +22,11 @@ indice_6:
   - Musique instrumentale
 questions:
   - Qui a écrit la "Messe en si mineur" ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondamentale de la musique occidentale, omniprésente dans les quiz par ses œuvres, sa famille, son époque et son influence."
 revue_claude: 2026-12-19

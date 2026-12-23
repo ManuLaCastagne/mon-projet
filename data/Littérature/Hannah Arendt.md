@@ -22,6 +22,13 @@ indice_6 :
   - Controverses sur le procès Eichmann
 questions:
  - En 2013, quel philosophe juive allemande, auteure des "Origines du totalitarisme", est l'héroïne d'un film de Margarethe von Trotta ?
+nationalite:
+  - "États-Unis"
+  - "Prusse"
+metier:
+  - "philosophe"
+  - "théoricienne politique"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Penseuse majeure du XXe siècle, fréquemment mobilisée sur le totalitarisme, Eichmann, la banalité du mal, la politique et la philosophie."
 revue_claude: 2026-12-20

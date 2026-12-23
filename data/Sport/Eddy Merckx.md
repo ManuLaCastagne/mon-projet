@@ -18,6 +18,9 @@ indice_5 :
   - Jeux Olympiques de Tokyo 1964
 indice_6 : 
   - Record de l'heure
+nationalite:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le Cannibale est une référence majeure du cyclisme, régulièrement interrogée via le Tour, les Grands Tours, les records et les classiques."
 ---

@@ -21,6 +21,9 @@ indice_5:
   - massif du sud-est de l'île
 indice_6:
   - paysage lunaire
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Volcan très actif et emblématique de La Réunion, régulièrement mobilisé en géographie et en sciences, avec des angles néanmoins limités."
 revue_claude: 2026-12-18

@@ -22,6 +22,11 @@ indice_6 :
   - Mémoire
 questions:
  - Quel poème de Lamartine débute par "O temps suspend ton vol" ?
+auteur:
+  - "[[Alphonse de Lamartine]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Poème romantique incontournable de Lamartine, fréquemment associé aux Méditations poétiques, à Julie Charles et à la fuite du temps."
 revue_claude: 2026-12-20

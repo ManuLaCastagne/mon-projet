@@ -41,6 +41,9 @@ questions:
  - Et en 1949, quel pays d'Asie adopte un hymne dont les 1ers mots signifient "Debout! Nous qui refusons..."
 questions:
  - Et en 1949, quel pays d'Asie adopte un hymne dont les 1ers mots signifient "Debout! Nous qui refusons..."
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Civilisation et puissance mondiale incontournables, offrant un rendement exceptionnel en histoire, géographie, politique, sciences, arts et société."
 revue_claude: 2026-12-17

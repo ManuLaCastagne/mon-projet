@@ -19,6 +19,11 @@ indice_5 :
   - France
 indice_6 : 
   - Médaille d'or
+nationalite:
+  - "France"
+metier:
+  - "escrimeur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Médaillé olympique et champion du monde d’épée, mais personnalité sportive relativement spécialisée."
 ---

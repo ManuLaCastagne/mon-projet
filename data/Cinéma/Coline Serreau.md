@@ -22,6 +22,12 @@ indice_6 :
   - famille Serreau
 questions:
  - En 1996, 4 ans après "La Crise", à quel réalisatrice doit-on "La Belle Verte"?
+nationalite:
+  - "France"
+metier:
+  - "réalisatrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisatrice française connue pour Trois hommes et un couffin et La Belle Verte, avec des liens au théâtre et à l’écologie."
 ---

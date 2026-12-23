@@ -14,6 +14,9 @@ indice_3:
 indice_4:
 indice_5:
 indice_6:
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Film d'auteur bien récompensé, exploitable par le cinéma, les Oscars et l'histoire britannique, mais de notoriété intermédiaire.
 revue_claude: 2026-11-23

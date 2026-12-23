@@ -18,6 +18,11 @@ indice_5 :
   - Cielo Drive
 indice_6 : 
   - Actrice américaine
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sa carrière et son assassinat lié à la famille Manson fournissent plusieurs angles classiques, sans en faire une figure incontournable."
 revue_claude: 2026-12-08

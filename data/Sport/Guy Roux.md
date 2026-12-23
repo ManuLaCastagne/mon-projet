@@ -20,6 +20,11 @@ indice_6 :
   - Longévité
 questions:
  - Quelle grande figure du football, née en 1938, a entraîné l'AJ Auxerre...
+nationalite:
+  - "France"
+metier:
+  - "entraîneur de football"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Entraîneur emblématique du football français, très rentable via Auxerre, sa longévité, ses joueurs révélés et ses titres nationaux."
 revue_claude: 2026-12-12

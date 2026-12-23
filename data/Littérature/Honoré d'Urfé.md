@@ -22,6 +22,11 @@ indice_6 :
   - Marquise de Valromey
 questions:
  - A partir de 1607, quel écrivain français publie le roman pastoral "L'Astrée", qui est considéré comme une oeuvre majeure du XVIIe siècle?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "L'Astrée est un jalon important du roman pastoral français, mais Honoré d'Urfé reste peu connu du grand public."
 revue_claude: 2026-11-30

@@ -19,6 +19,12 @@ indice_5 :
   - championne de France de pole dance
 indice_6 : 
   - contenus sur le bien-être
+nationalite:
+  - "France"
+metier:
+  - "youtubeuse"
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Influenceuse spécialisée dans le fitness et le développement personnel, très peu rentable pour la culture générale classique."
 revue_claude: 2026-12-01

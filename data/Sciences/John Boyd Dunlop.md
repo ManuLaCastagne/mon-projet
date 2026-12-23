@@ -20,6 +20,12 @@ indice_6 :
   - Vélo
 questions:
  - En 1887, quel ingénieur écossais met au point le 1er pneumatique?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "vétérinaire"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dunlop est une référence utile de l’histoire des transports et du pneumatique, mais généralement limitée à son invention."
 ---

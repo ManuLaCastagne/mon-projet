@@ -23,6 +23,12 @@ indice_6 :
   - université de Pau
 questions:
  - Quel romancier d'origine sénégalaise est devenu le 1er auteur français à recevoir le prestigieux Booker Prize International ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "spécialiste de la littérature"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain contemporain important sur la mémoire des tirailleurs sénégalais, mais encore peu installé dans les quiz généralistes."
 revue_claude: 2026-12-21

@@ -22,6 +22,12 @@ indice_6 :
   - Kristen Stewart
 questions:
  - En 2014, quel réalisateur réunit Kristen Stewart et Juliette Binoche pour son film "Sils Maria"?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Réalisateur français reconnu par le cinéma d’auteur, les Cahiers du cinéma et quelques collaborations prestigieuses, mais peu présent dans les quiz grand public."
 revue_claude: 2026-12-16

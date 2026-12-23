@@ -20,6 +20,13 @@ indice_6 :
   - Québec
 questions:
  - Quel astrophysicien canadien, admis en 1965 au CNRS, est l'auteur d'ouvrages comme "Dernières Nouvelles du cosmos" ou "Patience dans l'azur"?
+nationalite:
+  - "Canada"
+  - "France"
+metier:
+  - "astrophysicien"
+  - "écologiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vulgarisateur francophone très identifié en astronomie et en écologie, mais sa fréquence reste inférieure à celle des grands scientifiques historiques."
 revue_claude: 2026-12-14

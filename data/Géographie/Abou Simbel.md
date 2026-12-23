@@ -24,6 +24,9 @@ indice_6 :
   - Nubie
 questions:
  - A quel site de Nubie associe-t-on deux temples rupestres, élevés sous Ramsès II et déplacés en raison du barrage d'Assouan ?
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Site pharaonique mondialement célèbre, lié à Ramsès II, à l'UNESCO, à l'archéologie et au barrage d'Assouan."
 revue_claude: 2026-12-17

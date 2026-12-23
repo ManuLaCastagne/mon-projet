@@ -14,6 +14,11 @@ indice_5:
   - agriculture
 indice_6:
   - Amérique du Sud
+pays:
+  - "Argentine"
+  - "Uruguay"
+  - "Brésil"
+identite: a_verifier
 ---
 ###### Questions
 

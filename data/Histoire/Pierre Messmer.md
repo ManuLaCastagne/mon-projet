@@ -18,6 +18,9 @@ indice_5 :
   - Discours de Bayeux
 indice_6 : 
   - Afrique-Équatoriale française
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ancien Premier ministre et compagnon de la Libération, intéressant pour la Ve République, la décolonisation et la dissuasion nucléaire."
 ---

@@ -20,6 +20,12 @@ indice_5:
   - Réalisatrice
 indice_6:
   - Comédies dramatiques françaises
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante du cinéma français, exploitable par ses films, ses César et sa collaboration avec Jean-Pierre Bacri."
 revue_claude: 2026-12-16

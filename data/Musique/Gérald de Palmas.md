@@ -22,6 +22,11 @@ indice_6 :
   - chanteur français
 questions:
  - Chanteur né en 1967 à La Réunion, j'ai reçu en 1995 la Victoire de la musique de la révélation variétés masculine grâce à mon 1er album "La Dernière Année". Ayant écrit la chanson "Marie" pour Johnny Hallyday, je dois à Jean-Jacques Goldman les paroles de "J'en rêve encore"...
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chanteur français associé à plusieurs tubes et récompenses, mais dont l’intérêt quiz reste surtout centré sur la variété française des années 1990."
 revue_claude: 2026-11-25

@@ -21,6 +21,11 @@ indice_5:
   - Autoportraits célèbres
 indice_6:
   - Leçons d'anatomie
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Rembrandt est un maître universel de la peinture, abondamment interrogé à travers ses portraits, gravures, œuvres bibliques et son époque."
 revue_claude: 2026-12-23

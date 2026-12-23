@@ -22,6 +22,9 @@ indice_5 :
   - ville fondée par les Portugais en 1576
 indice_6 : 
   - surpopulation et embouteillages fréquents
+pays:
+  - "Angola"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Capitale d’un pays pétrolier lusophone utile pour l’histoire coloniale et africaine, mais relativement peu présente dans les questions généralistes."
 revue_claude: 2026-12-18

@@ -20,6 +20,13 @@ indice_6 :
   - Sélection nationale allemande
 questions:
  - En inscrivant son 16ème but en finale de Coupe du Monde 2014, quel attaquant allemand devient le recordman de l'épreuve ?
+nationalite:
+  - "Pologne"
+  - "Allemagne"
+metier:
+  - "footballeur"
+  - "charpentier"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Son record de buts en Coupe du monde et le titre allemand de 2014 en font une réponse fréquente du football international."
 revue_claude: 2026-12-12

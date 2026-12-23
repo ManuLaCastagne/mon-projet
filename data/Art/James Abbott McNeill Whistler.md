@@ -21,6 +21,12 @@ indice_5:
   - Londres et Paris
 indice_6:
   - Nocturnes
+nationalite:
+  - "États-Unis"
+metier:
+  - "artiste peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Whistler est associé à un portrait mondialement connu, à l’esthétisme, aux titres musicaux et à un procès célèbre avec Ruskin."
 revue_claude: 2026-12-05

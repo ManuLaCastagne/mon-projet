@@ -22,6 +22,12 @@ indice_6 :
   - humour et critique sociale
 questions:
  - En avril 2021, quel auteur anglais a publié le roman "Billy Wilder et moi", plus de 25 ans après avoir été révélé par "Testament à l'anglaise"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "satiriste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Jonathan Coe est un écrivain contemporain estimé, mais ses œuvres et ses récompenses apparaissent peu dans les quiz généralistes."
 revue_claude: 2026-12-21

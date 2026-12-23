@@ -3,6 +3,12 @@ tags:
   - XXIe
   - Années_2010
 date: 2019
+nationalite:
+  - "France"
+  - "Espagne"
+metier:
+  - "chorégraphe"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Chorégraphe reconnue dans le monde hispanophone et français, mais rarement interrogée dans un quiz généraliste."
 ---

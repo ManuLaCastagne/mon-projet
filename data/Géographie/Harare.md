@@ -22,6 +22,9 @@ indice_5 :
   - Université du Zimbabwe
 indice_6 : 
   - Mbare Musika Market
+pays:
+  - "Zimbabwe"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine classique, principalement mobilisée pour l’histoire du Zimbabwe, la décolonisation et la géographie politique."
 ---

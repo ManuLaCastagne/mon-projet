@@ -20,6 +20,12 @@ indice_5:
   - 2020 NRJ Music Awards
 indice_6:
   - apéritif
+nationalite:
+  - "France"
+  - "Mali"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Artiste francophone très connue, exploitable via Djadja, ses albums, les classements et les débats culturels, mais encore récente et moins structurante historiquement."
 revue_claude: 2026-12-04

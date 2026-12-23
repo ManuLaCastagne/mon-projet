@@ -20,6 +20,9 @@ indice_6 :
   - forêt célèbre pour ses événements historiques
 questions:
  - Quelle forêt, située près de la gare de Rethondes, abrite une clairière où, le 22 juin…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Lieu mémoriel associé aux deux armistices de 1918 et 1940, mais dont les usages quiz restent assez circonscrits."
 revue_claude: 2026-12-11

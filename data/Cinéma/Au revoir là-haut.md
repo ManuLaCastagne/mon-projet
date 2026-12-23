@@ -22,6 +22,11 @@ indice_6 :
   - masques
 questions:
  - Quel film de 2014 d'Albert Dupontel a été adapté du Goncourt 2013 ?
+realisateur:
+  - "[[Albert Dupontel]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français reconnu et régulièrement mobilisable via Dupontel, le prix Goncourt, l'après-guerre et les gueules cassées."
 revue_claude: 2026-12-16

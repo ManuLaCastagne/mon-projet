@@ -20,6 +20,9 @@ indice_5:
   - Gong Li
 indice_6:
   - Palme d'Or (1993)
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Palme d'or chinoise majeure, permettant des questions sur Chen Kaige, l'opéra de Pékin, la Chine et Cannes."
 revue_claude: 2026-12-14

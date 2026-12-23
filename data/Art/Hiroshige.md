@@ -23,6 +23,9 @@ indice_6 :
   - Pluie soudaine sur le pont Shin-Ohashi
 questions:
  - En 1857, quel artiste japonais réalise cette estampe, "Jardin ouvert au sanctuaire Fukagawa Hachiman", figurant dans la série "Cent vues célèbres d'Edo" ?
+nationalite:
+  - "Japon"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand maître de l'ukiyo-e, utile pour relier art japonais, estampes, paysages et influence sur l'impressionnisme."
 revue_claude: 2026-12-23

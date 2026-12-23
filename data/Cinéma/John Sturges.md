@@ -22,6 +22,11 @@ indice_6 :
   - westerns et films de guerre
 questions:
  - Qui a réalisé en 1960 le western "Les Sept Mercenaires" avec Yul Brynner, Eli Wallach et Steve McQueen ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Les Sept Mercenaires et La Grande Évasion assurent à John Sturges une place identifiable, mais son œuvre demeure relativement ciblée."
 revue_claude: 2026-12-16

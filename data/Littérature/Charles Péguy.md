@@ -20,6 +20,12 @@ indice_5:
   - Le Mystère de la charité de Jeanne d'Arc
 indice_6:
   - Mort à la Première Guerre mondiale
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Écrivain engagé et figure du catholicisme français, utile pour l’Affaire Dreyfus, la poésie et la Première Guerre mondiale, mais moins central que les grands classiques.
 revue_claude: 2026-12-10

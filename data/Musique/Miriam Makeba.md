@@ -22,6 +22,12 @@ indice_6 :
   - exil
 questions:
  - Quelle chanteuse sud-africaine, disparue en 2008, s'est fait connaître dans le monde entier avec le tube "Pata Pata", à l'origine interprété en zoulou?
+nationalite:
+  - "Afrique du Sud"
+  - "Algérie"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "« Mama Africa » permet des questions sur la musique africaine, l’apartheid, les droits civiques et la world music."
 revue_claude: 2026-12-04

@@ -18,6 +18,9 @@ indice_5:
   - Palais Gyeongbokgung
 indice_6:
   - K-pop
+pays:
+  - "Corée du Sud"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: Capitale mondiale très connue, ouvrant sur la Corée, les Jeux de 1988, la géopolitique asiatique, la culture et l'économie.
 ---

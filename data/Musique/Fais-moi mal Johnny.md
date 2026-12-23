@@ -21,6 +21,9 @@ indice_5:
 indice_6: 
 questions:
   - Dans quelle chanson de 1956, écrite par Boris Vian et composée...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanson provocatrice de Boris Vian régulièrement citée pour la censure, Magali Noël et les débuts du rock français."
 revue_claude: 2026-12-19

@@ -20,6 +20,12 @@ indice_5:
   - Le Capitan
 indice_6:
   - acteur et réalisateur français
+nationalite:
+  - "France"
+metier:
+  - "cascadeur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure majeure du cinéma fantastique et de cape et d’épée, liée à Cocteau, Fantômas et plusieurs classiques français."
 ---

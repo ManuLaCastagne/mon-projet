@@ -20,6 +20,9 @@ indice_6 :
   - athlétisme
 questions:
  - Quel athlète français, disparu en 2011, remporte en 1984 à Los Angeles le titre olympique de saut à la perche ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion olympique français de la perche, surtout mobilisable pour quelques questions historiques d’athlétisme."
 ---

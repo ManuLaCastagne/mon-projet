@@ -18,6 +18,12 @@ indice_5 :
 indice_6 : 
   - accompagnement par un orchestre en direct
 revue_claude: 2026-12-23
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "imitateur"
+identite: a_verifier
 ---
 
 ![Image de Michaël Gregorio](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/MICHAEL_PRESS_web.jpg/960px-MICHAEL_PRESS_web.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

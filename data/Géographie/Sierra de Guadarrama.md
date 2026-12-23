@@ -22,6 +22,9 @@ indice_6:
   - Peñalara
 questions:
   - Quelle chaîne de montagne située entre le Tage et le Douro sépare la Nouvelle Castille de la Vieille Castille ?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Massif espagnol d’intérêt régional, peu fréquent dans les quiz généralistes malgré son parc national."
 revue_claude: 2026-12-09

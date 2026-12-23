@@ -22,6 +22,11 @@ indice_6 :
   - De Asse et Partibus Eius
 questions:
  - Quel humaniste français auteur des "Commentaires sur la langue grecque" est  à l'origine de la fondation du Collège de France ?
+nationalite:
+  - "France"
+metier:
+  - "érudit"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Humaniste important de la Renaissance française, mais surtout rencontré dans des questions spécialisées sur l'érudition et les institutions."
 revue_claude: 2026-12-10

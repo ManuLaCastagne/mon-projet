@@ -20,6 +20,11 @@ indice_6 :
   - France
 questions:
  - En 1976, quel athlète français devient le 1er Européen à être sacré champion olympique sur 110 m haies ?
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et ancien responsable sportif, utile pour des questions d'athlétisme, de politique sportive et de Jeux de Montréal."
 ---

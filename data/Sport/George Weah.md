@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Quel ancien Ballon d'or, devenu président de son pays, est le père d'un attaquant évoluant à Lille?
  - En 2017, quel ancien footballeur du PSG, 1er joueur africain à recevoir le Ballon d'or est élu président de son pays, le Libéria ?
+nationalite:
+  - "Liberia"
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sujet particulièrement rentable grâce au croisement entre football, Ballon d'or, histoire africaine et présidence du Liberia."
 ---

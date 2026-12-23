@@ -24,6 +24,9 @@ indice_6 :
   - Marché de Ballarò
 questions:
  - Je m'étends sur la côte  d'une île entre Trapani et Cefalù au fond d'un golfe donnant sur la mer Tyrrhénienne.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande ville méditerranéenne permettant des questions sur la Sicile, les civilisations phénicienne et normande, la mafia et le patrimoine."
 revue_claude: 2026-12-04

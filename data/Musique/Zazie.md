@@ -22,6 +22,11 @@ indice_6 :
   - Album Zen
 questions:
  - Sous quel pseudonyme connaît-on mieux la chanteuse Isabelle de Truchis de Varennes, interprète des tubes...
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Chanteuse et autrice française très connue, exploitable via ses albums, ses textes, les Victoires et The Voice."
 revue_claude: 2026-12-19

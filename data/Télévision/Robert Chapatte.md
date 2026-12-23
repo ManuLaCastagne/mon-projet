@@ -20,6 +20,12 @@ indice_6 :
   - Le Sport en questions
 questions:
  - En 1975, quel ancien coureur cycliste professionnel, devenu journaliste sportif, lance l'émission télévisée "Stade 2"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pionnier du commentaire cycliste et du journalisme sportif, utile pour les questions sur le Tour de France et la télévision sportive."
 revue_claude: 2026-12-10

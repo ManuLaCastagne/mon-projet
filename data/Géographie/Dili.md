@@ -22,6 +22,9 @@ indice_5 :
   - langue officielle le tétoum
 indice_6 : 
   - ancienne colonie portugaise
+pays:
+  - "Timor oriental"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Capitale d’un jeune État fréquemment mobilisée dans les questions sur le Timor oriental, mais à faible transversalité."
 revue_claude: 2026-11-25

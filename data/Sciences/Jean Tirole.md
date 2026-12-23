@@ -20,6 +20,11 @@ indice_6 :
   - Monopoles
 questions:
  - Quel économiste français ayant étudié à l'École Polytechnique a reçu en 2014 le prix Nobel de sciences économiques ?
+nationalite:
+  - "France"
+metier:
+  - "économiste"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Jean Tirole est un économiste français connu grâce au Nobel, mais ses thèmes restent moins fréquents et moins accessibles dans les quiz généralistes."
 ---

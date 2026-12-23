@@ -20,6 +20,9 @@ indice_6 :
   - série française
 questions:
  - Série dans laquelle Hélène Fillières incarne une jeune femme à la tête d'un clan corse.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Série française reconnue de Canal+ sur la mafia corse, mais sa fréquence et sa portée restent inférieures à celles des grandes séries internationales."
 revue_claude: 2026-12-22

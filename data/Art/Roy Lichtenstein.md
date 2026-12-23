@@ -21,6 +21,11 @@ indice_5 :
   - wham!
 indice_6 : 
   - couleurs vives
+nationalite:
+  - "États-Unis"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lichtenstein est un représentant majeur du Pop art, identifiable par la bande dessinée, les points Benday, Whaam! et la culture de masse."
 revue_claude: 2026-12-23

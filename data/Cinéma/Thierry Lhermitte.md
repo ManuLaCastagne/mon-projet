@@ -22,6 +22,11 @@ indice_6 :
   - Pierre Brochant
 questions:
  - En 1986, avec quel acteur Josiane Balasko partage-t-elle la vedette dans le film "Nuit d'ivresse"...
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur très populaire en France, relié au Splendid, au Dîner de cons, à de nombreuses comédies et à la télévision."
 revue_claude: 2026-12-15

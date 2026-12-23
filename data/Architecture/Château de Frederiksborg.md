@@ -21,6 +21,9 @@ indice_5:
   - Frédéric II et Christian IV
 indice_6:
   - riche décoration intérieure
+pays:
+  - "Danemark"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Palais danois majeur de la Renaissance, mais peu fréquent dans les quiz francophones en dehors de la culture nordique."
 revue_claude: 2026-12-07

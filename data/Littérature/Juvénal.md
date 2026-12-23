@@ -1,6 +1,12 @@
 ---
 tags:
   - Latin
+nationalite:
+  - "Rome antique"
+metier:
+  - "satiriste"
+  - "poète"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Satiriste latin classique, utile pour identifier la satire romaine et quelques formules célèbres, sans être un marronnier majeur."
 ---

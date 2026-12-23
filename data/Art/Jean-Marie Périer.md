@@ -21,6 +21,12 @@ indice_5:
   - Antoine et Françoise Hardy
 indice_6:
   - Fils de Henri Salvador
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: Jean-Marie Périer est très utile pour la photographie des années yé-yé et Salut les copains, mais son champ reste principalement musical et générationnel.
 revue_claude: 2026-12-05

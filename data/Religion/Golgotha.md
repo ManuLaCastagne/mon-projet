@@ -19,6 +19,9 @@ indice_5:
   - Passion du Christ
 indice_6:
   - Mont du Calvaire
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Lieu de la crucifixion, référence chrétienne très classique et facilement réutilisable dans les questions sur Jésus et Jérusalem."
 revue_claude: 2026-12-13

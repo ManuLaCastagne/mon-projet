@@ -22,6 +22,11 @@ indice_6 :
   - Emmanuel Macron
 questions:
  - En 2021, écrivain qui évoque dans "Le Dernier Enfant" le déchirement d'une mère voyant son dernier fils partir ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain français contemporain identifiable par ses romans intimes et leurs adaptations, mais de fréquence modérée dans les quiz."
 revue_claude: 2026-12-21

@@ -20,6 +20,13 @@ indice_5:
   - cinéma soviétique
 indice_6:
   - influent dans le montage filmique
+auteur:
+  - "[[Sergueï Eisenstein]]"
+realisateur:
+  - "[[Sergueï Eisenstein]]"
+pays:
+  - "Union soviétique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Œuvre fondatrice du cinéma soviétique et du montage, régulièrement mobilisée en cinéma, histoire et culture politique."
 revue_claude: 2026-12-08

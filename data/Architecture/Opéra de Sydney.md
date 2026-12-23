@@ -23,6 +23,9 @@ indice_6 :
   - Sails
 questions:
  - Quel bâtiment australien au toit en forme de coquilles ou de voiles...
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "L’Opéra de Sydney est un symbole architectural mondial, extrêmement fréquent et rentable pour les questions sur l’Australie, l’UNESCO et l’architecture."
 revue_claude: 2026-12-07

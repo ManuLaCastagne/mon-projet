@@ -20,6 +20,11 @@ indice_6 :
   - Premier chancelier de la République fédérale d'Allemagne
 questions:
  - En 1953, quel homme politique allemand est réélu de l'Allemagne fédérale ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "chancelier"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure fondatrice de l’Allemagne fédérale, rentable pour les questions sur l’après-guerre, l’Europe et la reconstruction allemande."
 ---

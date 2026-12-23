@@ -22,6 +22,13 @@ indice_6 :
   - fusion rock et latin jazz
 questions:
  - A quel célèbre guitariste, né au Mexique en 1947, doit-on des tubes comme "Black Magic Woman" ou "Oye como va" ?
+nationalite:
+  - "Mexique"
+  - "États-Unis"
+metier:
+  - "guitariste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Guitariste très célèbre, relié au rock latino, à Woodstock, aux Grammy Awards et à des tubes comme Smooth."
 revue_claude: 2026-12-19

@@ -26,6 +26,9 @@ indice_5:
 indice_6:
   - Université
 questions: []
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Ville belge classique, exploitable par son histoire, son patrimoine, la Meuse, l’université et la gare de Calatrava, mais rarement prioritaire."
 revue_claude: 2026-11-25

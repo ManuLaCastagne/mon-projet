@@ -24,6 +24,9 @@ indice_6 :
   - chemin côtier
 questions:
  - Quelle île du golfe du Morbihan, en forme de croix, abrite notamment le bois d'Amour et le bois des Soupirs?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Île bretonne de notoriété limitée, susceptible d’apparaître seulement dans des questions touristiques ou régionales."
 revue_claude: 2026-11-25

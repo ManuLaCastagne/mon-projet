@@ -22,6 +22,12 @@ indice_6 :
   - Whole Lotta Love
 questions:
  - Quel musicien, futur leader de Led Zeppelin, accompagnait E.Mitchell à la guitare, sur cette chanson?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "guitariste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Guitariste fondateur de Led Zeppelin, il intervient dans de nombreuses questions sur le rock, les albums et l’histoire de la musique populaire."
 ---

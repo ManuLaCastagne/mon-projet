@@ -18,6 +18,12 @@ indice_5:
   - Championnats du monde
 indice_6:
   - Patinage artistique
+nationalite:
+  - "France"
+metier:
+  - "danseur sur glace"
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Danseur sur glace récompensé avec Nathalie Péchalat, il reste principalement une réponse de quiz sportif spécialisé."
 ---

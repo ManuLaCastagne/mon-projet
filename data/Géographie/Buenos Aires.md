@@ -22,6 +22,9 @@ indice_5 :
   - Porteños
 indice_6 : 
   - Obélisque
+pays:
+  - "Argentine"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Buenos Aires est une capitale majeure, ouvrant sur l’Argentine, le tango, l’immigration, la littérature, le football et l’histoire sud-américaine."
 ---

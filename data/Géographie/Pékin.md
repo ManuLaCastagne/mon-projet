@@ -22,6 +22,9 @@ indice_5 :
   - Place Tian'anmen
 indice_6 : 
   - Stade national de Pékin
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Capitale mondiale majeure, indispensable pour la Chine, l’histoire impériale, la géopolitique, les Jeux olympiques et le patrimoine."
 revue_claude: 2026-12-17

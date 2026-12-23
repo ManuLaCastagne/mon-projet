@@ -22,6 +22,9 @@ indice_6 :
   - humour français
 questions:
  - En 1986, dans quel film Thierry Lhermitte joue-t-il un présentateur télé qui, après une soirée arrosée, se retrouve en compagnie...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française populaire dans son époque, surtout exploitable par son casting et quelques scènes cultes, avec une portée limitée."
 ---

@@ -19,6 +19,12 @@ indice_5 :
   - humoriste
 indice_6 : 
   - jeux télévisés
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animateur durable d'un jeu télévisé quotidien majeur, avec des liens supplémentaires vers la fiction et les records télévisuels."
 revue_claude: 2026-11-30

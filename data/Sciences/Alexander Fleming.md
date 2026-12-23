@@ -20,6 +20,12 @@ indice_6 :
   - Prix Nobel de Physiologie ou Médecine
 questions:
  - En 1928, quel médecin britannique découvre la pénicilline ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "bactériologiste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Découvreur de la pénicilline, il constitue un marronnier scientifique et médical aux applications et repères historiques multiples."
 ---

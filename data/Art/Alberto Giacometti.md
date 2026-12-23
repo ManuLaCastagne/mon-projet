@@ -21,6 +21,13 @@ indice_5 :
   - figures de bronze
 indice_6 : 
   - existentialisme
+nationalite:
+  - "Suisse"
+  - "France"
+metier:
+  - "sculpteur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sculpteur majeur du XXe siècle, régulièrement interrogé via ses silhouettes, L’Homme qui marche, le marché de l’art et l’art moderne."
 revue_claude: 2026-12-01

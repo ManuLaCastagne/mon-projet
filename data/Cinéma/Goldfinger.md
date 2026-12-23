@@ -20,6 +20,10 @@ indice_5 :
   - Gert Fröbe
 indice_6 : 
   - Shirley Bassey
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "L’un des James Bond les plus célèbres, associé à Sean Connery, Auric Goldfinger, Shirley Bassey et plusieurs scènes cultes."
 revue_claude: 2026-12-14

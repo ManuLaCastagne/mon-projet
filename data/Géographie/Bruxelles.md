@@ -22,6 +22,9 @@ indice_5 :
   - Parlement européen
 indice_6 : 
   - gaufres
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Bruxelles est une capitale incontournable, à la fois centre européen et belge, riche en institutions, histoire, patrimoine, gastronomie et culture."
 revue_claude: 2026-12-17

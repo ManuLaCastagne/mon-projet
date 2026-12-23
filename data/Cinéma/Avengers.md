@@ -22,6 +22,9 @@ indice_6:
   - Infinity Stones
 questions:
   - En 2012, dans quel film avec Robert Downey Jr et Scarlett Johansson des superhéros s'unissent-ils pour sauver la planète?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Premier grand rassemblement Marvel, fréquemment interrogé via ses héros, son antagoniste, sa production et son succès commercial."
 revue_claude: 2026-12-15

@@ -22,6 +22,11 @@ indice_6 :
   - Reine
 questions:
  - 1948. Film de J. Cocteau où une reine veuve jouée par E. Feuillère aime un anarchiste ?
+realisateur:
+  - "[[Jean Cocteau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Œuvre de Jean Cocteau utile pour le cinéma français, mais nettement moins fréquente que ses références les plus célèbres."
 ---

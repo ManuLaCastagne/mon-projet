@@ -22,6 +22,9 @@ indice_5 :
   - Ledra Street
 indice_6 : 
   - Sud grec et Nord turc
+pays:
+  - "Chypre"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale de Chypre régulièrement associée à sa division, à la question chypriote et à la Méditerranée orientale, mais de portée limitée."
 ---

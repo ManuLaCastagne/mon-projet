@@ -20,6 +20,9 @@ indice_5:
   - Buffalo Bill
 indice_6:
   - Anthony Hopkins
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Classique universel du thriller, incontournable pour les Oscars, Hannibal Lecter, Jodie Foster, Anthony Hopkins et le cinéma policier.
 revue_claude: 2026-12-14

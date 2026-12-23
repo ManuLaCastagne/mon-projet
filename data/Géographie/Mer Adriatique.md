@@ -24,6 +24,11 @@ indice_6 :
   - Trieste
 questions:
  - Je suis reliée à la mer Ionienne par le canal d'Otrante. Partie de la Méditerranée, je présente un contraste entre mes 2 rives, droite et continue sur la côte italienne, abrupte et découpée sur la côte balkanique.
+pays:
+  - "Italie"
+  - "Croatie"
+  - "Bosnie-Herzégovine"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Mer européenne importante pour la géographie méditerranéenne, les Balkans, les échanges et l'histoire maritime."
 revue_claude: 2026-12-08

@@ -23,6 +23,12 @@ indice_6 :
   - Illustrateur des Heures d'Étienne Chevalier
 questions:
  - En 1475, quel célèbre peintre et enlumineur devient peintre du roi Louis XI?
+nationalite:
+  - "France"
+metier:
+  - "enlumineur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fouquet est un peintre et enlumineur majeur de la Renaissance française, mais principalement mobilisé dans des questions d’histoire de l’art."
 revue_claude: 2026-12-23

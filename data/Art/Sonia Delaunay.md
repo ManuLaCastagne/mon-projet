@@ -23,6 +23,10 @@ indice_6 :
   - couleurs vives et dynamiques
 questions:
  - Quelle artiste française d'origine russe disparue en 1979 a comme son mari Robert mené des recherches sur la couleur pure et les rythmes en peinture ?
+nationalite:
+  - "France"
+  - "Russie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Sonia Delaunay offre des liens rentables avec l’abstraction, l’Orphisme, la couleur, la mode et les Ballets russes."
 revue_claude: 2026-12-05

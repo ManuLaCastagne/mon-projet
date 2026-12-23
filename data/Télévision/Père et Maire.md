@@ -20,6 +20,9 @@ indice_6 :
   - comédie dramatique
 questions:
  - Série qui réunit un curé et un élu municipal…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Série française populaire mais relativement secondaire, généralement interrogée sur son duo de personnages et sa diffusion sur TF1."
 revue_claude: 2026-12-22

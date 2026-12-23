@@ -22,6 +22,12 @@ indice_6 :
   - voix nasale
 questions:
  - A quel artiste, considéré comme l'un des plus grands chanteurs à succès de la musique italienne, doit-on "Una storia importante"...
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette italienne bien connue dans l'espace francophone, mais principalement interrogée à travers quelques succès de pop internationale."
 ---

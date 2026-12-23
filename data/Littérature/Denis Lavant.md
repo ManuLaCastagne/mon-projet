@@ -21,6 +21,11 @@ indice_5:
   - interprète de texte et poésie
 indice_6:
   - collaboration avec des auteurs contemporains
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur apprécié des cinéphiles pour ses collaborations avec Leos Carax, mais peu fréquent dans la culture générale généraliste."
 revue_claude: 2026-12-21

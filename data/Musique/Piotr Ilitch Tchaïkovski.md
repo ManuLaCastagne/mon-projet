@@ -20,6 +20,11 @@ indice_5:
   - Roméo et Juliette
 indice_6:
   - Ouverture 1812
+nationalite:
+  - "Russie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: Compositeur mondialement célèbre, ses ballets, œuvres symphoniques et liens avec la littérature offrent de nombreux points d'entrée classiques.
 ---

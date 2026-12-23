@@ -22,6 +22,9 @@ indice_6 :
   - adaptation cinématographique de 1987 par Maurice Pialat
 questions:
  - En 1926, dans quel roman Georges Bernanos met-il en scène l'abbé Donissan et la jeune Mouchette?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman important de Bernanos et du catholicisme littéraire français, mais relativement peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-21

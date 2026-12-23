@@ -20,6 +20,9 @@ indice_6 :
   - Troisième ligne
 questions:
  - Rugbyman ayant évolué 14 saisons au Stade Français avant de rejoindre Toulon en 2019, aux 142 sélections avec l'Italie ?
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitaine et recordman de sélections de l’Italie, utile dans les quiz de rugby mais moins transversal que les grandes vedettes internationales."
 ---

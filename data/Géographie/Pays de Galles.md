@@ -22,6 +22,9 @@ indice_6 :
   - rivière Severn
 questions:
  - Quelle équipe du tournoi des 6 nations possède un blason orné de 3 plumes d'autruche ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nation constitutive du Royaume-Uni régulièrement associée au dragon, à Cardiff, au rugby, aux paysages et à la culture celte."
 ---

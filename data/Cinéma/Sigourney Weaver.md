@@ -22,6 +22,11 @@ indice_6 :
   - Ghostbusters
 questions:
  - Entre 1979 et 1997, quelle actrice a incarné Helen Ripley dans "Alien" à quatre reprises ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "L’interprétation de Ripley dans Alien et ses rôles dans Avatar ou Gorilles dans la brume rendent cette actrice très rentable en quiz."
 revue_claude: 2026-12-08

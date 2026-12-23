@@ -20,6 +20,9 @@ indice_6 :
   - résolution de crimes
 questions:
  - Quelle série télévisée américaine créée par Andy Breckman a pour personnage principal un ancien policier, tourmenté par des troubles obsessionnels...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Série policière très connue des années 2000, fréquemment identifiable grâce à Adrian Monk, ses phobies et Tony Shalhoub."
 revue_claude: 2026-11-30

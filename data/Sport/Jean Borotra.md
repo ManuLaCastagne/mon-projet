@@ -20,6 +20,11 @@ indice_6 :
   - Années 1920-1930
 questions:
  - Quel champion de tennis né en 1898, surnommé le Basque bondissant...
+nationalite:
+  - "France"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Borotra combine tennis, Quatre Mousquetaires et épisodes de la Seconde Guerre mondiale, ce qui élargit nettement ses angles de quiz."
 ---

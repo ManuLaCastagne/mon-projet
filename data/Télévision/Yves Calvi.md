@@ -20,6 +20,12 @@ indice_6 :
   - animateur
 questions:
  - Ayant commencé ma carrière à la radio sur RFI en 1986, j'ai animé pour France Télévisions les émissions "Mots croisés (émission)", "Le grand..."
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Journaliste associé à C dans l’air et à plusieurs émissions d’actualité, régulièrement mobilisable dans les questions médiatiques françaises."
 revue_claude: 2026-12-10

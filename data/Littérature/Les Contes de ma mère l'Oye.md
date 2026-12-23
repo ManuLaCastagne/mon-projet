@@ -22,6 +22,11 @@ indice_6 :
   - La Belle au bois dormant
 questions:
  - Dans l'édition des "Contes" de Perrault parue en 1697, quel sous-titre figurait en frontispice sous le titre original?
+auteur:
+  - "[[Charles Perrault]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Recueil de Perrault à l’origine de contes universellement connus, offrant de nombreux liens avec la littérature, l’enfance et la tradition orale."
 revue_claude: 2026-12-04

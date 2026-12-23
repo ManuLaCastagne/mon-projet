@@ -20,6 +20,11 @@ indice_6 :
   - comédie
 questions:
  - Quelle comédienne, qui a fêté ses 50 ans en 2020, a incarné Fabienne Lepic dans la série "Fais pas ci, fais pas ça"?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française reconnue grâce à plusieurs rôles, mais dont la présence dans les quiz généralistes reste occasionnelle."
 revue_claude: 2026-11-30

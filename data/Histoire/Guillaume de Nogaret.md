@@ -20,6 +20,11 @@ indice_6 :
   - juriste et homme politique influent
 questions:
  - Quel légiste de Philippe IV le Bel, mort en 1313, a joué un rôle actif dans la disparition de l'ordre des Templiers?
+nationalite:
+  - "France"
+metier:
+  - "juriste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Conseiller important de Philippe le Bel, mais principalement utile pour quelques questions spécialisées sur Boniface VIII et les Templiers."
 ---

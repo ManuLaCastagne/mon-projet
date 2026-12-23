@@ -19,6 +19,11 @@ indice_5 :
   - auteur du livre Le Tsunami Marine Le Pen
 indice_6 : 
   - visage connu de l'actualité sur France 2
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Journaliste de télévision relativement peu connu, dont les principaux repères produisent peu de questions généralistes."
 ---

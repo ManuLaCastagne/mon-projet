@@ -22,6 +22,12 @@ indice_6 :
   - fusion jazz et classique
 questions:
  - Compositeur, pianiste et chef d'orchestre né en 1898, j'entre à 15 ans au service d'un éditeur de chansons populaires. Tentant ma chance dans la comédie musicale à Broadway à partir de 1917, je rencontre le succès en 1924 avec "Rhapsody in Blue", puis avec...
+nationalite:
+  - "États-Unis"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur américain central pour les liens entre jazz, musique classique, opéra et comédie musicale, notamment avec Rhapsody in Blue."
 revue_claude: 2026-12-04

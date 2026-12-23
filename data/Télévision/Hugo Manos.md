@@ -19,6 +19,12 @@ indice_5 :
   - français d'origine grecque
 indice_6 : 
   - relation avec les médias
+nationalite:
+  - "France"
+metier:
+  - "chroniqueur"
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Chroniqueur et influenceur récent principalement connu d'un public de téléréalité, avec une faible rentabilité en culture générale."
 revue_claude: 2026-12-23

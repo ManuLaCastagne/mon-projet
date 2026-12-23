@@ -20,6 +20,11 @@ indice_6 :
   - dirigeant européen influent
 questions:
  - De 2014 à 2019, quel ancien Premier ministre du Luxembourg a été président de la Commission européenne?
+nationalite:
+  - "Luxembourg"
+metier:
+  - "ministre des Finances"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Ancien Premier ministre luxembourgeois et président de la Commission européenne, il est utile pour l’Union européenne mais demeure une figure récente spécialisée."
 revue_claude: 2026-12-11

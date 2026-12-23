@@ -21,6 +21,11 @@ indice_5:
   - origines franco-grecques
 indice_6:
   - musiques pour films français et internationaux
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Compositeur de musique de film associé à de grandes productions et à plusieurs réalisateurs, mais encore relativement spécialisé."
 ---

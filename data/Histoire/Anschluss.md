@@ -20,6 +20,9 @@ indice_6 :
   - Adolf Hitler
 questions:
  - En 1938, quel nom a-t-on donné à l'annexion de l'Autriche par l'Allemagne?
+pays:
+  - "État fédéral d'Autriche"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Terme central de l’expansion nazie et de la marche vers la Seconde Guerre mondiale, l’Anschluss revient sous de nombreuses formulations."
 ---

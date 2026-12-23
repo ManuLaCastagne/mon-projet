@@ -20,6 +20,11 @@ indice_5:
   - pilotes de course
 indice_6:
   - Formule 1
+auteur:
+  - "[[Jean Graton]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Héros automobile classique de la bande dessinée franco-belge, identifiable par son univers de courses mais peu transversal hors de la BD."
 revue_claude: 2026-12-21

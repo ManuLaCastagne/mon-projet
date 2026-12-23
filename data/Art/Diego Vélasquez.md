@@ -21,6 +21,11 @@ indice_5:
   - autodidacte de Séville
 indice_6:
   - portraits royaux
+nationalite:
+  - "Espagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Vélasquez, auteur des Ménines et peintre de la cour de Philippe IV, est une figure majeure de la peinture européenne régulièrement questionnée."
 revue_claude: 2026-12-10

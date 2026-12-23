@@ -22,6 +22,12 @@ indice_6 :
   - relation mère-fille
 questions:
  - Au XVIIe, à quelle marquise doit-on de très nombreuses lettres écrites à sa fille, Madame de Grignan ?
+nationalite:
+  - "France"
+metier:
+  - "épistolière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Épistolière emblématique du Grand Siècle, fréquemment interrogée à travers ses lettres, la cour de Louis XIV et sa relation avec sa fille."
 revue_claude: 2026-12-20

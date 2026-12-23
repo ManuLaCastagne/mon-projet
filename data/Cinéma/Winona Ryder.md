@@ -18,6 +18,11 @@ indice_5:
   - Edward aux mains d'argent
 indice_6:
   - Reality Bites
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice très connue pour plusieurs films cultes des années 1980-1990 et pour Stranger Things, mais d'importance culturelle limitée."
 revue_claude: 2026-12-16

@@ -22,6 +22,11 @@ indice_6 :
   - 19ème siècle
 questions:
  - Ecrivain né en 1821. Je débute dans les lettres en traduisant "Eugénie Grandet", avant de publier en 1846 mon 1er roman "Les pauvres gens". Condamné à mort puis gracié, je passe plusieurs années au bagne en Sibérie avant d'écrire mes romans les plus célèbres tels que "L'idiot"...
+nationalite:
+  - "Russie"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Écrivain mondialement incontournable, ouvrant de nombreuses questions sur ses romans, sa psychologie, sa vie et la littérature russe."
 revue_claude: 2026-12-19

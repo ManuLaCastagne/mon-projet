@@ -20,6 +20,13 @@ indice_6 :
   - responsable de nombreuses violations des droits de l'homme
 questions:
  - En 2007, quel chef d'état d'Ouganda Forest Whitaker incarne-t-il dans "Le Dernier roi d'Ecosse" ?
+nationalite:
+  - "Ouganda"
+  - "Arabie saoudite"
+metier:
+  - "officier"
+  - "militaire"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Dictateur africain très identifiable, utile pour l’histoire de l’Ouganda et des régimes autoritaires du XXe siècle."
 ---

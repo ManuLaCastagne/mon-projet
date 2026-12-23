@@ -20,6 +20,12 @@ indice_5:
   - Homogenic
 indice_6:
   - voix distincte
+nationalite:
+  - "Islande"
+metier:
+  - "chanteuse"
+  - "compositrice"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Artiste islandaise majeure de la pop expérimentale, utile pour des questions sur la musique, le cinéma et l’avant-garde."
 ---

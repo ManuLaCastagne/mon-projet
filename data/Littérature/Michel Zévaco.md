@@ -22,6 +22,12 @@ indice_6 :
   - anarchiste
 questions:
  - A quel auteur né en 1860 doit-on les romans "Le Capitan" et "Le Pardaillan" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Feuilletoniste français important dans le roman populaire, mais aujourd’hui peu connu et rarement présent hors de questions littéraires spécialisées."
 ---

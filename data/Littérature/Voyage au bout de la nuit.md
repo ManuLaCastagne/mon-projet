@@ -22,6 +22,11 @@ indice_6 :
   - style innovant
 questions:
  - En 1932, quel roman de Céline n'obtient que trois voix…
+auteur:
+  - "[[Louis-Ferdinand Céline]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Céline, fréquemment associé à son style, à Bardamu, à la guerre et à la littérature française du XXe siècle."
 revue_claude: 2026-12-10

@@ -22,6 +22,9 @@ indice_6:
   - résistance ouvrière
 questions:
   - Dans le cimetière du Père Lachaise, quel mur doit son nom au dernier défenseur de la commune fusillé en mai 1871 ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Lieu de mémoire important de la Commune de Paris, le Mur des Fédérés demeure néanmoins une référence historique assez spécialisée."
 revue_claude: 2026-12-02

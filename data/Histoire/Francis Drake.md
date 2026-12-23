@@ -20,6 +20,12 @@ indice_6 :
   - capitaine du Golden Hind
 questions:
  - Corsaire anglais fait vice-amiral par la reine Elisabeth Ire, en 1587, j'entre dans la rade de Cadiz et y détruis la flotte espagnole.  Ayant accompli le 2e tour du monde après Fernando de Magellan, je suis…
+nationalite:
+  - "Angleterre"
+metier:
+  - "corsaire"
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Navigateur, corsaire et acteur de la défaite de l’Armada, il ouvre plusieurs angles sur les explorations et l’histoire anglaise."
 ---

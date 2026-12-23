@@ -18,6 +18,11 @@ indice_5 :
   - English Painter
 indice_6 : 
   - Captain John Hamilton
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "artiste peintre"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Premier président de la Royal Academy et portraitiste important, Reynolds reste toutefois peu connu du joueur généraliste."
 ---

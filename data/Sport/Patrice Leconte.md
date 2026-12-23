@@ -20,6 +20,11 @@ indice_6 :
   - Le Mari de la coiffeuse
 questions:
  - A quel cinéaste doit-on les longs-métrages "Ridicule" et "Tandem"...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur français très connu, interrogable à travers le cinéma, ses œuvres, ses acteurs et son parcours sportif atypique."
 revue_claude: 2026-12-12

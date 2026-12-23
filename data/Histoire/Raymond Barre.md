@@ -20,6 +20,11 @@ indice_6 :
   - natif de Saint-Denis de La Réunion
 questions:
  - Ayant mené une politique de rigueur afin de redresser la situation économique du pays, j'ai exercé les fonctions de ministre de l'Economie et des Finances de 76 à 78, tout en étant Premier ministre.  Longtemps député du Rhône et maire de Lyon...
+nationalite:
+  - "France"
+metier:
+  - "économiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier ministre et économiste français classique, principalement mobilisé dans les questions sur la Ve République et Giscard."
 ---

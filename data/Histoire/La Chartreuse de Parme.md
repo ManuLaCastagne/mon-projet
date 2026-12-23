@@ -20,6 +20,11 @@ indice_6 :
   - romantisme
 questions:
  - Dans quel roman de Stendhal le héros, Fabrice del Dongo...
+auteur:
+  - "[[Stendhal]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman important de Stendhal, régulièrement cité en littérature française mais moins transversal qu’un très grand classique canonique."
 revue_claude: 2026-12-11

@@ -18,6 +18,11 @@ indice_5 :
   - Empirisme
 indice_6 : 
   - Philosophe du Siècle des Lumières
+nationalite:
+  - "Angleterre"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Locke est fondamental pour l’empirisme, la philosophie politique, les droits naturels, les Lumières et l’histoire intellectuelle des États-Unis."
 revue_claude: 2026-12-09

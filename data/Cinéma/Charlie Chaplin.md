@@ -22,6 +22,12 @@ indice_6 :
   - Charlot
 questions:
  - Je suis devenu célèbre dans les années 1910 en créant un personnage de vagabond sensible et maladroit. Britannique auquel on doit les films "Le Kid", "Les Temps modernes" et "Le Dictateur", je suis…
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle du cinéma, ouvrant sur le muet, la réalisation, les œuvres, la politique, Hollywood et l’histoire culturelle."
 revue_claude: 2026-12-06

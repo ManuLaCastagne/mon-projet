@@ -22,6 +22,11 @@ indice_6 :
   - thriller psychologique
 questions:
  - Dans quel thriller de David Lynch avec Naomi Watts et Laura Elena Harring, une femme amnésique se lie-t-elle d'amitié avec une starlette?
+realisateur:
+  - "[[David Lynch]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film culte de David Lynch, régulièrement interrogé pour Cannes, sa narration onirique, ses acteurs et son influence cinématographique."
 revue_claude: 2026-12-15

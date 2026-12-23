@@ -20,6 +20,11 @@ indice_5 :
   - LGBTQ+
 indice_6 : 
   - YouTuber
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Personnalité médiatique française liée à l’Eurovision et aux débats de société, mais encore peu structurante en culture générale."
 ---

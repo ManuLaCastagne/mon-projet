@@ -24,6 +24,9 @@ indice_6 :
   - peuple touareg
 questions:
  - Quel massif du Sahara culminant à 2918 m abrite la ville algérienne de Tamanrasset ?
+pays:
+  - "Algérie"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Massif saharien important pour la géographie de l’Algérie et Charles de Foucauld, mais relativement spécialisé."
 revue_claude: 2026-12-18

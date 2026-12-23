@@ -22,6 +22,12 @@ indice_6 :
   - collaboration avec Billy Strayhorn
 questions:
  - Quel pianiste, compositeur et chef d'orchestre de jazz américain, ayant rendu célèbre le style jungle, était surnommé the Duke?
+nationalite:
+  - "États-Unis"
+metier:
+  - "pianiste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure fondamentale du jazz, particulièrement rentable grâce à ses compositions, son orchestre, ses festivals, ses distinctions et son influence."
 ---

@@ -22,6 +22,9 @@ indice_6 :
   - chorégraphie sur Super Freak
 questions:
  - En 2006, dans quelle comédie américaine la famille Woover accompagne-t-elle la petite Olive en Sport/Californie à un concours de beauté ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film indépendant devenu un classique contemporain, régulièrement mobilisé pour ses acteurs, ses Oscars et son intrigue familiale."
 revue_claude: 2026-12-16

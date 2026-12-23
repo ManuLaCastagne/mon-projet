@@ -20,6 +20,9 @@ indice_6 :
   - Metro-Goldwyn-Mayer
 questions:
  - Ou de nous allier temporairement pour faire face notamment au bouledogue Spike. Formant un duo d'animaux dont le plus petit...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Duo d’animation mondialement célèbre, exploitable par ses créateurs, ses personnages, ses récompenses, ses films et l’histoire de l’animation."
 revue_claude: 2026-12-21

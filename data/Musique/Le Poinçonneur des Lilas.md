@@ -22,6 +22,9 @@ indice_6 :
   - Album Du chant à la une !
 questions:
  - Chanson de 1958 constituant le 1er morceau du disque "Du chant à la une", j'ai été écrite par mon interprète avec des arrangements jazzy d'Alain Goraguer.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Chanson fondatrice de Gainsbourg, ouvrant sur Paris, le métro, la chanson française et les débuts de l’artiste."
 revue_claude: 2026-12-09

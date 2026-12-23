@@ -18,6 +18,12 @@ indice_5:
   - disparition
 indice_6:
   - traversée océans
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+  - "aventurier"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Aventurier et véliplanchiste pionnier dont les exploits sont originaux mais rarement interrogés."
 revue_claude: 2026-12-12

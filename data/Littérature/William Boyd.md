@@ -22,6 +22,12 @@ indice_6 :
   - Brazzaville Beach
 questions:
  - En 2021, à quel écrivain britannique, auteur de "Comme neige au soleil"  et "Un Anglais sous les tropiques", doit-on le roman "Trio" ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain et scénariste britannique reconnu, notamment pour Un Anglais sous les tropiques et James Bond, mais de notoriété limitée."
 revue_claude: 2026-12-10

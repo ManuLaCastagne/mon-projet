@@ -21,6 +21,11 @@ indice_6 :
 questions:
  - Sur la BO de quel film de Wim Wenders, mettant en scène des anges et dans lequel Nick Cave joue son propre rôle, cette chanson figure-t-elle? 
 
+realisateur:
+  - "[[Wim Wenders]]"
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre importante de Wim Wenders, exploitable par le cinéma allemand, Berlin, Cannes et ses interprètes, mais moins connue du grand public."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - Game of the Century
 questions:
  - Quel ancien champion d'échecs d'origine américaine a conquis le titre mondial en 1972 en battant Boris Spassky ?
+nationalite:
+  - "États-Unis"
+  - "Islande"
+metier:
+  - "joueur d'échecs"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Champion du monde d'échecs au parcours légendaire, lié à la guerre froide, à Spassky, aux records et à l'histoire du jeu."
 ---

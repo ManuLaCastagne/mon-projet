@@ -20,6 +20,9 @@ indice_6 :
   - voix enregistrée et diffusée à la radio
 questions:
  - Quel homme de radio à la voix chevrotante, disparu en 2013, a longtemps été chargé du bulletin météo d'une station privée généraliste?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Voix historique de la météo radiophonique française, mais référence aujourd’hui relativement confidentielle."
 revue_claude: 2026-12-22

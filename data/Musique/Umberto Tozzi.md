@@ -22,6 +22,12 @@ indice_6 :
   - chanteur-compositeur
 questions:
  - En 1977, quel chanteur italien remporte un succès international avec le titre "Ti amo"?
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur italien très associé à Ti amo et à ses adaptations internationales, mais avec une transversalité relativement musicale."
 revue_claude: 2026-12-19

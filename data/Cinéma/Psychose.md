@@ -22,6 +22,11 @@ indice_6:
   - 1960
 questions:
   - En 1960, dans quel thriller d'Alfred Hitchcock Anthony Perkins incarne-t-il un célibataire schizophrène et meurtrier?
+realisateur:
+  - "[[Alfred Hitchcock]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Classique universel d’Hitchcock, associé à la scène de la douche, à la musique de Herrmann, au suspense et à l’histoire du cinéma."
 revue_claude: 2026-12-14

@@ -21,6 +21,11 @@ indice_5 :
   - Caprivi Strip
 indice_6 : 
   - Mozambique
+pays:
+  - "Mozambique"
+  - "Zambie"
+  - "Zimbabwe"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fleuve africain très identifiable grâce aux chutes Victoria, à la Zambie, au Zimbabwe et à la géographie de l’Afrique australe."
 revue_claude: 2026-12-17

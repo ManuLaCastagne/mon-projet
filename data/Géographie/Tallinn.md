@@ -22,6 +22,9 @@ indice_5 :
   - Anciennement connue sous le nom de Reval
 indice_6 : 
   - Centre historique classé au patrimoine mondial de l'UNESCO
+pays:
+  - "Estonie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale européenne intéressante par son patrimoine médiéval, son histoire estonienne, ses transports et ses festivals."
 ---

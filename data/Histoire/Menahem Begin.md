@@ -20,6 +20,10 @@ indice_6 :
   - Likoud
 questions:
  - Homme d'Etat ayant reçu le prix Nobel de la paix en 1978 avec Anouar el-Sadate, pour avoir négocié les accords de paix israëlo-égyptiens, je disparais en 92.
+nationalite:
+  - "Israël"
+  - "Pologne"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Dirigeant important du conflit israélo-arabe, particulièrement rentable pour les accords de Camp David et l’histoire d’Israël."
 ---

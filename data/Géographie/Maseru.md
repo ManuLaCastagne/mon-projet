@@ -22,6 +22,9 @@ indice_5 :
   - ville la plus peuplée du Lesotho
 indice_6 : 
   - palais royal du Lesotho
+pays:
+  - "Lesotho"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Capitale d'un petit État africain, connaissance classique de géographie mais à faible diversité d'utilisation."
 revue_claude: 2026-12-18

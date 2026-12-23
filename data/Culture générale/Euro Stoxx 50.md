@@ -3,6 +3,9 @@ tags:
   - XXe
   - Années_1990
 date: 1999
+pays:
+  - "Allemagne"
+identite: a_verifier
 ---
 
 ###### Questions

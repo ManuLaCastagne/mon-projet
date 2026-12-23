@@ -18,6 +18,12 @@ indice_5 :
   - cofondateur de la chaîne cryptée
 indice_6 : 
   - parenthèse musicale Lescure et Simenon
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Acteur important de la création de Canal+ et des médias français, avec des liens vers la télévision, la radio et le cinéma."
 revue_claude: 2026-12-22

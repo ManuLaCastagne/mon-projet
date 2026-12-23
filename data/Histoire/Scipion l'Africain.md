@@ -18,6 +18,11 @@ indice_5:
   - Hannibal
 indice_6:
   - Bataille de Zama
+nationalite:
+  - "Rome antique"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Général romain important, principalement connu par la deuxième guerre punique, Hannibal et la bataille de Zama.
 revue_claude: 2026-12-06

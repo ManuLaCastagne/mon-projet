@@ -22,6 +22,12 @@ indice_6 :
   - Femme de Gaston Defferre
 questions:
  - Quelle femme de lettres et ancienne résistante est l'auteure du roman "Oublier Palerme", pour lequel elle a reçu le prix Goncourt en 1966?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "résistante"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivaine, résistante et lauréate du Goncourt, intéressante pour plusieurs repères français mais rarement prioritaire."
 revue_claude: 2026-12-21

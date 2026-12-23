@@ -20,6 +20,12 @@ indice_6 :
   - émission populaire
 questions:
  - Quel journaliste et pionnier de la télévision française, disparu en 2011, a animé de 1968 à 1975 l'émission "Les Dossiers de l'écran"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentateur"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Journaliste et animateur de l'ancienne télévision française, susceptible d'apparaître ponctuellement mais peu incontournable."
 revue_claude: 2026-12-22

@@ -20,6 +20,11 @@ indice_5:
   - scandale avec Johnny Stompanato
 indice_6:
   - Le facteur sonne toujours deux fois
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande actrice hollywoodienne liée au film noir, à Bogart et à un fait divers célèbre, mais moins centrale que les icônes absolues du cinéma."
 revue_claude: 2026-12-06

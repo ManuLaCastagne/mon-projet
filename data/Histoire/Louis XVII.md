@@ -20,6 +20,9 @@ indice_6 :
   - Maison des Bourbon
 questions:
  - De quel héritier du trône de France, arrêté avec sa famille pendant la Terreur et détenu au Temple, la mort est-elle longtemps…
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Louis XVII est une référence fréquente de la Révolution française grâce à son statut d’enfant royal et au mystère de sa mort."
 ---

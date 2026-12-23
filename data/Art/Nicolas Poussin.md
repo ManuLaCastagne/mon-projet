@@ -21,6 +21,11 @@ indice_5:
   - « L'Enlèvement des Sabines »
 indice_6:
   - Influencé par l'antiquité
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Poussin est un peintre majeur du classicisme français, régulièrement interrogé via ses tableaux, Louis XIII, Rome et l'histoire de l'art."
 revue_claude: 2026-12-10

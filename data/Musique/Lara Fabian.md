@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - The Voice
 questions:
+nationalite:
+  - "Belgique"
+  - "Canada"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Artiste francophone très populaire, utile pour l’Eurovision, la variété et quelques succès internationaux, sans portée historique majeure."
 questions_tv_archivees:

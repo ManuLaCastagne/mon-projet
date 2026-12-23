@@ -19,6 +19,11 @@ indice_5 :
   - Super Bowl
 indice_6 : 
   - NFL
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de football américain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Star de la NFL devenue très médiatisée, notamment par son lien avec Taylor Swift, mais encore peu centrale dans la culture générale francophone."
 revue_claude: 2026-12-21

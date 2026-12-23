@@ -22,6 +22,13 @@ indice_6 :
   - cordes frottées
 questions:
  - Qu'est-ce qu'on attend pour être heureux?, Paul Misraki. ...  Tout le monde a reconnu cet air. C'est "Qu'est-ce qu'on attend pour être heureux?", composé par P.Misraki. Quel célèbre violoniste de jazz français...
+nationalite:
+  - "France"
+  - "Italie"
+metier:
+  - "violoniste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grappelli est une référence majeure du jazz français, associée à Django Reinhardt, au Quintette du Hot Club de France et au violon jazz."
 revue_claude: 2026-12-19

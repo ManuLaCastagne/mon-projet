@@ -22,6 +22,11 @@ indice_6 :
   - Comte écrivain
 questions:
  - De quel écrivain russe les réalisateurs des films "Anna Karénine" et "Guerre et Paix"...
+nationalite:
+  - "Russie"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Un des piliers universels de la littérature mondiale, exploitable par ses romans, ses idées, la Russie et son influence sur la non-violence."
 revue_claude: 2026-12-09

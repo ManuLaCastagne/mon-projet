@@ -1,4 +1,10 @@
 ---
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Ancien chanteur de Trust et réalisateur identifiable par quelques œuvres, mais peu présent hors des questions spécialisées."
 ---

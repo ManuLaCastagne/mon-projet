@@ -24,6 +24,12 @@ indice_6 :
 questions:
  - Associés à des symboles de la société de consommation. Je signe SAMO mes graffitis...
  - Quel peintre aux origines haïtiennes est célèbre...
+nationalite:
+  - "États-Unis"
+metier:
+  - "peintre"
+  - "graffeur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure majeure de l’art contemporain, Basquiat revient dans les questions sur le street art, Warhol, le marché de l’art et les artistes afro-américains."
 revue_claude: 2026-12-23

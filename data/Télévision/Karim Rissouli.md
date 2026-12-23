@@ -20,6 +20,12 @@ indice_6 :
   - débats d'actualité
 questions:
  - Depuis janvier 2021 sur France 5, quel journaliste présente en semaine l'émission "C ce soir, le débat", en plus de "C politique" le dimanche?
+nationalite:
+  - "France"
+  - "Maroc"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Journaliste politique identifiable par quelques émissions de France 5, mais encore peu incontournable dans la culture générale."
 revue_claude: 2026-12-22

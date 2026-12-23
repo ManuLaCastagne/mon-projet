@@ -22,6 +22,13 @@ indice_5 :
   - Collaboration avec Jean-Paul Rappeneau
 indice_6 : 
   - Acteur et producteur
+nationalite:
+  - "France"
+  - "Russie"
+metier:
+  - "acteur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure incontournable du cinéma français et international, liée à de nombreux films, réalisateurs, récompenses et épisodes biographiques."
 revue_claude: 2026-12-23

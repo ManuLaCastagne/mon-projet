@@ -21,6 +21,9 @@ indice_6 :
   - comté anglais
 questions:
  - Alors peuplée de bouleaux, de fougères et de chênes. Forêt aujourd'hui largement défrichée, je reste associée...
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 75
 culture_g_justification: "La légende de Robin des Bois en fait une référence quiz identifiable, même si le lieu lui-même reste moins important que le personnage."
 revue_claude: 2026-12-17

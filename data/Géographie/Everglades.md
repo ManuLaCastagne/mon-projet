@@ -24,6 +24,9 @@ indice_6 :
   - mangroves
 questions:
  - Aux Etats-Unis, quelle région marécageuse au sud de la Floride qui abrite un parc naturel de 5500 km2 recouvert d'une végétation tropicale ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écosystème et parc national emblématiques, liés à la Floride, aux crocodiliens, à l’UNESCO et à la biodiversité."
 ---

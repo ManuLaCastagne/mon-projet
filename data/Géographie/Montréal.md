@@ -24,6 +24,9 @@ indice_6 :
   - Quartier des spectacles
 questions:
  - Quelle grande ville francophone abrite le vaste parc du Mont-Royal, qui permet notamment...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Métropole canadienne fréquemment mobilisée pour les Jeux olympiques, le Québec, la francophonie et la géographie nord-américaine."
 verifie_cm034: "2026-11-25"

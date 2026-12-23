@@ -18,6 +18,9 @@ indice_5 :
   - bataille d'Actium
 indice_6 : 
   - suicide
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Acteur central de la fin de la République romaine, relié à César, Cléopâtre, au triumvirat et à Actium."
 revue_claude: 2026-12-11

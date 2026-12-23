@@ -21,6 +21,11 @@ indice_5 :
   - Rouen
 indice_6 : 
   - Plages du Débarquement
+pays:
+  - "France"
+  - "Guernesey"
+  - "Jersey"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Région incontournable grâce au Débarquement, au Mont-Saint-Michel, à l'impressionnisme, à l'histoire médiévale et au patrimoine français."
 revue_claude: 2026-12-17

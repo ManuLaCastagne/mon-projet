@@ -20,6 +20,11 @@ indice_6 :
   - Colbert
 questions:
  - Par son mariage en 1660 avec l'infante d'Espagne Marie-Thérèse, quel roi de France...
+nationalite:
+  - "France"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure absolument incontournable de l’histoire de France, reliée à Versailles, l’absolutisme, les arts, les guerres et le Grand Siècle."
 ---

@@ -22,6 +22,12 @@ indice_6 :
   - Raw Power
 questions:
  - A quel chanteur américain, ancien leader des Stooges, surnommé l'iguane doit-on notamment le tube "The Passenger" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "musicien de rock"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du punk et des Stooges, Iggy Pop ouvre de nombreux angles sur le rock, les collaborations et le cinéma."
 verifie_cm034: "2026-11-25"

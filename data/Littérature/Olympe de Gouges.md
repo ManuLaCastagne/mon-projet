@@ -22,6 +22,12 @@ indice_6 :
   - égalité des sexes
 questions:
  - En 1792, quelle femme de lettres a écrit la "Déclaration  "des droits de la femme et de la citoyenne" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Révolution française et de l’histoire du féminisme, fréquemment interrogée autour de sa Déclaration et de son exécution."
 ---

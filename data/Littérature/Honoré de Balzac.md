@@ -22,6 +22,12 @@ indice_6 :
   - écrivain du XIXe siècle
 questions:
  - Dans le cycle la La Comédie humaine, quel écrivain est le créateur...
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "critique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument de la littérature française, Balzac permet de relier romans, société du XIXe siècle, réalisme, histoire et personnages célèbres."
 ---

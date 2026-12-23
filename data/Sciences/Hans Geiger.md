@@ -20,6 +20,12 @@ indice_6 :
   - Tube Geiger-Müller
 questions:
  - En 1913, quel scientifique allemand invente le compteur de particules qui porte son nom ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "scientifique"
+  - "physicien"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Le compteur Geiger fournit une référence scientifique assez classique, mais principalement limitée à la radioactivité et à la physique nucléaire."
 ---

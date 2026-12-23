@@ -20,6 +20,11 @@ indice_6 :
   - co-président de l'UDI
 questions:
  - En 1987, quel maire d'Issy-les-Moulineaux connu pour ses bons mots est nommé ministre délégué ?
+nationalite:
+  - "France"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Élu local et ancien ministre surtout connu pour Issy-les-Moulineaux, André Santini a une rentabilité limitée en culture générale nationale."
 revue_claude: 2026-12-21

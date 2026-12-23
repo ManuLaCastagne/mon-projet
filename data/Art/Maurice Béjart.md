@@ -23,6 +23,13 @@ indice_6 :
   - Belgique
 questions:
  - Artiste ayant déclaré que la danse dit tout sans ne jamais rien dire, je suis né un premier janvier. Révélé par ma chorégraphie de la "Symphonie "pour un homme seul"...
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "chorégraphe"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Chorégraphe essentiel de la danse francophone, Béjart est régulièrement mobilisable via ses compagnies, ses ballets et ses innovations."
 revue_claude: 2026-12-05

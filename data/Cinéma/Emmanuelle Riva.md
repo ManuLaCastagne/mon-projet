@@ -20,6 +20,11 @@ indice_5 :
   - Alain Resnais
 indice_6 : 
   - Michael Haneke
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Carrière remarquable reliant Hiroshima mon amour, Marguerite Duras, Alain Resnais, Michael Haneke et un record aux Oscars."
 revue_claude: 2026-12-08

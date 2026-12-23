@@ -23,6 +23,12 @@ indice_6 :
   - acteur
 questions:
  - Auteur de  "L'Ombilic des limbes". J'ai incarné Marat dans "Napoléon"  d'Abel Gance.
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Théoricien majeur du théâtre moderne, mais relativement spécialisé malgré ses liens avec le surréalisme et l’avant-garde."
 revue_claude: 2026-11-30

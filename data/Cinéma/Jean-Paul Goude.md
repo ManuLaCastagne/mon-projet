@@ -22,6 +22,12 @@ indice_6 :
   - styliste
 questions:
  - Quel réalisateur de films publicitaires, longtemps associé à l'actrice et chanteuse Grace Jones, a passé son enfance à Saint-Mandé?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "graphiste"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Artiste influent de la publicité, de la photographie et de la culture visuelle, mais moins central dans les quiz de cinéma."
 revue_claude: 2026-11-24

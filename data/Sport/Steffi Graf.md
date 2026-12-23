@@ -20,6 +20,11 @@ indice_6 :
   - Roland-Garros
 questions:
  - La même année les 4 tournois du Grand Chelem ainsi que le titre olympique, j'ai été l'une des grandes rivales de Monica Seles. Allemande considérée comme...
+nationalite:
+  - "Allemagne"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Légende du tennis mondial associée au Golden Slam, aux records du Grand Chelem et à l’histoire du sport féminin."
 revue_claude: 2026-12-12

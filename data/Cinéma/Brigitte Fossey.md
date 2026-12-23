@@ -18,6 +18,11 @@ indice_5 :
   - Cinéma français
 indice_6 : 
   - Actrice
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française surtout retenue pour Jeux interdits et La Boum, avec une présence régulière mais limitée dans les quiz généralistes."
 revue_claude: 2026-12-16

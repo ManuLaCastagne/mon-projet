@@ -22,6 +22,9 @@ indice_5 :
   - Musée national du Palais
 indice_6 : 
   - Chiang Kai-shek Memorial Hall
+pays:
+  - "Taïwan"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande capitale asiatique, utile pour Taïwan, Taipei 101, la technologie, la géopolitique et la culture chinoise."
 revue_claude: 2026-11-25

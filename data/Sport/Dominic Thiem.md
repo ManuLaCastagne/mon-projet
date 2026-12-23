@@ -20,6 +20,11 @@ indice_6 :
   - Rafael Nadal
 questions:
  - En 2020, quel joueur de tennis autrichien a remporté son premier GC ?
+nationalite:
+  - "Autriche"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion du Grand Chelem et finaliste de Roland-Garros, connu surtout dans les questions sur le tennis masculin contemporain."
 revue_claude: 2026-12-12

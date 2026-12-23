@@ -23,6 +23,12 @@ indice_6 :
   - XIXe siècle
 questions:
  - Quel auteur raconte l'ascension exceptionnelle du personnage de Georges Duroy dans le monde du journalisme?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Auteur très fréquent des quiz grâce à Bel-Ami, aux nouvelles, au naturalisme, à Flaubert et à sa biographie marquée par la maladie."
 revue_claude: 2026-12-20

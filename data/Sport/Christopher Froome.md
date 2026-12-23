@@ -20,6 +20,12 @@ indice_6 :
   - Vuelta a España
 questions:
  - Entre 2013 et 2017, quel cycliste britannique né au Kenya remporte quatre fois le Tour de France ?
+nationalite:
+  - "Royaume-Uni"
+  - "Kenya"
+metier:
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Vainqueur de quatre Tours et des trois grands tours, il constitue une référence fréquente du cyclisme contemporain."
 revue_claude: 2026-12-12

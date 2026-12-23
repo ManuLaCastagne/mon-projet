@@ -20,6 +20,11 @@ indice_5:
   - La Magnifique
 indice_6:
   - Sous le Volcan
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Actrice britannique ayant joué dans plusieurs films connus, mais dont la place dans les quiz généralistes demeure secondaire."
 ---

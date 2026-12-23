@@ -22,6 +22,9 @@ indice_5 :
   - stupas
 indice_6 : 
   - temples bouddhistes
+pays:
+  - "Népal"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale himalayenne fréquemment associée au Népal, à l’Everest, au bouddhisme, à l’hindouisme et au séisme de 2015."
 ---

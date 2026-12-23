@@ -22,6 +22,12 @@ indice_6 :
   - Père du journalisme moderne
 questions:
  - Quel médecin et journaliste français, fondateur du journal "La Gazette" en 1631, a laissé son nom à un prix littéraire?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnier de la presse française, utile pour relier Gazette, journalisme, médecine, administration et histoire des petites annonces au XVIIe siècle."
 revue_claude: 2026-11-30

@@ -18,6 +18,11 @@ indice_5 :
   - années 60
 indice_6 : 
   - célèbre pour sa bague en forme de saint
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Interprète majeur de James Bond et du Saint, il permet de répondre à de nombreuses questions sur le cinéma, les séries et la culture populaire."
 revue_claude: 2026-12-10

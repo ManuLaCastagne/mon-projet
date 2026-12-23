@@ -22,6 +22,11 @@ indice_6 :
   - Disney Channel
 questions:
  - Quelle chanteuse révélée par la série "Hannah Montana" évoque...
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette pop connue pour Hannah Montana et plusieurs succès médiatisés, mais dont l’importance culturelle générale reste modérée."
 revue_claude: 2026-12-19

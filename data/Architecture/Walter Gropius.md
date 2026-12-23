@@ -23,6 +23,11 @@ indice_6 :
   - esthétique fonctionnelle
 questions:
  - En 1926 à Dessau, quel architecte allemand réalise le bâtiment de son école d'architecture école d'architecture et d'arts appliqués du Bauhaus ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Fondateur du Bauhaus et figure centrale de l’architecture moderne, ouvrant sur le design, l’enseignement, l’Allemagne et les États-Unis."
 revue_claude: 2026-12-07

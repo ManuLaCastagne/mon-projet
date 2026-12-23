@@ -22,6 +22,12 @@ indice_6 :
   - Dix-sept ans
 questions:
  - En 2010, quelle écrivaine et animatrice radio raconte l'histoire de 2 journalistes dans le roman "Une femme célèbre"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Autrice et journaliste contemporaine relativement confidentielle, dont les œuvres offrent peu de prises aux quiz généralistes."
 revue_claude: 2026-12-05

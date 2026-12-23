@@ -22,6 +22,11 @@ indice_6:
   - maestro de l'amour
 questions:
   - Can't get enough of your love, babe et "You're the first, the last my everything"… qu'on le surnommait le maestro de l'amour ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur de soul très reconnaissable par ses succès romantiques, mais moins central que les grandes figures de la musique populaire."
 revue_claude: 2026-12-09

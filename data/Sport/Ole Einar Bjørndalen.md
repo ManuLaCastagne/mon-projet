@@ -20,6 +20,11 @@ indice_6 :
   - Skis
 questions:
  - Quel sportif norvégien, 8 fois médaillé d'or aux JO entre 98 et 2014, est considéré comme le plus grand champion de l'histoire du biathlon?
+nationalite:
+  - "Norvège"
+metier:
+  - "biathlète"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Légende du biathlon et détenteur de records olympiques, régulièrement interrogé mais dans un domaine sportif relativement spécialisé."
 ---

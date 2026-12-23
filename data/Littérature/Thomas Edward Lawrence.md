@@ -1,4 +1,9 @@
 ---
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Lawrence d'Arabie est une figure historique et littéraire majeure, mobilisable sur la Première Guerre mondiale, le Moyen-Orient, l'espionnage et les mémoires."
 ---

@@ -5,6 +5,9 @@ location: 51.5192937,-0.1280177
 tags:
   - Art
   - XVIIIe
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Le British Museum est un musée mondial majeur, fréquemment associé à Londres, à l’Antiquité, à l’Égypte et aux débats patrimoniaux."
 ---

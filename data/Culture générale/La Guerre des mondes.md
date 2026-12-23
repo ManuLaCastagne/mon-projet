@@ -3,6 +3,9 @@ tags:
   - XIXe
   - Royaume-Uni
 date: 1898
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 ---
 
 ###### Questions

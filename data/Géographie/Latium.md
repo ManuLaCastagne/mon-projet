@@ -24,6 +24,9 @@ indice_6 :
   - Monts Sabins
 questions:
  - Par le Tibre et abrite la capitale  du pays, Rome.  Région désignée en français par un mot latin, je suis également connue en italien sous le nom de...
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Région essentielle pour comprendre Rome, l'Antiquité romaine et la géographie centrale de l'Italie."
 revue_claude: 2026-12-08

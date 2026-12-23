@@ -22,6 +22,12 @@ indice_6 :
   - West Coast
 questions:
  - Sous quel nom connaît-on mieux le rappeur américain Calvin Cordozar Broadus Jr., interprète en 2020 du titre "Nipsey Blue"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "rappeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Snoop Dogg est une figure majeure du rap américain, reliée au gangsta rap, à Dr. Dre, à de nombreux tubes et à la culture populaire."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - sagas historiques
 questions:
  - Dans les années 2000, quel écrivain publie "Les Mystères d'Osiris" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Auteur très vendu associé à l’Égypte ancienne, mais principalement utile pour quelques repères de littérature populaire et d’égyptologie."
 ---

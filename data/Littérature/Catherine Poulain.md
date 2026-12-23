@@ -22,6 +22,12 @@ indice_6 :
   - style poétique et introspectif
 questions:
  - En 2016, dans "Le Grand Marin", quelle romancière évoque ses années de pêche en Alaska ?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Autrice française contemporaine connue pour Le Grand Marin, mais encore peu présente dans les quiz généralistes."
 revue_claude: 2026-11-30

@@ -24,6 +24,9 @@ indice_6 :
   - entre Ajaccio et Calvi
 questions:
  - Quelles célèbres calanques corses sont notamment surmontées d'un promontoire en pierre appelé le château fort ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Les Calanques de Piana sont un site naturel corse emblématique, surtout mobilisé dans des questions de patrimoine et de paysages."
 revue_claude: 2026-12-08

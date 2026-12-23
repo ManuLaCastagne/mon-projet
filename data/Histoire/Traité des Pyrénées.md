@@ -20,6 +20,10 @@ indice_6 :
   - frontière pyrénéenne
 questions:
  - A quel traité signé en 1659 associe-t-on une clause concernant le mariage de Louis XIV...
+pays:
+  - "Espagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Accord important de l’histoire franco-espagnole, utile pour Louis XIV, les frontières, le Roussillon et le mariage royal."
 revue_claude: 2026-12-06

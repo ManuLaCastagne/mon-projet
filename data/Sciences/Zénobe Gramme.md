@@ -21,6 +21,12 @@ indice_6:
   - 1869
 questions:
   - En 1871, qui a inventé la dynamo ?
+nationalite:
+  - "Belgique"
+metier:
+  - "inventeur"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Inventeur important de la dynamo, mais principalement mobilisé dans des questions spécialisées d’histoire des techniques."
 revue_claude: 2026-12-07

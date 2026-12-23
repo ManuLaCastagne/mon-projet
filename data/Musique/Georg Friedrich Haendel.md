@@ -22,6 +22,12 @@ indice_6 :
   - Musique pour les feux d'artifice royaux
 questions:
  - En 1742, à quel compositeur allemand naturalisé britannique doit-on "L'Oratorio le Messie" ?
+nationalite:
+  - "Allemagne"
+  - "Royaume-Uni"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand compositeur baroque, particulièrement rentable grâce au Messie, à l'opéra, à sa carrière britannique et à ses œuvres orchestrales."
 revue_claude: 2026-11-25

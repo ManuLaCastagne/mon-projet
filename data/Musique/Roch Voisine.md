@@ -22,6 +22,11 @@ indice_6 :
   - Variétés françaises
 questions:
  - En 1989, quel chanteur, ancien joueur de hockey sur glace, interprète...
+nationalite:
+  - "Canada"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur très connu dans l'espace francophone grâce à «Hélène», mais principalement exploitable par quelques repères de variété et de télévision."
 revue_claude: 2026-12-19

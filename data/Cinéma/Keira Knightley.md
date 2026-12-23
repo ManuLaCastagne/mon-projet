@@ -16,6 +16,11 @@ indice_5:
   - Joe Wright
 indice_6:
   - Love Actually
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Actrice britannique très connue pour Pirates des Caraïbes, Love Actually et les adaptations de Joe Wright, présente dans les quiz cinéma."
 creation: cm033

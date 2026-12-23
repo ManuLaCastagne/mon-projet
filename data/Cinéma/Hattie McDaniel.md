@@ -20,6 +20,12 @@ indice_5:
   - Rôle de Mammy
 indice_6:
   - Hollywood
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice liée à un jalon historique majeur des Oscars et à Autant en emporte le vent, avec des enjeux de représentation et de cinéma."
 revue_claude: 2026-12-15

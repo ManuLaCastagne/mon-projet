@@ -22,6 +22,12 @@ indice_6 :
   - producteur et chanteur
 questions:
  - En 1985, quel chanteur, frère de Michael Jackson, interprète en duo avec Pia Zadora "When the rain begins to fall"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Membre des Jackson 5 et frère de Michael Jackson, mais sa carrière propre reste peu fréquemment interrogée."
 revue_claude: 2026-12-04

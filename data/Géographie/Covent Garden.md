@@ -21,6 +21,9 @@ indice_5 :
   - Jubilee Market
 indice_6 : 
   - Neal's Yard
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Quartier londonien très identifiable grâce à son marché, son opéra, son architecture et ses artistes de rue."
 revue_claude: 2026-12-17

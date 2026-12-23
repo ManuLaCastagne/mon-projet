@@ -17,6 +17,9 @@ indice_3:
 indice_4: 
 indice_5: 
 indice_6:
+pays:
+  - "Fidji"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d'un petit État du Pacifique, principalement utile pour une question de capitales ou de géographie océanienne."
 revue_claude: 2026-12-19

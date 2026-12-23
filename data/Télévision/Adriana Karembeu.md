@@ -20,6 +20,12 @@ indice_6 :
   - exploration des capacités humaines
 questions:
  - Quelle mannequin d'origine tchécoslovaque, ayant étudié la médecine, participe depuis plusieurs années aux campagnes de la Croix-Rouge ?
+nationalite:
+  - "Slovaquie"
+metier:
+  - "mannequin"
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Personnalité médiatique connue reliant mannequinat, télévision et vie publique, mais sans importance culturelle majeure."
 revue_claude: 2026-12-22

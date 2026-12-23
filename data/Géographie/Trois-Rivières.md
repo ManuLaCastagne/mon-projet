@@ -24,6 +24,9 @@ indice_6 :
   - ville fondée en 1634
 questions:
  - De quelle ville de la province de Québec, établie au confluent du Saint-Laurent et du Saint-Maurice, les habitants sont les Trifluviens?
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Trois-Rivières est une ville québécoise historique, mais sa rentabilité demeure régionale et ses angles de quiz sont peu nombreux."
 revue_claude: 2026-11-25

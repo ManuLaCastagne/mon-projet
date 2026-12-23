@@ -20,6 +20,12 @@ indice_6 :
   - Anthrax
 questions:
  - En 1882, quel médecin allemand découvrit le bacille de la tuberculose...
+nationalite:
+  - "Allemagne"
+metier:
+  - "bactériologiste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Pionnier fondamental de la microbiologie, relié à la tuberculose, au choléra, à l’anthrax, aux microbes et au Nobel."
 revue_claude: 2026-12-14

@@ -18,6 +18,13 @@ indice_5 :
   - Burn After Reading
 indice_6 : 
   - Les Infiltrés
+nationalite:
+  - "États-Unis"
+  - "Croatie"
+metier:
+  - "acteur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur international reconnaissable par plusieurs rôles marquants, avec des liens au cinéma, au théâtre et aux adaptations littéraires."
 revue_claude: 2026-12-15

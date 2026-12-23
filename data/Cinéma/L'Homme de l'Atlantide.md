@@ -22,6 +22,9 @@ indice_6 :
   - pouvoirs aquatiques
 questions:
  - Dans quelle série, diffusée en France dès la fin des années 70, Patrick Duffy incarnait-il le survivant d'une civilisation océanique disparue? (le maillot de bain jaune)
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Série de science-fiction télévisée identifiable par Patrick Duffy, mais aujourd'hui assez datée et peu transversale."
 ---

@@ -22,6 +22,9 @@ indice_6 :
   - personnage principal
 questions:
  - En 1894, dans quel récit, inspiré de son enfance, Jules Renard met-il en scène...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Classique scolaire et populaire de Jules Renard, fréquemment reconnaissable par son personnage et ses adaptations."
 revue_claude: 2026-11-30

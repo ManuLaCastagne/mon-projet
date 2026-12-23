@@ -18,6 +18,9 @@ indice_5:
   - sept joueurs
 indice_6:
   - 40x20 mètres
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sport collectif olympique majeur en France et en Europe, riche en règles, compétitions, équipes nationales, joueurs et histoire."
 revue_claude: 2026-12-01

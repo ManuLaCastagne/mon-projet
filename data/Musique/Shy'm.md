@@ -22,6 +22,11 @@ indice_6 :
   - Prénom Shy'm
 questions:
  - En 2006, quelle chanteuse de R'n'B interprète "Rêve d'enfant" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Shy’m est connue dans la variété et la télévision françaises, mais son importance culturelle et sa portée historique demeurent limitées."
 ---

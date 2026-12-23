@@ -18,6 +18,12 @@ indice_5:
   - humoriste noire
 indice_6:
   - réflexions sociales
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Humoriste contemporaine très identifiable par ses spectacles, son humour noir, ses récompenses et ses rôles télévisés."
 revue_claude: 2026-12-22

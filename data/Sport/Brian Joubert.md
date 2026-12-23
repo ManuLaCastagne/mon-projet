@@ -20,6 +20,11 @@ indice_6 :
   - Chorégraphie
 questions:
  - Quel patineur artistique né à Poitiers en 1984 a été sacré trois fois champion d'Europe et une fois champion du monde ?
+nationalite:
+  - "France"
+metier:
+  - "patineur artistique"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion français de patinage artistique identifiable par son titre mondial, mais à la portée surtout nationale et spécialisée."
 ---

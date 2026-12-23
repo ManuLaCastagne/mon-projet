@@ -20,6 +20,12 @@ indice_5:
   - Adaptation cinématographique
 indice_6:
   - Scénariste français
+nationalite:
+  - "France"
+metier:
+  - "scénariste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Auteur français polyvalent dans le roman, le polar, la bande dessinée et le scénario, mais dont la notoriété reste inférieure à celle des grands écrivains classiques."
 revue_claude: 2026-11-30

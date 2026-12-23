@@ -23,6 +23,12 @@ indice_6 :
   - Académie royale de peinture et de sculpture
 questions:
  - Quel peintre qui a été le conservateur du Louvre sous le Directoire associe-t-on des tableaux sur lesquels figurent  des monuments en ruine ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "conservateur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Hubert Robert est un peintre français notable, surtout interrogé à travers ses ruines, Rome, la Révolution et le Louvre."
 revue_claude: 2026-12-23

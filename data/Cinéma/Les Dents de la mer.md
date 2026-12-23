@@ -22,6 +22,11 @@ indice_6 :
   - requin
 questions:
  - En 1975, quel film de Steven Spielberg commence par une scène  où une jeune vacancière se fait happer par un requin...
+realisateur:
+  - "[[Steven Spielberg]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Film universellement célèbre de Spielberg, incontournable pour le blockbuster, les requins, la musique et l’histoire du cinéma."
 revue_claude: 2026-12-14

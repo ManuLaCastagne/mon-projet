@@ -20,6 +20,11 @@ indice_5:
   - multiple Grammy Awards
 indice_6:
   - I Wanna Dance with Somebody
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale de la pop et du R&B, associée à des tubes, des records, The Bodyguard, les Grammy et l’histoire musicale."
 revue_claude: 2026-12-19

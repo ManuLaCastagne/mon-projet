@@ -18,6 +18,11 @@ indice_5 :
   - série télévisée
 indice_6 : 
   - années 1990
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice fortement associée à la longue série Julie Lescaut, ce qui la rend régulièrement exploitable dans les quiz de télévision française."
 revue_claude: 2026-11-30

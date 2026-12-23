@@ -18,6 +18,12 @@ indice_5 :
   - Buried Child
 indice_6 : 
   - Jessica Lange
+nationalite:
+  - "États-Unis"
+metier:
+  - "dramaturge"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Dramaturge récompensé par le Pulitzer et acteur reconnu, intéressant à l'intersection du théâtre, du cinéma et de la littérature américaine."
 revue_claude: 2026-12-15

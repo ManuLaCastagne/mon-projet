@@ -24,6 +24,9 @@ indice_6 :
   - ateliers de soufflage de verre
 questions:
  - Sur quelle île située au nord de Venise fabrique-on des objets en verre de qualité ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Île vénitienne très classique des quiz grâce à la renommée mondiale du verre de Murano."
 revue_claude: 2026-12-08

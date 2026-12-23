@@ -20,6 +20,12 @@ indice_6 :
   - Pensée positive
 questions:
  - Fondé sur l'imagination qui doit s'allier à la volonté pour être dirigée comme on l'entend.
+nationalite:
+  - "France"
+metier:
+  - "psychologue"
+  - "pharmacien"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "La méthode Coué est une référence culturelle identifiable, mais son créateur apparaît assez rarement hors des questions sur l’autosuggestion."
 ---

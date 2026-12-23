@@ -18,6 +18,13 @@ indice_5 :
   - Australie
 indice_6 : 
   - Big Little Lies
+nationalite:
+  - "Australie"
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "productrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star internationale associée à de nombreux films, à l’Oscar et à des rôles très divers, elle constitue une connaissance cinématographique très rentable."
 revue_claude: 2026-12-15

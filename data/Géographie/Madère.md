@@ -21,6 +21,9 @@ indice_5:
   - célèbre pour ses vins
 indice_6:
   - montagnes et forêts verdoyantes
+pays:
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Archipel connu pour Cristiano Ronaldo, Funchal, le vin, les fleurs et les découvertes portugaises, avec une fréquence quiz bonne mais ciblée.
 revue_claude: 2026-12-18

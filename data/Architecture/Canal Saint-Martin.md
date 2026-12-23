@@ -22,6 +22,9 @@ indice_6:
   - passerelles emblématiques
 questions:
   - Sur les bords de quel canal, reliant le canal de l'Ourcq à la Seine se trouve…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Lieu emblématique de Paris, mais moins incontournable que les grands monuments et généralement interrogé dans des questions locales."
 ---

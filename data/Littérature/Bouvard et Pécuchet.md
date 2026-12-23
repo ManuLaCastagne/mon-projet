@@ -22,6 +22,11 @@ indice_6 :
   - satire de la bourgeoisie
 questions:
  - Je m'achève par l'échec d'un projet encyclopédique. Roman de Flaubert dont une 2e partie inachevée devait comprendre un dictionnaire des idées reçues.
+auteur:
+  - "[[Gustave Flaubert]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre significative de Flaubert, souvent citée pour sa satire de la connaissance, mais moins connue du grand public que Madame Bovary."
 ---

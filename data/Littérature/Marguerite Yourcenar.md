@@ -20,6 +20,13 @@ indice_5:
   - L'Œuvre au noir
 indice_6:
   - Mishima ou la Vision du vide
+nationalite:
+  - "France"
+  - "Belgique"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Autrice majeure du XXe siècle, particulièrement utile pour Mémoires d’Hadrien, l’Académie française et la littérature historique."
 revue_claude: 2026-12-20

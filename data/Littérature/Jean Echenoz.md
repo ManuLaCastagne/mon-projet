@@ -22,6 +22,11 @@ indice_6 :
   - Les Grandes Blondes
 questions:
  - En 2020, quel écrivain français,  déjà auteur de "Cherokee" et de "Ravel", publie le roman "Vie de Gérard Fulmard"?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancier français primé, Echenoz est une référence contemporaine utile, mais son apparition dans les quiz reste surtout littéraire et occasionnelle."
 ---

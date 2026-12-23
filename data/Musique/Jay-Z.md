@@ -20,6 +20,12 @@ indice_5 :
   - The Blueprint
 indice_6 : 
   - Shawn Carter
+nationalite:
+  - "États-Unis"
+metier:
+  - "rappeur"
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Rappeur et entrepreneur mondialement connu, à la croisée de la musique, de la mode, des médias et de la culture populaire."
 revue_claude: 2026-12-19

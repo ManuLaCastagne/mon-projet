@@ -22,6 +22,12 @@ indice_6 :
   - académie de musique Menuhin
 questions:
  - Un extrait du "Printemps".  A quel violoniste britannique, remarqué à l'âge de 7 ans par Yehudi Menuhin, doit-on cette interprétation magnifique ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "violoniste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Violoniste classique populaire grâce à Vivaldi, mais personnalité assez spécialisée et peu transversale."
 revue_claude: 2026-11-25

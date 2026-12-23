@@ -20,6 +20,12 @@ indice_6 :
   - a animé Libre Cours sur France 3
 questions:
  - Lors de la campagne des élections européennes 94, quel journaliste fait scandale en proposant des gants de boxe aux participants...
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentateur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Journaliste surtout retenu pour l’épisode des gants de boxe, connaissance utile mais assez ponctuelle."
 revue_claude: 2026-12-22

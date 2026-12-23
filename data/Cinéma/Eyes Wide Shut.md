@@ -22,6 +22,11 @@ indice_6 :
   - mystérieuse soirée masquée
 questions:
  - En 1999, dans quel film de Kubrick Tom Cruise se déguise-t-il dans un lieu secret ?
+realisateur:
+  - "[[Stanley Kubrick]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dernier film de Kubrick, associé à Tom Cruise, Nicole Kidman, Schnitzler et une production particulièrement célèbre."
 revue_claude: 2026-12-14

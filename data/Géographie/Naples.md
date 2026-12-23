@@ -25,6 +25,9 @@ indice_6 :
   - Campanie
 questions:
  - Ville d'Europe ayant inspiré un guide insolite à Véronique Bruez, j'aurais été fondé par les Grecs au 7ème siècle avant notre ère sous le nom de Parthénopnée.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ville majeure d'Italie, très rentable grâce à Pompéi, au Vésuve, à la pizza, à l'histoire antique et à la culture napolitaine."
 revue_claude: 2026-12-08

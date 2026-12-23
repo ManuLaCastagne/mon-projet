@@ -22,6 +22,11 @@ indice_6 :
   - roman de 1948
 questions:
  - Dans quel roman d'Hervé Bazin, la maman Folcoche n'est pas très sympa ?
+auteur:
+  - "[[Hervé Bazin]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman français classique souvent identifié par Folcoche, mais dont les angles de quiz restent principalement littéraires."
 revue_claude: 2026-12-21

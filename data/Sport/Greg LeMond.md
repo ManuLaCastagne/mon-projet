@@ -20,6 +20,9 @@ indice_6 :
   - Time trial
 questions:
  - En 1983, quel cycliste devient le 1er américain champion du monde sur route ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Cycliste historique associé au Tour de France, à l'aérodynamisme et à un retour spectaculaire, mais moins connu du grand public que les champions les plus célèbres."
 ---

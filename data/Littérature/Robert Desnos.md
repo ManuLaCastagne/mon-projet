@@ -20,6 +20,12 @@ indice_5:
   - auteur de La Liberté ou l'amour !
 indice_6:
   - camp de Terezín
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "résistant"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Poète surréaliste et résistant associé à La Fourmi, à la déportation et à la poésie de la Résistance."
 revue_claude: 2026-12-20

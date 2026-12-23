@@ -20,6 +20,9 @@ indice_6 :
   - surnommé le Vieux Lion
 questions:
  - Lors d'un discours prononcé en mai 1940, quel 1er ministre britannique annonce-t-avoir n'à offrir que du sang, du labeur, des larmes et de la sueur ?
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure mondiale de la Seconde Guerre mondiale et de la politique britannique, offrant un très grand nombre d’angles historiques, littéraires et militaires."
 ---

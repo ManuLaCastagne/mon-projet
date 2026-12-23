@@ -21,6 +21,11 @@ indice_6:
   - Récompensée par le prix Roland-Dorgelès en 2010
 questions:
   - Journaliste né à Villefranche-de-Rouergue, je rentre à France 3 Midi-Pyrénées en tant que reporter en 2002. Devenue la remplaçante de Carole Gaessler au 19/20 national en 2010, je succède à Elise Lucet à la présentation du 13 heures...
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Présentatrice du journal de 13 heures de TF1, elle peut être régulièrement questionnée dans l'actualité télévisuelle française récente."
 revue_claude: 2026-12-22

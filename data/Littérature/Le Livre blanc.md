@@ -22,6 +22,11 @@ indice_6 :
   - Homosexualité
 questions:
  - Sous quel titre Valéry Larbaud publie-t-il en 1927 un livre comprenant des nouvelles et des notes ?
+auteur:
+  - "[[Jean Cocteau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Le Livre blanc est une œuvre notable de Cocteau par ses thèmes et son contexte, mais sa fréquence et sa portée quiz restent limitées."
 ---

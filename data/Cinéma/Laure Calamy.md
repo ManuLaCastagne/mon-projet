@@ -22,6 +22,11 @@ indice_6:
   - actrice française
 questions:
   - Partenaire de Cécile de France dans "Mademoiselle de Jonquières" et de Virginie Efira dans "Reine Victoria" et "Sybil", je joue ma fantaisie comique dans "Antoinette dans les Cévennes". Devenue populaire en incarnant...
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice française contemporaine identifiable par Dix pour cent et son César, mais encore moins incontournable dans la culture générale globale."
 revue_claude: 2026-12-16

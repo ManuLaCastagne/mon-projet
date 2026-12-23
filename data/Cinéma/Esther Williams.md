@@ -22,6 +22,12 @@ indice_6 :
   - Million Dollar Mermaid
 questions:
  - En 1944, quelle championne américaine de natation, également actrice, joue dans "Le Bal des Sirènes" de Geogre Sydney ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "nageuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Figure originale du cinéma musical hollywoodien, utile pour la MGM, la natation, les ballets aquatiques et les Jeux olympiques annulés."
 revue_claude: 2026-12-08

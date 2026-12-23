@@ -23,6 +23,11 @@ indice_6 :
   - soutien-gorge
 questions:
  - En 1889, à l'Exposition universelle, qui a révolutionné la lingerie féminine avec le soutien-gorge ?
+nationalite:
+  - "France"
+metier:
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Cadolle constitue un repère original de l’histoire de la lingerie et de l’innovation vestimentaire, mais son usage en quiz est limité."
 ---

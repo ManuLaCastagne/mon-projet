@@ -22,6 +22,9 @@ indice_6 :
   - film français
 questions:
  - Comédie récompensée en 2000 par le César du meilleur film, je me passe essentiellement dans un magasin dirigé par Nadine, interprétée par Bulle Augier. Montrant le quotidien des employées...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français récompensé, utile pour Tonie Marshall, les César et son casting, mais moins central que les grands classiques du cinéma."
 revue_claude: 2026-12-03

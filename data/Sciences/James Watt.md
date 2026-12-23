@@ -18,6 +18,12 @@ indice_5 :
   - Birmingham
 indice_6 : 
   - Amélioration de la Newcomen
+nationalite:
+  - "Écosse"
+metier:
+  - "ingénieur"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "James Watt est un classique majeur de la révolution industrielle, de la machine à vapeur et de l’unité de puissance."
 revue_claude: 2026-12-14

@@ -20,6 +20,11 @@ indice_6 :
   - Freestyle
 questions:
  - En 2018, à Pyeongchang, en ski acrobatique, quelle jeune skieuse française remporte l'or olympique ?
+nationalite:
+  - "France"
+metier:
+  - "skieuse"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Championne olympique française connue, mais principalement exploitable dans des questions sur le ski de bosses."
 ---

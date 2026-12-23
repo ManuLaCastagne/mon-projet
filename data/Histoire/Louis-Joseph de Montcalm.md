@@ -20,6 +20,11 @@ indice_6 :
   - château de Candiac en Languedoc-Roussillon
 questions:
  - Quel général français, tué en 1759 en défendant Québec, est né au château de Candiac près de Nîmes ?
+nationalite:
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Montcalm est un personnage classique de la guerre de Sept Ans et de la Nouvelle-France, mais demeure assez spécialisé."
 ---

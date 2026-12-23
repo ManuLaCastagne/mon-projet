@@ -20,6 +20,11 @@ indice_6 :
   - Télévision
 questions:
  - Quel journaliste, à l'origine du premier journal télévisé en France, a lancé en 66 l'émission "Au théâtre ce soir"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnier de la télévision française, créateur du journal télévisé et d’Au théâtre ce soir, avec une forte valeur historique."
 ---

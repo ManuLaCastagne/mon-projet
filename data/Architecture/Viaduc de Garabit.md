@@ -23,6 +23,9 @@ indice_6 :
   - fer puddlé
 questions:
  - Repeint en 1998 avec de la peinture rouge poinsettia ou rouge Gauguin, j'enjambe la...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Ouvrage d’art notable associé à Gustave Eiffel et à l’ingénierie française, mais nettement moins fréquent que la tour qui porte son nom."
 revue_claude: 2026-12-07

@@ -20,6 +20,12 @@ indice_5 :
   - franco-américain
 indice_6 : 
   - Le roi
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur contemporain très exposé grâce à Dune, Marvel et Call Me by Your Name, mais dont l'importance historique reste limitée."
 revue_claude: 2026-12-15

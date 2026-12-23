@@ -20,6 +20,11 @@ indice_6 :
   - engagée dans des actions caritatives
 questions:
  - En 2014, à quelle ancienne Miss Orléanais, élue Miss France fin 2013, le chanteur Matt Houston a-t-il consacré une chanson?
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Miss France et candidate de concours ou de divertissement, principalement utile pour quelques questions de beauté et de télévision."
 revue_claude: 2026-11-30

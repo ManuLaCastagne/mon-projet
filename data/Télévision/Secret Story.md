@@ -19,6 +19,9 @@ indice_5 :
   - confessionnal
 indice_6 : 
   - candidats
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande émission française de télé-réalité, régulièrement reconnaissable grâce à son concept, ses candidats et sa chaîne de diffusion."
 ---

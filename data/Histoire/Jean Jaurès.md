@@ -20,6 +20,11 @@ indice_6 :
   - Dreyfusard convaincu
 questions:
  - Quel homme politique français et pacifiste militant, fondateur en 1904 de "L'Humanité", fut assassiné à la veille de la 1re Guerre mondiale ?
+nationalite:
+  - "France"
+metier:
+  - "pacifiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grande figure du socialisme et du pacifisme français, associée à L’Humanité, à la SFIO et à son assassinat en 1914."
 ---

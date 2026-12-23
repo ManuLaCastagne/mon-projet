@@ -20,6 +20,12 @@ indice_5:
   - La Religieuse
 indice_6:
   - Le Neveu de Rameau
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Figure centrale des Lumières, de l’Encyclopédie et de la philosophie française, offrant de très nombreux angles classiques.
 revue_claude: 2026-12-19

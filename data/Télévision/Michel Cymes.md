@@ -19,6 +19,12 @@ indice_5 :
   - Co-animateur avec Marina Carrère d'Encausse
 indice_6 : 
   - Émission Les Pouvoirs extraordinaires du corps humain
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Médecin médiatique associé à plusieurs émissions de santé très visibles, offrant des repères réutilisables entre télévision et vulgarisation médicale."
 revue_claude: 2026-11-30

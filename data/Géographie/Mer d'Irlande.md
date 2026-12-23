@@ -21,6 +21,10 @@ indice_6:
   - Liverpool à l'ouest
 questions:
   - Quel bras de mer sépare la Grande-Bretagne à l'est de l'île dont elle porte le nom à l'ouest?
+pays:
+  - "Irlande"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Mer utile pour situer les îles Britanniques et l'Irlande, mais moins fréquente que les grandes mers européennes."
 revue_claude: 2026-12-18

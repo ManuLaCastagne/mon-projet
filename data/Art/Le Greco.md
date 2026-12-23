@@ -18,6 +18,12 @@ indice_5 :
   - Laocoon
 indice_6 : 
   - Vue de Tolède
+nationalite:
+  - "Espagne"
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grand peintre de la Renaissance, utile pour les questions sur la peinture vénitienne, le maniérisme, l’Espagne et ses œuvres religieuses."
 revue_claude: 2026-12-01

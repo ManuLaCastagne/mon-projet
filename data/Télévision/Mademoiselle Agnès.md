@@ -18,6 +18,11 @@ indice_5 :
   - Fashion Week
 indice_6 : 
   - France
+nationalite:
+  - "France"
+metier:
+  - "chroniqueuse"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Personnalité reconnue dans le journalisme de mode et les Guignols, mais trop spécialisée pour une priorité élevée."
 revue_claude: 2026-12-22

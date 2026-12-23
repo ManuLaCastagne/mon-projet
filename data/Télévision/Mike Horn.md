@@ -20,6 +20,13 @@ indice_6 :
   - survie en milieu hostile
 questions:
  - Aventurier sud-africain  ayant invité des célébrités  à repousser leurs limites dans "A l'état sauvage".
+nationalite:
+  - "Afrique du Sud"
+  - "Suisse"
+metier:
+  - "aventurier"
+  - "explorateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Explorateur médiatique connu pour ses expéditions et émissions de survie, avec des passerelles utiles vers la géographie et l'aventure."
 revue_claude: 2026-12-22

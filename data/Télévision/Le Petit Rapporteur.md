@@ -20,6 +20,9 @@ indice_6 :
   - équipe incluant Pierre Bonte
 questions:
  - En 1976, dans quelle émission Daniel Prévost propose-t-il un fameux reportage où il fait le "tour de Montcuq"?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Émission satirique culte, particulièrement rentable pour ses créateurs, ses humoristes, l’histoire de la télévision et ses séquences célèbres."
 revue_claude: 2026-12-10

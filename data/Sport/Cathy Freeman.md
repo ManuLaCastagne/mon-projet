@@ -18,6 +18,11 @@ indice_5:
   - Athlétisme
 indice_6:
   - Aborigène australienne
+nationalite:
+  - "Australie"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Championne olympique associée à Sydney 2000 et à la cause aborigène, ce qui lui donne plusieurs entrées classiques."
 revue_claude: 2026-12-02

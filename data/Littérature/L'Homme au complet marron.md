@@ -23,6 +23,11 @@ indice_6 :
   - Afrique du Sud
 questions:
  - Dans quel roman d'Agatha Christie, dont le titre évoque la couleur marron, une jeune fille est-elle témoin de la mort d'un homme dans le métro?
+auteur:
+  - "[[Agatha Christie]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman d’Agatha Christie identifiable par son mélange d’aventure et de mystère, mais moins incontournable que ses grandes enquêtes."
 revue_claude: 2026-11-30

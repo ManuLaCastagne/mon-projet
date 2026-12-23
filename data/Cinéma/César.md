@@ -20,6 +20,9 @@ indice_5:
   - Meilleur film
 indice_6:
   - Académie des Arts et Techniques du Cinéma
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cérémonie centrale du cinéma français, régulièrement mobilisée à travers ses trophées, ses lauréats, ses films et ses polémiques."
 revue_claude: 2026-11-23

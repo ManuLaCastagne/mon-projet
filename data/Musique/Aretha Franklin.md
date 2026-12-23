@@ -22,6 +22,11 @@ indice_6 :
   - Grammy Awards
 questions:
  - Quelle chanteuse américaine surnommée "Lady Soul" débute dans la chorale de son père révérend Baptiste à Détroit ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Aretha Franklin est une figure fondamentale de la soul et de la musique populaire, exploitable par ses chansons, records, distinctions et engagements."
 ---

@@ -23,6 +23,9 @@ indice_6 :
   - sculpture polychrome
 questions:
  - Louvre, quel personnage de l'Egypte ancienne, sculpté assis en tailleur, est doté d'yeux en cristal de roche qui confèrent une présence au regard?
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 81
 culture_g_justification: "Sculpture égyptienne emblématique du Louvre, très rentable pour les questions sur l’Antiquité, les scribes et le réalisme de l’art égyptien."
 revue_claude: 2026-12-23

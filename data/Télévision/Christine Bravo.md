@@ -20,6 +20,12 @@ indice_6 :
   - personnalité marquée par son franc-parler
 questions:
  - Quelle animatrice présente l'émission télévisée "Sous les jupons de l'histoire"...
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+  - "chroniqueuse"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Animatrice populaire de plusieurs émissions, avec des liens vers l’humour et la télévision française, sans être une figure incontournable."
 revue_claude: 2026-12-22

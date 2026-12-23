@@ -20,6 +20,9 @@ indice_5 :
   - Queen B
 indice_6 : 
   - Coachella
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Vedette mondiale régulièrement interrogée pour sa musique, Destiny’s Child, le cinéma, les récompenses et son influence culturelle."
 ---

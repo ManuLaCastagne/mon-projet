@@ -22,6 +22,12 @@ indice_6 :
   - exploration de la dualité humanité et spiritualité
 questions:
  - En 1927, à quel écrivain suisse d'origine allemande doit-on le roman "Le Loup des steppes"?
+nationalite:
+  - "Allemagne"
+  - "Suisse"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Prix Nobel et auteur de Siddhartha et du Loup des steppes, mobilisable sur la littérature allemande, la spiritualité et la psychologie."
 revue_claude: 2026-12-20

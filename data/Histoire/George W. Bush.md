@@ -18,6 +18,12 @@ indice_5:
   - Attentats du 11 septembre 2001
 indice_6:
   - Guerre contre le terrorisme
+nationalite:
+  - "États-Unis"
+metier:
+  - "personnalité politique"
+  - "gouverneur"
+identite: a_verifier
 ---
 
 ![Image de George W. Bush](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/960px-George-W-Bush.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

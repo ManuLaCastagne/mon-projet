@@ -18,6 +18,11 @@ indice_5 :
   - Sugar Ray Robinson
 indice_6 : 
   - Martin Scorsese
+nationalite:
+  - "États-Unis"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Boxeur historique rendu très célèbre par Raging Bull, permettant des questions sur la boxe, le cinéma et la biographie."
 ---

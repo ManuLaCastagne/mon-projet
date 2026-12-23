@@ -18,6 +18,11 @@ indice_5:
   - Steven Spielberg
 indice_6:
   - Easter Egg
+realisateur:
+  - "[[Steven Spielberg]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film de Spielberg connu pour ses références à la culture pop et à la réalité virtuelle, mais encore trop récent pour être un classique incontournable."
 revue_claude: 2026-12-16

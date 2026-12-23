@@ -22,6 +22,12 @@ indice_6 :
   - Le Père Noël est une ordure
 questions:
  - Dans "Marche à l'ombre", à Gérard Lanvin, qui exprime son avis sur une chambre, quel acteur répond, en parlant de la chambre  "elle donne vachement envie d'sortir!" ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Figure populaire du cinéma français, très rentable grâce aux Bronzés, au Splendid, à ses films et à ses César."
 revue_claude: 2026-12-14

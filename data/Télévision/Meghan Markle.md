@@ -19,6 +19,11 @@ indice_5 :
   - mariage royal en 2018
 indice_6 : 
   - engagée dans des causes humanitaires
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Actrice de Suits devenue duchesse de Sussex, elle ouvre de nombreux angles médiatiques, royaux et people et revient fréquemment dans les quiz."
 actualite: 2025

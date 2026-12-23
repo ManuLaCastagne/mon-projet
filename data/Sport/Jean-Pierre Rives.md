@@ -20,6 +20,12 @@ indice_6 :
   - Capitane du XV de France
 questions:
  - Quel joueur de rugby, 34 fois capitaine du XV de France, surnommait-on "Casque d'or" ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+  - "joueur de rugby à XV"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Capitaine emblématique du XV de France, double vainqueur du Grand Chelem et artiste, Rives offre plusieurs angles distincts."
 revue_claude: 2026-12-02

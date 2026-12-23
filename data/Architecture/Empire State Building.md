@@ -23,6 +23,9 @@ indice_6 :
   - King Kong
 questions:
  - Quel gratte-ciel new-yorkais de Manhattan, réalisé de 1930...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale de New York, l’Empire State Building revient dans des questions d’architecture, de géographie, de cinéma et de culture populaire."
 ---

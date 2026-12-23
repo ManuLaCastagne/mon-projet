@@ -22,6 +22,11 @@ indice_6 :
   - Années 1930-1950
 questions:
  - Quelle chanteuse de jazz américaine, disparue en 1959, surnommait-on Lady Day?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Figure fondamentale du jazz et de l’histoire afro-américaine, notamment grâce à Strange Fruit et à son parcours tragique."
 ---

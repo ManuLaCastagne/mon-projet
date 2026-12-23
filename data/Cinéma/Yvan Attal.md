@@ -20,6 +20,13 @@ indice_5:
   - Partenaire de Charlotte Gainsbourg
 indice_6:
   - Le Brio
+nationalite:
+  - "Israël"
+  - "France"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Acteur et réalisateur français connu, surtout exploitable à travers quelques films, Charlotte Gainsbourg et le cinéma francophone contemporain."
 revue_claude: 2026-11-24

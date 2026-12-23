@@ -22,6 +22,9 @@ indice_6 :
   - album de bande dessinée belge
 questions:
  - En 2020, quel duo de héros mène une nouvelle enquête dans l'album "Le Cri du Moloch", qui met également en scène le colonel Olrik?
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Série majeure de la bande dessinée franco-belge, exploitable par ses personnages, Edgar P. Jacobs, Tintin et la ligne claire."
 ---

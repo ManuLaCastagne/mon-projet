@@ -22,6 +22,9 @@ indice_6 :
   - tubes dansants
 questions:
  - Dans les années 80, quelle chanson de Jean-Jacques Lionel, reprise en dansant dans les bals et les mariages, met à l'honneur des palmipèdes?
+pays:
+  - "Suisse"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chanson extrêmement familière dans les fêtes et animations, mais offrant peu d’angles de culture générale indépendants."
 revue_claude: 2026-12-04

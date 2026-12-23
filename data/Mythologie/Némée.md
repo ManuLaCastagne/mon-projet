@@ -18,6 +18,9 @@ indice_6:
   - strangulation
 questions:
   - Selon les récits mythologiques, quelle vallée de l'Argolide correspond à l'endroit où Héraclès a tué un lion ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Némée est surtout associée au lion d’Héraclès et aux Jeux néméens, ce qui en fait un lieu antique utile mais assez secondaire."
 revue_claude: 2026-12-13

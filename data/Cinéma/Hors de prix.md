@@ -22,6 +22,11 @@ indice_6 :
   - Blockbusters
 questions:
  - En 2006, dans quel film de Pierre Salvadori Gad Elmaleh tombe-t-il amoureux d'une aventurière incarnée par Audrey Tautou?
+realisateur:
+  - "[[Pierre Salvadori]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française connue grâce à son duo principal, mais constituant une référence assez limitée."
 revue_claude: 2026-12-16

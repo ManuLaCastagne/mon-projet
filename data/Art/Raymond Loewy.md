@@ -23,6 +23,12 @@ indice_6 :
   - avion Concorde
 questions:
  - De la fonction utilitaire et de l'apparence parfaite dans "La Laideur se vend mal".  Pionnier de l'esthétique industrielle...
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "designer"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Raymond Loewy est très rentable pour relier design industriel, logos, transports, marques et culture visuelle du XXe siècle."
 revue_claude: 2026-12-23

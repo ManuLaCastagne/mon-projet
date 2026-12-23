@@ -21,6 +21,9 @@ indice_5:
   - Taxis noirs emblématiques
 indice_6:
   - Thames dans des scènes d'action
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Capitale mondiale très fréquemment interrogée, offrant d’innombrables entrées historiques, géographiques, culturelles et artistiques."
 revue_claude: 2026-12-14

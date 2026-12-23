@@ -22,6 +22,12 @@ indice_6 :
   - Actrice et mannequin
 questions:
  - Quelle actrice italienne, née en 1964 dans la région de Pérouse, s'est fait connaître en France avec des films comme "Doberman" et "Irréversible" ?
+nationalite:
+  - "Italie"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice internationale reconnaissable grâce à Malèna, Matrix et James Bond, avec une fréquence correcte mais une importance culturelle modérée."
 ---

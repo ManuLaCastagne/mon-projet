@@ -19,6 +19,9 @@ indice_5 :
   - enquêtes et reportages
 indice_6 : 
   - 18h20
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Magazine d’actualité durablement installé dans le paysage télévisuel français, mais moins central que les grands journaux ou émissions politiques."
 ---

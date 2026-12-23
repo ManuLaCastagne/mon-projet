@@ -20,6 +20,9 @@ indice_6 :
   - Révolution culturelle
 questions:
  - Dans quelle ville portuaire de Chine, le Parti communiste chinois est-il fondé...
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande métropole chinoise associée à l’histoire coloniale, à la Révolution culturelle, à la diplomatie et à l’essor économique contemporain."
 revue_claude: 2026-12-01

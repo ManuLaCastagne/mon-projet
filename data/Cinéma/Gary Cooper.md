@@ -20,6 +20,11 @@ indice_5 :
   - L'homme de l'Ouest
 indice_6 : 
   - Hollywood années 1930-1950
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande star du cinéma classique américain, associée au western, à plusieurs Oscars et à des films durablement étudiés."
 revue_claude: 2026-12-08

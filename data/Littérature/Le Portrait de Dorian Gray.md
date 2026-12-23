@@ -20,6 +20,11 @@ indice_5 :
   - roman gothique
 indice_6 : 
   - portrait enchanté
+auteur:
+  - "[[Oscar Wilde]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique mondial d’Oscar Wilde, fréquemment associé au fantastique, à l’esthétisme, à la décadence et à l’époque victorienne."
 revue_claude: 2026-12-04

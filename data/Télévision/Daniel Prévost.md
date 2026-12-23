@@ -18,6 +18,12 @@ indice_5 :
   - complice de Pierre Desproges
 indice_6 : 
   - chroniqueur désopilant en télévision
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur et humoriste populaire, exploitable via Le Dîner de cons, la télévision, les sketches et les César."
 revue_claude: 2026-11-30

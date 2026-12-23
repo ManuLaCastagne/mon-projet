@@ -20,6 +20,11 @@ indice_6 :
   - Paris Saint-Germain
 questions:
  - Quel ancien champion du monde français surnommé le Président a entraîné...
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sa carrière de joueur puis d’entraîneur, son rôle chez les Bleus et son but en 1998 offrent de nombreux angles classiques."
 revue_claude: 2026-12-12

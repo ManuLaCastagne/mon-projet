@@ -20,6 +20,11 @@ indice_5 :
   - Peau d'Âne
 indice_6 : 
   - Les Parapluies de Cherbourg
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grand réalisateur français associé à plusieurs classiques, aux comédies musicales et à la Nouvelle Vague, mais moins incontournable que les figures suprêmes du cinéma."
 revue_claude: 2026-12-15

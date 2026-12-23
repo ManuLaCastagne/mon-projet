@@ -20,6 +20,11 @@ indice_6 :
   - bataille de Bouvines
 questions:
  - Quel roi, frère de Richard Coeur de Lion...
+nationalite:
+  - "Angleterre"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roi lié à la Magna Carta, à Aliénor d’Aquitaine, à Philippe Auguste et à la perte des possessions normandes, ce qui le rend très exploitable."
 revue_claude: 2026-12-01

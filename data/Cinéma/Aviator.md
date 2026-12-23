@@ -20,6 +20,11 @@ indice_5:
   - aviateur et réalisateur
 indice_6:
   - obsession et héritage
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Biopic reconnu, surtout utile pour relier Scorsese, DiCaprio, Howard Hughes, Hollywood et l'aviation."
 ---

@@ -19,6 +19,12 @@ indice_5 :
   - découverte
 indice_6 : 
   - traversée de l'Atlantique
+nationalite:
+  - "Italie"
+metier:
+  - "marin"
+  - "explorateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Explorateur incontournable, au centre de questions sur 1492, les Grandes Découvertes, l’Espagne, l’Amérique et la colonisation."
 ---

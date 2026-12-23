@@ -22,6 +22,9 @@ indice_5 :
   - Union des républiques d'Afrique australe
 indice_6 : 
   - Jacarandas
+pays:
+  - "Afrique du Sud"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Capitale administrative sud-africaine importante pour la géographie et l’histoire du pays, mais moins centrale que l’Afrique du Sud elle-même."
 revue_claude: 2026-12-18

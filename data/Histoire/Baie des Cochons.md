@@ -20,6 +20,9 @@ indice_6 :
   - échec
 questions:
  - Que par 3 routes traversant un marécage, je comprenais Playa Larga et Playa Giron, où arrivèrent des troupes d'exilés venus mettre fin à une révolution. Site de l'île de Géographie/Cuba...
+pays:
+  - "Cuba"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Échec militaire emblématique de la guerre froide, la Baie des Cochons relie Cuba, Kennedy, Castro et les tensions américano-soviétiques."
 ---

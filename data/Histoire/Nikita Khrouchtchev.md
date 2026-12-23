@@ -18,6 +18,9 @@ indice_5:
   - Crise des missiles de Cuba
 indice_6:
   - Discours à l'ONU avec une chaussure
+nationalite:
+  - "Union soviétique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dirigeant soviétique associé à la déstalinisation, à la crise de Cuba, à Berlin et à des anecdotes célèbres de la guerre froide."
 revue_claude: 2026-12-11

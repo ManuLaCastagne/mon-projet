@@ -20,6 +20,9 @@ indice_6 :
   - Retraite sportive
 questions:
  - J'ai fait connaître la natation synchronisée en France…
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Championne française notable de natation synchronisée, mais peu présente dans les quiz généralistes en dehors de sa discipline."
 ---

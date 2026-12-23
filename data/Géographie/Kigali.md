@@ -21,6 +21,9 @@ indice_5 :
   - développement rapide
 indice_6 : 
   - aéroport international
+pays:
+  - "Rwanda"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Rwanda régulièrement associée au génocide de 1994, à la reconstruction et à la géographie des Grands Lacs."
 revue_claude: 2026-11-25

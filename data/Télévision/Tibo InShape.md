@@ -19,6 +19,12 @@ indice_5 :
   - accent du sud
 indice_6 : 
   - millions d'abonnés
+nationalite:
+  - "France"
+metier:
+  - "youtubeur"
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Youtubeur français très populaire dans son domaine, mais sa notoriété numérique ne se traduit pas encore par une forte fréquence en culture générale classique."
 revue_claude: 2026-11-30

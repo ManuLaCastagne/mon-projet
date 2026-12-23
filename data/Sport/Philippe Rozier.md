@@ -18,6 +18,11 @@ indice_5:
   - Jeux Olympiques de Rio 2016
 indice_6:
   - Équipe de France
+nationalite:
+  - "France"
+metier:
+  - "cavalier"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Cavalier français médaillé olympique, surtout pertinent dans des questions spécialisées sur le saut d’obstacles."
 revue_claude: 2026-12-07

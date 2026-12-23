@@ -18,6 +18,12 @@ indice_5:
   - Prix Nobel de littérature 1957
 indice_6:
   - Absurde
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 revue_claude: 2026-12-09
 ---

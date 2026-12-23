@@ -18,6 +18,11 @@ indice_5 :
   - Nicolas Mahut
 indice_6 : 
   - ATP
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Isner est principalement retenu pour le plus long match de l’histoire contre Nicolas Mahut, ce qui limite sa transversalité."
 ---

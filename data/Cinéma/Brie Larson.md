@@ -18,6 +18,13 @@ indice_5 :
   - 21 Jump Street
 indice_6 : 
   - United States of Tara
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice connue grâce à Room, Captain Marvel et son Oscar, mais encore trop récente et moins transversale que les grandes stars établies."
 ---

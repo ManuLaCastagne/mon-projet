@@ -20,6 +20,11 @@ indice_5:
   - actrice française
 indice_6:
   - téléfilm La Reine et le Cardinal
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française identifiable par quelques comédies et par son passage à la télévision, mais peu centrale culturellement."
 revue_claude: 2026-12-16

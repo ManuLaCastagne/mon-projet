@@ -18,6 +18,9 @@ indice_5:
   - intervention en Irak
 indice_6:
   - accords du Vendredi saint
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Premier ministre britannique très identifiable, associé au New Labour, à l’Irak, à l’Europe et à la politique contemporaine."
 ---

@@ -22,6 +22,11 @@ indice_6 :
   - Frances Louise McDormand
 questions:
  - Actrice fétiche  des frères Cohen à l'affiche de "Three billboards" en 2017…
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Actrice américaine majeure, connue pour plusieurs Oscars et films importants, avec de nombreux repères facilement réutilisables."
 ---

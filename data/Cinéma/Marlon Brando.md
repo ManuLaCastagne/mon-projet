@@ -20,6 +20,11 @@ indice_5 :
   - Jor-El dans Superman
 indice_6 : 
   - On the Waterfront
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Acteur absolument incontournable, associé à des films, Oscars, personnages et enjeux culturels très fréquemment questionnés."
 revue_claude: 2026-12-14

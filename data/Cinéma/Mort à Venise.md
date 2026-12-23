@@ -22,6 +22,11 @@ indice_6 :
   - Musique de Mahler
 questions:
  - En 1971, dans quel film de Luchino Visconti, un compositeur vieillissant...
+realisateur:
+  - "[[Luchino Visconti]]"
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grand film de Visconti, riche en liens avec Thomas Mann, Mahler, Venise, l’esthétique décadente et l’histoire du cinéma."
 ---

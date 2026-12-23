@@ -20,6 +20,11 @@ indice_6 :
   - Maigret
 questions:
  - Quelle actrice, dont le nom vient de l'ancien français désignant un nouveau venu, a incarné soeur Thérèse à la télévision?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice du Splendid et de nombreuses comédies françaises, identifiable par plusieurs films, séries et récompenses."
 revue_claude: 2026-12-22

@@ -18,6 +18,11 @@ indice_5 :
   - Championnat d'Europe
 indice_6 : 
   - Ligues des Nations
+nationalite:
+  - "France"
+metier:
+  - "volleyeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Excellent volleyeur français, mais sa notoriété et ses apparitions restent surtout limitées aux quiz sportifs récents."
 ---

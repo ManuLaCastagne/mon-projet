@@ -24,6 +24,9 @@ indice_6 :
   - traverse Toulouse et Béziers
 questions:
  - En 1996, quelle voie d'eau artificielle, reliant la Méditerranée à la Garonne...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Monument majeur du patrimoine français, exploitable via l’histoire des techniques, l’UNESCO, Riquet et la géographie régionale."
 revue_claude: 2026-12-08

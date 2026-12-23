@@ -22,6 +22,9 @@ indice_6 :
   - péninsule
 questions:
  - De quel Etat des Etats-Unis, abritant la ville d'Orlando est-il un des symboles officiels ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "État américain très célèbre, régulièrement interrogé pour ses parcs, villes, activités spatiales, climat et culture populaire."
 revue_claude: 2026-12-17

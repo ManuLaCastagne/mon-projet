@@ -18,6 +18,12 @@ indice_5:
   - Descente
 indice_6:
   - Médaille d'Argent
+nationalite:
+  - "Autriche"
+  - "Luxembourg"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Champion majeur du ski alpin, mais connu surtout des amateurs et rarement indispensable dans un quiz généraliste."
 ---

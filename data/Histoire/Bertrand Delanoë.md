@@ -20,6 +20,11 @@ indice_6 :
   - Nuits blanches
 questions:
  - Quel homme politique né en 1950 en Tunisie, alors sous protectorat français, a été maire de Paris de 2001 à 2014 ?
+nationalite:
+  - "France"
+metier:
+  - "maire"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Ancien maire de Paris associé au Vélib’ et à une évolution sociétale notable, mais d’importance nationale limitée."
 ---

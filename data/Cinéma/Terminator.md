@@ -18,6 +18,12 @@ indice_5 :
   - John Connor
 indice_6 : 
   - James Cameron
+realisateur:
+  - "[[James Cameron]]"
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Référence incontournable de la science-fiction populaire, ouvrant de nombreuses questions sur Cameron, Schwarzenegger, le voyage temporel et la saga."
 ---

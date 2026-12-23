@@ -20,6 +20,12 @@ indice_6 :
   - 21 cm
 questions:
  - J'ai animé "Le cercle" puis "21 cm" jusqu'en 2020. Faisant entendre ma voix auprès des auditeurs de France Culture avec "Le carnet du libraire" et, depuis 2014, sur France Inter ou j'interviewe les invités de "Boomerang", je suis…
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Journaliste culturel contemporain identifiable par plusieurs émissions, mais encore peu fréquent comme sujet autonome de quiz."
 revue_claude: 2026-12-10

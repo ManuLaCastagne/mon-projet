@@ -22,6 +22,9 @@ indice_5 :
   - Youssou N'Dour
 indice_6 : 
   - aéroport Blaise Diagne
+pays:
+  - "Sénégal"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale sénégalaise fréquemment associée à l’Afrique francophone, au rallye Paris-Dakar, à la politique et à la géographie régionale."
 revue_claude: 2026-11-25

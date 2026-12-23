@@ -24,6 +24,9 @@ indice_6 :
   - centre d'affaires et politique
 questions:
  - En 1982, quelle ville est devenue la capitale du Nigéria à la suite de Lagos?
+pays:
+  - "Nigeria"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Nigeria régulièrement questionnée dans les thèmes des capitales, de l'Afrique et de la politique contemporaine."
 ---

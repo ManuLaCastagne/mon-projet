@@ -22,6 +22,13 @@ indice_6 :
   - pseudonyme
 questions:
  - Romancier dont l'un des ouvrages les plus célèbres est "L'espion qui venait du froid", disparu en décembre dernier.
+nationalite:
+  - "Royaume-Uni"
+  - "Irlande"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand auteur britannique de l’espionnage réaliste, régulièrement interrogé à travers ses romans, ses pseudonymes et leur adaptation au cinéma."
 revue_claude: 2026-12-09

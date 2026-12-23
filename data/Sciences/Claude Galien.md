@@ -23,6 +23,12 @@ indice_6 :
   - pharmacopée
 questions:
  - Quel est ce médecin né à Pergame vers 131, qui a fait avancer les connaissances sur les muscles, les os ?
+nationalite:
+  - "Rome antique"
+metier:
+  - "médecin"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Galien est une référence majeure de la médecine antique, régulièrement associé à Rome, à l’anatomie et à l’histoire médicale."
 verifie_cm034: "2026-11-25"

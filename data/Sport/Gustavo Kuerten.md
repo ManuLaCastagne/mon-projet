@@ -18,6 +18,11 @@ indice_5 :
   - Terre battue
 indice_6 : 
   - Guga
+nationalite:
+  - "Brésil"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du tennis, fréquemment associée à Roland-Garros, au classement mondial, au Brésil et à son geste symbolique sur la terre battue."
 ---

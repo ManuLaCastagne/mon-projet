@@ -20,6 +20,9 @@ indice_6 :
   - soutien à l'énergie nucléaire
 questions:
  - En 1974, la veille de Noël, quel président de la République française invite quelques éboueurs...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président français fréquemment cité pour la loi sur la majorité, les réformes sociétales, l’économie et la vie politique de la Ve République."
 ---

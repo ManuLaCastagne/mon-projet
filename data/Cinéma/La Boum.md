@@ -22,6 +22,11 @@ indice_6 :
   - bande originale
 questions:
  - En 1980, dans quelle comédie de Claude Pinoteau...
+realisateur:
+  - "[[Claude Pinoteau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand classique populaire du cinéma français, incontournable pour Sophie Marceau, Claude Pinoteau, la chanson Reality et la culture adolescente des années 1980."
 revue_claude: 2026-12-07

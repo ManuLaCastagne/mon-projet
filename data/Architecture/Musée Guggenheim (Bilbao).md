@@ -22,6 +22,9 @@ indice_5:
 indice_6:
   - structure en spirale
 questions: []
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Le Guggenheim de Bilbao est un symbole de l’architecture contemporaine, utile pour des questions sur Gehry, l’Espagne et l’art moderne."
 revue_claude: 2026-12-02

@@ -18,6 +18,9 @@ indice_5:
   - Sophie Barjac
 indice_6:
   - Angleterre
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Comédie française connue surtout des amateurs du cinéma des années 1970, rarement prioritaire pour un joueur généraliste."
 ---

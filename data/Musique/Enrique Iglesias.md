@@ -22,6 +22,11 @@ indice_6 :
   - Let Me Be Your Hero
 questions:
  - J'enchaîne les succès avec des disques comme "Cosas del amor", "Seven" et "Insomniac" en 2007. Fils d'un célèbre chanteur de charme espagnol, j'ai sorti en 2014 l'album "Sex and love", je suis…
+nationalite:
+  - "Espagne"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur pop latino mondialement connu, surtout exploitable par ses tubes, ses récompenses et sa filiation avec Julio Iglesias."
 revue_claude: 2026-12-04

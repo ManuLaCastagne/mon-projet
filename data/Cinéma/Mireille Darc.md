@@ -22,6 +22,11 @@ indice_6 :
   - Alain Delon
 questions:
  - Révélée à la télévision dans "Hauteclaire" avec Michel Piccoli, puis dans "Pouic-Pouic", je deviens une star grâce à Georges Lautner avec qui je tournerai 13 films.
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice populaire du cinéma français, notamment grâce à Lautner, Delon et sa célèbre apparition dans Le Grand Blond, avec une fréquence moyenne."
 revue_claude: 2026-12-16

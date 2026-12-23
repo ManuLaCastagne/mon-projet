@@ -22,6 +22,9 @@ indice_6:
   - tour Eiffel à proximité
 questions:
   - Quel musée parisien, dédié aux arts et civilisations d'Afrique, d'Asie...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Quai parisien surtout connu par le musée homonyme, dont l’identification précise apporte peu de connaissances indépendantes."
 revue_claude: 2026-12-13

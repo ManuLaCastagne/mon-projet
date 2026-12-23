@@ -20,6 +20,9 @@ indice_6 :
   - émissions diffusées sur Antenne 2
 questions:
  - Quelle émission musicale associe-t-on à Philippe Manoeuvre et Antoine de Caunes ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Émission musicale emblématique des années 1980, utile pour la culture télévisuelle et rock française mais d'un usage limité."
 revue_claude: 2026-12-22

@@ -20,6 +20,9 @@ indice_6 :
   - années 90
 questions:
  - En 1992, quelle émission télévisée, animée par Jacques Pradel, se propose d'aider des personnes à se retrouver ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Émission emblématique de la télévision française des années 1990, fréquemment associée à Jacques Pradel et aux recherches de disparus."
 revue_claude: 2026-12-22

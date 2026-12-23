@@ -24,6 +24,9 @@ indice_6 :
   - 10 000 lacs
 questions:
  - Quel Etat étasunien a pour devise "L'étoile du Nord" ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "État américain utile pour les Grands Lacs, la géographie du Midwest, les lacs et plusieurs repères culturels."
 revue_claude: 2026-12-18

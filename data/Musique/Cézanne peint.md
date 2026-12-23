@@ -18,6 +18,9 @@ indice_5:
 indice_6: 
 questions:
   - Chanson de 84, je finis par des coups de tonnerre faisant allusion à l'orage au cours duquel la personnalité que j'évoque contracta une pneumonie fatale.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Chanson connue surtout dans le répertoire de France Gall, offrant peu d’angles indépendants au-delà de son lien avec Cézanne."
 revue_claude: 2026-12-04

@@ -20,6 +20,12 @@ indice_5 :
   - acteur aux yeux globuleux
 indice_6 : 
   - Mr. Pink
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "pompier"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur reconnaissable des films des frères Coen, de Monstres & Cie et des Soprano, avec une notoriété surtout cinéphile."
 revue_claude: 2026-12-08

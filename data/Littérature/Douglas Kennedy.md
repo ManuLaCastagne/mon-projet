@@ -20,6 +20,12 @@ indice_5:
   - Best-sellers internationaux
 indice_6:
   - La Femme du Ve
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancier américain très lu dans l’espace francophone et souvent adapté, mais d’importance littéraire limitée face aux classiques majeurs."
 revue_claude: 2026-12-21

@@ -20,6 +20,9 @@ indice_6 :
   - Serial killers
 questions:
  - D'une équipe de profilers du département des sciences du comportement du FBI.  Série policière comptant dans ma distribution Shemar Moore et Joe Mantegna, je suis...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série policière internationale très diffusée, régulièrement interrogée via ses profileurs, ses acteurs, ses personnages et ses intrigues."
 revue_claude: 2026-11-30

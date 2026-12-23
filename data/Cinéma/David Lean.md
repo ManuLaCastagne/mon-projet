@@ -20,6 +20,12 @@ indice_5 :
   - grande fresque cinématographique
 indice_6 : 
   - épique et visuellement impressionnant
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "David Lean est un cinéaste fondamental du grand spectacle, associé à Lawrence d'Arabie, Le Pont de la rivière Kwaï et Docteur Jivago."
 revue_claude: 2026-12-14

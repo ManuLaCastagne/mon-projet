@@ -23,6 +23,12 @@ indice_6 :
   - écrivain et scénariste français
 questions:
  - A quel écrivain doit-on le roman "La Dentellière", prix Goncourt en 1974 et adapté au cinéma par Claude Goretta 3 ans plus tard?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Écrivain associé au prix Goncourt, à La Dentellière et à Isabelle Huppert, utile pour des croisements littérature-cinéma mais peu transversal au-delà."
 ---

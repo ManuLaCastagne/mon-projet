@@ -22,6 +22,12 @@ indice_6 :
   - diplomate
 questions:
  - Quel écrivain déclare   "Dieu n'a pas prévu le bonheur pour ses créatures, il n'a prévu que des compensations" dans son œuvre "Intermezzo" ?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "diplomate"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Giraudoux est un dramaturge français important, surtout interrogé via La Guerre de Troie n’aura pas lieu, Ondine et son parcours diplomatique."
 revue_claude: 2026-12-20

@@ -20,6 +20,12 @@ indice_6 :
   - Système dynamique nonlinear
 questions:
  - Dans un article publié en 1972, quel mathématicien et météorologue américain expose une théorie qui sera vulgarisée sous le nom  d'"effet papillon" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "mathématicien"
+  - "météorologue"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Scientifique associé à l’effet papillon et à la théorie du chaos, classique dans les quiz scientifiques mais relativement spécialisé."
 ---

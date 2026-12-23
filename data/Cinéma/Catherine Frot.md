@@ -22,6 +22,11 @@ indice_6:
   - Un air de famille
 questions:
   - En 2004, dans "Les Sœurs Fâchées" d'Alexandra Leclerc, quelle actrice incarne la sœur d'Isabelle Huppert ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française connue pour plusieurs comédies et son César, notamment dans Marguerite, mais à la portée quiz plus limitée que les grandes vedettes nationales."
 revue_claude: 2026-11-24

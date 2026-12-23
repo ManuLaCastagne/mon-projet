@@ -23,6 +23,12 @@ indice_6 :
   - Photographies de mode
 questions:
  - égérie de plusieurs marques, ayant fait plus de 300 couvertures, je défile, malgré ma taille d'environ 1,70m. Elle n'a pas le gabarit du mannequin, surnommée "La Brindille"...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "mannequin"
+  - "modèle"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Kate Moss est une icône médiatique de la mode, mais son importance culturelle générale et ses angles de quiz restent relativement limités."
 revue_claude: 2026-12-23

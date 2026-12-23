@@ -22,6 +22,9 @@ indice_5 :
   - Hors des circuits touristiques classiques
 indice_6 : 
   - Située sur la côte nord-est de l'Amérique du Sud
+pays:
+  - "Suriname"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Capitale du Suriname permettant quelques questions sur l’Amérique du Sud néerlandophone, le patrimoine colonial et l’indépendance."
 revue_claude: 2026-12-19

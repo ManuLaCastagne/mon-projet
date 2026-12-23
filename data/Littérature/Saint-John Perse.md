@@ -23,6 +23,12 @@ indice_6 :
   - Nobel de littérature 1960
 questions:
  - Quel poète et diplomate guadeloupéen de son vrai nom Alexis Léger est l'auteur des "Eloges" et "Anabase" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "diplomate"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Nobel de littérature et diplomate sous le nom d'Alexis Léger, sujet classique mais relativement spécialisé de la culture littéraire."
 revue_claude: 2026-11-24

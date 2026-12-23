@@ -19,6 +19,12 @@ indice_5:
   - Le Diable s'habille en Prada
 indice_6:
   - réalisateur de Breath
+nationalite:
+  - "Australie"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Son rôle de Patrick Jane dans Mentalist est mémorable, mais sa portée culturelle reste surtout liée à une série."
 revue_claude: 2026-12-16

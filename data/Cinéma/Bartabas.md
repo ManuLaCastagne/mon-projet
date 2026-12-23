@@ -15,6 +15,11 @@ indice_5:
   - Arts équestres
 indice_6:
   - Performance scénique
+nationalite:
+  - "France"
+metier:
+  - "écuyer"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Artiste équestre français original, mais principalement pertinent dans l'univers spécialisé du spectacle vivant."
 revue_claude: 2026-12-16

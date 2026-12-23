@@ -23,6 +23,9 @@ indice_6 :
   - mont Ainslie
 questions:
  - apitale fédérale, j'abrite le lac Burley Griffin et suis traversée par la rivière Molonglo. Conçue dans un souci de respect de l'environnement, j'ai le surnom de capitale du bush.
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale nationale régulièrement demandée, mais offrant moins d’angles culturels et historiques que Sydney ou Melbourne."
 revue_claude: 2026-12-08

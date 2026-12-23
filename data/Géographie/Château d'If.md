@@ -24,6 +24,9 @@ indice_6 :
   - mer Méditerranée
 questions:
  - Quel château fort, construit sous François Ier sur un îlot calcaire de la Méditerranée, en face de Marseille...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Monument marseillais classique, surtout interrogé par son rôle de prison et son lien avec Le Comte de Monte-Cristo."
 revue_claude: 2026-12-18

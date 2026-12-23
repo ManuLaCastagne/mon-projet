@@ -22,6 +22,12 @@ indice_6 :
   - Hors de prix
 questions:
  - En 1992, quel réalisateur français donne à Jean Rochefort le rôle d'un tueur professionnel dans "Cible émouvante"?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur régulier de la comédie française, associé à plusieurs acteurs connus et à quelques films reconnus, mais sans statut incontournable."
 revue_claude: 2026-11-24

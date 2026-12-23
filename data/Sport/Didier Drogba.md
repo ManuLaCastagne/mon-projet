@@ -20,6 +20,12 @@ indice_6 :
   - Ballon d'Or africain
 questions:
  - En 2012, quel footballeur  ivoirien ayant notamment joué  à Guingamp et à Marseille  et a gagné la Ligue des Champions avec Chelsea. C'était en 2012 ?
+nationalite:
+  - "Côte d'Ivoire"
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star africaine du football, connue pour Chelsea, la Ligue des champions, Marseille et son rôle symbolique en Côte d'Ivoire."
 revue_claude: 2026-12-12

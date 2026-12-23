@@ -22,6 +22,12 @@ indice_6 :
   - Mimi la twisteuse
 questions:
  - Quelle artiste, surnommée la Reine de la nuit...
+nationalite:
+  - "France"
+  - "Belgique"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Régine constitue une référence de la chanson et de la vie nocturne françaises, mais ses apparitions restent surtout francophones et biographiques."
 revue_claude: 2026-11-25

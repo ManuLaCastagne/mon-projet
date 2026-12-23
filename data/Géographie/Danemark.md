@@ -23,6 +23,9 @@ indice_6 :
 questions:
  - Je suis une monarchie constitutionnelle dont la dynastie royale est la plus ancienne d'Europe.  Bordé par la mer du Nord et la mer Baltique et formé principalement de la péninsule du Jutland, mon drapeau national est le Danebrog.
  - En 2021, quelle nation a remporté pour la 2e fois de suite le championnat du monde de handball en battant son voisin suédois ?
+pays:
+  - "royaume de Danemark"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Pays européen classique des quiz, le Danemark ouvre sur la géographie nordique, les monarchies, l’Union européenne, l’histoire et les particularités culturelles."
 revue_claude: 2026-12-17

@@ -22,6 +22,9 @@ indice_6 :
   - délinquance et liberté
 questions:
  - En 1974, dans quel film de Bertrand Blier voit-on Patrick Dewaere pousser Gérard Depardieu dans un Caddie à la poursuite d'une dame?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Film culte et provocateur du cinéma français, régulièrement lié à Blier, Depardieu, Dewaere, Miou-Miou et Mai 68."
 revue_claude: 2026-12-15

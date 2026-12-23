@@ -22,6 +22,12 @@ indice_6 :
   - Le Mystère Henri Pick
 questions:
  - En 2016, quel écrivain publie le roman "Le Mystère Henri Pick", quelques années après "La Délicatesse" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Auteur français populaire et adapté au cinéma, mais d’importance culturelle et de fréquence encore intermédiaires."
 revue_claude: 2026-12-21

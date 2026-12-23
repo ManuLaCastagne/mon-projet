@@ -22,6 +22,9 @@ indice_6 :
   - recettes de desserts
 questions:
  - En 1999, dans quelle comédie de Danielle Thompson 3 soeurs qui se retrouvent à l'approche de Noël ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie française connue des amateurs de cinéma, mais rarement mobilisée dans les quiz généralistes au-delà de son titre et de sa distribution."
 ---

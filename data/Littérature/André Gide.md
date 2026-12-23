@@ -20,6 +20,11 @@ indice_5:
   - Les Faux Monnayeurs
 indice_6:
   - voyage au Congo belge
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Gide est une figure majeure de la littérature française, du Nobel, de la NRF et des débats intellectuels du XXe siècle."
 revue_claude: 2026-12-20

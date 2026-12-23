@@ -23,6 +23,9 @@ indice_6 :
   - arcs gothiques
 questions:
  - Quel pont fortifié enjambe le Lot à Cahors ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Beau monument médiéval français connu des amateurs de patrimoine, mais assez rarement demandé dans les quiz généralistes."
 ---

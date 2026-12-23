@@ -20,6 +20,11 @@ indice_6 :
   - Masters Tournament
 questions:
  - En 2021, en remportant le USPGA,  quel golfeur américain surnommé Lefty, a remporté le 6e tournoi du grand chelem de sa carrière? (A 50 ans, 11 mois et 8 jours,  il est devenu le vainqueur le plus âgé d'un tournoi majeur.)
+nationalite:
+  - "États-Unis"
+metier:
+  - "golfeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Golfeur américain majeur, mais moins incontournable pour un généraliste francophone que les figures historiques du golf."
 ---

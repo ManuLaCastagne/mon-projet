@@ -21,6 +21,9 @@ indice_6 :
   - civilisation ancienne
 questions:
  - A partir du Caire, dans quelle vaste plaine alluviale, éminemment fertile, le fleuve entre-t-il...
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Lieu fondamental de la géographie et de l’histoire de l’Égypte, mais générant un nombre d’angles de quiz relativement limité."
 revue_claude: 2026-12-08

@@ -17,6 +17,11 @@ indice_5 :
   - Évasion dangereuse
 indice_6 : 
   - Steven Spielberg
+realisateur:
+  - "[[Steven Spielberg]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Blockbuster incontournable reliant Spielberg, les dinosaures, Michael Crichton, les effets spéciaux et la culture populaire."
 revue_claude: 2026-12-14

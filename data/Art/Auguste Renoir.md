@@ -21,6 +21,11 @@ indice_5:
   - Charles Gounod
 indice_6:
   - Nu couché
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de l’impressionnisme, associée à de nombreuses œuvres, artistes, courants, techniques et repères historiques."
 revue_claude: 2026-12-05

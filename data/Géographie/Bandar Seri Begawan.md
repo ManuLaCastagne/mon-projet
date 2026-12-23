@@ -21,6 +21,9 @@ indice_5 :
   - ville sur l'île de Bornéo
 indice_6 : 
   - quartier flottant Kampong Ayer
+pays:
+  - "Brunei"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit État asiatique, principalement mobilisée dans les questions de capitales et de monarchies pétrolières."
 ---

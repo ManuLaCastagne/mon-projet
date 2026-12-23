@@ -23,6 +23,11 @@ indice_6 :
   - éditeur L'Association
 questions:
  - En 2020, quel auteur de BD met en scène son personnage Lapinot...
+nationalite:
+  - "France"
+metier:
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Auteur important de la bande dessinée indépendante française, mais moins fréquent dans les quiz généralistes que les grands noms populaires."
 ---

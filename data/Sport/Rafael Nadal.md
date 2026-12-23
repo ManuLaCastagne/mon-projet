@@ -20,6 +20,11 @@ indice_6 :
   - US Open
 questions:
  - En 2010, quel joueur de tennis espagnol apparaît dans le clip...
+nationalite:
+  - "Espagne"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du tennis, omniprésente dans les quiz grâce à Roland-Garros, ses records, ses rivaux et ses titres olympiques."
 ---

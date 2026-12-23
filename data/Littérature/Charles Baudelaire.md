@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Quel poète est l'auteur de l"Albatros" ?
  - A quel poète du Culture_G/XIXe siècle doit-on ces vers  "Là, tout n'est qu'ordre et beauté, luxe, calme et volupté?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "critique"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Baudelaire et Les Fleurs du mal sont des références majeures, fréquemment interrogées à travers la poésie, la modernité, Poe et la censure."
 revue_claude: 2026-12-19

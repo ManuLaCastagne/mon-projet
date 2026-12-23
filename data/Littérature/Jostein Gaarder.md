@@ -18,6 +18,12 @@ indice_5 :
   - Mystère de la patience
 indice_6 : 
   - Jostein Gaarder
+nationalite:
+  - "Norvège"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 61
 culture_g_justification: "Le Monde de Sophie constitue un repère international rentable, mais la carrière de Gaarder offre peu d’autres angles très fréquents."
 revue_claude: 2026-12-20

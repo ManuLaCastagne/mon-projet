@@ -20,6 +20,12 @@ indice_5:
   - Shelley et Keats
 indice_6:
   - Club des Quatre
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du romantisme européen, interrogeable par sa poésie, son personnage, son engagement grec et son influence culturelle."
 revue_claude: 2026-12-20

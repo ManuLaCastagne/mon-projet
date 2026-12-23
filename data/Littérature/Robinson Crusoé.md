@@ -23,6 +23,9 @@ indice_6 :
   - survie
 questions:
  - Classique de la littérature paru en 1719. Considéré par Rousseau comme le seul ouvrage nécessaire pour lui. Inspiré de l'histoire d'un marin écossais. Mon héros devient planteur au Brésil. Il part et son navire fait...
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Classique mondial fondateur du roman d’aventures, offrant de nombreux liens avec Defoe, l’exploration, la survie et les adaptations."
 revue_claude: 2026-11-26

@@ -22,6 +22,11 @@ indice_6 :
   - Michel Galabru
 questions:
  - Film français inspiré de faits réels sorti en 1976, j'ai pour cadre la campagne ardéchoise, je retrace la cavale sanguinaire de Joseph Bouvier à la fin du XIXe.
+realisateur:
+  - "[[Bertrand Tavernier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film reconnu de Bertrand Tavernier, intéressant pour le cinéma français, les faits divers historiques et la représentation de la justice."
 ---

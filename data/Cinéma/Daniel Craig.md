@@ -20,6 +20,12 @@ indice_5 :
   - Spectre
 indice_6 : 
   - Knives Out
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Interprète de James Bond depuis Casino Royale, Daniel Craig est une référence extrêmement rentable dans les quiz de cinéma populaire."
 revue_claude: 2026-12-14

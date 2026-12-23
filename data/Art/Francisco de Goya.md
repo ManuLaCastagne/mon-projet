@@ -21,6 +21,12 @@ indice_5 :
   - Les Peintures noires
 indice_6 : 
   - La Famille de Charles IV
+nationalite:
+  - "Espagne"
+metier:
+  - "peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Goya est une figure fondamentale de la peinture européenne, de la cour d'Espagne, des guerres, de la gravure et des Peintures noires."
 revue_claude: 2026-12-23

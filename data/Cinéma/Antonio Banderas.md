@@ -22,6 +22,11 @@ indice_6 :
   - Pain and Glory
 questions:
  - En 2019, quel acteur espagnol le prix d'interprétation  masculine à Cannes pour son rôle dans "Douleur et Gloire" de Pedro Almodovar ?
+nationalite:
+  - "Espagne"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur international relié à Almodóvar, Hollywood, l’animation et plusieurs rôles populaires, offrant de nombreuses entrées de quiz."
 revue_claude: 2026-11-23

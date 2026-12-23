@@ -22,6 +22,9 @@ indice_6 :
   - années 2000
 questions:
  - En 2008, quel film tiré d'un roman de Khaled Hosseini a pour cadre la capitale de l'Afghanistan ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film connu grâce au roman de Khaled Hosseini et au contexte afghan, mais moins incontournable que les grands classiques du cinéma."
 revue_claude: 2026-12-03

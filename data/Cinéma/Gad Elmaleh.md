@@ -22,6 +22,13 @@ indice_6:
   - Les Aventures de Tintin  Le Secret de La Licorne
 questions:
   - En 2012, quel comédien et humoriste incarne un directeur de banque  sans scrupules, dans le film "Le Capital" de Costa-Gavras?
+nationalite:
+  - "Maroc"
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité très connue de l'humour francophone, exploitable par ses spectacles, ses films, ses rôles et ses origines."
 revue_claude: 2026-11-24

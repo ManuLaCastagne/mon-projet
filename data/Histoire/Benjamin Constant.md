@@ -20,6 +20,13 @@ indice_6 :
   - homme politique
 questions:
  - A quel homme politique écrivain doit-on "Adolphe", rédaction de l'acte additionnel aux Constitutions de l'Empire ?
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "écrivain"
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Écrivain et penseur libéral franco-suisse, intéressant à la croisée de la littérature, de la politique et de Madame de Staël."
 revue_claude: 2026-12-11

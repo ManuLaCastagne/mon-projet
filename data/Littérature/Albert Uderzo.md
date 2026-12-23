@@ -18,6 +18,12 @@ indice_5 :
   - Panoramix
 indice_6 : 
   - Les Éditions Albert René
+nationalite:
+  - "France"
+metier:
+  - "dessinateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Co-créateur d'Astérix, Uderzo est incontournable pour la bande dessinée francophone, ses personnages, albums et collaborations."
 revue_claude: 2026-12-09

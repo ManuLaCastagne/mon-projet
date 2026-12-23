@@ -20,6 +20,9 @@ indice_6 :
   - création de l'Opritchnina
 questions:
  - Au 16e siècle,  quel grand prince de Russie, 1er...
+nationalite:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Premier tsar de Russie et figure emblématique du XVIe siècle, régulièrement interrogée sur la terreur, l’expansion et la dynastie russe."
 revue_claude: 2026-12-11

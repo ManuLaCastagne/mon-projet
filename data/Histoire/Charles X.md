@@ -20,6 +20,10 @@ indice_6 :
   - exilé après la Révolution de 1830
 questions:
  - Quel petit-fils de Louis XV fit un unique mariage avec Marie-Thérèse de Savoie ?
+nationalite:
+  - "France"
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Dernier Bourbon régnant en France, repère important de la Restauration et des Trois Glorieuses, sans être un sujet omniprésent."
 ---

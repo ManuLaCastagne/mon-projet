@@ -21,6 +21,11 @@ indice_6:
   - The X-Files Fight the Future
 questions:
   - En 2018, quel acteur américain, célèbre pour avoir incarné Fox Mulder dans la série télé "X-Files", sort l'album intitulé "Every Third Thought"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur fortement identifiable par X-Files et Californication, mais avec une importance culturelle plus limitée hors télévision."
 revue_claude: 2026-12-16

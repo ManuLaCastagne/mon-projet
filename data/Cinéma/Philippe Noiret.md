@@ -22,6 +22,11 @@ indice_6 :
   - César du meilleur acteur
 questions:
  - Quel comédien, disparu en 2006, retrouve-t-on à l'affiche des films "Masques", "Le Vieux Fusil" ou "L'Horloger de Saint-Paul" ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur français majeur, présent dans de nombreux classiques et dans Cinéma Paradiso, offrant plusieurs entrées par les César, le théâtre et le cinéma européen."
 revue_claude: 2026-11-23

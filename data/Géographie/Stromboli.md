@@ -24,6 +24,9 @@ indice_6 :
   - Sciara del Fuoco
 questions:
  - Quel volcan culmine à 926 m  sur la plus septentrionale des îles Eoliennes?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Île et volcan emblématiques, utiles en géographie, volcanologie, histoire des sciences et culture cinématographique."
 revue_claude: 2026-12-17

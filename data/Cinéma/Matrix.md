@@ -18,6 +18,9 @@ indice_5 :
   - Réalité virtuelle
 indice_6 : 
   - Wachowski
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Film emblématique abordable par la science-fiction, la philosophie, les effets spéciaux, ses acteurs et ses répliques."
 revue_claude: 2026-12-14

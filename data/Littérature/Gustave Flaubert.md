@@ -22,6 +22,12 @@ indice_6 :
   - correspondance avec George Sand
 questions:
  - Vers 1880, dans son "Dictionnaire des idées reçues", quel écrivain français dresse un récapitulatif des bêtises courantes? Qui a écrit ce dictionnaire?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Romancier français incontournable, associé à Madame Bovary, à son procès, au réalisme et à l'évolution de la littérature moderne."
 revue_claude: 2026-12-20

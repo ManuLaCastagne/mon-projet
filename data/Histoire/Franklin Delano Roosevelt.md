@@ -18,6 +18,9 @@ indice_5:
   - Eleanor
 indice_6:
   - Theodore
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Président américain fondamental, lié au New Deal, à la Grande Dépression, à la Seconde Guerre mondiale et à l’histoire institutionnelle des États-Unis."
 ---

@@ -24,6 +24,9 @@ indice_6:
   - Aiguilles et crêtes
 questions:
   - L'arête des cosmiques. Relié à Chamonix par un téléphérique, j'ai été équipé en 2013 d'une cabine de verre, le Pas dans le vide.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 61
 culture_g_justification: "Site alpin français emblématique, surtout interrogé pour son altitude, son téléphérique et sa localisation dans le massif du Mont-Blanc."
 ---

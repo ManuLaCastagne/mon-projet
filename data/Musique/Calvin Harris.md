@@ -22,6 +22,11 @@ indice_6 :
   - Feel So Close
 questions:
  - La chanteuse britannique Dua Lipa qui interprète "One kiss", l'un des tubes de l'année 2018.  Avec quel DJ…
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "producteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Producteur et DJ très connu, régulièrement mobilisé par ses tubes, ses collaborations, ses records et la musique pop contemporaine."
 ---

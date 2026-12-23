@@ -22,6 +22,11 @@ indice_6 :
   - inspiration de la vie de Julie d'Aubigny
 questions:
  - Quel œuvre de Théophile Gautier en 1835 a pour héros une jeune femme prénommée Madeleine qui se travestit en homme ?
+auteur:
+  - "[[Théophile Gautier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman notable de Théophile Gautier et du romantisme, mais nettement moins fréquent que les grandes œuvres canoniques du XIXe siècle."
 revue_claude: 2026-12-10

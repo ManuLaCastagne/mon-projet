@@ -22,6 +22,13 @@ indice_6 :
   - animation
 questions:
  - Cinéma. En 2007, quelle dessinatrice franco-iranienne a co-réalisé, avec Vincent Paronnaud, le film d'animation "Persépolis" ?
+nationalite:
+  - "Iran"
+  - "France"
+metier:
+  - "autrice de bande dessinée"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure identifiable grâce à Persepolis, offrant des liens utiles entre cinéma, bande dessinée et Iran."
 revue_claude: 2026-12-08

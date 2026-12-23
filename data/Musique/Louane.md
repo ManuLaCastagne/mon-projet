@@ -23,6 +23,12 @@ indice_6:
   - Avenir
 questions:
   - Les tubes "Jour 1", "Avenir", jouant la jeune Paula dans la comédie "La Famille Bélier", j'ai sorti mon 3e album en 2020, je suis…
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Personnalité très connue de la chanson et du cinéma français contemporain, mais encore moins structurante que les grandes figures historiques de la musique."
 revue_claude: 2026-12-19

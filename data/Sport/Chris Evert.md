@@ -18,6 +18,11 @@ indice_5:
   - Navratilova
 indice_6:
   - Reine de la terre battue
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande championne de tennis, régulièrement citée pour ses titres du Grand Chelem, sa rivalité avec Navrátilová et ses records sur terre battue."
 ---

@@ -20,6 +20,12 @@ indice_5 :
   - Oscar du meilleur réalisateur
 indice_6 : 
   - Novecento
+nationalite:
+  - "Italie"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste italien important, relié à plusieurs œuvres célèbres, aux Oscars, au cinéma d'auteur et à la controverse."
 revue_claude: 2026-12-14

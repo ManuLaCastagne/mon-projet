@@ -23,6 +23,11 @@ indice_6 :
   - inspiration de Lascaux
 questions:
  - Quelle femme peintre du XIXe siècle, auteur du "Marché aux chevaux" est célèbre pour avoir multiplié les scènes animalières?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Rosa Bonheur est une artiste française importante, particulièrement rentable pour la peinture animalière, les femmes artistes et l’histoire sociale."
 revue_claude: 2026-12-23

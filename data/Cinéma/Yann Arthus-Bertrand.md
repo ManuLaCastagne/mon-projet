@@ -21,6 +21,12 @@ indice_5:
   - vue aérienne spectaculaire
 indice_6:
   - Human 2015
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Personnalité française identifiable à la fois par la photographie aérienne, Home, l'écologie et la fondation GoodPlanet."
 ---

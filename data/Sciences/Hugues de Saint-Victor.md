@@ -18,6 +18,12 @@ indice_5 :
   - Eruditio Didascalia
 indice_6 : 
   - École de Saint-Victor
+nationalite:
+  - "France"
+metier:
+  - "théologien"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Érudit médiéval important dans l’histoire de l’éducation chrétienne, mais très rarement mobilisé hors des questions spécialisées."
 revue_claude: 2026-12-14

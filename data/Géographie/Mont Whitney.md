@@ -15,6 +15,9 @@ indice_5:
   - parc national de Sequoia
 indice_6:
   - granite
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Plus haut sommet des États-Unis hors Alaska, repère classique de la géographie américaine et de la sierra Nevada."
 creation: cm033

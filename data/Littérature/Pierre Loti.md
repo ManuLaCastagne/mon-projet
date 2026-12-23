@@ -20,6 +20,12 @@ indice_5:
   - Membre de l'Académie française
 indice_6:
   - Réside à Rochefort
+nationalite:
+  - "France"
+metier:
+  - "officier de marine"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Écrivain voyageur et académicien associé à plusieurs classiques comme Pêcheur d’Islande et à une forte dimension historique et exotique."
 revue_claude: 2026-12-20

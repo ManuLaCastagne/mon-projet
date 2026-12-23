@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - Claude Klotz
 questions:
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur populaire associé à E=mc² mon amour et au cinéma français, mais de portée culturelle relativement limitée."
 questions_tv_archivees:

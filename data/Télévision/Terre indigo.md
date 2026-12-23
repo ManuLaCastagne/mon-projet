@@ -20,6 +20,9 @@ indice_6 :
   - diffusée sur TF1
 questions:
  - En 1996, quelle série avec Francis Huster raconte l'histoire de la famille Vallogne ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Série télévisée francophone très peu connue, dont les repères historiques et artistiques sont rarement réutilisables."
 revue_claude: 2026-12-23

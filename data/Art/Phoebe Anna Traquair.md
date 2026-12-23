@@ -18,6 +18,11 @@ indice_5 :
   - Edinburgh
 indice_6 : 
   - Murales de Mansfield Place Church
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Traquair est une artiste Arts and Crafts intéressante mais très spécialisée, rarement mobilisée dans des quiz généralistes francophones."
 revue_claude: 2026-12-06

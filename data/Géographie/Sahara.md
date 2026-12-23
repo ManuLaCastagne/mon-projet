@@ -15,6 +15,11 @@ indice_5:
   - erg et reg
 indice_6:
   - Tibesti
+pays:
+  - "Algérie"
+  - "Mali"
+  - "Maroc"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Plus grand désert chaud du monde, le Sahara est très présent dans les questions de géographie africaine et de records."
 creation: cm023

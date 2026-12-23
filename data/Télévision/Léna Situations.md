@@ -19,6 +19,13 @@ indice_5:
   - Vlogs
 indice_6:
   - créatrice de contenu
+nationalite:
+  - "France"
+  - "Algérie"
+metier:
+  - "blogueuse"
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Influenceuse française très visible auprès d'un public jeune, mais encore peu incontournable dans les quiz généralistes traditionnels."
 ---

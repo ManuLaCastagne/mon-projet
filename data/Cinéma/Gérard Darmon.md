@@ -22,6 +22,12 @@ indice_6 :
   - Comédie
 questions:
  - En 2008, quel acteur sort l'album On s'aime, 14 ans après avoir chanté La Carioca dans "La Cité de la peur"?
+nationalite:
+  - "France"
+  - "Maroc"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire du cinéma français, surtout rentable par quelques comédies et rôles cultes plutôt que par une forte transversalité."
 revue_claude: 2026-11-24

@@ -22,6 +22,10 @@ indice_6 :
   - mathématiques
 questions:
  - Quel savant grec, né vers 580 avant notre ère à Samos, auteur d'un célèbre théorème, considérait la musique comme une science...
+metier:
+  - "philosophe"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure centrale de l'Antiquité, Pythagore ouvre des questions en mathématiques, philosophie, sciences, histoire et théorie musicale."
 ---

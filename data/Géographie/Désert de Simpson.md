@@ -20,6 +20,9 @@ indice_6 :
   - Outback
 questions:
  - Quel désert d'Australie, constitué d'une succession de dunes fossilisées, s'étend sur environ 145 000 km2?
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Désert australien identifiable par ses dunes et son exploration, mais trop spécialisé pour constituer une priorité généraliste."
 revue_claude: 2026-12-04

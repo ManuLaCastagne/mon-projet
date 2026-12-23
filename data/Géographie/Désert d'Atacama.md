@@ -22,6 +22,9 @@ indice_6:
   - Valle de la Luna
 questions:
   - Quel désert du Chili a subi une sécheresse de 400 ans ?
+pays:
+  - "Chili"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Désert emblématique, l’Atacama revient pour son aridité extrême, le Chili, l’astronomie, la géologie et les analogies martiennes.
 revue_claude: 2026-12-03

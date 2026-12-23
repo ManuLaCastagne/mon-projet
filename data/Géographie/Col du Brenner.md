@@ -25,6 +25,10 @@ indice_6 :
   - corridor de transport
 questions:
  - Depuis 1919, quel col des Alpes marque la frontière entre l'Sport/Italie et l'Autriche ?
+pays:
+  - "Autriche"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Passage alpin important pour la géographie européenne, les transports et l’histoire militaire, mais rarement un incontournable autonome."
 revue_claude: 2026-12-08

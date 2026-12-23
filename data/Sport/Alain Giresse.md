@@ -20,6 +20,12 @@ indice_6 :
   - SJPF Meilleur entraîneur
 questions:
  - Milieu de terrain ayant été l'un des membres du carré magique des Bleus dans les années 80. Il formait le carré magique, avec Platini, Jean Tigana et Fernandez.
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure classique du football français, liée aux Girondins, au carré magique et à plusieurs compétitions internationales."
 ---

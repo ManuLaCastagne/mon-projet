@@ -20,6 +20,11 @@ indice_5 :
   - dauphins
 indice_6 : 
   - Enzo et Jacques
+realisateur:
+  - "[[Luc Besson]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film culte du cinéma français, riche en liens avec Luc Besson, l'apnée, la musique, les acteurs et les lieux de tournage."
 revue_claude: 2026-12-15

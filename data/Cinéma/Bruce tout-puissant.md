@@ -21,6 +21,9 @@ indice_6:
   - Niagara Falls
 questions:
   - En 2003, dans quelle comédie, Jim Carrey incarne-t-il un reporter qui reçoit pour une semaine les pouvoirs de Dieu?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Comédie très populaire de Jim Carrey, facilement interrogée via son casting et son principe fantastique, mais d’importance culturelle modérée."
 revue_claude: 2026-12-15

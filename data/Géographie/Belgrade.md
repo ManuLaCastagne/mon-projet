@@ -22,6 +22,9 @@ indice_5 :
   - Forteresse de Kalemegdan
 indice_6 : 
   - Nikola Tesla
+pays:
+  - "Serbie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale balkanique riche en repères historiques, géopolitiques et culturels, notamment autour de la Yougoslavie et du Danube."
 ---

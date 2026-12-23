@@ -25,6 +25,9 @@ indice_6 :
   - Acropole
 questions:
  - Quelle péninsule venant du grec "promontoire", s'avance au sud-est de la Grèce ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Région historique d’Athènes et de la démocratie antique, importante mais souvent éclipsée par la notoriété de la ville elle-même."
 revue_claude: 2026-12-18

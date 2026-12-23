@@ -24,6 +24,9 @@ indice_6 :
   - sommets boisés
 questions:
  - Quel est ce massif culminant de la Bretagne ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Massif breton intéressant pour la géographie régionale et les paysages, mais rarement central dans les quiz généralistes."
 revue_claude: 2026-12-19

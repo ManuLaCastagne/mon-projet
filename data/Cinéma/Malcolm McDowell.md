@@ -20,6 +20,11 @@ indice_5:
   - carrière prolifique
 indice_6:
   - Star Trek Generations
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur durablement identifié à Alex dans Orange mécanique, avec quelques rôles secondaires utiles mais une portée limitée."
 revue_claude: 2026-12-16

@@ -20,6 +20,11 @@ indice_6 :
   - amateur de courses de motos
 questions:
  - Quel acteur américain né le 24 mars 1930, est devenu célèbre en incarnant Josh Randall dans la série télévisée...
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma dont la carrière, les rôles et les liens avec la télévision offrent de nombreux angles de quiz."
 revue_claude: 2026-11-30

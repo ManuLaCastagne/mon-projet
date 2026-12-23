@@ -18,6 +18,9 @@ indice_5 :
   - Réforme liturgique
 indice_6 : 
   - Saint Pie V
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Pape utile pour la Réforme catholique, Lépante et les relations avec l'Angleterre, mais peu connu hors des quiz historiques spécialisés."
 revue_claude: 2026-12-03

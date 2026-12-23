@@ -22,6 +22,12 @@ indice_6 :
   - écrivain français
 questions:
  - En 1907, quel romancier crée, dans "Le Mystère de la chambre jaune", le personnage de reporter de Rouletabille?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Gaston Leroux est régulièrement interrogé grâce au Fantôme de l’Opéra, à Rouletabille, au roman policier et à leurs adaptations."
 revue_claude: 2026-12-20

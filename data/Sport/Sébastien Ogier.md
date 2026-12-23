@@ -20,6 +20,11 @@ indice_6 :
   - Co-pilote Julien Ingrassia
 questions:
  - En décembre 2020, c'est du sport, quel pilote automobile français a remporté avec son copilote J.Ingrassia son 7e titre de champion du monde des rallyes ?
+nationalite:
+  - "France"
+metier:
+  - "pilote de rallye"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "L’un des plus grands pilotes de rallye, mais moins transversal et moins fréquemment cité que Loeb dans les quiz généralistes."
 revue_claude: 2026-12-06

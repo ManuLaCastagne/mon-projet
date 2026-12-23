@@ -22,6 +22,9 @@ indice_6 :
   - humour décalé
 questions:
  - En 2019, quel film de Cédric Le Gallo et Maxime Govare sur une équipe de water-polo...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Comédie française récente portant un message social, mais encore peu représentée dans les quiz de culture générale."
 revue_claude: 2026-11-24

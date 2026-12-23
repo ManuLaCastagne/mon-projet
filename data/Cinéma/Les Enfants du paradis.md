@@ -22,6 +22,11 @@ indice_6 :
   - boulevard du Crime
 questions:
  - En 1945, quel drame romantique de Marcel Carné porte un titre comportant...
+realisateur:
+  - "[[Marcel Carné]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Monument du cinéma français, particulièrement rentable par Carné, Prévert, l’Occupation, le théâtre et ses acteurs."
 revue_claude: 2026-12-14

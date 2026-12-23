@@ -20,6 +20,11 @@ indice_6 :
   - bibliothèques Barbara Bush
 questions:
  - Quelle est la seule femme américaine de l'histoire qui, de son vivant, a vu son mari, puis l'un de ses fils, investis...
+nationalite:
+  - "États-Unis"
+metier:
+  - "président"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Première dame américaine connue surtout par sa place dans la dynastie Bush et son action contre l’illettrisme."
 revue_claude: 2026-12-06

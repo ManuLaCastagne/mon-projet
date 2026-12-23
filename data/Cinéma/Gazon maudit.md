@@ -22,6 +22,11 @@ indice_6 :
   - Échange de maisons
 questions:
  - En 1995, dans quelle comédie Reine Victoria Abril lassée des infidélités de son mari Alain Chabat, comédie très drôle, a-t-elle une aventure avec une femme incarnée par Josiane Balasko?
+realisateur:
+  - "[[Josiane Balasko]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française populaire abordant des thèmes sociétaux identifiables, sans être un classique majeur du cinéma mondial."
 revue_claude: 2026-12-16

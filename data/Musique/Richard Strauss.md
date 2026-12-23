@@ -22,6 +22,11 @@ indice_6 :
   - Musique post-romantique
 questions:
  - Quel compositeur et chef d'orchestre viennois composa l'opérette "Simplicius", créée en 1887 ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur du tournant des XIXe et XXe siècles, interrogé à travers ses opéras, poèmes symphoniques, Nietzsche et le cinéma."
 revue_claude: 2026-12-19

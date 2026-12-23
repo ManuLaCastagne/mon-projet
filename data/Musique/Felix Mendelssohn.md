@@ -22,6 +22,12 @@ indice_6 :
   - Félix Bartholdy
 questions:
  - Qui était le frère de la compositrice du Culture_G/XIXe Fanny Mendelssohn pour laquelle son père dit   "Renonce à des triomphes qui ne conveinnent pas à ton sexe et cède la place à ton frère"
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Compositeur romantique régulièrement associé à Bach, au Songe d'une nuit d'été, à Leipzig et à plusieurs œuvres orchestrales."
 revue_claude: 2026-12-19

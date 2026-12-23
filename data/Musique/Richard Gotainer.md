@@ -21,6 +21,11 @@ indice_5:
   - Le Sampa
 indice_6:
   - humour musical
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chanteur populaire français associé à quelques chansons humoristiques, mais d'importance et de transversalité limitées."
 ---

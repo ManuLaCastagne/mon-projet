@@ -20,6 +20,12 @@ indice_5:
   - Acteur américain
 indice_6:
   - Blockbuster
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Star internationale omniprésente dans les quiz grâce à Mission: Impossible, ses cascades, ses films majeurs et sa vie publique."
 revue_claude: 2026-12-14

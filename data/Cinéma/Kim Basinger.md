@@ -22,6 +22,12 @@ indice_6 :
   - Batman
 questions:
  - En 1986, quelle actrice et ancienne mannequin fait un strip-tease dans le film "Neuf semaines et demie"  sur "You can leave your hat on" de Joe Cocker ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice américaine très connue, associée à Batman, L.A. Confidential et à un Oscar, mais relativement peu transversale hors du cinéma."
 revue_claude: 2026-11-24

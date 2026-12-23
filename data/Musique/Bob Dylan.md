@@ -20,6 +20,12 @@ indice_5:
   - folk-rock
 indice_6:
   - Mr. Tambourine Man
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "auteur-compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure absolument incontournable, reliant chanson, littérature, protest song, histoire américaine, folk et rock."
 revue_claude: 2026-12-19

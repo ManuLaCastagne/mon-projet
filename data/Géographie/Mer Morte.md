@@ -23,6 +23,11 @@ indice_6 :
   - évaporation importante
 questions:
  - Quelle mer fermée, située à la frontière entre Israël et la Jordanie se caractérise...
+pays:
+  - "Jordanie"
+  - "Israël"
+  - "État de Palestine"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Lieu mondialement célèbre pour sa salinité et son altitude, mobilisable en géographie, religion, histoire et environnement."
 revue_claude: 2026-12-17

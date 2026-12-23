@@ -22,6 +22,12 @@ indice_6 :
   - collaboré avec Jean Gabin
 questions:
  - Avec Rita Hayworth, j'ai dirigé à 7 reprises Cinéma/Jean Gabin, notamment dans "Pépé le Moko"...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Julien Duvivier est une figure importante du cinéma français classique, associée au réalisme poétique, à Gabin et à plusieurs films célèbres."
 revue_claude: 2026-12-08

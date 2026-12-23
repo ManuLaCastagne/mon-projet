@@ -24,6 +24,9 @@ indice_6 :
   - interdit aux femmes
 questions:
  - Depuis le VIIe siècle, quelle montagne de la Macédoine grecque abrite un centre monastique de l'église...
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Territoire monastique singulier, régulièrement associé à l’orthodoxie, à la Grèce et à l’interdiction faite aux femmes."
 revue_claude: 2026-12-18

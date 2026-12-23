@@ -22,6 +22,9 @@ indice_5 :
   - climat sahélien
 indice_6 : 
   - monuments historiques
+pays:
+  - "Burkina Faso"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine régulièrement associée au Burkina Faso, au cinéma africain, à Thomas Sankara et à l’histoire ouest-africaine."
 revue_claude: 2026-12-18

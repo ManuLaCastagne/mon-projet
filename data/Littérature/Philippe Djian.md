@@ -20,6 +20,12 @@ indice_5:
   - inspiré par la musique
 indice_6:
   - incursion dans le cinéma
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Romancier français populaire grâce à 37,2 le matin, au cinéma, au prix Interallié et à ses collaborations musicales."
 revue_claude: 2026-12-20

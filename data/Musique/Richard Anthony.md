@@ -22,6 +22,11 @@ indice_6 :
   - Aranjuez mon amour
 questions:
  - En 1962, quel chanteur rencontre le succès avec "J'entends siffler le train"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chanteur très représentatif de la variété française des années 1960, mais principalement interrogé à travers quelques adaptations et tubes."
 ---

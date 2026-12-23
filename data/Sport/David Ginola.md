@@ -20,6 +20,11 @@ indice_6 :
   - Commentateur sportif
 questions:
  - Quel footballeur français, ayant notamment joué au PSG et à Newcastle dans les années 90 fut surnommé El Magnifico ?
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Footballeur français très médiatique, identifiable par le PSG, la Premier League, l'équipe de France et son incident de 1993."
 revue_claude: 2026-12-03

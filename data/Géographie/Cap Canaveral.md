@@ -21,6 +21,9 @@ indice_5:
   - Programme spatial américain
 indice_6:
   - NASA
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lieu emblématique de la conquête spatiale, associé à la NASA, Apollo, Kennedy et aux premiers lancements américains."
 revue_claude: 2026-11-25

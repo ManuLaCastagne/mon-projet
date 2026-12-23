@@ -18,6 +18,9 @@ indice_5:
   - émissions en clair
 indice_6:
   - années 2000 et 2010
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Talk-show majeur de Canal+, exploitable par ses animateurs, ses chroniqueurs, son format et son influence médiatique."
 revue_claude: 2026-12-05

@@ -20,6 +20,11 @@ indice_5 :
   - 21
 indice_6 : 
   - chanteuse britannique
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Adele est une chanteuse contemporaine très célèbre, régulièrement liée à ses albums, ses récompenses et ses chansons à succès."
 revue_claude: 2026-12-19

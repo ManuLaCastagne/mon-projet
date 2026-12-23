@@ -20,6 +20,9 @@ indice_6 :
   - exploration
 questions:
  - ur France 3, très belle chaîne de télévision, quelle émission de découverte et lancée en 1990, est aujourd'hui animée par Philippe Gougler, l'excellent, et Carolina de Salvo?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Magazine de découverte durable de France 3, utile pour des questions de télévision, de voyages et de géographie."
 revue_claude: 2026-12-22

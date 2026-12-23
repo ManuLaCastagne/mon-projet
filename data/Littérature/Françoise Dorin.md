@@ -22,6 +22,12 @@ indice_6 :
   - Romancière française
 questions:
  - En 2011, quelle romancière, auteur des "Lits à une place" et des "Julottes", évoque son père disparu dans "Prête-moi ta vie pour t'écrire là-haut"?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteure populaire et parolière française, mais ses références restent limitées à quelques œuvres et à la chanson française."
 ---

@@ -22,6 +22,13 @@ indice_6 :
   - best-sellers mondiaux
 questions:
  - En 1990, quel écrivain né à Cardiff acquiert une renommée internationale grâce à la fresque historique intitulée "Les Piliers de la terre"?
+nationalite:
+  - "Royaume-Uni"
+  - "France"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Auteur international de thrillers et de romans historiques, rentable grâce à plusieurs séries et best-sellers très connus."
 revue_claude: 2026-12-20

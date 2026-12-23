@@ -22,6 +22,9 @@ indice_6 :
   - Livre interdit en France
 questions:
  - En 1922, quel roman de Victor Margueritte fait scandale en mettant en scène une jeune femme insoumise aux cheveux courts?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman scandaleux de l’entre-deux-guerres, il apporte des repères sur Victor Margueritte, l’émancipation féminine et les débats sociaux."
 revue_claude: 2026-12-21

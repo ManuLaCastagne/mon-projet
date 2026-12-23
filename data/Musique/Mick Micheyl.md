@@ -22,6 +22,11 @@ indice_6 :
   - Compagnes d'Arc
 questions:
  - A quelle chanteuse française des années 50 devenue meneuse de revus au Casino de Paris à la suite de Line Renaud, doit-on la chanson "Ma maman"?
+nationalite:
+  - "France"
+metier:
+  - "sculptrice"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chanteuse et sculptrice liée à un succès précis des années 1950, aujourd’hui peu connue et rarement interrogée hors de la chanson française spécialisée."
 ---

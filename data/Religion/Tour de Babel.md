@@ -20,6 +20,9 @@ indice_6 :
   - Ziggourat
 questions:
  - Selon la Genèse, quelle construction en hauteur les descendants de Noé ont-ils tenté d'élever pour escalader le ciel ?
+pays:
+  - "Babylonie"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Mythe biblique universellement connu, la Tour de Babel relie Bible, Babylone, diversité des langues, architecture et histoire des religions."
 ---

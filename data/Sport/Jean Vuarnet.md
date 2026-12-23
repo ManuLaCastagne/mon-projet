@@ -20,6 +20,11 @@ indice_6 :
   - Carabine
 questions:
  - Je deviens champion olympique dans cette même discipline, la descente, en 1960. Inventeur de la position dite de l'oeuf, permettant au skieur d'accroître sa vitesse, je disparais en 2017.
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et acteur du développement d’Avoriaz, Vuarnet est une bonne connaissance du ski et de l’aménagement sportif."
 ---

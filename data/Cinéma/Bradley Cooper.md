@@ -20,6 +20,12 @@ indice_5 :
   - Very Bad Trip
 indice_6 : 
   - acteur et réalisateur américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire associé à plusieurs films à succès, mais sa place en culture générale reste surtout cinématographique."
 revue_claude: 2026-11-24

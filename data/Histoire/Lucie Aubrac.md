@@ -20,6 +20,12 @@ indice_6 :
   - épouse de Raymond Aubrac
 questions:
  - Le 21 octobre 1943, quelle résistante française fait évader son mari, Raymond, alors détenu par les...
+nationalite:
+  - "France"
+metier:
+  - "résistante"
+  - "enseignante"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Lucie Aubrac est une référence fréquente de la Résistance française, particulièrement rentable grâce à son parcours et à ses actions clandestines."
 revue_claude: 2026-12-06

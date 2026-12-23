@@ -20,6 +20,9 @@ indice_6 :
   - Brigade criminelle
 questions:
  - Dans quelle série Roger Hanin incarne-t-il un commissaire...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série policière française emblématique de TF1, fréquemment mobilisée pour des questions sur Roger Hanin et la télévision des années 1990."
 revue_claude: 2026-12-22

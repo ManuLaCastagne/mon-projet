@@ -20,6 +20,9 @@ indice_6 :
   - Acteur majeur de la décolonisation
 questions:
  - Avant d'accéder à la présidence de la République algérienne en 1963, quel homme politique fut l'un des leaders de l'insurrection de 1954 ?
+nationalite:
+  - "Algérie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure majeure de l’indépendance algérienne, régulièrement mobilisée dans les questions sur la décolonisation, mais moins incontournable que les grands dirigeants mondiaux."
 ---

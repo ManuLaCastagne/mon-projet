@@ -24,6 +24,10 @@ indice_6 :
   - traversée de villes industrielles
 questions:
  - Quelle rivière de France et de Belgique arrose Maubeuge puis Charleroi avant de confluer à Namur avec la Meuse?
+pays:
+  - "France"
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Rivière franco-belge pouvant donner quelques questions régionales ou historiques, mais restant secondaire."
 revue_claude: 2026-12-19

@@ -18,6 +18,12 @@ indice_5 :
   - visage emblématique de l'information sur M6
 indice_6 : 
   - formation de journaliste à l'ISCPA
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Journaliste et animateur identifiable sur M6, mais encore peu susceptible d'être une réponse prioritaire dans un quiz généraliste."
 revue_claude: 2026-12-22

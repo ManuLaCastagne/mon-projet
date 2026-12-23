@@ -20,6 +20,11 @@ indice_5:
   - chansons sombres et engagées
 indice_6:
   - collabore avec Serge Gainsbourg
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chanteur à textes reconnu dans un cercle spécialisé, mais très peu présent dans les quiz généralistes."
 ---

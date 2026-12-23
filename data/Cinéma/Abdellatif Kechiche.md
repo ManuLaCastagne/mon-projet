@@ -20,6 +20,13 @@ indice_5:
   - acteur de La Faute à Voltaire
 indice_6:
   - style réaliste
+nationalite:
+  - "Tunisie"
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur primé à Cannes et aux César, important du cinéma français contemporain mais moins universel qu'un grand classique."
 revue_claude: 2026-12-08

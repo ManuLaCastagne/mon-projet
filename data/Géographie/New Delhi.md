@@ -22,6 +22,9 @@ indice_5 :
   - Rashtrapati Bhavan
 indice_6 : 
   - Lotus Temple
+pays:
+  - "Inde"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale de l'Inde fréquemment mobilisée en géographie, histoire coloniale, politique, institutions et événements internationaux."
 revue_claude: 2026-12-17

@@ -20,6 +20,12 @@ indice_5 :
   - Trois Oscars du meilleur acteur
 indice_6 : 
   - Joker
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Légende du cinéma américain, associée à de nombreux classiques, aux Oscars, à Batman et à l’histoire de Hollywood."
 revue_claude: 2026-12-14

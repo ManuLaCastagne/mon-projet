@@ -23,6 +23,9 @@ indice_5 :
   - Récemment célébré son 2800ème anniversaire
 indice_6 : 
   - Ville jumelée avec Los Angeles
+pays:
+  - "Arménie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale nationale identifiable, associée à l’Arménie, au génocide, à l’Antiquité et à plusieurs repères culturels."
 ---

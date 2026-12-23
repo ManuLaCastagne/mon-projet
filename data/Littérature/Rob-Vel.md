@@ -20,6 +20,11 @@ indice_5 :
   - Journal de Spirou
 indice_6 : 
   - Éditions Dupuis
+nationalite:
+  - "France"
+metier:
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Créateur historique de Spirou, utile pour l’histoire de la bande dessinée, mais éclipsé dans les quiz par les reprises du personnage."
 revue_claude: 2026-12-21

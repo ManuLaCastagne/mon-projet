@@ -22,6 +22,12 @@ indice_6 :
   - Souvent en quête de solitude et nature
 questions:
  - En 2011, dans le livre "Dans les forêts de Sibérie", quel écrivain et aventurier français évoque son expérience d'ermite  au bord du lac Baïkal?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "géographe"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain et aventurier français contemporain régulièrement interrogé pour ses récits, ses prix littéraires et ses voyages, mais moins incontournable que les grands classiques."
 revue_claude: 2026-12-21

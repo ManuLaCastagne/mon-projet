@@ -20,6 +20,9 @@ indice_6 :
   - adaptation des romans de Caroline Graham
 questions:
  - Dans une série diffusée sur France 3 dès 2001, quel inspecteur enquête dans la région fictive du Midsomer?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Longue série policière britannique bien implantée en francophonie, offrant des questions sur son comté fictif, ses enquêteurs et sa longévité."
 revue_claude: 2026-11-30

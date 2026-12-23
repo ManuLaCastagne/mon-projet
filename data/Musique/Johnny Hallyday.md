@@ -18,6 +18,11 @@ indice_5 :
   - Stade de France
 indice_6 : 
   - Sylvie Vartan
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Icône incontournable de la culture populaire française, avec une carrière, des chansons, des films et des repères historiques très quizables."
 revue_claude: 2026-12-19

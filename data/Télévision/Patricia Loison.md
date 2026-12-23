@@ -20,6 +20,12 @@ indice_6 :
   - carrière internationale
 questions:
  - Quelle journaliste de télévision, ayant animé l'émission "Faut pas rêver" sur France 3, présente le journal du soir sur la chaîne France Info?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentatrice"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Journaliste ayant occupé plusieurs postes visibles sur France Télévisions, mais avec une notoriété et une fréquence de quiz limitées."
 revue_claude: 2026-12-22

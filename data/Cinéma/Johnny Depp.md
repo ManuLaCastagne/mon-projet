@@ -21,6 +21,11 @@ indice_6:
   - Cry-Baby
 questions:
   - Dans les 4 premières saisons de la série "21 Jump Street", quel acteur américain incarne l'officier Tom Hanson?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Johnny Depp, ses rôles chez Tim Burton et le personnage de Jack Sparrow en font une réponse très fréquente des quiz de cinéma populaire."
 revue_claude: 2026-12-14

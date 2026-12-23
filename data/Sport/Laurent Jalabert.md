@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Quel cycliste français ayant pris sa retraite en 2002 avec 176 victoires à son palmarès était appelé "le panda" ?
  - En cyclisme, quel nom portent les frères Nicolas et Laurent, natifs de Mazamet ?
+nationalite:
+  - "France"
+metier:
+  - "coureur cycliste"
+  - "consultant sportif"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure du cyclisme français, associée à la Vuelta, aux classiques, au maillot à pois et à sa carrière de consultant."
 revue_claude: 2026-12-12

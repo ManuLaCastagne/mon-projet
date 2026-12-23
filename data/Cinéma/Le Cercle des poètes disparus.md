@@ -20,6 +20,9 @@ indice_5:
   - Todd Anderson
 indice_6:
   - élèves et poésie
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Film très célèbre associé à Robin Williams, à Peter Weir, à Carpe diem, à l’éducation et à l’Oscar du scénario.
 revue_claude: 2026-12-15

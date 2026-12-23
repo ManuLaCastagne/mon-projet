@@ -18,6 +18,12 @@ indice_5 :
   - London
 indice_6 : 
   - Father of English Literature
+nationalite:
+  - "Angleterre"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Père de la littérature anglaise, surtout interrogé à travers Les Contes de Canterbury, l’anglais médiéval et l’histoire littéraire."
 revue_claude: 2026-11-30

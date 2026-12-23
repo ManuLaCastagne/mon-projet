@@ -21,6 +21,12 @@ indice_5:
   - La Danse de la Vie
 indice_6:
   - Le Vampire
+nationalite:
+  - "Norvège"
+metier:
+  - "peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: L'auteur du Cri est une figure universelle de l'expressionnisme et de l'angoisse moderne, très fréquemment mobilisée en quiz.
 revue_claude: 2026-12-23

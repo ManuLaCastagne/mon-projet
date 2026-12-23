@@ -18,6 +18,12 @@ indice_5 :
   - Thulé
 indice_6 : 
   - Globetrotter
+nationalite:
+  - "Danemark"
+metier:
+  - "explorateur"
+  - "ethnologue"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Explorateur et ethnologue important pour l’Arctique et les Inuits, mais trop spécialisé pour être prioritaire en culture générale."
 ---

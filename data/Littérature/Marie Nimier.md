@@ -22,6 +22,12 @@ indice_6 :
   - Exploration de l'intime et de l'identité
 questions:
  - Pour Juliette Greco et Enzo Enzo.  Egalement romancière, j'ai publié en 2020 "Le Palais des orties". Fille d'un écrivain associé au mouvement des Hussards que j'évoque dans le livre  "La Reine du silence", Prix Médicis de 2004.
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Écrivaine reconnue dans le paysage littéraire français, mais peu fréquente dans les quiz généralistes hors de ses prix et de sa filiation."
 revue_claude: 2026-12-05

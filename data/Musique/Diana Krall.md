@@ -22,6 +22,12 @@ indice_6 :
   - The Look of Love
 questions:
  - Quelle pianiste et chanteuse de jazz canadienne, est révélée au grand public en 2001 avec "Look of Love" ?
+nationalite:
+  - "Canada"
+metier:
+  - "chanteuse"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Jazzwoman reconnue internationalement, mais dont les questions restent généralement cantonnées au jazz, à ses albums et à quelques collaborations."
 revue_claude: 2026-11-25

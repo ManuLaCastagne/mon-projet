@@ -22,6 +22,11 @@ indice_6 :
   - années 1960-1970
 questions:
  - Quelle cantatrice française, disparue en 2020, qui a étudié le chant au conservatoire de Toulouse...
+nationalite:
+  - "France"
+metier:
+  - "lyrique"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Soprano française estimée du répertoire lyrique, mais sujet relativement spécialisé et peu transversal pour un joueur généraliste."
 revue_claude: 2026-12-19

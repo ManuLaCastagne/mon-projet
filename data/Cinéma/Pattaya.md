@@ -22,6 +22,9 @@ indice_6 :
   - comédie
 questions:
  - En 2016, quelle comédie de Franck Gastambide, avec Ramzy Bedia, Gad Elmaleh, Anouar Toubali, a pour toile de fond un championnat de boxe thaïe...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Comédie française connue du public récent, mais rarement mobilisée dans les quiz généralistes et d'importance culturelle limitée."
 revue_claude: 2026-12-17

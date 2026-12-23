@@ -18,6 +18,12 @@ indice_5 :
   - Paul Éluard
 indice_6 : 
   - La Révolution surréaliste
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Fondateur du surréalisme, il relie littérature, poésie, arts plastiques et histoire des avant-gardes, ce qui le rend très rentable."
 revue_claude: 2026-12-10

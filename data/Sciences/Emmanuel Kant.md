@@ -20,6 +20,11 @@ indice_6 :
   - Impératif catégorique
 questions:
  - En 1781, au XVIIIe siècle, quel philosophe allemand définit...
+nationalite:
+  - "Allemagne"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Philosophe fondamental, interrogé à travers la connaissance, la morale, les Lumières, la métaphysique et l’histoire des idées."
 revue_claude: 2026-12-14

@@ -18,6 +18,9 @@ indice_5:
   - surprise militaire
 indice_6:
   - Franklin D. Roosevelt
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Attaque mondialement célèbre, incontournable pour comprendre l’entrée des États-Unis dans la Seconde Guerre mondiale et la guerre du Pacifique."
 ---

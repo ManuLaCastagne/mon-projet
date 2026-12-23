@@ -22,6 +22,9 @@ indice_5 :
   - Aéroport à Antigua
 indice_6 : 
   - Festival d'art et de musique au Canada
+pays:
+  - "Antigua-et-Barbuda"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Saint John’s est surtout la capitale d’un petit État antillais, un repère utile mais rarement central dans les quiz généralistes."
 revue_claude: 2026-12-19

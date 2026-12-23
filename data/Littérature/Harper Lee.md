@@ -20,6 +20,12 @@ indice_5:
   - 1960
 indice_6:
   - Scout Finch
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: Harper Lee est fortement associée à un roman majeur, au prix Pulitzer, aux droits civiques et à Truman Capote.
 revue_claude: 2026-12-03

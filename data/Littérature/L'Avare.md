@@ -22,6 +22,11 @@ indice_6 :
   - XVIIe siècle
 questions:
  - Quelle pièce de Molière s'achève par la phrase "et moi, voir "ma chère cassette", prononcée par Harpagon ?
+auteur:
+  - "[[Molière]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Comédie incontournable de Molière, fréquemment interrogée à travers Harpagon, ses répliques, son intrigue et le théâtre classique."
 ---

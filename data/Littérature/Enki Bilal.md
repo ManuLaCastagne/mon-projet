@@ -20,6 +20,12 @@ indice_5:
   - dessinateur et scénariste
 indice_6:
   - dystopie
+nationalite:
+  - "France"
+metier:
+  - "dessinateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur central de la bande dessinée francophone, associé à la trilogie Nikopol, à la science-fiction et au prix d’Angoulême."
 revue_claude: 2026-12-20

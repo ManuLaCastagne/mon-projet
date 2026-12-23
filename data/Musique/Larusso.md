@@ -22,6 +22,11 @@ indice_6 :
   - participation à Danse avec les stars
 questions:
  - Qui a repris en 1999 le tube "You Will Forget" d'Irma Jackson en 1979 ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Connue surtout pour un unique grand succès français, ce qui limite fortement sa fréquence et son rendement d’apprentissage."
 ---

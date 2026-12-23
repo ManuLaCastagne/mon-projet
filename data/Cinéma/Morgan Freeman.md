@@ -22,6 +22,11 @@ indice_6 :
   - Invictus
 questions:
  - J'ai joué dans 3 films de Clint Eastwood, dont "Invictus" où j'incarne Nelson Mandela.  Acteur américain ayant campé plusieurs fois le personnage Lucius Fox, le conseiller de Batman, j'ai joué le rôle de Dieu...
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur mondialement connu, associé à de nombreux films, à sa voix caractéristique, aux Oscars et à des rôles devenus cultes."
 revue_claude: 2026-12-15

@@ -20,6 +20,9 @@ indice_6 :
   - Abdelkrim al-Khattabi
 questions:
  - A partir de 1921, quel massif du nord du Maroc...
+pays:
+  - "Maroc"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Région importante pour l’histoire coloniale du Maroc et la guerre du Rif, mais relativement peu fréquente dans les quiz généralistes."
 ---

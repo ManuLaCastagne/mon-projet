@@ -20,6 +20,12 @@ indice_5:
 indice_6:
   - féminisme pionnier
 questions:
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Grande figure littéraire française, riche en angles sur le pseudonyme, le féminisme, le romantisme, Chopin et de nombreuses œuvres."
 questions_tv_archivees:

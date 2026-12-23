@@ -22,6 +22,11 @@ indice_6 :
   - Bretagne
 questions:
  - En 1974, quel chanteur d'origine bretonne connaît le succès en interprétant...
+nationalite:
+  - "France"
+metier:
+  - "auteur-compositeur-interprète"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteur-compositeur de la variété française surtout associé à quelques chansons, avec un rendement d'apprentissage limité."
 revue_claude: 2026-12-09

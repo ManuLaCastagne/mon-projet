@@ -20,6 +20,12 @@ indice_6 :
   - 6. mystère non résolu
 questions:
  - Quel animateur de télévision, disparu en 1985 lors d'une expédition sur le fleuve Zaïre (fleuve), a présenté...
+nationalite:
+  - "France"
+metier:
+  - "animateur de télévision"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur-aventurier marquant de La Chasse aux trésors, dont la disparition constitue un angle historique et médiatique notable."
 revue_claude: 2026-12-10

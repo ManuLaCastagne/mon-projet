@@ -22,6 +22,12 @@ indice_6 :
   - Dijon
 questions:
  - Quel compositeur met en musique une succession de tableaux exotiques dédiés à l'amour dans "Les Indes Galantes" ?
+nationalite:
+  - "France"
+metier:
+  - "claveciniste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur et théoricien majeur du baroque français, exploitable par ses opéras, ses écrits et la querelle des Bouffons."
 revue_claude: 2026-12-19

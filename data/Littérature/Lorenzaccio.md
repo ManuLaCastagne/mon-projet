@@ -19,6 +19,11 @@ indice_5:
   - Assassinat d'Alexandre de Médicis
 indice_6:
   - Usurpation d'identité
+auteur:
+  - "[[Alfred de Musset]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Drame majeur de Musset et du romantisme français, classique des quiz littéraires mais moins transversal qu’une œuvre théâtrale universelle."
 revue_claude: 2026-12-20

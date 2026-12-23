@@ -19,6 +19,11 @@ indice_5 :
   - Participation à Danse avec les stars
 indice_6 : 
   - Connu pour ses coups de gueule
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chroniqueur connu du public de TPMP, mais sujet principalement limité à la télévision et à quelques faits biographiques."
 revue_claude: 2026-12-10

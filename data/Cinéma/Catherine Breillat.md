@@ -22,6 +22,12 @@ indice_6 :
   - Protagonistes féminines puissantes
 questions:
  - En 2014, à quelle cinéaste, ayant notamment réalisé les films "36 Fillette" et "Romance", doit-on celui intitulé "Abus de faiblesse"?
+nationalite:
+  - "France"
+metier:
+  - "réalisatrice"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Réalisatrice française singulière, utile pour le cinéma d’auteur, la représentation de la sexualité et plusieurs œuvres controversées, mais peu grand public."
 revue_claude: 2026-11-24

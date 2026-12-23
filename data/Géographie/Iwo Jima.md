@@ -24,6 +24,9 @@ indice_6 :
   - archipel Ogasawara
 questions:
  - En février 1945, quelle île située au nord des Mariannes, fut défendue jusqu'au dernier homme par les Japonais ?
+pays:
+  - "Japon"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Île rendue célèbre par une bataille emblématique et une photographie de la Seconde Guerre mondiale, avec des angles surtout historiques."
 revue_claude: 2026-11-25

@@ -20,6 +20,11 @@ indice_5 :
   - Le Cerveau
 indice_6 : 
   - Autant en emporte le vent
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur britannique classique identifiable par La Panthère rose, Le Tour du monde en 80 jours et son Oscar, mais moins central aujourd'hui."
 revue_claude: 2026-11-24

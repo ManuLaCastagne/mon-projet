@@ -22,6 +22,11 @@ indice_6 :
   - années 60
 questions:
  - Dans quel film de Steven Spielberg DiCaprio incarne-t-il un escroc...
+realisateur:
+  - "[[Steven Spielberg]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film populaire de Spielberg fondé sur une histoire vraie, permettant des questions sur le cinéma, l’imposture, DiCaprio et Hanks."
 revue_claude: 2026-11-23

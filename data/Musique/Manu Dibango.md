@@ -22,6 +22,13 @@ indice_6 :
   - collaboration avec Michael Jackson
 questions:
  - En 1972, quel saxophoniste et chanteur camerounais contribue au développement de la world music avec le titre "Soul Makossa"?
+nationalite:
+  - "Cameroun"
+  - "France"
+metier:
+  - "saxophoniste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Musicien africain majeur, utile pour Soul Makossa, le saxophone, l’afro-jazz et l’influence exercée sur la pop internationale."
 revue_claude: 2026-12-09

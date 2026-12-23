@@ -22,6 +22,11 @@ indice_6 :
   - Mireille
 questions:
  - En 1859, musique,  à quel compositeur français doit-on l'opéra "Faust", célèbre...
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur français classique fréquemment associé à Faust, à l’Ave Maria, à la musique religieuse et au XIXe siècle."
 revue_claude: 2026-11-25

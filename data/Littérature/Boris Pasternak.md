@@ -22,6 +22,13 @@ indice_6 :
   - roman épique sur la Russie du XXe siècle
 questions:
  - En 1914, quel écrivain russe, futur auteur du "Docteur Jivago", publie son 1er recueil de poésie intitulé "Un jumeau dans les nuées"?
+nationalite:
+  - "Russie"
+  - "Union soviétique"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand écrivain russe associé au Docteur Jivago, au Nobel et aux rapports entre littérature et pouvoir soviétique."
 revue_claude: 2026-12-09

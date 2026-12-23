@@ -20,6 +20,12 @@ indice_6 :
   - Mort en 1743
 questions:
  - Quel prélat, précepteur de Histoire/Louis XV, a assumé les fonctions de ministre d'Etat en 1726, après le duc de Bourbon-Condé ?
+nationalite:
+  - "France"
+metier:
+  - "ministre"
+  - "évêque"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Conseiller principal de Louis XV, Fleury éclaire la régence et la politique française du XVIIIe siècle, mais reste une figure peu connue."
 ---

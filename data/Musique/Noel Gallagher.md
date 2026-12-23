@@ -21,6 +21,11 @@ indice_5:
   - frère de Liam
 indice_6:
   - rock alternatif
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "guitariste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Membre central d’Oasis et auteur de nombreux tubes, mais principalement pertinent dans l’histoire du rock britannique des années 1990."
 ---

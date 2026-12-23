@@ -20,6 +20,11 @@ indice_6 :
   - Open Era
 questions:
  - Quel joueur de tennis américain, surnommé Jimbo...
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende du tennis américain, Connors est exploitable par ses titres, records de longévité, rivalités et performances en Grand Chelem."
 ---

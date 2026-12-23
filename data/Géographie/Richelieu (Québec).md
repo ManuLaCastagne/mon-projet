@@ -24,6 +24,9 @@ indice_6:
   - Trésorier de la Bibliothèque Mazarin
 questions:
   - Personnage historique né en 1585 à Paris, j'ai été plusieurs fois représenté en habit religieux par le peintre Philippe de Champaigne. Homme politique ayant constitué la plus grande collection française de sculptures antiques de mon époque...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Municipalité québécoise très secondaire, susceptible d'une question locale mais peu rentable pour un joueur généraliste."
 revue_claude: 2026-11-25

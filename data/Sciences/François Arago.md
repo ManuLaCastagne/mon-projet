@@ -20,6 +20,12 @@ indice_6 :
   - Célérité de la lumière
 questions:
  - Propageant en optique la théorie ondulatoire, je dirige l'Observatoire, où je donne des cours d'astronomie ouverts à tous.  Membre du gouvernement provisoire en 1848, je fais abolir l'esclavage dans les colonies françaises. Ayant découvert l'aimantation du fer par le courant électrique...
+nationalite:
+  - "France"
+metier:
+  - "physicien"
+  - "astronome"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Scientifique et homme politique français aux contributions variées, mais moins central dans les quiz que les grandes figures de la physique."
 ---

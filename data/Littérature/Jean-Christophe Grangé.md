@@ -22,6 +22,12 @@ indice_6 :
   - journaliste
 questions:
  - En 1998, quel écrivain français publie son 2e roman intitulé "Les Rivières pourpres" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français de thrillers à succès, Grangé est identifiable par Les Rivières pourpres et ses adaptations, mais sa portée culturelle demeure limitée."
 revue_claude: 2026-12-21

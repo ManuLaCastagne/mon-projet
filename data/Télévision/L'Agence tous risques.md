@@ -18,6 +18,9 @@ indice_5:
   - Hannibal Smith
 indice_6:
   - musique introductive emblématique
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série culte des années 1980, riche en indices récurrents comme Hannibal, Barracuda, B.A. et la célèbre formule sur les plans."
 ---

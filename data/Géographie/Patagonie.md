@@ -24,6 +24,10 @@ indice_6 :
   - Terre de Feu à son extrême sud
 questions:
  - Région australe  d'Amérique du Sud, traversée par la cordillère des Andes et bordée par la Terre de Feu.
+pays:
+  - "Argentine"
+  - "Chili"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Région spectaculaire et classique des quiz, associée à l’Argentine, au Chili, aux Andes, aux glaciers et à l’exploration australe."
 revue_claude: 2026-12-08

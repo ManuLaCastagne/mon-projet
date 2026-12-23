@@ -20,6 +20,12 @@ indice_5 :
   - réalisateur britannique
 indice_6 : 
   - science-fiction et épopées historiques
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Réalisateur incontournable lié à Alien, Blade Runner, Gladiator et à de nombreux genres, ce qui en fait un sujet exceptionnellement rentable."
 revue_claude: 2026-12-14

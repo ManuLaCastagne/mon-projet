@@ -20,6 +20,12 @@ indice_5 :
   - réalisateur américain
 indice_6 : 
   - Catch-22
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "metteur en scène"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur important à la fois au cinéma, au théâtre et dans la comédie, avec plusieurs œuvres et récompenses fréquemment exploitables."
 revue_claude: 2026-12-15

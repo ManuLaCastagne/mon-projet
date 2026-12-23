@@ -20,6 +20,11 @@ indice_6 :
   - sénatrice de l'État de New York
 questions:
  - Quelle ancienne secrétaire d'Etat des Etats-Unis et Première dame...
+nationalite:
+  - "États-Unis"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure politique américaine incontournable, interrogée sous des angles liés à la présidence, à la diplomatie, aux droits des femmes et à la vie politique américaine."
 ---

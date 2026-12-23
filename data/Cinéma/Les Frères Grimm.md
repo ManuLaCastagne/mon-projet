@@ -19,6 +19,9 @@ indice_5:
   - Hansel et Gretel
 indice_6:
   - La Belle au bois dormant
+realisateur:
+  - "[[Terry Gilliam]]"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Film fantastique de Terry Gilliam relativement secondaire, malgré son lien indirect avec les célèbres conteurs allemands."
 revue_claude: 2026-12-03

@@ -20,6 +20,11 @@ indice_6 :
   - Jamie Murray
 questions:
  - Joueur écossais, double vainqueur à Wimbledon et 2 fois médaillé d'or en simple messieurs aux JO de Londres et de Rio.
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Champion majeur du tennis britannique, exploitable via Wimbledon, les Jeux olympiques, les rivalités et l’histoire du sport britannique."
 ---

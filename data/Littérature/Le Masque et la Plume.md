@@ -22,6 +22,9 @@ indice_6 :
   - Michel Polac
 questions:
  - Depuis 89, à la radio,  quelle émission de critique cinématographique littéraire, théâtrale et animée, le dimanche soir, par Jérôme Garcin ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Institution radiophonique française reconnue, utile pour l’histoire de France Inter et de la critique culturelle, mais limitée à un domaine médiatique précis."
 ---

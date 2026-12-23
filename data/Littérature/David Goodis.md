@@ -20,6 +20,12 @@ indice_5:
   - années 1940-1950
 indice_6:
   - style sombre et mélancolique
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Figure du roman noir surtout utile par ses adaptations cinématographiques, avec une présence limitée dans les quiz généralistes."
 revue_claude: 2026-12-21

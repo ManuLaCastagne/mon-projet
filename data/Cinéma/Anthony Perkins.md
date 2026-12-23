@@ -18,6 +18,11 @@ indice_5 :
   - Janet Leigh
 indice_6 : 
   - Bates Motel
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur durablement associé à Norman Bates dans Psychose, mais dont les autres repères sont nettement moins incontournables."
 revue_claude: 2026-12-08

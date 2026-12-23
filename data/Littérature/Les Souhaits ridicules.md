@@ -23,6 +23,11 @@ indice_6 :
   - Jean de La Fontaine
 questions:
  - Dans quel conte de Perrault un homme pauvre et sans enfant se voit-il offrir par Jupiter ce qui pourrait le rendre heureux?
+auteur:
+  - "[[Charles Perrault]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Conte authentique de Perrault mais nettement moins connu que ses contes les plus célèbres et rarement interrogé isolément."
 revue_claude: 2026-12-05

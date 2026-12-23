@@ -20,6 +20,12 @@ indice_6 :
   - Ballon d'Or
 questions:
  - Footballeur ayant inscrit mon 1er but en sélection nationale, le 29 mars 2016, jour de mon 25e anniversaire. J'ai commencé à l'US Boulogne. Double champion d'Angleterre.
+nationalite:
+  - "France"
+  - "Mali"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Champion du monde français très médiatisé, associé à Chelsea, Leicester et à plusieurs records de la Premier League."
 revue_claude: 2026-12-12

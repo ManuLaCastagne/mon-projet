@@ -18,6 +18,9 @@ indice_5 :
   - Bel-Air
 indice_6 : 
   - DJ Jazzy Jeff
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Sitcom très connue, rentable par Will Smith, son générique, la culture populaire américaine et ses personnages."
 revue_claude: 2026-12-21

@@ -19,6 +19,9 @@ indice_5:
   - souk Khan el-Khalili
 indice_6:
   - citadelle de Saladin
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Capitale de l’Égypte ancienne et moderne, Le Caire ouvre sur l’histoire, l’archéologie, l’islam, le monde arabe et la géographie africaine.
 ---

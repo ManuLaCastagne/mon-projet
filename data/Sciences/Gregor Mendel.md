@@ -20,6 +20,12 @@ indice_6 :
   - Hérédité
 questions:
  - Quel religieux et botaniste autrichien…
+nationalite:
+  - "Autriche"
+metier:
+  - "botaniste"
+  - "prêtre"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Père de la génétique, incontournable pour l’hérédité, les expériences sur les pois et l’histoire de la biologie."
 revue_claude: 2026-12-14

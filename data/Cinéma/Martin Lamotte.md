@@ -22,6 +22,12 @@ indice_6 :
   - années 1980
 questions:
  - En 1983, dans le film "Papy fait de la Résistance", quel acteur incarne le coiffeur se déguisant...
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Comédien français associé au Splendid et à quelques comédies populaires, sans portée culturelle très large."
 revue_claude: 2026-12-16

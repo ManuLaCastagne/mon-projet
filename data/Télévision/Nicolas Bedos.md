@@ -20,6 +20,12 @@ indice_6 :
   - fils de Guy Bedos
 questions:
  - Quel acteur et chroniqueur est également le réalisateur des films "La Belle Époque" et "Monsieur & Madame Adelman" ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Artiste médiatique présent dans l'humour, le cinéma et la télévision, mais dont la valeur de référence reste surtout française et contemporaine."
 revue_claude: 2026-12-22

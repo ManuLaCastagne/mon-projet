@@ -20,6 +20,9 @@ indice_6 :
   - Descente
 questions:
  - En 1992, aux JO d'Albertville, quelle Florence a été médaillée de bronze en combiné nordique ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Skieuse française médaillée olympique, elle peut apparaître dans des questions sur le ski alpin mais reste une référence secondaire."
 ---

@@ -18,6 +18,11 @@ indice_5 :
   - séparation de l'Église catholique
 indice_6 : 
   - dynastie Tudor
+nationalite:
+  - "Angleterre"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Roi anglais incontournable, associé à ses six épouses, la Réforme anglicane, Thomas More, la dissolution des monastères et Élisabeth Ire."
 ---

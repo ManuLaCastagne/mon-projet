@@ -22,6 +22,9 @@ indice_5 :
   - yourtes
 indice_6 : 
   - Gengis Khan
+pays:
+  - "Mongolie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale d’un pays souvent interrogé via Gengis Khan, le nom de la Mongolie et les cultures nomades, malgré une notoriété limitée."
 revue_claude: 2026-12-18

@@ -22,6 +22,9 @@ indice_6 :
   - Années 1940
 questions:
  - Dans quel film de 1946 Rita Hayworth interprète-t-elle un sensuel "Put the blame on Mame" dans une robe fourreau ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique du film noir lié à Rita Hayworth, à une scène culte, à la musique et à l’âge d’or hollywoodien."
 revue_claude: 2026-12-15

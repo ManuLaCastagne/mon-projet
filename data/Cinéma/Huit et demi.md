@@ -18,6 +18,11 @@ indice_5 :
   - 1963
 indice_6 : 
   - Œuvre autobiographique
+realisateur:
+  - "[[Federico Fellini]]"
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Chef-d’œuvre de Fellini souvent cité en histoire du cinéma, avec des liens au cinéma italien, à la mise en scène et à Mastroianni."
 revue_claude: 2026-12-08

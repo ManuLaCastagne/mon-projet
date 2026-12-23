@@ -20,6 +20,11 @@ indice_6 :
   - Athlétisme
 questions:
  - En 1968, quel athlète américain réalise un bond à 8m90, établissant un nouveau record du monde ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Exploit olympique spectaculaire et durablement célèbre, fréquemment utilisé pour interroger le saut en longueur et Mexico 1968."
 revue_claude: 2026-12-12

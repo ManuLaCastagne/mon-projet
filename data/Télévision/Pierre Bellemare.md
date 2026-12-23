@@ -18,6 +18,9 @@ indice_5:
   - Les Enquêtes Impossibles
 indice_6:
   - pionnier du télé-achat
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pionnier français de la radio, de la télévision et du téléachat, associé à de nombreuses émissions et à l’histoire des médias."
 revue_claude: 2026-12-21

@@ -20,6 +20,11 @@ indice_5:
   - Patricia Franchini
 indice_6:
   - 1960
+realisateur:
+  - "[[Jean-Luc Godard]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Film emblématique de la Nouvelle Vague, très rentable pour les questions sur Godard, Belmondo, Jean Seberg et les innovations de montage.
 revue_claude: 2026-12-08

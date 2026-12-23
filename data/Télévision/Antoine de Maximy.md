@@ -18,6 +18,12 @@ indice_5 :
   - rencontres insolites
 indice_6 : 
   - chemise rouge
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Personnalité identifiable grâce à J’irai dormir chez vous, mais ses autres angles restent moins fréquents dans les quiz généralistes."
 revue_claude: 2026-12-22

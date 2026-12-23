@@ -19,6 +19,11 @@ indice_5 :
   - projets humanitaires en Afrique
 indice_6 : 
   - cheveux longs blonds
+nationalite:
+  - "Luxembourg"
+metier:
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Candidat de téléréalité connu pour quelques faits médiatiques, mais très peu rentable au-delà de cet univers."
 revue_claude: 2026-11-30

@@ -20,6 +20,12 @@ indice_6 :
   - Albertville 1992
 questions:
  - Sportif ayant terminé à la 8e place de mes 1ers championnats d'Europe en 1990, je suis associé au geste technique de la pirouette sur les genoux. Longtemps rival d'Eric Millot...
+nationalite:
+  - "France"
+metier:
+  - "patineur artistique"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Patineur français très médiatique, régulièrement associé aux Jeux olympiques et à ses programmes spectaculaires."
 ---

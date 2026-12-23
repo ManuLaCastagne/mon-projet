@@ -22,6 +22,11 @@ indice_6 :
   - Disparition mystérieuse à 28 ans
 questions:
  - Quelle favorite de Charles VII surnommée "la Dame de Beauté" fut la première maîtresse officielle d'un roi de France ?
+nationalite:
+  - "France"
+metier:
+  - "maîtresse royale"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Personnage identifiable de la cour de Charles VII, surtout grâce au statut de maîtresse royale et au surnom de Dame de Beauté."
 revue_claude: 2026-11-24

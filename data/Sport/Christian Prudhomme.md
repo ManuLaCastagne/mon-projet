@@ -20,6 +20,11 @@ indice_6 :
   - Château de Versailles
 questions:
  - Quel ancien journaliste sportif préside le Tour de France en 2014 ?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Directeur du Tour de France identifiable dans le cyclisme francophone, mais moins important et transversal qu'un grand champion."
 ---

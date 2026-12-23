@@ -22,6 +22,9 @@ indice_6 :
   - Toulouse
 questions:
  - A quel artiste doit-on la chanson "Octobre", extraite de l'album "Samedi soir sur la Terre" ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur-compositeur français très populaire, régulièrement interrogé par ses albums, ses chansons et ses influences folk."
 verifie_cm034: "2026-11-25"

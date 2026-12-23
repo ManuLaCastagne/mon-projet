@@ -22,6 +22,12 @@ indice_6 :
   - Fille du destin
 questions:
  - A quelle romancière chilienne doit-on "La Maison aux esprits" ?
+nationalite:
+  - "Chili"
+  - "États-Unis"
+metier:
+  - "romancière"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande voix de la littérature latino-américaine, identifiable par La Maison aux esprits, le Chili, l’exil et le réalisme magique."
 revue_claude: 2026-12-10

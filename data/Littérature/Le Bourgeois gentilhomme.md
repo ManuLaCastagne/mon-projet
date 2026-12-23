@@ -19,6 +19,11 @@ indice_5:
   - Noblesse
 indice_6:
   - Musique de Lully
+auteur:
+  - "[[Molière]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Comédie incontournable de Molière, exploitable par ses personnages, son contexte royal, sa forme de comédie-ballet et sa satire sociale."
 revue_claude: 2026-12-19

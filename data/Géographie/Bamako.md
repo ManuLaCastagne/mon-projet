@@ -24,6 +24,9 @@ indice_6 :
   - marché de Bamako
 questions:
  - Du Haut-Sénégal-Niger par les Français, avant de devenir la capitale de mon pays devenu indépendant en 1960.
+pays:
+  - "Mali"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Capitale africaine classique à connaître, mais généralement limitée aux questions de capitales et de géographie du Mali."
 revue_claude: 2026-11-25

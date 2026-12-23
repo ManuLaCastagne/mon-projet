@@ -20,6 +20,11 @@ indice_6 :
   - Psychologie expérimentale
 questions:
  - Au début du XXe siècle, à la suite de travaux effectués sur des animaux, quel scientifique russe...
+nationalite:
+  - "Union soviétique"
+metier:
+  - "physiologiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pavlov revient fréquemment grâce au Nobel, aux expériences sur les chiens et au concept transversal de conditionnement classique."
 ---

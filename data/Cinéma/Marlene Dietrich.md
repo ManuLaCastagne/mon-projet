@@ -22,6 +22,13 @@ indice_6 :
   - A Foreign Affair
 questions:
  - En 1931, cinéma, quelle actrice allemande joue une passagère d'un train attaquée par des rebelles chinois dans le film "Shanghai Express" ?
+nationalite:
+  - "Allemagne"
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Icône internationale du cinéma, exploitable via Hollywood, l’Allemagne, la musique et l’histoire du XXe siècle."
 revue_claude: 2026-12-07

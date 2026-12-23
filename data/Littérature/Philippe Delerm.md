@@ -22,6 +22,12 @@ indice_6 :
   - bonheur simple
 questions:
  - Quel écrivain, affectionnant les textes courts sur les bonheurs du quotidien a publié "La Vie en relief" et "La Première Gorgée de bière" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Auteur d’un livre très connu sur les plaisirs quotidiens, souvent interrogé aussi via son lien familial avec Vincent Delerm."
 revue_claude: 2026-12-05

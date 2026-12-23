@@ -22,6 +22,9 @@ indice_5 :
   - construite après l'ouragan Hattie
 indice_6 : 
   - le nom vient de la rivière Belize et de Mopan
+pays:
+  - "Belize"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit État d’Amérique centrale, surtout utile pour une question de capitale et de catastrophes naturelles."
 revue_claude: 2026-12-19

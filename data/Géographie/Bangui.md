@@ -22,6 +22,9 @@ indice_5 :
   - capitale de la République centrafricaine
 indice_6 : 
   - rivière Ubangi
+pays:
+  - "République centrafricaine"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un État peu traité dans les quiz, utile surtout pour les repères géographiques africains."
 ---

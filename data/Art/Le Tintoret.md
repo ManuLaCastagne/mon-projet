@@ -23,6 +23,11 @@ indice_6 :
   - La Dernière Cène
 questions:
  - J'ai peint de nombreuses oeuvres religieuses dont "Le Martyre de sainte Catherine" et "Le Paradis", réalisées pour le Palais des Doges. Peintre vénitien devant mon surnom à la profession de teinturier...
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Peintre important de l’école vénitienne, utile pour la Renaissance, la Scuola di San Rocco et les innovations de composition et de lumière."
 revue_claude: 2026-12-01

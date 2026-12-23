@@ -20,6 +20,11 @@ indice_6 :
   - Années 1990
 questions:
  - Puisqu'on parle de vitesse, quel nageur russe a été quadruple champion olympique, excusez du peu,  sur 50 et 100 m nage libre, 92, 93 ?
+nationalite:
+  - "Russie"
+metier:
+  - "nageur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Nageur sprint russe très titré, régulièrement associé aux Jeux de 1992 et 1996 ainsi qu’à l’histoire de la natation."
 ---

@@ -22,6 +22,12 @@ indice_6 :
   - L'As des As
 questions:
  - Quel acteur, né le 9 avril 1933, est à l'affiche de nombreux films à succès, comme "L'Homme de Rio" ou "L'As des as"?
+nationalite:
+  - "France"
+metier:
+  - "cascadeur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument du cinéma populaire français, couvrant Nouvelle Vague, films d’action, cascades, comédies et collaborations majeures."
 ---

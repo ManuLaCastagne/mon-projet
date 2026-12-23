@@ -22,6 +22,11 @@ indice_6 :
   - temps et maladie
 questions:
  - Quel roman de Thomas Mann le jeune Hans Castorp rend-il visite à son cousin au sanatorium de Davos en Suisse ?
+auteur:
+  - "[[Thomas Mann]]"
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "La Montagne magique est un grand roman européen, utile pour Thomas Mann, le sanatorium, la maladie et les tensions intellectuelles d’avant-guerre."
 revue_claude: 2026-12-10

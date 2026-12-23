@@ -18,6 +18,11 @@ indice_5 :
   - Connu pour son style vestimentaire et sa moustache
 indice_6 : 
   - Apparu dans 'Miami Vice'
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Acteur fortement associé à Miami Vice, mais offrant peu d’angles indépendants au-delà de ce rôle et de l’anecdote EGOT."
 revue_claude: 2026-11-30

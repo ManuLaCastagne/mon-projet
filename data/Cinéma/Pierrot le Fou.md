@@ -18,6 +18,11 @@ indice_5 :
   - Ferdinand Griffon
 indice_6 : 
   - Nouvelle Vague
+realisateur:
+  - "[[Jean-Luc Godard]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur de Godard et de la Nouvelle Vague, questionnable par son casting, ses références littéraires, son style et son influence cinématographique."
 revue_claude: 2026-12-15

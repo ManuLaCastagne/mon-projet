@@ -19,6 +19,12 @@ indice_5 :
   - télévision réalité
 indice_6 : 
   - ancien agent immobilier
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "chroniqueur de télévision"
+identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Chroniqueur de téléréalité connu d'un public ciblé, dont les apparitions fournissent surtout des questions ponctuelles."
 revue_claude: 2026-12-22

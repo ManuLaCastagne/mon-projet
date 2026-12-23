@@ -20,6 +20,12 @@ indice_6 :
   - réforme judiciaire et législative
 questions:
  - En 1560, à quel homme politique, nommé chancelier de France, fait-elle appel pour tenter de réconcilier catholiques et protestants?
+nationalite:
+  - "France"
+metier:
+  - "juriste"
+  - "chancelier"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Chancelier important des guerres de Religion, mais relativement spécialisé et moins fréquent que les grandes figures de cette période."
 ---

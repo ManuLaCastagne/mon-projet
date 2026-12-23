@@ -18,6 +18,9 @@ indice_5 :
   - Charette de Pie
 indice_6 : 
   - Concile de Paris
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Son rapport conflictuel avec Napoléon, le Concordat et la restauration des Jésuites lui donnent plusieurs angles historiques rentables."
 ---

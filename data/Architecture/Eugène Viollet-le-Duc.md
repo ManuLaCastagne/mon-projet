@@ -23,6 +23,11 @@ indice_6 :
   - dictionnaire raisonné de l'architecture française
 questions:
  - Architecte né en 1814, auteur du "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle", j'emploie souvent un décor floral de motifs des arts nouveaux.
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Viollet-le-Duc est une figure centrale du patrimoine français, exploitable via ses restaurations, le néogothique, Notre-Dame et l’histoire de l’architecture."
 revue_claude: 2026-12-02

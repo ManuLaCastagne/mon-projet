@@ -20,6 +20,12 @@ indice_6 :
   - animatrice télévisée
 questions:
  - Après Patrick de Carolis et Louis Laforge, qui anime "Des racines et des ailes" sur France 3 en 2020 ?
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Présentatrice familière du paysage audiovisuel français, mais dont les références quiz restent limitées."
 revue_claude: 2026-12-10

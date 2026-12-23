@@ -22,6 +22,9 @@ indice_6 :
   - Bionic
 questions:
  - Pour Noël 2019, quelle Américaine, interprète de la chanson "Hurt", a posté sur un réseau social une photo d'elle en robe longue devant un sapin?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande chanteuse pop des années 2000, régulièrement interrogée par ses albums, ses chansons Disney, ses récompenses et ses débuts télévisés."
 revue_claude: 2026-12-19

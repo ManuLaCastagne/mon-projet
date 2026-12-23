@@ -24,6 +24,11 @@ indice_6 :
   - saison des pluies et sécheresse distinctes
 questions:
  - Je passe par La Havane..
+pays:
+  - "Australie"
+  - "Brésil"
+  - "Namibie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le tropique du Capricorne est un repère géographique et astronomique classique, utile pour les latitudes, les climats et plusieurs pays traversés."
 revue_claude: 2026-12-03

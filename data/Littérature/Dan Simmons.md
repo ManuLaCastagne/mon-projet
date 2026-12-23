@@ -22,6 +22,12 @@ indice_6 :
   - Les Feux de l'Éden
 questions:
  - Quel écrivain américain est l'auteur du "Cycle d'Hypérion" commencé en 1989?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteur reconnu des amateurs de science-fiction grâce à Hypérion, mais relativement peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-21

@@ -23,6 +23,11 @@ indice_6 :
   - Louvre
 questions:
  - A quel sculpteur du XVIIIe siècle doit-on les "Chevaux de Marly" commandés par Louis XV?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Coustou est un sculpteur français significatif surtout connu pour les Chevaux de Marly, ce qui limite le nombre d’angles fréquents."
 revue_claude: 2026-12-11

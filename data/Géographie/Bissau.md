@@ -22,6 +22,9 @@ indice_5 :
   - Bissagos
 indice_6 : 
   - indépendance 1973
+pays:
+  - "Guinée-Bissau"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Bissau est principalement interrogée comme capitale de la Guinée-Bissau, avec peu d’autres usages généralistes."
 revue_claude: 2026-11-25

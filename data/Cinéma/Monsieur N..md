@@ -4,6 +4,11 @@ tags:
   - XXIe
   - Années_2000
 date: 2003
+realisateur:
+  - "[[Antoine de Caunes]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: Film historique français peu connu, principalement exploitable pour identifier Philippe Torreton dans le rôle de Napoléon.
 ---

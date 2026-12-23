@@ -22,6 +22,10 @@ indice_6 :
   - Jocaste
 questions:
  - A quel poète tragique grec doit-on l'adaptation du mythe d'Œdipe dans la pièce "Œdipe roi" ?
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "L’un des trois grands tragiques grecs, directement associé à Antigone, Œdipe Roi et à l’histoire du théâtre."
 revue_claude: 2026-12-20

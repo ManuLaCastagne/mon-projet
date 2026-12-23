@@ -20,6 +20,11 @@ indice_5:
   - yeux perçants
 indice_6:
   - Sergio Leone
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue des amateurs de western spaghetti, surtout grâce à Sergio Leone, mais relativement spécialisée dans l’histoire du cinéma."
 ---

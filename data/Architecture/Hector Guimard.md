@@ -23,6 +23,12 @@ indice_6 :
   - Hôtel Guimard
 questions:
  - En 1898, quel architecte intègre l'art nouveau à Paris avec le Castel Béranger ?
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+  - "designer"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Hector Guimard est fortement associé aux entrées du métro parisien et à l’Art nouveau, offrant plusieurs angles artistiques, urbains et architecturaux."
 revue_claude: 2026-12-13

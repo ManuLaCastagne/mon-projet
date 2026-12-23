@@ -23,6 +23,12 @@ indice_6 :
   - auteur de roman
 questions:
  - A quel écrivain italien disparu en 2019 doit-on le roman "Le Manège des erreurs",  paru en France en 2020  et mettant en scène le commissaire Montalbano ?
+nationalite:
+  - "Italie"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Camilleri est surtout rentable pour la littérature policière italienne et le commissaire Montalbano, avec une portée transversale modérée."
 revue_claude: 2026-12-20

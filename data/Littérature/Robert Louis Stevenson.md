@@ -22,6 +22,11 @@ indice_6 :
   - Samoa
 questions:
  - En 1878, quel écrivain britannique, auteur de "L'Île au trésor"...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Auteur de deux classiques mondiaux, L’Île au trésor et Jekyll et Hyde, avec des liens supplémentaires vers les Cévennes et la littérature jeunesse."
 revue_claude: 2026-12-20

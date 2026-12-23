@@ -20,6 +20,9 @@ indice_6 :
   - fond sonore de synthétiseur
 questions:
  - Série animée dans laquelle les 2 animaux de compagnie Frégolo et Limaye se disputent à longueur de temps, je mets en scène les occupants du Cyberlabe, un vaisseau spatial.
+pays:
+  - "Japon"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Dessin animé spatial très marquant pour plusieurs générations francophones, avec des liens utiles vers l’animation et la science-fiction."
 revue_claude: 2026-12-22

@@ -22,6 +22,9 @@ indice_6 :
   - Dolce Vita
 questions:
  - Qui apparaît en serveuse dans mon clip.  Evoquant "la douceur de vivre" et l'envie de "coincer la bulle dans ta bulle", je figure...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Chanson importante d’Étienne Daho et de la pop française, mais limitée à quelques repères musicaux et générationnels."
 ---

@@ -20,6 +20,10 @@ indice_5:
   - guerre civile
 indice_6:
   - Jennifer Connelly
+pays:
+  - "Allemagne"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film connu lié aux diamants de la guerre et à Leonardo DiCaprio, mais généralement limité à quelques questions de cinéma et de géopolitique."
 ---

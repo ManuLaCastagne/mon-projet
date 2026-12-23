@@ -20,6 +20,10 @@ indice_6 :
   - Traité de paix signé en 1842
 questions:
  - En 1842, par quel traité la Chine cède-t-elle Hong Kong aux britanniques ?
+pays:
+  - "Chine impériale"
+  - "HMS Cornwallis (1813)"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Traité clé de l’histoire de la Chine moderne, reliant guerre de l’Opium, Hong Kong et système des traités inégaux."
 revue_claude: 2026-12-06

@@ -22,6 +22,9 @@ indice_5 :
   - inscrite au patrimoine mondial de l'UNESCO
 indice_6 : 
   - altitude de 2 325 mètres
+pays:
+  - "Érythrée"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale érythréenne remarquable par son architecture moderniste, mais peu connue et rarement interrogée hors de l’Afrique contemporaine."
 revue_claude: 2026-12-19

@@ -22,6 +22,9 @@ indice_6 :
   - Photographe de mariage
 questions:
  - En 2017, quelle comédie d'Eric Toledano et Olivier Nakache, avec Jean-Pierre Bacri...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie française connue grâce au duo d’Intouchables et à Bacri, mais moins incontournable et moins riche en angles que leurs grands succès."
 revue_claude: 2026-12-08

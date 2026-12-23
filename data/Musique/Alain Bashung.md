@@ -22,6 +22,12 @@ indice_6 :
   - Figure du rock français
 questions:
  - En 1982, à quel chanteur doit-on le titre "C'est comment qu'on freine?", figurant sur l'album "Play blessures"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grande figure de la chanson française, régulièrement associée à Fantaisie militaire, aux Victoires de la musique et au rock français, mais moins universelle que les monuments du genre."
 revue_claude: 2026-12-09

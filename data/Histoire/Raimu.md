@@ -18,6 +18,11 @@ indice_5 :
   - comédie marseillaise
 indice_6 : 
   - années 1930
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur français classique fortement associé à Pagnol et à la trilogie marseillaise, mais à la portée surtout nationale."
 revue_claude: 2026-12-11

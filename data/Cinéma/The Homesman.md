@@ -18,6 +18,11 @@ indice_5 :
   - Mary Bee Cuddy
 indice_6 : 
   - Western dramatique
+realisateur:
+  - "[[Tommy Lee Jones]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Western dramatique apprécié mais peu connu du grand public et rarement utilisé comme réponse dans les quiz généralistes."
 revue_claude: 2026-12-17

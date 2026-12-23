@@ -20,6 +20,12 @@ indice_6 :
   - Léon Blum s'oppose à lui
 questions:
  - Cette année-là, quel homme politique, ministre du Commerce et de l'Industrie donne son nom à une loi réduisant la durée quotidienne du travail?
+nationalite:
+  - "France"
+metier:
+  - "ministre"
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Président français de l’après-Première Guerre mondiale, il est utile pour la IIIe République mais demeure une personnalité politique secondaire."
 ---

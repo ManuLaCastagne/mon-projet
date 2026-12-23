@@ -22,6 +22,11 @@ indice_6 :
   - Lambert Wilson
 questions:
  - En 1984, grâce à quel film de Claude Berri Richard Anconina obtient-il deux césars dont celui du meilleur espoir masculin ?
+realisateur:
+  - "[[Claude Berri]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Film français important associé à Coluche, aux César et à un tournant notable du cinéma populaire des années 1980."
 revue_claude: 2026-12-16

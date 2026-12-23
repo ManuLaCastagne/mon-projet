@@ -20,6 +20,11 @@ indice_5:
   - Exagération cartoonesque
 indice_6:
   - Chasseur de rires
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Créateur essentiel de l'animation américaine, utile pour des questions sur Bugs Bunny, MGM, Droopy et l'histoire du cartoon."
 ---

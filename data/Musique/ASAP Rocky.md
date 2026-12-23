@@ -20,6 +20,12 @@ indice_5 :
   - Rakim Mayers
 indice_6 : 
   - F**kin' Problems
+nationalite:
+  - "États-Unis"
+metier:
+  - "rappeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Rappeur reconnu du XXIe siècle, A$AP Rocky reste une connaissance relativement spécialisée et peu fréquente dans les quiz généralistes."
 revue_claude: 2026-12-19

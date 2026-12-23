@@ -20,6 +20,9 @@ indice_6 :
   - longue diffusion
 questions:
  - A quelle série se déroulant à Saint-Tropez, avec Adeline Blondieau...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Feuilleton français populaire et durable, régulièrement associé à Saint-Tropez, à ses personnages et à ses actrices principales."
 revue_claude: 2026-11-30

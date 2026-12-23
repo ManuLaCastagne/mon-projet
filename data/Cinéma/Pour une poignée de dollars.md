@@ -20,6 +20,11 @@ indice_5 :
   - poncho iconique
 indice_6 : 
   - première trilogie du dollar
+realisateur:
+  - "[[Sergio Leone]]"
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Western fondateur de Sergio Leone, utile pour Clint Eastwood, Morricone, Kurosawa, le western spaghetti et l'histoire du cinéma."
 revue_claude: 2026-12-15

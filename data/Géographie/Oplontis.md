@@ -22,6 +22,9 @@ indice_5 :
   - Site archéologique
 indice_6 : 
   - 79 après J.-C.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Site archéologique romain intéressant mais nettement éclipsé dans les quiz par Pompéi et Herculanum."
 ---

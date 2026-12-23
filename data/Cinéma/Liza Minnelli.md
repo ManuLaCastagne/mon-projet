@@ -18,6 +18,11 @@ indice_5 :
   - Judy Garland
 indice_6 : 
   - Bob Fosse
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du cinéma et de la comédie musicale, reliée à Judy Garland, Cabaret, Scorsese et aux Oscars."
 ---

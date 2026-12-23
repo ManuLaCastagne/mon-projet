@@ -22,6 +22,9 @@ indice_5 :
   - centre historique médiéval
 indice_6 : 
   - fusion des cultures européenne centrale
+pays:
+  - "Slovaquie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale danubienne chargée d’histoire, Bratislava est utile pour la Slovaquie, l’Empire austro-hongrois, la géographie européenne et les frontières."
 revue_claude: 2026-12-08

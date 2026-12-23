@@ -19,6 +19,11 @@ indice_5:
   - Polisse
 indice_6:
   - actrice française populaire
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Karin Viard est une actrice française reconnue et récompensée, mais ses références restent moins universelles que celles des grandes stars."
 ---

@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - Mano Negra
 questions:
+nationalite:
+  - "France"
+  - "Espagne"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste francophone majeur, exploitable par Mano Negra, Clandestino, le métissage musical, ses engagements et plusieurs tubes."
 questions_tv_archivees:

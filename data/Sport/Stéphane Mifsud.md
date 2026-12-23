@@ -20,6 +20,11 @@ indice_6 :
   - Plongée libre
 questions:
  - En 2009, quel apnéiste français bat le record du monde d'apnée statique avec un temps de 11 minutes 35 secondes?
+nationalite:
+  - "France"
+metier:
+  - "apnéiste"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Apnéiste détenteur d’un record remarquable, mais sujet très spécialisé et rarement mobilisé en quiz généraliste."
 revue_claude: 2026-12-07

@@ -26,6 +26,9 @@ indice_6 :
   - Volvo
 questions:
  - Quelle ville de Suède, située à mi-chemin entre Oslo et Copenhague, est la 2e ville et principal port du pays ?
+pays:
+  - "Suède"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Deuxième ville de Suède, pertinente pour le port, l’industrie, la technologie et la culture scandinave, sans être incontournable."
 revue_claude: 2026-11-25

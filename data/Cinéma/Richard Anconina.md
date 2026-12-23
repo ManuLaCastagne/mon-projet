@@ -22,6 +22,11 @@ indice_6 :
   - Tzigane à Paris
 questions:
  - Quel acteur français incarne le personnage d'Eddie Vuibert dans les 3 volets du film "La Vérité si je mens!"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur français associé à plusieurs succès populaires et à un César, mais présentant une importance culturelle et une transversalité modérées."
 ---

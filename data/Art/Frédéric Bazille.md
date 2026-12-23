@@ -23,6 +23,11 @@ indice_6 :
   - atelier de la rue de la Condamine à Paris
 questions:
  - En art, en 1867, donc XIXe, quel peintre français, considéré comme l'un des initiateurs de l'impressionnisme exécute la grande toile intitulée "Réunion de famille"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Bazille éclaire les débuts de l’impressionnisme et ses relations avec Monet et Manet, sans être une figure très fréquente."
 revue_claude: 2026-12-01

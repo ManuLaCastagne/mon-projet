@@ -23,6 +23,9 @@ indice_6 :
   - Delta du fleuve
 questions:
  - Quel est ce fleuve couvrant 30% de la plaine russe, qui est le plus long d'Europe ?
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Plus long fleuve d’Europe, fortement associé à la Russie, aux villes européennes, à la mer Caspienne et à la littérature."
 revue_claude: 2026-12-08

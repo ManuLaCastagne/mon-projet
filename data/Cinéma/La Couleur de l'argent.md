@@ -18,6 +18,11 @@ indice_5 :
   - Suite du Flambeur
 indice_6 : 
   - Oscar du meilleur acteur
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film de Scorsese et Oscar de Paul Newman, utile pour le cinéma américain et le billard, mais moins incontournable que ses grands classiques."
 revue_claude: 2026-12-08

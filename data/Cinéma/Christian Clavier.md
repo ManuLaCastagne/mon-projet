@@ -18,6 +18,12 @@ indice_5 :
   - Qu'est-ce qu'on a fait au Bon Dieu ?
 indice_6 : 
   - Les Couloirs du temps  Les Visiteurs 2
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Figure très présente du cinéma comique français, reliée au Splendid, aux Visiteurs, à Astérix et à plusieurs succès populaires."
 revue_claude: 2026-12-15

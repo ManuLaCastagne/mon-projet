@@ -22,6 +22,12 @@ indice_6 :
   - ancien militaire
 questions:
  - En 1962, quel romancier, qui se décrivait comme "un écrivain bilingue  français-argot" publie "La Métamorphose des cloportes"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain français lié aux récits populaires et policiers, Boudard demeure une connaissance littéraire secondaire."
 revue_claude: 2026-12-21

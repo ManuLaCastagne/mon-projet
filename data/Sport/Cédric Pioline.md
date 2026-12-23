@@ -20,6 +20,11 @@ indice_6 :
   - Monfils
 questions:
  - Wimbledon, où j'ai été le 1er Français à disputer une finale depuis 1946 donc ça n'est pas rien. J'ai également gagné 2 fois la Coupe Davis. Ayant mis un terme à ma carrière en 2002…
+nationalite:
+  - "France"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Tennisman français régulièrement cité pour ses deux finales de Grand Chelem et ses succès en Coupe Davis."
 revue_claude: 2026-12-12

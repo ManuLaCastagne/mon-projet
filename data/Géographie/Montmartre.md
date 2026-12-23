@@ -24,6 +24,9 @@ indice_6 :
   - Quartier des artistes
 questions:
  - Célèbre quartier d'une ville française, je suis traversé par de nombreuses rues qui inspirèrent les peintres, telles que la rue...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Quartier parisien incontournable permettant des questions sur l’art, le Sacré-Cœur, la Commune, la bohème et l’histoire de Paris."
 revue_claude: 2026-11-25

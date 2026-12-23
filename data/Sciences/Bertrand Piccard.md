@@ -18,6 +18,13 @@ indice_5:
   - Explorateur en énergie renouvelable
 indice_6:
   - Psychiatre et environnementaliste
+nationalite:
+  - "Suisse"
+  - "Belgique"
+metier:
+  - "explorateur"
+  - "psychiatre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Bertrand Piccard est associé à deux exploits aéronautiques marquants, mais reste une personnalité relativement spécialisée."
 revue_claude: 2026-12-07

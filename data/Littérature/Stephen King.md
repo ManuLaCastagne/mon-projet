@@ -22,6 +22,11 @@ indice_6 :
   - adaptations cinématographiques
 questions:
  - Quel écrivain américain, auteur en 1977 du roman d'horreur "Shining, l'enfant lumière", a publié l'ouvrage intitulé "Le Molosse surgi du soleil"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Auteur mondial de la littérature populaire, dont les pseudonymes, romans, adaptations et personnages fournissent d’innombrables questions."
 revue_claude: 2026-12-20

@@ -19,6 +19,9 @@ indice_5 :
   - danseurs professionnels
 indice_6 : 
   - prime time
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Format très populaire et régulièrement interrogé à travers ses participants, ses animateurs, ses danseurs et ses adaptations."
 ---

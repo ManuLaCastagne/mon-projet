@@ -23,6 +23,11 @@ indice_6 :
   - expositions controversées
 questions:
  - En 1854, à quel peintre français chef de file du mouvement réaliste doit-on "Les Cribleuses de blé" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Courbet permet des questions fréquentes sur le réalisme, L’Origine du monde, la Commune, la peinture sociale et les rapports avec l’Académie."
 revue_claude: 2026-12-23

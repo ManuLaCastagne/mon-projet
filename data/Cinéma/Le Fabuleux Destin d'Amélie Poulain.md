@@ -22,6 +22,11 @@ indice_6 :
   - musique de Yann Tiersen
 questions:
  - Quelle héroïne, d'un film de Jean-Pierre Jeunet est incarnée par Audrey Tautou ?
+realisateur:
+  - "[[Jean-Pierre Jeunet]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Film français mondialement identifiable, très rentable pour Jeunet, Tautou, Montmartre, Yann Tiersen et les Oscars."
 revue_claude: 2026-12-14

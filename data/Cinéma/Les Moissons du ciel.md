@@ -22,6 +22,11 @@ indice_6 :
   - paysages somptueux
 questions:
  - En 1979, dans quel film de Terrence Malick Richard Gere incarne-t-il un ouvrier qui retourne au Texas pour récolter les blés? il revisite notamment la légende, enfin l'histoire de Pocahontas?
+realisateur:
+  - "[[Terrence Malick]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Film important de Terrence Malick, régulièrement mobilisable pour Cannes, la photographie, la Grande Dépression et le cinéma américain."
 revue_claude: 2026-12-15

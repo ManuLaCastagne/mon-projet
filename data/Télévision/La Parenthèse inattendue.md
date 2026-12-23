@@ -20,6 +20,9 @@ indice_6 :
   - soirée détente
 questions:
  - Dès 2012, dans quelle émission, tournée en partie en extérieur, Frédéric Lopez a-t-il invité 3 personnalités à la campagne pour évoquer leurs souvenirs?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Programme apprécié mais éphémère et principalement associé à son concept d’interviews intimistes."
 revue_claude: 2026-12-23

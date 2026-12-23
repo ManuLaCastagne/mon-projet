@@ -24,6 +24,9 @@ indice_6 :
   - Rialto
 questions:
  - Dans quelle ville italienne sert-on, notamment dans le quartier de Dorsoduro, des amuse-bouches appelés "cichetti", dans des bars dits "bacari"?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ville mondiale incontournable, exploitable en histoire, art, architecture, tourisme, géographie, commerce et culture italienne."
 ---

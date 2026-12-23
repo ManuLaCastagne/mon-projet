@@ -24,6 +24,9 @@ indice_6 :
   - hippodrome
 questions:
  - Dans quel bois de l'ouest parisien se trouve le château de Bagatelle, construit en 1777 ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand espace parisien associé à Napoléon III, aux hippodromes et à l’histoire urbaine, le Bois de Boulogne est un repère classique mais spécialisé."
 revue_claude: 2026-12-18

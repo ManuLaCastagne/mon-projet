@@ -20,6 +20,11 @@ indice_5:
   - années 1960
 indice_6:
   - Salvatore Dodo Modica
+auteur:
+  - "[[Edmonde Charles-Roux]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Roman récompensé par le Goncourt et adapté au cinéma, mais aujourd’hui relativement peu connu et limité à quelques angles."
 revue_claude: 2026-12-21

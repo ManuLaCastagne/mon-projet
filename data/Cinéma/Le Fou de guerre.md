@@ -22,6 +22,12 @@ indice_6 :
   - Première Guerre mondiale fictive
 questions:
  - En 1985, dans quel film de Dino Risi interprète-t-il son dernier rôle?
+realisateur:
+  - "[[Dino Risi]]"
+pays:
+  - "France"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Film de guerre satirique surtout retenu pour le rôle inhabituel de Coluche, avec une fréquence et une portée généraliste limitées."
 revue_claude: 2026-12-17

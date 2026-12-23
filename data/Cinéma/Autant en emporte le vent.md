@@ -20,6 +20,12 @@ indice_5 :
   - Vivien Leigh
 indice_6 : 
   - Margaret Mitchell
+realisateur:
+  - "[[George Cukor]]"
+  - "[[Victor Fleming]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Classique mondial du cinéma, lié à Hollywood, aux Oscars, à la littérature et à l’histoire culturelle américaine."
 revue_claude: 2026-12-14

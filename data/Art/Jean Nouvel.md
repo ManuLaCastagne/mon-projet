@@ -18,6 +18,11 @@ indice_5:
   - Musée du Quai Branly
 indice_6:
   - Tour Agbar
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Jean Nouvel est un architecte contemporain très rentable grâce au prix Pritzker et à plusieurs bâtiments emblématiques en France et à l’étranger."
 revue_claude: 2026-12-23

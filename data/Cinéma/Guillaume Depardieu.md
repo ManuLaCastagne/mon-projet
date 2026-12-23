@@ -21,6 +21,12 @@ indice_5:
   - César du Meilleur Espoir Masculin
 indice_6:
   - Décédé en 2008
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français identifiable par sa filiation, ses César et sa carrière tragiquement interrompue, mais de portée limitée."
 revue_claude: 2026-12-03

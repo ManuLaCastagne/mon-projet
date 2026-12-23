@@ -22,6 +22,12 @@ indice_6 :
   - Première femme professeur au Collège de France
 questions:
  - Quelle helléniste, auteure de "Pourquoi la Grèce?"... Et reçue sous la Coupole en 1989, a préféré remplacer son épée par un sac à main brodé de palmes?
+nationalite:
+  - "France"
+  - "Grèce"
+metier:
+  - "helléniste"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Jacqueline de Romilly est une grande helléniste et académicienne, mais son profil demeure surtout pertinent pour des questions spécialisées."
 revue_claude: 2026-12-21

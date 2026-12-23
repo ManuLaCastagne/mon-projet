@@ -18,6 +18,9 @@ indice_5 :
   - guerre d'indépendance
 indice_6 : 
   - modernisation
+nationalite:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Fondateur de la Turquie moderne, lié à la guerre, aux réformes institutionnelles, à la laïcité et à l’alphabet latin."
 revue_claude: 2026-12-21

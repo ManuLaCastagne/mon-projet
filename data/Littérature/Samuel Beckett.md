@@ -22,6 +22,13 @@ indice_6 :
   - existentialisme
 questions:
  - Quel dramaturge irlandais...
+nationalite:
+  - "Irlande"
+  - "France"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du théâtre de l’absurde, associée à En attendant Godot, au Nobel et à la Résistance."
 revue_claude: 2026-12-10

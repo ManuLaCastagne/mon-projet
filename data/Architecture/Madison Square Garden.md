@@ -24,6 +24,9 @@ indice_6 :
   - Architecture
 questions:
  - Quelle célèbre salle omnisports new-yorkaise, ayant accueilli de grands combats de boxe...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le Madison Square Garden est une référence internationale du sport et du spectacle, permettant des questions sur New York, la musique et les événements célèbres."
 ---

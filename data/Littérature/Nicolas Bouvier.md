@@ -22,6 +22,12 @@ indice_6 :
   - Balkans
 questions:
  - Dans son livre "L'Usage du monde" paru en 1963, quel écrivain suisse retrace le voyage qu'il a entrepris jusqu'en Afghanistan ?
+nationalite:
+  - "Suisse"
+metier:
+  - "écrivain"
+  - "photographe"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Référence importante du récit de voyage francophone, surtout liée à L’Usage du monde, mais peu présente hors de ce domaine."
 revue_claude: 2026-12-21

@@ -20,6 +20,11 @@ indice_6 :
   - Ailes des Aigles
 questions:
  - Quel footballeur brésilien des années 50-60, dont le surnom fait référence à un petit oiseau local, était réputé pour son dribble déroutant?
+nationalite:
+  - "Brésil"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende brésilienne du football, fréquemment interrogée sur les Coupes du monde, le dribble, Botafogo et son surnom célèbre."
 revue_claude: 2026-12-12

@@ -22,6 +22,11 @@ indice_6 :
   - Henry Mancini
 questions:
  - Dans quel film, sorti en France en 1962, Audrey Hepburn regarde-t-elle avec envie les vitrines du joaillier Tiffany's?
+realisateur:
+  - "[[Blake Edwards]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Classique mondial immédiatement associé à Audrey Hepburn, Moon River, Tiffany's, Truman Capote et de nombreuses scènes cultes."
 revue_claude: 2026-12-14

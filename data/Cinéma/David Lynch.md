@@ -20,6 +20,12 @@ indice_5 :
   - The Elephant Man
 indice_6 : 
   - Lost Highway
+nationalite:
+  - "États-Unis"
+metier:
+  - "cinéaste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste majeur associé à Twin Peaks, Blue Velvet, au surréalisme et à la musique, offrant de nombreux angles de quiz."
 ---

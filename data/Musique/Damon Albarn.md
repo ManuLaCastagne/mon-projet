@@ -22,6 +22,12 @@ indice_6 :
   - The Good the Bad & the Queen
 questions:
  - Leader notamment de Blur.
+nationalite:
+  - "Royaume-Uni"
+  - "Islande"
+metier:
+  - "musicien"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste important de la pop britannique grâce à Blur et Gorillaz, mais ses activités parallèles restent moins classiques en quiz."
 revue_claude: 2026-12-19

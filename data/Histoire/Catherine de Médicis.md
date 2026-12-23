@@ -20,6 +20,9 @@ indice_6 :
   - Famille Médicis
 questions:
  - Quelle reine de France mariée en 1533 au futur Henri II a apporté à notre cuisine...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Reine et régente centrale des guerres de Religion, associée aux Valois, à la Renaissance française et à de nombreux récits historiques."
 revue_claude: 2026-12-06

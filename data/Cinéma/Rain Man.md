@@ -18,6 +18,9 @@ indice_5 :
   - Hans Zimmer
 indice_6 : 
   - Las Vegas
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Succès mondial associé aux Oscars, à Dustin Hoffman, à Tom Cruise et à la représentation de l’autisme, ce qui le rend très quizable."
 revue_claude: 2026-12-14

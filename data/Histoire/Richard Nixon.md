@@ -20,6 +20,9 @@ indice_6 :
   - Vietnamisation
 questions:
  - Quel président des USA a parlé de majorité sliencieuse lors de son discours inaugural en 1968 ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Président américain incontournable, associé au Watergate, à la Chine, à la guerre froide et à de nombreux épisodes politiques."
 ---

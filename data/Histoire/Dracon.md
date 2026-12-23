@@ -20,6 +20,9 @@ indice_6 :
   - code de lois
 questions:
  - Quel législateur athénien rédigea vers 621 avant notre ère un code des lois resté célèbre pour la rigueur des pénalités?
+metier:
+  - "législateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Législateur antique associé à l’origine du terme « draconien », classique dans les questions sur Athènes et l’histoire du droit."
 revue_claude: 2026-12-11

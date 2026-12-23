@@ -22,6 +22,13 @@ indice_6 :
   - Lübeck
 questions:
  - A quel écrivain allemand, Prix Nobel de littérature en 1929, doit-on le récit "Mort à Venise"?
+nationalite:
+  - "États-Unis"
+  - "Tchéquie"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Prix Nobel et grand romancier allemand, utile pour des questions sur la littérature, l'exil, le nazisme et des œuvres comme Les Buddenbrook et La Montagne magique."
 ---

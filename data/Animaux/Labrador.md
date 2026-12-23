@@ -15,6 +15,9 @@ indice_6 :
   - Chien-guide
 questions:
  - Pour mon calme, mon bon caractère et mon attachement...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Race canine mondialement connue et très présente dans les questions sur les animaux domestiques, le travail et les services."
 revue_claude: 2026-12-02

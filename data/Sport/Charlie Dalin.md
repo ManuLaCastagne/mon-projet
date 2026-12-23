@@ -19,6 +19,11 @@ indice_5:
   - Solitaire du Figaro
 indice_6:
   - Skipper
+nationalite:
+  - "France"
+metier:
+  - "skipper"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Skipper français lié au Vendée Globe et à des faits récents, avec une présence quiz correcte mais encore limitée dans le temps."
 ---

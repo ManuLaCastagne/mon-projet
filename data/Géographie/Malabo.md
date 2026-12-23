@@ -22,6 +22,9 @@ indice_5 :
   - Proche du golfe de Guinée
 indice_6 : 
   - Héberge l'aéroport international de Bioko
+pays:
+  - "Guinée équatoriale"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit État africain peu connu, principalement interrogée pour la Guinée équatoriale, Bioko et son passé colonial espagnol."
 revue_claude: 2026-12-21

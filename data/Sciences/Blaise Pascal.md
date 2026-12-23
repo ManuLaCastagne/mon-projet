@@ -20,6 +20,12 @@ indice_6:
   - Jansenisme
 questions:
   - Quel savant et philosophe français du 17e a dit   "Le nez de Cléopâtre, s'il eut été plus court, toute la face "de la Terre aurait changé" ?
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "physicien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure des sciences et de la pensée françaises, Pascal permet de répondre à de nombreuses questions sur les mathématiques, la physique, la philosophie et la littérature."
 ---

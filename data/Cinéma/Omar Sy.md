@@ -20,6 +20,11 @@ indice_5 :
   - partenaire de Fred Testot
 indice_6 : 
   - doublage pour Jurassic World
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur français extrêmement populaire grâce à Intouchables, à la télévision, au doublage et à sa carrière internationale, ce qui le rend très rentable."
 revue_claude: 2026-12-08

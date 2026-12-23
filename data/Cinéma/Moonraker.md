@@ -22,6 +22,9 @@ indice_6 :
   - Ian Fleming
 questions:
  - Dans laquelle un industriel joué par Michael Lonsdale a pour projet  de détruire la Terre, je suis...  Je crois qu'à un moment, il y a une espèce de grand engin spatial qui avale littéralement un satellite, une histoire comme ça.
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Épisode très identifiable de James Bond, exploitable par la saga, l'espace, Venise et Roger Moore, malgré une importance limitée à la franchise."
 ---

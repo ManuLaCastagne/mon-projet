@@ -24,6 +24,9 @@ indice_6 :
   - Tre Cime di Lavaredo
 questions:
  - Massif italien devant mon nom au géologue français Déodat Gratet de Dolomieu qui m'a étudié.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Massif italien très reconnaissable grâce à sa géologie, l’UNESCO, l’alpinisme, le tourisme et les combats de la Première Guerre mondiale."
 revue_claude: 2026-12-08

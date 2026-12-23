@@ -20,6 +20,11 @@ indice_6 :
   - Suisse
 questions:
  - En 2000, quel joueur de tennis français, au prénom composé qui remporte le tournoi junior de Roland-Garros en 2000 ?
+nationalite:
+  - "France"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Tennisman français identifiable, mais son palmarès offre peu de repères véritablement incontournables."
 ---

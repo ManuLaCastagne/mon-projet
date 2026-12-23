@@ -22,6 +22,11 @@ indice_6 :
   - série d'anticipation
 questions:
  - Ecrivain dont les romans constitueraient une véritable mine d'informations géopolitiques pour les diplomates, on me doit la série des "S.A.S" dont le héros... Est un prince autrichien surnommé Malko Linge.
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Créateur de SAS et figure populaire du roman d'espionnage, mais principalement utile pour quelques questions sur cette série."
 revue_claude: 2026-12-21

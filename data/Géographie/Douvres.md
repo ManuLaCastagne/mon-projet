@@ -24,6 +24,9 @@ indice_6:
   - tunnel sous la Manche
 questions:
   - A quelle ville de la côte anglaise associe-t-on ces falaises de craie âgées d'environ 100 millions d'années ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Ville stratégique du détroit, de la Manche et de la Seconde Guerre mondiale, reconnaissable aussi par ses falaises et son château."
 revue_claude: 2026-12-17

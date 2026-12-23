@@ -15,6 +15,12 @@ indice_3:
 indice_4: 
 indice_5: 
 indice_6:
+auteur:
+  - "[[Franz Kafka]]"
+pays:
+  - "Allemagne"
+  - "Autriche"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Œuvre fondamentale de Kafka et de la littérature du XXe siècle, régulièrement exploitée autour de l’absurde, de la bureaucratie et de ses adaptations."
 revue_claude: 2026-12-20

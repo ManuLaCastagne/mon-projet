@@ -22,6 +22,9 @@ indice_6 :
   - classique du cinéma italien
 questions:
  - En 1945, dans quel long-métrage Roberto Rossellini filme-t-il de façon réaliste l'Italie de la fin de la 2de Guerre mondiale?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre fondatrice du néoréalisme italien, fréquemment citée dans l'histoire du cinéma mais moins connue du grand public."
 revue_claude: 2026-12-15

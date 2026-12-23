@@ -20,6 +20,9 @@ indice_6 :
   - siège 1097-1098
 questions:
  - En Turquie, dans quelle ancienne capitale du royaume séleucide aujourd'hui appelée Antakya, a-t-on trouvé de nombreuses mosaïques?
+pays:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Ancienne métropole hellénistique, romaine et chrétienne liée aux croisades, Antioche est importante mais relativement spécialisée dans les quiz."
 revue_claude: 2026-12-01

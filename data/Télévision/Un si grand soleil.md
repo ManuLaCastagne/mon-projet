@@ -20,6 +20,9 @@ indice_6 :
   - Sortie en 2018
 questions:
  - Série télévisée créée en 2018,  la chanson de mon générique est interprétée par Talisco et je compte parmi mes interprètes Valérie Kaprisky, Gabrielle Lazure et Mélanie Maudran.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Feuilleton quotidien important dans le paysage télévisuel récent, mais encore moins installé culturellement que les grands feuilletons historiques."
 revue_claude: 2026-12-22

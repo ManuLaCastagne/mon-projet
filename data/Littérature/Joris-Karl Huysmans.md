@@ -22,6 +22,11 @@ indice_6 :
   - naissance à Paris en 1848
 questions:
  - En 1884, qui publie "À rebours" dont le héros est le duc des Esseintes ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Auteur classique associé au naturalisme, à la décadence et à À rebours, assez rentable pour les questions de littérature française."
 revue_claude: 2026-12-10

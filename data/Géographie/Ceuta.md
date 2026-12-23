@@ -24,6 +24,9 @@ indice_6 :
   - diversité culturelle avec influence espagnole et marocaine
 questions:
  - Quelle ville sur une presqu'île située en face de Gibraltar...
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Enclave espagnole régulièrement interrogée pour sa situation africaine, le détroit de Gibraltar et les relations avec le Maroc."
 ---

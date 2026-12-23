@@ -22,6 +22,13 @@ indice_6 :
   - carrière internationale
 questions:
  - En 2020, aux Victoires de la musique classique, à quelle soprano russe a-t-on décerné une victoire d'honneur pour l'ensemble...
+nationalite:
+  - "Russie"
+  - "Autriche"
+metier:
+  - "chanteuse"
+  - "lyrique"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Anna Netrebko est une soprano importante de l’opéra contemporain, mais sa spécialisation limite sa fréquence généraliste."
 ---

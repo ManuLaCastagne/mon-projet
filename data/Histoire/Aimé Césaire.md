@@ -20,6 +20,11 @@ indice_6 :
   - Cahier d'un retour au pays natal
 questions:
  - En 1947, quel écrivain et homme politique martiniquais popularise le concept de négritude, plus de doute possible, dans "Cahier d'un retour au pays natal" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Poète, homme politique et théoricien de la négritude, Césaire offre plusieurs angles littéraires, anticoloniaux et francophones, malgré une fréquence modérée."
 ---

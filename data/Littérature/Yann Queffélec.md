@@ -22,6 +22,11 @@ indice_6 :
   - roman
 questions:
  - En 2018, quel écrivain, prix Goncourt pour "Les noces barbares" publie "Le dictionnaire amoureux de la mer" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Lauréat du Goncourt 1985, il constitue une connaissance littéraire utile mais relativement périphérique dans un entraînement généraliste."
 revue_claude: 2026-12-05

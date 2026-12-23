@@ -20,6 +20,12 @@ indice_5 :
   - acteur britannique
 indice_6 : 
   - Schindler's List
+nationalite:
+  - "Royaume-Uni"
+  - "Serbie"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur très identifiable par Voldemort, Le Patient anglais et de nombreux rôles historiques, offrant plusieurs passerelles cinématographiques."
 revue_claude: 2026-12-15

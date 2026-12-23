@@ -20,6 +20,12 @@ indice_6 :
   - fils de Pierre Elliott Trudeau
 questions:
  - Quel Premier ministre du Canada, au pouvoir depuis 2015...
+nationalite:
+  - "Canada"
+metier:
+  - "ministre"
+  - "enseignant"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Premier ministre canadien contemporain très connu, mais ses occurrences restent surtout liées à quelques faits politiques récents."
 revue_claude: 2026-12-06

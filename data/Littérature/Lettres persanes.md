@@ -23,6 +23,11 @@ indice_6 :
   - XVIIIe siècle
 questions:
  - Ca, c'est une statue de Montesquieu érigée sur la place des Quinconces à Bordeaux. Quel roman philosophique prenant la forme d'une correspondance entre deux voyageurs qu'il fit paraître en 1721 ?
+auteur:
+  - "[[Montesquieu]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman épistolaire classique de Montesquieu, riche en questions sur les Lumières, la satire, la tolérance et le regard étranger."
 revue_claude: 2026-12-20

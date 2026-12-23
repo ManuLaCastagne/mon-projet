@@ -20,6 +20,9 @@ indice_6 :
   - mentionnée dans les récits homériques
 questions:
  - En 1876, quel site du Péloponnèse, célèbre pour sa porte des Lionnes, est fouillé par Heinrich Schliemann?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Site majeur de la Grèce mycénienne, relié à l’archéologie, à l’âge du bronze et aux récits homériques."
 ---

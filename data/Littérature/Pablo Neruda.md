@@ -22,6 +22,12 @@ indice_6 :
   - militant communiste
 questions:
  - A quel poète chilien né sous le signe du Cancer, Prix Nobel de littérature en 1971...
+nationalite:
+  - "Chili"
+metier:
+  - "poète"
+  - "diplomate"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand poète hispanophone et prix Nobel, fréquemment associé à la poésie amoureuse, au Chili et à l’engagement politique."
 revue_claude: 2026-12-04

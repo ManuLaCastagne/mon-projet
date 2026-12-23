@@ -19,6 +19,13 @@ indice_5 :
   - né en 1967
 indice_6 : 
   - Un safari de l'amour
+nationalite:
+  - "Belgique"
+  - "France"
+metier:
+  - "animateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Animateur familier des jeux télévisés français, mais principalement pertinent dans un cadre médiatique assez étroit."
 ---

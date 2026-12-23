@@ -22,6 +22,11 @@ indice_6 :
   - actrice caméléon
 questions:
  - En 2020, quelle actrice, à l'affiche de 4 films de Jim Jarmusch dont "Broken Flowers", a reçu le Lion d'or de la...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Actrice reconnue aux choix éclectiques, exploitable via Orlando, l'Oscar, Wes Anderson et les grandes franchises contemporaines."
 revue_claude: 2026-11-24

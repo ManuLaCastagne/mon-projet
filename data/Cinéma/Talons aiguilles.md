@@ -22,6 +22,9 @@ indice_6 :
   - années 90
 questions:
  - En 1991, dans quel film de Pedro Almodovar, Victoria Abril joue-t-elle une présentatrice de journal télévisé?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film reconnu de Pedro Almodóvar, utile pour le cinéma espagnol et ses acteurs, mais moins incontournable que ses œuvres les plus célèbres."
 ---

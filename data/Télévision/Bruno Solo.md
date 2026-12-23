@@ -20,6 +20,12 @@ indice_6 :
   - sitcom française
 questions:
  - Participant au succès de la comédie "La vérité si je mens", je joue avec Yvan Le Bolloc'h...
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur populaire surtout grâce à Caméra Café et au cinéma comique, avec une fréquence correcte mais une importance culturelle limitée."
 revue_claude: 2026-11-30

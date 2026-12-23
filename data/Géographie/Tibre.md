@@ -25,6 +25,9 @@ indice_6 :
   - traversée de la Cité du Vatican
 questions:
  - Quel fleuve d'Sport/Italie,  passant à Rome, se jette dans la partie de la Méditerranée appelée mer Tyrrhénienne ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Le fleuve de Rome est une référence géographique et historique classique, mais ses occurrences restent moins nombreuses que celles des grands fleuves mondiaux."
 revue_claude: 2026-12-08

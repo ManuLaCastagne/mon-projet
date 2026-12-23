@@ -22,6 +22,11 @@ indice_6 :
   - cours sinueux
 questions:
  - Quel fleuve du monde indien donne son nom à une civilisation ancienne à laquelle appartient le site de Harappa ?
+pays:
+  - "Pakistan"
+  - "Inde"
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand fleuve associé à la civilisation de l’Indus, au Pakistan, au Pendjab et à plusieurs repères historiques et géographiques."
 revue_claude: 2026-12-18

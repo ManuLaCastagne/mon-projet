@@ -21,6 +21,12 @@ indice_5:
   - Comédien
 indice_6:
   - Humour noir
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur-réalisateur français identifiable par Bernie et Au revoir là-haut, avec une présence régulière mais non incontournable dans les quiz."
 revue_claude: 2026-12-15

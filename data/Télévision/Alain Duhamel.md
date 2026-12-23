@@ -18,6 +18,11 @@ indice_5 :
   - souvent invité sur les plateaux de débats
 indice_6 : 
   - connu pour ses analyses politiques
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure du journalisme politique français, régulièrement reliée aux médias, aux élections et à la vie politique contemporaine."
 ---

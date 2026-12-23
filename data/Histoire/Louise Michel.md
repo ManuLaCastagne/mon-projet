@@ -20,6 +20,11 @@ indice_6 :
   - déportée en Nouvelle-Calédonie
 questions:
  - Quelle institutrice et anarchiste française, surnommée...
+nationalite:
+  - "France"
+metier:
+  - "anarchiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louise Michel est une figure forte de la Commune, de l’anarchisme, du féminisme et de l’histoire sociale française."
 revue_claude: 2026-12-11

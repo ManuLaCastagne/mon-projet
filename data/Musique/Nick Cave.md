@@ -22,6 +22,12 @@ indice_6 :
   - Into My Arms
 questions:
  - Participant à la scène post-punk locale avec mes 1ers groupes, je m'installe en Europe en 1980 et fonde en 84 le groupe Bad Seeds.  Rocker australien dont Johnny Cash a repris le succès "The Mercy Seat"...
+nationalite:
+  - "Australie"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Figure importante du rock indépendant et du post-punk, mais moins fréquente dans les quiz généralistes que les grandes stars du rock."
 revue_claude: 2026-11-25

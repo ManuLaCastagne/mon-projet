@@ -22,6 +22,9 @@ indice_5 :
   - La Croix de Lorraine
 indice_6 : 
   - Location télévisée du plateau de Questions pour un Champion
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Lieu mémoriel important de la Résistance française, mais à dominante historique et géographique assez ciblée."
 revue_claude: 2026-12-18

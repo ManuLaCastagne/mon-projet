@@ -20,6 +20,12 @@ indice_5 :
 indice_6 : 
   - interview politique
 questions:
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Journaliste très visible de la télévision française, avec plusieurs émissions repérables, mais une portée surtout médiatique contemporaine."
 questions_tv_archivees:

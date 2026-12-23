@@ -20,6 +20,9 @@ indice_6 :
   - Loi salique
 questions:
  - Quel roi de France disparu en 1328 sans héritier mâle à l'âge de 34 ans, fut le dernier représentant des capétiens ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Dernier Capétien direct, repère utile de la succession dynastique française mais rarement interrogé pour lui-même."
 ---

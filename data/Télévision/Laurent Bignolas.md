@@ -20,6 +20,12 @@ indice_6 :
   - équipe matinale
 questions:
  - Depuis 2017, quel journaliste né dans le Cher en 1961 a pris la suite de William Leymergie à la présentation de l'émission "Télématin"?
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Présentateur de télévision relativement connu, mais rarement une réponse prioritaire dans les quiz généralistes."
 revue_claude: 2026-11-30

@@ -20,6 +20,11 @@ indice_5:
   - Beauté classique
 indice_6:
   - Actrice britannique
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Julie Christie est une actrice majeure du cinéma britannique, surtout mobilisée autour de quelques classiques comme Le Docteur Jivago et Fahrenheit 451."
 ---

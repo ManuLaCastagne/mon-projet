@@ -25,6 +25,9 @@ indice_6 :
   - destination touristique populaire
 questions:
  - Destination touristique importante avec mes temples, tels que celui de Besakih, et mes rizières en terrasse, c'est magnifique, en espalier.  La ville de Denpasar, la capitale, en général on n'y reste pas, faisant partie des petites îles de la Sonde, je suis réputée pour mon théâtre traditionnel dansé et masqué.
+pays:
+  - "Indonésie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Île touristique très connue, associée à l’Indonésie, à l’hindouisme, aux volcans et à la culture balinaise."
 revue_claude: 2026-12-18

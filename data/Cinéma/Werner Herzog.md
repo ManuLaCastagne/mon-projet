@@ -22,6 +22,11 @@ indice_6 :
   - Rencontres au bout du monde
 questions:
  - En 1974, quel cinéaste allemand auteur du film "Aguirre, la colère de Dieu", décide de faire à pied le trajet Munich-Paris, auteur notamment de "Aguirre, la colère de Dieu" ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Cinéaste majeur du cinéma allemand et documentaire, associé à Fitzcarraldo, Aguirre, aux exploits de tournage et à une œuvre très singulière."
 revue_claude: 2026-12-15

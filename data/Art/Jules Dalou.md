@@ -23,6 +23,11 @@ indice_6 :
   - Cimetière du Père-Lachaise
 questions:
  - A quel artiste français doit-on le groupe sculpté "Le Triomphe de la République", qui figure au centre de la place de la Nation, à Paris?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Sculpteur significatif de la Troisième République, Dalou est surtout utile pour quelques œuvres monumentales et l’histoire de la sculpture française."
 revue_claude: 2026-12-01

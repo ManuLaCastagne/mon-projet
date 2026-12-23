@@ -22,6 +22,11 @@ indice_6 :
   - Trilogie
 questions:
  - En 1984, dans quel film de Claude Zidi, qui fera l'objet de 2 suites, Philippe Noiret et...
+realisateur:
+  - "[[Claude Zidi]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie policière française très connue, régulièrement associée à Claude Zidi, Noiret, Lhermitte et aux César."
 revue_claude: 2026-12-15

@@ -20,6 +20,12 @@ indice_6 :
   - Ligue 1
 questions:
  - En janvier 2021, quel ancien défenseur argentin du club est devenu...
+nationalite:
+  - "Argentine"
+  - "Espagne"
+metier:
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Entraîneur contemporain très identifiable par le PSG, Tottenham et la Ligue des champions, avec une portée historique limitée."
 ---

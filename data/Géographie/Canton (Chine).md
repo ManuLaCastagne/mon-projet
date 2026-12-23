@@ -14,6 +14,9 @@ indice_5:
 indice_6: 
 questions:
   - Quelle ville de Chine, également appelé Guangzhou...
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande métropole chinoise régulièrement liée au commerce, à la province du Guangdong, à l’histoire et aux événements sportifs."
 revue_claude: 2026-12-17

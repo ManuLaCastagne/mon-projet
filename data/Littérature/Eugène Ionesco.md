@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - Antisèche
 questions:
+nationalite:
+  - "Roumanie"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Dramaturge incontournable du théâtre de l’absurde, régulièrement associé à Rhinocéros, La Cantatrice chauve et l’Académie française."
 questions_tv_archivees:

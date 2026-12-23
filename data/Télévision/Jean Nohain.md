@@ -18,6 +18,11 @@ indice_5 :
   - Succès dans les années 1950 et 1960
 indice_6 : 
   - Ancien avocat reconverti en télévision
+nationalite:
+  - "France"
+metier:
+  - "parolier"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Pionnier de la télévision et animateur de programmes historiques, il offre plusieurs repères sur les débuts de la télévision française."
 revue_claude: 2026-11-30

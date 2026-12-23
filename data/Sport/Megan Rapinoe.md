@@ -20,6 +20,11 @@ indice_6 :
   - Équipe nationale des États-Unis
 questions:
  - En 2019, quelle joueuse de football a obtenu le Ballon d'or féminin après avoir été championne du monde avec les Etats-Unis ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "footballeuse"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Footballeuse mondialement visible grâce à ses titres, son Ballon d’or et son engagement politique et social."
 revue_claude: 2026-12-12

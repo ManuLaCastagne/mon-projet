@@ -20,6 +20,12 @@ indice_6 :
   - entrepreneur de spectacles
 questions:
  - Quel haltérophile français, sacré champion olympique en 1924, surnommait-on l'homme le plus fort du monde?
+nationalite:
+  - "France"
+metier:
+  - "haltérophile"
+  - "pilote"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion français d'haltérophilie historiquement intéressant, mais peu fréquent en dehors des questions sportives spécialisées."
 ---

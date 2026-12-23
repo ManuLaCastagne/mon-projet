@@ -22,6 +22,9 @@ indice_6 :
   - La gazza ladra
 questions:
  - En 1817, dans quel opéra de Rossini une servante est-elle injustement accusée d'avoir dérobé un ustensile...
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Opéra de Rossini connu notamment pour son ouverture, avec des liens utiles entre opéra, musique instrumentale et culture italienne."
 revue_claude: 2026-12-19

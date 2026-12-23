@@ -22,6 +22,13 @@ indice_6 :
   - Le Temps retrouvé
 questions:
  - Quel réalisateur chilien réalise "Les Mystères de Lisbonne" avant de nous quitter en 2011 ?
+nationalite:
+  - "Chili"
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Cinéaste reconnu par les amateurs et important dans le cinéma chilien et français, mais rarement incontournable pour un généraliste."
 revue_claude: 2026-12-16

@@ -23,6 +23,10 @@ indice_6 :
   - Ramsès II
 questions:
  - Monument parisien qualifié par Pétrus Borel de hochet de granit dans un pamphlet, j'étais autrefois installé à l'entrée d'un temple avec un autre monument semblable. Ayant effectué un voyage de deux ans et neuf mois avant d'être installé...
+pays:
+  - "Égypte"
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "L’Obélisque de Louxor est un monument parisien très identifiable, à la croisée de l’Égypte antique, de l’histoire franco-égyptienne et de Paris."
 ---

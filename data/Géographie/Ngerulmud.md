@@ -21,6 +21,9 @@ indice_5 :
   - Palais Présidentiel
 indice_6 : 
   - Édifices gouvernementaux modernes
+pays:
+  - "Palaos"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Capitale très obscure des Palaos, principalement interrogée comme curiosité parmi les capitales les moins peuplées du monde."
 ---

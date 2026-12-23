@@ -20,6 +20,12 @@ indice_5:
   - membre de l'Académie française
 indice_6:
   - né à Cuba
+nationalite:
+  - "France"
+  - "Espagne"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Poète parnassien important et académicien, mais principalement utile pour quelques questions spécialisées sur Les Trophées."
 revue_claude: 2026-12-21

@@ -18,6 +18,9 @@ indice_5 :
   - Béline
 indice_6 : 
   - Comédie-ballet
+auteur:
+  - "[[Molière]]"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Comédie emblématique de Molière, très fréquemment questionnée pour Argan, la médecine, la mort de l’auteur et la comédie-ballet."
 revue_claude: 2026-12-19

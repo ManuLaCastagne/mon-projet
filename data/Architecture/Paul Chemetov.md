@@ -23,6 +23,11 @@ indice_6:
   - Collaborations avec Borja Huidobro
 questions:
   - Quel architecte français s'est associé à Huidobro pour concevoir le siège du Ministère de l'Economie et des Finances à Paris ?
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Architecte français significatif surtout grâce à quelques réalisations institutionnelles, mais peu connu hors des amateurs d'architecture."
 ---

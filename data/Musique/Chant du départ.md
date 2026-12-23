@@ -2,6 +2,9 @@
 tags:
   - XVIIIe
 date: 1794
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Hymne révolutionnaire et napoléonien classique, régulièrement interrogé avec la Révolution française, ses auteurs et son célèbre incipit."
 ---

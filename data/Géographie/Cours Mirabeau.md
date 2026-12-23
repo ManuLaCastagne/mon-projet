@@ -23,6 +23,9 @@ indice_6:
   - Art de vivre Provençal
 questions:
   - A Aix-en-Provence, quelle avenue…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Artère emblématique d’Aix-en-Provence, utile pour le patrimoine urbain, les fontaines et l’histoire locale, mais d’audience limitée."
 revue_claude: 2026-12-08

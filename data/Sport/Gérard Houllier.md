@@ -20,6 +20,11 @@ indice_6 :
   - Reds manager
 questions:
  - En 1986, quel ancien entraîneur du RC Lens conduit le PSG à son 1er titre de champion de France?
+nationalite:
+  - "France"
+metier:
+  - "entraîneur de football"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Entraîneur français connu pour ses passages au PSG, à Liverpool et en équipe de France, offrant plusieurs repères malgré une notoriété modérée."
 ---

@@ -18,6 +18,12 @@ indice_5:
   - Allemagne
 indice_6:
   - Noir et blanc
+realisateur:
+  - "[[François Ozon]]"
+pays:
+  - "Allemagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film notable de François Ozon sur la mémoire de la Première Guerre mondiale, mais encore peu installé dans les marronniers de quiz."
 revue_claude: 2026-12-16

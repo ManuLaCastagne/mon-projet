@@ -22,6 +22,11 @@ indice_6 :
   - 2008
 questions:
  - En 2008, dans quelle comédie, réalisée par eux-mêmes, Eric et Ramzy se retrouvent-ils dans une ville de Paris vidée de ses habitants ?
+realisateur:
+  - "[[Ramzy Bedia]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie française connue surtout des amateurs d'Éric et Ramzy, avec une présence faible dans les quiz généralistes."
 revue_claude: 2026-12-17

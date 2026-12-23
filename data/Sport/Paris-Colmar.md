@@ -20,6 +20,9 @@ indice_6 :
   - Paris à Colmar
 questions:
  - En 2014, quelle épreuve de marche est disputée en France sur plus de 400 km, a été remportée 4 fois par Dimitri Osipov ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Épreuve de marche historique mais très confidentielle, susceptible d’apparaître seulement dans des quiz sportifs spécialisés."
 ---

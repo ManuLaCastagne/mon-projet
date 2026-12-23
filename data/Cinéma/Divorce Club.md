@@ -22,6 +22,9 @@ indice_6 :
   - histoires de divorces
 questions:
  - En 2020, dans quel film Arnaud Ducret joue-t-il un célibataire qui forme, avec d'autres hommes séparés comme lui, un groupe de divorcés?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Comédie française contemporaine peu marquante, dont le titre et les principaux repères sont rarement sollicités en quiz."
 revue_claude: 2026-12-03

@@ -20,6 +20,9 @@ indice_6 :
   - duchesse de Windsor
 questions:
  - En 1937, quelle Américaine le duc de Windsor épouse-t-il au château de Candé, après qu'il eut renoncé à la royauté ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Personnalité liée à l’abdication d’Édouard VIII, souvent utilisée dans les quiz britanniques, mais avec une portée historique assez spécialisée."
 revue_claude: 2026-12-06

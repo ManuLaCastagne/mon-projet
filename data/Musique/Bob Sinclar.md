@@ -22,6 +22,11 @@ indice_6 :
   - Rock This Party
 questions:
  - M'installant aux platines pour des clubs et des fêtes, notamment à Ibiza, j'ai rencontré le succès avec des titres tels que "Love generation" et "Rock this party"...
+nationalite:
+  - "France"
+metier:
+  - "producteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "DJ français connu internationalement pour quelques tubes house et remixes, mais d’importance culturelle générale limitée."
 revue_claude: 2026-11-25

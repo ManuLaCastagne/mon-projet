@@ -22,6 +22,12 @@ indice_6 :
   - Épouse de Douglas Fairbanks
 questions:
  - Sous quel nom connaît-on mieux l'actrice américaine Gladys Mary Smith, cofondatrice en 1919 des Artistes associés?
+nationalite:
+  - "Canada"
+metier:
+  - "actrice"
+  - "productrice"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Pionnière fondamentale du cinéma muet, liée à United Artists, Hollywood, la production et l’histoire des Oscars."
 revue_claude: 2026-12-14

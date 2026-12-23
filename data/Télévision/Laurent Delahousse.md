@@ -18,6 +18,12 @@ indice_5 :
   - a co-présenté Un jour
 indice_6 : 
   - un destin
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Visage important de l’information télévisée française, principalement mobilisé par ses journaux et ses émissions d’interview."
 revue_claude: 2026-12-22

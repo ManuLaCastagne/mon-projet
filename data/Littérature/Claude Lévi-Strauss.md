@@ -23,6 +23,13 @@ indice_6 :
   - La Pensée sauvage
 questions:
  - Quel anthropologue, auteur de "Tristes Tropiques", s'est éteint en 2009 à l'âge de 100 ans?
+nationalite:
+  - "France"
+  - "Belgique"
+metier:
+  - "anthropologue"
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de l’anthropologie et du structuralisme, reliant sciences sociales, mythologie, philosophie et histoire intellectuelle du XXe siècle."
 revue_claude: 2026-12-20

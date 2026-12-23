@@ -20,6 +20,9 @@ indice_6:
   - Daisy Duke
 questions:
   - Quelle série télé, créée en 1979 aux Etats-Unis, met en scène les cousins Luke Bo Duke, aux prises avec le shérif Rosco…
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série américaine populaire et reconnaissable par ses personnages, ses voitures et son univers, sans être un incontournable absolu."
 revue_claude: 2026-12-05

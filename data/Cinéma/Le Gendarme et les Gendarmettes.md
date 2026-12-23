@@ -22,6 +22,9 @@ indice_6 :
   - 1982
 questions:
  - Quel long-métrage de la série des "Gendarmes", sorti en 1982, est le dernier film tourné par Louis de Funès?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Dernier volet d’une série populaire portée par Louis de Funès, mais moins central que les épisodes les plus emblématiques du Gendarme."
 revue_claude: 2026-12-03

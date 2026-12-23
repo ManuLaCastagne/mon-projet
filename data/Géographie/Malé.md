@@ -22,6 +22,9 @@ indice_5 :
   - atolls
 indice_6 : 
   - station balnéaire
+pays:
+  - "Maldives"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale des Maldives fréquemment citée avec l’archipel et sa densité exceptionnelle, mais offrant peu d’angles indépendants."
 revue_claude: 2026-12-18

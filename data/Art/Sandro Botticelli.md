@@ -23,6 +23,11 @@ indice_6 :
   - Tondo
 questions:
  - Peintre italien, auteur des tableaux "La Naissance de Vénus" et "Le Printemps (peinture)"...
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Botticelli est un incontournable de la Renaissance grâce à La Naissance de Vénus, Le Printemps, Florence, les Médicis et la chapelle Sixtine."
 revue_claude: 2026-12-10

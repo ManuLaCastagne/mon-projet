@@ -20,6 +20,12 @@ indice_6 :
   - Transfusion sanguine
 questions:
  - En 1930, quel médecin américain d'Autriche reçoit le prix Nobel pour sa découverte des groupes sanguins ?
+nationalite:
+  - "Autriche"
+  - "États-Unis"
+metier:
+  - "médecin"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La découverte des groupes sanguins fait de Landsteiner un repère régulièrement exploité en médecine, biologie et histoire des Nobel."
 ---

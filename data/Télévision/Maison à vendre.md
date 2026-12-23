@@ -19,6 +19,9 @@ indice_5 :
   - émissions de télévision
 indice_6 : 
   - recherche d'acheteurs
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Émission populaire associée à Stéphane Plaza et à la rénovation immobilière, mais offrant un nombre d'angles culturels limité."
 ---

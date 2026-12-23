@@ -20,6 +20,11 @@ indice_6 :
   - Calgary 1988
 questions:
  - Quelle star allemande du patinage artistique a été championne olympique en 1984, 1988 ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "patineuse artistique"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Double championne olympique de la RDA, elle constitue une référence durable du patinage artistique et du sport est-allemand."
 revue_claude: 2026-12-12

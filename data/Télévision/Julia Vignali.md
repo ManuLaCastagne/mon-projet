@@ -17,6 +17,12 @@ indice_4:
   - Présentatrice de Télématin
 indice_5: 
 indice_6:
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice connue par plusieurs émissions populaires, mais dont la notoriété et la fréquence de quiz restent modérées."
 revue_claude: 2026-12-22

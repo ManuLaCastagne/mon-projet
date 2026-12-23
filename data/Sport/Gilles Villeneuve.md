@@ -20,6 +20,11 @@ indice_6 :
   - 1982
 questions:
  - Quel pilote automobile canadien, vainqueur de 6 Grands Prix de Formule 1 et accidentellement disparu en 1982, se prénommait Gilles?
+nationalite:
+  - "Canada"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pilote mythique de Ferrari, connu pour sa rivalité avec Pironi, ses performances spectaculaires et sa mort tragique, mais moins fréquent que les champions titrés."
 ---

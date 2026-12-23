@@ -20,6 +20,9 @@ indice_5:
   - Bel canto
 indice_6:
   - Festival de Salzbourg
+nationalite:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Soprano majeure rendue particulièrement mémorable par son duo avec Freddie Mercury, tout en restant une connaissance d’opéra relativement spécialisée."
 revue_claude: 2026-12-19

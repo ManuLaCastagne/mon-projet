@@ -24,6 +24,10 @@ indice_6 :
   - golfe du Bengale
 questions:
  - Donnant sur le golfe du Bengale au sud de Madras, disait la fin de la question, je suis connue pour avoir été l'ancien chef-lieu des établissements français en Inde.
+pays:
+  - "Inde"
+  - "Établissements français de l'Inde"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Ancien comptoir français très utile pour l’histoire coloniale, l’Inde et la culture franco-indienne, mais d’une fréquence modérée."
 revue_claude: 2026-12-18

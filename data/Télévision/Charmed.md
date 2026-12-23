@@ -20,6 +20,9 @@ indice_6 :
   - Démon à abattre
 questions:
  - Quelle série américaine, avec Alyssa Milano, a pour héroïnes les soeurs Halliwell luttant contre le mal ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série fantastique très populaire, utile pour les personnages, les actrices et la culture télévisuelle des années 1990-2000."
 revue_claude: 2026-12-22

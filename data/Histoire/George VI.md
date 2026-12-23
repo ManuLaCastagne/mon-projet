@@ -20,6 +20,11 @@ indice_6 :
   - père de deux filles
 questions:
  - Décembre 1936, sous quel nom le duc d'York accède-t-il au trône ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roi associé à l’abdication d’Édouard VIII, à Churchill et à la Seconde Guerre mondiale, avec plusieurs repères historiques rentables."
 ---

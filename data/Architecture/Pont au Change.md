@@ -20,6 +20,9 @@ indice_5:
   - accès à la Rive Droite
 indice_6:
   - Napoléon III
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Pont parisien historique pouvant servir à des questions sur la topographie et le commerce, mais peu incontournable."
 revue_claude: 2026-12-13

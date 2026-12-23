@@ -20,6 +20,11 @@ indice_6 :
   - Stoïcisme
 questions:
  - En 1925, quel philosophe français déclare   "Le pessimisme est d'humeur, l'optimisme est de volonté" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Philosophe français notable, exploitable en littérature, philosophie, pédagogie et histoire intellectuelle, mais rarement incontournable."
 revue_claude: 2026-12-07

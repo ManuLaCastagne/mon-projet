@@ -20,6 +20,11 @@ indice_6 :
   - Slalom géant
 questions:
  - En 1968 quel skieur français a remporté 3 médailles d'or à Grenoble ?
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Triple champion olympique à Grenoble puis responsable d’Albertville 1992, Killy est une figure majeure et très exploitable du sport français."
 ---

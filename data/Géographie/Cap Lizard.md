@@ -24,6 +24,9 @@ indice_6 :
   - randonnée côtière
 questions:
  - Quel est ce cap de la péninsule des Cornouailles donnant sur la Manche consituant le point le plus méridional de la Grande-Bretagne ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Cap britannique surtout utile pour une question de géographie ou de télécommunications historiques, sans forte transversalité."
 revue_claude: 2026-12-19

@@ -22,6 +22,12 @@ indice_6 :
   - Stade de France
 questions:
  - A quelle chanteuse doit-on les paroles d'Alizée en 2000…
+nationalite:
+  - "Canada"
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande figure de la chanson française, régulièrement interrogée pour ses albums, ses records et ses tubes, mais moins transversale qu'une figure historique majeure."
 revue_claude: 2026-12-19

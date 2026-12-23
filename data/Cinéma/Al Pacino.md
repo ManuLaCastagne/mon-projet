@@ -21,6 +21,11 @@ indice_5:
   - Michael Corleone
 indice_6:
   - Un après-midi de chien
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Acteur universellement célèbre grâce au Parrain, à Scarface, aux Oscars et à une filmographie emblématique."
 revue_claude: 2026-12-14

@@ -22,6 +22,9 @@ indice_6:
   - Gustave Eiffel
 questions:
   - En 1925, quel célèbre monument est vendu par Victor Lustig, un escroc ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Emblème universel de Paris et de la France, la Tour Eiffel est un marronnier exceptionnellement transversal en histoire, architecture, ingénierie et tourisme."
 revue_claude: 2026-12-07

@@ -18,6 +18,12 @@ indice_5:
   - Will Hunting
 indice_6:
   - Oscar du scénario avec Ben Affleck
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Vedette internationale liée à de nombreux films à succès, aux Oscars et à des collaborations cinématographiques célèbres."
 creation: cm033

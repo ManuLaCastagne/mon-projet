@@ -22,6 +22,11 @@ indice_6 :
   - Firework
 questions:
  - Chanteuse américaine qui apparaît à côté du Pokémon Pikachu dans un clip sorti en mai dernier,  fille d'un couple de pasteurs pentecôtistes, je débute en chantant du gospel.
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Star mondiale de la pop, régulièrement associée à Firework, Teenage Dream et ses records, mais moins structurante que les très grands monuments de la musique."
 revue_claude: 2026-11-25

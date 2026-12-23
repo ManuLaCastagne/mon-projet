@@ -22,6 +22,12 @@ indice_6 :
   - El Zorzal Criollo
 questions:
  - Sous quel nom connaît-on mieux le chanteur Charles Gardés, né à Toulouse en 1890 et qui a popularisé le tango dans le monde entier?
+nationalite:
+  - "Argentine"
+  - "Uruguay"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Icône mondiale du tango, utile pour des questions de musique latino-américaine, d'Argentine, de chansons célèbres et de destin tragique."
 revue_claude: 2026-12-09

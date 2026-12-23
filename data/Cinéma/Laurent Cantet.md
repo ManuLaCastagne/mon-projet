@@ -20,6 +20,11 @@ indice_5:
   - adaptation de roman
 indice_6:
   - 2008
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur français important, notamment grâce à la Palme d’or d’Entre les murs, mais dont la notoriété reste surtout cinéphile."
 revue_claude: 2026-12-16

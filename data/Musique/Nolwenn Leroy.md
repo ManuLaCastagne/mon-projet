@@ -22,6 +22,11 @@ indice_6 :
   - Star Academy
 questions:
  - Chanteuse née à Saint-Renan le 28 septembre 1982, j'ai notamment travaillé ma voix avec la professeure de chant Armande Altaï. Révélée en gagnant...
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteuse française populaire, souvent associée à Star Academy, à la Bretagne et à quelques succès, avec une importance limitée."
 ---

@@ -20,6 +20,11 @@ indice_6 :
   - Royaume-Uni
 questions:
  - En remportant un 7e titre de champion du monde de formule 1 en 2020, quel pilote britannique a égalé le record de...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Septuple champion du monde et première grande star noire de la F1, avec de nombreux liens vers le sport, la société et la culture populaire."
 ---

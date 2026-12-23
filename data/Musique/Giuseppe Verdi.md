@@ -18,6 +18,11 @@ indice_5:
   - Nabucco
 indice_6:
   - Risorgimento
+nationalite:
+  - "Italie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: Figure incontournable de l’opéra et de l’histoire culturelle italienne, Verdi revient très souvent à travers ses œuvres, le Risorgimento et sa biographie.
 creation: cm033

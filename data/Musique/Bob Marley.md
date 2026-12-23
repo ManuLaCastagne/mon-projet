@@ -22,6 +22,11 @@ indice_6 :
   - Redemption Song
 questions:
  - Musicien à qui l'on a fait  des funérailles nationales le 21 mai 1981, j'ai enregistré mon 1er tube "Judge not" en 1961.  Né en 45 dans une île des Caraïbes dont l'indépendance en 62 a marqué la naissance d'une industrie musicale locale...
+nationalite:
+  - "Jamaïque"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du reggae et de la paix, extrêmement fréquente et exploitable par ses chansons, la Jamaïque et son contexte politique."
 ---

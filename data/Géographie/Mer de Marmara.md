@@ -24,6 +24,9 @@ indice_6 :
   - séismes fréquents
 questions:
  - Bordée au nord et au sud par la Turquie, sur laquelle se trouve une partie  de la ville d'Istanbul, je suis…
+pays:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Mer intérieure stratégique de Turquie, utile pour les détroits, Istanbul et la géopolitique, mais de portée moyenne."
 revue_claude: 2026-12-18

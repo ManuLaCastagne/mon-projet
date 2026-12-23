@@ -23,6 +23,9 @@ indice_6 :
   - Jacques Grüber
 questions:
  - Quelle maison, dite villa Jika, fleuron de l'Art nouveau, est ornée de motifs floraux en fer forgé évoquant la monnaie-du-pape?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Demeure emblématique de l’École de Nancy et de l’Art nouveau, mais surtout utile dans des questions spécialisées d’architecture française."
 revue_claude: 2026-12-07

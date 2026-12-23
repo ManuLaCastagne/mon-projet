@@ -20,6 +20,11 @@ indice_5:
   - naturalisme
 indice_6:
   - Far from the Madding Crowd
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand écrivain victorien, régulièrement rencontré grâce à Tess, Jude l'Obscur, la poésie et les adaptations, avec des liens historiques et sociaux."
 revue_claude: 2026-12-04

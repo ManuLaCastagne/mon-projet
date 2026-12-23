@@ -20,6 +20,12 @@ indice_5 :
   - Snowpiercer
 indice_6 : 
   - réalisateur coréen
+nationalite:
+  - "Corée du Sud"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur international désormais très présent dans les quiz grâce à Parasite, aux Oscars, au cinéma sud-coréen et à plusieurs films marquants."
 revue_claude: 2026-12-14

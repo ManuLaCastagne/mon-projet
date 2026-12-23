@@ -21,6 +21,11 @@ indice_5:
   - le maire et la médiathèque
 indice_6:
   - Les Bien-Aimés
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice surtout utile par sa filiation avec Deneuve et Mastroianni et ses collaborations avec Honoré, mais rarement incontournable."
 revue_claude: 2026-12-03

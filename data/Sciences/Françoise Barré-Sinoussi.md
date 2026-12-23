@@ -20,6 +20,12 @@ indice_6 :
   - Luc Montagnier
 questions:
  - En 2008, quelle biologiste française a reçu, avec Luc Montagnier, le prix Nobel de médecine pour avoir découvert le virus responsable du SIDA ?
+nationalite:
+  - "France"
+metier:
+  - "biologiste"
+  - "virologue"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Codécouvreuse du VIH et prix Nobel, importante pour l’histoire du sida et de la virologie mais relativement spécialisée."
 revue_claude: 2026-12-14

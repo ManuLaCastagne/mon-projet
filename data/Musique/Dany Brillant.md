@@ -22,6 +22,11 @@ indice_6 :
   - Paris
 questions:
  - En 2007, quel chanteur français reprend "Histoire d'un amour" sur son album consacré aux danses de couple?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Chanteur français identifiable par «Suzette» et ses influences rétro, mais d’importance et de fréquence limitées dans la culture générale."
 ---

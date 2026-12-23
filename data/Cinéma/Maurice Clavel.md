@@ -20,6 +20,12 @@ indice_5:
   - Le mensonge cinématographique
 indice_6:
   - Télévision Ce Soir ou Jamais
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Intellectuel et journaliste important dans certains milieux, mais trop spécialisé pour les quiz généralistes fréquents."
 revue_claude: 2026-11-24

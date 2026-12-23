@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Médecin né en 1781. J'étais en désaccord avec Broussais qui me traita de "cadavérique investigateur" alors qu'un de mes patients, Châteaubriand, également breton, vantait mes mérites...
  - Quel scientifique né en 1781 a inventé le stéthoscope ?
+nationalite:
+  - "France"
+metier:
+  - "médecin"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Médecin célèbre associé à une invention emblématique, avec des questions récurrentes sur le stéthoscope, l’auscultation et la médecine."
 ---

@@ -20,6 +20,11 @@ indice_5 :
   - Roulette russe
 indice_6 : 
   - Michael Cimino
+realisateur:
+  - "[[Michael Cimino]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de Cimino et du cinéma sur le Viêt Nam, fréquemment relié à ses acteurs, aux Oscars, à la roulette russe et à l’histoire américaine."
 revue_claude: 2026-12-15

@@ -20,6 +20,12 @@ indice_5 :
   - a commencé sa carrière dans le mannequinat à 16 ans
 indice_6 : 
   - a une sœur également mannequin nommée Immy Waterhouse
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Mannequin et actrice contemporaine encore peu structurante pour les quiz généralistes malgré quelques rôles et relations médiatisées."
 revue_claude: 2026-11-24

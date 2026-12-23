@@ -18,6 +18,10 @@ indice_5 :
   - employeur de Léonard de Vinci
 indice_6 : 
   - allié des Borgia
+metier:
+  - "mécène"
+  - "duc"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Ludovic Sforza relie Renaissance italienne, Milan, Léonard de Vinci et guerres d’Italie, sans être une référence de tout premier plan."
 revue_claude: 2026-12-06

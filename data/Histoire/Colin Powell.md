@@ -20,6 +20,11 @@ indice_6 :
   - Vietnam
 questions:
  - Aux Etats-Unis, quel général et ancien secrétaire d'Etat, premier Afro-Américain à avoir occupé le poste de chef d'état-major des armées...
+nationalite:
+  - "États-Unis"
+metier:
+  - "officier"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure importante de la politique étrangère et de l’armée américaines, surtout utile pour la guerre du Golfe et l’administration Bush."
 ---

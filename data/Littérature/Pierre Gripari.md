@@ -22,6 +22,12 @@ indice_6 :
   - marionnettes
 questions:
  - Dans le recueil intitulé "Contes de la rue Broca", quel écrivain raconte l'histoire d'un jeune diable qui a le malheur de ne pas être méchant?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Auteur jeunesse identifiable grâce aux Contes de la rue Broca, mais d’importance et de fréquence limitées dans les quiz généralistes."
 revue_claude: 2026-12-10

@@ -23,6 +23,12 @@ indice_6 :
   - acteur et réalisateur
 questions:
  - En 1992, quel acteur incarne un célibataire introverti qui séduit Emmanuelle Béart dans le film "Un coeur en hiver"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur majeur du cinéma français, associé à Jean de Florette, Cyrano de Bergerac, La Fille sur le pont et de nombreux César."
 revue_claude: 2026-11-23

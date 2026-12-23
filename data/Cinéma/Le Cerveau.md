@@ -20,6 +20,11 @@ indice_5:
   - Braquage
 indice_6:
   - Nice
+realisateur:
+  - "[[Gérard Oury]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie populaire de Gérard Oury réunissant Belmondo, Bourvil et David Niven, mais offrant surtout des angles liés à son intrigue et son casting."
 revue_claude: 2026-12-03

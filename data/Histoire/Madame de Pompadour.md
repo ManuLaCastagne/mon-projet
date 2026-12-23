@@ -18,6 +18,9 @@ indice_5 :
   - Jean-Antoine Poisson
 indice_6 : 
   - guerre de Sept Ans
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Favorite de Louis XV, elle ouvre de nombreux angles sur Versailles, la politique, les arts et la société du XVIIIe siècle."
 revue_claude: 2026-12-11

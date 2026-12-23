@@ -20,6 +20,13 @@ indice_5 :
   - Goran Bregović
 indice_6 : 
   - Emir Kusturica and The No Smoking Orchestra
+nationalite:
+  - "Serbie"
+  - "France"
+metier:
+  - "réalisateur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante du cinéma balkanique, des Palmes d’or et de la musique, avec plusieurs angles mais une notoriété inégale."
 revue_claude: 2026-12-16

@@ -20,6 +20,12 @@ indice_5:
   - écrivain britannique
 indice_6:
   - adaptation par Alfred Hitchcock
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "L’auteure de Rebecca bénéficie d’une forte notoriété grâce à Hitchcock, mais ses autres références restent plus littéraires."
 revue_claude: 2026-12-20

@@ -3,6 +3,9 @@ tags:
   - XIIIe
   - XVe
 date: 1220
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Cathédrale anglaise importante par son histoire et ses vitraux, mais moins présente que les grands monuments britanniques."
 ---

@@ -20,6 +20,12 @@ indice_6 :
   - animatrice télévision française
 questions:
  - En 2013, dans le film "La Stratégie de la poussette", quel ex-miss météo incarne une jeune femme que Raphaël Personnaz tente de reconquérir ?
+nationalite:
+  - "Canada"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice québécoise connue en France par la télévision et plusieurs films, offrant quelques repères cinématographiques rentables."
 revue_claude: 2026-12-22

@@ -19,6 +19,9 @@ indice_5:
   - initialement appelée Fort-Lamy
 indice_6:
   - abrite l'aéroport international Hassan Djamous
+pays:
+  - "Tchad"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale tchadienne utile pour la géographie de l’Afrique centrale et l’histoire coloniale, mais rarement interrogée seule."
 revue_claude: 2026-12-18

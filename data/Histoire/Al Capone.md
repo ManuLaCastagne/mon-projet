@@ -20,6 +20,11 @@ indice_6 :
   - Alcatraz
 questions:
  - Quel gangster américain ayant dû sa fortune à la prohibition des boissons alcoolisées dans les années 20 était surnommé le balafré ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "gangster"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Icône de la prohibition, du crime organisé et du massacre de la Saint-Valentin, très rentable dans les questions sur les États-Unis des années 1920."
 revue_claude: 2026-12-11

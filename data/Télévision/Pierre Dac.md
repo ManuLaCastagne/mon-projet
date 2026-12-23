@@ -18,6 +18,12 @@ indice_5 :
   - Radio Londres pendant la Seconde Guerre mondiale
 indice_6 : 
   - Malheur aux Barbus
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "chansonnier"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de l’humour absurde, de la radio et de la Résistance, offrant plusieurs angles littéraires, historiques et médiatiques."
 revue_claude: 2026-12-22

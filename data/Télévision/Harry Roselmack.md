@@ -20,6 +20,12 @@ indice_6 :
   - a animé Sept à Huit
 questions:
  - Depuis 2006, quel journaliste présente l'émission télévisée dominicale "Sept à huit"?
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Journaliste français associé à un moment symbolique de l'histoire de TF1 et à plusieurs émissions d'information grand public."
 revue_claude: 2026-12-22

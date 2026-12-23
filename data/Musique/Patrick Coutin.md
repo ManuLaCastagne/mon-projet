@@ -22,6 +22,12 @@ indice_6 :
   - Influence new wave
 questions:
  - En 1981, quel chanteur évoque le plaisir qu'il prend à observer les filles ?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste surtout connu pour « J’aime regarder les filles », ce qui limite fortement le nombre de questions réutilisables."
 ---

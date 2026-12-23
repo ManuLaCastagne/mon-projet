@@ -18,6 +18,12 @@ indice_5 :
   - Fils de Pierre-Auguste Renoir
 indice_6 : 
   - La Bête humaine
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Auteur de La Grande Illusion et de La Règle du jeu, figure fondamentale du cinéma mondial et de l’histoire culturelle française."
 revue_claude: 2026-12-03

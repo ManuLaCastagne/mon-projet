@@ -22,6 +22,11 @@ indice_6 :
   - Lieu d'un hold-up
 questions:
  - En 1970, dans quel film de Jean-Pierre Melville, Alain Delon et Yves Montand dérobent-ils des bijoux chez un joaillier?
+realisateur:
+  - "[[Jean-Pierre Melville]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de Melville et du polar français, rentable grâce à son casting, son braquage muet, son style et son influence."
 revue_claude: 2026-12-15

@@ -22,6 +22,9 @@ indice_6 :
   - XIXe siècle
 questions:
  - En 1834, quel titre en forme de proverbe Alfred de Musset a-t-il donné à une pièce ?
+auteur:
+  - "[[Alfred de Musset]]"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pièce classique de Musset, souvent citée avec ses personnages et le romantisme, mais moins incontournable que les grands chefs-d’œuvre scolaires."
 revue_claude: 2026-12-04

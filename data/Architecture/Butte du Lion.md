@@ -5,6 +5,9 @@ location: 50.6784463,4.4048222
 tags:
   - Histoire
   - Bataille
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Monument associé à Waterloo et à l’histoire napoléonienne, classique dans les quiz francophones mais à angles limités."
 ---

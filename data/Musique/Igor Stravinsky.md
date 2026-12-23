@@ -25,6 +25,12 @@ indice_6:
   - Les Noces
 questions:
   - A quel compositeur Serge de Diaghilev a-t-il commandé la partition du ballet "L'Oiseau de feu"...
+nationalite:
+  - "Russie"
+  - "France"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur fondamental du XXe siècle, Stravinsky est omniprésent grâce au Sacre du printemps, au ballet, au modernisme, au néoclassicisme et à son parcours international."
 revue_claude: 2026-12-09

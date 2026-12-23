@@ -24,6 +24,9 @@ indice_6 :
   - Spree
 questions:
  - Quelle capitale européenne est desservie par l'aéroport de Tegel ?
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Capitale incontournable de l’Europe, centrale pour les questions sur la Prusse, le nazisme, la guerre froide, le Mur et la culture."
 ---

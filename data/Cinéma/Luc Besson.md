@@ -22,6 +22,12 @@ indice_6 :
   - connu pour Nikita
 questions:
  - En 2011, quel réalisateur relate le parcours politique de la femme birmane Aung San Suu Kyi dans "The Lady" ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur et producteur français associé à plusieurs succès populaires, à EuropaCorp et à des films très quizables."
 revue_claude: 2026-12-08

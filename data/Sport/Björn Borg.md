@@ -22,6 +22,11 @@ indice_6 :
   - Années 1970-1980
 questions:
  - Son fameux revers à deux mains lifté. Suédois vainqueur de 11 titres du Grand Chelem, surnommé Iceman.
+nationalite:
+  - "Suède"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Immense champion de tennis associé à Wimbledon, Roland-Garros et à une retraite précoce, avec de nombreux repères classiques."
 revue_claude: 2026-12-01

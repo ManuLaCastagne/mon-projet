@@ -24,6 +24,9 @@ indice_6 :
   - trekking
 questions:
  - Quelle région rocheuse et aride de Corse est située à l'ouest du golfe de Saint-Florent?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Site naturel corse intéressant pour le tourisme et la géographie française, mais rarement demandé en dehors de questions régionales."
 revue_claude: 2026-12-04

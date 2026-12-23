@@ -25,6 +25,9 @@ indice_6 :
   - vestige du 1er siècle avant J.-C.
 questions:
  - Au sommet du Mont Cavalier à Nîmes, quelle tour…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "La Tour Magne est un vestige romain significatif, mais nettement moins fréquent et transversal que les grands monuments antiques."
 revue_claude: 2026-12-19

@@ -20,6 +20,9 @@ indice_6 :
   - Maillot jaune
 questions:
  - En 2020 à Imola, quel cycliste devient le 9e...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Cycliste français très médiatisé, associé au Tour de France, aux classiques et à deux titres mondiaux récents."
 ---

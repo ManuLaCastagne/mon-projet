@@ -22,6 +22,11 @@ indice_6 :
   - expatriés américains
 questions:
  - Quel ouvrage d'Ernest Hemingway, paru...
+auteur:
+  - "[[Ernest Hemingway]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Récit très connu d’Hemingway, utile pour la littérature américaine, Paris et la vie intellectuelle des années 1920."
 revue_claude: 2026-12-20

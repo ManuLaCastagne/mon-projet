@@ -20,6 +20,9 @@ indice_5:
   - Aldeburgh
 indice_6:
   - Sutton Hoo
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comté anglais réel mais secondaire, dont les références culturelles et historiques restent assez limitées."
 revue_claude: 2026-12-09

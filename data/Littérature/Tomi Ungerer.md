@@ -22,6 +22,13 @@ indice_6 :
   - auteur et dessinateur engagé
 questions:
  - Quel écrivain alsacien a écrit "Maître des Brumes" et "Trois Brigands" ?
+nationalite:
+  - "France"
+  - "Irlande"
+metier:
+  - "illustrateur"
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Illustrateur alsacien reconnu internationalement, utile pour la littérature jeunesse, l'illustration satirique, Jean de la Lune et la culture strasbourgeoise."
 revue_claude: 2026-12-20

@@ -23,6 +23,10 @@ indice_6 :
   - LHOOQ
 questions:
  - En 1919, quel artiste d'avant-garde réalise une version de la Joconde à laquelle il ajoute malicieusement une petite barbe ?
+nationalite:
+  - "France"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Duchamp est central pour comprendre l’art moderne et contemporain, avec des entrées multiples sur les ready-mades, le dadaïsme et l’avant-garde."
 revue_claude: 2026-12-23

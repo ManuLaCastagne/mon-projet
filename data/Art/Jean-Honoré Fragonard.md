@@ -23,6 +23,11 @@ indice_6 :
   - scènes galantes
 questions:
  - A quel peintre du XVIIIe siècle, spécialiste des scènes galantes, doit-on les tableaux "Le Baiser à la dérobée" et "La Lettre d'amour" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fragonard est un repère classique du rococo français, notamment par L’Escarpolette, Le Verrou, Boucher et les scènes galantes."
 revue_claude: 2026-12-23

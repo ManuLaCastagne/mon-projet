@@ -20,6 +20,9 @@ indice_5 :
   - artistes indépendants
 indice_6 : 
   - plateforme française
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Entreprise française emblématique du streaming, utile pour des questions sur l’économie numérique et l’industrie musicale, mais encore peu transversale."
 revue_claude: 2026-12-19

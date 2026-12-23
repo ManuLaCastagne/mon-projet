@@ -25,6 +25,9 @@ indice_6 :
   - randonnée populaire
 questions:
  - Massif volcanique de 3071 m de haut, proche du Gros Morne et du grand Bénare, je suis entouré de 3 vastes cirques  Cilaos, Salazie et Mafate.  Au centre ouest d'une île de l'océan Indien...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Point culminant de La Réunion, ce sommet fournit quelques repères géographiques mais demeure peu fréquent dans les quiz généralistes."
 ---

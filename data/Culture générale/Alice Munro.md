@@ -5,6 +5,9 @@ tags:
   - Canada
   - Nobel
 date: 2013
+nationalite:
+  - "Canada"
+identite: a_verifier
 ---
 
 ###### Questions

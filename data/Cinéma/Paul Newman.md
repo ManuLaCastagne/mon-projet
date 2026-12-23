@@ -18,6 +18,11 @@ indice_5 :
   - Road to Perdition
 indice_6 : 
   - L'Héritière
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Immense acteur américain associé à de nombreux classiques, à l'Oscar, à la philanthropie et au sport automobile, offrant un excellent rendement de mémorisation."
 revue_claude: 2026-12-09

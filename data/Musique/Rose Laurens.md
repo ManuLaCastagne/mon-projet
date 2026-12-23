@@ -22,6 +22,11 @@ indice_6 :
   - groupe Sandrose
 questions:
  - En 1982, qui chante "Africa" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Rose Laurens est surtout retenue pour le succès d’« Africa », ce qui limite le nombre de questions réellement possibles."
 revue_claude: 2026-11-26

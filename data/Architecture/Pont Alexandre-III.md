@@ -21,6 +21,9 @@ indice_5:
   - exposition universelle
 indice_6:
   - sculptures allégoriques
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: Pont parisien très reconnaissable par l'Exposition de 1900, l'alliance franco-russe et ses ornements monumentaux.
 ---

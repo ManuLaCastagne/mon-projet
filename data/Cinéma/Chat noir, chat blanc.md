@@ -22,6 +22,11 @@ indice_6 :
   - film de 1998
 questions:
  - En 1998, quel film magnifique d'Emir Kusturica a pour héros est un gitan ?
+realisateur:
+  - "[[Emir Kusturica]]"
+pays:
+  - "Serbie"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film connu de Kusturica dans les cercles cinéphiles, avec quelques questions sur son réalisateur, ses récompenses et sa musique."
 revue_claude: 2026-12-16

@@ -22,6 +22,9 @@ indice_5 :
   - Boucle nationale des musées
 indice_6 : 
   - Esplanade de Carlisle Bay
+pays:
+  - "Barbade"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Bridgetown est une capitale caribéenne classique, associée à la Barbade, au patrimoine colonial et à Rihanna."
 revue_claude: 2026-11-25

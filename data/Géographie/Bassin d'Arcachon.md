@@ -24,6 +24,9 @@ indice_6 :
   - Ville d'Arcachon
 questions:
  - 170km2 à marée haute et 60km2 à marée basse. Abritant l'Ile aux Oiseaux, je suis partiellement fermé par la flèche sableuse...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Site naturel et touristique français connu pour ses paysages et ses cabanes, mais d’importance quiz modérée."
 revue_claude: 2026-11-25

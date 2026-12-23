@@ -22,6 +22,11 @@ indice_6 :
   - Un Justicier dans la ville
 questions:
  - Interprète de l'homme à l'harmonica dans "Il était une fois dans l'Ouest" disparu en 2003…
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Star populaire du cinéma d’action et du western, identifiable par Death Wish et quelques classiques, avec une portée culturelle limitée."
 revue_claude: 2026-12-03

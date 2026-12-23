@@ -20,6 +20,9 @@ indice_6 :
   - La Chanson de Roland
 questions:
  - Quel col pyrénéen, situé en...
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Épisode médiéval célèbre par la Chanson de Roland, permettant des liens entre Charlemagne, les Vascons et la littérature épique."
 revue_claude: 2026-12-11

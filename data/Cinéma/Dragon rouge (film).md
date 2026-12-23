@@ -22,6 +22,9 @@ indice_6 :
   - roman de Thomas Harris
 questions:
  - Quel film tiré d'un roman de Thomas Harris est une préquelle de Le Silence des agneaux ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Thriller connu grâce à Hannibal Lecter et Thomas Harris, mais nettement moins incontournable que Le Silence des agneaux."
 revue_claude: 2026-12-16

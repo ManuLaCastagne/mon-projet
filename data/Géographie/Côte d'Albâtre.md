@@ -24,6 +24,9 @@ indice_6:
   - Pays de Caux
 questions:
   - Quelle variété de gypse a donné son nom à la côte bordée de falaises blanches longeant les ports de Fécamp et Saint-Valéry-en-Caux ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Littoral normand associé aux falaises d’Étretat et à la géographie côtière, mais moins fréquent que les sites précis qu’il englobe."
 revue_claude: 2026-12-18

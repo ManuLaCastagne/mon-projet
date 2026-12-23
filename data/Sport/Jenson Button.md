@@ -18,6 +18,11 @@ indice_5 :
   - Grand Prix de Hongrie 2006
 indice_6 : 
   - GP de Belgique 2012
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Champion britannique de Formule 1 assez connu, mais principalement exploitable dans le cadre de l’automobile."
 ---

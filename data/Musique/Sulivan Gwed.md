@@ -20,6 +20,12 @@ indice_5 :
   - plus de 1 million d'abonnés
 indice_6 : 
   - nom de famille Gwed
+nationalite:
+  - "France"
+metier:
+  - "influenceur"
+  - "vidéaste web"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Créateur de contenu très spécialisé et contemporain, offrant peu de chances d'apparition dans un quiz généraliste."
 revue_claude: 2026-11-26

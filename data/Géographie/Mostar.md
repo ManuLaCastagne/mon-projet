@@ -24,6 +24,9 @@ indice_6 :
   - patrimoine mondial de l'UNESCO
 questions:
  - En 1993, quel pont situé dans une ville de Bosnie-Herzégovine a été détruit...
+pays:
+  - "Bosnie-Herzégovine"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Ville fortement associée au Stari Most, à l’Empire ottoman et à la guerre de Bosnie, ce qui la rend très exploitable."
 revue_claude: 2026-11-25

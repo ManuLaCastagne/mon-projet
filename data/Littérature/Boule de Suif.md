@@ -22,6 +22,9 @@ indice_6 :
   - sacrifice d'une prostituée
 questions:
  - Dans quelle nouvelle de Maupassant se déroulant durant la guerre franco-allemande les passagers d'une diligence descendent-ils à l'hôtel du Commerce ?
+auteur:
+  - "[[Guy de Maupassant]]"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nouvelle emblématique de Maupassant, utile pour le naturalisme, la guerre de 1870, Les Soirées de Médan et la critique sociale."
 revue_claude: 2026-11-26

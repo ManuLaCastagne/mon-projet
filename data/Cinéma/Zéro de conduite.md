@@ -22,6 +22,9 @@ indice_6 :
   - pensionnat
 questions:
  - Radicale de toute autorité par la jeunesse. Moyen métrage de Jean Vigo mettant en scène des adolescents se rebellant contre les responsables d'un collège provincial.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Œuvre importante de Jean Vigo et du cinéma français, régulièrement citée pour sa censure, sa rébellion et son influence sur la Nouvelle Vague."
 ---

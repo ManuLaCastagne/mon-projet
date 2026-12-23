@@ -18,6 +18,12 @@ indice_5 :
   - a travaillé pour LCI
 indice_6 : 
   - né en 1964
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Ancien présentateur du journal de France 2, régulièrement interrogé à travers l’actualité, les médias et les émissions politiques."
 revue_claude: 2026-12-22

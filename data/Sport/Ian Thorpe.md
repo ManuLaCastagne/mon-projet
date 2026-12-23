@@ -20,6 +20,11 @@ indice_6 :
   - Championnat du monde
 questions:
  - Quel ancien sportif australien, surnommé Thorpedo, est le nageur ayant remporté...
+nationalite:
+  - "Australie"
+metier:
+  - "nageur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand nageur olympique identifiable, Ian Thorpe fournit plusieurs questions classiques de natation mais demeure spécialisé."
 ---

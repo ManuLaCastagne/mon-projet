@@ -20,6 +20,13 @@ indice_5 :
   - science-fiction
 indice_6 : 
   - exploration sous-marine
+nationalite:
+  - "Canada"
+  - "Nouvelle-Zélande"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Réalisateur de Titanic, Avatar et Terminator, extrêmement rentable grâce à ses records, ses innovations et ses collaborations."
 revue_claude: 2026-12-14

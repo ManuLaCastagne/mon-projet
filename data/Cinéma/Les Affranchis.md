@@ -20,6 +20,11 @@ indice_5 :
   - années 1990
 indice_6 : 
   - Joe Pesci
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur de Scorsese, très rentable grâce à ses acteurs, ses récompenses, la mafia et son statut de classique du cinéma."
 revue_claude: 2026-12-15

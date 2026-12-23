@@ -23,6 +23,9 @@ indice_6 :
   - 30 mètres de haut
 questions:
  - Construit en blocs de grès, orné de 30 statues représentant des saints, je relie par 16 arches 2 rives. Pont de Prague nommé en l'honneur du roi qui me fit  construire dès 1357.
+pays:
+  - "Tchéquie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Monument emblématique de Prague, exploitable par l'histoire de Charles IV, le gothique, les statues et le tourisme européen."
 revue_claude: 2026-12-07

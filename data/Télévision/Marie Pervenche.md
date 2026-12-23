@@ -20,6 +20,9 @@ indice_6 :
   - humour et quiproquos
 questions:
  - Comprenant dans mon premier générique les mots "un papillon par-ci, par-là dans le vent", je raconte les aventures d'une employée de la préfecture de police de Paris. Série dans laquelle Danièle Evenou...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Série française nostalgique, identifiable par un public averti mais assez rarement interrogée hors des quiz sur la télévision des années 1980."
 revue_claude: 2026-11-30

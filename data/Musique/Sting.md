@@ -22,6 +22,12 @@ indice_6 :
   - chanteur britannique
 questions:
  - En 2015, quel chanteur britannique connaît le succès en interprétant en duo avec Mylène Farmer une nouvelle version du titre "Stolen car"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "bassiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Sting est une figure internationale incontournable, exploitable par The Police, sa carrière solo, ses tubes et ses engagements culturels."
 revue_claude: 2026-12-09

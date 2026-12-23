@@ -22,6 +22,9 @@ indice_6 :
   - Dolores Van Cartier
 questions:
  - Film dans lequel W.Goldberg, chargée de la chorale de l'établissement religieux, lui donne un nouvel élan. Elle apporte tout plein d'énergie aux religieuses.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie musicale très populaire associée à Whoopi Goldberg, à des chansons connues et à une suite, donc fréquemment exploitable."
 revue_claude: 2026-12-15

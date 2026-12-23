@@ -22,6 +22,9 @@ indice_5 :
   - Asie centrale
 indice_6 : 
   - architecture moderne
+pays:
+  - "Kazakhstan"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Capitale du Kazakhstan souvent interrogée via ses changements de nom et son statut politique, mais peu riche en angles indépendants."
 ---

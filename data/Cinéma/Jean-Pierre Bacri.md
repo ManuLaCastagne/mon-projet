@@ -20,6 +20,12 @@ indice_5:
   - César du meilleur scénario
 indice_6:
   - Un certain regard sur la société
+nationalite:
+  - "France"
+metier:
+  - "scénariste"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Acteur et scénariste central de la comédie dramatique française, notamment grâce à ses collaborations avec Agnès Jaoui."
 revue_claude: 2026-11-24

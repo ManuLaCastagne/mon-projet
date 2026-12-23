@@ -22,6 +22,12 @@ indice_6 :
   - Philosophie du concept
 questions:
  - A quel philosophe doit-on les ouvrages "L'Anti-Oedipe" en 1972 et "Nietzsche et la philosophie"...
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Philosophe majeur du XXe siècle, régulièrement interrogé via Guattari, l'Oulipo philosophique, le cinéma et ses concepts, mais exigeant à mémoriser."
 revue_claude: 2026-12-20

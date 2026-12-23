@@ -22,6 +22,13 @@ indice_6 :
   - Romancier et essayiste
 questions:
  - Qui se déroule dans un collège paramilitaire, qui me valut la notoriété.  Me racontant en partie dans "La Tante Julia et le scribrouillard", prix Nobel en 2010, je suis...
+nationalite:
+  - "Pérou"
+  - "Espagne"
+metier:
+  - "romancier"
+  - "essayiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grand écrivain mondial, utile pour le prix Nobel, le boom latino-américain, la politique péruvienne, la francophonie et de nombreuses œuvres."
 revue_claude: 2026-12-20

@@ -19,6 +19,11 @@ indice_5 :
   - Ligue des Champions
 indice_6 : 
   - Al-Ittihad
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Star française du football mondial, présente dans de nombreuses questions sur le Real Madrid, les Bleus, le Ballon d’or et les controverses."
 ---

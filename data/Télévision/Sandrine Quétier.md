@@ -18,6 +18,11 @@ indice_5 :
   - Ninja Warrior
 indice_6 : 
   - télévision
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice française bien connue du public télévisuel, mais rarement interrogée en dehors de ses émissions les plus populaires."
 revue_claude: 2026-11-30

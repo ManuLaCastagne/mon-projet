@@ -18,6 +18,12 @@ indice_5:
   - Mohamed Ali
 indice_6:
   - Canal+
+nationalite:
+  - "France"
+metier:
+  - "boxeur"
+  - "consultant"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Boxeur français connu pour ses combats contre Carlos Monzón et sa carrière médiatique, Bouttier reste relativement périphérique."
 ---

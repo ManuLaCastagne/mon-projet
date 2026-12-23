@@ -22,6 +22,9 @@ indice_6 :
   - Wehrmacht
 questions:
  - Récit de Vercors traitant du silence…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Récit majeur de la Résistance et de la littérature française, souvent associé à Vercors, à l’Occupation et aux Éditions de Minuit."
 revue_claude: 2026-12-04

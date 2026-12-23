@@ -19,6 +19,12 @@ indice_5:
   - Star Wars
 indice_6:
   - acteur américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "charpentier"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Acteur incontournable grâce à Han Solo et Indiana Jones, avec une carrière offrant un très grand nombre de questions indépendantes."
 ---

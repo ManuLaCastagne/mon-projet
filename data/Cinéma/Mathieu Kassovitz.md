@@ -18,6 +18,12 @@ indice_5 :
   - Vincent Cassel
 indice_6 : 
   - Festival de Cannes
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure importante du cinéma français grâce à La Haine, ses rôles d’acteur et plusieurs réalisations marquantes."
 revue_claude: 2026-12-15

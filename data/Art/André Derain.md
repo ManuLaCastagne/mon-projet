@@ -23,6 +23,12 @@ indice_6 :
   - influence du cubisme
 questions:
  - A quel peintre fauviste doit-on le modèle blond conservé à l'Orangerie de Paris ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Cofondateur du fauvisme, il offre plusieurs liens utiles avec Matisse, les Ballets russes, la sculpture et l’histoire de l’art moderne."
 revue_claude: 2026-12-10

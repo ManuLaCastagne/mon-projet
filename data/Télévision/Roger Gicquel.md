@@ -20,6 +20,12 @@ indice_6 :
   - emblématique phrase d'ouverture
 questions:
  - Le journaliste qui est resté célèbre pour avoir ouvert le journal télévisé, en février 76, avec les mots  "La France a peur"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Présentateur historique de TF1 retenu notamment pour la formule « La France a peur », avec des angles surtout médiatiques et historiques."
 revue_claude: 2026-12-10

@@ -25,6 +25,9 @@ indice_6 :
   - mer Baltique
 questions:
  - Quel cours d'eau, unique fleuve entièrement polonais, passant à Cracovie et Varsovie, rejoint la Baltique dans le golfe de Gdansk ?
+pays:
+  - "Pologne"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Principal fleuve de Pologne, utile pour situer Cracovie, Varsovie, la Baltique et l’histoire géographique du pays."
 ---

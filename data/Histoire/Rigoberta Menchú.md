@@ -22,6 +22,11 @@ indice_6 :
   - candidate à la présidentielle de 2007
 questions:
  - En 1992, quelle femme politique guatémaltèque, militant pour les droits des populations indigènes de son pays, a reçu le prix Nobel de la paix?
+nationalite:
+  - "Guatemala"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel de la paix et figure des peuples autochtones, connue surtout à travers l’histoire contemporaine de l’Amérique latine."
 revue_claude: 2026-12-01

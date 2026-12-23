@@ -18,6 +18,12 @@ indice_5:
   - Recherche en physique théorique
 indice_6:
   - Contributions à la science
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "botaniste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Botaniste surtout retenu pour le genre Gardenia, avec une présence très rare dans les quiz généralistes."
 ---

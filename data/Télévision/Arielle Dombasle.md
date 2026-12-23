@@ -20,6 +20,13 @@ indice_6 :
   - Danse avec les stars
 questions:
  - En 1993, quelle actrice portait une robe rose pâle très décolletée dans le dos lorsqu'elle s'est unie à Bernard-Henri Lévy?
+nationalite:
+  - "États-Unis"
+  - "France"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Personnalité médiatique connue pour ses activités de comédienne, chanteuse et jurée, mais peu centrale dans la culture générale."
 revue_claude: 2026-11-30

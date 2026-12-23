@@ -20,6 +20,11 @@ indice_5 :
   - enquête judiciaire
 indice_6 : 
   - vie privée dévoilée
+realisateur:
+  - "[[Justine Triet]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Palme d’or récente et film français marquant, fréquemment associé à Justine Triet, au procès et à ses récompenses."
 revue_claude: 2026-12-15

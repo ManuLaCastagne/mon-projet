@@ -20,6 +20,12 @@ indice_5:
   - Mystic River
 indice_6:
   - réalisateur et acteur
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables.
 revue_claude: 2026-12-15

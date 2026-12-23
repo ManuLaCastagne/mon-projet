@@ -18,6 +18,11 @@ indice_5 :
   - Russie impériale
 indice_6 : 
   - Natache Rostov
+auteur:
+  - "[[Léon Tolstoï]]"
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre mondial de Tolstoï, mobilisable en littérature, histoire, Russie, guerres napoléoniennes et culture artistique."
 revue_claude: 2026-12-09

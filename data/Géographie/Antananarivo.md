@@ -24,6 +24,9 @@ indice_6:
   - Lac Anosy
 questions:
   - Quelle ville située sur le plateau d'Imerina est la capitale de Madagascar ?
+pays:
+  - "Madagascar"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Capitale de Madagascar utile pour les capitales, l’histoire malgache et la géographie de l’océan Indien, mais peu transversale."
 revue_claude: 2026-11-25

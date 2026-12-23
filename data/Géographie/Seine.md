@@ -24,6 +24,9 @@ indice_6 :
   - Île-de-France
 questions:
  - Quel fleuve drainant la majeure partie du bassin parisien naît sur le plateau de Langres ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Fleuve français incontournable, au centre de questions sur Paris, l'histoire, la littérature, l'art, les transports et la géographie nationale."
 ---

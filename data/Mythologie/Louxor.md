@@ -18,6 +18,9 @@ indice_6 :
   - Sphinx
 questions:
  - Quelle ville d'Egypte, sur la rive Est du Nil, occupe l'emplacement du faubourg méridional de la Thèbes des pharaons ?
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louxor est une référence majeure de l’Égypte antique, associée aux temples, à Thèbes, aux pharaons et aux fêtes religieuses."
 revue_claude: 2026-12-02

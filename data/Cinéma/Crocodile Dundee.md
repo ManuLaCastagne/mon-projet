@@ -22,6 +22,9 @@ indice_6 :
   - Mick Dundee
 questions:
  - En 1987, quelle comédie met en scène Paul Hogan dans le rôle d'un aventurier du bush australien ?
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie d'aventure très populaire, retenue pour Paul Hogan, son couteau culte, son succès et ses scènes emblématiques."
 revue_claude: 2026-12-15

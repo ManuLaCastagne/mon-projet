@@ -22,6 +22,12 @@ indice_6 :
   - maîtrise du répertoire romantique
 questions:
  - Quelle femme pianiste, née à Buenos Aires en 1941, devient célèbre avec l'enregistrement du 3e concerto de Prokofiev avec Claudio Abbado?
+nationalite:
+  - "Argentine"
+  - "Suisse"
+metier:
+  - "pianiste classique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande pianiste classique, fréquemment citée dans les questions musicales spécialisées, avec des liens utiles vers Chopin et le piano moderne."
 revue_claude: 2026-12-09

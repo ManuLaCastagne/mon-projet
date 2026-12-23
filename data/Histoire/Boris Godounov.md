@@ -20,6 +20,9 @@ indice_6 :
   - 1598-1605
 questions:
  - Histoire, en 1598,  quel beau-frère du tsar Fiodor Ier se fit proclamer tsar à la mort de son proche  parent qui n'avait plus d'héritier légitime ?
+nationalite:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Tsar lié au Temps des Troubles et à un opéra célèbre, mais figure moins centrale que les grands souverains russes."
 revue_claude: 2026-12-11

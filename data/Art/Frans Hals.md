@@ -23,6 +23,11 @@ indice_6 :
   - tableau La Bohémienne
 questions:
  - A quel peintre néerlandais, né en 1580 doit-on les oeuvres "La Bohémienne" et "Le Buveur de bière"?
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Frans Hals est un grand portraitiste du Siècle d'or néerlandais, mais ses questions restent principalement centrées sur la peinture baroque."
 revue_claude: 2026-12-10

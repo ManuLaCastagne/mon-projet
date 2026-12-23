@@ -18,6 +18,11 @@ indice_5 :
   - Les Tribulations d'une caissière
 indice_6 : 
   - Mademoiselle Chambon
+nationalite:
+  - "Belgique"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Actrice récompensée et liée à quelques films français connus, mais sa présence dans la culture générale reste limitée."
 revue_claude: 2026-12-16

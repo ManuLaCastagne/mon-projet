@@ -23,6 +23,9 @@ indice_6 :
   - patrimoine mondial de l'UNESCO
 questions:
  - Je suis doté d'une ornementation dans le style manuélin. Monument de Lisbonne...
+pays:
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Monument emblématique de Lisbonne et des Grandes Découvertes, associé au style manuélin, à Manuel Ier et à Vasco de Gama."
 ---

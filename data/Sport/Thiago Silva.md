@@ -20,6 +20,12 @@ indice_6 :
   - Maracanã
 questions:
  - Doté d'un excellent sens du placement et d'une détente remarquable, très fort dans les duels, ce qui m'a valu le surnom de "O Monstro",  j'ai porté plus de 90 fois le maillot du Brésil. Septuple...
+nationalite:
+  - "Brésil"
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Défenseur international et ancien capitaine du Brésil, régulièrement cité en football, mais sans transversalité exceptionnelle."
 ---

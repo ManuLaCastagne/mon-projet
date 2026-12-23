@@ -20,6 +20,9 @@ indice_6 :
   - Médailles
 questions:
  - En 2015, un an après son titre mondial sur route, quelle cycliste française remporte...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Championne française de premier plan, utile pour les questions sur le cyclisme féminin et les titres mondiaux multisports."
 ---

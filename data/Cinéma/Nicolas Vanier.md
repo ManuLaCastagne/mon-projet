@@ -23,6 +23,12 @@ indice_6 :
   - adaptation de romans
 questions:
  - A quel aventurier, écrivain et réalisateur, portant un nom de métier lié à la fabrication d'objets tressés...
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Réalisateur-aventurier français reconnaissable par ses films animaliers et ses expéditions, mais d’importance et de fréquence limitées."
 revue_claude: 2026-12-16

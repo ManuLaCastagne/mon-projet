@@ -20,6 +20,11 @@ indice_5 :
   - Les Grandes Gueules
 indice_6 : 
   - Jean-Paul Belmondo
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur français important grâce au Vieux Fusil, aux Aventuriers et à son Oscar, avec une présence régulière mais non centrale dans les quiz."
 revue_claude: 2026-12-15

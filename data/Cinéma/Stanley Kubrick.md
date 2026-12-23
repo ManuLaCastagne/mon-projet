@@ -20,6 +20,13 @@ indice_5 :
   - réalisateur visionnaire
 indice_6 : 
   - perfectionnisme légendaire
+nationalite:
+  - "États-Unis"
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cinéaste mondialement reconnu, auteur de plusieurs œuvres canoniques couvrant la science-fiction, l’horreur, la guerre et la satire."
 revue_claude: 2026-12-07

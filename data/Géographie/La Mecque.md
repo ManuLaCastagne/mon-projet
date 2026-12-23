@@ -19,6 +19,9 @@ indice_5:
   - Quraysh
 indice_6:
   - Hijaz
+pays:
+  - "Arabie saoudite"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Centre spirituel majeur de l’islam et lieu de la Kaaba, La Mecque est une référence religieuse et historique absolument incontournable."
 revue_claude: 2026-11-24

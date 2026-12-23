@@ -21,6 +21,9 @@ indice_5 :
   - Manège de prières
 indice_6 : 
   - Festival de danse Tshechu
+pays:
+  - "Bhoutan"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Bhoutan souvent utilisée dans les questions de capitales atypiques, d'Himalaya et de particularités urbaines."
 ---

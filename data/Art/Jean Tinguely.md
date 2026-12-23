@@ -23,6 +23,12 @@ indice_6:
   - Ironie et humour
 questions:
   - Avec des machines délirantes dépourvues de toutes fonctions. Auteur avec ma femme, Niki de St-Phalle, de la fontaine Stravinsky près du centre Pompidou. Henri et Aurélien cherchent.
+nationalite:
+  - "Suisse"
+metier:
+  - "sculpteur"
+  - "cinétique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Tinguely relie art cinétique, Nouveau Réalisme, machines, performances et œuvres monumentales, avec une présence régulière mais non incontournable."
 revue_claude: 2026-12-23

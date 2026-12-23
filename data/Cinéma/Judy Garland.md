@@ -18,6 +18,12 @@ indice_5 :
   - A Star Is Born
 indice_6 : 
   - Dorothy Gale
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Judy Garland est une icône de Hollywood, du Magicien d'Oz, de la chanson et des comédies musicales, avec une rentabilité exceptionnelle."
 ---

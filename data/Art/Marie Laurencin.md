@@ -23,6 +23,12 @@ indice_6 :
   - couleurs pastel
 questions:
  - Quelle peintre, amie de Guillaume Apollinaire, le représenta à l'aquarelle avec ses amis ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "artiste peintre"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Artiste française importante du début du XXe siècle, mais moins fréquemment interrogée que les grandes figures de l’impressionnisme et du cubisme."
 revue_claude: 2026-12-01

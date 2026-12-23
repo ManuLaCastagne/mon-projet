@@ -22,6 +22,11 @@ indice_6 :
   - nain
 questions:
  - Quel acteur français, à l'affiche de "L'homme au pistolet d'or" a également incarné le personnage de Tattoo dans la série "L'île fantastique"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Acteur surtout associé à quelques rôles cultes, mais sa présence dans les quiz généralistes reste occasionnelle."
 revue_claude: 2026-11-24

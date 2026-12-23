@@ -20,6 +20,12 @@ indice_5 :
   - Interprète de James Bond
 indice_6 : 
   - Collaborateur fréquent d'Arnaud Desplechin
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Acteur-réalisateur français identifiable par quelques films prestigieux, les César et James Bond."
 revue_claude: 2026-12-16

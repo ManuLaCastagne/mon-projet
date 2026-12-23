@@ -18,6 +18,11 @@ indice_5 :
   - traduction de la Bible en allemand
 indice_6 : 
   - excommunication par l'Église catholique
+nationalite:
+  - "Allemagne"
+metier:
+  - "théologien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Père de la Réforme protestante, il est incontournable pour l’histoire religieuse, politique, européenne, linguistique et intellectuelle."
 ---

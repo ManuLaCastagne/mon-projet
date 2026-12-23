@@ -22,6 +22,12 @@ indice_6 :
   - Le Juif errant
 questions:
  - Qui a écrit "Les Mystères de Paris" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur classique du XIXe siècle associé aux romans-feuilletons, aux Mystères de Paris et aux débats sociaux, régulièrement mobilisable en littérature."
 revue_claude: 2026-11-30

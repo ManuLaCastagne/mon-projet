@@ -20,6 +20,9 @@ indice_6 :
   - Françoise Verny
 questions:
  - Quelle série télé des années 70, tirée d'une oeuvre d'Elisabeth Barbier, nous racontait les aventures de la famille Vernet?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Feuilleton historique français reconnu par une génération de téléspectateurs, mais aujourd’hui peu fréquent dans les quiz."
 ---

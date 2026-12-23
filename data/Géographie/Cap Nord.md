@@ -24,6 +24,9 @@ indice_6 :
   - Route E69
 questions:
  - Quel promontoire de Norvèges situé dans le Finnmark est le point le plus septentrional d'Europe ?
+pays:
+  - "Norvège"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Site touristique norvégien connu pour sa position septentrionale, mais souvent confondu et relativement peu polyvalent."
 revue_claude: 2026-12-18

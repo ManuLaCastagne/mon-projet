@@ -20,6 +20,11 @@ indice_6 :
   - célèbre pour son rôle sur TF1
 questions:
  - Jusqu'en 2018, il y a 2 ans, quelle animatrice a présenté le jeu "Le grand concours" qui réunissait...
+nationalite:
+  - "France"
+metier:
+  - "animatrice de télévision"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice connue de plusieurs programmes, sans constituer une référence majeure de culture générale."
 revue_claude: 2026-12-22

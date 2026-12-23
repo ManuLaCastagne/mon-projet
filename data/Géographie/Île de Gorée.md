@@ -24,6 +24,9 @@ indice_6 :
   - petite superficie
 questions:
  - Quelle île, fermant la rade de Dakar, a été inscrite au patrimoine mondial de l'Unesco en mémoire de son passé d'ancien centre de la traite d'esclaves ?
+pays:
+  - "Sénégal"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Lieu majeur de mémoire de la traite atlantique, régulièrement associé à Dakar, à l’UNESCO et à l’histoire africaine."
 revue_claude: 2026-12-18

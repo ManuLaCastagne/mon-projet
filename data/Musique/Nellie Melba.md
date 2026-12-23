@@ -20,6 +20,12 @@ indice_5:
   - Née en 1861
 indice_6:
   - Nom de scène tiré de Melbourne
+nationalite:
+  - "Australie"
+metier:
+  - "chanteuse"
+  - "musicienne"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Cantatrice australienne surtout rentable pour la Pêche Melba et quelques jalons de l’histoire de l’enregistrement et de l’opéra."
 ---

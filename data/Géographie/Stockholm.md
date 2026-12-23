@@ -22,6 +22,9 @@ indice_5 :
   - ABBA
 indice_6 : 
   - Scandinavie
+pays:
+  - "Suède"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Capitale très connue, associée aux prix Nobel, aux Jeux olympiques, à la Suède et à de nombreux repères culturels."
 ---

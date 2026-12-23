@@ -22,6 +22,11 @@ indice_6 :
   - adaptation de bande dessinée
 questions:
  - En 2020, dans quel film d'animation de Joann Sfar, adapté d'une de ses séries de BD, un fantôme devient l'ami d'un petit garçon qui s'appelle Michel ?
+realisateur:
+  - "[[Joann Sfar]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Film d'animation identifiable grâce à Joann Sfar, mais sa diffusion et son importance restent limitées dans la culture générale."
 revue_claude: 2026-12-17

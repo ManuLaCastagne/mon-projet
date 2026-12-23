@@ -18,6 +18,11 @@ indice_5:
   - Césars 2013
 indice_6:
   - Adaptation de Craig Davidson
+realisateur:
+  - "[[Jacques Audiard]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film reconnu de Jacques Audiard et de Marion Cotillard, mais qui reste une référence relativement spécialisée du cinéma récent."
 revue_claude: 2026-12-16

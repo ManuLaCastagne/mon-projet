@@ -21,6 +21,12 @@ indice_6:
   - aquarelle et huile sur toile
 questions:
   - En 1746, quel peintre anglais se représente avec sa femme, assis sur un banc, dans "Conversation dans un parc"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "portraitiste"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Gainsborough est un grand peintre britannique, utile pour les portraits, les paysages, la Royal Academy et quelques œuvres célèbres."
 revue_claude: 2026-12-23

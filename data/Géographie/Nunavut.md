@@ -21,6 +21,9 @@ indice_5:
   - Auyuittuq National Park
 indice_6:
   - Baffin Island
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: Vaste territoire canadien associé aux Inuits, à l'Arctique et à l'autonomie autochtone, mais peu fréquent dans les quiz généralistes.
 revue_claude: 2026-12-18

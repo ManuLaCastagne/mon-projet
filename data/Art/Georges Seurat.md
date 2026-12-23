@@ -23,6 +23,11 @@ indice_6 :
   - célébrité posthume
 questions:
  - Quel peintre pointilliste réalisait des esquisses en plein air le matin avant de peindre en atelier "Un dimanche après-midi à la Grande Jatte"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Seurat est le principal repère du pointillisme et de la division des couleurs, avec une œuvre emblématique facilement mobilisable en quiz."
 revue_claude: 2026-12-23

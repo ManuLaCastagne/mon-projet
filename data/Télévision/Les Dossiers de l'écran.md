@@ -18,6 +18,9 @@ indice_5 :
   - dossiers thématiques
 indice_6 : 
   - service public français
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande émission française associée à l'histoire de la télévision et aux débats de société, avec plusieurs animateurs et thèmes mémorables."
 revue_claude: 2026-12-22

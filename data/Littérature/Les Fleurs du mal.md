@@ -22,6 +22,11 @@ indice_6 :
   - symbolisme
 questions:
  - Au lecteur, je suis divisé en 6 parties appelées notamment "Tableaux parisiens" et "Spleen et idéal". Recueil de poèmes...
+auteur:
+  - "[[Charles Baudelaire]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Recueil fondamental de Baudelaire, incontournable pour la poésie française, le symbolisme, le spleen, la modernité et la censure."
 ---

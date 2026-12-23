@@ -21,6 +21,9 @@ indice_5:
   - Tour Baltia
 indice_6:
   - Ardenne
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Point culminant de la Belgique, utile pour une question de géographie nationale mais peu transversal."
 revue_claude: 2026-12-19

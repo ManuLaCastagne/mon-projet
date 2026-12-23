@@ -20,6 +20,11 @@ indice_5:
   - Golfe d'Aqaba
 indice_6:
   - biodiversité marine
+pays:
+  - "Érythrée"
+  - "Arabie saoudite"
+  - "Soudan"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Mer incontournable reliant Afrique et Arabie, associée à la Bible, au canal de Suez, au commerce et à la géopolitique."
 revue_claude: 2026-11-24

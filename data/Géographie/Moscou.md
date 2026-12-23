@@ -22,6 +22,9 @@ indice_5 :
   - métro moscovite
 indice_6 : 
   - rivière Moskova
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Capitale mondiale incontournable pour l’histoire russe, la politique, la guerre froide, l’architecture et la géographie."
 ---

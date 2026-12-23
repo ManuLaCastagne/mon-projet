@@ -21,6 +21,13 @@ indice_5:
   - Nouvelle Vague
 indice_6:
   - César d'honneur
+nationalite:
+  - "Belgique"
+  - "France"
+metier:
+  - "documentariste"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pionnière de la Nouvelle Vague et du documentaire, associée à plusieurs œuvres majeures et à une reconnaissance internationale."
 revue_claude: 2026-12-14

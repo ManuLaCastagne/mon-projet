@@ -21,6 +21,9 @@ indice_5:
   - Opéra Garnier
 indice_6:
   - Galeries Lafayette
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Quartier parisien principalement identifié par l’église de la Madeleine et quelques commerces, avec une portée quiz limitée."
 revue_claude: 2026-12-04

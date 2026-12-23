@@ -22,6 +22,11 @@ indice_6 :
   - Influence de la musique classique sur ses compositions
 questions:
  - A quel Bernard compositeur américain doit-on les musiques des films d'Alfred Hitchcock...
+nationalite:
+  - "États-Unis"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur de musiques de films, particulièrement rentable grâce à Hitchcock, Citizen Kane, Taxi Driver et la scène de la douche."
 revue_claude: 2026-12-14

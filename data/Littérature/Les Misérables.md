@@ -22,6 +22,11 @@ indice_6:
 questions:
   - Dans quel roman de Victor Hugo un ancien bagnard...
   - Dans quel roman de Victor Hugo Fantine tombée malade à force de misère, est la mère de la jeune Cosette ?
+auteur:
+  - "[[Victor Hugo]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Roman mondialement incontournable, exploitable en littérature, histoire, société, personnages, adaptations et comédie musicale."
 revue_claude: 2026-12-19

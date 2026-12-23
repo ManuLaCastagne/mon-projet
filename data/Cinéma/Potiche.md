@@ -20,6 +20,11 @@ indice_5:
   - femme au foyer
 indice_6:
   - usine de parapluies
+realisateur:
+  - "[[François Ozon]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de François Ozon régulièrement associé à Deneuve, Luchini, Depardieu et à l'émancipation féminine, sans être un classique incontournable."
 revue_claude: 2026-12-16

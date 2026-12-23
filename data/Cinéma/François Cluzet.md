@@ -22,6 +22,11 @@ indice_6 :
   - cinéma français
 questions:
  - En 1994, dans le film "L'enfer" de Chabrol, quel acteur joue Paul, le mari jaloux du personnage interprété par Emmanuelle Béart ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur français associé à Intouchables, à un César et à une filmographie variée, offrant plusieurs indices de quiz rentables."
 revue_claude: 2026-11-24

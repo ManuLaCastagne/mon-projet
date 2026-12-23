@@ -24,6 +24,11 @@ indice_6 :
   - nature sauvage
 questions:
  - En 1903, quel roman de Jack London a pour héros un chien de traîneau nommé Buck ?
+auteur:
+  - "[[Jack London]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman d’aventure très connu de Jack London, relié à la littérature américaine, au Klondike et au thème de la nature sauvage."
 verifie_cm034: "2026-11-25"

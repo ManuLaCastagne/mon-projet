@@ -20,6 +20,11 @@ indice_6 :
   - Voile
 questions:
  - Quel américain fut à l'origine du pas du patineur dans le ski de fond dans les années 80 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "fondeur"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Skieur américain pionnier du style libre, mais personnalité peu connue hors des amateurs de ski et de voile."
 revue_claude: 2026-12-12

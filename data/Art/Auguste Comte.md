@@ -23,6 +23,11 @@ indice_6 :
   - influence sur les intellectuels du XIXe siècle
 questions:
  - Quel philosophe à l'origine du positivisme...
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Fondateur du positivisme, il constitue une référence importante en philosophie, sociologie et histoire des idées, même si le lien avec l’art est secondaire."
 revue_claude: 2026-12-01

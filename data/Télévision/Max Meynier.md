@@ -20,6 +20,11 @@ indice_6 :
   - Carrière dans la chanson et la radio
 questions:
  - Quel animateur de radio disparu en 2006 animait "Les Routiers sont sympas" en nocturne ?
+nationalite:
+  - "France"
+metier:
+  - "animateur de radio"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Animateur populaire d'une génération précédente, principalement utile pour des questions nostalgiques de radio et de télévision."
 revue_claude: 2026-12-22

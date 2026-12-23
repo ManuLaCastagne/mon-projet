@@ -22,6 +22,12 @@ indice_6:
   - réalisateur américain célèbre
 questions:
   - Dans les années 1940, quel cinéaste américain réalise les comédies "La Vie est belle" et "Arsenic et vieilles dentelles" ?
+nationalite:
+  - "États-Unis"
+  - "Italie"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand réalisateur de l'âge d'or hollywoodien, associé à plusieurs classiques, aux Oscars et à un style de comédie reconnaissable."
 revue_claude: 2026-12-15

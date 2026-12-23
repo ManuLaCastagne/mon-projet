@@ -24,6 +24,9 @@ indice_6 :
   - châtaigniers
 questions:
  - Quelle partie de la bordure orientale du Massif central, entre l'Hérault et l'Ardèche, est associée à des apprêts comportant des marrons?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Massif français important pour l’agropastoralisme, le protestantisme, le parc national, le climat et les paysages cévenols."
 revue_claude: 2026-12-17

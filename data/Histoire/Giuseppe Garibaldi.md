@@ -20,6 +20,12 @@ indice_6 :
   - Unité italienne
 questions:
  - Lors d'une expédition menée en 1860, contre le royaume des Deux-Siciles, qui était le chef placé à la tête d'une troupe d'un millier de volontaires?
+nationalite:
+  - "Italie"
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Héros central de l'unification italienne, Garibaldi permet de répondre à des questions d'histoire politique, militaire, italienne et latino-américaine."
 ---

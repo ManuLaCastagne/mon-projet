@@ -24,6 +24,9 @@ indice_6 :
   - bains thermaux
 questions:
  - Quelle station thermale du Puy-de-Dôme, dans les monts Dore...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "La Bourboule est une station thermale française de notoriété limitée, principalement interrogée dans des questions locales ou touristiques."
 ---

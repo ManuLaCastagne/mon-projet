@@ -22,6 +22,11 @@ indice_6 :
   - Zénaibia
 questions:
  - Quel écrivain égyptien, Prix Nobel de littérature en 1988 a évoqué en 1947 sa ville natale, Le Caire, dans "Passage des miracles"?
+nationalite:
+  - "Égypte"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Premier Nobel de littérature arabophone, associé à l’Égypte, à la trilogie du Caire et aux tensions entre littérature et intégrisme."
 revue_claude: 2026-12-20

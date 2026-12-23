@@ -22,6 +22,12 @@ indice_6 :
   - Constantine
 questions:
  - Acteur américain né le 2 septembre 1964, j'ai prêté mon visage barbu au héros du jeu vidéo "Cyberpunk 2077", sorti en 2020. N'ayant jamais remporté d'Oscar malgré une filmographie diversifiée, j'ai incarné le chevalier Danceny dans "Les Liaisons dangereuses" et Siddhartha dans "Little Buddha".
+nationalite:
+  - "Canada"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Matrix, John Wick et Point Break font de Keanu Reeves une star mondiale dont quelques repères permettent de résoudre de nombreuses questions."
 revue_claude: 2026-12-14

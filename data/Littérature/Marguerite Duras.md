@@ -20,6 +20,12 @@ indice_5:
   - Née en Indochine française
 indice_6:
   - Nouveau Roman
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Écrivaine très rentable grâce à L’Amant, au prix Goncourt, à l’Indochine, au théâtre et au scénario d’Hiroshima mon amour."
 revue_claude: 2026-12-20

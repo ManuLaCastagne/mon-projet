@@ -23,6 +23,12 @@ indice_6 :
   - Monsieur Teste
 questions:
  - D'être reçu par d'Annunzio et Rainer Maria Rilke. Elu à l'Académie française en 1925, j'ai rempli tout au long de ma vie des "Cahiers", publiés après ma mort en 1945. Auteur du poème "Le Cimetière marin" et de "Monsieur..."?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "essayiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète et penseur français classique, fréquemment associé au Cimetière marin, à l’Académie française et à la philosophie."
 revue_claude: 2026-12-20

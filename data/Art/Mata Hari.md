@@ -23,6 +23,12 @@ indice_6 :
   - condamnée à mort en France
 questions:
  - En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne...
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "danseuse"
+  - "espionne"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Figure très reconnaissable mêlant danse, espionnage et Première Guerre mondiale, Mata Hari fournit de nombreux angles classiques de quiz."
 revue_claude: 2026-12-23

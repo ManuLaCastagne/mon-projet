@@ -20,6 +20,12 @@ indice_6 :
   - chroniqueuse
 questions:
  - Je poursuis en solo et suis révélée par les sketches de l'émission "On a tout essayé". Auteur des spectacles "Manquerait "plus qu'elle soit drôle"...
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Humoriste française majeure de la scène contemporaine, associée à la télévision, aux imitations, au cinéma et aux César."
 revue_claude: 2026-12-05

@@ -24,6 +24,9 @@ indice_6 :
   - épices
 questions:
  - Quel état de la côte occidentale de l'Inde, occupé par les Portugais, a pour capitale Panaji ?
+pays:
+  - "Inde"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Territoire indien distinctif par son passé portugais, ses plages, sa culture, son histoire et son statut d’État."
 revue_claude: 2026-12-17

@@ -20,6 +20,12 @@ indice_5 :
   - écrivain américain
 indice_6 : 
   - ruée vers l'or
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur de L’Appel de la forêt et de Croc-Blanc, Jack London ouvre des questions sur l’aventure, le Klondike, le socialisme et la littérature américaine."
 revue_claude: 2026-12-09

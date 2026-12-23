@@ -22,6 +22,9 @@ indice_5 :
   - Ville fondée en 1878
 indice_6 : 
   - Utilisation du som comme monnaie
+pays:
+  - "Kirghizistan"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un État peu connu, Bichkek apparaît surtout dans des questions de géographie politique ou d’Asie centrale."
 ---

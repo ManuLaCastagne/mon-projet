@@ -22,6 +22,12 @@ indice_6 :
   - Chanteur lyrique
 questions:
  - Quel chanteur d'opéra italien, disparu en 1921...
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "lyrique"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ténor historique et pionnier de l'enregistrement, souvent cité en musique classique mais avec des angles relativement spécialisés."
 revue_claude: 2026-12-09

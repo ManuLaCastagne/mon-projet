@@ -17,6 +17,11 @@ indice_5 :
   - Amour en zone de conflit
 indice_6 : 
   - Afrique subsaharienne
+realisateur:
+  - "[[Sean Penn]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Film peu mémorable et mal reçu, dont la présence en quiz généraliste demeure très improbable."
 revue_claude: 2026-12-17

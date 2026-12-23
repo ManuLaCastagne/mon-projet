@@ -18,6 +18,11 @@ indice_5 :
   - César du meilleur acteur
 indice_6 : 
   - L'Italien
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire du cinéma français, régulièrement identifié par La Boum, les César et ses liens familiaux avec Odette Joyeux."
 revue_claude: 2026-12-16

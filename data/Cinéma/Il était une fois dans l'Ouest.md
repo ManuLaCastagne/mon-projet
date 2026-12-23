@@ -22,6 +22,12 @@ indice_6 :
   - Harmonica
 questions:
  - En 1969, quel western de Sergio Leone débute par une longue scène au cours de laquelle des tueurs attendent l'arrivée d'un train en gare?
+realisateur:
+  - "[[Sergio Leone]]"
+pays:
+  - "Italie"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Western majeur de Sergio Leone, régulièrement relié à Morricone, Henry Fonda, au western spaghetti et au cinéma américain."
 revue_claude: 2026-12-15

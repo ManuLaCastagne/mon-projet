@@ -23,6 +23,12 @@ indice_6 :
   - Art spirituel
 questions:
  - Quel peintre russe a peint en 1922…
+nationalite:
+  - "Russie"
+  - "Allemagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Pionnier incontournable de l’abstraction, permettant des questions sur le Bauhaus, Der Blaue Reiter, la théorie de l’art et ses œuvres."
 revue_claude: 2026-12-01

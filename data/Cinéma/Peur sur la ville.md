@@ -22,6 +22,9 @@ indice_6 :
   - Paris
 questions:
  - En 1975, dans quel film le commissaire Letellier, incarné par Jean-Paul Belmondo...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Polar français classique régulièrement relié à Belmondo, Verneuil, Morricone et à une cascade célèbre, sans être un incontournable absolu."
 revue_claude: 2026-12-16

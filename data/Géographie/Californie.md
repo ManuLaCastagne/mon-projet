@@ -21,6 +21,9 @@ indice_5:
   - Golden Gate Bridge
 indice_6:
   - Los Angeles
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "La Californie est un territoire majeur et extrêmement transversal grâce à Hollywood, la ruée vers l’or, la Silicon Valley, les parcs et sa géographie."
 revue_claude: 2026-12-08

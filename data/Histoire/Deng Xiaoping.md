@@ -20,6 +20,9 @@ indice_6 :
   - Architecte du socialisme de marché
 questions:
  - Proche de Mao, déchu puis réhabilité...
+nationalite:
+  - "Chine"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dirigeant central de la Chine contemporaine, fréquemment associé aux réformes économiques, à l’ouverture et à Tian’anmen."
 ---

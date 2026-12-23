@@ -20,6 +20,9 @@ indice_6 :
   - vaisseaux spatiaux
 questions:
  - Série américaine créée en 1967, je compte 43 épisodes dont le générique comprend un texte d'introduction dit par Jean Berger dans ma version française.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique de la science-fiction télévisée, fréquemment identifiable par David Vincent et son intrigue d'invasion extraterrestre."
 ---

@@ -19,6 +19,12 @@ indice_5:
   - cinéma muet
 indice_6:
   - parisien
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Pionnier majeur du cinéma, Méliès permet de répondre à de nombreuses questions sur les débuts du septième art et les effets spéciaux."
 revue_claude: 2026-12-14

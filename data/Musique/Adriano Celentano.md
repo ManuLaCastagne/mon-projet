@@ -20,6 +20,12 @@ indice_5:
   - mélange de rock et musique italienne
 indice_6:
   - star du Sanremo Festival
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Celentano est une figure majeure de la culture populaire italienne, mais ses apparitions dans les quiz francophones restent occasionnelles."
 ---

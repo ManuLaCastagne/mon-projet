@@ -17,6 +17,9 @@ indice_5 :
   - Georges Roy Hill
 indice_6 : 
   - Course poursuite Mexique
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Western emblématique porté par Newman et Redford, mobilisable en cinéma, musique et histoire du genre, mais pas omniprésent."
 revue_claude: 2026-12-08

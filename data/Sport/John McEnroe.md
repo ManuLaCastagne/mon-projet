@@ -20,6 +20,11 @@ indice_6 :
   - Commentateur sportif
 questions:
  - Quel grand joueur de tennis  des années 80, célèbre pour ses fréquentes colères...
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grande figure du tennis mondial, régulièrement interrogée pour ses titres, son style de jeu et ses célèbres emportements."
 ---

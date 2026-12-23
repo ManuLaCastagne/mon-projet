@@ -24,6 +24,9 @@ indice_6 :
   - Fleuve de la Sebou
 questions:
  - Quelle ancienne capitale du royaume du Maroc, réputée pour ses céramiques, abrite une médina classée...
+pays:
+  - "Maroc"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande ville historique du Maroc, riche en repères religieux, universitaires, architecturaux, artisanaux et dynastiques."
 revue_claude: 2026-12-17

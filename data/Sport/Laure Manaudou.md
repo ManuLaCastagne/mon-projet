@@ -21,6 +21,11 @@ indice_6 :
   - multiple titres mondiaux
 questions:
  - Lors des championnats d'Europe de natation 2006 à Budapest, quelle nageuse française a remporté...
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Première championne olympique française de natation et personnalité médiatique, régulièrement citée dans les quiz sportifs français."
 revue_claude: 2026-12-02

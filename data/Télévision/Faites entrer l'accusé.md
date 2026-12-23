@@ -20,6 +20,9 @@ indice_6 :
   - reconstitutions d'enquêtes
 questions:
  - Quelle émission retraçant des affaires criminelles Christophe Hondelatte a-t-il présentée jusqu'en 2011, puis il a été remplacé, dans un bureau sombre tapissé de photos ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Émission française très connue consacrée aux faits divers, régulièrement citée avec ses animateurs et ses affaires criminelles."
 revue_claude: 2026-12-10

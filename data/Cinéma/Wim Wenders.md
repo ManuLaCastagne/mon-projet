@@ -22,6 +22,12 @@ indice_6 :
   - Le Sel de la Terre
 questions:
  - En 1973, quel réalisateur allemand met en scène une fillette confiée par sa mère à un journaliste dans "Alice dans les villes"?
+nationalite:
+  - "Allemagne"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure importante du cinéma allemand et d'auteur, ouvrant sur Berlin, Paris, Texas, le documentaire et les récompenses internationales."
 revue_claude: 2026-12-15

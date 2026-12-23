@@ -23,6 +23,11 @@ indice_6 :
   - influence de Rubens
 questions:
  - A quel peintre français né en 1798, chef de file du romantisme, Baudelaire avait-il beaucoup d'admiration ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Delacroix est incontournable pour le romantisme, La Liberté guidant le peuple, l'orientalisme et l'histoire culturelle française."
 revue_claude: 2026-12-10

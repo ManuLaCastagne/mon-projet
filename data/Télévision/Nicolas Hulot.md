@@ -20,6 +20,12 @@ indice_6 :
   - préservation de l'environnement
 questions:
  - En 1987, quel homme de télévision présente le 1er numéro de l'émission "Ushuaïa"
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Présentateur d'Ushuaïa devenu une figure majeure de la sensibilisation environnementale et de la vie publique française."
 revue_claude: 2026-12-21

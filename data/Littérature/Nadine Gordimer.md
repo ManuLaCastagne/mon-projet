@@ -22,6 +22,12 @@ indice_6 :
   - réalisme social
 questions:
  - En 1991, littérature, à quelle romancière sud-africaine auteure notamment de "Un monde d'étrangers", a-t-on remis le prix Nobel de littérature?
+nationalite:
+  - "Afrique du Sud"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel sud-africain associé à l’apartheid et à une œuvre engagée, régulièrement mobilisé mais moins central que les Nobel les plus célèbres."
 revue_claude: 2026-12-10

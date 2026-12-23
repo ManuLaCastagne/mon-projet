@@ -25,6 +25,9 @@ indice_6 :
   - site de Makhtesh Ramon
 questions:
  - Quel désert du Proche-Orient débouchant sur le golfe d'Aqaba occupe...
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Désert israélien utile pour la géographie du Proche-Orient, les paysages, les mines antiques et les sites de Beersheba et Mitzpe Ramon."
 revue_claude: 2026-12-08

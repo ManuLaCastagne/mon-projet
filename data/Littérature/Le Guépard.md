@@ -20,6 +20,11 @@ indice_5:
   - déclin d'une famille aristocratique
 indice_6:
   - Risorgimento
+auteur:
+  - "[[Giuseppe Tomasi di Lampedusa]]"
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre littéraire et cinématographique associé au Risorgimento, à la Sicile, à Lampedusa, à Visconti et au prince Salina."
 revue_claude: 2026-12-20

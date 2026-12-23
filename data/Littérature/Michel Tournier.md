@@ -22,6 +22,11 @@ indice_6 :
   - écrivain français
 questions:
  - En 1970, quel écrivain se voit décerner le prix Goncourt à l'unanimité pour son roman "Le Roi des aulnes"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain français classique associé au Goncourt, à plusieurs romans connus et à la réécriture des mythes, avec une fréquence honorable mais limitée."
 revue_claude: 2026-12-21

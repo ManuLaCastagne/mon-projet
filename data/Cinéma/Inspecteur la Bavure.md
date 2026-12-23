@@ -22,6 +22,11 @@ indice_6 :
   - parodie
 questions:
  - En 1980, dans quelle comédie Coluche incarne-t-il un policier maladroit qui se fait manipuler par l'ennemi public No 1?
+realisateur:
+  - "[[Claude Zidi]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française populaire auprès d’un public francophone, mais à la portée culturelle et aux angles limités."
 revue_claude: 2026-12-16

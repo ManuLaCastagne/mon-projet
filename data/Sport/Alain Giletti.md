@@ -20,6 +20,11 @@ indice_6 :
   - sport d'hiver
 questions:
  - En 1960, à Vancouver, quel patineur est devenu le 1er Français à être sacré champion du monde de patinage artistique?
+nationalite:
+  - "France"
+metier:
+  - "patineur artistique"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Ancien champion de patinage artistique très spécialisé et peu fréquent dans les quiz généralistes."
 ---

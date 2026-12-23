@@ -6,6 +6,9 @@ tags:
   - Années_2010
   - France
 date: 1957
+pays:
+  - "France"
+identite: a_verifier
 ---
 
 ###### Questions

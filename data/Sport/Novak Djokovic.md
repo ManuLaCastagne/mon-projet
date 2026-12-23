@@ -19,6 +19,11 @@ indice_5 :
   - numéro un mondial
 indice_6 : 
   - surnommé Djoker
+nationalite:
+  - "Serbie"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’un des plus grands joueurs de tennis de l’histoire, offrant de nombreux repères sur les records, les Grands Chelems et le circuit mondial."
 ---

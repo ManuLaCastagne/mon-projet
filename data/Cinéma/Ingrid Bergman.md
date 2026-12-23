@@ -22,6 +22,11 @@ indice_6 :
   - célébrité hollywoodienne
 questions:
  - Quelle actrice suédoise a tourné sous la direction de son homonyme  "Sonate d'automne"…
+nationalite:
+  - "Suède"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Actrice universellement célèbre grâce à Casablanca, Hitchcock, ses Oscars et plusieurs classiques du cinéma mondial."
 revue_claude: 2026-11-23

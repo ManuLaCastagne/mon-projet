@@ -20,6 +20,12 @@ indice_6 :
   - ORTF
 questions:
  - Qui incarna Thierry La Fronde en 1963 ?
+nationalite:
+  - "Belgique"
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Son rôle dans Thierry la Fronde peut fournir une question classique de télévision ancienne, mais sa notoriété reste limitée."
 revue_claude: 2026-12-22

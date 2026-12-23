@@ -25,6 +25,11 @@ indice_6 :
 questions:
  - Langue sémitique comptant seulement 3 voyelles pour 28 consonnes, mon alphabet est également utilisé pour transcrire le swahili, l'ourdou et le persan. M'écrivant de droite à gauche...
 revue_claude: 2026-12-02
+pays:
+  - "Arabie saoudite"
+  - "Émirats arabes unis"
+  - "Yémen"
+identite: a_verifier
 ---
 
 ![Image de Arabe](https://upload.wikimedia.org/wikipedia/commons/6/63/Arabe_type_destroyer.jpg)

@@ -18,6 +18,12 @@ indice_5 :
   - comédien de théâtre
 indice_6 : 
   - Karabistouille
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de l’humour et du cinéma français, associée aux sketches, aux chansons, à la radio et à l’ORTF."
 revue_claude: 2026-11-30

@@ -22,6 +22,9 @@ indice_5 :
   - flammes éternelles
 indice_6 : 
   - Eurovision 2012
+pays:
+  - "Azerbaïdjan"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Capitale de l’Azerbaïdjan associée au pétrole, à la mer Caspienne et à la Formule 1, mais encore secondaire dans les quiz généralistes."
 revue_claude: 2026-12-18

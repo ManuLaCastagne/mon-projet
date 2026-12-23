@@ -22,6 +22,12 @@ indice_6 :
   - Fils de réalisateur américain
 questions:
  - Qui chante en 1976  "Ca va pas changer le monde" ?
+nationalite:
+  - "États-Unis"
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande figure de la chanson francophone, régulièrement associée à plusieurs tubes et à ses origines franco-américaines."
 revue_claude: 2026-12-04

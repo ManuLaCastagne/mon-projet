@@ -20,6 +20,11 @@ indice_6 :
   - Britannique
 questions:
  - Quel athlète britannique a été champion du monde du 110 m haies en 1993 et 1999?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand spécialiste du 110 mètres haies, identifiable par ses titres mondiaux, sa médaille olympique et son ancien record du monde."
 ---

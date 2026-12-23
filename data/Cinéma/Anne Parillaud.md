@@ -23,6 +23,11 @@ indice_6 :
   - actrice française
 questions:
  - En 1990,  quelle actrice incarne une jeune droguée reconvertie en agent des services secrets dans 'Nikita' ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française fortement associée à Nikita et à son César, ce qui fournit quelques repères classiques mais assez concentrés."
 revue_claude: 2026-11-24

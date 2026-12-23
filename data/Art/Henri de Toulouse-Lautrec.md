@@ -24,6 +24,12 @@ indice_6 :
 questions:
  - Artiste auquel est consacré un musée à Albi, ma ville natale, Mathilde en parlait à l'instant, je suis…
  - Travaillant souvent sur un épais carton brun ou gris, je fréquente les cafés-concerts et les bals de Montmartre où je saisis d'un trait concis les expressions des chanteurs et des danseurs...
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+  - "affichiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Toulouse-Lautrec est très rentable grâce à Montmartre, au Moulin-Rouge, à l’affiche, au postimpressionnisme et à sa biographie singulière."
 revue_claude: 2026-12-23

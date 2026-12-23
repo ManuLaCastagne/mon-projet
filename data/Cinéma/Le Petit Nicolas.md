@@ -22,6 +22,11 @@ indice_6 :
   - humour tendre
 questions:
  - Ayant notamment pour acteurs les jeunes Charles Vaillant et Victor Carles, mon interprète principal Maxime Gaudet, incarne un petit garçon malicieux créé en 1959 par René Goscinny et Jacques Sempé. Film de Laurent Tirard dans lequel Kad Merad joue le rôle du père et Valérie Lemercier celui de la mère, je suis...
+auteur:
+  - "[[René Goscinny]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnage central de la culture française, reliant Goscinny, Sempé, littérature jeunesse, animation et adaptations cinématographiques."
 revue_claude: 2026-12-03

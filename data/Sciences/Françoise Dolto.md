@@ -20,6 +20,9 @@ indice_6 :
   - Serge Lebovici
 questions:
  - A quelle psychiatre et psychanalyste française, disparue en 1988, doit-on la formule   "On ne naît pas parent, on le devient" ? (Evidemment, un petit clin d'oeil à Simone de Beauvoir)
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Psychanalyste française très connue, régulièrement citée sur l’enfance, l’éducation, la parentalité et la vulgarisation psychologique."
 revue_claude: 2026-12-14

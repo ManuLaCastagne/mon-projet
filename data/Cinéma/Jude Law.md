@@ -22,6 +22,11 @@ indice_6:
   - Fantastic Beasts
 questions:
   - En 2000, quel acteur britannique au nom formé de 3 lettres incarne Dickie Greenleaf dans le film "Le Talentueux Mr Ripley"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Jude Law est associé à plusieurs films internationaux marquants et à des personnages facilement questionnables, malgré une importance culturelle modérée."
 revue_claude: 2026-12-15

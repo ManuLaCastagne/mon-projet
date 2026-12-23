@@ -24,6 +24,9 @@ indice_6 :
   - Four Corners Monument
 questions:
  - La main repasse. Traversé du nord au sud par le Rio Grande, les Amérindiens tels les Pueblos...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "État américain rentable grâce à Trinity, Roswell, Santa Fe, aux paysages désertiques et aux cultures amérindiennes, malgré une fréquence moyenne."
 revue_claude: 2026-12-18

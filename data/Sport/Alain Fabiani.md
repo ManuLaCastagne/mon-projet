@@ -17,6 +17,11 @@ indice_5:
   - Fédération Française de Handball
 indice_6:
   - Championnat de France
+nationalite:
+  - "France"
+metier:
+  - "volleyeur"
+identite: a_verifier
 culture_g_score: 11
 culture_g_justification: "Sportif français très confidentiel dont la connaissance repose essentiellement sur quelques faits biographiques."
 ---

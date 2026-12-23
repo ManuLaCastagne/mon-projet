@@ -1,4 +1,7 @@
 ---
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Institution parisienne liée aux Lumières et à la Révolution française, utile dans quelques questions historiques et culturelles."
 ---

@@ -19,6 +19,9 @@ indice_5:
   - passé colonial français
 indice_6:
   - Angkor Wat à proximité
+pays:
+  - "Cambodge"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Capitale du Cambodge associée au Mékong, aux Khmers rouges, à l’histoire coloniale et au bouddhisme, avec une fréquence intermédiaire.
 revue_claude: 2026-12-08

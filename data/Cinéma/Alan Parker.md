@@ -21,6 +21,11 @@ indice_5:
   - Mississippi Burning
 indice_6:
   - Bugsy Malone
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Cinéaste britannique lié à plusieurs films célèbres et à des genres variés, mais restant une référence surtout cinéphile."
 revue_claude: 2026-12-16

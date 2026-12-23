@@ -21,6 +21,11 @@ indice_5:
   - Gérard Meylan
 indice_6:
   - 1997
+realisateur:
+  - "[[Robert Guédiguian]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: Film français reconnu mais relativement périphérique et peu fréquent dans les quiz généralistes.
 revue_claude: 2026-12-16

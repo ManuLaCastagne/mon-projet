@@ -23,6 +23,9 @@ indice_6 :
   - Gala vu de dos
 questions:
  - En 1925, dans quel tableau Salvador Dali représente-t-il sa soeur, de dos, regardant le ciel gris de Cadaqués qui surplombe la mer?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Tableau intéressant de la période pré-surréaliste de Dalí, mais trop précis et peu fréquent en dehors des quiz spécialisés."
 ---

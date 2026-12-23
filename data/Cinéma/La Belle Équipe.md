@@ -22,6 +22,11 @@ indice_6 :
   - music-hall
 questions:
  - Quel film de Duvivier avec Gabin comporte une fin optimiste en 1936 ?
+realisateur:
+  - "[[Julien Duvivier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique du réalisme français associé à Duvivier, Gabin, au Front populaire et à ses deux fins, mais moins incontournable que les plus grands films."
 revue_claude: 2026-12-16

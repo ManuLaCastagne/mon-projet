@@ -22,6 +22,9 @@ indice_6 :
   - chef-d'œuvre du cinéma catastrophe
 questions:
  - Film américain de 1974.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film catastrophe emblématique des années 1970, utile pour le cinéma populaire, ses acteurs et l’histoire du genre, sans être incontournable."
 ---

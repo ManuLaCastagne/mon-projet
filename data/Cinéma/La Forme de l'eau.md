@@ -20,6 +20,11 @@ indice_5:
   - laboratoire secret
 indice_6:
   - film fantastique
+realisateur:
+  - "[[Guillermo del Toro]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film oscarisé et Lion d'or, fréquemment questionné par son réalisateur, ses récompenses, son univers fantastique et ses acteurs."
 ---

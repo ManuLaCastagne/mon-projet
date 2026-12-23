@@ -20,6 +20,13 @@ indice_6 :
   - d'origine ivoirienne
 questions:
  - Actrice et humoriste née à Abidjan. Je rejoins le Jamel Comedy Club avant de collaborer avec Fabrice Eboué pour mon spectacle "Crazy". Interprétant au cinéma l'épouse d'un dictateur dans la comédie "Le Crocodile du Botswanga"...
+nationalite:
+  - "Côte d'Ivoire"
+  - "France"
+metier:
+  - "humoriste"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Humoriste et actrice populaire liée au Jamel Comedy Club et à plusieurs émissions, mais d’importance culturelle modérée."
 revue_claude: 2026-11-30

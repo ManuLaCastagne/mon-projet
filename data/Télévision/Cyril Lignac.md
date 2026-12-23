@@ -20,6 +20,9 @@ indice_6 :
   - émission culinaire
 questions:
  - Cuisinier né en 1977 à Rodez qui forme avec Mer...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Chef et animateur très populaire, permettant des questions croisées sur la gastronomie, les émissions culinaires et la télévision française."
 revue_claude: 2026-12-10

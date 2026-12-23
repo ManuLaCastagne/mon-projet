@@ -22,6 +22,12 @@ indice_6 :
   - I Heard It Through the Grapevine
 questions:
  - Choriste pour la compagnie Motown, je m'impose ensuite comme l'un des plus grands chanteurs de soul avec des tubes..
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de la soul et de Motown, reliée à des albums, chansons, enjeux sociaux et collaborations souvent interrogés."
 revue_claude: 2026-12-19

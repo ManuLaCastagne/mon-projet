@@ -20,6 +20,11 @@ indice_5 :
   - folklore
 indice_6 : 
   - Grammy Awards
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Artiste contemporaine mondialement célèbre, fréquemment citée pour ses albums, records, récompenses et évolutions musicales."
 revue_claude: 2026-12-19

@@ -19,6 +19,12 @@ indice_5:
   - Vétéran buteur
 indice_6:
   - RWDM Brussels
+nationalite:
+  - "Cameroun"
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure emblématique du football africain, fréquemment associée à la Coupe du monde 1990, à ses records d’âge et à sa célébration devenue célèbre."
 revue_claude: 2026-12-12

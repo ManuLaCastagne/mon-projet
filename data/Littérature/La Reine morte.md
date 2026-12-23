@@ -22,6 +22,11 @@ indice_6 :
   - Moyen Âge portugais
 questions:
  - En 1942, quel drame d'Henry de Montherlant évoque les amours d'Inès de Castro et de l'infant du Portugal ?
+auteur:
+  - "[[Henry de Montherlant]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pièce reconnue de Montherlant sur Inês de Castro, mais qui reste une référence théâtrale secondaire dans les quiz généralistes."
 revue_claude: 2026-12-21

@@ -22,6 +22,11 @@ indice_6 :
   - assassinat en 1416
 questions:
  - Pour quel duc les frères Linbourg réalisent-ils le manuscrit enluminé…
+nationalite:
+  - "France"
+metier:
+  - "collectionneur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand mécène princier du Moyen Âge, particulièrement utile pour les Très Riches Heures, l’art gothique et la famille royale française."
 revue_claude: 2026-12-11

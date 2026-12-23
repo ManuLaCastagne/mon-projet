@@ -18,6 +18,12 @@ indice_5 :
   - Cristallographie
 indice_6 : 
   - Double hélice
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chimiste"
+  - "physicienne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Scientifique devenue incontournable dans les questions sur l’ADN, la cristallographie, la diffraction et la place des femmes en sciences."
 ---

@@ -20,6 +20,12 @@ indice_5:
   - Arles
 indice_6:
   - croix célèbres
+nationalite:
+  - "France"
+metier:
+  - "designer"
+  - "grand couturier"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Couturier français reconnu, mais moins central et nettement moins fréquent que Chanel ou Dior dans la culture générale."
 revue_claude: 2026-12-11

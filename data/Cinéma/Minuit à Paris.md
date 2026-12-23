@@ -22,6 +22,11 @@ indice_6 :
   - Paris
 questions:
  - Dans quel film de Woody Allen, un scénariste est projeté dans le Paris des années 20.
+realisateur:
+  - "[[Woody Allen]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film connu de Woody Allen, rentable pour ses références littéraires et historiques parisiennes, mais généralement limité à quelques angles."
 revue_claude: 2026-12-03

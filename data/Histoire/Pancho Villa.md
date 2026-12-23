@@ -20,6 +20,11 @@ indice_6 :
   - Son vrai nom était Doroteo Arango
 questions:
  - En 1910, quel révolutionnaire du Mexique recrute une armée de cavaliers surnommés les Dorados pour combattre la dictature de Porfirio Diaz ?
+nationalite:
+  - "Mexique"
+metier:
+  - "révolutionnaire"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la Révolution mexicaine, exploitable en histoire américaine, politique, armée et cinéma, mais moins fréquente en francophonie que les dirigeants mondiaux."
 ---

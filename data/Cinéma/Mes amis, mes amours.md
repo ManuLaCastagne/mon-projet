@@ -22,6 +22,9 @@ indice_6 :
   - triangles amoureux
 questions:
  - En 2008, dans quel film,  adapté d'un roman de Marc Lévy, Vincent Lindon et Pascal Elbé incarnent-ils 2 pères divorcés et colocataires?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Adaptation française peu marquante, rarement interrogée en dehors de son lien avec Marc Levy."
 revue_claude: 2026-12-17

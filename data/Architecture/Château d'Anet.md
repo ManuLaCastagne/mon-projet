@@ -5,6 +5,9 @@ location: 48.858701,1.4382397
 tags:
   - Histoire
   - XVIe
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Château Renaissance lié à Diane de Poitiers et à Philibert Delorme, utile surtout dans des questions patrimoniales françaises ciblées."
 ---

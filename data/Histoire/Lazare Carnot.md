@@ -20,6 +20,12 @@ indice_6 :
   - surnommé l'organisateur de la victoire
 questions:
  - Quel homme politique français, surnommé "l'organisateur de la victoire", fut ministre de l'Intérieur durant les Cent Jours ?
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "ingénieur militaire"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Lazare Carnot relie Révolution française, Comité de salut public, histoire militaire, mathématiques et ingénierie, mais reste moins connu que les grandes figures révolutionnaires."
 ---

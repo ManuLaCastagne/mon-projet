@@ -20,6 +20,12 @@ indice_6 :
   - productrice d'émissions culturelles
 questions:
  - En 1989, quelle femme journaliste proposait aux téléspectateurs de résoudre divers problèmes les concernant dans l'émission "Allô! Marie-Laure"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentatrice"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Figure du journal télévisé des années 1980 surtout utile pour quelques questions spécialisées sur la télévision française."
 revue_claude: 2026-11-30

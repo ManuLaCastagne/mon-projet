@@ -20,6 +20,11 @@ indice_6 :
   - années 2010
 questions:
  - Quel acteur français  a été révélé au grand public en interprétant le personnage de Zorg dans "37,2 le matin (film)"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Acteur français reconnu au cinéma et à la télévision, mais les questions portant précisément sur ses rôles télévisés sont assez occasionnelles."
 revue_claude: 2026-12-22

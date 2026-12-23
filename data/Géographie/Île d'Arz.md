@@ -21,6 +21,9 @@ indice_5 :
   - Trafic fluvial
 indice_6 : 
   - Sentiers côtiers
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Petit territoire local dont les références historiques, cinématographiques et gastronomiques restent très spécialisées."
 revue_claude: 2026-12-19

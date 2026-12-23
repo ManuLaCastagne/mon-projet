@@ -20,6 +20,11 @@ indice_6 :
   - le Magnifique
 questions:
  - En 1486, à quel prince florentin le sultan d'Égypte envoya-t-il une girafe femelle de toute beauté ?
+nationalite:
+  - "Italie"
+metier:
+  - "banquier"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Laurent le Magnifique est une figure majeure de la Renaissance, associée aux Médicis, à Florence, au mécénat, aux artistes et à la politique italienne."
 revue_claude: 2026-12-06

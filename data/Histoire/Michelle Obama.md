@@ -20,6 +20,11 @@ indice_6 :
   - auteur du livre Becoming
 questions:
  - En 2009, quelle avocate de formation devient officiellement la 1re First Lady afro-américain de l'histoire des Etats-Unis?
+nationalite:
+  - "États-Unis"
+metier:
+  - "avocate"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Première dame américaine très célèbre, associée à la Maison-Blanche, à son autobiographie et à des campagnes de santé publique."
 ---

@@ -19,6 +19,12 @@ indice_5:
   - L'Emmerdeur
 indice_6:
   - La Cage aux folles
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisateur français associé à quelques comédies et classiques populaires, mais moins fréquemment interrogé que les grands cinéastes nationaux."
 creation: cm033

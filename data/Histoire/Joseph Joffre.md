@@ -20,6 +20,11 @@ indice_6 :
   - Le Père Joffre
 questions:
  - Quel polytechnicien, devenu maréchal de France, a remporté la 1re victoire de la Marne, en septembre 1914?
+nationalite:
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Joffre est fréquemment interrogé sur la Première Guerre mondiale et la bataille de la Marne, et quelques repères sur son rôle sont très réutilisables."
 revue_claude: 2026-12-06

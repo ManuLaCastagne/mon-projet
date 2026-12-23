@@ -22,6 +22,9 @@ indice_6 :
   - enfant
 questions:
  - Composée par Roger Pouly sur des paroles du créateur de programmes Christophe Izard, j'évoque un pays joyeux où vivent les monstres gentils.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Émission culte de la télévision jeunesse française, utile pour Casimir, l’ORTF, les années 1970 et la mémoire populaire."
 revue_claude: 2026-12-04

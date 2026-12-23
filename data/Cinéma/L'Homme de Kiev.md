@@ -21,6 +21,10 @@ indice_6:
   - Richard Katims
 questions:
   - En 1968, quel film, tiré d'un roman de Bernard Malamud se déroule dans la capitale actuelle de l'Ukraine au début du XXe ?
+pays:
+  - "États-Unis"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Drame historique et littéraire sérieux, mais peu connu du grand public et rarement mobilisé dans les quiz généralistes."
 revue_claude: 2026-12-17

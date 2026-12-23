@@ -22,6 +22,11 @@ indice_6 :
   - Raid
 questions:
  - En 2016, dans quel film de et avec Dany Boon, Alice Pol incarne-t-elle une policière maladroite rêvant d'intégrer...
+realisateur:
+  - "[[Dany Boon]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Comédie populaire mais récente et peu structurante, généralement questionnée seulement par son intrigue, son casting ou son réalisateur."
 revue_claude: 2026-12-17

@@ -22,6 +22,9 @@ indice_5 :
   - Sur l'île de Saint-Christophe
 indice_6 : 
   - Volcan éteint Mount Liamuiga à proximité
+pays:
+  - "Saint-Christophe-et-Niévès"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un micro-État caribéen, surtout utile pour une question de capitales ou de géographie politique."
 revue_claude: 2026-12-19

@@ -3,6 +3,9 @@ tags:
   - Sport
   - Sport
   - France
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Ascension mythique du Tour de France, fréquemment citée dans les quiz sportifs, mais limitée à quelques angles cyclistes et géographiques."
 ---

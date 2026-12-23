@@ -20,6 +20,12 @@ indice_6 :
   - ministre des Affaires étrangères
 questions:
  - Quel homme politique français, né en 1911, a été de 1940 à 1944 le porte-parole des FFL à Londres ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Résistant et ministre de la Ve République, il fournit quelques repères sur la France libre mais reste une figure secondaire."
 revue_claude: 2026-12-12

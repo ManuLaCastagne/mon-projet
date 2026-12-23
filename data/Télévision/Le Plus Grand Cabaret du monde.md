@@ -20,6 +20,9 @@ indice_6 :
   - Spectacle animé par Patrick Sébastien
 questions:
  - Programme de divertissement  réalisé par Bernard Gonner, j'ai été conçu à l'origine comme une émission unique, diffusée le 26 décembre 1998. Durant environ 135 mn et réunissant des invités, je me conclus par un final en chanson. Diffusé un samedi soir par mois sur France 2 jusqu'en 2019, j'ai révélé au public Shirley et Dino et Jeff Panacloc.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Émission populaire et durable, régulièrement associée à Patrick Sébastien, au cabaret, au cirque et au spectacle vivant."
 revue_claude: 2026-12-06

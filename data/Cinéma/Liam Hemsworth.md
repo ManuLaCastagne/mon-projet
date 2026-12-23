@@ -20,6 +20,11 @@ indice_5 :
   - Independence Day Resurgence
 indice_6 : 
   - acteur australien
+nationalite:
+  - "Australie"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Acteur international surtout identifié à Hunger Games et à sa parenté avec Chris Hemsworth, avec une portée culturelle limitée."
 revue_claude: 2026-12-03

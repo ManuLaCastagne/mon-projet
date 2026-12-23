@@ -22,6 +22,11 @@ indice_6 :
   - rôle emblématique
 questions:
  - Et dans "Alice ou la dernière fugue" de Chabrol. Actrice néerlandaise ayant incarné le personnage d'"Emmanuelle", disparue en 2012...
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice mondialement identifiée à Emmanuelle, sujet classique du cinéma érotique mais aux angles généraux assez limités."
 revue_claude: 2026-11-24

@@ -22,6 +22,9 @@ indice_6 :
   - Here's looking at you
 questions:
  - Comprenant la scène où le pianiste Sam chante "As time goes by", je me déroule au Maroc, magnifique film, durant la 2de Guerre mondiale, je suis...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre universel du cinéma, extrêmement fréquent dans les quiz grâce à Bogart, la Seconde Guerre mondiale, ses répliques, ses Oscars et son histoire."
 revue_claude: 2026-11-23

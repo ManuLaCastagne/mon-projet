@@ -22,6 +22,12 @@ indice_6 :
   - César d'honneur en 1995
 questions:
  - En 1961, quelle comédienne est partagée entre Henri Serre et Oskar Werner dans le film "Jules et Jim"?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône internationale du cinéma français, associée à la Nouvelle Vague, à de nombreux classiques, aux récompenses et au théâtre."
 revue_claude: 2026-12-14

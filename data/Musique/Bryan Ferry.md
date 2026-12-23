@@ -21,6 +21,12 @@ indice_6:
   - Glam Rock
 questions:
   - En 1985, quel ancien chanteur de Roxy Music fait un succès en solo avec "Slave to Love" ?
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Chanteur de Roxy Music et artiste solo important, avec des liens vers le glam, l’art rock et la pop britannique."
 revue_claude: 2026-12-19

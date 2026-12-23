@@ -21,6 +21,9 @@ indice_5:
   - archipel des îles d'Hyères
 indice_6:
   - base militaire
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Île méditerranéenne connue pour le naturisme et son histoire militaire, mais rarement interrogée hors de la géographie régionale."
 revue_claude: 2026-12-19

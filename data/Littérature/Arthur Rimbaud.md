@@ -21,6 +21,12 @@ indice_5:
   - Symboliste
 indice_6:
   - Voyages en Afrique
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "marchand"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Poète incontournable, associé à Verlaine, au symbolisme, à plusieurs poèmes célèbres et à une biographie particulièrement quizable.
 revue_claude: 2026-12-19

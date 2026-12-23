@@ -20,6 +20,12 @@ indice_6 :
   - journaliste
 questions:
  - Quel journaliste français, fondateur en 1944 du journal "Le Monde (journal)", y publia…
+nationalite:
+  - "France"
+metier:
+  - "résistant"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Fondateur du Monde, il est utile pour l’histoire de la presse française mais offre peu d’angles indépendants dans un quiz généraliste."
 ---

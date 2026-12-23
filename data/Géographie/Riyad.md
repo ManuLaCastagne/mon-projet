@@ -23,6 +23,9 @@ indice_5 :
   - Al-Masmak
 indice_6 : 
   - ville moderne
+pays:
+  - "Arabie saoudite"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Capitale saoudienne incontournable pour situer le pays et aborder son développement politique et urbain, mais moins fréquente que les grandes capitales mondiales."
 revue_claude: 2026-11-25

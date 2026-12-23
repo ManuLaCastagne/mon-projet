@@ -23,6 +23,11 @@ indice_6 :
   - artiste néerlandais
 questions:
  - Quel peintre néerlandais peint en 1930 "Compostion" avec rouge, bleu et jaune ?
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Mondrian est un pilier de l’abstraction et de De Stijl, avec des œuvres, un style et des influences fréquemment interrogés."
 revue_claude: 2026-12-10

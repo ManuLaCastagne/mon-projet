@@ -20,6 +20,12 @@ indice_6 :
   - Projets liés à la chanson française
 questions:
  - Quelle journaliste a présenté les émissions "Chabada"...
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+  - "productrice de télévision"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice de variétés connue du public français, mais dont la fréquence et la portée dépassent rarement le cadre télévisuel national."
 revue_claude: 2026-12-22

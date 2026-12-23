@@ -21,6 +21,13 @@ indice_5:
   - Chorégraphe français
 indice_6:
   - Ballet impérial russe
+nationalite:
+  - "Russie"
+  - "France"
+metier:
+  - "chorégraphe"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: Chorégraphe fondamental du ballet classique, directement relié à plusieurs ballets célèbres, à la Russie impériale et au répertoire mondial.
 revue_claude: 2026-12-23

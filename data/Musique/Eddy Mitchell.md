@@ -19,6 +19,11 @@ indice_5:
   - Claude Moine
 indice_6:
   - La Dernière Séance
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure durable de la chanson et du rock français, exploitable via les Chaussettes Noires, ses tubes, le cinéma et «La Dernière Séance»."
 ---

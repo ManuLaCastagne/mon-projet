@@ -22,6 +22,11 @@ indice_6 :
   - C'est magnifique !
 questions:
  - Dans le film Brice 3, qui met en scène Brice de Nice, quel acteur joue Marius et porte une énorme barbe ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Acteur français populaire mais surtout utile à travers quelques comédies, doublages et remplacements de rôles précis."
 revue_claude: 2026-12-08

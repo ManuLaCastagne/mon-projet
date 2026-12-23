@@ -22,6 +22,12 @@ indice_6 :
   - a fondé le label Barclay Records
 questions:
  - Sous quel pseudo connaît-on mieux Edouard Ruault, producteur de musique disparu en 2005, célèbre pour sa tenue blanche ?
+nationalite:
+  - "France"
+metier:
+  - "producteur"
+  - "éditeur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Producteur important de la chanson française et du disque, utile pour quelques questions historiques mais moins connu du grand public actuel."
 revue_claude: 2026-12-19

@@ -20,6 +20,13 @@ indice_6 :
   - SolarCity
 questions:
  - En 2013, quel ingénieur et entrepreneur d'origine sud-africaine propose un projet de transport à grande vitesse connu sous le nom de Hyperloop ?
+nationalite:
+  - "Afrique du Sud"
+  - "Canada"
+metier:
+  - "ingénieur"
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Entrepreneur contemporain omniprésent dans les quiz sur Tesla, SpaceX, l’intelligence artificielle, les réseaux sociaux et l’innovation."
 ---

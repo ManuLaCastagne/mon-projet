@@ -23,6 +23,11 @@ indice_6 :
   - grande influence sur l'art public du XXe siècle
 questions:
  - A quel sculpteur français né en 1875 doit-on la monumentale "Statue du Christ rédempteur"...
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Landowski est surtout rentable grâce au Christ Rédempteur, qui permet des questions croisées sur sculpture, architecture, Rio et monuments."
 revue_claude: 2026-12-23

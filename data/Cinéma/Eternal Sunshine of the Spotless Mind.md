@@ -18,6 +18,11 @@ indice_5:
   - Mémoire effacée
 indice_6:
   - Histoire d'amour
+realisateur:
+  - "[[Michel Gondry]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film culte et original, très rentable pour interroger Michel Gondry, Charlie Kaufman, Jim Carrey, la mémoire et le scénario oscarisé."
 revue_claude: 2026-12-14

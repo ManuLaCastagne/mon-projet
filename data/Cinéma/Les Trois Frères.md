@@ -22,6 +22,9 @@ indice_6 :
   - héritage inattendu
 questions:
  - Comédie française sortie  sur les écrans en 1995, j'ai obtenu le Cinéma/César de la meilleure première oeuvre de fiction. Mettant en scène les membres d'une famille réunis à l'occasion d'un héritage, reçu puis perdu, je raconte les péripéties liées à la situation...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande comédie populaire française liée aux Inconnus, à ses acteurs et à plusieurs répliques mémorables."
 revue_claude: 2026-12-04

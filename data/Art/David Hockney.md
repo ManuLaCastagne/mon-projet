@@ -21,6 +21,11 @@ indice_5:
   - piscine californienne
 indice_6:
   - perspectives innovantes
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Hockney permet des questions sur le pop art, la Californie, le portrait et l'art numérique, même s'il reste moins fréquent que les maîtres classiques."
 revue_claude: 2026-12-10

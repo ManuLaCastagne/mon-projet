@@ -23,6 +23,9 @@ indice_6 :
   - Edouard Manet
 questions:
  - Quel musée ouvert en 1986 est installé dans une ancienne gare parisienne et dédié à l'impressionnisme ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Le musée d'Orsay est une référence majeure des quiz grâce à son bâtiment, l'impressionnisme, ses collections et ses artistes célèbres."
 revue_claude: 2026-12-05

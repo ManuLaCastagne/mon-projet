@@ -20,6 +20,12 @@ indice_6 :
   - A travaillé pour I-Télé
 questions:
  - Quelle ancienne présentatrice de l'émission "L'effet papillon" a fait ses débuts en 1995 sur une chaîne...
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Journaliste connue principalement des amateurs de Canal+, avec une présence limitée dans les questions généralistes."
 revue_claude: 2026-12-22

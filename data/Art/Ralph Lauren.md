@@ -18,6 +18,9 @@ indice_5 :
   - Ralph Lauren Home
 indice_6 : 
   - Polo Sport
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Ralph Lauren est une référence majeure de la mode et de la culture populaire américaine, mais ses questions restent surtout biographiques et commerciales."
 ---

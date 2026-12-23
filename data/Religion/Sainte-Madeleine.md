@@ -20,6 +20,9 @@ indice_6 :
   - Vierge de miséricorde
 questions:
  - Quelle pécheresse repentante...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Marie-Madeleine est une figure majeure des Évangiles, de la Passion, de l’art chrétien et de plusieurs traditions concernant les reliques."
 revue_claude: 2026-12-07

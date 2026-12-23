@@ -18,6 +18,12 @@ indice_5 :
   - Roman Polanski
 indice_6 : 
   - 1969
+nationalite:
+  - "États-Unis"
+metier:
+  - "criminelle"
+  - "gourou"
+identite: a_verifier
 culture_g_score: 75
 culture_g_justification: "Figure criminelle mondialement connue, exploitable en histoire contemporaine, faits divers, sectes et cinéma, mais moins centrale que les grands personnages historiques."
 revue_claude: 2026-12-08

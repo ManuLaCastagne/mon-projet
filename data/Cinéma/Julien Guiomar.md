@@ -22,6 +22,11 @@ indice_6 :
   - visage reconnaissable
 questions:
  - Quel acteur, né à Morlaix en 1928, incarne Jacques Tricatel dans "L'Aile..."
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Julien Guiomar est un second rôle apprécié du cinéma français, mais sa notoriété et ses possibilités de questions restent limitées."
 revue_claude: 2026-11-24

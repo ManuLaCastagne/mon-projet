@@ -20,6 +20,12 @@ indice_6 :
   - Mesure de la pression atmosphérique
 questions:
  - En 1643, quel mathématicien et physicien italien met en évidence la pression atmosphérique au moyen d'un tube à mercure ?
+nationalite:
+  - "Italie"
+metier:
+  - "mathématicien"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Physicien associé au baromètre, au vide et à une unité de pression, avec plusieurs entrées classiques mais spécialisées."
 revue_claude: 2026-12-14

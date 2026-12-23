@@ -22,6 +22,11 @@ indice_6 :
   - actrice française
 questions:
  - En 2009, dans le film "Mademoiselle Chambon", quelle comédienne incarne l'institutrice ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française connue pour plusieurs comédies et récompenses, avec quelques prolongements en musique mais une portée surtout nationale."
 ---

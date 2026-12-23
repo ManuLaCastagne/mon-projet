@@ -19,6 +19,12 @@ indice_5 :
   - franchisé d'agences immobilières
 indice_6 : 
   - sa passion pour le théâtre
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "agent immobilier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur populaire et immédiatement associé à l’immobilier télévisé, avec une notoriété supérieure à son importance culturelle intrinsèque."
 revue_claude: 2026-12-22

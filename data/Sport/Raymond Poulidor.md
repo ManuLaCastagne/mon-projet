@@ -20,6 +20,11 @@ indice_6 :
   - Limousin
 questions:
  - Le 25 décembre 1977, quel cycliste français, âgé de 41 ans, encore 3e du Tour de France...
+nationalite:
+  - "France"
+metier:
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure mythique du cyclisme français, très fréquente grâce au Tour de France, à son surnom et à ses rivalités."
 revue_claude: 2026-12-12

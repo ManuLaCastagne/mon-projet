@@ -20,6 +20,11 @@ indice_6 :
   - Pacte Briand-Kellogg
 questions:
  - En 1905, quel député et futur prix Nobel de la paix défend devant la Chambre la proposition...
+nationalite:
+  - "France"
+metier:
+  - "ministre"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Homme d’État, président du Conseil à répétition et promoteur de la paix européenne, Briand est une figure importante de la IIIe République."
 revue_claude: 2026-12-01

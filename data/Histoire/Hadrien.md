@@ -20,6 +20,9 @@ indice_6 :
   - Voyageur infatigable
 questions:
  - Quel empereur romain, successeur de Trajan, protège l'Empire contre les barbares à l'aide de fortifications continues ?
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur romain classique, identifiable par le mur d'Hadrien, ses voyages, la consolidation des frontières et le conflit autour de Jérusalem."
 revue_claude: 2026-12-01

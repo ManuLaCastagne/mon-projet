@@ -22,6 +22,11 @@ indice_6 :
   - incarcération injuste
 questions:
  - En 1978, quel film d'Alan Parker avec Brad Davis ?
+realisateur:
+  - "[[Alan Parker]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Classique très identifiable du cinéma des années 1970, mobilisable sur Alan Parker, Oliver Stone, les Oscars, la Turquie et sa musique."
 revue_claude: 2026-12-15

@@ -20,6 +20,11 @@ indice_5:
   - Hollywood des années 50
 indice_6:
   - Actrice britannique
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande actrice britannique associée à plusieurs classiques, notamment Le Roi et moi, Tant qu'il y aura des hommes et Les Innocents."
 revue_claude: 2026-12-15

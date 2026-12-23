@@ -22,6 +22,11 @@ indice_6 :
   - Great American Songbook
 questions:
  - Ayant incorporé à mes improvisations le scat, une forme de jazz vocal utilisant des onomatopées, surnommée The First lady of swing...
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "L’une des plus grandes voix du jazz, très rentable grâce à ses standards, ses collaborations, ses Grammy Awards et son histoire musicale."
 revue_claude: 2026-11-25

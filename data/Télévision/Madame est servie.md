@@ -20,6 +20,9 @@ indice_6 :
   - manny
 questions:
  - Dans quelle série américaine Tony Miceli est-il engagé comme homme à tout faire...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Sitcom américaine populaire en France, identifiable par Tony Danza, son titre original et son inversion des rôles familiaux."
 revue_claude: 2026-11-30

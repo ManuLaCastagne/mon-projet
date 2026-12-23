@@ -18,6 +18,11 @@ indice_5:
   - engagement
 indice_6:
   - révolte
+auteur:
+  - "[[Stéphane Hessel]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Best-seller et manifeste associé à Stéphane Hessel et aux mouvements des Indignados, il offre plusieurs entrées historiques et citoyennes malgré une portée littéraire limitée."
 revue_claude: 2026-12-06

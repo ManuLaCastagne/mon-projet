@@ -20,6 +20,9 @@ indice_6:
   - utilise la livre mannoise
 questions:
   - Quelle île de la mer d'Irlande est une dépendance de la Couronne britannique administrée par une assemblée appelée Tynwald?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Territoire utile pour le Tourist Trophy, son statut constitutionnel original et le Tynwald, malgré une portée géographique étroite."
 revue_claude: 2026-12-18

@@ -20,6 +20,11 @@ indice_6 :
   - Championne française
 questions:
  - Entre 1920 et 1926, quelle joueuse de tennis surnomée "La Divine" a donné son nom aux courts de Roland-Garros ?
+nationalite:
+  - "France"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande pionnière du tennis féminin, à la croisée du sport, de la mode et de l’histoire du tennis."
 ---

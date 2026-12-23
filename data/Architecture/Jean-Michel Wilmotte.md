@@ -20,6 +20,12 @@ indice_6 :
   - rénovations prestigieuses
 questions:
  - Quel designer et architecte français a notamment réaménagé le Grand Louvre et le musée d'Orsay à Paris?
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+  - "designer"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Jean-Michel Wilmotte est un architecte contemporain reconnu en France, mais sa fréquence et son importance restent limitées dans les quiz généralistes."
 revue_claude: 2026-12-02

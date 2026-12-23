@@ -18,6 +18,11 @@ indice_5:
   - Opération Overlord
 indice_6:
   - 34e président des États-Unis
+nationalite:
+  - "États-Unis"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef du débarquement allié puis président américain, il ouvre de nombreux angles sur la Seconde Guerre mondiale et la guerre froide."
 revue_claude: 2026-12-06

@@ -20,6 +20,11 @@ indice_6 :
   - elle s'est convertie au catholicisme
 questions:
  - Quelle souveraine, ayant régné sur la Suède de 1632…
+nationalite:
+  - "Suède"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Reine atypique par son abdication, sa conversion et son mécénat, permettant des questions historiques, religieuses et intellectuelles."
 ---

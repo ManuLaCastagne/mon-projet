@@ -20,6 +20,12 @@ indice_5:
   - 173 volumes
 indice_6:
   - humour noir
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français très prolifique, surtout connu par le pseudonyme San-Antonio et une importante tradition de romans populaires."
 revue_claude: 2026-12-05

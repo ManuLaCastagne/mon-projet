@@ -21,6 +21,12 @@ indice_5:
   - chorégraphie
 indice_6:
   - promotion 2020
+nationalite:
+  - "France"
+metier:
+  - "danseur"
+  - "étoile"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Danseur étoile récent et peu médiatisé hors du ballet français, Paul Marque offre une connaissance essentiellement ponctuelle."
 revue_claude: 2026-12-23

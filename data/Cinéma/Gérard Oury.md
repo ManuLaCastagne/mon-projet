@@ -20,6 +20,12 @@ indice_5 :
   - Bourvil
 indice_6 : 
   - Le Cerveau
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur de grandes comédies françaises, notamment La Grande Vadrouille, offrant des liens avec les acteurs, le box-office et l’histoire du cinéma."
 revue_claude: 2026-12-01

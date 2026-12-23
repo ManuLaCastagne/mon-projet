@@ -7,6 +7,9 @@ tags:
   - XIIIe
   - Royauté
   - France
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Lieu central de l’histoire cathare, régulièrement mobilisé dans les quiz sur le Moyen Âge et le patrimoine occitan."
 ---

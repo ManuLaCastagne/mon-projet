@@ -22,6 +22,9 @@ indice_6:
   - Signé au Palais du Latran
 questions:
   - Le 13 décembre 1545, dans quelle ville établie sur l'Adige le Concile de Trente s'est ouvert dans Saint-Virgile ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le Latran permet de répondre à des questions sur la papauté, les conciles, Rome, le Vatican et les accords de 1929, avec une bonne transversalité."
 revue_claude: 2026-12-11

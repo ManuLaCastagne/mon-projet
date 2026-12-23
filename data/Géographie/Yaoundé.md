@@ -22,6 +22,9 @@ indice_5 :
   - sept collines
 indice_6 : 
   - siège des institutions administratives
+pays:
+  - "Cameroun"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Cameroun utile pour la géographie africaine, la francophonie et l’histoire politique régionale, mais relativement spécialisée."
 revue_claude: 2026-12-18

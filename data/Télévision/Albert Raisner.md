@@ -18,6 +18,12 @@ indice_5 :
   - variétés musicales
 indice_6 : 
   - producteur
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur et musicien associé à une émission yé-yé majeure, utile pour les questions sur la télévision musicale française."
 ---

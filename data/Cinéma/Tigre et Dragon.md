@@ -22,6 +22,12 @@ indice_6 :
   - wuxia
 questions:
  - En 2000, quel film de Ang Lee se déroulant dans la Chine ancienne met en scène Chow Yun-Fat et Michelle Yeo en virtuoses des arts martiaux?
+realisateur:
+  - "[[Ang Lee]]"
+pays:
+  - "Taïwan"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand succès international du cinéma asiatique, utile pour Ang Lee, le wuxia, les Oscars et ses acteurs."
 revue_claude: 2026-12-08

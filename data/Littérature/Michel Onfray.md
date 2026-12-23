@@ -22,6 +22,11 @@ indice_6 :
   - Contre-histoire de la philosophie
 questions:
  - En 1996, dans le 1er tome de son "Journal hédoniste" intitulé "Le Désir d'être un volcan", quel philosophe consacre un chapitre à la gentillesse?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Philosophe médiatique identifiable par quelques ouvrages et controverses, mais dont la présence dans les quiz généralistes reste modérée."
 revue_claude: 2026-11-30

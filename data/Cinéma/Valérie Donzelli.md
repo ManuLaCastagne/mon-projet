@@ -22,6 +22,12 @@ indice_6 :
   - Actrice et réalisatrice
 questions:
  - En 2019, à quelle cinéaste et actrice, auteure 8 ans auparavant de "La guerre est déclarée", vous l'avez? Doit-on le film "Notre Dame"?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisatrice française associée à La guerre est déclarée et à des films récents, mais encore modérément fréquente dans les quiz généralistes."
 revue_claude: 2026-12-16

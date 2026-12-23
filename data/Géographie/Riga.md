@@ -22,6 +22,9 @@ indice_5 :
   - Art nouveau
 indice_6 : 
   - Daugava
+pays:
+  - "Lettonie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Capitale lettone importante dans les questions sur les pays baltes, la Hanse, l’architecture et l’histoire de l’Europe du Nord."
 revue_claude: 2026-11-25

@@ -20,6 +20,9 @@ indice_6 :
   - imitation politique
 questions:
  - Quelle femme humoriste,  longtemps associée aux tenues rouges, a fait Sciences Po...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Humoriste française populaire et reconnaissable, surtout interrogée sur ses émissions, ses spectacles et sa carrière médiatique."
 revue_claude: 2026-12-10

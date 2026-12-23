@@ -18,6 +18,11 @@ indice_5:
   - Guadeloupe
 indice_6:
   - Championnats du monde
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son record d'Europe du 100 mètres et son titre continental en font une référence régulière de l'athlétisme français."
 ---

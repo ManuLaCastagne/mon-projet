@@ -22,6 +22,9 @@ indice_5 :
   - langue officielle le français
 indice_6 : 
   - île de Loos à proximité
+pays:
+  - "Guinée"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine classique à connaître, notamment pour la Guinée, son port et sa position sur une presqu’île, mais peu transversale."
 revue_claude: 2026-12-08

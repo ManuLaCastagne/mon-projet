@@ -20,6 +20,11 @@ indice_6 :
   - Saint Louis
 questions:
  - Quel roi de France, canonisé en 1297 fut marié par sa mère - Blanche de Castille - à Marguerite de Provence ?
+nationalite:
+  - "France"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Saint Louis est une figure majeure de l’histoire de France, liée aux croisades, à la justice royale, à la religion et à l’architecture."
 revue_claude: 2026-12-11

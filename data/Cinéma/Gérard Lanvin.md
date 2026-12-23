@@ -20,6 +20,11 @@ indice_5:
   - Le Boulet
 indice_6:
   - Le Goût des autres
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur français très identifié par plusieurs succès et César, mais moins transversal et fréquent que les grandes figures comiques."
 ---

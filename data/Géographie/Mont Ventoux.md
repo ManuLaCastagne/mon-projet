@@ -24,6 +24,9 @@ indice_6 :
   - mistral
 questions:
  - Quel sommet est surnommé le Géant de Provence ou encore Mont Chauve ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Sommet très connu en France grâce au Tour de France, à la Provence et à son surnom de Géant de Provence."
 revue_claude: 2026-12-07

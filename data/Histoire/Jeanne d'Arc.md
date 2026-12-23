@@ -18,6 +18,11 @@ indice_5 :
   - rituel de canonisation
 indice_6 : 
   - Guerre de Cent Ans
+nationalite:
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle de l’histoire de France, elle relie Guerre de Cent Ans, religion, monarchie, procès, mémoire nationale et canonisation."
 ---

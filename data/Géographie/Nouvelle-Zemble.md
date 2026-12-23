@@ -24,6 +24,9 @@ indice_6 :
   - glace et toundra
 questions:
  - Quel archipel des terres arctiques de la Russie porte un nom signifiant nouvelle Terre en russe?
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Archipel arctique surtout rencontré à propos des essais nucléaires soviétiques et de la Tsar Bomba, avec une portée très spécialisée."
 revue_claude: 2026-11-25

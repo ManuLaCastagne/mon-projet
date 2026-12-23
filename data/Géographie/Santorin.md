@@ -25,6 +25,9 @@ indice_6 :
   - coucher de soleil
 questions:
  - Quelle île grecque de la Mer Egée fut détruite en -1600 par une éruption ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Île volcanique très célèbre, associée à la caldeira, à l’Atlantide et à un patrimoine touristique reconnaissable."
 revue_claude: 2026-12-17

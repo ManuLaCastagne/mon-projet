@@ -20,6 +20,12 @@ indice_5:
   - biographie romancée de personnages historiques
 indice_6:
   - humour noir et décalé
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur populaire identifiable par Le Magasin des suicides, Le Montespan et ses romans historiques, mais moins central que les grands classiques."
 revue_claude: 2026-12-21

@@ -20,6 +20,10 @@ indice_5:
   - philosophe des Lumières
 indice_6:
   - rêveur solitaire
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Rousseau est une figure centrale des Lumières, de la philosophie politique, de la pédagogie, de l’autobiographie et de la Révolution française."
 revue_claude: 2026-12-09

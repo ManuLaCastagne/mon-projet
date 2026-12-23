@@ -20,6 +20,11 @@ indice_5:
   - Écrivain français
 indice_6:
   - Baroque
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Autrice connue pour L’Allée du roi, mais ses autres repères restent moins fréquents dans la culture générale généraliste."
 revue_claude: 2026-12-21

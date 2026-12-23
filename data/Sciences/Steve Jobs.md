@@ -18,6 +18,11 @@ indice_5 :
   - NeXT
 indice_6 : 
   - iPod
+nationalite:
+  - "États-Unis"
+metier:
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Entrepreneur mondialement célèbre, associé à Apple, Pixar, l’informatique, le design et la culture technologique contemporaine."
 revue_claude: 2026-12-14

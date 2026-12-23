@@ -21,6 +21,9 @@ indice_5 :
   - Pays de Galles
 indice_6 : 
   - Loch Ness
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Référence géographique et historique majeure du Royaume-Uni, régulièrement mobilisée dans les quiz sur les îles Britanniques, Londres et l’histoire européenne."
 revue_claude: 2026-12-08

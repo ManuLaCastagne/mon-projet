@@ -22,6 +22,12 @@ indice_6 :
   - Écrivain américain
 questions:
  - En 1993, quel écrivain américain est récompensé par le Prix Médicis étranger pour son roman "Léviathan"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Écrivain américain reconnu, utile pour la littérature postmoderne, New York, le cinéma et les thèmes du hasard et de l’identité."
 revue_claude: 2026-12-10

@@ -20,6 +20,11 @@ indice_6 :
   - assassiné en 1968
 questions:
  - Le 28 août 1963 à Culture_G/Washington, quel pasteur noir...
+nationalite:
+  - "États-Unis"
+metier:
+  - "pasteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle des droits civiques, immédiatement reliée à la ségrégation, au discours de 1963, au Nobel et à son assassinat."
 revue_claude: 2026-12-01

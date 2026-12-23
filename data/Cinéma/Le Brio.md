@@ -22,6 +22,11 @@ indice_6 :
   - Université d'Assas
 questions:
  - La chanson, c'est "Facile", sortie en 2020, il n'y a pas très longtemps. En 2018, pour quel film d'Yvan Attal dans lequel Camélia Jordana incarne une étudiante en droit préparant un concours d'éloquence, Camélia Jordana a-t-elle reçu le César du meilleur espoir féminin?
+realisateur:
+  - "[[Yvan Attal]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français récent connu pour Camélia Jordana et son concours d’éloquence, mais aux possibilités de questions assez limitées."
 ---

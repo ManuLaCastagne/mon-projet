@@ -20,6 +20,12 @@ indice_6 :
   - figure emblématique de l'audiovisuel français
 questions:
  - Quelle grande figure de l'audiovisuel français, disparue en 2020, a présidé le CSA...
+nationalite:
+  - "France"
+metier:
+  - "dirigeant"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Responsable majeur de l'audiovisuel francophone, dont les directions de TF1, Antenne 2, RFI et du CSA offrent plusieurs angles solides."
 revue_claude: 2026-12-22

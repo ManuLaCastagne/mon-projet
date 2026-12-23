@@ -20,6 +20,12 @@ indice_5:
   - autrice américaine
 indice_6:
   - série à suspense
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Autrice populaire du roman policier, mais surtout utile dans le cadre spécialisé des séries médico-légales."
 revue_claude: 2026-12-21

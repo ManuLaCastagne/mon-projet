@@ -19,6 +19,11 @@ indice_5:
   - compositions pour guitare
 indice_6:
   - mari et partenaire musical d'Ida Presti
+nationalite:
+  - "France"
+metier:
+  - "guitariste"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Alexandre Lagoya est important dans la guitare classique, mais reste peu connu et rarement interrogé hors de ce domaine."
 ---

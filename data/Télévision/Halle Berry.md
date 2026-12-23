@@ -20,6 +20,12 @@ indice_6 :
   - Oscar de la meilleure actrice
 questions:
  - En 2002, quelle actrice, ayant un temps été mannequin, devient la 1re comédienne noire à décrocher l'Oscar de la meilleure actrice dans "À l'ombre de la haine" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Actrice hollywoodienne mondialement connue, particulièrement rentable grâce à l'Oscar, X-Men, ses rôles marquants et son parcours pionnier."
 revue_claude: 2026-12-21

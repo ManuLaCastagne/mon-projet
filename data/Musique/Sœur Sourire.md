@@ -22,6 +22,11 @@ indice_6 :
   - 1963
 questions:
  - Sous quel nom de scène connaît-on la religieuse ayant atteint le sommet des hit-parades en 1960 ?
+nationalite:
+  - "Belgique"
+metier:
+  - "religieuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure singulière de la chanson des années 1960, surtout connue grâce au succès international de «Dominique»."
 revue_claude: 2026-12-19

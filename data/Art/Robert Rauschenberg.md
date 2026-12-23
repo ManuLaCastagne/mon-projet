@@ -22,6 +22,12 @@ indice_6:
   - Prix de l'artiste vivant le plus important en 1993
 questions:
   - En 1952, quel artiste américain, célèbre pour ses "combine paintings", participe au 1er happening historique au Black Mountain College ?
+nationalite:
+  - "États-Unis"
+  - "Allemagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Rauschenberg est une figure majeure de l’art contemporain américain, utile pour le Pop art, les Combine paintings et les avant-gardes."
 revue_claude: 2026-12-01

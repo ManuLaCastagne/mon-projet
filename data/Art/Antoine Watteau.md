@@ -18,6 +18,11 @@ indice_5:
   - L'Enseigne de Gersaint
 indice_6:
   - Le Pèlerinage à l'île de Cythère
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Peintre classique associé aux fêtes galantes, régulièrement mobilisé pour caractériser la peinture française du XVIIIe siècle."
 fiche_complete: 2026-12-23

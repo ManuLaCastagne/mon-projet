@@ -24,6 +24,9 @@ indice_6 :
   - rive du Rhin
 questions:
  - omptant  5 000 habitants.  Place financière internationale dominée par le château de ma famille princière, capitale du Géographie/Liechtenstein.
+pays:
+  - "Liechtenstein"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Vaduz est une capitale européenne classique des quiz, mais sa petite taille limite les angles indépendants et l’importance générale."
 revue_claude: 2026-11-25

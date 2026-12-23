@@ -20,6 +20,12 @@ indice_6 :
   - intervieweur
 questions:
  - Quel journaliste et animateur, longtemps présentateur du "Le Grand Journal" a réalisé en 2019 son 1er film, "Toute ressemblance", avec Franck Dubosc, sur l'univers de la télévision ?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Journaliste et animateur central de Canal+, du sport et de la presse culturelle, régulièrement exploitable sous plusieurs angles télévisuels."
 revue_claude: 2026-12-10

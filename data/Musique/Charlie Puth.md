@@ -22,6 +22,12 @@ indice_6 :
   - Chanteur américain
 questions:
  - Début 2015, quel jeune chanteur et musicien américain a rendu hommage à Marvin Gaye dans une chanson homonyme?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Chanteur pop contemporain reconnaissable par See You Again et ses collaborations, mais encore limité comme référence historique de culture générale."
 revue_claude: 2026-11-25

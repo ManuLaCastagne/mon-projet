@@ -22,6 +22,13 @@ indice_6 :
   - Culture et civilisation
 questions:
  - Poète sénégalais...
+nationalite:
+  - "Sénégal"
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Négritude, de la poésie francophone et de la politique sénégalaise, avec de nombreux liens historiques et culturels."
 revue_claude: 2026-12-20

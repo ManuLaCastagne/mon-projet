@@ -23,6 +23,13 @@ indice_6 :
   - Toulouse School of Economics
 questions:
  - A quel architecte et designer américano-canadien doit-on la construction du musée Guggenheim...
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "architecte"
+  - "designer"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Frank Gehry est un architecte contemporain très identifiable grâce à Bilbao, à la Fondation Louis Vuitton et à ses formes déconstructivistes."
 ---

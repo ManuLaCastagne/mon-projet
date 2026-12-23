@@ -22,6 +22,9 @@ indice_5 :
   - fleuve Nairobi
 indice_6 : 
   - bâtiments modernes
+pays:
+  - "Kenya"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande capitale africaine fréquemment reliée au Kenya, aux safaris, à la géopolitique régionale et à l'attentat de 1998."
 ---

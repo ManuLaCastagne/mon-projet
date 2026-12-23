@@ -22,6 +22,12 @@ indice_6 :
   - roses
 questions:
  - Dans l'ouvrage "Terre des Hommes (roman)" paru en 1939, quel homme de lettres et aviateur a écrit  "Aimer, ce n'est point nous regarder l'un l'autre, mais regarder ensemble dans la même direction"?
+nationalite:
+  - "France"
+metier:
+  - "aviateur"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle associant Le Petit Prince, l’aviation, la littérature, la guerre et plusieurs œuvres incontournables."
 verifie_cm034: "2026-11-25"

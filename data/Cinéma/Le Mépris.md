@@ -21,6 +21,11 @@ indice_5:
   - Villa Malaparte
 indice_6:
   - adaptation du roman d'Alberto Moravia
+realisateur:
+  - "[[Jean-Luc Godard]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Classique majeur de Godard et de la Nouvelle Vague, associé à Bardot, Delerue, Capri, la littérature et l’histoire du cinéma.
 revue_claude: 2026-12-11

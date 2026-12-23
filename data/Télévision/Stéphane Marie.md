@@ -18,6 +18,11 @@ indice_5 :
   - paysagiste
 indice_6 : 
   - émissions de loisirs
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 45
 culture_g_justification: "Animateur fortement associé à une émission de jardinage connue, mais dont les possibilités de questions restent limitées."
 revue_claude: 2026-12-22

@@ -20,6 +20,11 @@ indice_6 :
   - prix Nobel de la paix
 questions:
  - Quel homme politique égyptien a conclu les accords de Camp David et un traité de paix avec Israël ?
+nationalite:
+  - "Égypte"
+metier:
+  - "président"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le Nobel, les accords de Camp David, la guerre du Kippour et son assassinat en font un dirigeant incontournable du Proche-Orient contemporain."
 ---

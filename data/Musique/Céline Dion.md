@@ -22,6 +22,11 @@ indice_6 :
   - Ziggy
 questions:
  - En 1984, dans sa chanson "Une colombe", quelle star canadienne dit de cet oiseau qu'il "porte son message..."
+nationalite:
+  - "Canada"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Vedette internationale incontournable, fréquemment interrogée à travers ses chansons, albums, récompenses et performances vocales."
 ---

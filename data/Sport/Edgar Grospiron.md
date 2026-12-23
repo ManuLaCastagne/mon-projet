@@ -20,6 +20,11 @@ indice_6 :
   - Entraîneur
 questions:
  - En 1992, quel skieur a remporté la première médaille d'or du ski acrobatique français dans les bosses ?
+nationalite:
+  - "France"
+metier:
+  - "skieur acrobatique"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion olympique français emblématique du ski de bosses, il fournit quelques questions classiques sur Albertville et le ski acrobatique."
 revue_claude: 2026-12-21

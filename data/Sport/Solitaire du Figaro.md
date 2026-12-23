@@ -20,6 +20,9 @@ indice_6 :
   - Épreuve nautique
 questions:
  - A quel quotidien national français associe-t-on une course à la voile en solitaire ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Course française importante dans la voile, connue pour révéler des navigateurs et constituer une référence de la course en solitaire, mais assez spécialisée."
 revue_claude: 2026-12-07

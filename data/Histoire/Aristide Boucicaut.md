@@ -20,6 +20,9 @@ indice_6 :
   - innovation marketing
 questions:
  - En 1852, à quel négociant français doit-on le 1er grand magasin parisien?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Fondateur du Bon Marché et pionnier du grand magasin, Boucicaut est pertinent pour l’histoire du commerce mais reste une référence secondaire."
 revue_claude: 2026-12-12

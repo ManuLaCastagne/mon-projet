@@ -20,6 +20,9 @@ indice_6 :
   - code d'Hammurabi
 questions:
  - Dans quelle région de l'Orient ancien, établie entre 2 fleuves, a-t-on utilisé des sceaux en forme de cylindre...
+pays:
+  - "Irak"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Région fondatrice des premières villes, de l’écriture et de grands États antiques, très fréquemment mobilisée sous des angles variés."
 ---

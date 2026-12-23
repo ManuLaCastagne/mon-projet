@@ -20,6 +20,12 @@ indice_5:
   - Bonnie and Clyde
 indice_6:
   - Couleur café
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Gainsbourg est une référence incontournable de la chanson française, exploitable par ses œuvres, ses provocations, ses collaborations et son influence culturelle."
 ---
