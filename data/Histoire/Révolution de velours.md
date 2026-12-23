@@ -29,12 +29,12 @@ culture_g_justification: "Épisode classique de la chute des régimes communiste
 
 Quel est le nom donné au mouvement pacifique qui a conduit à la séparation de la [[Tchécoslovaquie]] et l'indépendance de la [[République tchèque]] et de la [[Slovaquie]] en [[1993]] ?
 
-Comment appelle-t-on le processus de transition qui a vu [[Václav Havel]] devenir président de la [[Tchécoslovaquie]] à la suite de manifestations massives en [[Culture générale/1989]] ?
+Comment appelle-t-on le processus de transition qui a vu [[Václav Havel]] devenir président de la [[Tchécoslovaquie]] à la suite de manifestations massives en [[1989]] ?
 
 ###### Description
 
-La [[Révolution de velours]] désigne le mouvement pacifique qui a conduit à la chute du régime communiste en [[Tchécoslovaquie]] en [[Culture générale/1989]]. Ce soulèvement, qui a débuté en novembre de cette année-là et s'est achevé en décembre, est mémorable pour son absence presque totale de violence, symbolisant la transition douce vers la démocratie.
+La [[Révolution de velours]] désigne le mouvement pacifique qui a conduit à la chute du régime communiste en [[Tchécoslovaquie]] en [[1989]]. Ce soulèvement, qui a débuté en novembre de cette année-là et s'est achevé en décembre, est mémorable pour son absence presque totale de violence, symbolisant la transition douce vers la démocratie.
 
 Un fait étonnant souvent ignoré est que le terme "Révolution de velours" a été popularisé par des journalistes occidentaux, expliquant la douceur de cette transition en comparaison avec d'autres pays de l'Europe de l'Est à la même période.
 
-Le 29 décembre [[Culture générale/1989]], [[Václav Havel]], figure emblématique de l'opposition et dramaturge réputé, est élu président de la Tchécoslovaquie, un événement marquant puisqu'il était encore emprisonné pour activités dissidentes quelques mois auparavant.
+Le 29 décembre [[1989]], [[Václav Havel]], figure emblématique de l'opposition et dramaturge réputé, est élu président de la Tchécoslovaquie, un événement marquant puisqu'il était encore emprisonné pour activités dissidentes quelques mois auparavant.

@@ -36,7 +36,7 @@ Quel homme politique a été le dernier président blanc de [[l'Afrique du Sud]]
 
 ###### Description
 
-[[Frederik Willem de Klerk]] est né en [[1936]] à [[Johannesburg]], en [[Afrique du Sud]], et a servi comme président du pays de [[Culture générale/1989]] à [[1994]]. 
+[[Frederik Willem de Klerk]] est né en [[1936]] à [[Johannesburg]], en [[Afrique du Sud]], et a servi comme président du pays de [[1989]] à [[1994]]. 
 
 Il est surtout connu pour avoir contribué à la fin de l'apartheid en travaillant avec [[Nelson Mandela]], qu'il a libéré de prison en [[1990]], ce qui a conduit à de premières élections multiraciales en [[1994]]. 
 

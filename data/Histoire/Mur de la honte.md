@@ -31,7 +31,7 @@ Quel surnom a été donné au [[mur de Berlin]], construit en [[1961]] par la [[
 
 Comment appelait-on communément le [[mur de Berlin]] pendant la période de la [[guerre froide]], en raison de sa fonction d'isoler [[Berlin-Ouest]] et d'entraver la liberté de circulation ?  
 
-Quel était le nom péjoratif attribué au [[mur de Berlin]] par les Occidentaux en référence à sa division de la liberté jusqu'à sa chute en [[Culture générale/1989]] ?
+Quel était le nom péjoratif attribué au [[mur de Berlin]] par les Occidentaux en référence à sa division de la liberté jusqu'à sa chute en [[1989]] ?
 
 ###### Description
 
@@ -41,4 +41,4 @@ Sous l'autorité du gouvernement de la [[RDA]] (République Démocratique Allema
 
 Un fait peu connu est qu'environ 5 000 personnes ont réussi à s'échapper en franchissant de manière audacieuse ce mur pendant son existence, utilisant des tactiques ingénieuses telles que des tunnels, des ballons à air chaud et même des véhicules convertis.
 
-Finalement, le Mur de Berlin fut démantelé le 9 novembre [[Culture générale/1989]], événement marquant qui précipita la chute du [[bloc de l'Est]] et annonça la fin de la [[Guerre froide]].
+Finalement, le Mur de Berlin fut démantelé le 9 novembre [[1989]], événement marquant qui précipita la chute du [[bloc de l'Est]] et annonça la fin de la [[Guerre froide]].

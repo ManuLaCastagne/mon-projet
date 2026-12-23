@@ -37,7 +37,7 @@ Quel est le nom de la [[série télévisée]] diffusée pour la première fois e
 
 L'intrigue suit les aventures du Dr. [[Sam Beckett]], interprété par [[Scott Bakula]], un scientifique qui voyage dans le temps en intégrant les corps d'autres personnes pour corriger des erreurs historiques. 
 
-Un fait étonnant est que [[Code Quantum]] a obtenu une mention spéciale au [[Primetime Emmy Awards]] pour ses effets visuels en [[Culture générale/1989]], mettant en lumière le caractère innovant de la série à l'époque. 
+Un fait étonnant est que [[Code Quantum]] a obtenu une mention spéciale au [[Primetime Emmy Awards]] pour ses effets visuels en [[1989]], mettant en lumière le caractère innovant de la série à l'époque. 
 
 Peu de gens savent que la série a failli se voir accorder une véritable fin en [[1993]], mais faute de renouvellement, les mots "Dr. Beckett ne retourna jamais chez lui" ont conclu le dernier épisode, laissant les fans en suspens.
 

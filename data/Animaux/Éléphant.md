@@ -23,7 +23,7 @@ culture_g_justification: "Animal culturellement incontournable, offrant de nombr
 
 ###### Questions
 
-Quel animal joue un rôle central dans le roman "La mémoire des [[Éléphants]]" publié en [[Culture générale/1989]] par [[Muriel Barbery]] ?
+Quel animal joue un rôle central dans le roman "La mémoire des [[Éléphants]]" publié en [[1989]] par [[Muriel Barbery]] ?
 
 Quel mammifère d'[[Afrique]] et d'[[Asie]] est capable de reconnaître son propre reflet dans un miroir, une compétence rare démontrée pour la première fois en [[2006]]?
 

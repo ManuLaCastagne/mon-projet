@@ -36,7 +36,7 @@ Quel acteur de [[Saturday Night Live]] a incarné [[Wayne Campbell]] dans le fil
 
 [[Mike Myers]] est principalement connu pour son rôle emblématique de [[Austin Powers]] dans la trilogie humoristique éponyme, dont le premier film est sorti en [[1997]]. 
 
-En plus de son succès au cinéma, [[Myers]] a été une figure marquante de l'émission [[Saturday Night Live]] de [[Culture générale/1989]] à [[1995]], où il a créé des personnages mémorables qui ont marqué l'histoire de la télévision américaine. 
+En plus de son succès au cinéma, [[Myers]] a été une figure marquante de l'émission [[Saturday Night Live]] de [[1989]] à [[1995]], où il a créé des personnages mémorables qui ont marqué l'histoire de la télévision américaine. 
 
 Fait étonnant, peu de gens savent que [[Mike Myers]] a reçu une étoile sur le [[Hollywood Walk of Fame]] en [[2002]], et il est l'un des rares acteurs canadiens à avoir atteint cet honneur prestigieux avant l'âge de 40 ans. 
 

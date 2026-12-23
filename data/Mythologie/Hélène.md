@@ -37,7 +37,7 @@ Quelle héroïne, selon une version, voyagea en Crète, à Chypre, en Libye, en 
 
 [[Mythologie/Hélène]] de [[Troie]], souvent surnommée "la plus belle femme du monde", est la fille de [[Zeus]] et de [[Léda]].  
   
-Elle est l'épouse de [[Ménélas]], roi de [[Spartes]], mais elle est enlevée par [[Pâris]], prince de [[Troie]], incitant ainsi la légendaire guerre de [[Troie]] qui a duré dix ans, selon les récits d'[[Homère]] dans l’[[Iliade]].  
+Elle est l'épouse de [[Ménélas]], roi de [[Sparte]], mais elle est enlevée par [[Pâris]], prince de [[Troie]], incitant ainsi la légendaire guerre de [[Troie]] qui a duré dix ans, selon les récits d'[[Homère]] dans l’[[Iliade]].  
   
 Un fait étonnant et moins connu concernant Hélène est que, selon certains récits, elle n'aurait jamais mis les pieds à Troie : le poète [[Stésichore]], dans son poème "Palinodie", affirme qu'Hélène était en réalité en [[Géographie/Égypte]] pendant la guerre.  
   

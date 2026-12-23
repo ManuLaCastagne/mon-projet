@@ -37,7 +37,7 @@ Apprécié pour sa grande vitesse, il peut atteindre jusqu'à 60 km/h, ce qui en
 
 Son histoire remonte à plusieurs siècles, mais c'est en [[1925]] que le [[Fédération Cynologique Internationale]] a reconnu officiellement la race. 
 
-Fait étonnant, en [[Culture générale/1989]], un Sloughi aurait parcouru la distance incroyable de 6 kilomètres à une vitesse moyenne de 55 km/h, établissant ainsi un record jamais certifié en compétition officielle.
+Fait étonnant, en [[1989]], un Sloughi aurait parcouru la distance incroyable de 6 kilomètres à une vitesse moyenne de 55 km/h, établissant ainsi un record jamais certifié en compétition officielle.
 
 ###### Archives questions
 

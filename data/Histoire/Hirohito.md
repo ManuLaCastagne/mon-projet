@@ -29,7 +29,7 @@ culture_g_justification: "Empereur du Japon pendant la Seconde Guerre mondiale, 
 
 Quel [[empereur japonais]] a été le premier titulaire à s'adresser publiquement à son peuple par radio en [[1945]], annonçant la [[reddition du Japon]] pendant la [[Seconde Guerre mondiale]] ?
 
-Quel monarque a été au pouvoir pendant le plus long règne de l'histoire moderne du [[Japon]], ayant commencé en [[1926]] et terminé en [[Culture générale/1989]] ?
+Quel monarque a été au pouvoir pendant le plus long règne de l'histoire moderne du [[Japon]], ayant commencé en [[1926]] et terminé en [[1989]] ?
 
 Quel dirigeant était en fonction lors de la promulgation de la [[Constitution du Japon]] de [[1947]], qui restreignait le rôle de l'empereur à celui d'un symbole de l'État ?
 

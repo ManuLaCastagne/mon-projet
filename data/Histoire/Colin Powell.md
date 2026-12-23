@@ -31,7 +31,7 @@ Quel [[général]] est devenu le premier [[Conseiller à la sécurité nationale
 
 Qui a été le premier [[Afro-Américain]] à servir comme [[secrétaire d'État]] des [[États-Unis]] sous le président [[George W. Bush]] de [[2001]] à [[2005]] ?
 
-Quel officier militaire a été le premier [[Afro-Américain]] à occuper le poste de [[Chef d'État-Major des armées des États-Unis]] de [[Culture générale/1989]] à [[1993]] ?
+Quel officier militaire a été le premier [[Afro-Américain]] à occuper le poste de [[Chef d'État-Major des armées des États-Unis]] de [[1989]] à [[1993]] ?
 
 ###### Description
 

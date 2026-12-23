@@ -42,7 +42,7 @@ L'émission, présentée par [[Jacques Solness]], était un jeu de lettres où l
 
 Un fait étonnant à propos de [[Anagram]] est que c'était l'une des premières émissions de la télévision française à inclure une composante interactive, permettant aux téléspectateurs de participer depuis chez eux via le Minitel, une technologie révolutionnaire à l'époque. 
 
-Bien que l'émission se soit arrêtée en [[Culture générale/1989]], elle a laissé une empreinte durable, notamment en inspirant plusieurs jeux télévisés ultérieurs axés sur le jeu de lettres et le langage.
+Bien que l'émission se soit arrêtée en [[1989]], elle a laissé une empreinte durable, notamment en inspirant plusieurs jeux télévisés ultérieurs axés sur le jeu de lettres et le langage.
 
 ###### Archives questions
 
