@@ -18,7 +18,7 @@ def test_formes_et_metiers_dans_la_forme_de_la_fiche():
     assert I.metiers(["chef d'orchestre", "joueur ou joueuse de rugby à XV"], "Quel chef d'orchestre, ancien joueur…") == ["chef d'orchestre"]
     assert I.metiers(["prêtre catholique", "pape"], "Quel pape catholique…") == ["pape"]
     assert I.metiers(["écrivain ou écrivaine"], "Quel ecrivain") == ["écrivain"]
-    assert I.metiers(["sportif ou sportive", "street artist"], "Quel sportif, street artist…") == []
+    assert I.metiers(["sportif ou sportive", "street artist"], "Quel sportif, street artist…") == ["street artist"]
 
 
 def test_ecrire_fiche_n_ecrase_rien_et_insere_avant_le_score():
