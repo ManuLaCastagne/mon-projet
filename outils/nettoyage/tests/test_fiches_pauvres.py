@@ -85,3 +85,17 @@ def test_completer(tmp_path):
     assert str(fm["fiche_complete"]) == "2026-12-23" and str(fm["revue_claude"]) == "2026-12-23"
     assert t.split("---", 2)[2] == COMPLETE.split("---", 2)[2]  # corps intact
     assert open("data/Cinéma/Pauvre.md", encoding="utf-8").read() == PAUVRE  # refusée : rien écrit
+
+
+def test_questions_tv_comptent():
+    # CM-084 : cas Mannix — 2 questions dans la section, 1 question de jeu TV dans l'en-tête
+    desc = "Série policière américaine diffusée sur CBS de 1967 à 1975, avec Mike Connors en détective privé. " * 5
+    base = "###### Questions\n\nDans quelle série Mike Connors est-il détective ?\n\nQuelle série de CBS dure de 1967 à 1975 ?\n\n###### Description\n\n" + desc
+    sans = fp.mesure("---\nculture_g_score: 47\n---\n" + base, "Mannix")
+    assert sans["questions"] == 2 and any("question" in r for r in fp.raisons(sans))
+    avec = fp.mesure("---\nquestions:\n - Dans quelle série Gail Fisher joue-t-elle Peggy Fair ?\nculture_g_score: 47\n---\n" + base, "Mannix")
+    assert avec["questions"] == 3 and avec["questions_tv"] == 1
+    # une question TV qui cite la réponse, ou déjà recopiée dans la section, ne compte pas
+    cite = fp.mesure("---\nquestions:\n - Qui joue dans Mannix ?\n---\n" + base, "Mannix")
+    dup = fp.mesure("---\nquestions:\n - Quelle série de CBS dure de 1967 à 1975 ?\n---\n" + base, "Mannix")
+    assert cite["questions"] == 2 and dup["questions"] == 2

@@ -8,12 +8,12 @@ Usage (depuis la racine de mon-projet) :
   python3 -I fiches_pauvres.py lister <n> [--exclure fichier.txt]   → JSON des n fiches pauvres prioritaires
   python3 -I fiches_pauvres.py completer [--date AAAA-MM-JJ] <data/Thème/Fiche.md> ...
 
-Fiche pauvre : pas de `fiche_complete`, et moins de 3 questions dans la section Questions, ou une description de moins
+Fiche pauvre : pas de `fiche_complete`, et moins de 3 questions (section Questions et questions de jeux TV de l'en-tête, CM-084), ou une description de moins
 de 400 caractères, ou des questions « Question : … » encore en tête. Priorité : culture_g_score décroissant, puis le
 moins de questions.
 
 Critères de `completer` (refus motivé sinon, la fiche n'est pas écrite) :
-  - au moins 3 questions dans la section Questions, aucune ligne « Question : … » en tête de fiche ;
+  - au moins 3 questions (questions de jeux TV de l'en-tête comprises, CM-084), aucune ligne « Question : … » en tête de fiche ;
   - aucune question qui contient le nom de la fiche ;
   - description d'au moins 400 caractères ;
   - 6 indices remplis (indice_1 à indice_6).
@@ -56,6 +56,24 @@ def section(texte: str, titre: str) -> str:
     return texte[m.end():m.end() + fin.start()] if fin else texte[m.end():]
 
 
+def questions_tv(e: str) -> list[str]:
+    """Questions de jeux TV de l'en-tête (`questions:`), lues comme le fait construire.py de culture-max."""
+    res, dedans = [], False
+    for ligne in e.split("\n"):
+        if re.match(r"^questions:\s*$", ligne):
+            dedans = True
+            continue
+        if dedans:
+            m = re.match(r"^\s*-\s+(.*)$", ligne)
+            if m:
+                res.append(m.group(1).strip().strip("'\""))
+            elif ligne.startswith((" ", "\t")) and res:
+                res[-1] += " " + ligne.strip()
+            elif ligne.strip():
+                break
+    return [q for q in res if q]
+
+
 def mesure(texte: str, nom: str) -> dict:
     e = entete(texte)
     qs = [l.strip() for l in section(texte, "questions?").split("\n") if l.strip() and not l.strip().startswith("!")]
@@ -66,14 +84,19 @@ def mesure(texte: str, nom: str) -> dict:
     sc = re.search(r"(?m)^culture_g_score:\s*(\d+)", e)
     n = norm(nom.split(" (")[0])
     fuites = [q for q in qs if n and re.search(r"\b" + re.escape(n) + r"\b", norm(q))]
-    return {"questions": len(qs), "libres": len(libres), "description": len(desc), "indices": indices,
+    # CM-084 (décision du PO du 23/12/2026) : les questions de jeux TV de l'en-tête (`questions:`) comptent dans les 3,
+    # sauf celles qui citent la réponse (le jeu ne les pose pas) et celles déjà recopiées dans la section Questions.
+    vues = {norm(re.sub(r"<!--.*?-->", "", q)) for q in qs}
+    tv = {norm(q) for q in questions_tv(e)} - vues
+    tv = {q for q in tv if not (n and re.search(r"\b" + re.escape(n) + r"\b", q))}
+    return {"questions": len(qs) + len(tv), "questions_tv": len(tv), "libres": len(libres), "description": len(desc), "indices": indices,
             "score": int(sc.group(1)) if sc else 0, "fuites": fuites, "complete": bool(COMPLETE.search(e))}
 
 
 def raisons(m: dict) -> list[str]:
     r = []
     if m["questions"] < 3:
-        r.append(f"{m['questions']} question(s) dans la section Questions (3 au moins)")
+        r.append(f"{m['questions']} question(s), jeux TV compris (3 au moins)")
     if m["libres"]:
         r.append(f"{m['libres']} ligne(s) « Question : … » encore en tête de fiche")
     if m["fuites"]:

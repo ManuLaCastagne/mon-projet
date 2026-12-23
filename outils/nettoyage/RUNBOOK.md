@@ -372,7 +372,7 @@ Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm00
 
 ## Fiches pauvres et repère « fiche complète » 🌟 (CM-075, décision du PO du 22/12/2026)
 
-Une fiche pauvre a moins de 3 questions, une description de moins de 400 caractères ou des questions « Question : … »
+Une fiche pauvre a moins de 3 questions (les questions de jeux TV de l'en-tête comptent, CM-084), une description de moins de 400 caractères ou des questions « Question : … »
 en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
 
 Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage` :
