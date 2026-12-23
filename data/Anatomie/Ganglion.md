@@ -35,8 +35,14 @@ Comment appelle-t-on les structures nerveuses souvent impliquées dans des patho
 
 Un ganglion est une masse de tissu en forme de nœud, souvent associée au système lymphatique et responsable de la filtration des agents pathogènes dans le corps humain. 
 
-Un fait étonnant est que le plus grand ganglion lymphatique humain jamais enregistré mesurait 5 centimètres de diamètre et a été découvert lors d'une autopsie en [[Vienne]], en [[Autriche]], en 1963. 
+On distingue le ganglion lymphatique, où se rejoignent plusieurs vaisseaux lymphatiques, et le ganglion nerveux, qui regroupe les corps cellulaires de plusieurs neurones. 
 
 Les ganglions sont généralement répartis dans tout le corps, mais ils sont particulièrement concentrés dans les régions du cou, des aisselles et de l'aine. 
 
-Fait intéressant, le terme "ganglion" a été utilisé pour la première fois dans le contexte médical par [[Hippocrate]] dans la Grèce antique au 5ème siècle av. J.-C., soulignant leur importance dans l'étude historique de l'anatomie.
+Parmi les ganglions nerveux, le ganglion ptérygopalatin, situé derrière la cavité nasale, est aussi appelé ganglion de Meckel ; le ganglion trigéminal porte aussi le nom de ganglion de Gasser.
+
+###### Archives description
+
+Un fait étonnant est que le plus grand ganglion lymphatique humain jamais enregistré mesurait 5 centimètres de diamètre et a été découvert lors d'une autopsie en [[Vienne]], en [[Autriche]], en 1963. <!-- cm034 corrigée 2026-12-23 -->
+
+Fait intéressant, le terme "ganglion" a été utilisé pour la première fois dans le contexte médical par [[Hippocrate]] dans la Grèce antique au 5ème siècle av. J.-C., soulignant leur importance dans l'étude historique de l'anatomie. <!-- cm034 corrigée 2026-12-23 -->
