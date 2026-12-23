@@ -7,7 +7,7 @@ tags:
 date:
   - 1930/05/31
 debut: 1930
-fin: 
+fin: 2026
 indice_1 : 
   - Impitoyable
 indice_2 : 
@@ -36,6 +36,7 @@ culture_g_score: 100
 culture_g_justification: "Icône mondiale du western et du cinéma américain, offrant de très nombreux angles sur Leone, la réalisation, les Oscars et ses classiques."
 verifie_cm034: "2026-11-25"
 revue_claude: 2026-11-25
+actualite: 2026
 ---
 ![Image de Clint Eastwood](https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg)
 
@@ -46,6 +47,8 @@ Quel acteur joue l'Homme sans nom, dit « Blondin », dans [[Le Bon, la Brute et
 Quel réalisateur consacre en 1988 le film [[Bird]] au saxophoniste [[Charlie Parker]], incarné par [[Forest Whitaker]] ?
   
 Quel acteur-réalisateur incarne [[William Munny]], ancien tueur reprenant les armes, dans [[Impitoyable]] (1992) ?
+
+Quel acteur et réalisateur américain, oscarisé pour [[Impitoyable]] et [[Million Dollar Baby]], meurt le 22 décembre 2026 à 96 ans à Carmel, ville de Californie dont il fut le maire de 1986 à 1988 ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

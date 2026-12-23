@@ -7,7 +7,7 @@ tags:
 date:
   - 1957/10/18
 debut: 1957
-fin: 
+fin: 2026
 indice_1 : 
   - Les Rita Mitsouko
 indice_2 : 
@@ -28,6 +28,7 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteuse emblématique des Rita Mitsouko, utile pour quelques questions sur le rock français, le duo et la scène alternative."
 revue_claude: 2026-11-25
+actualite: 2026
 ---
 ![Image de Catherine Ringer](https://upload.wikimedia.org/wikipedia/commons/f/fc/Les_Rita_Mitsouko_f7122439.jpg)
 
@@ -36,6 +37,8 @@ revue_claude: 2026-11-25
 Quelle chanteuse interprète « Marcia Baïla », premier grand succès des [[Rita Mitsouko]] en 1984 ?
 
 Quelle chanteuse, née en 1957, a fondé en 1979 les [[Rita Mitsouko]] avec [[Fred Chichin]] ?
+
+Quelle chanteuse des [[Rita Mitsouko]] meurt d'un cancer foudroyant dans la nuit du 14 septembre 2026, à 68 ans, dix-neuf ans après [[Fred Chichin]] ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

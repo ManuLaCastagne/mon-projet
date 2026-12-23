@@ -7,7 +7,7 @@ tags:
 date:
   - 1921/07/08
 debut: 1921
-fin: 
+fin: 2026
 indice_1 : 
   - sociologue et philosophe français
 indice_2 : 
@@ -31,6 +31,7 @@ identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Intellectuel français majeur, rentable pour des questions sur la sociologie, la philosophie, la Résistance et la pensée de la complexité."
 revue_claude: 2026-12-19
+actualite: 2026
 ---
 ![Image de Edgar Morin](https://upload.wikimedia.org/wikipedia/commons/c/cf/Edgar_Morin_LslaP_1549751.jpg)
 
@@ -43,6 +44,8 @@ Quel théoricien de la [[pensée complexe]] est l'auteur de la somme ''[[La Mét
 Quel philosophe français, né en 1921, est entré dans la [[Résistance intérieure française|Résistance]] en 1942 ?
 
 Quel sociologue français, né en 1921, a publié "[[L'Esprit du temps]]" et "[[La Rumeur d'Orléans]]" ?
+
+Quel sociologue et philosophe, penseur de la complexité né en 1921, meurt le 29 mai 2026 à 104 ans et reçoit un hommage national aux [[Invalides]] le 3 juin ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

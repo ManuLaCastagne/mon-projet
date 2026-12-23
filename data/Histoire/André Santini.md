@@ -5,7 +5,7 @@ tags:
   - Années_1980
   - XXe
 debut: 1940
-fin: 
+fin: 2026
 indice_1 : 
   - maire d'Issy-les-Moulineaux
 indice_2 : 
@@ -39,6 +39,8 @@ Quel maire d'[[Issy-les-Moulineaux]] de 1980 à 2026 préside aussi le [[Syndica
 Quel homme politique est secrétaire d'État aux Rapatriés en 1986, puis ministre délégué à la Communication de 1987 à 1988 ?
 
 Quel homme politique, président à vie du jury du [[prix Iznogoud]], en est lui-même lauréat en 2004 ?
+
+Quel maire d'[[Issy-les-Moulineaux]], réélu en mars 2026 pour un neuvième mandat, meurt dans la nuit du 31 mai au 1er juin 2026, à 85 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 
