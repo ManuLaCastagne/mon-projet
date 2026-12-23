@@ -29,7 +29,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel acteur incarne le scientifique Seth Brundle dans La Mouche de [[David Cronenberg]] (1986) ?
+Quel acteur incarne le scientifique Seth Brundle dans [[La Mouche]] de [[David Cronenberg]] (1986) ?
 
 Quel acteur, né en 1952 à [[Pittsburgh]], a joué dans des films emblématiques tels que [[Jurassic Park]] et [[Independence Day]]? <!-- score: 3 -->
 

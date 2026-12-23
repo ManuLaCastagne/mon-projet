@@ -24,8 +24,7 @@ culture_g_score: 80
 culture_g_justification: "Classique du cinéma français adapté de Pagnol, rentable pour son diptyque, ses acteurs, la Provence et son intrigue de vengeance."
 revue_claude: 2026-12-15
 ---
-![Image de Manon des Sources](https://upload.wikimedia.org/wikipedia/commons/2/26/Texte-Manon-des-Sources-1952.png)
-
+![[Pasted image 20261223103923.png]]
 ###### Questions
 
 Quel film de [[Claude Berri]], sorti en 1986, fait suite à ''[[Jean de Florette (film)|Jean de Florette]]'', sorti trois mois plus tôt ?

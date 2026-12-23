@@ -26,14 +26,12 @@ culture_g_score: 60
 culture_g_justification: "Drame historique reconnu grâce à son casting, ses Oscars et son cadre de guerre de Sécession, mais de portée plus limitée que les grands classiques."
 revue_claude: 2026-12-16
 ---
-
-![Image de Retour à Cold Mountain](https://upload.wikimedia.org/wikipedia/commons/7/78/Cold_Mountain-27527.jpg)
-
+![[Pasted image 20261223103545.png]]
 ###### Questions
 
 Pour quel film de 2003 [[Renée Zellweger]] reçoit-elle l'[[Oscar de la meilleure actrice dans un second rôle]] ?
 
-Quel film d'[[Anthony Minghella]] a été tourné en 2002 en [[Caroline du Nord]], en Virginie et en [[Roumanie]] ?
+Quel film d'[[Anthony Minghella]] a été tourné en 2002 en [[Caroline du Nord]], en [[Virginie]] et en [[Roumanie]] ?
 
 En 2004, quel film d'Anthony Minghella met en scène [[Nicole Kidman]] et [[Jude Law]] pendant la [[Guerre de Sécession]] ?
 
