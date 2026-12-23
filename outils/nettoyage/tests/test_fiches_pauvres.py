@@ -66,13 +66,33 @@ def test_mesure_et_raisons():
 
 
 def test_lister(tmp_path):
-    ecrire(tmp_path, "data/Cinéma/Reservoir Dogs.md", PAUVRE)
-    ecrire(tmp_path, "data/Cinéma/Pulp Fiction.md", PAUVRE.replace("culture_g_score: 80", "culture_g_score: 95"))
+    # CM-085 : une fiche courte est une fiche sans description, quel que soit son nombre de questions
+    sans = PAUVRE.split("###### Description")[0]
+    ecrire(tmp_path, "data/Cinéma/Reservoir Dogs.md", sans)
+    ecrire(tmp_path, "data/Cinéma/Pulp Fiction.md", sans.replace("culture_g_score: 80", "culture_g_score: 95"))
+    ecrire(tmp_path, "data/Cinéma/Une question.md", PAUVRE)  # 1 question mais une description : pas courte
     ecrire(tmp_path, "data/Cinéma/Complète.md", COMPLETE)
-    ecrire(tmp_path, "data/Cinéma/Déjà.md", PAUVRE.replace("revue_claude", "fiche_complete: 2026-12-20\nrevue_claude"))
-    ecrire(tmp_path, "data/Listes/Liste.md", PAUVRE)
+    ecrire(tmp_path, "data/Listes/Liste.md", sans)
     l = fp.lister(str(tmp_path), 10)
     assert [f["nom"] for f in l] == ["Pulp Fiction", "Reservoir Dogs"]
+
+
+def test_a_verifier_et_verifiee(tmp_path):
+    # CM-085 : 30 fiches décrites vérifiées par nuit ; jamais relues d'abord, puis score
+    ecrire(tmp_path, "data/Cinéma/Jamais relue.md", PAUVRE.replace("revue_claude: 2026-12-08\n", ""))
+    ecrire(tmp_path, "data/Cinéma/Relue ⭐.md", PAUVRE.replace("culture_g_score: 80", "culture_g_score: 99"))
+    ecrire(tmp_path, "data/Cinéma/Déjà vérifiée.md", PAUVRE.replace("revue_claude", "donnees_verifiees: 2026-12-20\nrevue_claude"))
+    ecrire(tmp_path, "data/Cinéma/Sans description.md", PAUVRE.split("###### Description")[0])
+    noms = [f["nom"] for f in fp.a_verifier(str(tmp_path), 10)]
+    assert noms[0] == "Jamais relue" and "Relue ⭐" in noms
+    assert "Déjà vérifiée" not in noms and "Sans description" not in noms
+    os.chdir(tmp_path)
+    assert fp.principal(["verifiee", "--date", "2026-12-24", "data/Cinéma/Jamais relue.md", "data/Cinéma/Sans description.md"]) == 1
+    t = open("data/Cinéma/Jamais relue.md", encoding="utf-8").read()
+    assert str(yaml.safe_load(t.split("---")[1])["donnees_verifiees"]) == "2026-12-24"
+    assert t.split("---", 2)[2] == PAUVRE.replace("revue_claude: 2026-12-08\n", "").split("---", 2)[2]  # corps intact
+    assert "donnees_verifiees" not in open("data/Cinéma/Sans description.md", encoding="utf-8").read()
+    assert "Jamais relue" not in [f["nom"] for f in fp.a_verifier(str(tmp_path), 10)]
 
 
 def test_completer(tmp_path):
