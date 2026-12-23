@@ -34,8 +34,6 @@ actualite: 2026
 
 Quel acteur incarne Denis Bouley, le père de famille décontracté de la série « [[Fais pas ci, fais pas ça]] » ?
 
-Quel humoriste forme dans les années 1990 la troupe Nous Ç Nous avec [[Jean Dujardin]] ?
-
 Quel acteur et humoriste français, ancien de la troupe Nous Ç Nous, meurt d'un cancer le 15 mars 2026, à 55 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description

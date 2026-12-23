@@ -40,7 +40,7 @@ Quel homme politique est secrétaire d'État aux Rapatriés en 1986, puis minist
 
 Quel homme politique, président à vie du jury du [[prix Iznogoud]], en est lui-même lauréat en 2004 ?
 
-Quel maire d'[[Issy-les-Moulineaux]], réélu pour la neuvième fois en mars 2026, meurt dans la nuit du 31 mai au 1er juin 2026, à 85 ans ? <!-- cm063 actualité 2026-12-23 -->
+Quel maire d'[[Issy-les-Moulineaux]], réélu en mars 2026 pour un neuvième mandat, meurt dans la nuit du 31 mai au 1er juin 2026, à 85 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

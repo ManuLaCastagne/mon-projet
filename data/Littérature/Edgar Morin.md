@@ -45,7 +45,7 @@ Quel philosophe français, né en 1921, est entré dans la [[Résistance intéri
 
 Quel sociologue français, né en 1921, a publié "[[L'Esprit du temps]]" et "[[La Rumeur d'Orléans]]" ?
 
-Quel sociologue et philosophe, né Edgar Nahoum en 1921, meurt le 29 mai 2026 à 104 ans et reçoit un hommage national aux [[Invalides]] le 3 juin ? <!-- cm063 actualité 2026-12-23 -->
+Quel sociologue et philosophe, penseur de la complexité né en 1921, meurt le 29 mai 2026 à 104 ans et reçoit un hommage national aux [[Invalides]] le 3 juin ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 

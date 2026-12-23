@@ -12,7 +12,7 @@ indice_1:
 indice_2:
   - "RTL"
 indice_3:
-  - "Le Petit Théâtre de Bouvard"
+  - "a révélé Muriel Robin et Mimie Mathy"
 indice_4:
   - "né à Coulommiers en 1929"
 indice_5:
