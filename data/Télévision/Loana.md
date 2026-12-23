@@ -14,7 +14,7 @@ indice_3:
 indice_4:
   - "scène de la piscine"
 indice_5:
-  - "née Loana Petrucciani"
+  - "née Petrucciani"
 indice_6:
   - "Nice"
 nationalite:

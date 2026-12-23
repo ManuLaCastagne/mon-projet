@@ -15,7 +15,7 @@ indice_2:
 indice_3:
   - "née Chodron de Courcel"
 indice_4:
-  - "épouse de Jacques Chirac"
+  - "mariée en 1956 à la chapelle Sainte-Clotilde"
 indice_5:
   - "Première dame de 1995 à 2007"
 indice_6:
