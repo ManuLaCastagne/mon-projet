@@ -96,6 +96,12 @@ Interpréter l'intention, puis choisir **un seul geste** (ou deux si l'intention
 - **Lien entre concepts** (« faire le lien avec X ») : vérifier le lien réel entre la fiche et X, puis ajouter à la description
   une phrase sourcée qui le formule avec le wikilink `[[X]]` (`enrichir.ajouter_a_description`). Si X n'a pas de fiche, le
   wikilink la fera apparaître parmi les liens « sans fiche » de l'application ; ne pas créer la fiche sans demande `[création]`.
+- **Compléter la fiche** (« compléter la fiche », « faire la fiche », sur une fiche entière ; décision du PO du 23/12/2026) :
+  si la fiche est pauvre au sens de CM-075, faire sa revue complète selon la section « Fiches pauvres » (questions,
+  description, indices, puis `fiches_pauvres.py completer`) : c'est un seul enrichissement, prioritaire sur la file des
+  fiches pauvres. Les questions déjà présentes sont tapées par le PO ou tirées d'un jeu TV : les **garder telles quelles**
+  (une faute manifeste se signale au PO dans le ticket, sans réécrire la question). Si la fiche n'est pas pauvre, ajouter
+  ce que l'intention demande et le dire dans le ticket.
 - **Nouvelle question** (« ajouter une question sur son frère ») : rédiger une question selon les règles de rédaction ci-dessus,
   réponse = le nom de la fiche, fait sourcé (`enrichir.ajouter_question`, qui refuse une question trop proche d'une existante).
 - **Anecdote / moyen mnémotechnique** (« retenir grâce à cette anecdote ») : ajouter à la description un court paragraphe
@@ -316,8 +322,10 @@ ticket et le signale dans son résumé.
 
 Pour chaque demande, dans l'ordre du ticket :
 1. **Anti-doublon** : `find data -iname "<Nom>.md"`, alias (`aliases:` des frontmatters), variantes évidentes (article, accents,
-   singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer, répondre « existe déjà sous
-   Thème/Nom » dans le ticket. **Si elle existe sous un autre nom** (« Huit femmes » pour `8 femmes`, « Dien Bien Phu » pour
+   singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer. Si elle est pauvre au sens de CM-075
+   (moins de 3 questions, description courte ou indices manquants, ex. `Art/Antoine Watteau.md` le 23/12/2026), la
+   **compléter sur place** comme un enrichissement « compléter la fiche » (CM-043), en gardant ses questions telles
+   quelles ; compte rendu « complétée ». Sinon, répondre « existe déjà sous Thème/Nom » dans le ticket. **Si elle existe sous un autre nom** (« Huit femmes » pour `8 femmes`, « Dien Bien Phu » pour
    `Bataille de Diên Biên Phu`) : ajouter le nom demandé, tel quel, dans les `aliases:` de la fiche, sauf s'il désigne aussi
    un autre concept (homonymie : question au PO). L'application reconnaît alors la demande comme satisfaite, et les liens
    écrits sous ce nom mènent à la fiche (décision du PO du 18/12/2026). Passe dans la PR des créations. **Si la fiche existe mais est vide** (en-tête seul, sans question ni description, ex.
@@ -355,27 +363,20 @@ Outil : `fusionner.py` (documentation en tête du fichier). Règles :
 
 ## Questions « Question : … » invisibles dans le jeu (CM-072, décision du PO du 22/12/2026)
 
-Environ 980 fiches portent des questions écrites « Question : … » en tête du corps, hors de la section `###### Questions` :
-le jeu ne les lit pas. Plus d'un tiers sont tronquées (« … ») ou écrites comme un indice à la première personne.
-
-Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm003/nettoyage` (même demande de fusion) :
-1. `python3 -I <outillage>/questions_libres.py lister 30 --exclure <fiches déjà modifiées cette nuit>` : fiches sans
-   section Questions d'abord, puis par culture_g_score décroissant.
-2. Pour chaque ligne, une décision, vérifiée sur une source (Wikipédia FR, `wp_extrait.py`) :
-   - `deplacer` : question complète, juste, qui ne contient pas le nom de la fiche ;
-   - `corriger` : question tronquée, mal posée, écrite à la première personne ou fautive : proposition réécrite,
-     complète, vérifiée, sans le nom de la fiche, dans le style des questions du coffre ;
-   - `ecarter` : fait faux invérifiable, doublon d'une question de la section Questions, ou pas une question.
-3. `python3 -I <outillage>/questions_libres.py appliquer decisions.json` (essai d'abord avec `--dry-run`). Les lignes
-   d'origine sont recopiées dans « Archives questions » (`cm072 <verdict> <date>`) : rien n'est supprimé.
-4. Compte rendu dans la demande de fusion : fiches traitées, nombre de chaque verdict, fiches restantes.
+**Terminé le 23/12/2026** (PR #92 et #93 de mon-projet) : les 934 lignes « Question : … » ont été déplacées ou réécrites ;
+**plus d'étape de nuit** (décision du PO du 23/12/2026). Si une fiche en contient encore (ajout manuel), elle est traitée
+dans sa revue de fiche pauvre (ci-dessous), avec `questions_libres.py appliquer` (verdicts `deplacer` / `corriger` /
+`ecarter`, ligne d'origine archivée).
 
 ## Fiches pauvres et repère « fiche complète » 🌟 (CM-075, décision du PO du 22/12/2026)
+
+Une fiche que le PO demande de compléter (« Enrichir » sur la fiche, ou `[création]` d'une fiche qui existe déjà et
+est pauvre) passe avant cette file : voir CM-043 et CM-033.
 
 Une fiche pauvre a moins de 3 questions, une description de moins de 400 caractères ou des questions « Question : … »
 en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
 
-Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage` :
+Chaque nuit, après les signalements, le nettoyage et la veille, sur `cm003/nettoyage` :
 1. `python3 -I <outillage>/fiches_pauvres.py lister 20 --exclure <fiches déjà modifiées cette nuit>` : par
    culture_g_score décroissant.
 2. Si la fiche est le doublon d'une autre (ex. « Château de Versailles » et « Palais de Versailles »), ne pas
