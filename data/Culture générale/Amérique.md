@@ -6,5 +6,11 @@ tags:
   - France
 date: 1977
 ---
-Question : [[Claude François]] chantait son tube "[[Magnolias for ever]]" qui était le titre, en 1977, de son dernier album paru de son vivant. En 1711, en provenance de quel continent arriva en France, à [[Paimboeuf]], [[Avant-port de Nantes]],  le 1er spécimen de magnolia grandiflora ?
 
+###### Questions
+
+[[Claude François]] chantait son tube "[[Magnolias for ever]]" qui était le titre, en 1977, de son dernier album paru de son vivant. En 1711, en provenance de quel continent arriva en France, à [[Paimboeuf]], [[Avant-port de Nantes]],  le 1er spécimen de magnolia grandiflora ?
+
+###### Archives questions
+
+Question : [[Claude François]] chantait son tube "[[Magnolias for ever]]" qui était le titre, en 1977, de son dernier album paru de son vivant. En 1711, en provenance de quel continent arriva en France, à [[Paimboeuf]], [[Avant-port de Nantes]],  le 1er spécimen de magnolia grandiflora ? <!-- cm072 deplacer 2026-12-23 -->

@@ -6,5 +6,11 @@ date: 2018
 culture_g_score: 20
 culture_g_justification: "Héros récent de littérature jeunesse, principalement connu des lecteurs concernés et très rarement interrogé dans les quiz généralistes."
 ---
-Question : Dans un roman pour la jeunesse paru en 2018, quel héros créé par [[Christophe Mauri]] est présenté comme le génie de la bêtise?
 
+###### Questions
+
+Dans un roman pour la jeunesse paru en 2018, quel héros créé par [[Christophe Mauri]] est présenté comme le génie de la bêtise?
+
+###### Archives questions
+
+Question : Dans un roman pour la jeunesse paru en 2018, quel héros créé par [[Christophe Mauri]] est présenté comme le génie de la bêtise? <!-- cm072 deplacer 2026-12-23 -->
