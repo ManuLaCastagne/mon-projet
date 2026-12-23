@@ -96,6 +96,12 @@ Interpréter l'intention, puis choisir **un seul geste** (ou deux si l'intention
 - **Lien entre concepts** (« faire le lien avec X ») : vérifier le lien réel entre la fiche et X, puis ajouter à la description
   une phrase sourcée qui le formule avec le wikilink `[[X]]` (`enrichir.ajouter_a_description`). Si X n'a pas de fiche, le
   wikilink la fera apparaître parmi les liens « sans fiche » de l'application ; ne pas créer la fiche sans demande `[création]`.
+- **Compléter la fiche** (« compléter la fiche », « faire la fiche », sur une fiche entière ; décision du PO du 23/12/2026) :
+  si la fiche est pauvre au sens de CM-075, faire sa revue complète selon la section « Fiches pauvres » (questions,
+  description, indices, puis `fiches_pauvres.py completer`) : c'est un seul enrichissement, prioritaire sur la file des
+  fiches pauvres. Les questions déjà présentes sont tapées par le PO ou tirées d'un jeu TV : les **garder telles quelles**
+  (une faute manifeste se signale au PO dans le ticket, sans réécrire la question). Si la fiche n'est pas pauvre, ajouter
+  ce que l'intention demande et le dire dans le ticket.
 - **Nouvelle question** (« ajouter une question sur son frère ») : rédiger une question selon les règles de rédaction ci-dessus,
   réponse = le nom de la fiche, fait sourcé (`enrichir.ajouter_question`, qui refuse une question trop proche d'une existante).
 - **Anecdote / moyen mnémotechnique** (« retenir grâce à cette anecdote ») : ajouter à la description un court paragraphe
@@ -113,17 +119,23 @@ ou impossible (raison).
 
 ## Indices de « Qui suis-je ? » (CM-050)
 
-Le jeu « Qui suis-je ? » révèle les clés `indice_1` à `indice_6` de l'en-tête **dans l'ordre**. Ils doivent aller du plus
-vague au plus précis, et aucun ne doit donner la réponse avant les derniers. Règle : on **permute**, on ne réécrit pas.
+**Règle révisée le 23/12/2026 (CM-079, revue d'usage du PO)** : un indice vague (« peintre de l'élégance mélancolique »)
+n'élimine rien et rend le jeu frustrant. Chaque indice doit être **précis**, et ils vont **du plus difficile au plus
+facile**, comme à la télévision : d'abord un fait rare mais décisif, à la fin le classique que tout le monde connaît
+(œuvre la plus célèbre, nom d'un proche). Le jeu ouvre désormais la partie sur la fiche d'identité (CM-078 : nationalité,
+métier, année et lieu de naissance) ; les indices ne la répètent pas. Le jeu révèle `indice_1` à `indice_6` dans l'ordre,
+en remontant toutefois ceux que les questions de la fiche ne citent pas. Règle : on **permute**, on ne réécrit pas.
 Aucun indice n'est modifié, ajouté ni supprimé ; le module `indices.py` le garantit (le reste de la fiche est conservé à l'octet près).
 
 - Signalement `- [indice] Thème/Fiche · « indice N trop révélateur : … »` (`indices.lire(ligne)`) : appliquer
   `indices.mettre_en_dernier(texte, indice)`, sans recherche web. Ces lignes ne comptent pas dans les 100 questions
   d'un lot et passent dans la même PR que les fiches du lot. Si l'indice n'est plus dans la fiche, le dire dans le ticket.
-- Lot ordinaire : pour chaque fiche traitée, relire ses indices et, s'ils ne vont pas du vague au précis, appliquer
-  `indices.reordonner(texte, ordre)`. En tête, les indices génériques (domaine, époque, pays, métier) ; à la fin, ceux qui
-  désignent presque à coup sûr la réponse (nom d'un proche, œuvre la plus célèbre, mot du nom de la fiche). Aucune recherche
-  web pour cela : c'est un tri à la lecture. Dans le doute, laisser l'ordre tel quel.
+- Lot ordinaire : pour chaque fiche traitée, relire ses indices et, s'ils ne vont pas du plus difficile au plus facile,
+  appliquer `indices.reordonner(texte, ordre)`. En tête, les faits précis mais peu connus (une œuvre secondaire, un lieu,
+  une date, un élève, un prix) ; à la fin, ceux qui désignent presque à coup sûr la réponse (nom d'un proche, œuvre la plus
+  célèbre, mot du nom de la fiche). Un indice générique (domaine, époque, pays, métier) répète la fiche d'identité : il
+  passe en dernier parmi les difficiles, et se signale au PO s'il n'apporte rien. Aucune recherche web pour cela : c'est un
+  tri à la lecture. Dans le doute, laisser l'ordre tel quel.
 - Compte rendu : nombre de fiches réordonnées dans le commentaire du lot.
 
 ## Listes = tiroirs du jeu (CM-055, décision du PO du 06/12/2026)
@@ -316,8 +328,10 @@ ticket et le signale dans son résumé.
 
 Pour chaque demande, dans l'ordre du ticket :
 1. **Anti-doublon** : `find data -iname "<Nom>.md"`, alias (`aliases:` des frontmatters), variantes évidentes (article, accents,
-   singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer, répondre « existe déjà sous
-   Thème/Nom » dans le ticket. **Si elle existe sous un autre nom** (« Huit femmes » pour `8 femmes`, « Dien Bien Phu » pour
+   singulier/pluriel, nom complet). Si la fiche existe et a des questions : ne rien créer. Si elle est pauvre au sens de CM-075
+   (moins de 3 questions, description courte ou indices manquants, ex. `Art/Antoine Watteau.md` le 23/12/2026), la
+   **compléter sur place** comme un enrichissement « compléter la fiche » (CM-043), en gardant ses questions telles
+   quelles ; compte rendu « complétée ». Sinon, répondre « existe déjà sous Thème/Nom » dans le ticket. **Si elle existe sous un autre nom** (« Huit femmes » pour `8 femmes`, « Dien Bien Phu » pour
    `Bataille de Diên Biên Phu`) : ajouter le nom demandé, tel quel, dans les `aliases:` de la fiche, sauf s'il désigne aussi
    un autre concept (homonymie : question au PO). L'application reconnaît alors la demande comme satisfaite, et les liens
    écrits sous ce nom mènent à la fiche (décision du PO du 18/12/2026). Passe dans la PR des créations. **Si la fiche existe mais est vide** (en-tête seul, sans question ni description, ex.
@@ -355,29 +369,32 @@ Outil : `fusionner.py` (documentation en tête du fichier). Règles :
 
 ## Questions « Question : … » invisibles dans le jeu (CM-072, décision du PO du 22/12/2026)
 
-Environ 980 fiches portent des questions écrites « Question : … » en tête du corps, hors de la section `###### Questions` :
-le jeu ne les lit pas. Plus d'un tiers sont tronquées (« … ») ou écrites comme un indice à la première personne.
-
-Chaque nuit, après le nettoyage et la veille d'actualité, sur la branche `cm003/nettoyage` (même demande de fusion) :
-1. `python3 -I <outillage>/questions_libres.py lister 30 --exclure <fiches déjà modifiées cette nuit>` : fiches sans
-   section Questions d'abord, puis par culture_g_score décroissant.
-2. Pour chaque ligne, une décision, vérifiée sur une source (Wikipédia FR, `wp_extrait.py`) :
-   - `deplacer` : question complète, juste, qui ne contient pas le nom de la fiche ;
-   - `corriger` : question tronquée, mal posée, écrite à la première personne ou fautive : proposition réécrite,
-     complète, vérifiée, sans le nom de la fiche, dans le style des questions du coffre ;
-   - `ecarter` : fait faux invérifiable, doublon d'une question de la section Questions, ou pas une question.
-3. `python3 -I <outillage>/questions_libres.py appliquer decisions.json` (essai d'abord avec `--dry-run`). Les lignes
-   d'origine sont recopiées dans « Archives questions » (`cm072 <verdict> <date>`) : rien n'est supprimé.
-4. Compte rendu dans la demande de fusion : fiches traitées, nombre de chaque verdict, fiches restantes.
+**Terminé le 23/12/2026** (PR #92 et #93 de mon-projet) : les 934 lignes « Question : … » ont été déplacées ou réécrites ;
+**plus d'étape de nuit** (décision du PO du 23/12/2026). Si une fiche en contient encore (ajout manuel), elle est traitée
+dans sa revue de fiche pauvre (ci-dessous), avec `questions_libres.py appliquer` (verdicts `deplacer` / `corriger` /
+`ecarter`, ligne d'origine archivée).
 
 ## Fiches pauvres et repère « fiche complète » 🌟 (CM-075, décision du PO du 22/12/2026)
+
+Une fiche que le PO demande de compléter (« Enrichir » sur la fiche, ou `[création]` d'une fiche qui existe déjà et
+est pauvre) passe avant cette file : voir CM-043 et CM-033.
 
 Une fiche pauvre a moins de 3 questions (les questions de jeux TV de l'en-tête comptent, CM-084), une description de moins de 400 caractères ou des questions « Question : … »
 en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
 
-Chaque nuit, après les signalements, le nettoyage, la veille et les questions libres, sur `cm003/nettoyage` :
-1. `python3 -I <outillage>/fiches_pauvres.py lister 20 --exclure <fiches déjà modifiées cette nuit>` : par
-   culture_g_score décroissant.
+**Une fiche pauvre n'est garnie que si le PO le demande (CM-082, décision du PO du 23/12/2026).** Une fiche courte peut
+l'être par choix (ex. « Manumission » : une question de vocabulaire, rien de plus) ; la nuit ne garnit plus d'office les
+fiches pauvres et `fiches_pauvres.py lister` ne sert plus à choisir le travail de la nuit (seulement à mesurer). Dans
+l'application, une fiche pauvre s'affiche en ambre ; un toucher la demande. Les demandes arrivent dans les tickets
+`signalement` sous la forme `- [garnir] Thème/Fiche` (pas de question ni d'intention). Une demande `[enrichir]` sur une
+fiche entière pauvre ou une demande `[création]` sur une fiche pauvre existante (règle du 23/12/2026) valent aussi demande
+de garnissage, en gardant les questions du PO.
+
+Chaque nuit, après les signalements, le nettoyage et la veille, sur `cm003/nettoyage`, pour chaque
+ligne `[garnir]` des tickets, des plus anciens aux plus récents, **au plus 20 par nuit** (les suivantes attendent la nuit
+d'après ; le ticket n'est fermé qu'une fois toutes ses lignes traitées) :
+1. Retrouver la fiche (renommages CM-070 compris). Si elle n'est plus pauvre (`fiches_pauvres.py completer` la refuserait
+   pour aucune raison, ou elle porte déjà 🌟), répondre « déjà garnie » dans le ticket.
 2. Si la fiche est le doublon d'une autre (ex. « Château de Versailles » et « Palais de Versailles »), ne pas
    l'enrichir : la noter dans le compte rendu pour un lot de fusion (CM-071).
 3. Sinon, revue de la fiche entière, chaque fait vérifié sur une source (Wikipédia FR, `wp_extrait.py`) :
@@ -387,10 +404,11 @@ Chaque nuit, après les signalements, le nettoyage, la veille et les questions l
    - description : au moins 400 caractères, avec les personnes, dates et œuvres clés (pour un film : réalisateur,
      acteurs principaux, année, distinctions) ; liens conformes à CM-060 (pas de pays ni de grande ville-dimension,
      pas de lien vers une année ni vers la fiche elle-même) ;
-   - indices : les 6, du plus vague au plus précis, sans le nom (`indices.py`).
+   - indices : les 6, précis, du plus difficile au plus facile, sans le nom ni la fiche d'identité (`indices.py`, CM-079).
 4. `python3 -I <outillage>/fiches_pauvres.py completer data/<fiche>.md …` : pose `fiche_complete` et `revue_claude`
    seulement si les critères sont remplis ; une fiche refusée reste à reprendre la nuit suivante.
-5. Compte rendu dans la demande de fusion : fiches complétées, refus et raisons, doublons repérés.
+5. Compte rendu dans la demande de fusion et dans le ticket : fiches garnies, refus et raisons, doublons repérés. Les
+   questions déjà présentes (souvent tapées par le PO ou tirées d'un jeu télé) sont gardées telles quelles.
 
 ## Tiroirs à vérifier (CM-076, décisions du PO du 22/12/2026)
 
@@ -407,3 +425,22 @@ Chaque nuit, après les autres tâches, sur `cm003/nettoyage` : jusqu'à 2 tiroi
    L'application ne joue que les tiroirs `verifie`.
 4. Compte rendu dans la demande de fusion : tiroirs vérifiés, membres écartés et raisons.
 
+
+## Fiche d'identité (CM-078, décision du PO du 23/12/2026)
+
+Les fiches portent dans leur en-tête des propriétés d'identité : `nationalite`, `metier`, `lieu_naissance` (personnes),
+`auteur`, `realisateur`, `pays` (œuvres), `pays`, `region` (lieux). Elles viennent des facettes Wikidata (CM-044) par
+`outils/facettes/identite.py`, avec `identite: a_verifier`. Les dates restent dans `debut` / `fin`.
+
+Chaque nuit, après les fiches pauvres, sur `cm003/nettoyage` :
+1. Collecte (réseau) : `python3 -I outils/facettes/facettes.py --increment outils/facettes/resultats/facettes_coffre.json
+   --lieux 300` (lieu de naissance des personnes, région des lieux ; 300 fiches au plus), puis
+   `python3 -I outils/facettes/identite.py ecrire`. Le script n'écrase jamais une clé présente : une correction du PO ou
+   de la nuit reste.
+2. Vérification de 30 fiches `identite: a_verifier`, par culture_g_score décroissant, sur Wikipédia FR :
+   - une valeur fausse est corrigée dans l'en-tête ; l'ancienne valeur va dans « ###### Archives en-tête » avec
+     `<!-- cm078 corrigée AAAA-MM-JJ : motif -->` ;
+   - métier : un ou deux, ceux qui font la notoriété de la personne, au masculin ou au féminin selon la personne ;
+     nationalité : celle que retiendrait un quiz (pays moderne) ;
+   - une fiche dont tout est juste passe à `identite: verifiee`.
+3. Compte rendu dans la demande de fusion : fiches complétées, vérifiées, corrections et leurs motifs.
