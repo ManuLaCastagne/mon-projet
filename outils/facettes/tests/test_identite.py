@@ -12,6 +12,12 @@ def test_formes_et_metiers_dans_la_forme_de_la_fiche():
     assert I.metiers(["artiste", "artiste peintre", "graveur ou graveuse d'estampes"], "Quel peintre du XVIIIe…") == ["peintre"]
     assert I.metiers(["archevêque", "pape", "personnalité politique"], "Quel pape polonais…") == ["pape"]
     assert I.metiers(["joueur ou joueuse de basket-ball"], "Quel pivot de la NBA…") == []
+    assert I.metiers(["acteur ou actrice"], "Elle tourne avec l'acteur Alain Delon.") == []
+    assert I.metiers(["acteur ou actrice"], "Elle tourne avec le réalisateur [[Jean Renoir]], puis comme acteur Pierre X.") == []
+    assert I.metiers(["compositeur ou compositrice"], "Son chef-d'œuvre Carmen") == []
+    assert I.metiers(["chef d'orchestre", "joueur ou joueuse de rugby à XV"], "Quel chef d'orchestre, ancien joueur…") == ["chef d'orchestre"]
+    assert I.metiers(["prêtre catholique", "pape"], "Quel pape catholique…") == ["pape"]
+    assert I.metiers(["écrivain ou écrivaine"], "Quel ecrivain") == ["écrivain"]
 
 
 def test_ecrire_fiche_n_ecrase_rien_et_insere_avant_le_score():
@@ -35,3 +41,16 @@ def test_proprietes_selon_la_nature():
 def test_le_domaine_n_est_pas_un_metier_et_un_pays_n_est_pas_en_lui_meme():
     assert I.metiers(["acteur ou actrice de cinéma", "musicien ou musicienne de jazz"], "le cinéma et le jazz") == []
     assert I.proprietes({"nature": "lieu", "nom": "Koweït", "pays": ["Koweït"]}, "", set()) == {}
+
+
+def test_nationalites_modernes_et_ordre_de_la_fiche():
+    f = {"nationalites_detail": ["France", "Empire russe", "duché de Varsovie"]}
+    assert I.nationalites(f, "Quel compositeur polonais…", {"France", "Russie", "Pologne"}) == ["Pologne", "France"]
+    assert I.nationalites({"nationalites_detail": ["royaume d'Angleterre"]}, "", {"Royaume-Uni"}) == ["Angleterre"]
+    assert I.nationalites({"nationalites_detail": ["Athènes", "Hambourg"]}, "", {"Grèce"}) == []
+
+
+def test_garde_fou_de_rattachement():
+    assert not I.coherent("Anatomie/Zygomatiques", {"nature": "film"}, "")
+    assert not I.coherent("Musique/X", {"nature": "lieu"}, "Quelle chanson… Quelle chanson de Daho…")
+    assert I.coherent("Cinéma/X", {"nature": "film"}, "Quel film de 1985…")

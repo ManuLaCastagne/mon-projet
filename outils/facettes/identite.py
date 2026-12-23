@@ -48,53 +48,124 @@ def formes(libelle: str) -> list[str]:
     return [m.group(1) + m.group(3), m.group(2) + m.group(3)]
 
 
-GENERIQUES = {"artiste", "personnalite", "auteur", "autrice", "personne", "membre"}
+# Premiers mots qui ne disent pas le métier à eux seuls : il faut alors le libellé entier (« joueur de rugby »).
+VAGUES = {"artiste", "personnalite", "auteur", "autrice", "personne", "membre", "joueur", "joueuse", "chef", "cheffe",
+          "sportif", "sportive", "createur", "creatrice", "directeur", "directrice", "metteur", "metteuse", "coureur",
+          "coureuse", "grand", "grande", "dame", "maitresse", "homme", "femme", "agent", "professeur", "professeure"}
+
+
+def simple(t: str) -> str:
+    """Sans accents, casse et longueur conservées (é → e, œ reste œ) : les positions restent celles du texte."""
+    return "".join(c for c in unicodedata.normalize("NFD", unicodedata.normalize("NFC", t)) if not unicodedata.combining(c))
+
+
+def occurrences(cand: str, texte: str) -> list[int]:
+    """Positions où la fiche désigne son sujet par ce mot : mot entier (ni trait d'union ni apostrophe collés),
+    pas suivi d'un lien ou d'un nom propre (« l'acteur [[Alain Delon]] », « le réalisateur John Ford »), pas précédé
+    d'un article défini qui désigne quelqu'un d'autre (« l'écrivain », « du peintre »)."""
+    plain = simple(texte)
+    low = plain.lower()
+    res = []
+    for m in re.finditer(r"(?<![\w'-])" + re.escape(simple(cand).lower()) + r"(?![\w'-])", low):
+        suite = plain[m.end():m.end() + 4]
+        if re.match(r"\s*\[\[", suite) or re.match(r" [A-Z]", suite):
+            continue
+        avant = low[max(0, m.start() - 6):m.start()]
+        if re.search(r"(\bl'|\ble |\bla |\bdu |\bau |\bdes |\bles )$", avant):
+            continue
+        res.append(m.start())
+    return res
 
 
 def metiers(libelles: list[str], texte: str, maximum: int = 2) -> list[str]:
-    """Métiers que la fiche nomme, dans la forme qu'elle emploie, par ordre d'apparition, un seul par mot.
-    Pour chaque libellé Wikidata, on cherche la forme complète (« réalisateur de cinéma »), puis son premier et son
-    dernier mot (« réalisateur », « peintre » pour « artiste peintre »), hors mots trop vagues."""
-    t = sans_accents(texte)
+    """Métiers que la fiche nomme, au plus 2, par ordre d'apparition, un seul par premier mot. Pour chaque libellé
+    Wikidata, toutes les formes (« acteur » / « actrice ») sont cherchées et la plus précoce l'emporte ; on garde le
+    libellé entier, à défaut son premier mot s'il est assez précis. La valeur écrite reprend la graphie de Wikidata."""
     trouves = {}
     for lib in libelles:
-        for f in formes(lib):
-            mots = [w for w in re.findall(r"[\w'-]+", f) if len(w) > 3]
-            # le dernier mot seulement pour un nom composé sans préposition (« artiste peintre ») : dans
-            # « acteur de cinéma » ou « musicien de jazz », c'est le domaine, pas le métier
-            compose = len(f.split()) > 1 and not re.search(r"\b(de|d'|du|des|en|à|au|aux|et)\b", f)
-            cands = [f] + [w for w in (mots[:1] + (mots[-1:] if compose else [])) if sans_accents(w) not in GENERIQUES]
+        meilleur = None
+        for f in formes(lib.strip()):
+            premier = f.split(" ")[0]
+            cands = [f, premier] if " " in f and sans_accents(premier) not in VAGUES else [f]
+            if f.startswith("artiste ") and len(f.split()) == 2:  # « artiste peintre » → « peintre »
+                cands.append(f.split()[1])
             for cand in cands:
-                m = re.search(r"(?<!\w)" + re.escape(sans_accents(cand)) + r"(?!\w)", t)
-                if m:
-                    tete = sans_accents(cand.split(" ")[0])[:7]
-                    if tete not in trouves or m.start() < trouves[tete][0]:
-                        trouves[tete] = (m.start(), texte_original(texte, m.start(), len(cand)))
+                pos = occurrences(cand, texte)
+                if pos and (meilleur is None or pos[0] < meilleur[0]):
+                    meilleur = (pos[0], cand)
+                if pos:
                     break
-            else:
-                continue
-            break
-    return [c for _, c in sorted(trouves.values())][:maximum]
+        if meilleur:
+            tete = sans_accents(meilleur[1].split(" ")[0])[:7]
+            if tete not in trouves or meilleur[0] < trouves[tete][0]:
+                trouves[tete] = meilleur
+    return [c.strip() for _, c in sorted(trouves.values())][:maximum]
 
 
-def texte_original(texte: str, debut: int, n: int) -> str:
-    """Le mot tel que la fiche l'écrit (accents compris) ; la normalisation garde les positions du texte en minuscules."""
-    return texte.lower()[debut:debut + n] if len(sans_accents(texte)) == len(texte) else _retrouver(texte, debut, n)
+# Nationalités : un quiz retient la nation moderne ; les États historiques fréquents y sont ramenés, et une valeur qui
+# n'est ni un pays moderne ni dans cette table (une ville, une principauté) n'est pas écrite.
+HISTORIQUES = {
+    "royaume d'Angleterre": "Angleterre", "royaume d'Écosse": "Écosse", "royaume de Grande-Bretagne": "Royaume-Uni",
+    "Royaume-Uni de Grande-Bretagne et d'Irlande": "Royaume-Uni", "royaume d'Irlande": "Irlande",
+    "royaume de France": "France", "Premier Empire": "France", "Second Empire": "France", "Troisième République": "France",
+    "monarchie constitutionnelle française": "France", "royaume des Francs": "France", "Francie occidentale": "France",
+    "Empire allemand": "Allemagne", "république de Weimar": "Allemagne", "Troisième Reich": "Allemagne",
+    "Allemagne de l'Ouest": "Allemagne", "République démocratique allemande": "Allemagne", "royaume de Prusse": "Allemagne",
+    "royaume de Saxe": "Allemagne", "royaume de Bavière": "Allemagne", "duché de Bavière": "Allemagne",
+    "électorat de Cologne": "Allemagne", "Saint-Empire romain germanique": "Allemagne", "Confédération germanique": "Allemagne",
+    "Autriche-Hongrie": "Autriche", "empire d'Autriche": "Autriche", "Cisleithanie": "Autriche",
+    "principauté archiépiscopale de Salzbourg": "Autriche", "archiduché d'Autriche": "Autriche",
+    "royaume d'Italie": "Italie", "Royaume de Sardaigne": "Italie", "royaume de Sardaigne": "Italie", "États pontificaux": "Italie",
+    "république de Venise": "Italie", "république de Gênes": "Italie", "royaume de Naples": "Italie", "duché de Milan": "Italie",
+    "grand-duché de Toscane": "Italie", "royaume des Deux-Siciles": "Italie", "république de Florence": "Italie",
+    "Empire russe": "Russie", "Union des républiques socialistes soviétiques": "Russie", "tsarat de Moscou": "Russie",
+    "grande-principauté de Moscou": "Russie", "république socialiste fédérative soviétique de Russie": "Russie",
+    "duché de Varsovie": "Pologne", "royaume du Congrès": "Pologne", "Royaume du Congrès": "Pologne",
+    "république des Deux Nations": "Pologne", "royaume de Pologne": "Pologne", "Deuxième République de Pologne": "Pologne",
+    "royaume de Portugal": "Portugal", "Provinces-Unies": "Pays-Bas", "Royaume des Pays-Bas": "Pays-Bas",
+    "Pays-Bas septentrionaux": "Pays-Bas", "Pays-Bas espagnols": "Belgique", "Pays-Bas des Habsbourg": "Belgique",
+    "royaume de Bohême": "Tchéquie", "Tchécoslovaquie": "Tchéquie", "Première République tchécoslovaque": "Tchéquie",
+    "Deuxième République tchécoslovaque": "Tchéquie", "royaume de Hongrie": "Hongrie", "royaume de Roumanie": "Roumanie",
+    "Empire ottoman": "Turquie", "royaume d'Égypte": "Égypte", "République arabe unie": "Égypte", "sultanat d'Égypte": "Égypte",
+    "République d'Égypte": "Égypte", "empire du Japon": "Japon", "dynastie Qing": "Chine", "république de Chine": "Chine",
+    "République populaire de Chine": "Chine", "royaume de Navarre": "Espagne", "couronne de Castille": "Espagne",
+    "royaume d'Espagne": "Espagne", "Raj britannique": "Inde", "Yougoslavie": "Serbie",
+    "république fédérative socialiste de Yougoslavie": "Serbie",
+}
+ADJECTIFS = {
+    "France": "francais", "Allemagne": "allemand", "Autriche": "autrichien", "Italie": "italien", "Espagne": "espagnol",
+    "Royaume-Uni": "britannique", "Angleterre": "anglais", "Écosse": "ecossais", "Irlande": "irlandais",
+    "États-Unis": "americain", "Canada": "canadien", "Russie": "russe", "Pologne": "polonais", "Belgique": "belge",
+    "Suisse": "suisse", "Pays-Bas": "neerlandais", "Grèce": "grec", "Japon": "japonais", "Chine": "chinois",
+    "Brésil": "bresilien", "Argentine": "argentin", "Mexique": "mexicain", "Suède": "suedois", "Norvège": "norvegien",
+    "Danemark": "danois", "Portugal": "portugais", "Tchéquie": "tcheque", "Hongrie": "hongrois", "Roumanie": "roumain",
+    "Australie": "australien", "Inde": "indien", "Égypte": "egyptien", "Turquie": "turc", "Colombie": "colombien",
+    "Cuba": "cubain", "Chili": "chilien", "Israël": "israelien", "Algérie": "algerien", "Maroc": "marocain",
+    "Tunisie": "tunisien", "Sénégal": "senegalais", "Finlande": "finlandais", "Islande": "islandais",
+    "Ukraine": "ukrainien", "Serbie": "serbe", "Croatie": "croate", "Liban": "libanais", "Iran": "iranien",
+    "Nouvelle-Zélande": "neo-zelandais", "Jamaïque": "jamaicain", "Pérou": "peruvien", "Venezuela": "venezuelien",
+    "Corée du Sud": "coreen", "Vietnam": "vietnamien", "Côte d'Ivoire": "ivoirien", "Cameroun": "camerounais",
+}
 
 
-def _retrouver(texte: str, debut: int, n: int) -> str:
-    # sans_accents peut changer la longueur (œ, æ) : on reconstruit la position caractère par caractère.
-    pos, k = 0, 0
-    for i, ch in enumerate(texte):
-        if k == debut:
-            pos = i
-            break
-        k += len(sans_accents(ch))
-    fin, k2 = pos, 0
-    while fin < len(texte) and k2 < n:
-        k2 += len(sans_accents(texte[fin]))
-        fin += 1
-    return texte[pos:fin].lower()
+def ordonner(pays: list[str], texte: str) -> list[str]:
+    """Les pays que la fiche nomme (nom ou adjectif), dans l'ordre où elle les nomme, puis les autres."""
+    t = sans_accents(texte)
+    def pos(p):
+        ps = [m.start() for w in (sans_accents(p), ADJECTIFS.get(p, "§")) for m in re.finditer(r"(?<![\w-])" + re.escape(w), t)]
+        return min(ps) if ps else None
+    nommes = sorted((x for x in pays if pos(x) is not None), key=pos)
+    return nommes + [x for x in pays if x not in nommes]
+
+
+def nationalites(f: dict, texte: str, modernes: set[str]) -> list[str]:
+    vues = []
+    for v in f.get("nationalites_detail") or f.get("nationalites") or []:
+        n = HISTORIQUES.get(v, v)
+        if n in modernes or n in ADJECTIFS:
+            if n not in vues:
+                vues.append(n)
+    return ordonner(vues, texte)[:2]
 
 
 def entete_et_corps(texte: str) -> tuple[str, str] | None:
@@ -111,28 +182,64 @@ def bloc(cle: str, valeurs) -> str:
     return f"{cle}:\n" + "".join(f"  - {json.dumps(v, ensure_ascii=False)}\n" for v in vs)
 
 
-def proprietes(f: dict, texte: str, avec_fiche: set[str]) -> dict:
+# Rattachements Wikidata faux repérés par la QA de la PR #101 : rien n'est écrit tant que CM-044 ne les a pas corrigés.
+EXCLUES = {"Anatomie/Zygomatiques", "Cinéma/Titanic", "Musique/Indochine", "Géographie/Tristan da Cunha",
+           "Littérature/Rémi sans famille", "Culture générale/Cœurs", "Musique/Waterloo", "Culture générale/Nervures",
+           "Culture générale/Echap", "Art/Le Jugement de Salomon", "Culture générale/Paris 1900",
+           "Cinéma/Qui m'aime me suive", "Musique/Duel au soleil", "Musique/Toutes folles de lui", "Télévision/Colombo",
+           "Culture générale/Daronne", "Botanique/Téton de Vénus"}
+THEMES_NON_OEUVRE = {"Anatomie", "Animaux", "Botanique", "Sciences", "Vocabulaire", "Gastronomie", "Géographie", "Architecture"}
+# Ce que demandent les questions de la fiche (« Quel film… ») : si cela contredit la nature Wikidata, le rattachement
+# est sans doute faux et rien n'est écrit.
+TETES = {"film": "film", "serie": "série", "chanson": "œuvre musicale", "album": "œuvre musicale", "roman": "œuvre écrite",
+         "livre": "œuvre écrite", "pays": "lieu", "ville": "lieu", "region": "lieu", "ile": "lieu", "monument": "lieu",
+         "mot": None, "expression": None, "muscle": None, "groupe": None, "plante": None, "animal": None, "jeu": None}
+
+
+def coherent(cle: str, f: dict, texte: str) -> bool:
+    nature, theme = f.get("nature"), cle.split("/")[0]
+    if cle in EXCLUES:
+        return False
+    if nature in OEUVRES and theme in THEMES_NON_OEUVRE:
+        return False
+    if nature == "personne" and theme in {"Géographie", "Anatomie", "Botanique", "Animaux", "Gastronomie"}:
+        return False
+    tetes = re.findall(r"\b(?:quel|quelle|quels|quelles)\s+(\w+)", sans_accents(texte))
+    attendues = [TETES[x] for x in tetes if x in TETES]
+    if attendues:
+        dominante = max(set(attendues), key=attendues.count)
+        if attendues.count(dominante) * 2 > len(attendues) and dominante != nature and not (dominante == "œuvre écrite" and nature in OEUVRES):
+            return False
+    return True
+
+
+def proprietes(f: dict, texte: str, avec_fiche: set[str], modernes: set[str] | None = None, cle: str = "") -> dict:
     """Propriétés d'identité d'une fiche rattachée, selon sa nature."""
     nature, p = f.get("nature"), {}
+    modernes = modernes if modernes is not None else set(ADJECTIFS)
+    if cle and not coherent(cle, f, texte):
+        return p
     if nature == "personne":
-        if f.get("nationalites"):
-            p["nationalite"] = f["nationalites"][:3]
+        n = nationalites(f, texte, modernes)
+        if n:
+            p["nationalite"] = n
         m = metiers(f.get("metiers", []), texte)
         if m:
             p["metier"] = m
         if f.get("lieu_naissance"):
             p["lieu_naissance"] = f["lieu_naissance"]
     elif nature in OEUVRES:
-        for champ, cle in (("auteurs", "auteur"), ("realisateurs", "realisateur")):
+        for champ, k in (("auteurs", "auteur"), ("realisateurs", "realisateur")):
             noms = [n for n in f.get(champ, []) if n in avec_fiche]
             if noms:
-                p[cle] = [f"[[{n}]]" for n in noms[:3]]
-        if f.get("pays"):
-            p["pays"] = f["pays"][:3]
+                p[k] = [f"[[{n}]]" for n in noms[:3]]
+        pays = ordonner(list(f.get("pays", [])), texte)
+        if pays and (len(pays) <= 2 or ordonner(pays, texte) != pays or any(re.search(r"(?<![\w-])" + re.escape(ADJECTIFS.get(x, "§")), sans_accents(texte)) or sans_accents(x) in sans_accents(texte) for x in pays[:1])):
+            p["pays"] = pays[:2]
     elif nature == "lieu":
         pays = [x for x in f.get("pays", []) if x != f.get("nom")]  # un pays n'est pas « en » lui-même
         if pays:
-            p["pays"] = pays[:2]
+            p["pays"] = ordonner(pays, texte)[:3]
         if f.get("region"):
             p["region"] = f["region"]
     return p
@@ -159,6 +266,7 @@ def ecrire_fiche(texte: str, props: dict) -> tuple[str, list[str]]:
 def ecrire(racine: Path, maximum: int | None = None, essai: bool = False) -> dict:
     fac = json.loads((racine / "outils" / "facettes" / "resultats" / "facettes_coffre.json").read_text(encoding="utf-8"))
     avec_fiche = {v["nom"] for v in fac.values()}
+    modernes = {x for v in fac.values() if v.get("nature") == "lieu" for x in v.get("pays", [])} | set(ADJECTIFS)
     bilan = {"fiches": 0, "cles": {}, "sans_entete": 0, "absentes": 0}
     for cle in sorted(fac):
         f = fac[cle]
@@ -172,7 +280,7 @@ def ecrire(racine: Path, maximum: int | None = None, essai: bool = False) -> dic
         if not entete_et_corps(texte):
             bilan["sans_entete"] += 1
             continue
-        nouveau, ajoutees = ecrire_fiche(texte, proprietes(f, texte, avec_fiche))
+        nouveau, ajoutees = ecrire_fiche(texte, proprietes(f, texte, avec_fiche, modernes, cle))
         if not ajoutees:
             continue
         bilan["fiches"] += 1
