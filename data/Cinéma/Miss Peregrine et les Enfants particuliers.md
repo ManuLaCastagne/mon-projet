@@ -26,7 +26,6 @@ realisateur:
   - "[[Tim Burton]]"
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film fantastique identifiable par Tim Burton et Eva Green, mais d’importance et de fréquence limitées dans les quiz généralistes."

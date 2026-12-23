@@ -26,7 +26,6 @@ realisateur:
   - "[[Tommy Lee Jones]]"
 pays:
   - "Mexique"
-  - "France"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Film cannois important, exploitable via Tommy Lee Jones, Guillermo Arriaga, le western et ses récompenses."

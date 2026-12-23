@@ -25,7 +25,6 @@ questions:
   - Pour quelle série Olivia Colman incarne-t-elle incarne Elisabeth II...
 pays:
   - "Royaume-Uni"
-  - "États-Unis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Série populaire et culturellement identifiable, offrant des entrées royales, historiques, télévisuelles et liées à Netflix."

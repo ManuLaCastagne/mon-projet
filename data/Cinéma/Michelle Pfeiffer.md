@@ -20,6 +20,12 @@ indice_5 :
   - sorcière dans Stardust
 indice_6 : 
   - Le Mystère de l'Étoile
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice américaine très connue grâce à Scarface, Batman Returns et plusieurs nominations aux Oscars, sans être une référence absolument incontournable."
 revue_claude: 2026-11-24

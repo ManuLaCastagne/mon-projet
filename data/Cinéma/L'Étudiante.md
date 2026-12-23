@@ -24,7 +24,6 @@ realisateur:
   - "[[Claude Pinoteau]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film très connu du public français grâce à Sophie Marceau et sa bande originale, mais d'importance artistique limitée."

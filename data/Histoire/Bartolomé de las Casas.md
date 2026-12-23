@@ -23,8 +23,8 @@ questions:
 nationalite:
   - "Espagne"
 metier:
-  - "défenseur"
   - "prêtre"
+  - "évêque"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure de la critique de la colonisation espagnole, exploitable en histoire, religion, droit et réflexion sur les droits des peuples."

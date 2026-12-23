@@ -26,7 +26,6 @@ realisateur:
   - "[[Michel Hazanavicius]]"
 pays:
   - "France"
-  - "Belgique"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Film français exceptionnellement récompensé aux Oscars, souvent questionné via Hazanavicius, Dujardin, le muet et Hollywood."

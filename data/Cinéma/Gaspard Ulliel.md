@@ -20,6 +20,11 @@ indice_5 :
   - Hannibal Lecter  Les Origines du mal
 indice_6 : 
   - Juste la fin du monde
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur français connu pour quelques films et pour son décès prématuré, mais avec une portée générale encore modérée."
 revue_claude: 2026-11-24

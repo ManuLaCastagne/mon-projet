@@ -26,7 +26,6 @@ realisateur:
   - "[[Claude Berri]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique du cinéma français lié à Pagnol, à la Provence, à Claude Berri et à une distribution très connue."

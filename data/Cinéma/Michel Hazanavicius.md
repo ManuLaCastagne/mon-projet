@@ -22,7 +22,7 @@ nationalite:
   - "France"
 metier:
   - "réalisateur"
-  - "actrice"
+  - "scénariste"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste français bien établi grâce à The Artist, OSS 117, les Oscars et la renaissance du cinéma muet."

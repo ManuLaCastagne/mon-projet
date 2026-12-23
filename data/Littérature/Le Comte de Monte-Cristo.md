@@ -24,7 +24,6 @@ auteur:
   - "[[Alexandre Dumas]]"
 pays:
   - "France"
-  - "monarchie de Juillet"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Roman mondialement célèbre, particulièrement rentable grâce à Dumas, Edmond Dantès, le Château d’If, la vengeance et de nombreuses adaptations.

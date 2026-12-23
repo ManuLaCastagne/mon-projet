@@ -25,7 +25,7 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "actrice"
+  - "acteur"
   - "danseuse"
 identite: a_verifier
 culture_g_score: 60

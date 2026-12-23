@@ -26,7 +26,6 @@ nationalite:
   - "États-Unis"
 metier:
   - "chanteuse"
-  - "actrice"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande chanteuse américaine liée aux Supremes, au disco et au cinéma, offrant plusieurs angles classiques de questions musicales."

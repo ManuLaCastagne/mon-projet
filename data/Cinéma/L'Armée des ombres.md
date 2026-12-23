@@ -26,7 +26,6 @@ realisateur:
   - "[[Jean-Pierre Melville]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Chef-d'œuvre du cinéma français et référence sur la Résistance, reliant Melville, Joseph Kessel, la Seconde Guerre mondiale et l'histoire nationale."

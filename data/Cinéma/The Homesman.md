@@ -22,7 +22,6 @@ realisateur:
   - "[[Tommy Lee Jones]]"
 pays:
   - "États-Unis"
-  - "France"
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Western dramatique apprécié mais peu connu du grand public et rarement utilisé comme réponse dans les quiz généralistes."

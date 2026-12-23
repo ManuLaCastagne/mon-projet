@@ -23,8 +23,8 @@ indice_6 :
 nationalite:
   - "Italie"
 metier:
-  - "acteur"
   - "réalisateur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "La Vie est belle, ses Oscars et son parcours d'acteur-réalisateur en font une référence fréquente du cinéma international."

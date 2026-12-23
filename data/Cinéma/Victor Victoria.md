@@ -26,7 +26,6 @@ realisateur:
   - "[[Blake Edwards]]"
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie musicale reconnue de Blake Edwards, intéressante par Julie Andrews, les thèmes du genre et les Oscars, sans être incontournable."

@@ -24,7 +24,6 @@ realisateur:
   - "[[Ridley Scott]]"
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Classique mondial de la science-fiction et de l’horreur, régulièrement interrogé par son réalisateur, ses personnages, sa créature et sa franchise."

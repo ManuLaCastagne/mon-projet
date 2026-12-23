@@ -26,7 +26,6 @@ realisateur:
   - "[[Jean-Pierre Melville]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de Melville et du polar français, rentable grâce à son casting, son braquage muet, son style et son influence."

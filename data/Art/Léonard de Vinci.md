@@ -20,6 +20,8 @@ indice_5:
   - Italie
 indice_6:
   - génie multitalentueux
+nationalite:
+  - "Italie"
 metier:
   - "peintre"
 identite: a_verifier

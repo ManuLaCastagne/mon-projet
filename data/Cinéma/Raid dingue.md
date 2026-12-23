@@ -26,7 +26,6 @@ realisateur:
   - "[[Dany Boon]]"
 pays:
   - "France"
-  - "Belgique"
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Comédie populaire mais récente et peu structurante, généralement questionnée seulement par son intrigue, son casting ou son réalisateur."

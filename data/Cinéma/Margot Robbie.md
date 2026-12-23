@@ -20,6 +20,11 @@ indice_5 :
   - Tonya
 indice_6 : 
   - Once Upon a Time in Hollywood
+nationalite:
+  - "Australie"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Vedette internationale associée à Barbie, Scorsese, Moi Tonya et plusieurs succès récents, avec une forte présence dans les quiz contemporains."
 revue_claude: 2026-12-15

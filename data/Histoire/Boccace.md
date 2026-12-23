@@ -20,6 +20,8 @@ indice_6 :
   - humanisme
 questions:
  - Avec Dante Alighieri et Pétrarque, quel écrivain du XIVe écrivit le "Décaméron" porte les trois couronnes de Florence (ville) ?
+nationalite:
+  - "Italie"
 metier:
   - "écrivain"
 identite: a_verifier

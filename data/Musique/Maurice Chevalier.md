@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - chansons de music-hall
 questions:
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Icône du music-hall et du cinéma français, utile pour des questions sur la chanson, Hollywood, les Oscars et la culture populaire."
 questions_tv_archivees:

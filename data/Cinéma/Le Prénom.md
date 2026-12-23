@@ -24,7 +24,6 @@ questions:
  - Me déroulant essentiellement dans l'appartement d'un couple, interprété par Valérie Benguigui et Charles Berling, je donne à Guillaume de...
 pays:
   - "France"
-  - "Belgique"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie française très connue, associée à une pièce, à plusieurs acteurs et à un César, ce qui la rend souvent exploitable en quiz."

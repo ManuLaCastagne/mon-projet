@@ -24,7 +24,6 @@ questions:
  - En 2001, dans quel film de Christophe Gans le marquis d'Apcher accueille-t-il le chevalier envoyé par le roi pour traquer la bête du Gévaudan?
 pays:
   - "France"
-  - "Venezuela"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français populaire et identifiable par la Bête du Gévaudan, Christophe Gans et son mélange des genres, sans être incontournable."

@@ -22,6 +22,12 @@ indice_6 :
   - généalogie irlandaise
 questions:
  - En 1988, dans "Wall Street", acteur qui joue un syndicaliste dont le fils, courtier d'une banque...
+nationalite:
+  - "États-Unis"
+  - "Irlande"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur connu notamment pour Apocalypse Now et The West Wing, mais moins central que les grandes vedettes hollywoodiennes."
 revue_claude: 2026-11-24

@@ -25,7 +25,6 @@ questions:
  - Quel triptyque de Jérôme Bosch, exécuté vers 1500, présente...
 pays:
   - "Pays-Bas"
-  - "Espagne"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chef-d’œuvre très singulier de Bosch, fréquemment mobilisé pour l’art flamand, le symbolisme religieux, le triptyque et le musée du Prado."

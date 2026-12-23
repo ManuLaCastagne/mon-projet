@@ -20,6 +20,11 @@ indice_5:
   - virtuose du violon
 indice_6:
   - concerto
+nationalite:
+  - "Italie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: Vivaldi est un compositeur baroque incontournable, très fréquemment associé aux Quatre Saisons, au concerto et à Venise.
 revue_claude: 2026-11-25

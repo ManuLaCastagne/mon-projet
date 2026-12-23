@@ -20,6 +20,11 @@ indice_5:
   - XVIIe siècle
 indice_6:
   - enfants mendiants
+nationalite:
+  - "Espagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Peintre représentatif du Siècle d’or espagnol, utile pour les scènes religieuses et de genre mais moins central que Velázquez ou Goya."
 revue_claude: 2026-12-01

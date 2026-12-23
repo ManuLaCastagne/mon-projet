@@ -22,6 +22,11 @@ indice_6 :
   - La Traversée de Paris
 questions:
  - Incarnant le Bombé dans "La Soupe aux choux"...
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Acteur populaire du cinéma français, associé à Bourvil, Audiard et de nombreux seconds rôles, mais avec des angles surtout nationaux."
 revue_claude: 2026-11-24

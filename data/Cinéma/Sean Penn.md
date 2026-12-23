@@ -23,8 +23,8 @@ indice_6:
 nationalite:
   - "États-Unis"
 metier:
-  - "acteur"
   - "réalisateur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables.

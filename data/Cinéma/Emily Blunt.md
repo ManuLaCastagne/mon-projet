@@ -20,6 +20,12 @@ indice_5 :
   - Sicario
 indice_6 : 
   - Une place parmi les stars d'Hollywood
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice internationale associée à plusieurs films très connus, notamment Le Diable s’habille en Prada, Edge of Tomorrow et la saga Sans un bruit."
 revue_claude: 2026-11-23

@@ -23,7 +23,6 @@ indice_6:
   - Elfe nommé Willow
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de fantasy connu des amateurs de cinéma populaire, mais dont les possibilités de questions restent assez concentrées sur son univers et sa production."

@@ -22,7 +22,6 @@ indice_6 :
 nationalite:
   - "Luxembourg"
 metier:
-  - "participant"
   - "influenceur"
 identite: a_verifier
 culture_g_score: 24

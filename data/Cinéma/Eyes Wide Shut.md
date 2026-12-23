@@ -26,7 +26,6 @@ realisateur:
   - "[[Stanley Kubrick]]"
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dernier film de Kubrick, associé à Tom Cruise, Nicole Kidman, Schnitzler et une production particulièrement célèbre."

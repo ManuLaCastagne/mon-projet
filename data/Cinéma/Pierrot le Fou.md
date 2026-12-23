@@ -22,7 +22,6 @@ realisateur:
   - "[[Jean-Luc Godard]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur de Godard et de la Nouvelle Vague, questionnable par son casting, ses références littéraires, son style et son influence cinématographique."

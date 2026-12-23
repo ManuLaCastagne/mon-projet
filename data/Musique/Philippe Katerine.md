@@ -26,7 +26,7 @@ nationalite:
   - "France"
 metier:
   - "chanteur"
-  - "acteur"
+  - "musicien"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste polyvalent présent dans la musique, le cinéma et la culture populaire, avec plusieurs repères facilement réutilisables."

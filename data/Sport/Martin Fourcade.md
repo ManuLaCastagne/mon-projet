@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "champion"
   - "biathlète"
 identite: a_verifier
 culture_g_score: 80

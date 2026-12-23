@@ -17,6 +17,11 @@ indice_5 :
   - None
 indice_6 : 
   - None
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française reconnue et césarisée, mais principalement exploitable dans quelques questions de cinéma contemporain."
 revue_claude: 2026-12-21

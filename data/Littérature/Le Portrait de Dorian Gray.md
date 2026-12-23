@@ -24,7 +24,6 @@ auteur:
   - "[[Oscar Wilde]]"
 pays:
   - "Royaume-Uni"
-  - "Irlande"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique mondial d’Oscar Wilde, fréquemment associé au fantastique, à l’esthétisme, à la décadence et à l’époque victorienne."

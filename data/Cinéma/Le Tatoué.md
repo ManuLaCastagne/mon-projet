@@ -24,7 +24,6 @@ questions:
  - A racheter un authentique Modigliani, exécuté sur le dos d'un ancien légionnaire joué par Cinéma/Jean Gabin. Film de Denis de La Patellière, je suis...
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Comédie française populaire réunissant Gabin et de Funès, régulièrement utilisée pour des questions sur le duo et le cinéma français."

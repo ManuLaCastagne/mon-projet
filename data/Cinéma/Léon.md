@@ -26,7 +26,6 @@ realisateur:
   - "[[Luc Besson]]"
 pays:
   - "France"
-  - "États-Unis"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à Jean Reno, Natalie Portman, Gary Oldman et au cinéma des années 1990."

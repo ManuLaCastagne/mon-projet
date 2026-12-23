@@ -22,6 +22,11 @@ indice_6 :
   - « Mademoiselle de Joncquières »
 questions:
  - Quelle actrice, originaire de la province de Namur, a reçu en 2003 le César du meilleur espoir féminin pour son rôle dans "L'auberge espagnole"?
+nationalite:
+  - "Belgique"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice belge connue du public francophone et liée à plusieurs films populaires, mais dont la portée culturelle reste surtout cinématographique."
 revue_claude: 2026-11-24

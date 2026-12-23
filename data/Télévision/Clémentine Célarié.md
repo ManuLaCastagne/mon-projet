@@ -20,6 +20,11 @@ indice_6 :
   - mère de trois enfants
 questions:
  - Quelle actrice, à l'affiche de "Police de caractères" en 2020 sur France 3...
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française reconnue pour plusieurs rôles, mais ses références télévisuelles sont dispersées et rarement incontournables."
 revue_claude: 2026-11-30

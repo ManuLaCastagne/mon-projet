@@ -22,6 +22,11 @@ indice_6 :
   - originaire de Besançon
 questions:
  - Chanteur né en 1948 à Dole, mon 1er disque avait pour titre "Tout corps vivant branché sur le secteur étant appelé à s'émouvoir".  Artiste aux textes insolents et surréalistes, j'ai publié 17 albums studio dont "Autorisation de délirer", "Alligators 427" et "Soleil cherche futur". Chanteur honoré par un double album hommage intitulé "Les fils du coupeur de joint" en référence...
+nationalite:
+  - "France"
+metier:
+  - "musicien"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur-compositeur français reconnu pour sa longévité et ses textes, Thiéfaine apparaît régulièrement mais reste une référence spécialisée de la chanson."
 revue_claude: 2026-11-25

@@ -22,6 +22,11 @@ indice_6 :
   - Golden Globe
 questions:
  - Je me fais connaître du grand public dès 2001 grâce à mes rôles dans "Tigerland" et "Phone Game". Opposé à Tom Cruise dans "Minority report" puis à Ben Affleck dans "Daredevil", je suis le héros des superproductions "Le Nouveau Monde".
+nationalite:
+  - "Irlande"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur irlandais connu pour plusieurs productions internationales et ses Golden Globes, mais sans être une référence cinématographique incontournable."
 revue_claude: 2026-11-24

@@ -26,7 +26,6 @@ realisateur:
   - "[[Jacques Deray]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Film culte du cinéma français associé à Delon, Schneider, Deray et Saint-Tropez, régulièrement cité mais assez centré sur quelques repères."

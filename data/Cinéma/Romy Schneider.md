@@ -20,6 +20,12 @@ indice_5 :
   - Michel Piccoli
 indice_6 : 
   - L'important c'est d'aimer
+nationalite:
+  - "France"
+  - "Autriche"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône du cinéma européen, associée à Sissi, Visconti, Claude Sautet et de nombreux classiques français et internationaux."
 revue_claude: 2026-11-23

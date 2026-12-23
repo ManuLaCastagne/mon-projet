@@ -22,6 +22,11 @@ indice_6 :
   - humour tendre
 questions:
  - En 2007, quel écrivain, auteur de la saga des "Malaussène", est lauréat du prix Renaudot pour "Chagrin d'école"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Écrivain contemporain bien installé, associé à la saga Malaussène et aux droits du lecteur, mais d’importance moins fondamentale."
 revue_claude: 2026-11-30

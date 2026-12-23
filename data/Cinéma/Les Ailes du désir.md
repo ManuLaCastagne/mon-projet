@@ -25,7 +25,6 @@ realisateur:
   - "[[Wim Wenders]]"
 pays:
   - "Allemagne"
-  - "France"
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre importante de Wim Wenders, exploitable par le cinéma allemand, Berlin, Cannes et ses interprètes, mais moins connue du grand public."

@@ -22,7 +22,6 @@ questions:
   - En 2020, dans quelle série ayant pour cadre une île des Caraïbes l'inspecteur Neville Parker a-t-il remplacé l'inspecteur Jack Mooney?
 pays:
   - "Royaume-Uni"
-  - "France"
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Série policière britannique durablement populaire, mais généralement limitée à quelques questions sur ses personnages et son décor caribéen."

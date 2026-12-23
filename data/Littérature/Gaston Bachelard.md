@@ -25,7 +25,6 @@ nationalite:
   - "France"
 metier:
   - "philosophe"
-  - "employé"
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Philosophe des sciences et penseur de l’imaginaire, utile pour relier épistémologie, poésie, phénoménologie et culture intellectuelle française."

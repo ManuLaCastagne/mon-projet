@@ -21,9 +21,6 @@ indice_6:
   - inspecteur Columbo
 questions:
   - Quelle épice constituée d'un mélange de plantes diverses doit son nom à une ville du Sri Lanka ?
-pays:
-  - "Sri Lanka"
-identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Mélange d’épices associé à la cuisine antillaise, intéressant en gastronomie et en histoire culturelle mais peu fréquent."
 ---

@@ -23,6 +23,8 @@ indice_6 :
   - Saint Georges
 questions:
  - A quel sculpteur italien, protégé de Cosme de Médicis, doit-on cette statue équestre représentant le condottiere Gattamelata ?
+nationalite:
+  - "Italie"
 metier:
   - "sculpteur"
 identite: a_verifier

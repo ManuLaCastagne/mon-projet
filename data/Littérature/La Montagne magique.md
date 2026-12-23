@@ -26,7 +26,6 @@ auteur:
   - "[[Thomas Mann]]"
 pays:
   - "Allemagne"
-  - "Reich allemand"
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "La Montagne magique est un grand roman européen, utile pour Thomas Mann, le sanatorium, la maladie et les tensions intellectuelles d’avant-guerre."

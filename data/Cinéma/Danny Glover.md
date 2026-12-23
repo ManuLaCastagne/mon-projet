@@ -20,6 +20,11 @@ indice_5 :
   - activiste des droits civiques
 indice_6 : 
   - La Couleur pourpre
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Danny Glover est surtout exploitable par L'Arme fatale et La Couleur pourpre, mais reste moins transversal qu'une grande star internationale."
 revue_claude: 2026-11-24

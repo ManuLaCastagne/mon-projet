@@ -22,7 +22,6 @@ questions:
  - Quel chant révolutionnaire, que l'auteur de mots croisés Robert Scipion définissait comme "un tube de rouge", débute par les paroles "C'est la lutte finale!"?
 pays:
   - "France"
-  - "Russie soviétique"
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’Internationale est un hymne mondial incontournable, à la croisée de la musique, de la Commune, du socialisme, du mouvement ouvrier et de la politique."

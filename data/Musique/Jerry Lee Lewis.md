@@ -22,6 +22,12 @@ indice_6 :
   - carrière controversée
 questions:
  - Quel chanteur de rock, interprète de "The Great Balls of Fire", martelait les touches de son piano avec ses coudes et pieds ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "pianiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pionnier majeur du rock'n'roll, régulièrement questionné par ses tubes, son piano, ses performances et sa carrière mouvementée."
 revue_claude: 2026-11-25

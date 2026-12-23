@@ -27,7 +27,6 @@ questions:
   - En 1991, dans quel film de Jacques Rivet Piccoli incarne-t-il un peintre avec Emmanuelle Béart ?
 pays:
   - "France"
-  - "Suisse"
 identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Œuvre importante de Jacques Rivette ouvrant sur Balzac, la peinture, la création artistique et Cannes, mais destinée surtout aux cinéphiles."

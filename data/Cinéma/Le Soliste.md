@@ -25,7 +25,6 @@ realisateur:
   - "[[Joe Wright]]"
 pays:
   - "États-Unis"
-  - "France"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Drame américain fondé sur une histoire vraie, mais relativement peu connu et rarement mobilisé hors de quelques questions de cinéma."

@@ -23,7 +23,6 @@ questions:
 nationalite:
   - "France"
 metier:
-  - "socialiste"
   - "pacifiste"
 identite: a_verifier
 culture_g_score: 88

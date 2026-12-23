@@ -20,6 +20,8 @@ indice_6 :
   - le Magnifique
 questions:
  - En 1486, à quel prince florentin le sultan d'Égypte envoya-t-il une girafe femelle de toute beauté ?
+nationalite:
+  - "Italie"
 metier:
   - "banquier"
 identite: a_verifier

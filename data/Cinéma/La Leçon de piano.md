@@ -24,7 +24,6 @@ realisateur:
   - "[[Jane Campion]]"
 pays:
   - "Nouvelle-Zélande"
-  - "Australie"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur de Jane Campion, régulièrement associé à la Palme d'or, aux Oscars, à Holly Hunter et au cinéma néo-zélandais."

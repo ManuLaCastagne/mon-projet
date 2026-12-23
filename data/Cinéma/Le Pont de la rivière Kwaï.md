@@ -26,7 +26,6 @@ realisateur:
   - "[[David Lean]]"
 pays:
   - "Royaume-Uni"
-  - "États-Unis"
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Grand classique mondial, utile pour des questions sur David Lean, la Seconde Guerre mondiale, Pierre Boulle, les Oscars et la Thaïlande."

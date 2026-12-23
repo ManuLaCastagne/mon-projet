@@ -26,7 +26,6 @@ realisateur:
   - "[[Oliver Stone]]"
 pays:
   - "États-Unis"
-  - "Philippines"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grand film sur la guerre du Viêt Nam, fréquemment relié à Oliver Stone, aux Oscars, à l'histoire militaire et au cinéma américain."

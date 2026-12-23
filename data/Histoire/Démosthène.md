@@ -20,6 +20,9 @@ indice_6 :
   - rochers et galets pour s'entraîner
 questions:
  - Quel orateur athénien a surmonté ses difficultés d'élocution en plaçant des petits cailloux dans sa bouche ?
+metier:
+  - "orateur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grand orateur athénien associé aux Philippiques et à l’opposition à la Macédoine, classique mais moins fréquent que les figures antiques majeures."
 revue_claude: 2026-12-01

@@ -22,6 +22,12 @@ indice_6 :
   - Fast & Furious
 questions:
  - Quel comédien britannique, à l'affiche de la série de films "Le Transporteur"...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+  - "plongeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette identifiable du cinéma d’action grâce au Transporteur et à plusieurs franchises, sans être une figure majeure de l’histoire du cinéma."
 revue_claude: 2026-11-24

@@ -25,8 +25,8 @@ questions:
 nationalite:
   - "États-Unis"
 metier:
-  - "acteur"
   - "producteur"
+  - "acteur"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur oscarisé associé à quelques rôles marquants, mais moins transversal et incontournable que les très grandes stars américaines."

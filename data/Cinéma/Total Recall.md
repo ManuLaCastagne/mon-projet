@@ -24,7 +24,6 @@ realisateur:
   - "[[Paul Verhoeven]]"
 pays:
   - "États-Unis"
-  - "Mexique"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Classique de science-fiction populaire, utile pour Verhoeven, Schwarzenegger, Philip K. Dick, Mars et les effets spéciaux."

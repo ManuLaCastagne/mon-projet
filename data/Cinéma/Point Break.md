@@ -24,7 +24,6 @@ realisateur:
   - "[[Kathryn Bigelow]]"
 pays:
   - "États-Unis"
-  - "Japon"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Film culte associant surf, cambriolage, Keanu Reeves, Patrick Swayze et Kathryn Bigelow, avec plusieurs indices efficaces en quiz."

@@ -27,7 +27,6 @@ realisateur:
   - "[[Ben Stiller]]"
 pays:
   - "États-Unis"
-  - "Allemagne"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie populaire liée à Ben Stiller, Robert Downey Jr., Tom Cruise et à la satire d'Hollywood, mais pas incontournable."

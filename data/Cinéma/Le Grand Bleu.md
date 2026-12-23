@@ -24,7 +24,6 @@ realisateur:
   - "[[Luc Besson]]"
 pays:
   - "France"
-  - "Italie"
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film culte du cinéma français, riche en liens avec Luc Besson, l'apnée, la musique, les acteurs et les lieux de tournage."

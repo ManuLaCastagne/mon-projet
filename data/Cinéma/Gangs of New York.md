@@ -24,9 +24,6 @@ questions:
  - Quel film de Martin Scorsese, avec Leonardo DiCaprio et Daniel Day-Lewis, raconte les affrontements entre bandes rivales d'une ville…
 realisateur:
   - "[[Martin Scorsese]]"
-pays:
-  - "Italie"
-  - "Allemagne"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film ambitieux de Scorsese avec un casting prestigieux et un cadre historique identifiable, mais moins incontournable que ses plus grands classiques."

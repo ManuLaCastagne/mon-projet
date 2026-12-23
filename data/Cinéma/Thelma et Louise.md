@@ -26,7 +26,6 @@ realisateur:
   - "[[Ridley Scott]]"
 pays:
   - "États-Unis"
-  - "France"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film culte et durablement présent dans les quiz grâce à Ridley Scott, son duo d'actrices, son scénario et son dénouement."

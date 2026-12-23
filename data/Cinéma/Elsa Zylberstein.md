@@ -20,6 +20,11 @@ indice_5:
   - Oscar et la Dame rose
 indice_6:
   - Actrice française
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Actrice française présente dans plusieurs productions connues, mais rarement une réponse prioritaire des quiz généralistes."
 ---

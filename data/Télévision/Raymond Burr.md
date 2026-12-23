@@ -18,6 +18,11 @@ indice_5 :
   - Acteur canadien
 indice_6 : 
   - A également joué dans Ironside
+nationalite:
+  - "Canada"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur fortement associé à deux séries américaines classiques, Perry Mason et Ironside, offrant plusieurs angles télévisuels."
 revue_claude: 2026-12-10

@@ -24,7 +24,6 @@ questions:
  - Je suis fondé sur un malentendu familial au sujet de l'identité d'un des fils,  qui tombe amoureux d'une jeune fille. 1er film de Guillaume Gallienne,  où il interprète son rôle et celui de sa mère.
 pays:
   - "France"
-  - "Belgique"
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Succès et film à César de Guillaume Gallienne, utile pour le cinéma français, l’autobiographie et les questions d’interprétation."

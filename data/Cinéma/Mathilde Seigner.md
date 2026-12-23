@@ -18,6 +18,11 @@ indice_5 :
   - Tout pour plaire
 indice_6 : 
   - Tanguy
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française populaire mais principalement associée à un nombre restreint de comédies et de rôles nationaux."
 revue_claude: 2026-12-16

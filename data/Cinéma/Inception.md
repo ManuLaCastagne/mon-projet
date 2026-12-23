@@ -22,7 +22,6 @@ realisateur:
   - "[[Christopher Nolan]]"
 pays:
   - "États-Unis"
-  - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Blockbuster contemporain très célèbre, souvent interrogé par Nolan, les rêves, Leonardo DiCaprio, Hans Zimmer et les Oscars."

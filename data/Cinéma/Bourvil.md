@@ -20,6 +20,12 @@ indice_5 :
   - années 1950-1960
 indice_6 : 
   - André Raimbourg
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur et humoriste français très reconnu, permettant des questions sur la comédie populaire, La Grande Vadrouille, Jean Gabin et Louis de Funès."
 revue_claude: 2026-12-14

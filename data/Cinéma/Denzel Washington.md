@@ -22,6 +22,11 @@ indice_6 :
   - John Q
 questions:
  - J'ai joué le rôle d'un avocat dans "Philadelphia", incarnant Malcom X dans le biopic de Spike Lee. Ce qui m'a valu le Golden Globe du meilleur acteur.
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Acteur mondialement célèbre, porté par de nombreux rôles historiques, films à succès, récompenses et références sociales."
 revue_claude: 2026-11-23

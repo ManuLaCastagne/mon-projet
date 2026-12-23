@@ -20,8 +20,6 @@ indice_6:
   - Indiana State University
 nationalite:
   - "États-Unis"
-metier:
-  - "entraîneur"
 identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Légende des Celtics et de la NBA, exploitable par ses titres, rivalités, records, fonctions dirigeantes et place dans l’histoire du basket."

@@ -23,7 +23,6 @@ nationalite:
   - "France"
 metier:
   - "mannequin"
-  - "participante"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Ancienne Miss France identifiable par son titre et quelques passages médiatiques, mais peu rentable au-delà de ces repères."
