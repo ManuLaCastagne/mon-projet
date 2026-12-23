@@ -51,7 +51,9 @@ def formes(libelle: str) -> list[str]:
 # Premiers mots qui ne disent pas le métier à eux seuls : il faut alors le libellé entier (« joueur de rugby »).
 VAGUES = {"artiste", "personnalite", "auteur", "autrice", "personne", "membre", "joueur", "joueuse", "chef", "cheffe",
           "sportif", "sportive", "createur", "creatrice", "directeur", "directrice", "metteur", "metteuse", "coureur",
-          "coureuse", "grand", "grande", "dame", "maitresse", "homme", "femme", "agent", "professeur", "professeure"}
+          "coureuse", "grand", "grande", "dame", "maitresse", "homme", "femme", "agent", "professeur", "professeure",
+          # adjectifs ou domaines que Wikidata met parfois en tête d'un libellé (« street artist », « lyrique »…)
+          "street", "lyrique", "jazz", "western", "francais", "catholique", "litteraire", "classique", "musical", "musicale"}
 
 
 def simple(t: str) -> str:
@@ -86,6 +88,8 @@ def metiers(libelles: list[str], texte: str, maximum: int = 2) -> list[str]:
         meilleur = None
         for f in formes(lib.strip()):
             premier = f.split(" ")[0]
+            if " " not in f and sans_accents(f) in VAGUES:  # « sportif », « artiste » seuls : trop vague
+                continue
             cands = [f, premier] if " " in f and sans_accents(premier) not in VAGUES else [f]
             if f.startswith("artiste ") and len(f.split()) == 2:  # « artiste peintre » → « peintre »
                 cands.append(f.split()[1])
@@ -130,8 +134,13 @@ HISTORIQUES = {
     "République d'Égypte": "Égypte", "empire du Japon": "Japon", "dynastie Qing": "Chine", "république de Chine": "Chine",
     "République populaire de Chine": "Chine", "royaume de Navarre": "Espagne", "couronne de Castille": "Espagne",
     "royaume d'Espagne": "Espagne", "Raj britannique": "Inde", "Yougoslavie": "Serbie",
-    "république fédérative socialiste de Yougoslavie": "Serbie",
+    "république fédérative socialiste de Yougoslavie": "Serbie", "royaume de Danemark": "Danemark",
+    "royaume de Suède": "Suède", "royaume de Norvège": "Norvège",
 }
+# Empires multinationaux : la nation moderne qu'on en tire n'est écrite que si la fiche la nomme (Marie Curie, née
+# dans l'Empire russe, est polonaise et française, pas russe).
+EMPIRES = {"Empire russe", "Autriche-Hongrie", "empire d'Autriche", "Cisleithanie", "Empire ottoman",
+           "Saint-Empire romain germanique", "Union des républiques socialistes soviétiques"}
 ADJECTIFS = {
     "France": "francais", "Allemagne": "allemand", "Autriche": "autrichien", "Italie": "italien", "Espagne": "espagnol",
     "Royaume-Uni": "britannique", "Angleterre": "anglais", "Écosse": "ecossais", "Irlande": "irlandais",
@@ -160,8 +169,12 @@ def ordonner(pays: list[str], texte: str) -> list[str]:
 
 def nationalites(f: dict, texte: str, modernes: set[str]) -> list[str]:
     vues = []
+    t = sans_accents(texte)
+    nomme = lambda n: any(re.search(r"(?<![\w-])" + re.escape(w), t) for w in (sans_accents(n), ADJECTIFS.get(n, "§")))
     for v in f.get("nationalites_detail") or f.get("nationalites") or []:
         n = HISTORIQUES.get(v, v)
+        if v in EMPIRES and not nomme(n):
+            continue
         if n in modernes or n in ADJECTIFS:
             if n not in vues:
                 vues.append(n)
