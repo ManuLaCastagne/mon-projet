@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Musique
   - Italie
   - Années_1720
@@ -8,29 +8,27 @@ date:
   - 1678/03/04
 debut: 1678
 fin: 1741
-indice_1 : 
+indice_1:
   - Les Quatre Saisons
-indice_2 : 
-  - compositeur [[baroque]]
-indice_3 : 
-  - prêtre
-indice_4 : 
+indice_2:
+  - baroque
+indice_3:
+  - prêtre roux
+indice_4:
   - Venise
-indice_5 : 
+indice_5:
   - virtuose du violon
-indice_6 : 
+indice_6:
   - concerto
-questions:
- - j'ai connu la gloire dans toute l'Europe et dans ma ville natale, Venise, avant de passer de mode à l'âge de 60 ans et d'être oublié durant un siècle et demi.  Compositeur surnommé le Prêtre roux, auteur de près de 470 concertos dont les célèbres "Quatre saisons".
 culture_g_score: 97
-culture_g_justification: "Vivaldi est un compositeur baroque incontournable, très fréquemment associé aux Quatre Saisons, au concerto et à Venise."
+culture_g_justification: Vivaldi est un compositeur baroque incontournable, très fréquemment associé aux Quatre Saisons, au concerto et à Venise.
 revue_claude: 2026-11-25
 ---
 ![Image de Antonio Vivaldi](https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga)
 
 ###### Questions
 
-Quel compositeur enseigna la musique aux orphelines de l'Ospedale della Pietà de [[Venise]] ?
+Quel compositeur aussi appelé le "[[prêtre roux]]" enseigna la musique aux orphelines de l'Ospedale della Pietà de [[Venise]] ?
 
 Quel compositeur baroque, ordonné prêtre en 1703, était surnommé « il Prete rosso » en raison de sa chevelure ?
 
