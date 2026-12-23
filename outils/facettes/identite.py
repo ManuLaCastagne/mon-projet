@@ -53,7 +53,9 @@ VAGUES = {"artiste", "personnalite", "auteur", "autrice", "personne", "membre", 
           "sportif", "sportive", "createur", "creatrice", "directeur", "directrice", "metteur", "metteuse", "coureur",
           "coureuse", "grand", "grande", "dame", "maitresse", "homme", "femme", "agent", "professeur", "professeure",
           # adjectifs ou domaines que Wikidata met parfois en tête d'un libellé (« street artist », « lyrique »…)
-          "street", "lyrique", "jazz", "western", "francais", "catholique", "litteraire", "classique", "musical", "musicale"}
+          "street", "lyrique", "jazz", "western", "francais", "catholique", "litteraire", "classique", "musical", "musicale",
+          "cinetique", "conceptuel", "textile", "nobel", "socialiste", "anti-communiste", "consort", "champion",
+          "championne", "heros", "participant", "participante", "employe", "employee", "defenseur", "defenseuse"}
 
 
 def simple(t: str) -> str:
@@ -75,6 +77,8 @@ def occurrences(cand: str, texte: str) -> list[int]:
         avant = low[max(0, m.start() - 6):m.start()]
         if re.search(r"(\bl'|\ble |\bla |\bdu |\bau |\bdes |\bles )$", avant):
             continue
+        if re.search(r"(meilleure?|prix|oscar|cesar|trophee|award)[\w' ]{0,12}$", low[max(0, m.start() - 25):m.start()]):
+            continue  # nom d'un prix (« Oscar de la meilleure actrice »)
         res.append(m.start())
     return res
 
@@ -121,7 +125,7 @@ HISTORIQUES = {
     "principauté archiépiscopale de Salzbourg": "Autriche", "archiduché d'Autriche": "Autriche",
     "royaume d'Italie": "Italie", "Royaume de Sardaigne": "Italie", "royaume de Sardaigne": "Italie", "États pontificaux": "Italie",
     "république de Venise": "Italie", "république de Gênes": "Italie", "royaume de Naples": "Italie", "duché de Milan": "Italie",
-    "grand-duché de Toscane": "Italie", "royaume des Deux-Siciles": "Italie", "république de Florence": "Italie",
+    "grand-duché de Toscane": "Italie", "royaume des Deux-Siciles": "Italie", "république de Florence": "Italie", "République florentine": "Italie",
     "Empire russe": "Russie", "Union des républiques socialistes soviétiques": "Russie", "tsarat de Moscou": "Russie",
     "grande-principauté de Moscou": "Russie", "république socialiste fédérative soviétique de Russie": "Russie",
     "duché de Varsovie": "Pologne", "royaume du Congrès": "Pologne", "Royaume du Congrès": "Pologne",
@@ -167,6 +171,23 @@ def ordonner(pays: list[str], texte: str) -> list[str]:
     return nommes + [x for x in pays if x not in nommes]
 
 
+def pays_nommes(pays: list[str], texte: str) -> list[str]:
+    """Pays que la fiche nomme (nom ou adjectif), dans son ordre, sauf comme lieu de tournage ou de l'action."""
+    t = sans_accents(texte)
+    res = []
+    for x in pays:
+        for w in (sans_accents(x), ADJECTIFS.get(x, "§")):
+            for m in re.finditer(r"(?<![\w-])" + re.escape(w), t):
+                if not re.search(r"(tourne|tournage|se deroule|se passe|situe|action)[\w' ]{0,15}$", t[max(0, m.start() - 30):m.start()]):
+                    res.append((m.start(), x))
+                    break
+    vus = []
+    for _, x in sorted(res):
+        if x not in vus:
+            vus.append(x)
+    return vus
+
+
 def nationalites(f: dict, texte: str, modernes: set[str]) -> list[str]:
     vues = []
     t = sans_accents(texte)
@@ -197,10 +218,10 @@ def bloc(cle: str, valeurs) -> str:
 
 # Rattachements Wikidata faux repérés par la QA de la PR #101 : rien n'est écrit tant que CM-044 ne les a pas corrigés.
 EXCLUES = {"Anatomie/Zygomatiques", "Cinéma/Titanic", "Musique/Indochine", "Géographie/Tristan da Cunha",
-           "Littérature/Rémi sans famille", "Culture générale/Cœurs", "Musique/Waterloo", "Culture générale/Nervures",
-           "Culture générale/Echap", "Art/Le Jugement de Salomon", "Culture générale/Paris 1900",
-           "Cinéma/Qui m'aime me suive", "Musique/Duel au soleil", "Musique/Toutes folles de lui", "Télévision/Colombo",
-           "Culture générale/Daronne", "Botanique/Téton de Vénus"}
+           "Littérature/Rémi sans famille", "Culture générale/Cœurs", "Musique/Waterloo", "Botanique/Nervures",
+           "Sciences/Echap", "Religion/Le Jugement de Salomon", "Sport/Paris 1900",
+           "Histoire/Qui m'aime me suive", "Musique/Duel au soleil", "Télévision/Toutes folles de lui", "Gastronomie/Colombo",
+           "Culture générale/Daronne", "Gastronomie/Téton de Vénus"}
 THEMES_NON_OEUVRE = {"Anatomie", "Animaux", "Botanique", "Sciences", "Vocabulaire", "Gastronomie", "Géographie", "Architecture"}
 # Ce que demandent les questions de la fiche (« Quel film… ») : si cela contredit la nature Wikidata, le rattachement
 # est sans doute faux et rien n'est écrit.
@@ -217,6 +238,8 @@ def coherent(cle: str, f: dict, texte: str) -> bool:
         return False
     if nature == "personne" and theme in {"Géographie", "Anatomie", "Botanique", "Animaux", "Gastronomie"}:
         return False
+    if nature == "personne":  # « Dans quel film… » désigne les œuvres d'un acteur, pas sa nature
+        return True
     tetes = re.findall(r"\b(?:quel|quelle|quels|quelles)\s+(\w+)", sans_accents(texte))
     attendues = [TETES[x] for x in tetes if x in TETES]
     if attendues:
@@ -246,9 +269,12 @@ def proprietes(f: dict, texte: str, avec_fiche: set[str], modernes: set[str] | N
             noms = [n for n in f.get(champ, []) if n in avec_fiche]
             if noms:
                 p[k] = [f"[[{n}]]" for n in noms[:3]]
-        pays = ordonner(list(f.get("pays", [])), texte)
-        if pays and (len(pays) <= 2 or ordonner(pays, texte) != pays or any(re.search(r"(?<![\w-])" + re.escape(ADJECTIFS.get(x, "§")), sans_accents(texte)) or sans_accents(x) in sans_accents(texte) for x in pays[:1])):
-            p["pays"] = pays[:2]
+        pays = list(f.get("pays", []))
+        nommes = [x for x in pays_nommes(pays, texte)]
+        if nommes:
+            p["pays"] = nommes[:2]  # seuls les pays que la fiche nomme pour l'œuvre (hors lieu de tournage)
+        elif 0 < len(pays) <= 2:
+            p["pays"] = pays
     elif nature == "lieu":
         pays = [x for x in f.get("pays", []) if x != f.get("nom")]  # un pays n'est pas « en » lui-même
         if pays:

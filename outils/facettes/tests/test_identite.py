@@ -56,3 +56,15 @@ def test_garde_fou_de_rattachement():
     assert not I.coherent("Anatomie/Zygomatiques", {"nature": "film"}, "")
     assert not I.coherent("Musique/X", {"nature": "lieu"}, "Quelle chanson… Quelle chanson de Daho…")
     assert I.coherent("Cinéma/X", {"nature": "film"}, "Quel film de 1985…")
+
+
+def test_exclues_existent_dans_les_facettes():
+    import json
+    fac = json.loads((Path(__file__).resolve().parents[1] / "resultats" / "facettes_coffre.json").read_text(encoding="utf-8"))
+    assert [k for k in I.EXCLUES if k not in fac] == []
+
+
+def test_suites_seconde_qa():
+    assert I.coherent("Cinéma/Brad Pitt", {"nature": "personne"}, "Dans quel film… Quel film…")
+    assert I.metiers(["acteur ou actrice", "réalisateur ou réalisatrice"], "Quel réalisateur a reçu l'Oscar de la meilleure actrice pour…") == ["réalisateur"]
+    assert I.proprietes({"nature": "film", "pays": ["Allemagne", "Italie", "États-Unis"]}, "Quel film américain, tourné en Italie…", set()) == {"pays": ["États-Unis"]}
