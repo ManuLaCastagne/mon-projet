@@ -9,32 +9,31 @@ tags:
   - Hambourg
   - Allemagne
   - Aucun
-
-indice_1 : 
+indice_1:
   - Elbe
-indice_2 : 
+indice_2:
   - port majeur
-indice_3 : 
+indice_3:
   - Speicherstadt
-indice_4 : 
+indice_4:
   - Hanse
-indice_5 : 
+indice_5:
   - Alster
-indice_6 : 
+indice_6:
   - Reeperbahn
-questions:
- - Quelle grande ville allemande est surnommée la reine de la Hanse ?
 pays:
-  - "Allemagne"
+  - Allemagne
 identite: a_verifier
 culture_g_score: 80
-culture_g_justification: "Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle."
+culture_g_justification: Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle.
 revue_claude: 2026-12-07
 ---
 ![Image de Hambourg](https://upload.wikimedia.org/wikipedia/commons/5/54/Landungsbr%C3%BCcken_Hamburg.jpg)
 
 ![[Carte_Hambourg.png]]
 ###### Questions
+
+Quelle grande ville allemande est surnommée la "reine de la Hanse" ?
 
 Quelle ville allemande est surnommée la "porte du monde" en raison de son port, le troisième plus grand en Europe, ayant favorisé les échanges depuis le XIIe siècle ?
 
