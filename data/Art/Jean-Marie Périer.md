@@ -8,7 +8,7 @@ tags:
 date:
   - 1940/02/01
 debut: 1940
-fin: 
+fin:
 indice_1:
   - Photographe des années 1960
 indice_2:
@@ -21,11 +21,8 @@ indice_5:
   - Antoine et Françoise Hardy
 indice_6:
   - Fils de Henri Salvador
-questions:
-  - Quel photographe a pris en 1966 plus de 40 chanteurs yéyé désigné au journal SLC ?
-  - En 1966, quel photographe prend un cliché regroupant 46 vedettes yé-yé, destiné à paraître dans un célèbre magazine de l'époque?
 culture_g_score: 55
-culture_g_justification: "Jean-Marie Périer est très utile pour la photographie des années yé-yé et Salut les copains, mais son champ reste principalement musical et générationnel."
+culture_g_justification: Jean-Marie Périer est très utile pour la photographie des années yé-yé et Salut les copains, mais son champ reste principalement musical et générationnel.
 revue_claude: 2026-12-05
 ---
 

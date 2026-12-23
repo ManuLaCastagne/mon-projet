@@ -40,10 +40,6 @@ Quelle héroïne de manga, de son nom complet Candice White Ardley, a été cré
 
 L'histoire suit les aventures de [[Candy White]], une orpheline au grand cœur, cherchant sa place dans le monde tout en surmontant divers défis. 
 
-Une anecdote méconnue est que la série a été brièvement interrompue en [[1979]] par une bataille juridique entre les créateurs, ce qui est inhabituel pour un animé de cette époque. 
-
-En [[1988]], le feuilleton a été distribué dans plus de [[115]] pays, ce qui en fait l'une des séries animées les plus diffusées à l'international durant les années 80.
-
 ###### Archives questions
 
 Quel groupe britannique a interprété "I Want Candy", une chanson pop qui a connu un regain de popularité grâce à son utilisation dans la série télévisée américaine [[Gossip Girl]] en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -5,7 +5,7 @@ culture_g_justification: "Plante intéressante pour l'histoire des teintures et 
 
 ###### Questions
 
-Quelle plante à fleurs jaunâtres, de la famille des rubiacées, était autrefois utilisée pour sa racine qui fournissait une matière colorante rouge?
+Quelle plante à fleurs jaunâtres, de la famille des rubiacées, était autrefois utilisée pour sa racine qui fournissait une matière colorante rouge ?
 
 ###### Archives questions
 

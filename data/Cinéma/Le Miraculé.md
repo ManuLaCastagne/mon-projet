@@ -10,7 +10,7 @@ culture_g_justification: "Comédie de Jean-Pierre Mocky connue surtout des amate
 
 ###### Questions
 
-En 1987, dans quel film de [[Jean-Pierre Mocky]] [[Jean Poiret]] incarne-t-il un faux handicapé se rendant en pèlerinage à Lourdes?
+En 1987, dans quel film de [[Jean-Pierre Mocky]] [[Jean Poiret]] incarne-t-il un faux handicapé se rendant en pèlerinage à [[Lourdes]] ?
 
 ###### Archives questions
 

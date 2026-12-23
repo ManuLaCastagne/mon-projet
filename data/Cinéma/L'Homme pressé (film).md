@@ -5,7 +5,7 @@ culture_g_justification: "Adaptation française peu marquante, principalement ex
 
 ###### Questions
 
-Quel film a été adpaté au cinéma en 1977 par Édouard Molinaro avec Mireille Darc et Alain Delon ?
+Quel film a été adpaté au cinéma en 1977 par [[Édouard Molinaro]] avec [[Mireille Darc]] et [[Alain Delon]] ?
 
 ###### Archives questions
 

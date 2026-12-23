@@ -6,7 +6,7 @@ culture_g_justification: "Nom régional d'un daphné méditerranéen, presque ex
 
 ###### Questions
 
-Quel arbrisseau du genre daphné aux [[feuilles persistantes]] et qui s'épanouit dans les garrigues du [[Midi]], est également appelé sainbois ?
+Quel arbrisseau du genre daphné aux [[feuilles persistantes]] et qui s'épanouit dans les garrigues du [[Midi]], est également appelé [[sainbois]] ?
 
 ###### Archives questions
 

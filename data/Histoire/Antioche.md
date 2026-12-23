@@ -42,7 +42,7 @@ Elle a atteint son apogée sous le règne des [[Romains]] et jouissait d'une pos
 
 Un fait étonnant à propos d'[[Antioche]] est qu'elle possédait l'une des premières églises chrétiennes, construite dans une caverne datant de l'époque de [[Saint Pierre]], la célèbre église Saint-Pierre, qui fait aujourd'hui partie des plus anciennes églises du monde.
 
-Lors du puissant séisme de [[115]] après J.-C., le premier enregistreur de ce type d'événements historiques, [[Pline le Jeune]], décrivit comment la ville fut presque entièrement détruite, ce qui en fait l'un des plus anciens tremblements de terre enregistrés dans l'histoire.
+Lors du puissant séisme de 115 après J.-C., le premier enregistreur de ce type d'événements historiques, [[Pline le Jeune]], décrivit comment la ville fut presque entièrement détruite, ce qui en fait l'un des plus anciens tremblements de terre enregistrés dans l'histoire.
 
 ###### Archives questions
 

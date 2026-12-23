@@ -5,7 +5,7 @@ culture_g_justification: "Maison de couture mondialement célèbre, particulièr
 
 ###### Questions
 
-Dans quelle maison de haute couture la création des collections a-t-elle été assurée pendant plus de 30 ans par le couturier Karl Lagerfeld?
+Dans quelle maison de haute couture la création des collections a-t-elle été assurée pendant plus de 30 ans par le couturier [[Karl Lagerfeld]] ?
 
 ###### Archives questions
 
