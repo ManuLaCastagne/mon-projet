@@ -21,8 +21,7 @@ culture_g_score: 93
 culture_g_justification: "Blockbuster incontournable reliant Spielberg, les dinosaures, Michael Crichton, les effets spéciaux et la culture populaire."
 revue_claude: 2026-12-14
 ---
-![Image de Jurassic Park]()
-
+![[Pasted image 20261223104403.png]]
 ###### Questions
 
 Quel film réalisé par [[Steven Spielberg]], sorti en [[1993]], est connu pour révolutionner les effets spéciaux avec une utilisation novatrice de l’animation par ordinateur et d’animatroniques ?
