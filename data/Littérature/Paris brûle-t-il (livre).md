@@ -23,7 +23,7 @@ culture_g_justification: "Roman associé à la Libération de Paris et à son ad
 
 ###### Questions
 
-En 1964, quel roman de [[Lapierre]] et [[Collins]], adapté par la suite au cinéma, qui retrace l'histoire de la libération de la capitale française en 1944 ?
+En 1964, quel roman de [[Lapierre]] et [[Collins]], adapté par la suite au cinéma, qui retrace l'histoire de la libération de la capitale française en 1944 ? <!-- source: tv -->
 
 ###### Archives questions
 

@@ -21,7 +21,6 @@ questions:
 ---
 
 ![Image de Bocage](https://upload.wikimedia.org/wikipedia/commons/d/db/Bocage_country_at_Cotentin_Peninsula.jpg)
-Question : Quel mot normand désigne une région où les champs sont enclos par des levées de terre...
 
 ###### Questions
 
@@ -44,3 +43,5 @@ Cette structure complexe et naturelle a également été un élément stratégiq
 ###### Archives questions
 
 Quel mot normand désigne une région où les champs sont enclos par des levées de terre... <!-- fusion 2026-12-22 : reprise de « Bocage », écartée à la main -->
+
+Question : Quel mot normand désigne une région où les champs sont enclos par des levées de terre... <!-- cm072 ecarter 2026-12-23 -->

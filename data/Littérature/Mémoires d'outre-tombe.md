@@ -27,7 +27,6 @@ culture_g_justification: "Grande œuvre autobiographique de Chateaubriand, explo
 revue_claude: 2026-12-20
 ---
 ![Image de Mémoires d'outre-tombe](https://upload.wikimedia.org/wikipedia/commons/4/4f/M%C3%A9moires_d%27Outre-Tombe.png)
-Question : Dans quelle oeuvre autobiographique [[Chateaubriand]] évoque-t-il  la [[bataille de Waterloo]], dont il entend les échos...
 
 ###### Questions
 
@@ -36,6 +35,8 @@ Quel ouvrage posthume de [[Chateaubriand]], publié initialement en 1849-1850, o
 Quelle œuvre de [[Chateaubriand]], commencée en 1809 sous un autre titre, a été achevée en 1841 ?
 
 Quelle œuvre posthume de [[Chateaubriand]] est divisée en quatre parties, la dernière couvrant les années 1830 à 1848 ?
+
+Dans quelle œuvre autobiographique [[Chateaubriand]] raconte-t-il avoir entendu, près de Gand, le canon de la [[bataille de Waterloo]] ?
 
 ###### Description
 
@@ -54,3 +55,5 @@ Quel livre, considéré comme un chef-d'œuvre de la littérature française du 
 Quel ouvrage autobiographique de [[Chateaubriand]] a été structuré comme un récit introspectif et spirituel empreint de réflexions sur l'histoire et la politique de son époque ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quelle oeuvre autobiographique [[Chateaubriand]] évoque-t-il  la [[bataille de Waterloo]], dont il entend les échos... <!-- fusion 2026-12-22 : reprise de « Mémoires d'outre-tombe », écartée à la main -->
+
+Question : Dans quelle oeuvre autobiographique [[Chateaubriand]] évoque-t-il  la [[bataille de Waterloo]], dont il entend les échos... <!-- cm072 corriger 2026-12-23 -->

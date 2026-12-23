@@ -28,7 +28,6 @@ culture_g_justification: "Figure très reconnaissable mêlant danse, espionnage 
 revue_claude: 2026-12-23
 ---
 ![Image de Mata Hari](https://upload.wikimedia.org/wikipedia/commons/5/5e/Leeuwarden%2C_standbeeld_Mata_Hari_IMG_3625_2018-05-21_10.41.jpg)
-Question : En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne...
 
 ###### Questions
 
@@ -52,3 +51,5 @@ En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'All
 Quelle célèbre danseuse exotique, née en 1876, était connue pour ses performances envoûtantes qui mêlaient art et espionnage pendant la [[Première Guerre mondiale]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
 
 Quel personnage historique, dont le nom de scène signifie "œil de l'aube" en [[malais]], a captivé le monde par ses talents artistiques avant d'être accusé d'espionnage au début du [[XXe siècle]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Question : En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne... <!-- cm072 ecarter 2026-12-23 -->

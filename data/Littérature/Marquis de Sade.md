@@ -32,7 +32,6 @@ revue_claude: 2026-11-25
 
 Quel écrivain rédigea en 1785, emprisonné à la Bastille, « Les Cent Vingt Journées de Sodome » ?
 
-De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ?
 
 ###### Description
 
@@ -46,6 +45,7 @@ Bien que son œuvre ait été controversée et souvent censurée, son influence 
 
 ###### Archives questions
 
+De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ? <!-- cm072 qa 2026-12-23 -->
 En quelle année la chanson du groupe [[Soft Cell]] intitulée « [[Seedy Films]] » mentionnant [[Marquis de Sade]] est-elle sortie ? (1989) <!-- cm003 remplacée 2026-11-23 -->
 
 De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ? <!-- fusion 2026-12-22 : reprise de « Marquis de Sade », écartée à la main -->

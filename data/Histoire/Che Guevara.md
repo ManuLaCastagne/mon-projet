@@ -12,8 +12,9 @@ culture_g_justification: "Icône mondiale de la révolution cubaine, fréquemmen
 
 ###### Questions
 
-En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio  télévision suisse]] ?
+En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio télévision suisse]] ?
 
 ###### Archives questions
 
+En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio  télévision suisse]] ? <!-- cm072 qa 2026-12-23 -->
 Question : En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio  télévision suisse]] ? <!-- cm072 deplacer 2026-12-23 -->
