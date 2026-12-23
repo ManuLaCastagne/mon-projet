@@ -39,7 +39,7 @@ Quel artiste a représenté le [[Royaume-Uni]] à l'[[Eurovision]] en 2013 avec 
 
 Qui est la chanteuse galloise qui a sorti le succès mondial "Total Eclipse of the Heart" en 1983 ?
 
-Quelle chanteuse a collaboré avec [[Meat Loaf]] sur le single "Holding Out for a Hero" en 1984 ? <!-- score: 3 -->
+Quelle chanteuse interprète « Holding Out for a Hero », écrite par [[Jim Steinman]] et Dean Pitchford pour la bande originale du film [[Footloose]] (1984) ?
 
 Quelle chanteuse galloise à la voix rauque, révélée en 1977 par « It's a Heartache », meurt le 8 juillet 2026 dans un hôpital du Portugal, à 75 ans ? <!-- cm063 actualité 2026-12-23 -->
 
@@ -52,3 +52,7 @@ Un des faits remarquables de sa carrière est qu'elle est devenue la première a
 L'un de ses titres les plus célèbres, "[[Total Eclipse of the Heart]]", sorti en 1983, a atteint la première place des charts dans plusieurs pays et continue d'être populaire des décennies après sa sortie. 
 
 En 1984, elle a été nominée pour le prestigieux [[Grammy Award]] de la meilleure performance vocale féminine pour une chanteuse pop grâce à cette même chanson, marquant ainsi l'apogée de sa carrière internationale.
+
+###### Archives questions
+
+Quelle chanteuse a collaboré avec [[Meat Loaf]] sur le single "Holding Out for a Hero" en 1984 ? <!-- score: 3 --> <!-- cm034 corrigée 2026-12-23 -->
