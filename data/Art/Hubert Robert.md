@@ -25,16 +25,17 @@ questions:
  - Quel peintre qui a été le conservateur du Louvre sous le Directoire associe-t-on des tableaux sur lesquels figurent  des monuments en ruine ?
 culture_g_score: 47
 culture_g_justification: "Hubert Robert est un peintre français notable, surtout interrogé à travers ses ruines, Rome, la Révolution et le Louvre."
+revue_claude: 2026-12-23
 ---
 ![Image de Hubert Robert](https://upload.wikimedia.org/wikipedia/commons/e/e2/Bemberg_Fondation_-_Paysage_au_pont_-_Hubert_ROBERT_44.5x54_Inv.1105.jpg)
 
 ###### Questions
 
-Quel peintre français, connu pour ses paysages urbains en ruine, fut emprisonné pendant la [[Révolution française]] en 1793 ?
+Quel peintre français de ruines est emprisonné à Sainte-Pélagie le 29 octobre 1793, puis à Saint-Lazare ?
 
-Qui fut nommé conservateur du département des tableaux au [[Musée du Louvre]] par [[Napoléon Bonaparte]] en 1800 ?
+Quel peintre retrouve en 1795 son poste de conservateur au Muséum, futur musée du Louvre, qu'il occupe jusqu'à sa retraite en 1802 ?
 
-Quel artiste contribua à la conception des jardins pittoresques du [[Château de Méréville]] à partir de 1786 ?
+Quel peintre exerce sa plus grande influence de créateur de jardins dans le parc de Méréville, propriété du marquis Jean-Joseph de Laborde ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Ayant séjourné à [[Rome]] de 1754 à 1765, il a été fortement influencé pa
 Un fait surprenant est que [[Hubert Robert]] a été l'un des premiers conservateurs du [[Musée du Louvre]], nommé en 1795, ce qui montre l'importance qu'il avait dans le monde artistique de son époque. 
 
 En 1784, il a étonnamment survécu à la chute d'une tour alors qu'il peignait, un épisode qui illustre son dévouement et qui pourrait aisément être une question piège dans un quiz.
+
+###### Archives questions
+
+Quel peintre français, connu pour ses paysages urbains en ruine, fut emprisonné pendant la [[Révolution française]] en 1793 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui fut nommé conservateur du département des tableaux au [[Musée du Louvre]] par [[Napoléon Bonaparte]] en 1800 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste contribua à la conception des jardins pittoresques du [[Château de Méréville]] à partir de 1786 ? <!-- cm003 remplacée 2026-11-23 -->
