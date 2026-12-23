@@ -1,0 +1,37 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import identite as I  # noqa: E402
+
+
+def test_formes_et_metiers_dans_la_forme_de_la_fiche():
+    assert I.formes("acteur ou actrice de cinéma") == ["acteur de cinéma", "actrice de cinéma"]
+    t = "Quelle actrice française a joué dans… Elle est aussi réalisatrice depuis 2010."
+    assert I.metiers(["acteur ou actrice", "acteur ou actrice de cinéma", "réalisateur ou réalisatrice de cinéma", "scénariste"], t) == ["actrice", "réalisatrice"]
+    assert I.metiers(["artiste", "artiste peintre", "graveur ou graveuse d'estampes"], "Quel peintre du XVIIIe…") == ["peintre"]
+    assert I.metiers(["archevêque", "pape", "personnalité politique"], "Quel pape polonais…") == ["pape"]
+    assert I.metiers(["joueur ou joueuse de basket-ball"], "Quel pivot de la NBA…") == []
+
+
+def test_ecrire_fiche_n_ecrase_rien_et_insere_avant_le_score():
+    t = "---\ntags:\n  - Art\nnationalite:\n  - Belgique\nculture_g_score: 64\n---\n\n###### Questions\n\nQ ?\n"
+    n, aj = I.ecrire_fiche(t, {"nationalite": ["France"], "metier": ["peintre"], "lieu_naissance": "Valenciennes"})
+    assert aj == ["metier", "lieu_naissance"]
+    assert "  - Belgique\nmetier:\n  - \"peintre\"\nlieu_naissance:\n  - \"Valenciennes\"\nidentite: a_verifier\nculture_g_score: 64" in n
+    assert n.endswith("---\n\n###### Questions\n\nQ ?\n")
+    assert I.ecrire_fiche(n, {"metier": ["graveur"]}) == (n, [])
+    assert I.ecrire_fiche("Q ?\n", {"metier": ["x"]}) == ("Q ?\n", [])
+
+
+def test_proprietes_selon_la_nature():
+    oeuvre = {"nature": "œuvre écrite", "auteurs": ["Émile Zola", "Inconnu"], "pays": ["France"]}
+    assert I.proprietes(oeuvre, "", {"Émile Zola"}) == {"auteur": ["[[Émile Zola]]"], "pays": ["France"]}
+    lieu = {"nature": "lieu", "pays": ["France"], "region": "Loire-Atlantique"}
+    assert I.proprietes(lieu, "", set()) == {"pays": ["France"], "region": "Loire-Atlantique"}
+    assert I.proprietes({"nature": "notion"}, "", set()) == {}
+
+
+def test_le_domaine_n_est_pas_un_metier_et_un_pays_n_est_pas_en_lui_meme():
+    assert I.metiers(["acteur ou actrice de cinéma", "musicien ou musicienne de jazz"], "le cinéma et le jazz") == []
+    assert I.proprietes({"nature": "lieu", "nom": "Koweït", "pays": ["Koweït"]}, "", set()) == {}
