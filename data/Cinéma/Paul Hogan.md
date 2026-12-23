@@ -27,7 +27,7 @@ creation: cm033
 
 ###### Questions
 
-Quel acteur australien incarne Mick Dundee, le chasseur de crocodiles de « [[Crocodile Dundee]] », sorti en 1986 ?
+Quel acteur australien incarne Mick Dundee dans « [[Crocodile Dundee]] », sorti en 1986 ?
 
 Quel acteur reçoit en 1987 un [[Golden Globes|Golden Globe]] pour son rôle dans « [[Crocodile Dundee]] » ?
 

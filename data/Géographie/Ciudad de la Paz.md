@@ -4,7 +4,7 @@ tags:
   - Guinée_équatoriale
   - Djibloho
 indice_1:
-  - ville nouvelle d'Afrique centrale
+  - ville nouvelle d'Afrique
 indice_2:
   - au bord du fleuve Wele
 indice_3:

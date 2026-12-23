@@ -25,7 +25,7 @@ creation: cm033
 
 ###### Questions
 
-Dans quel film de [[Jerry Zucker]], sorti en 1990, [[Patrick Swayze]] joue-t-il un banquier assassiné qui revient sous forme de fantôme ?
+Dans quel film de [[Jerry Zucker]], sorti en 1990, [[Patrick Swayze]] joue-t-il un banquier assassiné qui reste sur Terre, invisible, pour protéger sa compagne ?
 
 Pour quel film [[Whoopi Goldberg]] reçoit-elle l'[[Oscar de la meilleure actrice dans un second rôle]] dans le rôle de la voyante Oda Mae Brown ?
 

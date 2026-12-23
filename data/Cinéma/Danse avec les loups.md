@@ -27,7 +27,7 @@ creation: cm033
 
 Quel film de 1990, réalisé, produit et interprété par [[Kevin Costner]], reçoit sept Oscars dont celui du meilleur film ?
 
-Dans quel western un lieutenant nordiste, John Dunbar, se lie-t-il d'amitié avec les [[Sioux]] après la [[guerre de Sécession]] ?
+Dans quel western John Dunbar, lieutenant nordiste décoré pendant la [[guerre de Sécession]], se lie-t-il d'amitié avec les [[Sioux]] ?
 
 Quel film est adapté du roman écrit en 1988 par [[Michael Blake]], qui en signe aussi le scénario oscarisé ?
 
