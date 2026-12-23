@@ -24,8 +24,7 @@ culture_g_score: 60
 culture_g_justification: "Thriller connu grâce à Scorsese, De Niro, son remake et ses nominations, mais moins incontournable que ses œuvres majeures."
 revue_claude: 2026-12-16
 ---
-![Image de Les Nerfs à vif](https://upload.wikimedia.org/wikipedia/commons/e/eb/LL-Q150_%28fra%29-LoquaxFR-avoir_les_nerfs_%C3%A0_vif.wav)
-
+![[Pasted image 20261223102629.png]]
 ###### Questions
 
 Quel film, sorti en 1991, réalisé par [[Martin Scorsese]], est un remake du film du même nom sorti en 1962 ? 

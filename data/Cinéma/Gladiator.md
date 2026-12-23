@@ -24,8 +24,7 @@ culture_g_score: 93
 culture_g_justification: "Succès mondial et oscarisé, ce film fournit de nombreux repères sur le cinéma historique, Ridley Scott, Russell Crowe et la musique de film."
 revue_claude: 2026-12-14
 ---
-![Image de Gladiator](https://upload.wikimedia.org/wikipedia/commons/1/15/Gladiator_shin_guard_depicting_the_goddess_Athena_from_the_gladiator_barracks_in_Pompeii_1st_century_CE.jpg)
-
+![[Pasted image 20261223103130.png]]
 ###### Questions
 
 Quel film de [[Ridley Scott]] s'ouvre sur une bataille en Germanie contre les Marcomans, menée par le général Maximus pour l'empereur Marc Aurèle ?

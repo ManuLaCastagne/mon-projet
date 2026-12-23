@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - Royaume-Uni
   - Années_2000
@@ -7,31 +7,30 @@ tags:
 date:
   - 2005/12/07
 debut: 2005
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Aslan
-indice_2 : 
+indice_2:
   - Pevensie
-indice_3 : 
+indice_3:
   - Armoire
-indice_4 : 
+indice_4:
   - Sorcière blanche
-indice_5 : 
+indice_5:
   - C. S. Lewis
-indice_6 : 
+indice_6:
   - Garde-robe
-questions:
- - En 2005, quel film produit par les studios Disney est sous-titré "Chapitre 1  Le lion, la sorcière blanche et l'armoire magique"?
 culture_g_score: 76
-culture_g_justification: "Franchise connue reliant littérature jeunesse, fantasy, mythologie chrétienne, cinéma et acteurs internationaux."
-verifie_cm034: "2026-11-25"
+culture_g_justification: Franchise connue reliant littérature jeunesse, fantasy, mythologie chrétienne, cinéma et acteurs internationaux.
+verifie_cm034: 2026-11-25
 revue_claude: 2026-11-25
 ---
-![Image de Le Monde de Narnia](https://upload.wikimedia.org/wikipedia/commons/5/51/Narnian.world.map.jpg)
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7JJp9nIoSFSdPbFYx0gx2C?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+![[Pasted image 20261223103224.png]]
 ###### Questions
 
 Quel film de 2005, adapté d'une œuvre de [[C.S. Lewis]], met en scène un royaume magique découvert dans une armoire ?
+
+En 2005, quel film produit par les studios Disney est sous-titré "Chapitre 1 : Le lion, la sorcière blanche et l'armoire magique" ?
 
 Dans quel film peut-on voir les enfants [[Pevensie]] entrer dans un monde enneigé ? 
 

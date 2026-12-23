@@ -28,7 +28,7 @@ revue_claude: 2026-12-15
 
 ###### Questions
 
-Qui a joué le rôle-titre du film "La Gamine" face à [[Johnny Hallyday]] ?
+Qui a joué le rôle-titre du film "[[La Gamine]]" face à [[Johnny Hallyday]] ?
 
 Qui reprend au dernier moment le rôle de la cantatrice Plavalaguna dans ''[[Le Cinquième Élément]]'' ?
 
