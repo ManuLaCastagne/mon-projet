@@ -2,7 +2,7 @@
 tags:
   - XXe
   - Années_1970
-date: 1972
+date: 1973
 culture_g_score: 77
 ---
 
