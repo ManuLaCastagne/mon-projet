@@ -31,7 +31,7 @@ Quel dirigeant chinois a instauré la politique de la "porte ouverte" en [[1978]
 
 Quel leader chinois a lancé les réformes économiques et l'ouverture de la Chine aux investissements étrangers à partir de [[1978]] ?
 
-En [[Culture générale/1989]], qui était le leader chinois qui a ordonné la répression des manifestations de la [[place Tian'anmen]] ?
+En [[1989]], qui était le leader chinois qui a ordonné la répression des manifestations de la [[place Tian'anmen]] ?
 
 ###### Description
 

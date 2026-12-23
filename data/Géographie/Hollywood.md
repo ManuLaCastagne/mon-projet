@@ -31,8 +31,6 @@ culture_g_justification: "Lieu culturel mondialement incontournable, associé au
 
 ###### Questions
 
-Quel quartier de [[Los Angeles]] est devenu célèbre au début du XXe siècle pour son industrie cinématographique florissante, en particulier après l'installation du premier studio en [[1910]] ?
-
 Quelle zone iconique sur une colline a vu son célèbre panneau être érigé en [[1923]] pour promouvoir un lotissement immobilier avant de devenir un symbole de l'industrie du cinéma ?
 
 Dans quel quartier le premier [[Walk of Fame]] a-t-il été inauguré en [[1960]], honorant des célébrités du cinéma, de la télévision, de la musique et de la radio ?
@@ -58,6 +56,8 @@ Chaque année, ce quartier attire près de 10 millions de visiteurs, notamment g
 [[Hollywood]] est le centre névralgique de l'industrie cinématographique américaine, situé à [[Los Angeles]], [[Sport/Californie]]. Il est renommé pour être le berceau du cinéma moderne depuis la sortie emblématique de "[[The Jazz Singer]]" en 1927, le premier film sonore de l'histoire. [[Hollywood]] a vu naître d'illustres stars telles que [[Marilyn Monroe]], dont la carrière a décollé dans les années 1950, symbolisant le glamour et le drame de cette époque. L'iconique [[Hollywood Sign]], initialement érigé en 1923 pour promouvoir un programme immobilier, est désormais un symbole mondialement reconnu du cinéma et des rêves.
 
 ###### Archives questions
+
+Quel quartier de [[Los Angeles]] est devenu célèbre au début du XXe siècle pour son industrie cinématographique florissante, en particulier après l'installation du premier studio en [[1910]] ? <!-- cm071 archivée : premier studio en 1911 (Nestor), doublon 2026-12-23 -->
 
 Quel quartier a accueilli en 1927 la première cérémonie des Oscars organisée au [[Hollywood Roosevelt Hotel]] ? <!-- cm003 remplacée 2026-11-23 -->
 

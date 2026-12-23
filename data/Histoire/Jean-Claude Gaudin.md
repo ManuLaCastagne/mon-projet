@@ -29,7 +29,7 @@ culture_g_justification: "Longtemps maire de Marseille et acteur de la politique
 
 Quel homme politique français a été élu maire de [[Marseille]] en [[1995]], marquant le début d'un mandat de 25 ans jusqu'en [[2020]] ?
 
-Qui a représenté la région de [[Provence-Alpes-Côte d'Azur]] au Sénat français de [[Culture générale/1989]] à [[1995]] et de [[1998]] à [[2017]] ?
+Qui a représenté la région de [[Provence-Alpes-Côte d'Azur]] au Sénat français de [[1989]] à [[1995]] et de [[1998]] à [[2017]] ?
 
 Quel membre du parti politique [[Union pour un Mouvement Populaire]] (développé en [[Les Républicains]] par la suite) a également été ministre de l'Aménagement du territoire sous le gouvernement de [[Jean-Pierre Raffarin]] en [[2004]] ?
 

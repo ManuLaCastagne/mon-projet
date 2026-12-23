@@ -29,7 +29,7 @@ culture_g_justification: "Figure absolument incontournable de l’histoire de Fr
 
 Quel roi de France a régné pendant 72 ans, de [[1643]] à [[1715]], établissant ainsi le plus long règne de l'histoire européenne?
 
-Quel souverain est célèbre pour avoir commandé la construction du [[Palais de Versailles]], transformant ce pavillon de chasse en un symbole de l'absolutisme royal?
+Quel souverain est célèbre pour avoir commandé la construction du [[Château de Versailles|Palais de Versailles]], transformant ce pavillon de chasse en un symbole de l'absolutisme royal?
 
 Sous quel monarque les États généraux se sont-ils réunis pour la dernière fois pendant son règne, en l'année [[1614]], jusqu'à ce qu'ils se réunissent à nouveau en [[1789]]?
 

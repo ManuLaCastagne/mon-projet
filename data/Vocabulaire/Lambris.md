@@ -33,7 +33,7 @@ Comment appelle-t-on l'ensemble des lames de bois profilées et rainées, utilis
 
 Quel élément d'[[architecture]] a été particulièrement en vogue dans les intérieurs des châteaux français pendant le [[Renaissance]], et désigne un type de revêtement mural en bois ou en autre matériau ?
 
-Quel terme architectural français, désignant d’abord un ornement mural, est devenu courant lors de la construction du [[Palais de Versailles]] au [[XVIIe siècle]] ?
+Quel terme architectural français, désignant d’abord un ornement mural, est devenu courant lors de la construction du [[Château de Versailles|Palais de Versailles]] au [[XVIIe siècle]] ?
 
 Quel revêtement mural, souvent en bois, était utilisé pour cacher la structure sous-jacente des murs et est fréquemment retrouvé dans les intérieurs distingués des siècles passés ?
 
@@ -43,6 +43,6 @@ Dans le domaine de l'architecture, le [[Lambris]] désigne un revêtement mural 
 
 Les lambris connaissent une popularité notable dès le XVIIe siècle, notamment dans les demeures françaises où l'élégance de l'époque de [[Louis XIV]] est mise en avant par l'utilisation de bois fin comme le chêne ou le noyer.
 
-Un fait étonnant concernant le lambris est qu'il s'est avéré être un excellent isolant acoustique, même dans des édifices historiques tels que le [[Palais de Versailles]], où certains salons bénéficiaient de ce revêtement pour adoucir les échos.
+Un fait étonnant concernant le lambris est qu'il s'est avéré être un excellent isolant acoustique, même dans des édifices historiques tels que le [[Château de Versailles|Palais de Versailles]], où certains salons bénéficiaient de ce revêtement pour adoucir les échos.
 
 En 2012, le musée [[Kensington Palace]] à Londres a restauré ses lambris d'époque pour un coût approchant les 12 millions de livres, soulignant l'importance et la valeur historique de ces éléments architecturaux.

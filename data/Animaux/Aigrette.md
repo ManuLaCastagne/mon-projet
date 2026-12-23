@@ -24,7 +24,7 @@ culture_g_justification: "Oiseau identifiable des zones humides, avec quelques l
 
 Quel oiseau a été en danger au XIXe siècle en raison de la mode qui utilisait ses plumes dans l'industrie chapelière ?
 
-Dans le film animé de [[Disney]] "La Petite Sirène" sorti en [[Culture générale/1989]], quel type d'oiseau est [[Eurêka]], le personnage à vocation comique ?
+Dans le film animé de [[Disney]] "La Petite Sirène" sorti en [[1989]], quel type d'oiseau est [[Eurêka]], le personnage à vocation comique ?
 
 Quel oiseau échassier appartient à la même famille que le [[héron]] et est souvent observé dans les marais et zones humides ?
 

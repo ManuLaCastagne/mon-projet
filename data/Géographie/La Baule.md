@@ -9,7 +9,7 @@ tags:
   - Géographie
   - Centre-Val_de_Loire
   - France
-  - Loiret
+  - Loire-Atlantique
 indice_1:
   - Plage de la Baule
 indice_2:
@@ -40,7 +40,7 @@ Quelle station balnéaire de [[Loire-Atlantique]] possède de nombreuses villas 
 
 ###### Description
 
-[[La Baule]], commune située dans le département du [[Loiret]] en région [[Centre-Val de Loire]], se distingue par son charme pittoresque et son cadre naturel. 
+[[La Baule]] (La Baule-Escoublac), station balnéaire de [[Loire-Atlantique]] en région [[Pays de la Loire]], se distingue par sa grande plage de sable et son cadre naturel.
 
 Établie en bordure de la [[Loire]], elle offre des paysages enchanteurs qui captivent les promeneurs et les amateurs de tranquillité.
 
@@ -59,3 +59,7 @@ Quelle destination touristique française a reçu son premier [[Casino]] en 1911
 Quelle grande station balnéaire de la Loire-Atlantique, possède un nom est officiellement lié à celui d'Escoublac ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle grande station balnéaire de la Loire-Atlantique est située sur la [[côte d'Amour]] vers la presqu'île de [[Guérande]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+[[La Baule]], commune située dans le département du [[Loiret]] en région [[Centre-Val de Loire]], se distingue par son charme pittoresque et son cadre naturel. <!-- cm071 fait faux (Loiret) 2026-12-23 -->

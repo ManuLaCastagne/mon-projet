@@ -26,8 +26,10 @@ culture_g_justification: "Le titre est surtout retenu comme une formule ou une r
 
 ###### Questions
 
-Pour [[Paul Faure]], où se trouve le bonheur ? <!-- source: tv -->
+Pour [[Paul Fort]], où se trouve le bonheur ? <!-- source: tv -->
 
 ###### Archives questions
+
+Pour [[Paul Faure]], où se trouve le bonheur ? <!-- source: tv --> <!-- cm071 corrigée : Paul Fort et non Paul Faure 2026-12-23 -->
 
 Question : Pour [[Paul Faure]], où se trouve le bonheur ? <!-- cm072 deplacer 2026-12-23 -->
