@@ -25,16 +25,17 @@ questions:
  - A la fin du XIXe siècle, à quel peintre prénommé Odilon doit-on un ensemble de fusains et de lithos appelé "Les Noirs" ?
 culture_g_score: 64
 culture_g_justification: "Redon est un représentant important du symbolisme, intéressant pour ses gravures, ses œuvres oniriques, les Nabis et le pastel."
+revue_claude: 2026-12-23
 ---
 ![Image de Odilon Redon](https://upload.wikimedia.org/wikipedia/commons/9/94/Odilon_Redon_-_Buddha_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Quel artiste symboliste français, qui a créé [[Les Yeux Clos]] en 1890, est connu pour ses œuvres mystiques et oniriques ?
+Quel artiste symboliste français peint en 1890 « Les Yeux clos », conservé au [[musée d'Orsay]] ?
 
-Quel peintre et graveur de renom, ayant contribué à l'exposition fondatrice du groupe des [[Nabis]] en 1891, a également influencé le travail de [[Paul Gauguin]] ? <!-- score: 4 -->
+Quel artiste réalise entre 1870 et 1895, au fusain et en lithographie, des dessins aux sujets oniriques qu'il appelle ses « noirs » ?
 
-Quel artiste, reconnu pour son utilisation novatrice du pastel, a vu en 1884 son œuvre [[Le Char d'Apollon]] critiquée pour son audace et son originalité ?
+Quel peintre, né à Bordeaux en 1840, peint en 1905 « [[Le Char d'Apollon (Redon)|Le Char d'Apollon]] », conservé au [[Metropolitan Museum of Art]] ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Il est reconnu pour ses œuvres oniriques, telles que ses célèbres dessins au 
 Un fait étonnant à propos de [[Odilon Redon]] est qu'il a créé le plafond du Château de [[Gargilesse]] en 1902, qui est devenu un chef-d'œuvre largement étudié dans les écoles d'art. 
 
 [[Redon]] est mort à paris le 6 juillet 1916, laissant derrière lui une influence notable sur les artistes du surréalisme, notamment [[André Breton]] et [[Salvador Dalí]].
+
+###### Archives questions
+
+Quel artiste symboliste français, qui a créé [[Les Yeux Clos]] en 1890, est connu pour ses œuvres mystiques et oniriques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel peintre et graveur de renom, ayant contribué à l'exposition fondatrice du groupe des [[Nabis]] en 1891, a également influencé le travail de [[Paul Gauguin]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste, reconnu pour son utilisation novatrice du pastel, a vu en 1884 son œuvre [[Le Char d'Apollon]] critiquée pour son audace et son originalité ? <!-- cm003 remplacée 2026-11-23 -->
