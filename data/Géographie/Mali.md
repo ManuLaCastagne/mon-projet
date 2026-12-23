@@ -38,15 +38,16 @@ questions:
  - Quel empire d'Afrique occidentale allant de l'Atlantique au Niger a été fondé au XIIIe par Soundiata Keita ?
 culture_g_score: 80
 culture_g_justification: "Pays majeur de l’histoire ouest-africaine, particulièrement rentable pour Tombouctou, les empires soudanais, le Niger, le Sahel et le patrimoine de Djenné."
+revue_claude: 2026-12-17
 ---
 ![Image de Mali](https://upload.wikimedia.org/wikipedia/commons/d/da/Republic_of_Mali_Boeing_727-200-1.jpg)
 
 ![[Carte_Mali.png]]
 ###### Questions
 
-Quel pays, traversé par le [[fleuve Niger]], abrite la ville de [[Tombouctou]], qui a prospéré au XVe siècle en tant que centre d'enseignement islamique et de commerce ?
+Dans quel pays la densité passe-t-elle de 90 hab./km² dans le delta central du Niger à moins de 5 dans la région saharienne du Nord ?
 
-Quelle nation d'[[Afrique]], indépendante depuis 1960, inclut la région historique du [[Sahel]] et partage des frontières avec sept autres pays tels que l'[[Algérie]] et la [[Sénégal]] ?
+Quel pays d'Afrique, indépendant en 1960, partage ses frontières avec sept pays dont l'[[Algérie]], la [[Guinée]] et le [[Sénégal]] ?
 
 Quel pays est le foyer de l'ancienne cité de [[Djenné]], célèbre pour sa grande mosquée en terre crue, classée au patrimoine mondial de l'UNESCO depuis 1988 ?
 
@@ -62,3 +63,8 @@ Un fait étonnant est qu'en 1988, le [[Mali]] est devenu la première nation au 
 
 Question : Quel [[empire d']][[Afrique]] occidentale allant de l'[[Atlantique]] au [[Niger]] a été fondé au [[XIIIe]] par [[Soundiata Keita]] ?
 
+###### Archives questions
+
+Quelle nation d'[[Afrique]], indépendante depuis 1960, inclut la région historique du [[Sahel]] et partage des frontières avec sept autres pays tels que l'[[Algérie]] et la [[Sénégal]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays, traversé par le [[fleuve Niger]], abrite la ville de [[Tombouctou]], qui a prospéré au XVe siècle en tant que centre d'enseignement islamique et de commerce ? <!-- cm003 remplacée 2026-11-23 -->

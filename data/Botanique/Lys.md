@@ -18,7 +18,8 @@ questions:
 culture_g_score: 76
 culture_g_justification: "Fleur emblématique liée à la pureté, à la royauté, à l’héraldique et à de nombreuses variétés connues."
 ---
-![Image de Lys](https://upload.wikimedia.org/wikipedia/commons/e/ea/Bousbecque_barge_JER_STE_%28ENI_1823386%29_sur_la_Lys_en_2022_%281%29.jpg)
+![Image de Lys](https://upload.wikimedia.org/wikipedia/commons/2/2f/T%C3%BCrkenbund_Lilie%2C_Lilium_martagon_2.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ea/Bousbecque_barge_JER_STE_%28ENI_1823386%29_sur_la_Lys_en_2022_%281%29.jpg -->
 
 ###### Questions
 

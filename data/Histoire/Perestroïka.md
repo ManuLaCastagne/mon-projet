@@ -39,6 +39,6 @@ La [[Perestroïka]], littéralement "reconstruction", est une série de réforme
 
 L'un des objectifs principaux de la Perestroïka était d'introduire davantage de transparence et d'efficacité dans le système soviétique, tout en tentant de moderniser l'économie par des politiques de décentralisation. 
 
-C'est au cours de cette période, en [[Culture générale/1989]], que le premier McDonald's ouvre à Moscou, symbolisant à la fois l'ouverture économique et culturelle du pays. 
+C'est au cours de cette période, en [[Culture générale/1989]], que le premier McDonald's ouvre à [[Moscou]], symbolisant à la fois l'ouverture économique et culturelle du pays. 
 
 Un fait étonnant de cette ère de transformation est que la biotechnologie a été identifiée par Gorbatchev comme un domaine clé pour l'innovation, ce qui a mené à la mise en place de programmes ambitieux pour avancer dans ce secteur avant que les priorités scientifiques ne changent radicalement après l'effondrement de l'[[URSS]] en [[1991]].

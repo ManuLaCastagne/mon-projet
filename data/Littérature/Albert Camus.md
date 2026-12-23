@@ -19,17 +19,18 @@ indice_5:
 indice_6:
   - Absurde
 culture_g_score: 100
+revue_claude: 2026-12-09
 ---
 
 ![Image de Albert Camus](https://upload.wikimedia.org/wikipedia/commons/0/08/Albert_Camus%2C_gagnant_de_prix_Nobel%2C_portrait_en_buste%2C_pos%C3%A9_au_bureau%2C_faisant_face_%C3%A0_gauche%2C_cigarette_de_tabagisme.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 ###### Questions
 
-Quel écrivain né le [[7 novembre 1913]] en [[Algérie française]] a reçu le [[Prix Nobel de littérature]] en [[1957]] ?
+Quel écrivain né le 7 novembre 1913 en Algérie reçoit le [[Prix Nobel de littérature]] en 1957 ?
 
-Quel auteur de [[L’Étranger]], roman publié en [[1942]], est également connu pour son essai sur l'absurde intitulé [[Le Mythe de Sisyphe]] ?
+Quel écrivain publie en 1942 le roman « [[L'Étranger]] » et l'essai « Le Mythe de Sisyphe » ?
 
-Quel dramaturge et philosophe franco-algérien, décédé dans un accident de voiture en [[1960]], a écrit [[La Peste]] et [[La Chute]] ?
+Quel écrivain, auteur de « [[La Peste]] » et de « [[La Chute]] », meurt dans un accident de voiture en 1960 ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Il publie [[L’Étranger]] et [[Le Mythe de Sisyphe]] en 1942, deux œuvres maj
 En 1957, l’[[Académie suédoise]] lui attribue le [[prix Nobel de littérature]], faisant de lui, à 44 ans, le deuxième plus jeune lauréat de cette distinction.
 
 [[Albert Camus]] meurt le 4 janvier 1960 dans un [[accident de voiture]] à [[Villeblevin]], dans l’[[Yonne]], aux côtés de [[Michel Gallimard]].
+
+###### Archives questions
+
+Quel auteur de [[L’Étranger]], roman publié en [[1942]], est également connu pour son essai sur l'absurde intitulé [[Le Mythe de Sisyphe]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain né le [[7 novembre 1913]] en [[Algérie française]] a reçu le [[Prix Nobel de littérature]] en [[1957]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel dramaturge et philosophe franco-algérien, décédé dans un accident de voiture en [[1960]], a écrit [[La Peste]] et [[La Chute]] ? <!-- cm003 remplacée 2026-11-23 -->

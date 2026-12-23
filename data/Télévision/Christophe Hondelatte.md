@@ -33,7 +33,7 @@ Quel présentateur a animé la première saison de « [[On refait le monde]] » 
 
 ###### Description
 
-[[Christophe Hondelatte]], né en [[1962]], est une figure emblématique de la télévision française, connu pour sa présentation du célèbre magazine "Faites entrer l'accusé" à partir de [[2000]]. 
+[[Christophe Hondelatte]], né en [[1962]], est une figure emblématique de la télévision française, connu pour sa présentation du célèbre magazine "[[Faites entrer l'accusé]]" à partir de [[2000]]. 
 
 Ancien journaliste de [[France 2]], il a marqué les esprits par son style distinctif et sa capacité à captiver les téléspectateurs lors de reconstitutions de faits divers. 
 

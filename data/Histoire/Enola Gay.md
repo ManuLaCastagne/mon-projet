@@ -35,6 +35,6 @@ Quel appareil, piloté par le colonel [[Paul Tibbets]], est entré dans l'histoi
 
 ###### Description
 
-L'[[Enola Gay]] est le nom du bombardier Boeing B-29 Superfortress ayant largué la première bombe atomique sur [[Hiroshima]], le 6 août 1945, durant la Seconde Guerre mondiale. L'avion a été piloté par le colonel [[Paul Tibbets]], né à [[Quincy]], en [[Illinois]], États-Unis. 
+L'[[Enola Gay]] est le nom du bombardier Boeing B-29 Superfortress ayant largué la première bombe atomique sur [[Hiroshima]], le 6 août 1945, durant la [[Seconde Guerre mondiale]]. L'avion a été piloté par le colonel [[Paul Tibbets]], né à [[Quincy]], en [[Illinois]], États-Unis. 
 
 Fait étonnant, l'[[Enola Gay]] a été nommé d'après la mère de [[Paul Tibbets]], Enola Gay Tibbets, un choix personnel du pilote qui reste peu connu du grand public. Après sa mission historique, l'appareil a été préservé et est maintenant exposé au [[Smithsonian National Air and Space Museum]] à [[Washington]] D.C., servant d'importante relique historique de l'époque.

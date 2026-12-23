@@ -35,7 +35,7 @@ Quel ancien pilote de [[Renault]] et [[McLaren]] est devenu président non exéc
 
 ###### Description
 
-[[Alain Prost]], né le 24 février 1955 à [[Lorette]], est un ancien pilote de Formule 1 français, souvent surnommé "le Professeur" pour son approche méticuleuse des courses. 
+[[Alain Prost]], né le 24 février 1955 à [[Lorette]], est un ancien pilote de [[Formule 1]] français, souvent surnommé "le Professeur" pour son approche méticuleuse des courses. 
 
 En carrière, il a remporté quatre championnats du monde en 1985, 1986, 1989 et 1993, ce qui le place parmi les pilotes les plus titrés de l'histoire de ce sport. 
 

@@ -30,7 +30,7 @@ Quelle athlète australienne a été double championne du monde du 400 mètres, 
 
 Quelle athlète a allumé la vasque olympique lors de la cérémonie d'ouverture des Jeux de Sydney, en 2000 ?
 
-Quelle athlète australienne a remporté le 400 mètres des Jeux olympiques de [[Sydney]] en 2000 ?
+Quelle athlète australienne a remporté le 400 mètres des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000 ?
 
 ###### Description
 
@@ -38,7 +38,7 @@ Quelle athlète australienne a remporté le 400 mètres des Jeux olympiques de [
 
 En 2000, lors des [[Jeux olympiques de Sydney]], elle a eu l'honneur d'allumer la vasque olympique, devenant une figure emblématique de ces jeux. 
 
-Un fait étonnant concernant [[Cathy Freeman]] est qu'elle est la première femme aborigène australienne à avoir remporté une médaille d'or en athlétisme aux [[Jeux du Commonwealth]] à l'âge de seulement 16 ans, en 1990. 
+Un fait étonnant concernant [[Cathy Freeman]] est qu'elle est la [[première femme]] aborigène australienne à avoir remporté une médaille d'or en athlétisme aux [[Jeux du Commonwealth]] à l'âge de seulement 16 ans, en 1990. 
 
 Sa victoire au 400 mètres lors des [[Jeux olympiques de Sydney 2000]] n'est pas seulement un moment de gloire sportive, mais aussi un symbole fort de réconciliation en Australie.
 

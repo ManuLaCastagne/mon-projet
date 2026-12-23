@@ -24,16 +24,13 @@ questions:
   - En 1991, à quel groupe français  doit-on la chanson "Sous le soleil de Bodega" figurant sur l'album "Famille nombreuse" ?
 culture_g_score: 51
 culture_g_justification: "Groupe important de la scène alternative française, identifiable par son mélange de styles et quelques titres, mais assez spécialisé."
+revue_claude: 2026-12-09
 ---
 ![Image de Négresses vertes](https://upload.wikimedia.org/wikipedia/commons/4/42/Festival_des_Vieilles_Charrues_2018_-_Les_N%C3%A9gresses_vertes_-_058.jpg)
 
 ###### Questions
 
-Quel groupe musical français, formé en 1987, a sorti l'album "Mlah" qui contenait le célèbre single "[[Zobi la mouche]]" ?
-
-Quel collectif musical, connu pour son énergie et ses influences world music, a été fondé par [[Mathias Cassel]] aussi connu sous le nom de scène [[Matthieu]] en 1987 ?
-
-Quel groupe a marqué les [[années 1980]] avec une combinaison unique de [[rock]], de [[musique gitane]], et d'influences [[Afrique du Nord]] et [[latines]] ?
+Quel groupe français, formé en 1987, sort l'album « Mlah », qui contient « Zobi la mouche » et « Voilà l'été » ?
 
 ###### Description
 
@@ -47,3 +44,10 @@ Malgré le décès tragique de leur chanteur charismatique, [[Helno]], en 1993, 
 
 Question : En 1991, quel groupe de rock alternatif évoque le bonheur de faire partie d'une "[[famille nombreuse]]" dans la chanson...
 
+###### Archives questions
+
+Quel groupe a marqué les [[années 1980]] avec une combinaison unique de [[rock]], de [[musique gitane]], et d'influences [[Afrique du Nord]] et [[latines]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel collectif musical, connu pour son énergie et ses influences world music, a été fondé par [[Mathias Cassel]] aussi connu sous le nom de scène [[Matthieu]] en 1987 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel groupe musical français, formé en 1987, a sorti l'album "Mlah" qui contenait le célèbre single "[[Zobi la mouche]]" ? <!-- cm003 remplacée 2026-11-23 -->

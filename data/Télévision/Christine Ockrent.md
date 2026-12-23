@@ -36,7 +36,7 @@ Quelle journaliste belge, née en 1944 à Bruxelles, a dirigé « [[L'Express]] 
 
 [[Christine Ockrent]] est une journaliste et animatrice de télévision franco-belge, née en 1944 à [[Bruxelles]], devenue une figure emblématique du paysage médiatique français. 
 
-Elle est surtout connue pour avoir été la première femme à présenter le journal télévisé sur [[Antenne 2]] en 1981, marquant alors une étape importante dans l'histoire des médias en France. 
+Elle est surtout connue pour avoir été la [[première femme]] à présenter le journal télévisé sur [[Antenne 2]] en 1981, marquant alors une étape importante dans l'histoire des médias en France. 
 
 [[Christine Ockrent]] a également dirigé la rédaction de plusieurs magazines d'actualité, tels que "L'Express" et "Le Nouvel Observateur", et a été l'une des premières femmes à diriger un groupe audiovisuel public en France en travaillant pour [[France 24]] et [[RFI]] à partir de 2008. 
 

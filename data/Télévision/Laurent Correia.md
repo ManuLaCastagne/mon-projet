@@ -27,7 +27,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel influenceur forme avec son épouse Jazz la « JLC Family », famille installée à [[Dubaï]] et suivie dans plusieurs émissions de téléréalité ?
+Quel influenceur forme avec son épouse Jazz la « [[JLC Family]] », famille installée à [[Dubaï]] et suivie dans plusieurs émissions de téléréalité ?
 
 ###### Description
 

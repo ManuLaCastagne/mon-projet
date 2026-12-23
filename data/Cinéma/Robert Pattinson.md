@@ -34,7 +34,7 @@ Quel acteur britannique incarne [[Batman]] dans The Batman de [[Matt Reeves]] (2
 
 Quel acteur a été révélé au grand public en 2008 dans le rôle du vampire [[Edward Cullen]] dans Twilight ?
 
-Quel acteur a incarné [[Cedric Diggory]] dans Harry Potter et la Coupe de feu (2005) ?
+Quel acteur a incarné [[Cedric Diggory]] dans [[Harry Potter]] et la Coupe de feu (2005) ?
 
 ###### Description
 

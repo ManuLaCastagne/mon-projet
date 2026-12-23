@@ -31,7 +31,7 @@ culture_g_justification: "Personnage emblématique de la littérature provençal
 
 Quel personnage fictif créé par [[Alphonse Daudet]] en 1872 est connu pour ses aventures hautes en couleur dans le sud de la France ?
 
-Dans quel livre les exploits farfelus d'un fanfaron provençal ont-ils été popularisés sous forme de chroniques dans le journal [[Le Figaro]] ?
+Dans quel livre les exploits farfelus d'un fanfaron provençal ont-ils été popularisés sous forme de chroniques dans le journal [[Le Figaro (journal)|Le Figaro]] ?
 
 Quel héros littéraire, au cœur de l'ouvrage publié pour la première fois en volume en 1872, est associé à l'exagération et au mensonge en ayant inspiré des adaptations théâtrales et cinématographiques ?
 

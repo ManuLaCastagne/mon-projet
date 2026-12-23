@@ -25,17 +25,18 @@ questions:
  - Quel nom, issu d'un terme grec signifiant le Levant, donne-t-on aujourd'hui à l'ensemble de la Turquie d'Asie?
 culture_g_score: 68
 culture_g_justification: "Région charnière de la Turquie, utile pour les civilisations antiques, les débuts de l’agriculture, la géographie et l’histoire du Proche-Orient."
+revue_claude: 2026-12-08
 ---
 ![Image de Anatolie](https://upload.wikimedia.org/wikipedia/commons/7/7c/Anatolie_Sidorenko.jpg)
 
 ![[Carte_Anatolie.png]]
 ###### Questions
 
-Quel plateau situé entre l'[[Asie]] et l'[[Europe]], connu pour son histoire géologique et culturelle, est considéré comme le site du plus ancien temple au monde, [[Göbekli Tepe]], datant d'environ [[9600 av. J.-C.]] ?
+Quelle région abrite les sites néolithiques de Çatal Höyük et de Göbekli Tepe ?
 
-Quelle région historique a été le berceau de plusieurs civilisations anciennes et est considérée comme le lieu d'origine de la révolution agricole vers environ [[8500 av. J.-C.]] ?
+Dans quelle région le Néolithique s'étend-il de 9500 à 6000 av. J.-C., avant de gagner les côtes égéennes ?
 
-Quel territoire, aujourd'hui majoritairement en [[Turquie]], était autrefois une partie centrale de l'[[Empire hittite]], une civilisation qui a culminé entre le [[XVIe]] et le [[XIVe siècle av. J.-C.]] ?
+Quelle région vit s'épanouir au IIe millénaire av. J.-C. la civilisation des Hittites ?
 
 ###### Description
 
@@ -46,3 +47,11 @@ Cette région est connue pour être une des plus anciennes zones de peuplement c
 Un fait étonnant est que le Mont [[Ararat]], situé dans cette région, est souvent associé à l'histoire biblique de [[L'Arche de Noé]] et culmine à 5 137 mètres, ce qui en fait le point le plus élevé de [[Turquie]]. 
 
 De nombreux empires, y compris ceux des [[Hittites]] et des [[Phrygiens]], ont dominé l’Anatolie, la région étant un carrefour crucial pour les routes commerciales entre l'Europe et l'Asie pendant des millénaires.
+
+###### Archives questions
+
+Quel plateau situé entre l'[[Asie]] et l'[[Europe]], connu pour son histoire géologique et culturelle, est considéré comme le site du plus ancien temple au monde, [[Göbekli Tepe]], datant d'environ [[9600 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle région historique a été le berceau de plusieurs civilisations anciennes et est considérée comme le lieu d'origine de la révolution agricole vers environ [[8500 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel territoire, aujourd'hui majoritairement en [[Turquie]], était autrefois une partie centrale de l'[[Empire hittite]], une civilisation qui a culminé entre le [[XVIe]] et le [[XIVe siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

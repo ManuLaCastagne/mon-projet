@@ -34,4 +34,4 @@ Elle faisait partie intégrante des équipements de [[Guillaume le Conquérant]]
 
 Avec l'avènement des jeux vidéo et de films comme [[Chevalier]] de [[Brian Helgeland]], l'intérêt pour le design des armures médiévales, y compris la cubitière, a connu un regain d'intérêt. 
 
-Aujourd'hui, des reconstitutions historiques et des musées comme le Musée de l'Armée aux [[Invalides]] à [[Paris]] permettent aux visiteurs d'explorer ces pièces fascinantes de notre patrimoine.
+Aujourd'hui, des reconstitutions historiques et des musées comme le [[Musée de l'Armée]] aux [[Invalides]] à [[Paris]] permettent aux visiteurs d'explorer ces pièces fascinantes de notre patrimoine.

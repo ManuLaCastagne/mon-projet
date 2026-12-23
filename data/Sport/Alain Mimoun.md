@@ -28,7 +28,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel athlète français, né en [[Algérie]], a remporté le marathon des Jeux olympiques de [[Melbourne]] en 1956 ?
+Quel athlète français, né en [[Algérie]], a remporté le marathon des [[Jeux Olympiques|Jeux olympiques]] de [[Melbourne]] en 1956 ?
 
 Quel athlète français compte 32 titres de champion de France et 86 sélections en équipe de France, un record ?
 
@@ -36,7 +36,7 @@ Quel athlète français compte 32 titres de champion de France et 86 sélections
 
 [[Alain Mimoun]] est né à [[Maïder]], en Algérie française, le 1er janvier 1921. 
 
-Athlète français emblématique, il a remporté la médaille d'or du marathon aux Jeux olympiques de [[Melbourne]] en 1956, sa victoire étant devenue un moment historique du sport français. 
+Athlète français emblématique, il a remporté la médaille d'or du marathon aux [[Jeux Olympiques|Jeux olympiques]] de [[Melbourne]] en 1956, sa victoire étant devenue un moment historique du sport français. 
 
 Un fait étonnant peu connu est qu'il a été le porteur du drapeau français lors de la cérémonie d'ouverture des Jeux olympiques d'été de [[Rome]] en 1960, quatre ans après son triomphe olympique. 
 

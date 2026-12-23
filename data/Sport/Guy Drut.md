@@ -37,7 +37,7 @@ Quel ancien sportif a été intégré au [[Panthéon de l'athlétisme]] avec un 
 
 [[Guy Drut]] est né dans la ville de [[Oignies]], en [[France]], le 6 décembre 1950.
 
-Il est surtout connu pour avoir remporté la médaille d'or du 110 mètres haies aux Jeux olympiques de [[Montréal]] en 1976, marquant ainsi l'une des rares victoires françaises dans cette discipline.
+Il est surtout connu pour avoir remporté la médaille d'or du 110 mètres haies aux [[Jeux Olympiques|Jeux olympiques]] de [[Montréal]] en 1976, marquant ainsi l'une des rares victoires françaises dans cette discipline.
 
 Un fait étonnant à propos de [[Guy Drut]] est qu'il a également été titulaire du record de France du 110 mètres haies à plusieurs reprises durant sa carrière.
 

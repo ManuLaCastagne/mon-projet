@@ -30,7 +30,7 @@ revue_claude: 2026-12-02
 
 Quel sprinteur américain a détenu pendant douze ans le record du monde du 200 mètres, en 19 s 32 ?
 
-Quel athlète américain a été le premier à réussir le doublé 200 mètres-400 mètres lors d'un même championnat du monde, à Göteborg en 1995 ?
+Quel athlète américain a été le premier à réussir le doublé 200 mètres-400 mètres lors d'un même championnat du monde, à [[Göteborg]] en 1995 ?
 
 Quel sprinteur américain, surnommé « La Loco de Waco », est resté invaincu sur 400 mètres de 1990 à 1997 ?
 

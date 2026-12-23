@@ -37,7 +37,7 @@ Quel ancien officier de l'armée américaine a lancé en 1931 le premier rasoir 
 
 Il est surtout connu pour avoir inventé le premier rasoir électrique, breveté en 1928, révolutionnant ainsi la routine de rasage à domicile. 
 
-Un fait étonnant est que [[Jacob Schick]] a servi dans l'armée américaine, et c'est en observant le rechargement rapide des fusils pendant la Première Guerre mondiale qu'il a imaginé le premier système de rasage automatisé. 
+Un fait étonnant est que [[Jacob Schick]] a servi dans l'armée américaine, et c'est en observant le rechargement rapide des fusils pendant la [[Première Guerre mondiale]] qu'il a imaginé le premier système de rasage automatisé. 
 
 Sa capacité à s'inspirer des technologies militaires pour ses inventions civiles est un exemple frappant de transfert de technologie, une approche peu courante à son époque.
 

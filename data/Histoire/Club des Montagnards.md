@@ -35,7 +35,7 @@ Quel nom imagé a-t-on donné aux députés qui, sous la Convention, siégeaient
 
 ###### Description
 
-Le [[Club des Montagnards]], formé pendant la [[Révolution française]], a été une faction politique influente entre [[1792]] et [[1794]], son nom étant dérivé de leur position élevée dans les tribunes de l'Assemblée nationale.
+Le [[Club des Montagnards]], formé pendant la [[Révolution française]], a été une faction politique influente entre [[1792]] et [[1794]], son nom étant dérivé de leur position élevée dans les tribunes de l'[[Assemblée Nationale|Assemblée nationale]].
 
 Essentiellement associé aux sans-culottes et à la petite bourgeoisie parisienne, le groupe se distinguait par son radicalisme et son soutien aux réformes sociales ambitieuses et parfois extrêmes.
 

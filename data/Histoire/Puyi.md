@@ -37,8 +37,8 @@ Quel personnage historique a été contraint d'abandonner le [[trône du Mandcho
 
 [[Puyi]], né en 1906, est connu pour avoir été le dernier empereur de [[Chine]], montant sur le trône à seulement deux ans en 1908 sous le nom de règne [[Xuantong]]. 
 
-Après l'abolition de la monarchie en 1912, il perdit son titre mais fut maintenu dans la Cité Interdite jusqu'à 1924, avant de reprendre brièvement le pouvoir comme empereur de l'État fantoche de [[Mandchoukouo]] en 1932 sous l'occupation japonaise. 
+Après l'abolition de la monarchie en 1912, il perdit son titre mais fut maintenu dans la [[Cité interdite|Cité Interdite]] jusqu'à 1924, avant de reprendre brièvement le pouvoir comme empereur de l'État fantoche de [[Mandchoukouo]] en 1932 sous l'occupation japonaise. 
 
-Ce qui est étonnant, c'est qu'il fut le plus jeune empereur de l'histoire chinoise et aussi l'un des rares chefs d'État à avoir connu à la fois le statut d'empereur et celui de simple citoyen, car après la Seconde Guerre mondiale, il fut rééduqué et relâché, vivant comme jardinier à [[Pékin]]. 
+Ce qui est étonnant, c'est qu'il fut le plus jeune empereur de l'histoire chinoise et aussi l'un des rares chefs d'État à avoir connu à la fois le statut d'empereur et celui de simple citoyen, car après la [[Seconde Guerre mondiale]], il fut rééduqué et relâché, vivant comme jardinier à [[Pékin]]. 
 
 [[Puyi]] est également célèbre pour sa comparution en tant qu'accusé lors des procès de [[Tokyo]] en 1946, une rareté pour un ancien empereur, marquant ainsi une transition surprenante d'une vie impériale à une vie de citoyen ordinaire.

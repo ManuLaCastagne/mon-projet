@@ -22,6 +22,7 @@ indice_6:
   - Arts
 culture_g_score: 100
 culture_g_justification: "Le Louvre est une référence culturelle mondiale, ouvrant d’innombrables questions sur l’histoire, l’architecture, les collections et les œuvres."
+revue_claude: 2026-12-09
 ---
 ![Image de Le Louvre](https://upload.wikimedia.org/wikipedia/commons/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg)
 
@@ -36,6 +37,8 @@ En 1793, dans quelle ancienne résidence royale parisienne a-t-on ouvert au publ
 Quel site abritant plus de [[38 000 œuvres]] est devenu le musée le plus visité au monde avec environ 10,2 millions de visiteurs en 2018 ? <!-- score: 7 -->
 
 Quel bâtiment parisien a ouvert sa célèbre [[Pyramide]] en 1989, conçue par l'architecte [[I. M. Pei]] ?
+
+Quel musée parisien a pour entrée principale une pyramide de verre et de métal dont le maillage compte 603 losanges et 70 triangles de verre ? <!-- cm043 enrichissement 2026-12-09 -->
 
 ###### Description
 

@@ -26,6 +26,7 @@ questions:
  - Quel groupe de 4 îles situées sur le Lac Majeur au nord de l'Italie…
 culture_g_score: 40
 culture_g_justification: "Archipel touristique notable du lac Majeur, mais rarement interrogé au-delà de sa localisation et de l’Isola Bella."
+revue_claude: 2026-12-09
 ---
 ![Image de Îles Borromées](https://upload.wikimedia.org/wikipedia/commons/0/00/Grand_Hotel_des_iles_borromees_Facciata_02.jpg)
 
@@ -34,9 +35,7 @@ culture_g_justification: "Archipel touristique notable du lac Majeur, mais rarem
 
 Quel groupe de petites îles situées sur le [[lac Majeur]] est connu pour son histoire associée à la famille [[Borromeo]] depuis le XVIIe siècle ?
 
-Quel archipel d'[[Italie]] est célèbre pour ses somptueux jardins et ses constructions baroques, notamment l'[[Isola Bella]] ?
-
-Quel ensemble d'îles a été fréquemment visité par des personnalités comme [[Napoléon Bonaparte]] et la [[Reine Victoria]] grâce à leurs attraits paysagers exceptionnels au XIXe siècle ?
+Quelles îles italiennes du [[lac Majeur]], dont l'[[Isola Bella]] et l'Isola Madre, portent le nom d'une famille lombarde ?
 
 ###### Description
 
@@ -47,3 +46,9 @@ Ce groupe d'îles appartient à la famille [[Borromeo]] depuis le XIIe siècle, 
 Un fait étonnant à noter est que [[Isola Madre]] est la plus grande des îles Borromées et abrite un jardin botanique parmi les plus anciens d'Italie, établi dès 1823.
 
 Ces îles offrent également un décor spectaculaire avec une vue imprenable sur les Alpes, inspirant auteurs et peintres européens depuis des siècles.
+
+###### Archives questions
+
+Quel archipel d'[[Italie]] est célèbre pour ses somptueux jardins et ses constructions baroques, notamment l'[[Isola Bella]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ensemble d'îles a été fréquemment visité par des personnalités comme [[Napoléon Bonaparte]] et la [[Reine Victoria]] grâce à leurs attraits paysagers exceptionnels au XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

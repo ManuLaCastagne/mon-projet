@@ -37,6 +37,6 @@ Quel sportif a été surnommé "[[The Professor]]" en raison de sa minutieuse pr
 
 [[Chris Boardman]] est un ancien cycliste britannique né à [[Hoylake]] en [[1968]]. Il a marqué l'histoire du cyclisme en établissant le record de l'heure en [[1993]], parcourant 52,270 km, un exploit qui fut retentissant à l'époque.
 
-[[Boardman]] est également connu pour avoir remporté la première médaille d'or britannique en cyclisme sur route depuis 72 ans, lors des Jeux Olympiques de [[Barcelone]] en [[1992]].
+[[Boardman]] est également connu pour avoir remporté la première médaille d'or britannique en cyclisme sur route depuis 72 ans, lors des [[Jeux Olympiques]] de [[Barcelone]] en [[1992]].
 
 Un fait étonnant sur [[Chris Boardman]] est qu'il a contribué à la conception du vélo révolutionnaire "Lotus", qui a joué un rôle crucial dans ses succès.

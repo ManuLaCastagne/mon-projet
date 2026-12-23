@@ -34,7 +34,7 @@ Quelle animatrice, née à Lyon en 1963, fait ses débuts en 1981 comme hôtesse
 
 [[Sophie Favier]] est une animatrice et actrice française née le 5 octobre 1963, connue pour avoir été une figure emblématique de la télévision française dans les années 1980 et 1990. Elle a d'abord acquis une certaine notoriété en devenant l'une des "Coco-girls" de [[Stéphane Collaro]], participant à l'émission de divertissement "Cocoricocoboy" à partir de 1984. 
 
-Un fait étonnant et peu connu à son sujet est qu'en 1980, avant sa carrière télévisuelle, [[Sophie Favier]] a participé au concours de Miss France et a été élue Miss Paris, bien que cette partie de sa carrière soit souvent éclipsée par ses réussites à la télévision. 
+Un fait étonnant et peu connu à son sujet est qu'en 1980, avant sa carrière télévisuelle, [[Sophie Favier]] a participé au concours de [[Miss France]] et a été élue Miss Paris, bien que cette partie de sa carrière soit souvent éclipsée par ses réussites à la télévision. 
 
 En 1991, elle rejoint l'équipe de [[Patrick Sébastien]] dans l'émission "Sébacontinental" et par la suite coanime "Le Grand Bluff", un programme qui a battu des records d'audience en France, rassemblant plus de 17 millions de téléspectateurs en décembre 1992.
 

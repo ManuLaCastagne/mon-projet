@@ -34,7 +34,7 @@ Quel domestique français accompagne [[Phileas Fogg]] dans le tour du monde imag
 
 Dans le roman de [[Jules Verne]], quel valet sauve la jeune veuve Aouda du bûcher, en Inde ?
 
-Quel personnage de [[Jules Verne]], ancien acrobate de cirque puis pompier à Paris, entre au service de Phileas Fogg le jour du pari ?
+Quel personnage de [[Jules Verne]], ancien acrobate de cirque puis pompier à Paris, entre au service de [[Phileas Fogg]] le jour du pari ?
 
 ###### Description
 

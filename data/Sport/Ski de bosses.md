@@ -29,7 +29,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle discipline est devenue officiellement olympique aux Jeux olympiques d'hiver de 1992 à [[Albertville]], où le Français [[Edgar Grospiron]] a remporté la médaille d'or ?
+Quelle discipline est devenue officiellement olympique aux [[Jeux olympiques d'hiver]] de 1992 à [[Albertville]], où le Français [[Edgar Grospiron]] a remporté la médaille d'or ?
 
 Quel sport a vu la Canadienne [[Jennifer Heil]] remporter la première médaille d'or pour le [[Canada]] lors des [[Jeux Olympiques d'Hiver de 2006]] à [[Turin]] ?
 

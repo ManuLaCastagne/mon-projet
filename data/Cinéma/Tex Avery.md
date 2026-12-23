@@ -27,7 +27,7 @@ culture_g_justification: "Créateur essentiel de l'animation américaine, utile 
 
 ###### Questions
 
-Quel créateur de dessins animés est né en 1908 au Texas ?
+Quel créateur de dessins animés est né en 1908 au [[Texas]] ?
 
 ###### Description
 

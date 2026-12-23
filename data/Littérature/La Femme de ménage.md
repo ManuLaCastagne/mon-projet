@@ -25,7 +25,7 @@ culture_g_justification: "Best-seller récent de Freida McFadden, il peut être 
 
 ###### Questions
 
-Quelle trilogie de Freida McFadden évoque la vie d'une détenue libérée après dix ans de prison et employée dans une riche famille de [[New York]] ?
+Quelle trilogie de [[Freida McFadden]] évoque la vie d'une détenue libérée après dix ans de prison et employée dans une riche famille de [[New York]] ?
 
 ###### Description
 

@@ -9,7 +9,7 @@ Quel général britannique du XIXᵉ siècle acquit une grande renommée en Chin
 
 Quel officier britannique fut tué en 1885 lors de la prise de [[Khartoum]] par les forces mahdistes, après avoir organisé pendant près d’un an la défense de la capitale soudanaise assiégée ?
 
-Quel général britannique mourut à Khartoum en janvier 1885, deux jours avant l'arrivée de l'expédition de secours menée par [[Garnet Wolseley]] ?
+Quel général britannique mourut à [[Khartoum]] en janvier 1885, deux jours avant l'arrivée de l'expédition de secours menée par [[Garnet Wolseley]] ?
 
 ###### Archives questions
 

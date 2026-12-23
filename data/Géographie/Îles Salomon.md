@@ -40,7 +40,7 @@ Quel pays, ayant obtenu son indépendance du [[Royaume-Uni]] en 1978, se compose
 
 Dans quel archipel se trouve [[Guadalcanal]], théâtre d'une bataille décisive entre Américains et Japonais en 1942-1943 ?
 
-Quel État insulaire d'Océanie, dont la capitale est Honiara, a un drapeau dont le triangle inférieur vert symbolise la terre ? <!-- source: tv -->
+Quel État insulaire d'Océanie, dont la capitale est [[Honiara]], a un drapeau dont le triangle inférieur vert symbolise la terre ? <!-- source: tv -->
 
 ###### Description
 

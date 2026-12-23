@@ -26,11 +26,11 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel réalisateur suédois, né en 1918, a reçu la Palme des Palmes au Festival de Cannes en 1997 ?
+Quel réalisateur suédois, né en 1918, a reçu la Palme des Palmes au [[Festival de Cannes]] en 1997 ?
 
 Quel réalisateur a tourné en 1957 « [[Le Septième Sceau]] », où un chevalier joue aux échecs avec la Mort ?
 
-Quel cinéaste a dirigé le Théâtre dramatique royal de Stockholm de 1963 à 1966 ?
+Quel cinéaste a dirigé le Théâtre dramatique royal de [[Stockholm]] de 1963 à 1966 ?
 
 ###### Description
 

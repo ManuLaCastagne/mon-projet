@@ -26,6 +26,7 @@ questions:
  - Quel peintre né près de Berne, auteur dès 1923 de la série des "carrés magiques" ?
 culture_g_score: 72
 culture_g_justification: "Klee est une figure majeure de l'art moderne et du Bauhaus, avec des liens utiles entre peinture, musique, abstraction et enseignement."
+revue_claude: 2026-12-10
 ---
 ![Image de Paul Klee](https://upload.wikimedia.org/wikipedia/commons/a/aa/Paul_Klee_~_Angelus_Novus_~_1920.jpg)
 
@@ -45,4 +46,4 @@ Bien que ses œuvres soient souvent considérées comme abstraites, [[Paul Klee]
 
 En 1935, il a été diagnostiqué avec une sclérodermie, une maladie rare qui a limité sa production, mais il a néanmoins réalisé environ 500 œuvres en 1939, l'année avant sa mort. 
 
-Fait étonnant : [[Paul Klee]] avait une passion pour la musique, héritée de sa famille de musiciens, et jouait du violon dans l'orchestre symphonique de Berne avant de se consacrer entièrement à la peinture.
+Fait étonnant : [[Paul Klee]] avait une passion pour la musique, héritée de sa famille de musiciens, et jouait du violon dans l'orchestre symphonique de [[Berne]] avant de se consacrer entièrement à la peinture.

@@ -23,16 +23,17 @@ indice_6 :
   - Place des Otages
 culture_g_score: 40
 culture_g_justification: "Ville bretonne patrimoniale pouvant être interrogée sur son viaduc et son architecture, mais de portée limitée."
+revue_claude: 2026-12-19
 ---
 ![[Carte_Morlaix.png]]
 
 ###### Questions
 
-Dans quelle ville française peut-on traverser un viaduc centenaire, inauguré en [[1865]], offrant une vue panoramique sur une baie remarquable ?
+Quelle ville est traversée par un viaduc ferroviaire de 58 m de haut, construit de 1861 à 1864 ?
 
-Quelle ville est réputée pour son impressionnante "Maison à Pondalez", un type unique de maison à pans de bois datant des [[XVe siècle]] que l'on trouve principalement ici et à [[Lannion]] ? <!-- score: 5 -->
+Quelle ville du Finistère conserve des maisons à pondalez, dont celle dite de la duchesse Anne ?
 
-Dans quelle ville se tient chaque année, le festival de la vapeur "Les Fêtes maritimes", mettant en valeur l'histoire maritime et la construction navale depuis [[1996]] ?
+Quelle ville se trouve au confluent du Jarlot et du Queffleut ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Dans quelle ville se tient chaque année, le festival de la vapeur "Les Fêtes m
 Un fait étonnant à propos de [[Morlaix]] est son festival de la [[Grande Troménie]], un pèlerinage qui a lieu tous les six ans à [[Locronan]], et qui est l'un des plus longs chemins de procession encore actifs ; il inclut notamment la montée particulièrement ardue vers la montagne Saint-Michel. 
 
 En [[1689]], [[Morlaix]] a été incendiée par les [[Britanniques]] lors d'un raid maritime, mais la ville a réussi à rebondir pour devenir un centre essentiel du commerce du tabac en [[France]], ce qui n'est pas commun pour une ville de sa taille.
+
+###### Archives questions
+
+Quelle ville est réputée pour son impressionnante "Maison à Pondalez", un type unique de maison à pans de bois datant des [[XVe siècle]] que l'on trouve principalement ici et à [[Lannion]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville française peut-on traverser un viaduc centenaire, inauguré en [[1865]], offrant une vue panoramique sur une baie remarquable ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville se tient chaque année, le festival de la vapeur "Les Fêtes maritimes", mettant en valeur l'histoire maritime et la construction navale depuis [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->

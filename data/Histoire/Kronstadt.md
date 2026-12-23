@@ -39,6 +39,6 @@ Quel port militaire a été la scène d'une mutinerie célèbre pendant la [[pre
 
 Elle joue un rôle crucial en tant que base navale depuis sa fondation en [[1710]] par [[Pierre le Grand]], qui cherchait à renforcer la défense de [[Saint-Pétersbourg]]. 
 
-Un fait étonnant peu connu est que [[Kronstadt]] a été le théâtre en [[1921]] de la rébellion des marins contre le gouvernement bolchevique, un événement marquant car ces marins avaient été autrefois des alliés clés lors de la Révolution d'Octobre. 
+Un fait étonnant peu connu est que [[Kronstadt]] a été le théâtre en [[1921]] de la rébellion des marins contre le gouvernement bolchevique, un événement marquant car ces marins avaient été autrefois des alliés clés lors de la [[Révolution d'Octobre]]. 
 
 Dans les années 1830, [[Kronstadt]] établissait des records avec son phare, qui était à l'époque l'une des premières structures de ce type à utiliser de la lumière électrique, une avancée technologique notable pour l'époque.

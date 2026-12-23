@@ -28,9 +28,9 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Dans quelle station suisse se sont tenus les Jeux olympiques d'hiver de 1928 ?
+Dans quelle station suisse se sont tenus les [[Jeux olympiques d'hiver]] de 1928 ?
 
-Quels Jeux olympiques d'hiver de 1928 ont été perturbés par des températures atteignant 25 degrés ?
+Quels [[Jeux olympiques d'hiver]] de 1928 ont été perturbés par des températures atteignant 25 degrés ?
 
 ###### Description
 

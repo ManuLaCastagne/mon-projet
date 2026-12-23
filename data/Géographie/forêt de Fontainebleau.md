@@ -23,16 +23,17 @@ indice_6 :
   - Peintres impressionnistes
 culture_g_score: 72
 culture_g_justification: "Forêt patrimoniale proche de Paris, associée à Fontainebleau, aux peintres, aux rochers et aux premières protections naturelles."
+revue_claude: 2026-12-18
 ---
 ![[Carte_forêt de Fontainebleau.png]]
 
 ###### Questions
 
-Quelle célèbre forêt française a été le premier site naturel au monde à bénéficier d'une protection environnementale en [[1861]] par un décret impérial de [[Napoléon III]] ?
+Dans quelle forêt [[Claude-François Denecourt]] publie-t-il en 1839 son premier guide de promenade et aménage-t-il les premiers sentiers balisés ?
 
-Dans quelle forêt se trouve la plus ancienne réserve artistique créée en [[1867]], destination prisée des peintres impressionnistes comme [[Claude Monet]] et [[Camille Corot]] ?
+Quelle forêt voit, dès 1853, des « réserves artistiques » soustraites aux forestiers sous l'influence des peintres de l'[[école de Barbizon]] ?
 
-Quelle forêt d'Île-de-France a été classée comme réserve de biosphère par l'[[UNESCO]] en [[1998]], marquant son importance écologique et culturelle ?
+Quel massif forestier d'Île-de-France forme, avec le Gâtinais, une [[réserve de biosphère]] de l'UNESCO ?
 
 ###### Description
 
@@ -43,3 +44,11 @@ Elle est particulièrement célèbre pour ses formations rocheuses uniques et se
 Un fait étonnant à son sujet est que c'est dans cette forêt que l’une des premières réserves artistiques au monde a été établie en [[1861]], marquant un tournant dans la préservation des paysages naturels à des fins esthétiques et culturelles. 
 
 La [[forêt de Fontainebleau]] est également le théâtre de nombreuses activités de loisirs, telles que l'escalade sur blocs, attirant des milliers d'amateurs d'aventure et de nature chaque année.
+
+###### Archives questions
+
+Dans quelle forêt se trouve la plus ancienne réserve artistique créée en [[1867]], destination prisée des peintres impressionnistes comme [[Claude Monet]] et [[Camille Corot]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle célèbre forêt française a été le premier site naturel au monde à bénéficier d'une protection environnementale en [[1861]] par un décret impérial de [[Napoléon III]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle forêt d'Île-de-France a été classée comme réserve de biosphère par l'[[UNESCO]] en [[1998]], marquant son importance écologique et culturelle ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,7 +40,7 @@ Dans quel film réalisé par [[Brian De Palma]], une gomme explosive fait-elle v
 
 ###### Description
 
-La saga cinéma [[Mission Impossible]] débute en 1996 avec le film éponyme réalisé par [[Brian De Palma]], qui met en scène les aventures de l'agent secret Ethan Hunt, incarné par [[Tom Cruise]]. 
+La saga cinéma [[Mission Impossible]] débute en 1996 avec le film éponyme réalisé par [[Brian De Palma]], qui met en scène les aventures de l'agent secret [[Ethan Hunt]], incarné par [[Tom Cruise]]. 
 
 Ce film est inspiré de la série télévisée culte diffusée entre 1966 et 1973, témoignant de l'attrait durable pour les intrigues d'espionnage. 
 

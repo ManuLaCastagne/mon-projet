@@ -36,7 +36,7 @@ Qui a expliqué en 1776 que l'eau est un composé, réfutant ainsi la théorie d
 
 ###### Description
 
-[[Henry Cavendish]] est un physicien et chimiste britannique né le 10 octobre 1731 à [[Nice]], alors partie du royaume de Sardaigne. 
+[[Henry Cavendish]] est un physicien et chimiste britannique né le 10 octobre 1731 à [[Nice]], alors partie du royaume de [[Sardaigne]]. 
 
 Il est remarquable pour sa découverte de l'hydrogène, qu'il a reconnu comme une substance distincte en 1766, avant que la composition de l'eau ne soit entièrement comprise. 
 

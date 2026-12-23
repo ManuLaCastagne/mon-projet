@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 Quelle émission-débat de [[TF1]], animée par [[Christophe Dechavanne]] de 1988 à 1992, était diffusée en deuxième partie de soirée ?
 
-Quelle émission Christophe Dechavanne arrête-t-il en 1992 pour lancer « [[Coucou c'est nous !]] » ?
+Quelle émission [[Christophe Dechavanne]] arrête-t-il en 1992 pour lancer « [[Coucou c'est nous !]] » ?
 
 Quelle émission de TF1 [[Christophe Dechavanne]] relance-t-il en revenant sur la chaîne après son passage sur [[Comédie+|Comédie !]] en 1999 ?
 

@@ -25,7 +25,7 @@ culture_g_justification: "Figure scientifique et historique universelle, liée �
 
 ###### Questions
 
-Quelle pionnière de la physique a été la première femme à remporter un [[Prix Nobel]], recevant celui de physique en [[1903]]?
+Quelle pionnière de la physique a été la [[première femme]] à remporter un [[Prix Nobel]], recevant celui de physique en [[1903]]?
 
 Quel scientifique, ayant découvert les éléments [[polonium]] et [[radium]], a reçu le prix [[Nobel de chimie]] en [[1911]]? <!-- score: 4 -->
 
@@ -35,7 +35,7 @@ Qui est la seule femme à avoir été inhumée au [[Panthéon de Paris]] pour se
 
 [[Marie Curie]], née en 1867 à [[Varsovie]], est l'une des figures emblématiques de la science avec des découvertes majeures dans le domaine de la radioactivité. 
 
-En 1903, elle devient la première femme à recevoir le [[Prix Nobel]], partageant celui de physique avec son mari [[Pierre Curie]] et [[Henri Becquerel]]. 
+En 1903, elle devient la [[première femme]] à recevoir le [[Prix Nobel]], partageant celui de physique avec son mari [[Pierre Curie]] et [[Henri Becquerel]]. 
 
 Puis, en 1911, [[Marie Curie]] établit un record remarquable en devenant la première personne à décrocher un second [[Prix Nobel]], cette fois-ci en chimie, pour sa découverte du radium et du polonium. 
 

@@ -36,7 +36,7 @@ Quelle actrice joue Germaine, l'épouse de Bertrand Barnier, dans « [[Oscar]] �
 
 ###### Description
 
-[[Claude Gensac]] est une actrice française principalement reconnue pour ses rôles aux côtés de [[Louis de Funès]] dans une série de films à succès entre 1967 et 1982. Elle débute sa carrière cinématographique en 1952, mais c'est son rôle récurrent de Mme Cruchot dans la série des films du « [[Gendarme de Saint-Tropez]] » qui la rend célèbre. En 1967, elle joue ainsi pour la première fois ce rôle dans "Le Gendarme se marie". Elle continue à exercer son talent au théâtre et au cinéma jusqu'en 2013, démontrant sa longévité et sa popularité inébranlable dans le monde du spectacle français.
+[[Claude Gensac]] est une actrice française principalement reconnue pour ses rôles aux côtés de [[Louis de Funès]] dans une série de films à succès entre 1967 et 1982. Elle débute sa carrière cinématographique en 1952, mais c'est son rôle récurrent de Mme Cruchot dans la série des films du « [[Le Gendarme de Saint-Tropez]] » qui la rend célèbre. En 1967, elle joue ainsi pour la première fois ce rôle dans "Le Gendarme se marie". Elle continue à exercer son talent au théâtre et au cinéma jusqu'en 2013, démontrant sa longévité et sa popularité inébranlable dans le monde du spectacle français.
 
 ###### Archives questions
 

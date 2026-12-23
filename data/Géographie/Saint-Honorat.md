@@ -47,7 +47,7 @@ Sur cette petite île de 1,5 km de long, les moines cisterciens cultivent depuis
 
 Un fait étonnant est que [[Saint-Honorat]] possède une chapelle, la [[Chapelle Saint-Sauveur]], qui compte parmi les plus anciens édifices religieux de la région, construite dès 1073. 
 
-De plus, l'île est connue pour son calme et sa beauté naturelle, offrant une expérience unique loin de l'agitation de la Côte d'Azur, ce qui en fait un lieu de retraite prisé des habitants et des touristes.
+De plus, l'île est connue pour son calme et sa beauté naturelle, offrant une expérience unique loin de l'agitation de la [[Côte d'Azur]], ce qui en fait un lieu de retraite prisé des habitants et des touristes.
 
 ###### Archives questions
 

@@ -24,16 +24,17 @@ questions:
  - On vient d'entendre "Les sabots d'Hélène", chanson de Georges Brassens bien sûr, dont on commémore en 2021 les 40 ans de la disparition. Dans un texte publié juste après  la mort du chanteur, quel Prix Nobel de littérature colombien considérait que G.Brassens était le plus grand poète français de son temps?
 culture_g_score: 100
 culture_g_justification: "Écrivain mondialement incontournable, lié au réalisme magique, à Cent ans de solitude, au Nobel et à l’histoire latino-américaine."
+revue_claude: 2026-12-09
 ---
 ![Image de Gabriel García Márquez](https://upload.wikimedia.org/wikipedia/commons/5/5b/Gabriel_Garc%C3%ADa_M%C3%A1rquez_02.jpg)
 
 ###### Questions
 
-Quel auteur [[colombien]] a reçu le [[Prix Nobel de littérature]] en 1982, devenant ainsi la première personne de son pays à obtenir cette distinction ?
+Quel écrivain devient en 1982 le premier Colombien lauréat du [[Prix Nobel de littérature]] ?
 
-Quel écrivain est connu pour son style littéraire distinctif, nommé "[[Réalisme magique]]", et pour son œuvre emblématique publiée en 1967, [[Cent ans de solitude]] ?
+Quel écrivain, associé au « réalisme magique », publie en 1967 « [[Cent ans de solitude]] » ?
 
-Quel journaliste et romancier célèbre a publié ses mémoires intitulées [[Vivre pour la raconter]] en 2002 ?
+Quel écrivain publie en 2002 « Vivir para contarla » (« Vivre pour la raconter »), ses mémoires ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ En 1982, il reçoit le [[Prix Nobel de littérature]], devenant ainsi le premier
 Un fait étonnant est que Gabriel García Márquez détestait particulièrement le téléphone et préférait garder contact avec certaines personnes uniquement par l'envoi de cassettes enregistrées, ce qui contribue à son image de personnage excentrique.
 
 Parmi ses nombreux amis célèbres, on retrouve [[Fidel Castro]], avec qui il partageait une amitié singulière, souvent alimentée par des discussions littéraires et politiques passionnées.
+
+###### Archives questions
+
+Quel écrivain est connu pour son style littéraire distinctif, nommé "[[Réalisme magique]]", et pour son œuvre emblématique publiée en 1967, [[Cent ans de solitude]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur [[colombien]] a reçu le [[Prix Nobel de littérature]] en 1982, devenant ainsi la première personne de son pays à obtenir cette distinction ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel journaliste et romancier célèbre a publié ses mémoires intitulées [[Vivre pour la raconter]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

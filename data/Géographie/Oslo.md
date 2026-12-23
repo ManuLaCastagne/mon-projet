@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Oslo.png]]
 ###### Questions
 
-Quelle capitale a accueilli les Jeux olympiques d'hiver de [[1952]] ?
+Quelle capitale a accueilli les [[Jeux olympiques d'hiver]] de [[1952]] ?
 
 Dans quelle ville le [[prix Nobel de la paix]] est-il remis chaque année, le 10 décembre ?
 

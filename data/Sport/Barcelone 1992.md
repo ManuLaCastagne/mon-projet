@@ -27,7 +27,7 @@ culture_g_justification: "Édition olympique très classique, liée au Dream Tea
 
 ###### Questions
 
-À quelle édition des [[Jeux olympiques]] a-t-on vu la toute première apparition du [[Basketball]] masculin comme discipline?
+À quelle édition des [[Jeux olympiques]] a-t-on vu la toute première apparition du [[Basket-ball|Basketball]] masculin comme discipline?
 
 Quel grand événement sportif international a marqué le retour de la [[NBA]] après l'absence des joueurs professionnels?
 

@@ -35,7 +35,7 @@ Quel mot est utilisé pour qualifier une subdivision de l'[[Église anglicane]],
 
 ###### Description
 
-Un **[[diocèse]]** est une circonscription territoriale de l'Église catholique, gouvernée par un évêque depuis son siège, souvent localisé dans une ville centrale comme [[Lyon]].  
+Un **[[diocèse]]** est une circonscription territoriale de l'[[Église catholique]], gouvernée par un évêque depuis son siège, souvent localisé dans une ville centrale comme [[Lyon]].  
 
 L'institution du diocèse remonte à la fin du IVe siècle, lorsque l'Église s’est structurée pour mieux administrer sa communauté croissante.  
 

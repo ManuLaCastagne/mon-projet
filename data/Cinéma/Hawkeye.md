@@ -24,8 +24,7 @@ culture_g_score: 76
 culture_g_justification: "Personnage populaire du MCU, exploitable à travers les Avengers, Jeremy Renner, les comics et la série Disney+."
 revue_claude: 2026-11-23
 ---
-![Image de Hawkeye](https://upload.wikimedia.org/wikipedia/commons/c/c7/Grumman_E-2C_Hawkeyes_of_VAW-115_fly_past_Mount_Fuji_on_15_February_2007_%28070215-N-2604L-024%29.jpg)
-
+![[Pasted image 20261207212607.png]]
 ###### Questions
 
 Quel archer des [[Avengers]] passe sous le contrôle mental de [[Loki]] dans le film de 2012 ?

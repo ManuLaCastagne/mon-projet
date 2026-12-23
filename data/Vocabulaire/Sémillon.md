@@ -27,6 +27,6 @@ Le [[Sémillon]] est un cépage blanc réputé, originaire de la région de [[Bo
 
 Il est apprécié pour ses petits grains dorés et sa capacité à bien vieillir, ce qui en fait un choix privilégié des vignerons cherchant à produire des vins riches et complexes. 
 
-Au cours du XVIIe siècle, il fut exporté vers l'[[Australie]], notamment dans la région de la [[Hunter Valley]], où il est devenu l'un des cépages emblématiques, produisant des vins distinctifs lorsqu'il est vinifié sec. 
+Au cours du XVIIe siècle, il fut exporté vers l'[[Australie]], notamment dans la région de la [[Hunter Valley]], où il est devenu l'un des [[Cépages|cépages]] emblématiques, produisant des vins distinctifs lorsqu'il est vinifié sec. 
 
 Le [[Sémillon]] est également prisé en assemblage avec le [[Sauvignon Blanc]], où il apporte rondeur et profondeur au vin.

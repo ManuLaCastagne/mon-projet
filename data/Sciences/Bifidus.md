@@ -33,6 +33,8 @@ Quel ingrédient clé a été mis en avant dans les années 2000 pour promouvoir
 
 Quelle bactérie du genre [[Bifidobacterium]], reconnue pour ses bienfaits sur la santé digestive, est souvent désignée dans les produits laitiers grâce à un nom commercial ?
 
+Quel mot latin désigne la bactérie présente dans la flore intestinale des nourrissons, est utilisée comme ferment lactique ?
+
 ###### Description
 
 Le terme « Bifidus » se réfère souvent aux bactéries du genre [[Bifidobacterium]], qui sont un élément clé de la flore intestinale humaine et sont fréquemment utilisées dans les produits alimentaires pour promouvoir la santé digestive. 

@@ -38,4 +38,4 @@ Quelle ville a accueilli les [[Jeux du Pacifique]] en 1981 ?
 
 ###### Description
 
-[[Honiara]], la capitale des [[Îles Salomon]], est située sur la côte nord-ouest de l'île de [[Guadalcanal]]. Fondée en 1942 pendant la Seconde Guerre mondiale, elle a joué un rôle stratégique lors de la célèbre [[Bataille de Guadalcanal]]. En 1952, [[Honiara]] devient officiellement la capitale à la place de [[Tulagi]]. La ville abrite aujourd'hui le [[Mémorial américain de Guadalcanal]], commémorant les soldats tombés durant ce conflit historique.
+[[Honiara]], la capitale des [[Îles Salomon]], est située sur la côte nord-ouest de l'île de [[Guadalcanal]]. Fondée en 1942 pendant la [[Seconde Guerre mondiale]], elle a joué un rôle stratégique lors de la célèbre [[Bataille de Guadalcanal]]. En 1952, [[Honiara]] devient officiellement la capitale à la place de [[Tulagi]]. La ville abrite aujourd'hui le [[Mémorial américain de Guadalcanal]], commémorant les soldats tombés durant ce conflit historique.

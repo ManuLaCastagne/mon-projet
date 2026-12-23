@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quelle est cette locution latine, employée pour atténuer une faute, qui signifie l'erreur est humaine ?
+Quelle est cette [[Locution latine|locution latine]], employée pour atténuer une faute, qui signifie l'erreur est humaine ?
 

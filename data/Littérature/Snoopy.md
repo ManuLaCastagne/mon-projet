@@ -32,7 +32,7 @@ revue_claude: 2026-11-26
 
 Quel beagle des [[Peanuts]] fait sa première apparition dans le strip de [[Charles M. Schulz]] le 4 octobre 1950 ?
 
-Quel chien de bande dessinée s'imagine en pilote de la Première Guerre mondiale combattant l'as allemand [[Manfred von Richthofen]], dit le Baron rouge ?
+Quel chien de bande dessinée s'imagine en pilote de la [[Première Guerre mondiale]] combattant l'as allemand [[Manfred von Richthofen]], dit le [[Baron rouge]] ?
 
 Quel personnage de [[Charles M. Schulz]] a donné son nom au module lunaire d'[[Apollo 10]] en 1969, le module de commande s'appelant « [[Charlie Brown]] » ?
 
@@ -40,7 +40,7 @@ Quel personnage de [[Charles M. Schulz]] a donné son nom au module lunaire d'[[
 
 [[Snoopy]], le célèbre beagle anthropomorphique de la bande dessinée américaine [[Peanuts]], a fait sa première apparition dans les strips créés par [[Charles M. Schulz]] le 4 octobre 1950. 
 
-Contrairement à d'autres chiens, Snoopy possède une riche vie intérieure, imaginant souvent qu'il est un pilote de chasse de la Première Guerre mondiale luttant contre le tristement célèbre Baron Rouge. 
+Contrairement à d'autres chiens, Snoopy possède une riche vie intérieure, imaginant souvent qu'il est un pilote de chasse de la [[Première Guerre mondiale]] luttant contre le tristement célèbre [[Baron rouge|Baron Rouge]]. 
 
 Un fait étonnant sur [[Snoopy]] est qu'il est devenu une mascotte de la NASA en 1968, symbolisant la sécurité et l'excellence après le succès d'[[Apollo 10]], une mission souvent surnommée "Snoopy" et "Charlie Brown" d'après les personnages. 
 

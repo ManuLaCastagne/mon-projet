@@ -18,6 +18,7 @@ indice_5 :
   - Adaptée de La Dame aux camélias
 indice_6 : 
   - Amour sacrificiel
+revue_claude: 2026-12-19
 ---
 
 ![Image de La Traviata]()

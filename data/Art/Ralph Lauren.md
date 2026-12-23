@@ -37,6 +37,6 @@ Quel designer a fondé son célèbre restaurant "[[The Polo Bar]]" à [[New York
 
 Avant de devenir un titan de l'industrie de la mode, [[Ralph Lauren]] a étudié brièvement à l'Université de [[New York]], puis a vendu des cravates sous sa propre marque en 1967.
 
-Fait étonnant, la garde-robe utilisée dans le film "Gatsby le Magnifique" de 1974 a été conçue par lui, renforçant ainsi la réputation de sa marque sur les scènes décontractées et élégantes.
+Fait étonnant, la garde-robe utilisée dans le film "[[Gatsby le Magnifique]]" de 1974 a été conçue par lui, renforçant ainsi la réputation de sa marque sur les scènes décontractées et élégantes.
 
 Saviez-vous que, en 1997, [[Ralph Lauren Corporation]] est devenue l'une des premières entreprises de mode à être cotée en bourse sur le [[New York Stock Exchange]] ?

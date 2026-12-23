@@ -36,7 +36,7 @@ Quel répons de la messe des morts, chanté lors de l'absoute, forme l'avant-der
 
 ###### Description
 
-Le film [[Libera Me]], réalisé par [[Alain Cavalier]] en 1993, explore les tourments d'un homme en quête de rédemption après avoir commis un acte irréparable. C'est une œuvre marquante du cinéma français qui met en avant les compétences de [[Claude Sautet]] au scénario, un réalisateur et scénariste influent des années 1960 à 1990. La performance poignante de [[Daniel Duval]] dans le rôle principal est souvent saluée pour la profondeur et l'authenticité qu'il apporte à son personnage. Le film a été projeté pour la première fois lors du Festival de Cannes en [[mai 1994]], où il a reçu une standing ovation, soulignant son impact significatif sur le public de l'époque.
+Le film [[Libera Me]], réalisé par [[Alain Cavalier]] en 1993, explore les tourments d'un homme en quête de rédemption après avoir commis un acte irréparable. C'est une œuvre marquante du cinéma français qui met en avant les compétences de [[Claude Sautet]] au scénario, un réalisateur et scénariste influent des années 1960 à 1990. La performance poignante de [[Daniel Duval]] dans le rôle principal est souvent saluée pour la profondeur et l'authenticité qu'il apporte à son personnage. Le film a été projeté pour la première fois lors du [[Festival de Cannes]] en [[mai 1994]], où il a reçu une standing ovation, soulignant son impact significatif sur le public de l'époque.
 
 ###### Archives questions
 

@@ -36,6 +36,8 @@ Quelle journaliste de [[Libération]] est retenue en otage en [[Irak]] pendant 1
 
 Quelle journaliste a écrit le livre adapté au cinéma par [[Emmanuel Carrère]] en 2021, avec [[Juliette Binoche]] ?
 
+Dans le livre "[[L'Inconnu de la poste]]", paru en février 2021, quelle journaliste française, travaillant au journal "[[Le Monde (journal)]]", reconstitue un fait divers ?
+
 ###### Description
 
 [[Florence Aubenas]], une journaliste et écrivaine française de renom, est connue pour ses reportages poignants et ses ouvrages littéraires incisifs. 

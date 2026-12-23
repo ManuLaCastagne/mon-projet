@@ -26,13 +26,13 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle assemblée de l'Église catholique, convoquée par le pape [[Paul III]], a siégé de 1545 à 1563 pour répondre à la [[Réforme protestante]] ?
+Quelle assemblée de l'[[Église catholique]], convoquée par le pape [[Paul III]], a siégé de 1545 à 1563 pour répondre à la [[Réforme protestante]] ?
 
 ###### Description
 
 Le [[Concile de Trente]], convoqué par le pape [[Paul III]] en 1545, s'est tenu dans la ville de [[Trente]], située dans l'actuelle Italie. 
 
-Durant ses 18 années d'existence, jusqu'en 1563, ce concile œcuménique a réuni les plus hauts dignitaires de l'Église catholique pour répondre aux défis posés par la Réforme protestante, avec des participants venant de toute l'Europe. 
+Durant ses 18 années d'existence, jusqu'en 1563, ce concile œcuménique a réuni les plus hauts dignitaires de l'[[Église catholique]] pour répondre aux défis posés par la Réforme protestante, avec des participants venant de toute l'Europe. 
 
 Un fait étonnant est que le [[Concile de Trente]] a établi un record d'absentéisme, avec certaines sessions ne comptant que très peu de prélats présents, notamment en raison des guerres et des difficultés de voyage à l'époque. 
 

@@ -26,16 +26,17 @@ questions:
  - En 1982, quel artiste crée l'oeuvre "Long Term Parking", constituée d'automobiles empilées  sur 18 m de haut et prises dans du béton?
 culture_g_score: 47
 culture_g_justification: "Artiste important des Nouveaux Réalistes, mais relativement spécialisé et moins fréquent que les grandes figures de l'art moderne."
+revue_claude: 2026-12-23
 ---
 ![Image de Arman](https://upload.wikimedia.org/wikipedia/commons/6/64/Arman_%281969%29.jpg)
 
 ###### Questions
 
-Quel artiste franco-américain, né en 1928 à [[Nice]], est connu pour ses accumulations et a participé au groupe des [[Nouveaux Réalistes]] ? <!-- score: 4 -->
+Quel artiste franco-américain, né à Nice en 1928 et auteur des « accumulations », est l'un des membres fondateurs du groupe des nouveaux réalistes ?
 
 Quel sculpteur a créé la célèbre installation "[[Long Term Parking]]" en 1982, composée de voitures empilées dans du béton ?  
 
-Quel artiste a changé son nom à partir de la contraction de son prénom, [[Armand Pierre Fernandez]], pour devenir mondialement connu ?
+Sous quelle signature l'artiste niçois Armand Fernandez, mort à New York en 2005, est-il connu ?
 
 ###### Description
 
@@ -46,3 +47,9 @@ Il s'est illustré par ses accumulations d'objets, une technique où il agrandis
 Fait étonnant, en 1960, [[Arman]] fait sensation avec une performance intitulée "Le Plein", où il remplit entièrement la galerie [[Iris Clert]] à [[Paris]] d'ordures, devenant ainsi l'une des premières œuvres d'art à interroger directement l'accumulation de déchets. 
 
 Il a passé une grande partie de sa vie aux [[États-Unis]], où il est décédé en 2005, laissant un héritage artistique influent dans le monde entier.
+
+###### Archives questions
+
+Quel artiste franco-américain, né en 1928 à [[Nice]], est connu pour ses accumulations et a participé au groupe des [[Nouveaux Réalistes]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste a changé son nom à partir de la contraction de son prénom, [[Armand Pierre Fernandez]], pour devenir mondialement connu ? <!-- cm003 remplacée 2026-11-23 -->

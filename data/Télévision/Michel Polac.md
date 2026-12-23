@@ -35,4 +35,4 @@ Quel animateur a dû arrêter en 1971 l'émission « Post-scriptum », pour y av
 
 [[Michel Polac]] (1930-2012), né et mort à Paris, est un journaliste français de presse écrite, de radio et de télévision, également producteur, écrivain, critique littéraire et réalisateur.
 
-En 1955, à la demande de Jean Tardieu, il crée avec François-Régis Bastide « [[Le Masque et la Plume]] », émission toujours diffusée sur France Inter. Critique littéraire au journal Arts de 1953 à 1964, il publie en 1956 son premier roman, « La Vie incertaine ». Il présente sur TF1 « [[Droit de réponse]] », dont le premier numéro est diffusé le 12 décembre 1981 et le dernier le 19 septembre 1987, peu après la privatisation de la chaîne.
+En 1955, à la demande de Jean Tardieu, il crée avec François-Régis Bastide « [[Le Masque et la Plume]] », émission toujours diffusée sur [[France Inter]]. Critique littéraire au journal Arts de 1953 à 1964, il publie en 1956 son premier roman, « La Vie incertaine ». Il présente sur TF1 « [[Droit de réponse]] », dont le premier numéro est diffusé le 12 décembre 1981 et le dernier le 19 septembre 1987, peu après la privatisation de la chaîne.

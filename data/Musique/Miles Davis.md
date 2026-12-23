@@ -38,7 +38,7 @@ Quel jazzman est entré au [[Rock and Roll Hall of Fame]] en 2006 ?
 
 ###### Description
 
-Le légendaire trompettiste de jazz [[Miles Davis]], né en 1926 à [[Alton]], Illinois, a révolutionné le jazz à plusieurs reprises au cours de sa carrière, notamment avec son album « [[Kind of Blue]] », sorti en 1959, qui est souvent considéré comme le meilleur album de jazz de tous les temps.  
+Le légendaire trompettiste de jazz [[Miles Davis]], né en 1926 à [[Alton]], [[Illinois]], a révolutionné le jazz à plusieurs reprises au cours de sa carrière, notamment avec son album « [[Kind of Blue]] », sorti en 1959, qui est souvent considéré comme le meilleur album de jazz de tous les temps.  
 
 Un fait étonnant est que [[Miles Davis]] a été intronisé au [[Rock and Roll Hall of Fame]] en 2006, ce qui est rare pour un artiste fondamentalement associé au jazz.  
 

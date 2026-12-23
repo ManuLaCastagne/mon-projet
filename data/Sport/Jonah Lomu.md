@@ -39,6 +39,6 @@ Quel rugbyman a fait ses débuts pour les [[All Blacks]] à seulement 19 ans, de
 
 Il a commencé sa carrière internationale avec les All Blacks en 1994, devenant le plus jeune joueur néo-zélandais à porter le maillot noir. 
 
-[[Jonah Lomu]] est célèbre pour avoir marqué quatre essais en demi-finale de la Coupe du Monde de Rugby 1995 contre l'Angleterre, un exploit marquant de l'histoire du rugby. 
+[[Jonah Lomu]] est célèbre pour avoir marqué quatre essais en demi-finale de la [[Coupe du Monde de rugby|Coupe du Monde de Rugby]] 1995 contre l'Angleterre, un exploit marquant de l'histoire du rugby. 
 
 Un fait étonnant est qu'en 1995, bien qu'il ait illuminé la scène internationale, [[Jonah Lomu]] vivait avec un syndrome néphrotique, une maladie rénale qui n'a pas ralenti ses performances extraordinaires sur le terrain.

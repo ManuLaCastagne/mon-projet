@@ -27,17 +27,18 @@ questions:
  - Partie de la Méditerranée comprise entre la Corse,  la Sardaigne, la Sicile,  la péninsule italienne, aussi appelée la mer d'Etrurie.
 culture_g_score: 52
 culture_g_justification: "Mer méditerranéenne identifiable par ses rapports avec l'Italie, la Corse, la Sardaigne et la Sicile, mais d'usage quiz modéré."
+revue_claude: 2026-12-18
 ---
 ![Image de Mer Tyrrhénienne](https://upload.wikimedia.org/wikipedia/commons/f/f0/Tyrrhenian_Sea_map.png)
 
 ![[Carte_Mer Tyrrhénienne.png]]
 ###### Questions
 
-Quelle mer baigne la côte ouest de la [[Corse]], île française située au large de la [[Mer Méditerranée]] ?
+Quelle zone de la [[mer Méditerranée]] est limitée à l'ouest par la [[Sardaigne]], au nord-ouest par la [[Corse]] et au sud-est par la [[Sicile]] ?
 
-Quelle étendue d'eau sépare la [[Sicile]], au nord-est de l'[[Italie]], du reste de la [[péninsule italienne]] ?
+Quelle mer doit son nom aux Tyrrhéniens, nom grec du peuple que les Romains appelèrent les [[Étrusques]] ?
 
-Quelle mer occidentale est bordée par les rives de Rome et influence directement le climat de cette capitale italienne depuis des siècles ?
+Quelle mer comprend les bouches de Bonifacio, le golfe de Cagliari et le golfe d'Orosei ?
 
 ###### Description
 
@@ -48,3 +49,11 @@ Elle est connectée à la [[Mer Ligure]] au nord et à la [[Mer Ionienne]] au su
 Fait étonnant : l'île volcanique de [[Stromboli]], située dans la Mer Tyrrhénienne, est l'un des volcans les plus actifs au monde, entrant en éruption de manière quasi continue depuis l'an 1934, ce qui en fait un des rares volcans en éruption constante dans l'histoire moderne. 
 
 Les eaux de la Mer Tyrrhénienne abritent une riche biodiversité, dont l'une des zones marines les plus protégées est le sanctuaire des [[cétacés Pelagos]], un espace de 87 500 km² créé en 1999 pour protéger les populations de baleines et de dauphins.
+
+###### Archives questions
+
+Quelle étendue d'eau sépare la [[Sicile]], au nord-est de l'[[Italie]], du reste de la [[péninsule italienne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle mer baigne la côte ouest de la [[Corse]], île française située au large de la [[Mer Méditerranée]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle mer occidentale est bordée par les rives de Rome et influence directement le climat de cette capitale italienne depuis des siècles ? <!-- cm003 remplacée 2026-11-23 -->

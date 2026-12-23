@@ -34,9 +34,9 @@ Qui a été nommé Premier président de la [[Cour des Comptes]] en 2004, foncti
 
 ###### Description
 
-[[Philippe Séguin]] est né le 21 avril 1943 à [[Tunis]], alors sous protectorat français, et a grandi dans une famille modeste après le décès de son père pendant la Seconde Guerre mondiale. 
+[[Philippe Séguin]] est né le 21 avril 1943 à [[Tunis]], alors sous protectorat français, et a grandi dans une famille modeste après le décès de son père pendant la [[Seconde Guerre mondiale]]. 
 
-Homme politique français, il a été ministre des Affaires sociales et de l'Emploi de 1986 à 1988 sous la présidence de [[François Mitterrand]] et président de l'Assemblée nationale de 1993 à 1997. 
+Homme politique français, il a été ministre des Affaires sociales et de l'Emploi de 1986 à 1988 sous la présidence de [[François Mitterrand]] et président de l'[[Assemblée Nationale|Assemblée nationale]] de 1993 à 1997. 
 
 Peu de personnes savent que Philippe Séguin est le seul homme politique français à avoir refusé de signer le traité de Maastricht en 1992 tout en gardant une place éminente dans son parti, un signe de son indépendance d'esprit. 
 

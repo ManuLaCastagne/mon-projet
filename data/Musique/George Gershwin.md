@@ -40,7 +40,7 @@ Quel compositeur américain a créé en 1928 le poème symphonique « [[An Ameri
 
 [[George Gershwin]] est un compositeur américain renommé, né le 26 septembre 1898 à Brooklyn. 
 
-Il est particulièrement connu pour son œuvre "Rhapsody in Blue", créée en 1924, qui a marqué un tournant dans la musique classique en intégrant des éléments de jazz. 
+Il est particulièrement connu pour son œuvre "[[Rhapsody in Blue]]", créée en 1924, qui a marqué un tournant dans la musique classique en intégrant des éléments de jazz. 
 
 Un fait étonnant à propos de [[George Gershwin]] est qu'en 1928, lors d'un voyage en Europe, il s'est lié d'amitié avec le compositeur [[Maurice Ravel]], qui a été tellement impressionné par son talent qu'il a refusé de le prendre comme élève, de peur de nuire à sa créativité unique. 
 

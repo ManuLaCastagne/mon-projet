@@ -36,7 +36,7 @@ Quelle ancienne nageuse sud-africaine a épousé en 2011 le prince souverain [[A
 
 [[Charlène de Monaco]], née [[Charlène Wittstock]] le 25 janvier 1978 à Bulawayo, au Zimbabwe, est surtout connue pour avoir épousé le prince [[Albert II]] en 2011, devenant ainsi princesse de Monaco. 
 
-Avant de se consacrer à ses devoirs princiers, elle a eu une carrière sportive remarquable en tant que nageuse olympique pour l'Afrique du Sud, participant aux Jeux olympiques de [[Sydney 2000]] en 2000. 
+Avant de se consacrer à ses devoirs princiers, elle a eu une carrière sportive remarquable en tant que nageuse olympique pour l'Afrique du Sud, participant aux [[Jeux Olympiques|Jeux olympiques]] de [[Sydney 2000]] en 2000. 
 
 Un fait étonnant sur [[Charlène]] est qu'elle détient le record d'être la première membre de la famille princière monégasque à avoir traversé à la nage le fleuve [[Murray]] en Australie, défi qu'elle a relevé en 2008 pour une œuvre caritative. 
 

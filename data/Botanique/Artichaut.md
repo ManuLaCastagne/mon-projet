@@ -24,7 +24,7 @@ Quel légume des composées est réputée pour mon action diurétique et apérit
 
 ###### Description
 
-L'[[artichaut]], connu scientifiquement sous le nom de *Cynara scolymus*, appartient à la famille des [[Asteracées]] et trouve ses origines probables en [[Afrique du Nord]], bien que sa culture soit largement associée à la région méditerranéenne. 
+L'[[artichaut]], connu scientifiquement sous le nom de *Cynara scolymus*, appartient à la famille des [[Astéracées]] et trouve ses origines probables en [[Afrique du Nord]], bien que sa culture soit largement associée à la région méditerranéenne. 
 
 Ce légume unique, caractérisé par ses larges bractées en forme d'écailles entourant un cœur tendre, est généralement en pleine floraison au printemps et est parfois aussi appelé "fleur comestible". 
 

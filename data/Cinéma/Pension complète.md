@@ -36,7 +36,7 @@ Dans quel film de 2015 [[Gérard Lanvin]] joue-t-il Alex, joueur mythomane qui r
 
 ###### Description
 
-[[Pension complète]] est un film français réalisé par [[Florent-Emilio Siri]], sorti en 2016. Le film met en scène [[Franck Dubosc]] et [[Gérard Lanvin]] dans une comédie mêlant quiproquos et situations cocasses, se déroulant dans un hôtel en bord de mer. L'histoire tourne autour de [[François]] et [[Alexandre]], deux anciens amis qui se retrouvent confrontés à des problèmes inattendus lorsque l'un d'eux prévoit de vendre l'établissement familial. [[Pension complète]] a été tourné principalement sur la Côte d'Azur, offrant ainsi des paysages pittoresques qui ajoutent au charme de cette production.
+[[Pension complète]] est un film français réalisé par [[Florent-Emilio Siri]], sorti en 2016. Le film met en scène [[Franck Dubosc]] et [[Gérard Lanvin]] dans une comédie mêlant quiproquos et situations cocasses, se déroulant dans un hôtel en bord de mer. L'histoire tourne autour de [[François]] et [[Alexandre]], deux anciens amis qui se retrouvent confrontés à des problèmes inattendus lorsque l'un d'eux prévoit de vendre l'établissement familial. [[Pension complète]] a été tourné principalement sur la [[Côte d'Azur]], offrant ainsi des paysages pittoresques qui ajoutent au charme de cette production.
 
 ###### Archives questions
 

@@ -24,14 +24,15 @@ indice_6 :
   - Eleuthera
 culture_g_score: 64
 culture_g_justification: "Archipel caribéen connu pour Christophe Colomb, Nassau et son tourisme, mais moins central que les grands pays du monde."
+revue_claude: 2026-12-18
 ---
 ![[Carte_Bahamas.png]]
 
 ###### Questions
 
-Dans quel pays se trouve [[Pig Beach]], connue pour ses cochons nageurs sauvages ?  
+Quel royaume du Commonwealth compte plus de 700 îles et îlots, au sud-est de la [[Floride]] ?
 
-Quel pays insulaire a été le premier endroit où [[Christophe Colomb]] a débarqué lors de sa traversée en 1492 ?
+Dans quel pays se trouve l'île, vraisemblablement [[Guanahani]], où [[Christophe Colomb]] pose le pied le 12 octobre 1492 ?
 
 Quel pays a obtenu son indépendance du [[Royaume-Uni]] le 10 juillet 1973 ?
 
@@ -44,3 +45,9 @@ La capitale, [[Nassau]], est située sur l'île de [[New Providence]], qui est l
 Un fait peu connu sur les Bahamas est que leur zone économique exclusive s'étend sur environ 654 715 kilomètres carrés, offrant des ressources maritimes abondantes, ce qui en fait l’une des plus grandes au monde.  
 
 D'abord colonisées par les [[Lucayens]], un peuple d'Amérindiens, les îles devinrent une colonie britannique en 1718 avant de gagner leur indépendance en 1973.
+
+###### Archives questions
+
+Dans quel pays se trouve [[Pig Beach]], connue pour ses cochons nageurs sauvages ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays insulaire a été le premier endroit où [[Christophe Colomb]] a débarqué lors de sa traversée en 1492 ? <!-- cm003 remplacée 2026-11-23 -->

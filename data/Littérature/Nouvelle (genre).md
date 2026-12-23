@@ -24,16 +24,17 @@ questions:
  - Genre d'écrit faisant l'objet d'un prix annuel de l'Académie française attribué pour la 1re fois en 1971 à Daniel Boulanger, je suis apparu dans la littérature française au XVe siècle.
 culture_g_score: 84
 culture_g_justification: "Genre littéraire fondamental, permettant de relier de nombreux auteurs, œuvres, formes narratives, supports et périodes."
+revue_claude: 2026-12-20
 ---
 ![Image de Nouvelle (genre)](https://upload.wikimedia.org/wikipedia/commons/a/a9/Trois_Amours_short_story_by_Adolphe_Duhart.png)
 
 ###### Questions
 
-Quelle forme littéraire, popularisée au XIXe siècle, se distingue par sa brièveté par rapport au [[roman]] et a été magistralement illustrée par [[Guy de Maupassant]] à partir de 1880 ?
+Quelle forme de récit bref [[Guy de Maupassant]] a-t-il pratiquée au point d'en écrire plus de trois cents ?
 
-Quel genre littéraire, dont certains des premiers auteurs incluent [[Nathaniel Hawthorne]] en 1837 avec son recueil ''Twice-Told Tales'', est généralement conçu pour être lu en une seule séance ?
+Quel genre littéraire le prix Boccace récompense-t-il ?
 
-Quel type d'œuvre littéraire, souvent associé à une publication dans des magazines tels que ''The Strand Magazine'' à la fin du [[XIXe siècle]], est typiquement centré autour d'une intrigue unique et concise ?
+Quel genre de récit court, apparu à la fin du Moyen Âge, se termine souvent par une chute surprenante ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Une anecdote fascinante est que l'une des premières œuvres reconnues comme une
 En 1884, [[Guy de Maupassant]] publie l'une de ses nouvelles les plus célèbres, "[[La Parure]]", qui exploite le thème de l'ironie du sort avec une intensité remarquable. 
 
 Un fait notable est que le record mondial de la nouvelle la plus courte homologuée est attribué à [[Ernest Hemingway]] avec son œuvre de seulement six mots : "For sale: baby shoes, never worn", ce qui représente un record de concision extrême pour un récit complet.
+
+###### Archives questions
+
+Quel type d'œuvre littéraire, souvent associé à une publication dans des magazines tels que ''The Strand Magazine'' à la fin du [[XIXe siècle]], est typiquement centré autour d'une intrigue unique et concise ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle forme littéraire, popularisée au XIXe siècle, se distingue par sa brièveté par rapport au [[roman]] et a été magistralement illustrée par [[Guy de Maupassant]] à partir de 1880 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel genre littéraire, dont certains des premiers auteurs incluent [[Nathaniel Hawthorne]] en 1837 avec son recueil ''Twice-Told Tales'', est généralement conçu pour être lu en une seule séance ? <!-- cm003 remplacée 2026-11-23 -->

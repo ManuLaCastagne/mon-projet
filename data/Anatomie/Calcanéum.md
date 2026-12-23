@@ -5,5 +5,5 @@ culture_g_justification: "Os formant le talon, identifiable dans des questions d
 
 ###### Questions 
 
-Chez l'homme, quel os du tarse, à la partie inférieure et postérieure du pied, forme la saillie du talon ?
+Chez l'homme, quel [[os]] du tarse, à la partie inférieure et postérieure du pied, forme la saillie du talon ?
 

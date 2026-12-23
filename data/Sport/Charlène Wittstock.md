@@ -31,9 +31,11 @@ Quelle ancienne nageuse, née en Rhodésie en 1978, a représenté l'[[Afrique d
 
 Quelle épouse du prince [[Albert II de Monaco]] s'engage pour l'éducation de l'enfant par le sport ?
 
+Quelle ancienne nageuse sud-africaine est devenue princesse de [[Monaco]] en épousant le prince [[Albert II]] en 2011 ?
+
 ###### Description
 
-[[Charlène Wittstock]], née le 25 janvier 1978 à [[Bulawayo]], est une ancienne nageuse olympique qui a représenté l'Afrique du Sud lors des Jeux olympiques de [[Sydney]] en 2000.
+[[Charlène Wittstock]], née le 25 janvier 1978 à [[Bulawayo]], est une ancienne nageuse olympique qui a représenté l'Afrique du Sud lors des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000.
 
 Avant de devenir [[Princesse de Monaco]] par son mariage avec le [[Prince Albert II]] en 2011, elle a remporté trois médailles d'or et une d'argent aux Jeux africains de 1999.
 
@@ -48,3 +50,23 @@ Dans quel sport [[Charlène Wittstock]] a-t-elle représenté l'[[Afrique du Sud
 Qui a remporté trois médailles d'or lors de la [[Coupe du Monde de Natation]] en [[2002]] avant de se marier avec le [[Prince Albert II de Monaco]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle nageuse sud-africaine a pris sa retraite en [[2007]] après avoir remporté plusieurs compétitions internationales et est ensuite devenue [[princesse de Monaco]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->
+
+[[Quel]] événement sportif a vu la participation de [[Charlene Wittstock]] pour représenter son pays, [[l'Afrique du Sud]], lors des [[Jeux olympiques de Sydney]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Charlene Wittstock]] a remporté la médaille d'or lors des [[Jeux africains]] de [[1999]] dans quel sport ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quelle discipline sportive [[Charlene Wittstock]] a-t-elle représenté [[l'Afrique du Sud]] avant de devenir la princesse de [[Monaco]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle nageuse sud-africaine, née à Bulawayo en 1978, a participé aux [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000 ? <!-- fusion 2026-12-22 : reprise de « Charlene Wittstock », doublon -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Charlene Wittstock » -->
+
+[[Charlene Wittstock]], née le 25 janvier 1978 à [[Bulawayo]], au [[Zimbabwe]], est une nageuse sud-africaine qui s'est ensuite illustrée dans la vie princière en devenant [[princesse de Monaco]] par son mariage avec le prince [[Albert II]]. 
+
+Avant de rejoindre la principauté, elle s'est distinguée lors des Championnats d'Afrique de natation en 1999, où elle a remporté trois médailles d'or. 
+
+Fait étonnant, à l'âge de 18 ans, elle a remporté la traversée Durban-Midmar sur une distance de 7,5 kilomètres, un exploit impressionnant pour sa catégorie d'âge. 
+
+Elle a pris sa retraite sportive en 2007, après avoir représenté l'Afrique du Sud aux [[Jeux olympiques]] de [[Sydney]] en 2000, où elle a contribué à l'équipe du relais 4x100 mètres nage libre.

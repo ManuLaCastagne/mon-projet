@@ -22,12 +22,13 @@ questions:
  - Quelle femme humoriste,  longtemps associée aux tenues rouges, a fait Sciences Po...
 culture_g_score: 60
 culture_g_justification: "Humoriste française populaire et reconnaissable, surtout interrogée sur ses émissions, ses spectacles et sa carrière médiatique."
+revue_claude: 2026-12-10
 ---
 ![Image de Anne Roumanoff](https://upload.wikimedia.org/wikipedia/commons/0/0a/Anne_Roumanoff_Lamballe.jpg)
 
 ###### Questions
 
-De 1991 à 1997, quelle humoriste participe tous les dimanches matin à l'émission [[Rien à cirer]] sur France Inter présentée par [[Laurent Ruquier]] aux côtés notamment de [[Laurent Gerra]] ? <!-- score: 5 -->
+De 1991 à 1997, quelle humoriste participe tous les dimanches matin à l'émission [[Rien à cirer]] sur [[France Inter]] présentée par [[Laurent Ruquier]] aux côtés notamment de [[Laurent Gerra]] ? <!-- score: 5 -->
 ###### Description
 
 [[Anne Roumanoff]] est une humoriste et comédienne française très populaire, dont la carrière à la télévision a débuté dans les années 1980. 

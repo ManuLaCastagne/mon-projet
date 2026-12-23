@@ -35,7 +35,7 @@ Durant la [[Révolution française]], comment appelait-on le huitième mois du [
 
 ###### Description
 
-Le [[Floréal]] est le huitième mois du calendrier républicain français, adopté après la [[Révolution française]] en 1793, et s'étend du 20 avril au 19 mai.  
+Le [[Floréal]] est le huitième [[Mois du calendrier républicain|mois du calendrier républicain]] français, adopté après la [[Révolution française]] en 1793, et s'étend du 20 avril au 19 mai.  
 
 Son nom provient du mot latin "floralis", se référant à la floraison, ce qui insère ce mois dans la saison du printemps, appelée [[Germinal]] dans le calendrier républicain.  
 

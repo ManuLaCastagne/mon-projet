@@ -42,7 +42,7 @@ Ce texte, à la symbolique profonde et évocatrice, met en scène un officier al
 
 Un fait étonnant est que le livre a été l'une des toutes premières publications des [[Éditions de Minuit]], maison d'édition créée pour résister par les mots aux persécutions nazies. 
 
-Fait curieux, dans les adaptions télévisées et cinématographiques, le personnage central a souvent été interprété pour souligner le contraste entre les idéaux culturels de la France et la complexité de l'humanisme allemand pendant la Seconde Guerre mondiale.
+Fait curieux, dans les adaptions télévisées et cinématographiques, le personnage central a souvent été interprété pour souligner le contraste entre les idéaux culturels de la France et la complexité de l'humanisme allemand pendant la [[Seconde Guerre mondiale]].
 
 ###### Archives questions
 

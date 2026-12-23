@@ -38,7 +38,7 @@ Quelle écrivaine, née à [[Rabat]] en 1981, est souvent saluée pour ses contr
 
 [[Leila Slimani]] est une écrivaine franco-marocaine née en 1981 à [[Rabat]]. 
 
-Elle a remporté le prestigieux [[Prix Goncourt]] en 2016 pour son roman "Chanson douce", faisant d'elle la douzième femme à obtenir cette récompense depuis sa création. 
+Elle a remporté le prestigieux [[Prix Goncourt]] en 2016 pour son roman "[[Chanson douce]]", faisant d'elle la douzième femme à obtenir cette récompense depuis sa création. 
 
 Fait étonnant : avant de se consacrer totalement à l'écriture, [[Leila Slimani]] a tenté de se lancer dans le théâtre et a même passé une audition pour intégrer une école de comédie à [[Paris]], sans succès. 
 

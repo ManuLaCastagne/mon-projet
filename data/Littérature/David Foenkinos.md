@@ -24,16 +24,17 @@ questions:
  - En 2016, quel écrivain publie le roman "Le Mystère Henri Pick", quelques années après "La Délicatesse" ?
 culture_g_score: 56
 culture_g_justification: "Auteur français populaire et adapté au cinéma, mais d’importance culturelle et de fréquence encore intermédiaires."
+revue_claude: 2026-12-21
 ---
 ![Image de David Foenkinos](https://upload.wikimedia.org/wikipedia/commons/f/f8/David_Foenkinos_2012.JPG)
 
 ###### Questions
 
-Quel écrivain a remporté le [[Prix Renaudot]] en 2014 pour son roman sur la célèbre muse et épouse de [[Max Jacob]], [[Charlotte Salomon]] ? 
+Quel écrivain reçoit le [[prix Renaudot]] pour « Charlotte » (2014), roman consacré à la peintre [[Charlotte Salomon]] ?
 
-Quelle personnalité, également scénariste et dramaturge, a connu un grand succès avec son roman "La Délicatesse", qui a été adapté au cinéma en 2011 ?
+Quel romancier, révélé par « La Délicatesse » (2009), en coréalise l'adaptation en 2011 avec son frère Stéphane ?
 
-Quel auteur, né en 1974 à [[Paris]], a pour particularité d'avoir écrit un roman qui fut édité par l'éditeur célèbre [[Gallimard]] dans sa prestigieuse collection blanche en 2001 (son année de début) ?
+Quel écrivain publie chez [[Éditions Gallimard|Gallimard]] son premier roman, « Inversion de l'idiotie : de l'influence de deux Polonais » ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Son ouvrage le plus célèbre, "[[La Délicatesse]]", publié en 2009, a été t
 Un fait étonnant à propos de Foenkinos est qu'il est également musicien et a étudié le jazz au [[Centre d'informations musicales de Paris]], une passion qu'il intègre parfois dans ses récits littéraires. 
 
 En 2014, il a remporté le prix Renaudot pour son roman "[[Charlotte]]", une œuvre poignante retraçant la vie de l'artiste peintre dissidente [[Charlotte Salomon]].
+
+###### Archives questions
+
+Quel écrivain a remporté le [[Prix Renaudot]] en 2014 pour son roman sur la célèbre muse et épouse de [[Max Jacob]], [[Charlotte Salomon]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité, également scénariste et dramaturge, a connu un grand succès avec son roman "La Délicatesse", qui a été adapté au cinéma en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, né en 1974 à [[Paris]], a pour particularité d'avoir écrit un roman qui fut édité par l'éditeur célèbre [[Gallimard]] dans sa prestigieuse collection blanche en 2001 (son année de début) ? <!-- cm003 remplacée 2026-11-23 -->

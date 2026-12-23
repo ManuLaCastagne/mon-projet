@@ -20,15 +20,16 @@ indice_6:
   - Pointe du Raz
 culture_g_score: 88
 culture_g_justification: La Bretagne est une référence incontournable des quiz francophones, mobilisable en histoire, géographie, culture, légendes, gastronomie et patrimoine.
+revue_claude: 2026-12-08
 ---
 
 ![[Carte_Bretagne.png]]
 
 ###### Questions
 
-Quelle région française possède une côte de granit rose, située principalement entre [[Perros-Guirec]] et [[Trébeurden]] ? <!-- score: 6 -->
+Dans quelle région française la côte de granit rose s'étend-elle de Perros-Guirec à Trébeurden ?
 
-Où trouve-t-on la plus grande forêt d'[[Armorique]], la forêt de [[Paimpont]], souvent associée aux légendes arthuriennes et à la forêt de [[Brocéliande]] ?
+Dans quelle région française se trouve la forêt de Paimpont, souvent identifiée à la Brocéliande des légendes arthuriennes ?
 
 ###### Description
 
@@ -39,3 +40,9 @@ Capitale de la [[Bretagne]], [[Rennes]] est un centre culturel dynamique situé 
 Un fait étonnant est que la [[Bretagne]] possède une quantité considérable de menhirs et dolmens, avec le site de [[Carnac]] qui abrite l'un des plus grands ensembles mégalithiques du monde, datant d'environ 4500 avant J.-C., soit près de 2000 ans avant les pyramides d'Égypte. 
 
 En 1532, le duché de [[Bretagne]] a été officiellement uni au royaume de [[France]], intégrant pleinement la région à l'histoire nationale française.
+
+###### Archives questions
+
+Où trouve-t-on la plus grande forêt d'[[Armorique]], la forêt de [[Paimpont]], souvent associée aux légendes arthuriennes et à la forêt de [[Brocéliande]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle région française possède une côte de granit rose, située principalement entre [[Perros-Guirec]] et [[Trébeurden]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

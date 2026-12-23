@@ -27,12 +27,12 @@ culture_g_justification: "Évangéliste, auteur traditionnel des Actes et patron
 
 ###### Questions
 
-Quel évangéliste est traditionnellement représenté par un taureau ailé et est l'auteur d'un évangile du Nouveau Testament ainsi que des Actes des Apôtres ?
+Quel évangéliste est traditionnellement représenté par un taureau ailé et est l'auteur d'un évangile du [[Nouveau Testament]] ainsi que des Actes des Apôtres ?
 
-Quel médecin et compagnon de l'apôtre [[Paul de Tarse]] est célébré le 18 octobre dans le calendrier liturgique de l'Église catholique ?
+Quel médecin et compagnon de l'apôtre [[Paul de Tarse]] est célébré le 18 octobre dans le calendrier liturgique de l'[[Église catholique]] ?
 
 Quel saint, né en [[Antioch]] en [[Syrie]] vers la fin du Ier siècle, est considéré comme le patron des médecins en raison de sa profession avant de devenir évangéliste ?
 
 ###### Description
 
-[[Saint-Luc]] est traditionnellement reconnu comme l'auteur du troisième Évangile du Nouveau Testament et comme l'un des quatre évangélistes. Bien qu'il soit souvent associé à [[Antioche]], une grande ville de l'Empire romain, on suppose qu'il y est né au début du Ier siècle, autour de l'année 9 après J.-C. Fait étonnant, [[Saint-Luc]] est le saint patron des médecins et des artistes, et serait selon certaines traditions, le premier à avoir peint une icône de la Vierge Marie, établissant ainsi un précédent artistique et religieux. Il a été un compagnon de voyage important de [[Saint-Paul]] et aurait écrit les Actes des Apôtres, contribuant considérablement à l'élaboration du christianisme primitif par sa documentation détaillée des événements de cette époque.
+[[Saint-Luc]] est traditionnellement reconnu comme l'auteur du troisième Évangile du [[Nouveau Testament]] et comme l'un des quatre évangélistes. Bien qu'il soit souvent associé à [[Antioche]], une grande ville de l'Empire romain, on suppose qu'il y est né au début du Ier siècle, autour de l'année 9 après J.-C. Fait étonnant, [[Saint-Luc]] est le saint patron des médecins et des artistes, et serait selon certaines traditions, le premier à avoir peint une icône de la [[Vierge Marie]], établissant ainsi un précédent artistique et religieux. Il a été un compagnon de voyage important de [[Saint-Paul]] et aurait écrit les Actes des Apôtres, contribuant considérablement à l'élaboration du christianisme primitif par sa documentation détaillée des événements de cette époque.

@@ -36,7 +36,7 @@ Quel quotidien français a publié en avril 2016 les révélations des [[Panama 
 
 ###### Description
 
-[[Le Monde (journal)]] est un quotidien français fondé par [[Hubert Beuve-Méry]] en 1944, au lendemain de la Seconde Guerre mondiale, avec pour ambition de créer un journal de référence en France et dans le monde. 
+[[Le Monde (journal)]] est un quotidien français fondé par [[Hubert Beuve-Méry]] en 1944, au lendemain de la [[Seconde Guerre mondiale]], avec pour ambition de créer un journal de référence en France et dans le monde. 
 
 Ce journal, dont le siège est à [[Paris]], a maintenu sa réputation grâce à son indépendance éditoriale malgré de nombreux changements de direction et de réformes printanières au cours des décennies. 
 

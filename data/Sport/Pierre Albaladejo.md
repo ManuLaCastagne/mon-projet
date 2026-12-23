@@ -22,6 +22,7 @@ questions:
  - Quel ancien international français et ancien consultant rugby à la télévision fut surnommé Monsieur Drop ou Bala ?
 culture_g_score: 48
 culture_g_justification: "Figure classique du rugby français et du commentaire sportif, mais à fréquence limitée dans les quiz généralistes."
+revue_claude: 2026-12-12
 ---
 ![Image de Pierre Albaladejo](https://upload.wikimedia.org/wikipedia/commons/0/08/Pierre_Albaladejo_2015-04-04_002.jpg)
 
@@ -31,7 +32,7 @@ Quel joueur de [[rugby]] français a marqué 104 points pour l'équipe nationale
 
 Quel commentateur sportif et ancien joueur de [[rugby]] français a été surnommé "Monsieur Drop" pour sa précision légendaire lors des tirs au but ?
 
-Quel joueur de [[rugby]] emblématique a été présent lors du [[Tournoi des Cinq Nations]] victorieux de [[la France]] en [[1959]] et [[1961]] ?
+Quel demi d'ouverture a fait partie des équipes de France victorieuses du Tournoi des Cinq Nations en 1954, 1960, 1961 et 1962 ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ Originaire de la région landaise, [[Pierre Albaladejo]] est célèbre pour une 
 Outre sa carrière de joueur, il s'est reconverti en tant que commentateur sportif, marquant de son empreinte le journalisme sportif français pendant plusieurs décennies. 
 
 Un fait moins connu sur [[Pierre Albaladejo]] est qu'il détient un record unique: il est l'un des très rares joueurs à avoir marqué deux coups de pied de plus de 50 mètres en un seul match international.
+
+###### Archives questions
+
+Quel joueur de [[rugby]] emblématique a été présent lors du [[Tournoi des Cinq Nations]] victorieux de [[la France]] en [[1959]] et [[1961]] ? <!-- cm003 remplacée 2026-11-23 -->

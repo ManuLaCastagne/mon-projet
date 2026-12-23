@@ -23,7 +23,7 @@ indice_6 :
 
 Quel est le nom de ce singe à la tête chauve et au visage rouge qui vit principalement dans les forêts tropicales d'[[Amazonie]] ?
 
-Quel [[primate]] à visage rouge a été immortalisé par le zoologiste britannique [[Alfred Russel Wallace]] lors de ses explorations en [[Amérique du Sud]] et au [[Pérou]] ? <!-- score: 4 -->
+Quel [[Primates|primate]] à visage rouge a été immortalisé par le zoologiste britannique [[Alfred Russel Wallace]] lors de ses explorations en [[Amérique du Sud]] et au [[Pérou]] ? <!-- score: 4 -->
 
 Quel animal, également connu sous le nom de [[singe rouge]], est souvent observé se nourrissant de fruits et de graines dans la région de [[l'Amazonie occidentale]]?
 

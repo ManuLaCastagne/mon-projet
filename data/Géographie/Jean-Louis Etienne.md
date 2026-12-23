@@ -26,6 +26,7 @@ questions:
  - En 1986, quel médecin et explorateur français est le 1er homme à atteindre le pôle Nord...
 culture_g_score: 60
 culture_g_justification: "Explorateur français classique des questions sur les pôles, mais sa notoriété et ses applications restent concentrées sur l’exploration."
+revue_claude: 2026-12-18
 ---
 ![Image de Jean-Louis Etienne](https://upload.wikimedia.org/wikipedia/commons/e/e6/Jean-Louis_Etienne.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Explorateur français classique des questions sur les 
 
 Quel explorateur français a été le premier à atteindre le [[Pôle Nord]] en solitaire en 1990 ?
 
-Qui a traversé l'[[Antarctique]] en 63 jours lors de l'une des expéditions les plus marquantes de 1990-1991 ?
+Quel explorateur codirige en 1989-1990, avec l'Américain [[Will Steger]], l'expédition [[Transantarctica]] ?
 
 Quel médecin et aventurier a dirigé l'expédition internationale [[Mission Banquise]] sur la dérive arctique en 2002 ?
 
@@ -47,3 +48,7 @@ Il est célèbre pour ses expéditions polaires, notamment lorsqu'il devint le p
 Un fait étonnant peu connu est qu'il a également traversé l'[[Antarctique]] en utilisant un dirigeable lors de l'expédition [[Total Pole Airship]] en 2008, démontrant ainsi son engagement envers des moyens de transport écologiques. 
 
 Établi comme expert de l'environnement polaire, [[Jean-Louis Etienne]] continue de sensibiliser le public à propos des enjeux du changement climatique.
+
+###### Archives questions
+
+Qui a traversé l'[[Antarctique]] en 63 jours lors de l'une des expéditions les plus marquantes de 1990-1991 ? <!-- cm003 remplacée 2026-11-23 -->

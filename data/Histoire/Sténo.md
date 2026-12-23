@@ -56,7 +56,7 @@ Selon [[Diogène Laërce]], [[Xénophon]] en aurait usé pour transcrire les dis
 
 En 1837, l'Anglais [[Isaac Pitman]] invente une sténographie phonétique faite de lignes droites et courbes, qui obtient un quasi-monopole en Angleterre et en Amérique du Nord ; en France, les frères [[Émile Duployé|Duployé]] mettent au point leur système en 1860. 
 
-En France, [[Théodore-Pierre Bertin]] adapte en 1792 la méthode de [[Samuel Taylor]], et des comptes rendus de la [[Convention nationale]] sont rédigés en sténographie. Après la Première Guerre mondiale, le métier de sténodactylo s'ouvre aux femmes, jusqu'à devenir une profession essentiellement féminine.
+En France, [[Théodore-Pierre Bertin]] adapte en 1792 la méthode de [[Samuel Taylor]], et des comptes rendus de la [[Convention nationale]] sont rédigés en sténographie. Après la [[Première Guerre mondiale]], le métier de sténodactylo s'ouvre aux femmes, jusqu'à devenir une profession essentiellement féminine.
 
 ###### Archives questions
 

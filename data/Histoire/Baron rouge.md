@@ -36,7 +36,7 @@ Qui a piloté le [[Fokker Dr.I]] pendant la [[Première Guerre mondiale]] ?
 
 Le "Baron rouge" fait référence à [[Manfred von Richthofen]], un pilote d'avion allemand légendaire né à [[Breslau]] (aujourd'hui [[Wrocław]]) en [[1892]]. 
 
-Au cours de la Première Guerre mondiale, il est devenu célèbre pour avoir abattu officiellement 80 appareils ennemis, un record inégalé qui lui a valu sa renommée. 
+Au cours de la [[Première Guerre mondiale]], il est devenu célèbre pour avoir abattu officiellement 80 appareils ennemis, un record inégalé qui lui a valu sa renommée. 
 
 Un fait étonnant est qu'il a commencé sa carrière militaire en tant que cavalier avant de se tourner vers l'aviation, un changement qui a marqué l’histoire de l’aviation. 
 

@@ -42,7 +42,7 @@ Avant de devenir une icône de la musique, [[Paolo Conte]] a d'abord exercé en 
 
 C'est en 1974 que [[Paolo Conte]] sort son premier album éponyme, début d'une carrière qui le verra devenir l'un des artistes italiens les plus influents à l'international. 
 
-Un fait étonnant peu connu est que durant sa carrière, il a été nominé pour un Grammy Award en 2001, un rare honneur pour un artiste italien chantant principalement en italien.
+Un fait étonnant peu connu est que durant sa carrière, il a été nominé pour un [[Grammy Award]] en 2001, un rare honneur pour un artiste italien chantant principalement en italien.
 
 ###### Archives questions
 

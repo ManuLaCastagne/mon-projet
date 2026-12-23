@@ -24,6 +24,7 @@ questions:
  - En 1963, quel écrivain français publie le roman de science-fiction "La Planète des singes"?
 culture_g_score: 60
 culture_g_justification: "Auteur français associé à deux adaptations cinématographiques célèbres, mais moins incontournable que les grands classiques littéraires."
+revue_claude: 2026-12-21
 ---
 ![Image de Pierre Boulle](https://upload.wikimedia.org/wikipedia/commons/a/a7/Boulle_Cansado.png)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Auteur français associé à deux adaptations cinémat
 
 Quel auteur français est célèbre pour avoir écrit le roman de science-fiction "[[La Planète des singes]]", publié en 1963 ?
 
-Quel écrivain est à l'origine du livre "[[Le Pont de la rivière Kwaï]]", adapté en[[ 1957]] en un célèbre film qui a remporté sept [[Oscars]] ?
+Quel écrivain né à [[Avignon]] en 1912 publie en 1952 « [[Le Pont de la rivière Kwaï]] », adapté au cinéma en 1957 par [[David Lean]] ?
 
-Quel ingénieur devenu écrivain a écrit sous pseudonyme pendant la [[Seconde Guerre mondiale]] alors qu'il travaillait comme agent secret pour la [[France libre]] ?
+Quel agent de la [[France libre]] traverse la jungle birmane muni d'un passeport britannique au nom de Peter John Rule ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Il est notamment l'auteur du roman "[[Le Pont de la rivière Kwaï]]", publié e
 Un fait étonnant à propos de Pierre Boulle est qu'il a remporté l'[[Oscar]] du meilleur scénario adapté pour le film "Le Pont de la rivière Kwaï" sous le pseudonyme de deux scénaristes fictifs, car les véritables auteurs, [[Carl Foreman]] et [[Michael Wilson]], étaient blacklistés à Hollywood. 
 
 En 1963, Pierre Boulle a également publié "[[La Planète des singes]]", un roman de science-fiction qui a connu une immense popularité et de nombreuses adaptations cinématographiques.
+
+###### Archives questions
+
+Quel écrivain est à l'origine du livre "[[Le Pont de la rivière Kwaï]]", adapté en[[ 1957]] en un célèbre film qui a remporté sept [[Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ingénieur devenu écrivain a écrit sous pseudonyme pendant la [[Seconde Guerre mondiale]] alors qu'il travaillait comme agent secret pour la [[France libre]] ? <!-- cm003 remplacée 2026-11-23 -->

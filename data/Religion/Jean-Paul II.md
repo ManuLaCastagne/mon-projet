@@ -27,7 +27,7 @@ culture_g_justification: "Pape mondialement célèbre, lié à la guerre froide,
 
 Quel pape a surpris le monde en se rendant à la [[synagogue]] de [[Rome]] en 1986, devenant ainsi le premier pape à visiter un lieu de culte juif de cette manière?
 
-Quel est le nom du pape qui a survécu à une tentative d'assassinat sur la place [[Saint-Pierre]] en 1981, un événement qui a marqué l'histoire de l'Église catholique?
+Quel est le nom du pape qui a survécu à une tentative d'assassinat sur la place [[Saint-Pierre]] en 1981, un événement qui a marqué l'histoire de l'[[Église catholique]]?
 
 Qui a été le premier pape à visiter la [[Pologne]] après 455 ans, marquant son retour dans son pays natal en 1979 lors de son premier voyage apostolique en tant que souverain pontife?
 

@@ -38,7 +38,7 @@ Quel acteur joue le projectionniste Alfredo dans [[Cinema Paradiso]] (1988) de [
 
 ###### Description
 
-Philippe [[Noiret]] était un acteur français emblématique, né le 1er octobre 1930 à [[Lille]], qui a marqué le cinéma avec sa carrière prolifique. Il a remporté deux César du meilleur acteur, le premier pour "Le Vieux Fusil" en 1976 et le second pour "La Vie et rien d'autre" en 1990. 
+Philippe [[Noiret]] était un acteur français emblématique, né le 1er octobre 1930 à [[Lille]], qui a marqué le cinéma avec sa carrière prolifique. Il a remporté deux César du meilleur acteur, le premier pour "[[Le Vieux Fusil]]" en 1976 et le second pour "La Vie et rien d'autre" en 1990. 
 
 Noiret a également été largement salué pour son rôle dans le film "Cinema Paradiso" de [[Giuseppe Tornatore]], sorti en 1988, où il incarnait le projectionniste [[Alfredo]]. 
 

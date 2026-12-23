@@ -39,6 +39,6 @@ Quel sportif a été le premier haltérophile à battre le record du monde dans 
 
 Il a représenté la Turquie après avoir fui la Bulgarie en 1986, en raison de la politique de reniement des minorités ethniques sous le régime communiste.
 
-[[Suleymanoglu]] a réussi l'exploit remarquable de soulever trois fois son propre poids corporel, ce qui lui a permis de remporter sa première médaille d'or aux Jeux olympiques de [[Séoul]] en 1988.
+[[Suleymanoglu]] a réussi l'exploit remarquable de soulever trois fois son propre poids corporel, ce qui lui a permis de remporter sa première médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Séoul]] en 1988.
 
 Fait étonnant : il est le premier haltérophile à avoir remporté trois médailles d'or olympiques consécutives, un record établi lors des Jeux de [[Séoul]] (1988), de [[Barcelone]] (1992) et d'[[Atlanta]] (1996).

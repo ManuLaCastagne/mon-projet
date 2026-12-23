@@ -26,7 +26,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-En 2016, quel aéronaute suisse a achevé un tour du monde à bord de l'avion solaire Solar Impulse ?
+En 2016, quel aéronaute suisse a achevé un tour du monde à bord de l'avion solaire [[Solar Impulse]] ?
 
 Quel psychiatre suisse a réussi en 1999 le premier tour du monde en ballon sans escale, à bord du Breitling Orbiter 3 ?
 

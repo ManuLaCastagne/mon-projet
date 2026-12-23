@@ -43,7 +43,7 @@ Elle a survécu à l'attaque tragique contre le siège de la rédaction le 7 jan
 
 Coco a étudié à l'[[École nationale supérieure des Arts Décoratifs]] de Paris, où elle a affiné son style distinctif qui mêle humour caustique et critique sociale. 
 
-Fait étonnant : Coco détient le record d'être la première femme à avoir occupé le poste de rédactrice en chef du numéro spécial du journal satirique en janvier 2015, ce qui en fait une pionnière dans un milieu majoritairement masculin.
+Fait étonnant : Coco détient le record d'être la [[première femme]] à avoir occupé le poste de rédactrice en chef du numéro spécial du journal satirique en janvier 2015, ce qui en fait une pionnière dans un milieu majoritairement masculin.
 
 ###### Archives questions
 

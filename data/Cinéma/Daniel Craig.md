@@ -22,6 +22,7 @@ indice_6 :
   - Knives Out
 culture_g_score: 93
 culture_g_justification: "Interprète de James Bond depuis Casino Royale, Daniel Craig est une référence extrêmement rentable dans les quiz de cinéma populaire."
+revue_claude: 2026-12-14
 ---
 ![Image de Daniel Craig](https://upload.wikimedia.org/wikipedia/commons/7/78/Daniel_Craig_McCallum_by_The_Brady_National_Photographic_Art_Gallery.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Interprète de James Bond depuis Casino Royale, Daniel
 
 Quel acteur britannique a incarné [[James Bond]] pour la première fois dans le film [[Casino Royale]] sorti en 2006 ?
 
-Quel acteur né en 1968 a été sélectionné pour jouer le rôle du célèbre détective [[Benoît Blanc]] dans le film [[Knives Out]] sorti en 2019 ?
+Quel acteur né en 1968 incarne le détective privé Benoit Blanc dans [[Knives Out]] (2019) ?
 
 Quel acteur a joué dans le film [[Les Insurgés]] (titre original : [[Defiance]]), un film de 2008 racontant l'histoire des frères [[Bielski]] pendant la [[Seconde Guerre mondiale]] ?
 
@@ -42,3 +43,7 @@ Avant de devenir Bond, il s'est illustré dans des films comme "[[Layer Cake]]" 
 Un fait étonnant à son sujet est qu'il est le premier acteur à avoir brisé la tradition en portant un smoking de couleur bleu nuit au lieu du traditionnel noir dans [[Skyfall]] en 2012, ce qui a marqué un tournant dans le style visuel de la saga. 
 
 Enfin, en 2021, après la sortie de [[No Time to Die]], il devient l'acteur ayant incarné James Bond pendant 15 ans, ce qui est le plus long règne dans l'histoire du personnage, surpassant [[Roger Moore]].
+
+###### Archives questions
+
+Quel acteur né en 1968 a été sélectionné pour jouer le rôle du célèbre détective [[Benoît Blanc]] dans le film [[Knives Out]] sorti en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

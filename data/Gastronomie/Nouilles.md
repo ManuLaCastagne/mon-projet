@@ -1,6 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Aliment mondialement répandu offrant des liens avec les cuisines, les céréales et plusieurs références culturelles."
+revue_claude: 2026-12-14
 ---
 
 

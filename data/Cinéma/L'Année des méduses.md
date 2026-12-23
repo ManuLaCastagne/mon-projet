@@ -29,7 +29,7 @@ revue_claude: 2026-11-24
 ![[Pasted image 20250416133556.png]]
 ###### Questions
 
-Quel film de 1984, que [[Christopher Frank]] adapte de son propre roman, révèle [[Valérie Kaprisky]] sur une plage de la Côte d'Azur ?
+Quel film de 1984, que [[Christopher Frank]] adapte de son propre roman, révèle [[Valérie Kaprisky]] sur une plage de la [[Côte d'Azur]] ?
 
 Pour quel film de 1984 [[Caroline Cellier]] a-t-elle reçu le [[César de la meilleure actrice dans un second rôle]] ?
 
@@ -37,7 +37,7 @@ Pour quel film de 1984 [[Caroline Cellier]] a-t-elle reçu le [[César de la mei
 
 [[L'Année des méduses]] est un film dramatique français réalisé par [[Christopher Frank]] et sorti en 1984. 
 
-Adapté du roman éponyme de [[Christopher Frank]], l'histoire se déroule sur la Côte d'Azur et explore les relations tumultueuses et les jeux de séduction estivaux entre plusieurs personnages, notamment [[Chris]], une jeune femme jouée par [[Valérie Kaprisky]]. 
+Adapté du roman éponyme de [[Christopher Frank]], l'histoire se déroule sur la [[Côte d'Azur]] et explore les relations tumultueuses et les jeux de séduction estivaux entre plusieurs personnages, notamment [[Chris]], une jeune femme jouée par [[Valérie Kaprisky]]. 
 
 Le film a été récompensé par le César du meilleur acteur dans un second rôle en 1985, remis à [[Bernard Giraudeau]] pour son interprétation. 
 

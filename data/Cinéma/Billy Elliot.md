@@ -25,8 +25,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Film marquant du cinéma britannique, exploitable via la danse, la grève des mineurs, Jamie Bell, les BAFTA et la comédie musicale."
 ---
-![Image de Billy Elliot](https://upload.wikimedia.org/wikipedia/commons/e/e1/Billy_Elliot.png)
-
+![[Pasted image 20261208133722.png]]
 ###### Questions
 
 Dans quel film de 2000 un jeune garçon découvre-t-il une passion pour la danse classique en dépit des attentes de sa famille issue d'un milieu ouvrier pendant la grève des mineurs au Royaume-Uni dans les années 1980 ? <!-- score: 6 -->

@@ -35,6 +35,6 @@ Quels équipements, introduits pour la première fois lors des [[Jeux olympiques
 
 ###### Description
 
-Les [[Anneaux]] sont une discipline de gymnastique masculine impressionnante, qui figure aux Jeux olympiques modernes depuis leur réintroduction en [[1896]]. L'un des athlètes les plus emblématiques de cette épreuve est le champion olympique grec [[Ioannis Melissanidis]], né à [[Thessalonique]], qui a séduit le monde avec sa performance.
+Les [[Anneaux]] sont une discipline de gymnastique masculine impressionnante, qui figure aux [[Jeux Olympiques|Jeux olympiques]] modernes depuis leur réintroduction en [[1896]]. L'un des athlètes les plus emblématiques de cette épreuve est le champion olympique grec [[Ioannis Melissanidis]], né à [[Thessalonique]], qui a séduit le monde avec sa performance.
 
 Un fait étonnant concernant les anneaux est que le Roumain [[Dan Grecu]] fut le premier athlète à décrocher une médaille au niveau mondial pour son pays dans cette discipline lors des Championnats du monde de [[1974]], une réalisation marquante pour la gymnastique roumaine. Fait intéressant, les anneaux sont l'une des rares disciplines de gymnastique où une démonstration complète ne repose pas sur le sol, ce qui en fait un défi unique en termes d'équilibre et de force physique.

@@ -32,6 +32,6 @@ La "Citronnelle", connue scientifiquement sous le nom de [[Cymbopogon citratus]]
 
 Elle est originaire des régions tropicales d'Asie du Sud-Est, notamment de [[Malaisie]] et des [[Philippines]], et se reconnaît par ses longues tiges vertes et ses feuilles étroites dégageant une odeur citronnée. 
 
-En langage des fleurs, la citronnelle symbolise la fraîcheur et la vitalité, et elle est également appelée "verveine des Indes", utilisée pour ses propriétés répulsives contre les insectes ou encore en cuisine et infusions pour son goût et son arôme uniques.  
+En langage des fleurs, la citronnelle symbolise la fraîcheur et la vitalité, et elle est également appelée "[[verveine des Indes]]", utilisée pour ses propriétés répulsives contre les insectes ou encore en cuisine et infusions pour son goût et son arôme uniques.  
 
 La floraison de la citronnelle se produit généralement en été, bien qu'elle soit rarement cultivée pour ses fleurs en raison de son attrait aromatique et culinaire supérieur.

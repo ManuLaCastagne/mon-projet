@@ -34,7 +34,7 @@ Quel spécialiste des médias officie sur [[Europe 1]] de 2017 à 2023, après h
 
 ###### Description
 
-[[Philippe Vandel]] est une personnalité française bien connue pour son rôle dans l'univers médiatique, notamment à la télévision et à la radio. En 1990, il rejoint l'équipe de l'émission emblématique "Nulle part ailleurs" sur [[Canal+]], où il se fait rapidement remarquer par ses chroniques originales et son humour mordant. Un fait étonnant à propos de [[Philippe Vandel]] est qu’en 1984, il a décroché le titre de champion de France de jeux de rôle, une activité qui était alors peu médiatisée mais qui souligne son goût pour l'originalité et l'imaginaire. En 2011, il renforce sa présence médiatique en animant l'émission culturelle "Tout et son contraire" sur [[France Info]], démontrant sa capacité à jongler avec talent entre différents formats et supports médiatiques.
+[[Philippe Vandel]] est une personnalité française bien connue pour son rôle dans l'univers médiatique, notamment à la télévision et à la radio. En 1990, il rejoint l'équipe de l'émission emblématique "[[Nulle Part Ailleurs|Nulle part ailleurs]]" sur [[Canal+]], où il se fait rapidement remarquer par ses chroniques originales et son humour mordant. Un fait étonnant à propos de [[Philippe Vandel]] est qu’en 1984, il a décroché le titre de champion de France de jeux de rôle, une activité qui était alors peu médiatisée mais qui souligne son goût pour l'originalité et l'imaginaire. En 2011, il renforce sa présence médiatique en animant l'émission culturelle "Tout et son contraire" sur [[France Info]], démontrant sa capacité à jongler avec talent entre différents formats et supports médiatiques.
 
 ###### Archives questions
 

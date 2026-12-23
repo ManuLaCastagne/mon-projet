@@ -24,17 +24,16 @@ questions:
   - Quelle chaîne de montagne située entre le Tage et le Douro sépare la Nouvelle Castille de la Vieille Castille ?
 culture_g_score: 32
 culture_g_justification: "Massif espagnol d’intérêt régional, peu fréquent dans les quiz généralistes malgré son parc national."
+revue_claude: 2026-12-09
 ---
 ![Image de Sierra de Guadarrama](https://upload.wikimedia.org/wikipedia/commons/d/d9/Ascendiendo_a_Pe%C3%B1alara_con_nieve._Sierra_de_Guadarrama._Espa%C3%B1a._Spain.jpg)
 
 ![[Carte_Sierra de Guadarrama.png]]
 ###### Questions
 
-Quel massif montagneux espagnol a été désigné parc national en 2013 pour protéger ses paysages naturels et sa biodiversité exceptionnelle?
+Quel massif montagneux, partagé entre la communauté de Madrid et la Castille-et-León, est devenu parc national en 2013 ?
 
-Quel lieu est traversé par le célèbre sentier de randonnée [[GR-10]] reliant [[Lisbonne]] à [[Valence]], réputé pour ses vues panoramiques et sa diversité écologique?
-
-Quelle chaîne montagneuse a inspiré de nombreux auteurs espagnols, notamment [[Antonio Machado]], pour ses paysages et ses légendes historiques?
+Quelle chaîne de montagnes espagnole [[Antonio Machado]] a-t-il célébrée dans d'innombrables poèmes ?
 
 ###### Description
 
@@ -45,3 +44,11 @@ Elle s'étend sur environ 80 kilomètres, avec son point culminant, le [[Peñala
 Fait étonnant, en 2013, une grande partie de cette région a été protégée par la création du [[Parc National de la Sierra de Guadarrama]], pour préserver sa biodiversité unique, notamment ses espèces endémiques telles que le papillon madrilène, [[Graellsia isabelae]]. 
 
 Historiquement, la sierra a été une source d'inspiration pour des écrivains tels que [[Miguel de Unamuno]] qui, en 1905, a décrit ses paysages majestueux dans ses œuvres.
+
+###### Archives questions
+
+Quel lieu est traversé par le célèbre sentier de randonnée [[GR-10]] reliant [[Lisbonne]] à [[Valence]], réputé pour ses vues panoramiques et sa diversité écologique? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle chaîne montagneuse a inspiré de nombreux auteurs espagnols, notamment [[Antonio Machado]], pour ses paysages et ses légendes historiques? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel massif montagneux espagnol a été désigné parc national en 2013 pour protéger ses paysages naturels et sa biodiversité exceptionnelle? <!-- cm003 remplacée 2026-11-23 -->

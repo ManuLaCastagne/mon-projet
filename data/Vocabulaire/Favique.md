@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le terme utilisé pour désigner un verre décoré de [[fleurs connues]] ou de [[phénomènes naturels]], réalisé en [[Italie]] à l'époque [[Renaissance]] ?
 
-Comment appelle-t-on un type de poterie ou verre de Murano qui tire son nom d'une altération de "Venezia" ?
+Comment appelle-t-on un type de poterie ou verre de [[Murano]] qui tire son nom d'une altération de "Venezia" ?
 
 Quel nom porte le style inventé par les [[artisans vénitiens]] pour créer une platine de verre historiquement associée à la ville de [[Venise]] ?
 

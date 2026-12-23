@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - Cinéma
   - États-Unis
   - Années_1990
@@ -7,35 +7,33 @@ tags:
 date:
   - 1997/07/02
 debut: 1997
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - Tommy Lee Jones
-indice_2 : 
+indice_2:
   - mémoire effacée
-indice_3 : 
+indice_3:
   - Will Smith
-indice_4 : 
+indice_4:
   - extraterrestres
-indice_5 : 
+indice_5:
   - agents en costume noir
-indice_6 : 
+indice_6:
   - Neuralyzer
 questions:
- - Film américain de 1997 où l'on entend dans la version française la réplique "ah, ils l'ont dit à 'Questions pour un champion' hier soir, attends", je suis le 1er volet d'une série de films. Evoquant la menace constituée par Edgar le cafard, je raconte comment un duo protège...
+  - Film américain de 1997 où l'on entend dans la version française la réplique "ah, ils l'ont dit à 'Questions pour un champion' hier soir, attends", je suis le 1er volet d'une série de films. Evoquant la menace constituée par Edgar le cafard, je raconte comment un duo protège...
 culture_g_score: 92
-culture_g_justification: "Film populaire et immédiatement identifiable, associé à la science-fiction, la comédie, ses acteurs et ses effets spéciaux."
+culture_g_justification: Film populaire et immédiatement identifiable, associé à la science-fiction, la comédie, ses acteurs et ses effets spéciaux.
 revue_claude: 2026-11-23
 ---
 
-![Image de Men in Black](https://upload.wikimedia.org/wikipedia/commons/8/83/Men_In_Black_%28film_franchise%29_logo.svg)
+![[Pasted image 20261209182231.png]]
 
 ###### Questions
 
-Dans quel film sorti en 1997, voit-on les agents J et K protéger la Terre des extraterrestres tout en effaçant la mémoire des témoins avec un dispositif nommé [[Neuralyzer]] ?
-
 Quelle œuvre cinématographique à succès avec [[Will Smith]] et [[Tommy Lee Jones]] a remporté l’Oscar des meilleurs maquillages en 1998 grâce à ses créatures extraterrestres ? <!-- score: 1 -->
 
-Quel film de 1997 met en scène des agents secrets qui effacent la mémoire des témoins d'un éclair de « neuralyzer » ?
+Quel film de 1997 met en scène des agents secrets J et K qui effacent la mémoire des témoins d'un éclair de « neuralyzer » ?
 
 ###### Description
 

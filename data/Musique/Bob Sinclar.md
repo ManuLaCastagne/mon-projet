@@ -40,7 +40,7 @@ Quel DJ a remixé avec [[Raffaella Carrà]] « Far l'amore » en 2011 ?
 
 [[Bob Sinclar]], de son vrai nom [[Christophe Le Friant]], est un DJ et producteur français né en 1969 à [[Bois-Colombes]], connu pour ses contributions majeures à la musique house et sa capacité à faire danser le monde entier. 
 
-Sa carrière prend un tournant décisif en 1998 avec la sortie de l'album "Paradise", qui contient le tube "Gym Tonic", réalisé en collaboration avec [[Thomas Bangalter]] de [[Daft Punk]]. 
+Sa carrière prend un tournant décisif en 1998 avec la sortie de l'album "Paradise", qui contient le tube "[[Gym Tonic]]", réalisé en collaboration avec [[Thomas Bangalter]] de [[Daft Punk]]. 
 
 Un fait étonnant à propos de [[Bob Sinclar]] est qu'il a réalisé le record du set DJ le plus haut du monde, joué en 2017 à 5 500 mètres d'altitude au [[Népal]], sur le camp de base de l'Everest, un exploit hors norme pour un artiste de [[musique électronique]]. 
 

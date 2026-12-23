@@ -27,7 +27,8 @@ culture_g_justification: "Film de braquage très populaire, identifiable par son
 revue_claude: 2026-12-03
 ---
 
-![Image de Ocean's Eleven](https://upload.wikimedia.org/wikipedia/commons/a/a3/OceansElevenTimeline.png)
+![Image de Ocean's Eleven](https://upload.wikimedia.org/wikipedia/commons/4/4c/Pitt_Clooney_Damon.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a3/OceansElevenTimeline.png -->
 
 ###### Questions
 

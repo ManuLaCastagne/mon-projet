@@ -34,7 +34,7 @@ Quel économiste américain a reçu le [[prix Nobel d'économie]] en [[1986]] po
 
 [[James M Buchanan]] est né à [[Murfreesboro]], une ville située dans l'État du Tennessee, le 3 octobre 1919. 
 
-Il est surtout connu pour avoir reçu le prix Nobel d'économie en 1986 pour ses travaux sur la théorie des choix publics, mais peu de gens savent qu'il a également servi pendant la Seconde Guerre mondiale dans la marine des États-Unis. 
+Il est surtout connu pour avoir reçu le prix Nobel d'économie en 1986 pour ses travaux sur la théorie des choix publics, mais peu de gens savent qu'il a également servi pendant la [[Seconde Guerre mondiale]] dans la marine des États-Unis. 
 
 Affectueusement surnommé "le père du New Political Economy", il a cofondé en 1963 le "Public Choice Society" qui a contribué de manière significative à l'établissement de l'économie politique en tant que discipline académique rigoureuse. 
 

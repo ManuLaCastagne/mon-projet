@@ -36,17 +36,17 @@ questions:
 culture_g_score: 97
 culture_g_justification: "Racine est incontournable pour la tragédie classique française et ses œuvres Phèdre, Andromaque et Britannicus reviennent très fréquemment."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-19
 ---
 ![Image de Jean Racine](https://upload.wikimedia.org/wikipedia/commons/d/d5/Jean_racine.jpg)
 
 ###### Questions
 
-Quel dramaturge français, né en 1639, est connu pour avoir écrit la célèbre tragédie [[Phèdre]] publiée en 1677 ?
+Quel dramaturge français, né en 1639, a écrit la tragédie ''[[Phèdre]]'' (1677) ?
 
 Quel grand auteur tragique du classicisme français, élu à l'[[Académie française]] en 1672, est mort en 1699 ?
 
-Quel auteur, célèbre pour ses pièces telles que [[Andromaque (pièce)]] (1667) et [[Britannicus]] (1669), a contribué de manière significative à la popularisation de la tragédie en France au XVIIe siècle ?
+Quel dramaturge, éduqué par les Solitaires de Port-Royal, a écrit ''Andromaque'' (1667) et ''[[Britannicus]]'' (1669) ?
 
 ###### Description
 
@@ -61,6 +61,10 @@ Question : En 1667, quel poète tragique commence sa pièce "[[Andromaque (pièc
 ###### Archives questions
 
 Quel écrivain, membre de l'[[Académie française]] depuis 1673, est décédé en 1699 et était considéré comme l'un des principaux auteurs de la littérature classique française ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel dramaturge français, né en 1639, est connu pour avoir écrit la célèbre tragédie [[Phèdre]] publiée en 1677 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur, célèbre pour ses pièces telles que [[Andromaque (pièce)]] (1667) et [[Britannicus]] (1669), a contribué de manière significative à la popularisation de la tragédie en France au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

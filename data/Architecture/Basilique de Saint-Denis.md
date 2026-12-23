@@ -32,7 +32,7 @@ culture_g_justification: "La basilique de Saint-Denis est essentielle pour le go
 
 Quelle est la première structure à posséder des éléments de [[gothique]] gothique comme les arcs-boutants et les vitraux, terminée en 1144 ?
 
-Quelle église royale, qui a commencé sa construction en 1135, est le lieu de sépulture de presque tous les rois de France depuis [[Dagobert I]] ?
+Quelle église royale, qui a commencé sa construction en 1135, est le lieu de sépulture de presque tous les [[Rois de France|rois de France]] depuis [[Dagobert I]] ?
 
 Quel édifice religieux a été ravagé par les combats de la [[Révolution française]] mais a ensuite été restauré par [[Viollet-le-Duc]] au [[XIX]]e siècle ?
 

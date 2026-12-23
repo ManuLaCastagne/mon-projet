@@ -22,7 +22,8 @@ culture_g_score: 80
 culture_g_justification: "Alter ego et album majeur de David Bowie, régulièrement interrogé via le rock, les personnages scéniques et l’histoire de la musique."
 revue_claude: 2026-11-25
 ---
-![Image de Ziggy Stardust](https://upload.wikimedia.org/wikipedia/commons/2/29/Ziggy_Stardust_black_plaque.jpg)
+![Image de Ziggy Stardust](https://upload.wikimedia.org/wikipedia/commons/e/e6/David_Bowie%2C_as_Ziggy_Stardust%2C_performing_at_the_Santa_Monica_Civic_Auditorium_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/29/Ziggy_Stardust_black_plaque.jpg -->
 
 ###### Questions
 

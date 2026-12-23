@@ -32,7 +32,7 @@ revue_claude: 2026-11-24
 
 Quel acteur irlandais incarne l'agent fédéral Danny Witwer dans « [[Minority Report (film)|Minority Report]] » de [[Steven Spielberg]] ?
 
-Quel acteur a remporté le Golden Globe du meilleur acteur dans une comédie en 2009 pour « [[Bons baisers de Bruges]] » de [[Martin McDonagh]] ?
+Quel acteur a remporté le [[Golden Globe]] du meilleur acteur dans une comédie en 2009 pour « [[Bons baisers de Bruges]] » de [[Martin McDonagh]] ?
 
 Quel acteur irlandais incarne le personnage de [[Percival Graves]] dans le film [[Les Animaux fantastiques]] sorti en 2016 ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle journaliste passe par [[Bloomberg TV]], [[TF1]], [[M6]] et [[Canal+]] avant d'animer « C à vous » puis le 20 heures de France 2 ?
+Quelle journaliste passe par [[Bloomberg TV]], [[TF1]], [[M6]] et [[Canal+]] avant d'animer « [[C à vous]] » puis le 20 heures de France 2 ?
 
 Qui succède en 2013 à [[Alessandra Sublet]] à la tête de « [[C à vous]] » ?
 

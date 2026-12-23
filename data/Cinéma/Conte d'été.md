@@ -31,7 +31,7 @@ culture_g_justification: "Film reconnu d'Éric Rohmer et des Contes des quatre s
 
 Quelle œuvre cinématographique, réalisée par [[Éric Rohmer]], fait partie de la série des [[Contes des quatre saisons]] sortie en 1996 ?
 
-Quel film mêlant romance et vacances estivales met en scène le personnage de [[Gaspard]] et a été présenté au Festival de Cannes en 1996 ? <!-- score: 4 -->
+Quel film mêlant romance et vacances estivales met en scène le personnage de [[Gaspard]] et a été présenté au [[Festival de Cannes]] en 1996 ? <!-- score: 4 -->
 
 Quel long-métrage français, incluant une exploration des choix amoureux, a pour cadre principal la ville de [[Dinard]] pendant l'été ?
 
@@ -43,4 +43,4 @@ Il fait partie de la série de films appelée [[Contes des quatre saisons]], dan
 
 L'histoire suit [[Gaspard]], un jeune homme en vacances à [[Dinard]], en Bretagne, qui se retrouve pris dans un triangle amoureux avec trois femmes. 
 
-[[Conte d'été]] a été présenté dans la section [[Un Certain Regard]] au Festival de Cannes en 1996, une preuve de la reconnaissance du talent de [[Rohmer]] dans le cinéma d'auteur.
+[[Conte d'été]] a été présenté dans la section [[Un Certain Regard]] au [[Festival de Cannes]] en 1996, une preuve de la reconnaissance du talent de [[Rohmer]] dans le cinéma d'auteur.

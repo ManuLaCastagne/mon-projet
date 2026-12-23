@@ -46,7 +46,7 @@ Fait surprenant, il a choisi de publier sous un pseudonyme féminin pour contour
 
 Parmi ses œuvres les plus marquantes, on trouve le roman "L'Attentat", qui a même été adapté au cinéma, et qui a reçu le prestigieux Prix des Libraires en 2006. 
 
-En 2008, [[Yasmina Khadra]] a reçu les insignes de Chevalier de la Légion d'honneur en France, soulignant son impact significatif sur la littérature francophone.
+En 2008, [[Yasmina Khadra]] a reçu les insignes de [[Chevalier de la Légion d'honneur]] en France, soulignant son impact significatif sur la littérature francophone.
 
 ###### Archives questions
 

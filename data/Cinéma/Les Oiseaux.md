@@ -20,8 +20,9 @@ indice_6 :
   - thriller aviaire
 culture_g_score: 84
 culture_g_justification: "Grand classique d’Hitchcock, fréquemment interrogé par son réalisateur, Tippi Hedren, Daphne du Maurier et son intrigue fantastique."
+revue_claude: 2026-12-14
 ---
-![Image de Les Oiseaux](https://upload.wikimedia.org/wikipedia/commons/9/95/206_Pourquoi_les_oiseaux_chantent.jpg)
+![[Pasted image 20261209182442.png]]
 
 ###### Questions
 

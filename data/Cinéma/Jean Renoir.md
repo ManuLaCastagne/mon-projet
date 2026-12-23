@@ -22,7 +22,8 @@ culture_g_score: 100
 culture_g_justification: "Auteur de La Grande Illusion et de La Règle du jeu, figure fondamentale du cinéma mondial et de l’histoire culturelle française."
 revue_claude: 2026-12-03
 ---
-![Image de Jean Renoir](https://upload.wikimedia.org/wikipedia/commons/e/e5/Gabrielle_et_Jean%2C_by_Pierre-Auguste_Renoir%2C_from_C2RMF_cropped.jpg)
+![Image de Jean Renoir](https://upload.wikimedia.org/wikipedia/commons/d/da/Jean_Renoir_%281959%29_%28cropped%29.tif)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/e5/Gabrielle_et_Jean%2C_by_Pierre-Auguste_Renoir%2C_from_C2RMF_cropped.jpg -->
 
 ###### Questions
 
@@ -30,7 +31,7 @@ Quel cinéaste français, fils d'un célèbre peintre impressionniste, a réalis
 
 Quel réalisateur français a signé « La Grande Illusion » en 1937 ?
 
-Quel cinéaste français, mort à Beverly Hills en 1979, a tourné à Hollywood dans les années 1940 ?
+Quel cinéaste français, mort à [[Beverly Hills]] en 1979, a tourné à Hollywood dans les années 1940 ?
 
 ###### Description
 

@@ -38,7 +38,7 @@ Quelle actrice a été révélée à 15 ans par [[Maurice Pialat]] dans « [[À 
 
 ###### Description
 
-[[Sandrine Bonnaire]] est une actrice française renommée, née le 31 mai 1967 à [[Gannat]]. Elle a été révélée au grand public en 1983 grâce à son rôle dans le film « [[À nos amours]] » de [[Maurice Pialat]], pour lequel elle a remporté le César du meilleur espoir féminin en 1984. En 1986, elle obtient le César de la meilleure actrice pour sa performance dans « [[Sans toit ni loi]] », réalisé par [[Agnès Varda]]. [[Bonnaire]] a également été membre du jury du Festival de Cannes en 1998, ce qui souligne son influence et son prestige dans le monde du cinéma.
+[[Sandrine Bonnaire]] est une actrice française renommée, née le 31 mai 1967 à [[Gannat]]. Elle a été révélée au grand public en 1983 grâce à son rôle dans le film « [[À nos amours]] » de [[Maurice Pialat]], pour lequel elle a remporté le César du meilleur espoir féminin en 1984. En 1986, elle obtient le César de la meilleure actrice pour sa performance dans « [[Sans toit ni loi]] », réalisé par [[Agnès Varda]]. [[Bonnaire]] a également été membre du jury du [[Festival de Cannes]] en 1998, ce qui souligne son influence et son prestige dans le monde du cinéma.
 
 ###### Archives questions
 

@@ -27,7 +27,7 @@ culture_g_justification: "Grande championne de ski alpin, régulièrement citée
 
 ###### Questions
 
-Quel est le nom de la skieuse alpine américaine qui a remporté la médaille d'or en descente aux Jeux olympiques à [[Vancouver 2010]] ?
+Quel est le nom de la skieuse alpine américaine qui a remporté la médaille d'or en descente aux [[Jeux Olympiques|Jeux olympiques]] à [[Vancouver 2010]] ?
 
 Quelle athlète a établi le record du plus grand nombre de victoires en Coupe du monde de ski alpin féminin en [[2015]] en Super G, dépassant ainsi le précédent record de [[Annemarie Moser-Pröll]] ? <!-- score: 4 -->
 

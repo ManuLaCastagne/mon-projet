@@ -20,7 +20,7 @@ indice_6 :
   - École de Saint-Victor
 culture_g_score: 27
 culture_g_justification: "Érudit médiéval important dans l’histoire de l’éducation chrétienne, mais très rarement mobilisé hors des questions spécialisées."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-14
 ---
 ![Image de Hugues de Saint-Victor](https://upload.wikimedia.org/wikipedia/commons/e/eb/Hugues_de_Saint-Victor_%28mignature_anglaise_anonyme%2C_XIIIe_si%C3%A8cle%29.png)
 
@@ -28,9 +28,9 @@ revue_claude: 2026-12-07
 
 Quel théologien du XIIe siècle, auteur du « Didascalicon », a dirigé à partir de 1133 l'école d'une abbaye parisienne ?
 
-Quel érudit médiéval, souvent considéré comme un précurseur de l'humanisme pour sa classification des connaissances, a écrit le traité [[Didascalicon]], une œuvre achevée vers [[1127]] ?
+Quel philosophe médiéval est représenté rédigeant le ''Didascalicon'' sur un parchemin conservé à Leyde ?
 
-Quel intellectuel influent de l'époque médiévale, né vers [[1096]] et mort en [[1141]], a contribué significativement à l'éducation scolastique et est connu pour avoir fait une distinction claire entre la connaissance théologique et la connaissance scientifique ?
+Quel théologien mystique, né en 1096 au manoir de Hartingham en Saxe, mourut le 11 février 1141 ?
 
 ###### Description
 
@@ -45,3 +45,7 @@ Un fait étonnant à propos de lui est qu'il est souvent surnommé le "second [[
 ###### Archives questions
 
 Quel théologien et philosophe du XIIe siècle, célèbre pour ses travaux sur l'encadrement des arts libéraux dans une perspective chrétienne, a enseigné à l'[[Abbaye de Saint-Victor]] à partir de [[1133]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel érudit médiéval, souvent considéré comme un précurseur de l'humanisme pour sa classification des connaissances, a écrit le traité [[Didascalicon]], une œuvre achevée vers [[1127]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel intellectuel influent de l'époque médiévale, né vers [[1096]] et mort en [[1141]], a contribué significativement à l'éducation scolastique et est connu pour avoir fait une distinction claire entre la connaissance théologique et la connaissance scientifique ? <!-- cm003 remplacée 2026-11-23 -->

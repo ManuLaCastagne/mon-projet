@@ -30,11 +30,11 @@ Dans quel film de 2013, réalisé par [[Hirokazu Kore-eda]], une découverte à 
 
 Dans quel long métrage, la performance des acteurs [[Masaharu Fukuyama]] et [[Machiko Ono]] explore-t-elle les thèmes de la paternité et des liens familiaux et de l'échange d'enfants à la naissance ?
 
-Quel film a remporté le [[Prix du Jury]] au Festival de Cannes en 2013 pour sa réflexion émotive sur la valeur de la biologie face à l'éducation ? <!-- score: 4 -->
+Quel film a remporté le [[Prix du Jury]] au [[Festival de Cannes]] en 2013 pour sa réflexion émotive sur la valeur de la biologie face à l'éducation ? <!-- score: 4 -->
 
 ###### Description
 
-Tel père, tel fils (そして父になる, Soshite chichi ni naru?) est un film japonais réalisé par Hirokazu Kore-eda, sorti en 2013.
+Tel père, tel fils (そして父になる, Soshite chichi ni naru?) est un film japonais réalisé par [[Hirokazu Kore-eda]], sorti en 2013.
 
 Un architecte et sa femme apprennent que leur fils de six ans a été interverti avec un autre à la naissance. L'hôpital leur fait rencontrer la famille de leur enfant biologique, d'un milieu plus modeste. 
 

@@ -32,7 +32,7 @@ Quel opéra bouffe, sur un livret d'[[Henri Meilhac]] et [[Ludovic Halévy]], me
 
 ###### Description
 
-[[La Belle Hélène]] est une opérette bouffe composée par [[Jacques Offenbach]] et créée en [[Paris]] en 1864. L'œuvre s'inspire de la légende de la guerre de Troie, centrée sur la figure d'[[Hélène]] de [[Troie]], à l'époque de son règne présumé, et se déroule dans un cadre satirique et humoristique qui était novateur pour l'époque.
+[[La Belle Hélène]] est une opérette bouffe composée par [[Jacques Offenbach]] et créée en [[Paris]] en 1864. L'œuvre s'inspire de la légende de la [[guerre de Troie]], centrée sur la figure d'[[Hélène]] de [[Troie]], à l'époque de son règne présumé, et se déroule dans un cadre satirique et humoristique qui était novateur pour l'époque.
 
 Peu de gens savent que le succès ridicule et durable de l'opérette a amené à des parodies et à des productions dans le monde entier, alors que [[Offenbach]] avait développé l'opérette en à peine quatre mois, ce qui constitue un véritable exploit créatif.
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle émission présentée par Pierre Tchernia et Jacques Rouland, lancée en 1967 sur l'ORTF, était consacrée au septième art ?
+Quelle émission présentée par [[Pierre Tchernia]] et Jacques Rouland, lancée en 1967 sur l'ORTF, était consacrée au septième art ?
 
 ###### Description
 
@@ -41,3 +41,5 @@ Quelle émission française, créée en 1965, mettait au défi les spectateurs e
 Quel programme télévisé, présenté à un moment par [[Pierre Tchernia]], a proposé des épreuves allant des quiz de connaissances sur [[l'histoire du cinéma]] à la reconnaissance d'extraits de films, et a duré jusqu'en 1980 ? <!-- cm003 archivée 2026-11-23 -->
 
 Quel célèbre jeu télévisé français, ayant eu des rediffusions proposées par [[Antoine de Caunes]] dans les années 1990, a permis de découvrir ou revisiter des classiques du [[7ème art]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle ancienne émission consacrée au cinéma a été présentée dès 1967 par [[Pierre Tchernia]] et Jacques Rouland? <!-- fusion 2026-12-22 : reprise de « Monsieur Cinéma », écartée à la main -->

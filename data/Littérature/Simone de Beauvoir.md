@@ -43,7 +43,7 @@ Quelle philosophe a publié en 1949 l'essai « [[Le Deuxième Sexe]] », texte f
 
 Elle est surtout connue pour son ouvrage phare, [[Le Deuxième Sexe]], publié en 1949, qui est considéré comme une œuvre fondatrice du féminisme contemporain.  
 
-Un fait étonnant à propos de Simone de Beauvoir est qu’elle a été la première femme à obtenir un diplôme de philosophie à la [[Sorbonne]], en 1929, la même année où elle rencontre [[Jean-Paul Sartre]], avec qui elle partagea une longue et célèbre relation intellectuelle et amoureuse.  
+Un fait étonnant à propos de Simone de Beauvoir est qu’elle a été la [[première femme]] à obtenir un diplôme de philosophie à la [[Sorbonne]], en 1929, la même année où elle rencontre [[Jean-Paul Sartre]], avec qui elle partagea une longue et célèbre relation intellectuelle et amoureuse.  
 
 Peu de gens savent qu’elle a également reçu le titre de docteur honoris causa de l'[[Université de Cambridge]] en 1975, une distinction rarement décernée à un auteur féminin à l'époque.
 

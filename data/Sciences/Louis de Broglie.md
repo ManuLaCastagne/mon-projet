@@ -31,7 +31,7 @@ Quel physicien français, récipiendaire du prix Nobel de physique en [[1929]], 
 
 Quel scientifique a proposé, en [[1924]], que les particules peuvent avoir des propriétés ondulatoires, ce qui a révolutionné notre compréhension de la mécanique quantique ? <!-- score: 6 -->
 
-Quel membre de l'Académie des sciences et de l'Académie française a introduit le concept de la longueur d'onde associée à une particule de matière en [[1924]] ?
+Quel membre de l'Académie des sciences et de l'[[Académie française]] a introduit le concept de la longueur d'onde associée à une particule de matière en [[1924]] ?
 
 ###### Description
 

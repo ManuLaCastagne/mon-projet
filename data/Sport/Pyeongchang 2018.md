@@ -32,6 +32,6 @@ Quelle ville coréenne a accueilli les JO d'hiver 20 ans après [[Séoul 1988]] 
 
 Les [[Jeux olympiques d'hiver de 2018]] se sont déroulés à [[Pyeongchang]], en [[Corée du Sud]], du 9 au 25 février 2018. 
 
-C'était la première fois que la Corée du Sud organisait des Jeux olympiques d'hiver, après avoir accueilli les Jeux d'été à [[Séoul]] en 1988. 
+C'était la première fois que la Corée du Sud organisait des [[Jeux olympiques d'hiver]], après avoir accueilli les Jeux d'été à [[Séoul]] en 1988. 
 
 Un total de 92 nations ont participé, marquant la première participation de pays comme la [[Malaisie]] et [[Singapour]]. L'événement a été particulièrement mémorable pour la participation de la délégation conjointe des [[Corée du Sud]] et [[Corée du Nord]] sous une même bannière lors de la cérémonie d'ouverture.

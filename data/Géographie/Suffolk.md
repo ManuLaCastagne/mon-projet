@@ -22,16 +22,15 @@ indice_6:
   - Sutton Hoo
 culture_g_score: 40
 culture_g_justification: "Comté anglais réel mais secondaire, dont les références culturelles et historiques restent assez limitées."
+revue_claude: 2026-12-09
 ---
 ![[Carte_Suffolk.png]]
 
 ###### Questions
 
-Quel est le comté d'[[Angleterre]] qui abrite la ville de [[Bury St Edmunds]], où la première [[Magna Carta]] a été rédigée en [[1214]] ? <!-- score: 4 -->
+Dans quel comté anglais se trouve le site de Sutton Hoo, sépulture royale anglo-saxonne sur un navire ?
 
-Dans quel comté britannique trouve-t-on le village de [[Flatford]], immortalisé dans les peintures de [[John Constable]] au début du [[19e siècle]] ?
-
-Quel comté d'[[Angleterre]] est connu pour la station balnéaire de [[Southwold]], qui a inspiré certaines œuvres de l'auteur [[George Orwell]] au cours des [[années 1930]] ?
+Dans quel comté de l'Est-Anglie se trouvent Ipswich, son chef-lieu, et Lowestoft ?
 
 ###### Description
 
@@ -42,3 +41,11 @@ Ce comté abrite la célèbre ville de [[Bury St Edmunds]], qui présente les ru
 [[Suffolk]] est également connu pour sa contribution à l'art, notamment à travers le village de [[Flatford]], célébré dans les paysages peints par [[John Constable]] au début du XIXe siècle. [[Thomas Gainsborough]] a également peint une vue de son Suffolk en 1746.
 
 Fait étonnant : [[Blythburgh]], un village de [[Suffolk]], détient le record du plus grand nombre de personnes impliquées dans une épreuve d'équilibre sur un dôme, avec 50 participants simultanés en [[2008]].
+
+###### Archives questions
+
+Quel comté d'[[Angleterre]] est connu pour la station balnéaire de [[Southwold]], qui a inspiré certaines œuvres de l'auteur [[George Orwell]] au cours des [[années 1930]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel est le comté d'[[Angleterre]] qui abrite la ville de [[Bury St Edmunds]], où la première [[Magna Carta]] a été rédigée en [[1214]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel comté britannique trouve-t-on le village de [[Flatford]], immortalisé dans les peintures de [[John Constable]] au début du [[19e siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

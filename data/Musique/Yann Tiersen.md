@@ -24,6 +24,7 @@ questions:
  - En 2016, sur l'album "Eusa", nom breton de l'île d'Ouessant, quel chanteur et musicien finistérien...
 culture_g_score: 80
 culture_g_justification: "Compositeur français très identifié à Amélie Poulain, mais aussi à Good Bye Lenin! et à une approche instrumentale singulière."
+revue_claude: 2026-12-19
 ---
 ![Image de Yann Tiersen](https://upload.wikimedia.org/wikipedia/commons/8/89/Yann_Tiersen_4_2.png)
 
@@ -33,7 +34,7 @@ culture_g_justification: "Compositeur français très identifié à Amélie Poul
 
 Quel compositeur breton a réalisé la bande originale du film [[Le Fabuleux Destin d'Amélie Poulain]] en 2001 ?
 
-Quel artiste, célèbre pour sa capacité à jouer de nombreux instruments lors de ses concerts, est né sur l'île d'[[Ouessant]] en 1970 ?
+Quel compositeur né à [[Brest]] en 1970 a passé ses vacances d'enfance sur l'[[île d'Ouessant]], où il a enregistré l'album ''Infinity'' (2014) ?
 
 Quel musicien, connu pour ses influences mêlant rock, musique classique et folk, a composé la bande originale du film [[Good Bye Lenin!]] en 2003 ?
 
@@ -46,3 +47,7 @@ En 1995, il a sorti son premier album, "[[La Valse des monstres]]", qui a imméd
 Un fait étonnant concernant [[Yann Tiersen]] est qu'il joue non seulement du piano et du violon, mais aussi d'instruments moins conventionnels comme le [[toy piano]] et le [[xylophone]], ce qui lui permet de créer des ambiances sonores uniques. 
 
 En 2019, il a ouvert un centre d'art et de musique sur l'île d'Ouessant, où il vit, soulignant son engagement envers la créativité et la communauté locale.
+
+###### Archives questions
+
+Quel artiste, célèbre pour sa capacité à jouer de nombreux instruments lors de ses concerts, est né sur l'île d'[[Ouessant]] en 1970 ? <!-- cm003 remplacée 2026-11-23 -->

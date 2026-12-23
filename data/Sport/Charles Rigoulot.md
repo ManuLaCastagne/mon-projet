@@ -37,7 +37,7 @@ Quel sportif est devenu célèbre non seulement pour ses performances en haltér
 
 [[Charles Rigoulot]], né le 3 novembre 1903 à [[Le Vésinet]], a marqué l'histoire du sport en tant qu'haltérophile et coureur automobile. 
 
-Il a remporté la médaille d'or aux Jeux olympiques d'été de [[Paris]] en 1924, établissant un record du monde avec un total de 362,5 kg soulevés dans la catégorie poids mi-lourds. 
+Il a remporté la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] d'été de [[Paris]] en 1924, établissant un record du monde avec un total de 362,5 kg soulevés dans la catégorie poids mi-lourds. 
 
 Un fait étonnant concernant Rigoulot est qu’en 1930, il a défié une équipe de chemin de fer en restriccion, réussissant à plier les barres de fer d'une prison, ce qui lui a valu une renommée inattendue et le titre de "l'homme le plus fort du monde". 
 

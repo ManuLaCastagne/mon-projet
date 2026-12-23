@@ -35,7 +35,7 @@ Quel mélange sacré est traditionnellement préparé le [[Jeudi Saint]] dans la
 
 ###### Description
 
-Le [[Saint Chrême]] est une huile sacrée utilisée dans plusieurs sacrements et rites de l'Église catholique, tel le baptême, la confirmation et l'ordination. Traditionnellement consacré par un évêque, ce mélange d'huile d'olive et de baume est bénit chaque année lors de la messe chrismale durant la [[Semaine Sainte]], une cérémonie généralement datée du jeudi ou du plus tard le vendredi précédant le dimanche de Pâques.
+Le [[Saint Chrême]] est une huile sacrée utilisée dans plusieurs sacrements et rites de l'[[Église catholique]], tel le baptême, la confirmation et l'ordination. Traditionnellement consacré par un évêque, ce mélange d'huile d'olive et de baume est bénit chaque année lors de la messe chrismale durant la [[Semaine Sainte]], une cérémonie généralement datée du jeudi ou du plus tard le vendredi précédant le dimanche de Pâques.
 
 Un fait étonnant à noter est que, selon certains textes historiques, des traces de l'usage du chrême remontent à l'an 300, presque 200 ans avant le [[Concile de Nicée]] en 325, indiquant son importance très ancienne dans le rite chrétien.
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Le 1er mai 1967, quelle jeune femme, rencontrée lors de son service militaire en Allemagne, Elvis Presley épouse-t-il à Las Vegas? <!-- score: 3 -->
+Le 1er mai 1967, quelle jeune femme, rencontrée lors de son service militaire en Allemagne, [[Elvis Presley]] épouse-t-il à [[Las Vegas]]? <!-- score: 3 -->
 
 Avec qui [[Elvis Presley]] s'est-il marié en 1967, suscitant une attention médiatique majeure ?
 

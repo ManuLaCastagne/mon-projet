@@ -27,7 +27,7 @@ culture_g_justification: "Terme théologique précis, utile surtout pour les que
 
 ###### Questions
 
-Quel domaine théologique, officiellement reconnu par l’Église catholique lors du Concile d'Éphèse en [[431]], est consacré à l'étude de la place et du rôle de [[Marie]] dans le plan divin ? <!-- score: 6 -->
+Quel domaine théologique, officiellement reconnu par l’[[Église catholique]] lors du Concile d'Éphèse en [[431]], est consacré à l'étude de la place et du rôle de [[Marie]] dans le plan divin ? <!-- score: 6 -->
 
 Quelle branche spécialisée de la théologie a été consolidée par l'encyclique mariale [[Ad Caeli Reginam]] publiée par le [[Pape Pie XII]] en [[1954]] ? 
 
@@ -35,4 +35,4 @@ Quel est le terme désignant l’étude des dogmes liés à [[Marie]], tels que 
 
 ###### Description
 
-La [[Mariologie]] est une branche de la théologie chrétienne qui étudie la personne, la vie et le rôle de [[Marie (mère de Jésus)]] dans le plan de salut de Dieu. Maison d'importante vénération mariale, la ville de [[Ephèse]] est légendairement considérée comme le lieu de la dormition de Marie, bien que ce ne soit pas officiellement reconnu. Il est surprenant de savoir que la véritable systématisation de la [[Mariologie]] ne s'est formalisée qu'au 20ème siècle, lors des conciles œcuméniques et publications papales. Le dogme de l'Immaculée Conception, proclamé par le pape [[Pie IX]] en 1854, est souvent perçu comme une étape clé qui a stimulé les études mariologiques à travers le monde.
+La [[Mariologie]] est une branche de la théologie chrétienne qui étudie la personne, la vie et le rôle de [[Marie (mère de Jésus)]] dans le plan de salut de Dieu. Maison d'importante vénération mariale, la ville de [[Ephèse]] est légendairement considérée comme le lieu de la dormition de Marie, bien que ce ne soit pas officiellement reconnu. Il est surprenant de savoir que la véritable systématisation de la [[Mariologie]] ne s'est formalisée qu'au 20ème siècle, lors des conciles œcuméniques et publications papales. Le dogme de l'[[Immaculée Conception]], proclamé par le pape [[Pie IX]] en 1854, est souvent perçu comme une étape clé qui a stimulé les études mariologiques à travers le monde.

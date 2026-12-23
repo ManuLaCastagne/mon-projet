@@ -37,7 +37,7 @@ Qui a été élue nageuse française de l'année à plusieurs reprises durant le
 
 [[Catherine Plewinski]] est une ancienne nageuse française spécialisée dans les épreuves de sprint en nage libre et papillon, née à [[Courrières]], une ville du nord de la France, le 12 juillet [[1968]]. 
 
-Elle a marqué l'histoire de la natation française en devenant la première femme à remporter une médaille olympique dans ce sport pour la France depuis [[Christine Caron]] en 1964, en décrochant le bronze au 100 m papillon aux Jeux olympiques de [[Séoul]] en [[1988]]. 
+Elle a marqué l'histoire de la natation française en devenant la [[première femme]] à remporter une médaille olympique dans ce sport pour la France depuis [[Christine Caron]] en 1964, en décrochant le bronze au 100 m papillon aux [[Jeux Olympiques|Jeux olympiques]] de [[Séoul]] en [[1988]]. 
 
 Un fait étonnant à propos de [[Catherine Plewinski]] est sa capacité à rebondir après des contre-performances : aux Jeux olympiques de [[Barcelone]] en [[1992]], elle a réussi à remporter deux médailles de bronze malgré une préparation difficile. 
 

@@ -31,7 +31,7 @@ revue_claude: 2026-11-25
 
 Quel musicien tient le rôle principal du film « [[Purple Rain]] » en 1984 ?
 
-Quel musicien et chanteur, né le 7 juin 1958 à [[Minneapolis]] et disparu à l'âge de 57 ans, s'est également fait appeler Love Symbol?
+Quel musicien et chanteur, né le 7 juin 1958 à [[Minneapolis]] et disparu à l'âge de 57 ans, s'est également fait appeler [[Love Symbol]]?
 
 Quel artiste a remplacé en 1993 son nom de scène par un symbole imprononçable ?
 

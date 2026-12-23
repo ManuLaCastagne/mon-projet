@@ -20,16 +20,15 @@ indice_6 :
   - France Inter
 culture_g_score: 63
 culture_g_justification: "Figure importante de la radio et de la télévision françaises, exploitable à travers plusieurs émissions emblématiques et le journalisme culturel."
+revue_claude: 2026-12-10
 ---
 ![Image de Jacques Chancel](https://upload.wikimedia.org/wikipedia/commons/3/33/Jacques_Chancel.jpg)
 
 ###### Questions
 
-Quel célèbre journaliste a créé l'émission télévisée [[Radioscopie]] diffusée pour la première fois sur [[France Inter]] en [[1968]] ?
+Quel journaliste crée en 1968 sur [[France Inter]] l'émission de radio « Radioscopie » ?
 
 Quel écrivain et producteur a présenté l'émission emblématique [[Le Grand Échiquier]] à partir de [[1972]] sur [[Antenne 2]] ?
-
-Quel homme de médias français a énoncé l'expression célèbre « Chapeau l’artiste » lors de ses interviews avec des personnalités du monde culturel ?
 
 ###### Description
 
@@ -40,3 +39,9 @@ Fait étonnant, il détient le record du plus grand nombre d'interviews radiopho
 [[Jacques Chancel]] a également marqué le PAF (Paysage Audiovisuel Français) avec l'émission "Le Grand Échiquier", qui a été diffusée pour la première fois en [[1972]] sur [[ORTF]], puis sur [[Antenne 2]], jusqu'en [[Culture générale/1989]]. 
 
 Outre ses contributions à la télévision, [[Chancel]] a été un auteur prolifique, ayant écrit plusieurs ouvrages, dont certains retracent ses années d'entretiens et offrent un aperçu unique du parcours des personnalités les plus marquantes du XXe siècle.
+
+###### Archives questions
+
+Quel célèbre journaliste a créé l'émission télévisée [[Radioscopie]] diffusée pour la première fois sur [[France Inter]] en [[1968]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel homme de médias français a énoncé l'expression célèbre « Chapeau l’artiste » lors de ses interviews avec des personnalités du monde culturel ? <!-- cm003 archivée 2026-11-23 -->

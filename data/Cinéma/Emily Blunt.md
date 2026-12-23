@@ -32,7 +32,7 @@ Quelle actrice joue la première assistante tyrannisée par [[Meryl Streep]] dan
 
 Quelle actrice combat des extraterrestres aux côtés de [[Tom Cruise]] dans [[Edge of Tomorrow]] (2014), film de boucle temporelle ?
 
-Quelle actrice britannique remporte en 2007 un Golden Globe pour le téléfilm [[Gideon's Daughter]] ?
+Quelle actrice britannique remporte en 2007 un [[Golden Globe]] pour le téléfilm [[Gideon's Daughter]] ?
 
 ###### Description
 

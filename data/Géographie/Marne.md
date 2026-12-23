@@ -43,7 +43,7 @@ Dans quel département se trouvent [[Reims]] et [[Épernay]] ?
 
 Le département de la [[Géographie/Marne]], situé dans la région [[Grand Est]] de la France, est connu pour être une terre viticole, où l'on produit le célèbre [[Champagne]] depuis le XVIIe siècle. 
 
-La ville de [[Reims]], surnommée la cité des sacres, a été le théâtre du couronnement de nombreux rois de France, dont [[Charles VII]] en 1429. 
+La ville de [[Reims]], surnommée la cité des sacres, a été le théâtre du couronnement de nombreux [[Rois de France|rois de France]], dont [[Charles VII]] en 1429. 
 
 Un fait étonnant à propos de la Marne est sa possession de la [[Montagne de Reims]], où se trouve le point culminant du département à 288 mètres, un record relativement modeste qui défie les attentes pour un pays connu pour ses montagnes comme les [[Alpes]] ou les [[Pyrénées]]. 
 

@@ -27,15 +27,15 @@ culture_g_justification: "Pionnière des courses hippiques féminines en France,
 
 ###### Questions
 
-Quel jockey de [[courses hippiques]] est devenu connu en [[France]] pour être la première femme à remporter une course à l'[[hippodrome de Longchamp]] en [[1984]] ?
+Quel jockey de [[courses hippiques]] est devenu connu en [[France]] pour être la [[première femme]] à remporter une course à l'[[hippodrome de Longchamp]] en [[1984]] ?
 
-Quelle ancienne cavalière a fait la une des médias en [[1985]] après être devenue la première femme à gagner le [[Grand Prix]] de [[Compiègne]] ?
+Quelle ancienne cavalière a fait la une des médias en [[1985]] après être devenue la [[première femme]] à gagner le [[Grand Prix]] de [[Compiègne]] ?
 
 Quel personnage médiatique a participé à l'[[émission de télé-réalité]] française "[[La Ferme Célébrités]]" en [[2004]] en tant que candidate ?
 
 ###### Description
 
-[[Darie Boutboul]], née le 20 septembre 1954 à [[Paris]], est une jockey française célèbre pour avoir marqué l'histoire des courses hippiques en devenant la première femme à triompher dans une course de groupe en France. 
+[[Darie Boutboul]], née le 20 septembre 1954 à [[Paris]], est une jockey française célèbre pour avoir marqué l'histoire des courses hippiques en devenant la [[première femme]] à triompher dans une course de groupe en France. 
 
 Elle a remporté cet exploit le 14 novembre 1984, lors du prix d'Automne à [[Auteuil]], entrant ainsi dans les annales du sport hippique comme une pionnière. 
 

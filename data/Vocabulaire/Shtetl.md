@@ -31,7 +31,7 @@ Comment appelle-t-on les villages qui étaient des centres de la culture [[yiddi
 
 Le mot "Shtetl" désigne une petite ville ou un village avec une importante communauté dans la [[religion juive]], typiquement situé en [[Europe de l'Est]], notamment en [[Pologne]], [[Lituanie]] et [[Ukraine]]. 
 
-Ces communautés ont prospéré avant la Seconde Guerre mondiale, offrant un aperçu unique des traditions et de la vie juive en [[Ashkénaze]]. 
+Ces communautés ont prospéré avant la [[Seconde Guerre mondiale]], offrant un aperçu unique des traditions et de la vie juive en [[Ashkénaze]]. 
 
 Les [[shtetls]] ont souvent été immortalisés dans la littérature yiddish, notamment dans les œuvres de [[Sholem Aleichem]], qui inspira les célèbres histoires à la base de la comédie musicale "[[Un violon sur le toit]]". 
 

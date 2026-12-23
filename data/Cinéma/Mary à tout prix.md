@@ -24,16 +24,17 @@ questions:
  - En 1998, dans quel film incarne-t-il Ted qui essaie de retrouver son amour de jeunesse ?
 culture_g_score: 64
 culture_g_justification: "Comédie américaine connue pour ses scènes cultes, ses acteurs et les frères Farrelly, sans constituer un grand classique incontournable."
+revue_claude: 2026-12-16
 ---
 ![Image de Mary à tout prix](https://upload.wikimedia.org/wikipedia/commons/0/09/Estampes_historiques_1500-1670_-_catalogue_%C3%A0_prix_marqu%C3%A9s_%28IA_estampeshistoriq00fred%29.pdf)
 
 ###### Questions
 
-Dans quel film de 1998 les personnages de [[Ben Stiller]] et [[Cameron Diaz]] se retrouvent-ils dans des situations hilarantes impliquant des incidents capillaires ?
+Dans quel film de 1998 Ted ([[Ben Stiller]]) cherche-t-il à retrouver la fille dont il était amoureux au lycée, jouée par [[Cameron Diaz]] ?
 
-Quel film des [[frères Farrelly]], sorti en 1998, est célèbre pour une scène où le personnage principal se coince dans une fermeture éclair ?
+Dans quel film de 1998 Ted, venu chercher sa cavalière pour le bal du lycée, est-il victime d'un accident de braguette ?
 
-Quel film a popularisé la chanson "[[Everything She Does Is Magic]]" dans une scène marquante de poursuite amoureuse en 1998 ?
+Quelle comédie romantique de 1998 est le plus grand succès commercial des [[frères Farrelly]] ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Quel film a popularisé la chanson "[[Everything She Does Is Magic]]" dans une s
 Une scène mémorable inclut une situation cocasse impliquant un gel coiffant non conventionnel, qui est devenue emblématique de l'humour des [[Farrelly Brothers]]. 
 
 Bien qu'il ait divisé la critique, le film a été un succès au box-office, amassant plus de 369 millions de dollars à l'échelle mondiale.
+
+###### Archives questions
+
+Quel film des [[frères Farrelly]], sorti en 1998, est célèbre pour une scène où le personnage principal se coince dans une fermeture éclair ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de 1998 les personnages de [[Ben Stiller]] et [[Cameron Diaz]] se retrouvent-ils dans des situations hilarantes impliquant des incidents capillaires ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film a popularisé la chanson "[[Everything She Does Is Magic]]" dans une scène marquante de poursuite amoureuse en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

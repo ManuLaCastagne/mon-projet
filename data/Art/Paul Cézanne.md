@@ -39,7 +39,7 @@ Quel peintre a présenté « [[La Maison du pendu]] » à la première expositio
 
 ###### Description
 
-[[Paul Cézanne]] est né en 1839 à Aix-en-Provence, dans une famille aisée, et est souvent reconnu comme le précurseur du passage à l'art moderne, ayant influencé de nombreux artistes du XXe siècle, notamment [[Pablo Picasso]] et [[Henri Matisse]]. 
+[[Paul Cézanne]] est né en 1839 à [[Aix-en-Provence]], dans une famille aisée, et est souvent reconnu comme le précurseur du passage à l'art moderne, ayant influencé de nombreux artistes du XXe siècle, notamment [[Pablo Picasso]] et [[Henri Matisse]]. 
 
 Bien que souvent associé à l'[[Impressionnisme]], Cézanne s'est démarqué en développant une approche unique qui a inspiré le [[Cubisme]], notamment par sa technique de décomposition des formes en couleurs géométriques. 
 

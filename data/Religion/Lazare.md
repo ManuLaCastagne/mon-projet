@@ -35,7 +35,7 @@ Dans le [[Coran]], quel homme ressuscité par [[Jésus]] est également mentionn
 
 ###### Description
 
-[[Lazare]] est une figure biblique bien connue du Nouveau Testament, souvent associée au miracle de sa résurrection par [[Jésus]].  
+[[Lazare]] est une figure biblique bien connue du [[Nouveau Testament]], souvent associée au miracle de sa résurrection par [[Jésus]].  
 
 Selon certaines traditions, [[Lazare]] serait né à [[Béthanie]], une ville située près de [[Jérusalem]], autour de l'an 30 ap. J.-C.  
 

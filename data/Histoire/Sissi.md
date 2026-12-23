@@ -35,7 +35,7 @@ Qui était l'épouse de l'empereur [[François-Joseph I]] d'[[Autriche]], ayant 
 
 ###### Description
 
-[[Élisabeth de Wittelsbach]], plus connue sous le surnom de [[Sissi]], est née en 1837 et devient impératrice d'[[Autriche]] en 1854 après son mariage avec l'empereur François-Joseph Ier. 
+[[Élisabeth de Wittelsbach]], plus connue sous le surnom de [[Sissi]], est née en 1837 et devient impératrice d'[[Autriche]] en 1854 après son mariage avec l'empereur [[François-Joseph Ier]]. 
 
 Connue pour sa beauté légendaire, elle passait des heures à entretenir sa longue chevelure, qui mesurait près de 1,80 mètre, un rituel étonnant pour l'époque et souvent évoqué dans les anecdotes historiques. 
 

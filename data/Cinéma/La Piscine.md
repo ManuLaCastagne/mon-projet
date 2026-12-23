@@ -26,7 +26,8 @@ culture_g_score: 72
 culture_g_justification: "Film culte du cinéma français associé à Delon, Schneider, Deray et Saint-Tropez, régulièrement cité mais assez centré sur quelques repères."
 revue_claude: 2026-12-03
 ---
-![Image de La Piscine](https://upload.wikimedia.org/wikipedia/commons/4/4e/Girl_with_swimming_board.jpg)
+![Image de La Piscine](https://upload.wikimedia.org/wikipedia/commons/5/59/Romy_Schneider_1970.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4e/Girl_with_swimming_board.jpg -->
 
 ###### Questions
 

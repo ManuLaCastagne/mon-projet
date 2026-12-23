@@ -24,16 +24,17 @@ questions:
  - En 2013, quel philosophe juive allemande, auteure des "Origines du totalitarisme", est l'héroïne d'un film de Margarethe von Trotta ?
 culture_g_score: 87
 culture_g_justification: "Penseuse majeure du XXe siècle, fréquemment mobilisée sur le totalitarisme, Eichmann, la banalité du mal, la politique et la philosophie."
+revue_claude: 2026-12-20
 ---
 ![Image de Hannah Arendt](https://upload.wikimedia.org/wikipedia/commons/1/12/Hannah_Arendt_B%C3%BCste%2C_2021_R%C3%A1kospalota.jpg)
 
 ###### Questions
 
-Quel philosophe et théoricien politique, connu pour son œuvre majeure [[La Condition de l'homme moderne]], a publié ce livre en 1958 ?
+Quelle penseuse, née à [[Hanovre]] en 1906, a publié ''[[Condition de l'homme moderne]]'' en 1958 ?
 
 Qui est l'auteur du livre [[Eichmann à Jérusalem]], un compte rendu controversé du procès d'[[Adolf Eichmann]], publié en 1963 ?
 
-Quel penseur a étudié à l'université sous la direction de [[Martin Heidegger]] et a écrit sur la banalité du mal, célèbre pour son analyse des systèmes totalitaires dans [[Les Origines du totalitarisme]] en 1951 ?
+Quelle penseuse a publié ''[[Les Origines du totalitarisme]]'' en 1951, l'année de sa naturalisation américaine ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Elle est surtout connue pour son œuvre majeure, "[[Les Origines du totalitarism
 Un fait étonnant concerne son relation avec le philosophe [[Martin Heidegger]] : bien qu'il ait adhéré au parti nazi en 1933, Arendt a maintenu une relation intellectuelle complexe et controversée avec lui, ignorant en partie ses affiliations politiques.
 
 En 1963, elle a suscité la controverse avec "Eichmann à Jérusalem", où elle introduit le concept de la "banalité du mal", une thèse surprenante sur l'inhumanité perverse de l'insignifiance bureaucratique.
+
+###### Archives questions
+
+Quel philosophe et théoricien politique, connu pour son œuvre majeure [[La Condition de l'homme moderne]], a publié ce livre en 1958 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel penseur a étudié à l'université sous la direction de [[Martin Heidegger]] et a écrit sur la banalité du mal, célèbre pour son analyse des systèmes totalitaires dans [[Les Origines du totalitarisme]] en 1951 ? <!-- cm003 remplacée 2026-11-23 -->

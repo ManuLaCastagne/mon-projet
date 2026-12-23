@@ -27,6 +27,7 @@ questions:
   - A quel compositeur Serge de Diaghilev a-t-il commandé la partition du ballet "L'Oiseau de feu"...
 culture_g_score: 100
 culture_g_justification: "Compositeur fondamental du XXe siècle, Stravinsky est omniprésent grâce au Sacre du printemps, au ballet, au modernisme, au néoclassicisme et à son parcours international."
+revue_claude: 2026-12-09
 ---
 
 ![Image de Igor Stravinsky](https://upload.wikimedia.org/wikipedia/commons/3/33/Igor_Stravinsky_LOC_32392u.jpg)
@@ -35,9 +36,9 @@ culture_g_justification: "Compositeur fondamental du XXe siècle, Stravinsky est
 
 Quel compositeur russe, célèbre pour son œuvre [[Le Sacre du printemps]], a provoqué une émeute le soir de la première au [[Théâtre des Champs-Élysées]] en 1913 ?
 
-Quel musicien, naturalisé français en 1934 et plus tard américain, est considéré comme l'un des plus grands compositeurs du XXe siècle pour ses contributions à la musique moderne, notamment grâce à sa collaboration avec le chorégraphe [[Vaslav Nijinski]] ?
+Quel compositeur russe est naturalisé français en 1934, puis américain en 1945 ?
 
-Quel célèbre compositeur a bouleversé le monde de la musique avec son ballet [[Pulcinella]] en 1920, qui a marqué le début de sa période néoclassique en s'inspirant de compositeurs du passé tel que [[Pergolèse]] ? <!-- score: 1 -->
+Quel compositeur entame sa période néoclassique avec le ballet « [[Pulcinella]] » (1920), inspiré de [[Pergolèse]] ?
 
 ###### Description
 
@@ -47,3 +48,8 @@ Un fait surp[[Igor Stravinsky]]ant [[Stravinsky]] est sa participation à l'enre
 
 Question : En 1910, quel compositeur d'origine russe doit-on le ballet "[[L'Oiseau et le Feu]]" ?
 
+###### Archives questions
+
+Quel musicien, naturalisé français en 1934 et plus tard américain, est considéré comme l'un des plus grands compositeurs du XXe siècle pour ses contributions à la musique moderne, notamment grâce à sa collaboration avec le chorégraphe [[Vaslav Nijinski]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre compositeur a bouleversé le monde de la musique avec son ballet [[Pulcinella]] en 1920, qui a marqué le début de sa période néoclassique en s'inspirant de compositeurs du passé tel que [[Pergolèse]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

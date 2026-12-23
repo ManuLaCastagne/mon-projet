@@ -42,4 +42,4 @@ Le [[Palais d'Hiver]], situé à [[Saint-Pétersbourg]], en [[Russie]], a été 
 
 Un fait étonnant et peu connu est que le [[Palais d'Hiver]] compte plus de 1 000 pièces, ce qui en faisait l'une des plus grandes résidences royales du monde à son époque.
 
-Après la Révolution russe de 1917, le palais est devenu une partie intégrante du [[Musée de l'Ermitage]], l'un des plus grands et des plus anciens musées d'art et de culture au monde.
+Après la [[Révolution russe]] de 1917, le palais est devenu une partie intégrante du [[Musée de l'Ermitage]], l'un des plus grands et des plus anciens musées d'art et de culture au monde.

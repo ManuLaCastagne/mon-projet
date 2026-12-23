@@ -26,11 +26,11 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quelle artiste née à Dublin en 1852 fut une figure majeure du mouvement [[Arts & Crafts]] en Écosse ?
+Quelle artiste née à [[Dublin]] en 1852 fut une figure majeure du mouvement [[Arts & Crafts]] en Écosse ?
 
-Quelle artiste a peint les décors muraux de l'église de Mansfield Place, à Édimbourg, surnommée la « chapelle Sixtine d'Édimbourg » ?
+Quelle artiste a peint les décors muraux de l'église de Mansfield Place, à [[Édimbourg]], surnommée la « chapelle Sixtine d'Édimbourg » ?
 
-Quelle artiste devint en 1920 la première femme membre honoraire de la [[Royal Scottish Academy]] ?
+Quelle artiste devint en 1920 la [[première femme]] membre honoraire de la [[Royal Scottish Academy]] ?
 
 ###### Description
 
@@ -38,7 +38,7 @@ Quelle artiste devint en 1920 la première femme membre honoraire de la [[Royal 
 
 Elle est connue pour son travail remarquable dans le domaine de la peinture, de la broderie et de l'illustration à la fin du XIXe siècle et au début du XXe siècle. 
 
-Un fait étonnant est qu'elle fut la première femme élue membre de la [[Royal Scottish Academy]] en 1920, marquant un tournant significatif pour les femmes dans le monde de l'art en [[Écosse]]. 
+Un fait étonnant est qu'elle fut la [[première femme]] élue membre de la [[Royal Scottish Academy]] en 1920, marquant un tournant significatif pour les femmes dans le monde de l'art en [[Écosse]]. 
 
 L'une de ses œuvres les plus notoires est la décoration murale de la [[chapelle du Royal Hospital for Sick Children]] à [[Édimbourg]], réalisée entre 1894 et 1901.
 

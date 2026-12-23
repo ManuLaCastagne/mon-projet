@@ -40,7 +40,7 @@ Quel roman russe [[Joe Wright]] a-t-il adapté au cinéma en 2012 avec [[Keira K
 
 [[Anna Karénine]] est un roman emblématique écrit par [[Léon Tolstoï]] et publié pour la première fois en 1877. 
 
-L'histoire se déroule principalement à Saint-Pétersbourg et Moscou, et traite des thèmes de l'amour, de la fidélité et de la société russe du XIXe siècle. 
+L'histoire se déroule principalement à [[Saint-Pétersbourg]] et [[Moscou]], et traite des thèmes de l'amour, de la fidélité et de la société russe du XIXe siècle. 
 
 Un fait étonnant est que l'écrivain [[William Faulkner]] considérait [[Anna Karénine]] comme le meilleur roman jamais écrit, plaçant ainsi l'œuvre de [[Tolstoï]] au sommet de la littérature mondiale. 
 

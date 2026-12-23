@@ -1,6 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Comédie dramatique reconnue d’Agnès Jaoui, utile pour les César, le cinéma français et ses acteurs, mais d’importance relativement circonscrite."
+revue_claude: 2026-12-16
 ---
 
 ###### Questions

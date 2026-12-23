@@ -34,7 +34,7 @@ Quel réalisateur parodie les films d'horreur des studios Universal dans [[Frank
 
 Quel cinéaste remporte l'Oscar du meilleur scénario original pour [[Les Producteurs]], son premier long métrage ?
 
-Quel cinéaste joue à la fois Moïse, Torquemada et Louis XVI dans [[La Folle Histoire du monde]] (1981), qu'il a réalisée ?
+Quel cinéaste joue à la fois Moïse, Torquemada et [[Louis XVI]] dans [[La Folle Histoire du monde]] (1981), qu'il a réalisée ?
 
 ###### Description
 

@@ -36,7 +36,7 @@ Quel consultant de [[TF1]] a commenté les courses automobiles de la chaîne de 
 
 ###### Description
 
-[[Jacques Laffite]] est un pilote automobile français né le 21 novembre 1943 à [[Paris]], connu pour ses prouesses en Formule 1 durant les années 1970 et 1980. 
+[[Jacques Laffite]] est un pilote automobile français né le 21 novembre 1943 à [[Paris]], connu pour ses prouesses en [[Formule 1]] durant les années 1970 et 1980. 
 
 Il a débuté en Formule 1 en 1974 et a remporté son premier Grand Prix en 1977 lors du Grand Prix de Suède avec l'écurie [[Ligier]], marquant le début d'une série de 6 victoires en carrière. 
 

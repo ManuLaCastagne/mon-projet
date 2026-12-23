@@ -30,7 +30,7 @@ Quelle ville d'Italie, située dans la vallée de l'Adige, au nord-est du pays, 
 
 [[Trente]] est une ville située dans le nord de l'Italie, au cœur de la région du [[Trentin-Haut-Adige]], célèbre pour son patrimoine historique et son architecture de la [[Renaissance]]. 
 
-Dominée par le célèbre [[Castel del Buonconsiglio]], elle a été le siège du [[Concile de Trente]] de 1545 à 1563, un événement clé dans l'histoire de l'Église catholique pour la Contre-Réforme. 
+Dominée par le célèbre [[Castel del Buonconsiglio]], elle a été le siège du [[Concile de Trente]] de 1545 à 1563, un événement clé dans l'histoire de l'[[Église catholique]] pour la Contre-Réforme. 
 
 Un fait étonnant est que [[Trente]] est souvent considérée comme un carrefour culturel en raison de sa proximité avec l'Autriche, ce qui lui a conféré un statut bilingue, où les habitants parlent aussi bien l'italien que l'allemand. 
 

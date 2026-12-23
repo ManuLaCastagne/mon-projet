@@ -36,6 +36,6 @@ Quel(le) sprinter(s) belge a remporté la médaille d'or dans le relais 4x100 m�
 
 Elle a marqué l'histoire de l'athlétisme belge en devenant championne d'Europe du 100 mètres et du 200 mètres en 2006, un exploit remarquable pour une sprinteuse européenne à cette époque. 
 
-Un fait étonnant à propos de [[Kim Gevaert]] : elle a également fait partie de l'équipe féminine belge qui a remporté la médaille d'argent au relais 4 x 100 mètres lors des Jeux olympiques de 2008 à [[Pékin]], ce qui a été une première pour la Belgique dans cette discipline. 
+Un fait étonnant à propos de [[Kim Gevaert]] : elle a également fait partie de l'équipe féminine belge qui a remporté la médaille d'argent au relais 4 x 100 mètres lors des [[Jeux Olympiques|Jeux olympiques]] de 2008 à [[Pékin]], ce qui a été une première pour la Belgique dans cette discipline. 
 
 En 2008, elle a décidé de mettre fin à sa carrière sportive après cet exploit olympique, laissant derrière elle un héritage impressionnant dans le monde du sport belge.

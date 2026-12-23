@@ -37,4 +37,4 @@ Quel chef militaire conduit les troupes françaises à la victoire lors du sièg
 
 Un fait étonnant est que [[Jeanne d'Arc]] avait sa propre normalisatrice des douleurs menstruelles nommée [[Pierre d'Arc]], ce qui est particulièrement singulier pour son époque. 
 
-Capturée en [[1430]] et jugée pour hérésie, elle fut brûlée vive le 30 mai [[1431]] à [[Rouen]], mais réhabilitée en [[1456]], devenant une sainte de l'Église catholique en [[1920]] par le pape [[Benoît XV]].
+Capturée en [[1430]] et jugée pour hérésie, elle fut brûlée vive le 30 mai [[1431]] à [[Rouen]], mais réhabilitée en [[1456]], devenant une sainte de l'[[Église catholique]] en [[1920]] par le pape [[Benoît XV]].

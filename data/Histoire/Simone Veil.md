@@ -37,10 +37,10 @@ Elle a été élue à l'[[Académie française]] en [[2008]], devenant ainsi la 
 
 ###### Description
 
-[[Simone Veil]] est une figure emblématique de l'histoire française, connue pour son rôle crucial dans la légalisation de l'interruption volontaire de grossesse en France avec la loi du 17 janvier 1975, souvent appelée loi Veil. 
+[[Simone Veil]] est une figure emblématique de l'histoire française, connue pour son rôle crucial dans la légalisation de l'interruption volontaire de grossesse en France avec la loi du 17 janvier 1975, souvent appelée [[loi Veil]]. 
 
-Née le 13 juillet 1927 à [[Nice]], elle a survécu à la déportation au camp de concentration d'[[Auschwitz]] durant la Seconde Guerre mondiale, une expérience qui a profondément façonné son engagement politique et social. 
+Née le 13 juillet 1927 à [[Nice]], elle a survécu à la déportation au camp de concentration d'[[Auschwitz]] durant la [[Seconde Guerre mondiale]], une expérience qui a profondément façonné son engagement politique et social. 
 
-En 1979, elle devient la première présidente du Parlement européen élu au suffrage universel direct, une première pour une femme dans une telle institution européenne. 
+En 1979, elle devient la première présidente du [[Parlement européen]] élu au suffrage universel direct, une première pour une femme dans une telle institution européenne. 
 
 Fait étonnant, [[Simone Veil]] est entrée de son vivant à l'[[Académie française]] en 2008, un honneur rare qui témoigne de son immense influence et respectabilité dans la société française.

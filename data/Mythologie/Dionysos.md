@@ -9,3 +9,7 @@ culture_g_justification: "Dionysos est une figure majeure et très transversale,
 ---
 Question : A travers le monde et initié par la déesse [[Cybèle]] aux rites de son culte, j'ai accédé tardivement à la divinité.  Accompagné d'un cortège triomphal composé de [[Satyres]], de [[Silènes]] et de [[Bacchantes]], je suis le dieu... 
 
+###### Questions
+
+Quel dieu grec du vin les Romains appelaient-ils Bacchus ?
+

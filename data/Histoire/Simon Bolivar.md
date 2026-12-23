@@ -20,6 +20,7 @@ indice_6:
   - figure clé des indépendances sud-américaines
 culture_g_score: 84
 culture_g_justification: "Figure centrale des indépendances sud-américaines, fréquemment reliée à l’Espagne, au Venezuela, à la Grande Colombie et à l’histoire politique du continent."
+revue_claude: 2026-12-11
 ---
 ![Image de Simon Bolivar](https://upload.wikimedia.org/wikipedia/commons/a/ac/Statue_Simon_Bolivar_Donaupark_Wien_DSC_8333w.jpg)
 
@@ -31,7 +32,7 @@ En 1819, quel général sud-américain ayant reçu le titre de Libertador bat le
 
 Quel personnage historique, né à [[Caracas]] en [[1783]], a contribué de manière déterminante à la libération de certaines nations d'Amérique du Sud du joug espagnol avant de mourir en [[1830]] ?  
 
-En [[1824]], quelle figure emblématique de l'indépendance des territoires sud-américains a remporté la bataille décisive d'Ayacucho contre les troupes espagnoles, marquant ainsi la fin définitive de la domination coloniale dans la région ? <!-- score: 6 -->
+Quel général, surnommé « [[El Libertador]] », remporte le 24 juin 1821 la [[bataille de Carabobo]], près de Valencia ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ En 1825, en hommage à ses efforts, un pays entier nouvellement indépendant, la
 Fait peu connu, [[Simon Bolivar]] est même devenu président de quatre pays différents au cours de sa vie, un record historique pour un chef d'État. 
 
 Sa vision unificatrice et ses campagnes militaires ont profondément changé le destin de l'Amérique latine au début du XIXe siècle.
+
+###### Archives questions
+
+En [[1824]], quelle figure emblématique de l'indépendance des territoires sud-américains a remporté la bataille décisive d'Ayacucho contre les troupes espagnoles, marquant ainsi la fin définitive de la domination coloniale dans la région ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

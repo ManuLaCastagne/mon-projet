@@ -41,6 +41,6 @@ Quel écrivain influent du siècle des Lumières est né au [[Château de La Br�
 
 Philosophe et écrivain français, il est surtout célèbre pour son ouvrage "[[De l'esprit des lois]]" publié en 1748, où il expose sa théorie de la séparation des pouvoirs qui influencera grandement les Constitutions modernes. 
 
-Un fait étonnant et peu connu est que Montesquieu, fervent amateur de vin, possédait un vignoble réputé dans sa propriété familiale au château de [[La Brède]], où il expérimenta la culture de cépages rares, ce qui aurait pu influencer son souci de diversité dans ses approches politiques. 
+Un fait étonnant et peu connu est que Montesquieu, fervent amateur de vin, possédait un vignoble réputé dans sa propriété familiale au château de [[La Brède]], où il expérimenta la culture de [[Cépages|cépages]] rares, ce qui aurait pu influencer son souci de diversité dans ses approches politiques. 
 
 Il décède à [[Paris]] en 1755, laissant derrière lui une œuvre considérable qui continue d'inspirer les penseurs contemporains.

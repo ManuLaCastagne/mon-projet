@@ -34,7 +34,7 @@ Quelle paire de soeurs françaises a marqué l'histoire en remportant l'or et l'
 
 [[Marielle Goitschel]] et [[Christine Goitschel]] sont deux sœurs françaises célèbres dans le monde du ski alpin, nées à [[Sainte-Maxime]]. 
 
-Elles ont marqué l'histoire du sport en devenant les premières sœurs à monter sur les deux premières marches du podium lors des Jeux olympiques d'hiver de 1964 à Innsbruck, où Christine a remporté l'or en slalom et Marielle l’argent. 
+Elles ont marqué l'histoire du sport en devenant les premières sœurs à monter sur les deux premières marches du podium lors des [[Jeux olympiques d'hiver]] de 1964 à Innsbruck, où Christine a remporté l'or en slalom et Marielle l’argent. 
 
 Un fait peu connu sur elles est que lors des championnats du monde de Portillo au Chili en 1966, Marielle a remporté trois médailles d'or, un exploit qui souligne leur domination dans la discipline à cette époque. 
 

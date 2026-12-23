@@ -26,17 +26,18 @@ questions:
  - Quel territoire insulaire, situé au large de la presqu'île de Quiberon et dont le chef-lieu est Le Palais, est la plus grande des îles bretonnes?
 culture_g_score: 51
 culture_g_justification: "Île française connue pour Vauban, Sarah Bernhardt et son patrimoine littoral, mais rarement prioritaire à l’échelle mondiale."
+revue_claude: 2026-12-18
 ---
 ![Image de Belle-Ile-en-Mer](https://upload.wikimedia.org/wikipedia/commons/c/c6/Citroen-e-Mehari-av-Belle-Ile-en-Mer-byRundvald.jpg)
 
 ![[Carte_Belle-Ile-en-Mer.png]]
 ###### Questions
 
-Quelle île française de l'[[océan Atlantique]], située dans le [[Morbihan]], a servi de lieu de refuge et d'exil à la célèbre actrice [[Sarah Bernhardt]] au début du XXe siècle ?
+Sur quelle île du [[Morbihan]] se trouve le fort de [[Sarah Bernhardt]], à la pointe des Poulains ?
 
-Quel territoire insulaire de 84 km², abritant la [[citadelle Vauban]], a été l'objet d'une étude scientifique de la flore par [[Edgar Kerval]] en 1875 ?
+Quelle île, la plus grande des îles du Ponant, a pour commune principale [[Le Palais]], dominée par une citadelle Vauban ?
 
-Quel est le nom de l'île française qui a été attaquée et brièvement occupée par les forces anglaises sous le commandement de l'amiral [[Augustus Keppel]] en 1761 avant d'être restituée à la France ?
+Sur quelle île bretonne les Anglais débarquèrent-ils en 1761, sur la plage des Grands Sables, pendant la [[guerre de Sept Ans]] ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Son principal port, [[Le Palais]], sert de porte d'entrée à l'île et est marq
 Un fait étonnant est que l'île a été temporairement envahie et occupée par les Britanniques de 1761 à 1763, devenant ainsi une rare partie du territoire français à avoir été administrée par la Couronne britannique. 
 
 Belle-Ile-en-Mer a également inspiré de nombreux artistes, dont le célèbre peintre [[Claude Monet]], qui a séjourné sur l'île en 1886 pour capturer ses paysages époustouflants, notamment aux aiguilles de [[Port-Coton]].
+
+###### Archives questions
+
+Quelle île française de l'[[océan Atlantique]], située dans le [[Morbihan]], a servi de lieu de refuge et d'exil à la célèbre actrice [[Sarah Bernhardt]] au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel territoire insulaire de 84 km², abritant la [[citadelle Vauban]], a été l'objet d'une étude scientifique de la flore par [[Edgar Kerval]] en 1875 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'île française qui a été attaquée et brièvement occupée par les forces anglaises sous le commandement de l'amiral [[Augustus Keppel]] en 1761 avant d'être restituée à la France ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,4 +41,4 @@ Selon la légende, elle fut enfermée dans une tour par son père, [[Dioscore]],
 
 Un fait étonnant concernant [[Sainte-Barbe]] est qu'elle est la sainte patronne des pompiers, des géologues et des mineurs, des professions où la protection contre la mort subite est particulièrement sollicitée. 
 
-Elle a été canonisée par l'Église catholique mais le cardinal [[Joseph Ratzinger]], futur pape [[Benoît XVI]], a retiré sa fête du calendrier général romain en 1969 pour sa nature légendaire et le manque de preuves historiques.
+Elle a été canonisée par l'[[Église catholique]] mais le cardinal [[Joseph Ratzinger]], futur pape [[Benoît XVI]], a retiré sa fête du calendrier général romain en 1969 pour sa nature légendaire et le manque de preuves historiques.

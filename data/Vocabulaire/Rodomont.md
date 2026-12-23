@@ -21,7 +21,7 @@ culture_g_justification: "Personnage de l'Arioste à l'origine d'un terme litté
 
 ###### Questions
 
-Quel est le nom du personnage, issu du poème «[[Orlando furioso]]» de [[L'Arioste]], connu pour sa bravoure et sa vantardise ?  
+Quel est le nom du personnage, issu du poème «[[Roland furieux|Orlando furioso]]» de [[L'Arioste]], connu pour sa bravoure et sa vantardise ?  
   
 Qui est le roi sarrasin défiant et téméraire, présent dans des œuvres littéraires de la Renaissance et souvent associé à l'exagération et la fanfaronnade ?  
   
@@ -29,7 +29,7 @@ Quel personnage légendaire, représentant la bravoure excessive, a inspiré le 
 
 ###### Description
 
-Le mot "Rodomont" est une [[antonomase]] trouve son origine dans la littérature épique italienne, notamment dans le poème "Orlando furioso" écrit par [[Ludovico Ariosto]]. 
+Le mot "Rodomont" est une [[antonomase]] trouve son origine dans la littérature épique italienne, notamment dans le poème "[[Roland furieux|Orlando furioso]]" écrit par [[Ludovico Ariosto]]. 
 
 Dans cette œuvre, Rodomont est un personnage de guerrier sarrasin, célèbre pour sa bravoure mais aussi pour ses fanfaronnades et son manque de modestie.
 

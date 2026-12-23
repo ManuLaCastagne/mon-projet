@@ -34,6 +34,6 @@ Quel homme politique auteur du livre "Impressions et lignes claires" publié en 
 
 Avant cette nomination, il a été maire du [[Havre]], une position qu'il a occupée à deux reprises, de 2010 à 2017 puis de nouveau en 2020 après avoir quitté Matignon. 
 
-Un fait étonnant à propos d'[[Édouard Philippe]] est qu'il détient le record du plus long discours jamais prononcé à l'Assemblée nationale française en 2020, avec environ 14 heures d'intervention, un exploit qui a marqué les esprits lors des débats sur la réforme des retraites. 
+Un fait étonnant à propos d'[[Édouard Philippe]] est qu'il détient le record du plus long discours jamais prononcé à l'[[Assemblée Nationale|Assemblée nationale]] française en 2020, avec environ 14 heures d'intervention, un exploit qui a marqué les esprits lors des débats sur la réforme des retraites. 
 
 Il est également intéressant de noter qu'il est diplômé de l'[[Institut d'études politiques de Paris|Sciences Po Paris]] et de l'[[École nationale d'administration|ENA]], institutions renommées en France pour former les élites administratives et politiques du pays.

@@ -23,7 +23,7 @@ culture_g_justification: "Groupe important dans l’histoire hussite, mais trop 
 
 Quel était le nom du groupe radical issu du mouvement [[hussite]] qui s'est établi dans la ville de [[Tábor]] pendant les guerres hussites au début du XVe siècle ?
 
-Quelle appellation est donnée aux partisans de [[Jan Žižka]], chef militaire qui a dirigé d'importantes batailles contre les croisades menées par l'Église catholique en [[Bohême]] ?
+Quelle appellation est donnée aux partisans de [[Jan Žižka]], chef militaire qui a dirigé d'importantes batailles contre les croisades menées par l'[[Église catholique]] en [[Bohême]] ?
 
 Quel groupe religieux et politique, caractérisé par son opposition fervente au catholicisme, a prospéré au sein de la région de [[Bohême]] au XVe siècle et est lié à la ville fortifiée de [[Tábor]] ?
 

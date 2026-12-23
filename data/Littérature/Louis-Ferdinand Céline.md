@@ -49,7 +49,7 @@ Quel écrivain a soutenu en 1924 une thèse de médecine consacrée à la vie et
 
 Né en 1894 à [[Courbevoie]], il a étudié la médecine, ce qui a grandement influencé ses écrits, tant sur le plan du vocabulaire technique que sur celui de sa vision souvent sombre et désenchantée de la condition humaine. 
 
-Un fait peu connu est que Céline, de son vrai nom [[Louis-Ferdinand Destouches]], a été décoré de la médaille militaire pour son courage lors de la Première Guerre mondiale, ce qui est particulièrement ironique compte tenu de son attitude ultérieure profondément antimilitariste dans ses écrits.
+Un fait peu connu est que Céline, de son vrai nom [[Louis-Ferdinand Destouches]], a été décoré de la médaille militaire pour son courage lors de la [[Première Guerre mondiale]], ce qui est particulièrement ironique compte tenu de son attitude ultérieure profondément antimilitariste dans ses écrits.
 
 Il a également suscité la controverse avec ses pamphlets antisémites publiés dans les années 1930 et 1940, ce qui lui a valu d’être en exil dans plusieurs pays d’Europe après la Seconde Guerre mondiale avant de revenir en France en 1951.
 

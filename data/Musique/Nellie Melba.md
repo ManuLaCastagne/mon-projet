@@ -27,13 +27,13 @@ culture_g_justification: "Cantatrice australienne surtout rentable pour la Pêch
 
 ###### Questions
 
-Quelle soprano née en 1861, sous le nom d'Helen Porter Mitchell, a été prima donna à [[Covent Garden]] pendant 40 ans ? <!-- score: 5 -->
+Quelle soprano née en 1861, sous le nom d'[[Helen Porter Mitchell]], a été prima donna à [[Covent Garden]] pendant 40 ans ? <!-- score: 5 -->
 
 Quel est le nom de la célèbre cantatrice australienne qui a inspiré la création du dessert [[Pêche Melba]] par le chef [[Auguste Escoffier]] ?
 
 Quelle soprano d'origine australienne, née en 1861, a été la première musicienne classique à enregistrer sa voix sur disque en 1904 ?
 
-Quelle icône de l'opéra est devenue la première femme autralienne à être faite dame impériale de l'ordre de [[l'Empire britannique]] en 1918 ?
+Quelle icône de l'opéra est devenue la [[première femme]] autralienne à être faite dame impériale de l'ordre de [[l'Empire britannique]] en 1918 ?
 
 ###### Description
 

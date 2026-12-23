@@ -31,7 +31,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quelle artiste a été la première femme admise à la [[Société Nationale des Beaux-Arts]] en 1894 ?
+Quelle artiste a été la [[première femme]] admise à la [[Société Nationale des Beaux-Arts]] en 1894 ?
 
 Quelle femme, modèle de peintres née en 1865 à Bessines-sur-Gartempe, est devenue elle-même peintre et graveuse ?
 
@@ -41,7 +41,7 @@ Qui est la mère de [[Maurice Utrillo]], ayant influencé sa carrière et travai
 
 [[Suzanne Valadon]] est une artiste-peintre française née en 1865, connue pour avoir brisé les conventions de son époque en tant que modèle devenu peintre reconnu. 
 
-Elle fut la première femme admise à la [[Société Nationale des Beaux-Arts]] en 1894, un exploit notable pour une femme à cette période. 
+Elle fut la [[première femme]] admise à la [[Société Nationale des Beaux-Arts]] en 1894, un exploit notable pour une femme à cette période. 
 
 Un fait étonnant sur [[Suzanne Valadon]] est qu'elle a été la mère de [[Maurice Utrillo]], célèbre peintre de rues parisiennes, et cette mère-fils duo est le seul à avoir tous deux leurs œuvres exposées au [[Musée du Louvre]] à des fins pédagogiques. 
 

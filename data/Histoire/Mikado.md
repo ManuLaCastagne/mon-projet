@@ -41,4 +41,4 @@ C'est aussi le nom d'un ancien jeu d'adresse qui serait d'origine chinoise, mais
 
 Un fait étonnant est que la variante moderne du jeu Mikado, telle que nous la connaissons, a été commercialisée pour la première fois par la société américaine [[Parker Brothers]] en [[1936]], bien avant qu’elle ne gagne sa popularité sous sa forme actuelle en Europe. 
 
-Le jeu a également été connu sous d'autres noms en France, notamment "Les bâtonnets" avant d'être officiellement renommé "Mikado", et connut un vrai succès populaire après la Seconde Guerre mondiale.
+Le jeu a également été connu sous d'autres noms en France, notamment "Les bâtonnets" avant d'être officiellement renommé "Mikado", et connut un vrai succès populaire après la [[Seconde Guerre mondiale]].

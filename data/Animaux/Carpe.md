@@ -17,15 +17,15 @@ questions:
  - En Pologne, quel poisson d'étang pouvant atteindre 1 m de long, fait partie du menu traditionnel de Noël ?
 culture_g_score: 68
 culture_g_justification: "Poisson important pour la pêche, l’aquaculture et la culture japonaise, avec plusieurs repères facilement réutilisables."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-12
 ---
 ![Image de Carpe](https://upload.wikimedia.org/wikipedia/commons/f/fd/Carpe_in_2019.jpg)
 
 ###### Questions
 
-Quel poisson est souvent considéré comme un symbole de chance et de longévité dans la culture [[japonaise]], particulièrement dans les jardins aquatiques ?
+Quel poisson est un symbole de fertilité dans la culture japonaise ?
 
-Quel type de poisson a été introduit pour la première fois dans les foyers européens en tant qu'animal de compagnie au cours du [[XIXe siècle]], notamment apprécié pour ses variétés ornementales comme le [[koi]] ?
+Quel poisson, mentionné par écrit en Chine vers 500 avant notre ère, a été ramené d'Asie Mineure par les Romains pour l'élevage ?
 
 ###### Description
 
@@ -40,3 +40,7 @@ Un fait étonnant à son sujet, souvent présenté dans les quiz, est que la car
 ###### Archives questions
 
 Quel poisson d'eau douce peut vivre plus de 20 ans et est souvent associé aux compétitions de pêche sportive, notamment dans de nombreux pays d'Europe depuis les [[années 1950]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel poisson est souvent considéré comme un symbole de chance et de longévité dans la culture [[japonaise]], particulièrement dans les jardins aquatiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel type de poisson a été introduit pour la première fois dans les foyers européens en tant qu'animal de compagnie au cours du [[XIXe siècle]], notamment apprécié pour ses variétés ornementales comme le [[koi]] ? <!-- cm003 remplacée 2026-11-23 -->

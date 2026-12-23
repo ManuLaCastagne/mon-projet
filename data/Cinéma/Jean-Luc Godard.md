@@ -28,9 +28,9 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel cinéaste franco-suisse a réalisé « À bout de souffle », sorti en 1960 ?
+Quel cinéaste franco-suisse a réalisé « [[À bout de souffle]] », sorti en 1960 ?
 
-Quel réalisateur franco-suisse obtint le prix du jury à Cannes en 2014 ex aequo avec Xavier Dolan pour son film "Adieu au langage" ?
+Quel réalisateur franco-suisse obtint le prix du jury à Cannes en 2014 ex aequo avec [[Xavier Dolan]] pour son film "Adieu au langage" ?
 
 ###### Description
 
@@ -40,7 +40,7 @@ Né en 1930 à Paris, il accède à la notoriété internationale avec le film "
 
 En 1963, Godard continue d'innover avec son film "[[Le Mépris]]", mettant en vedette [[Brigitte Bardot]], et explore de nouveaux styles narratifs et visuels. 
 
-En 2015, son film "[[Adieu au langage]]" remporte le Prix du Jury au Festival de Cannes, confirmant son statut de figure incontournable et audacieuse du cinéma.
+En 2015, son film "[[Adieu au langage]]" remporte le Prix du Jury au [[Festival de Cannes]], confirmant son statut de figure incontournable et audacieuse du cinéma.
 
 ###### Archives questions
 

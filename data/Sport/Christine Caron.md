@@ -39,6 +39,6 @@ Qui est la nageuse française ayant remporté pas moins de 29 titres de [[champi
 
 Elle est surtout connue pour ses exploits en natation, notamment pour avoir battu le record du monde du 100 mètres dos en 1964, un exploit qui faisait d'elle l'une des nageuses les plus rapides de son époque. 
 
-Un fait étonnant et peu connu est qu'à seulement 15 ans, elle a participé aux Jeux Olympiques d'été de 1964 à [[Tokyo]], décrochant une médaille d'argent, ce qui montre son incroyable talent et précocité. 
+Un fait étonnant et peu connu est qu'à seulement 15 ans, elle a participé aux [[Jeux Olympiques]] d'été de 1964 à [[Tokyo]], décrochant une médaille d'argent, ce qui montre son incroyable talent et précocité. 
 
 Après sa carrière sportive, [[Christine Caron]] est restée active dans le monde de la natation et a contribué à populariser ce sport en France.

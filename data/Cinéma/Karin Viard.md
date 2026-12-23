@@ -36,6 +36,6 @@ Quelle actrice joue la maman de [[Louane]] dans [[La Famille Bélier]] ?
 
 [[Karin Viard]] est une actrice française polyvalente, née le 24 janvier 1966 à [[Rouen]]. Elle fait ses débuts au cinéma au début des années 1990 et se fait rapidement remarquer dans le film "[[Tatie Danielle]]" de [[Étienne Chatiliez]], sorti en 1990. 
 
-Elle remporte deux César de la meilleure actrice, d'abord pour "Haut les cœurs !" en 2000, puis pour "[[La Famille Bélier]]" en 2015. 
+Elle remporte deux César de la meilleure actrice, d'abord pour "[[Haut les cœurs !]]" en 2000, puis pour "[[La Famille Bélier]]" en 2015. 
 
 Sa carrière s'enrichit de performances marquantes dans des films tels que "[[Les Visiteurs]]" (1993) et "[[L'Emploi du temps]]" (2001) de [[Laurent Cantet]].

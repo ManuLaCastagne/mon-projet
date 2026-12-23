@@ -27,7 +27,7 @@ culture_g_justification: "Personnage évangélique connu par l'épisode de l'acc
 
 ###### Questions
 
-Quelle sainte, reconnue pour son hospitalité envers [[Jésus]], est célébrée par l'Église catholique le 29 juillet ?
+Quelle sainte, reconnue pour son hospitalité envers [[Jésus]], est célébrée par l'[[Église catholique]] le 29 juillet ?
 
 Quel personnage biblique, mentionné dans l'[[Évangile selon Luc]] et l'[[Évangile selon Jean]], est la sœur de [[Marie de Béthanie]] et [[Lazare]] ?
 
@@ -35,7 +35,7 @@ Dans la tradition chrétienne, qui est vénérée pour avoir accueilli [[Jésus]
 
 ###### Description
 
-[[Marthe de Béthanie]] est une figure importante du Nouveau Testament, née à Béthanie, une ville proche de [[Jérusalem]]. 
+[[Marthe de Béthanie]] est une figure importante du [[Nouveau Testament]], née à Béthanie, une ville proche de [[Jérusalem]]. 
 
 Elle est connue pour être la sœur de [[Lazare]] et [[Marie de Béthanie]], et joue un rôle central dans les Évangiles en raison de sa proximité avec [[Jésus]]. 
 

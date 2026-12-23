@@ -40,7 +40,7 @@ Quelle militante guatémaltèque, prix Nobel de la paix, a été candidate à l'
 
 [[Rigoberta Menchú]], née le 9 janvier 1959 au [[Guatemala]], est une militante des droits de l'homme, connue pour son engagement en faveur des droits des peuples autochtones d'Amérique latine. 
 
-Elle a reçu le prix Nobel de la paix en 1992, devenant ainsi la première femme autochtone à recevoir cette prestigieuse distinction. 
+Elle a reçu le prix Nobel de la paix en 1992, devenant ainsi la [[première femme]] autochtone à recevoir cette prestigieuse distinction. 
 
 [[Rigoberta Menchú]] a également posé sa candidature à la présidence du Guatemala en 2007 et 2011, bien qu'elle n’ait pas remporté ces élections. 
 

@@ -31,7 +31,7 @@ culture_g_justification: "Territoire très présent dans les questions de géopo
 
 Quel pays a pour ancien nom [[Formose]] ?
 
-Quel Etat insulaire baigné à l'est par le Pacifique, ayant Taipei pour capitale, appelait-on Formose avant que le nom actuel ne s'impose?
+Quel Etat insulaire baigné à l'est par le Pacifique, ayant [[Taipei]] pour capitale, appelait-on Formose avant que le nom actuel ne s'impose?
 
 Quelle nation a été le premier à introduire le [[Bubble Tea]], une boisson originaire de [[Taichung]] dans les années 1980, devenue populaire dans le monde entier?
 

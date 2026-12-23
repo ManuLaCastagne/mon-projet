@@ -34,7 +34,7 @@ Quel auteur a vu son journal publié pour la première fois en [[1947]] sous le 
 Quelle jeune fille d'origine allemande a partagé sa vie dans une annexe secrète à partir de [[1942]] avec sa famille à [[Amsterdam]] ?
 ###### Description
 
-[[Anne Frank]] est une jeune fille juive allemande, née le 12 juin 1929 à [[Francfort-sur-le-Main]], qui a passé une grande partie de sa vie à [[Amsterdam]], cachée avec sa famille pour échapper aux persécutions nazies pendant la Seconde Guerre mondiale. 
+[[Anne Frank]] est une jeune fille juive allemande, née le 12 juin 1929 à [[Francfort-sur-le-Main]], qui a passé une grande partie de sa vie à [[Amsterdam]], cachée avec sa famille pour échapper aux persécutions nazies pendant la [[Seconde Guerre mondiale]]. 
 
 Elle a commencé à écrire son célèbre journal en juin 1942, alors qu'elle avait seulement 13 ans, partageant son quotidien et ses réflexions jusqu'à son arrestation en août 1944. 
 

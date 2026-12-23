@@ -41,6 +41,6 @@ Quel film met en lumière des références à la culture populaire comme le film
 
 [[Jean Dujardin]] incarne le personnage principal, un surfeur blond égoïste et immature, qui rêve de devenir le meilleur surfeur malgré un talent discutable. 
 
-Le film a été partiellement tourné sur la Côte d'Azur, notamment à [[Nice]] et ses environs, capturant l'ambiance ensoleillée et détendue de la région. 
+Le film a été partiellement tourné sur la [[Côte d'Azur]], notamment à [[Nice]] et ses environs, capturant l'ambiance ensoleillée et détendue de la région. 
 
 La musique du film, composée par [[Kool Shen]] de [[Suprême NTM]], a également contribué à son succès, avec des chansons devenues emblématiques comme "Le Casse de Brice".

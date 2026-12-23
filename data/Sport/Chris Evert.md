@@ -25,7 +25,7 @@ culture_g_justification: "Grande championne de tennis, régulièrement citée po
 
 ###### Questions
 
-Quelle joueuse de tennis, née en Floride, a été titrée à 18 reprises en Grand Chelem dont 7 fois à Roland-Garros ?
+Quelle joueuse de tennis, née en [[Floride]], a été titrée à 18 reprises en Grand Chelem dont 7 fois à Roland-Garros ?
 
 Quel joueur de tennis a atteint la finale de l'[[US Open]] pendant 16 années consécutives de [[1971]] à [[1986]] ?
 

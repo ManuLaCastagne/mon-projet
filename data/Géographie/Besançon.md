@@ -26,6 +26,7 @@ questions:
  - Quelle ville de 120 000 habitants traversée par le Doubs...
 culture_g_score: 60
 culture_g_justification: "Ville française utile pour Victor Hugo, Vauban, l’horlogerie et son patrimoine, avec une fréquence régulière mais non exceptionnelle."
+revue_claude: 2026-12-18
 ---
 ![Image de Besançon](https://upload.wikimedia.org/wikipedia/commons/f/f0/Besan%C3%A7on%2C_la_vieille_ville_vue_depuis_les_Glacis.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Ville française utile pour Victor Hugo, Vauban, l’h
 
 Quel est le lieu où est né [[Victor Hugo]] en 1802, situé dans l'est de la France ?  
   
-Dans quelle ville se trouve l'[[Horloge astronomique]] construite en 1858, célèbre pour sa complexité technique ?  
+Dans quelle ville une horloge astronomique est-elle commandée en 1858 par le cardinal Mathieu pour la cathédrale Saint-Jean ?
   
-Quelle est la capitale de la région [[Bourgogne-Franche-Comté]], retrouvée notamment pour ses innovations horlogères depuis le [[XVIIIe siècle]] ?
+Quelle ville, qui confirme au XXe siècle son statut de capitale de l'horlogerie, voit ses fortifications de Vauban inscrites au patrimoine mondial en 2008 ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Elle est entourée de sept collines, une caractéristique géographique qui lui 
 Un fait étonnant à propos de Besançon est qu'elle a été la première ville verte de France en 1990, grâce à ses nombreux parcs et espaces verts, précédant même les grandes métropoles en matière de développement durable. 
 
 En 2008, l'UNESCO a inscrit la citadelle, œuvre de l'ingénieur militaire [[Vauban]], ainsi que les fortifications avoisinantes, au patrimoine mondial, soulignant son importance stratégique et architecturale.
+
+###### Archives questions
+
+Dans quelle ville se trouve l'[[Horloge astronomique]] construite en 1858, célèbre pour sa complexité technique ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la capitale de la région [[Bourgogne-Franche-Comté]], retrouvée notamment pour ses innovations horlogères depuis le [[XVIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

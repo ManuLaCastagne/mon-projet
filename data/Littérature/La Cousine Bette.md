@@ -24,6 +24,7 @@ questions:
  - Quel roman de Balzac doit son nom à Lizbeth Fischer, cousine de la famille Hulot ?
 culture_g_score: 64
 culture_g_justification: "Roman important de Balzac et de La Comédie humaine, mais moins connu et moins transversal que les œuvres balzaciennes les plus célèbres."
+revue_claude: 2026-12-20
 ---
 ![Image de La Cousine Bette](https://upload.wikimedia.org/wikipedia/commons/9/94/BalzacCousinBette01.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Roman important de Balzac et de La Comédie humaine, m
 
 Quel roman de [[Honoré de Balzac]] publié pour la première fois en feuilleton en 1846 s'inscrit dans la série des [[Scènes de la vie parisienne]] de [[La Comédie humaine]] ?
 
-Quelle œuvre littéraire explore les thèmes de la jalousie et de la vengeance à travers le personnage de [[Élisabeth Fischer]], parue l'année précédant [[Honoré de Balzac]] prend pour épouse [[Ewelina Hańska]] en 1847 ?
+Quel roman de [[Honoré de Balzac]] met en scène Lisbeth Fischer, Balzac voulant y surpasser [[Eugène Sue]] dans le roman-feuilleton ?
 
-Dans quel roman, dont l'action se déroule principalement dans le quartier du [[Marais]] à [[Paris]], trouve-t-on une représentation détaillée des intrigues sociales et familiales de la France du XIXe siècle ?
+Dans quel roman de Balzac [[Valérie Marneffe]] séduit-elle le baron Hector Hulot, qui sacrifie presque toute la fortune de sa famille pour lui plaire ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Dans quel roman, dont l'action se déroule principalement dans le quartier du [[
 Un fait étonnant est que [[La Cousine Bette]] a été publiée originellement en feuilleton dans le journal [[Le Constitutionnel]] entre octobre et décembre 1846, une pratique courante à l'époque mais qui a considérablement accru l’impatience et l’engouement des lecteurs de l'époque.
 
 Le personnage de [[Valérie Marneffe]] dans le roman est un exemple frappant de l'archétype de la femme fatale, un rôle souvent mis en lumière par [[Balzac]] pour critiquer les mœurs de la société parisienne du XIXe siècle.
+
+###### Archives questions
+
+Quelle œuvre littéraire explore les thèmes de la jalousie et de la vengeance à travers le personnage de [[Élisabeth Fischer]], parue l'année précédant [[Honoré de Balzac]] prend pour épouse [[Ewelina Hańska]] en 1847 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel roman, dont l'action se déroule principalement dans le quartier du [[Marais]] à [[Paris]], trouve-t-on une représentation détaillée des intrigues sociales et familiales de la France du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

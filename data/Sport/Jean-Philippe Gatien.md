@@ -37,7 +37,7 @@ Quel célèbre joueur de tennis de table né en [[1968]] a été 13 fois champio
 
 [[Jean-Philippe Gatien]] est un célèbre pongiste français né à [[Alès]], le 16 octobre 1968. 
 
-Il est reconnu pour avoir remporté la médaille d'argent en simple aux Jeux olympiques de [[Barcelone]] en 1992, ce qui constitue l'une des meilleures performances françaises dans ce sport. 
+Il est reconnu pour avoir remporté la médaille d'argent en simple aux [[Jeux Olympiques|Jeux olympiques]] de [[Barcelone]] en 1992, ce qui constitue l'une des meilleures performances françaises dans ce sport. 
 
 Fait étonnant, il est le seul Français à avoir été couronné champion du monde en simple, titre qu'il a décroché en 1993 à [[Gothenburg]]. 
 

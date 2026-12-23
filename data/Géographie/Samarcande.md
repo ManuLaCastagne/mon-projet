@@ -23,12 +23,13 @@ indice_6 :
   - Empire Timouride
 culture_g_score: 72
 culture_g_justification: "Ancienne étape majeure de la Route de la soie, connue pour le Registan et l’histoire savante de l’Asie centrale."
+revue_claude: 2026-12-08
 ---
 ![[Carte_Samarcande.png]]
 
 ###### Questions
 
-Quelle ville d'[[Ouzbékistan]], située sur la [[Route de la soie]], est connue pour son centre historique et ses monuments tels que le [[Registan]] ?
+Quelle ville d'Ouzbékistan, ancienne étape de la route de la soie, a pour place principale le Registan ?
 
 ###### Description
 
@@ -39,3 +40,7 @@ Elle est notamment connue pour être le lieu de naissance de [[Ulugh Beg]], un p
 Un fait étonnant concernant [[Samarcande]] est qu'elle abrite l'une des plus anciennes universités du monde, l'observatoire d'[[Ulugh Beg]], construit en 1428.  
 
 Cette ville fait partie de la célèbre [[Route de la soie]], contribuant à son statut de carrefour culturel et commercial pendant plusieurs siècles.
+
+###### Archives questions
+
+Quelle ville d'[[Ouzbékistan]], située sur la [[Route de la soie]], est connue pour son centre historique et ses monuments tels que le [[Registan]] ? <!-- cm003 remplacée 2026-11-23 -->

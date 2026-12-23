@@ -21,7 +21,7 @@ indice_6:
   - Hymne de la Résistance
 culture_g_score: 97
 culture_g_justification: "Hymne incontournable de la Résistance française, au croisement de la Seconde Guerre mondiale, de la BBC, de la musique et de la mémoire nationale."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-09
 ---
 ![Image de Chant des partisans]()
 
@@ -29,9 +29,9 @@ revue_claude: 2026-11-25
 
 Quel hymne de [[la Résistance française]] pendant [[la Seconde Guerre mondiale]], a été écrit par [[Joseph Kessel]] et [[Maurice Druon]] avec une musique de [[Anna Marly]] en 1943 ?
 
-Quelle chanson a été diffusée sur les ondes de [[la BBC]] en 1943 et est devenue un symbole de [[la lutte contre l'Occupation nazie]] en [[France]] ?
+Quel chant devient en 1943 l'indicatif de l'émission « Honneur et Patrie », diffusée par la [[BBC]] ?
 
-Quel chant, dont les paroles furent écrites le 30 mai 1943 dans un hôtel du [[Surrey]], commence par « Ami, entends-tu le vol noir des corbeaux sur nos plaines » ?
+Quel chant, dont les paroles sont écrites le 30 mai 1943 dans le [[Surrey]], commence par « Ami, entends-tu le vol noir des corbeaux sur nos plaines » ?
 
 ###### Description
 
@@ -44,6 +44,10 @@ Le manuscrit original, apporté clandestinement en France en juillet 1943, est c
 ###### Archives questions
 
 Quel morceau emblématique a été interprété pour célébrer la libération de [[Paris]] le 25 août [[1944]] en tant que symbole de victoire et de liberté ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quelle chanson a été diffusée sur les ondes de [[la BBC]] en 1943 et est devenue un symbole de [[la lutte contre l'Occupation nazie]] en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel chant, dont les paroles furent écrites le 30 mai 1943 dans un hôtel du [[Surrey]], commence par « Ami, entends-tu le vol noir des corbeaux sur nos plaines » ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

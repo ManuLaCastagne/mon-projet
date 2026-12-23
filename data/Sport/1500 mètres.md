@@ -34,7 +34,7 @@ Dans quelle discipline de course à pied le coureur algérien [[Taoufik Makhlouf
 
 Le [[1500 mètres]] est une épreuve d'athlétisme qui se déroule sur une distance de trois tours et trois quarts de piste dans un stade standard. Cette discipline a vu de nombreux records mondiaux, et l'un des plus célèbres a été établi par l'athlète marocain [[Hicham El Guerrouj]] en [[Rome]] en [[1999]], avec un temps de 3 minutes 26,00 secondes, un record qui tient encore aujourd'hui.
 
-Un fait étonnant à propos du 1500 mètres est que cette distance est souvent qualifiée de "course de la métrique mile" car elle est légèrement inférieure à un mile terrestre. La première compétition olympique du 1500 mètres pour les hommes a eu lieu lors des Jeux olympiques de [[Athènes]] en [[1896]], et ce n'est qu'en [[1972]] à [[Munich]] que les femmes ont été autorisées à y participer aux Jeux olympiques.
+Un fait étonnant à propos du 1500 mètres est que cette distance est souvent qualifiée de "course de la métrique mile" car elle est légèrement inférieure à un mile terrestre. La première compétition olympique du 1500 mètres pour les hommes a eu lieu lors des [[Jeux Olympiques|Jeux olympiques]] de [[Athènes]] en [[1896]], et ce n'est qu'en [[1972]] à [[Munich]] que les femmes ont été autorisées à y participer aux Jeux olympiques.
 
 ###### Archives questions
 

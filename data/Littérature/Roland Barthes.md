@@ -38,7 +38,7 @@ Quel penseur occupe de 1977 à 1980 la chaire de sémiologie littéraire du [[Co
 
 Outre ses contributions majeures à la théorie littéraire, il est connu pour son livre influent "[[Mythologies]]", publié en 1957, qui analyse la société de consommation de l'époque. 
 
-Un fait étonnant est qu'en 1977, [[Roland Barthes]] est élu au Collège de France, mais il est unique en ce sens qu'il est le seul titulaire à n'avoir jamais obtenu l'agrégation, un fait rare pour un intellectuel français de sa stature. 
+Un fait étonnant est qu'en 1977, [[Roland Barthes]] est élu au [[Collège de France]], mais il est unique en ce sens qu'il est le seul titulaire à n'avoir jamais obtenu l'agrégation, un fait rare pour un intellectuel français de sa stature. 
 
 Il est décédé le 26 mars 1980 à Paris, à la suite d'un accident de la route, laissant derrière lui un héritage intellectuel qui continue d'inspirer et de susciter des débats aujourd'hui.
 

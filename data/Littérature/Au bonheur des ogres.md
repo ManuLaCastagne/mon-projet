@@ -32,7 +32,7 @@ revue_claude: 2026-12-05
 
 Dans quel roman de [[Daniel Pennac]] publié en 1985 retrouve-t-on le premier volet des aventures de [[Benjamin Malaussène]], un personnage travaillant comme bouc émissaire pour un grand magasin parisien ?
 
-Quel roman paru en 1985 est le 1er volet de la série de Daniel Pennac dont le héros est Benjamin Malaussène ?
+Quel roman paru en 1985 est le 1er volet de la série de [[Daniel Pennac]] dont le héros est Benjamin Malaussène ?
 
 Dans quel roman de [[Daniel Pennac]], dont le titre s'inspire d'un roman d'[[Émile Zola]], des bombes explosent-elles dans un grand magasin ?
 

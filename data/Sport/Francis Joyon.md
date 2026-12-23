@@ -35,9 +35,9 @@ Quel skippeur a réalisé le plus grand nombre de tours du monde en solitaire au
 
 ###### Description
 
-[[Francis Joyon]] est un navigateur français né le 28 mai 1956 à [[Hanches]], une commune située dans le département d'Eure-et-Loir. 
+[[Francis Joyon]] est un navigateur français né le 28 mai 1956 à [[Hanches]], une commune située dans le département d'[[Eure-et-Loir]]. 
 
-Réputé pour ses exploits en solitaire, il a remporté le Trophée Jules Verne en 2004, établissant un record en 57 jours et 13 heures pour le tour du monde à la voile sous l'ancien règlement. 
+Réputé pour ses exploits en solitaire, il a remporté le Trophée [[Jules Verne]] en 2004, établissant un record en 57 jours et 13 heures pour le tour du monde à la voile sous l'ancien règlement. 
 
 Un fait étonnant le concernant est qu'il réussit à battre son propre record en 2008 avec une traversée en 57 jours, 13 heures, 34 minutes et 6 secondes malgré des déboires techniques au cours du voyage. 
 

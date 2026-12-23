@@ -24,7 +24,7 @@ Quelle créature est largement présente dans la région amazonienne et est souv
 
 ###### Description
 
-Le [[Sajou]], [[primate]] également connu sous le nom de "[[capucin]]", est un primate appartenant à l'ordre des [[Primates]] et à la famille des [[Cebidae]]. Son nom scientifique est [[Cebus capucinus]], et on le trouve principalement en [[Amérique centrale]] et en [[Amérique du Sud]].
+Le [[Sajou]], [[Primates|primate]] également connu sous le nom de "[[capucin]]", est un primate appartenant à l'ordre des [[Primates]] et à la famille des [[Cebidae]]. Son nom scientifique est [[Cebus capucinus]], et on le trouve principalement en [[Amérique centrale]] et en [[Amérique du Sud]].
 
 Les Sajous jouent souvent un rôle culturel en étant associés à la malice et à l'intelligence dans des récits autochtones et sont fréquemment représentés dans les médias comme des compagnons espiègles.
 

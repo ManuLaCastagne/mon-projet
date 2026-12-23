@@ -25,14 +25,14 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel réalisateur a remporté la Palme d'or à Cannes en 1994 avec « [[Pulp Fiction]] » ?
+Quel réalisateur a remporté la [[Palme d'or]] à Cannes en 1994 avec « [[Pulp Fiction]] » ?
 
 Quel cinéaste né à Knoxville en 1963 a réalisé « [[Reservoir Dogs]] » en 1992 ?
 
-Quel réalisateur a signé les deux volets de « Kill Bill » en 2003 et 2004, puis « Inglourious Basterds » en 2009 ?
+Quel réalisateur a signé les deux volets de « [[Kill Bill]] » en 2003 et 2004, puis « [[Inglourious Basterds]] » en 2009 ?
 
 ###### Description
 
-[[Quentin Tarantino]], né en 1963 à Knoxville (Tennessee), est un réalisateur, producteur, scénariste, acteur et écrivain américain. Il se fait connaître dans les années 1990 avec « [[Reservoir Dogs]] » (1992) et « [[Pulp Fiction]] » (1994), Palme d'or à Cannes.
+[[Quentin Tarantino]], né en 1963 à Knoxville (Tennessee), est un réalisateur, producteur, scénariste, acteur et écrivain américain. Il se fait connaître dans les années 1990 avec « [[Reservoir Dogs]] » (1992) et « [[Pulp Fiction]] » (1994), [[Palme d'or]] à Cannes.
 
-Suivent « Jackie Brown » (1997), les deux volets de « Kill Bill » (2003 et 2004), « Inglourious Basterds » (2009), « Django Unchained » (2012) et « Once Upon a Time… in Hollywood » (2019). Son style se reconnaît à sa narration non linéaire, à ses dialogues riches en références à la culture populaire et à ses scènes d'une grande violence ; il joue souvent de petits rôles dans ses films.
+Suivent « Jackie Brown » (1997), les deux volets de « [[Kill Bill]] » (2003 et 2004), « [[Inglourious Basterds]] » (2009), « Django Unchained » (2012) et « Once Upon a Time… in Hollywood » (2019). Son style se reconnaît à sa narration non linéaire, à ses dialogues riches en références à la culture populaire et à ses scènes d'une grande violence ; il joue souvent de petits rôles dans ses films.

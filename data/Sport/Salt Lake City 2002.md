@@ -28,9 +28,9 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Lors de quels Jeux olympiques d'hiver le skeleton féminin et le bobsleigh féminin ont-ils fait leur entrée au programme ?
+Lors de quels [[Jeux olympiques d'hiver]] le skeleton féminin et le bobsleigh féminin ont-ils fait leur entrée au programme ?
 
-Quels Jeux olympiques d'hiver ont été marqués par un scandale en patinage artistique, les fédérations russe et française étant accusées d'avoir arrangé les notes des juges ?
+Quels [[Jeux olympiques d'hiver]] ont été marqués par un scandale en patinage artistique, les fédérations russe et française étant accusées d'avoir arrangé les notes des juges ?
 
 ###### Description
 

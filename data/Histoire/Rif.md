@@ -39,6 +39,6 @@ Le [[Rif]] est une région montagneuse située dans le nord du [[Maroc]], connue
 
 Entre 1921 et 1926, elle a été le théâtre de la guerre du [[Rif]] où le chef rebelle [[Abd el-Krim]] a défié la domination franco-espagnole, conduisant temporairement à la création de l'éphémère République du Riff, dissoute en 1926. 
 
-Un fait étonnant est que durant la guerre du [[Rif]], les troupes espagnoles ont utilisé des armes chimiques, marquant un des premiers usages de telles armes après la Première Guerre mondiale. 
+Un fait étonnant est que durant la guerre du [[Rif]], les troupes espagnoles ont utilisé des armes chimiques, marquant un des premiers usages de telles armes après la [[Première Guerre mondiale]]. 
 
 Le [[Rif]] a également été le lieu de découvertes archéologiques importantes, notamment celle de l'Homme de [[Taforalt]] datant de 15 000 ans, ce qui en fait l'un des plus anciens sites de sépulture d'Afrique du Nord.

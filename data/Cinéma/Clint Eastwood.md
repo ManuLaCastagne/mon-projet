@@ -43,7 +43,7 @@ Quel acteur-réalisateur incarne [[William Munny]], ancien tueur reprenant les a
 
 ###### Description
 
-[[Clint Eastwood]], né en 1930, est une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. Sa carrière a véritablement décollé avec le rôle de [[L'Homme sans nom]] dans la trilogie du dollar réalisée par [[Sergio Leone]] dans les années 1960, notamment avec le film "Pour une poignée de dollars" sorti en 1964. En tant que réalisateur, [[Eastwood]] a remporté l'Oscar du meilleur réalisateur pour "Impitoyable" en 1992 et "[[Million Dollar Baby]]" en 2004.
+[[Clint Eastwood]], né en 1930, est une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. Sa carrière a véritablement décollé avec le rôle de [[L'Homme sans nom]] dans la trilogie du dollar réalisée par [[Sergio Leone]] dans les années 1960, notamment avec le film "[[Pour une poignée de dollars]]" sorti en 1964. En tant que réalisateur, [[Eastwood]] a remporté l'Oscar du meilleur réalisateur pour "Impitoyable" en 1992 et "[[Million Dollar Baby]]" en 2004.
 
 En 2008, il a aussi dirigé et joué dans le film acclamé "Gran Torino", confirmant son statut de légende vivante d'[[Hollywood]].
 

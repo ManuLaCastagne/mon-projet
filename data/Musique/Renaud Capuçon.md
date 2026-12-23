@@ -22,18 +22,19 @@ indice_6:
   - marié à Laurence Ferrari
 culture_g_score: 60
 culture_g_justification: "Violoniste français médiatique et reconnu, mais encore relativement spécialisé malgré ses liens avec l'opéra, les orchestres et la vie culturelle."
+revue_claude: 2026-12-19
 ---
 ![Image de Renaud Capuçon](https://upload.wikimedia.org/wikipedia/commons/f/f1/Renaud_Capu%C3%A7on_2013.jpg)
 
 ###### Questions
 
-Quel frère d'un violoncelliste prénommé Gautier, époux de la journaliste [[Laurence Ferrari]], a animé la chronique radio "Laissez-vous tenter" ?
+Quel violoniste, frère aîné du violoncelliste Gautier, a épousé la journaliste [[Laurence Ferrari]] en 2009 ?
 
-Quel violoniste français, né en 1976, a été nommé Chevalier de l'Ordre national du Mérite en 2011 ? <!-- score: 6 -->
+Quel violoniste français né en 1976 a été fait [[Chevalier de la Légion d'honneur|chevalier de la Légion d'honneur]] en 2016 ?
 
 Quel virtuose de la musique classique a fondé le Festival de [[Pâques]] à [[Aix-en-Provence]] en 2013 ? 
 
-Quel célèbre musicien, connu pour jouer un violon [[Guarnerius]] datant de 1737, a été nommé directeur artistique de l'[[Orchestre de chambre de Lausanne]] en 2016 ?
+Quel violoniste a été nommé en mai 2021 chef titulaire de l'[[Orchestre de chambre de Lausanne]] ?
 
 ###### Description
 
@@ -43,4 +44,12 @@ Il a débuté sa formation musicale au Conservatoire de Paris, où il est entré
 
 Fait étonnant, [[Renaud Capuçon]] a eu l'honneur de jouer sur un violon exceptionnel, le "Guarneri del Gesù" de 1737, un instrument estimé à plusieurs millions d'euros, ce qui pourrait constituer la question d’un quiz demandant quel violoniste français a joué sur cet instrument rare. 
 
-Son influence dans le monde de la musique classique est telle qu’en 2011, il a été nommé "Chevalier de la Légion d'honneur", une des plus hautes distinctions françaises.
+Son influence dans le monde de la musique classique est telle qu’en 2011, il a été nommé "[[Chevalier de la Légion d'honneur]]", une des plus hautes distinctions françaises.
+
+###### Archives questions
+
+Quel célèbre musicien, connu pour jouer un violon [[Guarnerius]] datant de 1737, a été nommé directeur artistique de l'[[Orchestre de chambre de Lausanne]] en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel frère d'un violoncelliste prénommé Gautier, époux de la journaliste [[Laurence Ferrari]], a animé la chronique radio "Laissez-vous tenter" ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel violoniste français, né en 1976, a été nommé Chevalier de l'Ordre national du Mérite en 2011 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

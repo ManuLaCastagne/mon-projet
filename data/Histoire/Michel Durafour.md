@@ -38,7 +38,7 @@ Quel homme politique stéphanois, né en 1920 et mort en 2017, a aussi écrit so
 
 Il est particulièrement connu pour avoir été ministre sous les gouvernements de [[Valéry Giscard d'Estaing]] et [[François Mitterrand]], incarnant ainsi une rare continuité politique sous deux présidences de sensibilité différente. 
 
-Un fait étonnant sur [[Michel Durafour]] est qu’il a été le seul homme politique à recevoir la médaille de la Résistance française dès 1946 pour son rôle actif dans la résistance pendant la Seconde Guerre mondiale. 
+Un fait étonnant sur [[Michel Durafour]] est qu’il a été le seul homme politique à recevoir la médaille de la Résistance française dès 1946 pour son rôle actif dans la résistance pendant la [[Seconde Guerre mondiale]]. 
 
 Il a également été maire de [[Saint-Étienne]] pendant près de 20 ans, de 1964 à 1977, transformant considérablement la ville sur le plan urbanistique.
 

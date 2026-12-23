@@ -26,7 +26,7 @@ culture_g_justification: "Nom emblématique de l’aviation grâce à l’exploi
 
 ###### Questions
 
-Quel nom portait le petit avion à hélice à bord duquel Charles Lindbergh, évoqué par la chanson de R.Charlebois, a réussi la 1re traversée en solitaire et sans escale de l'Atlantique Nord en mai 1927 ?
+Quel nom portait le petit avion à hélice à bord duquel [[Charles Lindbergh]], évoqué par la chanson de R.Charlebois, a réussi la 1re traversée en solitaire et sans escale de l'Atlantique Nord en mai 1927 ?
 
 Quel est le nom de l'avion utilisé par [[Charles Lindbergh]] pour réaliser le premier vol transatlantique sans escale d'ouest en est en [[1927]] ? <!-- score: 3 -->
 

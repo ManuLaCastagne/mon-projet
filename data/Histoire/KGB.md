@@ -39,6 +39,6 @@ Le [[KGB]], acronyme de Komitet gosudarstvennoy bezopasnosti, a été fondé en 
 
 Cette organisation a servi de principal service de sécurité pour le gouvernement soviétique, engageant des activités d'espionnage international, de contre-espionnage, et de sécurité interne. 
 
-Un fait étonnant est que le [[KGB]] est connu pour avoir infiltré le MI6 britannique avec succès pendant la Guerre froide, à travers son agent double notoire [[Kim Philby]], qui a révélé de nombreux secrets avant de faire défection en [[Moscou]] en 1963. 
+Un fait étonnant est que le [[KGB]] est connu pour avoir infiltré le MI6 britannique avec succès pendant la [[Guerre froide]], à travers son agent double notoire [[Kim Philby]], qui a révélé de nombreux secrets avant de faire défection en [[Moscou]] en 1963. 
 
 À son apogée, le [[KGB]] employait plus de 480 000 personnes dans divers départements, faisant de lui l'un des plus grands services secrets du monde à cette période.

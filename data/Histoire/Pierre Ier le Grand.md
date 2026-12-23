@@ -35,6 +35,8 @@ Quel réformateur russe a fondé la ville de [[Saint-Pétersbourg]] en [[1703]] 
 
 Quel tsar a voyagé incognito en Europe occidentale en 1697, lors de la Grande Ambassade, pour étudier la construction navale ?
 
+Quel tsar instaure en 1704 un impôt spécial sur le port de la [[barbe]], pour occidentaliser la Russie ?
+
 ###### Description
 
 [[Pierre Ier le Grand]], né en 1672, fut le tsar reformateur de [[Russie]] qui modernisa et occidentalisa son pays au tournant du XVIIIe siècle. 
@@ -50,3 +52,21 @@ Il est également célèbre pour sa "Grande Ambassade", un voyage de deux ans d�
 Quel monarque russe a voyagé incognito en [[1697]] sous le nom de "[[Pierre Mikhaïlovitch]]" pour étudier les techniques navales et industrielles en [[Europe occidentale]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel tsar de Russie a créé la première flotte militaire moderne de son pays en [[1696]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel souverain a introduit une taxe sur la [[barbe]] en [[1705]], marquant ainsi son effort pour occidentaliser et moderniser la [[Russie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel monarque russe, né en [[1672]] et décédé en [[1725]], est connu pour avoir fondé la ville de [[Saint-Pétersbourg]] en [[1703]] en tant que "fenêtre sur l'Europe" ? <!-- fusion 2026-12-22 : reprise de « Pierre Ier, le Grand », écartée à la main -->
+
+Quel tsar a voyagé incognito à travers [[Europe]] pendant la [[Grande Ambassade]] de [[1697]] à [[1698]] pour apprendre les techniques militaires et industrielles occidentales afin de moderniser son pays ? <!-- fusion 2026-12-22 : reprise de « Pierre Ier, le Grand », écartée à la main -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Pierre Ier, le Grand » -->
+
+[[Pierre Ier, le Grand]] fut un tsar emblématique de [[Russie]] qui régna de 1682 à 1725, jouant un rôle crucial dans la modernisation de son pays. 
+
+Né en 1672, [[Pierre Ier]] est connu pour avoir fondé [[Saint-Pétersbourg]] en 1703, une ville qui devint la "fenêtre sur l'Occident" de l'Empire russe. 
+
+Un fait étonnant à propos de ce monarque est son impressionnante stature, mesurant environ 2,03 mètres, ce qui est considérablement au-dessus de la moyenne de son époque. 
+
+Sous son règne, il engagea des réformes significatives influencées par ses voyages incognito en Europe occidentale, ce qui permit à la [[Russie]] de devenir une puissance majeure sur la scène internationale.

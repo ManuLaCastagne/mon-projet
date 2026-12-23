@@ -29,7 +29,7 @@ revue_claude: 2026-12-06
 
 Quel coureur cycliste a remporté en 1903 le premier [[Tour de France]] de l'histoire, devant Lucien Pothier ?
 
-Quel coureur, arrivé premier du Tour de France 1904, en a été déclassé au profit du jeune Henri Cornet ?
+Quel coureur, arrivé premier du [[Tour de France]] 1904, en a été déclassé au profit du jeune Henri Cornet ?
 
 Quel cycliste né en 1871 dans la Vallée d'Aoste, ancien ramoneur, a remporté [[Paris-Roubaix]] en 1897 et en 1898 ?
 

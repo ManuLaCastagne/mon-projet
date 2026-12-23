@@ -24,7 +24,7 @@ revue_claude: 2026-12-03
 
 Par quels rapides, numérotés de 1 à 6 dans le sens aval-amont, le cours d'eau naturel du Nil est-il coupé aux confins soudano-égyptien ?
 
-Comment appelle-t-on les six zones de rapides du Nil, entre Assouan et Khartoum, qui entravaient la navigation ?
+Comment appelle-t-on les six zones de rapides du Nil, entre [[Assouan]] et [[Khartoum]], qui entravaient la navigation ?
 
 ###### Description
 

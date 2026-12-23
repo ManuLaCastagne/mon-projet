@@ -45,7 +45,7 @@ Elle a été une figure éminente du mouvement surréaliste dans les années 193
 
 Un fait étonnant peu connu est que [[Dora Maar]] a pris la célèbre photographie du tableau inachevé de [[Picasso]], "Guernica", en 1937, ce qui en fait une documentariste essentielle du processus créatif du maître. 
 
-Après la Seconde Guerre mondiale, elle s'est éloignée de la scène artistique publique et a vécu dans l'ombre de son passé jusqu'à sa mort en 1997, même si ses œuvres commencent à être redécouvertes et réévaluées depuis les années 2000.
+Après la [[Seconde Guerre mondiale]], elle s'est éloignée de la scène artistique publique et a vécu dans l'ombre de son passé jusqu'à sa mort en 1997, même si ses œuvres commencent à être redécouvertes et réévaluées depuis les années 2000.
 
 ###### Archives questions
 

@@ -34,7 +34,7 @@ Quel livre du [[Nouveau Testament]], attribué au disciple bien-aimé, rapporte 
 
 ###### Description
 
-L'[[Évangile selon Saint-Jean]] est l'un des quatre évangiles du Nouveau Testament et est attribué à [[Jean l'Apôtre]], qui serait originaire de [[Bethsaïde]], une ville située dans l'ancienne région de Galilée. 
+L'[[Évangile selon Saint-Jean]] est l'un des quatre évangiles du [[Nouveau Testament]] et est attribué à [[Jean l'Apôtre]], qui serait originaire de [[Bethsaïde]], une ville située dans l'ancienne région de Galilée. 
 
 Écrit entre 90 et 100 après J.-C., cet évangile se distingue par sa théologie développée et son style poétique, en éloignant des récits synoptiques présents chez [[Matthieu]], [[Marc]] et [[Luc]]. 
 

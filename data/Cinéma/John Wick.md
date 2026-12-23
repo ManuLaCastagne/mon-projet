@@ -20,7 +20,7 @@ indice_6 :
   - Chien
 culture_g_score: 73
 culture_g_justification: "La franchise John Wick et Keanu Reeves sont des références contemporaines fréquentes, mais les angles restent principalement liés au cinéma d'action."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-15
 ---
 ![Image de John Wick](https://upload.wikimedia.org/wikipedia/commons/4/4c/John_Wick_-_Lucca_2017.jpg)
 
@@ -30,7 +30,7 @@ Dans quel film de [[2014]] un ancien tueur à gages incarné par [[Keanu Reeves]
 
 Quel tueur à gages, surnommé « Baba Yaga » par la pègre, est incarné par [[Keanu Reeves]] dans une saga lancée en 2014 ?
 
-Quel film réalisé par [[Chad Stahelski]], où le personnage principal est connus pour ses costumes noirs élégants et ses scènes d'action chorégraphiées, est sorti en [[2017]] ?
+Dans quelle saga de [[Chad Stahelski]] le héros doit-il, dans le volet de 2017, payer une dette à Santino D'Antonio, parrain de la [[Camorra]] ?
 
 ###### Description
 
@@ -45,3 +45,5 @@ Le succès du film a conduit à la création d'une franchise durable, et en [[20
 ###### Archives questions
 
 Quel personnage de cinéma sorti en [[2019]], célèbre pour ses compétences en arts martiaux et sa vengeance féroce, évolue dans un monde souterrain de criminels avec une organisation nommée la [[Table Haute]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film réalisé par [[Chad Stahelski]], où le personnage principal est connus pour ses costumes noirs élégants et ses scènes d'action chorégraphiées, est sorti en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

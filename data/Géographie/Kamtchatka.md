@@ -22,6 +22,7 @@ indice_6:
   - Petropavlovsk-Kamchatski
 culture_g_score: 80
 culture_g_justification: "Péninsule russe spectaculaire, rentable pour les volcans, les explorations, la faune, la géographie et la culture populaire."
+revue_claude: 2026-12-17
 ---
 ![Image de Kamtchatka](https://upload.wikimedia.org/wikipedia/commons/7/70/Tolbachik_volcano_1975_cone_pano_Kamchatka_on_2015-07-28.png)
 
@@ -30,9 +31,9 @@ culture_g_justification: "Péninsule russe spectaculaire, rentable pour les volc
 
 Quelle péninsule russe est située entre la [[mer de Béring]] et la [[mer d'Okhotsk]] ? <!-- score: 5 -->
 
-Quelle péninsule de l'Extrême-Orient russe, souvent surnommée "le bout du monde", abrite plus de 300 volcans ? <!-- score: 6 -->
+Quelle péninsule a ses volcans inscrits au patrimoine mondial de l'UNESCO depuis 1996 ?
 
-Quelle région, s'étendant sur environ 472 300 km², est connue pour sa densité de grizzlis et a popularisé le documentaire [[Grizzly Man]] en 2005 ?
+Quelle péninsule volcanique de l'Extrême-Orient russe, longue de 1 380 km, tire son nom de son principal cours d'eau ?
 ###### Description
 
 [[La péninsule du Kamtchatka]] est située dans l'Extrême-Orient russe, bordée à l'ouest par la [[mer d'Okhotsk]] et à l'est par l'[[océan Pacifique]]. 
@@ -42,3 +43,9 @@ Cette région volcanique abrite plus de 160 volcans, dont 29 sont actifs, et ell
 En raison de sa faible densité de population, la nature préservée de [[Kamtchatka]] offre un habitat pour une faune diversifiée, notamment l'une des plus grandes populations d'ours bruns au monde.
 
 Fait étonnant : le [[Kamtchatka]] abrite la Vallée des geysers, découverte en 1941, qui est le deuxième plus grand champ de geysers au monde après le parc national de Yellowstone, un détail souvent ignoré.
+
+###### Archives questions
+
+Quelle région, s'étendant sur environ 472 300 km², est connue pour sa densité de grizzlis et a popularisé le documentaire [[Grizzly Man]] en 2005 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle péninsule de l'Extrême-Orient russe, souvent surnommée "le bout du monde", abrite plus de 300 volcans ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

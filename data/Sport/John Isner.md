@@ -33,7 +33,7 @@ Quel joueur de tennis a été vainqueur en simple de la [[Coupe Davis]] avec l'�
 
 ###### Description
 
-[[John Isner]] est un joueur de tennis professionnel né à [[Greensboro]], Caroline du Nord, aux États-Unis, le 26 avril 1985. 
+[[John Isner]] est un joueur de tennis professionnel né à [[Greensboro]], [[Caroline du Nord]], aux États-Unis, le 26 avril 1985. 
 
 Il est principalement célèbre pour avoir disputé le plus long match de l'histoire du tennis contre [[Nicolas Mahut]] lors du tournoi de [[Wimbledon]] en 2010, match qui s'est étalé sur trois jours et a duré 11 heures et 5 minutes. 
 

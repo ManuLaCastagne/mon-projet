@@ -13,7 +13,7 @@ indice_6:
 ---
 ###### Questions
 
-Quel terme de [[saliculture]] désigne l'ouverture par laquelle l’eau de la mer entre dans le premier réservoir d’un [[marais salant]] ?
+Quel terme de [[saliculture]] désigne l'ouverture par laquelle l’eau de la mer entre dans le premier réservoir d’un [[Marais salants|marais salant]] ?
 
 ###### Description
 

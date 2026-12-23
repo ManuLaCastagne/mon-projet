@@ -31,7 +31,7 @@ Quel terme administratif, supprimé à Paris en [[1943]], désignait un droit pe
 
 Quel système fiscal, ayant existé sous l'[[Ancien Régime]], était chargé de prélever des taxes sur les produits alimentaires aux portes des villes françaises ?
 
-Quelle institution, souvent représentée par une barrière aux entrées de ville, a été abolie en France au cours de la Seconde Guerre mondiale ?
+Quelle institution, souvent représentée par une barrière aux entrées de ville, a été abolie en France au cours de la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

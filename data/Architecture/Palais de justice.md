@@ -30,9 +30,9 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel vaste ensemble judiciaire situé sur l’[[île de la Cité]] occupe une partie de l’ancien [[palais de la Cité]], résidence des rois de France au Moyen Âge ?
+Quel vaste ensemble judiciaire situé sur l’[[île de la Cité]] occupe une partie de l’ancien [[palais de la Cité]], résidence des [[Rois de France|rois de France]] au Moyen Âge ?
 
-Quel édifice de l'île de la Cité abrite la [[Cour de cassation]] et la [[cour d'appel de Paris]], que le [[tribunal judiciaire de Paris]] a quitté en 2018 pour les [[Batignolles]] ?
+Quel édifice de l'[[île de la Cité]] abrite la [[Cour de cassation]] et la [[cour d'appel de Paris]], que le [[tribunal judiciaire de Paris]] a quitté en 2018 pour les [[Batignolles]] ?
 
 Quel palais parisien jouxte la [[Sainte-Chapelle]] et la [[Conciergerie]] et fut notamment le théâtre de grands procès, dont celui de [[Marie-Antoinette]] en 1793 dans les espaces alors affectés au [[Tribunal révolutionnaire]] ?
 
@@ -44,7 +44,7 @@ Ce palais a été le siège de nombreuses institutions judiciaires françaises, 
 
 Un fait étonnant est que la [[Sainte-Chapelle]], un joyau de l'architecture gothique, fait partie intégrante du complexe judiciaire, ayant été édifiée en 1248 pour abriter les reliques de la [[Passion du Christ]].  
 
-En 1914, lors de la Première Guerre mondiale, une partie du Palais de Justice fut mystérieusement incendiée, causant d'importants dommages aux archives judiciaires.
+En 1914, lors de la [[Première Guerre mondiale]], une partie du Palais de Justice fut mystérieusement incendiée, causant d'importants dommages aux archives judiciaires.
 
 ###### Archives questions
 

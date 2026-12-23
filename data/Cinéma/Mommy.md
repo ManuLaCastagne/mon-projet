@@ -27,9 +27,9 @@ culture_g_justification: "Film important dans la carrière de Xavier Dolan et as
 
 ###### Questions
 
-Quel film réalisé par [[Xavier Dolan]] a remporté le Prix du Jury au Festival de Cannes en 2014 ?
+Quel film réalisé par [[Xavier Dolan]] a remporté le Prix du Jury au [[Festival de Cannes]] en 2014 ?
 
-En 2014, dans quel film de Xavier Dolan, récompensé à Cannes, une femme et son fils violent sont-ils aidés par une voisine?
+En 2014, dans quel film de [[Xavier Dolan]], récompensé à Cannes, une femme et son fils violent sont-ils aidés par une voisine?
 
 Quelle œuvre cinématographique utilise le format d'image 1:1 pour sublimer son esthétique visuelle ?
 
@@ -39,6 +39,6 @@ Dans quel film sorti en 2014 l'acteur [[Antoine-Olivier Pilon]] incarne-t-il un 
 
 [[Mommy]] est un film dramatique réalisé par [[Xavier Dolan]], sorti en 2014. Ce long métrage canadien met en scène [[Anne Dorval]], [[Antoine Olivier Pilon]] et [[Suzanne Clément]], explorant les dynamiques familiales complexes autour d'une mère célibataire et de son fils souffrant de troubles comportementaux. 
 
-Le film a été présenté au Festival de Cannes en 2014, où il a remporté le [[Prix du Jury]], partagé avec [[Adieu au langage]] de [[Jean-Luc Godard]]. 
+Le film a été présenté au [[Festival de Cannes]] en 2014, où il a remporté le [[Prix du Jury]], partagé avec [[Adieu au langage]] de [[Jean-Luc Godard]]. 
 
 La bande originale du film inclut des morceaux célèbres tels que "Wonderwall" de [[Oasis]], se déroulant dans le contexte d'un récit poignant sur l'amour inconditionnel.

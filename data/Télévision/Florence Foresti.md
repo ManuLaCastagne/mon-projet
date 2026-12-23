@@ -36,7 +36,7 @@ Quelle humoriste, née en 1973 à [[Vénissieux]], a débuté en 1998 avec le tr
 
 [[Florence Foresti]], humoriste et actrice française renommée, a commencé sa carrière télévisée en 2004 en se faisant connaître grâce à l'émission « [[On a tout essayé]] » animée par [[Laurent Ruquier]] sur [[France 2]].
 
-En 2009, elle a marqué les esprits en devenant la première femme à recevoir le globe de cristal de la meilleure humoriste, une récompense qui souligne son impact significatif dans le milieu du spectacle en France.
+En 2009, elle a marqué les esprits en devenant la [[première femme]] à recevoir le globe de cristal de la meilleure humoriste, une récompense qui souligne son impact significatif dans le milieu du spectacle en France.
 
 Peu de gens le savent, mais [[Florence Foresti]] détient le record de l'émission « [[Taratata]] » pour avoir interprété le plus grand nombre de pastiches musicaux en une seule soirée, une performance qui a démontré son talent autant dans la comédie que dans la musique.
 

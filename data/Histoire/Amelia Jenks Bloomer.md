@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quelle militante américaine a donné son nom à une culotte bouffante portée sous une jupe courte, au milieu du XIXe siècle ?
 
-Quelle militante a été la première femme à posséder, gérer et éditer un journal pour les femmes, [[The Lily]], paru de 1849 à 1853 ?
+Quelle militante a été la [[première femme]] à posséder, gérer et éditer un journal pour les femmes, [[The Lily]], paru de 1849 à 1853 ?
 
 Quelle militante américaine de la tempérance et des droits des femmes, née en 1818 dans l'État de New York, est morte en 1894 dans l'Iowa ?
 

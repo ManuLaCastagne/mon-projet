@@ -32,7 +32,7 @@ culture_g_justification: "Préfecture de la Creuse très peu connue, dont les po
 ![[Carte_Guéret.png]]
 ###### Questions
 
-Quelle commune française, située dans le département de la [[Creuse]], a accueilli une étape du Tour de France pour la première fois en 1964 ?
+Quelle commune française, située dans le département de la [[Creuse]], a accueilli une étape du [[Tour de France]] pour la première fois en 1964 ?
 
 Dans quelle ville les archives départementales de la [[Creuse]] ont-elles été fondées en 1796 ?
 

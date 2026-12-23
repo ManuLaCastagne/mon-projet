@@ -27,7 +27,7 @@ Quelle race de chiens franco-belge accompagnait les « toucheurs de bœufs » ve
 
 Quelle race de chien a été surnommée "la vache des pauvres" en [[France]] grâce à ses aptitudes à la garde du bétail et à son rôle traditionnel dans les fermes du [[Nord]] au début du [[XXe siècle]] ? <!-- score: 3 -->
 
-Quelle race de chiens, reconnue seulement en 1912, a dû être reconstituée après la Première Guerre mondiale ?
+Quelle race de chiens, reconnue seulement en 1912, a dû être reconstituée après la [[Première Guerre mondiale]] ?
 
 ###### Description
 
@@ -35,7 +35,7 @@ Le [[Bouvier des Flandres]] est une race de chien originaire des régions belges
 
 Reconnu officiellement comme race en 1912, il se distingue par sa robustesse et sa capacité de travail remarquable, avec une apparence distinctive due à son poil fourni et rugueux. 
 
-Un fait étonnant sur le [[Bouvier des Flandres]] est qu'il a failli disparaître après la Première Guerre mondiale en raison de la grande dévastation des terres agricoles en [[Flandre]] ; cependant, quelques passionnés ont réussi à préserver la race, et elle a connu une véritable renaissance au milieu du XXe siècle.
+Un fait étonnant sur le [[Bouvier des Flandres]] est qu'il a failli disparaître après la [[Première Guerre mondiale]] en raison de la grande dévastation des terres agricoles en [[Flandre]] ; cependant, quelques passionnés ont réussi à préserver la race, et elle a connu une véritable renaissance au milieu du XXe siècle.
 
 Aujourd'hui, ce chien polyvalent est également apprécié pour ses compétences en tant que chien policier et de sauvetage, ce qui témoigne de son intelligence exceptionnelle et de son adaptabilité.
 

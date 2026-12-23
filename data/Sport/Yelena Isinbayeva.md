@@ -31,7 +31,7 @@ Quelle athlète russe a remporté la médaille d'or en saut à la perche fémini
 
 Quel record féminin de saut à la perche a été franchi pour la première fois à une hauteur de 5,06 mètres en [[2009]] à [[Zurich]] par une athlète célèbre ?
 
-Qui est la première femme à avoir franchi la barre des 5 mètres en saut à la perche lors d'une compétition d'[[athlétisme]] interne en [[2005]] ?
+Qui est la [[première femme]] à avoir franchi la barre des 5 mètres en saut à la perche lors d'une compétition d'[[athlétisme]] interne en [[2005]] ?
 
 ###### Description
 
@@ -39,6 +39,6 @@ Qui est la première femme à avoir franchi la barre des 5 mètres en saut à la
 
 Elle détient le record du monde en plein air avec un saut de 5,06 mètres, établi en 2009. 
 
-Un fait étonnant est qu'en 2004, elle est devenue la première femme à franchir la barre des 5 mètres en compétition, ce qui a révolutionné le sport. 
+Un fait étonnant est qu'en 2004, elle est devenue la [[première femme]] à franchir la barre des 5 mètres en compétition, ce qui a révolutionné le sport. 
 
 [[Yelena Isinbayeva]] a décroché deux médailles d'or olympiques, à [[Athènes]] en 2004 et à [[Pékin]] en 2008, consolidant ainsi son statut de grande championne des temps modernes.

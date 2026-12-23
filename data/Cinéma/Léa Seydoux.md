@@ -38,7 +38,7 @@ Quelle actrice joue Belle face à [[Vincent Cassel]] dans [[La Belle et la Bête
 
 ###### Description
 
-[[Léa Seydoux]] est une actrice française née le 1er juillet 1985 à Paris. Elle a remporté le [[Prix Lumières]] de la meilleure actrice pour son rôle dans "Belle Épine" en 2010. En 2013, elle a reçu la [[Palme d'or]] au Festival de Cannes pour le film "La Vie d'[[Adèle]]". Elle est également connue pour sa participation dans la saga [[James Bond]], où elle incarne le personnage de [[Madeleine Swann]] dans "Spectre" sorti en 2015 et "No Time to Die" en 2021.
+[[Léa Seydoux]] est une actrice française née le 1er juillet 1985 à Paris. Elle a remporté le [[Prix Lumières]] de la meilleure actrice pour son rôle dans "Belle Épine" en 2010. En 2013, elle a reçu la [[Palme d'or]] au [[Festival de Cannes]] pour le film "La Vie d'[[Adèle]]". Elle est également connue pour sa participation dans la saga [[James Bond]], où elle incarne le personnage de [[Madeleine Swann]] dans "Spectre" sorti en 2015 et "No Time to Die" en 2021.
 
 ###### Archives questions
 

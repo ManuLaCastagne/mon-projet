@@ -24,16 +24,17 @@ questions:
  - En 1936, quel chef d'orchestre des "Collégiens" apparaît dans le film "Tout va très bien, madame la marquise", dont le titre reprend l'un de ses succès?
 culture_g_score: 51
 culture_g_justification: "Figure notable de la chanson et du cinéma français d’avant-guerre, mais désormais assez spécialisée et peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-16
 ---
 ![Image de Ray Ventura](https://upload.wikimedia.org/wikipedia/commons/6/60/Ray_Ventura.jpg)
 
 ###### Questions
 
-Quel célèbre chef d'orchestre français, né en 1908, est apparu dans le film "[[Miroir]]" de [[Raymond Rouleau]] en 1947 avec sa troupe des [[Collégiens]] ?
+Quel chef d'orchestre français, né en 1908, fonde dans les années 1930 l'un des premiers orchestres à sketches de France, avec ses « Collégiens » ?
 
-Quel musicien, dont la chanson "((Tout va très bien Madame la Marquise))" est devenue emblématique, a contribué à la bande originale du film "[[Nous irons à Paris]]" sorti en 1950 ?
+Quel chef d'orchestre, oncle de [[Sacha Distel]], produit lui-même des films comme ''[[Nous irons à Paris (film, 1950)|Nous irons à Paris]]'' ?
 
-Quel artiste était non seulement connu pour sa musique, mais a aussi fait une apparition dans le film "((Le Bateau à soupe))" en 1948 réalisé par [[Maurice Gleize]] ?
+Quel chef d'orchestre quitte la France en 1941 avec [[Henri Salvador]] et [[Paul Misraki]] pour une tournée en Amérique du Sud ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ En 1936, il participe au film "[[Feu la mère de Madame]]", basé sur la pièce 
 Il apparaît également dans "[[Mademoiselle s'amuse]]" en 1948, un film musical où son orchestre, les [[Collégiens]], ajoute du dynamisme à l'intrigue.
 
 Sa contribution à "[[Nous irons à Paris]]" en 1950 démontre son influence continue, alors qu'il continue d'intégrer ses talents musicaux à des productions cinématographiques à succès.
+
+###### Archives questions
+
+Quel célèbre chef d'orchestre français, né en 1908, est apparu dans le film "[[Miroir]]" de [[Raymond Rouleau]] en 1947 avec sa troupe des [[Collégiens]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel musicien, dont la chanson "((Tout va très bien Madame la Marquise))" est devenue emblématique, a contribué à la bande originale du film "[[Nous irons à Paris]]" sorti en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel artiste était non seulement connu pour sa musique, mais a aussi fait une apparition dans le film "((Le Bateau à soupe))" en 1948 réalisé par [[Maurice Gleize]] ? <!-- cm003 remplacée 2026-11-23 -->

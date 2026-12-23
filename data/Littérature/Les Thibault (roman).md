@@ -36,7 +36,7 @@ Dans quel suite romanesque publiée entre 1922 et 1940, les lecteurs suivent l'h
 
 La saga familiale [[Les Thibault]], écrite par [[Roger Martin du Gard]], est une série de huit tomes publiés entre 1922 et 1940, qui offre une plongée introspective et sociologique dans la société française du début du XXe siècle.
 
-Située principalement entre 1913 et 1918, l'histoire suit la vie de deux frères, [[Jacques Thibault]] et [[Antoine Thibault]], évoluant sur fond de Première Guerre mondiale, abordant ainsi les grands bouleversements sociopolitiques de l'époque.
+Située principalement entre 1913 et 1918, l'histoire suit la vie de deux frères, [[Jacques Thibault]] et [[Antoine Thibault]], évoluant sur fond de [[Première Guerre mondiale]], abordant ainsi les grands bouleversements sociopolitiques de l'époque.
 
 Fait peu connu, le tome final, intitulé "[[Épilogue]]", est écrit sous une forme inédite, puisque l'auteur a choisi de l'articuler autour d'une série de dialogues et d'un rapport chronologique, ce qui contribue à créer un style relativement avant-gardiste pour l'époque.
 

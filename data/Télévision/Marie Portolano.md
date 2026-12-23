@@ -38,4 +38,4 @@ Elle a commencé sa carrière en tant que journaliste sportive et a travaillé p
 
 En 2021, elle a rejoint [[M6]] pour animer des émissions comme "Le Meilleur Pâtissier". 
 
-Un fait étonnant est que [[Marie Portolano]] est devenue la première femme à réaliser un documentaire pour le label [[Canal+]] Docs, avec "Je ne suis pas une salope, je suis une journaliste", en 2021.
+Un fait étonnant est que [[Marie Portolano]] est devenue la [[première femme]] à réaliser un documentaire pour le label [[Canal+]] Docs, avec "Je ne suis pas une salope, je suis une journaliste", en 2021.

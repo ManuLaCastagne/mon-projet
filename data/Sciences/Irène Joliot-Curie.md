@@ -30,7 +30,7 @@ revue_claude: 2026-12-07
 
 Quelle scientifique, la fille de [[Marie Curie]] et [[Pierre Curie]], a reçu le [[prix Nobel de chimie]] en [[1935]] pour la découverte de la radioactivité artificielle ?
 
-Quelle scientifique, fille de Pierre et Marie Curie, a été nommée sous-secrétaire d'État à la Recherche scientifique en 1936 ?
+Quelle scientifique, fille de [[Pierre et Marie Curie]], a été nommée sous-secrétaire d'État à la Recherche scientifique en 1936 ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-En 2005, dans quel film de Terry Gilliam, [[Monica Bellucci]] interprète-t-elle le rôle d'une sorcière appelée la Reine du miroir ?
+En 2005, dans quel film de [[Terry Gilliam]], [[Monica Bellucci]] interprète-t-elle le rôle d'une sorcière appelée la Reine du miroir ?
 
 Quel film de [[Terry Gilliam]], sorti en 2005, réunit [[Matt Damon]] et [[Heath Ledger]] ?
 

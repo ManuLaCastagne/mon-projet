@@ -40,7 +40,7 @@ Dans quelle ville de [[Californie]] se trouve la maison de plage de [[Charlie Ha
 
 Quelle ville côtière du comté de [[Los Angeles]] possède une jetée construite en 1905 par Frederick Rindge, propriétaire du ranch qui couvrait alors son territoire ?
 
-Sur quelle plage californienne, associée à une série télé où Pamela Anderson portait un maillot rouge, le surf moderne s'est-il développé dans les années 1950 ? <!-- source: tv -->
+Sur quelle plage californienne, associée à une série télé où [[Pamela Anderson]] portait un maillot rouge, le surf moderne s'est-il développé dans les années 1950 ? <!-- source: tv -->
 
 ###### Description
 

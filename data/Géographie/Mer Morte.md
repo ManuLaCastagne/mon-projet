@@ -25,17 +25,18 @@ questions:
  - Quelle mer fermée, située à la frontière entre Israël et la Jordanie se caractérise...
 culture_g_score: 93
 culture_g_justification: "Lieu mondialement célèbre pour sa salinité et son altitude, mobilisable en géographie, religion, histoire et environnement."
+revue_claude: 2026-12-17
 ---
 ![Image de Mer Morte](https://upload.wikimedia.org/wikipedia/commons/f/fe/Saint-%C3%89tienne-de-Mer-Morte_-_Clocher_%26_%C3%A9glise.jpg)
 
 ![[Carte_Mer Morte.png]]
 ###### Questions
 
-Quel est le lieu le plus bas sur Terre, situé à environ 430 mètres sous le niveau de la mer, bordé par [[Israël]], [[Jordanie]] et [[Cisjordanie]] ? <!-- score: 3 -->
+Quel lac salé, à environ −441 m d'altitude, est bordé par [[Israël]], la [[Jordanie]] et la [[Cisjordanie]] ?
 
-Quel plan d'eau contient approximativement 30 % de sel, rendant la baignade très flottante, et s'étend sur une superficie de 605 kilomètres carrés ?
+Quel plan d'eau, d'une salinité d'environ 275 g/L, s'étend sur environ 810 km² ?
 
-Comment s'appelle le lac salé qui recueille les eaux du [[Jourdain]] et dont le niveau continue de baisser en raison de l'évaporation et du prélèvement des eaux apparu depuis les années 1960 ?
+Quel lac salé, alimenté par le [[Jourdain]] et l'Arnon, voit son niveau baisser d'environ un mètre par an ?
 
 ###### Description
 
@@ -46,3 +47,11 @@ Avec une concentration en sel d'environ 340 grammes par litre, soit près de dix
 Un fait étonnant est qu'elle détenait le record du point le plus bas de la surface terrestre avec environ 430 mètres sous le niveau de la mer en 2021. 
 
 Malgré son nom, la [[Mer Morte]] est en réalité dépourvue de presque toute forme de vie en raison de sa haute salinité, mais ses rives sont riches en minéraux bénéfiques utilisés dans les produits cosmétiques.
+
+###### Archives questions
+
+Quel est le lieu le plus bas sur Terre, situé à environ 430 mètres sous le niveau de la mer, bordé par [[Israël]], [[Jordanie]] et [[Cisjordanie]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel plan d'eau contient approximativement 30 % de sel, rendant la baignade très flottante, et s'étend sur une superficie de 605 kilomètres carrés ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment s'appelle le lac salé qui recueille les eaux du [[Jourdain]] et dont le niveau continue de baisser en raison de l'évaporation et du prélèvement des eaux apparu depuis les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

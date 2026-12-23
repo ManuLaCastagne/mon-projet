@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel [[pilote canadien]] a remporté le [[Championnat du monde de Formule 1]] en [[1997]] ?
 
-Quel pilote canadien, fils d'un pilote de Formule 1 mort en 1982, a remporté les [[500 miles d'Indianapolis]] en 1995 ?
+Quel pilote canadien, fils d'un pilote de [[Formule 1]] mort en 1982, a remporté les [[500 miles d'Indianapolis]] en 1995 ?
 
 Quel sportif est entré dans l'histoire en devenant [[Rookie of the Year]] en [[IndyCar]] en [[1994]] avant même de courir en [[Formule 1]] ?
 

@@ -37,7 +37,7 @@ Dans quelle discipline [[Ingemar Stenmark]] a-t-il remporté ses deux premières
 
 Le [[Slalom]] est une discipline du ski alpin où les compétiteurs dévalent une piste marquée par des portes rapprochées, exigeant une grande agilité et rapidité. 
 
-C'est à [[Oslo]] que le [[Slalom]] géant a été inscrit pour la première fois au programme des Jeux olympiques d'hiver en 1952, apportant une nouvelle dimension au monde du ski alpin. 
+C'est à [[Oslo]] que le [[Slalom]] géant a été inscrit pour la première fois au programme des [[Jeux olympiques d'hiver]] en 1952, apportant une nouvelle dimension au monde du ski alpin. 
 
 Un fait étonnant lié au [[Slalom]] est qu'en 1993, lors des Championnats du monde de [[Morioka]], qui se sont déroulés pour la première fois en Asie, [[Tomba La Bomba]] ([[Alberto Tomba]]) a remporté l'or en slalom géant avec une performance qui a marqué les esprits par sa précision et sa vitesse inégalées à l'époque. 
 

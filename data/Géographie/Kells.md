@@ -29,7 +29,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Dans quelle ville du [[comté de Meath]] fut conservé pendant des siècles l'évangéliaire enluminé aujourd'hui exposé au Trinity College de [[Dublin]] ?
+Dans quelle ville du [[comté de Meath]] fut conservé pendant des siècles l'évangéliaire enluminé aujourd'hui exposé au [[Trinity College]] de [[Dublin]] ?
 
 Quelle ville irlandaise conserve la « maison de saint Colomba », oratoire de pierre du monastère fondé au IXe siècle par des moines venus d'[[Iona]] ?
 

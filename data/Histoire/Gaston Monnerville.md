@@ -41,4 +41,4 @@ Il devient le premier président noir du [[Conseil de la République]], l'ancêt
 
 Un fait remarquable et peu connu est que [[Gaston Monnerville]] fut le plus jeune bâtonnier de l'histoire de [[Toulouse]], à l'âge de 35 ans en 1932, souligne ainsi son influence précoce et sa stature d'orateur exceptionnel.
 
-Il s'illustre aussi par son combat contre le régime de [[Vichy]] pendant la Seconde Guerre mondiale, ce qui en fait un symbole de la résistance républicaine et un défenseur infatigable des droits et libertés démocratiques.
+Il s'illustre aussi par son combat contre le régime de [[Vichy]] pendant la [[Seconde Guerre mondiale]], ce qui en fait un symbole de la résistance républicaine et un défenseur infatigable des droits et libertés démocratiques.

@@ -30,7 +30,7 @@ Quel terme désigne une figure de l'[[Esprit-Saint]] en lien avec le concept de 
 
 Le terme "Paraclet" trouve ses origines dans le grec ancien, où il désigne l'Esprit Saint sous sa forme de consolateur ou d’avocat, notamment dans le [[Christianisme]]. 
 
-Il est fréquemment mentionné dans les écrits de [[Jean]] dans le Nouveau Testament, soulignant son rôle de guide et de soutien pour les croyants. 
+Il est fréquemment mentionné dans les écrits de [[Jean]] dans le [[Nouveau Testament]], soulignant son rôle de guide et de soutien pour les croyants. 
 
 L'abbaye du [[Paraclet]], fondée par [[Abélard]] et [[Héloïse]] en [[1142]] en [[Champagne]], tire son nom de cette figure spirituelle et devient un lieu de retraite et d’éducation pour les femmes. 
 

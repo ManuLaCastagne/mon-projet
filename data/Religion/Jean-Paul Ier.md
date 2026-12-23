@@ -35,7 +35,7 @@ Qui a été le dernier pape du XXe siècle à mourir avant la fin de son mandat,
 
 [[Jean-Paul Ier]], né [[Albino Luciani]], a vu le jour à [[Canale d'Agordo]], en [[Italie]], en 1912. 
 
-Il est devenu le 263ᵉ pape de l'Église catholique le 26 août 1978, marquant une papauté remarquablement courte de seulement 33 jours, ce qui est l'une des plus brèves de l'histoire. 
+Il est devenu le 263ᵉ pape de l'[[Église catholique]] le 26 août 1978, marquant une papauté remarquablement courte de seulement 33 jours, ce qui est l'une des plus brèves de l'histoire. 
 
 Son sourire chaleureux et son humilité lui ont rapidement valu le surnom de "pape au sourire", bien qu'il n'ait jamais eu l'occasion de voyager en tant que pape. 
 

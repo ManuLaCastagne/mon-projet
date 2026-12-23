@@ -24,6 +24,7 @@ questions:
  - Film français sorti en 2005 avec les voix de Romane Bohringer, Charles Berling et Jules Sitruk, j'ai été tourné dans des conditions rendues difficiles par les températures négatives. Montrant la vie d'une colonie d'animaux, je m'intéresse à leur cycle de reproduction...
 culture_g_score: 73
 culture_g_justification: "Documentaire français oscarisé et grand succès international, facilement interrogé autour des manchots, de l'Antarctique et de Luc Jacquet."
+revue_claude: 2026-12-15
 ---
 ![Image de La Marche de l'Empereur](https://upload.wikimedia.org/wikipedia/commons/0/05/%27March_of_the_Penguins%27_sign_%283639331461%29.jpg)
 
@@ -33,7 +34,7 @@ Quel film documentaire français, réalisé par [[Luc Jacquet]], a remporté l'O
 
 Quel long métrage, présenté en 2005, raconte la vie et le voyage des [[manchots empereurs]] en [[Antarctique]] ?
 
-Quel documentaire produit par [[Bonne Pioche]] a été distribué par [[Warner Independent Pictures]] aux [[États-Unis]], transformant un sujet animalier en succès international ?
+Quel documentaire produit par [[Bonne Pioche]] est distribué aux [[États-Unis]] par [[Warner Independent Pictures]] à partir de juin 2005 ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ Quel documentaire produit par [[Bonne Pioche]] a été distribué par [[Warner I
 La narration est assurée par les célèbres voix de [[Romane Bohringer]], [[Charles Berling]], et [[Jules Sitruk]] dans sa version française, ajoutant une dimension émotive à l'expérience visuelle.
 
 [[Émilie Simon]] a composé la bande originale du film, qui a été acclamée et a contribué à l'atmosphère immersive et poétique du documentaire.
+
+###### Archives questions
+
+Quel documentaire produit par [[Bonne Pioche]] a été distribué par [[Warner Independent Pictures]] aux [[États-Unis]], transformant un sujet animalier en succès international ? <!-- cm003 remplacée 2026-11-23 -->

@@ -38,7 +38,7 @@ Quel rappeur, membre du collectif [[Time Bomb]], a publié en 1998 un premier al
 
 Il est souvent surnommé "le [[Black Jacques Brel]]" en raison de son talent unique pour manier les mots, créant des ponts entre le rap et la chanson française. 
 
-Un fait étonnant concernant [[Oxmo Puccino]] est qu'en 2010, il a remporté le Prix de L'Académie Charles Cros, un honneur généralement réservé aux chanteurs et musiciens de chanson française traditionnelle. 
+Un fait étonnant concernant [[Oxmo Puccino]] est qu'en 2010, il a remporté le Prix de L'Académie [[Charles Cros]], un honneur généralement réservé aux chanteurs et musiciens de chanson française traditionnelle. 
 
 [[Oxmo Puccino]] a également collaboré avec de nombreux artistes de renommée, tels que [[IAM]] et [[Kery James]], élargissant son influence sur la scène musicale.
 

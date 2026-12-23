@@ -20,16 +20,17 @@ indice_6 :
   - illusionniste français
 culture_g_score: 76
 culture_g_justification: "Illusionniste populaire de la télévision française, associé à plusieurs émissions et à l'histoire de la magie médiatisée."
+revue_claude: 2026-12-21
 ---
 ![Image de Gérard Majax](https://upload.wikimedia.org/wikipedia/commons/9/92/G%C3%A9rard_Majax.jpg)
 
 ###### Questions
 
-Quel illusionniste célèbre est apparu dans l'émission [[Fort Boyard]] en 1990 pour animer les épreuves de prestidigitation ? 
+Quel illusionniste a lancé durant quinze ans un « défi au paranormal » ?
 
-Quel magicien a participé à l'émission culte [[L'école des fans]] dans les années 1980 pour surprendre les enfants avec ses tours de magie ? 
+Quel prestidigitateur intervient le 14 mars 1987 dans « [[Droit de réponse (émission de télévision)|Droit de réponse]] » face à [[Uri Geller]] ?
 
-Qui a co-animé le programme télévisé [[Magie Majax]] diffusé sur [[TF1]] dans les années 1970, popularisant ainsi l'art de l'illusion en France ?
+Quel prestidigitateur, né à [[Nice]] en 1943, s'est fait connaître dans des émissions comme « [[Y'a un truc]] » ou « Abracadabra » ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Ce qui est peu connu, c'est que [[Gérard Majax]] a collaboré à des expérienc
 En dehors de la magie, [[Gérard Majax]] a travaillé sur plusieurs projets télévisuels, notamment en tant que consultant sur le célèbre jeu télévisé [[Fort Boyard]], où il a contribué à imaginer certaines des épreuves.
 
 Toujours passionné par son art, [[Gérard Majax]] continue d'enseigner et de promouvoir la magie en France, tout en restant une figure emblématique pour des générations de magiciens émergents.
+
+###### Archives questions
+
+Qui a co-animé le programme télévisé [[Magie Majax]] diffusé sur [[TF1]] dans les années 1970, popularisant ainsi l'art de l'illusion en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel illusionniste célèbre est apparu dans l'émission [[Fort Boyard]] en 1990 pour animer les épreuves de prestidigitation ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel magicien a participé à l'émission culte [[L'école des fans]] dans les années 1980 pour surprendre les enfants avec ses tours de magie ? <!-- cm003 remplacée 2026-11-23 -->

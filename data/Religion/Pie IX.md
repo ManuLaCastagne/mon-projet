@@ -35,8 +35,8 @@ Quel est le nom du [[pape]] qui convoqua le [[Concile Vatican I]] en [[1869]] ?
 
 [[Pie IX]], né [[Giovanni Maria Mastai-Ferretti]], voit le jour à [[Sinigaglia]] le 13 mai 1792. 
 
-Il est élu pape en 1846 et reste à la tête de l'Église catholique jusqu'à sa mort en 1878, ce qui fait de son pontificat le plus long de l'histoire moderne, durant 31 ans. 
+Il est élu pape en 1846 et reste à la tête de l'[[Église catholique]] jusqu'à sa mort en 1878, ce qui fait de son pontificat le plus long de l'histoire moderne, durant 31 ans. 
 
-[[Pie IX]] proclame le dogme de l'Immaculée Conception en 1854 et convoque le premier concile du Vatican en 1869, où le dogme de l'infaillibilité pontificale est défini. 
+[[Pie IX]] proclame le dogme de l'[[Immaculée Conception]] en 1854 et convoque le premier concile du Vatican en 1869, où le dogme de l'infaillibilité pontificale est défini. 
 
 Un fait étonnant sur [[Pie IX]] est qu'il est le dernier pape à avoir exercé un pouvoir temporel direct significatif, ayant perdu les États pontificaux avec l'unification italienne.

@@ -41,7 +41,7 @@ Quelle ville de la [[Côte d'Azur]] organise chaque hiver un carnaval accompagn�
 
 ###### Description
 
-[[Nice]], située sur la Côte d'Azur, est une ville emblématique du sud-est de la France, réputée pour son climat doux et ses plages méditerranéennes.
+[[Nice]], située sur la [[Côte d'Azur]], est une ville emblématique du sud-est de la France, réputée pour son climat doux et ses plages méditerranéennes.
 
 Aux alentours de [[Nice]], vous trouverez le célèbre boulevard de la [[Promenade des Anglais]], inauguré officiellement en 1824, qui est un lieu incontournable pour les promenades et les événements culturels.
 

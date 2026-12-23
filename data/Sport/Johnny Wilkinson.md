@@ -22,6 +22,7 @@ questions:
  - En 2014, quel rugbyman anglais, demi d'ouverture à Toulon, est fait citoyen d'honneur de cette ville...
 culture_g_score: 77
 culture_g_justification: "Le drop de la finale de 2003 en fait une référence très classique des quiz de rugby et du sport britannique."
+revue_claude: 2026-12-12
 ---
 ![Image de Johnny Wilkinson](https://upload.wikimedia.org/wikipedia/commons/2/2d/Jonathan_Peter_Wilkinson_London_2015_%284%29-trimmed.jpg)
 
@@ -37,7 +38,7 @@ Quel rugbyman anglais a rejoint le club français [[Rugby Club Toulonnais]] en [
 
 [[Johnny Wilkinson]] est un joueur de rugby anglais légendaire, né le 25 mai 1979 à [[Frimley]], une ville du Surrey. 
 
-Il est surtout connu pour avoir marqué le drop de la victoire lors de la finale de la Coupe du Monde de rugby en 2003, offrant ainsi à l'[[Angleterre]] son premier titre mondial de rugby. 
+Il est surtout connu pour avoir marqué le drop de la victoire lors de la finale de la [[Coupe du Monde de rugby]] en 2003, offrant ainsi à l'[[Angleterre]] son premier titre mondial de rugby. 
 
 Un fait étonnant à son sujet est qu'il est ambidextre, ce qui lui permettait de botter des deux pieds lors des matchs, une rareté dans le monde du rugby professionnel. 
 

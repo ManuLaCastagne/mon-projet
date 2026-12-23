@@ -41,7 +41,7 @@ Quelle station thermale landaise, fondée en 1861, porte le prénom de l'épouse
 
 [[Eugénie-les-Bains]] est un charmant village situé dans les [[Landes]], en région [[Nouvelle-Aquitaine]], connu principalement pour ses établissements thermaux. Cette petite commune porte le nom de l'impératrice [[Impératrice Eugénie]], épouse de [[Napoléon III]], qui appréciait particulièrement les bienfaits des eaux locales. 
 
-Fait étonnant : [[Eugénie-les-Bains]] a été classée première station thermale de France en termes de fréquentation en 1990, un record notamment dû à la renommée du célèbre chef [[Michel Guérard]], précurseur de la "Nouvelle Cuisine" et propriétaire des [[Prés d'Eugénie]], un établissement maintes fois étoilé par le [[Guide Michelin]].
+Fait étonnant : [[Eugénie-les-Bains]] a été classée première station thermale de France en termes de fréquentation en 1990, un record notamment dû à la renommée du célèbre chef [[Michel Guérard]], précurseur de la "[[Nouvelle cuisine|Nouvelle Cuisine]]" et propriétaire des [[Prés d'Eugénie]], un établissement maintes fois étoilé par le [[Guide Michelin]].
 
 En vous promenant à [[Eugénie-les-Bains]], vous pourrez également admirer l'architecture typiquement landaise avec ses maisons à colombages et son église du XIe siècle, un témoignage vivant de l'histoire de la région.
 

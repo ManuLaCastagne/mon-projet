@@ -33,7 +33,7 @@ revue_claude: 2026-11-23
 
 Quelle actrice remporte l'Oscar de la meilleure actrice pour le rôle de Viola de Lesseps dans [[Shakespeare in Love]] (1998) ?
 
-Quelle actrice incarne Pepper Potts, l'assistante de Tony Stark, dans [[Iron Man]] (2008) ?
+Quelle actrice incarne Pepper Potts, l'assistante de [[Tony Stark]], dans [[Iron Man]] (2008) ?
 
 Quelle actrice, fondatrice de la marque Goop, présente en 2020 la série [[The Goop Lab]] sur [[Netflix]] ?
 

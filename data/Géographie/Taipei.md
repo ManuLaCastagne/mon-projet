@@ -37,7 +37,7 @@ Quelle capitale asiatique a vu s'achever en [[2004]] une tour de 508 mètres, al
 
 ###### Description
 
-[[Taipei]], fondée en 1884, est la capitale dynamique de [[Taïwan]], située dans le nord de l'île. Avec sa célèbre tour [[Taipei 101]], inaugurée en 2004, elle a été le plus haut bâtiment du monde jusqu'en 2010, mesurant 508 mètres. L'architecture moderne de la ville se mêle harmonieusement aux richesses culturelles, notamment avec le [[National Palace Museum]], qui abrite des artefacts datant de plusieurs dynasties chinoises. Chaque année, le festival des lanternes, célébré après le Nouvel An lunaire, illumine [[Taipei]], attirant des visiteurs du monde entier.
+[[Taipei]], fondée en 1884, est la capitale dynamique de [[Taïwan]], située dans le nord de l'île. Avec sa célèbre tour [[Taipei 101]], inaugurée en 2004, elle a été le plus haut bâtiment du monde jusqu'en 2010, mesurant 508 mètres. L'architecture moderne de la ville se mêle harmonieusement aux richesses culturelles, notamment avec le [[National Palace Museum]], qui abrite des artefacts datant de plusieurs dynasties chinoises. Chaque année, le festival des lanternes, célébré après le [[Nouvel an|Nouvel An]] lunaire, illumine [[Taipei]], attirant des visiteurs du monde entier.
 
 ###### Archives questions
 

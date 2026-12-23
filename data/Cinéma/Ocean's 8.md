@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel film de Gary Ross, sorti en 2018, réunit Sandra Bullock, Cate Blanchett et Rihanna autour d'un braquage ?
+Quel film de Gary Ross, sorti en 2018, réunit [[Sandra Bullock]], [[Cate Blanchett]] et Rihanna autour d'un braquage ?
 
 Dans quel film une équipe de femmes menée par Debbie, la sœur de Danny, organise-t-elle un braquage pendant le Met Gala ?
 

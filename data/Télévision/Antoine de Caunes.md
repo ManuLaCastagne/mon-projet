@@ -25,7 +25,7 @@ culture_g_justification: "Animateur emblématique de Canal+, exploitable via plu
 
 ###### Questions
 
-Quel célèbre animateur a présenté l'émission de [[Canal+]] "Nulle Part Ailleurs" de 1990 à 1997 ? <!-- score: 5 -->
+Quel célèbre animateur a présenté l'émission de [[Canal+]] "[[Nulle Part Ailleurs]]" de 1990 à 1997 ? <!-- score: 5 -->
 
 Qui a incarné le personnage du journaliste décalé Rapido dans l'émission musicale diffusée sur [[BBC Two]] en 1988 ?
 

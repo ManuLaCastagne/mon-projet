@@ -30,9 +30,9 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice joue Jenny Everdeane aux côtés de [[Leonardo DiCaprio]] dans Gangs of New York de [[Martin Scorsese]] (2002) ?
+Quelle actrice joue Jenny Everdeane aux côtés de [[Leonardo DiCaprio]] dans [[Gangs of New York]] de [[Martin Scorsese]] (2002) ?
 
-Quelle actrice incarne [[Mary Jensen]] face à [[Ben Stiller]] dans Mary à tout prix (1998) ?
+Quelle actrice incarne [[Mary Jensen]] face à [[Ben Stiller]] dans [[Mary à tout prix]] (1998) ?
 
 Quelle actrice prête sa voix, en version originale, à la princesse [[Fiona]] dans Shrek (2001) ?
 

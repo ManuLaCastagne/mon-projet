@@ -30,7 +30,7 @@ questions:
 
 ###### Questions
 
-Construction classée monument historique et ornée de mosaïques Art déco à Rennes ou bien flottante et amarrée près de la bibliothèque François Mitterrand à Paris, je mesure 50 m de long...
+Construction classée monument historique et ornée de mosaïques Art déco à Rennes ou bien flottante et amarrée près de la bibliothèque [[François Mitterrand]] à Paris, je mesure 50 m de long...
 
 Quel type de structure a été inauguré au [[Molitor]] en 1929, devenant un lieu emblématique de [[Paris]] mêlant Art Déco et natation ?
 

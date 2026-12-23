@@ -34,7 +34,7 @@ Quel cavalier est incarné par [[Guillaume Canet]] dans le film « Jappeloup » 
 
 ###### Description
 
-[[Pierre Durand]], né le 16 février 1955 à [[Saint-Seurin-sur-l'Isle]], est un cavalier français de renom, particulièrement célèbre pour sa victoire aux Jeux olympiques de [[Séoul]] en 1988. 
+[[Pierre Durand]], né le 16 février 1955 à [[Saint-Seurin-sur-l'Isle]], est un cavalier français de renom, particulièrement célèbre pour sa victoire aux [[Jeux Olympiques|Jeux olympiques]] de [[Séoul]] en 1988. 
 
 Ce qui distingue [[Durand]] dans l'histoire équestre est sa relation exceptionnelle avec son cheval, [[Jappeloup de Luze]], dont la petite taille le démarquait dans les compétitions internationales. 
 

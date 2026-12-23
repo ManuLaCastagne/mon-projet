@@ -33,7 +33,7 @@ Quel visage connu de la télévision française a été marié au célèbre pré
 
 ###### Description
 
-[[Flavie Flament]] est une animatrice de télévision française née en [[1974]] à [[Valognes]], connue pour avoir présenté plusieurs émissions populaires sur [[TF1]], comme "Star Academy" et "Sagas". 
+[[Flavie Flament]] est une animatrice de télévision française née en [[1974]] à [[Valognes]], connue pour avoir présenté plusieurs émissions populaires sur [[TF1]], comme "[[Star Academy]]" et "Sagas". 
 
 En [[2001]], elle a commencé à animer "Stars à domicile", une émission surprenante où les célébrités faisaient des visites surprises aux fans chez eux, ce qui a renforcé sa popularité auprès du public. 
 

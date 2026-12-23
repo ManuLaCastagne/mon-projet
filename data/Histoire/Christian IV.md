@@ -39,6 +39,6 @@ Quel roi danois est réputé pour avoir survécu à la bataille de [[Lutter am B
 
 Connu pour être un bâtisseur infatigable, [[Christian IV]] a fondé plusieurs villes, dont [[Kristiansand]] et [[Christiania]] (aujourd'hui [[Oslo]]), signant ainsi son empreinte sur le développement urbain de son royaume. 
 
-Il est également célèbre pour son intrigue dans la guerre de Trente Ans malgré les maigres ressources de son pays, ce qui montre son ambition, parfois démesurée, sur la scène européenne. 
+Il est également célèbre pour son intrigue dans la [[guerre de Trente Ans]] malgré les maigres ressources de son pays, ce qui montre son ambition, parfois démesurée, sur la scène européenne. 
 
 Un fait étonnant concernant [[Christian IV]] est qu'il a participé personnellement à de nombreux combats navals, perdant même son œil droit lors de la bataille de Kolberger Heide en 1644, un exploit surprenant pour un monarque de son époque.

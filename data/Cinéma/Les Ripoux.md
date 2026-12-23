@@ -24,6 +24,7 @@ questions:
  - En 1984, dans quel film de Claude Zidi, qui fera l'objet de 2 suites, Philippe Noiret et...
 culture_g_score: 73
 culture_g_justification: "Comédie policière française très connue, régulièrement associée à Claude Zidi, Noiret, Lhermitte et aux César."
+revue_claude: 2026-12-15
 ---
 ![Image de Les Ripoux](https://upload.wikimedia.org/wikipedia/commons/e/e3/Quality_street_%28IA_qualitystreet00barriala%29.pdf)
 
@@ -33,7 +34,7 @@ Quel film français de [[Claude Zidi]], sorti en 1984, a remporté le [[César]]
 
 Dans quelle comédie policière de [[Claude Zidi]] de 1984, [[Philippe Noiret]] et [[Thierry Lhermitte]] incarnent-ils des policiers corrompus dans les rues de [[Paris]] ?
 
-Quel long-métrage, mettant en scène des flics véreux, a été tourné en 1984 par [[Claude Zidi]] et a remporté trois [[César]] au total en 1985 ?
+Quel film de [[Claude Zidi]], sorti en 1984, attire 5,8 millions de spectateurs et remporte les [[César du meilleur film]], du meilleur réalisateur et du meilleur montage ?
 
 ###### Description
 
@@ -44,3 +45,7 @@ Le film raconte l'histoire de [[René]], interprété par [[Philippe Noiret]], u
 Un fait étonnant est que Les Ripoux a remporté le [[César du meilleur film]] en 1985, battant ainsi des concurrents de très haute volée, ce qui est un exemple rare où une comédie est distinguée avec cette prestigieuse récompense en France. 
 
 Le succès du film a été tel qu'il a engendré deux suites, [[Ripoux contre Ripoux]] en 1990 et [[Ripoux 3]] en 2003, formant ainsi une trilogie populaire du cinéma français.
+
+###### Archives questions
+
+Quel long-métrage, mettant en scène des flics véreux, a été tourné en 1984 par [[Claude Zidi]] et a remporté trois [[César]] au total en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

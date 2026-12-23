@@ -26,6 +26,7 @@ questions:
  - Où le mont Erebus culmine-t-il à 3794 m d'altitude?
 culture_g_score: 100
 culture_g_justification: "Continent polaire incontournable pour l’exploration, le climat, les sciences, les records géographiques et les enjeux environnementaux."
+revue_claude: 2026-12-17
 ---
 ![Image de Antarctique](https://upload.wikimedia.org/wikipedia/commons/e/e0/Antarctica_6400px_from_Blue_Marble.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Continent polaire incontournable pour l’exploration,
 
 Quel continent a été le théâtre de l'expédition historique de [[Roald Amundsen]] en 1911, lorsqu'il est devenu le premier homme à atteindre le [[pôle Sud]] ? <!-- score: 6 -->
 
-Sur quel continent a été découverte en 1984 une météorite martienne nommée [[ALH 84001]], qui a alimenté des théories sur la vie sur [[Mars]] ?
+Sur quel continent la météorite martienne [[ALH 84001]] est-elle découverte le 27 décembre 1984 ?
 
-Quel continent abrite le plus grand désert du monde en termes de superficie totale, connu pour être entièrement recouvert de glace ?
+Quel continent, couvert à 98 % d'une couche de glace, constitue en son intérieur le plus grand désert du monde ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Avec une superficie d'environ 14 millions de kilomètres carrés, c'est le cinqu
 En 1983, la base scientifique soviétique [[Vostok]] en [[Antarctique]] a enregistré la température naturelle la plus froide jamais observée sur Terre, soit -89,2 °C. 
 
 En dépit des températures glaciales, l'[[Antarctique]] détient environ 70 % de l'eau douce mondiale, emprisonnée sous forme de glace.
+
+###### Archives questions
+
+Quel continent abrite le plus grand désert du monde en termes de superficie totale, connu pour être entièrement recouvert de glace ? <!-- cm003 remplacée 2026-11-23 -->
+
+Sur quel continent a été découverte en 1984 une météorite martienne nommée [[ALH 84001]], qui a alimenté des théories sur la vie sur [[Mars]] ? <!-- cm003 remplacée 2026-11-23 -->

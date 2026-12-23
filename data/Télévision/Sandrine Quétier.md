@@ -36,7 +36,7 @@ Quelle animatrice de TF1 a présenté « [[50 minutes inside]] » ?
 
 [[Sandrine Quétier]] est une animatrice et présentatrice reconnue à la télévision française, ayant débuté sa carrière en 1994 sur la chaîne [[France 3]] avant de rejoindre [[M6]] en 1997. 
 
-Elle est surtout connue pour avoir co-animé l'émission de danse à succès "Danse avec les stars" sur [[TF1]] de 2011 à 2017, où elle a présenté le programme pendant sept saisons consécutives. 
+Elle est surtout connue pour avoir co-animé l'émission de danse à succès "[[Danse avec les stars]]" sur [[TF1]] de 2011 à 2017, où elle a présenté le programme pendant sept saisons consécutives. 
 
 En dehors du petit écran, [[Sandrine Quétier]] a un talent caché surprenant : elle est également chanteuse et fait partie du groupe rock "The Jokers". 
 

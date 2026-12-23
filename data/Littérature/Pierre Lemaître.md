@@ -34,7 +34,7 @@ Qui a écrit la trilogie "[[Les Enfants du Désastre]]" ?
 Qui est en train d'écrire la tétralogie "[[Les années glorieuses]]" ?
 ###### Description
 
-Pierre Lemaître est un écrivain français renommé, principalement connu pour ses thrillers et ses œuvres littéraires puissantes qui interrogent profondément la nature humaine. En 2013, il remporte le prestigieux [[Prix Goncourt]] pour son roman "Au revoir là-haut", une œuvre qui plonge dans les conséquences de la Première Guerre mondiale sur la société française.
+Pierre Lemaître est un écrivain français renommé, principalement connu pour ses thrillers et ses œuvres littéraires puissantes qui interrogent profondément la nature humaine. En 2013, il remporte le prestigieux [[Prix Goncourt]] pour son roman "Au revoir là-haut", une œuvre qui plonge dans les conséquences de la [[Première Guerre mondiale]] sur la société française.
 
 Sa première trilogie se nomme "[[Les Enfants du Désastre]]" et comprend « [[Au revoir là-haut]] », « [[Couleurs de l'incendie]] » et « [[Miroir de nos peines]] ».
 

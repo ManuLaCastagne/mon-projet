@@ -27,7 +27,7 @@ culture_g_justification: "Chanson classique de Dutronc, utile pour les quiz sur 
 
 ###### Questions
 
-Dans quelle chanson Jacques Dutronc se moque de l'attitude de certains médias, artistes et hommes politiques durant Mai-68 ?
+Dans quelle chanson [[Jacques Dutronc]] se moque de l'attitude de certains médias, artistes et hommes politiques durant Mai-68 ?
 
 ###### Description
 

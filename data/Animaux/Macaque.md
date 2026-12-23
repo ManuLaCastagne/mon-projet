@@ -30,7 +30,7 @@ Quel primate a envahi la ville de [[Lopburi]] en [[Thaïlande]], causant des per
 
 ###### Description
 
-Le [[macaque]] est un [[primate]] appartenant à la famille des [[Cercopithecidae]], très répandu en [[Asie]] et en [[Afrique]]. 
+Le [[macaque]] est un [[Primates|primate]] appartenant à la famille des [[Cercopithecidae]], très répandu en [[Asie]] et en [[Afrique]]. 
 
 Parmi les espèces les plus connues, le [[macaque japonais]], également nommé [[macaque à face rouge]], est célèbre pour ses bains hivernaux dans les sources chaudes de [[Jigokudani]], une habitude observée pour la première fois dans les années [[1960]]. 
 

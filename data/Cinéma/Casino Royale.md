@@ -22,7 +22,7 @@ indice_6 :
   - 2006
 culture_g_score: 80
 culture_g_justification: "Épisode important de James Bond, rentable pour Daniel Craig, Ian Fleming, Vesper Lynd, le poker et le renouvellement de la franchise."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Casino Royale](https://upload.wikimedia.org/wikipedia/commons/d/dc/Casino_Royale_Hotel_%26_Casino.jpg)
 
@@ -30,9 +30,9 @@ revue_claude: 2026-11-23
 
 Quel film de [[James Bond]], réalisé par [[Martin Campbell]] en 2006, réintroduit l'agent [[007]] avec l'acteur [[Daniel Craig]] dans le rôle principal ?
 
-Quel roman de [[Ian Fleming]] publié en 1953 a été adapté en un film de [[James Bond]] et marque la première apparition à l'écran du personnage de [[Vesper Lynd]] joué par [[Eva Green]] ?
+Dans quel film de [[James Bond]] sorti en 2006, adapté du roman de [[Ian Fleming]] publié en 1953, Bond rencontre-t-il Vesper Lynd dans le train pour le Monténégro ?
 
-Quel James Bond de 2006 marque les débuts de [[Daniel Craig]] et se joue autour d'une partie de poker au [[Monténégro]] ?
+Quel [[James Bond]] de 2006 marque les débuts de [[Daniel Craig]] et se joue autour d'une partie de poker au [[Monténégro]] ?
 
 ###### Description
 
@@ -47,3 +47,5 @@ Tourné dans plusieurs lieux à travers le monde, notamment aux [[Bahamas]], en 
 ###### Archives questions
 
 Quel film d'espionnage met en scène le tranchant et intense jeu de poker au [[Casino Royale]] et se déroule principalement au [[Monténégro]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel roman de [[Ian Fleming]] publié en 1953 a été adapté en un film de [[James Bond]] et marque la première apparition à l'écran du personnage de [[Vesper Lynd]] joué par [[Eva Green]] ? <!-- cm003 remplacée 2026-11-23 -->

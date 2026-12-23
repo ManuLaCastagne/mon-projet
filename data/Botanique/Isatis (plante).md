@@ -15,6 +15,7 @@ indice_6 :
   - Utilisée pour produire un colorant bleu
 culture_g_score: 48
 culture_g_justification: "La plante est surtout rentable par son lien historique avec le pastel et la teinture bleue."
+revue_claude: 2026-12-14
 ---
 ![Image de Isatis (plante)](https://upload.wikimedia.org/wikipedia/commons/9/9b/Isatis_tinctoria02.JPG)
 

@@ -41,7 +41,7 @@ Quelle collectionneuse a ouvert en 1995 le [[musée Maillol]], rue de Grenelle �
 
 [[Dina Vierny]] était une figure emblématique de l'art parisien du 20ème siècle, principalement reconnue comme la muse de [[Aristide Maillol]], qu'elle rencontra à l'âge de 15 ans en 1934. 
 
-Elle pose pour de nombreux artistes célèbres, mais c'est sa contribution inattendue à la Résistance française pendant la Seconde Guerre mondiale qui surprend souvent, puisqu'elle aide à faire traverser clandestinement la frontière suisse à des réfugiés. 
+Elle pose pour de nombreux artistes célèbres, mais c'est sa contribution inattendue à la Résistance française pendant la [[Seconde Guerre mondiale]] qui surprend souvent, puisqu'elle aide à faire traverser clandestinement la frontière suisse à des réfugiés. 
 
 En 1995, elle fonde le Musée Maillol à Paris, qui devient un lieu incontournable pour apprécier l'œuvre de Maillol et d'autres artistes, et qui représente l'aboutissement de sa dévotion pour l'art et la préservation du patrimoine. 
 

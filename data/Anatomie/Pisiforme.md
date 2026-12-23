@@ -4,5 +4,5 @@ culture_g_justification: "Petit os du carpe constituant essentiellement une conn
 ---
 ###### Questions 
 
-Quel os du carpe, également appelé os accessoire, a la forme et le volume d'un pois?
+Quel [[os]] du carpe, également appelé os accessoire, a la forme et le volume d'un pois?
 

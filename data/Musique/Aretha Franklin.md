@@ -29,7 +29,7 @@ culture_g_justification: "Aretha Franklin est une figure fondamentale de la soul
 
 ###### Questions
 
-Quel est le nom de l'artiste devenue la première femme à être intronisée au [[Rock and Roll Hall of Fame]] en 1987 ?
+Quel est le nom de l'artiste devenue la [[première femme]] à être intronisée au [[Rock and Roll Hall of Fame]] en 1987 ?
 
 Qui a interprété l'hymne national américain lors de l'investiture présidentielle de [[Barack Obama]] en 2009 ?
 
@@ -39,7 +39,7 @@ Quelle chanteuse a remporté son premier [[Grammy Award]] pour la meilleure perf
 
 [[Aretha Franklin]] est une icône incontournable de la musique soul, souvent désignée par le surnom de "[[Queen of Soul]]". 
 
-Elle est devenue la première femme à être intronisée au [[Rock and Roll Hall of Fame]] en 1987, marquant ainsi l'histoire de cette institution. 
+Elle est devenue la [[première femme]] à être intronisée au [[Rock and Roll Hall of Fame]] en 1987, marquant ainsi l'histoire de cette institution. 
 
 Un fait étonnant est qu'elle a appris à jouer du piano en autodidacte à l'âge de 10 ans, ce qui témoigne de son talent musical inné. 
 

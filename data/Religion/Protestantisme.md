@@ -27,7 +27,7 @@ culture_g_justification: "Mouvement majeur de l'histoire européenne, le protest
 
 ###### Questions
 
-Quel mouvement religieux est initié par [[Martin Luther]] en [[1517]] avec la publication de ses 95 thèses contre les indulgences de l'Église catholique ?
+Quel mouvement religieux est initié par [[Martin Luther]] en [[1517]] avec la publication de ses 95 thèses contre les indulgences de l'[[Église catholique]] ?
 
 Quel courant chrétien a fortement influencé le développement social et économique de la région de [[Genève]] au cours du XVIe siècle sous la direction de [[Jean Calvin]] ? 
 
@@ -37,7 +37,7 @@ Quel mouvement religieux a été reconnu officiellement par l'Édit de [[Nantes]
 
 Le [[Protestantisme]] est un mouvement religieux né au début du XVIe siècle, précisément en 1517, initié par [[Martin Luther]] à [[Wittenberg]]. 
 
-Ce mouvement visait à réformer l'Église catholique romaine, en s'opposant notamment à la vente des indulgences. 
+Ce mouvement visait à réformer l'[[Église catholique]] romaine, en s'opposant notamment à la vente des indulgences. 
 
 Un fait étonnant est que le premier pays à adopter officiellement le [[Luthéranisme]], une branche majeure du [[Protestantisme]], fut la [[Suède]] en 1527, faisant d'elle le premier pays protestant du monde. 
 

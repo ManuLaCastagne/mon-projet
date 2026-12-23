@@ -31,11 +31,11 @@ Quel ancien membre de [[Walmart]] a siégé au conseil d'administration de l'ent
 
 Quelle ancienne première dame des [[États-Unis]] et diplômée de l'université de [[Yale]] en 1973 a été réélue au Sénat de l'État de [[New York]] en 2006 ?
 
-Qui a été la première femme à être candidate à une élection présidentielle américaine en 2016 pour un grand parti, après avoir été secrétaire d'État des [[États-Unis]] de 2009 à 2013 ?
+Qui a été la [[première femme]] à être candidate à une élection présidentielle américaine en 2016 pour un grand parti, après avoir été secrétaire d'État des [[États-Unis]] de 2009 à 2013 ?
 
 ###### Description
 
-[[Hillary Clinton]], née le 26 octobre 1947, est une personnalité politique américaine qui a marqué l'histoire en devenant la première femme à être investie par un grand parti politique américain pour l'élection présidentielle, lors de l'élection de 2016. 
+[[Hillary Clinton]], née le 26 octobre 1947, est une personnalité politique américaine qui a marqué l'histoire en devenant la [[première femme]] à être investie par un grand parti politique américain pour l'élection présidentielle, lors de l'élection de 2016. 
 
 Avant sa candidature présidentielle, elle a occupé le poste de Première Dame des États-Unis de 1993 à 2001, à côté de son mari, le président [[Bill Clinton]], et a également été Secrétaire d'État sous le président [[Barack Obama]] de 2009 à 2013. 
 

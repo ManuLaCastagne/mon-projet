@@ -26,12 +26,12 @@ revue_claude: 2026-12-06
 
 Quel acteur américain incarne Clint Barton, alias [[Hawkeye]], dans les films Avengers de l'univers cinématographique Marvel ?
 
-Quel acteur a été nommé à l'Oscar du meilleur acteur pour son rôle du sergent William James dans « Démineurs » de Kathryn Bigelow ?
+Quel acteur a été nommé à l'Oscar du meilleur acteur pour son rôle du sergent William James dans « Démineurs » de [[Kathryn Bigelow]] ?
 
 Quel acteur a été nommé à l'Oscar du meilleur acteur dans un second rôle pour « The Town » (2010), réalisé par [[Ben Affleck]] ?
 
 ###### Description
 
-[[Jeremy Renner]] est un acteur, producteur et chanteur américain né le 7 janvier 1971 à Modesto, en Californie. Révélé en 2009 par « Démineurs », de Kathryn Bigelow, il est nommé à l'Oscar du meilleur acteur pour son rôle du sergent William James, puis à l'Oscar du meilleur acteur dans un second rôle pour « The Town » (2010), de [[Ben Affleck]].
+[[Jeremy Renner]] est un acteur, producteur et chanteur américain né le 7 janvier 1971 à Modesto, en Californie. Révélé en 2009 par « Démineurs », de [[Kathryn Bigelow]], il est nommé à l'Oscar du meilleur acteur pour son rôle du sergent William James, puis à l'Oscar du meilleur acteur dans un second rôle pour « The Town » (2010), de [[Ben Affleck]].
 
-Depuis 2011, il incarne Clint Barton, alias [[Hawkeye]], dans l'univers cinématographique Marvel, de « Thor » à « Avengers: Endgame », puis dans la série « Hawkeye » (2021). Il joue aussi dans les franchises Mission impossible et Jason Bourne, ainsi que dans « American Bluff » et « Premier Contact ». Le 1er janvier 2023, il est grièvement blessé dans un accident de chasse-neige près de chez lui, au Nevada.
+Depuis 2011, il incarne Clint Barton, alias [[Hawkeye]], dans l'univers cinématographique Marvel, de « Thor » à « Avengers: Endgame », puis dans la série « Hawkeye » (2021). Il joue aussi dans les franchises [[Mission Impossible|Mission impossible]] et Jason Bourne, ainsi que dans « American Bluff » et « Premier Contact ». Le 1er janvier 2023, il est grièvement blessé dans un accident de chasse-neige près de chez lui, au Nevada.

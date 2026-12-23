@@ -35,7 +35,7 @@ Quel scientifique est associé à la découverte qui a permis d'améliorer la du
 
 ###### Description
 
-[[Charles Goodyear]] est né en 1800 à [[New Haven]], une ville située dans l'État du Connecticut, aux États-Unis. 
+[[Charles Goodyear]] est né en 1800 à [[New Haven]], une ville située dans l'État du [[Connecticut]], aux États-Unis. 
 
 En 1839, il a découvert le processus de vulcanisation du caoutchouc, une avancée majeure qui a permis de rendre le caoutchouc plus durable et résistant aux variations de température. 
 

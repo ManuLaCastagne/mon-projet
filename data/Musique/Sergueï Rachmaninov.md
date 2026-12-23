@@ -24,6 +24,7 @@ questions:
  - Quel compositeur et pianiste russe, directeur de l'orchestre du Bolchoï de 1904 à 1906, a été l'un des plus grands virtuoses de son temps?
 culture_g_score: 80
 culture_g_justification: "Rachmaninov est un compositeur-pianiste classique très exploitable grâce à ses concertos, à l’émigration russe et à son style romantique."
+revue_claude: 2026-12-19
 ---
 ![Image de Sergueï Rachmaninov](https://upload.wikimedia.org/wikipedia/commons/8/86/Sergei_Rachmaninoff_LOC_30160_cropped.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Rachmaninov est un compositeur-pianiste classique trè
 
 Quel compositeur et pianiste russe a composé la célèbre œuvre [[Concerto pour piano n°2 en ut mineur, Op. 18]] en 1901 après une profonde dépression ?
 
-Quel musicien, célèbre pour ses mains exceptionnellement grandes qui lui permettaient de jouer des intervalles inhabituels, est également connu pour être l'un des derniers représentants du romantisme russe au début du [[XXe siècle]] ? <!-- score: 4 -->
+Quel compositeur russe, mort à [[Beverly Hills]] en 1943, a écrit le poème symphonique ''[[L'Île des morts (poème symphonique)|L'Île des morts]]'' (1909) ?
 
 Quel compositeur a dû fuir la [[Russie]] à cause de la [[Révolution d'Octobre]] en 1917 et a ensuite émigré aux [[États-Unis]] où il a poursuivi sa carrière musicale avec succès ?
 
@@ -43,4 +44,8 @@ Derrière son allure de géant, se cache aussi un fait étonnant : il possédait
 
 En 1892, il compose son célèbre "Prélude en do dièse mineur", une œuvre qui, bien que relativement courte, lui valut une renommée internationale à seulement 19 ans. 
 
-Exilé en 1917 à la suite de la Révolution russe, il continua à mettre la passion russe dans ses œuvres tout en découvrant une inspiration nouvelle sur le continent américain.
+Exilé en 1917 à la suite de la [[Révolution russe]], il continua à mettre la passion russe dans ses œuvres tout en découvrant une inspiration nouvelle sur le continent américain.
+
+###### Archives questions
+
+Quel musicien, célèbre pour ses mains exceptionnellement grandes qui lui permettaient de jouer des intervalles inhabituels, est également connu pour être l'un des derniers représentants du romantisme russe au début du [[XXe siècle]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

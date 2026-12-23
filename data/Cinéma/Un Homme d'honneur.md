@@ -27,7 +27,7 @@ culture_g_justification: "Cette série française récente est une référence t
 ![[Pasted image 20250323162517.png]]
 ###### Questions
 
-En 2021, dans quelle série Kad Merad incarne-t-il un [[juge]] dont la vie bascule du jour au lendemain?
+En 2021, dans quelle série [[Kad Merad]] incarne-t-il un [[juge]] dont la vie bascule du jour au lendemain?
 ###### Description
 
 [[Un homme d’honneur]] est une série télévisée française diffusée en 2021 sur [[TF1]], adaptation de la série israélienne Kvodo, qui a aussi inspiré la version américaine Your Honor avec [[Bryan Cranston]].

@@ -40,7 +40,7 @@ Quel programme de [[France 2]], présenté par [[Julia Vignali]] depuis 2023, pr
 
 Dans ce programme, des particuliers viennent vendre des objets aux enchères, évalués par des experts comme [[Harold Hessel]] et [[Patrice Laffont]], avant d'être achetés par des acheteurs professionnels. 
 
-Un fait étonnant et peu connu est qu'en 2018, une statue en bronze du sculpteur français François Pompon a été vendue pour la somme record de 16 000 euros, la vente la plus élevée depuis le début de l'émission. 
+Un fait étonnant et peu connu est qu'en 2018, une statue en bronze du sculpteur français [[François Pompon]] a été vendue pour la somme record de 16 000 euros, la vente la plus élevée depuis le début de l'émission. 
 
 Grâce à son succès, [[Affaire conclue]] a engendré plusieurs dérivés, dont une spéciale en prime-time intitulée "[[Affaire conclue, le duel des brocantes]]".
 

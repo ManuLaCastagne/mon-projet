@@ -34,7 +34,7 @@ Quelle chanteuse sud-africaine, surnommée "Mama Africa", a popularisé le morce
 
 Quelle chanteuse sud-africaine a remporté en 1966, avec [[Harry Belafonte]], le [[Grammy Award]] du meilleur enregistrement folk ?
 
-Quelle chanteuse, opposante à l'[[apartheid]], est rentrée en [[Afrique du Sud]] en 1990 après une trentaine d'années d'exil ?
+Quelle chanteuse, opposante à l'[[Apartheid|apartheid]], est rentrée en [[Afrique du Sud]] en 1990 après une trentaine d'années d'exil ?
 
 ###### Description
 

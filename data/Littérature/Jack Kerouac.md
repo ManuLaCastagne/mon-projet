@@ -36,7 +36,7 @@ Quel écrivain tape en 1951 le premier jet de [[Sur la route]] sur un long roule
 
 ###### Description
 
-[[Jack Kerouac]], né en 1922 à Lowell, [[Massachusetts]], est une figure emblématique du mouvement littéraire de la Beat Generation. 
+[[Jack Kerouac]], né en 1922 à Lowell, [[Massachusetts]], est une figure emblématique du mouvement littéraire de la [[Beat Generation]]. 
 
 Il est surtout connu pour son roman publié en 1957, [[Sur la Route]], qui a capturé l'esprit d'une jeunesse avide de liberté à travers ses voyages à travers l'Amérique. 
 

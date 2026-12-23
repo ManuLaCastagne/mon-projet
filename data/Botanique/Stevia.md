@@ -24,7 +24,7 @@ Quelle plante originaire des régions tropicales d'Amérique du Sud dont le nom 
 
 ###### Description
 
-Le [[Stevia rebaudiana]] est une plante appartenant à la famille botanique des [[Asteracées]] et est originaire du [[Paraguay]]. 
+Le [[Stevia rebaudiana]] est une plante appartenant à la famille botanique des [[Astéracées]] et est originaire du [[Paraguay]]. 
 
 Cette herbe vivace, souvent appelée "feuille de miel" ou "herbe sucrée", se distingue par ses feuilles vertes qui produisent une floraison délicate et discrète, généralement durant le printemps ou l'été. 
 

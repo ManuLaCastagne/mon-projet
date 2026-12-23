@@ -27,16 +27,17 @@ questions:
   - En 1991, dans quel film de Jacques Rivet Piccoli incarne-t-il un peintre avec Emmanuelle Béart ?
 culture_g_score: 59
 culture_g_justification: "Œuvre importante de Jacques Rivette ouvrant sur Balzac, la peinture, la création artistique et Cannes, mais destinée surtout aux cinéphiles."
+revue_claude: 2026-12-16
 ---
 ![Image de La Belle Noiseuse](https://upload.wikimedia.org/wikipedia/commons/9/9c/La_belle_noiseuse_%284189844555%29.jpg)
 
 ###### Questions
 
-Quel film réalisé par [[Jacques Rivette]] en 1991 met en scène [[Michel Piccoli]] et [[Emmanuelle Béart]] dans une exploration complexe de la création artistique et des relations humaines ?
+Quel film de [[Jacques Rivette]] (1991), avec [[Michel Piccoli]], [[Emmanuelle Béart]] et [[Jane Birkin]], reçoit le [[prix Méliès]] ?
 
-Quel long métrage de 1991 se base sur le roman "Le Chef-d'œuvre inconnu" de [[Honoré de Balzac]] et a remporté le Grand Prix du [[Festival de Cannes]] la même année ?
+Quel film de 1991, libre adaptation de la nouvelle ''[[Le Chef-d'œuvre inconnu]]'' de [[Honoré de Balzac]], reçoit le Grand Prix du jury à Cannes ?
 
-Dans quel film de [[Jacques Rivette]] retrouve-t-on le personnage central du peintre [[Édouard Frenhofer]], qui reprend son inspiration pour réaliser une œuvre abandonnée depuis plusieurs années ?
+Dans quel film le peintre Édouard Frenhofer reprend-il, avec la jeune Marianne pour modèle, un tableau abandonné depuis des années ?
 
 ###### Description
 
@@ -60,4 +61,12 @@ Quel film d'une durée exceptionnelle de [[quatre heures]], explorant les thème
 
 ###### Description
 
-[[L Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991. Ce drame français explore la relation complexe entre un peintre, [[Édouard Frenhofer]], interprété par [[Michel Piccoli]], et son modèle, [[Marianne (journal)]], incarnée par [[Emmanuelle Béart]]. Le film a été présenté au Festival de Cannes en 1991, remportant le prestigieux [[Grand Prix du Jury]]. [[L Belle Noiseuse]] est notamment connu pour sa durée exceptionnelle de quatre heures et sa mise en scène méticuleuse, qui met en lumière le processus artistique.
+[[L Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991. Ce drame français explore la relation complexe entre un peintre, [[Édouard Frenhofer]], interprété par [[Michel Piccoli]], et son modèle, [[Marianne (journal)]], incarnée par [[Emmanuelle Béart]]. Le film a été présenté au [[Festival de Cannes]] en 1991, remportant le prestigieux [[Grand Prix du Jury]]. [[L Belle Noiseuse]] est notamment connu pour sa durée exceptionnelle de quatre heures et sa mise en scène méticuleuse, qui met en lumière le processus artistique.
+
+###### Archives questions
+
+Quel film réalisé par [[Jacques Rivette]] en 1991 met en scène [[Michel Piccoli]] et [[Emmanuelle Béart]] dans une exploration complexe de la création artistique et des relations humaines ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage de 1991 se base sur le roman "Le Chef-d'œuvre inconnu" de [[Honoré de Balzac]] et a remporté le Grand Prix du [[Festival de Cannes]] la même année ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[Jacques Rivette]] retrouve-t-on le personnage central du peintre [[Édouard Frenhofer]], qui reprend son inspiration pour réaliser une œuvre abandonnée depuis plusieurs années ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,6 +37,6 @@ Quel est le nom de la patineuse ayant participé aux [[Jeux olympiques]] d'[[hiv
 
 En duo avec [[Fabian Bourzat]], elle a remporté à deux reprises le championnat d'Europe de danse sur glace, en 2011 et 2012, faisant d'eux un des rares couples français à atteindre ce niveau dans cette discipline.
 
-Un fait étonnant à propos de [[Nathalie Péchalat]] est qu'elle a participé à la version japonaise de l'émission "Danse avec les stars" en 2017, une opportunité rare pour une sportive française de prendre part à une émission télévisée internationale.
+Un fait étonnant à propos de [[Nathalie Péchalat]] est qu'elle a participé à la version japonaise de l'émission "[[Danse avec les stars]]" en 2017, une opportunité rare pour une sportive française de prendre part à une émission télévisée internationale.
 
 Enfin, après sa carrière sportive, elle a été élue présidente de la Fédération française des sports de glace en mars 2020, marquant une nouvelle étape dans son engagement pour le sport en France.

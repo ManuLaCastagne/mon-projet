@@ -26,6 +26,6 @@ culture_g_justification: "Genre botanique assez vaste mais peu identifié par le
 
 ###### Description
 
-Le "Séneçon", connu scientifiquement sous le nom de *Senecio*, appartient à la famille botanique des [[Asteracées]]. Ce genre de plante est originaire principalement des régions tempérées et se reconnaît souvent à ses fleurs jaunes qui éclosent généralement au printemps et en été, bien que certaines espèces puissent fleurir à d'autres moments de l'année.    
+Le "Séneçon", connu scientifiquement sous le nom de *Senecio*, appartient à la famille botanique des [[Astéracées]]. Ce genre de plante est originaire principalement des régions tempérées et se reconnaît souvent à ses fleurs jaunes qui éclosent généralement au printemps et en été, bien que certaines espèces puissent fleurir à d'autres moments de l'année.    
 
 Souvent appelé "Herbe-aux-ailes", le "Séneçon" est associé à des connotations de danger ou de précaution dans le langage des fleurs, et il est largement utilisé en phytothérapie malgré sa toxicité potentielle s'il est mal utilisé.

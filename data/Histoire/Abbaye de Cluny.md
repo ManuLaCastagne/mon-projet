@@ -32,7 +32,7 @@ Quel monastère, fondé en 909 ou 910 près de [[Mâcon]], devint aux Xe et XIe 
 
 Quel monastère bourguignon, dirigé à partir de 927 par saint Odon, a étendu sa réforme à de nombreuses maisons d'Europe ?
 
-Quel monastère possédait, avant la reconstruction de Saint-Pierre de Rome, la plus grande église de la chrétienté ?
+Quel monastère possédait, avant la reconstruction de [[Saint-Pierre de Rome]], la plus grande église de la chrétienté ?
 
 ###### Description
 

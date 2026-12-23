@@ -37,7 +37,7 @@ Quel Premier ministre a servi comme [[Premier Lord de l'Amirauté]] au début de
 
 [[Winston Churchill]], figure emblématique de l'Histoire du [[Royaume-Uni]], a servi deux mandats en tant que Premier ministre, de 1940 à 1945, puis de 1951 à 1955. 
 
-Son rôle lors de la [[Seconde Guerre mondiale]] est bien connu, notamment pour ses discours inspirants qui ont galvanisé les forces britanniques, mais saviez-vous qu'il a également reçu le prix Nobel de littérature en 1953 pour ses écrits historiques et biographiques? 
+Son rôle lors de la [[Seconde Guerre mondiale]] est bien connu, notamment pour ses discours inspirants qui ont galvanisé les forces britanniques, mais saviez-vous qu'il a également reçu le [[Prix Nobel de littérature|prix Nobel de littérature]] en 1953 pour ses écrits historiques et biographiques? 
 
 Né en 1874, [[Winston Churchill]] a commencé sa carrière politique en 1900 et est entré dans la chambre des Communes, ce qui signale le début d'une des carrières politiques les plus longues de l'histoire britannique. 
 

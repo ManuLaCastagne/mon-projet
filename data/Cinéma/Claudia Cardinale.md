@@ -38,7 +38,7 @@ Quelle célèbre actrice, née en 1938 en [[Tunisie]], a remporté le titre de "
 
 ###### Description
 
-[[Claudia Cardinale]], née en 1938 à [[Tunis]], est une actrice italienne de renommée internationale, souvent associée aux chefs-d'œuvre du cinéma des années 1960. Elle a notamment joué dans [[Le Guépard]] de [[Luchino Visconti]] en 1963, un film qui a remporté la Palme d'or au Festival de Cannes la même année. En 1968, elle partage l'écran avec [[Henry Fonda]] et [[Charles Bronson]] dans le mythique western spaghetti [[Il était une fois dans l'Ouest]], dirigé par [[Sergio Leone]]. En 2010, elle reçoit un prix honorifique pour l'ensemble de sa carrière au [[Bari International Film Festival]], consacrant son statut de légende du cinéma.
+[[Claudia Cardinale]], née en 1938 à [[Tunis]], est une actrice italienne de renommée internationale, souvent associée aux chefs-d'œuvre du cinéma des années 1960. Elle a notamment joué dans [[Le Guépard]] de [[Luchino Visconti]] en 1963, un film qui a remporté la [[Palme d'or]] au [[Festival de Cannes]] la même année. En 1968, elle partage l'écran avec [[Henry Fonda]] et [[Charles Bronson]] dans le mythique western spaghetti [[Il était une fois dans l'Ouest]], dirigé par [[Sergio Leone]]. En 2010, elle reçoit un prix honorifique pour l'ensemble de sa carrière au [[Bari International Film Festival]], consacrant son statut de légende du cinéma.
 
 ###### Archives questions
 

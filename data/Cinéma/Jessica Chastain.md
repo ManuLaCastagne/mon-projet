@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quelle actrice américaine incarne la mère de famille texane dans « [[The Tree of Life]] » de [[Terrence Malick]], Palme d'or 2011 ?
+Quelle actrice américaine incarne la mère de famille texane dans « [[The Tree of Life]] » de [[Terrence Malick]], [[Palme d'or]] 2011 ?
 
 Quelle actrice remporte en 2013 le [[Golden Globe]] de la meilleure actrice dans un film dramatique pour son rôle d'agente de la CIA dans « [[Zero Dark Thirty]] » ?
 

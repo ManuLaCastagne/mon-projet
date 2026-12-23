@@ -28,7 +28,7 @@ En 1820, quel mot a été utilisé pour la première fois en français pour trad
 
 ###### Description
 
-Le [[Sagouin]] est un [[primate]] connu sous le nom scientifique de *Saguinus*, appartenant à l'ordre des [[Primates]] et à la famille des [[Callitrichidae]]. 
+Le [[Sagouin]] est un [[Primates|primate]] connu sous le nom scientifique de *Saguinus*, appartenant à l'ordre des [[Primates]] et à la famille des [[Callitrichidae]]. 
 
 Il est principalement trouvé dans les forêts tropicales de [[l'Amérique du Sud]], notamment au [[Brésil]], en [[Colombie]] et au [[Pérou]]. 
 

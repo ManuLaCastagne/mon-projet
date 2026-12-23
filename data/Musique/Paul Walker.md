@@ -24,16 +24,17 @@ questions:
  - Juste après sa disparition en 2013, à quel acteur américain, ayant tourné dans "Fast and Furious", le rappeur RZA a-t-il dédié la chanson "Destiny Bends"?
 culture_g_score: 60
 culture_g_justification: "Acteur mondialement connu grâce à Fast and Furious et à sa mort prématurée, mais d’importance culturelle relativement limitée."
+revue_claude: 2026-12-19
 ---
 ![Image de Paul Walker](https://upload.wikimedia.org/wikipedia/commons/9/91/PaulWalkerEdit-1.jpg)
 
 ###### Questions
 
-Quel acteur de [[Fast and Furious]] a été mentionné dans la chanson "[[See You Again]]" de [[Wiz Khalifa]] et [[Charlie Puth]] en 2015 ?
+En hommage à quel acteur, mort en 2013, [[Wiz Khalifa]] et [[Charlie Puth]] ont-ils écrit ''[[See You Again (chanson de Wiz Khalifa)|See You Again]]'' ?
 
-Dans la chanson "[[Remember]]" de [[Becky G]] sortie en 2019, quel acteur est évoqué pour son impact durable sur le cinéma et sa tragique disparition ?
+Quel acteur américain a fondé l'organisation humanitaire ''Reach Out Worldwide'' ?
 
-Quel acteur est célébré dans la chanson "[[If I Die Young (Remix)]]" en 2014 pour sa contribution au cinéma et son engagement humanitaire ?
+Quel acteur est mort le 30 novembre 2013 dans un accident de [[Porsche Carrera GT]], au retour d'un gala pour les victimes du typhon Haiyan ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ En dehors de sa carrière cinématographique, [[Paul Walker]] était passionné 
 Fait peu connu, en 2001, [[Paul Walker]] a été élu parmi les "50 personnes les plus belles" par le magazine People, un témoignage de sa notoriété grandissante à l'époque. 
 
 En 2013, année de son tragique décès, il s'est aussi illustré comme un fervent philanthrope, ayant fondé l'organisation [[Reach Out Worldwide]] en 2010 pour apporter de l'aide lors de catastrophes naturelles.
+
+###### Archives questions
+
+Quel acteur de [[Fast and Furious]] a été mentionné dans la chanson "[[See You Again]]" de [[Wiz Khalifa]] et [[Charlie Puth]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans la chanson "[[Remember]]" de [[Becky G]] sortie en 2019, quel acteur est évoqué pour son impact durable sur le cinéma et sa tragique disparition ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur est célébré dans la chanson "[[If I Die Young (Remix)]]" en 2014 pour sa contribution au cinéma et son engagement humanitaire ? <!-- cm003 remplacée 2026-11-23 -->

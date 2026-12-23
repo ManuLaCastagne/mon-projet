@@ -20,6 +20,7 @@ indice_6 :
   - Physique
 culture_g_score: 100
 culture_g_justification: "Philosophe central de la pensée occidentale, présent en philosophie, sciences naturelles, logique, politique, éthique et histoire antique."
+revue_claude: 2026-12-13
 ---
 ![Image de Aristote](https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Philosophe central de la pensée occidentale, présent
 
 Quel philosophe grec, né en [[384 av. J.-C.]], a joué un rôle essentiel dans le développement des sciences naturelles et a enseigné à [[Alexandre le Grand]] ?
 
-Quel penseur a introduit en [[350 av. J.-C.]] la notion de "substance" en métaphysique, influençant grandement la science et la philosophie occidentale ?
+Quel philosophe né à [[Stagire]] fonda le [[Lycée (école philosophique)|Lycée]] ?
 
-Quel auteur de l'ouvrage "De l'âme" a influencé les théories psychologiques modernes avec ses concepts de [[la raison]] et de [[la perception]] vers [[335 av. J.-C.]] ?
+Quel philosophe grec est l'auteur du traité ''[[De l'âme]]'', rangé parmi ses ouvrages physiques ?
 
 ###### Description
 
@@ -40,3 +41,9 @@ Philosophe et scientifique grec, il a étudié sous la direction de [[Platon]] �
 Un fait étonnant concernant [[Aristote]] est qu'il a rédigé près de 200 traités, dont seulement 31 ont survécu jusqu'à nos jours, couvrant des domaines variés tels que la biologie, la physique, la politique et la rhétorique.
 
 [[Aristote]] est également connu pour avoir installé les bases de la logique scientifique, influençant ainsi des générations de penseurs à travers les siècles, un héritage intellectuel majeur dont l'impact se mesure encore aujourd'hui.
+
+###### Archives questions
+
+Quel auteur de l'ouvrage "De l'âme" a influencé les théories psychologiques modernes avec ses concepts de [[la raison]] et de [[la perception]] vers [[335 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel penseur a introduit en [[350 av. J.-C.]] la notion de "substance" en métaphysique, influençant grandement la science et la philosophie occidentale ? <!-- cm003 remplacée 2026-11-23 -->

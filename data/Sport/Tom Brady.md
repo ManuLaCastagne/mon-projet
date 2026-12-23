@@ -29,7 +29,7 @@ revue_claude: 2026-11-25
 
 Quel quarter-back a joué dans les [[New England Patriots]] de 2000 à 2019? <!-- score: 5 -->
 
-En février 2021, en battant les Chiefs de Kansas City avec les [[Buccaneers de Tampa Bay]], quel quaterback a remporté son 7e Super Bowl ?
+En février 2021, en battant les Chiefs de [[Kansas City]] avec les [[Buccaneers de Tampa Bay]], quel quaterback a remporté son 7e Super Bowl ?
 
 Quel joueur a été marié à la mannequin brésilienne [[Gisele Bündchen]] de 2009 à 2022 ?
 ###### Description

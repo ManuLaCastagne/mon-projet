@@ -41,4 +41,4 @@ Il fut un ardent défenseur de la clarté et de la rigueur en poésie, collabora
 
 Un fait surprenant sur Boileau est qu'il fut un précurseur dans l'utilisation du terme "écrivain public", indiquant dès 1660 que ce métier prenait de l'importance dans la société française. 
 
-Par ailleurs, Boileau a été admis à l'Académie française en 1684, où il a occupé le fauteuil 1, illustrant ainsi sa reconnaissance par ses pairs de son temps.
+Par ailleurs, Boileau a été admis à l'[[Académie française]] en 1684, où il a occupé le fauteuil 1, illustrant ainsi sa reconnaissance par ses pairs de son temps.

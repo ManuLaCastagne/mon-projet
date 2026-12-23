@@ -26,7 +26,7 @@ Quelle race de chien français, originaire de la région de [[Beauce]], était h
 
 Quel type de chien, reconnu pour ses aptitudes au travail et ayant contribué au développement de la race en 1896 avec la création d'un club dédié, est également connu sous le nom de [[Bas-Rouge]] en raison de la couleur de ses pattes ?
 
-Quelle race canine, ayant participé activement à des missions de recherche et secours durant la Première Guerre mondiale, est réputée pour son intelligence et sa polyvalence ?
+Quelle race canine, ayant participé activement à des missions de recherche et secours durant la [[Première Guerre mondiale]], est réputée pour son intelligence et sa polyvalence ?
 
 ###### Description
 

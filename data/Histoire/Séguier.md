@@ -27,7 +27,7 @@ culture_g_justification: "Pierre Séguier possède une importance institutionnel
 
 ###### Questions
 
-Quel est le nom du garde des sceaux de Louis XIII qui a survécu à une tentative d'assassinat en [[1637]] ?
+Quel est le nom du [[garde des Sceaux|garde des sceaux]] de [[Louis XIII]] qui a survécu à une tentative d'assassinat en [[1637]] ?
 
 Quel homme de loi a inauguré le célèbre [[Pont Neuf]] à [[Paris]] en [[1607]] en présence du roi [[Henri IV]] ?
 
@@ -35,7 +35,7 @@ Qui fut le protecteur et mécène de [[Molière]] à partir de [[1660]], jouant 
 
 ###### Description
 
-[[Pierre Séguier]], né en 1588, fut une figure majeure de l'histoire judiciaire française en tant que chancelier de France sous le règne de [[Louis XIII]] et [[Louis XIV]]. 
+[[Pierre Séguier]], né en 1588, fut une figure majeure de l'histoire judiciaire française en tant que [[chancelier]] de France sous le règne de [[Louis XIII]] et [[Louis XIV]]. 
 
 Il est notamment connu pour être un des principaux organisateurs du procès de condamnation de [[Nicolas Fouquet]] en 1661, une affaire qui a marqué l'histoire en raison de ses implications politiques étendues sous le Roi-Soleil. 
 

@@ -22,7 +22,8 @@ culture_g_score: 72
 culture_g_justification: "L'anglicanisme est un courant chrétien important pour comprendre la Réforme anglaise, Henri VIII, l'Église d'Angleterre et l'histoire britannique."
 ---
 
-![Image de Anglicanisme](https://upload.wikimedia.org/wikipedia/commons/9/96/Gate_Beijing_Anglican_Church.jpg)
+![Image de Anglicanisme](https://upload.wikimedia.org/wikipedia/commons/c/cc/Westminster_abbey_west.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/96/Gate_Beijing_Anglican_Church.jpg -->
 
 ###### Questions
 

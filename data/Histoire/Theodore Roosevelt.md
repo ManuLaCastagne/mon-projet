@@ -26,7 +26,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-En janvier 1919, quel ancien président des États-Unis, prix Nobel de la paix en 1906, meurt à l'âge de 60 ans ?
+En janvier 1919, quel ancien [[Président des États-Unis|président des États-Unis]], prix Nobel de la paix en 1906, meurt à l'âge de 60 ans ?
 
 Quel président américain a survécu à une tentative d'assassinat en [[1912]], lors de laquelle il a prononcé un discours de 90 minutes malgré une balle logée dans sa poitrine ? <!-- score: 6 -->
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-01
 
 Dans quel sport le club féminin de Nantes Atlantique a-t-il remporté la Ligue européenne en 2021 ?
 
-Quel sport collectif, disputé en salle aux Jeux olympiques depuis 1972, oppose deux équipes de sept joueurs ?
+Quel sport collectif, disputé en salle aux [[Jeux Olympiques|Jeux olympiques]] depuis 1972, oppose deux équipes de sept joueurs ?
 
 Quel sport a vu son championnat du monde masculin être remporté par [[la France]] en 1995 avec [[Les Barjots]] ?
 

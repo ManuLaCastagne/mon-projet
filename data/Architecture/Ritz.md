@@ -39,7 +39,7 @@ L'hôtel [[Ritz]] de [[Paris]] est un exemple emblématique du style architectur
 
 Il est l'un des premiers hôtels au monde à proposer l'électricité et une salle de bain privée dans chaque chambre, illustrant l'innovation de son époque. 
 
-Fait étonnant : l'hôtel [[Ritz]] a été l'un des rares bâtiments de [[Paris]] à être occupé par les forces nazies pendant la Seconde Guerre mondiale, ajoutant une dimension historique intrigante à son histoire.
+Fait étonnant : l'hôtel [[Ritz]] a été l'un des rares bâtiments de [[Paris]] à être occupé par les forces nazies pendant la [[Seconde Guerre mondiale]], ajoutant une dimension historique intrigante à son histoire.
 
 Depuis sa dernière rénovation, qui s'est achevée en 2016, l'hôtel continue d'incarner le luxe intemporel et reste une destination prisée des célébrités et des voyageurs du monde entier.
 

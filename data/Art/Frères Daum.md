@@ -25,16 +25,17 @@ questions:
  - Quelle famille de verriers lorrains est notamment connue pour ses lampes en forme de champignons ou de fleurs?
 culture_g_score: 47
 culture_g_justification: "La manufacture Daum est un repère utile de l’Art nouveau et de la verrerie de Nancy, mais reste moins fréquente que les grands noms du mouvement."
+revue_claude: 2026-12-11
 ---
 ![Image de Frères Daum](https://upload.wikimedia.org/wikipedia/commons/f/f1/Daum-harrods07.png)
 
 ###### Questions
 
-Quel duo de maîtres verriers français est célèbre pour avoir influencé le mouvement de l'[[Art nouveau]] avec ses créations innovantes à partir de 1891 ?
+Quels verriers de Nancy créent entre 1889 et 1891 un département artistique, dans le sillon d'[[Émile Gallé]] ?
 
-Quel nom est associé à la création de vitreries iconiques lors de l'[[Exposition Universelle]] de 1900 à Paris, où l'on pouvait admirer des œuvres en verre coloré et acidulé ?
+Quels verriers de Nancy reçoivent, avec [[Émile Gallé]], le premier grand prix de la verrerie d'art à l'[[Exposition universelle de 1900]] ?
 
-Quels artistes sont connus pour avoir perfectionné le procédé du verre multicouche gravé à Nancy dans les années 1880 et 1890, contribuant ainsi à la réputation mondiale de cette ville ?
+Quels verriers lorrains, Auguste et Antonin, dirigent dans les années 1880 la verrerie de [[Nancy]] fondée en 1878 par leur père ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Un fait étonnant est que, lors de l'[[Exposition Universelle de 1900]] à [[Par
 Leurs techniques audacieuses, notamment la gravure à l'acide et le verre multicouche, ont ouvert la voie à une révolution dans l'art verrier. 
 
 En 1904, l'entreprise a atteint un niveau d'excellence tel qu'elle comptait plus de 300 employés, attestant de l'ampleur de son succès et de son influence artistique.
+
+###### Archives questions
+
+Quels artistes sont connus pour avoir perfectionné le procédé du verre multicouche gravé à Nancy dans les années 1880 et 1890, contribuant ainsi à la réputation mondiale de cette ville ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel duo de maîtres verriers français est célèbre pour avoir influencé le mouvement de l'[[Art nouveau]] avec ses créations innovantes à partir de 1891 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel nom est associé à la création de vitreries iconiques lors de l'[[Exposition Universelle]] de 1900 à Paris, où l'on pouvait admirer des œuvres en verre coloré et acidulé ? <!-- cm003 remplacée 2026-11-23 -->

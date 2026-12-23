@@ -36,7 +36,7 @@ Quel texte, signé dans la galerie des Glaces le 28 juin 1919, attribue dans son
 
 ###### Description
 
-Le [[Traité de Versailles]], signé le 28 juin 1919, a officiellement mis fin à la Première Guerre mondiale entre les Alliés et l'Allemagne, imposant à cette dernière des réparations financières colossales. 
+Le [[Traité de Versailles]], signé le 28 juin 1919, a officiellement mis fin à la [[Première Guerre mondiale]] entre les Alliés et l'Allemagne, imposant à cette dernière des réparations financières colossales. 
 
 Ce traité a été signé dans la galerie des glaces du Château de [[Versailles]], marquant symboliquement la défaite allemande, puisque c'est dans le même lieu que l'Empire allemand avait été proclamé en 1871. 
 

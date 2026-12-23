@@ -35,7 +35,7 @@ Quel guerrier redoutable est souvent cité comme un exemple de taille et de forc
 
 ###### Description
 
-[[Goliath]] est un personnage biblique célèbre notamment relaté dans l'Ancien Testament, précisément dans le Premier Livre de [[Samuel]], autour de l'année [[1000 avant J.-C.]]. 
+[[Goliath]] est un personnage biblique célèbre notamment relaté dans l'[[Ancien Testament]], précisément dans le Premier Livre de [[Samuel]], autour de l'année [[1000 avant J.-C.]]. 
 
 Bien que la ville de naissance exacte de [[Goliath]] soit incertaine, il est souvent associé à [[Gath]], l'une des cinq cités des [[Philistins]]. 
 

@@ -27,6 +27,7 @@ questions:
  - Quelle ville constitue une enclave allemande sur la rive suisse du lac du Meinau appelé "Bodensee" en allemand ?
 culture_g_score: 52
 culture_g_justification: "Ville allemande et lac transfrontalier fournissent quelques repères européens, mais le sujet précis reste relativement secondaire."
+revue_claude: 2026-12-18
 ---
 
 
@@ -35,7 +36,7 @@ culture_g_justification: "Ville allemande et lac transfrontalier fournissent que
 ![[Carte_Constance.png]]
 ###### Questions
 
-Quel est le nom du plus grand lac de [[Suisse]] qui est partagé avec l'[[Allemagne]] et l'[[Autriche]] ?
+Dans quelle ville allemande se tint de 1414 à 1418 le concile œcuménique qui mit fin au Grand Schisme ?
 ###### Description
 
 [[Constance]], située dans le sud-ouest de l'[[Allemagne]], est une ville pittoresque nichée au bord du [[Lac de Constance]], qui est partagé avec l'[[Autriche]] et la [[Suisse]]. 
@@ -45,3 +46,7 @@ La ville a été fondée dès l'époque romaine, et son nom provient probablemen
 Un fait surprenant sur [[Constance]] est qu'en 1417, elle est devenue le site de l'élection unique d'un pape, [[Martinus V]], alors que le [[Concile de Constance]] (1414-1418) visait à résoudre le Grand Schisme d'Occident. 
 
 La ville abrite également l'[[Université de Constance]], fondée en 1966, qui est l'une des institutions d'enseignement supérieur les plus renommées d'Allemagne pour ses programmes de recherche innovants.
+
+###### Archives questions
+
+Quel est le nom du plus grand lac de [[Suisse]] qui est partagé avec l'[[Allemagne]] et l'[[Autriche]] ? <!-- cm003 remplacée 2026-11-23 -->

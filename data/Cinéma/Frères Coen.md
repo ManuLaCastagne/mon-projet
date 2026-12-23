@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel duo de réalisateurs a remporté la Palme d'or au Festival de Cannes en 1991 pour le film [[Barton Fink]] ?
+Quel duo de réalisateurs a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 1991 pour le film [[Barton Fink]] ?
 
 Quel célèbre duo de frères dans le cinéma américain a débuté avec le film [[Blood Simple]], sorti en 1984 ?
 

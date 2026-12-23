@@ -44,7 +44,7 @@ Son interprétation dans ce film lui a valu le César de la meilleure actrice en
 
 Avant "The Artist", elle s'est fait connaître du grand public avec le film "[[OSS 117 : Le Caire, nid d'espions]]" en 2006, aux côtés de [[Jean Dujardin]]. 
 
-Elle est mariée au réalisateur [[Michel Hazanavicius]], avec qui elle a collaboré à plusieurs reprises, notamment sur "The Artist" et "[[Le Passé]]" sorti en 2013, qui lui a aussi valut le prix d'interprétation féminine au Festival de Cannes.
+Elle est mariée au réalisateur [[Michel Hazanavicius]], avec qui elle a collaboré à plusieurs reprises, notamment sur "The Artist" et "[[Le Passé]]" sorti en 2013, qui lui a aussi valut le prix d'interprétation féminine au [[Festival de Cannes]].
 
 ###### Archives questions
 

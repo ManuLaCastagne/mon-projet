@@ -38,7 +38,7 @@ Quelle championne olympique d'escrime a été ministre des Sports de 2017 à 201
 
 [[Laura Flessel]], née le 6 novembre 1971 à [[Pointe-à-Pitre]], est une escrimeuse française spécialisée dans l'épée. 
 
-Surnommée "La Guêpe", elle détient le record du plus grand nombre de participations françaises aux Jeux Olympiques dans sa discipline, ayant concouru à cinq reprises de 1996 à 2012. 
+Surnommée "La Guêpe", elle détient le record du plus grand nombre de participations françaises aux [[Jeux Olympiques]] dans sa discipline, ayant concouru à cinq reprises de 1996 à 2012. 
 
 En 1996, à [[Atlanta]], elle a remporté deux médailles d'or, marquant une avancée significative pour l'escrime française. 
 

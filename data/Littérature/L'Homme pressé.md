@@ -27,11 +27,11 @@ culture_g_justification: "Roman de Paul Morand surtout rentable grâce à la cha
 
 ###### Questions
 
-Quel est le titre de la chanson du groupe [[Noir Désir]] paru en 1997 et qui partage son nom avec un roman de Paul Morand ? <!-- score: 5 -->
+Quel est le titre de la chanson du groupe [[Noir Désir]] paru en 1997 et qui partage son nom avec un roman de [[Paul Morand]] ? <!-- score: 5 -->
 
 Quel est ce roman écrit par [[Paul Morand]] en 1941, qui dépeint l'énergie frénétique et incontrôlée de la société moderne ?
 
-Quel roman de Paul Morand a été adapté par [[Édouard Molinaro]] en 1977, qui met en scène un homme d'affaires empêtré dans ses propres obsessions de vitesse ? <!-- score: 3 -->
+Quel roman de [[Paul Morand]] a été adapté par [[Édouard Molinaro]] en 1977, qui met en scène un homme d'affaires empêtré dans ses propres obsessions de vitesse ? <!-- score: 3 -->
 
 ###### Description
 
@@ -41,4 +41,4 @@ Ce livre explore le rythme effréné de la vie moderne à travers le personnage 
 
 Un fait peu connu est que Morand, en rédigeant ce roman, s'est inspiré des avancées technologiques de l'époque, ce qui lui permettait d'aborder des thèmes de modernité et de transition post-industrielle de manière presque prophétique. 
 
-En 1948, l'œuvre a remporté le Grand Prix de littérature de l'Académie française, un an après que [[Paul Morand]] ait été élu à l'Académie, marquant une reconnaissance majeure dans le paysage littéraire français.
+En 1948, l'œuvre a remporté le Grand Prix de littérature de l'[[Académie française]], un an après que [[Paul Morand]] ait été élu à l'Académie, marquant une reconnaissance majeure dans le paysage littéraire français.

@@ -40,7 +40,7 @@ La série télévisée [[Downton Abbey]], créée par [[Julian Fellowes]], a cap
 
 Le passage de la série au cinéma a eu lieu en 2019 avec la sortie du film éponyme [[Downton Abbey]], qui a permis aux fans de retrouver leurs personnages favoris par un scénario se déroulant en 1927, centré sur la visite du roi [[George V]] et de la reine [[Mary]] à Downton Abbey. 
 
-Un deuxième film, intitulé [[Downton Abbey: A New Era]], est sorti en 2022, ouvrant de nouvelles perspectives en explorant l'impact de l'arrivée du cinéma parlant tout en emmenant une partie de la famille [[Crawley]] pour un voyage sur la Côte d'Azur. 
+Un deuxième film, intitulé [[Downton Abbey: A New Era]], est sorti en 2022, ouvrant de nouvelles perspectives en explorant l'impact de l'arrivée du cinéma parlant tout en emmenant une partie de la famille [[Crawley]] pour un voyage sur la [[Côte d'Azur]]. 
 
 Ces films ont connu un grand succès, prolongeant l'héritage de la série qui avait originellement été diffusée de 2010 à 2015, et ont continué à renforcer l'attrait indéniable de l'univers créé par [[Fellowes]].
 

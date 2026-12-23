@@ -28,11 +28,11 @@ culture_g_justification: "Figure importante du basket français et de Limoges, m
 
 ###### Questions
 
-Quel joueur de [[Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ?
+Quel joueur de [[Basket-ball|Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ?
 
 Qui est cet ancien joueur de [[basket-ball]] français ayant été capitaine de l'équipe de [[Limoges CSP]] lors de leur victoire en [[Euroligue]] en [[1993]] ?
 
-Quel ancien joueur professionnel de [[Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 -->
+Quel ancien joueur professionnel de [[Basket-ball|Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 -->
 
 ###### Description
 
@@ -40,6 +40,6 @@ Quel ancien joueur professionnel de [[Basketball]] a contribué à la victoire d
 
 Il a remporté neuf titres de champion de France, mais peu de gens savent qu'il détient aussi le record de huit participations à la finale de la Coupe européenne, remportant la prestigieuse [[Coupe Korać]] en 1982/1983 et 1987/1988 avec Limoges. 
 
-[[Dacoury]] a également eu l'honneur de porter le maillot de l'équipe nationale, avec laquelle il a participé aux Jeux Olympiques de [[Séoul]] en 1988. 
+[[Dacoury]] a également eu l'honneur de porter le maillot de l'équipe nationale, avec laquelle il a participé aux [[Jeux Olympiques]] de [[Séoul]] en 1988. 
 
 En 1993, il a contribué de manière décisive à la victoire historique de son équipe en [[Euroligue]], faisant du [[Limoges CSP]] le premier club français à décrocher ce titre.

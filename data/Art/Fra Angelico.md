@@ -43,7 +43,7 @@ Sous quel surnom est connu le peintre [[Guido di Pietro]], devenu frère Giovann
 
 Il est particulièrement célèbre pour ses fresques du [[Couvent San Marco]] à [[Florence (ville)]], réalisées entre 1438 et 1445, qui continuent d'impressionner par leur spiritualité et leur usage novateur de la perspective. 
 
-Un fait étonnant à propos de [[Fra Angelico]] est qu'il est l'un des rares artistes de la Renaissance à avoir été béatifié par l'Église catholique, en 1982, par le pape [[Jean-Paul II]], ce qui souligne la dimension spirituelle de son œuvre et de sa vie. 
+Un fait étonnant à propos de [[Fra Angelico]] est qu'il est l'un des rares artistes de la Renaissance à avoir été béatifié par l'[[Église catholique]], en 1982, par le pape [[Jean-Paul II]], ce qui souligne la dimension spirituelle de son œuvre et de sa vie. 
 
 Ses œuvres sont conservées dans certains des plus grands musées du monde, notamment le [[Musée du Prado]] à [[Madrid]] et le [[Musée du Louvre]] à [[Paris]], ce qui témoigne de son immense influence dans le domaine de l'art sacré.
 

@@ -37,8 +37,8 @@ Quel roi a ordonné l'expédition de [[Morée]] en [[1828]] pour soutenir les [[
 
 [[Charles X]], dernier roi de la branche aînée des Bourbons, a régné sur la France de 1824 à 1830, succédant à son frère [[Louis XVIII]]. 
 
-Né le 9 octobre 1757, [[Charles X]] a été forcé d'abdiquer lors des Trois Glorieuses en juillet 1830, marquant la fin de la Restauration. 
+Né le 9 octobre 1757, [[Charles X]] a été forcé d'abdiquer lors des [[Trois Glorieuses]] en juillet 1830, marquant la fin de la Restauration. 
 
-Un fait étonnant concernant son règne est son couronnement ostentatoire à [[Reims]] le 29 mai 1825, un des derniers couronnements traditionnels des rois de France, au moment où les autres monarchies européennes avaient essentiellement abandonné de telles cérémonies. 
+Un fait étonnant concernant son règne est son couronnement ostentatoire à [[Reims]] le 29 mai 1825, un des derniers couronnements traditionnels des [[Rois de France|rois de France]], au moment où les autres monarchies européennes avaient essentiellement abandonné de telles cérémonies. 
 
 Après son abdication, [[Charles X]] a vécu en exil et s'est finalement installé à [[Gorizia]], aujourd'hui en Italie, où il est décédé le 6 novembre 1836.

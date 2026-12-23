@@ -20,14 +20,15 @@ indice_6:
   - Jansénisme
 culture_g_score: 80
 culture_g_justification: "Moraliste majeur du XVIIe siècle, La Bruyère est régulièrement associé aux Caractères, à Louis XIV et à l’Académie française."
+revue_claude: 2026-12-20
 ---
 ![Image de La Bruyère](https://upload.wikimedia.org/wikipedia/commons/4/41/Portrait_of_an_unknown_man%2C_Formerly_identified_as_Jean_de_La_Bruy%C3%A8re_-_Versailles.jpg)
 
 ###### Questions
 
-Quel écrivain français du [[XVIIe]], célèbre pour ses "[[Caractères]]", a comparé la stratégie des échecs à la vie à la cour?
+Quel moraliste, auteur des ''[[Caractères]]'', a été l'un des précepteurs du duc de Bourbon, petit-fils du [[Grand Condé]] ?
 
-Quel auteur français, né en [[1645]], est connu pour avoir été un pionnier dans le genre des [[Caractères]] en comparant la stratégie des échecs à la vie à la cour ?
+Quel moraliste, né à Paris le 16 août [[1645]], est mort à Versailles en 1696 ?
 
 Quel moraliste français, dont l'œuvre critique la cour de [[Louis XIV]], a été reçu à l'[[Académie française]] en [[1693]]?
 
@@ -41,3 +42,8 @@ Fait étonnant : en 1693, "[[Les Caractères]]" a atteint sa huitième édition 
 
 La Bruyère est aussi connu pour avoir été le précepteur du jeune [[Duc de Condé]], ce qui lui a permis d'observer de près les mœurs de la cour de [[Versailles]].
 
+###### Archives questions
+
+Quel écrivain français du [[XVIIe]], célèbre pour ses "[[Caractères]]", a comparé la stratégie des échecs à la vie à la cour? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel auteur français, né en [[1645]], est connu pour avoir été un pionnier dans le genre des [[Caractères]] en comparant la stratégie des échecs à la vie à la cour ? <!-- cm003 remplacée 2026-11-23 -->

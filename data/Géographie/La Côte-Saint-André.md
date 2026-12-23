@@ -24,6 +24,7 @@ indice_6 :
   - Musée Hector-Berlioz
 culture_g_score: 28
 culture_g_justification: "La Côte-Saint-André est surtout utile pour une question sur la naissance de Berlioz et son festival, ce qui en fait un sujet très localisé."
+revue_claude: 2026-12-19
 ---
 ![[Carte_La Côte-Saint-André.png]]
 
@@ -31,9 +32,9 @@ culture_g_justification: "La Côte-Saint-André est surtout utile pour une quest
 
 Dans quelle commune française située dans le département de l'[[Isère]], le célèbre compositeur [[Hector Berlioz]] est-il né en 1803 ?  
 
-Quel lieu accueille depuis 1979 un festival de musique classique en l'honneur du célèbre compositeur [[Hector Berlioz]] ?  
+Quelle commune iséroise abrite la distillerie [[Cherry Rocher]] et un musée des liqueurs ?
 
-Dans quelle ville se trouve le château de [[Louis XI]], un édifice historique datant du XVe siècle, aujourd'hui réputé pour ses concerts et événements culturels ?
+Dans quelle commune de l'[[Isère (département)|Isère]] les principaux concerts du [[Festival Berlioz]] se tiennent-ils dans la cour du château, dit château [[Louis XI]] ?
 
 ###### Description
 
@@ -41,6 +42,12 @@ Dans quelle ville se trouve le château de [[Louis XI]], un édifice historique 
 
 Elle est réputée pour être le lieu de naissance du célèbre compositeur [[Hector Berlioz]], né en 1803, dont la maison natale est désormais un musée dédié à sa vie et son œuvre. 
 
-Un fait étonnant sur [[La Côte-Saint-André]] est qu'elle est la seule ville de France où le concours national de charcuterie s'est tenu sans interruption depuis 1921, même durant la Seconde Guerre mondiale, ce qui en fait un événement unique en son genre. 
+Un fait étonnant sur [[La Côte-Saint-André]] est qu'elle est la seule ville de France où le concours national de charcuterie s'est tenu sans interruption depuis 1921, même durant la [[Seconde Guerre mondiale]], ce qui en fait un événement unique en son genre. 
 
 En outre, cette commune est traversée par la [[Bourbre]], une rivière qui serpente à travers le paysage vallonné, offrant des panoramas propices aux randonnées et à la découverte du patrimoine naturel de la région.
+
+###### Archives questions
+
+Dans quelle ville se trouve le château de [[Louis XI]], un édifice historique datant du XVe siècle, aujourd'hui réputé pour ses concerts et événements culturels ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu accueille depuis 1979 un festival de musique classique en l'honneur du célèbre compositeur [[Hector Berlioz]] ? <!-- cm003 remplacée 2026-11-23 -->

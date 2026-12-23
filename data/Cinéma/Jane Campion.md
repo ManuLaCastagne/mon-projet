@@ -31,15 +31,15 @@ revue_claude: 2026-11-23
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/11kFCPT3e5GGpDQhX6d4sD" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
-Quelle réalisatrice devient en 1993 la première femme à recevoir la [[Palme d'or]], pour [[La Leçon de piano]] ?
+Quelle réalisatrice devient en 1993 la [[première femme]] à recevoir la [[Palme d'or]], pour [[La Leçon de piano]] ?
 
 Quelle réalisatrice néo-zélandaise remporte en 2022 l'Oscar de la meilleure réalisation pour [[The Power of the Dog]] ?
 
-Quelle réalisatrice, oscarisée pour le scénario de [[La Leçon de piano]], est la première femme nommée deux fois à l'Oscar de la meilleure réalisation ?
+Quelle réalisatrice, oscarisée pour le scénario de [[La Leçon de piano]], est la [[première femme]] nommée deux fois à l'Oscar de la meilleure réalisation ?
 
 ###### Description
 
-[[Jane Campion]] est une réalisatrice et scénariste néo-zélandaise renommée, née en 1954, qui a marqué le cinéma mondial par son style distinctif et son exploration des thèmes féministes. Elle a été la [[première femme]] à remporter la Palme d'Or au Festival de Cannes en 1993 pour son chef-d'œuvre "The Piano". 
+[[Jane Campion]] est une réalisatrice et scénariste néo-zélandaise renommée, née en 1954, qui a marqué le cinéma mondial par son style distinctif et son exploration des thèmes féministes. Elle a été la [[première femme]] à remporter la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 1993 pour son chef-d'œuvre "The Piano". 
 
 En 2009, elle a également suscité l'intérêt avec son film "Bright Star", une biographie romantique sur le poète [[John Keats]]. 
 

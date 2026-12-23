@@ -39,7 +39,7 @@ Il est principalement connu pour avoir coanimé l'émission « [[Le magazine de 
 
 Fait étonnant, [[Michel Cymes]] est également un passionné de rallye automobile et a même participé au [[Rallye Dakar]] en 2010, une information surprenante pour quelqu'un principalement associé au domaine médical. 
 
-En 2008, il a été fait Chevalier de la Légion d'honneur, reconnaissance accordée pour sa contribution à la diffusion des connaissances médicales au grand public.
+En 2008, il a été fait [[Chevalier de la Légion d'honneur]], reconnaissance accordée pour sa contribution à la diffusion des connaissances médicales au grand public.
 
 ###### Archives questions
 

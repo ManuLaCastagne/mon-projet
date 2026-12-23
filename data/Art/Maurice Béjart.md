@@ -33,7 +33,7 @@ revue_claude: 2026-12-05
 
 Quel célèbre chorégraphe a fondé le [[Ballet du XXe siècle]] en 1960, mélangeant les styles classique et contemporain avec une approche innovante qui a bouleversé le monde de la danse ?
 
-Quel chorégraphe a fondé en 1987 la compagnie de Lausanne qui porte son nom ?
+Quel chorégraphe a fondé en 1987 la compagnie de [[Lausanne]] qui porte son nom ?
 
 Quel chorégraphe a créé en 1959, à Bruxelles, sa version du « [[Le Sacre du printemps|Sacre du printemps]] » d'[[Igor Stravinsky|Stravinsky]] ?
 

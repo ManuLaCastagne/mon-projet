@@ -37,7 +37,7 @@ Quel médaillé olympique et ancien patineur artistique français a popularisé 
 
 [[Philippe Candeloro]], né le 17 février 1972 à [[Courbevoie]], est un ancien patineur artistique français, célèbre pour son style flamboyant et ses performances théâtrales. 
 
-Au cours de sa carrière, [[Candeloro]] a remporté deux médailles de bronze aux Jeux olympiques d'hiver, en 1994 à [[Lillehammer]] et en 1998 à [[Nagano]], se distinguant par ses interprétations artistiques et dynamiques. 
+Au cours de sa carrière, [[Candeloro]] a remporté deux médailles de bronze aux [[Jeux olympiques d'hiver]], en 1994 à [[Lillehammer]] et en 1998 à [[Nagano]], se distinguant par ses interprétations artistiques et dynamiques. 
 
 Fait étonnant, il est connu pour avoir introduit certains mouvements acrobatiques dans ses routines tels que le "Candeloro Spin", une variante unique de la pirouette, qui reste un passage remarquable dans ses compétitions. 
 

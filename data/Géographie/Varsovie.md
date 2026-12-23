@@ -41,7 +41,7 @@ Dans quelle ville le soulèvement du ghetto juif contre les nazis éclata-t-il l
 
 ###### Description
 
-[[Varsovie]], la capitale de la [[Pologne]], est située sur les rives de la [[Vistule]], le plus long fleuve du pays. La ville a été fondée au XIIe siècle et a obtenu le statut officiel de capitale en 1596 sous le règne du roi [[Sigismond III Vasa]]. Dévastée pendant la Seconde Guerre mondiale, [[Varsovie]] a vu son centre historique, le [[Stare Miasto]], soigneusement reconstruit et inscrit au patrimoine mondial de l'UNESCO en 1980. Abritant aujourd'hui environ 1,8 million d'habitants, elle est le cœur culturel, politique et économique de la [[Pologne]].
+[[Varsovie]], la capitale de la [[Pologne]], est située sur les rives de la [[Vistule]], le plus long fleuve du pays. La ville a été fondée au XIIe siècle et a obtenu le statut officiel de capitale en 1596 sous le règne du roi [[Sigismond III Vasa]]. Dévastée pendant la [[Seconde Guerre mondiale]], [[Varsovie]] a vu son centre historique, le [[Stare Miasto]], soigneusement reconstruit et inscrit au patrimoine mondial de l'UNESCO en 1980. Abritant aujourd'hui environ 1,8 million d'habitants, elle est le cœur culturel, politique et économique de la [[Pologne]].
 
 ###### Archives questions
 

@@ -38,10 +38,10 @@ Quelle œuvre de théâtre, publiée en 1944, est célèbre pour sa représentat
 
 ###### Description
 
-[[Huis clos]], écrit par [[Jean-Paul Sartre]] en 1943, est une pièce incontournable de l'existentialisme français qui se déroule dans une seule pièce, soulignant à merveille la profondeur psychologique de ses personnages. 
+[[Huis clos (Sartre)|Huis clos]], écrit par [[Jean-Paul Sartre]] en 1943, est une pièce incontournable de l'existentialisme français qui se déroule dans une seule pièce, soulignant à merveille la profondeur psychologique de ses personnages. 
 
 Cette pièce, qui a popularisé la phrase célèbre "L'enfer, c'est les autres", met en scène [[Garcin]], [[Inès]] et [[Estelle]], trois personnages qui découvrent que leur punition éternelle n'est autre que leur coexistence forcée. 
 
-Un fait étonnant sur [[Huis clos]] est qu'elle fut jouée pour la première fois à Paris le 27 mai 1944, soit à peine quelques semaines avant la libération de la capitale française, ce qui témoigne de l'audace culturelle en pleine Seconde Guerre mondiale. 
+Un fait étonnant sur [[Huis clos (Sartre)|Huis clos]] est qu'elle fut jouée pour la première fois à Paris le 27 mai 1944, soit à peine quelques semaines avant la libération de la capitale française, ce qui témoigne de l'audace culturelle en pleine [[Seconde Guerre mondiale]]. 
 
 Pièce emblématique, elle a non seulement marqué le théâtre mais aussi souligné l'impact philosophique de [[Sartre]], invitant le spectateur à réfléchir sur la nature de la liberté et de l'enfer personnel.

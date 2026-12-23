@@ -26,7 +26,7 @@ culture_g_justification: "Fleur horticole assez connue, mais qui fournit peu de 
 
 ###### Description
 
-Le [[Dahlia]], dont le nom scientifique est *[[Dahlia]]* spp., appartient à la famille des [[Asteracées]] et est originaire des régions montagneuses du [[Mexique]] et d'Amérique centrale. 
+Le [[Dahlia]], dont le nom scientifique est *[[Dahlia]]* spp., appartient à la famille des [[Astéracées]] et est originaire des régions montagneuses du [[Mexique]] et d'Amérique centrale. 
 
 Les dahlias sont réputés pour leurs fleurs spectaculaires et colorées, fleurissant principalement de l'été à l'automne, et sont également appelés "Géorgines" dans certains pays francophones. 
 

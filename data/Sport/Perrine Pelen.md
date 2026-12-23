@@ -38,7 +38,7 @@ Quelle ancienne skieuse a dirigé le comité d'organisation des Championnats du 
 
 [[Perrine Pelen]] est née le 3 juillet 1960 à [[Boulogne-Billancourt]], en [[France]], et elle est reconnue comme l'une des grandes figures du ski alpin français. 
 
-Elle a remporté trois médailles olympiques, dont deux de bronze et une d'argent, lors des Jeux olympiques d'hiver de [[Lake Placid]] en [[1980]] et de [[Sarajevo]] en [[1984]].
+Elle a remporté trois médailles olympiques, dont deux de bronze et une d'argent, lors des [[Jeux olympiques d'hiver]] de [[Lake Placid]] en [[1980]] et de [[Sarajevo]] en [[1984]].
 
 Un fait étonnant peu connu à propos de [[Perrine Pelen]] est qu'elle détient le record d'être la première skieuse française à avoir remporté la Coupe du Monde du slalom en [[1980]]. 
 

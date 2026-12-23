@@ -34,7 +34,7 @@ Quel écrivain diplomate publie en 1922 le recueil de nouvelles [[Ouvert la nuit
 
 Quel écrivain n'est élu à l'[[Académie française]] qu'en 1968, après que [[Charles de Gaulle]] a longtemps mis son veto ?
 
-Quel écrivain fut le représentant de [[Régime de Vichy|Vichy]] à Bucarest, puis en Suisse en 1944 ?
+Quel écrivain fut le représentant de [[Régime de Vichy|Vichy]] à [[Bucarest]], puis en Suisse en 1944 ?
 
 ###### Description
 

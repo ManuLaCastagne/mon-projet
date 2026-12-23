@@ -40,7 +40,7 @@ Le film [[Des Hommes et des dieux]], réalisé par [[Xavier Beauvois]], est sort
 
 Inspiré de faits réels, le récit se concentre sur la communauté religieuse de [[Tibhirine]] et leur lutte pour rester fidèles à leur mission face aux menaces croissantes des groupes islamistes.
 
-Le film a été présenté au Festival de Cannes en 2010, où il a remporté le prestigieux [[Grand Prix]].
+Le film a été présenté au [[Festival de Cannes]] en 2010, où il a remporté le prestigieux [[Grand Prix]].
 
 L'acteur [[Lambert Wilson]] joue le rôle principal du prieur [[Christian]], offrant une performance remarquée qui a contribué à la reconnaissance internationale du film.
 

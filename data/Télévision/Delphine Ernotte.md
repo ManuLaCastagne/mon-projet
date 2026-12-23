@@ -27,7 +27,7 @@ culture_g_justification: "Présidente de France Télévisions et première femme
 
 ###### Questions
 
-Qui a été la première femme à être nommée présidente de [[France Télévisions]] en [[2015]] ?
+Qui a été la [[première femme]] à être nommée présidente de [[France Télévisions]] en [[2015]] ?
 
 Qui a dirigé la transition vers une offre numérique plus développée pour [[France Télévisions]] en réponse aux changements dans les habitudes de consommation télévisuelle en [[2020]] ?
 
@@ -37,7 +37,7 @@ Qui a été réélue à la présidence de [[France Télévisions]] pour un secon
 
 [[Delphine Ernotte]], née en [[1966]], est une figure éminente de la télévision française, principalement connue pour son rôle de présidente de [[France Télévisions]], poste qu'elle occupe depuis [[2015]]. 
 
-Elle est la première femme à diriger cette entité audiovisuelle publique, marquant une étape historique dans le paysage médiatique français. 
+Elle est la [[première femme]] à diriger cette entité audiovisuelle publique, marquant une étape historique dans le paysage médiatique français. 
 
 Fait étonnant, en [[2020]], elle est réélue pour un second mandat, devenant ainsi la première présidente de [[France Télévisions]] à être renouvelée dans ses fonctions. 
 

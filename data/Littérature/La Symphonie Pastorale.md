@@ -41,6 +41,6 @@ Quel livre, adapté au cinéma en 1946 par [[Jean Delannoy]], raconte les compli
 
 L'œuvre explore les conflits moraux et émotionnels d'un pasteur protestant dans le Jura suisse, confronté à son affection pour une jeune fille aveugle, [[Gertrude]].
 
-Fait étonnant, ce roman a été adapté au cinéma en 1946 par le réalisateur français [[Jean Delannoy]], et a remporté le [[Grand Prix du Festival de Cannes]], qui est l'ancêtre de la Palme d'or.
+Fait étonnant, ce roman a été adapté au cinéma en 1946 par le réalisateur français [[Jean Delannoy]], et a remporté le [[Grand Prix du Festival de Cannes]], qui est l'ancêtre de la [[Palme d'or]].
 
 Bien qu'il soit principalement connu pour ses œuvres littéraires, [[André Gide]] a eu une influence considérable sur la pensée sociale et politique française de son époque, un fait souvent abordé dans les concours et quiz de culture générale.

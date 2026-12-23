@@ -38,13 +38,13 @@ Quel écrivain américain, ami de [[Franklin Pierce]], écrit en 1852 sa biograp
 
 ###### Description
 
-[[Nathaniel Hawthorne]] est un auteur américain, né le 4 juillet 1804 à [[Salem]], Massachusetts. 
+[[Nathaniel Hawthorne]] est un auteur américain, né le 4 juillet 1804 à [[Salem]], [[Massachusetts]]. 
 
 Bien qu'il soit surtout connu pour son roman "[[The Scarlet Letter]]" publié en 1850, un fait étonnant est que [[Hawthorne]] a passé plusieurs années, de 1846 à 1849, en tant qu'inspecteur des douanes au port de [[Salem]], une expérience qui a influencé quelques-unes de ses œuvres. 
 
-Ses écrits sont souvent empreints d'une réflexion sur la moralité, l'hypocrisie et les dilemmes éthiques, thèmes récurrents inspirés de ses propres ancêtres puritains de la Nouvelle-Angleterre. 
+Ses écrits sont souvent empreints d'une réflexion sur la moralité, l'hypocrisie et les dilemmes éthiques, thèmes récurrents inspirés de ses propres ancêtres puritains de la [[Nouvelle-Angleterre]]. 
 
-De plus, il était un camarade de classe et ami proche du futur Président des États-Unis, [[Franklin Pierce]], qu'il a soutenu en rédigeant une biographie pour sa campagne présidentielle en 1852.
+De plus, il était un camarade de classe et ami proche du futur [[Président des États-Unis]], [[Franklin Pierce]], qu'il a soutenu en rédigeant une biographie pour sa campagne présidentielle en 1852.
 
 ###### Archives questions
 

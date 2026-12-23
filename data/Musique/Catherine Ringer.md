@@ -30,9 +30,9 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quelle chanteuse interprète « Marcia Baïla », premier grand succès des Rita Mitsouko en 1984 ?
+Quelle chanteuse interprète « Marcia Baïla », premier grand succès des [[Rita Mitsouko]] en 1984 ?
 
-Quelle chanteuse, née en 1957, a fondé en 1979 les Rita Mitsouko avec [[Fred Chichin]] ?
+Quelle chanteuse, née en 1957, a fondé en 1979 les [[Rita Mitsouko]] avec [[Fred Chichin]] ?
 
 ###### Description
 

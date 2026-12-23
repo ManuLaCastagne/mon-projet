@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 ![[Carte_Cap Canaveral.png]]
 ###### Questions
 
-Quel cap de la côte Est de la Floride, autrefois appelé cap Kennedy, abrite une base de lancement d'engins spatiaux ?
+Quel cap de la côte Est de la [[Floride]], autrefois appelé cap Kennedy, abrite une base de lancement d'engins spatiaux ?
 
 D'où décolla le 5 mai [[1961]] [[Alan Shepard]], premier Américain envoyé dans l'espace ?
 

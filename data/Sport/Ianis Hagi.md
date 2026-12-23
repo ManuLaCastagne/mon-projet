@@ -25,7 +25,7 @@ culture_g_justification: "Footballeur contemporain encore secondaire dans la cul
 
 ###### Questions
 
-Quel international roumain, fils du [[Maradona des Carpates]] Gheorghe, évolue depuis 2020 aux Glasgow Rangers?
+Quel international roumain, fils du [[Maradona des Carpates]] Gheorghe, évolue depuis 2020 aux [[Glasgow Rangers]]?
 ###### Description
 
 [[Ianis Hagi]], né le 22 octobre 1998 à [[Constanța]], est un footballeur professionnel roumain évoluant au poste de milieu offensif. 

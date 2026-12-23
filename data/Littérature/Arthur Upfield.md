@@ -20,6 +20,7 @@ indice_6 :
   - The Bone is Pointed
 culture_g_score: 27
 culture_g_justification: "Arthur Upfield est un auteur policier reconnu dans un cadre restreint, mais très rarement mobilisé dans les quiz francophones généralistes."
+revue_claude: 2026-12-10
 ---
 
 ![Image de Arthur Upfield](https://upload.wikimedia.org/wikipedia/commons/a/af/Arthur_Upfield.jpg)
@@ -28,9 +29,7 @@ culture_g_justification: "Arthur Upfield est un auteur policier reconnu dans un 
 
 Quel auteur a créé le personnage de détective [[Napoléon Bonaparte]] dans une série de romans qui mêle intrigues policières et descriptions du bush australien ? 
 
-Quel écrivain, né en [[1890]], est connu pour avoir influencé la police australienne avec un procédé fictif de destruction de preuves dans son livre [[The Sands of Windee]] ? <!-- score: 4 -->
-
-Quel auteur britannique, ayant vécu en [[Australie]], est célèbre pour ses romans policiers décrivant les paysages australiens dans les années [[1920]] et [[1930]] ?
+Quel romancier, pionnier du roman policier australien, explore l'intérieur sauvage de l'Australie avec un détective de mère aborigène ?
 
 ###### Description
 
@@ -41,3 +40,9 @@ Après avoir émigré en [[Australie]], il a puisé dans ses expériences austra
 Le personnage principal de ses romans est basé sur une combinaison d'inspecteurs qu'il a rencontrés, ce qui était inhabituel pour l'époque, mettant en lumière les compétences d'un personnage aborigène dans un contexte littéraire occidental. 
 
 [[Arthur Upfield]] est décédé le 12 février 1964, mais ses livres continuent d'être un point de référence pour l'inclusion de la culture aborigène dans la littérature policière, apportant une touche unique et éducative qui fait toujours l'objet de discussions dans les cercles littéraires et dans les quiz de culture générale.
+
+###### Archives questions
+
+Quel auteur britannique, ayant vécu en [[Australie]], est célèbre pour ses romans policiers décrivant les paysages australiens dans les années [[1920]] et [[1930]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain, né en [[1890]], est connu pour avoir influencé la police australienne avec un procédé fictif de destruction de preuves dans son livre [[The Sands of Windee]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

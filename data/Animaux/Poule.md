@@ -33,3 +33,7 @@ La [[Poule]] est un oiseau domestique appartenant à la famille des [[phasianid�
 Originaire d'[[Asie du Sud-Est]], elle a été domestiquée il y a environ 8 000 ans depuis des espèces sauvages telles que le [[Coq bankiva]]. 
 
 En 2021, il y a approximativement 25 milliards de [[Poules]] dans le monde, ce qui en fait l'un des animaux les plus nombreux sur la planète.
+
+###### Archives questions
+
+Quelle volaille de race "[[nantais]]" ou "[[de barbarie]]" peut être rôtie ? <!-- fusion 2026-12-22 : reprise de « Poule », écartée à la main -->

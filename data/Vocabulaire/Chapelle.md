@@ -24,7 +24,7 @@ indice_6:
 
 ###### Questions
 
-Quel est ce type d'édifice religieux, dont mon nom figure dans celui de nombreux toponymes était associé à l'origine au lieu où les rois de France conservaient le manteau de saint Martin ?
+Quel est ce type d'édifice religieux, dont mon nom figure dans celui de nombreux toponymes était associé à l'origine au lieu où les [[Rois de France|rois de France]] conservaient le manteau de saint Martin ?
 
 ###### Description
 

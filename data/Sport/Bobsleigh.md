@@ -34,6 +34,6 @@ Dans quel sport d'équipe, ayant fait son retour aux [[Jeux Olympiques]] de [[Sa
 
 Le bobsleigh est un sport hivernal qui consiste à dévaler une piste glacée étroite et sinueuse dans un véhicule couvert. Ce sport a été codifié dans les années [[1870]] à [[Saint-Moritz]], une station de sports d'hiver située en [[Suisse]], où la première course officielle a eu lieu en [[1884]]. 
 
-Un fait étonnant peu connu est que l'un des records emblématiques du bobsleigh en matière de vitesse a été atteint à [[Whistler]], au [[Canada]], où un équipage a enregistré une vitesse de 153,03 km/h lors des Jeux Olympiques d'hiver de [[2010]]. 
+Un fait étonnant peu connu est que l'un des records emblématiques du bobsleigh en matière de vitesse a été atteint à [[Whistler]], au [[Canada]], où un équipage a enregistré une vitesse de 153,03 km/h lors des [[Jeux olympiques d'hiver|Jeux Olympiques d'hiver]] de [[2010]]. 
 
 Étonnamment, la Jamaïque, un pays tropical, a également marqué l'histoire du bobsleigh en participant pour la première fois aux Jeux Olympiques d'hiver en [[1988]], inspirant le film populaire "Rasta Rockett".

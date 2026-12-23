@@ -41,4 +41,4 @@ Avant de s'engager pleinement sur la voie de l'intégration européenne, [[Monne
 
 Un fait étonnant à son sujet est qu'il n'a jamais détenu de mandat électif; malgré cela, l'influence de ses idées a été immense dans l'Europe d'après-guerre. 
 
-En [[1953]], lors d'une cérémonie tenue aux États-Unis, [[Jean Monnet]] est devenu le premier Européen à recevoir la Médaille de la Liberté avec palme d'or, une distinction honorifique américaine rare.
+En [[1953]], lors d'une cérémonie tenue aux États-Unis, [[Jean Monnet]] est devenu le premier Européen à recevoir la Médaille de la Liberté avec [[Palme d'or|palme d'or]], une distinction honorifique américaine rare.

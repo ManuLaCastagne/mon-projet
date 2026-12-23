@@ -26,7 +26,7 @@ questions:
  - Quel Etat insulaire francophone a la particularité d'avoir la même devise que la France, "Liberté, Egalité, Fraternité"?
 culture_g_score: 80
 culture_g_justification: "Pays caribéen incontournable pour sa révolution, son indépendance, l’abolition de l’esclavage, sa géographie et son histoire politique."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-08
 ---
 ![Image de Haïti](https://upload.wikimedia.org/wikipedia/commons/b/bb/Cyphoma_signatum_%28Fingerprint_Cowry_-_Haiti%29.jpg)
 
@@ -35,9 +35,7 @@ revue_claude: 2026-12-03
 
 Quel pays des Grandes Antilles est devenu en 1804 la première république à majorité noire des temps modernes ?
 
-Quelle nation contient la plus grande région de mangroves d'[[Amérique centrale]] et des [[Caraïbes]], notamment située dans le parc national de [[Macaya]] ?
-
-Quel pays a le [[paysage]] agricole classé comme [[Patrimoine mondial de l'humanité]] par l'[[UNESCO]] grâce à ses plantations de [[café]] en 2012 ?
+Quel État des Grandes Antilles occupe le tiers occidental de l'île d'Hispaniola ?
 
 ###### Description
 
@@ -52,3 +50,7 @@ Un fait étonnant est qu'en 1804, [[Haïti]] est devenu le premier pays au monde
 ###### Archives questions
 
 Quel pays de l'hémisphère ouest a été le premier à abolir l'esclavage en 1804 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle nation contient la plus grande région de mangroves d'[[Amérique centrale]] et des [[Caraïbes]], notamment située dans le parc national de [[Macaya]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel pays a le [[paysage]] agricole classé comme [[Patrimoine mondial de l'humanité]] par l'[[UNESCO]] grâce à ses plantations de [[café]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,7 +37,7 @@ Quel officier militaire a été le premier [[Afro-Américain]] à occuper le pos
 
 [[Colin Powell]] est né le 5 avril 1937 à [[New York]]. 
 
-Il a été le premier Afro-Américain à occuper le poste de secrétaire d'État des États-Unis, servissant sous l'administration du président [[George W. Bush]] de 2001 à 2005. 
+Il a été le [[premier Afro-Américain]] à occuper le poste de secrétaire d'État des États-Unis, servissant sous l'administration du président [[George W. Bush]] de 2001 à 2005. 
 
 Avant cela, il a également été le plus jeune et premier Afro-Américain nommé au poste de président des Joint Chiefs of Staff en 1989, où il a joué un rôle clé pendant la [[Guerre du Golfe]].
 

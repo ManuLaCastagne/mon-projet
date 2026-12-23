@@ -6,5 +6,5 @@ culture_g_justification: "Os classique de l'anatomie et de la géographie du cor
 
 ###### Questions 
 
-Quel os de la colonne vertébrale réunissant le rachis au bassin est constitué par la soudure des cinq vertèbres sacrées ? <!-- score: 4 -->
+Quel [[os]] de la colonne vertébrale réunissant le rachis au bassin est constitué par la soudure des cinq vertèbres sacrées ? <!-- score: 4 -->
 

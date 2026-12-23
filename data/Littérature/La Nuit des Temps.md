@@ -42,6 +42,6 @@ Quelle œuvre de [[René Barjavel]] contient une expédition scientifique qui m�
 
 Ce chef-d'œuvre mêle romance et anticipation, transportant les lecteurs dans un monde où une civilisation éteinte ressurgit suite à une découverte en [[Antarctique]]. 
 
-Un fait étonnant peu connu est que le livre a remporté le Grand Prix de l'Académie française du roman populaire en 1969, un prix rarement attribué à un ouvrage de science-fiction, ce qui témoigne de son impact exceptionnel à l'époque. 
+Un fait étonnant peu connu est que le livre a remporté le Grand Prix de l'[[Académie française]] du roman populaire en 1969, un prix rarement attribué à un ouvrage de science-fiction, ce qui témoigne de son impact exceptionnel à l'époque. 
 
 La place centrale de [[Païkan]] et [[Éléa]], les personnages principaux, a marqué les esprits par l'intensité de leur histoire d'amour contrariée à travers les siècles.

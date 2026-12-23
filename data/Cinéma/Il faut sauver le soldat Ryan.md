@@ -26,7 +26,7 @@ culture_g_score: 80
 culture_g_justification: "Grand film de guerre de Spielberg, exploitable par la Seconde Guerre mondiale, le Débarquement, les Oscars et ses acteurs."
 revue_claude: 2026-12-03
 ---
-![Image de Il faut sauver le soldat Ryan](https://upload.wikimedia.org/wikipedia/commons/a/ac/Saving-private-ryan-logo.svg)
+![[Pasted image 20261222133945.png]]
 
 ###### Questions
 

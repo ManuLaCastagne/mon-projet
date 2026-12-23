@@ -38,7 +38,7 @@ Quel show télévisé se déroule dans un cadre insulaire paradisiaque et a ét�
 
 [[Hawaï police d'Etat]], également connue sous le titre original "[[Hawaii Five-O]]", est une série télévisée américaine diffusée pour la première fois de [[1968]] à [[1980]]. 
 
-Créée par [[Leonard Freeman]], la série suit les enquêtes de l'unité spéciale de la police d'État, menée par le déterminé [[Steve McGarrett]], pour combattre le crime à Hawaï. 
+Créée par [[Leonard Freeman]], la série suit les enquêtes de l'unité spéciale de la police d'État, menée par le déterminé [[Steve McGarrett]], pour combattre le crime à [[Hawaï]]. 
 
 Ses 12 saisons originales en font l'une des séries policières les plus longues de son époque, un record pour une série télévisée tournée principalement en dehors du continent américain. 
 

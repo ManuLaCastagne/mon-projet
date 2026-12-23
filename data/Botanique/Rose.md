@@ -22,7 +22,7 @@ culture_g_justification: "Référence culturelle majeure, la rose est fréquemme
 
 ###### Questions
 
-Quelle fleur, s'épanouissant dès le mois de mai, est produite par une plante pouvant être des variétés Dame de Chenonceau ou Pierre de Ronsard ?
+Quelle fleur, s'épanouissant dès le mois de mai, est produite par une plante pouvant être des variétés Dame de Chenonceau ou [[Pierre de Ronsard]] ?
 
 ###### Description
 

@@ -24,7 +24,8 @@ culture_g_score: 73
 culture_g_justification: "Personnage central d’une franchise policière très connue, avec une forte rentabilité autour de L’Arme fatale."
 revue_claude: 2026-11-24
 ---
-![Image de Martin Riggs](https://upload.wikimedia.org/wikipedia/commons/3/38/Burton_Riggs_Nature_Reserve_-_geograph.org.uk_-_2747604.jpg)
+![Image de Martin Riggs](https://upload.wikimedia.org/wikipedia/commons/8/8a/Mel_Gibson_1990.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/38/Burton_Riggs_Nature_Reserve_-_geograph.org.uk_-_2747604.jpg -->
 
 ###### Questions
 

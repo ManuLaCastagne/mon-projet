@@ -20,13 +20,13 @@ questions:
  - Objet ayant donné mon nom à un tableau de Félix Auvray de 2,61 m de large, je suis lié à une légende concernant le tyran de Syracuse, Denys l'Ancien, dont le sort était envié par un courtisan.
 culture_g_score: 80
 culture_g_justification: "L'expression de l'épée de Damoclès est un classique des quiz et de la langue française, avec une forte portée morale."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-13
 ---
 ![Image de Damoclès](https://upload.wikimedia.org/wikipedia/commons/a/ae/Damocl%C3%A8s_%28Dubost%2C_1804%29.jpg)
 
 ###### Questions
 
-Quel personnage de la [[mythologie grecque]] était un courtisan de [[Denys]] l'Ancien, tyran de [[Syracuse]], connu pour une scène avec une épée suspendue au-dessus de sa tête lors d'un banquet ? <!-- score: 5 -->
+Quel courtisan de [[Denys l'Ancien]], tyran de [[Syracuse]], vit une épée retenue par un crin au-dessus de sa tête lors d'un festin ?
 
 Quel nom porte l'épée associée à un récit illustrant les dangers d'une vie de pouvoir lorsque [[Denys I]] a permis à un de ses courtisans de s'asseoir sur son trône pour une journée ? <!-- score: 4 -->
 
@@ -43,3 +43,5 @@ Fait étonnant : certains récits suggèrent que cette histoire de [[Damoclès]]
 ###### Archives questions
 
 Comment appelle-t-on l'histoire relatée par [[Cicéron]] dans ses [[Tusculanes]] en 45 avant J.-C., qui décrit la précarité du bonheur et du pouvoir, symbolisée par une épée suspendue par un crin de cheval ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel personnage de la [[mythologie grecque]] était un courtisan de [[Denys]] l'Ancien, tyran de [[Syracuse]], connu pour une scène avec une épée suspendue au-dessus de sa tête lors d'un banquet ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

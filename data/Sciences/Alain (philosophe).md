@@ -38,7 +38,7 @@ Quel auteur, de son vrai nom Émile-Auguste Chartier, a enseigné la philosophie
 
 Il est surtout connu pour ses "Propos", des réflexions philosophiques publiées sous forme de courts articles dans la presse, influençant ainsi profondément la pensée du début du XXe siècle. 
 
-Fait étonnant, peu connu du grand public, [[Alain]] a été un fervent partisan de la paix pendant la Première Guerre mondiale, ce qui l'a mené à refuser la Légion d'honneur en 1936, une démarche rare pour une personnalité de son envergure. 
+Fait étonnant, peu connu du grand public, [[Alain]] a été un fervent partisan de la paix pendant la [[Première Guerre mondiale]], ce qui l'a mené à refuser la [[Légion d'honneur]] en 1936, une démarche rare pour une personnalité de son envergure. 
 
 Il est mort en 1951, laissant derrière lui une œuvre philosophique qui continue d'être étudiée aujourd'hui, particulièrement son impact sur l'éducation et la politique.
 

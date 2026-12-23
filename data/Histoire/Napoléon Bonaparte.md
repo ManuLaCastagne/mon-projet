@@ -31,7 +31,7 @@ A qui prête-t-on la phrase: "[[Du haut de ces pyramides, 40 siècles vous conte
 
 Quel leader militaire français a échappé à [[l'île d'Elbe]] pour retrouver brièvement le pouvoir en [[1815]] ?
 
-Qui a popularisé le Code civil français en [[1804]], influençant les systèmes juridiques du monde entier ?
+Qui a popularisé le [[Code Civil|Code civil]] français en [[1804]], influençant les systèmes juridiques du monde entier ?
 
 ###### Description
 
@@ -41,4 +41,4 @@ Sa campagne militaire en [[Égypte]] en [[1798]] a non seulement marqué un tour
 
 Un fait étonnant à propos de [[Napoléon Bonaparte]] est qu'il a été élu membre de l'[[Académie Française]] des Sciences en [[1797]], non pas pour ses compétences littéraires ou scientifiques, mais en raison de sa prestigieuse carrière militaire et de son influence politique. 
 
-Finalement exilé sur l'île de [[Sainte-Hélène]], il est mort en [[1821]], mais son héritage se perpétue, notamment grâce au Code civil français qu'il a institué, structurant encore aujourd'hui le système légal de nombreux pays.
+Finalement exilé sur l'île de [[Sainte-Hélène]], il est mort en [[1821]], mais son héritage se perpétue, notamment grâce au [[Code Civil|Code civil]] français qu'il a institué, structurant encore aujourd'hui le système légal de nombreux pays.

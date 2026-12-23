@@ -37,7 +37,7 @@ Quel célèbre navigateur a terminé quatrième du [[Vendée Globe 2020-2021]] �
 
 [[Jean Le Cam]] est un navigateur français né le 27 avril 1959 à [[Quimper]], une ville située en Bretagne. 
 
-Surnommé "Le Roi Jean", il a marqué l'histoire de la voile en remportant plusieurs fois la Solitaire du Figaro, notamment en [[1994]], [[1996]] et [[1999]]. 
+Surnommé "Le Roi Jean", il a marqué l'histoire de la voile en remportant plusieurs fois la [[Solitaire du Figaro]], notamment en [[1994]], [[1996]] et [[1999]]. 
 
 Dans le [[Vendée Globe]] 2020, Jean Le Cam s'est illustré par son héroïsme après avoir secouru en pleine mer [[Kevin Escoffier]], dont le bateau avait chaviré. 
 

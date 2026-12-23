@@ -33,14 +33,14 @@ revue_claude: 2026-11-26
 
 Quelle romancière a écrit en 1944 la nouvelle « [[Gigi (nouvelle)|Gigi]] », dont elle choisit l'interprète, [[Audrey Hepburn]], pour l'adaptation à [[Broadway (théâtres)|Broadway]] ?
 
-Quelle écrivaine, privée d'enterrement religieux par l'[[Église catholique]], fut en 1954 la première femme à recevoir des [[Obsèques nationales en France|obsèques nationales]] en France ?
+Quelle écrivaine, privée d'enterrement religieux par l'[[Église catholique]], fut en 1954 la [[première femme]] à recevoir des [[Obsèques nationales en France|obsèques nationales]] en France ?
 
-Quelle romancière, élue à l'[[Académie Goncourt]] en 1945, fut en 1949 la première femme à présider cette académie ?
+Quelle romancière, élue à l'[[Académie Goncourt]] en 1945, fut en 1949 la [[première femme]] à présider cette académie ?
 ###### Description
 
 [[Colette]] est née le 28 janvier 1873 à [[Saint-Sauveur-en-Puisaye]], un village de [[Bourgogne-Franche-Comté]], et est devenue une figure emblématique de la littérature française pour ses romans empreints de sensualité et de féminisme. 
 
-En 1948, elle a été nommée membre de l'[[Académie Goncourt]], devenant ainsi la première femme à présider cette institution en 1949, signe de sa reconnaissance et de son influence dans le monde littéraire. 
+En 1948, elle a été nommée membre de l'[[Académie Goncourt]], devenant ainsi la [[première femme]] à présider cette institution en 1949, signe de sa reconnaissance et de son influence dans le monde littéraire. 
 
 Un fait étonnant à son sujet est qu'elle a mené une brillante carrière de music-hall sous le nom de scène de Colette Willy, maîtrisant l'art du spectacle au point de se produire sur les scènes parisiennes au début du XXe siècle, un exploit rarement associé aux écrivains de son époque. 
 

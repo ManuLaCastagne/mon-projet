@@ -39,6 +39,6 @@ Quel réalisateur a contribué au premier véritable journal télévisé frança
 
 En 1950, il innove une fois de plus en réalisant la première retransmission en direct d'un événement sportif depuis l'étranger, diffusant le Tournoi des Cinq Nations.
 
-Un fait étonnant à son sujet est qu'il a débuté sa carrière en tant que journaliste pendant la Seconde Guerre mondiale en cachant son identité sous divers pseudonymes pour éviter la censure, ce qui a contribué à affiner son expertise des médias.
+Un fait étonnant à son sujet est qu'il a débuté sa carrière en tant que journaliste pendant la [[Seconde Guerre mondiale]] en cachant son identité sous divers pseudonymes pour éviter la censure, ce qui a contribué à affiner son expertise des médias.
 
 Pierre Sabbagh est également connu pour avoir dirigé l'émission "Au théâtre ce soir" de [[1966]] à [[1984]], qui a fait découvrir de nombreuses pièces de théâtre au grand public, renforçant ainsi le lien entre télévision et culture.

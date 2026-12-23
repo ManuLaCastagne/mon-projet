@@ -40,7 +40,7 @@ Qui a remporté en 1992 un [[Grammy Award]] dans la catégorie meilleure perform
 
 [[Patti LaBelle]], née en 1944, est une chanteuse emblématique dont la carrière s'étend sur plus de six décennies, de ses débuts avec le groupe [[The Bluebelles]] dans les années 1960 à sa carrière solo lancée en 1977. 
 
-Elle est largement reconnue pour sa voix puissante et émotionnelle, et l'un de ses plus grands succès est la chanson « Lady Marmalade », sortie en 1974, qui a atteint le sommet des charts Billboard et a été réinventée avec succès au début des années 2000. 
+Elle est largement reconnue pour sa voix puissante et émotionnelle, et l'un de ses plus grands succès est la chanson « [[Lady Marmalade]] », sortie en 1974, qui a atteint le sommet des charts Billboard et a été réinventée avec succès au début des années 2000. 
 
 Un fait étonnant sur [[Patti LaBelle]] est qu'en plus de son incroyable carrière musicale, elle a été l'une des premières chanteuses afro-américaines à posséder une ligne alimentaire à succès, "Patti's Good Life", qui a captivé le public en 1999 avec ses tartes « sweet potato pie » devenues si populaires qu'elles ont déclenché une frénésie d'achat lors des fêtes de fin d'année 2015. 
 

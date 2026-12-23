@@ -27,7 +27,7 @@ culture_g_justification: "Catherine Destivelle est une figure importante de l’
 
 ###### Questions
 
-Quel est le nom de l'alpiniste française qui a été la première femme à réaliser l'ascension en solo hivernale de la face nord de l'[[Eiger]] en [[1992]] ?
+Quel est le nom de l'alpiniste française qui a été la [[première femme]] à réaliser l'ascension en solo hivernale de la face nord de l'[[Eiger]] en [[1992]] ?
 
 Quel est le nom de la scientifique et grimpeuse qui a également contribué à des expéditions scientifiques, explorant les formations rocheuses des montagnes du [[Sahara]] dans les années [[2000]] ?
 
@@ -37,7 +37,7 @@ Quel est le nom de l'alpiniste qui a été honorée pour sa contribution à la m
 
 [[Catherine Destivelle]] est une célèbre alpiniste française née à [[Oran]], en [[Algérie]], en 1960. 
 
-Elle est remarquable pour avoir été la première femme à réaliser une ascension en solitaire de la redoutable face nord de l'[[Eiger]] en [[1992]], un exploit qu'elle a accompli en seulement trois jours, un record impressionnant dans le monde de l'alpinisme. 
+Elle est remarquable pour avoir été la [[première femme]] à réaliser une ascension en solitaire de la redoutable face nord de l'[[Eiger]] en [[1992]], un exploit qu'elle a accompli en seulement trois jours, un record impressionnant dans le monde de l'alpinisme. 
 
 En plus de son parcours d'alpiniste, elle a également étudié la physiothérapie à l'[[Université Pierre-et-Marie-Curie]] à [[Paris]], ce qui lui a permis de mieux comprendre les capacités et les limites du corps humain en milieu extrême. 
 

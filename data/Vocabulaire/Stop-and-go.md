@@ -20,6 +20,8 @@ indice_6 :
 
 ###### Questions
 
+En [[Formule 1]], quelle pénalité obligeant le pilote à passer par la ligne des stands et à s'arrêter 10 secondes, est désignée par un anglicisme?
+
 ###### Description
 
 Le terme "Stop-and-go" est couramment utilisé pour décrire un phénomène ou une situation où une activité progresse par à-coups, alternant entre des périodes d'arrêt et de reprise. 

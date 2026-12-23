@@ -22,19 +22,18 @@ indice_6:
   - compositeur argentin
 culture_g_score: 72
 culture_g_justification: "Piazzolla est une figure majeure du tango, rentable grâce à Libertango, au nuevo tango, au bandonéon et à ses liens avec Borges et Boulanger."
+revue_claude: 2026-12-09
 ---
 
 ![Image de Astor Piazzolla](https://upload.wikimedia.org/wikipedia/commons/f/fd/Piazzolla_orquesta_canal13_1962-restored.jpg)
 
 ###### Questions
 
-Quel compositeur et joueur de bandonéon argentin, disparu en 1992, a joué "[[Libertango]]" ? <!-- score: 2 -->
+Quel compositeur argentin enregistre en 1974 l'album « [[Libertango]] » ?
 
-Quel compositeur argentin est connu pour avoir révolutionné le tango grâce à l'introduction d'éléments de [[jazz]] et de [[musique classique]], et a notamment composé le célèbre morceau "Libertango" en 1974 ?
+Quel bandonéoniste argentin vient étudier en 1954 à Paris auprès de [[Nadia Boulanger]] ?
 
-Quel musicien et bandonéoniste a appris la composition auprès de [[Nadia Boulanger]] à [[Paris]] dans les années 1950, influençant ainsi sa carrière dans le développement du [[nuevo tango]] ?
-
-Quel artiste né en 1921 à [[Mar del Plata]], a collaboré avec le poète [[Jorge Luis Borges]] pour créer une série de tangos alliant musique et littérature, marquant la culture argentine ?
+Quel compositeur né à [[Mar del Plata]] enregistre en 1965 des tangos et des milongas composés sur des poèmes de [[Jorge Luis Borges]] ?
 
 ###### Description
 
@@ -45,3 +44,13 @@ Enfant prodige, il a été invité à rejoindre l'orchestre de [[Carlos Gardel]]
 Peu connu du grand public, un fait étonnant est que Piazzolla a remporté le prestigieux [[Prix de la musique italienne]] en 1958, pour sa capacité exceptionnelle à intégrer la musique [[baroque]] dans le tango.
 
 De plus, en 1974, il a collaboré avec l'écrivain [[Jorge Luis Borges]] pour produire un album légendaire intitulé "El Tango", mélangeant poèmes et musique, une collaboration mythique dans la culture argentine.
+
+###### Archives questions
+
+Quel compositeur argentin est connu pour avoir révolutionné le tango grâce à l'introduction d'éléments de [[jazz]] et de [[musique classique]], et a notamment composé le célèbre morceau "Libertango" en 1974 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel musicien et bandonéoniste a appris la composition auprès de [[Nadia Boulanger]] à [[Paris]] dans les années 1950, influençant ainsi sa carrière dans le développement du [[nuevo tango]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel compositeur et joueur de bandonéon argentin, disparu en 1992, a joué "[[Libertango]]" ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->
+
+Quel artiste né en 1921 à [[Mar del Plata]], a collaboré avec le poète [[Jorge Luis Borges]] pour créer une série de tangos alliant musique et littérature, marquant la culture argentine ? <!-- cm003 remplacée 2026-11-23 -->

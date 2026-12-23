@@ -32,7 +32,7 @@ Quel est le nom de la réalisatrice qui a dirigé le film [[Lady Bird]], sorti e
 
 Quelle actrice et scénariste est également la coécrivaine du film [[Frances Ha]] de 2012, réalisé par son partenaire [[Noah Baumbach]]?
 
-Qui a été la première femme réalisatrice à voir son film, [[Barbie]], atteindre la barre du milliard de dollars au box-office mondial en 2023? <!-- score: 1 -->
+Qui a été la [[première femme]] réalisatrice à voir son film, [[Barbie]], atteindre la barre du milliard de dollars au box-office mondial en 2023? <!-- score: 1 -->
 
 ###### Description
 
@@ -42,4 +42,4 @@ Elle a acquis une reconnaissance mondiale avec son film de 2017, [[Lady Bird]], 
 
 En 2019, [[Greta Gerwig]] a renforcé sa position dans le monde du cinéma en réalisant [[Les Filles du Docteur March]], un film qui a également été acclamé par la critique et qui a remporté plusieurs prix. 
 
-Fait étonnant, elle a été la première femme à réaliser un film qui a rapporté plus de 1 milliard de dollars au box-office mondial avec [[Barbie]] en 2023, établissant ainsi un record remarquable dans l'industrie du cinéma.
+Fait étonnant, elle a été la [[première femme]] à réaliser un film qui a rapporté plus de 1 milliard de dollars au box-office mondial avec [[Barbie]] en 2023, établissant ainsi un record remarquable dans l'industrie du cinéma.

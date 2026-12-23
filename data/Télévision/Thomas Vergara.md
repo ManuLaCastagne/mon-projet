@@ -29,6 +29,6 @@ culture_g_justification: "Personnalité surtout connue à travers son couple ave
 Quel compagnon de [[Nabilla Benattia]] a été hospitalisé en 2014 après une violente dispute devenue publique ? 
 ###### Description
 
-[[Thomas Vergara]] s'est d'abord fait connaître du grand public en 2012 en participant à l'émission de télé-réalité "Secret Story" en France. 
+[[Thomas Vergara]] s'est d'abord fait connaître du grand public en 2012 en participant à l'émission de télé-réalité "[[Secret Story]]" en France. 
 
 Marié depuis 2018 à [[Nabilla Benattia]], une autre personnalité emblématique de la télé-réalité française, ils forment ensemble un couple incontournable du petit écran. 

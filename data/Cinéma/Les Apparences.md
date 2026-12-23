@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-En 2020, dans quel film de Marc Fitoussi Karin Viard incarne-t-elle une femme unie à Benjamin Biolay qui joue un prestigieux chef d'orchestre?
+En 2020, dans quel film de Marc Fitoussi [[Karin Viard]] incarne-t-elle une femme unie à [[Benjamin Biolay]] qui joue un prestigieux chef d'orchestre?
 
 Pour quel film de [[Marc Fitoussi]] (2020) [[Bertrand Burgalat]] a-t-il composé la musique ?
 

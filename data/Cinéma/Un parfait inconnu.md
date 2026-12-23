@@ -23,7 +23,7 @@ culture_g_justification: "Biopic récent de Bob Dylan utile par son sujet musica
 
 ###### Questions
 
-En 2024, quel film de James Mangold retrace la vie d'un chanteur contestataire incarné par Timothée Chalamet ?
+En 2024, quel film de James Mangold retrace la vie d'un chanteur contestataire incarné par [[Timothée Chalamet]] ?
 
 ###### Description
 

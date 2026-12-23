@@ -38,7 +38,7 @@ Quelle héroïne de cape et d'épée [[Nora Arnezeder]] incarne-t-elle dans le r
 
 ###### Description
 
-[[Angélique]] est une série de films français qui a débuté avec la sortie de "Angélique, Marquise des Anges" en 1964, réalisé par [[Bernard Borderie]]. 
+[[Angélique]] est une série de films français qui a débuté avec la sortie de "[[Angélique, marquise des anges|Angélique, Marquise des Anges]]" en 1964, réalisé par [[Bernard Borderie]]. 
 
 Le film est basé sur le roman éponyme de [[Anne Golon]] et [[Serge Golon]], présentant une intrigue captivante autour des aventures romanesques de [[Angélique de Sancé de Monteloup]]. 
 

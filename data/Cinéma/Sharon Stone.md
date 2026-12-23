@@ -27,7 +27,7 @@ culture_g_justification: "Actrice très connue grâce à Basic Instinct et Casin
 
 ###### Questions
 
-Dans le film "Casino" de Martin Scorsese, quelle actrice incarne Ginger McKenna, dont Robert De Niro tombe amoureux ?
+Dans le film "Casino" de [[Martin Scorsese]], quelle actrice incarne Ginger McKenna, dont [[Robert De Niro]] tombe amoureux ?
 
 ###### Description
 

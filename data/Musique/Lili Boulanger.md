@@ -30,7 +30,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle compositrice française est devenue la première femme à remporter le [[Prix de Rome]] en 1913 ? 
+Quelle compositrice française est devenue la [[première femme]] à remporter le [[Prix de Rome]] en 1913 ? 
 
 Quelle compositrice française, née à [[Paris]] en 1893, est morte à 24 ans à [[Mézy-sur-Seine]] en 1918 ?
 
@@ -40,7 +40,7 @@ Quelle compositrice française est l'auteure de la cantate « [[Faust et Hélèn
 
 [[Lili Boulanger]], née à Paris en 1893, est une compositrice française prodige dont le talent a été reconnu dès son plus jeune âge. 
 
-Elle est surtout célèbre pour être la première femme à recevoir le prestigieux [[Prix de Rome]] de composition musicale en 1913, à seulement 19 ans, un exploit remarquable à une époque où les femmes étaient largement sous-représentées dans le domaine musical. 
+Elle est surtout célèbre pour être la [[première femme]] à recevoir le prestigieux [[Prix de Rome]] de composition musicale en 1913, à seulement 19 ans, un exploit remarquable à une époque où les femmes étaient largement sous-représentées dans le domaine musical. 
 
 Un fait étonnant peu connu à propos de [[Lili Boulanger]] est qu'elle a étudié sous la tutelle de [[Gabriel Fauré]], un proche ami de sa famille, dès l'âge de six ans, ce qui témoigne de l'environnement musical exceptionnel dans lequel elle a grandi. 
 

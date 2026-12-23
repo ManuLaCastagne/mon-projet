@@ -28,7 +28,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel acteur australien incarne George Kirk, le père du capitaine Kirk, dans Star Trek de [[J. J. Abrams]] (2009) ?
+Quel acteur australien incarne George Kirk, le père du capitaine Kirk, dans [[Star Trek]] de [[J. J. Abrams]] (2009) ?
 
 Quel acteur australien, né en 1983 à [[Melbourne]], incarne [[Thor]] dans l'univers cinématographique [[Marvel]] ?
 

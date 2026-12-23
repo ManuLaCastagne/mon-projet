@@ -38,7 +38,7 @@ Quel réalisateur a partagé le Grand Prix du [[Festival de Cannes]] 1972 avec [
 
 ###### Description
 
-[[Francesco Rosi]] est un réalisateur italien emblématique, connu pour ses films engagés et politiquement audacieux. Né en 1922, Rosi a marqué le cinéma avec des œuvres percutantes telles que "[[Salvatore Giuliano]]" en 1962, une analyse perçante de la vie d'un célèbre bandit sicilien. En 1972, il réalise "[[L'Affaire Mattei]]", un film qui lui vaudra la [[Palme d'or]] au Festival de Cannes, une distinction prestigieuse qui confirme son statut sur la scène internationale. Rosi est également reconnu pour avoir exploré des questions de pouvoir et de corruption dans l'Italie d'après-guerre, un thème central de sa carrière qui perdurera jusqu'à son dernier film en 1997, "[[La Trêve]]".
+[[Francesco Rosi]] est un réalisateur italien emblématique, connu pour ses films engagés et politiquement audacieux. Né en 1922, Rosi a marqué le cinéma avec des œuvres percutantes telles que "[[Salvatore Giuliano]]" en 1962, une analyse perçante de la vie d'un célèbre bandit sicilien. En 1972, il réalise "[[L'Affaire Mattei]]", un film qui lui vaudra la [[Palme d'or]] au [[Festival de Cannes]], une distinction prestigieuse qui confirme son statut sur la scène internationale. Rosi est également reconnu pour avoir exploré des questions de pouvoir et de corruption dans l'Italie d'après-guerre, un thème central de sa carrière qui perdurera jusqu'à son dernier film en 1997, "[[La Trêve]]".
 
 ###### Archives questions
 

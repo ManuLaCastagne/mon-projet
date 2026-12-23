@@ -35,7 +35,7 @@ Comment appelle-t-on les divinités résidant à [[Asgard]], dont le destin est 
 
 Les [[Ases]] sont un groupe de dieux issus de la mythologie nordique principalement associés à la guerre et au pouvoir. 
 
-L'un des faits remarquables à leur sujet est la création du premier homme, [[Ask]], et de la première femme, [[Embla]], par les dieux [[Odin]], [[Vili]] et [[Ve]] à partir de deux troncs d’arbre. 
+L'un des faits remarquables à leur sujet est la création du premier homme, [[Ask]], et de la [[première femme]], [[Embla]], par les dieux [[Odin]], [[Vili]] et [[Ve]] à partir de deux troncs d’arbre. 
 
 Dans cette mythologie, les Ases résident à [[Asgard]], un royaume céleste relié à la Terre par le pont arc-en-ciel [[Bifröst]].
 

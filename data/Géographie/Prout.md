@@ -41,7 +41,7 @@ La ville de [[Prout]], située à la frontière occidentale de la [[Roumanie]], 
 
 Traversée par le célèbre fleuve [[Prout]], qui s'étend sur environ 953 kilomètres, elle marque une partie de la frontière entre la [[Roumanie]] et la [[République de Moldavie]] depuis 1940. 
 
-Ce fleuve a la particularité d'avoir été le théâtre de plusieurs débats géopolitiques durant la Seconde Guerre mondiale, où son tracé exact était un enjeu stratégique majeur. 
+Ce fleuve a la particularité d'avoir été le théâtre de plusieurs débats géopolitiques durant la [[Seconde Guerre mondiale]], où son tracé exact était un enjeu stratégique majeur. 
 
 Un fait étonnant est que le [[Prout]] détient le record européen de l'extraction la plus ancienne de sel gemme, avec des mines en activité depuis environ 5 000 ans avant notre ère, ce qui en fait un site de grande importance archéologique et économique.
 

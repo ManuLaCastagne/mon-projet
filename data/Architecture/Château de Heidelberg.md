@@ -44,4 +44,4 @@ Construit au début du XIVe siècle, il a été partiellement détruit par la fo
 
 Un fait étonnant est que le château abrite le célèbre tonneau géant, le "Großes Fass", qui a été construit en 1751 et pouvait contenir jusqu'à 221 726 litres de vin, ce qui en fait l'un des plus grands tonneaux de vin du monde. 
 
-En 1620, le château fut brièvement la résidence de [[Frédéric V du Palatinat]], qui fut surnommé le "Roi d'un hiver" pour son règne éphémère de seulement un an en tant que roi de [[Culture générale/Bohême]].
+En 1620, le château fut brièvement la résidence de [[Frédéric V du Palatinat]], qui fut surnommé le "Roi d'un hiver" pour son règne éphémère de seulement un an en tant que roi de [[Bohême]].

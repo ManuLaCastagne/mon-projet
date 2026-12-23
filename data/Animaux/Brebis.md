@@ -30,7 +30,7 @@ Dans [[Le Petit Prince]], célèbre livre de [[Antoine de Saint-Exupéry]] publi
 
 ###### Description
 
-La [[Brebis]] est le nom commun donné à la femelle du [[Mouton]] domestique, un animal de type mammifère dont le nom scientifique est ''Ovis aries''. 
+La [[Brebis]] est le nom commun donné à la femelle du [[Mouton]] domestique, un animal de type mammifère dont le nom scientifique est ''[[Ovis aries]]''. 
 
 Elle appartient à l'ordre des [[Artiodactyles]] et à la famille des [[Bovidés]], et a été domestiquée principalement dans les régions du [[Croissant fertile]] au cours de la préhistoire. 
 

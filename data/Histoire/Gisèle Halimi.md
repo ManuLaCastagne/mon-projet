@@ -39,6 +39,6 @@ Quelle avocate a été élue à l'[[Assemblée Nationale]] française en [[1981]
 
 Elle est surtout reconnue pour son rôle crucial dans la défense des militantes du droit à l'avortement lors du procès de [[Bobigny]] en [[1972]], qui a été un tournant majeur pour le mouvement pro-choix en France. 
 
-Fait étonnant, elle a été l'une des seules femmes à accéder au poste de députée à l'Assemblée nationale, élue en [[1981]] pour représenter le département de l'[[Isère]], ce qui souligne son impact exceptionnel dans un domaine rarement accessible aux femmes de son époque. 
+Fait étonnant, elle a été l'une des seules femmes à accéder au poste de députée à l'[[Assemblée Nationale|Assemblée nationale]], élue en [[1981]] pour représenter le département de l'[[Isère]], ce qui souligne son impact exceptionnel dans un domaine rarement accessible aux femmes de son époque. 
 
 Parallèlement à ses activités politiques et judiciaires, elle a fondé, aux côtés de [[Simone de Beauvoir]], l’association [[Choisir la cause des femmes]] en [[1971]], une organisation influente dans le combat pour les droits des femmes.

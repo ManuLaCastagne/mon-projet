@@ -20,6 +20,7 @@ indice_6:
   - Andalousie
 culture_g_score: 64
 culture_g_justification: "Las Navas de Tolosa est une bataille importante de la Reconquista, mais sa date et ses protagonistes sont des connaissances historiques assez spécialisées."
+revue_claude: 2026-12-11
 ---
 ![Image de Las Navas de Tolosa](https://upload.wikimedia.org/wikipedia/commons/f/f9/Banner_of_the_Moors_%281212%29.svg)
 
@@ -31,7 +32,7 @@ Dans quelle bataille, survenue en [[1212]], les troupes chrétiennes se sont-ell
 
 Quel événement militaire majeur a marqué l'expansion chrétienne en [[Péninsule Ibérique]] et s'est déroulé à proximité de [[Jaén]], le [[16 juillet 1212]] ?
 
-Quelle célèbre bataille a opposé les troupes de [[Alphonse VIII de Castille]], [[Sancho VII d'Aragon]] et [[Pierre II d'Aragon]] contre les forces du califat almohade ?
+Quelle bataille oppose les troupes d'[[Alphonse VIII de Castille]], de [[Sanche VII de Navarre]] et de [[Pierre II d'Aragon]] aux forces du califat almohade ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ Cette bataille a rassemblé des troupes sous le commandement des rois [[Alphonse
 Fait étonnant, l'un des aspects clés de leur victoire a été l'utilisation d'un passage secret à travers les montagnes, révélé par un berger local, un détail stratégique qui souligne l'importance des connaissances locales dans les batailles médiévales. 
 
 On estime que près de 200 000 hommes ont participé à cette bataille monumentale, un chiffre impressionnant pour l'époque, illustrant l'ampleur de l'engagement militaire lors de cet affrontement historique.
+
+###### Archives questions
+
+Quelle célèbre bataille a opposé les troupes de [[Alphonse VIII de Castille]], [[Sancho VII d'Aragon]] et [[Pierre II d'Aragon]] contre les forces du califat almohade ? <!-- cm003 remplacée 2026-11-23 -->

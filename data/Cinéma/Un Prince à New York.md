@@ -29,7 +29,7 @@ revue_claude: 2026-12-03
 
 Dans quel film l'acteur principal raconte comment il part, accompagné de Semmi, pour le quartier du [[Queens]], et montre sa vie dans l'anonymat, son travail dans un fast-food et sa recherche de la femme idéale ?
 
-Dans quel film Eddie Murphy incarne le Prince Akeem, l'héritier du royaume africain fictif de [[Zamunda]] ?
+Dans quel film [[Eddie Murphy]] incarne le Prince Akeem, l'héritier du royaume africain fictif de [[Zamunda]] ?
 
 Quel film, sorti en 1988, met en scène un prince africain venant à New York à la recherche d'une épouse qui ne connaît pas sa véritable identité royale ?
 

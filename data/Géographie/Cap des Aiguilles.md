@@ -27,6 +27,7 @@ questions:
  - Quel cap, le plus méridional d'Afrique, sépare l'Atlantique de l'Indien ?
 culture_g_score: 56
 culture_g_justification: "Repère géographique classique de l’Afrique australe, principalement interrogé sur sa position et la rencontre des océans."
+revue_claude: 2026-12-18
 ---
 ![Image de Cap des Aiguilles](https://upload.wikimedia.org/wikipedia/commons/6/60/Southernmost_tip_of_Africa.JPG)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Repère géographique classique de l’Afrique austral
 
 Quel est le point le plus méridional de l'[[Afrique]] ?
 
-Quel cap sud-africain a été doublé pour la première fois par le navigateur portugais [[Bartolomeu Dias]] en 1488 ?
+Quel cap sud-africain fut découvert en 1488 par [[Bartolomeu Dias]], dont les boussoles y pointaient toutes vers le vrai nord ?
 
-Quel lieu de convergence entre l'[[Océan Atlantique]] et l'[[Océan Indien]] est situé à environ 150 kilomètres au sud-est du [[cap de Bonne-Espérance]] ?
+Quel cap, situé à 140 km à l'est du [[cap de Bonne-Espérance]], marque la convergence des océans Atlantique et Indien ?
 
 ###### Description
 
@@ -48,3 +49,9 @@ C'est là que les eaux de l'[[océan Atlantique]] et de l'[[océan Indien]] se r
 Un fait étonnant est que, contrairement à la croyance populaire, le [[Cap des Aiguilles]] et non le [[cap de Bonne-Espérance]] est le point le plus au sud du continent africain depuis sa découverte par des navigateurs portugais en 1488.  
 
 Le nom "Aiguilles" provient de la position nord-sud quasi-droite du cap par rapport à l'axe nord-sud magnétique de la Terre, offrant peu d'écart en termes de déclinaison magnétique, ce qui a longtemps intrigué les navigateurs.
+
+###### Archives questions
+
+Quel lieu de convergence entre l'[[Océan Atlantique]] et l'[[Océan Indien]] est situé à environ 150 kilomètres au sud-est du [[cap de Bonne-Espérance]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel cap sud-africain a été doublé pour la première fois par le navigateur portugais [[Bartolomeu Dias]] en 1488 ? <!-- cm003 remplacée 2026-11-23 -->

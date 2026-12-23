@@ -27,7 +27,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel écrivain est né en Anjou vers 1522, au [[château de la Turmelière]], qu'il célébra dans son recueil "Les Regrets"? <!-- score: 2 -->
+Quel écrivain est né en [[Anjou]] vers 1522, au [[château de la Turmelière]], qu'il célébra dans son recueil "Les Regrets"? <!-- score: 2 -->
 
 Quel poète a publié en 1558 « [[Les Regrets]] », écrits pendant son séjour à [[Rome]] ?
 

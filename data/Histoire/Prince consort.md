@@ -37,6 +37,6 @@ Comment appelle-t-on le statut de [[Henri, duc d'Édimbourg]], époux de la [[Re
 
 Le titre de [[Prince consort]] est donné au conjoint d'une souveraine régnante, et bien que leur rôle soit principalement d'appui et de représentation, ils ne disposent généralement pas de pouvoirs politiques officiels. [[Prince Albert]], époux de la reine [[Victoria]] du [[Royaume-Uni]], est l'un des princes consorts les plus célèbres, exerçant une influence considérable sur les affaires sociales et technologiques de son temps, notamment en initiant la [[Grande Exposition]] de 1851.
 
-Un fait étonnant concernant [[Prince Philip]], duc d'Édimbourg et époux de la reine [[Élisabeth II]], est qu'il détient le record du plus long service en tant que prince consort dans l'histoire britannique, ayant occupé ce rôle de 1952 jusqu'à son décès en 2021, soit pendant 69 ans.
+Un fait étonnant concernant [[Prince Philip]], duc d'[[Édimbourg]] et époux de la reine [[Élisabeth II]], est qu'il détient le record du plus long service en tant que prince consort dans l'histoire britannique, ayant occupé ce rôle de 1952 jusqu'à son décès en 2021, soit pendant 69 ans.
 
 Le terme de "prince consort" n'est pas utilisé au Portugal, où [[Ferdinand II]] fut reconnu comme roi consort après la naissance de son fils en 1836, une exception notable dans l'histoire monarchique.

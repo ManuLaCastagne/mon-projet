@@ -29,7 +29,7 @@ culture_g_justification: "Coureur de 800 mètres important historiquement, mais 
 
 Quel athlète d'origine kényane, ayant couru pour le [[Danemark]], a détenu le record du monde du 800 mètres en plein air de 1997 à 2010 avec un temps de 1 min 41 s 11 ? 
 
-Qui a remporté le titre de champion du monde du 800 mètres masculin en 1997 et 1999 à Athènes et Séville ? 
+Qui a remporté le titre de champion du monde du 800 mètres masculin en 1997 et 1999 à Athènes et [[Séville]] ? 
 
 Quel coureur est célèbre pour avoir égalé le record du monde en salle du 800 mètres en 2000, avec un temps de 1 min 42 s 67, identique à son propre record de 1997 ? <!-- score: 4 -->
 

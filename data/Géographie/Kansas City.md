@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 
 Quelle ville du [[Missouri]] est surnommée la « ville des fontaines » ?
 
-Dans quelle ville du [[Missouri]] le Liberty Memorial, inauguré en [[1926]], abrite-t-il le musée national américain de la Première Guerre mondiale ?
+Dans quelle ville du [[Missouri]] le Liberty Memorial, inauguré en [[1926]], abrite-t-il le musée national américain de la [[Première Guerre mondiale]] ?
 
 Quelle ville américaine a donné son nom à un style de jazz des années 1930 porté par l'orchestre de [[Count Basie]] ?
 

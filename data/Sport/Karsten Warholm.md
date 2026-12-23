@@ -37,7 +37,7 @@ Quel sportif a été sacré [[Athlète masculin de l'année]] par [[World Athlet
 
 [[Karsten Warholm]] est un athlète norvégien né le 28 février 1996 à [[Ulsteinvik]], une petite ville située sur la côte ouest de la Norvège.  
 
-Connu principalement pour ses performances en athlétisme, il a établi un record étonnant en 2021 en devenant le premier athlète à courir le 400 mètres haies en moins de 46 secondes, avec un temps de 45,94 secondes lors des Jeux olympiques de [[Tokyo]].  
+Connu principalement pour ses performances en athlétisme, il a établi un record étonnant en 2021 en devenant le premier athlète à courir le 400 mètres haies en moins de 46 secondes, avec un temps de 45,94 secondes lors des [[Jeux Olympiques|Jeux olympiques]] de [[Tokyo]].  
 
 En 2017, Warholm a remporté sa première médaille d'or internationale majeure lors des Championnats du monde à [[Londres]], marquant ainsi le début de sa dominance dans la discipline.  
 

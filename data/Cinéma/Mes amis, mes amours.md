@@ -24,16 +24,17 @@ questions:
  - En 2008, dans quel film,  adapté d'un roman de Marc Lévy, Vincent Lindon et Pascal Elbé incarnent-ils 2 pères divorcés et colocataires?
 culture_g_score: 27
 culture_g_justification: "Adaptation française peu marquante, rarement interrogée en dehors de son lien avec Marc Levy."
+revue_claude: 2026-12-17
 ---
 ![Image de Mes amis, mes amours](https://upload.wikimedia.org/wikipedia/commons/5/58/Mes_amis%2C_mes_amours%2C_mes_emmerdes.png)
 
 ###### Questions
 
-Quel film réalisé par [[Lorraine Lévy]] en 2008 explore les dynamiques amicales et amoureuses à [[Londres]] et est basé sur le roman de [[Marc Levy]] ?
+Quelle comédie romantique de [[Lorraine Lévy]], sortie en 2008, adapte le roman éponyme de son frère [[Marc Levy]] ?
 
-Quel ouvrage littéraire de [[Marc Levy]] sorti en 2006 a été adapté en film deux ans plus tard et traite des relations interpersonnelles dans le quartier de [[Notting Hill]] ?
+Quel film de 2008 avec [[Bernadette Lafont]] connaît sa première londonienne à l'Institut français ?
 
-Dans quel film de 2008, le duo d'acteurs [[Vincent Lindon]] et [[Pascal Elbé]] incarne des amis vivant à [[Londres]] et explorant les complexités de la vie amoureuse et amicale ?
+Dans quel film [[Florence Foresti]] joue-t-elle Sophie et [[Virginie Ledoyen]] Audrey, dans le quartier français de [[Londres]] ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ Situé à [[Londres]], l'intrigue suit deux amis, [[Mathias]] et [[Antoine]], qu
 L'œuvre met en avant une distribution talentueuse, incluant [[Vincent Lindon]], qui incarne Mathias, et [[Pascal Elbé]], dans le rôle d'Antoine. 
 
 La bande originale du film est signée par le compositeur [[Philippe Rombi]], reconnu pour son travail sur plusieurs films français à succès.
+
+###### Archives questions
+
+Quel film réalisé par [[Lorraine Lévy]] en 2008 explore les dynamiques amicales et amoureuses à [[Londres]] et est basé sur le roman de [[Marc Levy]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de 2008, le duo d'acteurs [[Vincent Lindon]] et [[Pascal Elbé]] incarne des amis vivant à [[Londres]] et explorant les complexités de la vie amoureuse et amicale ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ouvrage littéraire de [[Marc Levy]] sorti en 2006 a été adapté en film deux ans plus tard et traite des relations interpersonnelles dans le quartier de [[Notting Hill]] ? <!-- cm003 remplacée 2026-11-23 -->

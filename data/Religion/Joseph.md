@@ -35,7 +35,7 @@ Quel est le nom du patriarche de [[l'Ancien Testament]] qui est devenu un haut f
 
 ###### Description
 
-[[Joseph]], une figure biblique centrale dans le Nouveau Testament, est généralement identifié comme le père terrestre de [[Jésus]]. Il est traditionnellement associé à la ville de [[Bethléem]] où, selon le récit de l'Évangile, il se rend avec [[Marie]] pour le recensement ordonné par [[César Auguste]].
+[[Joseph]], une figure biblique centrale dans le [[Nouveau Testament]], est généralement identifié comme le père terrestre de [[Jésus]]. Il est traditionnellement associé à la ville de [[Bethléem]] où, selon le récit de l'Évangile, il se rend avec [[Marie]] pour le recensement ordonné par [[César Auguste]].
 
 Un fait étonnant souvent méconnu est que son nom est mentionné dans quatre généalogies différentes des Évangiles, mais il n'a jamais prononcé un seul mot enregistré dans les Écritures, ce qui est un cas unique parmi les personnages majeurs du Nouveau Testament.
 

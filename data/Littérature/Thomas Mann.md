@@ -30,7 +30,7 @@ culture_g_justification: "Prix Nobel et grand romancier allemand, utile pour des
 
 ###### Questions
 
-Quel auteur allemand, lauréat du prix Nobel de littérature en 1929, a écrit le roman célèbre [[La Montagne magique]], publié en 1924 ? <!-- score: 2 -->
+Quel auteur allemand, lauréat du [[Prix Nobel de littérature|prix Nobel de littérature]] en 1929, a écrit le roman célèbre [[La Montagne magique]], publié en 1924 ? <!-- score: 2 -->
 
 Quel écrivain, frère cadet de [[Heinrich Mann]], a été fortement influencé par la mort de son ami en 1896, événement qui a inspiré la création du personnage principal de son premier roman, [[Les Buddenbrook]] ?
 
@@ -42,6 +42,6 @@ Quel auteur a fui l'Allemagne nazie en 1933 pour s'établir aux États-Unis avan
 
 En 1929, il reçoit le [[Prix Nobel de littérature]] pour sa première œuvre majeure, "[[Les Buddenbrook]]", un roman qui dépeint le déclin d'une famille bourgeoise sur quatre générations. 
 
-Un fait étonnant sur [[Thomas Mann]] est qu'il a terminé son roman "[[Docteur Faustus]]" en 1947, en pleine Seconde Guerre mondiale, tout en étant exilé aux [[États-Unis]] ; il s'est inspiré du contexte perturbé de cette époque pour réinventer le mythe de [[Faust]]. 
+Un fait étonnant sur [[Thomas Mann]] est qu'il a terminé son roman "[[Docteur Faustus]]" en 1947, en pleine [[Seconde Guerre mondiale]], tout en étant exilé aux [[États-Unis]] ; il s'est inspiré du contexte perturbé de cette époque pour réinventer le mythe de [[Faust]]. 
 
 Après la guerre, en 1949, [[Thomas Mann]] est invité en [[Allemagne]] pour célébrer son 74e anniversaire, ce qui marque son premier retour dans son pays natal après un exil de près de 16 ans.

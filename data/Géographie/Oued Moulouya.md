@@ -41,7 +41,7 @@ Sur quel fleuve marocain a été construit le barrage [[Mohammed V]], mis en ser
 
 Le [[Oued Moulouya]], situé au nord-est du [[Maroc]], est l'un des plus longs fleuves du pays, s'étendant sur environ 520 kilomètres avant de se jeter dans la [[Méditerranée]].
 
-Il traverse des régions variées, depuis les reliefs de l'[[Anatomie/Atlas]] jusqu'aux plaines fertiles et joue un rôle crucial dans l'agriculture et l'approvisionnement en eau des zones qu'il traverse.
+Il traverse des régions variées, depuis les reliefs de l'[[Atlas (montagnes)|Atlas]] jusqu'aux plaines fertiles et joue un rôle crucial dans l'agriculture et l'approvisionnement en eau des zones qu'il traverse.
 
 Fait étonnant, le bassin versant du Oued Moulouya couvre une superficie d'environ 74 000 kilomètres carrés, ce qui en fait l'un des plus grands bassins fluviaux du Maroc.
 

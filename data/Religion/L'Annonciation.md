@@ -31,7 +31,7 @@ Quel événement célébré le 25 mars dans le calendrier liturgique chrétien c
 
 Quel sujet est représenté dans le tableau de 1434 du peintre [[Fra Angelico]], exposé au [[musée du Prado]] à [[Madrid]], décrivant une scène biblique marquante de l'art de la [[Renaissance italienne]] ?
 
-Quel épisode du [[Nouveau Testament]], décrit dans l'[[Évangile selon Luc]], au chapitre 1, versets 26 à 38, constitue l'une des six grandes fêtes mariales célébrées par l'Église catholique ?
+Quel épisode du [[Nouveau Testament]], décrit dans l'[[Évangile selon Luc]], au chapitre 1, versets 26 à 38, constitue l'une des six grandes fêtes mariales célébrées par l'[[Église catholique]] ?
 
 ###### Description
 

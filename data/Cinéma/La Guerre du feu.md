@@ -4,6 +4,8 @@ tags:
   - Canada
   - Années_1980
   - XXe
+aliases:
+  - Guerre du Feu
 date:
   - 1981/12/16
 debut: 1981
@@ -30,7 +32,7 @@ Dans quel film sorti en 1981, réalisé par [[Jean-Jacques Annaud]], les dialogu
 
 Quel film de 1981 est tiré d'un roman de [[J.-H. Rosny aîné]] se déroulant à l'époque préhistorique ?
 
-Dans quel film de Jean-Jacques Annaud [[Ron Perlman]] a fait ses débuts au cinéma en jouant le rôle d'un membre d'une tribu préhistorique ? <!-- score: 3 -->
+Dans quel film de [[Jean-Jacques Annaud]] [[Ron Perlman]] a fait ses débuts au cinéma en jouant le rôle d'un membre d'une tribu préhistorique ? <!-- score: 3 -->
 
 ###### Description
 
@@ -39,3 +41,7 @@ Dans quel film de Jean-Jacques Annaud [[Ron Perlman]] a fait ses débuts au cin�
 Basé sur le roman de [[J.-H. Rosny aîné]] publié en 1909, le film a remporté l'Oscar du meilleur maquillage en 1983, une catégorie qui venait juste d'être créée l'année précédente. 
 
 Pour les dialogues préhistoriques, [[Anthony Burgess]], l'auteur de [[L'Orange mécanique]], a créé un langage spécifique, ajoutant une authenticité unique au film.
+
+###### Archives questions
+
+En 1981, quel film de [[Jean-Jacques Annaud]], adapté d'un roman… <!-- fusion 2026-12-22 : reprise de « Guerre du Feu », écartée à la main -->

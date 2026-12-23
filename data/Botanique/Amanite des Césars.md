@@ -30,4 +30,4 @@ culture_g_justification: "Champignon comestible au nom pittoresque et à quelque
 
 Ce champignon se distingue par son chapeau lumineux de couleur orange vive, et est souvent appelé "Oronge" ; il est très prisé durant la fin de l'été et le début de l'automne, périodes durant lesquelles il est souvent trouvé sous les chênes et les châtaigniers. 
 
-Dans le langage des fleurs, l’[[Amanite des Césars]] symbolise l’abondance et la beauté, elle est consommée depuis l'Antiquité où elle était réputée pour ses qualités gustatives exceptionnelles et réservée aux empereurs romains, d'où l'association avec [[Jules César]].
+Dans le langage des fleurs, l’[[Amanite des Césars]] symbolise l’abondance et la beauté, elle est consommée depuis l'Antiquité où elle était réputée pour ses qualités gustatives exceptionnelles et réservée aux [[Empereurs romains|empereurs romains]], d'où l'association avec [[Jules César]].

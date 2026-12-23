@@ -22,6 +22,7 @@ questions:
  - Sportif de haut niveau également employé de La Poste, je suis l'actuel détenteur du record du monde du 50 km marche.
 culture_g_score: 57
 culture_g_justification: "Marcheur français champion d’Europe et détenteur d’un record mondial, sujet classique mais assez étroit."
+revue_claude: 2026-12-12
 ---
 ![Image de Yohann Diniz](https://upload.wikimedia.org/wikipedia/commons/7/7a/Yohann_Diniz_Zurich_2014_%28cropped%29.jpg)
 
@@ -36,8 +37,8 @@ Quel athlète a subi des défaillances physiques lors de l'épreuve du 50 km mar
 
 [[Yohann Diniz]] est un athlète français né à [[Épernay]], connu principalement pour ses performances exceptionnelles en marche athlétique. 
 
-Il a notamment établi un record du monde du 50 km marche en 2014 à Zurich, avec un temps de 3 heures, 32 minutes et 33 secondes, record qui a longtemps été considéré comme imbattable. 
+Il a notamment établi un record du monde du 50 km marche en 2014 à [[Zurich]], avec un temps de 3 heures, 32 minutes et 33 secondes, record qui a longtemps été considéré comme imbattable. 
 
-Un fait étonnant à propos de [[Yohann Diniz]] est qu'il a poursuivi la compétition malgré une sévère déshydratation lors de l'épreuve des Championnats du monde en 2015 à Pékin.
+Un fait étonnant à propos de [[Yohann Diniz]] est qu'il a poursuivi la compétition malgré une sévère déshydratation lors de l'épreuve des Championnats du monde en 2015 à [[Pékin]].
 
 En 2007, il s'est illustré en devenant champion d'Europe de sa discipline, inscrivant ainsi son nom parmi les figures emblématiques de l'athlétisme français.

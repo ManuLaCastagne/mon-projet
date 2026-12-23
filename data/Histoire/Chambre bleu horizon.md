@@ -32,7 +32,7 @@ Quel surnom a reçu l'Assemblée élue en 1919, où siégeaient de nombreux anci
 
 ###### Description
 
-La "Chambre bleu horizon" fait référence à la Chambre des députés française élue en [[1919]], immédiatement après la Première Guerre mondiale, qui tenait son nom de la couleur des uniformes des [[Poilus]], les soldats français de la Grande Guerre.
+La "Chambre bleu horizon" fait référence à la Chambre des députés française élue en [[1919]], immédiatement après la [[Première Guerre mondiale]], qui tenait son nom de la couleur des uniformes des [[Poilus]], les soldats français de la Grande Guerre.
 
 Sa particularité réside dans sa composition dominée par un large regroupement de partis de droite et du centre, formant le Bloc national, qui a exercé une forte influence sur la politique française jusqu'en [[1924]].
 

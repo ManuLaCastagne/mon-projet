@@ -5,5 +5,5 @@ culture_g_justification: "Os courant dans les questions sur le squelette et l'é
 
 ###### Questions 
 
-Quel os plat triangulaire  de la partie postérieure de l'épaule...
+Quel [[os]] plat triangulaire  de la partie postérieure de l'épaule...
 

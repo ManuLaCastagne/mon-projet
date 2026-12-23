@@ -21,7 +21,8 @@ indice_6:
 culture_g_score: 84
 culture_g_justification: "Institution militaire majeure de l’histoire britannique, fréquemment associée aux guerres navales, à l’Empire, au scorbut et à l’Armada."
 ---
-![Image de Royal Navy](https://upload.wikimedia.org/wikipedia/commons/8/87/Future_of_the_Royal_Navy_2025.png)
+![Image de Royal Navy](https://upload.wikimedia.org/wikipedia/commons/c/cc/Remembrance_Sunday_2026_-_00_Remembrance_Sunday_2026%2C_London_-_Royal_Navy_detachment_-_JJxFile_50.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/87/Future_of_the_Royal_Navy_2025.png -->
 
 ###### Questions
 

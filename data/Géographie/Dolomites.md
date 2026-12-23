@@ -26,17 +26,16 @@ questions:
  - Massif italien devant mon nom au géologue français Déodat Gratet de Dolomieu qui m'a étudié.
 culture_g_score: 72
 culture_g_justification: "Massif italien très reconnaissable grâce à sa géologie, l’UNESCO, l’alpinisme, le tourisme et les combats de la Première Guerre mondiale."
+revue_claude: 2026-12-08
 ---
 ![Image de Dolomites](https://upload.wikimedia.org/wikipedia/commons/d/df/Passo_Pordoi-bops_01.jpg)
 
 ![[Carte_Dolomites.png]]
 ###### Questions
 
-Dans quel massif montagneux italien, reconnu pour ses formations géologiques uniques, les [[Géologues]] ont-ils identifié des traces de récif corallien vieux de 280 millions d'années ?
+Quel massif italien est formé surtout de calcaires blancs issus d'anciens récifs coralliens ?
 
-Quelle chaîne de montagnes, classée au [[Patrimoine Mondial de l'UNESCO]] en 2009, s'étend principalement dans la région nord-est de l'[[Italie]], notamment dans le [[Trentin-Haut-Adige]] et la [[Vénétie]] ?
-
-Dans quelle région montagneuse a eu lieu la Première Guerre mondiale, particulièrement marquée entre 1915 et 1917, où des soldats ont combattu dans des conditions extrêmes ?
+Quel massif, réparti entre le Trentin-Haut-Adige et la Vénétie, est inscrit au patrimoine mondial de l'UNESCO en 2009 ?
 
 ###### Description
 
@@ -47,3 +46,11 @@ Elles doivent leur nom au géologue français [[Déodat de Dolomieu]], qui fut l
 Designées comme site du patrimoine mondial par l'[[UNESCO]] en 2009, les Dolomites se distinguent par leurs imposantes formations rocheuses, telles que les [[Tre Cime di Lavaredo]], qui atteignent une hauteur impressionnante de 2 999 mètres.
 
 Un fait étonnant, peu connu, est que le sommet dénommé [[Marmolada]] est surnommé le "Reine des Dolomites" et culmine à 3 343 mètres, abritant le seul glacier de ces montagnes, une caractéristique rare dans les Alpes italiennes.
+
+###### Archives questions
+
+Quelle chaîne de montagnes, classée au [[Patrimoine Mondial de l'UNESCO]] en 2009, s'étend principalement dans la région nord-est de l'[[Italie]], notamment dans le [[Trentin-Haut-Adige]] et la [[Vénétie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel massif montagneux italien, reconnu pour ses formations géologiques uniques, les [[Géologues]] ont-ils identifié des traces de récif corallien vieux de 280 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle région montagneuse a eu lieu la Première Guerre mondiale, particulièrement marquée entre 1915 et 1917, où des soldats ont combattu dans des conditions extrêmes ? <!-- cm003 archivée 2026-11-23 -->

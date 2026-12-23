@@ -36,7 +36,7 @@ Quel théologien a été excommunié par le pape [[Léon X]] en [[1521]] après 
 
 [[Martin Luther]], né en [[1483]] à [[Eisleben]], dans le Saint-Empire romain germanique, est un théologien dont les actions ont initié la [[Réforme protestante]]. 
 
-Il est célèbre pour avoir affiché ses [[95 thèses]] sur la porte de l'église de [[Wittenberg]] en [[1517]], un acte symbolique qui dénonce les abus de l'Église catholique, notamment la vente des indulgences. 
+Il est célèbre pour avoir affiché ses [[95 thèses]] sur la porte de l'église de [[Wittenberg]] en [[1517]], un acte symbolique qui dénonce les abus de l'[[Église catholique]], notamment la vente des indulgences. 
 
 Un fait étonnant et peu connu est que [[Martin Luther]] a traduit la [[Bible]] en allemand en un temps record de seulement onze semaines tout en étant confiné dans le château de [[Wartburg]] en [[1521]], jetant ainsi les bases de la langue allemande moderne. 
 

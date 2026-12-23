@@ -25,16 +25,17 @@ questions:
  - égérie de plusieurs marques, ayant fait plus de 300 couvertures, je défile, malgré ma taille d'environ 1,70m. Elle n'a pas le gabarit du mannequin, surnommée "La Brindille"...
 culture_g_score: 60
 culture_g_justification: "Kate Moss est une icône médiatique de la mode, mais son importance culturelle générale et ses angles de quiz restent relativement limités."
+revue_claude: 2026-12-23
 ---
 ![Image de Kate Moss](https://upload.wikimedia.org/wikipedia/commons/1/18/KateMoss.jpg)
 
 ###### Questions
 
-Quelle [[supermodèle britannique]], née en 1974, fut l'égérie de la campagne publicitaire "Obsession" de la marque [[Calvin Klein]] qui a révolutionné les codes de la mode dans les années 1990 ?
+Quel mannequin britannique né en 1974 à Croydon est propulsé sur le devant de la scène par une campagne publicitaire de [[Calvin Klein (marque)|Calvin Klein]] ?
 
-Quel mannequin iconique a été représentée par l'artiste [[Lucian Freud]] dans un tableau intitulé "Naked Portrait 2002", qui a atteint un prix record lors d'une vente aux enchères en 2005 ? <!-- score: 3 -->
+Quel mannequin britannique est peinte nue par [[Lucian Freud]] en 2002, année de naissance de sa fille ?
 
-Quel modèle britannique a été immortalisé par le célèbre photographe [[Mario Testino]] dans une série de photographies emblématiques qui ont redéfini les standards de la beauté moderne au début des années 2000 ?
+Quel mannequin est représenté par [[Marc Quinn]] dans « Sphinx », une sculpture en marbre ?
 
 ###### Description
 
@@ -45,3 +46,11 @@ Découverte à l'âge de 14 ans à l'aéroport JFK par [[Sarah Doukas]], fondatr
 Un fait étonnant au sujet de [[Kate Moss]] est qu'elle est l'une des rares mannequins à avoir eu l'honneur de poser pour une statue de bronze grandeur nature en 2006, intitulée "Siren", créée par l'artiste [[Marc Quinn]] et exposée à la [[British Museum]] de Londres. 
 
 En 2007, [[Kate Moss]] a établi un record en étant nommée "Mannequin de l'année" aux [[British Fashion Awards]] pour la troisième fois, un exploit remarquable qui témoigne de sa longévité et de son impact durable sur l'industrie de la mode.
+
+###### Archives questions
+
+Quelle [[supermodèle britannique]], née en 1974, fut l'égérie de la campagne publicitaire "Obsession" de la marque [[Calvin Klein]] qui a révolutionné les codes de la mode dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mannequin iconique a été représentée par l'artiste [[Lucian Freud]] dans un tableau intitulé "Naked Portrait 2002", qui a atteint un prix record lors d'une vente aux enchères en 2005 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel modèle britannique a été immortalisé par le célèbre photographe [[Mario Testino]] dans une série de photographies emblématiques qui ont redéfini les standards de la beauté moderne au début des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -30,7 +30,7 @@ Quel général romain a vaincu [[Hannibal Barca]] lors de la [[bataille de Zama]
 
 Quel général romain fut élu consul en 205 av. J.-C., après avoir chassé les Carthaginois d'Hispanie ?
 
-Quel général romain reçut un surnom tiré du continent où il vainquit Carthage, pendant la [[Deuxième Guerre punique]] ?
+Quel général romain reçut un surnom tiré du continent où il vainquit [[Carthage]], pendant la [[Deuxième Guerre punique]] ?
 
 ###### Description
 

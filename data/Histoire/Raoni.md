@@ -35,7 +35,7 @@ Quel leader amazonien a été nominé pour le [[Prix Nobel de la Paix]] en [[202
 
 ###### Description
 
-[[Raoni Metuktire]], né en [[1930]], est un chef emblématique du peuple Kayapo, connu pour sa lutte incessante en faveur des droits des autochtones et de la préservation de l'Amazonie. 
+[[Raoni Metuktire]], né en [[1930]], est un chef emblématique du peuple Kayapo, connu pour sa lutte incessante en faveur des droits des autochtones et de la préservation de l'[[Amazonie]]. 
 
 En [[Culture générale/1989]], il s'est allié avec le musicien [[Sting]] lors d'une tournée mondiale, sensibilisant des millions de personnes à la cause écologique, ce qui a permis d'amasser des fonds significatifs pour soutenir les initiatives de protection de la forêt tropicale. 
 

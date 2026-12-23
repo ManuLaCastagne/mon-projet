@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quelle épreuve d'endurance, créée en 1978 à Hawaï, enchaîne natation, cyclisme et marathon ?
+Quelle épreuve d'endurance, créée en 1978 à [[Hawaï]], enchaîne natation, cyclisme et marathon ?
 
 Quel type de course comprend une épreuve de [[3,8 kilomètres]] de natation, [[180 kilomètres]] en vélo et un marathon de [[42,195 kilomètres]] dans le cadre du même événement sportif ?
 
@@ -38,7 +38,7 @@ L'[[Ironman (triathlon)]] est une compétition de dépassement physique extrême
 
 Ce défi titanesque a vu le jour en [[1978]] à [[Honolulu]], sur l'île d'[[Oahu]], grâce à l'initiative de [[John Collins]], un capitaine de la marine américaine qui voulait déterminer quel athlète, des nageurs, cyclistes ou marathoniens, était le plus complet. 
 
-Le championnat du monde d'Ironman est notamment célèbre pour se dérouler à [[Kailua-Kona]], à Hawaï, où les athlètes doivent affronter des conditions climatiques extrêmes, comprenant chaleur intense et vents violents. 
+Le championnat du monde d'Ironman est notamment célèbre pour se dérouler à [[Kailua-Kona]], à [[Hawaï]], où les athlètes doivent affronter des conditions climatiques extrêmes, comprenant chaleur intense et vents violents. 
 
 Un fait étonnant et peu connu est qu'en [[2018]], l'athlète française [[Jeannie Longo]] a battu le record en étant la concurrente féminine la plus âgée à terminer un Ironman, à 59 ans.
 

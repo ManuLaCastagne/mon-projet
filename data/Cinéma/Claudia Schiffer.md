@@ -40,7 +40,7 @@ Quel top model allemand apparaît dans le clip de la reprise d'« [[Uptown Girl]
 
 [[Claudia Schiffer]] est une mannequine allemande célèbre qui a également exploré le monde du cinéma. En 1994, elle apparaît dans le film "Richie Rich" aux côtés de [[Macaulay Culkin]].
 
-Elle joue également dans "Love Actually" en 2003, un film culte où elle partage l'écran avec des acteurs renommés comme [[Hugh Grant]] et [[Colin Firth]].
+Elle joue également dans "[[Love Actually]]" en 2003, un film culte où elle partage l'écran avec des acteurs renommés comme [[Hugh Grant]] et [[Colin Firth]].
 
 Elle est mariée depuis 2002 au réalisateur britannique [[Matthew Vaughn]].
 

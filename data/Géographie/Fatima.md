@@ -41,9 +41,9 @@ Dans quel sanctuaire le pape [[François (pape)|François]] canonisa-t-il en [[2
 
 [[Fatima]] est une ville située au centre du [[Portugal]], célèbre pour sa basilique et ses apparitions mariales de 1917. 
 
-En 1917, trois jeunes bergers, [[Lucia dos Santos]], [[Francisco Marto]], et [[Jacinta Marto]], sont témoins de six apparitions de la Vierge Marie, un événement qui attire désormais des millions de pèlerins chaque année. 
+En 1917, trois jeunes bergers, [[Lucia dos Santos]], [[Francisco Marto]], et [[Jacinta Marto]], sont témoins de six apparitions de la [[Vierge Marie]], un événement qui attire désormais des millions de pèlerins chaque année. 
 
-Un fait étonnant est que l'une des prophéties issues de ces apparitions, les « Secrets de Fatima », a été partiellement révélée en 1941 par Lucia dos Santos, contenant des messages sur la Seconde Guerre mondiale et la conversion de la Russie. 
+Un fait étonnant est que l'une des prophéties issues de ces apparitions, les « Secrets de Fatima », a été partiellement révélée en 1941 par Lucia dos Santos, contenant des messages sur la [[Seconde Guerre mondiale]] et la conversion de la Russie. 
 
 [[Fatima]] est également connue pour sa basilique moderne, la [[Basilique de la Sainte Trinité]], inaugurée en 2007, qui peut accueillir jusqu'à 8 633 personnes, la rendant ainsi l'une des plus grandes églises catholiques du monde.
 

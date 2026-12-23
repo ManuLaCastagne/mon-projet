@@ -39,6 +39,6 @@ Quel est le nom de la femme qui a utilisé des méthodes statistiques innovantes
 
 Peu de gens savent qu'elle a été surnommée "The Lady with the Lamp" en raison de ses rondes nocturnes pour assister les soldats blessés pendant la [[Guerre de Crimée]] en 1854-1856. 
 
-Un fait étonnant est qu'elle a été la première femme membre de la [[Royal Statistical Society]], grâce à ses travaux novateurs en statistiques médicales, posant ainsi des bases cruciales pour l'épidémiologie moderne. 
+Un fait étonnant est qu'elle a été la [[première femme]] membre de la [[Royal Statistical Society]], grâce à ses travaux novateurs en statistiques médicales, posant ainsi des bases cruciales pour l'épidémiologie moderne. 
 
 [[Florence Nightingale]] a fondé, en 1860, la première école officielle de sciences infirmières dans le monde, rattachée à l'hôpital [[St Thomas' Hospital]] à [[Londres]], marquant un tournant majeur dans la professionnalisation du métier d'infirmière.

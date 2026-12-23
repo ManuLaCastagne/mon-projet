@@ -29,7 +29,7 @@ culture_g_justification: "Actrice française très populaire, liée à La Boum, 
 
 En 1980, quelle élève, fréquentant le collège Curie de [[Gentilly]], a été choisie pour tourner dans le film "La Boum"?
 
-Qui joue le rôle de [[Elektra King]] dans le James Bond de 1999 ?
+Qui joue le rôle de [[Elektra King]] dans le [[James Bond]] de 1999 ?
 
 Qui a incarné la princesse Isabelle dans [[Braveheart]] ?
 

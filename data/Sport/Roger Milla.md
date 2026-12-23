@@ -21,12 +21,13 @@ indice_6:
   - RWDM Brussels
 culture_g_score: 77
 culture_g_justification: "Figure emblématique du football africain, fréquemment associée à la Coupe du monde 1990, à ses records d’âge et à sa célébration devenue célèbre."
+revue_claude: 2026-12-12
 ---
 ![Image de Roger Milla](https://upload.wikimedia.org/wikipedia/commons/9/9a/Milla2008cropped.jpg)
 
 ###### Questions
 
-Quel est le joueur de football camerounais qui est devenu célèbre pour avoir marqué un but lors de la [[Coupe du Monde]] de [[FIFA]] en [[1990]] à l'âge de 38 ans, devenant ainsi le plus vieux buteur de la compétition à cette époque ?
+Quel attaquant camerounais a inscrit quatre buts à la [[Coupe du monde de football 1990|Coupe du monde 1990]] en Italie, à 38 ans, dont deux contre la Roumanie ?
 
 Quel footballeur a effectué une célébration de but iconique en dansant autour du poteau de corner durant la [[Coupe du Monde]] de la [[FIFA]] en [[1990]], inspirant de futurs joueurs à le faire ? <!-- score: 4 -->
 
@@ -41,3 +42,7 @@ Ce qui le distingue particulièrement est sa performance lors de la Coupe du Mon
 Il est également célèbre pour sa célébration mythique : après chaque but inscrit, il exécutait une danse endiablée près du poteau de corner, captivant les spectateurs du monde entier. 
 
 En 2004, [[Roger Milla]] a été désigné par [[Pelé]] dans la liste des 125 plus grands joueurs vivants, un hommage à son immense contribution au football mondial.
+
+###### Archives questions
+
+Quel est le joueur de football camerounais qui est devenu célèbre pour avoir marqué un but lors de la [[Coupe du Monde]] de [[FIFA]] en [[1990]] à l'âge de 38 ans, devenant ainsi le plus vieux buteur de la compétition à cette époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,6 +25,8 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Duo directement associé à Matrix, à la science-fiction, à la réalisation, à la transition de genre et à plusieurs œuvres connues."
 ---
+![Image de Wachoswki](https://upload.wikimedia.org/wikipedia/commons/7/7e/Lana_and_Lilly_Wachowski.jpg)
+
 ![Image de Wachoswki]()
 
 ###### Questions

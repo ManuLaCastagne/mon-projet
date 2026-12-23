@@ -24,6 +24,7 @@ indice_6 :
   - Mehmet II
 culture_g_score: 100
 culture_g_justification: "Référence historique majeure associée à Byzance, Istanbul, l’Empire byzantin, la prise de 1453 et l’histoire religieuse européenne."
+revue_claude: 2026-12-17
 ---
 ![[Carte_Constantinople.png]]
 
@@ -31,9 +32,9 @@ culture_g_justification: "Référence historique majeure associée à Byzance, I
 
 Quelle ville, devenue la capitale de l'Empire romain d'Orient en [[330]], était autrefois connue sous le nom de [[Byzance]] ?
 
-Quel est le nom de la ville qui, après être tombée aux mains des Ottomans en [[1453]], a marqué la fin de l'Empire byzantin ?
+Quelle ville, prise par les Ottomans en 1453, était la capitale de l'Empire byzantin ?
 
-Quelle est la ville qui fut le siège du patriarcat œcuménique de l'Église orthodoxe au cours du premier millénaire et servit de lien religieux entre [[Rome]] et [[l'Orient]] ?
+Quelle ville, fondée en 330 par [[Constantin Ier (empereur romain)|Constantin Ier]], appartient à l'Empire ottoman de 1453 à 1923 ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ L'un des faits les plus étonnants à son sujet est que la [[basilique Sainte-So
 En 1453, Constantinople fut le théâtre d'un moment clé de l'histoire mondiale lorsque les [[Ottomans]], dirigés par [[Mehmet II]], conquirent la ville, mettant ainsi fin à l'Empire romain d'Orient, aussi connu sous le nom d'[[Empire byzantin]]. 
 
 Durant le Moyen Âge, elle était connue pour ses puissantes fortifications, qui comprenaient le [[mur de Théodose]], résistant à plusieurs sièges jusqu'à sa chute au XVe siècle.
+
+###### Archives questions
+
+Quel est le nom de la ville qui, après être tombée aux mains des Ottomans en [[1453]], a marqué la fin de l'Empire byzantin ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle est la ville qui fut le siège du patriarcat œcuménique de l'Église orthodoxe au cours du premier millénaire et servit de lien religieux entre [[Rome]] et [[l'Orient]] ? <!-- cm003 remplacée 2026-11-23 -->

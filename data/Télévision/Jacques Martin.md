@@ -36,7 +36,7 @@ Quel célèbre homme de télévision a co-créé le concept de l'émission [[Le 
 
 ###### Description
 
-[[Jacques Martin]], figure emblématique de la télévision française, a marqué l'histoire du petit écran grâce à des émissions cultes telles que "[[L'École des fans]]" et "Dimanche Martin". 
+[[Jacques Martin]], figure emblématique de la télévision française, a marqué l'histoire du petit écran grâce à des émissions cultes telles que "[[L'École des fans]]" et "[[Dimanche Martin]]". 
 
 Né le 22 juin 1933 à [[Lyon]], il a débuté sa carrière dans les années 1950 avant de devenir un incontournable des années 1980 avec ses émissions diffusées sur [[Antenne 2]], devenue France 2. 
 

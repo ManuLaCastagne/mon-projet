@@ -26,15 +26,18 @@ questions:
   - Depuis 1825, quelle commune  du Pas-de-Calais, avoisinant Saint-Omer...
 culture_g_score: 31
 culture_g_justification: "Commune du Pas-de-Calais surtout connue pour sa verrerie et quelques repères locaux, donc peu rentable nationalement."
+revue_claude: 2026-12-19
 ---
 ![Image de Arques](https://upload.wikimedia.org/wikipedia/commons/5/5d/Arques-la-Bataille_stadhuis.jpg)
 
 ![[Carte_Arques.png]]
+Question : Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]...
+
 ###### Questions
 
-Dans quelle ville située dans les Hauts-de-France trouve-t-on un château datant du XIIIe siècle comme exemple notable d'architecture médiévale avec sa tour maîtresse quadrangulaire ? <!-- score: 5 -->
+Dans quelle commune du [[Pas-de-Calais]] se trouve l'[[ascenseur à bateaux des Fontinettes]], sur le canal de Neufossé ?
 
-Quelle commune des [[Hauts-de-France]], connue pour son musée consacré à la verrerie, se trouve à proximité de [[Saint-Omer]] ?
+Quelle commune proche de [[Saint-Omer]] abrite une verrerie-cristallerie, premier producteur mondial de verrerie de table ?
 ###### Description
 
 [[Géographie/Arques]], une commune située dans le département du [[Pas-de-Calais]], se distingue par sa proximité avec la majestueuse forêt d'[[Éperlecques]]. 
@@ -44,3 +47,11 @@ En 1823, [[Géographie/Arques]] a vu l'établissement de la prestigieuse usine d
 Un fait étonnant à propos d'[[Géographie/Arques]] est qu'elle abrite le [[Lac d'Arques]], qui détient le record de la plus grande profondeur pour un lac artificiel du [[Pas-de-Calais]], atteignant jusqu'à 9 mètres. 
 
 Enfin, [[Géographie/Arques]] est également traversée par le célèbre canal de [[Neufossé]], qui relie la ville à [[Saint-Omer]] depuis 1769, jouant un rôle crucial dans le développement économique régional.
+
+###### Archives questions
+
+Quelle commune des [[Hauts-de-France]], connue pour son musée consacré à la verrerie, se trouve à proximité de [[Saint-Omer]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle ville située dans les Hauts-de-France trouve-t-on un château datant du XIIIe siècle comme exemple notable d'architecture médiévale avec sa tour maîtresse quadrangulaire ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]... <!-- fusion 2026-12-22 : reprise de « Arques », écartée à la main -->

@@ -18,6 +18,7 @@ indice_6:
   - Adversaire rusé
 culture_g_score: 76
 culture_g_justification: "Acteur britannique très identifiable par Sherlock, Alan Turing, Marvel et Le Hobbit, avec des passerelles nombreuses."
+revue_claude: 2026-12-15
 ---
 ![Image de Benedict Cumberbatch](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Benedict_Cumberbatch-67295.jpg/1280px-Benedict_Cumberbatch-67295.jpg)
 
@@ -27,7 +28,7 @@ Quel acteur a incarné un célèbre détective dans la série télévisée brita
 
 Dans quel film de l'univers [[Marvel]] retrouve-t-on l'acteur qui prête sa voix et sa silhouette à [[Smaug]] dans [[Le Hobbit]] ?
 
-Quel acteur a été nommé à l'[[Oscar du meilleur acteur]] pour son rôle dans [[The Imitation Game]] en 2015 en interprétant Alan Turing ?
+Quel acteur a été nommé à l'[[Oscar du meilleur acteur]] pour son rôle dans [[The Imitation Game]] en 2015 en interprétant [[Alan Turing]] ?
 
 ###### Description
 
@@ -37,4 +38,4 @@ Ce film, produit au [[Royaume-Uni]], raconte l'histoire du mathématicien [[Alan
 
 Le film a été acclamé pour sa reconstitution historique et la performance de Cumberbatch, recevant huit nominations aux [[Oscars]], y compris pour [[Meilleur acteur]].
 
-[[Cumberbatch]] a également interprété le rôle du [[Docteur Strange]] dans l'univers cinématographique [[Marvel]], un personnage clé populaire pour ses pouvoirs mystiques et visuels impressionnants, dont le film original est sorti en [[2016]].
+[[Cumberbatch]] a également interprété le rôle du [[Doctor Strange|Docteur Strange]] dans l'univers cinématographique [[Marvel]], un personnage clé populaire pour ses pouvoirs mystiques et visuels impressionnants, dont le film original est sorti en [[2016]].

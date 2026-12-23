@@ -22,16 +22,17 @@ questions:
  - Quel homme de radio à la voix chevrotante, disparu en 2013, a longtemps été chargé du bulletin météo d'une station privée généraliste?
 culture_g_score: 40
 culture_g_justification: "Voix historique de la météo radiophonique française, mais référence aujourd’hui relativement confidentielle."
+revue_claude: 2026-12-22
 ---
 ![Image de Albert Simon](https://upload.wikimedia.org/wikipedia/commons/6/69/Albert_Simon%2C_A-Z_Nr_1%2C_Januar_1935.jpg)
 
 ###### Questions
 
-Quel présentateur a incarné pendant plusieurs années la voix de la météo sur [[Europe 1]], de 1958 à 1995 ?
+Quel présentateur est chargé du bulletin météo d'[[Europe 1]] de 1958 à 1986 ?
 
-Quel météorologue français a contribué à populariser le bulletin météo à la télévision française, en commençant sa carrière télévisuelle en [[1970]] sur [[TF1]] ? <!-- score: 3 -->
+À quel prévisionniste d'Europe 1 [[Laurent Cabrol]] succède-t-il en 1986 ?
 
-Qui a marqué l'[[ORTF]] en devenant la première personne en France à présenter la météo télévisée avec une approche conviviale dans les années [[1970]] ?
+Quel homme de radio, né en 1920 au [[Le Caire|Caire]], présentait la météo d'une voix chevrotante, marquée par un accent levantin ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ Né le 3 mai 1920, [[Albert Simon]] a marqué les esprits par son inimitable phr
 Fait étonnant : en 1985, un sondage réalisé par [[Europe 1]] révélait qu'il était plus reconnu par la voix que certains animateurs de télévision pourtant très populaires à l'époque. 
 
 En outre, il détient le record du plus grand nombre de bulletins météorologiques présentés en France, un élément de sa carrière qui pourrait servir de question piège dans un quiz.
+
+###### Archives questions
+
+Qui a marqué l'[[ORTF]] en devenant la première personne en France à présenter la météo télévisée avec une approche conviviale dans les années [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel présentateur a incarné pendant plusieurs années la voix de la météo sur [[Europe 1]], de 1958 à 1995 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel météorologue français a contribué à populariser le bulletin météo à la télévision française, en commençant sa carrière télévisuelle en [[1970]] sur [[TF1]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

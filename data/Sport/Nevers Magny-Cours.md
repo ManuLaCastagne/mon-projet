@@ -35,7 +35,7 @@ Quel circuit français a été le domicile de l'écurie française [[Ligier]] av
 
 ###### Description
 
-[[Nevers Magny-Cours]] est un circuit automobile situé près de [[Nevers]], en [[France]], connu pour avoir accueilli le Grand Prix de France de Formule 1 de 1991 à 2008. 
+[[Nevers Magny-Cours]] est un circuit automobile situé près de [[Nevers]], en [[France]], connu pour avoir accueilli le Grand Prix de France de [[Formule 1]] de 1991 à 2008. 
 
 Situé dans la commune de [[Magny-Cours]], ce circuit est célèbre pour ses installations modernes et sa contribution au développement économique de la région. 
 

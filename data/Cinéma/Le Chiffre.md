@@ -30,7 +30,7 @@ Quel est le surnom de l'antagoniste principal dans le film [[Casino Royale (2006
 
 Quel est le nom du personnage qui affronte [[James Bond]] dans une partie de poker au [[Casino Royale]], dans l'adaptation cinématographique de 2006 ? <!-- score: 4 -->
 
-Quel méchant de James Bond souffre d'hémolacrie ?
+Quel méchant de [[James Bond]] souffre d'hémolacrie ?
 
 ###### Description
 

@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Acteur emblématique du cinéma italien et européen, lié à Fellini, à de nombreux classiques et à plusieurs prix internationaux."
 creation: cm033
-revue_claude: 2026-12-02
+revue_claude: 2026-12-15
 ---
 ![Image de Marcello Mastroianni](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Marcello_Mastroianni_02.jpg/960px-Marcello_Mastroianni_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 ###### Questions
@@ -33,7 +33,7 @@ Quel acteur italien a reçu deux fois le prix d'interprétation masculine au [[F
 
 ###### Description
 
-[[Marcello Mastroianni]] (1924-1996) est un acteur italien, né à Fontana Liri, dans le Latium, et mort à [[Paris]].
+[[Marcello Mastroianni]] (1924-1996) est un acteur italien, né à Fontana Liri, dans le [[Latium]], et mort à [[Paris]].
 
 Il tourne sept films avec [[Federico Fellini]], dont [[La Dolce Vita]] (1960), avec la scène de la [[Fontaine de Trevi]], et [[Huit et demi]] (1963), et douze films avec [[Sophia Loren]]. Il est nommé trois fois à l'Oscar du meilleur acteur, pour [[Divorce à l'italienne]] (1961), Une journée particulière (1977) et Les Yeux noirs (1987).
 

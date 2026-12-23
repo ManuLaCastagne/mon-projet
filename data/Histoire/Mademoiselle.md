@@ -39,6 +39,6 @@ Le terme « Mademoiselle » a longtemps été utilisé en France pour désigner 
 
 Traditionnellement perçue comme une distinction d'état civil, cette appellation venait en contraste avec « Madame », qui désignait les femmes mariées, et a notamment été critiquée pour son caractère discriminatoire. 
 
-Un fait étonnant est qu'en [[1762]], l'Académie française codifia le terme dans son dictionnaire, mais déjà à l'époque, des voix s'élevaient pour protester ce marqueur d'état civil, remettant en cause son utilité. 
+Un fait étonnant est qu'en [[1762]], l'[[Académie française]] codifia le terme dans son dictionnaire, mais déjà à l'époque, des voix s'élevaient pour protester ce marqueur d'état civil, remettant en cause son utilité. 
 
 Enfin, bien que peu connu, c’est en [[1817]] que [[Mademoiselle de Scudéry]], célèbre femme de lettres, obtint du public le surnom flatteur de « Mademoiselle », soulignant ainsi la reconnaissance artistique au-delà de son statut matrimonial.

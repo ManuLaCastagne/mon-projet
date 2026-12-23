@@ -22,17 +22,17 @@ indice_6 :
   - Shirley Bassey
 culture_g_score: 93
 culture_g_justification: "L’un des James Bond les plus célèbres, associé à Sean Connery, Auric Goldfinger, Shirley Bassey et plusieurs scènes cultes."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-14
 ---
 ![Image de Goldfinger](https://upload.wikimedia.org/wikipedia/commons/6/65/Goldfinger_set_3_from_trailer.jpg)
 
 ###### Questions
 
-Dans quel film de [[James Bond]], sorti en 1964, [[Sean Connery]] incarne-t-il l'agent 007 opposé à un ennemi qui projette d'empoisonner les réserves d'or des [[États-Unis]] ?
+Dans quel film de [[James Bond]], sorti en 1964, [[Sean Connery]] affronte-t-il un ennemi qui veut irradier le stock d'or américain de Fort Knox avec un engin atomique ?
 
 Quel long-métrage introduit la célèbre chanson interprétée par [[Shirley Bassey]], indissociable du film de [[James Bond]], diffusée pour la première fois en 1964 ?
 
-Dans quel James Bond de 1964 l'agent 007 est-il menacé par un laser et affronte-t-il l'homme de main [[Oddjob]] ?
+Dans quel [[James Bond]] de 1964 l'agent 007 est-il menacé par un laser et affronte-t-il l'homme de main [[Oddjob]] ?
 
 ###### Description
 
@@ -47,3 +47,5 @@ La chanson-titre, interprétée par [[Shirley Bassey]], est devenue l'une des si
 ###### Archives questions
 
 Dans quel film de l'univers de [[James Bond]] un certain [[Auric Goldfinger]] utilise-t-il un laser pour tenter de découper le héros en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film de [[James Bond]], sorti en 1964, [[Sean Connery]] incarne-t-il l'agent 007 opposé à un ennemi qui projette d'empoisonner les réserves d'or des [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->

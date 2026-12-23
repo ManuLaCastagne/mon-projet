@@ -29,7 +29,7 @@ Quelle muse est généralement représentée avec la trompette et le livre qui m
 Dans la [[mythologie grecque]], quel est le nom de la figure féminine associée à la sagesse et l'art de la stratégie, qui était parfois confondue avec l'[[Athéna]] et invoquée lors des guerres entre 1040 et [[500]] avant notre ère ?
 ###### Description
 
-[[Cléo]], dans la [[mythologie grecque]], est l'une des neuf Muses, filles de [[Zeus]] et de [[Mnémosyne]], déesse de la mémoire. 
+[[Cléo]], dans la [[mythologie grecque]], est l'une des [[neuf Muses]], filles de [[Zeus]] et de [[Mnémosyne]], déesse de la mémoire. 
 
 Son rôle consiste à inspirer l'Histoire et la création des récits, ce qui lui vaut le titre de Muse de l'Histoire. 
 

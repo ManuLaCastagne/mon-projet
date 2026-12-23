@@ -26,7 +26,7 @@ questions:
  - Quelle ville abrite la franchise dite des Raptors, seule équipe de basket-ball canadienne à évoluer actuellement dans la NBA?
 culture_g_score: 80
 culture_g_justification: "Toronto revient régulièrement grâce à la Tour CN, au cinéma, au Canada et à son statut de grande métropole nord-américaine."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-23
 ---
 ![Image de Toronto](https://upload.wikimedia.org/wikipedia/commons/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg)
 
@@ -38,6 +38,10 @@ Dans quelle ville se trouve la [[Tour CN]], qui a été la plus haute structure 
 Quelle est la plus grande ville du [[Canada]] par sa population métropolitaine selon le recensement de 2021 ?
 
 Dans quelle ville canadienne un festival international du film se tient-il chaque septembre depuis [[1976]] ?
+
+Quelle ville abrite la franchise dite des Raptors, seule équipe de basket-ball canadienne à évoluer actuellement dans la NBA ?
+
+Quelle grande ville canadienne a pour équipe de hockey sur glace la plus populaire les Maple Leafs ?
 
 ###### Description
 
@@ -52,3 +56,19 @@ Chaque année, le [[Festival international du film de Toronto]], lancé en 1976,
 ###### Archives questions
 
 Dans quelle ville canadienne se déroule annuellement le [[festival international du film de Toronto]], l'un des événements cinématographiques les plus prestigieux depuis sa création en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le lieu de création de la [[NBA]] en [[1946]] ? <!-- fusion 2026-12-22 : reprise de « Toronto », écartée à la main -->
+
+Dans quelle ville les [[Maple Leafs]], équipe emblématique de la [[Ligue nationale de hockey]], jouent-ils leurs matchs à domicile ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+<!-- fusion 2026-12-22 : description de « Toronto » -->
+
+[[Toronto]] est une ville dynamique sur la scène sportive nord-américaine, accueillant des équipes de renom comme les [[Toronto Raptors]], qui ont remporté le championnat [[NBA]] en [[2019]]. 
+
+Avec une passion pour le hockey, c'est aussi le domicile des [[Toronto Maple Leafs]], une des équipes les plus anciennes de la [[LNH]], fondée en [[1917]]. 
+
+Fait étonnant, le stade [[Rogers Centre]] a été le premier stade au monde à avoir un toit rétractable, et il a ouvert ses portes en [[1989]]. 
+
+Née à [[Scarborough]], un quartier de Toronto, la célèbre athlète [[Donovan Bailey]] a marqué l’histoire en remportant le 100 mètres aux [[Jeux Olympiques]] d’[[Atlanta]] en [[1996]].

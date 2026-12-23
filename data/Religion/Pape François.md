@@ -27,7 +27,7 @@ culture_g_justification: "Pape contemporain très médiatisé, associé à l'éc
 
 Quel est le nom choisi par [[Jorge Mario Bergoglio]] lors de son élection au pontificat en [[2013]] ?
 
-Quel pontife a été le premier [[pape]] jésuite de l'histoire de l'Église catholique ?
+Quel pontife a été le premier [[pape]] jésuite de l'histoire de l'[[Église catholique]] ?
 
 Quel souverain pontife a publié l'encyclique [[Laudato si']] en [[2015]] sur l'écologie et le climat ?
 
@@ -37,6 +37,6 @@ Quel souverain pontife a publié l'encyclique [[Laudato si']] en [[2015]] sur l'
 
 Avant de rejoindre le séminaire, [[Bergoglio]] a travaillé comme technicien en chimie dans l'industrie alimentaire, ce qui est une partie peu connue de son parcours. 
 
-Un fait surprenant à son sujet est qu'il est le premier pape jésuite, une congrégation souvent vue comme intellectuellement progressiste et indépendante dans l'Église catholique. 
+Un fait surprenant à son sujet est qu'il est le premier pape jésuite, une congrégation souvent vue comme intellectuellement progressiste et indépendante dans l'[[Église catholique]]. 
 
 Durant son pontificat, [[Pape François]] a acquis la réputation de briser les traditions du Vatican, comme sa décision de vivre dans la Maison Sainte-Marthe plutôt que dans les appartements papaux plus fastueux.

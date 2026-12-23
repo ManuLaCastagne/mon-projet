@@ -35,7 +35,7 @@ Quel dispositif technologique, lancé en [[1957]] par l'[[URSS]], a déclenché 
 
 ###### Description
 
-[[Spoutnik]], lancé par l'Union soviétique le 4 octobre 1957, fut le premier satellite artificiel de l'histoire, marquant le début de l'exploration spatiale et inaugurant l'ère spatiale à une époque où la conquête de l'espace était un enjeu majeur de la Guerre froide. 
+[[Spoutnik]], lancé par l'Union soviétique le 4 octobre 1957, fut le premier satellite artificiel de l'histoire, marquant le début de l'exploration spatiale et inaugurant l'ère spatiale à une époque où la conquête de l'espace était un enjeu majeur de la [[Guerre froide]]. 
 
 Construit dans les laboratoires de [[Moscou]], cette petite sphère métallique de 58 cm de diamètre, pesait environ 83,6 kg et émettait des signaux radio captés par des scientifiques du monde entier. 
 

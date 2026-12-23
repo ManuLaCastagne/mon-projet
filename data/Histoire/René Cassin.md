@@ -37,7 +37,7 @@ Qui est enterré au [[Panthéon de Paris]] depuis [[1987]] pour ses contribution
 
 [[René Cassin]], né en [[1887]] à [[Bayonne]], est une figure emblématique du droit international et des droits de l'homme. 
 
-Membre actif du comité de rédaction de la Déclaration universelle des droits de l'homme, il a reçu le prix Nobel de la paix en [[1968]], honorant son engagement humanitaire. 
+Membre actif du comité de rédaction de la [[Déclaration universelle des droits de l'Homme|Déclaration universelle des droits de l'homme]], il a reçu le prix Nobel de la paix en [[1968]], honorant son engagement humanitaire. 
 
 Un fait étonnant est que Cassin a été victime d'un accident de voiture en [[1917]] qui lui a laissé des séquelles tout au long de sa vie, mais cela n'a pas entravé sa détermination à œuvrer pour la paix mondiale. 
 

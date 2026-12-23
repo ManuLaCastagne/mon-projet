@@ -20,6 +20,7 @@ indice_6:
   - Histoire d'amour
 culture_g_score: 80
 culture_g_justification: "Film culte et original, très rentable pour interroger Michel Gondry, Charlie Kaufman, Jim Carrey, la mémoire et le scénario oscarisé."
+revue_claude: 2026-12-14
 ---
 ![[Pasted image 20250503090808.png]]
 ###### Questions
@@ -28,7 +29,7 @@ Quel film réalisé par [[Michel Gondry]] en 2004 explore le concept de l'efface
 
 Quel long métrage, mettant en vedette [[Jim Carrey]] et [[Kate Winslet]], a remporté l'[[Oscar du meilleur scénario original]] en 2005 ?
 
-Dans quel film de science-fiction de 2004, écrit par [[Charlie Kaufman]], utilise-t-on une entreprise fictive appelée [[Lacuna Inc.]], spécialisée dans l'effacement de la mémoire ?
+Dans quel film de 2004, écrit par [[Charlie Kaufman]], une clinique nommée Lacuna est-elle spécialisée dans l'effacement des souvenirs ?
 
 ###### Description
 
@@ -39,3 +40,7 @@ Le scénario, écrit par [[Charlie Kaufman]], explore les méandres de la mémoi
 Fait surprenant, les scènes de neige à l'intérieur de [[Long Island]] ont été tournées lors d'une rare tempête de neige au printemps 2003, une chance pour la production qui avait initialement planifié l'usage de fausse neige. 
 
 Il est intéressant de noter que le film a remporté l'[[Oscar]] du meilleur scénario original en 2005, récompensant le travail novateur et complexe de [[Charlie Kaufman]].
+
+###### Archives questions
+
+Dans quel film de science-fiction de 2004, écrit par [[Charlie Kaufman]], utilise-t-on une entreprise fictive appelée [[Lacuna Inc.]], spécialisée dans l'effacement de la mémoire ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,7 @@ questions:
  - Quel écrivain alsacien a écrit "Maître des Brumes" et "Trois Brigands" ?
 culture_g_score: 72
 culture_g_justification: "Illustrateur alsacien reconnu internationalement, utile pour la littérature jeunesse, l'illustration satirique, Jean de la Lune et la culture strasbourgeoise."
+revue_claude: 2026-12-20
 ---
 ![Image de Tomi Ungerer](https://upload.wikimedia.org/wikipedia/commons/3/35/Tomi_Ungerer_par_Claude_Truong-Ngoc_mars_2014.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Illustrateur alsacien reconnu internationalement, util
 
 Quel célèbre illustrateur et auteur de [[littérature enfantine]], connu pour ses contes parfois provocateurs, a remporté le prestigieux prix [[Hans Christian Andersen]] en 1998 ?
 
-Quel artiste alsacien a écrit et illustré le livre pour enfants devenu un classique, "[[Jean de la Lune]]", en 1969 ?
+Quel artiste alsacien a publié en 1966 le livre pour enfants ''[[Jean de la Lune]]'' ?
 
 Quel créateur, dont le musée éponyme a ouvert ses portes à [[Strasbourg]] en 2007, est reconnu pour ses nombreuses contributions à l'illustration satirique et jeunesse ?
 
@@ -44,3 +45,7 @@ Bien qu'il soit surtout célèbre pour ses livres jeunesse, comme "Les Trois Bri
 Un fait étonnant à propos de [[Tomi Ungerer]] est qu'il prit le risque audacieux, à partir de 1956, de quitter [[Strasbourg]] pour s'installer à [[New York]], où il devint vite célèbre pour ses affiches engagées contre la guerre du [[Vietnam]]. 
 
 Animé par une curiosité insatiable, il parla souvent de son enfance en [[Alsace]] en temps de guerre, ce qui a profondément inspiré son œuvre littéraire et artistique.
+
+###### Archives questions
+
+Quel artiste alsacien a écrit et illustré le livre pour enfants devenu un classique, "[[Jean de la Lune]]", en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

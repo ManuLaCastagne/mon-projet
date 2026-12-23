@@ -27,7 +27,7 @@ culture_g_justification: "Pilote français ayant remporté un Grand Prix, il peu
 
 ###### Questions
 
-Quel pilote français a remporté le [[Grand Prix]] de Hongrie en [[Formule 1]] en [[2021]] ?
+Quel pilote français a remporté le [[Grand Prix (formule 1)|Grand Prix]] de Hongrie en [[Formule 1]] en [[2021]] ?
 
 Quel pilote a connu sa première victoire en [[Formule 1]] à bord d'une voiture de l'écurie [[Alpine F1 Team]] ?
 
@@ -35,7 +35,7 @@ Quel sportif a débuté sa carrière en [[Formule 1]] avec l'écurie [[Manor Rac
 
 ###### Description
 
-[[Esteban Ocon]], né à [[Évreux]] le 17 septembre 1996, est un pilote de Formule 1 français connu pour sa ténacité sur la piste. 
+[[Esteban Ocon]], né à [[Évreux]] le 17 septembre 1996, est un pilote de [[Formule 1]] français connu pour sa ténacité sur la piste. 
 
 Il entre dans l'histoire en 2021 en remportant son premier Grand Prix de Formule 1 en Hongrie sous des conditions météo difficiles, devenant ainsi le 14e Français à décrocher une victoire en F1. 
 

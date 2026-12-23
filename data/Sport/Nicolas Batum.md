@@ -39,6 +39,6 @@ Quel membre du club des [[Los Angeles Clippers]] a été échangé par les [[Cha
 
 Il a commencé sa carrière en [[NBA]] en 2008 avec les [[Portland Trail Blazers]] après avoir été sélectionné en 25ème position de la draft de cette année-là. 
 
-Un fait étonnant le concernant est qu'il est le premier joueur français à avoir réussi un triple-double lors des Jeux Olympiques, un exploit réussi en 2012 contre la Lituanie. 
+Un fait étonnant le concernant est qu'il est le premier joueur français à avoir réussi un triple-double lors des [[Jeux Olympiques]], un exploit réussi en 2012 contre la Lituanie. 
 
 En plus de sa carrière en [[NBA]], [[Nicolas Batum]] a été un joueur clé pour l'équipe de France, remportant la médaille de bronze à la Coupe du Monde de Basketball en 2019.

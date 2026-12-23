@@ -34,6 +34,6 @@ Le [[Bonobo]], dont le nom scientifique est *Pan paniscus*, est un grand singe q
 
 En 1929, le zoologiste [[Harold Coolidge]] a établi que le bonobo était une espèce distincte de chimpanzé, marquant ainsi une importante découverte zoologique. 
 
-Ce [[primate]] est particulièrement connu pour son comportement pacifiste, se servant souvent des interactions sociales et sexuelles pour résoudre les conflits au sein de son groupe. 
+Ce [[Primates|primate]] est particulièrement connu pour son comportement pacifiste, se servant souvent des interactions sociales et sexuelles pour résoudre les conflits au sein de son groupe. 
 
 Un fait étonnant et peu connu est que les bonobos partagent environ 98,7 % de leur [[ADN]] avec les humains, les rendant ainsi, avec les chimpanzés, les plus proches parents vivants des êtres humains.

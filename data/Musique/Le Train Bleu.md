@@ -37,7 +37,7 @@ Pour quel ballet des [[Ballets russes]], sur un livret de [[Jean Cocteau]], [[Co
 
 Quel ballet chorégraphié en 1924 par [[Bronislava Nijinska]] avait pour rideau de scène « Deux femmes courant sur la plage » de [[Pablo Picasso]] ?
 
-Quel ballet mis en musique par Darius Milhaud sur un livret de Jean Cocteau doit son titre à un célèbre train des années 20 ? <!-- source: tv -->
+Quel ballet mis en musique par Darius Milhaud sur un livret de [[Jean Cocteau]] doit son titre à un célèbre train des années 20 ? <!-- source: tv -->
 
 ###### Description
 

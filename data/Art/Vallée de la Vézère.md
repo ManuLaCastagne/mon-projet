@@ -33,7 +33,7 @@ revue_claude: 2026-12-05
 
 Dans quel ensemble de sites de la [[Dordogne]], inscrit en 1979 au patrimoine mondial, a-t-on découvert la [[grotte de Lascaux]] ?
 
-Quel ensemble de sites préhistoriques du Périgord noir regroupe Lascaux, Les Eyzies et La Madeleine ?
+Quel ensemble de sites préhistoriques du [[Périgord]] noir regroupe Lascaux, Les Eyzies et La Madeleine ?
 
 ###### Description
 

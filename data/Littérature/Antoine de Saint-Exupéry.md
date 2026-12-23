@@ -25,17 +25,17 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Figure universelle associant Le Petit Prince, l’aviation, la littérature, la guerre et plusieurs œuvres incontournables."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-19
 ---
 ![Image de Antoine de Saint-Exupéry](https://upload.wikimedia.org/wikipedia/commons/d/d4/Escatalens_-_Ecole_Publique_%27Antoine_de_Saint-Exup%C3%A9ry%27.jpg)
 
 ###### Questions
 
-Quel auteur, connu pour écrire [[Le Petit Prince]], est également né à [[Lyon]] en 1900 ?
+Quel auteur du [[Le Petit Prince|Petit Prince]] est né à [[Lyon]] le 29 juin 1900 ?
 
 Quel écrivain et pilote, disparu mystérieusement lors d'une mission de reconnaissance en 1944, est l'auteur de [[Vol de nuit]] ?
 
-Quel célèbre auteur français a reçu en 1939 le [[Grand Prix du roman de l'Académie française]] pour son livre [[Terre des Hommes (roman)]] ?
+Quel auteur français a reçu en 1939 le [[Grand Prix du roman de l'Académie française]] pour ''[[Terre des hommes]]'' ?
 
 ###### Description
 
@@ -56,3 +56,9 @@ Fait étonnant, Saint-Exupéry détient un record inattendu : en 1935, il a surv
 De manière énigmatique, sa disparition aérienne en 1944 au-dessus de la [[Méditerranée]] n'a jamais été élucidée, ajoutant une aura de mystère à sa légende. <!-- cm034 corrigée 2026-11-25 -->
 
 l'épave de son avion a été formellement identifiée en 2003, <!-- cm034 corrigée 2026-11-25 -->
+
+###### Archives questions
+
+Quel auteur, connu pour écrire [[Le Petit Prince]], est également né à [[Lyon]] en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre auteur français a reçu en 1939 le [[Grand Prix du roman de l'Académie française]] pour son livre [[Terre des Hommes (roman)]] ? <!-- cm003 remplacée 2026-11-23 -->

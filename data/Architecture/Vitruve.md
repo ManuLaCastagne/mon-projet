@@ -33,7 +33,7 @@ revue_claude: 2026-12-02
 
 Quel architecte romain, né vers [[-80 avant J.-C.]], est connu pour son célèbre traité, "De architectura", qui a influencé l'architecture de la [[Renaissance]] ?
 
-De quel architecte romain Léonard de Vinci a-t-il tiré le nom de son dessin d'un homme inscrit dans un cercle et un carré ?
+De quel architecte romain [[Léonard de Vinci]] a-t-il tiré le nom de son dessin d'un homme inscrit dans un cercle et un carré ?
 
 Quel architecte romain a défini les trois qualités de l'architecture : la solidité, l'utilité et la beauté ?
 

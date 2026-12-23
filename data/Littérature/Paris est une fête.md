@@ -24,7 +24,7 @@ questions:
  - Quel ouvrage d'Ernest Hemingway, paru...
 culture_g_score: 68
 culture_g_justification: "Récit très connu d’Hemingway, utile pour la littérature américaine, Paris et la vie intellectuelle des années 1920."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-20
 ---
 ![Image de Paris est une fête](https://upload.wikimedia.org/wikipedia/commons/e/e5/Ville_de_Paris_F%C3%AAte_des_Municipalit%C3%A9s%2C_Paris_Mus%C3%A9es_20231012232956.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Quel récit autobiographique d'[[Ernest Hemingway]] a été traduit en français par Marc Saporta et publié chez Gallimard en 1964 ?
 
-Dans quel ouvrage célèbre, publié pour la première fois en français en 1964, par l'écrivain américain [[Ernest Hemingway]], découvre-t-on des anecdotes sur la bohème littéraire du [[Quartier Latin]] à [[Paris]] ?
+Quel récit d'[[Ernest Hemingway]] s'appuie sur des notes retrouvées en 1956 dans des malles Vuitton laissées à l'hôtel Ritz ?
 
 Quel livre posthume, évoquant les mémoires de [[Ernest Hemingway]] en tant que jeune expatrié américain dans le [[Paris]] des années 1920, a contribué à renforcer l'image romantique de la ville ?
 
@@ -49,3 +49,5 @@ Enfin, le titre original envisagé par [[Hemingway]] était "The Night Before", 
 ###### Archives questions
 
 Quel est le titre original en anglais du livre autobiographique de [[Ernest Hemingway]], publié à titre posthume en 1964, relatant la vie de l'auteur à [[Paris]] dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel ouvrage célèbre, publié pour la première fois en français en 1964, par l'écrivain américain [[Ernest Hemingway]], découvre-t-on des anecdotes sur la bohème littéraire du [[Quartier Latin]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

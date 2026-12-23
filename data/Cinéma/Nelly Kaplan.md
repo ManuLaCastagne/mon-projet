@@ -27,7 +27,7 @@ culture_g_justification: "Réalisatrice et écrivaine originale de l’histoire 
 
 ###### Questions
 
-Quelle réalisatrice née en Argentine en 1931, passionnée d'art, de cinéma, s'installe à 21 ans à Paris, et est engagée par Abel Gance comme assistante sur le film "Austerlitz" ?
+Quelle réalisatrice née en Argentine en 1931, passionnée d'art, de cinéma, s'installe à 21 ans à Paris, et est engagée par [[Abel Gance]] comme assistante sur le film "Austerlitz" ?
 
 ###### Description
 

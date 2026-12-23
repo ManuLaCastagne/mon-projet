@@ -29,15 +29,15 @@ culture_g_justification: "Aventurière française associée à plusieurs travers
 
 Quel marin et aventurière française a traversé l'[[océan Pacifique]] à la rame en 2005 ?
 
-Qui a été la première femme à avoir réalisé une traversée de l'[[océan Atlantique]] Nord à la rame d'est en ouest en 2003 ?
+Qui a été la [[première femme]] à avoir réalisé une traversée de l'[[océan Atlantique]] Nord à la rame d'est en ouest en 2003 ?
 
-Quel marin a navigué à contre-courant des vents dominants autour du monde en 2006, devenant la première femme à accomplir cet exploit en solitaire ?
+Quel marin a navigué à contre-courant des vents dominants autour du monde en 2006, devenant la [[première femme]] à accomplir cet exploit en solitaire ?
 
 ###### Description
 
 [[Maud Fontenoy]], née le 7 septembre 1977 à [[Meaux]], est une navigatrice française reconnue pour ses exploits en solitaire sur les océans. 
 
-En 2003, elle a traversé l'[[océan Atlantique]] à la rame d'ouest en est, devenant ainsi la première femme à accomplir cet exploit dans ce sens. 
+En 2003, elle a traversé l'[[océan Atlantique]] à la rame d'ouest en est, devenant ainsi la [[première femme]] à accomplir cet exploit dans ce sens. 
 
 Trois ans plus tard, en 2006, elle a réalisé un nouvel exploit en effectuant la traversée de l'[[océan Pacifique]] à la rame, de [[Lima]] à [[Tahiti]], sur une distance impressionnante de 7 000 kilomètres. 
 

@@ -25,7 +25,7 @@ questions:
  - Quel romancier d'origine sénégalaise est devenu le 1er auteur français à recevoir le prestigieux Booker Prize International ?
 culture_g_score: 40
 culture_g_justification: "Écrivain contemporain important sur la mémoire des tirailleurs sénégalais, mais encore peu installé dans les quiz généralistes."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-21
 ---
 ![Image de David Diop](https://upload.wikimedia.org/wikipedia/commons/2/28/David_Diop_%282018%29.png)
 
@@ -41,7 +41,7 @@ Quel écrivain, né à Paris en 1966 et ayant passé une partie de sa jeunesse a
 
 David Diop, né le 24 février 1966 à [[Paris]], est un enseignant-chercheur et écrivain français ; il a passé une partie de sa jeunesse au [[Sénégal]]. 
 
-En 2018, il a remporté le prestigieux [[Prix Goncourt des lycéens]] pour son roman "Frère d'âme", qui met en lumière les expériences des tirailleurs sénégalais pendant la Première Guerre mondiale. 
+En 2018, il a remporté le prestigieux [[Prix Goncourt des lycéens]] pour son roman "Frère d'âme", qui met en lumière les expériences des tirailleurs sénégalais pendant la [[Première Guerre mondiale]]. 
 
 En 2021, la traduction anglaise de « Frère d'âme », At Night All Blood Is Black, lui vaut l'[[International Booker Prize]]. 
 

@@ -23,13 +23,14 @@ indice_6:
   - Robert Downey Jr.
 culture_g_score: 40
 culture_g_justification: "Drame américain fondé sur une histoire vraie, mais relativement peu connu et rarement mobilisé hors de quelques questions de cinéma."
+revue_claude: 2026-12-17
 ---
 ![[Pasted image 20260113152804.png]]
 ###### Questions
 
 Dans quel film de 2009, [[Robert Downey Jr.]] joue-t-il le rôle d'un journaliste qui découvre le talent musical d'un sans-abri violoncelliste? <!-- score: 4 -->
 
-En 2009, quel film américain, avec Jamie Foxx et Robert Downey Jr, évoque la rencontre d'un joueur de violon sans abris avec un journaliste ?
+Quel film de [[Joe Wright]] reçoit le Grand Prix spécial du Festival du film de Sarlat en 2009 ?
 
 Quel long métrage basé sur une histoire vraie explore la relation entre [[Steve Lopez]] et un musicien vivant dans la rue à [[Los Angeles]]? <!-- score: 4 -->
 
@@ -44,3 +45,7 @@ Basé sur une histoire vraie, il met en lumière la rencontre entre le journalis
 L'acteur [[Jamie Foxx]] incarne Nathaniel Ayers avec une performance captivante, tandis que [[Robert Downey Jr.]] joue le rôle de Steve Lopez, offrant une dynamique puissante à l'écran. 
 
 Le film a été inspiré par les articles publiés par Steve Lopez dans le [[Los Angeles Times]], qui ont contribué à sensibiliser le public aux conditions des sans-abri à Los Angeles.
+
+###### Archives questions
+
+En 2009, quel film américain, avec Jamie Foxx et Robert Downey Jr, évoque la rencontre d'un joueur de violon sans abris avec un journaliste ? <!-- cm003 remplacée 2026-11-23 -->

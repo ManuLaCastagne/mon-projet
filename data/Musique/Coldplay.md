@@ -29,7 +29,7 @@ culture_g_justification: "Groupe britannique mondialement célèbre, régulière
 
 Quel groupe britannique a sorti l'album [[A Rush of Blood to the Head]] en 2002 ? 
 
-En 2002, à quel groupe de rock britannique emmené par le chanteur Chris Martin doit-on le tube "In my place"?
+En 2002, à quel groupe de rock britannique emmené par le chanteur [[Chris Martin]] doit-on le tube "In my place"?
 
 Quel groupe a sorti leur premier album, "[[Parachutes]]" en 2000, et a propulsé le groupe sur la scène internationale avec le célèbre single "[[Yellow]]" ?
 

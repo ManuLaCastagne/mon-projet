@@ -29,7 +29,7 @@ culture_g_justification: "Figure importante à la croisée du théâtre, de l’
 
 ###### Questions
 
-Quel metteur en scène a réalisé le film [[La Reine Margot]] en 1994 qui a gagné le prix du jury au Festival de Cannes ?  
+Quel metteur en scène a réalisé le film [[La Reine Margot]] en 1994 qui a gagné le prix du jury au [[Festival de Cannes]] ?  
 
 Quel réalisateur a reçu en 2013 le [[César d'honneur]] pour l'ensemble de sa carrière dans le cinéma et le théâtre ?  
 
@@ -37,4 +37,4 @@ Quel artiste a dirigé la [[Comédie-Française]] de 1982 à 1990, marquant prof
 
 ###### Description
 
-[[Patrice Chéreau]] était un réalisateur et metteur en scène français de renom, connu pour son travail dans le monde du théâtre et du cinéma. En 1994, il a réalisé le film "[[La Reine Margot]]", une adaptation du roman d'[[Alexandre Dumas]], qui lui a valu le Prix du Jury au Festival de Cannes. Né en 1944, il a également laissé sa marque dans le milieu de l'opéra, en mettant en scène des productions majeures comme la célèbre tétralogie "[[L'Anneau du Nibelung]]" pour le Festival de [[Bayreuth]] en 1976. Chéreau s'est éteint en 2013, laissant derrière lui un héritage artistique impressionnant qui continue d'influencer les générations suivantes.
+[[Patrice Chéreau]] était un réalisateur et metteur en scène français de renom, connu pour son travail dans le monde du théâtre et du cinéma. En 1994, il a réalisé le film "[[La Reine Margot]]", une adaptation du roman d'[[Alexandre Dumas]], qui lui a valu le Prix du Jury au [[Festival de Cannes]]. Né en 1944, il a également laissé sa marque dans le milieu de l'opéra, en mettant en scène des productions majeures comme la célèbre tétralogie "[[L'Anneau du Nibelung]]" pour le Festival de [[Bayreuth]] en 1976. Chéreau s'est éteint en 2013, laissant derrière lui un héritage artistique impressionnant qui continue d'influencer les générations suivantes.

@@ -22,16 +22,15 @@ indice_6 :
   - satire sociale
 culture_g_score: 60
 culture_g_justification: "Film important de Scorsese et de la filmographie de De Niro, offrant plusieurs repères cinématographiques mais restant relativement spécialisé."
+revue_claude: 2026-12-08
 ---
 ![Image de La Valse des pantins](https://upload.wikimedia.org/wikipedia/commons/5/52/The_King_of_Comedy_Visits_Shanghai_-_%27Chaplin%27_at_the_docks.jpg)
 
 ###### Questions
 
-Quel film de [[Martin Scorsese]], sorti en 1983, met en scène [[Robert De Niro]] dans le rôle d'un comédien obsessionnel et désillusionné ? 
+Dans quel film de [[Martin Scorsese]] (1983) [[Robert De Niro]] joue-t-il Rupert Pupkin, apprenti comique ?
 
 Dans quelle œuvre cinématographique [[Sandra Bernhard]] joue-t-elle aux côtés de [[Jerry Lewis]], en incarnant une admiratrice fanatique ? 
-
-Quelle production, souvent considérée comme une satire mordante sur la célébrité, a été projetée lors du [[Festival de Cannes]] en 1983 mais n'a pas été retenue en compétition officielle ?
 
 ###### Description
 
@@ -42,3 +41,9 @@ Ce film explore les thèmes de la célébrité et de l'obsession dans une socié
 Un fait étonnant est que [[La Valse des pantins]] a été un échec commercial à sa sortie, contrairement à beaucoup des autres films de [[Scorsese]], mais il a depuis gagné un statut culte et est souvent cité comme l'une de ses œuvres les plus sous-estimées. 
 
 Le film a également été présenté au [Festival de Cannes] de 1983, bien qu'il n'ait pas obtenu de prix à cette occasion.
+
+###### Archives questions
+
+Quelle production, souvent considérée comme une satire mordante sur la célébrité, a été projetée lors du [[Festival de Cannes]] en 1983 mais n'a pas été retenue en compétition officielle ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film de [[Martin Scorsese]], sorti en 1983, met en scène [[Robert De Niro]] dans le rôle d'un comédien obsessionnel et désillusionné ? <!-- cm003 remplacée 2026-11-23 -->

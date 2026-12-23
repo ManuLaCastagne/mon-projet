@@ -42,9 +42,9 @@ Quel acteur joue un parrain de la mafia en pleine crise d'angoisse face au psych
 
 Il a commencé dans le cinéma français en tant que figurant dans "Trois chambres à Manhattan" de [[Marcel Carné]] avec [[Annie Girardot]].
 
-Il a remporté l'Oscar du meilleur acteur pour son rôle dans "Raging Bull" en 1981, un film également réalisé par [[Scorsese]]. De Niro a incarné le jeune [[Vito Corleone]] dans "Le Parrain, 2e partie" de [[Francis Ford Coppola]] en 1974, performance qui lui a valu l'Oscar du meilleur acteur dans un second rôle. 
+Il a remporté l'Oscar du meilleur acteur pour son rôle dans "[[Raging Bull]]" en 1981, un film également réalisé par [[Scorsese]]. De Niro a incarné le jeune [[Vito Corleone]] dans "Le Parrain, 2e partie" de [[Francis Ford Coppola]] en 1974, performance qui lui a valu l'Oscar du meilleur acteur dans un second rôle. 
 
-En 1976, il a marqué les esprits en jouant le rôle troublant de [[Travis Bickle]] dans "Taxi Driver", un autre chef-d'œuvre de [[Scorsese]].
+En 1976, il a marqué les esprits en jouant le rôle troublant de [[Travis Bickle]] dans "[[Taxi Driver]]", un autre chef-d'œuvre de [[Scorsese]].
 
 Il a également joué un acteur de stand-up dans "[[La Valse des pantins]]".
 

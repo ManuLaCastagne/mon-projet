@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel prêtre, canonisé en 1925 par le pape [[Pie XI]], a été curé d'Ars pendant plus de quarante ans ?
+Quel prêtre, canonisé en 1925 par le pape [[Pie XI]], a été [[curé d'Ars]] pendant plus de quarante ans ?
 
 ###### Description
 

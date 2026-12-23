@@ -42,7 +42,7 @@ Elle a connu un succès fulgurant avec son premier album éponyme sorti en 2008,
 
 Fait surprenant, [[Cœur de pirate]] a enregistré l'album en seulement dix jours, un exploit qui témoigne de son incroyable talent musical et de sa créativité débordante. 
 
-En 2019, elle a marqué l'histoire en devenant la première femme à composer la musique de la série québécoise à succès "[[Les Pays d'en haut]]".
+En 2019, elle a marqué l'histoire en devenant la [[première femme]] à composer la musique de la série québécoise à succès "[[Les Pays d'en haut]]".
 
 ###### Archives questions
 

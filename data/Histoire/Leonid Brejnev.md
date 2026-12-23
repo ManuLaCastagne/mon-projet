@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Dirigeant majeur de l’URSS, Brejnev est régulièrement associé à la guerre froide, à la stagnation et à l’Afghanistan."
 revue_claude: 2026-12-01
 ---
-![Image de Leonid Brejnev](https://upload.wikimedia.org/wikipedia/commons/9/96/Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564.jpg)
+![Image de Leonid Brejnev](https://upload.wikimedia.org/wikipedia/commons/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/96/Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564.jpg -->
 
 ###### Questions
 
@@ -36,7 +37,7 @@ Quel secrétaire général du Parti communiste soviétique a pris en plus, en 19
 
 ###### Description
 
-[[Leonid Brejnev]] a été le secrétaire général du [[Parti communiste de l'Union soviétique]] de 1964 à 1982, jouant un rôle clé pendant la Guerre froide. 
+[[Leonid Brejnev]] a été le secrétaire général du [[Parti communiste de l'Union soviétique]] de 1964 à 1982, jouant un rôle clé pendant la [[Guerre froide]]. 
 
 Il est remarquable pour avoir dirigé l'[[URSS]] pendant la période de la Stagnation, où l'expansion économique a ralenti, ce qui a mené à des difficultés internes croissantes. 
 

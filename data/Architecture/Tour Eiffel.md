@@ -35,6 +35,8 @@ Quel monument parisien en fer puddlé a été construit sur le [[Champ-de-Mars]]
 
 Quel monument de [[Paris]] est resté la plus haute construction du monde de 1889 jusqu'à l'achèvement du [[Chrysler Building]] en 1930 ?
 
+En 1925, quel célèbre monument est vendu par [[Victor Lustig]], un escroc ?
+
 ###### Description
 
 [[La Tour Eiffel]] est un monument emblématique situé à [[Paris]], dans le quartier du [[Champ-de-Mars]], et fut inaugurée lors de l'Exposition Universelle de 1889. 
@@ -43,7 +45,7 @@ Conçue par l'ingénieur [[Gustave Eiffel]], elle atteint une hauteur de 324 mè
 
 Un fait étonnant est que sa teinte évolue tous les sept ans à l'occasion de ses travaux de peinture, nécessitant environ 60 tonnes de peinture pour conserver sa couleur spécifique, connue sous le nom de "brun Tour Eiffel". 
 
-Dans les années 1920, elle a également servi de base d'expérimentation pour les transmissions radio, jouant un rôle crucial lors de la Première Guerre mondiale, ce qui témoigne de son importance historique au-delà de son simple attrait architectural.
+Dans les années 1920, elle a également servi de base d'expérimentation pour les transmissions radio, jouant un rôle crucial lors de la [[Première Guerre mondiale]], ce qui témoigne de son importance historique au-delà de son simple attrait architectural.
 
 ###### Archives questions
 

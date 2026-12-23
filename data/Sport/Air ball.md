@@ -22,7 +22,7 @@ culture_g_justification: "Terme courant du basketball mais limité à quelques q
 
 ###### Questions
 
-Quel terme est utilisé en [[Basketball]] lorsqu'un tir n'atteint ni le cercle ni le panneau, un terme popularisé dans les années [[1980]] ? <!-- score: 7 -->
+Quel terme est utilisé en [[Basket-ball|Basketball]] lorsqu'un tir n'atteint ni le cercle ni le panneau, un terme popularisé dans les années [[1980]] ? <!-- score: 7 -->
 
 Lors d'un match de [[NBA]] en [[1978]], quel terme a été employé pour la première fois par les commentateurs pour un tir complètement manqué ? <!-- score: 6 -->
 

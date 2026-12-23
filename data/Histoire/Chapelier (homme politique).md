@@ -36,7 +36,7 @@ Quel député rennais, président de l'Assemblée constituante, a donné son nom
 
 [[Isaac René Guy Le Chapelier]], né en [[1754]] à [[Rennes]], est un avocat et homme politique français célèbre pour son rôle pendant la Révolution française. 
 
-En tant que président de l'Assemblée nationale constituante, il a été l'auteur de la célèbre Loi Le Chapelier de [[1791]], qui supprimait les corporations et interdisait les coalitions ouvrières ainsi que les grèves, visant ainsi à établir la liberté économique. 
+En tant que président de l'[[Assemblée Nationale|Assemblée nationale]] constituante, il a été l'auteur de la célèbre Loi Le Chapelier de [[1791]], qui supprimait les corporations et interdisait les coalitions ouvrières ainsi que les grèves, visant ainsi à établir la liberté économique. 
 
 Un fait étonnant concernant [[Le Chapelier]] est qu'il a d'abord commencé sa carrière en défendant les privilèges des parlements locaux, avant de devenir un fervent défenseur des idéaux révolutionnaires; il a cependant fini guillotiné en [[1794]] sous le régime de la Terreur. 
 

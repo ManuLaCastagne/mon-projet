@@ -26,16 +26,17 @@ questions:
   - En 1960, dans quelle chanson Dario Moreno dit-il   "Il aurait fallu t'inventer si tu n'avais pas existé" ?
 culture_g_score: 97
 culture_g_justification: "Icône mondiale du cinéma français, liée à Et Dieu créa la femme, à la culture populaire des années 1950-1960 et à la défense animale."
+revue_claude: 2026-12-14
 ---
 ![Image de Brigitte Bardot](https://upload.wikimedia.org/wikipedia/commons/e/e1/Brigitte_Bardot_-_1962.jpg)
 
 ###### Questions
 
-Quelle icône du cinéma français a abandonné sa carrière d'actrice à 39 ans en 1973 pour se consacrer aux droits des animaux ?
+Quelle actrice française mit fin à sa carrière en 1973 pour se consacrer à la cause animale ?
 
-Quelle célèbre actrice, considérée comme symbole sexuel des années 1950 et 1960, a joué dans le film "Et Dieu... créa la femme" de [[Roger Vadim]] en 1956 ?
+Quelle célèbre actrice, considérée comme symbole sexuel des années 1950 et 1960, a joué dans le film "[[Et Dieu... créa la femme]]" de [[Roger Vadim]] en 1956 ?
 
-Quel mannequin et actrice a été honorée lors du Festival de Cannes en 1953 pour sa contribution au cinéma tout en se retrouvant au centre de nombreuses controverses à cause de sa vie personnelle tumultueuse ?
+Quelle actrice fut remarquée par [[Marc Allégret]] et son assistant [[Roger Vadim]], avant de faire l'objet en 1952 d'un long article dans ''[[Paris Match]]'' ?
 
 ###### Description
 
@@ -49,3 +50,8 @@ En 1973, elle s'éloigne du cinéma après avoir joué dans [[L'Histoire très b
 
 Question : En 1960, dans quelle chanson [[Dario Moreno]] dit-il : "[[Il aurait fallu t'inventer si tu n'avais pas existé]]" ?
 
+###### Archives questions
+
+Quelle icône du cinéma français a abandonné sa carrière d'actrice à 39 ans en 1973 pour se consacrer aux droits des animaux ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mannequin et actrice a été honorée lors du [[Festival de Cannes]] en 1953 pour sa contribution au cinéma tout en se retrouvant au centre de nombreuses controverses à cause de sa vie personnelle tumultueuse ? <!-- cm003 remplacée 2026-11-23 -->

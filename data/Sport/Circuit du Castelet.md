@@ -34,7 +34,7 @@ Quel tracé français, inauguré en 1970, a accueilli son premier [[Grand Prix d
 
 Le [[Circuit Paul Ricard]], également connu sous le nom de [[Circuit du Castelet]], est situé près de la ville de [[Marseille]], en France. 
 
-Inauguré en [[1970]], ce circuit a été un site populaire pour de nombreux événements automobiles, dont des Grands Prix de Formule 1 et des compétitions d'endurance. 
+Inauguré en [[1970]], ce circuit a été un site populaire pour de nombreux événements automobiles, dont des Grands Prix de [[Formule 1]] et des compétitions d'endurance. 
 
 Un fait étonnant est que le circuit a été le premier à utiliser un système de sécurité révolutionnaire avec la technologie de la peinture rouge et bleue "[[Blue Line]]," conçue pour ralentir les voitures sortant de la piste sans gravier traditionnel. 
 

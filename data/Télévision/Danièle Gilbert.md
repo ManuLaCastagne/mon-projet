@@ -32,7 +32,7 @@ Quel visage familier de la télévision a présenté l'émission culte [[Midi Pr
 
 ###### Description
 
-[[Danièle Gilbert]] est une célèbre animatrice de télévision française, surtout reconnue pour avoir présenté l'émission quotidienne "Midi Première" sur [[TF1]] de 1975 à 1981. 
+[[Danièle Gilbert]] est une célèbre animatrice de télévision française, surtout reconnue pour avoir présenté l'émission quotidienne "[[Midi Première]]" sur [[TF1]] de 1975 à 1981. 
 
 Née en 1943 à [[Chamalières]], elle a su se démarquer par son style très personnel et sa capacité à mettre à l'aise les célébrités qu'elle recevait, contribuant ainsi à la popularité de l'émission. 
 

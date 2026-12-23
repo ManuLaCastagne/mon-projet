@@ -40,7 +40,7 @@ Quelle actrice tient le rôle-titre de [[Barb Wire]] (1996) ?
 
 [[Pamela Anderson]] a fait ses débuts au cinéma dans le film d'action “[[Barb Wire]]” sorti en 1996, où elle incarne le rôle de [[Barb Wire]], une chasseuse de primes évoluant dans un monde post-apocalyptique. 
 
-Après cet essai au grand écran, elle fut surtout reconnue pour ses apparitions dans divers projets télévisés, notamment dans la série légendaire “Alerte à Malibu” ou elle incarne C. J. Parker ?
+Après cet essai au grand écran, elle fut surtout reconnue pour ses apparitions dans divers projets télévisés, notamment dans la série légendaire “[[Alerte à Malibu]]” ou elle incarne C. J. Parker ?
 
 Enfin, elle a fait un caméo mémorable dans "[[Scary Movie 3]]" sorti en 2003, où elle parodie son image publique avec ironie.
 

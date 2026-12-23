@@ -37,7 +37,7 @@ Quelle vidéaste web spécialisée dans le fitness a remporté en 2023 la deuxi�
 
 [[Juju Fitcats]], de son vrai nom [[Justine Becattini]], est une influenceuse française née le 4 octobre 1995, connue pour ses vidéos sur le fitness, la nutrition et le développement personnel. 
 
-En 2019, elle a remporté l'émission télévisée "Ninja Warrior", devenant ainsi la première femme à terminer le parcours en France, un exploit qui lui a valu une mutation de notoriété. 
+En 2019, elle a remporté l'émission télévisée "Ninja Warrior", devenant ainsi la [[première femme]] à terminer le parcours en France, un exploit qui lui a valu une mutation de notoriété. 
 
 [[Juju Fitcats]] est également l'autrice de plusieurs livres best-sellers sur le bien-être, dont "21 jours pour être au top", publié en 2020. 
 

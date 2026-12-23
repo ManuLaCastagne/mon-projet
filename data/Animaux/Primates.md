@@ -1,6 +1,8 @@
 ---
 tags: 
   - Animaux
+aliases:
+  - primate
 indice_1 : 
   - Singe
 indice_2 : 

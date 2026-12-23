@@ -29,7 +29,7 @@ culture_g_justification: "Cinéaste italien important et engagé, mais surtout p
 
 ###### Questions
 
-Quel réalisateur italien a été nominé pour la Palme d'Or au Festival de Cannes pour le film "Le Traître" en 2019 ?
+Quel réalisateur italien a été nominé pour la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] pour le film "Le Traître" en 2019 ?
 
 Quel cinéaste a lancé sa carrière avec le film controversé "Les Poings dans les poches" en 1965, marquant un tournant dans le cinéma italien ?
 

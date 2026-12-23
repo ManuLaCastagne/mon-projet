@@ -24,6 +24,7 @@ questions:
  - Quel romancier né en 1836, a créé Jacquou le Croquant ?
 culture_g_score: 24
 culture_g_justification: "Peintre français reconnu des amateurs d’art, mais référence très spécialisée et rarement interrogée en quiz généraliste."
+revue_claude: 2026-12-21
 ---
 ![Image de Eugène Leroy](https://upload.wikimedia.org/wikipedia/commons/2/2b/Place_Eug%C3%A8ne_Leroy_-_Valenton_%28FR94%29_-_2022-05-11_-_1.jpg)
 
@@ -41,6 +42,6 @@ Quel romancier, souvent comparé à [[Proust]] pour son style intimiste, a été
 
 Bien que principalement reconnu pour sa carrière artistique, peu de gens savent qu'il a obtenu un baccalauréat en philosophie en 1928, avant de se tourner résolument vers la peinture. 
 
-Pendant la Seconde Guerre mondiale, [[Eugène Leroy]] a enseigné au lycée de [[Dunkerque]], jonglant entre son métier de professeur et sa passion pour l'art. 
+Pendant la [[Seconde Guerre mondiale]], [[Eugène Leroy]] a enseigné au lycée de [[Dunkerque]], jonglant entre son métier de professeur et sa passion pour l'art. 
 
-En 1995, quelques années avant sa mort en 2000, il a été nommé chevalier de la Légion d'honneur, soulignant ainsi la reconnaissance officielle de l'impact de son travail dans le monde de l'art contemporain.
+En 1995, quelques années avant sa mort en 2000, il a été nommé [[Chevalier de la Légion d'honneur|chevalier de la Légion d'honneur]], soulignant ainsi la reconnaissance officielle de l'impact de son travail dans le monde de l'art contemporain.

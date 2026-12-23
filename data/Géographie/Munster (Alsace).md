@@ -43,7 +43,7 @@ Fondée par des moines bénédictins en [[660]], elle est connue pour son célè
 
 Un fait étonnant à propos de [[Munster (Alsace)]] est qu'elle abrite le jardin botanique le plus élevé d'[[Alsace]], le [[Jardin de la Ferme Bleue]], qui se trouve à 560 mètres d'altitude. 
 
-Entre 1915 et 1918, durant la Première Guerre mondiale, la ville a été presque entièrement détruite, un événement qui laisse encore sa marque sur le paysage urbain d'aujourd'hui.
+Entre 1915 et 1918, durant la [[Première Guerre mondiale]], la ville a été presque entièrement détruite, un événement qui laisse encore sa marque sur le paysage urbain d'aujourd'hui.
 
 ###### Archives questions
 

@@ -39,6 +39,6 @@ Les [[Jeux Olympiques]], qui tirent leur origine de la [[Grèce antique]], sont 
 
 Cette compétition quadriennale devint l'un des événements les plus importants de l'[[Antiquité]], rassemblant plusieurs cités-États dans une rare démonstration de paix et de compétition pacifique. 
 
-Un fait étonnant peu connu est qu'aux [[Jeux Olympiques]] de [[Paris]] en 1900, les premières femmes furent autorisées à participer, et c'est [[Hélène de Pourtalès]] qui devint la première femme championne olympique en voilier. 
+Un fait étonnant peu connu est qu'aux [[Jeux Olympiques]] de [[Paris]] en 1900, les premières femmes furent autorisées à participer, et c'est [[Hélène de Pourtalès]] qui devint la [[première femme]] championne olympique en voilier. 
 
 Revivifiées à l'initiative du [[baron Pierre de Coubertin]] en 1896, les [[Jeux]] modernes ont conservé cet esprit de compétition internationale, en perpétuant certaines traditions anciennes comme l'allumage de la flamme olympique.

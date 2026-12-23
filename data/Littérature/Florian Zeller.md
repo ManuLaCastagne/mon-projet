@@ -43,4 +43,4 @@ Il est mondialement reconnu pour sa pièce [[Le Père]], qui s'est transformée 
 
 Un fait étonnant à propos de [[Florian Zeller]] est qu'il a écrit son premier roman,[[Neiges artificielles]], à l'âge de seulement 22 ans, en 2002. 
 
-En plus de son succès théâtral, il est marié à la comédienne française [[Marine Delterme]], très connue pour son rôle dans la série télévisée "Alice Nevers".
+En plus de son succès théâtral, il est marié à la comédienne française [[Marine Delterme]], très connue pour son rôle dans la série télévisée "[[Alice Nevers]]".

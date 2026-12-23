@@ -34,7 +34,7 @@ Quel prophète biblique exhorta vers 520 av. J.-C., après l'exil de [[Babylone]
 
 ###### Description
 
-[[Zacharie]] est un prophète biblique de l'Ancien Testament, né à [[Jérusalem]] vers 520 avant Jésus-Christ, pendant la période du retour de l'exil babylonien. 
+[[Zacharie]] est un prophète biblique de l'[[Ancien Testament]], né à [[Jérusalem]] vers 520 avant Jésus-Christ, pendant la période du retour de l'exil babylonien. 
 
 Fait peu connu, il est l'auteur du livre de la Bible qui contient une des plus longues sections prophétiques parmi les douze petits prophètes. 
 

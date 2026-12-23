@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Cérémonie centrale du cinéma français, régulièrement mobilisée à travers ses trophées, ses lauréats, ses films et ses polémiques."
 revue_claude: 2026-11-23
 ---
-![Image de César](https://upload.wikimedia.org/wikipedia/commons/4/42/Fundaci%C3%B3n_C%C3%A9sar_Manrique_-_post.jpg)
+![Image de César](https://upload.wikimedia.org/wikipedia/commons/4/46/Val%C3%A9rie_Benguigui_C%C3%A9sars_2013_2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/42/Fundaci%C3%B3n_C%C3%A9sar_Manrique_-_post.jpg -->
 
 ###### Questions
 
@@ -36,7 +37,7 @@ Quelle récompense du cinéma français, créée en 1976, prend la forme d'une c
 
 ###### Description
 
-Les César du cinéma ont vu le jour en France en 1976 et constituent une cérémonie prestigieuse récompensant les meilleures œuvres et talents du cinéma français. Inspirés par les Oscars américains, les statuettes sont nommées d'après le sculpteur [[César Baldaccini]], créateur du trophée. La première édition, présidée par l'immense réalisateur [[Jean Gabin]], a vu le film "[[L'Histoire d'Adèle H.]]", réalisé par [[François Truffaut]], obtenir le César du meilleur film. Depuis, des personnalités comme [[Juliette Binoche]] et [[Daniel Auteuil]] y ont remporté plusieurs distinctions, consolidant leur renommée internationale.
+Les César du cinéma ont vu le jour en France en 1976 et constituent une cérémonie prestigieuse récompensant les meilleures œuvres et talents du cinéma français. Inspirés par les Oscars américains, les statuettes sont nommées d'après le sculpteur [[César Baldaccini]], créateur du trophée. La première édition, présidée par l'immense réalisateur [[Jean Gabin]], a vu le film "[[L'Histoire d'Adèle H.]]", réalisé par [[François Truffaut]], obtenir le [[César du meilleur film]]. Depuis, des personnalités comme [[Juliette Binoche]] et [[Daniel Auteuil]] y ont remporté plusieurs distinctions, consolidant leur renommée internationale.
 
 ###### Archives questions
 

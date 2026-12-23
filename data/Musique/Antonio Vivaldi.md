@@ -34,13 +34,13 @@ Quel compositeur enseigna la musique aux orphelines de l'Ospedale della Pietà d
 
 Quel compositeur baroque, ordonné prêtre en 1703, était surnommé « il Prete rosso » en raison de sa chevelure ?
 
-Quel compositeur publia à Amsterdam en 1711 le recueil de concertos « L'estro armonico » ?
+Quel compositeur publia à [[Amsterdam]] en 1711 le recueil de concertos « L'estro armonico » ?
 
 ###### Description
 
 [[Antonio Vivaldi]] est un compositeur et violoniste italien né en 1678 à [[Venise]]. 
 
-Célèbre pour ses œuvres baroques, Vivaldi est surtout reconnu pour les "Quatre Saisons", une série de concertos pour violon, publiée en 1725, qui dépeint musicalement chaque saison de l'année. 
+Célèbre pour ses œuvres baroques, Vivaldi est surtout reconnu pour les "[[Quatre Saisons]]", une série de concertos pour violon, publiée en 1725, qui dépeint musicalement chaque saison de l'année. 
 
 Un fait étonnant à propos de [[Vivaldi]] est qu'il a composé plus de 500 concertos et a ainsi joué un rôle essentiel dans le développement de cette forme musicale, fait peu connu du grand public. 
 

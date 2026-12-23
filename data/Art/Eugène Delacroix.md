@@ -25,6 +25,7 @@ questions:
  - A quel peintre français né en 1798, chef de file du romantisme, Baudelaire avait-il beaucoup d'admiration ?
 culture_g_score: 97
 culture_g_justification: "Delacroix est incontournable pour le romantisme, La Liberté guidant le peuple, l'orientalisme et l'histoire culturelle française."
+revue_claude: 2026-12-10
 ---
 ![Image de Eugène Delacroix](https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Delacroix est incontournable pour le romantisme, La Li
 
 Quel artiste français, né en 1798, est connu pour avoir réalisé la peinture emblématique "La Liberté guidant le peuple", inspirée des événements de 1830 en France ?
 
-Quel peintre romantique, ami de [[Théophile Gautier]] et [[George Sand]], a été choisi en 1855 pour décorer le plafond de la galerie d'[[Apollon]] au [[Louvre]] ?
+Quel peintre reçoit en 1850 la commande du décor central de la galerie d'Apollon, au Louvre ?
 
-Quel célèbre artiste, influencé par les styles orientaux après un voyage au [[Maroc]] en 1832, a contribué à populariser l'orientalisme dans toute l'[[Europe]] à travers ses œuvres ?
+Quel peintre romantique, auteur de « Femmes d'Alger dans leur appartement », s'inspire d'un voyage au Maghreb ?
 
 ###### Description
 
@@ -45,3 +46,9 @@ Bien qu'il soit surtout célébré pour ses œuvres monumentales, [[Delacroix]] 
 Un fait étonnant concernant [[Eugène Delacroix]] est que son œuvre "La Chasse aux lions" a influencé des peintres impressionnistes comme [[Edouard Manet]], qui admirait particulièrement la manière dont [[Delacroix]] capturait le mouvement. 
 
 Il est amusant de noter que malgré son talent immense, [[Eugène Delacroix]] n’a jamais remporté le Prix de Rome, une distinction souvent décernée aux meilleurs artistes de son temps pour poursuivre leurs études en [[Italie]].
+
+###### Archives questions
+
+Quel peintre romantique, ami de [[Théophile Gautier]] et [[George Sand]], a été choisi en 1855 pour décorer le plafond de la galerie d'[[Apollon]] au [[Louvre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre artiste, influencé par les styles orientaux après un voyage au [[Maroc]] en 1832, a contribué à populariser l'orientalisme dans toute l'[[Europe]] à travers ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->

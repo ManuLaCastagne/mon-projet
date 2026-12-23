@@ -37,13 +37,13 @@ Quel général français a lancé depuis [[Londres]] l'appel du [[18 juin 1940]]
 
 ###### Description
 
-[[Charles de Gaulle]] est une figure emblématique de l'histoire française, ayant dirigé la France libre durant la Seconde Guerre mondiale et établi la Cinquième République en [[1958]]. 
+[[Charles de Gaulle]] est une figure emblématique de l'histoire française, ayant dirigé la France libre durant la [[Seconde Guerre mondiale]] et établi la Cinquième République en [[1958]]. 
 
 Né le 22 novembre [[1890]], il devient chef de la France libre après l'armistice signé par le maréchal [[Philippe Pétain]] en [[1940]], s'opposant ainsi au régime de Vichy et appelant à la résistance depuis [[Londres]]. 
 
 En tant que président, une de ses réalisations inattendues fut la création du fameux Plan de Développement du Concorde en [[1962]], projet ambitieux de l'aviation supersonique mené conjointement par la France et le Royaume-Uni, démontrant sa vision stratégique des avancées technologiques. 
 
-Fait étonnant, peu connu, [[Charles de Gaulle]] détient le record du plus long discours prononcé devant l'Assemblée générale des Nations unies par un chef d'État français, discours qui a duré plus d'une heure et demie en [[1945]].
+Fait étonnant, peu connu, [[Charles de Gaulle]] détient le record du plus long discours prononcé devant l'[[Assemblée Générale|Assemblée générale]] des Nations unies par un chef d'État français, discours qui a duré plus d'une heure et demie en [[1945]].
 
 ###### Archives questions
 

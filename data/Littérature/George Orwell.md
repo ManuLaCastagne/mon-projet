@@ -4,6 +4,8 @@ tags:
   - George_Orwell
   - Inde
   - Années_1940
+aliases:
+  - Eric Arthur Blair
 date:
   - 1903/06/25
 debut: 1903

@@ -42,4 +42,4 @@ Il est principalement connu pour avoir remporté neuf titres consécutifs de cha
 
 En 2013, il a établi un record incroyable lors de la célèbre course de côte de [[Pikes Peak]], en parcourant les 19,99 km en seulement 8 minutes et 13,878 secondes, un temps qui est resté inégalé pendant plusieurs années. 
 
-Outre sa carrière en rallye, [[Sébastien Loeb]] a également participé aux 24 Heures du Mans et a fait des apparitions remarquables dans d'autres formats de sport automobile, démontrant ainsi sa polyvalence et sa passion pour la compétition.
+Outre sa carrière en rallye, [[Sébastien Loeb]] a également participé aux [[24 Heures du Mans]] et a fait des apparitions remarquables dans d'autres formats de sport automobile, démontrant ainsi sa polyvalence et sa passion pour la compétition.

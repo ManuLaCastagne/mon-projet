@@ -30,7 +30,7 @@ revue_claude: 2026-11-23
 
 ###### Questions
 
-Dans une comédie policière sortie en 1985, dans quelle banlieue de Los Angeles l'inspecteur Foley est joué par Eddie Murphy ?
+Dans une comédie policière sortie en 1985, dans quelle banlieue de Los Angeles l'inspecteur Foley est joué par [[Eddie Murphy]] ?
 
 Quelle ville voisine de [[Los Angeles]] donne son nom à la série de lycéens créée en 1990 par [[Darren Star]] ?
 

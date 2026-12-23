@@ -24,7 +24,7 @@ Quel type de singe a été souvent représenté dans les peintures de [[Frida Ka
 
 Quel animal à queue préhensile est fréquemment mentionné dans les explorations du [[Humboldt]], notamment lors de son expédition de 1799 à 1804 ?
 
-Quel petit [[primate]] sud-américain est parfois appelé "singe capucin" dans les traductions des œuvres littéraires de [[Jules Verne]] au XIXe siècle ?
+Quel petit [[Primates|primate]] sud-américain est parfois appelé "singe capucin" dans les traductions des œuvres littéraires de [[Jules Verne]] au XIXe siècle ?
 
 ###### Description
 

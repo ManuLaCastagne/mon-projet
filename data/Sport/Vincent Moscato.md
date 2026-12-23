@@ -34,7 +34,7 @@ Quel ancien talonneur, champion de France avec Bègles en 1991 puis avec le Stad
 
 [[Vincent Moscato]] est un ancien joueur de rugby à XV, né le 28 juillet 1965 à [[Paris]]. 
 
-Il est notamment connu pour avoir remporté le Bouclier de Brennus avec le [[Stade Bordelais]] en 1991. 
+Il est notamment connu pour avoir remporté le [[Bouclier de Brennus]] avec le [[Stade Bordelais]] en 1991. 
 
 Fait étonnant, en plus d'être un sportif accompli, [[Vincent Moscato]] a également fait ses premiers pas sur les planches en 1997, devenant acteur dans la célèbre pièce de théâtre "Le Fils du Comique". 
 

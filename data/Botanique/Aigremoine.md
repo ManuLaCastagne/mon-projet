@@ -16,7 +16,8 @@ indice_6:
 culture_g_score: 20
 culture_g_justification: "Herbacée médicinale peu connue, susceptible d’une question de botanique mais d’un rendement d’apprentissage très faible."
 ---
-![Image de Aigremoine](https://upload.wikimedia.org/wikipedia/commons/5/5e/Agrimonia_eupatoria_kz03.jpg)
+![Image de Aigremoine](https://upload.wikimedia.org/wikipedia/commons/2/26/Agrimonia_eupatoria_-_Keila.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5e/Agrimonia_eupatoria_kz03.jpg -->
 
 ###### Questions
 

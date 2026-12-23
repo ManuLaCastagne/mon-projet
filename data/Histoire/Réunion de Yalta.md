@@ -36,7 +36,7 @@ Quelle conférence de février 1945 a décidé d'occuper l'[[Allemagne]] en zone
 
 ###### Description
 
-La [[Réunion de Yalta]], qui s'est tenue du 4 au 11 février [[1945]], a réuni les trois grands dirigeants alliés de la Seconde Guerre mondiale : [[Franklin Delano Roosevelt]], [[Winston Churchill]] et [[Joseph Staline]].  
+La [[Réunion de Yalta]], qui s'est tenue du 4 au 11 février [[1945]], a réuni les trois grands dirigeants alliés de la [[Seconde Guerre mondiale]] : [[Franklin Delano Roosevelt]], [[Winston Churchill]] et [[Joseph Staline]].  
 
 Cette conférence, qui s'est déroulée à [[Yalta]] en [[Crimée]], avait pour but de discuter du rétablissement de l'ordre mondial après la défaite imminente des puissances de l'Axe.  
 

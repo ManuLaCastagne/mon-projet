@@ -37,7 +37,7 @@ Quel pilote de [[Formule 1]] a perdu la vie lors des essais qualificatifs du Gra
 
 [[Gilles Villeneuve]] est né à [[Saint-Jean-sur-Richelieu]], une ville située au [[Québec]], le 18 janvier 1950. 
 
-Ce pilote de Formule 1 est devenu célèbre en faisant partie de l'écurie [[Scuderia Ferrari]] à partir de 1977. 
+Ce pilote de [[Formule 1]] est devenu célèbre en faisant partie de l'écurie [[Scuderia Ferrari]] à partir de 1977. 
 
 Un fait étonnant est qu'il détient toujours le record du tour le plus rapide jamais réalisé en course à l'ancien circuit de [[Dijon-Prenois]] en 1979, avec une vitesse moyenne de 213,442 km/h. 
 

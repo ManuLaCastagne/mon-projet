@@ -30,13 +30,13 @@ revue_claude: 2026-12-01
 
 Quel baron a réuni en juin 1894 à la [[Sorbonne]] le congrès qui fonda le [[Comité international olympique]] ?
 
-Quel rénovateur des Jeux a fait adopter la devise « Citius, Altius, Fortius », empruntée au père [[Henri Didon]] ?
+Quel rénovateur des Jeux a fait adopter la devise « [[Citius, Altius, Fortius]] », empruntée au père [[Henri Didon]] ?
 
 Quel rénovateur des Jeux a popularisé en 1908 la maxime « L'important dans la vie n'est point le triomphe mais le combat » ?
 
 ###### Description
 
-[[Pierre de Coubertin]] est né à [[Paris]] en 1863 et est largement reconnu comme le rénovateur des Jeux olympiques modernes. 
+[[Pierre de Coubertin]] est né à [[Paris]] en 1863 et est largement reconnu comme le rénovateur des [[Jeux Olympiques|Jeux olympiques]] modernes. 
 
 Fait étonnant, il a d'abord envisagé d'introduire une compétition artistique dans les Jeux, ce qu'il a réussi à réaliser en 1912 à [[Stockholm]], où des médailles furent décernées pour l'architecture, la sculpture, la peinture, le dessin et la littérature. 
 

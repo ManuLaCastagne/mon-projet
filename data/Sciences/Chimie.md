@@ -35,6 +35,6 @@ Quelle discipline étude la composition, la structure et les propriétés de la 
 
 ###### Description
 
-La [[chimie]] est une science centrale qui étudie la composition, la structure et les transformations de la matière. Un fait étonnant est que le [[Prix Nobel de Chimie]] en 1935 a été attribué à [[Irène Joliot-Curie]], fille de [[Marie Curie]], faisant d'elle la première femme à recevoir ce prix après sa mère. 
+La [[chimie]] est une science centrale qui étudie la composition, la structure et les transformations de la matière. Un fait étonnant est que le [[Prix Nobel de Chimie]] en 1935 a été attribué à [[Irène Joliot-Curie]], fille de [[Marie Curie]], faisant d'elle la [[première femme]] à recevoir ce prix après sa mère. 
 
 [[Antoine Lavoisier]], souvent considéré comme le père de la chimie moderne grâce à sa méthode scientifique rigoureuse, est né à [[Paris]] en 1743. Un fait peu connu est que la [[formule chimique]] de l'eau, bien connue sous H₂O, a été établie au début du XIXᵉ siècle, un fait surprenant quand on considère à quel point elle est fondamentale aujourd'hui.

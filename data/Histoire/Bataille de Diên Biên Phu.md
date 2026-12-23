@@ -39,6 +39,6 @@ La [[Bataille de Diên Biên Phu]] s'est déroulée entre mars et mai [[1954]], 
 
 Un fait étonnant souvent méconnu est que cette bataille a vu la première utilisation massive de l'artillerie anti-aérienne par une force de guérilla, ce qui a surpris les forces françaises qui considéraient la région comme imprenable. 
 
-Située dans la vallée de [[Diên Biên Phu]], dans le nord-ouest du [[Vietnam]], cette défaite a non seulement précipité les négociations de paix lors de la conférence de Genève, mais a également marqué la fin de la présence coloniale française en Asie du Sud-Est. 
+Située dans la vallée de [[Diên Biên Phu]], dans le nord-ouest du [[Vietnam]], cette défaite a non seulement précipité les négociations de paix lors de la conférence de [[Genève]], mais a également marqué la fin de la présence coloniale française en Asie du Sud-Est. 
 
 La détermination et la stratégie des forces [[Viêt Minh]], malgré leur infériorité en termes de matériel comparé aux Français, démontrent une adaptation exemplaire dans le mécanisme de guerre asymétrique.

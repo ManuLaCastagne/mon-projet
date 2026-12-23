@@ -42,7 +42,7 @@ Quelle actrice a été nommée à l'Oscar de la meilleure actrice pour « [[Un h
 
 Elle a acquis une renommée internationale grâce à son rôle dans "La Dolce Vita" de [[Federico Fellini]] en 1960, avant d'obtenir le [[Golden Globe]] de la meilleure actrice pour son interprétation mémorable dans "Un homme et une femme" de [[Claude Lelouch]] en 1966. 
 
-En 1987, [[Anouk Aimée]] a été honorée par le prix de la meilleure actrice au Festival de Cannes pour son rôle dans "[[Le Wagon à vaches]]" de [[Robert Enrico]]. 
+En 1987, [[Anouk Aimée]] a été honorée par le prix de la meilleure actrice au [[Festival de Cannes]] pour son rôle dans "[[Le Wagon à vaches]]" de [[Robert Enrico]]. 
 
 Connue pour sa grâce et son talent intemporel, elle a laissé une empreinte indélébile dans le paysage cinématographique mondial.
 

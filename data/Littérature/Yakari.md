@@ -1,6 +1,7 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Personnage très connu de la bande dessinée jeunesse francophone, mais offrant surtout des questions d’identification et de création."
+revue_claude: 2026-12-10
 ---
 
 ###### Questions

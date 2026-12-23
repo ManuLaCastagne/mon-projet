@@ -24,6 +24,7 @@ questions:
  - En 1994, quel film historique de Patrice Chéreau dans lequel Isabelle Adjani interprète le rôle-titre...
 culture_g_score: 71
 culture_g_justification: "Film français reconnu, intéressant à la croisée du cinéma, de Dumas et de l'histoire des guerres de Religion."
+revue_claude: 2026-12-15
 ---
 
 ![Image de La Reine Margot](https://upload.wikimedia.org/wikipedia/commons/f/f5/La_Reine_Margot_Dominique_Blanc_and_Isabelle_Adjani_oil_c.81x100cm1996.jpg)
@@ -31,11 +32,11 @@ culture_g_justification: "Film français reconnu, intéressant à la croisée du
 
 ###### Questions
 
-Quel film réalisé par [[Patrice Chéreau]] en 1994 s'inspire du roman historique d'[[Alexandre Dumas]] et raconte une période tumultueuse de l'histoire de France sous le règne de [[Charles IX]] ? <!-- score: 3 -->
+Quel film de [[Patrice Chéreau]] sorti en 1994 adapte un roman d'[[Alexandre Dumas]] se déroulant sous le règne de [[Charles IX (roi de France)|Charles IX]] ?
 
-Quel film, ayant remporté le [[Prix du Jury]] au Festival de Cannes en 1994, met en scène l'actrice [[Isabelle Adjani]] dans le rôle titre ?
+Quel film remporte le [[Prix du jury du Festival de Cannes|Prix du jury]] au [[Festival de Cannes 1994]], avec [[Isabelle Adjani]] dans le rôle-titre ?
 
-Dans quel film sorti en 1994 peut-on voir une reconstitution historique dramatique du [[Massacre de la Saint-Barthélemy]], avec une distribution d'acteurs comprenant [[Daniel Auteuil]] et [[Vincent Pérez]] ?
+Dans quel film de 1994 voit-on le [[massacre de la Saint-Barthélemy]], avec [[Daniel Auteuil]] et [[Vincent Perez]] ?
 
 ###### Description
 
@@ -43,6 +44,16 @@ Dans quel film sorti en 1994 peut-on voir une reconstitution historique dramatiq
 
 Adapté du roman d'[[Alexandre Dumas]] publié en 1845, le film se déroule durant les sanglants épisodes de la [[Saint-Barthélemy]] en 1572, un événement clé de l'histoire de France. 
 
-[[Isabelle Adjani]] y incarne le rôle-titre de Marguerite de Valois, et sa performance lui a valu le César de la meilleure actrice en 1995. 
+[[Isabelle Adjani]] y incarne le rôle-titre de [[Marguerite de Valois]], et sa performance lui a valu le César de la meilleure actrice en 1995. 
 
-Le film a également remporté le [[Prix du Jury]] au Festival de Cannes en 1994, soulignant ainsi son succès critique international.
+Le film a également remporté le [[Prix du Jury]] au [[Festival de Cannes]] en 1994, soulignant ainsi son succès critique international.
+
+###### Archives questions
+
+Quel film réalisé par [[Patrice Chéreau]] en 1994 s'inspire du roman historique d'[[Alexandre Dumas]] et raconte une période tumultueuse de l'histoire de France sous le règne de [[Charles IX]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film, ayant remporté le [[Prix du Jury]] au [[Festival de Cannes]] en 1994, met en scène l'actrice [[Isabelle Adjani]] dans le rôle titre ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film sorti en 1994 peut-on voir une reconstitution historique dramatique du [[Massacre de la Saint-Barthélemy]], avec une distribution d'acteurs comprenant [[Daniel Auteuil]] et [[Vincent Pérez]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ? <!-- cm071 archivée 2026-12-22 : doublon des questions sur le film de Chéreau -->

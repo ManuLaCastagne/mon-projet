@@ -20,16 +20,17 @@ indice_6 :
   - Jean Dujardin
 culture_g_score: 73
 culture_g_justification: "Comédie française très populaire, reliée à Jean Dujardin, Michel Hazanavicius, l’espionnage parodique et plusieurs repères historiques de la série."
+revue_claude: 2026-12-15
 ---
 ![Image de OSS 117 Le Caire, nid d'espions](https://upload.wikimedia.org/wikipedia/commons/d/d3/Facel_Vega_Facellia_-_Moteur_%21_%40_Mondial_auto_2016.jpg)
 
 ###### Questions
 
-Dans quel film sorti en [[2006]], [[Jean Dujardin]] incarne-t-il l'agent secret [[Hubert Bonisseur de La Bath]] ?
+Dans quel film sorti en 2006 [[Jean Dujardin]] incarne-t-il l'agent Hubert Bonisseur de La Bath ?
 
-Quelle comédie d'espionnage, réalisée par [[Michel Hazanavicius]], parodie les films d'espionnage des années 1950 et 1960 ?
+Quelle comédie de [[Michel Hazanavicius]], située en 1955 sous la présidence de [[René Coty]], parodie les agents secrets à la [[James Bond]] ?
 
-Quel film français a pour cadre principal [[Le Caire]], avec un humour axé sur les clichés culturels et les anachronismes ? <!-- score: 7 -->
+Dans quel film l'agent Hubert Bonisseur de La Bath est-il envoyé dans la capitale égyptienne pour enquêter sur la mort de Jack Jefferson ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Réalisé par [[Michel Hazanavicius]], ce film a été tourné en partie au [[Br
 Un fait étonnant à propos du film est que lors de sa diffusion sur France 2 en septembre [[2010]], "OSS 117 Le Caire, nid d'espions" a rassemblé près de 7,9 millions de téléspectateurs, établissant un record d'audience pour un film diffusé sur la chaîne cette année.
 
 Enfin, [[Jean Dujardin]], né à [[Rueil-Malmaison]], a été particulièrement salué pour sa performance, contribuant à faire du film un succès culte en France.
+
+###### Archives questions
+
+Dans quel film sorti en [[2006]], [[Jean Dujardin]] incarne-t-il l'agent secret [[Hubert Bonisseur de La Bath]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle comédie d'espionnage, réalisée par [[Michel Hazanavicius]], parodie les films d'espionnage des années 1950 et 1960 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film français a pour cadre principal [[Le Caire]], avec un humour axé sur les clichés culturels et les anachronismes ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

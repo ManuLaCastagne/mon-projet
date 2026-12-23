@@ -39,4 +39,4 @@ Quel homme politique a été emprisonné à [[Feldafing]] en [[Allemagne]] penda
 
 Un fait étonnant à son propos est que, malgré son association avec les Accords de Munich, Daladier, surnommé "le Taureau du Vaucluse" en raison de son caractère déterminé, avait prédit que cet acte ne garantirait pas la paix face à [[l’Allemagne nazie]]. 
 
-En [[1939]], c'est sous son gouvernement que la France a déclaré la guerre à l'Allemagne, marquant ainsi l'entrée du pays dans la Seconde Guerre mondiale.
+En [[1939]], c'est sous son gouvernement que la France a déclaré la guerre à l'Allemagne, marquant ainsi l'entrée du pays dans la [[Seconde Guerre mondiale]].

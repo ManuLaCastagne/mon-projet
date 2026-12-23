@@ -28,6 +28,6 @@ Le terme "amylacé" fait référence à une caractéristique de certains aliment
 
 [[Antoine-Augustin Parmentier]], connu pour sa promotion de la pomme de terre en France, a largement contribué à l'étude et à la diffusion des aliments amylacés dans le pays au XVIIIe siècle. 
 
-Les aliments riches en amidon, comme le riz et les pommes de terre, ont joué un rôle crucial dans l'alimentation des populations durant les périodes de difficultés économiques ou de guerre, comme lors de la Seconde Guerre mondiale. 
+Les aliments riches en amidon, comme le riz et les pommes de terre, ont joué un rôle crucial dans l'alimentation des populations durant les périodes de difficultés économiques ou de guerre, comme lors de la [[Seconde Guerre mondiale]]. 
 
 Aujourd'hui, des études menées par [[Harvard University]] mettent en lumière les effets bénéfiques et les inconvénients potentiels d'une alimentation trop riche en éléments amylacés sur la santé humaine.

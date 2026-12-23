@@ -22,16 +22,17 @@ questions:
  - Jusqu'en 2018, il y a 2 ans, quelle animatrice a présenté le jeu "Le grand concours" qui réunissait...
 culture_g_score: 44
 culture_g_justification: "Animatrice connue de plusieurs programmes, sans constituer une référence majeure de culture générale."
+revue_claude: 2026-12-22
 ---
 ![Image de Carole Rousseau](https://upload.wikimedia.org/wikipedia/commons/3/35/Auguste_Louis_Lep%C3%A8re_-_Fontainebleau_Forest-_Entry_to_Rousseau%27s_Studio_and_the_Millet_Home_%28La_Fo_-_2014.708.j_-_Cleveland_Museum_of_Art.tif)
 
 ###### Questions
 
-Quel est le nom de l'animatrice qui a succédé à [[Laurence Boccolini]] en 2002 pour présenter l'émission [[Masterchef]] en France ?
+Quelle animatrice présente sur [[TF1]] les trois premières saisons de « [[MasterChef (France)|MasterChef]] » ?
 
-Quelle célèbre présentatrice a animé la version française de [[90' Enquêtes]] depuis ses débuts en [[2006]] jusqu'à [[2018]] ?
+Quelle animatrice présente sur TMC le magazine « [[90' Enquêtes]] » ?
 
-Qui a remporté le [[Sept d'Or]] de la meilleure animatrice pour l'émission "[[Scrupules]]" en [[1995]] ?
+Quelle animatrice présente à la rentrée 2003 « Scrupules », un magazine produit par [[Jean-Luc Delarue]] ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En 2001, elle devient l'animatrice emblématique de l'émission de télé-réali
 Après avoir passé 16 ans à animer "90' Enquêtes" sur [[TMC]], elle a rejoint [[C8]] en 2018 pour présenter "Enquête sous haute tension", marquant ainsi une nouvelle étape dans sa carrière. 
 
 Un fait étonnant est que [[Carole Rousseau]] est la seule animatrice à avoir remporté deux [[Sept d'or]] la même année, en 2004, dans deux catégories différentes : meilleure émission de débat ("C'est mon choix") et meilleure émission de reportage ("C'est quoi l'amour ?").
+
+###### Archives questions
+
+Quelle célèbre présentatrice a animé la version française de [[90' Enquêtes]] depuis ses débuts en [[2006]] jusqu'à [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a remporté le [[Sept d'Or]] de la meilleure animatrice pour l'émission "[[Scrupules]]" en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le nom de l'animatrice qui a succédé à [[Laurence Boccolini]] en 2002 pour présenter l'émission [[Masterchef]] en France ? <!-- cm003 remplacée 2026-11-23 -->

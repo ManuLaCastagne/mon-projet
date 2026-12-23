@@ -32,7 +32,7 @@ Quel salon des inventeurs a été créé en 1901 par un préfet de police de Par
 
 ###### Description
 
-Le [[Concours Lépine]], une exposition de génie inventif fondée en [[1901]] par [[Louis Lépine]], se tient chaque année à [[Paris]]. Ce concours prestigieux, connu pour avoir présenté des inventions telles que le stylo à bille et l'aspirateur, doit son nom à son créateur, préfet de police de la Seine. Un fait étonnant concernant le Concours Lépine est qu'en [[1917]], en pleine Première Guerre mondiale, le concours a exceptionnellement eu lieu dans des casernes pour encourager l'innovation militaire. La ville de [[Clichy]], souvent méconnue, est le berceau de [[Louis Lépine]], ce qui pourrait être une question intéressante lors d'un quiz sur ce sujet.
+Le [[Concours Lépine]], une exposition de génie inventif fondée en [[1901]] par [[Louis Lépine]], se tient chaque année à [[Paris]]. Ce concours prestigieux, connu pour avoir présenté des inventions telles que le stylo à bille et l'aspirateur, doit son nom à son créateur, préfet de police de la Seine. Un fait étonnant concernant le Concours Lépine est qu'en [[1917]], en pleine [[Première Guerre mondiale]], le concours a exceptionnellement eu lieu dans des casernes pour encourager l'innovation militaire. La ville de [[Clichy]], souvent méconnue, est le berceau de [[Louis Lépine]], ce qui pourrait être une question intéressante lors d'un quiz sur ce sujet.
 
 ###### Archives questions
 

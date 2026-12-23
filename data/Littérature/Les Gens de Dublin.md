@@ -28,7 +28,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-En 1914, dans quel recueil de nouvelles James Joyce fait-il revivre l'atmosphère de sa ville natale ? <!-- score: 4 -->
+En 1914, dans quel recueil de nouvelles [[James Joyce]] fait-il revivre l'atmosphère de sa ville natale ? <!-- score: 4 -->
 
 Par quel titre collectif sont regroupées les quinze nouvelles explorant les facettes de la société irlandaise écrites par [[James Joyce]], dont l'une des plus célèbres est "Les Morts"? 
 ###### Description

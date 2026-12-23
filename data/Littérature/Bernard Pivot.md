@@ -24,6 +24,7 @@ questions:
  - En janvier 2021, quel journaliste et homme de télévision, ancien président de l'Académie Goncourt, a publié l'ouvrage "... Mais la vie continue"?
 culture_g_score: 80
 culture_g_justification: "Animateur emblématique de la vie littéraire française, associé à Apostrophes, au Goncourt et à la célèbre dictée."
+revue_claude: 2026-12-20
 ---
 ![Image de Bernard Pivot](https://upload.wikimedia.org/wikipedia/commons/3/37/Bernard_Pivot.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Animateur emblématique de la vie littéraire françai
 
 Quel célèbre journaliste et animateur littéraire est connu pour avoir présenté l'émission [[Apostrophes]] sur [[Antenne 2]] de 1975 à 1990 ?
 
-Quel écrivain et critique littéraire a présidé la première édition de la [[dictée Pivot]], un rendez-vous incontournable de l'[[Union des écrivains]] depuis 1985 ?
+Quel journaliste a créé en 1985 les championnats de France d'orthographe, devenus les ''Dicos d'or'' ?
 
-Qui a succédé à [[Maurice Druon]] en tant que président de l'[[Académie Goncourt]] en 2014 ?
+Qui a succédé en janvier 2014 à [[Edmonde Charles-Roux]] à la présidence de l'[[Académie Goncourt]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Il a animé l'émission culte [[Apostrophes]] de 1975 à 1990 sur [[Antenne 2]],
 Un fait étonnant à propos de Bernard Pivot est son record peu connu : il a reçu, en 2004, le titre de juré de la [[Académie Goncourt]], qu'il a occupé jusqu'en 2019, devenant ainsi un incontournable des distinctions littéraires françaises. 
 
 En 1995, il fut également à l’origine de la célèbre dictée de la [[Dicos d'or]], un concours qui testait aussi bien étudiants que célébrités sur leur maîtrise du français, et qui a connu un grand succès jusqu’en 2005.
+
+###### Archives questions
+
+Quel écrivain et critique littéraire a présidé la première édition de la [[dictée Pivot]], un rendez-vous incontournable de l'[[Union des écrivains]] depuis 1985 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a succédé à [[Maurice Druon]] en tant que président de l'[[Académie Goncourt]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->

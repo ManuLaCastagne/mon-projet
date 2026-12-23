@@ -24,16 +24,17 @@ questions:
  - Quel groupe de rock texan compte trois membres, dont le seul à ne pas porter de barbe se nomme Beard ?
 culture_g_score: 80
 culture_g_justification: "Groupe de blues rock immédiatement identifiable par ses barbes, ses tubes, son imagerie et son album Eliminator."
+revue_claude: 2026-12-19
 ---
 ![Image de ZZ Top](https://upload.wikimedia.org/wikipedia/commons/1/1e/ZZ_Top_performing_in_San_Antonio%2C_Texas_2015.jpg)
 
 ###### Questions
 
-Quel groupe de rock américain, formé à [[Houston]] en 1969, est célèbre pour ses membres portant de longues barbes ?
+Quel groupe de rock américain, formé à [[Houston]] en 1969, doit son image aux longues barbes de deux de ses membres, [[Billy Gibbons]] et [[Dusty Hill]] ?
 
 Quel groupe a sorti l'album "[[Eliminator]]" en 1983, qui a été certifié disque de diamant pour ses 10 millions de copies vendues aux [[États-Unis]] ?
 
-Quel groupe légendaire a été intronisé au [[Rock and Roll Hall of Fame]] en 2004 et est connu pour ses performances spectaculaires et son style unique ?
+Quel groupe de blues rock texan a vendu plus de 70 millions d'albums à travers le monde ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Le groupe est constitué de [[Billy Gibbons]] à la guitare et au chant, [[Dusty
 Un fait étonnant sur [[ZZ Top]] est que le groupe détient le record pour avoir conservé la même formation pendant plus de cinq décennies jusqu'à la mort de [[Dusty Hill]] en 2021, ce qui est exceptionnel dans l'industrie musicale. 
 
 En 1983, [[ZZ Top]] a connu un énorme succès avec l'album "[[Eliminator]]", qui a propulsé des hits comme "[[Sharp Dressed Man]]" et a contribué à leur reconnaissance internationale.
+
+###### Archives questions
+
+Quel groupe de rock américain, formé à [[Houston]] en 1969, est célèbre pour ses membres portant de longues barbes ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe légendaire a été intronisé au [[Rock and Roll Hall of Fame]] en 2004 et est connu pour ses performances spectaculaires et son style unique ? <!-- cm003 remplacée 2026-11-23 -->

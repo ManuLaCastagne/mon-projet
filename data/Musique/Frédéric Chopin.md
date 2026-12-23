@@ -37,7 +37,7 @@ Quel compositeur passa l'hiver 1838-1839 à la chartreuse de [[Valldemossa]], à
 
 Quel compositeur repose au [[cimetière du Père-Lachaise]], tandis que son cœur est conservé dans l'église Sainte-Croix de [[Varsovie]] ?
 
-À quel pianiste et compositeur du XIXe siècle, longtemps lié à George Sand, doit-on les vingt-quatre préludes de l'opus 28 ? <!-- source: tv -->
+À quel pianiste et compositeur du XIXe siècle, longtemps lié à [[George Sand]], doit-on les vingt-quatre préludes de l'opus 28 ? <!-- source: tv -->
 
 ###### Description
 
@@ -47,7 +47,7 @@ Durant ses années d'apprentissage, le jeune Chopin a eu pour maître [[Józef E
 
 Un fait étonnant sur Chopin est qu'il a composé presque exclusivement pour le piano, un choix rare qui distingue son œuvre, mais il reste l'un des compositeurs les plus enregistrés au monde. 
 
-Décédé en 1849 à [[Paris]], [[Frédéric Chopin]] est enterré au [[cimetière du Père-Lachaise]], pourtant il avait souhaité que son cœur soit ramené à Varsovie, une demande qui fut respectée, ajoutant ainsi une note mystérieuse et émotive à sa légende.
+Décédé en 1849 à [[Paris]], [[Frédéric Chopin]] est enterré au [[cimetière du Père-Lachaise]], pourtant il avait souhaité que son cœur soit ramené à [[Varsovie]], une demande qui fut respectée, ajoutant ainsi une note mystérieuse et émotive à sa légende.
 
 ###### Archives questions
 

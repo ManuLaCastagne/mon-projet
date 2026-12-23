@@ -26,17 +26,18 @@ questions:
  - Type de lieu ayant donné son titre au 25e album de Lucky Luke, je suis associé à Craco, en Sport/Italie, et à Kalmanskop, en Namibie. Fréquent aux Etats-Unis, comme à Bodie, en Sport/Californie...
 culture_g_score: 63
 culture_g_justification: "Notion géographique illustrée par Pripyat et Bodie, permettant des questions sur l’abandon, les catastrophes et l’histoire minière."
+revue_claude: 2026-12-18
 ---
 ![Image de Ville fantôme](https://upload.wikimedia.org/wikipedia/commons/e/e8/Ghost_Town_in_Arizona.jpg)
 
 ![[Carte_Ville fantôme.png]]
 ###### Questions
 
-Quel type de lieu est [[Picher]], une ville de l'[[Oklahoma]] évacuée en 2009 en raison de la contamination par le plomb ?
+Quel type de lieu est devenue Picher, ancienne cité minière de plomb et de zinc de l'[[Oklahoma]], qui perd son statut de municipalité en 2009 ?
 
-Quelle appellation donne-t-on souvent à [[Pripyat]], une ville située près de [[Tchernobyl]], en [[Ukraine]], abandonnée après l'accident nucléaire de 1986 ?
+Comment appelle-t-on une ville entièrement désertée par ses habitants, comme Pripiat ?
 
-Comment qualifie-t-on souvent [[Bodie]], une localité minière en [[Géographie/Californie]], qui a été désertée progressivement à partir de 1915 ?
+Quel type de lieu est Bodie, dans le sud-est de la Californie ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Autrefois logement pour les travailleurs de la centrale nucléaire, [[Pripyat]] 
 Un fait étonnant est qu'un parc d'attractions, avec une grande roue emblématique, avait été construit dans la ville et devait ouvrir au public pour le 1er mai 1986, mais ne l'a jamais fait à cause de la catastrophe survenue quelques jours plus tôt, le 26 avril. 
 
 Aujourd'hui, [[Pripyat]] se dresse comme un symbole poignant de la rapidité avec laquelle un destin prospère peut virer au tragique, attirant des milliers de visiteurs et d'urbexers qui explorent ses bâtiments abandonnés.
+
+###### Archives questions
+
+Quelle appellation donne-t-on souvent à [[Pripyat]], une ville située près de [[Tchernobyl]], en [[Ukraine]], abandonnée après l'accident nucléaire de 1986 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel type de lieu est [[Picher]], une ville de l'[[Oklahoma]] évacuée en 2009 en raison de la contamination par le plomb ? <!-- cm003 remplacée 2026-11-23 -->
+
+Comment qualifie-t-on souvent [[Bodie]], une localité minière en [[Géographie/Californie]], qui a été désertée progressivement à partir de 1915 ? <!-- cm003 remplacée 2026-11-23 -->

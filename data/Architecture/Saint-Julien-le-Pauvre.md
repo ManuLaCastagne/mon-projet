@@ -41,7 +41,7 @@ Située dans le quartier Latin, elle se distingue par son style architectonique 
 
 Un fait étonnant à propos de [[Saint-Julien-le-Pauvre]] est qu'elle héberge l'une des plus vieilles cloches de Paris datant de 1495, ce que peu de visiteurs réalisent en entrant dans le bâtiment.  
 
-C'est l'église-mère de la paroisse gréco-catholique melkite et elle offre un contraste fascinant avec l'imposante [[Notre-Dame de Paris]], située sur l'île de la Cité, non loin de là.
+C'est l'église-mère de la paroisse gréco-catholique melkite et elle offre un contraste fascinant avec l'imposante [[Notre-Dame de Paris]], située sur l'[[île de la Cité]], non loin de là.
 
 ###### Archives questions
 

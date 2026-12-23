@@ -27,7 +27,7 @@ culture_g_justification: "Film singulier de Woody Allen, intéressant pour le fa
 
 ###### Questions
 
-En 1983, dans quel film Woody Allen se met-il en scène dans le rôle d'un homme ayant la capacité de se fondre dans n'importe quel personne en face d'elle ?
+En 1983, dans quel film [[Woody Allen]] se met-il en scène dans le rôle d'un homme ayant la capacité de se fondre dans n'importe quel personne en face d'elle ?
 
 Dans quel film de [[Woody Allen]] de 1983 un personnage possède-t-il la capacité de transformer son apparence pour s'adapter aux personnes qui l'entourent ?
 

@@ -24,12 +24,13 @@ questions:
  - En 1907, quel romancier crée, dans "Le Mystère de la chambre jaune", le personnage de reporter de Rouletabille?
 culture_g_score: 80
 culture_g_justification: "Gaston Leroux est régulièrement interrogé grâce au Fantôme de l’Opéra, à Rouletabille, au roman policier et à leurs adaptations."
+revue_claude: 2026-12-20
 ---
 ![Image de Gaston Leroux](https://upload.wikimedia.org/wikipedia/commons/8/8a/G._LEROUX.jpg)
 
 ###### Questions
 
-Quelle personnalité littéraire, ayant débuté sa carrière en tant que reporter, a écrit le roman policier ''[[Le Mystère de la chambre jaune]]'' en 1907, considéré comme l'une des premières œuvres du genre ''[[whodunit]]'' ?
+Quel écrivain, ancien journaliste, a créé le jeune reporter [[Rouletabille]] dans ''[[Le Mystère de la chambre jaune]]'' ?
 
 Quel auteur français du début du [[XXe siècle]] a inspiré [[Andrew Lloyd Webber]] pour la création de la comédie musicale à succès ''[[Le Fantôme de l'Opéra]]'', fondée sur son roman publié en 1910 ?
 
@@ -44,3 +45,7 @@ Avant de devenir écrivain, il a travaillé comme journaliste et a couvert des �
 Fait étonnant : en 1920, Leroux a fondé la société de production [[Cinémagazine]] avec l'illusionniste et réalisateur [[Georges Méliès]], bien que peu connaissent cette collaboration inédite entre littérature et cinéma. 
 
 Ce détail est souvent méconnu mais constitue une anecdote captivante et intrigante pour les amateurs de quiz et ceux intéressés par l'histoire du cinéma.
+
+###### Archives questions
+
+Quelle personnalité littéraire, ayant débuté sa carrière en tant que reporter, a écrit le roman policier ''[[Le Mystère de la chambre jaune]]'' en 1907, considéré comme l'une des premières œuvres du genre ''[[whodunit]]'' ? <!-- cm003 remplacée 2026-11-23 -->

@@ -28,7 +28,7 @@ culture_g_justification: "Épisode central de la Révolution française, fréque
 
 Quel événement marquant de l'année [[1789]] a conduit à l'[[abolition des privilèges]] féodaux en France ?
 
-Quelle session de l'Assemblée nationale constituante, dans la nuit du 4 au 5 août [[1789]], a abouti à la décision de rendre tous les citoyens égaux devant la loi en France ?
+Quelle session de l'[[Assemblée Nationale|Assemblée nationale]] constituante, dans la nuit du 4 au 5 août [[1789]], a abouti à la décision de rendre tous les citoyens égaux devant la loi en France ?
 
 À quelle date précise, durant la [[Révolution française]], les députés ont-ils décidé d'abolir les droits seigneuriaux et les dîmes en France ?
 

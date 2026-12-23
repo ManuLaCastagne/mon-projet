@@ -39,6 +39,6 @@ Quel joueur a remporté le tournoi de [[Wimbledon]] en 2016, en remportant égal
 
 Il a remporté son premier titre du Grand Chelem à l'[[US Open]] en 2012, devenant ainsi le premier Britannique à gagner un tournoi du Grand Chelem en simple masculin depuis 1936. 
 
-Fait étonnant, en 2013, [[Murray]] est devenu le premier joueur de tennis à gagner un titre sur trois surfaces différentes (dur, gazon, terre battue) au cours des Jeux Olympiques de Londres 2012. 
+Fait étonnant, en 2013, [[Murray]] est devenu le premier joueur de tennis à gagner un titre sur trois surfaces différentes (dur, gazon, terre battue) au cours des [[Jeux Olympiques]] de [[Londres 2012]]. 
 
 De plus, il a été nommé Commandeur de l'Ordre de l'Empire britannique (CBE) en 2016 après sa deuxième victoire à [[Wimbledon]].

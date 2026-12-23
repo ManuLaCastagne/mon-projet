@@ -33,6 +33,8 @@ Quel élément a une importance cruciale dans le cycle de l'[[ADN]] et est un co
 
 Quel élément, souvent trouvé sous forme de phosphate dans la nature, est indispensable à l'agriculture moderne en tant que principal composant des engrais chimiques inventés au XIXe siècle ?
 
+Quel élément chimique, de numéro atomique 15, porte un nom issu du grec signifiant littéralement qui apporte la lumière?
+
 ###### Description
 
 Le [[phosphore]] fut découvert en 1669 à [[Hambourg]] par l'alchimiste allemand [[Hennig Brand]]. 

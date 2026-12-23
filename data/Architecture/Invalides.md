@@ -49,3 +49,7 @@ L'un de ses éléments les plus emblématiques est le dôme doré de l'église [
 Ce site historique abrite également le tombeau de l'[[Empereur Napoléon Iᵉʳ]], transféré sous le dôme en 1861 dans un somptueux sarcophage de quartzite rouge finlandais. 
 
 Fait peu connu : durant sa construction, l'église sous le dôme était l'édifice religieux le plus haut de [[Paris]], bien avant la tour [[Eiffel]], établissant ainsi un record pour l'époque.
+
+###### Archives questions
+
+En France, à l'issue de la cérémonie d'investiture du chef de l'[[Etat]] nouvellement élu, depuis quelle esplanade tire-t-on 21 coups de canon? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->

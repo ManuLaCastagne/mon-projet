@@ -37,7 +37,7 @@ Quel nageur a été poignardé lors d'une rixe en [[1996]] mais est revenu pour 
 
 [[Aleksandr Popov]] est un nageur russe né le 16 novembre 1971 à [[Sverdlovsk]], aujourd'hui connue sous le nom d'[[Ekaterinbourg]], en Russie.
 
-Popov a dominé la natation sprint dans les années 1990, remportant quatre médailles d'or olympiques lors des Jeux olympiques de [[Barcelone]] en 1992 et d'[[Atlanta]] en 1996.
+Popov a dominé la natation sprint dans les années 1990, remportant quatre médailles d'or olympiques lors des [[Jeux Olympiques|Jeux olympiques]] de [[Barcelone]] en 1992 et d'[[Atlanta]] en 1996.
 
 Fait étonnant, il détient le record de longévité pour s'être maintenu au plus haut niveau, remportant encore une médaille d'or aux Championnats du monde de 2003 à [[Barcelone]] en nage libre, à l'âge de 31 ans.
 

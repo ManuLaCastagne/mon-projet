@@ -40,7 +40,7 @@ Quel pasteur, proche de [[Martin Luther King Jr.]], était présent au motel Lor
 
 Il a travaillé aux côtés de [[Martin Luther King Jr.]] avant de fonder l'organisation [[Rainbow PUSH Coalition]] en 1984 pour promouvoir les droits politiques et économiques des minorités. 
 
-Un fait peu connu sur [[Jesse Jackson]] est qu'il a été le premier Afro-Américain à se classer parmi les trois premiers lors des primaires présidentielles du [[Parti démocrate]] en 1988. 
+Un fait peu connu sur [[Jesse Jackson]] est qu'il a été le [[premier Afro-Américain]] à se classer parmi les trois premiers lors des primaires présidentielles du [[Parti démocrate]] en 1988. 
 
 En 2000, il a servi de médiateur lors de la libération de cinquante-six prisonniers retenus au [[Kosovo]], ajoutant ainsi une autre dimension à sa carrière déjà impressionnante et variée.
 

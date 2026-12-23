@@ -26,7 +26,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle actrice incarne la commissaire Julie Lescaut sur [[TF1]] à partir de 1992 ?
+Quelle actrice incarne la commissaire [[Julie Lescaut]] sur [[TF1]] à partir de 1992 ?
 
 Quelle actrice, née Combouilhaud à [[Meaux]] en 1956, obtient son premier grand rôle en 1981 dans la mini-série [[Nana (mini-série)|Nana]] ?
 

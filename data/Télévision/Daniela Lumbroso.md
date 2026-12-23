@@ -22,16 +22,17 @@ questions:
  - Quelle journaliste a présenté les émissions "Chabada"...
 culture_g_score: 44
 culture_g_justification: "Animatrice de variétés connue du public français, mais dont la fréquence et la portée dépassent rarement le cadre télévisuel national."
+revue_claude: 2026-12-22
 ---
 ![Image de Daniela Lumbroso](https://upload.wikimedia.org/wikipedia/commons/a/a7/Daniela_Lumbroso_Cannes.jpg)
 
 ###### Questions
 
-Quel animateur a présenté l'émission [[La Fureur]] diffusée pour la première fois sur [[M6]] en [[1995]] ?
+Quelle animatrice présente à partir de 1994 sur LCI le talk-show culturel « LCA (La culture aussi) » ?
 
-Qui a créé et présenté l'émission [[Chabada]], diffusée sur [[France 3]] jusqu'en [[2014]] ?
+Quelle animatrice produit et présente à partir de septembre 2009, le dimanche sur [[France 3]], l'émission « [[Chabada (émission de télévision)|Chabada]] » ?
 
-Quel animateur, visage phare des années 1990, a été récompensé par un [[7 d'Or]] en [[2001]] pour sa performance dans une émission de variété ?
+Quelle animatrice a eu l'idée de « La Machine à chanter », premier karaoké de la télévision ?
 
 ###### Description
 
@@ -42,3 +43,11 @@ En 1997, elle rejoint [[France 2]] où elle présente l'émission culturelle "Le
 Un fait étonnant sur [[Daniela Lumbroso]] est qu'elle a été nommée Chevalier de l'Ordre des Arts et des Lettres en 2009, une distinction qui souligne son apport significatif à la culture française. 
 
 Elle a également produit l'émission musicale "Chabada" sur [[France 3]] de 2009 à 2014, une émission qui a été un véritable tremplin pour de nombreux artistes de la scène musicale française.
+
+###### Archives questions
+
+Quel animateur a présenté l'émission [[La Fureur]] diffusée pour la première fois sur [[M6]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a créé et présenté l'émission [[Chabada]], diffusée sur [[France 3]] jusqu'en [[2014]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animateur, visage phare des années 1990, a été récompensé par un [[7 d'Or]] en [[2001]] pour sa performance dans une émission de variété ? <!-- cm003 remplacée 2026-11-23 -->

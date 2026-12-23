@@ -6,7 +6,7 @@ revue_claude: 2026-12-07
 
 ###### Questions 
 
-Quelle locution désigne un champagne élaboré uniquement à partir de cépages à raisin blanc, comme le chardonnay ?
+Quelle locution désigne un champagne élaboré uniquement à partir de [[Cépages|cépages]] à raisin blanc, comme le chardonnay ?
 
 ###### Archives questions
 

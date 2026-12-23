@@ -24,6 +24,7 @@ questions:
   - En 1985, dans quel film de Robert Zemeckis un inventeur met-il au point…
 culture_g_score: 100
 culture_g_justification: "Trilogie et film cultes mondialement connus, offrant une exceptionnelle variété de questions sur le voyage temporel, les personnages, les objets et le cinéma."
+revue_claude: 2026-12-14
 ---
 ![Image de Retour vers le futur](https://upload.wikimedia.org/wikipedia/commons/3/3e/Horloge_retour_vers_le_futur_cropped.jpg)
 
@@ -33,7 +34,7 @@ Dans quel film de [[Robert Zemeckis]] de 1985 un jeune homme nommé [[Marty McFl
 
 Quel film de science-fiction culte, sorti en 1985, a été suivi de deux suites en 1989 et 1990, formant une trilogie célèbre ?
 
-Quel long-métrage a introduit le concept de modification du passé grâce à l'utilisation d'un almanach sportif voyageant à bord d'une voiture emblématique ?
+Quel film de 1985 envoie Marty en 1955 à bord d'une [[DeLorean DMC-12]] transformée par le docteur [[Emmett Brown]] ?
 
 ###### Description
 
@@ -43,4 +44,6 @@ Il met en vedette [[Michael J. Fox]] dans le rôle de [[Marty McFly]], un adoles
 
 Le film est le premier d'une trilogie, dont les deux autres volets sont sortis en 1989 et 1990, poursuivant les aventures temporelles de Marty et Doc. La musique emblématique du film, composée par [[Alan Silvestri]], contribue à son statut de classique intemporel du cinéma.
 
+###### Archives questions
 
+Quel long-métrage a introduit le concept de modification du passé grâce à l'utilisation d'un almanach sportif voyageant à bord d'une voiture emblématique ? <!-- cm003 remplacée 2026-11-23 -->

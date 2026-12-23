@@ -54,3 +54,5 @@ Dans quelle pièce de [[Jean Racine]] jouée pour la première fois en 1872, [[S
 Quelle célèbre actrice française du XIXème siècle a été surnommée "[[The Divine Sarah]]" et a connu un immense succès sur scène à [[Paris]] et à l'étranger, notamment aux [[États-Unis]], jusqu'à sa mort en 1923 ? <!-- cm003 remplacée 2026-11-23 -->
 
 En 1880, quelle comédienne a choqué le public en jouant le rôle principal masculin dans [[Hamlet]] lors de sa tournée aux [[États-Unis]] alors que les femmes jouant des rôles masculins étaient peu acceptées à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
+
+Le 15 mars, quelle comédienne interprète le rôle-titre de la pièce "[[L'Aiglon]]" d'[[Edmond Rostand]], lors de sa création à Paris? <!-- fusion 2026-12-22 : reprise de « Sarah Bernhardt », doublon -->

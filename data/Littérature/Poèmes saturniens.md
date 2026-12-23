@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quel recueil de [[Paul Verlaine]], paru en 1866, contient « Mon rêve familier » et « Chanson d'automne » ?
+Quel recueil de [[Paul Verlaine]], paru en 1866, contient « Mon rêve familier » et « [[Chanson d'automne]] » ?
 
 Quel premier recueil de [[Paul Verlaine]] a été publié à compte d'auteur chez [[Alphonse Lemerre]] en 1866 ?
 

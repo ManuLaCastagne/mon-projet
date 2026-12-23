@@ -37,7 +37,7 @@ Quel spectacle a été adapté en plusieurs langues, dont l'italien, le coréen 
 
 ###### Description
 
-La comédie musicale [[Roméo et Juliette : de la haine à l'amour]], mise en scène par [[Gérard Presgurvic]], a été présentée au public pour la première fois en l'an 2001, au Palais des Congrès de [[Paris]]. 
+La comédie musicale [[Roméo et Juliette : de la haine à l'amour]], mise en scène par [[Gérard Presgurvic]], a été présentée au public pour la première fois en l'an 2001, au [[Palais des Congrès]] de [[Paris]]. 
 
 Cette œuvre s'inspire directement de la tragédie célèbre de [[William Shakespeare]], mais lui donne une dimension moderne grâce à ses mélodies entraînantes et ses chorégraphies captivantes. 
 

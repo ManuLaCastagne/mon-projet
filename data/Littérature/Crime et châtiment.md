@@ -37,7 +37,7 @@ Quel livre traite des thèmes de la culpabilité et de l'expiation et présente 
 
 [[Crime et Châtiment]], écrit par [[Fiodor Dostoïevski]], est un roman phare de la littérature russe publié en 1866. 
 
-L'intrigue suit le personnage de [[Raskolnikov]], un ancien étudiant en droit à Saint-Pétersbourg, qui planifie et exécute l'assassinat d'une prêteuse sur gages par conviction idéologique.
+L'intrigue suit le personnage de [[Raskolnikov]], un ancien étudiant en droit à [[Saint-Pétersbourg]], qui planifie et exécute l'assassinat d'une prêteuse sur gages par conviction idéologique.
 
 Un fait étonnant à propos de ce roman est qu'il a été écrit en même temps que [[L'Idiot]], un autre chef-d'œuvre de Dostoïevski, ce qui témoigne de l'incroyable productivité et pression financière sous laquelle l'auteur travaillait.
 

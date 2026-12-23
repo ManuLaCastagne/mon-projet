@@ -26,7 +26,7 @@ Quelle plante aux fleurs de couleurs vives, de la famille des composées, tient 
 
 ###### Description
 
-Le gerbera, connu scientifiquement sous le nom de [[Gerbera jamesonii]], appartient à la famille botanique des [[Asteracées]] et est originaire principalement d'[[Afrique du Sud]]. 
+Le gerbera, connu scientifiquement sous le nom de [[Gerbera jamesonii]], appartient à la famille botanique des [[Astéracées]] et est originaire principalement d'[[Afrique du Sud]]. 
 
 Ces fleurs, souvent appréciées pour leurs couleurs vives et leur large éventail de teintes allant du jaune au rose vif, fleurissent généralement durant les saisons de printemps et d'été. 
 

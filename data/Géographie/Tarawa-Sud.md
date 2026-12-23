@@ -35,7 +35,7 @@ Quelle capitale d'un État du Pacifique englobe depuis 1972 [[Betio]], ancien ch
 
 ###### Description
 
-[[Tarawa-Sud]], capitale des [[Kiribati]], est située sur l'atoll de Tarawa dans l'océan Pacifique. Cette agglomération est particulièrement notable pour son rôle historique dans la bataille de Tarawa, qui a eu lieu en 1943 durant la Seconde Guerre mondiale. En 1979, les Kiribati ont obtenu leur indépendance, et [[Tarawa-Sud]] est devenue le centre administratif et politique de la nation. La région est également connue pour ses défis environnementaux, y compris l'élévation du niveau de la mer, qui menace l'habitat de ses habitants.
+[[Tarawa-Sud]], capitale des [[Kiribati]], est située sur l'atoll de Tarawa dans l'océan Pacifique. Cette agglomération est particulièrement notable pour son rôle historique dans la bataille de Tarawa, qui a eu lieu en 1943 durant la [[Seconde Guerre mondiale]]. En 1979, les Kiribati ont obtenu leur indépendance, et [[Tarawa-Sud]] est devenue le centre administratif et politique de la nation. La région est également connue pour ses défis environnementaux, y compris l'élévation du niveau de la mer, qui menace l'habitat de ses habitants.
 
 ###### Archives questions
 

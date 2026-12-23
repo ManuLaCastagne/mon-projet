@@ -28,11 +28,11 @@ revue_claude: 2026-12-02
 
 Quel sport de combat antique, ancêtre de la boxe anglaise, n'utilisait que les poings ?
 
-Quel sport de combat entra aux Jeux olympiques antiques en 688 av. J.-C., avec pour premier champion Onomaste de Smyrne ?
+Quel sport de combat entra aux [[Jeux Olympiques|Jeux olympiques]] antiques en 688 av. J.-C., avec pour premier champion Onomaste de Smyrne ?
 
 ###### Description
 
-Le pugilat, une forme ancienne de boxe, était un sport de combat marquant pendant les Jeux Olympiques antiques, introduit pour la première fois en [[688 avant J.-C.]]. 
+Le pugilat, une forme ancienne de boxe, était un sport de combat marquant pendant les [[Jeux Olympiques]] antiques, introduit pour la première fois en [[688 avant J.-C.]]. 
 
 Cette discipline barbare combine la technique et la brutalité, incitant parfois les combattants à subir de lourdes blessures, mais sa réputation résonne à travers les épopées mythologiques, notamment grâce à des personnages tels que [[Polydeuces]] (ou Pollux), célèbre pugiliste de la [[mythologie grecque]]. 
 

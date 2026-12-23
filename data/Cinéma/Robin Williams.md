@@ -22,6 +22,7 @@ indice_6 :
   - acteur américain
 culture_g_score: 96
 culture_g_justification: "Personnalité universellement connue grâce à la comédie, au doublage, à la télévision et à des films majeurs comme Will Hunting."
+revue_claude: 2026-12-14
 ---
 ![Image de Robin Williams](https://upload.wikimedia.org/wikipedia/commons/f/fa/Robin_Williams_1978_%28cropped%29.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Personnalité universellement connue grâce à la com�
 
 Quel acteur a prêté sa voix au personnage du [[Génie]] dans le film d'animation de [[Disney]] "[[Aladdin]]" sorti en 1992 ?
 
-Quel comédien a débuté sa carrière dans la série télévisée "[[Mork & Mindy]]", diffusée de 1978 à 1982 sur [[ABC]] ?
+Quel comédien s'est fait connaître dans la série télévisée « Mork and Mindy » ?
 
-Quel acteur a remporté l'[[Oscar du Meilleur acteur dans un second rôle]] pour sa performance dans "[[Will Hunting]]" en 1998 ?
+Quel acteur a remporté l'Oscar du meilleur acteur dans un second rôle pour sa performance dans « [[Good Will Hunting|Will Hunting]] » (1997) ?
 
 ###### Description
 
@@ -42,3 +43,9 @@ Il a gagné un [[Oscar]] du meilleur acteur dans un second rôle en 1998 pour so
 Fait étonnant, avant de se lancer dans sa carrière cinématographique, il était si brillant étudiant en sciences politiques au [[Claremont Men’s College]] qu'il a obtenu une bourse pour la célèbre [[Juilliard School]] à [[New York]], où il a étudié aux côtés de [[Christopher Reeve]]. 
 
 En 2014, l'année de son décès, il avait terminé le tournage de trois films, laissant derrière lui un héritage cinématographique impressionnant.
+
+###### Archives questions
+
+Quel comédien a débuté sa carrière dans la série télévisée "[[Mork & Mindy]]", diffusée de 1978 à 1982 sur [[ABC]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur a remporté l'[[Oscar du Meilleur acteur dans un second rôle]] pour sa performance dans "[[Will Hunting]]" en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -30,7 +30,7 @@ Quel diplomate et ancien résistant a publié en 2010 le manifeste « [[Indignez
 
 Quel résistant, déporté à Buchenwald, survécut grâce à une substitution d'identité avec un prisonnier mort du typhus ?
 
-Quel diplomate né à Berlin en 1917, naturalisé français en 1937, rejoignit les Forces françaises libres à Londres en 1941 ?
+Quel diplomate né à Berlin en 1917, naturalisé français en 1937, rejoignit les [[Forces Françaises Libres|Forces françaises libres]] à Londres en 1941 ?
 
 ###### Description
 

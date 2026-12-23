@@ -38,6 +38,9 @@ culture_g_justification: "Ville mondiale incontournable, exploitable en histoire
 Dans quelle ville se trouve la région de [[Cannaregio]], où [[Marco Polo]] serait né en 1254 ?
 
 À quelle ville associe-t-on le [[Pont des Soupirs]], construit en 1600 par [[Antonio Contin]] ? <!-- score: 9 -->
+
+Dans quelle ville italienne sert-on des ''cicchetti'' dans des bars appelés ''bacari'', par exemple dans le quartier de [[Dorsoduro]] ?
+
 ###### Description
 
 La ville de [[Venise]], située dans le nord-est de l'[[Italie]], est bâtie sur un ensemble de 118 petites îles reliées par plus de 400 ponts, un complexe uniquement accessible à pied ou en bateau. 
@@ -47,3 +50,7 @@ Contrairement à ce que l'on pourrait penser, les célèbres gondoles vénitienn
 Un fait étonnant à propos de [[Venise]] est que le [[Pont du Rialto]], l'un des quatre ponts traversant le [[Grand Canal]], a été le seul pont à enjamber ce canal jusqu'en 1854, lorsqu'il a été rejoint par le [[Pont de l'Académie]]. 
 
 De manière fascinante, [[Venise]] a également été l'une des premières villes à utiliser le dispositif de numérotation de maisons de manière systématique dès 1786, ce qui facilite grandement les livraisons en gondole.
+
+###### Archives questions
+
+Dans quelle ville italienne sert-on, notamment dans le quartier de [[Dorsoduro]], des amuse-bouches appelés "[[cichetti]]", dans des bars dits "[[bacari]]"? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,6 +39,6 @@ Qui a remporté le [[Grammy Award]] de la [[révélation de l’année]] en 2019
 
 Elle a fait ses débuts dans l'industrie musicale avec son premier album éponyme en 2017, qui comprenait des tubes tels que « New Rules » et « IDGAF ». 
 
-Un fait étonnant à propos de [[Dua Lipa]] est qu'elle a remporté le Grammy Award du meilleur nouvel artiste en 2019, une victoire qui a contribué à sa reconnaissance mondiale rapide. 
+Un fait étonnant à propos de [[Dua Lipa]] est qu'elle a remporté le [[Grammy Award]] du meilleur nouvel artiste en 2019, une victoire qui a contribué à sa reconnaissance mondiale rapide. 
 
 En 2020, elle a sorti son deuxième album studio « Future Nostalgia », qui a reçu des éloges critiques et a inclus le hit « Don't Start Now », consolidant sa place en tant que superstar mondiale.

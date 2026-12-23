@@ -27,6 +27,7 @@ questions:
  - Fleuve long de 657km, dont le nom signifie "grand fleuve" en arabe, mon bassin s'étend sur 58 000km2.  Bordé sur l'une de mes rives par le parc national de Donana, classé en 94 au patrimoine mondial de l'Unesco, je nais dans la Sierra de Cazorla. Irriguant l'Andalousie...
 culture_g_score: 60
 culture_g_justification: "Fleuve majeur de l’Andalousie, utile pour des questions sur Séville, l’Espagne méridionale, l’Antiquité et la géographie fluviale."
+revue_claude: 2026-12-18
 ---
 ![Image de Guadalquivir](https://upload.wikimedia.org/wikipedia/commons/7/73/Guadalquivir-Seville-February-2011.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Fleuve majeur de l’Andalousie, utile pour des questi
 
 Quel fleuve traverse la ville de [[Séville]], célèbre pour sa cathédrale et son quartier historique, constituant une voie fluviale importante dans le sud de l'[[Espagne]] ?
 
-Quel est le nom du fleuve espagnol qui a été mentionné dans les récits de voyage des explorateurs lors d'expéditions maritimes au cours du XVIe siècle, témoignant de l'activité marchande à l'époque ?
+Quel fleuve, appelé Tartessos puis Baetis, tire son nom actuel de l'arabe « le grand fleuve » ?
 
-Quelle voie navigable, essentielle pour l'[[Andalousie]], est associée historiquement à la ville romaine d'[[Italica]], traversant la région depuis l'Antiquité ?
+Quel fleuve, le seul grand fleuve d'Espagne vraiment navigable, se jette dans l'Atlantique à [[Sanlúcar de Barrameda]] ?
 
 ###### Description
 
@@ -48,3 +49,9 @@ Il prend sa source à [[Cañada de las Fuentes]], près de [[Quesada]] dans les 
 Fait remarquable, le Guadalquivir est navigable jusqu'à [[Séville]], faisant de cette ville le seul port fluvial important d'Espagne, une caractéristique exploitée dès l'[[Époque Romaine]], notamment en 206 avant J.C., sous l'Empire de [[César Auguste]]. 
 
 De manière surprenante, le Guadalquivir est le seul fleuve en Andalousie assez profond pour avoir accueilli des galions du [[Nouvel Âge des Grandes Découvertes]], notamment lors des départs vers le [[Nouveau Monde]].
+
+###### Archives questions
+
+Quel est le nom du fleuve espagnol qui a été mentionné dans les récits de voyage des explorateurs lors d'expéditions maritimes au cours du XVIe siècle, témoignant de l'activité marchande à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle voie navigable, essentielle pour l'[[Andalousie]], est associée historiquement à la ville romaine d'[[Italica]], traversant la région depuis l'Antiquité ? <!-- cm003 remplacée 2026-11-23 -->

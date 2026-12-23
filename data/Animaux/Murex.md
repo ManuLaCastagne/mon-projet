@@ -23,7 +23,7 @@ culture_g_justification: "Genre de mollusques surtout intéressant par son lien 
 
 Quel genre de gastéropode marin à pointes a été étudié par [[Aristote]] en 350 av. J.-C. pour sa capacité à produire une sécrétion de couleur violette, utilisée comme une teinture précieuse ? <!-- score: 4 -->
 
-Quel mollusque a inspiré un colorant célèbre qui était utilisé par les rois et empereurs romains, connu sous le nom de pourpre de [[Tyr]], et obtenu à partir d'un procédé développé il y a plus de 3 000 ans ?
+Quel mollusque a inspiré un colorant célèbre qui était utilisé par les rois et [[Empereurs romains|empereurs romains]], connu sous le nom de pourpre de [[Tyr]], et obtenu à partir d'un procédé développé il y a plus de 3 000 ans ?
 
 ###### Description
 

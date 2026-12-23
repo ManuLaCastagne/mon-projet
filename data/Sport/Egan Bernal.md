@@ -41,4 +41,4 @@ Il est devenu le premier Colombien et le plus jeune vainqueur en 110 ans à remp
 
 Un fait peu connu est qu'avant de se consacrer au cyclisme sur route, [[Bernal]] a commencé sa carrière sportive en cyclisme VTT, remportant même le championnat national colombien en 2014.
 
-En 2021, [[Egan Bernal]] a également décroché la victoire au [[Giro d'Italia]], devenant ainsi le troisième plus jeune coureur à remporter ce prestigieux titre depuis la Seconde Guerre mondiale.
+En 2021, [[Egan Bernal]] a également décroché la victoire au [[Giro d'Italia]], devenant ainsi le troisième plus jeune coureur à remporter ce prestigieux titre depuis la [[Seconde Guerre mondiale]].

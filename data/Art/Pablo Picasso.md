@@ -28,7 +28,7 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Picasso est une figure universelle, exploitable en cubisme, peinture, guerre, biographies, périodes artistiques et culture du XXe siècle."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-23
 ---
 
 ![Image de Pablo Picasso](https://upload.wikimedia.org/wikipedia/commons/b/b8/Portrait_de_Picasso%2C_1908.jpg)
@@ -37,7 +37,7 @@ revue_claude: 2026-11-25
 
 Quel peintre espagnol est considéré, avec [[Georges Braque]], comme l'un des fondateurs du [[cubisme]] ?
 
-Quel artiste a réalisé en 1937 une œuvre pour le [[pavillon espagnol]] de l'[[Exposition internationale]] à [[Paris]], représentant les horreurs de la [[Guerre civile espagnole]] ? <!-- score: 8 -->
+Quel artiste peint en 1937 « [[Guernica (Picasso)|Guernica]] », représentation du bombardement du 26 avril 1937 pendant la [[guerre d'Espagne]] ?
 
 Quel peintre a eu une période de création artistique appelée la [[période bleue]], qui a duré de 1901 à 1904 ?
 
@@ -54,6 +54,8 @@ Il est également connu pour avoir produit environ 50,000 œuvres au cours de sa
 ###### Archives questions
 
 En quelle année [[Pablo Picasso]] a-t-il co-fondé le mouvement artistique du [[cubisme]] avec [[Georges Braque]] ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel artiste a réalisé en 1937 une œuvre pour le [[pavillon espagnol]] de l'[[Exposition internationale]] à [[Paris]], représentant les horreurs de la [[Guerre civile espagnole]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

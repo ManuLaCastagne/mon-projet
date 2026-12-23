@@ -22,16 +22,17 @@ questions:
  - Quelle mannequin d'origine tchécoslovaque, ayant étudié la médecine, participe depuis plusieurs années aux campagnes de la Croix-Rouge ?
 culture_g_score: 64
 culture_g_justification: "Personnalité médiatique connue reliant mannequinat, télévision et vie publique, mais sans importance culturelle majeure."
+revue_claude: 2026-12-22
 ---
 ![Image de Adriana Karembeu](https://upload.wikimedia.org/wikipedia/commons/9/9e/Adriana_Sklenarikova_Karembeu_NRJ_Music_Awards_2012_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel mannequin d'origine slovaque a coanimé l'émission [[Les Pouvoirs extraordinaires du corps humain]] avec [[Michel Cymes]] depuis [[France]] 2012 ?
+Quelle mannequin d'origine slovaque coanime en 2012 « [[Les Pouvoirs extraordinaires du corps humain]] » avec [[Michel Cymes]] sur [[France 2]] ?
 
-Quelle personnalité télévisuelle née en [[Slovaquie]] détient le record pour les plus longues jambes chez les mannequins femmes dans le [[Livre Guinness des records]] en [[1998]] ?
+Quelle mannequin née en 1971 à Brezno, en Tchécoslovaquie, aide en 2000 la [[Croix-Rouge française]] dans sa campagne « Des gestes qui sauvent » ?
 
-Qui a incarné le rôle d'[[Andrea]] dans la série française [[Section de recherches]] diffusée sur [[TF1]] de [[2006]] à [[2015]] ?
+Quelle mannequin et animatrice slovaque présente en 2012 sur [[M6]] un docu-réalité sur la vie de couple ?
 
 ###### Description
 
@@ -41,4 +42,12 @@ Née le 17 septembre 1971 à [[Brevnov]] en [[Tchécoslovaquie]], elle a commenc
 
 En 1998, elle a épousé le célèbre footballeur [[Christian Karembeu]], ce qui l'a propulsée au-devant de la scène médiatique. 
 
-Adriana a également participé à l'émission "Danse avec les stars" en 2011, illustrant sa polyvalence et son charisme à travers différents formats télévisés.
+Adriana a également participé à l'émission "[[Danse avec les stars]]" en 2011, illustrant sa polyvalence et son charisme à travers différents formats télévisés.
+
+###### Archives questions
+
+Quel mannequin d'origine slovaque a coanimé l'émission [[Les Pouvoirs extraordinaires du corps humain]] avec [[Michel Cymes]] depuis [[France]] 2012 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle personnalité télévisuelle née en [[Slovaquie]] détient le record pour les plus longues jambes chez les mannequins femmes dans le [[Livre Guinness des records]] en [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a incarné le rôle d'[[Andrea]] dans la série française [[Section de recherches]] diffusée sur [[TF1]] de [[2006]] à [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->

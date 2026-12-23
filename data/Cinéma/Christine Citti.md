@@ -36,7 +36,7 @@ Quelle actrice joue Annie Jouvet dans « [[Je suis heureux que ma mère soit viv
 
 ###### Description
 
-[[Christine Citti]] est une actrice française talentueuse dont la carrière au cinéma a débuté dans les années 1980. Elle a été particulièrement remarquée pour son rôle dans le film de 1991, [[Tout le monde n'a pas eu la chance d'avoir des parents communistes]], réalisé par [[Jean-Jacques Zilbermann]]. En 1994, elle a également joué dans le film acclamé [[La Reine Margot]], du réalisateur [[Patrice Chéreau]], qui a remporté le Prix du Jury au Festival de Cannes la même année. [[Christine Citti]] a aussi collaboré avec d'éminents réalisateurs tels que [[Claude Miller]] et [[Cédric Klapisch]], enrichissant ainsi sa filmographie variée et respectée.
+[[Christine Citti]] est une actrice française talentueuse dont la carrière au cinéma a débuté dans les années 1980. Elle a été particulièrement remarquée pour son rôle dans le film de 1991, [[Tout le monde n'a pas eu la chance d'avoir des parents communistes]], réalisé par [[Jean-Jacques Zilbermann]]. En 1994, elle a également joué dans le film acclamé [[La Reine Margot]], du réalisateur [[Patrice Chéreau]], qui a remporté le Prix du Jury au [[Festival de Cannes]] la même année. [[Christine Citti]] a aussi collaboré avec d'éminents réalisateurs tels que [[Claude Miller]] et [[Cédric Klapisch]], enrichissant ainsi sa filmographie variée et respectée.
 
 ###### Archives questions
 

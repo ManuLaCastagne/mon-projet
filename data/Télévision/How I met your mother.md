@@ -21,12 +21,13 @@ indice_6 :
   - Lily Aldrin
 culture_g_score: 76
 culture_g_justification: "Sitcom très populaire, facilement mobilisable grâce à ses personnages, sa narration, ses lieux, ses expressions cultes et sa longue diffusion."
+revue_claude: 2026-12-21
 ---
 ![Image de How I met your mother](https://upload.wikimedia.org/wikipedia/commons/4/44/How_I_Met_Your_Mother_cast.jpg)
 
 ###### Questions
 
-Quelle série a popularisé la phrase "It's going to be legen... wait for it... dary!", souvent utilisée par le personnage [[Barney Stinson]] depuis sa diffusion en 2005 ?
+Quelle sitcom créée par [[Carter Bays]] et Craig Thomas est diffusée sur CBS de 2005 à 2014 ?
 
 Quelle série télévisée américaine présente un narrateur en voix off, [[Ted Mosby]], racontant à ses enfants l'histoire de sa rencontre avec leur mère, un concept qui a débuté en 2005 et s'est terminé en 2014 ?
 
@@ -41,3 +42,7 @@ Se déroulant à [[New York]], elle raconte les aventures de [[Ted Mosby]] et se
 Un fait étonnant : l'actrice [[Lyndsy Fonseca]], qui incarne la fille de [[Ted Mosby]], a dû tourner toutes ses scènes pour toutes les saisons dès le début, afin d'éviter qu'elle ne vieillisse au fil du temps des tournages, la rendant l'une des révélations les mieux gardées. 
 
 La série est connue pour ses répliques mémorables, telles que celle de [[Barney Stinson]], célèbre pour son "It's gonna be legen—wait for it—dary!", contribuant à son statut culte auprès des fans.
+
+###### Archives questions
+
+Quelle série a popularisé la phrase "It's going to be legen... wait for it... dary!", souvent utilisée par le personnage [[Barney Stinson]] depuis sa diffusion en 2005 ? <!-- cm003 remplacée 2026-11-23 -->

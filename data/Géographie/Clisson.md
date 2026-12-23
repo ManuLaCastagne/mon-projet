@@ -23,6 +23,7 @@ indice_6 :
   - Vallée de la Loire
 culture_g_score: 40
 culture_g_justification: "Commune surtout connue des amateurs de musique pour le Hellfest, avec quelques repères géographiques et patrimoniaux."
+revue_claude: 2026-12-19
 ---
 
 
@@ -30,7 +31,7 @@ culture_g_justification: "Commune surtout connue des amateurs de musique pour le
 
 ###### Questions
 
-Quel territoire en [[Loire-Atlantique]] est desservi par les [[TER Pays de la Loire]] et se situe à environ 27 km au sud-est de [[Nantes]] et héberge le Hellfest ? <!-- score: 5 -->
+Quelle commune de [[Loire-Atlantique]] accueille le [[Hellfest]], organisé chaque année depuis 2006 ?
 ###### Description
 
 [[Clisson]] est une commune française située dans le département de la [[Loire-Atlantique]] en [[Pays de la Loire]], célèbre pour son architecture de style italien. 
@@ -40,3 +41,7 @@ Une particularité étonnante est que [[Clisson]] accueille depuis 2006 le [[Hel
 La ville voisine de [[Nantes]], qui est également la préfecture du département, est le lieu de naissance de l'écrivain [[Jules Verne]]. 
 
 En 1793, pendant la [[guerre de Vendée]], [[Clisson]] a été largement détruite par les colonnes infernales lors de la contre-révolution française.
+
+###### Archives questions
+
+Quel territoire en [[Loire-Atlantique]] est desservi par les [[TER Pays de la Loire]] et se situe à environ 27 km au sud-est de [[Nantes]] et héberge le Hellfest ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

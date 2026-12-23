@@ -27,7 +27,7 @@ culture_g_justification: "Lieu central du christianisme et des croisades, le Sai
 
 ###### Questions
 
-Quel est le nom de l'église dans laquelle [[Hélène]], mère de [[Constantin le Grand]], aurait découvert la [[Croix]] en [[326]] ?
+Quel est le nom de l'église dans laquelle [[Hélène (impératrice)|Hélène]], mère de [[Constantin le Grand]], aurait découvert la [[Croix]] en [[326]] ?
 
 Quel est le site sacré situé à l'intérieur de l'enceinte de la [[Vieille Ville de Jérusalem]] qui est considéré comme le lieu de la crucifixion et de l'inhumation de [[Jésus]] ?
 

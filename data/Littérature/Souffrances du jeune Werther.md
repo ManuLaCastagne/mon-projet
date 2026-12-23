@@ -32,7 +32,7 @@ revue_claude: 2026-12-04
 
 Dans quel roman de [[Johann Wolfgang von Goethe]], paru en 1774, le héros s'éprend-il de [[Charlotte]], déjà promise à un autre ?
 
-Quel roman épistolaire, œuvre majeure du [[Sturm und Drang]], fut publié anonymement à la foire de Leipzig en 1774 ?
+Quel roman épistolaire, œuvre majeure du [[Sturm und Drang]], fut publié anonymement à la foire de [[Leipzig]] en 1774 ?
 
 ###### Description
 

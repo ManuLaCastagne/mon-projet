@@ -22,7 +22,8 @@ questions:
  - En 1992, quel skieur a remporté la première médaille d'or du ski acrobatique français dans les bosses ?
 culture_g_score: 57
 culture_g_justification: "Champion olympique français emblématique du ski de bosses, il fournit quelques questions classiques sur Albertville et le ski acrobatique."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-21
+actualite: 2025
 ---
 ![Image de Edgar Grospiron](https://upload.wikimedia.org/wikipedia/commons/b/bc/FIS_Moguls_World_Cup_2015_Finals_-_Meg%C3%A8ve_-_20150315_-_Edgar_Grospiron_1.jpg)
 
@@ -38,7 +39,7 @@ Quel skieur français a remporté le classement général de la Coupe du monde d
 
 [[Edgar Grospiron]] est un champion de ski acrobatique français, né le 17 mars 1969 à [[Le Bourg-Saint-Maurice]]. 
 
-Il a remporté la première médaille d'or olympique de l'histoire du ski de bosses aux Jeux olympiques d'hiver de [[Albertville]] en 1992. 
+Il a remporté la première médaille d'or olympique de l'histoire du ski de bosses aux [[Jeux olympiques d'hiver]] de [[Albertville]] en 1992. 
 
 En plus de ses exploits olympiques, [[Edgar Grospiron]] a été couronné à trois reprises champion du monde de ski de bosses, en 1989, 1991 et 1995. 
 

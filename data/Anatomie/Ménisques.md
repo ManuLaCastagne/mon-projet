@@ -5,5 +5,5 @@ culture_g_justification: "Structure du genou bien connue et régulièrement évo
 
 ###### Questions 
 
-Quels disques articulaires du genou formant des coussinets aident les gros os à amortir les chocs ?
+Quels disques articulaires du genou formant des coussinets aident les gros [[os]] à amortir les chocs ?
 

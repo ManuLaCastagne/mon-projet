@@ -22,7 +22,7 @@ culture_g_justification: "Comédie musicale surtout connue pour le rôle de Hugh
 creation: cm033
 revue_claude: 2026-12-07
 ---
-
+![[Pasted image 20261208134023.png]]
 ###### Questions
 
 Quelle comédie musicale juke-box australienne, créée en 1998, est construite sur les chansons de [[Peter Allen]] ?

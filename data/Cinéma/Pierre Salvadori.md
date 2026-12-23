@@ -38,7 +38,7 @@ Quel réalisateur signe en 1993 son premier long métrage, « [[Cible émouvante
 
 ###### Description
 
-[[Pierre Salvadori]] est un réalisateur et scénariste français reconnu pour son approche unique de la comédie. Il a fait ses débuts dans le cinéma avec le film [[Cible émouvante]], sorti en 1993, qui a tout de suite attiré l'attention du public et de la critique. En 2006, il a rencontré un nouveau succès avec [[Hors de prix]], une comédie romantique mettant en vedette l'actrice [[Audrey Tautou]]. Plus récemment, en 2018, son film [[En liberté !]] a été sélectionné pour la Quinzaine des réalisateurs au Festival de Cannes, renforçant sa réputation de maître de la comédie contemporaine.
+[[Pierre Salvadori]] est un réalisateur et scénariste français reconnu pour son approche unique de la comédie. Il a fait ses débuts dans le cinéma avec le film [[Cible émouvante]], sorti en 1993, qui a tout de suite attiré l'attention du public et de la critique. En 2006, il a rencontré un nouveau succès avec [[Hors de prix]], une comédie romantique mettant en vedette l'actrice [[Audrey Tautou]]. Plus récemment, en 2018, son film [[En liberté !]] a été sélectionné pour la Quinzaine des réalisateurs au [[Festival de Cannes]], renforçant sa réputation de maître de la comédie contemporaine.
 
 ###### Archives questions
 

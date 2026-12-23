@@ -40,7 +40,7 @@ Le groupe [[Brigitte]] est un duo féminin français composé des chanteuses [[S
 
 Elles ont connu un succès fulgurant avec leur premier album "Et vous, tu m'aimes ?" sorti en 2011, devenu disque de platine. 
 
-Fait étonnant, avant Brigitte, [[Aurélie Saada]] a joué dans le film français de Luc Besson "Arthur et les Minimoys" en 2006, mais en tant qu'actrice sous le nom d'Aurélie Aster. 
+Fait étonnant, avant Brigitte, [[Aurélie Saada]] a joué dans le film français de [[Luc Besson]] "Arthur et les Minimoys" en 2006, mais en tant qu'actrice sous le nom d'Aurélie Aster. 
 
 Par ailleurs, le duo est particulièrement connu pour sa reprise acoustique de "Ma Benz" de [[Suprême NTM]], qui a contribué à leur notoriété.
 

@@ -37,7 +37,7 @@ Quel plongeur a dévoilé sa séropositivité lors des [[Jeux olympiques]] de [[
 
 [[Greg Louganis]], un plongeur américain légendaire, est né le 29 janvier 1960 à [[El Cajon]], en Californie. 
 
-Il s'est illustré aux Jeux olympiques de [[Los Angeles]] en 1984 et de [[Séoul]] en 1988, où il a remporté deux médailles d'or lors de chaque édition, réalisant ainsi un doublé historique au tremplin et à la plateforme. 
+Il s'est illustré aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]] en 1984 et de [[Séoul]] en 1988, où il a remporté deux médailles d'or lors de chaque édition, réalisant ainsi un doublé historique au tremplin et à la plateforme. 
 
 Un fait étonnant sur [[Greg Louganis]] est qu'il a remporté le titre de plongeur de l'année de l'[[American USOC]] en 1986, mais peu de gens savent qu'il dansait aussi particulièrement bien et a failli poursuivre une carrière en danse professionnelle. 
 

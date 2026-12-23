@@ -30,13 +30,13 @@ revue_claude: 2026-12-02
 
 Quelle athlète a offert à l'[[Algérie]] son premier titre olympique, sur 1 500 mètres aux Jeux de [[Barcelone]] en 1992 ?
 
-Quelle coureuse algérienne a été championne du monde du 1 500 mètres à [[Tokyo]] en 1991 puis à Göteborg en 1995 ?
+Quelle coureuse algérienne a été championne du monde du 1 500 mètres à [[Tokyo]] en 1991 puis à [[Göteborg]] en 1995 ?
 
 ###### Description
 
 [[Hassiba Boulmerka]] est une athlète algérienne née le 10 juillet 1968 à [[Constantine]], en Algérie. 
 
-Elle est célèbre pour être la première femme arabe à remporter une médaille d'or olympique en athlétisme, exploit qu'elle a réalisé lors des [[Jeux olympiques]] d'[[été de 1992]] à [[Barcelone]] en gagnant le 1500 mètres. 
+Elle est célèbre pour être la [[première femme]] arabe à remporter une médaille d'or olympique en athlétisme, exploit qu'elle a réalisé lors des [[Jeux olympiques]] d'[[été de 1992]] à [[Barcelone]] en gagnant le 1500 mètres. 
 
 Un fait étonnant est que sa victoire a suscité une immense controverse dans son pays, car elle courait en short, un choix vestimentaire qui était alors critiqué par certains cercles conservateurs. 
 

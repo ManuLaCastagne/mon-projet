@@ -26,7 +26,8 @@ culture_g_score: 73
 culture_g_justification: "Personnage emblématique du Cinquième Élément, rentable pour Luc Besson, Milla Jovovich et la science-fiction française, mais limité à une œuvre."
 revue_claude: 2026-11-24
 ---
-![Image de Leeloo](https://upload.wikimedia.org/wikipedia/commons/d/df/Stone_of_the_Fifth_Element.jpg)
+![Image de Leeloo](https://upload.wikimedia.org/wikipedia/commons/9/94/Leeloo_cosplay.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/df/Stone_of_the_Fifth_Element.jpg -->
 
 ###### Questions
 

@@ -7,5 +7,5 @@ culture_g_justification: "Anomalie osseuse très spécialisée, essentiellement 
 ---
 ###### Questions 
 
-Quels petits os surnuméraires, engrenés dans les sutures du crâne, doivent leur nom à un médecin danois qui les a décrits au [[XVIe]] siècle ?
+Quels petits [[os]] surnuméraires, engrenés dans les sutures du crâne, doivent leur nom à un médecin danois qui les a décrits au [[XVIe]] siècle ?
 

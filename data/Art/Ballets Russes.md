@@ -25,6 +25,7 @@ questions:
  - Troupe de danseurs fondée par Diaghilev et dont firent partie Anna Pavlova, Serge Lifar et Vaslav Nijinski...
 culture_g_score: 88
 culture_g_justification: "Les Ballets russes relient danse, musique, peinture, mode et avant-garde grâce à Diaghilev et à de nombreuses collaborations célèbres."
+revue_claude: 2026-12-23
 ---
 
 ![Image de Ballets Russes](https://upload.wikimedia.org/wikipedia/commons/8/8a/Daphnis_et_Chloe-_Pirates.png)
@@ -35,7 +36,7 @@ Quel collectif artistique, dirigé par [[Sergueï Diaghilev]], a révolutionné 
 
 Quelle compagnie de danse a collaboré avec des artistes tels que [[Pablo Picasso]], [[Igor Stravinsky]] et [[Coco Chanel]] pour produire des spectacles novateurs au début du XXe siècle ? <!-- score: 4 -->
 
-Quel ensemble de danseurs a contribué à introduire la musique de [[Claude Debussy]] dans le répertoire de ballet avec l'œuvre [[Prélude à l'après-midi d'un faune]] en 1912 ?
+Quelle compagnie crée en 1912 « [[L'Après-midi d'un faune (ballet)|L'Après-midi d'un faune]] », chorégraphié par [[Vaslav Nijinski|Vaslav Nijinsky]] sur une musique de [[Claude Debussy]] ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Les productions innovantes de [[Ballets Russes]], qui ont révolutionné l'art d
 Un fait étonnant est que le ballet "Le Sacre du printemps", présenté pour la première fois en 1913 par la compagnie, a provoqué un tel scandale à sa première qu'il a mené à une émeute dans le public. 
 
 [[Les Ballets Russes]], bien qu'ils aient été dissous en 1929 après la mort de [[Serge Diaghilev]], continuent d'influencer le ballet classique et moderne à travers le monde aujourd'hui.
+
+###### Archives questions
+
+Quel ensemble de danseurs a contribué à introduire la musique de [[Claude Debussy]] dans le répertoire de ballet avec l'œuvre [[Prélude à l'après-midi d'un faune]] en 1912 ? <!-- cm003 remplacée 2026-11-23 -->

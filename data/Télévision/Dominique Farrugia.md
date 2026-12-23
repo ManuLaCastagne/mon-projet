@@ -36,7 +36,7 @@ Quel humoriste né à [[Vichy]] en 1962 a réalisé [[L'amour, c'est mieux à de
 
 ###### Description
 
-[[Dominique Farrugia]] est un humoriste, acteur, scénariste, réalisateur et producteur de télévision français né le 2 septembre 1962. Il est l'un des membres fondateurs du groupe d'humoristes [[Les Nuls]], qui a marqué les années 1990 avec des émissions phares sur [[Canal+]] telles que "Nulle part ailleurs". Fait étonnant et peu connu, [[Dominique Farrugia]] a fait ses débuts dans l'audiovisuel en 1987 comme assistant de production, gravissant rapidement les échelons pour devenir directeur des programmes de [[Canal+]] en 2002, une progression rarement aussi rapide dans l'industrie télévisuelle. En 1994, il réalise son premier film, "Delphine 1, Yvan 0", mettant en avant son talent multifacette dans le monde du spectacle.
+[[Dominique Farrugia]] est un humoriste, acteur, scénariste, réalisateur et producteur de télévision français né le 2 septembre 1962. Il est l'un des membres fondateurs du groupe d'humoristes [[Les Nuls]], qui a marqué les années 1990 avec des émissions phares sur [[Canal+]] telles que "[[Nulle Part Ailleurs|Nulle part ailleurs]]". Fait étonnant et peu connu, [[Dominique Farrugia]] a fait ses débuts dans l'audiovisuel en 1987 comme assistant de production, gravissant rapidement les échelons pour devenir directeur des programmes de [[Canal+]] en 2002, une progression rarement aussi rapide dans l'industrie télévisuelle. En 1994, il réalise son premier film, "Delphine 1, Yvan 0", mettant en avant son talent multifacette dans le monde du spectacle.
 
 ###### Archives questions
 

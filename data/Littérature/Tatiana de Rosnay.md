@@ -27,7 +27,7 @@ culture_g_justification: "Romancière contemporaine associée à un best-seller 
 
 ###### Questions
 
-En 2021, quelle romancière publie "[[Célestine du Bac]]", une dizaine d'années après la parution de "Elle s'appelait Sarah"?
+En 2021, quelle romancière publie "[[Célestine du Bac]]", une dizaine d'années après la parution de "[[Elle s'appelait Sarah]]"?
 
 Quel auteur a écrit le roman à succès "[[Elle s'appelait Sarah]]" publié en 2006 ?
 

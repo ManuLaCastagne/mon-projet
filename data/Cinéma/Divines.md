@@ -24,17 +24,22 @@ questions:
  - En 2016, quel film d'Houda Benyamina, ayant pour cadre la banlieue parisienne, met en scène la jeune Dounia et son amie Maimouna?
 culture_g_score: 60
 culture_g_justification: "Film français primé à Cannes et aux César, utile pour le cinéma social et Houda Benyamina, mais encore relativement récent."
+revue_claude: 2026-12-16
 ---
 ![Image de Divines](https://upload.wikimedia.org/wikipedia/commons/2/24/C%C3%A9sars_2017_9.jpg)
 
 ###### Questions
 
-Quel film réalisé par [[Houda Benyamina]] a remporté la [[Caméra d'or]] au Festival de Cannes en 2016 ?
+Quel film réalisé par [[Houda Benyamina]] a remporté la [[Caméra d'or]] au [[Festival de Cannes]] en 2016 ?
 
 Dans quel film sorti en 2016 retrouve-t-on les actrices [[Oulaya Amamra]] et [[Déborah Lukumuena]] jouant des rôles principaux de jeunes femmes issues d'un milieu défavorisé ?
 
-Quel film a été diffusé sur [[Netflix]] après avoir remporté le [[Prix Lumière]] de l'espoir en 2016 ?
+Quel film de 2016, présenté à la [[Quinzaine des réalisateurs]], reçoit en 2017 le [[César du meilleur premier film]] ?
 
 ###### Description
 
-[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. Le film a été récompensé par la [[Caméra d'or]] au Festival de Cannes la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.
+[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. Le film a été récompensé par la [[Caméra d'or]] au [[Festival de Cannes]] la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.
+
+###### Archives questions
+
+Quel film a été diffusé sur [[Netflix]] après avoir remporté le [[Prix Lumière]] de l'espoir en 2016 ? <!-- cm003 remplacée 2026-11-23 -->

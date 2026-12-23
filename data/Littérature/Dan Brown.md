@@ -24,6 +24,7 @@ questions:
  - Créateur du personnage de Robert Langdon et auteur de 6 romans dont 3, "Anges et Démons", "Inferno" et "Da Vinci Code" ont été adaptés au cinéma, je suis...
 culture_g_score: 76
 culture_g_justification: "Auteur de best-sellers mondiaux très présents dans les quiz grâce à Da Vinci Code, ses intrigues, ses adaptations et ses controverses historiques, malgré une importance littéraire modérée."
+revue_claude: 2026-12-10
 ---
 ![Image de Dan Brown](https://upload.wikimedia.org/wikipedia/commons/e/eb/Dan_Brown%2C_2006.jpg)
 
@@ -31,9 +32,7 @@ culture_g_justification: "Auteur de best-sellers mondiaux très présents dans l
 
 Quel auteur a publié le best-seller [[The Da Vinci Code]] en 2003 ? 
 
-Quel écrivain célèbre pour ses thrillers, notamment [[Angels & Demons]], est né en 1964 à [[Exeter]], [[New Hampshire]] ? 
-
-Quel romancier a enseigné l'anglais à l'[[Université Phillips Exeter]] avant de devenir un auteur à succès mondial ?
+Quel romancier américain, auteur d'« Anges et Démons », est né en 1964 à Exeter, dans le New Hampshire ?
 
 ###### Description
 
@@ -44,3 +43,9 @@ Son ouvrage le plus connu, [[Da Vinci Code]], publié en 2003, a été traduit e
 Peu de gens savent que [[Dan Brown]] a commencé sa carrière en tant que professeur d'anglais et compositeur de musique pop avant de se consacrer entièrement à l'écriture. 
 
 Un fait étonnant est que son roman [[Inferno]], paru en 2013, a été simultanément publié dans plus de 10 pays, ce qui est un exploit rare dans le monde littéraire.
+
+###### Archives questions
+
+Quel écrivain célèbre pour ses thrillers, notamment [[Angels & Demons]], est né en 1964 à [[Exeter]], [[New Hampshire]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel romancier a enseigné l'anglais à l'[[Université Phillips Exeter]] avant de devenir un auteur à succès mondial ? <!-- cm003 archivée 2026-11-23 -->

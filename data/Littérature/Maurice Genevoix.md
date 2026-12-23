@@ -23,6 +23,7 @@ questions:
   - Evoquant mon expérience des tranchées dans les 5 volumes de "Ceux de 14", j'ai également publié "Forêt voisine", "Tendre bestiaire" et "Raboliot", couronné du Goncourt en 1925...
 culture_g_score: 80
 culture_g_justification: "Écrivain associé à la Première Guerre mondiale, au prix Goncourt, à l’Académie française et à son entrée récente au Panthéon."
+revue_claude: 2026-12-20
 ---
 ![Image de Maurice Genevoix](https://upload.wikimedia.org/wikipedia/commons/7/77/Maurice_Genevoix_072.jpg)
 
@@ -36,7 +37,7 @@ Quel écrivain a été honoré par la France en 2020 pour ses œuvres littérair
 
 ###### Description
 
-[[Maurice Genevoix]] est un écrivain français reconnu notamment pour son œuvre monumentale sur la Première Guerre mondiale intitulée "Ceux de 14", publiée initialement en 1949 sous forme d'une compilation de cinq volumes. 
+[[Maurice Genevoix]] est un écrivain français reconnu notamment pour son œuvre monumentale sur la [[Première Guerre mondiale]] intitulée "Ceux de 14", publiée initialement en 1949 sous forme d'une compilation de cinq volumes. 
 
 Né le 29 novembre 1890 à Decize, il s'est illustré par son style descriptif captivant et son engagement à retranscrire avec authenticité les horreurs et les espoirs des poilus.
 

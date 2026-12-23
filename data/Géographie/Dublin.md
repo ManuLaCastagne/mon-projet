@@ -32,7 +32,7 @@ culture_g_justification: "Capitale européenne classique, Dublin est interrogée
 ![[Carte_Dublin.png]]
 ###### Questions
 
-Quelle est la première ville au monde à avoir utilisé des numéros de téléphone pour indiquer les étages de ses immeubles, innovation adoptée en 1880 ?
+Quelle est la première ville au monde à avoir utilisé des [[Numéros de téléphone|numéros de téléphone]] pour indiquer les étages de ses immeubles, innovation adoptée en 1880 ?
 
 Quelle capitale européenne a été désignée capitale européenne de la science en 2012 pour sa contribution exceptionnelle à la recherche scientifique et à l'innovation ?
 

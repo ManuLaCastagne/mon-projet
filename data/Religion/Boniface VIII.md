@@ -20,6 +20,7 @@ indice_6 :
   - Pape
 culture_g_score: 67
 culture_g_justification: "Pape important pour les rapports entre pouvoir pontifical et monarchie française, mais surtout connu dans des questions médiévales spécialisées."
+revue_claude: 2026-12-13
 ---
 ![Image de Boniface VIII](https://upload.wikimedia.org/wikipedia/commons/8/83/Giotto%2C_bonifacio_VIII_proclama_il_giubileo_del_1300%2C_frammento_02.jpg)
 
@@ -39,4 +40,4 @@ Quel [[pape]] est impliqué dans un conflit célèbre avec [[Philippe IV le Bel]
 
 Peu souvent mentionné, [[Boniface VIII]] est le seul pape à avoir été représenté dans le fameux poème "La Divine Comédie" de [[Dante Alighieri]] avant même son décès, ce qui fut une source de grand scandale à l'époque. 
 
-Bien que son pontificat ait été marqué par des conflits avec [[Philippe le Bel]], son influence reste indéniable dans l'histoire de l'Église catholique.
+Bien que son pontificat ait été marqué par des conflits avec [[Philippe le Bel]], son influence reste indéniable dans l'histoire de l'[[Église catholique]].

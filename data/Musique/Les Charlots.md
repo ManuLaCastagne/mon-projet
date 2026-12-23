@@ -24,16 +24,17 @@ questions:
  - En 1983, quel groupe tourne en dérision la mode de l'aérobic avec le titre "L'Apérobic"?
 culture_g_score: 60
 culture_g_justification: "Les Charlots relient chanson populaire, humour et cinéma français, ce qui leur donne une présence correcte dans les quiz francophones."
+revue_claude: 2026-12-09
 ---
 ![Image de Les Charlots](https://upload.wikimedia.org/wikipedia/commons/7/79/Les_Charlots_Sanremo_1974.jpg)
 
 ###### Questions
 
-Quel groupe musical français comique a repris en 1967 le tube intitulé «[[Paulette, la reine des paupiettes]]» ? 
+Quel groupe comique français chante « Paulette, la reine des paupiettes » sur son album de 1967 ?
 
-Quel groupe a connu le succès avec le titre «[[Merci patron]]» en 1966, parodiant le monde du travail avec humour ? <!-- score: 8 -->
+Quel groupe comique publie en 1971 la chanson « Merci patron » ?
 
-Quel groupe, composé notamment de [[Gérard Rinaldi]] et [[Jean Sarrus]], a intégré le film «[[Les Bidasses en folie]]» sorti en 1971 ?
+Quel groupe, dont font partie [[Gérard Rinaldi]] et [[Jean Sarrus]], tient la vedette du film « [[Les Bidasses en folie]] » en 1971 ?
 
 ###### Description
 
@@ -44,3 +45,11 @@ En 1971, [[Les Charlots]] révolutionnent l'industrie musicale en devenant le pr
 Un fait peu connu est que leur chanson "Merci Patron" a été un tube énorme et qu'elle a même été reprise pour des publicités, témoignant de leur impact culturel au-delà de la simple sphère musicale.
 
 Les membres originaux incluaient des figures emblématiques comme [[Gérard Rinaldi]], [[Jean Sarrus]], [[Jean-Guy Fechner]], [[Luis Rego]] et [[Gérard Filippelli]], qui par leur humour et leur talent ont marqué les années 70.
+
+###### Archives questions
+
+Quel groupe, composé notamment de [[Gérard Rinaldi]] et [[Jean Sarrus]], a intégré le film «[[Les Bidasses en folie]]» sorti en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe musical français comique a repris en 1967 le tube intitulé «[[Paulette, la reine des paupiettes]]» ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel groupe a connu le succès avec le titre «[[Merci patron]]» en 1966, parodiant le monde du travail avec humour ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

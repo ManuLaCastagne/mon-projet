@@ -40,7 +40,7 @@ Où se situe le bâtiment des [[Archives nationales]] en [[Île-de-France]], con
 
 [[Pierrefitte-sur-Seine]], commune de la banlieue nord de [[Paris]], se distingue par une architecture mêlant ancien et contemporain, avec des bâtiments comme l'église [[Saint-Gervais-Saint-Protais]] construite au XIVe siècle. 
 
-Cependant, c'est l'emplacement du bâtiment des Archives nationales, inauguré en 2013, qui attire l'attention aujourd'hui : ce site moderne et imposant abrite l'une des plus importantes collections d'archives au monde, représentative de l'histoire de la France. 
+Cependant, c'est l'emplacement du bâtiment des [[Archives nationales]], inauguré en 2013, qui attire l'attention aujourd'hui : ce site moderne et imposant abrite l'une des plus importantes collections d'archives au monde, représentative de l'histoire de la France. 
 
 Un fait étonnant souvent méconnu est que cet édifice, œuvre de l'architecte [[Massimiliano Fuksas]], s'étend sur une surface impressionnante de 60 000 mètres carrés, pouvant contenir jusqu'à 320 kilomètres linéaires de documents. 
 

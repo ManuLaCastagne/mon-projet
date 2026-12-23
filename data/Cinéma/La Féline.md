@@ -24,15 +24,15 @@ questions:
  - En 1982, dans quel film fantastique de Paul Schrader, Nastassja Kinski se transforme-t-elle en panthère?
 culture_g_score: 68
 culture_g_justification: "Classique influent de l'horreur et du fantastique, utile pour Tourneur, la RKO, Val Lewton et l'évolution de la mise en scène."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-08
 ---
 ![Image de La Féline](https://upload.wikimedia.org/wikipedia/commons/d/dd/La_F%C3%A9line_-_Agn%C3%A8s_Gayraud.JPG)
 
 ###### Questions
 
-[[Quel film]] de 1942, réalisé par [[Jacques Tourneur]], met en scène une femme qui craint de se transformer en panthère lorsqu'elle devient passionnée ou en colère ?
+Dans quel film de [[Jacques Tourneur]] (1942) [[Simone Simon]] incarne-t-elle une femme qui craint de se changer en panthère ?
 
-[[Quel film culte]] d'[[horreur]] a influencé de nombreux réalisateurs de films de [[suspense]] grâce à son utilisation innovante du son et des ombres pour créer une tension psychologique ?
+Quel film produit par [[Val Lewton]] voit son monteur Mark Robson inventer l'« effet bus », une forme de jump scare ?
 
 Quel film de [[Jacques Tourneur]] (1942), produit par [[Val Lewton]] pour la [[RKO]], suggère la peur sans jamais montrer la créature ?
 
@@ -49,3 +49,7 @@ La critique a salué le film pour son atmosphère oppressante et son usage innov
 ###### Archives questions
 
 [[Quelle œuvre]] du [[studio RKO]] a eu une influence majeure sur l'évolution du cinéma fantastique et a inspiré une suite en 1944 intitulée [[La malédiction des hommes-chats]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Quel film culte]] d'[[horreur]] a influencé de nombreux réalisateurs de films de [[suspense]] grâce à son utilisation innovante du son et des ombres pour créer une tension psychologique ? <!-- cm003 remplacée 2026-11-23 -->
+
+[[Quel film]] de 1942, réalisé par [[Jacques Tourneur]], met en scène une femme qui craint de se transformer en panthère lorsqu'elle devient passionnée ou en colère ? <!-- cm003 remplacée 2026-11-23 -->

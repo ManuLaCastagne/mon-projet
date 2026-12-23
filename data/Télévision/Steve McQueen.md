@@ -32,7 +32,7 @@ Quel acteur incarne le chasseur de primes [[Josh Randall]] dans la série [[Au n
 
 Quel acteur incarne Virgil Hilts, qui tente de franchir à moto les barbelés de la frontière suisse dans [[La Grande Évasion]] (1963) ?
 
-Quel acteur conduit une Ford Mustang dans la poursuite de [[Bullitt]] (1968), à San Francisco ?
+Quel acteur conduit une Ford Mustang dans la poursuite de [[Bullitt]] (1968), à [[San Francisco]] ?
 
 ###### Description
 

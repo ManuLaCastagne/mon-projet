@@ -22,18 +22,19 @@ indice_6:
   - The Core
 culture_g_score: 64
 culture_g_justification: "Actrice oscarisée connue pour deux films majeurs, mais moins transversale que les très grandes stars hollywoodiennes."
+revue_claude: 2026-12-16
 ---
 ![Image de Hillary Swank](https://upload.wikimedia.org/wikipedia/commons/6/6e/Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg)
 
 ###### Questions
 
-Quelle comédienne a obtenu deux Oscars pour "Boys Don't Cry" et "Million dollar baby" ?
+Quelle comédienne a obtenu deux Oscars pour "[[Boys Don't Cry]]" et "[[Million Dollar Baby|Million dollar baby]]" ?
 
-Quel acteur américain a remporté l'Oscar de la meilleure actrice en 2000 pour son rôle dans le film [[Boys Don't Cry]] ?
+Quelle actrice interprète l'adolescent transgenre [[Brandon Teena]] dans ''[[Boys Don't Cry (film)|Boys Don't Cry]]'' de [[Kimberly Peirce]] ?
 
 Quelle célèbre actrice a incarné le personnage de [[Maggie Fitzgerald]] dans le film [[Million Dollar Baby]], qui lui a valu un Oscar en 2005 ?
 
-Quelle actrice a été nominée pour les [[Golden Globes]] en 2014 pour son rôle dans le film "[[The Homesman]]" aux côtés de [[Tommy Lee Jones]] ? <!-- score: 4 -->
+Quelle actrice joue Mary Bee Cuddy dans le western ''[[The Homesman]]'' de [[Tommy Lee Jones]] ?
 
 ###### Description
 
@@ -44,3 +45,9 @@ Elle a remporté son premier [[Oscar de la meilleure actrice]] en 1999 pour son 
 En 2004, elle décroche une deuxième statuette dorée grâce à son rôle dans "[[Million Dollar Baby]]", réalisé par [[Clint Eastwood]], où elle incarne une boxeuse déterminée du nom de [[Maggie Fitzgerald]]. 
 
 En plus de ses réussites aux Oscars, Hillary Swank a également reçu un [[Golden Globe]] pour "Million Dollar Baby", consolidant ainsi sa réputation d'actrice talentueuse et versatile.
+
+###### Archives questions
+
+Quelle actrice a été nominée pour les [[Golden Globes]] en 2014 pour son rôle dans le film "[[The Homesman]]" aux côtés de [[Tommy Lee Jones]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel acteur américain a remporté l'Oscar de la meilleure actrice en 2000 pour son rôle dans le film [[Boys Don't Cry]] ? <!-- cm003 remplacée 2026-11-23 -->

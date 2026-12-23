@@ -29,7 +29,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel film de [[Steven Spielberg]], sorti en 1977, suit Roy Neary, employé d'une compagnie d'électricité de l'Indiana dont la vie bascule après l'apparition d'un ovni ?
+Quel film de [[Steven Spielberg]], sorti en 1977, suit Roy Neary, employé d'une compagnie d'électricité de l'[[Indiana]] dont la vie bascule après l'apparition d'un ovni ?
 
 Dans quel film de science-fiction américain de 1977 le réalisateur [[François Truffaut]] joue-t-il l'un des rôles principaux, à la demande de Spielberg ?
 
@@ -37,6 +37,6 @@ Quel film de science-fiction de 1977, avec [[Richard Dreyfuss]], a été sélect
 
 ###### Description
 
-[[Rencontres du troisième type]] (« Close Encounters of the Third Kind ») est un film de science-fiction américain réalisé par [[Steven Spielberg]], son cinquième long métrage, sorti en 1977 et produit par Columbia Pictures. [[Richard Dreyfuss]] y incarne Roy Neary, un employé d'une compagnie d'électricité de l'Indiana dont la vie change après une rencontre avec un ovni ; Teri Garr, Melinda Dillon et Bob Balaban complètent la distribution.
+[[Rencontres du troisième type]] (« Close Encounters of the Third Kind ») est un film de science-fiction américain réalisé par [[Steven Spielberg]], son cinquième long métrage, sorti en 1977 et produit par Columbia Pictures. [[Richard Dreyfuss]] y incarne Roy Neary, un employé d'une compagnie d'électricité de l'[[Indiana]] dont la vie change après une rencontre avec un ovni ; Teri Garr, Melinda Dillon et Bob Balaban complètent la distribution.
 
 À la demande de Spielberg, [[François Truffaut]] délaisse la réalisation pour jouer l'un des personnages principaux ; c'est le plus grand succès commercial de sa carrière. Le film rapporte environ 300 millions de dollars dans le monde et, en 2007, il est sélectionné pour être conservé au National Film Registry de la bibliothèque du Congrès.

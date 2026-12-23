@@ -26,7 +26,8 @@ questions:
 culture_g_score: 100
 culture_g_justification: "Classique mondial de David Lean, reliant littérature russe, révolution, histoire, cinéma, musique et Oscars."
 ---
-![Image de Docteur Jivago](https://upload.wikimedia.org/wikipedia/commons/0/05/Julie_Christie_-_1965.jpg)
+![Image de Docteur Jivago](https://upload.wikimedia.org/wikipedia/commons/6/66/Doctor%2BZhivago_Lara_Scene.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/05/Julie_Christie_-_1965.jpg -->
 
 https://open.spotify.com/track/6Q7oQHdA2rAoxrvvAKMpZV?si=qFG171F-Re-1H1zzC0Ld-g&context=spotify%3Aalbum%3A1x0wDUT6vBoqe8GPRwB1nj
 ###### Questions

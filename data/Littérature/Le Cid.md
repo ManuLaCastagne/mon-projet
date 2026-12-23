@@ -24,6 +24,7 @@ questions:
  - Dans quelle œuvre Rodrigue dit-il   "Je suis jeune, il est vrai, nous avons tous l'âme bien née mais la valeur n'attend pas le nombre des années" ?
 culture_g_score: 100
 culture_g_justification: "Pièce absolument incontournable de Corneille, reliée au théâtre classique, à la Querelle du Cid, à l’Espagne et à une intrigue mémorable."
+revue_claude: 2026-12-19
 ---
 
 

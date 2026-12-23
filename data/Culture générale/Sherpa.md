@@ -24,7 +24,7 @@ revue_claude: 2026-12-02
 
 Quel peuple de l'Himalaya, dont était issu [[Tenzing Norgay]], fournit traditionnellement les porteurs et les guides des expéditions sur l'[[Everest]] ?
 
-Quel peuple, venu de l'est du Tibet il y a environ 500 ans, s'est établi dans la vallée du Khumbu, au [[Népal]] ?
+Quel peuple, venu de l'est du [[Tibet]] il y a environ 500 ans, s'est établi dans la vallée du Khumbu, au [[Népal]] ?
 
 ###### Description
 

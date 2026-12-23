@@ -27,11 +27,11 @@ culture_g_justification: "Icône mondiale du sport et de la culture populaire, o
 
 ###### Questions
 
-Quel célèbre joueur de [[Basketball]], ayant joué pour les [[Chicago Bulls]], a été nommé MVP des [[Finales NBA]] à six reprises entre [[1991]] et [[1998]] ?
+Quel célèbre joueur de [[Basket-ball|Basketball]], ayant joué pour les [[Chicago Bulls]], a été nommé MVP des [[Finales NBA]] à six reprises entre [[1991]] et [[1998]] ?
 
 Quel athlète a quitté la [[NBA]] pour tenter une carrière dans le [[baseball]] en [[1994]] avant de revenir au basketball en [[1995]] ?
 
-Quel joueur de [[Basketball]] a remporté deux médailles d'or aux [[Jeux olympiques]], en [[1984]] à [[Los Angeles]] et en [[1992]] à [[Barcelone]] avec la [[Dream Team]] ?
+Quel joueur de [[Basket-ball|Basketball]] a remporté deux médailles d'or aux [[Jeux olympiques]], en [[1984]] à [[Los Angeles]] et en [[1992]] à [[Barcelone]] avec la [[Dream Team]] ?
 
 ###### Description
 

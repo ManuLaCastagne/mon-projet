@@ -36,7 +36,7 @@ Quelle commune de la [[métropole de Lyon]], située entre la [[Saône]] et le [
 
 [[Caluire-et-Cuire]] est une commune française située dans la métropole de [[Lyon]], en région [[Auvergne-Rhône-Alpes]]. 
 
-Historiquement marquée, [[Caluire-et-Cuire]] est tristement célèbre pour l'arrestation de [[Jean Moulin]] par la [[Gestapo]] en 1943, un événement clé de la Seconde Guerre mondiale en [[France]]. 
+Historiquement marquée, [[Caluire-et-Cuire]] est tristement célèbre pour l'arrestation de [[Jean Moulin]] par la [[Gestapo]] en 1943, un événement clé de la [[Seconde Guerre mondiale]] en [[France]]. 
 
 Un fait étonnant souvent méconnu est que [[Caluire-et-Cuire]] est la ville de naissance de l'artiste [[Frank Bourdoncle]], qui détient le record du plus grand nombre de sculptures installées dans des parcs urbains avec une série impressionnante de 35 œuvres exposées depuis 1975. 
 

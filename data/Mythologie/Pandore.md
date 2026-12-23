@@ -33,7 +33,7 @@ Quel être mythologique a été créé à partir d'argile par le dieu [[Héphaï
 
 ###### Description
 
-[[Pandore]], figure de la [[mythologie grecque]], est souvent reconnue comme la première femme humaine créée sur ordre de [[Zeus]]. Créée par le dieu forgeron [[Héphaïstos]] à partir de l'argile, elle fut dotée de nombreuses qualités offertes par les autres dieux de l'[[Olympe]], dont la beauté par [[Aphrodite]] et la persuasion par [[Hermès]].
+[[Pandore]], figure de la [[mythologie grecque]], est souvent reconnue comme la [[première femme]] humaine créée sur ordre de [[Zeus]]. Créée par le dieu forgeron [[Héphaïstos]] à partir de l'argile, elle fut dotée de nombreuses qualités offertes par les autres dieux de l'[[Olympe]], dont la beauté par [[Aphrodite]] et la persuasion par [[Hermès]].
 
 Un fait étonnant à propos de [[Pandore]], souvent méconnu, est que son nom signifie "tous les dons", une référence directe aux talents et capacités que les dieux lui ont conférés.
 

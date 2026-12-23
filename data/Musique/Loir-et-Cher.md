@@ -38,7 +38,7 @@ Quel département [[français]] est le titre d'une célèbre chanson de [[Michel
 
 Ce territoire, localisé entre [[Tours]] et [[Orléans]], s'est avéré être le théâtre d'un fait étonnant : il abrite le [[Château de Chambord]], qui possède plus de cheminées (282) que de pièces (440) – un record architectural remarquable. 
 
-[[François Ier]] a ordonné sa construction en 1519, et c'est Léonard de Vinci qui aurait influencé son design avec des idées avant-gardistes, bien qu'il soit mort avant d'en voir l'achèvement. 
+[[François Ier]] a ordonné sa construction en 1519, et c'est [[Léonard de Vinci]] qui aurait influencé son design avec des idées avant-gardistes, bien qu'il soit mort avant d'en voir l'achèvement. 
 
 Le département est également connu pour ses festivals de musique, dont le festival [[Terres du Son]] lancé en 2005, qui attire des milliers de visiteurs chaque année, consolidant la région comme un lieu de rassemblement culturel dynamique.
 

@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quel chanteur franco-israélien a représenté la France au [[Concours Eurovision de la chanson]] en 2016 avec la chanson "[[J'ai cherché]]" ?
 
-Quel chanteur franco-israélien, dentiste de formation, s'est révélé dans « The Voice » en 2014 ?
+Quel chanteur franco-israélien, dentiste de formation, s'est révélé dans « [[The Voice]] » en 2014 ?
 
 Quel chanteur a sorti en 2017 l'album « Addictions », porté par « On dirait » ?
 

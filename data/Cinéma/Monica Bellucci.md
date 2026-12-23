@@ -29,9 +29,9 @@ culture_g_justification: "Actrice internationale reconnaissable grâce à Malèn
 
 ###### Questions
 
-Quelle actrice italienne a interprété une James Bond Girl en 2015, faisant d'elle la plus âgée des "Bond girls" de la franchise ? <!-- score: 5 -->
+Quelle actrice italienne a interprété une [[James Bond]] Girl en 2015, faisant d'elle la plus âgée des "Bond girls" de la franchise ? <!-- score: 5 -->
 ###### Description
 
 [[Monica Bellucci]] a débuté sa carrière cinématographique dans les années 1990, se distinguant par sa beauté et son talent d'actrice. Elle a été mariée avec [[Vincent Cassel]] de 1997 à 2013 et ont eu comme enfant une actrice [[Deva Cassel]]. Depuis 2023 elle est en couple avec [[Tim Burton]].
 
-En 2000, elle a acquis une reconnaissance internationale avec le film [[Malèna]] réalisé par [[Giuseppe Tornatore]], où elle incarne le rôle d'une femme admirée et critiquée dans un petit village italien pendant la Seconde Guerre mondiale. En 2003, [[Bellucci]] a joué dans les films à succès [[Matrix Reloaded]] et [[Matrix Revolutions]], incarnant le personnage de [[Persephone]], aux côtés de [[Keanu Reeves]] et [[Laurence Fishburne]]. Elle est également connue pour avoir été la première actrice italienne à jouer une [[James Bond Girl]] dans [[Spectre]] en 2015, partageant l'écran avec [[Daniel Craig]].
+En 2000, elle a acquis une reconnaissance internationale avec le film [[Malèna]] réalisé par [[Giuseppe Tornatore]], où elle incarne le rôle d'une femme admirée et critiquée dans un petit village italien pendant la [[Seconde Guerre mondiale]]. En 2003, [[Bellucci]] a joué dans les films à succès [[Matrix Reloaded]] et [[Matrix Revolutions]], incarnant le personnage de [[Persephone]], aux côtés de [[Keanu Reeves]] et [[Laurence Fishburne]]. Elle est également connue pour avoir été la première actrice italienne à jouer une [[James Bond Girl]] dans [[Spectre]] en 2015, partageant l'écran avec [[Daniel Craig]].

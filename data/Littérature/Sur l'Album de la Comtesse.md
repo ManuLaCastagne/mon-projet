@@ -5,4 +5,4 @@ culture_g_justification: "Rubrique célèbre surtout des amateurs du Canard ench
 
 ###### Questions
 
-Quelle rubrique du [[Canard enchaîné]] a pour [[Contrepèterie]] « Boum sur le con de l'altesse » ?
+Quelle rubrique du [[Le Canard enchaîné|Canard enchaîné]] a pour [[Contrepèterie]] « Boum sur le con de l'altesse » ?

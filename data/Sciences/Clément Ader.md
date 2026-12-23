@@ -42,4 +42,4 @@ En 1890, il réalise un exploit en construisant l'[[Éole]], un appareil à vape
 
 Fait étonnant, [[Clément Ader]] est également l'inventeur du mot "avion", qui provient du latin "avis", signifiant oiseau. 
 
-En 1909, il publie un ouvrage visionnaire, "L'Aviation Militaire", où il anticipe le rôle des avions dans les conflits futurs, bien avant que l'aviation militaire ne devienne une réalité pendant la Première Guerre mondiale.
+En 1909, il publie un ouvrage visionnaire, "L'Aviation Militaire", où il anticipe le rôle des avions dans les conflits futurs, bien avant que l'aviation militaire ne devienne une réalité pendant la [[Première Guerre mondiale]].

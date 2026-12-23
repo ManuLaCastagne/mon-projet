@@ -35,7 +35,7 @@ Quel groupe de reggae fut formé à [[Kingston]] en 1963 par [[Bob Marley]], [[P
 
 Quel groupe a sorti en 1973 l'album « Catch a Fire », son premier sur le label [[Island Records]] ?
 
-De quelle formation de reggae Bob Marley était-il le leader ? <!-- source: tv -->
+De quelle formation de reggae [[Bob Marley]] était-il le leader ? <!-- source: tv -->
 
 ###### Description
 

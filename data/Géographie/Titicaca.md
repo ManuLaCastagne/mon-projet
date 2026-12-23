@@ -26,17 +26,18 @@ questions:
  - Le Lac situé à 3 812m ?
 culture_g_score: 80
 culture_g_justification: "Le lac andin est régulièrement interrogé pour son altitude, sa localisation, les Uros et son importance culturelle précolombienne."
+revue_claude: 2026-12-08
 ---
 ![Image de Titicaca](https://upload.wikimedia.org/wikipedia/commons/3/35/Amanecer_en_el_lago_Titicaca%2C_Puno%2C_Per%C3%BA%2C_2015-08-01%2C_DD_01.JPG)
 
 ![[Carte_Titicaca.png]]
 ###### Questions
 
-Quel est le plus haut lac navigable du monde, situé dans la [[cordillère des Andes]], à la frontière entre le [[Pérou]] et la [[Bolivie]], et se trouvant à plus de 3 812 mètres d'altitude ?
+Quel lac andin passe pour le plus haut lac navigable du monde ?
 
-Quel est le lac, partagé par le [[Pérou]] et la [[Bolivie]], qui abrite la culture ancestrale des [[Uros]], connue pour ses îles flottantes faites de roseaux, et qui est célèbre pour sa biodiversité unique, y compris de nombreuses espèces de poissons endémiques ?
+Quel lac andin, partagé entre le Pérou et la Bolivie, est habité par les Uros ?
 
-Quel lac, connu pour être le plus grand lac d'[[Amérique du Sud]] en termes de volume d'eau, a été exploré en 1862 par l'expédition de l'officier de marine [[Charles Wilkes]] pendant son périple noté dans l'ouvrage "Narrative of the United States Exploring Expedition"?
+Quel lac est le plus grand lac d'eau douce d'Amérique du Sud en volume, avec 893 km³ ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Cet immense plan d'eau se situe à une altitude impressionnante de 3 812 mètres
 Un fait étonnant est qu’en 1862, des expéditions ont découvert plusieurs espèces de poissons endémiques, dont certaines ne se trouvent nulle part ailleurs, comme l’[[Orestias cuvieri]]. 
 
 Le lac est également célèbre pour ses îles flottantes artificielles construites par le peuple [[Uros]], qui vivent sur ces plateformes en roseaux « totora » depuis des siècles.
+
+###### Archives questions
+
+Quel est le lac, partagé par le [[Pérou]] et la [[Bolivie]], qui abrite la culture ancestrale des [[Uros]], connue pour ses îles flottantes faites de roseaux, et qui est célèbre pour sa biodiversité unique, y compris de nombreuses espèces de poissons endémiques ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est le plus haut lac navigable du monde, situé dans la [[cordillère des Andes]], à la frontière entre le [[Pérou]] et la [[Bolivie]], et se trouvant à plus de 3 812 mètres d'altitude ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lac, connu pour être le plus grand lac d'[[Amérique du Sud]] en termes de volume d'eau, a été exploré en 1862 par l'expédition de l'officier de marine [[Charles Wilkes]] pendant son périple noté dans l'ouvrage "Narrative of the United States Exploring Expedition"? <!-- cm003 remplacée 2026-11-23 -->

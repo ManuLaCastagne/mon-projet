@@ -2,6 +2,8 @@
 tags: 
   - DCDL
   - Histoire
+aliases:
+  - Cafetan
 indice_1 : 
   - Vêtement traditionnel
 indice_2 : 
@@ -22,6 +24,8 @@ revue_claude: 2026-12-03
 ###### Questions
 
 Quelle tunique longue était portée en Perse, au Maghreb et dans l'Empire ottoman ?
+
+Sous quel nom désigne-t-on la robe d'honneur et d'apparat porté par les hommes sous l'empire [[Ottoman]] ?
 
 ###### Description
 

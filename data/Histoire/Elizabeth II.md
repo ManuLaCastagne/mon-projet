@@ -30,7 +30,7 @@ culture_g_justification: "Monarque britannique mondialement connue, offrant de n
 
 Quel monarque britannique a envoyé le premier courriel électronique en 1976 à partir de l'armée de l'air royale britannique de Malvern ? <!-- score: 6 -->
 
-Quel chef d'État a été le premier à inaugurer les Jeux olympiques en dehors de son pays lors des [[Jeux olympiques d'été de 1976]] à [[Montréal]] ?
+Quel chef d'État a été le premier à inaugurer les [[Jeux Olympiques|Jeux olympiques]] en dehors de son pays lors des [[Jeux olympiques d'été de 1976]] à [[Montréal]] ?
 
 Qui est devenu le premier monarque britannique à visiter la [[République populaire de Chine]] en 1986 ?
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quelle capitale de l'Indiana accueille chaque année une course automobile de 500 miles disputée depuis 1911 ?
+Quelle capitale de l'[[Indiana]] accueille chaque année une course automobile de 500 miles disputée depuis 1911 ?
 
 Quelle ville américaine a accueilli les [[Jeux panaméricains]] de 1987 ?
 

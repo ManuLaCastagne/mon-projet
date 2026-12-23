@@ -37,8 +37,8 @@ Quel pilote a remporté les [[24 Heures du Mans]] en [[1954]] et a aussi gagné 
 
 [[Maurice Trintignant]] est né à [[Sainte-Cécile-les-Vignes]] le 30 octobre 1917 et est rapidement devenu une figure emblématique de la course automobile française. 
 
-En 1955, il réalise un exploit remarquable en devenant le premier pilote de l’histoire à remporter un Grand Prix de Formule 1 sur le circuit de [[Monaco]] pour l'écurie [[Ferrari]]. 
+En 1955, il réalise un exploit remarquable en devenant le premier pilote de l’histoire à remporter un Grand Prix de [[Formule 1]] sur le circuit de [[Monaco]] pour l'écurie [[Ferrari]]. 
 
-Fait étonnant, en 1954, lors des 24 Heures du Mans, sa voiture a dû abandonner après avoir avalé un lapin, un incident plutôt rare dans cette compétition. 
+Fait étonnant, en 1954, lors des [[24 Heures du Mans]], sa voiture a dû abandonner après avoir avalé un lapin, un incident plutôt rare dans cette compétition. 
 
 Maurice a également participé à des courses de Formule 1 jusqu'à l'âge de 47 ans, établissant ainsi un record de longévité pour l'époque.

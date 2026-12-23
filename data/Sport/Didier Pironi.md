@@ -35,6 +35,6 @@ Qui a remporté les [[24 Heures du Mans]] en [[1990]] avec l’écurie [[Peugeot
 
 ###### Description
 
-[[Didier Pironi]], né le 26 mars 1952 à [[Villecresnes]], est un pilote automobile français qui a marqué l'histoire de la Formule 1. Il a débuté sa carrière en Formule 1 en 1978 et a couru pour des équipes prestigieuses telles que [[Tyrrell]], [[Ligier]] et [[Ferrari]].
+[[Didier Pironi]], né le 26 mars 1952 à [[Villecresnes]], est un pilote automobile français qui a marqué l'histoire de la [[Formule 1]]. Il a débuté sa carrière en Formule 1 en 1978 et a couru pour des équipes prestigieuses telles que [[Tyrrell]], [[Ligier]] et [[Ferrari]].
 
 En 1982, lors du Grand Prix de Saint-Marin, Pironi a provoqué une controverse célèbre en dépassant son coéquipier [[Gilles Villeneuve]], contre les consignes de l'équipe [[Ferrari]], ce qui a tendu leurs relations. Un fait étonnant sur Didier Pironi est qu'en 1986, il a remporté la prestigieuse Course d'endurance du Offshore Class 1 World Powerboat Championship, devenant ainsi l'un des rares pilotes de Formule 1 à réussir dans les courses de bateau à moteur.

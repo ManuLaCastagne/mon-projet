@@ -26,7 +26,7 @@ culture_g_justification: "Dissident, dramaturge et président, Havel relie litt�
 
 ###### Questions
 
-Quel écrivain et dramaturge est devenu le premier président de la [[Tchécoslovaquie post-communiste]] en [[1989]] après la Révolution de Velours et est l'auteur de la pièce de théâtre [[« Audience »]] et un symbolique dissident de la [[Charte 77]] en [[Tchécoslovaquie]] ? 
+Quel écrivain et dramaturge est devenu le premier président de la [[Tchécoslovaquie post-communiste]] en [[1989]] après la [[Révolution de velours|Révolution de Velours]] et est l'auteur de la pièce de théâtre [[« Audience »]] et un symbolique dissident de la [[Charte 77]] en [[Tchécoslovaquie]] ? 
 
 Quel dramaturge tchèque a été élu à deux reprises président de la [[République tchèque]], après la dissolution de la [[Tchécoslovaquie]], d'abord en [[1993]] puis réélu en [[1998]] ? <!-- score: 1 -->
 

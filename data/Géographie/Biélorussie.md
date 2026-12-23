@@ -26,17 +26,18 @@ questions:
  - Bordé au sud par les marais de Polésie, arrosé par les fleuves Niémen et Dniepr, je suis...
 culture_g_score: 60
 culture_g_justification: "Pays européen associé à Loukachenko, à l’espace post-soviétique et à la géopolitique régionale, la Biélorussie est assez classique."
+revue_claude: 2026-12-18
 ---
 ![Image de Biélorussie](https://upload.wikimedia.org/wikipedia/commons/8/88/Satellite_image_of_Belarus_in_December_2002.jpg)
 
 ![[Carte_Biélorussie.png]]
 ###### Questions
 
-Dans quel pays se trouve le dernier [[dictateur]] d'[[Europe]], [[Alexandre Loukachenko]], élu pour la première fois en 1994 ?
+Dans quel pays [[Alexandre Loukachenko]] est-il élu premier président en 1994 ?
 
-Quel pays a accueilli en 1986 le congrès de l'[[Internationale Socialiste des Jeunes]], une réunion importante pour les mouvements socialistes du monde entier ?
+Dans quel pays la partie orientale de la [[Polésie]] reste-t-elle contaminée par l'explosion de la centrale de [[Tchernobyl]] en 1986 ?
 
-Lequel de ces pays possède une frontière significative avec l'[[Ukraine]] et s'étend vers le nord jusqu'à la frontière avec la [[Russie]] et la [[Lettonie]] ?
+Quel pays sans accès à la mer est bordé par la Lettonie au nord, la Russie à l'est et l'Ukraine au sud ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Sa capitale, [[Minsk]], est le centre politique et culturel du pays, et elle a �
 Un fait étonnant concernant la Biélorussie est qu'elle abrite le plus grand marais de toute l'Europe, le marais de [[Pripiat]], qui s'étend sur plus de 10 000 kilomètres carrés.
 
 La Biélorussie a déclaré son indépendance de l'[[Union soviétique]] en 1991, mais elle reste l'un des pays les plus russifiés de l'ex-URSS, tant par sa langue que par sa culture.
+
+###### Archives questions
+
+Dans quel pays se trouve le dernier [[dictateur]] d'[[Europe]], [[Alexandre Loukachenko]], élu pour la première fois en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Lequel de ces pays possède une frontière significative avec l'[[Ukraine]] et s'étend vers le nord jusqu'à la frontière avec la [[Russie]] et la [[Lettonie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pays a accueilli en 1986 le congrès de l'[[Internationale Socialiste des Jeunes]], une réunion importante pour les mouvements socialistes du monde entier ? <!-- cm003 remplacée 2026-11-23 -->

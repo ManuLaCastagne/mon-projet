@@ -39,6 +39,6 @@ Quel athlète a été sacré champion de France du contre-la-montre à six repri
 
 Connu pour sa longévité et sa polyvalence, il a participé à 18 Tours de France consécutifs de 2001 à 2018, établissant un record remarquable dans l'histoire du cyclisme. 
 
-Tout au long de sa carrière, [[Sylvain Chavanel]] a remporté trois étapes du Tour de France, dont deux en 2010, renforçant son statut de coureur de tours et de classiques prisé. 
+Tout au long de sa carrière, [[Sylvain Chavanel]] a remporté trois étapes du [[Tour de France]], dont deux en 2010, renforçant son statut de coureur de tours et de classiques prisé. 
 
 En dehors de ses exploits sur la route, il est également le frère de [[Sébastien Chavanel]], un autre cycliste professionnel, ce qui en fait une famille notable dans le monde du cyclisme.

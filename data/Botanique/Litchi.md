@@ -30,4 +30,4 @@ Le litchi, dont le nom scientifique est [[Litchi chinensis]], appartient à la f
 
 Ce fruit, souvent surnommé "cerise de [[Chine]]", se distingue par son écorce rugueuse et rougeâtre, renfermant une pulpe blanche délicieusement sucrée, et fleurit principalement au printemps.  
 
-Dans le langage des fleurs, le litchi symbolise souvent la romance et l'amour, tandis que sa pulpe est très prisée pour la préparation de desserts, de sirops et même de cocktails.
+Dans le langage des fleurs, le litchi symbolise souvent la romance et l'amour, tandis que sa pulpe est très prisée pour la préparation de desserts, de sirops et même de [[Cocktails|cocktails]].

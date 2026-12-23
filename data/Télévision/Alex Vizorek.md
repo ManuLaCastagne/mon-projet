@@ -20,16 +20,17 @@ indice_6 :
   - animateur d'émissions culturelles
 culture_g_score: 56
 culture_g_justification: "Humoriste belge présent dans plusieurs émissions francophones, mais dont la notoriété reste intermédiaire."
+revue_claude: 2026-12-22
 ---
 ![Image de Alex Vizorek](https://upload.wikimedia.org/wikipedia/commons/7/7d/Alex_Vizorek_2015.jpg)
 
 ###### Questions
 
-Quel humoriste belge a rejoint l'émission française "Salut les Terriens !" en [[2015]] ? <!-- score: 4 -->
+Quel humoriste belge intègre en septembre 2017 « [[Les Terriens du samedi !|Salut les Terriens !]] » de [[Thierry Ardisson]] sur C8 ?
 
-Quel animateur a co-présenté la cérémonie des [[Molières]] pour la première fois en [[2019]] ?
+Quel humoriste présente le 13 mai 2019 la 31e cérémonie des [[Molières]] sur [[France 2]] ?
 
-Quel chroniqueur de "[[Par Jupiter !]]" sur [[France Inter]] a également animé "Le Grand Cactus" en [[Belgique]] ?
+Quel humoriste belge, né Alexandre Wieczorek en 1981 à [[Bruxelles]], intervient sur [[France Inter]] de 2012 à 2023 ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Né en [[1981]], il s'est fait un nom en France notamment en gagnant le prix "Je
 Fait étonnant, [[Alex Vizorek]] est diplômé de l'École Supérieure de Journalisme de [[Bruxelles]] et a également étudié l'art dramatique au [[Cours Florent]] à [[Paris]], combinant ainsi des compétences journalistiques et artistiques, un profil atypique dans le monde de la comédie. 
 
 En [[2018]], il a marqué les esprits en co-animant avec succès la cérémonie des Molières, un événement phare du théâtre français, associé à [[Jean-Marc Dumontet]].
+
+###### Archives questions
+
+Quel chroniqueur de "[[Par Jupiter !]]" sur [[France Inter]] a également animé "Le Grand Cactus" en [[Belgique]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel humoriste belge a rejoint l'émission française "Salut les Terriens !" en [[2015]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel animateur a co-présenté la cérémonie des [[Molières]] pour la première fois en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

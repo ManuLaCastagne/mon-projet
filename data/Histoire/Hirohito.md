@@ -39,6 +39,6 @@ Quel dirigeant était en fonction lors de la promulgation de la [[Constitution d
 
 Il a été le 124ème empereur de la lignée japonaise et était souvent appelé empereur [[Shōwa]], en référence à l'ère de paix illuminée qu'il aurait souhaitée malgré la période de guerre pendant laquelle il a régné. 
 
-Fait étonnant : [[Hirohito]] est l'un des rares chefs d'État de la Seconde Guerre mondiale à avoir conservé sa position après la défaite, participant activement à la reconstruction du pays et à sa transformation en une puissance économique mondiale. 
+Fait étonnant : [[Hirohito]] est l'un des rares chefs d'État de la [[Seconde Guerre mondiale]] à avoir conservé sa position après la défaite, participant activement à la reconstruction du pays et à sa transformation en une puissance économique mondiale. 
 
 À son décès en 1989, il a laissé un héritage complexe en raison de son rôle durant la Seconde Guerre mondiale mais aussi de ses contributions significatives à la science, puisqu'il était passionné de biologie marine et a décrit plusieurs nouvelles espèces lors de ses recherches.

@@ -38,6 +38,6 @@ Quel ancien champion de [[Formule 1]] a triomphé aux [[24 Heures de Spa]] dans 
 
 Il est surtout connu pour avoir remporté le [[Championnat du Monde de Formule 1]] en 2009 avec l'écurie [[Brawn GP]]. 
 
-Un fait étonnant à propos de [[Jenson Button]] est qu'il a effectué son 306e et dernier Grand Prix en 2017, faisant de lui l'un des pilotes ayant participé au plus grand nombre de courses de Formule 1 de l'histoire. 
+Un fait étonnant à propos de [[Jenson Button]] est qu'il a effectué son 306e et dernier Grand Prix en 2017, faisant de lui l'un des pilotes ayant participé au plus grand nombre de courses de [[Formule 1]] de l'histoire. 
 
 En plus de ses exploits en F1, il a également participé aux [[24 Heures du Mans]], mettant en avant sa polyvalence et sa passion pour le sport automobile.

@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel chanteur a créé en 1970 « Avec le temps », sur l'album « Amour Anarchie » ?
+Quel chanteur a créé en 1970 « Avec le temps », sur l'album « [[Amour Anarchie]] » ?
 
 Quel chanteur a mis en musique « Les Fleurs du mal » de [[Charles Baudelaire]] dans un album de 1957 ?
 

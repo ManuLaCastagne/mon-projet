@@ -29,7 +29,7 @@ Quel membre de la famille des [[Astéracées]] est reconnaissable à ses fleurs 
 
 ###### Description
 
-La [[tanaisie]] est une plante vivace appartenant à la famille des [[Asteracées]], connue pour ses propriétés médicinales et son utilisation en herboristerie. 
+La [[tanaisie]] est une plante vivace appartenant à la famille des [[Astéracées]], connue pour ses propriétés médicinales et son utilisation en herboristerie. 
 
 Autrefois, elle était fréquemment utilisée par les [[Grecs]] et les [[Romains]] pour traiter divers maux grâce à ses vertus anti-inflammatoires et vermifuges. 
 

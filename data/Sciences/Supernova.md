@@ -42,4 +42,4 @@ En 1987, la [[supernova]] [[SN 1987A]] située dans le Grand Nuage de Magellan a
 
 Un fait étonnant sur les supernovas est que leur explosion peut briller plus intensément que toute une galaxie pendant une courte période, comme ce fut le cas pour la [[supernova]] [[SN 1006]], qui a été visible de jour sur Terre en l'an 1006.  
 
-Les supernovas jouent un rôle crucial dans la distribution d'éléments chimiques lourds dans l'univers, un aspect que [[Carl Sagan]] aimait souligner, rappelant que nous sommes tous, littéralement, des "poussières d'étoiles".
+Les supernovas jouent un rôle crucial dans la distribution d'[[Éléments chimiques|éléments chimiques]] lourds dans l'univers, un aspect que [[Carl Sagan]] aimait souligner, rappelant que nous sommes tous, littéralement, des "poussières d'étoiles".

@@ -37,7 +37,7 @@ Qui a été élu député de la [[Deuxième circonscription des Yvelines]] en [[
 
 [[David Douillet]] est né à [[Rouen]] le 17 février 1969, et il est rapidement devenu une figure légendaire du judo en France grâce à ses impressionnantes victoires internationales. 
 
-Fait étonnant, il est le seul Français à avoir remporté deux médailles d'or olympiques en judo dans la catégorie des poids lourds, lors des Jeux olympiques de 1996 à [[Atlanta]] et de 2000 à [[Sydney]]. 
+Fait étonnant, il est le seul Français à avoir remporté deux médailles d'or olympiques en judo dans la catégorie des poids lourds, lors des [[Jeux Olympiques|Jeux olympiques]] de 1996 à [[Atlanta]] et de 2000 à [[Sydney]]. 
 
 En dehors des tatamis, [[David Douillet]] a aussi été député, confirmant sa popularité au-delà de sa carrière sportive, ce qui en fait une personnalité multifacette. 
 

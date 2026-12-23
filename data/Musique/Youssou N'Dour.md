@@ -25,7 +25,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Artiste africain majeur, utile pour le mbalax, la world music, les collaborations internationales et la Coupe du monde 1998."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-19
 ---
 ![Image de Youssou N'Dour](https://upload.wikimedia.org/wikipedia/commons/3/33/YoussouNdour20090913.jpg)
 
@@ -43,7 +43,7 @@ Qui a composé et interprété la chanson officielle de la [[Coupe du Monde de F
 
 En 1994, il a atteint une renommée internationale grâce à sa collaboration avec [[Neneh Cherry]] sur le tube "7 Seconds", qui est resté seize semaines consécutives en tête du hit-parade français. 
 
-Un fait étonnant et peu connu est que [[Youssou N'Dour]] a été nommé Ministre de la Culture et du Tourisme au Sénégal en 2012, illustrant sa forte influence non seulement dans le domaine musical mais aussi sur le plan politique. 
+Un fait étonnant et peu connu est que [[Youssou N'Dour]] a été nommé [[Ministre de la Culture]] et du Tourisme au Sénégal en 2012, illustrant sa forte influence non seulement dans le domaine musical mais aussi sur le plan politique. 
 
 En plus de sa carrière musicale et politique, il est devenu patron de presse en 2003 en fondant le groupe Futurs Médias.
 

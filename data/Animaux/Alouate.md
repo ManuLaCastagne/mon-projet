@@ -24,7 +24,7 @@ culture_g_justification: "Singe hurleur reconnaissable par ses cris, mais peu fr
 
 Quel singe de l'Amérique du Sud tropicale, dont les cris modulés, pouvant atteindre 140 dB, est également appelé singe hurleur ?
 
-Quel [[primate]] distinctif des forêts tropicales d'Amérique centrale et d'Amérique du Sud a été étudié pour ses capacités vocales par [[Wilhelm Konrad]] en [[1944]] ?
+Quel [[Primates|primate]] distinctif des forêts tropicales d'Amérique centrale et d'Amérique du Sud a été étudié pour ses capacités vocales par [[Wilhelm Konrad]] en [[1944]] ?
 
 Quel animal, faisant partie de l'ordre des [[Primates]], a un cri entendu à plus de 3 kilomètres dans la jungle ?
 

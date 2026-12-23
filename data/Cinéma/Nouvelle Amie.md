@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Dans quel drame de François Ozon [[Anaïs Demoustier]] découvre-t-elle le secret de Romain Duris, un veuf qui aime se travestir en femme ?
+Dans quel drame de [[François Ozon]] [[Anaïs Demoustier]] découvre-t-elle le secret de [[Romain Duris]], un veuf qui aime se travestir en femme ?
 
 Quel est le titre du film réalisé par [[François Ozon]] en 2014 qui explore les thèmes de l'identité de genre et de l'amitié ? <!-- score: 4 -->
 

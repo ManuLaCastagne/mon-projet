@@ -41,7 +41,7 @@ Quel terme désigne la vaste dépression salée d'el-Djérid, en [[Tunisie]], o�
 
 ###### Description
 
-[[Chott el-Jérid]], situé en [[Tunisie]], est le plus grand lac salé du Sahara, couvrant une superficie d'environ 5 000 km². 
+[[Chott el-Jérid]], situé en [[Tunisie]], est le plus grand lac salé du [[Sahara]], couvrant une superficie d'environ 5 000 km². 
 
 En été, les températures peuvent dépasser 50 °C, ce qui provoque l'évaporation de l'eau et la formation de vastes surfaces de sel étincelantes. 
 

@@ -37,7 +37,7 @@ Quel fut le nom du ministre favori de l'[[Impératrice Catherine II]], devenu l�
 
 Le [[prince Grigori Potemkine]] est une figure notable de l'histoire russe, ayant joué un rôle clé dans l'Empire russe sous le règne de [[Catherine II de Russie]]. 
 
-En 1783, il orchestrera l'annexion de la Crimée, consolidant ainsi le pouvoir russe dans la région, un exploit marquant sous son administration. 
+En 1783, il orchestrera l'annexion de la [[Crimée]], consolidant ainsi le pouvoir russe dans la région, un exploit marquant sous son administration. 
 
 Un fait étonnant et peu connu sur [[Potemkine]] est qu'il est souvent associé à la construction de villages fictifs, les "villages Potemkine", destinés à impressionner [[Catherine II]] lors de ses inspections, bien que cette histoire soit largement considérée comme une légende. 
 

@@ -28,6 +28,8 @@ Quel petit oiseau des champs a inspiré le titre du premier satellite artificiel
 
 Quel oiseau est mentionné dans une chanson utilisée par l'armée canadienne durant la [[Première Guerre mondiale]] pour remonter le moral des soldats francophones ?
 
+Selon un dicton, au cours du mois de mars, quel oiseau des champs au plumage brunâtre chante à la Sainte-Colette?
+
 ###### Description
 
 L'[[Alouette]], de son nom scientifique *Alauda arvensis*, est un oiseau appartenant à l'ordre des [[Passériformes]] et à la famille des [[Alaudidae]]. 

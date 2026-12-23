@@ -27,6 +27,7 @@ culture_g_score: 48
 culture_g_justification: "Essence importante dans l’artisanat et le patrimoine bâti, mais rarement une connaissance prioritaire de quiz généraliste."
 ---
 ![Image de Châtaignier](https://upload.wikimedia.org/wikipedia/commons/c/c6/Romagne_86_Ch%C3%A2taignier_mort_2013.jpg)
+Question : Arbre de grande taille pouvant être des variétés garinche ou pourette, je suis caractérisé par un tronc épais et court dont l'écorce se fissure avec l'âge. Donnant des feuilles ovales et dentées, j'attire les abeilles...
 
 ###### Questions
 
@@ -45,3 +46,7 @@ Un fait étonnant et peu connu est que le [[Châtaignier]] peut produire une qua
 En 1378, l'impressionnante charpente de [[Notre-Dame de Paris]], surnommée la "Forêt", fut en partie réalisée avec du bois de [[Châtaignier]], soulignant son importance dans le patrimoine architectural français. 
 
 De plus, le [[Châtaignier]] a une propriété unique : son bois devient de plus en plus dur au vieillissement, ce qui le rend encore plus précieux pour des restaurations tardives telles que celle de l’ancienne abbaye de [[Abbaye de Cluny]] au XIXe siècle.
+
+###### Archives questions
+
+Arbre de grande taille pouvant être des variétés garinche ou pourette, je suis caractérisé par un tronc épais et court dont l'écorce se fissure avec l'âge. Donnant des feuilles ovales et dentées, j'attire les abeilles... <!-- fusion 2026-12-22 : reprise de « Châtaignier », écartée à la main -->

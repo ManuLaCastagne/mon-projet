@@ -22,6 +22,7 @@ indice_6:
   - dystopie
 culture_g_score: 80
 culture_g_justification: "Auteur central de la bande dessinée francophone, associé à la trilogie Nikopol, à la science-fiction et au prix d’Angoulême."
+revue_claude: 2026-12-20
 ---
 ![Image de Enki Bilal](https://upload.wikimedia.org/wikipedia/commons/d/d3/Enki_Bilal_2009.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Auteur central de la bande dessinée francophone, asso
 
 Quel auteur de BD a publié "[[La Foire aux immortels]]", "[[La Femme piège]]" et "[[Froid Équateur]]" dans sa trilogie [[Nikopol]] ? <!-- score: 5 -->
 
-Quel auteur et dessinateur de bande dessinée sci-fi, est né à Belgrade en [[Yougoslavie]] en 1951 ? <!-- score: 4 -->
+Quel auteur et dessinateur de bande dessinée sci-fi, est né à [[Belgrade]] en [[Yougoslavie]] en 1951 ? <!-- score: 4 -->
 
 Quel auteur de bande dessinée franco-serbe a remporté en 1987 le [[Grand Prix de la ville d'Angoulême]], une prestigieuse récompense de la bande dessinée en France ? <!-- score: 5 -->
 
@@ -40,6 +41,6 @@ Quel artiste, réalisateur et scénariste franco-serbe a créé la trilogie [[Ni
 
 En 1983, il marque les esprits avec la publication de l'album "La Foire aux immortels", premier volet de la trilogie Nikopol, qui reste l'une des œuvres phares de la bande dessinée européenne. 
 
-Ce que peu de gens savent, c'est qu'il est également le premier auteur de bande dessinée à avoir présidé le jury du Festival de Cannes, en 1995, un événement atypique qui souligne la reconnaissance de sa carrière au-delà des frontières de la bande dessinée. 
+Ce que peu de gens savent, c'est qu'il est également le premier auteur de bande dessinée à avoir présidé le jury du [[Festival de Cannes]], en 1995, un événement atypique qui souligne la reconnaissance de sa carrière au-delà des frontières de la bande dessinée. 
 
 De plus, Enki Bilal est aussi réalisateur, son film "Immortel, ad vitam" sorti en 2004 transpose son univers graphique au cinéma et démontre sa polyvalence artistique.

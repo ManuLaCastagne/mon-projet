@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est l'escalier situé à Rome, réputé pour avoir 28 marches venant prétendument du palais de Ponce Pilate à Jérusalem, associées à la montée de [[Jésus-Christ]] lors de sa Passion ?
+Quel est l'escalier situé à Rome, réputé pour avoir 28 marches venant prétendument du palais de [[Ponce Pilate]] à Jérusalem, associées à la montée de [[Jésus-Christ]] lors de sa Passion ?
 
 Quel escalier, que l'on peut escalader uniquement à genoux en signe de pénitence, se trouve à proximité de la basilique [[Saint-Jean-de-Latran]] [[Latran]] ?
 

@@ -31,17 +31,14 @@ questions:
   - Ancienne capitale du Tonkin puis siège du gouvernement général de l'Indochine française, je suis la capitale du Viêt Nam.
 culture_g_score: 69
 culture_g_justification: "Capitale asiatique bien connue, régulièrement associée au Viêt Nam, à la guerre d'Indochine et à son patrimoine historique."
+revue_claude: 2026-12-08
 ---
 ![Image de Hanoï](https://upload.wikimedia.org/wikipedia/commons/2/20/Sunset_over_Hanoi_After_the_Rain.jpg)
 
 ![[Carte_Hanoï.png]]
 ###### Questions
 
-Quel est le nom de la capitale du [[Viêt Nam]], célèbre pour son [[Ancienne Ville]] et le mausolée de [[Hô Chi Minh]] ?
-
-Quelle ville abrite le célèbre [[Pont du Soleil Levant]], un pont en bois laqué rouge construit au [[XVIe siècle]] ?
-
-Quelle ville a été le site de la [[Conférence de Genève de 1954]] qui a mis fin à la [[guerre d'Indochine]] ?
+Quelle capitale n'est, par sa population, que la deuxième ville du Viêt Nam, après Hô Chi Minh-Ville ?
 
 ###### Description
 
@@ -67,3 +64,11 @@ Elle est célèbre pour son vieux quartier, également connu sous le nom de [[36
 Un fait étonnant concernant [[Hanoi]] est l'existence du [[Pont Long Biên]], un ouvrage emblématique conçu par l'architecte français [[Gustave Eiffel]] en 1899, qui fut un des premiers ponts à être bombardé pendant la [[Guerre du Vietnam]]. 
 
 Entourée de lacs, notamment le célèbre [[Lac Hoàn Kiếm]], Hanoi a une particularité rare pour une capitale asiatique : elle compte plus de lacs que toute autre grande ville asiatique, ce qui lui confère une atmosphère unique.
+
+###### Archives questions
+
+Quel est le nom de la capitale du [[Viêt Nam]], célèbre pour son [[Ancienne Ville]] et le mausolée de [[Hô Chi Minh]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville abrite le célèbre [[Pont du Soleil Levant]], un pont en bois laqué rouge construit au [[XVIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle ville a été le site de la [[Conférence de Genève de 1954]] qui a mis fin à la [[guerre d'Indochine]] ? <!-- cm003 archivée 2026-11-23 -->

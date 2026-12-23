@@ -24,7 +24,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quelle actrice française tient en 2005 le rôle principal de la série télévisée « Clara Sheller » ?
+Quelle actrice française tient en 2005 le rôle principal de la série télévisée « [[Clara Sheller]] » ?
 
 Quelle actrice incarne Michèle Charpin-Vasseur dans « La Fleur du mal » de [[Claude Chabrol]] ?
 
@@ -32,6 +32,6 @@ Quelle actrice française, née à Paris en 1978, joue dans « Le Grand Bain » 
 
 ###### Description
 
-[[Mélanie Doutey]] est une actrice française de cinéma et de théâtre, née le 22 novembre 1978 à Paris. Au cinéma, elle joue notamment dans « Le Frère du guerrier » de Pierre Jolivet (2000), « La Fleur du mal » de [[Claude Chabrol]], « El Lobo » (2004), « La French » de Cédric Jimenez (2014) et [[Le Grand bain|Le Grand Bain]] de Gilles Lellouche (2018).
+[[Mélanie Doutey]] est une actrice française de cinéma et de théâtre, née le 22 novembre 1978 à Paris. Au cinéma, elle joue notamment dans « Le Frère du guerrier » de [[Pierre Jolivet]] (2000), « La Fleur du mal » de [[Claude Chabrol]], « El Lobo » (2004), « La French » de Cédric Jimenez (2014) et [[Le Grand bain|Le Grand Bain]] de Gilles Lellouche (2018).
 
-À la télévision, elle tient en 2005 le rôle principal de la série « Clara Sheller ». Elle joue aussi au théâtre et réalise en 2019 un premier court-métrage, « Avanti ».
+À la télévision, elle tient en 2005 le rôle principal de la série « [[Clara Sheller]] ». Elle joue aussi au théâtre et réalise en 2019 un premier court-métrage, « Avanti ».

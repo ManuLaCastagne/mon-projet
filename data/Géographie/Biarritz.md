@@ -26,17 +26,18 @@ questions:
  - Quelle ville, située sur le golfe de Gascogne, abrite l'ancienne villa Eugénie, construite à l'instigation de Napoléon III?
 culture_g_score: 64
 culture_g_justification: "Station balnéaire française connue pour l’impératrice Eugénie, le surf, la culture basque et le G7, sans portée universelle."
+revue_claude: 2026-12-18
 ---
 ![Image de Biarritz](https://upload.wikimedia.org/wikipedia/commons/5/5d/Biarritz_%28View_from_the_Lighthouse%29.jpg)
 
 ![[Carte_Biarritz.png]]
 ###### Questions
 
-Dans quelle ville française, célèbre pour son architecture éclectique, l'[[impératrice Eugénie]] fit-elle construire une résidence d'été en 1854 ? 
+Dans quelle ville [[Napoléon III]] fait-il construire en 1854 la villa Eugénie, en cadeau à son épouse ?
 
-Quel lieu de villégiature sur la côte atlantique a accueilli la première compétition de surf en [[Europe]] en 1957 ?
+Dans quelle ville le scénariste [[Peter Viertel]], venu pour le tournage du ''Soleil se lève aussi'' (1957), utilise-t-il une planche de surf ?
 
-Quelle ville basque a accueilli le [[G7]] en 2019, renforçant sa réputation comme destination internationale ?
+Quelle ville basque accueille du 24 au 26 août 2019 le sommet du [[G7]] ?
 
 ###### Description
 
@@ -47,3 +48,11 @@ Depuis le 19ème siècle, elle est prisée par l'aristocratie européenne, en pa
 Un fait étonnant à propos de Biarritz est qu'elle possède l'une des toutes premières stations de surf d'Europe, attirant des surfeurs du monde entier dès le début des années 1950. 
 
 Les lumières emblématiques de son phare, qui date de 1834, continuent de guider les marins le long de cette côte particulièrement pittoresque et parfois dangereuse.
+
+###### Archives questions
+
+Dans quelle ville française, célèbre pour son architecture éclectique, l'[[impératrice Eugénie]] fit-elle construire une résidence d'été en 1854 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel lieu de villégiature sur la côte atlantique a accueilli la première compétition de surf en [[Europe]] en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle ville basque a accueilli le [[G7]] en 2019, renforçant sa réputation comme destination internationale ? <!-- cm003 remplacée 2026-11-23 -->

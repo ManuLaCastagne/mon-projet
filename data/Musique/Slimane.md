@@ -39,6 +39,6 @@ Quel artiste a sorti son premier album intitulé "[[À bout de rêves]]" en 2016
 
 Né le 13 octobre 1989, Slimane Nebchi, de son vrai nom, est un artiste polyglotte, maîtrisant non seulement le français mais aussi l'anglais et l'arabe. 
 
-Un fait étonnant est que Slimane a battu un record en participant à "The Voice" en France, devenant le premier gagnant à avoir refusé les éditions précédentes du même programme dans plusieurs pays. 
+Un fait étonnant est que Slimane a battu un record en participant à "[[The Voice]]" en France, devenant le premier gagnant à avoir refusé les éditions précédentes du même programme dans plusieurs pays. 
 
 En 2017, il a collaboré avec la chanteuse [[Vitaa]], avec qui il a sorti plusieurs tubes, confirmant ainsi leur duo comme l'un des plus populaires en France.

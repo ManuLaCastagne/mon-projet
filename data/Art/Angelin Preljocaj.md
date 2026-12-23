@@ -35,13 +35,13 @@ Quel chorégraphe français d'origine albanaise, né en 1957, a fondé sa compag
 
 Quel chorégraphe a créé en 2008 un ballet « Blanche-Neige » dont les costumes sont signés [[Jean Paul Gaultier]] ?
 
-Quel chorégraphe dirige depuis 1996 le Centre chorégraphique national d'Aix-en-Provence ?
+Quel chorégraphe dirige depuis 1996 le Centre chorégraphique national d'[[Aix-en-Provence]] ?
 
 ###### Description
 
 [[Angelin Preljocaj]], réputé chorégraphe français d'origine albanaise, est né en 1957 et est l'une des figures majeures de la danse contemporaine. 
 
-Il a fondé sa propre compagnie, le [[Ballet Preljocaj]], en 1985, basée à Aix-en-Provence, qui est devenue un centre d'excellence en matière de créations contemporaines.
+Il a fondé sa propre compagnie, le [[Ballet Preljocaj]], en 1985, basée à [[Aix-en-Provence]], qui est devenue un centre d'excellence en matière de créations contemporaines.
 
 Un fait étonnant sur [[Angelin Preljocaj]] est qu'il a collaboré avec le célèbre styliste [[Jean Paul Gaultier]] pour le ballet "Blanche Neige", une rencontre audacieuse entre danse et haute couture.
 

@@ -24,7 +24,7 @@ Quel est l'équipement inventé par [[Garrett Brown]] en 1975 qui permet de stab
 
 Comment se nomme l'appareil souvent utilisé au cinéma pour obtenir des plans fluides lors de scènes d'action ou de déplacements complexes ?
 
-Quel est le nom du système qui a été utilisé pour la première fois dans le film [[Rocky]] pour filmer les scènes où Sylvester Stallone court dans les rues de [[Philadelphie]] ?
+Quel est le nom du système qui a été utilisé pour la première fois dans le film [[Rocky]] pour filmer les scènes où [[Sylvester Stallone]] court dans les rues de [[Philadelphie]] ?
 
 ###### Description
 

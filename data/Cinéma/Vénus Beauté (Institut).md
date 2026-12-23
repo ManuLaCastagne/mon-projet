@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Quel film a remporté le César du meilleur film en 2000, mettant en lumière le quotidien des employées d'un institut de beauté ?
+Quel film a remporté le [[César du meilleur film]] en 2000, mettant en lumière le quotidien des employées d'un institut de beauté ?
 
 Quel projet cinématographique a été réalisé par [[Tonie Marshall]] en 1999, et a été le premier film réalisé par une femme à remporter le César du meilleur réalisateur ?
 

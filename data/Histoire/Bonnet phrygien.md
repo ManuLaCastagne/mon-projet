@@ -39,6 +39,6 @@ Le [[bonnet phrygien]] est un symbole emblématique associé à la liberté et �
 
 Cet accessoire trouve ses origines dans l'Antiquité, où il était porté par les esclaves affranchis de [[Rome]] et symbolisait déjà la liberté, bien avant qu'il ne devienne l'emblème de [[Marianne (journal)]], l'incarnation de la République française. 
 
-Un fait peu connu est que le plus grand bonnet phrygien jamais réalisé mesure près de 21 mètres de haut et a été exposé dans la ville de [[Carhaix-Plouguer]] en 2008, lors du Festival des Vieilles Charrues, établissant ainsi un record insolite. 
+Un fait peu connu est que le plus grand bonnet phrygien jamais réalisé mesure près de 21 mètres de haut et a été exposé dans la ville de [[Carhaix-Plouguer]] en 2008, lors du Festival des [[Vieilles Charrues]], établissant ainsi un record insolite. 
 
 Aujourd'hui, le bonnet phrygien continue d'être utilisé comme symbole républicain en France, apparaissant souvent sur les logos d'institutions publiques et lors d'événements historiques commémoratifs.

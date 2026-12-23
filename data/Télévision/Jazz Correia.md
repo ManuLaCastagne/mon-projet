@@ -27,7 +27,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quelle influenceuse est, avec son mari Laurent, au cœur de la téléréalité « JLC Family » ?
+Quelle influenceuse est, avec son mari Laurent, au cœur de la téléréalité « [[JLC Family]] » ?
 
 Quelle influenceuse française a publié son autobiographie intitulée "[[Tout Simplement Jazz]]" en 2020 ?
 

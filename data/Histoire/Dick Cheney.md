@@ -28,7 +28,7 @@ culture_g_justification: Personnalité politique importante de l'administration 
 
 ###### Questions
 
-En 2019, de quel homme politique, vice-président des Etats-Unis à l'époque de George W. Bush, Adam McKay dresse-t-il un portrait dans "Vice" ?
+En 2019, de quel homme politique, vice-président des Etats-Unis à l'époque de [[George W. Bush]], [[Adam McKay]] dresse-t-il un portrait dans "Vice" ?
 
 ###### Description
 

@@ -31,7 +31,7 @@ Quelle femme de lettres née en 1890 a vu ses romans policiers comme "[[Le Crime
 
 Quel célèbre autrice de romans policiers décédée en 1976 est également connue sous le pseudonyme de [[Mary Westmacott]] ?
 
-Qui est la Reine du crime ?
+Qui est la [[Reine du crime]] ?
 
 ###### Description
 

@@ -22,17 +22,19 @@ indice_6 :
   - Once Upon a Time in Hollywood
 culture_g_score: 73
 culture_g_justification: "Vedette internationale associée à Barbie, Scorsese, Moi Tonya et plusieurs succès récents, avec une forte présence dans les quiz contemporains."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-15
 ---
 ![Image de Margot Robbie](https://upload.wikimedia.org/wikipedia/commons/9/98/Margot_Robbie_at_Somerset_House_in_2013_%28cropped%29.jpg)
 
 ###### Questions
 
-Quelle actrice joue [[Naomi Lapaglia]], seconde épouse de Jordan Belfort, dans Le Loup de Wall Street de [[Martin Scorsese]] (2013) ?
+Quelle actrice joue [[Naomi Lapaglia]], seconde épouse de Jordan Belfort, dans Le Loup de [[Wall Street]] de [[Martin Scorsese]] (2013) ?
 
 Quelle actrice australienne incarne la patineuse [[Tonya Harding]] dans [[Moi, Tonya]] (2017) ?
 
 Quelle actrice a été nommée à l'Oscar du meilleur second rôle féminin pour [[Bombshell]] (2019), aux côtés de [[Nicole Kidman]] ?
+
+Quelle actrice tient le rôle-titre de « [[Barbie (film)|Barbie]] » (2023) de [[Greta Gerwig]], film qu'elle coproduit avec sa société [[LuckyChap Entertainment]] ? <!-- cm043 enrichissement 2026-12-08 -->
 
 ###### Description
 

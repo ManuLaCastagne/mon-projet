@@ -25,16 +25,17 @@ questions:
   - Les tubes "Jour 1", "Avenir", jouant la jeune Paula dans la comédie "La Famille Bélier", j'ai sorti mon 3e album en 2020, je suis…
 culture_g_score: 64
 culture_g_justification: "Personnalité très connue de la chanson et du cinéma français contemporain, mais encore moins structurante que les grandes figures historiques de la musique."
+revue_claude: 2026-12-19
 ---
 ![Image de Louane](https://upload.wikimedia.org/wikipedia/commons/6/66/Louane-0699.jpg)
 
 ###### Questions
 
-Quel est le nom de l'artiste qui a remporté le [[César]] du Meilleur Espoir Féminin en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
+Quel est le nom de l'artiste qui a remporté le [[César]] du [[Meilleur Espoir Féminin]] en 2015 pour son rôle dans le film [[La Famille Bélier]] ?
 
-Quelle chanteuse originaire d'[[Hénin-Beaumont]] a participé en 2009 à "[[L'école des stars]]" avant de se faire remarquer dans "[[The Voice]]" à 17 ans?
+Quelle chanteuse, qui a grandi à [[Hénin-Beaumont]], a participé à 12 ans à ''[[L'École des stars]]'' en 2009 ?
 
-Quelle chanteuse a participé en tant que finaliste à l'émission [[The Voice]] : [[La Plus Belle Voix]] en 2013 avant de lancer sa carrière musicale ?
+Quelle chanteuse a atteint la demi-finale de la deuxième saison de ''[[The Voice : La Plus Belle Voix]]'' en 2013 ?
 
 Quel est le nom de l'interprète de la chanson "[[Jour 1]]", extraite de l'album "[[Chambre 12]]" sorti en 2015 ?
 
@@ -48,3 +49,8 @@ Un fait étonnant la concernant est qu'elle a enregistré un record incroyable e
 
 En plus de sa carrière de chanteuse, [[Louane]] a également brillé au cinéma, remportant en 2015 le [[César du meilleur espoir féminin]] pour son rôle dans le film « [[La Famille Bélier]] ».
 
+###### Archives questions
+
+Quelle chanteuse originaire d'[[Hénin-Beaumont]] a participé en 2009 à "[[L'école des stars]]" avant de se faire remarquer dans "[[The Voice]]" à 17 ans? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle chanteuse a participé en tant que finaliste à l'émission [[The Voice]] : [[La Plus Belle Voix]] en 2013 avant de lancer sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->

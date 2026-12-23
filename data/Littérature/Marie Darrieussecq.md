@@ -22,18 +22,19 @@ indice_6:
   - Prix Médicis 2013
 culture_g_score: 43
 culture_g_justification: "Autrice contemporaine connue pour Truismes et plusieurs prix littéraires, mais encore peu incontournable dans la culture générale large."
+revue_claude: 2026-12-21
 ---
 ![Image de Marie Darrieussecq](https://upload.wikimedia.org/wikipedia/commons/7/7e/Marie_Darrieussecq-Strasbourg_2011_%284%29.jpg)
 
 ###### Questions
 
-Quel écrivain et psychanalyste française, née en 1969, a connu un succès fulgurant avec son premier roman "[[Truismes]]", publié en 1996 ?
+Quelle écrivaine et psychanalyste née en 1969 à [[Bayonne]] connaît un succès fulgurant avec son premier roman, paru en 1996 ?
 
 En 2019, quelle femme de lettres française publie "La Mer à l'envers", plus de 20 ans après le succès du roman "Truismes"?
 
-Cette auteure a été la première à remporter le prix [[Médicis]] pour son livre "[[Il faut beaucoup aimer les hommes]]" en 2013 ; de qui s'agit-il ?
+Quelle romancière reçoit en 2013 le [[prix Médicis]] et le prix des prix pour « Il faut beaucoup aimer les hommes » ?
 
-Quel membre de l'[[Académie Goncourt]], élue en 2020, est également connue pour son engagement contre le plagiat dans le monde littéraire ?
+Quelle romancière, accusée de « plagiat psychique » par [[Camille Laurens]], publie en 2010 « Rapport de police », essai sur le plagiat ?
 
 ###### Description
 
@@ -41,6 +42,14 @@ Quel membre de l'[[Académie Goncourt]], élue en 2020, est également connue po
 
 Née le 3 janvier 1969 à [[Bayonne]], elle devient célèbre en 1996 avec la publication de son premier roman, "[[Truismes]]", qui s'est écoulé à plus de 300,000 exemplaires, un succès colossal pour une œuvre littéraire d'un auteur débutant. 
 
-Un fait étonnant est que [[Marie Darrieussecq]] a été la première femme à recevoir à la fois le prix Médicis et le prix des Prix pour son roman "Il faut beaucoup aimer les hommes" en 2013. 
+Un fait étonnant est que [[Marie Darrieussecq]] a été la [[première femme]] à recevoir à la fois le prix Médicis et le prix des Prix pour son roman "Il faut beaucoup aimer les hommes" en 2013. 
 
 Elle est également reconnue pour sa capacité à mêler thèmes sociaux et fiction dans ses écrits, abordant souvent les questions de l'identité et de la transformation.
+
+###### Archives questions
+
+Quel membre de l'[[Académie Goncourt]], élue en 2020, est également connue pour son engagement contre le plagiat dans le monde littéraire ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel écrivain et psychanalyste française, née en 1969, a connu un succès fulgurant avec son premier roman "[[Truismes]]", publié en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Cette auteure a été la première à remporter le prix [[Médicis]] pour son livre "[[Il faut beaucoup aimer les hommes]]" en 2013 ; de qui s'agit-il ? <!-- cm003 remplacée 2026-11-23 -->

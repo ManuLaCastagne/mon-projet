@@ -41,6 +41,6 @@ Qui a été choisie comme juge dans l'émission de téléréalité de chant [[X 
 
 Elle est devenue célèbre en France grâce à son single [[La neige au Sahara]], qui a été un succès mondial en 1997 et s'est vendu à plus de 500 000 exemplaires. 
 
-En 2012, [[Anggun]] a représenté la France au [[Concours Eurovision de la chanson]] à Bakou avec son titre [[Echo (You and I)]], marquant un événement notable dans sa carrière. 
+En 2012, [[Anggun]] a représenté la France au [[Concours Eurovision de la chanson]] à [[Bakou]] avec son titre [[Echo (You and I)]], marquant un événement notable dans sa carrière. 
 
 Un fait étonnant concernant [[Anggun]] est qu'elle a été la première artiste indonésienne à avoir signé avec un label musical international (Columbia Records en 1996), ce qui lui a permis d'établir sa carrière sur la scène internationale.

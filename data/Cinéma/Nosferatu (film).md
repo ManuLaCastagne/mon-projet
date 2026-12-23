@@ -30,13 +30,13 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel film muet de [[F. W. Murnau]], sorti en 1922, adapte sans autorisation le « [[Dracula]] » de [[Bram Stoker]] ?
+Quel film muet de [[F. W. Murnau]], sorti en 1922, adapte sans autorisation le « [[Dracula (roman)|Dracula]] » de [[Bram Stoker]] ?
 
 Quel film d'horreur expressionniste allemand met en scène le personnage du comte [[Orlok]], qui a été interprété par [[Max Schreck]] ?
 
 ###### Description
 
-[[Nosferatu]], réalisé par [[Friedrich Wilhelm Murnau]] en 1922, est un chef-d'œuvre du cinéma expressionniste allemand, célèbre pour être l'une des toutes premières adaptations non officielles du roman [[Dracula]] de [[Bram Stoker]]. 
+[[Nosferatu]], réalisé par [[Friedrich Wilhelm Murnau]] en 1922, est un chef-d'œuvre du cinéma expressionniste allemand, célèbre pour être l'une des toutes premières adaptations non officielles du roman [[Dracula (roman)|Dracula]] de [[Bram Stoker]]. 
 
 Le film met en scène [[Max Schreck]] dans le rôle du comte Orlok, dont l'apparence terrifiante et certaines caractéristiques distinctes ont durablement influencé le genre horrifique. 
 

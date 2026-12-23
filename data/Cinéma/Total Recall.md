@@ -22,6 +22,7 @@ indice_6:
   - science-fiction
 culture_g_score: 76
 culture_g_justification: "Classique de science-fiction populaire, utile pour Verhoeven, Schwarzenegger, Philip K. Dick, Mars et les effets spéciaux."
+revue_claude: 2026-12-08
 ---
 ![Image de Total Recall](https://upload.wikimedia.org/wikipedia/commons/4/4c/TotalRecall_2012_logo.PNG)
 
@@ -29,11 +30,9 @@ culture_g_justification: "Classique de science-fiction populaire, utile pour Ver
 
 Quel film de [[Paul Verhoeven]] de 1990 met en scène [[Arnold Schwarzenegger]] dans un rôle où il ne sait plus si ses souvenirs de la planète [[Mars]] sont réels ou implantés ? <!-- score: 4 -->
 
-Quel film, basé sur la nouvelle "[[Souvenirs à vendre]]" de [[Philip K. Dick]], a remporté l'[[Oscar des meilleurs effets visuels]] en 1991 ?  
+Quel film de [[Paul Verhoeven]] adapte la nouvelle « Souvenirs à vendre » de [[Philip K. Dick]] ?
 
-Quel film imagine une entreprise qui propose d'implanter des faux souvenirs à ses clients et voit un homme se rendre ainsi sur Mars ?
-
-Dans quel film d'[[anticipation]] des années 1990 assiste-t-on à une scène mémorable où une femme possède [[trois seins]], scène devenue emblématique du cinéma de [[science-fiction]] ?
+Dans quel film la société Rekall propose-t-elle d'implanter des souvenirs factices à ses clients ?
 
 ###### Description
 
@@ -42,3 +41,11 @@ Dans quel film d'[[anticipation]] des années 1990 assiste-t-on à une scène m�
 Le long métrage met en vedette [[Arnold Schwarzenegger]] dans le rôle de [[Douglas Quaid]], un ouvrier en quête de sa véritable identité à travers un voyage mental sur [[Mars]] avec [[Sharon Stone]].
 
 Le film a été nominé aux Oscars en 1991 et a remporté le prix des meilleurs effets visuels.
+
+###### Archives questions
+
+Dans quel film d'[[anticipation]] des années 1990 assiste-t-on à une scène mémorable où une femme possède [[trois seins]], scène devenue emblématique du cinéma de [[science-fiction]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film, basé sur la nouvelle "[[Souvenirs à vendre]]" de [[Philip K. Dick]], a remporté l'[[Oscar des meilleurs effets visuels]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel film imagine une entreprise qui propose d'implanter des faux souvenirs à ses clients et voit un homme se rendre ainsi sur Mars ? <!-- cm003 remplacée 2026-11-23 -->

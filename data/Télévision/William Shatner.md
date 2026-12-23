@@ -27,12 +27,12 @@ revue_claude: 2026-12-07
 
 Quel acteur canadien a incarné le capitaine James T. Kirk dans la série « [[Star Trek]] » ?
 
-Quel acteur de la série « Star Trek » a coécrit et réalisé le cinquième film de la saga, « L'Ultime Frontière » (1989) ?
+Quel acteur de la série « [[Star Trek]] » a coécrit et réalisé le cinquième film de la saga, « L'Ultime Frontière » (1989) ?
 
-Quel acteur né à Montréal en 1931 a joué le sergent T. J. Hooker dans la série policière « Hooker » ?
+Quel acteur né à [[Montréal]] en 1931 a joué le sergent T. J. Hooker dans la série policière « Hooker » ?
 
 ###### Description
 
-[[William Shatner]], né en 1931 à Montréal, est un acteur, réalisateur, scénariste, chanteur, écrivain et producteur canadien.
+[[William Shatner]], né en 1931 à [[Montréal]], est un acteur, réalisateur, scénariste, chanteur, écrivain et producteur canadien.
 
 Il incarne le capitaine James T. Kirk dans la série « [[Star Trek]] », rôle qu'il reprend dans la série animée et dans sept films, dont « Star Trek 5 », qu'il a coécrit et réalisé. Il joue aussi le sergent T. J. Hooker dans la série policière « Hooker ».

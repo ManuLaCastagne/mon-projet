@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Quel État [[Giuseppe Garibaldi]] a-t-il conquis en 1860 lors de l'expédition des [[Mille]] ?
 
-Quel État souverain d'Italie du Sud a existé de 1816 à 1861, avec Naples pour capitale ?
+Quel État souverain d'Italie du Sud a existé de 1816 à 1861, avec [[Naples]] pour capitale ?
 
 ###### Description
 

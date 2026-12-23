@@ -24,16 +24,15 @@ questions:
  - Quelle musique de jazz, à l'origine écrite pour piano, est désignée par un nom anglais signifiant temps déchiqueté?
 culture_g_score: 60
 culture_g_justification: "Genre classique de l'histoire du jazz et de la musique américaine, surtout exploitable par Scott Joplin, la syncope et quelques morceaux célèbres."
+revue_claude: 2026-12-09
 ---
 ![Image de Ragtime](https://upload.wikimedia.org/wikipedia/commons/c/cc/Sweet_Potatoes_A_Ragtime_March_1906.pdf)
 
 ###### Questions
 
-Quel genre musical, popularisé par [[Scott Joplin]], a connu un grand succès aux États-Unis entre 1895 et 1919, et est souvent considéré comme le précurseur du [[jazz]] ?
+Quel genre musical né aux États-Unis, extrêmement populaire entre 1897 et 1918, mêle la syncope africaine et la musique classique ?
 
-Quel style musical, caractérisé par son utilisation du [[piano]] et ses rythmes syncopés, a été immortalisé par la composition « [[Maple Leaf Rag]] », publiée pour la première fois en 1899 ?
-
-Qui est le compositeur de « [[The Entertainer]] », une célèbre pièce de [[piano]] de 1902, emblématique d'un genre musical qui a influencé la musique populaire du début du [[XXe siècle]] ?
+Quel genre musical a pour plus célèbre compositeur l'Afro-Américain [[Scott Joplin]] ?
 
 ###### Description
 
@@ -44,3 +43,11 @@ Associé principalement à [[Scott Joplin]], surnommé le "roi du ragtime", ce s
 Un fait étonnant est que le ragtime, bien qu'éclipsé par le jazz au début du XXe siècle, a connu un regain d'intérêt grâce au film [[The Sting]] de 1973, dont la bande originale a remporté un Oscar. 
 
 En 1899, Joplin a publié «[[Maple Leaf Rag]]», qui devint rapidement le premier morceau de ragtime à surpasser le million de partitions vendues, établissant un record à l'époque.
+
+###### Archives questions
+
+Quel genre musical, popularisé par [[Scott Joplin]], a connu un grand succès aux États-Unis entre 1895 et 1919, et est souvent considéré comme le précurseur du [[jazz]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui est le compositeur de « [[The Entertainer]] », une célèbre pièce de [[piano]] de 1902, emblématique d'un genre musical qui a influencé la musique populaire du début du [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel style musical, caractérisé par son utilisation du [[piano]] et ses rythmes syncopés, a été immortalisé par la composition « [[Maple Leaf Rag]] », publiée pour la première fois en 1899 ? <!-- cm003 remplacée 2026-11-23 -->

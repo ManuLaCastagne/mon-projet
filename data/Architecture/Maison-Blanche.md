@@ -24,7 +24,8 @@ indice_6:
 culture_g_score: 97
 culture_g_justification: "Résidence présidentielle américaine et symbole politique mondial, la Maison-Blanche est un marronnier très transversal des quiz."
 ---
-![Image de Maison-Blanche](https://upload.wikimedia.org/wikipedia/commons/7/75/Chantier_Station_M%C3%A9tro_Maison_Blanche_Paris_XIIIe_Paris_8.jpg)
+![Image de Maison-Blanche](https://upload.wikimedia.org/wikipedia/commons/2/2e/White_House_lawn.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/75/Chantier_Station_M%C3%A9tro_Maison_Blanche_Paris_XIIIe_Paris_8.jpg -->
 
 ###### Questions
 

@@ -30,7 +30,7 @@ revue_claude: 2026-11-24
 
 Quel acteur britannique a remporté l'Oscar du meilleur acteur pour le rôle du major Pollock dans « [[Tables séparées]] » (1958) ?
 
-Quel acteur incarne Phileas Fogg dans « [[Le Tour du monde en quatre-vingts jours (film, 1956)|Le Tour du monde en quatre-vingts jours]] » de [[Michael Anderson]] (1956) ?
+Quel acteur incarne [[Phileas Fogg]] dans « [[Le Tour du monde en quatre-vingts jours (film, 1956)|Le Tour du monde en quatre-vingts jours]] » de [[Michael Anderson]] (1956) ?
 
 Quel acteur britannique, coprésentateur des Oscars 1974, a lancé un trait d'humour resté célèbre après l'irruption d'un streaker sur scène ?
 
@@ -40,7 +40,7 @@ Quel acteur britannique, coprésentateur des Oscars 1974, a lancé un trait d'hu
 
 Il est également célèbre pour ses apparitions dans des films tels que "Le Tour du monde en quatre-vingts jours" (1956) et "La Panthère rose" (1963) aux côtés de [[Peter Sellers]]. 
 
-Fait étonnant, David Niven a servi comme lieutenant-colonel dans l'armée britannique pendant la Seconde Guerre mondiale, une expérience peu commune pour un acteur de son envergure à cette époque. 
+Fait étonnant, David Niven a servi comme lieutenant-colonel dans l'armée britannique pendant la [[Seconde Guerre mondiale]], une expérience peu commune pour un acteur de son envergure à cette époque. 
 
 David Niven est aussi connu pour avoir été présentateur de la cérémonie des [[Oscars]] en 1974, où son professionnalisme a brillé alors qu'il a géré avec humour une interruption impromptue causée par un streaker qui a traversé la scène.
 

@@ -39,4 +39,4 @@ Ayant remporté trois tournois du Grand Chelem en simple, il a surpassé de nomb
 
 Un fait étonnant à propos de [[Stan Wawrinka]] est qu'en 2014, il a mis fin à une série de 52 finales de tournois du Grand Chelem dominées exclusivement par [[Roger Federer]], [[Rafael Nadal]], [[Novak Djokovic]] et [[Andy Murray]], en remportant l'Open d’Australie. 
 
-En plus de ses performances en simple, il a également remporté la médaille d'or en double avec [[Roger Federer]] lors des Jeux olympiques de [[Pékin 2008]].
+En plus de ses performances en simple, il a également remporté la médaille d'or en double avec [[Roger Federer]] lors des [[Jeux Olympiques|Jeux olympiques]] de [[Pékin 2008]].

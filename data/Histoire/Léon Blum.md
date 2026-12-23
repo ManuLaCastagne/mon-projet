@@ -39,6 +39,6 @@ Quel leader du Front populaire a introduit des avancées sociales majeures comme
 
 Sous sa direction, la France a vu la mise en place des congés payés et de la semaine de travail de 40 heures, des avancées sociales significatives pour l'époque. 
 
-Un fait étonnant et peu connu est que [[Léon Blum]], après avoir été emprisonné par le régime de Vichy, est devenu le premier dirigeant socialiste à retourner au pouvoir après la Seconde Guerre mondiale, servant à nouveau en tant que président du Conseil en 1946. 
+Un fait étonnant et peu connu est que [[Léon Blum]], après avoir été emprisonné par le régime de Vichy, est devenu le premier dirigeant socialiste à retourner au pouvoir après la [[Seconde Guerre mondiale]], servant à nouveau en tant que président du Conseil en 1946. 
 
 En 1926, au sommet de sa carrière littéraire, il a aussi été membre de l'Académie Goncourt, un lien inattendu entre politique et littérature.

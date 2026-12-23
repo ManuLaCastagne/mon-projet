@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quelle ville, traversée par la [[Limmat]], est la plus peuplée de Suisse ?
 
-Dans quelle ville [[Albert Einstein]] obtint-il en [[1900]] son diplôme de l'École polytechnique fédérale ?
+Dans quelle ville [[Albert Einstein]] obtint-il en [[1900]] son diplôme de l'[[École Polytechnique|École polytechnique]] fédérale ?
 
 Dans quelle ville le mouvement [[dada]] est-il né en [[1916]] au [[Cabaret Voltaire]] ?
 

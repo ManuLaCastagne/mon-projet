@@ -22,6 +22,7 @@ questions:
  - En 1968, quel athlète américain réalise un bond à 8m90, établissant un nouveau record du monde ?
 culture_g_score: 77
 culture_g_justification: "Exploit olympique spectaculaire et durablement célèbre, fréquemment utilisé pour interroger le saut en longueur et Mexico 1968."
+revue_claude: 2026-12-12
 ---
 ![Image de Bob Beamon](https://upload.wikimedia.org/wikipedia/commons/a/aa/1992_Bob_Beamon.JPG)
 
@@ -37,7 +38,7 @@ Qui est resté détenteur du record du monde de saut en longueur pendant près d
 
 [[Bob Beamon]] est né le 29 août 1946 à [[South Jamaica]], un quartier du [[Queens]] à [[New York]]. 
 
-Lors des Jeux olympiques d'été de [[1968]] à [[Mexico]], il a établi un record du monde incroyable dans le saut en longueur avec un bond de 8,90 mètres, battant l'ancien record de 55 centimètres. 
+Lors des [[Jeux Olympiques|Jeux olympiques]] d'été de [[1968]] à [[Mexico]], il a établi un record du monde incroyable dans le saut en longueur avec un bond de 8,90 mètres, battant l'ancien record de 55 centimètres. 
 
 Ce record est resté invaincu pendant près de 23 ans, jusqu'à ce que [[Mike Powell]] le dépasse en [[1991]]. 
 

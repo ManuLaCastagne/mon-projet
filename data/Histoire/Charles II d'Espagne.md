@@ -28,9 +28,9 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel souverain, dernier Habsbourg à régner à Madrid, avait une santé fragile attribuée à la consanguinité de sa famille ?
+Quel souverain, dernier Habsbourg à régner à [[Madrid]], avait une santé fragile attribuée à la consanguinité de sa famille ?
 
-Quel roi a régné à Madrid de 1665 à 1700, sa mort sans enfant ouvrant une guerre de succession européenne ?
+Quel roi a régné à [[Madrid]] de 1665 à 1700, sa mort sans enfant ouvrant une guerre de succession européenne ?
 
 Quel roi, mort en 1700, fut surnommé « l'Ensorcelé » (el Hechizado), car on attribuait son état physique à des sortilèges ?
 

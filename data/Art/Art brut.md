@@ -40,7 +40,7 @@ Quelle approche artistique, développée dans les années 1940, englobe des trav
 
 L'[[Art brut]] est un concept élaboré par l'artiste [[Jean Dubuffet]] en 1945, pour désigner des créations réalisées par des personnes exemptes de culture artistique officielle, souvent à l'écart des circuits traditionnels des beaux-arts. 
 
-Un fait étonnant sur l'Art brut est l'existence du [[Collection de l'Art Brut]] à Lausanne, inaugurée en 1976, qui est la toute première institution dédiée exclusivement à ce courant artistique.
+Un fait étonnant sur l'Art brut est l'existence du [[Collection de l'Art Brut]] à [[Lausanne]], inaugurée en 1976, qui est la toute première institution dédiée exclusivement à ce courant artistique.
 
 Dubuffet s'intéressait particulièrement aux œuvres d'artistes autodidactes, comme celles exposées à [[L'Aracine]], un musée qui, avant sa fermeture en 1999, abritait l'une des plus grandes collections d'Art brut en France.
 

@@ -38,7 +38,7 @@ Quel acteur prête sa voix au Chat potté dans [[Shrek 2]] (2004) ?
 
 ###### Description
 
-[[Antonio Banderas]], acteur espagnol né en 1960, a fait ses débuts dans le cinéma avec le réalisateur [[Pedro Almodóvar]] dans les années 1980, notamment avec le film *[[La Loi du Désir]]* sorti en 1987. Il s'est ensuite imposé à [[Hollywood]] avec son rôle dans le film *[[Desperado]]* de [[Robert Rodriguez]] en 1995, qui a marqué le début de sa renommée internationale. [[Banderas]] a également incarné le personnage du célèbre masqué dans *[[Le Masque de Zorro]]* en 1998, aux côtés de [[Catherine Zeta-Jones]] et [[Anthony Hopkins]]. En 2019, il a reçu le prix d'interprétation masculine au Festival de Cannes pour son rôle dans le film *[[Douleur et Gloire]]*, de nouveau sous la direction d'[[Almodóvar]].
+[[Antonio Banderas]], acteur espagnol né en 1960, a fait ses débuts dans le cinéma avec le réalisateur [[Pedro Almodóvar]] dans les années 1980, notamment avec le film *[[La Loi du Désir]]* sorti en 1987. Il s'est ensuite imposé à [[Hollywood]] avec son rôle dans le film *[[Desperado]]* de [[Robert Rodriguez]] en 1995, qui a marqué le début de sa renommée internationale. [[Banderas]] a également incarné le personnage du célèbre masqué dans *[[Le Masque de Zorro]]* en 1998, aux côtés de [[Catherine Zeta-Jones]] et [[Anthony Hopkins]]. En 2019, il a reçu le prix d'interprétation masculine au [[Festival de Cannes]] pour son rôle dans le film *[[Douleur et Gloire]]*, de nouveau sous la direction d'[[Almodóvar]].
 
 ###### Archives questions
 

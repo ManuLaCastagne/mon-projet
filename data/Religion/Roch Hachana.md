@@ -33,6 +33,6 @@ Quel événement, célébré depuis des millénaires par les communautés juives
 
 ###### Description
 
-[[Roch Hachana]], souvent célébré comme le Nouvel An juif, est une fête particulièrement importante dans le calendrier hébraïque, marquant le début des "Jours redoutables" qui se terminent par [[Yom Kippour]]. Elle est majoritairement observée par la communauté juive, avec des célébrations actives notamment à [[Jérusalem]], une ville aux profondes racines spirituelles.
+[[Roch Hachana]], souvent célébré comme le [[Nouvel an|Nouvel An]] juif, est une fête particulièrement importante dans le calendrier hébraïque, marquant le début des "Jours redoutables" qui se terminent par [[Yom Kippour]]. Elle est majoritairement observée par la communauté juive, avec des célébrations actives notamment à [[Jérusalem]], une ville aux profondes racines spirituelles.
 
 Ce qui est peu connu, c'est que [[Roch Hachana]] peut durer deux jours depuis le IVe siècle, sur décision du Sanhédrin juif pour s'assurer de sa célébration correcte en diaspora, un fait marquant dans l'histoire juive. Un record lié à cette fête historique est le "plus long shofar du monde", mesurant 9,90 mètres, fabriqué en Allemagne et soufflé lors de [[Roch Hachana]] en 2004, enregistrant un événement unique et impressionnant pour marquer cette journée de grande importance.

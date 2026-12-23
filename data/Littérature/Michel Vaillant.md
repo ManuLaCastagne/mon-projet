@@ -22,12 +22,13 @@ indice_6:
   - Formule 1
 culture_g_score: 47
 culture_g_justification: "Héros automobile classique de la bande dessinée franco-belge, identifiable par son univers de courses mais peu transversal hors de la BD."
+revue_claude: 2026-12-21
 ---
 ![Image de Michel Vaillant](https://upload.wikimedia.org/wikipedia/commons/4/43/Logo_michel_vaillant_vaillante.png)
 
 ###### Questions
 
-En BD, quel pilote de Formule 1 créé par Jean Graton donne son nom à une série diffusée dès 1957 ? <!-- score: 6 -->
+En BD, quel pilote de [[Formule 1]] créé par [[Jean Graton]] donne son nom à une série diffusée dès 1957 ? <!-- score: 6 -->
 
 Quel héros de bande dessinée pilotant pour l'écurie [[Vaillante]] et vivant de nombreuses aventures automobiles a été introduit dans le magazine [[Tintin]] ?
 

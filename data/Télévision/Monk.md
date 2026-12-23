@@ -28,7 +28,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-Quelle série policière lancée en 2002 a pour héros un ancien policier de San Francisco souffrant de troubles obsessionnels compulsifs ?
+Quelle série policière lancée en 2002 a pour héros un ancien policier de [[San Francisco]] souffrant de troubles obsessionnels compulsifs ?
 
 Quelle série met en scène [[Tony Shalhoub]] en détective consultant terrorisé par les microbes ?
 

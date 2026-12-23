@@ -37,10 +37,10 @@ Quel lieu géographique de la capitale française a vu l'inauguration de l'[[Arc
 
 ###### Description
 
-La [[Place de l'Étoile]], officiellement renommée [[Place Charles de Gaulle]] en 1970, est située à Paris, en [[France]], et est célèbre pour son immense rond-point autour de l’Arc de triomphe construit entre 1806 et 1836. 
+La [[Place de l'Étoile]], officiellement renommée [[Place Charles de Gaulle]] en 1970, est située à Paris, en [[France]], et est célèbre pour son immense rond-point autour de l’[[Arc de Triomphe|Arc de triomphe]] construit entre 1806 et 1836. 
 
 Elle est le lieu de convergence de douze grandes avenues, dont l'avenue des [[Champs-Élysées]], formant un emblème urbain unique et complexe en matière de circulation, connu pour être l'un des plus grands ronds-points du monde. 
 
-[[Paris]], ville de naissance de la Place de l'Étoile sous sa forme actuelle, a vu en 1991 une première mondiale lorsqu'un avion, un [[Beechcraft Bonanza]], s'est posé au centre de cette fameuse place, une prouesse réalisée par le pilote [[Mathias Rust]] après son célèbre vol vers Moscou. 
+[[Paris]], ville de naissance de la Place de l'Étoile sous sa forme actuelle, a vu en 1991 une première mondiale lorsqu'un avion, un [[Beechcraft Bonanza]], s'est posé au centre de cette fameuse place, une prouesse réalisée par le pilote [[Mathias Rust]] après son célèbre vol vers [[Moscou]]. 
 
 Bien que son nom officiel honore [[Charles de Gaulle]], vétéran de la [[Deuxième Guerre mondiale]], elle reste familièrement appelée "Place de l'Étoile" par de nombreux Parisiens, sa dénomination originale symbolisant toujours l'éclat et le prestige de la capitale française.

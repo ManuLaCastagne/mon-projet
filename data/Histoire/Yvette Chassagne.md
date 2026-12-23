@@ -27,15 +27,15 @@ culture_g_justification: "Pionnière de l’administration française, mais pers
 
 ###### Questions
 
-Quel est le nom de la première femme à avoir été nommée préfète en France en [[1981]] ?
+Quel est le nom de la [[première femme]] à avoir été nommée préfète en France en [[1981]] ?
 
-Qui a été la première femme à intégrer le conseil d'administration de [[Renault]] en [[1984]] ?
+Qui a été la [[première femme]] à intégrer le conseil d'administration de [[Renault]] en [[1984]] ?
 
 Quelle personnalité a été la pionnière en devenant secrétaire général des [[Affaires économiques et financières]] au niveau du gouvernement français en [[1976]] ?
 
 ###### Description
 
-[[Yvette Chassagne]] est une figure marquante de l'administration française pour avoir été la première femme à occuper un poste de préfet en France, lorsqu'elle devient préfète du département de Seine-et-Marne en [[1981]]. 
+[[Yvette Chassagne]] est une figure marquante de l'administration française pour avoir été la [[première femme]] à occuper un poste de préfet en France, lorsqu'elle devient préfète du département de [[Seine-et-Marne]] en [[1981]]. 
 
 Née en [[1922]] à [[Poitiers]], elle a débuté sa carrière dans la fonction publique après avoir terminé ses études à l'[[École nationale d'administration]] (ENA), où elle faisait partie de la promotion de [[1949]]. 
 

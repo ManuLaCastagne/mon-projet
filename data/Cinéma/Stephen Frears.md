@@ -20,16 +20,17 @@ indice_6 :
   - High Fidelity
 culture_g_score: 63
 culture_g_justification: "Réalisateur britannique associé à plusieurs adaptations et films prestigieux, mais moins central que les grands noms du cinéma."
+revue_claude: 2026-12-16
 ---
 ![Image de Stephen Frears](https://upload.wikimedia.org/wikipedia/commons/5/52/Stephen_Frears_01.jpg)
 
 ###### Questions
 
-Quel réalisateur a dirigé le film [[Les Liaisons dangereuses]] sorti en [[1988]] ?
+Quel réalisateur a dirigé ''[[Les Liaisons dangereuses (film, 1988)|Les Liaisons dangereuses]]'' (1988), avec [[Glenn Close]] et [[John Malkovich]] ?
 
-Quel cinéaste britannique a réalisé [[The Queen]] avec [[Helen Mirren]] en [[2006]] ?
+Quel cinéaste britannique a réalisé ''[[The Queen]]'' avec [[Helen Mirren]] en 2006 ?
 
-Qui a reçu une nomination pour l'[[Oscar]] du meilleur réalisateur pour le film [[The Grifters]] en [[1990]] ?
+Quel réalisateur est nommé à l'[[Oscar du meilleur réalisateur]] pour ''[[Les Arnaqueurs (film)|Les Arnaqueurs]]'' (1990) ?
 
 ###### Description
 
@@ -40,3 +41,11 @@ Connu pour ses films audacieux et variés, il a dirigé des succès critiques te
 Un fait étonnant est qu'il a été nommé à deux reprises pour l'[[Oscar]] du meilleur réalisateur, mais n'a jamais remporté la prestigieuse récompense. 
 
 En 1988, il a réalisé "Dangerous Liaisons", un film qui a révélé l'étendue de son talent en adaptant des œuvres littéraires complexes à l'écran.
+
+###### Archives questions
+
+Quel cinéaste britannique a réalisé [[The Queen]] avec [[Helen Mirren]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a reçu une nomination pour l'[[Oscar]] du meilleur réalisateur pour le film [[The Grifters]] en [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réalisateur a dirigé le film [[Les Liaisons dangereuses]] sorti en [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->

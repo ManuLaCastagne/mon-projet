@@ -26,7 +26,7 @@ questions:
  - Dans quel océan le point Nemo...
 culture_g_score: 100
 culture_g_justification: "Le plus vaste océan est un marronnier exceptionnel reliant géographie, exploration, climat, biodiversité, îles et grands reliefs sous-marins."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-17
 ---
 ![Image de Pacifique](https://upload.wikimedia.org/wikipedia/commons/c/c4/Pacific_Ocean.png)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/4/48/Pacifique_de_Valigny.jpg -->
@@ -36,9 +36,9 @@ revue_claude: 2026-12-03
 
 Quel est l'océan qui a été traversé en 1928 par l'aviateur [[Charles Kingsford Smith]] lors du premier vol transpacifique reliant les [[États-Unis]] à l'[[Australie]] ? <!-- score: 4 -->
 
-Quel océan contient plus de 25 000 îles, ce qui en fait la région du monde avec le plus grand nombre d'îles, y compris les archipels de [[Polynésie]], [[Micronésie]] et [[Mélanésie]] ?
+Quel océan s'étend sur environ 165 millions de km², soit environ un tiers de la surface de la Terre ?
 
-Quel est l'océan où se trouve la fosse des [[Mariannes]], le point le plus profond de la [[Terre]], mesuré à une profondeur approximative de 10 994 mètres en 2010 ?
+Dans quel océan se trouve la [[fosse des Mariannes]], dont le point le plus bas mesurait 10 984 m selon les relevés de 2010 ?
 
 ###### Description
 
@@ -49,3 +49,9 @@ Entouré par des pays comme [[Japon]], [[Chili]] et [[Australie]], il abrite le 
 Un des faits étonnants concernant l'océan [[Pacifique]] est qu'il est le théâtre de la plus haute montagne du monde lorsqu'on mesure depuis sa base océanique jusqu'à son sommet : le [[Mauna Kea]] à [[Géographie/Hawaï]] mesure plus de 10 000 mètres de hauteur, surpassant même l'[[Mont Everest]], mais seuls 4 205 mètres s'élèvent au-dessus du niveau de la mer.
 
 Découvert en 1513 par l'explorateur espagnol [[Vasco Núñez de Balboa]], l'océan a été baptisé "Pacifique" par le navigateur [[Ferdinand Magellan]] en 1521, en raison de la sérénité relative de ses eaux par rapport aux tempêtes de l'océan Atlantique qu'il venait de traverser.
+
+###### Archives questions
+
+Quel océan contient plus de 25 000 îles, ce qui en fait la région du monde avec le plus grand nombre d'îles, y compris les archipels de [[Polynésie]], [[Micronésie]] et [[Mélanésie]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel est l'océan où se trouve la fosse des [[Mariannes]], le point le plus profond de la [[Terre]], mesuré à une profondeur approximative de 10 994 mètres en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

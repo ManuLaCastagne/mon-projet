@@ -46,7 +46,7 @@ Ces formations, comme l'atoll de [[Bikini]], ont souvent des origines volcanique
 
 Un fait étonnant est que l'atoll de [[Kwajalein]], situé également dans les [[Îles Marshall]], est en 2023 le plus grand lagon du monde par sa superficie, avec environ 2 173 km². 
 
-Les atolls ont joué un rôle crucial dans l'histoire humaine, notamment durant la Seconde Guerre mondiale, où [[Tarawa]] est devenue célèbre pour la bataille acharnée qui s'y est déroulée en novembre 1943.
+Les atolls ont joué un rôle crucial dans l'histoire humaine, notamment durant la [[Seconde Guerre mondiale]], où [[Tarawa]] est devenue célèbre pour la bataille acharnée qui s'y est déroulée en novembre 1943.
 
 ###### Archives questions
 

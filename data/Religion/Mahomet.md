@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quel chef religieux arabe, issu de la tribu de Quraych, est le fondateur de l'islam ?
 
-Quel prophète dut émigrer de La Mecque vers Médine en 622, événement appelé l'Hégire qui marque le début du calendrier musulman ?
+Quel prophète dut émigrer de La Mecque vers [[Médine]] en 622, événement appelé l'Hégire qui marque le début du calendrier musulman ?
 
 Quel prophète, mort en 632, est inhumé dans la mosquée du Prophète à [[Médine]] ?
 

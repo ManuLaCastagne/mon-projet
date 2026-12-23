@@ -21,7 +21,7 @@ revue_claude: 2026-12-03
 
 ###### Questions
 
-Comment appelait-on, pendant la Seconde Guerre mondiale, les camps allemands de prisonniers de guerre destinés aux soldats et aux sous-officiers ?
+Comment appelait-on, pendant la [[Seconde Guerre mondiale]], les camps allemands de prisonniers de guerre destinés aux soldats et aux sous-officiers ?
 
 ###### Description
 
