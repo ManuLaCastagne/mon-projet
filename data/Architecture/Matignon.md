@@ -12,7 +12,3 @@ culture_g_justification: "Résidence du Premier ministre français, Matignon rev
 ###### Questions
 
 Quel bâtiment, construit à Paris en 1721 par [[Jean Courtonne]], est depuis 1935 la résidence du chef du gouvernement français ?
-
-###### Archives questions
-
-Question : Quel bâtiment, construit à Paris en 1721 par [[Jean Courtonne]], est depuis 1935 la résidence du chef du gouvernement français ? <!-- cm072 deplacer 2026-12-23 -->

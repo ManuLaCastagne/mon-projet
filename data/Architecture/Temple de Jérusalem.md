@@ -6,7 +6,3 @@ culture_g_justification: "Référence religieuse et historique incontournable, p
 ###### Questions
 
 Dans quel lieu [[Jésus]], pris d'une vive colère, chassa-t-il les marchands qui transformaient la maison de son père en une maison de commerce ?
-
-###### Archives questions
-
-Question : Dans quel lieu [[Jésus]], pris d'une vive colère, chassa-t-il les marchands qui transformaient la maison de son père en une maison de commerce ? <!-- cm072 deplacer 2026-12-23 -->

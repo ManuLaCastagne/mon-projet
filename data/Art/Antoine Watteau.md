@@ -6,7 +6,3 @@ culture_g_justification: "Peintre classique associé aux fêtes galantes, régul
 ###### Questions
 
 Quel peintre du XVIIIe pictural créé les "[[Fêtes Galantes]]" ?
-
-###### Archives questions
-
-Question : Quel peintre du XVIIIe pictural créé les "[[Fêtes Galantes]]" ? <!-- cm072 deplacer 2026-12-23 -->

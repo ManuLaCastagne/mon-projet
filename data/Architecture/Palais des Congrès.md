@@ -10,8 +10,4 @@ culture_g_justification: "Édifice parisien identifiable, mais peu fréquent dan
 
 ###### Questions
 
-Dans quel édifice [[Porte Maillot]] fut interprétée en 1976 pour la 1ère fois [[Starmania]] ?
-
-###### Archives questions
-
-Question : Dans quel édifice [[Porte Maillot]] fut interprétée en 1976 pour la 1ère fois [[Starmania]] ? <!-- cm072 deplacer 2026-12-23 -->
+Dans quel édifice près de la [[Porte Maillot]] fut interprétée en 1976 pour la 1ère fois [[Starmania]] ?

@@ -39,6 +39,4 @@ Quel personnage historique a introduit en 1669, sous le règne de [[Louis XIV]],
 
 En tant que contrôleur général des finances à partir de [[1665]], Colbert a instauré le mercantilisme, promouvant le commerce extérieur et la création de manufactures pour renforcer la puissance économique du royaume. 
 
-Fait étonnant : on attribue à Colbert la création de la [[Compagnie française des Indes orientales]] en [[1664]], qui a favorisé l’expansion coloniale, mais il est peu connu qu’il est également à l’origine de la construction de l’Observatoire de Paris en [[1667]], un projet à l’avant-garde de la science et de l’astronomie de son temps. 
-
-Colbert est mort en [[1683]], mais son influence s’est prolongée bien au-delà de sa mort, laissant un héritage marquant les politiques économiques françaises.
+Colbert est mort en [[1683]].

@@ -12,7 +12,3 @@ culture_g_justification: "Institution artistique et historique française notabl
 ###### Questions
 
 En 1667 à Paris, à quel établissement [[Jean-Baptiste Colbert]] a-t-il donné le titre de [[Manufacture royale des meubles]] de la [[Couronne]] ?
-
-###### Archives questions
-
-Question : En 1667 à Paris, à quel établissement [[Jean-Baptiste Colbert]] a-t-il donné le titre de [[Manufacture royale des meubles]] de la [[Couronne]] ? <!-- cm072 deplacer 2026-12-23 -->

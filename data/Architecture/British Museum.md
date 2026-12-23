@@ -12,7 +12,3 @@ culture_g_justification: "Le British Museum est un musée mondial majeur, fréqu
 ###### Questions
 
 Quel musée européen créé en 1753 comporte le plus grand nombre d'objets d'art relatifs à l'[[Egypte antique]] ?
-
-###### Archives questions
-
-Question : Quel musée européen créé en 1753 comporte le plus grand nombre d'objets d'art relatifs à l'[[Egypte antique]] ? <!-- cm072 deplacer 2026-12-23 -->

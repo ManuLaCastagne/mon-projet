@@ -12,7 +12,3 @@ culture_g_justification: "Forteresse royale proche de Paris, associée à l’hi
 ###### Questions
 
 Aux portes de Paris, quel château fort où fut exécuté en 1804 le [[duc d'Enghien]], soupçonné de complot contre [[Napoléon Bonaparte]], possède une surface de 4 hectares ?
-
-###### Archives questions
-
-Question : Aux portes de Paris, quel château fort où fut exécuté en 1804 le [[duc d'Enghien]], soupçonné de complot contre [[Napoléon Bonaparte]], possède une surface de 4 hectares ? <!-- cm072 deplacer 2026-12-23 -->

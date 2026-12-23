@@ -5,8 +5,4 @@ culture_g_justification: "Son association au mariage de Charles VIII et Anne de 
 
 ###### Questions
 
-Dans quel château le mariage de [[Charles VIII]] et [[Anne de Bretagne]] fut-il célébré ?
-
-###### Archives questions
-
-Question : Dans quel château le mariage de [[Charles VIII]] et [[Anne de Bretagne]] fut-il célébré ? <!-- cm072 deplacer 2026-12-23 -->
+Dans quel château le mariage de [[Charles VIII]] et [[Anne de Bretagne]] fut-il célébré en 1491 alors qu'elle n'avait que 14 ans ?

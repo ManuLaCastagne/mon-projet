@@ -6,7 +6,3 @@ culture_g_justification: "La bibliothèque Mazarine possède un intérêt patrim
 ###### Questions
 
 De quelle bibliothèque, située [[Quai de Conti]], l'essentiel du fonds est-il constitué par les collections du principal ministre ?
-
-###### Archives questions
-
-Question : De quelle bibliothèque, située [[Quai de Conti]], l'essentiel du fonds est-il constitué par les collections du principal ministre ? <!-- cm072 deplacer 2026-12-23 -->

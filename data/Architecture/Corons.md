@@ -6,7 +6,3 @@ culture_g_justification: "Terme patrimonial et social classique du bassin minier
 ###### Questions
 
 Comment nomme-t-on les quartiers d'habitation bâtis pour les mineurs [[du Nord]] ?
-
-###### Archives questions
-
-Question : Comment nomme-t-on les quartiers d'habitation bâtis pour les mineurs [[du Nord]] ? <!-- cm072 deplacer 2026-12-23 -->
