@@ -38,7 +38,6 @@ Dans quelle île italienne se dresse l'Etna, point culminant de l'île à 3 403 
 
 Quelle île italienne voit, à partir du VIIIe siècle av. J.-C., les Phéniciens fonder [[Palerme]] et les Grecs coloniser sa côte est ?
 
-Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ?
 
 ###### Description
 
@@ -52,6 +51,7 @@ La capitale, [[Palerme]], fondée en 734 avant J.-C. par des colons phéniciens,
 
 ###### Archives questions
 
+Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ? <!-- cm072 qa 2026-12-23 -->
 Quelle île est célèbre pour avoir été le site de la [[bataille de l'Eurymédon]] durant l'époque de la [[Grèce Antique]], une bataille qui a contribué à forger l'histoire méditerranéenne au [[Ve siècle av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
 
 Dans quelle île italienne se trouve le volcan actif [[Etna]], l'un des volcans les plus actifs au monde avec sa dernière éruption significative ayant eu lieu en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

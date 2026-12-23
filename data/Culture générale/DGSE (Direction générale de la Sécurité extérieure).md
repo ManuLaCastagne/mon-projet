@@ -5,5 +5,11 @@ tags:
   - France
 date: 1982
 ---
-Question : Depuis 1982 en France, quel service de contre-espionnage...
 
+###### Questions
+
+Depuis 1982, quel service de renseignement extérieur français a succédé au SDECE ?
+
+###### Archives questions
+
+Question : Depuis 1982 en France, quel service de contre-espionnage... <!-- cm072 corriger 2026-12-23 -->

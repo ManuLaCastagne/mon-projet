@@ -31,13 +31,14 @@ revue_claude: 2026-12-08
 ![Image de Canal du Midi](https://upload.wikimedia.org/wikipedia/commons/f/f3/Canal_du_Midi%2C_Vias_2018_%2805%29.jpg)
 
 ![[Carte_Canal du Midi.png]]
-Question : En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]...
 
 ###### Questions
 
 Quel canal [[Louis XIV]] autorise-t-il par un édit royal d'octobre 1666 ?
 
 Quel canal, ouvert à la navigation le 15 mai 1681, passe sous la colline par la voûte de Malpas, près de Béziers ?
+
+En 1996, quelle voie d'eau artificielle reliant la [[Méditerranée]] à la [[Garonne]] a été inscrite au patrimoine mondial de l'Unesco ?
 
 ###### Description
 
@@ -58,3 +59,5 @@ Quelle réalisation de [[Pierre-Paul Riquet]], classée au [[patrimoine mondial 
 Quel canal, traversant la région de l'[[Occitanie]], inspire le mouvement artistique des [[Impressionnistes]], grâce à ses paysages pittoresques et ses voies d'eau bordées de platanes centenaires ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->
 
 En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]... <!-- fusion 2026-12-22 : reprise de « Canal du Midi », écartée à la main -->
+
+Question : En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]... <!-- cm072 corriger 2026-12-23 -->

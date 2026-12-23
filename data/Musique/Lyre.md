@@ -27,7 +27,6 @@ culture_g_justification: "Instrument fortement associé à la Grèce antique, à
 revue_claude: 2026-12-19
 ---
 ![Image de Lyre](https://upload.wikimedia.org/wikipedia/commons/3/36/Heraldic_lyre_transparent.svg)
-Question : De quel instrument de musique à cordes [[Apollon]]...
 
 ###### Questions
 
@@ -36,6 +35,8 @@ Quel instrument à cordes de la Grèce antique est l'attribut d'[[Apollon]] musa
 De quel instrument à cordes de la Grèce antique la [[phorminx]] est-elle l'ancêtre ?
 
 Selon la mythologie grecque, quel instrument le dieu [[Hermès]] créa-t-il à partir d'une carapace de tortue ?
+
+De quel instrument à cordes [[Apollon]] est-il le maître, après l'avoir reçu d'Hermès ?
 
 ###### Description
 
@@ -56,3 +57,5 @@ Quel instrument symbolique des [[Muses]] était représenté sur les pièces de 
 Quel instrument, retrouvé lors des fouilles de la cité antique de [[Mésopotamie]] en 1929, est décrit dans les textes datant de 2 500 ans avant [[Jésus]] et était souvent utilisé dans les rituels religieux ? <!-- cm003 remplacée 2026-11-23 -->
 
 De quel instrument de musique à cordes [[Apollon]]... <!-- fusion 2026-12-22 : reprise de « Lyre », écartée à la main -->
+
+Question : De quel instrument de musique à cordes [[Apollon]]... <!-- cm072 corriger 2026-12-23 -->

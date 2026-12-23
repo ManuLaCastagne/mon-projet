@@ -7,5 +7,11 @@ tags:
   - France
 date: 1957
 ---
-Question : Organisme français dont les statuts de 1957 ont été modifiés en 2015, j'ai des collaborateurs dans le monde entier qui sont tenus de respecter des critères d'objectivité. Situé place de la [[Bourse]], je mets à la disposition des médias...
 
+###### Questions
+
+Quelle agence de presse française, dont le statut date de 1957, a son siège place de la [[Bourse]] à Paris ?
+
+###### Archives questions
+
+Question : Organisme français dont les statuts de 1957 ont été modifiés en 2015, j'ai des collaborateurs dans le monde entier qui sont tenus de respecter des critères d'objectivité. Situé place de la [[Bourse]], je mets à la disposition des médias... <!-- cm072 corriger 2026-12-23 -->

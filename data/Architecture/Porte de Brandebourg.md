@@ -37,7 +37,6 @@ Devant quel monument de [[Berlin]] des dirigeants occidentaux, dont [[John F. Ke
 
 Quel monument de [[Berlin]], conçu par [[Carl Gotthard Langhans]], s'inspire des Propylées de l'Acropole d'Athènes ?
 
-Quel monument [[berlinois]] construit en 1789 est inspiré des propylées du [[Parthénon]] ?
 
 ###### Description
 
@@ -51,6 +50,7 @@ Longtemps un symbole de la division pendant la [[Guerre Froide]], la [[Porte de 
 
 ###### Archives questions
 
+Quel monument [[berlinois]] construit en 1789 est inspiré des propylées du [[Parthénon]] ? <!-- cm072 qa 2026-12-23 -->
 Quel monument situé à l'entrée de l'ancien [[Berlin]] a vu la célèbre performance de [[David Bowie]] en 1987 lorsque deux concerts ont été organisés de part et d'autre du [[Mur de Berlin]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel monument néoclassique de [[Berlin]] a été le site de la célèbre visite du président américain [[John F. Kennedy]] en 1963 lorsqu'il a prononcé son discours "Ich bin ein Berliner" ? <!-- cm003 remplacée 2026-11-23 -->
