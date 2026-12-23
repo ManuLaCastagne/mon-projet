@@ -69,3 +69,6 @@ def test_suites_seconde_qa():
     assert I.metiers(["acteur ou actrice", "réalisateur ou réalisatrice"], "Quel réalisateur a reçu l'Oscar de la meilleure actrice pour…") == ["réalisateur"]
     assert I.proprietes({"nature": "film", "pays": ["Allemagne", "Italie", "États-Unis"]}, "Quel film américain, tourné en Italie…", set()) == {"pays": ["États-Unis"]}
     assert I.proprietes({"nature": "film", "pays": ["Italie", "États-Unis", "Allemagne"]}, "Il a été tourné principalement en [[Italie]].", set()) == {}
+    assert I.metiers(["artiste cinétique"], "Quel artiste cinétique…") == []
+    assert I.proprietes({"nature": "film", "pays": ["Espagne", "Italie", "Allemagne"]}, "---\ntags:\n  - Espagne\n---\nQuel western italien…", set()) == {"pays": ["Italie"]}
+    assert I.proprietes({"nature": "film", "pays": ["France", "États-Unis", "Mexique"]}, "---\na: 1\n---\nL'intrigue se déroule au Mexique.", set()) == {}

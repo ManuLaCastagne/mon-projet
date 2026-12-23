@@ -95,8 +95,8 @@ def metiers(libelles: list[str], texte: str, maximum: int = 2) -> list[str]:
             if " " not in f and sans_accents(f) in VAGUES:  # « sportif », « artiste » seuls : trop vague
                 continue
             cands = [f, premier] if " " in f and sans_accents(premier) not in VAGUES else [f]
-            if f.startswith("artiste ") and len(f.split()) == 2:  # « artiste peintre » → « peintre »
-                cands.append(f.split()[1])
+            if f.startswith("artiste ") and len(f.split()) == 2 and sans_accents(f.split()[1]) not in VAGUES:
+                cands.append(f.split()[1])  # « artiste peintre » → « peintre », mais pas « artiste cinétique »
             for cand in cands:
                 pos = occurrences(cand, texte)
                 if pos and (meilleur is None or pos[0] < meilleur[0]):
@@ -172,13 +172,15 @@ def ordonner(pays: list[str], texte: str) -> list[str]:
 
 
 def pays_nommes(pays: list[str], texte: str) -> list[str]:
-    """Pays que la fiche nomme (nom ou adjectif), dans son ordre, sauf comme lieu de tournage ou de l'action."""
-    t = sans_accents(texte)
+    """Pays que la fiche nomme (nom ou adjectif) dans son corps, dans son ordre, sauf comme lieu de tournage ou de
+    l'action, ni comme financeur. L'en-tête n'est pas lu : ses `tags` disent « en rapport avec », pas « de »."""
+    ec = entete_et_corps(texte)
+    t = sans_accents(ec[1] if ec else texte)
     res = []
     for x in pays:
         for w in (sans_accents(x), ADJECTIFS.get(x, "§")):
             for m in re.finditer(r"(?<![\w-])" + re.escape(w), t):
-                if not re.search(r"(tourne|tournage|se deroule|se passe|situe|action)[\w' \[]{0,30}$", t[max(0, m.start() - 45):m.start()]):
+                if not re.search(r"(tourne|tournage|se deroule|se passe|situe|action|intrigue|finance|entreprise|societe)[\w' \[]{0,30}$", t[max(0, m.start() - 45):m.start()]):
                     res.append((m.start(), x))
                     break
     vus = []
