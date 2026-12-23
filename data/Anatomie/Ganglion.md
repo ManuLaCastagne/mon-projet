@@ -1,25 +1,22 @@
 ---
-tags: 
+tags:
   - Anatomie
-  - None
-  - None
-  - None
-debut: 
-fin: 
-indice_1 : 
+debut:
+fin:
+indice_1:
   - Lymphocytes
-indice_2 : 
+indice_2:
   - Système immunitaire
-indice_3 : 
+indice_3:
   - Noeud lymphatique
-indice_4 : 
+indice_4:
   - Inflammation
-indice_5 : 
+indice_5:
   - Drainage lymphatique
-indice_6 : 
+indice_6:
   - Adénopathie
 culture_g_score: 63
-culture_g_justification: "Terme pouvant désigner des structures nerveuses ou lymphatiques, ce qui lui donne plusieurs angles classiques d'anatomie et de médecine."
+culture_g_justification: Terme pouvant désigner des structures nerveuses ou lymphatiques, ce qui lui donne plusieurs angles classiques d'anatomie et de médecine.
 ---
 ![Image de Ganglion]()
 
