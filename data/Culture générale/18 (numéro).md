@@ -2,7 +2,7 @@
 
 ###### Questions
 
-Quel numéro pour les pompiers ?
+Quel numéro appeler pour les pompiers ?
 
 ###### Archives questions
 

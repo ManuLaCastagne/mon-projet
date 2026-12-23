@@ -5,7 +5,7 @@ culture_g_justification: "Le spart, fibre végétale utilisée notamment pour le
 
 ###### Questions
 
-quelle fibre sert traditionnellement à fabriquer les semelles des espadrilles ?
+Quelle fibre sert traditionnellement à fabriquer les semelles des espadrilles ?
 
 ###### Archives questions
 

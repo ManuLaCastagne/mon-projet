@@ -1,7 +1,7 @@
 [[12]] : Les renseignements
-[[15]] : SAMU (urgence médicale)  
+[[15 (numéro)]] : SAMU (urgence médicale)  
 [[17]] : Police / Gendarmerie (urgence, danger immédiat)  
-[[18]] : Pompiers (incendie, accident, secours)  
+[[18 (numéro)]] : Pompiers (incendie, accident, secours)  
 [[112]] : Numéro d’urgence européen (joignable partout dans l’UE)  
 [[114]] : Urgences par SMS ou fax (personnes sourdes ou malentendantes)  
 [[116 000]] : Enfants disparus  

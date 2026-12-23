@@ -41,11 +41,3 @@ Un fait étonnant concernant la Laconie est que l'unique point d'entrée pour le
 Les [[Lacédémoniens]], comme on appelait aussi les habitants de Sparte, firent partie d'une communauté plus large souvent mentionnée dans les textes anciens pour leur culture du secret et de la force.  
 
 Non loin de Sparte, se situait le mont [[Taygète]], qui culmine à 2 407 mètres, le plaçant parmi les montagnes les plus hautes de [[Grèce]], et il était aussi utilisé pour des rites mystiques et initiatiques difficiles.
-
-###### Archives questions
-
-Quelle région est associée dans la [[mythologie grecque]] avec la légende de la reine [[Mythologie/Hélène]] qui aurait été enlevée par [[Pâris]], déclenchant ainsi la [[guerre de Troie]], un événement supposé s'être déroulé vers le [[XIIe siècle avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région les [[Dioscures]], [[Castor]] et [[Pollux]], étaient considérés comme des héros divins, connus pour leur rôle dans plusieurs mythes, notamment celui des [[Argonautes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire était connu dans l'Antiquité pour être la région des [[Spartiates]] ayant repoussé les [[Perses]] lors de la célèbre bataille des [[Thermopyles]] en [[480 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

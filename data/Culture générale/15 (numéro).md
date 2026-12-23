@@ -2,7 +2,7 @@
 
 ###### Questions
 
-Quel numéro pour le [[SAMU]] ?
+Quel numéro appelle-t-on pour avoir le [[SAMU]] ?
 
 ###### Archives questions
 
