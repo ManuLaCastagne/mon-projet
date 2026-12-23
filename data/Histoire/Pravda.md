@@ -39,6 +39,6 @@ Quel média a cessé d'être publié en [[1991]] après la chute de l'[[Union so
 
 Le journal a joué un rôle central pendant la [[Guerre froide]], diffusant la propagande soviétique à l'échelle internationale. 
 
-Fait étonnant, au plus fort de sa popularité en [[Culture générale/1989]], [[Pravda]] avait un tirage d'environ 11 millions d'exemplaires par jour, un record pour un journal politique à l'époque. 
+Fait étonnant, au plus fort de sa popularité en [[1989]], [[Pravda]] avait un tirage d'environ 11 millions d'exemplaires par jour, un record pour un journal politique à l'époque. 
 
 Après la chute de l'[[Union soviétique]] en [[1991]], [[Pravda]] a perdu son rôle officiel, mais il continue d'exister sous une forme différente aujourd'hui, souvent avec des opinions plus diversifiées.

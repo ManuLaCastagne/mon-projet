@@ -22,11 +22,11 @@ culture_g_justification: "Le triton permet des questions croisées sur les amphi
 
 ###### Questions
 
-Quelle lune de [[Neptune]], découverte en [[1846]], partage son nom avec un animal amphibien ?
-
 Quel amphibien, souvent confondu avec une salamandre et ayant des capacités exceptionnelles de régénération, porte le nom de la plus grande lune de [[Neptune]] ?
 
 Comment appelle-t-on un petit amphibien au corps allongé, dont le nom est également celui d'un satellite découvert peu après la planète [[Neptune]] ?
+
+Quel amphibien urodèle, dont le mâle arbore souvent une crête dorsale à la saison des amours, vit dans les mares d'Europe ?
 
 ###### Description
 
@@ -36,4 +36,10 @@ Une particularité étonnante de ces créatures est leur capacité à régénér
 
 L'espèce [[Triton alpestre]], par exemple, présente un dimorphisme sexuel marqué pendant la saison de reproduction, avec le mâle arborant des couleurs vives pour attirer les femelles.
 
-En 1802, le naturaliste français [[George Cuvier]] a décrit pour la première fois le triton en détail, ouvrant la voie à de nombreuses études sur leur biologie et leur comportement.
+###### Archives questions
+
+Quelle lune de [[Neptune]], découverte en [[1846]], partage son nom avec un animal amphibien ? <!-- cm071 archivée : la réponse est la lune, pas l'amphibien 2026-12-23 -->
+
+###### Archives description
+
+En 1802, le naturaliste français [[George Cuvier]] a décrit pour la première fois le triton en détail, ouvrant la voie à de nombreuses études sur leur biologie et leur comportement. <!-- cm071 fait non vérifiable 2026-12-23 -->

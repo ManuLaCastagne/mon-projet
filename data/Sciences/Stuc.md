@@ -31,7 +31,7 @@ Quel matériau, utilisé depuis l'[[Antiquité]] et populaire durant la [[Renais
 
 Quel revêtement, souvent appliqué sur les surfaces internes et externes des bâtiments pour imiter la pierre ou le marbre, a joué un rôle clé dans les techniques artistiques de [[Michel-Ange]] lors de la création de certaines fresques célèbres ?
 
-Quel matériau, dont le terme dérive de l'italien "stucco", fut utilisé pour restaurer en 2016 plusieurs salles du [[Palais de Versailles]] afin de reproduire l'apparence opulente des décorations des XVIIe et XVIIIe siècles ?
+Quel matériau, dont le terme dérive de l'italien "stucco", fut utilisé pour restaurer en 2016 plusieurs salles du [[Château de Versailles|Palais de Versailles]] afin de reproduire l'apparence opulente des décorations des XVIIe et XVIIIe siècles ?
 
 ###### Description
 

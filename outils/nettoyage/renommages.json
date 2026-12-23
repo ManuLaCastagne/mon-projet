@@ -1517,6 +1517,24 @@
    "vers": "Sciences/Sparte (fibre)",
    "motif": "homonyme : la fibre, renommée et déplacée par le PO",
    "date": "2026-12-23"
+  },
+  {
+   "de": "Architecture/Palais de Versailles",
+   "vers": "Architecture/Château de Versailles",
+   "motif": "fusion",
+   "date": "2026-12-23"
+  },
+  {
+   "de": "Culture générale/1989",
+   "vers": "Chronologie/1989",
+   "motif": "fusion",
+   "date": "2026-12-23"
+  },
+  {
+   "de": "Cinéma/The Witches",
+   "vers": "Cinéma/Les Sorcières (film)",
+   "motif": "renommage",
+   "date": "2026-12-23"
   }
  ],
  "questions": []

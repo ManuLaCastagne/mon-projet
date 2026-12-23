@@ -34,6 +34,10 @@ Quelle créature mythique sert de symbole sur le célèbre [[Fontaine de Trevi]]
 
 Fils de [[Poséidon]] et de [[Amphitrite]], il réside principalement dans un palais doré au fond de la mer, où il agit en tant que messager de l’océan. 
 
-De manière surprenante, [[Triton]] est souvent associé à la [[Triton]]ia, une conque marine qu'il souffle en l'utilisant comme une trompette, pour contrôler les vagues et calmer les tempêtes selon [[Virgile]] dans l'[[Énéide]], démontrant ainsi son influence sur les phénomènes naturels.
+Il est souvent représenté soufflant dans une conque, qu'il utilise comme une trompette pour soulever ou apaiser les flots.
 
 Dans l'art et la littérature, son image émerge particulièrement à l’époque de la Grèce antique, notamment vers le 5e siècle av. J.-C., période où les sculptures et les mosaïques le représentant deviennent populaires, mais aussi où son nom servira bien plus tard à désigner une lune de [[Neptune]] découverte en 1846.
+
+###### Archives description
+
+De manière surprenante, [[Triton]] est souvent associé à la [[Triton]]ia, une conque marine qu'il souffle en l'utilisant comme une trompette, pour contrôler les vagues et calmer les tempêtes selon [[Virgile]] dans l'[[Énéide]], démontrant ainsi son influence sur les phénomènes naturels. <!-- cm071 fait inexact (Tritonia) 2026-12-23 -->

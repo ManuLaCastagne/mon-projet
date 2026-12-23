@@ -34,7 +34,7 @@ Quel dramaturge tchèque a été élu à deux reprises président de la [[Répub
 
 [[Vaclav Havel]] était un dramaturge et homme politique tchèque qui a joué un rôle clé dans la transition de la [[Tchécoslovaquie]] vers la démocratie à la fin du XXe siècle. 
 
-Il a été élu premier président de la république tchèque en [[1993]] et a occupé ce poste jusqu'en [[2003]], après avoir été le dernier président de la [[Tchécoslovaquie]] de [[Culture générale/1989]] à [[1992]]. 
+Il a été élu premier président de la république tchèque en [[1993]] et a occupé ce poste jusqu'en [[2003]], après avoir été le dernier président de la [[Tchécoslovaquie]] de [[1989]] à [[1992]]. 
 
 Un fait étonnant et moins connu à son sujet est que, malgré ses débuts en tant qu'écrivain dissident, il est devenu le premier chef de l'État à être honoré par le prestigieux prix international [[Gandhi Peace Prize]] en [[1993]]. 
 

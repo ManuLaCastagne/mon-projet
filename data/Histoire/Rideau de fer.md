@@ -37,7 +37,7 @@ Quel concept a été au cœur des tensions de la [[Guerre froide]], symbolisant 
 
 Le terme "[[Rideau de fer]]" a été utilisé pour la première fois par [[Winston Churchill]] en [[1946]] lors d'un discours à [[Fulton]], faisant référence à la division symbolique entre les pays d'[[Europe de l'Ouest]] et les pays sous influence soviétique à l'est. 
 
-Cette séparation a marqué le début de la [[Guerre froide]], une période de tensions politiques et militaires qui a duré jusqu'à la chute du [[Mur de Berlin]] en [[Culture générale/1989]]. 
+Cette séparation a marqué le début de la [[Guerre froide]], une période de tensions politiques et militaires qui a duré jusqu'à la chute du [[Mur de Berlin]] en [[1989]]. 
 
 Fait étonnant, la longueur totale du [[Rideau de fer]] s'étendait sur environ 7 000 kilomètres, allant de la [[Mer Baltique]] jusqu'à la frontière grecque, incluant même des parties de la frontière entre la [[Corée du Nord]] et la [[Corée du Sud]]. 
 

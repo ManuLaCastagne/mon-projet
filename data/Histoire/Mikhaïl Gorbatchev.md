@@ -32,7 +32,7 @@ Quel dirigeant soviétique a reçu le prix Nobel de la paix en [[1990]] pour ses
 
 Quel homme politique a introduit les réformes de [[glasnost]] et [[perestroïka]] en [[1985]] pour moderniser l'[[Union soviétique]] ? <!-- score: 2 -->
 
-Quel dernier dirigeant de l'[[URSS]] a assisté à la chute du [[mur de Berlin]] en [[Culture générale/1989]] ?
+Quel dernier dirigeant de l'[[URSS]] a assisté à la chute du [[mur de Berlin]] en [[1989]] ?
 
 ###### Description
 

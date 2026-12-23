@@ -15,8 +15,10 @@ culture_g_justification: "Le Prince de Machiavel est une œuvre politique canoni
 
 ###### Questions
 
-Dans quel traité de 1532 et dédié à [[Laurent le Magnifique]], [[Machiavel]] défend la politique ? <!-- source: tv -->
+Dans quel traité, publié en 1532 et dédié à Laurent de Médicis, duc d'Urbin, [[Machiavel]] expose-t-il l'art de conquérir et de garder le pouvoir ? <!-- source: tv -->
 
 ###### Archives questions
+
+Dans quel traité de 1532 et dédié à [[Laurent le Magnifique]], [[Machiavel]] défend la politique ? <!-- source: tv --> <!-- cm071 corrigée : dédié à Laurent de Médicis, duc d'Urbin, petit-fils de Laurent le Magnifique 2026-12-23 -->
 
 Question : Dans quel traité de 1532 et dédié à [[Laurent le Magnifique]], [[Machiavel]] défend la politique ? <!-- cm072 deplacer 2026-12-23 -->

@@ -36,7 +36,7 @@ Quel écrivain et producteur a présenté l'émission emblématique [[Le Grand �
 
 Fait étonnant, il détient le record du plus grand nombre d'interviews radiophoniques réalisées en France, avec environ 6 000 entretiens menés tout au long de sa carrière, un chiffre qui témoigne de son incroyable longévité et de sa capacité à captiver les auditeurs. 
 
-[[Jacques Chancel]] a également marqué le PAF (Paysage Audiovisuel Français) avec l'émission "Le Grand Échiquier", qui a été diffusée pour la première fois en [[1972]] sur [[ORTF]], puis sur [[Antenne 2]], jusqu'en [[Culture générale/1989]]. 
+[[Jacques Chancel]] a également marqué le PAF (Paysage Audiovisuel Français) avec l'émission "Le Grand Échiquier", qui a été diffusée pour la première fois en [[1972]] sur [[ORTF]], puis sur [[Antenne 2]], jusqu'en [[1989]]. 
 
 Outre ses contributions à la télévision, [[Chancel]] a été un auteur prolifique, ayant écrit plusieurs ouvrages, dont certains retracent ses années d'entretiens et offrent un aperçu unique du parcours des personnalités les plus marquantes du XXe siècle.
 
