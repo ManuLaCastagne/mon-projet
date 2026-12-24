@@ -7,21 +7,22 @@ tags:
 debut: 1066
 fin: 1066
 indice_1 : 
-  - 1066
+  - bataille décisive pour le trône d'Angleterre
 indice_2 : 
-  - Guillaume le Conquérant
+  - Normands contre Anglo-Saxons
 indice_3 : 
   - Harold II d'Angleterre
 indice_4 : 
-  - Normands contre Anglo-Saxons
-indice_5 : 
   - début de la conquête normande de l'Angleterre
+indice_5 : 
+  - Guillaume le Conquérant
 indice_6 : 
-  - bataille décisive pour le trône d'Angleterre
+  - 1066
 questions:
  - En octobre 1066, quelle bataille Guillaume le Conquérant a-t-il remportée sur le roi des Anglo-Saxons Harold II?
 culture_g_score: 84
 culture_g_justification: "La bataille de 1066 est indispensable pour les liens entre Guillaume le Conquérant, la Normandie et l’histoire anglaise."
+revue_claude: 2026-12-24
 ---
 ![Image de Bataille d'Hastings](https://upload.wikimedia.org/wikipedia/commons/2/29/H._Grobet_-_Guillaume_le_Conqu%C3%A9rant_%C3%A0_la_bataille_d%27Hastings_%281066%29.jpg)
 

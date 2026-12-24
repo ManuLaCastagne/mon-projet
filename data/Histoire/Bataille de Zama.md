@@ -7,19 +7,20 @@ tags:
 debut: -202
 fin: -202
 indice_1:
-  - Rome contre Carthage
-indice_2:
-  - 202 av. J.-C.
-indice_3:
-  - Scipion l'Africain
-indice_4:
-  - Hannibal
-indice_5:
   - Afrique du Nord
-indice_6:
+indice_2:
+  - Rome contre Carthage
+indice_3:
   - Deuxième guerre punique
+indice_4:
+  - 202 av. J.-C.
+indice_5:
+  - Hannibal
+indice_6:
+  - Scipion l'Africain
 culture_g_score: 84
 culture_g_justification: Défaite d’Hannibal face à Scipion, repère majeur de la deuxième guerre punique et de l’expansion romaine.
+revue_claude: 2026-12-24
 ---
 
 ![Image de Bataille de Zama](https://upload.wikimedia.org/wikipedia/commons/2/2e/La_Bataille_de_Zama_Jules_Romain_1688_1690.jpg)

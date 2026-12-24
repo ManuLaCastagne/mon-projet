@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 85
 culture_g_justification: "Cité grecque majeure, rivale d'Athènes, incontournable pour les guerres médiques, la guerre du Péloponnèse et l'éducation militaire."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions
