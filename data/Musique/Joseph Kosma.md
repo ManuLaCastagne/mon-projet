@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Vladimir Kosma
 tags:
   - Sciences
   - Hongrie

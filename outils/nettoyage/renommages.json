@@ -1541,6 +1541,18 @@
    "vers": "Cinéma/L'Atalante",
    "motif": "renommage",
    "date": "2026-12-23"
+  },
+  {
+   "de": "Art/Fondation Mag",
+   "vers": "Art/Fondation Maeght",
+   "motif": "renommage",
+   "date": "2026-12-24"
+  },
+  {
+   "de": "Musique/Vladimir Kosma",
+   "vers": "Musique/Joseph Kosma",
+   "motif": "renommage",
+   "date": "2026-12-24"
   }
  ],
  "questions": []
