@@ -379,8 +379,12 @@ dans sa revue de fiche pauvre (ci-dessous), avec `questions_libres.py appliquer`
 Une fiche que le PO demande de compléter (« Enrichir » sur la fiche, ou `[création]` d'une fiche qui existe déjà et
 est pauvre) passe avant cette file : voir CM-043 et CM-033.
 
-Une fiche pauvre a moins de 3 questions, une description de moins de 400 caractères ou des questions « Question : … »
-en tête. Il y en a environ 6 500 ; beaucoup portent ⭐ (cas de Reservoir Dogs : une question relue, la fiche marquée).
+**Définition (CM-085, décision du PO du 23/12/2026, remplace celles de CM-075 et CM-084)** : une fiche pauvre, ou
+« fiche courte », est une fiche **sans description** (et, en pratique, sans attributs). Le nombre de questions ne compte
+plus : une fiche peuplée autrefois par ChatGPT dont des questions ont été retirées existe bel et bien ; ses données sont
+vérifiées la nuit (section « Vérification des données »), pas regarnies. Il y en a environ 4 150
+(`fiches_pauvres.py lister` ; même règle que `pauvre()` dans construire.py de culture-max). Les critères de 🌟
+`fiche_complete` (3 questions, 400 caractères, 6 indices) ne changent pas.
 
 **Une fiche pauvre n'est garnie que si le PO le demande (CM-082, décision du PO du 23/12/2026).** Une fiche courte peut
 l'être par choix (ex. « Manumission » : une question de vocabulaire, rien de plus) ; la nuit ne garnit plus d'office les
@@ -393,8 +397,8 @@ de garnissage, en gardant les questions du PO.
 Chaque nuit, après les signalements, le nettoyage et la veille, sur `cm003/nettoyage`, pour chaque
 ligne `[garnir]` des tickets, des plus anciens aux plus récents, **au plus 20 par nuit** (les suivantes attendent la nuit
 d'après ; le ticket n'est fermé qu'une fois toutes ses lignes traitées) :
-1. Retrouver la fiche (renommages CM-070 compris). Si elle n'est plus pauvre (`fiches_pauvres.py completer` la refuserait
-   pour aucune raison, ou elle porte déjà 🌟), répondre « déjà garnie » dans le ticket.
+1. Retrouver la fiche (renommages CM-070 compris). Si elle n'est plus courte (elle a une description) ou porte déjà 🌟,
+   répondre « déjà garnie » dans le ticket ; si elle a une description non vérifiée, la vérifier (section suivante).
 2. Si la fiche est le doublon d'une autre (ex. « Château de Versailles » et « Palais de Versailles »), ne pas
    l'enrichir : la noter dans le compte rendu pour un lot de fusion (CM-071).
 3. Sinon, revue de la fiche entière, chaque fait vérifié sur une source (Wikipédia FR, `wp_extrait.py`) :
@@ -426,13 +430,33 @@ Chaque nuit, après les autres tâches, sur `cm003/nettoyage` : jusqu'à 2 tiroi
 4. Compte rendu dans la demande de fusion : tiroirs vérifiés, membres écartés et raisons.
 
 
+## Vérification des données (CM-085, décision du PO du 23/12/2026)
+
+Beaucoup de fiches ont été peuplées autrefois par ChatGPT : leur description et leurs attributs peuvent contenir des
+faits inventés (cas de Ganglion : un « record » à Vienne en 1963). **30 fiches par nuit**, après les demandes `[garnir]`
+et avant la fiche d'identité, sur `cm003/nettoyage` :
+1. `python3 -I <outillage>/fiches_pauvres.py a_verifier 30 --exclure <fiches déjà modifiées cette nuit>` : fiches avec
+   description, sans 🌟 ni `donnees_verifiees` ; celles jamais relues (sans ⭐) d'abord, puis culture_g_score décroissant.
+2. Pour chaque fiche, chaque fait contre une source (Wikipédia FR, `wp_extrait.py`, ou Wikidata) :
+   - description : phrase par phrase ; une phrase fausse ou invérifiable est remplacée par une phrase sourcée avec
+     `corriger_faits.corriger_phrase` (l'original part dans « ###### Archives description ») ; jamais de suppression ;
+   - indices : exacts et sans le nom (`corriger_faits.corriger_indice`, l'ancien gardé en `_archive_cm034`) ;
+   - `debut` / `fin` et fiche d'identité : si `identite: a_verifier`, appliquer l'étape 2 de CM-078 (la fiche compte
+     alors aussi dans les 30 de CM-078) ;
+   - les questions restent du ressort du nettoyage CM-003 ; une question manifestement fausse vue en passant est
+     corrigée avec `corriger_faits.corriger_question` et signalée dans le compte rendu.
+3. `python3 -I <outillage>/fiches_pauvres.py verifiee data/<fiche>.md …` : pose `donnees_verifiees: AAAA-MM-JJ`.
+   Une fiche dont un fait n'a pu être ni confirmé ni remplacé ne reçoit pas ce repère : elle est listée pour le PO.
+4. Compte rendu dans la demande de fusion : fiches vérifiées, corrections (avant → après, source), doutes pour le PO.
+   La PR suit la règle des PR de fiches (tests verts et QA par un agent séparé sur au moins 10 des 30 fiches).
+
 ## Fiche d'identité (CM-078, décision du PO du 23/12/2026)
 
 Les fiches portent dans leur en-tête des propriétés d'identité : `nationalite`, `metier`, `lieu_naissance` (personnes),
 `auteur`, `realisateur`, `pays` (œuvres), `pays`, `region` (lieux). Elles viennent des facettes Wikidata (CM-044) par
 `outils/facettes/identite.py`, avec `identite: a_verifier`. Les dates restent dans `debut` / `fin`.
 
-Chaque nuit, après les fiches pauvres, sur `cm003/nettoyage` :
+Chaque nuit, après les fiches pauvres et la vérification des données, sur `cm003/nettoyage` :
 1. Collecte (réseau) : `python3 -I outils/facettes/facettes.py --increment outils/facettes/resultats/facettes_coffre.json
    --lieux 300` (lieu de naissance des personnes, région des lieux ; 300 fiches au plus), puis
    `python3 -I outils/facettes/identite.py ecrire`. Le script n'écrase jamais une clé présente : une correction du PO ou
