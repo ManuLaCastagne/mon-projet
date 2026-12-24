@@ -25,8 +25,10 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique de la science-fiction télévisée, fréquemment identifiable par David Vincent et son intrigue d'invasion extraterrestre."
+revue_claude: 2026-12-24
 ---
-![Image de Les Envahisseurs](https://upload.wikimedia.org/wikipedia/commons/f/f4/Les_Envahisseurs_The_Invaders_%284692784535%29.jpg)
+![Image de Les Envahisseurs](https://upload.wikimedia.org/wikipedia/commons/2/29/Roy_Thinnes_Lee_Farr_The_Invaders_1967.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f4/Les_Envahisseurs_The_Invaders_%284692784535%29.jpg -->
 
 ###### Questions
 
@@ -35,6 +37,8 @@ Dans quelle série télévisée américaine des années [[1960]] le protagoniste
 Quel programme télévisé créé par [[Larry Cohen]] en [[1967]] met en scène des extraterrestres infiltrant la société humaine pour préparer une invasion secrète ?
 
 Dans quelle série, diffusée pour la première fois entre [[1967]] et [[1968]], un architecte tente-t-il de déjouer un complot extraterrestre visant à envahir la planète Terre ?
+
+Dans quelle série de science-fiction de [[Larry Cohen]] les créatures venues d'ailleurs trahissent-elles leur nature par un auriculaire impossible à replier ? <!-- cm043 enrichissement 2026-12-24 -->
 
 ###### Description
 
