@@ -7,13 +7,13 @@ tags:
 debut: 1883
 fin: 1946
 indice_1 : 
-  - économiste britannique
-indice_2 : 
-  - théorie générale de l'emploi
-indice_3 : 
-  - intervention de l'État
-indice_4 : 
   - Grande Dépression
+indice_2 : 
+  - intervention de l'État
+indice_3 : 
+  - économiste britannique
+indice_4 : 
+  - théorie générale de l'emploi
 indice_5 : 
   - keynésianisme
 indice_6 : 
@@ -22,6 +22,7 @@ questions:
  - Quel économiste britannique, né en 1883, a donné son nom à une doctrine favorisant la consommation et l'intervention...
 culture_g_score: 84
 culture_g_justification: "Keynes est un économiste majeur, fréquemment mobilisé sur la crise de 1929, l’intervention de l’État, Bretton Woods et les politiques économiques modernes."
+revue_claude: 2026-12-24
 ---
 ![Image de Keynes](https://upload.wikimedia.org/wikipedia/commons/0/04/Keynes_1933.jpg)
 

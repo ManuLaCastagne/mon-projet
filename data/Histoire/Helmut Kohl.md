@@ -7,17 +7,17 @@ tags:
 debut: 1930
 fin: 2017
 indice_1 : 
-  - Chancelier allemand
+  - années 1980 et 1990
 indice_2 : 
-  - réunification de l'Allemagne
-indice_3 : 
   - CDU
+indice_3 : 
+  - euro
 indice_4 : 
   - traité de Maastricht
 indice_5 : 
-  - euro
+  - Chancelier allemand
 indice_6 : 
-  - années 1980 et 1990
+  - réunification de l'Allemagne
 questions:
  - Le soir de la chute du Mur de Berlin, quel chancelier de la RFA interrompt un voyage pour tenir un discours devant l'hôtel de ville de Berlin-Ouest?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chancelier central de la réunification allemande, régulièrement mobilisé dans les quiz sur la guerre froide, l'Europe et l'Allemagne contemporaine."
+revue_claude: 2026-12-24
 ---
 ![Image de Helmut Kohl](https://upload.wikimedia.org/wikipedia/commons/8/85/Helmut_Kohl_%281996%29_cropped.tif)
 

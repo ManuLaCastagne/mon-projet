@@ -7,22 +7,22 @@ tags:
 debut: 1553
 fin: 1615
 indice_1 : 
-  - Massacre de la Saint-Barthélemy
-indice_2 : 
-  - épouse d'Henri de Navarre
-indice_3 : 
   - Maison de Valois
-indice_4 : 
-  - sœur de Charles IX
-indice_5 : 
+indice_2 : 
   - guerre de Religion
-indice_6 : 
+indice_3 : 
   - Catherine de Médicis
+indice_4 : 
+  - Massacre de la Saint-Barthélemy
+indice_5 : 
+  - sœur de Charles IX
+indice_6 : 
+  - épouse d'Henri de Navarre
 questions:
  - Sous quel surnom connaît-on mieux Marguerite de France ou de Valois, devenue reine de Navarre par son mariage en 1572 avec le futur Henri IV ?
 culture_g_score: 80
 culture_g_justification: "Personnage historique et littéraire lié aux guerres de Religion, à Dumas, à la Saint-Barthélemy et au cinéma."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-24
 ---
 ![Image de Reine Margot](https://upload.wikimedia.org/wikipedia/commons/6/62/Marguerite_de_Valois_%281553-1615%29.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5f/La_Reine_Margot_%281914%29.jpg -->

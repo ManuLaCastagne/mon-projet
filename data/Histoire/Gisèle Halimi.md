@@ -9,15 +9,15 @@ fin: 2020
 indice_1 : 
   - Avocate engagée
 indice_2 : 
-  - militante féministe
-indice_3 : 
-  - lutte pour les droits des femmes
-indice_4 : 
-  - procès de Bobigny
-indice_5 : 
   - défense de causes anticolonialistes
-indice_6 : 
+indice_3 : 
+  - militante féministe
+indice_4 : 
+  - lutte pour les droits des femmes
+indice_5 : 
   - élue députée en 1981
+indice_6 : 
+  - procès de Bobigny
 questions:
  - En 1971, quelle avocate née en Tunisie, fonde avec notamment Simone de Beauvoir le mouvement Choisir la cause des femmes?
 nationalite:
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du féminisme et de l'histoire judiciaire française, régulièrement mobilisée dans les quiz sur les droits des femmes, l'avortement et la guerre d'Algérie."
+revue_claude: 2026-12-24
 ---
 ![Image de Gisèle Halimi](https://upload.wikimedia.org/wikipedia/commons/7/78/Gisele_Halimi_-_Huma-2008_2.jpg)
 

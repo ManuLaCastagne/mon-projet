@@ -7,19 +7,20 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Samarkand
-indice_2 : 
   - Années_-130
-indice_3 : 
+indice_2 : 
   - IIe_avant_JC
+indice_3 : 
+  - Samarkand
 indice_4 : 
-  - Commerce de la soie
+  - Échanges culturels
 indice_5 : 
   - Caravanes
 indice_6 : 
-  - Échanges culturels
+  - Commerce de la soie
 culture_g_score: 100
 culture_g_justification: "Grand thème historique mondial reliant commerce, géographie, empires, religions, échanges culturels et exploration."
+revue_claude: 2026-12-24
 ---
 ![Image de Route de la Soie](https://upload.wikimedia.org/wikipedia/commons/6/6f/Caravane_sur_la_Route_de_la_soie_-_Atlas_catalan.jpg)
 

@@ -7,17 +7,17 @@ tags:
 debut: 1859
 fin: 1914
 indice_1 : 
-  - Fondateur du journal L'Humanité
-indice_2 : 
-  - Leader socialiste
-indice_3 : 
-  - Assassiné en 1914
-indice_4 : 
-  - Défenseur de la paix
-indice_5 : 
-  - Figure emblématique du pacifisme
-indice_6 : 
   - Dreyfusard convaincu
+indice_2 : 
+  - Défenseur de la paix
+indice_3 : 
+  - Figure emblématique du pacifisme
+indice_4 : 
+  - Leader socialiste
+indice_5 : 
+  - Assassiné en 1914
+indice_6 : 
+  - Fondateur du journal L'Humanité
 questions:
  - Quel homme politique français et pacifiste militant, fondateur en 1904 de "L'Humanité", fut assassiné à la veille de la 1re Guerre mondiale ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grande figure du socialisme et du pacifisme français, associée à L’Humanité, à la SFIO et à son assassinat en 1914."
+revue_claude: 2026-12-24
 ---
 ![Image de Jean Jaurès](https://upload.wikimedia.org/wikipedia/commons/2/2c/%28Castres%29_Jean_Jaur%C3%A8s_par_Gabriel_Pech.jpg)
 

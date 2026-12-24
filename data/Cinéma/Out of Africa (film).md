@@ -8,27 +8,28 @@ aliases:
   - Out of Africa : Souvenirs d'Afrique
 debut: 1985
 indice_1:
-  - drame romantique américain
-indice_2:
-  - dans le Kenya colonial
-indice_3:
   - musique de John Barry
-indice_4:
-  - Robert Redford en aviateur
-indice_5:
+indice_2:
   - réalisé par Sydney Pollack
+indice_3:
+  - dans le Kenya colonial
+indice_4:
+  - drame romantique américain
+indice_5:
+  - Robert Redford en aviateur
 indice_6:
   - Meryl Streep en Karen Blixen
 culture_g_score: 70
 culture_g_justification: "Grand succès oscarisé, lié à Karen Blixen, au Kenya colonial et au duo Streep-Redford."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions
 
 Quel film de [[Sydney Pollack]], sorti en 1985, adapte « [[La Ferme africaine]] » de [[Karen Blixen]] ?
 
-Dans quel film [[Meryl Streep]] incarne-t-elle Karen Blixen face à [[Robert Redford]] dans le rôle de Denys Finch Hatton ?
+Dans quel film [[Meryl Streep]] incarne-t-elle [[Karen Blixen]] face à [[Robert Redford]] dans le rôle de Denys Finch Hatton ?
 
 Quel film, dont la musique est signée [[John Barry]], a reçu l'Oscar du meilleur film en 1986 ?
 

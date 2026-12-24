@@ -4,6 +4,7 @@ tags:
   - Années_1960
 date: 1968
 culture_g_score: 60
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

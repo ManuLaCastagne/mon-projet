@@ -4,20 +4,21 @@ tags:
   - France
   - XXIe
 indice_1:
-  - série médicale française
-indice_2:
-  - diffusée sur Canal+
-indice_3:
-  - trois saisons
-indice_4:
-  - Louise Bourgoin en interne
-indice_5:
   - service de médecine interne de l'hôpital Raymond-Poincaré
+indice_2:
+  - trois saisons
+indice_3:
+  - Louise Bourgoin en interne
+indice_4:
+  - diffusée sur Canal+
+indice_5:
+  - série médicale française
 indice_6:
   - créée par Thomas Lilti
 culture_g_score: 35
 culture_g_justification: "Série française récente et reconnue, liée au film du même titre et à Thomas Lilti."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

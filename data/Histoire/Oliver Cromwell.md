@@ -9,17 +9,17 @@ date:
 debut: 1599
 fin: 1658
 indice_1 : 
-  - Seigneur Protecteur d'Angleterre
-indice_2 : 
-  - chef des Têtes-Rondes
-indice_3 : 
-  - abolition de la monarchie anglaise
-indice_4 : 
-  - bataille de Naseby
-indice_5 : 
-  - république parlementaire
-indice_6 : 
   - révolution anglaise
+indice_2 : 
+  - république parlementaire
+indice_3 : 
+  - bataille de Naseby
+indice_4 : 
+  - chef des Têtes-Rondes
+indice_5 : 
+  - abolition de la monarchie anglaise
+indice_6 : 
+  - Seigneur Protecteur d'Angleterre
 questions:
  - A sa mort, en 1658, quel homme d'Etat anglais...
 nationalite:
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la guerre civile anglaise et de l’abolition de la monarchie, ouvrant sur la politique, la religion et l’histoire britannique."
+revue_claude: 2026-12-24
 ---
 ![Image de Oliver Cromwell](https://upload.wikimedia.org/wikipedia/commons/e/e2/Oliver_Cromwell_statue%2C_Wythenshawe_Park%2C_March_2016_027.jpg)
 

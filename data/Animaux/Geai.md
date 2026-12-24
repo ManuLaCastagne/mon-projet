@@ -17,8 +17,10 @@ questions:
  - Quel petit corvidé dont les ailes présentent une tache bleu vif visite les jardins pour s'y nourrir de glands ?
 culture_g_score: 60
 culture_g_justification: "Le geai est un corvidé assez classique, intéressant pour sa mémoire, son mimétisme et son rôle écologique, sans être un grand marronnier."
+revue_claude: 2026-12-24
 ---
-![Image de Geai](https://upload.wikimedia.org/wikipedia/commons/7/72/John_Jay_%28Gilbert_Stuart_portrait%29.jpg)
+![Image de Geai](https://upload.wikimedia.org/wikipedia/commons/e/ed/Garrulus_glandarius_ringing_SPOL_mangeoire_20250220_n06.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/72/John_Jay_%28Gilbert_Stuart_portrait%29.jpg -->
 
 ###### Questions
 

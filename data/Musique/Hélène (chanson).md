@@ -6,20 +6,21 @@ tags:
   - XXe
 debut: 1989
 indice_1:
-  - tube de 1989
-indice_2:
-  - chanteur canadien
-indice_3:
-  - premier album du même nom
-indice_4:
-  - neuf semaines numéro un du Top 50
-indice_5:
   - un couplet en anglais
+indice_2:
+  - premier album du même nom
+indice_3:
+  - neuf semaines numéro un du Top 50
+indice_4:
+  - tube de 1989
+indice_5:
+  - chanteur canadien
 indice_6:
   - chantée par Roch Voisine
 culture_g_score: 45
 culture_g_justification: "Tube francophone de 1989, marqueur de la variété de la fin des années 1980."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

@@ -6,17 +6,17 @@ tags:
 debut: 1977
 fin: 2026
 indice_1:
-  - "Loft Story"
-indice_2:
-  - "M6"
-indice_3:
-  - "gagnante en 2001"
-indice_4:
-  - "scène de la piscine"
-indice_5:
-  - "née Petrucciani"
-indice_6:
   - "Nice"
+indice_2:
+  - "née Petrucciani"
+indice_3:
+  - "M6"
+indice_4:
+  - "gagnante en 2001"
+indice_5:
+  - "scène de la piscine"
+indice_6:
+  - "Loft Story"
 nationalite:
   - "France"
 metier:
@@ -26,6 +26,7 @@ culture_g_score: 45
 culture_g_justification: "Première gagnante de la télé-réalité française, morte en 2026 : angle d'actualité et de télévision."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

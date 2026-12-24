@@ -17,9 +17,10 @@ indice_6:
   - géants de la mythologie grecque
 culture_g_score: 80
 culture_g_justification: "Créatures très classiques, reliées à l'Odyssée, aux forges divines et à de nombreuses représentations artistiques."
-revue_claude: 2026-12-13
+revue_claude: 2026-12-24
 ---
-![Image de Cyclopes](https://upload.wikimedia.org/wikipedia/commons/b/b4/Cyclopes_dorsalis_Gray_1865.png)
+![Image de Cyclopes](https://upload.wikimedia.org/wikipedia/commons/4/47/Polyphemus.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b4/Cyclopes_dorsalis_Gray_1865.png -->
 
 ###### Questions
 

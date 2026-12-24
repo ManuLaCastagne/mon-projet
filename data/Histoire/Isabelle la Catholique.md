@@ -7,17 +7,17 @@ tags:
 debut: 1451
 fin: 1504
 indice_1 : 
-  - Reine de Castille
+  - soutien à Christophe Colomb
 indice_2 : 
-  - épouse de Ferdinand II d'Aragon
+  - expulsion des Juifs en 1492
 indice_3 : 
   - conquête de Grenade
 indice_4 : 
-  - les Rois Catholiques
+  - Reine de Castille
 indice_5 : 
-  - expulsion des Juifs en 1492
+  - épouse de Ferdinand II d'Aragon
 indice_6 : 
-  - soutien à Christophe Colomb
+  - les Rois Catholiques
 questions:
  - Par quelle reine Colomb a-t-il été mandaté en septembre 1493 ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Reine de Castille associée à Colomb, à la Reconquista, à l’unification espagnole et à l’Inquisition, ce qui la rend très rentable."
+revue_claude: 2026-12-24
 ---
 
 ![Image de Isabelle la Catholique](https://upload.wikimedia.org/wikipedia/commons/3/37/Do%C3%B1a_Isabel_la_Cat%C3%B3lica_dictando_su_testamento_%28Rosales%29.jpg)

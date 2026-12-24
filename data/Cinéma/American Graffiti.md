@@ -7,20 +7,21 @@ tags:
 debut: 1973
 fin:
 indice_1:
-  - film américain de 1973
-indice_2:
-  - une nuit d'été 1962 en Californie
-indice_3:
   - produit par Francis Ford Coppola
-indice_4:
-  - premier film estampillé Lucasfilm
-indice_5:
+indice_2:
   - Richard Dreyfuss et Ron Howard
+indice_3:
+  - une nuit d'été 1962 en Californie
+indice_4:
+  - film américain de 1973
+indice_5:
+  - premier film estampillé Lucasfilm
 indice_6:
   - réalisé par George Lucas
 culture_g_score: 65
 culture_g_justification: "Film fondateur de George Lucas avant Star Wars, grand succès sur la jeunesse américaine du début des années 1960, souvent cité dans les questions de cinéma."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

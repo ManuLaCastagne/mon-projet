@@ -10,17 +10,17 @@ date:
 debut: 1968
 fin: 2026
 indice_1:
-  - née à Marrakech
-indice_2:
   - a grandi à Nice
-indice_3:
+indice_2:
   - révélée par Elles n'oublient jamais (1994)
-indice_4:
-  - Fanny dans Les Rivières pourpres
-indice_5:
+indice_3:
   - Rachel Taro dans la série Marseille
-indice_6:
+indice_4:
+  - née à Marrakech
+indice_5:
   - partenaire de Jean Reno et Vincent Cassel
+indice_6:
+  - Fanny dans Les Rivières pourpres
 nationalite:
   - "France"
   - "Maroc"
@@ -31,6 +31,7 @@ culture_g_score: 31
 culture_g_justification: "Actrice française surtout connue pour quelques films policiers, mais trop peu centrale et transversale pour être prioritaire."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

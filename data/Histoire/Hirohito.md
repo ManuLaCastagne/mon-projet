@@ -7,17 +7,17 @@ tags:
 debut: 1901
 fin: 1989
 indice_1 : 
-  - Empereur du Japon
-indice_2 : 
-  - règne de 1926 à 1989
-indice_3 : 
   - Seconde Guerre mondiale
+indice_2 : 
+  - attaque de Pearl Harbor
+indice_3 : 
+  - capitulation du Japon
 indice_4 : 
   - nom de l'ère Showa
 indice_5 : 
-  - attaque de Pearl Harbor
+  - règne de 1926 à 1989
 indice_6 : 
-  - capitulation du Japon
+  - Empereur du Japon
 questions:
  - En 1989, à quel empereur du Japon Akihito succède-t-il?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur du Japon pendant la Seconde Guerre mondiale, il relie histoire japonaise, capitulation, constitution et relations internationales."
+revue_claude: 2026-12-24
 ---
 ![Image de Hirohito](https://upload.wikimedia.org/wikipedia/commons/4/44/Hirohito_in_dress_uniform.jpg)
 

@@ -4,13 +4,13 @@ tags:
   - Antiquité
   - Religion
 indice_1:
-  - sainte chrétienne
-indice_2:
   - née en Bithynie
-indice_3:
+indice_2:
   - proclamée Augusta en 324
-indice_4:
+indice_3:
   - pèlerinage en Terre sainte
+indice_4:
+  - sainte chrétienne
 indice_5:
   - la tradition lui attribue la découverte de la Vraie Croix
 indice_6:
@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Mère de Constantin, liée à la christianisation de l'Empire et à la légende de la Vraie Croix."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

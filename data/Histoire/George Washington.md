@@ -7,17 +7,17 @@ tags:
 debut: 1732
 fin: 1799
 indice_1 : 
-  - Premier président des États-Unis
+  - Résidence au Mont Vernon
 indice_2 : 
-  - Commandant des forces américaines pendant la Révolution américaine
+  - Inauguration en 1789
 indice_3 : 
   - Père fondateur des États-Unis
 indice_4 : 
-  - Résidence au Mont Vernon
+  - Commandant des forces américaines pendant la Révolution américaine
 indice_5 : 
   - Figure sur le billet de un dollar
 indice_6 : 
-  - Inauguration en 1789
+  - Premier président des États-Unis
 nationalite:
   - "États-Unis"
   - "Royaume-Uni"
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Père fondateur et premier président des États-Unis, incontournable pour l’indépendance américaine, les institutions et la naissance de la république."
+revue_claude: 2026-12-24
 ---
 
 ![Image de George Washington](https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg)

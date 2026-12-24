@@ -6,21 +6,21 @@ tags:
 debut: -27
 fin: 476
 indice_1:
-  - Auguste
-indice_2:
-  - Rome
-indice_3:
   - Trajan
+indice_2:
+  - Constantinople
+indice_3:
+  - 476
 indice_4:
   - pax romana
 indice_5:
-  - 476
+  - Auguste
 indice_6:
-  - Constantinople
+  - Rome
 culture_g_score: 93
 culture_g_justification: "L'Empire romain structure une grande partie des questions d'histoire antique, d'architecture et de langue latine."
 creation: cm023
-revue_claude: 2026-11-24
+revue_claude: 2026-12-24
 ---
 ![Image de Empire romain](https://upload.wikimedia.org/wikipedia/commons/0/00/Roman_Empire_Trajan_117AD.png)
 

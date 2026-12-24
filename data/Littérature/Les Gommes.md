@@ -29,8 +29,10 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman fondateur du Nouveau Roman intéressant pour Robbe-Grillet et ses procédés narratifs, mais relativement spécialisé."
+revue_claude: 2026-12-24
 ---
-![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg)
+![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/6/6a/Alain_Robbe-Grillet.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg -->
 
 ###### Questions
 

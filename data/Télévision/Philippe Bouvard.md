@@ -8,17 +8,17 @@ date:
 debut: 1929
 fin: 2026
 indice_1:
-  - "Les Grosses Têtes"
+  - "chroniqueur au Figaro"
 indice_2:
-  - "RTL"
+  - "Je suis mort, et alors ?"
 indice_3:
   - "a révélé Muriel Robin et Mimie Mathy"
 indice_4:
   - "né à Coulommiers en 1929"
 indice_5:
-  - "Je suis mort, et alors ?"
+  - "RTL"
 indice_6:
-  - "chroniqueur au Figaro"
+  - "Les Grosses Têtes"
 nationalite:
   - "France"
 metier:
@@ -29,6 +29,7 @@ culture_g_score: 70
 culture_g_justification: "Créateur des Grosses Têtes et du Petit Théâtre, figure des médias pendant six décennies ; mort en 2026."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

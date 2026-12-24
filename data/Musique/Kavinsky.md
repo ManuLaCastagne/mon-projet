@@ -27,7 +27,9 @@ culture_g_score: 50
 culture_g_justification: "Figure de la French Touch, auteur de Nightcall (Drive, JO 2024), mort en 2026."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-24
 ---
+![Image de Kavinsky](https://upload.wikimedia.org/wikipedia/commons/3/3a/Kavinsky_2_%28cropped%29.jpg)
 
 ###### Questions
 

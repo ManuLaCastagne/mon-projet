@@ -7,19 +7,20 @@ tags:
 debut: 1895
 fin: 1974
 indice_1:
-  - Argentine
-indice_2:
-  - président
-indice_3:
-  - justicialisme
-indice_4:
-  - Première Dame Eva
-indice_5:
-  - Péronisme
-indice_6:
   - militaire
+indice_2:
+  - Argentine
+indice_3:
+  - président
+indice_4:
+  - justicialisme
+indice_5:
+  - Première Dame Eva
+indice_6:
+  - Péronisme
 culture_g_score: 80
 culture_g_justification: "Juan Perón est un repère majeur pour comprendre l’histoire politique argentine, le péronisme, Eva Perón et les régimes militaires latino-américains."
+revue_claude: 2026-12-24
 ---
 ![Image de Juan Peron](https://upload.wikimedia.org/wikipedia/commons/f/f3/Museo_del_Bicentenario_-_%22Retrato_de_Juan_Domingo_Per%C3%B3n_y_Eva_Duarte%22%2C_Numa_Ayrinhac.jpg)
 

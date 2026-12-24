@@ -9,17 +9,17 @@ date:
 debut: 1961
 fin: 
 indice_1 : 
-  - 44e président des États-Unis
-indice_2 : 
-  - prix Nobel de la paix 2009
-indice_3 : 
-  - Yes We Can
-indice_4 : 
   - né à Hawaï
-indice_5 : 
+indice_2 : 
+  - Yes We Can
+indice_3 : 
+  - prix Nobel de la paix 2009
+indice_4 : 
   - Affordable Care Act
-indice_6 : 
+indice_5 : 
   - président de 2009 à 2017
+indice_6 : 
+  - 44e président des États-Unis
 questions:
  - De quel ancien Président des Etats-Unis, en exercice de 2009 à 2017, l'Américain Reginald Brown est-il le sosie le plus en emblématique?
 nationalite:
@@ -27,6 +27,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Président américain mondialement connu, associé à l’histoire politique récente, au Nobel, à la santé et aux relations internationales."
+revue_claude: 2026-12-24
 ---
 ![Image de Barack Obama](https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg)
 

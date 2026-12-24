@@ -14,9 +14,11 @@ indice_5 :
   - Os
 indice_6 : 
   - Merle
+revue_claude: 2026-12-24
 ---
 
-![Image de Furcula](https://upload.wikimedia.org/wikipedia/commons/e/ea/Wishbone_Ash_2015_-_03.jpg)
+![Image de Furcula](https://upload.wikimedia.org/wikipedia/commons/a/ad/Furcula_evolution3.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ea/Wishbone_Ash_2015_-_03.jpg -->
 
 ###### Questions
 

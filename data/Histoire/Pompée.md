@@ -7,17 +7,17 @@ tags:
 debut: -106
 fin: -48
 indice_1 : 
-  - Romain
-indice_2 : 
   - général
+indice_2 : 
+  - Romain
 indice_3 : 
-  - Triumvirat
-indice_4 : 
-  - César
-indice_5 : 
   - Spartacus
-indice_6 : 
+indice_4 : 
   - Crassus
+indice_5 : 
+  - Triumvirat
+indice_6 : 
+  - César
 questions:
  - Quel homme politique romain forme avec Cinéma/César et Crassus un célèbre triumvirat ?
 nationalite:
@@ -25,12 +25,11 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure de la République romaine, liée à César, au triumvirat, aux conquêtes et à la guerre civile."
+revue_claude: 2026-12-24
 ---
 ![Image de Pompée](https://upload.wikimedia.org/wikipedia/commons/b/b6/Fran%C3%A7ois_Augustin_Pomp%C3%A9e_Hennet.jpg)
 
 ###### Questions
-
-Quel général célèbre de la [[République romaine]] a été honoré par le Sénat romain avec le titre de "Magnus" après ses succès militaires contre [[Sertorius]] en [[73 av. J.-C.]] ?
 
 Qui fut désigné comme membre du [[Premier Triumvirat]] en [[60 av. J.-C.]], aux côtés de [[Jules César]] et [[Crassus]] ? <!-- score: 6 -->
 
@@ -45,3 +44,7 @@ En 70 av. J.-C., il devint consul à un âge exceptionnellement précoce, à seu
 Fait étonnant, en 61 av. J.-C., lors de son triomphe après ses campagnes en Orient, [[Pompée]] ne trouva aucun local à Rome assez grand pour accueillir l'immense quantité de butin et de trésors qu'il rapportait, battant ainsi un record de richesses exposées lors d'une célébration triomphale. 
 
 Son alliance célèbre avec [[Jules César]] et [[Crassus]], appelée le Premier Triumvirat, constituée en 60 av. J.-C., façonna la politique romaine, mais cette union ne tarda pas à s'effondrer, menant à une guerre civile sanglante.
+
+###### Archives questions
+
+Quel général célèbre de la [[République romaine]] a été honoré par le Sénat romain avec le titre de "Magnus" après ses succès militaires contre [[Sertorius]] en [[73 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

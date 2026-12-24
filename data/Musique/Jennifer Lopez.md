@@ -30,9 +30,10 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star internationale à la fois chanteuse, actrice et personnalité médiatique, offrant de nombreux angles malgré une importance artistique inégale."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-24
 ---
-![Image de Jennifer Lopez](https://upload.wikimedia.org/wikipedia/commons/9/9d/Jennifer_Lopez-_On_the_6.png)
+![Image de Jennifer Lopez](https://upload.wikimedia.org/wikipedia/commons/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9d/Jennifer_Lopez-_On_the_6.png -->
 
 ###### Questions
 

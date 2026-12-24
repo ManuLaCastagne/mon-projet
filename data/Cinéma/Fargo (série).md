@@ -1,6 +1,7 @@
 ---
 culture_g_score: 60
 culture_g_justification: "Série reconnue dérivée d'un film célèbre, mais moins fréquemment interrogée que les grandes séries internationales."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

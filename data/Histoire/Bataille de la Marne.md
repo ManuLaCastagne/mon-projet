@@ -7,21 +7,22 @@ tags:
 debut: 1914
 fin: 1914
 indice_1 : 
-  - 1914
-indice_2 : 
-  - première guerre mondiale
-indice_3 : 
-  - arrêt de l'avancée allemande
-indice_4 : 
-  - général Joffre
-indice_5 : 
   - taxis parisiens
+indice_2 : 
+  - général Joffre
+indice_3 : 
+  - 1914
+indice_4 : 
+  - première guerre mondiale
+indice_5 : 
+  - arrêt de l'avancée allemande
 indice_6 : 
   - rivière Marne
 questions:
  - Le 13 septembre 1914, quelle bataille pour la victoire des armées franco-britanniques dirigées par Joseph Joffre sur les troupes allemandes de Moltke?
 culture_g_score: 88
 culture_g_justification: "Bataille fondatrice de la Première Guerre mondiale, connue pour l’arrêt de l’offensive allemande et l’épisode des taxis parisiens."
+revue_claude: 2026-12-24
 ---
 ![Image de Bataille de la Marne](https://upload.wikimedia.org/wikipedia/commons/7/7e/Chasseur_d%27Afrique%2C_bataille_de_la_Marne_1914.jpg)
 

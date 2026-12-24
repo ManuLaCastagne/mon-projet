@@ -7,19 +7,20 @@ tags:
 debut: 1795
 fin: 1799
 indice_1 : 
-  - 1795 à 1799
-indice_2 : 
-  - cinq directeurs
-indice_3 : 
-  - après la Terreur
-indice_4 : 
-  - avant le Consulat
-indice_5 : 
   - instabilité politique
-indice_6 : 
+indice_2 : 
+  - après la Terreur
+indice_3 : 
+  - avant le Consulat
+indice_4 : 
   - Révolution française
+indice_5 : 
+  - cinq directeurs
+indice_6 : 
+  - 1795 à 1799
 culture_g_score: 80
 culture_g_justification: "Régime incontournable de la Révolution française, ouvrant sur Bonaparte, la Constitution de l’an III et l’instabilité politique."
+revue_claude: 2026-12-24
 ---
 ![Image de Directoire](https://upload.wikimedia.org/wikipedia/commons/5/55/Mitglied_des_franz%C3%B6sischen_Direktoriums_1799.jpg)
 

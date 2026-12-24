@@ -8,13 +8,13 @@ aliases:
   - About a Boy (roman)
 debut: 1998
 indice_1:
-  - roman britannique
+  - le héros s'appelle Will Freeman
 indice_2:
   - paru en 1998
 indice_3:
-  - un célibataire oisif et un garçon de douze ans
+  - roman britannique
 indice_4:
-  - le héros s'appelle Will Freeman
+  - un célibataire oisif et un garçon de douze ans
 indice_5:
   - adapté au cinéma avec Hugh Grant
 indice_6:
@@ -22,6 +22,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Roman populaire de Nick Hornby, surtout connu par son adaptation au cinéma avec Hugh Grant."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions
@@ -30,7 +31,7 @@ Quel roman de [[Nick Hornby]], paru en 1998, raconte l'amitié entre Will, un c�
 
 Quel roman de [[Nick Hornby]] a été adapté au cinéma en 2002 par les frères Weitz, avec [[Hugh Grant]], sous le titre « [[Pour un garçon]] » ?
 
-Sous quel titre français est paru le roman « About a Boy » de [[Nick Hornby]] ?
+Sous quel titre français est paru le roman « [[Pour un garçon|About a Boy]] » de [[Nick Hornby]] ?
 
 ###### Description
 

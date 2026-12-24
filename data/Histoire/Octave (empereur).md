@@ -7,19 +7,20 @@ tags:
 debut: -63
 fin: -14
 indice_1 : 
-  - Premier empereur romain
-indice_2 : 
-  - Fils adoptif de Jules César
-indice_3 : 
   - Bataille d'Actium
-indice_4 : 
-  - Règne sous le nom d'Auguste
-indice_5 : 
+indice_2 : 
   - Pax Romana
-indice_6 : 
+indice_3 : 
+  - Fils adoptif de Jules César
+indice_4 : 
   - Fondateur de l'Empire romain
+indice_5 : 
+  - Premier empereur romain
+indice_6 : 
+  - Règne sous le nom d'Auguste
 culture_g_score: 100
 culture_g_justification: "Premier empereur romain, central pour la fin de la République, Actium, le principat et toute l’histoire impériale romaine."
+revue_claude: 2026-12-24
 ---
 ![Image de Octave (empereur)](https://upload.wikimedia.org/wikipedia/commons/0/04/Glyptothek_M%C3%BCnchen_%E2%80%93_18.04.2022_%E2%80%93_Augustus_Bevilacqua_%284%29.jpg)
 

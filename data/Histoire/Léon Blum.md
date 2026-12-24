@@ -7,17 +7,17 @@ tags:
 debut: 1872
 fin: 1950
 indice_1 : 
-  - Trois fois président du Conseil
-indice_2 : 
-  - Chef de file du Front populaire
-indice_3 : 
-  - Accords de Matignon
-indice_4 : 
-  - Congés payés de 1936
-indice_5 : 
-  - Socialiste
-indice_6 : 
   - Antifasciste
+indice_2 : 
+  - Socialiste
+indice_3 : 
+  - Trois fois président du Conseil
+indice_4 : 
+  - Accords de Matignon
+indice_5 : 
+  - Congés payés de 1936
+indice_6 : 
+  - Chef de file du Front populaire
 questions:
  - En juin 1936, quel homme politique français succède à Albert Sarraut à la présidence du Conseil?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Léon Blum est une référence majeure du Front populaire, des réformes sociales, du socialisme français et de la Seconde Guerre mondiale."
+revue_claude: 2026-12-24
 ---
 ![Image de Léon Blum](https://upload.wikimedia.org/wikipedia/commons/d/da/L%C3%A9on_Blum_Meurisse_b_1927.jpg)
 

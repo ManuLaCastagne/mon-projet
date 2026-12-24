@@ -11,20 +11,20 @@ date:
 debut: 1990
 fin: 
 indice_1 : 
-  - Enfants transformés en souris
-indice_2 : 
-  - Grand High Witch
-indice_3 : 
-  - Roald Dahl
-indice_4 : 
   - hôtel en Angleterre
-indice_5 : 
-  - potion magique
-indice_6 : 
+indice_2 : 
   - Anjelica Huston
+indice_3 : 
+  - potion magique
+indice_4 : 
+  - Grand High Witch
+indice_5 : 
+  - Enfants transformés en souris
+indice_6 : 
+  - Roald Dahl
 culture_g_score: 60
 culture_g_justification: "Adaptation connue de Roald Dahl, offrant des questions sur la littérature jeunesse, Zemeckis, Anjelica Huston et la sorcellerie."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-24
 ---
 ![Image de Les Sorcières (film)](https://upload.wikimedia.org/wikipedia/commons/4/4d/Witches_Scale%2C_Oudewater.jpg)
 

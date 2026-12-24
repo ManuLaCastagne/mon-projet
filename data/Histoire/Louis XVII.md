@@ -25,8 +25,10 @@ nationalite:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Louis XVII est une référence fréquente de la Révolution française grâce à son statut d’enfant royal et au mystère de sa mort."
+revue_claude: 2026-12-24
 ---
-![Image de Louis XVII](https://upload.wikimedia.org/wikipedia/commons/b/bf/Louis-Charles_de_France%2C_Louis_XVII%2C_Deseine_m%C3%A9ridienne_Versailles_MV8523.jpg)
+![Image de Louis XVII](https://upload.wikimedia.org/wikipedia/commons/f/f6/Louis_XVII.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bf/Louis-Charles_de_France%2C_Louis_XVII%2C_Deseine_m%C3%A9ridienne_Versailles_MV8523.jpg -->
 
 ###### Questions
 

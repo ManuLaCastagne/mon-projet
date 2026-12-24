@@ -9,15 +9,15 @@ fin: 1190
 indice_1 : 
   - Littérature médiévale
 indice_2 : 
-  - Lancelot du Lac
-indice_3 : 
-  - Érec et Énide
-indice_4 : 
-  - Perceval ou le Conte du Graal
-indice_5 : 
-  - chevaliers de la Table Ronde
-indice_6 : 
   - roman courtois
+indice_3 : 
+  - chevaliers de la Table Ronde
+indice_4 : 
+  - Érec et Énide
+indice_5 : 
+  - Lancelot du Lac
+indice_6 : 
+  - Perceval ou le Conte du Graal
 questions:
  - A quel poète du XIIe siècle doit-on des romans de chevalerie tels que "Lancelot ou le Chevalier à la charrette" ou "Perceval ou le conte du Graal"?
 nationalite:
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur fondateur des récits arthuriens, fréquemment mobilisé pour la littérature médiévale, le roman courtois et les personnages de la Table ronde."
+revue_claude: 2026-12-24
 ---
 ![Image de Chrétien de Troyes](https://upload.wikimedia.org/wikipedia/commons/c/c4/Chr%C3%A9tien_de_Troyes.jpg)
 
