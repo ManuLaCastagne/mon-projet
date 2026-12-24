@@ -7,21 +7,22 @@ tags:
 debut: 1943
 fin: 
 indice_1 : 
-  - Solidarność
-indice_2 : 
-  - président de la Pologne
-indice_3 : 
-  - prix Nobel de la paix 1983
-indice_4 : 
-  - lutte contre le communisme
-indice_5 : 
   - électricien de formation
-indice_6 : 
+indice_2 : 
   - Gdansk
+indice_3 : 
+  - lutte contre le communisme
+indice_4 : 
+  - président de la Pologne
+indice_5 : 
+  - prix Nobel de la paix 1983
+indice_6 : 
+  - Solidarność
 questions:
  - Quel dissident polonais,  leader du mouvement Solidarnosc dans les années 80, a inspiré les paroles de la chanson "New year's day" à Bono?
 culture_g_score: 80
 culture_g_justification: "Lech Wałęsa relie Solidarność, la guerre froide, la chute du communisme, la Pologne et le prix Nobel de la paix."
+revue_claude: 2026-12-24
 ---
 ![Image de Lech Walesa](https://upload.wikimedia.org/wikipedia/commons/b/be/Herb_Lech_Wa%C5%82%C4%99sa.svg)
 
@@ -31,7 +32,7 @@ Quel homme politique polonais, ancien électricien, est devenu président de la 
 
 Quel lauréat du [[Prix Nobel de la paix]] en 1983 a joué un rôle crucial dans la chute du [[communisme]] en [[Europe de l'Est]] ?
 
-Qui a remporté l'élection présidentielle polonaise en 1990, devenant le premier président de la République de [[Pologne]] après la période communiste ?
+Qui remporte l'élection présidentielle polonaise de 1990, devenant le premier président de [[Pologne]] élu au suffrage universel ?
 
 ###### Description
 
@@ -42,3 +43,7 @@ Qui a remporté l'élection présidentielle polonaise en 1990, devenant le premi
 En 1983, il reçoit le prestigieux [[prix Nobel de la paix]], devenant ainsi l'un des symboles les plus emblématiques de la résistance pacifique contre l'oppression communiste. 
 
 Un fait étonnant sur [[Lech Walesa]] est qu'il a brièvement travaillé comme agent de sécurité avant de s'engager pleinement dans la lutte syndicale, ce qui contraste fortement avec son image ultérieure de militant politique engagé.
+
+###### Archives questions
+
+Qui a remporté l'élection présidentielle polonaise en 1990, devenant le premier président de la République de [[Pologne]] après la période communiste ? <!-- cm003 remplacée 2026-11-23 -->

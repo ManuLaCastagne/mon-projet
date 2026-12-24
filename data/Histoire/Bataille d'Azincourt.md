@@ -7,21 +7,22 @@ tags:
 debut: 1415
 fin: 1415
 indice_1 : 
-  - 1415
-indice_2 : 
-  - Guerre de Cent Ans
-indice_3 : 
-  - Henri V d'Angleterre
-indice_4 : 
-  - arcs longs anglais
-indice_5 : 
   - chevalerie française
-indice_6 : 
+indice_2 : 
+  - arcs longs anglais
+indice_3 : 
+  - Guerre de Cent Ans
+indice_4 : 
   - défaite française
+indice_5 : 
+  - Henri V d'Angleterre
+indice_6 : 
+  - 1415
 questions:
  - Le 25 octobre 1415, lors de quelle bataille de la guerre de Cent ans l'armée du roi de France a été battue par les Anglais, commandés par Henri V ?
 culture_g_score: 80
 culture_g_justification: "Bataille emblématique de la guerre de Cent Ans, des archers anglais, d’Henri V et de la littérature shakespearienne."
+revue_claude: 2026-12-24
 ---
 ![Image de Bataille d'Azincourt](https://upload.wikimedia.org/wikipedia/commons/b/b9/Battle_of_Agincourt%2C_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7a/Sch%C3%A9ma_bataille_d%27Azincourt_ca.svg -->
