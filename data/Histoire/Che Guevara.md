@@ -12,6 +12,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Icône mondiale de la révolution cubaine, fréquemment associée à Cuba, Fidel Castro, la guérilla et les mouvements révolutionnaires."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

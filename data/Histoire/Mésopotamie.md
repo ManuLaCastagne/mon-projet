@@ -7,17 +7,17 @@ tags:
 debut: -3400
 fin: -539
 indice_1 : 
-  - Terre entre deux fleuves
+  - ziggourat
 indice_2 : 
-  - Sumer
+  - code d'Hammurabi
 indice_3 : 
-  - Babylone
+  - Sumer
 indice_4 : 
   - écriture cunéiforme
 indice_5 : 
-  - ziggourat
+  - Babylone
 indice_6 : 
-  - code d'Hammurabi
+  - Terre entre deux fleuves
 questions:
  - Dans quelle région de l'Orient ancien, établie entre 2 fleuves, a-t-on utilisé des sceaux en forme de cylindre...
 pays:
@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Région fondatrice des premières villes, de l’écriture et de grands États antiques, très fréquemment mobilisée sous des angles variés."
+revue_claude: 2026-12-24
 ---
 ![Image de Mésopotamie](https://upload.wikimedia.org/wikipedia/commons/f/f8/N-Mesopotamia_and_Syria_%28Indonesian_version%29.svg)
 

@@ -7,21 +7,22 @@ tags:
 debut: 1945
 fin: 
 indice_1 : 
-  - créée en 1945
+  - Assemblée générale
 indice_2 : 
-  - organisation internationale
-indice_3 : 
   - siège à New York
+indice_3 : 
+  - créée en 1945
 indice_4 : 
   - paix et sécurité
 indice_5 : 
-  - Nations Unies
+  - organisation internationale
 indice_6 : 
-  - Assemblée générale
+  - Nations Unies
 questions:
  - De quelle organisation internationale le Suédois Dag Hammarskjold...
 culture_g_score: 100
 culture_g_justification: "Institution internationale incontournable, présente dans d’innombrables questions sur la paix, les droits humains, les conflits et la géopolitique."
+revue_claude: 2026-12-24
 ---
 ![Image de ONU](https://upload.wikimedia.org/wikipedia/commons/9/9f/Columns_in_Roman_gymnasium%2C_Salamis%2C_Northern_Cyprus.jpg)
 

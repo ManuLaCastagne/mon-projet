@@ -7,21 +7,22 @@ tags:
 debut: 1933
 fin: 1939
 indice_1 : 
-  - États-Unis
-indice_2 : 
-  - Franklin D. Roosevelt
-indice_3 : 
-  - Grande Dépression
-indice_4 : 
-  - programme économique
-indice_5 : 
   - 1933-1939
-indice_6 : 
+indice_2 : 
+  - programme économique
+indice_3 : 
   - réforme sociale
+indice_4 : 
+  - États-Unis
+indice_5 : 
+  - Grande Dépression
+indice_6 : 
+  - Franklin D. Roosevelt
 questions:
  - De réduire la surproduction agricole et instituai une assurance contre le chômage.  Politique économique menée par le président Roosevelt dès 1933...
 culture_g_score: 100
 culture_g_justification: "Programme emblématique de Roosevelt, incontournable pour comprendre la Grande Dépression, l’intervention de l’État et la société américaine."
+revue_claude: 2026-12-24
 ---
 ![Image de New Deal](https://upload.wikimedia.org/wikipedia/commons/6/67/NewDeal.jpg)
 

@@ -7,17 +7,17 @@ tags:
 debut: 1412
 fin: 1431
 indice_1 : 
-  - Domrémy
+  - rituel de canonisation
 indice_2 : 
-  - Charles VII
+  - Guerre de Cent Ans
 indice_3 : 
-  - Orléans
+  - Charles VII
 indice_4 : 
   - bûcher
 indice_5 : 
-  - rituel de canonisation
+  - Orléans
 indice_6 : 
-  - Guerre de Cent Ans
+  - Domrémy
 nationalite:
   - "France"
 metier:
@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle de l’histoire de France, elle relie Guerre de Cent Ans, religion, monarchie, procès, mémoire nationale et canonisation."
+revue_claude: 2026-12-24
 ---
 ![Image de Jeanne d'Arc](https://upload.wikimedia.org/wikipedia/commons/d/d3/Dante_Gabriel_Rossetti_-_Joan_of_Arc_%281882%29.jpg)
 

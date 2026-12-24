@@ -7,17 +7,17 @@ tags:
 debut: 1809
 fin: 1865
 indice_1 : 
-  - 16e président des États-Unis
+  - né dans une cabane en rondins du Kentucky
 indice_2 : 
-  - assassiné en 1865
+  - célèbre discours de Gettysburg
 indice_3 : 
   - a signé la Proclamation d'émancipation
 indice_4 : 
   - a dirigé le pays pendant la guerre de Sécession
 indice_5 : 
-  - célèbre discours de Gettysburg
+  - assassiné en 1865
 indice_6 : 
-  - né dans une cabane en rondins du Kentucky
+  - 16e président des États-Unis
 questions:
  - Aux Etats-Unis, quel président élu en 1860 est célèbre pour son combat contre l'esclavage et figure sur les pièces de 1 cent  et sur les billets de 5 dollars ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure mondiale incontournable, permettant de couvrir la guerre de Sécession, l’abolition, la présidence américaine et l’histoire politique."
+revue_claude: 2026-12-24
 ---
 ![Image de Abraham Lincoln](https://upload.wikimedia.org/wikipedia/commons/4/44/F-18F_after_launch_from_USS_Abraham_Lincoln_%28CVN-72%29.jpg)
 
