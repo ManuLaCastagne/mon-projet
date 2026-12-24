@@ -7,21 +7,22 @@ tags:
 debut: 1337
 fin: 1453
 indice_1 : 
-  - Angleterre et France
+  - traités de paix et batailles
 indice_2 : 
   - conflit médiéval
 indice_3 : 
-  - 1337-1453
+  - Angleterre et France
 indice_4 : 
-  - Jeanne d'Arc
-indice_5 : 
   - bataille d'Azincourt
+indice_5 : 
+  - Jeanne d'Arc
 indice_6 : 
-  - traités de paix et batailles
+  - 1337-1453
 questions:
  - Série de conflits débutant par la destruction de la flotte française dans le port de L'Ecluse. Je fus motivée...
 culture_g_score: 97
 culture_g_justification: "Conflit incontournable de l'histoire européenne, lié à Jeanne d'Arc, Azincourt, aux monarchies française et anglaise et à plusieurs batailles célèbres."
+revue_claude: 2026-12-24
 ---
 ![Image de Guerre de Cent Ans](https://upload.wikimedia.org/wikipedia/commons/8/81/Guerre_de_cent_ans_%281435%29.svg)
 

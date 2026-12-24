@@ -7,29 +7,28 @@ tags:
 debut: 1814
 fin: 1815
 indice_1 : 
-  - Vienne, Autriche
+  - Équilibre des puissances
 indice_2 : 
-  - Années_1814-1815
+  - Relations internationales
 indice_3 : 
   - XIXe
 indice_4 : 
-  - Relations internationales
-indice_5 : 
   - Chute de Napoléon
+indice_5 : 
+  - Années_1814-1815
 indice_6 : 
-  - Équilibre des puissances
+  - Vienne, Autriche
 culture_g_score: 88
 culture_g_justification: "Événement diplomatique majeur de l'Europe post-napoléonienne, utile pour les frontières, la monarchie, les alliances et l'ordre européen."
+revue_claude: 2026-12-24
 ---
 ![Image de Congrès de Vienne]()
 
 ###### Questions
 
-Ce grand rassemblement diplomatique du début du XIXe siècle s'est tenu après la chute de [[Napoléon]], a rétabli [[Louis XVIII]] sur le trône de [[France]] et a conduit à la création du [[Royaume uni des Pays-Bas]].
+Quel rassemblement diplomatique de 1814-1815, réuni après la chute de [[Napoléon Bonaparte|Napoléon]], crée le royaume uni des Pays-Bas ?
 
-Cet événement a instauré une alliance conservatrice sous l'impulsion de l'empereur [[Alexandre Ier]] de [[Russie]], visant à renforcer la légitimité monarchique en [[Europe]] au début du XIXe siècle.
-
-Cette rencontre internationale a débouché sur la reconnaissance de la neutralité perpétuelle de la [[Suisse]] à l'issue des guerres [[napoléoniennes]].
+Quelle conférence internationale consacre la neutralité perpétuelle de la Suisse à l'issue des guerres napoléoniennes ?
 
 ###### Description
 
@@ -40,3 +39,11 @@ Ce congrès est notable pour avoir impliqué des représentants de toutes les gr
 Une particularité étonnante du [[Congrès de Vienne]] est qu'il a donné lieu à l'organisation de nombreuses fêtes et bals, au point qu'il a été surnommé "le congrès qui danse".
 
 L'événement a établi un nouvel équilibre des pouvoirs en [[Europe]], visant à empêcher l'hégémonie d'une seule nation et à maintenir la paix sur le continent pendant plusieurs décennies.
+
+###### Archives questions
+
+Ce grand rassemblement diplomatique du début du XIXe siècle s'est tenu après la chute de [[Napoléon]], a rétabli [[Louis XVIII]] sur le trône de [[France]] et a conduit à la création du [[Royaume uni des Pays-Bas]]. <!-- cm003 remplacée 2026-11-23 -->
+
+Cet événement a instauré une alliance conservatrice sous l'impulsion de l'empereur [[Alexandre Ier]] de [[Russie]], visant à renforcer la légitimité monarchique en [[Europe]] au début du XIXe siècle. <!-- cm003 archivée 2026-11-23 -->
+
+Cette rencontre internationale a débouché sur la reconnaissance de la neutralité perpétuelle de la [[Suisse]] à l'issue des guerres [[napoléoniennes]]. <!-- cm003 remplacée 2026-11-23 -->

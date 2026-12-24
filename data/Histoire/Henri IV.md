@@ -7,20 +7,20 @@ tags:
 debut: 1553
 fin: 1610
 indice_1 : 
-  - Roi de France et de Navarre
-indice_2 : 
-  - édit de Nantes
-indice_3 : 
-  - assassiné par Ravaillac
-indice_4 : 
-  - protestant converti au catholicisme
-indice_5 : 
   - marié à Marie de Médicis
-indice_6 : 
+indice_2 : 
   - dynastie des Bourbons
+indice_3 : 
+  - protestant converti au catholicisme
+indice_4 : 
+  - Roi de France et de Navarre
+indice_5 : 
+  - assassiné par Ravaillac
+indice_6 : 
+  - édit de Nantes
 culture_g_score: 97
 culture_g_justification: "Roi de France extrêmement classique, associé aux guerres de Religion, à l’édit de Nantes, à Ravaillac et à la dynastie Bourbon."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-24
 ---
 ![Image de Henri IV](https://upload.wikimedia.org/wikipedia/commons/d/da/King_Henry_IV_of_France.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/17/Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg -->

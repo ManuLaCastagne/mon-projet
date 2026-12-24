@@ -7,22 +7,23 @@ tags:
 debut: 1941
 fin: 
 indice_1:
-  - Attaque japonaise
+  - Franklin D. Roosevelt
 indice_2:
-  - 7 décembre 1941
-indice_3:
   - base navale américaine
+indice_3:
+  - surprise militaire
 indice_4:
   - Deuxième Guerre mondiale
 indice_5:
-  - surprise militaire
+  - Attaque japonaise
 indice_6:
-  - Franklin D. Roosevelt
+  - 7 décembre 1941
 pays:
   - "États-Unis"
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Attaque mondialement célèbre, incontournable pour comprendre l’entrée des États-Unis dans la Seconde Guerre mondiale et la guerre du Pacifique."
+revue_claude: 2026-12-24
 ---
 ![Image de Pearl Harbor](https://upload.wikimedia.org/wikipedia/commons/5/5c/USS_SHAW_exploding_Pearl_Harbor_Nara_80-G-16871_2.jpg)
 

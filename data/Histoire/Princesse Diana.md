@@ -7,19 +7,20 @@ tags:
 debut: 1961
 fin: 1997
 indice_1 : 
-  - mariée au prince Charles
+  - activiste pour des œuvres de charité
 indice_2 : 
-  - Lady Di
+  - mariage en 1981
 indice_3 : 
-  - mort en 1997 à Paris
+  - mariée au prince Charles
 indice_4 : 
   - mère des princes William et Harry
 indice_5 : 
-  - mariage en 1981
+  - mort en 1997 à Paris
 indice_6 : 
-  - activiste pour des œuvres de charité
+  - Lady Di
 culture_g_score: 92
 culture_g_justification: "Figure mondiale de la monarchie britannique, liée à l’humanitaire, aux médias, au VIH et à la culture populaire."
+revue_claude: 2026-12-24
 ---
 ![Image de Princesse Diana](https://upload.wikimedia.org/wikipedia/commons/a/a5/Place_princesse_Diana_Paris.jpg)
 

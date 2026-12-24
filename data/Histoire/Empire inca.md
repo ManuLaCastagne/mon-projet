@@ -7,21 +7,22 @@ tags:
 debut: 1438
 fin: 1533
 indice_1 : 
-  - Amérique du Sud
-indice_2 : 
-  - Machu Picchu
-indice_3 : 
-  - Cusco
-indice_4 : 
-  - Pachacútec
-indice_5 : 
   - Quechua
-indice_6 : 
+indice_2 : 
+  - Pachacútec
+indice_3 : 
   - Tahuantinsuyu
+indice_4 : 
+  - Amérique du Sud
+indice_5 : 
+  - Cusco
+indice_6 : 
+  - Machu Picchu
 questions:
  - Ecroulé en 1532 sous les coups du conquistador espagnol Francisco Pizarro. Empire de l'Amérique précolombienne dont le centre était Cuzco, je suis…
 culture_g_score: 92
 culture_g_justification: "Grande civilisation andine associée à Cusco, Machu Picchu, ses routes et la conquête de Pizarro."
+revue_claude: 2026-12-24
 ---
 ![Image de Empire inca](https://upload.wikimedia.org/wikipedia/commons/2/26/Spanish_and_inca_empires_by_1531.png)
 
