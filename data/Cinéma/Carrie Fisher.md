@@ -9,13 +9,13 @@ fin: 2016
 date:
   - 1956/10/21
 indice_1:
-  - actrice américaine
+  - Quand Harry rencontre Sally
 indice_2:
   - romancière et scénariste
 indice_3:
-  - fille de Debbie Reynolds
+  - actrice américaine
 indice_4:
-  - Quand Harry rencontre Sally
+  - fille de Debbie Reynolds
 indice_5:
   - princesse d'une saga spatiale
 indice_6:
@@ -23,6 +23,7 @@ indice_6:
 culture_g_score: 85
 culture_g_justification: "Interprète de la princesse Leia, figure majeure de la culture populaire, souvent reliée à Star Wars, à George Lucas et à sa mère Debbie Reynolds."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

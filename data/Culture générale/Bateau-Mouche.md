@@ -1,6 +1,7 @@
 ---
 culture_g_score: 56
 culture_g_justification: "Référence française identifiable, intéressante pour les transports, Paris, Lyon et l'étymologie, sans être incontournable."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

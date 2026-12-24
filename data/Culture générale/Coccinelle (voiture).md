@@ -3,6 +3,7 @@ tags:
   - XXe
   - Années_1960
 date: 1969
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

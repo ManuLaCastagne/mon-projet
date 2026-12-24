@@ -11,6 +11,7 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie de Jean-Pierre Mocky connue surtout des amateurs du cinéma français, avec peu d’angles de quiz indépendants."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

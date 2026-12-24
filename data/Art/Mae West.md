@@ -31,9 +31,10 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Icône du cinéma américain et source de références artistiques célèbres, mais sa portée en culture générale reste surtout cinématographique."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-24
 ---
-![Image de Mae West](https://upload.wikimedia.org/wikipedia/commons/4/49/HVB-Tower_and_Mae_West%2C_Munich%2C_June_2017_-02.jpg)
+![Image de Mae West](https://upload.wikimedia.org/wikipedia/commons/5/5d/Mae_West_1932_color.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/49/HVB-Tower_and_Mae_West%2C_Munich%2C_June_2017_-02.jpg -->
 
 ###### Questions
 

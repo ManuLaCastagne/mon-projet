@@ -20,8 +20,10 @@ indice_6 :
   - États-Unis d'Amérique
 culture_g_score: 100
 culture_g_justification: "Conflit central de l'histoire américaine, extrêmement fréquent et relié à Lincoln, l'esclavage, la Reconstruction, les batailles et la guerre moderne."
+revue_claude: 2026-12-24
 ---
-![Image de Guerre de Sécession](https://upload.wikimedia.org/wikipedia/commons/4/43/Recueil._Portraits_de_personnalit%C3%A9s_am%C3%A9ricaines_contemporaines_de_la_guerre_de_S%C3%A9cession_-_btv1b10525641r_%2833_of_58%29.jpg)
+![Image de Guerre de Sécession](https://upload.wikimedia.org/wikipedia/commons/8/8f/Appomattox_Court_House%2C_VA%2C_Theater_IMG_4179.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/43/Recueil._Portraits_de_personnalit%C3%A9s_am%C3%A9ricaines_contemporaines_de_la_guerre_de_S%C3%A9cession_-_btv1b10525641r_%2833_of_58%29.jpg -->
 
 ###### Questions
 

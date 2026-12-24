@@ -4,6 +4,7 @@ pays:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Site préhistorique français notable, régulièrement cité depuis sa découverte, mais offrant surtout des questions centrées sur ses peintures et sa localisation."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

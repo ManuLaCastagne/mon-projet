@@ -28,9 +28,10 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire associé à plusieurs films à succès, mais sa place en culture générale reste surtout cinématographique."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-24
 ---
-![Image de Bradley Cooper](https://upload.wikimedia.org/wikipedia/commons/4/47/Bradley_Cooper_2023_%28cropped%29.jpg)
+![Image de Bradley Cooper](https://upload.wikimedia.org/wikipedia/commons/1/13/Bradley_Cooper_%2811242795155%29_%28cropped1%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/47/Bradley_Cooper_2023_%28cropped%29.jpg -->
 
 ###### Questions
 

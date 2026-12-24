@@ -10,6 +10,7 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Château Renaissance lié à Diane de Poitiers et à Philibert Delorme, utile surtout dans des questions patrimoniales françaises ciblées."
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

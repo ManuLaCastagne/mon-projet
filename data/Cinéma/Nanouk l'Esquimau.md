@@ -27,9 +27,10 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Documentaire fondateur de Robert Flaherty, incontournable pour l’histoire du cinéma, le documentaire et les représentations des peuples arctiques."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-24
 ---
-![Image de Nanouk l'Esquimau](https://upload.wikimedia.org/wikipedia/commons/0/08/Nanook_of_the_North.webm)
+![Image de Nanouk l'Esquimau](https://upload.wikimedia.org/wikipedia/commons/3/33/Nanook_of_the_north.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/08/Nanook_of_the_North.webm -->
 
 ###### Questions
 

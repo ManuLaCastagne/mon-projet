@@ -9,6 +9,7 @@ date: 1957
 pays:
   - "France"
 identite: a_verifier
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

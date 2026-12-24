@@ -27,9 +27,10 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Star mondiale associée au cinéma d’action, au culturisme et à la politique, avec des repères extrêmement rentables."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-24
 ---
-![Image de Arnold Schwarzenegger](https://upload.wikimedia.org/wikipedia/commons/e/ef/Gov._Arnold_Schwarzenegger.jpg)
+![Image de Arnold Schwarzenegger](https://upload.wikimedia.org/wikipedia/commons/a/af/Arnold_Schwarzenegger_by_Gage_Skidmore_4.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ef/Gov._Arnold_Schwarzenegger.jpg -->
 
 ###### Questions
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - France
+revue_claude: 2026-12-24
 ---
 
 ###### Questions

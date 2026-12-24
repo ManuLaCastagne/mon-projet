@@ -23,10 +23,11 @@ questions:
 culture_g_score: 97
 culture_g_justification: "Figure incontournable des échecs, liée à Karpov, à Deep Blue, à l’URSS et à l’histoire de l’intelligence artificielle."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-24
 ---
 
-![Image de Kasparov](https://upload.wikimedia.org/wikipedia/commons/3/31/Garry_Kasparov_%2837097592314%29.jpg)
+![Image de Kasparov](https://upload.wikimedia.org/wikipedia/commons/d/dc/Kasparov-29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/31/Garry_Kasparov_%2837097592314%29.jpg -->
 
 ###### Questions
 

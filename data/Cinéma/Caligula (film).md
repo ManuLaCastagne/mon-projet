@@ -7,20 +7,21 @@ tags:
   - XXe
 debut: 1979
 indice_1:
-  - péplum italo-américain
-indice_2:
-  - sorti en 1979
-indice_3:
   - saisi en Italie pour obscénité
-indice_4:
+indice_2:
   - produit par le fondateur de Penthouse
-indice_5:
+indice_3:
   - Peter O'Toole en Tibère
+indice_4:
+  - sorti en 1979
+indice_5:
+  - péplum italo-américain
 indice_6:
   - Malcolm McDowell dans le rôle-titre
 culture_g_score: 30
 culture_g_justification: "Film sulfureux et célèbre pour ses scandales, surtout utile pour sa distribution prestigieuse."
 creation: cm033
+revue_claude: 2026-12-24
 ---
 
 ###### Questions
