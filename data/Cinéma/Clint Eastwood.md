@@ -35,7 +35,7 @@ identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du western et du cinéma américain, offrant de très nombreux angles sur Leone, la réalisation, les Oscars et ses classiques."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-24
 actualite: 2026
 ---
 ![Image de Clint Eastwood](https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg)
@@ -52,9 +52,11 @@ Quel acteur et réalisateur américain, oscarisé pour [[Impitoyable]] et [[Mill
 
 ###### Description
 
-[[Clint Eastwood]], né en 1930, est une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. Sa carrière a véritablement décollé avec le rôle de [[L'Homme sans nom]] dans la trilogie du dollar réalisée par [[Sergio Leone]] dans les années 1960, notamment avec le film "[[Pour une poignée de dollars]]" sorti en 1964. En tant que réalisateur, [[Eastwood]] a remporté l'Oscar du meilleur réalisateur pour "Impitoyable" en 1992 et "[[Million Dollar Baby]]" en 2004.
+Clint Eastwood, né en 1930 et mort en 2026, fut une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. Sa carrière a véritablement décollé avec le rôle de [[L'Homme sans nom]] dans la trilogie du dollar réalisée par [[Sergio Leone]] dans les années 1960, notamment avec le film "[[Pour une poignée de dollars]]" sorti en 1964. En tant que réalisateur, [[Eastwood]] a remporté l'Oscar du meilleur réalisateur pour "Impitoyable" en 1992 et "[[Million Dollar Baby]]" en 2004.
 
-En 2008, il a aussi dirigé et joué dans le film acclamé "Gran Torino", confirmant son statut de légende vivante d'[[Hollywood]].
+En 2008, il a aussi dirigé et joué dans le film acclamé "Gran Torino", confirmant son statut de légende d'[[Hollywood]].
+
+Il meurt le 22 décembre 2026 à [[Carmel-by-the-Sea]], en Californie, à l'âge de 96 ans. <!-- cm043 enrichissement 2026-12-24 -->
 
 ###### Archives questions
 
@@ -63,3 +65,9 @@ Dans quel film réalisé en 1992, [[Clint Eastwood]] incarne-t-il un ancien tueu
 Dans quel film de [[Sergio Leone]] réalisé en 1966 [[Clint Eastwood]] joue-t-il le rôle emblématique de l'Homme sans nom ou aussi appelé [[Blondin]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 En 1988, quel film produit et réalisé par [[Clint Eastwood]] met en scène un pianiste de jazz fictif nommé [[Johnny Handsome]], interprété par [[Forest Whitaker]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+[[Clint Eastwood]], né en 1930, est une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. <!-- cm043 corrigée 2026-12-24 : mort en 2026 -->
+
+En 2008, il a aussi dirigé et joué dans le film acclamé "Gran Torino", confirmant son statut de légende vivante d'[[Hollywood]]. <!-- cm043 corrigée 2026-12-24 : mort en 2026 -->
