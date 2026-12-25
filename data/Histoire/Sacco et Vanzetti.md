@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 1927
 indice_1 : 
-  - Sacco et Vanzetti
-indice_2 : 
-  - anarchistes italiens
-indice_3 : 
-  - condamnés à mort
-indice_4 : 
-  - procès controversé
-indice_5 : 
   - années 1920
-indice_6 : 
+indice_2 : 
+  - procès controversé
+indice_3 : 
   - Massachusetts
+indice_4 : 
+  - condamnés à mort
+indice_5 : 
+  - anarchistes italiens
+indice_6 : 
+  - Sacco et Vanzetti
 questions:
  - Quels anarchistes d'origine italienne prénommés...
 culture_g_score: 80
 culture_g_justification: "Affaire judiciaire emblématique de l’entre-deux-guerres, reliant anarchisme, immigration, peine de mort et controverses sur la justice américaine."
+revue_claude: 2026-12-25
 ---
 ![Image de Sacco et Vanzetti](https://upload.wikimedia.org/wikipedia/commons/7/73/Villejuif_2023_-_rue_Sacco-et-Vanzetti_446.jpg)
 

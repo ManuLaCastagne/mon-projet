@@ -26,7 +26,7 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français populaire et emblématique d’une saga historique, mais surtout utile pour des questions limitées au cinéma français classique."
 creation: cm033
-revue_claude: 2026-12-24
+revue_claude: 2026-12-25
 ---
 
 ###### Questions

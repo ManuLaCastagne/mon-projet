@@ -7,22 +7,23 @@ tags:
 debut: 1615
 fin: 1680
 indice_1 : 
-  - Surintendant des finances de Louis XIV
+  - rivalité avec Colbert
 indice_2 : 
-  - château de Vaux-le-Vicomte
+  - accusation de détournement de fonds
 indice_3 : 
   - emprisonnement à Pignerol
 indice_4 : 
-  - rivalité avec Colbert
-indice_5 : 
-  - accusation de détournement de fonds
-indice_6 : 
   - arrestation par D'Artagnan
+indice_5 : 
+  - château de Vaux-le-Vicomte
+indice_6 : 
+  - Surintendant des finances de Louis XIV
 nationalite:
   - "France"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnage classique du règne de Louis XIV, relié à Vaux-le-Vicomte, à la fiscalité, à d’Artagnan et à la disgrâce royale."
+revue_claude: 2026-12-25
 ---
 ![Image de Nicolas Fouquet](https://upload.wikimedia.org/wikipedia/commons/4/46/Nicolas_Fouquet_Vaux.jpg)
 

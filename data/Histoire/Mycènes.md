@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Site majeur de la Grèce mycénienne, relié à l’archéologie, à l’âge du bronze et aux récits homériques."
+revue_claude: 2026-12-25
 ---
 ![Image de Mycènes](https://upload.wikimedia.org/wikipedia/commons/9/9b/La_Dame_de_Myc%C3%A8nes%2C_fresco.jpg)
 

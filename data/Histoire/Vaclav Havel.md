@@ -7,11 +7,11 @@ tags:
 debut: 1936
 fin: 2011
 indice_1 : 
-  - République tchèque
+  - dissident
 indice_2 : 
   - dramaturge
 indice_3 : 
-  - dissident
+  - République tchèque
 indice_4 : 
   - Chartes 77
 indice_5 : 
@@ -20,6 +20,7 @@ indice_6 :
   - révolution de Velours
 culture_g_score: 80
 culture_g_justification: "Dissident, dramaturge et président, Havel relie littérature, chute du communisme, Charte 77 et histoire de la Tchécoslovaquie."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Vaclav Havel](https://upload.wikimedia.org/wikipedia/commons/2/2c/V%C3%A1clav_Havel.jpg)
