@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Son rôle de vice-président, l’élection de 2000 et son engagement climatique fournissent plusieurs angles classiques, sans en faire une figure historique fondamentale."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Al Gore](https://upload.wikimedia.org/wikipedia/commons/c/c5/Al_Gore%2C_Vice_President_of_the_United_States%2C_official_portrait_1994.jpg)
@@ -35,7 +36,7 @@ Quel [[homme politique américain]], récompensé par le [[prix Nobel de la paix
 
 Quel ancien [[vice-président des États-Unis]] sous [[Bill Clinton]], a failli devenir président en perdant une élection controversée contre [[George W. Bush]] lors du scrutin de l'an [[2000]] ?
 
-Quel auteur de [[livres politiques et environnementaux]], cofondateur de la chaîne [[Current TV]] en [[2005]], a remporté un [[Emmy Award]] pour sa contribution à ce média innovant ? <!-- score: 4 -->
+Quel ancien vice-président américain cofonde la chaîne Current TV en 2005, récompensée par un Emmy Award ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Connu pour son engagement en faveur de l'environnement, il a remporté le [[Prix
 Candidat à l'élection présidentielle de [[2000]], où il a remporté le vote populaire, il a néanmoins perdu au [[Collège électoral]] face à [[George W. Bush]], une situation rarissime en politique électorale américaine. 
 
 Un fait étonnant le concernant est qu'il a été le premier ancien vice-président à remporter un [[Oscar]] en [[2007]] pour le documentaire "Une vérité qui dérange", soulignant sa capacité à se réinventer après sa carrière politique.
+
+###### Archives questions
+
+Quel auteur de [[livres politiques et environnementaux]], cofondateur de la chaîne [[Current TV]] en [[2005]], a remporté un [[Emmy Award]] pour sa contribution à ce média innovant ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
