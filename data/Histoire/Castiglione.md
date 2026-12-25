@@ -22,6 +22,7 @@ questions:
  - A quel écrivain italien de la Renaissance doit-on "Le Livre du courtisan", qui a servi de manuel de savoir-vivre dans les cours européennes?
 culture_g_score: 60
 culture_g_justification: "Nom associé à une victoire importante de Napoléon en 1796, mais facilement confondu avec le courtisan et écrivain Baldassare Castiglione."
+revue_claude: 2026-12-25
 ---
 ![Image de Castiglione](https://upload.wikimedia.org/wikipedia/commons/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg)
 
