@@ -7,17 +7,17 @@ tags:
 debut: 1937
 fin: 2021
 indice_1 : 
-  - Premier Afro-Américain secrétaire d'État
-indice_2 : 
   - militaire accompli
+indice_2 : 
+  - Vietnam
 indice_3 : 
   - Doctrine Powell
 indice_4 : 
   - sous George W. Bush
 indice_5 : 
-  - Organisation Colin Powell
+  - Premier Afro-Américain secrétaire d'État
 indice_6 : 
-  - Vietnam
+  - Organisation Colin Powell
 questions:
  - Aux Etats-Unis, quel général et ancien secrétaire d'Etat, premier Afro-Américain à avoir occupé le poste de chef d'état-major des armées...
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure importante de la politique étrangère et de l’armée américaines, surtout utile pour la guerre du Golfe et l’administration Bush."
+revue_claude: 2026-12-25
 ---
 ![Image de Colin Powell](https://upload.wikimedia.org/wikipedia/commons/2/22/Colin_Powell_official_Secretary_of_State_photo.jpg)
 

@@ -7,31 +7,28 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Révolution française
-indice_2 : 
-  - Drapeau soviétique
-indice_3 : 
   - Socialisme
+indice_2 : 
+  - Terreur rouge
+indice_3 : 
+  - Révolution française
 indice_4 : 
   - Communisme
 indice_5 : 
   - Février 1917
 indice_6 : 
-  - Terreur rouge
+  - Drapeau soviétique
 questions:
  - Quelle couleur présente le diamant contenant des traces d'azote, est très rare ?
 culture_g_score: 75
 culture_g_justification: "Couleur culturellement très symbolique et exploitable dans de nombreux domaines, mais le terme générique est rarement une réponse historique précise."
+revue_claude: 2026-12-25
 ---
 ![Image de Rouge](https://upload.wikimedia.org/wikipedia/commons/7/70/De_Moulin_Rouge_in_Parijs_bij_avond%2C_Bestanddeelnr_254-5695.jpg)
 
 ###### Questions
 
 Quelle couleur était associée à la révolte des [[Communards]] de [[1871]] menée dans le cadre de la [[Commune de Paris]] ?
-
-Quel était le surnom donné au [[Mouvement de libération nationale vietnamien]] dirigé par [[Hô Chi Minh]] en [[1945]], en raison de son orientation politique ?
-
-Quelle couleur était utilisée sur les drapeaux des [[Jacobins]] pendant la [[Révolution française]] à partir de [[1792]] pour symboliser le sang versé et le peuple ?
 
 ###### Description
 
@@ -46,3 +43,7 @@ En 1964, le premier pays à concevoir véritablement une campagne de sensibilisa
 ###### Archives questions
 
 Quelle couleur présente le [[Diamant]] contenant des traces d'azote, est très rare ? <!-- fusion 2026-12-22 : reprise de « Rouge », écartée à la main -->
+
+Quel était le surnom donné au [[Mouvement de libération nationale vietnamien]] dirigé par [[Hô Chi Minh]] en [[1945]], en raison de son orientation politique ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle couleur était utilisée sur les drapeaux des [[Jacobins]] pendant la [[Révolution française]] à partir de [[1792]] pour symboliser le sang versé et le peuple ? <!-- cm003 archivée 2026-11-23 -->

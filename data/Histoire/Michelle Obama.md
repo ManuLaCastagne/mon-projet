@@ -7,15 +7,15 @@ tags:
 debut: 1964
 fin: 
 indice_1 : 
-  - Première Dame des États-Unis de 2009 à 2017
-indice_2 : 
-  - épouse de Barack Obama
-indice_3 : 
-  - avocate diplômée de la faculté de droit de Harvard
-indice_4 : 
   - campagnes pour l'éducation et la santé publique
-indice_5 : 
+indice_2 : 
+  - avocate diplômée de la faculté de droit de Harvard
+indice_3 : 
   - née le 17 janvier 1964 à Chicago
+indice_4 : 
+  - Première Dame des États-Unis de 2009 à 2017
+indice_5 : 
+  - épouse de Barack Obama
 indice_6 : 
   - auteur du livre Becoming
 questions:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Première dame américaine très célèbre, associée à la Maison-Blanche, à son autobiographie et à des campagnes de santé publique."
+revue_claude: 2026-12-25
 ---
 ![Image de Michelle Obama](https://upload.wikimedia.org/wikipedia/commons/4/4b/Michelle_Obama_2013_official_portrait.jpg)
 
