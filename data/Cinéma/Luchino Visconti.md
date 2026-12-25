@@ -39,7 +39,7 @@ Quel réalisateur italien a tourné la « trilogie allemande » formée des [[Le
 
 ###### Description
 
-[[Luchino Visconti]] (1906-1976) est un réalisateur, metteur en scène de théâtre et d'opéra et écrivain italien, né à [[Milan]] et mort à [[Rome]]. Il descend de la maison Visconti, qui a régné sur Milan au Moyen Âge.
+[[Luchino Visconti]] (1906-1976) est un réalisateur, metteur en scène de théâtre et d'opéra et écrivain italien, né à [[Milan]] et mort à [[Rome]]. Il descend de la maison Visconti, qui a régné sur Milan au Moyen Âge. Il a fait son coming-out très jeune.
 
 Il débute au cinéma en France comme assistant de [[Jean Renoir]], puis contribue à fonder le [[néoréalisme]] italien avec Les Amants diaboliques (1943). Il réalise ensuite La terre tremble (1948) et Senso (1954), son premier film en couleurs.
 
