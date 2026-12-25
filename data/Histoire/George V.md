@@ -28,14 +28,13 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roi britannique associé à la Première Guerre mondiale et à la création de la maison Windsor, avec des angles de quiz assez limités."
+revue_claude: 2026-12-25
 ---
 ![Image de George V](https://upload.wikimedia.org/wikipedia/commons/3/34/George_V_and_Nicholas_II_in_Berlin%2C_1913.jpg)
 
 ###### Questions
 
 Quel roi du Royaume-Uni a changé le nom de la Maison royale de [[Saxe-Cobourg et Gotha]] à [[Windsor]] en juillet [[1917]] ?
-
-Quel souverain a régné pendant à la fois la [[Première Guerre mondiale]] et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 -->
 
 Quel roi du Royaume-Uni a été le premier monarque britannique à délivrer un message de Noël radiodiffusé en [[1932]] ?
 
@@ -48,3 +47,7 @@ Durant son règne, il fut témoin de nombreux événements majeurs tels que la [
 Un fait étonnant de son règne est qu'il fut le premier monarque britannique à donner une adresse de Noël à la radio, en 1932, une tradition qui se poursuit encore aujourd'hui.  
 
 [[George V]] décéda le 20 janvier 1936, marquant le début d'une brève période de succession complexe qui amènera finalement [[Elizabeth II]] sur le trône.
+
+###### Archives questions
+
+Quel souverain a régné pendant à la fois la [[Première Guerre mondiale]] et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

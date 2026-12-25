@@ -7,27 +7,26 @@ tags:
 debut: 1853
 fin: 1856
 indice_1 : 
-  - 1853-1856
-indice_2 : 
-  - Sébastopol
-indice_3 : 
-  - Russie contre Empire ottoman
-indice_4 : 
   - Royaume-Uni et France
-indice_5 : 
+indice_2 : 
+  - Russie contre Empire ottoman
+indice_3 : 
   - Charge de la brigade légère
-indice_6 : 
+indice_4 : 
   - Bataille de Balaklava
+indice_5 : 
+  - Sébastopol
+indice_6 : 
+  - 1853-1856
 questions:
  - Dès 1854, quel conflit, marqué par le siège de Sébastopol opposa la France et ses alliés à la Russie ?
 culture_g_score: 63
 culture_g_justification: "Conflit important pour l'histoire européenne et militaire, fréquemment relié à Florence Nightingale, à la photographie et aux rivalités impériales."
+revue_claude: 2026-12-25
 ---
 ![Image de Guerre de Crimée](https://upload.wikimedia.org/wikipedia/commons/f/fc/Arm%C3%A9e_anglaise_%C3%A0_l%27%C3%A9poque_de_la_guerre_de_Crim%C3%A9e._-_btv1b8427369t_%2817_of_38%29.jpg)
 
 ###### Questions
-
-Quelle guerre a vu l'utilisation pour la première fois de la photographie pour documenter le conflit, avec des images capturées par [[Roger Fenton]] en [[1855]] ?
 
 Quel conflit, débuté en [[1853]], a marqué la première participation militaire de [[Florence Nightingale]], pionnière des soins infirmiers modernes ?
 
@@ -42,3 +41,7 @@ Un fait étonnant est l'introduction par l'armée britannique de la "Victoria Cr
 La célèbre [[bataille de Balaklava]], en 1854, a inspiré "La Charge de la Brigade Légère", un poème de [[Alfred Tennyson]], immortalise la vaillance des soldats britanniques malgré une charge désastreuse. 
 
 En 1855, la ville de [[Sébastopol]] est prise par les forces alliées après un siège de onze mois, marquant un tournant décisif qui mènera à la signature du [[traité de Paris]] en mars 1856 et la fin du conflit.
+
+###### Archives questions
+
+Quelle guerre a vu l'utilisation pour la première fois de la photographie pour documenter le conflit, avec des images capturées par [[Roger Fenton]] en [[1855]] ? <!-- cm003 archivée 2026-11-23 -->

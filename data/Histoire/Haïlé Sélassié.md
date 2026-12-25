@@ -7,21 +7,22 @@ tags:
 debut: 1892
 fin: 1975
 indice_1 : 
-  - Roi des rois d'Éthiopie
+  - membre de la dynastie salomonienne
 indice_2 : 
   - couronné en 1930
 indice_3 : 
-  - figure centrale du mouvement rastafari
-indice_4 : 
-  - surnom Ras Tafari
-indice_5 : 
   - renversé en 1974
+indice_4 : 
+  - Roi des rois d'Éthiopie
+indice_5 : 
+  - surnom Ras Tafari
 indice_6 : 
-  - membre de la dynastie salomonienne
+  - figure centrale du mouvement rastafari
 questions:
  - Le 12 septembre 1974, quel empereur d'Éthiopie est écarté du pouvoir à la suite d'un coup d'Etat?
 culture_g_score: 72
 culture_g_justification: "Empereur éthiopien lié au rastafarisme, à la Société des Nations, à l'unité africaine et à la modernisation de l'Éthiopie."
+revue_claude: 2026-12-25
 ---
 ![Image de Haïlé Sélassié](https://upload.wikimedia.org/wikipedia/commons/8/81/Haile_Selassie_in_full_dress.jpg)
 

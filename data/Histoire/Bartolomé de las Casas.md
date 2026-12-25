@@ -9,13 +9,13 @@ fin: 1566
 indice_1 : 
   - Espagnol
 indice_2 : 
-  - défenseur des droits des indigènes
-indice_3 : 
   - dominicain
-indice_4 : 
+indice_3 : 
   - Nouvelle-Espagne
-indice_5 : 
+indice_4 : 
   - controverses autour de la colonisation
+indice_5 : 
+  - défenseur des droits des indigènes
 indice_6 : 
   - La Très brève relation de la destruction des Indes
 questions:
@@ -28,12 +28,11 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure de la critique de la colonisation espagnole, exploitable en histoire, religion, droit et réflexion sur les droits des peuples."
+revue_claude: 2026-12-25
 ---
 ![Image de Bartolomé de las Casas](https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg)
 
 ###### Questions
-
-Quel défenseur des droits des [[Amérindiens]] a renoncé à ses propriétés en [[1509]] pour devenir prêtre et promouvoir un traitement plus humain des autochtones dans le [[Nouveau Monde]] ?
 
 Quel auteur du livre [[Brevísima relación de la destrucción de las Indias]] a vivement critiqué les pratiques coloniales espagnoles et a plaidé pour des réformes en [[1552]] ?
 
@@ -48,3 +47,7 @@ Après avoir participé à la colonisation des Amériques, il renonça à ses po
 Fait étonnant, peu connu : [[Bartolomé de las Casas]] est souvent considéré comme l'auteur de la proposition d'abolir l'esclavage des autochtones en 1515, mais paradoxalement, il suggéra brièvement d'introduire des esclaves africains pour remplacer la main-d'œuvre indigène, une idée qu'il renia plus tard avec ferveur. 
 
 Il passa une grande partie de sa vie à écrire et à plaider auprès de la Couronne espagnole, et son œuvre la plus célèbre, la "Brevísima relación de la destrucción de las Indias" publiée en 1552, dénonçait avec virulence les atrocités commises sur les peuples autochtones.
+
+###### Archives questions
+
+Quel défenseur des droits des [[Amérindiens]] a renoncé à ses propriétés en [[1509]] pour devenir prêtre et promouvoir un traitement plus humain des autochtones dans le [[Nouveau Monde]] ? <!-- cm003 archivée 2026-11-23 -->

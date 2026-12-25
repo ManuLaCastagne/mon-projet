@@ -7,17 +7,17 @@ tags:
 debut: 1757
 fin: 1836
 indice_1 : 
-  - dernier roi Bourbon de France
-indice_2 : 
-  - sacré à Reims
-indice_3 : 
-  - règne de 1824 à 1830
-indice_4 : 
   - cousin de Louis XVI
-indice_5 : 
+indice_2 : 
+  - règne de 1824 à 1830
+indice_3 : 
   - ordonnances de Juillet
-indice_6 : 
+indice_4 : 
   - exilé après la Révolution de 1830
+indice_5 : 
+  - sacré à Reims
+indice_6 : 
+  - dernier roi Bourbon de France
 questions:
  - Quel petit-fils de Louis XV fit un unique mariage avec Marie-Thérèse de Savoie ?
 nationalite:
@@ -26,6 +26,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Dernier Bourbon régnant en France, repère important de la Restauration et des Trois Glorieuses, sans être un sujet omniprésent."
+revue_claude: 2026-12-25
 ---
 ![Image de Charles X](https://upload.wikimedia.org/wikipedia/commons/b/b0/Charles_X_%281757%E2%80%931836%29%2C_King_of_France%2C_after_G%C3%A9rard_MET_ep24.80.523.R.jpg)
 

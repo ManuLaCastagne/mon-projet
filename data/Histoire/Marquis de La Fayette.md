@@ -9,21 +9,22 @@ aliases:
 debut: 1757
 fin: 1834
 indice_1 : 
-  - Révolution américaine
+  - Château de Chavaniac
 indice_2 : 
-  - Ami de George Washington
+  - Prisonnier à Olmütz
 indice_3 : 
   - Déclaration des Droits de l'Homme
 indice_4 : 
-  - Prisonnier à Olmütz
+  - Révolution américaine
 indice_5 : 
-  - Marie-Joseph Paul Yves Roch Gilbert du Motier
+  - Ami de George Washington
 indice_6 : 
-  - Château de Chavaniac
+  - Marie-Joseph Paul Yves Roch Gilbert du Motier
 questions:
  - Quel général français est enterré à Picpus en 1834 a un drapeau des USA sur sa tombe ?
 culture_g_score: 80
 culture_g_justification: "Lafayette est un excellent repère pour relier Révolution américaine, Révolution française, Washington et la Garde nationale."
+revue_claude: 2026-12-25
 ---
 ![Image de Marquis de La Fayette](https://upload.wikimedia.org/wikipedia/commons/6/6b/Galerie_Lafayette_Haussmann_Dome.jpg)
 

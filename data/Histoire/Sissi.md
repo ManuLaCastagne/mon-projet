@@ -7,21 +7,22 @@ tags:
 debut: 1837
 fin: 1898
 indice_1 : 
-  - Élisabeth d'Autriche
-indice_2 : 
-  - impératrice
-indice_3 : 
-  - François-Joseph Ier
-indice_4 : 
-  - Mayerling
-indice_5 : 
   - tragédie personnelle
-indice_6 : 
+indice_2 : 
   - Bavière
+indice_3 : 
+  - Mayerling
+indice_4 : 
+  - impératrice
+indice_5 : 
+  - François-Joseph Ier
+indice_6 : 
+  - Élisabeth d'Autriche
 questions:
  - En 1854, quelle aristocrate bavaroise, cousine du roi Louis II, épouse l'archiduc d'Autriche François-Joseph?
 culture_g_score: 72
 culture_g_justification: "Impératrice très populaire, utile pour l’Autriche-Hongrie, la monarchie des Habsbourg, son assassinat et sa représentation culturelle."
+revue_claude: 2026-12-25
 ---
 ![Image de Sissi](https://upload.wikimedia.org/wikipedia/commons/c/c3/Sissi_im_Panoptikum_Hamburg.jpg)
 

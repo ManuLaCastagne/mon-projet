@@ -9,17 +9,18 @@ fin: 1970
 indice_1 : 
   - Afrique de l'Ouest
 indice_2 : 
-  - 1967-1970
+  - conflit civil
 indice_3 : 
   - sécession
 indice_4 : 
-  - Nigéria
-indice_5 : 
   - famine
+indice_5 : 
+  - 1967-1970
 indice_6 : 
-  - conflit civil
+  - Nigéria
 culture_g_score: 67
 culture_g_justification: "Guerre africaine marquante par la sécession du Biafra et la crise humanitaire, mais dont la fréquence reste intermédiaire."
+revue_claude: 2026-12-25
 ---
 ![Image de guerre du Biafra](https://upload.wikimedia.org/wikipedia/commons/a/ae/ASC_Leiden_-_Rietveld_Collection_-_Nigeria_1970_-_1973_-_01_-_093_New_Nigerian_newspaper_page_7_January_1970._End_of_the_Nigerian_civil_war_with_Biafra.jpg)
 

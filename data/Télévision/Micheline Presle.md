@@ -25,7 +25,7 @@ metier:
 culture_g_score: 62
 culture_g_justification: "Grande actrice française des années 1940, devenue populaire à la télévision avec Les Saintes Chéries ; repère utile du cinéma et de la télévision français."
 creation: cm033
-revue_claude: 2026-12-24
+revue_claude: 2026-12-25
 ---
 
 ###### Questions

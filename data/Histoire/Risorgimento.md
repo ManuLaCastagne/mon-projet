@@ -7,21 +7,22 @@ tags:
 debut: 1796
 fin: 1871
 indice_1 : 
-  - Italie unifiée
-indice_2 : 
   - XIXe siècle
-indice_3 : 
+indice_2 : 
   - mouvement nationaliste
+indice_3 : 
+  - Italie unifiée
 indice_4 : 
-  - Giuseppe Garibaldi
+  - Camillo Cavour
 indice_5 : 
   - Victor-Emmanuel II
 indice_6 : 
-  - Camillo Cavour
+  - Giuseppe Garibaldi
 questions:
  - Quel terme italien, signifiant renaissance, désigne le mouvement idéologique et politique qui, au XIXe siècle, prônait l'unification de l'Italie ?
 culture_g_score: 76
 culture_g_justification: "Processus essentiel de l’histoire italienne, reliant Garibaldi, Mazzini, les États européens et la formation de l’Italie."
+revue_claude: 2026-12-25
 ---
 ![Image de Risorgimento](https://upload.wikimedia.org/wikipedia/commons/d/db/C._1870_Unification_of_Italy.jpg)
 

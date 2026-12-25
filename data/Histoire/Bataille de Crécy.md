@@ -13,15 +13,16 @@ indice_2 :
 indice_3 : 
   - archers anglais
 indice_4 : 
-  - 1346
+  - Philippe VI de Valois
 indice_5 : 
   - roi Édouard III
 indice_6 : 
-  - Philippe VI de Valois
+  - 1346
 questions:
  - En 1346, un peu d'histoire,  lors de quelle bataille s'étant déroulée dans la Somme, les Anglais ont-ils dû leur victoire aux archers ?
 culture_g_score: 64
 culture_g_justification: "Épisode classique de la guerre de Cent Ans illustrant l’efficacité de l’arc long et le déclin de la chevalerie française."
+revue_claude: 2026-12-25
 ---
 ![Image de Bataille de Crécy](https://upload.wikimedia.org/wikipedia/commons/a/a4/Bataille_de_Cr%C3%A9cy_26_ao%C3%BBt_1346.png)
 

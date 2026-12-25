@@ -7,19 +7,20 @@ tags:
 debut: 1725
 fin: 1807
 indice_1 : 
-  - Jean-Baptiste-Donatien de Vimeur
-indice_2 : 
-  - comte de Rochambeau
-indice_3 : 
-  - général de la Révolution américaine
-indice_4 : 
-  - bataille de Yorktown
-indice_5 : 
   - allié de George Washington
+indice_2 : 
+  - général de la Révolution américaine
+indice_3 : 
+  - bataille de Yorktown
+indice_4 : 
+  - Jean-Baptiste-Donatien de Vimeur
+indice_5 : 
+  - comte de Rochambeau
 indice_6 : 
   - envoyé par le roi Louis XVI
 culture_g_score: 64
 culture_g_justification: "Général français décisif à Yorktown, utile pour les liens entre France, États-Unis, indépendance américaine et guerre du XVIIIe siècle."
+revue_claude: 2026-12-25
 ---
 ![Image de Rochambeau](https://upload.wikimedia.org/wikipedia/commons/1/1b/Rochambeau_Statue_-_Washington_DC.jpg)
 

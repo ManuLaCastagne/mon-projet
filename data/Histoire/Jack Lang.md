@@ -7,17 +7,17 @@ tags:
 debut: 1939
 fin: 
 indice_1 : 
-  - ministre de la Culture
-indice_2 : 
-  - fête de la Musique
-indice_3 : 
-  - loi Lang sur le prix unique du livre
-indice_4 : 
   - professeur de droit public
-indice_5 : 
-  - Parti socialiste
-indice_6 : 
+indice_2 : 
   - président de l'Institut du monde arabe
+indice_3 : 
+  - Parti socialiste
+indice_4 : 
+  - loi Lang sur le prix unique du livre
+indice_5 : 
+  - ministre de la Culture
+indice_6 : 
+  - fête de la Musique
 questions:
  - Homme politique 2 fois ministre de la Culture a été l'initiateur de la fête de la musique ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Personnalité française reliant politique, culture, Fête de la Musique et éducation nationale, avec une bonne réutilisabilité en quiz francophones."
+revue_claude: 2026-12-25
 ---
 ![Image de Jack Lang](https://upload.wikimedia.org/wikipedia/commons/3/37/Jack_Lang_1946.jpg)
 

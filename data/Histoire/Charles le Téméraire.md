@@ -7,17 +7,17 @@ tags:
 debut: 1433
 fin: 1477
 indice_1 : 
-  - Bourgogne
-indice_2 : 
-  - dernier duc
-indice_3 : 
-  - bataille de Nancy
-indice_4 : 
-  - expansion territoriale
-indice_5 : 
-  - rivalité avec Louis XI
-indice_6 : 
   - fin du Moyen Âge
+indice_2 : 
+  - expansion territoriale
+indice_3 : 
+  - rivalité avec Louis XI
+indice_4 : 
+  - bataille de Nancy
+indice_5 : 
+  - dernier duc
+indice_6 : 
+  - Bourgogne
 questions:
  - En 1477, quel Duc de Bourgogne meurt devant Nancy, qu'il tentait de reprendre à René II de Lorraine ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Duc bourguignon classique, utile pour quelques questions sur les guerres de Bourgogne, la Lorraine et la fin du Moyen Âge, mais moins incontournable que les grandes figures de la période."
+revue_claude: 2026-12-25
 ---
 ![Image de Charles le Téméraire](https://upload.wikimedia.org/wikipedia/commons/0/03/Charles_the_Bold_1460.jpg)
 

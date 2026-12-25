@@ -7,11 +7,11 @@ tags:
 debut: 1961
 fin: 
 indice_1 : 
-  - politicienne colombienne-française
+  - candidate à la présidence de la Colombie
 indice_2 : 
   - otage des FARC
 indice_3 : 
-  - candidate à la présidence de la Colombie
+  - politicienne colombienne-française
 indice_4 : 
   - mission de libération Opération Jaque
 indice_5 : 
@@ -22,6 +22,7 @@ questions:
  - Quelle femme politique franco-colombienne, longtemps détenue par les FARC...
 culture_g_score: 64
 culture_g_justification: "Son enlèvement par les FARC est un épisode médiatisé de l’histoire contemporaine franco-colombienne, mais ses autres usages en quiz restent limités."
+revue_claude: 2026-12-25
 ---
 ![Image de Ingrid Betancourt](https://upload.wikimedia.org/wikipedia/commons/d/d8/%C3%8Dngrid_Betancourt_%282014%29_%28cropped%29.jpg)
 

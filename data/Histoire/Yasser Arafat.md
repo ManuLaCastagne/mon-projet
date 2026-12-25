@@ -9,20 +9,21 @@ fin: 2004
 indice_1:
   - Palestinien
 indice_2:
-  - Prix Nobel de la Paix
+  - Keffieh
 indice_3:
-  - OLP (Organisation de Libération de la Palestine)
-indice_4:
   - Intifada
+indice_4:
+  - Prix Nobel de la Paix
 indice_5:
   - Accords d'Oslo
 indice_6:
-  - Keffieh
+  - OLP (Organisation de Libération de la Palestine)
 nationalite:
   - "État de Palestine"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Leader palestinien incontournable pour comprendre le conflit israélo-palestinien, l’OLP, les accords d’Oslo et la diplomatie internationale.
+revue_claude: 2026-12-25
 ---
 ![Image de Yasser Arafat](https://upload.wikimedia.org/wikipedia/commons/0/0d/Shimon_Peres%2C_Yasser_Arafat_-_World_Economic_Forum_Annual_Meeting_Davos_2001.jpg)
 

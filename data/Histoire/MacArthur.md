@@ -7,21 +7,22 @@ tags:
 debut: 1880
 fin: 1964
 indice_1 : 
-  - Général américain de la Seconde Guerre mondiale
-indice_2 : 
-  - Commandant des forces alliées dans le Pacifique
-indice_3 : 
-  - Occupation du Japon après la guerre
-indice_4 : 
-  - Citation célèbre Je reviendrai
-indice_5 : 
   - Controversé pour son rôle dans la guerre de Corée
+indice_2 : 
+  - Occupation du Japon après la guerre
+indice_3 : 
+  - Commandant des forces alliées dans le Pacifique
+indice_4 : 
+  - Général américain de la Seconde Guerre mondiale
+indice_5 : 
+  - Citation célèbre Je reviendrai
 indice_6 : 
   - Débarquement victorieux à Leyte
 questions:
  - En 1942, quel général américain déclare   "Je reviendrai", après avoir quitté les Philippines occupées par le Japon ?
 culture_g_score: 80
 culture_g_justification: "MacArthur est un grand classique de la Seconde Guerre mondiale et de la guerre de Corée, avec plusieurs repères militaires et politiques réutilisables."
+revue_claude: 2026-12-25
 ---
 ![Image de MacArthur](https://upload.wikimedia.org/wikipedia/commons/0/0e/Douglas_MacArthur_lands_Leyte1.jpg)
 
