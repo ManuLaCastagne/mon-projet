@@ -7,17 +7,17 @@ tags:
 debut: 1934
 fin: 1953
 indice_1 : 
-  - service de police politique
-indice_2 : 
-  - Union soviétique
-indice_3 : 
-  - 1934
-indice_4 : 
   - répression politique
+indice_2 : 
+  - service de police politique
+indice_3 : 
+  - Grandes Purges
+indice_4 : 
+  - 1934
 indice_5 : 
   - Lavrenti Beria
 indice_6 : 
-  - Grandes Purges
+  - Union soviétique
 questions:
  - En 1934, quelle police politique soviétique désignée par un sigle de 4 lettres, remplace la Tchéka ?
 pays:
@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Organe central de la répression stalinienne, utile pour les questions sur les purges, les déportations et l’histoire soviétique."
+revue_claude: 2026-12-25
 ---
 ![Image de NKVD](https://upload.wikimedia.org/wikipedia/commons/f/f1/%D0%92%D0%929.png)
 

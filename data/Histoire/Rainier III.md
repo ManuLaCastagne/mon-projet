@@ -7,22 +7,23 @@ tags:
 debut: 1923
 fin: 2005
 indice_1 : 
-  - Monaco
-indice_2 : 
-  - princesse Grace
-indice_3 : 
   - Olympien
-indice_4 : 
+indice_2 : 
   - petit état
-indice_5 : 
-  - 1949-2005
-indice_6 : 
+indice_3 : 
   - transformation économique
+indice_4 : 
+  - 1949-2005
+indice_5 : 
+  - princesse Grace
+indice_6 : 
+  - Monaco
 nationalite:
   - "Monaco"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prince monégasque connu surtout pour son mariage avec Grace Kelly et la modernisation de Monaco."
+revue_claude: 2026-12-25
 ---
 ![Image de Rainier III](https://upload.wikimedia.org/wikipedia/commons/b/b6/Rainier_III.jpg)
 

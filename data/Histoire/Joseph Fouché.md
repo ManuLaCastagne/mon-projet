@@ -6,17 +6,17 @@ tags:
 debut: 1759
 fin: 1820
 indice_1:
-  - Révolution française
-indice_2:
-  - Ministre de la Police
-indice_3:
-  - Chute de Napoléon
-indice_4:
-  - Coup d'État du 18 Brumaire
-indice_5:
-  - Conspiration avec les Bourbons
-indice_6:
   - Survie politique sous différentes régimes
+indice_2:
+  - Conspiration avec les Bourbons
+indice_3:
+  - Coup d'État du 18 Brumaire
+indice_4:
+  - Chute de Napoléon
+indice_5:
+  - Révolution française
+indice_6:
+  - Ministre de la Police
 questions:
   - En 1810, quel ministre de la Police fut disgrâcié pour avoir parlé avec la Grande-Bretagne ?
 nationalite:
@@ -24,6 +24,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Fouché constitue une figure intéressante de la Révolution, de la Terreur, de l’Empire et de la police politique, mais reste moins connu du grand public."
+revue_claude: 2026-12-25
 ---
 ![Image de Joseph Fouché](https://upload.wikimedia.org/wikipedia/commons/d/dd/Joseph_Fouch%C3%A9_duc_d%27Otrante.jpg)
 
