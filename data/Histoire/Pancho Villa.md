@@ -27,14 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la Révolution mexicaine, exploitable en histoire américaine, politique, armée et cinéma, mais moins fréquente en francophonie que les dirigeants mondiaux."
+revue_claude: 2026-12-25
 ---
 ![Image de Pancho Villa](https://upload.wikimedia.org/wikipedia/commons/d/df/Pancho_villa_horseback.jpg)
 
 ###### Questions
 
 Quel révolutionnaire mexicain a conduit une invasion des États-Unis lors de l'incident de [[Columbus]] en [[1916]] ?
-
-Quel chef militaire, connu pour ses exploits pendant la [[Révolution mexicaine]], a inspiré le personnage de "The Valiant Villista" dans un film américain de [[1914]] ?
 
 Quel leader révolutionnaire a signé un accord de paix avec le gouvernement mexicain, le [[Traité de Sabinas]], en [[1920]] avant d'être assassiné trois ans plus tard ?
 
@@ -47,3 +46,7 @@ Il a mené la Division del Norte, une des armées révolutionnaires les plus pui
 Un fait étonnant et peu connu est que [[Pancho Villa]] est l'un des rares leaders militaires à avoir attaqué le sol des [[États-Unis]] lors du raid sur [[Columbus]], [[Nouveau-Mexique]] en 1916, entraînant une expédition punitive de l'armée américaine dirigée par le général [[John J. Pershing]]. 
 
 [[Pancho Villa]] a été assassiné en 1923, et son influence demeure importante dans l'histoire du Mexique, où il est souvent célébré comme un héros populaire et une figure de justice sociale.
+
+###### Archives questions
+
+Quel chef militaire, connu pour ses exploits pendant la [[Révolution mexicaine]], a inspiré le personnage de "The Valiant Villista" dans un film américain de [[1914]] ? <!-- cm003 archivée 2026-11-23 -->

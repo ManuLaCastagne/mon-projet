@@ -7,17 +7,17 @@ tags:
 debut: 1951
 fin: 
 indice_1:
-  - Chili
+  - Nations unies
 indice_2:
-  - présidente
+  - retour au pouvoir en 2014
 indice_3:
   - 2006-2010
 indice_4:
-  - retour au pouvoir en 2014
+  - présidente
 indice_5:
   - première femme présidente du Chili
 indice_6:
-  - Nations unies
+  - Chili
 nationalite:
   - "Chili"
 metier:
@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Première femme présidente du Chili et ancienne responsable de l’ONU, sujet utile mais surtout rattaché à l’histoire politique contemporaine chilienne."
+revue_claude: 2026-12-25
 ---
 ![Image de Michelle Bachelet](https://upload.wikimedia.org/wikipedia/commons/0/02/Portrait_Michelle_Bachelet.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "Première femme présidente du Chili et ancienne respo
 
 Quelle femme politique socialiste ayant dirigé le Chili de 2006 à 2010, est réélue en 2014 ?
 
-Quelle femme a été élue comme première présidente de [[Chili]] en [[2006]] ?
+Quelle femme est élue en [[2006]] première présidente du [[Chili]] ?
 
 Quelle ancienne présidente chilienne a été nommée Haut-Commissaire des Nations Unies aux droits de l'homme en [[2018]] ?
 
@@ -47,3 +48,7 @@ Issu d'une famille marquée par la dictature de [[Augusto Pinochet]], son père 
 Un fait étonnant sur [[Michelle Bachelet]] est qu'avant de devenir présidente, elle a été nommée première femme ministre de la Défense du Chili en [[2002]], une position rare pour une femme dans le monde.
 
 En parallèle de sa carrière politique au Chili, elle a également été nommée Haut-Commissaire des Nations Unies aux droits de l'homme en [[2018]], soulignant son engagement envers la justice internationale et les droits humains.
+
+###### Archives questions
+
+Quelle femme a été élue comme première présidente de [[Chili]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -7,17 +7,17 @@ tags:
 debut: 1925
 fin: 2003
 indice_1 : 
-  - Dictateur ougandais
-indice_2 : 
-  - dirige le pays de 1971 à 1979
-indice_3 : 
   - ancien officier de l'armée britannique
-indice_4 : 
+indice_2 : 
   - exil en Arabie saoudite
+indice_3 : 
+  - responsable de nombreuses violations des droits de l'homme
+indice_4 : 
+  - dirige le pays de 1971 à 1979
 indice_5 : 
   - surnommé le Dernier Roi d'Écosse
 indice_6 : 
-  - responsable de nombreuses violations des droits de l'homme
+  - Dictateur ougandais
 questions:
  - En 2007, quel chef d'état d'Ouganda Forest Whitaker incarne-t-il dans "Le Dernier roi d'Ecosse" ?
 nationalite:
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Dictateur africain très identifiable, utile pour l’histoire de l’Ouganda et des régimes autoritaires du XXe siècle."
+revue_claude: 2026-12-25
 ---
 ![Image de Idi Amin Dada](https://upload.wikimedia.org/wikipedia/commons/1/1b/Idi_Amin_at_UN_%28United_Nations%2C_New_York%29_gtfy.00132_%28cropped%29.jpg)
 

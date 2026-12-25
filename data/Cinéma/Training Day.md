@@ -25,7 +25,7 @@ pays:
 culture_g_score: 58
 culture_g_justification: "Thriller policier qui a valu l'Oscar du meilleur acteur à Denzel Washington, repère utile de sa filmographie et du cinéma américain des années 2000."
 creation: cm033
-revue_claude: 2026-12-24
+revue_claude: 2026-12-25
 ---
 
 ###### Questions

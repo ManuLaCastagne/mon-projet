@@ -9,19 +9,20 @@ fin:
 indice_1 : 
   - Élites
 indice_2 : 
-  - Vatican
+  - serments solennels
 indice_3 : 
   - uniformes colorés
 indice_4 : 
   - fondation en 1506
 indice_5 : 
-  - protection du pape
+  - Vatican
 indice_6 : 
-  - serments solennels
+  - protection du pape
 questions:
  - Quels gardes engagés par la France furent massacrés en 1789 ?
 culture_g_score: 77
 culture_g_justification: "Corps militaire emblématique du Vatican et de la Révolution française, reconnaissable par son uniforme et sa longue histoire."
+revue_claude: 2026-12-25
 ---
 ![Image de Gardes suisses](https://upload.wikimedia.org/wikipedia/commons/6/65/Swiss_Guard-_LobozPics.jpg)
 

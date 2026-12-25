@@ -7,17 +7,17 @@ tags:
 debut: 1934
 fin: 2023
 indice_1 : 
-  - mode
+  - 20ème siècle
 indice_2 : 
-  - parfums
+  - mode
 indice_3 : 
-  - créateur espagnol
+  - parfums
 indice_4 : 
   - futurisme
 indice_5 : 
   - vêtements métalliques
 indice_6 : 
-  - 20ème siècle
+  - créateur espagnol
 questions:
  - En 1967, quel couturier utilise le métal…
 nationalite:
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Couturier très identifiable par ses créations métalliques et Barbarella, mais dont les angles de quiz restent surtout artistiques et populaires."
+revue_claude: 2026-12-25
 ---
 ![Image de Paco Rabanne](https://upload.wikimedia.org/wikipedia/commons/6/60/2023_Woda_toaletowa_Paco_Rabanne_1_Million.jpg)
 

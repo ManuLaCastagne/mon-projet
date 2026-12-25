@@ -9,19 +9,20 @@ fin: 1905
 indice_1 : 
   - Manifestation ouvrière
 indice_2 : 
-  - 22 janvier 1905
-indice_3 : 
-  - Saint-Pétersbourg
-indice_4 : 
   - Révolte
+indice_3 : 
+  - Répression tsariste
+indice_4 : 
+  - Saint-Pétersbourg
 indice_5 : 
   - Nicolas II
 indice_6 : 
-  - Répression tsariste
+  - 22 janvier 1905
 questions:
  - Quel nom porte la journée de 1905 marquant le début de la révolution russe et durant laquelle une manifestation ouvrière a été violemment réprimée à Saint-Pétersbourg?
 culture_g_score: 64
 culture_g_justification: "Épisode important de la révolution russe de 1905, mais dont les occurrences restent généralement limitées aux quiz d’histoire approfondis."
+revue_claude: 2026-12-25
 ---
 ![Image de Dimanche rouge](https://upload.wikimedia.org/wikipedia/commons/0/04/Vladimir_Makovsky_%E2%80%94_The_9th_of_January_1905_on_Vasilievsky_Island_%E2%80%94_Bloody_Sunday_%281905%29.jpg)
 

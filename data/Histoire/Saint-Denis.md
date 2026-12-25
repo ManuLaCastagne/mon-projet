@@ -22,7 +22,7 @@ questions:
  - Dans quelle basilique de la région parisienne est-elle inhumée, auprès de son époux?
 culture_g_score: 80
 culture_g_justification: "Ville et basilique majeures pour l’histoire de France, la monarchie, l’architecture gothique, la religion et le patrimoine."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-25
 ---
 ![Image de Saint-Denis](https://upload.wikimedia.org/wikipedia/commons/b/b6/StDenis.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/af/Lustre-mairie-saint-denis.JPG -->
@@ -41,7 +41,7 @@ En 1144, cette basilique devient le premier édifice religieux à utiliser syst�
 
 Un fait étonnant et peu connu est que la nécropole royale de [[Saint-Denis]] abrite la dernière demeure de la plupart des rois et reines de France, comptant jusqu'à 42 rois, 32 reines, et 63 princes et princesses, ce qui en fait le site funéraire royal le plus important en termes de nombre de sépultures en Europe. 
 
-En 1793, lors de la Révolution française, une grande partie des tombes royales sont profanées, et les corps des monarques sont exhumés, un événement peu glorieux mais crucial dans l'histoire tumultueuse de [[Saint-Denis]] et de la France.
+En 1793, lors de la [[Révolution française]], une grande partie des tombes royales sont profanées, et les corps des monarques sont exhumés, un événement peu glorieux mais crucial dans l'histoire tumultueuse de [[Saint-Denis]] et de la France.
 
 ###### Archives questions
 

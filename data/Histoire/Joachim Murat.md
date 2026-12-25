@@ -7,17 +7,17 @@ tags:
 debut: 1767
 fin: 1815
 indice_1 : 
-  - Roi de Naples
+  - bataille de Tolentino
 indice_2 : 
-  - maréchal d'Empire
+  - cavalerie flamboyante
 indice_3 : 
   - beau-frère de Napoléon
 indice_4 : 
-  - bataille de Tolentino
+  - maréchal d'Empire
 indice_5 : 
-  - cavalerie flamboyante
-indice_6 : 
   - exécution en 1815
+indice_6 : 
+  - Roi de Naples
 questions:
  - Le 30 mars 1815, quel roi de Naples fait cause commune avec Napoléon et promet l'indépendance aux Italiens ?
 nationalite:
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Maréchal de Napoléon et roi de Naples, Murat apparaît dans les quiz sur l’Empire, les guerres napoléoniennes et l’Italie, mais reste moins incontournable que Napoléon lui-même."
+revue_claude: 2026-12-25
 ---
 ![Image de Joachim Murat](https://upload.wikimedia.org/wikipedia/commons/d/dc/Sculpture_of_Joachim_Murat_in_Naples.jpg)
 

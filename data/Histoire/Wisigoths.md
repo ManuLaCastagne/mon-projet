@@ -9,19 +9,20 @@ fin: 711
 indice_1 : 
   - Barbares germaniques
 indice_2 : 
-  - Tolosa comme capitale
-indice_3 : 
-  - Roi Alaric Ier
-indice_4 : 
-  - Sacked Rome en 410
-indice_5 : 
-  - Bataille de Vouillé 507
-indice_6 : 
   - Royaume en Aquitaine
+indice_3 : 
+  - Tolosa comme capitale
+indice_4 : 
+  - Bataille de Vouillé 507
+indice_5 : 
+  - Roi Alaric Ier
+indice_6 : 
+  - Sacked Rome en 410
 questions:
  - Peuple germanique  étant une des branches des Goths,  j'ai eu pour roi Théodoric et Alaric.
 culture_g_score: 80
 culture_g_justification: "Peuple majeur des invasions barbares, associé à Alaric, au sac de Rome, à Andrinople et au royaume de Toulouse."
+revue_claude: 2026-12-25
 ---
 ![Image de Wisigoths](https://upload.wikimedia.org/wikipedia/commons/b/b9/Orf%C3%A8vrerie_wisigoths_02.jpg)
 

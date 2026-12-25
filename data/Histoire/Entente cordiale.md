@@ -7,21 +7,22 @@ tags:
 debut: 1904
 fin: 
 indice_1 : 
-  - France et Royaume-Uni
-indice_2 : 
   - coopération diplomatique
-indice_3 : 
-  - début du XXe siècle
-indice_4 : 
-  - accord signé en 1904
-indice_5 : 
+indice_2 : 
   - amélioration des relations
-indice_6 : 
+indice_3 : 
   - rivalité coloniale réduite
+indice_4 : 
+  - début du XXe siècle
+indice_5 : 
+  - accord signé en 1904
+indice_6 : 
+  - France et Royaume-Uni
 questions:
  - Quel nom a-t-on donné au rapprochement entre la France et la Grande-Bretagne qui déboucha sur la signature d'accord, en avril 1904 ?
 culture_g_score: 77
 culture_g_justification: "Accord diplomatique classique expliquant le rapprochement franco-britannique avant 1914, avec des applications fréquentes en histoire européenne."
+revue_claude: 2026-12-25
 ---
 ![Image de Entente cordiale](https://upload.wikimedia.org/wikipedia/commons/d/d0/Entente_Cordiale_dancing.jpg)
 

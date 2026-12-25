@@ -7,21 +7,22 @@ tags:
 debut: 1794
 fin: 1876
 indice_1 : 
-  - Mexicain
-indice_2 : 
-  - président à plusieurs reprises
-indice_3 : 
-  - général
-indice_4 : 
-  - bataille d'Alamo
-indice_5 : 
-  - perte du Texas pour le Mexique
-indice_6 : 
   - figure controversée
+indice_2 : 
+  - général
+indice_3 : 
+  - président à plusieurs reprises
+indice_4 : 
+  - perte du Texas pour le Mexique
+indice_5 : 
+  - bataille d'Alamo
+indice_6 : 
+  - Mexicain
 questions:
  - Quel général et président du Mexique remporte la Bataille de Fort Alamo aux dépens des Texans ?
 culture_g_score: 68
 culture_g_justification: "Personnage central de l’histoire mexicaine, de l’indépendance du Texas et des relations avec les États-Unis, Santa Anna offre plusieurs angles classiques."
+revue_claude: 2026-12-25
 ---
 ![Image de Antonio Lopez de Santa Anna](https://upload.wikimedia.org/wikipedia/commons/0/0c/Antonio_Lopez_de_Santa_Anna%2C_president_of_Mexico.jpg)
 

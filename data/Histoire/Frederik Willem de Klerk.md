@@ -7,13 +7,13 @@ tags:
 debut: 1936
 fin: 2021
 indice_1 : 
-  - président sud-africain
-indice_2 : 
   - dernier dirigeant blanc
-indice_3 : 
+indice_2 : 
   - prix Nobel de la paix
-indice_4 : 
+indice_3 : 
   - fin de l'apartheid
+indice_4 : 
+  - président sud-africain
 indice_5 : 
   - libération de Nelson Mandela
 indice_6 : 
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur majeur de la fin de l’apartheid et lauréat du Nobel avec Mandela, mais connu surtout dans ce cadre historique précis."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Frederik Willem de Klerk](https://upload.wikimedia.org/wikipedia/commons/e/ea/Frederik_Willem_de_Klerk%2C_1990.jpg)

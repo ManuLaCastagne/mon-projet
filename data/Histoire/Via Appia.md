@@ -7,21 +7,22 @@ tags:
 debut: -312
 fin: 
 indice_1 : 
-  - route antique de Rome
+  - voie romaine célèbre
 indice_2 : 
-  - construite par Appius Claudius Caecus
+  - initiée en 312 av. J.-C.
 indice_3 : 
   - reliant Rome à Brindisi
 indice_4 : 
-  - voie romaine célèbre
+  - construite par Appius Claudius Caecus
 indice_5 : 
-  - initiée en 312 av. J.-C.
+  - route antique de Rome
 indice_6 : 
   - surnommée la Reine des routes
 questions:
  - Quelle voie romaine commencée vers 312 av. JC reliait Rome à Brindisi ?
 culture_g_score: 80
 culture_g_justification: "Voie romaine très célèbre, reliée à l’expansion de Rome, aux infrastructures antiques, à Spartacus et à la géographie italienne."
+revue_claude: 2026-12-25
 ---
 ![Image de Via Appia](https://upload.wikimedia.org/wikipedia/commons/c/cd/Appian_Way.jpg)
 

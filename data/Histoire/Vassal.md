@@ -22,6 +22,7 @@ questions:
  - J'étais lié par une déclaration faite agenouillée, tête nue et sans armes...
 culture_g_score: 80
 culture_g_justification: "Notion structurante du système féodal, fréquemment utilisée pour interroger les liens de dépendance, l’hommage et la société médiévale."
+revue_claude: 2026-12-25
 ---
 ![Image de Vassal](https://upload.wikimedia.org/wikipedia/commons/1/1f/Lacaton_Vassal_Lecture_at_Columbia_GSAPP_cropped.png)
 
@@ -41,4 +42,4 @@ En [[1469]], le mariage entre [[Ferdinand II d'Aragon]] et [[Isabelle Ire de Cas
 
 Un fait étonnant est que le célèbre grand poète [[François Villon]], bien qu'associé à une vie de bohème et de criminalité, a brièvement servi en tant que vassal dans une petite seigneurie après avoir été gracié de la peine capitale en [[1463]]. 
 
-Ce système a persisté jusqu'à la Révolution française de [[1789]], où il a été officiellement aboli, marquant la fin d'une ère structurant la hiérarchie sociale pendant près d'un millénaire.
+Ce système a persisté jusqu'à la [[Révolution française]] de [[1789]], où il a été officiellement aboli, marquant la fin d'une ère structurant la hiérarchie sociale pendant près d'un millénaire.

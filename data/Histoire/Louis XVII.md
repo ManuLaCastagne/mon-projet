@@ -7,17 +7,17 @@ tags:
 debut: 1785
 fin: 1795
 indice_1 : 
-  - roi de France
-indice_2 : 
-  - fils de Louis XVI et Marie-Antoinette
-indice_3 : 
-  - mort en captivité
-indice_4 : 
-  - Révolution française
-indice_5 : 
-  - enfant du Temple
-indice_6 : 
   - Maison des Bourbon
+indice_2 : 
+  - mort en captivité
+indice_3 : 
+  - Révolution française
+indice_4 : 
+  - roi de France
+indice_5 : 
+  - fils de Louis XVI et Marie-Antoinette
+indice_6 : 
+  - enfant du Temple
 questions:
  - De quel héritier du trône de France, arrêté avec sa famille pendant la Terreur et détenu au Temple, la mort est-elle longtemps…
 nationalite:
@@ -25,7 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Louis XVII est une référence fréquente de la Révolution française grâce à son statut d’enfant royal et au mystère de sa mort."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-25
 ---
 ![Image de Louis XVII](https://upload.wikimedia.org/wikipedia/commons/f/f6/Louis_XVII.png)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bf/Louis-Charles_de_France%2C_Louis_XVII%2C_Deseine_m%C3%A9ridienne_Versailles_MV8523.jpg -->
