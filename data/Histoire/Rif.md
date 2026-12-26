@@ -7,17 +7,17 @@ tags:
 debut: 
 fin: 1927
 indice_1 : 
-  - Maroc
+  - années 1920
 indice_2 : 
   - rébellion
 indice_3 : 
-  - guerre
-indice_4 : 
   - colonisation
+indice_4 : 
+  - guerre
 indice_5 : 
-  - années 1920
-indice_6 : 
   - Abdelkrim al-Khattabi
+indice_6 : 
+  - Maroc
 questions:
  - A partir de 1921, quel massif du nord du Maroc...
 pays:
@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Région importante pour l’histoire coloniale du Maroc et la guerre du Rif, mais relativement peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-26
 ---
 ![Image de Rif](https://upload.wikimedia.org/wikipedia/commons/2/28/Chefchaouen%2C_Rif_Mountains%2C_Morocco%2C_Mosque_Sebbanin.jpg)
 

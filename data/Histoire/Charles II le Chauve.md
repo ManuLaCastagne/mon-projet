@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Roi carolingien utile pour le traité de Verdun et la Francie occidentale, mais moins fréquent que Charlemagne ou les grands rois français."
+revue_claude: 2026-12-26
 ---
 ![Image de Charles II le Chauve](https://upload.wikimedia.org/wikipedia/commons/f/f8/Charles_II_le_Chauve_-_2.png)
 
@@ -36,7 +37,7 @@ Quel roi [[franc]] a été couronné empereur d'[[Occident]] par le pape [[Jean 
 
 Quel petit-fils de [[Charlemagne]] a hérité de la [[Francia occidentalis]] lors du partage de l'Empire carolingien par le traité de Verdun en [[843]] ?
 
-Quel monarque a régné sur l'[[Aquitaine]] avant de devenir roi des [[Francs occidentaux]] en [[843]], participant à l'unification des territoires carolingiens ?
+Quel roi d'[[Aquitaine]] devient roi des Francs occidentaux en [[843]] ?
 
 ###### Description
 
@@ -47,3 +48,7 @@ Fils de [[Louis le Pieux]] et petit-fils de [[Charlemagne]], il est surtout conn
 Fait étonnant, contrairement à ce que son surnom pourrait laisser supposer, [[Charles II le Chauve]] n'était pas chauve mais aurait, selon certaines sources, choisi ce surnom pour montrer son humilité. 
 
 De plus, il a été le premier souverain à introduire le serment de fidélité obligatoire, nommé "serment de Strasbourg", une innovation politique majeure de l'époque.
+
+###### Archives questions
+
+Quel monarque a régné sur l'[[Aquitaine]] avant de devenir roi des [[Francs occidentaux]] en [[843]], participant à l'unification des territoires carolingiens ? <!-- cm003 remplacée 2026-11-23 -->

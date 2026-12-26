@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Personnage identifiable de la cour de Charles VII, surtout grâce au statut de maîtresse royale et au surnom de Dame de Beauté."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-26
 ---
 ![Image de Agnès Sorel](https://upload.wikimedia.org/wikipedia/commons/1/1f/Agn%C3%A8s_Sorel_-_portrait_anonyme_d%27apr%C3%A8s_Jean_Fouquet.jpg)
 
@@ -39,7 +39,7 @@ Quel est le nom de la première maîtresse officielle d'un roi de France, reconn
 
 Quelle personnalité féminine du XVe siècle a inspiré le surnom de "Dame de Beauté", en référence à sa résidence au château de [[Beauté-sur-Marne]] ?
 
-Quel personnage historique, décédé en [[1450]], est souvent considérée comme ayant influencé la mode et les arts à la cour de France pendant la [[Guerre de Cent Ans]] ?
+Quelle favorite, morte en [[1450]], influence la mode et les arts à la cour de [[Charles VII]] ?
 
 ###### Description
 
@@ -50,3 +50,7 @@ Elle a brillamment influencé la cour en introduisant le style gothique flamboya
 Fait remarquable, elle est l'une des premières femmes de l'histoire de France à être enterrée royalement, son tombeau se trouvant dans l'église de Loches en [[1450]] après sa mort mystérieuse à l'âge de 28 ans. 
 
 De manière étonnante, [[Agnès Sorel]] est également connue pour avoir introduit le port de la décolleté audacieux, audace vestimentaire reprise plus tard par [[Marie-Antoinette]], ce qui fait d'elle une véritable pionnière de la mode à la cour.
+
+###### Archives questions
+
+Quel personnage historique, décédé en [[1450]], est souvent considérée comme ayant influencé la mode et les arts à la cour de France pendant la [[Guerre de Cent Ans]] ? <!-- cm003 remplacée 2026-11-23 -->
