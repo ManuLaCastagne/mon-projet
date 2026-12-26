@@ -7,17 +7,17 @@ tags:
 debut: 1887
 fin: 1953
 indice_1:
-  - Jim Thorpe
-indice_2:
-  - Pentathlon
-indice_3:
-  - Décathlon
-indice_4:
-  - Jeux olympiques de 1912
-indice_5:
   - Sac et Fox Nation
-indice_6:
+indice_2:
   - Football américain
+indice_3:
+  - Jeux olympiques de 1912
+indice_4:
+  - Décathlon
+indice_5:
+  - Pentathlon
+indice_6:
+  - Jim Thorpe
 nationalite:
   - "États-Unis"
 metier:
@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Champion olympique controversé, athlète polyvalent et pionnier du football américain, Jim Thorpe est particulièrement transversal."
+revue_claude: 2026-12-26
 ---
 ![Image de James Thorpe](https://upload.wikimedia.org/wikipedia/commons/7/71/James_Thorpe_-_90th_District_-_Ohio_House_of_Representatives_109th_General_Assembly_-_DPLA_-_5586be78567b1fe89fca76f0a79cfcb8_%28page_11%29_%28cropped%29.jpg)
 

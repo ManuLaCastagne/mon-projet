@@ -7,21 +7,22 @@ tags:
 debut: 1961
 fin: 1989
 indice_1 : 
-  - Berlin
-indice_2 : 
-  - Guerre froide
-indice_3 : 
   - séparation
-indice_4 : 
+indice_2 : 
+  - communisme
+indice_3 : 
   - Est et Ouest
+indice_4 : 
+  - Guerre froide
 indice_5 : 
   - chute en 1989
 indice_6 : 
-  - communisme
+  - Berlin
 questions:
  - Par quelle locution péjorative désignait-t-on le Mur de Berlin?
 culture_g_score: 60
 culture_g_justification: "Surnom connu du mur de Berlin, mais qui ouvre peu d’angles indépendants au-delà de la guerre froide et de la division allemande."
+revue_claude: 2026-12-26
 ---
 ![Image de Mur de la honte](https://upload.wikimedia.org/wikipedia/commons/2/29/Mary_-_Roger-la-Honte%2C_1887.djvu)
 

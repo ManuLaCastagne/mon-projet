@@ -7,23 +7,23 @@ tags:
 debut: 1963
 fin: 
 indice_1 : 
-  - Échecs
-indice_2 : 
-  - Garry
-indice_3 : 
-  - Champion du Monde
-indice_4 : 
-  - Grand Maître
-indice_5 : 
-  - Deep Blue
-indice_6 : 
   - Russie
+indice_2 : 
+  - Grand Maître
+indice_3 : 
+  - Deep Blue
+indice_4 : 
+  - Champion du Monde
+indice_5 : 
+  - Échecs
+indice_6 : 
+  - Garry
 questions:
  - Homme célèbre dont le quotient intellectuel serait de 190, j'ai été consultant pour la série télévisée "Le jeu de la dame". Détenant de 1999 à 2013 le classement Elo le plus élevé, je suis devenu champion du monde après un 1er match interrompu l'année précédente, et détrônant...
 culture_g_score: 97
 culture_g_justification: "Figure incontournable des échecs, liée à Karpov, à Deep Blue, à l’URSS et à l’histoire de l’intelligence artificielle."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-12-24
+revue_claude: 2026-12-26
 ---
 
 ![Image de Kasparov](https://upload.wikimedia.org/wikipedia/commons/d/dc/Kasparov-29.jpg)

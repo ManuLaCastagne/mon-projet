@@ -8,19 +8,20 @@ tags:
 debut: 1510
 fin: 1537
 indice_1:
-  - Florence
-indice_2:
-  - Années_1520
-indice_3:
   - XVIe
-indice_4:
+indice_2:
   - Politique
+indice_3:
+  - Années_1520
+indice_4:
+  - Florence
 indice_5:
-  - Premier duc de Florence
-indice_6:
   - Assassinat
+indice_6:
+  - Premier duc de Florence
 culture_g_score: 28
 culture_g_justification: "Duc de Florence au XVIe siècle, Alexandre de Médicis est surtout une figure spécialisée de l’histoire florentine."
+revue_claude: 2026-12-26
 ---
 ![Image de Alexandre de Médicis](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Portrait_of_Duke_Alessandro_de%27_Medici_%281510-1537%29.jpg/1280px-Portrait_of_Duke_Alessandro_de%27_Medici_%281510-1537%29.jpg)
 

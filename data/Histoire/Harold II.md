@@ -7,19 +7,20 @@ tags:
 debut: 1022
 fin: 1066
 indice_1 : 
-  - 1066
-indice_2 : 
-  - Bataille de Hastings
-indice_3 : 
-  - dernier roi anglo-saxon d'Angleterre
-indice_4 : 
-  - Maison de Wessex
-indice_5 : 
-  - Guillaume le Conquérant
-indice_6 : 
   - Normandie
+indice_2 : 
+  - Maison de Wessex
+indice_3 : 
+  - Guillaume le Conquérant
+indice_4 : 
+  - 1066
+indice_5 : 
+  - dernier roi anglo-saxon d'Angleterre
+indice_6 : 
+  - Bataille de Hastings
 culture_g_score: 59
 culture_g_justification: "Dernier roi anglo-saxon, Harold II est utile pour comprendre 1066 et Hastings, mais reste éclipsé par Guillaume le Conquérant."
+revue_claude: 2026-12-26
 ---
 ![Image de Harold II](https://upload.wikimedia.org/wikipedia/commons/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg)
 
@@ -29,7 +30,7 @@ Quel fut le dernier monarque anglo-saxon couronné roi d'[[Angleterre]] en [[106
 
 Qui fut vaincu par [[Guillaume le Conquérant]] lors de la célèbre bataille d'[[Hastings]] en [[1066]] ?  
 
-Quel roi d'[[Angleterre]] est mort lors de la bataille de [[Hastings]], mettant fin à sa courte règne cette même année ?
+Quel roi d'[[Angleterre]] meurt à la bataille d'[[Hastings]], au terme d'un court règne ?
 
 ###### Description
 
@@ -40,3 +41,7 @@ Avant son accession au trône, Harold était un puissant comte sous le règne d'
 Fait étonnant : Harold II est le seul roi anglais connu pour être mort d'un coup de flèche dans l'œil, un détail iconique rapporté par la célèbre Tapisserie de [[Bayeux]].  
 
 Sa défaite à Hastings a marqué le début de la Conquête normande, bouleversant les structures politiques et sociales de l'Angleterre médiévale.
+
+###### Archives questions
+
+Quel roi d'[[Angleterre]] est mort lors de la bataille de [[Hastings]], mettant fin à sa courte règne cette même année ? <!-- cm003 remplacée 2026-11-23 -->

@@ -7,17 +7,17 @@ tags:
 debut: 1988
 fin: 
 indice_1 : 
-  - Golden State Warriors
+  - Under Armour
 indice_2 : 
-  - NBA
-indice_3 : 
   - meneur de jeu
+indice_3 : 
+  - records de tirs à trois points
 indice_4 : 
   - MVP
 indice_5 : 
-  - records de tirs à trois points
+  - NBA
 indice_6 : 
-  - Under Armour
+  - Golden State Warriors
 questions:
  - Surnommé the Baby-Faced Assassin, marqueur à 3 points qui marque très vite, je suis devenu en 2021 le meilleur  marqueur de l'histoire des Golden State Warriors, je suis…
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Superstar mondiale du basket, incontournable pour ses tirs à trois points, ses records, ses titres NBA et son influence sur le jeu moderne."
+revue_claude: 2026-12-26
 ---
 ![Image de Stephen Curry](https://upload.wikimedia.org/wikipedia/commons/7/7a/Stephen_Curry_close_up.jpg)
 

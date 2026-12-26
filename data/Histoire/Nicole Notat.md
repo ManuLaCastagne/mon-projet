@@ -24,14 +24,13 @@ questions:
  - En 1992, quelle Française prénommé Nicole est la 1re femme à diriger une confédération, la CFDT.
 culture_g_score: 40
 culture_g_justification: "Dirigeante syndicale importante dans l’histoire sociale française, mais peu présente dans les quiz généralistes hors de la CFDT."
+revue_claude: 2026-12-26
 ---
 ![Image de Nicole Notat](https://upload.wikimedia.org/wikipedia/commons/3/32/Medical_Heritage_Library_%28IA_BIUSante_pharma_res012103%29.pdf)
 
 ###### Questions
 
-Qui est devenue la [[première femme]] à diriger la [[Confédération Française Démocratique du Travail]] ([[CFDT]]) en [[1992]] ? <!-- score: 3 -->
-
-Qui a reçu la [[Légion d'honneur]] en [[2014]] pour sa contribution au [[dialogue social en France]] ?  
+Qui devient en [[1992]] la [[première femme]] à diriger la [[Confédération française démocratique du travail|CFDT]] ?
 
 Qui a fondé [[Vigeo Eiris]], une agence spécialisée dans le [[rating social]] et la [[responsabilité d'entreprise]], en [[2002]] ?
 
@@ -44,3 +43,9 @@ En 1995, lors des grandes grèves contre la réforme des retraites, elle se dist
 Une anecdote peu connue est que [[Nicole Notat]] a su progressivement évoluer de ses positions initiales et, après son départ de la [[CFDT]], elle a été présidente de l'agence de notation sociale [[Vigeo Eiris]] à partir de 2002, montrant ainsi son engagement pour la responsabilité sociale des entreprises.
 
 Elle est également membre de plusieurs conseils d'administration, et en 2021, elle a été désignée pour diriger une commission sur la réforme des retraites à la demande du président [[Emmanuel Macron]].
+
+###### Archives questions
+
+Qui est devenue la [[première femme]] à diriger la [[Confédération Française Démocratique du Travail]] ([[CFDT]]) en [[1992]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a reçu la [[Légion d'honneur]] en [[2014]] pour sa contribution au [[dialogue social en France]] ? <!-- cm003 archivée 2026-11-23 -->

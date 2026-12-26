@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Détenteur de records olympiques historiques, il constitue un marronnier majeur des quiz sur la natation et les Jeux."
+revue_claude: 2026-12-26
 ---
 ![Image de Michael Phelps](https://upload.wikimedia.org/wikipedia/commons/c/c6/Michael_Phelps_August_2016.jpg)
 

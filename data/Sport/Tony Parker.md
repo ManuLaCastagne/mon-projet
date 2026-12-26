@@ -8,17 +8,17 @@ date:
   - 1982/05/17
 annee: 1982
 indice_1 : 
-  - NBA
+  - ASVEL Basket
 indice_2 : 
-  - meneur de jeu
-indice_3 : 
   - champion d'Europe 2013
-indice_4 : 
+indice_3 : 
   - fourmilière à San Antonio
+indice_4 : 
+  - meneur de jeu
 indice_5 : 
   - Spurs
 indice_6 : 
-  - ASVEL Basket
+  - NBA
 questions:
  - Puis à l'INSEP avant de débuter en professionnel à Paris, j'étais durant ma carrière en NBA qui s'est terminée en 2019...
 nationalite:
@@ -27,6 +27,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Plus grand basketteur français de sa génération, très rentable pour les questions sur la NBA, la France et le sport contemporain."
+revue_claude: 2026-12-26
 ---
 ![Image de Tony Parker](https://upload.wikimedia.org/wikipedia/commons/9/92/Tony_Parker_2011-01_%28cropped%29.jpg)
 

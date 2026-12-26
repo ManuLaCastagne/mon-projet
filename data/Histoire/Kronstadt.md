@@ -7,15 +7,15 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - soulèvement de 1921
-indice_2 : 
-  - garnison navale russe
-indice_3 : 
-  - révolte des marins
-indice_4 : 
-  - révolution bolchevique
-indice_5 : 
   - forteresse de Kronstadt
+indice_2 : 
+  - révolution bolchevique
+indice_3 : 
+  - garnison navale russe
+indice_4 : 
+  - révolte des marins
+indice_5 : 
+  - soulèvement de 1921
 indice_6 : 
   - opposition aux soviets
 questions:
@@ -25,14 +25,13 @@ pays:
 identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Kronstadt est un repère important de la révolution russe et du pouvoir bolchevique, mais les questions restent concentrées sur quelques événements."
+revue_claude: 2026-12-26
 ---
 ![Image de Kronstadt](https://upload.wikimedia.org/wikipedia/commons/e/e3/Naval_Cathedral_of_St_Nicholas_in_Kronstadt_02.jpg)
 
 ###### Questions
 
 Quel soulèvement a eu lieu en [[1921]] lorsque des marins se sont révoltés contre le gouvernement bolchevik, exigeant des réformes politiques et économiques à [[Lénine]] ? <!-- score: 4 -->
-
-Quelle ville fortifiée sur une île du golfe de [[Finlande]] a été le théâtre de nombreuses batailles stratégiques, notamment lors de la [[guerre civile russe]] ?
 
 Quel port militaire a été la scène d'une mutinerie célèbre pendant la [[première Guerre mondiale]] en 1917, affectant la [[marine impériale russe]] et influençant la [[Révolution russe]] ?
 
@@ -45,3 +44,7 @@ Elle joue un rôle crucial en tant que base navale depuis sa fondation en [[1710
 Un fait étonnant peu connu est que [[Kronstadt]] a été le théâtre en [[1921]] de la rébellion des marins contre le gouvernement bolchevique, un événement marquant car ces marins avaient été autrefois des alliés clés lors de la [[Révolution d'Octobre]]. 
 
 Dans les années 1830, [[Kronstadt]] établissait des records avec son phare, qui était à l'époque l'une des premières structures de ce type à utiliser de la lumière électrique, une avancée technologique notable pour l'époque.
+
+###### Archives questions
+
+Quelle ville fortifiée sur une île du golfe de [[Finlande]] a été le théâtre de nombreuses batailles stratégiques, notamment lors de la [[guerre civile russe]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Conseiller important de Philippe le Bel, mais principalement utile pour quelques questions spécialisées sur Boniface VIII et les Templiers."
+revue_claude: 2026-12-26
 ---
 ![Image de Guillaume de Nogaret](https://upload.wikimedia.org/wikipedia/commons/5/5f/Capitole_Toulouse_-_Grand_escalier_-_Guillaume_de_Nogaret.jpg)
 
@@ -35,8 +36,6 @@ culture_g_justification: "Conseiller important de Philippe le Bel, mais principa
 Quel conseiller de [[Philippe IV le Bel]] a organisé l'arrestation du Pape [[Boniface VIII]] à [[Anagni]] en [[1303]] ?
 
 Quel personnage historique est connu pour avoir joué un rôle clé dans la suppression des [[Templiers]] en [[1307]] ?
-
-Qui fut nommé [[chancelier]] du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ?
 
 ###### Description
 
@@ -47,3 +46,7 @@ Il est né en 1260 à [[Saint-Félix-de-Caraman]] et atteignit le summum de sa c
 Fait peu connu, [[Guillaume de Nogaret]] fut excommunié par le pape en 1303, mais malgré cela, il continua à jouer un rôle clé dans le royaume de France, ce qui montre la complexité des relations entre l'Église et l'État à cette époque. 
 
 En 1313, il fut réhabilité par le roi et mourut la même année, laissant derrière lui un héritage entaché par ses actions controversées, notamment les persécutions contre les [[Templiers]].
+
+###### Archives questions
+
+Qui fut nommé [[chancelier]] du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ? <!-- cm003 archivée 2026-11-23 -->

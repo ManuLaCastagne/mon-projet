@@ -7,17 +7,17 @@ tags:
 debut: 1950
 fin: 
 indice_1 : 
-  - Maire de Paris
-indice_2 : 
-  - 2001 à 2014
-indice_3 : 
-  - Parti socialiste
-indice_4 : 
-  - Tour Eiffel
-indice_5 : 
-  - Réglementation des Vélib'
-indice_6 : 
   - Nuits blanches
+indice_2 : 
+  - Tour Eiffel
+indice_3 : 
+  - Réglementation des Vélib'
+indice_4 : 
+  - Parti socialiste
+indice_5 : 
+  - 2001 à 2014
+indice_6 : 
+  - Maire de Paris
 questions:
  - Quel homme politique né en 1950 en Tunisie, alors sous protectorat français, a été maire de Paris de 2001 à 2014 ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Ancien maire de Paris associé au Vélib’ et à une évolution sociétale notable, mais d’importance nationale limitée."
+revue_claude: 2026-12-26
 ---
 ![Image de Bertrand Delanoë](https://upload.wikimedia.org/wikipedia/commons/d/d7/Socialist_rally_Zenith_2007_05_29_n7.jpg)
 

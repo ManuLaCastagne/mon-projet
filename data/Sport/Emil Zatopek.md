@@ -21,6 +21,7 @@ indice_6:
   - Olga Fikotová
 culture_g_score: 80
 culture_g_justification: "Son triplé olympique de 1952 et son surnom en font une figure classique de l’athlétisme et de l’histoire olympique."
+revue_claude: 2026-12-26
 ---
 ![Image de Emil Zatopek](https://upload.wikimedia.org/wikipedia/commons/a/a0/Emil_Z%C3%A1topek_museum.JPG)
 
@@ -30,7 +31,7 @@ Quel athlète est le seul à avoir remporté le 5 000 mètres, le 10 000 mètres
 
 Quel coureur a marqué l'histoire en devenant le premier à courir sous la barre des 29 minutes sur 10 000 mètres en [[1954]] ?
 
-En 1952, a vu son épouse [[Dana Zátopková]] sacrée au javelot, quel athlète tchèque a remporté 3 titres dont le marathon fut surnommé la "[[Locomotive tchèque]]" ?
+Quel athlète tchécoslovaque, surnommé la « [[Locomotive tchèque]] », remporte trois titres aux Jeux de 1952, où son épouse [[Dana Zátopková]] est sacrée au javelot ?
 
 ###### Description
 
@@ -41,3 +42,7 @@ Surnommé "la [[Locomotive tchèque]]", il est surtout connu pour son exploit ex
 Fait étonnant : il a remporté son premier marathon lors de ces mêmes Jeux olympiques, alors qu'il n’avait jamais couru cette distance en compétition auparavant.
 
 Zatopek a aussi fait preuve d'un esprit de camaraderie remarquable, offrant l'une de ses médailles d'or à [[Ron Clarke]], un coureur australien qu’il admirait beaucoup, pour lui remonter le moral après une série de défaites olympiques.
+
+###### Archives questions
+
+En 1952, a vu son épouse [[Dana Zátopková]] sacrée au javelot, quel athlète tchèque a remporté 3 titres dont le marathon fut surnommé la "[[Locomotive tchèque]]" ? <!-- cm003 remplacée 2026-11-23 -->

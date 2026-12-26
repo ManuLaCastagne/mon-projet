@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Icône mondiale de l'athlétisme, Carl Lewis est omniprésent grâce à ses titres olympiques, ses records et ses exploits dans plusieurs épreuves."
+revue_claude: 2026-12-26
 ---
 ![Image de Carl Lewis](https://upload.wikimedia.org/wikipedia/commons/8/81/Save_The_World_Awards_2009_show06_-_Carl_Lewis.jpg)
 

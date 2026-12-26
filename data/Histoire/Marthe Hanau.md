@@ -25,12 +25,13 @@ nationalite:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Son scandale financier illustre l’histoire économique française, mais constitue un sujet de niche peu récurrent."
+revue_claude: 2026-12-26
 ---
 ![Image de Marthe Hanau](https://upload.wikimedia.org/wikipedia/commons/d/d3/Marthe_Hanau_1935.png)
 
 ###### Questions
 
-Quel personnage, surnommé la [[Banquière des Années Folles]], est connue pour avoir monté une escroquerie financière à grande échelle dans les [[années 1920]] en France ?
+Quelle femme d'affaires, surnommée « la banquière des Années folles », monte une vaste escroquerie dans les [[années 1920]] ?
 
 Quelle femme, impliquée dans l'un des plus grands scandales financiers de France avant la [[Grande Dépression]], a été arrêtée en [[1928]] pour escroquerie et fraude ?
 
@@ -45,3 +46,7 @@ Elle a fondé en [[1925]] le journal économique "La Gazette du Franc", qui lui 
 Fait étonnant et peu connu : [[Marthe Hanau]] sera l'une des seules femmes de son temps à avoir dirigé un empire financier frauduleux d'une telle ampleur, et elle parviendra à s'évader temporairement de prison déguisée en infirmière en [[1932]], exploit rarement réalisé dans le milieu carcéral féminin de l'époque.
 
 Elle sera cependant de nouveau incarcérée et mourra en [[1935]], sa vie fascinante continuant à inspirer des œuvres littéraires et cinématographiques, dont le célèbre film "La Banquière" sorti en [[1980]].
+
+###### Archives questions
+
+Quel personnage, surnommé la [[Banquière des Années Folles]], est connue pour avoir monté une escroquerie financière à grande échelle dans les [[années 1920]] en France ? <!-- cm003 remplacée 2026-11-23 -->

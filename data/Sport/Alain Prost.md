@@ -27,16 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Alain Prost est une référence incontournable de la Formule 1, avec de nombreux liens aux titres, écuries et rivalités célèbres."
+revue_claude: 2026-12-26
 ---
 ![Image de Alain Prost](https://upload.wikimedia.org/wikipedia/commons/6/6f/Alain_Prost%2C_Nobuhiko_Kawamoto%2C_Pr%C3%A9sident_de_Honda_Motor_Co_et_Claude_Sage.jpg)
 
 ###### Questions
 
 Quel pilote français a remporté 4 titres de champion du monde de [[Formule 1]] entre [[1985]] et [[1993]] ?  
-
-Quel participant à la série "[[Champion of Champions]]" de [[1985]] a provoqué une célèbre rivalité avec [[Ayrton Senna]] ? 
-
-Quel ancien pilote de [[Renault]] et [[McLaren]] est devenu président non exécutif de l'équipe de [[Renault F1 Team]] en [[2019]] ?
 
 ###### Description
 
@@ -47,3 +44,9 @@ En carrière, il a remporté quatre championnats du monde en 1985, 1986, 1989 et
 Un fait étonnant sur [[Alain Prost]] est qu'il détient encore le record du plus grand nombre de Grand Prix remportés pour un seul constructeur français, [[Renault]], avec un total de 9 victoires. 
 
 Il a également connu une intense rivalité avec [[Ayrton Senna]], qui a marqué les années 1980 et reste l'une des plus célèbres rivalités de l'histoire de la Formule 1.
+
+###### Archives questions
+
+Quel participant à la série "[[Champion of Champions]]" de [[1985]] a provoqué une célèbre rivalité avec [[Ayrton Senna]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ancien pilote de [[Renault]] et [[McLaren]] est devenu président non exécutif de l'équipe de [[Renault F1 Team]] en [[2019]] ? <!-- cm003 archivée 2026-11-23 -->
