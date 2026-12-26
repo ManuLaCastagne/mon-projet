@@ -12,7 +12,6 @@ date: 2026-12-26
 - [[Cérambyx]]
 - [[Charençon]]
 - [[Coccinelle]]
-- [[Coléoptère]]
 - [[Courtilière]]
 - [[Drosophile]]
 - [[Fourmis]]
@@ -44,3 +43,4 @@ date: 2026-12-26
 - [[Facettes]] <!-- cm100 écarté 2026-12-26 : notion (fiche sans objet précis) -->
 - [[Reine des termites]] <!-- cm100 écarté 2026-12-26 : caste d'une colonie, pas un groupe d'insectes -->
 - [[Ventileuse]] <!-- cm100 écarté 2026-12-26 : fiche sans question, description incohérente (phasme, Vanessa atalanta) -->
+- [[Coléoptère]] <!-- cm100 écarté 2026-12-26 : l'ordre lui-même, pas un exemple (décision du PO du 26/12/2026) -->
