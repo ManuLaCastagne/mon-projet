@@ -70,7 +70,6 @@ date: 2026-12-26
 - [[Io]]
 - [[Iphigénie]]
 - [[Ithaque]]
-- [[Laconie]]
 - [[Médée]]
 - [[Méduse]]
 - [[Mégère]]
@@ -92,7 +91,6 @@ date: 2026-12-26
 - [[Pan]]
 - [[Pandore]]
 - [[Pâris]]
-- [[Parques]]
 - [[Pasiphaé]]
 - [[Pégase]]
 - [[Pélée]]
@@ -135,3 +133,5 @@ date: 2026-12-26
 - [[Pancrace]] <!-- cm100 écarté 2026-12-26 : sport antique -->
 - [[Périclès]] <!-- cm100 écarté 2026-12-26 : homme d'État réel -->
 - [[Pugilat]] <!-- cm100 écarté 2026-12-26 : sport antique -->
+- [[Laconie]] <!-- cm100 écarté 2026-12-26 : région historique, questions purement géographiques (décision du PO du 26/12/2026) -->
+- [[Parques]] <!-- cm100 écarté 2026-12-26 : divinités romaines (Moires chez les Grecs) (décision du PO du 26/12/2026) -->
