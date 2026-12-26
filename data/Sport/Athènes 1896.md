@@ -22,6 +22,7 @@ indice_6 :
   - Athlètes de 14 pays
 culture_g_score: 97
 culture_g_justification: "Première édition des Jeux olympiques modernes, incontournable pour l’histoire de l’olympisme et la culture générale mondiale."
+revue_claude: 2026-12-26
 ---
 ![Image de Athènes 1896](https://upload.wikimedia.org/wikipedia/commons/0/07/1896_Summer_olympics_team_numbers.png)
 

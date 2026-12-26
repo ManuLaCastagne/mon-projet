@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Icône mondiale du football, omniprésente dans les quiz grâce à ses clubs, records, titres, rivalités et distinctions."
+revue_claude: 2026-12-26
 ---
 
 ![Image de Cristiano Ronaldo](https://upload.wikimedia.org/wikipedia/commons/4/4a/Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg)

@@ -7,22 +7,22 @@ tags:
 debut: 1892
 fin: 
 indice_1 : 
-  - Anfield
-indice_2 : 
   - You'll Never Walk Alone
-indice_3 : 
-  - Premier League
-indice_4 : 
-  - Mohamed Salah
-indice_5 : 
-  - Jurgen Klopp
-indice_6 : 
+indice_2 : 
   - The Reds
+indice_3 : 
+  - Mohamed Salah
+indice_4 : 
+  - Jurgen Klopp
+indice_5 : 
+  - Premier League
+indice_6 : 
+  - Anfield
 questions:
  - Le 21 décembre 2019, quel club anglais de football remporte le Mondial des clubs en battant les Brésiliens du Flamengo en finale?
 culture_g_score: 97
 culture_g_justification: "Club mondialement emblématique, abondamment interrogé pour son histoire, Anfield, ses titres européens, ses joueurs et sa culture populaire."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-26
 ---
 ![Image de Liverpool FC](https://upload.wikimedia.org/wikipedia/commons/d/d1/Liverpool_FC_crest%2C_Main_Stand.jpg)
 
