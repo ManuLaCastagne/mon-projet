@@ -7,7 +7,10 @@ date: 2026-12-26
 ---
 
 - [[Berne]]
-- [[Berne 1]]
 - [[Genève]]
 - [[Lausanne]]
 - [[Zurich]]
+
+###### Écartés
+
+- [[Berne 1]] <!-- cm100 écarté 2026-12-26 : doublon numéroté de la fiche Berne (même ville déjà dans le tiroir) -->

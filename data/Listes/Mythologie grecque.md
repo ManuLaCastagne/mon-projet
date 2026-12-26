@@ -64,17 +64,12 @@ date: 2026-12-26
 - [[Héra]]
 - [[Héraclès]]
 - [[Hermès]]
-- [[Hérodote]]
 - [[Hydre de Lerne]]
 - [[Hyménée]]
 - [[Iliade]]
-- [[Immortalité]]
 - [[Io]]
 - [[Iphigénie]]
 - [[Ithaque]]
-- [[Jeux Olympiques]]
-- [[Jupiter]]
-- [[Justice]]
 - [[Laconie]]
 - [[Médée]]
 - [[Méduse]]
@@ -95,7 +90,6 @@ date: 2026-12-26
 - [[Ouranos]]
 - [[Palamède]]
 - [[Pan]]
-- [[Pancrace]]
 - [[Pandore]]
 - [[Pâris]]
 - [[Parques]]
@@ -103,7 +97,6 @@ date: 2026-12-26
 - [[Pégase]]
 - [[Pélée]]
 - [[Penthésilée]]
-- [[Périclès]]
 - [[Persée]]
 - [[Phèdre]]
 - [[Philémon et Baucis]]
@@ -112,7 +105,6 @@ date: 2026-12-26
 - [[Protée]]
 - [[Protésilas]]
 - [[Psyché]]
-- [[Pugilat]]
 - [[Pylade]]
 - [[Pythie]]
 - [[Rhadamante]]
@@ -132,3 +124,14 @@ date: 2026-12-26
 - [[Ulysse]]
 - [[Zéphyr]]
 - [[Zeus]]
+
+###### Écartés
+
+- [[Hérodote]] <!-- cm100 écarté 2026-12-26 : historien réel -->
+- [[Immortalité]] <!-- cm100 écarté 2026-12-26 : notion (questions sur Gilgamesh et Tithon) -->
+- [[Jeux Olympiques]] <!-- cm100 écarté 2026-12-26 : institution sportive, pas un élément de la mythologie -->
+- [[Jupiter]] <!-- cm100 écarté 2026-12-26 : dieu romain (déjà dans Mythologie romaine) -->
+- [[Justice]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la déesse romaine Justitia -->
+- [[Pancrace]] <!-- cm100 écarté 2026-12-26 : sport antique -->
+- [[Périclès]] <!-- cm100 écarté 2026-12-26 : homme d'État réel -->
+- [[Pugilat]] <!-- cm100 écarté 2026-12-26 : sport antique -->

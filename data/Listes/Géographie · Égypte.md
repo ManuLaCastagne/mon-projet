@@ -10,9 +10,12 @@ date: 2026-12-26
 - [[Alexandrie]]
 - [[Assouan]]
 - [[Delta du Nil]]
-- [[Égypte]]
 - [[El-Alamein]]
 - [[Fayoum]]
 - [[Isthme de Suez]]
 - [[Le Caire]]
 - [[Nil]]
+
+###### Écartés
+
+- [[Égypte]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->

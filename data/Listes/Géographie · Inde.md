@@ -9,8 +9,11 @@ date: 2026-12-26
 - [[Bénarès]]
 - [[Gange]]
 - [[Goa]]
-- [[Inde]]
 - [[New Delhi]]
 - [[Pondichéry]]
 - [[Rahjastan]]
-- [[Vasco de Gama]]
+
+###### Écartés
+
+- [[Inde]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->
+- [[Vasco de Gama]] <!-- cm100 écarté 2026-12-26 : personne (navigateur portugais), pas un lieu -->

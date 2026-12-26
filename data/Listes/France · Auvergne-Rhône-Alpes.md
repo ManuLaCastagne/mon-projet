@@ -7,7 +7,6 @@ date: 2026-12-26
 ---
 
 - [[Aiguille du Midi]]
-- [[Bièvre]]
 - [[Bourboule]]
 - [[Bourg-en-Bresse]]
 - [[Caluire-et-Cuire]]
@@ -19,7 +18,6 @@ date: 2026-12-26
 - [[Haute-Savoie]]
 - [[Isère]]
 - [[La Côte-Saint-André]]
-- [[La Grenade]]
 - [[Lac Pavin]]
 - [[Massif Central]]
 - [[Massif du Mont-Blanc]]
@@ -32,3 +30,8 @@ date: 2026-12-26
 - [[Val-Fréjus]]
 - [[Vallée de Maurienne]]
 - [[Vanoise]]
+
+###### Écartés
+
+- [[Bièvre]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la rivière d'Île-de-France (source à Guyancourt, confluent à Paris) -->
+- [[La Grenade]] <!-- cm100 écarté 2026-12-26 : État des Petites Antilles, pas en France -->

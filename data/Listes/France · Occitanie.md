@@ -22,7 +22,6 @@ date: 2026-12-26
 - [[Gers]]
 - [[Grande-Motte]]
 - [[Hautes-Pyrénées]]
-- [[Jean-Louis Etienne]]
 - [[Lot (département)]]
 - [[Lot (rivière)]]
 - [[Mont Lozère]]
@@ -42,3 +41,7 @@ date: 2026-12-26
 - [[Tour Magne]]
 - [[Uzès]]
 - [[Villefranche-de-Rouergue]]
+
+###### Écartés
+
+- [[Jean-Louis Etienne]] <!-- cm100 écarté 2026-12-26 : personne (explorateur), pas un lieu -->

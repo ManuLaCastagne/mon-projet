@@ -9,13 +9,11 @@ date: 2026-12-26
 - [[Aigrette]]
 - [[Albatros]]
 - [[Alouette]]
-- [[Aquilin]]
 - [[Ara]]
 - [[Araponga blanc]]
 - [[Archéoptéryx]]
 - [[Autour]]
 - [[Autruche]]
-- [[Autruchon]]
 - [[Avocette]]
 - [[Balbuzard]]
 - [[Bécasse]]
@@ -24,9 +22,7 @@ date: 2026-12-26
 - [[Cagou]]
 - [[Calao]]
 - [[Casoar]]
-- [[Chants]]
 - [[Chardonneret]]
-- [[Chicoter]]
 - [[Chouette]]
 - [[Cigogne]]
 - [[Condor]]
@@ -36,11 +32,9 @@ date: 2026-12-26
 - [[Coucou]]
 - [[Courlis]]
 - [[Crécerelle]]
-- [[Crochets]]
 - [[Cygne]]
 - [[Diamant mandarin]]
 - [[Dodo]]
-- [[Duvet]]
 - [[Épervier]]
 - [[Faisan]]
 - [[Faucon]]
@@ -60,7 +54,6 @@ date: 2026-12-26
 - [[Héron]]
 - [[Hibou grand-duc]]
 - [[Hirondelle]]
-- [[Jabot]]
 - [[Lagopède]]
 - [[Lori]]
 - [[Loriot]]
@@ -78,7 +71,6 @@ date: 2026-12-26
 - [[Oiseau-lyre]]
 - [[Orfraie]]
 - [[Ortolan]]
-- [[Ovipare]]
 - [[Palombe]]
 - [[Paon]]
 - [[Paradisier]]
@@ -90,8 +82,6 @@ date: 2026-12-26
 - [[Pintade]]
 - [[Pique-bœuf]]
 - [[Pivert]]
-- [[Poussin]]
-- [[Rectrices]]
 - [[Roitelet]]
 - [[Rossignol]]
 - [[Rouge-gorge]]
@@ -102,3 +92,16 @@ date: 2026-12-26
 - [[Troglodyte]]
 - [[Vautour]]
 - [[Verdier]]
+
+###### Écartés
+
+- [[Aquilin]] <!-- cm100 écarté 2026-12-26 : adjectif (nez, bec aquilin) -->
+- [[Autruchon]] <!-- cm100 écarté 2026-12-26 : vocabulaire : petit de l'autruche -->
+- [[Chants]] <!-- cm100 écarté 2026-12-26 : notion -->
+- [[Chicoter]] <!-- cm100 écarté 2026-12-26 : verbe (cri de la souris) -->
+- [[Crochets]] <!-- cm100 écarté 2026-12-26 : partie du corps -->
+- [[Duvet]] <!-- cm100 écarté 2026-12-26 : plumage (matériau), pas un oiseau -->
+- [[Jabot]] <!-- cm100 écarté 2026-12-26 : partie du corps -->
+- [[Ovipare]] <!-- cm100 écarté 2026-12-26 : adjectif -->
+- [[Poussin]] <!-- cm100 écarté 2026-12-26 : vocabulaire : petit de la poule -->
+- [[Rectrices]] <!-- cm100 écarté 2026-12-26 : plumes de la queue -->

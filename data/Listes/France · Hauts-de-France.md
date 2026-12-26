@@ -17,9 +17,12 @@ date: 2026-12-26
 - [[Oise]]
 - [[Pas-de-Calais]]
 - [[Roubaix]]
-- [[Saint-Louis]]
 - [[Sambre]]
 - [[Somme]]
 - [[Tourcoing]]
 - [[Tunnel sous la Manche]]
 - [[Vimy]]
+
+###### Écartés
+
+- [[Saint-Louis]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la ville du Sénégal -->

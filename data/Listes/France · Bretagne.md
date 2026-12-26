@@ -25,6 +25,9 @@ date: 2026-12-26
 - [[Paimpol]]
 - [[Perros-Guirec]]
 - [[Pont-Aven]]
-- [[Port-Louis]]
 - [[Quimper]]
 - [[Rance]]
+
+###### Écartés
+
+- [[Port-Louis]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la capitale de l'île Maurice -->

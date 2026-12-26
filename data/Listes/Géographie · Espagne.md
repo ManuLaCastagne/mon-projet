@@ -15,7 +15,6 @@ date: 2026-12-26
 - [[Costa Brava]]
 - [[Costa del Sol]]
 - [[Ebre]]
-- [[Espagne]]
 - [[Fuerteventura]]
 - [[Grenade (Espagne)]]
 - [[Guadalquivir]]
@@ -23,7 +22,11 @@ date: 2026-12-26
 - [[Majorque]]
 - [[Pic d'Aneto]]
 - [[Sierra de Guadarrama]]
-- [[Sierra Nevada]]
 - [[Tolède]]
 - [[Valencia]]
 - [[Valladolid]]
+
+###### Écartés
+
+- [[Espagne]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->
+- [[Sierra Nevada]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la chaîne de Californie et du Nevada (États-Unis) -->
