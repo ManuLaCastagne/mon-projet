@@ -27,11 +27,11 @@ nationalite:
   - "Suisse"
 metier:
   - "sculpteur"
-  - "cinétique"
-identite: a_verifier
+  - "peintre"
+identite: verifiee
 culture_g_score: 67
 culture_g_justification: "Tinguely relie art cinétique, Nouveau Réalisme, machines, performances et œuvres monumentales, avec une présence régulière mais non incontournable."
-revue_claude: 2026-12-23
+revue_claude: 2026-12-26
 ---
 ![Image de Jean Tinguely](https://upload.wikimedia.org/wikipedia/commons/8/8a/Portrait_of_Jean_Tinguely%2C_1961.jpg)
 
@@ -64,3 +64,7 @@ Quel artiste suisse est connu pour ses sculptures cinétiques chaotiques et a cr
 Quel créateur est associé au mouvement [[Nouveau Réalisme]], co-fondé avec [[Pierre Restany]] en 1960, et est célèbre pour ses machines autoréplicatives ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel artiste a conçu la sculpture monumentale intitulée [[Le Cyclop]] à partir de 1969, située dans la forêt de [[Milly-la-Forêt]] en France ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives en-tête
+
+metier : sculpteur, cinétique <!-- cm078 corrigée 2026-12-26 : « cinétique » n'est pas un métier ; « sculpteur, peintre et dessinateur suisse » (Wikipédia FR « Jean Tinguely ») -->

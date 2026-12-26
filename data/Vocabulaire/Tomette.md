@@ -23,6 +23,7 @@ indice_6:
   - style rustique
 questions:
   - Matériau de construction traditionnel fabriqué à Salernes, je nécessite une pose  avec des cabochons quand je suis octogonal.
+revue_claude: 2026-12-26
 ---
 
 ![Image de Tomettes](https://upload.wikimedia.org/wikipedia/commons/3/36/Hist_Tomettes_in_Salernes.jpg)
