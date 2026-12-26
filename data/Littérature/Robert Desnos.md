@@ -11,9 +11,13 @@ fin: 1945
 indice_1:
   - surréaliste
 indice_2:
-  - poète français
+  - "Recueil Corps et Biens (1930)"
+indice_2_archive_cm102:
+  - "poète français"
 indice_3:
-  - résistant pendant la Seconde Guerre mondiale
+  - "Réseau AGIR dès 1942"
+indice_3_archive_cm102:
+  - "résistant pendant la Seconde Guerre mondiale"
 indice_4:
   - ami d'André Breton
 indice_5:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Poète surréaliste et résistant associé à La Fourmi, à la déportation et à la poésie de la Résistance."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-27
 ---
 ![Image de Robert Desnos](https://upload.wikimedia.org/wikipedia/commons/0/05/Robert_Desnos.jpg)
 

@@ -7,7 +7,9 @@ tags:
 debut: 1787
 fin: 1874
 indice_1:
-  - historien français
+  - "Député de Lisieux dès 1830"
+indice_1_archive_cm102:
+  - "historien français"
 indice_2:
   - ministre sous la Monarchie de Juillet
 indice_3:
@@ -17,7 +19,9 @@ indice_4:
 indice_5:
   - représentant du courant doctrinaire
 indice_6:
-  - acteur majeur des lois de 1833 sur l'instruction primaire
+  - "Formule « Enrichissez-vous… »"
+indice_6_archive_cm102:
+  - "acteur majeur des lois de 1833 sur l'instruction primaire"
 nationalite:
   - "France"
 metier:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur important de la Monarchie de Juillet, de l’enseignement et de l’historiographie, mais moins présent dans les quiz généralistes."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 ![Image de François Guizot](https://upload.wikimedia.org/wikipedia/commons/9/99/Fran%C3%A7ois_Pierre_Guillaume_Guizot.jpg)
 

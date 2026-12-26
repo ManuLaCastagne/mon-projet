@@ -11,11 +11,15 @@ indice_1 :
 indice_2 : 
   - membre du Parti radical valoisien
 indice_3 : 
-  - auteur de la phrase Il faudrait tuer Le Pen
+  - "Prix du roman d'aventures 1963"
+indice_3_archive_cm102:
+  - "auteur de la phrase Il faudrait tuer Le Pen"
 indice_4 : 
   - maire de Saint-Étienne
 indice_5 : 
-  - victime d'une expression infamante de Jean-Marie Le Pen
+  - "Insulté par Le Pen en 1988"
+indice_5_archive_cm102:
+  - "victime d'une expression infamante de Jean-Marie Le Pen"
 indice_6 : 
   - décédé en 2017
 questions:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Personnalité politique française secondaire, surtout mobilisée dans une question précise sur la polémique avec Le Pen."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Michel Durafour](https://upload.wikimedia.org/wikipedia/commons/4/44/Recueil._%22Alexandrine_%22de_Michel_Durafour_-_btv1b10527173p_%2807_of_36%29.jpg)
 

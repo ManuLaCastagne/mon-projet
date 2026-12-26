@@ -7,7 +7,9 @@ tags:
 debut: 1964
 fin: 
 indice_1 : 
-  - campagnes pour l'éducation et la santé publique
+  - "Campagne Let's Move! (2010)"
+indice_1_archive_cm102:
+  - "campagnes pour l'éducation et la santé publique"
 indice_2 : 
   - avocate diplômée de la faculté de droit de Harvard
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - Première Dame des États-Unis de 2009 à 2017
 indice_5 : 
-  - épouse de Barack Obama
+  - "Mère de Malia et Sasha"
+indice_5_archive_cm102:
+  - "épouse de Barack Obama"
 indice_6 : 
   - auteur du livre Becoming
 questions:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Première dame américaine très célèbre, associée à la Maison-Blanche, à son autobiographie et à des campagnes de santé publique."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
 ![Image de Michelle Obama](https://upload.wikimedia.org/wikipedia/commons/4/4b/Michelle_Obama_2013_official_portrait.jpg)
 

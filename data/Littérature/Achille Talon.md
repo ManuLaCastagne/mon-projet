@@ -15,16 +15,20 @@ indice_2 :
 indice_3 : 
   - pommadé et vantard
 indice_4 : 
-  - alter ego de Lefuneste
+  - "Voisin : Hilarion Lefuneste"
+indice_4_archive_cm102:
+  - "alter ego de Lefuneste"
 indice_5 : 
-  - chien Bélisaire
+  - "Créé pour le journal Pilote"
+indice_5_archive_cm102:
+  - "chien Bélisaire"
 indice_6 : 
   - parodie de héros
 questions:
  - Dans quelle BD un voisin hargneux est nommé Hilarion Lefuneste ?
 culture_g_score: 56
 culture_g_justification: "Personnage classique de la bande dessinée franco-belge, utile pour Greg et Pilote, mais à portée culturelle relativement circonscrite."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Achille Talon](https://upload.wikimedia.org/wikipedia/commons/7/71/Fr-talon-Achille.ogg)
 

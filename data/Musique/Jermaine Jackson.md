@@ -9,9 +9,13 @@ date:
 debut: 1954
 fin: 
 indice_1 : 
-  - The Jackson 5
+  - "Premier tube Daddy's Home (1972)"
+indice_1_archive_cm102:
+  - "The Jackson 5"
 indice_2 : 
-  - frère de Michael Jackson
+  - "Époux d'Hazel Gordy"
+indice_2_archive_cm102:
+  - "frère de Michael Jackson"
 indice_3 : 
   - album Let's Get Serious
 indice_4 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Membre des Jackson 5 et frère de Michael Jackson, mais sa carrière propre reste peu fréquemment interrogée."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-27
 ---
 ![Image de Jermaine Jackson](https://upload.wikimedia.org/wikipedia/commons/8/89/JermaineJackson2007%28cropped%29.jpg)
 

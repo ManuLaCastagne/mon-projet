@@ -9,7 +9,9 @@ date:
 debut: 2020
 fin: 
 indice_1:
-  - illusions d'optique
+  - "L'intrigue se déroule à Vienne"
+indice_1_archive_cm102:
+  - "illusions d'optique"
 indice_2:
   - acteurs en costume
 indice_3:
@@ -19,7 +21,9 @@ indice_4:
 indice_5:
   - effets spéciaux
 indice_6:
-  - rôles de composition
+  - "Karin Viard et Benjamin Biolay"
+indice_6_archive_cm102:
+  - "rôles de composition"
 questions:
   - En 2020, dans quel film de Marc Fitoussi Karin Viard incarne-t-elle une femme unie à Benjamin Biolay qui joue un prestigieux chef d'orchestre?
 pays:
@@ -27,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Film français contemporain assez confidentiel, susceptible d’apparaître seulement dans des questions spécialisées."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Les Apparences](https://upload.wikimedia.org/wikipedia/commons/b/be/Les_Apparences_sont_trompeuses_-_sc%C3%A9nario_-_btv1b64080783_%281_of_2%29.jpg)
 

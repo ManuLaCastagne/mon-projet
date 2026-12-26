@@ -7,7 +7,9 @@ tags:
 debut: 1946
 fin: 
 indice_1 : 
-  - animateur des Guignols de l'info
+  - "Présentateur de Miss France 1990"
+indice_1_archive_cm102:
+  - "animateur des Guignols de l'info"
 indice_2 : 
   - imitateur renommé
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - carrière dans la radio
 indice_6 : 
-  - satire politique
+  - "Voix de PPD aux Guignols"
+indice_6_archive_cm102:
+  - "satire politique"
 questions:
  - Pendant une trentaine d'années, quel imitateur était l'une des voix des "Guignols", assurant celle de PPD ?
 nationalite:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Imitateur emblématique des Guignols de l'info, régulièrement utile pour des questions sur la satire et la télévision française."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Yves Lecoq](https://upload.wikimedia.org/wikipedia/commons/1/15/Yves_Lecoq.jpg)
 

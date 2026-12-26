@@ -7,11 +7,15 @@ tags:
 debut: 1949
 fin: 
 indice_1 : 
-  - chroniqueur télévisé
+  - "Ex-gendre de Frédéric Dard"
+indice_1_archive_cm102:
+  - "chroniqueur télévisé"
 indice_2 : 
   - humour caustique
 indice_3 : 
-  - participation à On n'est pas couché
+  - "Chanson China Song pour Bécaud"
+indice_3_archive_cm102:
+  - "participation à On n'est pas couché"
 indice_4 : 
   - collaborateur de Marc-Olivier Fogiel
 indice_5 : 
@@ -25,7 +29,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Chroniqueur français identifiable par ses émissions et son parcours médiatique, mais d'importance culturelle et de fréquence limitées."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 ![Image de Guy Carlier](https://upload.wikimedia.org/wikipedia/commons/f/fc/Guy_Carlier_%C3%A0_l%27antenne.jpg)
 

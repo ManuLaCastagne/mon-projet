@@ -9,7 +9,9 @@ date:
 debut: 1922
 fin: 1991
 indice_1 : 
-  - écrivain français
+  - "Prix des Deux Magots 1949"
+indice_1_archive_cm102:
+  - "écrivain français"
 indice_2 : 
   - collaborateur du journal L'Équipe
 indice_3 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - chroniqueur du Tour de France
 indice_6 : 
-  - né en 1922
+  - "Adapté au cinéma par Henri Verneuil"
+indice_6_archive_cm102:
+  - "né en 1922"
 questions:
  - Quel écrivain et chroniqueur sportif, auteur du roman "Un Singe en hiver", affirmait poétiquement que l'homme "descend du songe" ?
 nationalite:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Écrivain et chroniqueur sportif intéressant par ses liens avec les Hussards et le cyclisme, mais d’apparition limitée."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Antoine Blondin](https://upload.wikimedia.org/wikipedia/commons/1/1c/Antoine_Blondin_tombe.jpg)
 
