@@ -18,7 +18,6 @@ date: 2026-12-26
 - [[Hautes-Alpes]]
 - [[Îles de Lérins]]
 - [[Juan-Les-Pins]]
-- [[La Valette]]
 - [[Marseille]]
 - [[Martigues]]
 - [[Mont Ventoux]]
@@ -34,3 +33,7 @@ date: 2026-12-26
 - [[Sanary-sur-Mer]]
 - [[Tarascon]]
 - [[Toulon]]
+
+###### Écartés
+
+- [[La Valette]] <!-- cm100 écarté 2026-12-27 : capitale de Malte -->

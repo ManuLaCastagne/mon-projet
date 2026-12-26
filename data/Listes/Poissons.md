@@ -6,13 +6,11 @@ creation: cm100
 date: 2026-12-26
 ---
 
-- [[Alevin]]
 - [[Anchois]]
 - [[Barracuda]]
 - [[Brochet]]
 - [[Carpe]]
 - [[Céteau]]
-- [[Chromatophores]]
 - [[Coelacanthe]]
 - [[Dorade]]
 - [[Épinoche]]
@@ -25,7 +23,6 @@ date: 2026-12-26
 - [[Murène]]
 - [[Omble]]
 - [[Piranhas]]
-- [[Pisciforme]]
 - [[Raie manta]]
 - [[Rascasse]]
 - [[Rémora]]
@@ -37,3 +34,9 @@ date: 2026-12-26
 - [[Sole]]
 - [[Turbot]]
 - [[Vive]]
+
+###### Écartés
+
+- [[Alevin]] <!-- cm100 écarté 2026-12-27 : vocabulaire : jeune poisson -->
+- [[Chromatophores]] <!-- cm100 écarté 2026-12-27 : cellules pigmentaires, pas un poisson -->
+- [[Pisciforme]] <!-- cm100 écarté 2026-12-27 : adjectif (en forme de poisson) -->

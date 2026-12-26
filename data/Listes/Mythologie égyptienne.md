@@ -10,12 +10,15 @@ date: 2026-12-26
 - [[Aton]]
 - [[Atoum]]
 - [[Bès]]
-- [[Cléo]]
-- [[Hatchepsout]]
-- [[Io]]
-- [[Louxor]]
 - [[Osiris]]
 - [[Phénix]]
 - [[Ptah]]
 - [[Sekhmet]]
 - [[Thot]]
+
+###### Écartés
+
+- [[Cléo]] <!-- cm100 écarté 2026-12-27 : muse grecque (Clio) -->
+- [[Hatchepsout]] <!-- cm100 écarté 2026-12-27 : reine-pharaon réelle, pas une divinité -->
+- [[Io]] <!-- cm100 écarté 2026-12-27 : nymphe grecque -->
+- [[Louxor]] <!-- cm100 écarté 2026-12-27 : ville réelle -->

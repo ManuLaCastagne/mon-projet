@@ -13,7 +13,6 @@ date: 2026-12-26
 - [[Canal du Midi]]
 - [[Carcassonne]]
 - [[Castelnaudary]]
-- [[Castries]]
 - [[Cévennes]]
 - [[Cirque de Gavarnie]]
 - [[Font-Romeu]]
@@ -22,7 +21,6 @@ date: 2026-12-26
 - [[Gers]]
 - [[Grande-Motte]]
 - [[Hautes-Pyrénées]]
-- [[Jean-Louis Etienne]]
 - [[Lot (département)]]
 - [[Lot (rivière)]]
 - [[Mont Lozère]]
@@ -42,3 +40,8 @@ date: 2026-12-26
 - [[Tour Magne]]
 - [[Uzès]]
 - [[Villefranche-de-Rouergue]]
+
+###### Écartés
+
+- [[Castries]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la capitale de Sainte-Lucie -->
+- [[Jean-Louis Etienne]] <!-- cm100 écarté 2026-12-27 : personne (explorateur), pas un lieu -->

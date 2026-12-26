@@ -7,7 +7,10 @@ date: 2026-12-26
 ---
 
 - [[Bruxelles]]
-- [[Dick Annegarn]]
 - [[Liège]]
 - [[Ostende]]
 - [[Signal de Botrange]]
+
+###### Écartés
+
+- [[Dick Annegarn]] <!-- cm100 écarté 2026-12-27 : personne (chanteur), pas un lieu -->

@@ -10,7 +10,6 @@ date: 2026-12-26
 - [[Chien de prairie]]
 - [[Chinchilla]]
 - [[Cochon d'Inde]]
-- [[Daman]]
 - [[Écureuil]]
 - [[Gerbille]]
 - [[Gerboise]]
@@ -21,3 +20,7 @@ date: 2026-12-26
 - [[Mulot]]
 - [[Porc-épic]]
 - [[Ragondin]]
+
+###### Écartés
+
+- [[Daman]] <!-- cm100 écarté 2026-12-27 : pas un rongeur : seul ordre des Hyracoidea (Wikipédia, « Daman ») -->

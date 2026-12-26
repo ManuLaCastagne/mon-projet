@@ -6,7 +6,6 @@ creation: cm100
 date: 2026-12-26
 ---
 
-- [[Autoroute des Présidents]]
 - [[Baie d'Hudson]]
 - [[Gaspésie]]
 - [[Île de Baffin]]
@@ -18,3 +17,7 @@ date: 2026-12-26
 - [[Toronto]]
 - [[Trois-Rivières]]
 - [[Vancouver]]
+
+###### Écartés
+
+- [[Autoroute des Présidents]] <!-- cm100 écarté 2026-12-27 : autoroute française A89 (Lyon-Libourne) -->

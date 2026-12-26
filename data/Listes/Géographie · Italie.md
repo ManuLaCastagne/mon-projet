@@ -16,7 +16,6 @@ date: 2026-12-26
 - [[Golfe de Trieste]]
 - [[Grandes Jorasses]]
 - [[Îles Borromées]]
-- [[Italie]]
 - [[Lac de Côme]]
 - [[Lac de Garde]]
 - [[Latium]]
@@ -37,3 +36,7 @@ date: 2026-12-26
 - [[Tour de Pise]]
 - [[Trente]]
 - [[Venise]]
+
+###### Écartés
+
+- [[Italie]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->

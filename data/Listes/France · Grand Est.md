@@ -14,7 +14,6 @@ date: 2026-12-26
 - [[Ill]]
 - [[Lac du Der]]
 - [[Langres]]
-- [[Ligne bleue des Vosges]]
 - [[Marne]]
 - [[Metz]]
 - [[Meurthe-et-Moselle]]
@@ -26,3 +25,7 @@ date: 2026-12-26
 - [[Sélestat]]
 - [[Strasbourg]]
 - [[Vosges]]
+
+###### Écartés
+
+- [[Ligne bleue des Vosges]] <!-- cm100 écarté 2026-12-27 : expression (frontière de 1871 vue de France), pas un lieu -->

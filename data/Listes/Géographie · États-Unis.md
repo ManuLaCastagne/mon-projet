@@ -45,8 +45,11 @@ date: 2026-12-26
 - [[Route 66]]
 - [[San Francisco]]
 - [[Seattle]]
-- [[Sioux]]
 - [[Texas]]
 - [[Vallée de la Mort]]
 - [[Washington]]
 - [[Wisconsin]]
+
+###### Écartés
+
+- [[Sioux]] <!-- cm100 écarté 2026-12-27 : peuple, pas un lieu -->

@@ -16,7 +16,6 @@ date: 2026-12-26
 - [[Douvres]]
 - [[Édimbourg]]
 - [[Frome]]
-- [[Guernesey]]
 - [[Heathrow]]
 - [[île de Wight]]
 - [[Îles Scilly]]
@@ -27,3 +26,7 @@ date: 2026-12-26
 - [[Tamise]]
 - [[Trafalgar Square]]
 - [[Tristan da Cunha]]
+
+###### Écartés
+
+- [[Guernesey]] <!-- cm100 écarté 2026-12-27 : dépendance de la Couronne, qui « ne fait pas partie du Royaume-Uni » (Wikipédia, « Dépendances de la Couronne ») -->
