@@ -27,16 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Pionnière de l’administration française, mais personnalité peu connue dont les apparitions en quiz restent rares et spécialisées."
+revue_claude: 2026-12-26
 ---
 ![Image de Yvette Chassagne](https://upload.wikimedia.org/wikipedia/commons/a/a6/Portrait_d%27Yvette_Chassagne_-_Archives_nationales_%28France%29.jpg)
 
 ###### Questions
 
 Quel est le nom de la [[première femme]] à avoir été nommée préfète en France en [[1981]] ?
-
-Qui a été la [[première femme]] à intégrer le conseil d'administration de [[Renault]] en [[1984]] ?
-
-Quelle personnalité a été la pionnière en devenant secrétaire général des [[Affaires économiques et financières]] au niveau du gouvernement français en [[1976]] ?
 
 ###### Description
 
@@ -47,3 +44,9 @@ Née en [[1922]] à [[Poitiers]], elle a débuté sa carrière dans la fonction 
 Un fait étonnant sur elle est qu'elle a également contribué à la modernisation de l'administration postale, un domaine encore largement dominé par les hommes à l'époque. 
 
 En plus de son rôle historique de préfète, elle a laissé une empreinte durable dans les institutions jusqu'à sa retraite en [[1990]], témoignant de l'impact des femmes dans les postes de pouvoir en France.
+
+###### Archives questions
+
+Qui a été la [[première femme]] à intégrer le conseil d'administration de [[Renault]] en [[1984]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle personnalité a été la pionnière en devenant secrétaire général des [[Affaires économiques et financières]] au niveau du gouvernement français en [[1976]] ? <!-- cm003 archivée 2026-11-23 -->

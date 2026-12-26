@@ -9,28 +9,28 @@ debut_archive_cm034: "1826"
 fin: 1788
 fin_archive_cm034: ""
 indice_1 : 
-  - "La Pérouse"
+  - navire de la marine française
 indice_1_archive_cm034:
   - "Expédition de Jules Dumont d'Urville"
 indice_2 : 
-  - navire de la marine française
+  - découvertes scientifiques
 indice_3 : 
   - "la Boussole"
 indice_3_archive_cm034:
   - "exploration de l'Antarctique"
 indice_4 : 
-  - "Fleuriot de Langle"
+  - "Vanikoro"
 indice_4_archive_cm034:
   - "années 1830"
 indice_5 : 
-  - "Vanikoro"
+  - "Fleuriot de Langle"
 indice_5_archive_cm034:
   - "compagnon de La Zélée"
 indice_6 : 
-  - découvertes scientifiques
+  - "La Pérouse"
 culture_g_score: 39
 culture_g_justification: "L’Astrolabe est identifiable dans l’histoire des explorations et de La Pérouse, mais le navire lui-même constitue une connaissance très spécialisée."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-26
 ---
 ![Image de L'Astrolabe (bateau)](https://upload.wikimedia.org/wikipedia/commons/c/c8/Le_navire_l%27Astrolabe_%C3%A0_Hawai_en_mai_1786.jpg)
 <!-- image remplacée (cm034) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Astrolabe_Zelee_Le_Breton.jpg -->
