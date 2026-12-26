@@ -30,7 +30,8 @@ culture_g_score: 40
 culture_g_justification: "Créateur de Culture Pub important dans son secteur, mais personnalité relativement spécialisée et peu rentable hors de la publicité."
 revue_claude: 2026-12-22
 ---
-![Image de Christian Blachas](https://upload.wikimedia.org/wikipedia/commons/c/cd/Clasp_for_liturgical_vestments.JPG)
+![Image de Christian Blachas](https://upload.wikimedia.org/wikipedia/commons/7/7c/Culture_Pub_logo_reproduit_version_noir.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/cd/Clasp_for_liturgical_vestments.JPG -->
 
 ###### Questions
 

@@ -28,6 +28,7 @@ culture_g_justification: "Cinéaste mondialement célèbre, très rentable à co
 creation: cm033
 revue_claude: 2026-12-07
 ---
+![Image de Quentin Tarantino](https://upload.wikimedia.org/wikipedia/commons/0/0b/Quentin_Tarantino_by_Gage_Skidmore.jpg)
 
 ###### Questions
 

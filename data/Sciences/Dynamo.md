@@ -23,7 +23,8 @@ questions:
 culture_g_score: 68
 culture_g_justification: "Notion reliant électromagnétisme, production électrique et géophysique, avec plusieurs angles classiques de culture scientifique."
 ---
-![Image de Dynamo](https://upload.wikimedia.org/wikipedia/commons/5/59/Steven_Frayne.jpg)
+![Image de Dynamo](https://upload.wikimedia.org/wikipedia/commons/f/f5/130_Kilowatt_Dynamo%2C_System_Thury.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/59/Steven_Frayne.jpg -->
 
 ###### Questions
 

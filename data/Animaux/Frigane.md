@@ -18,7 +18,8 @@ questions:
 culture_g_score: 28
 culture_g_justification: "Insecte aquatique intéressant pour sa larve porte-case, mais très spécialisé et rarement interrogé."
 ---
-![Image de Frigane](https://upload.wikimedia.org/wikipedia/commons/5/5e/Essais_entomologiques_%28IA_Essaisentomologno3Humm%29.pdf)
+![Image de Frigane](https://upload.wikimedia.org/wikipedia/commons/3/30/Phryganea_grandis_%2818783284376%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5e/Essais_entomologiques_%28IA_Essaisentomologno3Humm%29.pdf -->
 
 ###### Questions
 

@@ -28,7 +28,8 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et acteur du développement d’Avoriaz, Vuarnet est une bonne connaissance du ski et de l’aménagement sportif."
 ---
-![Image de Jean Vuarnet](https://upload.wikimedia.org/wikipedia/commons/b/b5/2017-01-08_-_France_d%C3%A9c%C3%A8s_du_skieur_Jean_Vuarnet.ogg)
+![Image de Jean Vuarnet](https://upload.wikimedia.org/wikipedia/commons/b/bc/Jean_Vuarnet_visiting_Springfield%2C_Massachusetts.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b5/2017-01-08_-_France_d%C3%A9c%C3%A8s_du_skieur_Jean_Vuarnet.ogg -->
 
 ###### Questions
 

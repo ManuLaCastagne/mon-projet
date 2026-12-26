@@ -25,7 +25,7 @@ questions:
  - Quel club de football madrilène, dont les joueurs sont surnommés les Matelassiers, doit son maillot rouge et blanc au club de Southampton?
 culture_g_score: 77
 culture_g_justification: "Il s’agit du même grand club madrilène, fréquemment présent dans les questions sur la Liga, la Ligue Europa et ses stades."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-26
 ---
 ![Image de Atlético de Madrid](https://upload.wikimedia.org/wikipedia/commons/1/16/Atletico_de_Madrid_Femenino_-_Reguero.jpg)
 
@@ -33,9 +33,9 @@ revue_claude: 2026-12-06
 
 Quel club de la capitale espagnole [[Luis Aragonés]] a-t-il entraîné à plusieurs reprises, avant de mener l'Espagne au titre européen en 2008 ?
 
-Quel club a quitté le stade Vicente-Calderón pour le Wanda Metropolitano en 2017 ?
+Quel club madrilène quitte en 2017 le stade Vicente-Calderón pour l'[[Estadio Metropolitano]] ?
 
-Quel club de football, fondé en 1903 par trois étudiants basques comme filiale de l'[[Athletic Club de Bilbao]], a son siège dans la capitale espagnole ?
+Quel club de football madrilène est fondé le 26 avril 1903 sous le nom d'Athletic Club, par des étudiants basques admirateurs de l'[[Athletic Bilbao]] ?
 
 Quel club espagnol a remporté la [[Ligue Europa]] en [[2010]], [[2012]] et [[2018]] ?
 
@@ -58,6 +58,10 @@ Quel club espagnol a engagé [[Luis Aragonés]], l'entraîneur légendaire qui a
 Quel club de football a été fondé en [[1903]] par trois étudiants basques vivant à [[Madrid]], pour être une filiale de l'[[Athletic Club de Bilbao]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel club a remporté la [[Ligue Europa]] en [[2010]], [[2012]] et [[2018]], devenant l'une des équipes les plus performantes de la compétition au 21e siècle ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel club a quitté le stade Vicente-Calderón pour le Wanda Metropolitano en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel club de football, fondé en 1903 par trois étudiants basques comme filiale de l'[[Athletic Club de Bilbao]], a son siège dans la capitale espagnole ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

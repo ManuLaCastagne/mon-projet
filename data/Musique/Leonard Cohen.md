@@ -30,17 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la chanson et de la poésie, régulièrement interrogée via ses œuvres, sa vie et son influence, même si elle reste moins incontournable que les artistes universels."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-26
 ---
 ![Image de Leonard Cohen](https://upload.wikimedia.org/wikipedia/commons/f/fc/Leonard_Cohen_1_2013.jpg)
 
 ###### Questions
 
-Quel artiste [[canadien]], né en 1934 à [[Montréal]], a écrit et interprété la célèbre chanson "[[Hallelujah]]" sortie initialement en 1984 ?
+Quel auteur-compositeur canadien, né en 1934 à [[Westmount]], au Québec, signe « [[Hallelujah (chanson de Leonard Cohen)|Hallelujah]] » sur l'album « [[Various Positions]] » en 1984 ?
 
-Quel poète et compositeur a été intronisé au [[Rock and Roll Hall of Fame]] en 2008 pour sa contribution exceptionnelle à la musique ?
-
-Quel musicien a publié le recueil de poésie "[[Let Us Compare Mythologies]]" en 1956, bien avant de connaître une carrière musicale internationale ?
+Quel musicien publie en 1956 le recueil de poèmes « Let Us Compare Mythologies », bien avant sa carrière de chanteur ?
 
 ###### Description
 
@@ -51,3 +49,11 @@ Né en [[Montréal]] en 1934, il a commencé sa carrière musicale tardivement, 
 Un fait étonnant est que son album [[Various Positions]], sorti en 1984, qui comprend le célèbre titre "[[Hallelujah]]", avait initialement été rejeté par sa maison de disques aux États-Unis, avant de devenir un classique incontournable. 
 
 Cohen a aussi reçu de nombreux prix, dont un [[Grammy Award]] pour l'ensemble de sa carrière en 2010, ce qui marque sa reconnaissance internationale tardive mais monumentale.
+
+###### Archives questions
+
+Quel artiste [[canadien]], né en 1934 à [[Montréal]], a écrit et interprété la célèbre chanson "[[Hallelujah]]" sortie initialement en 1984 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel poète et compositeur a été intronisé au [[Rock and Roll Hall of Fame]] en 2008 pour sa contribution exceptionnelle à la musique ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel musicien a publié le recueil de poésie "[[Let Us Compare Mythologies]]" en 1956, bien avant de connaître une carrière musicale internationale ? <!-- cm003 remplacée 2026-11-23 -->

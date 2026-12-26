@@ -32,7 +32,8 @@ culture_g_score: 97
 culture_g_justification: "Delacroix est incontournable pour le romantisme, La Liberté guidant le peuple, l'orientalisme et l'histoire culturelle française."
 revue_claude: 2026-12-10
 ---
-![Image de Eugène Delacroix](https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg)
+![Image de Eugène Delacroix](https://upload.wikimedia.org/wikipedia/commons/9/97/Eug%C3%A8ne_Delacroix_-_Portrait_de_l%27artiste_%28ca.1837%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg -->
 
 ###### Questions
 

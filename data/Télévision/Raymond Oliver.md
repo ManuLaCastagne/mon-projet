@@ -27,7 +27,8 @@ culture_g_score: 64
 culture_g_justification: "Pionnier de la cuisine télévisée et grand chef français, intéressant à la croisée de la gastronomie et de l’histoire des médias."
 revue_claude: 2026-12-22
 ---
-![Image de Raymond Oliver](https://upload.wikimedia.org/wikipedia/commons/e/ec/Flying_Officer_Raymond_Oliver_Worthington.jpg)
+![Image de Raymond Oliver](https://upload.wikimedia.org/wikipedia/commons/0/0b/Raymond_Lodge.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/Flying_Officer_Raymond_Oliver_Worthington.jpg -->
 
 ###### Questions
 

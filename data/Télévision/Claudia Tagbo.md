@@ -31,7 +31,8 @@ culture_g_score: 56
 culture_g_justification: "Humoriste et actrice populaire liée au Jamel Comedy Club et à plusieurs émissions, mais d’importance culturelle modérée."
 revue_claude: 2026-11-30
 ---
-![Image de Claudia Tagbo](https://upload.wikimedia.org/wikipedia/commons/0/09/Claudia_Tagbo_2012.jpg)
+![Image de Claudia Tagbo](https://upload.wikimedia.org/wikipedia/commons/f/f9/Claudia_Tagbo_NRJ_2013.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/09/Claudia_Tagbo_2012.jpg -->
 
 ###### Questions
 

@@ -33,7 +33,8 @@ culture_g_score: 68
 culture_g_justification: "Dora Maar relie photographie, surréalisme, Picasso et Guernica, ce qui offre plusieurs entrées malgré une notoriété inférieure à celle de Picasso."
 revue_claude: 2026-12-01
 ---
-![Image de Dora Maar](https://upload.wikimedia.org/wikipedia/commons/6/61/Dora_Maar.jpg)
+![Image de Dora Maar](https://upload.wikimedia.org/wikipedia/commons/0/0f/Quadro_Picasso_Pompei.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/61/Dora_Maar.jpg -->
 
 ###### Questions
 

@@ -29,6 +29,7 @@ culture_g_justification: "Vedette internationale liée à de nombreux films à s
 creation: cm033
 revue_claude: 2026-12-14
 ---
+![Image de Matt Damon](https://upload.wikimedia.org/wikipedia/commons/8/83/Matt_Damon_TIFF_2015.jpg)
 
 ###### Questions
 

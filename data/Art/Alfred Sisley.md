@@ -33,7 +33,8 @@ culture_g_score: 60
 culture_g_justification: "Impressionniste classique surtout connu pour ses paysages, mais moins célèbre et moins transversal que Monet, Renoir ou Degas."
 revue_claude: 2026-12-23
 ---
-![Image de Alfred Sisley](https://upload.wikimedia.org/wikipedia/commons/4/48/Bemberg_Fondation_Toulouse_-_Le_canal_du_Loing_-_Alfred_Sisley_1884_Inv.2086_38x55.jpg)
+![Image de Alfred Sisley](https://upload.wikimedia.org/wikipedia/commons/7/7f/Renoir_-_Alfred_Sisley%2C_1864.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/48/Bemberg_Fondation_Toulouse_-_Le_canal_du_Loing_-_Alfred_Sisley_1884_Inv.2086_38x55.jpg -->
 
 ###### Questions
 

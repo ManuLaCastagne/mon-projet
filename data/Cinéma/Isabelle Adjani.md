@@ -28,6 +28,7 @@ culture_g_justification: "Figure majeure du cinéma français, liée à de nombr
 creation: cm033
 revue_claude: 2026-12-07
 ---
+![Image de Isabelle Adjani](https://upload.wikimedia.org/wikipedia/commons/6/65/Isabelle_Adjani_Cannes_2018.jpg)
 
 ###### Questions
 

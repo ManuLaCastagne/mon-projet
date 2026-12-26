@@ -33,7 +33,8 @@ culture_g_score: 60
 culture_g_justification: "Peintre français très populaire au XXe siècle, notamment pour ses clowns, mais de portée historique et transversale modérée."
 revue_claude: 2026-12-11
 ---
-![Image de Bernard Buffet](https://upload.wikimedia.org/wikipedia/commons/8/8b/023-_Bernard_Buffet_dans_son_atelier_du_Domaine_de_la_Baume_%C3%A0_Tourtour_pour_l%27exposition_20_000_lieux_sous_les_mers_1989-_%C2%A9photo_Danielle_Buffet.tif)
+![Image de Bernard Buffet](https://upload.wikimedia.org/wikipedia/commons/3/31/Charles-DeGaulle-TIME-1959.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8b/023-_Bernard_Buffet_dans_son_atelier_du_Domaine_de_la_Baume_%C3%A0_Tourtour_pour_l%27exposition_20_000_lieux_sous_les_mers_1989-_%C2%A9photo_Danielle_Buffet.tif -->
 
 ###### Questions
 

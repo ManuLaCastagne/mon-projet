@@ -28,7 +28,8 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jacques Hittorff est utile pour plusieurs monuments parisiens et l’architecture métallique, mais il reste moins connu que les grands architectes français."
 ---
-![Image de Jacques Hittorff](https://upload.wikimedia.org/wikipedia/commons/0/01/Jacques_Hittorff.jpg)
+![Image de Jacques Hittorff](https://upload.wikimedia.org/wikipedia/commons/c/c4/Portrait_de_Jacques_Ignace_Hittorff_%281792-1867%29%2C_architecte%2C_PH51803%282%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/01/Jacques_Hittorff.jpg -->
 
 ###### Questions
 

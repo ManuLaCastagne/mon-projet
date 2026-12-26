@@ -33,7 +33,8 @@ culture_g_score: 84
 culture_g_justification: "Grand écrivain russe associé au Docteur Jivago, au Nobel et aux rapports entre littérature et pouvoir soviétique."
 revue_claude: 2026-12-09
 ---
-![Image de Boris Pasternak](https://upload.wikimedia.org/wikipedia/commons/4/4e/Boris_Pasternak_1959_photo.jpg)
+![Image de Boris Pasternak](https://upload.wikimedia.org/wikipedia/commons/5/55/Boris_Pasternak_1958_photo.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4e/Boris_Pasternak_1959_photo.jpg -->
 
 ###### Questions
 

@@ -28,7 +28,8 @@ identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnier de la télévision française, créateur du journal télévisé et d’Au théâtre ce soir, avec une forte valeur historique."
 ---
-![Image de Pierre Sabbagh](https://upload.wikimedia.org/wikipedia/commons/8/83/Sabbagh_%28et_Pierre%29_Hirsch_%28joueurs_de_tennis%29_-_photographie_de_presse_-_Agence_Rol_-_btv1b530367985.jpg)
+![Image de Pierre Sabbagh](https://upload.wikimedia.org/wikipedia/commons/0/07/PierreSabbagh-1949-RTF.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Sabbagh_%28et_Pierre%29_Hirsch_%28joueurs_de_tennis%29_-_photographie_de_presse_-_Agence_Rol_-_btv1b530367985.jpg -->
 
 ###### Questions
 

@@ -27,6 +27,8 @@ culture_g_score: 64
 culture_g_justification: "Acteur durablement identifié à Magnum et à quelques comédies populaires, mais moins transversal que les grandes stars de cinéma."
 revue_claude: 2026-12-08
 ---
+![Image de Tom Selleck](https://upload.wikimedia.org/wikipedia/commons/1/18/Tom_Selleck_at_PaleyFest_2014.jpg)
+
 ![Image de Tom Selleck]()
 
 ###### Questions

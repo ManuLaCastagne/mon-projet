@@ -31,7 +31,8 @@ culture_g_score: 40
 culture_g_justification: "Acteur surtout associé à quelques rôles cultes, mais sa présence dans les quiz généralistes reste occasionnelle."
 revue_claude: 2026-11-24
 ---
-![Image de Hervé Villechaize](https://upload.wikimedia.org/wikipedia/commons/8/83/Herve_Villechaize_1977.jpg)
+![Image de Hervé Villechaize](https://upload.wikimedia.org/wikipedia/commons/1/10/Fantasy_Island_Ricardo_Montalban_%28cropped_2%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Herve_Villechaize_1977.jpg -->
 
 ###### Questions
 

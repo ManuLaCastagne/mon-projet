@@ -32,7 +32,8 @@ culture_g_score: 56
 culture_g_justification: "Perret est un architecte français important pour le béton armé et la reconstruction, mais moins connu du grand public."
 revue_claude: 2026-12-07
 ---
-![Image de Auguste Perret](https://upload.wikimedia.org/wikipedia/commons/d/df/Auguste_Perret_architecte_1932.jpg)
+![Image de Auguste Perret](https://upload.wikimedia.org/wikipedia/commons/7/7b/Auguste_Perret_par_Henri_Manuel.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/df/Auguste_Perret_architecte_1932.jpg -->
 
 ###### Questions
 

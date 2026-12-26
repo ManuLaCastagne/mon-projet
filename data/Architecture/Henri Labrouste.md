@@ -31,7 +31,8 @@ identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Henri Labrouste est un architecte important du XIXe siècle, mais sa notoriété et sa fréquence restent surtout celles d’un sujet spécialisé."
 ---
-![Image de Henri Labrouste](https://upload.wikimedia.org/wikipedia/commons/4/4a/Henri_Labrouste_-_Tombe_du_baron_Andr%C3%A9_de_Rid%C3%A8le.jpg)
+![Image de Henri Labrouste](https://upload.wikimedia.org/wikipedia/commons/7/7e/Henri_Labrouste.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4a/Henri_Labrouste_-_Tombe_du_baron_Andr%C3%A9_de_Rid%C3%A8le.jpg -->
 
 ###### Questions
 

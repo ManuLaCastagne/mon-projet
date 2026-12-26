@@ -27,7 +27,8 @@ culture_g_score: 52
 culture_g_justification: "Actrice belge remarquée dès Rosetta et associée à plusieurs récompenses, mais dont la notoriété reste surtout cinéphile et francophone."
 revue_claude: 2026-12-16
 ---
-![Image de Émilie Dequenne](https://upload.wikimedia.org/wikipedia/commons/d/de/This_Is_Our_Land_-_IFFR_2017_%283%29.jpg)
+![Image de Émilie Dequenne](https://upload.wikimedia.org/wikipedia/commons/6/63/Emilie_Dequenne_2012.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/de/This_Is_Our_Land_-_IFFR_2017_%283%29.jpg -->
 
 ###### Questions
 

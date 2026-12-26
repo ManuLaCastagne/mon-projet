@@ -26,6 +26,7 @@ culture_g_justification: "Actrice française identifiable surtout par quelques c
 creation: cm033
 revue_claude: 2026-12-03
 ---
+![Image de Mélanie Doutey](https://upload.wikimedia.org/wikipedia/commons/7/76/M%C3%A9lanie_Doutey.jpg)
 
 ###### Questions
 

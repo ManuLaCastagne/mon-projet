@@ -32,7 +32,8 @@ culture_g_score: 91
 culture_g_justification: "Ingres est incontournable pour le néoclassicisme, le dessin, La Grande Odalisque, les portraits et la rivalité avec Delacroix."
 revue_claude: 2026-12-23
 ---
-![Image de Jean-Auguste-Dominique Ingres](https://upload.wikimedia.org/wikipedia/commons/e/ed/Mus%C3%A9e_Ingres-Bourdelle_-_la_Femme_aux_trois_bras_-_Jean-Auguste-Dominique_Ingres_-_Joconde06070007977.jpg)
+![Image de Jean-Auguste-Dominique Ingres](https://upload.wikimedia.org/wikipedia/commons/4/4b/Mus%C3%A9e_Ingres-Bourdelle_-_Portrait_de_Belv%C3%A8ze-Foulon_-_Ingres_-_Joconde06070001434.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ed/Mus%C3%A9e_Ingres-Bourdelle_-_la_Femme_aux_trois_bras_-_Jean-Auguste-Dominique_Ingres_-_Joconde06070007977.jpg -->
 
 ###### Questions
 

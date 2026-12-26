@@ -27,7 +27,8 @@ identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’Iliade est une œuvre fondatrice de la littérature mondiale, omniprésente dans les questions sur Homère, Achille, Troie et la civilisation grecque."
 ---
-![Image de Iliade](https://upload.wikimedia.org/wikipedia/commons/6/6c/Fonderia_Nebiolo_art_studio_%28cropped%29.jpg)
+![Image de Iliade](https://upload.wikimedia.org/wikipedia/commons/d/dd/AmbrosianIliadPict47Achilles.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6c/Fonderia_Nebiolo_art_studio_%28cropped%29.jpg -->
 
 ###### Questions
 

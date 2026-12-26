@@ -32,7 +32,8 @@ culture_g_score: 43
 culture_g_justification: "Humoriste et acteur français connu surtout des amateurs de télévision ancienne, avec des angles de quiz assez limités."
 revue_claude: 2026-12-16
 ---
-![Image de Sim](https://upload.wikimedia.org/wikipedia/commons/a/a3/Sim_panorama.jpg)
+![Image de Sim](https://upload.wikimedia.org/wikipedia/commons/d/d7/Sim%2C_inspecteur_Armagnac.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a3/Sim_panorama.jpg -->
 
 ###### Questions
 

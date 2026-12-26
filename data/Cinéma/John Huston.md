@@ -31,7 +31,8 @@ identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur, scénariste et acteur de films majeurs, John Huston possède une carrière très riche, quoique moins connue du grand public francophone."
 ---
-![Image de John Huston](https://upload.wikimedia.org/wikipedia/commons/8/80/John_Huston_-_publicity.JPG)
+![Image de John Huston](https://upload.wikimedia.org/wikipedia/commons/d/dd/John-Huston-uniform-cropped.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/80/John_Huston_-_publicity.JPG -->
 
 ###### Questions
 

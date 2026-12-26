@@ -31,7 +31,8 @@ culture_g_score: 56
 culture_g_justification: "Actrice connue pour Homeland, Roméo + Juliette et Angela, 15 ans, mais moins centrale dans la culture cinématographique générale."
 revue_claude: 2026-11-24
 ---
-![Image de Claire Danes](https://upload.wikimedia.org/wikipedia/commons/6/65/Claire_Danes.jpg)
+![Image de Claire Danes](https://upload.wikimedia.org/wikipedia/commons/2/2a/Claire_Danes_in_2015.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/65/Claire_Danes.jpg -->
 
 ###### Questions
 

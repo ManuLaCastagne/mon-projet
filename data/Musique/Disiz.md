@@ -30,6 +30,7 @@ culture_g_justification: "Rappeur français actif depuis 2000, revenu au premier
 creation: cm033
 revue_claude: 2026-12-24
 ---
+![Image de Disiz](https://upload.wikimedia.org/wikipedia/commons/e/e9/DISIZ.jpg)
 
 ###### Questions
 

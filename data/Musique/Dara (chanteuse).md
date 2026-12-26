@@ -25,6 +25,7 @@ creation: cm033
 actualite: 2026
 revue_claude: 2026-12-23
 ---
+![Image de Dara (chanteuse)](https://upload.wikimedia.org/wikipedia/commons/9/9c/Bulgaria_-_Dara_-_Eurovision_Song_Contest_2026_by_TheTokl_-_55.jpg)
 
 ###### Questions
 

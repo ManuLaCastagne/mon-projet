@@ -27,7 +27,8 @@ culture_g_score: 48
 culture_g_justification: "Figure classique du rugby français et du commentaire sportif, mais à fréquence limitée dans les quiz généralistes."
 revue_claude: 2026-12-12
 ---
-![Image de Pierre Albaladejo](https://upload.wikimedia.org/wikipedia/commons/0/08/Pierre_Albaladejo_2015-04-04_002.jpg)
+![Image de Pierre Albaladejo](https://upload.wikimedia.org/wikipedia/commons/8/87/N2retrouvailles_FC_Lourdes_travail_de_www_lourdes-infos_com_G%C3%A9rard_Merriot_cropped_image.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/08/Pierre_Albaladejo_2015-04-04_002.jpg -->
 
 ###### Questions
 

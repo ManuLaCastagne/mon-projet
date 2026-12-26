@@ -32,7 +32,8 @@ culture_g_score: 67
 culture_g_justification: "Acteur français durablement identifié à Maigret et à plusieurs classiques, mais ses questions restent souvent liées à une filmographie spécialisée."
 revue_claude: 2026-11-24
 ---
-![Image de Bruno Cremer](https://upload.wikimedia.org/wikipedia/commons/8/83/Bruno_Cremer_tombe.jpg)
+![Image de Bruno Cremer](https://upload.wikimedia.org/wikipedia/commons/0/05/BrunoCremer-1955-StudioHarcourt.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Bruno_Cremer_tombe.jpg -->
 
 ###### Questions
 

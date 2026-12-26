@@ -33,7 +33,8 @@ revue_claude: 2026-12-16
 ---
 
 
-![Image de Caroline Cellier](https://upload.wikimedia.org/wikipedia/commons/6/60/Caroline_Cellier.jpg)
+![Image de Caroline Cellier](https://upload.wikimedia.org/wikipedia/commons/e/e9/CarolineCellier-1965-StudioHarcourt.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/60/Caroline_Cellier.jpg -->
 
 ###### Questions
 

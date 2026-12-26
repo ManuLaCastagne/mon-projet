@@ -31,7 +31,8 @@ identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Architecte français significatif surtout grâce à quelques réalisations institutionnelles, mais peu connu hors des amateurs d'architecture."
 ---
-![Image de Paul Chemetov](https://upload.wikimedia.org/wikipedia/commons/e/e5/Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_Mars_2022.jpg)
+![Image de Paul Chemetov](https://upload.wikimedia.org/wikipedia/commons/4/4d/Annie_Tribel_AUA.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/e5/Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_Mars_2022.jpg -->
 
 ###### Questions
 

@@ -24,7 +24,8 @@ culture_g_score: 75
 culture_g_justification: "Guerre véritablement mondiale par ses théâtres et ses alliances, utile pour comprendre les rivalités franco-britanniques et l'ascension prussienne."
 revue_claude: 2026-12-25
 ---
-![Image de Guerre de Sept Ans](https://upload.wikimedia.org/wikipedia/commons/f/fe/1770_circa_Laurids_de_Therbu%2C_Les_Plans_De_la_guerre_de_Sept_ans%2C_Plan_de_Hannovre.jpg)
+![Image de Guerre de Sept Ans](https://upload.wikimedia.org/wikipedia/commons/d/d3/Carte_Guerre_de_Sept_Ans_Europe.PNG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fe/1770_circa_Laurids_de_Therbu%2C_Les_Plans_De_la_guerre_de_Sept_ans%2C_Plan_de_Hannovre.jpg -->
 
 ###### Questions
 

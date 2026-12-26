@@ -32,7 +32,8 @@ culture_g_score: 52
 culture_g_justification: "Peintre britannique important pour le paysage et l’influence exercée sur l’impressionnisme, mais moins récurrent que Turner ou les grands peintres français."
 revue_claude: 2026-12-11
 ---
-![Image de John Constable](https://upload.wikimedia.org/wikipedia/commons/1/15/John_Constable_-_Wivenhoe_Park%2C_Essex_-_Google_Art_Project.jpg)
+![Image de John Constable](https://upload.wikimedia.org/wikipedia/commons/4/46/John_Constable_by_Daniel_Gardner%2C_1796.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/15/John_Constable_-_Wivenhoe_Park%2C_Essex_-_Google_Art_Project.jpg -->
 
 ###### Questions
 

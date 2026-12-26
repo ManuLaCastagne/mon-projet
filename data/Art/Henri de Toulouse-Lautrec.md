@@ -34,7 +34,8 @@ culture_g_score: 80
 culture_g_justification: "Toulouse-Lautrec est très rentable grâce à Montmartre, au Moulin-Rouge, à l’affiche, au postimpressionnisme et à sa biographie singulière."
 revue_claude: 2026-12-23
 ---
-![Image de Henri de Toulouse-Lautrec](https://upload.wikimedia.org/wikipedia/commons/b/b8/%28Albi%29_Proc%C3%A8s_Arton%2C_Arton_s%27expliquant_-_1896_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg)
+![Image de Henri de Toulouse-Lautrec](https://upload.wikimedia.org/wikipedia/commons/4/43/%28Albi%29_Mr_Henri_Dihau_-_Toulouse-Lautrec_-_1891_MTL.137.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b8/%28Albi%29_Proc%C3%A8s_Arton%2C_Arton_s%27expliquant_-_1896_-_Henri_de_Toulouse-Lautrec_-_Mus%C3%A9e_Toulouse-Lautrec.jpg -->
 
 ###### Questions
 

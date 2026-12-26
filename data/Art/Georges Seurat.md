@@ -32,7 +32,8 @@ culture_g_score: 80
 culture_g_justification: "Seurat est le principal repère du pointillisme et de la division des couleurs, avec une œuvre emblématique facilement mobilisable en quiz."
 revue_claude: 2026-12-23
 ---
-![Image de Georges Seurat](https://upload.wikimedia.org/wikipedia/commons/5/52/Georges-Pierre_Seurat_-_Honfleur%2C_un_soir%2C_embouchure_de_la_Seine_-_Google_Art_Project.jpg)
+![Image de Georges Seurat](https://upload.wikimedia.org/wikipedia/commons/1/14/Georges_Seurat_1888_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/52/Georges-Pierre_Seurat_-_Honfleur%2C_un_soir%2C_embouchure_de_la_Seine_-_Google_Art_Project.jpg -->
 
 ###### Questions
 

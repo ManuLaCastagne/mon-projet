@@ -34,7 +34,8 @@ culture_g_score: 72
 culture_g_justification: "Peintre majeur du cubisme et de la modernité, Fernand Léger relie peinture, sculpture, cinéma, arts décoratifs et histoire de l’art."
 revue_claude: 2026-12-23
 ---
-![Image de Fernand Léger](https://upload.wikimedia.org/wikipedia/commons/9/9e/Fernand_L%C3%A9ger_-_Grand_parade_with_red_background_%28mosaic%29_1958_made.jpg)
+![Image de Fernand Léger](https://upload.wikimedia.org/wikipedia/commons/0/06/Fernand_L%C3%A9ger.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9e/Fernand_L%C3%A9ger_-_Grand_parade_with_red_background_%28mosaic%29_1958_made.jpg -->
 
 ###### Questions
 

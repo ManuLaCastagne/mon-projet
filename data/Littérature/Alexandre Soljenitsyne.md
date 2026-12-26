@@ -32,7 +32,8 @@ culture_g_score: 84
 culture_g_justification: "Soljenitsyne est un repère majeur pour le Goulag, la dissidence soviétique, le prix Nobel et l'histoire du XXe siècle."
 revue_claude: 2026-12-20
 ---
-![Image de Alexandre Soljenitsyne](https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_of_the_centre_culturel_alexandre_soljenitsyne_in_paris%2C_free_to_use.png)
+![Image de Alexandre Soljenitsyne](https://upload.wikimedia.org/wikipedia/commons/8/8d/Aleksandr_Solzhenitsyn_1974crop.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_of_the_centre_culturel_alexandre_soljenitsyne_in_paris%2C_free_to_use.png -->
 
 ###### Questions
 

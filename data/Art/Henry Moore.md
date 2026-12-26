@@ -32,7 +32,8 @@ culture_g_score: 71
 culture_g_justification: "Moore est un sculpteur moderne majeur, régulièrement associé aux figures allongées, aux formes abstraites et aux sculptures monumentales."
 revue_claude: 2026-12-01
 ---
-![Image de Henry Moore](https://upload.wikimedia.org/wikipedia/commons/a/a2/Henry_Moore%27s_house.jpg)
+![Image de Henry Moore](https://upload.wikimedia.org/wikipedia/commons/0/04/01-12-1950_07064_Henry_Moore_en_Willem_Sandberg_%285063454336%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a2/Henry_Moore%27s_house.jpg -->
 
 ###### Questions
 

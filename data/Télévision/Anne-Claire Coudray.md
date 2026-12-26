@@ -29,7 +29,8 @@ culture_g_score: 44
 culture_g_justification: "Présentatrice connue du JT de TF1, mais correspondant surtout à une question biographique ou télévisuelle précise."
 revue_claude: 2026-12-05
 ---
-![Image de Anne-Claire Coudray](https://upload.wikimedia.org/wikipedia/commons/4/49/Lettres_de_madame_Swetchine_1%2C_1873.djvu)
+![Image de Anne-Claire Coudray](https://upload.wikimedia.org/wikipedia/commons/f/f4/Anne_claire_coudray.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/49/Lettres_de_madame_Swetchine_1%2C_1873.djvu -->
 
 ###### Questions
 

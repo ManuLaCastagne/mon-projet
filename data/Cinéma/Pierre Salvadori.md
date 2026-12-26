@@ -32,7 +32,8 @@ culture_g_score: 60
 culture_g_justification: "Réalisateur régulier de la comédie française, associé à plusieurs acteurs connus et à quelques films reconnus, mais sans statut incontournable."
 revue_claude: 2026-11-24
 ---
-![Image de Pierre Salvadori](https://upload.wikimedia.org/wikipedia/commons/d/da/Pierre_Salvadori_Cabourg_2014.jpg)
+![Image de Pierre Salvadori](https://upload.wikimedia.org/wikipedia/commons/8/8b/Pierre_Salvadori_at_TAFFF_2026-4.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/da/Pierre_Salvadori_Cabourg_2014.jpg -->
 
 ###### Questions
 

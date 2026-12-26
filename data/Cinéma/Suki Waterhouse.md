@@ -30,7 +30,8 @@ culture_g_score: 36
 culture_g_justification: "Mannequin et actrice contemporaine encore peu structurante pour les quiz généralistes malgré quelques rôles et relations médiatisées."
 revue_claude: 2026-11-24
 ---
-![Image de Suki Waterhouse](https://upload.wikimedia.org/wikipedia/commons/d/d2/Suki_Waterhouse_%2835450919821%29_%28cropped%29.jpg)
+![Image de Suki Waterhouse](https://upload.wikimedia.org/wikipedia/commons/8/86/Suki_Waterhouse_2015_%28crop%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d2/Suki_Waterhouse_%2835450919821%29_%28cropped%29.jpg -->
 
 ###### Questions
 

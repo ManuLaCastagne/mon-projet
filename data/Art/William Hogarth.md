@@ -32,7 +32,8 @@ identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste britannique important pour la satire sociale, la gravure et l’histoire du droit d’auteur, avec une fréquence quiz modérée."
 ---
-![Image de William Hogarth](https://upload.wikimedia.org/wikipedia/commons/d/d0/William_Hogarth_-_Gin_Lane.jpg)
+![Image de William Hogarth](https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Painter_and_His_Pug_by_William_Hogarth.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d0/William_Hogarth_-_Gin_Lane.jpg -->
 
 ###### Questions
 
