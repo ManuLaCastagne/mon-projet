@@ -42,7 +42,7 @@ Elle est créée le 30 avril 1991 sous la forme d'un groupement européen d'int�
 
 Les quartiers généraux de [[Arte]] se situent à [[Strasbourg]], ce qui est emblématique de la coopération transfrontalière entre la [[France]] et l'[[Allemagne]]. 
 
-Ses programmes viennent à parité de deux pôles, [[Arte France]] et [[Arte Deutschland TV]].
+Ce groupement est composé à parité de deux pôles d'édition de programmes, [[Arte France]] et [[Arte Deutschland TV]], et d'une centrale à Strasbourg.
 
 ###### Archives questions
 

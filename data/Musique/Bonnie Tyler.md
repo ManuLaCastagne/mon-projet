@@ -48,11 +48,11 @@ Quelle chanteuse galloise à la voix rauque, révélée en 1977 par « It's a He
 
 [[Bonnie Tyler]] est une chanteuse galloise renommée pour sa voix rauque distinctive et ses hits internationaux. 
 
-En 1996, sa chanson « Limelight » devient l'hymne de l'équipe d'Allemagne aux [[Jeux olympiques d'été de 1996|Jeux olympiques d'Atlanta]]. 
+En 1996, sa reprise de « Limelight » ([[The Alan Parsons Project]]) devient l'hymne de l'équipe d'Allemagne aux [[Jeux olympiques d'été de 1996|Jeux olympiques d'Atlanta]]. 
 
 L'un de ses titres les plus célèbres, "[[Total Eclipse of the Heart]]", sorti en 1983, a atteint la première place des charts dans plusieurs pays et continue d'être populaire des décennies après sa sortie. 
 
-Le succès de cette chanson lui vaut d'être nommée pour deux [[Grammy Awards]], puis de nouveau pour « Holding Out for a Hero ».
+Le succès de cette chanson lui vaut d'être nommée pour deux [[Grammy Awards]], puis de nouveau pour « Here She Comes », enregistrée en 1984 pour la version de [[Metropolis (film, 1927)|Metropolis]] restaurée par [[Giorgio Moroder]].
 
 ###### Archives questions
 
