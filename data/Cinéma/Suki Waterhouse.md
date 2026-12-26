@@ -13,13 +13,17 @@ indice_1 :
 indice_2 : 
   - connue pour sa relation avec Robert Pattinson
 indice_3 : 
-  - chanteuse et membre du groupe The Hotties
+  - "Album Memoir of a Sparklemuffin"
+indice_3_archive_cm102:
+  - "chanteuse et membre du groupe The Hotties"
 indice_4 : 
   - a joué dans la série Daisy Jones & The Six
 indice_5 : 
   - a commencé sa carrière dans le mannequinat à 16 ans
 indice_6 : 
-  - a une sœur également mannequin nommée Immy Waterhouse
+  - "Égérie de Burberry dès 2013"
+indice_6_archive_cm102:
+  - "a une sœur également mannequin nommée Immy Waterhouse"
 nationalite:
   - "Royaume-Uni"
 metier:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Mannequin et actrice contemporaine encore peu structurante pour les quiz généralistes malgré quelques rôles et relations médiatisées."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Suki Waterhouse](https://upload.wikimedia.org/wikipedia/commons/d/d2/Suki_Waterhouse_%2835450919821%29_%28cropped%29.jpg)
 

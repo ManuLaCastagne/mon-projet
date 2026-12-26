@@ -7,7 +7,9 @@ tags:
 debut: 1947
 fin: 
 indice_1 : 
-  - a animé l'émission Au théâtre ce soir
+  - "Sociétaire de la Comédie-Française"
+indice_1_archive_cm102:
+  - "a animé l'émission Au théâtre ce soir"
 indice_2 : 
   - a été membre du jury de The Best
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - participe à des téléfilms français
 indice_6 : 
-  - a joué dans des adaptations télévisées de pièces de théâtre
+  - "Juste Leblanc, Le Dîner de cons"
+indice_6_archive_cm102:
+  - "a joué dans des adaptations télévisées de pièces de théâtre"
 nationalite:
   - "France"
 metier:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Acteur important du théâtre et du cinéma français, avec une carrière variée mais une fréquence de quiz modérée."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Francis Huster](https://upload.wikimedia.org/wikipedia/commons/9/9b/Salon_du_livre_de_Paris_2011_-_Francis_Huster_-_002.jpg)
 

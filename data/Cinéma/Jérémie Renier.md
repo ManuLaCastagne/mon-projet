@@ -8,9 +8,13 @@ date:
 debut: 1981
 fin: 
 indice_1:
-  - acteur belge
+  - "Magritte 2012 pour Potiche"
+indice_1_archive_cm102:
+  - "acteur belge"
 indice_2:
-  - double prix d'interprétation au Festival de Cannes pour L'Enfant et Le Silence de Lorna
+  - "Les Amants criminels de François Ozon"
+indice_2_archive_cm102:
+  - "double prix d'interprétation au Festival de Cannes pour L'Enfant et Le Silence de Lorna"
 indice_3:
   - collaborateur régulier des frères Dardenne
 indice_4:
@@ -28,6 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Jérémie Renier est reconnu dans le cinéma francophone et pour Cloclo, mais demeure une référence assez spécialisée pour un généraliste."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jérémie Renier](https://upload.wikimedia.org/wikipedia/commons/a/a1/J%C3%A9r%C3%A9mie_Renier_%282020%29.jpg)

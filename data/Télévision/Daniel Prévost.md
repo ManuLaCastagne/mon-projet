@@ -7,7 +7,9 @@ tags:
 debut: 1939
 fin: 
 indice_1 : 
-  - Comédien et humoriste connu pour sa satire
+  - "César 1991 pour Uranus"
+indice_1_archive_cm102:
+  - "Comédien et humoriste connu pour sa satire"
 indice_2 : 
   - rôle récurrent dans Le Petit Rapporteur
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - complice de Pierre Desproges
 indice_6 : 
-  - chroniqueur désopilant en télévision
+  - "Reportage sur le village de Montcuq"
+indice_6_archive_cm102:
+  - "chroniqueur désopilant en télévision"
 nationalite:
   - "France"
 metier:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur et humoriste populaire, exploitable via Le Dîner de cons, la télévision, les sketches et les César."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Daniel Prévost](https://upload.wikimedia.org/wikipedia/commons/e/eb/Daniel_Pr%C3%A9vost_en_octobre_2013%2C_Waterloo.jpg)
 

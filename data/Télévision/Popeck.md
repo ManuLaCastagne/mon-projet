@@ -7,7 +7,9 @@ tags:
 debut: 1936
 fin: 
 indice_1 : 
-  - humoriste français
+  - "Rubinstein dans Le Pianiste"
+indice_1_archive_cm102:
+  - "humoriste français"
 indice_2 : 
   - chapeau melon
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - célèbre sketch La Gare du Nord
 indice_5 : 
-  - style vestimentaire élégant
+  - "Moïshe Schmoll dans Rabbi Jacob"
+indice_5_archive_cm102:
+  - "style vestimentaire élégant"
 indice_6 : 
   - répliques cultes
 questions:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Humoriste français reconnaissable par son personnage de scène et quelques rôles, mais relativement peu fréquent dans les quiz généralistes."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Popeck](https://upload.wikimedia.org/wikipedia/commons/c/c4/Popeck_en_spectacle_au_CCMP_de_Bures_le_26_03_2010.JPG)
 

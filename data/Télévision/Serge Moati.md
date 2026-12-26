@@ -9,7 +9,9 @@ fin:
 indice_1 : 
   - réalisateur de documentaires
 indice_2 : 
-  - émission Ripostes
+  - "Téléfilm Mitterrand à Vichy"
+indice_2_archive_cm102:
+  - "émission Ripostes"
 indice_3 : 
   - ancien directeur des programmes de France 3
 indice_4 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - producteur
 indice_6 : 
-  - adaptation cinématographique de Voyage en barbarie
+  - "Ripostes sur France 5 (1999-2009)"
+indice_6_archive_cm102:
+  - "adaptation cinématographique de Voyage en barbarie"
 questions:
  - De 1999 à 2009, quel journaliste et documentariste a animé l'émission de débats politiques et sociaux intitulée "Ripostes" sur France 5?
 nationalite:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Journaliste et réalisateur lié à l’histoire de la télévision politique française, avec une présence toutefois assez spécialisée dans les quiz."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 ![Image de Serge Moati](https://upload.wikimedia.org/wikipedia/commons/1/15/Salon_du_livre_de_Paris_2011_-_Serge_Moati_-_001bis.jpg)
 

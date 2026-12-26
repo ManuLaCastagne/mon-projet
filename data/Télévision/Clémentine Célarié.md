@@ -7,7 +7,9 @@ tags:
 debut: 1957
 fin: 
 indice_1 : 
-  - Actrice française
+  - "Les Nuits fauves de Cyril Collard"
+indice_1_archive_cm102:
+  - "Actrice française"
 indice_2 : 
   - années 1980
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - participation à Danse avec les stars
 indice_6 : 
-  - mère de trois enfants
+  - "César 1987 pour 37°2 le matin"
+indice_6_archive_cm102:
+  - "mère de trois enfants"
 questions:
  - Quelle actrice, à l'affiche de "Police de caractères" en 2020 sur France 3...
 nationalite:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française reconnue pour plusieurs rôles, mais ses références télévisuelles sont dispersées et rarement incontournables."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Clémentine Célarié](https://upload.wikimedia.org/wikipedia/commons/d/d8/Cl%C3%A9mentine_C%C3%A9lari%C3%A9_Cannes.jpg)
 
