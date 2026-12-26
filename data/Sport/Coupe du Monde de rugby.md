@@ -7,21 +7,22 @@ tags:
 debut: 1987
 fin: 
 indice_1 : 
-  - Nouvelle-Zélande
-indice_2 : 
-  - Webb Ellis
-indice_3 : 
-  - Haka
-indice_4 : 
-  - All Blacks
-indice_5 : 
-  - RWC
-indice_6 : 
   - XV de France
+indice_2 : 
+  - Haka
+indice_3 : 
+  - RWC
+indice_4 : 
+  - Webb Ellis
+indice_5 : 
+  - All Blacks
+indice_6 : 
+  - Nouvelle-Zélande
 questions:
  - Manifestation sportive qui fut envisagée par le journaliste David Lord avant que l'IRB ne décide de ma création en 1985, j'ai été depuis organisée à 9 reprises.
 culture_g_score: 80
 culture_g_justification: "Compétition centrale du rugby international, régulièrement interrogée par ses éditions, vainqueurs, joueurs et moments historiques."
+revue_claude: 2026-12-26
 ---
 
 ![Image de Coupe du Monde de rugby](https://upload.wikimedia.org/wikipedia/commons/6/66/Panneau_Coupe_du_monde_de_rugby_2007.JPG)

@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Flo-Jo est une figure classique de l’athlétisme grâce à ses records mondiaux, ses médailles de 1988 et son surnom célèbre."
+revue_claude: 2026-12-26
 ---
 ![Image de Florence Griffith-Joyner](https://upload.wikimedia.org/wikipedia/commons/8/89/Florence_Griffith_Joyner2.jpg)
 
@@ -35,8 +36,6 @@ culture_g_justification: "Flo-Jo est une figure classique de l’athlétisme gr�
 Quelle athlète a remporté trois médailles d'or et une médaille d'argent aux [[Jeux Olympiques]] de [[Séoul]] en [[1988]] ? 
 
 Quelle sprinteuse américaine a établi le record du monde du 100 mètres femmes en [[1988]], un record toujours inégalé à ce jour ? 
-
-Quel record a été battu par une athlète surnommée [[Flo-Jo]] lors des [[Jeux Olympiques]] de [[Séoul]], lui assurant une place dans l'histoire de l'athlétisme ?
 
 ###### Description
 
@@ -47,3 +46,7 @@ Elle est surtout connue pour ses performances exceptionnelles aux [[Jeux olympiq
 Un fait étonnant à son sujet est qu'elle a initialement pris sa retraite de l'athlétisme en 1986 avant de revenir plus forte que jamais en 1987. 
 
 [[Florence Griffith-Joyner]] a également marqué les esprits par ses tenues audacieuses et colorées ainsi que ses ongles longs et extravagants, devenant une icône de style dans le sport.
+
+###### Archives questions
+
+Quel record a été battu par une athlète surnommée [[Flo-Jo]] lors des [[Jeux Olympiques]] de [[Séoul]], lui assurant une place dans l'histoire de l'athlétisme ? <!-- cm003 archivée 2026-11-23 -->

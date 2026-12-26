@@ -7,21 +7,22 @@ tags:
 debut: 1851
 fin: 
 indice_1 : 
-  - Team New Zealand
-indice_2 : 
   - Luna Rossa Challenge
+indice_2 : 
+  - Team New Zealand
 indice_3 : 
   - Oracle Team USA
 indice_4 : 
-  - Aiguière d'argent
-indice_5 : 
-  - Voile
-indice_6 : 
   - Course transatlantique
+indice_5 : 
+  - Aiguière d'argent
+indice_6 : 
+  - Voile
 questions:
  - En 2007 et 2010, quelle prestigieuse course à la voile a eu lieu à Valence ?
 culture_g_score: 80
 culture_g_justification: "Compétition nautique historique et prestigieuse, exploitable par son ancienneté, ses trophées, ses nations et ses épisodes célèbres."
+revue_claude: 2026-12-26
 ---
 ![Image de Coupe de l'America](https://upload.wikimedia.org/wikipedia/commons/d/d0/Coupe_de_l%27America_2007_-_BMW_Oracle_Racing.jpg)
 

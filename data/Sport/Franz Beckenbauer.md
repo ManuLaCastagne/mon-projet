@@ -7,15 +7,15 @@ tags:
 debut: 1945
 fin: 
 indice_1 : 
-  - Bayern Munich
-indice_2 : 
-  - Coupe du Monde 1974
-indice_3 : 
   - Ballon d'Or 1972
-indice_4 : 
+indice_2 : 
   - Libero
-indice_5 : 
+indice_3 : 
+  - Bayern Munich
+indice_4 : 
   - Allemagne de l'Ouest
+indice_5 : 
+  - Coupe du Monde 1974
 indice_6 : 
   - Kaiser Franz
 questions:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du football allemand, interrogée sur les Coupes du monde, le poste de libéro, le Ballon d'or et ses fonctions dirigeantes."
+revue_claude: 2026-12-26
 ---
 ![Image de Franz Beckenbauer](https://upload.wikimedia.org/wikipedia/commons/f/f1/Placa_Huellas_de_Franz_Beckenbauer_A74277120241123.jpg)
 
