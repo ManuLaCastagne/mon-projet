@@ -11,7 +11,7 @@ fin:
 indice_1 : 
   - modèle et actrice britannique
 indice_2 : 
-  - connue pour sa relation avec Robert Pattinson
+  - "Égérie de Burberry dès 2013"
 indice_3 : 
   - "Album Memoir of a Sparklemuffin"
 indice_3_archive_cm102:
@@ -21,7 +21,7 @@ indice_4 :
 indice_5 : 
   - a commencé sa carrière dans le mannequinat à 16 ans
 indice_6 : 
-  - "Égérie de Burberry dès 2013"
+  - connue pour sa relation avec Robert Pattinson
 indice_6_archive_cm102:
   - "a une sœur également mannequin nommée Immy Waterhouse"
 nationalite:

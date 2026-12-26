@@ -23,7 +23,7 @@ indice_5 :
 indice_6 : 
   - "L'Écume des jours avec Audrey Tautou"
 indice_6_archive_cm102:
-  - "Son prénom est Michel et son nom de famille commence par 'G"
+  - "Son prénom est Michel et son nom de famille commence par 'G'"
 questions:
  - En 2006, à quel cinéaste français, ayant réalisé de nombreux clips, doit-on le film "La Science des rêves" avec Gael...
 nationalite:
