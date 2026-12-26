@@ -40,6 +40,8 @@ Quel journaliste, né à [[Amiens]] en 1950, reçoit des 7 d'or en 1997, 1999, 2
 
 Quel journaliste présente « [[Combien ça coûte ?]] » sur [[TF1]] à partir de 1991 ?
 
+Quel présentateur quitte en décembre 2020 le journal de 13 heures de [[TF1]], où lui succède [[Marie-Sophie Lacarrau]] ? <!-- cm043 enrichissement 2026-12-26 -->
+
 ###### Description
 
 [[Jean-Pierre Pernaut]] était un journaliste et présentateur emblématique de la télévision française, connu principalement pour avoir animé le journal de 13 heures de [[TF1]] de 1988 à 2020. 
@@ -49,6 +51,8 @@ Il a été reconnu pour son style unique, mettant l'accent sur les régions fran
 Un fait étonnant est que [[Jean-Pierre Pernaut]] détient le record du plus long mandat à la tête d'un journal télévisé dans le monde, ayant présenté plus de 7000 éditions au cours de ses 32 années de carrière sur [[TF1]]. 
 
 Il a quitté son poste en décembre 2020, mais reste une figure influente du paysage médiatique français jusqu'à son décès en mars 2022.
+
+Né le 8 avril 1950 à [[Amiens]], il meurt le 2 mars 2022 à Paris. Après son départ du 13 heures, où lui succède [[Marie-Sophie Lacarrau]], il anime sur [[LCI]] l'émission hebdomadaire « Jean-Pierre et vous ». Il était marié depuis 2007 à [[Nathalie Marquay]], [[Miss France 1987]]. <!-- cm043 enrichissement 2026-12-26 -->
 
 ###### Archives questions
 

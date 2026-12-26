@@ -38,6 +38,8 @@ Qui a remporté l'[[Oscar]] de la meilleure actrice en 1955 pour son rôle dans 
 
 Quelle actrice américaine a épousé le prince [[Rainier III]] de [[Monaco]] en avril 1956 pour devenir princesse de [[Monaco]] ?
 
+Quelle actrice [[Alfred Hitchcock]] dirige-t-il dans « [[Le crime était presque parfait (film, 1954)|Le crime était presque parfait]] », « [[Fenêtre sur cour]] » et « [[La Main au collet]] » ? <!-- cm043 enrichissement 2026-12-26 -->
+
 ###### Description
 
 [[Grace Kelly]] est née le 12 novembre 1929 à [[Philadelphie]], aux [[États-Unis]], et est devenue l'une des actrices les plus emblématiques de [[Hollywood]] dans les années 1950.
@@ -47,6 +49,8 @@ Elle a remporté l'[[Oscar]] de la meilleure actrice en 1955 pour son rôle dans
 Un fait étonnant est que [[Grace Kelly]] a détenu le record de l'actrice avec le mariage royal le plus médiatisé de l'histoire lorsqu'elle a épousé le prince [[Rainier III]] de [[Monaco]] en 1956, un événement qui a captivé le monde entier.
 
 Lors de son mariage, elle a signé un contrat qui lui interdisait de revenir à sa carrière d'actrice, devenant ainsi la princesse [[Grace]] de [[Monaco]] jusqu'à sa mort tragique en 1982.
+
+Elle tourne trois films d'[[Alfred Hitchcock]] : « [[Le crime était presque parfait (film, 1954)|Le crime était presque parfait]] », « [[Fenêtre sur cour]] » et « [[La Main au collet]] ». Elle meurt le 14 septembre 1982 des suites d'un accident de voiture survenu la veille sur une route de montagne entre [[La Turbie]] et Monaco. <!-- cm043 enrichissement 2026-12-26 -->
 
 ###### Archives questions
 
