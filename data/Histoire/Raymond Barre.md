@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier ministre et économiste français classique, principalement mobilisé dans les questions sur la Ve République et Giscard."
+revue_claude: 2026-12-26
 ---
 ![Image de Raymond Barre](https://upload.wikimedia.org/wikipedia/commons/1/1c/Alstom_Citadis_302_n%C2%B0807_TCL_Pont_Raymond_Barre_Halle_Tony_Garnier.jpg)
 

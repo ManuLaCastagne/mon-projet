@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier ministre associé au tournant social de 1981 et à François Mitterrand, mais moins transversal que les grandes figures de la Ve République."
+revue_claude: 2026-12-26
 ---
 ![Image de Pierre Mauroy](https://upload.wikimedia.org/wikipedia/commons/b/b1/Villeneuve_d%27Ascq_Construction_du_Grand_Stade_Lille_M%C3%A9tropole_08-04-2012.jpg)
 

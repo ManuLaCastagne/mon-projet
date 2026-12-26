@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Dernier président de la IIIe République, il apparaît dans les questions sur 1939-1940, mais sa notoriété personnelle demeure faible."
+revue_claude: 2026-12-26
 ---
 ![Image de Albert Lebrun](https://upload.wikimedia.org/wikipedia/commons/5/5c/Albert_Lebrun_1937.jpg)
 
