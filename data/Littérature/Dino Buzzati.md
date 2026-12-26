@@ -11,7 +11,7 @@ fin: 1972
 indice_1 : 
   - "Bàrnabo des montagnes (1933)"
 indice_1_archive_cm102:
-  - "- Le Désert des Tartares"
+  - - Le Désert des Tartares
 indice_2 : 
   - écrivain italien
 indice_3 : 

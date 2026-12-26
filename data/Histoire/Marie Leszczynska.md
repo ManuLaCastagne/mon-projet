@@ -11,15 +11,15 @@ indice_1 :
 indice_1_archive_cm102:
   - "fille du roi Stanislas Ier de Pologne"
 indice_2 : 
-  - épouse de Louis XV
-indice_3 : 
-  - reine de France
-indice_4 : 
   - mère de dix enfants
-indice_5 : 
+indice_3 : 
   - installée à Versailles
-indice_6 : 
+indice_4 : 
+  - reine de France
+indice_5 : 
   - "Grand-mère de Louis XVI"
+indice_6 : 
+  - épouse de Louis XV
 indice_6_archive_cm102:
   - "XVIIIe siècle"
 questions:

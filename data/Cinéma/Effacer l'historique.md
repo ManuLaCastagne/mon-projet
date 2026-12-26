@@ -13,7 +13,7 @@ indice_1 :
 indice_2 : 
   - "Prix spécial à la Berlinale"
 indice_2_archive_cm102:
-  - "2020"
+  - 2020
 indice_3 : 
   - satire des géants du numérique
 indice_4 : 
