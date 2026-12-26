@@ -13,4 +13,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Australie]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir et non un exemple -->
+- [[Australie]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir et non un exemple -->

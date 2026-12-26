@@ -33,5 +33,5 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Bièvre]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la rivière d'Île-de-France (source à Guyancourt, confluent à Paris) -->
-- [[La Grenade]] <!-- cm100 écarté 2026-12-27 : État des Petites Antilles, pas en France -->
+- [[Bièvre]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la rivière d'Île-de-France (source à Guyancourt, confluent à Paris) -->
+- [[La Grenade]] <!-- cm100 écarté 2026-12-26 : État des Petites Antilles, pas en France -->

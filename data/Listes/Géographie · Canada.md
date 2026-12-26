@@ -20,4 +20,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Autoroute des Présidents]] <!-- cm100 écarté 2026-12-27 : autoroute française A89 (Lyon-Libourne) -->
+- [[Autoroute des Présidents]] <!-- cm100 écarté 2026-12-26 : autoroute française A89 (Lyon-Libourne) -->

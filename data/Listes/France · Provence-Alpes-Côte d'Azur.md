@@ -36,4 +36,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[La Valette]] <!-- cm100 écarté 2026-12-27 : capitale de Malte -->
+- [[La Valette]] <!-- cm100 écarté 2026-12-26 : capitale de Malte -->

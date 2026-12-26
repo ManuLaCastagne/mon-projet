@@ -40,7 +40,7 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Antennes]] <!-- cm100 écarté 2026-12-27 : partie du corps -->
-- [[Facettes]] <!-- cm100 écarté 2026-12-27 : notion (fiche sans objet précis) -->
-- [[Reine des termites]] <!-- cm100 écarté 2026-12-27 : caste d'une colonie, pas un groupe d'insectes -->
-- [[Ventileuse]] <!-- cm100 écarté 2026-12-27 : fiche sans question, description incohérente (phasme, Vanessa atalanta) -->
+- [[Antennes]] <!-- cm100 écarté 2026-12-26 : partie du corps -->
+- [[Facettes]] <!-- cm100 écarté 2026-12-26 : notion (fiche sans objet précis) -->
+- [[Reine des termites]] <!-- cm100 écarté 2026-12-26 : caste d'une colonie, pas un groupe d'insectes -->
+- [[Ventileuse]] <!-- cm100 écarté 2026-12-26 : fiche sans question, description incohérente (phasme, Vanessa atalanta) -->

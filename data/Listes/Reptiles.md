@@ -24,6 +24,6 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Écailles]] <!-- cm100 écarté 2026-12-27 : partie du corps (et fiche mêlant des papillons de nuit) -->
-- [[Glande de Duvernoy]] <!-- cm100 écarté 2026-12-27 : organe anatomique des serpents, pas un reptile -->
-- [[Serpenteau]] <!-- cm100 écarté 2026-12-27 : vocabulaire : jeune serpent -->
+- [[Écailles]] <!-- cm100 écarté 2026-12-26 : partie du corps (et fiche mêlant des papillons de nuit) -->
+- [[Glande de Duvernoy]] <!-- cm100 écarté 2026-12-26 : organe anatomique des serpents, pas un reptile -->
+- [[Serpenteau]] <!-- cm100 écarté 2026-12-26 : vocabulaire : jeune serpent -->

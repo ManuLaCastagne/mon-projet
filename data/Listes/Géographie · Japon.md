@@ -14,4 +14,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Japon]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->
+- [[Japon]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->

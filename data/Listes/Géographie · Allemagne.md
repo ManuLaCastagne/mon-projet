@@ -11,9 +11,6 @@ date: 2026-12-26
 - [[Forêt-Noire]]
 - [[Hambourg]]
 - [[Leipzig]]
+- [[Mer Baltique]]
 - [[Nuremberg]]
 - [[Tiergarten]]
-
-###### Écartés
-
-- [[Mer Baltique]] <!-- cm100 écarté 2026-12-27 : mer bordée par neuf pays (fiche rattachée à la Suède), pas un lieu allemand -->

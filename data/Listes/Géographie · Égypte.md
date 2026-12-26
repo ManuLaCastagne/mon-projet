@@ -18,4 +18,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Égypte]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->
+- [[Égypte]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->

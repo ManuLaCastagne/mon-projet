@@ -39,4 +39,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Italie]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->
+- [[Italie]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->

@@ -18,6 +18,6 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Chaleurs]] <!-- cm100 écarté 2026-12-27 : notion (cycle sexuel des femelles), pas un animal -->
-- [[Faon]] <!-- cm100 écarté 2026-12-27 : vocabulaire : nom du petit du cerf, pas une espèce -->
-- [[Isard]] <!-- cm100 écarté 2026-12-27 : capriné (sous-famille des Caprinae, comme le chamois), ni antilope ni cervidé -->
+- [[Chaleurs]] <!-- cm100 écarté 2026-12-26 : notion (cycle sexuel des femelles), pas un animal -->
+- [[Faon]] <!-- cm100 écarté 2026-12-26 : vocabulaire : nom du petit du cerf, pas une espèce -->
+- [[Isard]] <!-- cm100 écarté 2026-12-26 : capriné (sous-famille des Caprinae, comme le chamois), ni antilope ni cervidé -->

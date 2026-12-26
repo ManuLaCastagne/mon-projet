@@ -28,4 +28,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Ligne bleue des Vosges]] <!-- cm100 écarté 2026-12-27 : expression (frontière de 1871 vue de France), pas un lieu -->
+- [[Ligne bleue des Vosges]] <!-- cm100 écarté 2026-12-26 : expression (frontière de 1871 vue de France), pas un lieu -->

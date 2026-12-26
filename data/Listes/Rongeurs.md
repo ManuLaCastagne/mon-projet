@@ -23,4 +23,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Daman]] <!-- cm100 écarté 2026-12-27 : pas un rongeur : seul ordre des Hyracoidea (Wikipédia, « Daman ») -->
+- [[Daman]] <!-- cm100 écarté 2026-12-26 : pas un rongeur : seuls représentants actuels de l'ordre des Hyracoidea (Wikipédia, « Daman ») -->

@@ -52,4 +52,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Sioux]] <!-- cm100 écarté 2026-12-27 : peuple, pas un lieu -->
+- [[Sioux]] <!-- cm100 écarté 2026-12-26 : peuple, pas un lieu -->

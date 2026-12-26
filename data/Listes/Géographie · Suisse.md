@@ -13,4 +13,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Berne 1]] <!-- cm100 écarté 2026-12-27 : doublon numéroté de la fiche Berne (même ville déjà dans le tiroir) -->
+- [[Berne 1]] <!-- cm100 écarté 2026-12-26 : doublon numéroté de la fiche Berne (même ville déjà dans le tiroir) -->

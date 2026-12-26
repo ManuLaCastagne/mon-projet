@@ -24,6 +24,6 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Épouillage]] <!-- cm100 écarté 2026-12-27 : comportement, pas un primate -->
-- [[Primates]] <!-- cm100 écarté 2026-12-27 : l'ordre lui-même, nom du tiroir et non un exemple -->
-- [[Toupaye]] <!-- cm100 écarté 2026-12-27 : pas un primate : ordre des Scandentia (Wikipédia, « Tupaiidae ») -->
+- [[Épouillage]] <!-- cm100 écarté 2026-12-26 : comportement, pas un primate -->
+- [[Primates]] <!-- cm100 écarté 2026-12-26 : l'ordre lui-même, nom du tiroir et non un exemple -->
+- [[Toupaye]] <!-- cm100 écarté 2026-12-26 : pas un primate : ordre des Scandentia (Wikipédia, « Tupaiidae ») -->

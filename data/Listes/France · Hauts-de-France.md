@@ -25,4 +25,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Saint-Louis]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la ville du Sénégal -->
+- [[Saint-Louis]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la ville du Sénégal -->

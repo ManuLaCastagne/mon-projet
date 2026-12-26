@@ -39,5 +39,5 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Cardiomyopathie]] <!-- cm100 écarté 2026-12-27 : maladie, pas une race de chien -->
-- [[Crack]] <!-- cm100 écarté 2026-12-27 : fiche sans rapport avec un chien (questions sur un perroquet, un chien, un dauphin ; description d'un cheval de course) -->
+- [[Cardiomyopathie]] <!-- cm100 écarté 2026-12-26 : maladie, pas une race de chien -->
+- [[Crack]] <!-- cm100 écarté 2026-12-26 : fiche sans rapport avec un chien (questions sur un perroquet, un chien, un dauphin ; description d'un cheval de course) -->

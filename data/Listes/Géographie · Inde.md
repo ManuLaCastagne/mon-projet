@@ -15,5 +15,5 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Inde]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->
-- [[Vasco de Gama]] <!-- cm100 écarté 2026-12-27 : personne (navigateur portugais), pas un lieu -->
+- [[Inde]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->
+- [[Vasco de Gama]] <!-- cm100 écarté 2026-12-26 : personne (navigateur portugais), pas un lieu -->

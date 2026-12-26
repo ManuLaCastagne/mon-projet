@@ -28,5 +28,5 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Espagne]] <!-- cm100 écarté 2026-12-27 : le pays lui-même, nom du tiroir -->
-- [[Sierra Nevada]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la chaîne de Californie et du Nevada (États-Unis) -->
+- [[Espagne]] <!-- cm100 écarté 2026-12-26 : le pays lui-même, nom du tiroir -->
+- [[Sierra Nevada]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la chaîne de Californie et du Nevada (États-Unis) -->

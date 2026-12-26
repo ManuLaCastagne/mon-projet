@@ -30,4 +30,4 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Port-Louis]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la capitale de l'île Maurice -->
+- [[Port-Louis]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la capitale de l'île Maurice -->

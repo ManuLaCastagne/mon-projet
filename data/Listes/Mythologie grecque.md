@@ -34,6 +34,7 @@ date: 2026-12-26
 - [[Coré]]
 - [[Crète]]
 - [[Cyclopes]]
+- [[Damoclès]]
 - [[Danaïdes]]
 - [[Daphné]]
 - [[Daphnis]]
@@ -83,6 +84,7 @@ date: 2026-12-26
 - [[Nérée]]
 - [[Niké]]
 - [[Odyssée]]
+- [[Olivier]]
 - [[Olympe]]
 - [[Orphée]]
 - [[Ouranos]]
@@ -125,13 +127,11 @@ date: 2026-12-26
 
 ###### Écartés
 
-- [[Damoclès]] <!-- cm100 écarté 2026-12-27 : courtisan de Denys l'Ancien (anecdote rapportée par Cicéron), pas un personnage mythologique -->
-- [[Hérodote]] <!-- cm100 écarté 2026-12-27 : historien réel -->
-- [[Immortalité]] <!-- cm100 écarté 2026-12-27 : notion (questions sur Gilgamesh et Tithon) -->
-- [[Jeux Olympiques]] <!-- cm100 écarté 2026-12-27 : institution sportive, pas un élément de la mythologie -->
-- [[Jupiter]] <!-- cm100 écarté 2026-12-27 : dieu romain (déjà dans Mythologie romaine) -->
-- [[Justice]] <!-- cm100 écarté 2026-12-27 : la fiche porte sur la déesse romaine Justitia -->
-- [[Olivier]] <!-- cm100 écarté 2026-12-27 : arbre réel, pas un être ni un objet mythologique -->
-- [[Pancrace]] <!-- cm100 écarté 2026-12-27 : sport antique -->
-- [[Périclès]] <!-- cm100 écarté 2026-12-27 : homme d'État réel -->
-- [[Pugilat]] <!-- cm100 écarté 2026-12-27 : sport antique -->
+- [[Hérodote]] <!-- cm100 écarté 2026-12-26 : historien réel -->
+- [[Immortalité]] <!-- cm100 écarté 2026-12-26 : notion (questions sur Gilgamesh et Tithon) -->
+- [[Jeux Olympiques]] <!-- cm100 écarté 2026-12-26 : institution sportive, pas un élément de la mythologie -->
+- [[Jupiter]] <!-- cm100 écarté 2026-12-26 : dieu romain (déjà dans Mythologie romaine) -->
+- [[Justice]] <!-- cm100 écarté 2026-12-26 : la fiche porte sur la déesse romaine Justitia -->
+- [[Pancrace]] <!-- cm100 écarté 2026-12-26 : sport antique -->
+- [[Périclès]] <!-- cm100 écarté 2026-12-26 : homme d'État réel -->
+- [[Pugilat]] <!-- cm100 écarté 2026-12-26 : sport antique -->
