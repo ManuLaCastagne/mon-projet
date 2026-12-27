@@ -14,6 +14,7 @@ indice_5 :
   - convivialité
 indice_6 : 
   - bois
+revue_claude: 2026-12-27
 ---
 
 ![Image de Carnotzet](https://upload.wikimedia.org/wikipedia/commons/f/f4/AKV_Alemannia_Carnotzet_2.JPG)

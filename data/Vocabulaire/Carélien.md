@@ -14,13 +14,12 @@ indice_5 :
   - République de Carélie
 indice_6 : 
   - Lac Ladoga
+revue_claude: 2026-12-27
 ---
 
 ![Image de Carélien](https://upload.wikimedia.org/wikipedia/commons/b/bb/Karelian_unofficial_flag.png)
 
 ###### Questions
-
-Quelle langue régionale est parlée dans l'isthme entre le [[Lac Ladoga]] et le [[Lac Onega]] en [[Finlande]] et en [[Russie]]? 
 
 Quel adjectif désigne ce qui est relatif à la [[Carélie]], une région historique partagée par la [[Finlande]] et la [[Russie]]? 
 
@@ -33,3 +32,7 @@ Historiquement, la Carélie a été un point de rencontre et de conflit entre pl
 Un fait intéressant est que le carélien a inspiré plusieurs œuvres littéraires, notamment le célèbre poème épique finlandais, le [[Kalevala]], compilé par [[Elias Lönnrot]] au XIXe siècle, qui puise largement dans les mythes et chansons traditionnels caréliens. 
 
 Aujourd'hui, la Carélie est partagée entre la [[République de Carélie]] (en [[Russie]]) et la région de [[Carélie du Sud]] en [[Finlande]], chacune célébrant et conservant son propre héritage culturel.
+
+###### Archives questions
+
+Quelle langue régionale est parlée dans l'isthme entre le [[Lac Ladoga]] et le [[Lac Onega]] en [[Finlande]] et en [[Russie]]? <!-- cm003 archivée 2026-11-23 -->

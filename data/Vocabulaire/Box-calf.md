@@ -14,6 +14,7 @@ indice_5 :
   - chaussures
 indice_6 : 
   - tannage
+revue_claude: 2026-12-27
 ---
 
 ![Image de Box-calf](https://upload.wikimedia.org/wikipedia/commons/8/82/A_Derby_of_box_calf_leather_with_brogues.jpg)

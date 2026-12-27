@@ -14,6 +14,7 @@ indice_5 :
   - Formule de volume
 indice_6 : 
   - Archimède
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cubature](https://upload.wikimedia.org/wikipedia/commons/d/d9/Numerical_quadrature_4up.svg)

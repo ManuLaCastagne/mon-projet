@@ -14,6 +14,7 @@ indice_5 :
   - été
 indice_6 : 
   - Afrique du Nord
+revue_claude: 2026-12-27
 ---
 
 ![Image de Chergui](https://upload.wikimedia.org/wikipedia/commons/8/85/Chergui_village_9.jpg)

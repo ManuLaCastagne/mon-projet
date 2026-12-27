@@ -14,6 +14,7 @@ indice_5 :
   - Mutisme
 indice_6 : 
   - État de stupeur
+revue_claude: 2026-12-27
 ---
 
 ![Image de Catatonie](https://upload.wikimedia.org/wikipedia/commons/b/b6/%D0%A1atatonic_stupor3.jpg)

@@ -19,6 +19,7 @@ indice_5 :
   - France
 indice_6 : 
   - économie collaborative
+revue_claude: 2026-12-27
 ---
 
 ![Image de BlaBlaCar](https://upload.wikimedia.org/wikipedia/commons/9/97/BlaBlaCar_Bus_at_Cologne_Bonn_Airport_Bus_Stop.jpg)

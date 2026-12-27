@@ -14,6 +14,7 @@ indice_5 :
   - Tanins
 indice_6 : 
   - Épigallocatéchine gallate (EGCG)
+revue_claude: 2026-12-27
 ---
 
 ![Image de Catéchine](https://upload.wikimedia.org/wikipedia/commons/d/db/Catechin_structure.svg)
