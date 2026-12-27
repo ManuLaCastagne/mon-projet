@@ -29,7 +29,7 @@ culture_g_score: 67
 culture_g_justification: "Œuvre fondatrice du néoréalisme italien, fréquemment citée dans l'histoire du cinéma mais moins connue du grand public."
 revue_claude: 2026-12-15
 ---
-![Image de Rome, ville ouverte](https://upload.wikimedia.org/wikipedia/commons/3/34/Magnani_in_Roma_citt%C3%A0_aperta.jpg)
+![[Pasted image 20261227160557.png]]
 
 ###### Questions
 
@@ -41,7 +41,11 @@ Dans quel film Pina ([[Anna Magnani]]) est-elle abattue par des soldats allemand
 
 ###### Description
 
-[[Rome, ville ouverte]] est un film emblématique réalisé par [[Roberto Rossellini]] en 1945, souvent considéré comme un pilier du néoréalisme italien. Le film est inspiré par des événements réels survenus à Rome pendant l'occupation nazie au cours de la fin de la [[Seconde Guerre mondiale]]. L'actrice [[Anna Magnani]], qui joue l'un des rôles principaux, livre une performance saisissante qui contribue à la renommée du film. [[Rome, ville ouverte]] a remporté le [[Grand Prix du Festival de Cannes]] en 1946, marquant ainsi son importance historique et artistique.
+[[Rome, ville ouverte]] est un film emblématique réalisé par [[Roberto Rossellini]] en 1945, souvent considéré comme un pilier du néoréalisme italien. 
+
+Le film est inspiré par des événements réels survenus à Rome pendant l'occupation nazie au cours de la fin de la [[Seconde Guerre mondiale]]. 
+
+L'actrice [[Anna Magnani]], qui joue l'un des rôles principaux, livre une performance saisissante qui contribue à la renommée du film. [[Rome, ville ouverte]] a remporté le [[Grand Prix du Festival de Cannes]] en 1946, marquant ainsi son importance historique et artistique.
 
 ###### Archives questions
 

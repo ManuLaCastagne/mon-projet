@@ -30,7 +30,7 @@ identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Œuvre de Jean Cocteau utile pour le cinéma français, mais nettement moins fréquente que ses références les plus célèbres."
 ---
-![Image de L'Aigle à deux têtes](https://upload.wikimedia.org/wikipedia/commons/b/bb/Recueil._%22L%27aigle_%C3%A0_deux_t%C3%AAtes%22_de_Jean_Cocteau_-_btv1b10521387k_%28004_of_161%29.jpg)
+![Image de L'Aigle à deux têtes](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Recueil._L%27aigle_%C3%A0_deux_t%C3%AAtes_de_Jean_Cocteau_-_btv1b10521387k_%28088_of_161%29_recadr%C3%A9%2C_exposition_corrig%C3%A9e.jpg/960px-Recueil._L%27aigle_%C3%A0_deux_t%C3%AAtes_de_Jean_Cocteau_-_btv1b10521387k_%28088_of_161%29_recadr%C3%A9%2C_exposition_corrig%C3%A9e.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
 

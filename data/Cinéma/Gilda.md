@@ -29,9 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Classique du film noir lié à Rita Hayworth, à une scène culte, à la musique et à l’âge d’or hollywoodien."
 revue_claude: 2026-12-15
 ---
-
-![Image de Gilda](https://upload.wikimedia.org/wikipedia/commons/d/dd/Gilda_Lousek_by_Annemarie_Heinrich%2C_1963.jpg)
-
+![[Pasted image 20261227160736.png]]
 ###### Questions
 
 Dans quel film noir de 1946 réalisé par [[Charles Vidor]], [[Rita Hayworth]] et [[Glenn Ford]] se retrouvent-ils dans un casino de [[Buenos Aires]] ?

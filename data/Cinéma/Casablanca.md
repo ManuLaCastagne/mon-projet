@@ -29,8 +29,7 @@ culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre universel du cinéma, extrêmement fréquent dans les quiz grâce à Bogart, la Seconde Guerre mondiale, ses répliques, ses Oscars et son histoire."
 revue_claude: 2026-12-27
 ---
-![Image de Casablanca](https://upload.wikimedia.org/wikipedia/commons/6/65/Dar_El-Beida%2C_Fez%2C_Marocco_%28%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%2C_%D9%81%D8%A7%D8%B3%29.jpg)
-
+![[Pasted image 20261227160441.png]]
 ###### Questions
 
 Dans quel film sorti en 1942 peut-on entendre la célèbre réplique « Here’s looking at you, kid » prononcée par [[Humphrey Bogart]] ?

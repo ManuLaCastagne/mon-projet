@@ -29,8 +29,7 @@ culture_g_score: 51
 culture_g_justification: "Œuvre notable du cinéma français sous l'Occupation, intéressante pour Cocteau, le mythe d'Orphée et Jean Marais, mais peu fréquente."
 revue_claude: 2026-12-16
 ---
-![Image de Éternel Retour](https://upload.wikimedia.org/wikipedia/commons/a/a7/S%C3%A9r%C3%A9nit%C3%A9_d%27un_%C3%A9ternel_retour_du_m%C3%AAme.jpg)
-
+![[Pasted image 20261227160508.png]]
 ###### Questions
 
 Dans quel film de 1943 de [[Jean Delannoy]], [[Jean Cocteau]] transpose-t-il à l'époque moderne la légende de [[Tristan et Iseult]] ?
