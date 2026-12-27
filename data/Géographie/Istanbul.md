@@ -27,16 +27,17 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ville mondiale incontournable, riche en angles historiques, religieux, architecturaux, géopolitiques et géographiques entre Europe et Asie."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Istanbul.png]]
 
 ###### Questions
 
-Quelle ville est la seule au monde à s'étendre sur deux continents, [[Europe]] et [[Asie]] ?
+Quelle métropole turque s'étend de part et d'autre du [[Bosphore]], à la fois en Europe et en Asie ?
 
-Quelle ville a été connue historiquement sous les noms de [[Byzance]] et [[Constantinople]] avant de prendre son nom actuel après 1930 ?
+Quelle ville, appelée [[Byzance]] puis [[Constantinople]], a vu son nom actuel officialisé en 1930 ?
 
-Quel était le foyer de la célèbre [[Basilique Sainte-Sophie]], une cathédrale construite initialement en 537 sous l'[[Empire byzantin]] ?
+Dans quelle ville se dresse [[Sainte-Sophie]], basilique achevée en 537 sous l'empereur [[Justinien]] ?
 
 ###### Description
 

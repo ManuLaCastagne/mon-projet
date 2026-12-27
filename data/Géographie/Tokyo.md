@@ -11,28 +11,29 @@ tags:
   - Tokyo
 
 indice_1 : 
-  - Japon
+  - sushi
 indice_2 : 
-  - Shibuya
+  - manga
 indice_3 : 
   - Mont Fuji
 indice_4 : 
-  - Jeux Olympiques 2020
+  - Shibuya
 indice_5 : 
-  - sushi
+  - Jeux Olympiques 2020
 indice_6 : 
-  - manga
+  - Japon
 culture_g_score: 100
 culture_g_justification: "Tokyo est une métropole mondialement incontournable, présente dans des questions de géographie, d’histoire, de culture, d’économie et de sport."
+revue_claude: 2026-12-27
 ---
 ![Image de Tokyo](https://upload.wikimedia.org/wikipedia/commons/a/ab/Soba-Noodles-Deliveryman-Tokyo-1935.png)
 
 ![[Carte_Tokyo.png]]
 ###### Questions
 
-Quelle ville a accueilli les [[Jeux Olympiques]] d'été pour la deuxième fois en 1964, après avoir annulé ceux de 1940 en raison de la [[Seconde Guerre mondiale]] ? 
+Quelle ville a accueilli en 1964 les premiers [[Jeux Olympiques|Jeux olympiques]] organisés en Asie, après avoir dû renoncer à ceux de 1940 ?
 
-Quel lieu a servi de cadre à la première édition du festival de films de [[Godzilla]] en 1954 et continue à être une icône dans la culture populaire au Japon ?
+Quelle ville le monstre [[Godzilla]] dévaste-t-il dans le film d'[[Ishirō Honda]] sorti en 1954 ?
 
 Dans quelle ville peut-on découvrir le croisement piétonnier le plus fréquenté au monde, connu sous le nom de [[Shibuya Crossing]] ?
 

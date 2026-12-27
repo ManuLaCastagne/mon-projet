@@ -9,17 +9,17 @@ tags:
   - Alaska|États-Unis|
 
 indice_1 : 
-  - États-Unis
+  - Toundra
 indice_2 : 
-  - Anchorage
+  - Cercle Arctique
 indice_3 : 
   - Yukon
 indice_4 : 
   - Mont Denali
 indice_5 : 
-  - Toundra
+  - Anchorage
 indice_6 : 
-  - Cercle Arctique
+  - États-Unis
 questions:
  - Quel Etat des Etats-Unis est dominé par le mont McKinley, appelé aujourd'hui mont Denali ?
 pays:
@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "État américain très célèbre, régulièrement associé à l’achat russe, au Denali, à l’Arctique, à l’or et au pétrole."
+revue_claude: 2026-12-27
 ---
 ![Image de Alaska](https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_estatal_Chugach%2C_Alaska%2C_Estados_Unidos%2C_2017-08-22%2C_DD_94.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "État américain très célèbre, régulièrement asso
 
 Quelle région des [[États-Unis d'Amérique]], acquise en 1867, était surnommée la "folie de Seward" avant de révéler ses richesses en or et en pétrole ?
 
-Quel État américain abrite le point culminant d'Amérique du Nord, le [[Denali]] (anciennement connu sous le nom de [[Mont McKinley]]), qui s'élève à 6 190 mètres ?
+Quel État américain abrite le [[Denali]], point culminant de l'Amérique du Nord avec 6 190 mètres ?
 
-Quel territoire a été acheté à l'[[Empire russe]] pour 7,2 millions de dollars, devenant le 49e État des États-Unis en 1959 ?
+Quel territoire devient en 1959 le 49e État des États-Unis ?
 
 ###### Description
 

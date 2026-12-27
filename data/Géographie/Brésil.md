@@ -26,16 +26,17 @@ questions:
  - Dans quel pays le Candomblé vénère-t-il les Orixàs…
 culture_g_score: 100
 culture_g_justification: "Le Brésil est un État majeur et extrêmement transversal, présent dans les quiz par sa géographie, son histoire, sa culture, son sport et son économie."
+revue_claude: 2026-12-27
 ---
 
 ![[Carte_Brésil.png]]
 ###### Questions
 
-Quel pays possède la plus grande partie de la [[forêt amazonienne]], couvrant environ 60 % de son territoire ? <!-- score: 9 -->
+Quel pays abrite environ 60 % de la [[forêt amazonienne]] ?
 
-Dans quel pays a été inaugurée en 2016 la nouvelle salle de concert baptisée "Cidade das Artes" dans la ville de [[Rio de Janeiro]] ?
+Dans quel pays se dresse la statue du [[Christ Rédempteur]], inaugurée en 1931 au sommet du [[Corcovado]] ?
 
-De quel pays provient la noix qui est l'aliment le plus radioactif ?
+Quel pays a donné son nom à une noix qui concentre le radium du sol au point d'être naturellement radioactive ?
 
 Quel pays a déménagé sa capitale de [[Rio de Janeiro]] à [[Brasília]] en 1960 ?
 

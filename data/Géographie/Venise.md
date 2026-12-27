@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Ville mondiale incontournable, exploitable en histoire, art, architecture, tourisme, géographie, commerce et culture italienne."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Venise](https://upload.wikimedia.org/wikipedia/commons/9/9c/Venise_%28Doubs%29_Rues_et_chemins_hdsr_VLux5_L1032803.jpg)
@@ -36,7 +37,7 @@ culture_g_justification: "Ville mondiale incontournable, exploitable en histoire
 ![[Carte_Venise.png]]
 ###### Questions
 
-Dans quelle ville se trouve la région de [[Cannaregio]], où [[Marco Polo]] serait né en 1254 ?
+Dans quelle ville se trouvait, dans le sestiere de [[Cannaregio]], la Casa Polo, maison familiale de [[Marco Polo]] ?
 
 À quelle ville associe-t-on le [[Pont des Soupirs]], construit en 1600 par [[Antonio Contin]] ? <!-- score: 9 -->
 
