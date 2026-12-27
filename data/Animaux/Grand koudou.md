@@ -17,6 +17,7 @@ questions:
   - Quelle est cette antilope du sud et de l'est de l'Afrique dont les cornes spiralées du mâle peuvent atteindre 1,80 m?
 culture_g_score: 40
 culture_g_justification: "Le grand koudou est une antilope spectaculaire, mais il demeure une connaissance de zoologie africaine relativement spécialisée."
+revue_claude: 2026-12-27
 ---
 ![Image de Grand koudou](https://upload.wikimedia.org/wikipedia/commons/d/d5/Tragelaphus_strepsiceros_%E2%99%82_%28head%29.jpg)
 
@@ -24,11 +25,7 @@ culture_g_justification: "Le grand koudou est une antilope spectaculaire, mais i
 
 Quelle est cette antilope du sud et de l'est de l'Afrique dont les cornes spiralées du mâle peuvent atteindre 1,80 m ?
 
-Quel animal, reconnu pour ses longues cornes spiralées, est souvent observé dans les régions boisées d'[[Afrique]] ?
-
-Quel nom porte cet animal d'[[Afrique méridionale]] qui se distingue par ses rayures verticales blanches sur un pelage brun ? <!-- score: 3 -->
-
-Quel animal appartient à la famille des [[Bovidae]] et est réputé pour sa capacité à effectuer des sauts prodigieux pouvant atteindre 3 mètres de haut ?
+Quelle grande antilope africaine porte des cornes divergentes qui s'enroulent en trois spires ?
 
 ###### Description
 
@@ -39,3 +36,11 @@ Il est principalement présent dans les régions boisées de l'[[Afrique austral
 Une caractéristique remarquable est la spirale de ses longues cornes, que les mâles possèdent, pouvant atteindre jusqu'à 1,8 mètre de long, ce qui en fait l'un des plus longs cornus parmi les antilopes. 
 
 Un fait étonnant pour les amateurs de quiz est que le [[Grand koudou]] a une capacité impressionnante à sauter jusqu'à 3 mètres de haut, lui permettant d’échapper rapidement aux prédateurs.
+
+###### Archives questions
+
+Quel animal appartient à la famille des [[Bovidae]] et est réputé pour sa capacité à effectuer des sauts prodigieux pouvant atteindre 3 mètres de haut ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel animal, reconnu pour ses longues cornes spiralées, est souvent observé dans les régions boisées d'[[Afrique]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel nom porte cet animal d'[[Afrique méridionale]] qui se distingue par ses rayures verticales blanches sur un pelage brun ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
