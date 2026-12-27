@@ -14,6 +14,7 @@ indice_5 :
   - Maisons troglodytiques
 indice_6 : 
   - Patrimoine architectural
+revue_claude: 2026-12-27
 ---
 
 

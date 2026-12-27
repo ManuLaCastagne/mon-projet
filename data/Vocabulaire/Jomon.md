@@ -14,6 +14,7 @@ indice_5 :
   - Chasseurs-cueilleurs
 indice_6 : 
   - Art néolithique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jomon](https://upload.wikimedia.org/wikipedia/commons/c/cb/Jomon_Flame_Style_Pottery%2C_3000_BC.jpg)

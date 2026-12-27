@@ -14,6 +14,7 @@ indice_5 :
   - Gloire de Dieu
 indice_6 : 
   - Mystique juive
+revue_claude: 2026-12-27
 ---
 
 ![Image de Shekina](https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Shekinah_Glory_Enters_the_Tabernacle.jpg)

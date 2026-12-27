@@ -14,6 +14,7 @@ indice_5 :
   - Cassandre
 indice_6 : 
   - Diadoques
+revue_claude: 2026-12-27
 ---
 
 ![Image de Diadoque](https://upload.wikimedia.org/wikipedia/commons/1/1f/Diadochi-ar.png)

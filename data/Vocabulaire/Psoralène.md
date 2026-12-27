@@ -14,6 +14,7 @@ indice_5 :
   - Traitement du psoriasis
 indice_6 : 
   - Hyperpigmentation
+revue_claude: 2026-12-27
 ---
 
 ![Image de Psoralène](https://upload.wikimedia.org/wikipedia/commons/e/ee/Psoralene.svg)

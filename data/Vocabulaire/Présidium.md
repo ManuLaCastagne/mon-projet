@@ -14,6 +14,7 @@ indice_5 :
   - Conseil d'administration
 indice_6 : 
   - Table ronde
+revue_claude: 2026-12-27
 ---
 
 ![Image de Présidium](https://upload.wikimedia.org/wikipedia/commons/0/01/Presidium_of_the_Supreme_Soviet._img_02.jpg)

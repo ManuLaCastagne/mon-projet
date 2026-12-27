@@ -14,6 +14,7 @@ indice_5 :
   - Colons français
 indice_6 : 
   - Langue française
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pataouète](https://upload.wikimedia.org/wikipedia/commons/b/be/SantaCruz_oran.jpg)

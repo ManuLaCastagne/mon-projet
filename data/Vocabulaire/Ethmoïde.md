@@ -14,6 +14,7 @@ indice_5 :
   - lame criblée
 indice_6 : 
   - fosse nasale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ethmoïde](https://upload.wikimedia.org/wikipedia/commons/9/9e/Rotation_ethmoid.gif)

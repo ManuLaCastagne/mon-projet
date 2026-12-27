@@ -14,17 +14,14 @@ indice_5 :
   - insecte
 indice_6 : 
   - décomposeur
+revue_claude: 2026-12-27
 ---
 
 ![Image de Géotrupe](https://upload.wikimedia.org/wikipedia/commons/1/1c/Geotrupes_stercorarius.JPG)
 
 ###### Questions
 
-Quel insecte coléoptère est connu pour son rôle clé dans le cycle de décomposition des excréments ?
-
-Quel cousin du [[bousier]] se distingue par sa carapace souvent brillante et métallique dans la famille des [[Scarabéidés]] ?
-
-Quel insecte est reconnu pour creuser des galeries souterraines pour enterrer le fumier animal et servir de nourriture à ses larves ?
+Quel coléoptère coprophage aux reflets bleu métallique, cousin du bousier, creuse des terriers sous les bouses ?
 
 ###### Description
 
@@ -35,3 +32,11 @@ Ce scarabée, souvent comparé au [[Scarabée sacré]] des Égyptiens, se distin
 En France, on peut le rencontrer dans des régions telles que les forêts profondes et les champs ouverts, où il aide à l'aération du sol grâce à ses tunnels. 
 
 Les géotrupes, parmi lesquels on trouve le bien connu [[Geotrupes stercorarius]], sont également étudiés par les entomologistes pour mieux comprendre leur impact sur la biodiversité et l'environnement.
+
+###### Archives questions
+
+Quel insecte coléoptère est connu pour son rôle clé dans le cycle de décomposition des excréments ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel cousin du [[bousier]] se distingue par sa carapace souvent brillante et métallique dans la famille des [[Scarabéidés]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel insecte est reconnu pour creuser des galeries souterraines pour enterrer le fumier animal et servir de nourriture à ses larves ? <!-- cm003 archivée 2026-11-23 -->

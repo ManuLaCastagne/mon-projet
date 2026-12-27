@@ -14,6 +14,7 @@ indice_5 :
   - Ceremonie du lever de drapeau à l'Acropole
 indice_6 : 
   - Tombe du Soldat inconnu à Athènes
+revue_claude: 2026-12-27
 ---
 
 

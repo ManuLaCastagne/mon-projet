@@ -14,6 +14,7 @@ indice_5 :
   - Aldéhyde
 indice_6 : 
   - Parfum
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pipéronal](https://upload.wikimedia.org/wikipedia/commons/1/1c/Piperonal.svg)

@@ -14,6 +14,7 @@ indice_5 :
   - francium
 indice_6 : 
   - René Just Haüy
+revue_claude: 2026-12-27
 ---
 
 
@@ -21,9 +22,7 @@ indice_6 :
 
 ###### Questions
 
-Quel minéral bleu, membre du groupe des feldspathoïdes, a été découvert par [[René Just Haüy]] ? <!-- score: 6 -->
-
-Quel minéral sombre, souvent trouvé dans les volcans alcalins tels que ceux de [[San Carlos]] en [[Arizona]], a été nommé en l'honneur de l'abbé [[René-Just Haüy]] ?
+Quel minéral bleu du groupe des feldspathoïdes doit son nom au minéralogiste [[René Just Haüy]] ?
 
 ###### Description
 
@@ -34,3 +33,9 @@ Elle doit son nom au minéralogiste français [[René Just Haüy]], souvent cons
 Découverte initialement dans les laves volcaniques du Vésuve, en Italie, la haüyne est également présente dans d'autres régions riches en roches volcaniques. 
 
 Outre son intérêt scientifique, la haüyne est également appréciée en joaillerie pour sa belle couleur, bien que son utilisation reste limitée en raison de sa rareté.
+
+###### Archives questions
+
+Quel minéral sombre, souvent trouvé dans les volcans alcalins tels que ceux de [[San Carlos]] en [[Arizona]], a été nommé en l'honneur de l'abbé [[René-Just Haüy]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel minéral bleu, membre du groupe des feldspathoïdes, a été découvert par [[René Just Haüy]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

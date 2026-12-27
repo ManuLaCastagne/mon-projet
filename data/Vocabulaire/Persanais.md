@@ -14,6 +14,7 @@ indice_5 :
   - Perse
 indice_6 : 
   - Farsi
+revue_claude: 2026-12-27
 ---
 
 ![Image de Persanais](https://upload.wikimedia.org/wikipedia/commons/c/ca/OJ_L_210_of_2014_-_LV_Latvian.pdf)
