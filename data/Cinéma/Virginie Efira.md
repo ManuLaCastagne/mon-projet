@@ -31,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice francophone très présente dans le cinéma contemporain, avec des liens exploitables vers Sciamma, Verhoeven, Triet et plusieurs succès récents."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 actualite: 2026
 ---
 ![Image de Virginie Efira](https://upload.wikimedia.org/wikipedia/commons/8/82/Virginie_Efira_Portrait_2023_%281%29.jpg)
@@ -54,7 +54,7 @@ Sa carrière a pris un tournant décisif en 2016 grâce à son rôle dans le fil
 
 En 2021, elle a incarné avec brio la figure religieuse controversée dans "Benedetta", un film signé par le célèbre réalisateur [[Paul Verhoeven]]. Au fil des années, [[Virginie Efira]] a collaboré avec des réalisateurs de renom, tels que [[Catherine Corsini]] et [[Albert Dupontel]], renforçant ainsi sa réputation d'artiste polyvalente et talentueuse.
 
-En 2026, elle reçoit le prix d'interprétation féminine au Festival de Cannes, ex aequo avec Tao Okamoto, pour « Soudain » de [[Ryūsuke Hamaguchi]].
+En 2026, elle reçoit le prix d'interprétation féminine au [[Festival de Cannes]], ex aequo avec Tao Okamoto, pour « Soudain » de [[Ryūsuke Hamaguchi]].
 
 ###### Archives questions
 

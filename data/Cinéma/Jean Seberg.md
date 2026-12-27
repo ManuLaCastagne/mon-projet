@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Icône de la Nouvelle Vague associée à À bout de souffle, à Preminger et à une trajectoire politique et tragique marquante."
+revue_claude: 2026-12-27
 ---
 
 

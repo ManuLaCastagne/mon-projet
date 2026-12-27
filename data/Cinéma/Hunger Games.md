@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Saga populaire facilement interrogée par ses personnages, son univers dystopique, ses acteurs, ses livres et sa musique."
+revue_claude: 2026-12-27
 ---
 ![Image de Hunger Games](https://upload.wikimedia.org/wikipedia/commons/7/79/The_hunger_games.svg)
 

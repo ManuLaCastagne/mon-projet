@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Épisode très identifiable de James Bond, exploitable par la saga, l'espace, Venise et Roger Moore, malgré une importance limitée à la franchise."
+revue_claude: 2026-12-27
 ---
 ![Image de Moonraker](https://upload.wikimedia.org/wikipedia/commons/f/f6/Moonraker_gondola.jpg)
 
