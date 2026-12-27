@@ -24,7 +24,7 @@ identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Actrice française identifiable surtout par quelques comédies et séries, avec une faible fréquence dans les quiz généralistes."
 creation: cm033
-revue_claude: 2026-12-03
+revue_claude: 2026-12-27
 ---
 ![Image de Mélanie Doutey](https://upload.wikimedia.org/wikipedia/commons/7/76/M%C3%A9lanie_Doutey.jpg)
 

@@ -38,6 +38,7 @@ pays:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie française ancienne surtout connue des amateurs du genre, avec une probabilité faible d’être réponse dans un quiz généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de On a volé la cuisse de Jupiter](https://upload.wikimedia.org/wikipedia/commons/d/dd/Les_Travaux_d%E2%80%99Hercule%2C_ou_la_rocambole_de_la_fouterie%2C_1801.djvu)
 
@@ -45,9 +46,9 @@ culture_g_justification: "Comédie française ancienne surtout connue des amateu
 
 Dans quel film français de [[Philippe de Broca]] sorti en 1980 retrouve-t-on les acteurs [[Annie Girardot]] et [[Philippe Noiret]] dans les rôles principaux ?
 
-Dans quelle œuvre cinématographique [[Claude Rich]] joue-t-il le personnage principal de [[Antoine Lemercier]] au début des années 1980 ?
+Dans quel film de 1980 [[Francis Perrin (acteur)|Francis Perrin]] joue-t-il Charles-Hubert Pochet, jeune archéologue accusé de meurtre ?
 
-Quel film aborde une aventure rocambolesque mêlant mystère et humour sur une possible découverte archéologique en [[Grèce]] dans un long métrage de 1980 ?
+Quel film de 1980 tourne autour du vol d'un fragment de statue d'Aphrodite découvert en Grèce par un jeune archéologue ?
 
 ###### Description
 

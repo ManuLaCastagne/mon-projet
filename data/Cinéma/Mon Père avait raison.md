@@ -24,16 +24,15 @@ questions:
  - En 2007, dans quelle célèbre pièce de Sacha Guitry, mise en scène par Bernard Murat, donne-t-il la réplique à son fils, Alexandre?
 culture_g_score: 31
 culture_g_justification: "Œuvre de Sacha Guitry intéressante pour le théâtre et le cinéma français, mais trop spécifique pour constituer une priorité d’apprentissage."
+revue_claude: 2026-12-27
 ---
 ![Image de Mon Père avait raison](https://upload.wikimedia.org/wikipedia/commons/0/09/Les_ombres_chinoises_de_mon_p%C3%A8re_%28IA_lesombreschinois00eude%29.pdf)
 
 ###### Questions
 
-Quel film réalisé par [[Sacha Guitry]] en 1936 met en scène les relations familiales complexes et est basé sur une pièce qu'il a écrite lui-même ?
+Quel film de 1936 [[Sacha Guitry]] tire-t-il de sa propre pièce, créée en 1919 au [[Théâtre de la Porte-Saint-Martin]] ?
 
-Quel film de [[Sacha Guitry]] met en avant des répliques célèbres qui continuent d’influencer le théâtre français depuis sa sortie en 1936 ?
-
-Dans quel film les talents de metteur en scène et d'acteur de [[Sacha Guitry]] se conjuguent-ils pour la première fois au cinéma en 1936, reflétant ses propres relations avec son père ?
+Dans quel film de 1936 [[Sacha Guitry]] joue-t-il Charles Bellanger, avec [[Jacqueline Delubac]] dans le rôle de Loulou ?
 
 ###### Description
 

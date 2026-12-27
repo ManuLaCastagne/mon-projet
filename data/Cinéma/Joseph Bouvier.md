@@ -21,6 +21,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Personnage central du Juge et l'Assassin, rôle qui vaut un César à Michel Galabru ; utile pour Bertrand Tavernier et l'affaire Vacher."
 creation: cm033
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

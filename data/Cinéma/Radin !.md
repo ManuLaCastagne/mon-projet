@@ -27,13 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Comédie française récente surtout identifiable par Dany Boon et son thème de l’avarice, avec une portée quiz assez limitée."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227163815.png]]
 ###### Questions
 
 Quel film français sorti en 2016, réalisé par [[Fred Cavayé]], met en scène [[Dany Boon]] dans le rôle principal d'un homme extrêmement avare ?
 
-Dans quelle comédie de 2016 peut-on voir le personnage principal aller jusqu'à cacher de l'argent dans des endroits improbables pour éviter de dépenser un centime ? <!-- score: 7 -->
+Dans quelle comédie de 2016 un violoniste, prêt à tout pour ne rien dépenser, découvre-t-il l'existence d'une fille dont il ignorait tout ?
 
 Quel film met en vedette [[Laurence Arné]] et [[Noémie Schmidt]] face à un personnage principal obsédé par l'idée de ne surtout jamais rien payer ?
 

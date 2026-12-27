@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie française connue des amateurs de cinéma, mais rarement mobilisée dans les quiz généralistes au-delà de son titre et de sa distribution."
+revue_claude: 2026-12-27
 ---
 ![Image de La Bûche](https://upload.wikimedia.org/wikipedia/commons/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Comédie française connue des amateurs de cinéma, ma
 
 Quel film français réalisé par [[Danièle Thompson]] et sorti en 1999 raconte les péripéties d'une famille éclatée par des secrets révélés lors des fêtes de fin d'année ?
 
-Quel long-métrage, avec [[Sabine Azéma]] et [[Emmanuelle Béart]] au casting, réunit plusieurs générations de femmes autour de préparatifs de Noël chaotiques ?
+Dans quel film de 1999 [[Sabine Azéma]], [[Emmanuelle Béart]] et [[Charlotte Gainsbourg]] jouent-elles trois sœurs réunies pour le réveillon de Noël ?
 
-Quelle comédie dramatique tourne autour des relations familiales compliquées et de la recherche des vérités cachées, se déroulant durant les festivités de Noël ?
+Pour quel film [[Charlotte Gainsbourg]] reçoit-elle en 2000 le César de la meilleure actrice dans un second rôle ?
 
 ###### Description
 

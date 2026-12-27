@@ -24,16 +24,17 @@ questions:
  - En 1995, dans quel western de Sam Raimi, avec Sharon Stone et Gene Hackman, incarne-t-il le Kid?
 culture_g_score: 23
 culture_g_justification: "Le sujet semble renvoyer à un ancien jeu télévisé peu connu, avec une faible fréquence et peu de réutilisations."
+revue_claude: 2026-12-27
 ---
 ![Image de Mort ou Vif](https://upload.wikimedia.org/wikipedia/commons/7/76/Recueil._%22Mort_ou_vif%22_de_Max_R%C3%A9gnier_-_btv1b10524650c_%2802_of_36%29.jpg)
 
 ###### Questions
 
-Dans quel jeu télévisé d'[[Arthur]] diffusé sur [[TF1]] en 2008, les candidats devaient-ils répondre sur des films pour éviter de tomber dans un trou ?
+Dans quel western de 1995 [[Russell Crowe]] joue-t-il le pistolero Cort ?
 
 Quel western de 1995 réalisé par [[Sam Raimi]] mettait en scène une compétition de duels avec [[Sharon Stone]], [[Gene Hackman]] et [[Leonardo DiCaprio]] ?
 
-Quel album de [[Jon Bon Jovi]], publié en 1990, a inspiré le titre d'une célèbre émission de cinéma sur [[Canal+]] ?
+Dans quel western, en 1881, la ville de Redemption organise-t-elle chaque année un concours de duels au revolver que son maître tyrannique, Herod, a toujours remporté ?
 
 ###### Description
 

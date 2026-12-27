@@ -37,11 +37,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel film, co-réalisé par [[Benoît Delépine]] et [[Gustave Kervern]] en 2020, traite des déboires contemporains liés à la technologie et à la vie numérique ?
+Dans quel film de [[Benoît Delépine]] et [[Gustave Kervern]], sorti en 2020, trois voisins d'un lotissement des Hauts-de-France partent-ils en guerre contre les géants d'internet ?
 
-Dans quel film trois voisins décident-ils de lutter contre l'intrusion de la technologie dans leur vie privée avec une approche hilarante et satirique, projet présenté au [[Festival de Berlin]] en 2020 ?
+Quel film avec [[Blanche Gardin]], [[Denis Podalydès]] et [[Corinne Masiero]] reçoit à la [[Berlinale 2020]] un Ours d'argent spécial pour le 70e anniversaire du festival ?
 
-Quel film, dont le titre évoque une action informatique, a remporté le [[Prix du public]] à l'[[Alpe d'Huez]] en 2020 et critique la société moderne à travers des personnages hauts en couleur et excentriques ?
+Dans quel film de 2020 le [[Louvre-Lens]] sert-il de décor aux scènes censées se dérouler dans un centre de données ?
 
 ###### Description
 

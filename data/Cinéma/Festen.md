@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Film d'auteur marquant, premier film du mouvement Dogme95, primé à Cannes ; connu des cinéphiles."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

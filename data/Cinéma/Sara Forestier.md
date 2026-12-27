@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice césarisée et associée à L'Esquive et au Nom des gens, mais encore relativement secondaire dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Sara Forestier](https://upload.wikimedia.org/wikipedia/commons/9/96/Sara_Forestier_Cannes_2013.jpg)
 
 ###### Questions
 
-Qui a joué le personnage principal dans le film [[L'Esquive]] réalisé par [[Abdellatif Kechiche]] en 2003 ?
+Quelle actrice joue Lydia dans « [[L'Esquive]] » d'[[Abdellatif Kechiche]], rôle qui lui vaut le [[César du meilleur espoir féminin]] en 2005 ?
 
 ###### Description
 

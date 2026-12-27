@@ -24,16 +24,17 @@ questions:
  - En 2014, quel film policier avec Vincent Lindon porte un titre reprenant une locution latine signifiant par ma faute?
 culture_g_score: 39
 culture_g_justification: "Thriller français identifiable mais peu marquant et offrant très peu d’angles de questions indépendants."
+revue_claude: 2026-12-27
 ---
 ![Image de Mea Culpa](https://upload.wikimedia.org/wikipedia/commons/1/15/Manifesto_Mea_culpa_Summer_Tour.jpg)
 
 ###### Questions
 
-Dans quel film de [[Fred Cavayé]] sorti en 2014 pouvez-vous voir [[Vincent Lindon]] dans le rôle de Simon, un ancien policier reprenant du service?
+Dans quel film de [[Fred Cavayé]] sorti en 2014 [[Vincent Lindon]] joue-t-il Simon, ancien policier devenu convoyeur de fonds ?
 
 Quel film français, coécrit par [[Guillaume Lemans]] et sorti en 2014, combine les genres du thriller et de l'action avec une intrigue autour d'un accident de la route?
 
-Dans quel long métrage l'acteur [[Gilles Lellouche]] incarne-t-il un personnage impliqué dans une histoire de vengeance après un drame familial, ce film ayant reçu une sortie en salles en 2014?
+Dans quel film [[Gilles Lellouche]] joue-t-il Franck, policier toulonnais qui protège le fils de son ancien coéquipier, témoin d'un règlement de comptes lors d'une corrida ?
 
 ###### Description
 
