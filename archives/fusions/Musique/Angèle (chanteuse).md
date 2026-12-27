@@ -41,9 +41,3 @@ Angèle est une chanteuse belge, née le 3 décembre 1995 à [[Uccle]].
 Issue d'une famille d'artistes, elle est la fille de Marka, un chanteur, et de Laurence, une humoriste, tandis que son frère est le rappeur [[Roméo Elvis]].
 
 Son premier album, "Brol", sorti en 2018, a connu un succès immédiat, notamment grâce à son titre phare "Balance ton quoi", qui aborde la question du féminisme avec audace et humour.
-
-###### Archives questions
-
-Quel artiste belge a remporté 3 [[Victoire de la musique]] en 2020 pour son album "Brol"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la famille [[Van Laeken]] a connu un succès international avec la chanson "[[Tout oublier]]" en 2018? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,7 +45,3 @@ Né en 1928, il a publié plus de 44 romans et environ 121 nouvelles, une proues
 Un fait étonnant est que, bien que [[Blade Runner]], un des films les plus emblématiques de la science-fiction, soit basé sur son roman « [[Do Androids Dream of Electric Sheep?]] », sorti en 1968, [[Philip K. Dick]] n'a jamais pu voir l'adaptation cinématographique terminée, car il est mort en 1982, quelques mois avant la sortie du film. 
 
 Peu de gens savent que parmi ses nombreuses distinctions posthumes, il a reçu un [[Prix Hugo]], l'équivalent d'un Oscar pour la science-fiction, consacrant son influence durable dans le domaine.
-
-###### Archives questions
-
-Quel écrivain américain a reçu à titre posthume le prix [[Hugo]] en 1963 pour son roman [[Le Maître du Haut Château]] imaginant une uchronie où les [[Forces de l'Axe]] ont gagné la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

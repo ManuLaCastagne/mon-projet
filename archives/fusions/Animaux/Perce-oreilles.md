@@ -36,11 +36,3 @@ On les trouve principalement en [[Europe]], mais ils sont aussi répandus en [[A
 Les perce-oreilles sont souvent associés à des mythes culturels selon lesquels ils pénétreraient dans les oreilles des humains pour creuser jusqu'au cerveau, bien que cela soit totalement infondé.
 
 Fait étonnant : contrairement à de nombreux insectes, les perce-oreilles présentent un exemple rare de soin maternel en insectologie, où les femelles protègent et nourrissent leurs jeunes jusqu'à leur maturité.
-
-###### Archives questions
-
-Quel animal, souvent associé à des croyances erronées sur son attirance pour les oreilles humaines, est en réalité un prédateur utile dans les jardins pour lutter contre les nuisibles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte, connu depuis 1758 sous le nom scientifique [[Forficula auricularia]], a la capacité surprenante de régénérer les parties de ses antennes perdues ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte, dont l'activité nocturne a été étudiée pour la première fois en 1978, joue un rôle important dans l'écosystème en se nourrissant de matières en décomposition et de petits insectes nuisibles ? <!-- cm003 archivée 2026-11-23 -->
