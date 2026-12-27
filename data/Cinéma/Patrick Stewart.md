@@ -31,6 +31,7 @@ creation: cm080
 actualite: 2026
 revue_claude: 2026-12-27
 ---
+![Image de Patrick Stewart](https://upload.wikimedia.org/wikipedia/commons/8/87/Patrick_Stewart_by_Gage_Skidmore_2.jpg)
 
 ###### Questions
 

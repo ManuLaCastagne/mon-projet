@@ -28,8 +28,9 @@ identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisateur français associé à quelques comédies et classiques populaires, mais moins fréquemment interrogé que les grands cinéastes nationaux."
 creation: cm033
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
+![Image de Édouard Molinaro](https://upload.wikimedia.org/wikipedia/commons/1/12/Edouard_Molinaro_en_2002_sur_le_tournage_de_%22un_homme_par_hasard%22.jpg)
 
 ###### Questions
 

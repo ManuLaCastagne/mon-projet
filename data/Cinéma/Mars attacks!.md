@@ -5,6 +5,7 @@ tags:
 date: 1997
 culture_g_score: 55
 culture_g_justification: "Comédie de Tim Burton reconnaissable, mais dont les possibilités de questions restent assez limitées."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

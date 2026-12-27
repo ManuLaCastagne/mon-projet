@@ -27,9 +27,10 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Louis XII permet d’aborder les guerres d’Italie, Anne de Bretagne, la Bretagne et la monarchie française de la Renaissance."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
-![Image de Louis XII](https://upload.wikimedia.org/wikipedia/commons/d/db/Voyage_G%C3%AAnes_Marot_Louis_XII.jpg)
+![Image de Louis XII](https://upload.wikimedia.org/wikipedia/commons/1/13/Louis-xii-roi-de-france.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/db/Voyage_G%C3%AAnes_Marot_Louis_XII.jpg -->
 
 ###### Questions
 

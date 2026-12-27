@@ -24,8 +24,9 @@ culture_g_score: 40
 culture_g_justification: "Prix Nobel de la paix 2026, figure du droit international."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
+![Image de Navanethem Pillay](https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg)
 
 ###### Questions
 

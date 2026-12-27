@@ -20,9 +20,10 @@ indice_6 :
   - tournoi fatal
 culture_g_score: 68
 culture_g_justification: "Roi de France de la Renaissance, surtout retenu pour son duel fatal, ses guerres contre les Habsbourg et son règne entre François Ier et les guerres de Religion."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
-![Image de Henri II](https://upload.wikimedia.org/wikipedia/commons/b/be/Henri_II_et_Catherine_de_M%C3%A9dicis_edit.JPG)
+![Image de Henri II](https://upload.wikimedia.org/wikipedia/commons/9/9a/Henri_d%27Orl%C3%A9ans%2C_duc_de_Longueville_-_Mus%C3%A9e_Cond%C3%A9.jpeg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/be/Henri_II_et_Catherine_de_M%C3%A9dicis_edit.JPG -->
 
 ###### Questions
 

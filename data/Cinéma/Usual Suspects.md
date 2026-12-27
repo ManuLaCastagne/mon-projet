@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Thriller culte des années 1990, célèbre pour son retournement final et le personnage de Keyser Söze."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

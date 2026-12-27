@@ -27,15 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Comédie française populaire et identifiable, mais d’importance culturelle et de fréquence quiz relativement modestes."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261004162756.png]]
 ###### Questions
 
-Dans quel film [[Philippe Lacheau]] fait-il sa première apparition en tant que réalisateur en 2014 ?  
+Quelle comédie de 2014, tournée en grande partie en found footage, marque les débuts de [[Philippe Lacheau]] à la réalisation avec Nicolas Benamou ?
 
-Quelle comédie française a été inspirée par des événements réels vécus par [[Philippe Lacheau]] alors qu'il travaillait dans une entreprise de garde d'enfants ?
-
-Quel film sorti en 2014 a remporté un [[Grand Prix du Jury]] au [[Festival de l'Alpe d'Huez]] ?
+Quel film remporte en 2014 le prix spécial du jury et le prix du public au [[Festival de l'Alpe d'Huez]] ?
 
 ###### Description
 

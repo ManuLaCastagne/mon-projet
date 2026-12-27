@@ -10,6 +10,7 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film singulier de Quentin Dupieux et Jean Dujardin, intéressant pour le cinéma contemporain mais encore trop niche pour être prioritaire."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

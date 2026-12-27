@@ -24,7 +24,7 @@ indice_6:
 questions: []
 culture_g_score: 60
 culture_g_justification: "Film français de genre identifiable par Depardieu, Pitof, les effets numériques et la figure historique de Vidocq, mais à fréquence modérée."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Vidocq (film)](https://upload.wikimedia.org/wikipedia/commons/f/f0/Eug%C3%A8ne-Fran%C3%A7ois_Vidocq.jpg)
 

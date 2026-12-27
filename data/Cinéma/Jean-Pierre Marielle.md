@@ -27,12 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur français très estimé et associé à quelques rôles cultes, mais rarement au centre des questions généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean-Pierre Marielle](https://upload.wikimedia.org/wikipedia/commons/8/82/Salon_du_livre_de_Paris_2011_-_Jean-Pierre_Marielle.jpg)
 
 ###### Questions
 
-Qui prononce la célèbre réplique sur sa passion pour [[la peinture]] et les femmes dans "Les Galettes de Pont-Aven" ?
+Quel acteur joue Henri Serin, représentant en parapluies de Saumur qui quitte tout pour peindre, dans « [[Les Galettes de Pont-Aven]] » (1975) ?
 ###### Description
 
 [[Jean-Pierre Marielle]] est un acteur français né en 1932 à [[Dijon]], connu pour sa voix grave et son charisme unique, qui lui ont permis de s'imposer dans le cinéma français. 

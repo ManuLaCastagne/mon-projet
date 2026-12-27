@@ -25,18 +25,17 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française connue, exploitable via son casting, ses récompenses et ses thèmes de société, mais de portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Pédale douce](https://upload.wikimedia.org/wikipedia/commons/a/a3/What_a_drag_DVIDS456908.jpg)
 
 ###### Questions
 
-En 1996, dans quelle comédie de Gabriel Aghion, Patrick Timsit incarne-t-il un homme d'affaires qui, le soir, fréquente une boîte de nuit gay ?
+Dans quelle comédie de 1996 [[Patrick Timsit]] joue-t-il Adrien, un homosexuel qui fait passer son amie Éva pour son épouse afin de décrocher un contrat ?
 
-Quel film français de [[Gabriel Aghion]], sorti en 1996, met en scène un personnage principal qui se révèle être [[drag queen]] dans sa vie privée ?
+Quel film français de [[Gabriel Aghion]], sorti en 1996, montre [[Richard Berry]] en banquier hostile aux homosexuels qui s'éprend de la gérante d'un restaurant gay ?
 
-Quelle comédie a remporté le César du Meilleur Acteur pour [[Patrick Timsit]] en 1997, bien que ce dernier ait initialement refusé le rôle ?
-
-Quel long-métrage traite de la découverte par un homme de l'homosexualité de son compagnon après la réception d'un coup de fil inattendu, et a contribué à lancer la carrière de [[Fanny Ardant]] au cinéma ?
+Pour quelle comédie [[Fanny Ardant]] a-t-elle reçu le [[César de la meilleure actrice]] en 1997 dans le rôle d'Éva ?
 
 ###### Description
 

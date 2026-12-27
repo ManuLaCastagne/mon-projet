@@ -26,15 +26,16 @@ questions:
  - Dans quel pays d'Amérique l'ancêtre sauvage du maïs a-t-il été domestiqué il y a 9 000 ans dans la Sierra Madre del Sur ?
 culture_g_score: 100
 culture_g_justification: "Grand pays incontournable des Amériques, très rentable en histoire, géographie, civilisations, culture et actualité."
+revue_claude: 2026-12-27
 ---
 ![Image de Mexique](https://upload.wikimedia.org/wikipedia/commons/6/69/Iglesia_de_san_francisco_300_dpi.jpg)
 
 ![[Carte_Mexique.png]]
 ###### Questions
 
-Dans quel pays se trouve la ville de [[Mexico]], l'une des plus grandes métropoles au monde, avec une population estimée à 21 millions d'habitants en 2021 ?
+Quel pays a cédé aux États-Unis la Haute-Californie et d'autres territoires du Sud-Ouest par le [[traité de Guadalupe Hidalgo]] en 1848 ?
 
-Quel pays a célébré l'ouverture de la première section de son [[métro]] en 1969, dans la capitale qui porte le même nom que le pays ?
+Quel pays a inauguré en 1969 la première ligne du [[métro de Mexico]] ?
 
 Dans quel pays la [[Pyramide de Chichén Itzá]], l'une des sept nouvelles merveilles du monde, est-elle située ?
 

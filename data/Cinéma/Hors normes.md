@@ -27,11 +27,12 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français contemporain identifiable par son thème de l’autisme, mais encore peu récurrent dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227165705.png]]
 ###### Questions
 
-Dans quel film de 2019, réalisé par [[Éric Toledano]] et [[Olivier Nakache]], Bruno et Malik dirigent une association pour les enfants autistes ?
+Dans quel film de 2019, réalisé par [[Éric Toledano]] et [[Olivier Nakache]], Bruno et Malik dirigent-ils des associations pour jeunes autistes ?
 
 ###### Description
 

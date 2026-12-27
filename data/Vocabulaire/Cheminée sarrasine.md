@@ -1,4 +1,3 @@
 ###### Questions 
 
-A quel adjectif évoquant le nom donné au [[Moyen-Âge]] par les occidentaux aux musulman qualifie le type de cheminée propre à la demeure rurale en [[Bresse]] ?
-
+Quel ouvrage typique des fermes de la [[Bresse]], surmonté d'une croix et rappelant un minaret ou un petit clocher, évacue la fumée d'un foyer central ?

@@ -30,9 +30,10 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur de Cyrano de Bergerac et du Hussard sur le toit, important pour le cinéma français mais à angles limités."
-revue_claude: 2026-12-15
+revue_claude: 2026-12-27
 ---
-![Image de Jean-Paul Rappeneau](https://upload.wikimedia.org/wikipedia/commons/f/ff/Jean-Paul_Rappeneau_2022.jpg)
+![Image de Jean-Paul Rappeneau](https://upload.wikimedia.org/wikipedia/commons/d/d3/FilleCh%C3%A9-2274_04.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/ff/Jean-Paul_Rappeneau_2022.jpg -->
 
 ###### Questions
 

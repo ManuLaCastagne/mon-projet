@@ -17,7 +17,8 @@ culture_g_score: 32
 culture_g_justification: "Race canine française assez spécialisée, rencontrée surtout dans des questions sur les chiens de chasse."
 revue_claude: 2026-12-27
 ---
-![Image de Barbet](https://upload.wikimedia.org/wikipedia/commons/6/61/Lineated_barbet_%28Psilopogon_lineatus%29%2C_Bangladesh.jpg)
+![Image de Barbet](https://upload.wikimedia.org/wikipedia/commons/c/cf/Chien_de_race_Barbet.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/61/Lineated_barbet_%28Psilopogon_lineatus%29%2C_Bangladesh.jpg -->
 
 ###### Questions
 

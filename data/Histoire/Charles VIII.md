@@ -20,9 +20,10 @@ indice_6 :
   - Roi de France
 culture_g_score: 60
 culture_g_justification: "Roi associé au déclenchement des guerres d’Italie et à une mort insolite, mais moins incontournable que d’autres Valois."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
-![Image de Charles VIII](https://upload.wikimedia.org/wikipedia/commons/3/33/Tomb_of_the_children_of_Charles_VIII_Tours_2.jpg)
+![Image de Charles VIII](https://upload.wikimedia.org/wikipedia/commons/b/b4/Charles_VIII_Ecole_Francaise_16th_century_Musee_de_Conde_Chantilly.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/33/Tomb_of_the_children_of_Charles_VIII_Tours_2.jpg -->
 
 ###### Questions
 

@@ -9,17 +9,17 @@ date:
 debut: 1991
 fin: 
 indice_1 : 
-  - Almodóvar
+  - années 90
 indice_2 : 
-  - Victoria Abril
+  - séduction
 indice_3 : 
   - fétichisme
 indice_4 : 
   - Espagne
 indice_5 : 
-  - séduction
+  - Victoria Abril
 indice_6 : 
-  - années 90
+  - Almodóvar
 questions:
  - En 1991, dans quel film de Pedro Almodovar, Victoria Abril joue-t-elle une présentatrice de journal télévisé?
 pays:
@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film reconnu de Pedro Almodóvar, utile pour le cinéma espagnol et ses acteurs, mais moins incontournable que ses œuvres les plus célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Talons aiguilles](https://upload.wikimedia.org/wikipedia/commons/5/5f/1952_ad_for_stiletto_heels.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Film reconnu de Pedro Almodóvar, utile pour le ciném
 
 Dans quel film de [[Pedro Almodóvar]], sorti en 1991, les rapports conflictuels entre une mère et sa fille sont explorés sur fond de mélodrame ?  
 
-Quel long métrage espagnol a révélé à l'international l'actrice [[Victoria Abril]] grâce à son rôle en 1991 ?  
+Quel film de 1991, avec [[Victoria Abril]] et [[Marisa Paredes]], remporte le [[César du meilleur film]] étranger en 1993 ?
 
-Quel film associe toutes les significations de la chanson "[[Un Año de Amor]]", interprétée par [[Luz Casal]] sur sa bande originale ?
+Dans quel film [[Luz Casal]] prête-t-elle sa voix chantée à la chanteuse Becky del Páramo pour « Un año de amor », adaptation d'une chanson de [[Nino Ferrer]] ?
 
 ###### Description
 

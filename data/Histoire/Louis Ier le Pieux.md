@@ -20,9 +20,10 @@ indice_6 :
   - Père de Louis le Germanique
 culture_g_score: 67
 culture_g_justification: "Louis le Pieux est important pour la succession de Charlemagne et les divisions carolingiennes, mais reste moins connu du grand public."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-27
 ---
-![Image de Louis Ier le Pieux](https://upload.wikimedia.org/wikipedia/commons/c/ce/Louis_Ier_le_Pieux.gif)
+![Image de Louis Ier le Pieux](https://upload.wikimedia.org/wikipedia/commons/a/a2/Jean-Joseph_Dassy_%281796-1865%29_-_Louis_Ier_dit_le_Pieux_%28778-840%29%2C_empereur_d%27Occident.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/ce/Louis_Ier_le_Pieux.gif -->
 
 ###### Questions
 

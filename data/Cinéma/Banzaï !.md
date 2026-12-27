@@ -28,6 +28,7 @@ questions:
   - En 1983, dans quel film Coluche incarne-t-il un employé de la société Planète Assistance ?
 culture_g_score: 44
 culture_g_justification: "Comédie française populaire liée à Coluche et Claude Zidi, mais offrant peu d'angles réellement prioritaires."
+revue_claude: 2026-12-27
 ---
 ![Image de Banzaï !](https://upload.wikimedia.org/wikipedia/en/2/20/Banzai.jpg)
 
@@ -47,9 +48,9 @@ Le film "[[Banzaï !]]", sorti en 1983, est une comédie française réalisée p
 
 Quel film français de 1983, réalisé par [[Claude Zidi]], met en scène [[Coluche]] dans le rôle principal ?
 
-Quel film voit [[Coluche]] s'embarquer dans une course folle autour du monde à la recherche d'un ami dans le besoin ?
+Dans quel film [[Coluche]] joue-t-il Michel Bernardin, employé de Planète Assistance qui a la phobie de l'avion ?
 
-Quelle comédie française raconte les péripéties d'un héros maladroit qui veut aider un ami avec des problèmes financiers internationaux ?
+Dans quelle comédie de 1983 Isabelle, hôtesse de l'air jouée par [[Valérie Mairesse]], croise-t-elle par hasard son fiancé à Hong Kong ?
 
 ###### Description
 

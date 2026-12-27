@@ -23,9 +23,10 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Roi majeur de l’histoire capétienne, associé à Bouvines, Jean sans Terre, la monarchie centralisée et la troisième croisade."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
-![Image de Philippe II Auguste](https://upload.wikimedia.org/wikipedia/commons/7/7d/Statue_de_Philippe_II_Auguste_-_J.L.Jaley.jpg)
+![Image de Philippe II Auguste](https://upload.wikimedia.org/wikipedia/commons/1/1c/Philippe_II_Auguste.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7d/Statue_de_Philippe_II_Auguste_-_J.L.Jaley.jpg -->
 
 ###### Questions
 

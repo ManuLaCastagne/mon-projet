@@ -9,17 +9,17 @@ date:
 debut: 2009
 fin: 
 indice_1 : 
-  - Vincent Lacoste
-indice_2 : 
-  - Anthony Sonigo
-indice_3 : 
-  - Riad Sattouf
-indice_4 : 
-  - collège
-indice_5 : 
-  - adolescence
-indice_6 : 
   - 2009
+indice_2 : 
+  - adolescence
+indice_3 : 
+  - collège
+indice_4 : 
+  - Anthony Sonigo
+indice_5 : 
+  - Vincent Lacoste
+indice_6 : 
+  - Riad Sattouf
 questions:
  - Grandement inspiré par la BD "La Vie secrète des jeunes" que mon réalisateur, le dessinateur Riad Sattouf, publiait dans "Charlie Hebdo", j'ai révélé les acteurs Vincent Lacoste et Anthony Sonigo. Racontant la vie de 2 adolescents...
 realisateur:
@@ -29,16 +29,17 @@ pays:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film marquant de Riad Sattouf et de Vincent Lacoste, utile surtout pour le cinéma français contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Les Beaux Gosses](https://upload.wikimedia.org/wikipedia/commons/b/b9/Les_beaux_gosses.jpg)
 
 ###### Questions
 
-Quel film français réalisé par [[Riad Sattouf]] en 2009 raconte les tribulations adolescentes d'élèves de collège, à l'origine d'un succès critique et commercial inattendu ?
+Quelle comédie de 2009, sélectionnée à la [[Quinzaine des réalisateurs]] du [[Festival de Cannes 2009|Festival de Cannes]], suit deux collégiens de Rennes ?
 
-Quel long métrage a obtenu le [[César du meilleur premier film]] en 2010, marquant l'entrée remarquée de [[Riad Sattouf]] dans le domaine du cinéma français ?
+Quel film vaut à [[Riad Sattouf]] le [[César du meilleur premier film]] en 2010 ?
 
-Dans quel film [[Vincent Lacoste]] a-t-il fait ses débuts au cinéma, devenant immédiatement une révélation grâce à sa performance dans un rôle de collégien en 2009 ?
+Dans quel film [[Vincent Lacoste]], quinze ans, fait-il ses débuts au cinéma dans le rôle du collégien Hervé ?
 
 ###### Description
 

@@ -27,9 +27,10 @@ pays:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Premier grand rassemblement Marvel, fréquemment interrogé via ses héros, son antagoniste, sa production et son succès commercial."
-revue_claude: 2026-12-15
+revue_claude: 2026-12-27
 ---
-![Image de Avengers](https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-avengers.oga)
+![Image de Avengers](https://upload.wikimedia.org/wikipedia/commons/d/d6/SDCC_-_Avengers_%287561329924%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-avengers.oga -->
 
 ###### Questions
 

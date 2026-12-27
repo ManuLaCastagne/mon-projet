@@ -24,14 +24,15 @@ questions:
  - Quel comédien et humoriste, est resté célèbre pour ses "Petites annonces" ?
 culture_g_score: 56
 culture_g_justification: "Humoriste populaire associé à Dieudonné, Ducobu et la voix de Sid, mais dont l’importance reste principalement francophone."
+revue_claude: 2026-12-27
 ---
 ![Image de Elie Semoun](https://upload.wikimedia.org/wikipedia/commons/c/cc/%C3%89lie_Semoun_2016.jpg)
 
 ###### Questions
 
-Quel acteur français, également humoriste, a sorti en 1999 une chanson intitulée "[[La Psychopathe]]" avec son complice de l'époque, [[Dieudonné]] ?
+Quel humoriste, partenaire de scène de [[Dieudonné]] de 1990 à 1997, double le légionnaire Cubitus dans les films d'animation « Astérix » d'[[Alexandre Astier]] ?
 
-Quel acteur a joué le personnage de [[Ducobu]] dans le film "[[L'Élève Ducobu]]" sorti en 2011 en tant que réalisateur et acteur du film ?
+Quel acteur incarne l'instituteur Gustave Latouche dans « [[L'Élève Ducobu (film)|L'Élève Ducobu]] » (2011), avant de réaliser lui-même « [[Ducobu 3]] » ?
 
 Quel humoriste français, né en 1963, a prêté sa voix au personnage de [[Sid]] dans la version française du film d'animation "[[L'Âge de Glace]]" sorti en 2002 ?
 

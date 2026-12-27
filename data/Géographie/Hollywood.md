@@ -29,18 +29,19 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Lieu culturel mondialement incontournable, associé au cinéma, à Los Angeles, aux studios, aux célébrités et à l’histoire de la culture populaire."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Hollywood.png]]
 
 ###### Questions
 
-Quelle zone iconique sur une colline a vu son célèbre panneau être érigé en [[1923]] pour promouvoir un lotissement immobilier avant de devenir un symbole de l'industrie du cinéma ?
+Quel quartier de Los Angeles voit s'élever en 1923 sur le [[mont Lee]] un panneau géant destiné à promouvoir un lotissement, aujourd'hui associé à l'industrie du cinéma ?
 
-Dans quel quartier le premier [[Walk of Fame]] a-t-il été inauguré en [[1960]], honorant des célébrités du cinéma, de la télévision, de la musique et de la radio ?
+Dans quel quartier de Los Angeles le [[Walk of Fame]] honore-t-il depuis 1960, par des étoiles sur le trottoir, des vedettes du cinéma, de la télévision, de la musique et de la radio ?
 
 Dans quel quartier de Los Angeles Nestor Studios fut-il, en 1911, le premier studio de cinéma à s'installer ?
 
-Dans quel quartier de [[Los Angeles]] se tient en 1929 la première cérémonie des Oscars, au Roosevelt Hotel ?
+Dans quel quartier de Los Angeles se tient en 1929 la première cérémonie des Oscars, à l'hôtel Roosevelt ?
 
 ###### Description
 

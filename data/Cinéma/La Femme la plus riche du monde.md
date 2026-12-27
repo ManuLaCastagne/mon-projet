@@ -21,13 +21,13 @@ indice_6:
 culture_g_score: 20
 culture_g_justification: "Production de 2025 inspirée d'une affaire connue, mais trop récente et trop peu établie pour être rentable dans un entraînement généraliste."
 actualite: 2025
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de La Femme la plus riche du monde]()
 
 ###### Questions
 
-En 2025, quel film réalisé par Thierry Klifa met en scène [[Isabelle Huppert]] dans le rôle de [[Liliane Bettencourt]] ?
+Dans quel film de [[Thierry Klifa]] sorti en 2025, inspiré de l'[[affaire Banier-Bettencourt]], [[Isabelle Huppert]] incarne-t-elle l'héritière Marianne Farrère ?
 
 ###### Description
 

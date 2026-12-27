@@ -5,8 +5,9 @@ tags:
 date: 2019
 culture_g_score: 44
 culture_g_justification: "Film français récent identifiable par Guillaume Canet et son sujet agricole, mais avec peu d’angles indépendants en quiz."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
 
-En 2019, dans quel film dramatique [[Guillaume Canet]] incarne un agriculteur ?
+Dans quel film d'[[Édouard Bergeon]], inspiré de la vie de son père, [[Guillaume Canet]] incarne-t-il un agriculteur ?

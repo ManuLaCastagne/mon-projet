@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice française identifiable par Les Nuits fauves et sa filiation, mais relativement peu sollicitée dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Romane Bohringer](https://upload.wikimedia.org/wikipedia/commons/3/37/Romane_Bohringer_2009.jpg)
 

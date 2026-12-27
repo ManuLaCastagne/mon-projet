@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel film réunit [[Maïwenn]] et [[Johnny Hallyday]] ?
+Dans quel film d'[[Hervé Palud]] sorti en 1992, [[Johnny Hallyday]] joue-t-il un ancien policier devenu pilote d'aéroclub, face à [[Maïwenn]] ?

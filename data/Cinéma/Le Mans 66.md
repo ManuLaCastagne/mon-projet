@@ -9,17 +9,17 @@ date:
 debut: 2019
 fin: 
 indice_1 : 
-  - Ford contre Ferrari
-indice_2 : 
-  - Christian Bale
-indice_3 : 
-  - Matt Damon
-indice_4 : 
   - Course automobile
-indice_5 : 
-  - 24 Heures du Mans
-indice_6 : 
+indice_2 : 
   - Shelby American
+indice_3 : 
+  - Christian Bale
+indice_4 : 
+  - Matt Damon
+indice_5 : 
+  - Ford contre Ferrari
+indice_6 : 
+  - 24 Heures du Mans
 questions:
  - Un film de James Mangold qui évoque la compétition automobile.
 pays:
@@ -28,7 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film récent et populaire, utile pour des questions sur Le Mans, Ford, Ferrari, le sport automobile et ses acteurs."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227170119.png]]
 ###### Questions

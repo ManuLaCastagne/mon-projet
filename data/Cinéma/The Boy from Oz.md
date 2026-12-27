@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 35
 culture_g_justification: "Comédie musicale surtout connue pour le rôle de Hugh Jackman à Broadway ; sujet de niche."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261208134023.png]]
 ###### Questions

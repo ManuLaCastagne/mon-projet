@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film de braquage au casting prestigieux et au lien évident avec la saga Ocean’s, mais relativement secondaire dans la culture cinématographique générale."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227165253.png]]
 ###### Questions

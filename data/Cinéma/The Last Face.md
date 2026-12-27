@@ -6,17 +6,17 @@ tags:
 debut: 2016
 fin: 
 indice_1 : 
-  - Charlize Theron
-indice_2 : 
-  - Javier Bardem
-indice_3 : 
-  - Sean Penn réalisateur
-indice_4 : 
-  - crise humanitaire
-indice_5 : 
-  - Amour en zone de conflit
-indice_6 : 
   - Afrique subsaharienne
+indice_2 : 
+  - crise humanitaire
+indice_3 : 
+  - Amour en zone de conflit
+indice_4 : 
+  - Sean Penn réalisateur
+indice_5 : 
+  - Javier Bardem
+indice_6 : 
+  - Charlize Theron
 realisateur:
   - "[[Sean Penn]]"
 pays:
@@ -24,7 +24,7 @@ pays:
 identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Film peu mémorable et mal reçu, dont la présence en quiz généraliste demeure très improbable."
-revue_claude: 2026-12-17
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227163905.png]]
 ###### Questions

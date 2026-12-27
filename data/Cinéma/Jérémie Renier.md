@@ -39,11 +39,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-En quel acteur belge, révélé par le film [[La Promesse]] sorti en 1996, retrouve-t-on une carrière prolifique dans le cinéma francophone, avec des collaborations fréquentes avec les [[Frères Dardenne]] ?
+Quel acteur belge est révélé à quinze ans par « [[La Promesse (film, 1996)|La Promesse]] » des [[Frères Dardenne]] ?
 
 Quel acteur a incarné le rôle principal dans le film biographique [[Cloclo]] en 2012, racontant la vie du célèbre chanteur [[Claude François]] ? <!-- score: 2 -->
 
-Quel acteur a reçu le César du meilleur acteur dans un second rôle en 2006 pour son rôle dans le film [[L'Enfant]] ?
+Quel acteur reçoit en 2015 le Magritte du meilleur acteur dans un second rôle pour son interprétation de [[Pierre Bergé]] dans « [[Saint Laurent (film)|Saint Laurent]] » ?
 
 ###### Description
 

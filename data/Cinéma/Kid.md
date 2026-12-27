@@ -24,16 +24,17 @@ questions:
  - Dans quelle comédie de Chaplin Charlot recueille un orphelin ?
 culture_g_score: 20
 culture_g_justification: "Le sujet est difficile à identifier précisément et ne constitue pas une référence cinématographique clairement incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Kid](https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Kid_%281921%29.webm)
 
 ###### Questions
 
-Quel film d'animation du début des années 1990 a été diffusé à la télévision française sous le titre [[Kid Cinéma]] ?
+Quel premier long métrage de [[Charlie Chaplin]], sorti en 1921, a pour partenaire le jeune [[Jackie Coogan]] ?
 
-Quel célèbre personnage fictif est incarné par [[Kid Cinéma]] dans un film sorti en 1992 ?
+Dans quel film muet de 1921 un enfant brise-t-il des vitres à coups de pierres pour fournir du travail à son père adoptif, vitrier ambulant ?
 
-Quel programme télévisé a présenté une rubrique intitulée [[Kid Cinéma]] dans les années 1990 en France ?
+Quel film de Chaplin a d'abord été traduit en France sous le titre « Le Gosse » ?
 
 ###### Description
 

@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Film primé (Oscar de Kate Winslet), adapté d'un best-seller ; connu du public cinéphile."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

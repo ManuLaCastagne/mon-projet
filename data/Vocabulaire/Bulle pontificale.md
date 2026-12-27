@@ -1,4 +1,3 @@
 ###### Questions 
 
-Quel document, autre que le bref et le rescrit, pouvait être qualifié de pontificale, et scellé du sceau...
-
+Quel acte solennel du pape doit son nom au sceau de plomb qui servait à l'authentifier ?

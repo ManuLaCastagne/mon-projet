@@ -16,6 +16,7 @@ indice_5:
 indice_6:
 culture_g_score: 32
 culture_g_justification: "Film policier français relativement peu connu, offrant essentiellement un repère de casting et de date."
+revue_claude: 2026-12-27
 ---
 ###### Questions
 

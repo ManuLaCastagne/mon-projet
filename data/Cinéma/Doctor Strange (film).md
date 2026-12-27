@@ -11,17 +11,17 @@ date:
 debut: 2016
 fin: 
 indice_1 : 
-  - Benedict Cumberbatch
+  - Multivers
 indice_2 : 
-  - Sorcier Suprême
+  - Dimension Miroir
 indice_3 : 
   - Sanctum Sanctorum
 indice_4 : 
   - Œil d'Agamotto
 indice_5 : 
-  - Dimension Miroir
+  - Sorcier Suprême
 indice_6 : 
-  - Multivers
+  - Benedict Cumberbatch
 pays:
   - "États-Unis"
 identite: a_verifier

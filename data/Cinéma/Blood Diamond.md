@@ -9,23 +9,24 @@ date:
 debut: 2006
 fin: 
 indice_1:
-  - DiCaprio acteur principal
-indice_2:
-  - Sierra Leone
-indice_3:
-  - mines de diamants
-indice_4:
-  - Edward Zwick réalisateur
-indice_5:
   - guerre civile
-indice_6:
+indice_2:
   - Jennifer Connelly
+indice_3:
+  - Edward Zwick réalisateur
+indice_4:
+  - Sierra Leone
+indice_5:
+  - DiCaprio acteur principal
+indice_6:
+  - mines de diamants
 pays:
   - "Allemagne"
   - "États-Unis"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film connu lié aux diamants de la guerre et à Leonardo DiCaprio, mais généralement limité à quelques questions de cinéma et de géopolitique."
+revue_claude: 2026-12-27
 ---
 ![Image de Blood Diamond](https://upload.wikimedia.org/wikipedia/commons/1/18/Blood-Diamond-Child-Labor-Amnesty-Game-fiend.jpg)
 

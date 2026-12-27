@@ -27,15 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Capitale mondiale incontournable pour l’histoire russe, la politique, la guerre froide, l’architecture et la géographie."
+revue_claude: 2026-12-27
 ---
 ![Image de Moscou](https://upload.wikimedia.org/wikipedia/commons/8/87/Novodevichy_Convent_Night.jpg)
 
 ![[Carte_Moscou.png]]
 ###### Questions
 
-En quelle ville a été construit le premier McDonald's en [[Russie]] en 1990 ? 
+Dans quelle ville le premier McDonald's d'Union soviétique ouvre-t-il ses portes en janvier 1990, place Pouchkine ?
 
-Dans quelle ville s'est déroulée la première édition des [[Jeux Olympiques]] de 1980 à avoir été organisée dans un pays du [[bloc de l'Est]] ? 
+Quelle ville a accueilli en 1980 les premiers [[Jeux Olympiques|Jeux olympiques]] d'été organisés dans un pays du [[bloc de l'Est]] ?
 
 Quelle ville devient, en 1918, la capitale de la [[Russie soviétique]], remplaçant [[Petrograd]] ?
 

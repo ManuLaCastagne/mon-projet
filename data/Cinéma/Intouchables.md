@@ -27,9 +27,10 @@ pays:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Immense succès francophone, très rentable par ses acteurs, son histoire vraie, son impact culturel et ses récompenses."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-27
 ---
-![Image de Intouchables](https://upload.wikimedia.org/wikipedia/commons/9/96/Ziemlich-beste-Freunde-Logo.svg)
+![Image de Intouchables](https://upload.wikimedia.org/wikipedia/commons/7/70/Nakache_Omar_Sy_Toledano_Lumi%C3%A8res_2012.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/96/Ziemlich-beste-Freunde-Logo.svg -->
 
 ###### Questions
 

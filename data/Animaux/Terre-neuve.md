@@ -19,7 +19,8 @@ culture_g_score: 64
 culture_g_justification: "Le Terre-Neuve est une race canine célèbre pour le sauvetage aquatique et ses liens avec le Labrador et l'art, mais ses angles restent spécialisés."
 revue_claude: 2026-12-27
 ---
-![Image de Terre-neuve](https://upload.wikimedia.org/wikipedia/commons/3/39/Sailboats_near_Quai_de_Terre_Neuve._Saint-Malo%2C_France.jpg)
+![Image de Terre-neuve](https://upload.wikimedia.org/wikipedia/commons/1/14/Chien_terre-neuve_marron.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/39/Sailboats_near_Quai_de_Terre_Neuve._Saint-Malo%2C_France.jpg -->
 
 ###### Questions
 

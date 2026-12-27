@@ -24,16 +24,17 @@ questions:
  - En 1945, quel film de Marcel Carné, avec Arletty, débute dans le Paris de la 1re moitié du Culture_G/XIXe siècle, boulevard du Temple?
 culture_g_score: 40
 culture_g_justification: "Série télévisée connue d'une génération mais aujourd'hui secondaire, offrant surtout des questions de titre et de casting."
+revue_claude: 2026-12-27
 ---
 ![Image de Route du paradis](https://upload.wikimedia.org/wikipedia/commons/2/2f/L03_567_Route_du_Grand-Paradis%2C_Vi%C3%A8ze-Br%C3%BCcke.jpg)
 
 ###### Questions
 
-Dans quelle série télévisée des années 1980 un policier décédé se voit offrir une chance de racheter son âme en aidant les gens sur Terre sous la direction de [[Dieu]] ?
+Dans quelle série des années 1980 Jonathan Smith, un ange envoyé sur Terre par [[Dieu]], vient-il en aide aux gens dans le malheur ?
 
-Quel est le titre français de la série originale [[Highway to Heaven]] diffusée pour la première fois en 1984 et mettant en vedette [[Michael Landon]] dans le rôle principal ?
+Quelle série créée par [[Michael Landon]] est diffusée sur [[NBC]] de 1984 à 1989 ?
 
-Dans quelle série, diffusée sur la chaîne [[NBC]], le personnage principal, joué par [[Victor French]], assiste-t-il un ange pour accomplir des missions afin de gagner son salut ?
+Dans quelle série [[Victor French]] joue-t-il Mark Gordon, ancien policier devenu le compagnon de route d'un ange ?
 
 ###### Description
 

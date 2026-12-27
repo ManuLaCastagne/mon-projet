@@ -23,8 +23,9 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Grande figure du cinéma populaire français, incontournable pour Les Tontons flingueurs et les films policiers."
 creation: cm033
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
+![Image de Lino Ventura](https://upload.wikimedia.org/wikipedia/commons/4/49/LinoVentura-Italie-1975.jpg)
 
 ###### Questions
 

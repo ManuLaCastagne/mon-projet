@@ -24,6 +24,7 @@ questions:
  - En 2004, dans quel film incarne-t-elle une jeune femme qui tente de retrouver son fiancé, disparu lors de la Grande Guerre?
 culture_g_score: 60
 culture_g_justification: "Film notable de Jeunet lié à Audrey Tautou, à la Première Guerre mondiale et à Japrisot, avec une fréquence correcte mais non incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Long Dimanche de fiançailles](https://upload.wikimedia.org/wikipedia/commons/0/04/Un_long_dimanche_de_fian%C3%A7ailles_movie_logo.png)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Film notable de Jeunet lié à Audrey Tautou, à la Pr
 
 Dans quel film de [[Jean-Pierre Jeunet]], sorti en 2004, [[Audrey Tautou]] joue-t-elle le rôle de [[Mathilde]], une jeune femme déterminée à retrouver son fiancé présumé mort pendant la [[Première Guerre mondiale]] ?
 
-Quel long-métrage se déroule principalement après les événements de la [[Bataille de la Somme]] de 1916 et est adapté d'un roman éponyme écrit par [[Sébastien Japrisot]] ?
+Quel film de 2004, adapté de [[Sébastien Japrisot]], part de cinq soldats condamnés abandonnés dans le no man's land devant la tranchée « Bingo Crépuscule » ?
 
-Dans quelle œuvre cinématographique les personnages sont-ils confrontés à l'affaire [[Biscotte 326]], un mystère de la [[Première Guerre mondiale]] recensé dans des archives militaires ?
+Pour quel film [[Marion Cotillard]] reçoit-elle en 2005 le César de la meilleure actrice dans un second rôle, dans le rôle de la prostituée Tina Lombardi ?
 
 ###### Description
 

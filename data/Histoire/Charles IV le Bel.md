@@ -25,9 +25,10 @@ nationalite:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Dernier Capétien direct, repère utile de la succession dynastique française mais rarement interrogé pour lui-même."
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
-![Image de Charles IV le Bel](https://upload.wikimedia.org/wikipedia/commons/d/d9/Hommage_d%27%C3%89douard_III_%C3%A0_Charles_IV_le_Bel.png)
+![Image de Charles IV le Bel](https://upload.wikimedia.org/wikipedia/commons/c/cd/Charles-IV-le-bel_1-422x621.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d9/Hommage_d%27%C3%89douard_III_%C3%A0_Charles_IV_le_Bel.png -->
 
 ###### Questions
 

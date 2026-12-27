@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français récent connu pour Camélia Jordana et son concours d’éloquence, mais aux possibilités de questions assez limitées."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227164320.png]]
 ###### Questions
@@ -37,7 +38,7 @@ Quel film réalisé par [[Yvan Attal]] en 2017 explore la relation entre une ét
 
 Dans quel long-métrage paru en 2017 l'actrice [[Camélia Jordana]] a-t-elle obtenu un César du meilleur espoir féminin ?
 
-Quel film de 2017 met en scène une joute oratoire captivante dans le cadre d'un concours d’éloquence à l’université entre [[Camélia Jordana]] et [[Daniel Auteuil]] ?
+Dans quel film de 2017 [[Daniel Auteuil]] joue-t-il Pierre Mazard, professeur à l'[[université Panthéon-Assas]] qui prépare une étudiante de Créteil à un concours d'éloquence ?
 
 ###### Description
 

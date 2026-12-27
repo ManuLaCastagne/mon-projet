@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Acteur français identifiable par quelques films et son livre sur Paris, mais à la rentabilité limitée."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Lorànt Deutsch](https://upload.wikimedia.org/wikipedia/commons/9/90/Lorant_Deutsch_2014.jpg)
 
@@ -40,7 +40,7 @@ Quel acteur joue Tibor Kovacs, jeune virtuose hongrois du football, dans « [[Tr
 
 Quel acteur a écrit « [[Métronome]] », histoire de Paris racontée au fil des stations de métro ?
 
-Quel acteur incarne le jeune [[Jean-Paul Sartre]] dans le téléfilm « Les Amants du Flore » en 2005 ?
+Quel acteur incarne [[Jean-Paul Sartre]] face à [[Anna Mouglalis]] dans le téléfilm « [[Les Amants du Flore]] » en 2006 ?
 
 Quel acteur et écrivain présente depuis 2018, avec [[Stéphane Bern]], le magazine « Laissez-vous guider » sur France 2 ?
 

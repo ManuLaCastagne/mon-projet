@@ -7,19 +7,20 @@ location: 26.2540493,29.2675469
 tags:
   - Égypte
 indice_1:
-  - Caire
-indice_2:
-  - Nil
-indice_3:
-  - Pyramides de Gizeh
-indice_4:
   - Sinaï
-indice_5:
-  - Alexandrie
-indice_6:
+indice_2:
   - Louxor
+indice_3:
+  - Alexandrie
+indice_4:
+  - Pyramides de Gizeh
+indice_5:
+  - Nil
+indice_6:
+  - Caire
 culture_g_score: 100
 culture_g_justification: "Pays incontournable des quiz grâce à l’Égypte antique, au Nil, aux pyramides, à la géopolitique et à l’histoire méditerranéenne."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Égypte.png]]
 
@@ -27,7 +28,7 @@ culture_g_justification: "Pays incontournable des quiz grâce à l’Égypte ant
 
 Quel pays a pour capitale une ville abritant une des plus anciennes universités du monde, [[l'Université Al-Azhar]] ? 
 
-Quel pays est traversé par le célèbre [[Nil]], le fleuve qui a été historiquement essentiel pour son agriculture et son développement ?
+Dans quel pays [[Howard Carter]] découvre-t-il en 1922 la tombe de [[Toutânkhamon]] ?
 
 ###### Description
 

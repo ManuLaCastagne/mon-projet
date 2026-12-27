@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Film d'horreur à succès, dérivé de Conjuring, dont la poupée est devenue une figure connue du genre."
 creation: cm033
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

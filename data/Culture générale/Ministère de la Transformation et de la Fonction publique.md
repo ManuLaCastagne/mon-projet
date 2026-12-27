@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel mot est actuellement associé à l'intitulé du [[ministère de la]] [[Fonction publique]], dirigé par [[Amélie de Montchalin]] dans le gouvernement Castex?
+Quel portefeuille gouvernemental, créé en juillet 2020 dans le [[gouvernement Castex]], fut confié à [[Amélie de Montchalin]] ?

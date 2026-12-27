@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Adaptation d'un prix Goncourt célèbre, Oscar du meilleur film en langue étrangère et César pour Simone Signoret."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

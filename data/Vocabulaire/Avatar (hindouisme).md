@@ -1,4 +1,3 @@
 ###### Questions 
 
-Quel terme désigne chacune des incarnations du dieu [[Vishnou]], ainsi qu'un certain type de représentation virtuelle, conçue par...
-
+Quel terme désigne chacune des incarnations terrestres du dieu [[Vishnou]], comme [[Rama]] ou [[Krishna]] ?

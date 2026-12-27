@@ -24,15 +24,15 @@ questions:
  - En 2011, dans quelle comédie Fabrice Eboué et Thomas Ngijol sont-ils renvoyés en 1780 en pleine période esclavagiste?
 culture_g_score: 44
 culture_g_justification: "Comédie française connue pour son traitement humoristique de l’esclavage, mais offrant peu d’angles indépendants en culture générale."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Case départ](https://upload.wikimedia.org/wikipedia/commons/9/9b/167_Case_d%C3%A9part_Fr.jpg)
 
 ###### Questions
 
-Quel film de [[Loup-Denis Elion]] et [[Fabrice Éboué]] sorti en 2011 a pour thème un voyage dans le temps et une satirisation de l'esclavage ?  
+Dans quel film de 2011 les demi-frères Régis et Joël sont-ils projetés en 1780 aux Antilles pour avoir déchiré l'acte d'affranchissement de leurs ancêtres ?
   
-Dans quel film de comédie française les personnages principaux se retrouvent-ils transportés à l'époque de l'esclavage après avoir franchi une case du [[jeu de société]] homonyme ?  
+Dans quelle comédie deux demi-frères, rebaptisés Gaspard et Gédéon, deviennent-ils les esclaves de monsieur Jourdain ?
   
 Quelle comédie de 2011 réunit à l'écran [[Fabrice Éboué]] et [[Thomas Ngijol]], deux anciens du [[Jamel Comedy Club]], renvoyés au temps de l'esclavage ?
 

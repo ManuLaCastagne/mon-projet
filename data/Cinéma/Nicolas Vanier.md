@@ -31,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Réalisateur-aventurier français reconnaissable par ses films animaliers et ses expéditions, mais d’importance et de fréquence limitées."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
 ![Image de Nicolas Vanier](https://upload.wikimedia.org/wikipedia/commons/f/fd/Nicolas_Vanier_-_052.jpg)
 
@@ -43,7 +43,7 @@ Quel aventurier des expéditions polaires tourne en Sibérie ''[[Loup (film)|Lou
 
 Quel réalisateur signe en 2004 son premier film, ''[[Le Dernier Trappeur]]'' ?
 
-En 1995, dans le film "[[L'Enfant des neiges]]", quel aventurier évoque son parcours, en traîneau à chiens, avec sa femme ?
+Quel aventurier emmène sa femme Diane et sa fille Montaine, deux ans, en traîneau à [[Chiens|chiens]] jusqu'en [[Alaska]] dans « [[L'Enfant des neiges]] » (1995) ?
 
 ###### Description
 
