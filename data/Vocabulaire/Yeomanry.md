@@ -15,6 +15,7 @@ indice_5:
   - régiments territoriaux
 indice_6:
   - classe sociale anglaise
+revue_claude: 2026-12-27
 ---
 
 

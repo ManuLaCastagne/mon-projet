@@ -22,6 +22,7 @@ questions:
  - De quelle planète Sciences/Titan est-il l'un des satellites ?
 culture_g_score: 100
 culture_g_justification: "Planète universellement connue et très fréquente, ouvrant sur l'astronomie, ses anneaux, ses lunes, la conquête spatiale et la mythologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Saturne](https://upload.wikimedia.org/wikipedia/commons/b/b7/Hans_Baldung_Grien_-_Head_of_a_Bearded_Old_Man_%28%22Saturn%22%29%2C_1516_-_Google_Art_Project.jpg)
 
