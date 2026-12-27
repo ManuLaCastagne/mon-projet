@@ -25,12 +25,13 @@ nationalite:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Membre des Quatre Mousquetaires, Brugnon est historiquement intéressant mais reste une figure assez spécialisée du tennis ancien."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques Brugnon](https://upload.wikimedia.org/wikipedia/commons/0/02/Jacques_Brugnon_1920.jpg)
 
 ###### Questions
 
-Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ?
+Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille d'argent du double aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en 1924, avec [[Henri Cochet]] ?
 
 Quel joueur français de tennis a remporté le [[tournoi de Wimbledon]] en double masculin quatre fois entre [[1926]] et [[1932]] ?
 
@@ -45,3 +46,7 @@ En 1926, Brugnon remporta son premier tournoi du Grand Chelem en double à Rolan
 Fait étonnant, Brugnon est également reconnu pour avoir remporté huit titres du Grand Chelem en double messieurs, une performance remarquable pour l'époque.
 
 Il termina sa carrière en 1950, à l'âge de 55 ans, ce qui témoigne de sa longévité exceptionnelle dans le monde du tennis.
+
+###### Archives questions
+
+Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ? <!-- cm003 remplacée 2026-11-23 -->
