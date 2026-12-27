@@ -1,19 +1,27 @@
 # Mode opératoire — nettoyage autonome du coffre Culture Max (CM-003)
 
 Ce document guide une session Claude **sans personne pour répondre**. Il fait foi pour chaque lot.
-Le Product Owner (Emmanuel) a délégué le nettoyage le 23/11/2026 : agir seul ; les questions douteuses sont écartées (archivées), pas remontées au PO.
+Le Product Owner (Emmanuel) a délégué le nettoyage le 23/11/2026 : agir seul ; les questions douteuses sont écartées, pas remontées au PO.
+
+> **Décision du PO du 27/12/2026 : plus d'archives de questions.** Une question écartée ou remplacée n'est plus conservée dans
+> la fiche (la section `###### Archives questions` encombrait le graphe Obsidian de liens sans intérêt). Les outils
+> d'application l'écrivent encore : `purger_archives_questions.py` la retire **avant tout commit de fiches**, quelle que soit
+> la procédure (nettoyage, étape 6 ; créations ; corrections de tickets ; fusions). L'historique
+> reste dans Git. Partout où ce document dit qu'une question est « archivée », comprendre « retirée de la fiche ».
+> Les autres archives (description, en-tête, clés `*_archive_*`, fiches fusionnées dans `archives/fusions/`) ne changent pas.
 Lire aussi `PASSATION.md` (même dossier) : état d'avancement, pièges connus, outils `wp_extrait.py` et `renommer.py`, questions ouvertes pour le PO.
 
 ## Règles non négociables
 
-1. Ne jamais pousser sur `main`, ne jamais fusionner, ne jamais supprimer de fichier ni de question.
-   Une question écartée ou remplacée est **archivée** (section `###### Archives questions`) par `appliquer.py`.
+1. Ne jamais pousser sur `main`, ne jamais fusionner, ne jamais supprimer de fichier. Une question n'est retirée que par
+   les verdicts `ecarter` / `reecrire` / `corriger` des outils, puis la purge de l'étape 6 (décision du PO du 27/12/2026) ;
+   jamais à la main.
 2. Travailler uniquement sur la branche `cm003/nettoyage` du dépôt `ManuLaCastagne/mon-projet`.
    L'outillage et le journal vivent sur la branche `cm003/outillage`, dossier `outils/nettoyage/`.
 3. Si quelque chose est inattendu (conflit, test qui échoue, branche absente, fiche modifiée par le PO,
    audit incohérent), **s'arrêter**, ne rien pousser, et laisser un commentaire sur la demande de fusion.
 4. Ne jamais inventer un fait. En cas de doute non levé par une source web, la question est **écartée**
-   (verdict `ecarter`, donc archivée, jamais supprimée) et listée dans « Écartées pour doute » du commentaire
+   (verdict `ecarter`, donc retirée de la fiche) et listée dans « Écartées pour doute » du commentaire
    de lot. Décision du PO du 23/11/2026 : être autonome, ne pas lui renvoyer les doutes.
 
 ## Règles de rédaction d'une question
@@ -52,7 +60,7 @@ c'est une piste, à vérifier comme tout fait. Ces questions comptent dans le lo
 
 - `fausse` / `mal posée` (question de la section `###### Questions`) : vérifier, puis `corriger` ou `reecrire`
   avec les règles ci-dessous (retrouver le rang dans la fiche par le texte de la question).
-- `pas pertinente` : verdict `ecarter` (archivée, jamais supprimée).
+- `pas pertinente` : verdict `ecarter` (retirée de la fiche).
 - Question marquée `jeu TV` (propriété `questions:` de l'en-tête) : voir « Questions d'origine des jeux TV » ci-dessous.
 - `image` **avec un choix du PO** (`« choix : File:Nom.jpg »`, CM-037) : poser ce choix tel quel avec
   `images.poser_image_choisie(texte, nom_fiche, images.nom_choisi(q))` (ancienne image gardée en commentaire
@@ -267,8 +275,11 @@ Ces questions viennent de vraies émissions et de cinq ans de révisions : elles
      questions et descriptions des fiches du lot (CM-060, sans jeton)
    - `python3 -I $O/revue.py marquer data /tmp/lot_final.json` : pose `revue_claude: <date du jour>` dans l'en-tête de
      chaque fiche du lot, **y compris celles dont toutes les questions sont gardées** (CM-048, repère ⭐ dans l'application)
+   - `python3 -I $O/purger_archives_questions.py <fiches du lot…> --ecrire` : retire la section « Archives questions » écrite
+     par les outils (décision du PO du 27/12/2026 ; chemins des fiches modifiées par le lot, ou `data` en entier)
    - `cd $O && python3 -m pytest -q -p no:cacheprovider` (tous les tests passent)
-   - relancer l'audit et vérifier que le nombre de questions jouables a baissé exactement du nombre d'archivées.
+   - relancer l'audit et vérifier que le nombre de questions jouables a baissé exactement du nombre d'écartées.
+   - vérifier qu'aucune fiche ne contient plus `###### Archives questions` : `grep -rl "^###### Archives questions" data | wc -l` → 0.
    - vérifier qu'aucune fiche touchée n'a un frontmatter invalide (le coffre en compte 0 depuis le 24/11/2026) :
      `python3 -I -c "import sys,glob;sys.path.insert(0,'$O');import audit_qualite as aq;b=[p for p in glob.glob('data/**/*.md',recursive=True) if aq.lire_fiche(p)[0].get('_yaml_invalide')];print(len(b),b[:5])"`
      Si une fiche invalide apparaît, la corriger sans perte (guillemets ; texte parasite déplacé dans une clé `*_archive_cm003`).
