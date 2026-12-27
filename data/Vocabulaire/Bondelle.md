@@ -14,6 +14,7 @@ indice_5 :
   - Savoie
 indice_6 : 
   - Gastronomie alpine
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bondelle](https://upload.wikimedia.org/wikipedia/commons/0/09/Coregonus_oxyrinchus.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel poisson d'eau douce, aussi connu sous le nom de [[corégone]] blanc, est souvent pêché dans les lacs alpins ?
-
-Quelle espèce de poisson, aussi appelée [[Féra]], est renommée pour sa chair délicate en [[Haute-Savoie]] ?
-
-Quel poisson du genre [[Coregonus]] est emblématique des lacs français comme le [[Lac Léman]] ?
 
 ###### Description
 
@@ -35,3 +32,9 @@ On en trouve principalement dans le [[Lac Léman]], le [[Lac du Bourget]], et le
 Ce poisson, souvent associé à la cuisine locale, fait partie de nombreuses recettes traditionnelles, notamment en région savoyarde. 
 
 Historiquement, la bondelle a joué un rôle significatif dans la pêche commerciale, contribuant à l'économie des communautés lacustres, en particulier autour du [[Lac Léman]].
+
+###### Archives questions
+
+Quel poisson du genre [[Coregonus]] est emblématique des lacs français comme le [[Lac Léman]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle espèce de poisson, aussi appelée [[Féra]], est renommée pour sa chair délicate en [[Haute-Savoie]] ? <!-- cm003 archivée 2026-11-23 -->

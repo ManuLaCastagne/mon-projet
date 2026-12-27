@@ -15,6 +15,7 @@ indice_5 :
 indice_6 : 
   - Eau
 culture_g_score: 60
+revue_claude: 2026-12-27
 ---
 ![Image de Cabiai](https://upload.wikimedia.org/wikipedia/commons/9/99/Capivara%28Hydrochoerus_hydrochaeris%29.jpg)
 

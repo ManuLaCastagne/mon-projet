@@ -23,14 +23,13 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Lieu majeur des derniers épisodes de la vie de Jésus, mais généralement limité aux questions sur la Passion."
+revue_claude: 2026-12-27
 ---
 ![Image de Gethsémani](https://upload.wikimedia.org/wikipedia/commons/8/82/Gethsemani%2C_Mariapark_%28Lommel%29_02.jpg)
 
 ###### Questions
 
 Quel est le jardin situé au pied du [[Mont des Oliviers]], associé à la prière de [[Jésus]] avant son arrestation selon les récits des [[Évangiles]] ?
-
-Quel est le lieu où, en 1993, le [[Pape Jean-Paul II]] a célébré une messe pour commémorer le début de son pèlerinage en [[Terre Sainte]] ?
 
 Quel est le site mentionné dans les [[Évangiles de Matthieu et Marc]] où [[Jésus]] a vécu une grande agonie et a été trahi par [[Judas Iscariot]] ?
 
@@ -43,3 +42,7 @@ C'est l'endroit où [[Jésus]] aurait prié la veille de sa crucifixion, une nui
 Un fait étonnant sur [[Gethsémani]] est qu'il abrite certains des plus anciens oliviers du monde, certains ayant plus de 900 ans, les datations étant validées par le [[Conseil œcuménique des Églises]] en 2012. 
 
 Depuis cette époque, [[Gethsémani]] est devenu un site de pèlerinage pour les chrétiens du monde entier, symbolisant à la fois la souffrance et la prière intense.
+
+###### Archives questions
+
+Quel est le lieu où, en 1993, le [[Pape Jean-Paul II]] a célébré une messe pour commémorer le début de son pèlerinage en [[Terre Sainte]] ? <!-- cm003 archivée 2026-11-23 -->

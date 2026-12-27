@@ -14,6 +14,7 @@ indice_5 :
   - Eaux de ruissellement
 indice_6 : 
   - Pente abrupte
+revue_claude: 2026-12-27
 ---
 
 ![Image de Barranco](https://upload.wikimedia.org/wikipedia/commons/4/45/Barranco_Playa.jpg)

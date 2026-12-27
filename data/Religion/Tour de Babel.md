@@ -25,16 +25,15 @@ pays:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Mythe biblique universellement connu, la Tour de Babel relie Bible, Babylone, diversité des langues, architecture et histoire des religions."
+revue_claude: 2026-12-27
 ---
 ![Image de Tour de Babel](https://upload.wikimedia.org/wikipedia/commons/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg)
 
 ###### Questions
 
-Quel célèbre ouvrage biblique raconte comment les hommes ont tenté de construire une tour pour atteindre le ciel dans la [[Genèse]] ?
+Quelle tour les hommes ont-ils tenté de bâtir pour atteindre le ciel, selon la Genèse ?
 
 Quel édifice légendaire est souvent associé à la diversité des langues selon un récit de l'[[Ancien Testament]] ?
-
-Quel mythe expliquait, vers 3500 av. J.-C., l'origine de la confusion linguistique parmi les peuples de la [[Mésopotamie]] ?
 
 ###### Description
 
@@ -45,3 +44,9 @@ Selon le récit, les habitants de cette ville souhaitaient bâtir une tour attei
 Fait étonnant, l'histoire de la Tour de Babel est parfois reliée à la [[Ziggurat d'Etemenanki]], une structure monumentale située à [[Babylone]] même, bien qu'il n'existe aucune preuve archéologique directe de la tour telle qu'elle est décrite dans la Bible. 
 
 La [[Ziggurat d'Etemenanki]] fut partiellement reconstruite par le roi [[Nabopolassar]] en 610 avant J.-C., ce qui suscite encore aujourd'hui le débat sur la nature et l'impact des constructions babyloniennes sur les récits légendaires.
+
+###### Archives questions
+
+Quel célèbre ouvrage biblique raconte comment les hommes ont tenté de construire une tour pour atteindre le ciel dans la [[Genèse]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel mythe expliquait, vers 3500 av. J.-C., l'origine de la confusion linguistique parmi les peuples de la [[Mésopotamie]] ? <!-- cm003 archivée 2026-11-23 -->

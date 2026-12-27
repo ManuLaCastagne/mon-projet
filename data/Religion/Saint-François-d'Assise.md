@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure chrétienne mondialement connue, exploitable à travers l’histoire religieuse, les ordres monastiques, l’art, la paix et l’écologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Saint-François-d'Assise](https://upload.wikimedia.org/wikipedia/commons/a/a2/Saint_Fran%C3%A7ois_d%E2%80%98Assise_%28Pamplemousses%29%2C_March_2020.jpg)
 

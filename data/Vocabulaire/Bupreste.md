@@ -14,6 +14,7 @@ indice_5 :
   - Insecte xyrophage
 indice_6 : 
   - Élytres colorés
+revue_claude: 2026-12-27
 ---
 
 
@@ -31,7 +32,7 @@ Quel est l'insecte qui, en raison de sa brillance, est parfois introduit dans de
 
 Le terme "Bupreste" fait référence aux coléoptères de la famille des [[Buprestidae]], connus pour leurs couleurs métalliques éclatantes et leur allure élancée et aplatie. 
 
-Ces insectes, souvent appelés "scarabées joyaux", sont particulièrement admirés dans des collections d'entomologie, certains spécimens étant même utilisés dans la bijouterie en [[Amérique du Sud]]. 
+Ces [[Insectes|insectes]], souvent appelés "scarabées joyaux", sont particulièrement admirés dans des collections d'entomologie, certains spécimens étant même utilisés dans la bijouterie en [[Amérique du Sud]]. 
 
 Le célèbre entomologiste français [[Jean Théodore Lacordaire]] a joué un rôle clé dans l'étude de ces coléoptères au 19ème siècle, contribuant à la classification et à la compréhension de leur diversité. 
 

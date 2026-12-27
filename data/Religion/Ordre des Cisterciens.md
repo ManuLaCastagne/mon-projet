@@ -22,6 +22,7 @@ questions:
  - Quel ordre monastique fondé en 1098 par Robert de Molesme, doit son nom à l'abbaye de Cîteaux ?
 culture_g_score: 52
 culture_g_justification: "Ordre monastique important pour l'histoire médiévale, l'architecture et l'agriculture, mais réservé à des questions relativement spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Ordre des Cisterciens](https://upload.wikimedia.org/wikipedia/commons/f/f4/Coat_of_arms_of_the_Cistercian_Order.svg)
 

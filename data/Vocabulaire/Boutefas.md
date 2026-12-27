@@ -14,6 +14,7 @@ indice_5 :
   - Vaud
 indice_6 : 
   - Charcuterie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Boutefas](https://upload.wikimedia.org/wikipedia/commons/5/58/Boutefas2.jpg)

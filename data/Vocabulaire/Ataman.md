@@ -14,6 +14,7 @@ indice_5 :
   - Liberté
 indice_6 : 
   - Batailles historiques
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ataman](https://upload.wikimedia.org/wikipedia/commons/f/f7/Ataman_1876_Map.jpg)

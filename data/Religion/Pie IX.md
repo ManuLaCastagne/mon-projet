@@ -23,6 +23,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pie IX est un pape historiquement important grâce à l'Immaculée Conception, Vatican I et la question des États pontificaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Pie IX](https://upload.wikimedia.org/wikipedia/commons/c/ca/17-08-07-Metro-Montreal-RalfR-DSC_3356.jpg)
 

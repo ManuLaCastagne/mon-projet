@@ -14,6 +14,7 @@ indice_5 :
   - Culture chiite
 indice_6 : 
   - Tradition sunnite
+revue_claude: 2026-12-27
 ---
 
 ![Image de Achoura](https://upload.wikimedia.org/wikipedia/commons/9/94/Ashura_2016_mourning_in_Imam_Hossein_Square%2C_Tehran_02.jpg)

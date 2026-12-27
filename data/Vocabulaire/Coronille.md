@@ -14,6 +14,7 @@ indice_5 :
   - Engrais vert
 indice_6 : 
   - Plante ornementale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Coronille](https://upload.wikimedia.org/wikipedia/commons/2/2d/Bunten_Kronwicke_%28Securigera_varia%29_Bl%C3%BCte-20200626-RM-173640.jpg)

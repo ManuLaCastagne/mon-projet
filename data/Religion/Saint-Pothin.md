@@ -26,7 +26,7 @@ indice_6 :
   - Les Églises des Gaules
 culture_g_score: 27
 culture_g_justification: "Premier évêque de Lyon et martyr local, Saint-Pothin est une connaissance très spécialisée et peu rentable pour un quiz généraliste."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Saint-Pothin](https://upload.wikimedia.org/wikipedia/commons/2/2b/%C3%89glise_Saint-Pothin_%28Lyon%29_01.jpg)
 
@@ -35,8 +35,6 @@ revue_claude: 2026-11-25
 Quel est le nom donné au premier évêque de [[Lyon]], qui a été martyrisé vers l'an [[177]] sous le règne de l'empereur [[Marc Aurèle]] ?
 
 Quel saint est commémoré le [[2 juin]] dans le calendrier liturgique, honoré pour avoir été le premier à prêcher la foi chrétienne à [[Lyon]] et en [[Gaule]] ?
-
-Quel saint, dont l'arrivée à Lyon est représentée sur une mosaïque de [[Charles Lameire]] à la [[Basilique Notre-Dame de Fourvière|basilique de Fourvière]], fut le premier évêque de [[Gaule]] ?
 
 ###### Description
 
@@ -51,6 +49,8 @@ Il est l'un des patrons du diocèse de Lyon. Une salle souterraine de l'[[Antiqu
 ###### Archives questions
 
 À quel patronage est associée la basilique située à [[Lyon]], construite à l'endroit traditionnellement supposé de son martyre ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel saint, dont l'arrivée à Lyon est représentée sur une mosaïque de [[Charles Lameire]] à la [[Basilique Notre-Dame de Fourvière|basilique de Fourvière]], fut le premier évêque de [[Gaule]] ? <!-- cm003 archivée 2026-11-23 -->
 
 ###### Archives description
 

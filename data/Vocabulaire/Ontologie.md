@@ -16,6 +16,7 @@ indice_6:
   - Être
 culture_g_score: 32
 culture_g_justification: Notion de la métaphysique, reliée à de nombreux philosophes et débats sur l'être, la réalité et l'existence.
+revue_claude: 2026-12-27
 ---
 ![Image de Ontologie](https://upload.wikimedia.org/wikipedia/commons/6/64/Heidegger_2_%281960%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 

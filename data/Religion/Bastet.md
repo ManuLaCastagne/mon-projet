@@ -22,6 +22,7 @@ questions:
  - De quelle déesse à tête de chat le lieu de culte principal était-il la ville de Bubastis ?
 culture_g_score: 64
 culture_g_justification: "Déesse égyptienne assez connue et régulièrement mobilisée en mythologie, mais ses angles restent relativement limités."
+revue_claude: 2026-12-27
 ---
 ![Image de Bastet](https://upload.wikimedia.org/wikipedia/commons/3/31/Bastet_%28Goddess%29.png)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Déesse égyptienne assez connue et régulièrement mo
 
 Quel est le nom de la déesse égyptienne représentée avec les traits d'un chat dans la religion de l'Égypte antique ?
 
-Quelle déesse de la [[mythologie égyptienne]] était vénérée à [[Bubastis]] à partir de la [[Deuxième Période Intermédiaire]] vers 1700 av. J.-C. ?
+Quelle déesse égyptienne avait son grand sanctuaire à Bubastis, dans le delta du Nil ?
 
 Qui est la protectrice des foyers et de la fertilité dans la religion égyptienne, souvent associée à la déesse [[Sekhmet]] ?
 
@@ -66,3 +67,5 @@ Quelle déesse égyptienne, considérée comme la fille de [[Râ]] et souvent co
 Dans la [[mythologie égyptienne]], quelle déesse, représentant la protection et la fertilité, était souvent associée à l'apparence d'un chat domestique et vénérait sur le site de [[Bubastis]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quelle déesse égyptienne de la joie du foyer, vénérée à Bubastis, est associée à la figure du chat ? <!-- fusion 2026-12-22 : reprise de « Bastet », écartée à la main -->
+
+Quelle déesse de la [[mythologie égyptienne]] était vénérée à [[Bubastis]] à partir de la [[Deuxième Période Intermédiaire]] vers 1700 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

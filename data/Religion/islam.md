@@ -20,12 +20,11 @@ indice_6 :
   - Hadith
 culture_g_score: 100
 culture_g_justification: "Religion mondiale majeure, l’islam est incontournable pour les questions d’histoire, de géographie, de civilisation, de textes et de religions comparées."
+revue_claude: 2026-12-27
 ---
 ![Image de islam](https://upload.wikimedia.org/wikipedia/commons/9/90/Kabood_%28Blue%29_mosque%2C_Tabriz%2C_Iran.jpg)
 
 ###### Questions
-
-Quelle est la seule religion à avoir fait l'objet d'une révélation à [[Mahomet]] entre 610 et 632 ap. J.-C. ?
 
 Comment appelle-t-on la religion monothéiste qui repose principalement sur le texte sacré du [[Coran]] et dont l'origine remonte au 7e siècle en [[Arabie]] ?
 
@@ -40,3 +39,7 @@ Un fait étonnant concernant l'islam est que c'est la religion ayant connu l'une
 Les enseignements de l'islam sont principalement issus du [[Coran]], livre sacré des musulmans, qui selon la tradition, a été révélé au prophète [[Mahomet]] sur une période de 23 ans, de 610 à 632. 
 
 L'islam est non seulement une religion, mais aussi un système de lois et de coutumes qui influence les cultures et les gouvernements dans de nombreux pays, dont certains se classent parmi les plus peuplés du monde musulman, comme [[Indonésie]] qui en 2010 comptait plus de 200 millions de fidèles musulmans.
+
+###### Archives questions
+
+Quelle est la seule religion à avoir fait l'objet d'une révélation à [[Mahomet]] entre 610 et 632 ap. J.-C. ? <!-- cm003 archivée 2026-11-23 -->
