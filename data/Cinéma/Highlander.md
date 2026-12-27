@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film culte des années 1980, régulièrement identifiable par son slogan, ses personnages et sa saga dérivée."
+revue_claude: 2026-12-27
 ---
 ![Image de Highlander](https://upload.wikimedia.org/wikipedia/commons/9/93/Guetteurs.jpg)
 

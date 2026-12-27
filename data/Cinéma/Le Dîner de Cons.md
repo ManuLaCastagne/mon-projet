@@ -24,6 +24,7 @@ questions:
  - Dès 93, dans quelle pièce de Francis Veber, portée par la suite à l'écran, interprète-t-il le rôle de Pierre Brochant?
 culture_g_score: 72
 culture_g_justification: "Comédie française culte et souvent citée pour Veber, Villeret, Pignon et ses répliques, mais d’impact surtout national."
+revue_claude: 2026-12-27
 ---
 ![Image de Le Dîner de Cons](https://upload.wikimedia.org/wikipedia/commons/0/04/Daniel_Pr%C3%A9vost_Jacques_Villeret_C%C3%A9sars.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a2/Genevi%C3%A8ve_Rochette_dans_Le_D%C3%AEner_de_cons.jpg -->
