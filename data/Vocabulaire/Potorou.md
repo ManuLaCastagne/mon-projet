@@ -14,13 +14,12 @@ indice_5 :
   - Herbivore
 indice_6 : 
   - Environnement forestier
+revue_claude: 2026-12-27
 ---
 
 ![Image de Potorou](https://upload.wikimedia.org/wikipedia/commons/3/37/Histoire_naturelle_des_mammif%C3%A8res%2C_avec_l%27indication_de_leurs_moeurs%2C_et_de_leurs_rapports_avec_les_arts%2C_le_commerce_et_l%27agriculture%3B_%281854%29_%2817949510081%29.jpg)
 
 ###### Questions
-
-Quel petit marsupial nocturne, vivant principalement en [[Australie]], est connu pour son nom commençant par "P" ?
 
 Quel animal rare, parfois appelé "[[rat-kangourou]]", est souvent associé à la forêt denses et aux heures crépusculaires ? <!-- score: 4 -->
 ###### Description
@@ -32,3 +31,7 @@ Ces animaux nocturnes, souvent appelés "rats-kangourous" en raison de leurs pat
 Une espèce connue, le [[Potorous longipes]], est malheureusement en danger critique d'extinction, attirant l'attention de nombreuses organisations de conservation de la biodiversité. 
 
 Les efforts pour sa protection sont soutenus par diverses initiatives, notamment par la [[Australian Wildlife Conservancy]], visant à restaurer son habitat naturel.
+
+###### Archives questions
+
+Quel petit marsupial nocturne, vivant principalement en [[Australie]], est connu pour son nom commençant par "P" ? <!-- cm003 archivée 2026-11-23 -->

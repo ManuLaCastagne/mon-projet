@@ -14,6 +14,7 @@ indice_5 :
   - Dérégolithisation
 indice_6 : 
   - Débris rocheux
+revue_claude: 2026-12-27
 ---
 
 ![Image de Régolite](https://upload.wikimedia.org/wikipedia/commons/8/89/Apollo_11_bootprint.jpg)

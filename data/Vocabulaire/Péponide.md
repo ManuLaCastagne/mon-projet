@@ -14,6 +14,7 @@ indice_5 :
   - Citrouille
 indice_6 : 
   - Giraumon
+revue_claude: 2026-12-27
 ---
 
 ![Image de Péponide](https://upload.wikimedia.org/wikipedia/commons/6/6e/Cucurbita_pepo_005.jpg)
