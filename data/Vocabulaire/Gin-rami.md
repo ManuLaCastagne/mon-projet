@@ -14,6 +14,7 @@ indice_5 :
   - table
 indice_6 : 
   - séquences
+revue_claude: 2026-12-27
 ---
 
 ![Image de Gin-rami](https://upload.wikimedia.org/wikipedia/commons/6/67/A_Game_of_Rummy.JPG)

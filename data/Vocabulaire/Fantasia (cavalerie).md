@@ -14,6 +14,7 @@ indice_5 :
   - Acrobatie équestre
 indice_6 : 
   - Costumes traditionnels
+revue_claude: 2026-12-27
 ---
 
 ![Image de Fantasia (Maghreb)](https://upload.wikimedia.org/wikipedia/commons/0/01/La_fantasia_Tbourida.webm)

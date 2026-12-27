@@ -14,6 +14,7 @@ indice_5 :
   - Canaux souterrains
 indice_6 : 
   - Agriculture aride
+revue_claude: 2026-12-27
 ---
 
 ![Image de Foggara](https://upload.wikimedia.org/wikipedia/commons/a/a9/Qanat_persian.png)
@@ -24,8 +25,6 @@ Quel est le système traditionnel de gestion de l'eau utilisé dans les oasis du
 
 Comment s'appelle la technique ancestrale, similaire aux [[Qanat]] d'Iran, employée dans les zones arides pour gérer l'irrigation par la construction de galeries souterraines ?
 
-Quel nom porte l'ingénieux système hydraulique, dont la structure permet de réguler l'eau en cas de précipitations rares, utilisé historiquement par les communautés vivant près des oasis ?
-
 ###### Description
 
 La "Foggara" est un ingénieux système d'irrigation souterrain utilisé dans les régions désertiques, notamment en [[Algérie]]. 
@@ -35,3 +34,7 @@ Ce procédé traditionnel est une prouesse d'ingénierie attribuée aux [[Berbè
 On trouve une impressionnante concentration de foggaras dans la vallée du Mzab, patrimoine mondial de l'[[UNESCO]], où elles continuent de soutenir la vie agricole locale. 
 
 L'écrivain [[Albert Camus]], dans ses récits, s'inspirait fréquemment de ces oasis irriguées par les foggaras, un témoignage de l'adaptation humaine face aux conditions arides.
+
+###### Archives questions
+
+Quel nom porte l'ingénieux système hydraulique, dont la structure permet de réguler l'eau en cas de précipitations rares, utilisé historiquement par les communautés vivant près des oasis ? <!-- cm003 archivée 2026-11-23 -->
