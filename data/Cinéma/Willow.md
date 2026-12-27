@@ -10,15 +10,15 @@ date:
 debut: 1988
 fin:
 indice_1:
-  - Ron Howard
+  - 1988
 indice_2:
-  - Val Kilmer
-indice_3:
   - Magie et créatures fantastiques
+indice_3:
+  - Val Kilmer
 indice_4:
   - George Lucas
 indice_5:
-  - 1988
+  - Ron Howard
 indice_6:
   - Elfe nommé Willow
 pays:
@@ -26,6 +26,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film de fantasy connu des amateurs de cinéma populaire, mais dont les possibilités de questions restent assez concentrées sur son univers et sa production."
+revue_claude: 2026-12-27
 ---
 ![Image de Willow](https://upload.wikimedia.org/wikipedia/fr/0/07/Willow_1988.png)
 
@@ -35,7 +36,7 @@ Quel film culte de [[fantasy]] des années 1980, dirigé par [[Ron Howard]], a i
 
 En 1988, quel film fantastique de Ron Howard avec Val Kilmer met en scène le peuple imaginaire des Nelwyns ?
 
-Dans quel lieu imaginaire se déroule l'intrigue du film où un bébé prophétique est destiné à renverser la méchante reine [[Bavmorda]] ? <!-- score: 2 -->
+Dans quel film de 1988 [[Jean Marsh]] joue-t-elle Bavmorda, reine maléfique qui veut éliminer le bébé Élora, promis à mettre fin à son règne ?
 
 Quelle œuvre cinématographique, sortie en 1988, met en vedette [[Warwick Davis]] dans le rôle d'un fermier aspirant à devenir sorcier ?
 

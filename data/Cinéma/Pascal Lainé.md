@@ -10,17 +10,17 @@ date:
 debut: 1942
 fin: 
 indice_1 : 
-  - prix Goncourt 1974
+  - écrivain et scénariste français
 indice_2 : 
-  - La Dentellière
+  - scénario adapté pour Claude Goretta
 indice_3 : 
   - film avec Isabelle Huppert
 indice_4 : 
-  - scénario adapté pour Claude Goretta
-indice_5 : 
   - adaptation de son roman
+indice_5 : 
+  - prix Goncourt 1974
 indice_6 : 
-  - écrivain et scénariste français
+  - La Dentellière
 questions:
  - A quel écrivain doit-on le roman "La Dentellière", prix Goncourt en 1974 et adapté au cinéma par Claude Goretta 3 ans plus tard?
 nationalite:
@@ -31,6 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Écrivain associé au prix Goncourt, à La Dentellière et à Isabelle Huppert, utile pour des croisements littérature-cinéma mais peu transversal au-delà."
+revue_claude: 2026-12-27
 ---
 ![Image de Pascal Lainé](https://upload.wikimedia.org/wikipedia/commons/6/6f/Roland_Lehoucq_-_Sylvie_Lain%C3%A9_-_Samedi_-_Utopiales_2015_-_E96A1584.jpg)
 
@@ -40,7 +41,7 @@ Quel romancier, connu pour son livre [[La Dentellière]], a vu son œuvre adapt�
 
 Quel écrivain français a reçu le [[Prix Goncourt]] en 1974 pour son roman adapté plus tard en film avec [[Isabelle Huppert]] dans le rôle principal ?
 
-Quel auteur, dont le roman a été porté à l'écran avec la participation du réalisateur suisse [[Claude Goretta]], a contribué involontairement à lancer la carrière cinématographique d'[[Isabelle Huppert]] en 1977 ?
+Quel écrivain reçoit le [[prix Médicis]] en 1971 pour « [[L'Irrévolution]] », roman sur un professeur contestataire face à de futurs chaudronniers ?
 
 ###### Description
 

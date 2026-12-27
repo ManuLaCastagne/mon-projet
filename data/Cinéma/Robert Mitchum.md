@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Grande star du cinéma américain classique, figure du film noir, célèbre pour La Nuit du chasseur."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

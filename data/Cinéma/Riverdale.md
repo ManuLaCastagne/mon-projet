@@ -7,6 +7,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Série populaire auprès d’un public jeune, mais généralement limitée à quelques questions sur ses personnages, son univers et ses références de comics."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

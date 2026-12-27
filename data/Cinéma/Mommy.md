@@ -27,15 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film important dans la carrière de Xavier Dolan et associé à Cannes et à son format carré, mais encore relativement spécialisé."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227162854.png]]
 ###### Questions
 
 Quel film réalisé par [[Xavier Dolan]] a remporté le Prix du Jury au [[Festival de Cannes]] en 2014 ?
 
-En 2014, dans quel film de [[Xavier Dolan]], récompensé à Cannes, une femme et son fils violent sont-ils aidés par une voisine?
+Dans quel film [[Suzanne Clément]] joue-t-elle Kyla, voisine bègue qui aide une veuve à élever son fils violent ?
 
-Quelle œuvre cinématographique utilise le format d'image 1:1 pour sublimer son esthétique visuelle ?
+Quel film canadien de 2014 est tourné en majorité au format carré 1:1, comme le clip « College Boy » réalisé un an plus tôt par le même cinéaste ?
 
 Dans quel film sorti en 2014 l'acteur [[Antoine-Olivier Pilon]] incarne-t-il un adolescent turbulent nommé Steve ?
 

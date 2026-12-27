@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Western majeur de Clint Eastwood, quatre fois oscarisé, souvent cité dans les questions de cinéma."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

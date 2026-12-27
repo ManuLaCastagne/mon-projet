@@ -24,6 +24,7 @@ questions:
  - En 1989, dans quel film de Louis Malle avec Michel Piccoli et Miou-Miou, une famille se réunit-elle pour des obsèques en mai 68 ?
 culture_g_score: 52
 culture_g_justification: "Film de Louis Malle lié à Mai 1968 et à plusieurs acteurs français, mais relativement secondaire dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Milou en Mai](https://upload.wikimedia.org/wikipedia/commons/1/1a/Eug%C3%A8ne_Le_Roy_-_Nicette_et_Milou%2C_1901.djvu)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Film de Louis Malle lié à Mai 1968 et à plusieurs a
 
 Quel film réalisé par [[Louis Malle]], sorti en 1990, explore les bouleversements familiaux et sociaux durant les événements de [[Mai 1968 en France]] ?
 
-Quelle œuvre cinématographique raconte l'histoire d'une famille de vignerons confrontée aux mouvements de grève et à la libération personnelle dans la campagne française de [[Bourgogne]] ?
+Dans quel film de 1990 [[Dominique Blanc]] obtient-elle le César du meilleur second rôle féminin, pour une réunion de famille dans une maison du Gers ?
 
-Quel long métrage, mettant en scène les acteurs [[Michel Piccoli]] et [[Miou-Miou]], dépeint les tensions et les aspirations d'une génération pendant une période de changement sociopolitique radical ?
+Dans quel film de 1990 [[Miou-Miou]] joue-t-elle Camille, dont la fille est interprétée par sa propre fille, [[Jeanne Herry]] ?
 
 ###### Description
 

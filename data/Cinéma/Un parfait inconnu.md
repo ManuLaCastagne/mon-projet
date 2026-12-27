@@ -21,6 +21,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Biopic récent de Bob Dylan utile par son sujet musical et son casting, mais encore moins installé dans les classiques des quiz."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261227161627.png]]
 ###### Questions

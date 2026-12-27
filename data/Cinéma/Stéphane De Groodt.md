@@ -24,16 +24,17 @@ questions:
   - Fin 2013, quel comédien belge joue dans "Voyage en Absurdie" ?
 culture_g_score: 56
 culture_g_justification: "Humoriste et acteur belge identifiable par le doublage et la télévision, mais encore secondaire dans une culture générale large."
+revue_claude: 2026-12-27
 ---
 ![Image de Stéphane De Groot](https://upload.wikimedia.org/wikipedia/commons/a/aa/St%C3%A9phane_De_Groodt_C%C3%A9sars_2015.jpg)
 
 ###### Questions
 
-Quel acteur, reconnu pour son talent d'imitation, a prêté sa voix à [[Gru]] dans le film d'animation [[Moi, moche et méchant]] sorti en 2010 ?
+Quel humoriste belge a été pilote automobile professionnel de 1985 à 2000, vice-champion du Benelux de Formule Ford ?
 
-Quel humoriste belge a incarné le personnage principal doublé dans le film d'animation [[Le Chat Potté]] dans sa version française en 2011 ?
+Quel acteur belge tient dès 2012 la chronique « [[Retour vers le futur]] » dans l'émission « [[Le Supplément]] » de [[Maïtena Biraben]] sur Canal+ ?
 
-Quel artiste polyvalent a réalisé son premier spectacle solo intitulé [[En parfait état de s'ébattre]] en 2013, jouant sur ses talents d'humoriste et d'imitateur ?
+Quel acteur belge tient en 2015 le premier rôle masculin de « [[Paris-Willouby]] » aux côtés d'[[Isabelle Carré]] ?
 
 ###### Description
 

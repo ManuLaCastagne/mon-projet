@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Comédie française populaire permettant des questions sur Claude François, les sosies et Benoît Poelvoorde, mais d'importance culturelle modérée."
+revue_claude: 2026-12-27
 ---
 ![Image de Podium](https://upload.wikimedia.org/wikipedia/commons/a/a4/Sean_Astin_1.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Comédie française populaire permettant des questions
 
 Quel film de [[Yann Moix]], sorti en 2004, est une adaptation de son propre roman portant sur le monde des sosies de célébrités avec [[Benoît Poelvoorde]] en vedette ?
 
-Quel film de [[Yann Moix]] a été un succès au box-office français en 2004, attirant plus de 3 millions de spectateurs ?
+Quel film vaut à [[Yann Moix]] une nomination au César de la meilleure première œuvre de fiction en 2005 ?
 
-Dans quel film du début des années 2000 l'acteur [[Jean-Paul Rouve]] joue-t-il le rôle d'un sosie de [[Claude François]] ?
+Dans quel film de 2004 [[Jean-Paul Rouve]] joue-t-il Couscous, sosie de [[Michel Polnareff]] sous le nom de Michel Polnar G ?
 
 ###### Description
 

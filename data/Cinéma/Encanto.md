@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Film d'animation Disney récent très populaire, oscarisé, aux chansons signées de Lin-Manuel Miranda."
 creation: cm033
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
