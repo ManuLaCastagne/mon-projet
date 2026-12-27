@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand grimpeur du Tour de France, Bahamontes est une référence historique du cyclisme mais demeure moins fréquent que les champions les plus célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Federico Bahamontes](https://upload.wikimedia.org/wikipedia/commons/6/66/Federico_Bahamontes_%281962%29.jpg)
 

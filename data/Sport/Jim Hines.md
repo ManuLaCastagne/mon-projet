@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier homme sous les dix secondes au 100 mètres, Hines est un classique de l’athlétisme mais associé à un nombre d’angles limité."
+revue_claude: 2026-12-27
 ---
 ![Image de Jim Hines](https://upload.wikimedia.org/wikipedia/commons/b/b8/Jim_Hines_1968.jpg)
 
@@ -37,7 +38,7 @@ Quel athlète est devenu le premier homme à courir le 100 mètres en moins de d
 
 Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux [[Jeux Olympiques|Jeux olympiques]] d'[[été 1968]] ?
 
-Qui a été le champion olympique du 100 mètres et a établi un record du monde légendaire en [[1968]] ?
+Quel sprinteur américain détient le record du monde du 100 m de 1968 à 1983, avec 9 s 95 ?
 
 ###### Description
 
@@ -48,3 +49,7 @@ Il est célèbre pour être le premier homme à franchir la barrière des 10 sec
 Un fait étonnant à son sujet est qu'il a brièvement joué comme wide receiver pour les [[Miami Dolphins]] dans la [[National Football League]] après sa carrière olympique. 
 
 Le record impressionnant de [[Jim Hines]] a tenu jusqu'en 1983, marquant une époque importante dans l'histoire de l'athlétisme.
+
+###### Archives questions
+
+Qui a été le champion olympique du 100 mètres et a établi un record du monde légendaire en [[1968]] ? <!-- cm003 remplacée 2026-11-23 -->

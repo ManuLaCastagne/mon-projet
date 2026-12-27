@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure historique du Paris-Dakar, exploitable via ses victoires en moto et en auto ainsi que sa direction du rallye."
+revue_claude: 2026-12-27
 ---
 ![Image de Hubert Auriol](https://upload.wikimedia.org/wikipedia/commons/2/2d/Festival_automobile_international_2012_-_Photocall_-_Hubert_Auriol_-_010.jpg)
 
@@ -35,8 +36,6 @@ culture_g_justification: "Figure historique du Paris-Dakar, exploitable via ses 
 Quel pilote de rallye-raid français fut le premier à remporter le [[Paris-Dakar]] à la fois en moto (1981 et 1983) et en auto (1992) ?
 
 Quel aventurier est connu pour avoir été directeur du [[Rallye Dakar]] de 1995 à 2004, après une carrière de pilote marquée par des victoires emblématiques ?
-
-Quel compétiteur légendaire a participé à sa première édition du [[Dakar]] en 1979 et a laissé une empreinte indélébile sur l'épreuve jusqu'à son dernier rôle officiel en 2012 ?
 
 ###### Description
 
@@ -47,3 +46,7 @@ Surnommé "l'Africain", il a remporté le célèbre rallye deux fois en moto en 
 Un fait étonnant à son sujet est qu'il a terminé le [[Paris-Dakar]] de 1987 avec les chevilles cassées, affichant une détermination inébranlable qui a forgé sa légende. 
 
 Il a également marqué les esprits en devenant le directeur du [[Paris-Dakar]] de 1995 à 2004, illustrant une transition réussie de pilote à organisateur.
+
+###### Archives questions
+
+Quel compétiteur légendaire a participé à sa première édition du [[Dakar]] en 1979 et a laissé une empreinte indélébile sur l'épreuve jusqu'à son dernier rôle officiel en 2012 ? <!-- cm003 archivée 2026-11-23 -->

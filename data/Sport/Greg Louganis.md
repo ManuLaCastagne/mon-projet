@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Plongeur olympique emblématique associé à des exploits, à une blessure célèbre et à la question du VIH dans le sport."
+revue_claude: 2026-12-27
 ---
 ![Image de Greg Louganis](https://upload.wikimedia.org/wikipedia/commons/2/24/Greg_Louganis_%284226269508%29.jpg)
 
@@ -34,9 +35,7 @@ culture_g_justification: "Plongeur olympique emblématique associé à des explo
 
 Quel célèbre plongeur américain a remporté une médaille d'or aux [[Jeux olympiques]] de [[Séoul]] en [[1988]] malgré une blessure à la tête?
 
-Qui a été nommé [[Athlète de l'année]] en [[1988]] par l'Amateur Athletic Union après avoir remporté deux médailles d'or olympiques en plongeon?
-
-Quel plongeur a dévoilé sa séropositivité lors des [[Jeux olympiques]] de [[Sydney]] en [[2000]], choquant le monde du sport?
+Quel plongeur américain, quadruple champion olympique en 1984 et 1988, annonce publiquement sa séropositivité ?
 
 ###### Description
 
@@ -47,3 +46,9 @@ Il s'est illustré aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]] en
 Un fait étonnant sur [[Greg Louganis]] est qu'il a remporté le titre de plongeur de l'année de l'[[American USOC]] en 1986, mais peu de gens savent qu'il dansait aussi particulièrement bien et a failli poursuivre une carrière en danse professionnelle. 
 
 [[Greg Louganis]] a également été diagnostiqué séropositif juste avant les Jeux de 1988, un secret qu'il a gardé pendant des années, sans jamais laisser cela affecter ses performances exceptionnelles.
+
+###### Archives questions
+
+Quel plongeur a dévoilé sa séropositivité lors des [[Jeux olympiques]] de [[Sydney]] en [[2000]], choquant le monde du sport? <!-- cm003 remplacée 2026-11-23 -->
+
+Qui a été nommé [[Athlète de l'année]] en [[1988]] par l'Amateur Athletic Union après avoir remporté deux médailles d'or olympiques en plongeon? <!-- cm003 archivée 2026-11-23 -->

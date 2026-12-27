@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Nageuse française emblématique des années 1960, connue pour ses records, son surnom et sa médaille olympique."
+revue_claude: 2026-12-27
 ---
 ![Image de Christine Caron](https://upload.wikimedia.org/wikipedia/commons/c/c6/Christine_Caron_1966b.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Nageuse française emblématique des années 1960, con
 
 Quel est le nom de la nageuse qui a remporté la médaille d'argent du 100 mètres dos aux [[Jeux olympiques]] de [[Tokyo]] en [[1964]] ?
 
-Quelle sportive surnommée "Kiki" a battu le record mondial du 200 mètres dos à seulement 14 ans en [[1962]] ?
+Quelle nageuse surnommée « Kiki » bat en 1964 le record du monde du 100 m dos ?
 
-Qui est la nageuse française ayant remporté pas moins de 29 titres de [[championne de France]] entre [[1960]] et [[1967]] ?
+Quelle nageuse française, 29 fois championne de France, est porte-drapeau de la délégation française aux Jeux de 1968 ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Elle est surtout connue pour ses exploits en natation, notamment pour avoir batt
 Un fait étonnant et peu connu est qu'à seulement 15 ans, elle a participé aux [[Jeux Olympiques]] d'été de 1964 à [[Tokyo]], décrochant une médaille d'argent, ce qui montre son incroyable talent et précocité. 
 
 Après sa carrière sportive, [[Christine Caron]] est restée active dans le monde de la natation et a contribué à populariser ce sport en France.
+
+###### Archives questions
+
+Qui est la nageuse française ayant remporté pas moins de 29 titres de [[championne de France]] entre [[1960]] et [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle sportive surnommée "Kiki" a battu le record mondial du 200 mètres dos à seulement 14 ans en [[1962]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,12 +25,13 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitaine et sélectionneur marquant du rugby français, Fouroux peut être interrogé sur plusieurs périodes mais reste un sujet de niche."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques Fouroux](https://upload.wikimedia.org/wikipedia/commons/5/5f/Jacques_Fouroux_%281971%2C_La_Voulte%29.jpg)
 
 ###### Questions
 
-Quel joueur de [[rugby à XV]] français a été le capitaine de l'équipe nationale lors de la [[Tournée en Afrique du Sud]] de [[1971]] ?  
+Quel demi de mêlée conduit le XV de France au Grand Chelem 1977, réalisé avec les mêmes quinze joueurs ?
   
 Quel entraîneur a conduit l'équipe nationale française à remporter le Grand Chelem du [[Tournoi des Cinq Nations]] en [[1981]] ?  
   
@@ -45,3 +46,7 @@ Il a marqué l'histoire du rugby en tant que sélectionneur du [[XV de France]],
 Ce qui est étonnant, c'est que [[Jacques Fouroux]], surnommé "Le Petit Caporal" en raison de sa taille modeste (1,63 m), est l'un des plus petits joueurs à avoir jamais dirigé une équipe nationale de rugby. 
 
 Outre sa carrière de sélectionneur, il a également joué en tant que demi de mêlée pour le [[FC Grenoble]], où il a laissé une empreinte indélébile sur le club.
+
+###### Archives questions
+
+Quel joueur de [[rugby à XV]] français a été le capitaine de l'équipe nationale lors de la [[Tournée en Afrique du Sud]] de [[1971]] ? <!-- cm003 remplacée 2026-11-23 -->
