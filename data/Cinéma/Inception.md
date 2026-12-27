@@ -27,8 +27,7 @@ culture_g_score: 84
 culture_g_justification: "Blockbuster contemporain très célèbre, souvent interrogé par Nolan, les rêves, Leonardo DiCaprio, Hans Zimmer et les Oscars."
 revue_claude: 2026-12-14
 ---
-![Image de Inception](https://upload.wikimedia.org/wikipedia/commons/2/2e/Inception-wordmark.svg)
-
+![[Pasted image 20261227161715.png]]
 ###### Questions
 
 Quel film réalisé par [[Christopher Nolan]] en 2010 explore le concept de rêves imbriqués tout en intégrant une bande sonore composée par [[Hans Zimmer]] ?

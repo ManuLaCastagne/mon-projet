@@ -29,8 +29,7 @@ culture_g_score: 77
 culture_g_justification: "Palme d’or récente et film français marquant, fréquemment associé à Justine Triet, au procès et à ses récompenses."
 revue_claude: 2026-12-15
 ---
-![Image de Anatomie d'une chute](https://upload.wikimedia.org/wikipedia/commons/0/09/Anatomie_d%27une_chute_%28movie%29_Logo.png)
-
+![[Pasted image 20261227161521.png]]
 ###### Questions
 
 Quel film réalisé par [[Justine Triet]] a remporté la [[Palme d'or]] lors du [[Festival de Cannes]] 2023 ?

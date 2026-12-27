@@ -31,10 +31,7 @@ culture_g_score: 64
 culture_g_justification: "Film populaire de Scorsese avec DiCaprio, souvent reconnaissable grâce à son intrigue et son dénouement, mais pas un classique fondateur."
 revue_claude: 2026-12-03
 ---
-
-
-![Image de Shutter Island](https://upload.wikimedia.org/wikipedia/commons/a/aa/Shutter_Island.png)
-
+![[Pasted image 20261227161840.png]]
 ###### Questions
 
 Quel film réalisé par [[Martin Scorsese]] en 2010 met en vedette [[Leonardo DiCaprio]] dans le rôle d'un marshal enquêtant sur la disparition d'une patiente dans un hôpital psychiatrique isolé ?

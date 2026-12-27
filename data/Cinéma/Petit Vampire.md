@@ -31,9 +31,7 @@ culture_g_score: 40
 culture_g_justification: "Film d'animation identifiable grâce à Joann Sfar, mais sa diffusion et son importance restent limitées dans la culture générale."
 revue_claude: 2026-12-17
 ---
-
-![Image de Petit Vampire](https://upload.wikimedia.org/wikipedia/commons/6/6a/Morphy_-_Le_vampire%2C_1886.djvu)
-
+![[Pasted image 20261227161444.png]]
 ###### Questions
 
 Quel film d'animation de [[Joann Sfar]] (2020), adapté de sa propre bande dessinée, suit un enfant mort-vivant qui rêve d'aller à l'école ?

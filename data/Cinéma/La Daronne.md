@@ -29,8 +29,7 @@ culture_g_score: 32
 culture_g_justification: "Film français récent apprécié mais encore peu installé dans le socle des quiz généralistes."
 revue_claude: 2026-12-17
 ---
-![Image de La Daronne](https://upload.wikimedia.org/wikipedia/commons/7/7f/Rivi%C3%A8re_Daronne_-_Colombier-le-Vieux_%28FR07%29_-_2021-09-25_-_3.jpg)
-
+![[Pasted image 20261227161345.png]]
 ###### Questions
 
 Quel film de [[Jean-Paul Salomé]] sorti en 2020 met en scène [[Isabelle Huppert]] dans le rôle d'une interprète judiciaire qui se retrouve au cœur d'un trafic de drogue ?

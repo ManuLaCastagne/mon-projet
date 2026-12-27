@@ -29,8 +29,7 @@ culture_g_score: 60
 culture_g_justification: "Film de François Ozon régulièrement associé à Deneuve, Luchini, Depardieu et à l'émancipation féminine, sans être un classique incontournable."
 revue_claude: 2026-12-16
 ---
-![Image de Potiche](https://upload.wikimedia.org/wikipedia/commons/6/64/Trophy_Wife_performing.jpg)
-
+![[Pasted image 20261227161818.png]]
 ###### Questions
 
 Quel film réalisé par [[François Ozon]] en 2010 met en scène [[Catherine Deneuve]] dans le rôle d'une femme prenant la direction d'une entreprise familiale dans les années 1970 ?

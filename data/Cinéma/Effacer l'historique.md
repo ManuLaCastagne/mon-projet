@@ -33,7 +33,7 @@ culture_g_score: 40
 culture_g_justification: "Comédie satirique française pertinente sur le numérique, mais trop récente et relativement peu connue pour être prioritaire."
 revue_claude: 2026-12-27
 ---
-![Image de Effacer l'historique](https://upload.wikimedia.org/wikipedia/commons/7/79/Del%26Undel_vs._RevDel-_RevDelete_History.png)
+![[Pasted image 20261227161247.png]]
 
 ###### Questions
 
