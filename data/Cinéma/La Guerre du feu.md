@@ -24,6 +24,7 @@ indice_6:
   - Sagaie et Feu
 culture_g_score: 68
 culture_g_justification: "Film marquant d'Annaud sur la préhistoire, le feu et le langage, régulièrement mobilisé mais avec un nombre d'angles limité."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20260803213438.png]]
 ###### Questions

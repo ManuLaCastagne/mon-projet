@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 76
 culture_g_justification: Franchise connue reliant littérature jeunesse, fantasy, mythologie chrétienne, cinéma et acteurs internationaux.
 verifie_cm034: 2026-11-25
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261223103224.png]]
 ###### Questions

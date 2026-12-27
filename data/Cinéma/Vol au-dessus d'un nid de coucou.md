@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Classique du cinéma américain, lauréat des cinq principaux Oscars, très présent en culture générale."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

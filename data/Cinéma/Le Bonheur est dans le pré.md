@@ -25,7 +25,7 @@ questions:
  - Joué par Michel Serrault, qui profite de sa ressemblance avec un homme disparu pour fuir son quotidien, j'exalte les joies du terroir. Film d'Etienne Chatiliez avec Eddy Mitchell et Sabine Azéma…
 culture_g_score: 64
 culture_g_justification: "Comédie française populaire de Chatiliez, utile pour les César, ses acteurs et la satire sociale, sans atteindre le rang des classiques mondiaux."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261223162804.png]]
 ###### Questions

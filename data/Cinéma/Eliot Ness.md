@@ -25,7 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure liée à la prohibition, à Al Capone et aux Incorruptibles, permettant des questions historiques, policières et cinématographiques."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Eliot Ness](https://upload.wikimedia.org/wikipedia/commons/b/b1/Eliotness.jpg)
 

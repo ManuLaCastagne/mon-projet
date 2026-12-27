@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Monument du cinéma français, associé à de nombreux classiques, genres, réalisateurs et personnages mémorables."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Jean Gabin](https://upload.wikimedia.org/wikipedia/commons/7/7d/Jean_Gabin_1958.jpg)
 

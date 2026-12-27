@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur et acteur populaire du cinéma français, utile pour les comédies, les adaptations de Pagnol et la carrière de Pierre Richard."
+revue_claude: 2026-12-27
 ---
 ![Image de Yves Robert](https://upload.wikimedia.org/wikipedia/commons/9/94/Yves_Robert_%281979%29.jpg)
 

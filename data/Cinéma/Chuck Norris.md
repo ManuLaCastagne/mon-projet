@@ -30,6 +30,7 @@ culture_g_score: 62
 culture_g_justification: "Star des films d'action et de Walker, Texas Ranger, devenue un mème mondial ; morte en 2026."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
@@ -38,10 +39,10 @@ Quel acteur affronte [[Bruce Lee]] au Colisée de Rome dans « [[La Fureur du dr
 
 Quel acteur incarne Cordell Walker dans la série « [[Walker, Texas Ranger]] » (1993-2001) ?
 
-Quel ancien champion de karaté devenu star des films d'action, héros d'innombrables blagues sur son invincibilité, meurt le 19 mars 2026 à Hawaï, à 86 ans ? <!-- cm063 actualité 2026-12-23 -->
+Quel ancien champion de karaté devenu star des films d'action, héros d'innombrables blagues sur son invincibilité, meurt le 19 mars 2026 à [[Hawaï]], à 86 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 
-Chuck Norris est un acteur et karatéka américain né le 10 mars 1940 dans l'Oklahoma. Champion de karaté, il affronte [[Bruce Lee]] dans « [[La Fureur du dragon]] » (1972), puis devient une star des films d'action et le héros de la série « [[Walker, Texas Ranger]] ».
+Chuck Norris est un acteur et karatéka américain né le 10 mars 1940 dans l'[[Oklahoma]]. Champion de karaté, il affronte [[Bruce Lee]] dans « [[La Fureur du dragon]] » (1972), puis devient une star des films d'action et le héros de la série « [[Walker, Texas Ranger]] ».
 
-Il meurt le 19 mars 2026 à Hawaï, à 86 ans.
+Il meurt le 19 mars 2026 à [[Hawaï]], à 86 ans.

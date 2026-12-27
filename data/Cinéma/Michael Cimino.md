@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur important de l’histoire hollywoodienne, surtout grâce à Voyage au bout de l’enfer et La Porte du paradis."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Michael Cimino](https://upload.wikimedia.org/wikipedia/commons/5/5a/Michael_Cimino_%28actor%29_-_2021_%28tqsZ0IXtcfM%29.jpg)
 

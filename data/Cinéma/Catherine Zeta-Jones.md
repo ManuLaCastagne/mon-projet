@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice internationale souvent associée à Zorro, Chicago et Michael Douglas, mais moins incontournable que les grandes figures du cinéma."
+revue_claude: 2026-12-27
 ---
 ![Image de Catherine Zeta-Jones](https://upload.wikimedia.org/wikipedia/commons/4/4d/Catherine_Zeta-Jones_Feb05.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/10/Catherine_Zeta_Jones_Signature.png -->

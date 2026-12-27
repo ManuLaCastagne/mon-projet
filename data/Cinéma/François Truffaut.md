@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure de la Nouvelle Vague et du cinéma mondial, dont les films, écrits, critiques et collaborations ouvrent de nombreux angles."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de François Truffaut](https://upload.wikimedia.org/wikipedia/commons/6/6e/Fran%C3%A7ois_Truffaut_%281965%29.jpg)
 
@@ -39,8 +39,6 @@ revue_claude: 2026-11-23
 Quel cinéaste dédie son film "Les Quatre Cents Coups" au critique de cinéma [[André Bazin]], disparu quelques mois plus tôt, qui est un des fondateurs des "Cahiers du cinéma" ?
 
 Quel réalisateur de la [[Nouvelle Vague]] joue le scientifique français Lacombe dans [[Rencontres du troisième type]] de [[Steven Spielberg]] (1977) ?
-
-Quel réalisateur a remporté le prix du meilleur réalisateur au [[Festival de Cannes]] pour le film [[La Nuit Américaine]] en 1973?
 
 Quel cinéaste français a débuté sa carrière en tant que critique de cinéma pour la fameuse revue [[Les Cahiers du Cinéma]] avant de réaliser son premier film en 1959, [[Les Quatre Cents Coups]]?
 
@@ -51,3 +49,5 @@ François Truffaut, né en 1932 à Paris, est l'un des fondateurs de la [[Nouvel
 ###### Archives questions
 
 Quel célèbre réalisateur français a refusé de participer au film culte [[Apocalypse Now]] de [[Francis Ford Coppola]] en 1979? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel réalisateur a remporté le prix du meilleur réalisateur au [[Festival de Cannes]] pour le film [[La Nuit Américaine]] en 1973? <!-- cm003 archivée 2026-11-23 -->

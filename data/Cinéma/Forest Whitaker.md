@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur oscarisé associé à quelques rôles marquants, mais moins transversal et incontournable que les très grandes stars américaines."
+revue_claude: 2026-12-27
 ---
 ![Image de Forest Whitaker](https://upload.wikimedia.org/wikipedia/commons/4/4b/Forest_Whitaker_by_Gage_Skidmore.jpg)
 
@@ -39,8 +40,12 @@ Quel acteur américain a remporté l'Oscar du meilleur acteur en 2007 pour son r
 
 Qui a incarné [[Idi Amin Dada]], l'ancien dictateur ougandais, dans un film sorti en 2006 ?
 
-Quel acteur a joué dans le film "[[Ghost Dog : La Voie du samouraï]]" réalisé par [[Jim Jarmusch]] en 1999 ?
+Quel acteur tient le rôle-titre du film « [[Ghost Dog : La Voie du samouraï]] » réalisé par [[Jim Jarmusch]] en 1999 ?
 
 ###### Description
 
 [[Forest Whitaker]] est un acteur et réalisateur américain reconnu pour ses performances intenses et son jeu nuancé. Il a remporté l'Oscar du meilleur acteur en 2007 pour son rôle du dictateur ougandais [[Idi Amin]] dans le film [[Le Dernier Roi d'Écosse]] (2006). Whitaker a également joué dans d'autres films mémorables comme [[Bird]] (1988), pour lequel il a incarné le légendaire saxophoniste [[Charlie Parker]], et [[Ghost Dog: The Way of the Samurai]] (1999), un film culte réalisé par [[Jim Jarmusch]]. Outre ses rôles au cinéma, il a pris part à des projets célèbres tels que la série télévisée [[The Shield]] entre 2006 et 2007, où il incarnait le lieutenant [[Jon Kavanaugh]].
+
+###### Archives questions
+
+Quel acteur a joué dans le film "[[Ghost Dog : La Voie du samouraï]]" réalisé par [[Jim Jarmusch]] en 1999 ? <!-- cm003 remplacée 2026-11-23 -->

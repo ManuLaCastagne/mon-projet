@@ -24,7 +24,7 @@ questions:
  - En 2010, quel film de Xavier Beauvois, avec Lambert Wilson, évoque le destin tragique des moines de Tibhirine ?
 culture_g_score: 77
 culture_g_justification: "Film français primé et inspiré d'un fait réel marquant, reliant cinéma, religion, Algérie, terrorisme et histoire contemporaine."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Des Hommes et des dieux](https://upload.wikimedia.org/wikipedia/commons/2/27/Des_hommes_et_des_dieux_Cannes_2010.jpg)
 

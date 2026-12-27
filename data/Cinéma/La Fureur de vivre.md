@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Film culte des années 1950, indissociable du mythe de James Dean."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

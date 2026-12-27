@@ -31,6 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Acteur et réalisateur mondialement connu grâce à L’Arme fatale, Braveheart et La Passion du Christ."
+revue_claude: 2026-12-27
 ---
 ![Image de Mel Gibson](https://upload.wikimedia.org/wikipedia/commons/9/95/Mel_Gibson_Cannes_2016_2.jpg)
 

@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Thriller très connu et souvent questionné pour Verhoeven, Sharon Stone, sa scène célèbre et la controverse sexuelle."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Basic Instinct](https://upload.wikimedia.org/wikipedia/commons/2/20/Basic_Instinct_Cannes_1992.jpg)
 

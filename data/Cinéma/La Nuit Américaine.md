@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 64
 culture_g_justification: "Film important de Truffaut sur le cinéma et le tournage, mais moins fréquemment interrogé que Les Quatre Cents Coups ou Jules et Jim."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

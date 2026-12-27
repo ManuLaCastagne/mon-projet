@@ -24,6 +24,7 @@ questions:
  - Dans "Star Wars", quel droïde de protocole, très bavard...
 culture_g_score: 93
 culture_g_justification: "Personnage immédiatement identifiable de Star Wars, exploitable par des questions sur les droïdes, Anthony Daniels, Anakin et la saga entière."
+revue_claude: 2026-12-27
 ---
 ![Image de C3-PO](https://upload.wikimedia.org/wikipedia/commons/2/20/France_PO-C3.jpg)
 
@@ -33,7 +34,7 @@ Quel personnage de [[Star Wars]], spécialiste en langues, a été construit par
 
 Quel droïde raconte les événements de la saga [[Star Wars]] dans le film de 1983 [[Le Retour du Jedi]] ?
 
-Quel personnage a été doublé par [[Anthony Daniels]] dans tous les films [[Star Wars]] depuis le premier opus en 1977 ?
+Quel droïde de [[Star Wars]] est interprété par Anthony Daniels depuis le premier film de 1977 ?
 
 ###### Description
 
@@ -44,3 +45,7 @@ Interprété par l'acteur [[Anthony Daniels]], [[C-3PO]] est connu pour sa maît
 Ce personnage doré est souvent accompagné de son fidèle acolyte, le droïde astromécano [[R2-D2]], formant un duo comique et attachant dans les nombreux films de la saga. 
 
 [[C-3PO]] joue un rôle central dans les événements galactiques, notamment lorsqu'il aide la [[Rébellion]] à traduire le langage de l'[[Ewok]] dans "Star Wars: Episode VI - Return of the Jedi", sorti en 1983.
+
+###### Archives questions
+
+Quel personnage a été doublé par [[Anthony Daniels]] dans tous les films [[Star Wars]] depuis le premier opus en 1977 ? <!-- cm003 remplacée 2026-11-23 -->

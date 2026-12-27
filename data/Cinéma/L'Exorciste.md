@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 70
 culture_g_justification: "Classique du cinéma d'horreur, adapté d'un roman à succès, avec plusieurs repères (réalisateur, actrice, musique, Oscars)."
 creation: cm033
-revue_claude: 2026-12-08
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

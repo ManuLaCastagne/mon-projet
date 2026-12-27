@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisatrice et actrice contemporaine très connue, désormais exploitable à travers Lady Bird, Barbie, Frances Ha et les Oscars."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Greta Gerwig](https://upload.wikimedia.org/wikipedia/commons/1/1c/Greta_Gerwig_Berlinale_2018.jpg)
