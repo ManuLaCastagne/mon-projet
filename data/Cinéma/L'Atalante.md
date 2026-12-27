@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Atalante (société de production)
 tags:
   - Cinéma
   - France
@@ -25,6 +23,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Chef-d'œuvre du cinéma français, régulièrement cité parmi les plus grands films de tous les temps."
 creation: cm033
+revue_claude: 2026-12-26
 ---
 
 ###### Questions
@@ -48,6 +47,8 @@ Gaumont remonte le film de 84 à 65 minutes et le sort sous le titre de la chans
 Ancien en-tête (fiche « Atalante (société de production) », sujet introuvable) : date 2004/10/06 ; debut 2004 ; indices Paris ; cinéma indépendant ; salles d'art et d'essai ; quartier latin ; cinéphilie ; films d'auteur ; score 27 <!-- cm071 recentrée sur L'Atalante de Jean Vigo 2026-12-23 -->
 
 Quelle chasseresse, ayant appris d'un oracle qu'elle ne pourrait échapper au mariage, épouse Hippoménès, le seul à l'avoir battue à la course à pied? <!-- cm071 question TV de l'en-tête retirée 2026-12-23 : elle porte sur Atalante (mythologie), où elle figure déjà -->
+
+aliases : Atalante (société de production) <!-- cm101 alias retiré 2026-12-26 : ancien sujet de la fiche (une société de production), sans rapport avec le film de Jean Vigo -->
 
 ###### Archives description
 

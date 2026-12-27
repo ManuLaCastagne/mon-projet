@@ -25,11 +25,11 @@ questions:
 realisateur:
   - "[[Tommy Lee Jones]]"
 pays:
-  - "Mexique"
-identite: a_verifier
+  - "États-Unis"
+identite: verifiee
 culture_g_score: 68
 culture_g_justification: "Film cannois important, exploitable via Tommy Lee Jones, Guillermo Arriaga, le western et ses récompenses."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-26
 ---
 ![Image de Trois Enterrements](https://upload.wikimedia.org/wikipedia/commons/b/ba/Tommy_Lee_Jones_1_%287271615272%29.jpg)
 
@@ -52,3 +52,7 @@ Quel récit cinématographique emblématique explore le thème de la rédemption
 Quel film, premier long métrage derrière la caméra pour [[Tommy Lee Jones]], a remporté le [[Prix du scénario]] et le [[Prix d'interprétation masculine]] pour [[Tommy Lee Jones]] lui-même au Festival de Cannes en 2005 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Dans quel film réalisé par [[Tommy Lee Jones]] en 2005, [[Guillermo Arriaga]] a-t-il écrit le scénario centré sur la promesse de rendre justice à un ami décédé de manière tragique ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives en-tête
+
+pays : Mexique <!-- cm078 corrigée 2026-12-26 : film franco-américain, pays de production : États-Unis et France (Wikipédia FR « Trois Enterrements ») -->

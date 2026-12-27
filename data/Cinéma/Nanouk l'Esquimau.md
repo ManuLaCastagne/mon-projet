@@ -23,11 +23,11 @@ indice_6 :
 questions:
  - 1922, quel film tourné dans le Grand Nord canadien  est l'un des premiers films documentaires de long-métrage ?
 pays:
-  - "France"
-identite: a_verifier
+  - "États-Unis"
+identite: verifiee
 culture_g_score: 80
 culture_g_justification: "Documentaire fondateur de Robert Flaherty, incontournable pour l’histoire du cinéma, le documentaire et les représentations des peuples arctiques."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-26
 ---
 ![Image de Nanouk l'Esquimau](https://upload.wikimedia.org/wikipedia/commons/3/33/Nanook_of_the_north.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/08/Nanook_of_the_North.webm -->
@@ -51,3 +51,7 @@ Quel film documentaire muet, sorti en 1922, est souvent considéré comme l'un d
 Quel long-métrage, réalisé par [[Robert Flaherty]], a été tourné dans la région de la [[baie d'Hudson]] et a inspiré d'innombrables cinéastes en mélangeant réalité et mise en scène pour raconter le quotidien des peuples arctiques ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel film a été produit par la [[Revillon Frères]], une entreprise de fourrures française, contribuant à la promotion mondiale des cultures inuites sous une approche cinématographique inédite lors de sa sortie ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives en-tête
+
+pays : France <!-- cm078 corrigée 2026-12-26 : documentaire américain de Robert Flaherty, sorti aux États-Unis ; la France n'est que coproductrice par Révillon Frères (Wikipédia FR « Nanouk l'Esquimau ») -->

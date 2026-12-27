@@ -26,11 +26,11 @@ questions:
 nationalite:
   - "Allemagne"
 metier:
-  - "conceptuel"
-identite: a_verifier
+  - "artiste"
+identite: verifiee
 culture_g_score: 51
 culture_g_justification: "Beuys offre plusieurs angles sur Fluxus, la performance et l’art conceptuel, mais demeure une référence relativement spécialisée."
-revue_claude: 2026-12-23
+revue_claude: 2026-12-26
 ---
 ![Image de Joseph Beuys](https://upload.wikimedia.org/wikipedia/commons/0/0f/Beuys-Feldman-Gallery.jpg)
 
@@ -57,3 +57,7 @@ De plus, [[Beuys]] fut professeur à l'[[Académie des beaux-arts de Düsseldorf
 Quel artiste allemand, connu pour ses actions artistiques performatives, a passé huit jours enfermé avec un coyote à [[New York]] en 1974 dans une performance intitulée "[[I Like America and America Likes Me]]" ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel membre fondateur du mouvement artistique [[Fluxus]] a créé une œuvre monumentale comprenant 7 000 chênes, intitulée "[[7000 Oaks]]", débutée lors de la [[documenta 7]] en 1982 à [[Kassel]], [[Allemagne]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives en-tête
+
+metier : conceptuel <!-- cm078 corrigée 2026-12-26 : « conceptuel » n'est pas un métier ; « artiste allemand » (Wikipédia FR « Joseph Beuys ») -->
