@@ -28,6 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Le Palais d’Hiver est un symbole de la Russie impériale et de la révolution de 1917, très rentable dans les quiz historiques et artistiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Palais d'Hiver](https://upload.wikimedia.org/wikipedia/commons/7/7c/Winter_Palace_Panorama_4.jpg)
 

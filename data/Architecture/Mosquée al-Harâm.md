@@ -22,13 +22,12 @@ indice_6:
   - Al Safa et Al Marwah
 culture_g_score: 92
 culture_g_justification: "Lieu central de l’islam abritant la Kaaba, la Mosquée al-Harâm ouvre de nombreux angles religieux, historiques, géographiques et architecturaux."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Grande Mosquée de La Mecque](https://upload.wikimedia.org/wikipedia/commons/3/3f/Great_Mosque_of_Mecca1.jpg)
 
 ###### Questions
-
-Quel est le lieu de culte islamique qui a connu une rénovation majeure entre [[2011]] et [[2016]] pour accueillir plus de pèlerins lors du [[Hadj]] ? <!-- score: 2 -->
 
 Quel édifice religieux, situé dans la ville sainte de [[La Mecque]], est reconnu pour abriter la [[Kaaba]] au sein de sa cour centrale ?
 
@@ -41,3 +40,7 @@ Elle a été construite autour de la [[Kaaba]], la structure cubique que les mus
 Fait surprenant, la mosquée peut accueillir plus de 2,5 millions de fidèles pendant le pèlerinage annuel du [[Hadj]], établissant un record de capacité d'accueil pour un site religieux. 
 
 Le complexe de la mosquée a subi de nombreuses rénovations et extensions depuis sa construction originelle, avec un agrandissement significatif sous le règne du roi [[Abdullah]] débuté en 2008.
+
+###### Archives questions
+
+Quel est le lieu de culte islamique qui a connu une rénovation majeure entre [[2011]] et [[2016]] pour accueillir plus de pèlerins lors du [[Hadj]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

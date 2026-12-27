@@ -25,12 +25,13 @@ questions:
  - Sur un éperon rocheux près de Fussen, en Allemagne. Célèbre château du roi Louis II de Bavière, comprenant 200 pièces dont 15 sont ouvertes à la visite.
 culture_g_score: 84
 culture_g_justification: "Neuschwanstein est un château mondialement reconnaissable, exploitable en architecture, histoire bavaroise, tourisme et culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Neuschwanstein](https://upload.wikimedia.org/wikipedia/commons/f/f8/Schloss_Neuschwanstein_2013.jpg)
 
 ###### Questions
 
-Quel château a servi d'inspiration pour le château de la Belle au bois dormant de [[Walt Disney]] après sa visite en [[Bavière]] en 1955 ?  
+Quel château bavarois a inspiré le château de la Belle au bois dormant de Disneyland ?
 
 Quel édifice, situé près de [[Füssen]] et construit en 1869, a été commandé par le roi [[Louis II de Bavière]] mais terminé après sa mort en 1886 ?  
 
@@ -45,3 +46,7 @@ Considéré comme l'une des inspirations pour le château de [[La Belle au bois 
 Un fait étonnant est que [[Ludwig II]] ne put jamais voir le château totalement achevé ; il mourut mystérieusement en 1886, alors même que seules 15 des 200 pièces prévues étaient finies. 
 
 Ce chef-d'œuvre de l'architecture, avec ses 19 tours et ses magnifiques fresques, se distingue par un souci du détail inégalé pour son époque.
+
+###### Archives questions
+
+Quel château a servi d'inspiration pour le château de la Belle au bois dormant de [[Walt Disney]] après sa visite en [[Bavière]] en 1955 ? <!-- cm003 remplacée 2026-11-23 -->

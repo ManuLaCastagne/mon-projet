@@ -24,6 +24,7 @@ questions:
   - Depuis 1999, dans quel palais berlinois de style néoclassique, surmonté d'une coupole, est établi le Bundestag...
 culture_g_score: 96
 culture_g_justification: "Édifice central de l'histoire politique allemande, associé à l'incendie de 1933, à la réunification et à l'art contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Reichstag](https://upload.wikimedia.org/wikipedia/commons/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg)
 
@@ -34,8 +35,6 @@ Quel bâtiment emblématique de [[Berlin]] a été incendié en 1933, un événe
 
 Quel édifice a été enveloppé par les artistes [[Christo]] et [[Jeanne-Claude]] en 1995, transformant temporairement ce symbole politique en œuvre d'art ?
 
-Quel lieu a été le témoin de la signature en 1999 du statut de [[Berlin]] en tant que capitale politique de l'[[Allemagne]] réunifiée ?
-
 ###### Description
 
 Le [[Reichstag]] est un bâtiment historique situé à [[Berlin]], capitale de [[l'Allemagne]], qui sert de siège au parlement allemand, le [[Bundestag]]. 
@@ -45,3 +44,7 @@ Construit initialement en 1894, il a été le théâtre de nombreux événements
 Après la réunification allemande, il a été rénové par l'architecte britannique [[Norman Foster]] et a rouvert en 1999 avec une célèbre coupole en verre symbolisant la transparence politique. 
 
 Fait étonnant : le bâtiment du [[Reichstag]] accueille le plus haut drapeau national d'Allemagne, hissant ses couleurs à une altitude de 55,5 mètres au-dessus du sol, un détail souvent méconnu du grand public.
+
+###### Archives questions
+
+Quel lieu a été le témoin de la signature en 1999 du statut de [[Berlin]] en tant que capitale politique de l'[[Allemagne]] réunifiée ? <!-- cm003 archivée 2026-11-23 -->

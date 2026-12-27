@@ -1,6 +1,7 @@
 ---
 culture_g_score: 88
 culture_g_justification: "Vestige emblématique de Jérusalem et du judaïsme, le Mur des Lamentations est fréquent dans les questions religieuses, historiques et géopolitiques."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
