@@ -35,7 +35,7 @@ revue_claude: 2026-12-15
 
 ###### Questions
 
-Quel acteur et réalisateur né à [[Saint-Germain-en-Laye]] réalise ''[[Au revoir là-haut (film)|Au revoir là-haut]]'' ?
+Quel acteur et réalisateur né à [[Saint-Germain-en-Laye]] réalise ''[[Au revoir là-haut|Au revoir là-haut]]'' ?
 
 Quel acteur et réalisateur signe ''[[Bernie (film, 1996)|Bernie]]'' et ''[[Adieu les cons]]'' ?
 ###### Description

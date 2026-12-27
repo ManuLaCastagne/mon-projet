@@ -38,4 +38,10 @@ Quel tandem de réalisateurs est responsable du film « [[Le Sens de la Fête]] 
 
 ###### Description
 
-[[Éric Toledano]] et [[Olivier Nakache]] sont deux réalisateurs et scénaristes français qui se sont fait connaître grâce à leur film [[Intouchables]], sorti en 2011, qui a été un succès international avec plus de 19 millions d'entrées en France. Leur collaboration a débuté bien avant ce triomphe, avec des films tels que [[Nos jours heureux]] en 2006, une comédie sur les séjours en colonie de vacances, qui a aussi trouvé son public. Leur style se caractérise par une approche humaine et souvent humoristique de sujets sociétaux, comme en témoigne leur œuvre [[Le Sens de la fête]] sortie en 2017, qui explore les dessous de l'organisation d'un mariage. En 2019, ils ont poursuivi dans cette veine avec [[Hors normes]], un film qui aborde le thème de l'autisme, montrant une fois encore leur capacité à traiter des sujets sérieux avec une sensibilité unique.
+[[Éric Toledano]] et [[Olivier Nakache]] sont deux réalisateurs et scénaristes français qui se sont fait connaître grâce à leur film [[Intouchables]], sorti en 2011, qui a été un succès international avec plus de 19 millions d'entrées en France. 
+
+Leur collaboration a débuté bien avant ce triomphe, avec des films tels que [[Nos jours heureux]] en 2006, une comédie sur les séjours en colonie de vacances, qui a aussi trouvé son public. 
+
+Leur style se caractérise par une approche humaine et souvent humoristique de sujets sociétaux, comme en témoigne leur œuvre [[Le Sens de la fête]] sortie en 2017, qui explore les dessous de l'organisation d'un mariage. 
+
+En 2019, ils ont poursuivi dans cette veine avec [[Hors normes]], un film qui aborde le thème de l'autisme, montrant une fois encore leur capacité à traiter des sujets sérieux avec une sensibilité unique.

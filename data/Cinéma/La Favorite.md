@@ -21,13 +21,13 @@ culture_g_score: 60
 culture_g_justification: Film d'auteur bien récompensé, exploitable par le cinéma, les Oscars et l'histoire britannique, mais de notoriété intermédiaire.
 revue_claude: 2026-12-27
 ---
-![Image de La Favorite](https://upload.wikimedia.org/wikipedia/commons/d/d3/Gilbert_Duprez_%26_Rosine_Stoltz_in_Donizetti%27s_La_Favorite.jpg)
+![[Pasted image 20261227164811.png]]
 
 ###### Questions
 
 Quel film réalisé par [[Yorgos Lanthimos]] en 2018 explore les rivalités politiques et personnelles dans la cour de la reine Anne au début du XVIIIe siècle ?
 
-En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine Anne à la cour britannique au XVIIIe siècle ?
+En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine [[Anne d'Angleterre]] à la cour britannique au XVIIIe siècle ?
 
 ###### Description
 

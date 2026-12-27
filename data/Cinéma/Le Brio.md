@@ -30,8 +30,7 @@ identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français récent connu pour Camélia Jordana et son concours d’éloquence, mais aux possibilités de questions assez limitées."
 ---
-![Image de Le Brio](https://upload.wikimedia.org/wikipedia/commons/d/df/From_the_trailer_of_the_film_%22Le_Brio%22_%28Y._Attal%2C_2017%29.jpg)
-
+![[Pasted image 20261227164320.png]]
 ###### Questions
 
 Quel film réalisé par [[Yvan Attal]] en 2017 explore la relation entre une étudiante en droit et un professeur controversé ?

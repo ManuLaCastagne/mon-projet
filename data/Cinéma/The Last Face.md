@@ -29,9 +29,9 @@ revue_claude: 2026-12-17
 ![[Pasted image 20261227163905.png]]
 ###### Questions
 
-Quel film de 2016 raconte l'amour d'une directrice d'organisation humanitaire et d'un médecin au [[Liberia]], ravagé par la guerre civile ?
+Quel film de 2016 de [[Sean Penn]], peu salué par la critique, raconte l'amour d'une directrice d'organisation humanitaire et d'un médecin au [[Liberia]], ravagé par la guerre civile ?
 
-Dans quel film [[Charlize Theron]] joue-t-elle Wren Petersen et [[Javier Bardem]] le médecin Miguel Leon ?
+Dans quel film de [[Sean Penn]] [[Charlize Theron]] joue-t-elle Wren Petersen et [[Javier Bardem]] le médecin Miguel Leon ?
 
 ###### Description
 
