@@ -6,7 +6,8 @@ Le Product Owner (Emmanuel) a délégué le nettoyage le 23/11/2026 : agir seul 
 > **Décision du PO du 27/12/2026 : plus d'archives de questions.** Une question écartée ou remplacée n'est plus conservée dans
 > la fiche (la section `###### Archives questions` encombrait le graphe Obsidian de liens sans intérêt). Les outils
 > d'application l'écrivent encore : `purger_archives_questions.py` la retire **avant tout commit de fiches**, quelle que soit
-> la procédure (nettoyage, étape 6 ; créations ; corrections de tickets ; fusions). L'historique
+> la procédure (nettoyage, étape 6 ; créations ; corrections de tickets ; fusions, en passant aussi la fiche absorbée
+> déplacée dans `archives/fusions/`). L'historique
 > reste dans Git. Partout où ce document dit qu'une question est « archivée », comprendre « retirée de la fiche ».
 > Les autres archives (description, en-tête, clés `*_archive_*`, fiches fusionnées dans `archives/fusions/`) ne changent pas.
 Lire aussi `PASSATION.md` (même dossier) : état d'avancement, pièges connus, outils `wp_extrait.py` et `renommer.py`, questions ouvertes pour le PO.
