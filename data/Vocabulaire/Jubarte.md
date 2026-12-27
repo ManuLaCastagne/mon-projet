@@ -14,6 +14,7 @@ indice_5 :
   - Megaptera novaeangliae
 indice_6 : 
   - Saltos spectaculaires
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jubarte](https://upload.wikimedia.org/wikipedia/commons/8/87/Humpback_whale_%28Megaptera_novaeangliae%29_with_calf_Moorea_2.jpg)

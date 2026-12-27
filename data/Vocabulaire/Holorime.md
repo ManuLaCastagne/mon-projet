@@ -16,6 +16,7 @@ indice_6 :
   - Les poux luttent souvent
 questions:
  - Dans le domaine de la versification, quel mot formé sur le grec  signifiant entier désigne 2 vers qui, tout en étant composés de mots différents, se prononcent de la même façon?
+revue_claude: 2026-12-27
 ---
 
 ![Image de Holorime](https://upload.wikimedia.org/wikipedia/commons/f/fb/Layouting_holorimes_Charles_Trenet_Basile_Morin_fleuron_centered_mixed_typefaces_Hillman_Fayard_2018.png)
