@@ -27,17 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Classique Disney mondialement connu, permettant des questions sur l’animation, la légende chinoise, Disney et ses personnages."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Mulan](https://upload.wikimedia.org/wikipedia/commons/5/53/Mulan_Logo_Black.svg)
 
 ###### Questions
 
 Quel film d'animation [[Disney]] de 1998 raconte l'histoire d'une jeune Chinoise qui se déguise en homme pour remplacer son père à l'armée ?
-
-Quel long métrage inspiré d'une légende chinoise a vu sa première mondiale lors du festival de Cannes en 1998, marquant une rare présence d'un film d'animation à cet événement prestigieux ?
-
-Quel film d'animation a engendré une discussion autour de la protection des rizières chinoises, car [[Disney]] a conclu un partenariat avec une entreprise pour financer un projet de préservation écologique en 1998 ?
 
 ###### Description
 
@@ -46,3 +42,7 @@ Le film d'animation [[Mulan]] de [[Disney]], sorti en 1998, est inspiré de la l
 ###### Archives questions
 
 Dans quel film d'animation de [[Disney]] sorti en 1998 rencontre-t-on le personnage de [[Mulan]], qui se fait passer pour un homme afin de prendre la place de son père dans l'armée chinoise ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage inspiré d'une légende chinoise a vu sa première mondiale lors du festival de Cannes en 1998, marquant une rare présence d'un film d'animation à cet événement prestigieux ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel film d'animation a engendré une discussion autour de la protection des rizières chinoises, car [[Disney]] a conclu un partenariat avec une entreprise pour financer un projet de préservation écologique en 1998 ? <!-- cm003 archivée 2026-11-23 -->

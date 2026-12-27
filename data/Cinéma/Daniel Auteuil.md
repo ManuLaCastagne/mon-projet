@@ -31,17 +31,13 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur majeur du cinéma français, associé à Jean de Florette, Cyrano de Bergerac, La Fille sur le pont et de nombreux César."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Daniel Auteuil](https://upload.wikimedia.org/wikipedia/commons/b/b9/Daniel_Auteuil_C%C3%A9sar_2018.jpg)
 
 ###### Questions
 
 Quel acteur reçoit le César du meilleur acteur en 1987 pour son rôle d'Ugolin dans [[Jean de Florette]] ?
-
-Quel comédien a obtenu son premier rôle dans le cinéma français avec le film [[Appelle-moi Seigneur]] en 1970, avant d'acquérir une renommée internationale ?
-
-En 1986, qui partage l'affiche avec [[Isabelle Adjani]] dans le film [[Jean de Florette]], qui a valu au film une très grande popularité ? <!-- score: 4 -->
 
 ###### Description
 
@@ -50,3 +46,7 @@ En 1986, qui partage l'affiche avec [[Isabelle Adjani]] dans le film [[Jean de F
 ###### Archives questions
 
 Dans quel film sorti en 1989, [[Daniel Auteuil]] incarne-t-il le personnage de [[Ugolin]], un rôle qui lui a valu le César du meilleur acteur ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel comédien a obtenu son premier rôle dans le cinéma français avec le film [[Appelle-moi Seigneur]] en 1970, avant d'acquérir une renommée internationale ? <!-- cm003 archivée 2026-11-23 -->
+
+En 1986, qui partage l'affiche avec [[Isabelle Adjani]] dans le film [[Jean de Florette]], qui a valu au film une très grande popularité ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

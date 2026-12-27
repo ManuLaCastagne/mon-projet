@@ -27,14 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Succès important associé à DiCaprio, Iñárritu, aux Oscars, à Hugh Glass et au thème de la survie."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261209182542.png]]
 
 ###### Questions
 
-Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur après avoir été nommé six fois ?
-
-Quel long métrage réalisé par [[Alejandro González Iñárritu]] a remporté l'Oscar de la meilleure photographie trois années consécutives pour le directeur de la photographie [[Emmanuel Lubezki]] ?
+Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur ?
 
 Quel film, inspiré de l'histoire vraie du trappeur [[Hugh Glass]], met en scène une lutte intense pour la survie dans l'Amérique du XIXe siècle ?
 
@@ -47,3 +46,9 @@ Le rôle principal de [[Hugh Glass]], un trappeur laissé pour mort par ses comp
 Le film, également récompensé par l'[[Oscar du Meilleur Réalisateur]] pour Iñárritu, se distingue par sa cinématographie spectaculaire, grâce au travail du directeur de la photographie [[Emmanuel Lubezki]]. 
 
 Inspiré par le roman éponyme de [[Michael Punke]], The Revenant souligne la détermination implacable de Glass à survivre dans une nature hostile et à retrouver [[John Fitzgerald]], joué par [[Tom Hardy]], pour obtenir justice.
+
+###### Archives questions
+
+Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur après avoir été nommé six fois ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel long métrage réalisé par [[Alejandro González Iñárritu]] a remporté l'Oscar de la meilleure photographie trois années consécutives pour le directeur de la photographie [[Emmanuel Lubezki]] ? <!-- cm003 archivée 2026-11-23 -->

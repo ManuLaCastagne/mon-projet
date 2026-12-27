@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film culte de Tim Burton ouvrant de nombreuses questions sur Johnny Depp, Danny Elfman, le fantastique et la représentation de la banlieue."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20250421194045.png]]
 ###### Questions
@@ -34,8 +35,6 @@ culture_g_justification: "Film culte de Tim Burton ouvrant de nombreuses questio
 Dans quel film réalisé par [[Tim Burton]] en 1990 le personnage principal est-il un être artificiel avec des ciseaux à la place des mains ?
 
 Dans quel film la performance de [[Johnny Depp]] a-t-elle marqué un tournant majeur dans sa carrière en 1990 ?
-
-Quel film offre une exploration visuelle unique de la banlieue américaine, avec une musique composée par [[Danny Elfman]] ?
 
 ###### Description
 
@@ -46,3 +45,7 @@ Le rôle principal est interprété par [[Johnny Depp]], marquant sa première c
 L'histoire se déroule dans une banlieue américaine où Edward, un être incomplet et sensible avec des ciseaux à la place des mains, confrontant ainsi la beauté à la monstruosité. 
 
 Un fait étonnant est que le château d'Edward a été filmé dans l'enceinte d'une ancienne base militaire de [[Floride]], ce qui donne une atmosphère unique au lieu qui ne ressemble à aucune base civile.
+
+###### Archives questions
+
+Quel film offre une exploration visuelle unique de la banlieue américaine, avec une musique composée par [[Danny Elfman]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -24,6 +24,7 @@ questions:
  - En 1977, quel film avec John Travolta a popularisé la mode du disco…
 culture_g_score: 80
 culture_g_justification: "Film marquant du disco et de la culture populaire, reliant cinéma, musique, danse, John Travolta et les années 1970."
+revue_claude: 2026-12-27
 ---
 ![Image de La Fièvre du Samedi Soir](https://upload.wikimedia.org/wikipedia/commons/7/75/John_Travolta_and_Olivia_Newton-John.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c1/-SATURDAY_NIGHT_FEVER-_MIAMI_-_panoramio.jpg -->

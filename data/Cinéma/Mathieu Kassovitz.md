@@ -26,7 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure importante du cinéma français grâce à La Haine, ses rôles d’acteur et plusieurs réalisations marquantes."
-revue_claude: 2026-12-15
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mathieu Kassovitz](https://upload.wikimedia.org/wikipedia/commons/5/54/Mathieu_Kassovitz_Cannes_2017.jpg)
