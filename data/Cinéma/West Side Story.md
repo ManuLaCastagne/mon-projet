@@ -9,6 +9,7 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Œuvre majeure de la comédie musicale, liée à Bernstein, Sondheim, Broadway, New York, la rivalité des gangs, les Oscars et ses adaptations."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

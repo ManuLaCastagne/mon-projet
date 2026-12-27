@@ -31,6 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Comédie fantastique culte, identifiable par ses personnages, sa chanson, ses suites et son influence durable sur la culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de SOS Fantômes](https://upload.wikimedia.org/wikipedia/commons/3/34/Ghostbusters_1984_Cast_Collage_2.png)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/57/Ghostbusters_%28franchise_text_logo%29.svg -->
@@ -42,8 +43,6 @@ Quel thème célèbre a été interprété par [[Ray Parker Junior]], pour une c
 Quel film sorti en 1984 a utilisé une chanson thème qui a atteint la première place du [[Billboard Hot 100]] et qui a fait l'objet d'un procès pour violation des droits d'auteur par [[Huey Lewis]] ?
 
 Dans quel film, [[Dan Aykroyd]] et [[Harold Ramis]] interprètent-ils des scientifiques qui chassent des spectres dans New York, et qui a mené à une série animée à succès télévisée ?
-
-Dans quel film une scène célèbre met en scène un membre du groupe réduisant un bibliothécaire à l'hystérie après l'invasion de l'[[Bibliothèque publique de New York]] par un fantôme au début du film ?
 
 Dans quel film de [[1984]] peut-on entendre la célèbre phrase « Who you gonna call » ?
 
@@ -72,3 +71,5 @@ Fait étonnant, le thème musical du film interprété par Ray Parker Jr. a atte
 ###### Archives questions
 
 Quel film culte a donné naissance à une chanson de [[Ray Parker Junior]] qui a été numéro un des charts en [[1984]] ? <!-- fusion 2026-12-22 : reprise de « Ghostbusters », écartée à la main -->
+
+Dans quel film une scène célèbre met en scène un membre du groupe réduisant un bibliothécaire à l'hystérie après l'invasion de l'[[Bibliothèque publique de New York]] par un fantôme au début du film ? <!-- cm003 archivée 2026-11-23 -->

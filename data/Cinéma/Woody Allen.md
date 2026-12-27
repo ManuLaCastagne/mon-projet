@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cinéaste et acteur mondialement célèbre, permettant de nombreuses questions sur ses films, les Oscars, New York, le jazz et le cinéma d'auteur."
+revue_claude: 2026-12-27
 ---
 ![Image de Woody Allen](https://upload.wikimedia.org/wikipedia/commons/3/3c/Woody_Allen_%282006%29.jpeg)
 

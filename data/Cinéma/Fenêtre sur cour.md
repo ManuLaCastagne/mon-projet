@@ -29,15 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Classique incontournable d'Hitchcock, fréquemment utilisé pour ses acteurs, son intrigue, sa mise en scène et son réalisateur."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-27
 ---
 ![Image de Fenêtre sur cour](https://upload.wikimedia.org/wikipedia/commons/b/bd/Fen%C3%AAtre_sur_cour_%284196645199%29.jpg)
 
 ###### Questions
 
 Quel film d'[[Alfred Hitchcock]] (1954) montre [[James Stewart]], photographe immobilisé par une jambe cassée, épiant ses voisins ?
-
-Dans quel film sorti en 1954, un nouveau type de technique de son baptisée [[Vistavision]] a été utilisée pour améliorer la qualité visuelle des productions de [[Paramount Pictures]] ?
 
 ###### Description
 
@@ -48,3 +46,5 @@ Dans quel film sorti en 1954, un nouveau type de technique de son baptisée [[Vi
 Quel film réalisé par [[Alfred Hitchcock]] en 1954 met en scène [[James Stewart]] en tant que photographe coincé chez lui, observant ses voisins par la fenêtre ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel film d'[[Alfred Hitchcock]] a été nommé pour quatre Oscars en 1955, notamment pour la [[Meilleure Réalisation]] et la [[Meilleure Scénarisation Adaptée]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Dans quel film sorti en 1954, un nouveau type de technique de son baptisée [[Vistavision]] a été utilisée pour améliorer la qualité visuelle des productions de [[Paramount Pictures]] ? <!-- cm003 archivée 2026-11-23 -->
