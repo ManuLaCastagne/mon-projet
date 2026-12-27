@@ -25,16 +25,15 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Basketteur français important en NBA et en équipe nationale, mais surtout utile dans des questions de basketball contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Nicolas Batum](https://upload.wikimedia.org/wikipedia/commons/4/4c/Nicolas_Batum_2012.jpg)
 
 ###### Questions
 
-Quel joueur français de [[NBA]] a réalisé un triple-double en décembre [[2012]] avec les [[Portland Trail Blazers]] ?
+Quel basketteur français réalise son premier triple-double en NBA le 21 janvier 2013, avec les [[Portland Trail Blazers]] ?
 
-Quel basketteur a porté le brassard de capitaine de l'équipe de [[France]] lors des [[Jeux olympiques de Tokyo 2020]] ?
-
-Quel membre du club des [[Los Angeles Clippers]] a été échangé par les [[Charlotte Hornets]] en [[2020]] ?
+Quel basketteur, ancien capitaine des Bleus, annonce en 2026 sa retraite à 37 ans ?
 
 ###### Description
 
@@ -45,3 +44,11 @@ Il a commencé sa carrière en [[NBA]] en 2008 avec les [[Portland Trail Blazers
 Un fait étonnant le concernant est qu'il est le premier joueur français à avoir réussi un triple-double lors des [[Jeux Olympiques]], un exploit réussi en 2012 contre la Lituanie. 
 
 En plus de sa carrière en [[NBA]], [[Nicolas Batum]] a été un joueur clé pour l'équipe de France, remportant la médaille de bronze à la Coupe du Monde de Basketball en 2019.
+
+###### Archives questions
+
+Quel joueur français de [[NBA]] a réalisé un triple-double en décembre [[2012]] avec les [[Portland Trail Blazers]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel membre du club des [[Los Angeles Clippers]] a été échangé par les [[Charlotte Hornets]] en [[2020]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel basketteur a porté le brassard de capitaine de l'équipe de [[France]] lors des [[Jeux olympiques de Tokyo 2020]] ? <!-- cm003 remplacée 2026-11-23 -->

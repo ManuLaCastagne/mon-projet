@@ -27,12 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Golfeur américain majeur, mais moins incontournable pour un généraliste francophone que les figures historiques du golf."
+revue_claude: 2026-12-27
 ---
 ![Image de Phil Mickelson](https://upload.wikimedia.org/wikipedia/commons/e/e0/Phil_Mickelson_14.jpg)
 
 ###### Questions
 
-Quel golfeur né à [[San Diego]], surnommé [[Lefty]], a remporté six fois le [[major]] du [[PGA Tour]] entre [[2004]] et [[2021]]? <!-- score: 5 -->
+Quel golfeur né à [[San Diego]], surnommé « Lefty », remporte six tournois du Grand Chelem entre 2004 et 2021 ?
 ###### Description
 
 [[Phil Mickelson]], né le 16 juin 1970 à [[San Diego]], est un golfeur professionnel américain renommé pour ses performances exceptionnelles sur le [[PGA Tour]].
@@ -42,3 +43,7 @@ Il a remporté son premier tournoi majeur, le [[Masters de Augusta]], en 2004, m
 Un fait étonnant est que [[Phil Mickelson]] est l'un des rares golfeurs à avoir remporté un tournoi majeur après l'âge de 50 ans, en s'imposant au [[PGA Championship]] en 2021. 
 
 Ce record fait de lui le vainqueur le plus âgé d'un tournoi majeur dans l'histoire du golf professionnel.
+
+###### Archives questions
+
+Quel golfeur né à [[San Diego]], surnommé [[Lefty]], a remporté six fois le [[major]] du [[PGA Tour]] entre [[2004]] et [[2021]]? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

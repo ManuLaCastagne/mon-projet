@@ -25,14 +25,11 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitaine et recordman de sélections de l’Italie, utile dans les quiz de rugby mais moins transversal que les grandes vedettes internationales."
+revue_claude: 2026-12-27
 ---
 ![Image de Sergio Parisse](https://upload.wikimedia.org/wikipedia/commons/8/86/ST_vs_SF_-_Sergio_Parisse_1.jpg)
 
 ###### Questions
-
-Quel joueur de rugby a été le premier, en [[2005]], à remporter le titre de [[Meilleur Joueur des Six Nations]] tout en jouant pour [[l'Italie]] ?
-
-Quel célèbre joueur de rugby a débuté sa carrière internationale à seulement [[18 ans]], devenant l'un des plus jeunes à représenter [[l'équipe nationale italienne]] ?
 
 Qui est devenu, en [[2019]], le joueur le plus capé de l'histoire de l'équipe de [[rugby à XV]] d'[[Italie]] avec [[142 sélections]] ?
 
@@ -45,3 +42,9 @@ Il a fait ses débuts internationaux avec l'équipe d'[[Italie]] en 2002, devena
 Un fait étonnant à propos de [[Sergio Parisse]] est qu'il détient le record du joueur ayant le plus de capitanats en [[Tournoi des Six Nations]], avec plus de 50 matchs en tant que capitaine. 
 
 En 2019, il a également été l'un des rares rugbymen à avoir disputé cinq Coupes du Monde, une performance exceptionnelle dans le monde du rugby.
+
+###### Archives questions
+
+Quel joueur de rugby a été le premier, en [[2005]], à remporter le titre de [[Meilleur Joueur des Six Nations]] tout en jouant pour [[l'Italie]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre joueur de rugby a débuté sa carrière internationale à seulement [[18 ans]], devenant l'un des plus jeunes à représenter [[l'équipe nationale italienne]] ? <!-- cm003 archivée 2026-11-23 -->
