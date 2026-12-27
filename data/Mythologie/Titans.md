@@ -38,7 +38,3 @@ Les [[Titans]] sont une génération de divinités primordiales qui précèdent 
 Un fait étonnant est que, selon [[Hésiode]], le poète grec du VIIIe siècle av. J.-C., un total de douze Titans originaux existait, mais peu de gens savent qu’ils étaient ensuite souvent associés à douze autres Titans, ce qui portait leur nombre à vingt-quatre.
 
 Un événement crucial de cette mythologie est la [[Titanomachie]], la guerre épique qui opposa les Titans aux Olympiens pendant dix ans, et dont la date symbolique est fixée autour de 1580 av. J.-C. par certains historiens, bien que ces dates soient évidemment mythiques et non historiques.
-
-###### Archives questions
-
-À quelle race de dieux le nom de [[Gaïa]] est-il lié pour avoir engendré les premiers dieux de l'[[Histoire]] selon les récits mythologiques grecs ? <!-- cm003 archivée 2026-11-23 -->

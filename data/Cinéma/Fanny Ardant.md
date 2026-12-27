@@ -47,11 +47,3 @@ Quelle actrice a reçu le César de la meilleure actrice en 1997 pour son rôle 
 Elle a ensuite remporté le [[César de la meilleure actrice]] en 1997 pour son rôle dans [[Pédale douce]], confirmant ainsi son statut de grande actrice. 
 
 En 2003, elle a démontré son talent dans [[8 femmes]] de [[François Ozon]], une œuvre saluée pour son casting féminin remarquable. [[Fanny Ardant]] continue de captiver les spectateurs avec sa présence charismatique, diversifiant sa carrière en s'essayant à la réalisation dans les années 2010.
-
-###### Archives questions
-
-Quel film sorti en 1981 a révélé [[Fanny Ardant]] au grand public en faisant d'elle une star du [[cinéma français]] aux côtés de [[Gérard Depardieu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film réalisé par [[François Truffaut]] en 1983, [[Fanny Ardant]] incarne-t-elle le personnage principal féminin aux prises avec un amour compliqué ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prix prestigieux [[Fanny Ardant]] a-t-elle reçu en 1997 pour l'ensemble de sa carrière contribuant au monde du [[cinéma]] lors du [[Festival du film de Locarno]] ? <!-- cm003 remplacée 2026-11-23 -->

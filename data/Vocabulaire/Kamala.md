@@ -20,7 +20,3 @@ revue_claude: 2026-12-27
 ###### Questions
 
 ###### Description
-
-###### Archives questions
-
-Quel est l'autre nom du [[lotus sacré]], aussi connu sous le nom de [[nelumbo]], dont on tire une poudre utilisé comme produit [[tinctorial]] et [[ténifuge]] ? <!-- cm003 archivée 2026-11-23 -->

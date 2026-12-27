@@ -51,11 +51,3 @@ Ce lieu est connu pour être le sanctuaire de nombreuses célébrités hollywood
 Bien qu'elle soit incorporée seulement en 1991, [[Malibu]] a une histoire riche qui remonte au moins à 1542, lorsque l’explorateur espagnol [[Juan Rodríguez Cabrillo]] a aperçu ses côtes. 
 
 Fait étonnant : [[Malibu]] abrite l'un des rares systèmes de dunes en Californie méridionale, les [[dunes de Zuma]], qui sont formées de sable inhabituellement riche en minéraux rares tels que le quartz.
-
-###### Archives questions
-
-Quelle ville côtière de [[Los Angeles County]] a vu l'ouverture du célèbre [[Malibu Pier]] en 1905, attirant les pêcheurs et les touristes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville des États-Unis, [[Barbra Streisand]] a-t-elle acheté une propriété en 1974, célèbre pour sa villa en bord de mer ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville de [[Géographie/Californie]], la série télévisée à succès [[Two and a Half Men]] a-t-elle souvent mentionné la résidence de l'un de ses personnages principaux, [[Charlie Harper]] ? <!-- cm003 remplacée 2026-11-23 -->

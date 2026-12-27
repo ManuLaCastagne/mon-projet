@@ -17,7 +17,3 @@ Les autres personnalités importantes impliquées dans la création du festival 
 - **Georges Huisman**, alors directeur général des Beaux-Arts, qui a également œuvré à la mise en place du festival.
 
 La première édition du festival aurait dû avoir lieu en **1939**, mais a été annulée à cause du déclenchement de la [[Seconde Guerre mondiale]]. Le festival n’a réellement vu le jour qu’en **1946**, à Cannes.
-
-###### Archives questions
-
-Quel festival de cinéma a été fondé en 1946 par Jean Zay ? <!-- score: 0 --> <!-- cm003 remplacée 2026-11-23 -->

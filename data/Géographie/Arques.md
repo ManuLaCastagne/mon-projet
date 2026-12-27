@@ -49,13 +49,3 @@ En 1823, [[Géographie/Arques]] a vu l'établissement de la prestigieuse usine d
 Un fait étonnant à propos d'[[Géographie/Arques]] est qu'elle abrite le [[Lac d'Arques]], qui détient le record de la plus grande profondeur pour un lac artificiel du [[Pas-de-Calais]], atteignant jusqu'à 9 mètres. 
 
 Enfin, [[Géographie/Arques]] est également traversée par le célèbre canal de [[Neufossé]], qui relie la ville à [[Saint-Omer]] depuis 1769, jouant un rôle crucial dans le développement économique régional.
-
-###### Archives questions
-
-Quelle commune des [[Hauts-de-France]], connue pour son musée consacré à la verrerie, se trouve à proximité de [[Saint-Omer]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville située dans les Hauts-de-France trouve-t-on un château datant du XIIIe siècle comme exemple notable d'architecture médiévale avec sa tour maîtresse quadrangulaire ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]... <!-- fusion 2026-12-22 : reprise de « Arques », écartée à la main -->
-
-Question : Depuis 1825, quelle commune  du [[Pas-de-Calais]], avoisinant [[Saint-Omer]]... <!-- cm072 corriger 2026-12-23 -->

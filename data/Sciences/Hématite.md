@@ -39,9 +39,3 @@ Cette pierre est fréquemment trouvée à [[Minas Gerais]], une région au riche
 Un fait étonnant est que l'[[hématite]] est l'un des minéraux les plus anciens sur Terre à avoir été utilisé par l'humanité, notamment pour la fabrication de pigments rouges dès le [[Paléolithique]] il y a environ 40 000 ans.
 
 En 2004, la sonde [[Opportunity]] de la NASA a détecté la présence d'hématite sur la surface de [[Mars]], suggérant des conditions passées propices à l'eau liquide sur la planète rouge.
-
-###### Archives questions
-
-Quel minéral, principalement composé d'oxyde de fer(III), a été découvert sur [[Mars]] en 2004 par le rover [[Opportunity]], suggérant la présence passée d'eau ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel minéral à la base d'un pigment appelé [[rouge d'Angleterre]] a été utilisé depuis les années 1700 dans la peinture en raison de sa résistance exceptionnelle ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,7 +46,3 @@ En 1986, il devient le premier Américain à remporter le [[Tour de France]], ma
 Fait étonnant, peu connu : lors de l'édition 1989 du [[Tour de France]], il a remporté la course avec seulement 8 secondes d'avance sur [[Laurent Fignon]], ce qui reste la plus petite marge de victoire de l'histoire de l'événement. 
 
 Retraité en 1994, [[LeMond]] a également été un pionnier dans l'utilisation de composants aérodynamiques innovants, ce qui a considérablement influencé l'évolution du cyclisme moderne.
-
-###### Archives questions
-
-Quel champion cycliste a été le premier à gagner le [[Tour de France]] avec un guidon de triathlon, révolutionnant ainsi l'aérodynamisme du vélo pendant la course de [[1989]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

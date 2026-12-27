@@ -37,11 +37,3 @@ Introduits pour la première fois en [[1844]] par la compagnie [[Great Western R
 Un fait étonnant est que l'un des premiers trajets français a relié [[Paris]] à [[Deauville]], et en [[1867]], ces trains ont transporté plus de 100 000 parisiens en une seule journée, lors des expositions universelles. 
 
 Les "trains de plaisir" ont non seulement favorisé le tourisme mais ont également contribué à la popularisation des vacances d'été, un concept encore émergent à cette époque.
-
-###### Archives questions
-
-Quel nom donnait-on aux trains bon marché qui transportaient les ouvriers parisiens vers les plages de [[Normandie]] pour leurs loisirs à partir de [[1864]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel était le surnom des trains introduits durant la [[Révolution industrielle]] pour permettre aux habitants des grandes villes françaises d'accéder facilement aux plages et stations balnéaires ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Comment appelait-on les trains spécialement organisés à partir de [[1876]] pour emmener les travailleurs lors de leurs congés payés vers des destinations côtières en France ? <!-- cm003 archivée 2026-11-23 -->

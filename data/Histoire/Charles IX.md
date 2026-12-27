@@ -41,7 +41,3 @@ Son règne est tristement célèbre pour le massacre de la [[Saint-Barthélemy]]
 Un fait étonnant à propos de [[Charles IX]] est qu'il était passionné de chasse et avait publié un livre intitulé "La Chasse Royale", qui reste une référence pour les amateurs de vénerie. 
 
 Il meurt prématurément le 30 mai 1574, à l'âge de 23 ans, probablement à cause d'une tuberculose rapide exacerbée par ses tensions nerveuses et son état de santé déjà fragile.
-
-###### Archives questions
-
-Quel souverain a régné sur la France pendant la promulgation de l'ordonnance de [[1563]] connue pour déclarer la monarchie française comme le gouvernement le plus libre de tous ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,9 +46,3 @@ Ils ont acquis une renommée internationale avec l'album [[Dimanche à Bamako]],
 Peu de gens savent que [[Amadou et Mariam]] ont été invités à se produire lors de la cérémonie d'ouverture de la Coupe du Monde de la FIFA 2006 en Allemagne, partageant ainsi la scène avec des artistes de renommée mondiale comme [[Shakira]].  
 
 En dehors de leur carrière musicale, [[Mariam Doumbia]] et [[Amadou Bagayoko]] se sont consacrés à des causes humanitaires, notamment en tant qu'ambassadeurs pour le [[Programme alimentaire mondial]] depuis 2014.
-
-###### Archives questions
-
-Quel duo de musique malien a remporté le [[BBC Radio 3 Awards for World Music]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel couple de musiciens aveugles de [[Bamako]] s'est produit lors de la cérémonie d'ouverture de la [[Coupe du Monde FIFA]] en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

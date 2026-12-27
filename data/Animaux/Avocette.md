@@ -36,9 +36,3 @@ La variété la plus connue, l'[[Avocette élégante]], fréquente surtout les z
 Un fait étonnant est que l'[[Avocette]] est capable de se reproduire efficacement même dans des habitats où le sol contient des niveaux élevés de sels, ce qui en fait une espèce résistante aux environnements difficiles. 
 
 En 1998, l'[[Avocette élégante]] a été choisie pour figurer sur le logo de la [[Royal Society for the Protection of Birds]] au Royaume-Uni, témoignant de son importance pour la conservation de la faune aviaire.
-
-###### Archives questions
-
-Quel est le nom de l'oiseau qui est devenu emblématique pour la [[Royal Society for the Protection of Birds]] depuis la création de cette organisation en [[1889]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le volatile qui figure en tête d'affiche de l'édition australienne de [[1981]] de l'ouvrage de [[Roger Tory Peterson]], célèbre pour ses illustrations naturalistes ? <!-- cm003 archivée 2026-11-23 -->

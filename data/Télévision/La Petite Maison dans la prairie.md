@@ -47,7 +47,3 @@ Située dans le village fictif de [[Walnut Grove]] au [[Minnesota]], l'émission
 Fait surprenant, [[La Petite Maison dans la prairie]] a été l'une des premières séries à aborder des thèmes sensibles comme le racisme et le handicap, faisant d'elle une pionnière dans le traitement de sujets sociaux à la télévision. 
 
 Un point qui pourrait surprendre est que le final explosif de la série en [[1984]] a été justifié par le fait que le créateur [[Michael Landon]] voulait empêcher toute future tentative d'utiliser les décors pour de nouvelles productions.
-
-###### Archives questions
-
-Comment se nomme la série télévisée qui a duré jusqu'en [[1983]] et qui a laissé un impact durable grâce à ses histoires émouvantes et ses personnages mémorables ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Situé dans la région de [[Touraine]], connue pour ses paysages bucoliques, l'h
 L'œuvre raconte l'amour impossible entre [[Félix de Vandenesse]] et la vertueuse [[Henriette de Mortsauf]], une relation marquée par la souffrance et la résignation. 
 
 Un fait étonnant est que [[Le Lys dans la vallée]] est l'un des livres préférés du célèbre écrivain [[Henry James]], qui en vanta les mérites dans plusieurs de ses correspondances personnelles.
-
-###### Archives questions
-
-Dans quelle œuvre majeure du courant littéraire du [[Romantisme]] français, l'auteur a-t-il exprimé son admiration pour la sublime peinture des paysages de la vallée de l'[[Indre]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de la série des [[Scènes de la vie de province]], appartenant à [[La Comédie humaine]], explore les thèmes de l'amour impossible et des dilemmes moraux à travers le personnage d'[[Henriette de Mortsauf]] ? <!-- cm003 remplacée 2026-11-23 -->

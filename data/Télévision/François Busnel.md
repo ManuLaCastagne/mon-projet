@@ -49,9 +49,3 @@ Un fait étonnant qui pourrait surprendre est que [[François Busnel]] a réussi
 Outre ses activités à la télévision, [[Busnel]] est également reconnu pour son engagement à promouvoir la lecture auprès de divers publics, et il a contribué à redonner vie aux rendez-vous littéraires télévisuels en France.
 
 De plus, en [[2021]], il a coproduit le film documentaire "Seule la Terre est éternelle", qui retrace la vie de l'écrivain américain [[Jim Harrison]], lui donnant une double casquette de promoteur de la culture littéraire et de réalisateur.
-
-###### Archives questions
-
-Qui a interviewé l'ancien président [[Barack Obama]] dans un numéro exceptionnel de l'émission [[La Grande Librairie]] en [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a reçu en [[2016]] le [[Prix Richelieu]] pour sa défense de la langue française à la télévision ? <!-- cm003 remplacée 2026-11-23 -->

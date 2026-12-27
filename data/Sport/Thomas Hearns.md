@@ -46,7 +46,3 @@ Il est célèbre pour avoir été le premier boxeur de l'histoire à remporter d
 C'est en 1985, lors du mythique combat contre [[Marvin Hagler]], surnommé "The War", que [[Thomas Hearns]] a tenu la vedette malgré sa défaite au troisième round. 
 
 Un fait surprenant est que Hearns a également tenté une incursion dans le catch professionnel en 1991, bien qu'il n'y ait pas poursuivi de carrière notable.
-
-###### Archives questions
-
-Quel sportif a gagné le titre de [[Boxeur de l'année]] décerné par le magazine [[The Ring]] en [[1980]] après une série de performances exceptionnelles dans le ring ? <!-- cm003 archivée 2026-11-23 -->

@@ -34,7 +34,3 @@ Dans un contexte moderne, le terme s'emploie pour désigner une assemblée ou un
 De nombreuses œuvres littéraires et artistiques font référence à l'Aréopage pour illustrer la sagesse et le prestige, comme dans les travaux de [[Victor Hugo]] ou [[Paul Claudel]], qui l'ont utilisé pour évoquer des moments de grande solennité. 
 
 Une anecdote célèbre liée à l'Aréopage est l'apostrophe de [[Paul de Tarse]] qui, selon les [[Actes des Apôtres]], aurait profité de cet espace pour exposer sa nouvelle foi chrétienne aux sages d'Athènes, marquant ainsi une rencontre entre deux cultures majeures de l'époque.
-
-###### Archives questions
-
-Comment appelle-t-on le groupe de sages et d'orateurs renommés qui sont convoqués pour débattre de grandes questions dans l'antiquité grecque ? <!-- cm003 archivée 2026-11-23 -->

@@ -41,9 +41,3 @@ Bien qu'il soit surtout connu pour avoir permis la reconnaissance du catholicism
 Ce Concordat est resté en vigueur pendant plus d'un siècle, jusqu'à sa résiliation en 1905, marquant alors la séparation de l'Église et de l'État en France. 
 
 Un fait remarquable est qu'il a influencé le maintien de certains Concordats locaux, comme en [[Alsace-Moselle]], où ce régime concordataire est encore en partie en vigueur aujourd'hui, un cas unique en France.
-
-###### Archives questions
-
-Comment appelle-t-on l'entente conclue en [[1803]] entre le gouvernement des États pontificaux et la [[République italienne]] qui a permis le retour des propriétés ecclésiastiques confisquées pendant la [[Révolution française]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel terme désigne également le document de [[1800]] qui a établi les relations religieuses et politiques entre le [[Saint-Siège]] et différents États allemands après la [[Révolution française]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

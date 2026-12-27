@@ -40,7 +40,3 @@ Elle a fait ses débuts remarqués dans le film acclamé [[Les Miroirs du Souk]]
 En 2012, elle a collaboré avec le réalisateur renommé [[Amine El Hadi]] pour le film [[Dans l'ombre des palmiers]], qui a consolidé sa place parmi les actrices les plus talentueuses de sa génération. 
 
 Elle a également exploré le théâtre, jouant dans la pièce avant-gardiste [[Les Échos du désert]] présentée au [[Théâtre du Châtelet]] en 2015.
-
-###### Archives questions
-
-Qui a tourné avec le réalisateur renommé [[Amine El Hadi]] pour le film [[Dans l'ombre des palmiers]] recevant le [[Prix Molière]] de la meilleure interprétation féminine en 2012, devenant ainsi la première actrice d'origine [[tunisienne]] à remporter cette distinction ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

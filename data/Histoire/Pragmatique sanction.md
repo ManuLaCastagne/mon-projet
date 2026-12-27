@@ -37,9 +37,3 @@ Une particularité peu connue est que, bien que la [[Pragmatique Sanction]] ait 
 La [[Pragmatique Sanction]] est aussi un document exceptionnel par son ambition diplomatique, car elle a été acceptée par des puissances comme [[Grande-Bretagne]] et France, soulignant la stratégie diplomatique de Charles VI pour assurer la paix après sa révision. 
 
 Fait surprenant, l'un des soutiens de la [[Pragmatique Sanction]], [[Philippe V d'Espagne]], est en réalité un bourbon dont la France était initialement rivale, ce qui révèle le jeu complexe des alliances de l'époque.
-
-###### Archives questions
-
-Quelle décision juridique de [[1713]] a établi la succession au trône d'[[Autriche]] en permettant à [[Marie-Thérèse]] de devenir impératrice ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1713, par quel acte l'empereur d'Allemagne Charles VI assura-t-il sa succession à sa fille Marie-Thérèse ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

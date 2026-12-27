@@ -48,11 +48,3 @@ Sa préfecture, [[Auxerre]], est une ville ancienne qui remonte à l'époque gal
 Un fait étonnant sur l'Yonne est qu'il abrite la colline de [[Vézelay]], dont la basilique est inscrite au patrimoine mondial de l'UNESCO depuis 1979 et qui est l'un des points de départ du pèlerinage vers [[Saint-Jacques-de-Compostelle]]. 
 
 Enfin, le département est traversé par le fleuve [[Yonne]], un affluent de la Seine, qui a joué un rôle crucial dans le développement du transport fluvial dès le [[XIXe siècle]].
-
-###### Archives questions
-
-Dans quel département français se trouve la ville de [[Vézelay]], célèbre pour sa basilique et inscrite au patrimoine mondial de l'UNESCO depuis 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département est traversé par le [[Canal de Bourgogne]], inauguré en 1832, reliant la [[Seine]] à la [[Saône]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se situe la ville de [[Chablis]], réputée pour ses vins blancs, qui participent chaque année à la célèbre [[Fête des Vins de Chablis]] depuis 1950 ? <!-- cm003 remplacée 2026-11-23 -->

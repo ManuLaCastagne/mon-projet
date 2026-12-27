@@ -43,11 +43,3 @@ Avant cela, elle a acquis de l'expérience en tant que chroniqueuse pour diverse
 Un fait étonnant à connaître sur [[Anne-Elisabeth Lemoine]] est qu'elle a joué le rôle d’un doubleur français dans un épisode de la série télévisée animée américaine "Les Simpson", diffusé en [[2011]]. 
 
 Bien qu'elle soit principalement connue pour sa carrière à la télévision, elle est également l'auteure d'ouvrages, avec notamment "Quand le son devient image", publié en [[2009]], qui explore les interactions entre les médias sonores et visuels.
-
-###### Archives questions
-
-Qui a remplacé [[Anne-Sophie Lapix]] à la présentation de l'émission [[C à vous]] en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle animatrice a débuté sa carrière en télé en 1997 sur [[France 3]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été récompensée du prix de la meilleure animatrice de talk-show aux [[TV Notes 2022]] ? <!-- cm003 remplacée 2026-11-23 -->

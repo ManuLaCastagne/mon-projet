@@ -45,9 +45,3 @@ Il est né en 1431 à [[Sighișoara]], une ville aujourd'hui située en [[Rouman
 Fait étonnant, peu connu : en 1462, lors de l'une de ses défenses les plus notoires, Vlad a utilisé une habile stratégie psychologique en alignant les corps empalés de ses ennemis le long de la route principale vers [[Târgoviște]], réussissant ainsi à faire reculer une armée ottomane entière, marquée par la vue horrifiante. 
 
 Demeurant une source d'inspiration pour de nombreuses œuvres littéraires, dont le célèbre roman [[Dracula (roman)|Dracula]] de [[Bram Stoker]], Vlad Tepes continue d'alimenter les mythes et fascinera toujours les férus de récits gothiques et historiques.
-
-###### Archives questions
-
-Quel prince de [[Valachie]], connu pour son surnom de [[Vlad l'Empaleur]], a vécu de 1431 à 1476 et a influencé l'image moderne du vampire littéraire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros national roumain a servi de modèle pour le comte de [[Transylvanie]] dans la littérature gothique du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

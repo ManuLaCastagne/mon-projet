@@ -41,7 +41,3 @@ Il est principalement vénéré dans la ville de [[Memphis (Égypte)]], où il e
 L'un des faits étonnants concernant [[Ptah]] est qu'il est souvent considéré comme le patron des architectes et des sculpteurs, et à ce titre, il est vénéré par de nombreuses guildes de métiers, un statut qui est comparé à celui de [[Vulcain ([[mythologie romaine]])]] chez les Romains. 
 
 Il est aussi réputé pour avoir exercé une importance particulière au Nouvel Empire, aux alentours du XIVe siècle avant J.-C., où il devient une figure centrale dans le panthéon égyptien grâce au culte grandissant des artisans et des bâtisseurs de cette époque.
-
-###### Archives questions
-
-Quel dieu égyptien, honoré dès l'[[Ancien Empire]] autour de [[3000 avant J.-C.]], était particulièrement vénéré dans la ville de [[Memphis]] où il avait son principal sanctuaire ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

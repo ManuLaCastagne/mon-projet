@@ -45,7 +45,3 @@ Fait étonnant, ce roman est l'un des rares à avoir remporté ce prestigieux pr
 L'œuvre raconte l'histoire touchante du jeune [[Momo]], un garçon musulman élevé par [[Madame Rosa]], une ancienne prostituée juive, dans le quartier multiethnique de [[Belleville]] à Paris.  
 
 Ce livre a été considérablement influencé par les expériences personnelles de l'auteur, notamment sa propre enfance et sa profonde compréhension des questions d'identité et de survie.
-
-###### Archives questions
-
-Quel livre, explorant les thèmes de la parentalité, de l'abandon et de la multiculturalité, se déroule dans le quartier de [[Belleville]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -54,11 +54,3 @@ Son roman le plus célèbre, "[[E=mc², mon amour]]", publié en 1977, a marqué
 En peu de temps, il a su trouver un public fidèle, son livre se vendant à plus de 2 millions d'exemplaires en quelques années, un succès remarquable pour l'époque. 
 
 Un fait étonnant est que [[Patrick Cauvin]] a également écrit sous le pseudonyme moins connu de [[Claude Klotz]], signant plusieurs ouvrages de science-fiction et de thrillers, un détail souvent ignoré par de nombreux lecteurs.
-
-###### Archives questions
-
-Quel auteur, connu sous le pseudonyme de [[Patrick Cauvin]], a signé le roman à succès "[[E=mc² mon amour]]" publié en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel talentueux auteur français, également scénariste de cinéma, a collaboré avec [[Pierre Richard]] sur des projets cinématographiques dans les [[années 1980]] sous le nom de [[Patrick Cauvin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, dont le vrai nom est [[Claude Klotz]], a créé une suite inattendue à son célèbre roman après plus de [[30 ans]] sous le titre "[[L'amour aveugle]]" ? <!-- cm003 remplacée 2026-11-23 -->

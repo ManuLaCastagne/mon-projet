@@ -48,7 +48,3 @@ En 1945, il devient maire de [[Fort-de-France]] et député de la [[Martinique]]
 Un fait étonnant à son sujet est qu'Aimé Césaire a refusé la légion d'honneur en 2006, affirmant vouloir rester fidèle à ses idées et à son combat pour la dignité des peuples colonisés, marquant ainsi son intégrité. 
 
 Son œuvre majeure, le "Cahier d'un retour au pays natal", publié en 1939, est considérée comme un texte fondateur de la littérature antillaise et a influencé plusieurs générations d'écrivains et d'intellectuels à travers le monde.
-
-###### Archives questions
-
-Quel poète a écrit le célèbre ouvrage "Cahier d'un retour au pays natal" publié en [[1939]], qui explore la notion de l'identité noire dans un contexte postcolonial ? <!-- cm003 remplacée 2026-11-23 -->

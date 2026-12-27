@@ -39,9 +39,3 @@ Il est surtout connu pour avoir reçu le prix Nobel d'économie en 1986 pour ses
 Affectueusement surnommé "le père du New Political Economy", il a cofondé en 1963 le "Public Choice Society" qui a contribué de manière significative à l'établissement de l'économie politique en tant que discipline académique rigoureuse. 
 
 En plus de ses contributions économiques, [[James M Buchanan]] a enseigné dans plusieurs universités prestigieuses, dont l'Université de Virginie, encourageant une nouvelle génération de chercheurs et de penseurs à explorer le lien complexe entre économie et politique.
-
-###### Archives questions
-
-Quel penseur est associé au concept de "la théorie constitutionnelle des choix publics" et a fondé le centre [[James M Buchanan Center for Political Economy]] en [[1956]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel était l'auteur du manifeste de [[Política Para] [[Público]] en [[1962]], souvent considéré comme l'un des fondateurs de la science de l'économie politique moderne ? <!-- cm003 archivée 2026-11-23 -->

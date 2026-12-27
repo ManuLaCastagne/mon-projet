@@ -30,11 +30,3 @@ Dans le contexte littéraire, [[Raymond Queneau]], auteur célèbre pour son ouv
 Pendant les années 1980, l'expression aurait été utilisée dans certains cercles branchés de [[Paris]], notamment dans les soirées mondaines où ce genre de langage était à la mode. 
 
 Curieusement, ce mot rappelle aussi le style de [[Boris Vian]], un autre écrivain flamboyant qui aimait aussi tordre la langue pour surprendre et amuser.
-
-###### Archives questions
-
-Quel est le surnom attribué aux animateurs [[Laurent Baffie]] et [[Ary Abittan]] pendant l'émission [[Burger Quiz]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel mot est utilisé pour désigner les candidats à l'émission "Le [[Maillon Faible]]" qui ne réussissent pas à se montrer utiles ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le terme humoristique inventé pour qualifier une situation ou une personne particulièrement décevante ou inutile ? <!-- cm003 archivée 2026-11-23 -->

@@ -39,11 +39,3 @@ Quelle série de 1967 connaît une nouvelle version en six épisodes, diffusée 
 Cette série emblématique est basée sur une bande dessinée du même nom, créée par [[Jean-Michel Charlier]] et [[Albert Uderzo]], qui demeurent des figures phares de la bande dessinée franco-belge. Fait étonnant, c'est à [[Nancy]], la ville de naissance d'[[Ernest Laverdure]], que se déroule une grande partie des intrigues aériennes, bien que les épisodes soient principalement tournés sur la base aérienne 112 de [[Reims]]. 
 
 En 2005, "Les Chevaliers du ciel" est adapté au cinéma sous le titre "Sky Fighters", devenant le premier film européen à inclure des séquences aériennes en direct tournées depuis un jet militaire, un record jusqu'alors détenu par le film "[[Top Gun]]".
-
-###### Archives questions
-
-Dans quelle série télévisée française diffusée pour la première fois en [[1967]], les pilotes d'avion [[Tanguy]] et [[Laverdure]] sont-ils les personnages principaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée a remis au goût du jour en [[2005]] les aventures aériennes de [[Michel Tanguy]] et [[Ernest Laverdure]] avec une adaptation moderne diffusée sur [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français, basé sur les aventures des pilotes de l'armée de l'air, a vu ses premières images capturées sur des avions [[Mirage III]] ? <!-- cm003 remplacée 2026-11-23 -->

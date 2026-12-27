@@ -39,9 +39,3 @@ Ils sont mentionnés pour la première fois en 297 dans un texte d'un orateur ro
 Un fait étonnant à propos des [[Pictes]] est qu'ils ont réussi, en 685, à infliger une défaite décisive aux [[Anglo-Saxons]] lors de la bataille de [[Dunnichen]], également connue sous le nom de bataille de [[Nechtansmere]], repoussant ainsi l'expansion anglaise vers le nord. 
 
 Malgré leur influence, ils sont mystérieusement passés dans l'ombre après 900, peut-être absorbés ou supplantés par le royaume d'[[Alba]], laissant peu de traces écrites directes, ce qui ajoute à leur mystère intemporel.
-
-###### Archives questions
-
-Quel peuple était redouté par les [[Romains]] pour ses tactiques de guérilla lors des invasions au IIIe siècle et a plus tard formé une partie du royaume d'[[Alba]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle civilisation a attaqué les frontières de la province romaine de [[Britannia]] en 297 et a joué un rôle central dans l'histoire de l'Écosse avant d'être assimilée ? <!-- cm003 archivée 2026-11-23 -->

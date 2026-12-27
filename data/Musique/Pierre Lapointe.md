@@ -50,7 +50,3 @@ En 2004, il a fait une entrée remarquée sur la scène musicale avec son album 
 Un fait étonnant sur [[Pierre Lapointe]] est qu'en 2016, lors de sa tournée "Amours, délices et orgues", il a collaboré avec le célèbre pianiste et chef d’orchestre [[Alexandre Tharaud]], une première dans la carrière du chanteur. 
 
 Malgré son succès au Québec, [[Pierre Lapointe]] reste relativement peu connu du grand public en France, même s'il a participé en 2013 en tant que jury dans l'émission française "Nouvelle Star".
-
-###### Archives questions
-
-Quel artiste québécois a sorti l'album [[La Science du cœur]] en 2017, connu pour sa collaboration avec le réalisateur [[David Cabana]]? <!-- cm003 remplacée 2026-11-23 -->

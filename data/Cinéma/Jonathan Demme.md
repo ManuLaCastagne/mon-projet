@@ -42,7 +42,3 @@ Jonathan Demme, né le 22 février 1944 à Baldwin, dans l'État de New York, et
 Il remporte l'Oscar du meilleur réalisateur pour « [[Le Silence des agneaux]] » (1991), qui obtient les cinq Oscars principaux. Il réalise ensuite « [[Philadelphia]] » (1993), drame sur l'homophobie et le sida, qui vaut l'Oscar du meilleur acteur à [[Tom Hanks]] ; la chanson titre est interprétée par [[Bruce Springsteen]].
 
 Amateur de musique, il filme les Talking Heads dans « Stop Making Sense » (1984) et consacre plusieurs documentaires à [[Neil Young]]. Il réalise aussi « Dangereuse sous tous rapports » (1986), « Beloved » (1998) et « Un crime dans la tête » (2004).
-
-###### Archives questions
-
-Quel réalisateur dirige [[Tom Hanks]] dans « [[Philadelphia]] » (1993), qui lui vaut l'Oscar du meilleur acteur ? <!-- cm003 remplacée 2026-11-23 -->

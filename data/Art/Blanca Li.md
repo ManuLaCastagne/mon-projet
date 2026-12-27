@@ -16,7 +16,3 @@ culture_g_justification: "Chorégraphe reconnue dans le monde hispanophone et fr
 ###### Questions
 
 En 2019, quelle chorégraphe espagnole devient directrice des [[Théâtres du Canal]] de Madrid ?
-
-###### Archives questions
-
-Question : En 2019, quelle chorégraphe devient directrice des [[Théâtres du Canal]], le principal centre de production... <!-- cm072 corriger 2026-12-23 -->

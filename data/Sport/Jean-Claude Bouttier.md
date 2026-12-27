@@ -47,9 +47,3 @@ Il a été particulièrement connu pour avoir affronté deux fois l'Américain [
 Fait étonnant, en dehors de sa carrière de boxeur, Bouttier a également travaillé en tant que consultant et journaliste pour [[Canal+]], apportant une voix experte au monde du sport télévisuel. 
 
 À la fin de sa carrière sportive, il a joué un rôle dans l'ouverture de nouvelles perspectives pour les athlètes en transition vers des carrières médiatiques.
-
-###### Archives questions
-
-Quelle personnalité française a rencontré [[Mohamed Ali]] lors d'un match amical en [[1976]] à [[Paris]] tout en étant un champion reconnu dans son domaine ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a battu en 1915 rounds l'Italo-Argentin Carlo Duran au [[Stade Roland-Garros]] ? <!-- cm003 remplacée 2026-11-23 -->

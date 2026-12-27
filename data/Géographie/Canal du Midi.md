@@ -52,15 +52,3 @@ Construit entre 1666 et 1681, il relie la mer [[Méditerranée]] à l'océan [[A
 Parmi ses innovations, le canal compte le plus ancien pont-canal encore en fonctionnement au monde, le pont-canal de [[Béziers]], datant de 1857. 
 
 Un fait étonnant et peu connu est que le [[Canal du Midi]] possède le tunnel de [[Malpas]], construit dès 1679, et qui est le premier tunnel au monde creusé pour un canal navigable.
-
-###### Archives questions
-
-Quel ouvrage d'ingénierie, finalisé en 1681, est souvent considéré comme le précurseur du [[canal de Suez]] et du [[canal de Panama]], grâce à ses écluses innovantes et sa construction en moins de quinze ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle réalisation de [[Pierre-Paul Riquet]], classée au [[patrimoine mondial de l'UNESCO]] depuis 1996, relie la [[Méditerranée]] à l'[[Atlantique]] en traversant le sud de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel canal, traversant la région de l'[[Occitanie]], inspire le mouvement artistique des [[Impressionnistes]], grâce à ses paysages pittoresques et ses voies d'eau bordées de platanes centenaires ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->
-
-En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]... <!-- fusion 2026-12-22 : reprise de « Canal du Midi », écartée à la main -->
-
-Question : En 1996, quelle voie d'eau artificielle, reliant la [[Méditerranée]] à la [[Garonne]]... <!-- cm072 corriger 2026-12-23 -->

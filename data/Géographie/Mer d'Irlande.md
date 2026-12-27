@@ -49,11 +49,3 @@ Elle s'étend sur environ 210 kilomètres de long et 240 kilomètres de large à
 Un fait étonnant à propos de la [[Mer d'Irlande]] est son rôle dans l'émergence d'un phénomène naturel rare : en 2014, une éruption de plancton bioluminescent a illuminé ses eaux, créant une lueur fascinante.
 
 Elle abrite également l'[[Île de Man]], célèbre pour sa course de motos [[TT de l'île de Man]] et sa souveraineté unique, qui n’appartient ni au [[Royaume-Uni]] ni à [[Irlande]], bien qu’elle soit sous la monarchie britannique depuis 1765.
-
-###### Archives questions
-
-Quelle mer est mentionnée dans le contexte des activités commerciales médiévales, notamment la construction du [[port de Chester]] au XIIe siècle? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel plan d'eau sépare principalement [[l'Irlande]] de [[la Grande-Bretagne]]? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la mer traversée par le [[tunnel de l’île de Man]] proposé en 2019? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

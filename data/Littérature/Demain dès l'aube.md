@@ -45,11 +45,3 @@ Dans ce poème empreint de tristesse et de douceur, [[Hugo]] exprime son deuil a
 Fait étonnant : ce poème est si ancré dans la mémoire collective française qu'il a été chanté par plusieurs artistes et a même inspiré des adaptations musicales contemporaines.  
 
 Un intéressant record à noter est que [[Demain dès l'aube]] est étudié en classe de français depuis plus de 150 ans, le rendant l'un des textes poétiques les plus durables dans le programme éducatif français.
-
-###### Archives questions
-
-En quelle année [[Victor Hugo]] a-t-il écrit le poème intitulé [[Demain, dès l'aube]], qui évoque sa visite à la tombe de sa fille [[Léopoldine Hugo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le poème de [[Victor Hugo]], rédigé dans son recueil [[Les Contemplations]], qui exprime sa douleur et son chagrin suite à la mort de sa fille, et qui commence par les mots célébrés : « Demain, dès l'aube, à l'heure où blanchit la campagne » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel poème, publié en 1856, trouve-t-on une illustration poignante du deuil avec un voyage symbolique décrit par [[Victor Hugo]] afin de rendre hommage à sa fille décédée, appelé [[Demain, dès l'aube]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ La série télévisée française [[Maigret]], diffusée originellement de [[199
 Un fait étonnant est que [[Bruno Cremer]] est le seul acteur à avoir incarné [[Maigret]] durant toute la durée de la série, dans un total de 54 films télévisuels, établissant un record de longévité dans ce rôle à la télévision française.
 
 Le premier épisode de la série, intitulé "Maigret et la grande perche", a été diffusé le 28 juillet [[1991]], posant les bases d'une série qui est devenue un pilier du paysage télévisuel français.
-
-###### Archives questions
-
-Quel feuilleton policier français s'est basé sur les romans d'un célèbre écrivain belge et a été diffusé à la télévision française jusqu'en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,7 +36,3 @@ Répartie largement à travers les [[Amériques]], l'[[Europe]] et certaines par
 Un fait étonnant concernant cet oiseau est sa capacité unique à tourner sa tête jusqu'à 270 degrés, une aptitude due à ses artères flexibles et à une structure osseuse adaptée, ce qui en fait un phénomène souvent évoqué dans les jeux télévisés de quiz. 
 
 Symbole de mystère et de silence, la chouette joue également un rôle crucial dans l'écosystème en régulant les populations de petits rongeurs, faisant d'elle un allié précieux pour l'agriculture.
-
-###### Archives questions
-
-Quel oiseau est mis en vedette dans le célèbre roman "L’Apprenti assassin", publié en [[1996]] par [[Robin Hobb]], où son appel est utilisé pour transmettre des messages secrets ? <!-- cm003 archivée 2026-11-23 -->

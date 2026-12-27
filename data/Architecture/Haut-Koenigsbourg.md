@@ -46,7 +46,3 @@ Le [[Haut-Koenigsbourg]] est un majestueux château situé dans la région du [[
 Un fait étonnant à propos de [[Haut-Koenigsbourg]] est qu'il est l'un des seuls châteaux-forts d'Alsace à avoir été entièrement restauré à l'époque moderne, offrant ainsi un aperçu réaliste et complet de l'architecture fortifiée médiévale. 
 
 Ce site emblématique, surplombant la plaine d'Alsace à 757 mètres d'altitude, a accueilli des centaines de milliers de visiteurs chaque année, attestant de sa place prééminente parmi les sites touristiques français.
-
-###### Archives questions
-
-Quel monument historique français a été classé en 1993 et possède une histoire remontant à plus de [[900]] ans ? <!-- cm003 archivée 2026-11-23 -->

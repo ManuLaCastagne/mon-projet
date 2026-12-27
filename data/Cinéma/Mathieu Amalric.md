@@ -49,7 +49,3 @@ Il a remporté trois fois le [[César]] du meilleur acteur pour ses performances
 Un fait étonnant est qu'il a interprété un méchant dans le blockbuster international "Quantum of Solace" en 2008, devenant ainsi l'un des rares acteurs français à jouer dans un film de la saga [[James Bond]]. 
 
 En plus de ses rôles d'acteur, [[Mathieu Amalric]] est également reconnu pour son travail derrière la caméra, comme en témoigne son film "Tournée", qui a remporté le prix de la mise en scène au [[Festival de Cannes]] en 2010.
-
-###### Archives questions
-
-Quel acteur français a remporté le [[César]] du meilleur acteur à trois reprises, en 2005, 2008 et 2020 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

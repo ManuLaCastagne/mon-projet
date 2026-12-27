@@ -51,7 +51,3 @@ Bien que souvent associée à [[Edgar Degas]], son œuvre se distingue par sa re
 En 1906, elle devient l'une des premières femmes élues à l'Académie des Beaux-Arts en France, un exploit remarquable pour l'époque. 
 
 Fait peu connu, [[Mary Cassatt]] est l'une des rares artistes à avoir vu une de ses œuvres exposées lors de l'Exposition Universelle de 1900, une reconnaissance qui témoigne de sa stature internationale durant sa carrière.
-
-###### Archives questions
-
-Quelle artiste, amie proche d'[[Edgar Degas]], a créé en 1892 la célèbre peinture "[[La Toilette]]", qui est aujourd'hui exposée au [[Musée d'Orsay]] à Paris ? <!-- cm003 remplacée 2026-11-23 -->

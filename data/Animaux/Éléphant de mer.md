@@ -36,9 +36,3 @@ Ces impressionnants pinnipèdes habitent principalement les régions subantarcti
 Incorporé dans divers récits culturels, l'éléphant de mer intrigue par sa capacité à plonger profondément, atteignant parfois plus de 1 500 mètres sous la surface de l'océan.
 
 Un fait étonnant est que le mâle de l'espèce peut peser jusqu'à 4 tonnes, soit presque 10 fois le poids de certains des plus grands prédateurs terrestres, comme le [[Tigre de Sibérie]].
-
-###### Archives questions
-
-Quel habitant des régions côtières et subpolaires peut atteindre jusqu'à 4 000 kg et est souvent vu en grandes colonies lors de sa période de reproduction sur l'île de [[South Georgia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mammifère marin est associé à une découverte scientifique majeure en 1960 concernant l'adaptation physiologique à la plongée, influençant les recherches sur la capacité de rétention d'oxygène ? <!-- cm003 archivée 2026-11-23 -->

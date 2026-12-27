@@ -46,11 +46,3 @@ Originaire de [[Barneville-Carteret]], un petit village du département de la [[
 Peu de gens savent que dans sa jeunesse, [[Stéphane Marie]] envisageait une carrière dans le stylisme de mode avant de se consacrer entièrement à l'horticulture, un revirement étonnant de parcours pour celui qui est aujourd'hui une référence du jardinage à la télévision française. 
 
 En 2015, il a été décoré de l'ordre du [[Mérite agricole]] pour sa contribution à la vulgarisation du jardinage, une preuve de plus de l'impact de son travail dans la promotion de la culture et de l'environnement.
-
-###### Archives questions
-
-Quel animateur est connu pour co-présenter l'émission "[[Silence, ça pousse !]]" depuis 1998 sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur est reconnu pour son expertise en jardinage et a commencé sa carrière télévisuelle en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a remporté le [[Laurier de la télévision]] pour l'émission "[[Silence, ça pousse !]]" en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

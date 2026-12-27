@@ -47,11 +47,3 @@ Surnommé parfois le "volcan de la Basse-Terre", il est entré pour la dernière
 Fait étonnant, ses fumerolles n'ont cessé d'être actives depuis son éruption de 8 jours en 1956, ce qui en fait une curiosité géologique. 
 
 La région entourant la Soufrière, également appelée "La Grande Savane", est l'une des rares sur le globe où l'on peut trouver une végétation luxuriante à proximité immédiate d'un volcan actif.
-
-###### Archives questions
-
-Quelle est la [[montagne]] située sur l'île de [[Basse-Terre]] en [[Guadeloupe]], représentant l'unique [[volcan]] actif de cet [[archipel]] des [[Petites Antilles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sommet culminant à 1 467 mètres est connu pour abriter l'une des rares forêts de type tropicale humide en France ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[volcan]] de [[Guadeloupe]] est entré en éruption en 1976, provoquant l'évacuation de près de 72 000 personnes ? <!-- cm003 remplacée 2026-11-23 -->

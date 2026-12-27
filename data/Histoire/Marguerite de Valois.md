@@ -43,7 +43,3 @@ Son union avec [[Henri de Navarre]] est tristement célèbre pour avoir été c�
 Marguerite, souvent appelée la « [[Reine Margot]] », a été emprisonnée pendant presque 20 ans dans le château d'Usson, où elle a brillamment transformé sa captivité en une cour intellectuelle dynamique.
 
 Un fait étonnant est qu'elle est l'auteur de mémoires publiées en 1628, qui font de Marguerite l'une des premières femmes de l'histoire française à avoir publié un récit autobiographique, offrant un regard précieux sur les intrigues de la cour des [[Valois]] et les enjeux politiques de son époque.
-
-###### Archives questions
-
-Quel mariage historique, célébré en août [[1572]] à Paris, a été suivi de controverses et de violences connues sous le nom de [[Massacre de la Saint-Barthélemy]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,7 +36,3 @@ Dans la culture japonaise, le fugu est renommé pour son goût délicieux, mais 
 Un fait étonnant à son sujet est que le [[Poisson-globe]] est capable de se gonfler rapidement en absorbant de l'eau ou de l'air pour intimider les prédateurs.
 
 Malgré son apparence inoffensive, il est considéré comme l'une des créatures les plus toxiques de la planète, et sa préparation est strictement réglementée dans les restaurants japonais.
-
-###### Archives questions
-
-Quelle espèce, parmi les animaux marins, est capable de vibrer ses muscles pour générer un son de communication, comportement étudié pour la première fois dans les années [[1950]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

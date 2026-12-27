@@ -32,11 +32,3 @@ En gastronomie, la tom-pouce est une pâtisserie d'origine néerlandaise, connue
 Le personnage de [[Tom Pouce]] a inspiré de nombreuses adaptations littéraires et cinématographiques, comme le film "Les aventures de [[Tom Pouce]]" réalisé par [[George Pal]] en 1958. 
 
 Dans un registre totalement différent, "Tom Pouce" désigne également une voiturette sans permis en France, démontrant la polyvalence et la popularité de ce nom dans des domaines variés.
-
-###### Archives questions
-
-Quel personnage miniature de la littérature enfantine, créé par [[Charles Perrault]] dans un conte, est connu pour sa ruse et son habilité à échapper aux dangers malgré sa petite taille ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessert pâtissier, composé de couches de pâte feuilletée garnies de crème pâtissière, est célèbre dans la cuisine française ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel film d'animation produit par [[Walt Disney]] en 1958 met en scène un personnage minuscule vivant une série d'aventures extraordinaires ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,11 +46,3 @@ En 2003, l'émission a accueilli l'ancien président de la République [[Valéry
 Ce qui est peu connu, c'est que l'émission détient le record du plus long débat télévisé politique en direct en France, avec un épisode qui a duré près de 120 minutes en [[2005]], dépassant ainsi son format habituel. 
 
 Le programme a offert une plateforme à plusieurs figures politiques et sociales majeures de l'Hexagone, renforçant son statut emblématique dans le paysage télévisuel français avant de tirer sa révérence en [[2005]].
-
-###### Archives questions
-
-Quel était le titre de l'émission politique diffusée sur [[France 2]] entre 2002 et 2005, présentée par [[Olivier Duhamel]] et [[Arlette Chabot]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a permis à [[Jacques Chirac]] de s'exprimer en direct depuis l'[[Élysée]] en 2003 pour un débat face à des journalistes et des spécialistes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle émission politique [[Nicolas Sarkozy]] a-t-il fait une apparition notable en tant que ministre de l'Intérieur en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

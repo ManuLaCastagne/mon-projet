@@ -46,11 +46,3 @@ La [[Côte du Léon]], située dans le département du [[Finistère]] en [[Breta
 Un fait surprenant est que l'Île de [[Batz]], accessible depuis Roscoff, ne mesure que 3,5 km de long mais héberge un jardin exotique abritant plus de 2 000 espèces de plantes, un microclimat lui permettant de maintenir des températures douces tout au long de l'année. 
 
 Enfin, la [[Côte du Léon]] abrite également le [[Phare de l'île Vierge]], qui avec ses 82,5 mètres de hauteur, est le plus haut phare d'Europe, un exploit architectural construit en 1902, dominant les paysages alentours depuis son inauguration.
-
-###### Archives questions
-
-Quel est le nom de la région côtière située dans le département du [[Finistère]] en [[Bretagne]], principalement connue pour ses plages et ses paysages sauvages ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la partie du littoral breton qui est réputée pour son climat doux et ses vestiges historiques datant de l'époque des [[Caramantes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la dénomination de la côte bretonne caractérisée par ses ports tels que [[Roscoff]] et qui fait partie du [[Pays de Léon]] ? <!-- cm003 remplacée 2026-11-23 -->

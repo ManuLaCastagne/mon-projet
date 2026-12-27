@@ -50,11 +50,3 @@ Elle est surtout connue pour sa délicatesse et son empathie, des traits qui tra
 Avant de s'imposer sur le petit écran, elle a fait ses débuts en tant que journaliste dans des magazines tels que "[[Télé 7 Jours]]" et "[[Paris Match]]" au début des années 2000. 
 
 Un fait étonnant est que [[Faustine Bollaert]] détient un diplôme en information et communication obtenu à l'[[Institut Français de Presse]], un parcours qui prouve que l'on peut passer des coulisses du journalisme à la lumière des plateaux télévisés.
-
-###### Archives questions
-
-Dans quelle émission de [[radio]] sur [[Europe 1]] a officié [[Faustine Bollaert]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement marquant a eu lieu pour [[Faustine Bollaert]] en 2012 dans sa carrière de présentatrice à la [[télévision]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme hebdomadaire a été lancé en 2017 avec [[Faustine Bollaert]] comme animatrice sur [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->

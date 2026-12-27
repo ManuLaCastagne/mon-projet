@@ -49,7 +49,3 @@ Il a reçu le [[Prix Pulitzer]] de la fiction en 2007 pour son roman « [[The Ro
 Un fait étonnant est que [[McCarthy]] a vécu en reclus et évité les interviews publiques pendant la majeure partie de sa vie, acceptant seulement de participer à [[Oprah Winfrey]]'s Book Club en 2007, ce qui représente une de ses rares apparitions médiatiques.
 
 Un autre fait notable est que son roman « [[Blood Meridian]] » est souvent cité comme un des meilleurs ouvrages de langue anglaise du 20ème siècle, une reconnaissance qui a solidifié sa place dans le panthéon littéraire.
-
-###### Archives questions
-
-Quel romancier de l'œuvre [[Blood Meridian]], considéré comme un chef-d'œuvre par de nombreux critiques littéraires, a été nommé l'un des plus grands écrivains américains contemporains et est décédé en 2023 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

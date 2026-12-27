@@ -50,7 +50,3 @@ L'histoire suit la famille [[Joad]], obligée de quitter l'[[Oklahoma]] en raiso
 Le rôle principal, celui de [[Tom Joad]], est brillamment interprété par [[Henry Fonda]], ce qui lui vaudra une nomination à l'Oscar du meilleur acteur. 
 
 Le film a reçu deux Oscars, dont celui du meilleur réalisateur pour [[John Ford]] et reste un témoignage poignant des difficultés économiques de l'époque.
-
-###### Archives questions
-
-Quel film, salué pour sa représentation réaliste des difficultés économiques et sociales, a été conservé en 1989 dans le [[National Film Registry]] de la bibliothèque du [[Congrès des États-Unis]] pour son importance culturelle ? <!-- cm003 remplacée 2026-11-23 -->

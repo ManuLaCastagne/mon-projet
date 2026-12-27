@@ -44,9 +44,3 @@ Il a acquis une renommée internationale en remportant deux médailles d'or aux 
 Un fait étonnant peu connu est qu'il a établi un record du monde du 400 mètres nage libre en petit bassin, avec un temps de 3 minutes 32.25 secondes, le 15 novembre 2012. 
 
 En plus de ses succès sportifs, [[Yannick Agnel]] est également reconnu pour son esprit analytique et son intérêt pour les nouvelles technologies, ce qui l'a amené à étudier l'informatique après sa carrière sportive.
-
-###### Archives questions
-
-Quel ancien champion de natation est connu pour son retrait de la compétition internationale en [[2016]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel athlète a établi un record du monde lors des [[France Natation Open]] de [[2012]] ? <!-- cm003 archivée 2026-11-23 -->

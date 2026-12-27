@@ -51,9 +51,3 @@ Fondée par les [[Romains]] au 1er siècle après J.-C., elle est célèbre pour
 En 1987, [[Bath]] a été inscrite sur la liste du patrimoine mondial de l'UNESCO, mettant en valeur son architecture géorgienne immaculée et ses paysages enchanteurs. 
 
 Fait étonnant, [[Bath]] est la seule ville britannique à avoir reçu la distinction de site du patrimoine mondial entier, célébrant non seulement ses bâtiments historiques mais également l'intégrité de son développement urbain depuis l'Antiquité.
-
-###### Archives questions
-
-Dans quelle ville a lieu l'[[Abbey Theatre Trust]] où l'on peut admirer l'un des exemples les plus impressionnants de l'architecture [[Georgienne]] du XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville anglaise, reconnue pour ses [[bains romains]], trouve-t-on les célèbres thermes construits autour de sources chaudes naturelles, et qui a été inscrite au [[patrimoine mondial de l'UNESCO]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -13,7 +13,3 @@ culture_g_justification: "Ancien nom d’un stade napolitain principalement util
 ###### Questions
 
 Quel était le nom du stade de Naples avant qu'il ne soit rebaptisé Diego Armando Maradona en 2020 ?
-
-###### Archives questions
-
-Question : Quel était l'ancien nom du [[Stade San Paolo]], rebaptisé en 2020 Stade Diego Armando Maradona en l'honneur du joueur argentin? <!-- cm072 corriger 2026-12-23 -->

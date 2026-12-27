@@ -34,11 +34,3 @@ On trouve ces singes principalement dans les forêts tropicales d'Amérique cent
 Selon une étude menée en [[2009]], les capucins sont capables de planifier leurs actions en série, un niveau de sophistication cognitive souvent comparé à celui des grands singes comme les [[Chimpanzés]]. 
 
 Un fait étonnant est que le capucin à crête détient le record du plus petit primate utilisateur d'outils, une prouesse observée pour la première fois en [[2004]] lorsqu'il a été vu utilisant des pierres pour casser des noix, une capacité impressionnante compte tenu de sa taille.
-
-###### Archives questions
-
-Quel singe, nommé ainsi en référence à l'apparence d'un ordre religieux chrétien, a été observé utilisant des pierres comme outils depuis plus de 700 ans, bien avant [[Homo sapiens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, utilisé par des botanistes pour une expérience unique en 2009, a été entraîné à identifier et collecter des spores rares dans la forêt amazonienne pour aider à la préservation de la biodiversité ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel primate, apparu pour la première fois sous forme de personnage dans le célèbre film [[Ace Ventura]] de 1994, est souvent utilisé dans l'industrie du cinéma pour son intelligence et ses expressions faciales expressives ? <!-- cm003 archivée 2026-11-23 -->

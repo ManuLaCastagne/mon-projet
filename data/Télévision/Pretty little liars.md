@@ -43,9 +43,3 @@ Elle suit les aventures tumultueuses de quatre adolescentes – [[Aria Montgomer
 Un fait étonnant est que la série a établi un record sur les réseaux sociaux en étant le show télévisé le plus tweeté en 2014, atteignant plus de 16 millions de tweets en une seule journée lors de la finale de la saison 4. 
 
 La série a engendré plusieurs spin-offs, dont [[Ravenswood]] et [[Pretty Little Liars: The Perfectionists]], bien qu'aucun n'ait atteint le même niveau de popularité que l'original.
-
-###### Archives questions
-
-Quel [[série télévisée américaine]], diffusée de [[2010]] à [[2017]], suit les vies de quatre amies dont le groupe se délite après la disparition de leur chef de file, [[Alison DiLaurentis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisuel utilise le mystère d'une personne envoyant des messages anonymes sous le pseudonyme de "[[A]]" pour créer du suspense et des rebondissements tout au long de ses sept saisons ? <!-- cm003 remplacée 2026-11-23 -->

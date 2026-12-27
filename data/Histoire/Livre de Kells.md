@@ -40,9 +40,3 @@ Bien que souvent associé à l'[[Irlande]], il est possible que le manuscrit ait
 Ce chef-d'œuvre de l'art médiéval est essentiellement une copie en latin des quatre Évangiles du [[Nouveau Testament]], mais il est célèbre pour ses illustrations complexes et colorées, qui couvrent une variété de motifs allant des symboles chrétiens aux créatures fantastiques. 
 
 Fait étonnant : le [[Livre de Kells]] détient le record de l'époque médiévale pour le seul manuscrit où une page entière est dédiée uniquement à la première lettre du mot "incipit" dans l'Évangile selon [[Jean]].
-
-###### Archives questions
-
-Quel livre religieux, contenant les quatre [[Évangiles]] du [[Nouveau Testament]], est célèbre pour ses illustrations complexes et son origine dans le [[monastère de Kells]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage d'art chrétien est reconnu pour sa riche ornementation et fut mis à l'abri des [[Vikings]] lors des invasions au IXe siècle? <!-- cm003 remplacée 2026-11-23 -->

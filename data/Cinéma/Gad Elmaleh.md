@@ -54,14 +54,6 @@ Il prête également sa voix au personnage de Gru dans la version française du 
 
 En 2011, il joue dans « [[Minuit à Paris]] » de [[Woody Allen]] et dans « [[Les Aventures de Tintin : Le Secret de La Licorne]] » de [[Steven Spielberg]].
 
-###### Archives questions
-
-Quel humoriste a incarné un personnage inspiré d'un sketch de [[Gad Elmaleh]] dans le film [[Coco]] sorti en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a-t-il joué un riche marchand arabe dans le film animé [[Tintin]], réalisé par [[Steven Spielberg]] en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur franco-marocain a interprété le rôle principal d'un romantique escroc dans le film [[La Doublure]] de [[Francis Veber]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Gad Elmaleh]] est un acteur et humoriste franco-marocain reconnu pour ses performances tant sur scène qu'au cinéma. <!-- cm034 corrigée 2026-12-26 -->

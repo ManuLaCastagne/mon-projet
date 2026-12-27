@@ -46,11 +46,3 @@ Cette peinture, qui se trouve aujourd'hui au [[Musée du Louvre]], est souvent a
 Un fait étonnant peu connu est que cette œuvre a été longtemps attribuée à d'autres peintres avant d'être reconnue comme un travail authentique de [[Georges de La Tour]] au début du [[XXe siècle]], ce qui a grandement participé à la recrudescence de son intérêt parmi les critiques d'art contemporains.
 
 En particulier, ce tableau met en lumière l'habileté de La Tour à narrer en image une scène de tricherie et de tromperie, avec une composition qui incite les spectateurs à réfléchir sur la nature humaine et les apparences trompeuses.
-
-###### Archives questions
-
-Quel tableau de [[Georges de La Tour]], peint vers 1635, est célèbre pour son sujet trompeur mettant en scène un joueur de cartes qui tente de duper deux autres personnages ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau, désormais exposé au [[Musée du Louvre]], illustre avec un réalisme captivant la scène d'une partie de cartes et fut longtemps confondu avec une œuvre de [[Caravage]], avant d'être attribué à [[Georges de La Tour]] en 1972 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel chef-d'œuvre du [[Louvre]] attribué à [[Georges de La Tour]] peut-on observer un jeu d'ombres et de lumières typique du style caravagesque, symbolisant la ruse et la trahison entre trois personnages autour d'une table ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

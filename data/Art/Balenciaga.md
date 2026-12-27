@@ -44,11 +44,3 @@ Surnommé "Le Maître" par ses pairs, [[Balenciaga]] a révolutionné la mode av
 Fait étonnant, [[Cristóbal Balenciaga]] était si respecté qu'il est le seul couturier dont une exposition au [[Victoria and Albert Museum]] de [[Londres]] a débuté et a été inaugurée trois jours après sa fermeture à la retraite en 1968. 
 
 En 2021, sous la direction du directeur créatif [[Demna Gvasalia]], [[Balenciaga]] a été la première maison de couture à réintégrer le calendrier officiel de la haute couture après plus de 53 ans d'absence, marquant ainsi un retour retentissant dans le monde de la haute couture.
-
-###### Archives questions
-
-Quelle grande marque de luxe a été dirigée par le célèbre designer [[Demna Gvasalia]] à partir de 2015, connue pour remodeler radicalement les perceptions de la haute couture avec des designs audacieux ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2017, quelle maison de couture a collaboré avec [[Crocs]] pour créer une paire de sabots à talons hauts qui a surpris le monde de la mode lors de la [[Fashion Week de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2018, quelle entreprise de mode a choqué le public en vendant un sac "sacristain" inspiré d'un produit de la chaîne de supermarchés suédois [[IKEA]] ? <!-- cm003 archivée 2026-11-23 -->

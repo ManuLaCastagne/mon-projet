@@ -47,11 +47,3 @@ Il est adapté du roman éponyme de [[San Antonio]], pseudonyme de l'écrivain [
 Le rôle principal est interprété par [[Jeanne Moreau]], une actrice française célèbre mondialement, et elle partage les écrans avec [[Michel Serrault]] et [[Luc Thuillier]]. 
 
 Le film raconte l'histoire d'une vieille dame insouciante et malicieuse qui tente un dernier coup d'éclat pour retrouver les frissons de sa jeunesse.
-
-###### Archives questions
-
-Quelle adaptation cinématographique du livre de [[San Antonio]] a valu à [[Jeanne Moreau]] un César de la [[meilleure actrice]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film, tiré d’un roman de [[Frédéric Dard]], un duo improbable formé par [[Jeanne Moreau]] et [[Michel Serrault]] arpente les plages de [[Noirmoutier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[Georges Lautner]], sorti en 1991, met en scène une [[Jeanne Moreau]] dans un rôle surprenant de manipulatrice excentrique ? <!-- cm003 remplacée 2026-11-23 -->

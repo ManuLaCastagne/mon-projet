@@ -36,7 +36,3 @@ Quel célèbre explorateur a fondé en [[1947]] les [[Expéditions polaires fran
 ###### Description
 
 [[Paul-Émile Victor]] est un célèbre explorateur et ethnologue français, né à [[Genève]] en 1907. Il est surtout connu pour ses expéditions audacieuses au [[Groenland]], où il a vécu aux côtés de la population inuite et a mené des recherches importantes sur les effets du climat polaire. Fait étonnant : en 1936, il a établi un record en traversant le Groenland en traîneau à [[Chiens|chiens]] sur environ 800 kilomètres, une expédition qui a duré plus de sept semaines. En 1947, il a fondé les Expéditions polaires françaises, une organisation qui a grandement contribué à l'exploration scientifique des régions polaires pendant plusieurs décennies.
-
-###### Archives questions
-
-Quel scientifique a été responsable de la première expédition scientifique française indépendante en [[Groenland]] pendant l'année [[1934]] ? <!-- cm003 archivée 2026-11-23 -->

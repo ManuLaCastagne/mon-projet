@@ -45,9 +45,3 @@ Dans cette œuvre, [[John David Washington]] incarne [[Ron Stallworth]] qui, dan
 Le film a été présenté en première mondiale au [[Festival de Cannes]] 2018, où il a remporté le [[Grand Prix du Jury]].
 
 Avec une bande sonore marquante et une critique sociale incisive, [[BlacKkKlansman]] a également remporté l'Oscar du meilleur scénario adapté en 2019.
-
-###### Archives questions
-
-Quel film réalisé par [[Spike Lee]] en 2018 a remporté le [[Grand Prix du jury]] au [[Festival de Cannes]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage a valu à [[Terence Blanchard]] une nomination à l'Oscar pour la [[Meilleure musique de film]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

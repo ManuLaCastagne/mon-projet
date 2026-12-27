@@ -51,11 +51,3 @@ La ville de [[Minneapolis]], l'une des deux villes jumelles de l'État avec [[Sa
 Fait étonnant : en 1985, [[Rochester]] a été élu comme le meilleur endroit pour vivre aux États-Unis par le magazine [[Money]], en partie grâce à la présence de la célèbre [[Mayo Clinic]].  
 
 En 1926, [[Minnesota]] est devenu le premier État à déclarer la marmotte comme animal fétiche officiel pour prédire la météo lors du [[Groundhog Day]], précédant de plusieurs années le célèbre [[Punxsutawney Phil]] de [[Pennsylvanie]].
-
-###### Archives questions
-
-Quel État des [[États-Unis]] est réputé pour avoir le plus grand nombre de bateaux de plaisance par habitant, ce qui en fait une destination privilégiée pour les amateurs de lacs et d'activités nautiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel État des [[États-Unis]] se trouve le [[Jolly Green Giant]], une immense statue verte qui mesure 17 m de haut, érigée en 1978 à [[Blue Earth]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel État des [[États-Unis]] a été découvert le célèbre crâne de [[Sauroposeidon]] en 1994, un des plus grands dinosaures ayant jamais existé ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

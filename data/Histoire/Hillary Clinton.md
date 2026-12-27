@@ -48,9 +48,3 @@ Avant sa candidature présidentielle, elle a occupé le poste de Première Dame 
 Un fait étonnant concernant [[Hillary Clinton]] est qu'elle a été la première Première Dame à détenir un diplôme de troisième cycle, ayant obtenu un doctorat en droit de l'université de [[Yale]] en 1973, ce qui pourrait être une question intéressante pour un quiz de culture générale. 
 
 En plus de ses fonctions politiques, elle est connue pour avoir écrit plusieurs livres à succès, tels que "Living History" et "What Happened", ce dernier analysant sa campagne présidentielle de 2016.
-
-###### Archives questions
-
-Quel ancien membre de [[Walmart]] a siégé au conseil d'administration de l'entreprise de 1986 à 1992 avant de devenir une personnalité politique de premier plan ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la [[première femme]] à être candidate à une élection présidentielle américaine en 2016 pour un grand parti, après avoir été secrétaire d'État des [[États-Unis]] de 2009 à 2013 ? <!-- cm003 remplacée 2026-11-23 -->

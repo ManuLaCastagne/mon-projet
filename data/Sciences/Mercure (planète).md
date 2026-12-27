@@ -42,13 +42,3 @@ En 1974, la sonde spatiale [[Mariner 10]], lancée depuis [[Cap Canaveral]], a p
 La température à la surface de [[Mercure]] peut osciller entre -173 °C la nuit et 427 °C le jour, faisant d'elle la planète subissant les variations de température les plus extrêmes de notre système solaire. 
 
 Curieusement, une journée solaire sur [[Mercure]] dure environ 176 jours terrestres tandis qu'une année Mercurienne, c'est-à-dire le temps que met [[Mercure]] pour faire le tour du Soleil, ne dure que 88 jours terrestres.
-
-###### Archives questions
-
-Quelle planète a été survolée pour la première fois par la sonde Mariner 10 en 1974 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle planète du système solaire possède deux satellites, [[Phobos]] et [[Deimos]] ? Ces deux satellites portent les noms des dieux de la peur et de la terreur dans la mythologie grecque. <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle planète de notre système solaire possède une orbite tellement excentrique que sa distance minimale au Soleil est de 46 millions de kilomètres et sa distance maximale de 70 millions de kilomètres en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle planète du système solaire a une année durant seulement 88 jours terrestres en raison de sa proximité avec le [[Soleil]], phénomène officiellement reconnu depuis les observations du scientifique [[Giovanni Schiaparelli]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Cet affrontement se déroule dans les Pyrénées, où l'arrière-garde de l'arm�
 Fait surprenant, contrairement à la version épique qui met en scène des Sarrasins, ce sont bien des Basques chrétiens qui tendent cette embuscade fatale à l’armée franque. 
 
 De plus, l'épée légendaire [[Durandal]], qui aurait appartenu à [[Roland]], reste un des symboles les plus célèbres liés à cette bataille, même si sa véritable existence demeure incertaine.
-
-###### Archives questions
-
-Quel événement a marqué la fin de l'expansion vers l'[[Espagne]] de l'[[Empire carolingien]] sous le règne de [[Charlemagne]], à la suite d'une défaite contre les [[Vascons]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

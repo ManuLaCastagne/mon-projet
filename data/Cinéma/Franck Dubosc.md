@@ -45,11 +45,3 @@ Quel humoriste, passé par le conservatoire de Rouen où il rencontre [[Valérie
 ###### Description
 
 [[Franck Dubosc]] est un acteur et humoriste français très apprécié, né le 7 novembre 1963. Il est particulièrement reconnu pour son rôle dans la série de films "[[Camping]]", dont le premier opus est sorti en 2006, où il incarne le personnage emblématique de [[Patrick Chirac]]. En 2018, il a fait ses débuts en tant que réalisateur avec le film "[[Tout le monde debout]]", qui a également connu un succès notable. Ami de longue date de l'humoriste [[Elie Semoun]], ils ont collaboré ensemble sur de nombreux projets, notamment les célèbres "Petites Annonces d'Elie".
-
-###### Archives questions
-
-Quel acteur français, célèbre pour ses rôles comiques, a prêté sa voix au personnage de [[Manny]], le mammouth, dans la version française du film d'animation "[[L'Âge de glace]]" sorti en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité publique, connue pour son humour et ses spectacles, a fait ses débuts au cinéma en co-écrivant et en jouant dans "[[Camping]]" en 2006, un film qui est devenu un grand succès en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien a été choisi par [[Jean-Paul Belmondo]] lui-même pour lui rendre hommage lors de la cérémonie des César en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -31,7 +31,3 @@ Le terme "Carborane" désigne une classe de composés chimiques qui contiennent 
 Une anecdote intéressante à propos des carboranes est leur utilisation dans le développement de nouveaux matériaux supraconducteurs, une recherche menée notamment par des scientifiques tels que [[M. Frederick Hawthorne]].  
 
 De plus, les carboranes ont trouvé des applications en médecine, notamment dans le développement de traitements contre le cancer grâce à la thérapie par capture des neutrons.
-
-###### Archives questions
-
-Quel composé chimique, connu pour être l'[[acide]] le plus fort, est utilisé dans les recherches de [[chimie organique]] en raison de sa stabilité unique ? <!-- cm003 archivée 2026-11-23 -->

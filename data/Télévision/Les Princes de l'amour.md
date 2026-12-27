@@ -31,7 +31,3 @@ Dans quelle émission diffusée pour la première fois en 2013 sur [[W9]], les p
 ###### Description
 
 [[Les Princes de l'amour]] est une émission de télé-réalité française diffusée pour la première fois le 6 janvier 2014 sur [[W9]]. 
-
-###### Archives questions
-
-En quelle émission de télé-réalité diffusée en 2014 sur [[W9]] voit-on des célibataires rechercher l'amour parmi des prétendants et prétendantes qui ne connaissent pas leur identité au départ ? <!-- cm003 archivée 2026-11-23 -->

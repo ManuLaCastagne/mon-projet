@@ -36,7 +36,3 @@ Avec un hurlement capable d'être entendu à plus de 5 kilomètres, il détient 
 Ce fascinant primate a attiré l'attention des scientifiques depuis que [[Richard Owen]], un célèbre anatomiste britannique, a décrit pour la première fois le genre [[Alouatta]] en [[1837]]. 
 
 Le régime alimentaire du singe hurleur est principalement constitué de feuilles, de fruits et de fleurs, ce qui le rend essentiel au maintien de l'écosystème forestier en favorisant la dispersion des graines.
-
-###### Archives questions
-
-Quel [[Primates|primate]] distinctif des forêts tropicales d'Amérique centrale et d'Amérique du Sud a été étudié pour ses capacités vocales par [[Wilhelm Konrad]] en [[1944]] ? <!-- cm003 archivée 2026-11-23 -->

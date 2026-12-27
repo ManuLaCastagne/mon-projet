@@ -49,11 +49,3 @@ Après être passée par [[France 3]] et avoir co-présenté le journal de [[Ant
 Elle a également mené, depuis 2010, l'émission "Des Racines et des Ailes" sur [[France 3]], un programme qui met en valeur le patrimoine français. 
 
 Fait étonnant, elle est l'une des rares personnalités de télévision à avoir obtenu un diplôme d'études approfondies (DEA) en droit public à l'[[Université de Strasbourg]], démontrant une expertise robuste en dehors du journalisme.
-
-###### Archives questions
-
-Qui a succédé à [[Marie Drucker]] à la présentation du [[19/20]] de [[France 3]] en [[2010]], devenant ainsi une figure incontournable de l'actualité régionale et nationale française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle journaliste est connue pour avoir coanimé l'émission [[Des racines et des ailes]] à partir de [[2014]], explorant le patrimoine et la culture française sur [[France 3]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle présentatrice de [[France 3]] a débuté sa carrière télévisuelle en 1990 comme journaliste à [[RTL TV]] avant de devenir un des visages emblématiques du journal télévisé de [[France 2]] au début des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

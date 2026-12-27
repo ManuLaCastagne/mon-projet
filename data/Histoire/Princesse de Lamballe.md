@@ -41,7 +41,3 @@ En 1770, elle épouse [[Louis Alexandre de Bourbon]], le prince de Lamballe, mai
 Fait étonnant : elle détient le record peu enviable d'être la première victime de la Terreur pendant la [[Révolution française]], ayant été sauvagement assassinée en septembre 1792, à l'âge de 43 ans. 
 
 La tragique mort de la [[Princesse de Lamballe]] est devenue emblématique de la brutalité de la période révolutionnaire, marquant profondément l'histoire de l'aristocratie française.
-
-###### Archives questions
-
-Quel personnage historique a été proche de [[Madame de Polignac]] et a accompagné [[Marie-Thérèse de Savoie]] lors de son arrivée en France en [[1770]] ? <!-- cm003 archivée 2026-11-23 -->

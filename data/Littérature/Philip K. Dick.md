@@ -60,22 +60,6 @@ Il est l'auteur de 44 romans et d'environ 121 nouvelles, dont la plupart sont pa
 
 Plusieurs de ses récits ont été adaptés au cinéma : [[Blade Runner]] de [[Ridley Scott]] (1982), d'après Les androïdes rêvent-ils de moutons électriques ?, puis [[Total Recall]] de [[Paul Verhoeven]] (1990), d'après la nouvelle Souvenirs à vendre.
 
-###### Archives questions
-
-Quel auteur de science-fiction américain, dont le nom est [[Philip K. Dick]], a vu son roman [[Do Androids Dream of Electric Sheep?]] adapté en 1982 par [[Ridley Scott]] sous le titre de [[Blade Runner]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-En quelle année [[Philip K. Dick]] a-t-il remporté le [[prix Hugo]] pour son roman [[The Man in the High Castle]], qui imagine une histoire alternative où les [[puissances de l'Axe]] ont gagné la [[Seconde Guerre mondiale]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel écrivain, né en 1928 à [[Chicago]], est connu pour ses œuvres dystopiques qui ont inspiré des films célèbres tels que [[Total Recall]], adapté à partir de sa nouvelle "We Can Remember It for You Wholesale" ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel écrivain américain a reçu à titre posthume le prix [[Hugo]] en 1963 pour son roman [[Le Maître du Haut Château]] imaginant une uchronie où les [[Forces de l'Axe]] ont gagné la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de science-fiction a inspiré le film [[Blade Runner]] sorti en 1982, basé sur son roman "[[Les androïdes rêvent-ils de moutons électriques ?]]" ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », doublon -->
-
-Quel écrivain américain, né à Chicago, a reçu le prix [[Hugo]] du meilleur roman à 33 ans pour ''[[Le Maître du Haut Château]]'' ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », écartée à la main -->
-
-En 1969, quel écrivain américain est l'auteur du roman "[[Ubik]]"? <!-- fusion 2026-12-22 : reprise de « Philipp K. Dick », écartée à la main -->
-
 ###### Archives description
 
 Un fait étonnant à propos de [[Philip K. Dick]] est qu'il a rédigé un total de 44 romans et environ 121 nouvelles, malgré des périodes où il souffrait de graves problèmes de santé mentale, ce qui lui a valu d'être un pionnier prolifique dans le domaine de la science-fiction. <!-- cm034 corrigée 2026-11-25 -->

@@ -46,11 +46,3 @@ Elle se distingue par son minaret de 210 mètres, le plus haut du monde, offrant
 Un fait étonnant est que son plancher en verre permet aux fidèles de prier au-dessus des flots, symbolisant la parole coranique selon laquelle "le trône de Dieu était sur l'eau". 
 
 Cette mosquée peut accueillir jusqu'à 105 000 personnes dans son enceinte, incluant la salle de prière et son esplanade, confirmant ainsi son statut d'un des plus grands espaces de culte au monde.
-
-###### Archives questions
-
-Quel édifice emblématique inauguré en 1993 à [[Casablanca]] est célèbre pour posséder le plus haut [[minaret]] du monde avec une hauteur de 210 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu de culte situé partiellement au-dessus de l'[[océan Atlantique]] a été conçu par l'architecte [[Michel Pinseau]] et possède un toit ouvrant unique en son genre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site religieux, capable d'accueillir jusqu'à 105 000 fidèles, dispose d'un système de chauffage au sol et de portes en titane destiné à résister à l'air marin ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Ils sont célèbres pour leur concept d’"art vivant", où ils se considèrent 
 Un fait étonnant est que, en 1986, ils ont remporté le prestigieux [[Turner Prize]], devenant ainsi l'un des rares duos à obtenir cette distinction généralement attribuée à des artistes individuels. 
 
 Leur style souvent provocateur et teinté d'humour noir se reflète dans leurs œuvres graphiques et installations, qui explorent des thèmes sociaux, politiques et sexuels.
-
-###### Archives questions
-
-Dans quelle ville [[Gilbert & George]] a-t-il présenté sa première exposition à l'étranger en 1971 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel duo d'artistes a remporté le [[prix Turner]] en 1986 pour leur approche unique de l'art contemporain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé le film expérimental de 1970 intitulé [[The Singing Sculpture]] qui les a fait connaître sur la scène artistique internationale ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Cette montagne granitique s'étend sur environ 35 kilomètres et marque la ligne
 Fait étonnant, le [[Mont Lozère]] accueille chaque printemps un des rassemblements les plus importants de brebis de la région, avec environ 20 000 têtes qui y transitent pour la transhumance.
 
 En 1970, le [[Parc national des Cévennes]] a été créé pour protéger la riche biodiversité de la région, incluant de nombreuses espèces endémiques présentes sur le [[Mont Lozère]].
-
-###### Archives questions
-
-Quel sommet, situé dans le département de la [[Lozère]], fait partie du parc national des [[Cévennes]], inscrit au patrimoine mondial de l'[[UNESCO]] en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mont des [[Cévennes]] abrite le [[Pic de Finiels]], qui est un site d'observation prisé depuis le XVIIIe siècle pour son panorama exceptionnel ? <!-- cm003 archivée 2026-11-23 -->

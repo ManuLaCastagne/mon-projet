@@ -42,9 +42,3 @@ Il a été l'un des premiers clubs à introduire et promouvoir des sports encore
 Un fait étonnant à propos du [[Racing Club de France]] est qu'il a remporté le championnat national de football en 1936, ce qui en fait le premier club à avoir décroché un doublé championnat-coupe la même année.
 
 En 1897, le club a déménagé son siège et ses installations dans le [[Bois de Boulogne]], illustrant ainsi sa capacité à s'adapter et à évoluer avec le développement des infrastructures sportives à [[Paris]].
-
-###### Archives questions
-
-Quel club a fusionné en [[2009]] avec le [[Stade Français]] pour former une équipe de rugby à XV renommée dans le [[Top 14]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre club parisien, avec une riche histoire dans divers sports, est aussi connu pour avoir aidé à créer la [[Fédération Française de Football]] en [[1919]]? <!-- cm003 remplacée 2026-11-23 -->

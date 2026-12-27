@@ -34,7 +34,3 @@ Découverte au XVIIIe siècle, elle est souvent associée à la personnalité de
 La Dionée est réputée pour son mécanisme de fermeture rapide des feuilles, une adaptation remarquable qui lui permet de piéger et digérer de petits insectes, un trait qui la rend unique parmi les plantes. 
 
 Devenue populaire auprès des collectionneurs et amateurs de botanique, elle bénéficie d'une place de choix dans les serres et les jardins botaniques à travers le monde, comme ceux du [[Royal Botanic Gardens]] de [[Kew]].
-
-###### Archives questions
-
-Quelle plante est célèbre pour sa capacité à capturer et digérer des insectes avec ses feuilles en forme de piège ? <!-- cm003 archivée 2026-11-23 -->

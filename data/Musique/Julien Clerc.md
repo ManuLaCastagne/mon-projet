@@ -48,9 +48,3 @@ En 1968, il fait ses débuts fracassants avec l'album "Julien Clerc", qui inclut
 Peu le savent, mais Julien Clerc a été l’un des tout premiers artistes à se produire au tout début de la saga des concerts géants au [[Parc des Princes]] de Paris, en 1985, devenant ainsi un pionnier des méga-concerts en plein air en France.
 
 Au fil des années, il a collaboré avec de nombreux auteurs de renom, dont [[Étienne Roda-Gil]], qui a écrit certains de ses plus grands succès parmi lesquels "Femme, je vous aime" en 1982.
-
-###### Archives questions
-
-Quel artiste, ayant participé à l'émission [[The Voice, la plus belle voix]] en tant que coach en 2012, a vendu plus de 10 millions d'albums tout au long de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2008, quel chanteur a été fait [[Officier de la Légion d'honneur]], en reconnaissance de sa contribution à la musique française ? <!-- cm003 remplacée 2026-11-23 -->

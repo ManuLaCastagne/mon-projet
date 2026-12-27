@@ -46,7 +46,3 @@ Avant sa présidence, il a servi pendant presque 25 ans comme représentant du [
 Un fait étonnant concernant [[Gerald Ford]] est qu'il est le seul président américain à avoir été également un modèle, ayant posé pour la couverture du magazine [[Cosmopolitan]] en 1942. 
 
 Il a ensuite échoué à se faire élire pour un mandat complet en [[1976]], perdant face à [[Jimmy Carter]].
-
-###### Archives questions
-
-En [[1935]], quel futur président des [[États-Unis]] a travaillé comme mannequin pour le compte de la célèbre agence [[Walter Thornton Model Agency]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -44,7 +44,3 @@ Il a remporté un total impressionnant de 11 Grands Tours, dont cinq [[Tour de F
 Un fait étonnant est qu'il a également établi le record de l'heure en 1972 à [[Mexico]], parcourant 49,431 km, un record longtemps considéré comme presque insurmontable à l'époque. 
 
 Son influence sur le cyclisme est telle que [[L'Equipe]] l'a élu en 1999 "Champion des champions du XXe siècle", soulignant son immense impact et ses exploits sportifs inégalés.
-
-###### Archives questions
-
-Quel grand champion a établi le record de l'heure en cyclisme avec une distance de [[49,431 km]] en [[octobre 1972]] à [[Mexico]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Cette région est célèbre pour son paysage de bocages et ses falaises spectacu
 Une curiosité géographique du Cotentin est l'île anglo-normande de [[Tatihou]], qui, avec son fort construit en 1694, inscrit en tant que site au patrimoine mondial de l'UNESCO depuis 2008, est parfois accessible à pied à marée basse grâce au phénomène d'estran. 
 
 Fait étonnant, le Cotentin abrite [[Cherbourg]], qui, avec son port artificiel de près de 1500 hectares, a été en 1944 le plus grand port artificiel jamais construit au monde pour les besoins du débarquement allié.
-
-###### Archives questions
-
-En quelle année la [[pointe de La Hague]] dans le [[Cotentin]] a-t-elle été le site principal de tournage du film "[[L'Équipier]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du site dans le [[Cotentin]] qui abrite une centrale nucléaire ayant commencé sa production en 1976? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement important lié à l'histoire maritime s'est déroulé au large des côtes du [[Cotentin]] en 1066? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Il est célèbre pour son rôle primordial durant la [[Guerre de Cent Ans]], où
 Un fait étonnant à son sujet est qu'il a commencé sa carrière militaire en tant que simple chevalier errant qui fut moqué pour son apparence physique, avant de devenir l'un des plus grands chefs militaires de son époque - un véritable exploit, compte tenu des standards médiévaux nobles. 
 
 [[Bertrand Du Guesclin]] est mort en 1380 lors d'un siège à [[Chateauneuf-de-Randon]], et sa réputation subsiste comme celle d'un héros national, reconnu pour avoir redressé la situation militaire française durant son temps.
-
-###### Archives questions
-
-Quel personnage historique est entré dans la légende pour avoir remporté la [[bataille de [[Cocherel]]]] en [[1364]], consolidant ainsi le pouvoir de [[Charles V de France|Charles V]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre chef militaire français, également connu sous le nom d'«[[aigle de [[Bretagne]]]]», s'est illustré lors de la [[Guerre de Cent Ans]] et a été fait [[connétable de France]] par le roi [[Charles V de France|Charles V]] en [[1370]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros breton, célèbre pour sa laideur légendaire mais reconnu pour son génie militaire, a été capturé par les troupes anglaises lors de la [[bataille de [[Auray]]]] en [[1364]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,9 +48,3 @@ Elles ont été découvertes par l'explorateur français [[Yves-Joseph de Kergue
 Ce qui est particulièrement fascinant à propos des Îles Kerguelen, c'est que l'[[île principale]], nommée la [[Grande Terre]], est l'une des plus grandes au monde sans population permanente, avec une superficie de 6 675 km².
 
 De plus, l'île abrite l'un des glaciers les plus reculés de la planète, le [[Glacier Cook]], qui a été étudié pour la première fois en 1964 dans le cadre de recherches sur le changement climatique.
-
-###### Archives questions
-
-Quelle collectivité d'outre-mer française, découverte en 1772 par [[Yves-Joseph de Kerguelen-Trémarec]], est surnommée les "îles de la Désolation"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel de l'[[océan Indien]] est considéré comme l'un des endroits les plus inhabités de la planète, situé à environ 3 300 kilomètres au sud-est de [[Madagascar]]? <!-- cm003 remplacée 2026-11-23 -->

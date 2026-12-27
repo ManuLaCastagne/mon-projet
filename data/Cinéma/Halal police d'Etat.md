@@ -39,11 +39,3 @@ Quelle comédie de 2011, coécrite par [[Éric et Ramzy]], a un titre qui parodi
 ###### Description
 
 [[Halal police d'État]] est un film français de comédie réalisé par [[Rachid Dhibou]], sorti en 2011. Le scénario est coécrit par les humoristes [[Eric Judor]] et [[Ramzy Bedia]], qui tiennent également les rôles principaux de l'histoire. L'intrigue suit les détectives [[Nerh-Nerh]] et [[Le Kabyle]], envoyés d'[[Algérie]] à Paris pour enquêter sur une mystérieuse série de meurtres dans le quartier de [[Barbès]]. Le film se distingue par son ton parodique et sa façon unique de mêler les clichés du film noir classique à un humour décalé propre au duo [[Eric et Ramzy]].
-
-###### Archives questions
-
-Dans quel film sorti en 2011 et réalisé par [[Rachid Dhibou]] retrouve-t-on l'acteur [[Éric Judor]] dans le rôle d'un policier algo-rythmé originaire de [[Bobigny]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film français associe les talents comiques de [[Éric Judor]] et [[Ramzy Bedia]], où ils incarnent des policiers déjantés enquêtant dans la communauté [[musulmane]] à Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle comédie policière de 2011 un détective, joué par [[Éric Judor]], utilise-t-il un dromadaire dans une course-poursuite dans les rues de [[Marseille]] ? <!-- cm003 remplacée 2026-11-23 -->

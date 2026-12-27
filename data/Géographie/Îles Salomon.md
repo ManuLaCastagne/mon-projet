@@ -51,7 +51,3 @@ La capitale, [[Honiara]], est située sur l'île de [[Guadalcanal]], connue pour
 Un fait étonnant à propos des [[Îles Salomon]] est qu'elles abritent le [[Lac Tengano]], le plus grand lac d'eau douce du [[Pacifique Sud]], qui a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1998. 
 
 Avec leur riche biodiversité, les [[Îles Salomon]] possèdent certaines des forêts tropicales les plus diversifiées au monde, abritant des espèces encore méconnues pour les scientifiques.
-
-###### Archives questions
-
-Quel archipel, où le [[Dollar des Îles Salomon]] est la monnaie officielle, a subi la plus forte croissance économique en 2010 selon la [[Banque mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

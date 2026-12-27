@@ -35,11 +35,3 @@ L'émission est animée par [[Éric Antoine]], une personnalité déjà bien con
 Un fait étonnant sur [[T'as pas pris de photo ?]] est qu'il détient le record pour avoir utilisé plus de 200 photos différentes lors de son premier épisode, un chiffre rarement atteint dans un seul épisode de jeu télévisé.
 
 En 2018, l'émission a su capter l'attention du public grâce à un spécial consacrée à des événements marquants de la coupe du monde de football, ce qui a renforcé son attrait auprès des passionnés de sport.
-
-###### Archives questions
-
-Dans quelle émission, lancée en [[1997]], des enfants étaient invités à raconter des histoires incroyables et à chaque fin, l'animateur demandait : "T'as pas pris de photo ?" ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel programme télévisé, diffusé à partir de [[2010]], un présentateur célèbre pour son humour décalé utilisait souvent l'expression "T'as pas pris de photo ?" pour commenter des situations improbables ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre sketch de l'émission humoristique [[Les Inconnus]] de [[1991]], parodiant la télévision, concluait par une fausse pub où l'on utilisait l'expression "T'as pas pris de photo ?" ? <!-- cm003 archivée 2026-11-23 -->

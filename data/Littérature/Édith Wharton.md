@@ -45,9 +45,3 @@ En 1921, elle devint la [[première femme]] à recevoir le [[Prix Pulitzer]] pou
 Fait étonnant, peu connu : [[Édith Wharton]] possédait une telle passion pour les voyages qu'elle a écrit la majorité de son œuvre littéraire en résidence alternée entre sa maison en France et diverses destinations européennes. 
 
 Malgré sa notoriété littéraire, elle était aussi une talentueuse décoratrice d'intérieur et a co-écrit en 1897 un ouvrage influent sur le sujet, [[The Decoration of Houses]], en collaboration avec l'architecte [[Ogden Codman Jr.]]
-
-###### Archives questions
-
-Quelle romancière née en 1862 à [[New York]] est connue pour être la [[première femme]] à recevoir un diplôme honorifique de l'[[Université de Yale]] en 1923 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle auteure américaine, [[première femme]] à recevoir le [[Prix Pulitzer]] en 1921, a écrit le roman "[[Le Temps de l'innocence]]" ? <!-- cm003 remplacée 2026-11-23 -->

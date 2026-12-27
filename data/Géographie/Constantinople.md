@@ -48,9 +48,3 @@ L'un des faits les plus étonnants à son sujet est que la [[basilique Sainte-So
 En 1453, Constantinople fut le théâtre d'un moment clé de l'histoire mondiale lorsque les [[Ottomans]], dirigés par [[Mehmet II]], conquirent la ville, mettant ainsi fin à l'Empire romain d'Orient, aussi connu sous le nom d'[[Empire byzantin]]. 
 
 Durant le Moyen Âge, elle était connue pour ses puissantes fortifications, qui comprenaient le [[mur de Théodose]], résistant à plusieurs sièges jusqu'à sa chute au XVe siècle.
-
-###### Archives questions
-
-Quel est le nom de la ville qui, après être tombée aux mains des Ottomans en [[1453]], a marqué la fin de l'Empire byzantin ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la ville qui fut le siège du patriarcat œcuménique de l'Église orthodoxe au cours du premier millénaire et servit de lien religieux entre [[Rome]] et [[l'Orient]] ? <!-- cm003 remplacée 2026-11-23 -->

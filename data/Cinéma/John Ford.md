@@ -46,7 +46,3 @@ Avec un total de quatre Oscars pour la meilleure réalisation, remportés en 193
 Un fait étonnant est que malgré sa vision affaiblie, il a continué à réaliser des films, même après avoir perdu la majeure partie de la vue à la fin de sa carrière.
 
 Il est surtout connu pour ses westerns emblématiques tels que "La Chevauchée fantastique" et "La Prisonnière du désert", mettant en scène des paysages monumentaux qui sont devenus sa signature.
-
-###### Archives questions
-
-Quel réalisateur a remporté un [[Oscar]] pour le meilleur réalisateur en [[1935]] pour le film "[[Le Mouchard]]"? <!-- cm003 remplacée 2026-11-23 -->

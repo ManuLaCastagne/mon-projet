@@ -41,9 +41,3 @@ Le match s'est joué à [[Göteborg]], où [[Raymond Kopa]], né à [[Noeux-les-
 Un fait étonnant est que cette rencontre a vu [[Just Fontaine]] marquer un total de 4 buts sur les 6 inscrits par la France, contribuant à son record toujours inégalé de 13 buts en une seule édition de Coupe du Monde. 
 
 Cette performance exceptionnelle a permis à la France de remporter le match 6-3 et d'accéder à la troisième place, leur meilleure performance en Coupe du Monde jusqu'en 1982.
-
-###### Archives questions
-
-Dans quel match de [[Coupe du Monde de la FIFA]] de [[football]] de [[1958]] a eu lieu le score le plus élevé pour un match de demi-finale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle rencontre a vu au total dix buts marqués lors des quarts de finale de la [[Coupe du Monde 1958]] entre la [[France]] et la [[RFA]] ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

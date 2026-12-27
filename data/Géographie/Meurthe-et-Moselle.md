@@ -44,11 +44,3 @@ La ville de [[Nancy]], chef-lieu du département, est renommée pour sa célèbr
 Un fait étonnant est que la [[Meurthe-et-Moselle]] abrite l'une des plus importantes mines de fer de France, située à [[Neuves-Maisons]], qui a connu son apogée à la fin du XIXe siècle. 
 
 Par ailleurs, le département est traversé par la rivière [[Moselle]], qui offre de nombreux paysages pittoresques, propices aux activités de plein air et appréciés des touristes.
-
-###### Archives questions
-
-Dans quel département français, créé lors de la Révolution française en 1790, se trouve la ville de [[Nancy]], connue pour son [[architecture]] du style [[art nouveau]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département abrite notamment la ville de [[Baccarat]], célèbre pour sa cristallerie, et celle de [[Lunéville]] et son château ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français peut-on visiter le célèbre musée de l'histoire de la [[carrière de pierre]] de [[Butgnéville]], exploitée intensivement jusqu'au début du XXe siècle ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

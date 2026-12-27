@@ -34,7 +34,3 @@ D'origine arabe, ce mot est utilisé pour désigner ce qui correspond à un dép
 En [[Algérie]], par exemple, il existe 58 wilayas, chacune administrée par un wali, qui est nommé par le président de la république. 
 
 Une anecdote intéressante est que durant la guerre de libération algérienne, le pays était divisé en six wilayas pour centraliser les efforts de résistance contre le colonialisme français.
-
-###### Archives questions
-
-En [[Tunisie]], quel est le nom donné aux subdivisions administratives qui sont également un type de gouvernorat ? <!-- cm003 archivée 2026-11-23 -->

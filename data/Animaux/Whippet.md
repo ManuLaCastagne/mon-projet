@@ -38,7 +38,3 @@ Originaire de [[Grande-Bretagne]], ce lévrier est réputé pour sa vitesse et �
 Le whippet est apprécié dans le monde entier comme animal de compagnie pour sa nature douce et affectueuse, et il a aussi fait des apparitions dans diverses œuvres littéraires et artistiques.
 
 Fait étonnant, le whippet est capable d'atteindre des vitesses allant jusqu'à 56 km/h, ce qui en fait l'une des races de [[Chiens|chiens]] les plus rapides, souvent comparée à un véritable "petit [[guépard]]".
-
-###### Archives questions
-
-Quel chien, originaire de [[Grande-Bretagne]], est souvent comparé à un [[lévrier]] en raison de sa taille et de son allure, et qui a été officiellement reconnu par le [[Kennel Club]] dès [[1891]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,7 +37,3 @@ Quelle course est depuis 1980 la seule épreuve française inscrite au calendrie
 ###### Description
 
 La [[Transjurassienne]], créée en [[1980]], est une course de ski de fond prestigieuse se déroulant chaque année dans le [[Massif du Jura]], en France. Elle prend naissance à [[Lamoura]] et attire des milliers de participants venus des quatre coins du monde. Un fait étonnant est que la [[Transjurassienne]] a été annulée pour la première fois en [[1990]] en raison du manque de neige, une occurrence rare pour une course en haute altitude. En [[2018]], elle a célébré sa 40ème édition avec une participation record, soulignant son importance dans l'univers des sports d'hiver européens.
-
-###### Archives questions
-
-Quel événement sportif d'envergure est la plus grande course de [[ski de fond]] en [[France]], souvent considérée comme l'équivalent hexagonal de la [[Vasaloppet]] suédoise ? <!-- cm003 remplacée 2026-11-23 -->

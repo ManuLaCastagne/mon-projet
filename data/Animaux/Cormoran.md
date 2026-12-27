@@ -34,11 +34,3 @@ Ces [[Oiseaux|oiseaux]] sont présents dans de nombreuses régions du monde, y c
 En 2013, une étude a révélé que certaines espèces de [[Cormoran]] peuvent plonger jusqu'à 45 mètres de profondeur pour chasser leurs proies, ce qui constitue un record pour un oiseau de cette taille. 
 
 Un fait étonnant est que l'espèce [[Cormoran huppé]], vivant principalement en [[Europe]], peut se souvenir de l'emplacement des [[Poissons|poissons]] qu'il a vus sous l'eau pendant plusieurs minutes, un exemple fascinant de capacités cognitives chez les oiseaux aquatiques.
-
-###### Archives questions
-
-Quel oiseau a été observé par [[Charles Darwin]] lors de son expédition aux [[Îles Galápagos]] en [[1835]], contribuant à sa théorie de l'évolution par sélection naturelle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal aquatique a été étudié par le biologiste [[Konrad Lorenz]] pour ses comportements de plongée et d'alimentation, ajoutant à ses recherches primées par le [[prix Nobel de physiologie ou médecine]] en [[1973]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau piscivore est utilisé traditionnellement par les pêcheurs de [[Guilin]] en [[Chine]] depuis la [[dynastie Tang]] pour attraper du poisson ? <!-- cm003 remplacée 2026-11-23 -->

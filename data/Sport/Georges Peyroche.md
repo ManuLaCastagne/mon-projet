@@ -46,9 +46,3 @@ Il a été non seulement un joueur de football talentueux, mais aussi un entraî
 Un fait étonnant à propos de [[Georges Peyroche]] est qu'il a porté le maillot de l'équipe de France à plusieurs reprises dans les années 1960, bien qu'il n'ait joué que peu de matchs officiels en raison de blessures récurrentes. 
 
 Il est également connu pour avoir guidé le [[Paris Saint-Germain]] vers sa première victoire en Coupe de France en 1982, battant cet exploit en réitérant cet exploit en 1983.
-
-###### Archives questions
-
-Quel ancien joueur de football devenu entraîneur a dirigé le [[Paris Saint-Germain]] entre [[1981]] et [[1983]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel entraîneur a mené le [[Paris Saint-Germain]] à deux demi-finales de la Coupe de France au début des années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Il est souvent associé à l'humanisme pour ses œuvres critiques de la sociét�
 Un fait étonnant concernant Érasme est qu'il n'a jamais obtenu de diplôme universitaire, bien qu'il ait étudié dans plusieurs universités prestigieuses, ce qui est rarement mentionné dans les biographies classiques. 
 
 Il a entretenu des correspondances avec de nombreux penseurs, y compris [[Thomas More]], l'auteur de "L'Utopie", renforçant ainsi sa réputation d'intellectuel influent de son époque.
-
-###### Archives questions
-
-Quel intellectuel célèbre pour sa passion de la traduction a produit une édition critique du [[Nouveau Testament]] en grec en 1516, influençant ainsi la Réforme protestante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur et érudit néerlandais a été l'un des premiers à utiliser l'imprimerie pour diffuser ses idées humanistes, notamment avec la publication de ses œuvres complètes en 1536 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel humaniste de la Renaissance, né en 1469, a écrit un ouvrage satirique intitulé "[[Éloge de la folie]]" qui critique la société et l'Église de son époque ? <!-- cm003 remplacée 2026-11-23 -->

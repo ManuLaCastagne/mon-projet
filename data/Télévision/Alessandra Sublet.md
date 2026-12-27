@@ -48,11 +48,3 @@ Elle a animé l'émission de télévision "[[C à vous]]" sur [[France 5]] de 20
 Fait étonnant, en 2003, elle a participé à la couverture de la [[Coupe du monde de rugby]] en Australie pour [[France Télévisions]], un événement sportif de grande envergure qui témoigne de sa polyvalence dès ses débuts. 
 
 Anecdote peu connue, elle détient le record de l'animatrice ayant attiré la plus grande audience pour le prime-time de la "Fête de la musique" sur [[France 2]] en 2014, captivant plus de 4,6 millions de téléspectateurs.
-
-###### Archives questions
-
-Qui a été choisie pour animer l'émission spéciale intitulée [[Hier Encore]] en hommage à [[Charles Aznavour]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a quitté l'émission [[C à vous]] en [[2013]] après quatre années de présentation ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel visage de la télévision a fait ses débuts en tant qu'animatrice sur [[MTV France]] en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -14,7 +14,3 @@ culture_g_justification: "Figure très identifiable de la sculpture française, 
 ###### Questions
 
 A quelle sculptrice, internée durant les 30 dernières années de sa vie, doit-on les bronzes "[[La Valse]]" et "[[L'Age mûr]]" ? <!-- source: tv -->
-
-###### Archives questions
-
-Question : A quelle sculptrice, internée durant les 30 dernières années de sa vie, doit-on les bronzes "[[La Valse]]" et "[[L'Age mûr]]" ? <!-- cm072 deplacer 2026-12-23 -->

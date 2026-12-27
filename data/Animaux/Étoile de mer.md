@@ -38,11 +38,3 @@ Un fait étonnant à leur sujet est qu'elles peuvent régénérer leurs membres 
 On estime aujourd'hui qu'il existe environ 2 000 espèces d'[[étoiles de mer]] à travers le monde, chacune s'adaptant à des environnements variés, allant des tropiques aux régions polaires.  
 
 Les [[étoiles de mer]] se nourrissent principalement de mollusques tels que les moules et peuvent ouvrir leurs coquilles avec leurs bras puissants, un comportement qui intrigue les scientifiques depuis des décennies.
-
-###### Archives questions
-
-Quel membre du groupe des [[échinodermes]], connu pour ses bras en forme de rayon, a été la vedette inattendue de l'exposition "Creatures of Light" en [[2012]] au [[American Museum of Natural History]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal marin fut l'objet d'une importante étude écologique en [[1958]] à [[l'Université de Californie]] à [[Berkeley]] pour comprendre ses interactions avec les écosystèmes océaniques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal peut régénérer des parties de son corps perdues, une capacité étudiée pour ses implications médicales depuis [[2003]] dans les laboratoires de [[Harvard]] ? <!-- cm003 remplacée 2026-11-23 -->

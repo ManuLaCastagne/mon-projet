@@ -50,9 +50,3 @@ La péninsule [[Arabique]], située au sud-ouest de l'[[Asie]], est le cœur de 
 Un fait peu connu est qu'en 1971, lors de la création des [[Emirats arabes unis]], la tour de l'[[Horloge de Dubaï]] fut l'un des rares bâtiments à faire partie de cette nouvelle nation, marquant le début de son développement rapide. 
 
 De plus, [[Yémen]], situé sur la pointe sud de la péninsule, possède la plus ancienne capitale habitable en continu, [[Sanaa]], fondée il y a plus de 2500 ans, ce qui en fait un site d'une importance historique indéniable.
-
-###### Archives questions
-
-Quel désert, situé principalement en [[Arabie saoudite]], est l'une des plus grandes étendues de sable continu au monde, couvrant environ 650 000 kilomètres carrés ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la mer qui borde la péninsule [[Arabique]] au sud-ouest, reliant l'océan [[Indien]] au [[canal de Suez]] ? <!-- cm003 archivée 2026-11-23 -->

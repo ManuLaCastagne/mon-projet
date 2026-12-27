@@ -39,11 +39,3 @@ Le programme, qui associait variétés, sketches et numéros étonnants, a su ca
 Un fait étonnant à propos de [[Sébastien, c'est fou!]] est qu'il a battu un record en 1994 avec un épisode spécial qui a rassemblé plus de 9 millions de téléspectateurs, étant l'une des émissions de variété les plus regardées cette année-là.  
 
 L'émission a pris fin en 1994, laissant une marque indélébile dans le paysage audiovisuel français des années 90.
-
-###### Archives questions
-
-Quel emblématique animateur a transformé les après-midis de [[France 2]] avec son émission culte [[Séba, l'émission]] où il réalisait des défis inattendus en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre présentateur de [[Jeu de la Vérité]], émission culte des années 1980, a surpris les téléspectateurs avec son énergie débordante et ses multiples talents dont des prestations chantées en 1985 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animateur de télévision français a fait rire des millions de téléspectateurs avec son concept unique, les [[Lestacades]], une série d'émissions complètement déjantées diffusées sur [[TF1]] en 1992 ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,13 +46,3 @@ Un fait étonnant sur [[Hippocrate]] est qu'il est l'auteur du serment d'[[Hippo
 Il a contribué à séparer la médecine de la superstition et des croyances religieuses, ce qui fut révolutionnaire pour l'époque. 
 
 [[Hippocrate]] a également défini des concepts médicaux qui ont perduré pendant des siècles, comme celui de l'observation clinique systématique.
-
-###### Archives questions
-
-Quel médecin grec, né vers [[460 av. J.-C.]] sur l'île de [[Cos]], est souvent considéré comme le "père de la médecine" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel corpus, attribué à un praticien de l'Antiquité, forme un ensemble de textes fondamentaux pour la médecine occidentale et inclut le célèbre serment qui porte son nom ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel praticien a apporté une contribution significative à l'enseignement de la médecine en introduisant l'observation clinique directe, et dont l'influence s'est perpétuée à travers le serment éthique encore prononcé lors de l'obtention du diplôme médical ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel médecin grec de l'île de [[Cos]], né vers 460 av. J.-C., est surnommé le père de la médecine ? <!-- cm071 archivée 2026-12-22 : doublon de la question sur Kos (déplacée depuis Hippocrate (film)) -->

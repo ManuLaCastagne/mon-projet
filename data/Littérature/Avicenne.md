@@ -45,7 +45,3 @@ Sa fameuse œuvre, le [[Canon de la Médecine]], est restée une référence dan
 Fait étonnant : il est réputé avoir mémorisé le [[Coran]] à l'âge de dix ans, démontrant une prodigieuse capacité intellectuelle dès son plus jeune âge. 
 
 Décédé en 1037 à [[Hamadan]], [[Avicenne]] a également contribué de manière significative dans des domaines variés tels que la logique, la mathématique et la physique, ce qui fait de lui un esprit universel exceptionnel.
-
-###### Archives questions
-
-Qui a rédigé une œuvre poétique en 1023 qui est considérée comme l'un des premiers exemples de la littérature philosophique persane ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

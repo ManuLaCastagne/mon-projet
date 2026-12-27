@@ -52,12 +52,6 @@ Sa carrière fut marquée par ses idées avant-gardistes et son engagement dans 
 
 De plus, [[Beuys]] fut professeur à l'[[Académie des beaux-arts de Düsseldorf]] de 1961 à 1972, où il influença toute une génération d'artistes contemporains.
 
-###### Archives questions
-
-Quel artiste allemand, connu pour ses actions artistiques performatives, a passé huit jours enfermé avec un coyote à [[New York]] en 1974 dans une performance intitulée "[[I Like America and America Likes Me]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre fondateur du mouvement artistique [[Fluxus]] a créé une œuvre monumentale comprenant 7 000 chênes, intitulée "[[7000 Oaks]]", débutée lors de la [[documenta 7]] en 1982 à [[Kassel]], [[Allemagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives en-tête
 
 metier : conceptuel <!-- cm078 corrigée 2026-12-26 : « conceptuel » n'est pas un métier ; « artiste allemand » (Wikipédia FR « Joseph Beuys ») -->

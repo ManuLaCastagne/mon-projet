@@ -51,11 +51,3 @@ Elle a élargi son influence littéraire en intégrant l'[[Académie Goncourt]] 
 Un fait peu connu à son sujet est qu'elle a été co-réalisatrice avec [[Coralie Trinh Thi]] du film controversé adapté de son roman en 2000, marquant une rare transition d'une autrice vers la réalisation de films en France. 
 
 En 2015, sa trilogie "[[Vernon Subutex]]" a été saluée pour avoir captivé un nouveau public avec ses critiques aiguisées de la société moderne, renforçant ainsi sa réputation d'écrivaine emblématique de son époque.
-
-###### Archives questions
-
-Quel membre du jury du [[Prix Femina]] a reçu le [[Prix Renaudot]] en 2010 pour son roman [[Apocalypse bébé]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle écrivaine française a été co-réalisatrice du film [[Baise-moi]], sorti en 2000, adapté de son propre roman publié en 1993 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle autrice a été nommée membre de l'[[Académie Goncourt]] en 2016, remplaçant [[Régis Debray]] ? <!-- cm003 remplacée 2026-11-23 -->

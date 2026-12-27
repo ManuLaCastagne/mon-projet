@@ -30,9 +30,3 @@ La "niellure" est un terme d'orfèvrerie qui désigne un procédé de décoratio
 Cette technique était particulièrement prisée durant la Renaissance en [[Italie]], où des artisans comme [[Benvenuto Cellini]] ont excellé dans cet art, créant des pièces d'une grande finesse. 
 
 À la même époque, la niellure a également été employée pour embellir des armes et armures, soulignant le statut et le prestige de leurs propriétaires. 
-
-###### Archives questions
-
-Quel est le terme utilisé pour décrire l'opération de procédé de [[dorure]] dans le domaine de la [[gainerie]] et de la [[reliure]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on l'action de presser une feuille d'[[or]] pour qu'elle adhère à un matériau dans le [[métier du cuir]] ? <!-- cm003 archivée 2026-11-23 -->

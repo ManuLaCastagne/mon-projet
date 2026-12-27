@@ -45,9 +45,3 @@ Un fait étonnant concernant ce chef-d'œuvre est que [[Bram Stoker]] n'avait ja
 Le roman est écrit sous la forme de journaux et de lettres, un format épistolaire innovant qui a aidé à créer une atmosphère de suspense et de mystère, captivant les lecteurs dès sa publication. 
 
 Malgré son statut de classique intemporel, le livre n'a pas été un grand succès commercial lors de sa sortie, et [[Bram Stoker]] n'a jamais pu goûter à la célébrité mondiale que son œuvre atteindrait plusieurs décennies après sa mort en 1912.
-
-###### Archives questions
-
-Quel roman, se déroulant principalement en [[Transylvanie]] et en [[Angleterre]], a été inspiré par le folklorique [[Vlad l'Empaleur]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman publié en 1897 par [[l'auteur]] [[Bram Stoker]] a popularisé la figure du vampire dans la littérature ? <!-- cm003 remplacée 2026-11-23 -->

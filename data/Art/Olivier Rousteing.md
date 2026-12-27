@@ -49,9 +49,3 @@ Il est devenu directeur artistique de [[Balmain]] à seulement 25 ans en 2011, c
 Un fait étonnant, souvent méconnu, est que sous sa direction, [[Balmain]] a multiplié par plus de vingt son chiffre d'affaires, atteignant près de 30 millions d'euros en 2015. 
 
 En 2019, un documentaire intitulé "Wonder Boy" a révélé son parcours personnel ainsi que sa quête pour retrouver ses parents biologiques, ce qui a touché un large public et a fait de lui une figure médiatique au-delà du monde de la mode.
-
-###### Archives questions
-
-Quel designer français célèbre pour ses collaborations avec de nombreuses stars internationales a été adopté et a retrouvé sa mère biologique en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu le plus jeune directeur artistique de l'histoire de la maison [[Balmain]] lorsqu'il a été nommé à l'âge de 25 ans ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

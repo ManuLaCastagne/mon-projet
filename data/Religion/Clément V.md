@@ -40,7 +40,3 @@ Il est élu pape le 5 juin 1305, devenant ainsi le premier pontife à résider e
 Un fait étonnant concernant son pontificat est qu'il fut le pape qui annula officiellement le Concile de Vienne en 1312, dissolution qui mena à la suppression de l'Ordre des Templiers, une décision encore controversée aujourd'hui. 
 
 Clément V meurt le 20 avril 1314, mais son corps repose pendant neuf mois au printemps de l'église de sa ville natale, avant d'être déplacé définitivement.
-
-###### Archives questions
-
-Qui est devenu le premier pontife après avoir été élu hors des terres italiennes depuis des siècles, précisément en [[1305]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

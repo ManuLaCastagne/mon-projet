@@ -52,9 +52,3 @@ Ce roman épistolaire met en scène les aventures de deux Persans, *[[Usbek]]* e
 Un fait étonnant est que *[[Lettres persanes]]* ont été écrites lorsque *[[Montesquieu]]* n'avait que 32 ans, et il s'agit de son premier grand succès littéraire. 
 
 De manière surprenante, l'ouvrage a non seulement conquis le public français, mais aussi survécu à la censure de l'époque, devenant un des livres les plus influents du Siècle des Lumières.
-
-###### Archives questions
-
-Quelle œuvre littéraire critique la société occidentale à travers le regard de deux Persans, [[Usbek]] et [[Rica]], écrite par [[Montesquieu]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage publié en 1721 par [[Montesquieu]] raconte la correspondance fictive entre deux voyageurs persans visitant France ? <!-- cm003 remplacée 2026-11-23 -->

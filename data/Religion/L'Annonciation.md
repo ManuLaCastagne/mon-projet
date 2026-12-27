@@ -37,7 +37,3 @@ Quel épisode du [[Nouveau Testament]], décrit dans l'[[Évangile selon Luc]], 
 ###### Description
 
 [[L'Annonciation]] est un événement biblique clé décrivant le moment où l'archange [[Gabriel]] annonce à la Vierge [[Marie]] qu'elle concevra miraculeusement [[Jésus]]. Cet épisode se serait déroulé autour de l'an 1 avant notre ère à [[Nazareth]], une ville désormais célèbre en [[Israël]]. Un fait étonnant est que [[Léonard de Vinci]] a peint une célèbre représentation de cet événement religieux vers 1472-1475, qui se trouve aujourd'hui à la Galerie des Offices à [[Florence]]. Ce tableau est souvent reconnu pour ses détails artistiques et la profondeur de son perspective, ce qui en fait un chef-d'œuvre de la Renaissance.
-
-###### Archives questions
-
-Quel sujet est représenté dans le tableau de 1434 du peintre [[Fra Angelico]], exposé au [[musée du Prado]] à [[Madrid]], décrivant une scène biblique marquante de l'art de la [[Renaissance italienne]] ? <!-- cm003 remplacée 2026-11-23 -->

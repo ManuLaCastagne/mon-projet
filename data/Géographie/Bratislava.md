@@ -47,13 +47,3 @@ Quelle ville prospère sous Marie-Thérèse, avant que la couronne de Hongrie ne
 En 1993, Bratislava est devenue la capitale de la Slovaquie à la suite de la dissolution pacifique de la [[Tchécoslovaquie]], également connue sous le nom de "divorce de velours". 
 
 La ville est célèbre pour son château emblématique qui surplombe le [[Danube]] et pour sa proximité avec trois frontières nationales : celles de l'[[Autriche]] et de la [[Hongrie]].
-
-###### Archives questions
-
-Quelle ville, traversée par le [[Danube]], est connue pour avoir fusionné avec les villes de [[Presbourg]] et [[Pozsony]] au [[XIXe siècle]] pour former sa structure actuelle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville a été, entre 1526 et 1784, la capitale de la [[Hongrie]] et est aujourd'hui célèbre pour son [[château de Devin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville [[Maria Theresa]], impératrice du [[Saint-Empire romain germanique]], est montée sur le trône de [[Hongrie]] en 1741 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est la seule capitale capitale nationale frontalière de deux autres pays ? <!-- cm003 remplacée 2026-11-23 -->

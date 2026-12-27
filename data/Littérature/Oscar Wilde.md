@@ -51,7 +51,3 @@ Au-delà de son impressionnante œuvre littéraire, [[Wilde]] était également 
 Un fait étonnant est qu'il détient le record d'avoir participé à l'un des premiers procès publics pour homosexualité en 1895, qui lui valut une condamnation et deux ans de travaux forcés, une histoire qui marqua profondément la société britannique de l'époque.  
 
 Malgré sa mort précoce en 1900 à [[Paris]], [[Oscar Wilde]] est aujourd'hui plus vivant que jamais dans la mémoire collective, admiré pour son audace et son talent littéraire inégalé.
-
-###### Archives questions
-
-Quel écrivain irlandais, célèbre pour son esprit et ses pièces de théâtre, a été emprisonné en 1895 pour "grossière indécence" avec plusieurs hommes, événement qui a profondément marqué sa vie et son œuvre ? <!-- cm003 remplacée 2026-11-23 -->

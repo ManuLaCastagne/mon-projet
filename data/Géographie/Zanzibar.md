@@ -48,11 +48,3 @@ La ville de [[Stone Town]], située sur Unguja, est un site du patrimoine mondia
 Un fait étonnant sur Zanzibar est que c'est l'un des rares endroits au monde où l'on peut trouver le singe [[Colobe roux de Zanzibar]], une espèce endémique menacée, qui ne se trouve nulle part ailleurs. 
 
 En 1698, Zanzibar est devenu un protectorat de l'[[Empire omanais]], marquant le début d'une influence arabe qui a profondément façonné sa culture et son histoire.
-
-###### Archives questions
-
-Quel archipel situé au large de la [[côte est de l'Afrique]] a fusionné en 1964 avec le [[Tanganyika]] pour former la [[République-Unie de Tanzanie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire insulaire a été sous le contrôle du [[sultanat d'Oman]] puis est devenu un protectorat britannique avant d'obtenir son indépendance en décembre 1963 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'îles africaines a été le site de la guerre documentée la plus courte de l'histoire, qui a duré entre le [[règne britannique]] et le sultanat local, le [[27 août 1896]] ? <!-- cm003 remplacée 2026-11-23 -->

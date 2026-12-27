@@ -44,11 +44,3 @@ Animée par le duo iconique formé par [[Danièle Odin]] et [[Béatrice de Malem
 Un fait étonnant est que l'émission a été regardée par plus de 5 millions de téléspectateurs lors de son pic d'audience, établissant ainsi un record pour un programme consacré exclusivement au nettoyage domestique en France. 
 
 En plus des conseils de nettoyage, "C'est du propre !" a également inspiré de nombreux livres et objectifs dérivés, solidifiant l'impact culturel des deux célèbres animatrices sur la propreté domestique dans l'Hexagone.
-
-###### Archives questions
-
-Quel est le titre de l'émission de télévision où le célèbre slogan "C'est net, c'est précis, c'est [[C'est du propre !]]" a été popularisé ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel programme télévisé diffusé sur [[M6]] entre [[2005]] et [[2011]] se concentrait sur le nettoyage et l'organisation des maisons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duo d'animatrices, composé de [[Laurence Lefebvre]] et [[Béatrice Lorban]], était aux commandes de ce programme ? <!-- cm003 remplacée 2026-11-23 -->

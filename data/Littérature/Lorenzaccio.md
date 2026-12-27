@@ -43,9 +43,3 @@ Quel drame romantique, créé en 1896, a été annoncé par une affiche célèbr
 [[Lorenzaccio]] est une pièce de théâtre écrite par [[Alfred de Musset]] en 1834. L'action se déroule principalement à [[Florence]], bien que l'auteur soit né à [[Paris]]. Fait étonnant, bien que souvent associée au romantisme, [[Lorenzaccio]] n'a été joué pour la première fois qu'en 1896, soit plus de 60 ans après sa rédaction. 
 
 La pièce est inspirée de l'assassinat d'[[Alexandre de Médicis]] par [[Lorenzo de Médicis]], dit [[Lorenzaccio]], événement réel survenu en 1537.
-
-###### Archives questions
-
-Quelle œuvre d'[[Alfred de Musset]], publié dans un recueil intitulé [[Un spectacle dans un fauteuil]], a d'abord été jugée difficile à mettre en scène et n'a été jouée qu'en 1896 au [[Théâtre de la Renaissance]] avec une affiche célèbre signée [[Alfons Mucha]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pièce, portant sur la duplicité morale et le désenchantement politique sur fond d'usurpation d'identité, a été adaptée au cinéma notamment dans un film italien de 1951 ? <!-- cm003 remplacée 2026-11-23 -->

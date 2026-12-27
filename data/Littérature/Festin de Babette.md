@@ -45,7 +45,3 @@ Ce récit enchanteur se déroule dans un petit village danois du XIXe siècle et
 Un fait étonnant à propos de [[Le Festin de Babette]] est qu'il a été adapté en film en 1987 par le réalisateur [[Gabriel Axel]], remportant l'[[Oscar du meilleur film en langue étrangère]] en 1988, ce qui en fit le premier film danois à obtenir cette distinction. 
 
 Connu pour sa somptueuse représentation d'un repas opulent, ce film a notamment éveillé l'intérêt du public pour la gastronomie nordique bien avant que cette cuisine ne devienne tendance au XXIe siècle.
-
-###### Archives questions
-
-Quel chef-d'œuvre littéraire met en scène le personnage de [[Babette Hersant]], une réfugiée française qui organise un dîner somptueux, marquant un tournant décisif dans la vie des habitants d'un village norvégien ? <!-- cm003 remplacée 2026-11-23 -->

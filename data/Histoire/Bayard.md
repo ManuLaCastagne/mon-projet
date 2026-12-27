@@ -42,11 +42,3 @@ Il a servi sous le règne de [[Charles VIII]], [[Louis XII]] et [[François Ier]
 Un fait étonnant et peu connu à propos de Bayard est sa prouesse à la bataille du pont de [[Garigliano]] en [[1503]], où il aurait repoussé à lui seul un contingent espagnol, illustrant un record de bravoure individuelle. 
 
 Sa mort en [[1524]], lors d'un combat en Italie contre l'armée impériale, a marqué la fin d'une époque de chevalerie aux idéaux très élevés, souvent citée comme source d'inspiration dans toute l'Europe médiévale et moderne.
-
-###### Archives questions
-
-Quel est le surnom du chevalier français [[Pierre Terrail]] né en [[1473]] à [[Pontcharra]], connu pour sa bravoure et son absence de peur durant les batailles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel militaire et homme d'armes mort en [[1524]] lors de la campagne d'[[Italie]], est aussi célèbre pour n'avoir jamais trahi l'honneur et la loyauté, malgré de nombreuses défaites ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chevalier a-t-il défendu le pont de [[Garigliano]] en [[1503]] avec une telle détermination qu'il est resté dans l'histoire comme l'exemple du parfait chevalier sans reproche ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ L'un de ses faits d'armes marquants a été l'invasion de l'[[Italie]] en 1494, 
 Un fait étonnant à son sujet est qu'il meurt prématurément à l'âge de 27 ans en 1498 après s'être violemment cogné la tête contre un linteau de porte du château d'[[Amboise]], un événement qui pourrait servir de question piège dans un quiz. 
 
 Le mariage de [[Charles VIII]] avec [[Anne de Bretagne]] en 1491 fut crucial, car il scella l'union du [[Duché de Bretagne]] à la couronne de France, bien que cet union ait présenté des complications dynastiques à sa mort, n'ayant pas laissé de descendants mâles.
-
-###### Archives questions
-
-Quel monarque établi au château d'[[Amboise]] a révoqué l'[[édit de Montils-lès-Tours]] en mettant fin à la réforme de la codification des lois en [[1498]] ? <!-- cm003 archivée 2026-11-23 -->

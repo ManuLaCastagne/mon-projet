@@ -39,11 +39,3 @@ Créé en [[1992]], ce festival a commencé modestement avec une petite équipe 
 Un fait étonnant est que, en [[2017]], les Vieilles Charrues ont accueilli plus de 280 000 spectateurs en quatre jours, un record impressionnant pour un festival en France. 
 
 Le festival a vu passer des artistes internationaux emblématiques comme [[Bruce Springsteen]], [[The Rolling Stones]] et [[Rihanna]], attirant ainsi une foule de mélomanes de tous âges.
-
-###### Archives questions
-
-Quel événement, qui s'est déroulé pour la première fois en [[1992]], est connu pour accueillir des stars comme [[Bruce Springsteen]] et [[Elton John]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le festival de musique breton qui a vu le jour à [[Carhaix]] en [[1992]] et qui est devenu l'un des plus grands festivals de France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel festival a débuté avec une première édition de seulement 500 festivaliers dans un champ, et qui accueille désormais des centaines de milliers de personnes chaque année ? <!-- cm003 remplacée 2026-11-23 -->

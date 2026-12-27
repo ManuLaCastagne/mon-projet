@@ -41,9 +41,3 @@ Elle est surtout connue pour avoir commandé la célèbre [[Tapisserie de Bayeux
 Fait étonnant, [[Mathilde]] mesurait seulement 1,27 mètre, ce qui en fait l'une des reines les plus petites de l'histoire médiévale, mais elle compensa sa taille par son influence et son intelligence remarquables.
 
 Elle joua un rôle crucial dans l'administration du royaume et, fait peu connu, elle servit de régente de Normandie à plusieurs reprises pendant les absences de [[Guillaume le Conquérant]] lors de ses campagnes militaires.
-
-###### Archives questions
-
-Quel personnage historique, épouse de [[Guillaume le Conquérant]], a été couronné [[Reine d'Angleterre]] en [[1068]] après la conquête normande ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle reine de France, avant de devenir [[Reine d'Angleterre]], a vu sa tapisserie de [[Bayeux]] commandée pour commémorer la conquête du royaume par les Normands ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

@@ -43,7 +43,3 @@ Ce qui est peu connu, c’est que [[Schindler]] a dépensé l’essentiel de sa 
 Son histoire a été portée à l’écran dans le film "La Liste de Schindler", réalisé par [[Steven Spielberg]], qui a remporté sept Oscars en 1994.
 
 Après la guerre, [[Oscar Schindler]] s’est installé en [[Argentine]] et n’a jamais retrouvé sa prospérité financière, mourant quasiment dans la pauvreté en 1974 à [[Hildesheim]], en [[Allemagne]].
-
-###### Archives questions
-
-Quel personnage a été immortalisé dans le film de [[Steven Spielberg]], [[La Liste de Schindler]], sorti en [[1993]], pour ses actions humanitaires pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

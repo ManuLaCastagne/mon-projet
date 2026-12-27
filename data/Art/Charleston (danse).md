@@ -9,7 +9,3 @@ culture_g_justification: "Danse emblématique des années 1920, le Charleston re
 ###### Questions
 
 Dans les années 1920, quelle danse très rapide portant le nom d'une ville américaine ?
-
-###### Archives questions
-
-Question : Dans les années 20, quelle danse très rapide portant le nom d'une ville américaine ? <!-- cm072 deplacer 2026-12-23 -->

@@ -43,9 +43,3 @@ Les couleurs emblématiques du club, le bleu et le jaune, ont été choisies d'a
 Un fait étonnant peu connu est que [[Boca Juniors]] détient le record mondial du plus grand nombre de championnats internationaux remportés par un club de football, une distinction partagée avec l'équipe italienne de [[Milan AC]], chacune comptant 18 titres internationaux. 
 
 En [[1978]], le club a remporté sa deuxième [[Copa Libertadores]], marquant ainsi son ascension comme l'un des clubs les plus prestigieux d'[[Amérique du Sud]].
-
-###### Archives questions
-
-Dans quel club [[Diego Maradona]] a-t-il joué avant de rejoindre le [[FC Barcelone]] en [[1981]]? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club rallie traditionnellement contre le [[River Plate]] lors du célèbre derby argentin du [[Superclásico]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Il a joué principalement au poste de milieu de terrain pour les clubs des [[Gir
 Fait étonnant, [[Alain Giresse]] est resté longtemps le joueur le plus capé de l'équipe nationale française après avoir mis un terme à sa carrière internationale en 1986, avec un total de 47 sélections. 
 
 Il a fait partie de la fameuse "carré magique", milieu emblématique de l'équipe de France des années 1980, aux côtés de [[Michel Platini]], [[Jean Tigana]] et [[Luis Fernandez]].
-
-###### Archives questions
-
-Quel entraîneur, ancien international français, a dirigé l'équipe nationale du [[Sénégal]] de 2013 à 2015, contribuant ainsi à leur succès en qualifications pour la [[Coupe d'Afrique des Nations]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre joueur, devenu l'un des membres emblématiques du "carré magique", a aidé l'équipe de [[France]] à remporter la troisième place lors de la [[Coupe du Monde 1982]] ? <!-- cm003 remplacée 2026-11-23 -->

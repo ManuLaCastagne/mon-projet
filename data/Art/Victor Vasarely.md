@@ -52,11 +52,3 @@ Il s'est installé à [[Paris]] en 1930, où il a développé son intérêt pour
 Fait étonnant : en 1976, il est le premier artiste vivant à exposer l'intégralité de son œuvre dans un musée qui lui est exclusivement dédié, la [[Fondation Vasarely]] à [[Aix-en-Provence]], ce qui était inédit pour un artiste contemporain de son vivant. 
 
 [[Vasarely]] est également connu pour avoir conçu les célèbres logos de grandes entreprises, comme celui de la marque automobile [[Renault]] en 1972, illustrant ainsi l'impact de son art sur le design industriel.
-
-###### Archives questions
-
-Quel artiste d'origine hongroise, né en 1906, est souvent considéré comme le père de l'[[Op Art]], un mouvement artistique basé sur des illusions d'optique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre célèbre pour ses œuvres en noir et blanc a influencé la sortie de la pièce "Gordes-Cristal" en 1963, une œuvre majeure de l'[[Op Art]] à la [[Chapelle Saint-Jean de Gordes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a conçu le logo iconique de l'entreprise automobile [[Renault]] en 1972, illustrant un losange avec un effet de moiré et des bandes entrecroisées ? <!-- cm003 remplacée 2026-11-23 -->

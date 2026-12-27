@@ -50,7 +50,3 @@ Il a remporté un total de neuf médailles d'or et trois médailles d'argent aux
 Un fait étonnant est que [[Paavo Nurmi]] a établi 22 records du monde en courses de moyenne et longue distance en l'espace de seulement 45 jours entre 1924 et 1925. 
 
 En 1932, [[Paavo Nurmi]] s'est vu interdire de participer aux Jeux olympiques de Los Angeles en raison d'allégations de professionnalisme, ce qui a mis fin prématurément à sa carrière olympique.
-
-###### Archives questions
-
-Quel célèbre athlète finlandais surnommé l'« [[Homme aux neuf médailles d'or olympiques]] » a établi ce record au cours des [[Jeux Olympiques]] de [[1924]] et [[1928]] ? <!-- cm003 remplacée 2026-11-23 -->

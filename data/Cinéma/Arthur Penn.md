@@ -45,11 +45,3 @@ Quel réalisateur, dont un film ouvre la voie au [[Nouvel Hollywood]], disait se
 ###### Description
 
 [[Arthur Penn]] est un réalisateur et producteur américain reconnu pour son influence marquante sur le cinéma américain des années 1960 et 1970. Il a acquis une renommée instantanée avec la sortie de [[Bonnie and Clyde]] en 1967, un film qui a révolutionné le genre du gangster movie avec son style audacieux et ses scènes de violence réalistes. [[Penn]] a également dirigé [[Little Big Man]] en 1970, un film qui explore l'histoire américaine à travers le regard d'un homme blanc élevé parmi les Indiens, et pour lequel [[Dustin Hoffman]] a incarné le rôle principal. Un autre moment notable de sa carrière est sa collaboration avec [[Marlon Brando]] dans le suspense psychologique [[The Chase]] sorti en 1966, qui a mis l'accent sur les tensions raciales et sociales dans une petite ville du [[Texas]].
-
-###### Archives questions
-
-Quel réalisateur américain a dirigé le film emblématique [[Bonnie and Clyde]] en 1967, souvent crédité pour avoir révolutionné le cinéma hollywoodien des années 60 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel metteur en scène a débuté sa carrière en réalisant des épisodes de la série télévisée dramatique [[The Gulf Playhouse]] dans les années 1950 avant de devenir célèbre au cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre réalisateur a eu une influence majeure sur le mouvement du [[Nouvel Hollywood]] après la sortie de son film controversé en 1967 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,11 +41,3 @@ Il a rejoint l'ordre des dominicains à l'âge de 19 ans, en 1244, ce qui a fort
 Un fait étonnant à propos de [[Saint-Thomas-d'Aquin]] est qu'il aurait dicté jusqu'à quatre œuvres simultanément à quatre secrétaires différents, une capacité qui témoigne de son génie intellectuel prodigieux. 
 
 Il est mort en 1274, et la rapidité avec laquelle il a été canonisé, en 1323 par le pape [[Jean XXII]], est un record pour l'époque, montrant l'impact considérable de son enseignement sur l'[[Église catholique]].
-
-###### Archives questions
-
-Quel théologien médiéval célèbre, issu de la famille noble des [[D'Aquin]], a écrit la "[[Somme théologique]]", œuvre majeure de la pensée chrétienne au XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel docteur de l'Église catholique, né en [[1225]] dans le [[Comté d'Aquino]], est souvent considéré comme l'un des plus grands philosophes et théologiens de l'époque scolastique ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel auteur du XIIIe siècle, canonisé en [[1323]], a cherché à concilier la foi chrétienne avec la philosophie d'[[Aristote]] dans ses écrits ? <!-- cm003 remplacée 2026-11-23 -->

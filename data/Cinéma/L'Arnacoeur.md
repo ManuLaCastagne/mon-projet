@@ -39,9 +39,3 @@ Quel film français, sorti en 2010, a été nommé au [[César du meilleur acteu
 ###### Description
 
 [[L'Arnacoeur]], sorti en 2010, est un film français qui a captivé le public par son mélange unique de comédie romantique et de drame. Sous la direction de [[Pascal Chaumeil]], le film met en scène [[Romain Duris]] et [[Vanessa Paradis]], qui incarnent respectivement Alex Lippi, un briseur professionnel de couples, et Juliette, sa dernière cible. Située dans le cadre pittoresque de [[Monaco]], l'intrigue suit Alex alors qu'il tente de mener à bien sa mission sans tomber amoureux de Juliette, ce qui rajoute une tension inattendue au récit. Acclamé pour ses performances d'acteurs et son scénario captivant, [[L'Arnacoeur]] a remporté le [[Globe de Cristal]] du meilleur film en 2011, consolidant son statut de succès cinématographique français.
-
-###### Archives questions
-
-Dans quel film sorti en 2010 se trouve une scène où [[Romain Duris]] apprend maladroitement la chorégraphie de [[Dirty Dancing]] pour séduire [[Vanessa Paradis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Pascal Chaumeil]], avec une bande originale composée par [[Cliff Martinez]], raconte l'histoire d'un briseur de couple professionnel embauché pour faire échouer le mariage de [[Juliette Van Der Becq]] ? <!-- cm003 remplacée 2026-11-23 -->

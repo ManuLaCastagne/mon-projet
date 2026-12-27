@@ -41,7 +41,3 @@ Un fait étonnant méconnu au sujet de [[Déjanire]] est qu'elle était égaleme
 Contrairement à une croyance populaire, elle n'était pas directement liée au voyage des [[Argonautes]], qui s'est déroulé, selon les récits, autour de 1300 avant J.-C. 
 
 Ces éléments pourraient facilement faire surface dans des questions de quiz télévisés, testant les participants sur les relations complexes et parfois tragiques de la [[mythologie grecque]].
-
-###### Archives questions
-
-Quelle femme de la [[mythologie grecque]] a reçu une tunique empoisonnée de [[Nessos]], entraînant la mort du héros [[Héraclès]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

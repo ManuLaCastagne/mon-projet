@@ -48,9 +48,3 @@ En 1955, il réalise un exploit remarquable en devenant le premier pilote de l�
 Fait étonnant, en 1954, lors des [[24 Heures du Mans]], sa voiture a dû abandonner après avoir avalé un lapin, un incident plutôt rare dans cette compétition. 
 
 Maurice a également participé à des courses de Formule 1 jusqu'à l'âge de 47 ans, établissant ainsi un record de longévité pour l'époque.
-
-###### Archives questions
-
-Quel Français a été le premier à gagner une course de [[Formule 1]] au [[Grand Prix de France]] en [[1954]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pilote a remporté les [[24 Heures du Mans]] en [[1954]] et a aussi gagné un [[Grand Prix de Monaco]], illustrant sa polyvalence en sport automobile ? <!-- cm003 remplacée 2026-11-23 -->

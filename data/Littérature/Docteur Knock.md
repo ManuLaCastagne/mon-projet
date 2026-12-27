@@ -45,7 +45,3 @@ L'œuvre raconte l'histoire de [[Knock]], un médecin peu scrupuleux qui arrive 
 Un fait étonnant et peu connu est que la pièce a été adaptée en film pour la première fois par [[Roger Goupillières]] en 1933, et ce long-métrage est l'un des premiers films français à exploiter le thème de la satire médicale. 
 
 La fameuse réplique "Ça vous chatouille ou ça vous gratouille?" est souvent attribuée au cinéma, mais elle provient bien de cette pièce de [[Jules Romains]].
-
-###### Archives questions
-
-Quel est le protagoniste central dans l'œuvre où il remplace le [[Docteur Parpalaid]] pour prendre le contrôle médical et psychologique de la population de [[Saint-Maurice]] ? <!-- cm003 remplacée 2026-11-23 -->

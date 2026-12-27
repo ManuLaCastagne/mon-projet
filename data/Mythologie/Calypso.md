@@ -41,7 +41,3 @@ Fille du titan [[Mythologie/Atlas]], elle est souvent décrite comme une figure 
 Fait étonnant : selon les sources, notamment dans "L'Odyssée" d'[[Homère]], Calypso était capable d'offrir l'immortalité, mais [[Ulysse]] préféra renoncer à cette possibilité pour retourner auprès de sa femme [[Pénélope]]. 
 
 On dit que l'île d'Ogygie, où vivait [[Calypso]], pourrait en réalité être inspirée par l'île de [[Malte]], où l'on trouve encore aujourd'hui la grotte de Calypso, une attraction qui fascine les touristes et passionnés de mythologie.
-
-###### Archives questions
-
-Quel est le nom de la nymphe qui vivait sur l'île d'[[Ogygie]] et qui, selon les légendes, était la fille du Titan [[Mythologie/Atlas]] ? <!-- cm003 remplacée 2026-11-23 -->

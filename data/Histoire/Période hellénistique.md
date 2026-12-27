@@ -41,11 +41,3 @@ Pendant cette période, des centres intellectuels comme la ville d'[[Alexandrie]
 Un fait étonnant est que la statue colossale de [[Rhodes]], aussi connue sous le nom de [[Colosse de Rhodes]], mesurait environ 33 mètres de haut, ce qui en faisait l'une des sept merveilles du monde antique. 
 
 Bien que le Colosse n'ait résisté que 54 ans avant d'être détruit par un tremblement de terre, son impact culturel a été si grand qu'il a inspiré l'une des pratiques les plus courantes de l'époque : l'érection de statues monumentales comme symbole de pouvoir et de foi.
-
-###### Archives questions
-
-Quel nom donne-t-on à la période historique suivant la conquête de [[Alexandre le Grand]], qui débute en [[-323]] après sa mort et s'étend jusqu'à l'ascension de [[l'Empire romain]] en [[-31]] avec la bataille d'[[Actium]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel nom connaît-on la période durant laquelle des figures comme [[Archimède]], [[Euclide]] et [[Ératosthène]] ont contribué à d'importantes avancées en sciences et mathématiques, correspondant aux trois siècles suivant le règne d'[[Alexandre le Grand]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ère historique est caractérisée par la diffusion de la culture grecque à travers la région allant de la [[Méditerranée]] jusqu'à l'[[Asie centrale]], notamment influencée par la création de royaumes comme celui des [[Séleucides]] et des [[Ptolémées]], postérieure à la mort d'[[Alexandre le Grand]] ? <!-- cm003 archivée 2026-11-23 -->

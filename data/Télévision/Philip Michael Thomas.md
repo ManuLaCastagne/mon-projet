@@ -42,11 +42,3 @@ Né en 1949 à [[Columbus]], [[Ohio]], il a marqué les spectateurs par son char
 En plus de sa carrière d'acteur, Philip Michael Thomas a inventé le terme "EGOT" dans les années 1980, acronyme décrivant son ambition de remporter un [[Emmy]], un [[Grammy]], un [[Oscar]], et un [[Tony Award]], bien qu'il n'ait jamais décroché ces prestigieuses distinctions. 
 
 Un fait fascinant est que, après avoir quitté [[Miami Vice]], Thomas a prêté sa voix à [[Lance Vance]] dans les jeux vidéo [[Grand Theft Auto: Vice City]] (2002) et [[Grand Theft Auto: Vice City Stories]] (2006), marquant ainsi un retour symbolique dans un univers inspiré des années 80.
-
-###### Archives questions
-
-Dans quelle série télévisée des années [[1980]], [[Philip Michael Thomas]] a-t-il joué le rôle de [[Ricardo Tubbs]] aux côtés de [[Don Johnson]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, connu pour son rôle dans la série [[Miami Vice]], a popularisé la phrase "[[EGOT]]" pour désigner l'ambition de gagner un [[Emmy]], un [[Grammy]], un [[Oscar]] et un [[Tony Award]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel acteur, ayant fait une apparition spéciale dans le clip [["Video Killed the Radio Star"]] du groupe [[The Buggles]] en [[1979]], est surtout célèbre pour son rôle dans [[Miami Vice]] ? <!-- cm003 archivée 2026-11-23 -->

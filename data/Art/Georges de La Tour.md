@@ -44,9 +44,3 @@ Quel peintre lorrain, né à Vic-sur-Seille en 1593, meurt à Lunéville en 1652
 Influencé par [[Le Caravage]], La Tour développait une approche unique en concentrant souvent la lumière sur un seul point focal. Son tableau célèbre, [[Le Tricheur à l'as de carreau]], réalisé vers 1635, illustre son talent pour capter la tension narrative et l'expression humaine. 
 
 Redécouvert au début du XXe siècle, l'œuvre de Georges de La Tour a connu un regain d'intérêt grâce à l'historien de l'art [[Hermann Voss]].
-
-###### Archives questions
-
-Quel artiste, souvent comparé à [[Le Caravage]], a souvent été redécouvert et réévalué à partir du XXe siècle, notamment grâce à l'exposition de ses œuvres en 1934 au [[Musée de l'Orangerie]] à Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre lorrain, qui aurait influencé d'autres grands artistes tels que [[Jean Siméon Chardin]], est presque tombé dans l'oubli après sa mort en 1652 avant d'être redécouvert par les critiques d'art ? <!-- cm003 remplacée 2026-11-23 -->

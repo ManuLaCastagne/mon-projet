@@ -39,7 +39,3 @@ L'un de leurs albums les plus emblématiques, [[Rumours]], sorti en [[1977]], es
 Un fait étonnant à propos de [[Fleetwood Mac]] est que leur chanson "Tusk" de 1979 a été enregistrée avec l'aide de la célèbre fanfare de l'Université de Californie du Sud, ce qui constituait une première pour un groupe rock à l'époque. 
 
 Malgré les nombreux changements de membres à travers les décennies, [[Stevie Nicks]] et [[Lindsey Buckingham]] ont su apporter une nouvelle dimension au groupe en [[1975]], propulsant leur célèbre album éponyme [[Fleetwood Mac]] en tête des charts américains.
-
-###### Archives questions
-
-Quel groupe a été formé à Londres en [[1967]] par [[Peter Green]], [[Mick Fleetwood]], et [[John McVie]] et est devenu célèbre pour son album "[[Rumours]]" sorti en [[1977]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

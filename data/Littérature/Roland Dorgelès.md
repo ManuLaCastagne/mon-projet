@@ -46,9 +46,3 @@ Son œuvre la plus célèbre, "[[Les Croix de bois]]", publiée en 1919, lui val
 Un fait étonnant est que [[Roland Dorgelès]] organisa en 1910 un canular célèbre au [[Salon des Indépendants]], où il fit passer un âne pour peintre en exposant une toile signée de la patte de l’animal, nommée ironiquement [["Et le soleil s'endormit sur l'Adriatique"]].
 
 Il fut également président de l'[[Académie Goncourt]] de 1954 à 1973, montrant ainsi son influence durable sur la littérature française.
-
-###### Archives questions
-
-Quel écrivain, célèbre pour avoir soutenu le mouvement [[Les Voix du Front]] pendant [[la Première Guerre mondiale]], a failli remporter le prix Goncourt en 1919 avec son livre "Les Croix de bois" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur dont une célèbre anecdote raconte qu'il a inscrit une toile à une exposition sous le nom de [[Boronali]], qui s'est avéré être un poisson peint par un âne en 1910 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

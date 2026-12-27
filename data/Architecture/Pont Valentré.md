@@ -48,7 +48,3 @@ Ce pont fortifié comporte six arches majestueuses et trois tours carrées, offr
 
 Un fait étonnant et peu connu est la légende du diable associée au pont : pour accélérer la construction, le maître d'œuvre aurait passé un pacte avec le diable, et en guise de vengeance, une petite sculpture de démon a été ajoutée sur l'une des tours lors de sa restauration en 1879.  
 Classé au patrimoine mondial de l'UNESCO en 1998 dans le cadre des chemins de [[Saint-Jacques-de-Compostelle]], le Pont Valentré est un monument emblématique de la résistance architecturale à travers les siècles.
-
-###### Archives questions
-
-Quel pont médiéval français situé à [[Cahors]] a été construit entre 1308 et 1378 et est célèbre pour ses six tours ? <!-- cm003 remplacée 2026-11-23 -->

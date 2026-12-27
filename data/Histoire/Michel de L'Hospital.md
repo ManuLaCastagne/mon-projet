@@ -47,9 +47,3 @@ Il est reconnu pour ses efforts en faveur de la paix religieuse pendant les [[Gu
 Un fait étonnant à son sujet est qu'il a été l'un des rares chanceliers de France à démissionner volontairement de sa fonction, en 1568, afin de ne pas avoir à soutenir des mesures militaires contre les protestants, ce qui était contraire à ses principes de paix et de modération. 
 
 [[Michel de L'Hospital]] a également laissé son empreinte dans le domaine de la littérature en écrivant plusieurs ouvrages sur la justice et la réforme judiciaire, faisant de lui un précurseur dans ces domaines.
-
-###### Archives questions
-
-Sous quel [[chancelier]] de France, nommé en [[1560]], a-t-on vu la promulgation de l'[[édit de janvier]] en [[1562]], un texte tolérant provisoirement le culte [[protestant]] en dehors des villes fortifiées ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[chancelier]] de France, servant sous [[Charles IX]], a pris des mesures significatives pour limiter le pouvoir des [[parlements]], en particulier avec l'abolition des remontrances en [[1566]] ? <!-- cm003 archivée 2026-11-23 -->

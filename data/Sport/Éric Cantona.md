@@ -48,9 +48,3 @@ Bien qu'il soit surtout connu pour son passage mémorable à [[Manchester United
 Un fait étonnant concernant [[Éric Cantona]] est qu'avant de rejoindre [[Manchester United]] en 1992, il a failli signer avec d'autres clubs moins célèbres, notamment [[Sheffield Wednesday]], après avoir été mis à l'essai pendant une semaine. 
 
 En 2011, Cantona a mis en place une plateforme en ligne appelée "Football Fighting Club", destinée à révolutionner le recrutement de talents dans le monde du football, mettant en lumière son esprit novateur bien au-delà du terrain.
-
-###### Archives questions
-
-Quel joueur a reçu le titre de joueur du siècle de [[Manchester United]] en 2001, célébrant sa maîtrise du ballon et son charisme sur le terrain ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ancien attaquant de l'équipe de [[France]] a endossé le rôle de directeur sportif de l'équipe de [[New York Cosmos]] après avoir pris sa retraite sportive en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

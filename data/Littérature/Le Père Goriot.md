@@ -48,9 +48,3 @@ Le personnage principal, Jean-Joachim Goriot, dépeint avec une acuité poignant
 Un fait étonnant peu connu est que Balzac a terminé la rédaction de ce roman en seulement quarante jours, mettant en évidence sa capacité surprenante à travailler à un rythme effréné tout en préservant une qualité littéraire exceptionnelle.
 
 Le roman se déroule dans un contexte post-Napoléonien à [[Paris]], où Balzac brosse un tableau réaliste et cru des tensions sociales, notamment en explorant les complexes dynamiques de l'ascension et de la décadence au sein de la société bourgeoise.
-
-###### Archives questions
-
-Dans quel roman publié en 1835 par [[Honoré de Balzac]] retrouve-t-on le personnage de [[Jean-Joachim Goriot]], un ancien vermicellier ruiné qui vit dans une pension de famille à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage fait partie de la collection de romans intitulée [[La Comédie humaine]] où l'on découvre une critique sociale à travers l'histoire d'un père sacrifié pour ses filles, publiée pour la première fois par [[Werdet et Pierre]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

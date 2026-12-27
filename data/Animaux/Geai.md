@@ -37,7 +37,3 @@ Présents principalement en [[Europe]] et en [[Asie]], ces oiseaux souvent arbor
 Un fait étonnant est que le [[Geai de Steller]], que l'on trouve sur la côte ouest de [[l'Amérique du Nord]], a été le premier oiseau du genre à être décrit scientifiquement par l'explorateur [[Georg Wilhelm Steller]] en 1741. 
 
 De manière fascinante, les geais possèdent une capacité remarquable de mémorisation, pouvant se souvenir de milliers d'endroits où ils ont caché de la nourriture, ce qui en fait de véritables petits stratèges de la nature.
-
-###### Archives questions
-
-Quel animal, observé pour sa capacité à imiter les cris d'autres oiseaux et sons de son environnement, est étudié dans le cadre des recherches sur la communication animale chez les [[Geais]] ? <!-- cm003 archivée 2026-11-23 -->

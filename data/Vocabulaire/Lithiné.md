@@ -32,9 +32,3 @@ Inventée par [[Auguste Cahours]], un chimiste français du XIXe siècle, l'eau 
 [[Auguste Cahours]] a breveté cette boisson en 1855, et elle fut commercialisée notamment par la société [[Société Générale de l'Eau Lithinée Cahours]], qui en a fait un produit phare de l'époque. 
 
 Bien que moins connue aujourd'hui, l'eau Lithiné représente un exemple fascinant de la manière dont les innovations scientifiques et les tendances de consommation du passé peuvent influencer le marché des boissons santé.
-
-###### Archives questions
-
-Comment appelle-t-on le produit célèbre qui combine du bicarbonate de soude et des sels minéraux, souvent associé à l'eau de [[Vichy]] et inventé en [[1920]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle poudre utilisée pour rendre l'eau de [[Vichy]] effervescente tire son nom du terme latin "lithium" ? <!-- cm003 remplacée 2026-11-23 -->

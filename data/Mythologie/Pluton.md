@@ -39,7 +39,3 @@ Il est le frère de [[Jupiter]] et de [[Neptune]], avec qui il a renversé leur 
 Fait intéressant : selon certains récits, Pluton possédait un casque d’invisibilité, également appelé « Helm of Darkness », un objet que [[Persée]] a emprunté pour combattre la [[Méduse]] dans la [[mythologie grecque]]. 
 
 Alors qu'il est bien moins mentionné que certains de ses frères dans les légendes, il reste une figure incontournable, souvent associée à la richesse, car il gouverne sur les métaux précieux enfouis dans la terre, une notion qui inspira son nom lorsque la planète [[Pluton]] a été découverte en 1930.
-
-###### Archives questions
-
-Sous quel nom est également connu [[Hadès]] dans la religion romaine depuis son assimilation par les Romains en -207 avant [[Jésus]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -41,7 +41,3 @@ Un fait étonnant de cette période est que, malgré l'absence de grandes batail
 Au cours de la Drôle de guerre, les belligérants redoutaient une reprise des hostilités massives, ce qui amena, par exemple, le commandement français à tenter une offensive en [[Sarre]] en septembre 1939, qui fut rapidement abandonnée. 
 
 Cette période précède immédiatement l'attaque allemande sur [[les Pays-Bas]], la [[Belgique]], et finalement la France, à partir du 10 mai 1940, marquant ainsi la fin de la Drôle de guerre et le début des hostilités intenses connues sous le nom de la bataille de France.
-
-###### Archives questions
-
-Comment appelle-t-on la période pendant laquelle le [[Maréchal Pétain]] et le gouvernement français attendent sans mener de grandes offensives contre l'Allemagne après l'invasion de la [[Pologne]] ? <!-- cm003 archivée 2026-11-23 -->

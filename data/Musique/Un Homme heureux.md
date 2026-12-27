@@ -10,7 +10,3 @@ culture_g_justification: "Chanson française identifiable par son interprète et
 ###### Questions
 
 En 1991, quel succès de [[William Sheller]] figure sur l'album « Sheller en solitaire » ?
-
-###### Archives questions
-
-Question : En 1991, quelle chanson de [[William Sheller]] débute par : "[[Pourquoi les gens qui s'aiment sont-ils toujours...]]" ? <!-- cm072 corriger 2026-12-23 -->

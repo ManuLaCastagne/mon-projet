@@ -36,11 +36,3 @@ Quel film, plus rentable de l'année 1996 avec plus de 817 millions de dollars d
 [[Independence Day]] est un film de science-fiction réalisé par [[Roland Emmerich]], sorti en 1996, qui met en scène une invasion extraterrestre massive de la Terre. Ce film met en scène [[Jeff Goldblum]] et l'un de ses acteurs principaux, [[Will Smith]], est né à [[Philadelphie]], et joue le rôle d'un pilote de chasse courageux. Le film a été connu pour ses effets spéciaux révolutionnaires à l'époque et a remporté l'Oscar des meilleurs effets visuels en 1997. 
 
 Le scénario a été écrit en seulement quatre semaines, ce qui est un record pour un film de cette ampleur, et sa célèbre scène de destruction de la [[Maison Blanche]] est devenue un moment emblématique du cinéma des années 90.
-
-###### Archives questions
-
-Quel film réalisé par [[Roland Emmerich]] en [[1996]] met en scène [[Will Smith]] dans le rôle principal, combattant une invasion extraterrestre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, connu pour sa célèbre scène de destruction de la [[Maison-Blanche]], a été l'un des plus grands succès au box-office mondial en [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage, sorti le [[3 juillet 1996]] aux [[États-Unis]], fait référence à une fête nationale américaine dans son titre tout en étant un film de science-fiction ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,7 +44,3 @@ Un fait peu connu est que le premier citoyen africain à se rendre dans l'espace
 Durant cette période, des événements tels que le [[Blocus de Berlin]] (1948-1949) et la [[Crise de Cuba]] en octobre 1962 ont marqué des points culminants de tension internationale. 
 
 La [[Guerre froide]] a pris fin symboliquement avec la chute du [[Mur de Berlin]] le 9 novembre 1989, suivie par la dissolution officielle de l'[[Union soviétique]] le 26 décembre 1991.
-
-###### Archives questions
-
-Quel était le contexte de l'épreuve mondiale qui a vu le lancement du premier satellite artificiel, [[Spoutnik]], par l'[[Union soviétique]] en [[1957]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ Dans quel film, l'acteur et danseur [[Gene Kelly]] interprète-t-il le rôle pri
 ###### Description
 
 Le film [[Un Américain à Paris]], réalisé par [[Vincente Minnelli]] et sorti en 1951, est une comédie musicale iconique du cinéma hollywoodien. Il met en vedette [[Gene Kelly]], qui incarne [[Jerry Mulligan]], un peintre américain vivant à Paris, et [[Leslie Caron]] dans le rôle de [[Lise Bouvier]]. Le film est célèbre pour ses extraordinaires séquences de danse, notamment le ballet final de 17 minutes, qui est l'une des scènes les plus mémorables du cinéma musical. Un Américain à Paris a remporté six Oscars lors de la 24e cérémonie des Oscar en 1952, dont celui du meilleur film.
-
-###### Archives questions
-
-Quelle comédie musicale, inspirée d'une musique de [[George Gershwin]], a remporté le [[Tony Award de la meilleure comédie musicale]] en 2015 ? <!-- cm003 archivée 2026-11-23 -->

@@ -44,7 +44,3 @@ Dans cette version cinématographique, [[Kevin Costner]] joue le rôle principal
 La bande originale, composée par [[Michael Kamen]], comprend la célèbre chanson "(Everything I Do) I Do It for You" de [[Bryan Adams]], qui est devenue un immense succès mondial. 
 
 Ce film a rapporté plus de 390 millions de dollars au box-office mondial, le plaçant parmi les films les plus rentables de 1991.
-
-###### Archives questions
-
-Dans quel film sorti en 1991 le personnage principal est-il soutenu par un groupe d'amis connus sous le nom des "[[Joyeux Compagnons]]" ? <!-- cm003 archivée 2026-11-23 -->

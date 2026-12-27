@@ -54,11 +54,3 @@ Intime de [[Claude Monet]] et fervent défenseur des peintres impressionnistes, 
 Fait peu connu mais fascinant, en 1885, il accepte le défi d'écrire un roman-feuilleton, "[[Le Calvaire]]", en seulement 33 jours, ce qui démontre son incroyable rapidité d'écriture, un exploit souvent cité en exemple dans les cercles littéraires. 
 
 Reconnu pour son esprit incisif, [[Mirbeau]] a également été l'auteur d'une célèbre lettre ouverte sarcastique à [[Émile Zola]], en soutien à l'affaire [[Dreyfus]], geste qui reflète son engagement profond envers la vérité et la justice.
-
-###### Archives questions
-
-Quel auteur est connu pour avoir écrit la pièce de théâtre [[Les Affaires sont les affaires]], qui a été créée pour la première fois en 1903 au [[Théâtre-Français]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français a critiqué ouvertement la société au travers de son roman [[Le Jardin des supplices]] publié en 1899 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste et critique d'art français a contribué à populariser l'œuvre de [[Vincent van Gogh]] en rédigeant de nombreux articles à son sujet à la fin du [[XIXe siècle]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

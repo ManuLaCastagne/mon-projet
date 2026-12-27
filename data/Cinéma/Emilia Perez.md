@@ -39,9 +39,3 @@ Produit en [[France]], ce film se distingue par son intrigue captivante et sa r�
 Le long-métrage a été remarqué pour sa participation à plusieurs festivals de cinéma internationaux. 
 
 Le style visuel et la direction artistique ont été particulièrement salués par la critique.
-
-###### Archives questions
-
-Quel long-métrage, sorti en salles en [[France]] le 21 août 2024, a permis à [[Zoë Saldaña]] de remporter l’[[Oscar]] de la meilleure actrice dans un second rôle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique a suscité des réactions polarisées, acclamée par certains critiques mais critiquée notamment au [[Mexique]] et en [[Amérique latine]] pour des questions de représentation et de casting ? <!-- cm003 remplacée 2026-11-23 -->

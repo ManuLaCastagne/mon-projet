@@ -38,11 +38,3 @@ Il est remarquable par sa taille minuscule et ses vocalises puissantes, ce qui l
 Un fait étonnant à propos du troglodyte : en 1973, un individu a été enregistré produisant 137 chants en seulement une heure, un record qui illustre sa remarquable capacité à vocaliser. 
 
 Ces oiseaux sont largement répartis à travers l'[[Europe]] et l'[[Amérique du Nord]], et on estime que leur population mondiale atteignait autour de 40 millions en 2015.
-
-###### Archives questions
-
-Quel oiseau, souvent associé aux habitats forestiers et connu pour son chant mélodieux et puissant, est également mentionné dans des textes historiques romains sous le nom de "Trochilos" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau de la famille des [[Troglodytidae]] est célèbre pour sa capacité à construire des nids globulaires élaborés, souvent cachés dans les crevasses et les buissons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel minuscule oiseau insectivore, ayant pour nom scientifique "Troglodytes troglodytes", a été désigné [[Oiseau de l'année 2004]] par le [[LPO]] en France ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

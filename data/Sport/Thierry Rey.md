@@ -46,9 +46,3 @@ Il a remporté la médaille d'or lors des [[Jeux olympiques]] de [[Moscou]] en [
 Fait étonnant, et peu connu, il est devenu champion du monde de judo à l'âge de seulement 19 ans en [[1979]], ce qui reste l'un des plus jeunes âges pour un champion mondial dans cette discipline. 
 
 Après sa carrière sportive, il s'est engagé dans le journalisme et la politique, démontrant une polyvalence remarquable qui continue d'inspirer de nombreuses générations.
-
-###### Archives questions
-
-Quel judoka est connu pour avoir été en couple avec [[Céline Dion]] dans les années [[1980]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ancien judoka est devenu le directeur sportif de la [[Fédération française de judo]] après avoir pris sa retraite sportive ? <!-- cm003 remplacée 2026-11-23 -->

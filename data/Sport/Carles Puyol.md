@@ -48,7 +48,3 @@ Connu pour sa détermination et son leadership, il a passé l'intégralité de s
 Fait moins connu et pouvant servir de base pour un quiz : même s'il était défenseur, [[Carles Puyol]] a marqué un but crucial en demi-finale de la Coupe du Monde 2010 contre [[l'Allemagne]], aidant ainsi l'[[Espagne]] à se qualifier pour sa première finale mondiale, qu'ils ont par la suite remportée. 
 
 Tout au long de sa carrière, [[Puyol]] a été surnommé "Tarzan" en raison de ses longues boucles et de son style de jeu intrépide.
-
-###### Archives questions
-
-Quel joueur, connu pour sa chevelure emblématique, a pris sa retraite internationale après avoir remporté l'[[Euro 2012]] avec l'[[équipe nationale d'Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Ce tableau saisissant a été exécuté dans une série de quatre versions, dont
 Un fait étonnant est que l'une des versions du tableau, exposée en 1994 au [[Musée national de Norvège]], a été volée mais retrouvée quelques mois plus tard, ajoutant encore au mystère et à l'aura de cette œuvre. 
 
 Inspiré par une expérience personnelle de Munch, où il ressentit un cri perçant traverser la nature alors qu'il se promenait autour d'un fjord d'[[Oslo]], le tableau continue d'exercer une fascination permanente sur le public et les critiques d'art à travers le monde.
-
-###### Archives questions
-
-Quel chef-d'œuvre, souvent considéré comme un précurseur de l'art moderne, représente le désespoir et a quatre versions, dont l'une a été vendue aux enchères pour près de 120 millions de dollars en 2012 ? <!-- cm003 remplacée 2026-11-23 -->

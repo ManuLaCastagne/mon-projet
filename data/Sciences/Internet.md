@@ -41,7 +41,3 @@ Le développement d'Internet a été fortement influencé par des personnalités
 De façon surprenante, en 1991, il n'y avait uniquement que 1 % des informations télécommunicatives qui transitaient par Internet, tandis qu'en 2007, ce chiffre avait déjà bondi à plus de 97 %. 
 
 Un fait étonnant est qu'en 2016, il a été calculé que chaque minute, plus de 400 heures de vidéos étaient mises en ligne sur [[YouTube]], un record qui témoigne de l'énorme quantité de données échangées.
-
-###### Archives questions
-
-Quelle technologie a vu le jour en [[1991]] avec la création du [[World Wide Web]] par [[Tim Berners-Lee]] au [[CERN]] ? <!-- cm003 archivée 2026-11-23 -->

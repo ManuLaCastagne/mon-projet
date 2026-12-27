@@ -41,7 +41,3 @@ Cet engin incroyable est arrivé sur [[Mars]] dans le cratère [[Gale]] le 6 ao�
 Fait étonnant, [[Curiosity]] détient le record de la mission la plus longue jamais effectuée sur [[Mars]] par un rover toujours actif, cumulant plus de onze ans de fonctionnement continu sur la planète rouge. 
 
 En 2013, [[Curiosity]] a fait une découverte surprenante : il a détecté des pics de méthane dans l'atmosphère martienne, laissant supposer que des processus chimiques inconnus, potentiellement liés à la vie, pourraient encore être actifs sur [[Mars]].
-
-###### Archives questions
-
-Quel rover a fêté son 3 000ème jour martien d'activité sur [[Mars]] en janvier [[2021]] ? <!-- cm003 archivée 2026-11-23 -->

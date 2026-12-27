@@ -38,14 +38,6 @@ Le Cercle est une émission de critique de cinéma de [[Canal+]], lancée en mar
 
 Elle a été présentée par [[Daphné Roulier]] de 2004 à 2007, puis par [[Frédéric Beigbeder]] de 2007 à 2015, de nouveau par Daphné Roulier en 2016, par [[Augustin Trapenard]] de 2016 à 2020, par Alain Kruger, puis par Lily Bloom à partir de 2022. Une déclinaison consacrée aux séries, Le Cercle Séries, a été lancée en 2019.
 
-###### Archives questions
-
-Quel club de réflexion crée en [[1947]] a été nommé afin de symboliser l'idée de convergence intellectuelle et d'échanges d'idées entre divers milieux artistiques et littéraires en France ? <!-- cm071 archivée : autre sujet que l'émission de Canal+ 2026-12-23 -->
-
-Quelle émission américaine de téléréalité diffusée sur [[Netflix]] à partir de [[2020]] pousse les candidats à n'interagir que via des profils en ligne ? <!-- cm071 archivée : autre sujet que l'émission de Canal+ 2026-12-23 -->
-
-Quel film réalisé par [[Hideo Nakata]] a inspiré la série télévisée américaine [[The Ring]] ? <!-- cm071 archivée : autre sujet que l'émission de Canal+ 2026-12-23 -->
-
 ###### Archives en-tête
 
 ![Image de Le Cercle](https://upload.wikimedia.org/wikipedia/commons/7/70/Cercle_Gourmettes_1.jpg) <!-- cm071 image retirée 2026-12-23 : bijou, sans rapport -->

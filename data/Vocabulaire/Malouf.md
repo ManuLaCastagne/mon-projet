@@ -32,9 +32,3 @@ Il trouve ses racines dans la musique arabo-andalouse, un héritage des expulsé
 Le chant malouf utilise des instruments tels que le oud et le qanûn, et son importance culturelle est célébrée lors de festivals, comme le Festival International de Malouf de [[Testour]].
 
 Des figures emblématiques telles que le musicien tunisien [[Salah El Mahdi]] ont contribué à la renaissance et à la préservation de ce style musical.
-
-###### Archives questions
-
-Quel style musical est particulièrement connu pour ses noubas et est associé aux [[confréries soufi]] d'[[Afrique du Nord]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel nom donne-t-on à la musique classique arabo-andalouse héritée des pratiques musicales de [[Cordoue]] et en particulier associée au mouvement musical juif et musulman ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,9 +48,3 @@ Il a notamment été l'un des piliers de l'émission "[[Le Petit Rapporteur]]" d
 En [[1982]], il a entamé "La Minute nécessaire de monsieur Cyclopède", une série de sketches télévisés sur [[FR3]] qui mettait en avant son humour absurde et piquant.
 
 Un fait étonnant : [[Pierre Desproges]] a remporté le Grand Prix de l'Humour Noir dès [[1980]], consolidant sa réputation avant même ses apparitions les plus marquantes à la télévision.
-
-###### Archives questions
-
-Quel humoriste a marqué l'histoire de la télévision française en 1982 avec son one-man-show iconoclaste "La Minute nécessaire de [[Monsieur Cyclopède]]" diffusé sur [[France 3]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a animé le sketch culte "Les Réquisitoires", diffusé à la télévision dans les [[Dossiers de l'écran]] entre [[1986]] et [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->

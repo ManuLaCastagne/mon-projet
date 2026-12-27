@@ -38,9 +38,3 @@ Cet oiseau terrestre est endémique de [[Nouvelle-Calédonie]], où il est consi
 Malgré son aspect majestueux, le cagou ne vole pas, ce qui lui confère une particularité unique parmi de nombreux oiseaux de sa taille.
 
 Un fait étonnant à son sujet est qu'il émet un cri qui ressemble au son du "caillou," d'où il tire son nom vernaculaire.
-
-###### Archives questions
-
-Quel est l'oiseau emblématique de la [[Nouvelle-Calédonie]], qui bien qu'étant incapable de voler, est connu pour son cri distinctif appelé "cri du diable" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'espèce animale qui a été classée en danger d'extinction dès [[1994]] par l'[[Union internationale pour la conservation de la nature]] ([[UICN]]) et qui est célèbre pour son absence de capacité de vol ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

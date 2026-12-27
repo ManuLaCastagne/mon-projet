@@ -43,7 +43,3 @@ Quel film vaut à [[Vanessa Paradis]] le [[César du meilleur espoir féminin]] 
 [[Noce blanche]] est un film dramatique français réalisé par [[Jean-Claude Brisseau]], sorti en 1989. Le film met en vedette [[Vanessa Paradis]], qui, à seulement 16 ans, incarne le personnage de Mathilde Tessier, une jeune lycéenne au comportement rebelle. 
 
 [[Bruno Cremer]] joue le rôle de François Hainaut, un professeur de philosophie, qui entretient une relation controversée avec Mathilde. Le film a suscité des débats pour sa représentation de la relation élève-professeur, mais il a également permis à [[Vanessa Paradis]] de remporter le César du meilleur espoir féminin en 1990.
-
-###### Archives questions
-
-Quel long-métrage a valu à [[Vanessa Paradis]] le [[César du Meilleur Espoir Féminin]] en 1990 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

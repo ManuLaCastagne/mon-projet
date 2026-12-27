@@ -34,9 +34,3 @@ Il joue un rôle crucial dans l'écosystème en tant que proie pour de nombreux 
 En 1982, des études ont révélé que certaines espèces de campagnols pouvaient produire des ultrasons pour communiquer, un fait étonnant qui pourrait surprendre plus d'un passionné de nature. 
 
 Un autre aspect fascinant des campagnols est leur capacité à se multiplier rapidement, une femelle pouvant donner naissance à plus de 30 petits en une seule année.
-
-###### Archives questions
-
-Quel animal a été observé en [[Écosse]] en [[1876]], où il a joué un rôle majeur dans l'étude originale des cycles de populations animales par [[Charles Elton]] en [[1924]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de cet animal dont l'expansion démographique en [[Nouvelle-Zélande]] dans les [[années 1970]] a conduit à une modification de la végétation locale en raison de sa surpopulation soudaine ? <!-- cm003 archivée 2026-11-23 -->

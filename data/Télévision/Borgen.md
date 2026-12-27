@@ -43,11 +43,3 @@ Elle suit le parcours de [[Birgitte Nyborg]], interprétée par [[Sidse Babett K
 Un fait étonnant à noter est que [[Borgen]] a été la première série non-anglophone à remporter le [[BAFTA]] de la meilleure série internationale en [[2012]]. 
 
 En [[2022]], la série a fait un retour exceptionnel sur [[Netflix]] avec sa quatrième saison, intitulée "[[Borgen - Riget, Magten og Æren]]".
-
-###### Archives questions
-
-Quelle série télévisée dramatique, souvent surnommée le [[The West Wing]] danois, a gagné un [[Prix Peabody]] en [[2014]] pour son traitement des thèmes politiques et sociaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série danoise a été diffusée pour la première fois en [[2010]] et qui porte le nom du bâtiment abritant le Parlement danois à [[Copenhague]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé explore les coulisses de la politique danoise via le personnage de [[Birgitte Nyborg]], [[première femme]] à devenir Premier ministre du Danemark dans la série ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

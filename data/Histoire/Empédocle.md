@@ -46,9 +46,3 @@ Il était également connu pour ses contributions à la médecine et a été l'u
 Un fait étonnant concernant [[Empédocle]] est qu'il aurait proclamé être un dieu immortel, allant jusqu'à plonger dans le cratère de l'[[Etna]] pour prouver ses dires, bien que cette anecdote soit probablement plus légendaire qu'historique. 
 
 [[Empédocle]] est décédé vers -434, et sa remarquable influence continue d'être un point de référence dans de nombreuses discussions philosophiques et scientifiques même aujourd'hui.
-
-###### Archives questions
-
-Quel penseur grec, né à [[Agrigente]] en [[-490]], est réputé pour sa théorie de la transmigration des âmes et pour avoir influencé [[Aristote]] et [[Culture générale/Platon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe présocratique est connu pour avoir sauté dans le cratère de l'[[Etna]] au Ve siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

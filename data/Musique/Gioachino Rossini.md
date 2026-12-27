@@ -50,9 +50,3 @@ Fait étonnant, Rossini a pris sa retraite de la composition d'opéras à seulem
 Dans les années qui ont suivi, il a vécu principalement à Paris où il s'est consacré à la musique instrumentale et à l'écriture de pièces plus légères, souvent appelées ses "[[péchés de vieillesse]]". 
 
 [[Ludwig van Beethoven]] aurait déclaré que Rossini était le seul compositeur à son époque avec une véritable compréhension de l'opéra comique, soulignant l'influence et l'impact de ses œuvres sur ses contemporains.
-
-###### Archives questions
-
-Quel compositeur et gourmet italien est célèbre pour avoir composé l'ouverture de l'opéra [[Guillaume Tell]], sa dernière œuvre majeure avant sa longue retraite à l'âge de 37 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-A quel compositeur italien du XVIIIe siècle doit-on les opéras "[[Le Barbier de Séville (opéra)]]" ou "[[La Pie voleuse]]"? <!-- cm003 remplacée 2026-11-23 -->

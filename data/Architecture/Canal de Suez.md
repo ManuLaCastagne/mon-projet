@@ -43,9 +43,3 @@ Quel passage maritime artificiel d'Égypte a été bloqué en 2021 par l'échoue
 ###### Description
 
 Le [[Canal de Suez]], situé en [[Géographie/Égypte]], est une prouesse d'ingénierie qui relie la mer Méditerranée à la mer Rouge. Construit entre 1859 et 1869 sous la direction de [[Ferdinand de Lesseps]], ce canal artificiel mesure environ 193 kilomètres de long. Un fait étonnant est qu'en 1888, la Convention de Constantinople a déclaré le canal comme une voie navigable internationale ouverte à tous les navires en temps de paix et de guerre, une véritable innovation pour l'époque. Fait intéressant pour les fans de records, en 2015, une nouvelle voie du canal a été inaugurée pour permettre le passage simultané des navires dans les deux sens, augmentant ainsi sa capacité de manière significative.
-
-###### Archives questions
-
-Quel projet pharaonique, initié par le [[vice-roi d'Égypte Saïd Pacha]], a nécessité dix ans de travaux et impliqué plus de 1,5 million de travailleurs pour voir le jour en 1869 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel passage maritime artificiel, situé en [[Géographie/Égypte]], a été partiellement paralysé en 2021 lorsqu'un porte-conteneurs géant s'est échoué, attirant l'attention internationale ? <!-- cm003 remplacée 2026-11-23 -->

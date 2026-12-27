@@ -41,7 +41,3 @@ Il était connu pour son empire considérable, incluant non seulement l'Espagne,
 Fait moins connu, il a ordonné la construction du monastère de [[l'Escurial]] près de [[Madrid]], qui est devenu non seulement un lieu de sépulture royal mais aussi une bibliothèque de renommée internationale, abritant une précieuse collection de manuscrits.
 
 Sa flotte a subi une célèbre défaite face à l'Angleterre en 1588, lorsque [[l'Invincible Armada]] a été décimée par des tempêtes et des attaques de la marine anglaise.
-
-###### Archives questions
-
-Quel monarque a succédé à son père [[Charles Quint]] en [[1556]] pour régner sur l'[[Empire espagnol]] et a fait de [[Madrid]] la capitale officielle de son royaume ? <!-- cm003 remplacée 2026-11-23 -->

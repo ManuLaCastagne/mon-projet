@@ -43,9 +43,3 @@ Quelle ville a remplacé [[Kolonia]], distante d'une dizaine de kilomètres, com
 [[Palikir]] est la capitale de la [[Micronésie]], une fédération d'États située dans l'océan Pacifique, depuis 1989, succédant à [[Kolonia]] en tant que centre administratif. Elle est située sur l'île de [[Pohnpei]], offrant un mélange de paysages tropicaux et d'infrastructures gouvernementales modernes. Avec une population d'environ 4 600 habitants en 2021, [[Palikir]] est l'une des capitales les moins peuplées du monde. 
 
 En 1989, elle a accueilli le siège du gouvernement fédéral de la [[Micronésie]], renforçant son rôle central dans le pays.
-
-###### Archives questions
-
-Quel siège administratif abrite le [[Congrès des États fédérés de Micronésie]], créé suite à l'indépendance du pays en 1986 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Au regard de la [[Conférence des Nations Unies]] sur les changements climatiques, quel lieu a été un fervent défenseur des politiques environnementales malgré sa taille modeste ? <!-- cm003 remplacée 2026-11-23 -->

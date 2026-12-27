@@ -43,9 +43,3 @@ Ce minéral se trouve en abondance dans de nombreuses régions du monde, mais [[
 Un fait étonnant concernant le gypse est qu'il compose les célèbres formations naturelles des [[Grottes de Naica]] au [[Mexique]], où se trouvent certains des plus grands cristaux jamais découverts, mesurant jusqu'à 12 mètres de long.
 
 En 2014, le [[gypse]] a également établi un record lorsque la plus grande sculpture de plâtre, pesant 7744 kilogrammes, a été réalisée en [[Allemagne]].
-
-###### Archives questions
-
-Quel minéral, utilisé dans l'Antiquité pour fabriquer des fenêtres par des civilisations telles que les [[Romains]], est également connu pour former naturellement des cristaux parmi les plus grands du monde, notamment dans la [[Cueva de los Cristales]] au [[Mexique]], découverte en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel matériau a été appliqué pour créer les sculptures et fresques intérieures lors de la restauration de la [[Chapelle Sixtine]] à la fin du [[20e siècle]], malgré son utilisation traditionnelle dans des applications architecturales depuis des millénaires ? <!-- cm003 remplacée 2026-11-23 -->

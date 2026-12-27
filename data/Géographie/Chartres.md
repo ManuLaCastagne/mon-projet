@@ -46,11 +46,3 @@ En dehors de son patrimoine religieux, Chartres est traversée par l'[[Eure]], u
 Un fait étonnant sur Chartres est qu'elle abrite le plus grand lambris de France, long de 113 mètres, installé dans les combles de sa cathédrale, un exploit d'ingénierie médiévale resté inégalé. 
 
 Enfin, Chartres s'entoure d'une campagne pittoresque et est souvent appelée la "capitale de la lumière et du parfum", en raison de ses célèbres festivals de lumière, comme le [[Chartres en Lumières]], qui attirent chaque année un nombre impressionnant de visiteurs depuis son lancement en 2003.
-
-###### Archives questions
-
-Quelle ville, célèbre pour sa [[cathédrale]] classée au [[patrimoine mondial de l'UNESCO]] depuis 1979, est souvent considérée comme un exemple exceptionnel de l'architecture gothique en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu de pèlerinage médiéval en France, accueillait des pèlerins venant honorer une relique de la [[Vierge Marie]], attirant des visiteurs de toute l'[[Europe]] à partir du [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est le siège du [[Parc naturel régional du Perche]], créé en 1998, et est connue pour ses paysages bucoliques et ses manoirs historiques ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,11 +43,3 @@ L'alliance a débuté avec douze membres fondateurs, dont les [[États-Unis]], l
 Un fait étonnant est que l'[[Islande]], un des pays fondateurs de l'OTAN, est le seul membre sans armée permanente, se reposant principalement sur sa garde côtière et le soutien de ses alliés.
 
 Le siège de l'organisation est situé à [[Bruxelles]], et l'armée commandée par l'OTAN, qui détient le logiciel de communication SYNERGI, est considérée comme l'une des forces militaires les plus puissantes et coordonnées au monde.
-
-###### Archives questions
-
-Quel traité signé à [[Washington]], [[D.C.]] en [[1949]] a marqué la création d'une alliance militaire collective, promettant une défense mutuelle en cas d'attaque contre l'un de ses membres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a vu l'adhésion de la [[Grèce]] et de la [[Turquie]] en [[1952]], élargissant ainsi sa portée stratégique dans la région sud-est de l'[[Europe]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel organisme international a été fondé en [[1949]] en réponse à la menace soviétique en Europe, rassemblant des alliances militaires principalement en [[Amérique du Nord]] et [[Europe]] occidentale ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

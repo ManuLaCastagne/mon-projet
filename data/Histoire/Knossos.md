@@ -44,11 +44,3 @@ Construit autour de 1900 av. J.-C., ce palais légendaire, parfois appelé le "L
 Un fait étonnant est que [[Knossos]] possède la plus ancienne installation de plomberie intérieure connue au monde, intégrant un système complexe d'aqueducs et de canalisations, bien avant ceux de la Rome antique. 
 
 Les fouilles entreprenues par l'archéologue britannique [[Arthur Evans]] au début du XXe siècle ont permis de découvrir d'impressionnantes fresques, dont certaines datent de 1500 av. J.-C. et témoignent de la richesse culturelle de l'île.
-
-###### Archives questions
-
-Quelle ancienne ville située sur l'île de [[Crète]] est connue pour avoir été le centre de la civilisation [[minoenne]] et abritait un palais découvert en 1900 par l'archéologue [[Arthur Evans]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site historique, occupé depuis le [[Néolithique]], est célèbre pour son labyrinthe associé au [[Minotaure]], un des éléments mythologiques liés à cette cité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel palais, détruit par des catastrophes naturelles vers 1450 av. J.-C. et partiellement reconstruit par la suite, est le plus vaste complexe architectural préhistorique découvert en [[Grèce]] ? <!-- cm003 remplacée 2026-11-23 -->

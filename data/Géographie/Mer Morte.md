@@ -52,11 +52,3 @@ Avec une concentration en sel d'environ 340 grammes par litre, soit près de dix
 Un fait étonnant est qu'elle détenait le record du point le plus bas de la surface terrestre avec environ 430 mètres sous le niveau de la mer en 2021. 
 
 Malgré son nom, la [[Mer Morte]] est en réalité dépourvue de presque toute forme de vie en raison de sa haute salinité, mais ses rives sont riches en minéraux bénéfiques utilisés dans les produits cosmétiques.
-
-###### Archives questions
-
-Quel est le lieu le plus bas sur Terre, situé à environ 430 mètres sous le niveau de la mer, bordé par [[Israël]], [[Jordanie]] et [[Cisjordanie]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel plan d'eau contient approximativement 30 % de sel, rendant la baignade très flottante, et s'étend sur une superficie de 605 kilomètres carrés ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le lac salé qui recueille les eaux du [[Jourdain]] et dont le niveau continue de baisser en raison de l'évaporation et du prélèvement des eaux apparu depuis les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

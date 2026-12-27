@@ -45,9 +45,3 @@ Quel film de 2002 se déroule en grande partie au palace [[Westminster]] du [[Le
 ###### Description
 
 [[Embrassez qui vous voudrez]] est un film français réalisé par [[Michel Blanc]], sorti en 2002. Le long métrage est une adaptation du roman "Vacances anglaises" de la romancière britannique [[Joseph Connolly]], publié en 1994. Le film met en scène un casting remarquable comprenant [[Charlotte Rampling]], [[Jacques Dutronc]], et [[Carole Bouquet]], qui explorent avec humour et émotion les complexités des relations humaines. Avec une musique composée par [[Benoît Lestang]], ce film a obtenu le César du meilleur scénario en 2003, mettant ainsi en valeur le talent narratif de [[Michel Blanc]].
-
-###### Archives questions
-
-Quelle œuvre cinématographique française, souvent décrite pour sa capacité à mêler habilement humour et émotion, commence avec des vacances chaotiques à [[Le Touquet-Paris-Plage]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de film, parfois inscrit comme une critique de la société moderne et qui a obtenu en 2003 le César de la meilleure actrice dans un second rôle pour [[Karin Viard]], explore les relations complexes entre différents couples lors de vacances sur la [[Côte d'Azur]] ? <!-- cm003 remplacée 2026-11-23 -->

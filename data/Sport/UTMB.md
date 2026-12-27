@@ -41,7 +41,3 @@ Cet événement attire des milliers de participants du monde entier, prêts à r
 Fait étonnant : en [[2004]], une tempête a forcé l'interruption de la course, ce qui reste l'un des rares cas où l'événement a été marqué par des conditions météorologiques si extrêmes qu'il a été annulé pour la sécurité des participants.
 
 Avec ses parcours variés qui traversent trois pays — [[France]], [[Italie]] et [[Suisse]] — l'UTMB est devenu emblématique pour les coureurs cherchant non seulement la performance physique, mais aussi l'aventure au cœur de la nature.
-
-###### Archives questions
-
-Quel événement sportif est devenu en [[2021]] partenaire avec [[Ironman Group]] pour accroître sa notoriété mondiale tout en restant indépendant ? <!-- cm003 archivée 2026-11-23 -->

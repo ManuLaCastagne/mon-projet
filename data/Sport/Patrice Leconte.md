@@ -48,11 +48,3 @@ Bien qu'il ne soit pas un sportif de haut niveau, [[Patrice Leconte]] a réalis�
 Un fait étonnant est que ce court-métrage explorait le thème du sport sous l'angle de la danse, mêlant ces deux univers d'une façon unique pour l'époque. 
 
 Cela démontre son intérêt pour des narrations atypiques et souligne sa capacité à transcender les frontières entre les genres artistiques, un talent rare qui pourrait bien faire l'objet d'une question de culture générale lors d'un quiz télévisé.
-
-###### Archives questions
-
-Quel célèbre réalisateur français, connu pour son oeuvre dans le [[cinéma]], a porté le [[maillot]] de l'équipe de [[France]] de [[patinage artistique]] dans les années [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, généralement associé à l'industrie du [[film]], a exploré le domaine du [[sport]] dès sa jeunesse en se distinguant en [[patinage artistique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avant de se faire un nom dans les [[longs métrages]], qui a participé à des compétitions nationales de [[patinage artistique]] en [[France]] durant les années [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->

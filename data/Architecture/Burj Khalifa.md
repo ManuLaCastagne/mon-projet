@@ -46,20 +46,6 @@ Un des faits les plus étonnants concernant le [[Burj Khalifa]] est qu'il abrite
 
 Le nom du bâtiment rend hommage au dirigeant d'[[Abu Dhabi]], le [[Cheikh Khalifa bin Zayed Al Nahyan]], dont le soutien financier a permis de finaliser la construction du projet emblématique.
 
-###### Archives questions
-
-Dans quelle ville des [[Émirats arabes unis]] le [[Burj Khalifa]], le plus haut gratte-ciel du monde, a-t-il été inauguré en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quelle structure emblématique de [[Dubaï]], conçue par l'architecte [[Adrian Smith]], la construction a-t-elle débuté en 2004 et s'est achevée en 2009 ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle ville des [[Émirats arabes unis]] se trouve le [[Burj al-Khalifa]], la structure artificielle la plus haute de la planète ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre édifice a été conçu par l'architecte [[Adrian Smith]] et est situé à [[Dubaï]], mesurant 829,8 mètres lorsqu'on inclut son antenne ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel bâtiment, inauguré en 2010, détient le record du plus haut gratte-ciel du monde avec une hauteur de 828 mètres ? <!-- fusion 2026-12-22 : reprise de « Burj al-Khalifa », écartée à la main -->
-
-Quelle tour est devenue en mai 2008 la plus haute structure humaine jamais construite ? <!-- fusion 2026-12-22 : reprise de « Burj al-Khalifa », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Burj al-Khalifa » -->

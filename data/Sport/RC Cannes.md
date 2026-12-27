@@ -43,9 +43,3 @@ Le club a connu une période de domination impressionnante dans le championnat d
 Une des figures emblématiques du [[RC Cannes]] est [[Victoria Ravva]], une joueuse géorgienne naturalisée française, qui a contribué de manière significative aux succès du club. 
 
 En 2002 et 2003, [[RC Cannes]] a triomphé au niveau européen en remportant la Ligue des champions de l'[[European Volleyball Confederation]] (CEV), un exploit majeur qui a ancré leur position parmi les grandes équipes de volleyball féminin en Europe.
-
-###### Archives questions
-
-En quelle année le club de volley-ball féminin [[RC Cannes]] a-t-il remporté son premier titre de champion de [[France]] en Ligue A féminine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a été sacré champion de la [[Ligue des champions]] féminine de volley-ball en 2003 et 2002 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

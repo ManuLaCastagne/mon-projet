@@ -51,11 +51,3 @@ Il a participé à la décoration de nombreux monuments parisiens, notamment la 
 Un fait étonnant à son sujet est que Jean Goujon a survécu au massacre de la [[Saint-Barthélemy]] en 1572, un événement tragique où de nombreux protestants ont été tués à Paris.
 
 Ses œuvres sont principalement caractérisées par une attention minutieuse aux détails et une utilisation raffinée du mouvement et de la draperie, influençant des générations de sculpteurs après lui.
-
-###### Archives questions
-
-Quel sculpteur français, employé sous le règne de [[François Ier]], est connu pour avoir réalisé la célèbre fontaine des [[Innocents]] à [[Paris]] en 1549 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur est célèbre pour ses bas-reliefs sur la façade du [[Louvre]] réalisés entre 1555 et 1562, qui illustrent la maîtrise de la sculpture néoclassique du XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste de la Renaissance française, né en 1510 et mort en 1565, est reconnu pour avoir introduit l'élégance maniériste italienne dans la sculpture française ? <!-- cm003 remplacée 2026-11-23 -->

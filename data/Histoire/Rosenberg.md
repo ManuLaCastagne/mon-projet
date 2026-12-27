@@ -41,7 +41,3 @@ En 1946, il fut jugé et condamné à mort lors des célèbres [[Procès de Nure
 Fait étonnant, [[Alfred Rosenberg]] a écrit un journal intime pendant plus de 14 ans, qui fut découvert en 2013 dans l'État du [[New York]], offrant de nouveaux éclairages sur les idées du régime nazi et sa structure interne. 
 
 Dans un tout autre registre, [[Julius et Ethel Rosenberg]], deux Américains sans lien de parenté avec Alfred, furent exécutés en 1953 pour espionnage au profit de l'Union soviétique, devenant les premiers citoyens américains à subir cette peine pour espionnage en temps de paix.
-
-###### Archives questions
-
-Quel scientifique et diplomate [[suédois]] a reçu le [[Prix Nobel de la Paix]] en [[1987]] pour son rôle dans la médiation des conflits internationaux ? <!-- cm003 archivée 2026-11-23 -->

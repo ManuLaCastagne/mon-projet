@@ -41,7 +41,3 @@ Selon certaines traditions, [[Lazare]] serait né à [[Béthanie]], une ville si
 Un fait étonnant à propos de [[Lazare]] est qu'après sa résurrection, il aurait vécu encore 30 ans et serait mort une deuxième fois en 63 ap. J.-C., selon une tradition éloignée.  
 
 Il est également mentionné que [[Lazare]], après sa première résurrection, est devenu évêque à [[Chypre]], ce qui en fait l'un des premiers évêques chrétiens de l'histoire.
-
-###### Archives questions
-
-Dans le [[Coran]], quel homme ressuscité par [[Jésus]] est également mentionné comme exemple de la puissance divine, bien qu'il ne soit pas nommé explicitement comme dans les récits du [[Christianisme]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

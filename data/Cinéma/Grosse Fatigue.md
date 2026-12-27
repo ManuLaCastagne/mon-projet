@@ -44,9 +44,3 @@ Dans quel film le scénario est-il né d'une mésaventure de [[Gérard Jugnot]],
 ###### Description
 
 Le film [[Grosse Fatigue]], réalisé par [[Michel Blanc]], est sorti en 1994. Cette comédie met en scène [[Michel Blanc]] lui-même, jouant un double rôle aux côtés de [[Carole Bouquet]]. L'histoire tourne autour de [[Michel Blanc]] alors qu'il subit les conséquences humiliantes des actes réalisés par son sosie. Le film a remporté le [[César du Meilleur Scénario Original]] en 1995, soulignant l'ingéniosité de son intrigue.
-
-###### Archives questions
-
-Quel long-métrage a remporté le prix du meilleur premier film lors de la [[Cérémonie des César]] en 1995, mélangeant comédie et satire sur les coulisses du show-business français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique voit-on [[Michel Blanc]] jouer son propre rôle tout en étant confronté à un double qui cause des ravages, jouant sur la frontière entre réalité et fiction ? <!-- cm003 remplacée 2026-11-23 -->

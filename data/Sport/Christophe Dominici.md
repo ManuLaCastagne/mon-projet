@@ -46,7 +46,3 @@ Il a été particulièrement célèbre pour ses exploits avec l'équipe national
 Un fait étonnant et peu connu le concernant est qu'il a débuté sa carrière professionnelle en jouant au football avant de se tourner définitivement vers le rugby à l'âge de 17 ans. 
 
 Malgré ses 1,72 m, une taille modeste pour un joueur de rugby, il a impressionné par sa vitesse et son agilité, devenant l'un des rugbymen les plus reconnus de sa génération.
-
-###### Archives questions
-
-Quel ancien joueur de rugby est devenu une figure emblématique aux [[Barbarians français]] après sa carrière en équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Quelle comédie française de 1995, distribuée aux États-Unis sous le titre ''
 ###### Description
 
 [[Gazon maudit]] est un film français réalisé par [[Josiane Balasko]], sorti en 1995. Ce long métrage raconte l'histoire de [[Laurent Lafaye]], interprété par [[Alain Chabat]], un homme marié à [[Loli]], jouée par [[Victoria Abril]], dont la vie est bouleversée par l'arrivée d'une camionneuse lesbienne, [[Marie-Jo]], incarnée par [[Josiane Balasko]]. Lors de sa sortie, le film a connu un grand succès avec plus de 3 millions d'entrées en France. La performance exceptionnelle de [[Josiane Balasko]] et de ses co-stars a valu au film une nomination pour le [[César du meilleur film]] en 1996.
-
-###### Archives questions
-
-Quel long-métrage avec [[Alain Chabat]], [[Victoria Abril]] et [[Josiane Balasko]] a remporté le César de la meilleure première œuvre en 1996 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle comédie française aborde-t-on des sujets tels que l'homosexualité et l'adultère dans le cadre d'une histoire de voisinage peu commune ? <!-- cm003 remplacée 2026-11-23 -->

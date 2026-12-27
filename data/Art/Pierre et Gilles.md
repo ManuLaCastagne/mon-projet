@@ -46,9 +46,3 @@ Un fait étonnant est qu'ils ont conçu une pochette d'album pour le groupe brit
 Leur style distinctif, reconnaissable par ses couleurs vives et ses détails minutieux, mélange subtilement éléments pop et influences religieuses, attirant des personnalités comme [[Madonna]] et [[Jean-Paul Gaultier]].
 
 En 1999, ils ont reçu un honneur prestigieux, le Grand Prix National de la Photographie, affirmant leur statut de figures emblématiques dans le monde de l'art contemporain.
-
-###### Archives questions
-
-Quel couple d'artistes est connu pour ses portraits artistiques influencés par la culture populaire et la mythologie, souvent exposés lors de leurs premières expositions à [[Paris]] dans les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duo utilise un style unique combinant imagerie kitsch et iconographie religieuse, les plaçant à la croisée de l'art classique et contemporain depuis les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->

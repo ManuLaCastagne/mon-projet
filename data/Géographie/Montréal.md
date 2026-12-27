@@ -53,14 +53,6 @@ Un fait étonnant sur Montréal est que le [[Mont Royal]], la colline qui a donn
 
 Chaque année, [[Montréal]] accueille des festivals célèbres comme le Festival International de Jazz et [[Juste pour rire]], attirant des millions de visiteurs du monde entier.
 
-###### Archives questions
-
-Quelle ville a été la première d'Amérique du Nord à accueillir les [[Jeux Olympiques]] d'été en 1976 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quelle ville a été inauguré le [[Métro]] en 1966, devenant ainsi la première ville du [[Canada]] à posséder ce type de transport en commun? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle ville abrite le [[Mont Royal]], qui a inspiré son nom, et dont le parc a été conçu par [[Frederick Law Olmsted]] en 1876 ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Un fait étonnant sur Montréal est que le [[Mont Royal]], la colline qui a donné son nom à la ville, est en fait une formation volcanique vieille de plus de 125 millions d'années, bien qu'elle n’ait jamais été un volcan actif. <!-- cm034 corrigée 2026-11-25 -->

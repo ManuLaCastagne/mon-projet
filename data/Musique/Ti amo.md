@@ -45,9 +45,3 @@ Un fait étonnant concernant cette chanson est qu'elle a inspiré une version en
 Elle fut une des premières chansons italiennes à connaître un tel succès hors des frontières de l'Italie, un exploit pour l'époque où les barrières linguistiques étaient plus présentes dans l'industrie musicale. 
 
 Enfin, cette composition illustre parfaitement la capacité de [[Umberto Tozzi]] à créer des mélodies qui transcendent les langues, cimentant ainsi sa réputation d'auteur-compositeur de talent.
-
-###### Archives questions
-
-Quel hit de 1977 a permis à [[Umberto Tozzi]] de se faire connaître en dehors de l'[[Italie]] et constitue l'une de ses œuvres les plus emblématiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de chanson du genre [[ballade italienne]], sorti en 1977, a été repris par de nombreux artistes dans plusieurs langues ? <!-- cm003 remplacée 2026-11-23 -->

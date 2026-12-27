@@ -41,7 +41,3 @@ Elle a été la plus longue république en France avant la Cinquième, durera ju
 Un fait étonnant est que [[Marie Curie]], bien que d'origine polonaise, a reçu deux [[prix Nobel]] sous ce régime : l'un en 1903 en physique et l'autre en 1911 en chimie, faisant d'elle la première personne à recevoir deux Prix Nobel dans des domaines scientifiques différents. 
 
 La [[Troisième République]] est également connue pour avoir surmonté de nombreuses crises politiques intérieures, avec pas moins de 93 gouvernements différents formés durant ses 70 années d'existence.
-
-###### Archives questions
-
-Sous quel gouvernement la [[Tour Eiffel]] a-t-elle été achevée et présentée lors de l'[[Exposition Universelle]] de [[Paris]] en [[1889]] ? <!-- cm003 remplacée 2026-11-23 -->

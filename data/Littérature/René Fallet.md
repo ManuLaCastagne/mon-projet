@@ -48,9 +48,3 @@ Quel écrivain publie chez Denoël en 1958 « Les Vieux de la vieille » ?
 Un fait étonnant à propos de [[René Fallet]] est qu’il est l'un des premiers auteurs dont le travail a été adapté pour la télévision française, avec "Le Braconnier de Dieu" diffusé en 1983.
 
 En plus de sa carrière prolifique en littérature, il était également passionné de cyclisme et a écrit "Le Vélo", ouvrage qui témoigne de son amour pour ce sport.
-
-###### Archives questions
-
-Quel auteur français, connu pour ses romans pleins d'humour et de tendresse, a écrit [[La Soupe aux choux]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, célèbre pour ses œuvres ancrées dans la culture populaire, a publié [[Les Vieux de la vieille]] en 1958 ? <!-- cm003 remplacée 2026-11-23 -->

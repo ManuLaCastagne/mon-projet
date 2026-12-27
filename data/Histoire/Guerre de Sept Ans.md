@@ -44,7 +44,3 @@ Ce conflit majeur a opposé principalement la [[Grande-Bretagne]] et [[Hanovre]]
 Il est surprenant de savoir que la [[Bataille de Plassey]] en [[1757]] a marqué la montée en puissance de l'Empire britannique en Inde, consolidant le début de son influence directe sur le sous-continent indien, un fait souvent éclipsé par les événements européens du même conflit. 
 
 La guerre a officiellement pris fin avec le [[Traité de Paris]] en [[1763]], où la France a cédé de vastes territoires en [[Amérique du Nord]] à la [[Grande-Bretagne]], transformant la carte du monde et posant les bases des tensions conduisant à la révolution américaine.
-
-###### Archives questions
-
-Quelle guerre a vu l'affrontement des alliances entre d'un côté [[La Prusse]], [[Le Royaume-Uni]] et [[Le Royaume de Hanovre]], et de l'autre [[La France]], [[L'Autriche]], [[La Russie]] et [[L'Espagne]], facilitant le début de la suprématie maritime britannique ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,9 +45,3 @@ Il est réputé pour abriter la tombe présumée de [[Qasim ibn Abbas]], un cous
 Un fait étonnant concernant [[Shah-i-Zinda]] est son surnom de "cimetière des vivants", en raison de la légende selon laquelle [[Qasim ibn Abbas]] y serait vivant mais invisible.  
 
 La construction de cet ensemble s'est déroulée principalement aux XIVe et XVe siècles, reflétant l'influence de la [[dynastie timouride]] sur l'art et l'architecture de l'époque.
-
-###### Archives questions
-
-Quel site funéraire, célèbre pour ses céramiques turquoise et cobalt ainsi que ses calligraphies berbères, est associé légendairement au cousin du prophète [[Mahomet]] en [[Ouzbékistan]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Par quel ensemble architectural, réputé pour ses structures en briques cuites et ses dômes hémisphériques, passe-t-on en suivant une "rue" linéaire parmi des mausolées alignés sur une pente à [[Samarkand]] ? <!-- cm003 remplacée 2026-11-23 -->

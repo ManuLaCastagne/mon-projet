@@ -40,7 +40,3 @@ Cet auteur prolifique a publié son premier roman, "_Le Procès-verbal_", en 196
 Un fait peu connu est que Le Clézio a passé une partie de sa jeunesse au [[Nigeria|Nigéria]], vivant au contact des peuples autochtones, ce qui a profondément influencé son œuvre. 
 
 Il est également l'un des rares écrivains à avoir participé à des missions de l'[[UNICEF]], notamment en [[Mexique]] et [[Panama]], pour défendre les droits des enfants et des indigènes, alliant ainsi littérature et engagement humanitaire.
-
-###### Archives questions
-
-Quel écrivain franco-mauricien, né à [[Nice]] en 1940, est connu pour ses romans explorant des thèmes de l'exil et de l'identité, notamment dans son œuvre célèbre "Désert" publiée en 1980 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

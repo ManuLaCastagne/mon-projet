@@ -44,11 +44,3 @@ Quelle chanson du groupe [[The Temptations]] devient numéro un du [[Billboard H
 Un fait surprenant est que, bien que la chanson soit principalement associée à la voix de [[David Ruffin]], elle a été inspirée par la femme de [[Smokey Robinson]]. 
 
 En outre, [[My Girl]] a été intronisée au [[Grammy Hall of Fame]] en 1998, soulignant son statut intemporel et son héritage musical perdurant.
-
-###### Archives questions
-
-Quelle chanson des [[The Temptations]], sortie en 1964, est souvent associée à l'âge d'or de la [[Motown]] et a été écrite par [[Smokey Robinson]] et [[Ronnie White]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson a été reprise de manière emblématique par des artistes tels que [[Otis Redding]] et a influencé le style de nombreux groupes de [[soul]] et de [[R&B]] dans les années suivantes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel titre a atteint pour la première fois la première place du [[Billboard Hot 100]] aux États-Unis en 1965 et est devenu un parfait exemple du son distinctif de la [[soul]] des [[années 1960]] ? <!-- cm003 remplacée 2026-11-23 -->

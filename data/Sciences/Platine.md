@@ -41,7 +41,3 @@ Noté Pt dans le tableau périodique des éléments, ce métal est particulière
 Un fait étonnant est que le [[platine]] est plus rare que l'or, et environ 80% de la production mondiale proviennent d'Afrique du Sud, avec la ville de [[Johannesbourg]] étant un centre clé pour son extraction.  
 
 En 1977, des composants de [[platine]] ont été utilisés pour la première fois dans les catalyseurs automobiles, révolutionnant ainsi les technologies de réduction des émissions polluantes.
-
-###### Archives questions
-
-Quel métal précieux a été choisi en [[1978]] pour créer l'[[étalon du mètre]] au [[Bureau international des poids et mesures]] en raison de sa stabilité et de sa résistance exceptionnelle à la corrosion ? <!-- cm003 archivée 2026-11-23 -->

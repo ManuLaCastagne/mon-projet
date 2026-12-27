@@ -38,11 +38,3 @@ Bien que le faisan commun soit l'espèce la plus connue, il existe plus de 35 es
 Un fait étonnant est que le [[Faisan vénéré]], une espèce rare découverte en [[1896]] en Chine par [[Père David]], peut pondre jusqu'à 20 œufs, un record parmi les faisans qui en général pondent entre 7 et 14 œufs. 
 
 Le [[Faisan]], en particulier le [[Faisan de Colchide]], a été introduit en [[Angleterre]] dès le XIème siècle au cours de l'année [[1066]], année de la conquête normande, et il est aujourd'hui un oiseau courant dans les forêts et prairies d'[[Europe]].
-
-###### Archives questions
-
-Quel volatile, souvent associé à [[George Washington]] et consommé lors des repas festifs, a été proposé comme symbole national des [[États-Unis d'Amérique]] avant que le [[Bald Eagle]] ne soit choisi en 1782 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal à plumes a été introduit en [[Angleterre]] par les [[Romains]] au cours du 11e siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau coloré a donné son nom à un célèbre coup de pistolet dans le tir sportif français ? <!-- cm003 remplacée 2026-11-23 -->

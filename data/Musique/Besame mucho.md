@@ -43,9 +43,3 @@ Ce boléro a acquis une notoriété planétaire et a été interprété par de g
 Un fait étonnant est que [[Besame mucho]] a été la première chanson en espagnol à être incluse dans le programme des missions spatiales de la NASA, faisant partie de la bande sonore personnelle des astronautes au début des années 1960. 
 
 Sa popularité au fil des décennies lui a permis d'apparaître dans de nombreux films et publicités, consolidant sa place comme l'un des morceaux de musique les plus enregistrés du XXe siècle, avec plus de 1 000 versions différentes.
-
-###### Archives questions
-
-Quel [[morceau musical]] emblématique, écrit par [[Consuelo Velázquez]] en 1940, est l'une des chansons les plus populaires du XXe siècle, et a été interprété par des artistes tels que [[The Beatles]] et [[Frank Sinatra]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de chanson, reconnu comme un classique international, a vu une adaptation en russe être bannie en [[URSS]] dans les années 1940 pour être jugée trop "décadente" par rapport aux standards moraux soviétiques de l'époque ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,11 +46,3 @@ L'un des faits étonnants à leur sujet est que, contrairement à de nombreux mo
 Leur art était principalement marqué par des couleurs vives, des formes simplifiées et une volonté de briser les conventions artistiques établies, influençant profondément l'Expressionnisme allemand. 
 
 [[Die Brücke]] a ainsi laissé un héritage durable qui continue d'inspirer nombre d'artistes et d'être étudié dans des institutions du monde entier.
-
-###### Archives questions
-
-Quel mouvement artistique allemand fondé en [[Mutinerie de Potemkine]] à [[Dresde]] est connu pour son rôle crucial dans l'émergence de l'[[expressionnisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'artistes, incluant notamment [[Ernst Ludwig Kirchner]] et [[Emil Nolde]], est associé à des œuvres de couleurs vives et de fortes tensions émotionnelles, et a influencé le début du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle association artistique a été dissoute en 1913, après avoir considérablement influencé le développement de l'art moderne en Allemagne ? <!-- cm003 remplacée 2026-11-23 -->

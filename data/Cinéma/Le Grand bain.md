@@ -39,9 +39,3 @@ Quel film de [[Gilles Lellouche]], présenté hors compétition à Cannes en 201
 ###### Description
 
 Le film [[Le Grand Bain]], réalisé par [[Gilles Lellouche]], est sorti en 2018 et a captivé le public avec son histoire pleine d'humanité et d'humour. Ce long-métrage met en scène une équipe d'hommes, menée par [[Mathieu Amalric]] et [[Guillaume Canet]], qui se lance dans la natation synchronisée, un défi aussi insolite que posé, reflétant leur quête de sens et de solidarité. Lors de sa sortie, il a été présenté au [[Festival de Cannes]], faisant forte impression avec son casting, comprenant également [[Benoît Poelvoorde]] et [[Jean-Hugues Anglade]]. Success story du cinéma français, le film a attiré plus de 4 millions de spectateurs en France, et a remporté le [[César du meilleur acteur dans un second rôle]] pour [[Philippe Katerine]] en 2019.
-
-###### Archives questions
-
-Quel film français de 2018 raconte l'histoire surprenante d'un groupe d'hommes qui se lancent dans la pratique de la natation synchronisée pour surmonter des difficultés personnelles ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 2018 voit-on un groupe hétéroclite d'hommes former une équipe de natation synchronisée, abordant des thèmes surprenants comme la crise de la quarantaine et la solidarité masculine ? <!-- cm003 remplacée 2026-11-23 -->

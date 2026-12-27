@@ -17,8 +17,6 @@ indice_6 :
 revue_claude: 2026-12-14
 ---
 
-
-
 ![Image de Voïvode](https://upload.wikimedia.org/wikipedia/commons/4/48/Prsten_vojvode_Stepana.jpg)
 
 ###### Questions
@@ -40,11 +38,3 @@ Originaire des territoires des [[Balkans]], le titre de Voïvode était notammen
 En [[Pologne]], le titre de Voïvode a progressivement évolué pour désigner le gouverneur d'une province, tout en conservant l'origine militaire du terme. 
 
 Une des figures historiques les plus emblématiques portant ce titre est [[Vlad III]], également connu sous le nom de Vlad l'Empaleur, qui fut Voïvode de [[Valachie]] au XVe siècle.
-
-###### Archives questions
-
-Quel terme, autre que [[boyard]], désigne un ancien seigneur de [[Russie]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le chef d'une région ou d'un district militaire dans le contexte des principautés roumaines de [[Moldavie]] et de [[Valachie]] aux XVIIe et XVIIIe siècles ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre porté par certains dirigeants est-européens médiévaux, que l'on peut entrapercevoir dans des œuvres littéraires telles que [[Dracula]] de [[Bram Stoker]], où il est utilisé comme synonyme de chef militaire ? <!-- cm003 remplacée 2026-11-23 -->

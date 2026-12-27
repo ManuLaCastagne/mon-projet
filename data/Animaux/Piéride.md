@@ -38,9 +38,3 @@ Une des espèces les plus connues, [[Pieris brassicae]], généralement appelée
 Un fait étonnant est que la migration annuelle de la piéride du chou peut couvrir de longues distances, des individus ayant été recensés parcourant jusqu'à 100 kilomètres en une seule journée. 
 
 En 1950, l'entomologiste [[E.B. Ford]] a mis en évidence le rôle de ce papillon comme modèle dans ses études sur la sélection naturelle, contribuant à en faire un sujet important pour l'[[Oxford University]] Laboratory of Genetics.
-
-###### Archives questions
-
-Quel genre de papillon diurne est connu pour son rôle important en [[pollinisation]] et préfère généralement les zones tempérées d'[[Europe]] et d'[[Asie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte a été utilisé dans une étude de [[l'Université d'Oxford]] en 1972 pour démontrer la migration des papillons sur de longues distances ? <!-- cm003 remplacée 2026-11-23 -->

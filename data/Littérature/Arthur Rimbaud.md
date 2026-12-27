@@ -54,11 +54,3 @@ Sa relation tumultueuse avec [[Paul Verlaine]] a souvent été au centre des dis
 Un fait étonnant sur Rimbaud est qu'il a abandonné la poésie à seulement 20 ans, après avoir produit des œuvres majeures comme "[[Une Saison en Enfer]]". 
 
 En 1891, il meurt à Marseille à l'âge de 37 ans, après avoir mené une vie aussi brève qu'intense, se consacrant dans ses dernières années au commerce et aux voyages, notamment en [[Afrique]].
-
-###### Archives questions
-
-À qui doit-on le poème "[[Voyelles]]" en les associant à des couleurs ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain est né en 1854, et se lie d'amitié avec son professeur de rhétorique [[Georges Izambard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète français, né en 1854, a arrêté d'écrire à seulement 21 ans, mais a profondément influencé la littérature moderne avec son recueil [[Une Saison en Enfer]] ? <!-- cm003 remplacée 2026-11-23 -->

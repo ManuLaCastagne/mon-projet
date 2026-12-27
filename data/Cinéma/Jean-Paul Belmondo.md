@@ -40,7 +40,3 @@ En 1960 dans "A bout de souffle" qui incarne le personnage de Michel Poiccard, m
 ###### Description
 
 [[Jean-Paul Belmondo]] est un acteur emblématique du cinéma français, ayant débuté sa carrière au milieu des années 1950. Il a connu la célébrité grâce à son rôle dans le film [[À bout de souffle]], réalisé par [[Jean-Luc Godard]] en 1960. En 1989, il a remporté le César du meilleur acteur pour sa performance dans le film [[Itinéraire d'un enfant gâté]] de [[Claude Lelouch]]. Belmondo a également été une figure centrale dans le cinéma d'action des années 1960 à 1980, collaborant avec des réalisateurs comme [[Henri Verneuil]] et [[Philippe de Broca]].
-
-###### Archives questions
-
-Dans un film sorti en 1981 qui incarne un cascadeur nommé Michel Gerfaut, dans un rôle qui a consolidé sa réputation d'acteur audacieux effectuant ses propres cascades ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

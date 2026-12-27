@@ -45,7 +45,3 @@ En 2022, il a remporté le prestigieux [[Ballon d'Or]], devenant ainsi le premie
 Un fait étonnant à propos de [[Benzema]] est qu'il est le premier joueur en [[Ligue des champions de l'UEFA]] à avoir marqué un but pendant 17 saisons consécutives, exploit réalisé entre 2005 et 2022. 
 
 En dehors du terrain, [[Karim Benzema]] a également participé à diverses initiatives philanthropiques et entretient une relation étroite avec le rappeur [[Booba]], illustrant ainsi une intersection intéressante entre sport et culture.
-
-###### Archives questions
-
-En 2021, qui a quitté l'[[Équipe de France]] après le [[Championnat d'Europe]] de [[Football]], mettant fin à une carrière internationale marquée par des hauts et des bas ? <!-- cm003 archivée 2026-11-23 -->

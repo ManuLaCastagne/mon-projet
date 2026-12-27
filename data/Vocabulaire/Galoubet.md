@@ -33,7 +33,3 @@ Il s'associe souvent avec le tambourin pour former un duo musical emblématique,
 Historiquement, cet instrument fut très présent dans les festivals et rassemblements populaires du sud de la France, contribuant à rythmer les danses locales et autres festivités traditionnelles. 
 
 Des événements annuels comme le Festival de [[Galoubet Tambourin]] à [[Fréjus]] célèbrent cet héritage musical, rassemblant des musiciens et amateurs d'instruments traditionnels.
-
-###### Archives questions
-
-Quel instrument à vent est fréquemment utilisé dans les musiques folkloriques du [[sud de la France]], notamment en [[Provence]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

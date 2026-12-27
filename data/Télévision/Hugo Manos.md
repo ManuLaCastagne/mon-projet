@@ -52,9 +52,3 @@ Avant de rejoindre cette célèbre émission, [[Hugo Manos]] était connu pour a
 Fait étonnant peu connu : en 2002, [[Hugo Manos]] a été couronné "Mr. Gay Europe", ce qui a marqué le début de sa notoriété publique dans le milieu LGBTQ+. 
 
 En dehors de ses apparitions télévisuelles, [[Hugo Manos]] est également entrepreneur et a fondé une entreprise de conseil en image et communication.
-
-###### Archives questions
-
-Quel ancien entraîneur de sport, maintenant chroniqueur sur [[TPMP People]], est connu pour être un proche collaborateur de [[NT1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel candidat a été révélé au public grâce à l'émission de télé-réalité [[Les Anges]] en 2018 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

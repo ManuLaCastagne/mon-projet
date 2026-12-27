@@ -41,9 +41,3 @@ La [[Basilique Sainte-Sophie]], située à [[Istanbul]], a été initialement co
 Un fait peu connu est que pendant des siècles, elle a servi de modèle d'inspiration pour l'architecture des mosquées, mais également pour plusieurs édifices chrétiens à travers le monde. 
 
 En 1935, elle est devenue un musée sous la direction de [[Kemal Ataturk]], avant de redevenir une mosquée en 2020.
-
-###### Archives questions
-
-Quel édifice emblématique rebaptisé en mosquée en 2020 par le gouvernement turc a été initialement construit comme une cathédrale chrétienne en 537 sous l'empereur [[Justinien Ier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre monument situé à [[Istanbul]], connu pour son immense dôme et ses mosaïques byzantines, a été transformé en musée en 1935 sous la direction de [[Mustafa Kemal Atatürk]] ? <!-- cm003 remplacée 2026-11-23 -->

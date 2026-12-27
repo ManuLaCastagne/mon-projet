@@ -28,7 +28,3 @@ Quel est le terme utilisé pour désigner une section complémentaire située so
 ###### Description
 
 La "prédelle" est un élément décoratif situé à la base d'un retable, souvent richement orné de scènes ou de figures en rapport avec le thème principal du retable. Historiquement, ces représentations étaient courantes dans la peinture religieuse de la Renaissance italienne, comme on peut le voir dans les œuvres du célèbre artiste [[Fra Angelico]] pour le couvent de [[San Marco]] à Florence. La prédelle sert à enrichir le récit visuel de l'ensemble du retable, offrant ainsi une narration complémentaire qui incite à la méditation et à la contemplation. Un exemple notable se trouve dans le chef-d'œuvre de [[Piero della Francesca]], dont la prédelle illustre des épisodes de l'histoire sacrée avec une précision et une profondeur remarquables.
-
-###### Archives questions
-
-Quel élément artistique, souvent orné de scènes de la vie des saints, peut être associé aux œuvres de [[Fra Angelico]] ou de [[Hans Memling]], constituant la base d'un ensemble religieux sculpté ou peint ? <!-- cm003 archivée 2026-11-23 -->

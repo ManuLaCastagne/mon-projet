@@ -41,7 +41,3 @@ Ce célèbre explorateur a effectué plusieurs voyages au service du roi [[Fran�
 Parmi les faits étonnants, peu connus, [[Verazzano]] a été l'un des premiers à reconnaître la zone qui deviendra un jour le [[Port de New York]], un exploit qui lui vaudra de voir le pont qui traverse ce port baptisé à son nom bien des siècles plus tard, le [[Pont Verrazzano-Narrows]]. 
 
 En 1528, lors d'une expédition ultérieure vers les [[Antilles]], il fut capturé et dévoré par les indigènes des îles [[Guadeloupe]], un destin tragique peu commun pour un explorateur de son époque.
-
-###### Archives questions
-
-Quel explorateur a envoyé un rapport en [[1524]] à [[François Ier de France]] sur les « homards géants » de l'[[Atlantique Nord]], et a par la suite inspiré une route maritime longtemps utilisée par les marins français ? <!-- cm003 archivée 2026-11-23 -->

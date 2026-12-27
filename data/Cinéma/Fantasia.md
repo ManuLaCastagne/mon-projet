@@ -43,7 +43,3 @@ Un fait étonnant est que le film fut l'un des premiers à utiliser le son stér
 Inspiré par la symphonie de [[Paul Dukas]], l'un des segments les plus célèbres du film est "L'Apprenti Sorcier", mettant en scène [[Mickey Mouse]] dans un rôle iconique.
 
 Bien que le film n'ait pas rencontré un succès immédiat à sa sortie, il est aujourd'hui considéré comme un chef-d'œuvre et a reçu deux [[Oscars]] honorifiques en 1942 pour sa contribution à l'avancement du son et de l'animation.
-
-###### Archives questions
-
-Quel film a introduit pour la première fois la technique du [[Fantasound]], un procédé sonore novateur en 1940, offrant aux spectateurs une expérience acoustique immersive lors de sa sortie? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

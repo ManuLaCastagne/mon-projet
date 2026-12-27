@@ -46,11 +46,3 @@ Elle a été construite en plusieurs phases entre 1120 et 1150, avec une magnifi
 En 1979, l'édifice a été inscrit au patrimoine mondial de l'[[UNESCO]], un fait notable qui témoigne de son importance architecturale et culturelle. 
 
 Un fait étonnant est que l'église a été le point de départ pour l'une des plus grandes croisades, la deuxième croisade en 1146, prêchée par [[Bernard de Clairvaux]] en présence du roi [[Louis VII de France]].
-
-###### Archives questions
-
-En quelle année la basilique [[Notre-Dame de Vézelay]] a-t-elle été consacrée, marquant l'apogée de sa renommée spirituelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fait remarquable concernant la basilique [[Notre-Dame de Vézelay]] explique son inclusion sur la liste du [[Patrimoine mondial]] de l'[[UNESCO]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel appel historique a été lancé par [[Saint Bernard de Clairvaux]] depuis le parvis de [[Notre-Dame de Vézelay]] en 1146, impactant l'histoire religieuse médiévale européenne ? <!-- cm003 remplacée 2026-11-23 -->

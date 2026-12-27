@@ -40,11 +40,3 @@ Dans cette version, [[Jim Carrey]] incarne le personnage du [[Grinch]], avec une
 Le film a été produit aux [[États-Unis]].
 
 Fait marquant : [[Jim Carrey]] a passé environ huit heures au maquillage chaque jour pendant le tournage.
-
-###### Archives questions
-
-Quel film, sorti en [[2000]], est réalisé par [[Ron Howard]] et met en vedette [[Jim Carrey]] en tant que personnage principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel court-métrage d’animation réalisé par [[Chuck Jones]] en [[1966]] est une adaptation fidèle d’un livre publié en [[1957]] par [[Dr. Seuss]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film d’[[animation]] sorti en [[2018]] est réalisé par [[Yarrow Cheney]] et [[Scott Mosier]], avec la voix originale de [[Benedict Cumberbatch]] pour le personnage principal ? <!-- cm003 remplacée 2026-11-23 -->

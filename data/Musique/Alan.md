@@ -43,9 +43,3 @@ En seulement cinq ans, elle est devenue la première entreprise indépendante de
 Fait étonnant : en 2021, [[Alan]] a été reconnue comme la première licorne française dans le domaine de l'assurance, atteignant une valorisation d'un milliard d'euros sans jamais avoir réalisé de fusion ou d'acquisition significative. 
 
 La société, dont le siège est basé à [[Paris]], s'est rapidement étendue à l'international avec des bureaux en [[Belgique]] et [[Espagne]].
-
-###### Archives questions
-
-Quel est le prénom de l'animateur emblématique de l'émission de télévision britannique [[QI]] et du navigateur qui a réalisé le premier tour du monde solitaire sans escale, terminé en 1969 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[prénom masculin]] était partagé par l'acteur britannique de la série télévisée [[The Office]] et le mathématicien à l'origine des bases de l'informatique, décédé en 1954 ? <!-- cm003 remplacée 2026-11-23 -->

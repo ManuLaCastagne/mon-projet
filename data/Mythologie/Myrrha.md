@@ -41,7 +41,3 @@ Fille du roi [[Cinyras]] de [[Chypre]], elle est noyée de honte pour son amour 
 Un fait étonnant est qu'après sa transformation, l'arbre de myrrhe est censé pleurer des larmes divinement parfumées, utilisées dans l'Antiquité à des fins d'embaumement et de culte, une pratique attestée depuis environ 1500 avant J.-C. 
 
 Myrrha, parfois identifiée comme [[Smyrna]], est souvent moins connue que son fils Adonis, pourtant, son histoire illustre les thèmes complexes de désir et de punitions divines.
-
-###### Archives questions
-
-Quel est le nom de la fille du roi [[Cenchrée]] dans la [[mythologie grecque]], connue pour être transformée en arbre à myrrhe ? <!-- cm003 remplacée 2026-11-23 -->

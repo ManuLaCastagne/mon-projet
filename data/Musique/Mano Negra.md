@@ -45,11 +45,3 @@ Connus pour leur mélange explosif de rock, de punk et de rythmes latinos, ils o
 En 1992, dans le cadre de leur tournée "Cargo 92", Mano Negra a surpris le monde entier en embarquant à bord d'un cargo pour une série de concerts à travers l'[[Amérique du Sud]], ce qui constitue une première mondiale pour une tournée musicale. 
 
 Bien qu'ils se soient séparés en 1995, leur influence persiste encore aujourd'hui, inspirant de nombreux musiciens à travers le monde.
-
-###### Archives questions
-
-Quel groupe multiculturel a été fondé en 1987 par [[Manu Chao]] et est connu pour mélanger des genres musicaux comme le punk rock, la salsa et le reggae, influençant le mouvement [[rock alternatif]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle formation musicale a enregistré leur mythique concert à l'Olympia de [[Paris]] en 1991, captivant le public avec leur énergie débridée et leur son unique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe légendaire a réalisé le clip révolutionnaire de la chanson "King Kong Five" en [[stop-motion]], démontrant leur créativité visuelle et musicale en 1989 ? <!-- cm003 remplacée 2026-11-23 -->

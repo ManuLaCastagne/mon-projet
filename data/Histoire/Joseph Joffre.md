@@ -48,11 +48,3 @@ Il est surtout connu pour son rôle décisif dans la victoire de la [[Bataille d
 Fait étonnant, [[Joseph Joffre]] a été le premier à recevoir le titre honorifique de "[[Maréchal de France]]" en [[1916]], une distinction qui n'avait pas été attribuée depuis plus de 60 ans, la dernière en date remontant à [[1852]]. 
 
 De plus, il est intéressant de noter que [[Joseph Joffre]] était surnommé "Papa Joffre" pour sa bienveillance et son calme imperturbable malgré les pressions de la guerre, faisant de lui une figure paternelle rassurante pour ses troupes.
-
-###### Archives questions
-
-Quel général français, né en [[1852]], est connu pour sa stratégie défensive pendant les premières années de la [[Grande Guerre]], ce qui lui a valu le surnom de "Papa Joffre" ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[maréchal]] français a joué un rôle déterminant en tant que [[commandant en chef]] des armées alliées lors de la célèbre [[bataille de la Marne]] en [[1914]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel militaire français a occupé le rôle de [[chef d'état-major général]] de l'armée française durant les premières années de la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

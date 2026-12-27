@@ -45,9 +45,3 @@ Un fait étonnant est que ce document a été annulé par le pape [[Innocent III
 Malgré cette annulation, la [[Magna Carta]] a été rééditée et réaffirmée plusieurs fois dans les siècles suivants, devenant un symbole puissant de liberté et d'État de droit. 
 
 Un exemplaire original de [[Magna Carta]] porte encore aujourd'hui des marques de sceaux royaux, et il en reste seulement quatre exemplaires encore existants, dont l'un est conservé à la [[British Library]] à [[Londres]].
-
-###### Archives questions
-
-Quel texte est souvent considéré comme un précurseur des constitutions modernes et a inspiré la [[Déclaration d'indépendance des États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel accord historique a été négocié dans le but de mettre fin à des tensions entre la monarchie anglaise et ses sujets, établissant ainsi des principes fondamentaux de liberté individuelle à [[Runnymede]] ? <!-- cm003 remplacée 2026-11-23 -->

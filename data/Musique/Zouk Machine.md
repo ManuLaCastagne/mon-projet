@@ -35,7 +35,3 @@ Quel trio féminin de [[zouk]] originaire de la [[Guadeloupe]] a été numéro u
 [[Zouk Machine]] est un groupe de musique antillais formé en 1986 à [[Pointe-à-Pitre]], en [[Guadeloupe]]. Le trio original, composé de [[Joëlle Ursull]], [[Christianne Obydol]] et [[Dominique Zorobabel]], a acquis une immense popularité grâce à leur tube « Malheur Ma Fille » sorti en 1989, atteignant rapidement les sommets des charts en France. 
 
 En 1990, Joëlle Ursull quitte le groupe pour une carrière solo et participe à l'[[Eurovision]] la même année, où elle décroche la deuxième place pour la France avec la chanson « White and Black Blues ». [[Zouk Machine]] reste une référence incontournable de la musique zouk et continue d'influencer de nombreux artistes contemporains.
-
-###### Archives questions
-
-Quel groupe musical antillais formé en 1986 a connu un immense succès en 1990 avec le titre "[[Maldòn (la musique dans la peau)]]", devenant ainsi l'un des emblèmes du [[zouk]] dans le monde ? <!-- cm003 remplacée 2026-11-23 -->

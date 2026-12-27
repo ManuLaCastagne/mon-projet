@@ -49,7 +49,3 @@ Il a été réélu en 2019 et 2021, perpétuant une tradition familiale en polit
 Fait étonnant : Justin Trudeau a été enseignant avant d'entamer sa carrière politique, ce qui est assez rare chez les dirigeants mondiaux, démontrant son engagement envers l'éducation et la jeunesse.
 
 En 2017, lors des célébrations du 150e anniversaire de la fédération du Canada, Trudeau a accueilli plus de 500 000 personnes à [[Ottawa]], marquant une des plus grandes célébrations de l'histoire du pays.
-
-###### Archives questions
-
-Quel [[Premier ministre canadien]], élu pour la première fois en [[2015]], est le fils de [[Pierre Elliott Trudeau]] ? <!-- cm003 remplacée 2026-11-23 -->

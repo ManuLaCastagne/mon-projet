@@ -34,11 +34,3 @@ Cet animal majestueux est fréquemment trouvé dans les régions côtières de l
 Symbolique dans de nombreuses cultures nordiques, le duvet de l'eider est prisé pour sa qualité exceptionnelle en tant qu'isolant thermique naturel, un fait qui le rend particulièrement précieux dans la confection de vêtements chauds. 
 
 Un fait étonnant souvent abordé dans des quiz est que l'eider femelle pluche son propre duvet pour tapisser son nid, offrant ainsi une isolation optimale à ses œufs.
-
-###### Archives questions
-
-Quel canard marin est connu pour sa migration en grands groupes et a des populations importantes dans les régions arctiques depuis au moins [[1858]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le canard de mer dont le duvet a été utilisé pour fabriquer les oreillers les plus luxueux depuis le [[IXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau porte le même nom qu'un célèbre modèle de la collection de meubles [[Ikea]] introduit en [[1958]] ? <!-- cm003 archivée 2026-11-23 -->

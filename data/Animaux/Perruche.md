@@ -32,11 +32,3 @@ Appartenant à la famille des [[Psittacidés]], elle est originaire d'[[Australi
 Symboliquement, la perruche est souvent associée à la compagnie et à la communication en raison de sa sociabilité et de sa capacité à imiter la parole humaine. 
 
 Fait étonnant, la perruche ondulée peut vivre jusqu'à 15 ans en captivité, un détail qui pourrait surprendre lors d'un quiz télévisé.
-
-###### Archives questions
-
-Quel est le surnom de l'espèce d'oiseau qui a été impliquée dans la chute de [[Nicolas Sarkozy]] de son pied-à-terre de [[Cap Nègre]] en [[2016]] lorsqu'il a essayé d'échapper à sa volière ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel type d'animal a appris à parler et a témoigné dans une affaire de meurtre dans le Michigan en [[2015]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau a été reconnu officiellement comme un problème écologique en [[Australie]] après avoir été introduit dans le pays au [[XIXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

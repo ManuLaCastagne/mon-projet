@@ -45,11 +45,3 @@ Il met en scène les jeunes acteurs [[Antoine Hubert]] et [[Vanessa Guedj]], qui
 Le film se déroule dans un petit village de campagne en [[Bretagne]], où [[Louis]] est envoyé par sa mère enceinte pour passer l'été, découvrant des amitiés et des secrets cachés. 
 
 [[Richard Bohringer]] et [[Anémone]], qui jouent les rôles de [[Pépinot]] et [[Marcelle]], ont reçu chacun le César du meilleur acteur et de la meilleure actrice dans un second rôle en 1988 pour leurs performances dans ce film.
-
-###### Archives questions
-
-Quel long métrage portant sur la thématique du deuil et de l'amitié entre [[Louis]], joué par [[Antoine Hubert]], et [[Martine (bande dessinée)]], aborde la montée vers l'âge adulte avec un regard à la fois doux et réaliste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Jean-Loup Hubert]] en 1987 a pour cadre un petit village breton et explore le passage de l'enfance à l'adolescence ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique, ayant reçu un César de la meilleure actrice dans un second rôle pour [[Anémone]] en 1988, raconte l'amitié naissante entre un jeune garçon et une fillette intrépide ? <!-- cm003 remplacée 2026-11-23 -->

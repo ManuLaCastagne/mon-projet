@@ -49,11 +49,3 @@ Il s'est fait connaître en interprétant le rôle de [[Monsieur]], frère du ro
 Un fait étonnant à son sujet est qu'il est gaucher mais joue de la guitare comme un droitier, ce qui lui a valu d'attirer l'attention pour sa technique peu commune. 
 
 En 2010, [[Christophe Maé]] a été le second artiste, après [[Johnny Hallyday]], à cumuler deux années consécutives en tant qu'artiste masculin ayant vendu le plus de disques en France.
-
-###### Archives questions
-
-Quel chanteur, connu pour ses tubes comme "[[On s'attache]]" et "[[Il est où le bonheur]]", a sorti son premier album solo intitulé [[Mon Paradis]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2007, quel chanteur français a été révélé par son rôle de [[Monsieur]] dans la célèbre comédie musicale [[Le Roi Soleil]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a remporté le prix de l'[[Artiste masculin de l'année]] lors des [[NRJ Music Awards]] en 2009, 2010 et 2013 ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,7 +43,3 @@ Il est célèbre pour avoir établi l'Empire timouride dont la capitale était [
 Un fait étonnant est que ses incursions ont causé la mort de millions de personnes, et il est parfois crédité d’avoir causé la perte de 5 % de la population mondiale de son époque, un record rarement évoqué. 
 
 Son mausolée, le [[Gur-e Amir]] en [[Ouzbékistan]], est un chef-d'œuvre architectural et constitue un site prisé par les amoureux d'histoire et de culture islamique.
-
-###### Archives questions
-
-Quel conquérant mongol, né en [[1336]] à [[Kechar]], est célèbre pour avoir fondé l'[[Empire timouride]] au XIVe siècle ? <!-- cm003 remplacée 2026-11-23 -->

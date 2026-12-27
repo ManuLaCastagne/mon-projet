@@ -43,11 +43,3 @@ Le monument le plus célèbre de ce site est la pyramide de [[Kukulcán]], égal
 Un fait étonnant est qu'une ombre en forme de serpent se dessine sur l’escalier nord de la pyramide lors des équinoxes de printemps et d'automne, un chef-d'œuvre d'alignement astronomique réalisé par les anciens Mayas. 
 
 En 2007, [[Chichen Itza]] a été désigné comme l'une des sept nouvelles merveilles du monde, un honneur qui témoigne de son importance historique et architecturale.
-
-###### Archives questions
-
-Quel monument précolombien situé à [[Chichen Itza]] est aligné avec le soleil lors des équinoxes, créant l'illusion d'un serpent descendant le long de son escalier ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment se nomme l'observatoire astronomique circulaire, également appelé [[El Caracol]], situé dans l'ancienne cité de [[Chichen Itza]], utilisé par les Mayas pour étudier le ciel ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel site archéologique [[maya]] fondé au début du XIe siècle détient l'une des [[Nouvelles sept merveilles du monde]] ? <!-- cm003 remplacée 2026-11-23 -->

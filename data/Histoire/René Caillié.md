@@ -46,7 +46,3 @@ Originaire de [[Mauzé-sur-le-Mignon]], il décide de partir à l'âge de 26 ans
 Un fait étonnant est qu'il finance son périple extraordinaire avec seulement 2000 francs, une somme modique pour l'époque, ce qui souligne son incroyable détermination et débrouillardise. 
 
 En reconnaissance de son exploit remarquable, il reçoit la médaille d'or de la Société de Géographie de [[Paris]] à son retour en France en 1829.
-
-###### Archives questions
-
-Quel aventurier a remporté le prix de la [[Société de Géographie de Paris]] en 1830 pour avoir été le premier Européen à pénétrer et revenir sain et sauf de [[Tombouctou]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

@@ -49,7 +49,3 @@ Il a acquis une renommée internationale avec des films comme "[[Harry Potter et
 En 2014, il a reçu l'[[Oscar]] du meilleur réalisateur pour [[Gravity]], devenant ainsi le premier réalisateur mexicain à remporter cette prestigieuse récompense. 
 
 Un fait étonnant est qu'il a tourné le film [[Roma]] en 2018, à la fois en noir et blanc et en utilisant principalement une distribution de non-professionnels, ce qui lui a valu le [[Lion d'or]] à la [[Mostra de Venise]], une première pour un film mexicain.
-
-###### Archives questions
-
-Quel cinéaste est devenu le premier réalisateur hispanique à recevoir deux [[Oscars]] du meilleur réalisateur, notamment pour [[Roma]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Célèbre pour sa série de romans historiques "Les Rois maudits", publiée entr
 Peu de gens savent qu'il fut nommé Secrétaire perpétuel de l'[[Académie française]] en 1985, une distinction rarement accordée à quelqu'un d'aussi jeune dans cette prestigieuse institution. 
 
 Il était également l'un des co-auteurs des paroles de "Le Chant des Partisans", l'hymne de la Résistance française pendant la [[Seconde Guerre mondiale]], un fait moins souvent mis en avant dans les discussions sur son œuvre littéraire.
-
-###### Archives questions
-
-Qui a servi en tant que ministre de la Culture sous le gouvernement de [[Georges Pompidou]] et a été nommé Secrétaire perpétuel de l'[[Académie française]] en [[1985]] ? <!-- cm003 remplacée 2026-11-23 -->

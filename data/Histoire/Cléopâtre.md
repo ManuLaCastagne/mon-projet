@@ -41,7 +41,3 @@ Après l'assassinat de [[Jules César]] en 44 av. J.-C., elle s'allie à [[Marc 
 Un fait étonnant est que [[Cléopâtre]] parlait au moins neuf langues, ce qui était remarquable pour une souveraine de son époque; elle était l'une des rares dirigeants ptolémaïques à parler l'égyptien, la langue de son peuple.
 
 Son décès en 30 av. J.-C., traditionnellement attribué à une morsure d'aspic, a marqué la fin de l'ère pharaonique en Égypte et l'intégration du pays en tant que province dans l'Empire romain sous [[Auguste]], le successeur de [[Jules César]].
-
-###### Archives questions
-
-Quelle célèbre reine d'Égypte, décrite comme ayant inspiré des générations par son charisme et son intelligence, est née en [[-69 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,7 +40,3 @@ Au sud, les impressionnantes montagnes des [[Alpes]] forment une barrière natur
 Une particularité étonnante de [[l'Allemagne]] est qu'elle possède le plus grand lac souterrain d'Europe, le [[lac de Wurtemberg]], découvert officiellement en 1969, une information souvent méconnue du grand public.
 
 En 2015, [[l'Allemagne]] comptait 80,97 millions d'habitants, en faisant le pays le plus peuplé de l'Union Européenne à cette époque.
-
-###### Archives questions
-
-En 2013, dans quel championnat un but de [[Stefan Kiessling]] inscrit de la tête fut-il validé alors que le ballon était entré par un trou dans le petit filet ? <!-- cm003 archivée 2026-11-23 -->

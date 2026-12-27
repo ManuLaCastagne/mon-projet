@@ -44,9 +44,3 @@ Ce film a remporté trois [[Oscars]] en 1999, dont celui du Meilleur acteur pour
 Un fait étonnant à propos de ce long métrage est qu'il est inspiré, en partie, de l'histoire vraie de Rubino Romeo Salmonì, qui a survécu aux camps de concentration et partagé ses mémoires avec [[Roberto Benigni]]. 
 
 "La Vie est belle" a connu un immense succès critique et populaire, enregistrant une recette mondiale de plus de 229 millions de dollars, ce qui en fait l'un des films italiens les plus rentables de l'histoire du cinéma.
-
-###### Archives questions
-
-Quel film a remporté trois [[Oscars]] en 1999, dont celui du [[Meilleur acteur]] pour [[Roberto Benigni]], notamment pour sa performance touchante dans une œuvre située en temps de guerre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel chef-d'œuvre cinématographique, un père italien crée-t-il un monde imaginaire optimiste pour son fils afin de l'aider à supporter la vie dans un camp de concentration nazi pendant les années 1940 ? <!-- cm003 archivée 2026-11-23 -->

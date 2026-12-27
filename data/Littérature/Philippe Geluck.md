@@ -51,11 +51,3 @@ Avant de devenir un visage familier dans le monde de la bande dessinée, [[Geluc
 Un fait étonnant est qu'à ses débuts, [[Philippe Geluck]] s'est également illustré en tant que chroniqueur radio pour la station belge [[RTBF]] à partir de 1978, une expérience qui a enrichi son humour et sa créativité. 
 
 En 2014, il a établi un record en vendant une sculpture monumentale du [[Chat]] pour 200 000 €, soit la plus forte somme jamais atteinte par une œuvre tirée de sa création.
-
-###### Archives questions
-
-Quel artiste né à [[Bruxelles]] en 1954 est également connu pour avoir écrit des chroniques pour [[Le Soir]] et participé à l'émission de radio [[La semaine infernale]] sur [[RTBF]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessinateur belge, créateur de la série [[Le Chat]], a publié son premier album en 1986 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur et humoriste a conçu une sculpture monumentale de [[Le Chat]] pour le [[20e anniversaire]] du personnage en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

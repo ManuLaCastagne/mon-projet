@@ -37,9 +37,3 @@ Elle est principalement présente dans les régions tempérées de l'hémisphèr
 Dans certaines cultures, les nymphes de phrygane, protégées par leur étui de soie et de débris, symbolisent la métamorphose et l'adaptation. 
 
 Fait étonnant : les caddisflies, proches parents des phryganes, ont inspiré l'artiste [[Hubert Duprat]] pour ses sculptures utilisant des coquilles en or et pierres précieuses fabriquées par les larves elles-mêmes, une anecdote souvent mentionnée dans des quiz de culture générale.
-
-###### Archives questions
-
-Quel groupe d'insectes, apparenté aux papillons et dont les adultes ont des ailes recouvertes de minuscules écailles, correspond au nom scientifique de [[Trichoptera]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte, étudié par [[Jean-Henri Fabre]] au XIXème siècle pour son étonnante métamorphose, vit en milieux aquatiques avant de devenir adulte pour achever son cycle de vie sur la terre ferme ? <!-- cm003 archivée 2026-11-23 -->

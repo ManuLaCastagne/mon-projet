@@ -48,9 +48,3 @@ Créé en 1973, ce domaine impressionnant s'étend sur plus de 600 kilomètres d
 Un fait étonnant est que [[Val Thorens]], l’une des stations des Trois-Vallées, est la plus haute station de ski en Europe, culminant à environ 2 300 mètres d’altitude, ce qui lui permet d’offrir une longue saison de ski, souvent de novembre à mai.
 
 Pour les amoureux de records, sachez que le télésiège de [[Cime Caron]] à [[Val Thorens]], inauguré en 1982, est l'un des plus hauts et rapides du monde, capable de transporter 3 200 skieurs par heure jusqu'à une hauteur de 3 200 mètres.
-
-###### Archives questions
-
-Quelle est la plus grande station de ski interconnectée au monde, située dans les [[Alpes]] françaises, et qui a célébré ses 50 ans en 2023 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel domaine, ayant pour cadre les montagnes des [[Alpes]] françaises, a accueilli certaines épreuves des [[Jeux olympiques d'hiver]] de 1992 ? <!-- cm003 remplacée 2026-11-23 -->

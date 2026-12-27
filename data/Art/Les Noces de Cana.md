@@ -48,13 +48,3 @@ Ce tableau représente le célèbre banquet des [[Noces de Cana]] où [[Jésus]]
 Un fait étonnant peu connu est qu'après avoir été capturé par les troupes de [[Napoléon Bonaparte]] en 1797, le tableau a été découpé en plusieurs morceaux pour être transporté à Paris, une opération qui aurait pu le détruire à jamais. 
 
 Aujourd'hui, cette œuvre monumentale est exposée face à la [[Joconde]], formant l'une des confrontations artistiques les plus marquantes du musée.
-
-###### Archives questions
-
-Quelle toile de 1562 dans laquelle mon auteur s'est représenté en train de jouer de la viole, a été commandée par des bénédictins pour orner leur réfectoire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oeuvre montre 132 personnages attablés lors d'un repas de fête ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel tableau, commandé pour le [[réfectoire]] du [[couvent bénédictin]] de [[San Giorgio Maggiore]] à [[Venise]], est célèbre pour son utilisation de la [[perspective]], plaçant plus de 130 personnages dans une scène de banquet opulent ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chef-d'œuvre de [[Véronèse]], mesurant environ 6,77 mètres de haut sur 9,94 mètres de large, est actuellement exposé au [[Musée du Louvre]] après avoir été volé par [[Napoléon Bonaparte]] en 1797 lors de la [[Campagne d'Italie]] ? <!-- cm003 remplacée 2026-11-23 -->

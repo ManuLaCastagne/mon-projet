@@ -43,7 +43,3 @@ Quel documentaire produit par [[Bonne Pioche]] est distribué aux [[États-Unis]
 La narration est assurée par les célèbres voix de [[Romane Bohringer]], [[Charles Berling]], et [[Jules Sitruk]] dans sa version française, ajoutant une dimension émotive à l'expérience visuelle.
 
 [[Émilie Simon]] a composé la bande originale du film, qui a été acclamée et a contribué à l'atmosphère immersive et poétique du documentaire.
-
-###### Archives questions
-
-Quel documentaire produit par [[Bonne Pioche]] a été distribué par [[Warner Independent Pictures]] aux [[États-Unis]], transformant un sujet animalier en succès international ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Elle a été inaugurée en 1983 et est réputée pour ses paysages à couper le 
 Un fait étonnant à propos de Val-Fréjus est qu’elle possède l’une des plus longues pistes de luge sur rail des [[Alpes]], dénommée la "Verney Express", mesurant 2,4 kilomètres. 
 
 À proximité, se trouvent les charmants villages de [[Modane]] et [[Bramans]], qui ajoutent une dimension culturelle et historique à la beauté naturelle de la région.
-
-###### Archives questions
-
-Quel lieu, situé entre [[Modane]] et [[Bramans]], a vu l'implémentation d'un modèle unique de remonte-pente à [[tapis roulant]] en début de saison 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle station de sports d'hiver, nichée dans la [[Maurienne]], est réputée pour son tunnel de [[lingettes]] innovant ouvert au public en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle station de ski des [[Alpes françaises]] a été inauguré son domaine skiable en 1983 ? <!-- cm003 remplacée 2026-11-23 -->

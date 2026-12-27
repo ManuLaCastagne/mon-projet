@@ -47,7 +47,3 @@ Avant d'épouser Napoléon, elle avait été mariée en 1779 à [[Alexandre de B
 Un fait peu connu est que Joséphine, passionnée de botanique, a introduit les roses en vogue à la [[Malmaison]], et contribué à la création d'une rose spécifique : la "Souvenir de la Malmaison". 
 
 Bien que son mariage avec Napoléon ait été dissous en 1809 en raison de son incapacité à produire un héritier, elle est restée en bons termes avec lui et a continué à être respectée en tant qu'impératrice douairière jusqu'à sa mort en 1814.
-
-###### Archives questions
-
-Quel personnage [[historique]], née en [[Martinique]], est devenue impératrice des [[Français]] après avoir épousé [[Napoléon Bonaparte]] en [[1796]] ? <!-- cm003 remplacée 2026-11-23 -->

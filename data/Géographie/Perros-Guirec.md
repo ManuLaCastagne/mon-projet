@@ -47,11 +47,3 @@ Un fait étonnant : en 1912, [[Perros-Guirec]] a vu le débarquement des premiè
 La ville abrite également l'[[Archipel des Sept-Îles]], l'une des plus importantes réserves ornithologiques de France, où chaque année, plus de 20 000 couples d'oiseaux viennent nidifier. 
 
 En vous promenant sur le Sentier des Douaniers, long de 13 kilomètres, vous pourrez admirer les impressionnantes sculptures de granit, formées par l'érosion au fil des siècles.
-
-###### Archives questions
-
-Dans quelle ville se trouve la célèbre plage de [[Trestraou]], connue pour ses magnifiques formations rocheuses appelées [[Les Sept Îles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ville abrite l'[[Archipel des Sept-Îles]] réputé pour ses impressionnantes colonies d'oiseaux marins protégés depuis 1912 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune française, située dans le département des [[Côtes-d'Armor]], est célèbre pour ses rochers de granit rose et ses paysages côtiers exceptionnels ? <!-- cm003 remplacée 2026-11-23 -->

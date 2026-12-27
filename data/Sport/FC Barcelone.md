@@ -42,9 +42,3 @@ Le club catalan est connu pour son célèbre stade, le [[Camp Nou]], qui a ouver
 Un fait étonnant et peu connu est qu'en [[2009]], le [[FC Barcelone]] est devenu le premier club de l'histoire à remporter six trophées majeurs en une seule année, incluant la Ligue des Champions et le championnat espagnol. 
 
 Un des joueurs emblématiques du club, [[Lionel Messi]], a marqué un record de 91 buts en [[2012]], établissant un record mondial pour le plus grand nombre de buts inscrits en une année civile.
-
-###### Archives questions
-
-Quel club a subi une remontée historique en [[Ligue des champions de l'UEFA]] au cours de laquelle ils ont perdu [[4-0]] au match aller contre le [[Paris Saint-Germain]] avant de gagner [[6-1]] au match retour en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club de football a été le premier à atteindre la somme de dix [[Supercoupes d'Espagne]] remportées, un exploit réalisé en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->

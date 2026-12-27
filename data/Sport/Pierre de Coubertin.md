@@ -49,11 +49,3 @@ Fait étonnant, il a d'abord envisagé d'introduire une compétition artistique 
 Bien qu'il ait impulsé la renaissance des Jeux olympiques modernes inaugurés à [[Athènes]] en 1896, un aspect méconnu est qu'il a également participé sous un pseudonyme à une compétition d'art de ces mêmes Jeux, remportant une médaille d'or en littérature en 1912 sous le nom de plume [[Georges Hohrod]] et [[Martin Eschbach]]. 
 
 Son engagement pour l'éducation physique et la paix internationale a laissé une empreinte durable, faisant de lui une figure centrale du sport mondial jusqu'à sa mort en 1937.
-
-###### Archives questions
-
-En quelle année [[Pierre de Coubertin]] a-t-il fondé le [[Comité international olympique]], jetant ainsi les bases des [[Jeux olympiques modernes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel éducateur et historien français a proposé la devise "Citius, Altius, Fortius" en 1894, devenant ainsi une figure centrale dans le renouveau des [[Jeux olympiques]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur des célèbres lignes "L'important dans la vie n'est pas le triomphe mais le combat" liées à l'esprit olympique ? <!-- cm003 remplacée 2026-11-23 -->

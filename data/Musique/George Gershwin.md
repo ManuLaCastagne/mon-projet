@@ -51,9 +51,3 @@ Il est particulièrement connu pour son œuvre "[[Rhapsody in Blue]]", créée e
 Un fait étonnant à propos de [[George Gershwin]] est qu'en 1928, lors d'un voyage en Europe, il s'est lié d'amitié avec le compositeur [[Maurice Ravel]], qui a été tellement impressionné par son talent qu'il a refusé de le prendre comme élève, de peur de nuire à sa créativité unique. 
 
 Malheureusement, [[George Gershwin]] est décédé prématurément d'une tumeur cérébrale à l'âge de 38 ans, le 11 juillet 1937, laissant derrière lui un héritage musical indélébile.
-
-###### Archives questions
-
-Quel compositeur est connu pour ses collaborations avec son frère [[Ira Gershwin]], ayant produit des œuvres emblématiques telles que [[An American in Paris]], créée en 1928, qui combine musique classique et jazz ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a composé l'opéra [[Porgy and Bess]], inspiré du roman de [[DuBose Heyward]], qui a été créé en 1935 et est considéré comme un chef-d'œuvre du théâtre musical américain ? <!-- cm003 remplacée 2026-11-23 -->

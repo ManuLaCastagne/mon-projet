@@ -32,7 +32,3 @@ Cette matière, parfois surnommée "pierre de lait", est étonnamment résistant
 Elle a connu son heure de gloire pendant l'[[Exposition Universelle]] de 1900 à [[Paris]], où elle a été présentée comme une avancée technologique majeure. 
 
 Cependant, avec l'arrivée de matériaux synthétiques comme le plexiglas ou le bakélite, son utilisation a progressivement décliné à partir des années 1940.
-
-###### Archives questions
-
-Quel plastique, autrefois populaire pour la fabrication de boutons et d'articles de mode au début du [[20ème siècle]], est écologiquement respectueux car biodégradable ? <!-- cm003 archivée 2026-11-23 -->

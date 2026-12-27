@@ -46,11 +46,3 @@ Elle est surtout connue pour ses sculptures grandeur nature appelées ''Nanas'',
 Un fait étonnant est que [[Niki de Saint-Phalle]] est la seule femme parmi les 12 artistes ayant collaboré à la création du jardin de sculptures, le [[Tarot Garden]] en [[Toscane]], un projet pharaonique débuté en 1979 qu'elle a entièrement financé grâce à la vente de parfums qu'elle a créés. 
 
 Elle est décédée en 2002, laissant derrière elle un héritage artistique qui continue d'influencer et d'inspirer de nouvelles générations d'artistes.
-
-###### Archives questions
-
-Quel artiste féminine française a conçu la [[fontaine Stravinsky]] située près du [[Centre Pompidou]] à Paris en collaboration avec [[Jean Tinguely]] en 1983 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste est connue pour avoir été la seule femme de la sculpture géante appelée [[Le Cyclop]] à [[Milly-la-Forêt]], commencée en 1969 et terminée en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a transformé un ancien site de tir en [[Tir de Jarry]], où elle a tiré à la carabine sur des sacs de peinture qui éclatent pour créer des œuvres d'art, en 1961 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

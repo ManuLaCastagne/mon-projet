@@ -35,9 +35,3 @@ Quel archange l'[[Église catholique]] fête-t-elle le 29 septembre, avec Michel
 ###### Description
 
 L'[[Ange Gabriel]], nommé aussi Djibril dans la tradition islamique, est un ange messager clé dans plusieurs religions monothéistes, notamment le christianisme, l'islam et le judaïsme. Selon les apocryphes, il serait "né" dans la ville céleste imaginaire de [[Célestia]], un concept souvent mentionné dans les textes mystiques. Un fait étonnant est que Gabriel apparaît pour la première fois dans le Livre de Daniel, vers 165 avant J.-C., où il interprète les visions du prophète [[Daniel]], un rôle rarement mentionné dans les textes populaires. De plus, il est l'ange qui, selon la tradition chrétienne, annonce à [[Marie]] la naissance de [[Jésus]], événement célébré lors de l'Annonciation généralement fixée au 25 mars.
-
-###### Archives questions
-
-[[catholique]] le [[29 septembre]], partageant cette date avec [[Michel]] et [[Raphaël]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel archange est fêté par l'[[Église]] <!-- cm003 remplacée 2026-11-23 -->

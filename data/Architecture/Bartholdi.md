@@ -46,9 +46,3 @@ Peu de gens savent que Bartholdi avait initialement envisagé de créer une monu
 Avant de se consacrer à la statue américaine, il a également laissé sa marque en France avec l'impressionnante statue du [[Lion de Belfort]], achevée en 1880. 
 
 [[Bartholdi]] a déposé le brevet de la Statue de la Liberté aux États-Unis en 1879, soulignant son rôle non seulement d'artiste, mais aussi d'innovateur protégé par la propriété intellectuelle.
-
-###### Archives questions
-
-Quel architecte a collaboré avec l'ingénieur [[Gustave Eiffel]] pour réaliser la structure interne de la [[Statue de la Liberté]] en [[Paris]] avant de l'envoyer aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a réalisé en 1900 la statue monumentale du [[Lion de Belfort]], symbolisant la résistance française lors du siège de [[Belfort]] en 1870-1871 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -50,9 +50,3 @@ Né en 1899 à Leytonstone, [[Londres]], il a réalisé plus de 50 films, parmi 
 Hitchcock a souvent collaboré avec des acteurs de renom, dont [[James Stewart]] et [[Grace Kelly]], renforçant ainsi sa réputation de réalisateur visionnaire. 
 
 Son impact est tel que le style "hitchcockien" inspire encore aujourd'hui de nombreux cinéastes dans le monde entier.
-
-###### Archives questions
-
-Quel cinéaste reconnu pour ses films à suspense a réalisé un film en 1960 qui a causé un tournant révolutionnaire dans l'utilisation de la musique de film, notamment par sa collaboration avec le compositeur [[Bernard Herrmann]] sur "[[Psychose]]" ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le réalisateur qui a instauré la technique du [[caméo]] en apparaissant discrètement dans ses propres films, une tradition qui a commencé avec "[[The Lodger]]" en 1927 ? <!-- cm003 remplacée 2026-11-23 -->

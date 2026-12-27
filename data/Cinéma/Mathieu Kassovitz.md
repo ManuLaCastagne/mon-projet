@@ -51,18 +51,6 @@ Un fait étonnant est que Kassovitz a prêté sa voix pour doubler le personnage
 
 Cinéphiles et amateurs de quiz savent aussi que [[Mathieu Kassovitz]] a été nommé pour le meilleur acteur lors des [[César]] en 2009 pour son rôle dans le film "[[L'Ordre et la morale]]" qu'il a également réalisé.
 
-###### Archives questions
-
-Quel réalisateur a remporté le [[César du meilleur film]] et de la [[meilleure première œuvre]] avec le film "[[La Haine]]" en [[1996]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur incarne le personnage de [[Nino Quincampoix]] dans le film "[[Le Fabuleux Destin d'Amélie Poulain]]" réalisé par [[Jean-Pierre Jeunet]] en [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a fondé en [[2000]] la société de production [[MNP Entreprise]], initialement pour réaliser des courts-métrages de [[parcours]] et de sports extrêmes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a remporté le [[César du meilleur film]] pour "[[La Haine]]" en 1996 ? <!-- fusion 2026-12-22 : reprise de « Matthieu Kassovitz », doublon -->
-
-Quel acteur incarne le personnage de [[Nino Quincampoix]] dans le film "[[Le Fabuleux Destin d'Amélie Poulain]]" sorti en 2001 ? <!-- fusion 2026-12-22 : reprise de « Matthieu Kassovitz », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Matthieu Kassovitz » -->

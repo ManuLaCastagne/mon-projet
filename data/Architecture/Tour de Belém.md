@@ -47,7 +47,3 @@ La [[Tour de Belém]], située à [[Lisbonne]], au [[Portugal]], est un exemple 
 Un fait étonnant méconnu est que la tour abritait autrefois un rhinocéros, offert par le roi [[Manuel Ier]] au pape [[Léon X]] en 1515, ce qui en fit l'un des premiers rhinocéros vivants vus en Europe depuis l'époque romaine.
 
 La [[Tour de Belém]] est inscrite au patrimoine mondial de l'UNESCO depuis 1983 et reste un symbole important de l'héritage maritime du [[Portugal]].
-
-###### Archives questions
-
-Quel monument, situé à l'entrée du port de [[Lisbonne]], a initialement été érigé pour célébrer l'expédition victorieuse de [[Vasco da Gama]] ? <!-- cm003 remplacée 2026-11-23 -->

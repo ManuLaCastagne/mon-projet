@@ -48,9 +48,3 @@ Il s'élève à une altitude de 104 mètres au-dessus du niveau de la mer et sa 
 Cet immense lac, fréquemment désigné comme la "mer hongroise", est entouré de charmants villages viticoles, notamment [[Badacsony]], connu pour ses [[Cépages|cépages]] uniques et ses paysages volcaniques. 
 
 Fait étonnant, le lac [[Balaton]] a accueilli les championnats du monde de natation en 1992, marquant l'histoire par ses eaux exceptionnellement chaudes pouvant atteindre jusqu'à 27 degrés Celsius durant l'été, une particularité unique pour un lac européen de cette taille.
-
-###### Archives questions
-
-En quelle année le lac [[Balaton]] est-il devenu un bassin hydrographique protégé, marquant un tournant dans la conservation de cet écosystème unique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lac, bordé par des paysages pittoresques et situé à environ 80 kilomètres au sud-ouest de [[Budapest]], est connu pour accueillir la régate du [[Blue Ribbon]] chaque année depuis 1934 ? <!-- cm003 remplacée 2026-11-23 -->

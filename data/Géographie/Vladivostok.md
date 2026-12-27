@@ -50,9 +50,3 @@ Entourée par les collines de la chaîne de [[Sikhote-Aline]], elle est le centr
 Un fait étonnant est que Vladivostok possède le pont record [[Russky Bridge]], qui a été inauguré en 2012 et détient le titre du plus long pont à haubans de portée principale au monde, atteignant 1 104 mètres. 
 
 En plus de son importance économique, Vladivostok a accueilli le fameux [[Sommet de l'APEC]] en 2012, soulignant son statut de porte d'entrée stratégique de la [[Russie]] vers l'Asie-Pacifique.
-
-###### Archives questions
-
-Quelle ville de [[Russie]] se trouve au terminus du [[Transsibérien]], un des chemins de fer les plus longs du monde, reliant [[Moscou]] à son extrémité est ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, fondée en 1860, est le plus grand port de la [[Russie]] sur la côte du [[Pacifique]] ? <!-- cm003 remplacée 2026-11-23 -->

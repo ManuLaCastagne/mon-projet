@@ -44,7 +44,3 @@ Un fait étonnant : en [[1986]], [[Grete Waitz]] de [[Oslo]], a établi son neuv
 En 2014, le marathon a vu le plus grand nombre de participants terminer la course, avec 50 266 finishers, un record mondial à cette époque. 
 
 Que vous soyez passionné de sport ou amateur de culture générale, le [[Marathon de New York]] est un incontournable pour ses histoires mémorables et ses records impressionnants.
-
-###### Archives questions
-
-Lors de quelle compétition [[Fred Lebow]] et [[Grete Waitz]] ont-ils couru ensemble en [[1992]] pour célébrer le 25e anniversaire de l'événement ? <!-- cm003 archivée 2026-11-23 -->

@@ -40,11 +40,3 @@ Quel fleuve du Mexique méridional forme avec le río Grijalva un vaste delta ma
 Le [[Rio Usumacinta]] est l'un des fleuves les plus impressionnants d'Amérique centrale, formant une partie de la frontière naturelle entre le [[Mexique]] et le [[Guatemala]]. Il prend sa source dans les montagnes de la [[Sierra de los Cuchumatanes]] au [[Guatemala]] et traverse des sites anciens, imprégnés de l'histoire des [[Mayas]], avant de se jeter dans le [[Golfe du Mexique]]. 
 
 Fait étonnant, le [[Rio Usumacinta]] détient le record du débit moyen le plus élevé d'Amérique centrale, avec une moyenne de 4 725 m³/s, un chiffre qui rivalise avec certains grands fleuves mondiaux. La ville de naissance du fleuve, [[Huehuetenango]], au [[Guatemala]], est réputée pour sa riche histoire et sa proximité avec les vestiges maya de [[Zaculeu]], offrant aux visiteurs un aperçu fascinant du passé précolombien de la région.
-
-###### Archives questions
-
-Quel cours d'eau est connu pour traverser la réserve de biosphère [[Montes Azules]], une région protégée depuis 1978 pour préserver la biodiversité exceptionnelle de [[Chiapas]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve forme une partie de la frontière entre le [[Mexique]] et le [[Guatemala]] et est le plus long d'Amérique centrale, s'étendant sur environ 1 000 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve d'Amérique centrale qui traverse des zones riches en vestiges [[maya]] a été une voie navigable cruciale pour le commerce et les déplacements durant l'époque précolombienne ? <!-- cm003 remplacée 2026-11-23 -->

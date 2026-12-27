@@ -46,9 +46,3 @@ Il est surtout célèbre pour son rôle dans la trilogie marseillaise de [[Marce
 Fait étonnant, [[Raimu]] est l'un des rares acteurs français dont l'éloge funèbre a été rédigé par le célèbre cinéaste américain [[Cinéma/Orson Welles]], qui a proclamé après la mort de Raimu en 1946 que c'était "le plus grand acteur du monde". 
 
 En 1929, il commence à filmer "Marius", le premier film parlant en extérieur en France, inaugurant ainsi une nouvelle ère du cinéma français.
-
-###### Archives questions
-
-Quel membre de la [[Comédie-Française]], reconnu pour son talent dans le théâtre et le cinéma durant les [[années 1930]], était de son vrai nom [[Jules Auguste Muraire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre acteur français, décédé subitement en [[1946]] d'une crise cardiaque à [[Neuilly-sur-Seine]], repose au cimetière de [[Toulon]] où une journée nationale de deuil fut organisée en son honneur ? <!-- cm003 remplacée 2026-11-23 -->

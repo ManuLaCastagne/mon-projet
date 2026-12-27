@@ -39,9 +39,3 @@ La [[Bataille des Dunes]] s'est déroulée le 14 juin [[1658]] près de [[Dunker
 Sous le commandement de [[Turenne]], les troupes françaises remportèrent une victoire décisive, facilitant ainsi la prise de [[Dunkerque]], une ville qui fut ensuite cédée à l'Angleterre.
 
 Un fait étonnant de cette bataille est la participation de l'infanterie anglaise aux côtés des Français dans un contexte post-guerre civile anglaise, ce qui constitue l'une des rares fois où les deux nations se sont alliées militairement pendant cette période.
-
-###### Archives questions
-
-Quelle bataille a marqué un tournant dans la [[Guerre des Faucheurs]] entre la France et l'[[Espagne]], facilitant la paix des [[Pyrénées]] en [[1659]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel affrontement décisif a permis à [[Louis XIV]] de s'emparer de [[Dunkerque]] et a impliqué le célèbre chef militaire français [[Turenne]] en [[1658]] ? <!-- cm003 remplacée 2026-11-23 -->

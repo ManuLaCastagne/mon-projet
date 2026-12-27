@@ -46,9 +46,3 @@ Avant de devenir célèbre en tant que représentant de la loi, Earp a égalemen
 Un fait étonnant sur [[Wyatt Earp]] est qu'il a également été consultant pour les films hollywoodiens sur le Far West dans les années 1920 et a même rencontré [[Charlie Chaplin]], ce qui montre son intérêt pour l'industrie du divertissement naissante. 
 
 Il est décédé à [[Los Angeles]] le 13 janvier 1929, mais son héritage a perduré au travers des nombreux livres, films et séries télévisées qui se sont inspirés de sa vie tumultueuse et pleine de rebondissements.
-
-###### Archives questions
-
-Quel célèbre marshal américain, connu pour sa participation à la célèbre fusillade d'[[OK Corral]] en [[1881]], a également été consultant pour des films d'[[Hollywood]] à la fin de sa vie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage emblématique du Far West, souvent vu comme un modèle d'intégrité, a assisté à la célèbre exposition universelle organisée à [[Chicago]] en [[1893]] ? <!-- cm003 remplacée 2026-11-23 -->

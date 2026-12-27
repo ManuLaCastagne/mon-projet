@@ -46,9 +46,3 @@ Ce manoir néocolonial est devenu un symbole emblématique de la culture pop et 
 Un fait étonnant est que Graceland a été inscrit au registre national des lieux historiques en 1991, une rareté pour une maison encore relativement récente à l'époque. 
 
 En 1982, seulement cinq ans après la mort d'Elvis, Graceland a ouvert ses portes au public, devenant ainsi l'un des premiers lieux liés à une célébrité à fonctionner comme une attraction touristique majeure.
-
-###### Archives questions
-
-Dans quelle résidence d'[[Elvis Presley]], située à [[Memphis]], [[Tennessee]], peut-on visiter depuis son ouverture au public en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, inscrit au [[National Register of Historic Places]] en 1991, est une des résidences privées les plus visitées aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->

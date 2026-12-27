@@ -50,9 +50,3 @@ Il est principalement reconnu pour son roman ''[[Vendredi ou les Limbes du Pacif
 Un fait étonnant à propos de Michel Tournier est qu'il a remporté le [[Prix Goncourt]] en 1970 pour son roman ''[[Le Roi des Aulnes]]'', devenant le lauréat le plus âgé de ce prestigieux prix à l'âge de 45 ans jusqu'à ce que [[Andréï Makine]] le remporte à 47 ans en 1995. 
 
 Avant de se tourner vers l'écriture, [[Michel Tournier]] a travaillé comme attaché de publicité chez [[Europe 1]], ce qui est un détail souvent méconnu de sa carrière.
-
-###### Archives questions
-
-Quel auteur français, connu pour revisiter des mythes classiques, a remporté le [[Grand Prix du roman de l'Académie française]] en 1967 pour son roman "Vendredi ou les Limbes du Pacifique" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel intellectuel, invité régulier de l'émission télévisée "Apostrophes" en 1983, a été reconnu pour sa capacité à mêler philosophie et récit avec des œuvres comme "Le Vent Paraclet" ? <!-- cm003 remplacée 2026-11-23 -->

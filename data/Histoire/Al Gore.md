@@ -47,7 +47,3 @@ Connu pour son engagement en faveur de l'environnement, il a remporté le [[Prix
 Candidat à l'élection présidentielle de [[2000]], où il a remporté le vote populaire, il a néanmoins perdu au [[Collège électoral]] face à [[George W. Bush]], une situation rarissime en politique électorale américaine. 
 
 Un fait étonnant le concernant est qu'il a été le premier ancien vice-président à remporter un [[Oscar]] en [[2007]] pour le documentaire "Une vérité qui dérange", soulignant sa capacité à se réinventer après sa carrière politique.
-
-###### Archives questions
-
-Quel auteur de [[livres politiques et environnementaux]], cofondateur de la chaîne [[Current TV]] en [[2005]], a remporté un [[Emmy Award]] pour sa contribution à ce média innovant ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -48,22 +48,6 @@ Fait étonnant, en 1907, [[Louis Blériot]] détenait également le record mondi
 
 En plus de ses exploits en vol, [[Blériot]] a contribué significativement à l'industrie aéronautique avec la création de sa propre entreprise, la [[Blériot Aéronautique]], influençant la fabrication d'avions pendant la [[Première Guerre mondiale]].
 
-###### Archives questions
-
-Quel pionnier de l'aviation française a reçu de nombreuses distinctions pour ses innovations, notamment après avoir utilisé un monomoteur [[Blériot XI]] pour traverser la [[Manche]] en [[28 juillet 1909]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel inventeur est connu pour avoir contribué de manière significative au développement de l'[[aviation]] et qui a remporté le prix [[Orteig]] pour sa traversée de la [[Manche]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre aviateur a remporté le prix du [[Daily Mail]] pour avoir accompli un vol historique au-dessus de la [[Manche]] en [[1909]] avec son [[Blériot XI]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pionnier de l'aviation a effectué la première traversée de la [[Manche]], reliant [[Calais]] à [[Douvres]], le 25 juillet [[1909]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui s'est associé un temps avec Gabriel Voisin pour construire des avions, et a réalisé son 1er exploit en volant à 20 m d'altitude sur un trajet de 14 km ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel industriel et aviateur a été le 1er à traverser la Manche en aéroplane en 1909 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pionnier de l'aviation a réussi la première traversée de la [[Manche]] en avion, de [[Calais]] à [[Douvres]], le 25 juillet 1909 ? <!-- fusion 2026-12-22 : reprise de « Louis Blériot », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Louis Blériot » -->

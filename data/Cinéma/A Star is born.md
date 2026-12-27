@@ -44,11 +44,3 @@ Le film [[A Star Is Born]] est sorti en 2018 sous la réalisation de [[Bradley C
 Ce remake est la troisième reprise du classique de [[William A. Wellman]], originalement sorti en 1937. [[Lady Gaga]], qui tient le rôle principal de [[Ally]], a reçu une nomination aux Oscars pour sa performance exceptionnelle et a remporté l'Oscar de la Meilleure Chanson Originale pour "[[Shallow]]". 
 
 Le duo entre [[Bradley Cooper]] et [[Lady Gaga]] a été salué pour sa chimie à l'écran, contribuant au succès commercial et critique du film.
-
-###### Archives questions
-
-Quel film réalisé en 2018 par [[Bradley Cooper]] avec [[Lady Gaga]] dans le rôle principal est inspiré d'un classique de [[Hollywood]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film fait le lien entre [[George Cukor]], [[Judy Garland]] et [[Bradley Cooper]], [[Lady Gaga]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1954, quel film de [[George Cukor]] avec [[Judy Garland]] raconte la chute d'un acteur de cinéma et l'ascension de la jeune fille dont il est amoureux ? <!-- cm003 remplacée 2026-11-23 -->

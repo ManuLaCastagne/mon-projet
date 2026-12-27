@@ -41,7 +41,3 @@ Transformée en génisse pour échapper à la jalousie d'[[Héra]], elle erra à
 Un fait peu connu est que son histoire a inspiré la découverte de la lune [[Io]], un satellite de [[Jupiter]], par [[Galilée]] en 1610, car elle partage son nom avec la déesse qui, selon la mythologie, traversait le ciel. 
 
 Les volcans de la lune Io, le plus notable étant [[Loki Patera]], sont parmi les plus actifs du système solaire, atteignant souvent des éruptions de laves à des hauteurs records.
-
-###### Archives questions
-
-Quelle figure de la [[mythologie grecque]] est à l'origine du allongement de ses errances qui, selon certains récits, ont conduit à la civilisation égyptienne, où elle fut vénérée sous le nom d'[[Isis]] ? <!-- cm003 remplacée 2026-11-23 -->

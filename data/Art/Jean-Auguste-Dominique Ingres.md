@@ -52,11 +52,3 @@ Son œuvre la plus emblématique, "La Grande Odalisque", réalisée en 1814, fai
 Un fait étonnant à son sujet est qu'en 1825, [[Ingres]] fut fait chevalier de la [[Légion d'Honneur]], soulignant la reconnaissance de son art en dépit des critiques qu'il avait pu recevoir pour certaines de ses distorsions anatomiques audacieuses.
 
 Il fut également directeur de l'Académie de France à [[Rome]] de 1835 à 1840, un poste prestigieux qui renforça son influence sur la peinture européenne.
-
-###### Archives questions
-
-Quel peintre français célèbre pour son œuvre "[[La Grande Odalisque]]" a été nommé directeur de l'[[Académie de France à Rome]] en 1835 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste né en 1780 dans la ville de [[Montauban]] a influencé le mouvement néoclassique par son portrait "[[Madame Moitessier]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel maître du dessin, dont les œuvres sont conservées au [[Musée du Louvre]], est connu pour sa rivalité avec [[Eugène Delacroix]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

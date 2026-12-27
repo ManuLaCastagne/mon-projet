@@ -42,7 +42,3 @@ Au début des années 1970, une famille aisée vit à Mexico dans le quartier Co
 Sofía est laissée par son époux. Les deux femmes, Cleo et [[Sofia]], vont alors s'entraider.
 
 [[Roma]] a été le premier film en langue espagnole à recevoir dix nominations aux [[Oscars]], marquant un jalon exceptionnel pour le cinéma mexicain. Un fait étonnant est que le film a remporté le [[Lion d'or]] à la [[Mostra de Venise]] avant même de sortir en salle, ce qui est relativement rare pour une production de [[Netflix]].
-
-###### Archives questions
-
-Quel film en noir et banc de 2018 raconte la vie d'une domestique indigène appelée Cleo qui va soutenir la femme du foyer [[Sofia]] après le départ de son mari Antonio dans les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->

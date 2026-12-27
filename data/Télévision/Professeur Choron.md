@@ -49,11 +49,3 @@ Il est principalement célèbre pour avoir cofondé en 1960 le magazine iconocla
 Fait étonnant, en plus de ses activités éditoriales, [[Professeur Choron]] a détenu pendant plusieurs années le record du monde de la plus grande consommation d'huîtres avalées en une heure, un exploit qui témoigne de son goût pour l'absurde et le défi. 
 
 En 1970, il a été au cœur d'une polémique majeure lorsque [[Hara-Kiri]] a été interdit par le gouvernement français, un événement qui a conduit à la naissance du légendaire [[Charlie Hebdo]] dans lequel il conserva une place prépondérante.
-
-###### Archives questions
-
-Quel animateur a créé l'émission de télévision humoristique [[Téléchat]] en [[1983]] avec [[Roland Topor]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a participé à l'élaboration du magazine télévisé [[Hara-Kiri Hebdo]], lancé en [[1969]] par son cofondateur [[François Cavanna]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre provocateur a été invité dans l'émission [[Nulle Part Ailleurs]] sur [[Canal+]] pour un sketch controversé en [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->

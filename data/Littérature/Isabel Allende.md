@@ -51,11 +51,3 @@ Connue pour ses récits imprégnés de réalisme magique, elle a percé dans le 
 Un fait étonnant est qu'elle est la nièce de [[Salvador Allende]], le président chilien déchu lors du coup d'État de 1973, un lien familial qui a profondément influencé son œuvre. 
 
 En 2003, elle est devenue la première autrice de langue espagnole à recevoir un prix honorifique de la [[American Academy of Arts and Letters]], soulignant son impact significatif sur la littérature mondiale.
-
-###### Archives questions
-
-Quelle écrivaine a quitté le [[Chili]] pour le [[Venezuela]] après le coup d'État militaire de 1973, et qui est considérée comme l'une des voix les plus influentes de la littérature latino-américaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle auteure chilienne a commencé à écrire son premier roman, La [[Case aux Esprits]], après avoir reçu une lettre annonçant la mort de son grand-père en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle romancière a publié, en 1982, un livre qui est devenu un best-seller mondial et qui explore les thèmes de l'amour et du destin à travers plusieurs générations d'une famille ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Né en 1386 à [[Florence (ville)]], il est particulièrement célèbre pour son
 Fait étonnant, [[Donatello]] est souvent crédité d'avoir créé le premier bas-relief en utilisant la technique du stiacciato, une méthode qui permet de créer une profondeur éblouissante avec seulement quelques millimètres d'épaisseur. 
 
 Il a également collaboré avec [[Filippo Brunelleschi]], notamment lors de son séjour à [[Rome]] au début du XVe siècle, ce qui a grandement enrichi son répertoire artistique et lui a permis de contribuer à l'essor de la perspective en sculpture.
-
-###### Archives questions
-
-Quel sculpteur florentin, né en 1386, est considéré comme un pionnier dans l'utilisation de la perspective en sculpture, influençant grandement l'art de la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sculpteur de la Renaissance a créé la première statue en bronze de [[David]] en taille réelle autour de 1440 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste est reconnu pour avoir innové l'usage du [[schiacciato]], une technique de bas-relief, dans ses œuvres au début du [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

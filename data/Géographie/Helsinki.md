@@ -42,11 +42,3 @@ Quelle ville voit construire entre 1748 et 1798 la forteresse maritime de Sveabo
 ###### Description
 
 [[Helsinki]], la capitale de la [[Finlande]], est située sur la côte sud du pays, face à la mer Baltique. Fondée en 1550 par le roi [[Gustave Ier de Suède]], la ville est devenue la capitale en 1812, remplaçant [[Turku]] à la suite de la conquête russe. Parmi ses monuments emblématiques, la [[Cathédrale luthérienne d'Helsinki]], achevée en 1852, est un chef-d'œuvre de l'architecture néoclassique conçu par [[Carl Ludvig Engel]]. Les îles de [[Suomenlinna]], une forteresse maritime classée au patrimoine mondial de l'[[UNESCO]], attirent également de nombreux visiteurs curieux d'explorer l'histoire militaire de la région.
-
-###### Archives questions
-
-Quelle ville a accueilli les {{[[Jeux Olympiques]] d'été de 1952}} qui ont marqué l'apparition des premières compétitions de football féminin en démonstration ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle capitale européenne, située sur la côte du golfe de [[Finlande]], peut-on admirer la célèbre [[Cathédrale luthérienne]] datant de 1852 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, reconnue pour ses innovations en design et élue [[Capitale mondiale du design]] en 2012, abrite le musée [[Designmuseo]] ? <!-- cm003 remplacée 2026-11-23 -->

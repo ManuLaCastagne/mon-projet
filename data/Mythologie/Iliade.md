@@ -46,7 +46,3 @@ Elle se concentre particulièrement sur la colère du héros [[Achille]], fils d
 Un fait étonnant est que [[L’Iliade]] se compose de plus de 15 600 vers, et malgré cette longueur, l’histoire entière se déroule sur une période de seulement quelques semaines pendant la dixième année de la guerre.
 
 Bien que souvent associée à une épopée guerrière, l'œuvre accorde aussi une grande importance aux relations humaines, aux honneurs et aux interventions divines des dieux de l’[[Olympe]] tels que [[Zeus]], [[Héra]] et [[Athéna]].
-
-###### Archives questions
-
-Quel texte célèbre évoque la présence du cheval de [[Troie]], bien que sa construction soit racontée de manière complète dans l'[[Odyssée]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

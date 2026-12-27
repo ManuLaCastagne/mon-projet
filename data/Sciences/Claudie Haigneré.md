@@ -49,11 +49,3 @@ En 1996, elle devient la [[première femme]] européenne à visiter la station s
 Peu connu, elle détient également le record impressionnant de 25 000 heures de vol cumulées dans divers aéronefs, ce qui témoigne d'une carrière remarquablement polyvalente. 
 
 En dehors de ses exploits spatiaux, [[Claudie Haigneré]] a aussi été ministre déléguée à la Recherche et aux Nouvelles Technologies en 2002.
-
-###### Archives questions
-
-Quel scientifique a intégré l’[[Agence spatiale européenne]] (ESA) en [[1999]], devenant ainsi la [[première femme]] française astronaute dans l'organisation ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel astronaute français a été la [[première femme]] européenne à commander une mission spatiale à bord de la Station spatiale internationale (ISS) en [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personne a effectué une mission à bord de la station orbitale [[Mir]] en [[1996]], devenant la première Européenne à y séjourner ? <!-- cm003 remplacée 2026-11-23 -->

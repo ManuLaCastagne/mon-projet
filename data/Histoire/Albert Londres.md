@@ -49,9 +49,3 @@ Il a conduit des reportages audacieux aux quatre coins du monde, dénonçant les
 Un fait étonnant à son sujet est que son reportage sur la condition des prostituées françaises en [[Argentine]] a conduit à la suite à des réformes sociales importantes dans le pays.
 
 Décédé tragiquement en 1932 à la suite d'un incendie sur le paquebot [[Georges Philippar]] en mer Rouge, [[Albert Londres]] a laissé derrière lui un héritage durable qui valorise la quête de la vérité et la protection des droits de l'homme.
-
-###### Archives questions
-
-Dans quel reportage publié en [[1928]], [[Albert Londres]] révèle-t-il les conditions inhumaines des forçats de [[Guyane]] dans "Au bagne" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de son reportage en [[1922]], quel écrivain journaliste a dénoncé les conditions de vie des lépreux dans la colonie de [[l'île-d'If]], ce qui a conduit à la fermeture de cette léproserie en [[1923]] ? <!-- cm003 remplacée 2026-11-23 -->

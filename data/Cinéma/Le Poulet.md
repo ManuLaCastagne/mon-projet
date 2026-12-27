@@ -66,14 +66,6 @@ Le scénario est signé Charles Nastat, la photographie Ghislain Cloquet et la m
 
 L'un des tout premiers films de Claude Berri, il lui vaut l'Oscar du meilleur court métrage en prises de vues réelles lors de la cérémonie de 1966.
 
-###### Archives questions
-
-Quel est le titre du court métrage de [[Claude Berri]], tourné en 1962, qui met en scène l'histoire d'un paysan essayant de protéger son unique volaille ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel mot désigne le film d'animation de 2000 réalisé par [[Peter Lord]] et [[Nick Park]] qui parle de volailles cherchant à s'échapper d'une ferme poulailler en [[Grande-Bretagne]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel plat est devenu célèbre dans un dialogue culte du film [[Les Tontons Flingueurs]] de 1963, réalisé par [[Georges Lautner]], où [[Lino Ventura]] mentionne un « masque de [...] » dans une scène avec [[Bernard Blier]] ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Le film d'animation [[Chicken Run]], réalisé par [[Peter Lord]] et [[Nick Park]], est sorti en 2000 et a marqué un tournant dans l'animation en pâte à modeler grâce à son humour et son style distinctif. <!-- cm034 corrigée 2026-11-25 -->

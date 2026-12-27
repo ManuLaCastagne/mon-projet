@@ -46,11 +46,3 @@ Inspiré de la ville de [[Marseille]], où se déroule l'intrigue, ce film plong
 Un fait étonnant à propos de "Borsalino" est que c'est l'un des rares films français de l'époque à avoir connu un rayonnement international aussi important, contribuant à établir [[Alain Delon]] comme un acteur de renommée mondiale. 
 
 Pour l'anecdote, le tournage a été marqué par une rivalité célèbre entre [[Jean-Paul Belmondo]] et [[Alain Delon]], qui ont cependant livré ensemble une performance mémorable.
-
-###### Archives questions
-
-Quel est le titre du film culte réalisé par [[Jacques Deray]] en [[1970]] qui met en scène [[Jean-Paul Belmondo]] et [[Alain Delon]] dans le rôle de gangsters de la ville de [[Marseille]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, produit par [[Alain Delon]] et sorti en [[1970]], est basé sur le roman [["The Bandits of Marseille"]] de [[Eugène Saccomano]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du film dont la musique a été composée par [[Claude Bolling]] en [[1970]] et qui porte le même nom qu’un célèbre chapeau ? <!-- cm003 remplacée 2026-11-23 -->

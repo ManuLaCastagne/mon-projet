@@ -33,7 +33,3 @@ Ces marques sont généralement bénignes et disparaissent d'elles-mêmes en que
 Historiquement, les vibices étaient parfois observées chez les personnes portant des vêtements très ajustés, tels que les corsets au XIXe siècle, illustrant la quête de beauté parfois au détriment du confort. 
 
 Dans le domaine médical, [[Jean-Martin Charcot]], célèbre neurologue français, a étudié de nombreux cas où des patients présentaient des marques cutanées, y compris des vibices, dans le cadre de ses recherches sur l'hystérie.
-
-###### Archives questions
-
-Quel est le terme médical utilisé pour une ecchymose linéaire, et pour décrire une sorte de lésion cutanée en relief résultant souvent d'une blessure ou d'une pression sur la peau ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

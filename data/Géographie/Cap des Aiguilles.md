@@ -52,9 +52,3 @@ C'est là que les eaux de l'[[océan Atlantique]] et de l'[[océan Indien]] se r
 Un fait étonnant est que, contrairement à la croyance populaire, le [[Cap des Aiguilles]] et non le [[cap de Bonne-Espérance]] est le point le plus au sud du continent africain depuis sa découverte par des navigateurs portugais en 1488.  
 
 Le nom "Aiguilles" provient de la position nord-sud quasi-droite du cap par rapport à l'axe nord-sud magnétique de la Terre, offrant peu d'écart en termes de déclinaison magnétique, ce qui a longtemps intrigué les navigateurs.
-
-###### Archives questions
-
-Quel lieu de convergence entre l'[[Océan Atlantique]] et l'[[Océan Indien]] est situé à environ 150 kilomètres au sud-est du [[cap de Bonne-Espérance]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cap sud-africain a été doublé pour la première fois par le navigateur portugais [[Bartolomeu Dias]] en 1488 ? <!-- cm003 remplacée 2026-11-23 -->

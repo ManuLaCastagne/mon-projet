@@ -31,7 +31,6 @@ culture_g_justification: "Journaliste culturel contemporain identifiable par plu
 revue_claude: 2026-12-10
 ---
 
-
 ![Image de Augustin Trapenard](https://upload.wikimedia.org/wikipedia/commons/f/fa/Augustin_Trapenard_2017.jpg)
 
 ###### Questions
@@ -47,11 +46,3 @@ Quel journaliste succède à [[Daphné Roulier]], en septembre 2016, à la prés
 Fait étonnant : en 2003, [[Augustin Trapenard]] a été finaliste du Concours général des lycées, une compétition académique renommée en [[France]], dans la catégorie langue et littérature anglaises, un exploit peu commun qui souligne son penchant marqué pour les lettres et les langues étrangères. 
 
 En 2022, il rejoint [[France Inter]] pour héberger la matinale culturelle "Boomerang", consolidant ainsi sa renommée en tant que voix influente et incontournable du paysage culturel français.
-
-###### Archives questions
-
-Quel ancien professeur de [[lettres]] et journaliste est devenu le présentateur emblématique de l'émission [[Boîte à questions]] sur [[Canal+]] de 2011 à 2020 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel journaliste et animateur français a succédé à [[Laurence Boccolini]] à la présentation de l'émission [[Le Grand Echiquier]] sur [[France 2]] en 2023 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a rejoint l'équipe de [[Canal+] en 2012 pour animer l'émission culturelle [[Le Cercle]] ? <!-- cm003 remplacée 2026-11-23 -->

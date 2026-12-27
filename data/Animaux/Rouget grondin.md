@@ -34,11 +34,3 @@ On le trouve principalement dans les eaux côtières de l'[[Atlantique Nord-Est]
 Ce poisson a une importance culturelle notable, surtout en [[Méditerranée]], où il est souvent apprécié pour sa chair délicate et utilisé dans des plats traditionnels comme la bouillabaisse.
 
 Fait étonnant : le Rouget grondin possède des nageoires pectorales transformées en "pattes" tactiles, lui permettant de "marcher" sur le fond marin, ce qui en fait un sujet de curiosité lors de quiz télévisés.
-
-###### Archives questions
-
-Quel poisson connu pour émettre des sons grâce à ses muscles et sa vessie natatoire a été étudié par [[Aristote]] dans l'[[Antiquité]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, souvent pêché en [[Méditerranée]], porte un nom ayant le même son qu'un appareil utilisé pour dessiner des courbes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel poisson a inspiré le nom de l'[[école de Paris]], un groupe artistique du début du [[XXe siècle]], grâce à sa couleur rougeâtre ? <!-- cm003 archivée 2026-11-23 -->

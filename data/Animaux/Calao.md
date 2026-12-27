@@ -38,11 +38,3 @@ Son nom scientifique est souvent du genre [[Buceros]] ou [[Tockus]], et on le tr
 Cet oiseau joue un rôle symbolique dans plusieurs cultures, notamment chez certaines tribus d'[[Afrique]] où il est vu comme un messager sacré reliant le ciel et la terre. 
 
 Fait étonnant : le [[Calao]] a un casque proéminent sur le bec, qui, bien qu'imposant, est incroyablement léger car constitué d'une structure de type frittée, semblable à l'intérieur d'une tranche de pain.
-
-###### Archives questions
-
-Quel oiseau est célèbre pour sa collaboration avec le [[mouchard de Nouvelle-Guinée]] pour repérer les ruches d'abeilles sauvages, facilitant ainsi l'accès au miel pour les deux espèces ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal est connu pour utiliser une partie creuse de son bec pour amplifier son cri, ce qui le rend particulièrement bruyant dans les forêts tropicales ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau, dont plusieurs espèces sont en danger critique d'extinction selon la [[Liste rouge de l'UICN]] en [[2023]], possède un bec massif souvent orné d'une excroissance osseuse appelée casque ? <!-- cm003 remplacée 2026-11-23 -->

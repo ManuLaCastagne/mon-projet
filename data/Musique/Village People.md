@@ -45,9 +45,3 @@ Il est composé de six membres, chacun incarnant un personnage unique, comme le 
 Un fait étonnant peu connu est que leur chanson [[Y.M.C.A.]] a été classée numéro un en France pendant six semaines consécutives en 1979, mais n'a jamais atteint la première place aux États-Unis, malgré sa popularité mondiale. 
 
 Le groupe continue d'avoir un impact culturel durable et a même reçu une étoile sur le [[Hollywood Walk of Fame]] en 2008, pour sa contribution significative à la musique et à la culture populaire.
-
-###### Archives questions
-
-Dans quel groupe iconique de [[disco]] créé en 1977 l'un des membres incarne-t-il un motard en tenue de cuir, incarnation devenue emblématique des [[LGBT]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a remporté un [[American Music Award]] en 1980 dans la catégorie du groupe pop/rock préféré, notamment grâce à leur hit "Y.M.C.A." ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,9 +48,3 @@ La capitale, [[Lomé]], est non seulement le plus grand port du pays, mais elle 
 Un fait étonnant peu connu est que le [[Mont Agou]], avec ses 986 mètres, détient le record du point culminant du Togo, une particularité qui en fait un site très prisé pour la randonnée. 
 
 Enfin, le [[Togo]] compte parmi les pays connaissant une biodiversité riche et variée, abritant de nombreuses aires protégées, comme le parc national de la [[Fazao-Malfakassa]], créé en 1975, qui est la plus grande réserve naturelle du pays.
-
-###### Archives questions
-
-Quelle nation possède une population qui parle principalement [[Ewe]] et [[Kabyé]], deux des principales langues dans ce pays d'[[Afrique de l'Ouest]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle république d'Afrique a pour capitale [[Lomé]], qui est située sur la côte du [[Golfe de Guinée]] et joue un rôle important dans son économie depuis son indépendance ? <!-- cm003 remplacée 2026-11-23 -->

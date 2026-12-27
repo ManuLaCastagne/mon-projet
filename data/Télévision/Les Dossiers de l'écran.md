@@ -50,11 +50,3 @@ Ce programme conjuguait la diffusion de films, souvent suivis d’un débat anim
 Un fait étonnant est qu'en 1981, l'émission a réussi l'exploit d'atteindre un pic de 8 millions de téléspectateurs, un record d'audience impressionnant pour une émission de ce genre à l'époque. 
 
 Créée par [[Armand Jammot]], l'émission reste un exemple de la capacité de la télévision à susciter le débat public, bien avant l'ère des réseaux sociaux.
-
-###### Archives questions
-
-En 1984, dans quelle émission à la suite du film "[[Le Choix des Armes]]" [[Armand Jammot]] reçoit-il [[Yves Montand]] comme unique invité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission a été créée par [[Armand Jammot]] et est célèbre pour son format combinant cinéma et débat en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a été diffusé le 6 avril [[1967]] pour la première fois sur l'[[ORTF]] et a marqué les esprits par ses discussions approfondies sur des thèmes de société ? <!-- cm003 remplacée 2026-11-23 -->

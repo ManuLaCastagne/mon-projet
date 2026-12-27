@@ -43,9 +43,3 @@ Ces Jeux se sont déroulés dans un contexte particulier, avec le boycott de plu
 L'emblématique [[Los Angeles Memorial Coliseum]] a été le cœur de ces jeux, accueillant aussi bien les cérémonies d'ouverture et de clôture que plusieurs compétitions. 
 
 Parmi les moments mémorables, on compte les exploits du gymnaste américain [[Peter Vidmar]] et les performances remarquables de l'athlète [[Carl Lewis]], qui a égalé les prouesses de [[Jesse Owens]] aux [[Jeux olympiques de Berlin 1936]] en remportant quatre médailles d'or.
-
-###### Archives questions
-
-Quel événement sportif a marqué le retour triomphal des [[États-Unis]] en tête du tableau des médailles après leur boycott des [[Jeux Olympiques de 1980]] à [[Moscou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville et en quelle année les [[Jeux olympiques]] ont-ils été les premiers à recevoir une cérémonie de clôture élaborée avec des effets spéciaux spectaculaires, y compris un homme volant à l'aide d'un [[jetpack]] ? <!-- cm003 remplacée 2026-11-23 -->

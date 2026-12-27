@@ -51,11 +51,3 @@ Elle s'étend sur environ un kilomètre du [[Vieux-Port]] jusqu'à l'église des
 Fait surprenant, au 19ème siècle, plus précisément en 1867, la Canebière a été le lieu choisi pour l'Exposition maritime internationale, illustrant l'importance de [[Marseille]] dans le commerce maritime mondial. 
 
 De plus, son nom provient du mot provençal "canebe", signifiant chanvre, car jadis on y trouvait de nombreux magasins vendant des cordages pour la marine.
-
-###### Archives questions
-
-Quelle célèbre avenue située à [[Marseille]] est souvent comparée aux [[Champs-Élysées]] de [[Paris]] pour son importance historique et culturelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Cette rue emblématique de [[Marseille]], inaugurée en 1666, tire son nom du mot provençal "cana" qui signifie "roseau". Quelle est cette avenue ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'avenue qui a été le cœur des célébrations de l'[[année 2013]], lorsque [[Marseille]] a été désignée [[Capitale européenne de la culture]] ? <!-- cm003 remplacée 2026-11-23 -->

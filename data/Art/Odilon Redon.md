@@ -52,11 +52,3 @@ Il est reconnu pour ses œuvres oniriques, telles que ses célèbres dessins au 
 Un fait étonnant à propos de [[Odilon Redon]] est qu'il a créé le plafond du Château de [[Gargilesse]] en 1902, qui est devenu un chef-d'œuvre largement étudié dans les écoles d'art. 
 
 [[Redon]] est mort à paris le 6 juillet 1916, laissant derrière lui une influence notable sur les artistes du surréalisme, notamment [[André Breton]] et [[Salvador Dalí]].
-
-###### Archives questions
-
-Quel artiste symboliste français, qui a créé [[Les Yeux Clos]] en 1890, est connu pour ses œuvres mystiques et oniriques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre et graveur de renom, ayant contribué à l'exposition fondatrice du groupe des [[Nabis]] en 1891, a également influencé le travail de [[Paul Gauguin]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, reconnu pour son utilisation novatrice du pastel, a vu en 1884 son œuvre [[Le Char d'Apollon]] critiquée pour son audace et son originalité ? <!-- cm003 remplacée 2026-11-23 -->

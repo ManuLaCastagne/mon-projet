@@ -46,7 +46,3 @@ Elle est surtout connue pour ses performances exceptionnelles aux [[Jeux olympiq
 Un fait étonnant à son sujet est qu'elle a initialement pris sa retraite de l'athlétisme en 1986 avant de revenir plus forte que jamais en 1987. 
 
 [[Florence Griffith-Joyner]] a également marqué les esprits par ses tenues audacieuses et colorées ainsi que ses ongles longs et extravagants, devenant une icône de style dans le sport.
-
-###### Archives questions
-
-Quel record a été battu par une athlète surnommée [[Flo-Jo]] lors des [[Jeux Olympiques]] de [[Séoul]], lui assurant une place dans l'histoire de l'athlétisme ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,11 +50,3 @@ Caruso a été l'un des premiers artistes à tirer parti des enregistrements mus
 Il est également connu pour avoir enregistré en 1907 une version du "Célèbre air de la fleur" extrait de [[Carmen (opéra)]] de [[Georges Bizet]], ce qui a contribué à sa renommée mondiale. 
 
 Fait étonnant, Caruso a réussi à enregistrer sa voix pour l'éternité malgré une menace de paralysie vocale due à un nodule sur ses cordes vocales, ce qui a renforcé sa légende et maintenu sa popularité bien après sa mort en 1921.
-
-###### Archives questions
-
-Quel artiste est connu pour avoir signé un contrat d'exclusivité avec la célèbre maison de disques [[Victor Talking Machine Company]] en 1904, lançant ainsi une série d'enregistrements révolutionnaires pour l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre ténor italien, né en 1873, est considéré comme le premier artiste de musique classique à avoir vendu un million de disques ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chanteur d'opéra, dont les enregistrements effectués au début du [[XXe siècle]] ont largement contribué à populariser le disque phonographique, est décédé en 1921 ? <!-- cm003 remplacée 2026-11-23 -->

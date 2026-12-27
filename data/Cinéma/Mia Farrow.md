@@ -49,11 +49,3 @@ Elle est également connue pour avoir été l'épouse du célèbre compositeur [
 Un fait étonnant à son sujet est qu'elle a été la première actrice américaine à être acceptée dans la troupe du [[Royal Shakespeare Company]] à [[Londres]], ce qui témoigne de son talent exceptionnel sur scène. 
 
 En plus de sa carrière cinématographique, [[Mia Farrow]] est une fervente militante humanitaire, étant engagée comme ambassadrice de bonne volonté pour l'[[UNICEF]] pendant de nombreuses années.
-
-###### Archives questions
-
-En 1991, quelle actrice principale du film "[[Alice]]", fut la [[muse]] de [[Woody Allen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1992, qui se sépare du réalisateur [[Woody Allen]], l'accusant de comportements inappropriés avec leur fille adoptive de sept ans, Dylan ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la femme d'un célèbre musicien [[Frank Sinatra]], qui inclut un mariage et un divorce entre 1966 et 1968 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

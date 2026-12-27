@@ -45,9 +45,3 @@ Elle est devenue un hymne de fête, souvent associée aux mouvements de danse en
 Le fait étonnant est qu'elle a été interprétée par le [[London Gay Men's Chorus]] lors de la cérémonie de clôture des [[Jeux olympiques]] de [[Londres]] en 2012, marquant ainsi un moment unique dans l'histoire des Jeux.
 
 Aujourd’hui encore, [[YMCA]] reste l'un des singles les plus vendus de tous les temps, continuant à être un élément incontournable de la culture pop mondiale.
-
-###### Archives questions
-
-Quel titre emblématique évoque les activités conviviales dans un gymnase communautaire, écrit par [[Victor Willis]], sorti en 1978 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel single des [[Village People]] a connu un succès mondial et est souvent jouée lors de mariages et d'événements sportifs depuis les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

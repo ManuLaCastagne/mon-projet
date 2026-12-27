@@ -44,9 +44,3 @@ Quel long-métrage, dont la bande originale réalisée par [[Yann Tiersen]] a re
 ###### Description
 
 [[Le Fabuleux Destin d'Amélie Poulain]] est un film emblématique du cinéma français, réalisé par [[Jean-Pierre Jeunet]] et sorti en 2001. Le rôle principal, [[Le Fabuleux Destin d'Amélie Poulain]], est magistralement interprété par [[Audrey Tautou]], une actrice alors peu connue qui a vu sa carrière décoller grâce à ce film. L'intrigue se déroule principalement dans le quartier de [[Montmartre]] à Paris, qui devient un personnage à part entière grâce à l'esthétique unique de Jeunet. La bande originale, composée par [[Yann Tiersen]], a également joué un rôle crucial dans le succès du film, contribuant à son ambiance poétique et rêveuse.
-
-###### Archives questions
-
-Quel personnage emblématique du cinéma français travaille dans un café de [[Montmartre]] et tente d'améliorer la vie des autres tout en se lançant dans une quête pour retrouver l'identité d'un ancien propriétaire d'un album photo perdu ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le film réalisé par [[Jean-Pierre Jeunet]] en 2001 qui a relancé la carrière de l'actrice [[Audrey Tautou]] et a été nommé pour cinq Oscars ? <!-- cm003 remplacée 2026-11-23 -->

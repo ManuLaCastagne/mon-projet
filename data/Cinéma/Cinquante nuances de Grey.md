@@ -45,11 +45,3 @@ Ce long-métrage met en scène [[Dakota Johnson]] et [[Jamie Dornan]] dans les r
 La bande originale, qui a également remporté un fort succès, inclut le titre "Love Me Like You Do" interprété par [[Ellie Goulding]], apportant une dimension musicale mémorable au film. 
 
 Avec une recette mondiale de plus de [[570 millions de dollars]], [[Cinquante nuances de Grey]] a également engendré deux suites directes, poursuivant l'histoire captivante d'Anastasia et Christian.
-
-###### Archives questions
-
-En 2015, quel film a été accompagné d'une bande sonore produite par [[Danny Elfman]] et comportant des artistes tels que [[The Weeknd]] et [[Ellie Goulding]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, tiré du roman d'[[E.L. James]], a réalisé plus de 570 millions de dollars au box-office mondial en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film controversé a été réalisé par [[Sam Taylor-Johnson]] et a suscité des discussions sur la représentation de la sexualité dans le cinéma moderne ? <!-- cm003 remplacée 2026-11-23 -->

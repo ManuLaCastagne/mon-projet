@@ -28,9 +28,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Pour [[Paul Fort]], où se trouve le bonheur ? <!-- source: tv -->
-
-###### Archives questions
-
-Pour [[Paul Faure]], où se trouve le bonheur ? <!-- source: tv --> <!-- cm071 corrigée : Paul Fort et non Paul Faure 2026-12-23 -->
-
-Question : Pour [[Paul Faure]], où se trouve le bonheur ? <!-- cm072 deplacer 2026-12-23 -->

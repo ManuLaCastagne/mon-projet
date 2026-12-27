@@ -36,7 +36,3 @@ Leur émission a été diffusée sur [[Antenne 2]] de 1990 à 1993, et se distin
 Un fait étonnant et peu connu est que leur sketch "Télémagouilles" a reçu la prestigieuse Rose d'Or au Festival de Montreux en 1991, une première pour un programme humoristique français. 
 
 En plus de la télévision, [[Les Inconnus]] ont également conquis le grand écran avec des films tels que "Les Trois Frères", qui a remporté le [[César]] de la meilleure première œuvre en 1996.
-
-###### Archives questions
-
-Quel groupe a remporté un [[César]] pour le film "[[Les Trois Frères]]" en [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->

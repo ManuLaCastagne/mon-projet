@@ -48,11 +48,3 @@ Elle est principalement connue pour abriter l'aéroport [[Paris-Le Bourget]], qu
 Un fait étonnant est qu'en 1927, [[Charles Lindbergh]] atterrit au Bourget après avoir réalisé le premier vol transatlantique sans escale de l'histoire, partant de [[New York]] et couvrant ainsi environ 5 800 kilomètres. 
 
 Aujourd'hui, cet aéroport est dédié aux salons aéronautiques, notamment le célèbre [[Salon international de l'aéronautique et de l'espace de Paris-Le Bourget]], qui est le plus ancien et l'un des plus importants au monde, ayant débuté en 1909.
-
-###### Archives questions
-
-Dans quelle commune des Hauts-de-Seine se trouve le [[Musée de l'Air et de l'Espace]], inauguré en 1919, associé à l'[[aéroport Paris-Le Bourget]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le premier aéroport commercial de [[Paris]], ouvert en 1919, portant le nom de la commune du [[Bourget]] où il est situé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement aéronautique majeur a eu lieu au [[Bourget]] depuis 1909, attirant des milliers de visiteurs et des innovations technologiques ? <!-- cm003 remplacée 2026-11-23 -->

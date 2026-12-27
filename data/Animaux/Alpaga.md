@@ -38,9 +38,3 @@ Il est connu pour sa laine douce et précieuse, utilisée depuis des siècles pa
 Un fait étonnant est que la laine d'alpaga a été déclarée une "fibre impériale" par les [[Incas]] en [[1438]], car elle était réservée exclusivement aux membres de la famille royale. 
 
 Fait rare, un alpaga adulte ne pèse généralement que 50 à 80 kg tout en mesurant environ 1 mètre au garrot, ce qui en fait l'un des petits camélidés domestiques, contrairement à leurs cousins, les [[Lamas]].
-
-###### Archives questions
-
-Quel animal est connu pour sa capacité à nager et a été domestiqué par les [[Incans]] comme source de laine il y a environ 6000 ans? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a vu sa popularité croître dans les années [[2020]] en [[Europe]] comme animal d'agrément en raison de sa nature douce et de sa capacité à être dressé pour les visites thérapeutiques? <!-- cm003 archivée 2026-11-23 -->

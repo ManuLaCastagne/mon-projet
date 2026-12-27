@@ -50,9 +50,3 @@ L'œuvre raconte l'enfance difficile de [[Jean Rezeau]], surnommé "Brasse-Bouil
 Fait intéressant, bien que le livre ait été rejeté par certains éditeurs, il devient rapidement un succès en librairie et est souvent considéré comme un déclencheur du succès de la trilogie comprenant également "La Mort du Petit Cheval" et "Le Cri de la Chouette".
 
 En 1960, moins de 15 ans après sa première publication, [[Vipère au poing]] est adapté pour la première fois à la télévision, marquant ainsi l'une des premières adaptations littéraires majeures à être diffusée sur le petit écran en France.
-
-###### Archives questions
-
-En 1948, quel livre semi-autobiographique relate les difficiles relations familiales de l'auteur dans un milieu bourgeois provincial en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage de [[Hervé Bazin]] le jeune protagoniste doit-il surmonter les sévices de sa mère sur fond de critiques de l'éducation française d'après-guerre ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

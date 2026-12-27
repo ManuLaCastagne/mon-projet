@@ -32,9 +32,3 @@ Le [[pélican]], nom vernaculaire désignant plusieurs espèces d'[[Oiseaux|oise
 Dans diverses cultures, le pélican symbolise la charité et le sacrifice, notamment en [[iconographie chrétienne]], où il est souvent associé au dévouement parental. 
 
 Fait étonnant : le pélican a une capacité impressionnante à retenir de grandes quantités d'eau dans la poche extensible située sous son bec, ce qui peut parfois inspirer des questions lors de quiz de jeux télévisés sur ses capacités de pêche.
-
-###### Archives questions
-
-Quel oiseau a joué un rôle dans la diffusion du [[delta]] légendaire de la région de [[Louisiane]] en [[1966]] avec l'initiative "Save Our Birds" ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal a inspiré le nom du jet privé "Grumman [[G-64]]" conçu en [[1947]] pour ses capacités amphibies ? <!-- cm003 archivée 2026-11-23 -->

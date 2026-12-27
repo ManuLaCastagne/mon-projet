@@ -34,7 +34,3 @@ La compagnie [[Zingaro]] est connue pour ses spectacles mêlant musique, danse e
 Le nom "Zingaro" signifie "gitan" en italien, ce qui reflète l'esprit nomade et libre de la troupe. 
 
 Au fil des décennies, [[Zingaro]] a acquis une renommée internationale et a influencé de nombreuses autres compagnies artistiques par son approche avant-gardiste de la mise en scène et de l'art équestre.
-
-###### Archives questions
-
-Quel est le nom associé aux spectacles qui ont révolutionné la mise en scène et l'esthétique de l'art équestre moderne en France ? <!-- cm003 archivée 2026-11-23 -->

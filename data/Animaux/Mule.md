@@ -38,9 +38,3 @@ Connue pour sa capacité à transporter de lourdes charges, la [[mule]] est éga
 Un fait étonnant est que la [[mule]] a un record de saut en hauteur, ayant atteint 1,47 mètre en 1997, un exploit réalisé par une mule nommée [[Smoky Joe]] en Californie, surprenant pour un animal souvent considéré comme têtu et peu agile. 
 
 Les [[mules]] sont généralement stériles en raison du nombre impair de chromosomes, mais des cas exceptionnels de fécondité ont été observés, notamment une naissance rare en Chine en 1984.
-
-###### Archives questions
-
-Quel animal a été célébré pour ses services durant la [[Seconde Guerre mondiale]], recevant une [[Dickin Medal]] en [[1943]] pour sa bravoure et son travail de signalisation en Italie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle espèce, mentionnée par [[Aristote]] dans ses travaux au IVe siècle avant J.-C., est utilisée historiquement pour le transport de marchandises en raison de sa robustesse ? <!-- cm003 remplacée 2026-11-23 -->

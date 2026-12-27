@@ -36,7 +36,3 @@ Ces animaux se rencontrent principalement dans les eaux froides de l'[[océan Au
 Devenu un symbole de la chaîne alimentaire marine, le krill est également pêché pour ses nutriments précieux, notamment ses huiles riches en [[oméga-3]].
 
 Fait étonnant : en 2019, la NASA a étudié le séquençage de l'ADN du krill à bord de la Station spatiale internationale, explorant ses capacités de résistance en milieux extrêmes.
-
-###### Archives questions
-
-Quel organisme marin a été reconnu par [[l'Organisation des Nations unies]] en [[2018]] pour son rôle crucial dans le stockage du [[carbone]] et la réduction du [[changement climatique]] ? <!-- cm003 archivée 2026-11-23 -->

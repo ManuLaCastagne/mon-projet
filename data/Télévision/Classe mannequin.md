@@ -43,9 +43,3 @@ Ce teen drama se déroule dans l'univers des agences de mannequins et suit les a
 Un fait étonnant est que [[Classe mannequin]] a été l'une des premières séries françaises à engager de nombreux acteurs inconnus qui sont devenus célèbres par la suite, comme [[Vanessa Demouy]] dans le rôle de Linda. 
 
 La série s'est achevée en [[1994]] mais a laissé un impact durable sur les séries télévisées en France, souvent considérée comme un précurseur des feuilletons actuels centrés sur la mode et le mannequinat.
-
-###### Archives questions
-
-Quel programme télévisé a révélé au grand public des acteurs comme [[Vanessa Demouy]], [[Nivek Coghill]] et [[Laurent Lafitte]] à partir de [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée se déroule principalement dans l'agence de mannequins [[Volland]] et met en scène les complications de la vie professionnelle et personnelle de jeunes modèles ? <!-- cm003 remplacée 2026-11-23 -->

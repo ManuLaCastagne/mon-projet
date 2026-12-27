@@ -49,11 +49,3 @@ Il a remporté l'[[Oscar du meilleur acteur]] en 2012 pour son rôle dans le fil
 Avant de devenir célèbre, il s'est d'abord fait connaître par ses sketches comiques sur le plateau de l'émission de télévision [[Un gars, une fille]] aux côtés d'[[Alexandra Lamy]] de 1999 à 2003. 
 
 En 2014, un hommage unique lui a été rendu lorsqu'une espèce de fougère fossile lui a été dédiée par des paléontologues qui l'ont nommée *Dujardinia*.
-
-###### Archives questions
-
-Quel acteur français est devenu le premier à remporter un [[Oscar]] du [[Meilleur acteur]] pour le film [[The Artist]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a joué le rôle principal dans le film [[OSS 117]] : [[Le Caire, nid d'espions]] sorti en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné [[Largo Winch]] dans l'album audio sorti en 1999 ? <!-- cm003 remplacée 2026-11-23 -->

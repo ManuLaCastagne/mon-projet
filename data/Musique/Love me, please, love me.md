@@ -45,9 +45,3 @@ Quel tube de l'été 1966, écrit par Polnareff et [[Frank Gérald]], est marqu�
 Un fait étonnant à propos de cette chanson est qu'elle a constitué un point central lors des concerts qu'il a dû annuler en 1972, année où il fut condamné en raison de ses démêlés avec le fisc français, un épisode trouble mais marquant de sa carrière. 
 
 "Love me, please, love me" a tellement fasciné les auditeurs qu'elle est souvent comparée, en termes de succès commercial, à l'impact durable d'autres tubes français des années 60 comme "Les Play-Boys" des [[Véronique Sanson]].
-
-###### Archives questions
-
-Quel titre a atteint la première place des hit-parades français après sa sortie et est interprété par [[Michel Polnareff]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre représente la célèbre chanson d'amour composée par [[Michel Polnareff]] et obtient un grand succès dans les années 1960? <!-- cm003 remplacée 2026-11-23 -->

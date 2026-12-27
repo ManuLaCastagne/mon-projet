@@ -6,7 +6,3 @@ culture_g_justification: "Fruit courant et réponse classique pour une question 
 ###### Questions
 
 Quel fruit à peau fine est issu d'un croisement entre la mandarine et l'orange ?
-
-###### Archives questions
-
-Question : Quel fruit à peau fine est issu d'un croisement entre la mandarine et l'orange ? <!-- cm072 deplacer 2026-12-23 -->

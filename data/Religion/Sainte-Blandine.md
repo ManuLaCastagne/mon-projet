@@ -41,7 +41,3 @@ Fervente croyante, elle a été persécutée en 177 sous le règne de l'empereur
 Un fait étonnant est que, malgré des tortures prolongées, incluant l'exposition aux bêtes sauvages, elle a survécu plus longtemps que quiconque lors des jeux de l'arène avant de finalement rendre son âme, faisant preuve d'une résilience extraordinaire. 
 
 Son martyre a laissé une empreinte durable dans l'histoire du christianisme, et elle est célébrée le 2 juin dans le calendrier liturgique.
-
-###### Archives questions
-
-Quel nom porte la basilique située à [[Lyon]], construite en 1853 et dédiée à une martyre chrétienne de la fin du IIe siècle ? <!-- cm003 archivée 2026-11-23 -->

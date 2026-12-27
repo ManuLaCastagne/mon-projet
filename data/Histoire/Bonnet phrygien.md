@@ -41,9 +41,3 @@ Cet accessoire trouve ses origines dans l'Antiquité, où il était porté par l
 Un fait peu connu est que le plus grand bonnet phrygien jamais réalisé mesure près de 21 mètres de haut et a été exposé dans la ville de [[Carhaix-Plouguer]] en 2008, lors du Festival des [[Vieilles Charrues]], établissant ainsi un record insolite. 
 
 Aujourd'hui, le bonnet phrygien continue d'être utilisé comme symbole républicain en France, apparaissant souvent sur les logos d'institutions publiques et lors d'événements historiques commémoratifs.
-
-###### Archives questions
-
-Quel est le nom du couvre-chef qui a été porté par les révolutionnaires pour représenter la liberté pendant la [[Révolution française]] et utilisé par la [[Marianne (journal)]], figure allégorique de la République française, dès [[1792]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le symbole de la liberté souvent associé aux libertés révolutionnaires françaises et utilisé sur les pièces de monnaie américaines de [[1793]] à [[1857]]? <!-- cm003 archivée 2026-11-23 -->

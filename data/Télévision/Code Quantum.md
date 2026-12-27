@@ -40,7 +40,3 @@ L'intrigue suit les aventures du Dr. [[Sam Beckett]], interprété par [[Scott B
 Un fait étonnant est que [[Code Quantum]] a obtenu une mention spéciale au [[Primetime Emmy Awards]] pour ses effets visuels en [[1989]], mettant en lumière le caractère innovant de la série à l'époque. 
 
 Peu de gens savent que la série a failli se voir accorder une véritable fin en [[1993]], mais faute de renouvellement, les mots "Dr. Beckett ne retourna jamais chez lui" ont conclu le dernier épisode, laissant les fans en suspens.
-
-###### Archives questions
-
-Quel [[série télévisée]] des années [[1980]] met en scène le personnage du [[docteur Sam Beckett]] voyageant dans le temps pour corriger des erreurs historiques ? <!-- cm003 remplacée 2026-11-23 -->

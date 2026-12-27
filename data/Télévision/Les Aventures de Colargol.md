@@ -49,13 +49,3 @@ Elle raconte les péripéties d'un ours en peluche qui rêve de chanter et de vo
 Un fait étonnant est que la série a été produite sous forme de marionnettes animées image par image, avec plus de 100 000 photographies utilisées pour réaliser les 53 épisodes, ce qui était un exploit technique pour l’époque. 
 
 La musique de [[Les Aventures de Colargol]] a été composée par le talentueux [[Mireille]] et interprétée par [[Gérard Calvi]], ajoutant une touche mélodique qui a marqué les esprits des jeunes téléspectateurs des années 70.
-
-###### Archives questions
-
-Personnage d'une série dont les aventures diffusées dès 1970 furent adaptées par Albert Barillé. Je suis un petit animal vivant dans la forêt de bois joli, je chante faux jusqu'à ce que… <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée a pour personnage principal un ours chanteur dont les aventures ont été diffusées pour la première fois en [[1974]] sur la chaîne française [[ORTF]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessin animé français-[[polonais]] réalisé avec des marionnettes a été vendu à l'étranger en [[1970]] sous le nom de "[[Barnaby]]" et "[[Jeremy, the Bear]]" ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel programme pour enfants créé en [[1967]] par [[Albert Barillé]] met en scène un ours qui rêve de devenir chanteur ? <!-- cm003 archivée 2026-11-23 -->

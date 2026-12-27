@@ -46,7 +46,3 @@ La musique de ce célèbre hymne a été composée par [[Pierre Degeyter]] en 18
 Un fait étonnant est que « [[L'Internationale]] » a été l’hymne national de l'[[Union des républiques socialistes soviétiques]] (URSS) de 1922 à 1944, avant d’être remplacé par l’actuel hymne russe. 
 
 Ce chant a été traduit en plusieurs centaines de langues à travers le monde, ce qui en fait l'un des hymnes les plus traduits de l'histoire.
-
-###### Archives questions
-
-Quel chant révolutionnaire, adopté comme hymne officiel de la [[Deuxième Internationale Socialiste]] lors de son congrès de [[1889]], fut par la suite utilisé dans de nombreux contextes politiques à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->

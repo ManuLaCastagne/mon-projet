@@ -50,9 +50,3 @@ Dans cette histoire, le protagoniste, un chien-loup nommé Croc-Blanc, parcourt 
 Fait étonnant : c'est l'une des rares œuvres littéraires de [[Jack London]] à être traduite et publiée en chinois avant 1912, révélant son attrait mondial même à l'époque. 
 
 Croc-Blanc a été adapté de nombreuses fois au cinéma et à la télévision, prouvant ainsi son statut de classique intemporel, notamment avec une version animée en 2018.
-
-###### Archives questions
-
-Dans quel livre [[Jack London]] décrit-il l'évolution d'un loup vers un chien domestique, publié pour la première fois en 1906 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage, adapté en film d'animation en 1991, le protagoniste, mi-loup mi-chien, navigue-t-il entre l'instinct sauvage et la domestication chez l'homme ? <!-- cm003 remplacée 2026-11-23 -->

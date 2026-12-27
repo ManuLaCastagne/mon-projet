@@ -37,11 +37,3 @@ Ce phénomène impressionnant se produit pendant les mois d'été, lorsque le So
 Un fait étonnant concernant le Soleil de minuit est qu'à [[Barrow]], en [[Alaska]], le Soleil ne se couche pas du tout pendant environ 82 jours consécutifs, créant une période constante de lumière du jour. 
 
 La première expédition scientifique documentant ce phénomène remonte à l'année [[1769]], menée par l’astronome [[Joseph Banks]] lors de son voyage avec le capitaine [[James Cook]] dans l'océan Pacifique.
-
-###### Archives questions
-
-Quel est le terme utilisé pour décrire le phénomène auquel on peut assister à [[Svalbard]], où le [[soleil]] ne se couche pas pendant plusieurs semaines, surtout entre avril et août ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel phénomène naturel se produit dans les régions proches du [[cercle polaire arctique]] pendant l'été, permettant au [[jour]] de se poursuivre pendant 24 heures ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment appelle-t-on l'événement qui permet à des endroits comme [[Nordkapp]] en [[Norvège]] de connaître une lumière constante du 12 mai au 29 juillet ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,7 +45,3 @@ Ce palais a été le siège de nombreuses institutions judiciaires françaises, 
 Un fait étonnant est que la [[Sainte-Chapelle]], un joyau de l'architecture gothique, fait partie intégrante du complexe judiciaire, ayant été édifiée en 1248 pour abriter les reliques de la [[Passion du Christ]].  
 
 En 1914, lors de la [[Première Guerre mondiale]], une partie du Palais de Justice fut mystérieusement incendiée, causant d'importants dommages aux archives judiciaires.
-
-###### Archives questions
-
-Quel édifice parisien abrite notamment la [[Cour de cassation]] et la [[cour d’appel de Paris]], tandis que le [[tribunal judiciaire de Paris]] a quitté l’île de la Cité en 2018 pour le nouveau [[Tribunal de Paris]] des [[Batignolles]] ? <!-- cm003 remplacée 2026-11-23 -->

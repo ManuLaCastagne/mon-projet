@@ -39,9 +39,3 @@ Bien qu'il soit le cousin du roi [[Louis XVI]], il a joué un rôle clé dans la
 Après avoir pris part aux événements révolutionnaires, [[Philippe d'Orléans]] devient président du Conseil exécutif provisoire en 1792, position qui témoigne de son implication dans la politique bien qu'il fasse finalement face à l'exécution par guillotine le 6 novembre 1793. 
 
 Fait peu connu, il fut le dernier membre de la famille royale française à occuper un rôle politique aussi important avant la montée en puissance de [[Napoléon Bonaparte]].
-
-###### Archives questions
-
-Quel allié des [[British Whigs]] a signé le traité de [[La Haye]] en [[1717]], consolidant une coalition européenne contre [[l'Espagne]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage notoire a été impliqué dans un complot visant à destituer [[Louis XIV]] en [[1670]] mais a finalement échappé aux répercussions ? <!-- cm003 archivée 2026-11-23 -->

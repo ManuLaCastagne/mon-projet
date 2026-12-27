@@ -39,7 +39,3 @@ Le combiné nordique est un sport d'hiver qui combine deux disciplines : le saut
 Un fait étonnant est que [[Norvège]], une nation dominante dans ce sport, a remporté la première médaille d'or olympique en combiné nordique en [[1948]], après l'interruption des Jeux due à la [[Seconde Guerre mondiale]]. 
 
 Le record du plus grand nombre de victoires en Coupe du Monde est détenu par [[Bjørn Dæhlie]], bien qu'il soit principalement un fondeur, illustrant la polyvalence parfois requise sur le circuit de ski nordique.
-
-###### Archives questions
-
-Quel sport, principalement dominé par des athlètes de pays nordiques, figure au programme des [[Championnats du monde de ski nordique]] depuis leur création en [[1925]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

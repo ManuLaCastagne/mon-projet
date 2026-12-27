@@ -45,9 +45,3 @@ Surnommé le "Héros des Deux Mondes", il a participé à divers conflits non se
 Un fait étonnant à propos de [[Garibaldi]] est qu'il a refusé à deux reprises un poste de commandement militaire offert par le Président [[Abraham Lincoln]] pendant la [[Guerre de Sécession]] américaine, car il souhaitait une déclaration d'abolition immédiate de l'esclavage. 
 
 Il est décédé sur l'île de [[Caprera]] le 2 juin 1882, et son héritage perdure grâce à ses exploits qui continuent d'inspirer des mouvements pour la liberté à travers le monde.
-
-###### Archives questions
-
-Quel leader révolutionnaire italien, après avoir joué un rôle clé dans l'unification de l'[[Italie]], a également été un citoyen d'honneur de la [[République d'Uruguay]] pour sa participation à la défense de [[Montevideo]] en [[1846]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel militaire et homme politique du XIXe siècle a été brièvement élu député de [[Nice]] en [[1870]], malgré le fait que sa ville natale ait été annexée par la France ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,7 +46,3 @@ Il est surtout connu pour avoir remporté la médaille d'or du 110 mètres haies
 Un fait étonnant à propos de [[Guy Drut]] est qu'il a également été titulaire du record de France du 110 mètres haies à plusieurs reprises durant sa carrière.
 
 Après sa carrière sportive, il s'est lancé en politique et a été élu député de [[Seine-et-Marne]] en 1986, avant de devenir ministre de la Jeunesse et des Sports en 1995.
-
-###### Archives questions
-
-Quel ancien sportif a été intégré au [[Panthéon de l'athlétisme]] avec un intronisé en l'an [[2022]], ayant brillé aux [[Jeux Olympiques]] des années [[1970]] ? <!-- cm003 archivée 2026-11-23 -->

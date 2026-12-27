@@ -48,7 +48,3 @@ Ce qui le distingue particulièrement est sa performance lors de la Coupe du Mon
 Il est également célèbre pour sa célébration mythique : après chaque but inscrit, il exécutait une danse endiablée près du poteau de corner, captivant les spectateurs du monde entier. 
 
 En 2004, [[Roger Milla]] a été désigné par [[Pelé]] dans la liste des 125 plus grands joueurs vivants, un hommage à son immense contribution au football mondial.
-
-###### Archives questions
-
-Quel est le joueur de football camerounais qui est devenu célèbre pour avoir marqué un but lors de la [[Coupe du Monde]] de [[FIFA]] en [[1990]] à l'âge de 38 ans, devenant ainsi le plus vieux buteur de la compétition à cette époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,7 +36,3 @@ Ce majestueux rapace habite principalement dans les montagnes des Alpes et des P
 En 1994, un programme de réintroduction du [[Gypaète barbu]] a été lancé avec succès dans les Alpes et les [[Cévennes]] pour tenter de restaurer ses populations en déclin. 
 
 Fait étonnant, ce vautour est le seul grand rapace connu capable de briser des os de grande taille en les lâchant de haut, une technique qu'il maîtrise avec une précision remarquable pour atteindre la moelle qui en constitue son mets principal.
-
-###### Archives questions
-
-Quel oiseau, souvent associé aux légendes de [[Prométhée]] dans la [[mythologie grecque]], a été longtemps menacé à cause des superstitions et est désormais une espèce protégée ? <!-- cm003 archivée 2026-11-23 -->

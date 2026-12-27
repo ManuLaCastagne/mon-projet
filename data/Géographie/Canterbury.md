@@ -51,11 +51,3 @@ En plus d'être un lieu de pèlerinage important au Moyen Âge, la ville est imm
 Un fait étonnant à propos de Canterbury est qu'elle abrite l'une des plus anciennes écoles en activité du monde, [[The King's School]], fondée en l'an 597. 
 
 Enfin, la ville joue un rôle crucial dans l'histoire religieuse de l'[[Angleterre]] puisque c'est ici que le [[Dôme de Saint Augustin]] a été envoyé pour convertir les Anglo-Saxons au christianisme en 597.
-
-###### Archives questions
-
-En quelle année la cathédrale de [[Canterbury]] est-elle inscrite au patrimoine mondial de l'[[UNESCO]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site situé à [[Canterbury]] est considéré comme le lieu où [[Thomas Becket]] a été assassiné en 1170 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pèlerinage médiéval, immortalisé par [[Geoffrey Chaucer]] dans les "Contes de [[Canterbury]]", était entrepris par des pèlerins à destination du [[sanctuaire de Thomas Becket]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ Un fait surprenant est que [[Henry VIII]], l'un des monarques les plus célèbre
 Le règne d'[[Elizabeth I]], sa fille, de 1558 à 1603, est souvent considéré comme un âge d'or de la culture anglaise, avec des figures emblématiques telles que [[William Shakespeare]] et [[Francis Drake]]. 
 
 Un record fascinant des [[Tudor]] est qu'[[Elizabeth I]] est restée célibataire tout au long de son règne, lui valant le surnom de "la reine vierge", alors qu'elle a gouverné seule pendant 45 ans, un exploit rare pour une période aussi instable de l'histoire.
-
-###### Archives questions
-
-Sous quel nom connaît-on la période de l'[[histoire anglaise]] marquée par le règne de [[Elisabeth Ire]], qui a duré de [[1558]] à [[1603]] ? <!-- cm003 archivée 2026-11-23 -->

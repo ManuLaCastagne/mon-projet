@@ -34,11 +34,3 @@ L'orphisme est un mouvement artistique du début du XXe siècle qui s'inspire de
 L'orphisme trouve son origine dans les théories coloristes de [[Paul Cézanne]] et de [[Georges Seurat]], mais il est aussi influencé par les expérimentations poétiques de [[Guillaume Apollinaire]], qui a d'ailleurs inventé le terme. 
 
 Bien que l'orphisme ait eu une existence éphémère, son impact a été significatif, influençant notamment le développement du futurisme et du cubisme.
-
-###### Archives questions
-
-Quel mouvement artistique du début du XXe siècle a été fondé par [[Robert Delaunay]] et se caractérise par l'utilisation de formes géométriques et de couleurs vives, souvent considéré comme une évolution du [[cubisme]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel courant spirituel de l'Antiquité grecque lié à [[Orphée]] met l'accent sur la purification de l'âme et l'idée de réincarnation, influençant des mouvements comme le [[pythagorisme]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle forme d'art dans le contexte de [[Blaise Cendrars]] et de [[Sonia Delaunay]] combine poésie, littérature et arts plastiques dans une vision synesthétique du monde au début du XXe siècle? <!-- cm003 remplacée 2026-11-23 -->

@@ -50,11 +50,3 @@ Né en 1848 à [[Paris]] et décédé en 1907, il est surtout connu pour son rom
 Un fait étonnant au sujet de [[Huysmans]] est qu'il a passé plus de 30 ans à travailler comme fonctionnaire au [[Ministère de l'Intérieur]] français, conciliant un travail administratif avec sa carrière d'écrivain. 
 
 En 1892, il a également rejoint le mouvement symboliste après s'être converti au catholicisme, un virage spirituel qui a inspiré ses œuvres ultérieures comme "[[Là-bas]]".
-
-###### Archives questions
-
-Quel auteur, connu pour son chef-d'œuvre [[À rebours]] publié en 1884, est considéré comme une figure centrale du mouvement littéraire du [[naturalisme français]] avant de virer au [[symbolisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, ayant adopté des pratiques spirituelles complexes après sa conversion au [[Catholicisme]] en 1892, a terminé sa carrière avec le roman [[Là-bas]] en 1891, abordant le sujet de la [[démonologie]] et de la [[sorcellerie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français, dont le premier roman fut [[Marthe, histoire d'une fille]] en 1876, est aussi reconnu pour sa contribution à la littérature [[décadente]] avec ses descriptions minutieuses et excentriques ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,11 +34,3 @@ Cet animal rusé et adaptable fait partie de la famille des [[Canidés]] et on l
 Dans de nombreuses cultures, le [[Renard]] est souvent symbolisé comme un personnage rusé et trompeur, apparaissant dans plusieurs fables et contes, tels que ceux de [[Jean de La Fontaine]] ou du folklore japonais avec le [[Kitsune]]. 
 
 Un fait étonnant à retenir est que le [[Renard]] peut détecter le champ magnétique terrestre, une capacité qui lui permet de chasser avec une grande précision, même sous une couche épaisse de neige.
-
-###### Archives questions
-
-Quelle espèce de renard est connue pour son adaptation urbaine et est souvent confondue avec le renard roux dans les zones périurbaines de [[France]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, également appelé renard, a été choisi en [[2013]] par le [[Conseil National de Protection de la Nature]] en [[France]] pour représenter la faune sauvage dans le cadre d'initiatives de sensibilisation ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle espèce animale porte un nom qui fait référence à sa capacité à survivre dans des écosystèmes variés, et qui est mentionnée dans des écrits de [[l'Antiquité romaine]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,9 +50,3 @@ Elle est surtout connue pour ses voyages en [[Afrique du Nord]], où elle a adop
 Fait étonnant, elle mourut tragiquement à l'âge de 27 ans en 1904, lors d'une inondation soudaine à [[Aïn Sefra]], une ville du [[Sahara]] algérien. 
 
 Sa vie tumultueuse et ses écrits ont fait de [[Eberhardt]] une figure fascinante et emblématique d'une époque où peu de femmes osaient s'aventurer dans des territoires aussi lointains et traditionnellement masculins.
-
-###### Archives questions
-
-Cette femme exploratrice, née en [[1877]] à [[Genève]], a adopté la culture nord-africaine, vécu sous un pseudonyme masculin, et est morte en [[1904]] à seulement 27 ans. Quelle est son nom ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'auteure ayant publié des écrits marquants sur l'[[Algérie française]], habillée en homme pour pouvoir voyager librement et décédée finalement dans une inondation à [[Aïn Sefra]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

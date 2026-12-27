@@ -27,7 +27,6 @@ culture_g_justification: "Opéra classique de Wagner, utile pour les liens entre
 revue_claude: 2026-12-19
 ---
 
-
 ![Image de Tannhauser](https://upload.wikimedia.org/wikipedia/commons/9/94/Tannh%C3%A4user_und_der_S%C3%A4ngerkrieg_auf_Wartburg_%28Richard_Wagner%29_-_LABW_-_Generallandesarchiv_Karlsruhe_57-3_Nr._8315.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/aa/Codex_Manesse_Tannh%C3%A4user.jpg -->
 
@@ -45,7 +44,3 @@ L'intrigue se déroule dans le cadre médiéval du [[Wartburg]], un château en 
 Fait peu connu, [[Richard Wagner]] a introduit dans [[Tannhäuser]] l'utilisation du trait orchestral appelé le "leitmotiv", qui deviendra une de ses signatures, afin d'illustrer musicalement les personnages et les idées, une innovation qui influencera fortement la musique classique et de film par la suite.
 
 Une production mémorable a eu lieu en 1861 à l'[[Opéra de Paris]], connue pour l'intervention houleuse de l'empereur [[Napoléon III]], car il a imposé un ballet au deuxième acte contre la volonté de [[Wagner]], ce qui a provoqué un tollé parmi le public mondain de l'époque.
-
-###### Archives questions
-
-Dans quelle œuvre musicale de [[Richard Wagner]] présentée pour la première fois au [[Royal Theatre]] de [[Dresde]] retrouve-t-on le personnage de [[Vénus]] liée au mythe de mon personnage principal ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

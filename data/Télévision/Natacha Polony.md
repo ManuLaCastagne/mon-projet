@@ -48,7 +48,3 @@ En [[2014]], elle marque un tournant dans sa carrière en rejoignant l'émission
 Un fait étonnant concernant [[Natacha Polony]], peu connu du grand public, est qu'elle a commencé sa carrière en tant qu'enseignante en lettres modernes avant de devenir rédactrice en chef du magazine «[[Marianne]]» en [[2018]], une trajectoire peu commune pour une personnalité de la télévision. 
 
 En plus de ses activités télévisuelles, elle est aussi auteure de plusieurs essais et ouvrages critiques, contribuant ainsi à son image de journaliste engagée et polyvalente.
-
-###### Archives questions
-
-Quel chroniqueuse a été lauréate du [[Prix Richelieu]] en [[2014]] pour sa défense de la langue française? <!-- cm003 remplacée 2026-11-23 -->

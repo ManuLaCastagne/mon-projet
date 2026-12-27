@@ -49,16 +49,6 @@ Quel réalisateur transpose en Afrique-Occidentale française le roman « 1275 �
 
 Il a marqué le cinéma avec des œuvres emblématiques telles que "[[Coup de torchon]]" sorti en 1981, une adaptation du roman de [[Jim Thompson]] qui a reçu une nomination à l'[[Oscar du meilleur film en langue étrangère]]. 
 
-
 Parmi ses nombreuses contributions au septième art, on compte le film "[[La Vie et rien d'autre]]" en 1989, qui a remporté le [[César du meilleur réalisateur]] la même année. 
 
-
 En 1995,  son film "[[L'Appât]]" a été couronné de l'[[Ours d'or]] au Festival du film de [[Berlin]], consolidant sa notoriété à l'échelle internationale.
-
-###### Archives questions
-
-Dans quel domaine [[Bertrand Tavernier]] a-t-il remporté le César du meilleur réalisateur en 1990 pour son film "La Vie et rien d'autre" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel grand prix du Festival de Cannes un film de [[Bertrand Tavernier]] a-t-il remporté en 1984 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel domaine [[Bertrand Tavernier]] s'est-il illustré en réalisant le film "Coup de Torchon" en 1981, qui est une adaptation du roman "Pop. 1280" de [[Jim Thompson]] ? <!-- cm003 remplacée 2026-11-23 -->

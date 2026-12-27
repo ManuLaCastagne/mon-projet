@@ -41,7 +41,3 @@ Cette confrontation opposa les troupes françaises aux forces ottomanes dirigée
 Fait étonnant : c'est l'une des rares batailles où [[Napoléon]] a utilisé de manière stratégique une charge de cavalerie pour surmonter une infériorité numérique notable, ce qui aboutit à une victoire décisive avec seulement 1 000 cavaliers pour repousser 18 000 soldats ottomans.
 
 Malgré leur nombre supérieur, les Ottomans ont subi une défaite cinglante avec plus de 10 000 pertes, ce qui marqua un tournant significatif dans la campagne et renforça temporairement la position française en Égypte.
-
-###### Archives questions
-
-Quel affrontement historique a vu [[Louis Charles Antoine Desaix]] et [[Jean-Baptiste Kléber]] s'illustrer aux côtés de [[Napoléon Bonaparte]] en 1799 sur le sol égyptien ? <!-- cm003 archivée 2026-11-23 -->

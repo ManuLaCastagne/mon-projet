@@ -45,9 +45,3 @@ Le morceau figure sur l'album [[Chimères]], qui consolidera la carrière intern
 Un fait étonnant à propos de [[Si j'étais un homme]] est qu'il a été spécialement commandé pour le deuxième album de la chanteuse après son succès initial au Québec, mais est devenu l'un des morceaux les plus célèbres de sa carrière en France, restant encore aujourd'hui un classique incontournable des années 80. 
 
 En 2021, la chanson a célébré son 40e anniversaire, témoignant de son influence durable sur la scène musicale francophone.
-
-###### Archives questions
-
-Quelle chanson de [[Diane Tell]] sortie en 1980 imagine une vie différente dans ses paroles en explorant des thèmes de genre ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel morceau de [[Diane Tell]], sorti au début des [[années 80]], l'artiste exprime-t-elle une pensée expérimentale sur les relations de pouvoir entre les sexes ? <!-- cm003 remplacée 2026-11-23 -->

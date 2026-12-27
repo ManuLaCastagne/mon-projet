@@ -42,7 +42,3 @@ En 1964, il remporte la prestigieuse [[Transat anglaise]], devenant ainsi le pre
 Fait surprenant, [[Éric Tabarly]] a contribué au développement des voiliers modernes en utilisant des matériaux innovants comme le sandwich balsa-polyester pour construire les célèbres [[Pen Duick]], ce qui a révolutionné la conception des voiliers de course. 
 
 Il a disparu en mer d'[[Irlande]] le 13 juin 1998, laissant derrière lui un héritage indélébile dans l'histoire de la navigation.
-
-###### Archives questions
-
-Quel pionnier de la voile moderne a été élu membre du prestigieux club [[Cercle de la Voile de Paris]], où il développa le fameux voilier [[Pen Duick]] en [[1965]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

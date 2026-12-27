@@ -28,7 +28,3 @@ Quel insecte fait partie de la famille des [[Dermestidae]] et est connu pour sa 
 ###### Description
 
 Le mot "Dermeste" fait référence à un genre d'[[Insectes|insectes]] de la famille des [[Dermestidae]], souvent connu pour les espèces qui se nourrissent de matières organiques séchées. Il peut être [[xylophage]]. On retrouve ces petits coléoptères dans presque toutes les régions du monde, où ils jouent un rôle essentiel dans le recyclage des matières animales. Le [[Muséum national d'histoire naturelle]] à [[Paris]] utilise même certaines espèces de dermestes pour nettoyer les ossements des squelettes en exposition. Fait amusant, les dermestes sont parfois aussi utilisés par les taxidermistes pour leur capacité à nettoyer minutieusement les restes de chair, une pratique qui remonte à plusieurs siècles.
-
-###### Archives questions
-
-Quel coléoptère, parfois considéré comme nuisible en raison de ses larves qui peuvent attaquer les produits textiles et alimentaires, est souvent recherché pour les collections entomologiques? <!-- cm003 archivée 2026-11-23 -->

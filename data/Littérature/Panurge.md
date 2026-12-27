@@ -45,11 +45,3 @@ Connu pour son esprit vif et ses ruses, Panurge est un compagnon fidèle de [[Pa
 Un fait étonnant concernant Panurge est sa célèbre hésitation quant à se marier ou non, ce qui en fait l’un des premiers personnages de la littérature à incarner le dilemme de la peur du mariage, une thématique universelle qui résonne encore aujourd'hui.
 
 Il est intéressant de noter que [[François Rabelais]] était également médecin et a utilisé ses connaissances pour enrichir ses personnages de détails anatomiques et médicaux qui étaient révolutionnaires pour l'époque.
-
-###### Archives questions
-
-Dans quel livre écrit en 1532 rencontre-t-on le personnage de [[Panurge]], compagnon du géant [[Gargantua]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman du XVIe siècle voit-on le personnage de [[Panurge]] envisager d'acheter une [[cloche de moutons]] pour prouver sa folie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage dans l'œuvre [[Gargantua et Pantagruel]] se distingue par son fameux débat sur le meilleur moyen de se débarrasser de ses dettes ? <!-- cm003 remplacée 2026-11-23 -->

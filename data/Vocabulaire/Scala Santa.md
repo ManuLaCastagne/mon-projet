@@ -36,7 +36,3 @@ Ce lieu sacré est un site important de pélerinage pour les chrétiens, qui mon
 La [[Scala Santa]] est située à proximité de la [[Basilique Saint-Jean-de-Latran]], l'une des quatre basiliques majeures de la ville. 
 
 D'après la tradition, l'escalier a été transporté de [[Jérusalem]] à Rome au IVe siècle par [[Sainte Hélène]], la mère de l'empereur [[Constantin le Grand]].
-
-###### Archives questions
-
-Quel escalier, que l'on peut escalader uniquement à genoux en signe de pénitence, se trouve à proximité de la basilique [[Saint-Jean-de-Latran]] [[Latran]] ? <!-- cm003 remplacée 2026-11-23 -->

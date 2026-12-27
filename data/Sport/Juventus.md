@@ -41,7 +41,3 @@ Fondé en [[1897]], le club a acquis le surnom de "La Vecchia Signora" et est de
 Un fait étonnant à propos de la [[Juventus]] est qu'elle a été le premier club à remporter tous les trophées de compétitions internationales organisées par l'Union des associations européennes de football (UEFA) et la Fédération internationale de football association (FIFA), un exploit atteint en [[1985]] après leur victoire en Coupe Intercontinentale. 
 
 La [[Juventus]] a une base de supporters massive et diversifiée, avec une popularité qui s'étend non seulement à travers l'[[Italie]] mais aussi dans le monde entier.
-
-###### Archives questions
-
-Quel club a remporté la [[Serie A]] pour la première fois en [[1950]] en Italie ? <!-- cm003 archivée 2026-11-23 -->

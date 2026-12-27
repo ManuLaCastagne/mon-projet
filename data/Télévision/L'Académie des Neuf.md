@@ -39,11 +39,3 @@ Quel jeu télévisé revient en 2015 sur [[NRJ 12]], animé par [[Benjamin Casta
 [[L'Académie des Neuf]] est un jeu télévisé français inspiré du format américain "[[Hollywood Squares]]", qui a été diffusé sur [[Antenne 2]] de 1982 à 1991. Le principe du jeu impliquait des célébrités répondant à des questions de culture générale, les candidats devant déterminer si elles disaient la vérité ou non pour marquer des points. 
 
 L'animateur le plus emblématique du show est sans conteste [[Jean-Pierre Foucault]], qui a dirigé l'émission lors de son lancement en 1982. Un fait étonnant peu connu est que "[[L'Académie des Neuf]]" a établi un record lors de son dernier épisode en 1991, réunissant sur le plateau pas moins de 36 personnalités célèbres pour clore l'émission en beauté.
-
-###### Archives questions
-
-Quel programme, animé par [[Jean-Pierre Foucault]] puis [[Philippe Risoli]], s'inspirait de l'émission américaine [[Hollywood Squares]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel jeu télévisé français diffusé de [[1982]] à [[1991]] mettait en scène une grille de 3x3 avec des célébrités répondant à des questions ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission de [[TF1]] permettait à des candidats de remporter des cadeaux grâce aux réponses des célébrités présentes sur le plateau ? <!-- cm003 remplacée 2026-11-23 -->

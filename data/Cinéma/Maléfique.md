@@ -39,11 +39,3 @@ Quel film de [[Robert Stromberg]] (2014) est le cinquième remake en prises de v
 ###### Description
 
 [[Maléfique]], sorti en 2014, est un film fantastique réalisé par [[Robert Stromberg]], mettant en vedette [[Angelina Jolie]] dans le rôle-titre. Ce long métrage revisite le classique conte de fées de [[La Belle au bois dormant]], en se focalisant sur l'histoire et les motivations du célèbre antagoniste. Le film se distingue par ses effets spéciaux saisissants et a reçu notamment une nomination aux Oscars pour les meilleurs costumes en 2015. La musique, composée par [[James Newton Howard]], ajoute une dimension épique aux visuels somptueux, contribuant ainsi au succès commercial du film avec des recettes mondiales dépassant les 758 millions de dollars.
-
-###### Archives questions
-
-Quel film de [[Disney]] sorti en 2014 voit [[Angelina Jolie]] incarner une version revisitée de la méchante de [[La Belle au bois dormant]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage fictif, joué par [[Angelina Jolie]], devient le centre d'une histoire redéfinissant le bien et le mal dans un film de 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage de [[Robert Stromberg]] retrouve-t-on une exploration du passé de la célèbre sorcière des contes, sorti dans les années 2010 ? <!-- cm003 remplacée 2026-11-23 -->

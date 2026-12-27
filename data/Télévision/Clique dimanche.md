@@ -43,11 +43,3 @@ Elle explore des sujets de société avec des invités variés, allant de célé
 Un fait étonnant sur [[Clique dimanche]] est qu’en [[2019]], l’émission a reçu le [[Média d’Avant-Garde]], une distinction soulignant son approche innovante et son impact dans l’évolution des émissions de talk-show en France. 
 
 Cette émission se distingue par son format à la fois informatif et divertissant, attirant un public large le dimanche après-midi.
-
-###### Archives questions
-
-Quel programme télévisé dominical, lancé en [[2016]], est présenté par [[Mouloud Achour]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission a célébré son 100e épisode en [[2018]] tout en restant un habitat d'expression pour les sujets alternatifs et cool ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel show dominical a été nommé dans la catégorie "Meilleur magazine culturel" aux [[International Emmy Awards]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

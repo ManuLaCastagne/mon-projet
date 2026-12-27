@@ -48,9 +48,3 @@ La célèbre forêt de [[Chantilly]], un espace boisé de plus de 6 300 hectares
 Le département est traversé par la rivière [[Oise]], sur laquelle naviguait jadis l'illustre écrivain [[Victor Hugo]] lors d'un voyage en 1835, marquant son admiration pour cette région pittoresque. 
 
 Fait étonnant, le [[Château de Pierrefonds]], restauré par [[Viollet-le-Duc]] au XIXe siècle, a été utilisé pour représenter le légendaire [[Camelot]] dans la série télévisée 'Merlin', le plaçant ainsi sur la carte mondiale des lieux de tournage emblématiques.
-
-###### Archives questions
-
-Quelle est le département où se trouve le château de [[Chantilly]], célèbre pour sa bibliothèque abritant les manuscrits des [[Très Riches Heures du duc de Berry]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département peut-on visiter la [[Cathédrale Saint-Pierre de Beauvais]], connue pour être la cathédrale gothique la plus haute du monde avec une hauteur de voûte atteignant 48 mètres ? <!-- cm003 remplacée 2026-11-23 -->

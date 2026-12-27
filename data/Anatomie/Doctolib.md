@@ -40,7 +40,3 @@ En 2020, [[Doctolib]] a joué un rôle crucial pendant la pandémie de COVID-19 
 Fait étonnant : en 2021, [[Doctolib]] a annoncé avoir dépassé les 60 millions d'utilisateurs, ce qui en fait l'une des plus grandes plateformes de soins de santé en ligne en Europe. 
 
 En plus de la prise de rendez-vous, [[Doctolib]] offre aussi des consultations en ligne, soutenant des milliers de professionnels de santé à travers le continent.
-
-###### Archives questions
-
-Quel acteur clé du secteur médical numérique en France a intégré la téléconsultation à son offre dès 2018, permettant aux patients de consulter des médecins à distance ? <!-- cm003 archivée 2026-11-23 -->

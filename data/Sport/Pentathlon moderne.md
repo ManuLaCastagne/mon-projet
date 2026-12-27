@@ -41,9 +41,3 @@ Composé de cinq disciplines (tir, escrime, natation, équitation et course à p
 Un fait étonnant sur le pentathlon moderne est qu'il s'agissait de l'un des rares sports créés spécifiquement pour les Jeux Olympiques, et [[Lars Hall]], un charpentier suédois, est devenu le premier champion olympique non militaire dans ce sport en [[1952]].
 
 Malgré le prestige des Jeux Olympiques, l'épreuve reste relativement méconnue du grand public, ce qui rend les compétitions mondiales moins médiatisées que celles des sports plus populaires.
-
-###### Archives questions
-
-Quel sport, introduit par le baron [[Pierre de Coubertin]] lors des [[Jeux olympiques modernes]] de [[1912]], combine des disciplines telles que l'escrime, la natation, l'équitation, le tir au pistolet et la course à pied ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle discipline olympique unique comprend depuis [[2000]] un événement combiné de [[tir]] et de [[course à pied]], en plus de l'[[escrime]], de l'[[équitation]] et de la [[natation]] ? <!-- cm003 remplacée 2026-11-23 -->

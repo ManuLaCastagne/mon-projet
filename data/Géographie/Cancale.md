@@ -48,11 +48,3 @@ Ce petit port de charme attire aussi les touristes pour ses paysages côtiers sp
 Fait étonnant, Cancale a été officiellement couronnée "Site Remarquable du Goût" en 1994, une distinction qui reconnaît l'excellence culinaire locale, la reliant ainsi à des traditions gastronomiques séculaires. 
 
 De plus, ce village est un excellent point de départ pour explorer le sentier de grande randonnée GR34, connu sous le nom de Sentier des Douaniers, qui offre environ 2 000 kilomètres de promenades le long du littoral breton.
-
-###### Archives questions
-
-Dans quelle ville française, connue pour ses huîtres renommées, [[Victor Hugo]] s'est-il rendu en 1836 et en a fait l'éloge dans ses écrits ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel port de la [[Baie du Mont-Saint-Michel]] est célèbre pour ses huîtres plates depuis l'époque des [[Romains]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune d'[[Ille-et-Vilaine]], mentionnée par [[Alexandre Dumas]] dans un de ses récits en 1857, est réputée pour ses paysages pittoresques et son animation portuaire ? <!-- cm003 remplacée 2026-11-23 -->

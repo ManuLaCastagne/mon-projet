@@ -42,7 +42,3 @@ L'[[Oracle de Delphes]], appelé [[Pythie]], était réputée pour ses prophéti
 Fait peu connu, [[Delphes]] accueillait tous les quatre ans les jeux pythiques, des compétitions artistiques et sportives qui étaient presque aussi prestigieuses que les [[Jeux Olympiques]].  
 
 Un fait étonnant est que l'autel sisoncégré en pierre omphalos aurait été, selon la légende, le nombril du monde ; ce mythe de l'omphalos a renforcé la renommée sacrée de [[Delphes]] pendant des siècles.
-
-###### Archives questions
-
-Quel site, depuis les alentours de [[1400 av. J.-C.]], a abrité le célèbre [[Sanctuaire d'Apollon]] et a été reconnu comme un lieu de pèlerinage important au sein du monde grec ? <!-- cm003 archivée 2026-11-23 -->

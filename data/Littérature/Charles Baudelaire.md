@@ -52,9 +52,3 @@ En plus de sa carrière littéraire, Baudelaire s'est également distingué par 
 Un fait étonnant et peu connu est que, malgré son image de poète maudit, [[Baudelaire]] a fait le voyage à l'[[île Maurice]] et à [[La Réunion]] en 1841, une expérience qui a inspiré plusieurs de ses poèmes en capturant l'exotisme des paysages tropicaux.
 
 En 1866, Baudelaire a subi un accident vasculaire cérébral à [[Bruxelles]], qui l’a laissé aphasique et a marqué le début de la fin pour lui, avant de s'éteindre en 1867 à l'âge de 46 ans.
-
-###### Archives questions
-
-Quelle personnalité de la littérature a été condamnée pour outrage aux mœurs publiques et à la morale religieuse à la suite de la publication de son ouvrage "[[Les Fleurs du mal]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain est reconnu pour avoir traduit les œuvres du célèbre auteur américain [[Edgar Allan Poe]] en français, contribuant ainsi à faire connaître Poe en [[Europe]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

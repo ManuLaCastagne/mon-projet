@@ -48,11 +48,3 @@ Il a remporté le titre mondial des poids mi-lourds en 1920, devenant ainsi le p
 En 1912, à seulement 18 ans, il établit un record en étant simultanément champion de France dans quatre catégories de poids différentes : poids plumes, poids légers, poids mi-moyens et poids moyens.
 
 Un fait étonnant concernant [[Georges Carpentier]] est sa carrière non seulement sur le ring, mais aussi dans le cinéma muet où il a joué dans quelques films durant les années 1920.
-
-###### Archives questions
-
-Quel champion français de boxe, né en 1894 à [[Lens]], a été décoré de la [[Croix de guerre 1914-1918]] pour ses actes de bravoure pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1921, quel boxeur français est devenu le premier champion du monde de boxe dans la catégorie des poids mi-lourds après avoir battu [[Battling Levinsky]] aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre boxeur français a combattu [[Jack Dempsey]] lors du premier match de boxe diffusé à la radio en direct, en 1921, à [[Jersey City]] ? <!-- cm003 remplacée 2026-11-23 -->

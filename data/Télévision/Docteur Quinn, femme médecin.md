@@ -46,9 +46,3 @@ Se déroulant dans les années 1860, la série suit les aventures de cette femme
 Un fait étonnant à propos de [[Docteur Quinn, femme médecin]] est qu'elle a été initialement pensée pour être un téléfilm unique mais, face à son succès, elle a donné naissance à six saisons et 149 épisodes. 
 
 Par ailleurs, [[Jane Seymour]] a remporté un [[Golden Globe Award]] en 1996 pour son interprétation de Michaela Quinn, consacrant ainsi la popularité et l'impact culturel de la série à cette époque.
-
-###### Archives questions
-
-Quel programme télévisé a marqué l'histoire en 1993 en présentant pour la première fois un personnage principal féminin médecin dans un [[Western]] américain diffusé sur [[CBS]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série, diffusée entre [[1993]] et [[1998]], met en scène [[Jane Seymour]] dans le rôle d'une femme médecin s'installant dans une petite ville du [[Colorado]] dans les années 1860 ? <!-- cm003 remplacée 2026-11-23 -->

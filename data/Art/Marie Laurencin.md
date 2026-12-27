@@ -52,11 +52,3 @@ Elle a eu une relation personnelle et créative avec le poète [[Guillaume Apoll
 Un fait étonnant est que [[Marie Laurencin]] a été l'une des rares femmes à exposer avec le groupe d'artistes du célèbre Salon des Indépendants à Paris dans les années 1910, ce qui était exceptionnel pour l'époque. 
 
 En 1925, elle est également devenue une figure influente dans le monde de la mode, collaborant avec le couturier [[Paul Poiret]] sur des motifs textiles, ce qui a renforcé sa renommée au-delà du domaine de l'art traditionnel.
-
-###### Archives questions
-
-[[Marie Laurencin]] a-t-elle été la seule femme à exposer avec le [[groupe cubiste de la Section d'Or]] en 1912 ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste est née à [[Paris]] en 1883 et a été influencée par des personnalités telles que [[Guillaume Apollinaire]] et [[Picasso]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre français a créé les décors et costumes pour le ballet [[Les Biches]] de [[Serge Diaghilev]] en 1924 ? <!-- cm003 remplacée 2026-11-23 -->

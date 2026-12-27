@@ -11,10 +11,6 @@ revue_claude: 2026-12-26
 
 Quelle chasseresse, ayant appris d'un oracle qu'elle ne pourrait échapper au mariage, épouse [[Hippoménès]], le seul à l'avoir battue à la course à pied? <!-- source: tv -->
 
-###### Archives questions
-
-Question : Quelle chasseresse, ayant appris d'un oracle qu'elle ne pourrait échapper au mariage, épouse [[Hippoménès]], le seul à l'avoir battue à la course à pied? <!-- cm072 deplacer 2026-12-23 -->
-
 ###### Archives en-tête
 
 questions (clé en double, texte identique à la première) <!-- cm101 doublon de clé YAML retiré 2026-12-26 -->

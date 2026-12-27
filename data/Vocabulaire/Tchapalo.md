@@ -33,9 +33,3 @@ Ce breuvage est souvent consommé lors de cérémonies et de rassemblements soci
 [[Abidjan]], la capitale économique de la Côte d'Ivoire, est notamment réputée pour la variété et la richesse des saveurs de son Tchapalo, qui rassemble régulièrement les amateurs locaux et les touristes curieux. 
 
 Une anecdote intéressante relate qu'il est fréquent dans certains villages de créer des compétitions amicales durant les festivals locaux, pour couronner le "meilleur Tchapalo", permettant ainsi de célébrer à la fois la tradition et l'innovation culinaire.
-
-###### Archives questions
-
-Quel est le nom donné à la bière de mil appréciée dans plusieurs pays ouest-africains, notamment en [[Burkina Faso]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel breuvage alcoolisé est souvent consommé lors des célébrations dans l'ouest de l'[[Afrique]] ? <!-- cm003 archivée 2026-11-23 -->

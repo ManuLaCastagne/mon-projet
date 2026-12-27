@@ -48,11 +48,3 @@ Né en 1788 à [[Londres]], il a laissé une empreinte indélébile en littérat
 Un fait étonnant, mais peu connu sur [[Lord Byron]], est qu'il était passionné par les animaux exotiques et possédait un ours apprivoisé alors qu'il étudiait à l'[[Université de Cambridge]], car les chiens étaient interdits dans les dortoirs.
 
 En dehors de sa carrière littéraire, il a également joué un rôle important dans l'[[indépendance grecque]], mourant en 1824 à Missolonghi après avoir soutenu activement la lutte contre l'Empire ottoman.
-
-###### Archives questions
-
-Quel poète britannique du début du XIXe siècle, image même de l'écrivain [[Romantique]], est l'auteur du "[[Siège de Corinthe]]" et de "[[Lara]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a publié "[[Le Pèlerinage de Childe Harold]]" en 1812 qui a popularisé le concept du héros byronien ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain s'est impliqué dans la lutte contre l'Empire Ottoman et a abouti à sa mort en 1824 à [[Missolonghi]] ? <!-- cm003 remplacée 2026-11-23 -->

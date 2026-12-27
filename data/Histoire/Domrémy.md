@@ -41,9 +41,3 @@ Ce lieu est célèbre pour être le berceau de la célèbre héroïne, dont le d
 Un fait étonnant est que [[Domrémy]] est aussi le seul village français à avoir reçu une dispense exceptionnelle pour son nom, en ajoutant le suffixe "la-Pucelle" en 1571, en hommage à [[Jeanne d'Arc]], un honneur rare témoignage de son importance historique. 
 
 De plus, la maison natale de [[Jeanne d'Arc]] à [[Domrémy]] est un site classé monument historique depuis 1840, ce qui en fait l'un des premiers sites protégés par cette classification en France.
-
-###### Archives questions
-
-Quel village, mentionné pour la première fois dans des documents écrits en [[1239]], est connu pour être le lieu de naissance d'une célèbre héroïne de la [[Guerre de Cent Ans]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel village situé en [[Vosges]], classé aux [[Monuments historiques]] depuis [[1840]], peut-on visiter la maison natale de [[Jeanne d'Arc]] ? <!-- cm003 remplacée 2026-11-23 -->

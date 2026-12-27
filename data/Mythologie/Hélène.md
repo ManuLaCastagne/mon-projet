@@ -42,9 +42,3 @@ Elle est l'épouse de [[Ménélas]], roi de [[Sparte]], mais elle est enlevée p
 Un fait étonnant et moins connu concernant Hélène est que, selon certains récits, elle n'aurait jamais mis les pieds à Troie : le poète [[Stésichore]], dans son poème "Palinodie", affirme qu'Hélène était en réalité en [[Géographie/Égypte]] pendant la guerre.  
   
 Ce mythe achève de transformer son image, symbolisant à la fois la beauté et la discorde, et crée une fascinante incertitude autour de son histoire.
-
-###### Archives questions
-
-Quel personnage mythologique, fille de [[Zeus]] et de [[Léda]], est souvent considérée comme à l'origine de la [[guerre de Troie]] à cause de son enlèvement par [[Pâris]] au XIIe siècle av. J.-C. ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage mythologique est souvent associé au mythique voyage des [[Dioscures]], ses frères, lors de l'expédition des [[Argonautes]] au XIIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

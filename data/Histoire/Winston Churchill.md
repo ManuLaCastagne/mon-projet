@@ -46,7 +46,3 @@ Son rôle lors de la [[Seconde Guerre mondiale]] est bien connu, notamment pour 
 Né en 1874, [[Winston Churchill]] a commencé sa carrière politique en 1900 et est entré dans la chambre des Communes, ce qui signale le début d'une des carrières politiques les plus longues de l'histoire britannique. 
 
 Fait étonnant, en 1908, [[Churchill]] a survécu à un accident d'avion, une rareté pour l'époque, soulignant sa résilience face à l'adversité bien avant les épreuves de la guerre.
-
-###### Archives questions
-
-Quel homme politique a été fait citoyen d'honneur des [[États-Unis]] par un vote unanime du [[Congrès américain]] en [[1963]], une distinction rare pour un non-américain ? <!-- cm003 remplacée 2026-11-23 -->

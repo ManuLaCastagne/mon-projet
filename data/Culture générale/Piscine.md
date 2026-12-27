@@ -26,7 +26,6 @@ questions:
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Piscine](https://upload.wikimedia.org/wikipedia/commons/c/c1/Piscine_Molitor%2C_Paris%2C_France.jpg)
 
 ###### Questions
@@ -46,9 +45,3 @@ Inaugurée en 2004, [[Nemo 33]] propose une plongée jusqu'à une profondeur imp
 Un fait peu connu concernant l'architecture des piscines est que la première piscine chauffée du monde a été construite à [[Rome]] en [[60 av. J.-C.]], démontrant l'intérêt des Romains pour le luxe et le confort dans leurs équipements publics et privés. 
 
 Fait étonnant, la piscine du [[San Alfonso del Mar]] au [[Chili]] détient le record de la plus grande piscine du monde, s'étendant sur plus de 1 013 mètres de long, une prouesse architecturale inaugurée en 2006.
-
-###### Archives questions
-
-Quelle construction architecturale créée par [[Alfred Ely Beach]] à [[New York]] en 1869 devait incorporer un système de transport souterrain avant d'être transformée en espace de loisirs aquatiques ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de bâtiment situé au sommet du [[Marina Bay Sands]] à [[Singapour]], ouvert en 2010, offre une vue panoramique exceptionnelle de la ville ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

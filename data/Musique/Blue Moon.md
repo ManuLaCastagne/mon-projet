@@ -46,9 +46,3 @@ Elle a connu de multiples interprétations et a été popularisée en 1961 par l
 Fait étonnant, bien que de nombreux artistes aient repris [[Blue Moon]], c'est la version des [[The Marcels]] qui détient le record d'avoir été utilisée dans le plus grand nombre de films et séries, devenant un classique incontournable du cinéma. 
 
 En France, la chanson a été adaptée sous le titre "Sous le ciel de Paris" par Jean Plante et a été interprétée par de grands artistes comme [[Edith Piaf]], démontrant ainsi son influence internationale.
-
-###### Archives questions
-
-Quel morceau est devenu emblématique grâce à une reprise par [[Elvis Presley]] en 1956 et figure dans de nombreux films et publicités ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson populaire figure sur la bande originale du film [[Grease]] sorti en 1978 ? <!-- cm003 remplacée 2026-11-23 -->

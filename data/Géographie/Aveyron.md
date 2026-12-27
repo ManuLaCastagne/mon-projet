@@ -45,11 +45,3 @@ La ville de [[Rodez]], son chef-lieu, est dominée par l'imposante cathédrale [
 Fait fascinant : [[Aveyron]] abrite non seulement le célèbre [[Viaduc de Millau]], inauguré en [[2004]] et qui détient le record mondial de la route la plus haute du monde avec un pilier culminant à 343 mètres, mais c'est également là que l'on trouve le village de [[Conques]], inscrit au patrimoine mondial de l'[[UNESCO]].
 
 Enfin, l'économie locale repose sur un mélange d'agriculture, de tourisme et d'artisanat, avec notamment les célèbres couteaux de [[Laguiole]].
-
-###### Archives questions
-
-Quel département est connu pour abriter le célèbre [[viaduc de Millau]], inauguré en [[2004]], considéré comme le pont routier le plus haut du monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se trouve le village de [[Conques]], qui est une étape renommée sur le chemin de [[Saint-Jacques-de-Compostelle]] et célèbre pour ses reliques de [[Sainte Foy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français trouve-t-on les [[gorges du Tarn]], célèbres pour leurs paysages saisissants et leur importance géologique dans le [[Massif central]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,11 +46,3 @@ Elle est mondialement reconnue pour ses sculptures monumentales, telles que son 
 En 1982, à 71 ans, elle devient la [[première femme]] à bénéficier d'une rétrospective au [[Museum of Modern Art]] de [[New York]], un événement majeur qui marque un tournant dans la reconnaissance de son œuvre. 
 
 Fait peu connu, [[Louise Bourgeois]] a participé à la restauration de certaines tapisseries anciennes de son père dans son enfance, ce qui a eu une influence notable sur sa perception des matériaux et des formes dans ses créations artistiques.
-
-###### Archives questions
-
-Quel artiste célèbre a créé la sculpture monumentale de l'araignée intitulée [[Maman]], exposée pour la première fois en 2000 à la [[Tate Modern]] de [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste a été la [[première femme]] à obtenir une rétrospective de son œuvre au [[Museum of Modern Art]] de [[New York]] en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sculpteur franco-américain a été honoré d'une statue nommée [[Spider]] installée en 2001 dans le [[Musée Guggenheim de Bilbao]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,7 +24,3 @@ revue_claude: 2026-12-27
 ###### Description
 
 Le terme "Pagodon" est souvent utilisé pour décrire un mini bâtiment ou une structure de petite taille qui adopte l'architecture et le style d'un pagode traditionnelle d'[[Asie]]. 
-
-###### Archives questions
-
-Quel est le style architectural traditionnel de [[Corée du Sud]] qui ressemble à un mélange de pavillon et de [[pagode]], souvent associé au repos et à la détente dans les jardins ? <!-- cm003 archivée 2026-11-23 -->

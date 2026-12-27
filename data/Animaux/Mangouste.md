@@ -38,7 +38,3 @@ Elle est connue pour sa capacité à combattre les serpents venimeux, comme le [
 Un fait étonnant est que dans les années 1870, la [[mangouste indienne]] a été introduite à [[Géographie/Hawaï]] pour lutter contre les rats dans les plantations de canne à sucre, mais cela a causé d'importants déséquilibres écologiques dû à la prédation excessive d’espèces indigènes. 
 
 Avec un temps de gestation d'environ 42 à 105 jours selon les espèces, la [[mangouste]] se reproduit rapidement, ce qui lui permet de s'adapter et de survivre dans divers environnements.
-
-###### Archives questions
-
-Quel animal a été introduit à [[Géographie/Hawaï]] en 1883 pour lutter contre la population de rats dans les plantations de canne à sucre ? <!-- cm003 remplacée 2026-11-23 -->

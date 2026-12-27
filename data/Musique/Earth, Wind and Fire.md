@@ -41,11 +41,3 @@ Ce groupe polyvalent, dont le style combine funk, soul, gospel, et rock, a révo
 Un fait étonnant sur Earth, Wind & Fire est qu'ils sont le premier groupe afro-américain à vendre plus d'un million de copies d'un album uniquement au Japon, avec l'album "I Am" sorti en 1979. 
 
 Leur influence et leur popularité ont été confirmées par leur intronisation au [[Rock and Roll Hall of Fame]] en 2000, illustrant leur impact durable sur la musique mondiale.
-
-###### Archives questions
-
-Quel groupe musical américain a été formé par [[Maurice White]] à [[Chicago]] en 1969 et est connu pour ses influences de [[soul]], [[funk]] et [[R&B]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a reçu une étoile sur le [[Hollywood Walk of Fame]] en 1995 pour ses contributions à l’industrie musicale ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe a sorti l'album "All 'N All" en 1977, qui a remporté un [[Grammy Award]] pour le meilleur arrangement instrumental avec accompagnement vocal ? <!-- cm003 archivée 2026-11-23 -->

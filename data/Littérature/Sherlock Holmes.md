@@ -43,13 +43,3 @@ Holmes réside au 221B [[Baker Street]] à [[Londres]], une adresse devenue embl
 Ce qui est étonnant, c'est que [[Sherlock Holmes]] détient le record du personnage littéraire le plus joué au cinéma et à la télévision, avec plusieurs centaines d'adaptations depuis le début du XXe siècle. 
 
 Une autre curiosité est que le fameux violoniste, [[Joshua Bell]], est allé jouer incognito dans le métro de [[Washington D.C.]] en 2007, un peu comme [[Grands lacs]] lui-même se déguisait souvent pour résoudre ses énigmes.
-
-###### Archives questions
-
-Quel détective fictif partage une adresse emblématique au [[221B Baker Street]] à [[Londres]] avec son fidèle ami et biographe, le [[Dr Watson]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de fiction, connu pour sa logique déductive, a été "tué" par son créateur en 1893 dans "[[The Final Problem]]" avant de revenir par la demande populaire en 1903 dans "[[The Adventure of the Empty House]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nom de détective [[mnémotechnique]] contient les initiales des grands lacs d'Amérique du Nord ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage littéraire créé par [[Arthur Conan Doyle]] a été introduit pour la première fois dans le roman publié en 1887, intitulé "[[A Study in Scarlet]]" ? <!-- cm003 remplacée 2026-11-23 -->

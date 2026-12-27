@@ -36,11 +36,3 @@ Quelle bastide de l'[[Aveyron]] est fondée en 1252 par [[Alphonse de Poitiers]]
 Fondée en [[1252]] par [[Alphonse de Poitiers]], elle s’est développée autour de la bastide médiévale et est réputée pour son architecture bien préservée, incluant la place Notre-Dame, l'une des plus grandes places à arcades de France. 
 Un fait étonnant est que [[Villefranche-de-Rouergue]] détient le record du plus grand maelström de fouace jamais réalisé, un gâteau traditionnel occitan, avec une fouace de 158 mètres de long inscrite au [[Guinness World Records]] en [[2017]]. 
 Elle a également été le théâtre d'un événement historique en [[1943]], lorsque des soldats de la division SS Handschar, majoritairement composée de Bosniaques, se sont mutinés, ce qui en fait l'une des rares révoltes contre les nazis dans l'Europe occupée.
-
-###### Archives questions
-
-Quel ancien chef-lieu de l'[[Aveyron]], déclassé en [[1926]] au profit de [[Rodez]], est connu pour son patrimoine historique et ses ruelles pittoresques ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle ville du département de l'[[Aveyron]] en [[Occitanie]] a eu lieu en [[1943]] une révolte de soldats croates contre les forces allemandes pendant la [[Seconde Guerre mondiale]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle commune française, initiée en [[1252]] par le comte de [[Toulouse]], [[Alphonse de Poitiers]], trouve-t-on un exemple de bastide médiévale qui en fait un site architectural remarquable ? <!-- cm003 remplacée 2026-11-23 -->

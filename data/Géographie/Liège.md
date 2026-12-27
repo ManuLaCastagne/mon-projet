@@ -53,9 +53,3 @@ Un fait surprenant est que Liège abrite une curiosité architecturale impressio
 Par ailleurs, la ville de Liège est connue pour son festival musical : les célèbres [[Francofolies de Spa]], qui se déroulent à proximité et attirent chaque année un large public. 
 
 Enfin, Liège accueille l'Université de Liège, fondée en 1817, qui est l'une des plus anciennes et prestigieuses institutions académiques du pays.
-
-###### Archives questions
-
-Dans quelle ville belge la prestigieuse [[Université de Liège]] a-t-elle été fondée en 1817 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a accueilli l'exposition universelle intitulée [[Exposition internationale de l'eau]], qui s'est tenue en 1939 ? <!-- cm003 remplacée 2026-11-23 -->

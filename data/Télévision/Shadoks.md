@@ -43,13 +43,3 @@ Caractérisées par leurs dessins minimalistes et leur humour absurde, les avent
 Un fait étonnant est que les Shadoks ont été parmi les premières séries animées à expérimenter la technologie de l'animation assistée par ordinateur, une innovation pour l'époque. 
 
 La série a été narrée par la voix inimitable de [[Claude Pieplu]], ce qui a contribué à en faire une des œuvres les plus iconoclastes de la télévision française.
-
-###### Archives questions
-
-Dans quelle programmation française, créée par [[Jacques Rouxel]] en [[1968]], les personnages sont-ils connus pour leur logique absurde et leur devise "Pourquoi faire simple quand on peut faire compliqué ?" <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessin animé diffusé pour la première fois le 29 avril [[1968]] sur la [[ORTF]] met en scène des créatures extraterrestres vivant sur une planète en concurrence avec les [[Gibis]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quels êtres, rivaux des Gibis, pondent des oeufs en fer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a introduit des expressions telles que "Il vaut mieux pomper même s'il ne se passe rien, que risquer qu'il se passe quelque chose de pire en ne pompant pas" devenues cultes en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

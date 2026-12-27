@@ -41,11 +41,3 @@ Fondé en [[1947]] à la suite de la partition de l'[[Inde]] britannique, il est
 La capitale, [[Islamabad]], a été construite dans les années [[1960]] pour remplacer [[Karachi]] comme capitale administrative. 
 
 Fait étonnant, [[Pakistan]] abrite le plus grand glacier du monde en dehors des régions polaires, le glacier [[Siachen]], dans le massif du [[Karakoram]].
-
-###### Archives questions
-
-Dans quel pays se trouve le [[Ranikot Fort]], souvent considéré comme le plus grand fort du monde avec un périmètre d'environ 26 kilomètres ? <!-- cm003 archivée 2026-11-23 -->
-
-Le [[Karakoram Highway]], considéré comme l'une des plus hautes routes pavées du monde, relie la Chine à quel pays ? <!-- cm003 archivée 2026-11-23 -->
-
-Le [[Pakistani Rupee]] est la monnaie officielle de quel pays asiatique depuis son indépendance en [[1947]] ? <!-- cm003 remplacée 2026-11-23 -->

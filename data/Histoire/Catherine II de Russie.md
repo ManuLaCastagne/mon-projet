@@ -38,7 +38,3 @@ Née en 1729 en [[Prusse]], elle est arrivée en [[Russie]] à l'âge de 15 ans 
 Fait étonnant, peu connu, [[Catherine II de Russie]] a correspondu pendant plusieurs années avec le philosophe français [[Voltaire]], ce qui montre son intérêt pour les Lumières malgré sa position autocratique; elle écrivit même plus de 3 000 lettres durant son règne. 
 
 En 1783, elle parvint à annexer la [[Crimée]], réalisant ainsi un rêve ancien des tsars russes d'accéder à la mer Noire, renforçant ainsi l'influence russe dans cette région stratégique.
-
-###### Archives questions
-
-Quel souveraine et impératrice a fondé la ville d'[[Odessa]] en [[1794]], un port clé sur la mer [[Noire]], de par la [[Guerre russo-turque]] de [[1768-1774]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ En 2001, elle se fait connaître mondialement avec son album *[[Laundry Service]
 Fait étonnant, [[Shakira]] détient le record du premier artiste à avoir dépassé la barre des 100 millions de "likes" sur [[Facebook]] en juillet 2014, ce qui a souligné son immense popularité sur les réseaux sociaux. 
 
 Outre ses succès musicaux, elle est également reconnue pour ses actions philanthropiques, notamment à travers sa fondation ''[[Pies Descalzos]]'', visant à améliorer l'éducation des enfants défavorisés en [[Colombie]].
-
-###### Archives questions
-
-Quel artiste, célèbre pour ses mouvements de hanches, a interprété la chanson officielle de la [[FIFA]] lors de la [[Coupe du Monde de football]] en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur connu a sorti son premier album en anglais, intitulé "[[Laundry Service]]", en 2001, marquant un tournant international dans sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste, riche en bagages culturels, a inclus dans son album "[[Oral Fixation Vol. 2]]" en 2005 la chanson à succès "[[Hips Don't Lie]]" ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

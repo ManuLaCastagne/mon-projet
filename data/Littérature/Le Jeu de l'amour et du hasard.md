@@ -46,7 +46,3 @@ Cette pièce met en scène des jeux de rôle et des déguisements où les maîtr
 Fait étonnant : c'est au [[Théâtre-Italien]] à Paris que la pièce a été représentée pour la première fois, marquant une collaboration durable entre [[Marivaux]] et cette troupe théâtrale. 
 
 Un aspect marquant de cette œuvre est sa popularité durable, car elle figure souvent parmi les pièces les plus jouées du répertoire classique français au [[XXIe siècle]].
-
-###### Archives questions
-
-Dans quelle pièce les personnages de [[Sylvia]] et [[Dorante]] échangent-ils leurs identités pour mettre à l'épreuve leur amour, une œuvre majeure de [[Marivaux]] créée en 1730 ? <!-- cm003 archivée 2026-11-23 -->

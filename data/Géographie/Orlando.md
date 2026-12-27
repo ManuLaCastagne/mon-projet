@@ -45,11 +45,3 @@ Un fait étonnant peu connu est qu'[[Orlando]] est surnommée "The City Beautifu
 En 2015, [[Orlando]] a accueilli environ 66 millions de visiteurs, ce qui en a fait l'une des destinations touristiques les plus visitées au monde cette année-là. 
 
 La ville est également un centre économique majeur, s'étant développée au-delà du tourisme pour inclure des secteurs tels que les technologies de l'information et la biotechnologie.
-
-###### Archives questions
-
-Quelle ville américaine est surnommée "The City Beautiful", en partie grâce à son lac emblématique, le [[Lake Eola]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abrite le parc à thème [[Walt Disney World Resort]], ouvert en 1971 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville de [[Floride]] comptant une cinquantaine de lacs et abrite un parc aquatique sur le thème de [[Walt Disney]] ? <!-- cm003 remplacée 2026-11-23 -->

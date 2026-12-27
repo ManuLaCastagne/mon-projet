@@ -49,11 +49,3 @@ Soulages a tenu sa première exposition rétrospective au [[Musée d'Art Moderne
 Fait étonnant : en 2019, pour son 100ème anniversaire, il devient le premier artiste vivant à bénéficier d'une exposition rétrospective au [[Louvre]], événement rarement accordé pour un artiste de son vivant. 
 
 Le [[Musée Soulages]] à Rodez, inauguré en 2014, abrite une vaste collection de ses œuvres, soulignant la profonde influence de Soulages sur l'art contemporain.
-
-###### Archives questions
-
-Quel [[artiste]] français est célèbre pour avoir développé le concept de l'[[Outrenoir]] à partir de 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a vu l'une de ses peintures atteindre un prix record de 9,6 millions d'euros aux enchères en 2019 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel peintre a eu une rétrospective marquante au [[Louvre]] à l'occasion de son 100e anniversaire en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

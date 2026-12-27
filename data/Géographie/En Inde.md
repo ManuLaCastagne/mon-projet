@@ -48,9 +48,3 @@ La ville de [[Ladakh]] abrite l'une des routes praticables les plus hautes du mo
 [[Varanasi]], l'une des plus anciennes villes habitées en continu dans le monde, remonte à environ 3 000 ans av. J.-C., ce qui la rend aussi vieille que certaines civilisations antiques.
 
 Fait étonnant : [[Mawsynram]], un village dans l'État de [[Meghalaya]], détient le record mondial de précipitations annuelles moyennes, avec plus de 11 871 millimètres, un record rapporté par le [[Guinness World Records]] en 1985.
-
-###### Archives questions
-
-Dans quel pays peut-on admirer le [[Temple d'Or]] à [[Amritsar]], un important lieu de pèlerinage [[sikh]] inauguré en 1604? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la destination de l'escapade époustouflante où se trouve le [[Palais des Vents]], construit en 1799 à [[Jaipur]]? <!-- cm003 remplacée 2026-11-23 -->

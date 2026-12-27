@@ -32,9 +32,3 @@ Ces plaines tropicales sont réputées pour leur biodiversité exceptionnelle et
 Les "Llanos" ont également joué un rôle historique crucial lors des guerres d'indépendance d'Amérique du Sud, car le célèbre chef militaire [[Simon Bolivar]] les a traversées avec son armée, utilisant leur vaste étendue à son avantage stratégique. 
 
 Aujourd'hui, les "Llanos" sont aussi un centre d'intérêt pour l'élevage extensif, particulièrement pour les grandes fermes bovines, qui exploitent les pâturages naturels de cette région.
-
-###### Archives questions
-
-Comment appelle-t-on les plaines qui ont inspiré de nombreuses œuvres littéraires et musiques folkloriques en [[Amérique du Sud]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom des plaines d'Amérique du Sud qui sont essentielles à l'[[estancia]] et à la gestion des inondations saisonnières ? <!-- cm003 archivée 2026-11-23 -->

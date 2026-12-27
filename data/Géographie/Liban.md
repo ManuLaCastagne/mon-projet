@@ -45,11 +45,3 @@ Sa capitale, [[Beyrouth]], est souvent qualifiée de "Paris du Moyen-Orient" en 
 Fait étonnant, le [[Liban]] est le pays qui compte le plus grand nombre de journalistes par habitant dans le monde, illustrant ainsi l'importance de la liberté de la presse et du débat public, un record non officiel mais souvent cité dans les discussions. 
 
 En 1943, le [[Liban]] a acquis son indépendance de la [[France]], devenant ainsi une république souveraine avec un système politique unique basé sur la répartition des pouvoirs entre les diverses communautés religieuses du pays.
-
-###### Archives questions
-
-Quel pays d'[[Asie occidentale]] abrite le site archéologique de [[Byblos]], l'une des plus anciennes villes habitées en continu au monde, avec des traces d'occupation remontant à environ [[7000 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays du Moyen-Orient, en [[1954]], a été implanté l'un des premiers [[Ski Resort]] de la région, attirant des skieurs de toute la région ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays peut-on visiter les célèbres [[Cèdres du Seigneur]], mentionnés dans des textes anciens, et qui sont devenus un symbole national de la région ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ Ce courant spirituel se caractérise par son strict respect de la non-violence, 
 Un fait étonnant est que le Jaïnisme est l'une des rares religions à ne jamais avoir provoqué ou encouragé de guerres, un record impressionnant en termes de pacifisme religieux observable à travers l'histoire. 
 
 Aujourd'hui, bien que les jaïns ne représentent qu'une petite fraction de la population indienne, leur influence culturelle et économique est notable, avec une présence significative dans des villes comme [[Mumbai]] et [[Ahmedabad]].
-
-###### Archives questions
-
-À quel courant religieux appartient la tradition du [[jeûne]] poussé à l'extrême, jusqu'à 40 jours, dans le but de purifier l'âme ? <!-- cm003 archivée 2026-11-23 -->

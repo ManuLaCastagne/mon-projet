@@ -54,22 +54,6 @@ En 2005, Lorànt Deutsch incarne le rôle principal dans le film "[[Les Âmes gr
 
 Il prête également sa voix au personnage principal du film d'animation "[[Astérix et les Vikings]]" de 2006, où Astérix et Obélix doivent sauver le neveu du chef du village gaulois.
 
-###### Archives questions
-
-Dans quel film de 2001, réalisé par [[Luc Besson]], [[Lorànt Deutsch]] interprète-t-il un personnage prénommé [[Léonard]] ? <!-- cm003 archivée 2026-11-23 -->
-
-En quelle année [[Lorànt Deutsch]] a-t-il prêté sa voix pour la version française d'un personnage dans le film d'animation [[Cars]] de [[Pixar]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2003, quel acteur français, connu pour son rôle dans le film [[3 zéros]], a également publié un livre sur l'Histoire de Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien incarne le personnage de [[François Pignon]] dans la pièce de théâtre "[[Le Dîner de Cons]]" mise en scène par [[Francis Veber]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur français a joué le rôle principal dans le film "[[Le Coursier]]" sorti en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain passionné par l'histoire et auteur de "[[Métronome]]" publie ce livre en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, né László Matekovics à [[Alençon]] en 1975, publie « Métronome » en 2009 ? <!-- fusion 2026-12-22 : reprise de « Lorant Deutsch », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Lorant Deutsch » -->

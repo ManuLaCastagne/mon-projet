@@ -6,7 +6,3 @@ culture_g_justification: "Salle précise du Louvre, principalement utile pour un
 ###### Questions
 
 Quelle salle du Louvre doit son nom aux quatre figures féminines sculptées par [[Jean Goujon]] pour soutenir sa tribune ?
-
-###### Archives questions
-
-Question : Quelle salle du Louvre doit son nom aux quatre figures sculptées par [[Jean Goujon]]... <!-- cm072 corriger 2026-12-23 -->

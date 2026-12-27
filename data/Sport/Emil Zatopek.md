@@ -42,7 +42,3 @@ Surnommé "la [[Locomotive tchèque]]", il est surtout connu pour son exploit ex
 Fait étonnant : il a remporté son premier marathon lors de ces mêmes Jeux olympiques, alors qu'il n’avait jamais couru cette distance en compétition auparavant.
 
 Zatopek a aussi fait preuve d'un esprit de camaraderie remarquable, offrant l'une de ses médailles d'or à [[Ron Clarke]], un coureur australien qu’il admirait beaucoup, pour lui remonter le moral après une série de défaites olympiques.
-
-###### Archives questions
-
-En 1952, a vu son épouse [[Dana Zátopková]] sacrée au javelot, quel athlète tchèque a remporté 3 titres dont le marathon fut surnommé la "[[Locomotive tchèque]]" ? <!-- cm003 remplacée 2026-11-23 -->

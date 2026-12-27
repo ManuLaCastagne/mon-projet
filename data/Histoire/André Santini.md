@@ -51,11 +51,3 @@ Ancien secrétaire d'État à la Fonction publique, il a également exercé dive
 Fait étonnant, [[André Santini]] a été un des fondateurs du célèbre groupe d'amateurs de plaisanteries nommé "Les Poissons du Réservoir", renommé pour leurs canulars dans les milieux politiques et médiatiques français.
 
 En [[2007]], il a été mis en examen dans l'affaire de la fondation Hamon, un dossier marquant dans sa carrière politique, qui n'a pourtant pas entravé son influence locale et nationale.
-
-###### Archives questions
-
-Quel ancien ministre délégué au [[Budget]] sous le gouvernement de [[Jacques Chirac]] est réputé pour son humour et ses interventions décalées, ayant servi de [[1986]] à [[1988]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique français, élu maire d'[[Issy-les-Moulineaux]] en [[1980]], est connu pour avoir transformé cette ville en une référence du numérique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité politique française a été membre du [[Conseil constitutionnel]] en [[1985]], pourtant seulement âgée de 45 ans, suscitant alors l’étonnement par sa nomination à un tel poste prestigieux ? <!-- cm003 remplacée 2026-11-23 -->

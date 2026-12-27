@@ -44,7 +44,3 @@ Conçue par le sculpteur français [[Paul Landowski]] et réalisée en collabora
 Peu de gens savent que cette statue faisait partie des propositions pour une installation à l'[[Exposition internationale de 1924]] à [[Paris]], avant d'être finalement érigée sur le [[Corcovado]]. 
 
 Considérée comme l'une des sept nouvelles merveilles du monde depuis 2007, la statue est régulièrement visitée par près de deux millions de personnes chaque année.
-
-###### Archives questions
-
-Quelle célèbre statue située au sommet du mont [[Corcovado]] dans la ville de [[Rio de Janeiro]] a été inaugurée en 1931 ? <!-- cm003 remplacée 2026-11-23 -->

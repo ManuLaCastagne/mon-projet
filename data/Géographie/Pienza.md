@@ -49,11 +49,3 @@ Ce projet ambitieux fut commandé par [[Pape Pie II]], né [[Enea Silvio Piccolo
 Un fait étonnant peu connu est que [[Pienza]] a été l'une des premières villes construites selon un plan architectural unifié, ce qui a conduit à son inscription au patrimoine mondial de l'UNESCO en 1996. 
 
 L'église principale de [[Pienza]], la [[Cathédrale Santa Maria Assunta]], possède une caractéristique inhabituelle : son orientation a été calculée de manière à laisser entrer la lumière naturelle de manière optimale durant le solstice d'été.
-
-###### Archives questions
-
-Quel projet ambitieux a transformé la ville natale de [[Enea Silvio Piccolomini]] en un modèle de cité idéale de la [[Renaissance]] chrétienne au [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été entièrement rénovée en 1459 sous les ordres du [[Pape Pie II]], constituant un exemple précoce de la planification urbaine de la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville l'architecte [[Bernardo Rossellino]] a-t-il appliqué les principes de la conception urbaine idéale à la demande d'un pape en 1462 ? <!-- cm003 remplacée 2026-11-23 -->

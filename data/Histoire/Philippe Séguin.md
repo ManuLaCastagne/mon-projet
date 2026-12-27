@@ -44,9 +44,3 @@ Homme politique français, il a été ministre des Affaires sociales et de l'Emp
 Peu de personnes savent que Philippe Séguin est le seul homme politique français à avoir refusé de signer le traité de Maastricht en 1992 tout en gardant une place éminente dans son parti, un signe de son indépendance d'esprit. 
 
 Il est décédé prématurément d'une crise cardiaque le 7 janvier 2010, mettant fin à une carrière marquée par son engagement en faveur d'une Europe plus sociale et de la préservation de la souveraineté nationale.
-
-###### Archives questions
-
-Quel ministre des [[Affaires sociales]] de [[1993]] a été à l'origine du fameux "plan Séguin" destiné à sauver les [[caisses de retraite]] en France ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a été nommé président de la [[Cour des Comptes]] en [[2001]], apportant une vision de réformes rigoureuses à l'institution ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Ce morceau célèbre la naissance de sa fille, [[Aisha Morris]], combinant des �
 Bien que l'on pourrait croire qu'elle a atteint de grandes hauteurs dans les classements, '''Isn't She Lovely''' n'a jamais été lancée comme un single commercial aux États-Unis, ce qui est rare pour une chanson aussi emblématique d'un artiste de cette envergure. 
 
 En outre, le fait d'avoir conservé l'enregistrement de la baignade de sa fille à la fin du morceau ajoute une dimension personnelle et authentique, rare pour les chansons de l'époque.
-
-###### Archives questions
-
-Quelle chanson emblématique a été écrite par [[Stevie Wonder]] pour célébrer la naissance de sa fille [[Aisha Morris]] en 1975 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau de l'album "[[Songs in the Key of Life]]" sorti en 1976 est considéré comme un hymne à la joie de la paternité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson a été utilisée dans la bande-son du film "[[High Fidelity]]" en 2000 pour illustrer une scène de bonheur pur ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Né le 1er octobre 1924 à [[Plains]], en [[Géorgie (USA)]], Carter est connu p
 Fait étonnant, avant sa carrière politique, [[Jimmy Carter]] était un fermier d'arachides, et il détient le record d'être le seul président américain à avoir survécu à un cancer à 90 ans, après un diagnostic de cancer du foie et du cerveau en 2015. 
 
 Sous sa présidence, il a notamment négocié les [[Accords de Camp David]] en 1978 entre [[Israël]] et [[Égypte]], ce qui a conduit au premier traité de paix entre Israël et un pays arabe.
-
-###### Archives questions
-
-Quel [[ancien président des États-Unis]] est devenu, à l'âge de 95 ans en [[2019]], le plus ancien président américain encore vivant après avoir surpassé la longévité de [[George H. W. Bush]] ? <!-- cm003 archivée 2026-11-23 -->

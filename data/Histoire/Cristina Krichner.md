@@ -41,9 +41,3 @@ Quelle femme politique argentine échappe le 1er septembre 2022 à un attentat d
 Un fait étonnant est qu'elle a également été la première femme en [[Amérique latine]] à succéder immédiatement à son mari à la présidence, un événement exceptionnel dans l'histoire politique du continent.
 
 Après sa présidence, elle a été élue vice-présidente de l'Argentine en 2019, sous la présidence de [[Alberto Fernández]], ce qui la maintient profondément impliquée dans la politique nationale.
-
-###### Archives questions
-
-Qui était en poste en tant que présidente d'[[Argentine]] lors de la nationalisation de [[YPF]], principale compagnie pétrolière du pays, en [[2012]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle leader politique a survécu à une tentative d'assassinat en [[2022]], lorsque le pistolet qui lui était braqué à la tête s'est enrayé ? <!-- cm003 remplacée 2026-11-23 -->

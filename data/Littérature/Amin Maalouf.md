@@ -50,9 +50,3 @@ Il est principalement connu pour son ouvrage magistral, "[[Léon l'Africain]]", 
 Un fait étonnant à propos de [[Amin Maalouf]] est qu'il a reçu le [[Prix Prince des Asturies]] en 2010, une récompense prestigieuse qui honore les contributions significatives dans le domaine des lettres et des sciences humaines. 
 
 En plus de ses réalisations littéraires, il a également travaillé comme journaliste et a couvert des événements majeurs du Moyen-Orient, ce qui a enrichi sa vision du monde et ses écrits.
-
-###### Archives questions
-
-Quel écrivain est connu pour son ouvrage magistral, "[[Léon l'Africain]]", publié en 1986, qui raconte l'histoire captivante d'un explorateur du XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain libanais a été élu à l'[[Académie française]] en 2011, 25 ans après avoir rencontré son 1er succès en librairie, avec le roman "Léon l'Africain" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,7 +36,3 @@ Quel roi d'Angleterre remporte en 1346 la [[bataille de Crécy]], au début de l
 ###### Description
 
 Édouard III fut roi d'[[Angleterre]] de 1327 à sa mort en 1377. Il est particulièrement connu pour son rôle dans le déclenchement de la [[guerre de Cent Ans]], conflit majeur entre l'Angleterre et la France qui débuta en 1337. Sous son règne, l'[[ordre de la Jarretière]], l'un des ordres de chevalerie les plus prestigieux au monde, fut créé en 1348. Édouard était le fils d'[[Édouard II]] et d'[[Isabelle de France]], renforçant ainsi ses liens avec la monarchie française.
-
-###### Archives questions
-
-Quel monarque a supervisé le début de l'ère du [[Chivalry]] et a été un joueur clé dans la phase initiale de la [[Guerre de Cent Ans]], remportant des victoires notables comme la [[bataille de Crécy]] en 1346 ? <!-- cm003 remplacée 2026-11-23 -->

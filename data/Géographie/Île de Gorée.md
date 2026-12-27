@@ -51,9 +51,3 @@ Connu pour sa beauté pittoresque et ses rues agréablement colorées, ce site e
 Un fait peu connu est que l'île est en réalité la plus petite commune du [[Sénégal]], avec une superficie de seulement 18 hectares, ce qui pourrait servir de base à une question sur les records géographiques sénégalais. 
 
 En 1992, aux côtés de [[Nelson Mandela]], [[Pope John Paul II]] a visité [[Île de Gorée]] pour promouvoir la paix et la réconciliation, soulignant son importance dans l'histoire mondiale.
-
-###### Archives questions
-
-Quelle île de 0,182 km², classée au patrimoine mondial de l'[[UNESCO]] en 1978, est célèbre pour ses rues aux maisons colorées et ses nombreux sites historiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu emblématique du patrimoine africain, surnommé "Île mémoire", a été fréquenté par des célébrités comme [[Nelson Mandela]] et [[Barack Obama]] ? <!-- cm003 remplacée 2026-11-23 -->

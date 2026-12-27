@@ -50,9 +50,3 @@ Il est surtout célèbre pour son œuvre intitulée "[[Arrangement en gris et no
 Un fait étonnant à propos de [[Whistler]] est qu'il a une fois poursuivi un critique pour diffamation après une critique particulièrement sévère, un procès qu'il a gagné, mais qui ne lui a octroyé qu'un farthing symbolique en dommages et intérêts. 
 
 De plus, il est l'une des figures centrales du mouvement esthétique du XIXe siècle et a passé une grande partie de sa vie professionnelle à [[Londres]], influençant de nombreux artistes tant en [[Europe]] qu'en [[Amérique]].
-
-###### Archives questions
-
-Quel artiste a présenté son tableau le plus notable, intitulé [[Whistler's Mother]], en 1871 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre américain est connu pour la formulation de la phrase "[[l'art pour l'art]]" qui a influencé le mouvement esthétique du XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

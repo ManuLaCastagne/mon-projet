@@ -32,7 +32,3 @@ Issu principalement du cépage pinot noir, le Volnay est souvent décrit comme l
 Dans l'histoire, des personnalités comme [[Thomas Jefferson]], troisième président des [[États-Unis]], ont exprimé leur admiration pour les vins de [[Volnay]] lors de sa tournée viticole française à la fin du XVIIIe siècle. 
 
 Recherché par les amateurs de vin, ce cru est également célébré lors de la célèbre vente aux enchères des Hospices de [[Beaune]], un événement phare pour les oenophiles et collectionneurs du monde entier.
-
-###### Archives questions
-
-Quel [[village]] de [[Bourgogne]] est renommé pour ses vins rouges issus du cépage [[Pinot noir]] et est situé dans la [[Côte de Beaune]] ? <!-- cm003 remplacée 2026-11-23 -->

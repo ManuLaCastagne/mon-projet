@@ -45,22 +45,6 @@ Quel film de 1973 de [[Robert Lamoureux]] envoie les soldats Pithivier et Tassin
 
 La série de films "[[La 7e Compagnie]]" a débuté avec "[[Mais où est donc passée la 7ème Compagnie ?]]", réalisé par [[Robert Lamoureux]], qui est sorti en 1973. Cette comédie culte du cinéma français se concentre sur les aventures burlesques de soldats français pendant la [[Seconde Guerre mondiale]]. Le succès du premier film a mené à deux suites : "[[On a retrouvé la 7ème Compagnie]]" en 1975, et "[[La 7ème Compagnie au clair de lune]]" en 1977. L'acteur [[Pierre Mondy]], connu pour son rôle de [[Sergent Chaudard]], est l'un des personnages emblématiques, aux côtés de [[Jean Lefebvre]] et [[Aldo Maccione]].
 
-###### Archives questions
-
-Quel film de [[Robert Lamoureux]], sorti en 1973, a marqué le début de la trilogie comique française se déroulant pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage le célèbre personnage interprété par [[Jean Lefebvre]] s'échappe-t-il de la ligne allemande avec ses deux acolytes après une série de péripéties rocambolesques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre du cinéma français, dont la suite est sortie en 1975, raconte la fuite hilarante de soldats français capturés en 1940 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film est devenu culte en 1973 en mettant en scène les inoubliables personnages de [[Chaudard]], [[Tassin]] et [[Pithivier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série de films se déroulant pendant la [[Seconde Guerre mondiale]] [[Pierre Mondy]] incarne-t-il le sergent-chef [[Chaudard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle célèbre série de films français réalisée par [[Robert Lamoureux]] trouve-t-on une bande de soldats comiques pendant la [[Seconde Guerre mondiale]] ? <!-- fusion 2026-12-22 : reprise de « 7e Compagnie », doublon -->
-
-Dans quelle série de films se déroulant pendant la [[Seconde Guerre mondiale]] [[Pierre Mondy]] incarne-t-il le sergent-chef Chaudard ? <!-- fusion 2026-12-22 : reprise de « 7e Compagnie », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « 7e Compagnie » -->

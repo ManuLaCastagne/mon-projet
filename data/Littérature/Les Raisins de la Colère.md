@@ -46,9 +46,3 @@ Une des particularités remarquables de l'œuvre est que Steinbeck a reçu le [[
 Chose surprenante, lors de sa parution, le roman fut à la fois un immense succès critique et vivement controversé, à tel point qu'il fut temporairement banni par plusieurs bibliothèques aux États-Unis.
 
 Finalement, l'influence durable de *Les Raisins de la Colère* a conduit à son adaptation cinématographique en 1940 par [[John Ford]], qui a remporté deux [[Oscars]], dont celui du Meilleur Réalisateur.
-
-###### Archives questions
-
-Quelle œuvre a valu à [[John Steinbeck]] le [[Prix Pulitzer]] en 1940, décrivant l'exode vers la [[Sport/Californie]] des victimes du [[Dust Bowl]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre est fréquemment cité comme l'un des grands classiques de la littérature américaine, explorant l'impact social et économique de la [[Grande Dépression]] et inspirant par la suite de nombreux mouvements en faveur des droits des travailleurs ? <!-- cm003 remplacée 2026-11-23 -->

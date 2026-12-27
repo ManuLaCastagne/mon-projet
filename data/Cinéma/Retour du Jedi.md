@@ -37,9 +37,3 @@ Dans quel film de 1983 Dark Vador se retourne-t-il contre l'Empereur pour sauver
 ###### Description
 
 Le film «[[Star Wars: Return of the Jedi]]», sorti en 1983, est le sixième épisode de la saga intergalactique créée par [[George Lucas]], bien qu'il soit en réalité le troisième volet de la trilogie originale. Dans ce film, les personnages emblématiques tels que [[Luke Skywalker]], incarné par [[Mark Hamill]], et [[Princesse Leia]], jouée par [[Carrie Fisher]], s'unissent pour vaincre l'Empire maléfique dirigé par l'Empereur [[Palpatine]] et son apprenti, [[Darth Vader]]. Les spectateurs découvrent des paysages nouveaux, notamment la lune forestière d'[[Endor]], où vivent les adorables [[Ewoks]], qui jouent un rôle crucial dans la bataille finale. La réalisation est assurée par [[Richard Marquand]], tandis que la bande originale, signée par le légendaire [[John Williams]], contribue grandement à l'atmosphère épique du film.
-
-###### Archives questions
-
-Dans quel film, sorti en 1983, le [[personnage]] [[Darth Vader]] est-il finalement réhabilité après avoir été considéré comme le principal antagoniste de la saga [[Star Wars]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel épisode de [[Star Wars]], sorti en 1983, montre la destruction de la seconde [[Étoile de la Mort]] par l'[[Alliance Rebelle]] ? <!-- cm003 archivée 2026-11-23 -->

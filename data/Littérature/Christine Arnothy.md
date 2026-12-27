@@ -55,11 +55,3 @@ Ce livre poignant est basé sur son expérience personnelle pendant le siège de
 En plus de ses récits autobiographiques, elle a écrit de nombreux romans et essais qui ont marqué la littérature du XXᵉ siècle, confirmant ainsi sa réputation internationale grâce à des traductions dans plus de vingt langues.
 
 Un fait étonnant est qu'elle est l'une des rares auteurs à avoir simultanément intégré l'univers romanesque et le cinéma, avec son roman "Le Cardinal prisonnier" (1964) qui a été nominé pour le [[Gold Dagger Award]] en 1966, un honneur rare pour un écrivain francophone.
-
-###### Archives questions
-
-Qui est l'auteur qui a inspiré le film "[[Les Partisans]]" de 1969 réalisé par [[Denys de La Patellière]] et adapté de son roman "[[La Saison des Orages]]" publié en 1962 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle écrivaine d'origine [[hongroise]], ayant survécu aux horreurs de la [[Seconde Guerre mondiale]], a été naturalisée [[française]] en 1955 et est devenue célèbre grâce à ses récits autobiographiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a remporté le prix [[Veuve Cliquot]] en 1960 pour l'ensemble de sa carrière, connaissant un succès international grâce à son livre "[[J'ai quinze ans et je ne veux pas mourir]]" publié en 1955 ? <!-- cm003 remplacée 2026-11-23 -->

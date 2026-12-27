@@ -48,11 +48,3 @@ Elle a remporté la médaille d'or en patinage artistique aux [[Jeux olympiques 
 Fait étonnant : [[Katarina Witt]] est devenue l'une des rares patineuses de l'histoire à avoir une carrière aussi réussie à l'Est comme à l'Ouest, étant passée du statut d'icône de l'Allemagne de l'Est à celui de célébrité internationale. 
 
 En 1988, elle a également reçu la prestigieuse Coupe du Monde de Patinage Artistique, devenant ainsi la [[première femme]] à être double championne olympique en patinage depuis [[Sonja Henie]], dans les années 1930.
-
-###### Archives questions
-
-Quel est le nom de la patineuse de la [[RDA]] qui a remporté quatre championnats du monde consécutifs de [[1984]] à [[1988]], devenant ainsi une icône internationale du patinage artistique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre patineuse artistique allemande, double championne olympique en [[1984]] et [[1988]], est connue pour avoir marqué l'histoire du sport hivernal avec sa grâce et son charisme sur la glace ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle sportive est notoire pour son rôle dans le film télévisé [[Carmen on Ice]] en [[1990]], inspiré de l'opéra [[Carmen]], qui lui a valu un Emmy Award pour sa performance exceptionnelle en patinage ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Entouré par l'[[Ouganda]], le [[Burundi]], la [[Tanzanie]] et la [[République 
 Un fait étonnant est que le [[Lac Kivu]], l'un des [[Grands lacs|Grands Lacs]] d'Afrique partagés avec la [[République Démocratique du Congo]], est l'un des rares lacs méromictiques du monde, contenant de grandes quantités de méthane dissous, ce qui en fait à la fois une ressource énergétique potentielle et un danger naturel. 
 
 En 2008, le Rwanda est devenu le premier pays au monde à avoir un parlement composé à majorité féminine, les femmes représentant alors 56% des sièges.
-
-###### Archives questions
-
-Quel pays africain, connu pour abriter les [[Gorilles de montagne]] dans le [[Parc national des Volcans]], est également le plus densément peuplé du continent ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays d'[[Afrique]] a adopté l'[[anglais]] comme langue officielle en 2008, en plus du [[français]] et du [[kinyarwanda]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a pour capitale [[Kigali]], une ville reconnue pour avoir été nommée la première ville propre d'[[Afrique]] par l'[[Histoire/ONU]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

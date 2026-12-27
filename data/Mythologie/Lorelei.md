@@ -44,7 +44,3 @@ Selon la légende, elle aurait hypnotisé les marins par son chant envoûtant, l
 Un fait étonnant est que le poème célèbre sur la [[Lorelei]], écrit par [[Heinrich Heine]], a été publié en 1824, mais beaucoup ne savent pas que ce poème a donné lieu à de nombreuses compositions musicales, dont une part savante attribue souvent à [[Franz Liszt]] sa popularité bien que ce dernier n'ait jamais explicitement mis en musique ces vers. 
 
 En 2002, le paysage culturel du [[Rhin moyen]] supérieur, incluant le rocher de la [[Lorelei]], a été inscrit au patrimoine mondial de l'[[UNESCO]], en raison de sa fusion unique entre nature et culture.
-
-###### Archives questions
-
-Quelle figure mythique de la culture allemande a inspiré une chanson interprétée par la chanteuse [[Nico]] en 1969, et est aussi évoquée dans l'œuvre lyrique du compositeur [[Friedrich Silcher]] en 1837 ? <!-- cm003 remplacée 2026-11-23 -->

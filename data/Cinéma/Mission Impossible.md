@@ -45,13 +45,3 @@ La saga cinéma [[Mission Impossible]] débute en 1996 avec le film éponyme ré
 Ce film est inspiré de la série télévisée culte diffusée entre 1966 et 1973, témoignant de l'attrait durable pour les intrigues d'espionnage. 
 
 En 2000, [[John Woo]] prend les rênes de la réalisation pour le deuxième opus, marqué par ses scènes d'action stylisées et son esthétique unique. [[Mission Impossible]] explore constamment des enjeux toujours plus périlleux, consolidant sa place parmi les franchises d'action les plus emblématiques et totalisant, jusqu'en 2023, sept films captivants.
-
-###### Archives questions
-
-Quel film a donné lieu à une scène iconique où le personnage principal descend en rappel dans une salle blanche sans toucher le sol, devenant un classique de la saga [[Mission Impossible]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film, réalisé par [[Brian De Palma]], trouve-t-on une explosion spectaculaire d'un aquarium dans un restaurant, marquant une scène emblématique du cinéma des années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel série de films a un générique célèbre composé par [[Lalo Schifrin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film d'espionnage, sorti en 1996, marque le début de la série de films où [[Tom Cruise]] incarne l'agent [[Ethan Hunt]] exécutant des cascades spectaculaires ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

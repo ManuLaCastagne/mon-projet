@@ -44,7 +44,3 @@ Il est principalement célèbre pour avoir disputé le plus long match de l'hist
 [[John Isner]] détient également le record du nombre d'aces (balles de service directes gagnantes) dans cette même rencontre, avec un total de 113 aces. 
 
 Un autre fait marquant de sa carrière est qu'il a remporté le tournoi Masters 1000 de [[Miami]] en 2018, établissant ainsi son premier titre à ce niveau de compétition.
-
-###### Archives questions
-
-Quel joueur de tennis a été vainqueur en simple de la [[Coupe Davis]] avec l'équipe des [[États-Unis]] en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->

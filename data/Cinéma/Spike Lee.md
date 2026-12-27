@@ -50,9 +50,3 @@ Son film "Do the Right Thing", sorti en 1989, demeure une œuvre phare dans sa c
 En 2006, il a réalisé "Inside Man", un thriller acclamé qui met en vedette [[Denzel Washington]], [[Clive Owen]] et [[Jodie Foster]], mêlant astucieusement crime et mystère. 
 
 À travers sa carrière, [[Spike Lee]] a souvent collaboré avec le compositeur [[Terence Blanchard]], qui a enrichi ses films de bandes sonores mémorables, soulignant encore plus leurs impacts visuels et émotionnels.
-
-###### Archives questions
-
-Quel réalisateur a utilisé le procédé du double-dolly shot dans ses films, procédé devenu emblématique de son style, notamment dans [[Malcolm X]] sorti en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur new-yorkais a été président du jury à la [[Mostra de Venise]] en 2020 après avoir été le premier Afro-Américain à occuper ce rôle à Cannes en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

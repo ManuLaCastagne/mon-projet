@@ -32,9 +32,3 @@ Dans le panthéon hindou, [[Shakti]] est personnifiée par des déesses telles q
 Les adeptes du [[Shaktisme]], une branche de l'hindouisme, vénèrent [[Shakti]] comme la force omniprésente qui anime l'univers, transcendant les simples manifestations physiques pour incarner le pouvoir spirituel. 
 
 Une anecdote intéressante est que, dans certaines régions de l'Inde, [[Durga Puja]] est l'un des festivals les plus grandioses célébrant [[Durga]], attirant des milliers de fidèles qui participent à des rituels, des processions et des danses pour honorer la déesse en tant que force protectrice et bienveillante.
-
-###### Archives questions
-
-Quel est le nom de la danseuse, chorégraphe et actrice indienne, fille de [[Henry Chapier]], qui a marqué le cinéma indien par sa polyvalence en danse classique et moderne ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel mot désigne l'une des principales figures du [[yoga]] en Inde, personnifiée comme la consort de [[Shiva]] et représentant l'essence de la puissance créatrice ? <!-- cm003 archivée 2026-11-23 -->

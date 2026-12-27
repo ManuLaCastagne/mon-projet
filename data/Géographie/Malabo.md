@@ -44,11 +44,3 @@ Quelle ville de la province de [[Bioko-Norte]] abrite la cathédrale Sainte-Éli
 ###### Description
 
 [[Malabo]], la capitale de la [[Guinée équatoriale]], est située sur la côte nord de l'île de [[Bioko]] dans le golfe de [[Guinée]]. Elle a été fondée en 1827 par les Britanniques sous le nom de [[Port Clarence]] avant de devenir la capitale du pays en 1969, après l'indépendance de la Guinée équatoriale vis-à-vis de l'Espagne. Malabo est réputée pour son architecture coloniale espagnole, notamment la cathédrale de [[Santa Isabel]], construite entre 1897 et 1916. Aujourd'hui, elle joue un rôle central dans l'économie du pays grâce à l'exploitation pétrolière environnante.
-
-###### Archives questions
-
-Quelle est la capitale de la [[Guinée équatoriale]] qui se situe sur l'île de [[Bioko]] dans le golfe de [[Guinée]] depuis 1969 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville était appelée [[Santa Isabel]] pendant la période coloniale espagnole avant de devenir la capitale en 1973 sous le nom actuel ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville accueille l'un des plus importants événements culturels d'[[Afrique centrale]], le festival [[Écrans Noirs]], depuis 1997 ? <!-- cm003 remplacée 2026-11-23 -->

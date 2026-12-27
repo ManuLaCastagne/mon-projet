@@ -49,9 +49,3 @@ Elle a poursuivi son succès avec [[La Boum 2]] en 1982, pour lequel elle a remp
 En 1995, elle s'est illustrée à l'international en incarnant la princesse [[Isabelle]] de France dans le film à grand succès [[Braveheart]] de [[Mel Gibson]]. 
 
 En plus de son travail d'actrice, Sophie Marceau a réalisé plusieurs films, dont [[Parlez-moi d'amour]] en 2002, qui a reçu le prix de la mise en scène au [[Festival des films du monde de Montréal]].
-
-###### Archives questions
-
-En 1980, quelle élève, fréquentant le collège Curie de [[Gentilly]], a été choisie pour tourner dans le film "La Boum"? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a remporté le César du [[meilleur espoir féminin]] pour son rôle dans [[La Boum 2]] à l'âge de 16 ans en 1982 ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

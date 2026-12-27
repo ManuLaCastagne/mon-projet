@@ -45,9 +45,3 @@ Ce personnage, à l'origine publié dans le magazine [[Vaillant]], est rapidemen
 Fait étonnant : Nikita Mandryka a reçu le Grand Prix de la ville d'[[Angoulême]] en 1994, devenant ainsi l'un des rares auteurs de bandes dessinées humoristiques à être distingué par cette prestigieuse récompense. 
 
 En 1971, le [[Concombre masqué]] a commencé sa longue collaboration avec le magazine ''[[Pilote]]'', affirmant sa place dans le monde de la bande dessinée francophone.
-
-###### Archives questions
-
-Dans quelle bande dessinée créée en 1965 par [[Mandryka]] découvre-t-on un univers absurde rempli de légumes doués de parole, dont le héros porte un masque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel protagoniste mythique des bandes dessinées humoristiques publié pour la première fois dans le magazine [[Pilote]] en 1965 porte un accessoire rendant son nom reconnaissable dans le titre de l'œuvre ? <!-- cm003 remplacée 2026-11-23 -->

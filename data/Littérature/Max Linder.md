@@ -54,13 +54,3 @@ Un fait étonnant est que [[Max Linder]] détient le record du premier acteur de
 Il est également l'un des rares acteurs français à avoir connu un véritable succès à [[Hollywood]] dans les années 1920, affichant même son nom en première ligne dans des produites aux États-Unis.
 
 Marchant dans l'ombre de son propre succès, Linder a malheureusement eu une fin tragique, peinant à s'adapter à l'ère du cinéma parlant avant de mourir en 1925 dans des circonstances mystérieuses qui ont beaucoup fait parler.
-
-###### Archives questions
-
-Dans quelle nouvelle publiée en 1921 par [[Max Linder]] peut-on découvrir sa fascination pour les débuts du cinéma parlant, alors qu'il prédit déjà l'essor de cette technologie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage autobiographique inachevé de [[Max Linder]] révélé au public en 1934 met en lumière ses interactions avec des figures littéraires de son époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel court essai de [[Max Linder]] publié en 1914, explore-t-il les parallèles entre les techniques de narration cinématographiques et les styles littéraires modernes de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur comique français, célèbre dès les années 1910, part à Hollywood où il tourne notamment [[L'Étroit Mousquetaire]] en 1922 ? <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

@@ -6,7 +6,3 @@ culture_g_justification: "Référence mondiale incontournable, mobilisable dans 
 ###### Questions
 
 Quelle ville des Etats-Unis est familièrement surnommée "[[Big Apple]]" ?
-
-###### Archives questions
-
-Question : Quelle ville des Etats-Unis est familièrement surnommée "[[Big Apple]]" ? <!-- cm072 deplacer 2026-12-23 -->

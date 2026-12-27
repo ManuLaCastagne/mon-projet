@@ -43,11 +43,3 @@ Ce qui est remarquable, c'est que ce livre devint si populaire qu'il ne fut jama
 Le personnage central, [[Ebenezer Scrooge]], est transformé par la visite de quatre fantômes pendant la nuit de Noël, une transformation considérée comme une critique sociale puissante des inégalités de l'époque victorienne. 
 
 L'influence de [[Un Conte de Noël]] est telle qu’il a contribué à redéfinir notre notion de l’esprit de Noël, en incluant par exemple des repas de fête plus somptueux et des activités familiales joviales, traditions qui n’étaient pas si répandues avant la parution du livre.
-
-###### Archives questions
-
-Dans quelle œuvre célèbre de [[Charles Dickens]], [[Tiny Tim]], un personnage emblématique, apparaît-il pour la première fois, mettant en lumière les thèmes de la pauvreté enfantine à [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre de [[Charles Dickens]] a introduit en littérature les fantômes de [[Noël]], tels que [[Jacob Marley]] et les esprits des [[Noëls]] passé, présent et futur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre de [[Charles Dickens]] publiée pour la première fois en 1843 et qui raconte la transformation morale du personnage [[Ebenezer Scrooge]] ? <!-- cm003 archivée 2026-11-23 -->

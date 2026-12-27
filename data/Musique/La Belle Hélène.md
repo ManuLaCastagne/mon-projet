@@ -37,11 +37,3 @@ Quel opéra bouffe, sur un livret d'[[Henri Meilhac]] et [[Ludovic Halévy]], me
 Peu de gens savent que le succès ridicule et durable de l'opérette a amené à des parodies et à des productions dans le monde entier, alors que [[Offenbach]] avait développé l'opérette en à peine quatre mois, ce qui constitue un véritable exploit créatif.
 
 En fait, c'est cette opérette qui a contribué à faire de [[Jacques Offenbach]] l'un des compositeurs les plus renommés de son temps, bien qu'il soit né à [[Cologne]] en 1819, bien avant de s'installer en France pour y entreprendre sa carrière musicale prolifique.
-
-###### Archives questions
-
-Quel opéra-bouffe, composé par [[Jacques Offenbach]], a été créé à Paris en [[1864]] et est basé sur le mythe grec d'[[Hélène de Troie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre musicale, parodiant la guerre de [[Troie]], a émergé lors du [[Second Empire]] en France et met en scène des personnages comme [[Ménélas]] et [[Pâris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel opéra, célèbre pour sa critique de la société française du [[XIXe siècle]], peut-on entendre une ouverture orchestrale souvent interprétée seule en concert ? <!-- cm003 archivée 2026-11-23 -->

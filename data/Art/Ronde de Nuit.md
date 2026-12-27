@@ -41,11 +41,3 @@ La [[Ronde de Nuit]], aussi connue sous le titre original [[De Nachtwacht]], est
 En 1975, un fait étonnant et tragique survient : la toile est attaquée au couteau par un visiteur déséquilibré, mais elle est heureusement restaurée avec succès par la suite. 
 
 Outre sa composition dynamique et son clair-obscur remarquable, la Ronde de Nuit détient le record d'être l'une des toiles de [[Rembrandt]] les plus étudiées et restaurées au fil des siècles.
-
-###### Archives questions
-
-Quel tableau célèbre peint par [[Rembrandt]] en 1642 est connu pour son utilisation innovante de la lumière et de l'obscurité? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre de [[Rembrandt]] a été coupé sur ses bords en 1715 pour s'adapter à un nouvel emplacement dans la [[Salle des Gardes]] de l'[[Hôtel de Ville d'Amsterdam]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre exposée au [[Rijksmuseum]] à [[Amsterdam]] a été redécouverte lors d'une restauration en 1947, révélant qu'elle représentait une scène de jour plutôt que de nuit? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

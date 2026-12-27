@@ -47,11 +47,3 @@ Avant de devenir célèbre, il a commencé sa carrière dans les années 1990 en
 Un fait étonnant est que Bruno Solo a été membre du jury du [[Festival international du film de comédie de l'Alpe d'Huez]] en 2009, contribuant ainsi à la reconnaissance du genre comique en France. 
 
 En plus de sa carrière à la télévision, il a également brillé au théâtre, notamment dans la pièce à succès [[Le Système Ribadier]] en 2019.
-
-###### Archives questions
-
-Dans quelle série humoristique des années [[1990]], Bruno Solo interprète-t-il le personnage de [[Franck Dubosc]] aux côtés de [[Yvan Le Bolloc'h]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien est connu pour avoir joué dans la série [[La Vérité si je mens !]], sortie pour la première fois au cinéma en [[1997]], aux côtés de [[Richard Anconina]] et [[José Garcia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a animé l'émission [[Caméra Café]], diffusée pour la première fois en [[2001]], qui se déroule dans une entreprise fictive où les acteurs sont filmés depuis une machine à café ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

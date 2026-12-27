@@ -46,7 +46,3 @@ Dans quel film la bande originale composée par [[Ennio Morricone]] ajoute une d
 [[Il était une fois en Amérique]], réalisé par [[Sergio Leone]], est un film de gangster épique sorti en 1984, qui constitue une saga nostalgique sur l'amitié et la trahison à travers différentes décennies. Le film met en vedette [[Robert De Niro]] et [[James Woods]] et narre l'histoire complexe de la pègre juive à [[New York]] depuis les années 1920 jusqu'aux années 1960. 
 
 Un fait étonnant et peu connu est que ce chef-d'œuvre, dans sa version initiale, atteignait une durée impressionnante de près de 4 heures, bien que la version américaine ait été drastiquement réduite à environ 2 heures, ce qui a initialement affecté sa réception critique. [[Sergio Leone]] avait envisagé [[Il était une fois en Amérique]] comme le dernier volet d'une trilogie sur l'histoire américaine, précédé par [[Il était une fois dans l'Ouest]] et [[Il était une fois la révolution]].
-
-###### Archives questions
-
-Quel long-métrage a eu besoin de seize ans de travail et a vu [[Robert De Niro]] jouer le rôle de [[David "Noodles" Aaronson]] ? <!-- cm003 remplacée 2026-11-23 -->

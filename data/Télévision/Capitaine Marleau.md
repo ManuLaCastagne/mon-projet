@@ -48,11 +48,3 @@ La série met en scène l’excentrique et perspicace capitaine de gendarmerie [
 Étonnamment, bien que ce soit une série récente, elle est devenue l'une des émissions de fiction les plus regardées de France, attirant parfois jusqu'à 7 millions de spectateurs lors de la première diffusion de certains épisodes. 
 
 Un fait intéressant est qu'un épisode spécial diffusé en 2019 a atteint un record d'audience en réunissant 7,7 millions de téléspectateurs, plaçant ainsi [[Capitaine Marleau]] parmi les records d'audience pour une série française contemporaine.
-
-###### Archives questions
-
-Quel personnage de série française, connu pour porter une chapka, est devenu un phénomène culturel avec une personnalité excentrique en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de série télévisée française, interprété par [[Corinne Masiero]], a fait ses débuts à la télévision en 2015 dans un épisode de [[Collection Fred Vargas]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de fiction a connu un succès d'audience incroyable en atteignant plus de 7 millions de téléspectateurs sur [[France 3]] pour ses épisodes dans les années 2010 ? <!-- cm003 remplacée 2026-11-23 -->

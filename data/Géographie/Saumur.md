@@ -48,11 +48,3 @@ Deuxième commune la plus étendue du [[Maine-et-Loire]] après [[Angers]], Saum
 Fait étonnant, [[Saumur]] est reconnue pour ses souterrains qui cachent des hectares de caves troglodytiques, et, en 1957, a même établi le record du plus grand nombre de champignonnières souterraines au monde, abritant une dizaine de kilomètres de galeries.
 
 Au-delà de son patrimoine architectural et de sa richesse souterraine, Saumur est aussi réputée pour ses vignobles produisant le fameux vin de [[Saumur-Champigny]], un vin rouge fruité dont l'[[AOC]] a été reconnue en 1957.
-
-###### Archives questions
-
-Dans quelle ville de [[Maine-et-Loire]], située dans la région des [[Pays de la Loire]], se trouve le célèbre [[Cadre Noir]], une des plus prestigieuses écoles d'[[équitation]] fondée en 1828 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est traversée par la [[Loire]] et est connue pour son château construit au XIVe siècle, qui a servi de palais renaissance sous le règne de [[François Ier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française, reconnue pour ses maisons troglodytes, se déroule chaque année depuis 1959 le [[Festival International de la Bande Dessinée Humour et Vigne]] ? <!-- cm003 remplacée 2026-11-23 -->

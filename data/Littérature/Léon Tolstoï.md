@@ -48,11 +48,3 @@ En 1883, Tolstoï a commencé à vivre selon une philosophie de vie inspirée du
 Un fait étonnant est que Tolstoï a refusé la candidature au [[prix Nobel de littérature]] lorsque son nom a été proposé pour la première fois en 1901, estimant que l'argent des récompenses pouvait avoir une influence négative sur un écrivain.
 
 Il est également fascinant de noter qu'en 1908, à l'âge de 80 ans, [[Léon Tolstoï]] était la première personne de l'histoire dont on a conservé un enregistrement audio, permettant aux générations futures d'écouter sa voix.
-
-###### Archives questions
-
-Quel penseur et moraliste, également connu pour ses convictions pacifistes et ses idées précurseurs sur [[la non-violence]], a influencé des figures comme [[Mahatma Gandhi]] avec ses écrits et ses idées dans les années 1870 et 1880 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur russe, né le 9 septembre 1828, est célèbre pour avoir écrit les romans épiques [[Guerre et Paix]] et [[Anna Karénine]], explorant la société russe au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a refusé d'accepter le Prix [[Nobel de littérature]] en 1902, malgré sa contribution monumentale à la littérature mondiale avec des œuvres philosophiques et réalistes ? <!-- cm003 archivée 2026-11-23 -->

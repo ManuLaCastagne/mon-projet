@@ -42,18 +42,6 @@ Quelle station balnéaire de [[Loire-Atlantique]] possède de nombreuses villas 
 
 La Baule (La Baule-Escoublac), station balnéaire de [[Loire-Atlantique]] en région [[Pays de la Loire]], se distingue par sa grande plage de sable et son cadre naturel.
 
-###### Archives questions
-
-Quel lieu trouvé dans la région des [[Pays de la Loire]] est connu pour son incroyable architecture [[Belle Époque]] et [[Art déco]], avec des villas célèbres telles que la [[Villa Ker Souveraine]], datant de 1913 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville de [[Loire-Atlantique]] abrite une des plus grandes plages d'Europe, s'étendant sur environ 9 kilomètres, et est réputée comme station balnéaire depuis le début du XXe siècle, en particulier après l'ouverture de la ligne de chemin de fer en 1879 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle destination touristique française a reçu son premier [[Casino]] en 1911, contribuant ainsi à la renommée de la station balnéaire, et est mentionnée dans plusieurs œuvres littéraires de l'écrivain [[Marcel Proust]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle grande station balnéaire de la Loire-Atlantique, possède un nom est officiellement lié à celui d'Escoublac ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle grande station balnéaire de la Loire-Atlantique est située sur la [[côte d'Amour]] vers la presqu'île de [[Guérande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Qualifiée de "petit trésor" de la [[Vallée de la Loire]], elle continue d'attirer les curieux grâce à ses monuments historiques et sa richesse culturelle. <!-- cm071 fait faux 2026-12-23 -->

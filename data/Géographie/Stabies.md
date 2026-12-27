@@ -50,9 +50,3 @@ Elle a été complètement ensevelie par l'éruption du [[Vésuve]] en l'an 79 a
 Ce qui distingue [[Stabies]], c'est que les fouilles réalisées au XVIIIe siècle ont révélé de luxueuses villas romaines avec des fresques remarquablement bien conservées, certaines étant considérées parmi les plus belles de l'Empire romain. 
 
 Fait étonnant, selon certains historiens, [[Stabies]] était un lieu de villégiature populaire pour les aristocrates romains, et les fouilles ont révélé des jardins nous fournissant des informations précieuses sur l'horticulture romaine de l'époque.
-
-###### Archives questions
-
-Quel site archéologique, situé près de [[Pompéi]], est connu pour ses luxueuses villas de l'époque romaine découvertes grâce aux campagnes de fouilles menées notamment au [[XXe siècle]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville antique, ravagée par l'éruption du [[Vésuve]] en [[79]] après J.-C., se trouve la célèbre [[Villa San Marco]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ Il est adapté de la pièce de théâtre du même nom jouée par la troupe du [[
 L'intrigue se déroule le soir de Noël dans un centre d'écoute téléphonique, où les employés reçoivent des personnages excentriques, tels que [[Zézette épouse X]] et [[Félix]], joués respectivement par [[Marie-Anne Chazel]] et [[Gérard Jugnot]].
 
 Le film est devenu un classique de la comédie française, connu pour ses répliques cultes et son humour satirique, et il réalise plus de 1,5 million d'entrées en salle à sa sortie.
-
-###### Archives questions
-
-Dans quelle comédie française un personnage, interprété par [[Gérard Jugnot]], se fait tirer accidentellement dessus avec un fusil à pompe transformé en crécelle ? <!-- cm003 archivée 2026-11-23 -->

@@ -37,11 +37,3 @@ L'éclipse solaire totale du 11 août [[1999]] a été un événement astronomiq
 Un fait étonnant est que, lors de son passage, la ville de [[Nantes]], en [[France]], a été l'un des meilleurs endroits pour observer le phénomène avec une obscurité presque totale.
 
 Selon certaines estimations, l'éclipse a réduit la luminosité du jour l'équivalent de douze fois une pleine lune, un record rarement perçu à une telle échelle en plein jour.
-
-###### Archives questions
-
-Quelle éclipse visible en [[Europe]] et principalement en [[France]] a eu lieu le 11 août [[1999]] et été appelée "la dernière de ce millénaire"? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quel événement astronomique, approchant presque une obscurité totale, près de 20 millions de Français ont-ils observé le phénomène à travers leurs lunettes spéciales en [[1999]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement céleste rare a entraîné une diminution spectaculaire de la température et une modification inhabituelle de la lumière du jour le matin du 11 août [[1999]] en [[Europe]]? <!-- cm003 archivée 2026-11-23 -->

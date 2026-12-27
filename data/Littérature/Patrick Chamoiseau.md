@@ -51,7 +51,3 @@ En 1992, il a remporté le [[Prix Goncourt]] pour son roman "Texaco", une œuvre
 Fait étonnant, Patrick Chamoiseau est également diplômé en économie et en droit à [[Paris]], des disciplines souvent perçues comme éloignées du domaine littéraire, ce qui montre la diversité de ses intérêts et talents.
 
 Il a contribué au mouvement de la [[Créolité]], aux côtés d'[[Édouard Glissant]], célébrant la richesse culturelle des Antilles et l'importance de la mémoire collective.
-
-###### Archives questions
-
-Quel écrivain a participé au projet initié par l'éditeur [[Actes Sud]] en 2008, qui visait à célébrer l'anniversaire de l'abolition de l'esclavage avec l'ouvrage "[[Les Neuf Consciences du Malfini]]" ? <!-- cm003 remplacée 2026-11-23 -->

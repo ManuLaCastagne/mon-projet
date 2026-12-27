@@ -44,11 +44,3 @@ Il a remporté le titre de champion junior de [[Roland-Garros]] en 1985, ce qui 
 Fait moins connu, [[Arnaud Boetsch]] est aussi célèbre pour sa victoire décisive en finale de la [[Coupe Davis]] en 1996, où il a sauvé trois balles de match contre l'équipe suédoise, scellant ainsi le troisième sacre de la [[France]] dans cette compétition prestigieuse. 
 
 Après sa retraite sportive en 1999, il est devenu directeur de la communication pour [[Rolex]], illustrant sa transition réussie du sport à une carrière dans le domaine du luxe.
-
-###### Archives questions
-
-Quel [[joueur de tennis]] français a remporté la [[Coupe Davis]] en [[1996]] grâce à sa victoire lors du dernier match contre [[Sweden]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a été sacré champion de [[France]] en simple en [[1994]] et a atteint les quarts de finale à [[Wimbledon]] en [[1992]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a reçu le [[Prix Jean Borotra]] en [[1996]] pour son esprit sportif et son implication dans la promotion du tennis en [[France]] ? <!-- cm003 archivée 2026-11-23 -->

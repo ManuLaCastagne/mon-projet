@@ -32,9 +32,3 @@ Traditionnellement, ce dispositif servait à écarter les drisses ou les écoute
 Le mot trouve ses origines dans le vocabulaire ancien des marins de la [[Marine Royale]] de France, qui ont marqué une bonne partie de l'histoire maritime depuis le règne de [[Louis XIV]].
 
 Aujourd'hui, le terme "boute-hors" est principalement utilisé dans des contextes historiques ou pour décrire les techniques de navigation d'époques révolues, souvent abordées dans des ouvrages de référence ou des musées comme le [[Musée National de la Marine]] à [[Paris]].
-
-###### Archives questions
-
-Quel mot désigne une espèce de bûche utilisée autrefois par les marins sur les plages pour faire avancer un canot à terre ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel terme est employé dans le vocabulaire maritime pour désigner une pièce de bois servant à désengluer un navire échoué ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,9 +48,3 @@ La capitale, [[Oulan-Bator]], est la ville la plus froide au monde, avec des tem
 Le désert de [[Gobi]], qui couvre une grande partie du sud de la Mongolie, est célèbre pour être l'un des seuls endroits sur Terre où l'on peut trouver des dunes de sable enneigées pendant l'hiver.
 
 Fait surprenant, en 1924, la Mongolie devint le deuxième pays après l'[[Union soviétique]] à adopter le communisme, époque où elle était étroitement alliée à son voisin soviétique.
-
-###### Archives questions
-
-Quel pays est considéré comme le berceau du [[chamanisme]], une des plus anciennes pratiques spirituelles au monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a vu l'émergence de l'[[Empire Mongol]] sous la direction de [[Gengis Khan]] au XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

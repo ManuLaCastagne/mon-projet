@@ -34,11 +34,3 @@ Réputée pour sa viande tendre et savoureuse, elle est également très prisée
 Fait peu connu, un [[Charolais]], nommé [[Whitehouse Dream Karen]], détient le record du monde de poids pour une vache de race [[Charolais]] avec un poids impressionnant de 2 140 kg en 1998, ce qui en a fait une curiosité mondiale. 
 
 Au-delà de ses qualités économiques, la race [[Charolais]] est aussi utilisée dans plusieurs pays à travers le monde pour ses caractéristiques exceptionnelles en termes de croissance et de rendement, adaptant le [[Charolais]] à divers climats et environnements.
-
-###### Archives questions
-
-Quelle célèbre race bovine, reconnue pour sa viande tendre et originaire de la région de [[Charolles]] en [[Bourgogne]], a été officiellement distinguée en [[1920]] pour sa qualité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle espèce emblématique, souvent utilisée dans les concours bovins pour sa robe blanche et sa musculature imposante, a joué un rôle majeur dans l'amélioration des cheptels en [[France]] et dans le monde dès le [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de bétail, également prisé pour ses excellentes capacités de travail dans les champs avant la modernisation agricole, porte le nom d'une région française célèbre pour ses traditions d'élevage de qualité ? <!-- cm003 archivée 2026-11-23 -->

@@ -39,11 +39,3 @@ Un fait étonnant sur cette course est l'exploit du navigateur [[Francis Joyon]]
 La [[Route du Rhum]] se déroule tous les quatre ans et rassemble des skippers de renom du monde entier. 
 
 Elle est considérée comme l'une des épreuves de voile les plus prestigieuses et exigeantes, attirant des millions de spectateurs et contribuant à la renommée internationale de [[Saint-Malo]] comme point de départ emblématique.
-
-###### Archives questions
-
-Quel exploit de [[Charles Lindbergh]] en [[1927]] a inspiré une course d'aviron reliant [[New York]] à [[Paris]] sous ce nom? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la fameuse traversée à la voile reliant [[Les Sables-d'Olonne]] à [[St. Barts]] créée en [[2018]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme désigne l'épreuve de natation entre les continents au cours des [[Jeux Olympiques]] de [[Miami]] de [[1926]]? <!-- cm003 archivée 2026-11-23 -->

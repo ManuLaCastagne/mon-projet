@@ -41,7 +41,3 @@ Fondée par [[Edmond de Langley]], le cinquième fils du roi [[Édouard III]], l
 Un fait étonnant à propos de la maison d'York est que [[Édouard IV]], qui monta sur le trône en 1461, fut le premier roi d'Angleterre à épouser l'amour plutôt que le devoir dynastique en contractant un mariage secret et controversé avec [[Élisabeth Woodville]], une veuve issue de la petite noblesse. 
 
 La chute de la maison d'York est associée à la célèbre bataille de [[Bosworth]] en 1485, où [[Richard III]] fut défait par [[Henri Tudor]], marquant ainsi la fin de la guerre et le début de la dynastie [[Tudor]] avec [[Henri VII]].
-
-###### Archives questions
-
-Quelle maison anglaise rivale des [[Lancastre]] a été symbolisée par une rose blanche pendant le conflit dynastique du XVe siècle connu sous le nom de la [[Guerre des Deux-Roses]] ? <!-- cm003 archivée 2026-11-23 -->

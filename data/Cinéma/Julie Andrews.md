@@ -48,11 +48,3 @@ Deux ans plus tard, en 1966, elle a captivé le public dans [[La Mélodie du bon
 [[Julie Andrews]] a également collaboré avec le réalisateur [[Blake Edwards]], son époux, dans plusieurs films, dont [[Victor/Victoria]] en 1982, où elle a démontré sa gamme vocale impressionnante et son sens aiguisé de la comédie. 
 
 En 2000, elle a été élevée au rang de [[Dame Commandeur de l'Ordre de l'Empire britannique]] pour ses contributions exceptionnelles aux arts, consolidant son statut de légende du cinéma.
-
-###### Archives questions
-
-Quel actrice a prêté sa voix pour le personnage de [[Reine Lillian]] dans le film d'animation [[Shrek 2]] sorti en 2004 ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a remporté un [[Oscar de la meilleure actrice]] pour son rôle de [[Mary Poppins]] lors de la cérémonie de 1965 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel actrice a dû refuser un rôle important dans [[My Fair Lady]] en 1964 malgré son succès sur scène en raison d'un choix de casting du réalisateur ? <!-- cm003 remplacée 2026-11-23 -->

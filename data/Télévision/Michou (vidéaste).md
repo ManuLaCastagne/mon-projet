@@ -39,7 +39,3 @@ Il s'est fait connaître sur [[YouTube]] dès 2015 en publiant des vidéos de je
 En 2019, il a rejoint le collectif de vidéastes français [[Team Crouton]], ce qui a considérablement élargi son audience et sa notoriété. 
 
 Fait étonnant : en 2020, il a participé à une session de jeu en ligne de 24 heures consécutives pour un événement caritatif, récoltant des fonds significatifs pour des associations, un exploit qui a captivé ses fans et été largement relayé sur les réseaux sociaux.
-
-###### Archives questions
-
-Quel vidéaste a été choisi en 2022 pour prêter sa voix à un personnage dans le film d'animation [[Les Minions 2 : Il était une fois Gru]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

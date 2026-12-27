@@ -48,11 +48,3 @@ Sa capitale, [[Tegucigalpa]], est la ville la plus peuplée du pays, avec une al
 Un fait étonnant concernant le [[Honduras]] est qu'il abrite le [[Parc national de Río Plátano]], une réserve de biosphère inscrite au Patrimoine mondial de l'[[UNESCO]] depuis 1982, qui renferme une biodiversité impressionnante ainsi que des vestiges d’anciennes civilisations. 
 
 Le [[Honduras]] détient également un record fascinant : la "[[Lluvia de Peces]]" est un phénomène naturel énigmatique qui se produit depuis le XIXe siècle, où des poissons vivants tombent du ciel lors de fortes pluies dans la ville de [[Yoro]].
-
-###### Archives questions
-
-Quel est le seul pays d'[[Amérique centrale]], en dehors de [[Nicaragua]] et [[Costa Rica]], qui a son littoral bordé par à la fois l'océan [[Pacifique]] et la mer des [[Caraïbes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a vu [[Copán]], une des plus célèbres cités mayas, atteindre son apogée entre les [[VIIe]] et [[IXe siècles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a été le premier en [[Amérique centrale]] à établir une alliance officielle avec la [[République populaire de Chine]] en 2023 ? <!-- cm003 remplacée 2026-11-23 -->

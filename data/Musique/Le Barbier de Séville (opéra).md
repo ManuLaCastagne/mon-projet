@@ -45,9 +45,3 @@ Basé sur la comédie éponyme de [[Pierre-Augustin Caron de Beaumarchais]], cet
 Fait peu connu, la première représentation fut un désastre en raison d'une série de mésaventures et d'un public hostile, mais l'œuvre connut un triomphe dès sa deuxième représentation, devenant l'un des opéras les plus joués au monde. 
 
 C'est d'ailleurs avec cet opéra que [[Rossini]] a réussi à établir un record surprenant : il aurait composé toute la partition en moins de trois semaines, une performance impressionnante qui témoigne de son génie musical.
-
-###### Archives questions
-
-En quelle année l'opéra [[Le Barbier de Séville]] de [[Gioachino Rossini]] a-t-il été présenté pour la première fois au [[Teatro Argentina]] de Rome ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre opéra de [[Gioachino Rossini]], créé en 1816, raconte les aventures de [[Figaro]], un personnage également présent dans [[Les Noces de Figaro]] de [[Wolfgang Amadeus Mozart]] ? <!-- cm003 remplacée 2026-11-23 -->

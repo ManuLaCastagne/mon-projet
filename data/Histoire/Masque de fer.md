@@ -42,11 +42,3 @@ Son surnom provient du masque qu'il était supposé porter, bien que certaines s
 [[Voltaire]] a popularisé l'histoire du Masque de Fer dans son ouvrage "Le Siècle de Louis XIV", amplifiant le mystère qui entoure l'identité du captif, qui pourrait avoir été le frère jumeau secret de [[Louis XIV]]. 
 
 Un fait étonnant demeure : selon certains récits, l'homme au masque de fer aurait même été emprisonné dans plusieurs lieux distincts, tels que le fort de [[Pignerol]], la forteresse d'[[Exilles]], et l'île [[Sainte-Marguerite]] avant d'être transféré à la Bastille, ce qui montre l'importance que l'État accordait à la confidentialité de son emprisonnement.
-
-###### Archives questions
-
-Quel célèbre prisonnier, souvent considéré comme un mystère historique, a été emprisonné à la [[Bastille]] en 1698 portant un masque qui cachait son identité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique, détenu sous le règne de [[Louis XIV]], a été mentionné pour la première fois dans les mémoires de [[Voltaire]] publiés en 1751 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prisonnier mystérieux, dont l'identité n'a jamais été confirmée, a été transporté au château d'[[If]] en 1687 sous le nom de [[Marchialy]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

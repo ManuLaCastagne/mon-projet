@@ -46,7 +46,3 @@ Achevée en 1955, elle est un chef-d'œuvre de l'architecture moderne, célèbre
 Un fait étonnant est que bien que [[Le Corbusier]] soit connu pour ses créations urbaines en béton, il a intégré des vitraux colorés dans cette chapelle, ce qui est inhabituel par rapport à son style habituel minimaliste. 
 
 En 2016, elle a été inscrite au patrimoine mondial de l'[[UNESCO]] en raison de son importance architecturale unique.
-
-###### Archives questions
-
-Quel édifice religieux, connu pour ses formes organiques et son toit ondulé, a résisté à un projet controversé d'ajout d'un monastère conçu par [[Renzo Piano]] dans les années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

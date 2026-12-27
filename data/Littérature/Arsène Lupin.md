@@ -25,7 +25,6 @@ culture_g_justification: "Héros littéraire français emblématique, exploitabl
 revue_claude: 2026-12-20
 ---
 
-
 ![Image de Arsène Lupin](https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsene_Lupin_art_Pierre_La_Fit.png)
 
 ###### Questions
@@ -46,11 +45,3 @@ Un fait étonnant est que [[Arsène Lupin]] a failli ne pas s'appeler ainsi ; in
 Dans le roman publié en 1907 par [[Maurice Leblanc]], "[[Arsène Lupin contre Herlock Sholmès]]," le personnage de détective rivalise directement avec une version parodique de [[Sherlock Holmes]], résultat des droits d'auteur discutables de l'époque.
 
 Le roman "[[L'Aiguille creuse]]" de 1909 reste l'un des plus célèbres, où [[Arsène Lupin]] découvre un trésor caché légendaire en Normandie, consolidant son statut de génie du crime reconnu par une longue série d'adaptations théâtrales et cinématographiques.
-
-###### Archives questions
-
-Quel personnage fictif, créé par [[Maurice Leblanc]] en [[Mutinerie de Potemkine]], est souvent comparé à [[Sherlock Holmes]] pour ses talents de déguisement et ses enquêtes intelligentes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série des années 1970 Le comédien québécois Yvon Bouchard interprétait le rôle du fidèle chauffeur-valet [[Grognard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la littérature française a été interprété par de nombreux acteurs, dont [[Georges Descrières]] dans une série télévisée des [[années 1970]] ? <!-- cm003 remplacée 2026-11-23 -->

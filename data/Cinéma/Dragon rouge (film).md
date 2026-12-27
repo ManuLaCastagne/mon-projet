@@ -48,11 +48,3 @@ Il sert de préquelle au célèbre film [[Le Silence des agneaux]], et met en sc
 L'intrigue tourne autour de l'enquêteur [[Will Graham]], joué par [[Edward Norton]], cherchant à capturer le tueur en série connu sous le nom de la [[Mâchoire déchiqueteuse]]. 
 
 Un fait étonnant à propos de [[Dragon rouge]] est que l'actrice [[Emily Blunt]] a fait ses débuts dans le cinéma américain dans ce film, bien qu'elle soit non créditée dans son rôle mineur, ce qui constitue un point de départ remarquable pour sa carrière internationale.
-
-###### Archives questions
-
-Dans quel film de [[Brett Ratner]] sorti en 2002 retrouve-t-on [[Edward Norton]] dans le rôle d'un enquêteur du [[FBI]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique est basée sur le roman de [[Thomas Harris]] publié en 1981, et met en scène le personnage de [[Hannibal Lecter]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film le personnage de [[Francis Dolarhyde]] est-il interprété par [[Ralph Fiennes]]? <!-- cm003 remplacée 2026-11-23 -->

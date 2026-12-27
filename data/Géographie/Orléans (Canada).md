@@ -48,11 +48,3 @@ Historiquement, Orléans a été annexée à [[Ottawa]] en 2001, ce qui a contri
 Un fait étonnant est qu'une mosaïque géante composée de pelouses peintes dans plusieurs parcs locaux a valu à Orléans de détenir le record de la plus grande mosaïque de pelouses peintes au monde en 2019. 
 
 Avec un mélange unique de cultures et une communauté active, Orléans reste un lieu populaire pour les familles, attirant ceux qui recherchent un environnement accueillant près du centre animé d'[[Ottawa]].
-
-###### Archives questions
-
-Quelle ville canadienne célèbre pour ses nombreux parcs et espaces verts est située dans la région d'[[Ottawa]], province de l'[[Ontario]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel quartier, faisant partie de la ville d'[[Ottawa]] depuis 2001, était autrefois une communauté indépendante dans l'est de la province de l'[[Ontario]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle banlieue d'[[Ottawa]], située à l'est de la rivière [[Rideau]], trouve-t-on un développement rapide depuis les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

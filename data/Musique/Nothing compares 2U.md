@@ -43,11 +43,3 @@ Cependant, c'est l'interprétation de [[Sinéad O'Connor]] en 1990 qui a propuls
 Un fait étonnant est que la version de [[Sinéad O'Connor]] n'a connu le succès qu'à partir d'une reprise, atteignant notamment la première place du [[Billboard Hot 100]] aux États-Unis en 1990. 
 
 De plus, le clip vidéo de la chanson, mettant en scène uniquement le visage expressif d'[[O'Connor]], est considéré comme l'un des plus emblématiques de l'histoire de la musique.
-
-###### Archives questions
-
-Quel morceau a permis à [[Sinéad O'Connor]] d'atteindre la première place des [[Billboard Hot 100]] aux [[États-Unis]] en 1990, devenant ainsi son plus grand succès mondial ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel titre a été élu meilleure chanson de l'année par les [[MTV Video Music Awards]] en 1990 et est connu pour son clip minimaliste en gros plan de la chanteuse [[Sinéad O'Connor]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson écrite par [[Prince]] en 1984 est devenue célèbre grâce à l'interprétation de [[Sinéad O'Connor]] en 1990 ? <!-- cm003 remplacée 2026-11-23 -->

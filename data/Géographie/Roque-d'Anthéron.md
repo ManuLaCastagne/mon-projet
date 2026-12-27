@@ -49,11 +49,3 @@ Elle est principalement connue pour son prestigieux [[Festival International de 
 Un fait étonnant à propos de Roque-d'Anthéron : elle abrite un parc animalier unique en France, le [[Grimmland]], qui est exclusivement dédié aux contes et légendes, ce qui en fait une destination familiale captivante et méconnue. 
 
 De plus, la commune se trouve à proximité de nombreux sites touristiques majeurs, tels que le [[Luberon]] et ses célèbres villages perchés, offrant une riche variété d'activités culturelles et de plein air.
-
-###### Archives questions
-
-Quel village provençal abrite le [[Parc du Château de Florans]], réputé pour ses concerts en plein air? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle commune française se déroule chaque été depuis 1981 le célèbre [[Festival International de Piano]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle localité trouve-t-on l'[[Abbaye de Silvacane]], datant de 1175, dans la région [[Provence-Alpes-Côte d'Azur]]? <!-- cm003 remplacée 2026-11-23 -->

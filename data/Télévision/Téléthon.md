@@ -41,11 +41,3 @@ Ce marathon télévisuel se déroule généralement durant 30 heures consécutiv
 En [[1996]], le Téléthon a atteint un record en récoltant plus de 456 millions de francs, l'équivalent de près de 70 millions d'euros, établissant une marque historique dans le domaine caritatif français. 
 
 Fait surprenant, c'est l'animateur [[Sébastien Folin]] qui, en [[2004]], a animé une partie du Téléthon depuis le [[Centre National d'Études Spatiales]] (CNES) à [[Kourou]], devenant ainsi la première personne à présenter une émission depuis le sol guyanais pour cet événement.
-
-###### Archives questions
-
-Quelle émission rassemble chaque année de nombreux Français lors d'un marathon télévisuel de 30 heures pour collecter des fonds sous l'égide de l'[[AFM-Téléthon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement télévisuel caritatif annuel a été diffusé pour la première fois en [[France]] en [[1987]] pour soutenir la recherche sur les maladies génétiques rares ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme marquant de solidarité, souvent animé par des célébrités, a contribué à collecter plus de 100 millions d'euros lors de son édition en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

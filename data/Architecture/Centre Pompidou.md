@@ -44,11 +44,3 @@ Ce bâtiment avant-gardiste est particulièrement célèbre pour son apparence �
 Un fait étonnant est qu'il détient le record du musée d'art moderne avec la plus grande bibliothèque publique d'information ouverte sur le monde, attirant près de 3,5 millions de visiteurs par an. 
 
 Le centre est également remarquable pour sa rénovation rapide et complète en 1997, juste vingt ans après son ouverture, illustrant son importance et son impact culturel continu.
-
-###### Archives questions
-
-Quel centre culturel situé dans le quartier de [[Beaubourg]] à Paris a été conçu par les architectes [[Renzo Piano]] et [[Richard Rogers]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment parisien, inauguré en 1977, est connu pour son architecture innovante présentant ses éléments structurels et techniques à l'extérieur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice, célèbre pour son escalator extérieur offrant une vue sur Paris, a été nommé en hommage à un ancien président de la République française ? <!-- cm003 archivée 2026-11-23 -->

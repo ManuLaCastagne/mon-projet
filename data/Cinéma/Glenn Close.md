@@ -49,11 +49,3 @@ Quelle actrice incarne Cruella d'Enfer dans [[Les 101 Dalmatiens]] (1996), adapt
 Elle est particulièrement célèbre pour son rôle dans le thriller psychologique [[Fatal Attraction]], sorti en 1987, où elle interprète Alex Forrest, un personnage complexe et mémorable. 
 
 En outre, elle a incarné la marquise de Merteuil dans l'adaptation cinématographique des [[Les Liaisons Dangereuses]], sortie en 1988, consolidant son statut d'actrice polyvalente et talentueuse.
-
-###### Archives questions
-
-Dans quel film de 1988 l'actrice [[Glenn Close]] incarne-t-elle le rôle de la fascinante Marquise de Merteuil dans l'adaptation cinématographique [[Liaisons fatales]] du roman épistolaire [[Les Liaisons dangereuses]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2021, pour quel film [[Glenn Close]] a-t-elle été nominée à la fois aux Oscars et aux [[Razzie Awards]], ce qui est un fait rare pour une actrice dans la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle [[Glenn Close]] a-t-elle incarné dans le film de [[Cruella De Vil]] en 1996 qui est une adaptation en prises de vues réelles d'un célèbre film d'animation sorti en 1961 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,11 +37,3 @@ Initialement nommée [[King's College]], elle est la cinquième plus ancienne un
 Un fait étonnant est que [[Columbia University]] dispose du plus grand groupe d'alumni lauréats du [[Prix Nobel]], avec plus de 80 lauréats affiliés jusqu'à présent.  
 
 Notamment, le campus de [[Morningside Heights]] a été conçu par les célèbres architectes [[McKim, Mead & White]], qui ont également travaillé sur le [[Madison Square Garden]].
-
-###### Archives questions
-
-Quel établissement a été le premier aux [[États-Unis]] à proposer un doctorat en [[chimie]] dès l'année [[1868]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était l'employeur de [[Charles H. Townes]] lorsqu'il a remporté le [[Prix Nobel de Physique]] en [[1964]] pour ses travaux sur le [[laser]] et le [[maser]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel institut universitaire a été le lieu où l'astronome [[Edwin Hubble]] a obtenu son doctorat en [[1924]] avant de faire la célèbre découverte de l'expansion de l'[[univers]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -49,7 +49,3 @@ Il a été nommé Garde des Sceaux, Ministre de la Justice, en juin 1981 et a im
 Peu de gens savent que [[Robert Badinter]] a également été un pionnier dans la création du Conseil Constitutionnel français, mais un fait encore plus étonnant est sa participation active à la négociation des [[Accords de Matignon]] en 1988 pour résoudre la crise de la Nouvelle-Calédonie. 
 
 En dehors de sa carrière politique, il a aussi marqué l'histoire en présidant la [[Commission des lois]] du [[Sénat]] de 2011 à 2014, ce qui en fait le seul ancien Garde des Sceaux à avoir occupé de telles fonctions législatives.
-
-###### Archives questions
-
-Qui a fondé, aux côtés de [[Françoise Giroud]], la revue [[Réforme]] en [[1949]] avant de devenir une figure incontournable de la politique judiciaire française ? <!-- cm003 archivée 2026-11-23 -->

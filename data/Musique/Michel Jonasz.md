@@ -49,9 +49,3 @@ Le chanteur et compositeur [[Michel Jonasz]] a marqué la scène musicale franç
 Un fait étonnant à mentionner est que Michel Jonasz a remporté en 1993 le Victoire de la Musique de l'album de l'année pour "Où est la source", alors qu'il était en compétition avec des artistes comme [[Alain Souchon]] et [[Jean-Jacques Goldman]]. 
 
 En plus de sa carrière musicale, il a également fait des apparitions remarquées au cinéma, comme dans le film "Qu’est-ce qui fait courir David ?" de [[Élie Chouraqui]], enrichissant ainsi son parcours artistique.
-
-###### Archives questions
-
-Qui a remporté la catégorie [[Meilleur interprète masculin]] lors des [[Victoires de la Musique]] de 1985 pour son album "[[Unis Vers l'Uni]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur français a interprété la chanson "Les Vacances au bord de la mer" issue de l'album "[[Les Années 80 commencent]]" sorti en 1981 ? <!-- cm003 remplacée 2026-11-23 -->

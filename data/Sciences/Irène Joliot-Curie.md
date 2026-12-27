@@ -45,9 +45,3 @@ Quelle scientifique, fille de [[Pierre et Marie Curie]], a été nommée sous-se
 Un fait étonnant et peu connu à son sujet est qu'elle est devenue sous-secrétaire d'État à la Recherche scientifique en France en 1936, devenant une des premières femmes à occuper un poste gouvernemental de ce niveau. 
 
 Enfin, elle a également été directrice de l'[[Institut du Radium]], où elle a dirigé des recherches scientifiques cruciales jusque dans les années 1950.
-
-###### Archives questions
-
-Qui a travaillé avec son mari, [[Frédéric Joliot-Curie]], sur les réactions en chaîne nucléaires, contribuant à la découverte des neutrinos, après des expériences marquantes dans les années [[1930]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel membre de la famille [[Curie]] a été nommé sous-secrétaire d'État à la Recherche scientifique du gouvernement français en [[1936]] ? <!-- cm003 remplacée 2026-11-23 -->

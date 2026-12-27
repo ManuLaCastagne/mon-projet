@@ -44,7 +44,3 @@ Monté sur le trône en [[1322]], il règne pendant six ans marqués par des ré
 Fait étonnant, Charles IV est le seul roi de France à être couronné avec la Couronne de fer des Lombards en [[Monza]] lors de son voyage en [[Italie]], ce qui marque un rapprochement exceptionnel auprès du Saint-Empire.  
 
 Son règne s'achève abruptement en [[1328]] sans héritier mâle, ce qui mène à la guerre de Cent Ans en raison de la crise de succession et marque la fin de la lignée directe capétienne.
-
-###### Archives questions
-
-Quel roi a permis la restitution de l'[[Agenais]] à la France lors du traité d'[[Amiens]] en [[1327]] ? <!-- cm003 archivée 2026-11-23 -->

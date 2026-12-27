@@ -41,7 +41,3 @@ L'église de [[Saint-Sulpice]], située dans le quartier de [[Saint-Germain-des-
 Un fait étonnant à son sujet est la présence d'un gnomon, construit en [[1743]] par [[Henry Sully]] et l'astronome [[Pierre-Charles Le Monnier]], utilisé pour la détermination précise de l'équinoxe de printemps, ce qui contribue à sa notoriété parmi les amateurs de science et d'histoire. 
 
 L'église a également été popularisée récemment grâce au roman [[Da Vinci Code]] de [[Dan Brown]], dans lequel elle joue un rôle central, renforçant ainsi sa place dans la culture populaire mondiale.
-
-###### Archives questions
-
-Où peut-on admirer un gnomon astronomique remarquable, utilisé historiquement pour prévoir les dates de [[Pâques]], installé lors de la construction de cette église au XVIIème siècle? <!-- cm003 archivée 2026-11-23 -->

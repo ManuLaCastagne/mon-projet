@@ -33,7 +33,3 @@ Dans les marchés animés de [[Paris]], l'éventaire est un symbole de la vitali
 Des écrivains comme [[Émile Zola]] ont immortalisé l'éventaire dans leurs œuvres, le décrivant comme une scène vivante et colorée de la vie quotidienne. 
 
 De nos jours, à travers le monde, des villes comme [[Marrakech]] ou [[Istanbul]] continuent de fasciner par leurs souks remplis d'éventaires où se mêlent couleurs, odeurs et histoire.
-
-###### Archives questions
-
-Quel terme désigne un étalage de marché souvent utilisé par les commerçants des rues pour présenter leurs produits à la vue des passants, évoqué par [[Émile Zola]] dans son ouvrage sur les [[Halles]] de [[Paris]]? <!-- cm003 archivée 2026-11-23 -->

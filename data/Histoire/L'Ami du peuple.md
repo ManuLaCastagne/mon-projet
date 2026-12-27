@@ -41,11 +41,3 @@ Publié jusqu'en [[1793]], il était connu pour ses critiques acerbes contre les
 Fait étonnant, ce journal a été financé, en partie, par la perspicacité de Marat pour déjouer les tentatives de censure et les poursuites judiciaires, ce qui montre son ingéniosité à maintenir la parution face à l'opposition sévère de l'époque. 
 
 L'Ami du peuple est resté emblématique pour son impact sur l'opinion publique française, jouant un rôle crucial dans la mobilisation des masses pendant ces années tumultueuses.
-
-###### Archives questions
-
-Quel journal révolutionnaire français était destiné à informer et à influencer le peuple à travers des articles passionnés et souvent polémiques durant les années [[1789]] à [[1793]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel journal fondé en [[1789]] est considéré comme emblématique de la [[Révolution française]] et a été édité par [[Jean-Paul Marat]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était le titre du journal fréquemment associé aux idées radicales promues par [[Jean-Paul Marat]], qui fut assassiné par [[Charlotte Corday]] en [[1793]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -33,9 +33,3 @@ Quel domaine scientifique a été révolutionné par la publication de la théor
 ###### Description
 
 L'[[Astrophysique]] est une branche fascinante de l'astronomie dédiée à l'étude des propriétés physiques des objets célestes et des phénomènes qui s'y produisent. Un fait étonnant est que l'astrophysicienne [[Cecilia Payne-Gaposchkin]], née à [[Wendover]] en 1900, fut la première à démontrer, en 1925, que l'hydrogène est l'élément le plus abondant dans les étoiles, un point crucial longtemps sous-estimé. La [[NASA]] a publié en 2018 des estimations montrant que notre galaxie, [[la Voie lactée]], héberge environ 100 millions de trous noirs, des reliques énigmatiques d'étoiles massives en fin de vie. Un record rarement mentionné est la découverte de la galaxie GN-z11 en 2016, située à 13,4 milliards d'années-lumière, ce qui en fait la galaxie la plus lointaine jamais détectée, nous offrant une fenêtre unique sur l'univers jeune.
-
-###### Archives questions
-
-Quel domaine a été marqué par la découverte des [[trous noirs]] par [[Stephen Hawking]] et d'autres chercheurs dans les années [[1970]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel champ scientifique musulman le savant islamique [[Ibn al-Haytham]] a-t-il contribué par ses travaux précurseurs sur l'optique et la lumière au 11ème siècle ? <!-- cm003 archivée 2026-11-23 -->

@@ -53,9 +53,3 @@ Connu pour ses talents variés, il était aussi architecte et a dessiné les pla
 Un fait étonnant sur [[Histoire/Thomas Jefferson]] est qu'il possédait une vaste bibliothèque comptant près de 6 500 livres, qu'il vendit en 1815 pour reconstruire la [[Bibliothèque du Congrès]], rendant celle-ci la plus grande bibliothèque du monde à l'époque. 
 
 Bien que fervent défenseur des droits des hommes, [[Jefferson]] possédait plus de 600 esclaves et n'a pas libéré la plupart d'entre eux, suscitant une complexité dans l'évaluation de son héritage.
-
-###### Archives questions
-
-Quel homme politique a fondé l'[[Université de Virginie]] en [[1819]], devenant ainsi un pionnier de l'enseignement supérieur aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel [[Président des États-Unis]] a eu lieu l'expédition de [[Lewis et Clark]], lancée en [[1804]] pour explorer les territoires à l'ouest du [[Mississippi (état)]] ? <!-- cm003 remplacée 2026-11-23 -->

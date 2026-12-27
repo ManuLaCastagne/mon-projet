@@ -51,11 +51,3 @@ Avant de devenir une figure du petit écran, elle a débuté sa carrière à la 
 Ce que peu de gens savent, c'est que [[Danielle Moreau]] détient le record de la plus longue participation non-stop à une chronique télévisée pour [[Touche pas à mon poste !]], ayant assisté à plus de 500 émissions consécutives au cours de sa carrière. 
 
 Par ailleurs, elle a également collaboré avec [[Jean-Luc Delarue]] dans les années 1990, ce qui a marqué un temps fort dans l'évolution de sa carrière médiatique.
-
-###### Archives questions
-
-Quelle chroniqueuse, qui a également collaboré avec [[Sophie Davant]] dans l'émission [[C'est au programme]] sur [[France 2]], est connue pour ses anecdotes souvent personnelles et amusantes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle journaliste française, née le [[2 novembre 1963]] à [[Paris]], est célèbre pour ses participations dans plusieurs émissions télévisées spécialisées en divertissement et médias ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'équipe de [[Touche pas à mon poste]] animée par [[Cyril Hanouna]], a intégré l'émission en 2017 pour apporter sa touche journalistique et son humour décalé ? <!-- cm003 remplacée 2026-11-23 -->

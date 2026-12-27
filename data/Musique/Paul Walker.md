@@ -50,11 +50,3 @@ En dehors de sa carrière cinématographique, [[Paul Walker]] était passionné 
 Fait peu connu, en 2001, [[Paul Walker]] a été élu parmi les "50 personnes les plus belles" par le magazine People, un témoignage de sa notoriété grandissante à l'époque. 
 
 En 2013, année de son tragique décès, il s'est aussi illustré comme un fervent philanthrope, ayant fondé l'organisation [[Reach Out Worldwide]] en 2010 pour apporter de l'aide lors de catastrophes naturelles.
-
-###### Archives questions
-
-Quel acteur de [[Fast and Furious]] a été mentionné dans la chanson "[[See You Again]]" de [[Wiz Khalifa]] et [[Charlie Puth]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la chanson "[[Remember]]" de [[Becky G]] sortie en 2019, quel acteur est évoqué pour son impact durable sur le cinéma et sa tragique disparition ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur est célébré dans la chanson "[[If I Die Young (Remix)]]" en 2014 pour sa contribution au cinéma et son engagement humanitaire ? <!-- cm003 remplacée 2026-11-23 -->

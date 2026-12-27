@@ -41,7 +41,3 @@ Un fait étonnant, peu connu, est que le microphone à charbon, une technologie 
 Les microphones dynamiques, que l'on trouve couramment dans les concerts, ont vu le jour grâce aux travaux de [[Georg Neumann]] qui, en [[1928]], a fondé une entreprise éponyme à Berlin, développant l'un des premiers modèles de microphones à condensateur de qualité studio. 
 
 En 2013, lors d'un festival en [[Norvège]], le record mondial Guinness du "plus grand microphone fonctionnel" a été établi avec un micro mesurant 5 mètres de long, illustrant ainsi l'importance et l'ingéniosité autour de cet appareil.
-
-###### Archives questions
-
-Quel appareil, souvent associé à la captation de sons ambiants et utilisé par les scientifiques pour enregistrer des données biométriques, a été un élément central dans l'évolution des tests de [[sonar]] sous-marin pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

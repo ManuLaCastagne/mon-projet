@@ -37,7 +37,3 @@ identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Auteur franco-canadien de science-fiction et de polars assez confidentiel, rarement nécessaire pour un joueur généraliste."
 ---
-
-###### Archives questions
-
-Question : En 2012, à quel écrivain franco-canadien de science-fiction et de polars doit-on le roman "[[Satellite Sisters]]"... <!-- cm072 ecarter 2026-12-23 -->

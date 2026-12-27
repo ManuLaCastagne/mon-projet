@@ -38,11 +38,3 @@ En 1836, Naundorf, qui réussit à rassembler autour de lui de nombreux partisan
 Malgré ses efforts, il meurt en 1845 à [[Delft]] aux [[Pays-Bas]], où il laisse une descendance qui parvient à conserver le nom de [[Bourbon]] tout en revendiquant son lien royal. 
 
 Fait étonnant : en 1950, des tests ADN poussés sur ses descendants ont confirmé que Naundorf n'était pas biologiquement lié à [[Marie-Antoinette]] et à [[Louis XVI]], mettant définitivement fin à ce qui a été l'une des plus fameuses impostures de l'histoire.
-
-###### Archives questions
-
-Quel prétendant controversé affirmait être [[Louis XVII]] en s'exilant à [[Berlin]] en [[1834]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme, décédé en [[1884]], revendiquait être le fils survivant de [[Marie-Antoinette]] et de [[Louis XVI]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage historique a suscité des débats interminables sur sa véritable identité après son installation en [[Pays-Bas]] en [[1836]] ? <!-- cm003 archivée 2026-11-23 -->

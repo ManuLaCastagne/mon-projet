@@ -50,9 +50,3 @@ L'histoire se déroule dans le nord de la France, décrivant la vie des mineurs 
 Un fait peu connu est que le lancement de [[Germinal]] coïncide avec la création de la Troisième République en France, période de changements politiques significatifs, ce qui accentue la résonance sociale de l'œuvre. 
 
 En 1993, [[Germinal]] a été adapté en un film à grand succès, réalisé par [[Claude Berri]], avec [[Gérard Depardieu]] et [[Miou-Miou]], illustrant l'impact durable de cette œuvre sur la culture française.
-
-###### Archives questions
-
-Quel ouvrage de la série des [[Rougon-Macquart]], souvent considéré comme une œuvre maîtresse de la littérature naturaliste, se concentre sur la grève menée par les ouvriers de la mine de [[Montsou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel livre, ayant pour personnage principal [[Étienne Lantier]], trouve-t-on une description détaillée des luttes sociales et du monde ouvrier du XIXe siècle en France ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Le [[Rockefeller Center]], un emblème de l'[[architecture]] new-yorkaise, a ét
 Fait étonnant: bien que le [[Rockefeller Center]] soit inscrit au [[registre national des lieux historiques]] depuis [[1987]], il est surtout connu pour son immense patinoire, inaugurée en [[1936]], qui pouvait à l'époque accueillir simultanément plus de 150 patineurs. 
 
 Le centre est devenu l'un des lieux incontournables de la grande métropole américaine, notamment célèbre pour son gigantesque sapin de Noël illuminé chaque année au mois de décembre.
-
-###### Archives questions
-
-Quel lieu emblématique de [[Manhattan]], conçu par l'architecte [[Raymond Hood]], héberge des fresques murales et sculptures réalisées par de grands artistes, marque un point central pour le début des travaux en 1931 durant la Grande Dépression ? <!-- cm003 remplacée 2026-11-23 -->

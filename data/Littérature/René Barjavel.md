@@ -53,10 +53,6 @@ Fait étonnant : Barjavel a été l'un des premiers auteurs à théoriser le con
 
 En plus de sa carrière littéraire, il a été scénariste et dialoguiste de cinéma, notamment pour la série des films de [[Don Camillo]] avec Fernandel.
 
-###### Archives questions
-
-Quel auteur français de science-fiction a publié le roman [[Ravage]] en 1943, qui imagine une société paralysée par la panne de toutes les technologies modernes ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 En plus de sa carrière littéraire, il a participé à l'adaptation cinématographique de films français, notamment en tant que scénariste pour "La Chartreuse de [[Parme]]" en 1948. <!-- cm034 corrigée 2026-11-25 -->

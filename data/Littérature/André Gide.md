@@ -49,11 +49,3 @@ En 1947, il reçoit le [[Prix Nobel de littérature]] pour son œuvre riche en r
 Fait étonnant, peu connu du grand public, il est un des rares lauréats du Prix Nobel de littérature à avoir refusé de devenir membre de l'[[Académie française]], une institution prestigieuse qu'il considérait en désaccord avec sa quête de liberté. 
 
 La richesse thématique de son roman [[Les Faux-monnayeurs]], publié en 1925, et son journal personnel restent des œuvres majeures qui illustrent son exploration incessante des paradoxes de la condition humaine.
-
-###### Archives questions
-
-Quel écrivain français a reçu le [[Prix Nobel de littérature]] en 1947 pour ses contributions remarquables à la littérature, notamment à travers des œuvres comme "Les Faux-Monnayeurs" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a cofondé en 1909 la [[Nouvelle Revue Française]], une revue littéraire influente, avec des figures telles que [[Jean Schlumberger]] et [[Gaston Gallimard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de "[[L'Immoraliste]]" a publiquement révélé son [[homosexualité]] dans son journal intime en 1924, provoquant des débats dans la société française de l'époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Proche de la rivière [[Madon]], la ville a vu naître de nombreux artisans de r
 Un fait étonnant sur [[Mirecourt]] est que cette petite ville détient le record du plus grand musée régional consacré uniquement au violon et à l'archèterie, inauguré en 1974, témoignant de son rôle central dans l'histoire de la musique. 
 
 En 1774, Mirecourt a été connectée au monde grâce à la construction de la route royale reliant [[Nancy]] à [[Épinal]], autrefois un axe important qui a favorisé le développement économique de la région.
-
-###### Archives questions
-
-Dans quelle ville française, célèbre pour sa tradition de fabrication d'instruments à cordes, a été créée en 1970 l'École Nationale de Lutherie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune vosgienne est connue pour abriter le [[Musée de la Lutherie]] et de l'Archèterie françaises, fondé en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville située dans le [[Grand Est]] trouve-t-on l'une des plus anciennes mentions écrites relatives à la fabrication de violons en France, datant de 1791 ? <!-- cm003 remplacée 2026-11-23 -->

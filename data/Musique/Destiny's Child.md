@@ -42,7 +42,3 @@ Composé à sa formation de [[Beyoncé Knowles]], [[Kelly Rowland]] et [[Michell
 En 2001, [[Destiny's Child]] a enregistré le tube "Survivor", qui a valu au groupe un [[Grammy Award]] en 2002 pour la meilleure performance vocale R&B par un duo ou un groupe avec chant. 
 
 Fait étonnant, leur "Destiny's Child World Tour" en 2005 a été l'une des tournées les plus rentables de cette année-là, et le groupe détient le record du plus grand nombre de singles numéro 1 par un groupe féminin dans les années 2000.
-
-###### Archives questions
-
-Quel groupe s'est formé à [[Houston]], [[Texas]] en 1990 et a popularisé le genre [[R&B]] à la fin des années 1990 et au début des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

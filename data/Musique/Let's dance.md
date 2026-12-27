@@ -37,7 +37,3 @@ Sur quelle chanson de [[David Bowie]], sortie le 14 mars 1983, joue le guitarist
 La popularité de Bowie est à son apogée avec Let's Dance, son premier album chez EMI, sorti en 1983. Coproduit par Nile Rodgers de [[Chic]], c'est un disque dance-rock conçu pour plaire au plus grand nombre, sur lequel Bowie ne joue pour la première fois d'aucun instrument et se contente de chanter. 
 
 C'est un succès commercial planétaire : Let's Dance est certifié disque de platine au Royaume-Uni et aux États-Unis et les trois singles qui en sont tirés se classent dans le top 20 des ventes dans les deux pays. La chanson-titre atteint le sommet des hit-parades britannique et américain.
-
-###### Archives questions
-
-Quel tube des années 80 commence par le célèbre riff de guitare joué par [[Stevie Ray Vaughan]] et est l'un des singles les plus vendus de 1983 ? <!-- cm003 remplacée 2026-11-23 -->

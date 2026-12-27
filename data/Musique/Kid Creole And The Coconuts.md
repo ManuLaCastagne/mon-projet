@@ -39,11 +39,3 @@ Quel groupe new-yorkais est fondé par August Darnell, ancien membre du Dr. Buzz
 Un fait peu connu est qu'en 1982, leur album "Tropical Gangsters" a atteint le top 10 des charts au Royaume-Uni, propulsant le groupe sur la scène internationale, malgré un succès moins éclatant aux [[États-Unis]]. 
 
 Le record notable du groupe est d'avoir été nominé pour un [[Grammy Award]] en 1984 dans la catégorie "Best New Artist", une performance intrigante sachant que leur style musical était tout sauf nouveau, mais plutôt une réinvention cosmopolite.
-
-###### Archives questions
-
-Quel groupe musical, formé en [[1980]] par [[August Darnell]], est connu pour son mélange de styles allant du [[disco]] au [[salsa]], en passant par la [[new wave]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble musical, célèbre dans les années [[1980]], a sorti l'album "[[Tropical Gangsters]]", qui a atteint le sommet des charts au [[Royaume-Uni]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a été dirigé par un ancien membre de [[Dr. Buzzard's Original Savannah Band]] et a fait sensation avec des tubes comme "[[Annie, I'm Not Your Daddy]]" ? <!-- cm003 remplacée 2026-11-23 -->

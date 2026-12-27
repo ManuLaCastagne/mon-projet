@@ -46,9 +46,3 @@ Sa capitale, [[Iqaluit]], située sur l'île de [[Baffin]], a une population d'e
 Fait étonnant, le Nunavut abrite le [[parc national Quttinirpaaq]], le parc national le plus au nord du Canada, qui est aussi le deuxième plus au nord du monde, après celui du [[nord-est du Groenland]]. 
 
 En raison de sa latitude extrême, Iqaluit ne connaît ni lever ni coucher de soleil fin juin, ce qui offre des journées de 24 heures de lumière durant l'été.
-
-###### Archives questions
-
-Quel territoire canadien a adopté l'[[inuktitut]] comme l'une de ses langues officielles, reflétant ainsi la culture autochtone majoritaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la plus vaste région administrative du [[Canada]], créée officiellement en 1999 pour donner plus d'autonomie aux peuples [[Inuit]] ? <!-- cm003 remplacée 2026-11-23 -->

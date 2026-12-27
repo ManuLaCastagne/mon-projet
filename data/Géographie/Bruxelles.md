@@ -44,7 +44,3 @@ Quelle ville abrite le bâtiment [[Atomium]], construit à l'occasion de l'[[Exp
 ###### Description
 
 [[Bruxelles]] est la capitale de la [[Belgique]], située au cœur de l'Europe et souvent considérée comme le siège informel de l'Union européenne depuis la signature du traité de [[Maastricht]] en 1992. La célèbre [[Grand-Place]] de Bruxelles, datant du XVIIe siècle, est inscrite au patrimoine mondial de l'UNESCO depuis 1998. L'Atomium, un monument emblématique de Bruxelles construit pour l'[[Exposition universelle]] de 1958, représente une maille irrégulière de fer agrandie 165 milliards de fois. Enfin, le [[Manneken-Pis]], une statue en bronze datant de 1619, est l'une des attractions touristiques les plus connues de la ville, souvent habillé selon les fêtes et les événements.
-
-###### Archives questions
-
-En 1998, quelle ville a été déclarée la capitale européenne de la gastronomie, notamment pour ses célèbres [[gaufres]] et [[chocolats]] ? <!-- cm003 remplacée 2026-11-23 -->

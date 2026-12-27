@@ -30,11 +30,3 @@ Quelle capitale abrite le jardin botanique de Saint-Vincent, créé en 1763, des
 Fondée en 1765, elle possède une histoire riche, marquée par des influences britanniques et françaises. Le [[jardin botanique de Saint-Vincent]], créé en 1765 également, est l'un des plus anciens de l'hémisphère occidental et constitue une attraction majeure de la ville. 
 
 Kingstown est souvent appelée la « ville des arcs » en raison des nombreux arcs constituant des ponts en pierre, témoins de son passé colonial.
-
-###### Archives questions
-
-Quelle destination est réputée pour son marché aux produits locaux où les habitants de [[Saint-Vincent-et-les-Grenadines]] se retrouvent chaque semaine pour échanger leurs marchandises ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, située en tant que [[capitale]] de [[Saint-Vincent-et-les-Grenadines]], a été fondée par les Français en 1722 avant de devenir britannique plus tard ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se situe le [[Fort Charlotte]], une structure militaire construite en 1806 sur une colline surplombant la mer des Caraïbes ? <!-- cm003 remplacée 2026-11-23 -->

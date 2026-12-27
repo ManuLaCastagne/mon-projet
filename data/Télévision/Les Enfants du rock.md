@@ -46,11 +46,3 @@ Créée par [[Pierre Lescure]], elle visait à promouvoir la culture rock et les
 Parmi les animateurs emblématiques de l'émission figurent [[Antoine de Caunes]] et [[Jacky]], qui apportaient une touche audacieuse et avant-gardiste aux segments présentés. 
 
 Un fait étonnant est que l'émission a diffusé en exclusivité des clips souvent censurés ailleurs, parmi lesquels le clip provocateur de "[[Like A Virgin]]" de [[Madonna]], ce qui a permis de battre des records d'audience lors de certaines diffusions.
-
-###### Archives questions
-
-Dans quelle émission télévisée de [[France]] a débuté en 1984 la chronique culte [[Sex Machine]] animée par [[Jean-Pierre Dionnet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a été lancé par [[Antenne 2]] en 1982 pour promouvoir la culture rock en [[France]] avec une approche avant-gardiste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Au sein de quelle émission mythique des années 1980 a été diffusé le dernier entretien télévisé avec [[Serge Gainsbourg]] en 1988 ? <!-- cm003 remplacée 2026-11-23 -->

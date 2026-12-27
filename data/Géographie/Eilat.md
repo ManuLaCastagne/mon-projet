@@ -48,9 +48,3 @@ Entourée par le désert du [[Néguev]] et les montagnes de [[Edom]], elle bén�
 Un fait étonnant est que [[Eilat]] détient le record de la station de mer la plus au nord du monde à abriter des récifs coralliens, ce qui en fait une destination unique pour les amateurs de plongée sous-marine. 
 
 En 1985, [[Eilat]] a été déclarée zone franche, ce qui a grandement stimulé son économie et favorisé la croissance rapide du tourisme et du commerce.
-
-###### Archives questions
-
-Dans quelle ville israélienne a été inauguré en 1985 l'aéroport [[Eilat-Uvda]], cruciale pour le tourisme et le transport ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville israélienne fondée en 1951 qui constitue le point d'accès sud du pays à la mer Rouge et qui abrite l'un des plus grands aquariums du [[Moyen-Orient]], l'[[Observatoire sous-marin d'Eilat]] ? <!-- cm003 remplacée 2026-11-23 -->

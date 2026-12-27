@@ -41,7 +41,3 @@ Petite-fille du dieu [[Hélios]] et enchanteresse redoutable, elle est connue po
 Fait étonnant, après avoir épousé [[Jason]], [[Médée]] aurait, selon certaines versions mythologiques, rajeuni son père en le découpant en morceaux puis en le faisant cuire dans un chaudron pour régénérer ses pouvoirs, une technique de rajeunissement radicale mais fascinante pour son époque. 
 
 Elle est également célèbre pour ses actes de vengeance terribles, notamment en tuant ses propres enfants, ce qui a inspiré de nombreux écrivains au fil des siècles, dont l’auteur tragique [[Euripide]] au Ve siècle avant J.-C. dans sa pièce "Médée".
-
-###### Archives questions
-
-Quel personnage mythologique grec offre à [[Jason]] une tunique empoisonnée destinée à [[Créuse]], causant ainsi sa mort le jour de son mariage ? <!-- cm003 remplacée 2026-11-23 -->

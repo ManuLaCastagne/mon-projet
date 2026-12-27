@@ -34,11 +34,3 @@ Cette tortue est renommée pour sa mâchoire puissante et son allure préhistori
 En 2020, un individu de [[Tortue alligator]] âgé de 150 ans a été découvert, soulignant sa longévité remarquable qui peut facilement inspirer la curiosité des passionnés de nature.
 
 Un fait étonnant concernant cette espèce est que le plus grand spécimen jamais enregistré pesait environ 107 kg, ce qui en fait un sujet de choix pour les questions de culture générale sur les records animaliers.
-
-###### Archives questions
-
-Quel animal, connu pour sa morsure puissante, a inspiré les créateurs du film "Dents de la mer" sorti en [[1975]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel reptile, principalement originaire des rivières des [[États-Unis]], peut vivre jusqu'à [[100 ans]] et est reconnu pour son incroyable capacité de camouflage ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, parfois appelé le "dinosaure des marécages", a été étudié pour la première fois par le [[zoologiste Edward Drinker Cope]] en [[1869]] ? <!-- cm003 archivée 2026-11-23 -->

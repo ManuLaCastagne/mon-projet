@@ -46,11 +46,3 @@ En 2021, [[Tadej Pogacar]] a remporté une deuxième fois le [[Tour de France]],
 Un fait étonnant est que Pogacar a commencé le cyclisme presque par hasard, rejoignant un club local à l'âge de neuf ans, et a rapidement gravi les échelons pour devenir l'un des meilleurs cyclistes de sa génération.
 
 En 2026, il remporte son cinquième Tour de France, le troisième d'affilée, avec 6 min 26 s d'avance sur [[Remco Evenepoel]] ; le Français Paul Seixas, 19 ans, termine quatrième.
-
-###### Archives questions
-
-[[Quel coureur cycliste slovène a remporté le [[Tour de France]] à l'âge de 21 ans en [[2020]], devenant ainsi l'un des plus jeunes vainqueurs de l'histoire de la compétition]] ? <!-- cm003 archivée 2026-11-23 -->
-
-[[Quel cycliste a remporté, en [[2021]], à la fois le [[Tour de France]] et trois monuments du cyclisme, en établissant des performances remarquables dans le [[Tour de Lombardie]], [[Liège-Bastogne-Liège]] et le [[Tour de Lombardie]]]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel athlète a été récompensé par le [[Vélo d'Or]] en [[2020]] et [[2021]] pour ses performances exceptionnelles dans le monde du cyclisme professionnel]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Quel film de 2018 adapte une biographie de [[Neil Armstrong]] écrite par [[Jame
 [[First Man]], réalisé par [[Damien Chazelle]], est un film sorti en 2018 qui retrace la vie de l'astronaute américain [[Neil Armstrong]]. Il met en avant les défis personnels et professionnels qu'Armstrong a rencontrés entre 1961 et 1969, une période cruciale qui a culminé avec les premiers pas de l'homme sur la Lune.
 
 [[Ryan Gosling]] incarne ce personnage emblématique, illustrant la détermination et le courage qui ont défini Armstrong. Ce biopic est basé sur le livre de [[James R. Hansen]], "First Man: The Life of Neil A. Armstrong", publié en 2005.
-
-###### Archives questions
-
-Quel film basé sur le livre de [[James R. Hansen]] explore les sacrifices personnels et professionnels nécessaires pour la réalisation de l'une des missions les plus audacieuses de l'histoire spatiale ? <!-- cm003 remplacée 2026-11-23 -->

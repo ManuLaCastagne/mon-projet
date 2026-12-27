@@ -43,7 +43,3 @@ Bien que la discipline née dans le cadre des courses de [[Chevaux|chevaux]] en 
 Un fait surprenant concernant le 3000 mètres steeple est que, jusqu'à présent, aucun athlète n'a réussi à remporter deux médailles d'or consécutives aux [[Jeux Olympiques]] dans cette discipline. 
 
 [[Moses Kiptanui]], coureur originaire de [[Kèyo]], au [[Kenya]], est reconnu pour être le premier homme à avoir couru le 3000 mètres steeple en moins de huit minutes, avec un temps impressionnant de 7:59.18 en [[1995]].
-
-###### Archives questions
-
-Quel événement d'athlétisme, ajouté pour la première fois aux [[Jeux olympiques]] en [[1900]], se déroule sur une distance de 3000 mètres avec des obstacles et une rivière à franchir? <!-- cm003 remplacée 2026-11-23 -->

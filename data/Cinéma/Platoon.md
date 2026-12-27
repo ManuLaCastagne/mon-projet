@@ -44,9 +44,3 @@ Quel film, tourné aux [[Philippines]] juste après la révolution contre [[Ferd
 ###### Description
 
 [[Platoon]] est un film de guerre américain réalisé par [[Oliver Stone]], sorti en 1986. Ce film, qui se déroule pendant la [[guerre du Viêt Nam]], est largement inspiré de l'expérience personnelle de [[Stone]] en tant que soldat sur le terrain. Il a remporté l'[[Oscar du Meilleur Film]] en 1987, et Stone a également été récompensé par l'[[Oscar du Meilleur Réalisateur]] la même année. Le casting inclut des acteurs notables comme [[Charlie Sheen]], [[Willem Dafoe]] et [[Tom Berenger]], dont la performance a largement contribué à la renommée de ce chef-d'œuvre cinématographique.
-
-###### Archives questions
-
-Quel film a remporté l'Oscar du meilleur film en 1987, battant notamment ''[[Mission]]'' et ''[[Hannah and Her Sisters]]'' ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, tourné en partie aux [[Philippines]] pour reproduire les jungles du Vietnam, a valu à [[Willem Dafoe]] et [[Tom Berenger]] des nominations aux Oscars pour le meilleur acteur dans un second rôle ? <!-- cm003 remplacée 2026-11-23 -->

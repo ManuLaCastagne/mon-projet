@@ -49,11 +49,3 @@ Avec ses voiles blanches, rappelant celles d'un navire, il se dresse fièrement 
 Un fait étonnant est que [[Jørn Utzon]] n'a jamais vu son chef-d'œuvre terminé, car il a quitté le projet en 1966 après des désaccords avec les autorités locales sur les coûts et la gestion. 
 
 Classé au patrimoine mondial de l'[[UNESCO]] en 2007, l'Opéra accueille près de 1 500 représentations chaque année, attirant des millions de visiteurs du monde entier.
-
-###### Archives questions
-
-Quel site classé au [[Patrimoine mondial de l'UNESCO]] est situé dans le port de [[Sydney]] et est reconnu pour son architecture unique en forme de voiles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment emblématique australien conçu par l'architecte [[Jørn Utzon]] a été inauguré en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice, achevé après 14 ans de construction, a été financé en partie par la [[Loterie d'État de Nouvelle-Galles du Sud]] pour devenir un symbole culturel de l'[[Australie]] ? <!-- cm003 remplacée 2026-11-23 -->

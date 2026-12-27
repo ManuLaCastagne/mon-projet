@@ -41,7 +41,3 @@ Issu de la tribu d'Israël des [[Danites]], Samson est souvent dépeint comme un
 [[Dalila]], quant à elle, est l'énigmatique femme qui séduit Samson sur ordre des Philistins, parvenant à lui soutirer le secret de sa force et à le trahir en lui coupant les cheveux alors qu’il dort. 
 
 Fait étonnant : bien que souvent associée aux Philistins, [[Dalila]] n'est jamais explicitement décrite comme une Philistine dans le texte biblique, un détail intriguant qui pourrait surprendre lors d'un quiz de culture générale.
-
-###### Archives questions
-
-En 1878, quel opéra du compositeur [[Camille Saint-Saëns]], basé sur des personnages bibliques, met en scène la ruse d'une femme pour neutraliser un homme réputé pour sa grande force ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

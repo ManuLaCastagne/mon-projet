@@ -52,11 +52,3 @@ Il a étudié la musique au [[Conservatoire de Paris]] et a été fortement infl
 Fait étonnant, [[William Sheller]] a remporté en 1991 la Victoire de la musique de l'album de l'année avec "Sheller en solitaire", un concert exceptionnel donné uniquement avec un piano. 
 
 Son talent pour raconter des histoires émouvantes à travers ses chansons a fait de lui l'un des auteurs-compositeurs les plus appréciés en France.
-
-###### Archives questions
-
-Quelle personnalité musicale a remporté en 1991 le [[Victoires de la musique]] pour le meilleur album avec "[[Sheller en solitaire]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[compositeur]] et [[chanteur]] français, né en 1946, a été influencé par la musique classique et le rock psychédélique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit une [[symphonie]] intitulée "[[Symphoman]]" en 1975, mêlant musique classique et pop ? <!-- cm003 archivée 2026-11-23 -->

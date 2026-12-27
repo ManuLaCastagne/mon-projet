@@ -48,9 +48,3 @@ Il a marqué l'histoire du football en devenant le premier et, à ce jour, le se
 Un fait étonnant à son sujet est qu'il est devenu président du Liberia après sa carrière sportive, étant élu en [[2017]], démontrant ainsi une transition exceptionnelle du sport à la politique. 
 
 Avant sa carrière politique, [[George Weah]] a joué pour plusieurs grands clubs européens, dont [[AC Milan]], où il a laissé une impression indélébile grâce à ses compétences et à son charisme sur le terrain.
-
-###### Archives questions
-
-Quel footballeur a été élu [[Président]] du [[Libéria]] en [[2018]], après une carrière réussie dans le monde du sport ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur a été le seul à être nommé [[Footballeur Africain de l'Année]] trois fois, en [[1989]], [[1994]], et [[1995]] ? <!-- cm003 archivée 2026-11-23 -->

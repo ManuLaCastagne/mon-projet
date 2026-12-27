@@ -47,9 +47,3 @@ Le livre relate les dix-sept années que l'autrice a passées entre 1914 et 1931
 Un fait étonnant concernant cette œuvre est que [[La Ferme africaine|Out of Africa]] a été initialement rédigé en anglais, bien que [[Karen Blixen]] soit danoise, ce qui lui a permis de toucher un public international plus large à sa parution. 
 
 De plus, le livre a été adapté en un film éponyme en 1985, qui a connu un immense succès critique et remporté sept Oscars, consolidant davantage l'impact culturel de cette œuvre littéraire.
-
-###### Archives questions
-
-Quel ouvrage autobiographique a obtenu le [[National Book Award]] en 1938 dans la catégorie des livres publiés aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre a servi de base au film primé par [[Sydney Pollack]] avec [[Meryl Streep]] et [[Robert Redford]] sorti en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

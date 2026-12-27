@@ -48,11 +48,3 @@ Quelle actrice est la narratrice de la série de fascicules « Les Plus Beaux Co
 ###### Description
 
 [[Marlène Jobert]] est une actrice française née en 1940 à [[Alger]], en [[Algérie française]]. Elle a débuté sa carrière cinématographique avec un rôle marquant dans le film "Masculin féminin" de [[Jean-Luc Godard]] en 1966. En 1972, elle a tourné dans "Le Passager de la pluie" de [[René Clément]], un film qui connaîtra un grand succès international. Marlène Jobert a également développé une carrière en tant qu'auteur de livres pour enfants, illustrant ainsi sa polyvalence artistique.
-
-###### Archives questions
-
-Quelle actrice a joué dans le film [[Le Passager de la pluie]] de [[René Clément]] en 1970, qui a remporté un [[Golden Globe]] pour le meilleur film en langue étrangère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel actrice française, née en 1940, a également écrit de nombreux livres pour enfants et est la mère de [[Eva Green]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre actrice française a sorti un album intitulé [[C'est un rêve]] en 2007, composé de chansons et de contes pour enfants ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Né en 1967 à [[Hyderabad]], en [[Inde]], Satya Nadella a effectué ses études
 Un fait étonnant est que [[Nadella]] a joué un rôle crucial dans le développement de [[Microsoft Azure]], permettant à l'entreprise de surpasser [[Amazon Web Services]] en termes de croissance du marché en 2018. 
 
 Sous sa direction, la capitalisation boursière de [[Microsoft]] a dépassé les 1 000 milliards de dollars pour la première fois en avril 2019, marquant un tournant historique pour l'entreprise.
-
-###### Archives questions
-
-Quel PDG de [[Microsoft]] a succédé à [[Steve Ballmer]] en 2014 et a supervisé le développement de [[Azure]], propulsant l'entreprise au sommet du marché des services cloud ? <!-- cm003 remplacée 2026-11-23 -->

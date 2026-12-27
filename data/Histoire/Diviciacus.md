@@ -43,11 +43,3 @@ Il est particulièrement notable pour être le seul chef gaulois connu à avoir 
 Fait surprenant, [[Diviciacus]] assista à la fois aux côtés de [[Jules César]] et des Gaulois pendant la guerre des Gaules, démontrant une habileté politique rare pour l'époque.
 
 Il vécut probablement entre 120 av. J.-C. et 60 av. J.-C., une période marquée par des bouleversements majeurs dans la région gauloise.
-
-###### Archives questions
-
-Quel druide gaulois de la tribu des [[Éduens]] est connu pour avoir été le seul ami personnel de [[Jules César]] mentionné dans ses écrits, notamment entre les années 60 et 50 [[avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le frère de [[Dumnorix]], connu pour avoir mené sa tribu vers une politique pro-romaine et être mentionné par [[Cicéron]] et [[César]] comme étant également un druide ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef gaulois a joué un rôle clé en demandant l'aide de [[Rome]] contre les [[Séquanes]] et les [[Germains]] en [[58 avant J.-C.]], selon les Commentarii de Bello Gallico ? <!-- cm003 remplacée 2026-11-23 -->

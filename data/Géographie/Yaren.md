@@ -43,11 +43,3 @@ Dans quel district de [[Nauru]] se trouvait la base japonaise bombardée par l'a
 ###### Description
 
 [[Yaren]] est le district de facto capitale de la République de [[Nauru]], un petit État insulaire situé dans l'océan Pacifique. Bien que [[Yaren]] ne soit pas officiellement désignée comme capitale, elle abrite les principaux édifices gouvernementaux depuis l'indépendance du pays en 1968. Le district a une superficie modeste de 1,5 kilomètre carré, avec une population d'environ 747 habitants selon le recensement de 2011. Fait intéressant pour les amateurs de quiz, [[Nauru]] est l'un des rares pays au monde à ne pas avoir de capitale officielle, un statut qu'elle partage avec le Vatican et la Suisse.
-
-###### Archives questions
-
-Quelle est la capitale de l'[[île]] de [[Nauru]], un pays sans infrastructure traditionnelle de capitale, situé dans l'[[océan Pacifique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du district le plus peuplé de [[Nauru]], pays qui a accueilli la Coupe du monde de [[levant]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel district de [[Nauru]] le célèbre bunker militaire construit par l'armée impériale japonaise durant la [[Seconde Guerre mondiale]] est-il situé ? <!-- cm003 remplacée 2026-11-23 -->

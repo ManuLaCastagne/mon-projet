@@ -41,7 +41,3 @@ Fondé en [[1908]], le [[Football Club Internazionale Milano]], plus connu sous 
 En [[2010]], l'[[Inter Milan]] a réalisé un exploit en remportant le triplé, c'est-à-dire la [[Serie A]], la Coupe d’Italie, et la Ligue des Champions, sous la direction de l'entraîneur [[José Mourinho]]. 
 
 Parmi les joueurs légendaires qui ont porté ses couleurs, on compte [[Giuseppe Meazza]], qui a laissé une empreinte indélébile avec 284 buts pour le club, et dont le stade principal de l’[[Inter Milan]] porte désormais le nom.
-
-###### Archives questions
-
-En [[1965]], quel club italien est devenu le premier à remporter deux fois consécutivement la [[Coupe des clubs champions européens]], ayant aussi gagné l'année précédente en [[1964]] ? <!-- cm003 archivée 2026-11-23 -->

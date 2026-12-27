@@ -49,7 +49,3 @@ Surnommé "l'éternel second", il n'a jamais remporté le [[Tour de France]] mal
 Un fait étonnant est qu'il a participé à quatorze Tours de France consécutifs, finissant toujours la course, ce qui est un record en termes de persistance et de régularité. 
 
 Contrairement à sa réputation de malchance, [[Raymond Poulidor]] a en revanche remporté des courses prestigieuses comme le [[Tour d'Espagne]] en 1964.
-
-###### Archives questions
-
-Quel coureur cycliste français a été élu à trois reprises "Champion des champions français" par [[L'Équipe]], malgré le fait qu'il n'a jamais gagné le [[Tour de France]] ? <!-- cm003 remplacée 2026-11-23 -->

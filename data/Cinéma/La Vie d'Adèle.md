@@ -42,11 +42,3 @@ Le film raconte l'intense relation amoureuse entre [[Adèle Exarchopoulos]] et [
 [[Adèle Exarchopoulos]], née à [[Paris]], livre une performance acclamée par la critique, ce qui lui vaut plusieurs distinctions, dont le [[César du meilleur espoir féminin]] en [[2014]]. 
 
 Fait étonnant : c'est la première fois dans l'histoire du [[Festival de Cannes]] que la [[Palme d'Or]] est décernée à la fois à un réalisateur et aux deux principales actrices du film.
-
-###### Archives questions
-
-Quel film, réalisé par [[Abdellatif Kechiche]], a remporté la [[Palme d'Or]] au [[Festival de Cannes]] en [[2013]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique est une adaptation de la bande dessinée [[Le bleu est une couleur chaude]] de [[Julie Maroh]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film l'actrice [[Adèle Exarchopoulos]] a-t-elle interprété le rôle principal qui lui a valu une ascension fulgurante en [[2013]]? <!-- cm003 remplacée 2026-11-23 -->

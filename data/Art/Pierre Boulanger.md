@@ -42,11 +42,3 @@ Il a débuté sa carrière cinématographique dès l'âge de 15 ans, dès 2002, 
 Un fait étonnant à son sujet est qu'il a tourné dans un film américain intitulé [[God Help the Girl]], sorti en 2014, un tournant notable dans sa carrière pour un acteur majoritairement actif dans l'industrie cinématographique française. 
 
 En plus de son talent d'acteur, [[[Pierre Boulanger]] s'intéresse à la réalisation, ce qui pourrait le voir exploiter d'autres secteurs de l'industrie cinématographique à l'avenir.
-
-###### Archives questions
-
-Dans quelle adaptation cinématographique de [[Jean-Philippe Écoffey]], sortie en 2003, l'acteur [[Pierre Boulanger]] a-t-il fait ses débuts dans le rôle du jeune [[Momo]] aux côtés d'[[Omar Sharif]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'acteur, ayant joué dans le film [[Nos 18 ans]] de [[Frédéric Berthe]] en 2008, souvent associé aux débuts de [[Charlotte Gainsbourg]] dans le film [[Les Misérables (2000)]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel acteur français, né en 1987, connu pour son rôle dans le film [[Monsieur Ibrahim et les Fleurs du Coran]], a également joué dans le court-métrage primé [[Les Pourquoi]] en 2010 ? <!-- cm003 archivée 2026-11-23 -->

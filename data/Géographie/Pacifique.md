@@ -49,9 +49,3 @@ Entouré par des pays comme [[Japon]], [[Chili]] et [[Australie]], il abrite le 
 Un des faits étonnants concernant l'océan [[Pacifique]] est qu'il est le théâtre de la plus haute montagne du monde lorsqu'on mesure depuis sa base océanique jusqu'à son sommet : le [[Mauna Kea]] à [[Géographie/Hawaï]] mesure plus de 10 000 mètres de hauteur, surpassant même l'[[Mont Everest]], mais seuls 4 205 mètres s'élèvent au-dessus du niveau de la mer.
 
 Découvert en 1513 par l'explorateur espagnol [[Vasco Núñez de Balboa]], l'océan a été baptisé "Pacifique" par le navigateur [[Ferdinand Magellan]] en 1521, en raison de la sérénité relative de ses eaux par rapport aux tempêtes de l'océan Atlantique qu'il venait de traverser.
-
-###### Archives questions
-
-Quel océan contient plus de 25 000 îles, ce qui en fait la région du monde avec le plus grand nombre d'îles, y compris les archipels de [[Polynésie]], [[Micronésie]] et [[Mélanésie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'océan où se trouve la fosse des [[Mariannes]], le point le plus profond de la [[Terre]], mesuré à une profondeur approximative de 10 994 mètres en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

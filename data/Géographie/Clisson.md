@@ -26,7 +26,6 @@ culture_g_justification: "Commune surtout connue des amateurs de musique pour le
 revue_claude: 2026-12-19
 ---
 
-
 ![[Carte_Clisson.png]]
 
 ###### Questions
@@ -41,7 +40,3 @@ Une particularité étonnante est que [[Clisson]] accueille depuis 2006 le [[Hel
 La ville voisine de [[Nantes]], qui est également la préfecture du département, est le lieu de naissance de l'écrivain [[Jules Verne]]. 
 
 En 1793, pendant la [[guerre de Vendée]], [[Clisson]] a été largement détruite par les colonnes infernales lors de la contre-révolution française.
-
-###### Archives questions
-
-Quel territoire en [[Loire-Atlantique]] est desservi par les [[TER Pays de la Loire]] et se situe à environ 27 km au sud-est de [[Nantes]] et héberge le Hellfest ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

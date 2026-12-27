@@ -47,7 +47,3 @@ Née le 13 juillet 1927 à [[Nice]], elle a survécu à la déportation au camp 
 En 1979, elle devient la première présidente du [[Parlement européen]] élu au suffrage universel direct, une première pour une femme dans une telle institution européenne. 
 
 Fait étonnant, [[Simone Veil]] est entrée de son vivant à l'[[Académie française]] en 2008, un honneur rare qui témoigne de son immense influence et respectabilité dans la société française.
-
-###### Archives questions
-
-En 1986, dans l'émission "[[Toutes folles de lui]]", à quelle femme politique [[Christophe Dechavanne]] demande-t-il de défaire son chignon ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

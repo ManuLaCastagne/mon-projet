@@ -45,7 +45,3 @@ En 1666, alors qu'une épidémie de peste force la fermeture de l'université de
 Fait étonnant, [[Isaac Newton]], en plus d'être un immense scientifique, a été élu député au [[Parlement anglais]] en 1689, mais il n'y prononcera qu'une seule phrase, demandant à un huissier de fermer une fenêtre pour qu'il n'ait pas froid. 
 
 Il est également connu pour ses travaux sur la lumière et l'optique, et a publié en 1704 son célèbre livre "Opticks", qui expose ses théories sur la nature de la lumière et des couleurs.
-
-###### Archives questions
-
-En 1671, à quel physicien et astronome anglais, auteur de la théorie e la gravitation universelle, doit-on la réalisation du 1er télescope ? <!-- cm003 remplacée 2026-11-23 -->

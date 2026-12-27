@@ -48,9 +48,3 @@ Connu pour sa vitesse explosive et son sens du but, il a commencé sa carrière 
 Un fait étonnant sur Haaland est qu'il a marqué neuf buts en un seul match lors de la Coupe du Monde U20 de la [[FIFA]] en [[2019]], établissant un record impressionnant. 
 
 En [[2020]], [[Erling Haaland]] a rejoint le [[Borussia Dortmund]] et a rapidement fait parler de lui en marquant un triplé lors de ses débuts en Bundesliga, une performance qui a marqué les esprits des amateurs de football.
-
-###### Archives questions
-
-Quel joueur a gagné le titre de [[Meilleur buteur de la Bundesliga]] avec le club [[Borussia Dortmund]] pour la saison [[2021-2022]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel footballeur norvégien a été le premier à marquer cinq buts en seulement 57 minutes lors d'un match de [[Ligue des Champions]] en [[2023]] ? <!-- cm003 remplacée 2026-11-23 -->

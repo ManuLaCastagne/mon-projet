@@ -50,9 +50,3 @@ Miller, qui a vécu à [[Paris]] dans les années 1930, a dû faire face à la c
 Fait étonnant, le roman "Tropique du Cancer" a été considéré comme un tournant majeur dans la bataille pour la liberté d'expression, et son interdiction a duré 30 ans, de 1934 à 1964. 
 
 En 1976, [[Henry Miller]] a reçu le [[National Institute of Arts and Letters]] Gold Medal for Fiction, reconnaissant son influence durable et son rôle novateur dans la littérature mondiale.
-
-###### Archives questions
-
-Quel écrivain américain, né en 1891 et mort en 1980, est célèbre pour son style autobiographique et ses œuvres souvent censurées aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du livre [[Sexus]], publié pour la première fois en 1949, qui fait partie de la trilogie semi-autobiographique censée décrire sa vie à [[New York]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Comte de Foix et vicomte de Béarn, il est célèbre pour avoir refusé, en [[13
 Un fait étonnant le concernant est qu'il a passé une bonne partie de son règne à fortifier ses terres et a même écrit un traité sur la chasse, intitulé "Le Livre de chasse", qui était, à l'époque, un best-seller en Europe médiévale. 
 
 Enfin, son impact fut tel que [[Gaston Fébus]] est encore honoré à travers des manifestations culturelles dans le sud-ouest de la France, prouvant que son influence perdure bien au-delà du Moyen Âge.
-
-###### Archives questions
-
-Quel célèbre seigneur du sud-ouest de la France, également connu sous le surnom de [[Gaston Fébus]], a régné de 1343 à 1391 et a laissé une importante collection de manuscrits et de châteaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comte de [[Foix]] et vicomte de [[Béarn]] a refusé de prêter serment à [[Charles V]] de France, affirmant l'indépendance de son territoire au sein du royaume pendant la seconde moitié du XIVe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit le célèbre ouvrage de chasse intitulé [[Livre de la chasse]] en 1389, qui est souvent utilisé comme une référence par les historiens pour comprendre les pratiques médiévales de la chasse ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

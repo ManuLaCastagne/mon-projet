@@ -47,9 +47,3 @@ Ce film a remporté le prestigieux [[César du meilleur film]] en 2005, année o
 Un fait étonnant à propos de [[L'Esquive]] est que malgré un budget modeste et une distribution composée en grande partie de jeunes acteurs peu connus, il a réussi à s'imposer face à des productions bien plus coûteuses lors des cérémonies de remise de prix.
 
 Le rôle principal est interprété par [[Sara Forestier]] qui a également remporté le [[César du meilleur espoir féminin]] pour sa performance remarquable.
-
-###### Archives questions
-
-Quel film a remporté le [[César du meilleur film]] en [[2005]], battant notamment "[[Un long dimanche de fiançailles]]" et "[[Les Choristes]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage réalisé par [[Abdellatif Kechiche]] met en scène des adolescents de banlieue cherchant à monter une pièce de [[Marivaux]] en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->

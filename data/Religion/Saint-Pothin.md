@@ -46,12 +46,6 @@ Selon la Lettre des chrétiens de Vienne et de Lyon, rapportée par [[Eusèbe de
 
 Il est l'un des patrons du diocèse de Lyon. Une salle souterraine de l'[[Antiquaille]] est présentée comme son cachot, mais cette identification ne date que du XVIIe siècle.
 
-###### Archives questions
-
-À quel patronage est associée la basilique située à [[Lyon]], construite à l'endroit traditionnellement supposé de son martyre ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel saint, dont l'arrivée à Lyon est représentée sur une mosaïque de [[Charles Lameire]] à la [[Basilique Notre-Dame de Fourvière|basilique de Fourvière]], fut le premier évêque de [[Gaule]] ? <!-- cm003 archivée 2026-11-23 -->
-
 ###### Archives description
 
 [[Saint-Pothin]] est né en [[Grèce]] et est célèbre pour avoir été le premier évêque de [[Lyon]]. <!-- cm034 corrigée 2026-11-25 -->

@@ -45,11 +45,3 @@ Ce style musical et chorégraphique a connu son apogée dans les salons parisien
 Un fait étonnant sur le quadrille est que son nom est dérivé du mot espagnol "cuadrilla", signifiant petit groupe ou équipe, une référence à sa formation en carré, illustrant également l'influence culturelle espagnole dans l'Europe du XIXe siècle.
 
 Le record de la plus grande performance de Quadrille remonte à 2019, lorsque plus de 5 000 danseurs se sont réunis à [[Ljubljana]] en [[Slovénie]] pour exécuter cette danse traditionnelle simultanément.
-
-###### Archives questions
-
-Quel type de danse, dérivé de la contredanse française, est devenu populaire à [[Paris]] au début du [[XIXe siècle]] et porte le nom de [[Quadrille]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre musical, généralement associé à une danse formaliste à la [[Cour Impériale de Vienne]] dans les années 1800, est connu sous le nom de [[Quadrille]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle danse de bal du [[XIXe siècle]], souvent exécutée par quatre couples formant un carré, a inspiré une musique éponyme jouée par de célèbres compositeurs tels que [[Johann Strauss père]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

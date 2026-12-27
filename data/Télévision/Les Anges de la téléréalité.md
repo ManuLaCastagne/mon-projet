@@ -39,9 +39,3 @@ Le concept réunit d'anciens candidats de télé-réalité venus vivre ensemble 
 Fait étonnant : la cinquième saison, tournée à [[Miami]] en [[2013]], a atteint des records d'audience avec un pic à 1,3 million de téléspectateurs, ce qui reste l'une des meilleures performances de l'histoire de l'émission. 
 
 Nombre de personnalités, comme [[Nabilla Benattia]], ont vu leur popularité croître grâce à leur participation, leur offrant ainsi des opportunités dans les médias au-delà de la télé-réalité.
-
-###### Archives questions
-
-Quelle émission de [[téléréalité]] française a débuté sur [[NRJ 12]] en [[2011]] et a mis en vedette des candidats dans des maisons de rêve à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel show télévisé a accueilli, lors de sa cinquième saison en [[2013]], l'apparition de la superstar [[Kim Kardashian]] dans l'un de ses épisodes ? <!-- cm003 archivée 2026-11-23 -->

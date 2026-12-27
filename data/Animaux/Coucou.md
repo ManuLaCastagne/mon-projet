@@ -30,7 +30,3 @@ Quel oiseau est connu pour son cri caractéristique qui annonce souvent l'arriv�
 ###### Description
 
 Le [[Coucou]] est un oiseau principalement connu pour son comportement singulier en matière de reproduction, car il pratique le parasitisme de couvée. Ce phénomène implique que la femelle du [[Coucou]] dépose ses œufs dans les nids d'autres espèces d'[[Oiseaux|oiseaux]], laissant ainsi d'autres parents oiseaux incuber et élever ses petits. Un fait étonnant concernant le [[Coucou]] est qu'il peut pondre des œufs imitant la couleur et la texture de ceux de l'hôte, augmentant ainsi ses chances d'être accepté; dans certains cas, cette capacité a évolué en seulement 30 à 40 générations. En 2009, une étude menée par des chercheurs de l'Université de [[Cambridge]] a révélé que ces imitations peuvent être si parfaites qu'elles trompent même les oiseaux les plus vigilants qui reconnaissent pourtant leurs propres œufs.
-
-###### Archives questions
-
-Quel est le nom de l'oiseau dont la chanson a inspiré la suite pour flûte de [[Claude Debussy]] en [[1910]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -51,9 +51,3 @@ Il a remporté le [[Prix Nobel de Littérature]] en 1949, ce qui a solidifié sa
 Un fait peu connu sur Faulkner est qu'avant sa célèbre carrière d’écrivain, il a brièvement travaillé comme scénariste à [[Hollywood]] dans les années 1930, collaborant sur des films tels que "Le Grand Sommeil" adapté de [[Raymond Chandler]]. 
 
 En 1929, il publie "Le Bruit et la Fureur", une œuvre révolutionnaire par sa technique narrative audacieuse qui continue d'être étudiée et admirée aujourd'hui.
-
-###### Archives questions
-
-En quelle année [[William Faulkner]] a-t-il reçu le [[Prix Nobel de Littérature]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain américain a remporté le [[Prix Pulitzer]] pour le roman "[[Le Bruit et la Fureur]]" publié en 1929 ? <!-- cm003 remplacée 2026-11-23 -->

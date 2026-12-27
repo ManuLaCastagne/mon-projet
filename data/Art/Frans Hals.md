@@ -47,9 +47,3 @@ Il a passé la majorité de sa vie à [[Haarlem]], où il a contribué à dével
 Un fait étonnant à propos de [[Frans Hals]] est qu'il a peint "Les Régents de l'hospice des vieillards de Haarlem" en 1664, à l'âge de 82 ans, ce qui montre son incroyable longévité artistique et sa capacité à travailler avec vivacité jusqu'à un âge avancé. 
 
 Bien que souvent éclipsé par son contemporain [[Rembrandt van Rijn]], [[Frans Hals]] n'en demeure pas moins une figure centrale de la peinture [[baroque]] néerlandaise, et ses œuvres continuent de captiver les amateurs d'art à travers le monde.
-
-###### Archives questions
-
-Quel peintre a révolutionné les compositions de portraits collectifs, notamment à travers son œuvre "La Joyeuse Compagnie" achevée en 1627 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel maître de l'art du [[portrait baroque]] est réputé pour sa rapidité à peindre, souvent sans dessin préparatoire, et a influencé de nombreux artistes après lui ? <!-- cm003 archivée 2026-11-23 -->

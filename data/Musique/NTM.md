@@ -45,11 +45,3 @@ Leur troisième album, "[[Paris sous les bombes]]", sort en 1995 et rencontre un
 Un fait étonnant est que lors de leur tournée de retour en 2008, [[NTM]] a rempli le [[Palais Omnisports de Paris-Bercy]] à plusieurs reprises, malgré une pause de plus de huit ans, un record pour un groupe de rap français de leur époque. 
 
 Le nom [[NTM]] est en réalité l'abréviation de "[[Suprême NTM]]", où NTM est un acronyme pour "Nique Ta Mère", ce qui a suscité de nombreuses controverses lors de leurs débuts.
-
-###### Archives questions
-
-Quel est le groupe de [[hip-hop]] français formé par [[JoeyStarr]] et [[Kool Shen]] en 1989 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de [[musique]] a sorti l'album emblématique "[[Suprême NTM]]" en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a provoqué la polémique avec la chanson "Police", entraînant des procès en 1996 ? <!-- cm003 remplacée 2026-11-23 -->

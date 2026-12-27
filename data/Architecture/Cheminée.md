@@ -46,11 +46,3 @@ Les cheminées les plus anciennes connues datent de l'époque médiévale, mais 
 Un fait peu connu est que la [[Chimney of Churchill]] à [[Spokane]] aux [[États-Unis]] est la plus haute cheminée auto-porteuse du monde, mesurant 188,1 mètres de haut, construite en 1986. 
 
 Par ailleurs, la [[Cheminée d'usine]] la plus célèbre en France est sans doute celle de l'ancienne manufacture de tabac [[SEITA]] à [[Pantin]], qui a marqué l'horizon industriel parisien depuis sa construction en 1925 jusqu'à sa démolition en 2017.
-
-###### Archives questions
-
-Quelle structure, souvent considérée comme un symbole de confort domestique, se retrouve dans le célèbre tableau "La [[Chambre de Vincent à Arles]]" peint par [[Vincent Van Gogh]] en 1888, renforçant ainsi l'atmosphère chaleureuse de la pièce ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel élément architectural présent dans le [[Palais du Parlement]] de [[Bretagne]] a survécu à un incendie dévastateur en 1994, en conservant une grande partie de son apparence originale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dispositif de chauffage a été intégré dans le design des maisons passives modernes pour maximiser l'efficacité énergétique en combinant tradition et technologie, dans le cadre du mouvement architectural initié en 1991 en [[Allemagne]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -50,11 +50,3 @@ Outre son immense succès sur le petit écran, [[Yves Régnier]] a aussi surpris
 Un fait étonnant concernant [[Yves Régnier]] est qu'il a participé en 1981 à la série américaine "[[Love Boat]]", un exploit peu commun pour un acteur français à cette époque, ce qui témoigne de sa capacité à franchir les frontières culturelles du monde du divertissement. 
 
 Il est non seulement resté fidèle à l'univers télévisuel, mais a également étendu son influence au cinéma, apparaissant dans des films tels que "Le Triangle de fer" dès 1989, ce qui démontre la polyvalence de son talent.
-
-###### Archives questions
-
-Dans la série télévisée française diffusée à partir de [[1992]] qui incarne le rôle principal du commissaire [[Jules Maigret]] sur [[TF1]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé en [[2000]] l'adaptation du livre "[[Flic, tout simplement]]" en téléfilm, mettant en vedette [[Mathilde Seigner]] dans le rôle de [[Martine Monteil]] sur [[France 2]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a interprété le personnage de [[Vincent Bellini]] dans la série télévisée "[[Commissaire Moulin]]" diffusée entre [[1976]] et [[2006]] sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->

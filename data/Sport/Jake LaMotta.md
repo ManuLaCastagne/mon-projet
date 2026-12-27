@@ -40,7 +40,3 @@ Quel boxeur américain a remporté le titre mondial des poids moyens en [[1949]]
 [[Jake LaMotta]], né le 10 juillet 1922 à [[New York]], est un boxeur américain légendaire du milieu du XXe siècle. Surnommé le "Taureau du Bronx", LaMotta devient célèbre pour son style de combat agressif et sa capacité à encaisser les coups, ce qui lui permet de conquérir le titre de champion du monde des poids moyens en 1949. Un fait étonnant peu connu à propos de LaMotta est que, malgré ses nombreuses batailles sur le ring, il n'a jamais été mis K.O. tout au long de ses 106 combats professionnels, un record pour un boxeur de sa catégorie.
 
 En 1980, sa vie tumultueuse et sa carrière sont immortalisées par [[Martin Scorsese]] dans le film [[Raging Bull]], interprété par [[Robert De Niro]], qui remporte l'Oscar du meilleur acteur pour son rôle.
-
-###### Archives questions
-
-Quel athlète controversé a été immortalisé dans la culture populaire en étant interprété par [[Robert De Niro]] dans un film biographique ? <!-- cm003 archivée 2026-11-23 -->

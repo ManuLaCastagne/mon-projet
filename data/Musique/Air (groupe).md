@@ -25,7 +25,6 @@ culture_g_justification: "Air est un duo français important de l’électro, id
 revue_claude: 2026-12-04
 ---
 
-
 ![Image de Air (groupe)](https://upload.wikimedia.org/wikipedia/commons/9/9d/Groupe_Royal_Air_Maroc.png)
 
 ###### Questions
@@ -44,7 +43,3 @@ Leur premier album studio, intitulé [[Moon Safari]], a été publié en 1998 et
 Un fait surprenant à propos de [[Air]] est que l'une de leurs compositions, "Alone in Kyoto", figure dans le film culte "[[Lost in Translation]]", réalisé par [[Sofia Coppola]], lequel a contribué à populariser leur musique hors des frontières françaises. 
 
 En 2005, [[Air]] a également atteint une notoriété remarquable en participant à la bande-son de "Talkie Walkie", qui a été un succès sur le plan commercial et critique, établissant le groupe comme l'un des pionniers de la French Touch.
-
-###### Archives questions
-
-Quel groupe musical composé de [[Nicolas Godin]] et [[Jean-Benoît Dunckel]] a collaboré avec [[Charlotte Gainsbourg]] pour la bande originale du film "[[Virgin Suicides]]" en 1999 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

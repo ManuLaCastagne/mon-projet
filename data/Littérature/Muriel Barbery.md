@@ -54,11 +54,3 @@ Professeure agrégée de philosophie, elle a enseigné dans différentes écoles
 Un fait étonnant à propos de Muriel Barbery est qu'elle a vécu au [[Japon]] pendant plusieurs années, ce qui a considérablement inspiré l'atmosphère et les détails de son second livre, "[[Une gourmandise]]", sorti en 2000. 
 
 Chose rare pour un écrivain vivant, "L'Élégance du hérisson" a été traduit en une quarantaine de langues et a dépassé les cinq millions d'exemplaires vendus à travers le monde, ajoutant à sa renommée internationale.
-
-###### Archives questions
-
-En quelle année [[Muriel Barbery]] a-t-elle publié le roman à succès [[L'Élégance du hérisson]], qui l'a propulsée sur la scène littéraire internationale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'ouvrage publié en 2000 par [[Muriel Barbery]], qui est également son premier roman, précédant son grand succès ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Muriel Barbery]] a vécu plusieurs années au [[Japon]], influence notable dans l'écriture de quel livre publié en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

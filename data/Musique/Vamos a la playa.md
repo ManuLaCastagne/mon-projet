@@ -41,11 +41,3 @@ Cette chanson, avec ses airs entraînants et festifs, a atteint des sommets inat
 Fait étonnant, les paroles de [[Vamos a la playa]] évoquent en réalité une plage dévastée par une explosion nucléaire, ce qui contraste fortement avec sa mélodie joyeuse. 
 
 Le clip vidéo, avec son esthétique flashy caractéristique des années 80, a été l’un des premiers à être diffusé sur [[MTV Europe]] lors de son lancement en 1987.
-
-###### Archives questions
-
-Quelle chanson du groupe italien [[Righeira]], sortie en 1983, est souvent considérée comme un hymne de l'été et a connu un succès international ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre en espagnol, interprété par [[Righeira]], est revenu à la mode dans les années 2000 grâce à son utilisation dans des publicités et des compilations estivales ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle chanson évoquant la plage a été un hit en [[Europe]] et fait référence à l'ambiance festive des côtes italiennes dans les années 1980 ? <!-- cm003 archivée 2026-11-23 -->

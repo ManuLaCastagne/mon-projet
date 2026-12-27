@@ -41,7 +41,3 @@ Selon la légende, il est devenu aveugle après avoir vu la déesse [[Athéna]] 
 Un fait étonnant concernant [[Tirésias]] est qu'il aurait vécu pendant sept générations, un record peu commun dans la mythologie, ce qui lui a permis d'interagir avec plusieurs figures légendaires, notamment [[Œdipe]] et [[Ulysse]]. 
 
 Contrairement à de nombreuses autres figures mythologiques dont la vie est souvent symbolique, l'impact et les prophéties de [[Tirésias]] se retrouveraient dans différents récits, montrant l'importance accordée à la sagesse et aux conseils dans la culture antique.
-
-###### Archives questions
-
-Quel devin [[Grec]] aveugle a été transformé en femme pendant sept ans après avoir séparé des serpents en train de s'accoupler ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

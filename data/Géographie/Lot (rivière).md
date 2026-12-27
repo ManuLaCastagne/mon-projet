@@ -46,11 +46,3 @@ Un fait étonnant est que le [[Lot]] fut complètement navigable dès 1844 grâc
 La rivière prend sa source dans le massif central, au pied du [[Mont Lozère]], à une altitude de 1 350 mètres, ce qui en fait un point de départ idéal pour de superbes randonnées.
 
 En 2001, le [[Lot]] a été redécouvert comme une voie navigable et touristique, et il est devenu populaire pour les balades en bateau et autres activités fluviales.
-
-###### Archives questions
-
-Quelle rivière traverse les célèbres vignobles de [[Cahors]], connus pour leur vin de [[Malbec]], produisant une des variétés les plus emblématiques du [[sud-ouest de la France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cours d'eau de 485 km, passant par [[Cahors]], a vu la construction de son premier pont-canal en [[1895]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel affluent de la [[Garonne]], historiquement utilisé pour le transport de marchandises, a vu son dernier tronçon canalisé ouvert à la navigation en [[1856]] ? <!-- cm003 remplacée 2026-11-23 -->

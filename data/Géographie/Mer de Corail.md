@@ -51,7 +51,3 @@ En 1942, elle fut le théâtre de la bataille de la [[Mer de Corail]], une confr
 Un fait étonnant est qu'une île de cette mer, [[Willis Island]], servait de base de lancement pour des phares atmosphériques par la [[Bureau of Meteorology]] d'[[Australie]] dès 1921, constituant un point de surveillance météorologique clé dans cette région reculée.
 
 Enfin, au cœur de la Mer de Corail, le [[Portail de la Frégate]] est connu pour avoir accueilli le plus grand rassemblement de [[Frégates du Pacifique]] au monde, un événement impressionnant et unique pour les ornithologues.
-
-###### Archives questions
-
-Quelle mer est située à l'est de la [[Papouasie-Nouvelle-Guinée]], à l'est des [[Îles Salomon]], et est connue pour ses riches écosystèmes marins et ses épreuves historiques durant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

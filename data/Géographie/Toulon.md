@@ -48,11 +48,3 @@ Entourée du massif de la [[Sainte-Baume]] au nord et de la mer Méditerranée a
 Un fait étonnant concernant [[Toulon]] est que le téléphérique du [[Mont Faron]], ouvert en 1959, permet d'atteindre le sommet du mont, offrant une des rares liaisons par câble en milieu urbain en France. 
 
 Enfin, la ville a été le théâtre d'un événement clé pendant la [[Seconde Guerre mondiale]] : en 1942, la flotte française se saborde dans le port pour éviter qu'elle ne tombe entre les mains allemandes, une décision historique qui marque profondément l'histoire militaire de [[Toulon]].
-
-###### Archives questions
-
-Quelle ville située dans la région [[Provence-Alpes-Côte d'Azur]] est reliée par [[autoroute A50]] à [[Marseille]] et joue un rôle clé dans la connexion entre la France et les îles de [[Corse]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville française située sur la côte méditerranéenne abrite la base navale principale de la [[Marine nationale]] depuis 1774 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville a été construite la célèbre [[Tour Royale]] au début du [[16ème siècle]], un édifice militaire destiné à protéger son port ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

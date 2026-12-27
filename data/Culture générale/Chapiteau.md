@@ -39,9 +39,3 @@ Quel élément d'architecture les Byzantins ont-ils réinterprété en lui donna
 Le [[Chapiteau]] est un élément architectural qui couronne les colonnes, jouant à la fois un rôle structurel et décoratif dans de nombreuses constructions, particulièrement depuis l'Antiquité. Un exemple célèbre de chapiteau est celui du style corinthien, caractérisé par ses ornements de feuilles d'acanthe, popularisé par l'architecte [[Vitruve]] au Ier siècle avant J.-C. 
 
 Fait étonnant, le plus grand chapiteau soutenant un dôme au monde est celui du Musée national d’Iran, conçu en 1937, qui reflète l'influence perse dans son architecture. Les chapiteaux ont non seulement une fonction esthétique mais aussi une fonction de transition entre la colonne et l’entablement, jouant un rôle crucial dans la répartition du poids.
-
-###### Archives questions
-
-Quel élément décoratif de l'architecture, notamment présent dans les édifices religieux du [[Moyen Âge]], peut être magnifiquement orné et soutient la retombée des [[arcs]] voûtés dans des constructions gothiques emblématiques comme la [[Cathédrale Notre-Dame de Paris]], achevée en 1345 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans l'architecture byzantine, introduite par l'[[Empire byzantin]] au VIe siècle, quel composant architectural, souvent richement décoré de mosaïques, est utilisé pour terminer avec finesse le haut d'une [[colonne]] et a influencé l'art sur des structures comme l'[[Hagia Sophia]], achevée en [[537]] à [[Istanbul]] ? <!-- cm003 remplacée 2026-11-23 -->

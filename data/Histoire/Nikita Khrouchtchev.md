@@ -44,9 +44,3 @@ En 1960, un fait étonnant s'est produit à l'[[Assemblée Générale|Assemblée
 Il a introduit plusieurs réformes économiques et politiques notables au sein de l'Union soviétique, marquant une certaine déstalinisation, notamment pendant la période du "Dégel de Khrouchtchev".
 
 Néanmoins, en 1964, il a été évincé de ses fonctions et remplacé par [[Leonid Brejnev]], en grande partie à cause d'une conjonction d'erreurs politiques et de conflits internes au sein du Parti communiste soviétique.
-
-###### Archives questions
-
-Quel homme politique a visité les [[États-Unis]] en [[1959]], devenant le premier dirigeant soviétique à le faire et a été célèbre pour sa rencontre avec [[Richard Nixon]] connue sous le nom de "kitchen debate" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dirigeant de l'[[Union soviétique]] a été destitué par le [[Présidium]] du [[Comité central]] du [[Parti communiste]] pour avoir échoué dans sa tentative de réforme économique en [[1964]] ? <!-- cm003 remplacée 2026-11-23 -->

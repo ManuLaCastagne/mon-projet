@@ -46,11 +46,3 @@ En 1984, son album iconique ''[[Purple Rain]]'' a non seulement dominé les char
 Fait étonnant, [[Prince]] détient le record d'avoir composé son premier morceau à seulement 7 ans, démontrant une précocité musicale hors du commun.
 
 Son immense influence s'étendait également aux coulisses de l'industrie, puisqu'il a écrit de nombreux succès pour d'autres artistes, tout en luttant activement pour les droits des musiciens, marquant son époque de manière indélébile.
-
-###### Archives questions
-
-Dans quel film de 1984 [[Prince]] a-t-il fait ses débuts en tant qu'acteur principal tout en participant à la bande originale qui contient le célèbre morceau "Purple Rain" ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Prince]] a-t-il changé son nom de scène en un symbole imprononçable, souvent appelé "The [[Love Symbol]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel album de [[Prince]], sorti en 1987, a été décrit comme l'une des œuvres les plus avant-gardistes de sa carrière, avec des titres comme "[[If I Was Your Girlfriend]]" ? <!-- cm003 remplacée 2026-11-23 -->

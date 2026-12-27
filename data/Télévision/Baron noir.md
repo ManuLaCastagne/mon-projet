@@ -46,7 +46,3 @@ Créée par [[Eric Benzekri]] et [[Jean-Baptiste Delafon]], la série s'étend s
 Un fait étonnant est que l'un des épisodes est inspiré par les événements réels de l'élection présidentielle française de [[2017]], démontrant son ancrage dans la réalité contemporaine. 
 
 Malgré son fort ancrage dans la politique française, la série a été bien reçue à l'international, notamment dans les pays anglophones, ce qui est rare pour une série politique non-anglophone.
-
-###### Archives questions
-
-Quelle série politique, créée par [[Eric Benzekri]] et [[Jean-Baptiste Delafon]], a abordé de manière réaliste les dessous de la vie politique française et a été saluée pour sa représentation du climat politique après les élections présidentielles de [[2017]] en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

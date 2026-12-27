@@ -46,9 +46,3 @@ Fait étonnant, sa vie a été marquée par un épisode tragique durant la [[Sec
 En 1999, il publie son ouvrage majeur, "Un merveilleux malheur", qui contribue grandement à faire connaître au grand public le mécanisme de la résilience. 
 
 En plus d'être un auteur prolifique, [[Boris Cyrulnik]] a inspiré la création de nombreux programmes de soutien psychologique basés sur la résilience dans des écoles et hôpitaux en [[France]] et à l'étranger.
-
-###### Archives questions
-
-Quel expert en psychologie et sciences humaines est connu pour son travail avec les enfants traumatisés et a été l'un des invités remarquables dans l'émission "La Tête au carré" de [[France Inter]] en 2017 ? <!-- cm003 archivée 2026-11-23 -->
-
-En 2008, quel neuropsychiatre français a popularisé le concept de la [[résilience]] dans son ouvrage intitulé "[[Un merveilleux malheur]]" ? <!-- cm003 remplacée 2026-11-23 -->

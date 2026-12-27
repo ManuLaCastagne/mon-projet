@@ -47,7 +47,3 @@ Il a acquis une renommée internationale grâce à son livre "Le Capital au XXIe
 Fait étonnant, peu de gens savent que Thomas Piketty a obtenu son doctorat à seulement 22 ans, en 1993, à l'[[École des hautes études en sciences sociales]] (EHESS), démontrant précocement un talent remarquable. 
 
 En plus de son activité académique, [[Piketty]] a également enseigné dans l'une des institutions les plus prestigieuses au monde, le [[Massachusetts Institute of Technology]] (MIT), à un âge relativement jeune.
-
-###### Archives questions
-
-Qui a cofondé, en [[2000]], la revue française d'économie "[[Les Économistes Atterrés]]" pour traiter des questions de politique économique ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

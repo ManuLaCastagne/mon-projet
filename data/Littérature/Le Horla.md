@@ -36,11 +36,3 @@ Quelle nouvelle fantastique de [[Guy de Maupassant]] décrit, en 1887, un narrat
 ###### Description
 
 Le conte fantastique [[Le Horla]], écrit par [[Guy de Maupassant]], a été publié pour la première fois en 1887, marquant une étape importante dans la carrière littéraire de l'auteur français. 
-
-###### Archives questions
-
-Quelle œuvre retrace la descente progressive dans la folie d'un narrateur qui se croit possédé par une entité surnaturelle, publiée dans le recueil [[Le Horla et autres nouvelles]] en 1887? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre nouvelle de [[Guy de Maupassant]], publiée en 1887, explore les thèmes de la folie et du surnaturel à travers le récit d'un homme hanté par une présence invisible? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre dans laquelle [[Guy de Maupassant]] introduit une entité invisiblement terrifiante, souvent interprétée comme une métaphore de la maladie mentale ou des peurs psychologiques, publiée d'abord sous forme de journal intime en 1886? <!-- cm003 remplacée 2026-11-23 -->

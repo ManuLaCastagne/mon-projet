@@ -51,9 +51,3 @@ En 2010, il a même remporté une [[Victoire de la Musique]] pour son album "[[P
 Peu de gens savent que [[Philippe Katerine]] détient le record de l'artiste ayant chanté le plus grand nombre de fois sur une chanson, avec le mot "très" répété 777 fois dans son morceau "La Reine d’Angleterre", chiffre qui rend l'anecdote idéale pour un quiz de culture générale. 
 
 Enfin, son originalité et son style unique lui ont valu de collaborer avec de nombreux artistes tels que [[Francis et ses Peintres]], démontrant son influence au-delà de sa propre discographie.
-
-###### Archives questions
-
-Quel artiste, connu pour sa chanson humoristique "[[Louxor j'adore]]", a sorti son premier album "[[Les mariages chinois]]" en 1991? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a réalisé la bande originale du film "[[Peau d'Âne]]" en 2017, revisitant la version de [[Jacques Demy]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

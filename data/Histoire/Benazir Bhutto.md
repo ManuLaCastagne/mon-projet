@@ -45,11 +45,3 @@ Elle est issue d'une famille politique influente, étant la fille de [[Zulfikar 
 Un fait étonnant souvent méconnu est que [[Benazir Bhutto]] a été la chef d'État la plus jeune du monde à l'âge de 35 ans lorsqu'elle a été élue pour la première fois. 
 
 Son règne a été entrecoupé par des accusations de corruption et une histoire tumultueuse qui a vu son retour d'exil en [[2007]], quelques mois avant son assassinat le 27 décembre de la même année dans un attentat-suicide dramatique à [[Rawalpindi]].
-
-###### Archives questions
-
-[[Quelle femme]] [[politique]] fille d'un ancien premier ministre est devenue la [[première femme]] à diriger un [[pays musulman]] en tant que Premier ministre en [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Qui]] a été la [[première femme]] à exercer les fonctions de Premier ministre au [[Pakistan]] à deux reprises, d'abord de [[1988]] à [[1990]], puis de [[1993]] à [[1996]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel]] Premier ministre a été [[assassiné]] lors d'un attentat-suicide en [[2007]] après avoir dirigé le [[Pakistan]] et avoir été chef de l'[[opposition]] ? <!-- cm003 remplacée 2026-11-23 -->

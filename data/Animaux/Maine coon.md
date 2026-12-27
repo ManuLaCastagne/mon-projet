@@ -38,7 +38,3 @@ Connus pour leur taille imposante, ces chats peuvent atteindre jusqu'à 1,20 mè
 Le Maine Coon est aussi célèbre pour sa fourrure dense et son caractère sociable, apprécié des familles qui trouvent en lui un compagnon doux et affectueux. 
 
 Un fait étonnant : on dit souvent du Maine Coon qu'il possède une capacité inexpliquée à survivre dans des conditions climatiques extrêmes, une caractéristique qui aurait grandement contribué à sa popularité comme chat domestique dans le [[Maine]].
-
-###### Archives questions
-
-Quelle race de chat, souvent surnommée "le [[gentle giant]]", connue pour sa personnalité affectueuse et sociable, partage son nom avec un [[état américain]] et une créature légendaire ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Durant ses mandats, il a mis en œuvre des politiques visant à réduire la pauv
 Un fait étonnant est que, sous la présidence de [[Evo Morales]], la pousse commerciale de coca, plante souvent liée à la production de cocaïne, a été légalisée et encouragée à des fins traditionnelles et médicales. 
 
 En [[2009]], Morales a été réélu avec une majorité écrasante de 64 %, ce qui constitue l'une des plus fortes marges de victoire présidentielle de l'histoire bolivienne.
-
-###### Archives questions
-
-Quel leader a été le premier président d'[[origine]] indigène de [[Bolivie]] lorsqu'il a pris ses fonctions en [[2006]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien président bolivien a interdit le [[Coca-Cola]] dans son pays le 21 décembre [[2012]], déclarant cette date comme la fin symbolique du [[capitalisme]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel président a fait de [[Bolivie]] le premier pays à reconnaître officiellement les droits de la [[nature]] en 2010 ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

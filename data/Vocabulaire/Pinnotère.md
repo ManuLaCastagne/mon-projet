@@ -34,7 +34,3 @@ Le terme "Pinnotère" désigne un genre de petit crabe, vivant en symbiose, prin
 Les [[Pinnotères]] peuvent bénéficier de la protection de leur hôte, tout en se nourrissant de particules alimentaires circulant dans l'eau, et parfois même au détriment de l’hôte lui-même, ce qui en fait des commensaux intrigants. 
 
 Anecdotiquement, dans certaines cultures, la présence d'un [[Pinnotère]] dans une huître pouvait être perçue comme un signe de chance, bien que ces crabes puissent également endommager les productions ostréicoles.
-
-###### Archives questions
-
-Quel terme désigne le crabe connu pour sa relation mutualiste avec certains bivalves, nom emprunté au grec signifiant "gardien des portes" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ La capitale, [[Tirana]], est située dans le centre-ouest du pays et a été fon
 Un fait étonnant est que l'Albanie possède plus de bunkers par kilomètre carré que n'importe quel autre pays au monde, avec environ 173 000 bunkers construits durant l'ère du dictateur [[Enver Hoxha]], de 1944 à 1985, pour se défendre contre des menaces imaginaire. 
 
 Parmi ses nombreux trésors naturels, l'[[Albanie]] abrite le parc national de [[Llogara]], connu pour la route de montagne spectaculairement sinueuse qui offre des vues panoramiques sur la mer Ionienne.
-
-###### Archives questions
-
-Quel pays est traversé par le fleuve [[Vjosë]], connu pour être l'un des derniers grands fleuves sauvages d'[[Europe]] ? <!-- cm003 remplacée 2026-11-23 -->

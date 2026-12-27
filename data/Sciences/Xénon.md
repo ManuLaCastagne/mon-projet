@@ -43,11 +43,3 @@ Peu connu du grand public, le xénon est utilisé dans certaines lampes à déch
 Un fait étonnant concernant le xénon est qu'il a été utilisé pour le premier moteur ionique de propulsion spatiale à bord de la sonde [[Deep Space 1]] lancée par la [[NASA]] en 1998. 
 
 De plus, le xénon est l'un des rares éléments gazeux capables de former des composés chimiques, brisant ainsi l'idée répandue que les gaz nobles sont entièrement inertes.
-
-###### Archives questions
-
-Quel est le gaz utilisé comme propulseur dans des moteurs ioniques à bord de sondes spatiales, notamment mis en œuvre lors de la mission [[Deep Space 1]] lancée par la [[NASA]] en [[1998]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel gaz rare découvert en [[1898]] par [[Sir William Ramsay]] et [[Morris Travers]] est utilisé dans les lampes à décharge pour son émission lumineuse fortement colorée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel élément chimique, classé dans la famille des gaz nobles du tableau périodique, est couramment employé dans la médecine pour les examens d'imagerie, comme le scanner [[IRM]], grâce à ses propriétés inertes et sa capacité à se dissoudre facilement ? <!-- cm003 remplacée 2026-11-23 -->

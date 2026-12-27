@@ -41,9 +41,3 @@ Parmi ses œuvres emblématiques, on trouve la majestueuse [[Gare de Lyon-Saint-
 Un fait étonnant sur [[Santiago Calatrava]] est qu'il est l'un des rares architectes à avoir représenté un pays, l'Espagne, par son œuvre emblématique, le [[Puente de la Mujer]] de [[Buenos Aires]], inauguré en 2001, lors de l'Exposition universelle de [[Shanghai]] en 2010. 
 
 Ses travaux ont souvent été au cœur de controverses en raison de leurs coûts élevés et des défis techniques, comme ce fut le cas avec l'[[oculus]] du [[World Trade Center Transportation Hub]] à [[New York]], terminé en 2016, dont le coût a dépassé les prévisions initiales de plus de deux milliards de dollars.
-
-###### Archives questions
-
-Quel architecte a conçu le bâtiment emblématique surnommé le [[Pont de l'Europe]] à [[Orléans]], inauguré en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte a dessiné l'[[estació del Nord]] de [[Valencia]] inaugurée en 1917, connue pour son style moderniste et ses mosaïques vibrantes? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

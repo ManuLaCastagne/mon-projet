@@ -44,7 +44,3 @@ En [[800]], il est couronné empereur d'Occident par le pape [[Léon III]], un �
 Un fait étonnant et peu connu est que [[Charlemagne]] mesurait environ 1,84 mètre, une taille impressionnante pour l'époque, ce qui fait de lui une figure d'autorité visible et respectée. 
 
 Sous son règne, il introduit la minuscule caroline, une écriture moderne qui influence encore notre typographie actuelle.
-
-###### Archives questions
-
-Quel personnage historique, petit-fils de [[Charles Martel]], est notoire pour avoir été proclamé empereur par un acte qui a marqué le début du [[Saint-Empire romain]] ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->

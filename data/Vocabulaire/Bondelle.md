@@ -32,9 +32,3 @@ On en trouve principalement dans le [[Lac Léman]], le [[Lac du Bourget]], et le
 Ce poisson, souvent associé à la cuisine locale, fait partie de nombreuses recettes traditionnelles, notamment en région savoyarde. 
 
 Historiquement, la bondelle a joué un rôle significatif dans la pêche commerciale, contribuant à l'économie des communautés lacustres, en particulier autour du [[Lac Léman]].
-
-###### Archives questions
-
-Quel poisson du genre [[Coregonus]] est emblématique des lacs français comme le [[Lac Léman]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle espèce de poisson, aussi appelée [[Féra]], est renommée pour sa chair délicate en [[Haute-Savoie]] ? <!-- cm003 archivée 2026-11-23 -->

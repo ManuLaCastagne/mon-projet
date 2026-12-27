@@ -58,14 +58,6 @@ En 1837, l'Anglais [[Isaac Pitman]] invente une sténographie phonétique faite 
 
 En France, [[Théodore-Pierre Bertin]] adapte en 1792 la méthode de [[Samuel Taylor]], et des comptes rendus de la [[Convention nationale]] sont rédigés en sténographie. Après la [[Première Guerre mondiale]], le métier de sténodactylo s'ouvre aux femmes, jusqu'à devenir une profession essentiellement féminine.
 
-###### Archives questions
-
-Quel prêtre et médecin grec, né en [[1667]], est reconnu pour ses contributions pionnières dans l'étude de la cristallographie, fondant les principes de cet objet d'étude et déterminant l'angle constant des faces des cristaux ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel scientifique a été béatifié par [[l'Église catholique]] en [[1988]] pour sa vie pieuse en plus de ses contributions scientifiques, devenant ainsi l'un des rares scientifiques à recevoir une telle reconnaissance religieuse ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel anatomiste est connu pour avoir identifié et nommé la [[glande parotide]], ayant également fait des études remarquables sur le cerveau qui ont inspiré de futures découvertes, avant sa mort en [[1686]] ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Sténo]], de son vrai nom [[Stefano Vanzina]], était un réalisateur et scénariste italien renommé, reconnu pour sa contribution majeure au cinéma italien dans les années 1950 à 1980. <!-- cm034 corrigée 2026-11-25 -->

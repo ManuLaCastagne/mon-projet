@@ -42,11 +42,3 @@ La Guerre des [[Deux-Roses]] a opposé deux branches de la maison royale anglais
 Un fait étonnant qui mérite d'être mentionné est que la bataille décisive de [[Bosworth Field]] en 1485 a vu l'ascension d'[[Henri VII]], mettant fin à la dynastie des [[Plantagenêt]], un record de longévité de 331 ans, et marquant le début de la dynastie des [[Tudor]]. 
 
 Le mariage d'[[Henri VII]] avec [[Élisabeth d'York]] en 1486 a symboliquement uni les deux roses, aboutissant à la rose Tudor, une rose rouge et blanche, qui est encore utilisé comme un symbole de paix et d'unité en [[Angleterre]].
-
-###### Archives questions
-
-Quelle fleur était au centre de la Guerre des Deux [[Roses]], qui a opposé les maisons de [[Lancastre]] et [[York]] en [[Angleterre]] au XVe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel a été le cadeau offert par [[Cléopâtre]] à [[Marc Antoine]] lors de leur première rencontre en [[41 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de fleurs a été importé par [[Pierre-Joseph Redouté]] pour réaliser ses célèbres illustrations botaniques au [[Jardin des Plantes]] à [[Paris]] au début du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

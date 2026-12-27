@@ -25,7 +25,6 @@ culture_g_justification: "Critique rock reconnu, associé à Rock & Folk et à N
 revue_claude: 2026-12-22
 ---
 
-
 ![Image de Philippe Manoeuvre](https://upload.wikimedia.org/wikipedia/commons/5/5b/Philippe_Manoeuvre.jpg)
 
 ###### Questions
@@ -40,7 +39,3 @@ Né en [[1954]], il a d'abord marqué le paysage médiatique culturel en tant qu
 Fait étonnant, Philippe Manoeuvre détient le rare privilège d'avoir interviewé en 1980 les quatre membres des [[Beatles]] séparément, un exploit que peu de journalistes ont accompli.  
   
 En [[2014]], il a également animé l'émission "[[La Grand Messe du Rock]]" sur [[OÜI FM]], renforçant sa réputation de légende du journalisme rock en France.
-
-###### Archives questions
-
-Quel critique musical né en 1954 est devenu juré emblématique de [[La Nouvelle Star]] lors de la saison 2008 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

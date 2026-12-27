@@ -51,9 +51,3 @@ Avant de se consacrer entièrement à l'écriture, Melville a travaillé comme m
 Il est étonnant de noter que lors de sa publication initiale, [[Moby Dick]] a reçu peu de reconnaissance et succès commercial, plongeant Melville dans l'oubli jusqu'à ce que le roman soit redécouvert au début du XXe siècle, devenant un pilier de la littérature américaine. 
 
 En 1921, soit cent ans après sa naissance, la statue commémorative de Melville fut érigée à [[New Bedford]] dans le [[Massachusetts]], symbolisant finalement la reconnaissance de son génie littéraire bien après sa mort en 1891.
-
-###### Archives questions
-
-Quel écrivain a publié en 1853 la nouvelle « [[Bartleby, the Scrivener]] », une œuvre qui introduit la célèbre phrase « I would prefer not to » et qui explore les thèmes de l'aliénation et de la résistance passive ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier et poète a navigué à bord du baleinier [[Acushnet]] en 1841, une expérience qui a profondément influencé son œuvre littéraire ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Ce titre a fait partie de l'album "[[La Dernière Année]]", lequel a valu à [[
 De manière assez fascinante, cette chanson a été écrite durant une période de doutes pour l'artiste, alors qu'il pensait presque quitter définitivement l'industrie musicale. 
 
 Fait étonnant : [[Sur la route (chanson)|Sur la route]] a non seulement relancé la carrière de [[Gérald de Palmas]], mais elle a aussi atteint la possibilité de résonner en dehors de la France, propulsant l'artiste sur la scène internationale.
-
-###### Archives questions
-
-Quel est le titre de la chanson de [[Gérald de Palmas]] qui partage son nom avec un célèbre roman de [[Jack Kerouac]] publié en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson, pour laquelle mon interprète a reçu la Victoire de la musique de la révélation masculine en 1995, figure sur son 1er album, intitulé "La Dernière année" ? <!-- cm003 remplacée 2026-11-23 -->

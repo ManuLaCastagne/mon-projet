@@ -46,11 +46,3 @@ Elle met en scène le parcours tumultueux de [[Sandra Paoli]], interprétée par
 Un fait étonnant est que [[Mafiosa]] a été la première série française à être diffusée aux États-Unis par la chaîne câblée [[SundanceTV]], un événement rare pour une production française. 
 
 La série a duré cinq saisons et a été acclamée pour son traitement audacieux et réaliste des dynamiques mafieuses insulaires.
-
-###### Archives questions
-
-Quel programme télévisé sur [[Canal+]] présente [[Sandra Paoli]] comme l'une des rares figures féminines dans l'univers impitoyable du crime organisé en [[Corse]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série française diffusée pour la première fois en [[2006]] suit-on les aventures d'une femme qui prend la tête d'une organisation criminelle corse après l'assassinat de son frère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle production télévisuelle, achevée en [[2014]], peut-on explorer le monde complexe des rivalités mafieuses à travers une narration centrée sur une dirigeante de clan ? <!-- cm003 remplacée 2026-11-23 -->

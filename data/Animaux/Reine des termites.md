@@ -34,11 +34,3 @@ Elle est reconnue pour sa capacité impressionnante à pondre jusqu'à 40 000 œ
 Une reine peut vivre jusqu'à 25 ans, un record de longévité chez les insectes, surpassant ainsi de nombreuses autres espèces de reines en termes de durée de vie. 
 
 L'étude détaillée de la [[Reine des termites]] a commencé à vers 1920, lorsqu'elle fut observée pour la première fois dans son habitat naturel par des entomologistes fascinés par sa capacité de reproduction prolifique.
-
-###### Archives questions
-
-Qui peut pondre jusqu'à 30 000 œufs par jour dans une colonie de [[termites]] et est considérée comme la plus prolifique parmi les insectes sociaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal peut vivre jusqu'à 50 ans, une longévité exceptionnelle dans son environnement, et détient le record parmi les insectes pour sa durée de vie ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel membre de la colonie possède une taille imposante qui peut atteindre jusqu'à 10 cm de longueur, principalement en raison de son abdomen volumineux servant à la reproduction de la colonie de [[Macrotermes bellicosus]] ? <!-- cm003 archivée 2026-11-23 -->

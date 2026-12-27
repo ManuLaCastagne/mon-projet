@@ -46,7 +46,3 @@ Fille de l'actrice [[Judy Garland]] et du réalisateur [[Vincente Minnelli]], el
 Un fait étonnant est que [[Liza Minnelli]] est l'une des rares artistes à avoir remporté la "triple couronne" des œuvres du spectacle en obtenant à la fois un [[Oscar]], un [[Emmy Award]] et un [[Tony Award]], ce qui en fait une véritable icône du divertissement. 
 
 Elle a également collaboré avec le célèbre [[Martin Scorsese]] dans le film musical [[New York, New York]] sorti en 1977, montrant une nouvelle facette de son talent polyvalent.
-
-###### Archives questions
-
-Quelle actrice est la fille de [[Judy Garland]] et d'un réalisateur italien ? <!-- cm003 remplacée 2026-11-23 -->

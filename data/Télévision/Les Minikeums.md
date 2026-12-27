@@ -46,9 +46,3 @@ Cette émission innovante, animée par des marionnettes inspirées de célébrit
 Une anecdote étonnante est que l'émission détient le record de la seule marionnette à avoir chanté la chanson du générique, alors qu'il est plus courant que celles-ci ne fassent que de la comédie. 
 
 En 2017, une nouvelle version des [[Minikeums]] a été relancée sur [[France 4]], témoignant de l'impact durable et nostalgique de ce programme sur le paysage audiovisuel français.
-
-###### Archives questions
-
-Quel show télévisé est connu pour avoir relancé sa diffusion sur [[France 5]] en [[2017]] avec de nouveaux personnages tout en gardant le même esprit humoristique et satirique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a introduit le personnage de [[Cédric Eriko]], une marionnette inspirée du présentateur [[Nagui]], lors de sa première diffusion ? <!-- cm003 remplacée 2026-11-23 -->

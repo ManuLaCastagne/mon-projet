@@ -15,7 +15,3 @@ revue_claude: 2026-12-27
 ###### Questions
 
 Quelle comédie musicale, adaptée à l'écran en 1961, raconte l'affrontement entre 2 bandes rivales new-yorkaises, les [[Jets]] et les Sharks?
-
-###### Archives questions
-
-Question : Quelle comédie musicale, adaptée à l'écran en 1961, raconte l'affrontement entre 2 bandes rivales new-yorkaises, les [[Jets]] et les Sharks? <!-- cm072 deplacer 2026-12-23 -->

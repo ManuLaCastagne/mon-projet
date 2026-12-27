@@ -41,7 +41,3 @@ Fait étonnant : l'un des seigneurs les plus célèbres de Retz fut [[Gilles de 
 Les terres de [[Retz]] furent intégrées au duché de Bretagne en 1458, renforçant l'influence bretonne dans la région.  
 
 La région actuelle du pays de Retz est marquée par son passé historique riche, avec des traces visibles dans des villes comme [[Pornic]] et [[Machecoul]].
-
-###### Archives questions
-
-Dans quel département français, nommé d'après un ancien pays historique de [[Bretagne]], a eu lieu une révolte des [[Chouans]] en 1794 ? <!-- cm003 archivée 2026-11-23 -->

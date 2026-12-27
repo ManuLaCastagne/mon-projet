@@ -38,9 +38,3 @@ Originaire de [[l'Amérique du Nord]], cet animal est reconnu pour sa face masqu
 Dans la culture amérindienne, le [[raton laveur]] est souvent perçu comme un symbole de curiosité et d'adaptabilité, représenté dans de nombreux contes et légendes.
 
 Fait étonnant : le [[raton laveur]] est capable de mémoriser des solutions à des problèmes pendant au moins trois ans, ce qui en fait un animal doté d'une mémoire impressionnante, une caractéristique peu commune chez les mammifères.
-
-###### Archives questions
-
-Quel animal a été envoyé par [[Clara Hoover]] à la [[Maison-Blanche]] pour être présenté comme le repas du [[Thanksgiving]] de 1926 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mammifère, originaire d'[[Amérique du Nord]], a été introduit en [[Europe]] dans les années 1920 et est parfois considéré comme une espèce envahissante ? <!-- cm003 remplacée 2026-11-23 -->

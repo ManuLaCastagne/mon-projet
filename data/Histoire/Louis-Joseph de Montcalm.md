@@ -46,7 +46,3 @@ Il est surtout connu pour sa participation à la [[bataille des Plaines d'Abraha
 Un fait étonnant peu connu est que, malgré ses efforts militaires, [[Montcalm]] était profondément critique envers la gestion française de la colonie, soulignant sa faiblesse en renforts et fournitures, un détail qui a souvent été obscurci par la gloire posthume de ses batailles. 
 
 Mort seulement un jour après la bataille décisive à l'âge de 47 ans, [[Montcalm]] fait partie de ces rares commandants dont la défaite a paradoxalement renforcé la légende et l'héroïsme dans la mémoire collective française.
-
-###### Archives questions
-
-Qui a écrit plusieurs lettres et rapports détaillant la situation militaire en [[Nouvelle-France]] avant sa mort en [[1759]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,11 +50,3 @@ Il a étudié à la St Martin's Lane Academy à [[Londres]], où il a perfection
 Fait étonnant, [[Gainsborough]] préférait peindre des paysages plutôt que des portraits, ce qu'il considérait comme moins lucratif, mais réalisée avec un tel talent qu'il est l'un des rares peintres à exceller dans les deux genres. 
 
 En 1768, il est devenu un membre fondateur de la [[Royal Academy of Arts]], une reconnaissance prestigieuse reflétant l'importance de son apport à l'art britannique au XVIIIe siècle.
-
-###### Archives questions
-
-Quel peintre britannique, connu pour ses paysages en plus de ses portraits, a été co-fondateur de la [[Royal Academy of Arts]] en 1768 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a peint "The Blue Boy", une œuvre emblématique du XVIIIe siècle, exposée pour la première fois en 1770 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre souvent en rivalité avec [[Joshua Reynolds]], a réalisé la célèbre toile "Mr. and Mrs. Andrews" en 1750 ? <!-- cm003 remplacée 2026-11-23 -->

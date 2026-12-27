@@ -38,7 +38,3 @@ Cette région est célèbre pour son rôle crucial dans l'économie agricole, no
 Un fait étonnant est que la Pampa abrite l'oiseau coureur le plus rapide du monde, le nandou, capable d'atteindre jusqu'à 60 km/h, un record rarement connu dans les quiz. 
 
 Depuis le début du XXe siècle, la Pampa a subi d'importantes transformations environnementales, particulièrement à partir des années 1930, principalement en raison de l'expansion agricole.
-
-###### Archives questions
-
-Quel écosystème sud-américain, couvrant environ 700 000 kilomètres carrés et s'étendant dans des parties de l'[[Uruguay]] et du [[Brésil]], est vital pour la biodiversité et a été largement modifié par l'agriculture intensive à partir du début du [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

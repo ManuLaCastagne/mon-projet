@@ -46,11 +46,3 @@ En [[1755]], il devint chef de la République corse, mettant en place une Consti
 Fait étonnant : cette Constitution accordait le suffrage universel masculin, un concept révolutionnaire pour ce XVIIIe siècle. 
 
 Après la vente de la Corse à la France par [[Gênes]] en [[1768]], [[Pascal Paoli]] s'exila pendant deux décennies avant de revenir pour diriger l'île sous la protection britannique en [[1794]].
-
-###### Archives questions
-
-Quel leader corse a été élu en [[1755]] comme chef de la [[République]] de [[Corse]] et est connu pour avoir rédigé la première [[constitution démocratique]] de l'époque moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui, après l'annexion de la [[Corse]] par la France, est retourné en [[Corse]] en [[1790]] pour une tentative de révolte contre le régime français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[patriote corse]], reconnu pour son influence dans les mouvements révolutionnaires et nationalistes corse, a été dédié un mémorial à [[Morosaglia]] où il est né en [[1725]] ? <!-- cm003 remplacée 2026-11-23 -->

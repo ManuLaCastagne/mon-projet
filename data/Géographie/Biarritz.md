@@ -48,11 +48,3 @@ Depuis le 19ème siècle, elle est prisée par l'aristocratie européenne, en pa
 Un fait étonnant à propos de Biarritz est qu'elle possède l'une des toutes premières stations de surf d'Europe, attirant des surfeurs du monde entier dès le début des années 1950. 
 
 Les lumières emblématiques de son phare, qui date de 1834, continuent de guider les marins le long de cette côte particulièrement pittoresque et parfois dangereuse.
-
-###### Archives questions
-
-Dans quelle ville française, célèbre pour son architecture éclectique, l'[[impératrice Eugénie]] fit-elle construire une résidence d'été en 1854 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu de villégiature sur la côte atlantique a accueilli la première compétition de surf en [[Europe]] en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville basque a accueilli le [[G7]] en 2019, renforçant sa réputation comme destination internationale ? <!-- cm003 remplacée 2026-11-23 -->

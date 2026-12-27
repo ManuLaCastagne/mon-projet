@@ -44,11 +44,3 @@ Ils habitent la région depuis des millénaires, bien avant l'arrivée des Arabe
 Un fait étonnant et peu connu est que le pays ayant la plus forte proportion de Berbérophones en Afrique du Nord est la [[Mauritanie]], où certains groupes berbères habitent historiquement en raison des mouvements migratoires anciens.
 
 Fait notable, en 2011, la langue berbère, appelée [[Tamazight]], a été reconnue officiellement au [[Maroc]] et est devenue une langue nationale en 2016.
-
-###### Archives questions
-
-Quel groupe ethnique, largement réparti dans le nord de l'[[Afrique]], était historiquement connu pour sa résistance face à l'[[Empire Romain]] lors de la conquête au [[Ier siècle]] après J.-C. ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel peuple autochtone est principalement associé à l'histoire et à la culture de régions telles que l'[[Algérie]], le [[Maroc]], la [[Tunisie]], la [[Libye]] et la [[Mauritanie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe ethnique est le descendant des anciens [[Numides]] qui résidaient en [[Afrique du Nord]] bien avant l'invasion des [[Arabes]] au [[VIIe siècle]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

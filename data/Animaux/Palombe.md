@@ -36,7 +36,3 @@ On la reconnaît grâce à ses plumes grises et blanches et son gabarit plus imp
 En 1978, une palombe a été chronométrée à une vitesse record de 148 km/h, ce qui la classe parmi les [[Oiseaux|oiseaux]] les plus rapides pour un vol à plat.
 
 Chaque année, pendant l'automne, de grandes migrations de palombes sont observées en [[France]], notamment dans les [[Landes]], constituant un spectacle impressionnant dans le sud-ouest du pays.
-
-###### Archives questions
-
-Quel oiseau, pouvant être appelé aussi tourterelle des bois, est traditionnellement chassé dans le sud-ouest de la France depuis les années [[1950]] lors de leur passage en automne ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

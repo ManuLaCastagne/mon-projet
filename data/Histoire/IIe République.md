@@ -43,9 +43,3 @@ Proclamée le 24 février 1848, la [[IIe République]] voit l'élection de [[Lou
 Un fait étonnant concernant cette période est que [[Louis-Napoléon Bonaparte]] devient le premier président de l'Histoire à être élu au suffrage universel masculin direct, un exploit inédit à l'époque. 
 
 La [[IIe République]] se termine par le coup d'État du 2 décembre 1851, mené par [[Louis-Napoléon Bonaparte]], qui le conduit à établir finalement le [[Second Empire]] en 1852.
-
-###### Archives questions
-
-Durant quel régime la [[IIe République française]] a-t-elle été remplacée par le [[Second Empire]] à la suite du coup d'État de décembre 1851 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quelle forme de gouvernement la France a-t-elle été dirigée lors de l'établissement de l'abolition de l'esclavage en 1848 ? <!-- cm003 remplacée 2026-11-23 -->

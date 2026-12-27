@@ -52,11 +52,3 @@ Elle prend sa source dans les [[Cotswolds]] à [[Thames Head]] et se jette dans 
 Un fait étonnant à propos de la [[Tamise]] est qu'elle abrite une espèce de requin ! En effet, des requins sont parfois observés, notamment des requins-taureaux, ce qui est assez surprenant pour un fleuve européen.
 
 Le célèbre [[Tower Bridge]], un pont basculant complexe, qui a été ouvert en 1894, enjambe la [[Tamise]] et est un symbole architectural de la ville de [[Londres]].
-
-###### Archives questions
-
-[[Quel est le nom de la rivière qui a été le site de la célèbre course annuelle de bateaux universitaires entre [[l'université d'Oxford]] et [[l'université de Cambridge]], connue sous le nom de [[The Boat Race]], qui a débuté en 1829 ?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quelle rivière de [[Londres]] a connu un phénomène étonnant en 1957, lorsqu'elle a été déclarée « biologiquement morte » en raison de la pollution, mais a vu le retour de nombreuses espèces en 2010 grâce à des efforts de nettoyage intensif ?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quelle rivière britannique, mentionnée pour la première fois dans une loi en 1236 pour réglementer son utilisation, traverse la ville de [[Londres]] et est devenue une voie navigable cruciale pour le commerce et les loisirs ?]] <!-- cm003 remplacée 2026-11-23 -->

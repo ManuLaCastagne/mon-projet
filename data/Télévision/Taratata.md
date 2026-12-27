@@ -44,7 +44,3 @@ Après une interruption, l'émission a repris en [[2005]] et a su se réinventer
 Un fait étonnant est qu'en [[2011]], [[Taratata]] a reçu le record Guinness pour la plus longue émission musicale jamais diffusée en direct à la télévision, avec une durée de 72 heures ininterrompues.  
 
 Depuis ses débuts, l'émission a hébergé des performances de centaines d'artistes nationaux et internationaux, consolidant sa réputation comme un véritable temple de la musique live en France.
-
-###### Archives questions
-
-Quel show télévisé, récompensé par un [[Sept d'Or]] en [[1994]], est connu pour avoir mis en avant des duos musicaux inédits et des versions acoustiques uniques? <!-- cm003 remplacée 2026-11-23 -->

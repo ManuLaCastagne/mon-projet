@@ -46,9 +46,3 @@ Frère cadet du célèbre [[Nikola Karabatic]], il a rejoint le [[Paris Saint-Ge
 Un fait étonnant à propos de [[Luka Karabatic]] est qu'avant de se tourner vers le handball, il était un athlète prometteur en athlétisme, notamment en saut en longueur. 
 
 Il a remporté sa première médaille d'or avec l'équipe de [[France]] lors des Championnats du monde en 2017, démontrant son ascension fulgurante dans le monde du handball international.
-
-###### Archives questions
-
-Quel joueur évoluant au poste de pivot est le frère de [[Nikola Karabatic]] et a remporté la médaille de bronze avec l'équipe de [[France]] au championnat d'Europe de [[handball]] en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a été élu capitaine du [[Paris Saint-Germain Handball]] en septembre [[2019]] ? <!-- cm003 archivée 2026-11-23 -->

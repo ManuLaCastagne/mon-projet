@@ -8,7 +8,3 @@ culture_g_justification: "Expression marquante de la jeunesse française des ann
 ###### Questions
 
 En France, au début des années 60, quelle locution désigne les jeunes rebelles ?
-
-###### Archives questions
-
-Question : En France, au début des années 60, quelle locution désigne les jeunes rebelles ? <!-- cm072 deplacer 2026-12-23 -->

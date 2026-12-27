@@ -6,7 +6,3 @@ culture_g_justification: "Animal d’élevage très connu, présent dans des que
 ###### Questions
 
 Quel nom, probablement d'origine gauloise, donne-t-on au mâle châtré élevé pour sa chair ?
-
-###### Archives questions
-
-Question : Quel nom, probablement d'origine gauloise, donne-t-on au mâle châtré élevé pour sa chair ? <!-- cm072 deplacer 2026-12-23 -->

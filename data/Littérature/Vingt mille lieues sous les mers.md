@@ -45,9 +45,3 @@ L'histoire se concentre sur le sous-marin [[Nautilus]], commandé par le mystér
 Un fait étonnant est que ce roman a non seulement influencé la technologie sous-marine ultérieure, mais il a également devancé de plusieurs décennies la construction des premiers sous-marins fonctionnels, de sorte que le concept de sous-marin décrit par Verne était presque prémonitoire pour son époque. 
 
 De plus, le [[Nautilus]] détiendrait, selon certaines interprétations, un record fictif de plongée jusqu'à une profondeur de 16 000 mètres, bien au-delà des limites des sous-marins modernes les plus avancés.
-
-###### Archives questions
-
-Dans quel roman publié pour la première fois en 1869 par [[Jules Verne]], le personnage principal [[Nemo]] commande-t-il un sous-marin révolutionnaire nommé le [[Nautilus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage littéraire de [[science-fiction]] décrit un voyage extraordinaire dans les profondeurs marines à bord d'un sous-marin, inspirant de nombreuses adaptations cinématographiques et télévisées depuis sa publication en 1869 ? <!-- cm003 remplacée 2026-11-23 -->

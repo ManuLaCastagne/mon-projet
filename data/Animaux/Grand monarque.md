@@ -36,7 +36,3 @@ Il est célèbre pour ses migrations spectaculaires, parcourant jusqu'à 4 000 k
 Un fait étonnant au sujet du Grand monarque est que, bien qu'il vive normalement entre deux et six semaines, la génération migratrice, connue sous le nom de "génération Methuselah", peut vivre jusqu'à huit mois.
 
 En 1986, les sites d'hivernage des grands monarques au Mexique ont été désignés réserve de biosphère de la [[Monarch Butterfly Biosphere Reserve]], soulignant l'importance cruciale de ces [[Insectes|insectes]] dans le cadre de la biodiversité mondiale.
-
-###### Archives questions
-
-Quel insecte était en 1975 au centre d'une étude scientifique pour comprendre les effets de la pollution sur les populations de papillons ? <!-- cm003 archivée 2026-11-23 -->

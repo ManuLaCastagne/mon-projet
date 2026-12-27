@@ -50,11 +50,3 @@ Sa particularité notable est qu’il a donné son nom à plus d'un fleuve en Eu
 L'[[Aa (fleuve)]] a été un axe important pour le développement industriel de la région dès le XIXe siècle, notamment grâce à sa canalisation en 1859, facilitant le transport de marchandises.  
 
 Un fait étonnant est que malgré sa relative petite taille, il alimente un système complexe de marais à [[Saint-Omer]], qui fut classé en 1974 au titre de zone humide d’importance internationale selon la convention de [[Ramsar]].
-
-###### Archives questions
-
-Quel [[fleuve]], long de 88 kilomètres, se jette dans la [[mer du Nord]] depuis le [[Pas-de-Calais]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[fleuve]] traverse [[Saint-Omer]] et a été immortalisé dans un poème de [[Victor Hugo]] en 1839 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel cours d'eau français prend sa source dans le [[département du Nord]] et partage son nom avec une lettre de l'alphabet doublée ? <!-- cm003 remplacée 2026-11-23 -->

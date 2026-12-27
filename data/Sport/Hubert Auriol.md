@@ -46,7 +46,3 @@ Surnommé "l'Africain", il a remporté le célèbre rallye deux fois en moto en 
 Un fait étonnant à son sujet est qu'il a terminé le [[Paris-Dakar]] de 1987 avec les chevilles cassées, affichant une détermination inébranlable qui a forgé sa légende. 
 
 Il a également marqué les esprits en devenant le directeur du [[Paris-Dakar]] de 1995 à 2004, illustrant une transition réussie de pilote à organisateur.
-
-###### Archives questions
-
-Quel compétiteur légendaire a participé à sa première édition du [[Dakar]] en 1979 et a laissé une empreinte indélébile sur l'épreuve jusqu'à son dernier rôle officiel en 2012 ? <!-- cm003 archivée 2026-11-23 -->

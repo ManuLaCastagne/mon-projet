@@ -52,9 +52,3 @@ Sa carrière décolle véritablement en 1943 lorsqu'il signe avec [[Columbia Rec
 Un fait étonnant le concernant est qu'il a reçu l'[[Oscar]] du meilleur acteur dans un second rôle en 1954 pour son rôle dans le film "[[From Here to Eternity]]", ce qui renforça son statut d'acteur à [[Hollywood]]. 
 
 Enfin, [[Frank Sinatra]] a été l'artiste masculin le plus récompensé aux [[Grammy Awards]] de son vivant, puisqu'il en a remporté 11, dont celui du prestigieux Grammy Legend Award en 1994.
-
-###### Archives questions
-
-Quel acteur et chanteur célèbre a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour le film "[[From Here to Eternity]]" en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel iconique crooner a sorti l'album "[[Songs for Swingin' Lovers!]]" en 1956, qui inclut le célèbre morceau "[[I've Got You Under My Skin]]" ? <!-- cm003 remplacée 2026-11-23 -->

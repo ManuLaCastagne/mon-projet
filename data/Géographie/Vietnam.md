@@ -46,7 +46,3 @@ Sa capitale est [[Hanoï]], mais la plus grande ville du pays est [[Hô Chi Minh
 Le pays est connu pour sa géographie diversifiée, qui comprend les montagnes du [[Tây Nguyên]], les forêts tropicales et le célèbre delta du [[Mékong]], qui est surnommé "le bol de riz du Vietnam" en raison de sa production agricole abondante.  
 
 Fait étonnant : le Vietnam possède l'une des plus grandes grottes du monde, [[Hang Son Doong]], découverte seulement en 1990 et ouverte au public en 2013, et dont l'une des salles est assez vaste pour contenir un Boeing 747.
-
-###### Archives questions
-
-Dans quel pays se trouve l'ancien royaume de [[Champa]], qui a prospéré entre les [[7e]] et [[19e]] siècles le long de la côte sud et centrale de ce pays ? <!-- cm003 remplacée 2026-11-23 -->

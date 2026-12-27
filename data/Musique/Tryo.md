@@ -37,7 +37,3 @@ Quel groupe a chanté la chanson « [[L'hymne de nos campagnes]] » en 1998 ?
 Le groupe [[Tryo]], formé en 1995, est un symbole de la scène musicale française avec son mélange unique de reggae et de chanson engagée, inspirant des générations par ses paroles humanistes.
 
 Composé initialement de [[Guizmo]], Mali, [[Manu Eveno]] et [[Daniel Bravo]], le groupe s'est distingué par des titres phares tels que "L'Hymne de nos campagnes" qui figure sur leur premier album "Mamagubida" sorti en 1998.
-
-###### Archives questions
-
-Quel groupe formé en 1995, est un symbole de la scène musicale française avec son mélange unique de reggae et de chanson engagée ? <!-- cm003 remplacée 2026-11-23 -->

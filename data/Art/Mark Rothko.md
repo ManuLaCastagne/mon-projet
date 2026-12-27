@@ -46,9 +46,3 @@ Connu pour ses grandes toiles colorées aux formes rectangulaires floues, il est
 Un fait étonnant à son propos est qu'il a refusé en 1958 une commande de plusieurs tableaux pour le restaurant Four Seasons à [[New York]] après avoir terminé les œuvres, car il désapprouvait que ses œuvres soient exposées dans un lieu de consommation. 
 
 [[Mark Rothko]] s'est tragiquement suicidé en 1970 dans son atelier new-yorkais, laissant derrière lui un héritage artistique de toiles explorant l'interaction des couleurs et les profondeurs de l'émotion humaine.
-
-###### Archives questions
-
-Quel artiste, célèbre pour ses [[peintures]] emblématiques des [[Color Field]] sur de grandes toiles, a refusé une exposition rétrospective en 1961 au [[Musée d'Art Moderne de Paris]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel peintre expressionniste abstrait a reçu en 1958 la commande de réaliser une série de peintures murales pour l'immeuble [[Seagram]] à [[New York]], mais a décidé de ne pas livrer l'œuvre terminée ? <!-- cm003 archivée 2026-11-23 -->

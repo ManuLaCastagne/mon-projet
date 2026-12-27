@@ -40,7 +40,3 @@ En 1991, leur « Black Album », officiellement intitulé [[Metallica]], a solid
 Un fait étonnant à propos de [[Metallica]] est qu'ils ont réalisé un exploit unique en 2013 en devenant le premier et seul groupe à avoir joué sur tous les continents en une seule année, y compris un concert en [[Antarctique]] pour une poignée de chanceux spectateurs. 
 
 Le bassiste emblématique, [[Cliff Burton]], qui a grandement influencé leur début de carrière, est malheureusement décédé en 1986 lors d'un accident de bus tragique en [[Suède]].
-
-###### Archives questions
-
-Quel groupe de heavy metal a été le premier à se produire sur tous les continents, y compris en [[Antarctique]],et a collaboré en 2011 avec l'ancien membre de [[Velvet Underground]], [[Lou Reed]], pour l'album "[[Lulu]]" ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -49,7 +49,3 @@ Né en 1950, il est notamment reconnu pour avoir lancé en 1996 l'émission "Le 
 Peu de gens le savent, mais il est l'un des rares journalistes à avoir interviewé à la fois [[François Mitterrand]] et [[Jean-Marie Le Pen]] de manière consécutive à la télévision française, une série d'entretiens très suivie en 1994. 
 
 En 2011, il a également créé l'émission "Revu et Corrigé", qui a connu un beau succès sur [[France 5]], s'inscrivant comme un programme incontournable de rétrospective hebdomadaire.
-
-###### Archives questions
-
-Quel journaliste a créé un scandale en 1994 avec sa célèbre "affaire des gants de boxe" lors d'un débat sur [[France 2]] entre [[Jean-Marie Le Pen]] et [[Bernard Tapie]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

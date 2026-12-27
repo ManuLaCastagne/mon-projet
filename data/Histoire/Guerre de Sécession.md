@@ -42,7 +42,3 @@ Un fait étonnant est que le [[Général Lee]], commandant des forces confédér
 La guerre a été déclenchée principalement par des désaccords sur l'abolition de l'esclavage, un sujet brûlant qui divisait profondément les États. 
 
 Elle s'est conclue en 1865 avec la reddition de [[Lee]] à [[Appomattox Court House]], marquant la victoire de l'Union et l'abolition progressive de l'esclavage à travers les États-Unis.
-
-###### Archives questions
-
-Quel conflit militaire aux [[États-Unis]], survenu entre [[1861]] et [[1865]], a vu l'utilisation première de sous-marins et de ballons d'observation à des fins tactiques ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

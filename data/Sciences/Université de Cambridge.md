@@ -42,11 +42,3 @@ Un fait surprenant est que l'université a donné naissance à plus de la moiti�
 C'est à [[Cambridge]] que [[Isaac Newton]] a développé ses théories révolutionnaires sur la gravité pendant son séjour au [[Trinity College]] dans les années 1660.
 
 De plus, en 1953, [[Francis Crick]] et [[James Watson]] ont découvert la structure en double hélice de l'ADN, une réalisation qui a profondément marqué la science moderne.
-
-###### Archives questions
-
-Quel lieu a permis en 1897 à [[J.J. Thomson]] de découvrir l'[[électron]], une découverte qui a révolutionné la [[physique moderne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel établissement, fondé en 1209, est célèbre pour sa contribution majeure au concept de la [[théorie de l'évolution]] grâce à son ancien étudiant [[Charles Darwin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel établissement a vu en 1953 [[James Watson]] et [[Francis Crick]] publier pour la première fois leur modèle en double hélice de l'[[ADN]] dans la revue scientifique [[Nature]] ? <!-- cm003 remplacée 2026-11-23 -->

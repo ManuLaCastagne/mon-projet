@@ -50,7 +50,3 @@ Ses œuvres, souvent caractérisées par des paysages mélancoliques et mystéri
 Peu connu du grand public, il est intéressant de noter que Friedrich a souvent inclus des silhouettes humaines dans ses œuvres pour accentuer le contraste entre l'humain et le vaste monde naturel, dépeignant ainsi le sentiment d'insignifiance humaine face à la nature. 
 
 Un fait étonnant est que, malgré la renommée posthume de Friedrich, il n'a jamais vu le succès de son vivant et est mort dans une relative obscurité en 1840, mais son travail a depuis été réhabilité et il est aujourd'hui considéré comme un maître de la peinture romantique.
-
-###### Archives questions
-
-A quel peintre allemand, né en 1774, doit-on la toile "[[L'arbre aux corbeaux]]" représentant un chêne portant encore quelques feuilles mortes ? <!-- cm003 remplacée 2026-11-23 -->

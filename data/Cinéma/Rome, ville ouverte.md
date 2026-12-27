@@ -46,11 +46,3 @@ Dans quel film Pina ([[Anna Magnani]]) est-elle abattue par des soldats allemand
 Le film est inspiré par des événements réels survenus à Rome pendant l'occupation nazie au cours de la fin de la [[Seconde Guerre mondiale]]. 
 
 L'actrice [[Anna Magnani]], qui joue l'un des rôles principaux, livre une performance saisissante qui contribue à la renommée du film. [[Rome, ville ouverte]] a remporté le [[Grand Prix du Festival de Cannes]] en 1946, marquant ainsi son importance historique et artistique.
-
-###### Archives questions
-
-Dans quel long-métrage emblématique le personnage de [[Pina]], interprété par [[Anna Magnani]], est-elle tuée lors d'une scène marquante qui incarne la résistance italienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film tourné en 1945, sous la direction de [[Roberto Rossellini]], a-t-on utilisé des lieux de tournage réels à Rome en raison de la pénurie de ressources après la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film néoréaliste italien a été récompensé par le [[Grand Prix du Festival de Cannes]] lors de sa première édition en 1946 ? <!-- cm003 remplacée 2026-11-23 -->

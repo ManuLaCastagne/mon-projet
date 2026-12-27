@@ -32,9 +32,3 @@ Ces lichens sont connus pour leur capacité à coloniser une variété de surfac
 Certains lichens du genre Lecanora ont une importance culturelle et historique, comme le [[Lecanora esculenta]], qui aurait été une source de nourriture pour les [[Israélites]] lors de leur traversée du désert dans la Bible. 
 
 La classification et l'étude des Lecanora ont également bénéficié des travaux du lichenologue [[Erik Acharius]], souvent considéré comme le père de la lichenologie moderne.
-
-###### Archives questions
-
-Quelle est la dénomination d'un groupe de [[champignons lichénisés]] qui se reproduisent principalement par l'intermédiaire de [[soredia]] et de [[isidia]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le genre de [[lichens]] qui comprend des espèces capables de survivre dans des environnements extrêmes, y compris les régions arctiques et les déserts ? <!-- cm003 archivée 2026-11-23 -->

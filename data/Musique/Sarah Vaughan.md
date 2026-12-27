@@ -47,9 +47,3 @@ Née en 1924, elle a commencé sa carrière professionnelle après avoir gagné 
 Un fait étonnant concernant [[Sarah Vaughan]] est qu'elle a une gamme vocale de près de trois octaves, une particularité rare qui la distingue dans le monde du jazz. 
 
 Elle a enregistré son premier album studio en 1954, marquant ainsi le début de son ascension en tant qu'une des plus grandes voix du jazz de tous les temps.
-
-###### Archives questions
-
-Quel artiste emblématique du [[jazz]], surnommé "The Divine One", a remporté un [[Grammy Award]] en 1982 pour son album live "[[Gershwin Live!]]" ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a enregistré une collaboration célèbre avec [[Miles Davis]] en 1950, contribuant à façonner le son du [[bebop]] et à populariser le genre à l'international ? <!-- cm003 archivée 2026-11-23 -->

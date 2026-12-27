@@ -44,9 +44,3 @@ Bien qu'elle semble de taille similaire à celle de [[Khéops]], elle est en ré
 Fait étonnant, la pyramide de [[Khéphren]] est alignée avec le célèbre [[Sphinx de Gizeh]], qui est sculpté directement dans le substrat rocheux et pourrait représenter le pharaon lui-même. 
 
 Malgré sa taille, elle perdait son statut de plus grande pyramide face à celle de [[Khéops]], mais reste un exemple impressionnant d'ingénierie ancienne, témoignant de l'expertise des Égyptiens dans la maîtrise des pierres mégalithiques.
-
-###### Archives questions
-
-Quelle pyramide construite vers [[-2520]] avant notre ère sur le plateau de [[Gizeh]] en [[Géographie/Égypte]] est légèrement plus petite que sa voisine, la pyramide de [[Khéops]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage monumental de l'[[Ancien Empire égyptien]], contenant encore certaines parties de son revêtement de [[calcaire de Tourah]], a inspiré le nom d'un [[pharaon]] dont le règne est estimé autour de 2520 à 2494 avant notre ère ? <!-- cm003 archivée 2026-11-23 -->

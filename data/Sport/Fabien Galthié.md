@@ -46,11 +46,3 @@ Célèbre pour sa carrière de joueur de rugby, il a également marqué les espr
 Un fait étonnant est qu'en 2002, pendant le Tournoi des Six Nations, il a été couronné [[Meilleur Joueur du Monde]], devenant ainsi le premier Français à recevoir cet honneur depuis l'établissement du prix par l'IRB. 
 
 Sous sa direction, l'équipe de [[France]] a remporté le [[Grand Chelem]] dans le [[Tournoi des Six Nations]] en 2022, mettant fin à une attente de 12 ans depuis leur dernier succès en 2010.
-
-###### Archives questions
-
-Quel sportif, connu pour porter des lunettes aux montures caractéristiques, a été élu meilleur joueur du monde par le magazine [[Midi Olympique]] en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien joueur du [[Stade Français]] a commencé sa carrière d'entraîneur avec le club [[Montpellier Hérault Rugby]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien joueur et entraîneur de rugby à XV français, né en [[1969]], a été nommé sélectionneur de l’équipe nationale de France en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

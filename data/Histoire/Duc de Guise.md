@@ -43,9 +43,3 @@ Le duc [[Henri Ier de Guise]], connu pour son rôle prépondérant dans la [[Sai
 Un fait étonnant et peu connu est que le duc [[Henri III de Guise]], petit-fils de Claude de Lorraine, fut assassiné au château de Blois sur ordre de [[Henri III]] le 23 décembre 1588, marquant l'un des rares cas de meurtre politique commandité par un roi de France. 
 
 Le dernier titulaire du titre fut [[François Joseph de Guise]], avant que la lignée principale s'éteigne avec sa mort en 1675, mettant ainsi fin à plus de 150 ans d'influence des Guises dans le royaume de France.
-
-###### Archives questions
-
-Qui était le chef militaire lors de la célèbre [[Bataille de Saint-Denis]] en [[1567]], célèbre pour sa stratégie audacieuse pendant les [[Guerres de religion]] françaises ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre était détenu par [[Henri Ier]] qui a failli accéder au trône de France grâce à sa popularité parmi les catholiques au XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

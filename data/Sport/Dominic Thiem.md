@@ -48,9 +48,3 @@ Il s'est illustré en remportant l’[[US Open]] en 2020, devenant ainsi le prem
 Un fait étonnant à son sujet est qu'il est le dernier joueur à avoir battu [[Rafael Nadal]] à [[Roland-Garros]] avant la finale, lors des quarts de finale en 2019, mettant fin à une série d’invincibilité qui durait depuis 2005. 
 
 En plus de ses performances sur terre battue, il a, à ce jour, remporté 17 titres ATP, faisant de lui l'un des joueurs les plus talentueux de sa génération.
-
-###### Archives questions
-
-Quel joueur de tennis autrichien a remporté l'[[US Open]] en [[2020]], devenant ainsi le premier depuis [[Thomas Muster]] à remporter un tournoi du [[Grand Chelem]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lequel des anciens numéros 3 mondiaux de tennis a éliminé [[Rafael Nadal]] et [[Novak Djokovic]] pour remporter le [[Masters 1000]] d'[[Indian Wells]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

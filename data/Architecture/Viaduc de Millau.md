@@ -47,9 +47,3 @@ Inauguré en 2004, il détient le record du plus haut pilier de pont du monde, a
 La construction de cet ouvrage d'art impressionnant a débuté en 2001 et s'est achevée en seulement trois ans, démontrant un exploit technique remarquable. 
 
 Fait étonnant, lors de son inauguration, le [[Viaduc de Millau]] établit également le record du plus long pont haubané au monde avec près de 2 460 mètres de longueur totale.
-
-###### Archives questions
-
-Quel ouvrage spectaculaire inauguré en 2004 en France est le plus haut pont routier du monde avec le plus haut pilier atteignant [[343 mètres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pont célèbre, achevé en 2004, détient le record de la plus longue pile pour un pont haubané, mesurant [[2460 mètres]] de long ? <!-- cm003 archivée 2026-11-23 -->

@@ -44,11 +44,3 @@ Le terme "Glacis" en art fait référence à une technique de peinture qui consi
 [[Léonard de Vinci]], célèbre pour ses œuvres réalisées entre 1470 et 1519, est l'un des maitres qui ont utilisé le glacis pour obtenir les transitions délicates de tons et les textures raffinées dans ses peintures. Fait étonnant, il faut parfois attendre plusieurs années pour qu'un glacis atteigne sa pleine transparence, car les couches appliquées sont si fines que le processus de séchage peut être extrêmement long.
 
 Un exemple emblématique de l’utilisation du glacis est la [[Mona Lisa]], achevée vers 1503-1506, où cette technique contribue à l'effet mystérieux et à la qualité lumineuse du portrait.
-
-###### Archives questions
-
-Quel terme désigne la méthode utilisée par [[Léonard de Vinci]], notamment dans la peinture ''[[La Cène]]'' de 1495-1498, pour obtenir une fusion délicate des tons et une transition sans couture dans les peintures à l'huile? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle technique artistique, popularisée au [[XVe siècle]], les artistes appliquaient-ils de fines couches transparentes de peinture pour créer des effets de luminosité et des transitions de couleurs subtiles? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel procédé est utilisé par des artistes comme [[Hans Holbein le Jeune]] pour donner de la profondeur et une texture douce aux portraits de la [[Renaissance]] en superposant des couches transparentes? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ UNE DES CHOSES ÉTONNANTES QUE BEAUCOUP D'AMATEURS DE TRIVIA IGNORENT EST QUE LI
 Il a été l'ardent défenseur de la pensée de [[Auguste Comte]] et a largement contribué à la diffusion du positivisme. 
 
 Lors de ses travaux lexicographiques, il a inclus plus de 300 000 citations littéraires, témoignant de sa rigueur et de son obsession du détail, ce qui fait de son dictionnaire une référence encore inégalée à ce jour.
-
-###### Archives questions
-
-Quel lexicographe a publié en 1863 un dictionnaire qui est devenu une référence incontournable en France, souvent simplement connu sous le nom de "Le [[Littré]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été élu en 1871 à l'[[Académie française]] pour le fauteuil numéro 29, succédant à [[Pierre Flourens]] ? <!-- cm003 archivée 2026-11-23 -->

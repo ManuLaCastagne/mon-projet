@@ -34,9 +34,3 @@ Originaire d'[[Europe]] et d'une partie de l'[[Asie]], cet animal est reconnaiss
 Dans une meute, chaque blaireau participe à la construction d'un vaste réseau de galeries souterraines appelé "taillis", qui peut être utilisé par de nombreuses générations de blaireaux, et le plus grand de ces réseaux enregistré se trouve en [[Angleterre]], couvrant plus de 850 mètres.
 
 Fait étonnant : en [[2005]], un blaireau britannique a été homologué en atteignant le poids impressionnant de 27 kg, l'un des plus lourds jamais enregistrés pour l'espèce.
-
-###### Archives questions
-
-Quel animal est le héros de l'œuvre de [[Kenneth Grahame]], [[Le Vent dans les saules]], publiée en [[1908]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal figure sur le logo de la célèbre brosse à dents française [[Jordan Produits Hygiène]] célèbre dans les années [[1970]] pour son efficacité ? <!-- cm003 archivée 2026-11-23 -->

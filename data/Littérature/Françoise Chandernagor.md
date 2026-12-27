@@ -44,9 +44,3 @@ Quelle romancière publie en 1995 « L'Enfant des Lumières », aux éditions de
 [[Françoise Chandernagor]] est une écrivaine française reconnue pour ses œuvres historiques et littéraires, et elle a commencé sa carrière littéraire avec le roman à succès "L'Allée du Roi" publié en 1981. 
 
 Née en 1945, elle a travaillé en tant que magistrate au [[Conseil d'État]] avant de se consacrer pleinement à l'écriture, ce qui fait d'elle l'une des rares écrivaines à avoir une carrière prestigieuse dans la haute administration française avant de rejoindre l’Académie Goncourt en 1995. 
-
-###### Archives questions
-
-Quel auteur français, membre de [[l'Académie Goncourt]] depuis 1995, écrivit le roman "[[L'Allée du Roi]]" en 1981, basé sur la vie de la [[Marquise de Maintenon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle femme de lettres française, ancienne élève de l'[[ENA]], a publié en 1999 "[[L'Enfant des Lumières]]", une saga historique à succès ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

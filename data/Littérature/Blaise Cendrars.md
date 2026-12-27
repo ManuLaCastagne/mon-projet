@@ -47,9 +47,3 @@ Il a mené une vie d'aventure qui lui a inspiré de nombreux écrits, comme ses 
 Fait étonnant, durant la [[Première Guerre mondiale]], [[Blaise Cendrars]] s'engage volontairement dans la [[Légion étrangère]] et perd son bras droit lors de la bataille de [[Champagne]] en 1915, devenant ainsi l'un des premiers écrivains handicapés de guerre à continuer à écrire.  
 
 Dans les années 1920, il s'installe à [[Paris]], où il fréquente les cercles littéraires et artistiques en pleine effervescence, côtoyant des figures emblématiques comme [[Guillaume Apollinaire]] et [[Fernand Léger]], ce qui consolide sa place dans l'avant-garde littéraire de l'époque.
-
-###### Archives questions
-
-Quel écrivain, ayant perdu son bras droit pendant la [[Première Guerre mondiale]] en 1915, est célèbre pour avoir utilisé cette expérience dans sa littérature ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur du recueil de poésie "[[La Prose du Transsibérien et de la petite Jeanne de France]]" publié en 1913 est considéré comme un pionnier du [[simultanéisme]] dans la littérature ? <!-- cm003 remplacée 2026-11-23 -->

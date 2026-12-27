@@ -47,7 +47,3 @@ Quel film a été inspiré par le roman de [[Robert Bloch]], qui lui-même s'est
 ###### Description
 
 Le film [[Psychose]], réalisé par [[Alfred Hitchcock]], est sorti en 1960 et est considéré comme un chef-d'œuvre du cinéma d'horreur et du thriller psychologique. La musique emblématique de [[Bernard Herrmann]] accentue les scènes d'angoisse, notamment celle célèbre de la douche qui a marqué l'histoire du cinéma. Le personnage de [[Norman Bates]], interprété par [[Anthony Perkins]], est inspiré du tueur en série [[Ed Gein]], renforçant le suspense autour de son énigmatique personnalité. Le film a été tourné en noir et blanc, une décision artistique de Hitchcock qui a contribué à renforcer son atmosphère oppressante et intemporelle.
-
-###### Archives questions
-
-Dans quel chef-d'œuvre du cinéma noir et blanc utilise-t-on pour la première fois une musique de [[Bernard Herrmann]] marquante, notamment avec le son strident des cordes pendant une scène de meurtre ? <!-- cm003 remplacée 2026-11-23 -->

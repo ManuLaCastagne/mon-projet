@@ -41,9 +41,3 @@ Animée par [[Stéphane Marie]], elle s'est imposée comme une référence pour 
 Fait étonnant : en 2010, "Silence, ça pousse" a battu le record de la plus longue émission de jardinage en continu avec 24 heures de programmation spéciale pour célébrer le jardinage urbain. 
 
 En [[2016]], [[Carole Tolila]] a rejoint l'émission pour apporter une touche de créativité en animant des rubriques sur les tendances et les projets DIY.
-
-###### Archives questions
-
-Quel programme télévisé de jardinage a été lancé en [[France]] en [[1998]] sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme de [[France Télévisions]] propose régulièrement des reportages sur des jardins à travers le monde et a célébré son 20ème anniversaire en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->

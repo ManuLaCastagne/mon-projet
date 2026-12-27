@@ -41,7 +41,3 @@ Une anecdote peu connue est que, lors de leur installation à Monaco, c'est [[Fr
 Depuis cette date, la famille [[Grimaldi]] a su maintenir son influence, malgré les bouleversements politiques européens, notamment lors de la [[Révolution française]], période durant laquelle Monaco fut annexée par la France entre 1793 et 1814. 
 
 [[Rainier III]], l'un des grands princes de la dynastie, a régné de 1949 à 2005, marquant l'histoire par un record de 56 ans de règne, au cours duquel il a transformé Monaco en un centre international de luxe et de jeux de hasard.
-
-###### Archives questions
-
-En [[1993]], quelle famille a vu [[Monaco]] devenir membre de l'[[Histoire/ONU]] tout en continuant de régner sur le pays? <!-- cm003 remplacée 2026-11-23 -->

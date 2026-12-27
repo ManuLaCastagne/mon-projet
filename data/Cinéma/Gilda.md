@@ -41,11 +41,3 @@ Dans quel film [[Rita Hayworth]], en fourreau de satin noir, retire-t-elle ses l
 ###### Description
 
 [[Gilda]] est un film américain emblématique de 1946, réalisé par [[Charles Vidor]]. Ce film noir met en vedette [[Rita Hayworth]] dans le rôle-titre, qui lui a valu une reconnaissance internationale et une place mémorable dans l'histoire du cinéma. L'intrigue se déroule dans un casino exotique en [[Argentine]], où les tensions entre Gilda, son mari propriétaire de casino, et son ancien amant, incarné par [[Glenn Ford]], créent une dynamique explosive. L'interprétation de la chanson "Put the Blame on Mame" par [[Rita Hayworth]] reste l'une des scènes les plus iconiques du cinéma des années 40.
-
-###### Archives questions
-
-Dans quel film de 1946, réalisé par [[Charles Vidor]], l'actrice [[Rita Hayworth]] incarne-t-elle le rôle inoubliable d'une femme fatale devenue emblématique dans l'histoire du cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film rendu célèbre par la scène où l'héroïne interprétée par [[Rita Hayworth]] retire un long gant noir lors d'une performance, a été une des influences de la création du personnage féminin dans le film d'animation [[Qui veut la peau de [[Roger Rabbit]]]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film la chanson intitulée "[[Put the Blame on Mame]]", interprétée par [[Rita Hayworth]], joue-t-elle un rôle crucial dans le développement de l'intrigue et dans la popularité du film ? <!-- cm003 remplacée 2026-11-23 -->

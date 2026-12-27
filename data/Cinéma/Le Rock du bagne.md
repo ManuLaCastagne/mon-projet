@@ -49,11 +49,3 @@ Ce long-métrage, également connu sous son titre original "Jailhouse Rock", est
 Le scénario a été écrit par [[Guy Trosper]] et se déroule principalement dans l'univers carcéral, racontant l'ascension d'un prisonnier vers le statut de star du rock. 
 
 En raison de son succès, [[Le Rock du bagne]] est considéré comme l'un des films les plus représentatifs de la carrière cinématographique d'[[Elvis Presley]].
-
-###### Archives questions
-
-Quel film réalisé par [[Rudolph Maté]] en 1957 met en scène [[Elvis Presley]] dans l'un de ses premiers rôles au cinéma sous le titre original "[[Jailhouse Rock]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique associons-nous la célèbre chanson "Jailhouse Rock" à l'un des plus iconiques numéros musicaux de [[Elvis Presley]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[MGM]] a popularisé le désormais classique "Jailhouse Rock" lors de sa sortie en 1957, contribuant à renforcer l'image rebelle de [[Elvis Presley]] ? <!-- cm003 remplacée 2026-11-23 -->

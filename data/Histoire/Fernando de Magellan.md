@@ -43,7 +43,3 @@ Il est célèbre pour le détroit qui porte son nom, le [[détroit de Magellan]]
 Un fait étonnant est que bien qu'il ait été le chef de l'expédition, Magellan lui-même n'a pas achevé le tour du monde, car il a été tué lors de la bataille de Mactan aux [[Philippines]] en 1521. 
 
 La première circumnavigation a été complétée par un seul navire de l'expédition, le [[Victoria]], sous le commandement de [[Juan Sebastián Elcano]], en 1522.
-
-###### Archives questions
-
-Quel explorateur portugais a dirigé la première expédition à traverser l'[[océan Pacifique]] en [[1519]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Il est surtout connu pour sa découverte de plusieurs satellites de [[Saturne]],
 En 1675, Cassini a observé ce qui est aujourd'hui connu comme la « division de Cassini » dans les anneaux de [[Saturne]], une prouesse pour l'époque qui a considérablement étoffé notre compréhension du système saturnien. 
 
 Fait peu connu, [[Cassini]] a également créé une grande carte topographique de la France basée sur un réseau de triangulation, marquant ainsi l'un des premiers efforts de cartographie moderne, ce qui en fait l'un des précurseurs de la géodésie.
-
-###### Archives questions
-
-Quel astronome d'origine italienne, ayant vécu au XVIIe siècle, fut le premier à observer et diviser les anneaux de [[Saturne]], en 1675, avec sa découverte de la division principale qui porte désormais son nom ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique et ingénieur, né en 1625, devint directeur de l'Observatoire de [[Paris]] en 1671 et réalisa une cartographie précise de la surface de [[Mars]] ? <!-- cm003 remplacée 2026-11-23 -->

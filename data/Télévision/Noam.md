@@ -11,7 +11,3 @@ culture_g_justification: "Interprète associé à quelques génériques télévi
 ###### Questions
 
 Quel chanteur né en Israël a interprété les génériques de « [[Goldorak]] » et d'« [[Albator]] » ?
-
-###### Archives questions
-
-Question : En 1975, quel jeune d'[[Israël]], futur interprète des génériques de "[[Goldorak]]" et "[[Albator]]"… <!-- cm072 corriger 2026-12-23 -->

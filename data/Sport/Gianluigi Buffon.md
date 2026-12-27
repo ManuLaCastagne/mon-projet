@@ -47,7 +47,3 @@ L'un des faits étonnants de sa carrière est qu'il détient le record du monde 
 Tout au long de sa carrière, il a remporté neuf titres de [[Serie A]] avec la [[Juventus]] et a été élu [[Gardien de l'année de l'UEFA]] à quatre reprises. 
 
 En 2006, [[Buffon]] a joué un rôle déterminant dans la victoire de l'[[Italie]] à la [[Coupe du Monde de la FIFA]], où il n'a concédé que deux buts en sept matches.
-
-###### Archives questions
-
-Qui a été désigné [[Meilleur Gardien du Monde]] par la [[Fédération Internationale de l'Histoire et des Statistiques du Football]] (IFFHS) à cinq reprises, notamment en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

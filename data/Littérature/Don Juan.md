@@ -46,9 +46,3 @@ Quel personnage de séducteur apparaît pour la première fois dans une pièce d
 Ce qui surprend souvent est que [[Don Juan]] a inspiré un opéra devenu l'un des plus interprétés au monde, le célèbre « [[Don Giovanni]] » de [[Wolfgang Amadeus Mozart]], créé en 1787. 
 
 Un fait peu connu, mais fascinant, est que la plus ancienne adaptation cinématographique de [[Don Juan]] est sortie en 1908, bien avant l'essor du cinéma parlant.
-
-###### Archives questions
-
-En 1840, du naufrage de quel séducteur a peint par [[Eugène Delacroix]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel poème épique inachevé, publié posthumement en 1824, [[Lord Byron]] narre-t-il les aventures et les charmes dévastateurs de son personnage sous un jour satirique et critique ? <!-- cm003 remplacée 2026-11-23 -->

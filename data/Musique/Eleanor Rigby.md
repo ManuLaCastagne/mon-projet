@@ -45,9 +45,3 @@ C'est une des premières chansons des [[Beatles]] à intégrer des instruments c
 Fait étonnant, le nom [[Eleanor Rigby]] a été découvert sur une tombe dans le cimetière de [[St. Peter's Church]] à [[Woolton]], près de [[Musique/Liverpool]], bien que [[Paul McCartney]] ait affirmé avoir inventé le nom sans rapport direct avec cette personne réelle. 
 
 En 1984, un sac contenant des documents bancaires appartenant à une [[E. Rigby]] a été mis aux enchères et s'est vendu pour environ 250 000 livres, suscitant un intérêt certain dans le cadre du mystère entourant l'origine du nom.
-
-###### Archives questions
-
-Quelle chanson des [[Beatles]], sortie en 1966, raconte l'histoire d'une femme solitaire et d'un prêtre dévoué ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre musicale, écrite principalement par [[Paul McCartney]], a été inspirée par une tombe dans le cimetière de [[St Peter's Church]] à [[Woolton]] ? <!-- cm003 remplacée 2026-11-23 -->

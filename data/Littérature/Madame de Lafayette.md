@@ -45,11 +45,3 @@ Son roman le plus célèbre, [[La Princesse de Clèves]], publié anonymement en
 [[Madame de Lafayette]] fréquentait les grands salons littéraires de [[Paris]], où elle côtoyait des intellectuels de renom, y compris le célèbre écrivain [[La Fontaine]]. 
 
 Un fait étonnant est qu'elle a été l'une des premières femmes à manipuler le genre du roman historique avec tant de maîtrise, à une époque où il était peu commun pour les femmes d'être publiées, influençant ainsi les générations suivantes malgré les restrictions sociales de son temps.
-
-###### Archives questions
-
-Quel membre éminent du cercle intellectuel du [[Grand Siècle]], lié à la cour de [[Louis XIV]] et ami de la marquise de [[Sévigné]], a écrit des romans qui sont considérés comme des chefs-d'œuvre de la littérature classique, notamment « [[La Princesse de Montpensier]] » publiée en 1662 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur célèbre du XVIIe siècle, née [[Marie-Madeleine Pioche de La Vergne]] en 1634, est surtout connue pour son roman « [[La Princesse de Clèves]] » publié anonymement en 1678 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été l'une des premières femmes à écrire un roman psychologique et d'analyse moderne en France, influençant profondément la littérature française, avec son œuvre « [[La Princesse de Clèves]] » ? <!-- cm003 remplacée 2026-11-23 -->

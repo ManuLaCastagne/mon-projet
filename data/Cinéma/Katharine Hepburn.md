@@ -43,14 +43,4 @@ Quelle actrice américaine, surnommée « Miss Kate », détient le record de qu
 
 [[Katharine Hepburn]] est une actrice américaine emblématique, reconnue pour son indépendance d'esprit et sa carrière prolifique au cinéma. Elle a remporté quatre Oscars de la meilleure actrice, un record inégalé, pour ses performances dans les films [[Morning Glory]] (1933), [[Devine qui vient dîner]] (1967), [[Le Lion en hiver]] (1968) et [[La Maison du lac]] (1981).
 
-
-
 Sa collaboration avec le réalisateur [[George Cukor]] a donné naissance à plusieurs classiques, dont [[Sylvia Scarlett]] (1935) et [[Holiday]] (1938), démontrant sa capacité à exceller dans des rôles variés. Elle a également partagé l'écran avec [[Spencer Tracy]] dans neuf films, une collaboration fructueuse et légendaire débutée avec [[La Femme de l'année]] (1942), qui a marqué l'histoire du cinéma.
-
-###### Archives questions
-
-Quel membre de la famille Hepburn est célèbre pour avoir été nommée 12 fois pour l'Oscar tout au long de sa carrière, avec une première nomination en 1934 et une dernière en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice ayant grandi dans une famille progressiste et féministe du [[Connecticut]] est devenue une icône du cinéma américain et lauréate de quatre Oscars pour ses rôles dans les films, dont "[[On Golden Pond]]" en 1982 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle actrice, détentrice du record du plus grand nombre de [[Oscar de la meilleure actrice]], a remporté quatre statuettes, dont la première en 1934 pour le film "[[Morning Glory]]" ? <!-- cm003 remplacée 2026-11-23 -->

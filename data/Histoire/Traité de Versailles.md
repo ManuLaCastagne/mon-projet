@@ -46,7 +46,3 @@ Ce traité a été signé dans la galerie des glaces du Château de [[Versailles
 Un fait étonnant est que le président américain [[Woodrow Wilson]] a voyagé à travers l'Atlantique quatre fois pendant les négociations de paix, un exploit rare pour un chef d'État à cette époque. 
 
 Le traité a également mené à la création de la [[Société des Nations]], ancêtre de l'[[Organisation des Nations Unies]], bien que les États-Unis, ironiquement, n'y aient jamais adhéré.
-
-###### Archives questions
-
-Quel traité historique, négocié dans la Galerie des Glaces du [[Château de Versailles]], attribue la responsabilité exclusive de la guerre à l'[[Allemagne]] et à ses alliés ? <!-- cm003 remplacée 2026-11-23 -->

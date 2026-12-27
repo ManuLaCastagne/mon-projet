@@ -37,9 +37,3 @@ Selon les récits, il était le fils de [[Gaïa]], déesse de la Terre, et de [[
 Un fait étonnant concernant [[Typhon]] est qu'il fut en 1834 objet d'une étude comparative par l'helléniste allemand [[Wilhelm Müller]], qui a tenté de lier ses traits à des phénomènes naturels comme les volcans ou les tempêtes, afin de rationaliser les mythes antiques. 
 
 Après un combat épique avec [[Zeus]], qui utilisa son foudre pour le vaincre, [[Typhon]] fut emprisonné sous le mont [[Etna]], ce qui expliquerait les éruptions volcaniques pour les anciens Grecs.
-
-###### Archives questions
-
-Dans quel récit mythologique, datant d'environ 700 av. J.-C., retrouvé dans les écrits d'[[Hésiode]], ce monstre menaçant est-il décrit comme ayant cent têtes de dragon ? <!-- cm003 archivée 2026-11-23 -->
-
-Les [[Olympiens]], dirigés par [[Zeus]], ont affronté et vaincu ce monstre lors d'une bataille épique située sur une montagne qui partage son nom avec cette créature légendaire ; quel est le nom de ce monstre ? <!-- cm003 archivée 2026-11-23 -->

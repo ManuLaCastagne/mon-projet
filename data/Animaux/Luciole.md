@@ -34,9 +34,3 @@ Un fait étonnant à propos des [[Luciole]]s est qu'elles produisent de la lumi�
 En 2010, une étude a révélé que la bioluminescence des [[Luciole]]s est l'une des plus efficaces parmi les organismes vivants, atteignant jusqu'à 96% d'efficacité énergétique. 
 
 De plus, certaines espèces de [[Luciole]]s, comme celles du parc national des [[Great Smoky Mountains]] aux États-Unis, synchronisent leur clignotement par un phénomène naturel qui attire des milliers de visiteurs chaque année.
-
-###### Archives questions
-
-Quel insecte a une bioluminescence naturelle qui a inspiré la recherche en biotechnologie pour créer des produits lumineux comme la [[lampemicrobiote]] en 2013 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel insecte, mentionné dans les écrits d'[[Aristote]] en 350 av. J.-C., est capable de produire de la lumière dans le but de communiquer et d'attirer des partenaires ? <!-- cm003 archivée 2026-11-23 -->

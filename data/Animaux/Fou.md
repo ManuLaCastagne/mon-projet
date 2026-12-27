@@ -34,11 +34,3 @@ Une caractéristique étonnante de ces oiseaux est leur méthode de chasse spect
 Le [[Fou de Bassan]], notamment, possède une colonie célèbre sur l'île de [[Bass Rock]] en [[Écosse]], qui comptait environ 150 000 individus en 2014, ce qui en fait la plus grande colonie de cette espèce dans le monde. 
 
 Un fait remarquable est que le [[Fou brun]] détient le record du vol le plus rapide parmi les oiseaux de sa famille avec des vitesses enregistrées allant jusqu'à 98 km/h en 1998.
-
-###### Archives questions
-
-Quel était le surnom du cheval nommé [[Fou]] qui a remporté la course [[Grand National]] en [[1927]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on un [[mammifère]] marin qui est connu pour ses sauts spectaculaires dans le [[Parc marin de Fou]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'oiseau qui a été élu plus bel animal de l'année [[2015]] dans le [[Sanctuaire des fous]] situé en [[Nouvelle-Zélande]] ? <!-- cm003 archivée 2026-11-23 -->

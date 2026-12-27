@@ -6,7 +6,3 @@ culture_g_justification: "Règle pratique du code de la route, utile dans une qu
 ###### Questions
 
 En cas de croisement difficile sur une route en pente, quel véhicule a la priorité ?
-
-###### Archives questions
-
-Question : En cas de croisement difficile sur une route en pente, quel véhicule a la priorité ? <!-- cm072 deplacer 2026-12-23 -->

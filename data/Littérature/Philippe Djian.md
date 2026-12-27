@@ -51,9 +51,3 @@ En 1985, il atteint une notoriété internationale avec la publication de [[37,2
 Fait étonnant, Djian a en partie été inspiré par les écrits de l'auteur américain [[Jack Kerouac]], mais il est également connu pour avoir collaboré avec le célèbre chanteur [[Stephan Eicher]] sur plusieurs chansons, ce qui est relativement unique pour un écrivain de sa renommée. 
 
 Par ailleurs, une anecdote moins connue est qu'il a reçu le [[Prix Interallié]] en 2012 pour son roman [["Oh..."]], qui sera adapté au cinéma par [[Paul Verhoeven]] sous le titre [[Elle]].
-
-###### Archives questions
-
-Quel écrivain français, connu pour son univers littéraire singulier, a vu son roman [[37,2 le matin (roman)]] adapté au cinéma en 1986 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a écrit les paroles de plusieurs chansons pour le groupe [[Stephan Eicher]], notamment sur l'album [[Carcassonne]] sorti en 1993 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

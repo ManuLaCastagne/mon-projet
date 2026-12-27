@@ -47,11 +47,4 @@ Quel acteur a incarné l'adjudant Gerber dans la série des « Gendarme » de Sa
 
 Il est surtout connu pour son rôle du maréchal des logis-chef [[Ludovic Cruchot]] dans la série de films des [[Gendarmes de Saint-Tropez]], commencée en 1964 aux côtés de [[Louis de Funès]]. 
 
-
 En 1977, il remporte le [[César du meilleur acteur]] pour sa performance dans le film dramatique "[[Le Juge et l'Assassin]]", réalisé par [[Bertrand Tavernier]]. Au cours de sa carrière, Michel Galabru a joué dans plus de 250 films, et son influence perdure dans le paysage culturel français bien après son décès le 4 janvier 2016 à Paris.
-
-###### Archives questions
-
-Quel acteur français, célèbre pour avoir incarné le personnage de [[l'adjudant Gerber]] dans la série de films des [[Gendarmes de Saint-Tropez]], a également participé à plus de [[250 films]] dans sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la troupe du [[Théâtre national populaire]] sous la direction de [[Jean Vilar]] de 1950 à 1963 a joué le rôle du [[Français]] dans le film mythique [[La Cage aux Folles]] sorti en 1978 ? <!-- cm003 archivée 2026-11-23 -->

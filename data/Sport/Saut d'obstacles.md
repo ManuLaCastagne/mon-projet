@@ -41,11 +41,3 @@ Un fait étonnant est que le cavalier italien [[Piero d'Inzeo]] a participé à 
 Parmi les villes marquantes pour ce sport, [[Hickstead]] en Angleterre est célèbre pour son prestigieux concours, réputé comme un équivalent équestre du [[Wimbledon]].  
 
 En 1953, lors de l'édition des Jeux équestres d'[[Aix-la-Chapelle]], l'obstacle le plus haut jamais franchi en compétition fut une barre de 2,44 m.
-
-###### Archives questions
-
-En quelle année le [[saut d'obstacles]] est-il devenu une discipline olympique officielle lors des premiers [[Jeux Olympiques]] modernes à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on l'épreuve équestre présente dans des compétitions internationales telles que les [[Jeux équestres mondiaux]], qui demandent aux cavaliers et chevaux de franchir une série de barres et d'obstacles sans erreur et le plus rapidement possible ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sport est pratiqué dans le cadre du prestigieux [[Concours hippique international officiel de Genève]], lauréat du titre de meilleur concours intérieur au monde de 1996 à 2019 ? <!-- cm003 remplacée 2026-11-23 -->

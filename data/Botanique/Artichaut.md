@@ -30,7 +30,3 @@ L'[[artichaut]], connu scientifiquement sous le nom de *Cynara scolymus*, appart
 Ce légume unique, caractérisé par ses larges bractées en forme d'écailles entourant un cœur tendre, est généralement en pleine floraison au printemps et est parfois aussi appelé "fleur comestible". 
 
 Dans le langage des fleurs, l'artichaut symbolise un amour difficile à atteindre, tandis qu'en cuisine, il est apprécié pour sa saveur délicate et ses bienfaits pour la santé avec un usage aussi bien en salade qu'en plat chaud.
-
-###### Archives questions
-
-Quel légume des composées est réputée pour mon action diurétique et apéritive ? <!-- cm003 remplacée 2026-11-23 -->

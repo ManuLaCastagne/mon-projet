@@ -42,9 +42,3 @@ Dans quel film de 1985 une adolescente cherche-t-elle à gagner l'amitié de Cla
 ###### Description
 
 [[L'Effrontée]] est un film français réalisé par [[Claude Miller]], sorti en 1985. Ce long-métrage met en vedette la jeune actrice [[Charlotte Gainsbourg]], qui interprète le rôle de Charlotte, une adolescente rebelle et rêveuse. Le film a été un succès critique et commercial, remportant trois Césars, dont celui du meilleur scénario original. L'histoire est inspirée du roman "[[Frankie Addams]]" de [[Carson McCullers]], et il explore les thèmes de l'innocence perdue et de la quête d'identité à travers le prisme de l'adolescence.
-
-###### Archives questions
-
-Quel film de [[Claude Miller]] sorti en 1985 met en vedette une jeune [[Charlotte Gainsbourg]] dans le rôle de [[Charlotte Castang]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film français des années 1980 aborde le thème de l'adolescence à travers le personnage principal [[Charlotte Castang]] ? <!-- cm003 remplacée 2026-11-23 -->

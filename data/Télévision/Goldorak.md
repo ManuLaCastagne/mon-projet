@@ -46,7 +46,3 @@ En [[France]], elle a été introduite en [[1978]] sur la chaîne [[Antenne 2]],
 Un fait étonnant concernant [[Goldorak]] est qu'il a été le premier anime à recevoir une autorisation ministérielle spéciale pour être diffusé aux heures de grande écoute en France, ce qui était une première pour un programme d'animation. 
 
 La série a durablement marqué la culture populaire française et a battu des records d'audience lors de sa diffusion initiale, devenant rapidement un phénomène de société.
-
-###### Archives questions
-
-Quelle série animée japonaise est devenue le premier programme télévisé animé diffusé en couleurs sur [[Antenne 2]] en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->

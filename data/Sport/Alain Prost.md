@@ -44,9 +44,3 @@ En carrière, il a remporté quatre championnats du monde en 1985, 1986, 1989 et
 Un fait étonnant sur [[Alain Prost]] est qu'il détient encore le record du plus grand nombre de Grand Prix remportés pour un seul constructeur français, [[Renault]], avec un total de 9 victoires. 
 
 Il a également connu une intense rivalité avec [[Ayrton Senna]], qui a marqué les années 1980 et reste l'une des plus célèbres rivalités de l'histoire de la Formule 1.
-
-###### Archives questions
-
-Quel participant à la série "[[Champion of Champions]]" de [[1985]] a provoqué une célèbre rivalité avec [[Ayrton Senna]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ancien pilote de [[Renault]] et [[McLaren]] est devenu président non exécutif de l'équipe de [[Renault F1 Team]] en [[2019]] ? <!-- cm003 archivée 2026-11-23 -->

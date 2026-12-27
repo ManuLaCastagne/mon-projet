@@ -45,7 +45,3 @@ Il fait partie de la série "Les Souvenirs d'enfance" et retrace les premières 
 Un fait étonnant peu connu est que l'adaptation cinématographique, sortie en 1990 et réalisée par [[Yves Robert]], a été primée par le [[National Board of Review]] aux [[États-Unis]], signe de son succès international malgré son ancrage dans la culture française. 
 
 Curieusement, l'école où enseigne le père de [[Marcel]] dans le roman est fortement inspirée par l'école de [[Saint-Loup]], où [[Pagnol]] lui-même fut élève; cette précision offre un aperçu des influences autobiographiques marquantes du roman.
-
-###### Archives questions
-
-Quel livre autobiographique, publié en 1957, raconte l'enfance de [[Marcel Pagnol]] dans la région de [[Provence]], et se concentre sur ses souvenirs de vacances familiales au pied du [[Garlaban]] ? <!-- cm003 remplacée 2026-11-23 -->

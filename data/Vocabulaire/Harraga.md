@@ -34,7 +34,3 @@ Ce phénomène a pris de l'ampleur dans les années 2000, particulièrement depu
 Dans la culture populaire, le film "Harragas" de [[Merzak Allouache]], sorti en 2009, en décrit les périls et le désespoir avec une approche poignante et réaliste. 
 
 Des figures comme [[Enrico Macias]], d'origine algérienne, ont évoqué les thématiques d'exil et d'identité dans leurs œuvres, offrant une perspective humaine sur ce phénomène complexe.
-
-###### Archives questions
-
-Quel mot est utilisé pour décrire les personnes qui prennent le risque de traverser par des voies dangereuses afin d'échapper à des conditions économiques précaires dans des régions comme le [[Maghreb]] ? <!-- cm003 archivée 2026-11-23 -->

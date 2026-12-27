@@ -28,9 +28,3 @@ Quel animal, vivant principalement dans la région subantarctique, a des plumes 
 ###### Description
 
 Le terme "Gorfou" désigne un groupe de manchots appartenant au genre [[Eudyptes]], connu pour leurs crêtes de plumes jaunes sur la tête. Ces [[Oiseaux|oiseaux]] charismatiques se trouvent principalement dans les régions subantarctiques, comme l'archipel [[Crozet]] ou les îles [[Kerguelen]], où ils nichent en colonies denses. Le gorfou doré, l'une des espèces les plus célèbres, a été popularisé par des documentaires tels que ceux de [[Jacques-Yves Cousteau]], qui a mis en lumière leur comportement de reproduction unique. Bien que moins connus que les manchots empereurs, les gorfous continuent de fasciner les biologistes et les amoureux de la nature avec leur dynamisme et leur résilience dans des environnements hostiles.
-
-###### Archives questions
-
-Quel genre d'oiseaux est connu pour ses crêtes colorées situées au-dessus de ses yeux, souvent confondu avec les [[manchots]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'autre nom pour certains types de manchots à plumes comme le macaronie et le sauteur ? <!-- cm003 archivée 2026-11-23 -->

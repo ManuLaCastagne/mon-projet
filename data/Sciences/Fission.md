@@ -41,7 +41,3 @@ Cette découverte fondamentale a eu lieu dans la ville de [[Berlin]], marquant u
 Un fait étonnant est qu'une seule réaction de fission libère une quantité d'énergie environ 200 millions de fois supérieure à celle d'une réaction chimique typique, ce qui explique l'efficacité des piles nucléaires.
 
 Un record singulier est que l'isotope [[uranium-235]] est l'un des rares matériaux fissiles à être utilisé couramment dans les réacteurs nucléaires civils et militaires, ayant rendu possible la première bombe atomique lors de la [[Seconde Guerre mondiale]] en [[1945]].
-
-###### Archives questions
-
-Quel processus nucléaire, initié par [[Enrico Fermi]] en 1934 à travers l'utilisation de neutrons lents, a conduit au développement des premiers réacteurs nucléaires ? <!-- cm003 archivée 2026-11-23 -->

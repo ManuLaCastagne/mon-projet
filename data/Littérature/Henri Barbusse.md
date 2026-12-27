@@ -17,7 +17,3 @@ culture_g_justification: "Le Feu est un témoignage littéraire important sur la
 ###### Questions
 
 En 1916, quel écrivain français témoigne de sa vie dans les tranchées dans le roman "[[Le Feu]]" ?
-
-###### Archives questions
-
-Question : En 1916, quel écrivain français témoigne de sa vie dans les tranchées dans le roman "[[Le Feu]]" ? <!-- cm072 deplacer 2026-12-23 -->

@@ -50,9 +50,3 @@ Le personnage principal, le prince [[Hamlet]] du [[Danemark]], est célèbre pou
 Un fait étonnant et peu connu est que la première adaptation cinématographique de l'œuvre date de 1900, réalisée par [[Clément Maurice]] en France, ce qui en fait l'une des toutes premières représentations cinématographiques d'une pièce de Shakespeare. 
 
 Le rôle d’[[Hamlet]] a été interprété par certains des acteurs les plus importants du théâtre, tels que [[Laurence Olivier]] en 1948 et [[Kenneth Branagh]] en 1996, chacun apportant sa propre vision au personnage complexe.
-
-###### Archives questions
-
-Quel chef-d'œuvre littéraire contient le personnage d'[[Ophelia]], connu pour sa relation tragique avec le protagoniste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre contemplate-t-on la célèbre soliloque "Être ou ne pas être" prononcée par le personnage principal ? <!-- cm003 remplacée 2026-11-23 -->

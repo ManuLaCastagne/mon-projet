@@ -46,11 +46,3 @@ Ce tableau illustre une légende locale selon laquelle le comte [[Gonzalo Ruíz 
 Fait peu connu, le tableau est remarquable par sa représentation innovante, notamment par l'utilisation de la lumière pour diviser le monde terrestre du monde céleste de manière saisissante. 
 
 À la réception de cette œuvre, El Greco a réussi à négocier un prix exceptionnellement élevé pour l'époque, établissant ainsi un record de rémunération pour un artiste de sa stature.
-
-###### Archives questions
-
-Quel tableau peint par [[El Greco]] en 1586 représente une scène miraculeuse lors des funérailles d'un noble espagnol dans l'église de [[Santo Tomé]] à [[Tolède]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre d'art célèbre pour son utilisation spectaculaire de la lumière et de la couleur a été créée par [[El Greco]] pour commémorer un événement légendaire survenu au milieu du XIVe siècle dans la ville de [[Tolède]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre de [[la Renaissance espagnole]] se trouve dans la chapelle de l'église de [[Santo Tomé]] depuis sa commission par le curé de l'église en 1586 ? <!-- cm003 remplacée 2026-11-23 -->

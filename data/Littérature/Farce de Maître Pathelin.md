@@ -45,7 +45,3 @@ Cette comédie met en scène [[Guillaume Pathelin]], un avocat rusé qui, en uti
 Fait étonnant, la [[Farce de Maître Pathelin]] est considérée comme une pierre angulaire de la littérature théâtrale française et contient la première utilisation connue du terme "bègue", en référence à l'éloquence trompeuse du personnage principal.
 
 Cette œuvre, inscrite à l'origine dans le répertoire du théâtre de rue médiéval, possède une étrange longévité et a été redécouverte notamment avec la mise en scène de [[Jacques Copeau]] en 1931, après avoir presque sombré dans l'oubli pendant plusieurs siècles.
-
-###### Archives questions
-
-Quel texte médiéval, écrit vers 1464, est considéré comme une comédie farcesque illustrant la tromperie et la duplicité à travers le personnage de [[Maître Pathelin]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,7 +37,3 @@ Quel affrontement historique s'est déroulé près de la côte occidentale de la
 ###### Description
 
 La [[Bataille d'Actium]] eut lieu le 2 septembre [[31 av. J.-C.]], marquant un tournant décisif dans la transition du pouvoir de la République romaine à l'Empire romain. Elle opposa les forces d'[[Octavien]], le futur [[Auguste]], à celles de [[Marc Antoine]] et de la reine [[Cléopâtre VII]] d'Égypte. Fait étonnant, cette bataille navale se caractérisa par l'utilisation de feux grégeois par les troupes d'[[Octavien]], une arme incendiaire redoutable, ce qui constitue une des premières utilisations connues de cette technologie de guerre. Le triomphe d'[[Octavien]] à Actium signa la fin de l'influence de l'Égypte sur le monde méditerranéen et pavera la voie à sa transformation en province romaine en [[30 av. J.-C]].
-
-###### Archives questions
-
-Quel événement militaire décisif eut lieu en [[-31]] av. J.-C., où les forces de [[Octave]] ont affronté celles de [[Marc Antoine]] et [[Cléopâtre]] ? <!-- cm003 remplacée 2026-11-23 -->

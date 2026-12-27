@@ -41,11 +41,3 @@ Il est célèbre pour être l'un des douze apôtres de [[Jésus]] et est souvent
 Un fait étonnant est que [[Saint-Thomas]] a été le premier apôtre à prêcher le christianisme en dehors de l'Empire romain, avec des missions en [[Inde]] dès l'an [[52]], où il a fondé plusieurs communautés chrétiennes. 
 
 Il est vénéré comme le patron des architectes, et son martyr est traditionnellement fixé autour de l'an [[72]] à [[Mylapore]], près de l'actuelle [[Chennai]], en [[Inde]], marquant une influence durable de ses missions en Asie.
-
-###### Archives questions
-
-Quel est le saint fêté le 3 juillet dans le calendrier liturgique, connu pour son rôle dans l'épisode de l'[[Incrédulité de Thomas]] relaté dans l'[[Évangile selon Jean]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel apôtre du [[Nouveau Testament]] est célèbre pour avoir douté de la résurrection de [[Jésus]] jusqu'à ce qu'il puisse voir et toucher ses blessures, un événement souvent célébré le dimanche suivant [[Pâques]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'évangélisateur qui aurait apporté le christianisme en [[Inde]] au Ier siècle et qui est vénéré comme le fondateur de l'Église syro-malabare ? <!-- cm003 remplacée 2026-11-23 -->

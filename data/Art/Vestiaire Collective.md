@@ -44,9 +44,3 @@ Le siège de l'entreprise se trouve à [[Paris]], mais elle dispose également d
 Un fait étonnant sur [[Vestiaire Collective]] est qu'en 2020, la plateforme a enregistré un record de plus de 140 000 nouvelles annonces déposées en un seul mois, ce qui a témoigné d'un fort engouement pour la mode circulaire.
 
 En 2021, [[Kering]], le groupe de luxe auquel appartient [[Gucci]], a acquis une participation de 5% dans [[Vestiaire Collective]], soulignant le potentiel croissant du marché de la seconde main.
-
-###### Archives questions
-
-Quel site de revente d'articles de mode de luxe éco-responsable, lancé en 2009, a vu sa popularité exploser à la suite de la crise économique de 2008? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur majeur du marché de la mode circulaire, ayant levé plus de 40 millions d'euros en 2017, utilise une approche communautaire pour offrir à ses utilisateurs une garde-robe renouvelable? <!-- cm003 remplacée 2026-11-23 -->

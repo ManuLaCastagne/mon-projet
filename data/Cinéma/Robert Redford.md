@@ -63,11 +63,3 @@ En 1980, [[Robert Redford]] passe derrière la caméra pour réaliser [[Des gens
 En 1981, il fonde le [[Sundance Institute]], dans l’Utah, afin de soutenir les jeunes créateurs indépendants. Cette initiative débouche sur la création du [[Sundance Film Festival]], devenu l’un des festivals de cinéma indépendant les plus influents au monde.
 
 Récompensé par un [[Oscar d’honneur]] en 2002 pour l’ensemble de sa carrière, [[Robert Redford]] demeure une figure incontournable du cinéma américain, autant pour son parcours d’acteur que pour son engagement en faveur du cinéma indépendant.
-
-###### Archives questions
-
-Quel acteur américain né en 1936 à Santa Monica en [[Californie]], fonde en 1978 le [[Sundance Film Festival]], grand rendez-vous du cinéma indépendant, et réalise le film oscarisé [[Des gens comme les autres]] (1980), pour lequel il obtient l’Oscar du meilleur réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle star hollywoodienne décédé en 2025 incarne le journaliste Bob Woodward aux côtés de [[Dustin Hoffman]] dans [[Les Hommes du président]] (1976), film consacré au scandale du [[Watergate]] qui entraîne la démission de [[Richard Nixon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1981, quel acteur décédé en 2025 incarne le directeur d'une prison se mêlant incongnito aux détenus dans le film '[[Brubaker]]' ? <!-- cm003 remplacée 2026-11-23 -->

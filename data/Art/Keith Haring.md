@@ -50,9 +50,3 @@ Il a fréquenté la [[School of Visual Arts]] de [[New York City]], où il a dé
 Un fait étonnant est que son célèbre dessin "Radiant Baby" a été classé comme une des icônes artistiques des années 1980 et il a participé à la première exposition à l'échelle d'une seule pièce souterraine dans la station de métro [[Times Square]] en 1982. 
 
 En 1989, un an avant sa mort prématurée dûe au sida, [[Keith Haring]] a créé la [[Keith Haring Foundation]] pour soutenir les organisations d’art et les programmes de lutte contre le sida, témoignant de son engagement envers de nombreuses causes sociales.
-
-###### Archives questions
-
-Quel célèbre artiste a peint la fresque murale intitulée "[[Crack is Wack]]" en 1986 dans le quartier de [[Harlem 1]] à [[New York]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a créé une série d'œuvres directement sur les panneaux publicitaires vides du [[métro de New York]] dans les années 1980 pour atteindre un large public ? <!-- cm003 remplacée 2026-11-23 -->

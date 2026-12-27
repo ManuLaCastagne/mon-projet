@@ -49,13 +49,3 @@ Elle a captivé le public par ses performances innovantes et audacieuses à part
 Pendant la [[Première Guerre mondiale]], elle a été accusée d'être une espionne au service de l'[[Allemagne]] et a été fusillée en 1917, bien que des débats persistent sur la véracité de ces accusations.
 
 Un fait étonnant peu connu à propos de [[Mata Hari]] est qu’elle a prétendu avoir des visions divines de sa future célébrité, ce qui ajoutait une note mystique à sa réputation et pourrait être une question intrigante lors d'un quiz de culture générale.
-
-###### Archives questions
-
-En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne... <!-- fusion 2026-12-22 : reprise de « Mata Hari », écartée à la main -->
-
-Quelle célèbre danseuse exotique, née en 1876, était connue pour ses performances envoûtantes qui mêlaient art et espionnage pendant la [[Première Guerre mondiale]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique, dont le nom de scène signifie "œil de l'aube" en [[malais]], a captivé le monde par ses talents artistiques avant d'être accusé d'espionnage au début du [[XXe siècle]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Question : En 1917, quelle aventure néerlandaise, accusée d'espionnage au profit de l'Allemagne... <!-- cm072 ecarter 2026-12-23 -->

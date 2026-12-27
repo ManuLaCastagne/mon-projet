@@ -48,9 +48,3 @@ Né à [[Marseille]] en 1947, il a débuté sa carrière à la radio avant de de
 Fait peu connu, il détient le record de l'animateur ayant animé le plus grand nombre de tirages du [[Loto]] en France, un exploit qui témoigne de sa longévité et de sa polyvalence dans le paysage audiovisuel. 
 
 En 1996, il a également été récompensé par le [[Sept d'or]] du meilleur animateur, soulignant sa popularité et son influence durable dans le monde de la télévision française.
-
-###### Archives questions
-
-Quelle personnalité a remporté le [[Rallye des Gazelles]] en 2012 dans la catégorie VIP, devenant ainsi le premier homme à accomplir cet exploit ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur télé a rejoint [[TF1]] en 2000 pour présenter le célèbre jeu [[Qui veut gagner des millions ?]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

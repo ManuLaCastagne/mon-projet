@@ -12,7 +12,3 @@ culture_g_justification: "Dalí est une figure universellement connue du surréa
 ###### Questions
 
 Quel artiste espagnol, disparu en 1989, est associé à la ville catalane de [[Figueras]], qui fut l'un des principaux représentants du surréalisme ?
-
-###### Archives questions
-
-Question : Quel artiste espagnol, disparu en 1989, est associé à la ville catalane de [[Figueras]], qui fut l'un des principaux représentants du surréalisme ? <!-- cm072 deplacer 2026-12-23 -->

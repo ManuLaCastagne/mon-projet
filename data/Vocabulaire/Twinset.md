@@ -34,7 +34,3 @@ Ce style classique est emblématique de l'élégance et de la sobriété, ayant 
 Le concept du Twinset a été élargi par plusieurs designers, tels que [[Coco Chanel]] et [[Givenchy]], qui ont modernisé cet ensemble en l'intégrant dans leurs créations de haute couture. 
 
 Aujourd'hui, le Twinset continue d'évoquer un mélange de tradition et de modernité, en restant un élément essentiel de la garde-robe féminine au sein du monde de la mode.
-
-###### Archives questions
-
-Quel mot décrit une marque italienne de vêtements et accessoires fondée en 1987 et réputée pour ses designs féminins et élégants ? <!-- cm003 archivée 2026-11-23 -->

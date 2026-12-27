@@ -44,11 +44,3 @@ Le rôle principal féminin, celui de [[Conchita]], est brillamment interprété
 L'histoire, adaptée du roman de [[Pierre Louÿs]] "La Femme et le pantin", met en scène [[Mathieu]], incarné par l'acteur [[Fernando Rey]], endeuillé par une passion amoureuse tourmentée.
 
 Ce film constitue la dernière production de [[Luis Buñuel]], et détient une place particulière dans l'histoire du cinéma en raison de ses techniques narratives innovantes et de son analyse profonde de la psychologie humaine.
-
-###### Archives questions
-
-Dans quel dernier film de 1977 de [[Luis Buñuel]] deux actrices, [[Carole Bouquet]] et [[Ángela Molina]], incarnent-elles le même personnage, [[Conchita]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[Luis Buñuel]], sorti en 1977, raconte-t-il les tentatives infructueuses de [[Mathieu Faber]] pour conquérir sa femme de chambre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1977 l'utilisation de deux actrices pour un même rôle vise-t-elle à illustrer la dualité de la nature féminine selon [[Luis Buñuel]] ? <!-- cm003 remplacée 2026-11-23 -->

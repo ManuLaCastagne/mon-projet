@@ -43,11 +43,3 @@ En 1857, ils jouèrent un rôle central dans la [[Révolte des Cipayes]], une mu
 Un fait étonnant est que le terme "Cipaye" est dérivé du mot persan "sepāhī", qui signifie "soldat", et a également donné naissance au terme moderne "Sepoy", utilisé dans de nombreux contextes militaires à travers le monde. 
 
 Les Cipayes faisaient partie d'une armée massive : en 1757, ils représentaient déjà 80 % des forces britanniques en Inde, démontrant l'ampleur de leur recrutement par la Compagnie.
-
-###### Archives questions
-
-Comment appelait-on les troupes mercenaires indiennes employées par les [[puissances coloniales]] européennes, notamment les [[Français]] et les [[Britanniques]], avant la révolte indienne de [[1857]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom désignait les soldats indiens au service de l'[[Empire britannique]] pendant le [[Raj britannique]] avant leur rébellion en [[1857]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme était utilisé pour désigner les soldats indigènes recrutés par les [[Compagnies des Indes Orientales]] en [[Inde]] avant l'abolition de la licence commerciale en [[1858]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,11 +46,3 @@ Ce site est mentionné dans la Bible, notamment dans le [[Nouveau Testament]], o
 Un fait étonnant peu connu est que le [[Mont des Oliviers]] abrite le plus ancien cimetière juif du monde encore en activité, avec des tombes datant de plus de 3 000 ans, soit environ 1000 avant notre ère.
 
 Une tradition juive affirme qu’au jour du jugement dernier, les morts enterrés sur cette colline seront les premiers à ressusciter.
-
-###### Archives questions
-
-Quel site sacré est important dans les traditions du [[Judaïsme]], du [[Christianisme]] et de l'[[Islam]], et est réputé pour offrir une vue panoramique de l'ancienne ville de [[Jérusalem]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, mentionné dans le [[Nouveau Testament]], est connu pour avoir servi de lieu de retraite et de prière à [[Jésus]] avant son arrestation en l'an 33 de notre ère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mont est le site de la [[Grotte de l'Ascension]], où, selon la tradition chrétienne, [[Jésus]] est monté aux cieux quarante jours après sa résurrection ? <!-- cm003 remplacée 2026-11-23 -->

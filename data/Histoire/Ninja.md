@@ -41,7 +41,3 @@ Contrairement à la croyance populaire qui les perçoit comme des maîtres d'art
 Un fait étonnant est que l'un des premiers textes évoquant les arts des ninja, le [[Bansenshukai]], a été compilé en 1676 et contenait des guides pratiques sur l'espionnage et l'infiltration que l'on croirait tirés d'un manuel d'espion moderne. 
 
 En 1581, le célèbre daimyo [[Oda Nobunaga]] a mené une campagne contre les ninja d'[[Iga]], considérés comme l'un des clans les plus redoutables et efficaces, marquant l'une des rares occasions où les ninja ont affronté une force militaire importante de manière ouverte.
-
-###### Archives questions
-
-Quel mot décrit les agents furtifs qui servaient les daimyos pendant l'ère [[Muromachi]], et dont les premières références écrites proviennent des années [[1370]] ? <!-- cm003 archivée 2026-11-23 -->

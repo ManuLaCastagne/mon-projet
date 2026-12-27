@@ -39,11 +39,3 @@ Ce rallye se distingue par sa variété de conditions climatiques, passant de l'
 Un fait étonnant est que le [[Rallye de Monte-Carlo]] a été le premier rallye à introduire des voitures électriques dans sa compétition en 1997, montrant ainsi son engagement précoce pour l'innovation. 
 
 En 1966, un incident mémorable a eu lieu lorsque les voitures de tête ont été disqualifiées pour des raisons techniques, permettant à la [[Citroën DS]] de remporter une victoire surprise.
-
-###### Archives questions
-
-Quel célèbre rallye automobile, dont la première édition moderne a eu lieu en [[1949]], fait partie intégrante du [[Championnat du monde des rallyes]] depuis sa création en [[1973]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lequel des plus anciens rallyes automobiles, souvent considéré comme l'un des plus difficiles au monde, a été remporté à plusieurs reprises par le pilote légendaire [[Sébastien Loeb]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement sportif prestigieux, créé en [[1911]] par [[l'Automobile Club de Monaco]], se déroule dans les Alpes françaises et monégasques ? <!-- cm003 archivée 2026-11-23 -->

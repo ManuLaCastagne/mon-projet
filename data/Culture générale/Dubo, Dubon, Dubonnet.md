@@ -10,7 +10,3 @@ culture_g_justification: "Slogan publicitaire français célèbre chez les amate
 ###### Questions
 
 Dès 1932, quel slogan, créé par le graphiste [[Cassandre]], décomposait le nom d'un apéritif à base de vin, afin de vanter ses mérites?
-
-###### Archives questions
-
-Question : Dès 1932, quel slogan, créé par le graphiste [[Cassandre]], décomposait le nom d'un apéritif à base de vin, afin de vanter ses mérites? <!-- cm072 deplacer 2026-12-23 -->

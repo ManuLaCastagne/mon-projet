@@ -48,7 +48,3 @@ Elle suit les aventures de deux cousins, [[Bo]] et [[Luke Duke]], ainsi que leur
 Un fait étonnant à propos de la série est que le tournage des premières saisons a causé des pénuries locales de voitures car environ 150 Dodge Charger ont été utilisées et souvent détruites pour les cascades. 
 
 La popularité de la série a conduit à la création d'un film en [[2005]] et a laissé un héritage culturel durable, avec la General Lee devenant une icône de la télévision.
-
-###### Archives questions
-
-Quelle série télé, créée en 1979 aux Etats-Unis, met en scène les cousins Luke Bo Duke, aux prises avec le shérif Rosco ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ Quel homme politique français est connu pour avoir quitté ses fonctions prési
 ###### Description
 
 [[Paul Deschanel]] fut président de la République française, exerçant ses fonctions de février [[1920]] à septembre de la même année. Avant sa présidence, il occupa le poste de président de la [[Chambre des députés]] à deux reprises, entre 1898 et 1902, puis de 1912 à 1920. Un fait étonnant concernant [[Paul Deschanel]] est qu'il est le seul président de la République française à avoir démissionné principalement pour des raisons de santé mentale, après un incident où il est tombé d'un train en marche lors d'un voyage officiel. Né en [[1855]] à [[Paris]], Deschanel a également été connu pour sa brillante carrière littéraire et ses discours éloquents, contribuant à son élection à l'[[Académie française]] en 1899.
-
-###### Archives questions
-
-Quel chef d'État français est célèbre pour être apparu dans un pyjama devant un groupe de cheminots lors de son mandat en 1920 ? <!-- cm003 archivée 2026-11-23 -->

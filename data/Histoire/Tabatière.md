@@ -33,9 +33,3 @@ Comment appelle-t-on le contenant, souvent fabriqué en matériaux précieux com
 ###### Description
 
 La [[tabatière]] était un objet de luxe et d'apparat très prisé en [[Europe]] aux [[XVIIe]] et [[XVIIIe siècles]], servant à conserver le tabac à priser. Bien qu'elle ait souvent été un symbole de statut social, elle a aussi incarné un chef-d'œuvre de miniature grâce au savoir-faire des artisans de l'époque, parfois ornée de pierres précieuses et de scènes minutieusement peintes. Un fait étonnant est qu'en [[1745]], [[Louis XV]] offrit une tabatière ornée de plus de 300 diamants au roi de [[Prusse]], [[Frédéric II]], établissant ainsi un record pour le nombre de pierres précieuses utilisées sur cet objet à l'époque. Ces petites boîtes se déclinèrent en divers matériaux comme l'or, l'argent, et même l'ivoire, témoignant d'une diversité artistique impressionnante au fil des siècles.
-
-###### Archives questions
-
-Quel accessoire, souvent richement décoré, a connu une vogue sous le règne du roi [[Louis XIV]] et est devenu un symbole de statut social parmi la noblesse française ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel objet, signifiant "petite boîte", était populaire au cours du [[XVIIe siècle]] en France et utilisé pour contenir du tabac à priser ? <!-- cm003 archivée 2026-11-23 -->

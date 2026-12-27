@@ -46,7 +46,3 @@ Il a été nommé pour l'[[Oscar du meilleur acteur]] pour son rôle dans "Chapl
 Un fait étonnant sur [[Robert Downey Jr.]] est qu'il détient le record du cachet le plus élevé pour un acteur dans un seul film, touchant 75 millions de dollars pour "[[Avengers: Endgame]]" en 2019.  
 
 Dans les années 1990, [[Robert Downey Jr.]] a surmonté de nombreux défis personnels liés à sa toxicomanie, ce qui le rend aujourd'hui également éloquent sur les questions de réhabilitation et de seconde chance.
-
-###### Archives questions
-
-Quel acteur a été nominé pour un [[Oscar]] pour sa performance dans [[Chaplin (film)]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->

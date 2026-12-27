@@ -50,9 +50,3 @@ Inspirée par la véritable [[Julie d'Aubigny]], une femme du XVIIe siècle, ell
 Un fait étonnant est que Julie d'Aubigny, dont [[Mlle de Maupin]] tire son essence, a participé à un duel où elle a affronté trois hommes à la fois, un exploit peu commun pour une femme au début des années [[1700s]]. 
 
 Le roman de Gautier, pionnier du mouvement du parnasse, est un chef-d'œuvre qui questionne le genre et la sensualité, encourageant les lecteurs à redéfinir les normes sociales de l'époque.
-
-###### Archives questions
-
-Quel ouvrage littéraire, considéré comme un manifeste de l'[[Esthétique]] du mouvement [[Romantisme]], est inspiré de la vie de l'aventurière française [[Julie d'Aubigny]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre décrié par la critique à sa sortie pour son contenu audacieux et ses thèmes provocateurs a contribué à établir la réputation de [[Théophile Gautier]] comme l'un des grands écrivains du [[XIXe siècle]] en France ? <!-- cm003 remplacée 2026-11-23 -->

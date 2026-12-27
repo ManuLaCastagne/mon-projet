@@ -41,11 +41,3 @@ Le [[Bayern Munich]], basé dans la ville de [[Munich]], a remporté son premier
 Un fait étonnant est que le [[Bayern Munich]] a réussi à battre le [[PSG]] lors de la finale de la Ligue des champions 2020 avec un score de 1-0, devenant ainsi la première équipe à remporter l'intégralité de ses matchs de la campagne de Ligue des champions, soit 11 sur 11. 
 
 La ville de [[Paris]], où le [[PSG]] a été fondé, reste un épicentre du football français, mais les Parisiens n'ont toujours pas réussi à décrocher leur premier titre en Ligue des champions, un rêve qu'ils poursuivent avec ferveur depuis des années.
-
-###### Archives questions
-
-Quelle rencontre de [[football]] a vu [[Kylian Mbappé]] marquer le but le plus rapide de l'histoire de la [[Ligue des champions]] en [[2021]], en seulement 70 secondes en quart de finale aller ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel match de la [[Ligue des champions de l'UEFA]] a été la première finale, depuis 2013, où aucun des deux clubs ne comptait sur [[Cristiano Ronaldo]] ou [[Lionel Messi]] le [[23 août 2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle opposition de [[Ligue des champions]] le [[9 mars 2021]], [[Manuel Neuer]] a-t-il effectué sept arrêts déterminants pour aider son équipe à avancer dans le tournoi malgré une défaite en quart de finale ? <!-- cm003 archivée 2026-11-23 -->

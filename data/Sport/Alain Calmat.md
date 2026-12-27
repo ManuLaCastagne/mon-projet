@@ -49,9 +49,3 @@ Il remporte le titre de champion du monde en 1965 après avoir décroché quatre
 Fait peu connu, il est également médecin et a prêté serment en tant que ministre de la Jeunesse et des Sports sous le gouvernement de [[Laurent Fabius]] de 1984 à 1986. 
 
 En tant que dernier porteur de la flamme olympique, [[Alain Calmat]] a illuminé la vasque lors des [[Jeux olympiques d'hiver]] de 1968 à [[Grenoble]], devenant ainsi une icône de l'événement.
-
-###### Archives questions
-
-Quel patineur artistique français a remporté la médaille d'argent aux [[Jeux olympiques]] de [[1964]] à [[Innsbruck]] et est également devenu champion du monde la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète a allumé la flamme olympique lors de la cérémonie d'ouverture des [[Jeux olympiques]] d'[[hiver]] de [[1992]] à [[Albertville]] ? <!-- cm003 remplacée 2026-11-23 -->

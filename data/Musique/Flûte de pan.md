@@ -45,11 +45,3 @@ Traditionnellement associée aux cultures d’Amérique du Sud comme le [[Pérou
 Un fait étonnant sur la flûte de pan est qu'en 2003, le musicien roumain [[Gheorghe Zamfir]], connu pour sa maîtrise de cet instrument, a battu un record en interprétant une pièce musicale pendant plus de quatre heures lors d'un concert à [[Bucarest]]. 
 
 Les recherches archéologiques ont montré que cet instrument était déjà utilisé dans les civilisations anciennes, puisque des flûtes de pan ont été découvertes dans des sépultures datant de 2000 av. J.-C. en [[Chine]].
-
-###### Archives questions
-
-Quel instrument traditionnel a été redécouvert lors du mouvement artistique [[Folk Revival]] des années 1960 et est souvent associé à la musique andine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel instrument a été popularisé par le musicien [[Gheorghe Zamfir]] dans les années 1970 et est reconnu pour produire une sonorité douce et mélancolique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel instrument a été utilisé par le compositeur [[John Barry]] pour la bande originale du film "[[Out of Africa]]" sorti en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,9 +42,3 @@ Il a été maire de [[Marseille]] pendant 25 ans, de 1995 à 2020, ce qui en fai
 Avant cela, il a été président de la région [[Provence-Alpes-Côte d'Azur]] de 1986 à 1998, une période durant laquelle il a contribué à renforcer l'attractivité économique de la région. 
 
 Fait étonnant, en plus de sa longue carrière politique, [[Jean-Claude Gaudin]] a également été professeur d'histoire-géographie, ce qui lui a valu le surnom de "le professeur" parmi ses collègues en raison de son penchant pour l'éducation et son style didactique.
-
-###### Archives questions
-
-Qui a représenté la région de [[Provence-Alpes-Côte d'Azur]] au Sénat français de [[1989]] à [[1995]] et de [[1998]] à [[2017]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel membre du parti politique [[Union pour un Mouvement Populaire]] (développé en [[Les Républicains]] par la suite) a également été ministre de l'Aménagement du territoire sous le gouvernement de [[Jean-Pierre Raffarin]] en [[2004]] ? <!-- cm003 archivée 2026-11-23 -->

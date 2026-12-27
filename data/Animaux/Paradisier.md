@@ -33,9 +33,3 @@ Une espèce emblématique, le [[Paradisier de Wilson]], se distingue par une cou
 Fait étonnant, le [[Paradisier de Raggi]] figure dans le Livre Guinness des records 1996 pour son spectaculaire rituel de danse, où le mâle effectue des mouvements complexes pour séduire la femelle. 
 
 Bien qu'ils soient connus depuis le XVIe siècle grâce aux explorations des [[Espagnols]], c'est en 1806 que le terme "Paradisier" a été officiellement introduit dans la classification scientifique par l'ornithologiste [[Georges Cuvier]].
-
-###### Archives questions
-
-Dans quelle famille d'oiseaux, souvent connus pour leur plumage spectaculaire et originaire de la région [[Nouvelle-Guinée]], trouve-t-on une espèce étudiée de près par le biologiste [[Erwin Stresemann]] en 1923 ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, omniprésent dans la culture indigène mélanésienne et représenté dans les objets rituels, fait partie de la famille des [[Paradisaeidae]], groupée pour la première fois par le naturaliste [[René-Primevère Lesson]] en 1825 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

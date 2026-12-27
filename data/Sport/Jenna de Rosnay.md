@@ -48,11 +48,3 @@ En 1982, elle a battu le record du monde de vitesse en planche à voile en attei
 Peu connue du grand public, [[Jenna]], en plus de ses exploits sportifs, a également travaillé comme mannequin, ce qui lui a permis de diversifier ses activités et de toucher un public plus large. 
 
 Elle s'est notamment mariée avec l'aventurier français [[Arnaud de Rosnay]], lui-même célèbre pour ses traversées audacieuses, renforçant ainsi son image dans le monde des sports extrêmes.
-
-###### Archives questions
-
-En 1991, qui a été la [[première femme]] à réussir une traversée de l'Atlantique sur une planche à voile, illustrant ainsi son talent dans le monde du windsurf ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité française, née en 1963, est devenue championne du monde de funboard en 1984, en marquant l'histoire de ce sport extrême ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle athlète, autrefois mannequin, a été liée à l'univers de la mode tout en dominant le monde du windsurf au cours des années 1980 et 1990 ? <!-- cm003 remplacée 2026-11-23 -->

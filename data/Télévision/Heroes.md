@@ -43,9 +43,3 @@ Elle narre les histoires entrecroisées de personnages ordinaires qui découvren
 Un fait peu connu est que [[Masi Oka]], l'interprète de [[Hiro Nakamura]], a été nommé pour un [[Golden Globe]] et un [[Emmy Award]] en 2007, une performance impressionnante pour un acteur d’origine japonaise dans une série américaine à succès. 
 
 La série s’est achevée en 2010 après quatre saisons captivantes, laissant une empreinte durable dans le genre de la science-fiction télévisuelle.
-
-###### Archives questions
-
-Quel programme, créé par [[Tim Kring]], a marqué le paysage télévisuel avec le phénomène et la phrase culte "Save the cheerleader, save the world" lors de sa première saison ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série a vu son audience moyenne chuter de manière spectaculaire, passant de plus de 14 millions de téléspectateurs pour la saison 1 à environ 5 millions pour sa quatrième et dernière saison en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->

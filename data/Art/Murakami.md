@@ -46,11 +46,3 @@ Son œuvre a traversé les frontières de l'art conventionnel, collaborant avec 
 Fait étonnant, en 2008, une de ses œuvres monumentales, "My Lonesome Cowboy", a été vendue aux enchères pour un montant record de 15,2 millions de dollars, illustrant la valeur exceptionnelle de son art sur le marché international. 
 
 Murakami a, en outre, participé à des expositions prestigieuses dans le monde entier, y compris une rétrospective au [[Museum of Contemporary Art]] de [[Los Angeles]] en 2007, consolidant sa réputation de figure emblématique de l'art contemporain.
-
-###### Archives questions
-
-À quelle année le premier film réalisé par [[Takashi Murakami]], intitulé "[[Jellyfish Eyes]]", a-t-il été diffusé pour la première fois au [[Dallas Museum of Art]] aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mouvement artistique, fondé par [[Takashi Murakami]] en 1996, fusionne des éléments de la culture pop japonaise avec des techniques traditionnelles de l'art et porte un nom inspiré du terme [[otaku]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Takashi Murakami]] a-t-il collaboré avec la marque de mode [[Louis Vuitton]] pour créer une collection de sacs à main qui est devenue emblématique dans le milieu de la mode ? <!-- cm003 remplacée 2026-11-23 -->

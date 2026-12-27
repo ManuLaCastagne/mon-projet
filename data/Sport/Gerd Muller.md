@@ -40,7 +40,3 @@ Il a marqué 68 buts en 62 sélections avec l'équipe nationale d'Allemagne de l
 Un fait étonnant à propos de [[Gerd Muller]] est son record de 40 buts inscrits en une seule saison de [[Bundesliga]] en 1971-1972, un exploit qui est resté inégalé pendant près de 50 ans.
 
 Après sa carrière de joueur, il a contribué au développement de jeunes talents au sein du club du [[Bayern Munich]], où il a également connu une carrière prolifique, notamment en remportant trois Coupes des Champions consécutives de 1974 à 1976.
-
-###### Archives questions
-
-Quel joueur allemand a détenu le record du plus grand nombre de buts marqués en [[Bundesliga]] avant qu'il ne soit battu par [[Robert Lewandowski]] en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

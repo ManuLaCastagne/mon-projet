@@ -41,7 +41,3 @@ Cette bataille, marquée par la victoire décisive de l'armée française, dirig
 Fait peu connu, l'un des moments clés de la bataille a été l'intervention surprise des renforts flamands venus de [[Lille]], qui, alliés à Philippe Auguste, ont grandement contribué à l'issue de la bataille. 
 
 Un record historique notable est que cette bataille est souvent considérée comme l'une des premières à impliquer un large nombre de chevaliers sur les deux côtés, soulignant l'évolution des techniques et de l'organisation militaires de l'époque.
-
-###### Archives questions
-
-Quel affrontement médiéval a permis de consolider le pouvoir de la monarchie française et affaiblir ses adversaires étrangers le 27 juillet [[1214]] ? <!-- cm003 remplacée 2026-11-23 -->

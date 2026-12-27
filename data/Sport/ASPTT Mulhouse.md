@@ -41,9 +41,3 @@ En [[2017]], l'équipe féminine de l'[[ASPTT Mulhouse]] a remporté son premier
 Un fait étonnant à remarquer est que l'[[ASPTT Mulhouse]] est le premier club français à avoir bénéficié d'une diffusion en direct de l'intégralité de ses matchs à domicile sur [[Internet]], une prouesse technologique innovante pour le volley-ball français.
 
 [[Mulhouse]], bien connue pour être le berceau de plusieurs athlètes de talent, a ainsi exporté son savoir-faire et sa passion pour le sport à travers le succès de l'[[ASPTT Mulhouse]] sur la scène nationale et internationale.
-
-###### Archives questions
-
-Quelle équipe de [[volley-ball féminin]] a remporté le championnat de France pour la première fois en [[1989]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle équipe a été nommée meilleur club français féminin dans la discipline du [[volley-ball]] lors de la saison [[2020-2021]] ? <!-- cm003 archivée 2026-11-23 -->

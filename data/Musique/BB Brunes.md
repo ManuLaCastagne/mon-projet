@@ -45,9 +45,3 @@ Leur premier album, "[[Blonde Comme Moi]]", sorti en 2007, a connu un succès fu
 Un fait étonnant à leur sujet est qu'ils ont été nommés pour le prestigieux [[Grammy Award]] du Meilleur Album Alternatif du Monde en 2013, un exploit pour un groupe français dans cette catégorie. 
 
 Le nom "BB Brunes" fait référence à la chanson "[[Initials B.B.]]" de [[Serge Gainsbourg]], et évoque également la rue où ils avaient l'habitude de répéter, la Rue Brunel à Paris.
-
-###### Archives questions
-
-Quel groupe de [[pop-rock]] a reçu une nomination pour le prix de l'[[album révélation de l'année]] aux [[Victoires de la musique]] en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de [[rock français]] a été nommé d'après une chanson de [[Serge Gainsbourg]] datant de 1973 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

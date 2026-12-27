@@ -42,7 +42,3 @@ En 1847, le quartier hébergeait plus de 15 000 tailleurs et couturières, ce qu
 Un fait étonnant peu connu est que le Sentier abrite une des plus anciennes voies de [[Paris]], la [[rue du Sentier]], dont les origines remontent au XIIᵉ siècle. 
 
 Ce quartier a aussi été le lieu d'une grande transformation numérique dans les années 1990, devenant un pionnier du secteur numérique à Paris, ce qui lui a valu le surnom de "Silicon Sentier".
-
-###### Archives questions
-
-Quel est le célèbre quartier de la [[mode]] parisienne, connu pour ses ateliers et grossistes, qui tire son nom d'un chemin utilisé autrefois par les marchands de vin au Moyen Âge ? <!-- cm003 remplacée 2026-11-23 -->

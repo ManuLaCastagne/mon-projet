@@ -41,13 +41,4 @@ Quel peintre est peintre de cour et valet de chambre au service de [[Philippe le
 
 Né autour de 1390, probablement à [[Maaseik]], il fut au service du duc [[Philippe le Bon]] à la cour de [[Bourgogne]] dès 1425. 
 
-
 Parmi ses œuvres les plus célèbres figure le polyptyque de "L'Agneau mystique", réalisé en collaboration avec son frère [[Hubert Van Eyck]], et installé dans la cathédrale de [[Gand]] en 1432. Un fait étonnant est que [[Jan Van Eyck]] a souvent été crédité, à tort, comme l'inventeur de la peinture à l'huile, une technique qu'il a néanmoins perfectionnée à un degré inégalé pour son époque.
-
-###### Archives questions
-
-Quel peintre, contemporain des [[Primitifs flamands]], est reconnu pour sa maîtrise du détail et du réalisme, et a été actif à la cour de [[Philippe le Bon]], duc de [[Bourgogne]], dans les années 1420-1440 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre flamand du XVe siècle est souvent crédité, avec son frère [[Hubert Van Eyck]], d'avoir créé l'un des premiers et des plus célèbres polyptyques de la Renaissance, le [[Retable de l'Agneau mystique]], achevé en 1432 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste est considéré comme ayant perfectionné la technique de la peinture à l'huile, ce qui est illustré dans son célèbre tableau [[Les Époux Arnolfini]] datant de 1434 ? <!-- cm003 remplacée 2026-11-23 -->

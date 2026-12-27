@@ -46,7 +46,3 @@ L'histoire suit [[Phil Connors]], un météorologue incarné par [[Bill Murray]]
 Le film, qui met également en vedette [[Andie MacDowell]] dans le rôle de [[Rita Hanson]], a été tourné dans la ville de [[Woodstock]] dans l'[[Illinois]], bien que l'intrigue se déroule en [[Pennsylvanie]].
 
 Depuis sa sortie, [[Un jour sans fin]] a acquis un statut culte et a même été sélectionné pour préservation par le [[National Film Registry]] des [[États-Unis]] en 2006, en raison de son importance culturelle, historique et esthétique.
-
-###### Archives questions
-
-Quel film détourne l'usage habituel de [[Pennsylvanie]] en tant que cadre en mettant en scène une boucle temporelle durant la [[Journée de la marmotte]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -49,7 +49,3 @@ Lors de son achèvement, le gratte-ciel de 102 étages était le plus haut du mo
 Un fait étonnant est que lors de son inauguration, il n'occupait qu'environ 25 % de sa capacité locative en raison de la Grande Dépression, ce qui lui valut le surnom d'"Empty State Building". 
 
 Ce bâtiment emblématique a été le premier à atteindre plus de 100 étages, un accomplissement impressionnant pour l'époque, et il est resté le plus haut immeuble de New York pendant 40 ans, jusqu'à la construction des [[Towers of the World Trade Center]] en 1971.
-
-###### Archives questions
-
-[[Quel]] bâtiment a détenu le record de la plus haute structure du monde de sa construction en 1931 jusqu'à l'achèvement de la [[Tour CN]] en 1976 ? <!-- cm003 remplacée 2026-11-23 -->

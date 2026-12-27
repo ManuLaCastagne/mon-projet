@@ -52,9 +52,3 @@ Dans la culture populaire, le personnage de [[King Julien]] dans le film d'anima
 [[Maki à front blanc]] - Eulemur albifrons  
 [[Maki à front rouge]] - Eulemur rufus  
 [[Maki à ventre rouge]] - Eulemur rubriventer
-
-###### Archives questions
-
-Quel lémurien est une espèce endémique de Madagascar ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal est King Julien, mentionné dans le célèbre film d'animation [[Madagascar]] sorti en [[2005]], et est souvent confondu avec un lémurien ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

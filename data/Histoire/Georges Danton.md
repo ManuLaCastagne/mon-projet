@@ -39,7 +39,3 @@ En tant que membre influent du [[Comité de salut public]], Danton a joué un r�
 En 1793, il fut pourtant une des premières victimes du [[Règne de la Terreur]] orchestré par le [[Comité de salut public]] sous l'influence de [[Maximilien Robespierre]], qui le fit exécuter le 5 avril 1794. 
 
 Fait étonnant, Danton est resté célèbre pour sa grande taille et sa stature imposante, mesurant moins que la moyenne de son époque, mais son charisme et sa voix puissante ont souvent été comparés à ceux de [[Jupiter]], le roi des dieux romains.
-
-###### Archives questions
-
-Quel révolutionnaire, ayant étudié au [[Collège des Quatre-Nations]], fut une figure centrale dans la chute de la [[monarchie française]] avant d'être guillotiné le 5 avril [[1794]] ? <!-- cm003 archivée 2026-11-23 -->

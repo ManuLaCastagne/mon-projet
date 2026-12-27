@@ -46,7 +46,3 @@ Le film dépeint les événements dramatiques de la [[Libération de Paris]] en 
 Ce long-métrage met en avant une distribution prestigieuse comprenant des acteurs célèbres tels que [[Jean-Paul Belmondo]], [[Alain Delon]] et [[Kirk Douglas]].
 
 La musique du film a été composée par [[Maurice Jarre]], ajoutant une profondeur émotionnelle qui a marqué les esprits de nombreux spectateurs.
-
-###### Archives questions
-
-Dans quel film historique, distribué par [[Paramount Pictures]], peut-on voir un ensemble de stars internationales, dont [[Jean-Paul Belmondo]] et [[Alain Delon]], évoquant la chute du [[régime nazi]] en France ? <!-- cm003 remplacée 2026-11-23 -->

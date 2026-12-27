@@ -34,9 +34,3 @@ Quel oiseau noir, chez qui des capacités de résolution de problèmes ont été
 Le [[Corbeau]], souvent associé à la noirceur en raison de son plumage sombre, est un oiseau d'une intelligence remarquable, appartenant à la famille des [[Corvidés]]. 
 
 Il est présent dans de nombreuses régions du monde, notamment dans les forêts tempérées et les zones urbaines d'[[Europe]] et d'[[Amérique du Nord]]. 
-
-###### Archives questions
-
-Quel oiseau au plumage noir, de la famille des corvidés, réputé pour son intelligence, est considéré comme le plus grand des passereaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau, appartenant à la famille des [[Corvidae]], est connu pour avoir montré une intelligence comparable à celle de certains primates dans une étude conduite en [[2004]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

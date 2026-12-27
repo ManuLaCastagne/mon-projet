@@ -46,7 +46,3 @@ Son règne est marqué par un fait peu connu : il est le premier roi franc à ê
 Durant son règne, [[Pépin le Bref]] mène plusieurs campagnes militaires, notamment contre les [[Lombards]], et offre en 756 au pape le territoire qui deviendra finalement l'État pontifical, consolidant le pouvoir temporaire de l'[[Église catholique]].
 
 Il décède en 768, et son royaume est partagé entre ses deux fils, [[Charlemagne]] et [[Carloman I]], assurant une transition dynastique qui marquera l'histoire de l'Europe.
-
-###### Archives questions
-
-Quel roi des [[Francs]] a été le premier à être sacré par le [[pape Zacharie]] en 754, officialisant le soutien de l'Église à son règne ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

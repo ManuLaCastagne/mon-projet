@@ -41,9 +41,3 @@ Quelle série de Fox, diffusée de 2005 à 2017 en 246 épisodes, suit une anthr
 Un fait étonnant concernant [[Bones]] est qu'elle a détenu le titre de la série dramatique policière la plus longue de l'histoire de la chaîne [[Fox]], avec douze saisons et 246 épisodes, jusqu'à sa conclusion en [[2017]]. 
 
 Basée librement sur les romans et la vie de [[Kathy Reichs]], anthropologue et auteure renommée, la série a réussi à créer une fusion intrigante entre le drame scientifique et l'enquête policière.
-
-###### Archives questions
-
-Quelle série télévisée raconte les enquêtes de la [[docteur Temperance Brennan]] interprétée par [[Emily Deschanel]], anthropologue judiciaire travaillant avec l'agent du [[FBI Seeley Booth]] joué par [[David Boreanaz]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la série qui met en scène l'institut fictif [[Jeffersonian Institute]], souvent comparé à la [[Smithsonian Institution]], et a été diffusée jusqu'en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Quel est le nom de la colline à l'extérieur de [[Jérusalem]] qui est mentionn
 [[Golgotha]], aussi connu sous le nom de Mont du Crâne, est traditionnellement identifié comme l'endroit où [[Jésus]] a été crucifié aux alentours de l'an 30 apr. J.-C. 
 
 Ce lieu sacré est situé à proximité de [[Jérusalem]], une ville marquante pour les événements de la Passion. 
-
-###### Archives questions
-
-Comment appelle-t-on le site historique dont le nom signifie « lieu du [[Crâne]] » et qui est célèbre pour être associé à la crucifixion de [[Jésus]] vers l'an [[33]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans les Evangiles, dans quel lieu signifiant "crâne" en [[araméen]], Jésus est-il crucifié entre les deux larrons ? <!-- cm003 remplacée 2026-11-23 -->

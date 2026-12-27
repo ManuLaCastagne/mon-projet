@@ -48,9 +48,3 @@ Il est surtout connu pour ses travaux sur le "stade du miroir", une théorie qu'
 Un fait peu connu sur [[Jacques Lacan]] est qu'il a donné un séminaire public hebdomadaire à [[Paris]] qui a duré presque 30 ans, de 1953 à 1980, et ces séminaires ont attiré non seulement des psychanalystes, mais également des philosophes, écrivains et intellectuels de divers horizons.
 
 En plus de sa contribution dans le domaine de la psychanalyse, il a collaboré avec plusieurs figures intellectuelles importantes de son temps, dont [[Claude Lévi-Strauss]] et [[Michel Foucault]], renforçant ainsi les liens entre psychanalyse, anthropologie et philosophie.
-
-###### Archives questions
-
-Quel psychanalyste est connu pour sa phrase mystérieuse "le signifiant est ce qui représente le sujet pour un autre signifiant", soulignant l'importance des structures linguistiques dans l'inconscient humain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel psychanalyste célèbre a présenté sa théorie du stade du miroir lors du Congrès international de psychanalyse de [[Zurich]] en [[1949]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

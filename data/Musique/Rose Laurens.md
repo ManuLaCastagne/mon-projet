@@ -50,11 +50,3 @@ En 1976, avant de se lancer en solo, elle faisait partie du groupe [[Sandrose]],
 Un fait étonnant est que son album "Déraisonnable," sorti en 1994, s'est vendu à plus de 250 000 exemplaires uniquement en Russie, un pays où elle a conservé une base de fans fidèles bien au-delà de son succès initial en Europe de l'Ouest. 
 
 [[Laurens]] a également participé à l'opéra-rock à succès "Starmania," prenant le rôle de [[Cristal]] en 1986, ce qui a renforcé sa renommée en tant que figure importante des comédies musicales françaises.
-
-###### Archives questions
-
-Quelle chanteuse a rejoint le groupe [[Il Était Une Fois]] avant de se lancer dans une carrière solo sous le nom de [[Rose Laurens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'artiste qui a interprété la chanson à succès "Africa" en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a représenté la France au [[World Popular Song Festival]] à Tokyo en 1984 ? <!-- cm003 remplacée 2026-11-23 -->

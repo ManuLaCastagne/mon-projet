@@ -45,9 +45,3 @@ Il est connu pour avoir été un mécène influent de la Renaissance italienne, 
 Un fait étonnant le concernant est qu'il aurait été l'un des premiers à introduire l'usage de la fourchette en [[Italie]], puisque cet ustensile, d'origine byzantine, était alors peu courant en Europe.
 
 [[Ludovic Sforza]] est finalement capturé par les troupes françaises en [[1500]] et passe les dernières années de sa vie emprisonné au château de Loches, où il meurt en [[1508]].
-
-###### Archives questions
-
-Quel membre influent de la famille [[Sforza]] a été emprisonné au château de [[Loches]] par le roi [[Louis XII]] en 1500 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duc de [[Milan]], protecteur de [[Léonard de Vinci]], a commandé la célèbre fresque de "La Cène" en 1495 ? <!-- cm003 remplacée 2026-11-23 -->

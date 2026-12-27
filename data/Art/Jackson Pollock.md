@@ -19,7 +19,3 @@ culture_g_justification: "Pollock est le principal repère du dripping et de l�
 ###### Questions
 
 A partir de 1947, quel peintre américain associe-t-on à une peinture gestuelle appelée "[[dripping]]" ? <!-- source: tv -->
-
-###### Archives questions
-
-Question : A partir de 1947, quel peintre américain associe-t-on à une peinture gestuelle appelée "[[dripping]]" ? <!-- cm072 deplacer 2026-12-23 -->

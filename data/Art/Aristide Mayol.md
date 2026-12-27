@@ -44,11 +44,3 @@ Contrairement à d'autres artistes de son temps, il commence sa carrière artist
 Un fait étonnant est que l'une de ses œuvres, une statue en bronze appelée "La Nuit," a été installée dans les jardins des [[Tuileries]] à [[Paris]] en 1964, soit vingt ans après sa mort, illustrant la reconnaissance posthume de son talent. 
 
 [[Aristide Maillol]] a aussi influencé de futurs artistes notables, et ses œuvres sont exposées dans plusieurs musées prestigieux, dont le [[Musée d'Orsay]] à Paris.
-
-###### Archives questions
-
-Quel sculpteur français, célèbre pour ses représentations de figures féminines, a été choisi en 1923 pour réaliser un monument commémorant les disparus de la [[Première Guerre mondiale]] à [[Port-Vendres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a vu son œuvre [[La Méditerranée]] acquis par l'État français en 1896 pour le [[Musée du Luxembourg]], marquant un tournant dans sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur, utilisé dans une compétition visant à concevoir le [[Logo des Jeux Olympiques d'été de 1924]] à [[Paris]], a également inspiré le nom d'un célèbre groupe de musique ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

@@ -47,7 +47,3 @@ Quel long-métrage tourné en [[noir et blanc]] par [[Jean-Pierre Melville]] a �
 Le film se déroule en pleine [[Seconde Guerre mondiale]], dans une petite ville des Alpes occupée par les Italiens, et explore les thèmes de la foi, de l'amour interdit et des questionnements spirituels.
 
 [[Jean-Pierre Melville]], connu pour ses films noirs, a habilement su retranscrire l'atmosphère tendue et introspective du livre tout en offrant une réflexion poignante sur la condition humaine.
-
-###### Archives questions
-
-Quel roman de Béatrix Beck, prix Goncourt en 1952, a été adapté au cinéma par Jean-Pierre Melville avec Jean-Paul Belmondo? <!-- cm003 archivée 2026-11-23 -->

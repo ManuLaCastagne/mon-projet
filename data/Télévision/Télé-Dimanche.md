@@ -41,11 +41,3 @@ Animée principalement par [[Roger Lanzac]], l'émission a su captiver le public
 Un fait étonnant est que [[Télé-Dimanche]] a présenté le record du plus long plateau télévisé en direct pour l'époque, avec une durée ininterrompue de cinq heures, un exploit qui a marqué l'année [[1965]].
 
 Le programme fut supprimé en [[1972]], peu après la disparition de l'[[ORTF]], mais reste encore dans la mémoire collective comme l'une des émissions dominicales les plus emblématiques.
-
-###### Archives questions
-
-Quel programme populaire, présenté par [[Roger Lanzac]] et diffusé jusqu'en [[1973]], a accueilli certaines des plus grandes stars françaises de l'époque sur la chaîne [[ORTF]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission dominicale a notamment permis à [[The Beatles]] de passer à la télévision française lors de leur unique apparition sur le plateau en [[1964]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de télévision française, diffusée à partir de [[1960]], [[Johnny Hallyday]] a-t-il fait ses débuts télévisuels marquants lors de ses premières années de carrière ? <!-- cm003 remplacée 2026-11-23 -->

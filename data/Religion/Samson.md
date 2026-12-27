@@ -53,7 +53,3 @@ Son histoire a inspiré de nombreuses œuvres, dont l'opéra [[Samson et Dalila]
 Un fait étonnant concernant [[Samson]] est qu'il a tué un millier de Philistins à lui seul en utilisant une simple mâchoire d'âne comme arme, un exploit relaté dans le livre des Juges. <!-- cm034 corrigée 2026-11-25 -->
 
 En 1996, cette histoire inspirante a aussi poussé des archéologues à découvrir d'anciens reliefs en Israël qui pourraient symboliquement représenter cet événement biblique. <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel juge d'[[Israël]], connu pour avoir perdu sa force après avoir été trahi par [[Dalila]], est célèbre dans le [[Livre des Juges]] ? <!-- cm034 corrigée 2026-11-25 -->

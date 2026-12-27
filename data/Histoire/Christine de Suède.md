@@ -46,7 +46,3 @@ Fait étonnant, elle a abdiqué volontairement le trône en 1654 pour se convert
 Elle s'installe ensuite à [[Rome]], où elle devient une mécène influente et un personnage central des cercles intellectuels et artistiques de l'époque. 
 
 Christine reste une figure historique fascinante, connue pour avoir refusé de se conformer aux rôles traditionnels de genre, choisissant des vêtements et coiffures masculins et déclarant son désintérêt pour le mariage.
-
-###### Archives questions
-
-Qui est cette monarque qui a instauré en [[1645]] la [[liberté de presse]] en [[Suède]], contribuant à la circulation des idées éclairées ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

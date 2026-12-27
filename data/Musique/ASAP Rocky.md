@@ -49,7 +49,3 @@ Il commence sa carrière au sein du collectif [[A$AP Mob]] qui se forme en 2006 
 Fait notable, il a contribué à populariser une mode vestimentaire influente dans le rap grâce à son intérêt pour la haute couture, ce qui l'a amené à travailler avec de grandes marques comme [[Dior]] et [[Gucci]]. 
 
 En 2019, il établit un record peu commun en installant temporairement un atelier de musique dans un musée suédois, donnant ainsi des concerts en prison après avoir été incarcéré en Suède pour une altercation.
-
-###### Archives questions
-
-Quel musicien, membre fondateur du collectif [[A$AP Mob]], a remporté un prix pour son album "Long. Live. A$AP." à la cérémonie des [[BET Hip Hop Awards]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->

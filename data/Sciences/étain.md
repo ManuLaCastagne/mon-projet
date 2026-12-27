@@ -33,7 +33,3 @@ Quel matériau a longtemps été employé dans les canettes alimentaires pour sa
 ###### Description
 
 L'[[étain]] est un métal connu et utilisé depuis l'Antiquité, principalement pour la fabrication du bronze en alliage avec le cuivre. La plupart de l'[[étain]] extrait dans le monde provient de Malaisie, bien qu'il ait été découvert pour la première fois près de la ville de [[Cornouailles]], en Angleterre, où l'on trouve encore aujourd'hui des traces des anciennes mines. Un fait étonnant à propos de l'[[étain]] est qu'il possède la capacité de "pleurer", un phénomène sonore émis lorsque les cristaux du métal craquent sous pression, connu sous le nom de "craquement de l'étain". En 2021, la production mondiale d'[[étain]] a atteint environ 300 000 tonnes, un chiffre notable étant donné que ce métal est utilisé pour tout, des emballages alimentaires aux circuits électroniques.
-
-###### Archives questions
-
-Quel élément chimique, dont la fusion de plomb blanc doux a été décrit par [[Pline l'Ancien]] en 23 après [[Jésus-Christ]], est largement utilisé dans le soudage et les couches de protection pour le métal? <!-- cm003 archivée 2026-11-23 -->

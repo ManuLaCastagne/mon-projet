@@ -36,9 +36,3 @@ On le trouve principalement en [[Afrique]] et en [[Europe]], et il est facilemen
 Ce papillon a un penchant particulier pour le miel d'abeille, au point qu'il entre parfois dans les ruches pour s'en délecter, une dangereuse mission durant laquelle il peut émettre son cri pour dérouter ses assaillants. 
 
 En 1802, [[Jean-Baptiste Godart]], un entomologiste français, décrivit pour la première fois cet étrange papillon et son comportement unique, qui faisait l'objet d'histoires effrayantes à son époque.
-
-###### Archives questions
-
-Quel insecte, souvent associé à des superstitions morbides, peut émettre un cri strident en frottant ses pièces buccales ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel papillon nocturne peut être retrouvé dans certaines scènes de l'album [[Toto l'ornithorynque]] de [[1997]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -55,11 +55,3 @@ Sa carrière a pris un tournant décisif en 2016 grâce à son rôle dans le fil
 En 2021, elle a incarné avec brio la figure religieuse controversée dans "Benedetta", un film signé par le célèbre réalisateur [[Paul Verhoeven]]. Au fil des années, [[Virginie Efira]] a collaboré avec des réalisateurs de renom, tels que [[Catherine Corsini]] et [[Albert Dupontel]], renforçant ainsi sa réputation d'artiste polyvalente et talentueuse.
 
 En 2026, elle reçoit le prix d'interprétation féminine au [[Festival de Cannes]], ex aequo avec Tao Okamoto, pour « Soudain » de [[Ryūsuke Hamaguchi]].
-
-###### Archives questions
-
-Quel film a marqué le début de la carrière internationale de [[Virginie Efira]] au cinéma en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Virginie Efira]], sorti en 2019, joue-t-elle aux côtés de [[Adèle Haenel]] sous la direction du réalisateur [[Céline Sciamma]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle interprète [[Virginie Efira]] dans le film [[Benedetta]], réalisé par [[Paul Verhoeven]], qui a été présenté au Festival de Cannes en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Elle a remporté sa première médaille d'or olympique en ski de bosses aux [[Je
 Un fait étonnant sur [[Perrine Laffont]] est qu'elle a été la première athlète de l'histoire à remporter six titres consécutifs en Coupe du monde de ski de bosses à partir de 2019, établissant un record inédit dans cette discipline. 
 
 En 2021, elle a confirmé sa domination en remportant la Coupe du monde pour la quatrième année consécutive, consolidant son statut de légende dans le monde du ski acrobatique.
-
-###### Archives questions
-
-Quelle sportive a été élue [[Sportive de l'année]] en [[2021]] par le magazine [[L'Équipe]] grâce à ses performances exceptionnelles en ski de bosses ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui est devenue championne du monde de ski de bosses à [[Deer Valley]] en [[2019]] ? <!-- cm003 archivée 2026-11-23 -->

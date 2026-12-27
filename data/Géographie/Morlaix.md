@@ -44,11 +44,3 @@ Quelle ville se trouve au confluent du Jarlot et du Queffleut ?
 Un fait étonnant à propos de [[Morlaix]] est son festival de la [[Grande Troménie]], un pèlerinage qui a lieu tous les six ans à [[Locronan]], et qui est l'un des plus longs chemins de procession encore actifs ; il inclut notamment la montée particulièrement ardue vers la montagne Saint-Michel. 
 
 En [[1689]], [[Morlaix]] a été incendiée par les [[Britanniques]] lors d'un raid maritime, mais la ville a réussi à rebondir pour devenir un centre essentiel du commerce du tabac en [[France]], ce qui n'est pas commun pour une ville de sa taille.
-
-###### Archives questions
-
-Quelle ville est réputée pour son impressionnante "Maison à Pondalez", un type unique de maison à pans de bois datant des [[XVe siècle]] que l'on trouve principalement ici et à [[Lannion]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française peut-on traverser un viaduc centenaire, inauguré en [[1865]], offrant une vue panoramique sur une baie remarquable ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se tient chaque année, le festival de la vapeur "Les Fêtes maritimes", mettant en valeur l'histoire maritime et la construction navale depuis [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->

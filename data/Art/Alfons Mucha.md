@@ -54,10 +54,6 @@ En 1910, il a entrepris la réalisation de son œuvre monumentale, l'[[Épopée 
 
 Fait étonnant : [[Alfons Mucha]] a réalisé aussi bien des affiches de théâtre que des affiches publicitaires pour des produits de consommation, comme les papiers à cigarettes, ce qui en fait un pionnier des arts graphiques appliqués au marketing.
 
-###### Archives questions
-
-Quel peintre est souvent associé au style [[Art nouveau]] et a conçu les vitraux de la [[Cathédrale Saint-Guy de Prague]] en 1931 ? <!-- score: 3 --> <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 En 1931, il a entrepris la réalisation de son œuvre monumentale, l'[[Épopée slave]], composée de 20 grandes toiles, un projet achevé en 1928 qui lui a pris près de 18 ans de travail. <!-- cm034 corrigée 2026-11-25 -->

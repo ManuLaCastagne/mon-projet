@@ -41,9 +41,3 @@ Cet édifice extravagamment orné couvrait, à l’époque, une superficie d’e
 Fait étonnant, la [[Domus Aurea]] comportait une salle à manger rotative, mue par des roulements à billes — une prouesse d'ingénierie pour l'époque, utilisant un mécanisme similaire à celui d'un moulin à vent. 
 
 Bien que le palais fut rapidement abandonné après la mort de [[Néron]] en 68 après J.-C., ses vestiges fascinants ont fortement influencé l’architecture de la Renaissance après leur redécouverte accidentelle à la fin du XVe siècle par des artistes tels que [[Raphaël]] et [[Michel-Ange]].
-
-###### Archives questions
-
-Quel monument célèbre du monde romain a été partiellement enterré sous une colline au cours du règne des [[Flaviens]] et redécouvert sous le règne du pape [[Clément VIII]] à la fin du [[XVIe]] siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel palais extravagant recouvert de marbre et or a été décidé comme résidence impériale après avoir détruit une partie de Rome en [[68]] ap. J.-C. ? <!-- cm003 archivée 2026-11-23 -->

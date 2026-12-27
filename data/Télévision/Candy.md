@@ -39,11 +39,3 @@ Quelle héroïne de manga, de son nom complet Candice White Ardley, a été cré
 [[Candy]] est une série télévisée d'animation japonaise diffusée pour la première fois en [[1976]], adaptée du manga original créé par [[Kyoko Mizuki]] et illustré par [[Yumiko Igarashi]]. 
 
 L'histoire suit les aventures de [[Candy White]], une orpheline au grand cœur, cherchant sa place dans le monde tout en surmontant divers défis. 
-
-###### Archives questions
-
-Quel groupe britannique a interprété "I Want Candy", une chanson pop qui a connu un regain de popularité grâce à son utilisation dans la série télévisée américaine [[Gossip Girl]] en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[2005]], réalisé par [[Stephen Herek]], suit-on les tribulations d'un enseignant de musique transformé, dont l'une des héroïnes est surnommée "Candy" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel dessin animé japonais diffusé pour la première fois en France en [[1988]], suit-on les aventures d'une jeune orpheline au visage rond et aux boucles blondes ? <!-- cm003 remplacée 2026-11-23 -->

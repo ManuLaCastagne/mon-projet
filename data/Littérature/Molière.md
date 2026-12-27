@@ -51,7 +51,3 @@ Bien qu'il soit célèbre pour ses comédies, [[Molière]] a notamment été le 
 Un fait surprenant sur [[Molière]] est qu'il est décédé peu après la quatrième représentation de "Le Malade imaginaire", le 17 février 1673, ce qui a nourri la légende que mourir sur scène éloignerait ainsi la malédiction du théâtre. 
 
 De son vivant, [[Molière]] a su s'entourer de mécènes influents, dont le roi [[Louis XIV]] lui-même, qui lui a accordé une pension et le droit de jouer ses pièces dans les salons les plus prestigieux de [[Versailles]].
-
-###### Archives questions
-
-Qui a fondé [[L'Illustre Théâtre]] en 1643 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Elle a révolutionné la mode féminine en introduisant le concept du "tricot fl
 Fait étonnant et peu connu, la marque [[Sonia Rykiel]] est entrée dans le [[Guinness des Records]] en 2010 pour avoir organisé le plus grand défilé de mode collectif, réunissant 250 modèles dans le cadre des célébrations de son 40e anniversaire. 
 
 Outre ses talents indéniables pour le design, elle a également écrit plusieurs ouvrages, ajoutant une dimension littéraire à sa carrière créative.
-
-###### Archives questions
-
-Quel est le nom de la [[designer]] qui a conçu le premier pull en [[maille]] sans [[ourlet]] ni [[ourlet à l'ourlet]], lancé sur le marché en 1962 ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quelle]] créatrice a fait défiler ses modèles pour la première fois en inversant le podium lors de la [[Fashion Week de Paris]] en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été surnommée la "[[reine du tricot]]" grâce à ses créations audacieuses dans le monde de la mode depuis les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

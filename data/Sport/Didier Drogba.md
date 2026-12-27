@@ -49,11 +49,3 @@ Il est particulièrement célèbre pour ses années passées au club de [[Chelse
 Un fait étonnant à propos de [[Didier Drogba]] est qu'il a marqué plus de buts en finale de [[FA Cup]] que tout autre joueur pour un club anglais à l'époque de son départ de [[Chelsea FC]] en 2012. 
 
 En dehors du terrain, [[Didier Drogba]] a joué un rôle crucial dans le processus de paix en [[Côte d'Ivoire]], et il a même été nommé ambassadeur de bonne volonté du [[Programme des Nations Unies pour le développement]] en 2007.
-
-###### Archives questions
-
-Quel footballeur ivoirien a marqué un but crucial en [[2006]] avec [[Chelsea FC]], garantissant leur deuxième titre consécutif de [[Premier League]] sous la direction de [[José Mourinho]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de football a joué un rôle décisif pour arrêter la guerre civile en [[Côte d'Ivoire]] en [[2005]], après avoir fait un discours émotionnel appelant à la paix suite à un match de qualification pour la [[Coupe du Monde]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien joueur de l'[[Olympique de Marseille]] a remporté la [[Ligue des champions de l'UEFA]] en [[2012]] en étant le héros de la finale avec [[Chelsea FC]] contre le [[Bayern Munich]] ? <!-- cm003 remplacée 2026-11-23 -->

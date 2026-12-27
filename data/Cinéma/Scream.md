@@ -38,7 +38,3 @@ Quel long métrage a donné un rôle iconique à [[Neve Campbell]] en tant que [
 [[Scream]] est un film d'horreur emblématique sorti en 1996, réalisé par [[Wes Craven]]. Situé dans la ville fictive de [[Woodsboro]], le film suit l'histoire de [[Sidney Prescott]], interprétée par [[Neve Campbell]], qui devient la cible d'un mystérieux tueur masqué connu sous le nom de [[Ghostface]]. 
 
 Le succès de [[Scream]] a revitalisé le genre du slasher à la fin des années 1990 et a donné naissance à plusieurs suites, la première d'entre elles étant sortie en 1997. Ce film est également connu pour son approche méta, jouant avec les clichés du genre et impliquant des personnages conscients des règles typiques des films d'horreur.
-
-###### Archives questions
-
-Dans quel film retrouve-t-on le célèbre tueur en série masqué nommé [[Ghostface]], inspiré par les histoires vraies de [[Gainesville Ripper]] ? <!-- cm003 remplacée 2026-11-23 -->

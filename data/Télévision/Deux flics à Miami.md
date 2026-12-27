@@ -39,9 +39,3 @@ Dans quelle série [[Phil Collins]] et [[Glenn Frey]] apparaissent-ils le temps 
 [[Deux flics à Miami]], connue sous le titre original "Miami Vice", est une série télévisée américaine diffusée pour la première fois sur [[NBC]] en 1984 et qui a duré jusqu'en 1989. Créée par [[Anthony Yerkovich]] et produite par [[Michael Mann]], elle suit les aventures de deux détectives de [[Miami]], [[Sonny Crockett]] et [[Ricardo Tubbs]], joués respectivement par [[Don Johnson]] et [[Philip Michael Thomas]].
 
 Le style visuel audacieux de la série, marqué par des décors colorés et une musique contemporaine, a influencé de nombreux aspects de la culture pop des années 80. Un fait étonnant est que le pilote de "Deux flics à Miami" a coûté environ 5 millions de dollars, un chiffre record à l'époque pour une série télévisée, reflétant l'ambition de ses créateurs de repousser les limites de la production télévisuelle.
-
-###### Archives questions
-
-Quelle série a été l'une des premières à utiliser la musique pop moderne de manière cinématographique, notamment grâce à des artistes comme [[Phil Collins]] et [[Glenn Frey]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée datant de [[1984]] a popularisé l'utilisation des voitures de sport exotiques et des costumes pastel aux États-Unis ? <!-- cm003 remplacée 2026-11-23 -->

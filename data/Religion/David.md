@@ -37,7 +37,3 @@ Quel roi d'[[Israël]] est connu pour avoir composé de nombreux [[Psaumes]] dan
 ###### Description
 
 [[David]] est une figure centrale dans la religion abrahamique, notamment reconnu comme le deuxième roi d'[[Israël]] ancien. Selon la Bible, il serait né autour de l'an 1040 avant J.-C. à [[Bethléem]]. Un fait étonnant et souvent méconnu est que [[David]] fut non seulement un roi, mais aussi un harpiste talentueux et un poète, auquel est attribuée une grande partie des [[Psaumes]], un recueil de chants religieux. Durant son règne qui a commencé vers 1010 avant J.-C., [[David]] a réussi à unifier les tribus d'Israël sous une seule monarchie, un précédent historique marquant pour l'époque.
-
-###### Archives questions
-
-Quel roi a choisi Jérusalem comme capitale du royaume d'[[Israël]] vers [[1000 av. J.-C.]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Un fait étonnant est que, durant l'hiver rigoureux de 1709, le [[Lac Léman]] a
 Les principales villes situées sur ses rives incluent la ville suisse de [[Genève]] et la commune française d'[[Évian-les-Bains]], connue mondialement pour son eau minérale. 
 
 Un autre record remarquable est que la profondeur maximale du lac atteint environ 310 mètres, faisant de lui l'un des lacs les plus profonds d'Europe.
-
-###### Archives questions
-
-Quel lac, bordé par les villes de [[Genève]] et de [[Lausanne]], est connu pour avoir accueilli le premier festival de jazz flottant sur un bateau en [[1938]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel grand lac alpin, situé entre la [[France]] et la [[Suisse]], est le plus grand lac d'eau douce d'[[Europe]] occidentale avec une superficie de 582 km² ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lac a une profondeur maximale de 310 mètres, où se tient le [[Bol d'Or Mirabaud]], une régate très célèbre depuis [[1939]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Fait surprenant, Mercader fut nommé Héros de l'Union soviétique en [[1961]], 
 Il est intéressant de noter que pendant son incarcération, Mercader n'a jamais révélé son véritable nom, utilisant diverses identités telles que [[Jacques Mornard]] et [[Frank Jacson]]. 
 
 Après sa libération, Mercader vivait à [[Cuba]] et en [[Union soviétique]], où il est décédé en [[1978]], bouclant ainsi une vie marquée par l'engagement politique et l'espionnage international.
-
-###### Archives questions
-
-Qui a été décoré de l'[[Ordre de Lénine]] par [[Josef Staline]] pour le meurtre de [[Trotski]] ? <!-- cm003 archivée 2026-11-23 -->

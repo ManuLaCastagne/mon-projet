@@ -33,7 +33,3 @@ Quel lieu a accueilli les [[Jeux olympiques d'hiver]] de 1932, contribuant à la
 ###### Description
 
 Les [[Jeux olympiques d'hiver de 1932]], officiellement connus comme les IIIe [[Jeux olympiques d'hiver]], ont eu lieu à [[Lake Placid]], un village situé dans l'État de New York. Ces jeux se sont déroulés du 4 au 15 février 1932, marquant la première fois qu'ils étaient organisés aux [[États-Unis]]. Malgré les défis économiques liés à la [[Grande Dépression]], la compétition a réuni 252 athlètes de 17 pays, dont les États-Unis, qui ont dominé le tableau des médailles. Le célèbre sauteur à ski norvégien [[Birger Ruud]] a remporté la médaille d'or, fortifiant davantage la réputation de la Norvège dans ce sport.
-
-###### Archives questions
-
-Dans quelle ville des [[États-Unis]] a eu lieu la première participation aux [[Jeux olympiques d'hiver]] des [[États-Unis]] en 1932 ? <!-- cm003 archivée 2026-11-23 -->

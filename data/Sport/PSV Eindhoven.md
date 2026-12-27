@@ -39,9 +39,3 @@ Le stade du club, le [[Philips Stadion]], tire son nom de l'entreprise [[Philips
 Un fait étonnant sur le [[PSV Eindhoven]] est qu'il a remporté son premier titre européen, la Coupe UEFA, en [[1978]], en restant invaincu pendant toute la compétition. 
 
 En 1988, l'équipe a également remporté la prestigieuse [[Ligue des champions de l'UEFA]], devenant ainsi l'un des rares clubs à être couronné champion d'Europe sans perdre un seul match dans le tournoi cette année-là.
-
-###### Archives questions
-
-Quel club de football, identifié par ses couleurs rouge et blanc, est basé dans la ville d'[[Eindhoven]] et est associé à la compagnie [[Philips]] depuis sa création en 1913 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le seul club néerlandais à avoir réalisé le [[triplé]] championnat-national-coupe-nationale-[[Coupe des clubs champions européens]] au cours de l'année 1988 ? <!-- cm003 archivée 2026-11-23 -->

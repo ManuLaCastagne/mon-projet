@@ -50,9 +50,3 @@ Avec son groupe, le [[Cab Calloway and His Orchestra]], il a popularisé le morc
 Un fait peu connu est que [[Cab Calloway]] a tenu un rôle important dans l'introduction du swing et du jazz à l'[[Apollo Theater]] de [[Harlem 1]], contribuant à en faire un lieu phare pour ces genres musicaux. 
 
 En 1967, il est inscrit dans le [[Big Band and Jazz Hall of Fame]], marquant l'impact durable de son travail sur l'histoire du jazz et de la musique populaire.
-
-###### Archives questions
-
-Quel chef d'orchestre et chanteur célèbre pour son style de scat a popularisé une danse appelée "the [[Jitterbug]]" dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit son autobiographie intitulée "[[Of Minnie the Moocher & Me]]" en 1976, fournissant une vision personnelle de sa vie et de sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->

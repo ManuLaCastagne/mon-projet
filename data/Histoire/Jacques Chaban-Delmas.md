@@ -47,11 +47,3 @@ Sa carrière est marquée par sa longévité exceptionnelle en tant que [[maire]
 Fait surprenant, avant de se lancer pleinement en politique, il a eu une carrière remarquable en tant que joueur et président de la [[Fédération française de rugby à XV]], ce qui montre la diversité de ses intérêts et talents. 
 
 Pionnier en matière de modernisation sociale, il est aussi célèbre pour avoir introduit la notion de "nouvelle société" lors de son discours d'investiture en [[1969]], qui visait à intégrer plus d'égalité et de progrès dans la société française.
-
-###### Archives questions
-
-Quel homme politique français, connu pour avoir été [[Premier ministre]] de 1969 à 1972 sous la présidence de [[Georges Pompidou]], a également été un résistant actif pendant la [[Seconde Guerre mondiale]] et a pris le pseudonyme de commandant [[Chaban]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel candidat à l’élection présidentielle de [[1974]] a terminé troisième derrière [[Valéry Giscard d'Estaing]] et [[François Mitterrand]], marquant un tournant dans la politique française avec une campagne sur le thème de la "Nouvelle Société" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien maire de [[Bordeaux]], en fonction de 1947 à 1995, a joué un rôle déterminant dans le développement urbain de la ville et était aussi un membre influent de l'[[Assemblée nationale française]] pendant plus de cinq décennies ? <!-- cm003 remplacée 2026-11-23 -->

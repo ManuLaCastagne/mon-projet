@@ -48,11 +48,3 @@ Avec une superficie impressionnante de 48 km², il est non seulement le plus gra
 Le lac tire son nom de l'ancienne abbaye de [[Montier-en-Der]], qui a tristement disparu sous les eaux lors de sa création. 
 
 Un fait étonnant est que le Lac du Der est un lieu incontournable pour l'observation des grues cendrées, abritant parfois jusqu'à 270 000 oiseaux en une seule saison, un phénomène naturel exceptionnel en France.
-
-###### Archives questions
-
-Quel est le lac situé dans le département de la [[Haute-Marne]] qui a été conçu pour réguler les crues de la [[Seine]] et de la [[Géographie/Marne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du lac artificiel, créé en 1974, qui est le plus grand lac artificiel de France métropolitaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lac est une réserve ornithologique d'importance internationale, accueillant des milliers de grues cendrées chaque année lors de leur migration automnale et printanière ? <!-- cm003 remplacée 2026-11-23 -->

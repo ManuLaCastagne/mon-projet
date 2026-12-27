@@ -36,9 +36,3 @@ Originaire des régions désertiques du [[Kalahari]] en [[Afrique australe]], ce
 Dans la culture populaire, le suricate est souvent associé à des personnages ludiques et ingénieux, notamment grâce à son apparition dans le film d’animation [[Le Roi Lion]] avec le personnage de [[Timon]].  
 
 Fait étonnant : les suricates ont une technique de vigilance collective où un membre de leur groupe se dresse sur ses pattes arrière pour faire le guet, signalant tout danger par des cris spécifiques.
-
-###### Archives questions
-
-Quel animal mentionné dans [[Le Roi Lion]] apparaît fréquemment à partir de 1994 et est connu pour son attitude enjouée et ses airs comiques? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal joue un rôle clé dans le documentaire populaire de [[BBC]] de 2008, "Les [[Suricates]] : un drôle de chasseur"? <!-- cm003 archivée 2026-11-23 -->

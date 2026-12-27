@@ -11,9 +11,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 En 1976, dans quel drame d'[[Éric Rohmer]], adapté d'une nouvelle de [[Heinrich von Kleist]], [[Edith Clever]] incarne-t-elle une jeune veuve, mère de deux enfants ?
-
-###### Archives questions
-
-Question : En 1976, dans quel drame d'[[Eric Rohmer]], adapté d'une nouvelle d'[[Heinrich von Kleist]], [[Edith Clever]] incarne-t-elle une jeune veuve, à la fin du XVIIIe? <!-- cm072 deplacer 2026-12-23 -->
-
-En 1976, dans quel drame d'[[Eric Rohmer]], adapté d'une nouvelle d'[[Heinrich von Kleist]], [[Edith Clever]] incarne-t-elle une jeune veuve, à la fin du XVIIIe? <!-- cm003 remplacée 2026-11-23 -->

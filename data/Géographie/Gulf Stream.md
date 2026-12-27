@@ -46,11 +46,3 @@ Il est l'un des plus rapides au monde, avec des vitesses pouvant atteindre jusqu
 Un fait étonnant est que la masse d'eau déplacée par le [[Gulf Stream]] est environ 100 fois supérieure à celle de tous les fleuves du monde réunis, une donnée qui a été vérifiée lors des recherches océanographiques des années 1950. 
 
 Ce courant a été découvert et cartographié pour la première fois par [[Benjamin Franklin]] en 1786, lorsqu'il était en poste comme diplomate en [[Angleterre]].
-
-###### Archives questions
-
-Quel courant marin explique en partie pourquoi les côtes de l'[[Europe de l'Ouest]] bénéficient d'un climat plus doux que d'autres régions situées à la même latitude, comme la [[Nouvelle-Écosse]] au [[Canada]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel courant océanique chaud de l'[[océan Atlantique]] influence fortement le climat du [[Nord-Ouest de l'Europe]] et porte le nom d'un ruisseau au sens figuré en anglais ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel phénomène climatique a été étudié en détail pour la première fois par l'océanographe [[Benjamin Franklin]] dans les années 1770 et joue un rôle crucial dans la régulation des températures océaniques et atmosphériques ? <!-- cm003 remplacée 2026-11-23 -->

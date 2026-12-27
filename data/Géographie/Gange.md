@@ -13,7 +13,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Quel fleuve de l'[[Inde]], qui arrose [[Bénarès]], se jette dans le [[Golfe du Bengale]] ?
-
-###### Archives questions
-
-Question : Quel fleuve de l'[[Inde]], se jetant dans le [[Golfe du Bengale]] après avoir arrosé [[Bénarès]]... <!-- cm072 corriger 2026-12-23 -->

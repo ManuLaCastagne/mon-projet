@@ -39,11 +39,3 @@ Le premier à occuper ce poste fut [[Étienne Boileau]], connu pour avoir compil
 Fait étonnant, la fonction de [[Prévôt des marchands]] a été supprimée en [[1789]] avec le début de la [[Révolution française]], marquant ainsi la dernière année où ce titre fut officiellement employé. 
 
 Un record à noter est celui du [[Prévôt]], [[Nicolas de Harlay de Sancy]], qui, avant d'être reconnu pour ses talents politiques, fut un personnage central dans l'importation du premier diamant brut indien vers France au début du XVIIe siècle.
-
-###### Archives questions
-
-Quel poste administra-tif, équivalent au rang de maire de [[Paris]], a été aboli lors de la [[Révolution française]] en [[1789]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre officiel, instauré en [[1263]] par le roi [[Saint Louis]], désignait le responsable de la police et de la justice à [[Paris]] avant d'être remplacé par la fonction de maire en [[1848]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quell'appellation désignait le chef de l'ensemb-le des [[corporations de métiers]] de [[Paris]] avant la création de la fonction de préfet de la [[Seine]] en [[1800]] ? <!-- cm003 archivée 2026-11-23 -->

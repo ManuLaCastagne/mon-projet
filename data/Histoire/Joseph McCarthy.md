@@ -46,7 +46,3 @@ Il est devenu célèbre après avoir proclamé en 1950 qu'il détenait une liste
 Un fait étonnant est que, malgré sa renommée pour avoir mis en place l'hystérie anti-communiste, [[Joseph McCarthy]] a lui-même été élu sénateur en 1946 grâce à une stratégie controversée de surenchère de mensonges et de propagande.
 
 Il est mort en 1957, après que le Sénat des États-Unis eut officiellement condamné ses méthodes en 1954, détruisant ainsi sa carrière politique.
-
-###### Archives questions
-
-Quel sénateur américain du [[Wisconsin]] a conduit une chasse aux sorcières contre des prétendus communistes dans les années 1950, période connue sous le nom de [[McCarthysme]] ? <!-- cm003 remplacée 2026-11-23 -->

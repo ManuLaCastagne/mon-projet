@@ -35,7 +35,3 @@ Pendant quel conflit [[Pablo Picasso]] peint-il « Guernica », en 1937, après 
 ###### Description
 
 La [[Guerre civile espagnole]] s'est déroulée de 1936 à 1939, opposant les forces nationalistes dirigées par le général [[Francisco Franco]] aux républicains, dans un contexte de tensions politiques intenses. [[Madrid]] a été une des principales scènes de conflit, subissant un long siège de la part des troupes franquistes. Fait étonnant, l'un des aspects peu connus de cette guerre est l'importante contribution des [[Brigades internationales|Brigades Internationales]] comptant des volontaires étrangers, avec environ 40 000 personnes venant de plus de 50 pays entre 1936 et 1938. De plus, la légion [[Condor]], unité militaire envoyée par l'Allemagne nazie, a testé certaines tactiques et technologies militaires qui seront utilisées plus tard pendant la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Pendant quel épisode tumultueux de l'histoire espagnole, ayant lieu de [[1936]] à [[1939]], des artistes tels que [[Pablo Picasso]] ont exprimé leur indignation à travers des œuvres comme “[Guernica](⟦Guernica⟧)”, dénonçant les horreurs du bombardement de la ville éponyme ? <!-- cm003 remplacée 2026-11-23 -->

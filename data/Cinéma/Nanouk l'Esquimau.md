@@ -44,14 +44,6 @@ Quel film de [[Robert Flaherty]] est financé par l'entreprise française de fou
 
 [[Nanouk l'Esquimau]] est un film documentaire réalisé par [[Robert Flaherty]] et sorti en 1922. Il est souvent considéré comme l'un des premiers longs métrages documentaires de l'histoire du cinéma, dépeignant la vie quotidienne des [[Inuits]] du nord du [[Canada]]. Flaherty a vécu avec les Inuits pendant plusieurs années pour réaliser ce film, qui montre les techniques de chasse, de pêche et de survie dans l'Arctique. Bien qu'il ait été critiqué pour certaines reconstitutions scénarisées, [[Nanouk l'Esquimau]] reste une référence incontournable dans le domaine du cinéma documentaire.
 
-###### Archives questions
-
-Quel film documentaire muet, sorti en 1922, est souvent considéré comme l'un des premiers grands documentaires du cinéma, mettant en scène la vie d'un Inuit et sa famille ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage, réalisé par [[Robert Flaherty]], a été tourné dans la région de la [[baie d'Hudson]] et a inspiré d'innombrables cinéastes en mélangeant réalité et mise en scène pour raconter le quotidien des peuples arctiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a été produit par la [[Revillon Frères]], une entreprise de fourrures française, contribuant à la promotion mondiale des cultures inuites sous une approche cinématographique inédite lors de sa sortie ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives en-tête
 
 pays : France <!-- cm078 corrigée 2026-12-26 : documentaire américain de Robert Flaherty, sorti aux États-Unis ; la France n'est que coproductrice par Révillon Frères (Wikipédia FR « Nanouk l'Esquimau ») -->

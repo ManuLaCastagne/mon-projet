@@ -45,11 +45,3 @@ Cet opus conceptuel raconte l'histoire fictive de [[Pink]], un personnage centra
 Un fait étonnant : la tournée de l'album en [[1980-1981]] fut l'une des plus ambitieuses de l'époque, nécessitant près de 100 tonnes d'équipement scénique ; lors de ces concerts, un véritable mur était érigé sur scène pendant la performance. 
 
 L’album a non seulement influencé la production musicale et scénique, mais il détient également un record en étant l'un des albums doubles les plus vendus de tous les temps.
-
-###### Archives questions
-
-Quelle chanson emblématique figurant sur l'album [[The Wall]], lancée en 1979, critique le système éducatif et est connue pour son refrain "We don't need no education"? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel album de [[Pink Floyd]], sorti en 1979, retrouve-t-on le concept de l'isolement et l'aliénation, symbolisé par un mur métaphorique construit par le protagoniste? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film musical, réalisé par [[Alan Parker]] en 1982, est une adaptation du double album conceptuel de [[Pink Floyd]], explorant les thèmes de la guerre, de l'oppression et de la folie mentale? <!-- cm003 remplacée 2026-11-23 -->

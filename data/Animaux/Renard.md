@@ -38,7 +38,3 @@ Fait étonnant, le [[Renard polaire]] possède une exceptionnelle résistance au
 Un autre membre emblématique est le [[Renard roux]], qui est l'espèce de renard la plus répandue au monde, présente sur quatre continents, et qui a même été introduite par l'homme en [[Australie]] dans les années 1800 pour la chasse. 
 
 En 2006, il a été découvert que le [[Renard fennec]], célèbre pour ses grandes oreilles, utilise ces dernières pour dissiper la chaleur dans le désert, démontrant ainsi une adaptation thermique remarquable dans les zones arides.
-
-###### Archives questions
-
-Quel animal est capable de faire face à un [[champ magnétique terrestre]] pour chasser efficacement ses proies, une capacité unique découverte en [[2009]] ? <!-- cm003 remplacée 2026-11-23 -->

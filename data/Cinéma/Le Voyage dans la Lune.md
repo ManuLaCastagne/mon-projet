@@ -46,9 +46,3 @@ Quel film de [[Georges Méliès]], sorti en 1902, montre un obus s'enfonçant da
 ###### Description
 
 Le film [[Le Voyage dans la Lune]], réalisé par [[Georges Méliès]], est sorti en 1902 et est largement considéré comme le premier film de science-fiction. Inspiré par les romans de [[Jules Verne]] et [[H.G. Wells]], il raconte l'histoire d'un groupe d'astronomes qui voyagent sur la Lune dans une capsule lancée par un canon géant. L'une des scènes les plus emblématiques montre la capsule spatiale atterrissant dans l'œil de la "Lune", personnifiée par un visage humain. Le court-métrage dure environ 14 minutes et est célèbre pour ses effets spéciaux innovants et son approche pionnière du cinéma narratif d'époque.
-
-###### Archives questions
-
-Quel court-métrage muet utilise un mélange innovant d'effets spéciaux comme la double exposition et la surimpression pour montrer un voyage fantastique vers la [[Lune]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1902, une image emblématique montre-t-elle une capsule spatiale frappant l'œil de la [[Lune]], soulignant son importance historique et esthétique ? <!-- cm003 remplacée 2026-11-23 -->

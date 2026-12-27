@@ -50,9 +50,3 @@ Situé dans un sanatorium des [[Alpes suisses]], le livre explore des thèmes ph
 Un fait étonnant est que [[Thomas Mann]] avait initialement conçu ce roman comme une nouvelle humoristique, mais le projet s'est transformé en une œuvre complexe de plus de 700 pages.
 
 Le livre a été un tel succès qu'il a remporté le [[Prix Nobel de littérature]] en 1929, un événement marquant dans la carrière de [[Thomas Mann]] et dans l'histoire de la littérature mondiale.
-
-###### Archives questions
-
-Quel célèbre roman du début du [[XXe siècle]] se déroule principalement dans un établissement de cure, communément appelé la [[Berghof]], et est considéré comme une œuvre majeure sur les bouleversements politiques et sociaux précédant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[littérature]] allemande, récompensé par le [[Prix Nobel de littérature]] en 1929, explore les thèmes du temps, de la maladie et de la société européenne à travers le séjour prolongé d'un ingénieur dans un sanatorium ? <!-- cm003 remplacée 2026-11-23 -->

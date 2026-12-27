@@ -47,9 +47,3 @@ Le long-métrage est une adaptation de la pièce de théâtre éponyme de [[Pier
 L'histoire se déroule en 1977 et suit le personnage de [[Suzanne Pujol]], interprétée par [[Catherine Deneuve]], une femme au foyer qui prend les rênes de l'usine de parapluies de son mari, joué par [[Fabrice Luchini]], après que ce dernier soit tombé malade. 
 
 Le film est notable pour ses clins d'œil au style des années 1970 et pour son casting impressionnant comprenant également [[Gérard Depardieu]] et [[Karin Viard]].
-
-###### Archives questions
-
-Dans quel film de 2010 [[Fabrice Luchini]] joue-t-il aux côtés de [[Catherine Deneuve]] et de [[Gérard Depardieu]] dans une comédie se déroulant dans le contexte politique et social de la France des années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, inspiré d'une pièce de théâtre de [[Pierre Barillet]] et [[Jean-Pierre Grédy]], a été adapté par [[François Ozon]] en 2010 et met en avant le thème de l'émancipation féminine ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

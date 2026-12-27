@@ -39,9 +39,3 @@ Elle a fait l'objet d'une quête héroïque menée par [[Jason]] et les [[Argona
 Fait étonnant : il est probable que la Toison d'or soit inspirée de la coutume de l'époque en Colchide, où les chercheurs d'or utilisaient des toisons de mouton pour attraper des particules d'or dans les rivières.
 
 De plus, le terme "toison d'or" est parvenu dans les langues modernes par l'intermédiaire des légendes grecques, qui, selon les historiens, ont influencé des récits identiques à travers les siècles dans diverses cultures du Moyen-Orient et d'Europe.
-
-###### Archives questions
-
-Comment appelle-t-on le bien largement convoité par le roi [[Aiétès]] de [[Colchide]], qui a joué un rôle central dans les aventures de [[Jason]] vers 1400 avant notre ère selon certaines traditions antiques? <!-- cm003 archivée 2026-11-23 -->
-
-Quel était le trésor gardé par un dragon auquel toute une expédition menée par [[Jason]] était dédiée dans le mythe autour de 1300 avant notre ère? <!-- cm003 remplacée 2026-11-23 -->

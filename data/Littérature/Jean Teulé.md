@@ -50,9 +50,3 @@ Avant de se consacrer entièrement à la littérature, il a eu une carrière éc
 Un fait étonnant à propos de [[Jean Teulé]] est qu'il a remporté le [[Grand Prix RTL-Lire]] en 2007 pour son roman «[[Le Montespan]]», un récit flamboyant sur un cocu célèbre de l'histoire de France.
 
 Malgré ses succès littéraires, peu de gens savent qu'il a également joué dans le film culte de [[Les Inconnus]], « [[Les Trois Frères]] », où il fait une brève apparition en 1995.
-
-###### Archives questions
-
-Quel écrivain s'est inspiré de l'histoire vraie de la tueuse en série [[Hélène Jégado]] pour la rédaction de son roman pour la rédaction de son roman "[[Fleur de tonnerre]]", paru en 2013 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français a commencé sa carrière en tant que dessinateur et scénariste de bande dessinée avant de se tourner vers la littérature, écrivant des romans historiques audacieux comme [[Mangez-le si vous voulez]], publié en 2009 ? <!-- cm003 remplacée 2026-11-23 -->

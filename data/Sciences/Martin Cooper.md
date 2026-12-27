@@ -43,7 +43,3 @@ Quel est le nom de l'inventeur américain qui a dirigé l'équipe de recherche c
 [[Martin Cooper]] est un ingénieur américain né à [[Chicago]] en [[1928]], souvent considéré comme le père du téléphone portable. En [[1973]], il a passé le tout premier appel téléphonique depuis un téléphone mobile, un exploit révolutionnaire qui s'est déroulé à [[New York]]. 
 
 Un fait étonnant est que [[Martin Cooper]] a travaillé pour [[Motorola]] pendant 29 ans, période durant laquelle il a supervisé le développement du téléphone mobile DynaTAC, qui pesait presque un kilogramme à ses débuts en 1983. En dehors de sa carrière dans les télécommunications, [[Martin Cooper]] est également titulaire de nombreux brevets et continue à influencer le domaine des technologies mobiles.
-
-###### Archives questions
-
-Qui est crédité de l'invention du premier téléphone cellulaire et a effectué le premier appel public sur un téléphone mobile le 3 avril [[1973]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

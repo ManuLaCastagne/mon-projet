@@ -41,7 +41,3 @@ Louis Forton, le créateur original de cette série emblématique, est né dans 
 Une anecdote étonnante moins connue est que "Les Pieds Nickelés" ont été l'une des premières séries de bandes dessinées à obtenir un véritable succès populaire en France, inspirant d'autres auteurs et accumulant jusqu'à 183 albums publiés sous différents dessinateurs.
 
 Un fait remarquable est que le succès de la série a été tel que même après le décès de Forton en [[1934]], divers artistes ont continué à faire vivre ces personnages jusqu'au 21e siècle, faisant d'eux des icônes intemporelles de la culture française.
-
-###### Archives questions
-
-Quel titre, évoquant des personnages de petits escrocs, a inspiré une expression française décrivant des actions frauduleuses réalisées par des amateurs peu compétents ? <!-- cm003 remplacée 2026-11-23 -->

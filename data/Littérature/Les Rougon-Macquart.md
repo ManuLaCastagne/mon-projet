@@ -46,7 +46,3 @@ La saga commence avec le livre "La Fortune des [[Rougon]]" et se termine par "Le
 Un fait étonnant est que [[Zola]] a conçu son projet littéraire comme une étude naturaliste des conséquences héréditaires et environnementales sur cinq générations, un concept ambitieux et inédit pour l'époque.
 
 En 2021, [[Émile Zola]] et sa série ont marqué l'histoire grâce à la publication d'une carte interactive en ligne, permettant aux lecteurs d'explorer les lieux de l'action des [[Rougon-Macquart]], un exemple marquant de la fusion entre littérature classique et technologie moderne.
-
-###### Archives questions
-
-Quelle œuvre monumentale, qui a commencé avec la publication de [[La Fortune des Rougon]] en 1871, se propose d'étudier les effets de l'hérédité et du milieu social sur une même famille ? <!-- cm003 remplacée 2026-11-23 -->

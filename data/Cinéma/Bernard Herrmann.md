@@ -50,11 +50,3 @@ Né en 1911 à [[New York]], Herrmann a également composé la musique pour des 
 Un fait étonnant à propos de Herrmann est qu'il a été le premier compositeur à utiliser le theremin dans une partition de film, pour [[The Day the Earth Stood Still]] en 1951, contribuant au son science-fiction qui deviendra emblématique. 
 
 Il a travaillé jusqu'à sa mort en 1975, laissant une empreinte indélébile dans l'histoire du cinéma, avec une carrière qui s'est étendue sur plus de quatre décennies.
-
-###### Archives questions
-
-Quel compositeur a créé la bande originale emblématique du film [[Psycho]] réalisé par [[Alfred Hitchcock]] en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a marqué le film [[Taxi Driver]] avec sa dernière partition avant de décéder en 1975, un long métrage dirigé par [[Martin Scorsese]] en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a collaboré avec [[Cinéma/Orson Welles]] pour la musique du film innovateur [[Citizen Kane]] sorti en 1941 ? <!-- cm003 remplacée 2026-11-23 -->

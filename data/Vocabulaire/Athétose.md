@@ -32,7 +32,3 @@ Quel trouble neurologique, décrit par William Hammond en 1871, se distingue de 
 L'athétose est un trouble moteur caractérisé par des mouvements involontaires, lents et continus des membres et du tronc. Il se rapproche de la [[maladie de Huntignton]].
 
 Ce terme a été introduit par le neurologue britannique [[William Richard Gowers]] en 1888, qui a contribué de manière significative à la description clinique des mouvements anormaux. Souvent associée à la paralysie cérébrale, l'athétose peut également résulter de lésions au niveau du [[noyau caudé]] ou du [[putamen]]. L'introduction de traitements comme la [[lévodopa]] et diverses approches de rééducation physique ont permis d'améliorer la qualité de vie des personnes atteintes par cette condition.
-
-###### Archives questions
-
-Comment appelle-t-on la condition neurologique décrite pour la première fois par [[William Gowers]], impliquant des mouvements incontrôlés et se distinguant de la [[chorée]] par son caractère moins brusque et plus ondulant ? <!-- cm003 remplacée 2026-11-23 -->

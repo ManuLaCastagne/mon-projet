@@ -43,11 +43,3 @@ Un des faits les plus étonnants est que la version néerlandaise, créée par [
 En France, le succès de l'émission a propulsé des artistes comme [[Kendji Girac]] et [[Louane]] sur le devant de la scène, mélangeant talents bruts et stars établies en tant que coachs.
 
 L'émission a établi un record impressionnant avec plus de [[100]] millions de téléspectateurs cumulés à travers le monde en moins de cinq ans, rendant [[The Voice]] incontournable dans l'univers des shows musicaux.
-
-###### Archives questions
-
-Quel programme télévisé, connu pour avoir révélé des talents comme [[Slimane]] et [[Kendji Girac]], a vu [[Zazie]] et [[Mika]] siéger en tant que coachs dès 2015 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission à succès, importée des Pays-Bas et diffusée pour la première fois en France en 2012, est célèbre pour la devise « La plus belle voix » et a souvent changé de jury au fil des saisons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel télé-crochet français, lancé en 2012, a popularisé le concept de "fauteuils retournés" pendant les auditions à l'aveugle et a contribué à relancer la carrière de [[Florent Pagny]] ? <!-- cm003 remplacée 2026-11-23 -->

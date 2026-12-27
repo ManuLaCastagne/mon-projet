@@ -39,7 +39,3 @@ Il fut chargé par la déesse [[Héra]] de surveiller la nymphe [[Io]], que [[Ze
 Un fait étonnant et peu connu à propos d'[[Argus]] est que, malgré sa multitude d'yeux, tous avaient la capacité de dormir par alternance, permettant à [[Argus]] de rester perpétuellement alerte, un détail souvent négligé dans les récits mythologiques. 
 
 Après la mort d'[[Argus]], ses nombreux yeux furent placés sur la queue du paon, animal sacré pour [[Héra]], symbolisant ainsi la vigilance éternelle.
-
-###### Archives questions
-
-Quel héros de la mythologie, également connu pour ses nombreux yeux et sa vigilance sans faille, apparaît dans des récits antiques consacrés à [[Zeus]] et [[Héra]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,11 +46,3 @@ Cette peinture est célèbre pour son détail saisissant et l'inclusion d'une an
 Les deux personnages représentés sont [[Jean de Dinteville]], ambassadeur français à la cour d'[[Angleterre]], et [[Georges de Selve]], évêque de [[Lavaur]], qui aurait visité [[Londres]] en tant qu'ambassadeur. 
 
 Un fait étonnant est que ce tableau ne fut largement exposé au public qu'à partir de 1890 après être resté dans l'oubli pendant des siècles, augmentant son aura de mystère et son importance dans l'histoire de l'art.
-
-###### Archives questions
-
-Dans quelle œuvre du [[XVIe siècle]], se trouvent deux ambassadeurs français accompagnés d'objets scientifiques et artistiques illustrant les connaissances de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du célèbre tableau réalisé par [[Hans Holbein le Jeune]] en 1533, connu pour son anamorphose représentant un crâne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du tableau de [[Hans Holbein le Jeune]] exposé à la [[National Gallery]] de [[Londres]] qui incorpore un exemple intrigant de perspective anamorphique ? <!-- cm003 remplacée 2026-11-23 -->

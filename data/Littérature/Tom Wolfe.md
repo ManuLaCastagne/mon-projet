@@ -47,11 +47,3 @@ Quel écrivain américain à l'allure excentrique, costume blanc et chapeau à l
 Un fait peu connu est que [[Tom Wolfe]] est l'inventeur de l'expression "The Me Decade" en 1976, un terme qui décrivait l'individualisme et le narcissisme de l'époque des années 1970, ce qui peut en faire une question piège dans un quiz sur les expressions populaires.
 
 Passionné par l'apparence vestimentaire, [[Wolfe]] était célèbre pour ses costumes blancs, ce qui en a fait une figure facilement reconnaissable lors de ses apparitions publiques et littéraires.
-
-###### Archives questions
-
-[[Quel]] auteur est connu pour avoir écrit son roman emblématique [[The Bonfire of the Vanities]] en 1987, qui critique la [[haute société new-yorkaise]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel]] journaliste et écrivain est célèbre pour son style vestimentaire distinctif, incluant un costume blanc, et a co-fondé le mouvement littéraire du [[Nouveau journalisme]] dans les [[années 1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel]] écrivain a popularisé l'expression [[The Me Decade]], qui décrit l'individualisme de [[l'Amérique]] des [[années 1970]] ? <!-- cm003 archivée 2026-11-23 -->

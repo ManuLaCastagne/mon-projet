@@ -51,9 +51,3 @@ Bien qu'il soit surtout connu comme un poète symboliste, il a soumis en 1869 un
 Un fait étonnant est qu'il a aussi imaginé une méthode, appelée "paléophone", visant à communiquer avec des martiens à l'aide de miroirs géants, montrant ainsi son intérêt pour les sciences et l'exploration spatiale bien avant l'ère moderne. 
 
 Enfin, [[Charles Cros]] s'est éteint en 1888, laissant derrière lui une œuvre poétique marquée par des recueils comme "Le Coffret de Santal", tout en étant reconnu à titre posthume pour ses contributions dans les domaines scientifiques et littéraires.
-
-###### Archives questions
-
-Quel poète français a proposé en 1869 le premier procédé de photographie en couleurs, avant même les célèbres frères [[lumière]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'inventeur et écrivain dont le nom est associé, en 1877, à un précurseur du [[phonoautographe]], un ancêtre du gramophone ? <!-- cm003 remplacée 2026-11-23 -->

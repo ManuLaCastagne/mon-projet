@@ -43,11 +43,3 @@ Ce titre est notamment célèbre pour être resté classé dans le Top 50 pendan
 Un fait étonnant à propos de [[Voyage voyage]] est qu'il a atteint la première place des classements dans plusieurs pays européens, mais n'a jamais décroché la première place des charts en France, où il a culminé en deuxième position. 
 
 Bien qu'elle soit souvent associée aux années 1980, [[Voyage voyage]] a connu un regain de popularité grâce à des reprises et utilisations dans diverses émissions et films, confirmant son statut intemporel.
-
-###### Archives questions
-
-Quelle chanson emblématique de la période [[synthpop]] des années 80 a été notamment produite par [[Jean-Michel Rivat]] et coécrite par [[Dominique Dubois]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre du tube de [[Desireless]] sorti en 1986 est resté numéro un des ventes pendant plusieurs semaines dans de nombreux pays européens ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment s'appelle la chanson qui est devenue un hymne des années 1980, popularisant son interprète [[Claudie Fritsch-Mentrop]] sous son nom de scène ? <!-- cm003 remplacée 2026-11-23 -->

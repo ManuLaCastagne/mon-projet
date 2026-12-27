@@ -44,11 +44,3 @@ L'œuvre explore les thèmes de la haine, de la rancœur et de la rédemption à
 Fait peu connu, le roman a été adapté au cinéma en 1981 par le réalisateur [[Pierre Cardinal]], mais cette version reste relativement obscure et peu de gens connaissent son existence. 
 
 Ce livre est considéré comme l'une des œuvres majeures de [[François Mauriac]], et en 1952, il reçoit le prix [[Nobel]] de littérature, consolidant dès lors son statut d'auteur incontournable du XXe siècle.
-
-###### Archives questions
-
-Quel roman publié en 1932 par l'auteur français [[François Mauriac]] explore les tensions familiales à travers les pensées amères d'un vieil homme qui redoute la mort et surnomme sa famille "les [[Noeuds de vipères]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre de [[literature française]] un personnage nommé [[Louis]], avocat retiré, exprime-t-il son ressentiment envers sa famille dans une lettre-testament, imaginée par [[François Mauriac]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, considéré comme un des chefs-d'œuvre de [[François Mauriac]], a pour intrigue principale la rancœur d'un homme envers sa famille, œuvre qui a valu à son auteur le [[Grand Prix du roman de l'Académie française]] en 1933 ? <!-- cm003 archivée 2026-11-23 -->

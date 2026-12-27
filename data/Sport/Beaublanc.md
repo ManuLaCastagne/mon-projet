@@ -41,9 +41,3 @@ Construit initialement pour l'athlétisme, il s'est rapidement imposé comme un 
 Fait étonnant, [[Beaublanc]] a accueilli en 1982 une rencontre mémorable contre l'équipe NBA des [[Washington Bullets]], marquant l'une des rares visites de franchises américaines en France à cette époque. 
 
 Avec une capacité de 5 565 places depuis une rénovation en 1997, le complexe joue un rôle central dans la vie sportive et événementielle de la région.
-
-###### Archives questions
-
-Quel célèbre stade de [[Limoges]] a accueilli, en 1999, la première finale de la [[Coupe de France de basket-ball]] jouée en dehors de Paris, opposant [[CSP Limoges]] à [[Elan Béarnais Pau-Lacq-Orthez]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel stade [[Michel Sardou]] a donné un concert historique en 1983, marquant l'un des rares événements musicaux organisés en dehors des matchs de basket à [[Limoges]] ? <!-- cm003 remplacée 2026-11-23 -->

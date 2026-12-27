@@ -45,9 +45,3 @@ Ce conte se déroule dans un cadre provençal, avec le Père [[Gontran]] le pers
 Un fait surprenant à propos de cette œuvre est que [[Alphonse Daudet]] se serait inspiré d'une véritable tradition provençale pour concevoir le festin qui captive tant son personnage principal. 
 
 Bien que moins connue que d'autres œuvres d'[[Alphonse Daudet]], cette nouvelle a gagné une place de choix dans le patrimoine littéraire français, faisant même l'objet d'adaptations théâtrales et télévisées au fil des années.
-
-###### Archives questions
-
-Dans quel conte de [[Alphonse Daudet]], publié en 1875, un festin de Noël impromptu perturbe la célébration des messes et mène à une conséquence tragique pour le personnage principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre où un curé est distrait par les mets succulents préparés par son sacristain [[Garrigou]], entraînant un dénouement inattendu ? <!-- cm003 remplacée 2026-11-23 -->

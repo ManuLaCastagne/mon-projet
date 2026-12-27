@@ -39,7 +39,3 @@ Elle est implantée dans une région où se croisent la culture viticole et l'hi
 Un fait étonnant à propos de [[Thury]] est qu'elle abrite le [[Menhir de Pierre-Fiche]], qui mesure près de quatre mètres de haut, et qui est le témoin d'une présence humaine datant de la période néolithique, soit environ 3000 ans avant notre ère. 
 
 La commune faisait partie de l'ancien duché de [[Bourgogne]], et, au 19ème siècle, elle est devenue un important carrefour agricole, marquant le développement rural de cette région aux alentours de l'année 1850.
-
-###### Archives questions
-
-Quel village de la région [[Bourgogne-Franche-Comté]] abrite un écomusée autour de l'ancienne mine de [[charbon de Blanzy]] ayant cessé ses activités en [[1877]] et est habité par les Thurycois ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

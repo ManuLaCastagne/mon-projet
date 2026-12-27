@@ -43,9 +43,3 @@ Quelle ville abrite le [[Panthéon (Rome)|Panthéon]], reconstruit sous [[Hadrie
 ###### Description
 
 La fondation de Rome remonte à [[-753]] avant notre ère, selon la légende de [[Romulus]] et [[Rémus]], les deux frères élevés par une louve. Initialement un modeste village sur la colline du [[Palatin]], Rome est devenue le centre de l'immense [[Empire romain]], qui a atteint son apogée en [[117]] sous l'empereur [[Trajan]]. Sous le règne de [[Jules César]], déclaré dictateur à vie en [[44]] avant J.-C., et de son successeur [[Auguste]], qui fut le premier empereur de Rome en [[27]] avant J.-C., la ville a connu des transformations architecturales majeures. Le célèbre monument du [[Colisée]], inauguré en [[80]] sous l'empereur [[Titus]], témoigne de la grandeur culturelle et du dynamisme social de l'époque romaine.
-
-###### Archives questions
-
-Quelle ville abrite le bâtiment du [[Panthéon]], achevé sous l'empereur [[Hadrien]] en [[126 ap. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville accueille chaque année la compétition de [[course de chevaux]] [[derby de Piazza di Siena]] depuis 1922 ? <!-- cm003 remplacée 2026-11-23 -->

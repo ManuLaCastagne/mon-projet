@@ -51,7 +51,3 @@ Il a représenté la France au [[Concours Eurovision de la chanson]] en 2008 ave
 En 2014, son album « [[L'Aventura]] » a été acclamé pour sa tentative audacieuse de recréer une enfance idéalisée dans un [[Brésil]] imaginaire, illustrant son penchant pour le conceptuel et le rêve. 
 
 Fait surprenant, en 2001, son premier album « [[L'Incroyable Vérité]] » a été enregistré dans son appartement avec peu de moyens, démontrant sa capacité à allier créativité et production indépendante, un détail souvent méconnu qui démontre son ingéniosité musicale.
-
-###### Archives questions
-
-Quel chanteur a sorti l'album intitulé "L'Aventura" en 2014, inspiré par le mouvement [[tropicalisme]] brésilien ? <!-- cm003 remplacée 2026-11-23 -->

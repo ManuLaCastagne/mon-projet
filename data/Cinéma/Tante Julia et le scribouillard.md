@@ -39,9 +39,3 @@ Dans quel film de 1990 [[Barbara Hershey]] joue-t-elle aux côtés de [[Patricia
 ###### Description
 
 « [[Tante Julia et le scribouillard]] » est une adaptation cinématographique du roman de [[Mario Vargas Llosa]], réalisée par [[Jon Amiel]] en 1990. Le film, intitulé en anglais « [[Tune in Tomorrow...]] », met en vedette [[Barbara Hershey]] dans le rôle de [[Tante Julia]] et [[Peter Falk]] dans celui du scribouillard excentrique. L'intrigue se déroule dans les années 1950 à [[La Nouvelle-Orléans]], un choix de lieu qui diffère de l’original situé à [[Lima]], ajoutant une touche unique à l’adaptation. En 1991, le film a été nominé aux [[Prix WGA]] dans la catégorie Meilleur scénario adapté, soulignant le travail d'écriture effectué par [[William Boyd]].
-
-###### Archives questions
-
-Quel long métrage, sorti en 1990, est une adaptation du roman de [[Mario Vargas Llosa]] qui raconte l'histoire d'amour complexe entre un jeune écrivain et sa tante par alliance ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du film dans lequel [[Keanu Reeves]] joue le rôle d'un aspirant écrivain tombant amoureux de la tante de son patron dans une comédie dramatique de 1990 ? <!-- cm003 remplacée 2026-11-23 -->

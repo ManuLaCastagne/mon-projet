@@ -51,9 +51,3 @@ Il est surtout célèbre pour avoir conçu le [[Christ Rédempteur]] de [[Rio de
 Un fait étonnant et peu connu sur [[Paul Landowski]] est qu'il a produit plus de 35 sculptures pour des monuments commémoratifs dédiés aux soldats de la [[Première Guerre mondiale]], dont le prestigieux monument de la [[Butte de Chalmont]] inauguré en 1938.
 
 En outre, il a également été directeur de l'[[Académie de France à Rome]] de 1933 à 1937, soulignant son influence dans le domaine des arts académiques.
-
-###### Archives questions
-
-Quel sculpteur a réalisé le [[Monument aux morts]] de [[Médée]] en [[Algérie]], inauguré en 1927 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a remporté le [[Prix de Rome]] en 1900 dans la catégorie de la sculpture, lui ouvrant les portes des [[Villa Médicis]] ? <!-- cm003 remplacée 2026-11-23 -->

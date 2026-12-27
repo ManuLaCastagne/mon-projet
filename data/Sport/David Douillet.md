@@ -46,7 +46,3 @@ Fait étonnant, il est le seul Français à avoir remporté deux médailles d'or
 En dehors des tatamis, [[David Douillet]] a aussi été député, confirmant sa popularité au-delà de sa carrière sportive, ce qui en fait une personnalité multifacette. 
 
 Un autre fait remarquable est que, jusqu'à ce jour, il détient le record de l'athlète français le plus titré en championnats du monde de judo avec quatre médailles d'or obtenues en 1993, 1995, 1997 et 1999.
-
-###### Archives questions
-
-Qui a été élu député de la [[Deuxième circonscription des Yvelines]] en [[2012]] après sa carrière sportive? <!-- cm003 archivée 2026-11-23 -->

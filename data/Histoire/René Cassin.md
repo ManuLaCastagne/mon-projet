@@ -46,7 +46,3 @@ Membre actif du comité de rédaction de la [[Déclaration universelle des droit
 Un fait étonnant est que Cassin a été victime d'un accident de voiture en [[1917]] qui lui a laissé des séquelles tout au long de sa vie, mais cela n'a pas entravé sa détermination à œuvrer pour la paix mondiale. 
 
 En [[1959]], il a également été élu premier président de la Cour européenne des droits de l'homme, consolidant son influence sur la protection juridique des droits fondamentaux.
-
-###### Archives questions
-
-Quelle figure historique française a été membre du Conseil d'État et a joué un rôle clé dans le Conseil de [[Sécurité des Nations Unies]] de [[1946]] à [[1968]] ? <!-- cm003 archivée 2026-11-23 -->

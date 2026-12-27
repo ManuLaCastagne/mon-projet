@@ -52,14 +52,6 @@ Entre la version de 1941 et la version définitive de 1944, Camus donne plus de 
 
 La pièce se termine sur la réplique de Caligula poignardé à mort : « Je suis encore vivant ! ». À Paris, elle révèle [[Gérard Philipe]] au [[théâtre Hébertot]] en septembre 1945.
 
-###### Archives questions
-
-Dans quelle pièce de [[Albert Camus]], publiée en 1944, le tyran [[Caligula]] incarne-t-il des thèmes de l'absurde et de la folie du pouvoir ? <!-- score: 6 --> <!-- cm034 corrigée 2026-11-25 -->
-
-Quel empereur romain, connu pour sa cruauté, est le personnage principal d'une œuvre traitant des limites de la liberté humaine écrite par [[Albert Camus]] en 1944 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle figure historique, sujet d'une analyse approfondie par [[Albert Camus]] dans une pièce de 1944, est utilisée comme symbole de la tyrannie et de la figure absurde ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Caligula]], aussi connu sous le nom de [[Gaius Julius Caesar Augustus Germanicus]], fut le troisième empereur romain, régnant de l'an 37 à l'an 41 après J.-C. <!-- cm034 corrigée 2026-11-25 -->

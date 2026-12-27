@@ -35,9 +35,3 @@ Quel médecin français a cofondé en 1631 la première gazette officielle de l'
 [[Théophraste Renaudot]] est une figure marquante de l'histoire française, souvent reconnu comme le père du journalisme moderne en France. En 1631, il fonde la [[Gazette de France]], le premier hebdomadaire publié régulièrement dans le pays, marquant ainsi un tournant dans la diffusion de l'information. Un fait étonnant est qu'il a également ouvert en 1633 le "Bureau d'Adresse", considéré comme la première agence de publicité au monde, qui proposait également des services d'emploi et de petites annonces.
 
 De plus, [[Renaudot]] était un médecin et philanthrope engagé, initiant des consultations médicales gratuites pour les pauvres en 1612, ce qui était révolutionnaire pour son époque.
-
-###### Archives questions
-
-Quel fondateur de bureau de vente pour les produits des pauvres en 1612 est aussi connu pour son engagement envers les plus démunis à [[Loudun]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme a créé en 1635 l'objet servant de récompense pour le prestigieux prix littéraire français qui porte son nom aujourd'hui, un an avant sa mort ? <!-- cm003 archivée 2026-11-23 -->

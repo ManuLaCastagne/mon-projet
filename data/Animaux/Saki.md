@@ -32,11 +32,3 @@ Il évolue principalement dans les forêts tropicales humides du nord de l'[[Am�
 Dans certaines cultures locales, le saki est associé à des récits mythologiques où il est souvent perçu comme un protecteur de la forêt, symbolisant la sagesse et la vigilance.
 
 Un fait étonnant : les sakis ont une capacité impressionnante à parcourir de longues distances entre les arbres grâce à leurs puissantes pattes arrières et leurs queues, faisant d'eux d'excellents acrobates dans leur habitat naturel.
-
-###### Archives questions
-
-Quel genre de primate sud-américain a été découvert pour la première fois par le naturaliste français [[Alexander von Humboldt]] en [[1812]], connu pour son pelage épais et ses longs poils sur la queue? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mammifère arboricole, découvert principalement dans les forêts tropicales d'[[Amazonie]] et de [[Guyane]], est célèbre pour ses vocalisations puissantes et sa capacité inhabituelle à se suspendre dans les arbres? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom du primate qui a été étudié par le primatologue américain [[Russell Mittermeier]] au début des années [[1980]], notamment reconnu pour ses variations de couleurs et de tailles au sein de son espèce? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

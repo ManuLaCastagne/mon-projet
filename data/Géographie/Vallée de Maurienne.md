@@ -46,9 +46,3 @@ Elle est traversée par l'[[Arc]], une rivière qui prend sa source au col de l'
 Un fait étonnant peu connu est que la [[Vallée de Maurienne]] abrite le [[Tunnel ferroviaire du Mont-Cenis]], qui était le plus long tunnel ferroviaire du monde lors de son ouverture en 1871, avec une longueur de 13,6 kilomètres.  
 
 Cette vallée est également connue pour ses stations de ski renommées, comme [[Valfréjus]] et [[Bonneval-sur-Arc]], offrant des paysages enneigés spectaculaires et des terrains variés pour les amateurs de sports d'hiver.
-
-###### Archives questions
-
-Quelle région française a accueilli les premiers Jeux olympiques d'hiver en 1924, bien que les compétitions de bob aient eu lieu dans un autre endroit à cause du manque de neige ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel lieu, traversé par la rivière [[Arc]], abrite une ancienne route commerciale utilisée par [[Napoléon Bonaparte]] lors de sa campagne d'Italie en 1796 ? <!-- cm003 remplacée 2026-11-23 -->

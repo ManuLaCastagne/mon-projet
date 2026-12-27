@@ -46,7 +46,3 @@ Quel pape, premier non-Italien depuis 455 ans, est retourné dans sa Pologne nat
 En 1981, il a survécu à une tentative d'assassinat sur la place [[Saint-Pierre]] à [[Rome]], où il a été gravement blessé par balles. 
 
 Fait surprenant, il détenait également le record du pape ayant effectué le plus de voyages à l'étranger, ayant visité 129 pays durant son pontificat.
-
-###### Archives questions
-
-Qui a été le premier pape à visiter la [[Pologne]] après 455 ans, marquant son retour dans son pays natal en 1979 lors de son premier voyage apostolique en tant que souverain pontife? <!-- cm003 remplacée 2026-11-23 -->

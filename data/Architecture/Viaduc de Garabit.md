@@ -47,9 +47,3 @@ Le [[Viaduc de Garabit]], une prouesse d'ingénierie, a été construit par [[Gu
 Un fait étonnant est que la teinte rouge initiale du viaduc, choisie par Eiffel, était censée le rendre visible même par mauvais temps, une décision esthétique audacieuse pour l'époque. 
 
 Aujourd'hui, le viaduc est non seulement un monument historique classé depuis 2017, mais il continue également d'impressionner par son arche principale de 165 mètres, qui s'élève à 122 mètres au-dessus de la rivière.
-
-###### Archives questions
-
-Quel viaduc, situé dans le [[Cantal]], est considéré comme une prouesse d'ingénierie de la fin du [[XIXe siècle]] avec une longueur totale de 564 mètres ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pont métallique, achevé en 1884, traverse la [[Truyère]] et fut l'une des constructions les plus audacieuses de son temps ? <!-- cm003 remplacée 2026-11-23 -->

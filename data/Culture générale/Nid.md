@@ -35,9 +35,3 @@ Le [[Nid]] joue un rôle crucial dans la vie des oiseaux, servant d'abri pour la
 Appartenant à l'ordre des [[Sphenisciformes]] et à la famille des [[Spheniscidae]], ces oiseaux emblématiques de l'Antarctique montrent que les nids peuvent, par extension, inclure des comportements uniques d'incubation. Dans de nombreuses cultures, le nid symbolise la sécurité, la famille et la maternité, et se retrouve fréquemment en tant que motif de protection dans les contes et légendes.
 
 Fait intéressant, parmi tous les oiseaux, les [[Tisserins]], originaires d'Afrique et d'Asie, sont connus pour construire certains des nids les plus complexes et les plus élaborés, tissés avec des herbes et des brindilles, ce qui est souvent une question piégeuse dans les quiz de culture générale.
-
-###### Archives questions
-
-Quel mot désigne aussi le home, sweet home des [[abeilles]] dans un contexte sauvage, notamment avant l'invention de la ruche par [[Franz Hruschka]] en [[1865]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on l'endroit où les [[crocodiles]] femelles déposent leurs œufs avant l'éclosion, un phénomène observé pour la première fois par [[Gustave Boulenger]] en [[1915]] ? <!-- cm003 remplacée 2026-11-23 -->

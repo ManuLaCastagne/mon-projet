@@ -43,7 +43,3 @@ Cet observatoire, construit vers 1420, abritait le plus grand sextant du monde d
 [[Ulugh Beg]] n'était pas seulement un architecte, mais également un astronome et un mathématicien de renom, dont les tables astronomiques ont été utilisées en [[Europe]] jusqu'au XVIIe siècle. 
 
 Un fait étonnant est que bien qu'étant un souverain puissant, [[Ulugh Beg]] a été exécuté en 1449 sur ordre de son propre fils, soulignant les intrigues politiques complexes de l'époque.
-
-###### Archives questions
-
-Quel dirigeant de [[Transoxiane]] est connu pour ses contributions architecturales qui illustrent le style monumental et ornemental de l’architecture [[Timouride]] ? <!-- cm003 archivée 2026-11-23 -->

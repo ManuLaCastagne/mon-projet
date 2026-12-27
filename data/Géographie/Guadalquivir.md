@@ -52,9 +52,3 @@ Il prend sa source à [[Cañada de las Fuentes]], près de [[Quesada]] dans les 
 Fait remarquable, le Guadalquivir est navigable jusqu'à [[Séville]], faisant de cette ville le seul port fluvial important d'Espagne, une caractéristique exploitée dès l'[[Époque Romaine]], notamment en 206 avant J.C., sous l'Empire de [[César Auguste]]. 
 
 De manière surprenante, le Guadalquivir est le seul fleuve en Andalousie assez profond pour avoir accueilli des galions du [[Nouvel Âge des Grandes Découvertes]], notamment lors des départs vers le [[Nouveau Monde]].
-
-###### Archives questions
-
-Quel est le nom du fleuve espagnol qui a été mentionné dans les récits de voyage des explorateurs lors d'expéditions maritimes au cours du XVIe siècle, témoignant de l'activité marchande à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle voie navigable, essentielle pour l'[[Andalousie]], est associée historiquement à la ville romaine d'[[Italica]], traversant la région depuis l'Antiquité ? <!-- cm003 remplacée 2026-11-23 -->

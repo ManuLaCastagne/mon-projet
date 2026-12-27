@@ -44,11 +44,3 @@ Elle est composée de quatre tours en forme de livre ouvert, symbolisant les qua
 Un fait peu connu est que la [[BnF]] dispose de l'une des plus grandes réserves de documents patrimoniaux au monde, avec environ 40 millions de pièces, y compris des manuscrits rares et des éditions uniques. 
 
 Un record surprenant attribué à la [[Bibliothèque nationale de France]] est qu'elle a commencé à numériser ses collections dès 1992, bien avant l'inauguration même du site actuel, ce qui en fait un pionnier dans la numérisation du patrimoine culturel.
-
-###### Archives questions
-
-Quel bâtiment, achevé en 1995, a été conçu par l'architecte [[Dominique Perrault]] à [[Paris]] sur les bords de la [[Seine]] pour abriter une collection nationale de documents ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu emblématique, contenant plus de quinze millions de livres et documents, est constitué de quatre tours en forme de livre ouvert et est souvent surnommé les '[[tours de verre]]' ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle institution française, établie dès 1537 par ordonnance de [[François Ier]], a radicalement changé de visage dans les années 1990 avec la construction d'un site moderne sur le [[quai François Mauriac]] ? <!-- cm003 remplacée 2026-11-23 -->

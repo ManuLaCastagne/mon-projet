@@ -45,11 +45,3 @@ Le film met en scène [[Marion Cotillard]], dans le rôle de [[Stéphanie]], une
 Dans un registre saisissant entre drame et romance, il aborde des thèmes intenses tels que la résilience et la rédemption. 
 
 Un fait étonnant est que [[De rouille et d'os]] a été projeté en compétition officielle pour la [[Palme d'or]] au [[Festival de Cannes]] 2012, mais il a également atteint un record en étant l'un des rares films à être simultanément en compétition à Cannes et au [[London Film Festival]] la même année.
-
-###### Archives questions
-
-Quel film met en vedette [[Marion Cotillard]] et [[Matthias Schoenaerts]] et a été nominé pour la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 2012 réalisé par [[Jacques Audiard]] raconte l'histoire d'une dresseuse d'orques victime d'un accident et d'un vétéran de la boxe thaïlandaise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel drame français est inspiré d'un recueil de nouvelles éponyme de [[Craig Davidson]] et explore la relation entre un homme et une femme marquée par un événement tragique ? <!-- cm003 remplacée 2026-11-23 -->

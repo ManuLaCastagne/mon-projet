@@ -51,9 +51,3 @@ Ce film est tiré du roman éponyme écrit par [[Winston Graham]] en 1961, et ex
 Un fait étonnant à propos de ce film est que [[Tippi Hedren]] a été choisie par [[Hitchcock]] après qu'il l'ait découverte dans une publicité télévisée, la préférant à une actrice déjà célèbre, ce qui montre encore une fois son penchant pour le lancement de nouvelles carrières. 
 
 De plus, c'est le dernier long métrage d'[[Alfred Hitchcock]] pour lequel [[Bernard Herrmann]] a composé la bande originale, marquant la fin de leur emblématique collaboration musicale.
-
-###### Archives questions
-
-Quel film réalisé par [[Alfred Hitchcock]] en 1964 met en scène [[Tippi Hedren]] dans le rôle principal après son apparition dans [[Les Oiseaux]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage de [[suspense]] sorti en 1964 une femme kleptomane est-elle confrontée à son passé troublant ? <!-- cm003 remplacée 2026-11-23 -->

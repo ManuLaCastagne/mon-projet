@@ -36,9 +36,3 @@ Contrairement à d'autres ours, sa queue est relativement longue, pouvant mesure
 L'ours à longues lèvres se distingue par sa capacité à fermer complètement les narines, une adaptation unique qui lui permet de se protéger des [[Insectes|insectes]] lorsqu'il aspire les termites et fourmis, constituant sa principale source de nourriture. 
 
 En 1876, l'existence de l'ours à longues lèvres a été popularisée par [[Rudyard Kipling]] dans le célèbre recueil de nouvelles [[Le Livre de la jungle]], où il apparaît sous le nom de [[Baloo]].
-
-###### Archives questions
-
-Quelle espèce animale est également connue sous le nom de "paresseux myrmécophage" en raison de son alimentation presque exclusive de fourmis et de termites ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le symbole de l'événement [[World Wide Fund for Nature]] pour sa campagne de conservation des habitats en [[1994]] ? <!-- cm003 archivée 2026-11-23 -->

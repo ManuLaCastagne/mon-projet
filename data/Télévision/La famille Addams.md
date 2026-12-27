@@ -39,11 +39,3 @@ La série télévisée "[[La famille Addams]]" a fait ses débuts en [[1964]], o
 Un fait étonnant est que [[La famille Addams]], bien que très populaire, n'a duré que deux saisons et 64 épisodes, se terminant en [[1966]], mais elle a ensuite inspiré plusieurs adaptations, prouvant son impact culturel durable. 
 
 Avec son humour macabre et ses personnages mémorables comme [[Morticia]] et [[Gomez Addams]], la série a cimenté sa place dans l'histoire de la télévision et continue d'influencer le paysage du divertissement contemporain.
-
-###### Archives questions
-
-Quel programme met en scène une famille excentrique vivant dans un manoir sinistre et dont la première diffusion a été en [[1964]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée a été basée sur des personnages créés par le dessinateur [[Charles Addams]] dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a inspiré un thème musical iconique composé par [[Vic Mizzy]] et connu pour ses claquements de doigts ? <!-- cm003 remplacée 2026-11-23 -->

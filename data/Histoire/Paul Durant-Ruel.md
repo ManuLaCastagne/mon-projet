@@ -43,11 +43,3 @@ Ce qui est peu connu, c'est que [[Paul Durant-Ruel]] est souvent considéré com
 En 1913, il organise une énorme rétrospective à Paris, qui rassemblera plus de 300 peintures impressionnistes; cette exposition contribuera largement à asseoir la notoriété mondiale du mouvement impressionniste. 
 
 Décédé en 1922, [[Paul Durant-Ruel]] laisse derrière lui un héritage monumental qui aura transformé l'art et la manière dont les artistes vivent de leur travail, ouvrant la voie à des pratiques commerciales modernes dans le monde artistique.
-
-###### Archives questions
-
-Quel marchand d'art a joué un rôle clé dans la promotion des [[Impressionnistes]] à partir de [[1870]] au niveau international, notamment aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage a participé à l'exposition des œuvres de [[Monet]], [[Degas]], [[Renoir]] et d'autres artistes de l'[[École de Barbizon]] dans sa galerie en [[1886]] à New York ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre galeriste a organisé l'une des premières expositions de l'art moderne, favorisant la reconnaissance mondiale de ce mouvement dès [[1874]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,11 +40,3 @@ Quelle technique d'impression repose sur une pierre calcaire poreuse qui absorbe
 ###### Description
 
 La [[Lithographie]] est un procédé d'impression inventé en 1796 par [[Alois Senefelder]], un dramaturge allemand, pour reproduire ses textes de manière économique. Ce qui distingue cette technique est son utilisation d'une surface plane pour imprimer, contrairement aux méthodes d'impression en relief traditionnellement utilisées à cette époque. Fait étonnant : en 2011, une lithographie de [[Pablo Picasso]], intitulée "La Femme qui pleure I", a été vendue pour près de 1,2 million de dollars, établissant un record pour une lithographie de cet artiste sur le marché de l'art. Ce procédé d'impression a connu un regain de popularité au XXe siècle grâce à des artistes comme [[Henri de Toulouse-Lautrec]] et [[Andy Warhol]], qui ont exploité ses possibilités pour produire des œuvres vivantes et accessibles.
-
-###### Archives questions
-
-Quel procédé d'impression inventé en 1796 par [[Aloys Senefelder]] permet de reproduire des dessins ou des textes à partir d'une pierre calcaire, et a révolutionné la reproduction d'œuvres d'art ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel art graphique a été popularisé au [[XIXe siècle]] pour la diffusion d'affiches et de magazines en couleur grâce à des artistes comme [[Henri de Toulouse-Lautrec]] et [[Alphons Mucha]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle technique, utilisée par des artistes tels que [[Pablo Picasso]] et [[Edvard Munch]], est basée sur l'incompatibilité entre l'eau et l'encre grasse pour créer une image ? <!-- cm003 remplacée 2026-11-23 -->

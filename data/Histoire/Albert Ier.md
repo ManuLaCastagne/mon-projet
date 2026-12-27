@@ -40,7 +40,3 @@ Il est souvent surnommé le "roi soldat" pour son rôle actif et son leadership 
 Un fait étonnant le concernant est sa passion pour l'alpinisme ; il est décédé des suites d'une chute lors d'une ascension d'une paroi rocheuse à [[Marche-les-Dames]], en [[1934]], ce qui en fait un des rares monarques de l'époque à être mort accidentellement pendant une activité sportive. 
 
 Sous son règne, en [[1921]], il a également introduit le suffrage universel masculin en [[Belgique]], une réforme marquante qui a élargi considérablement le droit de vote dans le pays.
-
-###### Archives questions
-
-Quel monarque a régné sur le [[Royaume de Belgique]] pendant la [[Première Guerre mondiale]] et est célèbre pour avoir résisté à l'invasion allemande en 1914 et a participé aux négociations du traité de paix de Versailles en 1919 en tant que chef d'État belge ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

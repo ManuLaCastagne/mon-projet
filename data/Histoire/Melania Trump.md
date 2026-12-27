@@ -49,9 +49,3 @@ Avant son mariage avec [[Donald Trump]] en 2005, elle a travaillé comme mannequ
 Melania est l'une des rares Premières dames nées à l'étranger, la dernière avant elle étant [[Louisa Adams]], qui avait occupé ce rôle de 1825 à 1829. 
 
 Fait étonnant et peu connu, elle est polyglotte et parle couramment cinq langues : l'anglais, le slovène, le français, l'allemand et le serbo-croate, ce qui en fait la Première dame la plus polyglotte de l'histoire des États-Unis.
-
-###### Archives questions
-
-Qui est devenue [[Première dame des États-Unis]] en [[2017]] en tant qu'épouse du [[45ème président]] des [[États-Unis]], [[Donald Trump]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la [[Première dame américaine]] ayant été naturalisée citoyenne des [[États-Unis]] en [[2006]] avant de prendre ses fonctions ? <!-- cm003 remplacée 2026-11-23 -->

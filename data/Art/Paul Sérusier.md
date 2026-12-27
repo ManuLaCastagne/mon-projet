@@ -52,11 +52,3 @@ En 1888, lors de son séjour à [[Pont-Aven]], il réalise le tableau intitulé 
 Fait étonnant, en plus de sa carrière de peintre, Séruzier a rédigé un ouvrage théorique sur l'art, « ABC de la peinture », publié à titre posthume en 1921, complétant ainsi son influence sur la pédagogie artistique. 
 
 Décédé en 1927, [[Paul Séruzier]] a légué un impact indélébile sur l'expression artistique du début du XXe siècle.
-
-###### Archives questions
-
-Quel peintre français est célèbre pour avoir créé en 1888 une œuvre intitulée « [[Le Talisman]] » qui a été réalisée sous la direction de [[Paul Gauguin]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été un membre fondateur du mouvement artistique des [[Nabis]], groupe important dans le Paris artistique de la fin des années 1880 et du début des années 1890 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a enseigné à l'[[Académie Ranson]] à partir de 1908, influençant une nouvelle génération d'artistes avec ses théories sur l'harmonie des couleurs et la symbolique dans la peinture ? <!-- cm003 remplacée 2026-11-23 -->

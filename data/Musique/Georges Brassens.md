@@ -48,11 +48,3 @@ Avec sa poésie raffinée et son style unique, il a marqué l'histoire de la cha
 Un fait étonnant est que [[Georges Brassens]] a remporté le grand prix de poésie de l'[[Académie française]] en 1967, une distinction plutôt rare pour un musicien populaire. 
 
 Il est décédé le 29 octobre 1981, laissant derrière lui un héritage immense avec des titres tels que "Le Gorille" et "Les Copains d'abord", marquant ainsi plusieurs générations.
-
-###### Archives questions
-
-Dans quel cimetière, [[Georges Brassens]] a-t-il été enterré en 1981 conformément à sa volonté exprimée dans une de ses chansons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel grand prix a été décerné à [[Georges Brassens]] en 1967 par l'Académie [[Charles Cros]], soulignant son influence majeure sur la chanson française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur interdit dans les collèges, [[Georges Brassens]] a-t-il souvent mentionné avoir influencé son style musical et littéraire, notamment dans ses interviews de l'année 1972 ? <!-- cm003 remplacée 2026-11-23 -->

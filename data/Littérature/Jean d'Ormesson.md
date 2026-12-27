@@ -50,9 +50,3 @@ Il est né le 16 juin 1925 à [[Paris]] et a été élu à l'[[Académie frança
 Fait étonnant, peu connu de beaucoup, [[Jean d'Ormesson]] a été le premier écrivain vivant à être publié de son vivant dans la prestigieuse collection de la ''Bibliothèque de la Pléiade'' en 2015, un honneur généralement réservé aux auteurs classiques. 
 
 Il a également été directeur du journal ''[[Le Figaro (journal)|Le Figaro]]'' de 1974 à 1977, une période durant laquelle il a profondément marqué le paysage médiatique français.
-
-###### Archives questions
-
-Quel écrivain français, membre de l'[[Académie française]] dès 1973, a été le premier à avoir vu une de ses œuvres adaptée en film par [[Jean-Paul Rappeneau]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a eu l'honneur d'introduire la première édition de la célèbre collection de [[La Pléiade]] consacrée à un écrivain contemporain de son vivant en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

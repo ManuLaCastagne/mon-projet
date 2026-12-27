@@ -50,9 +50,3 @@ Avant son incursion dans la télévision, il avait fondé le magazine [[Stratég
 Un fait étonnant à son sujet est qu'il a réalisé des vidéos d'entreprise pour des marques prestigieuses telles que [[Louis Vuitton]] et [[Renault]], ce qui lui a valu une reconnaissance notable dans le monde de la production audiovisuelle. 
 
 Christian Blachas a été l'une des rares personnalités à avoir durablement exploré le lien entre la publicité et la culture populaire, ce qui lui a valu une aura de pionnier dans le domaine de la communication visuelle.
-
-###### Archives questions
-
-Quel animateur français a créé en [[1987]] l'émission de télévision célèbre pour la publicité, [[Culture Pub]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur est connu pour avoir popularisé l'analyse des publicités télévisées avec son émission de [[M6]], diffusée pour la première fois en [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->

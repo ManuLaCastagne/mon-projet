@@ -52,11 +52,3 @@ Formé à l'Académie royale de peinture et de sculpture, il est surtout connu p
 Fait étonnant : malgré le succès de sa carrière, [[Jean-Honoré Fragonard]] est contraint d'arrêter de peindre des sujets frivoles après la [[Révolution française]], car ces thèmes deviennent impopulaires, et se tourne vers des illustrations littéraires. 
 
 Un autre aspect intriguant est que pendant sa période moins connue, il a produit des esquisses pour le roman "[[Paul et Virginie]]" de [[Jacques-Henri Bernardin de Saint-Pierre]], ce qui a permis de redécouvrir son travail sous un jour nouveau au début du XIXe siècle.
-
-###### Archives questions
-
-Quel peintre rococo français, célèbre pour ses œuvres sensuelles et ludiques, a réalisé le tableau [[Les Hasards heureux de l'escarpolette]] en 1767 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a refusé d'exhiber son œuvre [[Le Verrou]] au [[Salon de Paris]] de 1777 car elle était considérée comme trop osée ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre français, lié au mouvement rococo, a initié sa carrière en tant qu'élève de [[François Boucher]] et a participé au [[Grand Prix de Rome]] en 1752 ? <!-- cm003 remplacée 2026-11-23 -->

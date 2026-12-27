@@ -52,14 +52,6 @@ Un fait étonnant est que la cité de [[Machu Picchu]], révélée au monde en 1
 
 Record notable, le lac [[Titicaca]], partagé avec la [[Bolivie]], est souvent présenté comme le lac navigable le plus haut du monde, à environ 3 812 mètres d'altitude.
 
-###### Archives questions
-
-Quel pays d'Amérique du Sud abrite la [[montagne arc-en-ciel]], aussi connue sous le nom de [[Vinicunca]], située à 5 200 mètres d'altitude? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel pays se trouve le [[Lac Titicaca]], souvent considéré comme le lac navigable le plus haut du monde, situé à environ 3 812 mètres d'altitude? <!-- cm034 corrigée 2026-11-25 -->
-
-En 1911, dans quel pays l'explorateur [[Hiram Bingham]] découvrit-il la cité inca emblématique de [[Machu Picchu]]? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Un fait étonnant est la découverte de la cité de [[Machu Picchu]] en 1911 par l'explorateur américain [[Hiram Bingham]] ; ce site archéologique inca est souvent considéré comme l'une des sept nouvelles merveilles du monde. <!-- cm034 corrigée 2026-11-25 -->

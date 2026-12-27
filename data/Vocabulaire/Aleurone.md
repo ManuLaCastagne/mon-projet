@@ -32,7 +32,3 @@ Le terme "aleurone" désigne une couche de cellules riches en protéines que l'o
 Cette couche a été étudiée en profondeur par des botanistes tels que [[Jean-Baptiste de Lamarck]] et contribue à la nutrition de la graine en fournissant des enzymes essentielles à la décomposition des réserves énergétiques. 
 
 Initialement identifiée pour son rôle nutritif important, l'aleurone a également suscité l'intérêt des chercheurs en génétique, comme [[Gregor Mendel]], en raison de son influence sur la variation de la couleur des grains de maïs. 
-
-###### Archives questions
-
-Quelle partie des graines est analysée pour ses implications nutritives et technologiques dans l'industrie agro-alimentaire ? <!-- cm003 archivée 2026-11-23 -->

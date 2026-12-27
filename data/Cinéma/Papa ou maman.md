@@ -41,9 +41,3 @@ Le film [[Papa ou maman]] est une comédie française sortie en 2015, réalisée
 L'histoire tourne autour de Florence et [[Vincent Leroy]], interprétés respectivement par [[Marina Foïs]] et [[Laurent Lafitte]], un couple en instance de divorce qui se bat pour ne PAS obtenir la garde de leurs enfants. 
 
 Le scénario hilarant est principalement basé sur les méthodes absurdes et loufoques utilisées par chacun pour s'assurer que l'autre prenne en charge les enfants. L'œuvre a connu tellement de succès qu'une suite, [[Papa ou maman 2]], a vu le jour en 2016.
-
-###### Archives questions
-
-Dans quel film de [[Martin Bourboulon]] trouve-t-on [[Laurent Lafitte]] et [[Marina Foïs]] en tant que protagonistes principaux luttant pour réduire leur temps de garde auprès de leur progéniture ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 2015, dans quel film [[Marina Foïs]] et [[Laurent Lafitte]] incarnent-ils 2 parents qui se séparent mais qui ne souhaitent pas avoir la garde de leurs enfants, ce qui est un présupposé un peu étonnant ? <!-- cm003 remplacée 2026-11-23 -->

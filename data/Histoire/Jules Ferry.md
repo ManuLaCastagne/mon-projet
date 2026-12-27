@@ -49,7 +49,3 @@ Né en 1832 à [[Saint-Dié]], il fut aussi maire de [[Paris]] en 1870 et prési
 Son engagement en faveur de l'éducation gratuite et obligatoire a profondément marqué le système éducatif français. 
 
 Fait étonnant, Jules Ferry a aussi été un fervent défenseur de la colonisation, déclarant en 1885 que « Les races supérieures ont un droit vis-à-vis des races inférieures », ce qui a suscité de nombreuses controverses posthumes autour de son héritage politique.
-
-###### Archives questions
-
-Dans quelle personnalité politique française, né en [[1832]] et mort en [[1893]], était un fervent défenseur de l'expansion coloniale de la France sous la [[Troisième République]] ? <!-- cm003 remplacée 2026-11-23 -->

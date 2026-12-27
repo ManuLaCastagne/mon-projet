@@ -37,11 +37,3 @@ Quelle série comique avec Daniel Gélin et Micheline Presle, dont les 13 premie
 ###### Description
 
 [[Les Saintes Chéries]] est une série télévisée française iconique qui a été diffusée pour la première fois sur [[ORTF]] entre 1965 et 1970. 
-
-###### Archives questions
-
-Quel programme télévisé a marqué le début de la diffusion en couleurs sur la deuxième chaîne de l'[[ORTF]] en 1967 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée française des années 1960, [[Daniel Gélin]] et [[Michèle Mercier]] jouent-ils le rôle d'un couple moderne évoluant dans une société en pleine mutation ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1965, quelle série télévisée a introduit au public français le concept de la famille nucléaire dans des situations humoristiques quotidiennes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,9 +47,3 @@ Elle est surtout connue pour son recueil de poèmes "Le Cœur innombrable" publi
 Fait étonnant, elle a été la [[première femme]] à devenir commandeur de la [[Légion d'honneur]] en 1931, une reconnaissance rare pour une femme de lettres à cette époque. 
 
 Anna de Noailles a entretenu des amitiés avec des personnalités illustres telles que [[Marcel Proust]] et [[Jean Cocteau]], et a été une figure centrale des cercles littéraires et artistiques parisiens du début du XXe siècle.
-
-###### Archives questions
-
-Quel auteur de talent, connu pour ses liens avec [[Marcel Proust]] et [[André Gide]], a été la [[première femme]] à avoir son siège à l'[[Académie royale de langue et de littérature françaises de Belgique]] en 1921 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre influent de la société littéraire parisienne du début du [[XXe siècle]] a été l'un des premiers auteurs publiés par [[Gallimard]] en 1909 ? <!-- cm003 archivée 2026-11-23 -->

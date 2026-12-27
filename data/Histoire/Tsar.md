@@ -41,7 +41,3 @@ L'utilisation officielle de ce titre a duré jusqu'à l'abdication de [[Nicolas 
 Un fait étonnant est l'existence de la [[Tsar Kolokol]], une cloche géante coulée en 1735 sur ordre de [[Anna Ivanovna]] ; elle est la plus grande du monde, pesant environ 200 tonnes, mais n'a jamais sonné car elle s'est cassée lors d'un incendie en 1737. 
 
 Les tsars de Russie ont dirigé un immense territoire, et leur influence s'étendait non seulement à travers l'Europe et l'Asie, mais aussi dans des contrées lointaines comme l'[[Alaska]], qui a été vendu aux [[États-Unis]] en 1867 pour 7,2 millions de dollars.
-
-###### Archives questions
-
-Quel est le titre porté par [[Pierre le Grand]] à partir de [[1721]], après avoir transformé la [[Russie]] en [[Empire]] ? <!-- cm003 archivée 2026-11-23 -->

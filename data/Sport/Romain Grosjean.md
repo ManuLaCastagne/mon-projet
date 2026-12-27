@@ -49,7 +49,3 @@ Il a débuté en [[Formule 1]] en 2009 avec l'écurie [[Renault]], mais c'est av
 Fait étonnant, il a survécu à un spectaculaire accident lors du [[Grand Prix de Bahreïn]] 2020, où sa monoplace a été coupée en deux et a pris feu, mais il s'en est sorti avec seulement des brûlures aux mains. 
 
 Ce qui est moins connu, c'est qu'avant sa carrière en [[Formule 1]], Grosjean avait déjà marqué les esprits en remportant le championnat de [[GP2 Series]] en 2011, ce qui est souvent considéré comme un tremplin vers la [[Formule 1]].
-
-###### Archives questions
-
-Quel sportif a marqué les esprits en participant à l'émission de télé réalité [[Dancing with the Stars]] aux [[États-Unis]] en 2021, après sa carrière en [[Formule 1]]? <!-- cm003 remplacée 2026-11-23 -->

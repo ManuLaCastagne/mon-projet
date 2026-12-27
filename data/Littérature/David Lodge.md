@@ -51,11 +51,3 @@ Diplômé de l'[[University College de Londres]], Lodge a ensuite enseigné la l
 En 1989, il a été finaliste pour le prestigieux [[Booker Prize]] avec son roman "Nice Work", une distinction importante dans le monde littéraire. 
 
 Fait étonnant, Lodge a une fascinante particularité : en 1980, il a co-reçu avec [[Malcolm Bradbury]] le premier prix [[Alterman Award]], une récompense principalement humoristique pour leurs contributions critiques aux costumes académiques en littérature, un exploit qui reflète bien leur esprit mordant et satirique.
-
-###### Archives questions
-
-Quel romancier britannique a été nommé pour le prestigieux [[Man Booker Prize]] à deux reprises, notamment en 1984 pour son roman "Les Chemises en chocolat" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, connu pour ses comédies romantiques académiques, a également été professeur à l'[[Université de Birmingham]] où il a enseigné la littérature anglaise jusqu'en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a adapté son propre roman "Changement de décor" en une série télévisée diffusée par la [[BBC]] en 2001 ? <!-- cm003 remplacée 2026-11-23 -->

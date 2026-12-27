@@ -46,9 +46,3 @@ Un fait étonnant est que [[Brixton]] abrite le marché de rue serbe, rarement m
 Le quartier a également joué un rôle clé lors des émeutes de [[Brixton]] en [[1981]], un événement marquant de l'histoire britannique lié aux tensions raciales et économiques. 
 
 De plus, [[Brixton]] est le lieu de naissance du célèbre musicien [[David Bowie]], renforçant encore son héritage culturel vibrant et influent.
-
-###### Archives questions
-
-Quel quartier de [[Londres]] abrite une station de métro ouverte en [[1971]] sur la [[Victoria Line]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel quartier de [[Londres]] a ouvert en [[1878]] le célèbre marché couvert brièvement fermé et rénové en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->

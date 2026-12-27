@@ -34,7 +34,3 @@ Le puceron, un insecte de l'ordre des [[Hémiptères]], appartient à la famille
 Ces [[Insectes|insectes]], communément appelés pucerons, sont présents mondialement, mais on les retrouve particulièrement en abondance dans les régions tempérées.
 
 Fait intéressant : certains pucerons peuvent se reproduire par parthénogenèse, un mode de reproduction asexuée rare chez les insectes, ce qui leur permet de se multiplier rapidement sans besoin de mâles, un trait qui pourrait faire l'objet d'une question dans un quiz télévisé sur l'entomologie.
-
-###### Archives questions
-
-Quel ravageur des plantes cultivées, particulièrement problématique pour les cultivateurs de rosiers, a vu sa population sévèrement réduite en [[2012]] grâce à l'introduction d'ennemis naturels dans certaines régions ? <!-- cm003 archivée 2026-11-23 -->

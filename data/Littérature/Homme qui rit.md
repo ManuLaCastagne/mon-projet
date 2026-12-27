@@ -45,11 +45,3 @@ Ce personnage marquant est souvent comparé au [[Joker]] de [[DC Comics]], bien 
 [[Dea]], une jeune fille aveugle qui aime Gwynplaine pour son cœur noble, représente une vision poétique face à la cruauté du monde, un thème récurrent dans les œuvres hugoliennes.
 
 Fait étonnant, il aura fallu attendre 1928 pour voir une première adaptation cinématographique par [[Paul Leni]], faisant de cette œuvre un classique inépuisable qui a transcendé les frontières du temps et des arts.
-
-###### Archives questions
-
-Quel livre ayant inspiré l'aspect du personnage de [[Joker]] dans les bandes dessinées de [[DC Comics]] a été écrit par [[Victor Hugo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman publié en 1869 par [[Victor Hugo]] trouve-t-on le personnage de [[Gwynplaine]], un jeune homme au sourire permanent défiguré par des bandits ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre littéraire, adaptée au cinéma par [[Paul Leni]] en 1928, un homme défiguré par une cicatrice souriante est à l'origine des visuels caractéristiques du personnage [[Batman : The Animated Series]] ? <!-- cm003 remplacée 2026-11-23 -->

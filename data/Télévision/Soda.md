@@ -43,11 +43,3 @@ L'un des faits étonnants de "Soda" est que la série a marqué un record en ré
 Située dans une banlieue française, la série aborde des thèmes de la vie de tous les jours, tels que les relations familiales et scolaires, et a su captiver une audience jeune grâce à son humour et ses situations cocasses. 
 
 Grâce à sa popularité, "Soda" a permis à [[Kev Adams]] de se faire connaître davantage du grand public et de lancer avec succès sa carrière dans l'humour et le cinéma.
-
-###### Archives questions
-
-Quel est le titre de la mini-série humoristique française diffusée sur [[M6]] entre [[2011]] et [[2015]] avec [[Kev Adams]] dans le rôle principal de [[Adam Fontella]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel produit est souvent synonyme de boisson gazeuse et a donné son nom à une série télévisée française où l'on suit la vie d'un adolescent nommé [[Adam]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la série télévisée humoristique qui a été intégrée à l'émission [[Le Grand 8]] sur [[C8]] lors de sa diffusion, mettant en scène un jeune homme et ses amis naviguant dans les défis de la vie quotidienne ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Ce long métrage met en vedette [[Philippe Noiret]] dans le rôle de [[Julien Da
 Le film a remporté le tout premier [[César]] du meilleur film en 1976, ce qui en fait un jalon important dans l'histoire du cinéma français, car c'était la première cérémonie des [[César]]. 
 
 Fait peu connu, lors de la scène de l'incendie du château, [[Philippe Noiret]] a évité de justesse d'être blessé par une explosion imprévue sur le plateau, ce qui aurait pu avoir de graves conséquences.
-
-###### Archives questions
-
-Quel film dramatique a été tourné dans le [[château de Bonaguil]] et est connu pour avoir été l'un des plus grands succès du cinéma français des années 1970 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a pour actrice principale [[Romy Schneider]], incarnant le personnage de [[Clara]], la femme d’un chirurgien aux événements tragiques ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -36,9 +36,3 @@ Ce bovidé se distingue par sa bosse caractéristique située sur le dos, qui st
 Un fait étonnant à son sujet est qu'il existe une variété ancienne et très rare de zébus nains appelée le [[zébu de Vohémar]] à [[Madagascar]], connue pour sa petite taille par rapport à ses congénères. 
 
 En 2010, des études génétiques ont démontré que les zébus comptent parmi les rares espèces bovines à posséder une résistance naturelle contre la fièvre aphteuse, une maladie très contagieuse qui affecte profondément l'agriculture mondiale.
-
-###### Archives questions
-
-Quel animal, introduit à [[La Réunion]] au XVIIe siècle, est connu pour avoir des cornes qui peuvent mesurer jusqu'à 1,5 mètre ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal est souvent vu dans les cérémonies traditionnelles à [[Madagascar]] et joue un rôle clé dans l'agriculture depuis l'année 2000, ayant été désigné sur la liste des patrimoines culturels immatériels de l'humanité par l'[[UNESCO]] ? <!-- cm003 remplacée 2026-11-23 -->

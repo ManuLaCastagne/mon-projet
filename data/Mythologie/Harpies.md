@@ -41,11 +41,3 @@ Selon les mythes, elles participaient à l'enlèvement des âmes des morts pour 
 Ce qui est moins connu, c'est que dans certaines versions anciennes du mythe, notamment chez le poète [[Hésiode]] au VIIIe siècle av. J.-C., les Harpies sont décrites comme des figures bien plus bienveillantes et servantes des dieux, vivant dans les montagnes précieuses de [[Thrace]].
 
 Un fait étonnant concernant les Harpies est leur interprétation plus tardive dans certaines cultures, où elles ont été associées à des phénomènes météorologiques violents, tel que l'emblématique ouragan de 1862, qui a ravagé la ville de Rethymno en [[Crète]].
-
-###### Archives questions
-
-Quel est le nom des créatures mythologiques dans la [[mythologie grecque]], souvent décrites comme des femmes ailées au visage hideux, ayant volé la nourriture des [[Boréades]] lors de la quête des [[Argonautes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle créature de la [[mythologie grecque]], connue pour inspirer de nombreuses œuvres artistiques depuis l'[[Antiquité]], est notamment mentionnée dans les écrits d'[[Hésiode]] datant du VIIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la [[mythologie grecque]], quelles êtres étaient chargées par [[Zeus]] d'enlever le roi [[Phinée]] et étaient craintes pour leur capacité à enlever les objets ou les personnes par la tempête ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

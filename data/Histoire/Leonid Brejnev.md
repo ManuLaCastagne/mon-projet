@@ -44,9 +44,3 @@ Il est remarquable pour avoir dirigé l'[[URSS]] pendant la période de la Stagn
 Un fait étonnant est que Brejnev a accumulé une quantité exceptionnelle de récompenses pour ses services, recevant notamment quatre [[Héros de l'Union soviétique]] et de nombreuses autres distinctions soviétiques et étrangères, un record rare pour un leader soviétique. 
 
 En 1979, il a pris une décision historique en intervenant militairement en [[Afghanistan]], marquant le début d'une guerre de près de dix ans qui a lourdement pesé sur le prestige international de l'[[URSS]].
-
-###### Archives questions
-
-Dans quelle année [[Leonid Brejnev]], dirigeant de l'Union soviétique, a-t-il reçu la [[Légion d'honneur]] de la part de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1976, quel homme politique a été élu comme secrétaire général du [[Parti communiste de l'Union soviétique]], succédant ainsi à lui-même pour renforcer son contrôle sur le gouvernement soviétique ? <!-- cm003 remplacée 2026-11-23 -->

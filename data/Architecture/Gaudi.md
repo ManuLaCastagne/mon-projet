@@ -44,7 +44,3 @@ Parmi ses œuvres emblématiques, on trouve la [[Sagrada Familia]] à [[Barcelon
 Fait étonnant : en 2005, plusieurs de ses œuvres, dont la [[Casa Batlló]] et le [[Parc Güell]], ont été inscrites au patrimoine mondial de l'[[UNESCO]], mais c'est la Sagrada Família qui détient le record d'être la basilique la plus visitée d'[[Espagne]] avec plus de quatre millions de visiteurs par an. 
 
 Gaudí, parfois surnommé l'« architecte de Dieu », était réputé pour être si absorbé par son travail qu'il négligeait souvent les conventions sociales, allant jusqu'à s'habiller de manière si modeste qu'il fut confondu avec un mendiant à la fin de sa vie après avoir été renversé par un tramway.
-
-###### Archives questions
-
-Quel artiste et architecte, célèbre pour ses créations organiques et avant-gardistes, a conçu le parc [[Parc Güell]] entre 1900 et 1914 à [[Barcelone]] ? <!-- cm003 remplacée 2026-11-23 -->

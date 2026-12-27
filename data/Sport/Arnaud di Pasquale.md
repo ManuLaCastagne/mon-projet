@@ -41,7 +41,3 @@ Il s'est particulièrement illustré en remportant la médaille de bronze en sim
 Peu de gens le savent, mais il a également détenu le record du plus grand nombre de victoires consécutives dans les tournois juniors français au cours des années 1990, avant de se concentrer entièrement sur sa carrière professionnelle.  
 
 En 2012, [[Di Pasquale]] a été nommé directeur technique national adjoint de la Fédération française de tennis, une position qui reflète son influence durable dans le monde du tennis français.
-
-###### Archives questions
-
-À quel ancien joueur de tennis français doit-on une victoire en [[Coupe Davis]] contre la [[Suisse]] en [[1998]] ? <!-- cm003 archivée 2026-11-23 -->

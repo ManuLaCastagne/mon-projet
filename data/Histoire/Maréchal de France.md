@@ -43,9 +43,3 @@ Il fut aboli sous la [[Révolution française]] en [[1793]] avant d'être rétab
 Un fait étonnant est que [[Philippe Pétain]], également maréchal, a été le dernier à recevoir ce titre de son vivant, en [[1939]], à l'âge de 83 ans, ce qui en a fait l'un des titulaires les plus âgés de toute l'histoire. 
 
 Le record du plus grand nombre de maréchaux nommés en une seule journée est détenu par [[Louis XIV]], qui a promu six maréchaux le 1er janvier [[1675]], une prouesse rarement égalée dans l'histoire de France.
-
-###### Archives questions
-
-Quel est le grade prestigieux, établi dès le XIVe siècle, dans l'armée française et attribué à des chefs militaires exceptionnels, tel que [[Philippe Pétain]] en [[1918]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rang honorifique fut permis à [[Marie-Pierre Kœnig]] en [[1984]], plus de vingt ans après sa mort, symbolisant l'ultime reconnaissance militaire française ? <!-- cm003 remplacée 2026-11-23 -->

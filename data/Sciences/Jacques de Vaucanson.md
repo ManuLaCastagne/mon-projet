@@ -41,7 +41,3 @@ Un fait étonnant est que l'un de ses automates, le "Canard Digérateur" créé 
 En 1741, [[Vaucanson]] fut nommé inspecteur des manufactures de soie par le roi [[Louis XV]], et il révolutionna ainsi l'industrie textile avec ses métiers à tisser automatiques. 
 
 Il est décédé en 1782 à [[Paris]], laissant derrière lui un héritage qui inspira des générations d'ingénieurs et de créateurs dans le domaine de la robotique.
-
-###### Archives questions
-
-Quel inventeur a créé pour [[Louis XV]] en [[1741]] un métier à tisser semi-automatique, préfigurant les innovations de l'ère industrielle ? <!-- cm003 archivée 2026-11-23 -->

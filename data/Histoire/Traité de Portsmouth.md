@@ -7,9 +7,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Quel accord de paix, signé le 5 septembre 1905 aux États-Unis grâce à la médiation de [[Theodore Roosevelt]], met fin à la [[guerre russo-japonaise]] ?
-
-###### Archives questions
-
-Question : Le 5 septembre 1905, quel pays a dû signer, à Portsmouth, un traité mettant fin à un conflit l'ayant opposé à l'Empire nippon? <!-- cm072 deplacer 2026-12-23 -->
-
-Le 5 septembre 1905, quel pays a dû signer, à Portsmouth, un traité mettant fin à un conflit l'ayant opposé à l'Empire nippon? <!-- cm003 remplacée 2026-11-23 -->

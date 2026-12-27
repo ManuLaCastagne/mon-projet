@@ -10,7 +10,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Quelle première symphonie a été écrite par Mozart alors qu'il avait 8 ans ?
-
-###### Archives questions
-
-Question : Quelle première symphonie a été écrite par Mozart alors qu'il avait 8 ans ? <!-- cm072 deplacer 2026-12-23 -->

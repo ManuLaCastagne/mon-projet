@@ -51,9 +51,3 @@ Sa carrière a pris un tournant décisif en 1972 avec la sortie de l’album "Re
 Un fait étonnant qui le distingue est qu’il a été le tout premier à jouer de la harpe électrique en 1967, marquant ainsi le commencement d'une nouvelle ère pour cet instrument souvent associé aux traditions anciennes. 
 
 [[Alan Stivell]] a également collaboré avec de nombreux artistes tels que [[Kate Bush]] et [[Sinéad O'Connor]], élargissant encore son influence au-delà de la scène musicale bretonne.
-
-###### Archives questions
-
-Quel artiste, né sous le nom d'[[Alain Cochevelou]], a été un pionnier du renouveau culturel breton avec son concert mémorable à l'[[Oympia]] de [[Paris]] en 1972 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur et harpiste breton a été nommé [[Chevalier de l'Ordre des Arts et des Lettres]] par le gouvernement français en 2009 ? <!-- cm003 remplacée 2026-11-23 -->

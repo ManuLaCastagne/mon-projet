@@ -37,9 +37,3 @@ Fondé en [[1978]], ce site fait partie intégrante des efforts internationaux p
 Fait étonnant, en [[1999]], [[Alpha Romeo]] a été le premier à détecter une anomalie de neutrinos qui a conduit à la découverte de l'oscillation de ces particules, une avancée majeure en physique. 
 
 Cette découverte inattendue a valu à l'équipe de [[Rome]] une mention spéciale lors de la remise du prix Nobel de physique en [[2015]].
-
-###### Archives questions
-
-Quelle marque a développé la technologie de la [[suspension active]] dans leur modèle de [[Formula 1]] de [[1983]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel constructeur automobile a été le premier à intégrer l'utilisation du mot [[Quadrifoglio]] pour un design de chance en [[1914]] ? <!-- cm003 archivée 2026-11-23 -->

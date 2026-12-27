@@ -48,9 +48,3 @@ Il a joué pour de nombreux clubs prestigieux, dont le [[FC Bayern Munich]], ave
 Un fait étonnant à propos de [[Robben]] est qu'il est l'un des rares joueurs à avoir marqué lors de trois Coupes du Monde consécutives, en 2006, 2010, et 2014. 
 
 Il a pris sa retraite internationale en 2017 après avoir marqué 37 buts en 96 apparitions pour l'équipe nationale des [[Pays-Bas]].
-
-###### Archives questions
-
-Quel célèbre footballeur a marqué le but décisif lors de la finale de la [[Coupe du Monde des Clubs de la FIFA]] 2013 avec [[FC Bayern Munich]] contre le [[Raja Casablanca]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur néerlandais, reconnu pour sa vitesse et sa technique, a joué pour le [[FC Bayern Munich]] de 2009 à 2019, remportant la [[Ligue des champions de l'UEFA]] en 2013 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

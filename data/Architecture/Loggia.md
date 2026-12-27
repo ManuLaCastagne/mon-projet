@@ -40,7 +40,3 @@ Quel élément architectural, typique de la [[Renaissance italienne]], se trouve
 Une [[Loggia]] est un élément architectural typiquement italien, souvent intégré aux bâtiments pour créer un espace extérieur couvert, tout en restant ouvert sur l'extérieur par des arcades. Très prisée durant la Renaissance, on trouve des exemples notables de loggias dans des chefs-d'œuvre de la Renaissance à [[Florence (ville)]], telle la [[Loggia dei Lanzi]], construite entre 1376 et 1382.
 
 Un fait étonnant est que l'[[Italie]] possède l'une des plus grandes loggias du monde, la [[Loggia del Mercato Nuovo]] à [[Florence (ville)]], qui date de 1547 et mesure environ 43 mètres de long. Moins connu, certaines loggias ont été conçues pour des raisons acoustiques, permettant aux musiciens de jouer tout en étant protégés des intempéries, illustrant ainsi leur rôle multifonctionnel dans l'architecture historique.
-
-###### Archives questions
-
-Comment appelle-t-on la galerie couverte, soutenue par des colonnes et souvent intégrée à l'architecture des villas de [[la Rome antique]], qui a connu un renouveau au XVIe siècle? <!-- cm003 archivée 2026-11-23 -->

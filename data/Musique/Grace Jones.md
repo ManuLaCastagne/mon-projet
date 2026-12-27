@@ -51,11 +51,3 @@ En 1985, elle sort l'album "Slave to the Rhythm", souvent salué pour sa fusion 
 Fait étonnant, peu connu : [[Grace Jones]] a maintenu une note de chant, un "D7", pendant 16 secondes dans la chanson "La Vie en rose" en 1977, établissant un record notoire pour une artiste de sa catégorie. 
 
 En plus de la musique, elle a marqué le cinéma avec son rôle mémorable de May Day dans le film de [[James Bond]] "A View to a Kill" en 1985.
-
-###### Archives questions
-
-Quel est le nom de l'artiste qui a sorti l'album [[Nightclubbing]] en 1981, considéré comme une fusion innovante de [[new wave]], [[reggae]] et [[funk]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle icône de la musique a interprété le titre "Pull Up to the Bumper", qui a atteint le top 5 des charts [[Billboard Dance Club Songs]] en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage célèbre a été immortalisé dans la performance scénique de "[[A One Man Show]]", un film-concert primé réalisé par [[Jean-Paul Goude]] en 1982 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ Quelle reine de beauté, née en 1988 à [[Saint-Saulve]], est élue Miss Picard
 Elle a également participé à l'émission de télé-réalité [[Secret Story]] en 2018, où elle est entrée par téléphone sans vivre dans la maison, marquant ainsi une particularité dans le format du jeu. 
 
 En dehors du monde de la télévision, Rachel a été en couple avec le footballeur [[Benjamin Pavard]], rencontre qui a attiré l'attention médiatique particulièrement lors de la [[Coupe du Monde de Football]] en 2018.
-
-###### Archives questions
-
-Quel mannequin français a été élue [[Miss France]] en 2007, succédant ainsi à [[Alexandra Rosenfeld]] ? <!-- cm003 remplacée 2026-11-23 -->

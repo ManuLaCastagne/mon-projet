@@ -54,9 +54,3 @@ En 1921, il s'installe à [[Paris]] où il se lie d'amitié avec des artistes co
 Fait étonnant, [[Max Ernst]] est le premier artiste à avoir eu une rétrospective de son vivant au [[Musée d'Art Moderne de Paris]], en 1975, un honneur généralement réservé aux artistes décédés. 
 
 En 1934, il crée l'une de ses œuvres les plus célèbres, "[[La Ville entière]]", illustrant parfaitement sa technique du frottage.
-
-###### Archives questions
-
-En quelle année le peintre et sculpteur [[Max Ernst]] a-t-il rejoint le mouvement artistique du [[surréalisme]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier du [[surréalisme]] a créé la célèbre œuvre "La ville entière" en 1935 ? <!-- cm003 remplacée 2026-11-23 -->

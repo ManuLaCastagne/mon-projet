@@ -51,11 +51,3 @@ Après plusieurs échecs pour intégrer l'École des Beaux-Arts de Paris, il com
 Un fait étonnant est que [[Auguste Rodin]] a refusé d'accepter la [[Légion d'honneur]] en 1875, la plus haute distinction française, affirmant qu'il ne voulait pas être associé à quelque récompense que ce soit avant que son art ne parle de lui-même.
 
 Une de ses œuvres les plus notoires reste "Le Penseur", réalisée d'abord en 1880, et qui a été exposée dans de nombreuses collections du monde entier, confirmant son statut d'icône culturelle.
-
-###### Archives questions
-
-Quel sculpteur français, né en 1840, est célèbre pour avoir créé "[[Le Penseur]]", une œuvre initialement conçue pour sa grande commande intitulée "[[La Porte de l'Enfer]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a eu sa première exposition publique à l'âge de [[37 ans]] à [[Bruxelles]], après des années de rejet par l'[[École des Beaux-Arts de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sculpteur, souvent en partenariat avec [[Camille Claudel]], a été au centre d'une controverse en 1889 concernant l'authenticité de ses méthodes artistiques, notamment le recours au modèle vivant ? <!-- cm003 remplacée 2026-11-23 -->

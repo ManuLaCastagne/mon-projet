@@ -46,9 +46,3 @@ Il a servi dans le [[Corps des Marines des États-Unis]] et est crédité de 26 
 Un fait étonnant à son sujet est qu'avant même de devenir un as de l'aviation, il avait déjà servi comme mercenaire pour les [[Flying Tigers]] en Chine, un groupe de volontaires américains qui combattait les Japonais avant l'entrée officielle des États-Unis dans la guerre.
 
 En reconnaissance de ses exploits, [[Gregory Boyington]] a reçu la [[Medal of Honor]] en 1944, une décoration prestigieuse soulignant son héroïsme exceptionnel.
-
-###### Archives questions
-
-Qui était le pilote américano-[[chinois]] de l'escadron des [[têtes brûlées]], connu pour ses 28 [[victoires aériennes]] pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel as de l'aviation capturé par les [[Japonais]] en [[1944]] est devenu célèbre grâce au livre et à la série télévisée racontant l'histoire du [[VMF-214]], l'escadron qu'il commandait ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

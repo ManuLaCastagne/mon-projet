@@ -41,9 +41,3 @@ Acquis par [[Thomas Pitt]], gouverneur de [[Madras]], il fut taillé pendant deu
 Un fait étonnant est que le [[Régent (diamant)]] orna l'épée de [[Napoléon Bonaparte]] lors de son sacre en [[1804]], soulignant son importance symbolique au-delà de sa valeur matérielle. 
 
 Actuellement, ce joyau est exposé au [[Louvre]] et fait partie des joyaux de la Couronne de France, continuant de fasciner les visiteurs par son histoire et son éclat exceptionnel.
-
-###### Archives questions
-
-Quel célèbre diamant a été utilisé pour couronner la statue de [[Vishnou]] en [[1701]] avant d'être acquis par le [[Roi de France]], [[Louis XV]], et intégré dans sa couronne en [[1722]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment s'appelle le diamant volé en [[1792]] lors du pillage des joyaux de la [[Couronne de France]], qui a été retrouvé et vendu à la bijouterie anglaise avant de revenir en France ? <!-- cm003 remplacée 2026-11-23 -->

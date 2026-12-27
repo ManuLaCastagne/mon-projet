@@ -28,7 +28,6 @@ culture_g_justification: "Actrice française populaire mais principalement assoc
 revue_claude: 2026-12-16
 ---
 
-
 ![Image de Mathilde Seigner](https://upload.wikimedia.org/wikipedia/commons/d/d8/Mathilde_Seigner_Cannes_2009.jpg)
 
 ###### Questions
@@ -45,11 +44,3 @@ Quelle actrice obtient aux César 1998 sa première nomination au meilleur secon
 Un fait étonnant concernant [[Mathilde Seigner]] est qu'elle aurait refusé un rôle dans le film mondialement connu [["Le Fabuleux Destin d'Amélie Poulain"]] réalisé par [[Jean-Pierre Jeunet]], préférant un autre projet plus modeste, une décision qui n'a toutefois pas freiné sa carrière.
 
 Parmi ses performances marquantes, elle reçoit notamment le prestigieux [[Prix Romy Schneider]] en 1999, récompensant son talent et son impact sur le cinéma français. En dehors des plateaux, [[Mathilde Seigner]] a également mené plusieurs fois des campagnes humanitaires et est une fervente défenseure des droits des femmes, ce qui met en lumière une facette peu connue de sa personnalité engagée.
-
-###### Archives questions
-
-Dans un film de [[Claude Lelouch]] sorti en [[2001]], qui partage l'affiche avec [[Alain Delon]] et [[Arielle Dombasle]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série de films [[Camping]], commençant par le premier volet en [[2006]], qui joue le rôle de [[Sophie Gatineau]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans une comédie dramatique sortie en [[1998]], réalisée par [[Etienne Chatiliez]], qui interprète le personnage de [[Marie-Thérèse Brégard]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

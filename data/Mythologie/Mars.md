@@ -39,7 +39,3 @@ Son équivalent grec est [[Arès]], quoique [[Mars]] bénéficie d'une réputati
 [[Mars]] était également lié au début du cycle agricole et au printemps, ce qui est symbolisé par le mois de mars qui lui est consacré, illustrant une facette protectrice et féconde de sa personnalité. 
 
 Dans l'un des faits étonnants, peu connus, [[Mars]] possède le renommé temple en son honneur, le « Temple de Mars Ultor », qui fut inauguré par [[Auguste]] en 2 av. J.-C. sur le [[Forum d'Auguste]], affichant la dévotion et l'importance persistante de ce dieu dans la civilisation romaine.
-
-###### Archives questions
-
-Quel nom est donné à la planète rouge, d'après le dieu romain de la guerre, observée pour la première fois par l'astronome [Heinrich Wilhelm Olbers]] en 1802 ? <!-- cm003 archivée 2026-11-23 -->

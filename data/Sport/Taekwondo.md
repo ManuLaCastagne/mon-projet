@@ -43,9 +43,3 @@ Ce sport combine des techniques de combat, de défense personnelle, des exercice
 Étonnamment, le [[Taekwondo]] a été inclus pour la première fois comme sport olympique en [[2000]], lors des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]].
 
 D'un point de vue des records, [[Steven Lopez]], un célèbre pratiquant américano-cubain, est le premier à avoir remporté trois titres consécutifs de champion du monde entre [[2001]] et [[2005]].
-
-###### Archives questions
-
-Quelle discipline a été ajoutée comme sport de démonstration aux [[Jeux olympiques]] de [[Séoul]] en 1988, avant de devenir un sport olympique officiel lors des [[Jeux de [[Sydney]] en 2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport de combat, dont le nom se traduit par "la voie des pieds et des poings", a été développé par le général [[Choi Hong Hi]] ? <!-- cm003 remplacée 2026-11-23 -->

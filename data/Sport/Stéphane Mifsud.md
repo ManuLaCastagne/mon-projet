@@ -46,7 +46,3 @@ En 2009, il a établi un record mondial d'apnée statique en restant sous l'eau 
 Il est également connu pour son engagement dans la sensibilisation à la préservation des océans et collabore souvent avec diverses organisations environnementales. 
 
 Son impressionnant record d'apnée a été réalisé lors de compétitions à [[Hyères]], un autre témoignage de sa contribution exceptionnelle au sport.
-
-###### Archives questions
-
-Qui est le fils du champion pêcheur sous-marin [[Jacques Mifsud]] et a grandi au bord de la [[Méditerranée]], développant une passion précoce pour l'apnée ? <!-- cm003 archivée 2026-11-23 -->

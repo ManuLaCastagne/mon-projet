@@ -51,9 +51,3 @@ Cette petite île rocheuse est connue pour son rôle légendaire dans le roman "
 Fait étonnant : le Château d'If est devenu officiellement un site classé en 1926, après que des dizaines d'années aient façonné sa réputation de prison presque inviolable, bien que très peu d'évasions aient réellement été tentées, contrairement à sa célébrité fictionnelle. 
 
 Il est intéressant de noter que, bien que souvent associé à des récits de détentions terribles, le [[Château d'If]] n'a effectivement été utilisé que comme prison très sporadiquement à partir de 1580, contre toute attente par rapport à sa réputation historique.
-
-###### Archives questions
-
-Quelle structure, érigée en 1524 sous les ordres du roi [[François Ier]], se trouve sur une île du grand archipel du [[Frioul]] et fut un lieu d'incarcération célèbre dans le sud de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'édifice qui fut utilisé comme quarantaine pour les cas suspects de [[peste]] qui dévastèrent [[Marseille]] au XVIIe siècle, plus particulièrement lors de l'épidémie de 1720 ? <!-- cm003 remplacée 2026-11-23 -->

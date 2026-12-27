@@ -47,11 +47,3 @@ Il a mené une brillante carrière en tant que directeur de l'Institut Cochin de
 Un fait étonnant peu connu est son tour de France à pied, qu'il a entrepris en 2013 pour découvrir le pays autrement et témoigner de sa diversité, un voyage qu'il a conclu en parcourant 2 116 kilomètres.
 
 [[Axel Kahn]] était également reconnu pour sa capacité à vulgariser la science, publiant plusieurs ouvrages qui ont rendu accessible à un large public des sujets complexes, comme lorsqu'il a été élu membre de l'Académie nationale de médecine en 2004.
-
-###### Archives questions
-
-En quelle année le généticien [[Axel Kahn]] a-t-il été élu président de la [[Ligue nationale contre le cancer]] en [[France]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique renommé français, connu pour ses travaux sur la [[génétique]] et membre de l'[[Académie des sciences Morales et Politiques]], est né en [[1944]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le frère de l'écrivain et journaliste [[Jean-François Kahn]], ayant contribué à la diffusion des connaissances scientifiques en [[France]]? <!-- cm003 archivée 2026-11-23 -->

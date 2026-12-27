@@ -41,14 +41,6 @@ Les paroles françaises sont écrites le 30 mai 1943 en Angleterre par [[Joseph 
 
 Le manuscrit original, apporté clandestinement en France en juillet 1943, est classé monument historique.
 
-###### Archives questions
-
-Quel morceau emblématique a été interprété pour célébrer la libération de [[Paris]] le 25 août [[1944]] en tant que symbole de victoire et de liberté ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle chanson a été diffusée sur les ondes de [[la BBC]] en 1943 et est devenue un symbole de [[la lutte contre l'Occupation nazie]] en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chant, dont les paroles furent écrites le 30 mai 1943 dans un hôtel du [[Surrey]], commence par « Ami, entends-tu le vol noir des corbeaux sur nos plaines » ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Les paroles sont de [[Maurice Druon]] et [[Joseph Kessel]], tous deux nés à [[Paris]], tandis que la musique a été composée par [[Anna Marly]]. Un fait étonnant est que [[Anna Marly]] chantait ce morceau à la radio de Londres, avant d'être rejoint par [[Maurice Druon]] et [[Joseph Kessel]], et sa version devint immédiatement une source d'inspiration pour les résistants. <!-- cm034 corrigée 2026-11-25 -->

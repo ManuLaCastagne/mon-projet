@@ -49,11 +49,3 @@ Le succès fulgurant de sa première collection, baptisée "New Look" en 1947, a
 Fait étonnant peu connu, lorsque [[Christian Dior]] a lancé son parfum iconique "Miss Dior" en 1947, le nom a été inspiré par sa sœur, [[Catherine Dior]], une figure héroïque de la Résistance française pendant la [[Seconde Guerre mondiale]]. 
 
 Bien que [[Christian Dior]] soit décédé prématurément en 1957, sa maison a continué d'influencer la mode sous la direction de créateurs célèbres comme [[Yves Saint Laurent]] et plus récemment [[Maria Grazia Chiuri]], [[première femme]] à diriger les créations de [[Dior]].
-
-###### Archives questions
-
-Qui a fondé la célèbre maison de couture française portant son nom en 1946, et est devenu l'une des figures les plus influentes de l'industrie de la mode ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel designer a habillé des stars comme [[Marlene Dietrich]] et [[Ava Gardner]], marquant ainsi l'influence du cinéma sur la mode durant les années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel couturier légendaire a introduit la silhouette du [[New Look]] en 1947, révolutionnant la mode féminine après la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

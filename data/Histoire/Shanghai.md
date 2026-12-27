@@ -46,11 +46,3 @@ Durant les [[Années folles]] des années 1920, [[Shanghai]] était déjà surno
 En 1990, le gouvernement chinois a établi la [[Zone économique spéciale de Pudong]] qui a transformé Shanghai en l'un des centres financiers les plus importants d'Asie et une ville d'influence mondiale. 
 
 Fait moins connu, [[Shanghai]] abrite la plus longue ligne de métro automatisée au monde, la ligne 16, inaugurée en 2013, qui s'étend sur plus de 60 kilomètres sans conducteur humain.
-
-###### Archives questions
-
-Dans quelle ville asiatique a eu lieu la signature de l'[[Accord de Shanghai]] en 1972, un moment clé dans l'amélioration des relations sino-américaines ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel a été le théâtre majeur de la [[Révolution Culturelle]] en Chine qui a montré au reste du monde l'intensité du mouvement à partir de 1966 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a accueilli la première Exposition Universelle en [[Chine]], l'[[Expo 2010]], marquant un moment important dans l'histoire des expositions mondiales ? <!-- cm003 remplacée 2026-11-23 -->

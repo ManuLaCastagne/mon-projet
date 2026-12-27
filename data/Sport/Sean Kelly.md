@@ -42,7 +42,3 @@ Il est considéré comme l'un des plus grands cyclistes de son temps, dominant l
 Un fait étonnant concernant [[Sean Kelly]] est qu'il a remporté sept fois de suite le [[Paris-Nice]] entre 1982 et 1988, un record inédit dans cette course.
 
 De plus, il fait partie du prestigieux groupe de cyclistes ayant remporté toutes les classiques « Monuments » sauf une, se distinguant ainsi dans l'histoire du cyclisme.
-
-###### Archives questions
-
-Quel [[cycliste]] irlandais a remporté le [[Tour de France]] des points à quatre reprises dans les années 1980, notamment en 1982, 1983, 1985 et 1989? <!-- cm003 remplacée 2026-11-23 -->

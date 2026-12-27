@@ -27,7 +27,6 @@ culture_g_justification: "Quotidien largement connu en France, mais moins centra
 revue_claude: 2026-12-05
 ---
 
-
 ![Image de Le Parisien (journal)](https://upload.wikimedia.org/wikipedia/commons/4/41/Le_Parisien.jpg)
 
 ###### Questions
@@ -42,7 +41,3 @@ Chose étonnante, ce journal a publié en hommage à l'[[Équipe de France de fo
 Bien que principalement lu en Île-de-France, [[Le Parisien]] a su étendre son influence grâce à des contenus variés et des enquêtes approfondies.
 
 En 2015, le groupe de presse [[LVMH]] acquiert ce journal, posant la question de l'indépendance médiatique, un débat souvent évoqué dans les médias.
-
-###### Archives questions
-
-Quel journal, initialement fondé sous le nom de [[Le Parisien libéré]], a été créé en 1944 après la libération de [[Paris]] pour répondre aux besoins d'information de la population française ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

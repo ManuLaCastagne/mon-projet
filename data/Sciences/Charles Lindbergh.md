@@ -51,12 +51,6 @@ Avant cette épopée, [[Lindbergh]] était un pilote de l'US Air Mail, ce qui lu
 
 Outre ses exploits aéronautiques, [[Charles Lindbergh]] s'est également impliqué dans des controverses politiques dans les années 1930, fascinant le public par ses opinions isolationnistes et ses liens avec l'aviation allemande.
 
-###### Archives questions
-
-Quel pionnier de l'aviation a joué un rôle clé dans le développement des premiers cœurs artificiels dans les années [[1960]] grâce à sa collaboration avec le médecin [[Robert Jarvik]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel explorateur et scientifique notoire a contribué, dans les années [[1930]], aux recherches sur le vol supersonique et la réalisation future des avions à réaction avancés ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Un fait étonnant peu connu est qu'il a effectué cette traversée en seulement 33 heures et 30 minutes, établissant ainsi un record mondial à l'époque. <!-- cm034 corrigée 2026-11-25 -->

@@ -44,7 +44,3 @@ En 1953, elle a marqué les esprits avec sa scène mémorable sur la plage aux c
 Elle a reçu un [[Oscar d'honneur]] en 1994 pour l'ensemble de sa carrière, consacrant ainsi son statut d'icône du cinéma classique.
 
 Elle n'a aucun lien avec le chanteur [[Jim Kerr]] de [[Simple minds]] : simplement la nationalité.
-
-###### Archives questions
-
-En 1956, dans "[[Le Roi et Moi]]" qui partage la vedette avec [[Yul Brynner]], connu pour sa performance chantante et dansante dans un rôle royal ? <!-- cm003 remplacée 2026-11-23 -->

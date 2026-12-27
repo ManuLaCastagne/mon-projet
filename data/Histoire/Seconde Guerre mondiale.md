@@ -42,7 +42,3 @@ Un fait étonnant est que l'opération « Chant du Rossignol » a été une ruse
 L'implication de plusieurs nations, notamment les [[États-Unis]], qui entrèrent en guerre après l'attaque de [[Pearl Harbor]] le 7 décembre 1941, a conduit à un changement radical des stratégies militaires mondiales. 
 
 Le conflit s'est terminé officiellement le 2 septembre 1945 avec la capitulation officielle du [[Japon]], signée à bord du navire de guerre [[USS Missouri]], marquant ainsi l'une des guerres les plus meurtrières de l'histoire, causant plus de 60 millions de morts.
-
-###### Archives questions
-
-Quel événement historique, qui a eu lieu de [[1939]] à [[1945]], est connu pour avoir mené à la création des [[Nations Unies]] en [[1945]] ? <!-- cm003 remplacée 2026-11-23 -->

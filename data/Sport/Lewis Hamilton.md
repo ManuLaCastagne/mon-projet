@@ -48,7 +48,3 @@ Il a débuté sa carrière en F1 avec l'écurie [[McLaren]] en 2007, remportant 
 Fait étonnant : en 2006, alors qu'il participait encore à des courses de Formule 3, [[Lewis Hamilton]] a signé avec [[McLaren]] en tant que pilote titulaire pour la saison suivante, devenant ainsi le premier pilote noir en Formule 1.  
   
 En 2020, il a égalé le record de [[Michael Schumacher]] avec un septième titre mondial, consolidant sa place parmi les plus grands de l'histoire de ce sport.
-
-###### Archives questions
-
-Quel célèbre pilote de [[Formule 1]] a effectué un tour de piste sur le circuit du [[Nürburgring Nordschleife]] à bord d'une [[Mercedes-AMG One]] en [[2023]] ? <!-- cm003 archivée 2026-11-23 -->

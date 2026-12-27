@@ -42,9 +42,3 @@ Le personnage de [[John Rambo]] naît dans la ville de [[Bowie]], en [[Arizona]]
 Un fait étonnant est que la célèbre scène où [[Rambo]] cousait lui-même ses plaies dans "First Blood" a été réalisée par [[Stallone]] sans doubleur, ajoutant un réalisme brut à son jeu d'acteur. 
 
 En outre, [[Rambo III]], sorti en [[1988]], est entré dans le Livre Guinness des records comme le film le plus violent de son temps, avec une moyenne impressionnante d'un acte de violence presque toutes les trois minutes.
-
-###### Archives questions
-
-Quel film de 1985 est la suite directe du film [[First Blood]], et met en scène un vétéran de la [[guerre du Vietnam]] interprété par [[Sylvester Stallone]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage interprété par [[Sylvester Stallone]] est apparu pour la première fois dans le film de 1982 intitulé [[First Blood]] ? <!-- cm003 remplacée 2026-11-23 -->

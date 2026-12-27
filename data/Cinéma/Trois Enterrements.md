@@ -45,14 +45,6 @@ Dans quel film Pete Perkins ramène-t-il au Mexique le corps de son ami Melquiad
 
 [[Trois Enterrements]] est un film dramatique réalisé par [[Tommy Lee Jones]] et sorti en 2005. L'intrigue se déroule principalement au [[Texas]] et au [[Mexique]], et suit l'histoire poignante de [[Pete Perkins]], joué par [[Tommy Lee Jones]] lui-même, qui cherche à honorer la dernière volonté de son ami défunt, [[Melquiades Estrada]]. Le film a été salué pour sa profondeur émotionnelle et a été présenté au [[Festival de Cannes]] où [[Tommy Lee Jones]] a remporté le [[Prix d'interprétation masculine]]. Par ailleurs, le scénariste [[Guillermo Arriaga]], connu pour son travail sur [[21 Grammes]] et [[Babel]], a reçu le [[Prix du scénario]] à ce même festival en 2005.
 
-###### Archives questions
-
-Quel récit cinématographique emblématique explore le thème de la rédemption à travers le voyage de réinhumation du corps de [[Melquiades Estrada]] par le personnage de [[Pete Perkins]] dans le paysage aride du [[Texas]] et du [[Mexique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, premier long métrage derrière la caméra pour [[Tommy Lee Jones]], a remporté le [[Prix du scénario]] et le [[Prix d'interprétation masculine]] pour [[Tommy Lee Jones]] lui-même au Festival de Cannes en 2005 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film réalisé par [[Tommy Lee Jones]] en 2005, [[Guillermo Arriaga]] a-t-il écrit le scénario centré sur la promesse de rendre justice à un ami décédé de manière tragique ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives en-tête
 
 pays : Mexique <!-- cm078 corrigée 2026-12-26 : film franco-américain, pays de production : États-Unis et France (Wikipédia FR « Trois Enterrements ») -->

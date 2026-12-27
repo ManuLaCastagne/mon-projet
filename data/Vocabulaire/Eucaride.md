@@ -30,7 +30,3 @@ L'[[Eucaride]] est un terme qui peut prêter à confusion, car il réfère gén�
 Ces insectes sont particulièrement intéressants en biologie en raison de leur relation parasitaire avec les fourmis, un exemple remarquable de parasitisme social. 
 
 [[Eucharitidae]] a été étudiée par de nombreux entomologistes, et ses membres sont connus pour leurs stratégies adaptatives complexes pour infiltrer les colonies de fourmis. Un des chercheurs notables dans l'étude de ces insectes est [[William H. Ashmead]], qui a contribué à classifier plusieurs espèces au sein de cette famille.
-
-###### Archives questions
-
-Quel est le nom donné à certains types de [[crevettes]] qui vivent en association avec des [[coraux]] et d'autres [[invertébrés]] marins ? <!-- cm003 remplacée 2026-11-23 -->

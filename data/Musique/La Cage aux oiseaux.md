@@ -28,7 +28,6 @@ revue_claude: 2026-12-19
 ---
 ![Image de La Cage aux oiseaux](https://upload.wikimedia.org/wikipedia/commons/5/5f/La_cage_aux_oiseaux.jpg)
 
-
 ###### Questions
 
 Quelle chanson de [[Pierre Perret]] s'inspire d'un prisonnier américain qui, à sa sortie, ouvrit toutes les cages d'une oisellerie ?
@@ -46,11 +45,3 @@ Ce morceau, devenu un hymne à la douceur de vivre et à la protection des oisea
 Il est étonnant de savoir que [[Pierre Perret]] a écrit cette chanson en seulement une nuit, prouvant son incroyable talent de parolier. 
 
 Fait peu connu, à sa sortie, "La Cage aux oiseaux" a fait son entrée dans le Top 10 des hits de l'époque et est restée parmi les préférées des auditeurs pendant plusieurs mois consécutifs en 1971.
-
-###### Archives questions
-
-Quelle chanson emblématique de [[Pierre Perret]], parue en 1971, évoque le désir de s'échapper des conventions sociales ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre, interprété par [[Pierre Perret]], aborde de manière humoristique les relations de couple et qui est sorti en France en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle chanson, célèbre depuis sa sortie en 1971, [[Pierre Perret]] décrit-il le souhait d'un couple de vivre une vie habillée de liberté ? <!-- cm003 remplacée 2026-11-23 -->

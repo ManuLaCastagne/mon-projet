@@ -41,9 +41,3 @@ Né en 1924 à [[Wołomin]], en Pologne, il rejoint la [[Résistance]] français
 Son engagement pour la défense des travailleurs et ses talents d'orateur lui ont valu d'être l'une des voix les plus influentes du syndicalisme pendant quatre décennies.  
 
 Un fait étonnant est que [[Henri Krasucki]] a commencé à travailler dans le secteur industriel dès l'âge de 13 ans, ce qui l'a profondément sensibilisé aux conditions de travail des ouvriers dès son adolescence.
-
-###### Archives questions
-
-C’est qui a été le secrétaire général de la [[Confédération générale du travail]] ([[CGT]]) de [[1982]] à [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été nommé à la commission exécutive du Parti communiste français suite à son engagement syndical dans les années [[1950]] et [[1960]] ? <!-- cm003 archivée 2026-11-23 -->

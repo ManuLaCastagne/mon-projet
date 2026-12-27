@@ -49,11 +49,3 @@ Quel architecte a construit de 1978 à 1982 la maison de la culture du Havre, su
 Un fait surprenant est qu'il est devenu, en 1988, le lauréat du [[Prix Pritzker]], souvent considéré comme le "Nobel de l'architecture", bien que certains de ses projets aient été controversés en raison de leur coût. 
 
 De manière impressionnante, [[Oscar Niemeyer]] a continué à travailler activement jusqu'à l'âge de [[104]] ans, illustrant son immense passion et sa longévité dans le domaine de l'architecture.
-
-###### Archives questions
-
-Quel architecte brésilien, célèbre pour son utilisation audacieuse du béton armé, a conçu le bâtiment des [[Nations Unies]] à [[New York]] en collaboration avec [[Le Corbusier]] en 1947 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel visionnaire de l'architecture a dessiné le [[Complexe Culturel de la République]] à [[Brasília]], inauguré en 2006, comprenant la [[Bibliothèque nationale]] du Brésil et le Musée national, symbolisant le visage moderne de la capitale brésilienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte a créé le [[Centre Culturel Le Havre]] appelé aussi [["Le Volcan"]], une des œuvres majeures en France, inaugurée en 1982, représentant son style unique et l'usage de formes curvilignes ? <!-- cm003 remplacée 2026-11-23 -->

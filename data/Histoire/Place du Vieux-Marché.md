@@ -44,7 +44,3 @@ Un fait étonnant à propos de cette place est qu'elle abrite l'une des plus vie
 Au-delà de cet aspect dramatique, la place a longtemps été le centre de la vie sociale et économique de la ville, servant de marché où les habitants venaient échanger leurs produits dès le Moyen Âge. 
 
 Aujourd'hui, la [[Place du Vieux-Marché]] est également célèbre pour ses nombreux cafés et restaurants, dont l'architecture en colombages et l'atmosphère unique attirent chaque année de nombreux touristes curieux de marcher sur les traces de l'histoire.
-
-###### Archives questions
-
-Où la célèbre sorcière et héroïne de guerre française a-t-elle rencontré son destin lors de cette funeste date en [[1431]] ? <!-- cm003 archivée 2026-11-23 -->

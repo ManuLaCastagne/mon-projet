@@ -42,9 +42,3 @@ Il a vraiment connu le succès en 2005 avec l'album "[[Caravane]]", qui lui a va
 Un fait étonnant à son sujet est que Raphaël a également écrit un roman, titré "[[Retourner à la mer]]", publié en 2017, illustrant sa polyvalence artistique.
 
 Côté performances scéniques, il a rempli l'[[Olympia (salle)]] à Paris plusieurs fois, un exploit témoignant de son impact significatif dans la scène musicale française.
-
-###### Archives questions
-
-Quel est le prénom de naissance de Monsieur [[Noah]], le membre fondateur du groupe de jazz [[Pink Martini]], connu pour avoir rejoint le groupe en 1994 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la chanson interprétée par [[Carla Bruni]] qui parle d'un homme mystérieux sorti en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

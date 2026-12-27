@@ -51,7 +51,3 @@ Il a collaboré avec [[Félix Guattari]] pour écrire des œuvres majeures telle
 Un fait étonnant et relativement peu connu est que Deleuze a également rédigé un livre sur un écrivain mystérieux et assez obscur : [[Hermann Melville]], centré sur le récit de "Bartleby, le scribe", ce qui réaffirme l’importance qu’il accordait aux littératures marginales et aux thèmes de l'errance et de la résistance.
 
 Bien qu'il ait mis fin à ses jours le 4 novembre 1995 à [[Paris]], l'œuvre polymorphe de [[Gilles Deleuze]] continue d’exercer une influence significative sur divers champs, allant de la philosophie à la littérature en passant par la théorie du cinéma.
-
-###### Archives questions
-
-Quel auteur a donné une série de conférences entre 1980 et 1981 intitulée [[Cinéma]], donnant naissance aux ouvrages [[L'Image-Mouvement]] (1983) et [[L'Image-Temps]] (1985) qui analysent les différentes visions du cinéma selon une perspective philosophique ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

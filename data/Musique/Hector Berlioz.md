@@ -50,7 +50,3 @@ En 1827, alors qu’il découvre les œuvres de [[William Shakespeare]], il tomb
 Un fait étonnant sur [[Berlioz]] est qu'il composa "Grande Messe des morts" en 1837, nécessitant un orchestre colossal comprenant environ 400 musiciens et choristes.
 
 Enfin, son ouvrage "Traité d'instrumentation et d'orchestration" de 1844 est encore largement utilisé de nos jours, témoignant de son impact durable sur l'art musical.
-
-###### Archives questions
-
-Quel compositeur a été le chef d'orchestre du premier concert de l'[[Exposition universelle de Paris]] en 1855, interprétant alors des œuvres à grande échelle dans la capitale française ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

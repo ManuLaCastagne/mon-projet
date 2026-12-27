@@ -44,9 +44,3 @@ Quel réalisateur tourne ''[[L'Ours (film, 1988)|L'Ours]]'' en 1988 puis adapte 
 ###### Description
 
 [[Jean-Jacques Annaud]] est un réalisateur français acclamé, né en 1943, connu pour sa capacité à créer des récits immersifs et visuellement captivants. Il a remporté un succès international avec le film [[Cinéma/La Guerre du feu]] en 1981, qui a raflé l'Oscar du meilleur maquillage. En 1986, Annaud a réalisé [[Le Nom de la rose]], un thriller médiéval adapté du roman d'[[Umberto Eco]], qui a valu à l'acteur principal, [[Sean Connery]], une reconnaissance accrue. En 2001, son film [[Stalingrad]] a captivé le public avec une représentation saisissante de la célèbre bataille de la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Quel cinéaste est connu pour avoir dirigé l'adaptation du roman [[Le Nom de la rose]] en 1986, mettant en vedette [[Sean Connery]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur de la phrase "Je m'intéresse plus aux animaux qu'aux hommes", célèbre pour son travail dans des films tels que [[L'Ours]] sorti en 1988? <!-- cm003 remplacée 2026-11-23 -->

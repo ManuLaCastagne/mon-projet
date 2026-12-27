@@ -43,11 +43,3 @@ L'animateur emblématique de l'émission, [[Olivier Barrot]], a su captiver son 
 Un fait étonnant est que l'émission a réussi à présenter plus de 5000 livres au cours de ses années de diffusion, un chiffre impressionnant qui souligne sa longévité et sa popularité parmi les amateurs de littérature. 
 
 De plus, [[Un Livre, un jour]] a démontré sa capacité à s'adapter au fil des années en s'étendant aux plateformes numériques, poursuivant ainsi sa mission de promotion de la lecture au-delà de la télévision.
-
-###### Archives questions
-
-Quel rendez-vous littéraire de la chaîne [[France 3]] a été présenté par [[Olivier Barrot]] depuis [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel format télévisuel aurait célébré en [[2021]] ses [[30 ans]] de diffusion quotidienne, promouvant ainsi la littérature à la télévision française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé lancé en [[1991]] propose chaque jour une recommandation lecture d’un ouvrage différent ? <!-- cm003 remplacée 2026-11-23 -->

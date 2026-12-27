@@ -49,9 +49,3 @@ En 1976, il devient le premier homme à descendre à 100 mètres de profondeur e
 Un fait étonnant sur [[Jacques Mayol]] est qu'il attribuait une partie de son incroyable capacité à retenir sa respiration à ses exercices de relaxation inspirés par le yoga, ce qui est peu connu du grand public. 
 
 Il a également influencé le film culte "Le Grand Bleu" de [[Luc Besson]], sorti en 1988, qui a contribué à faire connaître son histoire au grand public.
-
-###### Archives questions
-
-Quel explorateur des profondeurs marines a fait l'objet d'un documentaire intitulé [[L'Homme Dauphin, sur les traces de Jacques Mayol]], sorti en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel apnéiste célèbre a été le premier à descendre à 100 mètres sans assistance respiratoire en [[1976]] ? <!-- cm003 remplacée 2026-11-23 -->

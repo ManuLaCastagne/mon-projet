@@ -36,7 +36,3 @@ On dénombre environ 5 000 espèces de coccinelles à travers le monde, dont la 
 Un fait étonnant est que la coccinelle à sept points est souvent associée à la chance, et son apparition, selon certaines croyances, présage de bonnes nouvelles. 
 
 En [[2013]], lors de travaux d'études, il a été découvert qu'une espèce particulière de coccinelle, la [[Adalia bipunctata]], peut survivre à des températures allant jusqu'à -55 degrés Celsius, ce qui est un record stupéfiant pour les [[Insectes|insectes]] de son type.
-
-###### Archives questions
-
-Quel insecte, connu pour ses couleurs vives, a été choisi dans les années [[1960]] comme symbole par le mouvement écologique naissant pour représenter la biodiversité et la protection de l'environnement ? <!-- cm003 archivée 2026-11-23 -->

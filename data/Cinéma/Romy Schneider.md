@@ -49,11 +49,3 @@ Elle débute sa carrière avec la célèbre série de films de [[Sissi]] à part
 Fait étonnant : en 1979, elle reçoit le [[César de la meilleure actrice]] pour son rôle dans "[[L'important c'est d'aimer]]", devenant ainsi la première à remporter deux fois ce prix après l'avoir reçu une première fois en 1976 pour "[[L'Histoire d'Adèle H.]]".
 
 Romy Schneider est décédée prématurément le 29 mai 1982 à [[Paris]], laissant derrière elle une filmographie impressionnante et un héritage cinématographique inoubliable.
-
-###### Archives questions
-
-Dans quel film de [[Luchino Visconti]] de 1972 Romy Schneider a-t-elle joué aux côtés d'[[Helmut Berger]] et [[Dirk Bogarde]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 1975 a marqué la sixième collaboration entre Romy Schneider et le réalisateur [[Claude Sautet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1980 Romy Schneider incarne-t-elle le personnage de [[Nelly]], dirigé par [[Bertrand Tavernier]] ? <!-- cm003 remplacée 2026-11-23 -->

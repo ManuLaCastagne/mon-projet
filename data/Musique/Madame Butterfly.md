@@ -48,7 +48,3 @@ Basé sur une nouvelle de [[John Luther Long]], l'opéra raconte l'histoire trag
 Un fait étonnant est que lors de sa première représentation, l'opéra a été si mal accueilli par le public qu'il a été retiré après cette seule performance, mais après des révisions, il est depuis devenu l'une des œuvres les plus jouées au monde. 
 
 En 1906, deux ans après sa création, une version révisée de [[Madame Butterfly]] a été jouée au [[Covent Garden]] de Londres, marquant le début de son incroyable renaissance et de sa reconnaissance internationale.
-
-###### Archives questions
-
-Quelle œuvre a rencontré un échec retentissant lors de sa première représentation à [[La Scala de Milan]] mais est devenue l'un des opéras les plus populaires au monde ? <!-- cm003 remplacée 2026-11-23 -->

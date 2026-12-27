@@ -51,7 +51,3 @@ En plus d'être une figure majeure du mouvement romantique en Angleterre, elle �
 Un fait étonnant est que Mary Shelley a commencé une fascination pour le genre horrifique lorsqu'elle a passé l'été de 1816 près du [[Lac Léman]] en Suisse, où elle a reçu le défi d'écrire une histoire de fantômes avec [[Lord Byron]] et [[Percy Bysshe Shelley]], qui était son mari.
 
 Mary Shelley a également écrit plusieurs autres œuvres, mais aucune n'a atteint la célébrité de [[Frankenstein]], bien que son dernier roman, [[The Last Man]], publié en 1826, soit souvent reconnu comme l'un des premiers récits de science-fiction apocalyptique.
-
-###### Archives questions
-
-Quel écrivain est l'épouse du poète [[Percy Bysshe Shelley]] et a écrit une œuvre qui est souvent considérée comme l'une des premières histoires de science-fiction de l'histoire littéraire mondiale ? <!-- cm003 remplacée 2026-11-23 -->

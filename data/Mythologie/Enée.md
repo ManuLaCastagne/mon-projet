@@ -37,9 +37,3 @@ Il est principalement connu pour son rôle central dans la fondation mythique de
 Un fait peu connu est que lors de ses voyages, [[Énée]] passe par le [[Latium]] où il épouse [[Lavinia]], réalisant ainsi l'union légendaire entre les peuples troyens et latins, ce qui pourrait être à l'origine du mythe étiologique de l'identité romaine.
 
 Selon l'[[Énéide]], écrite par [[Virgile]] entre 29 et 19 avant J.-C., [[Énée]] est considéré comme un ancêtre direct des fondateurs légendaires de Rome, [[Romulus]] et [[Rémus]], établissant un lien mythique entre [[Troie]] et la grandeur future de l'Empire romain.
-
-###### Archives questions
-
-Quel personnage mythologique, mentionné pour la première fois dans les textes au 1er siècle avant J.-C., est sauvé du champ de bataille par sa mère suite à l'ordre de [[Zeus]] pour qu'il accomplisse un destin grandiose en [[Italie]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans lequel des poèmes épiques écrits par [[Virgile]] entre 29 et 19 av. J.-C. trouve-t-on l'histoire de ce héros troyen qui est destiné à devenir l'ancêtre des [[Romains]] ? <!-- cm003 archivée 2026-11-23 -->

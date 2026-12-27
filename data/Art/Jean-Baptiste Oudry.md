@@ -51,11 +51,3 @@ Né en 1686, il devient membre de l’Académie royale de peinture et de sculptu
 Fait peu connu, il remporte un succès majeur en illustrant les Fables de [[Jean de La Fontaine]] entre 1729 et 1734, une entreprise ambitieuse qui l’établit comme l’un des illustrateurs les plus talentueux de son époque. 
 
 En 1752, [[Oudry]] est nommé directeur de la manufacture de tapisseries de [[Beauvais]], où il contribue à des projets artisitques de grande envergure qui perdureront longtemps après sa mort en 1755.
-
-###### Archives questions
-
-Quel artiste français du XVIIIe siècle, célèbre pour ses peintures d'animaux, a été nommé directeur de la Manufacture royale de tapisserie des Gobelins en 1726 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a réalisé le célèbre tableau représentatif de l'impressionnant élevage d'animaux exotiques du roi [[Louis XV]] dépeignant du « [[Rhinocéros de Clara]] » en 1749 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'artiste qui a été choisi pour transformer la ménagerie royale de [[Versailles]] en tapisseries somptueuses dans les années 1730 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,7 +36,3 @@ Cet animal se rencontre principalement sur les plages de sable d'[[Europe]], not
 Culturellement, le talitre est souvent évoqué dans les études de biologie marine pour illustrer l'adaptation des espèces aux dynamiques des marées.
 
 Un fait étonnant à propos du talitre est sa remarquable capacité à sauter jusqu'à trente fois la longueur de son propre corps, une caractéristique souvent questionnée dans les quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel crustacé découvert au [[XVIe siècle]] est réputé pour son aptitude à sauter de longues distances par rapport à sa taille ? <!-- cm003 archivée 2026-11-23 -->

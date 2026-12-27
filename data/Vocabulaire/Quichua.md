@@ -17,7 +17,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Quichua](https://upload.wikimedia.org/wikipedia/commons/7/78/JANETH_SALAZAR_GREFA_MUJER_KICHWA_AMAZONICA.jpg)
 
 ###### Questions
@@ -33,7 +32,3 @@ Le mot "Quichua" se réfère à un groupe de langues autochtones parlées dans l
 Le [[Quichua]] joue un rôle crucial dans la culture et l'identité locale, et des efforts sont en cours dans plusieurs pays pour revitaliser et préserver ces langues et traditions associées. 
 
 Une anecdote intéressante est que le [[Quechua]], incluant le dialecte [[Quichua]], a influencé plusieurs aspects de la langue espagnole en Amérique du Sud, avec des mots comme "[[puma]]" et "[[condor]]" qui trouvent leurs racines dans le [[Quechua]].
-
-###### Archives questions
-
-Quel est le nom de la variante linguistique qui a des influences culturelles significatives chez les peuples autochtones vivant dans les Andes équatoriennes ? <!-- cm003 archivée 2026-11-23 -->

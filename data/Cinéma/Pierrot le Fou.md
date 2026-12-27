@@ -47,11 +47,3 @@ Au cours d'une soirée, il rencontre Marianne, une étudiante qu'il a connue cin
 Un fait étonnant est que ce film est l'un des premiers à incorporer la technique de la narration en voix off pour donner de la profondeur aux pensées du personnage principal, technique qui n'était pas fréquemment utilisée dans les films de cette époque. 
 
 À sa sortie, [[Pierrot le Fou]] ne fut pas seulement un succès en France, mais il fut aussi projeté au [[Festival de Venise]] en [[1965]], ce qui a contribué à sa renommée internationale.
-
-###### Archives questions
-
-Quel film de [[Jean-Luc Godard]], sorti en [[1965]], met en scène les aventures romantiques et criminelles de [[Ferdinand Griffon]] et [[Marianne Renoir]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage du mouvement de la [[Nouvelle Vague]] est basé sur le roman "[[Obsession]]" de l'écrivain [[Lionel White]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Jean-Paul Belmondo]] trouve-t-on une scène célèbre du personnage principal se recouvrant le visage de papier journal ? <!-- cm003 remplacée 2026-11-23 -->

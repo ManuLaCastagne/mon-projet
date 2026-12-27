@@ -48,7 +48,3 @@ Après l'abolition de la monarchie en 1912, il perdit son titre mais fut mainten
 Ce qui est étonnant, c'est qu'il fut le plus jeune empereur de l'histoire chinoise et aussi l'un des rares chefs d'État à avoir connu à la fois le statut d'empereur et celui de simple citoyen, car après la [[Seconde Guerre mondiale]], il fut rééduqué et relâché, vivant comme jardinier à [[Pékin]]. 
 
 [[Puyi]] est également célèbre pour sa comparution en tant qu'accusé lors des procès de [[Tokyo]] en 1946, une rareté pour un ancien empereur, marquant ainsi une transition surprenante d'une vie impériale à une vie de citoyen ordinaire.
-
-###### Archives questions
-
-Quel membre de la famille impériale de [[Chine]], prisonnier de guerre au Japon devenu jardinier après sa libération, a fini ses jours en tant que simple citoyen en [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->

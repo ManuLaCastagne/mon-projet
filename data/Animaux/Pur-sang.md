@@ -36,7 +36,3 @@ Le [[Pur-sang]] est un cheval d'origine [[Angleterre]], connu pour sa rapidité 
 Développé à partir du XVIIe siècle, le Pur-sang est une race issue de croisements entre des juments locales et des étalons de sang arabe. Ce cheval incarne l'élégance et est devenu un symbole de prestige dans le monde des courses hippiques.
 
 Fait étonnant : le Pur-sang est capable de courir à une vitesse pouvant atteindre 70 km/h, ce qui en fait l'un des [[Chevaux|chevaux]] les plus rapides du monde.
-
-###### Archives questions
-
-Appartenant à la race chevaline dont le premier étalon reproducteur fut importé en [[Angleterre]] au début du XVIIIe siècle, quelle est cette race très prisée pour les courses hippiques ? <!-- cm003 remplacée 2026-11-23 -->

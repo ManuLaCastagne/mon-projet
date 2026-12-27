@@ -51,11 +51,3 @@ Il est particulièrement célèbre pour son poème devenu chanson, "Gens du pays
 Fait étonnant, en 1983, [[Gilles Vigneault]] a établi un record en remplissant le [[Forum de Montréal]] pendant une série de 12 concerts consécutifs, un exploit que peu d'artistes québécois avaient réussi avant lui. 
 
 En reconnaissance de sa contribution à la culture, [[Gilles Vigneault]] a reçu de nombreuses distinctions, y compris le titre de Compagnon de l'Ordre du Canada en 1985, soulignant son influence durable sur la scène musicale québécoise et canadienne.
-
-###### Archives questions
-
-Quel artiste québécois, né en 1928, a écrit la célèbre chanson "[[Mon pays]]" qui est devenue un symbole culturel au [[Canada]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète et chanteur canadien, dont la carrière a débuté en 1959, est reconnu pour sa contribution exceptionnelle à la musique ainsi qu'à la littérature francophone ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a reçu le [[Grand prix du disque de l'Académie Charles-Cros]] en 1974 pour l'album "[[Du milieu du pont]]" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -53,9 +53,3 @@ L'une de ses toiles les plus emblématiques, "[[Nighthawks]]", peinte en 1942, c
 Fait étonnant, [[Edward Hopper]] a vendu sa première peinture à l'âge de 31 ans, soit près de 12 ans après avoir terminé ses études à la [[New York School of Art]], soulignant un démarrage tardif mais triomphant de sa carrière artistique. 
 
 Bien qu'il soit surtout connu pour ses peintures, [[Hopper]] a également étudié l'illustration commerciale, une compétence qu'il a utilisée pour subvenir à ses besoins avant que sa carrière de peintre ne décolle véritablement.
-
-###### Archives questions
-
-Quel peintre a influencé le mouvement de la [[Nouvelle Objectivité]] allemande grâce à son style distinctif et a été particulièrement actif durant la [[première moitié du 20e siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a travaillé comme illustrateur commercial pendant plus de vingt ans avant que son œuvre, comprenant des scènes emblématiques de la vie urbaine, ne soit pleinement reconnue dans les années 1930 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

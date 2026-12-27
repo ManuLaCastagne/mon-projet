@@ -48,7 +48,3 @@ Un aspect étonnant de sa vie est qu'il a imaginé un projet de moteur à explos
 Il dépose en [[1799]] un brevet pour son dispositif qu'il appelle le "thermolampe", un système à la fois pour l'éclairage et le chauffage au gaz produit par distillation de bois.
 
 Malgré le potentiel révolutionnaire de ses idées, [[Philippe Lebon]] meurt de façon mystérieuse en [[1804]], dans des circonstances qui restent encore aujourd'hui inexpliquées.
-
-###### Archives questions
-
-Quel pionnier de l'énergie gazière a développé en [[1801]] un modèle de moteur à véritable [[combustion]] pour lequel il reçut une mention lors d'une exposition à l'[[Institut de France]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

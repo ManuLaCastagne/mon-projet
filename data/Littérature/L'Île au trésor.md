@@ -50,9 +50,3 @@ L'intrigue suit les péripéties de [[Jim Hawkins]], un jeune garçon qui décou
 Un fait étonnant est que la fameuse "carte au trésor" a été dessinée par [[Stevenson]] lui-même avant même d'écrire le roman, servie d'inspiration pour l'écriture, et en 1911, elle a été acquise par la [[Yale University]] où elle est toujours conservée.
 
 Peu de gens savent que le personnage du redoutable [[Long John Silver]] a été inspiré par un ami auteur de [[Stevenson]], [[William Henley]], qui était amputé d'une jambe et se déplaçait avec une béquille.
-
-###### Archives questions
-
-Quel roman d'aventure de [[Robert Louis Stevenson]], publié en 1883, raconte l'histoire de la quête d'un trésor caché par le capitaine [[Flint]] sur une île mystérieuse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, souvent étudié dans le cadre scolaire, raconte les péripéties du jeune [[Jim Hawkins]] à bord de l'[[Hispaniola]] à la recherche d'une mappe au trésor ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

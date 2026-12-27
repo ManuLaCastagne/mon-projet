@@ -52,9 +52,3 @@ Elle est surtout connue pour ses romans novateurs tels que [[Mrs Dalloway]] (192
 Fait surprenant, [[Virginia Woolf]] a battu un record de longévité littéraire en ayant publié son premier essai à l'âge de seulement 23 ans, en 1905, grâce à l'influence étroite de sa famille littéraire sur sa jeunesse. 
 
 Elle a tragiquement mis fin à ses jours en 1941, laissant derrière elle une grande contribution à la littérature moderne et des œuvres qui continuent à être étudiées et célébrées dans le monde entier.
-
-###### Archives questions
-
-Quelle célèbre auteure britannique appartenait au groupe littéraire des [[Bloomsbury Group]] et a écrit [[Mrs Dalloway]] en 1925 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a vécu entre 1882 et 1941, marquant la littérature moderne avec des œuvres telles que [[To the Lighthouse]] et a été une pionnière dans l'utilisation de la narration et du monologue intérieur ? <!-- cm003 remplacée 2026-11-23 -->

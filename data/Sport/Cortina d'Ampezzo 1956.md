@@ -34,11 +34,3 @@ Lors de quels [[Jeux olympiques d'hiver]] l'Autrichien [[Toni Sailer]] remporte-
 ###### Description
 
 [[Cortina d'Ampezzo]], petite ville située dans les [[Dolomites]] italiennes, a été le théâtre des [[Jeux olympiques d'hiver]] de 1956, un événement marquant pour l'histoire du sport. Cette édition, qui s'est déroulée du 26 janvier au 5 février 1956, a été la première à être retransmise à la télévision, élargissant ainsi son audience à travers le monde. [[Sotchi]] et [[Cortina d'Ampezzo]] sont les seules villes italiennes à avoir accueilli les Jeux olympiques d'hiver, et l'édition de 1956 a vu la participation d'[[Union soviétique]] pour la première fois, récoltant le plus de médailles d'or. C'est également lors de ces Jeux que le patinage artistique a permis au couple américain [[Carol Heiss]] et [[Hayes Alan Jenkins]] de briller, contribuant à la renommée de cet événement mythique.
-
-###### Archives questions
-
-Où [[Toni Sailer]], célèbre skieur autrichien, a-t-il remporté trois médailles d'or en [[ski alpin]] pendant les [[Jeux Olympiques d'hiver]] de 1956 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville italienne se sont déroulés les premiers [[Jeux Olympiques]] d'hiver télévisés en direct en 1956 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement sportif mondial a vu la première participation de la [[Union soviétique]] aux [[Jeux Olympiques d'hiver]] en 1956 ? <!-- cm003 remplacée 2026-11-23 -->

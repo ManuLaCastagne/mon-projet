@@ -43,7 +43,3 @@ Les Lakers ont remporté leur tout premier championnat de la NBA en [[1949]], se
 L'un des faits les plus étonnants à leur sujet est que les Lakers détiennent le record du plus grand nombre de séries de victoires consécutives avec 33 victoires lors de la saison [[1971-1972]], un exploit qui n'a pas encore été dépassé. 
 
 En plus de leur succès sur le terrain, les [[Los Angeles Lakers]] sont connus pour avoir accueilli certains des plus grands noms du basket-ball, comme [[Magic Johnson]], [[Kareem Abdul-Jabbar]], et plus récemment [[LeBron James]], renforçant leur statut emblématique dans l'histoire du sport.
-
-###### Archives questions
-
-Quel est le nom de l'équipe qui a été fondée en 1947 sous le nom de [[Minneapolis Lakers]] avant de déménager en [[Géographie/Californie]] en 1960? <!-- cm003 remplacée 2026-11-23 -->

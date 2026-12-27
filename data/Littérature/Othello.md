@@ -45,11 +45,3 @@ Cette œuvre explore les thèmes de la jalousie, de la trahison et du racisme à
 Un fait étonnant concernant [[Littérature/Othello]] est qu'elle a été une des rares pièces de [[Shakespeare]] à être basée sur un personnage historique, l’histoire serait inspirée par un récit de [[Giraldi Cinthio]] écrit en 1565 dans ses "Hecatommithi".  
 
 Le personnage d'[[Littérature/Othello]] a été joué pour la première fois par un acteur noir sur scène par [[Ira Aldridge]] en 1833, à une époque où cela était extrêmement rare, ce qui marque un tournant dans la représentation théâtrale.
-
-###### Archives questions
-
-Dans quelle tragédie de [[William Shakespeare]], écrite en 1603, un [[Mauresque]] est-il général de l'armée [[vénitienne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage célèbre de [[Shakespeare]], marié à [[Desdémone]], est connu pour sa jalousie qui le pousse à tuer son épouse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre de [[Shakespeare]], le personnage d'[[Iago]] manipule-t-il les autres pour se venger de [[Cassio]] et le protagoniste principal ? <!-- cm003 remplacée 2026-11-23 -->

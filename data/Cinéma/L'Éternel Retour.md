@@ -49,11 +49,3 @@ Cette œuvre a marqué le cinéma français par son écriture poétique et la mu
 Le concept de récurrence thématique se retrouve également dans des œuvres internationales, comme "[[Un jour sans fin]]" de [[Harold Ramis]] sorti en 1993, qui explore la répétition et les apprentissages itératifs au cœur de la même journée.
 
 C'est aussi un concept philosophique de [[Friedrich Nietzsche]]. "Est-ce que tu vis ta vie **comme si elle valait d’être revécue pour l’éternité** ?"
-
-###### Archives questions
-
-Dans quel film de 1943, réalisé par [[Jean Delannoy]] et scénarisé par [[Jean Cocteau]], retrouve-t-on une réinterprétation moderne du mythe d'[[Orphée]] et [[Eurydice]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film romantique en noir et blanc met en scène [[Jean Marais]] et [[Madeleine Sologne]] dans le contexte d'une réactualisation des mythes grecs, sorti pendant l'occupation en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film une célèbre scène de baiser se déroule sur une mer agitée, étant un exemple de l'influence du style poétique de [[Jean Cocteau]] dans le cinéma des années 1940 ? <!-- cm003 remplacée 2026-11-23 -->

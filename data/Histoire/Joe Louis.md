@@ -47,7 +47,3 @@ Champion du monde des poids lourds de [[1937]] à [[1949]], il est célèbre pou
 Son combat légendaire de [[1938]] contre [[Max Schmeling]] est devenu un symbole de résistance contre le régime nazi, marquant les esprits bien au-delà du sport. 
 
 Un fait étonnant à son sujet est qu'après sa retraite, [[Joe Louis]] est devenu brièvement catcheur professionnel pour faire face à ses dettes fiscales, une tournure inattendue pour un champion de son envergure.
-
-###### Archives questions
-
-Quel boxeur a été honoré par une exposition mondiale en 1970, près de deux décennies après sa retraite, immortalisant sa carrière et son impact dans le monde de la boxe ? <!-- cm003 archivée 2026-11-23 -->

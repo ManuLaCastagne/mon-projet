@@ -44,7 +44,3 @@ Girardelli a remporté la Coupe du monde générale de ski alpin à cinq reprise
 Un fait peu connu est que malgré sa dominance en ski alpin, il a dû affronter de nombreuses blessures tout au long de sa carrière, témoignant de sa résilience et de son endurance. 
 
 On considère souvent [[Marc Girardelli]] comme l'un des plus grands skieurs, et sa capacité à exceller sous les couleurs du [[Luxembourg]] tout en étant né en [[Autriche]] est un sujet de curiosité et un atout pour des questions de quiz de culture générale.
-
-###### Archives questions
-
-Quel sportif, né en 1963 au [[Liechtenstein]], a concouru pour l'[[Autriche]] et a remporté deux médailles d'argent aux [[Jeux olympiques d'hiver]] de 1992 à Albertville et a remporté cinq fois la [[Coupe du monde de ski alpin]] entre 1985 et 1993, sans jamais obtenir de médaille d'or olympique ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

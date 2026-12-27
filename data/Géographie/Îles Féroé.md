@@ -45,13 +45,3 @@ Ses paysages spectaculaires, composés de falaises abruptes et de montagnes esca
 Fait étonnant, les Îles Féroé possèdent le plus long tunnel sous-marin de l'archipel, l'[[Eysturoyartunnilin]], inauguré en 2020, qui mesure pas moins de 11,24 kilomètres.
 
 Depuis leur découverte par les moines irlandais au 6ème siècle, ces îles ont traversé plusieurs régimes politiques, devenant finalement une région autonome sous la souveraineté du [[Danemark]] en 1948.
-
-###### Archives questions
-
-Quel territoire autonome danois, situé dans l'Atlantique Nord, est composé de 18 îles volcaniques et est connu pour sa population de moutons, surpassant celle des habitants ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel, sous souveraineté danoise depuis 1948, utilise le [[króna féroïen]] comme monnaie découlant de la [[couronne danoise]], bien que le Danemark fasse partie de l'[[Union européenne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'îles, célèbre pour son absence totale de forêts naturelles, est le site où se tient chaque année le [[G! Festival]], un événement de musique en plein air célébré depuis 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel danois autonome depuis 1948, situé au nord de l'Ecosse, a pour chef-lieu la ville de [[Torshavn]] ? <!-- cm003 remplacée 2026-11-23 -->

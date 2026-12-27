@@ -45,9 +45,3 @@ Ce personnage sage et imperturbable est essentiel pour son village grâce à sa 
 Un fait étonnant est que Panoramix a été inspiré par les druides celtes, mais contrairement à eux, il est l'unique maître de la potion magique, un privilège exceptionnel non partagé par ses pairs historiques. 
 
 La série où il intervient a débuté dans le magazine [[Pilote]] le 29 octobre 1959, et elle est traduite en plus de 100 langues et dialectes, devenant un phénomène mondial en bande dessinée.
-
-###### Archives questions
-
-Quel druide du village gaulois, dans l'album "[[Astérix et Cléopâtre]]" publié en 1965, aide [[Astérix]] et [[Obélix]] en se rendant en [[Géographie/Égypte]] pour bâtir un palais en trois mois ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du druide qui, dans l'album "[[Le Domaine des dieux]]" publié en 1971, tente de protéger la forêt sacrée des intentions de l'Empereur [[Jules César]] ? <!-- cm003 remplacée 2026-11-23 -->

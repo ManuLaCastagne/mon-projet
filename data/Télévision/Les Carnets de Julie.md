@@ -43,11 +43,3 @@ Un fait étonnant peu connu est que lors de l'édition spéciale diffusée en 20
 L'émission a contribué à mettre en lumière des recettes et traditions locales, souvent oubliées, tout en valorisant la richesse et la diversité culinaire du pays. 
 
 Avec un format d'environ 52 minutes par épisode, [[Les Carnets de Julie]] continue de séduire un large public grâce à sa combinaison de découvertes culinaires et de rencontres humaines.
-
-###### Archives questions
-
-Dans quelle émission de [[France 3]], les téléspectateurs peuvent-ils découvrir des spécialités locales avec l'animatrice [[Julie Andrieu]], depuis son lancement en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français, lancé en [[2012]], explore la richesse du patrimoine culinaire régional à travers des récits de voyage gastronomiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre d'émission, présentée par [[Julie Andrieu]], combine aventure culinaire et découverte de terroirs à la télévision française ? <!-- cm003 remplacée 2026-11-23 -->

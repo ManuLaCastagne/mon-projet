@@ -45,11 +45,3 @@ Leur style délicieux mélange de zouk, de cadence et de variétés françaises 
 Fait surprenant, leur album "Le bal masqué", sorti en 1984, a connu un succès fulgurant, obtenant un disque d'or en seulement quelques mois après sa sortie. 
 
 De plus, le groupe continue de se produire, captivant plusieurs générations avec leurs concerts hauts en couleur, démontrant ainsi leur longévité impressionnante dans l'industrie musicale.
-
-###### Archives questions
-
-Quel groupe musical, formé en 1982, est connu pour ses tubes festifs tels que "Ça fait rire les oiseaux" et "Le bal masqué", et véhicule une ambiance joviale et colorée inspirée des [[Antilles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a sorti l'album "Vive le Douanier Rousseau !" en 1983, réputé pour son succès commercial et pour avoir renforcé la popularité de la [[musique zouk]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe français est devenu célèbre grâce à sa performance lors d'événements emblématiques tels que le [[carnaval de Paris]] et a marqué les esprits lors des célébrations du [[Bicentenaire de la Révolution française]] en 1989 ? <!-- cm003 remplacée 2026-11-23 -->

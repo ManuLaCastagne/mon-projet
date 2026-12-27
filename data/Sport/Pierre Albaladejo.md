@@ -47,7 +47,3 @@ Originaire de la région landaise, [[Pierre Albaladejo]] est célèbre pour une 
 Outre sa carrière de joueur, il s'est reconverti en tant que commentateur sportif, marquant de son empreinte le journalisme sportif français pendant plusieurs décennies. 
 
 Un fait moins connu sur [[Pierre Albaladejo]] est qu'il détient un record unique: il est l'un des très rares joueurs à avoir marqué deux coups de pied de plus de 50 mètres en un seul match international.
-
-###### Archives questions
-
-Quel joueur de [[rugby]] emblématique a été présent lors du [[Tournoi des Cinq Nations]] victorieux de [[la France]] en [[1959]] et [[1961]] ? <!-- cm003 remplacée 2026-11-23 -->

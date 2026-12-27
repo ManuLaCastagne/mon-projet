@@ -39,7 +39,3 @@ Quel groupe militaire a gouverné l'[[Égypte]] et le [[Levant]] avant de céder
 Les [[Mamelouks]], originellement des esclaves-soldats, ont exercé une influence considérable au [[Moyen-Orient]] et en [[Afrique du Nord]] du IXe au XIXe siècle. Ils ont formé plusieurs dynasties, dont la plus célèbre est le sultanat mamelouk d'[[Égypte]], qui a régné de 1250 à 1517, renversé ensuite par les [[Ottomans]]. 
 
 Fait étonnant, les Mamelouks ont réussi un exploit singulier : ils ont mis fin à la campagne de conquête des Mongols lors de la bataille d'[[Aïn Djalout]] en 1260, marquant ainsi la première défaite majeure des Mongols dans le monde islamique. Bien que l'usage des Mamelouks en tant que force militaire se soit réduit, leur influence a perduré, certains devenant même souverains à part entière comme le mamelouk [[Qalawun]] qui a consolidé son règne et construit plusieurs monuments encore visibles au Caire aujourd'hui.
-
-###### Archives questions
-
-Quel corps de soldats d'élite, composé principalement d'esclaves soldats d'origine turque et caucasienne, a défendu avec succès [[Le Caire]] contre l'invasion des [[Mongols]] à la bataille d'[[Aïn Djalout]] en [[1260]] ? <!-- cm003 remplacée 2026-11-23 -->

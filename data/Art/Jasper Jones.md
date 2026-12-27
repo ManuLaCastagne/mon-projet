@@ -44,7 +44,3 @@ Cette œuvre aborde des thèmes universels tels que le racisme, la perte de l'in
 Fait étonnant, "Jasper Jones" est souvent surnommé le "To Kill a Mockingbird australien" en raison de sa similitude avec le célèbre roman de [[Harper Lee]], notamment dans son traitement des préjugés raciaux et sociaux. 
 
 En 2017, le roman a été adapté en film, consolidant encore davantage son statut incontournable dans la littérature australienne contemporaine.
-
-###### Archives questions
-
-Quelle oeuvre littéraire a remporté le [[Prix d'Australie Occidentale de la fiction populaire]] en 2009 et se concentre sur l'impact d'un meurtre sur une communauté fictive ? <!-- cm003 archivée 2026-11-23 -->

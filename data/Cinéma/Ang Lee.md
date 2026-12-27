@@ -47,11 +47,3 @@ Il a réalisé des films acclamés sur la scène internationale, notamment "[[Ti
 Un fait étonnant sur [[Ang Lee]] est qu'il est le premier réalisateur à avoir remporté deux Oscars pour le meilleur réalisateur pour des films en 3D, avec "[[L'Odyssée de Pi]]" en 2012. 
 
 Malgré sa notoriété, [[Ang Lee]] a étudié initialement dans un domaine très éloigné du cinéma, en obtenant un diplôme en théâtre de l'[[Université de l'Illinois]] avant de se spécialiser dans la réalisation à [[New York University]] en 1985.
-
-###### Archives questions
-
-Quel réalisateur a révolutionné le cinéma avec l'utilisation de [[High Frame Rate]] en 2012 pour le film [[L'Odyssée de Pi]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté son premier [[Oscar du meilleur réalisateur]] pour le film [[Brokeback Mountain]] en 2006 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste est devenu le premier réalisateur asiatique à remporter l'[[Oscar du meilleur réalisateur]] à deux reprises en 2016 pour le film [[Un jour dans la vie de Billy Lynn]] ? <!-- cm003 remplacée 2026-11-23 -->

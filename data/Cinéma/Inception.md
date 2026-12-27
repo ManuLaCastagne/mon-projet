@@ -45,7 +45,3 @@ L'acteur principal, [[Leonardo DiCaprio]], y incarne un voleur spécialisé dans
 Fait étonnant, le film a nécessité près de dix ans de préparation par [[Christopher Nolan]], car il a commencé à travailler sur le scénario dès l'année [[2001]]. 
 
 Enfin, [[Inception]] a remporté quatre [[Oscars]] en [[2011]], dont celui des Meilleurs effets visuels, soulignant l'innovation technologique marquante qui a marqué le film.
-
-###### Archives questions
-
-Quel film, gagnant de quatre [[Oscars]] en 2011, notamment pour ses effets visuels, s'appuie sur un scénario original écrit par [[Christopher Nolan]] qui joue sur les perceptions de la réalité ? <!-- cm003 remplacée 2026-11-23 -->

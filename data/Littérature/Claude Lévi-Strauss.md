@@ -56,7 +56,3 @@ Dans « [[Tristes Tropiques]] », publié en 1955, il revient sur ses travaux de
 Ce qui est moins connu, c'est que [[Claude Lévi-Strauss]] détient le record de longévité en tant qu’académicien de l'Académie française, ayant été élu en 1973 et étant resté membre jusqu'à sa mort à l'âge remarquable de 100 ans. <!-- cm036 corrigée 2026-12-04 (signalement PO) -->
 
 Dans son ouvrage phare publié en 1955, "[[Tristes Tropiques]]", il revisite ses expériences de terrain en [[Amazonie]], en combinant souvenirs personnels et analyse anthropologique, offrant ainsi un regard unique et novateur sur la diversité culturelle. <!-- cm036 corrigée 2026-12-04 (signalement PO) -->
-
-###### Archives questions
-
-Quelle figure éminente du XXe siècle, célèbre pour sa réflexion sur la mythologie et ayant dirigé les publications de la collection [[Bibliothèque de la Pléiade]] dès 1973, est souvent reconnu comme l'un des pionniers de l'anthropologie moderne ? <!-- cm003 remplacée 2026-11-23 -->

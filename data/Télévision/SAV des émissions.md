@@ -41,11 +41,3 @@ Dans ce format court, les deux comédiens répondaient à des messages fictifs d
 Un fait étonnant est que cette émission a atteint un total de 1 674 sketches au cours de ses sept années de diffusion, un nombre impressionnant pour un contenu humoristique quotidien. 
 
 D'ailleurs, le [[SAV des émissions]] a également permis à [[Omar Sy]] de se lancer dans une carrière internationale, l'aidant à obtenir le rôle principal dans le film à succès "[[Intouchables]]" en 2011.
-
-###### Archives questions
-
-Comment s'appelle le programme de [[Canal+]] qui récapitulait les moments marquants et les erreurs des émissions télévisées entre [[2009]] et [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel segment présenté par [[Omar Sy]] et [[Fred Testot]] portait un regard ironique sur les émissions de télévision et existait de [[2009]] à [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel service humoristique de [[Canal+]] a été lancé en [[2009]] pour commenter avec dérision les événements télévisuels survenus la veille ? <!-- cm003 archivée 2026-11-23 -->

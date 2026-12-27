@@ -43,9 +43,3 @@ Quelle actrice écrit et joue avec [[Jean-Pierre Bacri]] la pièce ''[[Cuisine e
 [[Agnès Jaoui]] est une actrice née à [[Antony]] en 1964, scénariste et réalisatrice française reconnue pour son travail unique et collaboratif dans le cinéma. Elle a remporté le César du meilleur scénario original ou adaptation à trois reprises, notamment pour les films [[Le Goût des autres]] en 2001 et [[Comme une image]] en 2005, tous deux réalisés en collaboration avec [[Jean-Pierre Bacri]]. 
 
 En 2018, elle a sorti [[Place publique]], un film qui a une fois de plus affirmé son talent pour la comédie sociale et la critique des mœurs. [[Agnès Jaoui]] a également été nommée Officier de l'Ordre des Arts et des Lettres en 2014, soulignant sa contribution exceptionnelle au cinéma français.
-
-###### Archives questions
-
-Quelle actrice, scénariste et réalisatrice, connue pour sa collaboration avec [[Jean-Pierre Bacri]] ? Ils ont adapté ensemble leurs propres pièces de théâtre et ont travaillé pour [[Alain Resnais]]. <!-- cm003 remplacée 2026-11-23 -->
-
-A quelle actrice doit-on la réalisation des films "Le Goût des autres" en 2001 et "Place publique" en 2018 ? <!-- cm003 remplacée 2026-11-23 -->

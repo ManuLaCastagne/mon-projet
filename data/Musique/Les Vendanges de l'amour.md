@@ -45,9 +45,3 @@ La mélodie de la chanson, empreinte de douceur et de nostalgie, a été compos�
 Un fait étonnant est que le titre n’a pas seulement eu du succès en France, mais a également été adapté en anglais sous le titre "The Wine of Love," témoignant de son impact international. 
 
 Un autre élément notable est que la chanson a été intégrée dans une série télévisée britannique en 1964, devenant ainsi une rare connexion culturelle entre la France et le Royaume-Uni grâce à une œuvre francophone.
-
-###### Archives questions
-
-Quel succès musical des années 1960 est resté célèbre pour ses éléments thématiques centrés sur les récoltes de [[vigne]] et la romance ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson a été reprise par le groupe [[Terrorgruppe]] en 1995, soulignant son impact durable à travers les décennies ? <!-- cm003 remplacée 2026-11-23 -->

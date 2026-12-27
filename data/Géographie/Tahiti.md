@@ -51,11 +51,3 @@ Cette île est célèbre pour son sommet, le mont [[Orohena]], qui culmine à 2 
 Un fait étonnant est que Tahiti a accueilli les premiers [[Jeux du Pacifique]] en 1971, marquant une étape importante dans le développement sportif de la région. 
 
 Son chef-lieu est [[Papeete]], une ville qui offre un mélange unique de cultures polynésienne et française, attirant de nombreux touristes chaque année.
-
-###### Archives questions
-
-Quelle île est célèbre pour son marché couvert situé à [[Papeete]], offrant des produits traditionnels tels que des pareus et des monoi ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire a été annexé par la France en 1842 pour établir un protectorat dans le [[Pacifique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel lieu se situe le sommet du [[Mont Orohena]], le plus haut point de l'île d'une hauteur de 2 241 mètres ? <!-- cm003 remplacée 2026-11-23 -->

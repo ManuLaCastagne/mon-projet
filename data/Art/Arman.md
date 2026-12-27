@@ -53,9 +53,3 @@ Il s'est illustré par ses accumulations d'objets, une technique où il agrandis
 Fait étonnant, en 1960, [[Arman]] fait sensation avec une performance intitulée "Le Plein", où il remplit entièrement la galerie [[Iris Clert]] à [[Paris]] d'ordures, devenant ainsi l'une des premières œuvres d'art à interroger directement l'accumulation de déchets. 
 
 Il a passé une grande partie de sa vie aux [[États-Unis]], où il est décédé en 2005, laissant un héritage artistique influent dans le monde entier.
-
-###### Archives questions
-
-Quel artiste franco-américain, né en 1928 à [[Nice]], est connu pour ses accumulations et a participé au groupe des [[Nouveaux Réalistes]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a changé son nom à partir de la contraction de son prénom, [[Armand Pierre Fernandez]], pour devenir mondialement connu ? <!-- cm003 remplacée 2026-11-23 -->

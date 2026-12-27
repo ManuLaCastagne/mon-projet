@@ -47,9 +47,3 @@ Il a cofondé et dirigé [[Canal+]] à partir de 1984, jouant un rôle clé dans
 Fait étonnant, [[Pierre Lescure]] a commencé sa carrière en tant que journaliste au journal [[L'Humanité]] en 1965, avant de rejoindre la télévision en 1968 sur [[ORTF]], ce qui témoigne de sa polyvalence professionnelle. 
 
 En 2014, il a été élu président du [[Festival de Cannes]], un poste qu'il a occupé jusqu'en 2022, ce qui en fait l'une des personnalités les plus influentes du monde cinématographique français.
-
-###### Archives questions
-
-Qui a succédé à [[Michel Drucker]] en tant que président du jury du festival de [[Cannes]] en [[2014]] pour la catégorie [[Un certain regard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien directeur de [[Radio France]] a été nommé président de l'[[Institut national de l'audiovisuel]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

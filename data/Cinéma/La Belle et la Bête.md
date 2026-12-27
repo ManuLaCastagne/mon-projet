@@ -41,11 +41,3 @@ Le film a été tourné en pleine période d'après-guerre, créant un contraste
 Un fait étonnant peu connu est que [[La Belle et la Bête]] a été le premier film non anglophone à être projeté au prestigieux [[Festival de Cannes]] en 1946, même si ce n’est qu’en 1997 que le festival a décidé de décerner officiellement la [[Palme d'or]]. 
 
 Cela a contribué à renforcer sa notoriété internationale, bien avant l'adaptation animée de [[Disney]] sortie en 1991.
-
-###### Archives questions
-
-Quel film d'animation emblématique a vu ses chansons, composées par [[Howard Ashman]] et [[Alan Menken]], remporter deux [[Oscars]] lors de la cérémonie de 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film sorti en 1991, produit par [[Walt Disney Pictures]], a marqué l'histoire en devenant le premier long métrage d'animation à être nominé pour l'[[Oscar du meilleur film]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, basé sur un conte de [[Jeanne-Marie Leprince de Beaumont]], a été réimaginé en live-action dans une version sortie en 2017, mettant en vedette [[Emma Watson]] dans le rôle principal ? <!-- cm003 archivée 2026-11-23 -->

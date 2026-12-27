@@ -50,9 +50,3 @@ Il s'est particulièrement illustré lors du [[Vendée Globe]] 2020-2021, une co
 Un fait étonnant à son sujet est qu'il a commencé à naviguer à l'âge de six ans, et avant de se lancer dans la voile professionnelle, il a étudié l'architecture navale à l'[[Université de Southampton]]. 
 
 [[Charlie Dalin]] a également remporté la [[Route du Rhum]] en [[2018]] dans la catégorie des [[IMOCA 60]], ce qui fait de lui l'un des navigateurs les plus performants de sa génération.
-
-###### Archives questions
-
-Quel marin a mené l'[[IMOCA]] [[Apivia]] à la victoire en temps réel lors de la [[Transat Jacques Vabre]] [[2019]] en établissant un record de vitesse sur cette course de classe ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel skipper a établi une prouesse en 2023 en étant atteint d'un cancer ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

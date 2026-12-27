@@ -41,7 +41,3 @@ En 133 avant J.-C., [[Tiberius Gracchus]] devint tribun de la plèbe et proposa 
 Son frère, [[Gaius Gracchus]], poursuivit les réformes après avoir été élu tribun en 123 avant J.-C., élargissant les droits des citoyens et établissant une loi visant à fournir du grain à prix réduit au peuple.
 
 Un fait peu connu est que l'un des impacts durables des réformes des frères Gracchus fut la série de tensions politiques accrues qu'elles déclenchèrent, contribuant ainsi indirectement à la chute de la République romaine.
-
-###### Archives questions
-
-Quel est le prénom du tribun de la plèbe, assassiné en [[133 avant JC]], après avoir tenté de limiter la taille des domaines publics possédés par les [[patriciens]] ? <!-- cm003 archivée 2026-11-23 -->

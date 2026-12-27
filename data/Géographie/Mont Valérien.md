@@ -48,11 +48,3 @@ Il est connu pour son mémorial dédié aux soldats morts pour la France, inaugu
 Un fait étonnant est que le mont a abrité un télégraphe optique, mis en place en 1834 par [[Claude Chappe]], permettant de transmettre des messages entre [[Paris]] et [[Rouen]].
 
 De plus, le [[Mont Valérien]] a joué un rôle crucial pendant la [[Seconde Guerre mondiale]], devenant un lieu d'exécution pour plus de 1 000 résistants et otages, une mémoire que commémore aujourd'hui le Mémorial de la France combattante.
-
-###### Archives questions
-
-Quel site, situé à [[Suresnes]], a joué un rôle clé en France depuis sa construction en 1841 comme fort militaire, et est connu pour sa vue panoramique sur la capitale française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument commémoratif a été inauguré en 1960 par le président [[Charles de Gaulle]] pour honorer les combattants de la [[Résistance]] française, situé sur une colline bien connue des alentours de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel haut lieu de mémoire est traversé par un sentier historique ouvert en 2003, retraçant les événements marquants de la vie de milliers de résistants pendant la [[Seconde Guerre mondiale]], situé à l'ouest de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

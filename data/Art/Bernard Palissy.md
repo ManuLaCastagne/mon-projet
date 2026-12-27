@@ -47,9 +47,3 @@ Il est particulièrement célèbre pour avoir découvert un procédé de glaçur
 L'un de ses chefs-d'œuvre, la série des "[[rustiques figulines]]", consistait en des pièces ornées de représentations de plantes et d'animaux moulés directement à partir de la nature, utilisant sa technique innovante de glaçure pour capter leur essence.
 
 Fait étonnant, après avoir passé une grande partie de sa vie à faire face à des dettes et à l'adversité, [[Bernard Palissy]] fut finalement emprisonné comme hérétique à la prison de la Bastille, où il mourut en 1590, intensifiant la fascination pour son histoire et son œuvre.
-
-###### Archives questions
-
-Quel artiste et potier du XVIe siècle, connu pour ses céramiques à la glaçure brillante, a inspiré le style de [[faïence rustique]] à [[Fontainebleau]] en 1564 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel innovateur a transformé l'art de la poterie en France en réalisant des expériences sur les émaux et a été nommé potier du roi [[Henri II]] en 1558 ? <!-- cm003 remplacée 2026-11-23 -->

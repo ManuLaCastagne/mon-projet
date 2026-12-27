@@ -43,9 +43,3 @@ Présentée entre autres par [[Jean-Luc Reichmann]], puis par [[Tex]], et enfin 
 Un fait étonnant concernant [[Z'Amours]] est que le record du plus long baiser échangé sur le plateau est de 3 minutes et 20 secondes, établi en 2010, un record encore à battre dans le cadre de l'émission. 
 
 Après 26 ans de diffusion, l'émission s'est terminée en 2021, laissant derrière elle une empreinte indélébile dans le paysage télévisuel français.
-
-###### Archives questions
-
-Quelle émission de divertissement a remplacé "[[Les Mariés de l'A2]]" sur [[France 2]] et s'est longtemps intéressée à la vie de couples jusqu'à son arrêt en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'émission où [[Tex]], ancien animateur, a posé des questions sur des anecdotes amoureuses jusqu'en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

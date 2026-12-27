@@ -28,9 +28,3 @@ Quel mot était utilisé pour désigner un membre du personnel d'un seigneur, do
 Le terme "estafier" désigne un domestique ou un serviteur chargé d'accompagner et de servir son maître dans un entourage aristocratique, notamment pendant la période de la Renaissance. 
 
 À la cour des [[Valois]], les estafiers étaient souvent employés pour porter les armes de leurs seigneurs et les protéger lors de leurs déplacements. 
-
-###### Archives questions
-
-Quel est le terme désignant un valet d'armes ou domestique chargé des soins des chevaux, notamment durant l'époque de la [[Renaissance]], qui peut être retrouvé dans l'œuvre de [[Rabelais]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom donné aux jeunes gens bien vêtus, souvent de noble naissance, qui servaient à cheval les chevaliers ou les personnalités importantes, surtout pendant les périodes de guerre, tel qu'évoqué dans certains écrits de [[Molière]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -9,7 +9,3 @@ culture_g_justification: "Notion religieuse et historique classique, liée notam
 ###### Questions
 
 Quelle peine ecclésiastique, qui exclut le baptisé de la communion des fidèles, a frappé [[Martin Luther]] et le roi [[Henri VIII]] d'Angleterre ?
-
-###### Archives questions
-
-Question : Condamnation de [[Martin Luther]] et du roi [[Henri VIII]] d'Angleterre. Peine ecclésiastique excluant le baptisé catholique de la communion des fidèles, je suis… <!-- cm072 corriger 2026-12-23 -->

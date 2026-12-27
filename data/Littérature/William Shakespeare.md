@@ -54,11 +54,3 @@ Il a écrit 37 pièces de théâtre et 154 sonnets, explorant des thèmes univer
 Un fait étonnant est que [[Shakespeare]] détient le record du dramaturge le plus joué dans le monde, avec certaines de ses œuvres comme [[Hamlet]] et [[Roméo et Juliette]] jouées des milliers de fois à travers les siècles. 
 
 En 1582, il épouse [[Anne Hathaway]], et malgré sa renommée, il n'existe aucun manuscrit de sa main à l'exception de six signatures autographes.
-
-###### Archives questions
-
-Quel auteur, né en 1564 à [[Stratford-upon-Avon]], est souvent considéré comme le plus grand dramaturge de la langue anglaise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur de la célèbre question philosophique "Être ou ne pas être", tirée de la pièce [[Hamlet]] publiée pour la première fois en 1603 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain du [[XVIe siècle]] a inventé plus de [[1 700]] mots en anglais, dont "assassination" et "bump" ? <!-- cm003 archivée 2026-11-23 -->

@@ -42,7 +42,3 @@ Bien que la véritable identité de [[Gaspard Hauser]] demeure incertaine, certa
 Fait étonnant, en 1833, à seulement 21 ans, [[Gaspard Hauser]] fut mortellement blessé par une arme blanche dans des circonstances mystérieuses, laissant derrière lui un message cryptique affirmant qu'il avait été manipulé par un ennemi inconnu. 
 
 Sa mort a alimenté de nombreuses théories du complot et reste un exemple fascinant des mystères inexpliqués de l'histoire, suscitant un intérêt renouvelé à chaque génération.
-
-###### Archives questions
-
-Qui est surnommé l'[[orphelin de l'Europe]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

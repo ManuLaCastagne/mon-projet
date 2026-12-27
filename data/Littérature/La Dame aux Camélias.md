@@ -40,7 +40,3 @@ Née sous le nom d’[[Alphonsine Plessis]] le 15 janvier [[1824]] à [[Nonant-l
 L’œuvre a été adaptée seulement cinq ans après sa publication en opéra sous le titre [[La Traviata]], créé le 6 mars [[1853]] au théâtre [[La Fenice]] de [[Venise]], sur une musique de [[Giuseppe Verdi]] et un livret de [[Francesco Maria Piave]].
 
 Le récit met en scène l’amour contrarié entre [[Marguerite Gautier]] et [[Armand Duval]], sur fond de différences sociales, de maladie et de renoncement.
-
-###### Archives questions
-
-Quel récit, mêlant mélodrame et critique sociale, met en scène un amour tragique face à l'hypocrisie du [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

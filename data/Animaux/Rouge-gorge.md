@@ -38,11 +38,3 @@ Un fait peu connu est que le rouge-gorge a été élu "Oiseau national du Royaum
 Ce passereau a la particularité de défendre son territoire de manière très agressive, n’hésitant pas à attaquer violemment même ses propres congénères pour protéger sa zone. 
 
 Autre fait surprenant, les jeunes rouge-gorges n’ont pas encore le plastron orange caractéristique, mais plutôt un plumage brun tacheté, ce qui leur permet de se camoufler efficacement dans leur environnement.
-
-###### Archives questions
-
-Quel petit passereau est connu pour être le sujet d’un poème célèbre de [[John Keats]] intitulé "[[To the Redbreast]]", publié en [[1816]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau au plumage distinctif a été élu [[Bird of the Year]] au [[Royaume-Uni]] en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau est souvent associé aux cartes de [[Noël]] dans la tradition britannique en raison de sa présence hivernale et de son comportement apprivoisé, parfois observé dans les jardins ? <!-- cm003 remplacée 2026-11-23 -->

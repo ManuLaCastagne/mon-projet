@@ -32,7 +32,6 @@ culture_g_justification: "Fondateur de la linguistique moderne, dont les notions
 revue_claude: 2026-12-11
 ---
 
-
 ![Image de Ferdinand de Saussure](https://upload.wikimedia.org/wikipedia/commons/6/69/Ferdinand_de_Saussure_by_Jullien_Restored.png)
 
 ###### Questions
@@ -49,7 +48,3 @@ Son approche novatrice repose sur la distinction entre la langue et la parole, u
 Fait étonnant : bien que contemporain de figures majeures comme [[Sigmund Freud]] et [[Émile Durkheim]], Saussure a été pratiquement inconnu en dehors des cercles académiques de son vivant, et ce n'est qu'après la publication posthume de ses travaux que son influence s'est réellement manifestée.
 
 Il a enseigné à l'Université de Genève dès 1891, où il a contribué à forger le cadre théorique qui allait donner naissance au structuralisme, un courant de pensée décisif pour les travaux de penseurs comme [[Claude Lévi-Strauss]] et [[Roland Barthes]].
-
-###### Archives questions
-
-Quel linguiste suisse, né en 1857 à [[Genève]], a influencé les travaux de [[Roland Barthes]] et de [[Claude Lévi-Strauss]] avec ses théories structurales sur la langue et le langage ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

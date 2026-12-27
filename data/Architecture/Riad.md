@@ -40,11 +40,3 @@ Ces magnifiques habitations sont surtout répandues dans les médinas des villes
 Il est intéressant de noter que le plus grand [[Riad]] du monde se trouve à [[Marrakech]] et fait partie du palais de la [[Bahia]], qui s'étend sur environ 8 hectares. 
 
 En 1918, certains [[Riad]] ont été transformés en hôtels de luxe, offrant ainsi aux visiteurs un aperçu de la tradition architecturale marocaine tout en s'adaptant aux conforts modernes.
-
-###### Archives questions
-
-Quelle ville est le foyer du [[Masmak Fort]], une forteresse construite en 1865 qui a joué un rôle clé dans la réunification de [[l'Arabie saoudite]] par [[Abdulaziz Ibn Saoud]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville abrite le [[Riyadh Tower]], également connue sous le nom de [[Kingdom Center]], achevée en 2002 ? <!-- cm003 archivée 2026-11-23 -->
-
-Où se trouve le [[Centre de conférences King Abdulaziz]], un des principaux exemples d'architecture moderne en [[Arabie saoudite]], inauguré en 2016 ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,9 +45,3 @@ Située en Italie, l'histoire de la famille Scorta s'étend sur près d'un sièc
 Un fait étonnant à propos de ce livre est qu'en 2015, soit onze ans après sa publication, il a été choisi pour représenter la littérature française dans l'opération "10 livres qui ont marqué la décennie", une initiative visant à promouvoir la lecture à travers le monde. 
 
 Laurent Gaudé, avec ce roman, parvient à capter l'intensité du Sud de l'Italie, teintée de chaleur, de passion et de traditions familiales ancestrales, qui en font une œuvre profondément envoûtante.
-
-###### Archives questions
-
-Quel récit suit la famille de [[Rocco Scorta Mascalzone]] sur plusieurs générations dans un petit village du sud de l'[[Italie]], explorant les thèmes de la destinée et de la rédemption ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[littérature contemporaine]], se déroulant en [[Apulie]], illustre la puissance du soleil et la rudesse de la vie à travers l'histoire poignante des descendants d'un brigand italien ? <!-- cm003 remplacée 2026-11-23 -->

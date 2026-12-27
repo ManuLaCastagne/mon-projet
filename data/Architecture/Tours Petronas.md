@@ -47,13 +47,3 @@ Quels gratte-ciel jumeaux d'environ 452 m, reliés par une passerelle aux 41e et
 ###### Description
 
 Les [[Tours Petronas 1]], situées à [[Kuala Lumpur]] en [[Malaisie]], ont été les plus hauts gratte-ciel du monde de leur inauguration en 1998 jusqu'en 2004, culminant à 452 mètres. Elles ont été conçues par l'architecte [[César Pelli]] et symbolisent la fierté nationale ainsi que le développement rapide du pays. Un fait étonnant est que le pont aérien à double étage, situé au 41ème et 42ème étage, est considéré comme le plus haut pont à deux niveaux entre tours jumelles. Chaque tour a été construite par une entreprise différente, créant une compétition tacite entre la société japonaise et la société sud-coréenne qui les ont respectivement érigées.
-
-###### Archives questions
-
-Dans quelle ville de [[Kuala Lumpur]] inaugurée en 1996, se trouvent les [[Tours Petronas 1]] qui ont été les plus hautes du monde de 1998 à 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Les [[Tours Petronas 1]] en [[Malaisie]] ont été conçues par quel architecte argentin, connu pour être terminé en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment, situé en [[Malaisie]], a surpassé la [[Willis Tower]] de [[Chicago]] en tant que plus haute structure du monde à partir de 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Question : Nous sommes reliées par une passerelle vitrée entre les 41e et 42e étages.  [[Edifices]] jumeaux d'environ 452 m de haut, dominant la capitale de la [[Malaisie]], [[Kuala Lumpur]], nous sommes… <!-- cm072 corriger 2026-12-23 -->

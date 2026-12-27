@@ -41,9 +41,3 @@ Fait surprenant, il est également l'auteur de "La Mandragore", une comédie th�
 Pendant sa carrière, [[Machiavel]] a servi la République florentine en tant que diplomate, ce qui lui a permis d'observer de près les jeux de pouvoir des maisons régnantes européennes, renforçant ainsi ses réflexions politiques. 
 
 Il est mort en [[1527]], laissant derrière lui une oeuvre controversée et influente, qui continue à être étudiée pour sa pertinence dans la compréhension des stratégies politiques modernes.
-
-###### Archives questions
-
-Quel penseur de la Renaissance a servi comme diplomate à [[Florence]] et fut emprisonné en [[1513]], l'accusant de comploter contre les [[Médicis]] après leur retour au pouvoir ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel conseiller politique né en [[1469]] est souvent associé à la phrase « la fin justifie les moyens », bien qu'il ne l'ait jamais réellement écrite ? <!-- cm003 archivée 2026-11-23 -->

@@ -49,9 +49,3 @@ Elle est notamment reconnue pour avoir été la [[première femme]] à présente
 Fait étonnant, en 2012, elle détient un record pour avoir interviewé quatre candidats à l'élection présidentielle le même soir dans un dispositif inédit sur [[TF1]], démontrant sa capacité à gérer des situations journalistiques complexes. 
 
 Après son départ de [[TF1]] en 2012, elle rejoint [[D8]], devenue plus tard [[C8]], pour animer de nouveaux programmes d'information, consolidant ainsi sa présence dans le paysage audiovisuel.
-
-###### Archives questions
-
-Qui a remporté le prix de la Meilleure journaliste au [[TV Notes]] en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle animatrice a été membre du jury pour l'élection de [[Miss France]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

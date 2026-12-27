@@ -46,9 +46,3 @@ Occupant un site conçu initialement au [[XVIIe siècle]] par [[Louis XIV]] pour
 Une information surprenante est que le musée accueille le tombeau de [[Napoléon Bonaparte]], placé là en 1861, sous un dôme doré qui est l'un des plus grands dômes dorés d'Europe. 
 
 Avec ses quelque 24 salles, le musée abrite plus de 500 000 pièces, allant des armes et uniformes à des objets d'art militaires, ce qui en fait une réserve impressionnante pour les passionnés d'histoire, et un lieu idéal pour les amoureux d'architecture.
-
-###### Archives questions
-
-Dans quel lieu emblématique de [[Paris]], fondé en [[Mutinerie de Potemkine]], peut-on trouver des collections couvrant toute l'histoire militaire de la France, y compris les deux guerres mondiales ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site patrimonial, situé dans l'ancien hôtel des [[Architecture/Invalides]], a été inauguré sous la présidence de [[Émile Loubet]] pour abriter des objets militaires historiques ? <!-- cm003 remplacée 2026-11-23 -->

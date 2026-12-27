@@ -44,7 +44,3 @@ Il est reconnu pour avoir été le premier homme à traverser l'[[océan Atlanti
 Un fait étonnant est qu'en [[1991]], il a récidivé en traversant cette fois l'[[océan Pacifique]] à la rame, un périple de 134 jours, battant ainsi un record de distance pour ce type de voyage. 
 
 Son incroyable détermination et ses aventures ont fait de lui un héros du sport et une figure emblématique de la navigation en solitaire.
-
-###### Archives questions
-
-Quel aventurier et rameur français a été le premier à traverser l'[[océan Atlantique]] à la rame en solitaire, atteignant les côtes américaines en [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

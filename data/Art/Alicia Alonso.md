@@ -46,11 +46,3 @@ Elle est connue pour sa direction artistique du [[Ballet Nacional de Cuba]], qu'
 Un fait étonnant à son sujet est qu'elle a continué à danser malgré une grave perte de vision due à un décollement de la rétine survenu en 1941 ; elle utilisait ingénieusement les lumières de scène pour se repérer et ses partenaires pour guider ses mouvements. 
 
 En 1960, [[Alicia Alonso]] a été nommée directrice du Ballet de Cuba et a joué un rôle crucial dans la formation de plusieurs générations de danseurs, contribuant ainsi à la renommée internationale de la danse cubaine.
-
-###### Archives questions
-
-Qui a été la directrice artistique du [[Ballet Nacional de Cuba]] pendant plus de 40 ans, célèbre pour avoir surmonté sa déficience visuelle pour poursuivre sa carrière de danseuse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle danseuse cubaine de renommée mondiale, née en 1920, a cofondé le [[Ballet Nacional de Cuba]] et est devenue célèbre malgré de graves problèmes de vision ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ballerine qui a interprété le rôle principal dans [[Giselle]] pour la première fois aux [[États-Unis]] en 1943, marquant sa percée internationale ? <!-- cm003 remplacée 2026-11-23 -->

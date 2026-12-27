@@ -44,11 +44,3 @@ Pour quel film [[Humphrey Bogart]] reçoit-il l'[[Oscar du meilleur acteur]] en 
 [[Humphrey Bogart]] a d'ailleurs remporté l'[[Oscar du meilleur acteur]] pour son rôle dans ce film en 1952, marquant son unique victoire aux Oscars tout au long de sa carrière. 
 
 Le film est adapté du roman éponyme écrit par [[C.S. Forester]] en 1935, ce qui ajoute une couche de profondeur historique et littéraire à cette œuvre cinématographique emblématique.
-
-###### Archives questions
-
-Quel film réalisé par [[John Huston]] en 1951 mettant en scène [[Humphrey Bogart]] et [[Katharine Hepburn]] a été tourné en grande partie en Afrique et raconte l'histoire d'un bateau naviguant sur une rivière africaine pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1952, dans quel film de [[John Huston]] dont l'action se déroule en [[Afrique]], [[Humphrey Bogart]] incarne-t-il le capitaine d'un vieux bateau ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film centré sur l'odyssée d'un bateau à vapeur sur une rivière dans la jungle africaine a permis à [[Humphrey Bogart]] de remporter l'Oscar du meilleur acteur en 1952 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

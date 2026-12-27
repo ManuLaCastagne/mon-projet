@@ -46,11 +46,3 @@ L'histoire suit le détective [[William Murdoch]], joué par [[Yannick Bisson]],
 Un fait étonnant peu connu est que la série a intégré de nombreux personnages historiques réels dans ses intrigues, tels qu'[[Arthur Conan Doyle]] et [[Nikola Tesla]], et même un épisode où [[Harry Houdini]] apparaît. 
 
 En [[2021]], "Les Enquêtes de Murdoch" a atteint sa [[quinzième saison]], ce qui en fait l'une des séries télévisées les plus longues et les plus appréciées du divertissement canadien.
-
-###### Archives questions
-
-Dans quelle série télévisée, débutée en [[2008]], le personnage de [[William Murdoch]] utilise-t-il des techniques scientifiques avant-gardistes pour résoudre des crimes dans le [[Toronto]] de l'époque victorienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série canadienne peut-on retrouver des personnages historiques tels que [[Nikola Tesla]] ou [[Arthur Conan Doyle]] interagir avec des détectives fictifs dans certaines enquêtes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé qui a été diffusé pour la première fois en [[Canada]] sur [[Citytv]] présente une approche révolutionnaire de la résolution de crimes à une époque où la plupart des enquêtes se basaient encore largement sur l'intuition et les soupçons ? <!-- cm003 remplacée 2026-11-23 -->

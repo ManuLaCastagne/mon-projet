@@ -48,11 +48,3 @@ Conçue par l'architecte [[Jean Balladur]], elle a été inaugurée officielleme
 Un fait étonnant à propos de [[La Grande-Motte]] est qu'elle a été l'une des premières villes françaises à être entièrement conçue pour mettre en avant le piéton avec un réseau piétonnier de plus de 20 km, un record à l'époque de sa construction. 
 
 Cette station balnéaire a également été labellisée "[[Patrimoine du XXème siècle]]" par le [[Ministère de la Culture]] en 2010, signe de son importance architecturale et urbanistique.
-
-###### Archives questions
-
-Quel projet d'aménagement touristique lancé par le général [[Charles de Gaulle]] en 1963 a abouti à la création d'une station balnéaire moderne connue sous le nom de [[Grande-Motte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville maritime française, créée officiellement en 1967, peut-on admirer une architecture pyramidale emblématique conçue par [[Jean Balladur]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre site classé [[Patrimoine du XXe siècle]], principalement développé pour désengorger les sites touristiques de la côte d'[[Azur]], est situé dans le département de l'[[Hérault]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

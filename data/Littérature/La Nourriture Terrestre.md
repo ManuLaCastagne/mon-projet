@@ -43,11 +43,3 @@ Dans cet ouvrage, Gide adresse des exhortations à un lecteur imaginaire nommé 
 Un fait étonnant méconnu est que le livre fut longtemps boudé par ses contemporains, mais a connu une véritable popularité après la [[Première Guerre mondiale]], devenant par la suite l'un des textes qui inspireraont le mouvement du surréalisme.
 
 En 1951, Gide fut le premier écrivain français à recevoir le [[Prix Nobel de littérature]] principalement grâce à l'impact grandissant d'œuvres comme [[La Nourriture Terrestre]] dans la littérature du XXe siècle.
-
-###### Archives questions
-
-Quel livre, écrit par [[André Gide]], est connu pour ses poèmes en prose et sa promotion de l'hédonisme et de la découverte de soi dans l'édition originale de 1897 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre publiée en 1897 par [[André Gide]], explore le thème du désir et influence le mouvement de libération personnelle au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage d'[[André Gide]], publié pour la première fois en 1897, les lecteurs suivent-ils un narrateur en quête de réponses spirituelles et sensuelles à travers ses voyages ? <!-- cm003 remplacée 2026-11-23 -->

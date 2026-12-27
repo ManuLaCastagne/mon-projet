@@ -46,7 +46,3 @@ Incarcéré au [[Château d'If]], il parvient à s'évader après quatorze anné
 Ce trésor lui permet de se créer une nouvelle identité en devenant le puissant [[Le Comte de Monte-Cristo]], avec pour objectif de se venger de ceux qui l'ont trahi et emprisonné. 
 
 Un fait étonnant est que, à sa parution, le roman était tellement populaire que [[Le Comte de Monte-Cristo]] était même publié sous la forme de feuilletons quotidiens dans certains journaux, une pratique qui a aidé à étoffer un total de 18 volumes pour la publication originale.
-
-###### Archives questions
-
-Dans quel ouvrage, publié au milieu du XIXe siècle, le personnage principal découvre-t-il un trésor caché sur l'île de [[Monte-Cristo]] ? <!-- cm003 remplacée 2026-11-23 -->

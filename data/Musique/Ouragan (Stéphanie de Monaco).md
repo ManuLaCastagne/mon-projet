@@ -43,9 +43,3 @@ Quel single, extrait en 1986 de l'album « Besoin », reste le plus grand succè
 La chanson a été écrite par [[Sabrina Lory]] et produite par [[Yannick Colombino]], et son clip a été tourné à [[Los Angeles]], ajoutant une touche internationale à ce hit francophone.  
 
 Notons que ce single est également l'un des rares exemples où une artiste n'étant pas chanteuse de métier a réussi à vendre plus de 2 millions de copies dans le monde, prouvant l'impact inattendu de [[Stéphanie de Monaco]] sur la scène musicale.
-
-###### Archives questions
-
-Quelle chanson de [[Stéphanie de Monaco]] a été un grand succès en [[Europe]] et particulièrement en France dans les années 1980 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel titre musical de [[Stéphanie de Monaco]], sorti en 1986, est devenu emblématique de son répertoire et a fait partie de son premier album ? <!-- cm003 remplacée 2026-11-23 -->

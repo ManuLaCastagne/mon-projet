@@ -51,7 +51,3 @@ Remarquablement, O'Toole détient le record du plus grand nombre de nominations 
 Sa carrière littéraire est également notable, O'Toole ayant écrit deux volumes autobiographiques, le premier étant "Loitering with Intent: The Child" publié en 1992 et le second, "Loitering with Intent: The Apprentice", en 1996, offrant un aperçu fascinant de son parcours unique dans le monde du spectacle.
 
 Avec sa personnalité excentrique et ses talents multiples, [[Peter O'Toole]] a laissé une empreinte indélébile non seulement dans le cinéma mais aussi dans les œuvres littéraires qui capturent ses expériences et ses réflexions avec une plume aussi charismatique que lui-même.
-
-###### Archives questions
-
-Quel acteur publiquement reconnu a prêté sa voix à des livres audio et enregistré en 1987 le récit classique de [[Jonathan Swift]], [[Les Voyages de Gulliver]] ? <!-- cm003 archivée 2026-11-23 -->

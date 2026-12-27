@@ -47,11 +47,3 @@ Composé de [[Agnetha Fältskog]], [[Benny Andersson]], [[Björn Ulvaeus]] et [[
 Un fait étonnant est qu'en 1974, ABBA est devenu le premier groupe suédois à remporter le [[Concours Eurovision de la chanson]], un événement qui a considérablement contribué à leur popularité internationale. 
 
 Peu connu, leur album "The Visitors", sorti en 1981, est le premier album produit en studio à être pressé au format compact disc (CD) en 1982, établissant un record dans l'histoire de la musique.
-
-###### Archives questions
-
-Quel groupe a été intronisé au [[Rock and Roll Hall of Fame]] en 2010, célébré pour son influence durable sur la musique pop? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1974 quel groupe suédois fut le premier vainqueur de l'[[Eurovision]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a enregistré la bande originale du film [[Mamma Mia!]], sorti en 2008, basé sur ses chansons à succès? <!-- cm003 remplacée 2026-11-23 -->

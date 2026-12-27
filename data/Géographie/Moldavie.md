@@ -48,11 +48,3 @@ Sa capitale, [[Chișinău]], est connue pour ses parcs verdoyants tel que le cé
 C'est en 1991 que la Moldavie s'est officiellement déclarée indépendante de l'[[Union soviétique]], marquant un tournant significatif de son histoire. 
 
 Fait étonnant : la [[Moldavie]] est réputée pour abriter l'un des plus grands réseaux de caves à vin au monde, les caves de [[Cricova]], qui s'étendent sur plus de 120 kilomètres sous terre.
-
-###### Archives questions
-
-Quel pays est enclavé entre [[Roumanie]] et [[Ukraine]] en [[Europe de l'Est]] et a obtenu son indépendance en 1991 après la dissolution de l'[[Union soviétique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se trouve la région autonome de [[Gagaouzie]], qui a voté pour l'autonomie en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a adopté le [[leu moldave]] comme sa monnaie officielle en 1993 ? <!-- cm003 remplacée 2026-11-23 -->

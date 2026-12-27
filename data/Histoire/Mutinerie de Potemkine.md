@@ -39,13 +39,3 @@ Cet événement s'inscrit dans le contexte de la Révolution de [[1905]] en [[Ru
 L'un des faits les plus étonnants est que cette mutinerie a commencé à cause de rations alimentaires avariées, notamment de la viande infestée de vers, une situation qui pourrait interpeller lors d'un quiz de culture générale en raison de son caractère insolite. 
 
 Finalement, bien que la révolte ait été réprimée, elle a eu un impact durable, inspire des œuvres majeures comme le célèbre film "Le Cuirassé Potemkine" de [[Sergei Eisenstein]] en [[1925]].
-
-###### Archives questions
-
-En 1905, quelle mutinerie de la première révolution russe a eu lieu ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique a été dramatisé dans un célèbre film muet réalisé par [[Sergei Eisenstein]] en [[1925]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel soulèvement d'équipage célèbre sur un navire de la [[marine impériale russe]] a eu lieu en [[1905]] pendant la Révolution russe ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel incident a été un symbole important de la résistance contre l'oppression tsariste dans l'histoire russe du début du [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,7 +45,3 @@ Son premier vol d'essai a eu lieu le 2 mars 1969 à [[Blagnac]], une ville souve
 Fait étonnant, le [[Concorde]] détient le record du vol transatlantique le plus rapide pour un avion à passagers, avec un temps de 2 heures, 52 minutes et 59 secondes entre [[New York]] et [[Londres]] le 7 février 1996. 
 
 Après 27 ans de service, le dernier vol commercial du [[Concorde]] a eu lieu en 2003, marquant la fin d'une ère pour l'aviation civile supersonique.
-
-###### Archives questions
-
-Quel engin a eu son premier vol d'essai a eu lieu le 2 mars 1969 à [[Blagnac]], une ville souvent associée à l'industrie aéronautique française ? <!-- cm003 remplacée 2026-11-23 -->

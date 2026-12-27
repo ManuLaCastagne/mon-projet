@@ -34,11 +34,3 @@ On trouve le [[Gibbon]] principalement dans les régions forestières d'[[Asie d
 Célèbre pour ses chants puissants et mélodieux, le [[Gibbon]] joue un rôle culturel significatif dans plusieurs légendes et récits traditionnels asiatiques, où il est souvent considéré comme un symbole de liberté et d'agilité.
 
 Un fait étonnant à propos du [[Gibbon]] est qu'il détient le record du primate le plus rapide dans les branches, capable de bouger à une vitesse impressionnante d'environ 56 km/h dans sa quête quotidienne de nourriture et de déplacements arboricoles.
-
-###### Archives questions
-
-Quel animal au bras long a vu l'une de ses sous-espèces, le [[gibbon de Hainan]], réduite à 25 individus en 2017, faisant de lui le primate le plus en danger de la planète à cette époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel petit [[primat]] d'[[Asie du Sud-Est]] est connu pour ses chansons complexes et mélodieuses qui peuvent résonner à plus de deux kilomètres à travers les forêts depuis la découverte de leur spécialité en 1989 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal a été le premier primate non humain à exposer des comportements musicaux coordonnés spontanément reconnus depuis les recherches académiques menées par le [[Princeton University]] en 2006 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

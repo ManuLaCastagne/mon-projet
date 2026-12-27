@@ -48,11 +48,3 @@ Il est aussi devenu un visage familier de la télévision en présentant l'émis
 Un fait étonnant sur [[Max Meynier]] est qu'il a été l'un des premiers à introduire les longues émissions radiophoniques nocturnes, consacrées à une large communauté de chauffeurs routiers, établissant ainsi un record de fidélité et d'audience dans ce créneau spécifique. 
 
 En plus de sa carrière médiatique, Meynier s'est engagé activement dans des causes sociales, notamment en supportant [[Coluche]] dans le lancement des [[Restos du cœur]] en 1985.
-
-###### Archives questions
-
-Quel animateur de télévision a été le premier à présenter l'émission radiophonique "[[Les Routiers sont sympas]]" sur [[RTL]] en [[1972]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur a animé le jeu télévisé "[[Jeux sans frontières]]" en [[1979]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a joué son propre rôle dans le film "[[Les Ripoux]]" sorti en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->

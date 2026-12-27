@@ -35,7 +35,3 @@ Quelle candidate de téléréalité, arrivée en cours d'aventure dans [[Les Mar
 Elle est née le [[4 mars 1989]], à [[Paris]], et avant de se lancer dans la téléréalité, elle avait commencé une carrière de mannequin.
 
 Elle s'est mariée à [[Julien Tanti]], également star de téléréalité, en 2019, et ensemble, ils ont fondé une famille avec la naissance de leurs enfants, [[Tiago Tanti]] en 2018 et [[Angelina Tanti]] en 2020.
-
-###### Archives questions
-
-Quel rôle [[Manon Marsault]] a-t-elle joué dans l'émission [[Les Marseillais et les Ch'tis vs le Reste du Monde]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

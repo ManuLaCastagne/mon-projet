@@ -47,11 +47,3 @@ L'auteur, né à [[Paris]] en [[1622]], y incarne la satire de la bourgeoisie mo
 Une particularité étonnante de cette œuvre est qu'elle a été composée avec la collaboration du célèbre compositeur [[Jean-Baptiste Lully]], qui y a intégré de la musique et de la danse, fusionnant ainsi théâtre et spectacle musical de manière innovante pour l'époque. 
 
 À l'origine, [[Le Bourgeois gentilhomme]] devait également dessiner une critique diplomatique indirecte, potentiellement risquée, des relations entre la France et l'Empire ottoman, ce qui souligne l'audace politique de Molière dans ses œuvres.
-
-###### Archives questions
-
-Dans quelle pièce, une collaboration entre [[Molière]] et le compositeur [[Jean-Baptiste Lully]], peut-on retrouver des éléments de danse et de musique intégrés à la comédie, inspirée du contexte culturel de la fin du [[XVIIe siècle]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Molière]], jouée pour la première fois en [[1670]], dépeint un homme de la classe moyenne cherchant à s'élever socialement en apprenant les manières de la noblesse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de comédie-ballet met en scène le personnage de [[Monsieur Jourdain]], et a été commandée par [[Louis XIV]] pour être jouée devant sa cour ? <!-- cm003 remplacée 2026-11-23 -->

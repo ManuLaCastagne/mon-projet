@@ -35,7 +35,3 @@ Quel candidat de téléréalité, révélé par « [[Les Princes de l'amour]] »
 En dehors des caméras, il a étudié à [[l'École Supérieure de Gestion]], prouvant qu'il valorise l'éducation en parallèle de sa carrière médiatique.
 
 Fait étonnant, en 2021, lors de sa participation à l'émission "[[Objectif Reste du Monde]]", il a été le plus jeune concurrent à remporter trois épreuves consécutives lors de la même semaine, un record qui intrigue les amateurs de jeux télévisés et passionnés de télé-réalité.
-
-###### Archives questions
-
-Quelle star des réseaux sociaux, connue pour avoir commencé sa carrière en participant à [[Les Princes de l'amour]], est aussi le fils du présentateur [[Benjamin Castaldi]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,11 +41,3 @@ Quel démon était vraisemblablement vénéré à Éqrôn, ou Accaron, par les P
 Un fait étonnant concernant [[Belzébuth]] est qu'il est parfois considéré comme un collecteur zélé d'âmes, paradoxalement respecté par certains pour sa gestion ordonnée des enfers, ce qui est rarement souligné dans les récits populaires.
 
 Au Moyen Âge, en 1612, [[Belzébuth]] fut mentionné dans le "Compendium Maleficarum" de Francesco Maria Guazzo, qui le décrivait comme l'un des sept princes de l'enfer, un détail souvent oublié dans les conférences sur les démons.
-
-###### Archives questions
-
-Dans certaines traditions judéo-chrétiennes, quel est le nom du démon qui est souvent associé au Seigneur des Mouches et qui est considéré comme l'un des sept princes de l'Enfer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom prend souvent le démon connu pour son rôle de lieutenant de [[Lucifer]] et est mentionné dans de nombreux textes religieux malgré les contextes légèrement différents ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la figure démoniaque qui, selon le [[Dictionnaire Infernal]] de [[Jacques Collin de Plancy]] publié en [[1818]], est classé comme le souverain des Enfers associé à la gourmandise ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ En 1271, il devient officiellement l'empereur de Chine et établit la première 
 Fait étonnant : la flotte de [[Kubilay Khan]] a subi un échec cuisant lors de ses tentatives d'invasion du [[Japon]] en 1274 et 1281, à chaque fois à cause de typhons légendaires appelés "kamikazes" ou "vents divins", un événement qui a marqué l'histoire de la région. 
 
 Il meurt le 18 février 1294, laissant derrière lui un empire vaste mais bientôt fragilisé qui témoigne de l'extension sans précédent du pouvoir mongol à cette époque.
-
-###### Archives questions
-
-Quel dirigeant célèbre pour avoir accueilli le voyageur vénitien [[Marco Polo]] dans sa cour, a régné sur un vaste empire s'étendant de la Chine à l'Europe de l'Est jusqu'en [[1294]] ? <!-- cm003 remplacée 2026-11-23 -->

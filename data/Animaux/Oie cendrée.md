@@ -34,9 +34,3 @@ On considère souvent l'[[Oie cendrée]] comme l'ancêtre sauvage de l'[[Oie dom
 Un fait étonnant à son sujet est que l'[[Oie cendrée]] peut parcourir jusqu'à 1 000 km sans s'arrêter lors de sa migration, un véritable exploit pour un oiseau de cette taille. 
 
 De plus, l'ornithologue autrichien [[Konrad Lorenz]], lauréat du prix Nobel en 1973, a mené de nombreuses études sur les comportements sociaux de cette espèce, notamment sur le phénomène d'empreinte où les oisillons s'attachent instinctivement à la première figure animée qu'ils voient.
-
-###### Archives questions
-
-Quel oiseau a inspiré le personnage de [[Martin]], l'oie qui accompagne [[Nils Holgersson]] dans le roman "Le merveilleux voyage de Nils Holgersson à travers la Suède" publié en [[1906]] par [[Selma Lagerlöf]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau fut l'un des premiers à être observé développer un comportement de "sentinelle" dans les années [[1950]], signalant la présence de prédateurs à ses congénères ? <!-- cm003 archivée 2026-11-23 -->

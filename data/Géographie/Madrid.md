@@ -43,11 +43,3 @@ Quelle ville devient capitale du royaume d'Espagne en juin 1561, quand Philippe 
 ###### Description
 
 [[Madrid]], la capitale vibrante de l'Espagne, est située en plein cœur de la péninsule ibérique. Connue pour sa riche histoire, elle est devenue la capitale du pays en 1561 sous le règne du roi [[Philippe II]]. Parmi ses sites emblématiques, la majestueuse [[Plaza Mayor]], achevée en 1619, est un incontournable de l'architecture [[baroque]] espagnole. De plus, Madrid abrite le célèbre [[Museo del Prado]], inauguré en 1819, qui renferme une collection impressionnante d'œuvres d'art européennes.
-
-###### Archives questions
-
-Quelle ville a accueilli en 1991 la première édition du [[Festival International de Jazz de la Villa]], un événement qui réunissait des musiciens de renommée mondiale tels que [[Dizzy Gillespie]] et [[Stan Getz]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lieu où l'on a retrouvé en 1732 la première taupe albinos connue, inspirant l'auteur Luis Pacheco de [[Narváez]] dans l'écriture de son traité de chasse "El Arte de Ballestería y Montería"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le site d'où proviendrait la fameuse aire de jeu de billard golf inventée en 1925 par un ingénieur espagnol pour distraire les clients des cafés locaux, connue sous le nom de "Golfill"? <!-- cm003 remplacée 2026-11-23 -->

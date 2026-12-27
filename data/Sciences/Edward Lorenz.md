@@ -47,7 +47,3 @@ Il est principalement connu pour avoir fondé la théorie du chaos et introduit 
 Un fait étonnant concernant [[Edward Lorenz]] est qu'il a initialement découvert par hasard l'effet chaotique en 1961 alors qu'il utilisait un modèle météorologique informatisé ; il s'aperçut qu'une infime différence dans les nombres initiales entraînait des résultats totalement divergents. 
 
 En 1963, il publia ses résultats dans l'article "Deterministic Nonperiodic Flow", qui est devenu l'une des publications les plus influentes dans le domaine de la dynamique et a transformé la manière dont les systèmes dynamiques complexes sont compris à travers le monde scientifique.
-
-###### Archives questions
-
-Quel scientifique et météorologiste a introduit en 1961 le concept de l'effet [[papillon]] dans la théorie du [[chaos]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

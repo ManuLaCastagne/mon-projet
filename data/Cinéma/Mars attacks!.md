@@ -10,7 +10,3 @@ culture_g_justification: "Comédie de Tim Burton reconnaissable, mais dont les p
 ###### Questions
 
 En 1997, dans quel film parodique de [[Tim Burton]] un des extraterrestres venus sur Terre tire-t-il sur une colombe lâchée par un Terrien en signe de paix?
-
-###### Archives questions
-
-Question : En 1997, dans quel film parodique de [[Tim Burton]] un des extraterrestres venus sur Terre tire-t-il sur une colombe lâchée par un Terrien en signe de paix? <!-- cm072 deplacer 2026-12-23 -->

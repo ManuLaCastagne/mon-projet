@@ -46,11 +46,3 @@ Acteur émérite, il a particulièrement marqué le cinéma français en remport
 Il est également connu pour ses rôles emblématiques dans des films comme "[[Cinéma/Un homme et une femme]]" de [[Claude Lelouch]] (1966) et "[[Amour]]" de [[Michael Haneke]] (2012), qui a gagné la [[Palme d'Or]].
 
 Fait étonnant, [[Jean-Louis Trintignant]] était initialement destiné à une carrière dans le droit, influencé par un environnement familial juridique, avant de se tourner définitivement vers le métier d'acteur.
-
-###### Archives questions
-
-Quel acteur a partagé l'affiche avec [[Brigitte Bardot]] dans le film emblématique [[Et Dieu… créa la femme]] de [[1956]] réalisé par [[Roger Vadim]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[1966]] réalisé par [[Claude Lelouch]] un acteur français joue-t-il le rôle principal aux côtés d'[[Anouk Aimée]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre acteur français a remporté le [[César du meilleur acteur]] à la [[44e cérémonie des César]] en [[2019]] pour son rôle dans le film [[Amour]] ? <!-- cm003 remplacée 2026-11-23 -->

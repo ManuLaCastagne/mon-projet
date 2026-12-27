@@ -23,7 +23,6 @@ questions:
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Vikings](https://upload.wikimedia.org/wikipedia/commons/d/d7/Dublin_-_Dublinia_-_20190809102938.jpg)
 
 ###### Questions
@@ -41,7 +40,3 @@ Les [[Vikings]] étaient des navigateurs scandinaves originaires principalement 
 Il est étonnant de savoir que, contrairement à leur image de pillards impitoyables, les [[Vikings]] ont également fondé des colonies, telles que celle de [[Vinland]] en Amérique du Nord, en 1000, près de 500 ans avant [[Christophe Colomb]]. 
 
 Le mot "viking" vient de l'ancien norrois "víkingr", qui désignait un pirate ou un aventurier marin, et non une ethnie ou un peuple spécifique.
-
-###### Archives questions
-
-Quel groupe de navigateurs a découvert l'[[Amérique]] bien avant [[Christophe Colomb]], en arrivant sur les côtes de l'[[île de Terre-Neuve]], au début de l'an [[Chiliogone]]? <!-- cm003 remplacée 2026-11-23 -->

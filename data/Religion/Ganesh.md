@@ -39,11 +39,3 @@ Selon les textes sacrés, il est le fils de [[Parvati]] et de [[Shiva]], deux fi
 Ce dieu vénéré pour supprimer les obstacles est aussi le patron des arts et des sciences, ce qui explique sa popularité lors des célébrations scolaires et universitaires le 2 septembre, date où la fête de [[Ganesh Chaturthi]] est souvent célébrée. 
 
 Un fait étonnant est que le temple de [[Ganesh]] situé à [[Chennai]], en Inde, détient un record, établi en 1995, pour avoir servi un plat qui contenait plus de 100 000 modaks, des douceurs indiennes dont le dieu est particulièrement friand, pour célébrer son anniversaire.
-
-###### Archives questions
-
-Quelle divinité hindoue, symbole de sagesse et de réussite, est fêtée lors du festival de [[Ganesh Chaturthi]] qui dure généralement dix jours en début septembre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fils de [[Shiva]] et [[Pârvatî]], connu pour être le scribe de l'[[épopée du Mahabharata]], a vécu selon la légende autour de [[3000 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel dieu à tête d'éléphant le peintre [[Salvador Dali]] a-t-il représenté dans son œuvre "[[La Tentation de Saint-Antoine]]" créée en 1946 ? <!-- cm003 archivée 2026-11-23 -->

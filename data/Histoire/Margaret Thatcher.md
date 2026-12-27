@@ -38,9 +38,3 @@ La figure emblématique de [[Margaret Thatcher]], [[première femme]] Premier mi
 La réalisation de ce film, dirigée par [[Phyllida Lloyd]], offre un regard intime et complexe sur la vie personnelle et politique de [[Margaret Thatcher]], soulignant son ascension au pouvoir de 1979 à 1990.
 
 [[Jim Broadbent]] incarne avec brio son époux, [[Denis Thatcher]], ajoutant une couche de profondeur à cette biographie dramatique.
-
-###### Archives questions
-
-Quel film de 2011 a valu à [[Meryl Streep]] un Oscar pour son interprétation de [[Margaret Thatcher]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre duo de scénaristes britanniques, [[Richard Curtis]] et [[Ben Elton]], a créé en 1985 une parodie de l'époque de [[Margaret Thatcher]] dans une série comique centrée sur [[Edmund Blackadder]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

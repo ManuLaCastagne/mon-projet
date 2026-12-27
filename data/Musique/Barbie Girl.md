@@ -45,7 +45,3 @@ Ce titre a atteint une popularité mondiale et s'est hissé en tête des charts 
 Un fait étonnant est que [[Mattel]], la société propriétaire de la marque Barbie, a poursuivi [[Aqua]] en justice pour l'utilisation du nom "Barbie", mais le tribunal a rejeté l'affaire en 2002, estimant que la chanson était une parodie protégée par la liberté d'expression. 
 
 En 1998, "Barbie Girl" a permis à [[Aqua]] de remporter le "Best Selling Scandinavian Act" lors des World Music Awards.
-
-###### Archives questions
-
-Quelle chanson, dès sa sortie, est devenue emblématique pour son refrain accrocheur et décalé, et a été rééditée pour le vingtième anniversaire d'[[Aqua]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

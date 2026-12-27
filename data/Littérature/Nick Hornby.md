@@ -50,9 +50,3 @@ Un fait étonnant qui pourrait surprendre ses lecteurs est que, bien qu'il soit 
 [[High Fidelity]], l'un de ses romans les plus connus, a été publié en 1995 et a rapidement reçu une adaptation cinématographique, soulignant l'impact culturel immédiat de son écriture.
 
 Également passionné de musique, [[Nick Hornby]] a collaboré avec plusieurs musiciens et, en 2009, il a d'ailleurs écrit les paroles de l'album "Lonely Avenue" en partenariat avec le chanteur américain Ben Folds.
-
-###### Archives questions
-
-Quel auteur britannique, connu pour ses romans à succès, a écrit le livre [[High Fidelity]], adapté en film en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1995, quel écrivain anglais raconte, sous la forme d'une chronique humoristique, la vie d'un jeune disquaire londonien dans le roman "Haute Fidélité" ? <!-- cm003 remplacée 2026-11-23 -->

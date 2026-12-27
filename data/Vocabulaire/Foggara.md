@@ -34,7 +34,3 @@ Ce procédé traditionnel est une prouesse d'ingénierie attribuée aux [[Berbè
 On trouve une impressionnante concentration de foggaras dans la vallée du Mzab, patrimoine mondial de l'[[UNESCO]], où elles continuent de soutenir la vie agricole locale. 
 
 L'écrivain [[Albert Camus]], dans ses récits, s'inspirait fréquemment de ces oasis irriguées par les foggaras, un témoignage de l'adaptation humaine face aux conditions arides.
-
-###### Archives questions
-
-Quel nom porte l'ingénieux système hydraulique, dont la structure permet de réguler l'eau en cas de précipitations rares, utilisé historiquement par les communautés vivant près des oasis ? <!-- cm003 archivée 2026-11-23 -->

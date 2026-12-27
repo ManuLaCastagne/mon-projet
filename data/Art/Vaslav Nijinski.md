@@ -16,7 +16,3 @@ culture_g_justification: "Danseur et chorégraphe majeur des Ballets russes, uti
 ###### Questions
 
 Quel danseur d'origine polonaise, vedette des Ballets russes de Diaghilev, a chorégraphié « L'Après-midi d'un faune » ?
-
-###### Archives questions
-
-Question : Quel [[danseur étoile]] de [[Pologne]]... <!-- cm072 corriger 2026-12-23 -->

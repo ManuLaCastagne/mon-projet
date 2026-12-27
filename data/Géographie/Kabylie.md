@@ -49,11 +49,3 @@ Cette région est connue pour son riche patrimoine culturel et ses paysages épo
 Un fait étonnant est que le village de [[Taourirt]] a accueilli, dès 1903, l'une des toutes premières écoles rurales de musique en Afrique du Nord, formant des générations de musiciens renommés. 
 
 De plus, la [[Kabylie]] a une flore unique, avec le [[cèdre de l'Atlas]] qui peut vivre jusqu'à 2000 ans, consolidant sa réputation de trésor naturel de l'[[Algérie]].
-
-###### Archives questions
-
-Quelle région montagneuse d'[[Algérie]] est célèbre pour abriter une importante communauté [[Berbère]] et a vu en 2001 l'émergence du mouvement de revendication identitaire connu sous le nom de "[[Printemps Noir]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région d'[[Algérie]] est réputée pour sa production d'huile d'olive, ayant été influencée par des techniques agricoles existant depuis l'ère romaine et comprenant des villages comme [[Tizi Ouzou]] et [[Bejaïa]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle région d'[[Algérie]] se trouve l’[[Akfadou]], une chaîne montagneuse qui culmine à 1 548 mètres, et qui est connue pour abriter certaines des plus anciennes forêts de cèdres du pays ? <!-- cm003 remplacée 2026-11-23 -->

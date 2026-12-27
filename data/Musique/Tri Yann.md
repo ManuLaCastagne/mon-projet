@@ -46,7 +46,3 @@ Connus pour leur fusion unique de la musique traditionnelle celtique avec des in
 Un fait étonnant est que Tri Yann détient le record du plus long concert donné par un groupe breton avec un spectacle qui a duré plus de cinq heures à l'Olympia en 1996, un exploit rarement égalé dans l’histoire de la musique bretonne. 
 
 Ils sont souvent crédités pour avoir joué un rôle crucial dans la popularisation de la culture bretonne au-delà des frontières régionales, devenant ainsi l'un des groupes bretons les plus emblématiques en France.
-
-###### Archives questions
-
-Quel groupe, dont le nom signifie "Trois [[Jean]]" en breton, a fêté son [[50]]ème anniversaire avec une tournée d'adieu en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

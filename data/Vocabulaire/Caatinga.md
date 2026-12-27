@@ -34,7 +34,3 @@ Elle abrite une biodiversité impressionnante, avec de nombreuses espèces de pl
 Malgré sa résilience, la [[Caatinga]] subit des pressions environnementales significatives, telles que la déforestation et le changement climatique, menaçant son équilibre fragile et les communautés qui en dépendent. 
 
 En 2003, [[Luiz Inácio Lula da Silva]], alors président du [[Brésil]], a mis en place des politiques pour sa protection, reconnaissant l'importance de cet écosystème pour le patrimoine naturel du pays.
-
-###### Archives questions
-
-Quel est le nom de la région où les habitants locaux doivent s'adapter à des conditions climatiques difficiles et où la biodiversité est surprenamment riche malgré le manque d'eau ? <!-- cm003 archivée 2026-11-23 -->

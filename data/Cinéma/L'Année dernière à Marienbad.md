@@ -44,9 +44,3 @@ Quel film en noir et blanc de 1961 a des décors de [[Jacques Saulnier]] et des 
 ###### Description
 
 [[L'Année dernière à Marienbad]] est un film emblématique sorti en 1961, réalisé par [[Alain Resnais]] avec un scénario signé par [[Alain Robbe-Grillet]]. Ce long métrage, qui s'inscrit dans la veine du cinéma d'avant-garde, explore le thème des souvenirs et de la perception du temps à travers le cadre mystérieux d'un hôtel luxueux. Les performances captivantes de [[Delphine Seyrig]] et [[Giorgio Albertazzi]] ajoutent une dimension intemporelle à ce drame énigmatique, qui a remporté le [[Lion d'or]] à la [[Mostra de Venise]] la même année. Avec ses images oniriques et sa narration singulière, le film est souvent considéré comme un chef-d'œuvre du cinéma moderne et un pilier de la [[Nouvelle Vague française]].
-
-###### Archives questions
-
-Dans quel film scénarisé par [[Alain Robbe-Grillet]] peut-on voir des motifs répétitifs et une exploration des thèmes de la mémoire et du temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film en noir et blanc sorti en 1961 a été reconnu pour ses décors somptueux et son esthétisme marquant dans l'histoire du cinéma ? <!-- cm003 remplacée 2026-11-23 -->

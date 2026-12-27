@@ -51,11 +51,3 @@ Dès 1973, il fonde le groupe [[The Birthday Party]], qui est devenu l'un des pi
 En 1984, Nick Cave a formé le groupe [[Nick Cave and the Bad Seeds]], qui est aujourd'hui l'un des groupes les plus durables et influents de la musique rock, avec plus de dix-sept albums studio à leur actif. 
 
 Fait étonnant : en 1996, Nick Cave a demandé à être retiré de la liste des nominations des [[MTV Video Music Awards]], arguant qu'il ne souhaitait pas que son travail soit soumis à une compétition.
-
-###### Archives questions
-
-Dans quel groupe de post-punk formé en [[Australie]] en 1982 a débuté [[Nick Cave]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Pour quel film d'[[Andrew Dominik]], sorti en 2007, [[Nick Cave]] a-t-il composé la bande originale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a sorti l'album solo iconique "[[The Boatman's Call]]" en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

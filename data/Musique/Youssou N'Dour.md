@@ -53,10 +53,6 @@ Un fait étonnant et peu connu est que [[Youssou N'Dour]] a été nommé [[Minis
 
 En plus de sa carrière musicale et politique, il est devenu patron de presse en 2003 en fondant le groupe Futurs Médias.
 
-###### Archives questions
-
-Quel célèbre chanteur sénégalais a remporté en 2011 le prestigieux prix [[Polar Music Prize]] considéré comme le "Nobel de la musique" ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Youssou N'Dour]] est un célèbre musicien sénégalais né en 1969 à [[Dakar]], reconnu pour son rôle déterminant dans la popularisation du mbalax, un genre musical qui fusionne les rythmes africains traditionnels et les influences modernes. <!-- cm034 corrigée 2026-11-25 -->

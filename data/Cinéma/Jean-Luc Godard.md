@@ -47,11 +47,3 @@ Né en 1930 à Paris, il accède à la notoriété internationale avec le film "
 En 1963, Godard continue d'innover avec son film "[[Le Mépris]]", mettant en vedette [[Brigitte Bardot]], et explore de nouveaux styles narratifs et visuels. 
 
 En 2015, son film "[[Adieu au langage]]" remporte le Prix du Jury au [[Festival de Cannes]], confirmant son statut de figure incontournable et audacieuse du cinéma.
-
-###### Archives questions
-
-Quel cinéaste est connu pour avoir collaboré avec l'icône de la [[Nouvelle Vague]] [[Jean-Paul Belmondo]] dans plusieurs films, dont "[[Pierrot le Fou]]" sorti en 1965 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel réalisateur franco-suisse a remanié le langage cinématographique dans les années 1960 à travers son film emblématique "À bout de souffle", sorti en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a radicalement transformé le cinéma avec son approche narrative non linéaire et son premier film "Le Mépris", qui est sorti en 1963 ? <!-- cm003 archivée 2026-11-23 -->

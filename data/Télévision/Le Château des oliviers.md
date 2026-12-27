@@ -43,11 +43,3 @@ L'histoire se concentre sur l'héritage d'un domaine familial dans le sud de la 
 Un fait étonnant est que la série a remporté l'[[Emmy Award]] de la meilleure mini-série en [[1994]], une reconnaissance rare pour une production française à l'époque. 
 
 Avec une audience de près de 12 millions de téléspectateurs lors de sa diffusion initiale, la série a marqué un record de popularité pour les mini-séries françaises dans les années 90.
-
-###### Archives questions
-
-Quel téléfilm de [[TF1]] diffusé en [[1993]] a remporté une [[Sept d'or]] l'année suivante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre a révélé l'actrice [[Brigitte Fossey]] dans le rôle de [[Estelle Laborie]] en [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français a été récompensé par la [[Rose d'or]] en [[1994]] pour la meilleure série ou téléfilm ? <!-- cm003 remplacée 2026-11-23 -->

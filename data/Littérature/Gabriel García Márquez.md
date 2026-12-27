@@ -51,11 +51,3 @@ En 1982, il reçoit le [[Prix Nobel de littérature]], devenant ainsi le premier
 Un fait étonnant est que Gabriel García Márquez détestait particulièrement le téléphone et préférait garder contact avec certaines personnes uniquement par l'envoi de cassettes enregistrées, ce qui contribue à son image de personnage excentrique.
 
 Parmi ses nombreux amis célèbres, on retrouve [[Fidel Castro]], avec qui il partageait une amitié singulière, souvent alimentée par des discussions littéraires et politiques passionnées.
-
-###### Archives questions
-
-Quel écrivain est connu pour son style littéraire distinctif, nommé "[[Réalisme magique]]", et pour son œuvre emblématique publiée en 1967, [[Cent ans de solitude]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur [[colombien]] a reçu le [[Prix Nobel de littérature]] en 1982, devenant ainsi la première personne de son pays à obtenir cette distinction ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste et romancier célèbre a publié ses mémoires intitulées [[Vivre pour la raconter]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

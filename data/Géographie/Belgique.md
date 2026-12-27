@@ -49,15 +49,3 @@ En 1830, elle a gagné son indépendance du [[Royaume uni des Pays-Bas]], ce qui
 Un fait étonnant est que la Belgique détient le record du plus long interrègne gouvernemental en temps de paix, avec 541 jours sans gouvernement, de 2010 à 2011. 
 
 La ville d'[[Anvers]], avec son port, est l'une des plus grandes plaques tournantes de diamant au monde, renforçant la réputation de la Belgique comme centre économique de premier plan.
-
-###### Archives questions
-
-Quel pays européen est le seul à être composé de trois régions : [[Flandre]], [[Wallonie]] et [[Bruxelles-Capitale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1831, quel pays a été le premier à introduire la voie de chemin de fer en [[Europe]] continentale, reliant [[Bruxelles]] à [[Malines]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a vu naître majoritairement l'artiste [[René Magritte]], connu pour son influence sur le surréalisme, en 1898 ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays européen les ambulances sont-elles jaunes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays européen a décidé de représenter depuis 2014 le portrait du roi Philippe Ier sur ses pièces ? <!-- cm003 remplacée 2026-11-23 -->

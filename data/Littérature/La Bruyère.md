@@ -41,9 +41,3 @@ Bien qu'il soit souvent comparé à [[François de La Rochefoucauld]] et [[Blais
 Fait étonnant : en 1693, "[[Les Caractères]]" a atteint sa huitième édition en moins de cinq ans, un succès phénoménal pour l'époque, surtout pour un ouvrage de ce genre. 
 
 La Bruyère est aussi connu pour avoir été le précepteur du jeune [[Duc de Condé]], ce qui lui a permis d'observer de près les mœurs de la cour de [[Versailles]].
-
-###### Archives questions
-
-Quel écrivain français du [[XVIIe]], célèbre pour ses "[[Caractères]]", a comparé la stratégie des échecs à la vie à la cour? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français, né en [[1645]], est connu pour avoir été un pionnier dans le genre des [[Caractères]] en comparant la stratégie des échecs à la vie à la cour ? <!-- cm003 remplacée 2026-11-23 -->

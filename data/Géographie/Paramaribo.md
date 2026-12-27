@@ -43,9 +43,3 @@ Quelle capitale a vu son centre historique inscrit en 2002 au patrimoine mondial
 ###### Description
 
 [[Paramaribo]], la capitale du [[Suriname]], est située sur les rives du fleuve [[Suriname]] et est le centre culturel, historique et économique du pays. Fondée par les colons britanniques en 1650, la ville est célèbre pour son architecture coloniale, notamment le [[Fort Zeelandia]], qui joue un rôle essentiel dans son héritage. En 2002, le centre historique de [[Paramaribo]] a été inscrit au patrimoine mondial de l'[[UNESCO]], reconnaissant son importance mondiale. Avec une population dépassant 240 000 habitants, [[Paramaribo]] abrite également la célèbre [[Basilique-Cathédrale de Saint Pierre et Paul]], l'une des plus grandes structures en bois de l'hémisphère occidental.
-
-###### Archives questions
-
-Quelle ville, désormais capitale, était à l'origine un petit village nommé par la tribu des [[Tupinambas]] avant de devenir un lieu stratégique pour les colons néerlandais au début du XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville qui abrite le plus grand nombre de structures en bois bien conservées d'architecture coloniale néerlandaise au monde, valant son classement au [[patrimoine mondial de l'UNESCO]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

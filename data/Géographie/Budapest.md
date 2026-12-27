@@ -43,9 +43,3 @@ Quelle ville est reconnue pour ses célèbres bains thermaux, notamment les bain
 ###### Description
 
 [[Budapest]], la capitale de la [[Hongrie]], est une ville emblématique née de la fusion des villes de [[Buda]], [[Pest]] et [[Óbuda]] en 1873. Connue pour ses impressionnants bains thermaux, elle est notamment réputée pour le [[bain Széchenyi]], l'un des plus grands complexes thermaux d'Europe, inauguré en 1913. Le magnifique [[Pont des Chaînes]], ouvert en 1849, relie Buda à Pest, symbolisant l'unité de la ville. Enfin, le majestueux [[Parlement hongrois]], achevé en 1902, est le siège du Parlement et l'un des plus grands bâtiments législatifs du monde.
-
-###### Archives questions
-
-[[Quelle ville]] a été désignée comme l'un des principaux centres de production de films en Europe depuis que les studios [[Korda Studios]] ont ouvert en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle capitale européenne peut-on trouver le prestigieux [[Métro]] datant de l'année 1896, qui est le plus ancien système de transport souterrain électrique non britannique sur le continent ? <!-- cm003 remplacée 2026-11-23 -->

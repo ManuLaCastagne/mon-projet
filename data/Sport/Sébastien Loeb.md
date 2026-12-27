@@ -48,9 +48,3 @@ Il est principalement connu pour avoir remporté neuf titres consécutifs de cha
 En 2013, il a établi un record incroyable lors de la célèbre course de côte de [[Pikes Peak]], en parcourant les 19,99 km en seulement 8 minutes et 13,878 secondes, un temps qui est resté inégalé pendant plusieurs années. 
 
 Outre sa carrière en rallye, [[Sébastien Loeb]] a également participé aux [[24 Heures du Mans]] et a fait des apparitions remarquables dans d'autres formats de sport automobile, démontrant ainsi sa polyvalence et sa passion pour la compétition.
-
-###### Archives questions
-
-Quel légendaire pilote a été le premier à remporter une victoire au [[Rallye Dakar]] en [[2022]] depuis les années 80, après avoir dominé le monde du [[WRC]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sportif français a enregistré un record en remportant neuf victoires dans l'épreuve annuelle du [[Rallye de Monte-Carlo]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

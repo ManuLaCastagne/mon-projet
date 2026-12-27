@@ -41,11 +41,3 @@ Sa campagne militaire en [[Égypte]] en [[1798]] a non seulement marqué un tour
 Un fait étonnant à propos de [[Napoléon Bonaparte]] est qu'il a été élu membre de l'[[Académie Française]] des Sciences en [[1797]], non pas pour ses compétences littéraires ou scientifiques, mais en raison de sa prestigieuse carrière militaire et de son influence politique. 
 
 Finalement exilé sur l'île de [[Sainte-Hélène]], il est mort en [[1821]], mais son héritage se perpétue, notamment grâce au [[Code Civil|Code civil]] français qu'il a institué, structurant encore aujourd'hui le système légal de nombreux pays.
-
-###### Archives questions
-
-Quel célèbre personnage historique a vendu la [[Louisiane]] aux [[États-Unis]] en [[1803]] lors de la [[Louisiana Purchase]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-A qui prête-t-on la phrase: "[[Du haut de ces pyramides, 40 siècles vous contemplent]]" durant sa campagne d'Égypte ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a popularisé le [[Code Civil|Code civil]] français en [[1804]], influençant les systèmes juridiques du monde entier ? <!-- cm003 remplacée 2026-11-23 -->

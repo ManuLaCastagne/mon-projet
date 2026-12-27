@@ -37,7 +37,3 @@ Comment les chrétiens appellent-ils la première partie de la Bible, où figure
 L'[[Ancien Testament]] est une collection de textes sacrés d'une importance capitale pour les religions abrahamiques, comportant différents livres allant de la Genèse à Malachie, compilés principalement entre le VIIIe et le IIe siècle avant notre ère. On peut relier ces textes au roi [[David]] qui, selon la tradition, aurait fondé [[Jérusalem]] autour de 1000 avant J.-C. comme capitale du royaume d'[[Israël]].
 
 Un fait surprenant est qu'une partie de l'[[Ancien Testament]], notamment le Livre de Jérémie, a été écrite en Égypte, où le prophète s'est exilé après la conquête de [[Jérusalem]] par les Babyloniens en 586 avant J.-C. Fait peu connu, le manuscrit le plus ancien complet de l'[[Ancien Testament]], le Codex d'Alep, date d'environ l'année 930 de notre ère et est conservé à l'Université [[Hébraïque]] de Jérusalem.
-
-###### Archives questions
-
-Dans quel texte religieux, dont les premières versions ont commencé à être compilées vers 1200 avant J.-C., trouve-t-on des récits comme ceux de [[Adam]] et [[Ève]] ou [[Noé]] et le déluge ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,9 +36,3 @@ Reconnaissable par son plumage noir et son disque frontal blanc, cet oiseau est 
 Un fait étonnant concerne la [[Foulque macroule]], plus précisément sa vitesse : elle est capable de voler à près de 80 km/h, ce qui est assez remarquable compte tenu de sa forme plutôt ronde et de ses courtes ailes. 
 
 En 2005, une étude menée par l'Université de [[Bâle]] a révélé que les foulques sont capables de reconnaître leurs propres œufs parmi ceux des intrus, un comportement rare et fascinant dans le monde aviaire.
-
-###### Archives questions
-
-Quel oiseau, dont le nom semble inspiré des chevaliers médiévaux en raison de sa crête frontale, est connu pour sa capacité à nager et plonger, mais reste un piètre voilier? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau aquatique, souvent vu sur les plans d'eau douce continentaux, a été mentionné par [[Charles Darwin]] dans ses observations de la diversité des espèces en [[1859]]? <!-- cm003 archivée 2026-11-23 -->

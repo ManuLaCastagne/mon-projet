@@ -41,11 +41,3 @@ En 1399, l'empereur [[Tamerlan]] ordonna la construction de la [[mosquée Bibi-K
 Un fait étonnant concernant cet édifice est qu'à son achèvement, il possédait un dôme principal mesurant 40 mètres de haut, ce qui était exceptionnel pour l'époque.  
 
 La mosquée Bibi-Khanym a subi des dommages importants lors de plusieurs séismes, mais elle reste un symbole architectural majeur de l'[[Empire timouride]].
-
-###### Archives questions
-
-Quel site patrimonial majeur de la [[route de la soie]], célèbre pour ses mosaïques en faïence émaillée et ses motifs géométriques typiques de l’art [[Timouride]], a subi des restaurations controversées après l’indépendance de l'[[Ouzbékistan]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle mosquée monumentale de [[Samarcande]], érigée à la fin du XIVe siècle, retrouve-t-on l'influence de l'architecture [[timouride]] et un portail monumental appelé [[pishtaq]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice religieux, construit sur ordre de [[Tamerlan]] après sa campagne d’[[Inde]] en [[1398-1399]], est devenu l’un des plus ambitieux projets architecturaux de son époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,11 +47,3 @@ Elle raconte la passion tourmentée d'un jeune musicien et est inspirée par l'a
 Un fait étonnant concernant cette symphonie est que lors de sa première à Paris, elle a choqué le public par sa représentation audacieuse et inédite d'une marche funèbre exécutée par des sorcières.
 
 De plus, cette œuvre a marqué l'histoire en établissant un nouveau standard pour les symphonies, influençant de nombreux compositeurs contemporains et futurs, et reste une pièce maîtresse étudiée dans les conservatoires du monde entier.
-
-###### Archives questions
-
-Quel chef-d'œuvre orchestré par [[Hector Berlioz]] en 1830 est souvent considéré comme une des premières représentations musicales du [[romantisme]] et utilise le concept d'[[idée fixe]] pour unifier sa structure ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle composition de [[Hector Berlioz]], créée en 1830, est réputée pour son mouvement intitulé « Songe d'une nuit de sabbat », représentant une scène macabre et surréaliste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Hector Berlioz]], introduite en 1830, est célèbre pour avoir intégré des éléments autobiographiques inspirés par la passion du compositeur pour l'actrice [[Harriet Smithson]] ? <!-- cm003 remplacée 2026-11-23 -->

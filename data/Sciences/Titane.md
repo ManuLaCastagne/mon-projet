@@ -41,7 +41,3 @@ Ce métal est extraordinairement léger et résistant à la corrosion, faisant d
 Un fait étonnant sur le [[Titane]] est qu'il a aussi été utilisé pour fabriquer les coques de certains sous-marins grâce à son incroyable résistance à la pression. 
 
 La ville de naissance de [[William Gregor]], [[Truro]], située en [[Cornouailles]], est ainsi indirectement liée à l'une des découvertes métallurgiques les plus importantes du XVIIIe siècle.
-
-###### Archives questions
-
-Quel métal a été utilisé pour construire l'armure du célèbre super-héros de [[Marvel Comics]], [[Iron Man]], en particulier après les améliorations apportées par [[Tony Stark]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,9 +48,3 @@ Elle a eu une carrière prolifique qui s'est étendue sur près de 80 ans, trava
 Un fait étonnant peu connu est qu'elle est l'une des rares actrices à avoir vécu plus de 100 ans tout en étant active dans sa carrière, apparaissant dans son dernier film, "[[Sous le figuier]]", en 2013 à l'âge de 99 ans. 
 
 [[Gisèle Casadesus]] est issue d'une famille d'artistes, son père étant le compositeur [[Henri Casadesus]] et sa mère la harpiste [[Marie-Louise Beetz]], ce qui souligne l'incroyable héritage artistique qu'elle portait.
-
-###### Archives questions
-
-Quelle actrice française prénommée Gisèle, née en 1914, est devenue sociétaire honoraire de la [[Comédie-Française]] à l'âge de 100 ans et a donc reçu la [[Légion d'honneur]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice centenaire a joué aux côtés de [[Gérard Depardieu]] dans le film "[[La Tête en friche]]" sorti en 2010, marquant l'un de ses rôles marquants de la fin de sa carrière ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

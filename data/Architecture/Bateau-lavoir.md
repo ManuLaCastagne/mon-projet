@@ -6,7 +6,3 @@ culture_g_justification: "Le Bateau-Lavoir est un repère utile de Montmartre et
 ###### Questions
 
 Dans quel immeuble de la butte [[Montmartre]] Pablo Picasso a-t-il peint « Les Demoiselles d'Avignon » ?
-
-###### Archives questions
-
-Question : Dans quel immeuble parisien sur la butte [[Montmartre]], Pablo Picasso… <!-- cm072 corriger 2026-12-23 -->

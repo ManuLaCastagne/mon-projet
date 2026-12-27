@@ -49,9 +49,3 @@ Il a débuté sa carrière impressionnante avec son premier film, "La Balade sau
 Un fait étonnant concernant Malick est qu'il a pris une pause de 20 ans entre ses films "Les Moissons du ciel" (1978) et "La Ligne rouge" (1998), un des hiatus les plus longs pour un réalisateur actif à Hollywood. 
 
 Malgré une filmographie relativement réduite, Malick a été plusieurs fois nominé pour des Oscars, confirmant son statut de cinéaste culte et énigmatique dans l'industrie du cinéma.
-
-###### Archives questions
-
-Quel réalisateur, célèbre pour sa quête de perfection, a passé 20 ans sans sortir de film entre [[Days of Heaven]] en 1978 et [[The Thin Red Line]] en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur américain, connu pour sa discrétion et son absence quasi-totale d'interviews, est à l'origine du film philosophique et contemplatif [[The Tree of Life]] sorti en 2011 ? <!-- cm003 remplacée 2026-11-23 -->

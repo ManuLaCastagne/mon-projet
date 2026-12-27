@@ -43,11 +43,3 @@ Quelle actrice remporte en 2004 l'Oscar de la meilleure actrice dans un second r
 ###### Description
 
 [[Renée Zellweger]], actrice américaine acclamée, a connu une ascension fulgurante grâce à son rôle dans "[[Jerry Maguire]]" en 1996, où elle a joué aux côtés de [[Tom Cruise]]. Sa carrière a été propulsée lorsque, en 2001, elle a incarné le rôle emblématique de [[Bridget Jones]] dans "Bridget Jones's Diary", pour lequel elle a perfectionné un accent britannique et pris du poids, ce qui a captivé le public et la critique. En 2004, elle a remporté l'Oscar de la meilleure actrice dans un second rôle pour sa performance dans "Cold Mountain" aux côtés de [[Jude Law]] et [[Nicole Kidman]]. Plus récemment, en 2020, elle a été à nouveau primée par l'Oscar de la meilleure actrice pour son interprétation magistrale de [[Judy Garland]] dans "Judy".
-
-###### Archives questions
-
-Quel acteur a incarné le personnage emblématique de [[Bridget Jones]] dans le film sorti en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a remporté l'Oscar de la meilleure actrice dans un second rôle pour sa performance dans [[Retour à Cold Mountain]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'actrice qui a étudié la littérature anglaise à l'[[Université du Texas à Austin]] avant de devenir célèbre sur grand écran ? <!-- cm003 archivée 2026-11-23 -->

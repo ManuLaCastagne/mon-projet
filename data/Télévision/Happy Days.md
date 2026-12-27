@@ -48,9 +48,3 @@ Fait étonnant, [[Henry Winkler]], en tant que [[Fonzie]], a été écrit dans l
 « Happy Days » détient un record impressionnant : la série totalise 255 épisodes, un chiffre marquant pour une série sitcom de l'époque, devenant ainsi l'une des séries les plus longues et influentes du genre.
 
 La série met en scène Richie Cunningham ([[Ron Howard]]), étudiant un peu coincé, sa famille, et son ami Arthur « Fonzie » Fonzarelli. Elle a donné le « syndrome Chuck Cunningham », du nom du fils aîné de la famille, disparu sans explication après la deuxième saison. <!-- cm043 enrichissement 2026-12-26 -->
-
-###### Archives questions
-
-Quelle série télévisée met en scène les aventures des [[Cunningham]] à [[Milwaukee]] et est considérée comme un spin-off de l'émission de [[1972]], "[[Love, American Style]]" ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a introduit l'expression populaire "jump the shark" après un épisode controversé diffusé en [[1977]], où [[Fonzie]] saute par-dessus un requin à ski nautique ? <!-- cm003 remplacée 2026-11-23 -->

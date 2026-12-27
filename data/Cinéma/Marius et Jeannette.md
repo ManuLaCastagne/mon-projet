@@ -37,7 +37,3 @@ En 1997, dans quel film de [[Robert Guédiguian]], deuxième de ses « Contes de
 ###### Description
 
 Le film [[Marius et Jeannette]], réalisé par [[Robert Guédiguian]], est sorti en 1997 et se déroule dans le quartier populaire de l'Estaque à [[Marseille]]. [[Ariane Ascaride]], qui interprète le rôle de [[Jeannette]], a remporté le [[César de la meilleure actrice]] pour ce film en 1998. [[Gérard Meylan]] incarne [[Marius]], un homme taciturne et gardien d'un chantier naval abandonné, et leur rencontre improbable donne le ton à cette comédie dramatique chaleureuse. Le film a connu un grand succès en France, attirant plus de [[2,5 millions de spectateurs]] au box-office.
-
-###### Archives questions
-
-En 1997, dans quel film de [[Robert Guédiguian]] [[Ariane Ascaride]] partage-t-elle une petite cour avec ses voisins, qui sont également des amis dans le quartier de l'Estaque à [[Marseille]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -50,11 +50,3 @@ Ce récit palpitant, à cheval entre roman historique et roman policier, est sou
 Fait étonnant : [[Alexandre Dumas]] s'est inspiré de la véritable société secrète des Mohicans, un groupe d'activistes de la fin du XVIIIe siècle, pour donner une dimension plus intrigante à son récit. 
 
 Le roman, dépeignant les tumultes de la [[Restauration]], inclut des personnages fascinants, tels que [[Blanche de Beaulieu]], et s'inscrit dans la prolifique carrière de Dumas, qui a produit plus de 100 000 pages d'œuvres littéraires.
-
-###### Archives questions
-
-Qui est l'auteur du feuilleton littéraire publié de 1854 à 1855, intitulé [[Les Mohicans de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman d'[[Alexandre Dumas]] présente une fresque sociale de [[Paris]] durant la [[Monarchie de Juillet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman, publié pour la première fois en 1854, est une œuvre de [[Alexandre Dumas]] et fait référence à la société secrète des [[Carnutes]] ? <!-- cm003 remplacée 2026-11-23 -->

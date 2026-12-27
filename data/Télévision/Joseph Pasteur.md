@@ -50,11 +50,3 @@ Il a notamment animé "Téléfoot" sur [[TF1]] de 1984 à 1987, devenant l'un de
 Fait étonnant, [[Joseph Pasteur]] détient le record de l'émission "Je compte sur vous", ayant réussi à lever la somme la plus élevée jamais obtenue dans le programme, soit 200 000 francs en 1989. 
 
 Son impact dans le domaine audiovisuel a marqué une génération, en faisant un pionnier du journalisme sportif télévisé français.
-
-###### Archives questions
-
-Quel présentateur de [[Télévision]] a animé le jeu [[Motus]] sur [[France 2]] lors de son lancement en [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a participé à la création de l'émission jeunesse [[Les Pieds au mur]] diffusée sur [[TF1]] en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a présenté l'émission [[Eurovision]] pour [[France 2]] entre [[1983]] et [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Quel animateur présente de 2013 à 2015, sur NRJ 12, les prime times des « [[L
 Avant de rejoindre le monde de la télévision, Matthieu a travaillé dans la finance, notamment au sein de la banque New Yorkaise [[Merrill Lynch]], une carrière peu commune pour une personnalité télévisuelle.
 
 Fait étonnant, peu connu du grand public, il a produit un documentaire intitulé "Les secrets de la magie", atteignant des records d'audience en 2010 sur [[NRJ12]], prouvant son intérêt pour des sujets variés et son talent derrière la caméra.
-
-###### Archives questions
-
-Quel animateur a présenté l'émission de télé-réalité « [[Les Anges]] : [[Bienvenue aux Caraïbes]] » en 2014, et a également produit plusieurs projets pour [[NRJ12]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Parmi les ganglions nerveux, le ganglion ptérygopalatin, situé derrière la ca
 Un fait étonnant est que le plus grand ganglion lymphatique humain jamais enregistré mesurait 5 centimètres de diamètre et a été découvert lors d'une autopsie en [[Vienne]], en [[Autriche]], en 1963. <!-- cm034 corrigée 2026-12-23 -->
 
 Fait intéressant, le terme "ganglion" a été utilisé pour la première fois dans le contexte médical par [[Hippocrate]] dans la Grèce antique au 5ème siècle av. J.-C., soulignant leur importance dans l'étude historique de l'anatomie. <!-- cm034 corrigée 2026-12-23 -->
-
-###### Archives questions
-
-Quel terme anatomique désigne une structure qui peut stocker des neurotransmetteurs en excès dans le système nerveux périphérique chez l'humain ? <!-- cm101 corrigée 2026-12-26 -->
-
-Quel mot est utilisé depuis la découverte de [[Johann Friedrich Meckel]] en 1762 pour décrire un regroupement de corps cellulaires dans le système nerveux, souvent associé à des fonctions spécifiques ? <!-- cm101 corrigée 2026-12-26 -->
-
-Comment appelle-t-on les structures nerveuses souvent impliquées dans des pathologies comme les [[névralgies]] et qui peuvent subir des transformations sous l'effet de maladies découvertes dès le début du [[XXe siècle]] ? <!-- cm101 corrigée 2026-12-26 -->

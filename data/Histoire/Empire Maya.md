@@ -41,7 +41,3 @@ Les [[Mayas]] étaient d'excellents astronomes et mathématiciens, utilisant une
 Un fait étonnant concernant l'[[Empire Maya]] est la découverte de la plus ancienne mention connue du roi [[K'inich Janaab' Pakal]] sur une stèle datant précisément de 615 après J.-C., le distinguant comme l'un des dirigeants les plus illustres. 
 
 Malgré leur progrès technologique et intellectuel, les raisons précises de l'effondrement de l'Empire, survenu vers la fin du Xe siècle, demeurent un mystère pour les historiens.
-
-###### Archives questions
-
-Quel empire a élaboré un calendrier complexe, souvent considéré comme plus précis que le calendrier grégorien, utilisé au cours de la période classique mésoaméricaine entre [[250]] et [[900]] apr. J.-C. ? <!-- cm003 archivée 2026-11-23 -->

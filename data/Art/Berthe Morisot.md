@@ -49,13 +49,3 @@ En 1874, elle participe à la première exposition impressionniste à [[Paris]],
 Fait étonnant : [[Berthe Morisot]] a un lien étroit avec [[Edouard Manet]], car elle est la belle-sœur de ce célèbre peintre depuis son mariage avec son frère, [[Eugène Manet]], en 1874, renforçant ainsi les collaborations artistiques entre les deux familles.
 
 Elle décède prématurément en 1895, mais laisse derrière elle un héritage impressionnant, incluant des œuvres riches en lumière et en mouvement, comme le tableau "Le Berceau" de 1872, qui est désormais une pièce maîtresse du [[Musée d'Orsay]] à [[Paris]].
-
-###### Archives questions
-
-Quelle peintre, mariée en 1874 à Eugène [[Manet]], le frère d'[[Edouard Manet]], a été la [[première femme]] à intégrer le groupe des [[Impressionnistes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle peintre ayant pris une part importante au mouvement impressionniste, était la belle-soeur d'[[Edouard Manet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre féminin du groupe des [[Impressionnistes]], née en 1841 à [[Bourges]], a réalisé des œuvres qui figuraient dans presque toutes les expositions du mouvement entre 1874 et 1886 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été l'artiste dont le tableau "Jeune Fille Étendue" a atteint un prix de vente record pour une femme peintre lors de sa vente aux enchères en 2013 ? <!-- cm003 archivée 2026-11-23 -->

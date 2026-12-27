@@ -49,9 +49,3 @@ Bordée par la [[Baie de Baffin]] à l'ouest et la [[Détroit de Davis]] au sud-
 Un fait étonnant est que l'[[Île de Baffin]] abrite le sommet le plus élevé de l’Est de l’Amérique du Nord, le [[Mont Odin]], qui culmine à 2 147 mètres.
 
 Dans l'histoire moderne, l'île a été le site de l'établissement de [[Pond Inlet]], une communauté importante fondée en 1921 qui joue un rôle crucial dans la culture et le tourisme de la région arctique du [[Canada]].
-
-###### Archives questions
-
-Sur quelle [[île]] du [[Canada]] a été découvert l'un des plus anciens campsement humain du Haut-Arctique, daté de 2000 avant J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle [[île arctique]] a abrité la première expédition européenne menée par Martin Frobisher en 1576 à la recherche du passage du [[Nord-Ouest]] ? <!-- cm003 remplacée 2026-11-23 -->

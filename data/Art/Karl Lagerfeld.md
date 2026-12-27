@@ -49,11 +49,3 @@ Il est également reconnu pour avoir dirigé la maison [[Fendi]] à partir de 19
 Un fait étonnant à son sujet est qu'il a créé une collection entière pour H&M en 2004, révolutionnant le concept de "fast fashion" et établissant un record avec cette collaboration inédite qui s'est vendue en quelques heures seulement. 
 
 Né à [[Hambourg]] en 1933, [[Karl Lagerfeld]] est souvent reconnu pour son style distinctif, affichant systématiquement une tenue composée de lunettes noires, d’un col haut immaculé et de mitaines en cuir, devenant une véritable icône dans l'industrie de la mode.
-
-###### Archives questions
-
-Quelle icône de la mode a réalisé un court-métrage en 2014 pour célébrer les 100 ans de [[Chanel]] lors de la [[Semaine de la mode de Paris]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle célèbre figure de la mode née en 1933 a dessiné la bouteille en édition limitée de [[Coca-Cola Light]] en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel directeur artistique de [[Chanel]] a publié une édition limitée de son propre [[journal de régime]] en 2002, après avoir perdu 42 kg ? <!-- cm003 remplacée 2026-11-23 -->

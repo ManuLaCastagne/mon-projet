@@ -39,9 +39,3 @@ Quel film de [[Quentin Tarantino]] sorti en 2003 a une bande originale qui s'ouv
 ###### Description
 
 [[Kill Bill]], une œuvre cinématographique réalisée par [[Quentin Tarantino]], est réputée pour son usage audacieux et varié de la musique issue de différentes cultures et époques. La bande originale inclut la chanson énigmatique "Bang Bang (My Baby Shot Me Down)" interprétée par [[Nancy Sinatra]], qui introduit magnifiquement le premier volume sorti en 2003. Une particularité remarquable réside dans l'usage du thème de "Battle Without Honor or Humanity" par [[Tomoyasu Hotei]], qui a depuis acquis une notoriété mondiale en étant utilisé dans de nombreuses publicités et émissions télévisées. Peu savent que ce film a permis à l'album de [[Zamfir]], célèbre joueur de panflûte, de connaître un regain de popularité grâce à la mélodie entraînante "The Lonely Shepherd", réintroduisant la panflûte dans la culture pop contemporaine.
-
-###### Archives questions
-
-Quelle œuvre cinématographique a influencé l'artiste [[RZA]] dans la création d'une partie de la musique, comprenant des morceaux emblématiques de [[Wu-Tang Clan]], ayant contribué à son succès en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage a pour principale inspiration sonore une compilation qui inclut "Bang Bang (My Baby Shot Me Down)" de [[Nancy Sinatra]], sorti initialement avec sa bande originale en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

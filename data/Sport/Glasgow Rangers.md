@@ -43,11 +43,3 @@ Bien qu'ils soient l'un des clubs les plus titrés du football écossais, avec u
 Un fait moins connu est que les [[Glasgow Rangers]] sont nés lors d'une promenade dans [[West End Park]] à [[Glasgow]], où les fondateurs ont décidé de former leur équipe de football. 
 
 Un autre record impressionnant est que ce club a remporté le championnat d'Écosse à 55 reprises, un record qui en fait l'un des clubs les plus victorieux au niveau national dans l'histoire du football mondial.
-
-###### Archives questions
-
-En quelle année les [[Glasgow Rangers]] ont-ils été relégués en quatrième division écossaise à la suite de leur mise en liquidation? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a repris ses activités en tant que [[Rangers Football Club]] en 2012 après la faillite de [[The Rangers Football Club plc]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle équipe de football a remporté un nombre record de 55 titres de [[Scottish Premiership]] jusqu'en 2021? <!-- cm003 remplacée 2026-11-23 -->

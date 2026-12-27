@@ -46,11 +46,3 @@ Il est surtout connu pour sa capacité à fusionner les techniques occidentales 
 Un fait étonnant à son sujet est que [[Foujita]] détient le record du plus grand nombre de tableaux vendus en une seule fois au [[Salon d'Automne]] de 1921, un événement qui a marqué un tournant important dans sa carrière. 
 
 Il s'est également illustré en réalisant la décoration de la chapelle Notre-Dame-de-la-Paix à [[Reims]] en 1966, un projet pour lequel il a été baptisé chrétien avec le prénom [[Léonard]].
-
-###### Archives questions
-
-Quel artiste a acquis la nationalité française en 1955 et s'est converti au catholicisme, choisissant de se faire baptiser à la cathédrale de [[Reims]] sous le nom de [[Léonard Foujita]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste japonais, connu pour sa contribution au mouvement bohème parisien des années 1920, a adopté le prénom [[Léonard]] en hommage à [[Léonard de Vinci]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre et graveur, célèbre pour ses tableaux de [[chat]], a été nommé chevalier de la [[Légion d'Honneur]] par le gouvernement français en 1957 ? <!-- cm003 remplacée 2026-11-23 -->

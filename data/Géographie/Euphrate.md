@@ -54,11 +54,3 @@ Il prend sa source dans les montagnes de l'[[Anatolie]] orientale, en [[Turquie]
 Fait étonnant, le [[Euphrate]] abritait l'une des premières civilisations du monde, celle de [[Sumer]], et en 762, son cours fut crucial dans le choix du site de la fondation de [[Bagdad]], aujourd'hui la capitale irakienne.
 
 En 1990, la construction du gigantesque barrage Atatürk sur le [[Euphrate]] a fait de celui-ci la source d'un immense réservoir, le troisième plus grand en termes de volume en [[Turquie]].
-
-###### Archives questions
-
-Quel fleuve mentionné dans la [[Bible]] se situe dans le [[Croissant fertile]] et est considéré comme l'une des sources de la civilisation ancienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve, associé aux royaumes anciens de [[Babylonie]] et de [[Sumer]], passe par des pays tels que l'[[Irak]] et la [[Syrie]] aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
-
-Voici l'un des principaux cours d'eau qui traverse la [[Mésopotamie]], où se sont développées certaines des premières civilisations humaines. Quel est-il ? <!-- cm003 remplacée 2026-11-23 -->

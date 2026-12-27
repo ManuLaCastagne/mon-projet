@@ -48,11 +48,3 @@ Elle forme un duo mémorable au cabaret avec son mari, [[Fernand Sardou]], dans 
 Fait étonnant, peu connu, [[Jackie Sardou]] détient le record de la plus longue série de répétitions pour une pièce de théâtre en France ; elle a en effet interprété le même rôle de ménagère pendant 4500 représentations de "Les Rustres" de Carlo Goldoni, de 1954 à 1970.
 
 Décédée en 1998, elle laisse derrière elle un héritage artistique multigénérationnel, notamment par son influence sur l'œuvre de son fils, [[Michel Sardou]].
-
-###### Archives questions
-
-Dans quelle pièce de théâtre écrite par [[Michel Frayn]] en 2010, [[Jackie Sardou]] a-t-elle tenu un rôle, montrant son talent pour la comédie au public français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Pour quelle adaptation théâtrale de [[La Reine Morte]], écrite par [[Henry de Montherlant]] en 1942, [[Jackie Sardou]] a-t-elle été une interprète incontournable dans une mise en scène de [[Jean Meyer]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre littéraire de [[Feydeau]] de 1907, [[Jackie Sardou]] s'est-elle illustrée dans une production théâtrale remarquée pour son interprétation exubérante d'un rôle comique ? <!-- cm003 archivée 2026-11-23 -->

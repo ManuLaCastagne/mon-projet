@@ -44,9 +44,3 @@ Ce matériau se caractérise par sa capacité unique à résister à des tempér
 Un fait étonnant à propos de la [[vitrocéramique]] est qu'elle a été découverte par accident lorsque [[Stookey]] a chauffé par inadvertance un morceau de verre spécial à 900 °C au lieu de 600 °C, ce qui a engendré une structure cristalline inattendue mais extrêmement résistante. 
 
 En 1961, la première application commerciale de la [[vitrocéramique]] fut introduite sous le nom de marque "CorningWare", mettant en lumière la capacité de la [[vitrocéramique]] à passer directement du congélateur au four sans craindre de briser le matériau.
-
-###### Archives questions
-
-Quel type de matériau a été inventé par [[Bryce]] et [[Duryea]] en [[1958]], utilisé pour créer des surfaces de cuisson résistantes aux chocs thermiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel matériau a été popularisé dans les années [[1990]] pour les plaques de cuisson grâce à sa surface lisse et facile à nettoyer ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

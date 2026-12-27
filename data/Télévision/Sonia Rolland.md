@@ -47,11 +47,3 @@ Quelle [[Miss France]] 2000, née en 1981 à [[Kigali]], se classe neuvième au 
 Fait étonnant, [[Sonia Rolland]] a réalisé un court-métrage intitulé "[[Une vie ordinaire]]" en [[2011]], qui a été sélectionné pour le [[Festival de Cannes]].
 
 Engagée, elle a fondé l'association "[[Maïsha Africa]]" en [[2001]], qui vient en aide aux enfants victimes de guerre au [[Rwanda]], démontrant ainsi son dévouement pour des causes humanitaires.
-
-###### Archives questions
-
-Quel est le nom de l'ancienne [[Miss France]], élue en [[2000]], qui est devenue actrice dans la série télévisée [[Tropiques Criminels]] sur [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a incarné le rôle de [[Leïla Kharla]] dans la série policière française [[Crimes Parfaits]], diffusée pour la première fois en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a été couronnée Miss [[Réunion 1999]] avant de décrocher le titre de [[Miss France]], puis de se tourner vers une carrière télévisuelle ? <!-- cm003 remplacée 2026-11-23 -->

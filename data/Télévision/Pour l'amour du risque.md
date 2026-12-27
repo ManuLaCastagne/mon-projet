@@ -41,9 +41,3 @@ Quelle série créée par [[Sidney Sheldon]] et produite par [[Aaron Spelling]] 
 [[Pour l'amour du risque|Hart to Hart]] est une série télévisée américaine diffusée entre [[1979]] et [[1984]], créée par [[Sidney Sheldon]]. La série met en scène le couple glamour [[Jonathan]] et [[Jennifer Hart]], respectivement interprétés par [[Robert Wagner]] et [[Stefanie Powers]], qui mènent des vies de détectives amateurs tout en étant d'éminents millionnaires. 
 
 Fait étonnant, l'épisode "One Hart Too Many", diffusé en 1983, fut l'un des premiers à utiliser une intrigue de clonage humain, un thème alors peu courant à la télévision. La série a été produite par [[Aaron Spelling]], un géant de la télévision qui a également produit d'autres séries mémorables comme "[[Dynasty]]".
-
-###### Archives questions
-
-Quel est le nom de la série qui a été adaptée en romans par [[Marti Bauman]] après sa diffusion initiale et qui a duré cinq saisons jusqu'en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la série télévisée américaine créée par [[Sidney Sheldon]] en [[1979]] mettant en scène un couple de détectives privés riches vivant des aventures rocambolesques ? <!-- cm003 remplacée 2026-11-23 -->

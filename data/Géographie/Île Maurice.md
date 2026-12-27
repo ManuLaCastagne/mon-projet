@@ -52,11 +52,3 @@ La capitale, [[Port-Louis]], a été fondée en 1736 et sert de principal port d
 Un fait étonnant est que [[Île Maurice]] abrite le célèbre [[Dodo]], un oiseau endémique aujourd'hui disparu, que l'on estime avoir disparu autour de 1662, devenant ainsi un symbole mondial de l'extinction provoquée par l'activité humaine. 
 
 L'[[Île aux Cerfs]], une petite île près de la côte est de l'île principale, est une destination touristique populaire, mais peu de gens savent qu'elle ne mesure que 7 km².
-
-###### Archives questions
-
-Quel territoire, anciennement célèbre pour ses plantations de canne à sucre, possède le [[Morne Brabant]], un site inscrit au [[patrimoine mondial de l'UNESCO]] depuis 2008 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île, où le [[dodo]], l'oiseau désormais disparu, était autrefois endémique, est réputée pour sa richesse en récifs coralliens et plages paradisiaques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île, devenue indépendante en 1968, est souvent confondue à tort avec un département d'outre-mer français mais est en réalité un pays souverain de l'océan Indien ? <!-- cm003 remplacée 2026-11-23 -->

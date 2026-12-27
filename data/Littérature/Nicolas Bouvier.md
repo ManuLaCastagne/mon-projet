@@ -51,11 +51,3 @@ Il est surtout connu pour son œuvre maîtresse, [[L'Usage du monde]], publiée 
 Un fait étonnant est que [[Nicolas Bouvier]] fut l'un des premiers auteurs à populariser le concept de "slow travel" dans la littérature, alors même que ce terme n'existait pas encore dans les années 1960. 
 
 Sa capacité à capturer l'essence des lieux qu'il visitait à travers une prose poétique a fait de lui une figure emblématique de la littérature de voyage, inspirant des générations de voyageurs et écrivains.
-
-###### Archives questions
-
-Quel auteur, célèbre pour avoir influencé le genre littéraire du récit de voyage, a écrit [[L'Usage du monde]] publié en 1963 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain suisse est note pour sa collaboration avec le photographe [[Thierry Vernet]] durant un périple décrit dans un ouvrage majeur de la littérature de voyage ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-À quel auteur doit-on le retour du voyageur en 2004 avec la publication de [[Journal d'Aran et d'autres lieux]] ? <!-- cm003 remplacée 2026-11-23 -->

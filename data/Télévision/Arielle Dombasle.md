@@ -46,11 +46,3 @@ Elle est notamment apparue dans la série à succès "[[Cœurs brûlés]]" en 19
 Fait étonnant, elle a également été candidate dans la saison 2 de l'émission de téléréalité "[[Danse avec les stars]]" en 2011, où sa performance a été très remarquée.
 
 Ce que peu savent, c'est qu'elle a aussi prêté sa voix unique et reconnaissable pour le doublage du film d'animation "[[La Belle et la Bête]]" en 1991, une année avant sa montée en notoriété avec "Cœurs brûlés".
-
-###### Archives questions
-
-Dans quelle émission de [[télévision]] diffusée en [[2006]], [[Arielle Dombasle]] a-t-elle participé en tant que candidate pour montrer ses talents de patinage artistique dans [[Ice Show]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Arielle Dombasle]] a-t-elle rejoint le jury de l'émission de [[TF1]] intitulée [[Mask Singer]], où elle a ébloui le public avec ses commentaires en [[2020]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle émission de [[France 2]] de l'année [[1994]], [[Arielle Dombasle]] a-t-elle interprété des chansons en participant à des sketches humoristiques aux côtés de [[Laurent Ruquier]] dans [[Les Guignols de l'info]] ? <!-- cm003 archivée 2026-11-23 -->

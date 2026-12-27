@@ -46,9 +46,3 @@ Basée sur les romans de [[Jean-Pierre Alaux]] et [[Noël Balen]], elle met en s
 Fait étonnant : [[Le Sang de la vigne]] est la seule série consacrée à une profession de niche aussi spécifique, celle de l'œnologue, tout en intégrant des intrigues policières captivantes qui ont su attirer plus de 3 millions de téléspectateurs lors de sa première saison. 
 
 La série a duré jusqu'en [[2017]], totalisant huit saisons et 22 épisodes, ce qui en fait l'une des séries policières à la longévité surprenante diffusée sur [[France 3]].
-
-###### Archives questions
-
-Quel programme, adapté des romans de [[Jean-Pierre Alaux]] et [[Noël Balen]], se déroule principalement dans le monde viticole français et combine enquêtes policières avec découvertes œnologiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série les téléspectateurs découvrent-ils des intrigues mêlant meurtres et dégustations de vin, tournée dans des vignobles emblématiques jusqu'en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

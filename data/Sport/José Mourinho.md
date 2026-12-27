@@ -46,7 +46,3 @@ Il a commencé sa carrière d'entraîneur professionnel en 2000, mais c'est en 2
 Peu de gens savent qu'en 2010, Mourinho est devenu le premier entraîneur à remporter le championnat national, la coupe nationale et la Ligue des champions avec deux clubs différents, l'[[Inter Milan]] et le [[Chelsea FC]].
 
 Par ailleurs, il est réputé pour ses déclarations audacieuses et son surnom de "The Special One", qu'il s'est lui-même attribué lors d'une conférence de presse en 2004.
-
-###### Archives questions
-
-Qui est devenu l'entraîneur le mieux payé au monde en signant avec le [[Real Madrid]] en [[2010]] ? <!-- cm003 archivée 2026-11-23 -->

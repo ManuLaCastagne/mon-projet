@@ -41,11 +41,3 @@ Cette créature symbolise la vigilance et la protection, et on retrouve ses prem
 Un fait étonnant à propos des griffons est qu'on les considérait parfois comme les gardiens des trésors divins, notamment en [[Grèce antique]], où on croyait qu'ils protégeaient l'or extrait des montagnes du massif du [[Caucase]].
 
 De plus, au Moyen Âge, le griffon est souvent associé aux emblèmes héraldiques et a été adopté par de nombreuses familles nobles en Europe, ajoutant à son symbole une dimension de puissance et de prestige.
-
-###### Archives questions
-
-Quel hybride légendaire de la [[mythologie grecque]] combine le corps d'un lion et la tête ainsi que les ailes d'un aigle et fut souvent représenté dans l'art antique, surtout entre [[1200 av. J.-C.]] et [[700 av. J.-C.]] <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel être mythique est connu pour être un protecteur des trésors, souvent mentionné en lien avec les richesses fabuleuses de la mythique cité de [[Hyperborée]] découverte selon certains récits antiques au [[9ème siècle av. J.-C.]] <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal hybride, mentionné dans les écrits de l'érudit romain [[Pline l'Ancien]] vers [[77 ap. J.-C.]], est censé être originaire des montagnes d'[[Asie centrale]] où il surveille des mines d'or éblouissantes <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

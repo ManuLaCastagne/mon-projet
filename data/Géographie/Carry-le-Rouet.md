@@ -40,9 +40,3 @@ La ville a vu naître l'actrice [[Josiane Balasko]], qui est née en 1950 et qui
 Un fait peu connu sur [[Carry-le-Rouet]] est qu'elle a été désignée "Capitale de l'Oursin" en 1952, en raison de ses nombreuses festivités dédiées à l'oursin, qui attirent chaque année de nombreux visiteurs pour la fameuse "[[oursinade]]" en février. 
 
 Ce village était également le lieu de villégiature préféré de l'humoriste [[Fernandel]] dans les années 1960, ce qui a contribué à sa renommée auprès de nombreux touristes de l'époque, ainsi que de [[Jean-Pierre Foucault]].
-
-###### Archives questions
-
-Quelle station balnéaire située dans le [[Bouches-du-Rhône]] est réputée pour son carnaval d'oursins qui a lieu chaque année depuis [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville [[Fernandel]], célèbre acteur français, passait-il beaucoup de ses vacances, contribuant ainsi à la popularité de cette localité de [[Provence]] ? <!-- cm003 remplacée 2026-11-23 -->

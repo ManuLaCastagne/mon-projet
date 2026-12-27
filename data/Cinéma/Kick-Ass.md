@@ -42,9 +42,3 @@ Dans quel film de [[Matthew Vaughn]] [[Chloë Grace Moretz]] joue-t-elle Hit-Gir
 ###### Description
 
 [[Kick-Ass]] est un film de [[Matthew Vaughn]] sorti en 2010, basé sur le comics du même nom créé par [[Mark Millar]] et [[John Romita Jr.]]. L'histoire suit [[Dave Lizewski]], un lycéen sans super-pouvoirs interprété par [[Aaron Taylor-Johnson]], qui décide de devenir un super-héros sous le nom de Kick-Ass. Ce film est marqué par la performance remarquable de [[Chloë Grace Moretz]], qui interprète l'impitoyable [[Hit-Girl]], une jeune justicière entraînée par son père, [[Big Daddy]], joué par [[Nicolas Cage]]. Kick-Ass a été salué pour son mélange unique d'humour décalé et de scènes d'action intenses, devenant rapidement un succès culte auprès des fans du genre.
-
-###### Archives questions
-
-Quel long-métrage a été reconnu pour sa scène emblématique où [[Hit-Girl]], jouée par [[Chloë Grace Moretz]], combatse des criminels au son de [[Bad Reputation]] de [[Joan Jett]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, inspiré des bandes dessinées de [[Mark Millar]] et [[John Romita Jr.]], a été notable pour ses scènes d'action stylisées et son humour noir ? <!-- cm003 remplacée 2026-11-23 -->

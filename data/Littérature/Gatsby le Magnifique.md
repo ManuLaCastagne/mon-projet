@@ -48,7 +48,3 @@ Il se déroule pendant les années folles dans la région luxueuse de Long Islan
 Un fait étonnant est que ce roman, bien qu'il soit aujourd'hui considéré comme un chef-d'œuvre de la littérature américaine, s'est initialement vendu à moins de 20 000 exemplaires avant la mort de Fitzgerald en 1940, ce qui est relativement faible pour un auteur de son calibre à l'époque. 
 
 Il est également intéressant de noter que [[Gatsby le Magnifique]] est devenu un sujet de réflexion sur le rêve américain, un thème central qui n'a été pleinement apprécié que des décennies après sa publication initiale.
-
-###### Archives questions
-
-Quel livre raconte l'histoire tragique de [[Jay Gatsby]] et son amour pour [[Daisy Buchanan]] durant les années folles de 1922 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -53,11 +53,3 @@ Après avoir étudié à l'[[École des beaux-arts de Paris]], il a rejoint ce g
 Un fait étonnant à propos de Vuillard est qu'il a également été un fervent photographe amateur, utilisant ses clichés pour enrichir ses compositions picturales, ce qui était plutôt rare pour les artistes de son époque. 
 
 En 1938, deux ans avant sa mort, Vuillard a été nommé à l'[[Académie des beaux-arts]], marquant ainsi la reconnaissance officielle de son œuvre dans le paysage artistique français.
-
-###### Archives questions
-
-En quelle année [[Édouard Vuillard]] a-t-il rejoint le groupe artistique des [[Nabis]], mouvement influent à la fin du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre compositeur et ami d'[[Édouard Vuillard]] a-t-il peint dans une série de portraits en 1899 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel lieu célèbre, appelé le "temple de l'art moderne", [[Édouard Vuillard]] a-t-il exposé pour la première fois en 1928 ? <!-- cm003 archivée 2026-11-23 -->

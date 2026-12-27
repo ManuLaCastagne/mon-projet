@@ -43,7 +43,3 @@ Elle est souvent surnommée "Marie la Sanglante" en raison de sa persécution ar
 Un fait surprenant est que [[Marie Tudor]] a été la première reine régnante d'Angleterre, car avant son règne, aucune femme n'avait accédé au trône anglais à part entière. 
 
 [[Marie Tudor]] a épousé le roi [[Philippe II d'Espagne]] en 1554, mais leur mariage n'a jamais produit d'héritier, ce qui a fait que le trône est passé à sa demi-sœur [[Elisabeth Ire]] après sa mort en 1558.
-
-###### Archives questions
-
-Qui a été la [[première femme]] à monter sur le trône d'Angleterre en tant que reine régnante, succédant à [[Édouard VI]] ? <!-- cm003 remplacée 2026-11-23 -->

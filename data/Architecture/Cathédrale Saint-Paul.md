@@ -46,7 +46,3 @@ L'un des aspects les plus étonnants de la cathédrale est son dôme majestueux,
 Elle est également connue pour avoir abrité le célèbre mariage du prince [[Charles]], prince de [[Galles]], avec [[Diana Spencer]] en 1981, un événement suivi par des millions de téléspectateurs dans le monde entier.
 
 Une des curiosités peu connues est sa « Whispering Gallery », une galerie circulaire qui permet de transmettre des chuchotements audibles d'un côté à l'autre en raison de l'acoustique particulière, intriguant de nombreux visiteurs par ce phénomène acoustique unique.
-
-###### Archives questions
-
-Quelle cathédrale a été conçue par l'architecte [[Sir Christopher Wren]] après le Grand Incendie de [[Londres]] en 1666 et consacrée en 1708 ? <!-- cm003 remplacée 2026-11-23 -->

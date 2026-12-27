@@ -53,11 +53,3 @@ Il a commencé sa carrière musicale dans les années 1960 et a depuis vendu plu
 En 1997, il a réenregistré sa chanson "[[Candle in the Wind]]" pour rendre hommage à [[Diana, Princesse de Galles]], atteignant alors un record de ventes avec plus de 33 millions de copies vendues, ce qui en fait le single le plus vendu de l'histoire des charts britanniques. 
 
 Un fait étonnant est que [[Elton John]] détient le record du plus grand nombre de concerts tenus au célèbre [[Madison Square Garden]] à New York, avec plus de 70 concerts à son actif jusqu'en 2022.
-
-###### Archives questions
-
-Quel musicien a coécrit avec [[Tim Rice]] les chansons du film d'animation "[[Le Roi Lion]]", pour lequel il a remporté l'[[Oscar]] de la meilleure chanson originale en 1995 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste britannique a vendu plus de 300 millions de disques depuis le début de sa carrière en 1967 et est souvent surnommé "[[Rocket Man]]" grâce à l'un de ses célèbres titres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a interprété la chanson "Candle in the Wind 1997", modifiée en hommage à [[Princesse Diana]] après son décès, et a battu des records de ventes cette année-là ? <!-- cm003 remplacée 2026-11-23 -->

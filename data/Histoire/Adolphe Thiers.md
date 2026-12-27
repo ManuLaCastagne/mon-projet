@@ -44,11 +44,3 @@ Il est surtout connu pour avoir été le premier président de la [[Troisième R
 Fait étonnant, [[Adolphe Thiers]] a aussi été un passionné de littérature et a participé à la fondation du célèbre journal Le [[National]] en 1830, jouant un rôle crucial dans le soutien de la [[Révolution de Juillet]]. 
 
 Un record peu connu à son sujet est qu'il est l'un des rares chefs d'État français à avoir démissionné volontairement de son poste, ce qu'il fit le 24 mai 1873, laissant la place à [[Patrice de Mac Mahon]].
-
-###### Archives questions
-
-Quel homme politique français a [[ordonné]] la répression sanglante de la [[Commune de Paris]] en [[1871]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a contribué à la création du [[Musée des Antiquités Nationales]] à [[Saint-Germain-en-Laye]] en [[1867]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme politique français, ayant écrasé l'insurrection sur la Commune, n'a été président de la République que 20 mois, de 1871 à 1873 ? <!-- cm003 remplacée 2026-11-23 -->

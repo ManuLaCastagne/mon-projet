@@ -51,9 +51,3 @@ Il est inscrit au patrimoine mondial de l'[[UNESCO]] depuis 2013, ce qui soulign
 Fait étonnant : l'[[Etna]] détient le record du nombre d'éruptions volcaniques documentées, avec des activités enregistrées dès l'an 1500 avant J.-C., rendant la région étroitement surveillée par les volcanologues depuis l'Antiquité. 
 
 Une éruption particulièrement notable s'est produite en 1669, lorsqu'une coulée de lave a détruit plusieurs villages avant d'atteindre [[Catania]], qui a vu une partie de ses remparts engloutis.
-
-###### Archives questions
-
-Quel volcan, culminant à 3 357 mètres, est considéré comme le plus haut volcan actuellement actif d'Europe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel volcan actif, situé en [[Sicile]] et inscrit au patrimoine mondial de l'[[UNESCO]] en 2013, des activités sismiques sont-elles enregistrées depuis au moins 1500 avant Jésus-Christ ? <!-- cm003 remplacée 2026-11-23 -->

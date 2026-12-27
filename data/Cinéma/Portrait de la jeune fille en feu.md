@@ -44,7 +44,3 @@ Il raconte une histoire d'amour lesbienne au XVIIIe siècle en Bretagne entre H�
 Un fait peu connu est que ce film est le premier réalisé par une femme à remporter la [[Queer Palm]] au [[Festival de Cannes]] en 2019, une distinction honorant les œuvres traitant de la thématique LGBT. 
 
 L'œuvre est également renommée pour avoir été tournée sans recourir à un éclairage artificiel dans de nombreuses scènes, renforçant ainsi son atmosphère unique.
-
-###### Archives questions
-
-Quel film de [[Céline Sciamma]], sorti en [[2019]], met en scène l'histoire d'amour gay entre [[Marianne]], une peintre, et [[Héloïse]], au XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

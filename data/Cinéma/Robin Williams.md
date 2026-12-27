@@ -49,9 +49,3 @@ Il a gagné un [[Oscar]] du meilleur acteur dans un second rôle en 1998 pour so
 Fait étonnant, avant de se lancer dans sa carrière cinématographique, il était si brillant étudiant en sciences politiques au [[Claremont Men’s College]] qu'il a obtenu une bourse pour la célèbre [[Juilliard School]] à [[New York]], où il a étudié aux côtés de [[Christopher Reeve]]. 
 
 En 2014, l'année de son décès, il avait terminé le tournage de trois films, laissant derrière lui un héritage cinématographique impressionnant.
-
-###### Archives questions
-
-Quel comédien a débuté sa carrière dans la série télévisée "[[Mork & Mindy]]", diffusée de 1978 à 1982 sur [[ABC]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a remporté l'[[Oscar du Meilleur acteur dans un second rôle]] pour sa performance dans "[[Will Hunting]]" en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

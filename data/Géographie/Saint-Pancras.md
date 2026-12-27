@@ -48,7 +48,3 @@ Elle abrite le plus grand espace fermé en fonte au monde au moment de son ouver
 Adjacente à [[King’s Cross]], elle forme avec cette dernière une des zones les plus cruciales pour le transport ferroviaire, reliant notamment le [[Royaume-Uni]] à l’[[Europe continentale]] via l’[[Eurostar]]. 
 
 Surprenamment, la gare est également connue pour avoir autrefois servi de distillerie illégale d’alcool pendant la [[Prohibition au Royaume-Uni]] dans les années 1920.
-
-###### Archives questions
-
-Quel édifice à [[Londres]] abrite l'hôtel [[St. Pancras Renaissance Hotel]], ouvert à l'origine en 1873, et est souvent considéré comme un chef-d'œuvre victorien ? <!-- cm003 remplacée 2026-11-23 -->

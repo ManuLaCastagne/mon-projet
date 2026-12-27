@@ -38,11 +38,3 @@ Il est souvent décrit comme un homme barbu et blond, ce qui est remarquable car
 Un fait étonnant est que [[Viracocha]] aurait envoyé des ambassadeurs incas pour unifier les peuples des Andes, ce qui aurait joué un rôle crucial dans l'expansion de l'Empire inca à partir de 1438 sous l'empereur [[Pachacuti]]. 
 
 Un épisode peu connu est que lors de sa première apparition terrestre, [[Viracocha]] aurait émergé des eaux du lac [[Titicaca]] avant d'aller vers le site de [[Tiahuanaco]], offrant ainsi un lien mythique et géographique entre plusieurs cultures préincaïques.
-
-###### Archives questions
-
-Quel dieu adoré par les [[Incas]] a, selon les légendes, émergé du [[lac Titicaca]] et créé le soleil, la lune et les étoiles vers l'an [[1500]] avant [[Jésus]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la figure divine honorée dans le temple de [[Cusco]], la capitale de l'Empire [[Incas]], aux côtés d'autres divinités importantes, et dont le culte aurait précédé la mythologie inca au moins depuis le [[VIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la divinité créatrice dans la mythologie [[Incas]] qui est souvent représentée tenant des éclairs, symbolisant la tempête et la fertilité, et qui aurait façonné l'humanité à partir de pierres ? <!-- cm003 archivée 2026-11-23 -->

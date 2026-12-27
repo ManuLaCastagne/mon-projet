@@ -48,7 +48,3 @@ Avant de devenir astronaute, il a servi comme pilote de chasse pendant la guerre
 Un fait étonnant sur [[Buzz Aldrin]] est qu'il est titulaire d'un doctorat du [[Massachusetts Institute of Technology]] (MIT), ce qui fait de lui le premier astronaute à avoir obtenu un tel diplôme avant d'aller sur la Lune, un fait souvent méconnu du grand public. 
 
 Après sa retraite de la [[NASA]], il est devenu un ardent défenseur de l'exploration de [[Mars]], fondant même l'[[Aldrin Mars Cycler]], un concept de vaisseau spatial pour faciliter les voyages vers la planète rouge.
-
-###### Archives questions
-
-Quel personnage historique a inspiré un des astronautes d'une chanson des [[The Police]] intitulée "[[Walking on the Moon]]" sortie en [[1979]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -37,11 +37,3 @@ Capturée par [[Achille]], elle fut l'objet d'un différend célèbre entre ce d
 Fait étonnant, contrairement à de nombreux personnages mythologiques, Briséis aurait obtenu sa liberté après la chute de Troie et aurait vécu paisiblement avec [[Achille]], bien que peu mentionnée dans les récits postérieurs. 
 
 Le rôle de Briséis dans la mythologie illustre comment les enjeux personnels et les affronts pouvaient avoir des impacts considérables dans les récits épiques de l'[[Antiquité grecque]], influençant grandement le cours des événements décrits autour de l'année approximative 1200 avant J.-C., durant la [[guerre de Troie]].
-
-###### Archives questions
-
-Quel personnage de la [[mythologie grecque]] est enlevé par [[Achille]] lors du [[sac de Lyrnessos]] en [[1270 av. J.-C.]] selon les récits de la [[guerre de Troie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle femme captive, source de rivalité entre [[Achille]] et [[Agamemnon]], a-t-elle été représentée dans des œuvres d'art dès le [[VIIIe siècle av. J.-C.]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage important de l'[[Iliade]] est lié à une dispute célèbre et a inspiré des récits de [[poésie épique]] au-delà du [[VIIIe siècle av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,7 +43,3 @@ Reconnu pour sa formidable capacité à créer des œuvres mémorables, il a com
 [[Vincent Scotto]] a également laissé son empreinte dans l'univers cinématographique, avec plus de 200 bandes originales de films à son actif. 
 
 Fait étonnant, il détient le record du compositeur français le plus prolifique, atteignant son apogée artistique avec des succès tels que "Sous les ponts de Paris".
-
-###### Archives questions
-
-A quel compositeur marseillais né en 1876 doit-on l'opérette "Violettes impériales" ainsi que la composition de "[[Prosper (Yop la boum)]]" en 1935 interprété par [[Maurice Chevalier]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

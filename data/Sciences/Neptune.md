@@ -40,9 +40,3 @@ C'est la seule planète du système solaire qui n'a pas été découverte visuel
 Un fait étonnant sur [[Neptune]] est qu'elle est la planète la plus venteuse du système solaire, avec des vents pouvant atteindre plus de 2 100 km/h. 
 
 La sonde [[Voyager 2]], qui survola la planète en 1989, reste la seule à l'avoir visitée, fournissant de précieuses informations sur ses 14 satellites naturels, dont le plus grand est [[Triton]].
-
-###### Archives questions
-
-Quelle est la seule planète de notre système solaire qui dégage plus de chaleur qu'elle n'en reçoit du [[Soleil]], un phénomène attribué à la lente libération de chaleur issue de sa formation ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle planète a le nom d'un dieu romain des mers, choisi en [[1846]] après sa découverte, en référence à sa couleur bleu profond évoquant l'océan ? <!-- cm003 archivée 2026-11-23 -->

@@ -39,7 +39,3 @@ Les [[Arvernes]] étaient une puissante tribu gauloise dont le territoire s'éte
 Ce que peu de gens savent, c'est que les [[Arvernes]] étaient réputés pour leur richesse et leur influence, au point que, selon l'historien [[Strabon]], ils avaient une fois essayé de former un large empire celtique sous le règne de [[Bituitos]] au milieu du IIe siècle avant J.-C. 
 
 Après leur défaite face aux forces romaines, les [[Arvernes]] ont été intégrés à l'Empire romain, mais leur culture a continué d'influencer la région, avec des vestiges qui incluent d'impressionnantes fortifications tels que les oppida, parmi lesquels [[Gergovie]], où [[Vercingétorix]] avait auparavant remporté une bataille contre César.
-
-###### Archives questions
-
-Quel peuple a été vaincu par les forces de [[Jules César]] lors de la bataille d'[[Alésia]] en [[52 av. J.-C.]], marquant une étape clé dans la [[Guerre des Gaules]] ? <!-- cm003 archivée 2026-11-23 -->

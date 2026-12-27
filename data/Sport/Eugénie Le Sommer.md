@@ -48,9 +48,3 @@ Elle est devenue une figure incontournable de l'équipe nationale française, ay
 Étonnamment, elle détient le record du nombre de buts marqués pour l'équipe nationale féminine française, surpassant la légendaire [[Marinette Pichon]] en 2020. 
 
 En club, [[Eugénie Le Sommer]] a joué un rôle crucial dans le succès de l'[[Olympique Lyonnais]], avec qui elle a remporté plusieurs Ligues des champions de l'UEFA.
-
-###### Archives questions
-
-Quelle footballeuse a marqué son premier but en équipe de [[France]] lors d'un match amical contre la [[Finlande]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle joueuse française est devenue la meilleure buteuse de l'histoire de l'équipe de [[France]] en octobre [[2020]] grâce à son 82e but ? <!-- cm003 remplacée 2026-11-23 -->

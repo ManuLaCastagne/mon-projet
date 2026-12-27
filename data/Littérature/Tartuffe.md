@@ -45,7 +45,3 @@ La pièce provoqua un scandale à la Cour de [[Louis XIV]] et fut interdite sous
 Fait étonnant, [[Tartuffe]] détient un record en France puisqu'il est la pièce de [[Molière]] la plus jouée à la [[Comédie-Française]], avec des centaines de représentations chaque année depuis sa réintroduction. 
 
 Enfin, ce chef-d'œuvre de [[Molière]] offre une critique acerbe de la fausse dévotion, thème intemporel que le dramaturge traite avec humour et perspicacité.
-
-###### Archives questions
-
-Dans quelle création théâtrale de [[Molière]], le personnage principal incarne-t-il l'hypocrisie religieuse, devenant ainsi un symbole littéraire de la duplicité ? <!-- cm003 remplacée 2026-11-23 -->

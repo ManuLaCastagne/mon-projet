@@ -6,7 +6,3 @@ culture_g_justification: "La Turquie est un pays majeur et très rentable, prés
 ###### Questions
 
 A quel pays abritant le [[lac de Van]] associe-t-on le plat traditionnel appelé "[[kuru fasulye]]" ?
-
-###### Archives questions
-
-Question : A quel pays abritant le [[lac de Van]] associe-t-on le plat traditionnel appelé "[[kuru fasulye]]" ? <!-- cm072 deplacer 2026-12-23 -->

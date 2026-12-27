@@ -32,7 +32,3 @@ Bien que ces recueils florissaient principalement pendant le Moyen Âge, ils ont
 Les fables contenues dans les Ysopets servaient souvent à éduquer par le biais de morales simples et efficaces, influençant ainsi la littérature et l'éducation des jeunes dans l'Europe médiévale.
 
 En plus de [[Marie de France]], d'autres auteurs comme [[Gautier le Leu]] ont également contribué à la diffusion des Ysopets, démontrant ainsi leur pertinence durable dans la tradition littéraire et culturelle.
-
-###### Archives questions
-
-Comment s'intitule un recueil qui comprend des récits allégoriques visant à transmettre des leçons morales et est lié à la tradition littéraire du [[fabliau]] au [[Moyen Âge]] ? <!-- cm003 archivée 2026-11-23 -->

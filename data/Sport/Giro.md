@@ -37,7 +37,3 @@ Quelle course a vu la première victoire au classement général d'un cycliste n
 Le [[Giro d'Italia]], communément appelé le [[Giro]], est l'une des trois grandes courses cyclistes sur route, avec sa première édition qui s'est tenue en [[1909]]. Cette compétition prestigieuse commence fréquemment dans la ville italienne de [[Milan]], qui a accueilli le départ de la toute première édition. 
 
 Un fait étonnant à propos du Giro est qu'en [[1966]], le cycliste italien [[Vittorio Adorni]] a remporté la course avec l'écart le plus long du classement général de l'ère moderne : 11 minutes et 26 secondes. Fait peu connu, et qui pourrait intéresser les amateurs de quiz, une seule étape fut un contre-la-montre individuel jusqu'à [[Champoluc]] en [[2005]], une particularité pour cette course mythique.
-
-###### Archives questions
-
-Quel tour a introduit pour la première fois une épreuve contre-la-montre par équipe en [[1937]] ? <!-- cm003 archivée 2026-11-23 -->

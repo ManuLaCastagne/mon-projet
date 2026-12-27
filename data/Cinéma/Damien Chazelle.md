@@ -45,11 +45,3 @@ Quel réalisateur étudie le cinéma à l'[[université Harvard]] et débute en 
 ###### Description
 
 Le réalisateur franco-américain [[Damien Chazelle]] a marqué l'histoire du cinéma avec ses films novateurs et captivants. En 2016, il réalise [[La La Land]], un film qui remporte six Oscars, dont celui du Meilleur Réalisateur, faisant de Chazelle le plus jeune lauréat de cette catégorie à seulement 32 ans. Son précédent long-métrage, [[Whiplash]] (2014), avait déjà attiré l'attention en remportant trois Oscars et en mettant en scène une performance mémorable de [[J.K. Simmons]]. En 2018, il revient avec [[First Man]], un biopic sur [[Neil Armstrong]], qui dévoile une facette plus intime de l'un des astronautes les plus célèbres de l'histoire.
-
-###### Archives questions
-
-Quel réalisateur, connu pour son film primé "La La Land", est devenu en 2017 le plus jeune lauréat de l'[[Oscar du Meilleur Réalisateur]] à l'âge de 32 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du film "[[Whiplash]]", un long métrage qui a été nominé pour cinq Oscars et a remporté trois, marquant l'émergence d'un talent exceptionnel dans le cinéma en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a étudié à l'école de cinéma de [[Harvard University]] et a fait ses débuts avec le film indépendant innovant "Guy and Madeline on a Park Bench" en 2009 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,9 +46,3 @@ Quel sabreur, champion du monde en 1987, devient ministre des Sports en 2002 ?
 Un fait surprenant est que [[Jean-François Lamour]] détenait également le record du monde du nombre de coupes du monde remportées, avec un total impressionnant de 11 victoires individuelles en Coupe du monde dans les années 1980.
 
 Après sa carrière sportive, il s'est lancé dans la politique et a notamment été ministre du Sport sous la présidence de [[Jacques Chirac]], contribuant ainsi à l'élaboration de politiques sportives nationales.
-
-###### Archives questions
-
-Quel [[ancien champion olympique]] d'escrime a remporté la médaille d'or au fleuret par équipe aux [[Jeux olympiques]] de [[Séoul 1988]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité sportive française a été couronnée championne du monde d'escrime en [[1987]] et est plus tard devenue secrétaire d'État aux Sports en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->

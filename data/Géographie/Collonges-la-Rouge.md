@@ -45,11 +45,3 @@ Classé parmi les "Plus Beaux Villages de France", cet endroit est très prisé 
 Un fait étonnant à propos de [[Collonges-la-Rouge]] est qu'il abrite pas moins de 25 tours, une densité très exceptionnelle pour un village de sa taille, ce qui lui vaut parfois le surnom de "Ville aux 25 tours". 
 
 Un autre point d'intérêt est son église Saint-Pierre, dont la construction remonte au XIIIe siècle et qui attire les amateurs d'architecture gothique.
-
-###### Archives questions
-
-Dans quel village français le célèbre grès rouge a-t-il façonné les maisons, le rendant célèbre pour sa couleur unique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la première commune française à être classée parmi les "[[Plus Beaux Villages de France]]", en [[1982]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village du [[Limousin]] est entièrement construit avec des pierres de couleur rouge caractéristique, située dans le département de la [[Corrèze]] ? <!-- cm003 remplacée 2026-11-23 -->

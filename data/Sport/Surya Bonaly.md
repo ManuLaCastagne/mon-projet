@@ -49,7 +49,3 @@ Elle a marqué l'histoire du patinage en devenant la première et seule patineus
 Bien qu'elle ne l'ait jamais remporté, elle a été médaille d'argent aux Championnats du monde à trois reprises, en 1993, 1994 et 1995. 
 
 Élevée à [[Pralognan-la-Vanoise]], elle a débuté le patinage à un très jeune âge, et son parcours atypique, combinant un entraînement intensif et une passion sans limites, l'a propulsée au sommet du patinage artistique mondial.
-
-###### Archives questions
-
-Quelle triple championne du monde junior a remporté neuf titres consécutifs de championne de France entre [[1989]] et [[1997]]? <!-- cm003 remplacée 2026-11-23 -->

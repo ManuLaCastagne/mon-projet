@@ -32,7 +32,3 @@ Quel est le terme utilisé pour désigner les grands [[Oiseaux|oiseaux]] terrest
 Les [[Ratites]] sont des [[Oiseaux|oiseaux]] incapables de voler appartenant à l'ordre zoologique des [[Palaeognathae]], regroupant différents spécimens comme les autruches, les émeus et les kiwis. Leur nom scientifique et vernaculaire évoque ces espèces emblématiques, qui se distinguent par l'absence de bréchet, une crête osseuse normalement présente chez les oiseaux volants. Les [[Ratites]] se trouvent principalement dans l'hémisphère sud, notamment en Afrique, en Amérique du Sud, en Australie et en Nouvelle-Zélande. 
 
 Dans de nombreuses cultures, ces animaux jouent un rôle symbolique important, par exemple, l'autruche est souvent associée à la force et au mystère en Afrique. Un fait étonnant sur les [[Ratites]] est que l'autruche est l'oiseau le plus rapide sur terre, capable de courir jusqu'à 70 km/h, ce qui en fait une question souvent posée dans des quiz de jeux télévisés.
-
-###### Archives questions
-
-À quelle catégorie d'oiseaux appartiennent les [[kiwis]] de [[Nouvelle-Zélande]], les [[nandous]] d'[[Amérique du Sud]] et les [[autruches]] d'[[Afrique]], des oiseaux décrits pour la première fois par [[Carl von Linné]] en 1758? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,11 +49,3 @@ Datant du IIIe siècle avant notre ère, elle fut intégrée à l'Empire romain 
 Un fait étonnant est que c'est à [[Volubilis (Maroc)]] que fut décapitée [[Ptolémée]], dernier roi de [[Maurétanie]], en 40 après J.-C., marquant la fin de l'indépendance de la région face à Rome.
 
 Aujourd'hui, ce site archéologique classé au patrimoine mondial de l'UNESCO depuis 1997 continue de fasciner par ses vestiges, incluant notamment une imposante basilique romaine et l'arc de triomphe de [[Caracalla]] érigé en 217 après J.-C.
-
-###### Archives questions
-
-Dans quelle ville antique du Maroc peut-on voir des ruines bien conservées, notamment la maison de la colonne en spirale, un exemple classique de l'[[architecture romaine]] datant du 1er siècle après J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site archéologique abrite les vestiges d'un arc de triomphe érigé en 217 ap. J.-C. en l'honneur de l'empereur [[Caracalla]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du site qui présente des mosaïques romaines exceptionnellement préservées, telles que la mosaïque de Dionysos, datant du 2e siècle, caractéristiques de l'[[architecture romaine]] en [[Afrique du Nord]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,9 +42,3 @@ Héritier présomptif du trône d'[[Autriche-Hongrie]], il est surtout connu pou
 Un fait peu connu est que [[François-Ferdinand]] était passionné par l'ornithologie et possédait une des plus grandes collections d'oiseaux naturalisés de son temps.  
 
 En 1913, il rejeta l'idée de guerre contre la [[Serbie]], ce qui contrastait fortement avec les politiques bellicistes de certains membres de la cour impériale.
-
-###### Archives questions
-
-Quel souverain a donné son nom au groupe [[Franz Ferdinand]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chef militaire influent au sein de l'[[Empire austro-hongrois]] avait des idées de réorganiser la monarchie en trois composantes pour calmer les tensions nationalistes avant son assassinat en 1914 ? <!-- cm003 remplacée 2026-11-23 -->

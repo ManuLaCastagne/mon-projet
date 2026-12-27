@@ -50,9 +50,3 @@ Un fait étonnant peu connu est que, en 1792, [[Goya]] devint sourd après une g
 En 1786, il est nommé peintre de la cour du roi [[Charles III d'Espagne]], et plus tard, il servira sous [[Charles IV]]. 
 
 Son tableau "La Maja nue", peint entre 1797 et 1800, fut l'une des premières œuvres d'art occidentales représentant une femme dénudée, sans voile de mythologie ni prétexte allégorique.
-
-###### Archives questions
-
-Quel peintre espagnol, célèbre pour ses œuvres sombres et captivantes, a peint le tableau intitulé "[[Saturne dévorant un de ses fils]]" aux alentours de 1820 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, connu pour ses œuvres innovantes et critiques, a créé les "[[Peintures noires]]" directement sur les murs de sa maison, la [[Quinta del Sordo]], entre 1819 et 1823 ? <!-- cm003 remplacée 2026-11-23 -->

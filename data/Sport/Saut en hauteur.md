@@ -34,7 +34,3 @@ Dans quelle discipline l'Ukrainienne [[Yaroslava Mahuchikh]] détient-elle le re
 ###### Description
 
 Le [[Saut en hauteur]] est une discipline olympique d'athlétisme où les athlètes doivent franchir une barre horizontale placée à une certaine hauteur sans la faire tomber. Un fait étonnant est que le record du monde masculin est détenu par [[Javier Sotomayor]], un athlète cubain qui a établi un saut de 2,45 mètres en 1993, un exploit qui n'a pas encore été surpassé. Le célèbre sauteur en hauteur [[Dick Fosbury]] a révolutionné ce sport en 1968 avec sa technique du "Fosbury Flop", qui consiste à passer la barre en s'allongeant sur le dos, technique qui est désormais majoritairement utilisée. Cette discipline est très populaire à [[Budapest]], où de nombreux événements majeurs d'athlétisme ont été organisés au fil des décennies.
-
-###### Archives questions
-
-Dans quelle discipline l'ukrainienne [[Yaroslava Mahuchikh]] est-elle devenue en 2026 recordwoman d'Europe avec 1,97 mètre ? Elle possède également le record du monde avec 2,10 mètres ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,7 +44,3 @@ Une chose étonnante est que l'Autriche a organisé un référendum le 10 avril 
 Ce rattachement a été officiellement interdit par le traité de [[Saint-Germain-en-Laye]] en [[1919]], mais ces clauses ont été ignorées par les dirigeants nazis. 
 
 L'Anschluss est souvent étudiée dans le contexte de l'expansion territoriale aggressive de l'[[Allemagne]] juste avant la [[Seconde Guerre mondiale]], une période qui a vu l'Allemagne étendre son influence et son territoire à un rythme alarmant.
-
-###### Archives questions
-
-Comment appelle-t-on l'incorporation de la [[Seconde République d'Autriche]] dans le [[Troisième Reich]], événement qui s'est déroulé juste avant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

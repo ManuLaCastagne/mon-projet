@@ -49,9 +49,3 @@ Il demeure à ce jour le Président de la République française ayant effectué
 Un fait étonnant à propos de [[Mitterrand]] est qu’il aurait secrètement entretenu une double vie en ayant une fille cachée, [[Mazarine Pingeot]], ce qui n’a été révélé au grand public qu’en 1994.
 
 Durant sa présidence, il a notamment initié de grands projets architecturaux tels que la [[Pyramide du Louvre]] et l'[[Opéra Bastille]], symboles de sa volonté de moderniser la culture française.
-
-###### Archives questions
-
-Quel dirigeant français a fréquenté la bibliothèque de l'Élysée, connue sous le nom de [[La Mazarine]], pendant ses deux mandats présidentiels, de [[1981]] à [[1995]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel président de la République française a été le seul à instaurer une cohabitation avec un Premier ministre de l'opposition, [[Jacques Chirac]], en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->

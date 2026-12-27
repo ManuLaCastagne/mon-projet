@@ -45,11 +45,3 @@ Cet album emblématique combine des influences punk, reggae et ska, et est souve
 Un fait étonnant est que la couverture de l'album a été élue meilleure pochette d'album de tous les temps par le magazine [[Q]] en 2002, mettant en avant l'image saisissante de [[Paul Simonon]] brisant sa guitare sur scène. 
 
 En 2004, [[Rolling Stone]] a classé [[London Calling]] à la 8e place de sa liste des 500 plus grands albums de tous les temps, consolidant ainsi son statut légendaire dans l'univers musical.
-
-###### Archives questions
-
-Quel est le titre de l'album emblématique du groupe britannique [[The Clash]] sorti en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson, également le titre d'un album, a été classée parmi les 500 plus grandes chansons de tous les temps par le magazine [[Rolling Stone]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre célèbre commence par l'annonce d'un présentateur de radio londonien informant de la fonte de la banquise de [[Thames city]] ? <!-- cm003 remplacée 2026-11-23 -->

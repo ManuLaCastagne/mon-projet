@@ -45,9 +45,3 @@ Il a gagné une reconnaissance internationale avec le film "The Harder They Come
 Un fait étonnant à propos de [[Jimmy Cliff]] est qu'il est le seul musicien vivant à avoir reçu l'Ordre du Mérite, la plus haute distinction jamaïcaine dans le domaine de la culture, ce qui illustre son impact durable sur la musique et la culture de son pays. 
 
 En 2010, [[Jimmy Cliff]] a été intronisé au [[Rock and Roll Hall of Fame]], consolidant ainsi sa renommée internationale au-delà des frontières du reggae.
-
-###### Archives questions
-
-Dans quel film culte de 1972, l'artiste [[Jimmy Cliff]] joue-t-il le rôle principal et interprète la chanson "The Harder They Come" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été introduit au [[Rock and Roll Hall of Fame]] en 2010 pour ses contributions à la musique reggae, alors qu'il est principalement connu pour son travail dans les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->

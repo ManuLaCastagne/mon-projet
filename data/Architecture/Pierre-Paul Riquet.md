@@ -51,9 +51,3 @@ Il a commencé la construction de ce canal en 1667 et, malgré sa mort en 1680, 
 Un fait étonnant méconnu est que Riquet a conçu un système ingénieux de réservoirs d'eau, comprenant notamment le [[Lac de Saint-Ferréol]], pour alimenter le canal en eau toute l'année, une prouesse technologique pour l'époque. 
 
 Ce projet d'ampleur a si bien réussi que le [[Canal du Midi]] est aujourd'hui classé au [[patrimoine mondial de l'UNESCO]].
-
-###### Archives questions
-
-Qui est l'architecte visionnaire du projet de génie civil permettant de relier la [[Méditerranée]] à l'[[Atlantique]] par voie fluviale au cours du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur des [[XVIIe siècle]] a conçu et supervisé la construction du [[Canal du Midi]], terminé en 1681 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

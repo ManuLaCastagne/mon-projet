@@ -46,7 +46,3 @@ Bien que souvent éclipsée par sa voisine, [[Pompéi]], [[Herculanum]] est part
 Fait étonnant, des manuscrits carbonisés ont été retrouvés dans la Villa des Papyri, y compris des textes philosophiques grecs, ce qui fait d'[[Herculanum]] le site ayant livré la plus grande bibliothèque privée de l'Antiquité connue à ce jour.
 
 Les premières fouilles systématiques du site ont débuté en 1738 sous le roi [[Charles III]] de [[Bourbon]], preuve de son intérêt dès le XVIIIe siècle pour les trésors archéologiques cachés par le [[Vésuve]].
-
-###### Archives questions
-
-Quel fut l'un des lieux oubliés jusqu'à sa redécouverte par les fouilles archéologiques au début du [[XVIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,9 +46,3 @@ Le duo s'est fait connaître avec le célèbre titre "[[Marcia Baïla]]" en 1984
 Un fait étonnant à propos de [[Fred Chichin]] est qu'il a été co-fondateur d'une des premières radios piratées françaises, [[Carbone 14]], aux côtés de [[Jean-François Bizot]] en 1980.
 
 Le groupe a continué à produire des albums acclamés par la critique, comme "[[Variéty]]" en 2007, jusqu'au décès prématuré de [[Fred Chichin]] la même année.
-
-###### Archives questions
-
-Quel groupe français de [[musique]] a été formé par [[Catherine Ringer]] et [[Fred Chichin]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a collaboré avec [[Tony Visconti]], le producteur de [[David Bowie]], pour leur album "Système D" en 1993 ? <!-- cm003 remplacée 2026-11-23 -->

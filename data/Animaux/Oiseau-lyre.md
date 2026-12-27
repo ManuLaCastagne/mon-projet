@@ -34,9 +34,3 @@ Ce talent impressionnant lui permet d'imiter presque tous les sons de son enviro
 En 1930, l'ornithologue [[Harry Wolstenholme]] a documenté ces talents mimétiques, rendant ainsi l'oiseau célèbre à l'international.  
 
 Un fait étonnant concernant l'[[Oiseau-lyre]] est qu'il peut se souvenir et reproduire des sons qu'il a entendus plus de 15 ans auparavant, établissant ainsi un record fascinant dans le règne animal.
-
-###### Archives questions
-
-Quel oiseau, doté d'une des queues les plus élaborées du règne animal, s'inspire des spectacles de [[vaudeville]] pour ses parades nuptiales dans la région de [[Victoria]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, immortalisé dans un documentaire de [[David Attenborough]] en [[1998]] pour son incroyable mimétisme vocal, est souvent comparé à un orchestre en raison de sa capacité à reproduire divers instruments musicaux ? <!-- cm003 archivée 2026-11-23 -->

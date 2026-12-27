@@ -36,7 +36,3 @@ Avec une histoire remontant à plus de 2000 ans, il était autrefois considéré
 Un fait étonnant sur cette race est qu'en 1912, lors du naufrage du [[Titanic]], un [[Pékinois]] nommé [[Sun Yat-Sen]] faisait partie des seuls trois [[Chiens|chiens]] à avoir survécu à la catastrophe, appartenant à l'homme d'affaires américain [[Henry Harper]]. 
 
 Reconnu pour sa crinière épaisse et son allure lionine, ce chien, bien que petit, possède une nature royale qui a séduit de nombreux personnages historiques à travers les siècles.
-
-###### Archives questions
-
-Dans le [[film]] d'animation de [[Disney]] sorti en 1955 qui met en scène des chiens, quel est le type de chien que représente Lady ? <!-- cm003 archivée 2026-11-23 -->

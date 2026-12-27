@@ -46,7 +46,3 @@ En 1926, Brugnon remporta son premier tournoi du Grand Chelem en double à Rolan
 Fait étonnant, Brugnon est également reconnu pour avoir remporté huit titres du Grand Chelem en double messieurs, une performance remarquable pour l'époque.
 
 Il termina sa carrière en 1950, à l'âge de 55 ans, ce qui témoigne de sa longévité exceptionnelle dans le monde du tennis.
-
-###### Archives questions
-
-Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ? <!-- cm003 remplacée 2026-11-23 -->

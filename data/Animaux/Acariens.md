@@ -34,9 +34,3 @@ Ils se trouvent dans presque toutes les régions du monde, de la [[toundra]] arc
 Dans plusieurs cultures, les acariens ont été symboliquement associés à la poussière et aux allergies, ce qui en fait des créatures notoires dans le contexte de la santé humaine.
 
 Un fait étonnant est que certains acariens, tels que les [[Demodex]], vivent à la base des follicules pileux humains, invisibles à l'œil nu, ce qui pourrait surprendre lors d'une question de quiz télévisé sur la biodiversité microscopique.
-
-###### Archives questions
-
-Quels arthropodes, découverts dès [[1720]] par le naturaliste italien [[Giovanni Cosimo Bonomo]], sont connus pour provoquer des allergies ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe d'organismes, comptant plus de 50 000 espèces décrites, a été l'objet d'une étude par [[Anton van Leeuwenhoek]] en [[1694]] pour la première observation d'un microscope simple ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,7 +48,3 @@ Il est remarquable pour sa découverte de l'hydrogène, qu'il a reconnu comme un
 Un fait étonnant est que Cavendish a mesuré avec une précision remarquable la densité de la Terre en 1798, une valeur très proche de celle acceptée aujourd'hui, bien qu'il travaillait avec les instruments rudimentaires de son époque. 
 
 Il est également connu pour sa vie recluse et son étonnante richesse qu'il ne dépensait que peu, préférant consacrer son temps aux sciences et à son travail solitaire.
-
-###### Archives questions
-
-Qui a expliqué en 1776 que l'eau est un composé, réfutant ainsi la théorie de l'eau comme un élément traditionnel ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,7 +45,3 @@ Né en 1775 à Arras, ce personnage complexe a connu une vie tumultueuse, passan
 Un fait étonnant est que Vidocq, grâce à ses déguisements et à son habileté, a réussi à se faire passer pour quinze ans plus jeune lors de son engagement en tant qu'agent de sécurité, malgré un passé de criminel notoire. 
 
 Sa vie inspirera de nombreux écrivains, notamment [[Honoré de Balzac]] qui fera appel à lui pour des consultations lors de l'écriture de ses œuvres, témoignant de l'influence considérable de Vidocq sur la littérature française du [[XIXe siècle]].
-
-###### Archives questions
-
-Quel maître de l'évasion et pionnier de la police scientifique a rédigé ses mémoires, publiées pour la première fois en 1828, servant d'inspiration à de nombreux écrivains dont [[Arthur Conan Doyle]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,9 +47,3 @@ Il culmine à 1 345 mètres, attirant chaque année des milliers de randonneurs 
 Un fait notable est que [[Ben Nevis]] hébergeait un observatoire météorologique opérationnel entre 1883 et 1904, fournissant les premières données climatologiques de haute montagne en [[Écosse]].  
 
 Le sommet est parfois utilisé pour des événements sportifs extrêmes, comme des marathons, mettant au défi même les athlètes les plus chevronnés.
-
-###### Archives questions
-
-Quel sommet situé près de [[Fort William]], réputé pour l'escalade hivernale, fait partie des [[Grampian Mountains]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, dont le nom gaélique est [[Beinn Nibheis]], est connu pour son patrimoine humain avec des vestiges d'un observatoire météorologique ? <!-- cm003 remplacée 2026-11-23 -->

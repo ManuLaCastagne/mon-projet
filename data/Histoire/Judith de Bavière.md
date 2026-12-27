@@ -35,7 +35,3 @@ Elle se distingue par son influence politique significative, ayant joué un rôl
 Un fait étonnant à son propos est qu'elle a été couronnée impératrice à deux reprises : une première fois en 819 et une seconde fois en 823 après la naissance de [[Charles le Chauve]], ce qui est exceptionnel pour une femme à cette époque. 
 
 Elle est décédée en 843, et sa vie a été marquée par l'affaiblissement progressif de l'autorité impériale et les conflits internes qui ont mené à la division de l'empire par le [[Traité de Verdun]] en 843.
-
-###### Archives questions
-
-Quelle épouse de [[Louis le Pieux]], couronnée impératrice des [[Romains]] en [[819]], était également la belle-mère de [[Charles le Chauve]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

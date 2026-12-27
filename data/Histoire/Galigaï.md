@@ -42,7 +42,3 @@ Devenue puissante par son mariage avec [[Léonora Dori]], elle fut notamment l'u
 En 1617, [[Galigaï]] fut exécutée sous l'accusation de sorcellerie et de trahison, un sort qui démontre la tension politique de l'époque et la vulnérabilité des courtisans étrangers. 
 
 Fait étonnant, l'influence et la richesse de [[Galigaï]] étaient telles que même après sa mort, il fut rapporté que son corps fut enterré dans une tombe anonyme pour éviter que sa dépouille ne soit profanée par la populace parisienne, ce qui est rare pour une personne exécutée pour haute trahison à cette période.
-
-###### Archives questions
-
-Quel personnage historique, née [[Léonora Dori]] en [[1568]], était l'épouse de [[Concino Concini]] et proche de la reine [[Marie de Médicis]], suscitant jalousies et intrigues à la cour de France ? <!-- cm003 remplacée 2026-11-23 -->

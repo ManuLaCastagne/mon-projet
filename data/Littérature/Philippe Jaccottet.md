@@ -53,9 +53,3 @@ En 1953, il s'installe à [[Grignan]], dans la Drôme, où il vivra jusqu'à sa 
 Fait surprenant, il est l'un des rares poètes à avoir été publié de son vivant dans la célèbre collection [[Bibliothèque de la Pléiade]] en 2014, ce qui témoigne de l'importance et de la reconnaissance de son travail littéraire. 
 
 Il a également traduit des œuvres majeures d'auteurs comme [[Hölderlin]], [[Leopardi]] et [[Mandelstam]], montrant une admiration et un respect profond pour la littérature européenne.
-
-###### Archives questions
-
-Quel poète et traducteur suisse a été le premier écrivain vivant à être publié dans la prestigieuse collection de la [[Bibliothèque de la Pléiade]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète, né en 1925 à [[Moudon]], a reçu le [[Grand Prix national de la poésie]] en 1988 pour l'ensemble de son œuvre poétique et ses traductions ? <!-- cm003 remplacée 2026-11-23 -->

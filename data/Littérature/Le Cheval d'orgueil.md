@@ -45,9 +45,3 @@ Ce livre unique dépeint la vie traditionnelle dans le Pays Bigouden, une régio
 Un fait étonnant à son sujet est que le livre a été traduit en plus de vingt langues, soulignant son impact international remarquable pour un récit à la fois personnel et régional. 
 
 L'œuvre a inspiré un film en 1980 réalisé par [[Claude Chabrol]], ce qui montre son influence durable et sa capacité à toucher un public au-delà du cercle littéraire.
-
-###### Archives questions
-
-Quel ouvrage publié en 1975, considéré comme un classique de la littérature bretonne, a été adapté en film par [[Claude Chabrol]] en 1980 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre raconte les souvenirs d'enfance dans le [[Pays bigouden]] et évoque la transmission des traditions bretonnes ? <!-- cm003 remplacée 2026-11-23 -->

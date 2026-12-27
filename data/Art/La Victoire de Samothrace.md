@@ -6,7 +6,3 @@ culture_g_justification: "Sculpture emblématique du Louvre et de l’art hellé
 ###### Questions
 
 En haut de l'escalier Daru du [[Louvre]], quelle statue hellénistique ailée accueille les visiteurs ?
-
-###### Archives questions
-
-Question : En haut de l'escalier principal du musée, quelle oeuvre... <!-- cm072 corriger 2026-12-23 -->

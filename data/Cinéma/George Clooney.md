@@ -57,16 +57,6 @@ En tant que réalisateur, Clooney est également salué pour ses films, notammen
 
 En 2013, [[Gravity]], où il partage la vedette avec [[Sandra Bullock]], a été acclamé à la fois pour sa réalisation technique et pour sa mise en scène intense, remportant sept Oscars, incluant celui de la meilleure réalisation.
 
-###### Archives questions
-
-Dans quel film sorti en 2000 [[George Clooney]] incarne-t-il un personnage en quête d'un trésor durant la Grande Dépression, inspiré par l'[[Odyssée]] d'[[Homère]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur célèbre pour son rôle de [[Doug Ross]] dans la série télévisée "[[Urgences]]" était initialement prévu pour apparaître uniquement dans quatre épisodes mais est finalement resté pendant cinq saisons ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a vendu sa marque de tequila [[Casamigos]] pour un montant de 1 milliard de dollars en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, impliqué dans le scandale des [[Nespresso]] leak en 2019, a joué le rôle principal dans [[Ocean's Eleven]] ? <!-- fusion 2026-12-22 : reprise de « Georges Clooney », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Georges Clooney » -->

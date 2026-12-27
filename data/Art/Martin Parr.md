@@ -48,7 +48,3 @@ En 2004, il est devenu membre à part entière de l'agence [[Magnum Photos]], un
 Fait étonnant, [[Martin Parr]] a été le premier président britannique de l'histoire de [[Magnum Photos]] en 2013, marquant un tournant pour cette institution fondée en 1947.  
 
 Ses œuvres, souvent axées sur les aspects banals de la vie moderne, sont exposées dans des galeries du monde entier, consolidant son statut de figure majeure de la photographie contemporaine.
-
-###### Archives questions
-
-Quel artiste, dont les clichés documentent ironiquement la culture du tourisme de masse, a été commissaire de l'exposition "Only in [[England]]" au [[Science and Media Museum]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->

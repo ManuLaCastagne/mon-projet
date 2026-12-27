@@ -54,9 +54,3 @@ Elle a connu un immense succès international dans les années 1990 avec sa chan
 Un fait étonnant concernant [[Lara Fabian]] est qu'elle détient le record du single le plus vendu en [[Belgique]] avec "Je suis malade", une reprise du titre de [[Serge Lama]], ce qui est un exploit exceptionnel pour un artiste francophone. 
 
 En 2004, elle a été nommée Officier de l'Ordre de la [[Couronne belge]], soulignant son influence et sa contribution à la culture musicale.
-
-###### Archives questions
-
-Quel titre de la bande originale du film [[Final Fantasy: Les Créatures de l'esprit]] a été interprété par [[Lara Fabian]] en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'album de [[Lara Fabian]] sorti en 1999, qui l’a propulsée sur la scène internationale avec des titres comme "Adagio" et "I Will Love Again" ? <!-- cm003 remplacée 2026-11-23 -->

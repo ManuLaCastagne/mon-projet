@@ -45,9 +45,3 @@ Quelle actrice, née en 1962 à [[Los Angeles]], commence sa carrière à trois 
 ###### Description
 
 [[Jodie Foster]] est une actrice et réalisatrice américaine née le 19 novembre 1962 à [[Los Angeles]], connue pour ses performances puissantes et nuancées dans le cinéma hollywoodien. Elle a remporté son premier Oscar de la meilleure actrice en 1989 pour son rôle dans le film [[The Accused]], et un deuxième en 1992 pour [[The Silence of the Lambs]]. En 2007, [[Jodie Foster]] a également dirigé et joué dans le film [[The Brave One]], consolidant ainsi sa réputation de réalisatrice talentueuse. Sa carrière, commencée en tant qu'enfant star aux côtés de [[Martin Scorsese]] dans [[Taxi Driver]] en 1976, s'étend sur plusieurs décennies et inclut des rôles marquants autant devant que derrière la caméra.
-
-###### Archives questions
-
-Quelle personnalité du cinéma a fait ses débuts devant la caméra à l'âge de 3 ans dans une publicité pour la crème solaire [[Coppertone]] et a ensuite joué dans un épisode de la série télévisée [[Gunsmoke]] à seulement 6 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'actrice et réalisatrice qui, en 1976, à l'âge de 14 ans, a joué dans le film controversé [[Taxi Driver]] aux côtés de [[Robert De Niro]] ? <!-- cm003 remplacée 2026-11-23 -->

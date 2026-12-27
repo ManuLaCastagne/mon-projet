@@ -37,11 +37,3 @@ Quel chimiste français a décrit en 1912 la réaction de brunissement entre suc
 Un autre point fascinant à son sujet est que, bien qu'il ait ouvert la voie à de nombreuses applications culinaires, il était principalement intéressé par l'étude des processus biologiques sur la santé, ce qui est souvent éclipsé par son impact sur la gastronomie. 
 
 [[Louis Camille Maillard]] est décédé à [[Paris]] le 12 mai 1936, mais ses contributions continuent de résonner dans des domaines aussi variés que la médecine, la nutrition et la gastronomie, constituant ainsi une source de questions intrigantes pour les quiz de culture générale.
-
-###### Archives questions
-
-Quel chimiste français a découvert la réaction de brunissement des aliments connue sous le nom de réaction de [[Maillard]] en [[1912]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a étudié et publié des travaux sur l'interaction entre les acides aminés et les sucres qui est à l'origine de la couleur et de l'arôme dans les aliments cuits ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom du chercheur dont les travaux ont contribué à la compréhension des processus chimiques responsables de la couleur et de la saveur du pain grillé et de la viande rôtie ? <!-- cm003 archivée 2026-11-23 -->

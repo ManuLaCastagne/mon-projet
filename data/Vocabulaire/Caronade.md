@@ -34,7 +34,3 @@ Elle se caractérise par un canon court et large, conçu pour le combat rapproch
 Adoptée rapidement par les marines de plusieurs pays, la caronade a joué un rôle crucial lors de batailles navales telles que celle de [[Trafalgar]], influençant la stratégie maritime de l'époque. 
 
 Bien que remplacée par des armes plus modernes au XIXe siècle, elle reste un symbole de l'innovation militaire, souvent mentionnée dans la littérature navale et historique de l'époque, notamment par [[Cecil Scott Forester]] dans les aventures de [[Horatio Hornblower]].
-
-###### Archives questions
-
-Quel type de canon a été utilisé par [[Napoléon Bonaparte]] lors de la bataille d'[[Aboukir]] pour son efficacité à courte portée ? <!-- cm003 archivée 2026-11-23 -->

@@ -39,9 +39,3 @@ Quel film muet de 1928 est scénarisé par [[Luis Buñuel]] d'après ''[[Le Port
 ###### Description
 
 Le film "La Chute de la maison [[Usher]]", réalisé par [[Roger Corman]] en 1960, est une adaptation cinématographique du célèbre récit d'[[Edgar Allan Poe]] publié en 1839. Cette œuvre gothique raconte l'histoire de [[Roderick Usher]], un homme tourmenté par une étrange malédiction familiale, et de sa sœur [[Madeline]] qui semble revenir d'entre les morts. Grâce à une atmosphère oppressante et à l’interprétation mémorable de [[Vincent Price]] dans le rôle principal, le film a marqué le genre de l'horreur psychologique au cinéma. Il fait partie de la série de films adaptés des œuvres de [[Poe]] par [[Corman]], renforçant ainsi la popularité durable de l'univers macabre et mystérieux de l'écrivain.
-
-###### Archives questions
-
-Quel film retient l'attention pour avoir été co-écrit par [[Luis Buñuel]] avant que ce dernier ne devienne une figure emblématique du surréalisme au cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique le personnage de [[Roderick Usher]] est-il confronté à la décrépitude de son vieil édifice familial ? <!-- cm003 remplacée 2026-11-23 -->

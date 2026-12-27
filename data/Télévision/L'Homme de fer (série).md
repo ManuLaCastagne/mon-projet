@@ -43,9 +43,3 @@ Un fait étonnant est que la série a été suffisamment innovante pour avoir é
 Pendant ses huit saisons, "L'Homme de fer" a produit un total impressionnant de 199 épisodes, ce qui en fait l'une des séries policières les plus longues de son époque. 
 
 Le thème musical de la série, composé par [[Quincy Jones]], est également notable pour son rythme accrocheur et avant-gardiste, marquant la première incursion de l'artiste dans la composition pour la télévision.
-
-###### Archives questions
-
-Quelle série américaine, diffusée pour la première fois en [[1967]] sur [[NBC]], suit les enquêtes d'un détective tétraplégique et en fauteuil roulant ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série le personnage de [[Robert T. Ironside]], joué par [[Raymond Burr]], est devenu le premier protagoniste handicapé à résoudre des affaires criminelles à la télévision américaine ? <!-- cm003 remplacée 2026-11-23 -->

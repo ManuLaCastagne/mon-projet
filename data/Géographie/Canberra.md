@@ -44,9 +44,3 @@ Quelle capitale est située à 280 km au sud-ouest de Sydney et à 680 km au nor
 ###### Description
 
 [[Canberra]], la capitale de l'[[Australie]], a été officiellement choisie comme siège du gouvernement en 1908, après une longue rivalité entre [[Sydney]] et [[Melbourne]]. La ville a été conçue par les architectes [[Walter Burley Griffin]] et [[Marion Mahony Griffin]], qui ont remporté un concours international en 1912 pour son plan d'urbanisme. [[Canberra]] est située dans le [[Territoire de la capitale australienne]] (ACT - Australian Capital Territory) et est connue pour ses larges espaces verts et sa disposition en accord avec des principes de jardin-ville. En 1988, l'[[Australian War Memorial]], un monument emblématique, a célébré son cinquantième anniversaire, offrant un hommage émouvant aux soldats australiens tombés au combat.
-
-###### Archives questions
-
-Quelle ville, dont la construction a commencé en 1913, est connue pour abriter le siège du [[gouvernement australien]] et est souvent moins connue que [[Sydney]] et [[Melbourne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été choisie en 1913 comme la [[capitale de l'Australie]] suite à une rivalité entre [[Sydney]] et [[Melbourne]] pour obtenir ce statut ? <!-- cm003 remplacée 2026-11-23 -->

@@ -57,14 +57,6 @@ Moins connu, [[Jean Tinguely]] a également conçu en 1987 la « Fontaine Stravi
 
 Un fait étonnant est que [[Jean Tinguely]] détient le record de la plus grande sculpture mobile au monde, le « [[Méta-Harmonie]] », mesurant 11 mètres de haut, réalisée en 1979 pour le musée d'[[Eindhoven]] aux [[Pays-Bas]].
 
-###### Archives questions
-
-Quel artiste suisse est connu pour ses sculptures cinétiques chaotiques et a créé la célèbre œuvre [[Hommage à New York]] en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur est associé au mouvement [[Nouveau Réalisme]], co-fondé avec [[Pierre Restany]] en 1960, et est célèbre pour ses machines autoréplicatives ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a conçu la sculpture monumentale intitulée [[Le Cyclop]] à partir de 1969, située dans la forêt de [[Milly-la-Forêt]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives en-tête
 
 metier : sculpteur, cinétique <!-- cm078 corrigée 2026-12-26 : « cinétique » n'est pas un métier ; « sculpteur, peintre et dessinateur suisse » (Wikipédia FR « Jean Tinguely ») -->

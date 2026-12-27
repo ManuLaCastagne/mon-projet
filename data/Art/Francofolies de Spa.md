@@ -26,7 +26,6 @@ culture_g_justification: "Festival francophone reconnu en Belgique, les Francofo
 revue_claude: 2026-12-06
 ---
 
-
 ![Image de Francofolies de Spa](https://upload.wikimedia.org/wikipedia/commons/7/77/Michel_Sardou_au_Francofolies_de_Spa_2017.jpg)
 
 ###### Questions
@@ -42,9 +41,3 @@ Cet événement attire des milliers de spectateurs et met en avant des artistes 
 Un fait étonnant est que lors de l'édition de 2007, le festival a battu un record en accueillant plus de 150 000 personnes sur l'ensemble des jours de l'événement. 
 
 Jusqu'à présent, les [[Francofolies de Spa]] continuent d'être un rendez-vous incontournable pour les mélomanes et amateurs de musique francophone.
-
-###### Archives questions
-
-Quel festival, partenaire du célèbre festival des [[Francofolies de La Rochelle]], consiste en plusieurs jours de concerts et rencontres artistiques à Spa chaque mois de juillet ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel festival musical annuel, lancé en [[Belgique]] en 1994, est connu pour célébrer la musique francophone pendant l'été dans la ville thermale de [[Spa (ville)]] ? <!-- cm003 remplacée 2026-11-23 -->

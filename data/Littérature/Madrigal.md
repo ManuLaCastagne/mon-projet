@@ -44,9 +44,3 @@ Considéré comme l'une des formes les plus raffinées de poésie lyrique, il al
 Un fait étonnant sur les madrigaux est que le compositeur [[Carlo Gesualdo]], prince de [[Venosa]], était réputé pour ses madrigaux audacieusement chromatiques, et il est l'un des rares criminels célèbres de l'histoire de la musique, ayant commis un double meurtre en 1590. 
 
 Les madrigaux ont connu leur essor principalement entre les années 1530 et 1600, marquant un aspect essentiel du paysage culturel européen de cette période.
-
-###### Archives questions
-
-Quel nom donne-t-on à la forme poétique polyphonique qui a influencé les poètes de la [[Pléiade]] au [[XVIe siècle]] en France, et dont [[Clément Marot]] s'est inspiré pour certaines de ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le groupe de poètes italiens du [[XVIe siècle]] qui ont influencé l'art poétique en intégrant des thèmes pastoraux et amoureux ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Mesurant 2,16 mètres, il est l'un des basketteurs les plus marquants de la [[NB
 Fait étonnant, [[Rudy Gobert]] détient le record du plus grand nombre de DPOY (Defensive Player of the Year) remportés par un joueur français, ayant reçu cette distinction prestigieuse à trois reprises, en 2018, 2019 et 2021. 
 
 En dehors du terrain, il a notablement contribué à la lutte contre la pandémie de COVID-19, après avoir été le premier joueur de [[NBA]] testé positif en mars 2020, ce qui a précipité la suspension de la saison de [[NBA]].
-
-###### Archives questions
-
-Quel joueur français de [[NBA]], nommé [[Meilleur Défenseur de l'Année]] à trois reprises, a été échangé aux [[Minnesota Timberwolves]] en 2022 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel basketteur a remporté la médaille d'argent avec l'équipe de [[France]] lors des [[Jeux Olympiques de Tokyo]] en 2021 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pivot de basket-ball détient le record du plus grand nombre de rebonds lors d'un match des [[Jazz de Utah]] avec 28 prises en 2021 ? <!-- cm003 archivée 2026-11-23 -->

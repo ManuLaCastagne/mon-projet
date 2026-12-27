@@ -37,9 +37,3 @@ Selon la mythologie, [[Brahma]] est né à [[Pushkar]], une ville située au Raj
 Un fait étonnant est que malgré son rôle crucial dans la cosmologie hindoue, [[Brahma]] est le membre de la [[Trimūrti]] qui possède le moins de temples dédiés à travers le monde, ce qui est souvent évoqué comme un sujet d'interrogation lors de quiz. 
 
 Selon les récits anciens, [[Brahma]] aurait créé une année de calendrier hindou connue sous le nom de "Jour de [[Brahma]]", qui dure approximativement 4,32 milliards d'années terrestres, ce qui soulève fréquemment des questions de culture générale concernant les mesures temporelles dans différentes religions.
-
-###### Archives questions
-
-Quel acteur divin de l'univers est connu pour avoir conçu la déesse [[Saraswati]], créatrice de l'écriture et de la musique, en [[100 avant notre ère]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle divinité est vénérée dans le temple [[Jagannath]] de [[Puri]] en tant que l'un des nombreux aspects de la création ? <!-- cm003 archivée 2026-11-23 -->

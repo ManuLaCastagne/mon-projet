@@ -36,7 +36,3 @@ Ce requin inoffensif affiche généralement une taille d'environ 80 à 100 cm, m
 Fait étonnant : la [[Roussette]] détient le record du requin ayant la plus longue durée d'incubation de ses œufs, pouvant aller jusqu'à 22 mois, un phénomène remarquable dans le règne animal. 
 
 En 2009, une étude a mis en avant l'impact du changement climatique sur les comportements migratoires de la [[Roussette]] en mer du Nord, illustrant comment la science continue de suivre de près les adaptations de cette espèce au fil des années.
-
-###### Archives questions
-
-Quel genre de poisson, identifié pour la première fois au [[XIXe siècle]], souvent surnommé "requin chat" au [[Royaume-Uni]], est parfois utilisé dans la cuisine anglaise pour faire le "fish and chips" ? <!-- cm003 archivée 2026-11-23 -->

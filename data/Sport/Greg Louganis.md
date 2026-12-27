@@ -46,9 +46,3 @@ Il s'est illustré aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]] en
 Un fait étonnant sur [[Greg Louganis]] est qu'il a remporté le titre de plongeur de l'année de l'[[American USOC]] en 1986, mais peu de gens savent qu'il dansait aussi particulièrement bien et a failli poursuivre une carrière en danse professionnelle. 
 
 [[Greg Louganis]] a également été diagnostiqué séropositif juste avant les Jeux de 1988, un secret qu'il a gardé pendant des années, sans jamais laisser cela affecter ses performances exceptionnelles.
-
-###### Archives questions
-
-Quel plongeur a dévoilé sa séropositivité lors des [[Jeux olympiques]] de [[Sydney]] en [[2000]], choquant le monde du sport? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été nommé [[Athlète de l'année]] en [[1988]] par l'Amateur Athletic Union après avoir remporté deux médailles d'or olympiques en plongeon? <!-- cm003 archivée 2026-11-23 -->

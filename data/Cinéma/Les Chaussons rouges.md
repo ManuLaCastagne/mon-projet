@@ -47,11 +47,3 @@ Ce drame musical raconte l'histoire de [[Victoria Page]], une jeune ballerine pa
 La musique du film, composée par [[Brian Easdale]], a été révolutionnaire à l'époque, notamment par le fait qu'elle a valu à Easdale l'Oscar de la meilleure musique en 1949, devenant ainsi le premier Britannique à recevoir cette distinction. 
 
 Fait étonnant : Les Chaussons rouges détient toujours le record du ballet le plus long de l'histoire du cinéma, avec une séquence de danse qui s'étend sur 17 minutes, une première à sa sortie.
-
-###### Archives questions
-
-Quel album de [[Kate Bush]] partage son nom avec un ballet et un film culte, connectant un classique du cinéma de [[Michael Powell]] et [[Emeric Pressburger]] avec une œuvre musicale des années 90 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'album studio de [[Kate Bush]] sorti en 1993, dont la production a été influencée par un film fantastique de 1948 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre musicale de [[Kate Bush]] est inspirée du film du même nom des studios [[Powell and Pressburger]], reconnu pour sa thématique sur une ballerine obsédée par son art ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

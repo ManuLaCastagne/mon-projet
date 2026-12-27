@@ -43,11 +43,3 @@ Quelle ville est inscrite au patrimoine mondial de l'UNESCO depuis 1980, sur 55,
 ###### Description
 
 [[La Valette]], capitale de [[Malte]], fut fondée par les chevaliers de l'ordre de Saint-Jean et a été officiellement inaugurée en 1566. Cette ville fortifiée, classée au [[Patrimoine mondial]], est réputée pour sa concentration impressionnante de bâtiments historiques remarquables, notamment la [[co-cathédrale Saint-Jean]], célèbre pour ses œuvres du Caravage. En 1980, elle a été inscrite à la liste de l'UNESCO en tant que site culturel. Avec ses rues étroites et sa riche histoire, elle a joué un rôle stratégique crucial, notamment lors du Grand Siège de 1565 et durant la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Quelle est la capitale de [[Malte]], célèbre pour ses fortifications et l'[[Ordre de Saint-Jean de Jérusalem]] qui s'y installa en 1530 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville s'est déroulé le siège en 1565, connu comme l'un des plus grands sièges de l'époque moderne, où les chevaliers de [[Malte]] ont défié l'[[Empire ottoman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville portuaire, ayant servi de décor au film ''[[Popeye]]'' en 1980, est inscrite au [[Patrimoine mondial de l'UNESCO]] pour son importance historique et architecturale ? <!-- cm003 remplacée 2026-11-23 -->

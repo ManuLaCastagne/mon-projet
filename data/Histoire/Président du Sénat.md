@@ -41,11 +41,3 @@ Ce rôle a été institué avec la [[Constitution de la Cinquième République f
 Un fait étonnant est que [[Gaston Monnerville]], Président du Sénat de 1947 à 1968, a été la première personne issue des outre-mer à occuper cette fonction de grande envergure, ce qui constitue un record de longévité pour un président du Sénat sous la IVe République. 
 
 Les décisions et les actions du Président du Sénat peuvent influencer de manière significative les processus législatifs en orientant les débats et en supervisant les travaux de la Chambre haute du Parlement français.
-
-###### Archives questions
-
-Lors de la démission du [[président]] [[Jules Grévy]] en [[1887]], qui assure l'intérim du pouvoir exécutif temporairement en France? <!-- cm003 archivée 2026-11-23 -->
-
-En cas de vacance de la [[Présidence de la République française]] selon la [[Constitution de 1958]], qui assume temporairement les fonctions présidentielles avant l'élection d'un nouveau [[président]]? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En [[1958]], qui remplit la fonction de chef de l'État par intérim en France avant l'élection de [[Charles de Gaulle]]? <!-- cm003 remplacée 2026-11-23 -->

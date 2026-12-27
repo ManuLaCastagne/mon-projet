@@ -46,7 +46,3 @@ Compagne de [[Voltaire]], elle est surtout connue pour sa traduction en françai
 Fait étonnant, elle est l'une des rares femmes de son époque à avoir mené des expériences scientifiques sur la nature du feu, anticipant les travaux de [[Lavoisier]]. 
 
 Elle est décédée en 1749, à l'âge de 42 ans, peu après avoir donné naissance à une fille, dénommée [[Stanislawa Auguste Ferrat]], qui mourut elle aussi tragiquement peu de temps après.
-
-###### Archives questions
-
-Quel auteur féministe du XVIIIe siècle, connue pour sa traduction de [[Newton]] en français, a également été une amante de [[Voltaire]] ? <!-- cm003 remplacée 2026-11-23 -->

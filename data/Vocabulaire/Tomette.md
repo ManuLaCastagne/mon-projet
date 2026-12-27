@@ -42,14 +42,6 @@ Les tomettes sont des carreaux de terre cuite en argile ferrugineuse, ocre à ro
 
 Le gisement d'argile de [[Salernes]], dans le Var, a permis à ses artisans de développer et de populariser la tomette hexagonale aux nuances d'ocre rouge.
 
-###### Archives questions
-
-Quelle ville de France, connue pour être un centre de production de tomettes, abrite l'une des plus anciennes manufactures de tomettes, la fabrique des [[Ets Louis Corviglia]], fondée en 1873 ? <!-- cm071 archivée : réponse autre que la fiche ou fait non vérifiable 2026-12-23 -->
-
-Dans quel quartier historique de [[Lyon]], classé au [[patrimoine mondial de l'UNESCO]] en 1998, peut-on observer de nombreuses constructions utilisant des tomettes en terre cuite locale ? <!-- cm071 archivée : réponse autre que la fiche ou fait non vérifiable 2026-12-23 -->
-
-Dans quel type de revêtement de sol, typiquement utilisé dans les maisons provençales depuis le [[XVIe siècle]], trouve-t-on des carreaux en terre cuite souvent de forme hexagonale appelés tomettes ? <!-- cm071 archivée : réponse autre que la fiche ou fait non vérifiable 2026-12-23 -->
-
 ###### Archives description
 
 Aujourd'hui encore, les tomettes de [[Salernes]] restent une référence, étant produites selon des techniques traditionnelles qui ont été transmises de génération en génération. <!-- cm071 reformulée avec source 2026-12-23 -->

@@ -47,22 +47,6 @@ L'[[Atlético de Madrid]], fondé en [[1903]], est un club de football emblémat
 
 En [[2014]], le club a brisé une domination de neuf ans du [[Real Madrid]] et du [[FC Barcelone]] en remportant le championnat d'Espagne, une performance marquante qui a permis à l'équipe de se forger une solide réputation sur la scène européenne.
 
-###### Archives questions
-
-Quelle équipe a déménagé au [[Wanda Metropolitano]] en [[2017]], marquant une nouvelle ère pour ce club basé à [[Madrid]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a remporté la [[Ligue Europa]] en [[2010]], marquant le premier grand triomphe international de la décennie pour [[l'Espagne]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel club espagnol a engagé [[Luis Aragonés]], l'entraîneur légendaire qui a mené l'équipe nationale d'[[Espagne]] à sa première victoire en championnat européen en [[2008]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club de football a été fondé en [[1903]] par trois étudiants basques vivant à [[Madrid]], pour être une filiale de l'[[Athletic Club de Bilbao]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a remporté la [[Ligue Europa]] en [[2010]], [[2012]] et [[2018]], devenant l'une des équipes les plus performantes de la compétition au 21e siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a quitté le stade Vicente-Calderón pour le Wanda Metropolitano en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club de football, fondé en 1903 par trois étudiants basques comme filiale de l'[[Athletic Club de Bilbao]], a son siège dans la capitale espagnole ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Atletico Madrid » -->

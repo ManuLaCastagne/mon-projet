@@ -8,7 +8,3 @@ culture_g_justification: "Figure surtout connue par l'anneau d'invisibilité de 
 ###### Questions
 
 Quel berger de [[Lydie]] est devenu roi grâce à un anneau qui le rendait invisible ?
-
-###### Archives questions
-
-Question : Quel berger de [[Lydie]] est devenu roi grâce à un anneau qui le rendait invisible ? <!-- cm072 deplacer 2026-12-23 -->

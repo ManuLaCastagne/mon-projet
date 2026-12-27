@@ -38,10 +38,6 @@ Quel officier britannique, mort en 1935 après un accident de moto près de Clou
 
 Quel officier de liaison britannique organise avec les forces d'[[Auda Abu Tayi]] l'attaque du port d'[[Aqaba]] pendant la grande révolte arabe ? <!-- cm043 enrichissement 2026-12-26 -->
 
-###### Archives questions
-
-Question : Dans "Les Sept Piliers de la sagesse", quel écrivain britannique évoque sa mission durant la révolte arabe de 1916-1918 ? <!-- cm072 deplacer 2026-12-23 -->
-
 ###### Description
 
 Thomas Edward Lawrence, dit Lawrence d'Arabie, est un officier et écrivain britannique né le 16 août 1888 à Tremadoc, dans le nord du pays de Galles, et mort le 19 mai 1935 près de [[Wareham]], dans le Dorset. Pendant la [[Première Guerre mondiale]], les reportages du journaliste américain [[Lowell Thomas]] font sa notoriété d'officier de liaison britannique durant la [[grande révolte arabe de 1916-1918]] ; il organise notamment, avec les forces d'[[Auda Abu Tayi]], l'action contre le port d'[[Aqaba]].

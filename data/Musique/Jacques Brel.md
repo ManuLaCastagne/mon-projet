@@ -15,7 +15,3 @@ culture_g_justification: "Figure incontournable de la chanson francophone, dont 
 ###### Questions
 
 En 1963, quel chanteur évoque un adjudant dont la voix sent l'ail et le mauvais alcool dans la chanson "[[Au suivant]]"?
-
-###### Archives questions
-
-Question : En 1963, quel chanteur évoque un adjudant dont la voix sent l'ail et le mauvais alcool dans la chanson "[[Au suivant]]"? <!-- cm072 deplacer 2026-12-23 -->

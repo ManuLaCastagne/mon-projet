@@ -46,7 +46,3 @@ Il est principalement connu pour avoir développé le premier vaccin contre la v
 Fait surprenant, [[Edward Jenner]] avait une grande passion pour l'étude des [[Oiseaux|oiseaux]] et particulièrement pour le coucou, publiant en 1788 une étude approfondie sur les habitudes de nidification de cet oiseau, une contribution significative à l'ornithologie. 
 
 Il est décédé le 26 janvier 1823, laissant derrière lui un héritage considérable qui a permis d'éradiquer la variole des décennies après sa mort.
-
-###### Archives questions
-
-Qui est le pionnier de l'immunologie ayant découvert que l'inoculation des sécrétions de [[vacae|vaches]] pouvait protéger les humains de la [[variole]] ? <!-- cm003 archivée 2026-11-23 -->

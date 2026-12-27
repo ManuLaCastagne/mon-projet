@@ -44,9 +44,3 @@ Quel film culte belge de 1992, parodie de l'émission ''[[Strip-Tease (émission
 ###### Description
 
 Le film belge [[C'est arrivé près de chez vous]], réalisé par [[Rémy Belvaux]], [[André Bonzel]] et [[Benoît Poelvoorde]], est sorti en 1992. Ce faux documentaire noir et satirique suit le personnage de Ben, interprété par [[Benoît Poelvoorde]], un tueur en série charismatique, et explore les conséquences de la violence et du voyeurisme à travers un angle scandaleux et provocateur. Le film a été tourné avec un budget extrêmement limité, principalement en noir et blanc, et il est devenu culte grâce à sa critique acerbe de la société ainsi qu'à l'interprétation mémorable de [[Poelvoorde]]. Primé au [[Festival de Cannes]] dans la section [[Semaine de la Critique]], il a marqué les esprits par son audace et sa singularité.
-
-###### Archives questions
-
-Quelle œuvre cinématographique en noir et blanc, intégrant une approche satirique et controversée de la société et des médias, a été primée au [[Festival de Cannes]] en 1992 dans la section [[Semaine internationale de la critique]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage réalisé avec un micro-budget est devenu culte et figure parmi les références du cinéma belge en raison de son approche innovante et de son humour noir ? <!-- cm003 remplacée 2026-11-23 -->

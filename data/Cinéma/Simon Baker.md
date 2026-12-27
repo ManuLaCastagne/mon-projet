@@ -48,11 +48,3 @@ Avant de devenir célèbre pour son rôle dans la série télévisée [[Mentalis
 En 2004, il a joué aux côtés de [[Anne Hathaway]] et [[Meryl Streep]] dans le film à succès [[Le Diable s'habille en Prada]]. 
 
 En 2011, Baker a non seulement poursuivi sa carrière sur le petit écran, mais il a également consolidé sa présence au cinéma en participant au film [[Margin Call]], qui a été acclamé par la critique.
-
-###### Archives questions
-
-Quel acteur australien, connu pour son rôle dans la série télévisée [[Mentalist]], a fait ses débuts au cinéma en 1997 dans le film LA Confidential réalisé par [[Curtis Hanson]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le Logie Award du meilleur acteur en 1993 pour son rôle dans la série télévisée australienne [[E Street]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, interprétant [[Patrick Jane]] dans [[Mentalist]] depuis 2008, a aussi été réalisateur de plusieurs épisodes de la série à partir de 2010 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,9 +39,3 @@ Quelle sitcom créée par Jean-François Porry a donné naissance au « Miracle 
 « [[Hélène et les Garçons]] » est une série télévisée française, diffusée pour la première fois sur [[TF1]] en 1992, et qui a rencontré un succès retentissant auprès du jeune public dans les années 90. Cette sitcom suit la vie quotidienne d'une bande d'étudiants, centrée autour de [[Hélène Rollès]], une jeune femme douce et attentionnée, ainsi que ses amis, dont [[Nicolas]], le guitariste du groupe. 
 
 Fait surprenant, la série est l'une des productions françaises les plus exportées, ayant été diffusée dans plus de 70 pays, dont la Chine, où elle a même acquis un statut culte. Avec plus de 280 épisodes produits jusqu'en 1994, « Hélène et les Garçons » reste un monument des productions télévisées des années 90, marquant le début d'une franchise prolifique qui s'est prolongée avec des séries dérivées comme « [[Le Miracle de l'amour]] » et « [[Les Vacances de l'amour]] ».
-
-###### Archives questions
-
-Quel programme diffusé pour la première fois en [[1992]] sur [[TF1]] a contribué à la popularité de l'actrice [[Hélène Rollès]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série [[Jean-Luc Azoulay]] a-t-il produit, impliquant des personnages récurrents vivant dans une résidence universitaire et jouant dans un groupe de musique ? <!-- cm003 remplacée 2026-11-23 -->

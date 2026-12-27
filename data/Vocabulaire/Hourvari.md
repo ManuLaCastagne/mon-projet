@@ -32,7 +32,3 @@ Le terme "hourvari" désigne un grand tumulte ou un désordre bruyant, souvent u
 Dans la littérature, [[Victor Hugo]] évoque un hourvari dans son roman "[[Les Misérables]]", en décrivant une scène de grande confusion.
 
 Ce mot, d'origine française, est parfois ressenti comme désuet, mais il reste une référence vivante pour illustrer le désordre dans des œuvres modernes, notamment dans certaines bandes dessinées et films de [[Louis de Funès]].
-
-###### Archives questions
-
-Quel terme français d'origine médiévale est également le nom d'un célèbre groupe de [[rock baroque]] connu pour son style unique et son utilisation d'instruments anciens ? <!-- cm003 archivée 2026-11-23 -->

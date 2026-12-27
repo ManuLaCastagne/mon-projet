@@ -45,11 +45,3 @@ Bien que souvent attribuée à tort à [[Félix Leclerc]] en raison de son style
 Fait surprenant : lors de l'[[Expo 67]] à [[Montréal]], cet hymne est interprété simultanément par une chorale de 2 000 personnes, établissant un record pour le plus grand nombre de choristes ayant chanté cette chanson en même temps. 
 
 Bien que la version originale ait été écrite en français, elle a été traduite en plusieurs langues, illustrant ainsi son impact à travers le monde.
-
-###### Archives questions
-
-Quelle chanson de [[Raymond Lévesque]] est souvent associée à l'espoir et à la paix depuis sa sortie en 1956 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre interprété par [[Félix Leclerc]], [[Robert Charlebois]] et beaucoup d'autres artistes, est devenu un hymne symbolique de la lutte pour l'égalité et la justice ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre musicale a été écrite pendant la [[Guerre d'Algérie]] et est devenue une référence incontournable de la chanson francophone engagée dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

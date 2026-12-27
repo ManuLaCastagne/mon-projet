@@ -45,9 +45,3 @@ Elle a été écrite par [[Franck Gérald]], avec une musique composée par [[Po
 Fait étonnant : bien que principalement chantée en français, "La Poupée qui fait non" a été reprise par plusieurs artistes internationaux, dont [[Midge Ure]] en 1982, marquant ainsi sa place comme l'une des rares chansons françaises à avoir une reconnaissance mondiale aussi durable.
 
 Ce titre a été l’un des premiers dans la carrière de [[Michel Polnareff]] à illustrer son style unique et avant-gardiste, contribuant à sa renommée en France et à l'étranger.
-
-###### Archives questions
-
-Quelle chanson iconique de [[Michel Polnareff]], dont le refrain est composé de mots simples et répétitifs, a marqué l'année 1966 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson [[Michel Polnareff]] a-t-il sortie en 1966 qui comporte une célèbre phrase répétée plusieurs fois et qui a connu de nombreuses reprises ? <!-- cm003 remplacée 2026-11-23 -->

@@ -53,7 +53,3 @@ Il a rejoint le [[Ballet de l'Opéra de Paris]] en 1975 et est devenu danseur é
 Fait peu connu, [[Patrick Dupond]] a été le plus jeune danseur à remporter la médaille d'or du Concours International de Ballet de [[Varna]] à l'âge de 16 ans en 1976. 
 
 Après avoir quitté l'[[Opéra de Paris]] en 1997, il a poursuivi une carrière diversifiée incluant la télévision et le cinéma avant de s'éteindre en 2021.
-
-###### Archives questions
-
-Quel danseur étoile français a remporté le [[Concours international de ballet de Varna]] en 1976, devenant le plus jeune lauréat de cette compétition à l'âge de 16 ans ? <!-- cm003 remplacée 2026-11-23 -->

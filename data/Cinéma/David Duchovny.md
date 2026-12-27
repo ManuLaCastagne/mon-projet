@@ -48,11 +48,3 @@ Quel acteur reçoit un [[Golden Globe]] pour le rôle de l'écrivain Hank Moody 
 En 1998, il incarne à nouveau [[Fox Mulder]] dans le film "[[The X-Files: Fight the Future]]", marquant le passage de la série culte au cinéma. 
 
 Il a également exploré le registre de la comédie, notamment avec le rôle de [[Dan Miller]] dans "[[Zoolander]]", aux côtés de [[Ben Stiller]], sorti en 2001. En 2013, il joue dans "[[Phantom]]", un thriller de guerre où il partage l'affiche avec [[Ed Harris]], démontrant ainsi sa capacité à diversifier les genres cinématographiques.
-
-###### Archives questions
-
-Quel acteur, connu pour son rôle dans la série télévisée [[X-Files]], a également dirigé le film de 2004 intitulé [[House of D]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a étudié la littérature française à [[Yale University]] avant de devenir célèbre dans le monde du cinéma grâce à un film en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre acteur de Californication a remporté un [[Golden Globe]] pour son interprétation dans ce film en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

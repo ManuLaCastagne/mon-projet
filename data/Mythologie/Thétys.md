@@ -36,9 +36,3 @@ Elle est souvent confondue avec la nymphe [[Thétis]], mère d'[[Achille]], bien
 Fait peu connu, [[Thétys]] et [[Océanos]] auraient donné naissance à 3 000 Potamoi (dieux des fleuves) et 3 000 Océanides (nymphes de l'océan), soulignant son rôle crucial dans la création mythique des voies d'eau de la terre. 
 
 Un record insolite associé à [[Thétys]] dans la mythologie est qu'aucun autre parent divin n'est crédité de la naissance d'un aussi grand nombre de divinités fluviales ou marines dans l'ensemble du panthéon grec.
-
-###### Archives questions
-
-Quel personnage de la [[mythologie grecque]], une des [[Néréides]], a été mariée à [[Pélée]] au cours d'une union célébrée en grande pompe, occasion durant laquelle [[Éris]] a jeté la fameuse [[pomme de discorde]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle néréide a tenu son fils [[Achille]] par le talon lorsqu'elle l'a plongé dans le [[Styx]] pour le rendre insensible à toute blessure ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

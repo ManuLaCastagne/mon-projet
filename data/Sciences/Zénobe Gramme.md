@@ -46,11 +46,3 @@ Il est surtout connu pour avoir inventé la dynamo en 1869, une révolution tech
 Un fait étonnant : en 1873, lors de l'Exposition universelle de Vienne, il a démontré pour la première fois que sa dynamo pouvait également fonctionner en sens inverse et agir comme un moteur électrique, ce qui était une découverte imprévue importante à l'époque.
 
 [[Zénobe Gramme]] est décédé en 1901, mais son impact sur l'électrotechnique continue de se faire sentir aujourd'hui.
-
-###### Archives questions
-
-Qui a fondé, en [[1875]], la société [[Gramme]] Machine qui a fabriqué les premières dynamos commerciales ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel inventeur belge, né en [[1826]], est célèbre pour la création de la [[dynamo]] à courant continu qui a révolutionné la conversion d'énergie mécanique en énergie électrique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur a démontré, en [[1871]], le principe de l'auto-excitation dans les générateurs électriques, menant à la production industrielle d'électricité ? <!-- cm003 archivée 2026-11-23 -->

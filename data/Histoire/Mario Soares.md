@@ -41,7 +41,3 @@ Qui est devenu le premier président civil de la [[République portugaise]] apr�
 Un fait peu connu est que [[Mario Soares]] fut emprisonné à plusieurs reprises pour son opposition au régime dictatorial de [[Salazar]], et il a même été contraint à l'exil dans les années 1960, ce qui renforce l'importance de son retour triomphal en politique.
 
 Décédé le 7 janvier 2017, [[Mario Soares]] laisse derrière lui un héritage indélébile en tant que champion des droits civiques et de la démocratie au Portugal.
-
-###### Archives questions
-
-Quel ancien prisonnier politique, détenu pendant plus de trois ans sous la dictature de [[António de Oliveira Salazar]], est devenu une figure emblématique de la lutte pour la démocratie au [[Portugal]] ? <!-- cm003 archivée 2026-11-23 -->

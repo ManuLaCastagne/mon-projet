@@ -42,11 +42,3 @@ Quel film de [[Nora Ephron]] (1993) a pour chanson phare ''When I Fall in Love''
 ###### Description
 
 [[Nuits blanches à Seattle]], sorti en 1993, est une comédie romantique touchante réalisée par [[Nora Ephron]]. Le film met en vedette [[Tom Hanks]] dans le rôle de [[Sam Baldwin]], un homme endeuillé qui attire l'attention de [[Meg Ryan]] alias [[Annie Reed]] après qu'il ait partagé son histoire à la radio un soir de Noël. La bande sonore du film, avec des titres comme "[[A Wink and a Smile]]" interprété par [[Harry Connick Jr.]], a également contribué à son succès. Nominé pour deux Oscars, notamment pour le meilleur scénario original, "Nuits blanches à Seattle" est devenu un classique du cinéma romantique des années 1990.
-
-###### Archives questions
-
-Quel titre du film mettant en vedette [[Meg Ryan]] et [[Tom Hanks]] comprend une célèbre scène se déroulant à New York autour de la [[Saint-Valentin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage de [[Nora Ephron]], sorti au début des années 1990, est devenu un classique du genre comédie romantique, avec une bande sonore marquée par des succès de [[Nat King Cole]] et de [[Céline Dion]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film romantique de 1993 les personnages principaux communiquent-ils principalement à travers une émission de radio et une lettre adressée à l'[[Empire State Building]] ? <!-- cm003 remplacée 2026-11-23 -->

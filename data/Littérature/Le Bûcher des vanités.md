@@ -50,9 +50,3 @@ Le livre est particulièrement célèbre pour sa critique acerbe de l'excès et 
 Fait étonnant : [[Le Bûcher des vanités]] a marqué un record en 1987 en tant que l'un des premiers best-sellers à atteindre le sommet des ventes grâce à une campagne de marketing avant même sa publication, un exploit assez rare à l'époque pour une œuvre de fiction. 
 
 L'œuvre a été immortalisée par une adaptation cinématographique en 1990 réalisée par [[Brian De Palma]], bien que le film n'ait pas rencontré le même succès que le livre.
-
-###### Archives questions
-
-Quelle œuvre littéraire a inspiré le titre d'un célèbre film de 1990 réalisé par [[Brian De Palma]], avec [[Tom Hanks]] et [[Melanie Griffith]] dans les rôles principaux? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre est reconnu pour son exploration de la cupidité et de l'arrogance dans la finance, souvent comparé au roman [[Les Liaisons dangereuses]] de [[Choderlos de Laclos]] pour sa satire sociale? <!-- cm003 remplacée 2026-11-23 -->

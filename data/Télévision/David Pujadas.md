@@ -51,11 +51,3 @@ Il est surtout connu pour avoir présenté le journal télévisé de 20 heures s
 Un fait étonnant concernant [[David Pujadas]] est qu'il a commencé sa carrière journalistique en tant que correspondant pour [[TF1]] à [[Washington, D.C.]] à la fin des années 1980, ce qui a contribué à sa maîtrise des événements internationaux. 
 
 En 2017, après avoir quitté [[France 2]], il a rejoint [[LCI]] pour présenter les journaux télévisés et participer à la nouvelle monture de l'émission "24H Pujadas".
-
-###### Archives questions
-
-Quel journaliste a remplacé [[Claude Sérillon]] en 2001 pour présenter le [[Journal de 20 heures]] sur [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur est connu pour avoir rapporté des événements marquants tels que les attentats du [[11 septembre 2001]] en direct depuis le plateau de [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a animé la célèbre émission de débats "[[Des paroles et des actes]]" diffusée sur [[France 2]] à partir de 2011 ? <!-- cm003 remplacée 2026-11-23 -->

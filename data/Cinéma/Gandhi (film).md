@@ -49,11 +49,3 @@ Le film « [[Gandhi (film)|Gandhi]] », réalisé par [[Richard Attenborough]], 
 Le film a remporté au total huit Oscars, dont ceux du meilleur film et du meilleur réalisateur, affirmant sa stature dans le cinéma mondial. 
 
 Avec un budget d'environ 22 millions de dollars, « Gandhi » constitue une œuvre marquante du cinéma du XXe siècle, illustrant la vie et les luttes pour l'indépendance de l'[[Inde]].
-
-###### Archives questions
-
-En quelle année le film [[Gandhi]], réalisé par [[Richard Attenborough]], a-t-il remporté l'Oscar du meilleur film ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui incarne [[Mahatma Gandhi]] dans le film "Gandhi" sorti en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nombre total d'Oscars remportés par le film [[Gandhi]] lors de la cérémonie des Oscars de 1983 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,9 +48,3 @@ Elle est devenue, en 2019, quadruple championne d'Europe, marquant l'histoire de
 Un fait étonnant à son sujet est qu'elle a commencé la gymnastique relativement tard par rapport à d'autres champions, ne commençant sa carrière qu'à l'âge de 10 ans, ce qui a rapidement révélé son talent exceptionnel. 
 
 En 2023, elle a également été choisie pour être la capitaine de l'équipe de France de gymnastique, soulignant son leadership et son influence dans le monde de la gymnastique.
-
-###### Archives questions
-
-Quelle athlète a été nommée porte-drapeau de l'équipe de [[France]] pour les [[Jeux Olympiques]] de [[Tokyo 2020]], après sa remarquable carrière en [[gymnastique artistique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle gymnaste française a remporté quatre fois de suite le titre de championne d'Europe au sol entre [[2017]] et [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,11 +39,3 @@ Sa construction a débuté en 1283 sous le règne du roi [[Édouard Ier d'Anglet
 Un fait étonnant est que ses tours polygonales, qui se distinguent par leur forme unique, ont été conçues pour imiter les murs de [[Constantinople]], une prouesse architecturale pour l'époque. 
 
 Le château est également célèbre pour avoir été le lieu d'investiture du Prince de Galles, une tradition qui a été renouvelée en 1969 pour [[Charles, prince de Galles]].
-
-###### Archives questions
-
-Dans quel château [[Édouard Ier]] a-t-il été couronné [[Prince de Galles]] en 1284, établissant ainsi une tradition qui se poursuit encore aujourd'hui? <!-- cm003 archivée 2026-11-23 -->
-
-Quel édifice historique a été conçu par l'architecte [[James of St George]] pour asseoir le pouvoir anglais au [[Pays de Galles]] à la fin du [[XIIIe siècle]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument classé au [[Patrimoine mondial]] de l'[[UNESCO]] depuis 1986 se distingue par sa statue impressionnante de [[Edward, Prince of Wales]], installée en 1911? <!-- cm003 archivée 2026-11-23 -->

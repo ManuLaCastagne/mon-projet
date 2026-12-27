@@ -53,11 +53,3 @@ Entouré de mythes et de légendes, le Nil assure depuis l'Antiquité des ressou
 Un fait étonnant est que, contrairement aux idées reçues, le Nil n'est pas le seul fleuve à s'écouler du sud vers le nord, un cas également observé pour le fleuve [[Cauca]] en Amérique du Sud. 
 
 En 1870, l'expédition de [[Henry Morton Stanley]] a contribué à confirmer la source du Nil Blanc, l'un de ses deux principaux affluents, dans le [[lac Victoria]], soit plusieurs années après les observations préliminaires du britannique [[John Hanning Speke]].
-
-###### Archives questions
-
-Quel fleuve est connu pour ses crues régulières, ayant permis le développement de l'[[Égypte antique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le seul fleuve au monde à s'écouler généralement du sud vers le nord tout en étant le plus long d'[[Afrique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve traverse la ville du [[Caire]], capitale de l'[[Géographie/Égypte]], depuis plus de 4 000 ans ? <!-- cm003 remplacée 2026-11-23 -->

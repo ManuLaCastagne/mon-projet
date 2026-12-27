@@ -54,13 +54,3 @@ Parmi ses œuvres les plus célèbres, on retrouve "[[La Cantatrice chauve]]" (1
 Fait étonnant : [[Eugène Ionesco]] détient le record de la pièce la plus longtemps jouée à [[Paris]] en continu, avec "[[La Cantatrice chauve]]", qui est à l'affiche du [[Théâtre de la Huchette]] depuis 1957, soit plus de 60 ans sans interruption.
 
 En 1970, il a été élu membre de l'[[Académie française]], devenant ainsi le premier dramaturge d'origine roumaine à recevoir cet honneur prestigieux.
-
-###### Archives questions
-
-Dans quelle pièce de [[théâtre]] écrite par [[Eugène Ionesco]] en 1959 les personnages se transforment-ils en [[rhinocéros]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[auteur]] d'origine [[roumaine]] a introduit l'[[absurde]] au [[théâtre]] par une œuvre intitulée [[La Cantatrice chauve]], créée en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été élu à l'[[Académie française]] en 1970 et est célèbre pour ses contributions au [[théâtre de l'absurde]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Faisant apparaître pour la 1re fois mon alter ego, Bérenger, dans "Tueur sans gages" en 1959, je suis associé au théâtre de l'absurde, notamment avec "Le Roi se meurt". Auteur né en Roumanie auquel on doit... <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Bien que sa carrière militaire ait débuté en tant que simple soldat en [[1793
 Fait étonnant, il est souvent surnommé "le général Jambe de bois" après avoir perdu une jambe lors de la bataille de [[Wagram]] en [[1809]], un surnom qu'il porta fièrement jusqu'à sa mort en [[1832]]. 
 
 Il est resté célèbre pour sa réponse légendaire pendant le siège de Vincennes, où il déclara qu'il ne céderait le fort que lorsque ses ennemis lui apporteraient sa "jambe de bois".
-
-###### Archives questions
-
-Quel général français, ayant perdu une jambe à la bataille d'[[Essling]] en [[1809]], est devenu célèbre pour sa défense héroïque du [[château de Vincennes]] en [[1814]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est resté célèbre pour avoir prononcé la phrase "Je ne rendrai [[Vincennes]] que mort" lors des affrontements avec les [[troupes coalisées]] en [[1814]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros de la [[Guerre napoléonienne]] a continué à se battre malgré sa blessure en [[1809]], devenant un symbole de résistance pendant les invasions de [[1814]] ? <!-- cm003 remplacée 2026-11-23 -->

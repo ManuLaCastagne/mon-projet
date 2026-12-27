@@ -36,9 +36,3 @@ Quel Titan fut changé en montagne par Persée, qui lui montra la tête de Médu
 [[Mythologie/Atlas]], dans la [[mythologie grecque]], est un Titan connu pour avoir été condamné par [[Zeus]] à porter la voûte céleste sur ses épaules pour l'éternité. Fait surprenant et peu connu, l'arbre où [[Mythologie/Atlas]] aurait été transformé en montagne se situe, selon certains récits mythologiques, dans le [[Haut Atlas]] au [[Maroc]], reliant ainsi sa légende aux paysages géographiques actuels. 
 
 Il est le fils de [[Japet]] et de [[Clymène]], et le frère de [[Prométhée]], un autre Titan célèbre pour avoir offert le feu aux hommes. Selon le géographe grec [[Strabon]], qui écrit au Ier siècle avant Jésus-Christ, les montagnes de l'Atlas étaient associées à des divinités capables de produire des tempêtes et des pluies.
-
-###### Archives questions
-
-Quel personnage a été transformé en montagne après avoir participé à la [[Titanomachie]] contre les [[Olympiens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre de [[Hésiode]], écrite vers 700 avant J.-C., peut-on lire l'histoire de ce Titan condamné à porter le monde sur ses épaules ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,13 +46,3 @@ Auparavant, il a joué un rôle crucial pendant la [[Seconde Guerre mondiale]] e
 Un fait étonnant sur [[Dwight D. Eisenhower]] est qu'il est le premier président à avoir utilisé un hélicoptère pour ses déplacements alors qu'il était en fonction, inaugurant ce mode de transport présidentiel en 1957. 
 
 Après sa présidence, [[Dwight D. Eisenhower]] s'est retiré à [[Gettysburg]], en [[Pennsylvanie]], où il avait également vécu pendant la guerre civile devenue une figure emblématique de l'histoire américaine jusqu'à sa mort en 1969.
-
-###### Archives questions
-
-Quel leader politique a donné son nom à la [[doctrine Eisenhower]] de [[1957]], qui visait à contenir l'influence soviétique au [[Moyen-Orient]] en promettant une aide militaire et économique aux pays résistant au [[communisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[Président des États-Unis]], en fonction de [[1953]] à [[1961]], est célèbre pour avoir supervisé la construction du [[système autoroutier inter-États]], révolutionnant les infrastructures de transport du pays ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel général de l'[[armée américaine]] a dirigé les forces alliées lors du [[Débarquement en Normandie]] le [[6 juin 1944]], une opération cruciale pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Au moment de l'Opération [[Overlord]] en 1944, quel général américain surnommé [[Ike]] est chef suprême des forces alliés? <!-- cm003 remplacée 2026-11-23 -->

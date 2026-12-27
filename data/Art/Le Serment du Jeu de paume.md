@@ -44,11 +44,3 @@ Ce chef-d'œuvre illustre le serment prêté par les députés du [[Tiers État]
 Un fait étonnant peu connu est que [[Jacques-Louis David]], bien que fervent républicain, n'a jamais terminé ce tableau grandiose qui mesure environ 10 mètres par 6, et il est aujourd'hui exposé sous forme d'esquisse conservée au musée Carnavalet à Paris. 
 
 Ce serment a eu lieu dans une salle de jeu de paume à [[Versailles]], soulignant l'importance symbolique des lieux révolutionnaires qui seront le théâtre d'événements historiques majeurs en 1789.
-
-###### Archives questions
-
-Quel moment de la [[Révolution française]], se déroulant dans une salle de jeu de paume, représente l'union des [[députés du Tiers état]] pour rédiger une [[Constitution]], une scène peinte par [[Jacques-Louis David]] en 1791 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre inachevée, commencée en 1790 par [[Jacques-Louis David]], illustre le moment où les [[députés du Tiers état]] jurent de ne pas se séparer avant d'avoir donné une [[Constitution]] à la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement symbolique de la [[Révolution française]] représenté dans une peinture a été immortalisé par le peintre [[Jacques-Louis David]] et a eu lieu en 1789 ? <!-- cm003 remplacée 2026-11-23 -->

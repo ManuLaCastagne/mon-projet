@@ -46,15 +46,3 @@ Fait étonnant, le Duc de Saint-Simon est un des rares nobles de son temps à n'
 Il décède en 1755, laissant derrière lui une œuvre inachevée qui influencera profondément des écrivains tels que [[Marcel Proust]], qui admirait sa capacité à capturer la complexité des relations sociales.
 
 Question : Quel écrivain, ayant dépeint, dans ses "[[Mémoires]]", la vie à la cour de [[Louis XIV]], s'est engagé à 16 ans comme mousquetaire?
-
-###### Archives questions
-
-Quel personnage historique, connu pour ses vues critiques sur les réformes de la [[Régence française]] sous [[Philippe d'Orléans]], est mort en [[1755]] après avoir influencé les idées politiques par ses observations perspicaces ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mémorialiste, célèbre pour ses écrits décrivant la cour de [[Louis XIV]], a rédigé ses mémoires entre 1691 et 1723? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, ayant dépeint, dans ses "Mémoires", la vie à la cour de [[Louis XIV]], s'est engagé à 16 ans comme mousquetaire ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel aristocrate français, né en 1675, a laissé derrière lui une œuvre majeure qui constitue une chronique détaillée de la vie à la cour de [[Versailles]]? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Qui a écrit une autobiographie intitulée "Mémoires", qui offre une critique acerbe et une observation minutieuse des personnalités sous le règne de [[Louis XIV]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

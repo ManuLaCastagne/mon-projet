@@ -48,11 +48,3 @@ Le film est une adaptation du roman semi-autobiographique de [[François Bégaud
 Un fait étonnant est que [[Entre les murs]] est le premier film français à remporter la [[Palme d'or]] depuis 1987.
 
 Il offre un regard authentique et immersif sur le quotidien d'une classe dans un collège parisien, suscitant de nombreuses réflexions sur l'éducation et les interactions sociales en milieu scolaire.
-
-###### Archives questions
-
-Quel film réalisé par [[Laurent Cantet]], basé sur un livre de [[François Bégaudeau]], a remporté la [[Palme d'Or]] au [[Festival de Cannes]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long métrage, l'auteur [[François Bégaudeau]] joue-t-il son propre rôle d'enseignant dans une classe difficile d'un collège parisien ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film français de 2008, se déroulant principalement dans une salle de classe, a été sélectionné pour représenter la France dans la catégorie du [[meilleur film en langue étrangère]] aux [[Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->

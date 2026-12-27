@@ -49,9 +49,3 @@ Bien que ne portant jamais officiellement le titre de Premier ministre, il exer�
 Un fait étonnant est qu'à l'âge de 73 ans, il devint le plus ancien Premier ministre officieux de France, tenant cette position à l'âge où la plupart auraient déjà pris leur retraite. 
 
 Sous son administration, la France connut une période de paix prolongée et de renforcement économique, marquée par une gestion stricte des finances publiques et l'établissement d'une politique extérieure prudente, des faits souvent méconnus du grand public.
-
-###### Archives questions
-
-Quel [[cardinal français]] du XVIIIᵉ siècle, devenu principal ministre après la mort de [[Louis XIV]], a exercé une influence considérable sur le jeune [[Louis XV]] de 1726 à 1743 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien évêque de [[Fréjus]] a été choisi comme précepteur par le futur roi [[Louis XV]] en raison de sa réputation de diplomate et de sa grande habileté politique ? <!-- cm003 remplacée 2026-11-23 -->

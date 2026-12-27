@@ -49,7 +49,3 @@ Il est célèbre pour ses œuvres en marbre d'une grande finesse, telles que [[P
 Un fait étonnant sur [[Antonio Canova]] est qu'il a conçu un tombeau pour [[Napoléon Bonaparte]], bien qu'il n'ait jamais été utilisé pour son corps. 
 
 Il a été nommé marquis par [[le Pape Pie VII]] en 1815, ce qui est rare pour un artiste, soulignant ainsi son importance et son prestige dans le monde de l'art de l'époque.
-
-###### Archives questions
-
-Quel maître du marbre a été nommé dans une position particulière par [[Napoléon Bonaparte]] en 1802, devenant ainsi "[[Inspecteur général des Beaux-Arts]]" du [[Premier Empire]] ? <!-- cm003 archivée 2026-11-23 -->

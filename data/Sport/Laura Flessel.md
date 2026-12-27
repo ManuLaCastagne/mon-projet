@@ -48,11 +48,3 @@ Surnommée "La Guêpe", elle détient le record du plus grand nombre de particip
 En 1996, à [[Atlanta]], elle a remporté deux médailles d'or, marquant une avancée significative pour l'escrime française. 
 
 Fait étonnant, [[Laura Flessel]] a également été porte-drapeau de la délégation française lors des Jeux Olympiques de [[Londres]] en 2012, soulignant son statut d'icône nationale.
-
-###### Archives questions
-
-En quelle année [[Laura Flessel]] a-t-elle remporté sa première médaille d'or aux [[Jeux olympiques]] d'[[Atlanta]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle athlète française détient le surnom de "[[La Guêpe]]" et a été porte-drapeau de la délégation française aux [[Jeux olympiques de Londres]] en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'équipe de [[France]] a été cinq fois championne du monde d'[[escrime]] et a pris sa retraite en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

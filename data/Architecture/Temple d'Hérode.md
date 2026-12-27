@@ -54,9 +54,3 @@ Le [[Temple d'Hérode]], également connu sous le nom de Second Temple, était s
 Cet édifice spectaculaire mesurait environ 500 mètres de long et 300 mètres de large, faisant de lui l'une des plus grandes structures religieuses du monde antique à son époque. <!-- cm034 corrigée 2026-11-25 -->
 
 Le Temple d'Hérode a malheureusement été détruit en l'an 70 après J.C. par les armées de l'empereur romain [[Titus]], un événement marquant la fin définitive des rébellions juives de l'époque contre l'Empire romain. <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel fut le lieu emblématique de [[Jérusalem]] qui a été reconstruit sous le règne d'[[Hérode]] à partir de l'année [[20 avant J.-C.]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel édifice a été agrandi de manière spectaculaire et achevé par rapport à sa version précédente construite par les [[Hébreux]] dans l'[[Ancien Testament]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -17,9 +17,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
-
-
 ![Image de Licier](https://upload.wikimedia.org/wikipedia/commons/c/c7/Licier_au_travail.jpg)
 
 ###### Questions
@@ -37,7 +34,3 @@ Ces artisans travaillaient souvent dans des ateliers prestigieux comme ceux des 
 La tapisserie de [[Bayeux]], bien que plus ancienne, est un exemple emblématique de l'importance historique et culturelle de cet art, racontant la conquête normande de l'Angleterre sous [[Guillaume le Conquérant]]. 
 
 Aujourd'hui encore, le savoir-faire des liciers est préservé et célébré dans des institutions comme la Cité internationale de la tapisserie, située à [[Aubusson]], reconnue par l'UNESCO comme offrant un patrimoine culturel immatériel de grande valeur.
-
-###### Archives questions
-
-Quel est le terme utilisé pour désigner une personne qui pratique un métier d'art lié à la tapisserie, principalement dans l'histoire française ? <!-- cm003 archivée 2026-11-23 -->

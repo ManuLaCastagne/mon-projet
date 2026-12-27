@@ -46,9 +46,3 @@ Il est surtout célèbre pour avoir fait construire le somptueux [[Château de V
 Fait peu connu, [[Louis XIV]] se levait tous les matins au son d'une composition musicale créée spécialement pour lui appelée le "Lever du Roi", ce qui témoigne de son goût pour l'art et la musique. 
 
 Il accéda au trône à l'âge de seulement cinq ans, après la mort de son père, le roi [[Louis XIII]], et sa mère, [[Anne d'Autriche]], assura la régence jusqu'à ce qu'il prenne le pouvoir.
-
-###### Archives questions
-
-Quel roi de France a régné pendant 72 ans, de [[1643]] à [[1715]], établissant ainsi le plus long règne de l'histoire européenne? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel monarque les États généraux se sont-ils réunis pour la dernière fois pendant son règne, en l'année [[1614]], jusqu'à ce qu'ils se réunissent à nouveau en [[1789]]? <!-- cm003 archivée 2026-11-23 -->

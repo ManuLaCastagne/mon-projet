@@ -8,7 +8,3 @@ culture_g_justification: "Objet religieux reconnaissable, régulièrement prése
 ###### Questions
 
 Au cours des cérémonies religieuses, dans quelle cassolette suspendue à des chaînettes brûle-t-on la résine parfumée ?
-
-###### Archives questions
-
-Question : Au cours des cérémonies religieuses, dans quelle cassolette, suspendue à de petites chaînes… <!-- cm072 corriger 2026-12-23 -->

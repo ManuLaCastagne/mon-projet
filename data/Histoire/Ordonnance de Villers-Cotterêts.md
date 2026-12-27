@@ -39,9 +39,3 @@ Cette ordonnance est souvent considérée comme l'acte de naissance des registre
 Un fait étonnant est que ce document est la plus ancienne loi administrative encore partiellement en vigueur en France, soulignant son importance historique et sa longévité exceptionnelle. 
 
 Adoptée au château de [[Villers-Cotterêts]], elle compte par ailleurs pas moins de 192 articles, dont un grand nombre reste méconnu du grand public, contrairement à ses dispositions sur l'usage de la langue française.
-
-###### Archives questions
-
-En 1539, quelle ordonnance royale impose l'utilisation du français au national ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel édit requiert que les registres de baptêmes et de décès soient tenus par les curés, instituant ainsi les premiers [[états civils]] en France ? <!-- cm003 remplacée 2026-11-23 -->

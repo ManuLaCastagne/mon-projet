@@ -45,9 +45,3 @@ Le groupe est principalement connu pour sa fusion unique de musique pop-rock ave
 En 1998, [[The Corrs]] ont atteint une renommée mondiale avec la sortie de leur deuxième album, "[[Talk on Corners]]", qui est devenu l'album le plus vendu de l'année au [[Royaume-Uni]]. 
 
 Fait étonnant : en 2004, [[The Corrs]] ont été invités à jouer pour le concert de charité "46664" de [[Nelson Mandela]] en Afrique du Sud, en soutien à la lutte contre le SIDA.
-
-###### Archives questions
-
-Quel groupe a collaboré avec [[Bono]], le chanteur de [[U2]], pour la chanson "[[When the Stars Go Blue]]" en 2003 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de musique irlandais a performé lors de l'ouverture du [[Jeux olympiques d'été de 2000]] à [[Sydney]] ? <!-- cm003 remplacée 2026-11-23 -->

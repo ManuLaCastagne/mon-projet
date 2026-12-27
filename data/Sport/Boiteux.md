@@ -37,11 +37,3 @@ Il s'est illustré lors des [[Jeux Olympiques]] de [[Helsinki]] en [[1952]], où
 Fait étonnant : Il est l'un des rares nageurs français à avoir décroché une médaille olympique dans cette discipline à cette époque, un exploit qui restera longtemps inégalé.
 
 Après sa carrière sportive, [[Boiteux]] est devenu conseiller technique dans la région Rhône-Alpes, contribuant au développement de la natation française jusqu'à sa retraite.
-
-###### Archives questions
-
-Quel était le sobriquet souvent utilisé par ses coéquipiers pour parler de [[Joe DiMaggio]], célèbre joueur de [[baseball]] des [[New York Yankees]], en raison de son apparence lors de sa récupération après une blessure en 1949 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel surnom a été donné à [[Willie Shoemaker]], jockey américain de renom, en raison de sa démarche distincte causée par un accident d'enfance ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'audacieux saut exécuté par [[Eddie Eagan]] lors des [[Jeux olympiques de 1932]], qui tenait à démontrer qu'il pouvait être à la fois champion olympique d'été et d'hiver, mais qui s'est terminé de manière inattendue ? <!-- cm003 archivée 2026-11-23 -->

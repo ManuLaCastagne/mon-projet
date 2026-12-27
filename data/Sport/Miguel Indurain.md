@@ -46,7 +46,3 @@ Il est devenu célèbre pour avoir remporté consécutivement le [[Tour de Franc
 Un fait étonnant peu connu est qu'en plus de ses succès sur route, il détenait le record de l'heure entre 1994 et 1996, couvrant une distance impressionnante de 53,040 kilomètres.
 
 [[Miguel Indurain]] est également le premier et unique cycliste à avoir remporté, la même année, le [[Tour de France]] et le [[Giro d'Italia]] en 1992 et 1993.
-
-###### Archives questions
-
-Qui est le premier cycliste à avoir remporté les deux épreuves de contre-la-montre et de course sur route aux [[Championnat du Monde de Cyclisme sur Route]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

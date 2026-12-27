@@ -44,9 +44,3 @@ Elle est souvent reconnue pour son influence dans les milieux artistiques et pol
 Fait étonnant : Madame de Pompadour a supervisé l'établissement de la Manufacture de [[Sèvres]] en 1756, qui est devenue l'une des plus prestigieuses fabriques de porcelaine d'Europe. 
 
 Depuis son plus jeune âge, elle était prédestinée à un grand destin, étant surnommée "Reinette" par une voyante qui avait prédit qu'elle deviendrait un jour la maîtresse du roi.
-
-###### Archives questions
-
-Quelle figure influente du XVIIIe siècle est connue pour avoir encouragé le développement des [[arts]] et [[sciences]] à la cour de France et fondé la [[Manufacture de Porcelaine de Sèvres]] en [[1759]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la noble dame, née [[Jeanne-Antoinette Poisson]], qui a joué un rôle important dans la politique étrangère de la France durant la [[guerre de Succession d'Autriche]] entre [[1740]] et [[1748]] ? <!-- cm003 remplacée 2026-11-23 -->

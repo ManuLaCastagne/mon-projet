@@ -49,9 +49,3 @@ Elle apparaît sur l'album "[[Samedi soir sur la Terre]]", sorti en 1994, un opu
 Un fait étonnant est que l'album "Samedi soir sur la Terre" est resté classé dans le top 10 des meilleures ventes pendant plus d'un an, ce qui en fait l'un des albums les plus remarquablement persistants dans les classements français de l'époque.
 
 Dans cette chanson, [[Francis Cabrel]] explore les thèmes de l'amour intemporel et universel avec une poésie et une profondeur qui ont touché des générations entières, en faisant l'une des chansons d'amour les plus emblématiques de la chanson française.
-
-###### Archives questions
-
-Quel titre emblématique de l'album [[Samedi soir sur la Terre]] a renforcé le statut de [[Francis Cabrel]] comme l'un des plus grands auteurs-compositeurs-interprètes français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Francis Cabrel]] a été utilisée dans le film [[La Belle Verte]] de [[Coline Serreau]] en 1996 comme bande originale pour ses paroles émouvantes ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

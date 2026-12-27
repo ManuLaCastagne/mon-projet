@@ -45,11 +45,3 @@ Il est devenu célèbre pour son influence considérable à la cour du tsar [[Ni
 Un fait étonnant et peu connu est que [[Raspoutine]] a survécu à plusieurs tentatives d'assassinat en décembre [[1916]], y compris un empoisonnement supposé au cyanure, avant d'être finalement tué par balle et jeté dans la rivière [[Neva]]. 
 
 Sa mort, entourée de mystère et de légendes, a contribué à renforcer son image quasi mystique et son association avec le déclin de l'empire russe, peu avant la révolution de [[1917]].
-
-###### Archives questions
-
-Quel personnage célèbre, connu pour sa forte influence sur la famille royale [[Romanov]] à la cour de [[Russie]] pendant les années de [[la Première Guerre mondiale]], était surnommé le "moine fou" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mystique russe a été assassiné en [[1916]] après avoir été empoisonné, abattu et finalement noyé dans la [[région de Saint-Pétersbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel conseiller controversé de l'[[impératrice Alexandra Fiodorovna]] a survécu à plusieurs tentatives d'assassinat avant sa mort définitive en [[décembre 1916]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,9 +51,3 @@ Il est particulièrement célèbre pour son cycle "Hyperion", dont le premier to
 Un fait étonnant sur [[Dan Simmons]] est qu'avant de devenir écrivain à plein temps en 1987, il a travaillé comme instituteur dans une école primaire pendant dix-huit ans, ce qui a fortement influencé ses œuvres, notamment le personnage de l'instituteur dans [[L'Échiquier du mal]]. 
 
 Il a également remporté en 1992 le [[Prix Bram Stoker]] pour son roman "L'Été de la peur" ("Summer of Night"), soulignant son talent dans l'écriture de récits d'horreur captivants.
-
-###### Archives questions
-
-Quel écrivain a publié un roman de science-fiction en 1989 qui s'inspire des récits de [[John Keats]] et fait référence à [[La Chanson de Roland]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit une série de quatre livres dont le premier, publié en 1989, débute par un pèlerinage sur une planète lointaine ? <!-- cm003 remplacée 2026-11-23 -->

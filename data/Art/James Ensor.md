@@ -52,9 +52,3 @@ Fait peu connu, en 2009, une maison de ventes aux enchères a vendu l'une de ses
 Il est particulièrement célèbre pour son tableau "L'Entrée du Christ à [[Bruxelles]]" (1889), une œuvre qui fut considérée comme scandaleuse à son époque en raison de sa critique sociale acerbe. 
 
 En 1929, [[James Ensor]] a été anobli par le roi [[Albert Ier]] de Belgique et a reçu le titre de Baron, un honneur rare pour un artiste de son vivant.
-
-###### Archives questions
-
-Quel peintre, dont la toile de 1888 intitulée "L'entrée du Christ à Bruxelles" a provoqué la controverse en raison de son traitement satirique et irrévérencieux des thèmes religieux et politiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'avant-garde artistique belge fut également un pionnier de l'expressionnisme, influençant le développement du mouvement en Europe au début du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

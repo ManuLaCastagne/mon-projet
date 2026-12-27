@@ -39,7 +39,3 @@ Argo est un thriller politique américain réalisé par [[Ben Affleck]] et sorti
 En 1979, pendant la révolution iranienne, l'ambassade américaine de [[Téhéran]] est envahie. Six diplomates s'échappent et se cachent chez l'ambassadeur du Canada, Ken Taylor. La CIA charge Tony Mendez de les exfiltrer : il monte un faux projet de film de science-fiction, « Argo », pour les faire passer pour une équipe de repérage.
 
 Le film remporte trois Oscars en 2013 : meilleur film, meilleur montage et meilleur scénario adapté. Il vaut aussi à Ben Affleck le [[Golden Globe]] de la meilleure réalisation. Il a été critiqué pour ses inexactitudes historiques.
-
-###### Archives questions
-
-Quel film remporte l'Oscar du meilleur film en 2013, ainsi que ceux du meilleur montage et du meilleur scénario adapté ? <!-- cm003 remplacée 2026-11-23 -->

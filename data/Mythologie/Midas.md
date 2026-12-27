@@ -41,7 +41,3 @@ Un fait étonnant concernant [[Midas]] est que, contrairement à ce que l'on pou
 Dans la mythologie, Midas a finalement supplié [[Dionysos]] de lui enlever ce don, car il s'est avéré être une malédiction quand il ne pouvait ni boire ni manger.  
 
 De plus, il est moins connu que [[Midas]], en dépit de sa richesse légendaire, a reçu des oreilles d'âne de [[Apollon]] après un jugement musical qui s'est soldé en faveur de [[Pan]], au grand déplaisir d'Apollon.
-
-###### Archives questions
-
-Quel souverain, ayant reconnu le passage mouvementé du satyre [[Silène]], a reçu une bénédiction qui s'est révélée être plus un fardeau qu'une aubaine ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

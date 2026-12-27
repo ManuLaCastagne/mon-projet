@@ -37,9 +37,3 @@ Quel dieu est décrit dans le texte ancien [[Rig-Veda]] comme un guerrier grand 
 [[Indra]] est une divinité majeure de la mythologie indo-européenne, spécifiquement védique, où il est honoré comme le roi des [[Devas]] et le dieu de la pluie et des orages. Son importance est particulièrement soulignée dans les [[Védas]], une collection d'anciens textes sacrés d'Inde dont certains datent de 1500 avant notre ère. 
 
 Ce dieu puissant, souvent représenté chevauchant l'éléphant blanc [[Airavata]], possède un arme emblématique, le [[Vajra]], un éclair destructeur utilisé pour terrasser ses ennemis. Fait peu connu, [[Indra]] détient le record de la plus grande consommation de [[Soma]], un élixir divin, ce qui lui conféra une force et une vigueur inégalées, faisant de lui un sujet passionnant pour des questions de quiz insolites.
-
-###### Archives questions
-
-Quel dieu de la [[mythologie hindoue]] est connu pour sa maîtrise de la foudre et des tempêtes, souvent comparé à [[Zeus]] dans la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le roi des dieux dans l'[[Inde antique]], souvent mentionné dans les [[Védas]], dont les hymnes les plus anciens datent d'environ [[1500 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Il est le fondateur du théâtre équestre [[Zingaro]], qui a révolutionné le 
 Un fait étonnant est que [[Cinéma/Bartabas]] a été le premier à introduire l'art équestre au prestigieux festival d'[[Avignon]] en [[2007]], une première mondiale pour une telle performance. 
 
 Outre son rôle dans le monde équestre, [[Cinéma/Bartabas]] a également publié plusieurs livres, renforçant son lien entre cet art et la littérature.
-
-###### Archives questions
-
-Quel metteur en scène connu pour ses spectacles équestres a exploré un lien entre religion et performance dans le spectacle "[[La Nuit des Chevaux]]" en 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste équestre français a été le fondateur de la communauté spirituelle [[Zingaro]] en 1984, combinant art équestre et exploration de la spiritualité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de spectacles vivants a été désigné pour réaliser la cérémonie d'inauguration de l'[[Institut du Monde arabe]] en 1987, alliant traditions religieuses et art équestre ? <!-- cm003 remplacée 2026-11-23 -->

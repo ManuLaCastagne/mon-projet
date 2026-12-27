@@ -36,9 +36,3 @@ Cet organe a une fonction similaire à celle des reins chez les vertébrés, él
 Le concept de néphridie a été étudié et développé par de nombreux biologistes, parmi lesquels [[Jean Louis Armand de Quatrefages de Bréau]], un naturaliste français du XIXe siècle qui a grandement contribué à la connaissance des invertébrés. 
 
 Lors de ses recherches au [[Muséum national d'histoire naturelle]] de Paris, il a systématisé l'étude des systèmes excréteurs, offrant ainsi un éclairage sur l'évolution des organes excréteurs dans le règne animal.
-
-###### Archives questions
-
-Comment appelle-t-on le système excréteur rudimentaire trouvé chez certains [[Invertébrés]], notamment chez les [[Mollusques]] et les [[Annélides]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel organe, similaire aux [[Reins]] chez les [[Vertébrés]], trouve-t-on chez certains [[Invertébrés]] pour la régulation de l'équilibre hydrique et minéral ? <!-- cm003 remplacée 2026-11-23 -->

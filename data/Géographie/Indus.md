@@ -51,11 +51,3 @@ Prenant sa source dans la région du [[Tibet]], il traverse plusieurs pays, dont
 Un fait étonnant est qu'une crue exceptionnelle de l'Indus en 1841 a été causée par l'effondrement d'un barrage de glace sur le [[Himalaya]], créant une vague si massive qu'elle a été ressentie à plus de 1 250 kilomètres en aval.
 
 De nombreuses civilisations anciennes, notamment la [[civilisation de la vallée de l'Indus]] autour de 2 600 avant J.C., se sont développées le long de ce fleuve, tirant profit de ses riches terres fertiles.
-
-###### Archives questions
-
-Quel fleuve, long de 3 180 kilomètres, prend sa source dans le [[Tibet]] et converge dans la [[Mer d'Oman]] après avoir traversé la plaine du [[Pendjab]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle vallée, située dans l'actuel [[Pakistan]], des fouilles ont révélé des cités antiques telles que [[Mohenjo-Daro]] et [[Harappa]] qui appartenaient toutes deux à une civilisation éteinte ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle rivière, située dans le nord-ouest de l'[[Inde]] et le sud de l'[[Pakistan]], a donné son nom à une civilisation florissante qui existait autour de 2500 avant J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

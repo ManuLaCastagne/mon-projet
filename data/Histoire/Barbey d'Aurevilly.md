@@ -41,9 +41,3 @@ Une particularité étonnante de [[Barbey d'Aurevilly]] est qu’il portait excl
 Son œuvre la plus célèbre, "Les Diaboliques", parue en 1874, constitue un recueil de nouvelles qui explore des thèmes controversés tels que l'immoralité et le surnaturel. 
 
 En 1872, [[Barbey d'Aurevilly]] fut également nommé commandeur de la [[Légion d'honneur]], une reconnaissance qui témoigne de son influence dans le monde des lettres françaises.
-
-###### Archives questions
-
-Quel écrivain a suscité la controverse avec son roman "[[Les Diaboliques]]" publié en [[1874]], une œuvre explorant des thèmes de [[morale]] et de [[scandale]] pour laquelle l'édition a été interdite pendant un temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a entretenu une relation épistolaire sur plus de quinze ans avec la célèbre poétesse [[Louise Colet]], tout en étant une figure emblématique de la littérature du [[XIXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

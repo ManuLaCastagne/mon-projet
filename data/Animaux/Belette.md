@@ -32,11 +32,3 @@ Une particularité étonnante de la [[Belette]] est son agilité, qui lui permet
 On trouve des références à la [[Belette]] dans des ouvrages datant déjà du Moyen Âge, témoignage d'une fascination historique pour cet animal discret et rusé. 
 
 En 2005, une étude menée par des chercheurs britanniques a révélé que la [[Belette]] était capable de tuer des proies jusqu'à dix fois plus lourdes qu'elle, un record qui démontre sa redoutable efficacité en tant que prédateur.
-
-###### Archives questions
-
-Quel animal est connu pour sa danse hypnotique qui perturbe ses proies, une technique observée pour la première fois en [[2020]] par les chercheurs de l'[[Université d'Oxford]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit carnivore a eu l'honneur d'être élu « animal le plus mignon du [[Yorkshire Wildlife Park]] » en [[2017]], avant d'être détrôné par le [[panda roux]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel mustélidé a été choisi par la [[Royal Society for the Protection of Birds]] en [[2009]] pour participer à un projet de conservation visant à contrôler la population de [[campagnols]] dans les [[terres arables britanniques]] ? <!-- cm003 archivée 2026-11-23 -->

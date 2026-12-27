@@ -52,11 +52,3 @@ Situé à [[Londres]], l'intrigue suit deux amis, [[Mathias]] et [[Antoine]], qu
 L'œuvre met en avant une distribution talentueuse, incluant [[Vincent Lindon]], qui incarne Mathias, et [[Pascal Elbé]], dans le rôle d'Antoine. 
 
 La bande originale du film est signée par le compositeur [[Philippe Rombi]], reconnu pour son travail sur plusieurs films français à succès.
-
-###### Archives questions
-
-Quel film réalisé par [[Lorraine Lévy]] en 2008 explore les dynamiques amicales et amoureuses à [[Londres]] et est basé sur le roman de [[Marc Levy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 2008, le duo d'acteurs [[Vincent Lindon]] et [[Pascal Elbé]] incarne des amis vivant à [[Londres]] et explorant les complexités de la vie amoureuse et amicale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage littéraire de [[Marc Levy]] sorti en 2006 a été adapté en film deux ans plus tard et traite des relations interpersonnelles dans le quartier de [[Notting Hill]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,11 +41,3 @@ C'est à partir des années 1960 que cette pâte à modeler a commencé à être
 Un fait étonnant est que, bien qu'elle soit surtout connue pour cette fonction, elle est désormais pratiquement remplacée par des technologies plus modernes dans de nombreux événements sportifs, mais reste emblématique pour son rôle révolutionnaire à l'époque. 
 
 Le record pour l'utilisation la plus récente de la [[Plasticine]] dans un événement sportif majeur remonte aux années 1990, où elle a été remarquée pour son rôle lors des Jeux du Commonwealth de 1994.
-
-###### Archives questions
-
-Quel outil, largement utilisé lors des [[Jeux Olympiques]] de [[Sydney]] en [[2000]], est placé devant la planche de saut pour marquer les traces laissées par les athlètes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel matériel, introduit pour la première fois en [[1995]] par la [[Fédération Internationale d'Athlétisme]], est utilisé pour indiquer une faute lors des sauts en longueur ou en triple saut ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel matériau, inventé au début du [[XXe siècle]], est devenu essentiel pour repérer les infractions lors des compétitions sportives en athlétisme ? <!-- cm003 remplacée 2026-11-23 -->

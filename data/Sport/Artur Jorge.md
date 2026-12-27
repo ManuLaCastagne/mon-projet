@@ -43,9 +43,3 @@ Bien qu'il soit surtout connu pour avoir mené [[FC Porto]] à la victoire en Li
 Avant de devenir entraîneur, il a joué comme attaquant pour divers clubs, notamment le [[Benfica]], avec lequel il a remporté plusieurs titres de championnat dans les années 70. 
 
 Son passage au [[Paris Saint-Germain]] dans les années 90 a été marqué par une victoire en Ligue 1 en 1994, consolidant sa réputation d'entraîneur compétent à l'international.
-
-###### Archives questions
-
-Qui a occupé le poste d'entraîneur pour l'[[équipe de France]] de football entre [[1989]] et [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur a évolué en tant qu'attaquant pour l'équipe nationale du [[Portugal]] lors de la [[Coupe du Monde de la FIFA 1966]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

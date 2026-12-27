@@ -34,7 +34,3 @@ Dans le vocabulaire apicole, quel terme désigne la partie de la ruche spéciali
 Les abeilles, originaires d'Eurasie occidentale et d'Afrique, sont aujourd'hui présentes sur tous les continents à l'exception de l'Antarctique. Dans de nombreuses cultures, ces [[Insectes|insectes]] symbolisent le travail acharné et la coopération sociale, et leur modèle de société complexe inspire de nombreux mythes et légendes.
 
 Fait étonnant : la température idéale du [[couvain]] est maintenue de manière précise par le ventilateur naturel des abeilles ouvrières qui, en battant des ailes, régulent la chaleur, un comportement qui pourrait se révéler surprenant lors d'un quiz télévisé sur les secrets des abeilles.
-
-###### Archives questions
-
-En 1906, [[Maurice Maeterlinck]], dans "La Vie des [[Abeilles]]", décrit un lieu essentiel pour le développement des futures [[reines]] et [[ouvrières]]. Quel est ce lieu ? <!-- cm003 archivée 2026-11-23 -->

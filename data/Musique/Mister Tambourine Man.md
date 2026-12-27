@@ -45,9 +45,3 @@ Cette œuvre a été popularisée par le groupe [[The Byrds]] qui a sorti sa ver
 Un fait étonnant est que "Mister Tambourine Man" a été le tout premier single de [[The Byrds]] et a atteint la première place des charts américains le 26 juin 1965, marquant l'histoire avec sa durée inhabituelle pour un tel classement, car la chanson ne dure que 2 minutes et 29 secondes. 
 
 De plus, [[Bob Dylan]] a reçu le Grammy Lifetime Achievement Award en 1991, consolidant sa réputation de légende musicale avec des titres tels que "Mister Tambourine Man".
-
-###### Archives questions
-
-Quel titre est devenu un des premiers succès majeurs de [[Bob Dylan]] aux [[États-Unis]] et a reçu un [[Grammy Hall of Fame Award]] en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Bob Dylan]] a été inscrite en 2013 au [[National Recording Registry]] par la [[Bibliothèque du Congrès]] pour son importance culturelle et historique ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,7 +48,3 @@ Il est connu pour son travail dans le cadre de la série télévisée satirique 
 En 1973, il réalise son premier long métrage intitulé [[Rien ne va plus]], marquant le début d'une carrière cinématographique éclectique. 
 
 Au fil des années, Ribes a acquis une renommée tant pour ses films engagés que pour ses pièces de théâtre, confirmant sa place dans le paysage culturel français.
-
-###### Archives questions
-
-Quel réalisateur de [[Merci Bernard]] a remporté le prestigieux [[Grand Prix de la Critique]] du [[Festival d'Avignon]] en 1986 grâce à sa pièce "[[Par-delà les marronniers]]" ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

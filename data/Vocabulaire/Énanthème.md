@@ -34,7 +34,3 @@ Ce terme est principalement utilisé dans le domaine médical, et il est importa
 L'étude des énanthèmes a permis des avancées significatives dans la compréhension des infections virales et bactériennes, influençant ainsi les recherches menées par des médecins notables comme [[Robert Koch]].
 
 Dans le domaine des arts, l'éruption cutanée a même été évoquée de manière symbolique dans certaines œuvres littéraires, soulignant à quel point les maladies pouvaient marquer les esprits, tout comme les récits de [[Guy de Maupassant]] l'ont souvent abordé dans ses nouvelles.
-
-###### Archives questions
-
-Comment appelle-t-on les éruptions cutanées qui peuvent apparaître dans la bouche lors d'affections spécifiquement mentionnées dans le domaine de la [[dermatologie]] ? <!-- cm003 archivée 2026-11-23 -->

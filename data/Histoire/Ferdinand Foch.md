@@ -48,7 +48,3 @@ En 1918, il a été nommé commandant suprême des forces alliées sur le front 
 Un fait étonnant est que [[Ferdinand Foch]] est considéré comme l'un des architectes de la victoire des Alliés, mais peu de gens savent qu'il a prédit une nouvelle guerre mondiale en raison du traité de Versailles, le qualifiant d'armistice de vingt ans. 
 
 [[Ferdinand Foch]] est décédé le 20 mars 1929 à [[Paris]], et il est enterré aux Invalides, un lieu emblématique pour les héros [[Militaires français|militaires français]].
-
-###### Archives questions
-
-Quel stratège a vu sa statue érigée sur la place du [[Trocadéro]] à [[Paris]] en [[1936]] pour honorer son rôle clé dans la victoire des Alliés durant la [[Première Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

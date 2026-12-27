@@ -15,7 +15,3 @@ culture_g_justification: "Prélat et écrivain classique, régulièrement associ
 ###### Questions
 
 Quel prélat et écrivain, né en 1651 dans un château du [[Périgord]], est l'auteur des "[[Aventures de Télémaque]]"?
-
-###### Archives questions
-
-Question : Quel prélat et écrivain, né en 1651 dans un château du [[Périgord]], est l'auteur des "[[Aventures de Télémaque]]"? <!-- cm072 deplacer 2026-12-23 -->

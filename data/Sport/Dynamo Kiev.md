@@ -43,7 +43,3 @@ Le club est célèbre pour avoir été le premier club soviétique à remporter 
 Un fait étonnant à propos de [[Dynamo Kiev]] est qu'il a produit de nombreux talents légendaires du football, tels que [[Oleg Blokhin]], qui détient le record du plus grand nombre de buts marqués dans le championnat soviétique, avec 211 réalisations entre 1969 et 1987.  
 
 De plus, [[Dynamo Kiev]] détient le record du plus grand nombre de titres remportés dans le championnat ukrainien depuis l'indépendance du pays en 1991, rivalisant principalement avec son compatriote, le [[Shakhtar Donetsk]].
-
-###### Archives questions
-
-Quel club a été la première équipe de l'ancienne [[Union soviétique]] à atteindre les demi-finales de la [[Ligue des champions de l'UEFA]] en 1977 ? <!-- cm003 remplacée 2026-11-23 -->

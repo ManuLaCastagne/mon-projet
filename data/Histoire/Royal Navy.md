@@ -44,7 +44,3 @@ Elle s'est imposée comme la plus puissante marine militaire du monde de la fin 
 Un fait étonnant est qu'en [[1794]], le navire ''[[HMS Victory]]'' est devenu le tout premier navire de guerre à conserver un signal radio permanent à bord via un système de télégraphe optique, marquant une avancée considérable dans les communications navales. 
 
 Aujourd'hui, la [[Royal Navy]] joue un rôle crucial dans les opérations mondiales, avec sa base principale à [[Portsmouth]], et continue d'exercer une influence majeure sur la scène internationale.
-
-###### Archives questions
-
-Dans quel corps de l'armée britannique au sein duquel il prit le commandement du HMS Wellington le roi [[Charles III]] s'est-il illustré ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

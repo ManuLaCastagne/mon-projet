@@ -36,7 +36,3 @@ Un fait étonnant concernant l'aigrette est que l'espèce [[Aigrette Garzette]] 
 La longeur de cet oiseau peut varier de 55 à 65 cm, et son envergure peut atteindre jusqu'à 106 cm, ce qui aide ses déplacements dans les imposants marais d'[[Afrique]], d'[[Europe]] et d'[[Asie]]. 
 
 En 1971, l'aigrette d'Amérique, connue sous le nom de [[Great Egret]], est devenue l'emblème officiel de la National Audubon Society, soulignant son importance dans les efforts mondiaux de conservation de la faune.
-
-###### Archives questions
-
-Dans le film animé de [[Disney]] "La Petite Sirène" sorti en [[1989]], quel type d'oiseau est [[Eurêka]], le personnage à vocation comique ? <!-- cm003 archivée 2026-11-23 -->

@@ -47,11 +47,3 @@ Couvrant aujourd'hui environ 423 hectares, elle a pourtant à son apogée au XII
 Un fait étonnant est sa possession du Major Oak, un chêne estimé à environ 1000 ans, qui est si grand qu'il nécessite des étais pour soutenir ses branches massives. 
 
 Ce site majestueux est protégé depuis 1969 grâce à sa désignation comme réserve naturelle, illustrant l'importance historique et écologique persistante de la forêt.
-
-###### Archives questions
-
-Quel site emblématique associé à la légende de [[Robin des Bois]], situé dans le [[comté de Nottinghamshire]], est devenu une attraction touristique au Royaume-Uni ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, connu pour son [[Major Oak]], accueillit-il au XIIe siècle les aventures d'un célèbre hors-la-loi fictif qui volait aux riches pour donner aux pauvres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel espace boisé, couvrant environ 423 hectares aujourd'hui, est devenu une réserve naturelle nationale reconnue depuis 2002 pour sa biodiversité et ses liens historiques avec des légendes médiévales ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

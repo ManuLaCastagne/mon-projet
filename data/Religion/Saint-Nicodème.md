@@ -41,7 +41,3 @@ Il est souvent reconnu pour son rôle de conseiller pieux au [[Sanhédrin]], mai
 En 325 après J.-C., l'[[Église catholique]] a officiellement reconnu [[Saint-Nicodème]] en tant que saint, une distinction qui lui a permis de se distinguer davantage dans l'histoire chrétienne.  
 
 Il est généralement célébré lors de la fête des [[Saintes-Maries-de-la-Mer]] chaque année le 3 août, mettant en lumière sa contribution exceptionnelle et son engagement envers sa foi.
-
-###### Archives questions
-
-Quel saint a été reconnu par l'[[Église catholique]] et l'[[Église orthodoxe]] pour sa participation au rituel de la préparation du corps du Christ selon l'[Évangile de Jean]], chapitre 19, raconté vers l'an [[33]] ? <!-- cm003 archivée 2026-11-23 -->

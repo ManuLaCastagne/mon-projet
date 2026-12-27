@@ -49,9 +49,3 @@ Connu pour sa voix unique et ses paroles poétiques, Dylan a remporté le [[Prix
 Un fait étonnant est que son album "Blood on the Tracks", souvent considéré comme l'un de ses meilleurs, a été enregistré à la fois à [[New York]] en 1974 et à [[Minneapolis]] en 1975, ce qui a permis de créer deux versions différentes de certaines chansons. 
 
 Enfin, on raconte qu'il a failli intégrer [[The Beatles]] en 1964 lors d'une rencontre mémorable à [[Londres]], mais a finalement continué à tracer son propre chemin distinctif dans l'histoire de la musique.
-
-###### Archives questions
-
-Qui a remporté le [[Prix Nobel de littérature]] en 2016, devenant ainsi le premier auteur-compositeur à recevoir cette prestigieuse distinction ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a popularisé l'harmonica, notamment lors de son concert électrifié au [[Newport Folk Festival]] en 1965 ? <!-- cm003 remplacée 2026-11-23 -->

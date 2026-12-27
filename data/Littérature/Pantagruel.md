@@ -50,9 +50,3 @@ Il est le fils de [[Gargantua]], un autre géant, et est connu pour son appétit
 Un fait étonnant concernant Pantagruel est qu'il aurait eu seize nourrices pour étancher sa faim phénoménale, un détail qui souligne l'exagération caractéristique du style rabelaisien.
 
 Le nom de Pantagruel est dérivé du mot grec "panthos" (toutes sortes de) et "gruel" (faim), illustrant parfaitement sa nature insatiable.
-
-###### Archives questions
-
-Quel personnage abondamment gourmand et assoiffé apparait dans le [[Tiers Livre]], le [[Quart Livre]] et le [[Cinquième Livre]] de [[François Rabelais]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage légendaire doit son nom à un mot évoquant en partie le mot "gargantua," formant une dyade célèbre avec son père, dans une série commencée par [[François Rabelais]] au XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

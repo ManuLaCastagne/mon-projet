@@ -54,13 +54,3 @@ Elle a obtenu le statut de ville en [[1880]] et est devenue rapidement un centre
 Fait étonnant : [[Liverpool]] est le foyer de la plus ancienne société chinoise d'[[Europe]], fondée en [[1866]], en raison de son rôle historique dans le commerce maritime mondial. 
 
 De plus, la ville est célèbre grâce à [[The Beatles]], qui ont contribué à faire de [[Liverpool]] une destination touristique majeure.
-
-###### Archives questions
-
-Dans quelle ville côtière d'[[Angleterre]] a été construit le premier [[transatlantique]] non militaire, le [[SS Great Eastern]], lancé en [[1858]] par l'ingénieur [[Isambard Kingdom Brunel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quelle ville du nord-ouest venait cette formation de rock féminin des années 60 appelée the [[Liverbirds]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville britannique le premier [[tunnel sous la rivière]] a-t-il été construit en [[1843]], ce qui en fait une prouesse d'ingénierie de son temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a accueilli le premier [[passage piétons zébré]] illuminé au monde, inauguré en [[1951]] ? <!-- cm003 remplacée 2026-11-23 -->

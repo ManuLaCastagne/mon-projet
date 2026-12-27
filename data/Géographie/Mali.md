@@ -62,9 +62,3 @@ Un fait étonnant est qu'en 1988, le [[Mali]] est devenu la première nation au 
 Étonnamment, la région de [[Timbuktu]], autrefois un centre d'érudition islamique, abritait au [[XIVe siècle]] des bibliothèques prospères, avec des manuscrits anciens encore préservés aujourd'hui.
 
 Question : Quel [[empire d']][[Afrique]] occidentale allant de l'[[Atlantique]] au [[Niger]] a été fondé au [[XIIIe]] par [[Soundiata Keita]] ?
-
-###### Archives questions
-
-Quelle nation d'[[Afrique]], indépendante depuis 1960, inclut la région historique du [[Sahel]] et partage des frontières avec sept autres pays tels que l'[[Algérie]] et la [[Sénégal]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, traversé par le [[fleuve Niger]], abrite la ville de [[Tombouctou]], qui a prospéré au XVe siècle en tant que centre d'enseignement islamique et de commerce ? <!-- cm003 remplacée 2026-11-23 -->

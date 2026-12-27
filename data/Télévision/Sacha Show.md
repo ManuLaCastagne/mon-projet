@@ -44,11 +44,3 @@ Ce programme de variétés est bien connu pour avoir accueilli des personnalité
 Un fait étonnant est que [[Sacha Show]] est l'une des rares émissions de l'époque à avoir invité de nombreux artistes anglo-saxons malgré le contexte linguistique, ce qui montre l'influence et l'ouverture culturelle de l'émission. 
 
 En [[1966]], l'émission a marqué un record en réalisant l'une de ses meilleures audiences avec plus de 10 millions de téléspectateurs, un chiffre exceptionnel pour la télévision française de cette période.
-
-###### Archives questions
-
-Quel show télévisé français est connu pour avoir accueilli des personnalités telles que [[Stevie Wonder]] et [[Julio Iglesias]] dans les années [[1980]]? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel programme de divertissement créé en [[1981]] par [[Sacha Distel]] a marqué la télévision française par ses invités internationaux et ses numéros musicaux? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission diffusée sur [[Antenne 2]] offrait un mélange de variétés, de comédie, et de performances artistiques entre [[1981]] et [[1982]]? <!-- cm003 archivée 2026-11-23 -->

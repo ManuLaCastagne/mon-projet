@@ -50,7 +50,3 @@ Née en 1921 à [[Wallace]], [[Idaho]], elle a été découverte par le rédacte
 Son rôle dans le film « [[Imitation of Life]] » de 1959 a été acclamé, solidifiant sa place parmi les grandes actrices de son époque et lui valant une nomination au [[Golden Globe]].
 
 Tout au long de sa carrière, [[Lana Turner]] a travaillé avec des réalisateurs de renom tels que [[Vincente Minnelli]] et [[Douglas Sirk]], et est devenue une figure emblématique de la période classique du cinéma américain.
-
-###### Archives questions
-
-Dans quel scandale de meurtre en 1958, quelle actrice amante de [[Johnny Stompanato]], a-t-il été poignardé par sa fille [[Cheryl Crane]] ? <!-- cm003 archivée 2026-11-23 -->

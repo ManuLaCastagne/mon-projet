@@ -44,7 +44,3 @@ Construit initialement en 1894, il a été le théâtre de nombreux événements
 Après la réunification allemande, il a été rénové par l'architecte britannique [[Norman Foster]] et a rouvert en 1999 avec une célèbre coupole en verre symbolisant la transparence politique. 
 
 Fait étonnant : le bâtiment du [[Reichstag]] accueille le plus haut drapeau national d'Allemagne, hissant ses couleurs à une altitude de 55,5 mètres au-dessus du sol, un détail souvent méconnu du grand public.
-
-###### Archives questions
-
-Quel lieu a été le témoin de la signature en 1999 du statut de [[Berlin]] en tant que capitale politique de l'[[Allemagne]] réunifiée ? <!-- cm003 archivée 2026-11-23 -->

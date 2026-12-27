@@ -44,11 +44,3 @@ Quel réalisateur est l'un des cofondateurs du [[Dogme95]], mouvement d'avant-ga
 ###### Description
 
 [[Lars von Trier]] est un réalisateur danois reconnu pour son style audacieux et souvent provocateur. Né en 1956, il s'est fait connaître avec son film acclamé "[[Breaking the Waves]]" en 1996, qui a remporté le [[Grand Prix du Festival de Cannes]]. En 1995, il a cofondé le mouvement [[Dogme 95]] avec [[Thomas Vinterberg]], prônant un cinéma plus pur et centré sur l'histoire et les performances des acteurs. Son œuvre, incluant des films marquants comme "[[Dancer in the Dark]]" (2000) et "[[Melancholia]]" (2011), est caractérisée par une exploration des émotions humaines profondes et complexes.
-
-###### Archives questions
-
-Quel cinéaste a avoué célébrer ses phobies en les intégrant dans ses films, notamment la peur de voler, ce qui l'empêche fréquemment d'assister à des festivals en dehors de [[Danemark]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur danois controversé a été interdit du [[Festival de Cannes]] en 2011 après avoir fait des commentaires polémiques lors de la conférence de presse de son film [[Melancholia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le co-fondateur du mouvement cinématographique [[Dogme 95]], qui a cherché à créer un cinéma plus pur et moins commercial, en établissant un ensemble de dix règles appelées le "Vœu de chasteté" ? <!-- cm003 remplacée 2026-11-23 -->

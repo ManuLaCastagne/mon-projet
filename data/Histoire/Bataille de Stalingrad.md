@@ -43,11 +43,3 @@ Cette bataille a opposé les forces de l'[[Allemagne nazie]] et de l'[[Union sov
 Fait étonnant, moins connu : en préparation à l'offensive, environ 40 000 femmes ont travaillé comme ouvrières pour renforcer les défenses de Stalingrad, un déploiement sans précédent qui montre l'engagement total de la population soviétique. 
 
 La défaite des forces allemandes à Stalingrad le 2 février 1943 a fragilisé le front de l'Est pour [[Hitler]], ouvrant la voie aux contre-offensives soviétiques ultérieures.
-
-###### Archives questions
-
-Quel événement de la [[Seconde Guerre mondiale]] commencé en 1942 est souvent considéré comme le tournant de la guerre en Europe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle bataille a duré de juillet 1942 à février 1943 et est célèbre pour son intense combat urbain entre les forces de l'[[Axe (Seconde Guerre mondiale)]] et l'[[Union soviétique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel conflit, se déroulant de 1942 à 1943, a été l'une des batailles les plus sanglantes de l'histoire et a résulté en une défaite majeure pour les forces nazies lors de l'[[Opération Barbarossa]] ? <!-- cm003 remplacée 2026-11-23 -->

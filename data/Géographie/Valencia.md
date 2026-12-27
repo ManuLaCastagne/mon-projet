@@ -41,11 +41,3 @@ Fondée en 138 avant J.-C. par les Romains, elle est une ville au patrimoine his
 Un fait peu connu est que [[Valencia]] abrite l'un des plus vieux marchés d'Europe en fonctionnement continu, le [[Mercado Central]], inauguré en 1928. 
 
 De plus, c'est la ville de naissance du célèbre physicien et scientifique [[Santiago Ramón y Cajal]], qui reçut le prix Nobel de physiologie ou de médecine en 1906 pour ses travaux sur la structure du système nerveux.
-
-###### Archives questions
-
-Dans quelle ville d'Espagne se trouve la célèbre [[Cité des Arts et des Sciences]], un complexe architectural emblématique conçu par l'architecte [[Santiago Calatrava]], inauguré en [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est connue pour ses [[Fallas]], un festival annuel qui se tient chaque mois de mars et qui a été inscrit au patrimoine culturel immatériel de l'humanité par l'[[UNESCO]] en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville côtière espagnole est souvent considérée comme le berceau de la [[paella]], un plat traditionnel de la région de [[Valence]], datant du [[XVIIIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -44,11 +44,3 @@ Né en [[1920]], il a joué un rôle prépondérant dans la stratégie politique
 Fait étonnant, [[Georges Marchais]] a suscité la controverse après la révélation de son travail en [[Allemagne]] durant la guerre, dans une usine d'aviation à [[Augsbourg]], ce qui lui a valu des attaques politiques de la part de ses adversaires. 
 
 Son retour en grâce et sa longévité politique demeurent remarquables, faisant de lui un acteur central de la vie politique française du XXe siècle.
-
-###### Archives questions
-
-Quel secrétaire général emblématique du [[Parti communiste français]] a déclaré en 1980 : "Il vaut mieux être chômeur ici qu'ouvrier là-bas" à propos des travailleurs immigrés ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme politique notoirement connu pour son franc-parler a été la cible d'une imitation célèbre de [[Thierry Le Luron]] en 1980 reprenant sa phrase "Taisez-vous, [[Elkabbach]] !" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel leader politique a marqué l'histoire du [[PCF]] de 1970 à 1994 en tant que secrétaire général et a été candidat à l'élection présidentielle de [[1981]] ? <!-- cm003 remplacée 2026-11-23 -->

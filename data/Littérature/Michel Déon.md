@@ -52,11 +52,3 @@ Quel écrivain, mort à [[Galway]] en 2016, reçoit le [[grand prix du roman de 
 Un fait peu connu est qu'il a été un temps surnommé le <<dernier des [[Hussards]]>>, ce qui souligne son appartenance au mouvement littéraire des [[Hussards]], à contre-courant des idées existentialistes de l'après-guerre. 
 
 Michel Déon est également reconnu pour son engagement dans l'édition et la littérature francophone, et son livre "Un taxi mauve" a reçu le [[Grand Prix du roman de l'Académie française]] en 1973.
-
-###### Archives questions
-
-Quel écrivain, né en 1919 à [[Paris]], est célèbre pour son roman « [[Les Poneys sauvages]] » publié en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de romans, dont « [[Un taxi mauve]] » a remporté le prix [[Interallié]] en 1973, a vécu une grande partie de sa vie en [[Irlande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain est associé au mouvement des Hussards, auteur des "Poneys sauvages", et auteur du roman "Un taxi mauve" adapté au cinéma par [[Yves Boisset]] ? <!-- cm003 remplacée 2026-11-23 -->

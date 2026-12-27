@@ -42,7 +42,3 @@ Quel personnage légendaire, élève du philosophe [[Pythagore]], est connu pour
 Milon était aussi réputé pour sa légendaire force physique, illustrée par le récit où il aurait porté un taureau sur ses épaules à travers le stade d'[[Olympie]].
 
 Un fait étonnant concernant [[Milon]] est sa méthode d'entraînement basée sur la progression progressive de la charge : il aurait soulevé un veau chaque jour, jusqu'à ce qu'il devienne un taureau adulte, illustrant ainsi la pratique de la surcharge progressive avant l'heure.
-
-###### Archives questions
-
-Quel ancien athlète grec est célèbre pour avoir porté un taureau sur le dos chaque jour pour entraîner sa force, une légende remontant au [[VIe siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

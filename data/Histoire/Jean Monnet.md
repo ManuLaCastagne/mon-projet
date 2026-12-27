@@ -46,9 +46,3 @@ Avant de s'engager pleinement sur la voie de l'intégration européenne, [[Monne
 Un fait étonnant à son sujet est qu'il n'a jamais détenu de mandat électif; malgré cela, l'influence de ses idées a été immense dans l'Europe d'après-guerre. 
 
 En [[1953]], lors d'une cérémonie tenue aux États-Unis, [[Jean Monnet]] est devenu le premier Européen à recevoir la Médaille de la Liberté avec [[Palme d'or|palme d'or]], une distinction honorifique américaine rare.
-
-###### Archives questions
-
-Dans les années [[1920]], quelle personnalité a joué un rôle clé dans la création et la distribution de [[l'Armagnac]] en Angleterre pour améliorer les échanges commerciaux ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-En [[1945]], qui fut nommé conseiller spécial auprès du [[gouvernement français]] pour planifier le relèvement économique d'après-guerre, menant indirectement à la création de la CECA ? <!-- cm003 remplacée 2026-11-23 -->

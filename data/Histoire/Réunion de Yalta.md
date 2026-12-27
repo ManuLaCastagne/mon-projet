@@ -43,9 +43,3 @@ Cette conférence, qui s'est déroulée à [[Yalta]] en [[Crimée]], avait pour 
 Un fait étonnant est que [[Joseph Staline]] a insisté pour accueillir cette réunion en [[Union soviétique]] pour des raisons de sécurité personnelle et parce qu’il ne souhaitait pas trop voyager, ce qui a donné à l'URSS un avantage diplomatique.  
 
 La conférence a également abouti à l'accord sur l'organisation des Nations Unies, dont la création officielle a eu lieu le 24 octobre [[1945]], marquant ainsi un tournant majeur dans l'histoire mondiale.
-
-###### Archives questions
-
-Quelle réunion diplomatique s'est tenue pour établir un plan concernant le sort de l'[[Allemagne]] et la formation des [[Nations unies]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle conférence a marqué l'une des dernières rencontres importantes des [[Alliés]] avant la fin de la [[Seconde Guerre mondiale]], se déroulant en [[Crimée]] en 1945 ? <!-- cm003 remplacée 2026-11-23 -->

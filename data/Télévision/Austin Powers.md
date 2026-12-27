@@ -43,9 +43,3 @@ La série de films "[[Austin Powers]]", créée par [[Mike Myers]], a débuté e
 Un fait étonnant est que le troisième film, "Austin Powers in [[Goldmember]]", sorti en 2002, est resté au sommet du box-office américain pendant deux semaines consécutives, une performance rare pour une parodie comique. 
 
 Le personnage principal, joué par [[Mike Myers]], est célèbre pour ses répliques cultes et son style vestimentaire extravagant, devenant une icône des comédies des années 1990 et 2000.
-
-###### Archives questions
-
-Dans quel univers cinématographique trouve-t-on un mini-clone du super-vilain, connu sous le nom de [[Mini-Moi]], ainsi que des personnages tels que [[Foxy Cleopatra]] et [[Docteur Denfer]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage iconique porte souvent un costume bleu, arbore une dentition peu flatteuse et utilise des gadgets farfelus tout en parodiant un célèbre agent secret ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

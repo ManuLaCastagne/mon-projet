@@ -67,9 +67,3 @@ Le scénario a été co-écrit par [[Dan Aykroyd]], qui est originaire d'[[Ottaw
 Fait étonnant, le thème musical du film interprété par Ray Parker Jr. a atteint la première place du Billboard Hot 100 pendant trois semaines consécutives en [[1984]], et a même valu à Parker une nomination pour l'[[Oscar]] de la meilleure chanson originale. 
 
 "Ghostbusters" a également été un succès commercial, rapportant environ 295 millions de dollars dans le monde, ce qui en a fait l'un des films les plus rentables des années 1980.
-
-###### Archives questions
-
-Quel film culte a donné naissance à une chanson de [[Ray Parker Junior]] qui a été numéro un des charts en [[1984]] ? <!-- fusion 2026-12-22 : reprise de « Ghostbusters », écartée à la main -->
-
-Dans quel film une scène célèbre met en scène un membre du groupe réduisant un bibliothécaire à l'hystérie après l'invasion de l'[[Bibliothèque publique de New York]] par un fantôme au début du film ? <!-- cm003 archivée 2026-11-23 -->

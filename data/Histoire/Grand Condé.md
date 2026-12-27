@@ -36,7 +36,3 @@ Quel noble et cousin du roi de France remporta la célèbre [[Bataille de Rocroi
 [[Louis II de Bourbon-Condé]], dit le "Grand Condé", est qu'il a remporté la célèbre bataille de Rocroi en 1643 à seulement 22 ans, ce qui a marqué un tournant décisif contre les forces espagnoles.
 
 Le [[Château de Chantilly]], qui a été la résidence principale des [[Princes de Condé]], abrite aujourd'hui le Musée Condé, connu pour sa précieuse collection de manuscrits médiévaux et ses œuvres d'art.
-
-###### Archives questions
-
-Quel titre fut porté par [[Louis II de Bourbon]], célèbre chef militaire huguenot de la [[Guerre de Trente Ans]], qui participa à la victoire de [[Rocroi]] en [[1643]] ? <!-- cm003 remplacée 2026-11-23 -->

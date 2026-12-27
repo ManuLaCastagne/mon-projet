@@ -48,9 +48,3 @@ Il a débuté sa carrière professionnelle avec le club de Bourgoin-Jallieu en 1
 Un fait étonnant sur [[Sébastien Chabal]] est qu'il détient le record du plaquage le plus rapide, mesuré à 1.15 seconde, contre l'équipe des [[All Blacks]] en 2007. 
 
 Après sa retraite sportive, il a également participé à plusieurs jeux télévisés et s'est illustré par son humour et sa personnalité en dehors du terrain.
-
-###### Archives questions
-
-Quel joueur célèbre a marqué les esprits lors de la Coupe du monde de [[rugby]] 2007 en [[France]] grâce à ses performances impressionnantes, notamment lors de la victoire de [[l'équipe de France]] contre les [[All Blacks]] en quart de finale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien sportif professionnel, après sa carrière de rugby, a fait ses débuts au cinéma français en jouant dans le film "[[Le Fils à Jo]]" sorti en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->

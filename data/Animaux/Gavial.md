@@ -38,9 +38,3 @@ Il est facilement reconnaissable à son long museau mince, adapté pour attraper
 Un fait étonnant sur le [[Gavial]] est qu’il a été inscrit comme espèce en danger critique d'extinction par l'UICN depuis [[2007]], ce qui en fait l'une des espèces de crocodiliens les plus menacées au monde. 
 
 En termes de records, le [[Gavial]] est également connu pour ses mensurations impressionnantes, pouvant atteindre jusqu'à 6 mètres de long, ce qui en fait l'un des plus grands crocodiliens au monde.
-
-###### Archives questions
-
-Quel animal, connu pour sa capacité à survivre dans des environnements d'eau douce depuis des millions d'années, avait son nombre d'individus sauvage estimé à moins de 250 individus en [[2006]] selon le [[World Wildlife Fund]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel reptile aquatique, qui a un nez en forme de bulbe, est principalement trouvé dans les rivières du [[sous-continent indien]] et est l’unique membre survivant de la famille des [[Gavialidae]] ? <!-- cm003 remplacée 2026-11-23 -->

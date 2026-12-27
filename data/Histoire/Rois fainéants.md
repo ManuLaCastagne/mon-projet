@@ -43,7 +43,3 @@ Le terme "fainéants" ne désigne pas leur paresse, mais plutôt leur rôle pass
 Un fait étonnant est que le dernier roi mérovingien, [[Childéric III]], fut déposé et ensuite tonsuré, menant une vie monastique pour éviter qu'il ne puisse revendiquer le trône, un stratagème politique peu connu mais significatif pour cette époque.
 
 Entre 629 et 639, [[Dagobert Iᵉʳ]] fut le dernier roi à régner activement avec autorité sur l'ensemble des Francs, marquant la fin d'une ère de pouvoir royal avant que les rois fainéants ne dominent la scène.
-
-###### Archives questions
-
-Comment appelait-on les souverains mérovingiens, à partir du règne de [[Dagobert Ier]] (629-639), dont l'autorité et l'influence se sont considérablement réduites, laissant le contrôle effectif du royaume aux nobles et aux maires du palais ? <!-- cm003 remplacée 2026-11-23 -->

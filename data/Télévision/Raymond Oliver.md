@@ -47,11 +47,3 @@ Fait étonnant, il est également le premier chef cuisinier à avoir reçu trois
 En plus de son succès télévisuel et culinaire, [[Raymond Oliver]] a été un véritable pionnier en offrant des cours de cuisine à la télévision, rendant ainsi l'art culinaire accessible à un public plus large. 
 
 Il est décédé en 1990, mais reste une figure emblématique de la gastronomie française et un pionnier des émissions culinaires à la télévision.
-
-###### Archives questions
-
-Quel chef français était connu pour sa collaboration avec [[Catherine Langeais]] dans une émission culinaire télévisée dans les années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef cuisinier célèbre a co-animé l'émission [[Télévision de Lucien Jeunesse]] en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu la première star cuisinier à apparaître régulièrement à la télévision française avec l'émission [[Art et Magie de la Cuisine]] en 1954 ? <!-- cm003 remplacée 2026-11-23 -->

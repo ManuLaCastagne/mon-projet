@@ -50,9 +50,3 @@ En 2020, elle a remporté le [[César de la meilleure actrice]] pour son interpr
 Elle est également apparue dans des films marquants tels que "[[Ava]]" en 2017, réalisé par [[Léa Mysius]], et "[[Nos batailles]]" en 2018, réalisé par [[Guillaume Senez]]. 
 
 En plus de son succès au cinéma, [[Laure Calamy]] a su s'imposer comme une figure incontournable de la scène artistique française au cours des années 2010 et 2020.
-
-###### Archives questions
-
-Dans [[Antoinette dans les Cévennes]], film de [[Caroline Vignal]] de 2020, qui joue le rôle principal ce qui lui a valu le [[César de la Meilleure Actrice]] en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans [[Dix pour cent]], diffusé entre 2015 et 2020, qui joue le rôle de [[Noémie Leclerc]], une assistante maladroite et attachante ? <!-- cm003 remplacée 2026-11-23 -->

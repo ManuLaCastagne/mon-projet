@@ -41,9 +41,3 @@ Chez les dames, c'est [[Mary Pierce]], née à [[Montréal]], qui a remporté un
 Un fait étonnant de cette édition est que [[Gustavo Kuerten]] est devenu le premier joueur à remporter le titre en simple après avoir sauvé une balle de match, fait survenu durant son match en huitièmes de finale contre [[Michael Russell]]. 
 
 Roland-Garros 2000 fut également mémorable pour le jeune [[Roger Federer]], alors âgé de 18 ans, qui a atteint pour la première fois les huitièmes de finale d'un tournoi du Grand Chelem.
-
-###### Archives questions
-
-Quel tournoi a vu [[Dominique van Roost]] atteindre les demi-finales pour la première fois dans l’histoire du [[Grand Chelem]] en [[2000]] ? <!-- cm003 archivée 2026-11-23 -->
-
-À quel événement [[Gustavo Kuerten]] a-t-il gagné son deuxième hommage après sa victoire précédente en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->

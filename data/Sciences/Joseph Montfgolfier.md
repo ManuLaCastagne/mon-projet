@@ -41,9 +41,3 @@ Un fait peu connu est que Joseph avait initialement envisagé d'utiliser des bal
 En 1783, leur premier vol public à Paris a transporté des animaux tels qu'un canard, un coq et un mouton, marquant l'un des premiers essais de vol habité, bien que par des animaux. 
 
 [[Joseph Montgolfier]] reste une figure centrale de l'aéronautique et a laissé un héritage durable dans les sciences avec sa contribution novatrice au vol aérien.
-
-###### Archives questions
-
-Qui, en [[1783]], a réalisé avec son frère [[Étienne Montgolfier]] le premier vol public captif de leur invention, une montgolfière, à [[Annonay]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la fratrie célèbre des [[Montgolfier]] a développé le ballon à air chaud tout en étant inspiré par l'observation de la fumée dans la cheminée de sa maison ? <!-- cm003 archivée 2026-11-23 -->

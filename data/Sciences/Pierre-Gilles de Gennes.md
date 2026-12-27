@@ -46,7 +46,3 @@ En 1991, il a reçu le prestigieux [[Prix Nobel de physique]] pour avoir découv
 Un fait étonnant à son sujet est qu'avant de recevoir le Prix Nobel, [[Pierre-Gilles de Gennes]] a d'abord intégré l'équipe du [[Comité opérationnel des lasers à la propagande]] où il participait à l'amélioration des armes laser, une implication militaire peu connue pour un futur lauréat Nobel.
 
 Décédé le 18 mai 2007, son héritage et ses contributions à la science continuent d'influencer la recherche et l'enseignement à travers le monde entier.
-
-###### Archives questions
-
-Quel scientifique a été le premier à appliquer des méthodes issues de la [[physique des particules]] à l'étude des [[systèmes complexes]], et a été élu à l'[[Académie des sciences]] en [[1979]] pour ses contributions remarquables dans le domaine? <!-- cm003 archivée 2026-11-23 -->

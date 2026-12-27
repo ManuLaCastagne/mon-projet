@@ -45,9 +45,3 @@ C'est un endroit prisé pour ses paysages volcaniques et ses vastes forêts, par
 Un fait étonnant : la [[Haute-Loire]] est traversée par le fleuve [[Loire]], qui prend sa source au mont [[Gerbier-de-Jonc]] dans le département voisin de l'[[Ardèche]], mais c'est près du village de [[Sainte-Eulalie]] en [[Haute-Loire]] que l'on trouve la célèbre source géographique de la [[Loire]], la plus longue source d'un fleuve en France. 
 
 Enfin, le département est aussi connu pour le [[Testament de Vercingétorix]], rédigé après sa défaite en -52 avant J.-C., qui aurait été signé dans la grotte de [[Chauveroche]] près de [[Fix-Saint-Geneys]], attisant curiosité et débats parmi les spécialistes.
-
-###### Archives questions
-
-Quel département a été créé en 1790, lors de la Révolution française, et est réputé pour la richesse de son patrimoine naturel, notamment son Parc naturel régional des [[Monts d'Ardèche]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français se trouve la ville de [[Le Puy-en-Velay]], célèbre pour être l'un des points de départ historiques du Chemin de [[Saint-Jacques-de-Compostelle]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,11 +49,3 @@ Cette grotte abrite certaines des plus anciennes peintures rupestres connues, da
 Un fait étonnant est que les dessins de la [[Grotte Chauvet]] comprennent des représentations révolutionnaires de mouvements, comme le doublage des jambes de certains animaux pour créer un effet de vitesse, une technique peu commune pour l'époque. 
 
 Inscrite au patrimoine mondial de l'[[UNESCO]] en 2014, elle témoigne de la remarquable créativité artistique des hommes du Paléolithique.
-
-###### Archives questions
-
-Quel site paléolithique français, découvert en 1994, est réputé pour abriter certaines des plus anciennes peintures rupestres connues à ce jour ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu situé dans le département de l'Ardèche est classé au [[Patrimoine mondial de l'UNESCO]] depuis 2014 en raison de la richesse et de la conservation exceptionnelle de ses œuvres d'art préhistoriques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle cavité préhistorique contient des représentations d'animaux datant de plus de [[36 000]] ans, faisant d'elle l'un des plus impressionnants témoignages de l'art aurignacien ? <!-- cm003 remplacée 2026-11-23 -->

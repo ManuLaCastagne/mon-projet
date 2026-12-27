@@ -51,11 +51,3 @@ Né le 23 avril 1943 à Paris, Hervé Villechaize a également travaillé avec l
 Avant de déménager à New York en 1964 pour poursuivre sa carrière d'acteur, il a étudié à la célèbre [[École des Beaux-Arts]] de Paris. 
 
 Malgré sa petite stature due à un handicap médical, Hervé Villechaize est devenu une icône grâce à son talent unique et son charisme distinctif.
-
-###### Archives questions
-
-Dans quelle série télévisée de 1978, Hervé Villechaize joue-t-il le rôle de [[Tattoo]], l'assistant de [[Mr. Roarke]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de la série de [[James Bond]] de 1974, Hervé Villechaize incarne-t-il le personnage de [[Nick Nack]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel épisode spécial de [[Saturday Night Live]], diffusé en 1983, Hervé Villechaize joue-t-il un sketch humoristique avec le fameux personnage [[Mr. Rogers]] ? <!-- cm003 remplacée 2026-11-23 -->

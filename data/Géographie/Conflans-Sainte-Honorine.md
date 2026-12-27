@@ -46,9 +46,3 @@ Traversée par les rivières [[Oise]] et [[Seine]], elle est connue comme la "ca
 Un fait étonnant est que [[Conflans-Sainte-Honorine]] abrite l'église [[Saint-Maclou]], construite au début du XIIe siècle, qui possède l'une des plus anciennes cloches de France, datée de 1333. 
 
 La ville a également été le lieu de décès de [[Henri Carrel]] en 1938, un pionnier de l'aviation qui a contribué au développement des hydravions en France.
-
-###### Archives questions
-
-Quelle ville des [[Yvelines]], connue pour sa fête annuelle de la [[Batellerie]] depuis [[Mutinerie de Potemkine]], est célèbre pour son patrimoine fluvial ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu de résidence de l'artiste [[Claude Monet]] en 1868 est aujourd'hui une commune reconnue pour son importance dans le transport fluvial ? <!-- cm003 archivée 2026-11-23 -->

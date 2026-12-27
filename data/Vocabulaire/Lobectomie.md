@@ -34,7 +34,3 @@ Elle est souvent réalisée pour traiter des conditions médicales telles que le
 Un exemple célèbre de lobectomie cérébrale est celui de [[H.M.]] (Henry Molaison), dont la mémoire à court terme fut gravement affectée après l'opération, conduisant à d'importants progrès dans la recherche neuroscientifique. 
 
 En cancérologie pulmonaire, cette opération s'avère souvent cruciale pour enlever les tumeurs afin d'améliorer le pronostic du patient, comme l'ont souligné les recherches menées par des institutions de renom telles que l'[[Institut Gustave Roussy]].
-
-###### Archives questions
-
-Comment appelle-t-on l'intervention chirurgicale effectuée, notamment par le célèbre chirurgien [[Pierre-Emile Lauriat]], lors de la première opération réussie de ce type sur un patient atteint d'un [[kyste hydatique]] du poumon en 1939 ? <!-- cm003 archivée 2026-11-23 -->

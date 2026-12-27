@@ -32,9 +32,3 @@ Dans l'histoire du Maghreb, les *Zaouïas* ont joué un rôle crucial en tant qu
 Une célèbre [[Zaouïa]] est celle de [[Sidi Bou Said]], située en Tunisie, qui attire de nombreux visiteurs en quête de spiritualité et de beauté architecturale. 
 
 En Algérie, la [[Zaouïa de Tidjania]] est particulièrement influente, car elle est le siège de l'une des plus grandes confréries soufies, fondée par [[Ahmed al-Tijani]] au XVIIIe siècle.
-
-###### Archives questions
-
-Comment appelle-t-on les structures qui ont joué un rôle important dans la préservation et la transmission des savoirs islamiques traditionnels, notamment dans les régions du Maghreb et de l'Afrique de l'Ouest ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel mot désigne une institution religieuse islamique qui servait souvent de centre social, culturel et éducatif dans les sociétés musulmanes, célèbre dans l'histoire pour ses rôles éducatifs et spirituels ? <!-- cm003 archivée 2026-11-23 -->

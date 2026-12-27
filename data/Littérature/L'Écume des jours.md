@@ -50,9 +50,3 @@ Parmi les personnages centraux, [[Colin]], l'inventeur du fameux "pianocktail", 
 Un fait étonnant est que le livre a d'abord reçu un accueil tiède et n'a véritablement gagné en popularité qu'après la mort de Vian en 1959, atteignant ainsi un pic de notoriété à partir des années 1960. 
 
 En 2013, une adaptation cinématographique réalisée par [[Michel Gondry]] a vu le jour, contribuant à rendre l'œuvre accessible à un public plus large.
-
-###### Archives questions
-
-Quel ouvrage rend célèbre la citation « La seule chose qui m'intéresse, c'est le passage de l'intérieur à l'extérieur. », expliquant le thème de l'absurde par [[Jean-Paul Sartre]] dans une préface ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel récit inclut un personnage nommé [[Chick]], obsédé par l'écrivain [[Jean-Sol Partre]], et vivant dans un univers où des objets quotidiens prennent vie ? <!-- cm003 remplacée 2026-11-23 -->

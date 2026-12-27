@@ -46,7 +46,3 @@ Considéré comme l'un des plus grands joueurs de basket-ball de tous les temps,
 Un fait étonnant à son sujet est qu'il a été intronisé au [[Naismith Memorial Basketball Hall of Fame]] à deux reprises, en 2009 pour sa carrière de joueur et en 2010 pour sa contribution au [[Dream Team]] des [[Jeux olympiques]] de 1992. 
 
 Il détient également le record du plus grand nombre de titres de meilleur marqueur de la [[NBA]] avec 10 distinctions.
-
-###### Archives questions
-
-Quel athlète a quitté la [[NBA]] pour tenter une carrière dans le [[baseball]] en [[1994]] avant de revenir au basketball en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

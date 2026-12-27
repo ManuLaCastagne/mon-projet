@@ -44,7 +44,3 @@ Quel duc, fils de [[Philippe le Hardi]], a gagné son surnom pour son courage lo
 Fait étonnant, peu connu, [[Jean sans Peur]] est également reconnu pour son intérêt pour les sciences occultes et aurait invité des astrologues et alchimistes à sa cour, espérant obtenir un avantage mystique dans ses ambitions politiques. 
 
 Son règne abrupt se termine lorsque [[Jean sans Peur]] est assassiné en 1419 lors d'une réunion de paix supposée avec le [[dauphin Charles]], le futur [[Charles VII]], sur le pont de [[Montereau]], ajoutant une fin dramatique à sa vie déjà tumultueuse.
-
-###### Archives questions
-
-Quel membre de la famille des [[Valois-Bourgogne]], né en [[1371]], est connu pour avoir commandé des troupes lors de la guerre des [[Armagnacs]] et [[Bourguignons]] contre les [[Armagnacs]] ? <!-- cm003 remplacée 2026-11-23 -->

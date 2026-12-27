@@ -46,7 +46,3 @@ Avant de connaître la gloire, il a exercé le métier de charpentier, et c'est 
 Fait étonnant, [[Harrison Ford]] est également pilote d'avion et a survécu à plusieurs accidents aériens, dont un en 2015 où il a dû effectuer un atterrissage d'urgence sur un terrain de golf en Californie. 
 
 En 1997, il a été élu "homme vivant le plus sexy" par le magazine [[People]], ajoutant à son statut de figure incontournable du cinéma international.
-
-###### Archives questions
-
-Quel acteur a été révélé par le film [[American Graffiti]] de [[George Lucas]], sorti en 1973 ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,11 +43,3 @@ Dans quel film de 1997 cinq trentenaires en délicatesse sentimentale partent-il
 ###### Description
 
 Le film [[Les Randonneurs]], réalisé par [[Philippe Harel]] en 1997, est une comédie française qui suit les aventures rocambolesques d'un groupe d'amis partant en randonnée en [[Corse]]. Le casting inclut des acteurs notables tels que [[Vincent Elbaz]], [[Karin Viard]], [[Géraldine Pailhas]], [[Mathilde Seigner]] et [[Benoît Poelvoorde]], qui jouent des personnages aussi divers qu'attachants. Le film a été suffisamment populaire pour engendrer une suite, [[Les Randonneurs à Saint-Tropez]], sortie en 2008, conservant une partie de la distribution originale. Avec un ton humoristique et des paysages pittoresques, [[Les Randonneurs]] a su captiver un large public et reste un film emblématique du genre en France.
-
-###### Archives questions
-
-Dans quel film des années 90 peut-on voir une bande d'amis interprétés par [[Benoît Poelvoorde]], [[Karin Viard]] et [[Vincent Elbaz]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé en 1997 par [[Philippe Harel]] a contribué à lancer la carrière de l'actrice [[Karin Viard]] dans le cinéma français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage français traite des péripéties d'un groupe d'amis partis en vacances pour une randonnée en [[Corse]] et est sorti en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ Cet attribut est une caractéristique importante chez de nombreux animaux comple
 L'évolution du coelome a permis à ces organismes de développer des systèmes organiques plus sophistiqués et d'acquérir une plus grande motilité. 
 
 Des chercheurs tels que [[Thomas Henry Huxley]], souvent surnommé le "bouledogue de Darwin", ont contribué à la compréhension de l'évolution et de la classification des coelomates.
-
-###### Archives questions
-
-Quel est le nom du groupe auquel appartiennent des organismes comme les [[mollusques]], les [[annélides]] et les [[cordés]] en raison de leur structure corporelle ? <!-- cm003 archivée 2026-11-23 -->

@@ -36,9 +36,3 @@ Une espèce bien connue est le [[hanneton commun]], qui a pour nom scientifique 
 Un fait étonnant à propos des [[hanneton]]s est leur cycle de vie assez long pour les insectes : les larves peuvent passer jusqu'à quatre ans sous terre avant de se métamorphoser en adultes prêts à voler. 
 
 En [[2008]], une étude a révélé que ces insectes pouvaient voir en couleurs, une capacité rare chez les insectes nocturnes, permettant aux [[hanneton]]s d'identifier les fleurs qu'ils pollinisent fréquemment.
-
-###### Archives questions
-
-Quel insecte, dont les larves s'attaquent aux racines des plantes, a été massivement exterminé en France à partir de [[1945]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte a été étudié par le naturaliste [[Jean-Henri Fabre]] pour son comportement fascinant lors de son émergence de [[terre]] ? <!-- cm003 archivée 2026-11-23 -->

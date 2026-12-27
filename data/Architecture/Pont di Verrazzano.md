@@ -37,13 +37,3 @@ Conçu par l’ingénieur suisse [[Othmar Ammann]], il a été le pont suspendu 
 Un fait étonnant est que la courbure de la Terre est si perceptible à cet endroit que les deux tours du pont sont éloignées de 41 millimètres plus en haut qu’à leur base. 
 
 Le pont tire son nom de l'explorateur florentin [[Giovanni da Verrazzano]], bien que le nom ait été mal orthographié avec un seul "z" lors de son inauguration, erreur qui a été corrigée officiellement en 2018.
-
-###### Archives questions
-
-Quel édifice, portant le nom de l'explorateur [[Giovanni da Verrazzano]], est devenu un emblème de [[l'architecture américaine]] du XXe siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pont, ouvert en 1964, relie les arrondissements de [[Brooklyn]] et [[Staten Island]] à [[New York City]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pont suspendu devant son nom à un navigateur italien relie Brooklyn à Staten Island, est le plus long de la ville de New York avec ses 4 kilomètres ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel ouvrage, à son inauguration, était le plus long pont suspendu au monde avec une portée principale de [[1 298 mètres]] ? <!-- cm003 archivée 2026-11-23 -->

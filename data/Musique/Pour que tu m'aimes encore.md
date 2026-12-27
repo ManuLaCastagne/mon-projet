@@ -45,9 +45,3 @@ Quel premier extrait de l'album ''[[D'eux]]'' de [[Céline Dion]] est sorti le 1
 Un fait étonnant est que cette chanson a été la première à permettre à [[Céline Dion]] d'atteindre la première place du Top 50 en France, et elle y est restée pendant douze semaines consécutives, un record pour l'année 1995. 
 
 En plus d'être un succès commercial, "Pour que tu m'aimes encore" a remporté de nombreux prix, consolidant ainsi la collaboration fructueuse et amicale entre [[Céline Dion]] et [[Jean-Jacques Goldman]].
-
-###### Archives questions
-
-Quel titre a marqué le retour de [[Céline Dion]] sur la scène musicale francophone après plusieurs albums en anglais en 1995 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson a remporté le prix de la chanson francophone de l'année aux [[NRJ Music Awards]] 1996 ? <!-- cm003 remplacée 2026-11-23 -->

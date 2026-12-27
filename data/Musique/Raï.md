@@ -45,11 +45,3 @@ Un des figures emblématiques du Raï, [[Cheb Khaled]], a connu un succès inter
 Fait étonnant, la [[première femme]] à percer dans ce genre musical était [[Chaba Fadela]], qui a sorti un album avec son mari en 1979, faisant d'elle une pionnière du Raï moderne avec son titre "Ana Ma H'lali Ennoum". 
 
 En 2004, le World Music Award a attribué à [[Cheb Mami]] le prix du meilleur artiste du monde arabe, soulignant ainsi l'influence mondiale de ce style musical.
-
-###### Archives questions
-
-En quelle année l'album «[[1, 2, 3 Soleils]]» est-il enregistré à [[Bercy]] par les légendes du [[Raï]] [[Khaled]], [[Faudel]] et [[Rachid Taha]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre musical enraciné dans les années 1920 à [[Oran]], en [[Algérie]], mêle influences [[arabes]], [[berbères]] et [[françaises]], gagnant en popularité grâce à des artistes comme [[Cheb Khaled]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre chanteur de [[Raï]], surnommé « le roi du Raï », a remporté un [[Victoire de la musique]] en 1995 pour la chanson « [[Aïcha]] » ? <!-- cm003 remplacée 2026-11-23 -->

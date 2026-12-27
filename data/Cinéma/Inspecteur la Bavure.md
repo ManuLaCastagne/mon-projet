@@ -44,9 +44,3 @@ Dans quel film de 1980 [[Dominique Lavanant]] joue-t-elle Marie-Anne Prossant, u
 ###### Description
 
 Le film [[Inspecteur la Bavure]], réalisé par [[Claude Zidi]], est sorti en 1980 et s'inscrit dans la comédie française typique des années 80. Il met en scène [[Coluche]] dans le rôle de [[Michel Clément]], un policier maladroit qui se retrouve à traquer le célèbre criminel [[Roger Morzini]], interprété par [[Gérard Depardieu]]. Le scénario joue sur le comique de situation et de personnage, un style caractéristique de [[Claude Zidi]], qui a également travaillé sur des œuvres comme [[L'Aile ou la Cuisse]]. Accompagné de la musique de [[Vladimir Cosma]], ce film demeure un classique du patrimoine cinématographique français et a été vu par près de 3,5 millions de spectateurs en salles.
-
-###### Archives questions
-
-Dans quel long métrage sorti en 1980 peut-on voir [[Gérard Depardieu]] jouer aux côtés de [[Coluche]] et [[Julien Guiomar]] dans une satire policière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film comique des années 1980 a pour bande-originale la chanson "Ça plane pour moi" de [[Plastic Bertrand]] ? <!-- cm003 remplacée 2026-11-23 -->

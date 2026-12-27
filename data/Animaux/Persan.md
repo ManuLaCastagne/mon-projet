@@ -32,11 +32,3 @@ Le [[Persan]] est une race de chat domestique réputée pour son poil long et so
 Fait étonnant, le [[Persan]] détient le record du monde du « chat le plus cher jamais vendu » : en [[1987]], un Persan nommé [[Sugar Puff]] a été vendu pour la somme astronomique de 50 000 dollars. 
 
 Enfin, en raison de leur apparence élégante, de nombreux films et séries télévisées ont mis en scène des Persans dès le début du cinéma, notamment dans les années [[1900]] au sein des films produits par [[Hollywood]].
-
-###### Archives questions
-
-Quelle race de chat célèbre pour sa fourrure longue a été introduite en [[Italie]] par [[Pierre de La Vallière]] au XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle race féline a remporté pour la première fois le titre de meilleur chat au [[Concours International de Chats de Londres]] en 1871 ? <!-- cm003 archivée 2026-11-23 -->
-
-En 2021, quelle race de chat a été classée comme la quatrième race la plus populaire par l'association [[Cat Fanciers' Association]] ? <!-- cm003 archivée 2026-11-23 -->

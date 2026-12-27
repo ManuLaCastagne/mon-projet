@@ -54,11 +54,3 @@ Pionnier du mouvement cubiste avec [[Georges Braque]] et [[Pablo Picasso]], il e
 Fait étonnant, [[Fernand Léger]] a remporté le Grand Prix à la Biennale de [[Venise]] en 1946, ce qui souligne sa reconnaissance internationale inattendue après la [[Seconde Guerre mondiale]]. 
 
 Par ailleurs, il a été le premier artiste à introduire une mosaïque murale monumentale dans l’[[Université de Caracas]] en 1954, marquant une étape impressionnante dans l'histoire de l'art mural.
-
-###### Archives questions
-
-Quel artiste, connu pour ses peintures aux formes tubulaires, a enseigné à [[Yale University ]] aux [[États-Unis]] en 1940 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre cubiste français a collaboré avec le réalisateur [[Abel Gance]] pour concevoir les décors du film [[La Roue]] en 1923 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre peintre mural français a participé à l'Exposition Internationale des Arts et Techniques de [[Paris]] en 1937 avec une œuvre monumentale appelée «[[Les Constructeurs]]» ? <!-- cm003 remplacée 2026-11-23 -->

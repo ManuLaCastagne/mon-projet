@@ -48,7 +48,3 @@ Issu d'une famille marquée par la dictature de [[Augusto Pinochet]], son père 
 Un fait étonnant sur [[Michelle Bachelet]] est qu'avant de devenir présidente, elle a été nommée première femme ministre de la Défense du Chili en [[2002]], une position rare pour une femme dans le monde.
 
 En parallèle de sa carrière politique au Chili, elle a également été nommée Haut-Commissaire des Nations Unies aux droits de l'homme en [[2018]], soulignant son engagement envers la justice internationale et les droits humains.
-
-###### Archives questions
-
-Quelle femme a été élue comme première présidente de [[Chili]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ Quel film, réalisé par [[Michael Bay]] et mettant en vedette [[Bruce Willis]],
 Parmi les acteurs principaux, on retrouve [[Bruce Willis]] dans le rôle de [[Harry Stamper]], le leader de l'équipe, accompagné par [[Ben Affleck]] et [[Liv Tyler]]. 
 
 Le film a été produit par [[Jerry Bruckheimer]] et est connu pour sa bande originale, notamment avec la chanson "[[I Don't Want to Miss a Thing]]" du groupe [[Aerosmith]].
-
-###### Archives questions
-
-Quel film a été présenté comme le premier à sortir simultanément en salles et en DVD lors de sa sortie en 1998 ? <!-- cm003 archivée 2026-11-23 -->

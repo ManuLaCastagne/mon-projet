@@ -41,7 +41,3 @@ L'institution du diocèse remonte à la fin du IVe siècle, lorsque l'Église s�
 Fait étonnant, le [[diocèse de Rome]] est le plus ancien et a été établi officiellement en 155, ce qui lui confère une antériorité de plus de 1800 ans par rapport à certains diocèses plus récemment formés.  
 
 Chose remarquable, l'organisation diocésaine a tellement influencé l'administration civile que l'on parle de diocèses à l'intérieur même du découpage administratif de l'Empire romain, bien avant le règne de [[Constantin Ier]] en 313.
-
-###### Archives questions
-
-Quel mot est utilisé pour qualifier une subdivision de l'[[Église anglicane]], où un [[évêque]] exerce son autorité, et qui a été officiellement établie au [[XVIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

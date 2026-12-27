@@ -47,11 +47,3 @@ Son film "[[Tout sur ma mère]]", sorti en 1999, a remporté l'Oscar du meilleur
 En 2006, [[Volver]] avec [[Penélope Cruz]] a non seulement été un succès critique, mais a également valu à Cruz une nomination à l'Oscar de la meilleure actrice. 
 
 Avec une carrière débutée dans les années 1980, [[Almodóvar]] continue d'éblouir le public avec des œuvres inoubliables comme "[[Douleur et Gloire]]" de 2019, qui revisite sa propre vie avec sensibilité et profondeur.
-
-###### Archives questions
-
-Quel cinéaste a décidé de recréer une version fictive de son enfance dans les années 1960, notamment dans son film autobiographique "[[Douleur et Gloire]]", sorti en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel metteur en scène a été nommé à la tête du jury du [[Festival de Cannes]] en 1992, devenant ainsi le premier [[Espagnol]] à recevoir cet honneur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre réalisateur espagnol a remporté l'Oscar du meilleur film étranger en 2000 pour son film "[[Tout sur ma mère]]" ? <!-- cm003 remplacée 2026-11-23 -->

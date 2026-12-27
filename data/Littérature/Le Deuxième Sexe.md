@@ -50,11 +50,3 @@ Considéré comme l'un des textes fondateurs du féminisme contemporain, ce livr
 Ce qui est peu connu, c’est que l'œuvre a été initialement censurée par le Vatican en 1956, figurant au sein de l'[[Index Librorum Prohibitorum]], une liste d'ouvrages interdits par l'[[Église catholique]].
 
 En 1999, pour célébrer son cinquantième anniversaire, *Le Deuxième Sexe* a été désigné comme l'un des 100 livres du siècle par l'hebdomadaire français [[Le Monde (journal)]], soulignant son impact durable sur la pensée moderne.
-
-###### Archives questions
-
-Quel ouvrage publié en 1949 par [[Simone de Beauvoir]] est considéré comme une pierre angulaire du mouvement féministe en explorant la condition féminine? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre de [[Simone de Beauvoir]] a été inclus dans la liste des 100 meilleurs livres de non-fiction de tous les temps par le [[Guardian]] en 2011? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel essai philosophique a introduit le célèbre concept de "l'autre" pour décrire la situation des femmes et a été écrit par [[Simone de Beauvoir]]? <!-- cm003 remplacée 2026-11-23 -->

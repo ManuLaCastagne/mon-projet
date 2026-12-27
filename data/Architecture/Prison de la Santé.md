@@ -49,11 +49,3 @@ Elle a été conçue par l'architecte [[Joseph Auguste Émile Vaudremer]] et est
 Fait étonnant : la prison est restée ouverte pendant la majeure partie de la [[Seconde Guerre mondiale]], et certains des plus célèbres criminels et personnalités politiques françaises y ont été incarcérés, comme [[Paul Gorguloff]], l'assassin du président [[Paul Doumer]]. 
 
 Elle a subi une vaste rénovation qui a débuté en 2014 et a rouvert en 2019, s'imposant comme une structure modernisée tout en conservant son histoire légendaire.
-
-###### Archives questions
-
-Quelle [[prison]] parisienne célèbre a été construite entre 1861 et 1867 et a souvent été mentionnée pour son architecture inspirée des modèles britanniques de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle [[prison]] parisienne, reconnue pour son style architectural distinctif, des détenus célèbres comme le célèbre gangster [[Jacques Mesrine]] ont-ils été incarcérés avant sa mort en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel établissement pénitentiaire, connu pour sa proximité avec le centre de [[Paris]], est le seul encore en activité dans la capitale française depuis son ouverture au public en 1867 ? <!-- cm003 remplacée 2026-11-23 -->

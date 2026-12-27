@@ -43,11 +43,3 @@ Quelle ville voit percer en 1863 sa route vers [[Damas]] et moderniser son port 
 ###### Description
 
 [[Beyrouth]], la capitale du [[Liban]], est une ville au carrefour de l'Orient et de l'Occident, riche en histoire et en culture. Elle a subi de nombreux bouleversements, notamment la guerre civile libanaise qui s'est déroulée de 1975 à 1990. La reconstruction et la modernisation de la ville ont été particulièrement marquées après les accords de Taëf en 1989, qui ont mis fin au conflit. Également surnommée le "Paris du Moyen-Orient", [[Beyrouth]] est connue pour ses quartiers animés tels que [[Gemmayzé]] et [[Hamra]], et elle abrite l'emblématique [[Musée national de Beyrouth]], fondé en 1942.
-
-###### Archives questions
-
-Quelle ville, considérée comme un centre culturel et économique important du [[Moyen-Orient]], a été surnommée le "Paris du Moyen-Orient" pendant les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville l'explosion du port en 2020 a-t-elle causé l'un des plus grands désastres non nucléaires de l'histoire récente ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle capitale du [[Liban]], ancienne de près de 5 000 ans, a été signé l'accord mettant fin à la guerre civile libanaise en 1990 ? <!-- cm003 remplacée 2026-11-23 -->

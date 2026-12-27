@@ -52,11 +52,3 @@ Rembrandt est particulièrement célèbre pour la manière dont il a maîtrisé 
 Un fait étonnant à propos de Rembrandt est qu'il est considéré comme l'artiste ayant produit le plus grand nombre de selfies avant l'invention du selfie : il a peint et dessiné un total de 40 à 50 autoportraits, un record pour un artiste de son temps. 
 
 Enfin, son tableau "[[Ronde de nuit]]", peint en 1642, est souvent cité comme l'un des chefs-d'œuvre les plus célèbres de l'art occidental et se trouve aujourd'hui exposé au [[Rijksmuseum]] d'Amsterdam.
-
-###### Archives questions
-
-Quel peintre reconnu pour ses portraits et ses gravures a été l'un des premiers à avoir des élèves payants, incluant notamment [[Carel Fabritius]] et [[Ferdinand Bol]] au XVIIe siècle ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste né en 1606 à [[Leyde]] a perdu la majorité de sa richesse malgré un succès considérable au cours de sa vie, en partie à cause de son goût pour les collections d'art hors de prix ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel maître de l'âge d'or néerlandais a créé en 1632 l'œuvre célèbre intitulée "[[La Leçon d'anatomie du docteur Tulp]]", qui a largement contribué à sa réputation précoce ? <!-- cm003 remplacée 2026-11-23 -->

@@ -38,9 +38,3 @@ Quelle course à pied par étapes en autosuffisance alimentaire, créée en 1986
 Le [[Marathon des Sables]] est une course d'endurance réputée, créée en [[1986]] par [[Patrick Bauer]], qui traverse le désert du [[Sahara]] au [[Maroc]], pays où se déroule cette course exigeante chaque année. C'est à [[Ouarzazate]], une ville marocaine connue pour ses studios de cinéma, que de nombreux participants se retrouvent pour cette incroyable aventure.
 
 Un fait étonnant, mais peu connu, est que les coureurs doivent s'auto-suffire en matière de nourriture sur l'ensemble du parcours, laissant ainsi la gestion de l'eau à l'organisation, qui reste une précieuse ressource stricte lors de cette épreuve. En [[2007]], le Marocain [[Mohamad Ahansal]] a établi un record en terminant la course en seulement 16 heures, une performance qui inspire bon nombre de marathoniens du sable à améliorer leurs prouesses.
-
-###### Archives questions
-
-Quel ultra-marathon annuel est célèbre pour son parcours à travers des dunes de sable brûlant et des températures atteignant souvent 50 degrés Celsius ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle compétition de course à pied, considérée comme l'une des plus dures au monde, exige des participants de parcourir environ 250 kilomètres en autonomie complète ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

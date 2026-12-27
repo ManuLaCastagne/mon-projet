@@ -37,7 +37,3 @@ Dans quel film de [[comédie dramatique]] un personnage nommé [[Royal Tenenbaum
 ###### Description
 
 La famille Tenenbaum est au cœur du film "La Famille Tenenbaum", réalisé par [[Wes Anderson]] et sorti en 2001. L'histoire suit les vies compliquées et entrelacées de [[Royal Tenenbaum]], joué par [[Gene Hackman]], et de ses trois enfants prodiges, [[Chas]], [[Margot]] et [[Richie Tenenbaum]], interprétés respectivement par [[Ben Stiller]], [[Gwyneth Paltrow]] et [[Luke Wilson]]. Se déroulant à New York, le film explore les thèmes de la rédemption et du pardon, le tout agrémenté de la touche stylistique unique d'Anderson. "La Famille Tenenbaum" a été nominé pour l'[[Oscar du meilleur scénario original]] en 2002, soulignant son succès critique et influençant le style visuel de nombreux films indépendants ultérieurs.
-
-###### Archives questions
-
-Quel film présente une maison peinte en rose, située à [[Harlem 1]], servant de lieu central à une famille atypique et a été nommé pour un Oscar du meilleur scénario original en 2002 ? <!-- cm003 archivée 2026-11-23 -->

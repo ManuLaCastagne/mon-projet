@@ -8,7 +8,3 @@ culture_g_justification: "Exemple célèbre de palindrome, utile en langue et da
 ###### Questions
 
 Quel mot, palindrome célèbre, désigne une embarcation légère d'origine inuite ?
-
-###### Archives questions
-
-Question : [[Mot]] ou groupe de mots constituant une forme particulière de l'anacyclique, j'ai inspiré le texte de [[Georges Perec]] dont le titre débute par "9691". <!-- cm072 corriger 2026-12-23 -->

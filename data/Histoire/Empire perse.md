@@ -39,11 +39,3 @@ Sous le règne de [[Darius Ier]], de -522 à -486, l'empire atteignit son maximu
 Un fait étonnant est que l'[[Empire perse]] fut le premier à créer un réseau de routes interconnectées, connu sous le nom de [[Chemin Royal]], qui s'étirait sur plus de 2 500 kilomètres facilitant ainsi communication et commerce. 
 
 Finalement, l'empire tomba en -330 face à [[Alexandre le Grand]], un événement majeur qui signala la fin de l'époque achéménide.
-
-###### Archives questions
-
-Quel [[empire]] a établi le premier [[système postal]] organisé avec des relais en 550 avant J.-C. sous le règne de [[Cyrus le Grand]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel [[empire]] a été conquis par [[Alexandre le Grand]] lors de la célèbre [[bataille]] de [[Gaugamèles]] en 331 avant J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[empire]] a développé l'[[utilisation]] intensive de la [[langue araméenne]] comme une [[lingua franca]] pour administrer un vaste territoire au VIe siècle avant J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

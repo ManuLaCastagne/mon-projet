@@ -46,9 +46,3 @@ Le tableau représente [[Paul Gachet]], un médecin ami de Van Gogh, connu pour 
 Un fait étonnant concernant cette œuvre est qu'elle a établi un record mondial lors d'une vente aux enchères en 1990, atteignant le prix phénoménal de 82,5 millions de dollars, devenant ainsi le tableau le plus cher vendu à cette époque. 
 
 Actuellement, l'endroit où se trouve le tableau reste inconnu, car il a été acquis par un collectionneur privé japonais, [[Ryoei Saito]], qui a ensuite émis le souhait controversé d'être incinéré avec l'œuvre.
-
-###### Archives questions
-
-Quelle peinture est célèbre pour avoir représenté le médecin de [[Vincent van Gogh]] et avoir suscité la controverse lors d'une enchère chez [[Christie's]] à [[New York]] en 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau détient le record de la peinture la plus chère vendue lors d'une vente aux enchères au XXe siècle après avoir été vendu pour {{82,5 millions de dollars}} américains ? <!-- cm003 remplacée 2026-11-23 -->

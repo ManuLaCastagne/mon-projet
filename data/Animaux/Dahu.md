@@ -36,7 +36,3 @@ Selon les récits, il est chassé au cours de la "chasse au dahu", une activité
 Un fait étonnant est qu'une expédition dédiée à la recherche du [[Dahu]] a été organisée en [[1921]] lors de la "Semaine du Dahu" en [[Savoie]], bien que son existence n'ait jamais été prouvée. 
 
 La légende du [[Dahu]] a tellement marqué l'imaginaire collectif qu'elle a inspiré des événements culturels et des traditions dans les Alpes jusqu'à nos jours.
-
-###### Archives questions
-
-Quel animal fabuleux, souvent évoqué dans les légendes alpines, est célèbre pour attirer les touristes curieux lors de chasses simulées en [[Savoie]] au XXe siècle ? <!-- cm003 archivée 2026-11-23 -->

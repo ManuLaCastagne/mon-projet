@@ -42,9 +42,3 @@ L'histoire suit [[Max Cady]], un ancien détenu interprété par [[Robert Mitchu
 La version originale de 1962 est particulièrement intéressante car elle a été l'un des premiers films à être initialement interdit à la télévision en raison de son contenu jugé trop choquant à l'époque. 
 
 Une version moderne a été réalisée en 1991 par [[Martin Scorsese]], avec [[Robert De Niro]] dans le rôle de Max Cady, rôle pour lequel De Niro a pris la décision inhabituelle de payer un dentiste pour rendre ses dents plus menaçantes pour le film, créant une anecdote mémorable pour les participants à un quiz.
-
-###### Archives questions
-
-Quel long métrage a valu à [[Robert De Niro]] une nomination à l'[[Oscar]] du meilleur acteur en 1992 pour son rôle menaçant de [[Max Cady]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel thriller, l'actrice [[Juliette Lewis]] a-t-elle été nommée pour l'[[Oscar]] du meilleur second rôle féminin en 1992 pour sa performance en tant que [[Danielle Bowden]] ? <!-- cm003 remplacée 2026-11-23 -->

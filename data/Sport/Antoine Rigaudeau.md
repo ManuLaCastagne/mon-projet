@@ -45,9 +45,3 @@ Surnommé "[[le Roi]]" pour sa stature et sa précision au jeu, il a débuté sa
 Un fait étonnant concernant [[Antoine Rigaudeau]] est son succès à l'étranger, notamment en [[Italie]], où il a remporté cinq titres de champion de Série A avec le [[Virtus Bologne]] entre 1995 et 2003. 
 
 En 2005, il a été le premier joueur français à participer au prestigieux [[NBA All-Star Weekend]], lors du [[Rookie Challenge]], ce qui représente un jalon dans l'exportation des talents français en [[NBA]].
-
-###### Archives questions
-
-Quel est le joueur célèbre pour avoir été le premier Français à intégrer l'équipe européenne du [[NBA Europe Live Tour]] en [[2007]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel basketteur, champion d'Europe avec le club de Vertus Bologne en 1998, a été surnommé le Roi par les Italiens ? <!-- cm003 remplacée 2026-11-23 -->

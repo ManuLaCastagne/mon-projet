@@ -46,9 +46,3 @@ La capitale, [[Maseru]], située dans le nord-ouest du pays, est un point d'entr
 Un fait étonnant est que [[Thabana Ntlenyana]], qui culmine à 3 482 mètres, est le plus haut sommet d'Afrique australe, offrant des paysages spectaculaires et accidentés. 
 
 Bien que l'indépendance du Lesotho ait été obtenue en 1966, il garde des liens étroits avec le [[Commonwealth]], et l'anglais reste l'une de ses langues officielles.
-
-###### Archives questions
-
-Quel pays est devenu indépendant du [[Royaume-Uni]] en 1966 et est l'un des rares minima multinationaux en [[Afrique]] dont la population est majoritairement de l'ethnie [[Basotho]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays enclavé en [[Afrique du Sud]] est entièrement situé à une altitude de plus de 1000 mètres au-dessus du niveau de la mer, ce qui en fait le pays avec l'altitude minimale la plus élevée du monde ? <!-- cm003 remplacée 2026-11-23 -->

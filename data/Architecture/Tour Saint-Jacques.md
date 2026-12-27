@@ -45,11 +45,3 @@ Initialement partie d’une église dédiée à [[Saint-Jacques-le-Majeur]], ell
 Un fait étonnant est que la tour possède un buste du célèbre mathématicien et physicien [[Blaise Pascal]], qui y aurait mené des expériences barométriques en 1648, un élément qui pourrait figurer dans un quiz sur les monuments parisiens ou l'histoire des sciences.
 
 Classée monument historique en 1862, elle se démarque par sa riche ornementation sculptée et ses gargouilles, offrant une vue panoramique spectaculaire sur la ville lorsqu'elle est ouverte au public.
-
-###### Archives questions
-
-Quel édifice, isolé de son contexte d'origine après la démolition de l'église [[Saint-Jacques-la-Boucherie]], a été classé [[monument historique]] en 1862 et se dresse fièrement sur la rive droite de la [[Seine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle tour, autrefois partie intégrante d'une église, est connue pour être le point de départ du [[chemin de Compostelle]] à [[Paris]] et a vu sa structure restaurée au milieu du [[XIXe siècle]] grâce à une souscription de [[Napoléon III]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument parisien, reconstruit en 1852, près de la [[place du Châtelet]] est un exemple remarquable du style [[gothique flamboyant]] avant de devenir une station météorologique en 1891 ? <!-- cm003 archivée 2026-11-23 -->

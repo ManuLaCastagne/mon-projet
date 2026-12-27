@@ -45,9 +45,3 @@ Sortie initialement en 1995 sur l'album "[[À la française]]", cette chanson a 
 Fait intéressant, "Les Yeux de ma mère" a acquis une renommée particulière en 2013 lorsqu'elle a été reprise par l'artiste britannique [[Adele]] lors d'un concert à [[Bruxelles]], déclarant que cette chanson belge l'avait profondément émue. 
 
 Par ailleurs, le morceau a été encensé par la critique pour sa profondeur lyrique et figure souvent dans les classements des meilleures chansons francophones des années 1990.
-
-###### Archives questions
-
-Quel titre de 1995, chanté par [[Arno]], évoque profondément les relations familiales et interpelle par sa charge émotionnelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pièce musicale de l'album "[[À poil commercial]]" a été reconnue pour sa profondeur et son authenticité, sortie au milieu des années 1990 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Ils ont régné non seulement en France, mais également en [[Espagne]], à part
 Un fait étonnant concernant les [[Bourbons]] est leur record de longévité monarchique : la dynastie a produit des monarques pour sept pays différents, y compris [[Naples]] et [[Parme]], un exploit peu commun dans l'histoire des dynasties européennes. 
 
 En 1830, après la révolution de Juillet, [[Charles X]], dernier roi bourbon de France, abdique, marquant la fin de leur règne direct en France jusqu'à la restauration éphémère par [[Louis-Philippe Ier]], issu d'une branche cadette des [[Bourbons]].
-
-###### Archives questions
-
-Quel est le nom de la dynastie qui a donné trois rois à la [[République des Sept-Provinces-Unies]] au XVIIe siècle, de [[1589]] à [[1713]] ? <!-- cm003 archivée 2026-11-23 -->

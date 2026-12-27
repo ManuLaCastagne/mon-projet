@@ -48,7 +48,3 @@ La capitale, [[Praia]], est située sur l'île de [[Santiago]], la plus grande d
 Peu de gens savent que l'île de [[Fogo]] abrite un volcan encore actif, le [[Pico do Fogo]], qui culmine à 2 829 mètres, ce qui en fait le plus haut sommet de tout l'archipel ; sa dernière éruption a eu lieu en 2014. 
 
 Le Cap-Vert est devenu indépendant du [[Portugal]] en 1975, inaugurant ainsi une nouvelle ère pour cette nation insulaire périodiquement confrontée à des sécheresses.
-
-###### Archives questions
-
-Quel pays insulaire de l'[[Afrique de l'Ouest]] est composé de dix îles principales, dont [[Santiago]], [[São Vicente]] et [[Sal]], formant un archipel dans l'océan Atlantique? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Quel marin a vu son temps de course réduit lors de l'édition [[2020-2021]] du 
 Fait peu connu, [[Yannick Bestaven]] a un diplôme d'ingénieur en génie mécanique, obtenu avant de se consacrer pleinement à la navigation. 
 
 En plus de sa carrière en voile, il est également impliqué dans l'industrie des énergies renouvelables, en tant que cofondateur d'une entreprise spécialisée dans les hydroliennes.
-
-###### Archives questions
-
-Quel skipper français, natif de [[Saint-Nazaire]], est arrivé premier à l'édition [[2020-2021]] du [[Vendée Globe]] ? <!-- cm003 remplacée 2026-11-23 -->

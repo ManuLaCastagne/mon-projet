@@ -50,18 +50,6 @@ L'historien du cinéma [[Kevin Brownlow]] en a mené trois restaurations success
 
 [[Albert Dieudonné]] y incarne [[Napoléon Bonaparte]], de l'école de Brienne en 1781 jusqu'au début de la campagne d'Italie, en avril 1796.
 
-###### Archives questions
-
-Quel film historique, centré sur la vie de [[Napoléon Bonaparte]], a été réalisé par [[Abel Gance]] en 1927 et est connu pour son utilisation innovante du procédé de la triple perspective ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel projet de film mégalomaniaque, jamais réalisé par [[Stanley Kubrick]], [[Napoléon Bonaparte]] devait-il être incarné par plusieurs acteurs, faisant notamment appel à une énorme quantité de figurants et un budget pharaonique dans les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[Ridley Scott]], sorti en 2023, met en scène [[Joaquin Phoenix]] dans le rôle titre, replongeant ainsi le public dans les batailles et la vie personnelle de [[Napoléon Bonaparte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel projet de film, longuement préparé par [[Stanley Kubrick]] à la fin des années 1960, n'a jamais été tourné ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel film de [[Ridley Scott]] (2023) offre à [[Joaquin Phoenix]] le rôle de l'empereur face à [[Vanessa Kirby]] en Joséphine ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Cette œuvre monumentale a été innovante pour son époque, notamment grâce à l'utilisation de la technique du [[Polyvision]], qui permettait de projeter certaines scènes sur trois écrans simultanément. <!-- cm034 corrigée 2026-11-25 -->

@@ -42,9 +42,3 @@ Elle est célèbre pour avoir aidé [[Thésée]] à s'échapper du Labyrinthe ap
 Un fait étonnant concernant [[Ariane]] est qu'après avoir été abandonnée par [[Thésée]] sur l'île de [[Naxos]], elle est devenue l'épouse du dieu [[Dionysos]], avec lequel elle a eu plusieurs enfants, symbolisant une exception rare dans les mythes grecs où un mourant est transformé en une figure divine. 
 
 Selon certaines interprétations astrologiques modernes, [[Ariane]] aurait été immortalisée dans le ciel sous la forme de la constellation de la Couronne Boréale, un détail souvent ignoré dans les récits traditionnels mais qui pourrait étonner plus d’un passionné de mythologie.
-
-###### Archives questions
-
-Quel personnage de la [[mythologie grecque]] a offert à [[Thésée]] un fil pour l'aider à sortir du [[Labyrinthe de Crète]] en 1200 avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure mythologique est transformée en constellation par [[Dionysos]] après avoir été abandonnée à [[Naxos]] ? <!-- cm003 remplacée 2026-11-23 -->

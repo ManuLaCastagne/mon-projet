@@ -45,9 +45,3 @@ Elle a remporté son premier [[Oscar de la meilleure actrice]] en 1999 pour son 
 En 2004, elle décroche une deuxième statuette dorée grâce à son rôle dans "[[Million Dollar Baby]]", réalisé par [[Clint Eastwood]], où elle incarne une boxeuse déterminée du nom de [[Maggie Fitzgerald]]. 
 
 En plus de ses réussites aux Oscars, Hillary Swank a également reçu un [[Golden Globe]] pour "Million Dollar Baby", consolidant ainsi sa réputation d'actrice talentueuse et versatile.
-
-###### Archives questions
-
-Quelle actrice a été nominée pour les [[Golden Globes]] en 2014 pour son rôle dans le film "[[The Homesman]]" aux côtés de [[Tommy Lee Jones]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur américain a remporté l'Oscar de la meilleure actrice en 2000 pour son rôle dans le film [[Boys Don't Cry]] ? <!-- cm003 remplacée 2026-11-23 -->

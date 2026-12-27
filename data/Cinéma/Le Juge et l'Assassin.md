@@ -44,7 +44,3 @@ Quel film met en scène [[Philippe Noiret]] dans le rôle d'un juge confronté �
 [[Le Juge et l'Assassin]] est un film français sorti en 1976, réalisé par [[Bertrand Tavernier]]. Ce drame historique met en scène [[Philippe Noiret]] dans le rôle du juge [[Rousseau]] et [[Michel Galabru]] dans celui de l'assassin [[Joseph Bouvier]], un personnage inspiré de faits réels. 
 
 L'intrigue se déroule à la fin du XIXe siècle et explore les tensions entre justice et folie à travers le contexte de la [[Troisième République]] en France. Ce film a remporté deux Césars en 1977, dont celui du meilleur acteur pour [[Michel Galabru]].
-
-###### Archives questions
-
-Quel film a inspiré une chanson du groupe [[Trust]], incluse dans leur album "[[Repression]]" sorti en 1980 ? <!-- cm003 archivée 2026-11-23 -->

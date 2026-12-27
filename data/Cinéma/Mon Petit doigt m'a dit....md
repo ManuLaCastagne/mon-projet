@@ -38,11 +38,3 @@ Il met en scène [[Catherine Frot]] et [[André Dussollier]] dans les rôles pri
 Un fait étonnant à propos de ce film est qu'il a popularisé ces personnages d'[[Agatha Christie]] en France, bien que dans le monde anglophone, ils soient souvent éclipsés par les personnages d'[[Hercule Poirot]] et [[Miss Marple]]. 
 
 Le tournage a eu lieu principalement en [[Haute-Savoie]], ce qui confère au film un cadre pittoresque et inspirant qui contribue à son ambiance unique.
-
-###### Archives questions
-
-Quel film, réalisé par [[Pascal Thomas]] en 2005, est une adaptation d'un roman d'[[Agatha Christie]] où [[Catherine Frot]] incarne [[Prudence Beresford]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 2005, ayant pour cadre un manoir mystérieux et une enquête sur des disparitions, est inspiré des aventures des personnages de [[Tommy]] et [[Tuppence Beresford]] créés par [[Agatha Christie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Question : En 2005, quel film de [[Pascal Thomas]], avec [[André Dussollier]] et Catherine Frot… <!-- cm072 corriger 2026-12-23 -->

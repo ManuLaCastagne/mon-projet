@@ -44,7 +44,3 @@ En tant que sous-secrétaire d'État à la Marine et aux Colonies, il rédige le
 Un fait étonnant est que [[Victor Schoelcher]] fut également un passionné de musique et écrivit plusieurs critiques musicales, notamment sur la musique mexicaine, ce qui témoigne de ses multiples centres d'intérêt au-delà de sa carrière politique. 
 
 Il décède le 25 décembre 1893 à [[Houilles]] et, en reconnaissance de ses contributions, il est inhumé au [[Panthéon]] de [[Paris]] en 1949, 56 ans après sa mort.
-
-###### Archives questions
-
-Qui a signé le décret abolissant l'esclavage dans les colonies françaises le 27 avril [[1848]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

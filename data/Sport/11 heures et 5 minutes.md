@@ -37,9 +37,3 @@ Quel est le temps de jeu total du match de tennis entre [[John Isner]] et [[Nico
 Un fait étonnant est que ce match a nécessité trois jours pour se conclure, entre le 22 et le 24 juin, à [[Londres]], avec un score final de 70-68 en faveur de [[John Isner]] au cinquième set. 
 
 Né à [[Greensboro]], un fait peu connu est que [[John Isner]] a ensuite toujours porté des chaussettes portant la date de ce match légendaire lors de ses apparitions à [[Wimbledon]] chaque année suivante.
-
-###### Archives questions
-
-Combien de temps a duré le match de [[baseball]] le plus long entre les [[Red Sox de Pawtucket]] et les [[Red Wings de Rochester]] en [[1981]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel était le temps total du match marathon de [[cricket]] entre les [[Proteas]] de [[l'Afrique du Sud]] et l'[[Angleterre]] en [[1939]], avant qu'il ne soit arrêté? <!-- cm003 archivée 2026-11-23 -->

@@ -47,11 +47,3 @@ Fondée en l'an [[-600]] par des marins grecs venus de [[Phocée]], elle est con
 Un fait étonnant est que [[Marseille]] abrite le [[Vieux-Port]], qui, en 2013, a été entièrement réaménagé par l'architecte britannique [[Norman Foster]]. 
 
 En matière de records, le stade [[Orange Vélodrome]], inauguré en 1937, est l'un des plus grands de France avec une capacité de plus de 67 000 places, ce qui en fait un lieu emblématique pour le football et d'autres grands événements.
-
-###### Archives questions
-
-Quel port français, considéré comme l'un des plus grands de la [[Méditerranée]], a été fondé par les [[Phocéens]] en [[-600]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[vieux port]] français est célèbre pour son rôle central durant la [[Révolution française]], notamment en 1792 avec le chant de la [[Marseillaise]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française a eu lieu l'ouverture du [[Tunnel sous la Major]], considéré comme un chef-d'œuvre d'ingénierie lors de son inauguration en 1967 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

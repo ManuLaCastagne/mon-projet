@@ -49,7 +49,3 @@ Avant de devenir une star du grand écran, Schwarzenegger a remporté le titre d
 Il s'est fait connaître mondialement grâce à son rôle iconique dans le film [[Terminator]], réalisé par [[James Cameron]] en 1984, qui a solidifié son statut de star internationale. 
 
 Un fait étonnant, souvent méconnu, est qu'[[Arnold Schwarzenegger]] a d'abord lancé une carrière entrepreneuriale réussie dans l'immobilier avant de percer à Hollywood, capitalisant sur sa renommée de bodybuilder pour investir intelligemment dans des propriétés à [[Los Angeles]].
-
-###### Archives questions
-
-Quel acteur a reçu un [[Golden Globe]] du meilleur acteur dans un film musical ou une comédie pour son rôle dans [[Junior]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

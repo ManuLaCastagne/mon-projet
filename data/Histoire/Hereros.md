@@ -44,7 +44,3 @@ Sous le commandement du général [[Lothar von Trotha]], environ 80 % de la popu
 Un fait étonnant est que la détermination des Hereros à se reconstruire les a conduits, des décennies plus tard, à jouer un rôle crucial dans le mouvement de résistance anti-coloniale de la [[Namibie]] contre l'[[Afrique du Sud]], aboutissant finalement à l'indépendance du pays en 1990. 
 
 En dépit des épreuves subies, les Hereros célèbrent encore aujourd'hui le "Jour de l'Héroïsme" en souvenir de leur courage, où des costumes victoriennes colorés sont portés, un symbole inhabituel héritage de l'époque coloniale allemande.
-
-###### Archives questions
-
-Quelle communauté a perdu environ 75 % de sa population pendant les campagnes militaires dirigées par le [[General Lothar von Trotha]] dans le [[Kalahari]] ? <!-- cm003 archivée 2026-11-23 -->

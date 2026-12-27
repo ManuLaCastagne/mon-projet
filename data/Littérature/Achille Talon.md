@@ -49,11 +49,3 @@ Portant systématiquement un nœud papillon rouge et arborant une moustache blan
 Un fait étonnant et peu connu est que l'album "Achille Talon Enrhumé", publié en 1976, détient un record particulier : c'est l'un des rares albums de bande dessinée où le personnage principal, bien que bavard par nature, reste muet pendant plusieurs planches à cause d'un rhume épique. 
 
 Ce personnage atypique s'est même vu adapter en série animée dans les années 1990, ce qui a contribué à renforcer sa popularité auprès d’un nouveau public.
-
-###### Archives questions
-
-Dans quelle bande dessinée créée en 1963 par [[Greg]] trouve-t-on un personnage célèbre pour ses longs monologues et son vocabulaire sophistiqué ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de bande dessinée fête son anniversaire tous les [[10 octobre]], jour où il serait né, mais n'a jamais changé d'âge ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros de bande dessinée française a été interprété par [[Jean Yanne]] dans un film éponyme sorti en 1972 ? <!-- cm003 remplacée 2026-11-23 -->

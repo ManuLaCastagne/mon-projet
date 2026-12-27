@@ -33,9 +33,3 @@ Quelle mission de la [[NASA]] a effectué le premier alunissage habité avec suc
 ###### Description
 
 La mission [[Apollo 11]], lancée par la [[NASA]], a marqué l'histoire le 20 juillet 1969 en permettant à l'homme de marcher sur la Lune pour la première fois. [[Neil Armstrong]], né à [[Wapakoneta]], a prononcé les mots célèbres : « C'est un petit pas pour l'homme, un bond de géant pour l'humanité », lorsqu'il est devenu le premier humain à poser le pied sur un autre corps céleste. Fait remarquable, lors de cette mission, l'équipage a dû utiliser un simple stylo pour activer un disjoncteur défectueux, leur permettant ainsi de décoller de la Lune en toute sécurité — une anecdote souvent méconnue. La mission a également établi le record du plus grand nombre de téléspectateurs pour un évènement diffusé à cette époque, avec environ 600 millions de personnes ayant regardé l'alunissage en direct.
-
-###### Archives questions
-
-Quel programme spatial a marqué l'histoire en réalisant le premier vol habité vers la [[Lune]], avec un atterrissage sur la mer de la Tranquillité ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle mission spatiale la visière des astronautes était-elle recouverte d'[[or]] ? <!-- cm003 archivée 2026-11-23 -->

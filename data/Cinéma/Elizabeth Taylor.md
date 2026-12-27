@@ -49,7 +49,3 @@ Elle commence sa carrière jeune et marque les esprits avec son rôle dans "[[Na
 Parmi ses performances les plus mémorables, elle obtient un [[Oscar de la meilleure actrice]] pour "[[Butterfield 8]]" en 1960 et pour [[Qui a peur de Virginia Woolf?]] en 1967. 
 
 Connue pour ses yeux d'un violet profond et ses huit mariages, dont deux avec [[Richard Burton]], Elizabeth Taylor reste une figure emblématique du glamour hollywoodien.
-
-###### Archives questions
-
-Quelle actrice a remporté son premier Oscar pour son rôle dans le film [[BUtterfield 8]] sorti en 1960 ? <!-- cm003 remplacée 2026-11-23 -->

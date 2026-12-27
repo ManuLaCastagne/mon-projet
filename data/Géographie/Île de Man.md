@@ -47,11 +47,3 @@ Bien qu'elle ne fasse pas partie du [[Royaume-Uni]], elle est sous la souveraine
 [[Douglas]], la capitale de l'île, est connue pour être le point de départ de la célèbre course de motos [[Tourist Trophy]], un événement palpitant qui attire des participants et spectateurs du monde entier depuis sa première édition en 1907. 
 
 Fait étonnant et moins connu, l'île abrite un langage unique, le [[manx]], qui avait été déclaré éteint en 1974 mais qui connaît aujourd'hui une résurgence grâce aux efforts éducatifs locaux et à l'intérêt croissant pour le patrimoine linguistique.
-
-###### Archives questions
-
-Quel territoire, bien qu'il ne fasse pas partie du [[Royaume-Uni]], utilise la [[livre mannoise]] à côté de la [[livre sterling]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est le seul territoire où se déroule chaque année depuis 1907 le [[Tourist Trophy]], une célèbre course motocycliste sur route ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sur quelle île peut-on trouver le [[Tynwald]], l'un des plus anciens parlements continuellement en activité, datant de l'année [[979]] ? <!-- cm003 remplacée 2026-11-23 -->

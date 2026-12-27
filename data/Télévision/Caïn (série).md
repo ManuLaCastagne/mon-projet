@@ -42,9 +42,3 @@ Elle se distingue par son personnage principal, le capitaine [[Frédéric Caïn]
 Un aspect méconnu de la série est qu'elle est une des rares séries policières françaises à avoir été vendue en Allemagne sous le nom de "Der Kriminalist mit Rollstuhl", où elle a rencontré un certain succès. 
 
 La série a été diffusée pendant huit saisons jusqu'en 2020, offrant un total de 68 épisodes, et est notable pour ses décors naturels emblématiques de [[Marseille]].
-
-###### Archives questions
-
-Quelle série policière française se distingue par un personnage principal incarnant un flic atypique en fauteuil roulant, qui a vu l'acteur [[Bruno Debrandt]] laisser sa place à [[Julien Baumgartner]] dans le rôle principal à partir de [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée, dont le titre évoque un personnage biblique, a été louée pour son traitement innovant du handicap et a rassemblé les téléspectateurs de [[France 2]] pendant huit saisons jusqu'en [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->

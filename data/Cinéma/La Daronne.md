@@ -47,9 +47,3 @@ L'intrigue suit [[Patience Portefeux]], une traductrice judiciaire incarnée par
 Le film est une adaptation du roman éponyme de [[Hannelore Cayre]], publié en 2017, et a été salué pour sa narration captivante et la performance remarquable de son actrice principale. 
 
 [[La Daronne]] a été récompensé lors de la cérémonie des Lumières de la presse internationale en 2021, où [[Isabelle Huppert]] a reçu le prix de la meilleure actrice.
-
-###### Archives questions
-
-Dans quel long métrage la chanson [[Don't You Want Me]] du groupe [[The Human League]] est-elle remarquablement utilisée dans une scène emblématique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film basé sur le roman de [[Hannelore Cayre]], publié en 2017, raconte l'histoire d'une femme qui devient une figure influente dans le monde du narcotrafic ? <!-- cm003 remplacée 2026-11-23 -->

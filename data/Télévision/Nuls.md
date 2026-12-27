@@ -41,11 +41,3 @@ Ils se sont fait connaître grâce à l'émission culte "Objectif : Nul" diffus�
 Un fait étonnant sur les [[Nuls]] est qu'ils détiennent le record du plus long sketch jamais diffusé en direct à la télévision française, grâce à leur parodie de télé-achat qui a duré 24 heures lors du réveillon de la Saint-Sylvestre en 1990, baptisé "La Nuit des Nuls". 
 
 Leur film "La Cité de la peur", sorti en 1994, reste un incontournable du cinéma comique français, attirant plus de 2 millions de spectateurs lors de sa sortie en salles.
-
-###### Archives questions
-
-Quelle émission télévisée humoristique créée en [[1990]] sur [[Canal+]] est associée au groupe appelé les [[Nuls]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien groupe comique français comprenant [[Alain Chabat]], [[Chantal Lauby]], [[Dominique Farrugia]] et [[Bruno Carette]] a marqué la télévision française avec un humour absurde et satirique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel collectif a réalisé le film culte "La Cité de la peur" sorti en [[1994]], connu pour son humour décalé et associatif du festival de [[Cannes]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,9 +36,3 @@ Cette espèce se trouve principalement dans les régions tempérées et arctique
 L'hermine est un symbole de pureté et de noblesse, souvent représentée dans les armoiries et les manteaux royaux, notamment celui de [[Anne de Bretagne]]. 
 
 Fait étonnant : l'hermine change de pelage selon la saison, devenant complètement blanche en hiver pour se camoufler dans la neige, ce qui en fait un excellent sujet de camouflages et adaptations naturelles dans les quiz.
-
-###### Archives questions
-
-    Quel est le nom de l'animal qui, en 2018, a été observé en [[Alaska]] comme l'une des nombreuses espèces impactées par l'évolution climatique, vu lors de ses fréquents changements de couleurs de pelage lors de différentes saisons ? <!-- cm003 archivée 2026-11-23 -->
-
-    Quel est le prédateur du nord de l'Europe, particulièrement présent dans les régions sous-arctiques, dont la première observation scientifique a été correctement datée en [[1758]] par [[Carl Linnaeus]] dans son ouvrage "Systema Naturae" ? <!-- cm003 remplacée 2026-11-23 -->

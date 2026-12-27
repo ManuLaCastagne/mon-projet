@@ -37,7 +37,3 @@ Quel évangéliste, médecin selon la tradition, est le patron des médecins ?
 ###### Description
 
 [[Saint-Luc]] est traditionnellement reconnu comme l'auteur du troisième Évangile du [[Nouveau Testament]] et comme l'un des quatre évangélistes. Bien qu'il soit souvent associé à [[Antioche]], une grande ville de l'Empire romain, on suppose qu'il y est né au début du Ier siècle, autour de l'année 9 après J.-C. Fait étonnant, [[Saint-Luc]] est le saint patron des médecins et des artistes, et serait selon certaines traditions, le premier à avoir peint une icône de la [[Vierge Marie]], établissant ainsi un précédent artistique et religieux. Il a été un compagnon de voyage important de [[Saint-Paul]] et aurait écrit les Actes des Apôtres, contribuant considérablement à l'élaboration du christianisme primitif par sa documentation détaillée des événements de cette époque.
-
-###### Archives questions
-
-Quel saint, né en [[Antioch]] en [[Syrie]] vers la fin du Ier siècle, est considéré comme le patron des médecins en raison de sa profession avant de devenir évangéliste ? <!-- cm003 remplacée 2026-11-23 -->

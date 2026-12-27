@@ -43,9 +43,3 @@ Elle a remporté un total de quatre titres de la Coupe du monde de ski alpin en 
 En 2016, elle a battu le record du nombre de victoires en Coupe du monde détenu par une femme, atteignant un impressionnant total de 82 victoires. 
 
 Fait étonnant, [[Lindsay Vonn]] possède également la particularité d'avoir remporté une médaille d'or olympique, mais une véritable passion pour les animaux, notamment ses [[Chiens|chiens]], qu'elle considère comme faisant partie intégrante de sa famille.
-
-###### Archives questions
-
-Quelle athlète a établi le record du plus grand nombre de victoires en Coupe du monde de ski alpin féminin en [[2015]] en Super G, dépassant ainsi le précédent record de [[Annemarie Moser-Pröll]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle skieuse est devenue l'une des sportives les plus médiatisées après avoir surmonté de multiples blessures, y compris une déchirure du ligament croisé antérieur en [[2013]] ? <!-- cm003 remplacée 2026-11-23 -->

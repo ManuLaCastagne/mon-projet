@@ -47,9 +47,3 @@ Après avoir déménagé en France, il est devenu l'un des pères fondateurs de 
 Un fait étonnant à son sujet est que, bien qu'il ait exercé de hautes fonctions politiques, [[Robert Schuman]] a résidé jusqu'à la fin de sa vie dans une petite maison modeste à [[Scy-Chazelles]], près de [[Metz]], refusant ainsi un train de vie extravagant.
 
 Décédé le 4 septembre 1963, il est enterré à [[Scy-Chazelles]], où son lieu de repos est devenu un site emblématique pour ceux qui souhaitent honorer sa mémoire et son engagement en faveur de la paix en Europe.
-
-###### Archives questions
-
-Quel homme politique [[français]] et [[luxembourgeois]] a cofondé la [[Communauté Européenne du Charbon et de l'Acier]] (CECA), marquant une étape cruciale pour l'intégration européenne, lors de la déclaration du 9 mai [[1950]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique français a son discours fondateur de l'[[Union européenne]] inscrit en police 2 dans les lignes de carnets de chèque ? <!-- cm003 archivée 2026-11-23 -->

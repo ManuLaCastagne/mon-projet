@@ -39,11 +39,3 @@ Sous quel surnom est connu le mystérieux prisonnier, frère jumeau caché de [[
 ###### Description
 
 Le film [[L'Homme au masque de fer]], réalisé par [[Randall Wallace]], est sorti en 1998 et constitue une adaptation libre du roman de [[Alexandre Dumas]], "Le Vicomte de Bragelonne". Le rôle principal est interprété par [[Leonardo DiCaprio]], qui incarne les deux personnages antonymes : le roi [[Louis XIV]] et son mystérieux frère jumeau. Le casting prestigieux inclut également [[Jeremy Irons]], [[John Malkovich]], [[Gérard Depardieu]], et [[Gabriel Byrne]], qui jouent les célèbres mousquetaires [[Aramis]], [[Athos]], [[Porthos]], et [[D'Artagnan]]. La musique envoutante du film a été composée par [[Nick Glennie-Smith]], ajoutant une dimension épique à cette aventure inspirée de l'histoire française.
-
-###### Archives questions
-
-Quel personnage historique a été interprété par [[Leonardo DiCaprio]] dans le film de 1998 intitulé [[L'Homme au masque de fer]], réalisé par [[Randall Wallace]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Douglas Fairbanks]] sorti en 1929, voit-on pour la première fois l'adaptation de l'histoire de l'[[L'Homme au masque de fer]] au cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mystérieux prisonnier, censé être incarcéré à la [[Bastille]] au [[XVIIe siècle]], est devenu célèbre grâce à l'œuvre de [[Alexandre Dumas]] et a fait l'objet de plusieurs adaptations cinématographiques sous le nom de [[L'Homme au masque de fer]] ? <!-- cm003 remplacée 2026-11-23 -->

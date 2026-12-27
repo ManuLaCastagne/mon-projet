@@ -42,11 +42,3 @@ Cette œuvre satirique critique la noblesse anglaise du XVIIIe siècle en illust
 Un fait étonnant à propos de cette série est que les six tableaux ont été vendus à une vente aux enchères en 1751 pour seulement 126 livres, une somme bien inférieure à la valeur artistique que nous leur attribuons aujourd'hui. 
 
 Les peintures se trouvent actuellement exposées à la [[National Gallery]] de [[Londres]], où elles continuent d'attirer l'admiration des visiteurs du monde entier.
-
-###### Archives questions
-
-Quel ensemble de peintures, célèbre pour être une critique sociale et morale de la société anglaise du 18ème siècle, fut réalisé par [[William Hogarth]] et démontre les conséquences d'un mariage basé sur l'intérêt financier ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle œuvre d'art, créée par [[William Hogarth]], utilise le genre de la satire pour représenter l'échec et les travers des mariages arrangés, et est exposée à la [[National Gallery]] de [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la série de six tableaux peints entre 1743 et 1745 par [[William Hogarth]] qui critique les mariages de convenance au 18ème siècle en [[Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->

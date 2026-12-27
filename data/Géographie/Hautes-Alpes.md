@@ -48,11 +48,3 @@ Il abrite le célèbre lac de [[Serre-Ponçon]], qui, avec une capacité de 1,2 
 La ville de [[Briançon]], inscrite au patrimoine mondial de l'UNESCO depuis 2008, détient le record d'être la plus haute ville de France, perchée à 1 326 mètres d'altitude. 
 
 Un fait étonnant est que, malgré sa faible densité de population, avec environ 25 habitants par kilomètre carré, les [[Hautes-Alpes]] possèdent un ensoleillement record de plus de 300 jours par an, surpassant certaines régions méditerranéennes.
-
-###### Archives questions
-
-Dans quel département français a été enregistré en 1981 à [[Saint-Dalmas-le-Selvage]] (qui se trouve dans les [[Alpes-de-Haute-Provence]]) une température extrêmement froide de [[-41 degrés Celsius]], avec débat de localisation inter-départementale souvent mentionné dans des quiz ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom de département évoque le parc national des [[Écrins]], un des espaces protégés les plus vastes de France, officiellement créé en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département abrite la station de ski de [[Serre Chevalier]], l'une des plus grandes en Europe, inaugurée en 1941 ? <!-- cm003 remplacée 2026-11-23 -->

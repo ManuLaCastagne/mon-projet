@@ -41,9 +41,3 @@ Leur premier album, intitulé "30 cm", est sorti en [[1990]] et a été certifi�
 Un fait étonnant les concernant est qu'en [[1991]], ils ont remporté le Bus d'Acier, considéré comme le prix de la critique pour le meilleur groupe rock en France, une consécration qui a surpris l'industrie musicale française. 
 
 Ils sont bien connus pour leurs paroles humoristiques et décalées, ce qui leur a valu un public fidèle et enthousiaste au fil des décennies.
-
-###### Archives questions
-
-Quel groupe de rock français formé en [[1986]] a remporté le prix du meilleur espoir aux [[Victoires de la musique]] en [[1991]] avec l'album "30 cm" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a lancé une carrière musicale après avoir gagné le [[Tremplin du Printemps de Bourges]] en [[1989]], se distinguant par son style satirique et provocateur ? <!-- cm003 remplacée 2026-11-23 -->

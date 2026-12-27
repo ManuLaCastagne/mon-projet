@@ -46,11 +46,3 @@ Il est principalement connu pour ses "Essais", publiés pour la première fois e
 Fait peu connu, Montaigne a été maire de [[Bordeaux]] de 1581 à 1585, période durant laquelle il a dû gérer une épidémie de peste qui a touché la ville. 
 
 En outre, il détient un « record » en son genre : il est l'un des premiers auteurs à utiliser le terme « essai » pour désigner ces écrits exploratoires qui influenceraient la littérature mondiale pendant des siècles.
-
-###### Archives questions
-
-Quel écrivain et philosophe français, né en 1533, est connu pour avoir popularisé le genre littéraire de l'[[essai]] avec son ouvrage intitulé "Les Essais"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, dans son livre publié en 1580, explore des réflexions personnelles sur des sujets aussi variés que la connaissance, l'amitié et la mort, marquant ainsi une rupture avec la tradition scolastique? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu maire de [[Bordeaux]] en 1581, un an après la publication de son œuvre majeure, tout en continuant à écrire sur sa propre vie et ses expériences? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

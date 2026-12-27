@@ -37,11 +37,3 @@ Il est notamment connu pour être un des principaux organisateurs du procès de 
 Fait intriguant, la bibliothèque personnelle de [[Pierre Séguier]] était l'une des plus vastes et prestigieuses de son temps, contenant plus de 22 000 volumes, ce qui en fait l'une des plus complètes collections de l'époque. 
 
 Enfin, sa longévité dans la vie publique est notable, car il a été chancelier jusqu'en 1672, soit pendant 34 années, une durée rare dans les fonctions politiques de haut niveau à cette époque.
-
-###### Archives questions
-
-Quel est le nom du [[garde des Sceaux|garde des sceaux]] de [[Louis XIII]] qui a survécu à une tentative d'assassinat en [[1637]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme de loi a inauguré le célèbre [[Pont Neuf]] à [[Paris]] en [[1607]] en présence du roi [[Henri IV]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui fut le protecteur et mécène de [[Molière]] à partir de [[1660]], jouant un rôle clé dans le développement de sa carrière théâtrale ? <!-- cm003 archivée 2026-11-23 -->

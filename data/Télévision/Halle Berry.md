@@ -49,9 +49,3 @@ En 1989, elle a fait ses débuts dans la série télévisée [[Living Dolls]], u
 Un fait étonnant à propos de [[Halle Berry]] est qu'elle a été la toute [[première femme]] [[Afro-Américaine]] à remporter l'[[Oscar]] de la meilleure actrice en 2002 pour son rôle dans [[Monster's Ball]]. 
 
 En plus de ses exploits au cinéma, elle a également participé à des émissions télévisées comme [[Extant]], une série de science-fiction produite par [[Steven Spielberg]], diffusée entre 2014 et 2015.
-
-###### Archives questions
-
-Quel mannequin a été le [[premier Afro-Américain|premier afro-américain]] à représenter les États-Unis au concours de [[Miss World]] en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a incarné la tempétueuse [[Storm]] dans la saga [[X-Men]] à partir de l'année [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->

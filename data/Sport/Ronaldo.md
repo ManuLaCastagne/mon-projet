@@ -43,7 +43,3 @@ Considéré comme l'un des meilleurs attaquants de tous les temps, il a marqué 
 Le moins connu est le fait que Ronaldo a remporté le [[Ballon d’Or]] à seulement 21 ans, en 1997, ce qui fait de lui le plus jeune joueur à avoir jamais reçu cette distinction. 
 
 Il a également joué pour des clubs prestigieux tels que le [[FC Barcelone]], l'[[Inter Milan]], le [[Real Madrid]] et le [[AC Milan]], laissant une empreinte indélébile dans l'histoire du football.
-
-###### Archives questions
-
-Quel joueur a remporté le titre de [[Ballon d'Or]] trois fois en 1997, 2002, et 2007, en raison de son immense talent et contribution au [[football mondial]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ La capitale du Missouri est [[Jefferson City]], cependant, c'est la ville de [[K
 Un fait étonnant est que le Missouri abrite le plus grand réseau de grottes des États-Unis, surnommé la "[[terre des grottes]]", avec plus de 7,500 structures naturelles répertoriées.
 
 Depuis 1904, année où il a accueilli l'Exposition universelle à [[Géographie/Saint-Louis]], le Missouri est également connu pour avoir introduit pour la première fois les [[Jeux Olympiques d'été]] sur le sol américain [[Saint-Louis 1904]], marquant une étape majeure dans l'histoire sportive du pays.
-
-###### Archives questions
-
-Dans quel État américain se trouve la ville de [[Sedalia]], où se tient chaque année depuis 1899 le [[Missouri State Fair]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -41,9 +41,3 @@ Un fait étonnant est que la première découverte scientifique des bifidobacté
 Ces bactéries sont particulièrement célèbres pour leur présence dans le yaourt et les produits laitiers fermentés, et c'est en 1985 que [[Nestlé]] a lancé le premier produit laitier enrichi en bifidus actif en [[Suisse]], révolutionnant ainsi l'industrie des probiotiques. 
 
 Un quiz pourrait interroger sur la ville de Paris comme le lieu de découverte ou sur l'année 1899, où [[Henri Tissier]] a fait ses observations révolutionnaires concernant les bifidobactéries.
-
-###### Archives questions
-
-Quel ingrédient clé a été mis en avant dans les années 2000 pour promouvoir les bienfaits probiotiques des yaourts et qui est souvent associé à des marques comme [[Activia]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle bactérie du genre [[Bifidobacterium]], reconnue pour ses bienfaits sur la santé digestive, est souvent désignée dans les produits laitiers grâce à un nom commercial ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,9 +43,3 @@ Cette version de [[Dick Dale]], souvent associée au surf rock, a acquis une ren
 Un fait étonnant est que [[Dick Dale]] a joué cette musique à l'origine pour impressionner un jeune fan de 17 ans qui lui avait demandé de jouer une seule chanson avec sa guitare à une seule corde à la manière d'un joueur de oud. 
 
 Le mot "Misirlou" signifie "Égyptienne" en grec, soulignant l'influence méditerranéenne et orientale sur ce morceau emblématique.
-
-###### Archives questions
-
-Quelle est la chanson interprétée par [[Dick Dale]] en 1962 qui a gagné en popularité après avoir été utilisée dans le film [[Pulp Fiction]] de [[Quentin Tarantino]] en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau traditionnel du [[Moyen-Orient]], popularisé dans le genre [[surf rock]], a été repris par des artistes tels que [[the Beach Boys]] et [[Leonard Cohen]] ? <!-- cm003 remplacée 2026-11-23 -->

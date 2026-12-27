@@ -48,7 +48,3 @@ Il est surtout connu pour ses œuvres majeures telles que la "Critique de la rai
 Fait intéressant, [[Emmanuel Kant]] n'a jamais quitté sa ville natale de [[Königsberg]] tout au long de sa vie, une dévotion presque extrême à sa routine et un cas rare parmi les grands penseurs de son temps. 
 
 Il est décédé en 1804, mais son influence perdure encore aujourd'hui, marquant une transition essentielle entre la pensée traditionnelle et la philosophie moderne.
-
-###### Archives questions
-
-Quel auteur du XVIIIe siècle a influencé de manière significative le développement de la [[philosophie moderne]] et des [[sciences]] avec ses travaux sur l'[[épistémologie]] et l'[[éthique]] ? <!-- cm003 remplacée 2026-11-23 -->

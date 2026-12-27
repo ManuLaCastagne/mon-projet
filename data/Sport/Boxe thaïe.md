@@ -41,11 +41,3 @@ Avec la capacité unique d'utiliser les coudes, les genoux, les poings, et les j
 Un fait étonnant : en 2016, le boxeur thaïlandais [[Saenchai]] a remporté un record impressionnant de plus de 300 victoires professionnelles, un exploit rarement égalé dans le domaine du [[Muay Thai]]. 
 
 La [[boxe thaïe]] est devenue un sport populaire à travers le monde et a même influencé le développement des arts martiaux mixtes dans les années 1990.
-
-###### Archives questions
-
-Quel sport de combat est devenu une discipline officielle des [[Jeux asiatiques]] en [[1998]] à [[Bangkok]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel art martial, originaire de [[Thaïlande]], intègre l'utilisation des coudes et des genoux, et a connu une popularité croissante après avoir été introduit en [[Europe]] dans les années [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport a vu la consécration de [[Buakaw Banchamek]], une véritable légende thaïlandaise, qui a remporté le [[K-1 World MAX]] pour la première fois en [[2004]] ? <!-- cm003 remplacée 2026-11-23 -->

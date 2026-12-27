@@ -47,11 +47,3 @@ Il est surtout connu pour son rôle de théologien et philosophe au sein de l'[[
 Un fait étonnant à propos de lui est qu'il est souvent surnommé le "second [[Augustin]]" en raison de l'ampleur de son œuvre théologique et de son influence sur la pensée chrétienne médiévale. 
 
 [[Hugues de Saint-Victor]] meurt en 1141, laissant derrière lui une carrière marquante qui continue d'inspirer les études médiévales contemporaines.
-
-###### Archives questions
-
-Quel théologien et philosophe du XIIe siècle, célèbre pour ses travaux sur l'encadrement des arts libéraux dans une perspective chrétienne, a enseigné à l'[[Abbaye de Saint-Victor]] à partir de [[1133]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel érudit médiéval, souvent considéré comme un précurseur de l'humanisme pour sa classification des connaissances, a écrit le traité [[Didascalicon]], une œuvre achevée vers [[1127]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel intellectuel influent de l'époque médiévale, né vers [[1096]] et mort en [[1141]], a contribué significativement à l'éducation scolastique et est connu pour avoir fait une distinction claire entre la connaissance théologique et la connaissance scientifique ? <!-- cm003 remplacée 2026-11-23 -->

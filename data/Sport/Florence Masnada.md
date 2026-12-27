@@ -46,9 +46,3 @@ Elle a marqué l'histoire du ski français en devenant la première skieuse à d
 En plus de sa carrière sportive impressionnante, elle a également surpris en remportant la médaille de bronze en combiné aux Championnats du monde de [[Colorado]] en 1989, un exploit inattendu pour l'époque. 
 
 Encore aujourd'hui, elle reste une figure emblématique du sport français, continuant de partager sa passion et son expertise à travers des commentaires sportifs.
-
-###### Archives questions
-
-Quelle skieuse française a participé à quatre éditions consécutives des [[Jeux olympiques d'hiver]] de [[1988]] à [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'équipe de France de ski alpin a remporté la médaille de bronze en combiné lors des [[Jeux olympiques d'hiver]] de [[Nagano]] en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

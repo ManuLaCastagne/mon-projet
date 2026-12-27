@@ -53,11 +53,3 @@ Elles atteignirent leur hauteur maximale il y a environ 480 millions d'années, 
 Une curiosité géographique peu connue est que la plus haute montagne des Appalaches, le [[Mount Mitchell]], situé en [[Caroline du Nord]], culmine à 2 037 mètres et détient le record de l'altitude la plus élevée à l'est du fleuve [[Mississippi (état)]]. 
 
 La région est aussi fameuse pour abriter de nombreuses villes fantômes, résultats de la ruée vers le charbon au 19ème et 20ème siècles, évoquant une période passée de l'histoire industrielle des [[États-Unis]].
-
-###### Archives questions
-
-En [[Amérique du Nord]], quelle chaîne de montagnes s'étend sur environ 2 400 kilomètres de la péninsule de [[Gaspé]] au Canada jusqu'à l'État de [[Alabama]] aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel système montagneux, formé il y a environ 480 millions d'années au cours de l'[[Orogénèse calédonienne]], traverse plusieurs régions de l'est des [[États-Unis]] et du [[Canada]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région montagneuse se déroulait la célèbre migration du peuple des [[Cherokees]] connue sous le nom de [[Trail of Tears]] au début des années 1830 ? <!-- cm003 remplacée 2026-11-23 -->

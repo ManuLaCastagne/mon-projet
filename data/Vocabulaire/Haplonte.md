@@ -28,7 +28,3 @@ Quel terme désigne un organisme dont toutes les cellules sont dans un état [[h
 Le terme "Haplonte" se réfère à un organisme dont les cellules somatiques possèdent un seul ensemble de chromosomes, étant donc haploïdes. 
 
 Dans le règne végétal, de nombreux [[Champignons]] et certaines [[Algues]] suivent ce cycle de vie haplontique, se reproduisant principalement par la division de spores. Ce concept a été largement étudié et décrit par de célèbres biologistes comme [[Gregor Mendel]], bien que son impact direct sur la théorie génétique moderne vienne d'avancements ultérieurs. Curieusement, l'étude des cycles haplontiques chez certaines algues a également contribué au développement de techniques révolutionnaires en bioingénierie, influençant le travail de chercheurs comme [[Jean-David Rochaix]].
-
-###### Archives questions
-
-Quel mot décrit un type d'organisation des cycles de vie rencontrée chez quelques [[algues]] et [[myxomycète]], caractérisée par un seul jeu de chromosomes dans chaque [[cellule]]? <!-- cm003 archivée 2026-11-23 -->

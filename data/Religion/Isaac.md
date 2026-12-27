@@ -43,7 +43,3 @@ Un fait étonnant à propos d'[[Isaac]] est qu'il est le seul des patriarches bi
 Sa naissance, survenue en 1896 avant notre ère selon la tradition juive, est considérée comme un miracle puisque [[Sarah]] avait environ 90 ans à cette époque, un âge où concevoir un enfant était déjà perçu comme impossible. 
 
 [[Isaac]] a également une réputation de longévité, ayant vécu jusqu'à l'âge de 180 ans, mourant en 1716 avant notre ère, ce qui fait de lui le patriarche ayant vécu le plus longtemps après [[Abraham]].
-
-###### Archives questions
-
-Quel personnage de la [[Bible]] a vu la naissance de ses fils [[Jacob]] et [[Ésaü]] en l'an -1764 ? <!-- cm003 remplacée 2026-11-23 -->

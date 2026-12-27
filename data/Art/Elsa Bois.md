@@ -45,11 +45,3 @@ Elle a commencé à apprendre la danse à l'âge de quatre ans et a depuis perfe
 Fait étonnant, peu connu, [[Elsa Bois]] a remporté un concours international de danse à [[Blackpool]], renommé pour son exigence, quand elle avait seulement 18 ans. 
 
 En dehors de sa carrière de danseuse, [[Elsa Bois]] poursuit également des études en [[psychologie]] à l'université, témoignant ainsi d'une capacité remarquable à allier passion artistique et académique.
-
-###### Archives questions
-
-Dans quelle émission télévisée de [[TF1]] diffusée en 2021 a participé [[Elsa Bois]] en tant que danseuse professionnelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la famille d'[[Elsa Bois]] a également participé à [[Danse avec les stars]] en 2022, établissant un lien familial direct dans le programme ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel âge avait [[Elsa Bois]] lorsqu'elle a rejoint le casting de [[Danse avec les stars]] pour la première fois en 2021 ? <!-- cm003 archivée 2026-11-23 -->

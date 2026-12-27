@@ -50,11 +50,3 @@ S'établissant en France en 1946, son œuvre explore fréquemment les thèmes de
 Fait étonnant, quelques-unes de ses œuvres ont été interprétées en chansons par son petit-fils, le célèbre musicien [[M]] (Mathieu Chedid), marquant ainsi une collaboration intergénérationnelle rare et créative dans la littérature et la musique. 
 
 En 2009, elle obtient la reconnaissance de son parcours littéraire en remportant, entre autres, le prestigieux Grand Prix de Poésie de l'[[Académie française]].
-
-###### Archives questions
-
-Quelle poétesse, née au [[Caire]] en 1920, est également la grand-mère du célèbre chanteur français [[Matthieu Chedid]], alias «[[-M-]]» ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a reçu de nombreuses distinctions pour son œuvre, notamment le [[Grand prix de la francophonie]] de l'Académie française en 2009 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel auteur a écrit le roman «[[L'Autre]]», publié en 1991, qui explore les thèmes de l'identité et de l'altérité ? <!-- cm003 remplacée 2026-11-23 -->

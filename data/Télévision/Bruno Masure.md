@@ -45,11 +45,3 @@ Un fait étonnant à son sujet est qu'il détient le record du plus grand nombre
 Il est également reconnu pour son esprit satirique et ses publications écrites, ayant publié plusieurs ouvrages humoristiques après sa carrière à la télévision. 
 
 [[Bruno Masure]] est diplômé de l'[[Institut d'études politiques de Paris]] et a également étudié au [[Centre de formation des journalistes]], deux institutions réputées en France.
-
-###### Archives questions
-
-Quel journaliste emblématique de [[France Télévisions]] a doublé le héros du film d'animation de [[2003]], [[Sinbad: Legend of the Seven Seas]], pour sa version française ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel présentateur a reçu plusieurs [[7 d'Or]] pour son rôle au [[journal télévisé de TF1]] entre [[1990]] et [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a remporté la [[3ème saison]] de la version spéciale célébrités de l'émission [[Pyramide]] en [[1997]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,11 +46,3 @@ Il n'a laissé aucun écrit, et toutes les connaissances sur ses pensées provie
 Un fait étonnant et peu connu est que [[Socrate]] était célèbre pour sa résistance physique incroyable; selon les écrits de [[Xénophon]], il pouvait rester debout immobile et en pleine réflexion pendant des heures, voire toute une journée, un talent pouvant inspirer une question de quiz sur ses habitudes de concentration. 
 
 Il est mort en 399 avant J.-C. en buvant la ciguë, condamné à mort par les autorités athéniennes sous l'accusation de corrompre la jeunesse et d'impiété.
-
-###### Archives questions
-
-Quel philosophe a influencé les courants de la pensée scientifique occidentale en promouvant le dialogue et le raisonnement dialectique pendant le [[Vème siècle av. J.-C.]], préfigurant ainsi la méthode scientifique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre philosophe figure sur la fresque de [[Raphaël]], ''[[L'École d'Athènes]]'', et est souvent considéré comme un pionnier des approches critiques et rationnelles qui ont fondé les bases de la pensée scientifique moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe grec de l'[[Antiquité]] est célèbre pour avoir déclaré lors de son procès en [[399 av. J.-C.]] : « Tout ce que je sais, c'est que je ne sais rien » ? <!-- cm003 remplacée 2026-11-23 -->

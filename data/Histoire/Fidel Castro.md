@@ -49,11 +49,3 @@ En tant que dirigeant de Cuba, Castro a établi un État communiste et a mainten
 Un fait étonnant à propos de Fidel Castro est qu'il détient le record du discours le plus long jamais prononcé aux [[Nations Unies]], durant 4 heures et 29 minutes, en [[1960]].  
 
 En [[2008]], Castro a officiellement cédé le pouvoir en raison de problèmes de santé, mettant fin à près d'un demi-siècle de règne.
-
-###### Archives questions
-
-Quel dirigeant a joué un rôle clé dans la crise des [[Missiles de Cuba]] en [[1962]], rapprochant dangereusement les [[États-Unis]] et l'[[Union soviétique]] d'une confrontation nucléaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel leader révolutionnaire cubain a survécu à plus de 600 tentatives d'assassinat orchestrées principalement par la [[CIA]] au cours de la [[Guerre froide]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef d'État a prononcé le discours le plus long jamais enregistré aux [[Nations Unies]], durant 4 heures et 29 minutes, en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->

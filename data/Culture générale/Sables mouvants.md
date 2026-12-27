@@ -30,9 +30,3 @@ Quel phénomène géologique avait intrigué les scientifiques jusqu'à ce qu'un
 Les [[Sables mouvants]] sont des sols saturés en eau qui perdent leur cohésion lorsqu'ils sont soumis à des vibrations ou à une pression brusque, provoquant un phénomène d'enlisement. Ce phénomène naturel peut être rencontré dans divers environnements, notamment autour de certaines rivières et marécages célèbres comme la [[Vallée de la Mort]] en [[Géographie/Californie]], où les visiteurs doivent être prudents en raison des nombreuses occurrences de sables mouvants.
 
 Bien qu'ils puissent sembler dangereux, les experts soulignent que dans les sables mouvants de la [[Baie de Morecambe]] au [[Royaume-Uni]], la flottabilité du corps humain empêche généralement l'enlisement complet, rendant les films d'aventure hollywoodiens quelque peu exagérés. Fait surprenant, la plus grande étendue continue de sables mouvants au monde se trouve dans la [[Vallée de Cusuco]] au [[Honduras]], et a été mesurée à environ 15 kilomètres carrés en 1947, un détail souvent ignoré dans les questions de géographie classiques.
-
-###### Archives questions
-
-Quel phénomène naturel, souvent associé aux films d'aventure, se trouve principalement dans les zones humides telles que les marécages et les embouchures de rivières et a été expliqué en détail par [[Paolo Bacigalupi]] dans son roman [[The Water Knife]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle masse fluide qui peut piéger des objets et des personnes a été étudiée dans les films pour son apparence dramatique et utilisée de manière scientifique pour la première fois dans une publication par [[Bonn]], [[Rodts]] et [[Hulin]] en 2005 ? <!-- cm003 archivée 2026-11-23 -->

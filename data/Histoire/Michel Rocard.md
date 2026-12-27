@@ -42,7 +42,3 @@ Ancien Premier ministre de [[France]], de 1988 à 1991 sous la présidence de [[
 Un fait étonnant à son sujet est qu'il a été membre des [[Éclaireuses et Éclaireurs de France]], un mouvement scout laïque, où il a acquis de précieuses compétences en leadership et en organisation dès ses jeunes années. 
 
 Il a également été, avant sa carrière politique majeure, inspecteur des finances, un poste prestigieux en [[France]], avant de se tourner totalement vers la politique.
-
-###### Archives questions
-
-Quel ancien Premier ministre a lancé, en [[1990]], le mouvement politique des [[Verts]] en France sous le nom de [[Nouvelle Gauche]] ? <!-- cm003 archivée 2026-11-23 -->

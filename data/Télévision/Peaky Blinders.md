@@ -43,7 +43,3 @@ Elle est centrée sur la famille [[Shelby]], un clan de gangsters opérant à [[
 Fait étonnant : Lors de sa cinquième saison, diffusée en [[2019]], le premier épisode a attiré un impressionnant nombre de téléspectateurs record pour une première diffusion sur la [[BBC One]] depuis sa création, avec 6,2 millions de spectateurs.
 
 Le style vestimentaire distinctif des [[Peaky Blinders]], notamment leurs casquettes à lames de rasoir cachées dans les rebords, est devenu iconique et a influencé la mode contemporaine même si les preuves historiques sur l'usage de ces lames restent limitées.
-
-###### Archives questions
-
-Quel programme télévisé britannique a été inspiré par des récits transmis au créateur [[Steven Knight]] par son père, sur la jeunesse dans les [[West Midlands]] au début du [[20ème siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

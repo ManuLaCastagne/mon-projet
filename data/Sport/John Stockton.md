@@ -46,9 +46,3 @@ Il est surtout connu pour sa carrière exceptionnelle de basketteur dans la [[NB
 Un fait étonnant : [[John Stockton]] détient toujours le record du plus grand nombre de passes décisives en carrière dans l'histoire de la [[NBA]], avec un total impressionnant de 15 806 passes. 
 
 En 1996, il a également été élu parmi les 50 meilleurs joueurs de l'histoire de la [[NBA]], soulignant sa contribution et son impact sur le sport.
-
-###### Archives questions
-
-Dans quel sport professionnel le joueur [[John Stockton]] est-il reconnu pour avoir obtenu le record du plus grand nombre de passes décisives avec un total de 15 806 assists avant sa retraite ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre meneur de jeu a reçu une invitation à l'[[NBA All-Star Game]] à dix reprises durant sa carrière entre 1989 et 2000 en tant que joueur des [[Utah Jazz]] ? <!-- cm003 remplacée 2026-11-23 -->

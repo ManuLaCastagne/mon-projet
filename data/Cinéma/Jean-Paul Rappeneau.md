@@ -47,11 +47,3 @@ Quel réalisateur participe à l'écriture de ''[[Zazie dans le métro (film)|Za
 [[Jean-Paul Rappeneau]] est un réalisateur et scénariste français renommé, connu pour des œuvres marquantes qui ont laissé leur empreinte sur le cinéma français. Il s'est fait connaître grâce à [[La Vie de château]] en 1966, un film qui a remporté le prix Louis-Delluc. L'un de ses films les plus célèbres, [[Cyrano de Bergerac]], réalisé en 1990, a non seulement reçu dix Césars mais également été nominé aux [[Academy Awards]]. 
 
 En 1995, il a réalisé [[Le Hussard sur le toit (film)|Le Hussard sur le toit]], une adaptation du roman de [[Jean Giono]], qui a solidifié sa réputation de maître dans l'art des fresques historiques.
-
-###### Archives questions
-
-Quel réalisateur, connu pour avoir réalisé [[Cyrano de Bergerac]] en 1990, a remporté le [[César du meilleur réalisateur]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste, né en 1932, a collaboré avec [[Alain Resnais]] en tant que scénariste sur le film [[L'Homme de Rio]] en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a eu l'honneur d'avoir son film [[Cinéma/Le Hussard sur le toit]] nommé pour l'[[Oscar du meilleur film étranger]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Bien que célèbre pour ses compositions ordonnées et ses sujets historiques ou
 Dans les années 1640, il a été brièvement peintre de la cour du roi [[Louis XIII]], mais il est rapidement retourné à [[Rome]], où il a produit certaines de ses œuvres majeures. 
 
 Poussin est mort en 1665, laissant derrière lui un impact durable sur l'art européen, influençant des générations d'artistes bien au-delà de son époque.
-
-###### Archives questions
-
-Quel artiste, connu pour son approche classique et sa représentation des histoires bibliques et mythologiques, a peint "[[Les Bergers d'Arcadie]]" ou "[[L'enlèvement des Sabines]]" en [[1637-1638]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, célèbre pour son influence sur le développement de l’[[art [[baroque]] français]], a été nommé Premier Peintre du Roi sous le règne de [[Louis XIV]] en 1641 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1665, quel peintre a peint "[[L'Inspiration du Poète]]" ? <!-- cm003 remplacée 2026-11-23 -->

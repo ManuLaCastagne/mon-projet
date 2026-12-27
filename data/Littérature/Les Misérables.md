@@ -52,13 +52,3 @@ Parmi les personnages mémorables, on trouve [[Jean Valjean]], un ancien forçat
 Ce roman est souvent reconnu pour son impact social et littéraire profond, qui a transcendé les frontières, inspirant des adaptations théâtrales, musicales, et cinématographiques dans le monde entier.
 
 Un fait étonnant est que "Les Misérables" a été publié en feuilleton avant de paraître intégralement en livre, et il bat un record en devenant l'un des premiers succès de librairie international grâce à ses ventes phénoménales, notamment un accueil triomphal aux États-Unis où il a été publié peu de temps après sa sortie en France, marquant ainsi un jalon dans la mondialisation de la littérature.
-
-###### Archives questions
-
-Dans quelle mini-série diffusée à partir de 2000 sur TF1 retrouve-t-on [[Gérard Depardieu]], [[Christian Clavier]] et [[John Malkovich]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre roman de [[Victor Hugo]], publié en 1862, a pour intrigue principale les luttes des classes sociales en France au XIXe siècle et met en scène des personnages inoubliables comme [[Jean Valjean]] et [[Javert]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel grand ouvrage littéraire a été inspiré par l'insurrection de juin 1832, un événement historique où les Parisiens se sont soulevés dans une révolte contre le roi [[Louis-Philippe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre a été adapté en comédie musicale de renommée mondiale, jouée pour la première fois à Londres en 1985, avec des chansons mémorables telles que "I Dreamed a Dream" et "Do You Hear the People Sing?" ? <!-- cm003 remplacée 2026-11-23 -->

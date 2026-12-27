@@ -51,11 +51,3 @@ Ce promontoire majestueux culmine à 307 mètres au-dessus de la mer de [[Barent
 Un fait étonnant est que le véritable point le plus au nord du continent européen est en réalité [[Knivskjellodden]], situé à environ 1 450 mètres au nord-ouest de Cap Nord, mais moins accessible aux touristes. 
 
 La première expédition documentée à atteindre [[Cap Nord]] date de 1664, conduite par un prêtre italien nommé [[Francesco Negri]], marquant ainsi le début de l'histoire moderne du tourisme dans cette région reculée.
-
-###### Archives questions
-
-Quel est le nom du point le plus au nord de [[l'Europe]] continentale, souvent confondu avec [[Nordkapp]], situé en [[Géographie/Norvège]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, surnommé le bout du monde, a été installé une station météorologique norvégienne en 1899 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site touristique atrractif accueille un centre d'information depuis 1988, offrant une vue sur l'océan Arctique ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

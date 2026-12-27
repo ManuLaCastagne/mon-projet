@@ -39,9 +39,3 @@ Quel film se déroule en 2154 sur Pandora, une des lunes de la planète géante 
 ###### Description
 
 Le film "[[Avatar]]", réalisé par [[James Cameron]], a été initialement sorti en 2009 et demeure l'un des films les plus lucratifs de l'histoire du cinéma. L'histoire se déroule sur la planète fictive de [[Pandora]], où les humains exploitent un minerai précieux nommé [[unobtanium]], entraînant des conflits avec les habitants indigènes, les [[Na'vi]]. [[Sam Worthington]] incarne le personnage principal, [[Jake Sully]], un ancien marine devenu un avatar, qui tombe amoureux de [[Neytiri]], jouée par [[Zoë Saldaña]]. En 2010, lors de la cérémonie des [[82ème Oscars]], "Avatar" a reçu neuf nominations et a remporté trois prix, dont ceux des meilleurs effets visuels, de la meilleure direction artistique et de la meilleure cinématographie.
-
-###### Archives questions
-
-Quel film a marqué la première utilisation commerciale du système de capture de mouvement [[Facial Performance Replacement]] pour améliorer la performance d'acteurs en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film se déroule sur la lune fictive de [[Pandora]] et a popularisé l'utilisation de la technologie [[3D]] dans le cinéma moderne ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Réalisé par [[Chuck Russell]], ce long métrage met en vedette [[Jim Carrey]] 
 Grâce à cette découverte, Stanley adopte une personnalité exubérante et attire l'attention de [[Tina Carlyle]], jouée par [[Cameron Diaz]] dans son premier rôle majeur au cinéma. 
 
 Le film a connu un grand succès au box-office et a contribué à propulser Jim Carrey et Cameron Diaz sur le devant de la scène hollywoodienne.
-
-###### Archives questions
-
-Dans quelle comédie des années [[90]], la performance de [[Cameron Diaz]] a-t-elle marqué ses débuts au cinéma en tant que [[Tina Carlyle]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 1994 a révélé l'acteur [[Jim Carrey]] au grand public grâce à son rôle d'un employé de banque timide transformé en un personnage excentrique par un masque magique ? <!-- cm003 remplacée 2026-11-23 -->

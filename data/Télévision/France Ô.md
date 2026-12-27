@@ -44,9 +44,3 @@ Elle appartenait au groupe [[France Télévisions]] et était dédiée à promou
 Un fait étonnant est que cette chaîne a été lancée à l'occasion de l'année des "Outre-mer" proclamée par [[Jacques Chirac]] en [[2005]], ce qui souligne l'importance politique et culturelle accordée par le gouvernement français à cette initiative. 
 
 Malgré ses objectifs ambitieux, [[France Ô]] a connu des audiences relativement basses, ce qui a mené à sa fermeture le 31 août [[2020]].
-
-###### Archives questions
-
-Quel canal, reconnu pour avoir diffusé des programmes comme "Les Témoins d'Outre-mer" et "Archipels", a cessé d'émettre définitivement sur la TNT le 31 août [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réseau de télévision français, symbolisé par une programmation visant à promouvoir les cultures des départements et territoires d'outre-mer, a été créé en [[2005]] et a tiré sa révérence au profit de contenus numériques sur le site du groupe [[France Télévisions]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

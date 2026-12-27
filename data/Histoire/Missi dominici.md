@@ -41,7 +41,3 @@ Ils se déplaçaient généralement par paires, composées d'un ecclésiastique 
 Un fait étonnant est que les missi dominici avaient le pouvoir exceptionnel de remplacer les fonctionnaires locaux qui ne respectaient pas les lois, une prérogative rare au Moyen Âge, témoignant de leur importance stratégique pour le maintien de l'ordre impérial.
 
 Cette institution a perduré même après le règne de [[Louis le Pieux]], fils de [[Charlemagne]], jusqu'à son déclin au milieu du IXe siècle, illustrant l'efficacité de ce dispositif dans le contrôle administratif de l'empire.
-
-###### Archives questions
-
-Quel était le nom du personnel officiel envoyé par l'autorité centrale pour inspecter et contrôler les provinces lors des sessions annuelles, joué notamment entre [[Charlemagne]] et ses fidèles à partir de [[789]] ? <!-- cm003 archivée 2026-11-23 -->

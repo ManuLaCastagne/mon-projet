@@ -48,11 +48,3 @@ Il tire son nom de l'ancienne [[abbaye de Saint-Germain-des-Prés]], fondée au 
 Un fait étonnant sur [[Saint-Germain des Prés]] est qu'il a accueilli le premier [[café]] de Paris en 1686, le [[Café Procope]], qui devint un lieu de rencontre pour de célèbres figures comme [[Voltaire]] et [[Rousseau]]. 
 
 Ce quartier est également reconnu pour ses contributions à l'art et à la culture, abritant des institutions renommées telles que le théâtre de l'[[Odéon]] et le mythique [[Café de Flore]], qui a été un point de rassemblement pour les intellectuels de l'après-guerre, notamment [[Jean-Paul Sartre]] et [[Simone de Beauvoir]].
-
-###### Archives questions
-
-Quel est le quartier de [[Paris]] qui a été le cœur intellectuel et artistique de la capitale au XXe siècle, notamment dans les années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel quartier de [[Paris]] contient une abbaye datant du VIe siècle et est devenu célèbre à la fin du XVIIIe siècle sous l'influence de [[Rousseau]] et des [[Philosophes des Lumières]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le quartier [[parisien]] qui, en 1981, est devenu le premier secteur sauvegardé urbain grâce à la Loi Malraux de 1962 ? <!-- cm003 remplacée 2026-11-23 -->

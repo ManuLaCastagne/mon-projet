@@ -32,11 +32,3 @@ Présent en [[Europe]] et en [[Asie]], il joue un rôle crucial dans le contrôl
 Un fait étonnant sur le putois est qu'il est capable de s'enfoncer dans des terriers de plus de deux mètres de profondeur pour capturer ses proies, démontrant une remarquable capacité à explorer des habitats souterrains. 
 
 En captivité, un putois a été enregistré comme ayant vécu jusqu'à 14 ans, un âge exceptionnellement avancé pour cette espèce, surpassant de loin l'espérance de vie moyenne de ces mustélidés à l'état sauvage.
-
-###### Archives questions
-
-Dans l'univers de [[Looney Tunes]], quel animal est représenté par le personnage de [[Pépé le Pew]], introduit pour la première fois en [[1945]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment se nomme l'animal principalement responsable des mauvaises odeurs dans la série animée [[Les Fous du volant]] diffusée pour la première fois en [[1968]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Lors des élections du symbole national en [[Nouvelle-Zélande]] en [[2013]], quel animal a accidentellement reçu une voix, créant une anecdote humoristique parmi le public ? <!-- cm003 archivée 2026-11-23 -->

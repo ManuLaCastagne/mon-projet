@@ -51,9 +51,3 @@ Formation volcanique composée de trois sommets distincts, le célèbre sommet [
 Fait étonnant, chaque année les neiges éternelles du Kilimandjaro perdent un peu de leur étendue, et il est estimé qu'elles auront complètement disparu d'ici 2050 si le réchauffement climatique se poursuit à la même vitesse.
 
 En 1889, le premier Européen à atteindre son sommet fut [[Hans Meyer]], accompagné de [[Ludwig Purtscheller]], marquant un jalon dans l'histoire de l'alpinisme.
-
-###### Archives questions
-
-Quelle montagne emblématique d'[[Afrique]] culmine à 5 895 mètres et est située en [[Tanzanie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sommet africain, recouvert d'une calotte glaciaire qui a diminué de 85 % depuis 1912, est une destination populaire pour les randonneurs et les alpinistes ? <!-- cm003 remplacée 2026-11-23 -->

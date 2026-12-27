@@ -51,11 +51,3 @@ Il est particulièrement connu pour son tableau controversé "L'Origine du monde
 Fait étonnant, Courbet a été emprisonné en 1871 pour avoir participé à la destruction de la colonne Vendôme à Paris, symbole de l'autorité impériale, un acte qui lui coûtera son retour en France après son exil. 
 
 Un autre record remarquable est que Courbet a été l'un des premiers artistes à exposer ses œuvres personnelles au [[Pavillon du Réalisme]] en 1855, après avoir refusé d'exposer à l'Exposition universelle cette même année, marquant ainsi l'une des premières expositions d'artistes indépendants sous la forme que l'on connaît aujourd'hui.
-
-###### Archives questions
-
-Quel artiste, connu pour son engagement contre l'Académie des Beaux-Arts, a ouvert sa propre exposition en face de l'[[Exposition Universelle de 1855]] à Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre réaliste français a créé le scandale avec son œuvre [[L'Origine du monde]] en 1866 ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel maître du réalisme a été emprisonné en 1871 pour sa participation à la destruction de la [[Colonne Vendôme]] pendant la [[Commune de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

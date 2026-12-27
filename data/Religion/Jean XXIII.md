@@ -46,7 +46,3 @@ Devenu pape en 1958, il a convoqué le concile œcuménique Vatican II, un évé
 Un fait étonnant au sujet de [[Jean XXIII]] est qu'il a été le premier pape à recevoir le prestigieux prix Balzan pour l'humanité, la paix et la fraternité entre les peuples en 1963. 
 
 Il est décédé le 3 juin 1963 et a été canonisé par le pape [[François]] le 27 avril 2014, devenant l'un des rares papes à avoir été canonisé au XXIe siècle.
-
-###### Archives questions
-
-Quel [[pape]] élu en [[1958]] a convoqué le [[concile Vatican II]] en [[1962]]? <!-- cm003 remplacée 2026-11-23 -->

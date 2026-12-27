@@ -42,9 +42,3 @@ Ce livre est notamment célèbre pour le récit poignant du crash dans le déser
 Un fait étonnant est que ce roman pensé par le [[Grand Prix du Roman de l'Académie française]] l'année de sa sortie, confirmant le statut de [[Saint-Exupéry]] comme l'un des auteurs les plus respectés de son temps. 
 
 En 1944, [[Antoine de Saint-Exupéry]] a disparu mystérieusement lors d'un vol de reconnaissance pendant la [[Seconde Guerre mondiale]], un mystère qui a seulement trouvé une réponse partielle en 1998 lorsque des débris de son avion ont été retrouvés au large de [[Marseille]].
-
-###### Archives questions
-
-Quel livre de [[Antoine de Saint-Exupéry]], publié en 1939, tire son titre du chapitre III de [[Pensées]] de [[Blaise Pascal]] et relate de son crash dans le [[Sahara]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage trouve-t-on une célèbre citation de [[Saint-Exupéry]] qui débute par "[[Être homme, c'est précisément être responsable]]" ? <!-- cm003 remplacée 2026-11-23 -->

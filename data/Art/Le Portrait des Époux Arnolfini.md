@@ -48,11 +48,3 @@ Un fait étonnant à propos de cette peinture est qu'elle est l'une des premièr
 "Le Portrait des Époux Arnolfini" est conservé à la [[National Gallery]] de Londres depuis 1842 et continue d'intriguer les historiens de l'art avec ses symbolismes et ses détails cachés.
 
 Ce tableau est présent dans le générique de [[Desperate Housewives]].
-
-###### Archives questions
-
-uel chef-d'œuvre de [[Jan van Eyck]], réalisé en 1434, est connu pour ses détails remarquablement réalistes, notamment dans le reflet du miroir convexe ? <!-- cm003 remplacée 2026-11-23 -->
-
-QEn 1434, quel couple fortuné de la bourgeoisie commerçante des Flandres est peint par [[Jan Van Eyck]], aujourd'hui conservée à la [[National Gallery]] de Londres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau célèbre utilise une technique de glacis innovante de l'époque qui contribue à sa richesse de couleurs et son rendu lumineux, et qui est conservé à la [[National Gallery]] de [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->

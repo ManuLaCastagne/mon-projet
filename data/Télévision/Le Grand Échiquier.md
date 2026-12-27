@@ -42,9 +42,3 @@ Connu pour sa durée exceptionnelle, chaque épisode pouvait durer jusqu'à quat
 Un fait étonnant est que l'émission a été l'une des premières à accueillir des artistes de prestigieux milieux culturels très divers, allant de l'opéra au jazz, sur un même plateau. 
 
 Après une longue interruption, [[Le Grand Échiquier]] a fait son grand retour en 2018, reprenant ainsi son rôle de vitrine culturelle unique sur la chaîne [[France 2]].
-
-###### Archives questions
-
- Dans quelle émission culturelle, créée par [[Jacques Chancel]] et revenue à l'antenne en 2018, des danseurs sont-ils régulièrement invités ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle émission, diffusée pour la première fois en 1958, le public a-t-il pu découvrir des prestations en direct d'artistes tels que [[Vladimir Horowitz]] et [[Leonard Bernstein]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ La capitale du [[Cambodge]], [[Phnom Penh]], est une métropole dynamique situé
 Le [[Palais Royal de Phnom Penh]], construit en 1860, illustre le riche patrimoine architectural khmer, tandis que le [[Musée national du Cambodge]], inauguré en 1920, abrite une impressionnante collection d'art et d'artefacts. 
 
 Phnom Penh a été profondément marquée par l'ère des [[Khmer rouges]], notamment avec le tristement célèbre centre de détention [[S-21]] (aujourd'hui le musée du [[Génocide Tuol Sleng]]) qui rappelle les événements tragiques des années 1970.
-
-###### Archives questions
-
-Quelle ville est réputée pour sa place centrale dans le renouveau du [[Bouddhisme]] au [[Cambodge]], notamment grâce au [[Wat Phnom]], un temple bouddhiste historique et lieu de pèlerinage majeur? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, fondée en 1434, est devenue la capitale du [[Cambodge]] après que la reine [[Penh]] y ait fait construire une pagode sur une colline? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle capitale asiatique est traversée par les rivières [[Tonlé Sap]] et [[Mékong]] et a connu une croissance démographique exponentielle depuis les années 1990? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

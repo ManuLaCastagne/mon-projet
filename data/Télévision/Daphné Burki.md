@@ -41,11 +41,3 @@ Elle a animé plusieurs émissions, notamment sur la chaîne [[Canal+]], où ell
 Fait étonnant, elle est devenue la [[première femme]] à présenter seule l'émission "[[La Nouvelle Édition]]" en 2012, un rôle auparavant tenu par [[Ali Baddou]]. 
 
 En plus de sa carrière à la télévision, [[Daphné Bürki]] est également reconnue pour son style avant-gardiste et sa passion pour la mode, ayant même travaillé un temps comme styliste pour [[John Galliano]].
-
-###### Archives questions
-
-Quelle personnalité de la télévision a rejoint [[France 2]] en [[2017]] pour prendre les rênes de l'émission [[Je t'aime, etc.]] diffusée en milieu d'après-midi ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur de télévision a présenté la cérémonie des [[César]] en [[2019]] tout en arborant une imposante robe rouge signée [[Guillaume Henry]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel visage familier de la télévision, ancien chroniqueur de [[L'Édition Spéciale]] sur [[Canal+]], a débuté sa carrière à la télévision en [[2004]] comme présentatrice d'une émission sur [[Fashion TV]] ? <!-- cm003 remplacée 2026-11-23 -->

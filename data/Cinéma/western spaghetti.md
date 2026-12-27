@@ -42,7 +42,3 @@ Les films les plus célèbres de ce genre ont souvent été réalisés par des [
 Un fait étonnant est que le film "Le Bon, la Brute et le Truand", sorti en 1966, a été tourné avec un budget modeste mais est devenu l'un des westerns les plus rentables, influençant durablement le cinéma mondial.
 
 Fait peu connu, l'expression "western spaghetti" a été popularisée en 1967 par les critiques de cinéma français pour décrire ces films produits et souvent tournés en [[Europe]].
-
-###### Archives questions
-
-Quel terme se réfère à un style de films se déroulant dans le Far West, principalement produits en [[Italie]] et ayant souvent un ton plus cynique que leurs homologues américains ? <!-- cm003 archivée 2026-11-23 -->

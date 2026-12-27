@@ -43,9 +43,3 @@ Avec des membres emblématiques tels que [[Roger Waters]], [[David Gilmour]], [[
 Un fait étonnant soulignant leur influence, l'album [[The Wall]], sorti en 1979, a inspiré la construction d'un mur à grande échelle lors de leurs concerts, symbolisant des thèmes de séparation et d'isolement, scénario qui a rarement été vu dans des représentations musicales à cette époque. 
 
 En 1994, l'album [[The Division Bell]] a confirmé l'impact durable de [[Pink Floyd]] en atteignant le sommet des charts dans plus de dix pays, prouvant que le groupe avait encore le pouvoir de captiver et d'innover, même après plusieurs décennies dans l'industrie musicale.
-
-###### Archives questions
-
-Quel groupe a enregistré l'album [[The Wall]] en 1979, intégrant des éléments narratifs inspirés par l'enfance et la vie de [[Roger Waters]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a collaboré avec la compagnie [[EMI]] pour publier le premier album quadriphonique au monde avec "[[Atom Heart Mother]]" en 1970 ? <!-- cm003 remplacée 2026-11-23 -->

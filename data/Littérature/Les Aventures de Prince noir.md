@@ -45,11 +45,3 @@ Ce texte se distingue par son récit innovant qui se déroule du point de vue du
 Une anecdote fascinante est que ce livre est souvent crédité d'avoir contribué à l'amélioration des conditions de vie des chevaux au Royaume-Uni à l'époque, devenant un best-seller peu après sa publication malgré les réticences initiales des éditeurs. 
 
 Fait étonnant, [[Les Aventures de Prince noir]] est l'un des livres les plus vendus dans le monde, avec environ [[50 millions]] d'exemplaires écoulés à ce jour, un chiffre remarquable pour un roman du XIXe siècle.
-
-###### Archives questions
-
-Quel est le titre original du livre traduit en français par [[Les Aventures de Prince noir]], considéré comme un classique de la littérature pour enfants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman publié en 1877 par [[Anna Sewell]] un cheval noir raconte-t-il lui-même son histoire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre littéraire célèbre trouve-t-on une critique des mauvais traitements infligés aux chevaux au [[XIXe siècle]] en Angleterre ? <!-- cm003 remplacée 2026-11-23 -->

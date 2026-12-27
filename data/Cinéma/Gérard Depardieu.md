@@ -56,20 +56,6 @@ Fait étonnant : en 2013, [[Gérard Depardieu]] est entré dans le [[Livre Guinn
 
 En parallèle de sa carrière cinématographique, [[Gérard Depardieu|Depardieu]] s'est également illustré dans le domaine du vin en acquérant plusieurs vignobles en [[Bordeaux]] et en [[Loire]], soulignant ainsi sa passion pour l'œnologie.
 
-###### Archives questions
-
-Dans quel film de [[Ridley Scott]] sorti en 1492 [[Gérard Depardieu]] incarne-t-il le célèbre explorateur [[Christophe Colomb]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel acteur [[Gérard Depardieu]] a-t-il partagé l'affiche dans le film [[La Chèvre]] sorti en 1981, marquant le début d'une collaboration fructueuse avec le réalisateur [[Francis Veber]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film français de [[Maurice Pialat]], récompensé de la [[Palme d'Or]] au [[Festival de Cannes]] en 1987, [[Gérard Depardieu]] joue-t-il le rôle principal de [[Loulou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Peter Weir]] sorti en 1990 [[Gérard Depardieu]] partage-t-il l'affiche avec [[Andie MacDowell]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur français a joué dans le film [[Green Card]], qui a remporté le [[Golden Globe]] du meilleur acteur dans une comédie ou une comédie musicale en 1991 ? <!-- fusion 2026-12-22 : reprise de « Depardieu », écartée à la main -->
-
-En 1985, quel acteur a interprété le rôle de [[Cyrano de Bergerac]] dans une adaptation cinématographique qui lui a valu le César du meilleur acteur en 1991 ? <!-- fusion 2026-12-22 : reprise de « Depardieu », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Depardieu » -->

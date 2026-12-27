@@ -47,7 +47,3 @@ Ce long-métrage a valu à l'acteur [[Dustin Hoffman]] l'[[Oscar du meilleur act
 [[Meryl Streep]], qui incarne [[Joanna Kramer]], a également remporté l'[[Oscar de la meilleure actrice dans un second rôle]] pour sa performance mémorable. 
 
 Le film, basé sur le roman éponyme de [[Avery Corman]], a été récompensé par cinq Oscars au total lors de la [[52e cérémonie des Oscars]] en 1980.
-
-###### Archives questions
-
-Quel long métrage de Robert Benton *met* en scène un publicitaire quitté par sa femme qui se retrouve seul pour élever son fils ? <!-- cm003 remplacée 2026-11-23 -->

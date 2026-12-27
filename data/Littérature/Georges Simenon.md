@@ -49,13 +49,3 @@ Né à [[Géographie/Liège]] le 13 février 1903, il commence sa carrière litt
 Fait étonnant, [[Simenon]] détient le record du nombre de romans écrits par un seul auteur, avec plus de 400 titres à son actif, dont 75 mettant en scène le commissaire [[Maigret]]. 
 
 Il s'installe définitivement en Suisse en 1957, où il poursuit son activité littéraire jusqu'à son décès en 1989 à [[Lausanne]].
-
-###### Archives questions
-
-Quel célèbre écrivain belge, créateur du personnage de [[Maigret]], a écrit près de 200 romans et 158 nouvelles au cours de sa carrière, notamment dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, connu pour sa productivité impressionnante, a été inclus en 1971 dans le [[Guinness Book of Records]] pour le nombre de livres publiés sous différents pseudonymes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, directeur de la Revue littéraire belge "[[Cahiers de la Quinzaine]] " en 1920, a ensuite trouvé un énorme succès en France avec ses romans policiers ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 1938, quel romancier publie "[[Touriste de bananes]]", un titre qui évoque le nom donné à [[Tahiti]] à une personne souhaitant s'isoler du monde? <!-- cm003 remplacée 2026-11-23 -->

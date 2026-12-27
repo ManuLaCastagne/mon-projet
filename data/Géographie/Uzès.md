@@ -48,11 +48,3 @@ C'est à [[Uzès]] que se trouve le célèbre [[Duché d'Uzès]], mentionné pou
 Fait étonnant, la Tour Fenestrelle, emblématique clocher de la ville, est le seul exemple en France de clocher rond de style lombard, ressemblant beaucoup au [[Campanile]] de [[Pise]]. 
 
 De plus, [[Uzès]] est particulièrement bien connue pour l'un des plus beaux marchés de Provence, se tenant sur la splendide Place aux Herbes, et dont l'origine remonte au Moyen Âge.
-
-###### Archives questions
-
-Quelle ville abrite la [[Tour Fenestrelle]], célèbre pour sa structure [[romane]] unique en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu est le point de départ de l'ancien [[aqueduc]] qui alimentait [[Nîmes]] en eau, dont le fameux [[Pont du Gard]] fait partie intégrante, construit au 1er siècle après J.-C. ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village a été le premier à posséder un [[ducs de France]], titre attribué en 1565 par [[Charles IX]] ? <!-- cm003 remplacée 2026-11-23 -->

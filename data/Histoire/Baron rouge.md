@@ -42,7 +42,3 @@ Au cours de la [[Première Guerre mondiale]], il est devenu célèbre pour avoir
 Un fait étonnant est qu'il a commencé sa carrière militaire en tant que cavalier avant de se tourner vers l'aviation, un changement qui a marqué l’histoire de l’aviation. 
 
 Il est mort en [[1918]] à l'âge de 25 ans, et son identité en tant que "Baron rouge" continue de fasciner, inspirant de nombreuses œuvres de fiction et documentaires.
-
-###### Archives questions
-
-Qui a piloté le [[Fokker Dr.I]] pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

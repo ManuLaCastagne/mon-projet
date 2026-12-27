@@ -43,7 +43,3 @@ L'un des faits les plus étonnants est que le concept d'Habeas Corpus remonte à
 Certains historiens soulignent d'ailleurs que le recours à l'Habeas Corpus a été temporairement suspendu au cours de l'histoire anglaise, notamment en 1794, pour faire face à la menace de rébellions.
 
 En dehors du Royaume-Uni, l'Habeas Corpus a influencé de nombreux systèmes juridiques à travers le monde, devenant un symbole universel de liberté et de justice, notamment intégré dans la Constitution des [[États-Unis]] en 1789.
-
-###### Archives questions
-
-Quelle loi a été établie pour la première fois en [[1215]] avec la [[Magna Carta]] et signifie que toute personne emprisonnée a le droit de savoir pourquoi elle est détenue ? <!-- cm003 remplacée 2026-11-23 -->

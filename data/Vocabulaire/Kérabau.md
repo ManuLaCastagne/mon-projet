@@ -34,7 +34,3 @@ Le mot « Kérabau » est une variante du mot buffle d’eau, souvent utilisée 
 Dans le folklore de certaines régions, notamment à [[Sumatra]], le kérabau est considéré comme un symbole de prospérité et de fertilité. 
 
 Un fait intéressant lié au kérabau est sa place dans le festival traditionnel appelé [[Pasola]] à [[Sumba]], où les buffles sont souvent impliqués dans des jeux rituels évoquant la bravoure et la culture ancestrale.
-
-###### Archives questions
-
-Dans certaines régions d'[[Asie du Sud-Est]], quel animal contribue à l'agriculture en aidant à labourer les champs grâce à sa force? <!-- cm003 archivée 2026-11-23 -->

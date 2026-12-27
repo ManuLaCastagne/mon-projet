@@ -36,9 +36,3 @@ Cet oiseau, vivant principalement dans les forêts du nord du [[Brésil]], du [[
 Un fait étonnant à propos de l'[[Araponga blanc]] est que son cri a été officiellement enregistré à ce niveau sonore en 2019, ce qui est comparable au bruit d'un concert rock ou d'un marteau-piqueur. 
 
 Ce cri retentissant a pour but d'attirer l'attention des femelles pendant la saison des amours, mais il est si fort qu'il peut temporairement désorienter d'autres animaux, et même des humains qui s'en approcheraient trop près.
-
-###### Archives questions
-
-Quel est l'oiseau dont le cri a été mesuré à 125 décibels, considéré comme le plus puissant du règne animal, selon une étude de [[Biological Conservation]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'oiseau, appartenant à la famille des [[Cotingidae]], dont le cri a été comparé au son d'une [[perceuse pneumatique]] selon les recherches menées en [[Guyane]] par des chercheurs de [[William Fenical]] ? <!-- cm003 archivée 2026-11-23 -->

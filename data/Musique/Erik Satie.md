@@ -50,9 +50,3 @@ Il était connu pour son style musical minimaliste et non conventionnel, se dém
 Un fait peu connu sur [[Satie]] est qu'il a fondé sa propre église imaginaire appelée l'[[Église Métropolitaine d'Art de Jésus Conducteur]] en 1893, où il était le seul membre, un acte qui illustre parfaitement son esprit excentrique et ses idées avant-gardistes. 
 
 [[Erik Satie]] est décédé à [[Paris]] le 1er juillet 1925, laissant un héritage musical qui continue d'inspirer de nombreux compositeurs et musiciens à travers le monde.
-
-###### Archives questions
-
-Quel compositeur a intégré des éléments avant-gardistes tels que le [[furniture music]] en 1917, préfigurant ainsi la naissance de la musique d'ambiance moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur français a fondé en 1916 un mouvement artistico-musical appelé [[Les Six]] qui fut influent dans le début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

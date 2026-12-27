@@ -39,7 +39,3 @@ En [[1230]], ils ont entrepris la conquête de la Prusse, aboutissant à la fond
 Fait étonnant, peu connu : l'[[Ordre teutonique]] a conservé son indépendance implacable jusqu'à la célèbre bataille de [[Tannenberg]] en [[1410]], où il a été sévèrement battu par une alliance de [[Polonais]] et de [[Lituaniens]], marquant le début du déclin de leur puissance. 
 
 Un fait particulièrement remarquable est que l'ordre a été dissous temporairement en [[1809]] par [[Napoléon Bonaparte]], bien qu'il ait miraculeusement survécu sous une forme réduite et existe encore aujourd'hui, opérant principalement comme un ordre de charité.
-
-###### Archives questions
-
-Quel ordre croisé possédait l'État monastique de [[Prusse]], construit après la [[bulde d'or]] émise par le pape [[Innocent IV]] en [[1243]] ? <!-- cm003 archivée 2026-11-23 -->

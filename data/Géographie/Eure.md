@@ -51,11 +51,3 @@ La ville de [[Évreux]], préfecture de l'Eure, est non seulement connue pour sa
 Un fait étonnant sur ce département est que le légendaire arbre de [[Bec-Hellouin]], un if planté vers 1400, figure parmi les plus vieux de France et peut accueillir jusqu'à dix personnes dans son tronc creux. 
 
 Enfin, l'Eure est traversée par la séduisante [[Route des Fruits]], où l'on peut découvrir des vergers de pommiers et des fabriques de cidres, riches du savoir-faire local datant du XIVe siècle.
-
-###### Archives questions
-
-Quelle région de [[Normandie]] abrite le département nommé [[Eure]] qui détient la célèbre abbaye cistercienne de [[La Trappe]] fondée en 1122 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département, situé dans la région de [[Normandie]], est traversé par le fleuve homonyme, l'[[Eure]], qui prend sa source dans la région voisine du [[Perche]] et se jette dans la [[Seine]] à [[Pont-de-l'Arche]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français, créé en 1790 lors de la Révolution française, se trouve la ville de [[Évreux]], chef-lieu et préfecture dudit département ? <!-- cm003 remplacée 2026-11-23 -->

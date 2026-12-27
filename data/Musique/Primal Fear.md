@@ -45,11 +45,3 @@ Le groupe est reconnu pour son style énergique avec des influences de heavy met
 En plus de leur musique, Primal Fear a souvent collaboré avec des producteurs notables, notamment [[Charlie Bauerfeind]], ce qui a contribué à affiner leur son distinctif. 
 
 Un fait étonnant à connaître est que Ralf Scheepers avait été pressenti pour remplacer [[Rob Halford]] au sein de [[Judas Priest]], ce qui souligne l’estime dont il jouit dans la scène metal internationale.
-
-###### Archives questions
-
-Quel album de [[Primal Fear]], sorti en 2001, est souvent salué par les fans pour la puissance vocale de [[Ralf Scheepers]] et des compositions épiques typiques du groupe? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de [[heavy metal]] fondé en 1997 est connu pour ses influences de [[Judas Priest]] et a sorti son premier album éponyme la même année? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a été formé par l'ancien chanteur de [[Gamma Ray]], [[Ralf Scheepers]], et le bassiste de [[Sinner]], [[Mat Sinner]], marquant un tournant dans la scène [[power metal]]? <!-- cm003 remplacée 2026-11-23 -->

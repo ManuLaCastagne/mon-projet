@@ -47,11 +47,3 @@ Il s'est fait remarquer grâce à ses collaborations fréquentes avec de célèb
 Un fait étonnant concernant [[Inoxtag]] est qu'il a participé au projet "One Cube", un défi Minecraft incroyable visant à survivre sur un seul bloc, et ce projet a attiré plus de 10 millions de vues en quelques semaines seulement. 
 
 En 2021, il a également lancé sa propre ligne de vêtements, démontrant ainsi sa volonté d'élargir son influence au-delà des vidéos en ligne.
-
-###### Archives questions
-
-Quel youtubeur a participé en 2021 à l'émission [[Star Academy]] pour soutenir l'association [[Imagine for Margo]] avec un marathon de 24 heures en direct sur [[Twitch]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de contenu a atteint le million d'abonnés sur sa chaîne [[YouTube]] en janvier 2020 grâce à ses vidéos de [[Minecraft]] et [[Fortnite]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel influenceur a organisé un voyage en [[Amazonie]] en 2022 pour sensibiliser ses abonnés à la déforestation avec son ami [[Michou (vidéaste)]] ? <!-- cm003 remplacée 2026-11-23 -->

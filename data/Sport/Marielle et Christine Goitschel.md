@@ -39,9 +39,3 @@ Elles ont marqué l'histoire du sport en devenant les premières sœurs à monte
 Un fait peu connu sur elles est que lors des championnats du monde de Portillo au Chili en 1966, Marielle a remporté trois médailles d'or, un exploit qui souligne leur domination dans la discipline à cette époque. 
 
 Christine, quant à elle, a pris sa retraite sportive plus tôt que sa sœur, mais elle a laissé une empreinte durable en se retirant juste après ses exploits olympiques, marquant ainsi sa carrière d'une série de victoires d'autant plus éclatantes.
-
-###### Archives questions
-
-Qui sont les deux skieuses françaises qui ont accompli un doublé historique en slalom aux [[JO de 1964]] avec [[Marielle]] obtenant l'or et [[Christine]] l'argent ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle famille de skieuses, ayant réussi un exploit inédit en [[1964]], les soeurs ont-elles dominé les épreuves de [[ski alpin]] aux [[Jeux olympiques]] ? <!-- cm003 archivée 2026-11-23 -->

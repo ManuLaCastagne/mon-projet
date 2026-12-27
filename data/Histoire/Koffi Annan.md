@@ -43,7 +43,3 @@ C'est sous son leadership que l'organisation a reçu le prix Nobel de la paix en
 Un fait étonnant concernant [[Koffi Annan]] est qu'il est le [[premier Africain]] noir à avoir dirigé l'ONU, une organisation qu'il a rejointe initialement en 1962 en tant que fonctionnaire, avant de gravir les échelons. 
 
 En plus de sa carrière diplomatique, [[Koffi Annan]] a joué un rôle déterminant dans la création du [[Global Compact]], une initiative visant à encourager les entreprises dans le monde entier à adopter des politiques socialement responsables.
-
-###### Archives questions
-
-Quel diplomate ghanéen a été le premier sub-saharien nommé Secrétaire général de [[l'Organisation des Nations unies]] en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Il est particulièrement connu pour son incroyable série de victoires à [[Rola
 Un fait étonnant sur [[Rafael Nadal]] est qu'en dehors de ses talents sur le court, il est également un footballeur passionné, ayant joué pour l'équipe nationale espagnole de football junior. 
 
 En 2010, [[Rafael Nadal]] est devenu le plus jeune joueur de l'ère Open à avoir complété le Career Grand Slam en remportant les quatre tournois majeurs sur différentes surfaces.
-
-###### Archives questions
-
-Quel joueur de tennis a remporté 13 fois l'[[Open de France]] de [[Roland-Garros]] entre [[2005]] et [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète a décroché la médaille d'or en tennis simple à [[l'École Militaire]] lors des [[Jeux Olympiques d'été de 2008]] à [[Pékin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a réalisé un double exceptionnel en remportant le [[Grand Chelem]] de [[Monte-Carlo]] et le [[Masters de Rome]] en [[2010]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

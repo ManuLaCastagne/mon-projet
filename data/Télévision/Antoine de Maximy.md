@@ -47,9 +47,3 @@ Il est principalement connu pour sa série documentaire "[[J'irai dormir chez vo
 Fait étonnant : avant sa carrière télévisuelle, [[Antoine de Maximy]] a participé à plusieurs expéditions scientifiques et a même travaillé comme plongeur sous-marin pour le parc zoologique marin "[[Réserve Cousteau]]". 
 
 En 2019, il a fait un pas vers le cinéma en réalisant son premier long-métrage "J'irai mourir dans les Carpates", inspiré de son émission.
-
-###### Archives questions
-
-Quel aventurier et réalisateur est devenu célèbre pour sa série documentaire "[[J'irai dormir chez vous]]" diffusée à partir de [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel globe-trotteur français a réalisé une apparition remarquée lors d'un épisode de la série comique "[[Kaamelott]]" diffusé en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

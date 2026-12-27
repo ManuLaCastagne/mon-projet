@@ -43,9 +43,3 @@ Un exemple remarquable de stalactites se trouve dans les grottes de [[Postojna]]
 Fait étonnant : La plus longue stalactite enregistrée est localisée dans la grotte [[White Scar Cave]] en [[Angleterre]], mesurant environ 6,2 mètres. 
 
 Un autre aspect intéressant est que la vitesse de croissance des stalactites est très lente, avec une augmentation de seulement environ 2,5 cm tous les 4 000 ans, ce qui témoigne de la patience requise pour observer ces merveilles naturelles.
-
-###### Archives questions
-
-Quelle structure naturelle, formée par la précipitation de minéraux à partir de l'eau, a été découverte dans la [[grotte de Nerja]] en [[1960]] et est réputée pour être l'une des plus longues du [[monde]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme, issu du mot grec signifiant "coulant de goutte à goutte", désigne une structure qui se forme généralement au rythme d'un centimètre par siècle depuis des millions d'années? <!-- cm003 remplacée 2026-11-23 -->

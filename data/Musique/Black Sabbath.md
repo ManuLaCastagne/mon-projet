@@ -23,7 +23,6 @@ culture_g_justification: "Groupe fondateur du heavy metal, fréquemment cité po
 revue_claude: 2026-12-09
 ---
 
-
 ![Image de Black Sabbath](https://upload.wikimedia.org/wikipedia/commons/d/dc/Black_Sabbath_%281970%29.png)
 
 ###### Questions
@@ -43,11 +42,3 @@ Reconnu comme l'un des pionniers du heavy metal, leur premier album éponyme, "B
 Un fait étonnant sur le groupe est que [[Tony Iommi]], leur guitariste, joue avec des prothèses de doigts après avoir perdu les extrémités de deux de ses doigts lors d'un accident dans une usine en 1965, ce qui l'a poussé à créer le son distinctif plus grave et lourd du groupe. 
 
 En 1970, leur album "Paranoid" a atteint la première place des charts britanniques et a rapidement été certifié quadruple disque de platine aux États-Unis.
-
-###### Archives questions
-
-A quel groupe de hard-rock britannique, mené par John [[Ozzy Osbourne]], doit-on notamment l'album "Paranoid" en 1970? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe est considéré comme l'un des pionniers du [[heavy metal]] avec la sortie de leur premier album éponyme en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de rock a vu le célèbre [[Ozzy Osbourne]] être leur chanteur principal jusqu'à son départ initial en 1979 ? <!-- cm003 archivée 2026-11-23 -->

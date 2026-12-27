@@ -37,7 +37,3 @@ Quel film raconte l'histoire des familles [[Le Quesnoy]] et [[Groseille]], qui d
 ###### Description
 
 [[La Vie est un long fleuve tranquille]] est un film culte de la comédie française réalisé par [[Étienne Chatiliez]] et sorti en 1988. L'histoire met en scène deux familles diamétralement opposées, les [[Le Quesnoy]], bourgeois aisés, et les [[Groseille]], issus d'un milieu modeste, vivant dans une petite ville du nord de la France. Un imbroglio autour de bébés échangés à la naissance entraîne une série de situations cocasses et critiques sociales, toutes abordées avec un sens aigu de l'humour et de l'observation par Chatiliez. Le film a remporté trois César en 1989, y compris celui de la meilleure première œuvre, consacrant [[Étienne Chatiliez]] comme l'un des nouveaux grands noms du cinéma français.
-
-###### Archives questions
-
-Quel long métrage, récompensé par cinq [[Césars]] en 1989, explore les différences sociales entre deux familles françaises ? <!-- cm003 archivée 2026-11-23 -->

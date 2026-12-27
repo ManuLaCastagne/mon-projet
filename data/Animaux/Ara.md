@@ -36,9 +36,3 @@ Les [[Ara]] sont des oiseaux remarquables appartenant à la famille des [[psitta
 Leurs plumes éclatantes et leur intelligence en font des sujets prisés dans la culture populaire et le symbolisme local, représentant souvent la beauté naturelle et la liberté. 
 
 Un fait fascinant à propos des [[Ara]] est leur capacité à imiter des sons et paroles humaines avec une précision étonnante, un détail souvent exploré dans des quiz ou jeux télévisés.
-
-###### Archives questions
-
-Quel est le nom donné aux perroquets célèbres pour leur présence dans certains épisodes du [[Club Dorothée]], une émission de télévision française diffusée de [[1987]] à [[1997]], où ces oiseaux exotiques étaient souvent mis en scène ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le terme utilisé pour désigner les perroquets de l'espèce [[Macaw]], particulièrement connus pour leur plumage éclatant et leur longévité pouvant atteindre 60 à 70 ans en captivité ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

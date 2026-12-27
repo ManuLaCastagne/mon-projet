@@ -36,9 +36,3 @@ Les lamantins peuvent atteindre une longueur de 4 mètres et un poids de 600 kg,
 Un fait étonnant à leur sujet est que leurs dents se renouvellent constamment tout au long de leur vie, un trait rare chez les mammifères marins. 
 
 En 2008, le statut de conservation du lamantin a été proclamé "vulnérable" par l'[[Union internationale pour la conservation de la nature]] (UICN), soulignant l'importance de leurs habitats aquatiques protégés.
-
-###### Archives questions
-
-Quel animal aquatique, souvent confondu avec une sirène par les navigateurs européens au XVIIe siècle, est connu pour sa nature pacifique et son apparence massive ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2021, quelle espèce a été classée comme vulnérable par l'[[Union internationale pour la conservation de la nature (UICN)]] en raison de la perte de son habitat et des collisions avec des bateaux ? <!-- cm003 archivée 2026-11-23 -->

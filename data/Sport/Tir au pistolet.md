@@ -33,9 +33,3 @@ revue_claude: 2026-12-27
 ###### Description
 
 Le tir au pistolet est une discipline olympique qui demande précision et concentration, où des tireurs renomment, tels que [[Ralf Schumann]], brillent depuis des décennies. Né à [[Meissen]], en [[Allemagne]], Schumann a dominé la scène, remportant trois médailles d'or olympiques entre 1992 et 2004. Fait étonnant, lors des [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000, le tir au pistolet a été l'un des premiers sports à introduire des épreuves électroniques pour un affichage plus précis des scores. En 1984, les tireurs ont pour la première fois tiré dans des installations abritées lors des Jeux de [[Los Angeles]], réduisant l'impact des conditions météorologiques sur les performances.
-
-###### Archives questions
-
-Quel sport a été ajouté pour la première fois aux [[Jeux Olympiques]] modernes en [[1896]], se déroulant à [[Athènes]] et comprenant les épreuves de vitesse à 25 mètres et de précision à 50 mètres ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sport a fait sensation lors des [[Jeux Olympiques]] de [[1932]] à [[Los Angeles]] en raison de l'absence de compétitions féminines notables, bien qu'il soit généralement accessible aux femmes ? <!-- cm003 archivée 2026-11-23 -->

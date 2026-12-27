@@ -46,11 +46,3 @@ Avec un total de 108 épisodes, c'est l'une des séries policières les plus lon
 Fait étonnant, avant d'être approché pour le rôle principal, [[Roger Hanin]] avait initialement refusé l'offre, car il se voyait plus dans le rôle d'un méchant que dans celui d'un héros. 
 
 Enfin, la série a connu un regain d'intérêt avec sa diffusion sur [[NRJ 12]] en 2010, confirmant son statut de classique incontournable du genre policier.
-
-###### Archives questions
-
-Dans quelle série française emblématique des années [[1990]], le commissaire a-t-il pour habitude de griller des clopes pendant ses enquêtes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée créée en [[Culture générale/1989]] peut-on suivre la vie et les enquêtes du commissaire incarné par [[Roger Hanin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la série diffusée sur [[TF1]], se déroulant principalement dans le [[18ème arrondissement de Paris]], où le personnage principal est un policier au caractère bien trempé ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,11 +41,3 @@ Réputée pour être un lieu sacré, c'est dans cette forêt que se sont tenues 
 Un fait étonnant est qu'en l'an [[57 av. J.-C.]], la forêt est devenue un symbole de rébellion contre les [[Romains]], qui ont finalement conquis la région.  
 
 Aujourd'hui, bien que la forêt d'origine ait presque disparu, ses traces demeurent dans la toponymie et l'histoire de cette région, attirant historiens et passionnés de mythes gaulois.
-
-###### Archives questions
-
-Quel lieu emblématique a été choisi par [[Vercingétorix]] pour fédérer les tribus gauloises contre [[Jules César]] en [[52 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel massif forestier gaulois s'est tenue la célèbre assemblée des [[druides]] mentionnée par [[Jules César]] dans ses écrits vers [[53 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site naturel de la Gaule fut considéré sacré et servit de cadre à des conseils religieux majeurs durant l'époque celtique, notamment autour de [[54 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

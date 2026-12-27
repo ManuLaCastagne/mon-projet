@@ -45,7 +45,3 @@ Le scénario est basé sur la nouvelle "The New Girlfriend" de [[Ruth Rendell]],
 Le film met en vedette [[Romain Duris]] dans le rôle principal, offrant une performance captivante qui explore l'identité de genre et les relations humaines. 
 
 La musique du film est composée par [[Philippe Rombi]], collaborateur fréquent de Ozon, qui a également travaillé sur son film précédent, [[Jeune & Jolie]] sorti en 2013.
-
-###### Archives questions
-
-Quel film, adapté d'une nouvelle de l'auteur britannique [[Ruth Rendell]], a remporté le [[Prix Jean Vigo]] en 2014 ? <!-- cm003 archivée 2026-11-23 -->

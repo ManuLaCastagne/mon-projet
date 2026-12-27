@@ -48,9 +48,3 @@ Sa capitale est [[Nicosie]], qui est aujourd'hui la seule capitale au monde à �
 Un fait étonnant concernant Chypre est qu'elle est le pays qui consomme le plus de halloumi par habitant, un fromage chypriote traditionnel qui a gagné en popularité internationale. 
 
 L'île est également réputée pour sa richesse en sites archéologiques, notamment le site antique de [[Kourion]], qui date du XIIe siècle av. J.-C. et offre une vue spectaculaire sur la mer Méditerranée.
-
-###### Archives questions
-
-Quelle nation insulaire, membre de l'[[Union européenne]] depuis 2004, prétend être le lieu de naissance de la déesse [[Aphrodite]], selon la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, dont la capitale est [[Nicosie]], a découvert d'importants gisements de gaz naturel dans ses eaux territoriales en 2011 ? <!-- cm003 remplacée 2026-11-23 -->

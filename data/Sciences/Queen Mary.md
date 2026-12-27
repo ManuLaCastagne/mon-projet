@@ -43,11 +43,3 @@ Lancé par la [[Cunard Line]], le [[RMS Queen Mary]] avait comme mission de trav
 Pendant la [[Seconde Guerre mondiale]], le navire a été transformé en transport de troupes, surnommé le "Grey Ghost" en raison de sa couleur et de sa rapidité à échapper aux sous-marins ennemis. 
 
 En 1967, le [[RMS Queen Mary]] a été retiré du service actif et ancré de façon permanente à [[Long Beach]], en Californie, où il reste aujourd'hui un musée flottant et une attraction touristique célèbre.
-
-###### Archives questions
-
-Quel paquebot transatlantique, ayant effectué le trajet le plus rapide entre [[l'Angleterre]] et [[New York]] en [[1938]], est aujourd'hui un site [[historique]] reconnu sous le nom de [[Queen Mary]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel navire, dont le chantier naval a commencé à [[Clydebank]], [[Écosse]], en [[1930]], est célèbre pour avoir été transformé en ferry pour transporter des troupes américaines pendant la [[Seconde Guerre mondiale]] sous le nom de [[Queen Mary]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel navire, en service de [[1936]] à [[1967]], est désormais un hôtel flottant et un musée à [[Long Beach]], en Californie, et partage son nom avec la célèbre [[reine britannique]] ? <!-- cm003 remplacée 2026-11-23 -->

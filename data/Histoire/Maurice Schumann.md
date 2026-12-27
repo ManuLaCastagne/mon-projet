@@ -49,9 +49,3 @@ Né le 10 avril 1911 à [[Paris]], il devient célèbre en tant que "la voix de 
 Un fait étonnant et relativement méconnu concernant [[Maurice Schumann]] est qu'il a été le premier homme politique en France à avoir avoué publiquement sur une question si cruciale pour l'époque qu'il était [catholique] tout en étant actif dans le cadre républicain ; il a déclaré cela lors de l'émission "Les Français parlent aux Français". 
 
 Enfin, après la guerre, il a intégré le [[Mouvement Républicain Populaire]] et a occupé plusieurs postes ministériels, devenant notamment ministre des Affaires étrangères de 1969 à 1973 sous la présidence de [[Georges Pompidou]].
-
-###### Archives questions
-
-Quel homme politique français a joué un rôle clé lors de l'appel du 18 juin 1940, étant connu comme la voix de la [[France libre]] sur la [[BBC]] pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre fondateur du [[Parti démocrate-chrétien]] a été ministre des Affaires étrangères sous le gouvernement de [[Georges Pompidou]] entre 1969 et 1973 ? <!-- cm003 remplacée 2026-11-23 -->

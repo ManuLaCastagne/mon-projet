@@ -46,7 +46,3 @@ Réputée pour son détail et sa symbolique qui évoque principalement les cinq 
 L'une des curiosités méconnues de ces tapisseries est qu'elles ont été redécouvertes par hasard en 1841 dans le château de [[Boussac]], en mauvais état, avant d'être restaurées et reconnues pour leur valeur artistique intemporelle. 
 
 Ce chef-d'œuvre médiéval est souvent surnommé la "Mona Lisa des tapisseries" pour son importance culturelle et artistique, légitimant sa place centrale dans l'histoire de l'art français.
-
-###### Archives questions
-
-Quel est le nom de la tapisserie médiévale conservée au [[Musée de Cluny]] depuis 1882 et datée de la fin du [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

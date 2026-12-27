@@ -31,7 +31,3 @@ Ces animaux nocturnes, souvent appelés "rats-kangourous" en raison de leurs pat
 Une espèce connue, le [[Potorous longipes]], est malheureusement en danger critique d'extinction, attirant l'attention de nombreuses organisations de conservation de la biodiversité. 
 
 Les efforts pour sa protection sont soutenus par diverses initiatives, notamment par la [[Australian Wildlife Conservancy]], visant à restaurer son habitat naturel.
-
-###### Archives questions
-
-Quel petit marsupial nocturne, vivant principalement en [[Australie]], est connu pour son nom commençant par "P" ? <!-- cm003 archivée 2026-11-23 -->

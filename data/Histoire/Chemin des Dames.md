@@ -41,11 +41,3 @@ Cette bataille est tristement célèbre pour son échec retentissant, causant pr
 Un fait peu connu est que le [[Chemin des Dames]] tire son nom des filles de [[Louis XV]], [[Adélaïde]] et [[Victoire]], qui empruntaient cette route pour se rendre au château de [[La Bove]] au XVIIIe siècle.  
 
 C'est également là que, en 1917, des mutineries majeures ont éclaté au sein de l'armée française, un épisode marquant qui a conduit au changement de stratégie militaire sous le commandement du Général [[Pétain]].
-
-###### Archives questions
-
-Quel lieu était initialement une route couramment utilisée par les [[ladies de France]] pour rendre visite à la [[Duchesse de Longueville]] au XVIIIe siècle, avant de devenir le théâtre de violents combats pendant la [[Première Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel nom porte le front qui a vu l'utilisation massive des [[tactiques d'infanterie]] par le général [[Nivelle]] lors d'une attaque en [[Avril 1917]], ce qui mena à une mutinerie au sein de l'[[armée française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région de France se trouve le site de la célèbre bataille qui a débuté en [[1917]], marquée par une offensive désastreuse pour l'[[armée française]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,11 +34,3 @@ Essentiellement solitaire, il est capable de sauter hors de l'eau pour échapper
 L'[[Espadon]] a un régime alimentaire principalement composé de poissons et de céphalopodes, souvent capturés grâce à sa vitesse et son agilité. 
 
 En 1953, un [[Espadon]] capturé près de la côte du [[Chili]] pesait 536 kg, un record qui montre sa capacité à atteindre des tailles très impressionnantes.
-
-###### Archives questions
-
-Quel poisson, connu pour sa vitesse impressionnante et pouvant atteindre 110 km/h, a été étudié en [[2015]] pour sa capacité à contrôler la température de son cerveau et de ses yeux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal marin, doté d'un long rostre aplati, a capturé l'attention des biologistes marins en [[2021]] pour son efficacité énergétique en nageant sur de longues distances ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle espèce de poisson prédateur, reconnaissable à son long et pointu rostre, a inspiré le design de nombreux vaisseaux marins dans [[Star Wars]] et a été documentée dans des recherches sur ses migrations en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->

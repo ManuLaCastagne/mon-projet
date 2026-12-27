@@ -34,11 +34,3 @@ Ils sont souvent associés à l'[[Écosse]], où des races comme le [[Shetland]]
 Un fait étonnant est que ce n'est pas l'apparence physique, mais également un consortium de règlements qui définit le poney; par exemple, en [[France]], la taille maximale pour être considéré comme un poney est régie strictement par des normes équestres depuis 1979. 
 
 En 2009, un poney Shetland nommé [[Theodore]] est devenu célèbre pour ses talents d'équilibriste, étant capable de marcher sur une barre fine, ce qui lui a valu une vaste couverture médiatique et une place dans le [[Livre Guinness des records]].
-
-###### Archives questions
-
-Quel animal a un équivalent nommé [[Pottok]] dans les [[Pyrénées]] et est connu pour sa robustesse dans des conditions montagneuses ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été revalorisé par le Président [[William Taft]] pour amuser les enfants sur la pelouse de la [[Maison-Blanche]] aux États-Unis en 1909 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel équidé a pris part à l'expérience photographique du galop de [[Eadweard Muybridge]], démontrant scientifiquement le déroulement du mouvement en 1878 ? <!-- cm003 archivée 2026-11-23 -->

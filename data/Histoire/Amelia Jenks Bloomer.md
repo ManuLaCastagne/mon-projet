@@ -43,11 +43,3 @@ Elle est surtout connue pour avoir popularisé une forme de pantalon pour femmes
 En 1849, elle a commencé à publier "The Lily", le premier journal américain entièrement édité par et pour les femmes, ce qui a considérablement amplifié la voix du mouvement féministe. 
 
 Fait étonnant, bien que fortement associée à la réforme vestimentaire, [[Amelia Jenks Bloomer]] n'était pas l'inventrice du "bloomer", mais c'est grâce à son influence et à son usage que ce vêtement est devenu un symbole de libération des femmes.
-
-###### Archives questions
-
-Quel personnage historique a popularisé une nouvelle mode vestimentaire féminine connue sous le nom de [[bloomer]] au milieu du 19ème siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été une figure clé du mouvement pour les droits des femmes aux [[États-Unis]] au 19ème siècle, notamment pour sa promotion de la réforme vestimentaire dans les années [[1850]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la militante qui a utilisé le journal [[The Lily]], fondé en [[1849]], pour promouvoir les droits des femmes et la réforme vestimentaire ? <!-- cm003 remplacée 2026-11-23 -->

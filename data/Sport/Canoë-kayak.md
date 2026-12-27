@@ -35,9 +35,3 @@ Dans quel sport [[Tony Estanguet]] remporte-t-il, à Londres en 2012, son troisi
 ###### Description
 
 Le [[canoë-kayak]] est un sport nautique passionnant, souvent pratiqué dans les rivières et les rapides, qui s'est structuré au XIXe siècle. Un point remarquable de son histoire est que ce sport a été inclus pour la première fois dans le programme des [[Jeux olympiques d'été]] de [[Berlin]] en [[1936]]. Un fait étonnant est que le [[canoë-kayak]] en ligne a enregistré sa venue aux [[Jeux olympiques]] grâce à [[Kurt Hinrichsen]], alors président de la Fédération Internationale de Canoë. Saviez-vous que la ville de naissance du champion olympique français [[Tony Estanguet]], triple médaillé d'or en canoë slalom, est [[Pau]], qui a également accueilli des compétitions internationales de ce sport?
-
-###### Archives questions
-
-Quel sport a permis à [[Tony Estanguet]] de remporter sa troisième médaille d'or olympique aux [[Jeux olympiques de Londres]] en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport est pratiqué lors de la célèbre course du [[Marathon Canoë]] en [[France]] depuis [[1994]] ? <!-- cm003 archivée 2026-11-23 -->

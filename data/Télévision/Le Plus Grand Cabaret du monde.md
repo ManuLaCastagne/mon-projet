@@ -44,9 +44,3 @@ Un fait étonnant est que l'émission a enregistré un record de longévité et 
 La création de [[Le Plus Grand Cabaret du monde]] a redéfini les émissions de variétés en soulignant l’importance de l’artistique et de l’exceptionnel dans le paysage audiovisuel français. 
 
 L'émission a souvent attiré des célébrités du monde entier, ce qui a renforcé sa réputation comme un carrefour international du spectacle.
-
-###### Archives questions
-
-Quel spectacle télévisé a rassemblé des artistes de cirque et de cabaret du monde entier sur une même scène durant plus de deux décennies? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission française emblématique a célébré son 20ème anniversaire en [[2018]] avec une édition spéciale? <!-- cm003 archivée 2026-11-23 -->

@@ -47,9 +47,3 @@ Avant cela, elle avait été ministre déléguée au Commerce extérieur, puis m
 Un fait étonnant concernant [[Christine Lagarde]] est qu'elle a commencé sa carrière professionnelle en tant qu'avocate au prestigieux cabinet international [[Baker McKenzie]], dont elle est devenue présidente du comité exécutif mondial en [[1999]], obtenant ainsi un des plus hauts postes jamais tenus par une femme dans un cabinet d’envergure mondiale. 
 
 En [[2019]], elle poursuit son parcours exceptionnel en devenant la première femme à présider la [[Banque centrale européenne]] (BCE), prouvant ainsi sa reconnaissance au plus haut niveau des institutions financières mondiales.
-
-###### Archives questions
-
-Quelle personnalité politique a été la [[première femme]] à occuper le poste de président de la [[Banque Centrale Européenne]] ([[BCE]]) à partir de novembre [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été élue « femme la plus puissante du monde » par le magazine [[Forbes]] dans la catégorie des organisations internationales en [[2012]] et [[2013]] ? <!-- cm003 archivée 2026-11-23 -->

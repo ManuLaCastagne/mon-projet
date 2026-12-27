@@ -9,7 +9,3 @@ culture_g_justification: "Le fondateur de Levi Strauss est un repère classique 
 ###### Questions
 
 Vers 1853, quel colporteur bavarois a importé le jean ?
-
-###### Archives questions
-
-Question : Vers 1853, quel colporteur bavarois a importé le jean ? <!-- cm072 deplacer 2026-12-23 -->

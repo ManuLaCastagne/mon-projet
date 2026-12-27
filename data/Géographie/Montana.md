@@ -49,11 +49,3 @@ Fondé en 1889, Montana est le quatrième plus grand État américain par sa sup
 Un fait étonnant est que le plus grand rassemblement d'hélicoptères aux États-Unis en dehors d'un contexte militaire a eu lieu à [[Billings]] en Montana en 1989.  
 
 [[Helena]] est sa capitale et a été choisie en 1875, et représente un point central pour explorer les merveilles naturelles et historiques de l'État.
-
-###### Archives questions
-
-En 1889, quel état a été admis dans l'Union en même temps que le [[Dakota du Nord]], l'[[État de Washington]] et le [[Dakota du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel état des [[États-Unis]], le [[Parc national de Glacier]], créé en 1910, est-il principalement situé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel état est surnommé le [[Big Sky Country]] en raison de ses majestueux paysages de plaines et de montagnes ? <!-- cm003 remplacée 2026-11-23 -->

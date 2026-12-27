@@ -50,9 +50,3 @@ Il a remporté l'Oscar du meilleur réalisateur pour [[Titanic]], qui a été le
 Un fait étonnant est que [[James Cameron]] est également un explorateur passionné des profondeurs marines ; en 2012, il est devenu la première personne à effectuer une plongée en solitaire au fond de la fosse des Mariannes, le point le plus profond connu de l'océan, à bord du sous-marin Deepsea Challenger. 
 
 Avec plusieurs records à son actif, Cameron a été l'un des premiers réalisateurs à tourner un long-métrage en utilisant la technologie de la capture de mouvement pour l'ensemble d'un film, notamment dans [[Avatar]].
-
-###### Archives questions
-
-Qui a remporté l'[[Oscar]] pour le [[meilleur réalisateur]] pour le film [[Titanic]], qui a également été le premier film à atteindre la barre des 2 milliards de dollars au box-office mondial en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a utilisé la technologie de capture de mouvement sous-marine pour la première fois dans le film [[Avatar]] : [[La Voie de l'eau]] en 2022 ? <!-- cm003 remplacée 2026-11-23 -->

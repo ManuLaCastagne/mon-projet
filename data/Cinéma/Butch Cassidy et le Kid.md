@@ -41,11 +41,3 @@ Les interprètes principaux incluent [[Paul Newman]] (Butch Cassidy), [[Robert R
 Cette production américaine a remporté quatre [[Oscars]], dont ceux du meilleur scénario et de la meilleure musique de film.
 
 Il a été sélectionné en 2003 pour préservation au [[National Film Registry]] de la [[Library of Congress]] pour son importance culturelle, historique et esthétique.
-
-###### Archives questions
-
-Quel film de [[1969]], réalisé par [[George Roy Hill]], est célèbre pour sa musique de [[Burt Bacharach]], dont la chanson « [[Raindrops Keep Fallin' on My Head]] » a remporté un [[Oscar]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage, marqué par des performances de [[Paul Newman]] et [[Robert Redford]], fut le plus rentable aux [[États‑Unis]] l'année de sa sortie en [[1969]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique, scénarisée par [[William Goldman]], a été sélectionnée en [[2003]] pour conservation dans le [[National Film Registry]] de la [[Library of Congress]] ? <!-- cm003 archivée 2026-11-23 -->

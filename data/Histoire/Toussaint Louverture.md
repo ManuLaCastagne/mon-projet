@@ -46,7 +46,3 @@ Il a joué un rôle crucial dans la Révolution haïtienne, devenant gouverneur 
 Fait étonnant, peu connu : [[Toussaint Louverture]] n'a appris à lire et à écrire qu'à l'âge adulte, ce qui ne l'a pas empêché de mener avec succès des tactiques militaires sophistiquées contre les puissances coloniales. 
 
 En [[1802]], il est capturé sur ordre de [[Napoléon Bonaparte]] et déporté en France, où il meurt en avril [[1803]] dans la forteresse du [[Fort de Joux]].
-
-###### Archives questions
-
-Quel ancien esclave est devenu le gouverneur général de [[Saint-Domingue]] en 1797, jouant un rôle essentiel dans l'abolition de l'esclavage sur l'île ? <!-- cm003 archivée 2026-11-23 -->

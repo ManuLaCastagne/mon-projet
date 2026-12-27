@@ -51,7 +51,3 @@ Parmi ses œuvres les plus célèbres, citons [[Taxi Driver]] (1976), [[Raging B
 Fait peu connu, [[Martin Scorsese]] détient le record du plus grand nombre de nominations au [[Golden Globe]] du meilleur réalisateur, avec un total de 9 nominations, ce qui illustre son influence durable dans l'industrie cinématographique. 
 
 Il a également remporté l'[[Oscar]] du meilleur réalisateur pour [[The Departed]] en 2007, confirmant sa place parmi les plus grands réalisateurs de sa génération.
-
-###### Archives questions
-
-Quel réalisateur a fondé, en 1990, la [[Film Foundation]], une organisation dédiée à la préservation du patrimoine cinématographique mondial ? <!-- cm003 remplacée 2026-11-23 -->

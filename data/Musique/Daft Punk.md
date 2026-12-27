@@ -45,7 +45,3 @@ En 2013, leur album "Random Access Memories" a remporté cinq [[Grammy Awards]],
 Un fait étonnant est que [[Daft Punk]] a établit un record en composant la bande-son du film "Tron: Legacy" en 2010, devenant ainsi le premier groupe électro à réaliser intégralement la musique d'un film de [[Disney]].
 
 Le nom "Daft Punk" vient d'une critique cinglante d'un magazine britannique sur leur ancien groupe, [[Darlin']]], qualifiant leur musique de "daft punky trash".
-
-###### Archives questions
-
-Quel groupe, formé à [[Paris]] en 1993, est célèbre pour avoir lancé un album ayant révolutionné la [[French Touch]] en 1997 avec [[Homework]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

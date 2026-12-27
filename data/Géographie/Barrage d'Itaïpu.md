@@ -34,11 +34,3 @@ Le [[Barrage d'Itaïpu]] est une œuvre colossale située à la frontière entre
 Mis en service en 1984, il a tenu pendant plusieurs décennies le titre de plus grande centrale hydroélectrique au monde en termes de production annuelle d’énergie.  
 Un fait étonnant est que durant l'année 2016, le barrage a produit un record de 103,1 térawattheures, surpassant même le célèbre [[Barrage des Trois-Gorges]] en [[Chine]].  
 Sa construction, débutée en 1975, a nécessité le déplacement de dizaines de milliers de personnes et l'inondation des célèbres [[Chutes de Guaíra]].
-
-###### Archives questions
-
-Quelle installation était considérée comme celle de la plus grande capacité hydroélectrique au monde avant la mise en service complète du [[barrage des Trois Gorges]] en 2008 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[barrage]] a nécessité le déplacement de plus de [[10 000]] familles lors de sa construction, entraînant la création du réservoir formé par la retenue du [[Paraná]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ouvrage, construit entre 1975 et 1984, se situe à la frontière entre le [[Brésil]] et le [[Paraguay]] ? <!-- cm003 remplacée 2026-11-23 -->

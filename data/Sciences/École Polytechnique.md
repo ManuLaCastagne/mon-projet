@@ -39,9 +39,3 @@ Bien que son campus actuel se trouve à [[Palaiseau]], l'école était initialem
 Un fait peu connu est que [[École Polytechnique]] est l'une des écoles d'ingénieurs les plus anciennes au monde à intégrer un régiment militaire, une tradition qui remonte à [[1804]] et initiée par [[Napoléon Bonaparte]]. 
 
 De plus, [[Polytechnique]] est renommée pour son processus de sélection extrêmement rigoureux, son concours d'entrée étant l'un des plus compétitifs au monde, avec des taux d'admission qui ne dépassent généralement pas les 10%.
-
-###### Archives questions
-
-En 1970, quelle institution prestigieuse a quitté Paris pour s'installer sur le plateau de [[Saclay]], devenant ainsi un acteur majeur du développement scientifique de la région ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel établissement est souvent appelé "<<l'[[X]]>>", notamment en raison de son influence et de ses diplômés reconnus dans les sciences et l'ingénierie ? <!-- cm003 remplacée 2026-11-23 -->

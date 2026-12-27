@@ -49,9 +49,3 @@ Champion olympique de descente lors des [[Jeux olympiques d'hiver]] de 1960 à [
 Après sa carrière sportive, il a cofondé la station de ski d'[[Avoriaz]] en 1966, faisant de lui un pionnier non seulement sur les pistes, mais aussi dans le développement de l'industrie du ski.
 
 Un fait peu connu est qu'[[Avoriaz]] a été conçue pour être une station piétonne dés la création, une approche avant-gardiste pour l'époque.
-
-###### Archives questions
-
-Quel sportif a popularisé la position de ski appelée « {{tuck position}} » après son succès olympique en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien champion de ski est devenu un pionnier dans la création de la station de ski d'[[Avoriaz]] en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Ce fiasco militaire, qui s'est déroulé du 17 au 19 avril 1961, a renforcé le 
 Un fait étonnant est que la tentative d'invasion avait été planifiée sous l'administration du président [[Dwight D. Eisenhower]] mais exécutée peu après l'arrivée au pouvoir de [[John F. Kennedy]] en janvier 1961, qui n'avait été informé des détails de l'opération qu'après son élection. 
 
 La [[Baie des Cochons]] est située sur la côte sud de [[Cuba]] et a été nommée non pas à cause de la présence de cochons, mais d'un poisson appelé "cochon" par les locaux, ce qui constitue une petite anecdote linguistique souvent inconnue du grand public.
-
-###### Archives questions
-
-Quel site le président [[John F. Kennedy]] a utilisé comme référence pour une opération militaire secrète en [[1961]] durant la [[Guerre froide]] ? <!-- cm003 remplacée 2026-11-23 -->

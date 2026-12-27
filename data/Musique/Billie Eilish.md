@@ -48,11 +48,3 @@ En 2019, elle devient la plus jeune artiste à recevoir des nominations dans les
 Étonnamment, elle est la première artiste née dans les années 2000 à réaliser un numéro un du classement [[Billboard Hot 100]] avec son titre « [[Bad Guy]] ». 
 
 Son frère, [[Finneas O'Connell]], joue un rôle crucial dans son succès, étant le coproducteur de ses albums et co-auteur de plusieurs de ses morceaux à succès.
-
-###### Archives questions
-
-En quelle année [[Billie Eilish]] a-t-elle été la plus jeune artiste à remporter les quatre principales catégories des [[Grammy Awards]] lors d'une même cérémonie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Billie Eilish]] a été choisie comme thème principal du film [[James Bond]] « [[No Time to Die]] » sorti en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du premier album studio de [[Billie Eilish]] sorti en 2019 qui a débuté en tête du [[Billboard 200]] ? <!-- cm003 remplacée 2026-11-23 -->

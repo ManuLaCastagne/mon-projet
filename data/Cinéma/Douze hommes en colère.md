@@ -41,9 +41,3 @@ Adapté d'une pièce de théâtre de [[Reginald Rose]], ce film se déroule enti
 Un fait étonnant est que ce film, bien qu'acclamé par la critique, a été un échec commercial lors de sa sortie initiale ; ce n'est qu'avec le temps qu'il a été reconnu comme un classique du cinéma. 
 
 [[Sidney Lumet]], le metteur en scène, est né à [[Philadelphie]], une ville qui a inspiré son attrait pour les histoires percutantes et humaines.
-
-###### Archives questions
-
-Quel film, rassemblant des acteurs tels que [[Henry Fonda]], [[Lee J. Cobb]], et [[E.G. Marshall]], explore un huis clos tendu dans une salle de délibérations après l'audience d'un procès en [[1957]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique, initialement une pièce télévisée de [[Reginald Rose]], a été adaptée au grand écran en [[1957]] pour devenir un classique du cinéma judiciaire abordant des thèmes d'intégrité et de perception, intitulée "[[Twelve Angry Men]]" en version originale ? <!-- cm003 remplacée 2026-11-23 -->

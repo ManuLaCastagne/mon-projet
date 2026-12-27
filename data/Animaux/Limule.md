@@ -38,11 +38,3 @@ Cette créature étonnante est souvent associée aux côtes de l'[[Océan Atlant
 Un fait étonnant à propos du Limule est que son sang, de couleur bleue en raison de la présence de cuivre dans l'hémocyanine, est utilisé depuis les années 1970 en médecine pour détecter les endotoxines bactériennes.
 
 Par ailleurs, le Limule est protégé dans de nombreux pays en raison de son importance médicale et de son statut de relique vivante, bien qu'il continue d'être menacé par la destruction de son habitat naturel.
-
-###### Archives questions
-
-Quel animal marin, souvent considéré comme un "fossile vivant", n'a pas évolué de manière significative depuis environ 450 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel crustacé, utilisé dans les recherches biomédicales pour son sang bleuté aux propriétés uniques, est important pour la détection de bactéries comme les [[endotoxines]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal possède la forme d'un fer à cheval et appartient au même groupe que les [[arachnides]], bien qu'il en soit distinct, et ne possède pas d'antennes ? <!-- cm003 remplacée 2026-11-23 -->

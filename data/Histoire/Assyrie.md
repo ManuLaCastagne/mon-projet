@@ -39,7 +39,3 @@ L'[[Assyrie]] était une région et une civilisation antique, qui prenait place 
 Un fait étonnant est que la bibliothèque d'[[Assurbanipal]] à [[Ninive]] était l'une des plus vastes de son temps, renfermant plus de 30 000 tablettes d'argile contenant des textes littéraires, scientifiques et juridiques donc certaines ont été découvertes en parfait état de conservation. 
 
 L'[[Assyrie]] est également célèbre pour ses innovations militaires, notamment pour avoir été l'une des premières civilisations à utiliser des béliers et des tours de siège en combat.
-
-###### Archives questions
-
-Quelle ancienne civilisation a utilisé des machines de siège sophistiquées pour la première fois lors de ses campagnes militaires, notamment lors de son expansion sous [[Tiglath-Phalasar III]] en [[745 avant J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

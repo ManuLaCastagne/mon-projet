@@ -32,11 +32,3 @@ Il est principalement présent dans les eaux tempérées de l'[[Atlantique]], de
 L'anchois est célèbre pour son usage culinaire, notamment en tant que garniture de [[pizza]] ou dans le célèbre "salmorejo", un plat typique du sud de l'[[Espagne]].
 
 Un fait étonnant est que les anchois ont la capacité de détecter et de s'orienter grâce au magnétisme terrestre, un talent qui les rend particulièrement compétents pour effectuer de longues migrations.
-
-###### Archives questions
-
-Quel ingrédient essentiel est utilisé dans certaines versions de l'[[Omelette de Tortilla]], aussi appelée [[Tortilla Española]], en [[Espagne]] depuis sa popularisation au XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel poisson est utilisé pour la préparation traditionnelle de la sauce [[Garum]] dans l'[[Empire Romain]] antique autour de l'an 23 de notre ère ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit poisson travaille en symbiose avec le [[Poisson-loup Atlantique]] pour lui offrir de la nourriture en délogeant des invertébrés cachés dans les algues depuis que ces interactions ont été observées au début des années 1980 ? <!-- cm003 archivée 2026-11-23 -->

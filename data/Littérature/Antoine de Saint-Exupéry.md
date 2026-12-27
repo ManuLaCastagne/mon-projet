@@ -62,9 +62,3 @@ Fait étonnant, Saint-Exupéry détient un record inattendu : en 1935, il a surv
 De manière énigmatique, sa disparition aérienne en 1944 au-dessus de la [[Méditerranée]] n'a jamais été élucidée, ajoutant une aura de mystère à sa légende. <!-- cm034 corrigée 2026-11-25 -->
 
 l'épave de son avion a été formellement identifiée en 2003, <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel auteur, connu pour écrire [[Le Petit Prince]], est également né à [[Lyon]] en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre auteur français a reçu en 1939 le [[Grand Prix du roman de l'Académie française]] pour son livre [[Terre des Hommes (roman)]] ? <!-- cm003 remplacée 2026-11-23 -->

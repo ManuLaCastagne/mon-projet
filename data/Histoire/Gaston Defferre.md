@@ -50,11 +50,3 @@ Il a été maire de [[Marseille]] pendant une période impressionnante, de 1953 
 Ministre de l'Intérieur sous le gouvernement de [[Pierre Mauroy]], il est connu pour avoir porté le projet de loi de décentralisation en 1982, souvent appelé « [[Loi Defferre]] ».
 
 Un fait peu connu est qu'il avait aussi un talent littéraire caché, ayant publié un roman en 1942 intitulé « La Fin des affaires ».
-
-###### Archives questions
-
-Quel maire emblématique de [[Marseille]], en poste de [[1953]] à [[1986]], a profondément marqué l'évolution de la ville au cours de son mandat ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure politique marseillaise a initié la confrontation en duel avec [[René Ribière]] à l'[[Assemblée Nationale|Assemblée nationale]] française en [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique français a prononcé la phrase célèbre : "Taisez-vous, [[Elkabbach]] !" lors d'un débat télévisé en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->

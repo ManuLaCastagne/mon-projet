@@ -39,7 +39,3 @@ Il est surtout connu pour avoir été l'un des Pères de l'Église, ayant grande
 Un fait étonnant à propos de [[Saint-Basile]] est qu'il est considéré comme l'un des précurseurs de l'idée de l'hôpital moderne, ayant fondé en 369 un complexe hospitalier qui accueillait pauvres, malades et voyageurs, un concept novateur pour l'époque. 
 
 Il est aussi célébré le 1er janvier par les Églises orthodoxe et catholique, et son œuvre est encore étudiée dans le domaine de la théologie chrétienne aujourd'hui.
-
-###### Archives questions
-
-Quel est le [[Père de l'Église]] qui a écrit contre l'hérésie de [[l'Arianisme]] et participé au [[Concile de Constantinople]] en 381 ? <!-- cm003 archivée 2026-11-23 -->

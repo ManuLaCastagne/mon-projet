@@ -49,9 +49,3 @@ Elle est traversée par le [[Canal du Midi]], une œuvre d'ingénierie majeure a
 Un fait étonnant sur [[Toulouse]] est qu'elle accueille le siège social d'[[Airbus]], et c'est ici que la ligne de production de l'[[Airbus A380]], le plus grand avion de ligne du monde, a été mise en place au début des années 2000.
 
 Enfin, [[Toulouse]] abrite également le [[Capitole de Toulouse]], un bâtiment emblématique dont les fondations datent de 1190, servant aujourd'hui à la fois de mairie et d'opéra.
-
-###### Archives questions
-
-[[Toulouse]] a été surnommée la "Ville Rose" en raison de la couleur de ses bâtiments construits en briques de terre cuite. Quelle est cette ville ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le point de départ de l'historique [[Canal du Midi]], achevé en 1681, reliant la [[Garonne]] à la [[Méditerranée]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Avec sa capitale historique à [[Amiens]], cette région est célèbre pour sa c
 Un fait étonnant est que la région de [[Picardie]] abrite le plus grand cimetière militaire français de la [[Première Guerre mondiale]], [[Notre-Dame-de-Lorette]], qui contient environ 40 000 tombes. 
 
 Une anecdote inhabituelle est que le village de [[Noyon]] en [[Picardie]] est le lieu de naissance de [[Jean Calvin]] en 1509, l'une des figures majeures de la Réforme protestante.
-
-###### Archives questions
-
-En quelle région de France l'ancien site industriel et lieu historique des champs de bataille de la [[Première Guerre mondiale]] est-il situé, notamment à [[La Somme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région de France a-t-on découvert le célèbre squelette préhistorique connu sous le nom de [[Tautavel Man]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région française, dont la capitale était [[Amiens]], possède une cathédrale inscrite au patrimoine mondial de l'[[UNESCO]] depuis 1981 ? <!-- cm003 remplacée 2026-11-23 -->

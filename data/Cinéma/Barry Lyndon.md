@@ -45,9 +45,3 @@ Quel film, adapté d'un roman picaresque de [[William Makepeace Thackeray]], sui
 ###### Description
 
 Le film [[Barry Lyndon]], réalisé par [[Stanley Kubrick]], est sorti en 1975 et est basé sur le roman picaresque de [[William Makepeace Thackeray]] intitulé *[[The Luck of Barry Lyndon]]*. Ce chef-d'œuvre cinématographique met en scène l'acteur [[Ryan O'Neal]] dans le rôle principal et impressionne par son utilisation innovante de la lumière naturelle et des bougies pour recréer l'esthétique du 18e siècle. La production a remporté quatre Oscars, dont celui de la meilleure direction artistique en 1976, grâce à son souci du détail et son authenticité visuelle. La bande originale, qui intègre des morceaux classiques de compositeurs tels que [[Jean-Sébastien Bach]] et [[Franz Schubert]], contribue également à l'ambiance élégante et historique du long métrage.
-
-###### Archives questions
-
-Quel film de [[Stanley Kubrick]] sorti en 1975 est connu pour avoir utilisé des lentilles spéciales développées par [[NASA]] pour tourner des scènes à la lumière des bougies ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, basé sur un roman de [[William Makepeace Thackeray]], est célèbre pour ses décors en extérieur entièrement tournés en [[Irlande]] ? <!-- cm003 remplacée 2026-11-23 -->

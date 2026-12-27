@@ -52,7 +52,3 @@ En 1970, sa carrière décolle en France avec le succès fulgurant de "Laisse-mo
 Fait étonnant, malgré une carrière relativement courte, [[Mike Brant]] a vendu plus d'un million de disques en France en seulement deux ans, illustrant ainsi son incroyable popularité. 
 
 Tragiquement, cette étoile montante de la chanson décède en 1975 à Paris, mais ses chansons continuent de toucher les cœurs du public à travers les générations.
-
-###### Archives questions
-
-Quel artiste, né [[Moshé Michaël Brand]], s'est produit pour la première fois à l'[[(Olympia)]] de [[Paris]] en 1971 ? <!-- cm003 remplacée 2026-11-23 -->

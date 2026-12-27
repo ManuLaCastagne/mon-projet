@@ -51,13 +51,3 @@ Son poème "[[The Raven]]", publié en 1845, l'a propulsé au sommet de la gloir
 Un fait étonnant à son sujet est qu'il est considéré comme le premier auteur américain à avoir gagné sa vie uniquement grâce à son écriture, bien que cela ne l'ait pas empêché de vivre constamment dans des conditions de pauvreté. 
 
 [[Edgar Allan Poe]] est mort dans des circonstances mystérieuses le 7 octobre 1849, à [[Baltimore]], et jusqu'à ce jour, les causes de son décès restent un sujet de spéculation et de débat.
-
-###### Archives questions
-
-Quel célèbre écrivain américain connu pour ses œuvres macabres et mystérieuses a été le premier à utiliser le terme de "[[détective]]" dans le genre de la fiction avec sa nouvelle "[[The Murders in the Rue Morgue]]" publiée en 1841 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, célèbre pour ses récits sombres, est décédé dans des circonstances mystérieuses en 1849, un événement qui reste largement débattu et non élucidé à ce jour ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain originaire de Boston est surnommé le "[[maître du macabre]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quel écrivain américain [[Charles Baudelaire]] a-t-il traduit certaines œuvres comme "[[Les Histoires Extraordinaires]]" ? <!-- cm003 remplacée 2026-11-23 -->

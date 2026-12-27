@@ -48,7 +48,3 @@ Il est surtout connu pour ses braquages audacieux et ses évasions spectaculaire
 Un fait étonnant à propos de Mesrine est qu'il a réussi à se faire passer pour un journaliste en 1977 afin d'infiltrer une prison enneigée et interviewer lui-même un détenu, ce qui témoigne de son talent exceptionnel pour le déguisement et la tromperie. 
 
 Il a finalement été abattu par la police en 1979 à [[Paris]], mettant fin à une carrière criminelle qui avait dominé les gros titres pendant plus d'une décennie.
-
-###### Archives questions
-
-En quelle année [[Jacques Mesrine]] a-t-il été abattu par la [[BRI]] sur le [[boulevard périphérique]] de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

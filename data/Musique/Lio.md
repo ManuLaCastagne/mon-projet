@@ -52,11 +52,3 @@ Elle a débuté sa carrière en 1979 à seulement 17 ans avec le single embléma
 Un fait étonnant et peu connu concernant [[Lio]] est qu'elle a inspiré le personnage principal de la bande dessinée "Moi, je" du célèbre dessinateur belge [[Philippe Vuillemin]], ce qui est un exemple rare de l'impact culturel d'une chanteuse sur le neuvième art.
 
 En 1986, elle a sorti l'album "Pop Model", qui contient le tube "Les brunes comptent pas pour des prunes", consolidant ainsi sa notoriété en France et en Belgique.
-
-###### Archives questions
-
-Quelle célèbre chanteuse d'origine portugaise a marqué les années 1980 en France avec le tube "[[Banana split|Banana Split]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle chanson de [[Lio]], sortie en 1980, l'interprète-t-elle l'un de ses plus grands succès traitant d'un bonbon typique ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Lio]] a-t-elle sorti son album studio intitulé [[Amour toujours]], qui inclut le titre "Les brunes comptent pas pour des prunes" ? <!-- cm003 remplacée 2026-11-23 -->

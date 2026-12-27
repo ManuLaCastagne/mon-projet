@@ -47,11 +47,3 @@ Son travail à l'[[Hôpital de la Salpêtrière]] a fondé la neurologie moderne
 Un fait étonnant sur [[Jean-Martin Charcot]] est qu'il était le mentor du célèbre psychanalyste [[Sigmund Freud]], qui a assisté à ses conférences en 1885 et 1886 pour apprendre sur l'hypnose et l'hystérie. 
 
 Charcot est mort le 16 août 1893, mais son influence perdure à travers ses contributions cruciales à la compréhension neurologique des troubles mentaux et physiques.
-
-###### Archives questions
-
-Quel neurologue, né en [[1825]] et mort en [[1893]], a donné son nom à une sclérose en plaques latérale amyotrophique, également connue sous le nom de maladie de [[Charcot]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel médecin français, considéré comme l'un des fondateurs de la neurologie moderne et ayant eu [[Sigmund Freud]] comme élève, était célèbre pour ses travaux sur l'[[hystérie]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier de la neuropsychiatrie, professeur à l'[[Hôpital de la Salpêtrière]] à Paris, figure parmi les premiers à étudier systématiquement les maladies nerveuses avec l'utilisation de l'hypnose comme méthode thérapeutique ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,13 +46,3 @@ La [[Cathédrale de Chartres]], située à [[Chartres]] dans le département d'[
 Inscrite au patrimoine mondial de l'UNESCO, elle est réputée pour ses magnifiques vitraux, dont 80 % sont d'origine et datent du [[XIIIe siècle]], représentant une surface totale impressionnante de 2 600 mètres carrés. 
 
 La cathédrale abrite une relique que la tradition identifie comme le voile de la Vierge, ou « Sainte Tunique », donnée en 876 par [[Charles le Chauve]], petit-fils de [[Charlemagne]]. Selon le récit de l'incendie de 1194, des clercs l'auraient mise à l'abri dans le martyrium dit chapelle Saint-Lubin ; elle fait de Chartres un grand lieu de pèlerinage marial. <!-- cm043 enrichissement 2026-12-08 -->
-
-###### Archives questions
-
-Quelle est la [[cathédrale]], connue pour ses extraordinaires vitraux, qui a été principalement reconstruite entre 1194 et 1220 après avoir été presque entièrement détruite par un incendie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument est souvent cité comme un exemple parfait de l'[[architecture gothique]] française, notamment grâce à la restauration de ses flèches réalisée au [[XVIe siècle]] par [[Jean Texier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice religieux, classé au [[patrimoine mondial de l'UNESCO]] en 1979, possède un [[labyrinthe]] au sol que les pèlerins utilisaient pour la méditation et la prière au [[Moyen Âge]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle cathédrale [[Charles Péguy]] évoque-t-il en écrivant "votre tour beauceronne, c'est l'épi le plus dur qui soit jamais monté vers le ciel"? <!-- cm003 remplacée 2026-11-23 -->

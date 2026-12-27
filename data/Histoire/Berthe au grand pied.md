@@ -43,7 +43,3 @@ Elle est surtout célèbre pour être la mère de [[Charlemagne]], roi des Franc
 Un fait étonnant et peu connu à propos de [[Berthe au Grand Pied]] est l'origine de son surnom ; selon la légende, elle aurait eu un pied plus grand que l'autre, ce qui en fait un détail unique dans l'histoire des reines médiévales et peut servir de base à une question de quiz : "Quelle reine médiévale est connue pour avoir eu un pied plus grand que l'autre ?". 
 
 Au-delà de la légende, ses actions en tant que conseillère de son fils solidifient sa réputation de grande influence stratégique durant une période particulièrement tumultueuse de l'histoire franque.
-
-###### Archives questions
-
-Qui est l’épouse de [[Pépin le Bref]], couronnée reine des [[Francs]] en l’an 751, et connue pour son rôle dans la renaissance culturelle carolingienne ? <!-- cm003 archivée 2026-11-23 -->

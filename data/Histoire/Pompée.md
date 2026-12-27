@@ -44,7 +44,3 @@ En 70 av. J.-C., il devint consul à un âge exceptionnellement précoce, à seu
 Fait étonnant, en 61 av. J.-C., lors de son triomphe après ses campagnes en Orient, [[Pompée]] ne trouva aucun local à Rome assez grand pour accueillir l'immense quantité de butin et de trésors qu'il rapportait, battant ainsi un record de richesses exposées lors d'une célébration triomphale. 
 
 Son alliance célèbre avec [[Jules César]] et [[Crassus]], appelée le Premier Triumvirat, constituée en 60 av. J.-C., façonna la politique romaine, mais cette union ne tarda pas à s'effondrer, menant à une guerre civile sanglante.
-
-###### Archives questions
-
-Quel général célèbre de la [[République romaine]] a été honoré par le Sénat romain avec le titre de "Magnus" après ses succès militaires contre [[Sertorius]] en [[73 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

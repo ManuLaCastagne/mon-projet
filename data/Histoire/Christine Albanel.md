@@ -48,9 +48,3 @@ Qui a occupé le poste de ministre de la [[Culture et de la Communication]] sous
 Fait peu connu, [[Christine Albanel]] a été l'une des figures principales derrière la création du site web du ministère de la Culture, ayant ainsi modernisé l'image numérique de son administration à une époque où la transition numérique était encore émergente.
 
 Avant de devenir ministre, elle a également exercé comme conseillère auprès du [[Conseil constitutionnel]] et a collaboré à l'écriture de discours pour le président [[Jacques Chirac]], démontrant ainsi une influence notable dans les coulisses politiques françaises.
-
-###### Archives questions
-
-Quelle personnalité politique, anciennement ministre, a été en charge de la promulgation de la loi [[Création et Internet]] en [[2009]], une initiative plus communément connue sous le nom de loi [[Hadopi]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'[[Académie des technologies]] a également dirigé la rédaction du rapport sur l'[[Avenue des Lumières]], un projet culturel ambitieux alors qu'elle était à la présidence de [[Versailles]] en [[1999]] ? <!-- cm003 archivée 2026-11-23 -->

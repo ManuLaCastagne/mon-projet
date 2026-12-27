@@ -44,10 +44,6 @@ Le [[Xanthos]] prophétique, cheval immortel qui annonce à [[Achille]] sa mort 
 
 Dans l'[[Iliade]], ouvrage écrit par [[Homère]] vers le VIIIe siècle av. J.-C., Hector est présenté non seulement comme un guerrier redoutable, mais aussi comme un père et un époux aimant, profondément attaché à sa famille, notamment à sa femme [[Andromaque]] et leur fils [[Astyanax]].
 
-###### Archives questions
-
-Qui, dans l'[[Illiade]] d'[[Homère]], s'est illustré dans le duel contre [[Ajax le Grand]] et était considéré comme le plus grand défenseur de [[Troie]] ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Un fait étonnant et peu connu est que, selon certaines traditions antiques, Hector fut le possesseur du fameux cheval [[Xanthos]], capable de prédire l'avenir, un don que ne possédaient que très peu de créatures dans les mythes grecs. <!-- cm034 corrigée 2026-11-25 -->

@@ -42,7 +42,3 @@ En 1144, cette basilique devient le premier édifice religieux à utiliser syst�
 Un fait étonnant et peu connu est que la nécropole royale de [[Saint-Denis]] abrite la dernière demeure de la plupart des rois et reines de France, comptant jusqu'à 42 rois, 32 reines, et 63 princes et princesses, ce qui en fait le site funéraire royal le plus important en termes de nombre de sépultures en Europe. 
 
 En 1793, lors de la [[Révolution française]], une grande partie des tombes royales sont profanées, et les corps des monarques sont exhumés, un événement peu glorieux mais crucial dans l'histoire tumultueuse de [[Saint-Denis]] et de la France.
-
-###### Archives questions
-
-Dans quelle ville un attentat le 6 octobre [[1980]], visant une synagogue, a-t-il marqué l'un des premiers actes de terrorisme antisémite en France après la Seconde Guerre mondiale ? <!-- cm003 archivée 2026-11-23 -->

@@ -35,7 +35,3 @@ Le [[Milan (oiseau)]] désigne divers rapaces appartenant au type d'animal des o
 Ces oiseaux font partie de la famille des [[Accipitridae]] et de l'ordre des [[Accipitriformes]], et ils sont souvent observés dans les régions tempérées d'[[Europe]], d'[[Asie]] et d'[[Afrique]]. 
 
 Traditionnellement, dans certaines cultures, le [[Milan]] est perçu comme un messager des dieux ou un symbole de vigilance et de vision claire en raison de son vol élancé et de ses capacités de chasse. 
-
-###### Archives questions
-
-Quel rapace diurne à la queue longue et fourchue, pouvant être royal ou noir, appelait-t-on "escoufle" en ancien français ? <!-- cm003 remplacée 2026-11-23 -->

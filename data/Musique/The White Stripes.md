@@ -45,7 +45,3 @@ En 2003, leur album "Elephant" a propulsé le groupe sur le devant de la scène 
 Un fait étonnant est que [[Jack White]] et [[Meg White]] ont entretenu le mystère sur leur relation personnelle en prétendant être frère et sœur, alors qu'ils étaient en réalité ex-mari et femme. 
 
 En 2007, le groupe a établi un record unique dans l'histoire en jouant un concert ne durant qu'une note à [[St. John's]], Canada, avant d'annoncer leur séparation officielle en 2011.
-
-###### Archives questions
-
-Quel groupe est connu pour son morceau "Seven Nation Army", utilisé fréquemment comme chant par les supporters lors d'événements sportifs depuis sa sortie en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

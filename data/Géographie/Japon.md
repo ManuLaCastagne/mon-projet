@@ -51,11 +51,3 @@ Le [[Mont Fuji]], situé sur [[Honshu]], est la montagne la plus haute du Japon 
 Fait étonnant, le Japon abrite la plus ancienne entreprise du monde encore en activité, [[Kongo Gumi]], fondée en 578, spécialisée dans la construction de temples bouddhistes. 
 
 En 2011, le [[Japon]] a subi le puissant séisme du [[Tōhoku]], qui a engendré un tsunami et donné lieu à l'accident nucléaire de [[Fukushima]], bouleversant sa géographie et sa société.
-
-###### Archives questions
-
-Quel [[Etat]] insulaire est célèbre pour sa production d'[[okiagari-koboshi]], qui sont de petits culbutos... <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays possède l'[[île]] d'[[Honshu]], la [[7e]] plus grande île au monde par sa population ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a accueilli en 1970 la première [[Exposition Universelle]] organisée en [[Asie]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,9 +48,3 @@ La ville est célèbre pour sa majestueuse [[Cathédrale Saint-Étienne]], class
 Un fait étonnant à propos de Bourges est qu'elle abrite le marais de l'[[Yèvre]] et de la [[Voiselle]], un espace naturel unique composé de nombreux canaux, qui couvre quelque 135 hectares en plein centre-ville, une rareté en Europe. 
 
 En 1487, [[Jacques Cœur]], grand argentier de [[Charles VII]], avait pour résidence le somptueux Palais Jacques Cœur, illustrant ainsi l'importance économique et culturelle de Bourges à l'époque médiévale.
-
-###### Archives questions
-
-Dans quelle ville française la [[Cathédrale Saint-Étienne de Bourges]], inscrite au [[Patrimoine mondial de l'UNESCO]] depuis 1992, se situe-t-elle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française la géographie est-elle unique au centre même du pays, rendant hommage à son statut de cœur historique et moderne de la France ? <!-- cm003 remplacée 2026-11-23 -->

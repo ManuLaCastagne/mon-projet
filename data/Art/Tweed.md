@@ -44,11 +44,3 @@ Introduit au début du XIXème siècle, le tweed est rapidement devenu populaire
 Un fait étonnant sur le tweed est qu'en 2016, un costume en tweed a établi le record du monde de la "tenue officielle la plus rapide pour courir un marathon", complété en 3 heures et 24 minutes lors du [[Virgin Money London Marathon]]. 
 
 Des créateurs renommés comme [[Coco Chanel]] ont intégré le tweed dans leurs collections dès 1924, conférant à ce tissu humble une place prestigieuse dans la haute couture.
-
-###### Archives questions
-
-Quel tissu est devenu un symbole de la production textile inventive dans les [[Highlands]] écossais après que le vêtement a été immortalisé par la photographie par l'artiste américain [[Irving Penn]] en 1950 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle matière peut être associée à la [[mode]] écologique grâce au designer britannique [[Vivienne Westwood]], qui en utilise abondamment dans ses créations depuis 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel matériau a constitué l'oeuvre d'art exposée au [[Museum of Modern Art]] de [[New York]] lors de l'exposition "Counter Space: Design and the Modern Kitchen" en 2010 ? <!-- cm003 archivée 2026-11-23 -->

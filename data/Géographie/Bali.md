@@ -52,11 +52,3 @@ La capitale de l'île est [[Denpasar]], une ville dynamique qui abrite entre aut
 [[Ubud]], le centre culturel de Bali, est réputée pour ses forêts de singes et ses galeries d'art ; c’est une destination incontournable pour ceux qui souhaitent explorer la créativité balinaise et assister aux nombreux festivals locaux. 
 
 Fait étonnant, bien que Bali soit mondialement célèbre pour ses sites touristiques, elle est aussi unique pour ses offrandes religieuses quotidiennes appelées "canang sari" qui sont déposées par les Balinais devant leurs maisons ; il s'agirait du rituel quotidien le plus fréquent parmi les îles avoisinantes, se répétant environ 10 millions de fois par jour !
-
-###### Archives questions
-
-Sur quelle île se déroule chaque année le festival culturel [[Nyepi]], également connu comme le "Jour du Silence" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'île indonésienne où se trouve la célèbre plage de [[Kuta]], qui est devenue une destination prisée des surfeurs à partir des années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île d'[[Indonésie]] abrite le [[Mont Agung]], un volcan actif qui est entré en éruption en 2017 provoquant des évacuations massives ? <!-- cm003 remplacée 2026-11-23 -->

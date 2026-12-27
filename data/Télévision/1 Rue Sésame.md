@@ -39,9 +39,3 @@ Quelle émission jeunesse de [[TF1]], coproduite avec le Children's Television W
 L'émission a été conçue pour offrir une approche éducative à travers des sketches humoristiques et des marionnettes, avec des personnages emblématiques tels que [[Toccata]], souvent mémorisé pour son apparence à la fois colorée et attachante. 
 
 Peu de gens savent que l'un des personnages de l'émission, [[Kermit la grenouille]], était interprété par le marionnettiste légendaire [[Jim Henson]], qui a prêté sa voix à bien d'autres personnages devenus cultes. 
-
-###### Archives questions
-
-Quel programme éducatif pour enfants a inspiré la création d'une version française en [[1978]], diffusée sous le titre [[1 Rue Sésame]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé pour enfants, lancé en [[1969]] aux États-Unis, a introduit le célèbre personnage de [[Kermit la grenouille]] ? <!-- cm003 remplacée 2026-11-23 -->

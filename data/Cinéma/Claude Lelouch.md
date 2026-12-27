@@ -49,11 +49,3 @@ Il atteint la renommée internationale avec son film [[Cinéma/Un homme et une f
 Un fait étonnant est que, en 1980, [[Claude Lelouch]] a filmé une folle course en voiture à travers les rues de Paris à l'aube, sans aucune autorisation officielle, ce qui est devenu le court-métrage culte intitulé [[C'était un rendez-vous]]. 
 
 Parmi ses nombreux films, Lelouch est considéré pour sa capacité à entrelacer les destins de personnages variés, un style qui a marqué le cinéma français et influencé de nombreux réalisateurs dans le monde.
-
-###### Archives questions
-
-Quel réalisateur français a utilisé un plan séquence unique de plus de 15 minutes dans le film [[Les Uns et les Autres]] sorti en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a remporté la [[Palme d'Or]] au [[Festival de Cannes]] pour le film [[Cinéma/Un homme et une femme]] en 1966 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a filmé une célèbre scène de la galerie des glaces à [[Versailles]] sans autorisation pour le film [[Les Misérables]] en 1995 ? <!-- cm003 remplacée 2026-11-23 -->

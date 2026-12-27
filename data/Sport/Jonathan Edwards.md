@@ -42,11 +42,3 @@ En 1995, lors des Championnats du monde d'athlétisme à [[Göteborg]], il a ét
 Par ailleurs, [[Jonathan Edwards]] a remporté la médaille d'or aux [[Jeux olympiques]] de [[Sydney]] en 2000, consolidant sa place parmi les meilleurs athlètes britanniques de tous les temps. 
 
 Ce qui est moins connu, c'est qu'après sa carrière sportive, il est devenu un présentateur télévisé respecté au Royaume-Uni, apportant son expertise à des programmes sportifs.
-
-###### Archives questions
-
-En quelle année [[Jonathan Edwards]] a-t-il établi le record du monde de triple saut avec une distance de 18,29 mètres lors des Championnats du monde d'athlétisme ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le sport dans lequel [[Jonathan Edwards]] a remporté une médaille d'or aux Jeux olympiques de [[Sydney]] en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quelle nationalité [[Jonathan Edwards]] a-t-il été sacré champion du monde en athlétisme en 1995 et 2001 ? <!-- cm003 remplacée 2026-11-23 -->

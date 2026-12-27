@@ -38,9 +38,3 @@ Elle appartient à l'ordre des [[Rodentia]] et à la famille des [[Dipodidae]], 
 Dans certaines cultures, la gerboise est souvent considérée comme un symbole de l'adaptation aux environnements difficiles, mettant en lumière l'endurance et la survie. 
 
 Fait étonnant : la gerboise peut effectuer des bonds impressionnants, atteignant parfois plus de 3 mètres, une prouesse remarquable pour un animal de cette taille et qui pourrait surprendre même les plus assidus des amateurs de jeux télévisés !
-
-###### Archives questions
-
-Quel animal, connu pour ses longues oreilles et son museau pointu, ressemble à un croisement entre un [[kangourou]] et une [[souris]] et appartient à la famille des [[Dipodidae]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rongeur du désert, nommé d'après un petit mammifère, a été choisi pour nommer une série de tests nucléaires effectués par la [[France]] au [[Sahara]] entre 1960 et 1966 ? <!-- cm003 remplacée 2026-11-23 -->

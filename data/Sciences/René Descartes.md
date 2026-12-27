@@ -49,9 +49,3 @@ Il est reconnu pour sa célèbre maxime "Cogito, ergo sum" qui signifie "Je pens
 Un fait étonnant est qu'il a conçu un diagramme qui deviendra plus tard connu sous le nom de "système de coordonnées cartésiennes", un fondement essentiel en géométrie analytique. 
 
 René Descartes est décédé à [[Stockholm]] le 11 février 1650, où il avait été invité pour devenir le maître de philosophie de la reine [[Christine de Suède]].
-
-###### Archives questions
-
-Quel penseur français, né en [[1596]] à [[La Haye en Touraine]], est souvent cité pour sa célèbre phrase "[[Je pense, donc je suis]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a joué un rôle clé dans le développement du système de coordonnées cartésiennes, qui a permis des avancées majeures en [[géométrie analytique]] au début du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

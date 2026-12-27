@@ -36,11 +36,3 @@ Pouvant être observées sur tous les continents, à l'exception de l'Australie 
 Un fait étonnant concernant la [[Loutre]] est qu'une espèce particulière, la loutre de mer, possède une poche sous son aisselle où elle stocke ses outils, comme des pierres, pour casser les coquillages, ce qui constitue un rare exemple d'usage d'outils chez les animaux. 
 
 En 1965, la publication par [[Félix Rodríguez de la Fuente]] d'un ouvrage marquant sur la loutre a sensibilisé le public à la nécessité de préserver cet animal, contribuant grandement à sa protection dans plusieurs pays européens.
-
-###### Archives questions
-
-Quel animal est connu pour utiliser des pierres comme outils pour ouvrir les coquilles de [[mollusques]] depuis au moins 800 000 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mammifère a été nommé [[Mammifère de l’Année]] par la [[Société zoologique de Londres]] en 2021 en raison de son adaptation exceptionnelle à la vie aquatique ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel membre de la famille des [[Mustélidés]] a été observé en train de se tenir par la main pour ne pas dériver lorsqu'il dort, une pratique qui a été documentée pour la première fois en 1914 ? <!-- cm003 remplacée 2026-11-23 -->

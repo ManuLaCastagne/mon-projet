@@ -52,7 +52,3 @@ Il est largement reconnu pour ses sculptures abstraites monumentales en bronze e
 Un fait étonnant à son sujet est que lors de la [[Seconde Guerre mondiale]], il a travaillé comme artiste de guerre officiel et ses dessins des stations de métro de Londres utilisées comme abris anti-aériens ont captivé le public. 
 
 La carrière de [[Henry Moore]] a marqué un tournant dans l'art moderne, car il fut le premier sculpteur britannique à bénéficier d'une exposition au [[Museum of Modern Art]] de [[New York]] en 1946.
-
-###### Archives questions
-
-Quelle sculpture monumentale du parc de [[Kröller-Müller]] aux [[Pays-Bas]] a été réalisée par [[Henry Moore]] en 1967 ? <!-- cm003 remplacée 2026-11-23 -->

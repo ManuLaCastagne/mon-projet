@@ -43,22 +43,6 @@ Un fait étonnant est que [[Charlène]] a battu un record personnel en terminant
 
 Elle a mis fin à sa carrière de nageuse professionnelle en 2007 pour se consacrer à des œuvres philanthropiques après avoir excellé dans le domaine du sport.
 
-###### Archives questions
-
-Dans quel sport [[Charlène Wittstock]] a-t-elle représenté l'[[Afrique du Sud]] aux [[Jeux olympiques de Sydney]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté trois médailles d'or lors de la [[Coupe du Monde de Natation]] en [[2002]] avant de se marier avec le [[Prince Albert II de Monaco]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nageuse sud-africaine a pris sa retraite en [[2007]] après avoir remporté plusieurs compétitions internationales et est ensuite devenue [[princesse de Monaco]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->
-
-[[Quel]] événement sportif a vu la participation de [[Charlene Wittstock]] pour représenter son pays, [[l'Afrique du Sud]], lors des [[Jeux olympiques de Sydney]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Charlene Wittstock]] a remporté la médaille d'or lors des [[Jeux africains]] de [[1999]] dans quel sport ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle discipline sportive [[Charlene Wittstock]] a-t-elle représenté [[l'Afrique du Sud]] avant de devenir la princesse de [[Monaco]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nageuse sud-africaine, née à Bulawayo en 1978, a participé aux [[Jeux Olympiques|Jeux olympiques]] de [[Sydney]] en 2000 ? <!-- fusion 2026-12-22 : reprise de « Charlene Wittstock », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Charlene Wittstock » -->

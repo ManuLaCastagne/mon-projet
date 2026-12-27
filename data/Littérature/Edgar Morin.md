@@ -60,11 +60,3 @@ Il est notamment connu pour ses travaux sur la complexité, un concept central d
 Peu de gens savent qu'il a contribué à fonder les "Cahiers de la céramique du sidobre", une revue qui, à première vue, semble très éloignée de ses champs d'étude habituels.  
 
 En 1956, il a également co-réalisé un film documentaire intitulé "Chronique d'un été", en collaboration avec [[Jean Rouch]], lequel est considéré comme un précurseur du cinéma vérité.
-
-###### Archives questions
-
-Quel théoricien bien connu pour ses travaux sur la complexité a contribué à un album de musique expérimentale avec le compositeur [[Pierre Barbaud]] en 1969 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sociologue et philosophe français a été crédité avec son nom de scène [[Edgar Nahoum]] sur un disque de [[fado]] sorti en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a participé à la rédaction de paroles pour une œuvre interprétée par la chanteuse [[Jacqueline Danno]] au début des années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

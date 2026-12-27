@@ -49,9 +49,3 @@ Elle est surtout connue pour son rôle de [[Mammy]] dans le film culte [[Gone wi
 Fait étonnant, durant la cérémonie des [[Academy Awards]], elle a dû s'asseoir à une table séparée de ses co-stars en raison des lois de ségrégation en vigueur à [[Los Angeles]] à cette époque. 
 
 En plus de sa carrière d'actrice, [[Hattie McDaniel]] était également une chanteuse et une humoriste talentueuse, enregistrant de nombreux morceaux pour la [[OKeh Records]] dans les années 1920.
-
-###### Archives questions
-
-En 1940, qui devint la première Afro-Américaine à remporter un Oscar grâce à son rôle dans [[Autant en emporte le vent]], marquant ainsi une avancée significative vers la diversité dans le cinéma américain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a interprété le personnage de [[Mammy]] dans un célèbre film de 1939 et a fait l'histoire en recevant le [[Academy Award]] du meilleur second rôle féminin ? <!-- cm003 remplacée 2026-11-23 -->

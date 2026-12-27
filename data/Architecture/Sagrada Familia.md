@@ -43,9 +43,3 @@ La [[Sagrada Familia]] est une basilique emblématique située à [[Barcelone]],
 Bien que la construction ait commencé au 19ème siècle, la basilique est prévue pour être complétée en 2026, marquant ainsi le centenaire de la mort de [[Gaudi]].
 
 Un fait étonnant est que les travaux de la [[Sagrada Familia]] étaient initialement financés uniquement par des dons, et à ce jour, le projet continue de reposer principalement sur le tourisme et les contributions privées, un phénomène unique pour un édifice religieux de cette envergure.
-
-###### Archives questions
-
-Quelle cathédrale, dont la construction a débuté en [[1882]], est célèbre pour être un chef-d'œuvre inachevé de l'architecte [[Antoni Gaudí]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument iconique de [[Barcelone]] est prévu d'être achevé en [[2026]], marquant le centième anniversaire de la mort de son principal architecte? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -52,9 +52,3 @@ Bien qu'il soit surtout célébré pour ses œuvres monumentales, [[Delacroix]] 
 Un fait étonnant concernant [[Eugène Delacroix]] est que son œuvre "La Chasse aux lions" a influencé des peintres impressionnistes comme [[Edouard Manet]], qui admirait particulièrement la manière dont [[Delacroix]] capturait le mouvement. 
 
 Il est amusant de noter que malgré son talent immense, [[Eugène Delacroix]] n’a jamais remporté le Prix de Rome, une distinction souvent décernée aux meilleurs artistes de son temps pour poursuivre leurs études en [[Italie]].
-
-###### Archives questions
-
-Quel peintre romantique, ami de [[Théophile Gautier]] et [[George Sand]], a été choisi en 1855 pour décorer le plafond de la galerie d'[[Apollon]] au [[Louvre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre artiste, influencé par les styles orientaux après un voyage au [[Maroc]] en 1832, a contribué à populariser l'orientalisme dans toute l'[[Europe]] à travers ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->

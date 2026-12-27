@@ -41,7 +41,3 @@ La [[balle de golf]], essentielle à ce sport populaire, a grandement évolué d
 Il est peu connu que la conception alvéolée de la balle de golf, qui améliore son aérodynamisme et permet de parcourir de plus grandes distances, a été adoptée grâce à l'observation des balles plus anciennes dont les défauts augmentaient les performances. 
 
 Fait intéressant, le village de [[St Andrews]] en [[Écosse]], considéré comme le "berceau" du golf, a abrité la première tentative scientifique de développement des balles à alvéoles au XVIIIe siècle.
-
-###### Archives questions
-
-Quel objet est composé d'un noyau en caoutchouc entouré d'une enveloppe rigide et doit peser 45,93 grammes selon les règles officielles de l'[[USGA]] depuis 1932 ? <!-- cm003 remplacée 2026-11-23 -->

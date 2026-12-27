@@ -49,11 +49,3 @@ Un fait étonnant concerne son rôle dans le film "[[Le Dîner de Cons]]" sorti 
 En dehors de son rôle d'acteur, [[Daniel Prévost]] a également été un chroniqueur audacieux et irrévérencieux sur le plateau de "[[La Classe]]" dans les années 1980, émerveillant le public par son humour décapant.
 
 Il est intéressant de noter que sa passion pour l'écriture l'a conduit à publier plusieurs livres, souvent méconnus, où il partage sa vision mordante de la société, transportant son humour unique de l'écran à la page imprimée.
-
-###### Archives questions
-
-Dans quelle célèbre émission de télévision diffusée sur [[Antenne 2]] dans les années 1970 jusqu'au début des années 1980, l'humoriste [[Daniel Prévost]] faisait des apparitions mémorables en tant qu'enquêteur comique pour piéger des célébrités ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur et humoriste français, connu pour son rôle de [[Lucien Cheval]] dans le film culte [[Le Dîner de Cons]], a également remporté un [[César]] en [[1999]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a interprété le personnage loufoque d'[[Augustin Bouvet]], un planteur de poireaux imaginaire, dans le sketch de la célèbre émission satirique française [[Les Grosses Têtes]] à partir de [[1977]] ? <!-- cm003 archivée 2026-11-23 -->

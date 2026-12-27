@@ -43,9 +43,3 @@ Quel acteur et réalisateur signe ''[[Bernie (film, 1996)|Bernie]]'' et ''[[Adie
 [[Albert Dupontel]], de son vrai nom [[Philippe Guillaume]], est un acteur et réalisateur français né le 11 janvier 1964 à [[Saint-Germain-en-Laye]]. 
 
 Il débute sa carrière au cinéma dans le film [[Bernie]] en 1996, qu'il réalise également, un projet qui le propulse sur le devant de la scène. En 2017, il connaît un succès retentissant avec le film [[Au revoir là-haut]], pour lequel il remporte le César du meilleur réalisateur. En 2020, il réalise et joue dans [[Adieu les cons]], qui décroche sept César, dont celui du meilleur film.
-
-###### Archives questions
-
-Quel acteur et réalisateur français des Yvelines a remporté le [[César du Meilleur Réalisateur]] en 2018 pour le film éponyme "[[Au revoir là-haut]]" inspiré du roman de [[Pierre Lemaître]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a pour vrai nom Philippe Guillaume ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,7 +37,3 @@ Dans cette œuvre, Rodomont est un personnage de guerrier sarrasin, célèbre po
 Le terme est ainsi devenu un synonyme de vantardise et est utilisé pour désigner une personne au discours emphatique et prétentieux.
 
 En outre, le mot a été popularisé en France par le dramaturge [[Guillaume de Lorris]], qui l'a intégré dans ses propres récits chevaleresques.
-
-###### Archives questions
-
-Quel est le nom du personnage, issu du poème «[[Roland furieux|Orlando furioso]]» de [[L'Arioste]], connu pour sa bravoure et sa vantardise ? <!-- cm003 remplacée 2026-11-23 -->

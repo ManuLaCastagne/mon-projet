@@ -42,11 +42,3 @@ Quel film adapte ''[[La Cage aux rossignols]]'' (1945) en suivant un professeur 
 ###### Description
 
 Le film [[Les Choristes]], sorti en 2004, est une œuvre de [[Christophe Barratier]] qui a marqué le cinéma français par son approche sensible de l'éducation et de la rédemption à travers la musique. L'histoire se déroule en 1949 et suit [[Clément Mathieu]], interprété par [[Gérard Jugnot]], un musicien devenu surveillant dans un internat pour garçons difficiles nommé [[Fond de l'Étang]]. La bande originale, composée par [[Bruno Coulais]], a connu un grand succès et a contribué à la renommée internationale du film, décrochant même une nomination aux Oscars en 2005. Le long métrage a également révélé le jeune acteur [[Jean-Baptiste Maunier]], dont la voix angélique a enchanté le public.
-
-###### Archives questions
-
-Quel long-métrage français, ayant pour thème la rédemption par la musique et les enfants, a été nommé pour deux Oscars en 2005, notamment dans les catégories de [[Meilleur film étranger]] et [[Meilleure chanson originale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film sorti en 2004, une chorale d'enfants voit-elle le jour dans un internat dirigé par un surveillant nommé [[Clément Mathieu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film raconte l'histoire d'un ancien professeur de musique engagé dans un internat pour garçons difficiles nommé [[Fond de l'Étang]], inspiré par le film dramatique français de 1945, [[La Cage aux rossignols]] ? <!-- cm003 remplacée 2026-11-23 -->

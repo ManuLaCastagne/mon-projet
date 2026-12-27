@@ -51,11 +51,3 @@ Son ouvrage le plus célèbre, "[[La Délicatesse]]", publié en 2009, a été t
 Un fait étonnant à propos de Foenkinos est qu'il est également musicien et a étudié le jazz au [[Centre d'informations musicales de Paris]], une passion qu'il intègre parfois dans ses récits littéraires. 
 
 En 2014, il a remporté le prix Renaudot pour son roman "[[Charlotte]]", une œuvre poignante retraçant la vie de l'artiste peintre dissidente [[Charlotte Salomon]].
-
-###### Archives questions
-
-Quel écrivain a remporté le [[Prix Renaudot]] en 2014 pour son roman sur la célèbre muse et épouse de [[Max Jacob]], [[Charlotte Salomon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité, également scénariste et dramaturge, a connu un grand succès avec son roman "La Délicatesse", qui a été adapté au cinéma en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, né en 1974 à [[Paris]], a pour particularité d'avoir écrit un roman qui fut édité par l'éditeur célèbre [[Gallimard]] dans sa prestigieuse collection blanche en 2001 (son année de début) ? <!-- cm003 remplacée 2026-11-23 -->

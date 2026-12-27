@@ -48,11 +48,3 @@ Sa capitale, [[Budapest]], est traversée par le majestueux [[Danube]], offrant 
 Un fait étonnant à propos de la [[Hongrie]] est qu'elle abrite le plus grand lac d'Europe centrale, le [[Lac Balaton]], connu depuis 1975 pour sa capacité à accueillir des régates internationales. 
 
 En 1987, la belle [[Budapest]] a été inscrite sur la liste du [[Patrimoine Mondial de l'UNESCO]], un honneur reflétant sa richesse en histoire et en architecture extraordinaire.
-
-###### Archives questions
-
-Quel pays enclavé est connu pour avoir les [[Bains Széchenyi]], l'un des plus grands complexes de bains thermaux d'Europe, situés dans son Parc municipal à [[Budapest]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la capitale de l'Europe centrale qui a enregistré la plus faible température de -35,0 °C en [[janvier 1940]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, traversé par le [[Danube]], a une ville où chaque année sont organisées des régates à la rame sur une distance de 30 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->

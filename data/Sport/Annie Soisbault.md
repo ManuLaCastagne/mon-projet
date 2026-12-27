@@ -49,11 +49,3 @@ Elle a remporté le Championnat de France de tennis en double dames en 1952 avec
 En tant que pilote automobile, elle a participé au célèbre rallye [[Monte-Carlo]] et a même obtenu une troisième place en 1963, un exploit rarement atteint par une femme à cette époque. 
 
 Un fait étonnant sur [[Annie Soisbault]] est qu'elle a aussi représenté la France lors de compétitions internationales de ski alpin, ce qui fait d'elle une athlète d'une polyvalence exceptionnelle.
-
-###### Archives questions
-
-Quelle championne de France de tennis en 1950 est également connue pour sa carrière en sport automobile sous le nom de [[Annie Soisbault]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel modèle de voiture l'athlète multiple [[Annie Soisbault]] conduisait-elle lorsqu'elle a remporté le Rallye Paris-Saint-Raphaël Féminin en 1963 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle sportive française a combiné les disciplines de tennis et d'automobile, marquant l'histoire des sports féminins dans les années 50 et 60 en s'appelant [[Annie Soisbault]] ? <!-- cm003 remplacée 2026-11-23 -->

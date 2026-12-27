@@ -41,7 +41,3 @@ Essentiellement associé aux sans-culottes et à la petite bourgeoisie parisienn
 Un fait étonnant peu connu est qu'ils ont joué un rôle clé dans l'établissement du [[Calendrier républicain]], transformant la structure temporelle de la France en [[1793]], une réforme révolutionnaire qui a duré jusqu'en [[1805]].
 
 Les [[Montagnards]] ont connu une fin brutale quand beaucoup de leurs figures majeures, comme [[Maximilien Robespierre]], ont été exécutées lors de la chute de la [[Terreur]] en [[1794]].
-
-###### Archives questions
-
-Quel club politique, influent pendant la [[Révolution française]], se réunissait à l'origine dans une salle située sur les hauteurs de [[Paris]], d'où son surnom, et a été dissous en 1794 après la chute de [[Maximilien Robespierre]] ? <!-- cm003 archivée 2026-11-23 -->

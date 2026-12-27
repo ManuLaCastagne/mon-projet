@@ -43,9 +43,3 @@ Il a été intégré pour la première fois au programme des [[Jeux Olympiques]]
 Fait étonnant, l'édition des Jeux de [[1928]] à [[Amsterdam]] a marqué l’histoire en voyant l'équipe d'[[Hongrie]] gagner la médaille d'or, une domination qui allait perdurer durant plusieurs décennies. 
 
 Saviez-vous que le match de water-polo le plus long s’est déroulé en [[1988]] à [[Stockholm]], Suède, durant 30 heures sans interruption, établissant un record mondial reconnu par le [[Guinness World Records]] ?
-
-###### Archives questions
-
-Quel sport collectif est dérivé des jeux de balle avec but datant de l'[[Empire romain]], mais joué dans l'eau pour la première fois en [[Écosse]] au [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport, connu pour ses matchs physiques et tactiques, a un championnat mondial organisé depuis [[1973]] par la [[FINA]] ? <!-- cm003 remplacée 2026-11-23 -->

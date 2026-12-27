@@ -32,7 +32,6 @@ culture_g_justification: "Actrice française reconnue par les amateurs de ciném
 revue_claude: 2026-12-16
 ---
 
-
 ![Image de Caroline Cellier](https://upload.wikimedia.org/wikipedia/commons/e/e9/CarolineCellier-1965-StudioHarcourt.png)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/60/Caroline_Cellier.jpg -->
 
@@ -44,7 +43,3 @@ Quelle actrice obtient en 1985 le [[César de la meilleure actrice dans un secon
 [[Caroline Cellier]] était une actrice talentueuse du cinéma français, née le 7 août 1945 à [[Montpellier]]. Elle a remporté le [[César de la meilleure actrice dans un second rôle]] en 1985 pour son interprétation dans le film "[[L'année des méduses]]". 
 
 Mariée au comédien [[Jean Poiret]] en 1966, elle a eu un fils, [[Nicolas Poiret]], qui est devenu scénariste. Elle a également été dirigée par des réalisateurs prestigieux tels que [[Claude Lelouch]] et [[Claude Chabrol]] tout au long de sa carrière prolifique.
-
-###### Archives questions
-
-Dans un film de [[Claude Lelouch]], sorti en 1970, quelle actrice a joué aux côtés de [[Jean-Louis Trintignant]] et [[Lea Massari]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

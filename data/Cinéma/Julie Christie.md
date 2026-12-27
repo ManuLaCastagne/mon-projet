@@ -44,9 +44,3 @@ Elle a connu la consécration internationale en remportant l'[[Oscar de la meill
 Dans les années 1970, elle a continué à impressionner le public avec des rôles mémorables, notamment dans "Ne vous retournez pas" de [[Nicolas Roeg]], sorti en 1973. 
 
 Plus récemment, en 2008, elle a été de nouveau nommée à l'Oscar pour son rôle dans "Loin d'elle", un film réalisé par [[Sarah Polley]] en 2006.
-
-###### Archives questions
-
-Quel rôle féminin du [[Docteur Jivago]] sorti en 1965 a remporté l'[[Oscar de la meilleure actrice]] pour son rôle révolutionnaire ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle actrice jour un rôle principal aux côtés de la technologie rebelle nommée [[Colossus]] dans "Ne vous retournez pas" ? <!-- cm003 archivée 2026-11-23 -->

@@ -39,7 +39,3 @@ Considéré comme un équivalent du dieu grec [[Pan]], [[Faunus]] était vénér
 Fait étonnant, peu connu : en 497 av. J.-C., une fête appelée les [[Lupercales]] était célébrée en son honneur, marquée par des rituels de purification visant à éloigner les mauvais esprits.
 
 Selon la tradition, [[Faunus]] aidait également à prédire l'avenir, un aspect de son culte qui n'est pas aussi largement reconnu que ses connexions à la nature.
-
-###### Archives questions
-
-Quel dieu du panthéon romain a été considéré comme le petit-fils du roi légendaire [[Mythologie/Atlas]] et le fils de la nymphe [[Marica]] selon certains mythes ? <!-- cm003 archivée 2026-11-23 -->

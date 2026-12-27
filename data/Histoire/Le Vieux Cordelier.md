@@ -39,7 +39,3 @@ Ce journal, initialement soutenu par les [[Montagnards]], se distingue par sa cr
 Un fait étonnant est que [[Desmoulins]] s'inspire de l'écrivain romain [[Tacite]], espérant que ses lecteurs comprennent son allusion à la tyrannie, ce qui fut un pari audacieux pour l'époque. 
 
 Le journal cessera d'exister en [[1794]], après la mort de [[Desmoulins]] guillotiné sous l'accusation d'avoir incité à l'indulgence envers les ennemis de la Révolution.
-
-###### Archives questions
-
-Quel titre de publication a été repris par les partisans de [[Georges Danton]] pour prôner le retour à des valeurs plus modérées en 1793-1794 ? <!-- cm003 archivée 2026-11-23 -->

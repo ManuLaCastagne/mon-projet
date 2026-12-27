@@ -44,11 +44,3 @@ Sa construction a débuté en 1517 et s'est achevée en 1589, un véritable tém
 Un fait étonnant à son sujet est qu'il possède la plus vaste collection de fresques de l'artiste [[Annibale Carracci]], reconnue pour sa célèbre galerie des Carracci, qui a influencé de nombreuses œuvres classiques postérieures. 
 
 De plus, le palais est connu pour la légende de son "étage invisible", une extension dissimulée qui aurait été ajoutée à la façade au XVIIIe siècle pour contourner les lois sur la hauteur des bâtiments à Rome.
-
-###### Archives questions
-
-Quel palais situé à [[Rome]], commencé en 1517 sous l'égide du cardinal [[Alessandro Farnese]], futur [[pape Paul III]], et terminé en 1589 par [[Giacomo della Porta]], est un exemple marquant de l'architecture de la Haute [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment abrite aujourd'hui l'[[ambassade de France]] en [[Italie]] et est réputé pour sa célèbre [[Galerie des Carrache]] ornée de fresques commandées par le cardinal [[Odoardo Farnese]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice emblématique a servi de modèle pour la scène du procès de [[Bel Amis]] dans la série télévisée française diffusée en 1982, grâce à son impressionnante cour intérieure conçue par [[Michelangelo]] ? <!-- cm003 archivée 2026-11-23 -->

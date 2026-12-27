@@ -47,13 +47,3 @@ Il est célèbre pour sa maîtrise de la perspective, qu'il a utilisée de mani�
 Un fait peu connu est que [[Uccello]] était si obsédé par la perspective qu'il aurait passé des nuits entières à tenter de résoudre des problèmes mathématiques complexes liés à cet art. 
 
 Ses compositions, comme la fresque de la "Déluge" dans le [[Cloître vert]] de [[Santa Maria Novella]], illustrent son intérêt constant pour la géométrie et l'illusion optique, le plaçant comme une figure emblématique du [[quattrocento]].
-
-###### Archives questions
-
-Quel peintre de la Renaissance, connu pour son usage pionnier de la perspective, a créé le triptyque de la [[Bataille de San Romano]] vers 1438 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste florentin, reconnu pour son application innovante de la perspective dans l'art, est également célèbre pour son œuvre ''Saint Georges et le dragon'' créée vers 1455 ? <!-- cm003 remplacée 2026-11-23 -->
-
-A quel peintre italien, né en 1397, doit-on 3 panneaux représentant la [[Bataille de San Romano]], opposant Florence à Milan ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Lequel des peintres de la Renaissance italienne a travaillé sur l'horloge de la [[Cathédrale Santa Maria del Fiore]] à [[Florence (ville)]] en 1443 ? <!-- cm003 remplacée 2026-11-23 -->

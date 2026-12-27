@@ -48,7 +48,3 @@ Elle abrite également le [[Lac de l'Alster]], un plan d'eau artificiel en plein
 Un fait étonnant est que [[Hambourg]] est souvent appelée la "Venise du Nord" avec plus de 2 300 ponts, ce qui en fait la ville avec le plus de ponts en [[Europe]], surclassant [[Amsterdam]] et [[Venise]].
 
 Fondée en [[808]] par [[Charlemagne]], la ville a une longue histoire commerciale florissante, notamment en tant que membre de la ligue hanséatique.
-
-###### Archives questions
-
-Dans quelle ville d'[[Allemagne]] s'est tenue l'[[Exposition Universelle de 1863]], marquant la première participation officielle des [[États-Unis]] avec un pavillon dédié ? <!-- cm003 archivée 2026-11-23 -->

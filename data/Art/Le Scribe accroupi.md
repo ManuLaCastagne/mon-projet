@@ -47,11 +47,3 @@ Le [[Scribe accroupi]] est une sculpture emblématique de l'art de l'[[Ancienne 
 Un fait peu connu mais fascinant concernant le [[Scribe accroupi]] est que les études modernes révèlent l’utilisation de pierres colorées enchâssées non seulement pour les yeux mais aussi pour simuler les ongles, une technique révélant le haut degré de sophistication et de minutie des artisans égyptiens de l'époque.
 
 Cette sculpture fut découverte en 1850 lors de fouilles sur le site archéologique de [[Saqqarah]], une nécropole servant de lieu de sépulture à [[Memphis]], l'ancienne capitale de l'Égypte, renforçant l'importance de cette œuvre dans la compréhension de l’art funéraire égyptien antique.
-
-###### Archives questions
-
-Quelle sculpture égyptienne célèbre, découverte en 1850 à [[Saqqarah]] par [[Auguste Mariette]], est connue pour ses traits réalistes et son attitude attentive ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre d'art datant d'environ [[2620-2500 av. J.-C.]] incarne le statut intellectuel important des scribes dans l'Égypte antique et est exposée dans la salle [[Sully]] au [[musée du Louvre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre de la sculpture égyptienne datant de la [[Ve dynastie]] est conservé au musée du [[Louvre]] depuis 1854 et représente un fonctionnaire égyptien assis en train d'écrire ? <!-- cm003 remplacée 2026-11-23 -->

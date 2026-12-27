@@ -46,11 +46,3 @@ En 1521, un célèbre duel a eu lieu entre les étudiants de l'université et le
 Fait étonnant, en 1572, cet endroit a été témoin de préparations secrètes pour le massacre de la [[Saint-Barthélemy]], un événement tragique qui marqua durablement l'histoire de France. 
 
 Le site a progressivement été absorbé par l'expansion urbaine de [[Paris]] et, en 1867, il est devenu une part intégrante du célèbre quartier latin, connu aujourd'hui pour son dynamisme culturel et intellectuel.
-
-###### Archives questions
-
-Quel célèbre quartier de [[Paris]] a été le théâtre de plusieurs duels notoires, notamment celui entre [[Jarnac]] et [[La Châtaigneraie]] en [[1547]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle zone emblématique située entre le quartier latin et le [[Faubourg Saint-Germain]] était un ancien terrain marécageux d'universitaires prisé pour ses libertés en [[1530]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, surnommé le "champ des défis", a accueilli des rixes légendaires à l’époque de [[François Ier]] et servait de zone d'entraînement pour les universitaires au [[XVIe siècle]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

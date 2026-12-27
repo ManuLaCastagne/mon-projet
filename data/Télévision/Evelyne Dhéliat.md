@@ -43,11 +43,3 @@ Née à [[Cologne]] en [[1948]], elle a débuté sa carrière à la [[ORTF]] en 
 Fait étonnant, [[Évelyne Dhéliat]] détient le record de longévité en tant que présentatrice météo sur une même chaîne de télévision en France, un exploit qui renforce son statut iconique. 
 
 En plus de son travail à la télévision, elle a également reçu la [[Légion d'honneur]] en [[2014]], soulignant ainsi sa contribution significative au paysage médiatique français.
-
-###### Archives questions
-
-[[Quelle présentatrice emblématique de la météo sur [[TF1]] a débuté sa carrière à la télévision en [[1968]] dans l'émission " Maison de la radio "?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel visage familier de la météo a rejoint l'équipe de [[TF1]] en [[1992]], devenant ainsi une figure incontournable des bulletins météorologiques ?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Qui a été élue "présentatrice météo préférée des Français" en [[2014]], consolidant sa place dans le cœur du public ?]] <!-- cm003 remplacée 2026-11-23 -->

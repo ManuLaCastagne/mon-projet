@@ -32,9 +32,3 @@ Contrairement à la vipère, la couleuvre se distingue par ses écailles lisses 
 Un fait étonnant sur la couleuvre est que la couleuvre verte et jaune, présente en [[France]], est capable de grimper aux arbres pour attraper ses proies et peut atteindre une longueur de 2 mètres, ce qui en fait l'une des plus grandes couleuvres d'[[Europe]]. 
 
 Un spécimen rare découvert en [[2016]] dans le département du [[Var]] a révélé une longévité inattendue pour une couleuvre sauvage, atteignant l'âge impressionnant de 22 ans, ce qui constitue un record dans cette catégorie de [[Reptiles|reptiles]].
-
-###### Archives questions
-
-Quel serpent est connu pour sa capacité à nager et qui, en 2019, a été identifié comme l'une des menaces pour la biodiversité des [[îles Galápagos]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal a inspiré [[Bruce Springsteen]] pour son célèbre morceau "Tunnel of Love" sorti en 1987 ? <!-- cm003 archivée 2026-11-23 -->

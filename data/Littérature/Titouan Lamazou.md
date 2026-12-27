@@ -50,11 +50,3 @@ En 1990, il remporte la première édition du [[Vendée Globe]], une course à l
 Fait étonnant : en 2003, il a été nommé [[Artiste de l'UNESCO pour la paix]] pour son projet "Zoé-Zoé : Femmes du Monde", un titre honorifique peu commun qui récompense son engagement envers les femmes à travers ses œuvres artistiques et ses photographies. 
 
 Passionné de littérature, [[Titouan Lamazou]] a publié plusieurs ouvrages illustrés où il partage ses expériences de voyage et ses rencontres autour du globe, enrichissant le monde littéraire de sa vision cosmopolite.
-
-###### Archives questions
-
-Quel navigateur et écrivain, vainqueur du premier [[Vendée Globe]] en 1989, est également connu pour son engagement littéraire et artistique à travers la publication de carnets de voyages ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a publié le livre « [[Carnets de voyages]] » en 2000, partageant ses écrits, croquis et observations après avoir parcouru le monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel aventurier français, connu aussi pour ses contributions littéraires et artistiques, a fondé le magazine [[Carnets d'Aventures]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

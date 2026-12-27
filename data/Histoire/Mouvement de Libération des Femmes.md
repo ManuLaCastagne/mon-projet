@@ -39,11 +39,3 @@ Un fait étonnant concernant le MLF est sa réussite en 1971, lorsque plusieurs 
 Cette organisation était influente, notamment par la mobilisation historique du 26 août 1970, lorsque les militantes ont déposé une gerbe à la femme du Soldat Inconnu sous l'[[Arc de Triomphe]], pour honorer "la femme inconnue du soldat". 
 
 Ce geste marquant et symbolique a été un catalyseur important pour la reconnaissance des droits des femmes à l'échelle nationale et a largement influencé les réformes législatives subséquentes.
-
-###### Archives questions
-
-Quel mouvement né en [[France]] en [[1970]] a joué un rôle crucial dans la lutte pour l'égalité des sexes et le droit à l'avortement, aboutissant à la [[loi Veil]] de [[1975]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du groupe féministe qui a manifesté lors du défilé de [[Miss Monde]] en [[1971]] pour contester la marchandisation du corps des femmes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle organisation a publié le [[manifeste des 343]] en [[1971]], signé par des femmes françaises revendiquant avoir eu un avortement, malgré l'interdiction légale à l'époque ? <!-- cm003 remplacée 2026-11-23 -->

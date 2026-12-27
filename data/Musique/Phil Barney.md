@@ -47,11 +47,3 @@ Quel chanteur a sorti en 1992 l'album ''Carnets de route'', le seul de sa carri�
 En 1983, avant sa percée musicale, il avait déjà tenté sa chance dans l'industrie avec l'album "Recto-verseau", qui n'avait pas rencontré le succès escompté, mais a posé les bases de son style unique et romantique.
 
 Fait étonnant: avant de se consacrer entièrement à la musique, [[Phil Barney]] a travaillé comme professeur de maths et d'informatique, ce qui est un parcours atypique pour un artiste de son renom.
-
-###### Archives questions
-
-Quel chanteur français, connu pour sa chanson [[« Un enfant de toi »]], a débuté sa carrière en 1987 avec son premier album intitulé [[« Parfum de synthèse »]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a collaboré en 1992 avec le groupe [[Images]] pour le titre [[« Quand la musique tourne »]], devenant l'un des succès de l'année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel interprète, originaire de [[Vitry-sur-Seine]], s'est imposé dans les années 1980 avec son style de musique soulevant des thèmes personnels et mélangeant variété et synthétiseur ? <!-- cm003 remplacée 2026-11-23 -->

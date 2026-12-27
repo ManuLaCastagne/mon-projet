@@ -50,7 +50,3 @@ Né à [[Munich]] en 1864, il a écrit des œuvres célèbres telles que "[[Ains
 Un fait étonnant sur Richard Strauss est qu'après avoir assisté aux premières projections de films en 1895, il fut l'un des premiers à envisager la possibilité de composer de la musique spécifiquement pour le cinéma, devançant ainsi l'industrie de plusieurs décennies. 
 
 Décédé à [[Garmisch-Partenkirchen]] en 1949, [[Strauss]] a laissé derrière lui un héritage musical qui continue d'influencer les compositeurs contemporains.
-
-###### Archives questions
-
-Quel compositeur a dirigé la création de l'opéra [[La Femme sans ombre]] à l'[[Opéra d'État de Vienne]] en 1919 ? <!-- cm003 remplacée 2026-11-23 -->

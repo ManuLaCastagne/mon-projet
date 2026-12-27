@@ -45,13 +45,3 @@ Construit principalement entre 1602 et 1620 sous le règne du roi [[Christian IV
 Un fait étonnant est que le château abrite aujourd'hui le Musée national d'histoire du [[Danemark]], et depuis 1878, il a été témoin de nombreux événements marquants de l'histoire danoise. 
 
 Avec ses plus de 500 ans d'histoire, le château de Frederiksborg est non seulement le plus grand palais de la Renaissance en [[Scandinavie]], mais il fut également partiellement détruit par un incendie en 1859, un événement qui conduit à une vaste restauration orchestrée par le brasseur et philanthrope [[J.C. Jacobsen]], fondateur de la brasserie [[Carlsberg]].
-
-###### Archives questions
-
-Dans quel château royal du Danemark, situé dans l'[[île de Sjaelland]], peut-on admirer la salle des Chevaliers, connue sous le nom de la Rose? <!-- cm003 archivée 2026-11-23 -->
-
-Quel château, situé sur trois îles du [[lac de Slotsø]], est considéré comme le plus grand édifice renaissance de [[Scandinavie]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument danois, détruit par un incendie en 1859 et reconstruit grâce au mécénat de [[J.C. Jacobsen]], fondateur de [[Carlsberg]], représente un exemple emblématique de la [[Renaissance]] en [[Europe du Nord]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel palais, érigé au début du [[XVIIe siècle]] par le roi [[Christian IV]], abrite aujourd'hui le [[Musée national d'histoire du Danemark]] ? <!-- cm003 archivée 2026-11-23 -->

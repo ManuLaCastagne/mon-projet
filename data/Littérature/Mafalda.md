@@ -47,9 +47,3 @@ Le personnage principal, [[Mafalda]], est une petite fille curieuse et espiègle
 Un fait étonnant est que bien que [[Mafalda]] ait été publiée jusqu'en 1973, en seulement neuf ans, elle a réussi à devenir un symbole mondial de la contestation et de la critique sociale, traduite dans plus de 30 langues. 
 
 [[Mafalda]] a même une statue à son effigie qui trône à [[Buenos Aires]] depuis 2009, devenue un lieu de pélerinage pour les fans du monde entier.
-
-###### Archives questions
-
-Quelle héroïne, petite fille argentine, a été créée par Quino en 1964 ? Elle est souvent accompagnée de [[Manolito]], le garçon le plus capitaliste de tout son pays. <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de bande dessinée, apparu dans les années 1960, est souvent comparé à [[Peanuts]] de [[Charles M. Schulz]] en raison de son humour et de ses réflexions philosophiques ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Il est surtout célèbre pour avoir mené l'équipe nationale de football de [[F
 Un fait étonnant et peu connu concernant [[Roger Lemerre]] est que, sous sa direction en 2002, l'équipe de [[France]] est devenue la première nation championne du monde en titre à être éliminée dès le premier tour de la [[Coupe du Monde de la FIFA]] sans marquer un seul but. 
 
 Auparavant, comme joueur, il a défendu les couleurs de clubs comme [[Sedan]] et le [[RC Lens]], démontrant une solide carrière même avant de passer derrière la ligne de touche.
-
-###### Archives questions
-
-Quel joueur a remporté la [[Ligue 1]] avec le club de [[Nantes]] en [[1973]] avant de devenir célèbre en tant que sélectionneur ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,9 +48,3 @@ En 2018, elle a remporté son premier titre du Grand Chelem à l’[[US Open]], 
 Un fait étonnant à propos de [[Naomi Osaka]] est qu'elle a été la joueuse la mieux payée au monde en 2020, selon le magazine Forbes, dépassant même [[Serena Williams]] en termes de revenus grâce à ses activités sur et en dehors des courts. 
 
 En plus d'être une athlète accomplie, [[Naomi Osaka]] est également engagée dans des initiatives sociales, particulièrement en faveur de la justice sociale, et elle a souvent utilisé sa plateforme pour sensibiliser le public à diverses causes.
-
-###### Archives questions
-
-Qui a remporté son premier titre du [[Grand Chelem]] à l'[[Open d'Australie]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle athlète est devenue la première joueuse de tennis à allumer le flambeau olympique lors des [[Jeux Olympiques de Tokyo]] en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

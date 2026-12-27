@@ -51,7 +51,3 @@ Parmi ses monuments emblématiques, la [[Basilique Saint-Antoine de Padoue]] att
 Fait étonnant : le [[Prato della Valle]] à [[Padoue]] est l'une des plus grandes places d'Europe, couvrant environ 90 000 mètres carrés et se distinguant par ses 78 statues qui ornent ses pourtours.
 
 Enfin, [[Padoue]] est également célèbre pour avoir été un lieu clé de la diffusion des idées de la [[Renaissance]], où des figures éminentes comme [[Galilée]] ont enseigné et laissé une empreinte indélébile.
-
-###### Archives questions
-
-Quelle ville est connue pour son [[Café Pedrocchi]], inauguré en 1831 et célèbre pour ne fermer qu'en 1916 ? <!-- cm003 remplacée 2026-11-23 -->

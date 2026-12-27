@@ -46,7 +46,3 @@ Construit en un temps record entre 1941 et 1943, il abrite environ 23 000 employ
 Un fait étonnant concernant le [[Pentagone]] est qu'il a été conçu de façon à ce que n'importe quelle partie du bâtiment puisse être rejointe depuis une autre en seulement sept minutes de marche.
 
 Sa construction a été initiée par l’architecte [[George Bergstrom]] et inaugurée par le président [[Franklin Delano Roosevelt]], marquant un jalon dans l'architecture militaire de l'époque.
-
-###### Archives questions
-
-Quelle célèbre construction, équipée avec plus de 28 kilomètres de corridors et située au 1400 [[Defense Pentagon]], Arlington, est célèbre pour être le plus grand immeuble de bureaux du monde avec une structure finie en 1943 ? <!-- cm003 remplacée 2026-11-23 -->

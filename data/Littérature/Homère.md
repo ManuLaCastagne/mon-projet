@@ -45,11 +45,3 @@ On pense qu'il a vécu probablement entre les VIIIe et VIIe siècles av. J.-C., 
 Un fait intéressant et peu connu à son sujet est que [[Homère]] détient le record de l'œuvre la plus ancienne de littérature occidentale qui nous soit parvenue sous forme de texte, grâce aux travaux de transmission oraux et scripturaires effectués par les [[rapsodes]].
 
 De plus, les histoires au sujet d'[[Homère]] évoquent souvent qu'il était aveugle, bien que cela soit plus probablement une légende qu'une réalité historique avérée.
-
-###### Archives questions
-
-Quel écrivain est considéré comme le père de la poésie épique occidentale, ayant influencé profondément la littérature de l'[[Antiquité grecque]] et les siècles suivants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète grec, dont les œuvres principales sont [[L'Iliade]] et [[L'Odyssée]], est traditionnellement daté entre le VIIIe siècle av. J.-C. et le début du VIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, bien que controversé quant à son existence réelle, est souvent attribué comme l'auteur des épopées qui racontent les événements autour de la [[guerre de Troie]] et le voyage du héros [[Ulysse]] ? <!-- cm003 remplacée 2026-11-23 -->

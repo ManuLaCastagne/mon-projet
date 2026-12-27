@@ -46,11 +46,3 @@ Quelle actrice a présenté la météo du « [[Grand Journal]] » de [[Canal+]] 
 Cette même année, elle a également joué un rôle principal dans le film [[Monsieur & Madame Adelman]], co-écrit avec [[Nicolas Bedos]], qui a été bien accueilli par la critique. 
 
 Depuis, [[Doria Tillier]] continue de s'affirmer comme une actrice polyvalente, attirant l'attention tant par ses choix de rôles que par ses collaborations artistiques.
-
-###### Archives questions
-
-Quel film, sorti en 2018, a marqué les débuts au cinéma de [[Doria Tillier]] en tant qu'actrice aux côtés de [[Nicolas Bedos]] dans [[Monsieur et Madame Adelman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française, ancienne miss météo à la télévision retrouve-t-on à l'affiche des films "[[Monsieur et Madame Adelman]]", "[[Le Jeu]]" et "[[La Belle Epoque]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a commencé en 2012 en tant que présentatrice météo sur [[Canal+]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

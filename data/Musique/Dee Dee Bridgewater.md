@@ -50,7 +50,3 @@ Elle a remporté trois [[Grammy Awards]], notamment pour son album "Dear Ella" e
 Un fait étonnant sur [[Dee Dee Bridgewater]] est sa distinction unique en gagnant également un [[Tony Award]] en 1975 pour son rôle dans la comédie musicale "The Wiz", faisant d'elle l'une des rares artistes à réussir à la fois dans le jazz et le théâtre musical.
 
 En plus de sa carrière de chanteuse, elle a animé l'émission de radio "JazzSet" sur [[NPR]] de 2001 à 2014, contribuant à faire découvrir de nombreux talents émergents du jazz contemporain.
-
-###### Archives questions
-
-Qui a interprété le rôle de [[Billie Holiday]] dans la production de [[Lady Day]] à [[Emerson's Bar and Grill]] à [[Paris]] en 1986 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Il est reconnu non seulement pour ses compétences impressionnantes sur le terra
 Un fait étonnant le concernant est qu'il a remporté deux coupes du monde de rugby consécutivement avec son équipe nationale, en 2011 et 2015, un exploit rare dans le monde du rugby. 
 
 En tant que capitaine, il a mené les [[All Blacks]] à un neuf des célèbres Tri-Nations/Rugby Championship, établissant ainsi un record dans cette compétition.
-
-###### Archives questions
-
-Qui est le joueur le plus capé de l'histoire de [[l'équipe nationale de rugby]] de [[Nouvelle-Zélande]] avec 148 sélections de 2001 à 2015 ? <!-- cm003 remplacée 2026-11-23 -->

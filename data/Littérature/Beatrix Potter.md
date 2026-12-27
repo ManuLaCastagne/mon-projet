@@ -9,7 +9,3 @@ culture_g_justification: "Figure majeure de la littérature jeunesse britannique
 ###### Questions
 
 A quelle femme de lettres britannique doit-on "Le Conte de Jeannot Lapin", publié en 1904 ?
-
-###### Archives questions
-
-Question : A quelle femme de lettres britannique doit-on "Le Conte de Jeannot Lapin", publié en 1904 ? <!-- cm072 deplacer 2026-12-23 -->

@@ -41,11 +41,3 @@ Dans quel pays le tourisme du désert attire-t-il à Douz et Tozeur plus de 250 
 La [[Tunisie]], située en [[Afrique du Nord]], est le pays le plus petit du [[Maghreb]] avec une superficie de 163 610 kilomètres carrés. Sa capitale, [[Tunis]], est une ville marquée par l'influence des nombreuses civilisations qui s'y sont succédé, telles que les [[Phéniciens]], les [[Romains]] et les [[Arabes]]. 
 
 Un fait étonnant est que la ville de [[Dougga]] abrite le site archéologique le mieux préservé d'[[Afrique du Nord]], classé au patrimoine mondial de l'[[UNESCO]] depuis 1997. En 2011, la Tunisie a joué un rôle crucial dans le déclenchement du « Printemps arabe », un ensemble de mouvements populaires ayant entraîné des changements politiques significatifs dans le monde arabe.
-
-###### Archives questions
-
-Dans quel pays se trouve le [[parc national d'Ichkeul]], classé patrimoine mondial de l'[[UNESCO]] depuis [[1980]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation accueille le [[Festival International du Sahara]] à [[Douz]], fête culturelle existant depuis [[1910]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation possède le plus petit [[désert]] au monde, le [[désert de Ksar Ghilane]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Après avoir signé avec le label indépendant [[Boucherie Productions]], leur p
 Un fait étonnant est que leur chanson emblématique "La lambada, on n'aime pas ça" s'est positionnée en contrepoint du phénomène mondial de la lambada en 1989, en se moquant de ce tube dansant devenu incontournable.
 
 Ce groupe explosif s'est produit sur certaines des plus grandes scènes de France, et leur concert à l'[[Olympia (salle)]] en 1991 reste un événement mémorable pour les fans du rock alternatif français.
-
-###### Archives questions
-
-Quel groupe de rock alternatif formé en 1985 est connu pour ses paroles provocantes et a laissé une empreinte significative sur la scène musicale française des années 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a notamment contribué à la bande son du film culte [[Tchao Pantin]], sorti en 1983, avec la chanson "Noir et Blanc" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe s'est produit lors de la célèbre émission française [[Champs-Élysées]], animée par [[Michel Drucker]], et a marqué les esprits par leur style musical atypique ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,9 +41,3 @@ Originaire de [[York]], il a dirigé l'école palatine à [[Aix-la-Chapelle]], c
 Un fait étonnant sur [[Alcuin]] est qu'il a introduit l'utilisation des lettres minuscules dans les manuscrits carolingiens, ce qui a révolutionné la lisibilité des textes écrits et pourrait être considéré comme l'ancêtre des polices modernes. 
 
 Outre son rôle éducatif, il a également participé à la réforme liturgique et écrit de nombreux traités religieux et poèmes, laissant un héritage intellectuel durable.
-
-###### Archives questions
-
-Quel érudit anglo-saxon, né en [[735]] et mort en [[804]], fut l'un des principaux conseillers de [[Charlemagne]] et joua un rôle clé dans la [[Renaissance carolingienne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel érudit est souvent crédité d'avoir introduit les majuscules et les espaces entre les mots dans les manuscrits au cours du [[VIIIe siècle]], transformant ainsi la façon dont les textes étaient écrits et lus en [[Europe occidentale]] ? <!-- cm003 archivée 2026-11-23 -->

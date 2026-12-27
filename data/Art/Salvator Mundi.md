@@ -44,11 +44,3 @@ Redécouverte en 2005, elle a été restaurée et authentifiée en 2011, après 
 Ce tableau a été vendu pour la somme record de 450,3 millions de dollars lors d'une vente aux enchères en novembre 2017, devenant ainsi l'œuvre d'art la plus chère jamais vendue. 
 
 Fait étonnant, certaines études ont suggéré que certaines parties du tableau auraient pu être réalisées par des assistants de [[Léonard de Vinci]], ce qui suscite encore de nombreux débats parmi les historiens d'art.
-
-###### Archives questions
-
-Quel tableau, considéré comme l'un des rares de [[Léonard de Vinci]] encore en mains privées, est devenu le tableau le plus cher jamais vendu dans l'histoire des enchères ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau attribué à [[Léonard de Vinci]] a été vendu pour un montant record de 450,3 millions de dollars lors d'une vente aux enchères en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre de la Renaissance représentant [[Jésus]] tenant un globe a été redécouvert au [[21e siècle]] après avoir été perdu pendant des siècles ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Il a obtenu la célébrité en 1995 en remportant simultanément le [[Prix Gonco
 Fait étonnant : sa maîtrise remarquable du français lui a permis de publier ses premiers ouvrages sous un pseudonyme, prétendant que les manuscrits étaient traduits du russe, pour contourner le scepticisme de certains éditeurs français envers un auteur russe écrivant directement en français. 
 
 Depuis 2016, il est membre de l'[[Académie française]], preuve de sa contribution significative à la littérature française.
-
-###### Archives questions
-
-Quel écrivain franco-russe a reçu le [[Prix Goncourt]] en 1995 pour son roman "[[Le Testament français]]", devenant l'un des rares auteurs à remporter simultanément le [[Prix Médicis]] et le [[Prix Goncourt des Lycéens]] la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'[[Académie française]], élu en 2016, est connu pour avoir écrit sous le pseudonyme de [[Gabriel Osmonde]] avant d'être révélé publiquement comme étant le véritable auteur de ces œuvres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a écrit son premier roman "[[La Fille d’un Héros de l’Union Soviétique]]" en 1990 en français, bien qu'il ait grandi en Russie, montrant ainsi sa maîtrise impressionnante de la langue française dès ses débuts littéraires ? <!-- cm003 remplacée 2026-11-23 -->

@@ -13,7 +13,3 @@ culture_g_justification: "Série française populaire mais surtout associée à 
 ###### Questions
 
 Dans quelle série télévisée, lancée en 2006, [[Laurent Ournac]] incarne-t-il le propriétaire d'un établissement  accueillant des vacanciers?
-
-###### Archives questions
-
-Question : Dans quelle série télévisée, lancée en 2006, [[Laurent Ournac]] incarne-t-il le propriétaire d'un établissement  accueillant des vacanciers? <!-- cm072 deplacer 2026-12-23 -->

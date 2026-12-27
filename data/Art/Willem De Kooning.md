@@ -45,9 +45,3 @@ Il émigre clandestinement en Amérique en 1926, et, par ses œuvres dynamiques 
 En 1953, il crée la série de tableaux "Women", qui, malgré un accueil mitigé, deviendra emblématique de son style, mêlant abstraction et figuration. 
 
 Fait étonnant, sa toile "Interchange" s'est vendue pour 300 millions de dollars en 2015, devenant ainsi l'une des œuvres d'art les plus chères jamais vendues.
-
-###### Archives questions
-
-Quel artiste, célèbre pour sa série de tableaux intitulée "[[Woman (peinture)]]", a vu l'une de ses œuvres, "Woman III", se vendre pour 137,5 millions de dollars en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a commencé sa carrière comme ouvrier dans une entreprise de peinture à [[Rotterdam]] avant d'immigrer aux [[États-Unis]] en 1926 sans parler un mot d'anglais ? <!-- cm003 remplacée 2026-11-23 -->

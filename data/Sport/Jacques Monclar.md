@@ -49,9 +49,3 @@ Il a débuté sa carrière professionnelle en 1975 et a joué pour des clubs pre
 Fait étonnant, il est l'un des rares Français à avoir remporté l'incroyable Coupe Korać avec deux équipes différentes : l'ASVEL en 1983 et le Limoges CSP en 1988. 
 
 Après sa retraite de joueur en 1989, [[Jacques Monclar]] a poursuivi une carrière de coach avant de devenir une figure emblématique du commentaire sportif en France, notamment pour les compétitions de basketball sur [[beIN Sports]].
-
-###### Archives questions
-
-Quel ancien joueur de l'[[ASVEL]] et de l'[[Élan Béarnais]] a joué en équipe nationale de [[France]] de [[1977]] à [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel entraîneur de basket-ball a mené l'[[Élan Béarnais]] à plusieurs victoires avant de devenir consultant à la télévision ? <!-- cm003 remplacée 2026-11-23 -->

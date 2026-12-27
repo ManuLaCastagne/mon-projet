@@ -43,7 +43,3 @@ Tout au long de ses nombreuses années de diffusion jusqu'en 2020, l’émission
 Un fait étonnant est que [[Thalassa]] a battu un record de longévité en devenant l'une des premières émissions à passer le cap des 40 ans de diffusion ininterrompue sur une même chaîne. 
 
 La musique du générique, composée par [[Paul Mariat]] et associée à l’aventure maritime, est devenue aussi légendaire que l’émission elle-même, marquant les esprits de générations de téléspectateurs.
-
-###### Archives questions
-
-Quel magazine télévisé, précédé par les mots "le magazine de la mer", a diffusé son dernier épisode le 12 octobre [[2020]] après 45 ans d'antenne ? <!-- cm003 remplacée 2026-11-23 -->

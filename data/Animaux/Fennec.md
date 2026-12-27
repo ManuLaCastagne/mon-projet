@@ -36,9 +36,3 @@ Reconnaissable à ses grandes oreilles, qui mesurent environ 15 centimètres, el
 Un fait étonnant sur le [[Fennec]] est qu'il détient le record du plus petit canidé au monde, avec un poids qui ne dépasse généralement pas 1,5 kg. 
 
 Bien qu'il soit classé dans la catégorie "préoccupation mineure" par l'Union internationale pour la conservation de la nature ([[UICN]]) en 2004, ses populations sont de plus en plus menacées par le commerce illégal et la perte de leur habitat naturel.
-
-###### Archives questions
-
-Quel animal, ayant pour habitat naturel les [[déserts]] de [[Afrique]] du [[Nord]], est protégé par la [[CITES]] depuis 1974 en raison de sa popularité dans le commerce d'animaux de compagnie ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit renard, reconnu pour ses grandes oreilles, est la mascotte de l'équipe nationale de football d'[[Algérie]] depuis 1970 ? <!-- cm003 remplacée 2026-11-23 -->

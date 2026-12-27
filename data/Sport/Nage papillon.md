@@ -33,11 +33,3 @@ Quel style de nage fait son entrée aux [[Jeux Olympiques|Jeux olympiques]] en 1
 ###### Description
 
 La [[nage papillon]] est un style de natation particulièrement exigeant, qui combine force et technique; elle a d'ailleurs longtemps été considérée comme l'une des nages les plus difficiles à maîtriser. Ce style a été reconnu officiellement en tant que quatrième discipline de natation en 1953, en se distinguant de la [[brasse]] dont elle provient. Un fait étonnant est que l'Américain [[Michael Phelps]], né à [[Baltimore]], a remporté un total de huit médailles d'or aux [[Jeux olympiques de Pékin]] en 2008, établissant ainsi un record exceptionnel. Peu de gens le savent, mais la première compétition de nage papillon remonte aux années 1930, avant même sa reconnaissance internationale officielle.
-
-###### Archives questions
-
-Quel style de nage a été introduit lors des [[Jeux olympiques]] d'[[Helsinki]] en [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle technique a été perfectionnée par le nageur américain [[Jack Sieg]] à l'[[Université de l'Iowa]] dans les années [[1930]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de nage est devenue une épreuve individuelle distincte pour la première fois aux [[Championnats du monde de natation]] en [[1973]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -40,7 +40,3 @@ Quel époux de Cherie Booth devient en 1997, à 43 ans, le plus jeune Premier mi
 [[Tony Blair]], né le 6 mai 1953, est un homme politique britannique qui a occupé le poste de Premier ministre du [[Royaume-Uni]] de 1997 à 2007. Il est membre du [[Parti travailliste]] et a redéfini l'image de ce dernier avec sa politique du "New Labour", offrant une alternative attrayante et modernisée aux électeurs pendant son mandat. 
 
 Un fait étonnant à son propos est qu'il a été le premier chef du [[Parti travailliste]] à remporter trois élections générales consécutives, en 1997, 2001 et 2005, un exploit sans précédent dans l'histoire du parti. Après sa carrière politique, [[Tony Blair]] a notamment fondé l'organisation à but non lucratif [[Tony Blair Institute for Global Change]] en 2016, centrée sur l'élaboration de politiques pour lutter contre l'extrémisme et développer de nouvelles initiatives de gouvernance.
-
-###### Archives questions
-
-Quel mari de [[Cherie]] a été le plus jeune Premier ministre britannique du XXe siècle, entrant en fonction à l'âge de 43 ans en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

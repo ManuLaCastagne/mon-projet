@@ -39,11 +39,3 @@ Dans quel film [[Claude Rich]] joue-t-il le commissaire Ballestrat, qui traque l
 ###### Description
 
 La "Guerre des polices" est un film policier français réalisé par [[Robin Davis]], sorti en 1979. Ce long-métrage met en scène une rivalité intense entre deux services de police, incarnés par les acteurs [[Claude Brasseur]] et [[Marlène Jobert]]. Le scénario, écrit par [[Alain Scoff]] et [[Claude Veillot]], plonge les spectateurs dans une enquête sur un meurtre impliquant des trafiquants de drogue, illustrant les tensions internes au sein des forces de l'ordre. Le film a été récompensé par le [[Prix Louis-Delluc]] en 1979, ce qui lui a valu une reconnaissance critique significative en France.
-
-###### Archives questions
-
-Dans quel film français sorti en 1980, réalisé par [[Robin Davis]], les rivalités entre le [[Service régional de police judiciaire]] et la [[Brigade de répression du banditisme]] sont-elles au cœur de l'intrigue ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, incluant les acteurs [[Claude Brasseur]] et [[Marlène Jobert]], traite des tensions entre différentes unités policières françaises et a remporté le [[César du meilleur montage]] en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage de [[Robin Davis]] les méthodes controversées de l'inspecteur [[Ballestrat]], incarné par [[Claude Brasseur]], provoquent-elles des confrontations internes exaspérantes parmi les forces de l'ordre ? <!-- cm003 remplacée 2026-11-23 -->

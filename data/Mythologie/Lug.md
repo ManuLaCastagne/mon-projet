@@ -40,7 +40,3 @@ Il est souvent décrit comme un dieu polyvalent, capable de maîtriser tous les 
 Un fait étonnant à son sujet est que la célèbre fête celtique de [[Lughnasadh]], qui célébrait les récoltes, lui était dédiée et a lieu autour du 1er août ; elle est l'une des quatre principales fêtes saisonnières du calendrier celtique. 
 
 Enfin, selon la légende, Lug aurait été le roi suprême des [[Tuatha Dé Danann]], une race divine ayant régné sur l'Irlande préhistorique, jusqu'à sa défaite par les [[Mileisiens]] en 1699 avant J.-C. selon certaines versions.
-
-###### Archives questions
-
-Quel dieu issu de la mythologie irlandaise, dont le nom signifie "lumineux", est souvent reconnu pour avoir dirigé les [[Tuatha Dé Danann]] pendant la bataille de [[Mag Tuired]] en 1897 avant notre ère ? <!-- cm003 archivée 2026-11-23 -->

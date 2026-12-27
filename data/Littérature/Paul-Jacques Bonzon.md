@@ -50,11 +50,3 @@ Originaire de [[Sainte-Marie-du-Mont]], il est né en 1908 et, avant de se consa
 Un fait étonnant est que son ouvrage "La Croisière des oubliés" a remporté le prestigieux [[Prix jeunesse du roman de l’Académie française]] en 1961, ce qui témoigne de l'impact et de la qualité de son écriture. 
 
 Bonzon est décédé en 1978, mais ses histoires continuent de captiver des générations de lecteurs, et il est souvent comparé à [[Enid Blyton]] pour sa capacité à créer des intrigues palpitantes pour la jeunesse.
-
-###### Archives questions
-
-Quel célèbre auteur de littérature jeunesse, connu pour ses récits d'aventures tels que "Les [[Six Compagnons]]", a également écrit "Le [[Village Perdu]]" en 1966 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français, né en 1913 et décédé en 1978, a écrit la série de romans pour enfants intitulée "Les [[Six Compagnons]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, qui a débuté sa carrière de romancier après avoir été instituteur, est l'auteur de "La Tête de [[Rémi]]" publié en 1954 ? <!-- cm003 remplacée 2026-11-23 -->

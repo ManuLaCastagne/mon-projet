@@ -39,13 +39,3 @@ Elle a été utilisée historiquement par les Amérindiens à des fins médicina
 Au 20ème siècle, la lobéline a suscité l'intérêt des chercheurs pour ses propriétés en tant qu'agent de sevrage tabagique, bien que son efficacité et sa sécurité soient encore débattues. 
 
 Deux scientifiques notables dans son étude sont [[Maurice-Marie Janot]] et [[Paul Karrer]], qui ont contribué à éclaircir la structure chimique de la lobéline au XXème siècle.
-
-###### Archives questions
-
-Quel alcaloïde extrait de la [[Lobelia]] est connu pour ses propriétés pharmacologiques, notamment dans le traitement de la dépendance au [[tabac]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle « [[herbe du diable]] » était réputée pour traiter la dépendance au tabac ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle substance était étudiée pour ses potentiels effets stimulants du [[système nerveux central]], mais dont l'utilisation clinique a été limitée en raison de ses effets secondaires indésirables ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel composé chimique, utilisé historiquement par les [[Amérindiens]] dans des rituels médicinaux, doit son nom à une plante couramment appelée [[Lobelia inflata]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,7 +40,3 @@ Entre 1853 et 1870, il a totalement transformé la ville, en créant de larges b
 Un fait étonnant est que la longueur totale des rues créées sous l'administration d'[[Haussmann]] dépasse les 150 kilomètres, une transformation colossale qui a insufflé un nouvel esprit à la capitale française. 
 
 Sa vision a laissé une empreinte indélébile sur Paris, au point que le style architectural de cette époque est désormais qualifié d'haussmannien, reconnaissable par ses façades en pierre, ses balcons filants et ses toits d'ardoise.
-
-###### Archives questions
-
-Quel architecte et urbaniste a été chargé de la modernisation de la capitale, qui comprenait la démolition de nombreux quartiers insalubres de [[Paris]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

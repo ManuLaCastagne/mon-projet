@@ -41,7 +41,3 @@ Son œil, connu sous le nom d'[[Œil d'Horus]], est un symbole de protection, de
 Un fait étonnant est que lors de certaines cérémonies, les prêtres égyptiens capturaient des faucons pour les momifier en hommage à [[Horus]], une pratique documentée dès l'époque tardive de 664 à 332 avant J.-C.
 
 Selon le mythe, [[Horus]] aurait combattu son oncle [[Seth]] pour venger la mort de son père [[Osiris]], et il est parfois considéré comme le premier pharaon, légitimant ainsi la succession royale en Égypte.
-
-###### Archives questions
-
-Quel dieu égyptien est souvent représenté avec une tête de faucon et a joué un rôle central dans le règne de [[Pharaon]] en étant considéré comme une incarnation terrestre de ce dernier ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

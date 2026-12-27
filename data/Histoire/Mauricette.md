@@ -41,9 +41,3 @@ Née en 1931, [[Mauricette]] a été vaccinée à l'hôpital René-Muret, à [[S
 Un fait étonnant est que ce fut l'une des premières fois qu'un résident d'un établissement d'hébergement pour personnes âgées dépendantes (EHPAD) a occupé le devant de la scène médiatique française pour un événement médical de cette ampleur. 
 
 Sa vaccination a eu lieu le même jour que celle d'une autre figure médiatisée, [[Margaret Keenan]], qui a été la première à recevoir le vaccin Pfizer/BioNTech au [[Royaume-Uni]], renforçant l'impact symbolique de cette journée.
-
-###### Archives questions
-
-Quelle est le nom de la première personne à avoir reçu le vaccin [[COVID-19]] développé par [[Pfizer-BioNTech]] en France en [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prénom était au cœur de l'actualité en [[décembre 2020]] en raison d'une première mondiale pour la campagne de vaccination en France ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

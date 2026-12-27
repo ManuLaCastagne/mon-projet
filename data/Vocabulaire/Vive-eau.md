@@ -17,7 +17,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Vive-eau](https://upload.wikimedia.org/wikipedia/commons/f/fc/Espace_Eau_Vive_de_l%27Isle_de_la_Serre_2.jpg)
 
 ###### Questions
@@ -33,7 +32,3 @@ C'est souvent lors des marées de vive-eau que les pêcheurs expérimentés, tel
 Le phénomène a également inspiré des écrivains comme [[Victor Hugo]] dans sa description de la puissance des éléments marins. 
 
 Les paysages littoraux, comme ceux de [[Saint-Malo]], subissent alors des transformations spectaculaires et éphémères, attirant l'attention des touristes et des photographes.
-
-###### Archives questions
-
-Quel est le terme utilisé pour désigner le niveau de la mer pendant la marée haute, notamment dans certains ouvrages maritimes tels que [[Le François]] et les cartes marines de [[l'Ingénieur Hydrographe]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

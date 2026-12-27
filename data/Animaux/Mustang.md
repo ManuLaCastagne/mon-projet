@@ -36,7 +36,3 @@ Le nom "Mustang" provient du mot espagnol "mesteño", signifiant "animal errant"
 En 1971, le Gouvernement américain a adopté le Wild Free-Roaming Horses and Burros Act pour protéger ces animaux, soulignant leur importance culturelle et écologique. 
 
 Un fait étonnant est que le plus grand rassemblement de [[Mustang]]s enregistré a eu lieu dans le [[Nevada]] en 1999, où environ 50 000 chevaux étaient recensés, soulignant leur extraordinaire capacité à survivre et prospérer dans des environnements difficiles.
-
-###### Archives questions
-
-Quel type de cheval sauvage, originaire des [[plaines américaines]], a évolué à partir d'animaux échappés par les colons espagnols au [[XVIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -37,13 +37,3 @@ Quel écrivain part enquêter en 1959 pour le New Yorker sur le quadruple meurtr
 ###### Description
 
 [[Truman Capote]], né en 1924 à la [[Nouvelle-Orléans]], est un écrivain américain célébré pour ses romans et ses nouvelles captivantes. 
-
-###### Archives questions
-
-Quel auteur est connu pour avoir organisé en 1966 le célèbre [[Black and White Ball]] qui est souvent décrit comme l'un des plus grands événements mondains de l'histoire de [[New York]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel écrivain né en 1924 à la [[Nouvelle-Orléans]] a publié à l'âge de 23 ans [[Other Voices, Other Rooms]], un roman qui figure sur la liste des best-sellers du [[New York Times]] en 1948 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1958, qui a écrit "[[Petit-déjeuner chez Tiffany]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain est allé enquêter sur un meurtre au [[Kansas]] en 1959, ce qui a conduit à la création de son chef-d'œuvre de roman-vérité, [[In Cold Blood]] ou De Sang-Froid, publié en 1966 ? <!-- cm003 remplacée 2026-11-23 -->

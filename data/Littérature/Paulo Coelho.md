@@ -50,11 +50,3 @@ Avant de se consacrer entièrement à sa carrière littéraire, il a coécrit pl
 Fait étonnant, [[Paulo Coelho]] détient le record du Guiness de l'écrivain vivant le plus traduit au monde, un exploit qu'il a atteint en 2008 avec ses œuvres traduites en 71 langues. 
 
 En 1996, il a été nommé messager de la paix auprès des Nations Unies, un rôle qui témoigne de son engagement sociétal et humanitaire.
-
-###### Archives questions
-
-Dans quel pays l'auteur [[Paulo Coelho]] a-t-il été nommé [[Messager de la paix de l'ONU]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre auteur brésilien, connu pour ses œuvres traduites dans le monde entier, a été élu à l'[[Académie brésilienne des lettres]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a écrit le livre intitulé [[L'Alchimiste]] qui a été publié pour la première fois en 1988 et s'est vendu à plus de 150 millions d'exemplaires ? <!-- cm003 remplacée 2026-11-23 -->

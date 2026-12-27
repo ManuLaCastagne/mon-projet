@@ -52,11 +52,3 @@ En 1937, il a réalisé le design aérodynamique du train "[[Locomotive GG1]]" p
 Fait étonnant, [[Raymond Loewy]] fut le premier designer à apparaître en couverture du magazine [[Time]] en 1949, un honneur rarement accordé à un professionnel de son domaine. 
 
 Autre fait notable, il a conçu le logo saillant de [[Coca-Cola]] et la bouteille iconique en 1955, perpétuant son influence jusqu'à aujourd'hui dans le monde du marketing et du branding.
-
-###### Archives questions
-
-Qui est le concepteur d'origine du logo emblématique de la [[NASA]] connu sous le nom de « [[Meatball]] » en 1959 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel designer français, surnommé le "père du design industriel", a conçu en 1961 le fameux logo de [[Lucky Strike]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel designer a joué un rôle crucial dans l'identité visuelle de la bouteille de [[Coca-Cola]], en collaborant au design iconique en 1955 ? <!-- cm003 remplacée 2026-11-23 -->

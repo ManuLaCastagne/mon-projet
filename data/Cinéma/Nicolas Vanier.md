@@ -48,11 +48,3 @@ En 1995, dans le film "[[L'Enfant des neiges]]", quel aventurier évoque son par
 ###### Description
 
 [[Cinéma/Nicolas Vanier]] est un réalisateur et aventurier français reconnu pour ses œuvres inspirées par la nature. En 2013, il a réalisé le film "[[Belle et Sébastien]]", qui est une adaptation de la série télévisée française des années 1960. Un autre de ses films notables, "[[Le Dernier Trappeur]]", sorti en 2004, retrace la vie d'un trappeur dans les régions isolées du Canada. Vanier est également connu pour ses expéditions en milieu polaire, dont certaines ont été retracées dans le documentaire "[[L'Odyssée Sauvage]]" en 2014.
-
-###### Archives questions
-
-Quel aventurier et réalisateur français a marqué le cinéma avec son film [["Belle et Sébastien"]] sorti en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur célèbre pour ses expéditions arctiques s'est distingué dans le cinéma avec des œuvres comme [["Loup"]] sorti en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur, connu pour ses talents de conteur des grands espaces, a dirigé le film [["Le Dernier Trappeur"]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

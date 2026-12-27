@@ -48,11 +48,3 @@ En [[1855]], il a été le premier Européen à observer les spectaculaires [[ch
 Un fait étonnant est qu'il a disparu du monde occidental pendant six ans, jusqu'à ce que le journaliste [[Henry Morton Stanley]] le retrouve en [[1871]] en lui adressant les célèbres mots : "Dr. Livingstone, I presume?". 
 
 [[David Livingstone]] est décédé en [[1873]] dans ce qui est aujourd'hui la Zambie, mais, par respect pour son souhait, son cœur a été enterré en Afrique, tandis que son corps a été rapatrié en [[Angleterre]] pour y être inhumé à l'[[Abbaye de Westminster]].
-
-###### Archives questions
-
-Quel explorateur et missionnaire écossais a disparu pendant plusieurs années en [[Afrique]], avant d'être retrouvé en 1871 par le journaliste [[Henry Morton Stanley]] qui l'a salué par la célèbre phrase "Docteur Livingstone, I presume"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel individu a joué un rôle clé dans l'abolition de la traite arabe des esclaves au 19e siècle, notamment par ses efforts pour mettre en lumière l'atrocité de ce commerce à travers ses écrits et explorations? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre explorateur et missionnaire a largement cartographié le lac [[Tanganyika]] en 1858, contribuant ainsi à la connaissance géographique de l'Afrique centrale? <!-- cm003 remplacée 2026-11-23 -->

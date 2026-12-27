@@ -46,11 +46,3 @@ Elle a vu le jour sous l'impulsion de [[Patrick Chêne]], alors directeur des sp
 Un fait étonnant est que, en [[2017]], [[Tout le sport]] a réalisé un record en diffusant sa 7 000e émission, un chiffre impressionnant qui témoigne de sa longévité sur la grille de [[France 3]]. 
 
 L'animateur Jean-Reyes présente généralement l'émission depuis 2021, succédant aux nombreux visages emblématiques qui ont marqué son histoire.
-
-###### Archives questions
-
-En 1975, quelle émission de [[télévision française]] créée par [[Pierre Cangioni]] a commencé à couvrir l'actualité sportive tous les jours sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission a diffusé pour la première fois les [[Jeux Olympiques]] d'hiver en 1992 depuis [[Albertville]] sur la chaîne [[France 2]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a intégré une rubrique présentant un résumé de [[Formule 1]] après avoir pris le relais de [[Stade 2]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

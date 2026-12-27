@@ -34,9 +34,3 @@ Le terme "bostryche" désigne un insecte xylophage, appartenant à la famille de
 Ces coléoptères, tels que le [[Bostryche typographe]], jouent un rôle important dans l'écosystème en aidant à la décomposition du bois, bien que leur prolifération puisse causer des dégâts significatifs, notamment dans les forêts de [[Picea]], comme cela a été observé dans les régions d'[[Europe]]. 
 
 Le [[Bostryche]] est également au cœur de plusieurs études scientifiques en [[Sylviculture]], car les chercheurs cherchent à comprendre ses modes d'infestation pour mieux protéger les espaces forestiers. 
-
-###### Archives questions
-
-Quel insecte est connu pour sa technique de reproduction qui implique le creusement de galeries sous l'écorce des arbres où il dépose ses œufs, menaçant ainsi la santé des bois vivants ou fraîchement coupés ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nuisible forestier, spécifiquement un coléoptère, a vu sa population exploser en [[Europe]] en raison des changements climatiques affectant l'environnement forestier ? <!-- cm003 remplacée 2026-11-23 -->

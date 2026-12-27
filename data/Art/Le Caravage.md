@@ -50,9 +50,3 @@ Il est célèbre pour son utilisation novatrice du clair-obscur, une technique q
 Fait étonnant, peu de gens savent que certains de ses tableaux sont si réalistes que l'on dit qu'il utilisait des cadavres comme modèles pour atteindre un réalisme saisissant, comme dans sa toile « La Mort de la Vierge » peinte en 1606, ce qui choqua l’Église à l'époque. 
 
 En 1606, il dut fuir [[Rome]] après avoir tué un homme lors d'une rixe, événement qui l’a poussé à vivre en exil jusqu'à sa mort.
-
-###### Archives questions
-
-Quel artiste, célèbre pour ses scènes dramatiques et réalistes, a commencé sa carrière à Rome et a été recherché pour meurtre après une rixe mortelle en 1606 ? <!-- cm003 remplacée 2026-11-23 -->
-
-A quel peintre italien, maître du clair-obscur, doit-on des tableaux comme "[[Le Garçon à la corbeille]]" et "[[La Décollation de saint Jean-Baptiste]]" ? <!-- cm003 remplacée 2026-11-23 -->

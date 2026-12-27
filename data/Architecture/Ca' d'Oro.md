@@ -67,18 +67,6 @@ Fait étonnant : la [[Ca' d'Oro]] a été l'une des premières demeures à inté
 
 Depuis 1927, elle abrite une galerie d'art, le [[Museo Giorgio Franchetti]], qui expose des œuvres remarquables de [[Titien]] et de [[Van Dyck]].
 
-###### Archives questions
-
-Quel palais gothique du [[Grand Canal]] de [[Venise]] a été construit entre 1421 et 1440 pour le procurateur Marino Contarini ? <!-- cm071 corrigée : 1434 et non 1440 2026-12-23 -->
-
-Quelle est la [[Palais]] vénitien dont le nom signifie "Maison d'Or" en italien et qui fut construit entre 1428 et 1430 ? <!-- cm071 corrigée : dates fausses 2026-12-23 -->
-
-Dans quelle ville italienne peut-on visiter le palais gothique connu sous le nom de [[Ca' d'Oro]], construit en 1428 et célèbre pour sa façade recouverte de marbre doré ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du palais qui, après avoir survécu à des dommages pendant le [[XVIIIe siècle]] puis restauré, est aujourd'hui un exemple emblématique de l'architecture [[gothique vénitien]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel palais vénitien, dont le nom signifie "Maison d'Or", a été transformé en galerie d'art en 1927 suite à la donation de [[Giorgio Franchetti]], permettant d'admirer des œuvres de [[Mantegna]] et [[Titien]] ? <!-- fusion 2026-12-22 : reprise de « Ca' d'Oro », écartée à la main -->
-
 ###### Archives en-tête
 
 - Fenêtres à arc en plein cintre <!-- cm071 indice faux (palais gothique) 2026-12-23 -->

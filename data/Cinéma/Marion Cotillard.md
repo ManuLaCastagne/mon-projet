@@ -48,11 +48,3 @@ Elle a remporté l'Oscar de la meilleure actrice en 2008 pour son interprétatio
 Cotillard a également joué un rôle clé dans "[[Inception]]" de [[Christopher Nolan]], sorti en 2010, où elle partage l'affiche avec [[Leonardo DiCaprio]]. 
 
 En 2012, elle a été saluée pour sa performance dans le film "[[De rouille et d'os]]" de [[Jacques Audiard]], renforçant sa réputation internationale et confirmant son statut d'actrice polyvalente.
-
-###### Archives questions
-
-Dans quel clip, réalisé par [[David Bowie]] en 2013, est-elle apparue aux côtés de l'artiste, mêlant musique et cinéma d'une manière audacieuse ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel film de [[Christopher Nolan]], sorti en 2010, a-t-elle interprété le personnage complexe de [[Mal Cobb]] qui évolue dans les rêves ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le film [[La Môme]] quelle actrice a reçu l'[[Oscar de la meilleure actrice]] en 2008, faisant d'elle la première actrice française à remporter cet Oscar pour un film entièrement en langue française ? <!-- cm003 remplacée 2026-11-23 -->

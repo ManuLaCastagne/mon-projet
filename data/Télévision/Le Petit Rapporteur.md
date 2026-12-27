@@ -44,7 +44,3 @@ Quel programme télévisé a présenté une équipe composée notamment de [[Pie
 Il est intéressant de noter que malgré son immense popularité, l'émission n'a été diffusée que jusqu'au 26 juin [[1976]], soit pour seulement 53 numéros, démontrant qu'un succès fulgurant ne dépend pas toujours de sa longévité à l'écran. 
 
 Un fait étonnant est que [[Pierre Desproges]], qui a débuté sa carrière télévisuelle grâce à [[Le Petit Rapporteur]], s'est vu propulsé au rang de star du petit écran, contribuant à son renom d'humoriste acerbe.
-
-###### Archives questions
-
-Quelle émission, dont la diffusion a été interrompue après seulement une saison, a marqué les téléspectateurs français par son ton irrévérencieux sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->

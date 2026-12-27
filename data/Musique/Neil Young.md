@@ -48,7 +48,3 @@ Il a acquis une immense popularité dans les années 1960 et 1970 avec des titre
 Un fait étonnant est qu'en 1982, [[Neil Young]] est devenu le premier artiste à sortir un album entièrement numérique, intitulé "Trans", un exploit rarement connu mais marquant dans l'histoire de la musique. 
 
 En 1995, il a été intronisé au [[Rock and Roll Hall of Fame]] non seulement en tant qu'artiste solo mais également en tant que membre de [[Buffalo Springfield]], ce qui souligne son influence durable sur la scène musicale.
-
-###### Archives questions
-
-Quel chanteur et compositeur canadien a sorti l'album emblématique "[[Harvest]]" en [[1972]] ? <!-- cm003 remplacée 2026-11-23 -->
