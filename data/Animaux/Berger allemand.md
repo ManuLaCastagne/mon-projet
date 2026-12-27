@@ -16,6 +16,7 @@ indice_6:
   - Loyal compagnon
 culture_g_score: 84
 culture_g_justification: "Race mondialement connue, très présente dans les questions sur les animaux, la police, le cinéma et les guerres."
+revue_claude: 2026-12-27
 ---
 ![Image de Berger allemand](https://upload.wikimedia.org/wikipedia/commons/d/d7/Alwin_Berger_1906.jpg)
 
