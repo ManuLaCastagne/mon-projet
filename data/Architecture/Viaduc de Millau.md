@@ -28,16 +28,15 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Pont français spectaculaire et souvent questionné pour ses records, ses concepteurs, sa localisation et l’ingénierie contemporaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Viaduc de Millau](https://upload.wikimedia.org/wikipedia/commons/0/0a/Panorama_de_la_vall%C3%A9e_de_Millau.jpg)
 
 ###### Questions
 
-Quel ouvrage spectaculaire inauguré en 2004 en France est le plus haut pont routier du monde avec le plus haut pilier atteignant [[343 mètres]] ?
+Quel ouvrage routier inauguré en 2004 en France possède le pylône le plus haut du monde, culminant à 343 mètres ?
 
 Quel pont autoroutier traversant la [[vallée du Tarn]] a été conçu par l'architecte britannique [[Norman Foster]] et l'ingénieur français [[Michel Virlogeux]] ?
-
-Quel pont célèbre, achevé en 2004, détient le record de la plus longue pile pour un pont haubané, mesurant [[2460 mètres]] de long ?
 
 ###### Description
 
@@ -48,3 +47,9 @@ Inauguré en 2004, il détient le record du plus haut pilier de pont du monde, a
 La construction de cet ouvrage d'art impressionnant a débuté en 2001 et s'est achevée en seulement trois ans, démontrant un exploit technique remarquable. 
 
 Fait étonnant, lors de son inauguration, le [[Viaduc de Millau]] établit également le record du plus long pont haubané au monde avec près de 2 460 mètres de longueur totale.
+
+###### Archives questions
+
+Quel ouvrage spectaculaire inauguré en 2004 en France est le plus haut pont routier du monde avec le plus haut pilier atteignant [[343 mètres]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel pont célèbre, achevé en 2004, détient le record de la plus longue pile pour un pont haubané, mesurant [[2460 mètres]] de long ? <!-- cm003 archivée 2026-11-23 -->

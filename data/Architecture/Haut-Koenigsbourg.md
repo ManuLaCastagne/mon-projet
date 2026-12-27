@@ -24,6 +24,7 @@ questions:
   - Quelle forteresse de grès rose construite sur un piton vosgien et remaniée au XVe siècle, est située à l'ouest de Sélestat et domine la plaine d'Alsace?
 culture_g_score: 60
 culture_g_justification: "Le Haut-Koenigsbourg est un château français classique des quiz patrimoniaux, intéressant pour l’Alsace, Guillaume II et la restauration médiévalisante."
+revue_claude: 2026-12-27
 ---
 ![Image de Haut-Koenigsbourg](https://upload.wikimedia.org/wikipedia/commons/c/ce/Station_de_pompage_du_Haut-Koenigsbourg.jpg)
 
@@ -36,8 +37,6 @@ Quel château fort célèbre du [[XVe siècle]] situé dans les [[Vosges]] a ét
 
 Quelle forteresse alsacienne offre une vue panoramique sur la plaine d'[[Alsace]] et a été construite à une altitude de [[757]] mètres ?
 
-Quel monument historique français a été classé en 1993 et possède une histoire remontant à plus de [[900]] ans ?
-
 ###### Description
 
 Le [[Haut-Koenigsbourg]] est un majestueux château situé dans la région du [[Grand Est]] en France, non loin de la ville de [[Sélestat]]. 
@@ -47,3 +46,7 @@ Le [[Haut-Koenigsbourg]] est un majestueux château situé dans la région du [[
 Un fait étonnant à propos de [[Haut-Koenigsbourg]] est qu'il est l'un des seuls châteaux-forts d'Alsace à avoir été entièrement restauré à l'époque moderne, offrant ainsi un aperçu réaliste et complet de l'architecture fortifiée médiévale. 
 
 Ce site emblématique, surplombant la plaine d'Alsace à 757 mètres d'altitude, a accueilli des centaines de milliers de visiteurs chaque année, attestant de sa place prééminente parmi les sites touristiques français.
+
+###### Archives questions
+
+Quel monument historique français a été classé en 1993 et possède une histoire remontant à plus de [[900]] ans ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,16 +22,13 @@ questions:
   - Les vacances d'été, je donnais une impression de liberté à l'époque des appartements...
 culture_g_score: 60
 culture_g_justification: "La datcha est un symbole culturel russe identifiable et peut être interrogée en architecture, littérature et société, mais reste moins incontournable qu’un grand monument."
+revue_claude: 2026-12-27
 ---
 ![Image de Datcha](https://upload.wikimedia.org/wikipedia/commons/7/70/Dacha_-_panoramio_%281%29.jpg)
 
 ###### Questions
 
-Quel type de résidence de campagne de style russe a inspiré les premières œuvres de l'architecte [[Nicolas Benois]], célèbre pour ses contributions au patrimoine architectural de [[Saint-Pétersbourg]] ?
-
 Quelle forme d'habitation traditionnelle, souvent utilisée comme maison secondaire par l'aristocratie russe au [[XIXe siècle]], est étroitement associée à la vie rurale et culturelle de [[Russie]] ?
-
-Quel type de maison modeste, souvent en bois et décorée, est devenue un symbole de la vie rurale russe après sa popularisation par des écrivains comme [[Anton Tchekhov]] au cours des années 1800 ?
 
 ###### Description
 
@@ -40,3 +37,9 @@ La [[Datcha]] est une maison de campagne traditionnelle en [[Russie]], utilisée
 Ce concept a traversé les époques, et en 1992, on estimait qu'environ 15% des Russes possédaient une datcha, témoignant de son importance culturelle persistante.
 
 Un fait étonnant est que la plus grande concentration de datchas se trouve dans la région de [[Moscou]], où elles sont parfois si nombreuses que certaines zones suburbaines ont été qualifiées de "ceintures de datchas", dirigeant une migration temporaire massive et régulière depuis la ville chaque week-end.
+
+###### Archives questions
+
+Quel type de résidence de campagne de style russe a inspiré les premières œuvres de l'architecte [[Nicolas Benois]], célèbre pour ses contributions au patrimoine architectural de [[Saint-Pétersbourg]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel type de maison modeste, souvent en bois et décorée, est devenue un symbole de la vie rurale russe après sa popularisation par des écrivains comme [[Anton Tchekhov]] au cours des années 1800 ? <!-- cm003 archivée 2026-11-23 -->

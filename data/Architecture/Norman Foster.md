@@ -21,6 +21,7 @@ indice_6:
   - Prix Pritzker 1999
 culture_g_score: 72
 culture_g_justification: Architecte contemporain de premier plan, Norman Foster est relié à de nombreux bâtiments célèbres, à Londres, à l’ingénierie et à l’urbanisme.
+revue_claude: 2026-12-27
 ---
 
 ![Image de Norman Foster](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Norman_Foster_dresden_061110.jpg/500px-Norman_Foster_dresden_061110.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
