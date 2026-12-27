@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Actrice française très connue grâce à plusieurs succès et au César, mais ses questions restent surtout centrées sur le cinéma contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Leïla Bekhti](https://upload.wikimedia.org/wikipedia/commons/b/bd/Le%C3%AFla_Bekhti_Cannes_2018.jpg)
 

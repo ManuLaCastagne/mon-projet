@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Compositeur de musique de film associé à de grandes productions et à plusieurs réalisateurs, mais encore relativement spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Alexandre Desplat](https://upload.wikimedia.org/wikipedia/commons/8/86/AlexandreDesplat-gros-plan.jpg)
 

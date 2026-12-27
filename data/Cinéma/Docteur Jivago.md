@@ -25,6 +25,7 @@ questions:
   - Le thème musical que l'on vient d'entendre est connu en français sous le titre générique de "La chanson de Lara" et a été composé par Maurice Jarre. Pour quel film de David Lean sorti en 66, adapté d'un roman de Boris Pasternak, M.Jarre a-t-il composé cette musique?
 culture_g_score: 100
 culture_g_justification: "Classique mondial de David Lean, reliant littérature russe, révolution, histoire, cinéma, musique et Oscars."
+revue_claude: 2026-12-27
 ---
 ![Image de Docteur Jivago](https://upload.wikimedia.org/wikipedia/commons/6/66/Doctor%2BZhivago_Lara_Scene.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/05/Julie_Christie_-_1965.jpg -->

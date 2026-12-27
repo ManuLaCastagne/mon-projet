@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande actrice française liée aux César, au cinéma de Truffaut et à Johnny Hallyday, mais moins universelle que les figures centrales du cinéma."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 actualite: 2026
 ---
 ![Image de Nathalie Baye](https://upload.wikimedia.org/wikipedia/commons/8/80/BAYE_Nathalie-24x30-1994.jpg)

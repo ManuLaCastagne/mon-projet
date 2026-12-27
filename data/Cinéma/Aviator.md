@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Biopic reconnu, surtout utile pour relier Scorsese, DiCaprio, Howard Hughes, Hollywood et l'aviation."
+revue_claude: 2026-12-27
 ---
 ![Image de Aviator](https://upload.wikimedia.org/wikipedia/commons/3/38/Lt_Mike_Hunter_1.jpg)
 

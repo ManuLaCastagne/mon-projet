@@ -21,6 +21,7 @@ indice_6:
 culture_g_score: 73
 culture_g_justification: "Film romantique fantastique très célèbre, régulièrement associé à Patrick Swayze, Demi Moore et à sa scène de poterie."
 creation: cm033
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

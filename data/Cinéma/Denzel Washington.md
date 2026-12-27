@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Acteur mondialement célèbre, porté par de nombreux rôles historiques, films à succès, récompenses et références sociales."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Denzel Washington](https://upload.wikimedia.org/wikipedia/commons/4/40/Denzel_Washington_2018.jpg)
 

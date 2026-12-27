@@ -19,7 +19,7 @@ indice_6 :
   - James Wan
 culture_g_score: 73
 culture_g_justification: "Succès majeur de l’horreur contemporaine, régulièrement mobilisable via James Wan, les Warren, la maison hantée et sa franchise."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261208141305.png]]
 ###### Questions

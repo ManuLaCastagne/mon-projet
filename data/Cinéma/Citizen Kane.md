@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Œuvre capitale du cinéma mondial, mobilisable sur Orson Welles, la narration, Hollywood, Hearst, les techniques et les classements."
+revue_claude: 2026-12-27
 ---
 ![Image de Citizen Kane](https://upload.wikimedia.org/wikipedia/commons/3/34/Citizen-Kane-Welles-Podium.jpg)
 

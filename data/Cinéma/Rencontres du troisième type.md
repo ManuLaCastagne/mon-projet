@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 68
 culture_g_justification: "Classique de la science-fiction de Steven Spielberg, souvent cité dans les quiz de cinéma pour son ovni et la présence de François Truffaut."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Rencontres du troisième type](https://upload.wikimedia.org/wikipedia/commons/8/82/Mother_Ship_Model_-_Close_Encounters_of_the_Third_Kind.jpg)
 

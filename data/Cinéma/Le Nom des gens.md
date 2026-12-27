@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français apprécié et lié aux César, à la politique et à Sara Forestier, mais rarement prioritaire face aux grands classiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Le Nom des gens](https://upload.wikimedia.org/wikipedia/commons/d/db/Sara_Forestier_2010.jpg)
 

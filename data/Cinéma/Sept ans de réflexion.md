@@ -24,7 +24,7 @@ questions:
  - Dans quel film de Billy Wilder Marilyn Monroe incarne-t-elle la jolie voisine d'un homme marié, resté seul à New York pour les vacances d'été?
 culture_g_score: 80
 culture_g_justification: "Comédie culte de Billy Wilder, fréquemment associée à Marilyn Monroe, à une scène iconique et à l'histoire du cinéma américain."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Sept ans de réflexion](https://upload.wikimedia.org/wikipedia/commons/1/11/Marilyn_Monroe_photo_pose_Seven_Year_Itch%2C_edit.jpg)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-11-23
 
 Quel film de [[Billy Wilder]] de 1955 met en scène une scène iconique où la robe de [[Marilyn Monroe]] est soufflée par une bouche de métro ?
 
-Dans quelle comédie romantique américaine ne expliquant la crise de la septième année de mariage observons-nous la prestation de [[Tom Ewell]] aux côtés de [[Marilyn Monroe]] ?
+Dans quelle comédie américaine sur la crise de la septième année de mariage Tom Ewell donne-t-il la réplique à [[Marilyn Monroe]] ?
 
 Quel film de 1955, adapté de [[George Axelrod]], provoqua la colère de [[Joe DiMaggio]] lors du tournage en public de la scène de la grille de métro ?
 
@@ -43,3 +43,5 @@ Quel film de 1955, adapté de [[George Axelrod]], provoqua la colère de [[Joe D
 ###### Archives questions
 
 Quel long métrage a été adapté d'une pièce de théâtre de [[George Axelrod]], qui fut jouée pour la première fois en 1952 et par la suite transformée en film par [[20th Century Fox]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Dans quelle comédie romantique américaine ne expliquant la crise de la septième année de mariage observons-nous la prestation de [[Tom Ewell]] aux côtés de [[Marilyn Monroe]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Comédie classique et très récompensée, souvent questionnée via Dustin Hoffman, Sydney Pollack, les Oscars et le travestissement."
+revue_claude: 2026-12-27
 ---
 ![Image de Tootsie](https://upload.wikimedia.org/wikipedia/commons/8/81/Tootsie_-_plak%C3%A1t_Jan_Sarkandr_Tom%C3%A1nek.jpg)
 

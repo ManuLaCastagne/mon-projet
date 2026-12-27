@@ -28,7 +28,7 @@ questions:
   - En 1983, dans quelle fresque historique, réalisée par Richard Attenborough, Ben Kingsley interprète-t-il le rôle-titre?
 culture_g_score: 80
 culture_g_justification: "Biopic oscarisé sur une figure historique mondiale, permettant des questions croisées sur Gandhi, Attenborough, Kingsley et les Oscars."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261210120540.png]]
 

@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle du cinéma, ouvrant sur le muet, la réalisation, les œuvres, la politique, Hollywood et l’histoire culturelle."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Charlie Chaplin](https://upload.wikimedia.org/wikipedia/commons/f/fe/Charlie_Chaplin_in_unknown_year.jpg)
 
@@ -40,7 +40,7 @@ Quel acteur et réalisateur britannique crée en 1914 Charlot, le vagabond au ch
 
 Qui a été nommé Chevalier du [[Royaume-Uni]] par la [[Reine Élisabeth II]] en 1975, bien qu'il soit décédé deux ans plus tard ?
 
-Quel iconique acteur de l'ère du cinéma muet a été expulsé des [[États-Unis]] en 1952 en raison de ses opinions politiques supposées communistes ?
+Quel acteur et réalisateur du cinéma muet se vit refuser en 1952 le retour aux États-Unis, en raison de ses opinions politiques supposées ?
 
 ###### Description
 
@@ -49,3 +49,5 @@ Quel iconique acteur de l'ère du cinéma muet a été expulsé des [[États-Uni
 ###### Archives questions
 
 Quel célèbre acteur et réalisateur a terminé troisième à un concours de sosies de [[Charlie Chaplin]] dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel iconique acteur de l'ère du cinéma muet a été expulsé des [[États-Unis]] en 1952 en raison de ses opinions politiques supposées communistes ? <!-- cm003 remplacée 2026-11-23 -->

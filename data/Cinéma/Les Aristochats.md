@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grand classique Disney facilement mobilisable par ses personnages, ses chansons, Paris et l’histoire du studio."
+revue_claude: 2026-12-27
 ---
 ![Image de Les Aristochats](https://upload.wikimedia.org/wikipedia/commons/9/98/H%C3%B4tel_Marv%C3%A9jol_%28Toulouse%29.jpg)
 

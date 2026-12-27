@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie culte auprès des amateurs du cinéma français, surtout exploitable par Marielle, Joël Séria et sa dimension érotico-comique."
+revue_claude: 2026-12-27
 ---
 ![Image de Les Galettes de Pont-Aven](https://upload.wikimedia.org/wikipedia/commons/f/fd/Galettes_bretonnes.jpg)
 

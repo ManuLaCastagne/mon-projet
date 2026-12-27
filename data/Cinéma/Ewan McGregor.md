@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Acteur de premier plan, de Trainspotting à la prélogie Star Wars."
 creation: cm033
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

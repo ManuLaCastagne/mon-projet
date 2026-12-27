@@ -29,6 +29,7 @@ culture_g_score: 70
 culture_g_justification: "Acteur shakespearien devenu Picard et Professeur X ; mort en 2026."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

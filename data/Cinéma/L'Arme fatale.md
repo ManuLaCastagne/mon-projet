@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Franchise d'action très célèbre permettant des questions sur Mel Gibson, Danny Glover, Richard Donner, la musique et le cinéma des années 1980."
+revue_claude: 2026-12-27
 ---
 ![Image de L'Arme fatale](https://upload.wikimedia.org/wikipedia/commons/a/ac/Lethal_Weapons_%28film_franchise_logo%29.svg)
 

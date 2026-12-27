@@ -27,7 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande actrice hollywoodienne liée au film noir, à Bogart et à un fait divers célèbre, mais moins centrale que les icônes absolues du cinéma."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Lana Turner](https://upload.wikimedia.org/wikipedia/commons/7/76/Lana_Turner_1940s_portrait.jpg)
 
@@ -38,8 +38,6 @@ Quelle actrice américaine incarne [[Cora Smith]] dans le film de 1946  "Le Fact
 Quel future actrice hollywoodienne [[Billy Wilkerson]] a-t-il découvert en 1936 alors qu'elle buvait un soda dans un snack-bar à [[Los Angeles]] ? <!-- score: 5 -->
 
 En 1946, qui devint une icône du film noir avec sa performance aux côtés de [[John Garfield]] ?
-
-Dans quel scandale de meurtre en 1958, quelle actrice amante de [[Johnny Stompanato]], a-t-il été poignardé par sa fille [[Cheryl Crane]] ?
 
 De quelle actrice célèbre est la fille [[Cheryl Crane]] qui a poignardé [[Johnny Stompanato]], l'amant de sa mère, en 1958 ?
 
@@ -52,3 +50,7 @@ Née en 1921 à [[Wallace]], [[Idaho]], elle a été découverte par le rédacte
 Son rôle dans le film « [[Imitation of Life]] » de 1959 a été acclamé, solidifiant sa place parmi les grandes actrices de son époque et lui valant une nomination au [[Golden Globe]].
 
 Tout au long de sa carrière, [[Lana Turner]] a travaillé avec des réalisateurs de renom tels que [[Vincente Minnelli]] et [[Douglas Sirk]], et est devenue une figure emblématique de la période classique du cinéma américain.
+
+###### Archives questions
+
+Dans quel scandale de meurtre en 1958, quelle actrice amante de [[Johnny Stompanato]], a-t-il été poignardé par sa fille [[Cheryl Crane]] ? <!-- cm003 archivée 2026-11-23 -->

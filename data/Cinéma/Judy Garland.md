@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Judy Garland est une icône de Hollywood, du Magicien d'Oz, de la chanson et des comédies musicales, avec une rentabilité exceptionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Judy Garland](https://upload.wikimedia.org/wikipedia/commons/d/da/Judy_Garland_as_Veronica_Fisher.png)
 
@@ -33,7 +34,7 @@ culture_g_justification: "Judy Garland est une icône de Hollywood, du Magicien 
 
 Quelle actrice a joué le rôle de [[Dorothy Gale]] dans le film de 1939, [[Le Magicien d'Oz]] ?
 
-Quel était le véritable nom de l'actrice et chanteuse née [[Frances Ethel Gumm]] en 1922, qui a commencé sa carrière dans le vaudeville ?
+Sous quel nom de scène l'actrice et chanteuse née Frances Ethel Gumm en 1922 est-elle devenue une star ?
 
 Quelle actrice a remporté un [[Golden Globe]] pour son rôle dans le film [[Une étoile est née]] en 1954 ?
 
@@ -46,3 +47,7 @@ Elle a débuté sa carrière cinématographique à seulement 13 ans avec un cont
 Fait étonnant, elle a été récompensée en 1962 par un [[Grammy Award]] pour l'album "[[Judy at Carnegie Hall]]", un enregistrement live qui a passé un record de 13 semaines en tête des charts, un exploit unique pour une performance de concert enregistré. 
 
 [[Judy Garland]] est peut-être encore aujourd'hui la plus reconnue pour son rôle emblématique de [[Dorothy Gale]] dans "[[Magicien d'Oz]]" (1939), un film qui continue de captiver les audiences à travers le monde.
+
+###### Archives questions
+
+Quel était le véritable nom de l'actrice et chanteuse née [[Frances Ethel Gumm]] en 1922, qui a commencé sa carrière dans le vaudeville ? <!-- cm003 remplacée 2026-11-23 -->

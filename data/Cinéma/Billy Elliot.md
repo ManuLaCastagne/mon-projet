@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film marquant du cinéma britannique, exploitable via la danse, la grève des mineurs, Jamie Bell, les BAFTA et la comédie musicale."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261208133722.png]]
 ###### Questions
