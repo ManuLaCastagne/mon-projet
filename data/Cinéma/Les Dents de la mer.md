@@ -29,10 +29,11 @@ pays:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Film universellement célèbre de Spielberg, incontournable pour le blockbuster, les requins, la musique et l’histoire du cinéma."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-27
 ---
 
-![Image de Les Dents de la mer](https://upload.wikimedia.org/wikipedia/commons/4/44/Sont-ce_les_dents_de_la_mer_%3F.jpg)
+![Image de Les Dents de la mer](https://upload.wikimedia.org/wikipedia/commons/4/40/Jaws_movie_poster.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/44/Sont-ce_les_dents_de_la_mer_%3F.jpg -->
 
 ###### Questions
 

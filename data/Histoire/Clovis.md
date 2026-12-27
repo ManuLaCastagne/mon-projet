@@ -20,8 +20,10 @@ indice_6 :
   - épouse Clotilde
 culture_g_score: 97
 culture_g_justification: "Fondateur symbolique de la monarchie française, Clovis est incontournable pour la conversion des Francs, les Mérovingiens et la formation du royaume."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
+![Image de Clovis](https://upload.wikimedia.org/wikipedia/commons/3/33/Clovis_Ier%2C_roi_des_Francs_%28481-511%29.jpg)
+
 <!-- image archivée (cm037), signalée par le PO : https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_view_of_Clovis%2C_New_Mexico_skyline.jpg -->
 
 ###### Questions

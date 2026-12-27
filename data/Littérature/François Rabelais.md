@@ -28,9 +28,10 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de l’humanisme et de la Renaissance française, connue par Gargantua, Pantagruel, la satire et la médecine."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
-![Image de François Rabelais](https://upload.wikimedia.org/wikipedia/commons/3/3f/Statue_Rabelais_Louvre.jpg)
+![Image de François Rabelais](https://upload.wikimedia.org/wikipedia/commons/8/8d/Francois_Rabelais_-_Portrait.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/3f/Statue_Rabelais_Louvre.jpg -->
 
 ###### Questions
 

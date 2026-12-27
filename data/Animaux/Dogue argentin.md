@@ -20,7 +20,8 @@ culture_g_justification: "Le dogue argentin est une race notable mais relativeme
 revue_claude: 2026-12-27
 ---
 
-![Image de Dogue argentin](https://upload.wikimedia.org/wikipedia/commons/9/97/Dogue_argentin_et_les_enfants.jpg)
+![Image de Dogue argentin](https://upload.wikimedia.org/wikipedia/commons/3/32/Dogo_Argentino_-Argentijnse_dog_14-04-2010_17-00-50.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/97/Dogue_argentin_et_les_enfants.jpg -->
 
 ###### Questions
 

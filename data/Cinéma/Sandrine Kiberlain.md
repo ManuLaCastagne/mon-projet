@@ -29,14 +29,14 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française connue pour plusieurs comédies et récompenses, avec quelques prolongements en musique mais une portée surtout nationale."
+revue_claude: 2026-12-27
 ---
 ![Image de Sandrine Kiberlain](https://upload.wikimedia.org/wikipedia/commons/0/08/Sandrine_Kiberlain_at_the_2009_Deauville_American_Film_Festival-01.jpg)
 
 ###### Questions
 
-En 1995, quelle actrice a été récompensée pour son rôle dans le film [[En avoir (ou pas)]] lors de la [[Cérémonie des César]] ? <!-- score: 5 -->
+Quelle actrice a reçu le [[César du meilleur espoir féminin]] en 1996 pour son rôle d'Alice dans « [[En avoir (ou pas)]] » de [[Laetitia Masson]] ?
 
-En 2018, qui incarne le rôle de la mère de [[Lola, adolescente transgenre]] ? <!-- score: 5 -->
 ###### Description
 
 [[Sandrine Kiberlain]] est une actrice française talentueuse, née le 25 février 1968 à [[Boulogne-Billancourt]]. 

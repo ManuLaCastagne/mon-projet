@@ -2,4 +2,4 @@
 
 ###### Questions
 
-quel est le nom de cette insigne de la légion d'honneur qui fait référence à une fleur ?
+Quel nœud de ruban plissé, porté à la boutonnière, distingue les officiers de la [[Légion d'honneur]] des simples chevaliers ?

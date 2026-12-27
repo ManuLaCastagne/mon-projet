@@ -25,9 +25,10 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur romain classique, identifiable par le mur d'Hadrien, ses voyages, la consolidation des frontières et le conflit autour de Jérusalem."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-27
 ---
-![Image de Hadrien](https://upload.wikimedia.org/wikipedia/commons/f/f6/Hadrien_France-Lanord.jpg)
+![Image de Hadrien](https://upload.wikimedia.org/wikipedia/commons/d/d7/Bust_Hadrian_Musei_Capitolini_MC817.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f6/Hadrien_France-Lanord.jpg -->
 
 ###### Questions
 

@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quelle académie présente le cassoulet de [[Castelnaudary]] comme le père, celui de [[Carcassonne]] comme le fils et celui de [[Toulouse]] comme le Saint-Esprit ?
+Quelle institution gourmande, fondée à [[Carcassonne]] en 1998 à l'initiative du restaurateur André Pachon, intronise des chefs du monde entier pour promouvoir un plat languedocien aux haricots ?

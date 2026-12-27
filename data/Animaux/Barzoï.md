@@ -19,7 +19,8 @@ culture_g_score: 40
 culture_g_justification: "Race de chien élégante et historiquement intéressante, mais peu fréquente dans les quiz généralistes."
 revue_claude: 2026-12-27
 ---
-![Image de Barzoï](https://upload.wikimedia.org/wikipedia/commons/8/88/Marcadier_Barzo%C3%AF%2C_vue_int%C3%A9rieure.jpg)
+![Image de Barzoï](https://upload.wikimedia.org/wikipedia/commons/2/2f/Bathsheba.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/88/Marcadier_Barzo%C3%AF%2C_vue_int%C3%A9rieure.jpg -->
 
 ###### Questions
 

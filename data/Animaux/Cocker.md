@@ -17,13 +17,14 @@ questions:
  - Quel petit chien de chasse et d'agrément, aux oreilles tombantes, tire son nom de l'anglais cocking, signifiant chasse à la bécasse ?
 culture_g_score: 44
 culture_g_justification: "Race de chien connue mais rarement centrale dans les quiz, hormis quelques références publicitaires ou cinématographiques."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-27
 ---
-![Image de Cocker](https://upload.wikimedia.org/wikipedia/commons/3/39/Joe_Cocker_1.jpg)
+![Image de Cocker](https://upload.wikimedia.org/wikipedia/commons/a/aa/AmericanCockerSpaniel_wb.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/39/Joe_Cocker_1.jpg -->
 
 ###### Questions
 
-Quelle race de chiens anglaise est le chien de chasse à la bécasse par excellence ?
+Quelle race de [[Chiens|chiens]] anglaise est le chien de chasse à la bécasse par excellence ?
 
 ###### Description
 

@@ -26,8 +26,9 @@ culture_g_score: 45
 culture_g_justification: "Première gagnante de la télé-réalité française, morte en 2026 : angle d'actualité et de télévision."
 creation: cm080
 actualite: 2026
-revue_claude: 2026-12-24
+revue_claude: 2026-12-27
 ---
+![Image de Loana](https://upload.wikimedia.org/wikipedia/commons/9/9a/Loana_salon_du_chocolat_2008.jpg)
 
 ###### Questions
 

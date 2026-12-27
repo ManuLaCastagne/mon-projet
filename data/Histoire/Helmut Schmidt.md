@@ -27,9 +27,10 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Chancelier important de la RFA, associé au terrorisme de la RAF, à la crise pétrolière, à la construction européenne et à la culture musicale."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
-![Image de Helmut Schmidt](https://upload.wikimedia.org/wikipedia/commons/8/83/Bonn-helmut-schmidt-platz-arc-89-082017-03.jpg)
+![Image de Helmut Schmidt](https://upload.wikimedia.org/wikipedia/commons/d/df/Bundeskanzler_Helmut_Schmidt.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Bonn-helmut-schmidt-platz-arc-89-082017-03.jpg -->
 
 ###### Questions
 

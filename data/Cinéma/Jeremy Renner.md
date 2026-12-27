@@ -19,8 +19,9 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Acteur américain deux fois nommé aux Oscars, connu du grand public pour Hawkeye dans les films Avengers de Marvel."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
+![Image de Jeremy Renner](https://upload.wikimedia.org/wikipedia/commons/8/81/Jeremy_Renner_by_John_E_Manard.jpg)
 
 ###### Questions
 

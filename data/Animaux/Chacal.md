@@ -1,3 +1,3 @@
 ###### Questions
 
-Représenté par [[Tabaqui]] dans le [[Livre de la Jungle]], quel canidé d'[[Afrique]] possède une espèce dite "à chabraques" ?
+Représenté par [[Tabaqui]] dans « [[Le Livre de la jungle]] », quel canidé d'Afrique compte une espèce dite « à chabraque » ?

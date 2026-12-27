@@ -19,7 +19,8 @@ culture_g_score: 64
 culture_g_justification: "Chien populaire associé à la Chine, à Joséphine et à la comédie, mais d’importance culturelle intermédiaire."
 revue_claude: 2026-12-27
 ---
-![Image de Carlin](https://upload.wikimedia.org/wikipedia/commons/6/66/Carlin%2C_NV-750px.JPG)
+![Image de Carlin](https://upload.wikimedia.org/wikipedia/commons/1/11/Pug_at_Ashiana_Brahmanda%2C_East_Singhbhum%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/66/Carlin%2C_NV-750px.JPG -->
 
 ###### Questions
 

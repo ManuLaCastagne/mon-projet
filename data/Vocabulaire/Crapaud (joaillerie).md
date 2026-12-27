@@ -1,4 +1,3 @@
 ###### Questions 
 
-En joaillerie, par quel nom évoquant un animal désigne  tout défaut troublant  la pureté d'un diamant ?
-
+Chez les diamantaires, quel nom d'amphibien désigne un défaut qui trouble la pureté d'une pierre ?

@@ -27,7 +27,7 @@ revue_claude: 2026-12-27
 
 Quel film réalisé par [[Yorgos Lanthimos]] en 2018 explore les rivalités politiques et personnelles dans la cour de la reine Anne au début du XVIIIe siècle ?
 
-En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine [[Anne Stuart]] à la cour britannique au XVIIIe siècle ?
+Pour quel film de [[Yórgos Lánthimos]] [[Olivia Colman]] a-t-elle reçu l'[[Oscar de la meilleure actrice]] en 2019 dans le rôle de la reine Anne ?
 
 ###### Description
 

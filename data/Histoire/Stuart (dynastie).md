@@ -20,7 +20,7 @@ indice_6:
   - restauration de 1660
 culture_g_score: 72
 culture_g_justification: "Dynastie utile pour comprendre les monarchies britannique et écossaise, Marie Stuart, Charles Ier, Charles II et les conflits religieux."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-27
 ---
 ![Image de Stuart](https://upload.wikimedia.org/wikipedia/commons/1/15/Gilbert_Stuart_Selfportrait.jpg)
 
@@ -28,9 +28,9 @@ revue_claude: 2026-12-01
 
 Quelle dynastie a perdu le trône d'Angleterre lors de la [[Glorieuse Révolution]] de 1688, avec la fuite de Jacques II ?
 
-Quel est le nom de la dynastie écossaise qui a pris le pouvoir en [[Angleterre]] en [[1603]] après la mort de [[Elisabeth Ire]] ?
+Quelle famille royale écossaise accède au trône d'Angleterre en 1603, à la mort d'[[Élisabeth Ire]] ?
 
-Quelle maison royale a fourni ses souverains à l'[[Écosse]] à partir de Robert II, en 1371 ?
+Quelle maison royale a fourni ses souverains à l'Écosse à partir de [[Robert II]], couronné en 1371 ?
 
 À quelle dynastie appartenait [[Charles II (roi d'Angleterre)|Charles II]], rétabli sur le trône d'Angleterre en 1660 ?
 

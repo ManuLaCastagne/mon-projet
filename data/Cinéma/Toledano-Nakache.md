@@ -9,17 +9,17 @@ date:
 debut: 
 fin: 
 indice_1 : 
-  - « Intouchables »
+  - comédie française
 indice_2 : 
-  - Omar Sy
+  - duo de réalisateurs
 indice_3 : 
   - François Cluzet
 indice_4 : 
   - « Le Sens de la fête »
 indice_5 : 
-  - duo de réalisateurs
+  - Omar Sy
 indice_6 : 
-  - comédie française
+  - « Intouchables »
 questions:
  - Cinéastes nés en 1971  et en 73, nous commençons à écrire et à réaliser ensemble des courts-métrages tels que "Les petits souliers". Passant au long métrage avec "Je préfère qu'on reste amis", nous confions à Omar Sy...
 culture_g_score: 64
@@ -32,7 +32,7 @@ revue_claude: 2026-12-27
 
 Quel duo français de réalisateurs a connu un succès international en 2011 avec le film « [[Intouchables]] » ?
 
-Quels cinéastes ont collaboré avec [[Omar Sy]] pour créer l'un des plus gros succès du cinéma français du XXIe siècle en 2011 ?
+Quel duo de cinéastes a dirigé [[Vincent Cassel]] et [[Reda Kateb]] en éducateurs auprès de jeunes autistes dans « [[Hors normes]] » en 2019 ?
 
 Quel tandem de réalisateurs est responsable du film « [[Le Sens de la Fête]] » sorti en 2017 ?
 

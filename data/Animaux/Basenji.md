@@ -15,8 +15,10 @@ indice_6:
   - Chien des Pharaons
 culture_g_score: 40
 culture_g_justification: Le Basenji possède quelques traits distinctifs mémorables, sans être une référence canine incontournable.
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
+![Image de Basenji](https://upload.wikimedia.org/wikipedia/commons/b/b1/2008-05-01_a_Basenji_03.jpg)
+
 ![Image de Basenji, le terrier Nyam-Nyam, le terrier du Congo]()
 
 ###### Questions
@@ -33,4 +35,4 @@ Originaire d'[[Afrique centrale]], notamment des régions du [[Congo]], il est t
 
 Cultuellement, il est souvent considéré comme un chien mystérieux en raison de son incapacité à aboyer, remplaçant ce comportement par un son distinctif parfois décrit comme un yodel.
 
-Un trait étonnant du [[Basenji]] est qu'il est l'une des races de chiens les plus anciennes, des chercheurs ayant découvert des représentations de chiens similaires sur des fresques égyptiennes datant de plus de 5 000 ans.
+Un trait étonnant du [[Basenji]] est qu'il est l'une des races de [[Chiens|chiens]] les plus anciennes, des chercheurs ayant découvert des représentations de chiens similaires sur des fresques égyptiennes datant de plus de 5 000 ans.

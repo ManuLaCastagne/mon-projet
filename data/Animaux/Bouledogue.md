@@ -19,7 +19,8 @@ culture_g_score: 64
 culture_g_justification: "Chien très populaire associé à l’histoire des combats canins, aux races britanniques et à la culture populaire."
 revue_claude: 2026-12-27
 ---
-![Image de Bouledogue](https://upload.wikimedia.org/wikipedia/commons/6/6a/G%C3%A9ricault_-_T%C3%AAte_de_Bouledogue%2C_RF212.jpg)
+![Image de Bouledogue](https://upload.wikimedia.org/wikipedia/commons/7/7c/Bouledogue-fauve-Gaston.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6a/G%C3%A9ricault_-_T%C3%AAte_de_Bouledogue%2C_RF212.jpg -->
 
 ###### Questions
 

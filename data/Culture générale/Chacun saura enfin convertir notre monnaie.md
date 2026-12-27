@@ -1,3 +1,3 @@
 ###### Questions
 
-Quelle phrase [[mnémotechnique]] permet de retenir la valeur du [[franc]] en [[euro]] (6,55857 F = 1 €) ?
+Quelle phrase [[mnémotechnique]] permet de retenir le taux de conversion du [[franc]] en [[euro]] (1 € = 6,55957 F) ?

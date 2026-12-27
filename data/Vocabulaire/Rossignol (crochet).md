@@ -1,4 +1,3 @@
 ###### Questions 
 
-Quel  terme évoquant un oiseau, désigne familièrement un crochet servant à ouvrir les serrures ?
-
+Quel nom d'oiseau désigne, en argot, l'outil des cambrioleurs qui sert à crocheter les serrures ?

@@ -23,9 +23,10 @@ indice_6:
   - statue du Commandeur
 culture_g_score: 100
 culture_g_justification: Personnage mythique transversal à la littérature, au théâtre, à l’opéra et à la poésie, très fréquent sous des formes variées.
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 ---
-![Image de Don Juan](https://upload.wikimedia.org/wikipedia/commons/8/8c/Don_Juan_by_Eug%C3%A8ne_Delacroix.jpg)
+![Image de Don Juan](https://upload.wikimedia.org/wikipedia/commons/7/74/Jean_P%C3%A9rier_as_Don_Juan_by_Paul_Nadar.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8c/Don_Juan_by_Eug%C3%A8ne_Delacroix.jpg -->
 
 ###### Questions
 

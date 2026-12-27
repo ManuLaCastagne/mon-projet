@@ -22,8 +22,9 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Star du cinéma d'action, connue pour Fast and Furious et Riddick."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
+![Image de Vin Diesel](https://upload.wikimedia.org/wikipedia/commons/5/53/Vin_Diesel_cropped.jpg)
 
 ###### Questions
 

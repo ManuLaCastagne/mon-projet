@@ -22,9 +22,10 @@ questions:
  - En 1654, quelle reine de Suède abdique en faveur de son cousin, Charles X ?
 culture_g_score: 60
 culture_g_justification: "Christine de Suède est une reine originale et identifiable par son abdication, sa conversion et son mécénat, mais sa fréquence reste modérée."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
-![Image de Kristina](https://upload.wikimedia.org/wikipedia/commons/6/66/Popularity_of_name_Kristina.svg)
+![Image de Kristina](https://upload.wikimedia.org/wikipedia/commons/2/2e/Swedish_queen_Drottning_Kristina_portrait_by_S%C3%A9bastien_Bourdon_stor.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/66/Popularity_of_name_Kristina.svg -->
 
 ###### Questions
 

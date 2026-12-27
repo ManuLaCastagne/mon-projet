@@ -24,7 +24,8 @@ culture_g_justification: "Héros majeur de l'Iliade et défenseur de Troie, rég
 verifie_cm034: "2026-11-25"
 revue_claude: 2026-12-27
 ---
-![Image de Hector](https://upload.wikimedia.org/wikipedia/commons/2/20/Hector_lying_on_his_funeral_pyre_MET_225140.jpg)
+![Image de Hector](https://upload.wikimedia.org/wikipedia/commons/b/bd/Hector_Cassandra_Pomarici_Santomasi.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/20/Hector_lying_on_his_funeral_pyre_MET_225140.jpg -->
 
 ###### Questions
 
