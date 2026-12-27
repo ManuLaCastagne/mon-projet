@@ -1,5 +1,6 @@
 ---
 culture_g_score: 48
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

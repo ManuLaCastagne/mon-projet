@@ -18,17 +18,14 @@ indice_6 :
   - biodiversité
 questions:
  - Quel mot normand désigne une région où les champs sont enclos par des levées de terre...
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bocage](https://upload.wikimedia.org/wikipedia/commons/d/db/Bocage_country_at_Cotentin_Peninsula.jpg)
 
 ###### Questions
 
-Quelle région [[française]] est caractérisée par un paysage de champs clos de haies, typique de l'ouest depuis le [[Moyen Âge]] ?
-
-Dans quel style de paysage rural, popularisé au [[XIXe siècle]], retrouve-t-on des haies vives et des prairies entourées de fossés en [[Normandie]] et en [[Bretagne]] ?
-
-Quel type de paysage a été influencé par des pratiques agricoles remontant à l'an 1200, notamment dans le [[Maine]] et la [[Vendée]] ?
+Quel type de paysage, fait de champs clos de haies, est typique de l'ouest de la France ?
 
 ###### Description
 
@@ -45,3 +42,9 @@ Cette structure complexe et naturelle a également été un élément stratégiq
 Quel mot normand désigne une région où les champs sont enclos par des levées de terre... <!-- fusion 2026-12-22 : reprise de « Bocage », écartée à la main -->
 
 Question : Quel mot normand désigne une région où les champs sont enclos par des levées de terre... <!-- cm072 ecarter 2026-12-23 -->
+
+Dans quel style de paysage rural, popularisé au [[XIXe siècle]], retrouve-t-on des haies vives et des prairies entourées de fossés en [[Normandie]] et en [[Bretagne]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel type de paysage a été influencé par des pratiques agricoles remontant à l'an 1200, notamment dans le [[Maine]] et la [[Vendée]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quelle région [[française]] est caractérisée par un paysage de champs clos de haies, typique de l'ouest depuis le [[Moyen Âge]] ? <!-- cm003 remplacée 2026-11-23 -->

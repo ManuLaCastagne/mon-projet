@@ -5,6 +5,7 @@ tags:
   - XVIIIe
   - France
 date: 1977
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
