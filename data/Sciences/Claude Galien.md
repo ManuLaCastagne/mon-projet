@@ -32,7 +32,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Galien est une référence majeure de la médecine antique, régulièrement associé à Rome, à l’anatomie et à l’histoire médicale."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Claude Galien](https://upload.wikimedia.org/wikipedia/commons/f/f5/Galen_detail.jpg)
 
@@ -41,8 +41,6 @@ revue_claude: 2026-11-25
 Quel médecin et philosophe grec, né à Pergame, s'installe à Rome en 162 ap. J.-C. et y soigne plusieurs empereurs ?
 
 Qui est l'auteur du traité intitulé "[[De Usu Partium]]" (Utilité des parties), une somme sur l'anatomie et la physiologie humaines écrite au IIe siècle après J.-C. ?
-
-Quel médecin célèbre, souvent associé à l'établissement des bases de la médecine expérimentale, a servi comme médecin personnel de plusieurs [[Empereurs romains|empereurs romains]], dont [[Marc Aurèle]], à partir du deuxième siècle après J.-C. ?
 
 ###### Description
 
@@ -57,6 +55,8 @@ En 157, [[Galien]] devint médecin des gladiateurs à [[Pergame]], où il perfec
 [[Claude Galien]], médecin et philosophe grec, a principalement exercé son métier dans quelle ville emblématique de l'Empire romain à partir de l'année 162 ap. J.-C. ? <!-- cm034 corrigée 2026-11-25 -->
 
 Qui est l'auteur du traité influent intitulé "[[De Usu Partium]]," une œuvre sur l'anatomie et la physiologie humaines, écrite par [[Claude Galien]] au 2ème siècle après J.-C. ? <!-- cm034 corrigée 2026-11-25 -->
+
+Quel médecin célèbre, souvent associé à l'établissement des bases de la médecine expérimentale, a servi comme médecin personnel de plusieurs [[Empereurs romains|empereurs romains]], dont [[Marc Aurèle]], à partir du deuxième siècle après J.-C. ? <!-- cm003 archivée 2026-11-23 -->
 
 ###### Archives description
 

@@ -22,6 +22,7 @@ questions:
  - Engin mis en service le 4 octobre 1957, je suis désigné par un nom signifiant compagnon de voyage.
 culture_g_score: 97
 culture_g_justification: "Premier satellite artificiel, référence majeure et très fréquente de la conquête spatiale et de la Guerre froide."
+revue_claude: 2026-12-27
 ---
 ![Image de Spoutnik](https://upload.wikimedia.org/wikipedia/commons/5/5b/Sputnik_virofago.jpg)
 

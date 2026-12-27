@@ -22,12 +22,11 @@ questions:
  - En médecine, quels éléments du noyau des cellules, formés d'une longue molécule d'ADN, sont au nombre de 23 paires chez l'homme ?
 culture_g_score: 80
 culture_g_justification: "Les chromosomes sont une notion fondamentale de biologie, mobilisable en génétique, hérédité, médecine et évolution."
+revue_claude: 2026-12-27
 ---
 ![Image de Chromosomes](https://upload.wikimedia.org/wikipedia/commons/0/0b/Chromosome.svg)
 
 ###### Questions
-
-Qu'est-ce qui fut découvert en [[1888]] par [[Walther Flemming]] et est essentiel à la division cellulaire chez les êtres vivants ? 
 
 Quel terme désigne les structures portant l'information génétique, dont le nombre varie souvent entre espèces, ces structures furent nommées ainsi pour la première fois dans les années [[1880]] ? 
 
@@ -36,3 +35,7 @@ Qu'est-ce qui fut étudié par [[Thomas Hunt Morgan]] au début du [[XXe siècle
 ###### Description
 
 Les chromosomes sont des structures filamenteuses situées dans le noyau des cellules, portant l'information génétique sous la forme de gènes. C'est [[Walther Flemming]], né à [[Schorin]], qui a découvert en 1882 le comportement des chromosomes lors de la division cellulaire. Fait étonnant, le chromosome le plus long de l'être humain, le chromosome 1, contient environ 249 millions de paires de bases et environ 4 220 gènes, ce qui en fait le plus riche en ADN. En 1956, [[Joe Hin Tjio]] et [[Albert Levan]] ont établi le nombre exact de chromosomes humains à 46, une découverte faite à [[Lund]], en [[Suède]], corrigeant l'erreur précédente qui estimait ce nombre à 48.
+
+###### Archives questions
+
+Qu'est-ce qui fut découvert en [[1888]] par [[Walther Flemming]] et est essentiel à la division cellulaire chez les êtres vivants ? <!-- cm003 archivée 2026-11-23 -->

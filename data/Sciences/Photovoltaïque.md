@@ -20,6 +20,7 @@ indice_6:
   - Effet photovoltaïque
 culture_g_score: 80
 culture_g_justification: "Technologie contemporaine très présente dans les quiz, à la croisée de l’énergie, de la physique, de l’environnement et de l’industrie."
+revue_claude: 2026-12-27
 ---
 ![Image de Photovoltaïque](https://upload.wikimedia.org/wikipedia/commons/2/2a/Cambron-Casteau_%28Brugelette%29_-_Parking_photovolta%C3%AFque_de_Pairi_Daiza_%28A06%29.JPG)
 

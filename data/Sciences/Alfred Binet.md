@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Son nom est directement associé aux premiers tests d’intelligence, ce qui en fait une référence fréquente en psychologie et sciences humaines."
+revue_claude: 2026-12-27
 ---
 ![Image de Alfred Binet](https://upload.wikimedia.org/wikipedia/commons/4/4f/Alfred_Binet.jpg)
 
