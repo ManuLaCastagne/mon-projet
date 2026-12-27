@@ -1,7 +1,72 @@
 ---
 tags:
   - Liste
+tiroir: oui
+type: catalogue
+migration: cm106
 ---
+
+- [[Glenn Close]] : Nominations : 8 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Peter O'Toole]] : Nominations : 8 · Catégories principales : Meilleur acteur
+- [[Richard Burton]] : Nominations : 7 · Catégories principales : Meilleur acteur
+- [[Amy Adams]] : Nominations : 6 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Thelma Ritter]] : Nominations : 6 · Catégories principales : Meilleure actrice secondaire
+- [[Deborah Kerr]] : Nominations : 6 · Catégories principales : Meilleure actrice
+- [[Albert Finney]] : Nominations : 5 · Catégories principales : Meilleur acteur / Meilleur acteur secondaire
+- [[Annette Bening]] : Nominations : 5 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Ed Harris]] : Nominations : 4 · Catégories principales : Meilleur acteur / Meilleur acteur secondaire
+- [[Edward Norton]] : Nominations : 4 · Catégories principales : Meilleur acteur / Meilleur acteur secondaire
+- [[Saoirse Ronan]] : Nominations : 4 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Jane Alexander]] : Nominations : 4 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Montgomery Clift]] : Nominations : 4 · Catégories principales : Meilleur acteur
+- [[Marsha Mason]] : Nominations : 4 · Catégories principales : Meilleure actrice
+- [[Tom Cruise]]
+- [[Johnny Depp]]
+- [[Robert Downey Jr.]]
+- [[Christopher Nolan]]
+- [[Alfred Hitchcock]]
+- [[Stanley Kubrick]]
+- [[Cinéma/Orson Welles]]
+- [[Harrison Ford]]
+- [[Jim Carrey]]
+- [[Bradley Cooper]]
+- [[Greta Garbo]]
+- [[Ridley Scott]]
+- [[David Lynch]]
+- [[Pedro Almodovar]]
+- [[Jake Gyllenhaal]]
+- [[Michelle Pfeiffer]]
+- [[Sigourney Weaver]]
+- [[Willem Dafoe]]
+- [[Naomi Watts]]
+- [[Emily Blunt]]
+- [[Helena Bonham Carter]]
+- [[Tilda Swinton]]
+- [[Ralph Fiennes]]
+- [[Paul Thomas Anderson]]
+- [[Tim Burton]]
+- [[Wes Anderson]]
+- [[Denis Villeneuve]]
+- [[Greta Gerwig]]
+- [[Ethan Hawke]]
+- [[Steve Buscemi]]
+- [[Michael Fassbender]]
+- [[Isabelle Huppert]]
+- [[Toni Collette]]
+- [[Jeff Goldblum]]
+- [[Cary Grant]]
+- [[Max von Sydow]]
+- [[Sergio Leone]]
+- [[Agnès Varda]]
+- [[John Malkovich]]
+- [[Liv Ullmann]]
+- [[Terrence Malick]]
+- [[Michelle Williams]] : Nominations : 5 · Catégories principales : Meilleure actrice / Meilleure actrice secondaire
+- [[Woody Harrelson]] : Nominations : 3 · Catégories principales : Meilleur acteur / Meilleur acteur secondaire
+- [[Viggo Mortensen]] : Nominations : 3 · Catégories principales : Meilleur acteur
+
+###### Notes
+
 | **Rang** | Nom                  | **Nominations** | **Catégories principales**                       |
 | -------- | -------------------- | --------------- | ------------------------------------------------ |
 | 1        | [[Glenn Close]]      | 8               | Meilleure actrice / Meilleure actrice secondaire |

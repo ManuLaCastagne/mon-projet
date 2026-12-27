@@ -1,3 +1,132 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+## Alsace
+
+- [[Riesling]]
+- [[Gewurztraminer]]
+- [[Pinot gris]]
+- [[Pinot blanc]]
+- [[Sylvaner]]
+- [[Muscat]]
+- [[Auxerrois]]
+- [[Chardonnay]]
+- [[Pinot noir]]
+
+## Beaujolais
+
+- [[Gamay]]
+- [[Aligoté]]
+- [[Melon de Bourgogne]]
+
+## Bordeaux
+
+- [[Merlot]]
+- [[Cabernet Sauvignon]]
+- [[Cabernet Franc]]
+- [[Petit Verdot]]
+- [[Malbec]]
+- [[Carménère]]
+- [[Sémillon]]
+- [[Sauvignon blanc]]
+- [[Sauvignon gris]]
+- [[Muscadelle]]
+- [[Ugni blanc]]
+- [[Colombard]]
+
+## Bourgogne
+
+- [[César]]
+
+## Champagne
+
+- [[Pinot meunier]]
+- [[Arbane]]
+- [[Petit Meslier]]
+
+## Corse
+
+- [[Nielluccio]]
+- [[Sciaccarello]]
+- [[Vermentino]]
+- [[Grenache]]
+- [[Carignan]]
+- [[Cinsault]]
+- [[Muscat blanc à petits grains]]
+- [[Biancu Gentile]]
+- [[Barbarossa]]
+
+## Jura
+
+- [[Savagnin]]
+- [[Poulsard]]
+- [[Trousseau]]
+
+## Languedoc-Roussillon
+
+- [[Grenache noir]]
+- [[Syrah]]
+- [[Mourvèdre]]
+- [[Grenache blanc]]
+- [[Macabeu]]
+- [[Roussanne]]
+- [[Marsanne]]
+- [[Viognier]]
+- [[Muscat à petits grains]]
+- [[Picpoul]]
+- [[Clairette]]
+
+## Provence
+
+- [[Tibouren]]
+
+## Savoie et Bugey
+
+- [[Jacquère]]
+- [[Altesse]]
+- [[Mondeuse]]
+- [[Gringet]]
+- [[Molette]]
+- [[Mondeuse blanche]]
+- [[Persan]]
+- [[Etraire de la Dui]]
+- [[Douce noire]]
+- [[Verdesse]]
+
+## Sud-Ouest
+
+- [[Tannat]]
+- [[Fer Servadou]]
+- [[Duras]]
+- [[Négrette]]
+- [[Gros Manseng]]
+- [[Petit Manseng]]
+- [[Len de l'El]]
+- [[Ondenc]]
+- [[Arrufiac]]
+- [[Courbu]]
+
+## Vallée de la Loire
+
+- [[Pineau d'Aunis]]
+- [[Chenin blanc]]
+- [[Folle Blanche]]
+- [[Grolleau]]
+- [[Romorantin]]
+- [[Menu Pineau]]
+
+## Vallée du Rhône
+
+- [[Bourboulenc]]
+- [[Muscardin]]
+- [[Counoise]]
+- [[Terret noir]]
+- [[Picardan]]
+
+###### Notes
 
 ## 🍷 [[Alsace]]
 - [[Riesling]]

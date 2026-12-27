@@ -1,3 +1,49 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+- [[Astérix le Gaulois]] : 01 : 1961
+- [[La Serpe d’or]] : 02 : 1962
+- [[Astérix et les Goths]] : 03 : 1963
+- [[Astérix Gladiateur]] : 04 : 1964
+- [[Le Tour de Gaule d’Astérix]] : 05 : 1965
+- [[Astérix et Cléopâtre]] : 06 : 1965
+- [[Le Combat des chefs]] : 07 : 1966
+- [[Astérix chez les Bretons]] : 08 : 1966
+- [[Astérix et les Normands]] : 09 : 1967
+- [[Astérix légionnaire]] : 10 : 1967
+- [[Le Bouclier arverne]] : 11 : 1968
+- [[Astérix aux Jeux olympiques]] : 12 : 1968
+- [[Astérix et le Chaudron]] : 13 : 1969
+- [[Astérix en Hispanie]] : 14 : 1969
+- [[La Zizanie]] : 15 : 1970
+- [[Astérix chez les Helvètes]] : 16 : 1970
+- [[Le Domaine des dieux]] : 17 : 1971
+- [[Les Lauriers de César]] : 18 : 1972
+- [[Le Devin]] : 19 : 1972
+- [[Astérix en Corse]] : 20 : 1973
+- [[Le Cadeau de César]] : 21 : 1974
+- [[La Grande Traversée]] : 22 : 1975
+- [[Obélix et Compagnie]] : 23 : 1976
+- [[Astérix chez les Belges]] : 24 : 1979 (dernier écrit par Goscinny)
+- [[L’Odyssée d’Astérix]] : 25 : 1981
+- [[Le Grand Fossé]] : 26 : 1987
+- [[Astérix chez Rahàzade]] : 27 : 1987
+- [[La Galère d’Obélix]] : 28 : 1996
+- [[Astérix et Latraviata]] : 29 : 2001
+- [[Le Ciel lui tombe sur la tête]] : 30 : 2005
+- [[Astérix et les Vikings (édition spéciale)]] : 31 : 2006 (hors série)
+- [[L’Anniversaire d’Astérix & Obélix – Le Livre d’or]] : 32 : 2009
+- [[Astérix chez les Pictes]] : 33 : 2013
+- [[Le Papyrus de César]] : 34 : 2015
+- [[Astérix et la Transitalique]] : 35 : 2017
+- [[La Fille de Vercingétorix]] : 36 : 2019
+- [[Astérix et le Griffon]] : 37 : 2021
+- [[L’Iris blanc]] : 38 : 2023
+
+###### Notes
 
 01 [[Astérix le Gaulois]] : 1961  
 02 [[La Serpe d’or]] : 1962  

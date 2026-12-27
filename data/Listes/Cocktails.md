@@ -1,4 +1,62 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
 # 🍸 50 Cocktails célèbres et ingrédients
+
+- [[Margarita]] : tequila, triple sec, jus de lime, sel
+- [[Negroni]] : gin, vermouth rouge, Campari, zeste d’orange
+- [[Mojito]] : rhum blanc, sucre, jus de lime, menthe, eau gazeuse
+- [[Old Fashioned]] : whiskey, sucre, bitters, zeste d’orange
+- [[Daiquiri]] : rhum, jus de lime, sirop simple
+- [[Manhattan]] : whiskey, vermouth rouge, bitters
+- [[Martini]] : gin, vermouth sec, olive ou zeste
+- [[Bloody Mary]] : vodka, jus de tomate, Worcestershire, Tabasco, citron, assaisonnements
+- [[Piña Colada]] : rhum, crème de coco, jus d’ananas
+- [[Espresso Martini]] : vodka, espresso, liqueur de café, sirop simple
+- [[Gimlet]] : gin, jus de lime, sirop simple
+- [[Moscow Mule]] : vodka, ginger beer, jus de lime
+- [[Whiskey Sour]] : whiskey, jus de citron, sirop simple, blanc d’œuf (optionnel)
+- [[Mai Tai]] : rhum, Curaçao, orgeat, jus de lime, sirop simple
+- [[Cosmopolitan]] : vodka, triple sec, jus de cranberry, jus de lime
+- [[French 75]] : gin, jus de citron, sirop simple, champagne
+- [[Vesper]] : gin, vodka, Lillet Blanc, zeste de citron
+- [[White Russian]] : vodka, liqueur de café, crème
+- [[Black Russian]] : vodka, liqueur de café
+- [[Sidecar]] : cognac, triple sec, jus de citron
+- [[Sazerac]] : whiskey (ou rye), sucre, bitters, absinthe, zeste de citron
+- [[Mint Julep]] : bourbon, sucre, menthe, glace pilée
+- [[Paloma]] : tequila, jus de pamplemousse, soda, sel, lime
+- [[Long Island Iced Tea]] : vodka, gin, tequila, rhum, triple sec, cola, jus de citron
+- [[Tom Collins]] : gin, jus de citron, sirop simple, eau gazeuse
+- [[Aviation]] : gin, marasquin, jus de citron, crème de violette
+- [[Bellini]] : purée de pêche, prosecco
+- [[Aperol Spritz]] : Aperol, prosecco, soda
+- [[Americano]] : Campari, vermouth rouge, soda
+- [[French Connection]] : cognac, amaretto
+- [[Rob Roy]] : scotch, vermouth rouge, bitters
+- [[Blood and Sand]] : scotch, vermouth rouge, Cherry Heering, jus d’orange
+- [[Boulevardier]] : bourbon (ou rye), vermouth rouge, Campari
+- [[Brandy Alexander]] : cognac, crème de cacao, crème fraîche
+- [[Bramble]] : gin, jus de citron, sirop, liqueur de mûre
+- [[Bee’s Knees]] : gin, citron, miel
+- [[Singapore Sling]] : gin, cherry liqueur, Bénédictine, jus d’ananas, citron, bitters
+- [[Pisco Sour]] : pisco, jus de citron vert, sirop simple, blanc d’œuf, bitters
+- [[Irish Coffee]] : whiskey, café, sucre, crème fouettée
+- [[Cape Codder]] : vodka, jus de cranberry, lime
+- [[Sea Breeze]] : vodka, jus de cranberry, jus de pamplemousse
+- [[Dark ’n’ Stormy]] : rhum, ginger beer, lime
+- [[Rusty Nail]] : scotch, Drambuie
+- [[Harvey Wallbanger]] : vodka, Galliano, jus d’orange
+- [[Tequila Sunrise]] : tequila, jus d’orange, grenadine
+- [[Sex on the Beach]] : vodka, peach schnapps, jus d’orange, jus de cranberry
+- [[Mimosa]] : jus d’orange, champagne
+- [[Screwdriver]] : vodka, jus d’orange
+- [[Gin Fizz]] : gin, jus de citron, sirop simple, eau gazeuse
+
+###### Notes
 
 1. [[Margarita]] : tequila, triple sec, jus de lime, sel  
 2. [[Negroni]] : gin, vermouth rouge, Campari, zeste d’orange  

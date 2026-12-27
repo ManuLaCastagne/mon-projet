@@ -1,4 +1,18 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
 
+- [[Troposphère]] : 01 : 0 à ~12 km
+- [[Stratosphère]] : 02 : ~12 à 50 km
+- [[couche d’ozone]] : Contient la , qui absorbe les UV.
+- [[Mésosphère]] : 03 : ~50 à 85 km
+- [[Thermosphère]] : 04 : ~85 à 500 km
+- [[ionosphère]] : Contient l’ (propagation des ondes radios).
+- [[Exosphère]] : 05 : ~500 à 10 000 km
+
+###### Notes
 
 01 [[Troposphère]] : 0 à ~12 km  
 → C’est la couche où se produisent presque tous les phénomènes météorologiques.  

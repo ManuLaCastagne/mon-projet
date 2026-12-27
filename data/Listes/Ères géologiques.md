@@ -1,3 +1,29 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+- [[Précambrien]] : (~4,6 milliards – 541 millions d’années)
+- [[Paléozoïque]] : (541 – 252 millions d’années)
+- [[Cambrien]] : Comprend
+- [[Ordovicien]] : Comprend
+- [[Silurien]] : Comprend
+- [[Dévonien]] : Comprend
+- [[Carbonifère]] : Comprend
+- [[Permien]] : Comprend
+- [[Mésozoïque]] : (252 – 66 millions d’années)
+- [[Trias]] : Comprend
+- [[Jurassique]] : Comprend
+- [[Crétacé]] : Comprend
+- [[Cénozoïque]] : (66 millions d’années – aujourd’hui)
+- [[Paléogène]] : Comprend
+- [[Néogène]] : Comprend
+- [[Quaternaire]] : Comprend
+- [[Paléolithique]] : Le (env. -3 000 000 à -10 000 ans) est compris dans le Quaternaire.
+
+###### Notes
+
 [[Précambrien]] (~4,6 milliards – 541 millions d’années)  
 → Apparition de la Terre, premières formes de vie unicellulaires  
 → Comprend l’[[Hadéen]], l’[[Archéen]] et le [[Protérozoïque]]  

@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 
 **Allitération et assonance**  
 - ALLITÉRATIO**N**, qui finit par une consonne, est une répétition de consonnes.  

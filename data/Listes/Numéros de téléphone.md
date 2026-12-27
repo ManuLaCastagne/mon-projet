@@ -1,3 +1,14 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+- [[15 (numéro)]] : SAMU (urgence médicale)
+- [[18 (numéro)]] : Pompiers (incendie, accident, secours)
+
+###### Notes
+
 [[12]] : Les renseignements
 [[15 (numéro)]] : SAMU (urgence médicale)  
 [[17]] : Police / Gendarmerie (urgence, danger immédiat)  
