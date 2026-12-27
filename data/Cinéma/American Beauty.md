@@ -25,7 +25,7 @@ pays:
 culture_g_score: 66
 culture_g_justification: "Film couronné par l'Oscar du meilleur film en 2000, repère majeur du cinéma américain de la fin des années 1990."
 creation: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

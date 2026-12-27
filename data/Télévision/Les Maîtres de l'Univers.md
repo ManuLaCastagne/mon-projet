@@ -26,7 +26,7 @@ pays:
 culture_g_score: 55
 culture_g_justification: "Dessin animé culte des années 1980, diffusé dans Récré A2, connu de toute une génération par Musclor et Skeletor."
 creation: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

@@ -22,7 +22,7 @@ auteur:
 culture_g_score: 60
 culture_g_justification: "Cycle autobiographique de Marcel Pagnol, très lu et étudié en France ; le titre d'ensemble est moins connu que ses deux premiers tomes."
 creation: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

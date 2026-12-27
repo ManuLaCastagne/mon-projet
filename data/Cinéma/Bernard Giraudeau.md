@@ -26,7 +26,7 @@ identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Acteur et réalisateur français estimé, mais dont la notoriété quiz reste limitée malgré plusieurs activités artistiques."
 creation_completee: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
