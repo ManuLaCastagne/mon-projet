@@ -16,9 +16,13 @@ indice_2:
 indice_3:
   - combine musique orientale et jazz
 indice_4:
-  - a remporté une Victoire de la Musique
+  - "Album Illusions, Victoire 2014"
+indice_4_archive_cm102:
+  - "a remporté une Victoire de la Musique"
 indice_5:
-  - album Beirut
+  - "Musique de film, César 2017"
+indice_5_archive_cm102:
+  - "album Beirut"
 indice_6:
   - collaboration avec Sting
 nationalite:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Trompettiste franco-libanais contemporain connu du public francophone, utile pour des questions musicales et cinématographiques mais encore peu incontournable."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 ---
 
 

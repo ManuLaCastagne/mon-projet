@@ -9,11 +9,15 @@ fin:
 indice_1 : 
   - présentateur du journal de 20 heures sur France 2
 indice_2 : 
-  - journaliste français
+  - "Prix Jean d'Arcy 1988"
+indice_2_archive_cm102:
+  - "journaliste français"
 indice_3 : 
   - a débuté sa carrière chez TF1
 indice_4 : 
-  - connu pour son professionnalisme et son calme
+  - "Des paroles et des actes"
+indice_4_archive_cm102:
+  - "connu pour son professionnalisme et son calme"
 indice_5 : 
   - a travaillé pour LCI
 indice_6 : 
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Ancien présentateur du journal de France 2, régulièrement interrogé à travers l’actualité, les médias et les émissions politiques."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de David Pujadas](https://upload.wikimedia.org/wikipedia/commons/3/37/David_Pujadas_USA.jpg)
 

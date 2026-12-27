@@ -8,11 +8,15 @@ date:
   - 1961/11/03
 annee: 1961
 indice_1 : 
-  - journaliste français
+  - "Chef du service télé du Figaro"
+indice_1_archive_cm102:
+  - "journaliste français"
 indice_2 : 
   - chroniqueur à Touche Pas à Mon Poste
 indice_3 : 
-  - né le 3 novembre 1961
+  - "Telle est ma télé, TPS Star"
+indice_3_archive_cm102:
+  - "né le 3 novembre 1961"
 indice_4 : 
   - connu pour ses anecdotes personnelles
 indice_5 : 
@@ -26,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chroniqueur surtout associé à une émission précise et à une anecdote médiatique, ce qui offre un rendement culturel très faible."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean-Michel Maire](https://upload.wikimedia.org/wikipedia/commons/8/8b/Jean-Michel_Maire_in_2018.png)
 

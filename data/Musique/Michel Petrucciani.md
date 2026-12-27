@@ -13,9 +13,13 @@ indice_1 :
 indice_2 : 
   - maladie des os de verre
 indice_3 : 
-  - virtuosité
+  - "Premier non-Américain chez Blue Note"
+indice_3_archive_cm102:
+  - "virtuosité"
 indice_4 : 
-  - petite taille
+  - "Inhumé au Père-Lachaise"
+indice_4_archive_cm102:
+  - "petite taille"
 indice_5 : 
   - compositeur
 indice_6 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pianiste de jazz français marquant, souvent identifié par son handicap et ses collaborations, mais restant un sujet relativement spécialisé."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 ---
 ![Image de Michel Petrucciani](https://upload.wikimedia.org/wikipedia/commons/5/5b/Place_Michel_Petrucciani_Paris.jpg)
 

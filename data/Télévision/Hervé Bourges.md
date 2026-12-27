@@ -13,9 +13,13 @@ indice_2 :
 indice_3 : 
   - a dirigé l'École supérieure de journalisme de Lille
 indice_4 : 
-  - ambassadeur de France en Colombie
+  - "Ambassadeur auprès de l'Unesco"
+indice_4_archive_cm102:
+  - "ambassadeur de France en Colombie"
 indice_5 : 
-  - né en Algérie
+  - "Conseiller d'Ahmed Ben Bella"
+indice_5_archive_cm102:
+  - "né en Algérie"
 indice_6 : 
   - figure emblématique de l'audiovisuel français
 questions:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Responsable majeur de l'audiovisuel francophone, dont les directions de TF1, Antenne 2, RFI et du CSA offrent plusieurs angles solides."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Hervé Bourges](https://upload.wikimedia.org/wikipedia/commons/f/fc/Herv%C3%A9_Bourges_%28Photo-Philippe_Brizard%29.jpg)
 

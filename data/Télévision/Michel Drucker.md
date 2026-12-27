@@ -7,7 +7,9 @@ tags:
 debut: 1942
 fin: 
 indice_1 : 
-  - Animateur emblématique de la télévision française
+  - "Tilt Magazine sur l'ORTF"
+indice_1_archive_cm102:
+  - "Animateur emblématique de la télévision française"
 indice_2 : 
   - avait une émission intitulée Champs-Élysées
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - connu pour sa longévité à la télévision
 indice_5 : 
-  - a souvent reçu des personnalités du monde artistique
+  - "Ami proche de Claude François"
+indice_5_archive_cm102:
+  - "a souvent reçu des personnalités du monde artistique"
 indice_6 : 
   - a débuté sa carrière en tant que journaliste sportif
 nationalite:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Figure incontournable de la télévision française depuis les années 1960, associée à de nombreuses émissions et à une carrière exceptionnellement longue."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Michel Drucker](https://upload.wikimedia.org/wikipedia/commons/2/22/Salon_Du_Livre_2011_Michel_Drucker_2.jpg)
 

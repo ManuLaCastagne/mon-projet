@@ -8,7 +8,9 @@ date:
   - 1963/11/02
 annee: 1963
 indice_1 : 
-  - chroniqueuse à la télévision française
+  - "Le Fou du roi, France Inter"
+indice_1_archive_cm102:
+  - "chroniqueuse à la télévision française"
 indice_2 : 
   - émission Touche pas à mon poste
 indice_3 : 
@@ -16,7 +18,9 @@ indice_3 :
 indice_4 : 
   - journaliste de formation
 indice_5 : 
-  - apparition sur France 2
+  - "C'est au programme, Sophie Davant"
+indice_5_archive_cm102:
+  - "apparition sur France 2"
 indice_6 : 
   - connue pour son humour et ses déguisements
 nationalite:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Chroniqueuse médiatique contemporaine, surtout identifiable par quelques émissions, avec une faible importance culturelle autonome."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 ![Image de Danielle Moreau](https://upload.wikimedia.org/wikipedia/commons/7/70/Danielle_Moreau_in_2020.png)
 

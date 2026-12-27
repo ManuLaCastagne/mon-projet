@@ -9,11 +9,15 @@ fin: 1974
 indice_1 : 
   - divertissement télévisé
 indice_2 : 
-  - Sacha Distel
+  - "Duos écrits par Serge Gainsbourg"
+indice_2_archive_cm102:
+  - "Sacha Distel"
 indice_3 : 
   - variété
 indice_4 : 
-  - années 1970
+  - "Maritie et Gilbert Carpentier"
+indice_4_archive_cm102:
+  - "années 1970"
 indice_5 : 
   - vedettes invitées
 indice_6 : 
@@ -22,7 +26,7 @@ questions:
  - De 62 à 72, quelle émission de variété a été animée par Sacha Distel ?
 culture_g_score: 44
 culture_g_justification: "Émission de variétés associée à Sacha Distel, intéressante pour la télévision musicale mais rarement prioritaire dans les quiz."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ![Image de Sacha Show](https://upload.wikimedia.org/wikipedia/commons/5/5b/Sacha_Cohen.jpg)

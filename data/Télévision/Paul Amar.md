@@ -7,7 +7,9 @@ tags:
 debut: 1950
 fin: 
 indice_1 : 
-  - journaliste français connu pour ses interviews politiques
+  - "7 d'or 2001 pour Recto-Verso"
+indice_1_archive_cm102:
+  - "journaliste français connu pour ses interviews politiques"
 indice_2 : 
   - ancien présentateur du journal de 20 heures
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - ancien animateur de Revu et corrigé sur France 5
 indice_5 : 
-  - a travaillé pour France Télévisions et Canal+
+  - "Interview de Maurice Papon en 1997"
+indice_5_archive_cm102:
+  - "a travaillé pour France Télévisions et Canal+"
 indice_6 : 
   - a animé Libre Cours sur France 3
 questions:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Journaliste surtout retenu pour l’épisode des gants de boxe, connaissance utile mais assez ponctuelle."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Paul Amar](https://upload.wikimedia.org/wikipedia/commons/f/f6/Maniesh_Paul_snapped_at_the_special_screening_of_Amar_Singh_Chamkila.jpg)
 
