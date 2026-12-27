@@ -24,6 +24,7 @@ indice_6:
 pays:
   - "France"
 identite: a_verifier
+revue_claude: 2026-12-27
 ---
 
 ![Image de Palais Bourbon](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fa%C3%A7ade_Palais_Bourbon_3.jpg/3840px-Fa%C3%A7ade_Palais_Bourbon_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

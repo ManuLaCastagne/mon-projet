@@ -20,12 +20,13 @@ questions:
  - Dans la [[mythologie grecque]], quelle femme, créée par Héphaïstos, est à l'origine...
 culture_g_score: 93
 culture_g_justification: "Mythe universellement connu de la boîte de Pandore, très fréquent en quiz et particulièrement rentable grâce à ses liens avec Hésiode, Prométhée et les expressions courantes."
+revue_claude: 2026-12-27
 ---
 ![Image de Pandore](https://upload.wikimedia.org/wikipedia/commons/5/51/Pandura.jpg)
 
 ###### Questions
 
-Quel personnage mythologique grec est connue pour avoir ouvert une boîte libérant tous les maux de l'humanité, selon [[Hésiode]] dans sa [[Théogonie]] écrite au VIIIe siècle av. J.-C. ?
+Quelle femme ouvre la jarre qui libère les maux de l'humanité, selon « Les Travaux et les Jours » d'Hésiode ?
 
 Quel cadeau a été offert par [[Zeus]] à [[Épiméthée]] dans la [[mythologie grecque]], malgré l'avertissement de son frère [[Prométhée]] ?
 
@@ -40,3 +41,7 @@ Un fait étonnant à propos de [[Pandore]], souvent méconnu, est que son nom si
 Elle est surtout célèbre pour avoir ouvert une jarre, souvent appelée à tort "boîte de Pandore", qui a libéré tous les maux de l'humanité, à l'exception de l'espérance, qui est restée enfermée.
 
 Le mythe de [[Pandore]] est mentionné dans la "[[Théogonie]]" d'[[Hésiode]], un texte poétique majeur composé autour de l'an 700 av. J.-C., qui explore les origines des dieux et des hommes dans la culture grecque.
+
+###### Archives questions
+
+Quel personnage mythologique grec est connue pour avoir ouvert une boîte libérant tous les maux de l'humanité, selon [[Hésiode]] dans sa [[Théogonie]] écrite au VIIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
