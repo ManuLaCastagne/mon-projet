@@ -15,6 +15,7 @@ indice_5 :
 indice_6 : 
   - Rayons X
 culture_g_score: 40
+revue_claude: 2026-12-27
 ---
 ![Image de Magnétar](https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Star_with_a_Secret_Identity.jpg)
 

@@ -18,6 +18,7 @@ questions:
  - Dites-moi maintenant par quel terme hébreu désigne-t-on le chandelier à 7 branches...Constituant l'un des principaux objets du culte hébraïque ?
 culture_g_score: 88
 culture_g_justification: "Symbole majeur du judaïsme et d’Israël, au croisement de la religion, de l’Antiquité, de l’histoire romaine et de l’art."
+revue_claude: 2026-12-27
 ---
 ![Image de Ménorah](https://upload.wikimedia.org/wikipedia/commons/a/a4/Menorah_0307.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c7/Menorah_Drachten.jpg -->

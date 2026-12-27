@@ -15,6 +15,7 @@ indice_5:
 indice_6:
   - Énigme scientifique
 culture_g_score: 51
+revue_claude: 2026-12-27
 ---
 ![Image de Toungouse](https://upload.wikimedia.org/wikipedia/commons/3/3a/Manchu_people_%28No.3036%29.jpg)
 

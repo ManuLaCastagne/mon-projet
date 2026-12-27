@@ -16,6 +16,7 @@ indice_6 :
   - Tourisme culturel
 culture_g_score: 60
 culture_g_justification: "Particularité touristique espagnole identifiable, reliant patrimoine, architecture et organisation du tourisme national."
+revue_claude: 2026-12-27
 ---
 ![Image de Parador]()
 

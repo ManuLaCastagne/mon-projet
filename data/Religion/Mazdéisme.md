@@ -20,6 +20,7 @@ indice_6 :
   - Dualisme
 culture_g_score: 59
 culture_g_justification: "Ancienne religion importante pour l'histoire perse et l'étude des monothéismes, mais relativement peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Mazdéisme](https://upload.wikimedia.org/wikipedia/commons/c/ce/Zoroastrian_Fire_Temple%2C_Yazd_03.jpg)
 
