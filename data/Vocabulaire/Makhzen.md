@@ -14,6 +14,7 @@ indice_5 :
   - gestion territoriale
 indice_6 : 
   - conseils tribaux
+revue_claude: 2026-12-27
 ---
 
 
@@ -25,8 +26,10 @@ Quel est le terme utilisé pour désigner l’administration traditionnelle du [
 
 Quel mot est utilisé pour décrire l’influence centrale du [[gouvernement]] marocain, notamment dans le contexte contemporain ?  
 
-Quel est le terme historique employé pour désigner les responsables locaux et les agents du pouvoir dans l'histoire du [[Maroc]] ?
-
 ###### Description
 
 Le terme "Makhzen" désigne traditionnellement le système de gouvernement et d'administration centralisé au [[Maroc]], en lien étroit avec la monarchie alaouite. Historiquement, le Makhzen englobe l'entourage du roi ainsi que les structures administratives et les élites loyales au pouvoir central, jouant un rôle clé dans la gestion du pays depuis des siècles. Sous le règne de [[Hassan II]], par exemple, le Makhzen était souvent perçu comme un réseau omniprésent de contrôle politique et social, veillant à la stabilité du royaume. Aujourd'hui, bien que le terme soit parfois employé de manière critique pour désigner l'autorité centrale, il demeure un concept fondamental pour comprendre la dynamique politique contemporaine du [[Maroc]] sous le règne de [[Mohammed VI]].
+
+###### Archives questions
+
+Quel est le terme historique employé pour désigner les responsables locaux et les agents du pouvoir dans l'histoire du [[Maroc]] ? <!-- cm003 archivée 2026-11-23 -->

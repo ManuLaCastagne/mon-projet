@@ -14,6 +14,7 @@ indice_5 :
   - Résistance électrique
 indice_6 : 
   - Thermorésistance
+revue_claude: 2026-12-27
 ---
 
 ![Image de Manganin](https://upload.wikimedia.org/wikipedia/commons/a/ae/1_Ohm_resistor_-_NBS-NIST.png)

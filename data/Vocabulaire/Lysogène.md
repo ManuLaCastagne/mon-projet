@@ -14,6 +14,7 @@ indice_5 :
   - Infection latente
 indice_6 : 
   - Intégration génomique
+revue_claude: 2026-12-27
 ---
 
 

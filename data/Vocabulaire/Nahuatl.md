@@ -14,6 +14,7 @@ indice_5 :
   - Civilisation mésoaméricaine
 indice_6 : 
   - Codex Florentin
+revue_claude: 2026-12-27
 ---
 
 

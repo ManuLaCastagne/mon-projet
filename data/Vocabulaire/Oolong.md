@@ -14,6 +14,7 @@ indice_5 :
   - Méthode Gongfu Cha
 indice_6 : 
   - Feuilles oxydées
+revue_claude: 2026-12-27
 ---
 
 ![Image de Oolong](https://upload.wikimedia.org/wikipedia/commons/f/f2/BZC_Oolong_tea_leaf.jpg)

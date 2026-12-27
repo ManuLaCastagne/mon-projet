@@ -14,6 +14,7 @@ indice_5 :
   - Sutras du Mahayana
 indice_6 : 
   - Bodhisattva
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mahayana]()
