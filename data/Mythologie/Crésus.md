@@ -20,16 +20,15 @@ questions:
  - Dans la [[mythologie grecque]], quel roi de Lydie est célèbre pour son extraordinaire richesse...
 culture_g_score: 68
 culture_g_justification: "Roi célèbre pour sa richesse et sa chute face à Cyrus, mais moins fréquent que les grandes figures de l'Antiquité."
+revue_claude: 2026-12-27
 ---
 ![Image de Crésus](https://upload.wikimedia.org/wikipedia/commons/c/cd/Notodontid_Moth_%28Chliara_cresus%29_%2838299673425%29.jpg)
 
 ###### Questions
 
-Quel roi légendaire de [[Lydie]], célèbre pour sa richesse inégalée, a régné de 595 à 546 av. J.-C. ?
+Quel roi de Lydie, à la richesse proverbiale, offrit au sanctuaire de Delphes un lion tout en or ?
 
-Quel personnage mythologique aurait, selon l'histoire, obtenu de [[Dionysos]] le pouvoir de transformer tout ce qu'il touchait en or ? <!-- score: 4 -->
-
-De quel roi mythique le poète [[Hérodote]] a-t-il décrit la chute face à [[Cyrus II]] en 546 av. J.-C. ?
+Quel roi lydien, selon l'historien Hérodote, fut vaincu par Cyrus II ?
 
 ###### Description
 
@@ -40,3 +39,11 @@ Bien qu'il soit réputé pour avoir été le plus riche des hommes de son temps,
 Un fait étonnant à son sujet est sa rencontre avec le philosophe [[Solon]], qui lui aurait dit que la richesse n'assure pas le bonheur, une leçon que [[Crésus]] comprit douloureusement lorsqu'il perdit son royaume aux mains de [[Cyrus]] le Grand, roi des [[Perses]]. 
 
 Selon la légende, [[Cyrus]], impressionné par la bravoure de [[Crésus]], épargna sa vie après sa capture, illustrant ainsi l'idée que la faveur peut se manifester de manière inattendue même dans la défaite.
+
+###### Archives questions
+
+Quel roi légendaire de [[Lydie]], célèbre pour sa richesse inégalée, a régné de 595 à 546 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel personnage mythologique aurait, selon l'histoire, obtenu de [[Dionysos]] le pouvoir de transformer tout ce qu'il touchait en or ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+De quel roi mythique le poète [[Hérodote]] a-t-il décrit la chute face à [[Cyrus II]] en 546 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

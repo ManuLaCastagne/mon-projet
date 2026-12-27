@@ -20,6 +20,7 @@ questions:
  - Quel personnage de la [[mythologie grecque]], fils d'Agénor, fonde la ville de Thèbes après avoir consulté l'oracle de Delphes ?
 culture_g_score: 80
 culture_g_justification: "Fondateur légendaire de Thèbes et introducteur de l’alphabet en Grèce, avec des liens forts entre mythologie et histoire de l’écriture."
+revue_claude: 2026-12-27
 ---
 ![Image de Cadmos](https://upload.wikimedia.org/wikipedia/commons/3/38/Hendrick_Goltzius_Cadmus_Statens_Museum_for_Kunst_1183.jpg)
 

@@ -18,6 +18,7 @@ indice_6:
   - fils d'Osiris et de Nephthys
 culture_g_score: 80
 culture_g_justification: "Divinité égyptienne très reconnaissable, régulièrement interrogée à travers la mort, la momification, les tombes et la mythologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Anubis](https://upload.wikimedia.org/wikipedia/commons/6/6d/Anubis_standing.svg)
 
@@ -27,7 +28,7 @@ Quel [[dieu de la mort]] de la [[mythologie égyptienne]], représenté avec une
 
 Quel dieu égyptien, ayant une tête de [[Chacal]], était associé à la momification et à la vie après la mort dans l'[[Égypte antique]] ?
 
-Quelle divinité, souvent représentée en train de peser le cœur des défunts lors de la cérémonie de la [[psychostasie]], était vénérée dès 3100 av. J.-C. dans l'[[Égypte antique]] ?
+Quel dieu égyptien procède à la pesée du cœur des défunts lors de la psychostasie ?
 
 Quel dieu, fils de [[Népthys]] et de [[Osiris]], est décrit dans les [[Textes des Pyramides]] comme le protecteur des tombes et guide des âmes vers l'au-delà ? <!-- score: 4 -->
 
@@ -40,3 +41,7 @@ Dans son rôle de psychopompe, il présidait la pesée des cœurs, une cérémon
 Bien que [[Osiris]] soit souvent considéré comme le dieu principal des morts, [[Anubis]] détenait ce rôle avant le Nouvel Empire vers 1550 avant J.-C., ce qui souligne son importance première dans le panthéon égyptien. 
 
 Fait intriguant peu connu, l'association moderne du caractère mystérieux et effrayant d'[[Anubis]] avec la momification provient de son propre acte de conservation : selon le mythe, c'est lui qui aurait momifié le corps d'[[Osiris]], inaugurant ainsi les rituels de la momification, une pratique qui a perduré pendant des milliers d'années.
+
+###### Archives questions
+
+Quelle divinité, souvent représentée en train de peser le cœur des défunts lors de la cérémonie de la [[psychostasie]], était vénérée dès 3100 av. J.-C. dans l'[[Égypte antique]] ? <!-- cm003 remplacée 2026-11-23 -->
