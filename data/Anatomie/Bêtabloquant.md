@@ -4,6 +4,7 @@ tags:
   - Grèce
 culture_g_score: 48
 culture_g_justification: "Classe médicamenteuse classique en santé, mais généralement limitée aux questions de pharmacologie et de cardiologie."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

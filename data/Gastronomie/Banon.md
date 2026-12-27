@@ -1,6 +1,7 @@
 ---
 culture_g_score: 28
 culture_g_justification: "Fromage régional bénéficiant d’une appellation, mais dont la notoriété et la fréquence de questionnement restent faibles."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

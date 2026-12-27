@@ -1,6 +1,7 @@
 ---
 culture_g_score: 20
 culture_g_justification: "Fromage normand spécifique et peu connu, dont l'utilité quiz est très faible."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

@@ -1,6 +1,7 @@
 ---
 culture_g_score: 40
 culture_g_justification: "Famille de variétés de pommes connue des amateurs, mais peu rentable pour un joueur généraliste."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

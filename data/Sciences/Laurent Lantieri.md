@@ -27,16 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chirurgien associé à une première médicale remarquable, mais dont la notoriété reste limitée hors des quiz médicaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Laurent Lantieri](https://upload.wikimedia.org/wikipedia/commons/d/d3/Lantieri.jpg)
 
 ###### Questions
 
 Quel chirurgien plasticien français a réalisé la première greffe totale du visage au monde en [[2010]] ? <!-- score: 4 -->
-
-Quel médecin a été pionnier dans le domaine des greffes de visage, notamment en effectuant une opération de greffe presque complète en [[2007]] ?
-
-Qui est renommé pour ses contributions à la chirurgie reconstructrice à l'[[Hôpital Européen Georges-Pompidou]] à Paris ?
 
 ###### Description
 
@@ -47,3 +44,9 @@ En [[2010]], il a marqué l'histoire de la médecine en réalisant la première 
 Il est professeur de chirurgie plastique à l'hôpital [[Georges-Pompidou]] à [[Paris]] et a été décoré de la [[Légion d'honneur]] pour ses contributions exceptionnelles à la médecine. 
 
 Un autre fait étonnant est qu'il a participé à plus de 130 interventions de greffes et de reconstruction faciale, consolidant sa réputation internationale dans ce domaine.
+
+###### Archives questions
+
+Quel médecin a été pionnier dans le domaine des greffes de visage, notamment en effectuant une opération de greffe presque complète en [[2007]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Qui est renommé pour ses contributions à la chirurgie reconstructrice à l'[[Hôpital Européen Georges-Pompidou]] à Paris ? <!-- cm003 archivée 2026-11-23 -->

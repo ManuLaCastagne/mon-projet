@@ -4,6 +4,7 @@ tags:
   - Italie
 culture_g_score: 77
 culture_g_justification: "Produit italien mondialement connu, souvent associé à Parme, à la charcuterie et aux appellations gastronomiques."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

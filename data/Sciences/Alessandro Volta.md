@@ -24,6 +24,7 @@ metier:
   - "inventeur"
   - "physicien"
 identite: a_verifier
+revue_claude: 2026-12-27
 ---
 
 ![Image de Alessandro Volta](https://upload.wikimedia.org/wikipedia/commons/5/52/Alessandro_Volta.jpeg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

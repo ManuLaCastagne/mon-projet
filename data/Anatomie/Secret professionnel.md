@@ -6,6 +6,7 @@ tags:
 debut: 1885
 culture_g_score: 72
 culture_g_justification: "Principe central de la médecine, du droit et de la déontologie, avec plusieurs exceptions et références historiques."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 
