@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "L’Obélisque de Louxor est un monument parisien très identifiable, à la croisée de l’Égypte antique, de l’histoire franco-égyptienne et de Paris."
+revue_claude: 2026-12-27
 ---
 ![Image de Obélisque de Louxor](https://upload.wikimedia.org/wikipedia/commons/e/e6/Ob%C3%A9lisque_louqsor_concorde_vertical.jpg)
 
@@ -36,7 +37,7 @@ culture_g_justification: "L’Obélisque de Louxor est un monument parisien trè
 
 Quel monument égyptien, offert par [[Mehemet Ali]] en 1830, a été érigé sur la place de la [[Concorde]] à [[Paris]] en 1836 ?
 
-Quel édifice symbolique provenant du temple de [[Louqsor]], en [[Géographie/Égypte]], a été transporté en France et se trouve désormais dans la capitale française ?
+Quel monolithe égyptien, haut d'environ 23 mètres, a été dressé à Paris sous Louis-Philippe ?
 
 Quel monument, pesant plus de 220 tonnes et datant de plus de 3 000 ans, a été offert à la France par l'Égypte et se tient actuellement sur la place de la [[Concorde]] ?
 
@@ -49,3 +50,7 @@ Situé au centre de la [[Place de la Concorde]] à [[Paris]], il a été érigé
 Fait étonnant, cet obélisque, dont le transport depuis l'Égypte a duré près de sept ans, est un des seuls du monde à être orné d'un dispositif mécanique lui permettant d'indiquer l'heure solaire, une fonctionnalité ajoutée en 1998. 
 
 Mesurant 23 mètres de haut et pesant environ 227 tonnes, il est l'un des deux obélisques du temple de [[Louxor]], l'autre étant resté en Égypte.
+
+###### Archives questions
+
+Quel édifice symbolique provenant du temple de [[Louqsor]], en [[Géographie/Égypte]], a été transporté en France et se trouve désormais dans la capitale française ? <!-- cm003 remplacée 2026-11-23 -->

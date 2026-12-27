@@ -18,7 +18,7 @@ indice_6 :
   - Trident
 culture_g_score: 64
 culture_g_justification: "Triton est reconnaissable par sa conque, sa filiation avec Poséidon et ses représentations artistiques, notamment à la fontaine de Trevi."
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 ![Image de Triton](https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg)
 

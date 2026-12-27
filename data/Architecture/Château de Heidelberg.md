@@ -28,6 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ruine romantique allemande très identifiable, exploitable par l’histoire du Palatinat, la Renaissance et ses curiosités."
+revue_claude: 2026-12-27
 ---
 ![Image de Château de Heidelberg](https://upload.wikimedia.org/wikipedia/commons/3/30/20230315_Hotel_Holl%C3%A4nder_Hof_Heidelberg_01.jpg)
 

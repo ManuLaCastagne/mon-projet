@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Big Ben est un symbole universel de Londres et revient très souvent dans les questions sur le Royaume-Uni et les monuments."
+revue_claude: 2026-12-27
 ---
 ![Image de Big Ben](https://upload.wikimedia.org/wikipedia/commons/9/97/Big_Ben_at_sunset_-_2014-10-27_17-30.jpg)
 

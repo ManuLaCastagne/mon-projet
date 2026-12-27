@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Le Gour Emir est un remarquable mausolée timouride lié à Tamerlan, mais demeure une référence relativement spécialisée hors des quiz sur l’Asie centrale."
+revue_claude: 2026-12-27
 ---
 ![Image de Gour Emir]()
 

@@ -23,16 +23,13 @@ indice_6:
   - Université de Paris
 culture_g_score: 31
 culture_g_justification: "Stade parisien secondaire, avec quelques liens à l’athlétisme et à l’histoire locale, mais une fréquence quiz très faible."
+revue_claude: 2026-12-27
 ---
 ![Image de Stade de Charléty](https://upload.wikimedia.org/wikipedia/commons/e/eb/Paris_Stade_S%C3%A9bastien_Charl%C3%A9ty.jpg)
 
 ###### Questions
 
 Quel stade du 13e arrondissement de Paris destiné notamment à l'athlétisme, doit son nom à un ancien historien ?
-
-Quel stade a accueilli la première compétition d'athlétisme en France après sa reconstruction en [[1994]] ? 
-
-Où se déroule depuis [[1999]] l'événement annuel "Les [[Stadistes]]", célébrant l'athlétisme français ?
 
 ###### Description
 
@@ -43,3 +40,9 @@ Bien que le stade soit souvent utilisé pour des événements sportifs, il est i
 Avec une capacité d'environ 20 000 places, il est surprenant que ce stade n'ait jamais hébergé de match de la [[Coupe du Monde de Football]].
 
 En plein cœur de la capitale française, le Stade de Charléty est un exemple marquant de l'architecture moderne, accentué par ses formes géométriques audacieuses, une signature de [[Henri Gaudin]].
+
+###### Archives questions
+
+Quel stade a accueilli la première compétition d'athlétisme en France après sa reconstruction en [[1994]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Où se déroule depuis [[1999]] l'événement annuel "Les [[Stadistes]]", célébrant l'athlétisme français ? <!-- cm003 archivée 2026-11-23 -->

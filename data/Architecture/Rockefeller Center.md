@@ -26,6 +26,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Complexe emblématique de New York, le Rockefeller Center ouvre des questions sur l’architecture, la Grande Dépression, Radio City et les traditions américaines."
+revue_claude: 2026-12-27
 ---
 ![Image de Le Rockefeller Center](https://upload.wikimedia.org/wikipedia/commons/5/58/NYC_-_Rockfeller_Center_-_Atlas_Statue.JPG)
 
@@ -37,7 +38,7 @@ Quel complexe architectural de [[New York]], achevé en 1939, est célèbre pour
 
 Quel ensemble de bâtiments, comprenant le [[Radio City Music Hall]], a été nommé d'après un célèbre industriel américain et a été inscrit au [[Registre national des lieux historiques]] en 1987 ?
 
-Quel lieu emblématique de [[Manhattan]], conçu par l'architecte [[Raymond Hood]], héberge des fresques murales et sculptures réalisées par de grands artistes, marque un point central pour le début des travaux en 1931 durant la Grande Dépression ?
+Quel complexe de Manhattan, dont l'architecte principal fut Raymond Hood, a été bâti pendant la Grande Dépression à partir de 1930 ?
 
 ###### Description
 
@@ -46,3 +47,7 @@ Le [[Rockefeller Center]], un emblème de l'[[architecture]] new-yorkaise, a ét
 Fait étonnant: bien que le [[Rockefeller Center]] soit inscrit au [[registre national des lieux historiques]] depuis [[1987]], il est surtout connu pour son immense patinoire, inaugurée en [[1936]], qui pouvait à l'époque accueillir simultanément plus de 150 patineurs. 
 
 Le centre est devenu l'un des lieux incontournables de la grande métropole américaine, notamment célèbre pour son gigantesque sapin de Noël illuminé chaque année au mois de décembre.
+
+###### Archives questions
+
+Quel lieu emblématique de [[Manhattan]], conçu par l'architecte [[Raymond Hood]], héberge des fresques murales et sculptures réalisées par de grands artistes, marque un point central pour le début des travaux en 1931 durant la Grande Dépression ? <!-- cm003 remplacée 2026-11-23 -->

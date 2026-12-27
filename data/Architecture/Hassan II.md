@@ -28,6 +28,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "La mosquée Hassan II est un monument marocain très classique des quiz, grâce à Casablanca, à son minaret et à sa construction sur l’océan."
+revue_claude: 2026-12-27
 ---
 
 
