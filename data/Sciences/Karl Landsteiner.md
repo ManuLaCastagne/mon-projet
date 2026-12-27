@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La découverte des groupes sanguins fait de Landsteiner un repère régulièrement exploité en médecine, biologie et histoire des Nobel."
+revue_claude: 2026-12-27
 ---
 ![Image de Karl Landsteiner](https://upload.wikimedia.org/wikipedia/commons/a/aa/Karl_Landsteiner_%281868-1943%29%2C_bas-relief_%28bronze%29_in_the_Arkadenhof_of_the_University_of_Vienna-.jpg)
 
@@ -36,8 +37,6 @@ culture_g_justification: "La découverte des groupes sanguins fait de Landsteine
 Quel scientifique a découvert les groupes sanguins en [[1900]], révolutionnant le domaine des transfusions sanguines ?
 
 Quel lauréat du Prix Nobel de médecine en [[1930]] a identifié le facteur Rhésus dans le sang humain ?
-
-Quel membre de la National Academy of Sciences a été honoré pour ses travaux sur le système immunitaire, notamment les groupes sanguins [[ABO]] ? <!-- score: 3 -->
 
 ###### Description
 
@@ -48,3 +47,7 @@ En 1930, il a reçu le prix [[Nobel]] de physiologie ou médecine pour cette dé
 Un fait étonnant est qu'il a également contribué à la découverte du facteur Rh en collaboration avec [[Alexander S. Wiener]] en 1937, ce qui a encore enrichi sa contribution à l'immunohématologie. 
 
 Jusqu'à aujourd'hui, bien qu'une partie de ses travaux soit moins connue du grand public, son impact sur la sécurité des transfusions sanguines reste incontournable dans le monde entier.
+
+###### Archives questions
+
+Quel membre de la National Academy of Sciences a été honoré pour ses travaux sur le système immunitaire, notamment les groupes sanguins [[ABO]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

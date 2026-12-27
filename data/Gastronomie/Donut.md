@@ -4,6 +4,7 @@ tags:
   - États-Unis
 culture_g_score: 60
 culture_g_justification: "Pâtisserie populaire et immédiatement reconnaissable, utile pour des questions sur les États-Unis et la culture alimentaire."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

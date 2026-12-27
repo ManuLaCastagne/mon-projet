@@ -14,6 +14,7 @@ indice_5 :
   - Infection zoonotique
 indice_6 : 
   - Antibiotiques
+revue_claude: 2026-12-27
 ---
 
 ![Image de Yersinia](https://upload.wikimedia.org/wikipedia/commons/d/d0/Yersinia_pestis.jpg)

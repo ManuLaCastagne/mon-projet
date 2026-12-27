@@ -1,6 +1,7 @@
 ---
 culture_g_score: 48
 culture_g_justification: "Boisson quotidienne très familière, mais sa fréquence comme réponse précise de quiz reste limitée."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

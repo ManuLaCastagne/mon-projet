@@ -6,6 +6,7 @@ tags:
 date: 1933
 culture_g_score: 64
 culture_g_justification: "Matériau et marque très connus, susceptible d’apparaître dans des questions sur les plastiques, l’automobile, l’architecture et la guerre."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

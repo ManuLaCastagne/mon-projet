@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Psychanalyste important pour la psychologie de l’enfant, mais moins fréquent et moins connu que les grandes figures de la discipline."
+revue_claude: 2026-12-27
 ---
 ![Image de Donald Winnicott](https://upload.wikimedia.org/wikipedia/commons/6/6d/Donald_Woods_Winnicott.jpg)
 

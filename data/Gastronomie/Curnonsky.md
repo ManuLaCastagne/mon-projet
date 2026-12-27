@@ -9,6 +9,7 @@ tags:
 date: 1872
 culture_g_score: 44
 culture_g_justification: "Figure importante de l'histoire de la gastronomie française, mais peu fréquente hors des questions spécialisées."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

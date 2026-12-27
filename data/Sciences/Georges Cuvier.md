@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Naturaliste majeur pour la paléontologie, l’extinction et l’anatomie comparée, mais moins fréquent que Darwin dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Georges Cuvier](https://upload.wikimedia.org/wikipedia/commons/7/78/Georges_Cuvier_3.jpg)
 

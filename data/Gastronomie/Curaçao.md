@@ -4,6 +4,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Liqueur connue et liée à la géographie, aux agrumes et à la littérature, mais moins prioritaire que les grands alcools classiques."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

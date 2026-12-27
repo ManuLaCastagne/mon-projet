@@ -1,6 +1,7 @@
 ---
 culture_g_score: 20
 culture_g_justification: "Fromage régional très spécifique, dont la connaissance est rarement rentable hors des quiz consacrés aux spécialités françaises."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

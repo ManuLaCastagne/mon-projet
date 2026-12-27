@@ -28,14 +28,13 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure de la primatologie et de la protection des gorilles, fréquemment associée à Gorilles dans la brume et au braconnage."
+revue_claude: 2026-12-27
 ---
 ![Image de Dian Fossey](https://upload.wikimedia.org/wikipedia/commons/8/8c/Unterschrift_Dian_Fossey_amerikanische_Zoologin_und_Verhaltesforscherin.png)
 
 ###### Questions
 
 Quelle célèbre primatologue a écrit le livre "[[Gorilles dans la brume]]" en 1983 relatant ses études en [[Afrique]] ?
-
-Quelle scientifique a commencé à étudier les [[gorilles des montagnes]] en [[1960]] au [[Rwanda]] dans le cadre d'un programme de recherche à long terme sur ces animaux ?
 
 Quel est le nom de l'éthologue américaine assassinée en [[1985]], connue pour sa lutte contre le braconnage des gorilles ?
 
@@ -48,3 +47,7 @@ Elle a passé 18 ans, à partir de 1966, dans les montagnes des [[Virunga]] au R
 Fait étonnant, peu connu, elle est l'une des rares chercheurs à avoir réussi à obtenir la confiance d'un gorille sauvage au point de se faire "accepter" au sein d'un groupe, un exploit rarement reproduit depuis. 
 
 [[Dian Fossey]] a été tragiquement assassinée en 1985 dans sa cabane de recherche, un meurtre qui reste non résolu à ce jour.
+
+###### Archives questions
+
+Quelle scientifique a commencé à étudier les [[gorilles des montagnes]] en [[1960]] au [[Rwanda]] dans le cadre d'un programme de recherche à long terme sur ces animaux ? <!-- cm003 archivée 2026-11-23 -->

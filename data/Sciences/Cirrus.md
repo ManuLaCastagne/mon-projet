@@ -22,6 +22,7 @@ questions:
  - Nuage désigné en abrégé par les lettres C.i dans le lexique météorologique, je suis…
 culture_g_score: 64
 culture_g_justification: "Le cirrus est un type de nuage classique en météorologie, avec quelques prolongements en climatologie et en culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Cirrus](https://upload.wikimedia.org/wikipedia/commons/2/2e/CirrusField-color.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Le cirrus est un type de nuage classique en météorol
 Quel est le type de [[nuage]] le plus élevé dans l'atmosphère terrestre, souvent trouvé au-dessus de 6 000 mètres et composé de cristaux de glace?
 
 Quel type de [[nuage]], mentionné pour la première fois en 1803 par le météorologue [[Luke Howard]], est connu pour ses formations en forme de filaments délicats?
-
-Quel phénomène atmosphérique porte le même nom qu'une chanson de l'album ''[[Aja]]'' du groupe [[Steely Dan]] sorti en 1977?
 
 ###### Description
 
@@ -44,3 +43,5 @@ En 1978, une étude a révélé que les cirrus peuvent couvrir environ 30 % de l
 ###### Archives questions
 
 Quel mot latin signifiant "[[filament]]" désigne ce nuage...  <!-- fusion 2026-12-22 : reprise de « Cirrus », écartée à la main -->
+
+Quel phénomène atmosphérique porte le même nom qu'une chanson de l'album ''[[Aja]]'' du groupe [[Steely Dan]] sorti en 1977? <!-- cm003 archivée 2026-11-23 -->

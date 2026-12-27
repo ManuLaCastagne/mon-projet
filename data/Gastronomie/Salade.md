@@ -6,6 +6,7 @@ tags:
 date: 1414
 culture_g_score: 64
 culture_g_justification: "Terme alimentaire très courant pouvant concerner botanique, étymologie et gastronomie, mais rarement comme réponse précise."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Inventeur français intéressant pour l’histoire du gaz et des moteurs, mais rarement requis hors de questions spécialisées."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Philippe Lebon](https://upload.wikimedia.org/wikipedia/commons/6/6b/Philippe_Lebon.png)
@@ -38,8 +39,6 @@ Quel inventeur français a créé l'éclairage au gaz en 1799 en découvrant la 
 
 Quel ingénieur né en [[1767]] à [[Brachay]] est connu pour avoir obtenu un brevet pour un moteur à combustion interne utilisant du gaz d'éclairage ?  
 
-Quel pionnier de l'énergie gazière a développé en [[1801]] un modèle de moteur à véritable [[combustion]] pour lequel il reçut une mention lors d'une exposition à l'[[Institut de France]] ? <!-- score: 3 -->
-
 ###### Description
 
 [[Philippe Lebon]], né en [[1767]] à [[Brachay]], est un ingénieur et chimiste français connu pour avoir inventé le gaz d'éclairage. 
@@ -49,3 +48,7 @@ Un aspect étonnant de sa vie est qu'il a imaginé un projet de moteur à explos
 Il dépose en [[1799]] un brevet pour son dispositif qu'il appelle le "thermolampe", un système à la fois pour l'éclairage et le chauffage au gaz produit par distillation de bois.
 
 Malgré le potentiel révolutionnaire de ses idées, [[Philippe Lebon]] meurt de façon mystérieuse en [[1804]], dans des circonstances qui restent encore aujourd'hui inexpliquées.
+
+###### Archives questions
+
+Quel pionnier de l'énergie gazière a développé en [[1801]] un modèle de moteur à véritable [[combustion]] pour lequel il reçut une mention lors d'une exposition à l'[[Institut de France]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

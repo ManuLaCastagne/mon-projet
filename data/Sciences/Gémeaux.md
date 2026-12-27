@@ -22,12 +22,11 @@ questions:
  - Je dois mon nom à 2 étoiles brillantes, Castor et Pollux. Constellation dont l'abréviation est Gem, je suis…
 culture_g_score: 64
 culture_g_justification: "Référence connue de l’astrologie et de l’astronomie populaire, avec quelques passerelles culturelles mais une portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Gémeaux](https://upload.wikimedia.org/wikipedia/commons/f/fc/%C3%89velyne_Audet_%28Prix_g%C3%A9meaux_2016%29.jpg)
 
 ###### Questions
-
-Quel signe astrologique est associé à la constellation décrite pour la première fois par [[Ptolémée]] dans l'Almageste au IIe siècle avant notre ère ?
 
 Quel signe du zodiaque est lié au mois de juin et est souvent décrit comme étant régulé par la planète [[Mercure]] selon l'astrologie traditionnelle ?
 
@@ -42,3 +41,7 @@ Cette constellation est connue pour ses deux étoiles principales, [[Castor]] et
 Il est intéressant de noter que, le 10 août 1962, le télescope spatial [[Spitzer]] a mis en évidence la présence de nébuleuses riches en carbone dans la constellation des Gémeaux, un fait peu connu qui défie l'idée que ces amas contiennent principalement des gaz et des poussières. 
 
 En 1930, l'Union astronomique internationale a officiellement défini les frontières des Gémeaux, les rendant un point de repère céleste pour l'observation des pluies de météores, notamment les "géminides", qui atteignent leur pointe chaque année vers le 13 décembre.
+
+###### Archives questions
+
+Quel signe astrologique est associé à la constellation décrite pour la première fois par [[Ptolémée]] dans l'Almageste au IIe siècle avant notre ère ? <!-- cm003 archivée 2026-11-23 -->

@@ -24,12 +24,13 @@ nationalite:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Newton est une figure absolument incontournable reliant gravitation, optique, mathématiques, astronomie et naissance de la science moderne."
+revue_claude: 2026-12-27
 ---
 ![Image de Isaac Newton](https://upload.wikimedia.org/wikipedia/commons/f/fe/Sir_Isaac_Newton_bust_in_METU_Campus_Ankara_Turkey.jpg)
 
 ###### Questions
 
-En 1671, à quel physicien et astronome anglais, auteur de la théorie e la gravitation universelle, doit-on la réalisation du 1er télescope ?
+À quel savant anglais, auteur de la théorie de la gravitation universelle, doit-on le télescope à miroir présenté à la Royal Society en 1671 ?
 
 Lequel des scientifiques célèbre pour avoir co-développé le calcul infinitésimal en même temps que [[Gottfried Wilhelm Leibniz]] a réalisé des études sur la lumière et les couleurs ?
 
@@ -44,3 +45,7 @@ En 1666, alors qu'une épidémie de peste force la fermeture de l'université de
 Fait étonnant, [[Isaac Newton]], en plus d'être un immense scientifique, a été élu député au [[Parlement anglais]] en 1689, mais il n'y prononcera qu'une seule phrase, demandant à un huissier de fermer une fenêtre pour qu'il n'ait pas froid. 
 
 Il est également connu pour ses travaux sur la lumière et l'optique, et a publié en 1704 son célèbre livre "Opticks", qui expose ses théories sur la nature de la lumière et des couleurs.
+
+###### Archives questions
+
+En 1671, à quel physicien et astronome anglais, auteur de la théorie e la gravitation universelle, doit-on la réalisation du 1er télescope ? <!-- cm003 remplacée 2026-11-23 -->

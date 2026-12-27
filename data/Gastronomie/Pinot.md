@@ -4,6 +4,7 @@ tags:
   - Allemagne
 culture_g_score: 68
 culture_g_justification: "Cépage majeur permettant des liens avec plusieurs vins, régions et pays, malgré une technicité viticole réelle."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

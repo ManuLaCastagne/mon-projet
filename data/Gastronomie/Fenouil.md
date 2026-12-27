@@ -1,11 +1,12 @@
 ---
 culture_g_score: 64
 culture_g_justification: "Légume et plante aromatique bien connus, exploitables en botanique, cuisine et géographie méditerranéenne."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 
 
-[[Légume]] comptant les variétés zefa fino et de [[Florence (ville)]], je suis produit par une apiacée sauvage d'origine méditerranéenne.  [[Conservant]], lorsque je suis préparé en salade et émincé finement, mon parfum anisé, je suis souvent braisé pour accompagner les poissons.
+[[Légume]] comptant les variétés zefa fino et de [[Florence (ville)]], je suis produit par une apiacée sauvage d'origine méditerranéenne.  [[Conservant]], lorsque je suis préparé en salade et émincé finement, mon parfum anisé, je suis souvent braisé pour accompagner les [[Poissons|poissons]].
 
 
 ###### Description
