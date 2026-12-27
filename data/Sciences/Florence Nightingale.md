@@ -27,7 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure pionnière des soins infirmiers, de la statistique et de la santé publique, offrant plusieurs repères historiques rentables."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 
 

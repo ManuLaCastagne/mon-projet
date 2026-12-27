@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Physicien français majeur, identifiable par la dualité onde-particule, le prix Nobel et les fondements de la mécanique quantique."
+revue_claude: 2026-12-27
 ---
 ![Image de Louis de Broglie](https://upload.wikimedia.org/wikipedia/commons/8/89/Solvay_conference_1927_Version2.jpg)
 

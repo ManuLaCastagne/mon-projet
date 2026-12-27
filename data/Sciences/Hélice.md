@@ -7,6 +7,7 @@ tags:
 date: 1753
 culture_g_score: 63
 culture_g_justification: "L’hélice relie navigation, aéronautique, mécanique et énergie, mais les questions portent plus souvent sur ses applications que sur le terme seul."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 
