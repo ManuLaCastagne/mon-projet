@@ -28,7 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Cinéaste américain important et associé à Boogie Nights, There Will Be Blood et Radiohead, mais encore relativement spécialisé pour les quiz généralistes."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 actualite: 2026
 ---
 ![Image de Paul Thomas Anderson](https://upload.wikimedia.org/wikipedia/commons/d/d2/Paul_Thomas_Anderson_2022_%282%29_%28cropped%29.jpg)

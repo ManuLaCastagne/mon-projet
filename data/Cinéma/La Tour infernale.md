@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film catastrophe emblématique des années 1970, utile pour le cinéma populaire, ses acteurs et l’histoire du genre, sans être incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de La Tour infernale](https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Towering_Inferno_trailer%2C_the_tower.jpg)
 

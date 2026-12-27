@@ -29,12 +29,11 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Josée Dayan est connue pour des adaptations télévisées et Capitaine Marleau, avec une fréquence correcte dans les quiz francophones mais une portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Josée Dayan](https://upload.wikimedia.org/wikipedia/commons/e/ef/Nicole_Garcia%2C_Jeanne_Moreau%2C_Cyrille_Thouvenin_et_Jos%C3%A9e_Dayan_sur_le_tournage_des_%22Parents_Terribles%22_%282003%29.jpg)
 
 ###### Questions
-
-Quelle réalisatrice française né en 1943 fut l'une des pionnières de la télévision locale ?
 
 Qui a mis en scène [[Jeanne Moreau]] dans le rôle de [[Marguerite Duras]] dans "Cet amour-là" ?
 
@@ -47,3 +46,7 @@ Quelle réalisatrice pour la télé, a réalisé "Le Comte de Monte-Cristo", "Le
 En 1998, elle a dirigé "Le Comte de Monte-Cristo", une autre adaptation remarquée, avec [[Gérard Depardieu]] et [[Ornella Muti]]. 
 
 [[Josée Dayan]] a collaboré à plusieurs reprises avec l'auteur [[Dan Franck]], élargissant ainsi son répertoire à travers des œuvres comme "[[Les Rois maudits]]" diffusée en 2005.
+
+###### Archives questions
+
+Quelle réalisatrice française né en 1943 fut l'une des pionnières de la télévision locale ? <!-- cm003 archivée 2026-11-23 -->

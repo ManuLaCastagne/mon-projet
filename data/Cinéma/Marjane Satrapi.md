@@ -31,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure identifiable grâce à Persepolis, offrant des liens utiles entre cinéma, bande dessinée et Iran."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-27
 actualite: 2026
 ---
 ![Image de Marjane Satrapi](https://upload.wikimedia.org/wikipedia/commons/3/3f/Marjane_Satrapi_Cannes_2008%28Cropped%29.jpg)
@@ -44,7 +44,7 @@ Quelle autrice adapte en 2011 avec [[Vincent Paronnaud]] sa bande dessinée « [
 
 Quelle autrice de bande dessinée réalise en 2014 « [[The Voices]] », film qui n'adapte pas une de ses œuvres ?
 
-Quelle autrice de « [[Persepolis]] », qui avait refusé la Légion d'honneur en 2025, meurt à Paris le 4 juin 2026, à 56 ans ? <!-- cm063 actualité 2026-12-23 -->
+Quelle autrice de « [[Persepolis]] », qui avait refusé la [[Légion d'honneur]] en 2025, meurt à Paris le 4 juin 2026, à 56 ans ? <!-- cm063 actualité 2026-12-23 -->
 
 ###### Description
 
