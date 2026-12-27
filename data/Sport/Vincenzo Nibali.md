@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand cycliste italien associé aux trois Grands Tours, régulièrement cité mais moins incontournable que les figures historiques du cyclisme."
+revue_claude: 2026-12-27
 ---
 ![Image de Vincenzo Nibali](https://upload.wikimedia.org/wikipedia/commons/0/05/Vincenzo_Nibali_2011.jpg)
 
@@ -34,7 +35,7 @@ Quel cycliste [[italien]] est surnommé "le [[Requin]] de [[Messine]]" et a remp
 
 Qui est le coureur qui a réalisé la performance de remporter à la fois le [[Giro d'Italia]] en [[2013]] et la [[Vuelta a España]] en [[2010]] ?
 
-Quel est le nom du cycliste qui fait partie des rares à avoir gagné les trois [[Grands Tours]] ([[Tour de France]], [[Giro d'Italia]], [[Vuelta a España]]) au cours de sa carrière ?
+Quel coureur italien compte quatre victoires en grands tours, dont le [[Tour de France]] 2014 ?
 
 ###### Description
 
@@ -45,3 +46,7 @@ Connu pour ses compétences exceptionnelles en descente, il a remporté la [[Tou
 Un fait étonnant concernant [[Vincenzo Nibali]] est qu'il est surnommé « Le Requin de Messine » en raison de son agressivité en course et de ses fins de course acérées qui lui ont permis de réaliser des exploits spectaculaires.
 
 Il est également l'un des seuls cyclistes, avec les légendes [[Eddy Merckx]] et [[Bernard Hinault]], à avoir remporté au moins deux fois deux des trois Grands Tours, consolidant ainsi sa place parmi les géants du cyclisme.
+
+###### Archives questions
+
+Quel est le nom du cycliste qui fait partie des rares à avoir gagné les trois [[Grands Tours]] ([[Tour de France]], [[Giro d'Italia]], [[Vuelta a España]]) au cours de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue du rugby français également liée à la politique, mais dont la fréquence reste principalement nationale et sportive."
+revue_claude: 2026-12-27
 ---
 ![Image de Bernard Laporte](https://upload.wikimedia.org/wikipedia/commons/6/63/Jubil%C3%A9_Chabal-Nallet_-_20150604_-_Bernard_Laporte.jpg)
 
