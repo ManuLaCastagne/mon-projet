@@ -7,7 +7,9 @@ tags:
 debut: 1948
 fin: 
 indice_1 : 
-  - présentateur de l'émission Un livre
+  - "Prix Richelieu 2009"
+indice_1_archive_cm102:
+  - "présentateur de l'émission Un livre"
 indice_2 : 
   - un jour
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - début en 1991
 indice_6 : 
-  - chronique quotidienne d'une minute trente
+  - "Un livre, un jour"
+indice_6_archive_cm102:
+  - "chronique quotidienne d'une minute trente"
 questions:
  - De 1991 à 2018, quel écrivain et journaliste a présenté le court magazine littéraire "Un Livre, un jour" sur FR3 puis France 3?
 nationalite:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Animateur littéraire reconnu en France, mais sa présence dans les quiz reste limitée à quelques émissions et repères médiatiques."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Olivier Barrot](https://upload.wikimedia.org/wikipedia/commons/e/ec/Judith_Magre_et_Olivier_Barrot_2025.jpg)
 

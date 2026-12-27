@@ -12,7 +12,9 @@ debut: 1928
 debut_archive_cm034: "2023"
 fin: 1982
 indice_1 : 
-  - métaphysique
+  - "Prix Hugo 1963"
+indice_1_archive_cm102:
+  - "métaphysique"
 indice_2 : 
   - critique sociale
 indice_3 : 
@@ -22,7 +24,9 @@ indice_4 :
 indice_5 : 
   - réalité altérée
 indice_6 : 
-  - vision du futur
+  - "Adapté au cinéma dans Blade Runner"
+indice_6_archive_cm102:
+  - "vision du futur"
 questions:
  - En 1969, quel écrivain américain est l'auteur du roman "Ubik"?
 nationalite:
@@ -32,7 +36,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-27
 ---
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/a/ac/1961_Philipp_SCHWARTZ_%26_dr_WOLFE.png -->
 

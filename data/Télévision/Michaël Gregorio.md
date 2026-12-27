@@ -8,7 +8,9 @@ fin:
 indice_1 : 
   - humoriste et imitateur vocal français
 indice_2 : 
-  - captation télévisée d’un spectacle scénique
+  - "Graines de star sur M6 (2001)"
+indice_2_archive_cm102:
+  - "captation télévisée d’un spectacle scénique"
 indice_3 : 
   - répertoire de chanteurs internationaux
 indice_4 : 
@@ -16,8 +18,10 @@ indice_4 :
 indice_5 : 
   - diffusion sur France 2
 indice_6 : 
-  - accompagnement par un orchestre en direct
-revue_claude: 2026-12-23
+  - "Révélé par Laurent Ruquier"
+indice_6_archive_cm102:
+  - "accompagnement par un orchestre en direct"
+revue_claude: 2026-12-27
 nationalite:
   - "France"
 metier:

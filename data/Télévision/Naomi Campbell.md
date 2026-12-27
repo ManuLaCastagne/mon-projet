@@ -7,7 +7,9 @@ tags:
 debut: 1970
 fin: 
 indice_1 : 
-  - Top model britannique célèbre des années 90
+  - "Née à Streatham"
+indice_1_archive_cm102:
+  - "Top model britannique célèbre des années 90"
 indice_2 : 
   - a participé en tant que juge dans l'émission The Face
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - a été invitée dans The Fresh Prince of Bel-Air
 indice_6 : 
-  - connue pour ses nombreuses apparitions à la télévision et dans les médias
+  - "Une de Vogue Paris en 1988"
+indice_6_archive_cm102:
+  - "connue pour ses nombreuses apparitions à la télévision et dans les médias"
 questions:
  - Je deviens à la fin des années 80 l'un des top-modèles les plus renommés. 1er modèle noir ayant fait la couverture du "Time" et du "Vogue" français...
 nationalite:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 75
 culture_g_justification: "Supermodèle mondialement célèbre, utile en mode, culture populaire et télévision, mais ses apparitions télévisuelles précises sont moins récurrentes."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Naomi Campbell](https://upload.wikimedia.org/wikipedia/commons/e/ef/Naomi_Campbell_Cannes_2017.jpg)
 

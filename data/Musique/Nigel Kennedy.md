@@ -9,7 +9,9 @@ date:
 debut: 1956
 fin: 
 indice_1 : 
-  - violoniste britannique
+  - "Juilliard School avec Dorothy DeLay"
+indice_1_archive_cm102:
+  - "violoniste britannique"
 indice_2 : 
   - interprétation iconoclaste de Vivaldi
 indice_3 : 
@@ -17,7 +19,9 @@ indice_3 :
 indice_4 : 
   - album The Four Seasons
 indice_5 : 
-  - esprit rebelle
+  - "Record Guinness des ventes classiques"
+indice_5_archive_cm102:
+  - "esprit rebelle"
 indice_6 : 
   - académie de musique Menuhin
 questions:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Violoniste classique populaire grâce à Vivaldi, mais personnalité assez spécialisée et peu transversale."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Nigel Kennedy](https://upload.wikimedia.org/wikipedia/commons/2/2e/Nigel_Kennedy_%283%29.jpg)
 

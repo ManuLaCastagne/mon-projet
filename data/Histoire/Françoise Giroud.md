@@ -7,13 +7,17 @@ tags:
 debut: 1916
 fin: 2003
 indice_1:
-  - journaliste française
+  - "Roman Le Bon Plaisir (1983)"
+indice_1_archive_cm102:
+  - "journaliste française"
 indice_2:
   - cofondatrice de L'Express
 indice_3:
   - ministre de la Condition féminine
 indice_4:
-  - engagée pour les droits des femmes
+  - "Directrice de la rédaction de Elle"
+indice_4_archive_cm102:
+  - "engagée pour les droits des femmes"
 indice_5:
   - écrivain prolifique
 indice_6:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste et femme politique notable, utile pour l’histoire des médias et de la condition féminine mais peu incontournable."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
 ![Image de Françoise Giroud](https://upload.wikimedia.org/wikipedia/commons/4/4b/FrancoiseGiroud-Milan-1974.png)
 

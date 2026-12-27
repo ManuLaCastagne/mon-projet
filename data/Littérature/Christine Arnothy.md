@@ -9,13 +9,17 @@ date:
 debut: 1930
 fin: 2015
 indice_1 : 
-  - Christine Arnothy est une écrivaine d'origine hongroise
+  - "Prix des Quatre-Jurys 1966"
+indice_1_archive_cm102:
+  - "Christine Arnothy est une écrivaine d'origine hongroise"
 indice_2 : 
   - Ses mémoires de la Seconde Guerre mondiale
 indice_3 : 
   - J'ai quinze ans et je ne veux pas mourir
 indice_4 : 
-  - Ses livres sont traduits dans de nombreuses langues
+  - "Toutes les chances plus une"
+indice_4_archive_cm102:
+  - "Ses livres sont traduits dans de nombreuses langues"
 indice_5 : 
   - Plusieurs de ses œuvres ont été adaptées à l'écran
 indice_6 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Autrice franco-hongroise liée à un récit autobiographique de guerre connu, mais désormais peu fréquente dans les quiz généralistes."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Christine Arnothy](https://upload.wikimedia.org/wikipedia/commons/1/16/Christine_Arnothy01.JPG)
 

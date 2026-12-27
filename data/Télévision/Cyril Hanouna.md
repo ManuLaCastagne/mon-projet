@@ -10,13 +10,17 @@ annee: 1974
 indice_1 : 
   - Présentateur emblématique de Touche pas à mon poste
 indice_2 : 
-  - animateur souvent au centre de polémiques
+  - "Pliés en 4 sur France 4"
+indice_2_archive_cm102:
+  - "animateur souvent au centre de polémiques"
 indice_3 : 
   - surnommé Baba par ses fans
 indice_4 : 
   - organise des marathons télévisés sur C8
 indice_5 : 
-  - lance des défis souvent farfelus
+  - "Nouvelle Star sur D8"
+indice_5_archive_cm102:
+  - "lance des défis souvent farfelus"
 indice_6 : 
   - a popularisé le darkas
 nationalite:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animateur très médiatisé associé à une émission quotidienne majeure, avec de nombreuses entrées par la télévision et la polémique médiatique."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cyril Hanouna](https://upload.wikimedia.org/wikipedia/commons/b/b0/Cyril_Hanouna_2010.jpg)

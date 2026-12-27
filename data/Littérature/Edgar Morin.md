@@ -9,7 +9,9 @@ date:
 debut: 1921
 fin: 2026
 indice_1 : 
-  - sociologue et philosophe français
+  - "Enquête à Plozévet (1965)"
+indice_1_archive_cm102:
+  - "sociologue et philosophe français"
 indice_2 : 
   - interdisciplinarité
 indice_3 : 
@@ -17,7 +19,9 @@ indice_3 :
 indice_4 : 
   - cinéma et musique
 indice_5 : 
-  - Edgar Nahoum
+  - "La Méthode, en six volumes"
+indice_5_archive_cm102:
+  - "Edgar Nahoum"
 indice_6 : 
   - influence sur les arts
 questions:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Intellectuel français majeur, rentable pour des questions sur la sociologie, la philosophie, la Résistance et la pensée de la complexité."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 actualite: 2026
 ---
 ![Image de Edgar Morin](https://upload.wikimedia.org/wikipedia/commons/c/cf/Edgar_Morin_LslaP_1549751.jpg)

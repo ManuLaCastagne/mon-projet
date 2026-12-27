@@ -7,7 +7,9 @@ tags:
 debut: 1967
 fin: 1991
 indice_1 : 
-  - émission télévisée française
+  - "Générique signé Morton Gould"
+indice_1_archive_cm102:
+  - "émission télévisée française"
 indice_2 : 
   - débats en direct
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - diffusée sur Antenne 2
 indice_5 : 
-  - dossiers thématiques
+  - "Présenté par Alain Jérôme"
+indice_5_archive_cm102:
+  - "dossiers thématiques"
 indice_6 : 
   - service public français
 pays:
@@ -23,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande émission française associée à l'histoire de la télévision et aux débats de société, avec plusieurs animateurs et thèmes mémorables."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Les Dossiers de l'écran](https://upload.wikimedia.org/wikipedia/commons/5/53/Leroux_-_Rouletabille_chez_les_boh%C3%A9miens%2C_paru_dans_Le_Matin%2C_1922.djvu)
 

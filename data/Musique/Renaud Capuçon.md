@@ -13,9 +13,13 @@ indice_1:
 indice_2:
   - né en 1976 à Chambéry
 indice_3:
-  - frère de Gautier Capuçon
+  - "Guarneri Vicomte de Panette"
+indice_3_archive_cm102:
+  - "frère de Gautier Capuçon"
 indice_4:
-  - a joué avec l'Orchestre philharmonique de Berlin
+  - "Orchestre de chambre de Lausanne"
+indice_4_archive_cm102:
+  - "a joué avec l'Orchestre philharmonique de Berlin"
 indice_5:
   - directeur artistique du Festival de Pâques d'Aix-en-Provence
 indice_6:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Violoniste français médiatique et reconnu, mais encore relativement spécialisé malgré ses liens avec l'opéra, les orchestres et la vie culturelle."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 ---
 ![Image de Renaud Capuçon](https://upload.wikimedia.org/wikipedia/commons/f/f1/Renaud_Capu%C3%A7on_2013.jpg)
 

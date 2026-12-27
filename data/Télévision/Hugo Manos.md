@@ -12,13 +12,17 @@ indice_1 :
 indice_2 : 
   - compagnon de Laurent Ruquier
 indice_3 : 
-  - coach sportif
+  - "Parrain des Vacances des anges 2"
+indice_3_archive_cm102:
+  - "coach sportif"
 indice_4 : 
   - influenceur sur les réseaux sociaux
 indice_5 : 
   - français d'origine grecque
 indice_6 : 
-  - relation avec les médias
+  - "Vainqueur des Traîtres sur M6"
+indice_6_archive_cm102:
+  - "relation avec les médias"
 nationalite:
   - "France"
 metier:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Chroniqueur et influenceur récent principalement connu d'un public de téléréalité, avec une faible rentabilité en culture générale."
-revue_claude: 2026-12-23
+revue_claude: 2026-12-27
 ---
 ![Image de Hugo Manos]()
 

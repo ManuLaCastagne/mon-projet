@@ -11,13 +11,17 @@ fin: 2000
 indice_1 : 
   - romans à l'eau de rose
 indice_2 : 
-  - auteure britannique prolifique
+  - "Premier roman Jigsaw en 1923"
+indice_2_archive_cm102:
+  - "auteure britannique prolifique"
 indice_3 : 
   - romances historiques
 indice_4 : 
   - amours passionnées
 indice_5 : 
-  - châteaux et manoirs
+  - "Grand-mère par alliance de Lady Di"
+indice_5_archive_cm102:
+  - "châteaux et manoirs"
 indice_6 : 
   - plus de 700 livres publiés
 questions:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Auteure très prolifique et connue dans le roman sentimental, mais sa portée culturelle et sa fréquence quiz restent limitées."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Barbara Cartland](https://upload.wikimedia.org/wikipedia/commons/e/ee/Dame_Barbara_Cartland_Allan_Warren.jpg)
 

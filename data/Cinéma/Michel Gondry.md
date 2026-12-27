@@ -11,7 +11,9 @@ fin:
 indice_1 : 
   - C'est lui qui a réalisé le film 'Eternal Sunshine of the Spotless Mind'
 indice_2 : 
-  - Il a un style visuel très distinctif et inventif
+  - "Batteur du groupe Oui Oui"
+indice_2_archive_cm102:
+  - "Il a un style visuel très distinctif et inventif"
 indice_3 : 
   - Il a beaucoup travaillé avec le scénariste Charlie Kaufman
 indice_4 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - Il a aussi réalisé de nombreux clips pour des artistes comme Björk
 indice_6 : 
-  - Son prénom est Michel et son nom de famille commence par 'G'
+  - "L'Écume des jours avec Audrey Tautou"
+indice_6_archive_cm102:
+  - "Son prénom est Michel et son nom de famille commence par 'G'"
 questions:
  - En 2006, à quel cinéaste français, ayant réalisé de nombreux clips, doit-on le film "La Science des rêves" avec Gael...
 nationalite:
@@ -30,6 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur au style singulier, questionnable par ses films, ses clips, Björk et ses collaborations internationales."
+revue_claude: 2026-12-27
 ---
 ![Image de Michel Gondry](https://upload.wikimedia.org/wikipedia/commons/4/48/Michel_Gondry_Deauville_2012.jpg)
 

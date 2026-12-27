@@ -9,13 +9,17 @@ date:
 debut: 1974
 fin: 
 indice_1:
-  - Opéra Puccino
+  - "Lipopette Bar chez Blue Note"
+indice_1_archive_cm102:
+  - "Opéra Puccino"
 indice_2:
   - surnommé Black Jacques Brel
 indice_3:
   - collaborateur de Kery James
 indice_4:
-  - flow poétique
+  - "Titre Mama Lova (1998)"
+indice_4_archive_cm102:
+  - "flow poétique"
 indice_5:
   - album L'arme de paix
 indice_6:
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Rappeur français reconnu pour son écriture, ses albums, le collectif Time Bomb et ses liens avec la littérature et le cinéma."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-27
 ---
 ![Image de Oxmo Puccino](https://upload.wikimedia.org/wikipedia/commons/2/25/Oxmo_Puccino_portrait.jpg)
 

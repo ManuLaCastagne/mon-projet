@@ -11,13 +11,17 @@ fin:
 indice_1 : 
   - Oscar du meilleur acteur à trois reprises
 indice_2 : 
-  - acteur célèbre pour sa méthode d'acteur intense
+  - "My Beautiful Laundrette"
+indice_2_archive_cm102:
+  - "acteur célèbre pour sa méthode d'acteur intense"
 indice_3 : 
   - interprète principal dans Lincoln
 indice_4 : 
   - film There Will Be Blood
 indice_5 : 
-  - collaborateur fréquent de Paul Thomas Anderson
+  - "Hawkeye dans Le Dernier des Mohicans"
+indice_5_archive_cm102:
+  - "collaborateur fréquent de Paul Thomas Anderson"
 indice_6 : 
   - film My Left Foot
 questions:
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur réputé pour ses rôles dans trois films oscarisés et pour sa préparation extrême, avec de nombreux repères mémorables."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-27
 ---
 ![Image de Daniel Day-Lewis](https://upload.wikimedia.org/wikipedia/commons/e/e0/Daniel_Day-Lewis%2C_Jaguar%2C_Mille_Miglia_2013_cropped.jpg)
 

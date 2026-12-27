@@ -7,13 +7,17 @@ tags:
 annee: 1832
 deces: 1885
 indice_1:
-  - auteur du XIXe siècle
+  - "Fonde l'hebdomadaire La Rue"
+indice_1_archive_cm102:
+  - "auteur du XIXe siècle"
 indice_2:
   - journaliste et pamphlétaire
 indice_3:
   - figure de la Commune de Paris
 indice_4:
-  - écrivain de la trilogie autobiographique Jacques Vingtras
+  - "L'Enfant, Le Bachelier, L'Insurgé"
+indice_4_archive_cm102:
+  - "écrivain de la trilogie autobiographique Jacques Vingtras"
 indice_5:
   - fondateur du journal Le Cri du Peuple
 indice_6:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Jules Vallès permet de relier littérature, journalisme et Commune de Paris, mais reste une figure secondaire face aux grands écrivains français."
-revue_claude: 2026-12-25
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jules Vallès](https://upload.wikimedia.org/wikipedia/commons/4/4d/Jules_Vall%C3%A8s_%282%29.jpg)

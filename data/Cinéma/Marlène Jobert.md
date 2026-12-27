@@ -9,13 +9,17 @@ date:
 debut: 1940
 fin: 
 indice_1 : 
-  - actrice française
+  - "Nous ne vieillirons pas ensemble"
+indice_1_archive_cm102:
+  - "actrice française"
 indice_2 : 
   - mère d'Eva Green
 indice_3 : 
   - carrière dans les années 60-70
 indice_4 : 
-  - rôles dans des films de Jean-Luc Godard
+  - "Le Passager de la pluie"
+indice_4_archive_cm102:
+  - "rôles dans des films de Jean-Luc Godard"
 indice_5 : 
   - auteure de livres pour enfants
 indice_6 : 
@@ -29,7 +33,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française populaire, surtout utile par quelques films, sa carrière d’autrice et sa famille artistique."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
 ![Image de Marlène Jobert](https://upload.wikimedia.org/wikipedia/commons/b/bb/MarleneJobert-Italie-1978.png)
 

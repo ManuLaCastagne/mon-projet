@@ -9,7 +9,9 @@ date:
 debut: 1952
 fin: 
 indice_1:
-  - Chanteur français
+  - "Ancien coiffeur rue Thubaneau"
+indice_1_archive_cm102:
+  - "Chanteur français"
 indice_2:
   - auteur-compositeur-interprète
 indice_3:
@@ -19,7 +21,9 @@ indice_4:
 indice_5:
   - chansons sombres et engagées
 indice_6:
-  - collabore avec Serge Gainsbourg
+  - "Crime passionnel, musique de Piazzolla"
+indice_6_archive_cm102:
+  - "collabore avec Serge Gainsbourg"
 nationalite:
   - "France"
 metier:
@@ -27,6 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chanteur à textes reconnu dans un cercle spécialisé, mais très peu présent dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean Guidoni](https://upload.wikimedia.org/wikipedia/commons/8/89/Michel_Guidoni_et_la_troupe_des_2_%C3%A2nes.jpeg)
 

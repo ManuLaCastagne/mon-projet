@@ -7,9 +7,13 @@ tags:
 debut: 1987
 fin: 2012
 indice_1 : 
-  - jeu télévisé
+  - "Épreuve de Pentathlon sur La Cinq"
+indice_1_archive_cm102:
+  - "jeu télévisé"
 indice_2 : 
-  - roue tournante
+  - "Premier animateur : Michel Robbe"
+indice_2_archive_cm102:
+  - "roue tournante"
 indice_3 : 
   - lettres cachées
 indice_4 : 
@@ -22,7 +26,7 @@ questions:
  - Jeu télévisé lancé en France le 5 janvier 1987, ma diffusion précédait alors celle de la série américaine "Santa Barbara".
 culture_g_score: 64
 culture_g_justification: "Jeu télévisé français très connu, mais ses apparitions en quiz restent surtout liées à son concept et à ses animateurs."
-revue_claude: 2026-12-05
+revue_claude: 2026-12-27
 ---
 ![Image de La Roue de la fortune](https://upload.wikimedia.org/wikipedia/commons/f/f0/MANNapoli_109982_roue_de_la_fortune_memento_mori.jpg)
 

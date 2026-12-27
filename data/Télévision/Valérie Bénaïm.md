@@ -12,11 +12,15 @@ indice_1 :
 indice_2 : 
   - ancienne chroniqueuse de Touche Pas à Mon Poste
 indice_3 : 
-  - a travaillé sur TF1 et M6
+  - "Célébrités avec Stéphane Bern"
+indice_3_archive_cm102:
+  - "a travaillé sur TF1 et M6"
 indice_4 : 
   - auteure de plusieurs livres
 indice_5 : 
-  - a co-présenté La méthode Cauet
+  - "Les Pieds dans le plat"
+indice_5_archive_cm102:
+  - "a co-présenté La méthode Cauet"
 indice_6 : 
   - spécialisée dans le divertissement
 nationalite:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Personnalité médiatique connue du public français, surtout pertinente pour des questions spécialisées sur les émissions de télévision récentes."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Valérie Bénaïm]()
 

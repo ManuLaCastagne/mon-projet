@@ -7,7 +7,9 @@ tags:
 debut: 1892
 fin: 1937
 indice_1 : 
-  - journaliste français
+  - "Cofonde l'ARAC avec Barbusse"
+indice_1_archive_cm102:
+  - "journaliste français"
 indice_2 : 
   - député communiste
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - opposant au fascisme
 indice_6 : 
-  - étudiant à l'École Normale Supérieure
+  - "Maire de Villejuif (1929-1937)"
+indice_6_archive_cm102:
+  - "étudiant à l'École Normale Supérieure"
 questions:
  - En 1928, quel député communiste devient rédacteur en chef du journal "L'Humanité"?
 nationalite:
@@ -28,6 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Personnalité de la gauche communiste française relativement spécialisée, malgré ses liens avec L’Humanité et l’histoire politique."
+revue_claude: 2026-12-27
 ---
 ![Image de Paul Vaillant-Couturier](https://upload.wikimedia.org/wikipedia/commons/3/3f/Paul_Vaillant-Couturier_1921.jpg)
 

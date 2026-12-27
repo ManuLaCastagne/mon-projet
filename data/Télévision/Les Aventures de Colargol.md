@@ -7,7 +7,9 @@ tags:
 debut: 1967
 fin: 1974
 indice_1:
-  - ours en peluche animé
+  - "Réalisateur Tadeusz Wilkosz"
+indice_1_archive_cm102:
+  - "ours en peluche animé"
 indice_2:
   - série des années 70
 indice_3:
@@ -15,7 +17,9 @@ indice_3:
 indice_4:
   - production franco-polonaise
 indice_5:
-  - marionnette sur un plateau
+  - "Créé par Albert Barillé"
+indice_5_archive_cm102:
+  - "marionnette sur un plateau"
 indice_6:
   - voyage à travers le monde
 pays:
@@ -24,7 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnage enfantin ancien et identifiable, utile pour des questions sur l’animation, les marionnettes, Albert Barillé et la chanson."
-revue_claude: 2026-12-05
+revue_claude: 2026-12-27
 ---
 ![Image de Les Aventures de Colargol](https://upload.wikimedia.org/wikipedia/commons/6/65/Colargol_with_company.JPG)
 

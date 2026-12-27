@@ -9,9 +9,13 @@ date:
 debut: 1953
 fin: 
 indice_1 : 
-  - roman de Claude Simon
+  - "Prix Fénéon 1954"
+indice_1_archive_cm102:
+  - "roman de Claude Simon"
 indice_2 : 
-  - prix Nobel de littérature
+  - "Enquêteur nommé Wallas"
+indice_2_archive_cm102:
+  - "prix Nobel de littérature"
 indice_3 : 
   - inspiration d'Alain Robbe-Grillet
 indice_4 : 
@@ -29,7 +33,7 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman fondateur du Nouveau Roman intéressant pour Robbe-Grillet et ses procédés narratifs, mais relativement spécialisé."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-27
 ---
 ![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/6/6a/Alain_Robbe-Grillet.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg -->

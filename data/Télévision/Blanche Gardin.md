@@ -9,13 +9,17 @@ fin:
 indice_1:
   - humoriste française
 indice_2:
-  - créatrice de spectacles
+  - "Hélène dans WorkinGirls"
+indice_2_archive_cm102:
+  - "créatrice de spectacles"
 indice_3:
   - stand-up
 indice_4:
   - participations à Jamel Comedy Club
 indice_5:
-  - humoriste noire
+  - "Molière pour Je parle toute seule"
+indice_5_archive_cm102:
+  - "humoriste noire"
 indice_6:
   - réflexions sociales
 nationalite:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Humoriste contemporaine très identifiable par ses spectacles, son humour noir, ses récompenses et ses rôles télévisés."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 
 ![Image de Blanche Gardin](https://upload.wikimedia.org/wikipedia/commons/9/96/Blanche_Gardin.jpg)

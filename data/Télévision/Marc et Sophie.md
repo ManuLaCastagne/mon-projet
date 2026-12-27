@@ -7,9 +7,13 @@ tags:
 debut: 1987
 fin: 1991
 indice_1 : 
-  - série télévisée française
+  - "Ginette Garcin joue la Mamma"
+indice_1_archive_cm102:
+  - "série télévisée française"
 indice_2 : 
-  - années 1980
+  - "Lancée dans la lignée de Maguy"
+indice_2_archive_cm102:
+  - "années 1980"
 indice_3 : 
   - couple de vétérinaire et médecin
 indice_4 : 
@@ -25,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Série familiale française connue des téléspectateurs de l'époque, mais rarement prioritaire en dehors de l'histoire des sitcoms françaises."
-revue_claude: 2026-12-05
+revue_claude: 2026-12-27
 ---
 ![Image de Marc et Sophie](https://upload.wikimedia.org/wikipedia/commons/9/98/Jean-Marc_Nattier%2C_Madame_Sophie_de_France_%281748%29_-_01.jpg)
 

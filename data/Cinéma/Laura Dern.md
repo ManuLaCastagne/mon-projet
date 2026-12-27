@@ -6,13 +6,17 @@ tags:
 debut: 1967
 fin: 
 indice_1 : 
-  - île préhistorique
+  - "Sailor et Lula de David Lynch"
+indice_1_archive_cm102:
+  - "île préhistorique"
 indice_2 : 
   - dinosaure emblématique
 indice_3 : 
   - parc à thème
 indice_4 : 
-  - scientifique sceptique
+  - "Oscar 2020 pour Marriage Story"
+indice_4_archive_cm102:
+  - "scientifique sceptique"
 indice_5 : 
   - réalisateur Spielberg
 indice_6 : 
@@ -24,7 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice reconnaissable grâce à Jurassic Park, Lynch et Marriage Story, offrant de nombreux indices de filmographie et de récompenses."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-27
 ---
 ![Image de Laura Dern](https://upload.wikimedia.org/wikipedia/commons/6/6f/Laura_Dern_Cannes_2013.jpg)
 

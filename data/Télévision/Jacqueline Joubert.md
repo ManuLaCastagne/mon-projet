@@ -9,7 +9,9 @@ fin: 2005
 indice_1 : 
   - première femme speakerine à la télévision française
 indice_2 : 
-  - animatrice de l'émission jeunesse Le Club Dorothée
+  - "Découvre Dorothée pour Récré A2"
+indice_2_archive_cm102:
+  - "animatrice de l'émission jeunesse Le Club Dorothée"
 indice_3 : 
   - une des premières femmes productrices de télévision
 indice_4 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - mère de l'animateur Antoine de Caunes
 indice_6 : 
-  - a reçu le 7 d'or pour la meilleure productrice de l'année en 1986
+  - "Présente l'Eurovision depuis Cannes"
+indice_6_archive_cm102:
+  - "a reçu le 7 d'or pour la meilleure productrice de l'année en 1986"
 questions:
  - Le 25 mai 1949, quelle comédienne de formation, future épouse de Georges de Caunes, fait ses débuts de speakerine à la télévision?
 nationalite:
@@ -28,6 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Pionnière de la télévision française, elle peut être citée dans quelques questions historiques sur l'audiovisuel, sans être une figure majeure du grand public."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacqueline Joubert](https://upload.wikimedia.org/wikipedia/commons/b/b7/JacquelineJoubert-1954-Harcourt.png)
 

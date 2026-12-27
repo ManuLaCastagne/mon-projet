@@ -9,13 +9,17 @@ fin:
 indice_1 : 
   - humoriste belge
 indice_2 : 
-  - chroniqueur avisé
+  - "Présentateur des Molières 2019"
+indice_2_archive_cm102:
+  - "chroniqueur avisé"
 indice_3 : 
   - collaborateur de France Inter
 indice_4 : 
   - émission Par Jupiter!
 indice_5 : 
-  - expert en comédie
+  - "Partenaire de Charline Vanhoenacker"
+indice_5_archive_cm102:
+  - "expert en comédie"
 indice_6 : 
   - animateur d'émissions culturelles
 nationalite:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Humoriste belge présent dans plusieurs émissions francophones, mais dont la notoriété reste intermédiaire."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Alex Vizorek](https://upload.wikimedia.org/wikipedia/commons/7/7d/Alex_Vizorek_2015.jpg)
 

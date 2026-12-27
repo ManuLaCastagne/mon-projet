@@ -7,7 +7,9 @@ tags:
 debut: 
 fin: 1980
 indice_1 : 
-  - bande dessinée japonaise
+  - "D'après les romans d'Edmond Hamilton"
+indice_1_archive_cm102:
+  - "bande dessinée japonaise"
 indice_2 : 
   - vaisseau spatial
 indice_3 : 
@@ -17,7 +19,9 @@ indice_4 :
 indice_5 : 
   - personnage de dessin animé
 indice_6 : 
-  - fond sonore de synthétiseur
+  - "Compagnons Crag, Mala et Simon"
+indice_6_archive_cm102:
+  - "fond sonore de synthétiseur"
 questions:
  - Série animée dans laquelle les 2 animaux de compagnie Frégolo et Limaye se disputent à longueur de temps, je mets en scène les occupants du Cyberlabe, un vaisseau spatial.
 pays:
@@ -25,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Dessin animé spatial très marquant pour plusieurs générations francophones, avec des liens utiles vers l’animation et la science-fiction."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Capitaine Flam](https://upload.wikimedia.org/wikipedia/commons/e/e9/Captain_Future_1940_Winter.jpg)
 

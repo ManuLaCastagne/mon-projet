@@ -9,13 +9,17 @@ date:
 debut: 1626
 fin: 1696
 indice_1 : 
-  - épistolière française célèbre
+  - "Petite-fille de Jeanne de Chantal"
+indice_1_archive_cm102:
+  - "épistolière française célèbre"
 indice_2 : 
   - lettres adressées à sa fille
 indice_3 : 
   - vie à l'époque de Louis XIV
 indice_4 : 
-  - château des Rochers-Sévigné
+  - "Morte au château de Grignan"
+indice_4_archive_cm102:
+  - "château des Rochers-Sévigné"
 indice_5 : 
   - style précieux et spirituel
 indice_6 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Épistolière emblématique du Grand Siècle, fréquemment interrogée à travers ses lettres, la cour de Louis XIV et sa relation avec sa fille."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-27
 ---
 ![Image de Madame de Sévigné](https://upload.wikimedia.org/wikipedia/commons/8/85/Claude_Lef%C3%A8bvre_-_Marie_de_Rabutin-Chantal%2C_marquise_de_S%C3%A9vign%C3%A9_%281626-1696%29_-_La_marquise_de_S%C3%A9vign%C3%A9_-_mus%C3%A9e_Carnavalet.jpg)
 

@@ -9,7 +9,9 @@ date:
 debut: 2008
 fin: 
 indice_1 : 
-  - amitié fusionnelle
+  - "Réalisé par Lorraine Lévy"
+indice_1_archive_cm102:
+  - "amitié fusionnelle"
 indice_2 : 
   - histoires d'amour
 indice_3 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - quiproquos amusants
 indice_6 : 
-  - triangles amoureux
+  - "D'après un roman de Marc Levy"
+indice_6_archive_cm102:
+  - "triangles amoureux"
 questions:
  - En 2008, dans quel film,  adapté d'un roman de Marc Lévy, Vincent Lindon et Pascal Elbé incarnent-ils 2 pères divorcés et colocataires?
 pays:
@@ -27,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Adaptation française peu marquante, rarement interrogée en dehors de son lien avec Marc Levy."
-revue_claude: 2026-12-17
+revue_claude: 2026-12-27
 ---
 ![Image de Mes amis, mes amours](https://upload.wikimedia.org/wikipedia/commons/5/58/Mes_amis%2C_mes_amours%2C_mes_emmerdes.png)
 

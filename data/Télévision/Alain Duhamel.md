@@ -7,7 +7,9 @@ tags:
 debut: 1940
 fin: 
 indice_1 : 
-  - journaliste politique
+  - "Académie des sciences morales (2012)"
+indice_1_archive_cm102:
+  - "journaliste politique"
 indice_2 : 
   - éditorialiste
 indice_3 : 
@@ -15,7 +17,9 @@ indice_3 :
 indice_4 : 
   - chroniqueur à France 2
 indice_5 : 
-  - souvent invité sur les plateaux de débats
+  - "Cartes sur table (Antenne 2)"
+indice_5_archive_cm102:
+  - "souvent invité sur les plateaux de débats"
 indice_6 : 
   - connu pour ses analyses politiques
 nationalite:
@@ -25,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure du journalisme politique français, régulièrement reliée aux médias, aux élections et à la vie politique contemporaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Alain Duhamel](https://upload.wikimedia.org/wikipedia/commons/1/12/Alain_Duhamel_14_mars_2009.jpg)
 

@@ -13,7 +13,9 @@ indice_1 :
 indice_2 : 
   - acteur dans Bref.
 indice_3 : 
-  - humoriste franco-iranien
+  - "Spectacle Libre Éducation"
+indice_3_archive_cm102:
+  - "humoriste franco-iranien"
 indice_4 : 
   - apparu dans Mauvaises herbes
 indice_5 : 
@@ -31,7 +33,7 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Kheiron est connu dans l'humour et le cinéma français grâce à Nous trois ou rien, mais reste une référence récente et relativement ciblée."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Kheiron](https://upload.wikimedia.org/wikipedia/commons/1/11/Kheiron_janvier_2016.jpg)
 

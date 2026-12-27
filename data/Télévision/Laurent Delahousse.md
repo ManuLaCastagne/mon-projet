@@ -15,9 +15,13 @@ indice_3 :
 indice_4 : 
   - connu pour son style décontracté
 indice_5 : 
-  - a co-présenté Un jour
+  - "20 h 30 le dimanche"
+indice_5_archive_cm102:
+  - "a co-présenté Un jour"
 indice_6 : 
-  - un destin
+  - "Un jour, un destin"
+indice_6_archive_cm102:
+  - "un destin"
 nationalite:
   - "France"
 metier:
@@ -26,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Visage important de l’information télévisée française, principalement mobilisé par ses journaux et ses émissions d’interview."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Laurent Delahousse](https://upload.wikimedia.org/wikipedia/commons/9/97/Portrait_de_Laurent_Delahousse.jpg)
 

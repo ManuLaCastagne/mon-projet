@@ -9,7 +9,9 @@ date:
 debut: 2011
 fin: 
 indice_1 : 
-  - Philibert est joué par Jérémie Renier
+  - "Réalisé par Sylvain Fusée"
+indice_1_archive_cm102:
+  - "Philibert est joué par Jérémie Renier"
 indice_2 : 
   - film de 2011
 indice_3 : 
@@ -17,7 +19,9 @@ indice_3 :
 indice_4 : 
   - quête pour venger son père
 indice_5 : 
-  - Philibert découvre l'amour
+  - "Alexandre Astier en comte d'Artois"
+indice_5_archive_cm102:
+  - "Philibert découvre l'amour"
 indice_6 : 
   - humour absurde et burlesque
 questions:
@@ -27,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Comédie française parodique peu connue, dont les possibilités de questions restent très limitées."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-27
 ---
 ![Image de Les Aventures de Philibert, capitaine puceau]()
 

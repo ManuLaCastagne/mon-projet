@@ -9,9 +9,13 @@ date:
 debut: 1876
 fin: 1944
 indice_1 : 
-  - poète et écrivain français
+  - "Oblat à Saint-Benoît-sur-Loire"
+indice_1_archive_cm102:
+  - "poète et écrivain français"
 indice_2 : 
-  - surréalisme et symbolisme
+  - "Mort au camp de Drancy"
+indice_2_archive_cm102:
+  - "surréalisme et symbolisme"
 indice_3 : 
   - originaire de Quimper
 indice_4 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Poète et artiste lié à Picasso, au cubisme, à Montparnasse et à la persécution des Juifs, mais moins fréquent que les grandes figures littéraires."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 ![Image de Max Jacob](https://upload.wikimedia.org/wikipedia/commons/7/7b/Jacob%2C_Max_%281876-1944%29_-_1934_-_Foto_Carl_van_Vechten%2C_Library_of_Congress.jpg)
 

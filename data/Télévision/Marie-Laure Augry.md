@@ -11,9 +11,13 @@ indice_1 :
 indice_2 : 
   - présentatrice de télévision
 indice_3 : 
-  - co-présentatrice du journal télévisé avec Claude Sérillon
+  - "Médiatrice des rédactions de France 3"
+indice_3_archive_cm102:
+  - "co-présentatrice du journal télévisé avec Claude Sérillon"
 indice_4 : 
-  - a travaillé sur TF1 et France 2
+  - "Le 13 heures avec Yves Mourousi"
+indice_4_archive_cm102:
+  - "a travaillé sur TF1 et France 2"
 indice_5 : 
   - visage emblématique des années 1980
 indice_6 : 
@@ -28,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Figure du journal télévisé des années 1980 surtout utile pour quelques questions spécialisées sur la télévision française."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-27
 ---
 ![Image de Marie-Laure Augry](https://upload.wikimedia.org/wikipedia/commons/0/01/Marie-Laure_Augry_Photo_Ph.BRIZARD.jpg)
 

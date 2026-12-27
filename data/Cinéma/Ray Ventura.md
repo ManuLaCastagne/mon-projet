@@ -9,13 +9,17 @@ date:
 debut: 1908
 fin: 1979
 indice_1 : 
-  - musicien français
+  - "Tournée au Brésil avec Henri Salvador"
+indice_1_archive_cm102:
+  - "musicien français"
 indice_2 : 
   - big band
 indice_3 : 
   - les Collégiens
 indice_4 : 
-  - années 1930
+  - "Oncle de Sacha Distel"
+indice_4_archive_cm102:
+  - "années 1930"
 indice_5 : 
   - comédie musicale
 indice_6 : 
@@ -30,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Figure notable de la chanson et du cinéma français d’avant-guerre, mais désormais assez spécialisée et peu fréquente dans les quiz généralistes."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-27
 ---
 ![Image de Ray Ventura](https://upload.wikimedia.org/wikipedia/commons/6/60/Ray_Ventura.jpg)
 

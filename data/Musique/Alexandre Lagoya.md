@@ -8,9 +8,13 @@ date:
 debut: 1929
 fin: 1999
 indice_1:
-  - guitariste classique renommé
+  - "Tríptico de Rodrigo lui est dédié"
+indice_1_archive_cm102:
+  - "guitariste classique renommé"
 indice_2:
-  - duo avec Ida Presti
+  - "Professeur au Conservatoire de Paris"
+indice_2_archive_cm102:
+  - "duo avec Ida Presti"
 indice_3:
   - professeur d'Alvaro Pierri
 indice_4:
@@ -26,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Alexandre Lagoya est important dans la guitare classique, mais reste peu connu et rarement interrogé hors de ce domaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Alexandre Lagoya](https://upload.wikimedia.org/wikipedia/commons/b/bf/Alexandre_Lagoya.jpg)
 

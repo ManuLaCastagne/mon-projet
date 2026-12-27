@@ -11,7 +11,9 @@ fin:
 indice_1 : 
   - acteur français
 indice_2 : 
-  - né en 1989
+  - "Le Cactus de Gérard Bitton"
+indice_2_archive_cm102:
+  - "né en 1989"
 indice_3 : 
   - film Le Chant du loup
 indice_4 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - rôle dans Ceci n'est pas un exercice de Philip K. Dick
 indice_6 : 
-  - co-vedette avec Pierre Niney dans Ce qui nous lie
+  - "D'Artagnan dans Les Trois Mousquetaires"
+indice_6_archive_cm102:
+  - "co-vedette avec Pierre Niney dans Ce qui nous lie"
 nationalite:
   - "France"
 metier:
@@ -27,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français contemporain en vue, utile pour quelques films et séries populaires mais encore moins incontournable historiquement."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de François Civil](https://upload.wikimedia.org/wikipedia/commons/d/dd/Fran%C3%A7ois_Civil_%282024%29.png)
 

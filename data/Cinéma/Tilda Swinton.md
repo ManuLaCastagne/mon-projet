@@ -9,7 +9,9 @@ date:
 debut: 1960
 fin: 
 indice_1 : 
-  - David Bowie dans The Man Who Fell to Earth
+  - "Coupe Volpi pour Edward II"
+indice_1_archive_cm102:
+  - "David Bowie dans The Man Who Fell to Earth"
 indice_2 : 
   - Oscar de la meilleure actrice dans un second rôle
 indice_3 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - film We Need to Talk About Kevin
 indice_6 : 
-  - actrice caméléon
+  - "Sorcière blanche dans Narnia"
+indice_6_archive_cm102:
+  - "actrice caméléon"
 questions:
  - En 2020, quelle actrice, à l'affiche de 4 films de Jim Jarmusch dont "Broken Flowers", a reçu le Lion d'or de la...
 nationalite:
@@ -29,7 +33,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Actrice reconnue aux choix éclectiques, exploitable via Orlando, l'Oscar, Wes Anderson et les grandes franchises contemporaines."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-27
 ---
 ![Image de Tilda Swinton](https://upload.wikimedia.org/wikipedia/commons/c/ca/Viennale_2018_Suspiria_14_Tilda_Swinton.jpg)
 

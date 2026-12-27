@@ -9,7 +9,9 @@ date:
 debut: 2009
 fin: 
 indice_1 : 
-  - musique de film
+  - "Réalisé par Radu Mihaileanu"
+indice_1_archive_cm102:
+  - "musique de film"
 indice_2 : 
   - orchestre symphonique
 indice_3 : 
@@ -19,7 +21,9 @@ indice_4 :
 indice_5 : 
   - partition
 indice_6 : 
-  - écran géant
+  - "Faux orchestre du Bolchoï à Paris"
+indice_6_archive_cm102:
+  - "écran géant"
 questions:
  - En 2009, dans quel film, avec Mélanie Laurent...
 pays:
@@ -27,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Le concert cinéma relie musique et projection, mais reste un concept culturel assez marginal dans les quiz généralistes."
-revue_claude: 2026-12-17
+revue_claude: 2026-12-27
 ---
 ![Image de Le Concert](https://upload.wikimedia.org/wikipedia/commons/f/f0/Photo_-_Festival_de_Cornouaille_2012_-_Graeme_Allwright_en_concert_le_28_juillet_-_003.jpg)
 
