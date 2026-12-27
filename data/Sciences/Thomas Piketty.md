@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Économiste français connu pour ses travaux sur les inégalités, mais ses questions restent principalement liées à un ouvrage et à la macroéconomie."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Thomas Piketty](https://upload.wikimedia.org/wikipedia/commons/1/19/Thomas_Piketty2.jpg)
@@ -34,8 +35,6 @@ culture_g_justification: "Économiste français connu pour ses travaux sur les i
 ###### Questions
 
 Quel économiste français est l'auteur du livre publié en [[2013]], intitulé "[[Le Capital au XXIe siècle]]", qui analyse les inégalités économiques ?
-
-Qui a cofondé, en [[2000]], la revue française d'économie "[[Les Économistes Atterrés]]" pour traiter des questions de politique économique ? <!-- score: 2 -->
 
 Quel professeur à l'[[École des hautes études en sciences sociales]] et à l'[[École d'économie de Paris]] est reconnu pour ses travaux sur la répartition des richesses à l'âge de 18 ans de [[2006]] ?
 
@@ -48,3 +47,7 @@ Il a acquis une renommée internationale grâce à son livre "Le Capital au XXIe
 Fait étonnant, peu de gens savent que Thomas Piketty a obtenu son doctorat à seulement 22 ans, en 1993, à l'[[École des hautes études en sciences sociales]] (EHESS), démontrant précocement un talent remarquable. 
 
 En plus de son activité académique, [[Piketty]] a également enseigné dans l'une des institutions les plus prestigieuses au monde, le [[Massachusetts Institute of Technology]] (MIT), à un âge relativement jeune.
+
+###### Archives questions
+
+Qui a cofondé, en [[2000]], la revue française d'économie "[[Les Économistes Atterrés]]" pour traiter des questions de politique économique ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

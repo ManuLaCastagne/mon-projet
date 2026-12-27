@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Goodyear est surtout retenu pour la vulcanisation du caoutchouc, connaissance utile mais relativement unidimensionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Charles Goodyear](https://upload.wikimedia.org/wikipedia/commons/f/fc/Charles_Goodyear.png)
 

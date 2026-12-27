@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Nobel français important en physique de la matière, mais sa spécialisation limite sa présence dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Pierre-Gilles de Gennes](https://upload.wikimedia.org/wikipedia/commons/1/1a/Pierre-Gilles_de_Gennes.jpg)
 
@@ -35,8 +36,6 @@ culture_g_justification: "Nobel français important en physique de la matière, 
 Quel physicien français, récompensé par le [[Prix Nobel de physique]] en [[1991]], a été reconnu pour sa découverte concernant les phénomènes d'ordre dans la matière condensée, en particulier pour ses travaux sur les [[cristaux liquides]] et les [[polymères]]?
 
 Qui a été le directeur de l'École supérieure de physique et de chimie industrielles de la ville de [[Paris]] (ESPCI) de [[1976]] à [[2002]], institution renommée pour ses recherches interdisciplinaires en [[sciences physiques]] et [[ingénierie]]?
-
-Quel scientifique a été le premier à appliquer des méthodes issues de la [[physique des particules]] à l'étude des [[systèmes complexes]], et a été élu à l'[[Académie des sciences]] en [[1979]] pour ses contributions remarquables dans le domaine?
 
 ###### Description
 
@@ -47,3 +46,7 @@ En 1991, il a reçu le prestigieux [[Prix Nobel de physique]] pour avoir découv
 Un fait étonnant à son sujet est qu'avant de recevoir le Prix Nobel, [[Pierre-Gilles de Gennes]] a d'abord intégré l'équipe du [[Comité opérationnel des lasers à la propagande]] où il participait à l'amélioration des armes laser, une implication militaire peu connue pour un futur lauréat Nobel.
 
 Décédé le 18 mai 2007, son héritage et ses contributions à la science continuent d'influencer la recherche et l'enseignement à travers le monde entier.
+
+###### Archives questions
+
+Quel scientifique a été le premier à appliquer des méthodes issues de la [[physique des particules]] à l'étude des [[systèmes complexes]], et a été élu à l'[[Académie des sciences]] en [[1979]] pour ses contributions remarquables dans le domaine? <!-- cm003 archivée 2026-11-23 -->
