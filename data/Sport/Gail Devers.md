@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Athlète olympique et mondiale importante, mais son identification reste surtout liée au sprint et aux haies dans des questions relativement spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Gail Devers](https://upload.wikimedia.org/wikipedia/commons/4/43/Devers2.jpg)
 

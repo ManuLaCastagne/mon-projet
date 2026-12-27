@@ -23,6 +23,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: Champion français important du sprint sur piste, mais principalement mobilisé dans des questions spécialisées sur le cyclisme et ses palmarès.
+revue_claude: 2026-12-27
 ---
 ![Image de Grégory Baugé](https://upload.wikimedia.org/wikipedia/commons/b/ba/Gr%C3%A9gory_Baug%C3%A9.jpg)
 
@@ -30,7 +31,7 @@ culture_g_justification: Champion français important du sprint sur piste, mais 
 
 Quel cycliste français a remporté le championnat du monde de [[cyclisme sur piste]] en [[sprint individuel]] en [[2015]] ?
 
-Quel sportif a été sept fois champion du monde avec l'équipe de [[France de cyclisme sur piste]] dans la discipline de la [[vitesse par équipes]] entre [[2006]] et [[2015]] ?
+Quel pistard a été champion du monde de vitesse par équipes de 2006 à 2009, puis en 2015 ?
 
 ###### Description
 
@@ -41,3 +42,7 @@ Il a remporté le titre de champion du monde de vitesse par équipes à six repr
 Un fait étonnant et souvent méconnu à propos de [[Grégory Baugé]] est qu'il a été rétrogradé pour deux de ces titres en 2011 en raison d'une violation des règles antidopage concernant sa localisation, bien qu'il ne soit jamais directement accusé de dopage.
 
 Son influence dans le cyclisme français et international s'est également illustrée lorsqu'il a porté le maillot arc-en-ciel de champion du monde en individuel à trois reprises, en 2009, 2010 et 2012, cimentant ainsi sa place parmi les légendes du sprint sur piste.
+
+###### Archives questions
+
+Quel sportif a été sept fois champion du monde avec l'équipe de [[France de cyclisme sur piste]] dans la discipline de la [[vitesse par équipes]] entre [[2006]] et [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
