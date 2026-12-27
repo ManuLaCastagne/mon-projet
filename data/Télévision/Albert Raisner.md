@@ -15,7 +15,7 @@ indice_2 :
 indice_3 : 
   - émission Âge tendre et tête de bois
 indice_4 : 
-  - "Animateur du Jeu des 1000 francs"
+  - "Présenta le Jeu des 1000 francs"
 indice_4_archive_cm102:
   - "années 1960"
 indice_5 : 
