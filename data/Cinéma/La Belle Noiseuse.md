@@ -46,30 +46,6 @@ Dans quel film le peintre Édouard Frenhofer reprend-il, avec la jeune Marianne 
 
 [[La Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991, qui était en compétition officielle au [[Festival de Cannes]] la même année. 
 
-Le film met en vedette [[Michel Piccoli]] et [[Emmanuelle Béart]], et explore les thèmes de la création artistique et de la relation complexe entre un peintre et sa muse. 
-
-Un fait étonnant est que ce film dure quatre heures, ce qui en fait l'un des films les plus longs jamais présentés en compétition à Cannes. 
+Le film met en vedette [[Michel Piccoli]] et [[Emmanuelle Béart]], et explore les thèmes de la création artistique et de la relation complexe entre un peintre et sa muse.
 
 [[La Belle Noiseuse]] est librement inspiré de la nouvelle "Le Chef-d'œuvre inconnu" d'[[Honoré de Balzac]].
-
-![Image de Le Belle Noiseuse](https://upload.wikimedia.org/wikipedia/commons/5/5e/Le_livre_de_Matheolus_%28IA_MatheolusArnoullet%29.pdf)
-
-###### Questions
-
-Quel film de [[Jacques Rivette]] a remporté la [[Palme d'or]] en 1991 ?  
-  
-Dans quel long-métrage l'actrice [[Emmanuelle Béart]] joue-t-elle le rôle de [[Marianne (journal)]], la muse d'un peintre, paru en 1991 ?  
-  
-Quel film d'une durée exceptionnelle de [[quatre heures]], explorant les thèmes de l'art et de la création, est sorti en 1991 ?
-
-###### Description
-
-[[L Belle Noiseuse]] est un film réalisé par [[Jacques Rivette]] et sorti en 1991. Ce drame français explore la relation complexe entre un peintre, [[Édouard Frenhofer]], interprété par [[Michel Piccoli]], et son modèle, [[Marianne (journal)]], incarnée par [[Emmanuelle Béart]]. Le film a été présenté au [[Festival de Cannes]] en 1991, remportant le prestigieux [[Grand Prix du Jury]]. [[L Belle Noiseuse]] est notamment connu pour sa durée exceptionnelle de quatre heures et sa mise en scène méticuleuse, qui met en lumière le processus artistique.
-
-###### Archives questions
-
-Quel film réalisé par [[Jacques Rivette]] en 1991 met en scène [[Michel Piccoli]] et [[Emmanuelle Béart]] dans une exploration complexe de la création artistique et des relations humaines ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage de 1991 se base sur le roman "Le Chef-d'œuvre inconnu" de [[Honoré de Balzac]] et a remporté le Grand Prix du [[Festival de Cannes]] la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Jacques Rivette]] retrouve-t-on le personnage central du peintre [[Édouard Frenhofer]], qui reprend son inspiration pour réaliser une œuvre abandonnée depuis plusieurs années ? <!-- cm003 remplacée 2026-11-23 -->
