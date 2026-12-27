@@ -50,9 +50,3 @@ Fils de [[Julio Iglesias]], il a su forger sa propre carrière et a vendu plus d
 En 2010, il a sorti l'album "Euphoria", qui contenait des tubes comme "I Like It" et avait la particularité d'être le premier album bilingue de sa carrière, combinant des chansons en anglais et en espagnol. 
 
 Un fait étonnant est qu'Enrique Iglesias détient le record du plus grand nombre de singles classés numéro un dans l'[[Hot Latin Tracks]], avec 27 titres en tête de ce classement au cours de sa carrière, un exploit impressionnant dans l'industrie musicale.
-
-###### Archives questions
-
-Qui est le fils du légendaire chanteur [[Julio Iglesias]], connu pour avoir vendu plus de 180 millions de disques à travers le monde ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a remporté le [[Grammy Award]] du meilleur nouvel artiste de 1996 pour son album éponyme ? <!-- cm003 remplacée 2026-11-23 -->

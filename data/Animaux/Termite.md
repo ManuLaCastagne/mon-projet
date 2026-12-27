@@ -46,7 +46,3 @@ Un fait étonnant est que la reine termite peut pondre jusqu'à 30 000 œufs par
 ###### Archives description
 
 Les [[Termites]], également connus sous le nom scientifique de [[Isoptera]], sont des insectes eusociaux appartenant à l'ordre zoologique des [[Blattodea]] et à la famille des [[Termitidae]]. <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel insecte peut consommer du bois et est capable de digérer la cellulose grâce à des micro-organismes symbiotiques appelés [[protozoaires]], information découverte en [[1921]] par le biologiste américain [[Cleveland]] ? <!-- cm003 remplacée 2026-11-23 -->

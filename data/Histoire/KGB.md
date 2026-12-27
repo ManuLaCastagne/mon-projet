@@ -43,7 +43,3 @@ Cette organisation a servi de principal service de sécurité pour le gouverneme
 Un fait étonnant est que le [[KGB]] est connu pour avoir infiltré le MI6 britannique avec succès pendant la [[Guerre froide]], à travers son agent double notoire [[Kim Philby]], qui a révélé de nombreux secrets avant de faire défection en [[Moscou]] en 1963. 
 
 À son apogée, le [[KGB]] employait plus de 480 000 personnes dans divers départements, faisant de lui l'un des plus grands services secrets du monde à cette période.
-
-###### Archives questions
-
-Quel organisme a succédé au [[NKVD]] en [[URSS]] et avait pour mission d'assurer la défense nationale par des moyens d'espionnage jusqu’à sa dissolution en [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->

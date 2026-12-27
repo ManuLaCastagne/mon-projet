@@ -45,7 +45,3 @@ Il est surtout connu pour son roman "Le Parfum", publié en 1985, qui a été un
 Fait surprenant, Patrick Süskind est réputé pour sa discrétion extrême face aux médias, au point qu'il aurait refusé en 1996 le prestigieux prix littéraire [[Faust]], car il ne voulait pas être sous les feux des projecteurs. 
 
 Avant son succès littéraire, Süskind a également travaillé comme scénariste pour la télévision allemande, contribuant à la célèbre série "Monaco Franze".
-
-###### Archives questions
-
-Quel écrivain, connu pour son célèbre roman "[[Le Parfum]]" publié en 1985, est resté discret au point de ne jamais apparaître dans les médias ni en public ? <!-- cm003 remplacée 2026-11-23 -->

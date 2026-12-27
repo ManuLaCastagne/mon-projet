@@ -44,7 +44,3 @@ Avant de devenir célèbre pour son rôle cinématographique de [[Tarzan]], Weis
 Un fait étonnant est qu'il a également établi un record du monde en nage libre sur 100 mètres en 1922, devenant ainsi le premier homme à nager cette distance en moins d'une minute. 
 
 En plus de son impressionnante carrière sportive, [[Johnny Weissmuller]] a contribué à populariser la natation de compétition à une époque où ce sport gagnait en reconnaissance mondiale.
-
-###### Archives questions
-
-Quel athlète, connu pour son rôle dans le film [[Tarzan the Ape Man]] de [[1932]], a établi 67 records mondiaux de natation tout au long de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

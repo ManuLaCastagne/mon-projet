@@ -47,7 +47,3 @@ Durant son règne, il fut témoin de nombreux événements majeurs tels que la [
 Un fait étonnant de son règne est qu'il fut le premier monarque britannique à donner une adresse de Noël à la radio, en 1932, une tradition qui se poursuit encore aujourd'hui.  
 
 [[George V]] décéda le 20 janvier 1936, marquant le début d'une brève période de succession complexe qui amènera finalement [[Elizabeth II]] sur le trône.
-
-###### Archives questions
-
-Quel souverain a régné pendant à la fois la [[Première Guerre mondiale]] et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

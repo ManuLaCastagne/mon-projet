@@ -46,11 +46,3 @@ Elle a peint plus de 660 portraits et environ 200 paysages, un fait impressionna
 Un fait étonnant est qu'elle a été l'une des rares femmes admises à l'[[Académie royale de peinture et de sculpture]] en 1783, une institution prestigieuse qui n'acceptait que très peu d'artistes féminines à l'époque.
 
 Chassée de France par la Révolution en 1789, [[Vigée Le Brun]] a voyagé en [[Italie]], en [[Autriche]] et en [[Russie]], devenant l'une des premières artistes à bénéficier d'une renommée internationale.
-
-###### Archives questions
-
-Quel peintre française, célèbre pour ses portraits de la cour, a dû fuir la [[Révolution française]] après 1789 à cause de ses liens avec [[Marie-Antoinette]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle peintre du XVIIIème siècle est connue pour son style néoclassique et a réalisé plus de 600 portraits, incluant ceux de figures célèbres comme [[Marie-Antoinette]], et a vécu de 1755 à 1842 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été reçue à l'[[Académie Royale de Peinture et de Sculpture]] en 1783 grâce à ses talents exceptionnels en portraiture et qui a travaillé dans de nombreuses cours européennes ? <!-- cm003 remplacée 2026-11-23 -->

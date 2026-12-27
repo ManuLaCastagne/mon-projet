@@ -50,9 +50,3 @@ Il est connu pour ses "ready-mades", des objets du quotidien qu'il a transformé
 En 1923, Duchamp abandonne l'art pour se consacrer aux échecs, devenant même capitaine de l'équipe française lors des Olympiades d'échecs en 1933. 
 
 Un fait étonnant est que sa toile "Nu descendant un escalier n° 2", peinte en 1912, a été vendue pour plus de 1,4 million de dollars en 1999, un montant très élevé pour un artiste alors réputé principalement pour ses objets iconoclastes.
-
-###### Archives questions
-
-Quel artiste a créé l'œuvre intitulée [[Fountain]] en 1917, consistant en un [[urinoir]] renversé et signé sous le pseudonyme [[R. Mutt]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a popularisé le concept de [[ready-made]] en 1913, en transformant des objets du quotidien en œuvres d'art ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

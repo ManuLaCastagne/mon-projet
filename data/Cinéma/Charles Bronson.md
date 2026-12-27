@@ -44,7 +44,3 @@ Quel acteur d'origine lituanienne a interprété le rôle du justicier dans la s
 ###### Description
 
 [[Charles Bronson]] est un acteur américain célèbre pour ses rôles musclés dans des films d'action, notamment pour son interprétation de [[Paul Kersey]] dans la série de films "Death Wish" débutée en 1974. Originaire de [[Pennsylvanie]], il a rapidement acquis une renommée internationale grâce à son rôle dans "Les Sept Mercenaires" en 1960, où il partageait l'affiche avec [[Yul Brynner]] et [[Steve McQueen]]. En 1968, il a joué le rôle mémorable d'[[Harmonica]] dans le western spaghetti "[[Il était une fois dans l'Ouest]]", réalisé par [[Sergio Leone]]. Ayant tourné plus de 90 films au cours de sa carrière, Charles Bronson reste une figure emblématique du cinéma d'action du XXe siècle.
-
-###### Archives questions
-
-Quel acteur, mondialement connu pour ses rôles de justicier, est né sous le nom de [[Charles Dennis Buchinsky]] en 1921 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ Cette fête est observée dans de nombreux pays à majorité musulmane, et en 20
 Une particularité étonnante liée au Mouloud est que c'est en [[1227]] qu'il est officiellement célébré pour la première fois de manière publique à [[Erbil]], dans l'actuel [[Irak]], par l'émir kurde [[Muzaffar al-Din Gökböri]]. 
 
 Un fait peu connu est que certaines communautés musulmanes, notamment en [[Égypte]], préparent des sucreries spécifiques appelées "halawet el-moulid" durant cette période, qui sont devenues une tradition culturelle distinctive de cette fête.
-
-###### Archives questions
-
-Quel événement, observé pour la première fois en [[Égypte]] à partir de [[1174]], implique souvent des rassemblements de prières et des récits sur la vie de [[Mahomet]] ? <!-- cm003 archivée 2026-11-23 -->

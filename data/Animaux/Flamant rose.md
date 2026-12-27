@@ -38,9 +38,3 @@ Ce flamboyant oiseau tire sa couleur de son alimentation, riche en caroténoïde
 Un fait étonnant est que le [[flamant rose]] est capable de tenir sur une seule patte pendant de longues périodes pour conserver sa chaleur corporelle, un comportement qui intrigue toujours les scientifiques. 
 
 En 1956, un spécimen a été observé vivant plus de 60 ans en captivité, ce qui fait du [[flamant rose]] l'un des oiseaux les plus longs vivants connus.
-
-###### Archives questions
-
-Quel animal emblématique, souvent associé aux paysages de [[Camargue]], se tient sur une patte pour se reposer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été choisi comme mascotte par la série documentaire de [[National Geographic]], "The Secrets of the Zoo", diffusée pour la première fois en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

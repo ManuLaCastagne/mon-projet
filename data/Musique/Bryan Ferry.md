@@ -46,7 +46,3 @@ Après le succès avec [[Roxy Music]], dont les albums comme "Avalon" ont marqu�
 Un fait étonnant est que [[Bryan Ferry]] détient le record du concert en solo le plus long de sa carrière, s'étendant sur près de trois heures, lors d'une de ses tournées en 2003.
 
 En dehors de la musique, [[Bryan Ferry]] a été nommé Commandeur de l'Ordre de l'Empire britannique (CBE) en 2011 pour ses contributions à l'industrie musicale.
-
-###### Archives questions
-
-Qui a fondé le groupe légendaire [[Roxy Music]] avec [[Brian Eno]] et [[Phil Manzanera]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

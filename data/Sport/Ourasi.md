@@ -43,9 +43,3 @@ Il est célèbre pour avoir remporté le prestigieux [[Prix d'Amérique]] à qua
 Fait étonnant, [[Ourasi]] a terminé sa carrière avec 58 victoires en 86 courses, illustrant ainsi son incroyable régularité et sa domination dans le monde des courses hippiques. 
 
 Malgré son immense succès sur les pistes, [[Ourasi]] était connu pour sa nature paresseuse et refusait parfois de s'entraîner, préférant se reposer dans son box.
-
-###### Archives questions
-
-Quel champion de course est connu pour avoir été élu "Cheval de l'année" en [[France]] dans la catégorie [[trotteur]] en [[1988]] et [[1989]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cheval s'est retiré en [[1990]], après une carrière exceptionnelle qui lui a valu d'être surnommé le "Pelé du trot" ? <!-- cm003 remplacée 2026-11-23 -->

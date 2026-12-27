@@ -42,9 +42,3 @@ Pionnier dans l'industrie métallurgique, il a révolutionné la fabrication du 
 Un fait étonnant est que [[Abraham Darby]] fut le premier à réaliser la coulée de fer dans des moules en sable pour produire en masse des casseroles, ce qui a marqué un tournant dans la production d'objets en fonte. 
 
 En 1717, il s'est fait connaître pour avoir construit le premier pont en fer coulé, Ironbridge, qui est devenu un symbole du début de la fabrication en grande série, même si le pont lui-même ne sera érigé qu'après sa mort, en 1779, par son petit-fils [[Abraham Darby III]].
-
-###### Archives questions
-
-Quel pionnier de la métallurgie a permis une percée dans la Révolution industrielle en concevant un procédé de fabrication de la [[fonte]] moins coûteux et plus efficace au début du [[18ème siècle]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel métallurgiste a joué un rôle clé en établissant une méthode de réduction directe du fer, contribuant à l'expansion du secteur métallurgique, et ce, grâce à une technique développée en [[1709]] à [[Coalbrookdale]]? <!-- cm003 archivée 2026-11-23 -->

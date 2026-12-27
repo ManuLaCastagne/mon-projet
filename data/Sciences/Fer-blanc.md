@@ -39,9 +39,3 @@ Un fait étonnant concernant le fer-blanc est qu'à la fin du XIXe siècle, la v
 Un record notable est que la plus grande boîte en fer-blanc, utilisée pour contenir des biscuits, a été fabriquée par la société [[Huntley & Palmers]] en 2006. 
 
 Le fer-blanc a joué un rôle crucial dans l'emballage alimentaire depuis son utilisation majeure par les [[Frères Appert]] au début des années 1800, un point tournant pour la conservation alimentaire.
-
-###### Archives questions
-
-En quelle matière est fabriquée la boîte de conserve,inventée en [[1810]] par [[Peter Durand]], une version améliorée de celle de [[Nicolas Appert]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel matériau utilisé à l'époque victorienne pour fabriquer des jouets et ustensiles fut également utilisé pour les signes d'affichage public à partir de [[1837]] jusqu'au milieu du 20e siècle ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

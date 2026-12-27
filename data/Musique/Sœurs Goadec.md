@@ -40,9 +40,3 @@ Les [[Sœurs Goadec]], originaires de [[Bretagne]], sont un trio emblématique c
 Un fait étonnant est qu'en 1973, lors du [[Festival Interceltique]] de Lorient, elles ont chanté devant une audience de plus de 10 000 personnes, établissant un record pour un groupe de chant a cappella en langue bretonne. 
 
 Malgré leur disparition, l'héritage des [[Sœurs Goadec]] perdure, influençant encore aujourd’hui de nombreux musiciens et chanteurs bretons contemporains.
-
-###### Archives questions
-
-Sous quel nom connaît-on les soeurs issues des [[Côtes-d'Armor]] et qui, dès les années 50 ont mis les chansons bretonnes à l'honneur ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe mythique de la musique bretonne a contribué à la popularisation du [[kan ha diskan]], une forme de chant alterné, dès la sortie de leur premier enregistrement en 1959 ? <!-- cm003 remplacée 2026-11-23 -->

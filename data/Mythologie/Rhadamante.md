@@ -41,9 +41,3 @@ Il est le fils de [[Zeus]] et de [[Europe]], ce qui en fait le demi-frère de [[
 Fait étonnant, peu connu, de la vie de [[Rhadamante]] : il est souvent associé à l'établissement des lois crétoises, qui auraient même influencé les célèbres Lois de [[Lycurgue]] à [[Sparte]].
 
 Vivrait-il dans notre époque, l'année exacte de sa contribution dans le 7ème siècle avant notre ère à la justice et à la législation aurait certainement fait de lui une figure incontournable de tout quiz de culture générale.
-
-###### Archives questions
-
-Dans quel royaume imaginaire de [[Crète]] ce personnage mythologique, fils d'[[Europe (mythologie)|Europe]], aurait-il régné avant d'être nommé juge des Enfers ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du personnage mythologique qui, selon certaines traditions, s'est exilé à [[Béotie]] où il est devenu un législateur célèbre, avant d'être reconnu pour sa sagesse en [[Grèce antique]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Ce morceau est rapidement devenu un succès international et a été interprét�
 Un fait étonnant sur « La Vie en rose » est qu'elle a été l'une des premières chansons françaises à dépasser le million de disques vendus aux États-Unis, un exploit remarquable pour l'époque. 
 
 En 1998, cinquante et un ans après sa sortie, la chanson a été intronisée au [[Grammy Hall of Fame]], confirmant son statut de classique intemporel.
-
-###### Archives questions
-
-Quelle chanson sortie en 1947 est devenue un symbole de la culture musicale française grâce à son interprétation par [[Édith Piaf]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de chanson sorti en 1947 devient l'un des succès emblématiques de la chanteuse [[Édith Piaf]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau sorti en 1947 a été interprété dans plusieurs langues et a contribué à la popularité internationale de [[Édith Piaf]] ? <!-- cm003 remplacée 2026-11-23 -->

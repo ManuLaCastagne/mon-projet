@@ -49,7 +49,3 @@ L'œuvre met en avant [[Harold Abrahams]] et [[Eric Liddell]], chacun motivé pa
 Le film a non seulement remporté l'[[Oscar du meilleur film]] en 1982, mais il a également cimenté son statut de classique du cinéma grâce à ses scènes emblématiques tournées sur la plage de [[St Andrews]].
 
 Avec des performances mémorables, notamment celle de l'acteur [[Ben Cross]] dans le rôle d'[[Harold Abrahams]], le film illustre la tension entre aspiration personnelle et défi collectif lors d'un événement sportif international et historique.
-
-###### Archives questions
-
-Quel film britannique de 1981 a remporté l'[[Oscar du meilleur film]] lors de la [[Cérémonie des Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->

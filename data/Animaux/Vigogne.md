@@ -34,11 +34,3 @@ Quel camélidé sauvage des Andes est l'ancêtre de l'alpaga domestique ?
 La vigogne, souvent associée à la beauté majestueuse de l'[[Altiplano]] en [[Amérique du Sud]], est un petit camélidé sauvage qui se distingue par sa laine exceptionnellement fine et luxueuse, reconnue depuis des siècles pour sa douceur incomparable. En 1974, la population de vigognes avait chuté à environ 6 000 individus en raison de la chasse excessive, mais grâce aux efforts de conservation, elle est passée à plus de 200 000 dans les années récentes. 
 
 Un fait étonnant est que la laine de vigogne est si précieuse qu'elle est vendue jusqu'à 500 dollars le kilogramme, ce qui en fait l'une des fibres naturelles les plus coûteuses au monde. La vigogne est un symbole national du [[Pérou]], où elle figure aux côtés de la [[Victoire ailée]] sur le blason du pays depuis 1825, témoignant de son importance culturelle et écologique pour la région.
-
-###### Archives questions
-
-Quel animal, qui est l'ancêtre sauvage de l'[[alpaga]], est connu pour avoir le pelage le plus fin parmi les camélidés et est souvent associé à des produits textiles de luxe? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, semblable au [[lama]], est élevé principalement pour sa laine extrêmement fine et est originaire des régions montagneuses des [[Andes]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été désigné une espèce en danger par l'[[Union internationale pour la conservation de la nature]] en [[1974]] en raison du braconnage pour sa précieuse fibre? <!-- cm003 remplacée 2026-11-23 -->

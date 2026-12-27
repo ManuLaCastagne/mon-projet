@@ -44,9 +44,3 @@ Elle a marqué l'histoire de la natation française en devenant la [[première f
 Un fait étonnant à propos de [[Catherine Plewinski]] est sa capacité à rebondir après des contre-performances : aux Jeux olympiques de [[Barcelone]] en [[1992]], elle a réussi à remporter deux médailles de bronze malgré une préparation difficile. 
 
 Catherine a également établi un record, toujours d'actualité après plusieurs décennies : elle a remporté le plus grand nombre de titres (30 au total) aux Championnats de France de natation, un exploit qui témoigne de sa longévité et de sa domination nationale.
-
-###### Archives questions
-
-Quelle athlète a été médaillée d'argent sur 100 mètres nage libre lors des [[Championnats du monde de natation]] en [[1991]] à [[Perth]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a été élue nageuse française de l'année à plusieurs reprises durant les années [[1980]] et [[1990]] pour ses performances exceptionnelles ? <!-- cm003 archivée 2026-11-23 -->

@@ -51,11 +51,3 @@ Ce vaste étang couvre une superficie impressionnante de près de 155 km², soit
 Un fait étonnant est que l'[[Étang de Berre]] détient le record du monde du plus grand étang méditerranéen, ce qui lui confère un rôle écologique majeur dans la région.
 
 En 1912, il a été le témoin du développement industriel quand des installations pétrolières ont vu le jour à [[Martigues]], transformant son entourage et son utilité.
-
-###### Archives questions
-
-Quel plan d'eau proche de [[Marseille]] est connu pour être l'un des plus grands d'[[Europe]], et abrite une biodiversité riche tout en étant un site industriel majeur? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bassin d'eau salée des [[Bouches-du-Rhône]] a joué un rôle stratégique lors de la [[Seconde Guerre mondiale]] en étant utilisé pour des opérations militaires? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel plan d'eau est lié à la création de la [[Société Nationale des Constructions Aéro-Navales]], qui y développa des hydravions à partir de 1920? <!-- cm003 remplacée 2026-11-23 -->

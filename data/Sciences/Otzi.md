@@ -41,7 +41,3 @@ Son lieu de naissance est approximativement situé près de l'actuelle ville de 
 Daté de 3300 av. J.-C., [[Ötzi]] détient le titre de la plus ancienne momie naturelle d'Europe. 
 
 Un fait étonnant est qu'une analyse de ses vêtements a révélé que la fourrure de son chapeau provenait de différentes espèces animales, un indice de l'ingéniosité et des ressources variées de l'époque.
-
-###### Archives questions
-
-Quel est le surnom de l'humanoïde préhistorique découvert par chance par deux randonneurs, en [[septembre 1991]], connu pour être la momie la plus ancienne retrouvée en [[Europe]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -48,11 +48,3 @@ La ville est traversée par la [[Moselle]] et offre une richesse architecturale 
 Un fait peu connu est que Metz détient le record du nombre de jours totaux de marché avec son marché couvert, datant de 1831, qui figure parmi les plus anciens encore en activité en France. 
 
 En 1940, pendant la [[Seconde Guerre mondiale]], Metz fut annexée par l'Allemagne nazie avant d'être libérée par les Alliés en 1944.
-
-###### Archives questions
-
-Quelle ville française, située au confluent de la [[Moselle]] et de la [[Seille]], a été un important centre administratif de [[l'Empire Allemand]] entre 1871 et 1918 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville de [[Lorraine]] a été inaugurée en 2010 une antenne décentralisée du célèbre [[Centre Pompidou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville trouve-t-on l'une des plus anciennes [[cathédrales]] gothiques de France, dédiée à [[Saint Étienne]], dont la construction a commencé au XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

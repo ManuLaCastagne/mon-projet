@@ -32,11 +32,3 @@ On trouve souvent des babouins dans les savanes et les zones arides d'[[Afrique]
 Dans certaines cultures africaines, le babouin est considéré comme un symbole de sagesse et de protection, notamment associé à [[Thoth]], le dieu égyptien de la sagesse.
 
 Un fait étonnant à propos des babouins est leur capacité à utiliser des outils rudimentaires, ce qui pourrait surprendre les participants lors d'un quiz télévisé.
-
-###### Archives questions
-
-En 2009, quel [[Primates|primate]] a été découvert utilisant des outils pour creuser afin d'extraire de la nourriture dans une étude menée en [[Éthopie]] par l'Université de [[Stirling]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal a été observé en 2011 mettant en place un système de hiérarchie sociale complexe dans le [[Calendar Garden]] du [[Zoo de Sydney]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, en 2020, a obtenu des scores comparables à ceux de jeunes enfants dans des tests cognitifs menés par la [[Université de l'Ohio]] ? <!-- cm003 archivée 2026-11-23 -->

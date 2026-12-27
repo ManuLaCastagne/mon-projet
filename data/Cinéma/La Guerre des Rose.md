@@ -41,13 +41,3 @@ Dans quelle comédie noire de 1989, pour laquelle [[Cher (chanteuse)|Cher]] avai
 Fait intéressant, [[Michael Douglas]], originaire de [[New Brunswick]], dans le [[New Jersey]], a produit ce film, marquant une collaboration intense avec [[Kathleen Turner]] après leur succès commun dans "À la poursuite du diamant vert". 
 
 Un fait peu connu est que le film a battu des records de fréquentation en 1989, devenant l'un des premiers films de comédie noire à dépasser 160 millions de dollars en recettes mondiales.
-
-###### Archives questions
-
-Quel film réalisé par [[Danny DeVito]] en [[1989]] met en scène la bataille acharnée d'un couple en instance de divorce interprété par [[Michael Douglas]] et [[Kathleen Turner]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film sorti en 2025 de Jay Roach avec [[Olivia Colman]] et [[Benedict Cumberbatch]] raconte le déchirement d'un couple bourgeois qui se répartit les richesses ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le film basé sur le roman de [[Warren Adler]] racontant la désintégration d'un mariage, sorti pour la première fois au cinéma en [[1989]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film noir humoristique de [[1989]], produit par [[Arnon Milchan]], observe-t-on un mari et une femme se livrer à une lutte sans merci pour la possession de leur maison ? <!-- cm003 remplacée 2026-11-23 -->

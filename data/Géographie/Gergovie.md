@@ -46,11 +46,3 @@ Il est célèbre pour avoir été le site d'une bataille en -52 av. J.-C., où [
 Un fait étonnant est que le plateau de [[Gergovie]] est à une altitude de 744 mètres, ce qui en fait l'un des champs de bataille les mieux préservés d'Europe avec une telle élévation. 
 
 Dans les années 1860, [[Napoléon III]] a fait ériger un monument à la mémoire de cette bataille, soulignant l'importance de ce lieu historique.
-
-###### Archives questions
-
-Quel site historique sur le plateau des [[Causses]] est connu pour avoir été le théâtre d'une victoire célèbre des [[Gaulois]] contre les [[Romains]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle ville située près de [[Clermont-Ferrand]] a eu lieu la célèbre bataille de [[52 av. J.-C.]] entre [[Vercingétorix]] et [[Jules César]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel lieu, aujourd'hui symbolique, est associé au mythe fondateur de la résistance gauloise sous l'[[Empire Romain]] et est situé dans l'ancienne région de la [[Gaule]] ? <!-- cm003 archivée 2026-11-23 -->

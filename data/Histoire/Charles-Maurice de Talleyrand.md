@@ -70,9 +70,3 @@ Né en [[1754]], il devient évêque d'[[Autun]] avant de se tourner vers la pol
 Un fait fascinant peu connu est que [[Talleyrand]] a survécu à six changements de régime différents et a servi sous [[Louis XVI]], la Révolution française, Napoléon Bonaparte, [[Louis XVIII]], Charles X, et Louis-Philippe, un exploit remarquable de longévité et d'adaptation politique. 
 
 On dit de lui qu'il avait une démarche boiteuse, conséquence d'une chute pendant son enfance, fait qui ne l’a pas empêché de gravir les échelons du pouvoir et de devenir l'un des plus grands diplomates de son temps, surnommé parfois le "diable boiteux".
-
-###### Archives questions
-
-Quel diplomate a vendu, pour le compte de [[Napoléon Bonaparte]], le territoire de la [[Louisiane]] aux [[États-Unis]] en 1803, doublant ainsi la taille de ce pays ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel diable boiteux a été nommé évêque d'[[Autun]] en 1788 avant de devenir un acteur clé lors du [[Congrès de Vienne]] en 1815 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

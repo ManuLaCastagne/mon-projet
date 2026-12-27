@@ -53,11 +53,3 @@ Fille de [[Marcel Bleustein-Blanchet]], fondateur du groupe de publicité [[Publ
 Elle est surtout connue pour ses ouvrages sur le féminisme, la maternité et la laïcité, avec des titres célèbres comme "L'Amour en plus" (1980) ou "Fausse route" (2003).
 
 Un fait étonnant à son propos est qu'elle fut, en 2010, la personnalité féminine la plus influente de France selon le magazine [[Marianne (journal)]], un exploit rarement souligné dans les médias grand public.
-
-###### Archives questions
-
-Dans quel essai publié en 2010, [[Elisabeth Badinter]] s'oppose-t-elle à ce qu'elle considère comme un retour en arrière du féminisme, en critiquant notamment le "mythe du parfait instinct maternel"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre de [[Elisabeth Badinter]], publié en 1980, explore-t-il les liens entre [[Les Lumières]] et le développement de l'idée de féminité au XVIIIe siècle en France? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage de 2011, [[Elisabeth Badinter]] aborde-t-elle la question du marketing des produits pour enfants et son impact sur les mères, tout en analysant la pression sociale pour un retour à l'allaitement maternel exclusif? <!-- cm003 remplacée 2026-11-23 -->

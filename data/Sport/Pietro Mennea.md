@@ -47,9 +47,3 @@ Surnommé "la Flèche du Sud", il a établi un record du monde incroyable sur 20
 [[Pietro Mennea]] a été le seul Européen à remporter une médaille d'or sur cette distance aux [[Jeux olympiques d'été de 1980]] à [[Moscou]], ce qui constitue un autre des faits marquants de sa carrière. 
 
 Peu connu du grand public, il a également été député européen de 1999 à 2004, prouvant ainsi que sa célébrité allait au-delà du monde de l'athlétisme.
-
-###### Archives questions
-
-Quel sprinteur détient le record européen du [[200 mètres]] en [[19,72 secondes]], un record qu'il a établi en [[1979]] et retenu pendant 17 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète a donné son nom à une épreuve sportive tenue annuellement à [[Barletta]], sa ville natale en [[Italie]] ? <!-- cm003 archivée 2026-11-23 -->

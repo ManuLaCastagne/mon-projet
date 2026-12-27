@@ -43,11 +43,3 @@ Ces articles ont révélé au grand public les conditions particulièrement épr
 Un fait étonnant est que cette expression a marqué les esprits au point que certaines éditions du Tour ont vu des coureurs cinématographique de la même période, inspirant même le documentaire du même nom produit en 1925.
 
 En 1924, lors de cette même édition, [[Henri Pélissier]], l'un des figures emblématiques de cette époque, a quitté la course en protestation contre les conditions épuisantes, une première dans l’histoire du Tour de France.
-
-###### Archives questions
-
-Quel est le titre du reportage emblématique publié en 1924 dans [[Le Petit Parisien]] par [[Albert Londres]], décrivant les conditions exténuantes subies par les coureurs du [[Tour de France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme, créé par le journaliste [[Albert Londres]], est devenu célèbre après sa série d'articles en 1924 sur le [[Tour de France]] mettant en lumière les conditions difficiles des cyclistes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment se nomme la série d'enquêtes publiées en 1924 qui a révélé au grand public les dures épreuves vécues par les participants du [[Tour de France]], signée par [[Albert Londres]] ? <!-- cm003 remplacée 2026-11-23 -->

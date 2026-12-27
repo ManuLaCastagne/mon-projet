@@ -43,7 +43,3 @@ La capitale, [[Malé]], est l'une des plus petites capitales du monde par sa sup
 Un fait étonnant sur les Maldives est qu'elles possèdent le point culminant naturel le plus bas du monde, à seulement 2,4 mètres au-dessus du niveau de la mer, ce qui en fait un endroit particulièrement vulnérable à la montée des eaux due au changement climatique.
 
 Les Maldives ont obtenu leur indépendance du Royaume-Uni le 26 juillet 1965, et depuis, elles ont été connues pour leurs politiques de préservation marine, devenant l'un des premiers pays à déclarer un sanctuaire pour requins en 2010.
-
-###### Archives questions
-
-Quel pays d'[[Asie du Sud]], composé de 26 atolls, est situé au sud-ouest de [[Sri Lanka]] et de [[l'Inde]] dans l'océan Indien et a pour capitale Malé ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

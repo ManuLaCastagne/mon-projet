@@ -40,9 +40,3 @@ Il était le roi de [[Phylacé]] en Thessalie et était marié à [[Laodamie]], 
 Fait étonnant, peu connu : Protésilas fait partie des rares héros grecs à revenir brièvement dans le monde des vivants grâce à la prière dévouée de sa femme, qui obtint de [[Perséphone]] qu'il puisse retourner momentanément sur terre. 
 
 Cependant, le grand [[Homère]] le mentionne brièvement dans son œuvre l'[[Iliade]], indiquant qu'il n'a jamais eu l'occasion de montrer ses prouesses à [[Troie]], sous-entendant ainsi l'injustice de sa destinée.
-
-###### Archives questions
-
-Quel personnage, selon [[Homère]] dans l'[[Iliade]], s'illustre par sa bravoure mais trouve la mort rapidement après sa participation à la guerre qui a eu lieu autour de l'année [[1194 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel frère de [[Podarcès]] est célèbre dans la [[mythologie grecque]] pour sa chute, qui est aussi mentionnée dans des écrits attribués au poète [[Quintus de Smyrne]] autour du [[IVᵉ siècle]] après J.-C. ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

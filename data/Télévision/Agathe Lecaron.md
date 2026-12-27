@@ -46,11 +46,3 @@ Elle devient très populaire en France à partir de [[2011]], lorsqu'elle rejoin
 Un fait étonnant à son sujet est qu'elle a animé le jeu télévisé "[[La Bande à Michel]]" sur [[RTL-TVI]] au début de sa carrière, ce qui est peu connu du public français. 
 
 En [[2020]], elle élargit encore son audience en reprenant les commandes de l'émission scientifique "[[C'est toujours pas sorcier]]", destinée à rendre les sciences accessibles aux plus jeunes.
-
-###### Archives questions
-
-Quelle animatrice a repris les rênes de l'émission [[Les Maternelles]] sur [[France 5]] en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été chroniqueuse dans l'émission de [[Marc-Olivier Fogiel]], "[[T'empêches tout le monde de dormir]]", en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle présentatrice a animé le jeu télévisé "[[Incroyable mais vrai]]" sur [[TF1]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->

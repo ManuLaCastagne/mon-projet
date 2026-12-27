@@ -57,11 +57,3 @@ En 1777, à seulement 19 ans, il a défié les autorités françaises en navigua
 Fait étonnant : en 1824, lors de son voyage triomphal aux États-Unis, 75 villes ont été nommées en son honneur, un record qui témoigne de sa popularité auprès des Américains. 
 
 Revenu en France, il a également joué un rôle important lors de la [[Révolution française]] de 1789, contribuant à l'écriture de la [[Déclaration des droits de l'homme et du citoyen]].
-
-###### Archives questions
-
-Quel jeune aristocrate français, né en [[1757]], a joué un rôle crucial dans la [[Révolution américaine]] en rejoignant les troupes du [[général George Washington]] à l'âge de 19 ans ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
-
-Quel héros de la [[Révolution américaine]] a été nommé général dans l'armée continentale des [[États-Unis]] avant même la déclaration d'indépendance du pays en [[1777]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
-
-Quel militaire français a été invité par [[Histoire/Thomas Jefferson]] à poser la première pierre de l'[[Université de Virginie]] en raison de son statut d'ami proche des [[Pères fondateurs américains]] pendant et après la [[Révolution]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->

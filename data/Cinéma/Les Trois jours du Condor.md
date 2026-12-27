@@ -35,9 +35,3 @@ Dans quel film sorti en 1975, réalisé par [[Sydney Pollack]], retrouve-t-on [[
 ###### Description
 
 [[Les Trois jours du Condor]] est un thriller politique américain réalisé par [[Sydney Pollack]] et sorti en 1975. Le film est basé sur le roman "Six Days of the Condor" de [[James Grady]], publié en 1974. L'intrigue suit [[Joe Turner]], interprété par [[Robert Redford]], un analyste de la [[CIA]] qui découvre un complot à l'intérieur de l'agence, et doit échapper à ses poursuivants pour survivre. [[Faye Dunaway]] joue le rôle de [[Kathy Hale]], une femme impliquée malgré elle dans cette conspiration tendue.
-
-###### Archives questions
-
-Quel film d'espionnage, basé sur le roman "Six Days of the Condor" de [[James Grady]], a remporté le [[Hugo Award]] du "Meilleur film dramatique" en 1976? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel long-métrage, la chanson "It's You Again" de [[Dave Grusin]] fait-elle partie intégrante de la bande originale, renforçant ainsi l'atmosphère tendue et paranoïaque du film? <!-- cm003 archivée 2026-11-23 -->

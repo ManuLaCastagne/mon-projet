@@ -50,9 +50,3 @@ Il a remporté deux fois la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]],
 En dehors du cinéma, Kusturica est aussi le fondateur du village culturel et touristique [[Drvengrad]] en Serbie, qu'il a conçu et construit de ses propres mains à partir de 2003.
 
 Fait peu connu : il a également déclaré qu'il avait une "conduite d'ingénieur", puisqu'il a transformé une partie de sa maison en tunnel de sept kilomètres pour alimenter une centrale hydroélectrique, montrant ainsi sa passion pour l'ingénierie et l'autonomie énergétique.
-
-###### Archives questions
-
-Quel musicien et réalisateur a joué avec le groupe de rock balkanique [[The No Smoking Orchestra]] à partir de l'année 1999, combinant cinéma et musique dans sa carrière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a été fait [[Chevalier]] de la [[Légion d'honneur]] en France en 2011 pour sa contribution au cinéma et à la culture ? <!-- cm003 remplacée 2026-11-23 -->

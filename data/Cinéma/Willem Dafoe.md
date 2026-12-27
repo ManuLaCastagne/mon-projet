@@ -49,26 +49,6 @@ Fait étonnant, il détient le record pour le rôle de [[Jésus]] dans "La Derni
 
 En 2018, Dafoe a reçu une nomination à l'[[Oscar du meilleur acteur]] pour son rôle dans "The Florida Project", marquant ainsi sa quatrième nomination aux Oscars, sans jamais avoir remporté la statuette à ce jour.
 
-###### Archives questions
-
-Dans quel film de [[Martin Scorsese]] sorti en 1988, [[Willem Dafoe]] incarne-t-il [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, nommé [[Willem Dafoe]], a cofondé la troupe de théâtre expérimentale [[The Wooster Group]] en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le film de [[Sam Raimi]] de 2002, qui joue le rôle de [[Norman Osborn]], alias le [[Bouffon Vert]], l'antagoniste principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Martin Scorsese]] sorti en [[1988]] l'acteur [[Willem Dafoe]] incarne-t-il [[Jésus-Christ]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a joué le rôle de l'antagoniste principal, le [[Bouffon Vert]], dans le film [[Spider-Man]] de [[Sam Raimi]] sorti en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, nommé deux fois aux [[Oscars]], était âgé de [[33]] ans lorsqu'il a joué dans le film [[Platoon]] de [[Oliver Stone]], sorti en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur incarne Jésus dans ''[[La Dernière Tentation du Christ (film)|La Dernière Tentation du Christ]]'' de [[Martin Scorsese]] (1988) ? <!-- fusion 2026-12-22 : reprise de « William Dafoe », doublon -->
-
-Quel acteur joue le [[Bouffon vert]] dans ''[[Spider-Man (film)|Spider-Man]]'' de [[Sam Raimi]] (2002) ? <!-- fusion 2026-12-22 : reprise de « William Dafoe », doublon -->
-
-Quel acteur est nommé à l'[[Oscar du meilleur acteur dans un second rôle]] pour le sergent Elias dans ''[[Platoon]]'' d'[[Oliver Stone]] ? <!-- fusion 2026-12-22 : reprise de « William Dafoe », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « William Dafoe » -->

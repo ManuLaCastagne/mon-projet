@@ -43,11 +43,3 @@ Quelle capitale sud-américaine, divisée en 37 communes, concentre environ un t
 ###### Description
 
 [[Santiago]], la capitale dynamique du [[Chili]], est située dans la vallée centrale du pays, entourée par la majestueuse [[cordillère des Andes]]. Fondée en 1541 par le conquistador espagnol [[Pedro de Valdivia]], la ville a depuis évolué pour devenir un important centre culturel, politique et économique en [[Amérique latine]]. En 1962, [[Santiago]] a accueilli la Coupe du Monde de la FIFA, marquant un moment mémorable dans son histoire sportive. Parmi ses nombreux lieux emblématiques, le [[Cerro San Cristóbal]] offre une vue panoramique spectaculaire de la ville, attirant à la fois les habitants et les touristes.
-
-###### Archives questions
-
-Quel est le nom de la ville où se situe le [[Cerro San Cristóbal]], une colline emblématique surplombant la métropole depuis 1903 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la capitale de [[Chili]] qui a été fondée en 1541 par le conquistador [[Pedro de Valdivia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la ville d'[[Amérique du Sud]] qui fut le témoin de la visite historique du [[Pape Jean-Paul II]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Un fait étonnant à propos de [[Pandore]], souvent méconnu, est que son nom si
 Elle est surtout célèbre pour avoir ouvert une jarre, souvent appelée à tort "boîte de Pandore", qui a libéré tous les maux de l'humanité, à l'exception de l'espérance, qui est restée enfermée.
 
 Le mythe de [[Pandore]] est mentionné dans la "[[Théogonie]]" d'[[Hésiode]], un texte poétique majeur composé autour de l'an 700 av. J.-C., qui explore les origines des dieux et des hommes dans la culture grecque.
-
-###### Archives questions
-
-Quel personnage mythologique grec est connue pour avoir ouvert une boîte libérant tous les maux de l'humanité, selon [[Hésiode]] dans sa [[Théogonie]] écrite au VIIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Une de ses réalisations les moins connues est son influence sur les fortificati
 Son génie militaire et sa capacité à mobiliser des armées ont fait de lui une figure clé dans l'histoire militaire : il a organisé la conscription qui a permis à la France de lever une armée de 1,5 million de soldats en un temps record. 
 
 En 1795, [[Lazare Carnot]] fut également l'un des directeurs du Directoire, un des nouveaux organes gouvernementaux mis en place après la Terreur, avant de s'exiler en [[Saxe]] et plus tard à [[Varsovie]] après le coup d'État du 18 Brumaire en 1799.
-
-###### Archives questions
-
-Quel membre de la [[Convention nationale]], lié à l'essor de la [[polytechnique]], a été exilé après la chute de [[Napoléon Bonaparte]] et a fini ses jours en tant que professeur en [[Prusse]] ? <!-- cm003 archivée 2026-11-23 -->

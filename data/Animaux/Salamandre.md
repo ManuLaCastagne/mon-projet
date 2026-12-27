@@ -34,9 +34,3 @@ Elle est célèbre pour sa capacité à régénérer des membres perdus, une qua
 Fait étonnant : la [[Salamandre Terrestre]] du genre [[Plethodon]] détient le record de longévité pour un amphibien de petite taille, vivant jusqu'à 55 ans, dépassant ainsi la longévité de nombreux animaux de taille similaire. 
 
 Dans la mythologie médiévale, elle était réputée pour sa capacité à survivre au feu, une croyance perpétuée par des auteurs comme [[Pline l'Ancien]] dès le 1er siècle.
-
-###### Archives questions
-
-Quel animal, connu pour sa capacité à régénérer ses membres perdus, partage son nom avec une constellation nommée par [[Johann Bayer]] en [[1603]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit amphibien, souvent confondu avec le triton, a donné son nom à [[l'ordre]] des urodèles, une classification mise en avant pour la première fois par [[Josephus Nicolaus Laurenti]] en [[1768]] ? <!-- cm003 archivée 2026-11-23 -->

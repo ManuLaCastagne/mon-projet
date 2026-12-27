@@ -41,7 +41,3 @@ Un fait surprenant est que [[Jean le Bon]] a été capturé par les Anglais lors
 Son emprisonnement a conduit au traité de [[Brétigny]], qui a été signé pour sa libération, échangeant son retour contre une rançon colossale et la cession de territoires français importants. 
 
 Malgré ces difficultés, [[Jean le Bon]] a laissé un héritage durable en instaurant des institutions telles que le Franc en [[1360]], contribuant ainsi durablement à l'économie française.
-
-###### Archives questions
-
-Quel [[monarque français]] a créé l'[[Ordre de l'Étoile]] en [[1351]], une tentative de renforcer la loyauté de ses vassaux à travers un ordre de chevalerie ? <!-- cm003 remplacée 2026-11-23 -->

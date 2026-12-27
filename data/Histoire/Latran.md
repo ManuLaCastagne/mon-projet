@@ -48,9 +48,3 @@ Ce complexe monumental comprend notamment la Basilique de [[Saint-Jean-de-Latran
 Un fait étonnant est que la [[Basilique]] de [[Saint-Jean-de-Latran]] possède le trône papal, ce qui en fait techniquement, et non la Basilique [[Saint-Pierre]], l'église la plus prestigieuse de la chrétienté. 
 
 En  Lateran, vous pouvez également trouver le [[Palais du Latran]], qui a été la résidence officielle des [[Papes]] jusqu'à ce que ceux-ci déménagent au [[Vatican]] au XIVe siècle.
-
-###### Archives questions
-
-Quel mot désigne les conciles qui furent tenus notamment en [[1123]], [[1139]], [[1179]] et [[1215]] afin de traiter des réformes importantes de l'Église? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la basilique, parmi les quatre majeures de [[Rome]], qui est considérée comme la cathédrale de l'évêque de Rome, le [[pape]]? <!-- cm003 remplacée 2026-11-23 -->

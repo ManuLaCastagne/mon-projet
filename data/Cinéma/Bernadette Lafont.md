@@ -44,11 +44,3 @@ Quelle actrice nîmoise épouse à 18 ans l'acteur [[Gérard Blain]] et le suit 
 ###### Description
 
 [[Bernadette Lafont]] est une actrice française emblématique, née le 28 octobre 1938 à [[Nîmes]]. Elle connaît son premier grand succès avec le film [[Les Mistons]] réalisé par [[François Truffaut]] en 1957, marquant le début d'une carrière prolifique. En 1986, elle remporte le César de la meilleure actrice pour son rôle dans "L'Effrontée" de [[Claude Miller]]. Bernadette Lafont est décédée le 25 juillet 2013 à [[Nîmes]], laissant derrière elle une riche contribution au cinéma français.
-
-###### Archives questions
-
-Quel membre emblématique de la [[Nouvelle Vague]] française a remporté le [[César de la meilleure actrice dans un second rôle]] en 1986 pour le film "[[L'Effrontée]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française, souvent surnommée la [[Muse de la Nouvelle Vague]], a débuté sa carrière avec le court-métrage "[[Les Mistons]]" de [[François Truffaut]] en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'actrice qui a interprété le rôle principal dans le film "[[La Fiancée du pirate]]" en 1969, marquant un tournant dans le cinéma féministe en France ? <!-- cm003 remplacée 2026-11-23 -->

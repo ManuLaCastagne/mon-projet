@@ -45,7 +45,3 @@ Ce recueil, qui se divise en huit sections, est considéré comme une exploratio
 Fait étonnant : c'est l'un des rares ouvrages que [[Rimbaud]] ait publiés lui-même, payant de sa poche pour l'impression, ce qui était inhabituel pour un jeune poète de l'époque, alors âgé d'à peine 19 ans. 
 
 Enfin, une anecdote curieuse concernant l'œuvre est que seules quelques dizaines d'exemplaires de la première édition ont réellement été distribuées par l'imprimeur en [[Belgique]], la majorité ayant été détruite, rendant ces rares exemplaires particulièrement précieux pour les collectionneurs aujourd'hui.
-
-###### Archives questions
-
-Quel est le titre du recueil poétique écrit par [[Arthur Rimbaud]] publié en 1873, qui représente une rupture avec la poésie traditionnelle de son époque ? <!-- cm003 remplacée 2026-11-23 -->

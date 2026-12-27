@@ -48,9 +48,3 @@ La ville est tristement célèbre pour avoir été la cible du premier bombardem
 Hiroshima abrite aujourd'hui le [[Parc du Mémorial de la Paix]], un site classé au [[patrimoine mondial de l'UNESCO]] en 1996, dédié à la mémoire des victimes du bombardement. 
 
 Un fait étonnant est que l'arbre [[Phoenix]] ou [[Aogiri]], situé à quelques centaines de mètres de l'hypocentre de la bombe, a survécu à l'explosion et continue de croître, symbolisant la résilience de la ville.
-
-###### Archives questions
-
-Quelle ville, située sur l'île de [[Honshu]], est connue pour son [[Dôme de Genbaku]] ou [[Dôme de la bombe A]], devenu un [[site du patrimoine mondial de l'UNESCO]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville japonaise abrite le [[Parc du Mémorial de la Paix]], inauguré en 1954, dédié aux événements survenus le [[6 août 1945]] ? <!-- cm003 remplacée 2026-11-23 -->

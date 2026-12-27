@@ -47,7 +47,3 @@ Les récits mythologiques représentent souvent [[Shiva]] avec un troisième œi
 Un fait étonnant est que, lors d'une danse divine appelée [[Tandava]], [[Shiva]] est censé avoir créé le cycle de destruction et de renouvellement du monde, une symbolique qui aurait inspiré certains concepts modernes de cosmologie. 
 
 Par ailleurs, le [[temple de Brihadesvara]], construit en 1010 sous le règne de [[Raja Raja Chola I]], est l'une des plus grandes structures dédiées à [[Shiva]], soulignant l'influence durable du dieu dans l'architecture religieuse indienne.
-
-###### Archives questions
-
-Quelle divinité de l'[[hindouisme]] considéré à la fois comme le [[Destructeur]] (à l'instar de Brahma) et le [[Créateur]] (Vishnou) dirige le monde de sa danse cosmique ? <!-- cm003 remplacée 2026-11-23 -->

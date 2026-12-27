@@ -51,11 +51,3 @@ En 1998, il remporte trois [[Victoires de la Musique]] pour son album "Fantaisie
 Fait étonnant : [[Alain Bashung]] a également été acteur et a joué dans le film "Ma sœur chinoise" en 1986, démontrant sa polyvalence artistique. 
 
 Mort en 2009, il continue d'influencer de nombreux artistes et reste une référence incontournable de la scène musicale française.
-
-###### Archives questions
-
-Quelle icône du rock français, décédée en 2009, a marqué la scène musicale avec l'album "[[Osez Joséphine]]" sorti en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a collaboré avec [[Serge Gainsbourg]] pour la chanson "Monsieur William" en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a été récompensé par dix [[Victoires de la Musique]], dont trois à titre posthume, marquant une reconnaissance record dans l'histoire de cette cérémonie ? <!-- cm003 remplacée 2026-11-23 -->

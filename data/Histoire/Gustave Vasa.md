@@ -43,9 +43,3 @@ Son règne, qui s'étend jusqu'à sa mort en 1560, est caractérisé par une sé
 Fait étonnant, afin de financer ces réformes et l'indépendance, [[Gustave Vasa]] a saisi les biens de l'église catholique, ce qui a entraîné une scission radicale avec la papauté et a allégé considérablement les coffres de l'État en annulant la dette suédoise à cette période. 
 
 Également connu pour sa capacité à créer une marine nationale, il a établi une importance stratégique et militaire qui perdure, faisant de la Suède une puissance navale notable de la mer Baltique.
-
-###### Archives questions
-
-Quel monarque a lancé la [[réforme protestante]] en [[Suède]] en [[1527]], modifiant ainsi la religion officielle du pays ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a dirigé la révolte contre [[Christian II de Danemark]] pendant la [[Guerre de Libération suédoise]] qui a conduit à l'indépendance de la [[Suède]] ? <!-- cm003 remplacée 2026-11-23 -->

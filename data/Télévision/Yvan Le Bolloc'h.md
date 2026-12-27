@@ -47,11 +47,3 @@ Son personnage, [[Jean-Claude Convenant]], a marqué les esprits par son humour 
 Outre son succès à l'écran, [[Yvan Le Bolloc'h]] est aussi un talentueux musicien qui mène, depuis [[2006]], une carrière dans le groupe de musique [[Ma guitare s'appelle revient]], alliant humour et musique gitane. 
 
 Un fait surprenant sur lui est qu'il a retiré à une vitesse impressionnante une partie de son habillement lors d'un concert, établissant ainsi un record insolite de rapidité de déshabillage pour une œuvre caritative.
-
-###### Archives questions
-
-Qui a interprété le rôle de [[Jean-Claude Convenant]] dans la série populaire "[[Caméra Café]]" et a marqué le public par son personnage de commercial déjanté ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a co-créé la série humoristique culte "[[Caméra Café]]" diffusée pour la première fois en 2001 sur [[M6]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a présenté l'émission "[[T'empêches tout le monde de dormir]]" en 2007 sur [[M6]] en parallèle de sa carrière d'acteur ? <!-- cm003 remplacée 2026-11-23 -->

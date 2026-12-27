@@ -51,7 +51,3 @@ Quel auteur allemand a exploré les thèmes de la dualité de l'existence et de 
 Un fait étonnant sur [[Hermann Hesse]] est qu'il est un fervent collectionneur de papillons et possédait l'une des plus grandes collections privées d'Europe au début du XXe siècle. 
 
 En 1919, il s'installe en Suisse, à [[Montagnola]], où il écrit plusieurs de ses œuvres majeures, y compris [[Le Loup des steppes]], publié en 1927, un autre classique qui interroge la dualité de la nature humaine.
-
-###### Archives questions
-
-Quel auteur a remporté le [[Prix Nobel de littérature]] en 1946 pour son œuvre marquante sur les dilemmes de l'existence humaine ? <!-- cm003 remplacée 2026-11-23 -->

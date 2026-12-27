@@ -48,11 +48,3 @@ Cette région a été reconnue pour la première fois administrativement en 1668
 Un fait étonnant est que le [[Perche]] abrite la ville de [[Nogent-le-Rotrou]], qui était au XIXe siècle l'un des centres les plus importants de la production de clous en [[Europe]] avec plusieurs centaines d'artisans spécialisés. 
 
 Le parc naturel régional du [[Perche]], créé en 1998, s'étend sur environ 182 000 hectares et propose de nombreuses activités de plein air, protégeant ainsi un environnement riche et varié.
-
-###### Archives questions
-
-Dans quelle région historique [[française]], située au sud de la [[Normandie]], trouve-t-on un paysage de collines verdoyantes depuis le Moyen Âge, connu pour sa ruralité authentique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire, intégré partiellement à la région des [[Pays de la Loire]] et partiellement à celle de la [[Normandie]], était une importante région de production de flocons d’avoine et connu pour ses haras ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département actuel de la France tire son nom d'une ancienne province qui fut intégrée à la [[Normandie]] en 1790 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,11 +46,3 @@ Le concept unique de l'émission repose sur l'idée d'inviter trois personnalit�
 Un fait étonnant à propos de [[La Parenthèse inattendue]] est qu'elle a remporté un trophée des Lauriers TV Awards en [[2014]], soulignant son succès critique malgré sa relativement courte diffusion de seulement trois saisons. 
 
 En dépit de son arrêt en [[2014]], l'émission est toujours saluée pour sa capacité à révéler des facettes intimes des invités souvent méconnues du grand public.
-
-###### Archives questions
-
-Quel concept télévisuel a permis à des artistes de différents horizons comme [[Élie Semoun]], [[Zazie]], et [[Pierre Palmade]] de se retrouver ensemble et de discuter de leurs parcours personnels et professionnels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé de [[Frédéric Lopez]], diffusé pour la première fois en [[2012]], réunissait trois personnalités dans une maison de campagne pour partager des confidences et des anecdotes inédites ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission, dont le dernier épisode a été diffusé en [[2014]], offrait aux célébrités l'opportunité de se découvrir sous un jour nouveau et de sortir des chemins battus de leur vie publique ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

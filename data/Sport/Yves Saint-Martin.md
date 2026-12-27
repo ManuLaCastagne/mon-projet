@@ -46,11 +46,3 @@ Il a marqué sa carrière en remportant son premier prix prestigieux à l'âge d
 Un fait étonnant sur [[Yves Saint-Martin]] est qu'il est le recordman des plus nombreuses victoires dans l'[[Arc de Triomphe]], avec quatre triomphes dans cette course emblématique. 
 
 En 1997, après avoir pratiqué pendant plus de quatre décennies, [[Yves Saint-Martin]] a pris sa retraite à l'âge de 56 ans, laissant derrière lui un palmarès impressionnant et une empreinte indélébile dans le monde des courses.
-
-###### Archives questions
-
-Quel cavalier a remporté la compétition du [[Prix de l'Arc de Triomphe]] en 1957 à l'âge de 19 ans, devenant ainsi le plus jeune vainqueur de cet événement prestigieux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a été désigné meilleur jockey français à 15 reprises entre 1958 et 1986, marquant ainsi l'histoire des courses hippiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1974, quel célèbre jockey français a remporté huit des neuf courses lors d’un même meeting à [[Longchamp]] ? <!-- cm003 archivée 2026-11-23 -->

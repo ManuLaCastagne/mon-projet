@@ -47,7 +47,3 @@ Les productions innovantes de [[Ballets Russes]], qui ont révolutionné l'art d
 Un fait étonnant est que le ballet "Le Sacre du printemps", présenté pour la première fois en 1913 par la compagnie, a provoqué un tel scandale à sa première qu'il a mené à une émeute dans le public. 
 
 [[Les Ballets Russes]], bien qu'ils aient été dissous en 1929 après la mort de [[Serge Diaghilev]], continuent d'influencer le ballet classique et moderne à travers le monde aujourd'hui.
-
-###### Archives questions
-
-Quel ensemble de danseurs a contribué à introduire la musique de [[Claude Debussy]] dans le répertoire de ballet avec l'œuvre [[Prélude à l'après-midi d'un faune]] en 1912 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -52,14 +52,6 @@ Un fait étonnant à propos de [[Thérèse]] est qu'elle fut la [[première femm
 
 En plus de ses écrits spirituels, [[Thérèse d'Avila|Sainte-Thérèse-d'Avila]] est aussi notable pour avoir fondé 17 couvents de carmélites réformées de son vivant.
 
-###### Archives questions
-
-Quelle sainte, entrée en 1536 au carmel d'Avila, [[Le Bernin]] représenta-t-il en état d'extase près d'un ange tenant une flèche appelé la [[Transverbération]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel saint catholique est né à [[Gotarrendura]] près d'[[Ávila]] en 1515 et est connu pour ses œuvres mystiques, notamment « Le Château intérieur » ? <!-- cm034 corrigée 2026-11-25 -->
-
-En quelle sainte catholique, reconnue comme l'une des figures centrales lors de la [[Contre-Réforme]], a-t-elle été canonisée par le pape [[Grégoire XV]] en 1622 ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Thérèse d'Avila|Sainte-Thérèse-d'Avila]], née en 1515 à [[Gotarrendura]], près d'[[Avila]], en [[Espagne]], est une figure majeure de la mystique chrétienne et réformatrice de l'ordre du [[Carmel]]. <!-- cm034 corrigée 2026-11-25 -->

@@ -45,7 +45,3 @@ Elle a été interprétée par un ensemble de 45 artistes célèbres regroupés 
 Fait étonnant : en moins de quatre mois après sa sortie, la chanson a permis de récolter plus de 60 millions de dollars pour lutter contre la famine en [[Éthiopie]], ce qui constitue l'une des collectes de fonds les plus rapides et importantes jamais réalisées par une chanson. 
 
 En 1986, "We Are the World" a remporté trois [[Grammy Awards]], y compris celui de l'enregistrement de l'année, renforçant ainsi son impact musical et humanitaire.
-
-###### Archives questions
-
-Quel morceau caritatif a remporté quatre [[Grammy Awards]] en 1986, y compris celui de la [[Chanson de l'année]] ? <!-- cm003 remplacée 2026-11-23 -->

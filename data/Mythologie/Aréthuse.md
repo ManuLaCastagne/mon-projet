@@ -41,7 +41,3 @@ Son histoire est située principalement sur l'île d'[[Ortygie]], près de [[Syr
 Un fait étonnant à propos d'[[Aréthuse]] est que l'on croit que sa fontaine est alimentée par un cours d'eau souterrain qui traverserait la mer Ionienne depuis la Grèce, bien que cette affirmation soit en réalité un mythe poétique plus qu'une réalité géologique. 
 
 En 1797, lors de fouilles archéologiques, on a découvert des pièces représentant [[Aréthuse]], ce qui témoigne de l'importance de son culte et de sa renommée à travers le monde grec antique.
-
-###### Archives questions
-
-Quel nymphe a été transformée en source pour échapper à [[Apollon]] sur l'île d'[[Ortygie]]? <!-- cm003 remplacée 2026-11-23 -->

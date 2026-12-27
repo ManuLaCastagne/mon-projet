@@ -49,9 +49,3 @@ Quelle danseuse figure sur la première affiche de [[Henri de Toulouse-Lautrec]]
 Un fait étonnant à propos de [[La Goulue]] est qu'elle a gagné son surnom pour avoir l'habitude de terminer les boissons des clients tout en dansant. 
 
 Après avoir quitté le [[Moulin Rouge]] en 1895, elle s'est essayée à plusieurs carrières différentes, y compris celle de dompteuse de lions, avant de finir sa vie dans l'anonymat en 1929.
-
-###### Archives questions
-
-Quelle danseuse fut surnommée La Goulue par [[Charles Zidler]] pour son appétit vorace lors des repas pendant les années 1890 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage, incarné par Louise Weber, est devenue célèbre pour sa routine de [[can-can]] endiablée, immortalisée dans les affiches créées par [[Henri de Toulouse-Lautrec]] en 1891 ? <!-- cm003 remplacée 2026-11-23 -->

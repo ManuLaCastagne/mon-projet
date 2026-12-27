@@ -51,7 +51,3 @@ En 1998, il remporte le [[Booker Prize]] pour son roman "[[Amsterdam]]", consoli
 Un fait surprenant à son sujet est qu'il est surnommé "Ian Macabre" en raison de ses débuts littéraires et de leurs thèmes souvent sombres et inquiétants. 
 
 Electromécanicien à ses débuts, [[Ian McEwan]] s'est fréquemment inspiré de son passé et de ses voyages pour créer des récits captivants qui interrogent la condition humaine.
-
-###### Archives questions
-
-Qui est l'auteur du roman satirique [[Solar]], publié en 2010, et considéré pour son exploration des questions de réchauffement climatique et de morale scientifique ? <!-- cm003 remplacée 2026-11-23 -->

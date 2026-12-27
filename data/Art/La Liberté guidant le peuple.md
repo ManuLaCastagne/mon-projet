@@ -49,9 +49,3 @@ Cette œuvre emblématique, exposée pour la première fois au [[Salon de Paris]
 Un fait étonnant est que la toile a été achetée par le roi [[Louis-Philippe]], qui voyait en elle un symbole de réconciliation nationale malgré son contenu révolutionnaire.
 
 Pour une question de quiz, on peut noter que contrairement à l'idée reçue, le personnage féminin central n'est pas [[Marianne (journal)]], mais une allégorie de la Liberté, torse nu et armée, unissant les classes sociales dans leur lutte pour la liberté.
-
-###### Archives questions
-
-Quelle œuvre d'art, exposée pour la première fois au [[Salon]] de [[Paris]] en 1831, illustre l'allégorie de la liberté avec un mélange de réalisme et de romantisme, incarnée par plusieurs personnages, dont un garçon de la rue brandissant des pistolets ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre, comprenant des éléments symboliques tels que la [[Tour Notre-Dame]] en arrière-plan, est considéré comme une célébration des principes républicains après la chute de [[Charles X]] en 1830 ? <!-- cm003 remplacée 2026-11-23 -->

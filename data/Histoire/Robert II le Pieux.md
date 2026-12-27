@@ -30,7 +30,3 @@ revue_claude: 2026-12-06
 Quel roi capétien, fils d'[[Hugues Capet]], a régné de 996 à 1031 ?
 
 ###### Description
-
-###### Archives questions
-
-Quel surnom était attribué à [[Robert II]] de France, qui régna de 996 à 1031, notamment pour sa tendance à favoriser l'Église et à promouvoir le christianisme ? <!-- cm003 remplacée 2026-11-23 -->

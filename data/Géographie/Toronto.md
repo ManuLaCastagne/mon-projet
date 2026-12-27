@@ -53,14 +53,6 @@ Une particularité surprenante de [[Toronto]] est qu'elle abrite le [[PATH]], le
 
 Chaque année, le [[Festival international du film de Toronto]], lancé en 1976, attire des centaines de milliers de cinéphiles et est reconnu comme l'un des plus influents du monde.
 
-###### Archives questions
-
-Dans quelle ville canadienne se déroule annuellement le [[festival international du film de Toronto]], l'un des événements cinématographiques les plus prestigieux depuis sa création en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lieu de création de la [[NBA]] en [[1946]] ? <!-- fusion 2026-12-22 : reprise de « Toronto », écartée à la main -->
-
-Dans quelle ville les [[Maple Leafs]], équipe emblématique de la [[Ligue nationale de hockey]], jouent-ils leurs matchs à domicile ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Toronto » -->

@@ -48,7 +48,3 @@ Inscrite au patrimoine mondial de l'[[UNESCO]] depuis 1987, elle est reconnue po
 La ville a été conçue pour figurer comme un symbole de l'avenir du pays, avec des structures impressionnantes comme la [[Catedral Metropolitana Nossa Senhora Aparecida]] et le [[Congresso Nacional]]. 
 
 Située dans le [[District fédéral (Brésil)|District fédéral]], Brasilia se distingue par son plan en forme d'avion, une idée visionnaire qui reflète le désir du Brésil de s'élever sur la scène internationale.
-
-###### Archives questions
-
-Quel est le nom de la ville conçue en forme d'oiseau ou d'avion, dont la construction a commencé dans les années 1950 pour remplacer [[Rio de Janeiro]] comme capitale du pays ? <!-- cm003 remplacée 2026-11-23 -->

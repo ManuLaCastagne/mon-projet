@@ -49,11 +49,3 @@ Il a commencé sa carrière en tant que correspondant régional pour [[France 3]
 Fait étonnant : [[Laurent Bignolas]] a été nominé au festival de la télévision de [[Monte-Carlo]] pour le prix de la meilleure émission d'actualité en 2003, un exploit rare pour un présentateur français. 
 
 En 2017, il a pris les rênes de l'émission matinale « [[Télématin]] » sur [[France 2]], succédant à [[William Leymergie]].
-
-###### Archives questions
-
-Dans quelle émission de [[France 2]] Laurent Bignolas a-t-il succédé à [[William Leymergie]] en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur a dirigé le magazine d'aventures [[Faut pas rêver]] sur [[France 3]] à partir de [[1999]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a commencé sa carrière télévisuelle en co-animant [[Télématin]] tout en devenant plus tard animateur de [[Thalassa]] au début des années [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,7 +37,3 @@ Quel remake américain réalisé par [[Gore Verbinski]] met en scène la journal
 ###### Description
 
 Le film [[The Ring]], réalisé par [[Gore Verbinski]], est sorti en 2002 et est un remake du film japonais [[Ring]] réalisé par [[Hideo Nakata]] en 1998. Ce thriller horrifique suit la journaliste [[Rachel Keller]], interprétée par [[Naomi Watts]], qui enquête sur une mystérieuse cassette vidéo qui entraîne la mort de ses visionneurs sept jours après l'avoir regardée. L'histoire est centrée autour de [[Samara Morgan]], une jeune fille au passé troublé, dont l'esprit vengeur est lié à la vidéo maudite. [[The Ring]] a connu un grand succès commercial, récoltant plus de 249 millions de dollars au box-office mondial, relançant ainsi l'intérêt pour le cinéma d'horreur en Occident.
-
-###### Archives questions
-
-Dans quel film la protagoniste découvre-t-elle un mystérieux anneau d'eau après avoir visionné une bande vidéo maudite ? <!-- cm003 archivée 2026-11-23 -->

@@ -49,11 +49,3 @@ Née le 17 septembre 1971 à [[Brevnov]] en [[Tchécoslovaquie]], elle a commenc
 En 1998, elle a épousé le célèbre footballeur [[Christian Karembeu]], ce qui l'a propulsée au-devant de la scène médiatique. 
 
 Adriana a également participé à l'émission "[[Danse avec les stars]]" en 2011, illustrant sa polyvalence et son charisme à travers différents formats télévisés.
-
-###### Archives questions
-
-Quel mannequin d'origine slovaque a coanimé l'émission [[Les Pouvoirs extraordinaires du corps humain]] avec [[Michel Cymes]] depuis [[France]] 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité télévisuelle née en [[Slovaquie]] détient le record pour les plus longues jambes chez les mannequins femmes dans le [[Livre Guinness des records]] en [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a incarné le rôle d'[[Andrea]] dans la série française [[Section de recherches]] diffusée sur [[TF1]] de [[2006]] à [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->

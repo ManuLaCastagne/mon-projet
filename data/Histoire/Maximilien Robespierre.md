@@ -41,7 +41,3 @@ En 1793, il est un des principaux instigateurs du [[Règne de la Terreur]], pér
 Fait peu connu, avant d'être surnommé "l'Incorruptible", Robespierre a défendu l'abolition de la peine de mort dans un discours en 1791, une position qui a radicalement changé par la suite. 
 
 Il trouve sa fin tragique en 1794, guillotiné à Paris, marquant ainsi la fin du mouvement radical qu'il avait contribué à instituer.
-
-###### Archives questions
-
-Quel membre influent du [[Comité de salut public]] a été exécuté par ses pairs le 28 juillet [[1794]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -38,11 +38,3 @@ Quel magazine de France 2 a été présenté successivement par [[Nicolas Poinca
 [[Complément d’enquête]] est une émission d'investigation française diffusée depuis 2001 sur [[France 2]], qui explore des sujets d'actualité à travers des reportages approfondis. Créée par [[Benoît Duquesne]], l’émission a su se démarquer par sa capacité à aborder des thématiques complexes avec rigueur et pertinence, attirant régulièrement un large public. En 2003, un épisode marquant sur un réseau de trafic de drogue a conduit à la réouverture d'une enquête judiciaire, soulignant l'impact concret que peut avoir l'émission. 
 
 Un fait étonnant est que [[Complément d’enquête]] a diffusé son 100e épisode en 2010, un jalon rare pour une émission de ce type, la positionnant comme une référence en matière de journalisme télévisé en France.
-
-###### Archives questions
-
-En quelle année l'émission [[Complément d’enquête]] a-t-elle diffusé une enquête sur le scandale médical du [[Mediator]] qui secoua la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sujet d'enquête audacieux a été abordé par [[Complément d’enquête]] en 2010, abordant le lien entre la disparition du journaliste [[Guy-André Kieffer]] et des personnalités politiques africaines ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le thème central examiné par [[Complément d’enquête]] lors de son reportage de l'année 2018 sur l'impact sociétal des plateformes de [[VTC]] en France ? <!-- cm003 remplacée 2026-11-23 -->

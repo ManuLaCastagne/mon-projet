@@ -35,9 +35,3 @@ Quel groupe écossais tire de son album « Once Upon a Time » le single « Aliv
 [[Simple Minds]] est un groupe de rock écossais formé à [[Glasgow]] en 1977. Ils sont principalement connus pour leur tube planétaire "[[Don't You (Forget About Me)]]", qui est devenu célèbre après avoir été inclus dans la bande originale du film "[[The Breakfast Club]]". 
 
 Fait étonnant : leur album "[[Street Fighting Years]]" de 1989 a été classé numéro un au [[Royaume-Uni]] pendant quatre semaines consécutives. Le groupe a vendu plus de 70 millions de disques à travers le monde, ce qui en fait l'un des groupes les plus vendus de l'histoire du rock.
-
-###### Archives questions
-
-Quel groupe de [[Glasgow]], formé en [[1977]], a connu un succès mondial avec le titre associé au film [[The Breakfast Club]] avec [[Don't You (Forget About Me)]] avec notamment [[Jim Kerr]] et [[Charlie Burchill]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble musical, évoluant du [[post-punk]] vers le [[stadium rock]] dans les années 80, est connu pour l’album [[Once Upon a Time]] ? <!-- cm003 remplacée 2026-11-23 -->

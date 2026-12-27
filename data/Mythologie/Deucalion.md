@@ -39,7 +39,3 @@ Selon le mythe, il construit une arche avec sa femme [[Pyrrha]], et après neuf 
 Un fait étonnant est que la légende de [[Deucalion]] est considérée par de nombreux historiens comme l'une des premières références à un déluge, bien avant la rédaction de l'épopée de [[Gilgamesh]] ou de l'histoire de [[Noé]] dans la Bible.  
   
 Dans certaines versions du mythe, [[Deucalion]] et [[Pyrrha]] recréent l'humanité en lançant des pierres derrière eux, ces dernières se transformant en hommes et femmes, ce qui démontre la puissance symbolique de la [[mythologie grecque]] pour expliquer la régénération après une catastrophe.
-
-###### Archives questions
-
-Quel fils de [[Prométhée]], devenu roi des [[Grecs]], est associé à une légende analogue à celle de [[Noé]] selon les traditions anciennes de [[Thessalie]] datant de la période hellénistique ? <!-- cm003 archivée 2026-11-23 -->

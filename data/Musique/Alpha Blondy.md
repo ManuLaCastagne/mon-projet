@@ -48,11 +48,3 @@ Il a fondé son groupe, [[Solar System]], en 1985 et s’est distingué grâce �
 Un fait surprenant est qu'en 1992, son album "Apartheid is Nazism" a constitué un acte militant fort, illustrant son engagement contre les injustices, bien que le titre ait été controversé. 
 
 Alpha Blondy a également réussi la performance exceptionnelle de chanter en sept langues différentes dans ses chansons, dont le français, l'anglais et le dioula, ce qui pourrait surprendre les participants d'un quiz sur cet artiste polyvalent.
-
-###### Archives questions
-
-Quel chanteur, né sous le nom de [[Seydou Koné]] en 1953 à [[Dimbokro]], est connu pour son engagement pour la paix en [[Côte d'Ivoire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste ivoirien a sorti l'album "[[Jérusalem]]" en 1986, enregistré en partie avec le groupe [[The Wailers]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a été nommé [[Ambassadeur des Nations Unies pour la paix]] en 2005 grâce à son influence et son message de réconciliation à travers ses chansons ? <!-- cm003 remplacée 2026-11-23 -->

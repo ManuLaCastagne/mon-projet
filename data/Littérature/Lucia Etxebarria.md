@@ -45,11 +45,3 @@ Originaire de [[Valence]], [[Lucia]] a été propulsée sur la scène littérair
 Un fait étonnant est qu'elle est la [[première femme]] à recevoir le prestigieux prix Planeta en 2004 pour son roman "Un milagro en equilibrio", faisant d'elle une figure incontournable de la littérature espagnole contemporaine.
 
 Ce prix récompense la qualité littéraire de [[Lucia Etxebarria]] et son habileté à traduire les complexités de l'âme humaine en littérature.
-
-###### Archives questions
-
-Quel écrivain a étudié à l'[[Université Complutense de Madrid]] et est souvent associée au mouvement littéraire de la [[Nueva Narrativa]] dans les années 1990 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle romancière, née en 1966, a aiguisé son style distinctif en combinant des thèmes controversés avec une exploration de la psyché féminine, notamment dans "[[Amor, curiosidad, prozac y dudas]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur espagnol a remporté le [[Prix Planeta]] en 2004 avec son roman "[[Un milagro en equilibrio]]" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Ripley est l'une des premières héroïnes d'action au cinéma, révolutionnant 
 Un fait étonnant est que [[Sigourney Weaver]] a été nommée pour l'[[Oscar de la meilleure actrice]] en 1987 pour son rôle de Ripley dans « [[Aliens]] », une reconnaissance exceptionnelle pour un film de science-fiction, un genre rarement distingué par l'Académie des Oscars. 
 
 Le personnage d'Ellen Ripley est également notable pour son retour dans plusieurs suites de la série, avec une incarnation mémorable dans [[Alien 3]] en 1992, marquée par la décision audacieuse de clore son arc narratif par la mort du personnage.
-
-###### Archives questions
-
-Quel protagoniste iconique est retourné dans la suite de [[James Cameron]], [[Aliens]], sortie en 1986, pour affronter une horde de [[xénomorphes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage a été ressuscité sous forme de clone dans le film [[Alien: Resurrection]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -50,11 +50,3 @@ Ce tableau, souvent perçu comme un symbole de l'angoisse moderne, a quatre vers
 Fait étonnant, peu connu, [[Munch]] détient le record de l'artiste dont une version de "Le Cri" a été vendue aux enchères pour un prix faramineux de 119,9 millions de dollars américains en 2012, faisant de lui à l'époque l'artiste dont l'œuvre avait atteint le prix le plus élevé à un tel événement. 
 
 Son influence sur l'expressionnisme a été déterminante, et il a passé une grande partie de sa vie en [[Allemagne]], où son travail a profondément marqué de nombreux artistes expressionnistes allemands.
-
-###### Archives questions
-
-Quel artiste norvégien est l'auteur du tableau intitulé "[[Le Cri]]", réalisé pour la première fois en 1893, qui est souvent associé à l'expression de l'angoisse moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a vu une version de son célèbre tableau "[[Le Cri]]" être vendue pour près de [[119,9 millions de dollars]] lors d'une vente aux enchères chez [[Sotheby's]] à [[New York]] en 2012, marquant un record pour une œuvre d'art à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été profondément influencé par sa visite à une [[exposition]] de [[Van Gogh]] à [[Paris]] en 1890, événement qui a eu un impact significatif sur ses choix de couleurs et de techniques, menant à la création de son style distinctif ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

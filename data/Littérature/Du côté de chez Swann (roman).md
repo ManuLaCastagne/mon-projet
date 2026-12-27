@@ -58,11 +58,3 @@ Il s'agit d'une exploration minutieuse des souvenirs d'enfance et des perception
 Peu de gens savent que la publication de ce volume a été refusée par l'éditeur [[André Gide]], alors membre du comité de lecture de [[Gallimard]], avant d'être finalement publié à compte d'auteur chez [[Grasset]]. 
 
 Fait étonnant : c'est en 1987 que l'on retrouve, pour la première fois depuis son écriture, le manuscrit original complet de [[Du Côté de chez Swann]], qui inclut de nombreux passages inédits et qui est désormais conservé à la bibliothèque nationale de France.
-
-###### Archives questions
-
-Quel est le premier volume de la série à succès [[À la recherche du temps perdu]] de [[Marcel Proust]], publié en 1913 ? <!-- fusion 2026-12-22 : reprise de « Du Côté de chez Swann », doublon -->
-
-Dans quel livre [[Marcel Proust]] décrit-il la célèbre scène de la madeleine qui évoque les souvenirs d'enfance du narrateur à [[Combray]] ? <!-- fusion 2026-12-22 : reprise de « Du Côté de chez Swann », doublon -->
-
-Quel ouvrage initial publié en 1913 introduit le personnage de [[Charles Swann]] dans l'œuvre monumentale [[À la recherche du temps perdu]] ? <!-- fusion 2026-12-22 : reprise de « Du Côté de chez Swann », écartée à la main -->

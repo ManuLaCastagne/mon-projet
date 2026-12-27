@@ -51,9 +51,3 @@ Reconnu pour ses récits de voyages, il a remporté le [[Prix Médicis]] essai e
 Fait intéressant, en 2014, une chute lors d'une ascension l'a plongé dans le coma durant plusieurs semaines, mais il a malgré tout repris ses aventures avec encore plus de détermination.
 
 En parallèle de sa carrière littéraire, il a soutenu des projets comme [[Le voyage de la Promesse]], une traversée à moto reliant France et [[Kazakhstan]] pour célébrer le 45e anniversaire de la déclaration de [[l'Association Française Transplant]] en 2010.
-
-###### Archives questions
-
-Quel écrivain français, connu pour ses récits d'aventures, a remporté le [[Prix Renaudot]] en 2019 pour son livre "La Panthère des neiges"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel aventurier littéraire, également connu pour avoir parcouru la France à pied après un grave accident cérébral, a relaté cette expérience dans le livre "Sur les chemins noirs" publié en 2016? <!-- cm003 remplacée 2026-11-23 -->

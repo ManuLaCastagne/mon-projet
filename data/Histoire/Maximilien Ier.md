@@ -41,7 +41,3 @@ Un fait étonnant à son sujet est qu'il fut le premier empereur romain germaniq
 Sa politique matrimoniale audacieuse est également notable : en mariant son fils [[Philippe le Beau]] à [[Jeanne d'Aragon et de Castille]], il jeta les bases de l'empire global des [[Habsbourg]], faisant de sa famille l'une des plus puissantes d'Europe au XVIe siècle.  
 
 Maximilien était aussi un mécène des arts et des sciences, et l'un de ses projets ambitieux fut la création d'une gigantesque armoiries généalogique et symbolique représentant toute la lignée des Habsbourg, en collaboration avec des artistes comme [[Albrecht Dürer]].
-
-###### Archives questions
-
-Quel empereur [[romain germanique]], couronné en [[1508]], a été le premier à utiliser le titre de « [[Empereur élu des Romains]] » sans couronnement papal ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,11 +34,3 @@ Ce félin est reconnu pour sa capacité impressionnante à grimper aux arbres, g
 Fait étonnant, la [[Panthère nébuleuse]] détient le record des plus grands canines proportionnellement à la taille totale de sa tête parmi toutes les espèces de [[Félins|félins]], ce qui lui vaut parfois le surnom de "faux-sabre". 
 
 Malheureusement, en 2008, l'Union internationale pour la conservation de la nature ([[UICN]]) a classé cette espèce comme vulnérable en raison de la déforestation et du braconnage, mettant en lumière la nécessité de protéger ces créatures fascinantes.
-
-###### Archives questions
-
-Quel animal, particulièrement réputé pour son agilité et se nourrissant principalement de gibier, a inspiré de nombreuses légendes dans les monts de [[Bornéo]] grâce à sa capacité d’adaptation aux milieux forestiers ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel grand félin, souvent méconnu du grand public, a été le centre d'une grande découverte scientifique en 2007, prouvant qu'il s'agit d'une espèce distincte de celles présentes en [[Asie du Sud-Est]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel mystérieux prédateur arboricole a vu sa population être redéfinie en 2013, alertant les chercheurs sur la nécessité de le protéger dans les forêts de [[Taïwan]] où il est considéré comme presque endémique ? <!-- cm003 archivée 2026-11-23 -->

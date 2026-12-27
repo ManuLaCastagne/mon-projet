@@ -50,9 +50,3 @@ Elle a atteint la célébrité avec son album "[[Mademoiselle chante...]]", sort
 Un fait étonnant à son sujet est qu'elle est l'une des rares artistes francophones à avoir chanté au prestigieux [[Carnegie Hall]] de New York, offrant un concert mémorable en 1994. 
 
 En plus de sa carrière musicale, Patricia a représenté la France au Concours Eurovision de la chanson en 2009 avec la chanson "[[Et s'il fallait le faire]]", se classant à la huitième place.
-
-###### Archives questions
-
-Quelle chanteuse a joué le rôle de [[Léa]] dans le film "[[And now… Ladies and Gentlemen]]" réalisé par [[Claude Lelouch]] et sorti en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français a vendu plus de 17 millions d'albums dans le monde depuis le début de sa carrière avec le lancement de son premier album, "[[Mademoiselle chante...]]", en 1988 ? <!-- cm003 remplacée 2026-11-23 -->

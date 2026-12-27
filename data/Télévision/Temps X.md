@@ -46,11 +46,3 @@ Cette émission, qui se démarquait par ses décors futuristes et ses contenus n
 Un fait étonnant à propos de [[Temps X]] est qu'elle est l'une des premières émissions françaises à avoir présenté le phénomène des trous noirs à une large audience, des années avant que cela ne devienne un sujet de grande portée médiatique. 
 
 À noter également que l'émission introduisait souvent des séries cultes de l'époque comme [[La Quatrième Dimension]], faisant ainsi découvrir ces classiques de la science-fiction à un nouveau public en France.
-
-###### Archives questions
-
-Quel est le titre de l'émission emblématique qui a popularisé l'introduction de [[séries américaines]] comme [[The Twilight Zone]] et d'émissions de [[télé-réalité]] scientifique sur la chaîne [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français de [[science-fiction]], créé par [[Igor Bogdanoff]] et [[Grichka Bogdanoff]], a été diffusé sur [[Antenne 2]] entre [[1982]] et [[Culture générale/1989]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom porte l'émission qui a introduit pour la première fois en [[France]] des sujets sur les [[effets spéciaux]], les [[manga]], et les dernières inventions technologiques durant les [[années 80]] ? <!-- cm003 remplacée 2026-11-23 -->

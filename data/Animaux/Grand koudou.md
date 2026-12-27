@@ -36,11 +36,3 @@ Il est principalement présent dans les régions boisées de l'[[Afrique austral
 Une caractéristique remarquable est la spirale de ses longues cornes, que les mâles possèdent, pouvant atteindre jusqu'à 1,8 mètre de long, ce qui en fait l'un des plus longs cornus parmi les antilopes. 
 
 Un fait étonnant pour les amateurs de quiz est que le [[Grand koudou]] a une capacité impressionnante à sauter jusqu'à 3 mètres de haut, lui permettant d’échapper rapidement aux prédateurs.
-
-###### Archives questions
-
-Quel animal appartient à la famille des [[Bovidae]] et est réputé pour sa capacité à effectuer des sauts prodigieux pouvant atteindre 3 mètres de haut ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, reconnu pour ses longues cornes spiralées, est souvent observé dans les régions boisées d'[[Afrique]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel nom porte cet animal d'[[Afrique méridionale]] qui se distingue par ses rayures verticales blanches sur un pelage brun ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

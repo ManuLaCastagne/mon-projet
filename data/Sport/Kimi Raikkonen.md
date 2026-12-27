@@ -41,7 +41,3 @@ Il a remporté le championnat du monde en 2007 avec [[Ferrari]], ce qui a fait d
 Un fait étonnant au sujet de [[Kimi Räikkönen]] est qu'il a disputé le Grand Prix d'[[Australie]] 2001 avec les lacets de sa combinaison ouverte, car il s'était endormi juste avant la course et s'est réveillé à la dernière minute.
 
 Il est également connu pour avoir pris une pause de deux ans de la [[Formule 1]] pour participer à des compétitions de [[rallye]] et de [[NASCAR]], soulignant sa polyvalence et sa passion pour le sport automobile.
-
-###### Archives questions
-
-Qui est devenu le plus vieux pilote à participer à une course de [[Formule 1]] en [[2021]] depuis [[Nigel Mansell]] ? <!-- cm003 archivée 2026-11-23 -->

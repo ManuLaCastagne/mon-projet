@@ -43,9 +43,3 @@ Capitale de la [[Bretagne]], [[Rennes]] est un centre culturel dynamique situé 
 Un fait étonnant est que la [[Bretagne]] possède une quantité considérable de menhirs et dolmens, avec le site de [[Carnac]] qui abrite l'un des plus grands ensembles mégalithiques du monde, datant d'environ 4500 avant J.-C., soit près de 2000 ans avant les pyramides d'Égypte. 
 
 En 1532, le duché de [[Bretagne]] a été officiellement uni au royaume de [[France]], intégrant pleinement la région à l'histoire nationale française.
-
-###### Archives questions
-
-Où trouve-t-on la plus grande forêt d'[[Armorique]], la forêt de [[Paimpont]], souvent associée aux légendes arthuriennes et à la forêt de [[Brocéliande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région française possède une côte de granit rose, située principalement entre [[Perros-Guirec]] et [[Trébeurden]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

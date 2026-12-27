@@ -41,7 +41,3 @@ Avant cela, il s'était illustré comme militaire en servant durant la seconde g
 Fait étonnant, le livre de Baden-Powell intitulé "Aids to Scouting", publié en [[1899]], était à l'origine destiné à former les jeunes recrues de l'armée britannique, mais a rapidement gagné en popularité auprès du grand public, amorçant ainsi l'idée du scoutisme. 
 
 En [[1920]], lors du premier Jamboree mondial à [[Londres]], il fut acclamé comme le "Chef Scout du Monde", réunissant plus de 8000 scouts de 27 pays, un événement marquant dans l'histoire du mouvement.
-
-###### Archives questions
-
-Quel homme a vécu une aventure de survie lors de son enfance dans la [[New Forest]] et a ensuite écrit des livres influençant l'éducation des jeunes au début du [[XXe siècle]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

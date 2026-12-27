@@ -44,9 +44,3 @@ Son règne fut marqué par le début de la [[Guerre de Cent Ans]], un conflit ma
 Parmi les faits peu connus, [[Philippe VI]] fut le premier roi de France à nommer des surintendants des finances pour centraliser la gestion économique du royaume, un système annonçant les ministres des finances modernes.
 
 Il perdit la célèbre bataille de [[Crécy]] en [[1346]], qui souligna les faiblesses de la chevalerie française face aux archers anglais à arcs longs.
-
-###### Archives questions
-
-Quel roi de France, issu de la maison des [[Valois]], a accédé au trône en 1328 après la mort de son cousin [[Charles IV le Bel]], marquant le début de la branche des [[Valois]] sur le trône français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité historique a été le premier monarque français couronné en 1328 après une période de crises successorales, posant les bases de la dynastie des [[Valois]] ? <!-- cm003 archivée 2026-11-23 -->

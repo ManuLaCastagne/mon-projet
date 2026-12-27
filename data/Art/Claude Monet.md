@@ -51,11 +51,3 @@ Né en 1840, Monet a marqué l'histoire de l'art avec ses célèbres séries de 
 Un fait étonnant peu connu est que sa toile intitulée "Impression, soleil levant" de 1872 a donné son nom au mouvement impressionniste lors d'une exposition en 1874. 
 
 Considéré comme l'un des plus prolifiques de son temps, [[Claude Monet]] a continué de peindre même après être devenu presque aveugle, portant une attention particulière aux jeux de lumière et aux variations de couleurs jusqu'à sa mort en 1926.
-
-###### Archives questions
-
-Quel peintre a transformé son jardin à [[Giverny]] en véritable œuvre d'art vivante, inspirant ses tableaux à partir de 1883 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre peintre impressionniste, auteur de la série des [[Nymphéas]], est né en 1840 à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1878, quel peintre impressionniste représente la rue Montorgueil, à Paris, peuplée de gens célébrant la révolution ? <!-- cm003 remplacée 2026-11-23 -->

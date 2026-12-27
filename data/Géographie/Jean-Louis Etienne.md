@@ -48,7 +48,3 @@ Il est célèbre pour ses expéditions polaires, notamment lorsqu'il devint le p
 Un fait étonnant peu connu est qu'il a également traversé l'[[Antarctique]] en utilisant un dirigeable lors de l'expédition [[Total Pole Airship]] en 2008, démontrant ainsi son engagement envers des moyens de transport écologiques. 
 
 Établi comme expert de l'environnement polaire, [[Jean-Louis Etienne]] continue de sensibiliser le public à propos des enjeux du changement climatique.
-
-###### Archives questions
-
-Qui a traversé l'[[Antarctique]] en 63 jours lors de l'une des expéditions les plus marquantes de 1990-1991 ? <!-- cm003 remplacée 2026-11-23 -->

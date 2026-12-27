@@ -43,7 +43,3 @@ Bien que le titre de vizir soit principalement associé à l'Égypte ancienne, i
 Fait étonnant, peu connu : le plus célèbre vizir de l'Égypte antique, [[Imhotep]], servit sous le pharaon [[Djoser]] et est réputé pour avoir conçu la Pyramide de Djoser à [[Saqqarah]], considérée comme la plus ancienne pyramide en pierre du monde, construite vers 2630 avant J.-C. 
 
 De façon remarquable, le vizir avait une autorité si étendue qu'à certaines époques, il détenait plus de pouvoir que le pharaon lui-même, ce qui démontre l'importance cruciale de cette position au sein de la société égyptienne.
-
-###### Archives questions
-
-Dans l'[[Égypte antique]], quel titre était donné aux conseillers principaux du [[pharaon]], qui avaient une autorité significative sur l'administration territoriale et la justice ? <!-- cm003 remplacée 2026-11-23 -->

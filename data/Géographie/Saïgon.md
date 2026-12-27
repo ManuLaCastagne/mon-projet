@@ -60,15 +60,3 @@ En 1862, elle devient la capitale de la colonie française de la Cochinchine, pu
 Un fait étonnant concernant [[Saïgon]] est qu'elle est souvent associée au premier téléphérique urbain d'Asie du Sud-Est, pourtant c’est une fausse idée, car ce type de transport est plus récent dans la région. 
 
 Enfin, en 1975, l'offensive finale de l'armée nord-vietnamienne provoque la chute de [[Saïgon]], marquant la fin de la guerre du Vietnam et la réunification du pays sous le régime communiste.
-
-###### Archives questions
-
-Quelle ville du [[Viêtnam]] a été rebaptisée [[Hô Chi Minh-Ville]] en [[1976]] après la fin de la [[guerre du Viêtnam]] ? <!-- fusion 2026-12-22 : reprise de « Saïgon », doublon -->
-
-En quelle ville, en [[1968]], une offensive majeure connue sous le nom de l'[[Offensive du Têt]] a-t-elle commencé, marquant un tournant significatif dans la [[guerre du Viêtnam]] ? <!-- fusion 2026-12-22 : reprise de « Saïgon », écartée à la main -->
-
-Quel port important de l'[[ancienne Indochine française]] a été le centre de l'administration coloniale pour la [[Cochinchine]] jusqu'à ce que les Français quittent le [[Viêtnam]] en [[1954]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle était la capitale de l'[[Indochine française]] de 1950 à 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel port vietnamien majeur a été sous le contrôle des forces américaines pendant la [[Guerre du Vietnam]] ? <!-- cm003 remplacée 2026-11-23 -->

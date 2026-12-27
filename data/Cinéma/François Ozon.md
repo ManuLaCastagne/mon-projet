@@ -50,11 +50,3 @@ Il s'est imposé sur la scène internationale avec le film [[Sous le sable]], so
 En 2002, Ozon a consolidé sa réputation avec [[8 femmes]], une comédie musicale à mystère réunissant un casting impressionnant, dont [[Catherine Deneuve]] et [[Isabelle Huppert]]. 
 
 Un autre film marquant de sa carrière est [[Dans la maison]], sorti en 2012, qui a remporté le Prix FIPRESCI au Festival de [[Toronto]].
-
-###### Archives questions
-
-Dans quel domaine [[François Ozon]] s'est-il fait connaître pour ses œuvres et ses contributions majeures depuis ses débuts ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel cinéaste doit-on attribuer l'influence significative sur le paysage du [[cinéma français]] contemporain depuis son premier long métrage en 1998 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel réalisateur français a réalisé des films tels que [[8 femmes]], [[Swimming Pool]] et [[Grâce à Dieu]] qui ont marqué le cinéma au début du XXIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

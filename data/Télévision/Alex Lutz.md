@@ -43,11 +43,3 @@ Quel acteur né en 1978 à [[Strasbourg]] joue le chef nazi Heinrich Von Zimmel 
 [[Alex Lutz]] est un acteur, humoriste et metteur en scène français, connu pour ses talents de comédien et ses multiples facettes dans le monde de la télévision. Il s'est fait largement connaître auprès du grand public grâce à son personnage de Catherine dans l'émission humoristique "[[Le Petit Journal]]" sur [[Canal+]] en 2011.
 
 En 2015, il a créé et joué dans la série "[[Catherine et Liliane]]", qui a rencontré un succès important et a valu à Alex Lutz une notoriété grandissante. Un fait étonnant : en 2019, il a remporté le [[César]] du meilleur acteur pour son rôle dans le film "[[Guy]]", un exploit rare pour un comédien principalement reconnu pour la télévision et les one-man-shows.
-
-###### Archives questions
-
-Dans quelle série télévisée humoristique diffusée sur [[Canal+]] depuis [[2011]] incarne-t-il le personnage de [[Catherine]] aux côtés de [[Bruno Sanches]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En [[2018]], qui a remporté le [[César]] du meilleur acteur pour son rôle dans le film [[Guy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné un présentateur fictif du [[Grand Journal]] lors de sketchs parodiques sur [[Antoine de Caunes]] en [[2013]] ? <!-- cm003 remplacée 2026-11-23 -->

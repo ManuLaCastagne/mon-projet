@@ -34,9 +34,3 @@ Il est principalement trouvé dans les régions d'Amérique, notamment en [[Amé
 Le [[Crotale]] a une signification symbolique importante, notamment pour certaines tribus amérindiennes, où il est souvent perçu comme un symbole de puissance et de danger. 
 
 Un fait étonnant est que le crotale utilise son organe spécial, la [[fossette loreale]], pour détecter la chaleur de ses proies à distance, une caractéristique qui pourrait bien faire l'objet d'une question lors d'un quiz télévisé.
-
-###### Archives questions
-
-Quel animal était initialement utilisé par les peuples autochtones pour son venin afin de créer des flèches empoisonnées, notamment dans les montagnes [[Appalaches]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel reptile a été au cœur d'une étude scientifique publiée en [[1999]] qui a révélé qu'il pouvait contrôler la quantité de venin injecté en fonction de ses besoins ? <!-- cm003 archivée 2026-11-23 -->

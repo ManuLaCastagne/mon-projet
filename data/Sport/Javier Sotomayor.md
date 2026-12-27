@@ -48,9 +48,3 @@ Il détient le record du monde de la discipline avec un bond incroyable de 2,45 
 Peu de gens le savent, mais [[Javier Sotomayor]] est le seul athlète à avoir franchi la barre des 2,40 mètres en salle et en plein air plus de vingt fois.
 
 En 1988, bien que l'[[Union soviétique]] et ses alliés aient boycotté les [[Jeux olympiques de Séoul]], [[Sotomayor]] marqua les esprits en établissant son premier record du monde en salle, avec un saut de 2,43 mètres à [[Budapest]].
-
-###### Archives questions
-
-Quel champion, né à [[Limonar]] à [[Cuba]] en [[1967]], est connu pour ses performances exceptionnelles en saut en hauteur et ses nombreux records ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a été le premier à franchir la barre des 2,40 mètres en extérieur lors d'une compétition d'athlétisme en [[1989]] ? <!-- cm003 remplacée 2026-11-23 -->

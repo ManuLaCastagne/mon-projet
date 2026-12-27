@@ -34,9 +34,3 @@ Inventé par [[Otto Röhm]] dans les années 1930, ce matériau est réputé pou
 Bien qu'[[Altuglas]] soit souvent utilisé comme synonyme de plexiglas en raison de sa similarité avec ce dernier, il convient de noter que "Plexiglas" est aussi une marque déposée par l'entreprise allemande [[Evonik Industries]]. 
 
 Avec le temps, ces produits sont devenus incontournables dans les secteurs de la publicité, de l'automobile et du design en raison de leurs propriétés esthétiques et fonctionnelles.
-
-###### Archives questions
-
-De quel matériau mythique utilisé pour remplacer le [[verre]] s'agit-il, souvent reconnu pour sa transparence et sa légèreté, popularisé sous la marque [[Rohm]] et [[Haas]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment nomme-t-on le matériau translucide qui, sous une marque déposée, a servi à fabriquer les hublots du célèbre [[Boeing 747]] et même des panneaux pour [[aquariums]] géants ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,11 +43,3 @@ Dans quel film de 1989 [[Billy Zane]] joue-t-il Hughie Warriner face à un coupl
 ###### Description
 
 [[Cinéma/Calme blanc]] est un thriller psychologique australien réalisé par [[Phillip Noyce]] et sorti en 1989. Le film est basé sur le roman "Dead Calm" écrit par [[Charles Williams]] en 1963. Il met en vedette [[Nicole Kidman]], [[Sam Neill]] et [[Billy Zane]], et se déroule principalement sur un yacht dans les eaux isolées de l'océan Pacifique. L'un des faits marquants du film est l'interprétation intense de [[Billy Zane]] dans le rôle de l'antagoniste psychopathe, qui a contribué à faire de [[Cinéma/Calme blanc]] un succès critique et commercial.
-
-###### Archives questions
-
-Dans quel film réalisé par [[Phillip Noyce]] en 1989, basé sur un roman de [[Charles Williams]], voit-on les personnages joués par [[Nicole Kidman]] et [[Sam Neill]] se retrouver en mer avec un mystérieux étranger ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle adaptation cinématographique sortie en 1989 met en scène un thriller psychologique maritime où l'on découvre les talents d'actrice émergente de [[Nicole Kidman]] aux côtés de [[Sam Neill]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage sorti en 1989, se déroulant principalement à bord d'un voilier, observe-t-on une tension croissante entre un couple et un survivant interprété par [[Billy Zane]] ? <!-- cm003 remplacée 2026-11-23 -->

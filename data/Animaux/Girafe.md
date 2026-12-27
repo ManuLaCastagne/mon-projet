@@ -39,9 +39,3 @@ Elle vit principalement dans les savanes africaines et sa longue langue de 45 ce
 Un fait étonnant sur la [[Girafe]] est que son cœur puissant doit générer une pression artérielle deux fois supérieure à celle des autres grands mammifères pour pomper le sang jusqu'à son cerveau surélevé. 
 
 En 2016, une étude a révélé que la [[Girafe]] est en fait composée de quatre espèces distinctes, remettant en question la classification traditionnelle d'une seule espèce, ce qui surprit la communauté scientifique.
-
-###### Archives questions
-
-Au [[XXe siècle]], cet animal est devenu un symbole de la conservation en raison de l'importante diminution de sa population estimée à près de 40 % entre 1985 et 2015. <!-- cm003 remplacée 2026-11-23 -->
-
-Alors que la majorité des mammifères possèdent un nombre pair de types de vertèbres cervicales, cet animal se distingue par ses sept vertèbres cervicales particulièrement allongées en 2016. <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

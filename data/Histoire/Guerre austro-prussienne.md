@@ -41,9 +41,3 @@ Elle s'est conclue par une victoire décisive de la Prusse à la bataille de [[S
 Fait étonnant, c'est durant cette guerre que la [[Prusse]] a utilisé l'un des premiers chemins de fer militaires de l'histoire pour déplacer rapidement ses troupes, illustrant combien l'innovation technologique pouvait influencer l'issue des conflits. 
 
 Après la guerre, la [[Prusse]] a pu établir la [[Confédération d'Allemagne du Nord]], unifiant de nombreux États allemands sous son contrôle et posant les bases de la future [[unification allemande]] en [[1871]].
-
-###### Archives questions
-
-Quelle guerre en [[1866]] a opposé principalement la [[Prusse]] et l'[[Empire d'Autriche]] dans le cadre de la lutte pour la suprématie sur la [[Confédération allemande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel conflit s'est terminé par le [[traité de Prague]] en [[1866]], marquant un tournant clé dans l'unification de la [[Prusse]] et l'exclusion de l'[[Autriche]] des affaires allemandes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,9 +41,3 @@ Produite par [[Bad Wolf]] et [[New Line]] pour [[BBC One (R.-U.)]] et [[HBO (Ét
 Parmi les acteurs principaux, on retrouve [[Dafne Keen]] dans le rôle de [[Lyra]], [[Ruth Wilson]] et [[James McAvoy]]. 
 
 La série se distingue par sa fidélité aux ouvrages originaux et a été bien reçue, notamment pour ses effets spéciaux et son intrigue captivante.
-
-###### Archives questions
-
-Quelle série télé, adaptée d'une trilogie littéraire, met en scène une jeune fille nommée [[Lyra Belacqua]] dans un monde où la théologie, la physique et la magie s'entrelacent, et a été diffusée par [[HBO]] pour le public international dès [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel projet audiovisuel, désigné comme une adaptation des aventures fantastiques initiées par l'auteur [[Philip Pullman]], utilise des effets spéciaux avancés pour donner vie à un monde où chaque humain est accompagné d'un [[daemon]], dévoilé au public à partir de [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

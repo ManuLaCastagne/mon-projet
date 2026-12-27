@@ -46,11 +46,3 @@ Fermé en 1989 après avoir été abandonné et laissé à l'état de ruine, [[M
 En 2014, après d'importants travaux de rénovation, [[Molitor]] a rouvert ses portes en tant qu'hôtel de luxe, tout en préservant ses bassins iconiques, où Johnny Weissmuller, l'acteur qui incarnait [[Tarzan]], a été maître nageur. 
 
 Fait étonnant : avant sa transformation en hôtel, [[Molitor]] a été le site de la première apparition du bikini en 1946, un événement marquant dans l'histoire de la mode.
-
-###### Archives questions
-
-Quel établissement célèbre pour ses fresques murales réalisées par [[Jules Geoffroy]] et d'autres artistes, rouvert au public en 2014 après une rénovation spectaculaire, accueille régulièrement des expositions d'art ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, symbole de l'[[Art déco]] parisien, a servi de scène à des performances d'artistes contemporains et à des interventions artistiques avant sa réhabilitation, notamment avec une intervention de l'artiste [[Jean-Philippe Delhomme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre hôtel et piscine de [[Paris]], ouvert en 1929, a été fréquemment utilisé comme toile de fond pour des films d'art et des séances photo, avant sa fermeture en 1989 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

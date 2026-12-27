@@ -49,7 +49,3 @@ Il est célèbre pour être le premier homme à franchir la barrière des 10 sec
 Un fait étonnant à son sujet est qu'il a brièvement joué comme wide receiver pour les [[Miami Dolphins]] dans la [[National Football League]] après sa carrière olympique. 
 
 Le record impressionnant de [[Jim Hines]] a tenu jusqu'en 1983, marquant une époque importante dans l'histoire de l'athlétisme.
-
-###### Archives questions
-
-Qui a été le champion olympique du 100 mètres et a établi un record du monde légendaire en [[1968]] ? <!-- cm003 remplacée 2026-11-23 -->

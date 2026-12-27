@@ -45,11 +45,3 @@ L'histoire suit un jeune sorcier, [[Harry Potter]], et ses aventures à l'école
 Un fait étonnant est que le septième et dernier livre, [[Harry Potter et les Reliques de la Mort]], s'est vendu à 11 millions d'exemplaires aux États-Unis dans les 24 heures suivant sa sortie le 21 juillet 2007, établissant un record de vente pour un livre en si peu de temps. 
 
 Parmi les acteurs emblématiques des adaptations cinématographiques, [[Daniel Radcliffe]] a incarné [[Harry Potter]], et son anniversaire, le 23 juillet, est à seulement deux jours d'écart de la sortie du dernier livre.
-
-###### Archives questions
-
-Quel personnage de la série littéraire, dont le premier tome est publié en 1997, est connu pour être le Survivant ayant battu [[Voldemort]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle saga littéraire rencontre-t-on le [[Poudlard Express]], le train qui part chaque année de la plateforme [[9¾]] pour [[Poudlard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel livre publié en 1997 par [[J.K. Rowling]] découvre-t-on l'existence de la [[pierre philosophale]] ? <!-- cm003 remplacée 2026-11-23 -->

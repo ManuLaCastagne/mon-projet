@@ -50,11 +50,3 @@ Elle a également brillé dans des films tels que [[Gorilles dans la brume]] en 
 En 1988, elle a marqué l'histoire des [[Golden Globes]] en devenant la première actrice à remporter deux prix la même année, pour ses performances dans [[Gorilles dans la brume]] et [[Working Girl]]. 
 
 De plus, elle a été nommée trois fois aux Oscars pour les films [[Alien]] en 1987, [[Gorilles dans la brume]], et [[Working Girl]] en 1989, montrant ainsi sa polyvalence et sa capacité à exceller dans des rôles variés.
-
-###### Archives questions
-
-Qui incarne le rôle emblématique d'[[Ellen Ripley]], qui a marqué un tournant important pour les rôles féminins dans le cinéma de science-fiction ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a joué Dian Fossey aux côtés de [[Melanie Griffith]] et [[Harrison Ford]], lui valant une nomination aux [[Golden Globes]] en 1988 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui incarne [[Dr. Grace Augustine]], un avatariste travaillant sur la lune fictive de [[Pandora]] dans un film réalisé par [[James Cameron]] ? <!-- cm003 remplacée 2026-11-23 -->

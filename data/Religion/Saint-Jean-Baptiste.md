@@ -43,7 +43,3 @@ Il est une figure majeure du christianisme, célèbre pour avoir baptisé [[Jés
 Un fait étonnant à son sujet est que sa fête, célébrée le 24 juin, est l'une des rares fêtes de saint à se situer près de la période du solstice d'été, ce qui fait de lui une figure associée à cette période de longs jours depuis des siècles.  
 
 Contrairement à la plupart des saints, la date de sa fête ne correspond pas à sa date de mort, mais à celle de sa naissance, marquant ainsi un cas unique dans le calendrier chrétien.
-
-###### Archives questions
-
-Quel personnage biblique est célébré lors de la fête du 24 juin qui marque le début de l'été dans certaines cultures, notamment au Québec ? <!-- cm003 remplacée 2026-11-23 -->

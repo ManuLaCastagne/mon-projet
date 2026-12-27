@@ -48,11 +48,3 @@ La ville de [[Caen]], préfecture du Calvados, est connue pour ses monuments his
 Un fait étonnant est que le [[Pont de Normandie]], reliant [[Le Havre]] à [[Honfleur]] et traversant l'estuaire de la [[Seine]], est l'un des plus longs ponts à haubans du monde, mesurant 2 143 mètres depuis son ouverture en 1995.
 
 Le [[Calvados]] abrite également la célèbre eau-de-vie du même nom, produite selon un savoir-faire traditionnel datant du XVIIe siècle.
-
-###### Archives questions
-
-Quel département normand abrite la célèbre ville de [[Deauville]], connue pour son festival du film américain depuis 1975 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français situé en [[Normandie]] se trouve le site du [[Débarquement de Normandie]] le 6 juin 1944 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se trouve le [[Mont Ormel]], site de la bataille décisive de [[Falaise]] qui s'est déroulée en août 1944 ? <!-- cm003 remplacée 2026-11-23 -->

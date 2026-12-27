@@ -47,9 +47,3 @@ Cependant, peu de gens savent que Decouflé a un intérêt marqué pour le sport
 Un fait étonnant est que Decouflé a également travaillé sur des productions qui exigeaient une interaction dynamique entre les athlètes et les danseurs, fusionnant ainsi l'art et le sport de manière unique.
 
 En 2003, il fonde [[DCA]], une compagnie qui explore les frontières entre différentes formes d'expressions artistiques et sportives, ce qui lui a valu une réputation innovante dans le monde du spectacle.
-
-###### Archives questions
-
-Quel artiste, connu pour ses créations visuelles, a apporté une touche unique aux cérémonies des [[Jeux Olympiques d'hiver]] en [[France]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a été responsable de la mise en scène d'[[Albertville 1992]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

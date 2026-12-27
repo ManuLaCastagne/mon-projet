@@ -34,7 +34,3 @@ Dotée de pattes puissantes, elle peut courir à une vitesse impressionnante de 
 Le cerveau de l'[[Autruche]] est plus petit que l'un de ses yeux, ce qui illustre une particularité fascinante de cet oiseau.  
 
 En 1979, [[Guinness World Records]] a enregistré un record où un individu nommé «[[Birdie]]» a produit 97 œufs en une seule année, soulignant l'incroyable potentiel reproductif de l'espèce.
-
-###### Archives questions
-
-Quel animal a un lien avec [[L'Autruche de Berliner]], un modèle d'économie de [[1957]] où une stratégie consistait à ignorer un problème pour le faire disparaître ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,7 +50,3 @@ En remportant la médaille d'or au 200 mètres, il établit un record du monde a
 Un fait étonnant sur [[Tommie Smith]] est son action controversée sur le podium, où lui et son coéquipier [[John Carlos]] levèrent un poing ganté de noir, un geste marquant pour les droits civiques.
 
 Outre ses exploits sportifs, [[Tommie Smith]] a également poursuivi une carrière réussie en tant que professeur et entraîneur d'athlétisme après sa retraite de la compétition.
-
-###### Archives questions
-
-Quel sportif est connu pour avoir réalisé un geste emblématique contre la ségrégation raciale lors d'une cérémonie de remise de médailles à [[Mexico]] ? <!-- cm003 remplacée 2026-11-23 -->

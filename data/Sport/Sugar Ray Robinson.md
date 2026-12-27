@@ -48,7 +48,3 @@ Il a été pionnier de la division des poids mi-moyens et des poids moyens, et s
 Un fait étonnant à propos de [[Sugar Ray Robinson]] est qu'il a remporté ses 40 premiers combats professionnels d'affilée, un record impressionnant pour l'époque. 
 
 Reconnu pour son style élégant et ses capacités athlétiques, il a influencé de nombreux boxeurs après lui, dont [[Muhammad Ali]], qui le considérait comme une de ses principales sources d'inspiration.
-
-###### Archives questions
-
-Quel boxeur, souvent considéré comme le plus grand de tous les temps, a inspiré la création des classements livres pour livres (« pound for pound ») ? <!-- cm003 remplacée 2026-11-23 -->

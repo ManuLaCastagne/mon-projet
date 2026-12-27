@@ -36,7 +36,3 @@ Un des faits étonnants à son propos est que les vautours peuvent détecter une
 Les espèces comme le [[Vautour fauve]], documenté scientifiquement pour la première fois en 1766 par [[Carl von Linné]], peuvent atteindre des altitudes impressionnantes, notamment le [[Vautour de Rüppell]] qui fut enregistré à 11 300 mètres au-dessus de mer en 1973, un record pour les oiseaux, après une collision avec un avion. 
 
 Avec une envergure pouvant atteindre jusqu'à 2,8 mètres, ces oiseaux impressionnent par leur taille et leur rôle incontournable dans la chaîne alimentaire.
-
-###### Archives questions
-
-Quel rapace, symbole majeur dans certaines cultures comme celle des [[Tibétains]], est souvent mal compris et a inspiré le personnage d'un charognard dans le film d'animation "Kuzco, l'empereur mégalo" de [[Disney]] sorti en 2000 ? <!-- cm003 archivée 2026-11-23 -->

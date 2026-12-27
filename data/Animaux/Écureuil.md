@@ -32,11 +32,3 @@ L'[[Écureuil]], dont le nom scientifique est *Sciurus*, est un mammifère de l'
 Symbole de prévoyance et de vitalité, l'écureuil occupe une place importante dans le folklore de nombreuses cultures, notamment chez les [[Amérindiens]] et dans la mythologie [[Nordique]].
 
 Fait étonnant : les écureuils possèdent une mémoire spatiale impressionnante, leur permettant de retrouver jusqu'à 80 % des caches de nourriture qu'ils ont dissimulées pour l'hiver.
-
-###### Archives questions
-
-Quel animal a été impliqué dans l'interruption de l'événement sportif [[Championnat de Wimbledon]] en 2017 en se promenant sur le court central ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel animal retrouve-t-on un [[os]] surnommé "baculum" qui est souvent long et visible à travers la peau chez certaines espèces de [[Rongeurs]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, associé au phénomène de "l'éruption de la population" dans les [[Îles Galápagos]] en 2006, a suscité l'intérêt des chercheurs en raison de son impact sur l'écosystème local ? <!-- cm003 archivée 2026-11-23 -->

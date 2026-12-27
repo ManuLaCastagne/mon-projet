@@ -39,11 +39,3 @@ Quel film de 2013 voit son affiche, dessinée par [[Tom de Pékin]] et montrant 
 ###### Description
 
 [[L'Inconnu du Lac]], un film réalisé par [[Alain Guiraudie]] et sorti en 2013, est souvent salué pour son approche audacieuse et sa mise en scène intimiste. L'intrigue se déroulant au bord d'un lac, suit [[Franck]], un homme qui tombe amoureux de [[Michel]], un mystérieux inconnu aux intentions ambigües. Ce thriller psychologique a été récompensé au festival de Cannes 2013, où il a remporté le prestigieux [[Prix Un Certain Regard]]. L'œuvre est notoire pour ses scènes explicites et sa capacité à capturer la tension entre désir et danger.
-
-###### Archives questions
-
-Quel film réalisé par [[Alain Guiraudie]] a remporté le prix de la mise en scène dans la section [[Un Certain Regard]] du [[Festival de Cannes]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 2013 une plage au bord d'un lac devient-elle le théâtre de rencontres amoureuses et criminelles, gagnant le [[Queer Palm]] au [[Festival de Cannes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a été au cœur d'une controverse en raison de ses scènes explicites, tout en étant acclamé pour son exploration de la sexualité et de la solitude, réalisé par [[Alain Guiraudie]] et sorti en 2013 ? <!-- cm003 remplacée 2026-11-23 -->

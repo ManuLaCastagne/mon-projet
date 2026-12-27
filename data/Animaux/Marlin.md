@@ -36,11 +36,3 @@ On le trouve principalement dans les océans [[Atlantique]], [[Pacifique]] et [[
 Symbole de puissance et de force dans certaines cultures, le marlin est souvent associé à l'esprit de la mer et apparaît fréquemment dans les récits de pêche sportive. 
 
 Fait étonnant : le marlin peut atteindre une vitesse de pointe impressionnante de près de 110 km/h, ce qui en fait l'un des [[Poissons|poissons]] les plus rapides au monde, un fait souvent évoqué dans les quiz de jeux télévisés.
-
-###### Archives questions
-
-Cet animal aux nageoires spectaculaires est le protagoniste du célèbre roman "[[Le Vieil Homme et la Mer]]" publié en [[1952]] par [[Ernest Hemingway]]. <!-- cm003 remplacée 2026-11-23 -->
-
-Ce poisson exceptionnellement rapide peut atteindre une vitesse de pointe d'environ 110 km/h, ce qui en fait l'un des poissons les plus rapides de l'océan. <!-- cm003 archivée 2026-11-23 -->
-
-Chaque année, cette espèce est l'une des attractions principales lors du prestigieux tournoi de pêche sportive qui se tient à Kona, à [[Hawaï]] depuis [[1959]]. <!-- cm003 remplacée 2026-11-23 -->

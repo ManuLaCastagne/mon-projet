@@ -48,11 +48,3 @@ Elle régna jusqu'en [[1868]], année où elle fut forcée d'abdiquer après la 
 Fait étonnant : pour asseoir son autorité très jeune, sa mère, la régente [[Marie-Christine de Bourbon-Siciles]], fit reconnaître l'abolition de la loi salique en [[1830]], permettant ainsi aux femmes d'hériter du trône.
 
 Elle passa ensuite une grande partie de sa vie en exil en France, où elle mourut en [[1904]] à [[Paris]], laissant derrière elle un règne tumultueux marqué par des conflits internes et des changements politiques majeurs.
-
-###### Archives questions
-
-Quelle souveraine britannique a fêté son [[Jubilé de Platine]] en [[2022]], marquant ainsi ses [[70 ans]] de règne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef d'État est devenue le plus ancien monarque en exercice du monde après le décès du roi de [[Thaïlande]], [[Rama IX]], en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque a été le premier dirigeant du [[Royaume-Uni]] à s'adresser directement à son peuple par télévision lors de son couronnement en [[1953]] ? <!-- cm003 remplacée 2026-11-23 -->

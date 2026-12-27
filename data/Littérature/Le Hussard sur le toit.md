@@ -50,7 +50,3 @@ Le livre suit les aventures du jeune et audacieux hussard italien [[Angelo Pardi
 Ce qui est peu connu, c'est que cette œuvre a inspiré une adaptation cinématographique en 1995, réalisée par [[Jean-Paul Rappeneau]], et ce film a détenu à l'époque le record du budget le plus élevé pour une production française, soit 160 millions de francs français.
 
 *Le Hussard sur le toit* est également célèbre pour ses descriptions visuelles poignantes du paysage provençal, qui témoigne de l'amour de [[Giono]] pour sa région natale, transformant le roman en un hommage littéraire à la beauté et aux défis du Sud de la France.
-
-###### Archives questions
-
-Dans quel livre retrouve-t-on le personnage d'[[Angelo Pardi]], cavalier piémontais, errant dans le sud de la France au début du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

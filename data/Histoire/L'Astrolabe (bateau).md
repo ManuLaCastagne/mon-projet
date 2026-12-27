@@ -53,12 +53,6 @@ Fleuriot de Langle meurt en décembre 1787 ; Robert Sutton de Clonard prend le c
 
 En 1827, le capitaine [[Peter Dillon]] découvre à Vanikoro le lieu de l'échouage. En souvenir de la frégate, [[Jules Dumont d'Urville]] rebaptise Astrolabe la corvette [[La Coquille]], avec laquelle il part sur la trace de La Pérouse.
 
-###### Archives questions
-
-Quel navire a été utilisé par [[Jean-François de La Pérouse]] lors de son expédition autour du monde commencée en [[1785]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel navire de l'expédition française a été retrouvé échoué près de l'île de [[Vanikoro]] par l'explorateur [[Dillon]] en [[1826]] ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[L'Astrolabe (bateau)]] était un navire d'exploration renommé commandé par l'explorateur français [[Jules Dumont d'Urville]] au début du XIXe siècle, dont la mission était d'explorer des terres inconnues dans le Pacifique Sud. <!-- cm034 corrigée 2026-11-25 -->

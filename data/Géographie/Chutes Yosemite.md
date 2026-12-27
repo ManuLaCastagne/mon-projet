@@ -2,7 +2,6 @@
 description: Californie |  Parc national |  El Capitan |  Bridalveil Fall |  Yosemite Valley |  Granite |
 superficie: Chutes Yosemite ne correspond pas à une région avec une superficie mesurable en km², mais si tu fais référence au parc national de Yosemite, qui inclut les célèbres chutes, sa superficie est de 3 027.87.
 
-
 annee: 
 tags:
   - Géographie
@@ -29,7 +28,6 @@ culture_g_justification: "Site naturel emblématique des États-Unis, régulièr
 revue_claude: 2026-12-04
 ---
 
-
 ![Image de Chutes Yosemite](https://upload.wikimedia.org/wikipedia/commons/2/2f/Yosemite_Falls_from_trail%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg)
 
 ###### Questions
@@ -43,7 +41,3 @@ Séparée en trois sections distinctes - la [[Lower Yosemite Fall]], la [[Middle
 Un fait étonnant à propos des [[Chutes Yosemite]] est que l'eau peut geler à mi-course en hiver, formant une structure glacée surnommée la "cone" qui peut atteindre plusieurs dizaines de mètres de haut. 
 
 Les chutes sont devenues une attraction touristique majeure depuis l'établissement du parc comme espace protégé en 1890 et continuent d'attirer des millions de visiteurs chaque année.
-
-###### Archives questions
-
-Quelle cascade mythique, atteignant une hauteur totale impressionnante, a été observée pour la première fois par des explorateurs européens dans les années 1850, et est aujourd'hui l'une des attractions principales du [[Parc national de Yosemite]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

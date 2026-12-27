@@ -40,9 +40,3 @@ Dans quel film la chanson emblématique "Singin' in the Rain" est-elle interpré
 ###### Description
 
 [[Chantons sous la pluie]] est un film musical américain emblématique sorti en 1952. Réalisé par [[Stanley Donen]] et [[Gene Kelly]], le film est célèbre pour sa scène de danse mémorable sous la pluie, interprétée par [[Gene Kelly]] lui-même. Un fait étonnant est que [[Gene Kelly]] avait une forte fièvre lors du tournage de cette scène, démontrant ainsi sa détermination et son talent. La chanson "Singin' in the Rain", bien qu'indissociable du film, avait en réalité été écrite en 1929 par [[Nacio Herb Brown]] et [[Arthur Freed]], bien avant la création du long-métrage.
-
-###### Archives questions
-
-Quel film classique de 1952 mettant en scène [[Gene Kelly]] et [[Debbie Reynolds]] est souvent considéré comme l'un des plus grands films musicaux de tous les temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a permis à la chanson "Good Morning" de [[Nacio Herb Brown]] et [[Arthur Freed]], de devenir un succès intemporel grâce aux performances de [[Gene Kelly]], [[Debbie Reynolds]] et [[Donald O'Connor]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -42,9 +42,3 @@ Dans quel film l'infirmière Manuela perd-elle son fils, renversé par une voitu
 ###### Description
 
 [[Tout sur ma mère]] est un film dramatique espagnol réalisé par [[Pedro Almodóvar]] et sorti en 1999. Ce chef-d'œuvre explore des thèmes comme la maternité, l'identité et la perte à travers le voyage émotionnel de [[Manuela]], interprétée par [[Cecilia Roth]], après la mort tragique de son fils, [[Esteban]]. Le film a remporté l'Oscar du meilleur film en langue étrangère lors de la 72e cérémonie des [[Academy Awards]] en 2000. La bande originale a été composée par [[Alberto Iglesias]], collaborateur fréquent d'Almodóvar, ajoutant une dimension poignante à l'œuvre.
-
-###### Archives questions
-
-Quel film, mettant en scène un personnage nommé [[Manuela]], est un hommage au théâtre et comporte des références à [[Un tramway nommé Désir]] de [[Tennessee Williams]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Pedro Almodóvar]] peut-on retrouver l'actrice [[Penélope Cruz]] dans un rôle secondaire avant qu'elle ne devienne mondialement connue ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

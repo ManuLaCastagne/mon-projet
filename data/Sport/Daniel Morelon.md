@@ -46,9 +46,3 @@ Il est particulièrement célèbre pour ses performances aux [[Jeux Olympiques]]
 Un fait étonnant est que Morelon, en plus de ses exploits olympiques, a également été entraîneur national de la Chine en 2000, contribuant au développement du cyclisme en Asie. 
 
 Daniel Morelon a détenu le record du nombre de titres de champion du monde de vitesse individuelle, ayant été couronné à dix reprises entre 1966 et 1975, un exploit qui reste marquant dans l'histoire du cyclisme sur piste.
-
-###### Archives questions
-
-Quel cycliste français a remporté trois médailles d'or aux [[Jeux olympiques]] entre [[1968]] et [[1972]] dans la discipline du sprint sur piste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien champion du monde a été nommé entraîneur de l'équipe de France de cyclisme sur piste en [[1988]], après une carrière auréolée de trois médailles d'or olympiques ? <!-- cm003 remplacée 2026-11-23 -->

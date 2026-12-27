@@ -53,14 +53,6 @@ En 2021, la traduction anglaise de « Frère d'âme », At Night All Blood Is Bl
 
 Agrégé de lettres modernes, spécialiste de la littérature du XVIIIe siècle, il enseigne à l'université de [[Pau]] et des [[Pays de l'Adour]].
 
-###### Archives questions
-
-En quelle année l'auteur [[David Diop]] a-t-il remporté le prestigieux [[Booker Prize International]] avec son livre "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel prix littéraire du [[continent africain]] a été décerné à [[David Diop]] en 2019 pour son œuvre "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel pays est né l'écrivain [[David Diop]], lauréat du [[Prix Goncourt des lycéens]] en 2018 pour "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 David Diop est un écrivain franco-sénégalais né en 1966, reconnu pour son approche originale de la littérature qui explore les complexités de l'identité. <!-- cm034 corrigée 2026-11-25 -->

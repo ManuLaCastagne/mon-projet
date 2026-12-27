@@ -6,7 +6,3 @@ culture_g_justification: "Surnom historique des mineurs, utile pour l'histoire i
 ###### Questions
 
 Quel surnom, comportant  un adjectif de couleur, a-t-on donné aux mineurs des houillères?
-
-###### Archives questions
-
-Question : Quel surnom, comportant  un adjectif de couleur, a-t-on donné aux mineurs des houillères? <!-- cm072 deplacer 2026-12-23 -->

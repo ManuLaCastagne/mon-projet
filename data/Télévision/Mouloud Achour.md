@@ -41,9 +41,3 @@ Il est notamment connu pour avoir cofondé et développé le média innovant « 
 Un fait étonnant est que, à l'âge de 26 ans, [[Mouloud Achour]] est devenu l’un des chroniqueurs emblématiques de l’émission « [[Le Grand Journal]] » sur [[Canal+]], où il a marqué les esprits par son approche décontractée et résolument moderne. 
 
 En 2020, il a lancé sa propre chaîne sur [[YouTube]], démontrant une fois de plus son habileté à capter les nouvelles tendances médiatiques.
-
-###### Archives questions
-
-Quelle personnalité de la télévision a cofondé la chaîne [[Clique TV]] en 2018 en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu en 2010 rédacteur en chef de l'émission [[Bienvenue Chez Banga]] sur [[MTV]] ? <!-- cm003 remplacée 2026-11-23 -->

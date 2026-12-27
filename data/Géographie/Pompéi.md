@@ -47,7 +47,3 @@ Elle est tristement célèbre pour avoir été ensevelie sous une épaisse couch
 Un fait étonnant et peu connu est que l'éruption du Vésuve a préservé des graffitis sur les murs de Pompéi, dont certains sont des slogans électoraux, révélant ainsi des détails sur le système politique et les élections locales de l'époque.
 
 L'emplacement de [[Pompéi]] a été redécouvert accidentellement en 1748, initiant une série de fouilles archéologiques qui ont permis de mieux comprendre la vie quotidienne de ses anciens habitants.
-
-###### Archives questions
-
-Quelle ancienne ville romaine a été redécouverte au [[XVIIIe siècle]], révélant des vestiges bien préservés sous des couches de cendres volcaniques ? <!-- cm003 remplacée 2026-11-23 -->

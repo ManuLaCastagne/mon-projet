@@ -32,7 +32,3 @@ Le mot "cromlech" désigne un ensemble de menhirs disposés en cercle ou en elli
 Un exemple célèbre est le site de [[Stonehenge]] en Angleterre, qui attire chaque année des milliers de visiteurs fascinés par son architecture mystérieuse. 
 
 Les cromlechs peuvent aussi être trouvés dans d'autres régions, comme à [[Carnac]] en France, où une multitude de pierres levées sont disposées sur plusieurs alignements. Ces formations sont souvent associées à des rituels anciens et servent de témoins énigmatiques des croyances et pratiques des civilisations passées.
-
-###### Archives questions
-
-Quel est le terme qui désigne un alignement de pierres dressées datant de la préhistoire, souvent associé à des lieux rituels ou funéraires, observable dans des sites comme [[Stonehenge]]? <!-- cm003 remplacée 2026-11-23 -->

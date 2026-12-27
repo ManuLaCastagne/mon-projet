@@ -45,7 +45,3 @@ Malgré leur courte existence, le groupe a remporté un [[Grammy Award]] en 1990
 Un fait étonnant est que le groupe n'a jamais tourné en direct, conséquence de la disparition prématurée de [[Roy Orbison]] en décembre 1988, soit peu après la sortie de leur premier album, ce qui rend leur performance live un mystère fascinant. 
 
 Les membres ont adopté des pseudonymes avec "Wilbury" comme nom de famille, et cette idée originale de [[George Harrison]] a été inspirée par une blague entre eux pointant des erreurs techniques transformées en succès créatifs durant l'enregistrement.
-
-###### Archives questions
-
-Quel groupe a produit les albums acclamés "[[Traveling Wilburys Vol. 1]]" en 1988 et "[[Traveling Wilburys Vol. 3]]" en 1990, mais pas de volume 2? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ Ces cellules sont à la base des développements structuraux tels que les feuill
 L'étude des méristèmes a été fondamentale dans les recherches de [[Gottlieb Haberlandt]], un botaniste autrichien du XIXe siècle, souvent considéré comme l'un des pionniers de la culture in vitro des cellules végétales. 
 
 De plus, les méristèmes sont au cœur des innovations agricoles, permettant le clonage efficace de plantes désirées, un processus largement utilisé dans les cultures commerciales modernes comme celle de l'orchidée.
-
-###### Archives questions
-
-Comment appelle-t-on la région spécifique trouvée dans certains organes des [[plantes]], qui offre la capacité de se différencier en divers types de cellules, jouant ainsi un rôle crucial dans le renouvellement et la régénération tissulaire chez les végétaux ? <!-- cm003 archivée 2026-11-23 -->

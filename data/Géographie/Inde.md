@@ -47,11 +47,3 @@ Sa capitale, [[New Delhi]], est située dans le nord de l'Inde et fait partie de
 Un fait étonnant est que l'[[Inde]] possède le plus grand réseau ferroviaire au monde sous une seule gestion, avec plus de 115 000 kilomètres de voies, transportant près de 23 millions de passagers chaque jour. 
 
 Enfin, l'[[Inde]] a obtenu son indépendance le 15 août [[1947]] après plus de 200 ans de domination britannique, la date est maintenant célébrée chaque année comme son jour de l'indépendance.
-
-###### Archives questions
-
-Quel pays possède le [[monument]] historique du [[Temple d'Or]] construit en [[1588]] et recouvert d'environ 750 kg d'or ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays trouve-t-on la [[vallée de Spiti]], située à une altitude moyenne de plus de [[4 000 mètres]] et connue pour ses monastères bouddhistes tibétains anciens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Où se trouve le [[désert de Thar]], l'un des seuls déserts accueillant à la fois des animaux en danger d'extinction, comme le [[grand florican]], et des populations humaines denses ? <!-- cm003 remplacée 2026-11-23 -->

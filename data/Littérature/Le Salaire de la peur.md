@@ -48,7 +48,3 @@ L'intrigue se concentre sur un groupe d'hommes en mission périlleuse à travers
 Un fait étonnant à propos de ce livre est que le roman a été adapté en un film culte dirigé par [[Henri-Georges Clouzot]] en 1953, qui a remporté l'[[Ours d'or]] au [[Festival international du film de Berlin]], marquant ainsi le premier film à remporter cet honneur, et la [[Palme d'or]] au [[Festival de Cannes]] la même année. 
 
 Curieusement, l'auteur, [[Georges Arnaud]], a lui-même vécu une vie mouvementée, ayant été accusé de meurtre en 1941, une accusation dont il a ensuite été acquitté avant de se lancer dans une carrière littéraire.
-
-###### Archives questions
-
-Quel roman publié en 1950 par [[Georges Arnaud]] met en scène des chauffeurs conduisant des camions remplis de nitroglycérine à travers l'[[Amérique du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->

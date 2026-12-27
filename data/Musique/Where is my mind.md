@@ -46,9 +46,3 @@ Quelle chanson des [[Pixies]] [[Black Francis]] a-t-il écrite en s'inspirant de
 Le récit de la chanson est inspiré par une expérience de plongée sous-marine vécue par le chanteur [[Black Francis]] lors d'un voyage aux [[Caraïbes]], ajoutant une profondeur surréaliste à son texte. 
 
 En 2013, elle a franchi un cap numérique impressionnant en atteignant plus d'un million de téléchargements aux États-Unis, soulignant son statut culte malgré son succès commercial initial limité.
-
-###### Archives questions
-
-Quel morceau emblématique de l'ère du rock alternatif, reconnu pour son riff de guitare distinctif, a été produit par [[Steve Albini]] et interprété par les [[Pixies]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson des [[Pixies]] a été inspirée par une expérience sous-marine vécue par [[Black Francis]] à [[Puerto Rico]] ? <!-- cm003 remplacée 2026-11-23 -->

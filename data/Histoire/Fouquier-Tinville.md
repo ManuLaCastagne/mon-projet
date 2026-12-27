@@ -25,7 +25,6 @@ culture_g_justification: "Figure classique de la Terreur, mobilisable autour du 
 revue_claude: 2026-12-25
 ---
 
-
 ![Image de Fouquier-Tinville](https://upload.wikimedia.org/wikipedia/commons/d/de/Antoine_Quentin_Fouquier_de_Tinville.png)
 
 ###### Questions
@@ -43,7 +42,3 @@ Né le 10 juin 1746, [[Fouquier-Tinville]] est tristement célèbre pour avoir o
 Un fait étonnant le concernant est qu'il se vantait d’avoir signé plus de 2 400 arrêtés de mise à mort en un temps record, ce qui montre l'intensité de la Terreur durant laquelle il opérait avec zèle. 
 
 Après la chute de [[Maximilien Robespierre]], [[Fouquier-Tinville]] fut lui-même jugé et condamné à mort, terminant ainsi ses jours sur l'échafaud le 7 mai 1795.
-
-###### Archives questions
-
-Quel avocat est célèbre pour avoir préparé les réquisitoires dans de nombreux procès politiques, dont celui de [[Marie-Antoinette]], et a travaillé sur plus de 2 400 cas devant le Tribunal révolutionnaire ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

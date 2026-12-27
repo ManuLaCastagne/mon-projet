@@ -38,9 +38,3 @@ Ces animaux sont exceptionnellement adaptés aux environnements froids grâce à
 Un fait étonnant est que le [[Yack]] possède le record du plus haut accouchement connu pour un animal terrestre, certains naissant jusqu'à 6 500 mètres d'altitude. 
 
 Depuis l'année 1994, le [[Festival du Yack]] célèbre chaque année en [[Mongolie]] la culture et les traditions entourant cet animal emblématique.
-
-###### Archives questions
-
-Quel animal a été l'une des premières espèces domestiquées par les habitants de l'[[Himalaya]] pour fournir du lait, de la viande et du cuir, et vit généralement à des altitudes supérieures à 3 000 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, dont le nom scientifique est [[Bos grunniens]], a été reproduit pour la première fois en captivité en [[1869]] dans des zoos européens ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

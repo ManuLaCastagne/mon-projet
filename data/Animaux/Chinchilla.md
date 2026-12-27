@@ -38,7 +38,3 @@ Originaire des [[Andes]] en [[Amérique du Sud]], le chinchilla est souvent appr
 Il a été largement domestiqué comme animal de compagnie pour sa docilité et son charme, tout en restant symboliquement associé à des vertus de douceur et de délicatesse.
 
 Un fait étonnant est que le chinchilla possède plus de poils par centimètre carré que tout autre mammifère terrestre, près de 20 000, ce qui explique sa fourrure si unique.
-
-###### Archives questions
-
-Quel animal possède la fourrure la plus dense au monde, avec plus de 20 000 poils par centimètre carré et a été intensivement chassé pour cela au début du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

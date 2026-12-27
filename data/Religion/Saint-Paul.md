@@ -43,7 +43,3 @@ Avant de devenir une figure centrale du christianisme, [[Saint-Paul]], alors con
 Un fait étonnant à propos de [[Saint-Paul]] est qu'il a rédigé 13 des 27 livres du [[Nouveau Testament]], bien qu'il n'ait jamais rencontré [[Jésus]] lorsqu'il était en vie. 
 
 L'influence de [[Saint-Paul]] est telle que ses lettres et enseignements ont façonné une grande part de la doctrine chrétienne, et il est célébré par de nombreuses confessions chrétiennes chaque 29 juin, jour de la fête de [[Saint-Pierre]] et [[Saint-Paul]].
-
-###### Archives questions
-
-Quel est le nom de l'ancienne capitale de l'île de [[La Réunion]] aujourd'hui Saint-Denis, qui avait été nommée en l'honneur de l'apôtre associé à l'évangélisation des Gentils ? <!-- cm003 remplacée 2026-11-23 -->

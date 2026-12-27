@@ -36,7 +36,3 @@ On le trouve principalement en [[Afrique subsaharienne]], où il se nourrit de t
 En culture locale, le [[Pique-bœuf]] est souvent perçu comme un symbole de coopération interspécifique entre les [[Oiseaux|oiseaux]] et les grands herbivores.
 
 Un fait étonnant est que, contrairement à ce que son comportement de nettoyage laisse penser, le [[Pique-bœuf]] peut aussi picorer des blessures ouvertes, ce qui peut ralentir leur guérison, un détail surprenant souvent ignoré lors de quiz sur les relations mutualistes.
-
-###### Archives questions
-
-Quel oiseau a intrigué des ornithologues en [[1932]] par sa relation mutualiste avec les grands herbivores tels que les [[buffles]] et les [[rhinocéros]] ? <!-- cm003 archivée 2026-11-23 -->

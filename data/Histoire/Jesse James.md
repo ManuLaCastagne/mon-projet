@@ -44,7 +44,3 @@ Né en 1847, il a commencé sa carrière criminelle au milieu des années 1860 e
 Un fait étonnant est que Jesse James a été accusé d'avoir participé au braquage de la [[First National Bank]] de Northfield, [[Minnesota]], en 1876, qui a été un échec cuisant et a conduit à la dissolution partielle de son gang. 
 
 Contrairement à de nombreux criminels de son époque, Jesse James est devenu une figure mythique de la culture populaire américaine, largement en raison de la légende qui l'entoure, malgré ou peut-être à cause de son décès prématuré à l'âge de 34 ans.
-
-###### Archives questions
-
-Qui est l'auteur présumé du faux manifeste publié sous son nom en [[1879]], dans lequel il justifie ses crimes et critique les monopoles du rail, bien qu'il soit peu probable qu'il l'ait réellement écrit ? <!-- cm003 archivée 2026-11-23 -->

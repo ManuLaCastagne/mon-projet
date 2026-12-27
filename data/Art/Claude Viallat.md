@@ -49,11 +49,3 @@ Quel peintre de [[Supports/Surfaces]] expose au [[Centre Pompidou]] en 1982, pui
 Un fait étonnant concernant [[Claude Viallat]] est qu'il a créé en 1982 l'une de ses œuvres les plus atypiques en utilisant une voile de bateau, ce qui a contribué à flouter davantage les frontières entre l'objet du quotidien et l'art.
 
 Reconnu pour sa contribution majeure à l'art contemporain, Viallat a aussi enseigné dans plusieurs écoles, dont l'École des Beaux-Arts de [[Paris]], marquant ainsi des générations de jeunes artistes.
-
-###### Archives questions
-
-Quel membre du groupe [[Support/Surfaces]], célèbre pour son motif en forme de [[haricot]], a réalisé une rétrospective au [[Centre Pompidou]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français, né en 1936, est renommé pour avoir cofondé le mouvement [[Support/Surfaces]] dans les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, reconnu pour l'utilisation d'une même forme répétée sur ses œuvres, a créé une démarche radicale en dehors du [[châssis de toile]] traditionnel dès 1966 ? <!-- cm003 remplacée 2026-11-23 -->

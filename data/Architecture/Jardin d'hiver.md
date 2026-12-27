@@ -42,9 +42,3 @@ Ces espaces, autrefois réservés à la noblesse, servaient de lieux d'expérime
 Un fait étonnant est que le plus grand jardin d'hiver du monde est situé à [[Berlin]], en [[Allemagne]], et s'étend sur une superficie impressionnante de 7 000 mètres carrés, ayant été inauguré en 1910 sous le nom de [[Tropical Islands]]. 
 
 Les jardins d'hiver sont non seulement des prouesses architecturales mais aussi des espaces polyvalents qui, malgré leur fonction initiale, continuent aujourd'hui d'être des lieux de détente et d'événements culturels.
-
-###### Archives questions
-
-Quel espace d'intérieur, également connu comme une orangeraie ou serre domestique, a été popularisé par l'architecte [[Joseph Paxton]] pour la première fois en 1837 au [[Chatsworth House]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel type de structure, construite au sein du [[Palais fédéral]] à [[Berne 1]] en 1902, peut-on admirer une riche collection de végétaux subtropicaux ? <!-- cm003 archivée 2026-11-23 -->

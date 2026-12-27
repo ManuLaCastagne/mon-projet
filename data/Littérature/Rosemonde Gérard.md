@@ -51,11 +51,3 @@ Elle est surtout connue pour son poème intitulé "L'Éternelle chanson", dont l
 Un fait étonnant est que ce vers a été gravé sur les bagues de fiançailles de nombreux couples à travers le monde, transformant cette phrase en une tradition intemporelle. 
 
 [[Rosemonde]] était l'épouse de l'écrivain et dramaturge [[Edmond Rostand]], avec qui elle s'est mariée en 1890, et a contribué à l'écriture de certaines de ses œuvres.
-
-###### Archives questions
-
-Dans quel poème de [[Rosemonde Gérard]], publié en 1889, trouve-t-on l'expression "Comme on serait content, mon cher, de vieillir ensemble" qui est souvent citée pour évoquer l'amour éternel ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement marquant a eu lieu dans la vie de [[Rosemonde Gérard]] en 1890, où elle a épousé un célèbre dramaturge français, [[Edmond Rostand]], l'auteur de [[Cyrano de Bergerac]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Rosemonde Gérard]] a-t-elle été faite [[Chevalier de la Légion d'honneur]], en reconnaissance de sa contribution au monde de la littérature en France ? <!-- cm003 remplacée 2026-11-23 -->

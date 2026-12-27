@@ -45,11 +45,3 @@ Abritant la magnifique [[Cathédrale Santa Maria del Fiore]], achevée en 1436, 
 Fait étonnant: la ville possède le plus ancien musée scientifique d'Europe, le [[Musée Galilée]], fondé en 1775. 
 
 Florence est également le lieu de naissance du célèbre poète [[Dante Alighieri]] en 1265, connu pour sa Divine Comédie, une œuvre marquante de la littérature italienne et mondiale.
-
-###### Archives questions
-
-Dans quelle ville [[Dante Alighieri]], auteur de la [[Divine Comédie]], est-il né en [[1265]], marquant ainsi le début de la littérature italienne moderne? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville italienne trouve-t-on le célèbre dôme de la [[Cathédrale Santa Maria del Fiore]] qui a été achevé en [[1436]] et est considéré comme une prouesse architecturale de la Renaissance? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville héberge la [[Galerie des Offices]], un musée renommé inauguré en [[1581]] et abritant des chefs-d'œuvre de [[Botticelli]], [[Michel-Ange]] et [[Léonard de Vinci]]? <!-- cm003 remplacée 2026-11-23 -->

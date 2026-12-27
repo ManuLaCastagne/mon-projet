@@ -43,7 +43,3 @@ Outre son rôle en tant que journaliste et homme politique, il est étonnant de 
 Marat est devenu célèbre pour son journal "L'Ami du peuple", à travers lequel il exprimait ses opinions radicales et influençait l'opinion publique pendant les années tumultueuses de la révolution. 
 
 Il est tragiquement assassiné dans sa baignoire par [[Charlotte Corday]] le 13 juillet 1793, une scène qui a été immortalisée par le célèbre tableau de [[Jacques-Louis David]], intitulé "La Mort de Marat".
-
-###### Archives questions
-
-Quel membre important du [[Club des Cordeliers]], connu pour sa peau atteinte d'une maladie chronique, est souvent représenté dans des œuvres d'art avec un teint blafard ? <!-- cm003 remplacée 2026-11-23 -->

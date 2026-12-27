@@ -46,11 +46,3 @@ Né le 3 mai 1920, [[Albert Simon]] a marqué les esprits par son inimitable phr
 Fait étonnant : en 1985, un sondage réalisé par [[Europe 1]] révélait qu'il était plus reconnu par la voix que certains animateurs de télévision pourtant très populaires à l'époque. 
 
 En outre, il détient le record du plus grand nombre de bulletins météorologiques présentés en France, un élément de sa carrière qui pourrait servir de question piège dans un quiz.
-
-###### Archives questions
-
-Qui a marqué l'[[ORTF]] en devenant la première personne en France à présenter la météo télévisée avec une approche conviviale dans les années [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur a incarné pendant plusieurs années la voix de la météo sur [[Europe 1]], de 1958 à 1995 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel météorologue français a contribué à populariser le bulletin météo à la télévision française, en commençant sa carrière télévisuelle en [[1970]] sur [[TF1]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

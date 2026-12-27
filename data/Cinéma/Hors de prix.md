@@ -42,11 +42,3 @@ Dans quelle comédie Jean, serveur d'un grand hôtel de [[Biarritz]], passe-t-il
 Dans quelle comédie de 2006 Irène, retrouvée sur la [[Côte d'Azur]], se venge-t-elle en ruinant Jean en restaurants et en boutiques ?
 
 ###### Description
-
-###### Archives questions
-
-Quel film français de 2006 réalisé par [[Pierre Salvadori]] met en scène [[Audrey Tautou]] jouant aux côtés de [[Gad Elmaleh]] où une histoire d'amour se développe dans un hôtel de luxe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle comédie romantique se déroule une scène mémorable où le personnage principal joué par [[Gad Elmaleh]] prétend être millionnaire pour séduire [[Audrey Tautou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage, ayant pour cadre la [[Côte d'Azur]] et sorti en 2006, associe le luxe des hôtels cinq étoiles à une intrigue autour de l'identité et de la séduction ? <!-- cm003 remplacée 2026-11-23 -->

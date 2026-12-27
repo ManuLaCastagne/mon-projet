@@ -50,9 +50,3 @@ Elle a commencé sa carrière artistique après un voyage autour du monde en 197
 Un fait étonnant sur [[Sophie Calle]] est qu'en 2007, elle a exposé un projet intitulé "Prenez soin de vous" au [[Pavillon français]] lors de la Biennale de [[Venise]], basé sur la dernière phrase d'un e-mail de rupture qu'elle avait reçu, et ce projet a impliqué la participation de 107 femmes, chacune analysant la lettre conformément à leurs professions. 
 
 Cette exposition a attiré une attention mondiale et a brisé les normes traditionnelles de la littérature et de l'art, fusionnant la vie personnelle avec une œuvre collective.
-
-###### Archives questions
-
-Quelle artiste et écrivaine française a exposé sa vie privée à travers des œuvres comme [["Les Dormeurs"]] en 1979, où elle invitait 28 personnes à dormir dans son lit et photographiait chaque moment ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la littérature contemporaine française a placé des annonces dans des journaux pour inviter des inconnus à partager une journée avec elle, avant de publier les résultats dans [["L'Expérience intérim"]] en 1989 ? <!-- cm003 remplacée 2026-11-23 -->

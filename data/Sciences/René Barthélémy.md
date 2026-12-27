@@ -39,9 +39,3 @@ Il est surtout connu pour avoir effectué la première démonstration publique d
 Fait étonnant, [[René Barthélémy]] a réussi à transmettre une image télévisée à une distance de 5 000 kilomètres lors d'une expérience en 1935, établissant ainsi un record impressionnant pour l'époque. 
 
 En 1937, il est le premier à diffuser une émission de télévision régulière depuis le studio de [[RTL]], marquant un tournant dans l'histoire des médias en France.
-
-###### Archives questions
-
-Quel inventeur a effectué la première diffusion publique de télévision en France, retransmettant une image de [[Ventura]] à [[Saint-Cyr-l'École]] en [[1931]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pionnier français a supervisé la première émission expérimentale de télévision en direct le 14 avril [[1931]] depuis le [[Centre National d'Études des Télécommunications]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,7 +50,3 @@ Leur toit aux tuiles vernissées multicolores est devenu un symbole visuel iconi
 Fait étonnant : les Hospices de Beaune possèdent l'une des plus anciennes ventes de charité vinicole du monde, ayant débuté en 1859, et cet événement annuel majeur est encore aujourd'hui très prisé des amateurs de vin et des collectionneurs.  
 
 Le prestigieux Hôtel-Dieu, avec sa grande salle des Pôvres, témoigne de la vocation hospitalière initiale de l'établissement, qui a fonctionné comme hôpital jusqu'en 1971.
-
-###### Archives questions
-
-Quel monument historique, qui abrite toujours une célèbre vente aux enchères de vin depuis 1859, présente un exemple remarquable de l'architecture gothique flamboyante en [[Bourgogne]] ? <!-- cm034 corrigée 2026-11-25 -->

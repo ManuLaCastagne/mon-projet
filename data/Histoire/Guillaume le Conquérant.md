@@ -42,7 +42,3 @@ Ce qui est moins connu, c'est que [[Guillaume le Conquérant]] fit construire la
 Le roi d'Angleterre régnant jusqu'en sa mort en 1087, il réussit à stabiliser ses conquêtes malgré de nombreuses révoltes internes et des menaces extérieures. 
 
 Un fait étonnant est qu'il a laissé derrière lui un trésor de guerre si colossal que ses funérailles ont été marquées par le manque de moyens pour récupérer son corps, sa taille massive ayant nécessité un cercueil trop petit, une situation qui créa une certaine confusion lors de l'enterrement.
-
-###### Archives questions
-
-Quel personnage historique a promulgué la [[Charte d'Utrecht]] en [[1069]], renforçant son contrôle sur les [[Pays-Bas]] après sa conquête de l'[[Angleterre]] ? <!-- cm003 archivée 2026-11-23 -->

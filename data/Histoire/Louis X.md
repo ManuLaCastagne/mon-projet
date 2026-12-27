@@ -45,9 +45,3 @@ Fils aîné de [[Philippe IV le Bel]] et de [[Jeanne Ire de Navarre]], il est co
 Un fait étonnant à propos de son règne est sa mort prématurée à seulement 26 ans en [[1316]], qui a donné lieu à des rumeurs de régicide, notamment parce qu'il est mort après une partie de jeu de paume, faisant de lui le premier roi français à y avoir joué. 
 
 [[Louis X]] est également notable pour avoir été à l'origine du début des tensions avec l'[[Angleterre]] qui mèneront plus tard à la [[Guerre de Cent Ans]], par son ambition de récupérer la Gascogne.
-
-###### Archives questions
-
-Quel roi de France surnommé [[Louis le Hutin]] a aboli le [[servage]] sur le domaine royal en [[1315]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi de France a été le premier à être couronné à [[Reims]] suivant la tradition capétienne après avoir été reconnu roi en [[1314]] ? <!-- cm003 archivée 2026-11-23 -->

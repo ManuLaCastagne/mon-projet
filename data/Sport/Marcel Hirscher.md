@@ -38,7 +38,3 @@ Quel skieur autrichien remporte le combiné et le slalom géant aux Jeux de [[Py
 [[Marcel Hirscher]], né le 2 mars 1989 en [[Autriche]], est l'un des skieurs alpins les plus titrés de l'histoire. 
 
 Il a remporté le classement général de la Coupe du monde de ski alpin à huit reprises consécutives de 2012 à 2019. Il a pris sa retraite en 2019.
-
-###### Archives questions
-
-Quel skieur alpin autrichien a dominé les épreuves de [[slalom]] et de [[slalom géant]] aux [[Jeux olympiques d'hiver]] de [[Pyeongchang 2018]] en remportant deux médailles d'or ? <!-- cm003 remplacée 2026-11-23 -->

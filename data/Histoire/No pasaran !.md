@@ -43,7 +43,3 @@ Il a été popularisé par [[Dolores Ibárruri]], une figure politique espagnole
 Le saviez-vous ? Cette expression a des origines bien plus anciennes, étant déjà utilisée par les troupes françaises lors de la [[Bataille de Verdun]] en [[1916]], ce qui démontre son puissant héritage symbolique dans les défenseurs des batailles du XXe siècle. 
 
 Ainsi, le cri de « No pasaran ! » est devenu non seulement un symbole de résistance, mais aussi un exemple fascinant de la circulation et de la réappropriation des slogans dans l'histoire militaire et politique européenne.
-
-###### Archives questions
-
-Quel cri de révolte a été popularisé par les défenseurs de [[Madrid]] durant les premiers mois de la [[Guerre civile espagnole]], symbole de leur refus de céder face à l'ennemi ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Connu pour ses entretiens approfondis, ce programme a marqué l'histoire télév
 Fait étonnant, l'épisode diffusé le 15 septembre 1985 a enregistré un taux d'audience record pour l'époque, rassemblant près de 14 millions de téléspectateurs, une performance rarement égalée pour une émission politique. 
 
 Créée par [[Jean-Pierre Elkabbach]], l'émission se distinguait par sa capacité à aborder des sujets de manière à la fois sérieuse et accessible, laissant une empreinte durable sur le paysage médiatique français.
-
-###### Archives questions
-
-Quelle émission, diffusée jusqu'en [[1995]], a marqué un tournant dans l'histoire de la télévision française en permettant aux téléspectateurs d'accéder à des débats politiques télévisés intenses ? <!-- cm003 remplacée 2026-11-23 -->

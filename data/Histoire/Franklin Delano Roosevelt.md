@@ -40,11 +40,3 @@ Quel président a ordonné la création du [[Civilian Conservation Corps]] en [[
 [[Franklin Delano Roosevelt]], président des [[États-Unis]], est le seul président américain à avoir été élu à quatre reprises, de 1933 à 1945, un fait unique dans l'histoire américaine. 
 
 Il fut l'un des principaux architectes des réformes économiques et sociales du [[New Deal]] pour faire face à la [[Grande Dépression]], initié dès 1933 et qui a transformé le paysage socio-économique des [[États-Unis]].
-
-###### Archives questions
-
-Quel [[Président des États-Unis|président des États-Unis]] a signé le [[New Deal]] durant la [[Grande Dépression]] en [[1933]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a inspiré le nom du "[[Teddy Bear]]" ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme politique américain est élu Président des Etats-Unis en 1933? <!-- cm003 archivée 2026-11-23 -->

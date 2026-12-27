@@ -37,7 +37,3 @@ Quelle œuvre cinématographique, adaptée d'un roman de [[Arthur Schnitzler]] p
 ###### Description
 
 [[Retour de Casanova]], film réalisé par [[Édouard Niermans]] en 1992, met en scène un [[Giacomo Casanova]] vieillissant, interprété par [[Alain Delon]]. L'histoire se déroule au XVIIIe siècle, alors que Casanova, lassé de sa vie d'aventurier, retourne en [[Vénétie]] dans l'espoir de retrouver une certaine quiétude. L'œuvre est adaptée du roman de [[Arthur Schnitzler]] publié en 1918, ajoutant ainsi une dimension littéraire au film. Ce long métrage, qui a également bénéficié de la performance de [[Fanny Ardant]], met en lumière le dilemme entre le désir d'un retour à la jeunesse et l'acceptation des épreuves du temps.
-
-###### Archives questions
-
-Dans quel film de 1982 de [[Édouard Niermans]], un célèbre aventurier et séducteur décide de retourner en Italie après avoir été en exil pendant des années ? <!-- cm003 archivée 2026-11-23 -->

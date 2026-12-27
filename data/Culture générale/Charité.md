@@ -6,7 +6,3 @@ culture_g_justification: "Notion chrétienne centrale également présente en mo
 ###### Questions
 
 Dans le christianisme, quelle vertu théologale prône l'amour de son prochain?
-
-###### Archives questions
-
-Question : Dans le christianisme, quelle vertu théologale prône l'amour de son prochain? <!-- cm072 deplacer 2026-12-23 -->

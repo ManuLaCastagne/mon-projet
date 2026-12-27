@@ -41,7 +41,3 @@ Elle est devenue célèbre en remportant la médaille d'or aux barres asymétriq
 Un fait étonnant est qu’elle a obtenu cette victoire à l'âge de seulement 16 ans, un exploit qui reste gravé dans l'histoire de la gymnastique française. 
 
 De plus, Émilie s'est retirée de la compétition en 2007, marquant ainsi une carrière relativement courte mais extrêmement marquante.
-
-###### Archives questions
-
-Quel talent français a remporté l'or mondial en gymnastique artistique à la poutre lors des [[Championnats de France]] [[2004]] avant de briller aux [[Jeux olympiques d'Athènes]]? <!-- cm003 archivée 2026-11-23 -->

@@ -50,11 +50,3 @@ En 1913, il devient l'un des premiers artistes européens à exposer au célèbr
 Un fait étonnant, souvent méconnu, est qu'en plus de sa carrière artistique, [[Francis Picabia]] s'est essayé à la littérature en publiant des pièces de théâtre et des poèmes, défiant les conventions comme lorsqu'il publie réellement une revue Dada, "391", qui a été censurée. 
 
 Décédé en 1953, sa polyvalence et son influence sur des mouvements variés tels que le [[surréalisme]] et l'[[abstraction]] font de lui une figure incontournable et intrigante de l'art moderne.
-
-###### Archives questions
-
-Quel artiste multiforme est connu pour avoir introduit des éléments mécanomorphiques dans ses œuvres, notamment dans sa série intitulée "[[Machines]]" débutée en 1915 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste lié au mouvement [[Dada]] a publié en 1920 la revue intitulée [[391]], influençant de nombreux créateurs avant-gardistes de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre et poète a collaboré directement avec [[Marcel Duchamp]] lors de la création de l'œuvre [[L.H.O.O.Q.]] en 1919 ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

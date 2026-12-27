@@ -50,11 +50,3 @@ Il fut un personnage clé de la culture humaniste en France, notamment par sa fo
 Un fait peu connu est que Budé possédait une collection de plus de 4000 ouvrages personnels, ce qui était exceptionnel pour son époque, faisant de lui l'un des plus grands bibliophiles de son temps. 
 
 En 1530, sous le règne de [[François Ier]], Guillaume Budé a également participé à la création du [[Collège de France]], une institution qui valorise l'enseignement du savoir pour le savoir, sans nécessairement chercher un diplôme, une idée à l'avant-garde pour cette période.
-
-###### Archives questions
-
-Quel auteur français du XVIe siècle est connu pour son ouvrage "De Asse et Partibus" publié en 1514, qui traite des monnaies antiques et est considéré comme une référence en numismatique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humaniste érudit, né en 1467, a fondé en 1530 le [[Collège de France]], une institution encore active aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel spécialiste des langues anciennes a traduit en 1529 les livres du roi grec [[Philostrate]], une œuvre majeure qui influença la Renaissance en France ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,7 +44,3 @@ Associé au mouvement de lutte pour l'indépendance aux côtés de [[Mahatma Gan
 Un fait étonnant à son sujet est qu’avant son engagement politique, [[Nehru]] a étudié au prestigieux [[Trinity College]] de [[Cambridge]] et à l’[[Inner Temple]] de [[Londres]], ce qui témoigne de son éducation profondément anglaise, malgré son dévouement à la libération de l'Inde. 
 
 Sous sa direction, l’Inde a initié sa politique de non-alignement, demeurant neutre pendant la guerre froide, ce qui a marqué une orientation significative dans la diplomatie internationale de l'époque.
-
-###### Archives questions
-
-Quel politicien indien a présidé à la conférence de [[Bandung]] en [[1955]], qui a jeté les bases du mouvement des [[Non-alignés]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Née en 1501, elle accède au trône en 1533 lorsque [[Henri VIII]] épouse [[An
 Un fait étonnant est que [[Anne Boleyn]], souvent dépeinte comme ambitieuse, portait une robe jaune lors des funérailles de [[Catherine d'Aragon]], la première épouse délaissée d'[[Henri VIII]], ce qui était un symbole de célébration et non de deuil selon certaines interprétations de l'époque. 
 
 Son règne en tant que reine consort fut de courte durée, car elle fut exécutée en 1536, victime d'accusations de trahison, d'adultère et d'inceste, accusations qui sont largement considérées aujourd'hui comme politiquement motivées.
-
-###### Archives questions
-
-Quel membre de la famille [[Boleyn]] est resté célèbre pour avoir été la mère de la reine [[Elisabeth Ire]] d'[[Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique est souvent associé à l'[[-anglecaire]], un incident marqué par la rupture entre la [[Rome]] papale et l'[[Église]] d'[[Angleterre]] au XVIe siècle ? <!-- cm003 archivée 2026-11-23 -->

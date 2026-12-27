@@ -37,9 +37,3 @@ La [[Datcha]] est une maison de campagne traditionnelle en [[Russie]], utilisée
 Ce concept a traversé les époques, et en 1992, on estimait qu'environ 15% des Russes possédaient une datcha, témoignant de son importance culturelle persistante.
 
 Un fait étonnant est que la plus grande concentration de datchas se trouve dans la région de [[Moscou]], où elles sont parfois si nombreuses que certaines zones suburbaines ont été qualifiées de "ceintures de datchas", dirigeant une migration temporaire massive et régulière depuis la ville chaque week-end.
-
-###### Archives questions
-
-Quel type de résidence de campagne de style russe a inspiré les premières œuvres de l'architecte [[Nicolas Benois]], célèbre pour ses contributions au patrimoine architectural de [[Saint-Pétersbourg]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de maison modeste, souvent en bois et décorée, est devenue un symbole de la vie rurale russe après sa popularisation par des écrivains comme [[Anton Tchekhov]] au cours des années 1800 ? <!-- cm003 archivée 2026-11-23 -->

@@ -32,9 +32,3 @@ Connu pour ses plumes noires élégantes et son bec coloré, il est souvent appe
 Les mâles et les femelles de l'[[Hocco]] arborent des plumages similaires, bien que certains spécimens présentent un dimorphisme sexuel subtil. 
 
 En captivité, l'[[Hocco]] a été élevé dans des zoos tels que le célèbre [[ZooParc de Beauval]] en [[France]], contribuant ainsi à sa préservation et à la sensibilisation du public sur les espèces menacées.
-
-###### Archives questions
-
-Quel volatile, généralement forestier, est souvent évoqué dans les documentaires sur les oiseaux tropicaux d'[[Amérique]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est ce magnifique oiseau que les amateurs de photographie animalière cherchent souvent à capturer dans les régions tropicales pour ses couleurs éclatantes et son allure majestueuse? <!-- cm003 archivée 2026-11-23 -->

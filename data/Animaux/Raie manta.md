@@ -30,7 +30,3 @@ Quel animal, appartenant à la famille des [[Myliobatidae]], est connu pour ses 
 ###### Description
 
 La [[Raie manta]], membre impressionnant de la famille des [[Mobulidae]], est l'un des plus grands [[Poissons|poissons]] au monde, avec une envergure pouvant dépasser les sept mètres. Connue pour son élégance, elle se laisse souvent guider par les courants océaniques dans les eaux tropicales et subtropicales. Une caractéristique fascinante de la [[Raie manta]] est sa capacité d'effectuer des sauts spectaculaires hors de l'eau, dont les raisons font encore débat parmi les scientifiques. En 2011, une étude a révélé que les raies mantas ont le plus grand cerveau de tous les poissons, ce qui pourrait expliquer leurs comportements sociaux complexes et leur grande capacité d'apprentissage.
-
-###### Archives questions
-
-En 2018, quelle espèce a été reclassée par l'[[Union internationale pour la conservation de la nature (UICN)]] dans la catégorie "vulnérable" en raison de la surpêche et de la destruction de son habitat ? <!-- cm003 archivée 2026-11-23 -->

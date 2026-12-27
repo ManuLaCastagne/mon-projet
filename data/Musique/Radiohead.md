@@ -46,9 +46,3 @@ Le groupe [[Radiohead]], formé à [[Oxford]] en 1985, est composé de cinq memb
 Leur troisième album, "OK Computer", sorti en 1997, a consolidé leur réputation internationale grâce à sa sonorité novatrice et ses thèmes dystopiques. 
 
 Fait étonnant : l'album "In Rainbows", lancé en 2007, a été l'un des premiers albums majeurs à être vendu selon un système de prix libre, permettant aux fans de décider combien ils voulaient payer. 
-
-###### Archives questions
-
-Quel est le groupe dont le chanteur principal, [[Thom Yorke]], a interprété en solo la chanson-titre du film [[Suspiria]] en 2018, bien qu'il soit principalement connu pour ses performances avec ce groupe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a sorti les albums Pablo Honey et OK Computer, comprenant les titres Creep, No Surprises et Paranoid Android ?` <!-- cm003 remplacée 2026-11-23 -->

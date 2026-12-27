@@ -45,9 +45,3 @@ Des compositeurs célèbres tels que [[Jean-Philippe Rameau]] et [[Domenico Scar
 Fait étonnant, le premier concerto pour clavecin, composé par [[Johann Sebastian Bach]] en 1733, marque un tournant dans l'utilisation de cet instrument, le plaçant au même niveau que les instruments à cordes dans les ensembles orchestraux. 
 
 Le clavecin connaît un renouveau au XXe siècle, grâce à des clavecinistes comme [[Wanda Landowska]], qui a revitalisé l'intérêt pour la musique [[baroque]] dans les années 1920 et 1930.
-
-###### Archives questions
-
-Quel instrument à clavier a supplanté le [[virginal]] en popularité pendant la [[Renaissance]] et le début de l'[[Ère baroque]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel instrument a été introduit en France par [[Louis XIV]] en 1661 pour ses spectacles de [[ballet]] et ses pratiques musicales à la cour ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ Présentée par [[Sylvain Augier]] jusqu'en [[2005]], elle met en compétition d
 Après une interruption, l'émission a été relancée en [[2018]] avec [[Cyril Féraud]] à la présentation, restant fidèle à son concept original qui séduit par son mariage unique entre aventure et culture.
 
 Un fait étonnant est que lors d'une émission en [[1997]], un candidat a découvert le trésor en seulement 21 minutes, établissant ainsi le record de la découverte la plus rapide dans l'histoire du jeu.
-
-###### Archives questions
-
-Quel programme, inspiré par [[La Chasse aux trésors]], a été relancé en [[2018]] sur [[France 3]] avec [[Cyril Féraud]] comme animateur ? <!-- cm003 remplacée 2026-11-23 -->

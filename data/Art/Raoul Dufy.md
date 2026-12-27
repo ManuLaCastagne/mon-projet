@@ -51,14 +51,6 @@ En 1937, [[Raoul Dufy]] a réalisé l'une des plus grandes œuvres murales jamai
 
 Fait intéressant et relativement méconnu, [[Dufy]] a également été un innovateur dans le domaine des textiles, ayant collaboré avec le couturier [[Paul Poiret]] pour créer des motifs textile audacieux qui ont marqué l'industrie de la mode de cette époque.
 
-###### Archives questions
-
-En quelle année [[Raoul Dufy]] a-t-il remporté le grand prix de peinture de la Biennale de [[Venise]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a réalisé les illustrations pour l'édition de luxe du poème dramatique "[[Lysistrata]]" d'[[Aristophane]] publiée en 1934 ? <!-- cm003 archivée 2026-11-23 -->
-
-En 1912, quel peintre a débuté les travaux de décoration pour l'[[Electricity Fairy Pavilion]] à l’[[Exposition internationale des Arts et Techniques de Paris]] de 1937 ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives en-tête
 
 metier : peintre, textile <!-- cm078 corrigée 2026-12-26 : « textile » n'est pas un métier ; « peintre, dessinateur, graveur… » (Wikipédia FR « Raoul Dufy ») -->

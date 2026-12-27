@@ -48,7 +48,3 @@ Elle a remporté la [[Coupe du Monde Féminine de la FIFA]] en 2019 avec les [[�
 Elle est la seule joueuse à avoir délivré une passe décisive lors de trois finales différentes de la Coupe du Monde Féminine de la [[FIFA]] (2011, 2015 et 2019), un record impressionnant. 
 
 En dehors du terrain, [[Rapinoe]] est reconnue pour son activisme, notamment pour les droits des LGBTQ+ et l'égalité salariale entre les sexes dans le sport.
-
-###### Archives questions
-
-Quelle footballeuse américaine a reçu la [[Médaille présidentielle de la liberté]] en [[2022]], une distinction rarement accordée aux athlètes? <!-- cm003 remplacée 2026-11-23 -->

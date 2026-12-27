@@ -45,9 +45,3 @@ Quelle capitale européenne a été durement touchée par un tremblement de terr
 ###### Description
 
 [[Zagreb]], la capitale de la [[Croatie]], est située dans le nord-ouest du pays le long de la rive sud de la rivière [[Sava]]. Fondée au cours du Moyen Âge, la ville a acquis le statut de capitale de la Croatie en 1557, bien qu'elle soit devenue officiellement la capitale de la République socialiste de Croatie en 1945, après la [[Seconde Guerre mondiale]]. Dominée par le mont [[Medvednica]], Zagreb est un carrefour culturel et économique, jouant un rôle clé depuis sa création en tant que diocèse catholique en 1094. La ville est également connue pour ses institutions prestigieuses comme l'[[Université de Zagreb]], qui a été fondée en 1669, et qui est l'une des plus anciennes d'Europe centrale.
-
-###### Archives questions
-
-Quelle ville a été choisie pour accueillir l'exposition universelle de 2024 mettant en avant l'architecture et le développement durable dans les [[Balkans]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est traversée par la rivière [[Sava]], qui est la plus grande rivière de Croatie et l'une des influentes de la région d'Europe du Sud-Est ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Le [[Fauvisme]] est un mouvement artistique qui a émergé au début du XXe siè
 Un fait surprenant concernant le [[Fauvisme]] est que, bien que ce mouvement ait été de courte durée, culminant entre [[Mutinerie de Potemkine]] et 1908, il a posé les bases du développement de l'art moderne, influençant des artistes du calibre de [[Pablo Picasso]] et du mouvement cubiste.
 
 Le critique d'art [[Louis Vauxcelles]] a d'ailleurs surnommé les peintres fauvistes « Les Fauves » dans un article, terme qui signifie littéralement "les fauves" ou "les bêtes sauvages", en raison de leur utilisation radicale de la couleur.
-
-###### Archives questions
-
-Quel mouvement artistique caractérisé par l'utilisation audacieuse de couleurs pures et le rejet des représentations réalistes a été fondé en [[Mutinerie de Potemkine]] par des artistes comme [[Henri Matisse]] et [[André Derain]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel courant artistique exposé pour la première fois au [[Salon d'Automne]] de [[Mutinerie de Potemkine]], les critiques ont comparé les œuvres présentées à des "cages aux fauves" en raison de leur approche radicale de la couleur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle période de l'histoire de l'art, caractérisée par des compositions dynamiques et des couleurs éclatantes influencées par l'impressionnisme, a eu une exposition marquante à Paris intitulée « Les Fauves »? <!-- cm003 remplacée 2026-11-23 -->

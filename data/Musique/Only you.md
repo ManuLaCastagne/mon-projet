@@ -45,11 +45,3 @@ Une version a cappella du morceau a connu un succès fulgurant en 1990 lorsqu'el
 Fait étonnant : en 1983, lors du lancement de leur première sonde amour-phoque, la NASA a utilisé "Only You" dans une transmission vers l'espace, faisant de cette chanson la première jamais diffusée au grand public extraterrestre.
 
 Cette composition a également été reprise par de nombreux artistes, y compris [[Elvis Presley]], démontrant son universalité et son impact durable sur plusieurs générations de musiciens.
-
-###### Archives questions
-
-Quel tube des [[Flying Pickets]], numéro un des charts britanniques pour [[Noël 1983]], est une reprise a cappella d'une chanson du groupe [[Yazoo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel succès du groupe [[The Platters]], sorti en 1955, a été un des premiers à intégrer le [[Rock and Roll Hall of Fame]] en tant que chanson ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson interprétée par [[Steve Conway]] a été utilisée dans la bande originale du film français "La Boum" sorti en 1980 ? <!-- cm003 remplacée 2026-11-23 -->

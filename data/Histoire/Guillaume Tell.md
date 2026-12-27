@@ -41,9 +41,3 @@ Il est célèbre pour avoir été contraint de tirer un carreau d'arbalète à t
 Un fait peu connu est que [[Guillaume Tell]] aurait inspiré l'idée de la résistance passive, une stratégie développée bien plus tard par des figures comme [[Gandhi]]. 
 
 L'histoire de [[Guillaume Tell]] a été immortalisée par le dramaturge [[Friedrich Schiller]] dans sa pièce de 1804, renforçant son statut de symbole de l'indépendance helvétique.
-
-###### Archives questions
-
-Quel personnage légendaire, originaire du [[canton d'Uri]] au [[XIVe siècle]], est célèbre pour avoir tiré une flèche dans une pomme posée sur la tête de son fils ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros populaire incarne la résistance contre l'oppresseur autrichien [[Gessler]] et a inspiré une ouverture musicale célèbre composée par [[Gioachino Rossini]] en 1829 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -38,9 +38,3 @@ Il appartient à l'ordre des [[Pilosa]] et à la famille des [[Bradypodidae]] po
 Ces animaux arboricoles se trouvent principalement en [[Amérique du Sud]] et [[Amérique centrale]], symbolisant souvent la paresse dans la culture populaire, notamment dans les mythes et les fables. 
 
 Un fait étonnant concernant les paresseux est qu'ils descendent des arbres en moyenne une fois par semaine pour déféquer, un besoin impérieux qui les rend vulnérables aux prédateurs et constitue une question parfois posée lors de quiz télévisés.
-
-###### Archives questions
-
-Quel animal utilise le camouflage dans les arbres grâce à des algues qui poussent sur son pelage, lui donnant une teinte verdâtre caractéristiques des forêts humides d'Amérique centrale et d'Amérique du Sud ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal possède une adaptation unique de son système digestif, nécessitant parfois plus de 30 jours pour digérer une seule feuille, une caractéristique étudiée par des scientifiques de [[l’Université de Wisconsin]] en [[2014]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

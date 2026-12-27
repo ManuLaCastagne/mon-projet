@@ -39,9 +39,3 @@ Une des caractéristiques étonnantes de la Micheline est qu'elle était dotée 
 La première Micheline a vu le jour en 1931 et a rapidement établi un record impressionnant pour les véhicules ferroviaires en atteignant une vitesse maximale de 107 km/h lors d'un essai en 1932. 
 
 Ancrée dans le paysage ferroviaire français, la Micheline a parcouru les rails de nombreux pays, démontrant son influence internationale, mais c'est à [[Clermont-Ferrand]] qu'elle a débuté son aventure mécanique et industrielle.
-
-###### Archives questions
-
-Dans l'innovation automobile et ferroviaire des années [[1930]], quel nom porte le modèle inscrit au patrimoine technologique de l'[[Ile-de-France]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel prototype de véhicule développé avec des pneus pour rails, rendu célèbre par [[Michelin]] lors de ses premiers essais en [[1931]], était destiné à améliorer la vitesse et le confort des voyages en train ? <!-- cm003 archivée 2026-11-23 -->

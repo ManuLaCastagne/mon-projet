@@ -45,9 +45,3 @@ Ce morceau est particulièrement célèbre pour être l'un des derniers écrits 
 Un fait étonnant est que [[Redemption Song]] a été jouée lors de l'intronisation posthume de [[Bob Marley]] au [[Rock and Roll Hall of Fame]] en 1994, montrant son impact continu sur la musique bien au-delà de son origine reggae. 
 
 Lors d'une vente aux enchères en 2016, les paroles manuscrites originales de la chanson ont été vendues pour plus de 120 000 dollars, témoignant de leur valeur considérable non seulement sur le plan musical, mais aussi historique et culturel.
-
-###### Archives questions
-
-Quelle chanson de [[Bob Marley]], sortie en 1980, est connue pour ses paroles inspirantes qui abordent la lutte pour la liberté et l'émancipation mentale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le dernier morceau de l'album "[[Uprising]]" de [[Bob Marley and the Wailers]], enregistré en 1979, considéré comme l'un de ses meilleurs appels à la libération personnelle ? <!-- cm003 remplacée 2026-11-23 -->

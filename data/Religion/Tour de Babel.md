@@ -44,9 +44,3 @@ Selon le récit, les habitants de cette ville souhaitaient bâtir une tour attei
 Fait étonnant, l'histoire de la Tour de Babel est parfois reliée à la [[Ziggurat d'Etemenanki]], une structure monumentale située à [[Babylone]] même, bien qu'il n'existe aucune preuve archéologique directe de la tour telle qu'elle est décrite dans la Bible. 
 
 La [[Ziggurat d'Etemenanki]] fut partiellement reconstruite par le roi [[Nabopolassar]] en 610 avant J.-C., ce qui suscite encore aujourd'hui le débat sur la nature et l'impact des constructions babyloniennes sur les récits légendaires.
-
-###### Archives questions
-
-Quel célèbre ouvrage biblique raconte comment les hommes ont tenté de construire une tour pour atteindre le ciel dans la [[Genèse]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mythe expliquait, vers 3500 av. J.-C., l'origine de la confusion linguistique parmi les peuples de la [[Mésopotamie]] ? <!-- cm003 archivée 2026-11-23 -->

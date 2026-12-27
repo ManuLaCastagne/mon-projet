@@ -39,7 +39,3 @@ Il a consolidé l'autorité royale notamment en renforçant le pouvoir central e
 Un fait peu connu est la passion d’[[Henri II]] pour les tournois, qui lui coûta tragiquement la vie lors d'une joute en 1559, où il fut mortellement blessé par la lance de [[Gabriel de Montgomery]]. 
 
 Sous son règne, il encouragea également le développement de la Renaissance française, en soutenant les arts et en renforçant les liens culturels avec l'[[Italie]], ce qui marqua durablement l'histoire du royaume.
-
-###### Archives questions
-
-Quelle roi de France, né en [[1519]] et mort en [[1559]], fut grièvement blessé lors d'un tournoi de joute à l'occasion du mariage de sa fille [[Élisabeth de France]] ? <!-- cm003 remplacée 2026-11-23 -->

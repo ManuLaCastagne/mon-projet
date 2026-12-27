@@ -34,7 +34,3 @@ Quelle race canine, ayant participé activement à des missions de recherche et 
 Le [[Beauceron]], aussi appelé Bas-Rouge, est un chien domestique appartenant à l'ordre des [[Carnivora]] et à la famille des [[Canidae]]. Son nom scientifique est *Canis lupus familiaris*, et il est originaire de la région de la [[Beauce]] en [[France]]. Historiquement, le Beauceron a été utilisé comme chien de berger et de garde, symbolisant la fidélité et le courage.
 
 Un fait étonnant à son sujet est que le Beauceron a souvent été surnommé "chien d'agneau" en raison de sa capacité particulière à protéger le bétail, un détail qui pourrait surprendre dans un quiz télévisé.
-
-###### Archives questions
-
-Quel type de chien, reconnu pour ses aptitudes au travail et ayant contribué au développement de la race en 1896 avec la création d'un club dédié, est également connu sous le nom de [[Bas-Rouge]] en raison de la couleur de ses pattes ? <!-- cm003 remplacée 2026-11-23 -->

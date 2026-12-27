@@ -38,7 +38,3 @@ Considéré comme l'un des plus grands boxeurs de tous les temps, il a détenu l
 Un fait étonnant à son sujet est qu'il a établi un record pour le combat ayant généré le plus de recettes à l'époque, avec son match contre [[Georges Carpentier]] en 1921, qui a rapporté plus d'un million de dollars.
 
 [[Jack Dempsey]] a aussi été surnommé le "Manassa Mauler", une référence directe à sa ville de naissance et à son style agressif sur le ring.
-
-###### Archives questions
-
-Quel célèbre boxeur américain a été champion du monde poids lourds de [[1919]] à [[1926]]  a été protagoniste d'un des premiers combats de l'histoire diffusés à la radio en [[1923]] et a notamment affronté [[Georges Carpentier]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

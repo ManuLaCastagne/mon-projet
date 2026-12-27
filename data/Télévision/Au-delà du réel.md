@@ -43,9 +43,3 @@ La série a acquis une renommée pour ses intrigues captivantes explorant les my
 Un fait étonnant à propos de [[Au-delà du réel]] est que l'épisode "The Galaxy Being" diffusé le 16 septembre [[1963]] est considéré comme l'une des premières apparitions d'un extraterrestre humanoïde en trois dimensions à la télévision. 
 
 Le succès de la série a conduit à une reprise dans les années [[1990]], preuve de son impact durable sur la culture populaire et sur plusieurs générations de téléspectateurs.
-
-###### Archives questions
-
-Quel programme de science-fiction, diffusé à partir de [[1995]], est connu pour ses récits impliquant des phénomènes paranormaux et a été inspiré par la série télévisée [[The Twilight Zone]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée, diffusée sur [[Fox]] aux États-Unis, a exploré des thèmes tels que les voyages dans le temps, les fantômes et les réalités alternatives avec des histoires qui défient souvent le bon sens ? <!-- cm003 remplacée 2026-11-23 -->

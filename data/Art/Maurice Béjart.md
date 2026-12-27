@@ -53,9 +53,3 @@ Il a propulsé la danse contemporaine sur le devant de la scène internationale,
 Fait étonnant, peu connu : [[Maurice Béjart]] s'est installé à [[Lausanne]] en [[Suisse]] en 1987 où il a fondé le [[Béjart Ballet Lausanne]], qui a attiré un public considérablement diversifié, dépassant souvent le million de spectateurs par an, un exploit rare pour une compagnie de danse contemporaine. 
 
 [[Béjart]] a également reçu le prestigieux [[Kyoto Prize]] pour ses contributions artistiques en 1999, un honneur soulignant son impact profond et durable sur le monde de la danse.
-
-###### Archives questions
-
-Quel artiste a été à l'origine de la création du [[Béjart Ballet Lausanne]] en 1987, une compagnie de ballet qui a continué à produire certaines des œuvres les plus révolutionnaires sur la scène internationale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a chorégraphié la version emblématique du ballet "[[Le Sacre du printemps]]" pour la première fois en 1959, transformant l'œuvre de [[Stravinsky]] avec une approche moderne et audacieuse ? <!-- cm003 remplacée 2026-11-23 -->

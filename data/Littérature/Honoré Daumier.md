@@ -52,11 +52,3 @@ Ses œuvres littéraires sont souvent éclipsées par ses caricatures mordantes,
 Fait étonnant, Honoré Daumier a également été emprisonné pendant six mois en 1832 à la prison de [[Sainte-Pélagie]] pour ses satires politiques, notamment une caricature célèbre de [[Louis-Philippe]] en Gargantua. 
 
 En 1852, Daumier a écrit une pièce intitulée "Les Avocats et les Plaideurs", qui est peu connue mais montre son intérêt pour les mots et son talent multidimensionnel.
-
-###### Archives questions
-
-Dans quelle décennie du [[XIXe siècle]], [[Honoré Daumier]] a-t-il commencé à travailler pour le journal [[Le Charivari]], influençant à la fois le domaine littéraire et artistique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre artiste et caricaturiste français, connu pour ses dessins satiriques au [[XIXe siècle]], a également laissé une empreinte notable dans la littérature avec ses travaux sur la société parisienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français, dont le travail a été célébré lors d'une grande rétrospective au [[Louvre]] en 1901, est également reconnu pour ses contributions à la littérature en tant qu'observateur acéré de la société parisienne ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Dans ce territoire se trouve la célèbre [[La Défense]], le plus grand quartie
 Un fait peu connu est que la ville de [[Nanterre]], chef-lieu du département, a vu naître l'éminente [[Université Paris Nanterre]] qui fut le berceau des événements de Mai 68 en 1968. 
 
 Le parc de [[Saint-Cloud]], situé dans ce département, est remarquable car il s'étend sur 460 hectares, ce qui en fait l'un des plus grands parcs de la région parisienne.
-
-###### Archives questions
-
-Dans quel département francilien est située la [[Défense]], principale zone d'affaires d'[[Europe]], connue pour son arche inaugurée en 1989 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département abrite la ville de [[Nanterre]], choisie en 1966 pour devenir le siège de [[l'université Paris-Nanterre]], où a commencé le mouvement de mai 1968 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département peut-on trouver l'impressionnante [[Villa Savoye]], conçue par le célèbre architecte [[Le Corbusier]] et achevée en 1931 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

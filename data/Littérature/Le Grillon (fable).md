@@ -45,11 +45,3 @@ Cette fable est unique car, bien que beaucoup attribuent sa source au monde anim
 Fait étonnant : contrairement à la majorité de ses fables, La Fontaine a puisé son inspiration non pas uniquement de l'[[Antiquité°Gréco-Romaine]] mais également des **histoires orientales**, marquant ainsi l'interculturalité de son œuvre littéraire. 
 
 La fable du Grillon est aussi remarquable pour son lexique riche en termes sonores, qui plonge le lecteur dans une ambiance acoustique unique, exploitant métaphoriquement les capacités de "chant" du grillon au sein d'un récit moral.
-
-###### Archives questions
-
-Quel personnage animal, titre d'une [[fable]] écrite par [[Jean-Pierre Claris de Florian]] en 1786, est connu pour sa rivalité avec la fourmi, illustrant le contraste entre prévoyance et insouciance ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle création littéraire, écrite durant le [[Siècle des Lumières]], met en scène un insecte dont le chant est une métaphore de l'artiste insouciant, souvent associé à la cigale dans les réinterprétations ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle fable, publiée pour la première fois dans l'ouvrage intitulé "[[Fables de Florian]]", un insecte chantant est au centre de l'intrigue, représentant le dilemme entre le travail et le plaisir momentané ? <!-- cm003 remplacée 2026-11-23 -->

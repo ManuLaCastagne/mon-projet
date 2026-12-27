@@ -44,9 +44,3 @@ En 1965, il devint le premier Britannique à porter le maillot jaune du [[Tour d
 Fait surprenant, en 1967, [[Tom Simpson]] est décédé tragiquement lors de l'ascension du mont Ventoux, à seulement 29 ans, un événement dramatique qui a choqué le monde du sport.
 
 Avant cet incident, il avait remporté le prestigieux [[Tour des Flandres]] en 1961, inscrivant son nom parmi les légendes du cyclisme.
-
-###### Archives questions
-
-Quel athlète a remporté la médaille de bronze en [[course sur route]] aux [[Jeux Olympiques]] de [[1960]] à Rome ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sportif est le premier Britannique à être devenu champion du monde de [[cyclisme sur route]] en [[1965]] ? <!-- cm003 remplacée 2026-11-23 -->

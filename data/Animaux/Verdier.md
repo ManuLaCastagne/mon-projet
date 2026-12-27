@@ -34,11 +34,3 @@ On le trouve couramment dans toute l'[[Europe]], l'[[Afrique du Nord]] et une pa
 Dans la culture populaire, le verdier est souvent perçu comme un symbole de joie et de prospérité en raison de son plumage aux teintes vertes et lumineuses. 
 
 Fait étonnant : en raison de sa résilience et de ses capacités d'adaptation, il a été observé que le verdier peut modifier rapidement ses habitudes alimentaires en fonction des ressources disponibles, un sujet prisé dans des quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel oiseau de la famille des [[Fringillidae]] est connu pour son plumage vert-jaune et a été observé pour la première fois comme espèce en [[1817]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom commun du petit oiseau granivore souvent vu dans les jardins européens, qui a fait l'objet d'une étude sur son déclin dans le [[Journal of Ornithology]] en [[2014]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est l'oiseau qui a été désigné comme espèce clé en [[2005]] en raison de son rôle dans la dispersion des graines dans les écosystèmes européens ? <!-- cm003 archivée 2026-11-23 -->

@@ -12,7 +12,3 @@ culture_g_justification: "Col très classique du Tour de France, régulièrement
 ###### Questions
 
 Quel col des Alpes, culminant à 2 642 m près du [[Col du Lautaret]], est un passage mythique du Tour de France ?
-
-###### Archives questions
-
-Question : Quel [[col des Alpes]], culminant à 2642 m, près du [[Col du Lautaret]], est franchi l'été par des cyclistes... <!-- cm072 corriger 2026-12-23 -->

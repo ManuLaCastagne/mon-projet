@@ -33,7 +33,3 @@ Elle se trouve à la confluence de l'[[Adour]] et proche de la ville de [[Bayonn
 Dans le passé, [[Boucau]] a été un centre important pour la sidérurgie grâce à l'usine [[APMRA]] (Ateliers et Chantiers de la Digue), même si aujourd'hui l'économie locale est davantage tournée vers le tertiaire et les services. 
 
 En plus de son passé industriel, [[Boucau]] est aussi réputée pour ses plages et son cadre naturel attrayant, attirant de nombreux touristes chaque année.
-
-###### Archives questions
-
-Quel est le nom d'un port éponyme qui, au XIXe siècle, était un lieu de transit pour le commerce maritime entre [[Bayonne]] et le reste de l'[[Europe]] ? <!-- cm003 archivée 2026-11-23 -->

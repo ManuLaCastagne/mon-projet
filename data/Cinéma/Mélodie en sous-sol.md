@@ -42,9 +42,3 @@ Dans quel film de [[Henri Verneuil]] le vieux truand Charles prépare-t-il un de
 ###### Description
 
 [[Mélodie en sous-sol]] est un film policier français réalisé par [[Henri Verneuil]] et sorti en 1963. Le long métrage met en vedette [[Jean Gabin]] et [[Alain Delon]], qui forment un duo mémorable dans cette œuvre inspirée par le roman éponyme de [[Auguste Le Breton]]. L'intrigue se déroule principalement dans le somptueux [[Palm Springs Casino]] de Cannes, où un audacieux casse est orchestré. [[Mélodie en sous-sol]] a été primé au [[Festival international du film de Berlin]] en 1963, remportant notamment l'Ours d'or.
-
-###### Archives questions
-
-Quel film célèbre se déroule dans la ville thermale de Cannes, mettant en scène un audacieux vol lors du festival de 1963 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage français iconique [[Claude Brasseur]] fait-il ses débuts au cinéma dans un rôle secondaire mais marquant ? <!-- cm003 remplacée 2026-11-23 -->

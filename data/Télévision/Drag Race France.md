@@ -41,7 +41,3 @@ L'émission met en avant le talent et l'originalité des drag queens françaises
 L'une des participantes les plus emblématiques de la saison inaugurale a été [[Paloma]], qui a d'ailleurs remporté le concours. 
 
 Fait étonnant : [[Nicky Doll]], célèbre drag queen française et la première de nationalité française à avoir participé à [[RuPaul's Drag Race]] aux [[États-Unis]], a été choisie pour animer [[Drag Race France]], un rôle qu'elle remplit avec brio depuis son lancement en 2022.
-
-###### Archives questions
-
-Quel spectacle a été annoncé comme étant diffusé sur [[France.tv]] et a notamment permis à la gagnante [[Paloma]] de devenir très populaire après avoir remporté la première saison ? <!-- cm003 remplacée 2026-11-23 -->

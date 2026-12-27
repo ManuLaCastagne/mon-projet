@@ -43,11 +43,3 @@ Il a occupé le poste de président de la République française de 1920 à 1924
 Fait étonnant, [[Alexandre Millerand]] est le premier président de la République française à avoir véritablement utilisé un avion pour ses déplacements officiels, ajoutant une dimension moderne à ses fonctions dès le début des années 1920. 
 
 Avant sa présidence, il a notamment été ministre de la Guerre de 1912 à 1913, jouant un rôle dans la préparation militaire de la France juste avant la [[Première Guerre mondiale]].
-
-###### Archives questions
-
-Quel président de [[la République française]] a été en fonction lorsque le [[Traité de Versailles]] a été signé en [[1919]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel homme d'État français a été le dernier président de conseil de la [[IIIe République]] avant de devenir président de la [[République]] en [[1920]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui est devenu le premier président de la [[IIIe République]] française à voir son pouvoir présidentiel renforcé par la révision constitutionnelle de [[1926]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,7 +43,3 @@ Il a succédé à [[Kofi Annan]] et s'est engagé activement dans la lutte contr
 Fait surprenant, il est le premier Secrétaire général à avoir été réélu sans opposition pour son second mandat, marquant une confiance rare de tous les États membres.
 
 Avant sa carrière aux Nations Unies, [[Ban Ki-Moon]] était ministre des Affaires étrangères en Corée du Sud, où il a également joué un rôle clé dans les relations intercoréennes.
-
-###### Archives questions
-
-Qui a dirigé l'[[Histoire/ONU]] durant l'[[Accord de Paris sur le climat]] signé en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -52,9 +52,3 @@ En 1788, [[Salieri]] devient directeur musical de la cour impériale des [[Habsb
 Un fait étonnant sur [[Salieri]] est qu'il a enseigné la musique à de célèbres compositeurs comme [[Ludwig van Beethoven]], [[Franz Schubert]] et [[Franz Liszt]], illustrant son rôle essentiel en tant que pédagogue.
 
 Il est souvent associé à une rivalité supposée avec [[Wolfgang Amadeus Mozart]], bien que les preuves historiques de leur animosité soient minimes et sujettes à débat.
-
-###### Archives questions
-
-Quel compositeur italien, rival de [[Wolfgang Amadeus Mozart]] selon certains récits, a occupé la position de compositeur de la cour à [[Vienne]] entre 1788 et 1824 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a dirigé la première représentation de l'opéra "[[La Clémence de Titus]]" de [[Wolfgang Amadeus Mozart]] en 1791 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ L'une des œuvres célèbres mettant en scène une araignée est le poème "[[La
 Dans le domaine scientifique, des chercheurs comme [[Marie Curie]] ont étudié les propriétés mécaniques de la soie d'araignée pour ses applications potentielles dans l'industrie et la médecine, en raison de sa force et de son élasticité extraordinaires.
 
 Enfin, les aranéides ont une place particulière dans la mythologie de nombreuses cultures, dont la légende grecque d'[[Arachné]], une talentueuse tisseuse transformée en araignée par la déesse [[Athéna]] pour son arrogance, illustrant ainsi l'idée que la nature immite souvent l'art humain.
-
-###### Archives questions
-
-Comment appelle-t-on les créatures appartenant à l'ordre des [[Araneae]], qui diffèrent des [[scorpions]] et des [[acariens]] ? <!-- cm003 archivée 2026-11-23 -->

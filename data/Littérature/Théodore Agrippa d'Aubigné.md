@@ -51,9 +51,3 @@ Poète et écrivain engagé, il est principalement connu pour son œuvre monumen
 Un fait étonnant sur d'Aubigné est qu'il a été un fervent défenseur du protestantisme dès son jeune âge et a failli perdre la vie lors du massacre de la Saint-Barthélemy en 1572, un épisode clé des conflits religieux de l'époque. 
 
 Il est également le grand-père de [[Madame de Maintenon]], qui deviendra plus tard l'épouse morganatique du roi [[Louis XIV]], illustrant ainsi la connexion inattendue entre un poète huguenot et la cour de France.
-
-###### Archives questions
-
-Quel auteur du [[XVIe siècle]] a été l'un des premiers poètes à soutenir la cause protestante à travers sa poésie engagée, notamment à travers [[Les Tragiques]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, compagnon et proche de [[Henri IV]], a écrit un ensemble de mémoires intitulé "[[Histoire Universelle]]", qui relate les événements entre 1553 et 1601 ? <!-- cm003 remplacée 2026-11-23 -->

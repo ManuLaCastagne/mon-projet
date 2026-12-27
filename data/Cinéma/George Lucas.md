@@ -49,7 +49,3 @@ Avant sa carrière de cinéaste, il a étudié à l'[[University of Southern Cal
 En 1971, il fonde sa propre maison de production, [[Lucasfilm]], qui deviendra ensuite une des entreprises les plus influentes de l'industrie du cinéma. 
 
 Un fait étonnant est que, pour le film [[Star Wars: Episode IV - A New Hope]], George Lucas a renoncé à un salaire élevé pour conserver les droits des marchandises, ce qui lui a permis de faire fortune et de devenir l'un des réalisateurs les plus prospères au monde.
-
-###### Archives questions
-
-Qui est le producteur exécutif de [[Indiana Jones et les Aventuriers de l'arche perdue]], sorti en 1981, réalisé par [[Steven Spielberg]] ? <!-- cm003 remplacée 2026-11-23 -->

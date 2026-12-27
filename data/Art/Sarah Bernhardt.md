@@ -51,13 +51,3 @@ Reconnue pour son talent exceptionnel, elle a commencé à jouer à la [[Comédi
 Un fait étonnant à son sujet est qu'elle a continué à jouer sur scène même après avoir subi une amputation de la jambe droite en 1915, défiant les limites physiques de manière impressionnante et poursuivant sa carrière jusqu'à sa mort en 1923. 
 
 [[Sarah Bernhardt]] a également été pionnière dans l'enregistrement audio et vidéo de ses performances, ce qui témoigne de l'indépendance et l'innovation dont elle a fait preuve tout au long de sa carrière.
-
-###### Archives questions
-
-Dans quelle pièce de [[Jean Racine]] jouée pour la première fois en 1872, [[Sarah Bernhardt]] a-t-elle triomphé en interprétant le rôle de [[Phèdre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre actrice française du XIXème siècle a été surnommée "[[The Divine Sarah]]" et a connu un immense succès sur scène à [[Paris]] et à l'étranger, notamment aux [[États-Unis]], jusqu'à sa mort en 1923 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1880, quelle comédienne a choqué le public en jouant le rôle principal masculin dans [[Hamlet]] lors de sa tournée aux [[États-Unis]] alors que les femmes jouant des rôles masculins étaient peu acceptées à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Le 15 mars, quelle comédienne interprète le rôle-titre de la pièce "[[L'Aiglon]]" d'[[Edmond Rostand]], lors de sa création à Paris? <!-- fusion 2026-12-22 : reprise de « Sarah Bernhardt », doublon -->

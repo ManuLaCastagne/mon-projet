@@ -46,9 +46,3 @@ Cette œuvre d'art représente trois femmes paysannes ramassant des épis de bl�
 Fait étonnant, lors de sa première exposition au [[Salon de Paris]] en 1857, le tableau suscita à la fois l'admiration et la controverse pour sa représentation réaliste et sans embellissement de la vie des pauvres, ce qui était inhabituel pour l'époque. 
 
 En dépit de son accueil mitigé initial, « Les Glaneuses » est aujourd'hui considéré comme l'un des chefs-d'œuvre du mouvement réaliste et est conservé au [[Musée d'Orsay]] à [[Paris]].
-
-###### Archives questions
-
-Quel tableau du [[musée d'Orsay]] est connu pour son approche humaniste et réaliste des conditions de vie difficile des classes paysannes au [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre exposée pour la première fois au [[Salon de Paris]] de 1857, suscitant des controverses en raison de son réalisme et de son sujet jugé trop rural ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -32,11 +32,3 @@ Parmi les milliers d'espèces, certaines mites, comme celles de la famille des [
 Un fait étonnant concerne la [[Plecoptosis inornata]], une mite aquatique endémique d'[[Australie]], qui détient le record de la plus longue période larvaire, observée durant 11 ans avant sa métamorphose en adulte. 
 
 En 1927, le zoologiste [[William L. McAtee]] effectua une étude détaillée sur la répartition géographique des mites aux [[États-Unis]], illustrant leur incroyable diversité et adaptabilité aux différents climats.
-
-###### Archives questions
-
-Quel animal a joué un rôle essentiel dans la découverte de la [[radioactivité]] en [[1903]] par la modification des feuilles de [[papier]] contenant des sels d'[[uranium]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel insecte aurait inspiré l'expression « un [[mouvement]] de quoi ? » en [[2023]] pour désigner des actions lentes et discrètes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit lépidoptère est souvent utilisé dans des expériences pour étudier l'évolution par sélection naturelle depuis les [[années 1950]] ? <!-- cm003 archivée 2026-11-23 -->

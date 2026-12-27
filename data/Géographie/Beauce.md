@@ -46,7 +46,3 @@ Deux villes principales de la [[Beauce]] sont [[Chartres]], avec sa célèbre ca
 Un fait étonnant est que la [[Beauce]] abrite le plus grand silo à grains d'[[Europe]], mesurant 62 mètres de haut et situé à [[Pithiviers]], un véritable mastodonte dans le paysage agricole depuis son achèvement en 1971.
 
 Chaque année, la région accueille divers événements agricoles, dont le célèbre Salon de l'Agriculture de [[Chartres]], attirant des passionnés de l'agriculture du monde entier.
-
-###### Archives questions
-
-Dans quelle région se trouve la ville de [[Châteaudun]], qui fut le théâtre d'un siège mémorable en 1870 pendant la Guerre franco-prussienne ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

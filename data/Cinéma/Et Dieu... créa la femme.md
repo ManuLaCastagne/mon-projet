@@ -27,7 +27,6 @@ culture_g_justification: "Film fondateur de l’image de Brigitte Bardot et de l
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Et Dieu](https://upload.wikimedia.org/wikipedia/commons/3/3b/Movieland_Wax_Museum_Postcard_%2852383237277%29.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://cine-images.com/wp-content/uploads/2022/06/et-dieu-crea-la-femme-photo-exp-1.jpg -->
 
@@ -44,7 +43,3 @@ Le film se déroule à [[Saint-Tropez]], alors encore village de pêcheurs, qui 
 À sa sortie, le film fut un immense scandale en France mais un triomphe aux [[États-Unis]], où il devint le film français le plus exporté de l’année 1957.
 
 Fait étonnant : [[Brigitte Bardot]] n’avait que **22 ans** lors du tournage et le film a été **interdit aux moins de 18 ans** à sa sortie, un record de l’époque pour un film français non pornographique.
-
-###### Archives questions
-
-Quel symbole de la liberté féminine des années 1950 a joué dans un film interdit aux moins de 18 ans à sa sortie en 1956, un record pour un film non pornographique français ? <!-- cm003 archivée 2026-11-23 -->

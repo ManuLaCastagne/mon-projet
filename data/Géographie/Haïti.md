@@ -46,11 +46,3 @@ La capitale d'[[Haïti]], [[Port-au-Prince]], est un centre culturel et économi
 L'île de la [[Gonâve]], qui fait partie d'[[Haïti]], est souvent méconnue mais est la plus grande île du pays, s'étendant sur plus de 743 km².  
 
 Un fait étonnant est qu'en 1804, [[Haïti]] est devenu le premier pays au monde à abolir officiellement l'esclavage et à gagner son indépendance suite à la révolution haïtienne, soit près de 60 ans avant les [[États-Unis]].
-
-###### Archives questions
-
-Quel pays de l'hémisphère ouest a été le premier à abolir l'esclavage en 1804 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation contient la plus grande région de mangroves d'[[Amérique centrale]] et des [[Caraïbes]], notamment située dans le parc national de [[Macaya]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pays a le [[paysage]] agricole classé comme [[Patrimoine mondial de l'humanité]] par l'[[UNESCO]] grâce à ses plantations de [[café]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->

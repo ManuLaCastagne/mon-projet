@@ -51,7 +51,3 @@ C'est au début des années 1970 qu'il fonde l'ensemble [[Hespèrion XX]] avec s
 En 1991, il reçoit le prix [[Solomon Guggenheim]] pour son engagement dans la préservation du patrimoine musical mondial, une distinction rare pour un musicien spécialisé dans la musique ancienne. 
 
 Fait peu connu, [[Jordi Savall]] a contribué à la bande-son du film à succès "Tous les matins du monde" en 1991, où ses interprétations ont entraîné un regain d'intérêt pour la viole de gambe, atteignant des niveaux de vente de disques records pour ce genre musical.
-
-###### Archives questions
-
-Quel musicologue, spécialiste de la musique ancienne et cofondateur de l'ensemble [[Hespèrion XXI]], a été décoré du titre d'[[Artiste pour la paix]] par l'[[UNESCO]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

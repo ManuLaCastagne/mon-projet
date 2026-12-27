@@ -50,7 +50,3 @@ Le film raconte l'histoire de [[René]], interprété par [[Philippe Noiret]], u
 Un fait étonnant est que Les Ripoux a remporté le [[César du meilleur film]] en 1985, battant ainsi des concurrents de très haute volée, ce qui est un exemple rare où une comédie est distinguée avec cette prestigieuse récompense en France. 
 
 Le succès du film a été tel qu'il a engendré deux suites, [[Ripoux contre Ripoux]] en 1990 et [[Ripoux 3]] en 2003, formant ainsi une trilogie populaire du cinéma français.
-
-###### Archives questions
-
-Quel long-métrage, mettant en scène des flics véreux, a été tourné en 1984 par [[Claude Zidi]] et a remporté trois [[César]] au total en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

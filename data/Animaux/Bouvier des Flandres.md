@@ -38,11 +38,3 @@ Reconnu officiellement comme race en 1912, il se distingue par sa robustesse et 
 Un fait étonnant sur le [[Bouvier des Flandres]] est qu'il a failli disparaître après la [[Première Guerre mondiale]] en raison de la grande dévastation des terres agricoles en [[Flandre]] ; cependant, quelques passionnés ont réussi à préserver la race, et elle a connu une véritable renaissance au milieu du XXe siècle.
 
 Aujourd'hui, ce chien polyvalent est également apprécié pour ses compétences en tant que chien policier et de sauvetage, ce qui témoigne de son intelligence exceptionnelle et de son adaptabilité.
-
-###### Archives questions
-
-Quel chien a été utilisé par l'armée belge pendant [[la Première Guerre mondiale]] pour tirer des traîneaux et transporter des messages, et est originaire des [[Flandres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chien, nommé après une région transfrontalière entre la [[Belgique]] et la [[France]], est connu pour avoir été utilisé dans la police et comme chien de berger notamment lors de l'exposition canine de [[Paris]] en [[1925]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle race de chien a été surnommée "la vache des pauvres" en [[France]] grâce à ses aptitudes à la garde du bétail et à son rôle traditionnel dans les fermes du [[Nord]] au début du [[XXe siècle]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ Sous la direction militaire de [[Miltiade]], les Athéniens remportèrent une vi
 En 480 av. J.-C., la célèbre bataille des [[Thermopyles]] vit la résistance héroïque et désespérée des [[Spartiates]] sous le roi [[Léonidas I]], qui a marqué les esprits par leur courage face à une armée perse colossale.
 
 Fait étonnant : l'historien [[Hérodote]] relate que la bataille de [[Salamine]] en 480 av. J.-C. aurait été gagnée par les Grecs partiellement grâce à la trahison d'un ancien amiral perse, [[Thémistocle]], qui envoya un faux message à [[Xerxès Ière]], le poussant à attaquer prématurément la flotte grecque.
-
-###### Archives questions
-
-Quel ensemble de guerres a vu les cités-États grecques, principalement [[Athènes]] et [[Spartes]], s'allier contre l'Empire [[perse]] de [[Darius Ier]] et de [[Xerxès Ier]] entre [[499 av. J.-C.]] et [[449 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

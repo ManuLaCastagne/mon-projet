@@ -43,11 +43,3 @@ Elle est célèbre pour avoir pris le pouvoir en tant que régente après la mor
 Un fait étonnant est qu'en 1881, elle a ordonné la construction d'un navire de marbre, le Pavillon de l'Été, avec des fonds détournés initialement destinés à la modernisation de la marine chinoise, un exemple souvent cité de sa gestion controversée. 
 
 [[Ts'eu-Hi]] a également entrepris plusieurs réformes vers la fin de sa vie, connues sous le nom de Réformes des Cent Jours en 1898, bien que ces réformes aient souvent été perçues comme tardives et insuffisantes pour sauver l'empire Qing de son déclin.
-
-###### Archives questions
-
-Quelle impératrice, accusée par certains historiens d'avoir forcé l'abdication de l'empereur [[Guangxu]] en [[1898]], est souvent associée à la chute de la dynastie [[Qing]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quelle impératrice douairière chinoise, connue pour son rôle controversé dans le gouvernement impérial, la dynastie [[Qing]] a-t-elle tenté de mener une réforme ratée en [[1898]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a exercé une importante influence politique en [[Chine]] en tant que régente à plusieurs reprises entre [[1861]] et [[1908]], malgré sa position initialement minoritaire en tant que veuve de l'empereur [[Xianfeng]] ? <!-- cm003 remplacée 2026-11-23 -->

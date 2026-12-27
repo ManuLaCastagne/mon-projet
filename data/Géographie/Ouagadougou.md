@@ -43,11 +43,3 @@ Quelle capitale africaine possède une gare qui est le terminus de la voie ferr�
 ###### Description
 
 [[Ouagadougou]] est la capitale du [[Burkina Faso]], située en Afrique de l'Ouest. En tant que centre économique et culturel du pays, elle accueille tous les deux ans le célèbre Festival panafricain du cinéma et de la télévision de Ouagadougou ([[FESPACO]]), qui a été créé en 1969. La ville a été fondée au [[11e siècle]] et est devenue la capitale du Royaume mossi en 1441, sous le règne du roi [[Naba Kango]]. Aujourd'hui, Ouagadougou est connue pour son marché vibrant, le [[Grand Marché de Ouagadougou]], reconstruit en 2003 après avoir été détruit par un incendie en 2003.
-
-###### Archives questions
-
-Quel est le point de départ de la ligne de chemin de fer construite entre 1924 et 1934 pour relier le centre du [[Burkina Faso]] au port de [[Abidjan]] en [[Côte d'Ivoire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville, souvent perçue à tort comme de petite taille, se trouve un cinéma en plein air de 7 200 places construit en 2005 pour le [[FESPACO]], le plus important festival de cinéma africain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle capitale a accueilli en 1987 le sommet historique entre le président français [[François Mitterrand]] et d'autres chefs d'État africains pour discuter de la coopération et du développement en Afrique ? <!-- cm003 remplacée 2026-11-23 -->

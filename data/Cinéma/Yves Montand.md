@@ -43,13 +43,3 @@ Quel chanteur et acteur joue César Soubeyran dans [[Jean de Florette]] et [[Man
 ###### Description
 
 [[Yves Montand]], né [[Ivo Livi]] en 1921 en [[Italie]], est une figure emblématique du cinéma français et international. 
-
-###### Archives questions
-
-Quel artiste, connu sous le nom de [[Yves Montand]], est co-vedette avec [[Marilyn Monroe]] dans le film "Let's Make Love" sorti en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Yves Montand]] a été au centre d’un incident international en 1987 en étant le premier acteur à tourner en [[Chine]] depuis la révolution culturelle, dans quel film cela s'est-il produit ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a chanté "La Bicyclette", titre changé en raison d'une chanson de [[Bourvil]] au titre initialement identique ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans un sketch de 1950, quel acteur dicte à une téléphoniste jouée par [[Simone Signoret]] un télégramme destiné à celle qu'il aime ? <!-- cm003 archivée 2026-11-23 -->

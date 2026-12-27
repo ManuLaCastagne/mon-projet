@@ -46,11 +46,3 @@ Il est célèbre pour avoir réalisé des performances artistiques spectaculaire
 En plus de sa carrière de peintre, [[Georges Mathieu]] a aussi contribué au design en créant le logo de l'ORTF, l'Office de Radiodiffusion-Télévision Française, en 1964, démontrant son influence au-delà du monde de l'art. 
 
 Un fait intriguant, peu connu, est que [[Georges Mathieu]] détient le record du monde du plus grand nombre de toiles réalisées en un temps donné, ayant peint 19 toiles de grand format en seulement 14 heures en 1956.
-
-###### Archives questions
-
-Quel artiste français, célèbre pour son influence dans le mouvement de l'[[Abstraction lyrique]], est aussi connu pour avoir réalisé le nouveau billet de 10 francs en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a, en 1989, réalisé une fresque monumentale de 12 mètres pour le palais de justice de [[Bruxelles]], devenant une œuvre majeure de l'art public ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été nommé membre de l'[[Académie des Beaux-Arts]] en 1975, en reconnaissance de son impact significatif sur l'art contemporain ? <!-- cm003 remplacée 2026-11-23 -->

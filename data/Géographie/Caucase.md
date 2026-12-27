@@ -51,18 +51,6 @@ Fait étonnant, le [[Mont Elbrouz]], situé dans cette région, est la plus haut
 
 Enfin, le [[Caucase]] a été le théâtre de nombreuses batailles historiques, notamment au cours de la [[Guerre du Caucase]] qui s'est déroulée entre 1817 et 1864, où l'[[Empire russe]] a cherché à dominer la région face à la résistance des tribus montagnardes.
 
-###### Archives questions
-
-Quelle région montagneuse est considérée comme la frontière naturelle entre l'[[Europe]] et l'[[Asie]] depuis l'année 1730 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel lieu abrite le [[Mont Elbrouz]], considéré comme le plus haut sommet d'[[Europe]], culminant à 5642 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne de montagnes est traditionnellement considérée, depuis le XVIIIe siècle, comme une partie de la limite entre l'[[Europe]] et l'[[Asie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne de montagnes a été le théâtre des tensions géopolitiques pendant et après la dissolution de l'[[Union soviétique]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chaîne de montagnes légendaire de la [[mythologie grecque]] fut le lieu où [[Prométhée]] fut enchaîné par [[Zeus]] pour avoir donné le feu aux hommes ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Fait étonnant, le [[Mont Elbrouz]], situé dans cette région, est la plus haute montagne d'[[Europe]] avec une altitude de 5 642 mètres et c'est un fait notable car beaucoup le confondent avec les montagnes des [[Alpes]] qui culminent à 4 809 mètres avec le [[Mont Blanc]]. <!-- cm034 corrigée 2026-11-25 -->

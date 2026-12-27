@@ -45,9 +45,3 @@ L'univers de Thorgal mêle habilement mythologie nordique et science-fiction, un
 Un fait étonnant à propos de la série est qu'elle est devenue, avec plus de 14 millions d'exemplaires vendus en 2014, l'un des best-sellers de l'histoire de la bande dessinée franco-belge. 
 
 Tous les albums centrés sur ce héros, descendant d'un peuple extraterrestre, ont réuni au total 36 volumes principaux à fin 2022, avec de nombreuses séries dérivées, ce qui témoigne de son incroyable longévité et popularité.
-
-###### Archives questions
-
-Dans quelle bande dessinée créée par [[Jean Van Hamme]] et [[Grzegorz Rosiński]] en 1977 peut-on suivre les aventures d'un héros d'origine extraterrestre élevé par les Vikings ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel univers de bandes dessinées publié pour la première fois en 1980, un enfant trouvé sur une embarcation d'origine inconnue devient le protagoniste d'histoires mêlant mythologie nordique et science-fiction ? <!-- cm003 remplacée 2026-11-23 -->

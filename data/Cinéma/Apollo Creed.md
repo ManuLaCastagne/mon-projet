@@ -7,7 +7,3 @@ revue_claude: 2026-12-27
 ###### Questions
 
 Quel boxeur, joué par Carl Weathers, affronte Rocky Balboa dans le premier « Rocky » ?
-
-###### Archives questions
-
-Qui est l'antagoniste de [[Sylvester Stallone]] dans [[Raging Bull]] ? <!-- cm003 remplacée 2026-11-23 -->

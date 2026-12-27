@@ -47,13 +47,3 @@ La commune s'étend le long de la rive droite de la [[Loire]], offrant des paysa
 Un fait étonnant à propos de [[Vouvray]] est qu'elle possède l'un des plus anciens festivals de la région, la « [[Foire aux Vins]] », qui célébrait déjà ses débuts en 1910, attirant des amateurs de vin du monde entier. 
 
 De plus, les caves de [[Vouvray]] sont souvent creusées dans le tuffeau, une pierre calcaire locale, ce qui permet de maintenir une température et une hygrométrie constantes, éléments clés pour la maturation optimale de ses fameux vins effervescents.
-
-###### Archives questions
-
-Quelle commune troglodyte de la région [[Centre-Val de Loire]] est célèbre pour ses vins blancs, élaborés principalement à partir du cépage [[Chenin Blanc]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville troglodyte abrite une cave où vieillissent des vin pétillants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village a vu la production de son vin reconnu AOC en 1936, situé près de la ville de [[Tours]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle commune peut-on visiter les célèbres caves troglodytiques, autrefois utilisées pour l'extraction de tuffeau ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

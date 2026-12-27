@@ -50,11 +50,3 @@ Il est surtout connu pour ses estampes ukiyo-e, notamment la série "Les Cinquan
 Un fait étonnant est qu'une de ses séries, "Cent Vues célèbres d'Edo", produite en 1856-1858, a influencé de nombreux artistes occidentaux, dont [[Vincent van Gogh]], qui possédait plusieurs de ses estampes. 
 
 Bien que [[Hiroshige]] ait produit plus de 8 000 estampes dans sa carrière, son œuvre a continué de captiver et d'inspirer des générations, faisant de lui un maître incontesté de l'art paysage japonais.
-
-###### Archives questions
-
-Quel maître de l'[[ukiyo-e]], décédé en 1858, est reconnu pour ses représentations iconiques de paysages et de lieux emblématiques du [[Japon]] de l'ère [[Edo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste japonais, dont les estampes ont largement influencé les impressionnistes européens, est né en 1797 et a créé la célèbre série « [[Les Cinquante-Trois Stations du Tōkaidō]] » ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre artiste est l'auteur de l'œuvre « [[Pluie subite sur le pont Shin-Ōhashi et Atake]] », appartenant à sa série « [[Cent vues célèbres d'Edo]] » publiée entre 1856 et 1858 ? <!-- cm003 remplacée 2026-11-23 -->

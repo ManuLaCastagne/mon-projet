@@ -39,9 +39,3 @@ Quel film semi-autobiographique de 1967, tourné en [[Isère]] dans la vallée d
 ###### Description
 
 [[Le Vieil homme et l'enfant]] est un film français réalisé par [[Claude Berri]], sorti en 1967. Le film se déroule pendant la [[Seconde Guerre mondiale]] et suit l'histoire touchante entre un jeune garçon juif, Claude, et un vieil homme pétainiste, interprété par [[Michel Simon]]. Basé sur les souvenirs d'enfance de [[Claude Berri]] lui-même, il explore les thèmes de l'amitié improbable et du choc des préjugés à travers la perspective candide et innocente de Claude. Ce film emblématique a été tourné dans la région du [[Vercors]] et a marqué un tournant dans la carrière de [[Claude Berri]], consolidant sa réputation de réalisateur talentueux et sensible.
-
-###### Archives questions
-
-Dans quel classique du [[cinéma]] français, l'acteur [[Michel Simon]] incarne-t-il un personnage septuagénaire confronté aux réalités de la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film aborde le thème de l'amitié intergénérationnelle à travers l'histoire de [[Claude Berri]] et a pour titre un ouvrage qui résume la relation entre un aîné et un jeune garçon ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ Cet arrondissement abrite également des établissements emblématiques comme le
 Un fait peu connu est que le [[Parc Monceau]], inauguré en 1779, a été l'un des premiers jardins publics à être conçus de manière cosmopolite, incluant des éléments de divers styles de jardins européens. 
 
 Le [[8e arrondissement (Paris)]] est aussi réputé pour abriter la [[Place de la Concorde]], l'une des plus grandes places de Paris, achevée en 1772 sous le règne de [[Louis XV]].
-
-###### Archives questions
-
-Dans quel arrondissement de Paris se trouve l'[[avenue des Champs-Élysées]], célèbre pour ses boutiques de luxe et ses interventions télévisées lors des traditions du [[14 juillet]]? <!-- cm003 archivée 2026-11-23 -->

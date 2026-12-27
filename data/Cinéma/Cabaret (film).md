@@ -47,9 +47,3 @@ Il met en vedette [[Liza Minnelli]], [[Michael York]] et [[Joel Grey]], se déro
 Le film a été produit aux [[États-Unis]] et est connu pour son esthétique distinctive et ses numéros musicaux principalement diégétiques au [[Kit Kat Klub]]. 
 
 [[Cabaret]] a remporté huit [[Oscars]], établissant le record du plus grand nombre de récompenses pour un film n'ayant pas gagné l'[[Oscar du Meilleur Film]].
-
-###### Archives questions
-
-En [[1973]], quel film a remporté 8 [[Oscars]] sur 10 nominations mais pas celui du [[Meilleur film]] lors de la 45e cérémonie des [[Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film qui a recueilli plus de [[42 millions de dollars]] de recettes mondiales a été ajouté au [[National Film Registry]] de la [[Library of Congress]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

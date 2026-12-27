@@ -41,7 +41,3 @@ Ce monarque révolutionnaire avait, étonnamment, vécu une partie de sa vie en 
 Son règne prit fin lors de la [[révolution de février]] 1848, où des mouvements populaires eurent raison de son pouvoir, le forçant à abdiquer en faveur de son petit-fils, [[Philippe]], et choisissant finalement l'exil en [[Royaume-Uni]].
 
 Un autre aspect singulier de sa biographie est qu'il fut le dernier roi à régner sur France, puisque la monarchie fut définitivement abolie après sa chute, ouvrant la voie à la Seconde République.
-
-###### Archives questions
-
-Quel membre de la famille [[Orléans]] a émigré aux [[États-Unis]] à la suite de son abdication forcée, passant ses dernières années en [[Angleterre]] ? <!-- cm003 archivée 2026-11-23 -->

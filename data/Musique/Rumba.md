@@ -46,11 +46,3 @@ Bien que souvent associée à une danse sensuelle, la rumba trouve une partie de
 Peu de gens le savent, mais malgré sa popularité dans le monde entier, la rumba a été officiellement reconnue comme un genre musical distinct par l'Organisation des Nations unies pour l'éducation, la science et la culture ([[UNESCO]]) en 2016, lorsqu'elle a été inscrite sur la liste du Patrimoine culturel immatériel de l'humanité. 
 
 Un autre fait étonnant est que la rumba a réussi à rassembler des publics divers dans des salles aussi prestigieuses que le [[Festival de Bayreuth]] en [[Allemagne]] dès 1924, montrant ainsi son attrait universel.
-
-###### Archives questions
-
-En quelle année la [[Rumba]] a-t-elle été ajoutée comme danse de compétition standard dans les compétitions de danse de salon, influençant ainsi le répertoire des danses latines de compétition dans le monde entier ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel style musical, d'origine cubaine, influença le développement du [[jazz afro-américain]] aux États-Unis à partir des années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre de musique a été popularisé dans les années 1930 par des artistes tels que [[Xavier Cugat]], qui a joué un rôle clé dans son introduction au grand public américain ? <!-- cm003 remplacée 2026-11-23 -->

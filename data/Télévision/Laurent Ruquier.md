@@ -43,9 +43,3 @@ Quel animateur, né au Havre en 1963, présente « [[Les Grosses Têtes]] » sur
 [[Laurent Ruquier]], né le 24 février 1963 au [[Havre]], est une figure emblématique de la télévision et de la radio françaises. En 1999, il a créé l'émission "On va s'gêner" sur [[Europe 1]], qui a duré jusqu'en 2014 et contribué à populariser de nombreux humoristes aujourd'hui célèbres. Peu de gens savent que Laurent Ruquier a animé plus de 2 500 épisodes du talk-show "On n'est pas couché" entre 2006 et 2020 sur [[France 2]], ce qui en fait l'un des présentateurs les plus prolifiques de la télévision française.
 
 En plus de ses talents d'animateur, il est également auteur de pièces de théâtre, témoignant de sa polyvalence dans le monde du divertissement.
-
-###### Archives questions
-
-Quel présentateur a pris la relève de [[Thierry Ardisson]] pour animer l'émission [[On n'est pas couché]] sur [[France 2]] à partir de 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur de la pièce de théâtre intitulée [[Le Préféré]] sortie en 2009 ? <!-- cm003 remplacée 2026-11-23 -->

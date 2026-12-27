@@ -47,7 +47,3 @@ Né en 1958, Burton s'est fait connaître avec des films comme [[Beetlejuice]], 
 En 1990, il a réalisé [[Edward aux mains d'argent]], un conte fantastique qui explore le thème de l'isolement à travers le personnage interprété par [[Johnny Depp]]. 
 
 Parmi ses autres œuvres emblématiques, on trouve [[The Nightmare Before Christmas]] de 1993, bien qu'il n'en soit que le producteur et scénariste, cette œuvre est souvent attribuée à son imaginaire.
-
-###### Archives questions
-
-Qui a réalisé ce film sorti en 1994, dans lequel [[Johnny Depp]] incarne-t-il le réalisateur culte de série B [[Ed Wood]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

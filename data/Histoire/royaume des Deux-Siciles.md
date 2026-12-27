@@ -39,11 +39,3 @@ La capitale du [[royaume des Deux-Siciles]] était la vibrante ville de [[Naples
 Un fait étonnant est que le [[royaume des Deux-Siciles]] possède le record de construction de l'un des premiers chemins de fer en Italie avec l'inauguration en 1839 de la ligne Naples-Portici, une prouesse technologique unique pour l'époque.
 
 Le [[royaume des Deux-Siciles]] a finalement été annexé par le [[royaume de Sardaigne]], prélude majeur à l'unification italienne en [[1861]], sous l'impulsion du [[Royaume d'Italie]] nouvellement formé.
-
-###### Archives questions
-
-Quel [[royaume]] était gouverné par la [[dynastie de Bourbon-Siciles]] avant son annexion à l'[[Italie]] unifiée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[royaume]] a été envahi par [[Giuseppe Garibaldi]] en [[1860]], lors de l'expédition des [[Mille]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien [[État]] italien a été annexé au [[Royaume d'Italie]] en [[1861]], mettant fin à plusieurs siècles d'indépendance ? <!-- cm003 archivée 2026-11-23 -->

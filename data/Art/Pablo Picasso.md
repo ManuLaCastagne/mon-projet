@@ -56,12 +56,6 @@ Une information étonnante est que Picasso avait un nom de baptême particulièr
 
 Il est également connu pour avoir produit environ 50,000 œuvres au cours de sa vie, y compris des peintures, dessins, sculptures et céramiques, illustrant sa prolificité et sa contribution exceptionnelle au monde de l'art.
 
-###### Archives questions
-
-En quelle année [[Pablo Picasso]] a-t-il co-fondé le mouvement artistique du [[cubisme]] avec [[Georges Braque]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel artiste a réalisé en 1937 une œuvre pour le [[pavillon espagnol]] de l'[[Exposition internationale]] à [[Paris]], représentant les horreurs de la [[Guerre civile espagnole]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Une information étonnante est que Picasso avait un nom complet comprenant 23 mots, son nom complet étant [[Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano María Remedios de la Santísima Trinidad Ruiz Picasso]], ce qui en fait un record remarquable pour un artiste de renommée mondiale. <!-- cm034 corrigée 2026-11-25 -->

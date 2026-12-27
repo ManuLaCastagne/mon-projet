@@ -52,7 +52,3 @@ Au cours des années 1920, il se distingue par ses séances de "poésie automati
 Un fait étonnant à son sujet est que Desnos fut l'un des seuls surréalistes à être reconnu pour son engagement en faveur de la Résistance durant la [[Seconde Guerre mondiale]], ce qui lui valut d'être déporté à [[Buchenwald]] puis [[Terezin]], où il décède en 1945. 
 
 En plus de son engagement et de sa poésie, il a également travaillé dans le milieu de la radio, où ses émissions ludiques et originales ont conquis les auditeurs des années 1930.
-
-###### Archives questions
-
-Qui a publié en 1923 un recueil de "[[poésie automatique]]" qui témoigne de son engagement avec le mouvement [[surréaliste]] et l'idée des [[rêves éveillés]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

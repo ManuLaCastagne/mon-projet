@@ -46,7 +46,3 @@ Ce bâtiment est souvent qualifié de "maison du fada" par les locaux, en raison
 Fait étonnant : c'est au sein de la Cité radieuse que [[Le Corbusier]] a introduit pour la première fois le concept du "Modulor", un système de mesures basé sur les proportions humaines, qui influencera largement l'architecture moderne. 
 
 Détail marquant, en 2016, la Cité radieuse a été classée au patrimoine mondial de l'UNESCO, un honneur partagé par seulement dix-sept œuvres de [[Le Corbusier]] à travers le monde.
-
-###### Archives questions
-
-Laquelle des œuvres architecturales de [[Le Corbusier]] est inscrite au [[patrimoine mondial de l'UNESCO]] depuis 2016 ? <!-- cm003 remplacée 2026-11-23 -->

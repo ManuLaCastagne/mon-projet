@@ -39,9 +39,3 @@ Fils de [[Jacques Ier d'Angleterre]], [[Charles Ier]] s'est notamment illustré 
 Un fait étonnant : [[Charles Ier]] était passionné d'art et a enrichi la collection royale de manière significative, au point que sa collection d'art deviendra la base des collections royales britanniques après la restauration de son fils, [[Charles II]].
 
 Un autre aspect remarquable de son règne est la promulgation de la [[Petition of Right]] en 1628, un document qui exigeait du roi le respect de certaines libertés fondamentales, marquant un tournant important vers la limitation des pouvoirs monarchiques en [[Angleterre]].
-
-###### Archives questions
-
-Quel monarque de la [[Maison Stuart]] a été le dernier à être couronné dans la cathédrale de [[Holyrood]] à [[Édimbourg]] en [[1633]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel souverain d'[[Angleterre]] a autorisé la publication en [[1637]] du livre de [[William Harvey]] sur la circulation du sang ? <!-- cm003 archivée 2026-11-23 -->

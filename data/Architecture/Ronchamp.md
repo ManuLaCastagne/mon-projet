@@ -44,11 +44,3 @@ Ce chef-d'œuvre d'architecture moderne est situé en [[Haute-Saône]] et est cl
 Fait étonnant, la chapelle ne possède pas de cloches intégrées ; cependant, une cloche commémorative appelée [[La Savoyarde]], offerte par des fidèles en 1975, est installée à proximité sans clocher.
 
 En 2011, un monastère conçu par l'architecte italien [[Renzo Piano]] a été inauguré sur le même site, marquant la continuité du dialogue entre architecture et spiritualité à Ronchamp.
-
-###### Archives questions
-
-Quel célèbre édifice religieux d'architecture moderne, conçu par [[Le Corbusier]], a été inauguré en 1955 à [[Ronchamp]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument emblématique de l'architecture moderne situé à [[Ronchamp]] a subi une restauration en 2011 par l'architecte [[Renzo Piano]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment classé au [[Patrimoine mondial de l'UNESCO]] depuis 2016 se trouve à [[Ronchamp]] et a été conçu par [[Le Corbusier]] ? <!-- cm003 archivée 2026-11-23 -->

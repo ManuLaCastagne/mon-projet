@@ -34,7 +34,3 @@ Un fait étonnant à propos de certaines espèces d'antilope, comme la [[Saïga]
 Les antilopes sont célèbres pour leur rapidité et agilité ; par exemple, la [[gazelle de Thomson]] peut atteindre une vitesse de pointe de 80 km/h ce qui la rend extrêmement difficile à attraper par ses prédateurs naturels comme les guépards. 
 
 En 1994, il a été estimé que plus de 90 % de la population mondiale de [[Saïga]] avait disparu en vingt ans, en raison du braconnage intensif et de la perte de leur habitat naturel.
-
-###### Archives questions
-
-Quel animal fait partie des "Big Five" africains aux côtés de l'[[éléphant]], du [[lion]], du [[léopard]] et du [[rhinocéros]]? <!-- cm003 archivée 2026-11-23 -->

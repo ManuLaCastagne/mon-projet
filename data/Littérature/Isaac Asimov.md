@@ -52,11 +52,3 @@ Il est notamment connu pour sa [[Saga Fondation]], qui a commencé avec la publi
 Fait étonnant : [[Isaac Asimov]] détenait un record incroyable, ayant écrit ou édité plus de 500 ouvrages, couvrant presque tous les sujets de la [[Dewey Decimal Classification]], ce qui témoigne de sa formidable érudition et de sa polyvalence.
 
 En 1986, il a révélé dans son autobiographie qu'il avait contracté le VIH à la suite d'une transfusion sanguine lors d'une opération à cœur ouvert en 1983, un fait qui n’a été largement rendu public qu'après sa mort en 1992.
-
-###### Archives questions
-
-Quel écrivain, célèbre pour ses œuvres de science-fiction, a écrit une nouvelle intitulée "[[Robbie]]" en 1940, introduisant le concept de la robotique moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de science-fiction, également biochimiste, a co-écrit le voyage virtuel immersif en 1966 dans le film intitulé [[Fantastic Voyage]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur prolifique a été le seul à avoir publié un livre dans chacune des catégories principales de la [[Classification de la Bibliothèque du Congrès des États-Unis]], jusqu'à sa mort en 1992 ? <!-- cm003 remplacée 2026-11-23 -->

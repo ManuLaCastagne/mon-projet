@@ -46,7 +46,3 @@ La série suit les aventures de [[James T. West]], interprété par [[Robert Con
 Une anecdote intéressante et peu connue est que [[Robert Conrad]] réalisait lui-même la plupart de ses cascades, ce qui lui valut plusieurs blessures durant le tournage, une pratique assez rare pour les acteurs à cette époque. 
 
 Fait notable, le thème musical iconique de la série, composé par [[Richard Markowitz]], n'a jamais été publié officiellement sous forme de bande sonore lors de la diffusion originale, un choix inhabituel pour une série aussi mémorable.
-
-###### Archives questions
-
-Quel programme télévisé, inspiré de l'agence américaine [[Pinkerton National Detective Agency]], met en scène deux agents secrets protecteurs livrant des batailles contre des adversaires excentriques ? <!-- cm003 remplacée 2026-11-23 -->

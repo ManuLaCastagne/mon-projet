@@ -43,11 +43,3 @@ Dans quelle capitale se trouve la basilique Notre-Dame-de-Suyapa, reconnue comme
 ###### Description
 
 [[Tegucigalpa]], fondée en 1578, est la capitale du [[Honduras]] et est située dans la région montagneuse du pays. Elle est devenue la capitale officielle en 1880, remplaçant ainsi [[Comayagua]]. La ville est connue pour son architecture coloniale, notamment l'église de [[Los Dolores]], construite au [[XVIIIe siècle]], et la [[Basilique de Suyapa]], achevée en 1954. Tegucigalpa est également le siège de l'[[Université nationale autonome du Honduras]], fondée en 1847, et joue un rôle central dans l'éducation et la culture du pays.
-
-###### Archives questions
-
-Dans quelle ville la [[Basilique de Suyapa]], célèbre pour son architecture et son importance religieuse, est-elle située depuis l'année 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la capitale du [[Honduras]], un pays d'Amérique centrale, depuis sa fondation en 1578 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, située à une altitude de 990 mètres, a été choisie pour accueillir la [[XIIIe Conférence interaméricaine]] en avril 1950 ? <!-- cm003 remplacée 2026-11-23 -->

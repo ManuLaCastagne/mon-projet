@@ -34,7 +34,3 @@ Elle combine des éléments des croyances africaines, du catholicisme, du spirit
 La figure de [[Zélio Fernandino de Moraes]] est souvent citée comme un des fondateurs de l'[[Umbanda]], ayant été le médium à travers lequel les premiers esprits se sont manifestés. 
 
 Aujourd'hui, l'[[Umbanda]] est pratiquée par des millions de personnes, en particulier dans des États brésiliens comme [[Rio de Janeiro]] et [[São Paulo]], où elle coexiste souvent avec d'autres traditions religieuses.
-
-###### Archives questions
-
-Quelle pratique religieuse associe des éléments de la tradition africaine, de la spiritualité indigène et du [[christianisme]] au [[Brésil]]? <!-- cm003 archivée 2026-11-23 -->

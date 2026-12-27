@@ -33,13 +33,3 @@ Malgré sa taille modeste, qui ne dépasse généralement pas les 15 centimètre
 Ils sont souvent surnommés les "primosinges" car ils partagent des caractéristiques à la fois des primates et des insectivores, ce qui a longtemps confondu les taxonomistes. 
 
 En plus, le toupaye consomme un mélange inhabituel de fruits, d'[[Insectes|insectes]], et de petites vertèbres, ce qui fait de lui un omnivore efficace et adaptable dans son habitat naturel.
-
-###### Archives questions
-
-Quel animal insectivore est endémique aux [[Régions tropicales]] de [[l'Afrique de l'Ouest]] et est connu pour sa ressemblance avec un petit singe à cause de ses grands yeux et de son museau allongé ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle est cette espèce de petit mammifère qui vit dans les forêts tropicales d'Asie du Sud ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'animal parfois appelé "singe à trompe" découvert scientifiquement pour la première fois en [[1898]] en [[Sierra Leone]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal nocturne, cousin éloigné du [[Primates|primate]], a pour particularité d'être particulièrement doué en camouflage et se cache souvent parmi les branches et le feuillage des [[forêts guinéennes]] ? <!-- cm003 archivée 2026-11-23 -->

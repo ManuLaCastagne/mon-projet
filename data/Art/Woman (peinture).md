@@ -42,11 +42,3 @@ La première œuvre de cette série, "Woman I", a été créée entre 1950 et 19
 Fait étonnant, "Woman III", une des œuvres de cette série, a été vendue pour la somme stupéfiante de 137,5 millions de dollars en 2006, ce qui en fait l'une des peintures les plus chères jamais vendues à cette époque. 
 
 Par son utilisation audacieuse des formes et des couleurs, [[Willem de Kooning]] a su rendre sa série "Woman" à la fois controversée et célébrée, incitant à de nombreuses analyses critiques et artistiques.
-
-###### Archives questions
-
-Quelle peinture est souvent citée comme un exemple emblématique du mouvement [[action painting]], créée par l'artiste [[Willem de Kooning]] dans les années 1950 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel tableau controversé de [[Willem de Kooning]] a été vendu pour la somme record de 137,5 millions de dollars en 2006, devenant l'une des peintures les plus chères jamais vendues ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de l'artiste expressionniste abstrait [[Willem de Kooning]] a été réalisée entre 1950 et 1952 et fait partie d'une célèbre série de peintures ? <!-- cm003 remplacée 2026-11-23 -->

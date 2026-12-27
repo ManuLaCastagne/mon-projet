@@ -36,9 +36,3 @@ Importé en [[Europe]] à la fin du 19ème siècle, il a été élevé pour sa f
 Un fait étonnant concernant le ragondin est sa capacité à nager jusqu'à 90 mètres sous l'eau sans respirer, une caractéristique qui lui confère une grande adaptabilité dans différents environnements aquatiques. 
 
 Surnommé "castor des pauvres" en raison de sa ressemblance avec le castor, le ragondin est devenu une espèce envahissante dans plusieurs pays depuis 1930, causant des dégâts aux écosystèmes locaux.
-
-###### Archives questions
-
-Quel animal, originaire d'[[Amérique du Sud]], a été introduit en [[Europe]] dans les [[années 1920]] pour sa fourrure et s'est ensuite largement répandu dans les milieux humides européens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, connu pour son apparence de gros rongeur avec une queue en forme de pagaie, est souvent confondu avec le [[castor]] ou le [[rat musqué]] ? <!-- cm003 archivée 2026-11-23 -->

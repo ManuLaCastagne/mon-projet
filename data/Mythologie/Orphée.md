@@ -41,7 +41,3 @@ Son voyage au [[Tartare]] pour ramener sa bien-aimée [[Eurydice]] des enfers es
 Fait surprenant, certains récits racontent qu'Orphée aurait pratiqué sa musique à un tel degré de perfection que les arbres et les pierres se déplaçaient pour l'entendre, un record impressionnant de la puissance de son art. 
 
 Le mythe d'Orphée a également été immortalisé sous différentes formes littéraires et musicales à travers les siècles, notamment avec l'opéra "Orfeo" de [[Claudio Monteverdi]], créé en 1607, l'une des premières œuvres reconnues du genre opératique.
-
-###### Archives questions
-
-Quel héros mythologique, généralement représenté avec une [[lyre]], a inspiré une célèbre cantate de [[Claudio Monteverdi]] créée en 1607 ? <!-- cm003 remplacée 2026-11-23 -->

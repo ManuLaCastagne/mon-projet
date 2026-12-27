@@ -50,13 +50,3 @@ Elle a rencontré Godard en 1960 et a débuté avec lui dans le film "Le Petit S
 Elle est particulièrement reconnue pour son rôle dans "[[Pierrot le Fou]]" en 1965 aux côtés de [[Jean-Paul Belmondo]]. 
 
 En 1961, elle a remporté le Prix de la Meilleure Actrice au Festival de Berlin pour son rôle dans "Une femme est une femme", confirmant son statut de muse de la [[Nouvelle Vague]].
-
-###### Archives questions
-
-Qui a joué une muse dans le film emblématique de [[Jean-Luc Godard]], [[Vivre sa vie]], sorti en 1962 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1967, quelle actrice d'origine danoise interprète la chanson de [[Serge Gainsbourg]] "[[Sous le soleil exactement]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a débuté avec [[Jean-Luc Godard]] dans le film "Le Petit Soldat" en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice danoise, devenue célèbre dans le cinéma français, a interprété le rôle de [[Natacha von Braun]] dans le film de science-fiction [[Alphaville]] en 1965 ? <!-- cm003 remplacée 2026-11-23 -->

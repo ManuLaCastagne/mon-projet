@@ -34,9 +34,3 @@ Elle est principalement trouvée dans les eaux côtières de l'[[Atlantique Nord
 Dans certaines cultures, elle est associée à la gastronomie régionale et est souvent consommée lors de fêtes ou de célébrations.
 
 Un fait étonnant : l'araignée de mer peut régénérer ses pinces perdues, un phénomène qui fascine souvent et constitue une question incontournable dans les quiz sur la biologie des [[Crustacés|crustacés]].
-
-###### Archives questions
-
-Quelle espèce marine peut vivre jusqu'à [[100 ans]], connue pour inspiration dans l'art culinaire en [[Bretagne]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal porte un nom commun avec un insecte malgré sa grande taille sous les eaux des côtes bretonnes? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

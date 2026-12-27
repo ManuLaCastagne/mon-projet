@@ -46,11 +46,3 @@ Contrairement à l'idée reçue que le [[Kalahari]] est un désert de sable, il 
 La région est également la terre ancestrale des [[Bochimans]], une des plus anciennes communautés humaines vivant dans cette région depuis des milliers d'années. 
 
 Les formations géologiques du [[Kalahari]], dont les dunes peuvent atteindre jusqu'à 30 mètres de hauteur, sont si monumentales qu'elles sont visibles depuis l'espace.
-
-###### Archives questions
-
-Dans quel désert, situé principalement au [[Botswana]], vivent les [[Bochimans]] ou [[San]] depuis des millénaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du désert qui a été exploré par [[David Livingstone]] lors de son expédition en [[Afrique australe]] dans les années 1840 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel désert d'[[Afrique]] a répertorié plus de 400 espèces de plantes malgré un climat aride depuis environ 60 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,11 +40,3 @@ Il raconte l'histoire de [[Dorothy]], interprétée par [[Judy Garland]], qui es
 Sur son chemin vers la Cité d'Émeraude pour rencontrer le [[Magicien]], elle est accompagnée par le [[Scarecrow]], le [[Tin Man]] et le [[Cowardly Lion]], chacun cherchant quelque chose de crucial. 
 
 Le film est notamment célèbre pour sa transition spectaculaire du sépia au Technicolor, marquant une étape importante dans l'histoire du cinéma.
-
-###### Archives questions
-
-Quel film de 1939 est célèbre pour avoir utilisé la technologie Technicolor pour la première fois de manière spectaculaire, notamment lors de la transition du noir et blanc à la couleur dans une scène clé ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre long métrage a vu l'un de ses costumes, celui de la [[Wicked Witch of the West]], causé une grave blessure à l'actrice [[Margaret Hamilton]] à cause d'un feu qui a mal tourné lors du tournage d'une scène en 1939 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film les [[Munchkins]] sont-ils interprétés par plus de 120 personnes de petite taille issues de la troupe appelée [[The Singer Midgets]] ? <!-- cm003 archivée 2026-11-23 -->

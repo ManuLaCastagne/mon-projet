@@ -33,11 +33,3 @@ Dans quelle ville se tiennent en 2024 les [[Jeux Olympiques|Jeux olympiques]] d'
 ###### Description
 
 Les [[Jeux Olympiques d'été de 2024]] se tiendront à Paris, marquant ainsi le retour de cet événement international en France après exactement 100 ans, la dernière édition française ayant eu lieu en 1924. Ce sera la troisième fois que Paris accueille les Jeux, la première ayant eu lieu en 1900. Les sites emblématiques, tels que [[le Stade de France]] et [[la Tour Eiffel]], serviront de décor à certaines compétitions, soulignant l'intégration du patrimoine culturel dans l'organisation sportive. Par ailleurs, ces Jeux seront notables pour leur engagement envers la durabilité, avec une politique de réduction de l'empreinte carbone des villes organisatrices.
-
-###### Archives questions
-
-Quelle est la prochaine édition des [[Jeux paralympiques]] durant laquelle des épreuves de [[para-taekwondo]] et de [[badminton]] verront leur introduction au programme ? <!-- score: 8 --> <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle ville les [[Jeux olympiques]] d'été, qui incluront pour la première fois le [[breakdance]] comme discipline officielle, se tiendront-ils en 2024 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle édition des [[Jeux olympiques]] respectera-t-on une tradition interrompue en 1984, en utilisant uniquement des sites sportifs déjà existants ou temporaires pour réduire l'empreinte écologique de l'événement ? <!-- cm003 archivée 2026-11-23 -->

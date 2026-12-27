@@ -39,9 +39,3 @@ Ce rassemblement était si crucial qu'il marqua le début de plusieurs siècles 
 [[Urbain II]] est également remarquable pour avoir été le tout premier pape à avoir officialisé l'usage de la fameuse expression "Deus vult" (Dieu le veut) afin de galvaniser les troupes croisées.  
 
 Un fait étonnant est qu'avant de devenir pape sous le nom d'[[Urbain II]], il a été moine à l'abbaye de [[Cluny]], l'un des centres spirituels les plus influents de l'époque.
-
-###### Archives questions
-
-Quel était le nom du pape qui succéda à [[Grégoire VII]] en [[1088]] et joua un rôle clé dans le renforcement de la réforme grégorienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain pontife a été le premier à séjourner au [[Palais des Papes]] de [[Bénévent]] en tant que légat pontifical avant son élection au trône de Saint Pierre ? <!-- cm003 archivée 2026-11-23 -->

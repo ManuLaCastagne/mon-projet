@@ -40,7 +40,3 @@ Quelle actrice a fait ses débuts au cinéma dans le film réalisé par [[Michae
 ###### Description
 
 [[Anaïs Demoustier]], née le 29 septembre 1987 à [[Lille]], est une actrice française talentueuse qui s'est fait connaître grâce à son rôle dans le Temps du Loup.
-
-###### Archives questions
-
-En 2019, qui a remporté le [[César de la meilleure actrice]] dans [[Alice et le Maire]] aux côtés de [[Fabrice Luchini]] ? <!-- cm003 remplacée 2026-11-23 -->

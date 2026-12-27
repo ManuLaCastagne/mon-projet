@@ -49,9 +49,3 @@ Bien qu'il soit surtout connu pour son travail en Allemagne, [[Gropius]] a aussi
 Un fait étonnant est que [[Walter Gropius]] a envisagé la construction de bâtiments totalement préfabriqués dès les années 1920, une idée novatrice qui a véritablement pris son essor seulement des décennies plus tard avec l'avènement des techniques modernes de construction. 
 
 En 1934, il a dû fuir l'Allemagne nazie, un événement qui a marqué un tournant majeur dans sa carrière internationale, influençant ainsi plusieurs générations d'architectes dans le monde entier.
-
-###### Archives questions
-
-Qui a conçu en 1952 la maison expérimentale "The [[Gropius House]]" à [[Lincoln, Massachusetts]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel directeur des [[Ateliers d’Architecture de Harvard]] a influencé le développement de l'architecture moderne en 1946 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

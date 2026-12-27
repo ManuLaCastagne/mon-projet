@@ -29,7 +29,6 @@ culture_g_justification: "Journaliste et défenseur français de la cause animal
 revue_claude: 2026-12-22
 ---
 
-
 ![Image de Allain Bougrain-Dubourg](https://upload.wikimedia.org/wikipedia/commons/9/98/Allain_Bougrain-Dubourg%2C_2012_%28cropped%29.jpg)
 
 ###### Questions
@@ -48,11 +47,3 @@ Il a débuté sa carrière télévisuelle en [[1974]] avec l'émission à succè
 Fait étonnant, Bougrain-Dubourg a détenu le record de l'émission animalière la plus longtemps diffusée sur la télévision française, avec "Ushuaïa Nature" qui a rencontré un large succès à partir de [[1998]], bien qu'il fût d'abord exclu de la production de cette dernière. 
 
 En [[2004]], il a été honoré par le titre de [[Chevalier de la Légion d'honneur]] pour son dévouement exceptionnel à la cause environnementale.
-
-###### Archives questions
-
-Quel célèbre défenseur des animaux a réalisé une série de documentaires intitulée "[[La Nuit des éléphants]]" diffusée sur [[France 3]] en [[2004]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a interviewé, pour une série d'émissions dans les années 80, [[Brigitte Bardot]], rencontrée lors de la campagne pour les bébés phoques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a présenté "[[Terres des bêtes]]" et "[[Animalia]]" ? <!-- cm003 remplacée 2026-11-23 -->

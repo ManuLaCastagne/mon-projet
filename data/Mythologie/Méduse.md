@@ -41,7 +41,3 @@ Contrairement à ses sœurs immortelles, [[Méduse]] est mortelle, ce qui la ren
 Un fait étonnant sur [[Méduse]] est qu'elle ne fut pas toujours une créature monstrueuse ; elle était autrefois une belle prêtresse de [[Athéna]], transformée en monstre après avoir attiré l'attention indésirable de [[Poséidon]] dans le temple de la déesse. 
 
 C'est le héros [[Persée]] qui, en 490 avant J.-C., parvint à la décapiter, utilisant son reflet dans un bouclier poli pour éviter son regard pétrifiant.
-
-###### Archives questions
-
-Quelle figure mythologique est décapitée par [[Persée]] au 5e siècle avant J.-C. avec l'aide d'un bouclier poli pour éviter son regard ? <!-- cm003 remplacée 2026-11-23 -->

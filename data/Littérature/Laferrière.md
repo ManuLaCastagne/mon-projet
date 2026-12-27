@@ -45,9 +45,3 @@ Migré au [[Canada]] dans les années 1970, il publie en 1985 son premier roman 
 Fait étonnant, [[Dany Laferrière]] est le premier écrivain, né hors de France, à être élu à l'[[Académie française]] sans jamais avoir vécu en France à l'âge adulte, lorsqu'il a pris le siège numéro 2 le 12 décembre 2013. 
 
 Aujourd'hui, ses œuvres sont traduites en plus de vingt langues, assurant ainsi sa notoriété internationale et sa reconnaissance dans le monde littéraire.
-
-###### Archives questions
-
-Quel auteur haïtien, membre de l'[[Académie française]] depuis 2013, est connu pour son ouvrage « [[Comment faire l'amour avec un Nègre sans se fatiguer]] » publié en 1985 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'[[Académie canadienne-française]] a été le premier écrivain d'origine haïtienne à recevoir la distinction de commandeur de l'Ordre des [[Arts et des Lettres]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->

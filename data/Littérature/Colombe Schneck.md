@@ -47,11 +47,3 @@ Elle a commencé sa carrière dans les médias à [[Radio Nova]] avant de rejoin
 Un fait étonnant et peu connu concernant [[Colombe Schneck]] est qu'elle a décroché le prestigieux prix du Roman d’Entreprise et du Travail en 2014, un prix qui récompense les œuvres littéraires abordant le monde professionnel d'une manière originale.
 
 Son livre "La Réparation", paru en 2012, explore les secrets et les drames familiaux liés à l'histoire de la Shoah, confirmant ainsi sa capacité exceptionnelle à transformer des enquêtes personnelles en œuvres littéraires poignantes.
-
-###### Archives questions
-
-Quel est le nom de l'auteure et journaliste française, née en 1966, qui a publié un livre intitulé "[[L'Increvable Monsieur Schneck]]" inspiré de son propre grand-père ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a remporté le [[Prix Essai France Télévisions]] en 2007 pour son livre [[Liberté de choisir]] qui explore les choix de vie des femmes modernes ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a été finaliste du [[Prix Renaudot]] en 2019 avec son roman [[Les Guerres de mon père]], racontant l'impact de la Seconde Guerre mondiale sur sa famille ? <!-- cm003 archivée 2026-11-23 -->

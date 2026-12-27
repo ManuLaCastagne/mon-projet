@@ -45,7 +45,3 @@ Reconnu pour ses contributions à la musique électronique, son album "Play", so
 Fait étonnant, Moby est un descendant direct de [[Herman Melville]], l'auteur du célèbre roman "Moby-Dick", d'où il tire son surnom d'artiste. 
 
 En plus de sa carrière musicale, Moby est aussi connu pour son militantisme en faveur des droits des animaux et sa défense du véganisme, marquant ainsi son empreinte au-delà de la sphère musicale.
-
-###### Archives questions
-
-Quel musicien est connu pour être un fervent défenseur du [[véganisme]] et des droits des animaux, ayant même nommé un de ses restaurants [[Little Pine]] avant de le vendre en 2020 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Ce titre, aux sonorités marquées par l'engagement et l'insouciance bohème de 
 Un fait étonnant à propos de [[Jolie môme]] est qu'elle a d'abord été enregistrée par la chanteuse [[Catherine Sauvage]] avant même d'être reprise par [[Léo Ferré]] lui-même, une singularité qui interpelle sur la diffusion initiale de l'œuvre. 
 
 De plus, [[Jolie môme]] a eu un impact durable, jalonné de reprises et d'hommages, consolidant la réputation de [[Ferré]] en tant que figure majeure de la chanson française et soulignant son influence au-delà des décennies.
-
-###### Archives questions
-
-Quelle chanson de [[Léo Ferré]] est devenue emblématique lors de mai 1968 et symbolisait la rébellion par sa thématique et son titre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de [[Léo Ferré]] a été interprété à [[l'Olympia]] à [[Paris]] et fait partie de son répertoire de chansons emblématiques depuis sa sortie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau de [[Léo Ferré]], sorti en 1960, est un hommage aux jeunes femmes libres et insouciantes de l'époque ? <!-- cm003 remplacée 2026-11-23 -->

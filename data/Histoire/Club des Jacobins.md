@@ -41,7 +41,3 @@ Rapidement devenu un centre de débats idéologiques, il a exercé une énorme i
 Fait intéressant, peu connu, et digne d'un quiz : en [[1794]], il existait près de 5 000 sociétés affiliées au Club des Jacobins à travers la France, illustrant l'ampleur de leur réseau. 
 
 Leur locaux emblématiques se trouvaient rue Saint-Honoré à [[Paris]], où de nombreux futurs dirigeants révolutionnaires comme [[Maximilien Robespierre]] ont forgé leur pensée politique.
-
-###### Archives questions
-
-Quel groupe influent s'est réuni entre [[1789]] et [[1794]] dans le couvent des [[Jacobins]] à [[Paris]], jouant un rôle crucial pendant la [[Révolution française]] ? <!-- cm003 remplacée 2026-11-23 -->

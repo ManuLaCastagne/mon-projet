@@ -48,10 +48,6 @@ Un fait étonnant est que [[Bethléem]] abrite également l'Université de [[Bet
 
 Chaque année, à Noël, [[Bethléem]] devient le centre des célébrations, attirant des milliers de pèlerins du monde entier, faisant de cette ville un carrefour vivant de spiritualité et de cultures.
 
-###### Archives questions
-
-Dans quelle ville est né [[Jésus]], un événement que les chrétiens célèbrent chaque [[Noël]] depuis l'an [[1]] selon le calendrier traditionnel ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Bethléem]] est une ville située en [[Cisjordanie]], largement reconnue comme étant le lieu de naissance de [[Jésus]], un événement central dans le christianisme marqué autour de l'an 0. <!-- cm034 corrigée 2026-11-25 -->

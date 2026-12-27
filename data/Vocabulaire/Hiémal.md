@@ -17,7 +17,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Hiémal]()
 
 ###### Questions
@@ -29,7 +28,3 @@ Dans la littérature, quel terme d'origine latine est utilisé pour évoquer un 
 ###### Description
 
 Le mot "hiémal" est un adjectif d'origine latine, dérivé de "hiemalis", qui se réfère à tout ce qui est propre à l'hiver. Il est principalement utilisé dans les domaines de la météorologie et de la littérature pour décrire des phénomènes, des paysages ou des ambiances hivernales. En termes culturels, le terme "hiémal" peut être rattaché à des œuvres littéraires classiques comme les poèmes de [[Charles Baudelaire]], où l'hiver évoque souvent la mélancolie et le passage du temps. Une information surprenante à ce sujet est que l'adjectif "hiémal" n'est quasiment pas utilisé dans le langage courant, mais il est parfois choisi lors de concours de vocabulaire pour son caractère poétique et érudit.
-
-###### Archives questions
-
-Quel mot désigne un phénomène ou un climat spécifique de la saison opposée à celle souvent décrite par les termes [[estival]] ou [[estivale]] ? <!-- cm003 archivée 2026-11-23 -->

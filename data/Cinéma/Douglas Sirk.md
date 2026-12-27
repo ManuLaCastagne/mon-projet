@@ -45,11 +45,3 @@ Quel cinéaste signe à Hollywood les mélodrames en Technicolor « Tout ce que 
 ###### Description
 
 [[Douglas Sirk]], né en 1897 à Hambourg, est reconnu pour sa maîtrise du mélodrame hollywoodien des années 1950. Après avoir fui le régime nazi en 1937, il s'installe aux États-Unis et signe des classiques tels que *[[All That Heaven Allows]]* (1955) et *[[Imitation of Life]]* (1959). Ces films abordent des thèmes sociaux profonds sous une esthétique visuellement riche et ont influencé de nombreux réalisateurs comme [[Rainer Werner Fassbinder]]. [[Douglas Sirk]] est décédé en 1987 à Lugano, laissant derrière lui un héritage cinématographique qui continue de fasciner cinéphiles et critiques.
-
-###### Archives questions
-
-Quel réalisateur est connu pour ses films aux couleurs éclatantes et à la composition visuelle élaborée, tels que "All That Heaven Allows" et "Written on the Wind", qui ont influencé des réalisateurs contemporains comme [[Rainer Werner Fassbinder]] et [[Todd Haynes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur de films mélodramatiques, né en 1917, est reconnu pour son influence sur le style visuel hollywoodien du milieu du XXe siècle et a vu sa popularité croître avec le temps sous l'œil de la critique moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste allemand, ayant émigré aux [[États-Unis]] en 1937, a été redécouvert dans les années 1970 pour sa critique sous-jacente de la société, malgré avoir été sous-estimé lors de sa première carrière hollywoodienne ? <!-- cm003 remplacée 2026-11-23 -->

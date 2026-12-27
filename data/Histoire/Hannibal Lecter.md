@@ -38,11 +38,3 @@ Quel psychiatre et tueur en série, créé par [[Thomas Harris]], apparaît pour
 [[Hannibal Lecter]], célèbre personnage de fiction, a été créé par l'écrivain [[Thomas Harris]] dans le roman "Red Dragon" publié en [[1981]]. 
 
 Ce personnage est rendu iconique par l'interprétation de [[Anthony Hopkins]] dans le film "Le Silence des Agneaux" de [[1991]], qui lui a valu l'Oscar du meilleur acteur. 
-
-###### Archives questions
-
-Dans quel roman publié en [[1981]] par [[Thomas Harris]], peut-on découvrir pour la première fois le personnage emblématique de [[Hannibal Lecter]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure de la culture populaire est connue pour ses compétences en psychologie et sa tendance au cannibalisme, apparaissant pour la première fois dans le roman [[Dragon Rouge]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage fictif incarné par [[Anthony Hopkins]] a valu l'[[Oscar du meilleur acteur]] en [[1992]] pour son rôle dans le film "Le Silence des agneaux" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,11 +47,3 @@ Ce site emblématique, inscrit au patrimoine mondial de l'[[UNESCO]] depuis 1984
 Un fait étonnant concernant [[Grenade]] est que la ville abrite le [[Parc national de la Sierra Nevada]], où se trouve le [[Mulhacén]], le plus haut sommet de la péninsule ibérique, culminant à 3 482 mètres. 
 
 De plus, [[Grenade]] fut la dernière ville musulmane de la péninsule à être reconquise par les Rois Catholiques, [[Isabelle Ire de Castille]] et [[Ferdinand II d'Aragon]], en 1492.
-
-###### Archives questions
-
-Quelle ville, inscrite au patrimoine mondial de l'[[UNESCO]] en 1984, est célèbre pour ses jardins du [[Generalife]], ancienne résidence d'été des [[émirs]], situés au coeur de l'[[Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville espagnole se trouve l'impressionnant palais de l'[[Alhambra]], un chef-d'œuvre de l'architecture [[mauresque]] construit au IXème siècle et transformé en palais royal par le [[sultan]] [[Mohammed ben Al-Ahmar]] en 1238 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville espagnole est le lieu où a eu lieu le dernier événement majeur de la [[Reconquista]], marquée par la remise des clés de la ville aux [[Rois Catholiques]] [[Isabelle de Castille]] et [[Ferdinand d'Aragon]] en 1492 ? <!-- cm003 remplacée 2026-11-23 -->

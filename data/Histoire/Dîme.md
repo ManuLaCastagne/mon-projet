@@ -42,7 +42,3 @@ Ce système était particulièrement influent dans la France médiévale, où ju
 Fait surprenant, en [[Angleterre]], la dîme fut si structurée qu'au début du [[XIIe siècle]], un record immobilier a été établi: plus de 30 % des terres cultes du pays étaient sous le contrôle des institutions religieuses, illustrant ainsi le pouvoir économique de l'Église. 
 
 Cette imposition a suscité beaucoup de nuisances parmi les paysans et a été l'un des moteurs de changements sociaux et politiques lors des révoltes paysannes, comme la célèbre [[Jacquerie]] de [[1358]] en France.
-
-###### Archives questions
-
-Quel impôt, aboli par la Révolution française et rétabli un court moment lors de la [[Restauration]] en [[1824]], visait à soutenir financièrement le clergé en lui versant une part des productions agricoles ? <!-- cm003 archivée 2026-11-23 -->

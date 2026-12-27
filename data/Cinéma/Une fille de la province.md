@@ -38,11 +38,3 @@ Dans quel film de 1954 [[Bing Crosby]] est-il nommé à l'Oscar du meilleur acte
 ###### Description
 
 [[Une fille de la province]] est un film sorti en [[1954]], réalisé par [[George Seaton]] et mettant en vedette [[Grace Kelly]] et [[William Holden]]. Le film a valu à [[Grace Kelly]] l'[[Oscar]] de la meilleure actrice, un exploit encore plus impressionnant puisqu'il s'agissait de l'une de ses premières apparitions majeures dans le cinéma hollywoodien. Bien que [[Grace Kelly]] soit née à [[Philadelphie]], sa prestation dans ce film l'a propulsée sur la scène internationale, avec des éloges soulignant son talent exceptionnel. Fait étonnant, [[Une fille de la province]] est souvent mentionné pour avoir contribué à renforcer la réputation de [[Grace Kelly]] en tant qu'icône intemporelle, seulement quelques années avant qu'elle ne devienne princesse de [[Monaco]] en [[1956]].
-
-###### Archives questions
-
-Quel film de [[Claude Berri]], sorti en [[1999]], met en scène [[Marie-Amélie Seigner]] dans le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Claude Berri]] la première apparition de l'acteur [[Nicolas Duvauchelle]] a-t-elle lieu ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle production de [[Claude Berri]] aborde le thème de l'adaptation d'une jeune provinciale à la vie parisienne ? <!-- cm003 remplacée 2026-11-23 -->

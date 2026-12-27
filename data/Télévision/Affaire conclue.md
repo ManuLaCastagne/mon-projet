@@ -46,11 +46,3 @@ Dans ce programme, des particuliers viennent vendre des objets aux enchères, é
 Un fait étonnant et peu connu est qu'en 2018, une statue en bronze du sculpteur français [[François Pompon]] a été vendue pour la somme record de 16 000 euros, la vente la plus élevée depuis le début de l'émission. 
 
 Grâce à son succès, [[Affaire conclue]] a engendré plusieurs dérivés, dont une spéciale en prime-time intitulée "[[Affaire conclue, le duel des brocantes]]".
-
-###### Archives questions
-
-Quelle émission, devenue un phénomène de société et adaptée également en [[Belgique]] et en [[Pays-Bas]], permet aux participants de découvrir le prix réel de leurs objets avant de décider si l'[[affaire]] est conclue ou non ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme présenté par [[Sophie Davant]] depuis 2017 fait intervenir des commissaires-priseurs pour estimer des objets apportés par des particuliers ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel divertissement télévisé de [[France 2]] a été diffusé pour la première fois le 21 août 2017 et propose aux candidats de vendre leurs objets de collection aux enchères ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

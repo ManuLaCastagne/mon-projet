@@ -42,11 +42,3 @@ Dans quel film de 2005 [[Medeea Marinescu]] joue-t-elle Elena, une jeune Roumain
 ###### Description
 
 [[Je vous trouve très beau]] est un film français réalisé par [[Isabelle Mergault]] et sorti en 2005. Le film met en scène [[Michel Blanc]] dans le rôle d'[[Aymé Pigrenet]], un agriculteur veuf et solitaire qui décide de chercher une nouvelle épouse en [[Roumanie]]. [[Medeea Marinescu]] joue le rôle d'[[Elena]], la jeune femme qu'il ramène en France, et leur relation évolue de manière touchante et souvent humoristique. Le film a été récompensé par le César du meilleur premier film en 2007, illustrant le talent d'[Isabelle Mergault]] pour la comédie dramatique.
-
-###### Archives questions
-
-Quel film français, avec [[Vincent Elbaz]] et [[Marie-Sophie Ferdane]], imagine un monde où les rôles entre hommes et femmes sont inversés, et a été présenté au [[Festival du film de Cabourg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du film réalisé par [[Eléonore Pourriat]] sorti en 2018 qui explore le concept de sexisme inversé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long métrage humoristique l'acteur français [[Vincent Elbaz]] se réveille-t-il dans une réalité où le matriarcat règne, en sortant initialement sur [[Netflix]] ? <!-- cm003 remplacée 2026-11-23 -->

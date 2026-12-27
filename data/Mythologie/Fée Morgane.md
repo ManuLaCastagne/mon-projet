@@ -41,7 +41,3 @@ Elle est notamment connue pour ses relations tumultueuses avec [[Arthur Pendrago
 Un fait peu connu est qu'en 1205, dans le poème "Vita Merlini" de [[Geoffrey de Monmouth]], [[Fée Morgane]] est aussi décrite comme ayant des talents de guérisseuse, vivant à Avalon où elle pourrait soigner toute blessure, ce qui la rend centrale dans certaines légendes sur le retour d'[[Arthur]]. 
 
 Dans la littérature du Moyen Âge, elle est souvent représentée comme la demi-sœur d'[[Arthur]], ce qui fait d'elle une figure complexe et ambivalente, alliant des aspects de déesse celtique et de sorcière médiévale.
-
-###### Archives questions
-
-Quelle soeur et rivale du roi Arthur Apparaît dans les chansons de Merlin comme une fée bienveillante et guérisseuse ? <!-- cm003 remplacée 2026-11-23 -->

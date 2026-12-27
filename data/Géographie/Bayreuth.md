@@ -55,20 +55,6 @@ Un fait étonnant est que [[Bayreuth]] accueille l'une des plus anciennes univer
 
 Également, [[Jean-Paul]], un écrivain particulièrement cher à la ville, y a passé les dernières années de sa vie, et sa maison est aujourd'hui un musée qui lui est consacré.
 
-###### Archives questions
-
-Quelle ville allemande abrite le célèbre [[Festival de Bayreuth]] dédié aux opéras de [[Richard Wagner]], qui a commencé en 1876 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville située en [[Bavière]], un opéra conçu spécifiquement par [[Richard Wagner]], le [[Festspielhaus de Bayreuth]], a-t-il ouvert ses portes pour la première fois en 1876 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve l'[[Université de Bayreuth]], fondée en 1975, qui est notamment reconnue pour ses programmes en sciences et en économie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville allemande se tient chaque année depuis 1876 le célèbre [[Festival de Bayreuth]] consacré à la musique de [[Richard Wagner]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abrite le Théâtre des [[Festivals de Bayreuth]], conçu spécialement pour accueillir les œuvres de [[Richard Wagner]] depuis son ouverture en 1876 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville de [[Bavière]] se tient chaque été depuis 1876 un festival consacré à [[Richard Wagner]] ? <!-- fusion 2026-12-22 : reprise de « Bayreuth », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Bayreuth » -->

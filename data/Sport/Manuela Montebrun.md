@@ -46,7 +46,3 @@ Elle a participé à deux éditions des [[Jeux Olympiques]], en 2004 à [[Athèn
 Fait étonnant, [[Manuela Montebrun]] a détenu le record de France du lancer de marteau de 1999 à 2010, atteignant une distance de 74,66 mètres en 2005. 
 
 En 2012, elle a été rétroactivement décorée d'une médaille de bronze pour sa performance aux [[Championnats du monde 2005]] à [[Helsinki]], à la suite de disqualifications pour dopage d'autres concurrentes.
-
-###### Archives questions
-
-Quelle sportive a porté les couleurs de la France lors des [[Jeux olympiques]] de [[Pékin 2008]] en se qualifiant pour la finale du [[lancer du marteau]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,7 +48,3 @@ Surnommé "Pistol Pete" pour son puissant service, il a dominé le tennis dans l
 Un fait étonnant est qu'en 1990, à seulement 19 ans, Sampras est devenu le plus jeune champion de l'US Open de l'histoire à l'époque, marquant le début d'une carrière exceptionnelle. 
 
 Il a terminé six années consécutives (de 1993 à 1998) au rang de numéro un mondial, un exploit qui reste unique dans l'histoire du tennis masculin.
-
-###### Archives questions
-
-Quel joueur de [[tennis]] a été numéro un mondial pendant six années consécutives, de [[1993]] à [[1998]], établissant un record resté inégalé jusqu'à ce jour ? <!-- cm003 remplacée 2026-11-23 -->

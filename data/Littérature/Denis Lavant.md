@@ -49,9 +49,3 @@ Il a collaboré plusieurs fois avec le réalisateur [[Leos Carax]], notamment da
 Un fait étonnant à son sujet est qu’il détient le record de l'acteur français ayant modulé ses expressions corporelles de façon saisissante, souvent avec une dimension presque acrobatique, influencée par ses premiers pas en tant que mime.
 
 En dehors de ses rôles au cinéma, [[Denis Lavant]] a aussi marqué les planches et a incarné le rôle de [[Franz Kafka]] dans un spectacle théâtral en 1999, ce qui témoigne de sa capacité à entrer dans des univers littéraires complexes.
-
-###### Archives questions
-
-Quel comédien impose dès ses débuts au théâtre un physique atypique et un jeu puissant dans les rôles d'[[Hamlet]], [[Néron]], [[Ubu]], le [[prince Mychkine]] de "L'idiot", Scapin ou Roméo ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien français né le 17 juin 1961, se forme au mime, au théâtre de rue, avant d'intégrer le conservatoire ? <!-- cm003 remplacée 2026-11-23 -->

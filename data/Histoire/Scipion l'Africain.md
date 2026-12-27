@@ -46,9 +46,3 @@ Il devient un héros de la République romaine après la bataille décisive de [
 Fait étonnant, plutôt méconnu, [[Scipion]] fut le premier général romain à intégrer systématiquement l'usage de l'espionnage militaire dans ses stratégies, ce qui était extrêmement novateur pour l'époque. 
 
 Élu consul en 205 av. J.-C., il est aussi notable pour avoir été l'un des rares généraux à n'avoir jamais perdu une bataille, établissant ainsi un record impressionnant dans l'histoire militaire antique.
-
-###### Archives questions
-
-Quel homme politique et militaire romain a été surnommé [[l'Africain]] pour ses victoires en [[Afrique du Nord]] durant la [[Deuxième Guerre punique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été élu consul de [[Rome]] pour la première fois en [[205 av. J.-C.]], devenant ainsi l'un des plus jeunes hommes à occuper ce poste ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Avec leur hit "[[Sweet Dreams (Are Made of This)]]" sorti en 1983, ils ont propu
 Un fait peu connu est que leur album "Touch", également sorti en 1983, est devenu le tout premier album britannique à atteindre la première place des classements américains grâce à une campagne publicitaire ingénieuse qui incluait des vidéos novatrices. 
 
 Après une séparation en 1990, les [[Eurythmics]] ont connu une réunion en 1999 puis une intronisation au [[UK Music Hall of Fame]] en 2005, prouvant leur impact durable sur la scène musicale mondiale.
-
-###### Archives questions
-
-Quel groupe a remporté le [[BRIT Award]] du meilleur groupe britannique en 1984, marqué par leur style synth-pop et new wave distinctif ? <!-- cm003 remplacée 2026-11-23 -->

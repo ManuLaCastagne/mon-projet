@@ -48,7 +48,3 @@ Lors des [[Jeux olympiques]] d'hiver de 1980 à [[Lake Placid]], il a réalisé 
 En plus de sa carrière sportive, [[Heiden]] a poursuivi des études de médecine et est devenu orthopédiste après sa retraite sportive. 
 
 Fait intéressant, après avoir pris sa retraite du patinage, il s'est tourné vers le cyclisme et a même participé au [[Tour de France]] en 1986.
-
-###### Archives questions
-
-Quel sportif a fait la transition du patinage de vitesse professionnel au cyclisme, participant aux [[Jeux olympiques d'été]] de [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->

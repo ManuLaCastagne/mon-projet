@@ -54,13 +54,3 @@ Ce film met en scène [[Macaulay Culkin]] dans le rôle de [[Kevin McCallister]]
 Un fait étonnant est que [[Maman j'ai raté l'avion]] a longtemps détenu le record du film comique le plus rentable jamais réalisé, avec une recette mondiale de plus de 476 millions de dollars, un exploit remarquable pour l'époque. 
 
 Le succès de ce film a donné lieu à plusieurs suites et a solidifié la carrière de [[Macaulay Culkin]], faisant de lui l'une des plus grandes stars enfants des années 1990.
-
-###### Archives questions
-
-Quel est le film de [[Noël]] sorti en [[1990]] qui met en scène un jeune garçon oublié par sa famille lors de leur départ en vacances ? <!-- fusion 2026-12-22 : reprise de « Maman j'ai raté l'avion », écartée à la main -->
-
-Quel film réalisé par [[Chris Columbus]] devient un classique des fêtes de fin d'année depuis sa première projection en [[1990]] ? <!-- fusion 2026-12-22 : reprise de « Maman j'ai raté l'avion », écartée à la main -->
-
-Quelle comédie familiale américaine, mettant en vedette [[Macaulay Culkin]] dans le rôle de [[Kevin McCallister]], a connu un succès retentissant à sa sortie en [[1990]] ? <!-- fusion 2026-12-22 : reprise de « Maman j'ai raté l'avion », écartée à la main -->
-
-Quel long métrage a été inscrit dans le [[Livre Guinness des records]] comme la comédie à prises de vues réelles ayant le plus grand nombre d'entrées durant son exploit initial au cinéma ? <!-- cm003 archivée 2026-11-23 -->

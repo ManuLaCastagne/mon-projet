@@ -43,9 +43,3 @@ Opposant les forces allemandes aux troupes soviétiques, cette bataille a marqu�
 Un fait étonnant est que cette bataille a vu l'utilisation massive de près de 6 000 chars, une mobilisation d'une ampleur sans précédent pour l'époque. 
 
 C'est aussi lors de la Bataille de Koursk que les Soviétiques ont pu expérimenter leur nouvelle tactique de défense en profondeur, qui a permis de limiter les impacts des assauts allemands, montrant ainsi l'évolution stratégique de l'[[Armée rouge]].
-
-###### Archives questions
-
-Quel épisode majeur s'est déroulé sur le saillant de [[Koursk]], impliquant l'utilisation massive de chars [[T-34]] et [[Panzer]], et a mené à une importante victoire soviétique ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement marquant de [[1943]], connu pour être la plus grande bataille de tanks de l'histoire, a eu lieu entre les forces allemandes et soviétiques ? <!-- cm003 remplacée 2026-11-23 -->

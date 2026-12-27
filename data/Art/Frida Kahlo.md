@@ -51,9 +51,3 @@ Un fait étonnant sur [[Frida Kahlo]] est qu'elle fut la première artiste mexic
 Elle a été profondément influencée par son mariage tumultueux avec le peintre muraliste [[Diego Rivera]], qu'elle épousa pour la première fois en 1929. 
 
 Malgré d'importants problèmes de santé dus à un grave accident de bus survenu en 1925, [[Frida Kahlo]] a réussi à produire environ 200 œuvres, dont beaucoup sont aujourd'hui célébrées dans le monde entier.
-
-###### Archives questions
-
-Quel peintre mexicain, célèbre pour ses autoportraits, a eu une exposition personnelle à la [[Galerie Julien Levy]] de [[New York]] en 1938, qui a contribué à son rayonnement international ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a rejoint le [[Parti communiste mexicain]] en 1927 et est connue pour avoir souvent intégré des éléments politiques dans ses œuvres picturales ? <!-- cm003 remplacée 2026-11-23 -->

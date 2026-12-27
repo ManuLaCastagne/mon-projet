@@ -41,9 +41,3 @@ Ce mouvement a été initié, entre autres, par de puissants groupes de reforme 
 Un fait étonnant est que la Prohibition a donné naissance à l'appellation "speakeasies", des bars clandestins dont on estime qu'il y en avait plus de 30 000 à [[New York]] seulement durant cette période. 
 
 Finalement, la Prohibition a pris fin avec le [[21ème amendement]], le 5 décembre [[1933]], restituant à partir de cette date la légalité de l'alcool, sous une surveillance étatique renouvelée.
-
-###### Archives questions
-
-Quel mouvement législatif, souvent associé à des figures telles que [[Al Capone]] et la montée du crime organisé, a officialisé le passage du 18ème amendement et la mise en place de la loi [[Volstead]] pour restreindre la consommation d'alcool aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique majeur, promulgué le 16 janvier [[1920]], est souvent associé à l'essor des speakeasies et au contournement des lois sur l'alcool par des moyens illégaux tels que la contrebande et le moonshining ? <!-- cm003 remplacée 2026-11-23 -->

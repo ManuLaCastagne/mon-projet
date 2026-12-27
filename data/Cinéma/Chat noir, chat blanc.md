@@ -45,11 +45,3 @@ Dans quel film de 1998 Matko, gitan des rives du [[Danube]], projette-t-il de d�
 ###### Description
 
 [[Chat noir, chat blanc]] est un film réalisé par [[Emir Kusturica]], sorti en 1998. Cette comédie burlesque se déroule en Serbie et met en scène les aventures rocambolesques de [[Matko Destanov]], joué par [[Bajram Severdzan]], un petit magouilleur. Le long métrage a été présenté au [[Festival de Venise]] où [[Emir Kusturica]] a remporté le [[Lion d'Argent]] pour la meilleure réalisation. La musique, un élément clé du film, a été composée par le groupe de [[Goran Bregović]], renforçant son ambiance festive et excentrique.
-
-###### Archives questions
-
-Quel film réalisé par [[Emir Kusturica]] a remporté le [[Lion d'Argent]] pour la meilleure réalisation lors de la [[Mostra de Venise]] en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film sorti en 1998, les protagonistes [[Matko Destanov]] et [[Grga Pitic]] naviguent-ils dans des situations rocambolesques sur les rives du [[Danube]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du film de [[Emir Kusturica]] sorti en 1998 dont la bande sonore comporte une musique entraînante composée par le groupe [[No Smoking Orchestra]] ? <!-- cm003 remplacée 2026-11-23 -->

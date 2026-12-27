@@ -36,9 +36,3 @@ Cette race doit son nom à la tribu des [[Samoyèdes]], un peuple nomade de la S
 En 1906, le premier Samoyède est enregistré par l'[[American Kennel Club]], marquant l'entrée officielle de la race dans le monde des concours canins.  
 
 Fait étonnant : les Samoyèdes ont une particularité rare chez les chiens, la "double couche" de fourrure, dont la sous-couche peut conserver la chaleur si efficacement que ces chiens peuvent dormir dans la neige sans aucun abri.
-
-###### Archives questions
-
-Quelle race de chien, connue pour ses sourires caractéristiques, a été élevée pour la première fois par les [[Samoyèdes]], un peuple indigène du nord-ouest de la [[Russie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de chien a été utilisé pour tirer des traîneaux lors des expéditions polaires de [[Roald Amundsen]] au début du XXe siècle ? <!-- cm003 archivée 2026-11-23 -->

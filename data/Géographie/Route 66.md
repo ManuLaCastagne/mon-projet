@@ -46,9 +46,3 @@ Inaugurée en 1926, elle joua un rôle crucial durant la Grande Dépression, per
 Un fait étonnant à son sujet est que le plus long parcours continu encore praticable de la Route 66 se trouve en [[Arizona]], s'étendant sur 402 kilomètres, conservant une grande partie de son tracé d'origine. 
 
 La route a été officiellement retirée du réseau des autoroutes américaines en 1985, mais elle demeure un symbole emblématique de la culture automobile et de l'histoire des États-Unis.
-
-###### Archives questions
-
-Quel célèbre itinéraire de [[Chicago]] à [[Santa Monica]] a été inauguré en 1926 aux [[États-Unis]] et joue un rôle crucial dans le réseau routier américain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle route, historiquement associée à la migration vers l'Ouest américain pendant la [[Grande Dépression]], a été déclassifiée du réseau fédéral en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

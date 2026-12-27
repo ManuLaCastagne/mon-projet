@@ -44,11 +44,3 @@ Quelle actrice a donné la réplique à [[Ethan Hawke]], qu'elle a épousé en 1
 ###### Description
 
 [[Uma Thurman]] est une actrice américaine reconnue pour son rôle emblématique dans le film [[Pulp Fiction]] de [[Quentin Tarantino]], sorti en 1994, où elle incarne Mia Wallace. Elle collabore à nouveau avec [[Tarantino]] pour la célèbre saga [[Kill Bill]], dont les volumes 1 et 2 sont sortis respectivement en 2003 et 2004, et où elle interprète le personnage de La Mariée. Uma Thurman a commencé sa carrière cinématographique en 1988 avec [[Les Liaisons Dangereuses]], réalisé par [[Stephen Frears]], qui lui permit de se faire remarquer dans l'industrie. Au fil des années, elle a travaillé avec des réalisateurs renommés tels que [[Gus Van Sant]] et [[Lars von Trier]], renforçant ainsi sa position comme l'une des actrices les plus polyvalentes de sa génération.
-
-###### Archives questions
-
-Dans quel film sorti en 1994, réalisé par [[Quentin Tarantino]], [[Uma Thurman]] interprète-t-elle le personnage de [[Mia Wallace]] qui exécute une danse devenue emblématique sur la chanson "You Never Can Tell" de [[Chuck Berry]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle emblématique [[Uma Thurman]] a-t-elle refusé pour le film "[[The Lord of the Rings]]" dans les années 2000 qui a finalement été attribué à [[Liv Tyler]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1995, pour quel film d'[[Andrew Niccol]] [[Uma Thurman]] a-t-elle partagé l'écran avec [[Ethan Hawke]], qui est devenu son mari la même année ? <!-- cm003 remplacée 2026-11-23 -->

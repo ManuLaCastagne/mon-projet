@@ -45,9 +45,3 @@ La série a commencé en 1979, et dès ses premières éditions, elle a capté l
 Un fait peu connu est que le tome 19 a le record d'avoir été présenté lors de sa sortie en 2010 dans un bus en mouvement transformé en galerie d'art éphémère, une première pour une bande dessinée, démontrant une approche innovante pour le lancement d'un nouvel album.
 
 À ce jour, [[Les Bidochon]] reste une référence emblématique dans le monde de la bande dessinée humoristique française, avec 22 tomes publiés jusqu'en 2021.
-
-###### Archives questions
-
-Quel est le nom de la série de bandes dessinées qui a atteint le cap des [[10 millions d'exemplaires]] vendus en 2010, célébrant la vie de [[Raymond]] et [[Raymonde]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la bande dessinée créée en 1980 par le dessinateur français [[Christian Binet]], mettant en scène un couple de Français moyens ? <!-- cm003 remplacée 2026-11-23 -->

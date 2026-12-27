@@ -45,9 +45,3 @@ Créée par [[Jacqueline Rivière]] et illustrée par [[Joseph Pinchon]], elle e
 Fait étonnant, [[Bécassine]] a détenu le record du personnage de bande dessinée le plus publié dans le magazine [[La Semaine de Suzette]], cumulant plus de 50 albums jusqu'en 1950. 
 
 Un détail peu connu est que le costume traditionnel de [[Bécassine]], sans bouche visible, était une simple contrainte technique due au manque de temps de l'illustrateur pour dessiner des expressions faciales détaillées.
-
-###### Archives questions
-
-Quel personnage fictif apparu pour la première fois en [[Mutinerie de Potemkine]] dans le magazine hebdomadaire "[[La Semaine de Suzette]]" est considéré comme l'une des premières héroïnes de bande dessinée française et est souvent décrit comme la première bédétiste ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de bande dessinée, créé avant [[Tintin]] et [[Astérix]], est un symbole de la culture française et a été adopté comme mascotte par certaines campagnes de produits bretons ? <!-- cm003 remplacée 2026-11-23 -->

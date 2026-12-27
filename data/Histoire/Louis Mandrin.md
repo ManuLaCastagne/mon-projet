@@ -46,7 +46,3 @@ En 1754, il forme une bande qui mène des opérations audacieuses contre la [[Fe
 Fait étonnant, [[Louis Mandrin]] parvient à orchestrer ses actions tout en échappant aux autorités jusqu'en 1755, année où il est finalement capturé après une traque de grande envergure.
 
 Jugé et condamné, il est exécuté en 1755 à [[Valence]] par la roue, devenant ainsi une légende et un symbole de révolte populaire contre l'oppression fiscale.
-
-###### Archives questions
-
-Quel personnage historique a exercé une forme de banditisme social en [[1748]], devenant une légende populaire pour ses actions contre la [[ferme générale]], le système de collecte des impôts de l'époque? <!-- cm003 archivée 2026-11-23 -->

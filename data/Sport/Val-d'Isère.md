@@ -43,7 +43,3 @@ C'est aussi dans cette région que le légendaire skieur français [[Jean-Claude
 Fait intéressant, [[Val-d'Isère]] a été une pionnière dans l'ouverture de son domaine skiable aux non-skieurs grâce à un téléphérique accessible aux piétons dès 1938, un concept alors novateur pour les stations alpines. 
 
 En 2009, la station a accueilli les Championnats du monde de ski alpin, consolidant sa réputation internationale en matière d'événements sportifs.
-
-###### Archives questions
-
-Quel village alpin a accueilli des épreuves de ski lors des [[Jeux olympiques d'hiver]] de [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Quel financier controversé, lié à l'affaire des faux bons de la ville de [[Ba
 ###### Description
 
 [[Alexandre Stavisky]], né en 1886 à [[Sloviansk]] dans l'actuelle [[Ukraine]], est un financier français tristement célèbre pour le scandale politico-financier qui porte son nom. En 1926, il devient administrateur de la société de crédit municipal de [[Bayonne]], où il met en place un système de fraude basé sur de faux bons au porteur. Un fait étonnant à son sujet est que, lorsque l'affaire éclate en 1933, les bons falsifiés avaient atteint une valeur colossale de près de 200 millions de francs, soit environ 75 millions d'euros d'aujourd'hui, une somme énorme pour l'époque. Enfin, sa mort en 1934, officiellement classée comme un suicide par les autorités, est restée entourée de mystères et de suspicions de meurtre commandité, accentuant encore davantage l'aura de scandale autour de [[Stavisky]].
-
-###### Archives questions
-
-Quel personnage central de l'un des plus grands scandales politiques de la [[Troisième République]] est souvent associé à l'expression "le [petit escroc] qui a fait trembler [Paris]" au début des [[années 1930]] ? <!-- cm003 archivée 2026-11-23 -->

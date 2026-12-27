@@ -48,9 +48,3 @@ Sa capitale, [[Madrid]], perchée à environ 646 mètres d'altitude, est la plus
 Le pays comprend également les îles [[Baléares]] dans la mer Méditerranée et les îles [[Canaries]] dans l'océan Atlantique, qui constituent des destinations touristiques populaires.
 
 Un fait étonnant est que la [[Espagne]] abrite le [[plus ancien restaurant du monde ]]encore en fonctionnement depuis 1725.
-
-###### Archives questions
-
-Quelle nation possède l'[[île d'Alborán]], située dans la [[mer d'Alborán]], à mi-chemin entre l'[[Espagne]] et le [[Maroc]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays abrite la seule véritable [[désert]] d'[[Europe]], le [[désert de Tabernas]], situé dans la province d'[[Almería]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

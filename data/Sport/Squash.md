@@ -39,9 +39,3 @@ Un fait étonnant est que le record du plus long match de squash jamais joué es
 Le jeu a été initialement popularisé dans les [[écoles]] britanniques avant de se répandre à échelle mondiale, devenant un sport de compétition international. 
 
 Malgré sa popularité croissante, le squash n'est pas encore inclus dans les [[Jeux Olympiques]], bien qu'il ait été proposé pour la première fois en tant que sport olympique en 2005.
-
-###### Archives questions
-
-Quel jeu de raquette, souvent joué en intérieur, a bénéficié d'une couverture pour la première fois par [[Eurosport]] en 1985, gagnant ainsi en popularité ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sport a été utilisé dans le cadre d'un test par la [[NASA]] en 1992 afin d'évaluer la manière dont les astronautes peuvent interagir dans des environnements confinés ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,9 +45,3 @@ Il a remporté neuf titres de champion de France, mais peu de gens savent qu'il 
 [[Dacoury]] a également eu l'honneur de porter le maillot de l'équipe nationale, avec laquelle il a participé aux [[Jeux Olympiques]] de [[Séoul]] en 1988. 
 
 En 1993, il a contribué de manière décisive à la victoire historique de son équipe en [[Euroligue]], faisant du [[Limoges CSP]] le premier club français à décrocher ce titre.
-
-###### Archives questions
-
-Quel joueur de [[Basket-ball|Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien joueur professionnel de [[Basket-ball|Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 --> <!-- cm003 archivée 2026-11-23 -->

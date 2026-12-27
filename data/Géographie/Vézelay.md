@@ -48,11 +48,3 @@ Perchée sur une colline, elle est célèbre pour sa basilique [[Sainte-Marie-Ma
 Fait peu connu, [[Vézelay]] détient le record de la plus grande crypte romane de France, mesurant environ 55 mètres de long, et elle abrite les reliques présumées de [[Marie Madeleine]].  
 
 La beauté et l'importance historique de [[Vézelay]] lui ont valu d'être classée parmi les plus beaux villages de France en 1995.
-
-###### Archives questions
-
-Quel est le village classé au patrimoine mondial de l'[[UNESCO]] depuis 1979, situé dans la région de [[Bourgogne-Franche-Comté]], célèbre pour sa basilique dédiée à [[Sainte Marie-Madeleine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village bourguignon, où [[Saint Bernard de Clairvaux]] prêcha la [[Deuxième croisade]] en 1146, est aussi connu pour ses panoramas sur la vallée de la Cure ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village français est un des points de départ du pèlerinage vers [[Saint-Jacques-de-Compostelle]], attirant de nombreux pèlerins avec sa basilique datant du [[XIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

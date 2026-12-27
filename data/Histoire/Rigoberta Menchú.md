@@ -50,11 +50,3 @@ Elle a reçu le prix Nobel de la paix en 1992, devenant ainsi la [[première fem
 [[Rigoberta Menchú]] a également posé sa candidature à la présidence du Guatemala en 2007 et 2011, bien qu'elle n’ait pas remporté ces élections. 
 
 Un fait étonnant est qu’elle a coécrit un livre intitulé "Moi, [[Rigoberta Menchú]]", publié en 1983, qui a été traduit en plus de douze langues, influent tant pour la reconnaissance internationale de sa lutte que pour la prise de conscience mondiale sur les droits des populations indigènes.
-
-###### Archives questions
-
-Qui a raconté son histoire personnelle et les souffrances des [[indigènes]] du [[Guatemala]] dans le livre "[[Moi, Rigoberta Menchú]]", publié initialement en [[1983]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'activiste [[maya]] guatémaltèque qui a reçu le [[Prix Nobel de la paix]] en [[1992]] pour ses efforts en faveur de la justice sociale et la réconciliation ethno-culturelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la militante des droits de l'Homme, née en [[1959]], qui a été désignée ambassadrice pour les [[Nations Unies]] en faveur des [[Peuples Autochtones]] ? <!-- cm003 remplacée 2026-11-23 -->

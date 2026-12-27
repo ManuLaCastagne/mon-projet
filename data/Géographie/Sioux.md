@@ -52,15 +52,3 @@ Une partie de la nation Sioux, connue sous le nom des [[Lakotas]], réside dans 
 Un fait étonnant est que les Sioux ont signé le [[Traité de Fort Laramie]] en 1868, qui leur garantissait la propriété des [[Black Hills]], un territoire qu'ils considèrent sacré, bien que ces collines riches en or aient été plus tard prises par le gouvernement américain en violation du traité.
 
 Les [[Black Hills]] offrent un paysage unique où l'on trouve des sites emblématiques, tels que le [[Mont Rushmore]], bien que les Sioux continuent de revendiquer avec force leurs droits sur cette terre sacrée.
-
-###### Archives questions
-
-Quel peuple amérindien, occupant les Grandes Plaines nord-américaines, est connu pour sa résistance lors de la [[Guerre de la Red Cloud]] de 1866 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle tribu amérindienne a érigé le célèbre monument des [[Black Hills]] en 1970, situé dans l'État du [[Dakota du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le groupe autochtone nord-américain qui a signé le traité de Fort Laramie en 1868 avec le gouvernement des États-Unis, reconnaissant leur droit sur les [[Black Hills]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Peuple]] indien des grandes plaines d'[[Amérique du Nord]], je compte environ 100 000 individus et me répartit en 43 groupes : santee, tetons, yankton. <!-- fusion 2026-12-22 : reprise de « Sioux », écartée à la main -->
-
-Question : [[Peuple]] indien des grandes plaines d'[[Amérique du Nord]], je compte environ 100 000 individus et me répartit en 43 groupes : santee, tetons, yankton. <!-- cm072 corriger 2026-12-23 -->

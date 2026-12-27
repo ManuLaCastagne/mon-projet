@@ -32,7 +32,3 @@ Quel animal utilise le [[venin]] pour paralyser ses proies, généralement des [
 La [[Guêpe maçonne]], dont le nom scientifique est [[Sceliphron]], est un insecte de l'ordre des [[Hyménoptères]] et de la famille des [[Sphecidae]]. On la retrouve principalement dans les régions tempérées et chaudes d'[[Europe]], d'[[Asie]] et d'[[Amérique du Nord]]. Ces guêpes sont surtout connues pour leur capacité à construire des nids en forme de vase à partir de boue, symbolisant l’ingéniosité et l’adaptation de la nature.
 
 Fait étonnant : la [[Guêpe maçonne]] paralyse ses proies, souvent des araignées, pour nourrir ses larves, un comportement fascinant souvent évoqué dans les quiz pour illustrer la diversité des stratégies de survie chez les [[Insectes|insectes]].
-
-###### Archives questions
-
-Quel type de [[guêpe]] a été observé pour la première fois en train d'utiliser des [[outils]] en [[2007]] pour manipuler son environnement ? <!-- cm003 archivée 2026-11-23 -->

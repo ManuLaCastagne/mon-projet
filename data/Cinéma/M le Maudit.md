@@ -40,9 +40,3 @@ Dans quel film le tueur est-il reconnu par un vendeur de ballons aveugle grâce 
 ###### Description
 
 [[M le Maudit]] est un film emblématique réalisé par [[Fritz Lang]], sorti en 1931. Ce film dramatique et policier se déroule dans une Allemagne troublée par les crimes d'un tueur d'enfants interprété magistralement par [[Peter Lorre]]. Souvent considéré comme l'un des premiers chefs-d'œuvre du cinéma parlant allemand, "M le Maudit" illustre les thèmes de la justice et de la culpabilité collective. Ce long-métrage a eu un impact durable, influençant de nombreux réalisateurs et restant une référence incontournable dans l'histoire du cinéma mondial.
-
-###### Archives questions
-
-Quel film, considéré comme un chef-d'œuvre du cinéma allemand, utilise pour la première fois dans l'histoire du cinéma le dispositif narratif de voix-off, renforçant l'angoisse du spectateur, et est sorti en 1931 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre œuvre cinématographique, figurant souvent au programme des études de cinéma, utilise pour la première fois le motif musical du [[Peer Gynt]] de [[Edvard Grieg]] pour signaler la présence du meurtrier ? <!-- cm003 remplacée 2026-11-23 -->

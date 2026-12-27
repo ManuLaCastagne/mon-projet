@@ -45,11 +45,3 @@ En plus de son travail d'actrice, elle a également pris un rôle actif dans la 
 Un fait étonnant et peu connu est qu'elle est l'une des rares actrices à avoir signé un contrat lui permettant de percevoir plus de 20 millions de dollars par an pour son rôle dans une série télévisée, ce qu'elle a réalisé en [[2018]], battant ainsi des records à la télévision américaine. 
 
 Avant sa carrière à la télévision, elle a déménagé à [[New York]] dans les années [[1990]], où elle a commencé sa carrière en apparaissant dans des publicités et des films indépendants, avant de s'établir comme une star internationale.
-
-###### Archives questions
-
-Dans quelle série télévisée, commencée en [[2005]], l'actrice [[Ellen Pompeo]] joue-t-elle le rôle principal du [[docteur Meredith Grey]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a signé un contrat historique avec [[ABC]] en [[2018]] pour devenir l'une des actrices les mieux payées dans une série dramatique américaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé un épisode de la série à succès [[Grey's Anatomy]] pour la première fois en [[2017]] après avoir incarné un personnage principal dans cette série ? <!-- cm003 archivée 2026-11-23 -->

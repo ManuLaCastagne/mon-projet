@@ -46,13 +46,3 @@ Ce site unique, inscrit au [[Patrimoine mondial de l'UNESCO]] depuis 1986, est l
 Un fait étonnant peu connu sur la [[Chaussée des Géants]] est qu'elle abrite la plus grande colonne de basalte de l'ensemble, mesurant environ 12 mètres de haut, ce qui en fait un record sur le site. 
 
 De plus, la légende associe cette merveille naturelle au géant irlandais [[Finn McCool]], qui aurait construit cette chaussée pour rejoindre l'Écosse, conduisant à des récits mythiques dans toute la région.
-
-###### Archives questions
-
-Quel site géologique situé en [[Irlande du Nord]], à proximité de la ville de [[Bushmills]], est célèbre pour ses formations géométriques uniques à l'origine de nombreuses légendes celtiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site naturel d'Irlande du Nord est formé de colonnes de basalte apparues lors d'activités volcaniques datant du tertiaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel site inscrit au patrimoine mondial de l'[[UNESCO]] en 1986, peut-on observer environ 40 000 colonnes de basalte formées par une ancienne éruption volcanique il y a environ 60 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région peut-on trouver une formation géologique naturelle, créée il y a environ 50 à 60 millions d'années, qui est la localisation du mythe associant le géant [[Finn McCool]] et son rival écossais ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Fondateur de la marque éponyme, il a révolutionné ce secteur en introduisant 
 Un fait étonnant est que [[André Citroën]] a été le premier en Europe à utiliser la [[Tour Eiffel]] comme support publicitaire illuminé de 1925 à 1934, un exploit qui, à l'époque, représentait la plus grande publicité lumineuse au monde. 
 
 Malgré ses succès, il a fait faillite en 1934, une année marquante où son entreprise a été rachetée par [[Michelin]], ce qui n'a cependant pas entaché l'héritage de ce visionnaire dans l'industrie automobile.
-
-###### Archives questions
-
-Quel grand industriel français a popularisé l'utilisation de moteurs à traction avant dans les voitures dès [[1934]] avec le lancement de la [[Citroën Traction Avant]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fondateur d'une marque automobile française a placé un panneau lumineux immense de son nom sur la [[tour Eiffel]] de [[1925]] à [[1934]] pour en faire de la publicité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur a appliqué la technologie des engrenages hélicoïdaux sur chevrons pour améliorer les performances des automobiles en [[1913]] ? <!-- cm003 archivée 2026-11-23 -->

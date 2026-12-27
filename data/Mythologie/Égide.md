@@ -39,7 +39,3 @@ Fait de peau de chèvre, le terme "égide" provient du grec ancien "aigis" et se
 Un fait étonnant est que l'[[Égide]] de [[Zeus]] était réputée pour ses pouvoirs météorologiques, capable de déclencher de puissantes tempêtes, une caractéristique qui pourrait inspirer une question de quiz sur les objets mythologiques ayant des pouvoirs naturels. 
 
 Enfin, en 1958, le premier satellite artificiel américain, [[Explorer 1]], embarque un instrument nommé "Aegis" pour sa mission, illustrant comment la référence à l'égide a transcendé les époques et s'est ancrée dans des avancées scientifiques importantes.
-
-###### Archives questions
-
-Quel artefact légendaire, souvent représenté avec la tête de [[Méduse]], est utilisé par [[Héraclès]] au cours de ses douze travaux ? <!-- cm003 archivée 2026-11-23 -->

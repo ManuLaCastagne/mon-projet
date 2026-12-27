@@ -45,9 +45,3 @@ Il a ensuite été repéré par [[Laurent Ruquier]] et s'est souvent produit dan
 En [[2015]], il joue le rôle de [[Bastien Marchandeau]] dans le téléfilm [[Les Fusillés]], réalisé par [[Philippe Triboit]] et diffusé sur [[France 3]]. 
 
 Son interprétation dans la série [[Les Bracelets rouges]] (saisons 4 et 5) en [[2023]], où il incarne [[Darius]], témoigne de sa capacité à s'adapter à différents formats télévisuels.
-
-###### Archives questions
-
-Quel imitateur français, connu pour ses performances vocales impressionnantes, a fait ses débuts à la télévision en participant à l’émission [[Graines de Star]] sur [[M6]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité du spectacle a animé sa propre émission spéciale en 2015 sur [[TF1]] intitulée [[Les 20 ans de carrière de Laurent Gerra]] ? <!-- cm003 archivée 2026-11-23 -->

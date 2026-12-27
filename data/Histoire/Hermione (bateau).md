@@ -43,11 +43,3 @@ Construite à [[Rochefort]] en 1779, elle est le symbole d'une alliance franco-a
 Un fait étonnant concernant l'[[Hermione]] réside dans sa reconstruction à l'identique en 2014, ce qui en fait l'une des rares répliques historiques navigantes au monde.
 
 Cette restitution minutieuse a nécessité près de 17 années de travail, impliquant des artisans et des matériaux d'époque, démontrant un remarquable exploit d'ingénierie et de savoir-faire maritime traditionnel.
-
-###### Archives questions
-
-Quel est le nom du bateau reconstruit au début du XXIe siècle en France et qui a quitté le port de [[Rochefort]] en 2015 pour retracer une traversée symbolique vers les [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du navire français qui a transporté [[Gilbert du Motier, marquis de La Fayette]], lors de son voyage vers les [[États-Unis]] en 1780 pour aider dans la [[guerre d'indépendance des États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel navire français célèbre a été lancé en 1779 et est connu pour sa participation cruciale à la [[guerre d'indépendance des États-Unis]] aux côtés des insurgés américains ? <!-- cm003 remplacée 2026-11-23 -->

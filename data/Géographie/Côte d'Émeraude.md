@@ -45,9 +45,3 @@ Cette partie du littoral est célèbre pour les nuances vert-émeraude de ses ea
 Un fait étonnant concernant la [[Côte d'Émeraude]] est la construction du barrage de [[la Rance]] en 1966, le premier au monde à utiliser l'énergie marémotrice, exploitant ainsi les puissantes marées pour produire de l'électricité. 
 
 Le site touristique de [[Saint-Malo]], avec ses remparts historiques datant du XIIe siècle, attire chaque année des millions de visiteurs fascinés par son patrimoine maritime.
-
-###### Archives questions
-
-Quel nom porte la côte située dans le [[nord de la Bretagne]], entre [[Cap-Fréhel]] et [[Saint-Malo]], célèbre pour ses plages de sable fin et ses paysages pittoresques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région touristique de la [[Bretagne]], célèbre depuis le début du XXe siècle, attire des milliers de visiteurs grâce à ses beautés naturelles et son patrimoine historique, comme [[Dinard]] et [[Cancale]] ? <!-- cm003 archivée 2026-11-23 -->

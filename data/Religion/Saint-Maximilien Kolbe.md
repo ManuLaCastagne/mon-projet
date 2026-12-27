@@ -43,7 +43,3 @@ Prêtre franciscain, il est connu pour avoir offert sa vie pour sauver celle d'u
 Un fait étonnant est que [[Saint-Maximilien Kolbe]] a fondé en 1927 la cité mariale de [[Niepokalanów]], qui devint à son époque le plus vaste monastère de la famille franciscaine dans le monde.
 
 Il fut canonisé par le pape [[Jean-Paul II]] en 1982, devenant ainsi le premier martyr de la [[Seconde Guerre mondiale]] à être reconnu comme saint.
-
-###### Archives questions
-
-Quel homme religieux a fondé le [[Mouvement Militaire de l'Immaculée]] en [[1917]] et est mort en martyr à [[Auschwitz]], après avoir été arrêté par la [[Gestapo]] ? <!-- cm003 remplacée 2026-11-23 -->

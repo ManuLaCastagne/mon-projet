@@ -51,7 +51,3 @@ Avant de devenir écrivain, il a travaillé comme journaliste et a couvert des �
 Fait étonnant : en 1920, Leroux a fondé la société de production [[Cinémagazine]] avec l'illusionniste et réalisateur [[Georges Méliès]], bien que peu connaissent cette collaboration inédite entre littérature et cinéma. 
 
 Ce détail est souvent méconnu mais constitue une anecdote captivante et intrigante pour les amateurs de quiz et ceux intéressés par l'histoire du cinéma.
-
-###### Archives questions
-
-Quelle personnalité littéraire, ayant débuté sa carrière en tant que reporter, a écrit le roman policier ''[[Le Mystère de la chambre jaune]]'' en 1907, considéré comme l'une des premières œuvres du genre ''[[whodunit]]'' ? <!-- cm003 remplacée 2026-11-23 -->

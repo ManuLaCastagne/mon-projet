@@ -36,11 +36,3 @@ Ce prédateur redoutable se distingue par son corps allongé et ses dents acér�
 Un fait étonnant concernant le brochet est que le plus grand spécimen jamais capturé mesurait 152 cm, un record établi en [[Allemagne]] en 1986. 
 
 Par ailleurs, le brochet est une espèce qui joue un rôle essentiel dans l'écosystème aquatique, régulant les populations de [[Poissons|poissons]] plus petites et maintenant l'équilibre biologique.
-
-###### Archives questions
-
-Quel poisson est souvent mentionné dans le fameux conte [[The Tale of the Fisherman and the Fish]] d'[[Alexandre Pouchkine]], publié pour la première fois en [[1835]] ? <!-- cm003 archivée 2026-11-23 -->
-
-En [[1745]], quel poisson a été au cœur d'une célèbre dispute scientifique en [[Angleterre]], concernant sa santé et sa longévité dans un étang du château de [[Hooke Court]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel poisson appartient au même ordre que le saumon et la truite, est un carnassier redoutable, et est reconnaissable à sa bouche en bec de canard armée de nombreuses dents acérées ? <!-- cm003 remplacée 2026-11-23 -->

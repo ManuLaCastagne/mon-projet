@@ -39,7 +39,3 @@ Sous le règne de [[Louis XVIII]] puis de [[Charles X]], la monarchie atteint un
 Un fait étonnant est que pendant la [[Restauration]], le célèbre plat français, le "[[bœuf Wellington]]", aurait été popularisé par le duc de [[Wellington]], en 1815, en l'honneur de sa victoire contre [[Napoléon]] à [[Waterloo]]. 
 
 La période se termine brutalement avec les [[Trois Glorieuses]], en juillet [[1830]], qui entraînent la montée au trône de [[Louis-Philippe Ier]] et le début de la [[Monarchie de Juillet]].
-
-###### Archives questions
-
-Quel est le nom de la période de rétablissement de l'[[autonomie espagnole]] en [[1814]], après la fin de l'occupation napoléonienne et la disparition de [[Joseph Bonaparte]]? <!-- cm003 archivée 2026-11-23 -->

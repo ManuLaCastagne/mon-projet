@@ -51,11 +51,3 @@ Elle est souvent associée à la période du [[Swinging London]], époque durant
 Un fait étonnant sur [[Marianne Faithfull]] est qu'elle a survécu à une chute accidentelle depuis une fenêtre en 1979, ce qui n'a fait qu'ajouter à son image de survivante. 
 
 Bien que souvent réduite à son lien avec [[Mick Jagger]], [[Marianne Faithfull]] est également reconnue comme une artiste accomplie, avec plus de 20 albums studio et une réputation de pionnière de la musique rock.
-
-###### Archives questions
-
-Quelle icône du mouvement des [[Années 60]], liée à la culture des [[Rolling Stones]], a sorti en 1979 l'album acclamé "[[Broken English]]" qui représente un tournant dans sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste, connue pour son interprétation émotive, a joué dans la production théâtrale de [[Hamlet]] de [[Tony Richardson]] en 1969, incarnant le rôle d'[[Ophelia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la chanteuse qui a coécrit avec [[Mick Jagger]] la chanson à succès "[[Sister Morphine]]" en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

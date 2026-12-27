@@ -15,7 +15,3 @@ culture_g_justification: "Auteur de La Bohème, Tosca et Madama Butterfly, Pucci
 ###### Questions
 
 En 1896, à quel compositeur italien doit-on l'opéra « [[La Bohème]] » ?
-
-###### Archives questions
-
-Question : En 1896, à quel compositeur italien doit-on l'opéra "[[La Bohème"]]... <!-- cm072 corriger 2026-12-23 -->

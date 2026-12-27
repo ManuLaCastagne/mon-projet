@@ -43,9 +43,3 @@ Cet affrontement est célèbre pour la stratégie ingénieuse de Napoléon, qui 
 Un fait étonnant est que malgré son éclatante victoire, Napoléon eut seulement environ 68 000 hommes engagés contre près de 90 000 pour les forces alliées, ce qui est souvent cité comme un exemple frappant de supériorité tactique.
 
 On estime que le champ de bataille, situé près d'[[Austerlitz]] dans l'actuelle [[République tchèque]], a vu environ 36 000 pertes humaines en une seule journée, ce qui en fait l'une des batailles les plus sanglantes de l'époque.
-
-###### Archives questions
-
-Quelle célèbre bataille, ayant eu lieu proche de la ville d'[[Austerlitz]] actuelle en [[République tchèque]], est également connue sous le nom de "Bataille des Trois Empereurs" ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel affrontement majeur de l'[[ère napoléonienne]], qui a vu la défaite des forces combinées de l'[[Empire russe]] et du [[Saint-Empire romain germanique]], a eu lieu en [[1805]] ? <!-- cm003 remplacée 2026-11-23 -->

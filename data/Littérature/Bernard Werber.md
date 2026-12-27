@@ -50,7 +50,3 @@ Auteur du best-seller mondial "Les Fourmis", publié en 1991, il est souvent sal
 Un fait peu connu est que [[Bernard Werber]] détient le record du roman le plus dense au monde, avec "Nos Amis les Humains", écrit en un seul événement live durant le Festival Étonnants Voyageurs à [[Saint-Malo]] en 1997.  
 
 En 2006, il a reçu le prix du roman d'aventures pour "Le Mystère des Dieux", montrant une reconnaissance tant de la critique que du public pour son univers unique.
-
-###### Archives questions
-
-Quel écrivain a envisagé le concept d'un système de communication entre les espèces animales et les êtres humains dans son livre [[L'Empire des Anges]] publié en 2000 ? <!-- cm003 remplacée 2026-11-23 -->

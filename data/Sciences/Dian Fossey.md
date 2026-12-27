@@ -47,7 +47,3 @@ Elle a passé 18 ans, à partir de 1966, dans les montagnes des [[Virunga]] au R
 Fait étonnant, peu connu, elle est l'une des rares chercheurs à avoir réussi à obtenir la confiance d'un gorille sauvage au point de se faire "accepter" au sein d'un groupe, un exploit rarement reproduit depuis. 
 
 [[Dian Fossey]] a été tragiquement assassinée en 1985 dans sa cabane de recherche, un meurtre qui reste non résolu à ce jour.
-
-###### Archives questions
-
-Quelle scientifique a commencé à étudier les [[gorilles des montagnes]] en [[1960]] au [[Rwanda]] dans le cadre d'un programme de recherche à long terme sur ces animaux ? <!-- cm003 archivée 2026-11-23 -->

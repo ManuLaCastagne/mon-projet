@@ -47,7 +47,3 @@ En 1930, il a reçu le prix [[Nobel]] de physiologie ou médecine pour cette dé
 Un fait étonnant est qu'il a également contribué à la découverte du facteur Rh en collaboration avec [[Alexander S. Wiener]] en 1937, ce qui a encore enrichi sa contribution à l'immunohématologie. 
 
 Jusqu'à aujourd'hui, bien qu'une partie de ses travaux soit moins connue du grand public, son impact sur la sécurité des transfusions sanguines reste incontournable dans le monde entier.
-
-###### Archives questions
-
-Quel membre de la National Academy of Sciences a été honoré pour ses travaux sur le système immunitaire, notamment les groupes sanguins [[ABO]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

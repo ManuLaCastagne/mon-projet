@@ -41,11 +41,3 @@ Originaire du Moyen-Orient, il a été introduit en Europe par les [[Croisés]] 
 Un fait étonnant est qu'en 1906, un psaltérion spécialement fabriqué pour briser les records de durée sonore a réussi à émettre un son continu pendant plus de 43 secondes, un exploit pour l'époque.
 
 Ce type d'instrument a connu un regain d'intérêt au XXe siècle grâce à des musiciens comme [[David Munrow]], qui a largement contribué à ressusciter la musique médiévale auprès du grand public.
-
-###### Archives questions
-
-Quel instrument de musique, parfois considéré comme un ancêtre de la [[cithare]], était fréquemment représenté dans l'artisanat du [[Moyen Âge]], notamment dans les enluminures datant de 1300? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel instrument de musique médiéval à cordes pincées était populaire en [[Europe]] au cours du [[XIIIe siècle]], souvent utilisé dans les cours royales et les églises? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'instrument à cordes pincées qui apparaît dans le manuscrit du [[Cantigas de Santa Maria]], compilé sous le règne du roi [[Alphonse X de Castille]] en 1270? <!-- cm003 archivée 2026-11-23 -->

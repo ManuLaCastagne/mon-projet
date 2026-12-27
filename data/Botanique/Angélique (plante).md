@@ -32,7 +32,3 @@ L'[[Angélique (plante)|Angélique]], de la famille des [[Apiacées]], est une p
 L'[[Angélique (plante)|Angélique]], notamment celle cultivée en [[Poitou]], est réputée pour la confiserie, où elle est traditionnellement confite depuis le XVIIe siècle. 
 
 Fait surprenant, l'angélique de [[Niort]] détient le record de la "tige la plus longue", atteignant parfois plus de deux mètres, ce qui en fait une plante exceptionnelle dans le monde végétal.
-
-###### Archives questions
-
-Quelle plante des religieuses de [[Niort]] eurent l'idée au XVIIIe siècle de confire les tiges pour en faire une friandise qui donne une liqueur tonique ? <!-- cm003 remplacée 2026-11-23 -->

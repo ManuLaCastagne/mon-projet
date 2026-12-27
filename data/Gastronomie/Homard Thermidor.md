@@ -7,7 +7,3 @@ revue_claude: 2026-12-07
 ###### Questions 
 
 Quelle recette de crustacé, nappée de sauce et gratinée au four, tire son nom d'une pièce de [[Victorien Sardou]] ?
-
-###### Archives questions
-
-Quelle recette de homard, créée le soir de la première d'un drame de [[Victorien Sardou]], est parachevée par un passage au four chaud? <!-- cm003 remplacée 2026-11-23 -->

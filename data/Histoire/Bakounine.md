@@ -43,7 +43,3 @@ En 1869, il publie ''L'Empire knouto-germanique et la révolution sociale'', man
 Un fait étonnant à propos de [[Bakounine]] est son évasion spectaculaire en 1861 de la forteresse de [[Petropavlovsk]] à [[Saint-Pétersbourg]], où il était emprisonné pour activités subversives, qui a ensuite inspiré de nombreuses légendes anarchistes. 
 
 Il est mort en 1876 à [[Berne]], mais son influence continue d'irradier le mouvement anarchiste contemporain à travers le monde.
-
-###### Archives questions
-
-Quel penseur politique russe, né en [[1814]], est considéré comme le père fondateur de l'anarchisme moderne et a eu une influence majeure au sein de la [[Première Internationale]] ? <!-- cm003 remplacée 2026-11-23 -->

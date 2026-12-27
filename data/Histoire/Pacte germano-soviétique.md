@@ -46,9 +46,3 @@ Ce pacte, signé à la veille de la [[Seconde Guerre mondiale]], contenait un pr
 Un fait surprenant concernant ce pacte est qu'il est resté secrètement en vigueur après l'invasion de la Pologne pendant plusieurs mois, les deux signataires ayant coopéré économiquement jusqu'en juin [[1941]]. 
 
 Le pacte a été rompu lorsque l'Allemagne a lancé l'opération [[Barbarossa]], l'invasion de l'Union soviétique, le 22 juin 1941, marquant ainsi le début des hostilités entre les deux anciens complices.
-
-###### Archives questions
-
-Quel événement, signé le 23 août [[1939]], prévoyait le partage de la [[Pologne]] et d'autres territoires entre l'[[Allemagne nazie]] et l'[[Union soviétique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel document, signé par [[Molotov]] et [[Ribbentrop]] en [[1939]], enchantait un accord de non-agression de dix ans entre deux puissances européennes avant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

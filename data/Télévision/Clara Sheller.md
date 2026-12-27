@@ -47,9 +47,3 @@ La série, créée par [[Nicolas Mercier]], suit les péripéties amoureuses et 
 Un fait étonnant sur [[Clara Sheller]] est qu'elle a été l'une des premières séries françaises à explorer ouvertement des thèmes autour de la bisexualité et des relations amoureuses non-conventionnelles à l'époque de sa diffusion.
 
 Cette série a remporté un succès inattendu, se distinguant par son audacieuse approche narrative et un ton résolument moderne, ce qui lui a valu de devenir une œuvre culte parmi les séries françaises des années 2000.
-
-###### Archives questions
-
-Quelle série télévisée française a obtenu le [[Prix du public]] au [[Festival de la Fiction TV de La Rochelle]] en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la série qui a vu son actrice principale, [[Mélanie Doutey]], remplacée par [[Zoe Felix]] entre la première et la deuxième saison ? <!-- cm003 remplacée 2026-11-23 -->

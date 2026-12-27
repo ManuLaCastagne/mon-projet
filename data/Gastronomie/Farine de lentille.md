@@ -5,7 +5,3 @@ revue_claude: 2026-12-07
 ---
 
 ###### Questions 
-
-###### Archives questions
-
-Quel farine sert à lier des soupes ou à confecitonner des gâteaux ? <!-- cm003 archivée 2026-11-23 -->

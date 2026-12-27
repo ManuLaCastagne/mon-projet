@@ -44,11 +44,3 @@ Quel film de [[Jean-Luc Godard]] (1960) est tourné d'après une idée originale
 Ce long métrage met en vedette [[Jean-Paul Belmondo]] dans le rôle de [[Michel Poiccard]], un jeune délinquant en cavale, et [[Jean Seberg]] dans le rôle de [[Patricia Franchini]], une étudiante américaine à Paris. 
 
 La scène finale, où [[Michel]] prononce "C'est vraiment dégueulasse", est l'une des plus célèbres de l'histoire du cinéma et incarne l'anti-héros moderne. 
-
-###### Archives questions
-
-Dans quel film emblématique de la Nouvelle Vague réalisé par [[Jean-Luc Godard]] en 1960 peut-on voir [[Jean-Paul Belmondo]] et [[Jean Seberg]] déambuler dans les rues de Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film utilise une technique de jump-cut innovante qui a influencé de nombreux cinéastes depuis sa sortie en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre du cinéma français sorti en 1960 fait partie de la liste des "100 films à voir avant de mourir" selon le [[British Film Institute]] ? <!-- cm003 archivée 2026-11-23 -->

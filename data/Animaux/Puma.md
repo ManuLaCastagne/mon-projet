@@ -34,9 +34,3 @@ Il possède l’une des plus vastes aires de répartition géographique parmi le
 Fait étonnant : le [[Puma]] détient le record du plus long saut horizontal parmi les mammifères, pouvant atteindre jusqu'à 12 mètres en un seul bond.  
 
 Classé comme espèce quasi-menacée par l'[[Union internationale pour la conservation de la nature]] en 2015, le [[Puma]] joue un rôle crucial dans le maintien de l'équilibre écologique des zones qu'il habite.
-
-###### Archives questions
-
-Quel grand félin a établi un record en sautant sur une distance horizontale de 12 mètres lors d'une expérience en [[1960]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel carnivore a été désigné comme animal officiel du département américain des parcs nationaux et de la faune sauvage en [[2017]] ? <!-- cm003 archivée 2026-11-23 -->

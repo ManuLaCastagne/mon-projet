@@ -43,11 +43,3 @@ Ce spectacle met en scène les célèbres actrices [[Muriel Robin]] et [[Line Re
 Un fait étonnant est que la pièce a été jouée plus de 400 fois en France, un succès notable pour une production théâtrale, soulignant l'alchimie unique entre les deux actrices. 
 
 En [[2012]], une adaptation télévisée de la pièce a été diffusée sur [[TF1]], capturant le grand public français avec une audience impressionnante de plus de 8 millions de téléspectateurs lors de sa première diffusion.
-
-###### Archives questions
-
-Dans quelle pièce de théâtre, devenue célèbre par son adaptation télévisée en [[2007]], joue [[Line Renaud]] aux côtés de [[Muriel Robin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel téléfilm diffusé à partir de 2008 sur [[TF1]] met en scène deux femmes qui s'échappent de leur maison de retraite ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel programme télévisé peut-on voir l'alchimie entre [[Line Renaud]] et [[Muriel Robin]], symbolisant la complicité intergénérationnelle et les aventures comiques ? <!-- cm003 remplacée 2026-11-23 -->

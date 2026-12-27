@@ -37,9 +37,3 @@ Elle est souvent représentée avec un casque, une lance et un bouclier, et se d
 Un fait étonnant sur [[Minerve]] est qu'elle est supposée être née adulte et en armure complète de la tête de [[Jupiter]], un événement spectaculaire que l'on mentionne pour la première fois dans les écrits vers le VIIIe siècle av. J.-C.
 
 Fait moins connu, le premier temple dédié à [[Minerve]], le temple de Minerva Medica à Rome, aurait été érigé en son honneur en 430 av. J.-C., devenant un centre important de vénération à travers l'Empire romain.
-
-###### Archives questions
-
-Quel temple célèbre, construit en 25 avant [[Jésus]], dédié à la déesse de la guerre et de la sagesse, se trouvait sur l'[[Aventin]], l'une des sept collines de [[Rome]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage mythologique, reconnue comme patronne des arts et des métiers, a donné son nom à un astéroïde découvert en 1884 par [[Johann Palisa]] ? <!-- cm003 archivée 2026-11-23 -->

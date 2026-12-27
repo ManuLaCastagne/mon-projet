@@ -45,11 +45,3 @@ Dans quel roman de [[Michel Butor]] Léon Delmont prend-il le train de Paris à 
 [[La Modification]] est un roman écrit par [[Michel Butor]] et publié en 1957. Ce chef-d'œuvre du courant littéraire du [[Nouveau Roman]] se distingue par sa narration à la deuxième personne du singulier, impliquant le lecteur dans le récit. Un fait étonnant est que [[La Modification]] a reçu le prestigieux [[Prix Renaudot]] la même année de sa publication, en 1957, marquant une reconnaissance rapide et exceptionnelle dans le monde littéraire français.
 
 Le livre se déroule presque entièrement dans le cadre d'un voyage en train sur la ligne [[Paris-Rome]], un choix narratif audacieux et unique pour l'époque.
-
-###### Archives questions
-
-Quel est le roman écrit par [[Michel Butor]] en 1957, considéré comme un exemple emblématique du [[Nouveau Roman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[Michel Butor]] explore le voyage intérieur d'un homme lors d'un trajet en train entre [[Paris]] et [[Rome]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, publié en 1957, a valu à [[Michel Butor]] le [[Prix Renaudot]] pour sa structure et son style novateurs ? <!-- score: 7 --> <!-- cm003 archivée 2026-11-23 -->

@@ -47,7 +47,3 @@ Il est célèbre pour avoir affiché ses [[95 thèses]] sur la porte de l'églis
 Un fait étonnant et peu connu est que [[Martin Luther]] a traduit la [[Bible]] en allemand en un temps record de seulement onze semaines tout en étant confiné dans le château de [[Wartburg]] en [[1521]], jetant ainsi les bases de la langue allemande moderne. 
 
 Malgré l'opposition de l'Église, ses idées se sont répandues rapidement grâce à l'imprimerie, révolutionnant ainsi la religion et la culture en Europe.
-
-###### Archives questions
-
-Qui est le réformateur protestant né en [[1483]] qui a traduit la [[Bible]] en [[allemand]] pour la première fois ? <!-- cm003 remplacée 2026-11-23 -->

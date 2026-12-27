@@ -44,7 +44,3 @@ Chef charismatique des chouans, il a orchestré plusieurs rébellions dans l'Oue
 Un fait étonnant concernant Cadoudal est qu'il a refusé le titre de maréchal de France, proposé par [[Napoléon]] en échange de sa loyauté, préférant rester fidèle à ses convictions royalistes. 
 
 Malgré ses efforts, il est capturé et exécuté en 1804, mais reste une figure légendaire du soulèvement breton, dont les exploits ont inspiré plusieurs œuvres littéraires et cinématographiques.
-
-###### Archives questions
-
-Quel personnage historique a donné son nom à un type de chapeau porté par les bonapartistes, en raison de son rôle dans les complots contre le régime napoléonien ? <!-- cm003 archivée 2026-11-23 -->

@@ -46,11 +46,3 @@ Elle a été écrite par [[Jean-Louis Aubert]] et [[Richard Kolinka]], qui faisa
 Un fait étonnant est que "Hygiaphone" représente une référence directe à une vitre antibruit inventée par [[Paul Leclair]], un ingénieur français, pour protéger les guichetiers des agressions sonores dans les bureaux de poste.
 
 Ce morceau a contribué à propulser [[Téléphone]] au rang de légende du rock en France, bien qu'il ait été initialement conçu sans prétention comme une simple observation de la société moderne.
-
-###### Archives questions
-
-Dans quelle chanson du groupe [[Téléphone]], sortie en 1977, un protagoniste utilise-t-il un [[hygiaphone]] pour communiquer avec le monde extérieur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel objet emblématique, mentionné dans le titre d'une chanson de [[Téléphone]] sortie en 1977, symbolise l'isolement et la difficulté de communiquer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Téléphone]], enregistrée en 1976, évoque un dispositif utilisé dans les guichets pour limiter le contact entre le personnel et le public ? <!-- cm003 remplacée 2026-11-23 -->

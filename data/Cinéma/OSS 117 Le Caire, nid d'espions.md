@@ -41,11 +41,3 @@ Réalisé par [[Michel Hazanavicius]], ce film a été tourné en partie au [[Br
 Un fait étonnant à propos du film est que lors de sa diffusion sur France 2 en septembre [[2010]], "OSS 117 Le Caire, nid d'espions" a rassemblé près de 7,9 millions de téléspectateurs, établissant un record d'audience pour un film diffusé sur la chaîne cette année.
 
 Enfin, [[Jean Dujardin]], né à [[Rueil-Malmaison]], a été particulièrement salué pour sa performance, contribuant à faire du film un succès culte en France.
-
-###### Archives questions
-
-Dans quel film sorti en [[2006]], [[Jean Dujardin]] incarne-t-il l'agent secret [[Hubert Bonisseur de La Bath]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle comédie d'espionnage, réalisée par [[Michel Hazanavicius]], parodie les films d'espionnage des années 1950 et 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film français a pour cadre principal [[Le Caire]], avec un humour axé sur les clichés culturels et les anachronismes ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

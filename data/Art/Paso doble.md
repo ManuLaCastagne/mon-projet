@@ -46,11 +46,3 @@ Cette danse a connu une grande popularité dans les années 1920 et 1930, devena
 Un fait étonnant est que le [[Paso doble]] est unique parmi les danses latines car il imite un style musical militaire: son tempo régulier et martial provient de sa relation avec les marches militaires espagnoles. 
 
 De manière surprenante, dans le film d'animation "[[Ratatouille]]" de 2007, réalisé par [[Brad Bird]], on peut brièvement entendre un [[Paso doble]] lors d'une scène où Rémy explore les égouts de Paris; ce choix musical souligne l'intensité dramatique de la scène.
-
-###### Archives questions
-
-Quelle danse à deux, popularisée dans les [[corridas]] espagnoles, est connue pour sa marche rythmée et ses mouvements de cape imitant le [[toréador]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle danse, souvent performée dans le cadre de compétitions de [[danse sportive]] et présente dans l'émission [[Danse avec les stars]] depuis ses débuts en 2011, tire son nom d'une expression signifiant "deux pas" en espagnol ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle danse dramatique et passionnée, introduite dans les compétitions de [[danse de salon]] en 1930, trouve ses racines dans les traditions musicales et culturelles d'[[Espagne]] et du sud-ouest de la France ? <!-- cm003 remplacée 2026-11-23 -->

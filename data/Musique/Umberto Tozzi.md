@@ -33,7 +33,6 @@ culture_g_justification: "Chanteur italien très associé à Ti amo et à ses ad
 revue_claude: 2026-12-19
 ---
 
-
 ![Image de Umberto Tozzi](https://upload.wikimedia.org/wikipedia/commons/3/34/Umberto_Tozzi_Wiener_Stadtfest_2014_08_%28cropped%29.jpg)
 
 ###### Questions
@@ -50,9 +49,3 @@ Il s'est fait connaître internationalement grâce à son tube planétaire "[[Ti
 En 1983, Tozzi remporte le [[Festival de Sanremo]], une prestigieuse compétition de musique italienne, en interprétant une chanson en partenariat avec [[Raf]].  
 
 Fait étonnant : Umberto Tozzi est l'un des rares artistes italiens à avoir vendu plus de 70 millions de disques dans le monde, consolidant ainsi sa place parmi les légendes de la musique italienne.
-
-###### Archives questions
-
-Quel célèbre artiste italien a remporté le [[Festival de Sanremo]] en 1987 avec la chanson "Si può dare di più" en collaboration avec [[Gianni Morandi]] et [[Enrico Ruggeri]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur, auteur de la célèbre chanson "[[Ti Amo]]", a vu son titre adapté en [[français]] par [[Dalida]] en 1979 sous le nom de "Je t'aime" ? <!-- cm003 remplacée 2026-11-23 -->

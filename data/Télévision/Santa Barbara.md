@@ -43,11 +43,3 @@ L'intrigue tourne autour de la rivalité entre plusieurs familles influentes de 
 Un fait étonnant et peu connu est que [[Santa Barbara]] détient le record du plus grand nombre de [[Daytime Emmy Awards]] gagnés par une série lors de sa première année, avec un total de 11 prix en [[1985]], un exploit unique dans l'histoire du feuilleton télévisé américain.
 
 Parmi les acteurs notables, on trouve [[Robin Wright]], qui a joué le rôle de [[Kelly Capwell]] avant de connaître une carrière internationale au cinéma.
-
-###### Archives questions
-
-Quel feuilleton télévisé américain, lancé en [[1984]], a marqué l'histoire en devenant l'une des premières séries diffusées en journée à proposer des intrigues centrées sur des personnages latinos ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série culte, qui a débuté sur la chaîne [[NBC]] en [[1984]], est connue pour avoir introduit des innovations techniques dans les feuilletons, telles que l'utilisation fréquente des flashbacks et des scènes sous-marines ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a permis à l'acteur [[Leonardo DiCaprio]] de faire l'une de ses premières apparitions en [[1990]], jouant un rôle mineur avant de connaître une carrière fulgurante à [[Hollywood]] ? <!-- cm003 remplacée 2026-11-23 -->

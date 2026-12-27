@@ -48,11 +48,3 @@ Quelle actrice française incarne Claire Phelps aux côtés de [[Tom Cruise]] da
 En 1995, elle a joué aux côtés de [[Tom Cruise]] dans le film à succès international « [[Mission Impossible]] », réalisé par [[Brian De Palma]]. 
 
 En plus de sa carrière cinématographique, elle est connue pour son engagement en faveur des droits de l'homme, notamment en s'impliquant avec l'association [[UNICEF]] depuis 1996.
-
-###### Archives questions
-
-Dans quel film de 1986 [[Emmanuelle Béart]] incarne-t-elle le personnage de [[Manon]], lui valant le César de la meilleure actrice dans un second rôle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle controversé a joué [[Emmanuelle Béart]] dans le film [[La Belle Noiseuse]] de 1991, un film qui a attiré l'attention pour ses scènes de nudité artistique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel acteur célèbre [[Emmanuelle Béart]] a-t-elle partagé l'affiche dans le film [[Mission: Impossible]] de 1996, jouant le personnage de [[Claire Phelps]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -31,8 +31,6 @@ culture_g_score: 100
 culture_g_justification: "Ville mondiale incontournable, exploitable en histoire, art, architecture, tourisme, géographie, commerce et culture italienne."
 ---
 
-
-
 ![Image de Venise](https://upload.wikimedia.org/wikipedia/commons/9/9c/Venise_%28Doubs%29_Rues_et_chemins_hdsr_VLux5_L1032803.jpg)
 
 ![[Carte_Venise.png]]
@@ -53,7 +51,3 @@ Contrairement à ce que l'on pourrait penser, les célèbres gondoles vénitienn
 Un fait étonnant à propos de [[Venise]] est que le [[Pont du Rialto]], l'un des quatre ponts traversant le [[Grand Canal]], a été le seul pont à enjamber ce canal jusqu'en 1854, lorsqu'il a été rejoint par le [[Pont de l'Académie]]. 
 
 De manière fascinante, [[Venise]] a également été l'une des premières villes à utiliser le dispositif de numérotation de maisons de manière systématique dès 1786, ce qui facilite grandement les livraisons en gondole.
-
-###### Archives questions
-
-Dans quelle ville italienne sert-on, notamment dans le quartier de [[Dorsoduro]], des amuse-bouches appelés "[[cichetti]]", dans des bars dits "[[bacari]]"? <!-- cm003 remplacée 2026-11-23 -->

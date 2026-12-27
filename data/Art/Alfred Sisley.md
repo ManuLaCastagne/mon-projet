@@ -53,9 +53,3 @@ Bien que peu connu par rapport à ses contemporains comme [[Claude Monet]] ou [[
 Il est intéressant de noter qu'en 1874, lors de la première exposition des impressionnistes, deux de ses toiles sont envoyées par erreur au [[Salon de Paris]] — un comble pour un artiste refusé par le Salon officiel! 
 
 En dépit de son talent indéniable, [[Alfred Sisley]] a connu des difficultés financières tout au long de sa vie, et il n'acquiert la nationalité française qu'en 1897, soit deux ans seulement avant sa mort.
-
-###### Archives questions
-
-Quel artiste, principalement connu pour ses paysages, a peint "Le Pont de [[Moret-sur-Loing]]" en 1893, démontrant son usage caractéristique de la lumière et de la couleur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre impressionniste, connu pour ses représentations de la [[Seine]] et ses paysages fluviaux, a vu sa première exposition personnelle organisée à [[Paris]] en 1876 ? <!-- cm003 remplacée 2026-11-23 -->

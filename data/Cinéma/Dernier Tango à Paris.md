@@ -39,7 +39,3 @@ Quel film, toujours controversé, se déroule dans un appartement parisien et a 
 ###### Description
 
 [[Dernier Tango à Paris]] est un film dramatique réalisé par [[Bernardo Bertolucci]], sorti en 1972. Ce film met en vedette [[Marlon Brando]] et [[Maria Schneider]], qui livrent des performances intenses et controversées dans leurs rôles respectifs. L'œuvre a suscité une forte polémique à sa sortie, notamment en raison de sa représentation explicite de scènes intimes, ce qui a conduit à une interdiction dans plusieurs pays. À sa sortie, il a été en compétition pour le prestigieux Oscar du meilleur réalisateur en 1974, illustrant l'impact culturel et cinématographique de ce film iconique.
-
-###### Archives questions
-
-Quel film franco-italien, souvent associé à la polémique, se déroule dans un appartement parisien et est devenu culte pour sa bande originale signée [[Gato Barbieri]] ? <!-- cm003 remplacée 2026-11-23 -->

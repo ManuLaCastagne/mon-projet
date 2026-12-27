@@ -51,7 +51,3 @@ Elle prend naissance dans l'[[Atlas (montagnes)|Atlas]] et serpente à travers d
 Un fait étonnant concernant le Draa est que, bien qu'il soit le fleuve le plus long du Maroc, depuis les années 1970 et la construction du barrage d'[[Ouarzazate]], il ne parvient pas toujours à atteindre sa fin naturelle dans l'océan Atlantique.
 
 La vallée du Draa abrite également des ksour et des kasbahs datant de plusieurs siècles, certains remontant au XVIe siècle, reflétant la riche histoire de la région marocaine.
-
-###### Archives questions
-
-Quelle rivière a donné son nom à l'ancienne province du sud-est du [[Maroc]], renommée en 2003 lors de la création de la région [[Drâa-Tafilalet]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

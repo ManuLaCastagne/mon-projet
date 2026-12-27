@@ -44,11 +44,3 @@ Cette peinture est célèbre pour sa représentation allégorique du renouveau d
 Un fait étonnant est que certaines études suggèrent que [[Le Printemps]] est l'un des premiers tableaux de l'histoire de l'art à faire référence à l'humanisme renaissant par sa complexité symbolique et sa célébration de la nature, ce qui remet en question la primauté souvent attribuée à d'autres œuvres de la même époque. 
 
 Conservé à la [[Galerie des Offices]] à Florence, ce chef-d'œuvre mesure 203 cm de haut et 314 cm de large, soulignant l'ampleur et la richesse de la scène représentée.
-
-###### Archives questions
-
-Quelle création artistique d'[[Edouard Manet]], représentant la renouveau de la nature, a été réalisée avant sa mort et est actuellement exposée au [[J. Paul Getty Museum]] de [[Los Angeles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre d'[[Edouard Manet]], créé en 1881, représente la saison où la nature renaît et a été exposé au Salon de [[Paris]] de la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau d'[[Edouard Manet]] symbolisant la beauté du renouveau printanier a été vendu pour plus de 65 millions de dollars lors d'une vente aux enchères en 2014 ? <!-- cm003 remplacée 2026-11-23 -->

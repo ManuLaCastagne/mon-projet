@@ -46,9 +46,3 @@ Quel acteur a cofondé le duo musical comique [[Tenacious D]] avec [[Kyle Gass]]
 ###### Description
 
 [[Jack Black]] est un acteur et musicien américain reconnu pour son énergie comique et son charme décalé. Il s'est fait connaître du grand public grâce à son rôle dans le film culte [[High Fidelity]] sorti en 2000, où il incarnait un employé de magasin de disques passionné de musique. En 2003, il s'illustre dans [[School of Rock]], un film où il interprète un musicien désinvolte qui se fait passer pour un enseignant, rôle qui lui vaut une nomination aux [[Golden Globe Awards]]. [[Jack Black]] est également la voix du personnage principal dans la série de films d'animation [[Kung Fu Panda]], dont le premier volet est sorti en 2008.
-
-###### Archives questions
-
-Quel acteur, né en 1969, a prêté sa voix au personnage de [[Po]] dans le film d'animation [[Kung Fu Panda]] sorti en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a interprété [[Dewey Finn]], un professeur de musique excentrique et charismatique, dans le film culte [[School of Rock]] sorti en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,11 +44,3 @@ Quel acteur incarne Ellis Boyd « Red » Redding, narrateur des ''[[Les Évadés
 ###### Description
 
 [[Morgan Freeman]] est un acteur américain renommé, connu pour sa voix distinctive et son talent d'interprétation, qui a vu sa carrière décoller avec son rôle dans le film acclamé par la critique, [[Miss Daisy et son chauffeur]], sorti en 1989. Né en 1937, Freeman a également incarné le personnage bienveillant du directeur de prison, [[Ellis "Red" Redding]], dans le classique indémodable [[Les Évadés]] de 1994. En 2005, il a ajouté une nouvelle dimension à son illustre carrière en interprétant Dieu dans la comédie [[Bruce tout-puissant]], aux côtés de [[Jim Carrey]]. Par ailleurs, Freeman a reçu l'[[Oscar du Meilleur Acteur dans un Second Rôle]] pour son rôle dans le film [[Million Dollar Baby]] réalisé par [[Clint Eastwood]], sorti en 2004.
-
-###### Archives questions
-
-Quel acteur américain, célèbre pour sa voix distincte, a obtenu son premier grand rôle au cinéma dans le film [[Street Smart]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a reçu un [[Academy Award]] pour son rôle dans le film [[Million Dollar Baby]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné le personnage de [[Red]] dans le film culte [[Les Évadés]] en 1994 ? <!-- cm003 remplacée 2026-11-23 -->

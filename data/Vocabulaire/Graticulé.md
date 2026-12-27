@@ -17,8 +17,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
-
 ![Image de Graticulé](https://upload.wikimedia.org/wikipedia/commons/2/27/PSO-1_reticle_Romanian_2.JPG)
 
 ###### Questions
@@ -34,7 +32,3 @@ Une des utilisations historiques célèbres du procédé graticulé est attribu�
 Dans le domaine de la cartographie, les cartes graticulées permettent de repérer des emplacements spécifiques en les divisant en quadrants facilement identifiables, une technique qui remonte à des innovateurs tels que [[Gérard Mercator]]. 
 
 Dans le monde contemporain, le graticulage est aussi utilisé dans les arts graphiques et le design numérique pour faciliter le processus de mise en page et de composition.
-
-###### Archives questions
-
-Quel adjectif emploie-t-on en [[architecture]] et en [[géométrie]] pour décrire un système de lignes réglées servant à diviser un espace en sections égales ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

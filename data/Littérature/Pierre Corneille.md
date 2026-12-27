@@ -51,11 +51,3 @@ Il est particulièrement célèbre pour ses tragédies, dont [[Le Cid]], qui a �
 Un fait étonnant sur [[Pierre Corneille]] est qu'il est parfois surnommé le "quadragénaire débutant" parce qu'il a écrit l'une de ses pièces majeures, [[Polyeucte]], à l'âge de 40 ans, en 1643, ce qui était relativement tard pour l'époque. 
 
 Bien qu'il ait d'abord étudié le droit et exercé comme avocat, c'est en tant qu'auteur dramatique qu'il a laissé une empreinte indélébile sur la littérature française, rivalisant avec l'œuvre de son contemporain [[Jean Racine]].
-
-###### Archives questions
-
-Quel dramaturge français, auteur du célèbre [[Le Cid]] en 1637, est également connu pour avoir contribué à la popularisation du théâtre classique en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète et dramaturge normand, né à [[Rouen]] en 1606, est considéré comme l'un des précurseurs de la tragédie classique en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain appartenant à la période du [[Grand Siècle]] a été élu membre de l'[[Académie française]] en 1647 pour sa maîtrise de la langue française ? <!-- cm003 remplacée 2026-11-23 -->

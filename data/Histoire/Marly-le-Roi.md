@@ -37,11 +37,3 @@ Ce château était un lieu de villégiature privé apprécié du Roi Soleil, qui
 Un fait étonnant et peu connu est que le parc de Marly abritait une des premières "machines élévatrices" - la Machine de Marly, construite en 1684, qui était considérée à l'époque comme une merveille technologique, capable de pomper l'eau de la [[Seine]] pour la redistribuer aux jardins et fontaines du château. 
 
 Bien que le château d'origine ait été détruit à la [[Révolution française|Révolution Française]], son parc ainsi que quelques pavillons subsistent et forment aujourd'hui le domaine national de [[Marly-le-Roi]], classé monument historique.
-
-###### Archives questions
-
-Dans quelle ville [[Louis XIV]] a-t-il construit un somptueux [[pavillon de chasse]] en [[1683]] qui est devenu un lieu de résidence privilégié pendant son règne ? <!-- cm003 archivée 2026-11-23 -->
-
-Où se trouve le célèbre [[machine hydraulique]] installée en [[1684]] pour alimenter en eau les fontaines de [[Versailles]] depuis la ville proche ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle commune française est mort l'écrivain américain [[James Baldwin]] en [[1987]] ? <!-- cm003 archivée 2026-11-23 -->

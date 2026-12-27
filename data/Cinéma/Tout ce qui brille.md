@@ -41,11 +41,3 @@ Quel film vaut à [[Leïla Bekhti]] le [[César du meilleur espoir féminin]] lo
 ###### Description
 
 Le film [[Tout ce qui brille]] est une comédie dramatique française sortie en 2010, réalisée par [[Géraldine Nakache]] et [[Hervé Mimran]]. [[Géraldine Nakache]] y joue également le rôle de [[Ely]], aux côtés de [[Leïla Bekhti]], qui incarne sa meilleure amie [[Lila]]. L'histoire explore les aspirations de ces jeunes femmes originaires de [[Puteaux]] et leur désir de s'intégrer dans le milieu bourgeois parisien, tout en abordant des thèmes tels que l'amitié, l'identité et les classes sociales. Le film a connu un succès commercial et a remporté le [[César du meilleur premier film]] en 2011, soulignant ainsi le talent émergent de ses créateurs et acteurs.
-
-###### Archives questions
-
-Quel film a valu à [[Leïla Bekhti]] le [[César du meilleur espoir féminin]] lors de la 36e cérémonie des [[Césars]] en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Géraldine Nakache]] et [[Hervé Mimran]] en 2010 raconte l'histoire de deux amies vivant une folle expérience dans le monde parisien brillant et plein de paillettes ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long métrage, sorti en 2010, une grande partie de l'intrigue se déroule-t-elle dans le quartier élégant de [[Neuilly-sur-Seine]] autour des thèmes de l'amitié et de l'aspiration sociale ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

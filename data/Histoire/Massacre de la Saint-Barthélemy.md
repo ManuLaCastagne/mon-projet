@@ -39,9 +39,3 @@ Quelle tuerie de protestants suivit de quelques jours le mariage de [[Marguerite
 Le [[Massacre de la Saint-Barthélemy]] s'est déroulé dans la nuit du 23 au 24 août [[1572]], à Paris, et a vu des milliers de protestants huguenots assassinés par des catholiques. Cet événement tragique est survenu peu après le mariage de [[Marguerite de Valois]] et du roi protestant [[Henri de Navarre]], qui devait apaiser les tensions religieuses dans le royaume de France. 
 
 Un fait étonnant est que [[Charles IX]], roi de France à cette époque, aurait été convaincu par sa mère, [[Catherine de Médicis]], que les huguenots complotaient contre lui, ce qui l'aurait poussé à approuver les violences. Curieusement, ce massacre s'est prolongé bien au-delà de Paris, touchant d'autres villes françaises pendant plusieurs semaines, faisant de cet événement l'un des épisodes les plus sanglants de l'histoire des guerres de religion en France.
-
-###### Archives questions
-
-Quel acte violent, orchestré sous le règne du roi [[Charles IX]] et influencé par sa mère [[Catherine de Médicis]], a marqué l'histoire de France en [[1572]] par le massacre de nombreux [[Huguenots]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre massacre, survenu lors du mariage royal entre [[Marguerite de Valois]] et [[Henri de Navarre]], a eu un impact durable sur les relations entre [[Catholiques]] et [[Protestants]] en France ? <!-- cm003 remplacée 2026-11-23 -->

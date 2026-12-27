@@ -48,9 +48,3 @@ La ville de [[Mogadiscio]], la capitale, est l'un des ports les plus anciens de 
 Fait marquant, la Somalie détient le record du pays avec la ligne côtière la plus longue d'Afrique continentale, s'étendant sur environ 3 333 kilomètres. 
 
 Une particularité peu connue est que le [[Mont Shimbiris]], culminant à 2 416 mètres, est le point le plus élevé du pays, entouré de paysages souvent désertiques.
-
-###### Archives questions
-
-Quelle nation possède le plus long littoral de tous les pays d'[[Afrique]] avec environ 3 333 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays d'[[Afrique]] a adopté l'[[écriture osmanya]], conçue en 1920, pour transcrire sa langue officielle bien qu'il soit maintenant majoritairement écrit en alphabet latin ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,9 +42,3 @@ Le [[Sahara]] est le plus grand désert chaud du monde, avec une superficie de p
 On n'y trouve pas que des dunes (les ergs) : la plus grande partie est faite de plateaux rocheux et de plaines caillouteuses (les regs), et de massifs montagneux comme le [[Hoggar]], le [[Tassili n'Ajjer]] ou le [[Tibesti]], qui culmine à l'[[Emi Koussi]].
 
 Les peintures rupestres du [[Tassili n'Ajjer]] montrent qu'il était autrefois verdoyant. Il est parcouru depuis des siècles par les nomades, dont les [[Touaregs]], et par les caravanes reliant l'Afrique du Nord à l'Afrique subsaharienne.
-
-###### Archives questions
-
-Quel est le plus grand désert chaud du monde, qui couvre une grande partie de l'Afrique du Nord ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel désert africain, traversé autrefois par les caravanes des [[Touaregs]], s'étend de l'Atlantique à la [[mer Rouge]] ? <!-- cm003 remplacée 2026-11-23 -->

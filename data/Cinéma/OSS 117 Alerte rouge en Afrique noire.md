@@ -33,9 +33,3 @@ Dans quelle comédie d'espionnage de [[Nicolas Bedos]] l'agent secret vient-il, 
 [[OSS 117 Alerte rouge en Afrique noire]] est un film français réalisé par [[Nicolas Bedos]], sorti en [[2021]]. Le film met en scène [[Jean Dujardin]] dans le rôle de l'agent [[OSS 117]], un personnage tiré d'une série de romans d'espionnage, créé par l'écrivain [[Jean Bruce]]. 
 
 Le lieu de naissance de [[Jean Dujardin]] est [[Rueil-Malmaison]], une ville située dans les [[Hauts-de-Seine]] en [[France]].
-
-###### Archives questions
-
-Quel film de [[2021]] fait suite aux événements de la comédie d'espionnage [[OSS 117 : Rio ne répond plus]] sortie en [[2009]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film le réalisateur [[Nicolas Bedos]] met-il en scène une parodie des films d'espionnage prenant place dans les [[années 1980]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,9 +34,3 @@ Il est principalement retrouvé dans les régions arctiques et subarctiques, où
 Le béluga, grâce à sa capacité à "chanter" en émettant divers sons, est symboliquement associé à la communication et est fréquemment utilisé dans les aquariums pour des spectacles. 
 
 Fait étonnant : le [[Béluga]] ne possède pas d'aileron dorsal, ce qui lui permet de nager aisément sous la glace — une caractéristique qui pourrait être une question de quiz intéressante.
-
-###### Archives questions
-
-Quel mammifère marin, connu pour sa tête bombée et sa couleur distinctive, a inspiré une scène mémorable du film d'animation [[Le Monde de Nemo]] sorti en [[2003]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel cétacé à la peau blanche, observé dans le [[Fleuve Saint-Laurent]] au [[Canada]], a été l'objet d'études intensives par les scientifiques en [[1970]] pour comprendre mieux la communication animale ? <!-- cm003 archivée 2026-11-23 -->

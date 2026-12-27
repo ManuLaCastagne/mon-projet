@@ -48,9 +48,3 @@ Le département des [[Ardennes]], situé dans la région [[Grand Est]] en France
 Un fait étonnant est que les Ardennes abritent l'une des plus anciennes fortifications de France, le [[Château de Sedan]], considéré comme le plus grand château fort d'Europe avec ses 35 000 m² de surface, dont la construction initiale remonte au [[XIVe siècle]].
 
 Enfin, le célèbre poète [[Arthur Rimbaud]], né en 1854, a passé une grande partie de son enfance à [[Charleville-Mézières]], ce qui inspire encore aujourd'hui de nombreux passionnés de littérature.
-
-###### Archives questions
-
-Dans quel département français se trouve le célèbre massif forestier de la [[Forêt des Ardennes]], connu pour avoir été le théâtre d'importants combats pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département français est traversé par la [[Meuse]], un important fleuve européen qui prend sa source en France et se jette dans la [[Mer du Nord]] aux [[Pays-Bas]] ? <!-- cm003 remplacée 2026-11-23 -->

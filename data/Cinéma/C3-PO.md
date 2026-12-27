@@ -45,7 +45,3 @@ Interprété par l'acteur [[Anthony Daniels]], [[C-3PO]] est connu pour sa maît
 Ce personnage doré est souvent accompagné de son fidèle acolyte, le droïde astromécano [[R2-D2]], formant un duo comique et attachant dans les nombreux films de la saga. 
 
 [[C-3PO]] joue un rôle central dans les événements galactiques, notamment lorsqu'il aide la [[Rébellion]] à traduire le langage de l'[[Ewok]] dans "Star Wars: Episode VI - Return of the Jedi", sorti en 1983.
-
-###### Archives questions
-
-Quel personnage a été doublé par [[Anthony Daniels]] dans tous les films [[Star Wars]] depuis le premier opus en 1977 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Fait étonnant : bien qu'il ait été critiqué pour son absence lors de la déf
 Avant la chute de l'Empire, [[Napoléon Bonaparte]] avait nommé [[Grouchy]] maréchal d'Empire le 15 avril [[1815]], soit seulement deux mois avant la bataille de Waterloo.
 
 Après la défaite, il réussit à s'échapper en exil aux [[États-Unis]], où il vécut quelques années avant de retourner en France.
-
-###### Archives questions
-
-Quel général commandait l'aile droite de l'armée française lors de la bataille de [[Ligny]] le 16 juin [[1815]] ? <!-- cm003 archivée 2026-11-23 -->

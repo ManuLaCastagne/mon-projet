@@ -37,9 +37,3 @@ Quel chant, adopté par le rugby écossais en 1990, est repris par la fédérati
 [[Flower of Scotland]] est un chant patriotique écossais utilisé comme hymne national officieux lors d'événements sportifs, notamment par les équipes de rugby et de football écossaises. Composé par [[Roy Williamson]] du groupe folk [[The Corries]] en [[1967]], il évoque la victoire des Écossais, menés par [[Robert the Bruce]], à la bataille de Bannockburn en [[1314]] contre les Anglais.
 
 Un fait étonnant à propos de ce chant est qu'il a été interprété pour la première fois devant un large public lors d'un événement sportif à [[Murrayfield]], le stade de rugby emblématique d'[[Édimbourg]], en [[1990]]. [[Flower of Scotland]] a été officiellement adopté par l'équipe nationale écossaise de rugby à XV en [[1990]], marquant une nouvelle ère de ferveur nationale dans les compétitions internationales.
-
-###### Archives questions
-
-Quel chant patriotique a été interprété par le public lors des compétitions internationales sportives impliquant l'équipe nationale de football d'[[Écosse]] après l'interprétation de [[God Save the Queen]] en [[1993]] qui avait provoqué une controverse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson symbolique écossaise est devenue l'hymne officiel de l'Équipe d'[[Écosse]] lors des [[Jeux du Commonwealth]] à partir de [[2010]] ? <!-- cm003 archivée 2026-11-23 -->

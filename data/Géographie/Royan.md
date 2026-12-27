@@ -46,11 +46,3 @@ Ravagée durant la [[Seconde Guerre mondiale]], elle a été reconstruite dans u
 Un fait étonnant est que l’église [[Notre-Dame de Royan]], avec son architecture audacieuse en béton, est considérée comme un chef-d'œuvre du XXe siècle et a été inaugurée en 1958. 
 
 Curieusement, [[Royan]] détient également le record du nombre de jours d’ensoleillement sur la côte atlantique française, rivalisant avec des villes du [[Sud de la France]], ce qui en fait une destination prisée pour le tourisme balnéaire.
-
-###### Archives questions
-
-Dans quelle station balnéaire de la région [[Nouvelle-Aquitaine]] se trouve le célèbre [[Front de Mer]], un boulevard emblématique reconstruit dans les années 1950 et classé au patrimoine du [[XXe siècle]] en 2010 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel port du [[golfe de Gascogne]] est connu pour son phare historique, le [[Phare de Cordouan]], situé à l'embouchure de l'estuaire de la [[Gironde]], qui a été inscrit au [[patrimoine mondial de l'UNESCO]] en 2021 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville de [[Charente-Maritime]], en partie détruite lors des bombardements en 1945, est un exemple notable de l'architecture moderne et a été intégralement reconstruite après la [[Seconde Guerre mondiale]] selon les plans de l'architecte [[Claude Ferret]] ? <!-- cm003 remplacée 2026-11-23 -->

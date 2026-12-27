@@ -46,11 +46,3 @@ Il traverse des régions variées, depuis les reliefs de l'[[Atlas (montagnes)|A
 Fait étonnant, le bassin versant du Oued Moulouya couvre une superficie d'environ 74 000 kilomètres carrés, ce qui en fait l'un des plus grands bassins fluviaux du Maroc.
 
 En 1998, le bassin du Oued Moulouya a été la scène d'une inondation particulièrement dévastatrice, marquant l'histoire régionale et contribuant au développement de nouvelles stratégies de gestion des ressources hydriques.
-
-###### Archives questions
-
-Quel cours d'eau notable, long de 520 km, est à l'origine de la création de la [[Réserve naturelle de la Moulouya]] en 2006, reconnue pour sa biodiversité unique au [[Maroc]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel fleuve se jette le [[Basin Endoréique de Haouara]] dans la région du [[Rif]] au [[Maroc]] après avoir parcouru une distance de 520 km ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel fleuve a eu lieu une importante construction de barrages dans les décennies suivant l'indépendance du [[Maroc]], dont le barrage [[Mohammed V]] inauguré en 1967 pour favoriser l'irrigation et l'approvisionnement en eau ? <!-- cm003 remplacée 2026-11-23 -->

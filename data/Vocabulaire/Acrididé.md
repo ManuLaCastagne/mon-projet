@@ -30,11 +30,3 @@ Quelle famille d'orthoptères se reconnaît à ses antennes courtes et à son or
 ###### Description
 
 Le terme "acrididé" désigne un insecte appartenant à la famille des Acrididae, une large famille qui inclut les criquets. Essentiellement herbivores, les acrididés sont connus pour leur capacité à se déplacer en grands essaims, ce qui peut entraîner des dégâts considérables aux cultures agricoles. Un exemple célèbre d'un criquet acrididé est le [[Criquet pèlerin]], souvent mentionné dans les études agronomiques pour son impact socio-économique dans certaines régions du monde. Par ailleurs, les recherches menées par [[Charles Valentine Riley]], un entomologiste renommé du [[XIXe siècle]], ont apporté de précieuses connaissances sur le comportement et le cycle de vie des acrididés, contribuant ainsi à la mise en place de stratégies de gestion plus efficaces.
-
-###### Archives questions
-
-Comment appelle-t-on la famille d'[[orthoptères]] qui inclut de nombreuses espèces connues pour leurs [[chants]] produits par [[stridulation]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le terme scientifique utilisé pour désigner le groupe [[d'insectes]] auquel appartiennent les [[sauterelles]] et autres [[criquets]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel ordre d'[[insectes]] appartient généralement la majorité des [[criquets]] rencontrés dans les [[prairies]] et les [[plaines]] ? <!-- cm003 remplacée 2026-11-23 -->

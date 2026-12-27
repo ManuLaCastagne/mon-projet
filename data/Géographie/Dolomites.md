@@ -49,11 +49,3 @@ Elles doivent leur nom au géologue français [[Déodat de Dolomieu]], qui fut l
 Designées comme site du patrimoine mondial par l'[[UNESCO]] en 2009, les Dolomites se distinguent par leurs imposantes formations rocheuses, telles que les [[Tre Cime di Lavaredo]], qui atteignent une hauteur impressionnante de 2 999 mètres.
 
 Un fait étonnant, peu connu, est que le sommet dénommé [[Marmolada]] est surnommé le "Reine des Dolomites" et culmine à 3 343 mètres, abritant le seul glacier de ces montagnes, une caractéristique rare dans les Alpes italiennes.
-
-###### Archives questions
-
-Quelle chaîne de montagnes, classée au [[Patrimoine Mondial de l'UNESCO]] en 2009, s'étend principalement dans la région nord-est de l'[[Italie]], notamment dans le [[Trentin-Haut-Adige]] et la [[Vénétie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel massif montagneux italien, reconnu pour ses formations géologiques uniques, les [[Géologues]] ont-ils identifié des traces de récif corallien vieux de 280 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région montagneuse a eu lieu la Première Guerre mondiale, particulièrement marquée entre 1915 et 1917, où des soldats ont combattu dans des conditions extrêmes ? <!-- cm003 archivée 2026-11-23 -->

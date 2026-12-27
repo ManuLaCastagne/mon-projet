@@ -8,7 +8,3 @@ revue_claude: 2026-12-14
 ###### Questions 
 
 Quel fromage de chèvre cylindrique, gris-bleuté, est traversé d'une paille de seigle qui le consolide ?
-
-###### Archives questions
-
-Quel [[fromage]] de [[Touraine]] au lait de chèvre de forme cylindrique et de couleur gris-bleuté, est traversé d'une paille qui sert à le consolider ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ La [[troposphère]] est la couche la plus basse de l'atmosphère terrestre et s'
 Au cœur de cette couche, l'endroit où la contamination aérienne est souvent la plus perceptible est [[Mexico]], une ville réputée de par le monde pour ses niveaux élevés de pollution atmosphérique.
 
 Un fait peu connu est que la troposphère est la plus dense des couches atmosphériques, contenant environ 75% de la masse totale de l'atmosphère terrestre, une donnée particulièrement intrigante pour comprendre les mécanismes climatiques.
-
-###### Archives questions
-
-Quelle couche de l'atmosphère terrestre a été observée pour la première fois en [[1902]] et est connue pour sa diminution de température avec l'altitude ? <!-- cm003 archivée 2026-11-23 -->

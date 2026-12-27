@@ -43,9 +43,3 @@ Le [[110 mètres haies]] est une discipline phare de l'athlétisme international
 Un fait étonnant est que ce record a été établi à [[Bruxelles]], ce qui en fait l'un des records les plus marquants de l'histoire sur cette distance. 
 
 Traditionnellement, cette course est courue uniquement par les hommes dans les compétitions, alors que l'équivalent féminin est le [[100 mètres haies]].
-
-###### Archives questions
-
-Quelle est l'épreuve sportive où [[Harrison Dillard]] a remporté sa première médaille d'or aux [[Jeux Olympiques de Londres 1948]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel événement d'athlétisme [[Renaldo Nehemiah]] a-t-il établi un record du monde en 1981 avant de poursuivre une carrière dans le [[football américain]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Après avoir participé à la colonisation des Amériques, il renonça à ses po
 Fait étonnant, peu connu : [[Bartolomé de las Casas]] est souvent considéré comme l'auteur de la proposition d'abolir l'esclavage des autochtones en 1515, mais paradoxalement, il suggéra brièvement d'introduire des esclaves africains pour remplacer la main-d'œuvre indigène, une idée qu'il renia plus tard avec ferveur. 
 
 Il passa une grande partie de sa vie à écrire et à plaider auprès de la Couronne espagnole, et son œuvre la plus célèbre, la "Brevísima relación de la destrucción de las Indias" publiée en 1552, dénonçait avec virulence les atrocités commises sur les peuples autochtones.
-
-###### Archives questions
-
-Quel défenseur des droits des [[Amérindiens]] a renoncé à ses propriétés en [[1509]] pour devenir prêtre et promouvoir un traitement plus humain des autochtones dans le [[Nouveau Monde]] ? <!-- cm003 archivée 2026-11-23 -->

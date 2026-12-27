@@ -51,11 +51,3 @@ Inaugurée en 1824, elle est devenue un symbole de la [[Côte d'Azur]], attirant
 Fait intéressant : avant la promenade, cette zone était simplement une plage sauvage, et son aménagement a été financé par des hivernants anglais, d'où son nom. 
 
 En 1972, la Promenade des Anglais a été agrandie pour accueillir une piste cyclable, marquant une des premières initiatives en faveur de la mobilité douce en France.
-
-###### Archives questions
-
-Quelle célèbre avenue de [[Nice]], achevée en 1824, longe le bord de mer et est un symbole emblématique de la ville ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle destination touristique emblématique a été nommée d'après les visiteurs étrangers et a été la scène d'attentats tragiques le [[14 juillet 2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu emblématique du [[sud de la France]] a été conçu pour les riches aristocrates britanniques en 1820 pour profiter du climat méditerranéen ? <!-- cm003 remplacée 2026-11-23 -->

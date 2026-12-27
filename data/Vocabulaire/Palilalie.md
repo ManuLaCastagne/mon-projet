@@ -34,7 +34,3 @@ Ce trouble est souvent associé à des conditions neurologiques comme la maladie
 Un exemple célèbre de la palilalie peut être trouvé dans l'œuvre de [[Samuel Beckett]], notamment dans sa pièce "En attendant Godot" où les personnages répètent parfois des mots et des phrases, reflétant leur état mental instable. 
 
 Des recherches menées par des institutions telles que l'[[Institut du Cerveau - Paris]] continuent de contribuer à notre compréhension des mécanismes sous-jacents à ce type de trouble du langage.
-
-###### Archives questions
-
-Quel est le terme médical utilisé pour décrire la répétition involontaire de syllabes ou de mots que l'on retrouve dans certains troubles neurologiques ? <!-- cm003 archivée 2026-11-23 -->

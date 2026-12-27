@@ -37,9 +37,3 @@ Quelle réplique de [[Jack Dawson]] [[James Cameron]] reprend-il en recevant l'O
 ###### Description
 
 La célèbre réplique "I'm the king of the world" provient du film [[Titanic]], réalisé par [[James Cameron]]. Sorti en 1997, ce film épique a pour acteurs principaux [[Leonardo DiCaprio]] et [[Kate Winslet]], incarnant les personnages de [[Jack Dawson]] et [[Rose DeWitt Bukater]]. La scène emblématique se déroule à l'avant du bateau, où [[Jack Dawson]] s'exclame cette phrase en ouvrant les bras, symbolisant son sentiment de liberté et de triomphe. [[Titanic]] a remporté 11 Oscars en 1998, faisant de lui un film incontournable dans l'histoire du cinéma.
-
-###### Archives questions
-
-Quelle phrase emblématique est prononcée dans une scène mémorable sur le [[RMS Titanic]] dans le film qui a remporté l'[[Oscar du meilleur film]] lors de la [[70e cérémonie des Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle phrase immortelle, souvent parodiée, est attribuée au personnage de [[Jack Dawson]] dans le film filmé par [[20th Century Fox]] et [[Paramount Pictures]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -7,7 +7,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Comment appelle-t-on en France un numéro de téléphone gratuit pour l'appelant, utilisé pour l'assistance des entreprises ou de l'État ?
-
-###### Archives questions
-
-Question : [[Utilisée]] pour une assistance proposée par les associations, entreprises ou l'[[Etat]], je donne une info aux usagers par téléphone. <!-- cm072 corriger 2026-12-23 -->

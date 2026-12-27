@@ -28,7 +28,3 @@ Quel nom, venant de la tradition minière du [[Bassin minier]], est attribué à
 ###### Description
 
 Le terme "Galibot" désigne traditionnellement un jeune apprenti mineur travaillant dans les mines de charbon, particulièrement dans le nord de la France et en Belgique. Ces jeunes garçons, souvent issus de familles modestes, tels que ceux décrits dans le roman "Germinal" d'[[Émile Zola]], avaient pour tâche de réaliser des travaux pénibles et peu qualifiés dans les galeries minières. L'utilisation du mot "Galibot" a marqué l'histoire économique et sociale de régions minières comme le [[Nord-Pas-de-Calais]], où l'industrie minière a joué un rôle crucial pendant plusieurs siècles. Le musée de la mine de [[Lewarde]] est aujourd'hui un lieu de mémoire qui permet de découvrir la vie quotidienne de ces jeunes travailleurs, et de comprendre les conditions difficiles dans lesquelles ils évoluaient.
-
-###### Archives questions
-
-Quel mot d'origine [[Picard]], popularisé par le roman "[[Germinal]]" de [[Émile Zola]], désigne un apprenti mineur travaillant au fond des mines ? <!-- cm003 archivée 2026-11-23 -->

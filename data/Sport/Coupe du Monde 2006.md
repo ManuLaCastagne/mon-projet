@@ -37,9 +37,3 @@ Lors de quel tournoi [[Fabio Grosso]] marque-t-il le tir au but décisif qui don
 ###### Description
 
 La [[Coupe du Monde 2006]] s'est déroulée en [[Allemagne]] du 9 juin au 9 juillet, marquant la 18e édition de ce prestigieux tournoi de football. L'équipe d'[[Italie]], dirigée par l'entraîneur [[Marcello Lippi]], a remporté le trophée en battant la [[France]] lors d'une finale épique à [[Berlin]], qui s'est conclue par une séance de tirs au but. Un fait étonnant de cette édition est que le joueur [[Jurgen Klinsmann]], un ancien footballeur allemand, est né dans la ville de [[Göppingen]], mais c'est son rôle en tant que sélectionneur de l'équipe nationale qui attire l'attention, car l'[[Allemagne]] a terminé troisième lors de ce tournoi, dépassant toutes les attentes. Un record peu connu est que cette Coupe du Monde a vu un total de 2 029 tirs au but, un chiffre exceptionnel dans l'histoire du tournoi.
-
-###### Archives questions
-
-Quel événement sportif a vu [[[[Zinédine Zidane]] donner un coup de tête à [[Marco Materazzi]]]] lors de sa dernière apparition en compétition officielle en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quel tournoi officiel [[[[Fabio Grosso]] a-t-il marqué le tir au but]] décisif qui a donné la victoire à l'[[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->

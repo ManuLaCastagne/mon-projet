@@ -43,7 +43,3 @@ Avant de devenir l'une des légendes du [[boxe anglaise]], il a remporté la mé
 Un fait étonnant le concernant est qu'en 1964, à seulement 22 ans, il est devenu le plus jeune boxeur à détrôner un champion en titre pour la ceinture mondiale des poids lourds, battant alors [[Sonny Liston]]. 
 
 Par ailleurs, au-delà de ses exploits sportifs, [[Muhammad Ali]] est reconnu pour son engagement politique et social, notamment pour son refus de servir dans l'armée américaine durant la [[guerre du Vietnam]], ce qui lui a valu une suspension de son titre de champion du monde pendant plusieurs années.
-
-###### Archives questions
-
-Quel sportif a refusé de participer à la [[Guerre du Vietnam]], évoquant ses convictions religieuses, ce qui lui a coûté sa licence de boxeur et son titre mondial en [[1967]] avant de revenir triompher en [[1971]] ? <!-- cm003 remplacée 2026-11-23 -->

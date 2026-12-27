@@ -51,11 +51,3 @@ Considéré comme l'un des pionniers du cubisme, il a collaboré étroitement av
 Un fait étonnant concernant [[Georges Braque]] est qu'il a été le premier artiste vivant à voir l'une de ses œuvres exposée au [[Louvre]], une reconnaissance exceptionnelle pour un artiste de son vivant. 
 
 En 1907, l'œuvre de [[Paul Cézanne]] a profondément influencé Braque lors de la fameuse exposition rétrospective au [[Salon d'Automne]], renforçant son inclinaison vers le cubisme naissant.
-
-###### Archives questions
-
-Quel artiste français, co-fondateur du [[cubisme]] avec [[Pablo Picasso]], a survécu à une blessure grave à la tête pendant la [[Première Guerre mondiale]] en 1915, influençant son travail artistique par la suite ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre peintre a été le premier à avoir une exposition rétrospective de son vivant au [[Louvre]] à Paris, en 1961 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste est passé de la peinture à la sculpture et a travaillé avec [[Pablo Picasso]] pour développer le collage en 1912, une technique essentielle de l'art moderne ? <!-- cm003 remplacée 2026-11-23 -->

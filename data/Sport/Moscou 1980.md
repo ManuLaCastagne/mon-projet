@@ -37,9 +37,3 @@ Dans quelle ville le nageur soviétique [[Vladimir Salnikov]] devient-il, en 198
 ###### Description
 
 Les [[Jeux olympiques]] d'été de 1980 se sont déroulés à [[Moscou]], marquant la première fois que cet événement prestigieux était accueilli dans un pays du bloc de l'Est. Ces jeux ont été fortement impactés par le boycott initié par les [[États-Unis]] pour protester contre l'invasion soviétique de l'Afghanistan en 1979, conduisant à la non-participation de 65 nations. Malgré ces absences, les sportifs présents, notamment de l'[[Union soviétique]] et de pays alliés, ont brillé, avec des performances mémorables comme celle de l'athlète soviétique [[Vladimir Salnikov]], qui fut le premier à nager 1500 mètres en moins de 15 minutes. Le succès de ces jeux à Moscou a illustré les tensions politiques de l'époque, tout en offrant une vitrine aux talents sportifs de l'[[URSS]] et de ses pays amis.
-
-###### Archives questions
-
-Dans quelle ville ont eu lieu les [[Jeux olympiques]] où la discipline du [[100 mètres féminin]] a été dominée par la coureuse [[GDR]] [[Marita Koch]] avec un record du monde en 1980 ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle ville s'est déroulée la célèbre victoire controversée de [[Vladimir Salnikov]], premier nageur à briser la barrière des 15 minutes aux [[1500 mètres nage libre]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->

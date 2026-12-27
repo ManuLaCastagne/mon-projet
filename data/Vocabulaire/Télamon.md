@@ -39,9 +39,3 @@ Selon la légende, [[Télamon]] était un proche compagnon de [[Héraclès]] et 
 Dans une tout autre perspective, le terme "télamon" désigne également en architecture une statue masculine utilisée comme support, similaire à une cariatide, souvent rencontrée dans les œuvres inspirées de l'Antiquité grecque. 
 
 L'utilisation de ces figures sculpturales remonte à l'architecture gréco-romaine et incarne la robustesse et la caractéristique du style monumental de cette époque. Ces deux définitions illustrent à la fois la richesse de la mythologie grecque et son influence durable sur l'art et l'architecture occidentale.
-
-###### Archives questions
-
-Quel est le nom du personnage, compagnon de [[Héraclès]], qui est souvent confondu en sculpture ou en art avec le [[Titan]] soutenant les cieux, qui a donné son nom à un [[baudrier]] en cuir pour fixer l’épée des guerriers achéens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la [[mythologie grecque]] a donné son nom à un baudrier ? <!-- cm003 remplacée 2026-11-23 -->

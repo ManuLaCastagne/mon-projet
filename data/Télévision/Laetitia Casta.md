@@ -51,11 +51,3 @@ En parallèle de sa carrière dans la mode, elle a joué dans plusieurs séries 
 Un fait étonnant à propos de [[Laetitia Casta]] est qu'elle a été choisie comme modèle pour sculpter le buste de [[Marianne]], symbole de la République française, en [[2000]], alors qu'elle n'avait que 22 ans, ce qui en a fait une des plus jeunes femmes à accomplir cet honneur. 
 
 Aujourd'hui, [[Laetitia Casta]] continue de travailler dans le domaine de la mode et de la télévision, tout en étant reconnue pour son engagement dans des causes humanitaires et son rôle dans des œuvres cinématographiques tant populaires qu'indépendantes.
-
-###### Archives questions
-
-Quel mannequin a joué aux côtés de [[Clara Morgane]] dans une campagne pour [[Le Viager]] en [[2003]], un téléfilm diffusé sur [[France 3]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a fait partie du jury du [[Festival de Cannes]] en [[2012]] selon [[Pierre Lescure]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célébrité française a été choisie comme ambassadrice pour représenter le buste de [[Marianne]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->

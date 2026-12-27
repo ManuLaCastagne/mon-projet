@@ -39,7 +39,3 @@ Un fait étonnant concernant l'islam est que c'est la religion ayant connu l'une
 Les enseignements de l'islam sont principalement issus du [[Coran]], livre sacré des musulmans, qui selon la tradition, a été révélé au prophète [[Mahomet]] sur une période de 23 ans, de 610 à 632. 
 
 L'islam est non seulement une religion, mais aussi un système de lois et de coutumes qui influence les cultures et les gouvernements dans de nombreux pays, dont certains se classent parmi les plus peuplés du monde musulman, comme [[Indonésie]] qui en 2010 comptait plus de 200 millions de fidèles musulmans.
-
-###### Archives questions
-
-Quelle est la seule religion à avoir fait l'objet d'une révélation à [[Mahomet]] entre 610 et 632 ap. J.-C. ? <!-- cm003 archivée 2026-11-23 -->

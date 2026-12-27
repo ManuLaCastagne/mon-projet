@@ -50,11 +50,3 @@ Le département doit son nom à la rivière [[Moselle]], qui traverse également
 Un fait étonnant est que la [[Moselle]] possède la plus ancienne centrale thermique à tour solaire du monde, la centrale de [[Thémis]], mise en service en 1983 avant de devenir un centre de recherche sur les énergies renouvelables. 
 
 Avec ses 595 communes, elle est, après la [[Sarthe]], l'un des départements possédant le plus grand nombre de municipalités en France, un détail souvent méconnu mais intéressant pour les passionnés de géographie.
-
-###### Archives questions
-
-Dans quel département français, traversé par la [[ligne Maginot]], se situe la ville de [[Metz]], célèbre pour sa cathédrale gothique datant du XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département, l'exploitation des mines de charbon dans le bassin houiller de [[Lorraine]] a marqué l'industrie du XIXe siècle jusqu'à sa fermeture définitive en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département, nom d'une rivière border avec l'Allemagne, a été réintégré à la France après avoir été annexé par l'Allemagne de 1871 à 1918 à l'issue de la [[guerre franco-prussienne]] ? <!-- cm003 remplacée 2026-11-23 -->

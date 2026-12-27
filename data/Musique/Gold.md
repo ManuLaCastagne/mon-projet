@@ -45,11 +45,3 @@ Le groupe a connu de nombreux changements de formation, mais c'est sous l'impuls
 Un fait notable sur [[Gold]] est qu'ils détiennent le record de l'un des plus longs classements dans le [[Top 50]] pour une chanson française, avec "Capitaine Abandonné", qui est restée dans le classement pendant 36 semaines. 
 
 La chanson "Capitaine Abandonné" a atteint la deuxième place du [[Top 50]] en 1985, confirmant ainsi le statut de Gold comme l'un des groupes incontournables de la décennie en France.
-
-###### Archives questions
-
-En quelle année l'album *[[Gold: Greatest Hits]]* du groupe [[ABBA]] a-t-il été publié pour la première fois ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la chanson publiée par [[Spandau Ballet]] en 1983 qui est souvent associée au terme "Gold" dans la culture pop ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quelle compilation best-of sortie en 2004 par [[Johnny Hallyday]] fait référence le mot "Gold" ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -30,9 +30,3 @@ Quel insecte, également appelé [[grillon-taupier]], est connu pour ses pattes 
 La [[Courtilière]], également connue sous le nom scientifique de *[[Gryllotalpa gryllotalpa]]*, est un insecte appartenant à l'ordre des [[Orthoptera]] et à la famille des [[Gryllotalpidae]]. Elle est principalement présente en [[Europe]], en [[Asie]] et en certaines régions d'[[Afrique]]. Souvent considérée comme nuisible en agriculture en raison des dommages qu'elle inflige aux cultures, elle tient néanmoins un rôle culinaire dans certains pays, notamment en [[Chine]], où elle est consommée grillée.
 
 Un fait étonnant à propos de la Courtilière est qu'elle est capable de creuser des galeries souterraines complexes grâce à ses pattes avant robustes, lui permettant de se déplacer facilement sous terre.
-
-###### Archives questions
-
-Quel animal, appartenant à la famille des [[Gryllotalpidae]], fut la vedette de nombreuses études entomologiques en [[1973]] pour mieux comprendre son impact sur les sols agricoles ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle créature, parfois appelée également « grand laboureur des champs », fait partie d'une enquête scientifique réalisée en [[2002]] pour évaluer sa population dans les zones humides françaises ? <!-- cm003 archivée 2026-11-23 -->

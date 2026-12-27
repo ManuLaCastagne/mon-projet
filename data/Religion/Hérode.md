@@ -41,11 +41,3 @@ Il est notamment connu pour sa rénovation grandiose du [[Temple de Jérusalem]]
 De nombreux récits attribuent à [[Hérode]] le massacre des Innocents, un événement controversé visant à tuer tous les jeunes garçons à [[Bethléem]] pour éliminer le futur [[Jésus]]. 
 
 Fait étonnant, [[Hérode]] était réputé pour ses compétences en diplomatie, lui permettant de maintenir le pouvoir sous trois empereurs différents : [[Jules César]], [[Marc Antoine]], et [[Auguste]].
-
-###### Archives questions
-
-Quel roi de [[Jude]] est connu pour son règne sous le protectorat romain, marqué par des projets architecturaux ambitieux, ayant débuté en 37 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi de [[Jude]] a ordonné le massacre des Innocents, selon l'Évangile selon [[Matthieu]], en l'an 4 av. J.-C. pour éliminer toute menace à son trône ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dirigeant a reconstruit et agrandi le [[Second Temple de Jérusalem]], projet achevé en 20 av. J.-C., pour magnifier sa réputation et gagner la faveur de ses sujets ? <!-- cm003 remplacée 2026-11-23 -->

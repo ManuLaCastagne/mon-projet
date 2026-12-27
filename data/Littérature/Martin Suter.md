@@ -50,7 +50,3 @@ Avant de se consacrer entièrement à l'écriture, Suter a mené une carrière p
 Il a également été chroniqueur pour l'hebdomadaire [[Weltwoche]], où ses articles étaient très appréciés pour leur regard incisif sur la société. 
 
 Fait étonnant : l'un de ses romans, "[[Lila, Lila]]", publié en 2004, a été adapté au cinéma et a remporté le prestigieux prix du film suisse en 2009, une reconnaissance qui illustre à quel point son écriture transcende les médias.
-
-###### Archives questions
-
-Quel romancier a remporté le [[Prix Goncourt des lycéens]] en 2011 pour son œuvre "[[L'Origine]]"? <!-- cm003 remplacée 2026-11-23 -->

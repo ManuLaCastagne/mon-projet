@@ -41,11 +41,3 @@ Le [[Zen]], une branche du bouddhisme qui a pris racine en Chine sous le nom de 
 Un fait étonnant concernant le Zen est sa méthode unique de méditation appelée "satori", qui vise à obtenir un éveil soudain à la nature de l'esprit, faisant du zen une pratique spirituelle aussi mystérieuse qu'intrigante. 
 
 Un record notable est que l'un des plus anciens temples zen, le [[Huangbo Monastery]], en [[Chine]], construit en 853, continue d'être un site de pèlerinage et de pratique pour de nombreux adeptes du Zen à travers le monde.
-
-###### Archives questions
-
-Quel courant du [[bouddhisme]], originaire de [[Chine]] et popularisé au [[Japon]] au VIe siècle, est connu pour sa pratique de la méditation assise appelée [[zazen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle école de pensée a influencé des artistes occidentaux tels que [[John Cage]] et [[Leonard Cohen]], ce dernier ayant passé cinq ans dans un monastère au [[Mont Baldy]] dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mouvement religieux associe intimement la méditation et les arts martiaux, influençant des pratiques comme le [[kendo]] et le [[judo]] depuis le XIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

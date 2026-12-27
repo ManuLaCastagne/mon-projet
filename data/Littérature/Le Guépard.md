@@ -51,7 +51,3 @@ L'histoire se déroule dans la Sicile du XIXe siècle et suit la famille aristoc
 Le livre n'a été publié qu'après la mort de l'auteur et a remporté le prestigieux prix [[Strega]] en 1959, un an seulement après sa parution.
 
 Fait étonnant, [[Le Guépard]] détient un record : il est longtemps resté le seul roman italien à avoir été adapté en film par l'illustre réalisateur italien [[Luchino Visconti]], dont le film est sorti en 1963.
-
-###### Archives questions
-
-Dans quel roman de Tomasi di Lampeduza une fille du prince Salina est amoureuse de son cousin [[Tancrède]] ? <!-- cm003 remplacée 2026-11-23 -->

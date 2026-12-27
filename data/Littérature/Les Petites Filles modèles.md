@@ -48,9 +48,3 @@ Ce livre fait partie de la célèbre collection de la [[Bibliothèque rose]], de
 Les personnages principaux, [[Camille]] et [[Madeleine de Fleurville]], ont été inspirés par les propres petites-filles de l'autrice, ce qui apporte une touche personnelle que peu de lecteurs connaissent. 
 
 Fait intéressant, [[Les Petites Filles modèles]] est souvent présenté comme un modèle de féminité et de bienséance pour des générations, bien que certains critiques l'aient décrit comme étant involontairement porteur d'un sous-texte féministe, un sujet de débat peu abordé dans les cercles littéraires traditionnels.
-
-###### Archives questions
-
-Quel roman, faisant partie de la série [[La Bibliothèque Rose]], donne un aperçu de la vie quotidienne et des valeurs morales inculquées aux jeunes filles au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel livre, faisant suite à [[Les Malheurs de Sophie]], découvre-t-on les personnages d'[[Emilie de Fleurville]] et [[Marguerite de Rosbourg]] ? <!-- cm003 remplacée 2026-11-23 -->

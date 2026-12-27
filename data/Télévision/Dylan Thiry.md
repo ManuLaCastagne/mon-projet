@@ -41,11 +41,3 @@ Quel candidat de télé-réalité luxembourgeois, né à [[Arlon]] en 1994, est 
 Il est également connu pour avoir participé à «[[Les Princes de l'Amour]]» en 2019, où son charisme et son style ont continué de séduire les spectateurs. 
 
 Un fait étonnant à son sujet est qu'il détient le record du candidat ayant été éliminé le plus rapidement dans l'histoire de «Koh-Lanta», car il a été sorti lors du tout premier conseil en 2017. 
-
-###### Archives questions
-
-Dans quelle saison de [[Koh-Lanta]], diffusée en 2017, a participé [[Dylan Thiry]] en devenant célèbre pour ses [[mocassins Gucci]] sur le camp ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel candidat de [[télé-réalité]], ayant participé à [[Les Princes et les Princesses de l'amour]] en 2018, était autrefois mannequin au [[Luxembourg]] sous le nom de [[Dylan Thiry]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel influenceur, ex-participant de [[La Villa des Cœurs Brisés]] en 2019, est connu sous le nom de [[Dylan Thiry]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,11 +50,3 @@ Quel humoriste devient connu dans toute la France à partir de 1978, après un s
 Un fait étonnant à propos de [[Popeck]] est qu'il a commencé sa carrière de manière insolite en remportant le cabaret du Théâtre des Trois Baudets en 1968, un tremplin qui a lancé plusieurs artistes célèbres. 
 
 Bien qu'il soit principalement connu pour son travail d'humoriste, [[Popeck]] a également participé à plusieurs émissions de télévision comme "Le Plus Grand Cabaret du monde" de [[Patrick Sébastien]].
-
-###### Archives questions
-
-Quelle personnalité interprète un personnage culte de la série humoristique "[[Palace]]" diffusée en [[1988]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humoriste a participé à l'émission "[[Rendez-vous en terre inconnue]]" en [[2013]], voyageant au [[Sénégal]] avec [[Frédéric Lopez]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien a joué dans le téléfilm français "[[Monsieur Batignole]]" en [[2002]] réalisé par [[Gérard Jugnot]] ? <!-- cm003 remplacée 2026-11-23 -->

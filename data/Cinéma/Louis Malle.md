@@ -36,7 +36,3 @@ Quel réalisateur remporte le [[Lion d'or]] à la [[Mostra de Venise 1987]] pour
 [[Louis Malle]], né le 30 octobre 1932 à Thumeries, dans le Nord, et mort le 23 novembre 1995 à [[Beverly Hills]], est un réalisateur français issu d'une famille d'industriels du sucre, les Béghin. Assistant de [[Jacques-Yves Cousteau]], il coréalise avec lui « Le Monde du silence », [[Palme d'or]] en 1956 et Oscar du meilleur film documentaire.
 
 Il signe à 25 ans « [[Ascenseur pour l'échafaud]] », avec [[Jeanne Moreau]], puis notamment « Lacombe Lucien » (1974). Il reçoit le Lion d'or à Venise pour « [[Atlantic City]] » (1980) et pour « Au revoir les enfants » (1987), et reçoit trois César en 1988. Il épouse l'actrice Candice Bergen en 1980.
-
-###### Archives questions
-
-Quel réalisateur remporte le Lion d'or à Venise en 1987 avec « Au revoir les enfants », qui se déroule dans un collège catholique sous l'Occupation ? <!-- cm003 remplacée 2026-11-23 -->

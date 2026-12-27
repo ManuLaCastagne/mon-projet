@@ -44,7 +44,3 @@ En bordant l'est de la [[Bretagne]] et en se situant au sud de la [[Normandie]],
 Un fait étonnant sur la [[Sarthe]] est qu’elle abrite le [[château de Ballon]], l’un des plus anciens de France, dont la fondation remonte au IXe siècle. 
 
 La [[Sarthe]] a également la particularité d'avoir accueilli le premier prototype d’autoroute française en 1954, le tronçon [[Saint-Denis-d’Orques]] - [[Le Mans]], marquant le début de l'ère moderne des autoroutes.
-
-###### Archives questions
-
-Dans quel département la rivière [[Sarthe]] prend-elle sa source avant de rejoindre la [[Loire]] à [[Angers]] ? <!-- cm003 remplacée 2026-11-23 -->

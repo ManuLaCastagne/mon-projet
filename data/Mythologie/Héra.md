@@ -37,11 +37,3 @@ Reconnue pour sa jalousie légendaire, elle a souvent persécuté les nombreuses
 Étonnamment, [[Héra]] est également la déesse du mariage, symbole d'union et de fidélité, ce qui constitue un paradoxe avec la nature volage de son époux. 
 
 En l'honneur d'[[Héra]], les anciens Grecs organisèrent tous les quatre ans, dès l'an 776 avant J.-C., des jeux féminins appelés [[Héraia]] à [[Olympie]], les premières compétitions sportives exclusivement féminines.
-
-###### Archives questions
-
-Quelle déesse de l'[[Olympe]] a été nourrie aux orteils par la nymphe [[Amalthea]] selon les recherches archéologiques du [[sanctuaire d'Argos]] découvert en 1897 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'épouse de [[Zeus]] qui aurait lancé des tempêtes sur les [[Argonautes]] selon les récits retrouvés dans un parchemin de l'[[Euphorion de Chalcis]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la déesse qui a pris la forme d'une vache en 1957 selon la bande dessinée [[Asterix et les Goths]] ? <!-- cm003 archivée 2026-11-23 -->

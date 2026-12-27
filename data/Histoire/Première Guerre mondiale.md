@@ -42,7 +42,3 @@ Elle a commencé après l'assassinat de l'archiduc [[François-Ferdinand]] d'[[A
 Un fait étonnant est que la Bataille de [[Verdun]] en [[1916]] fut l'une des plus longues de l'histoire, durant environ 300 jours. 
 
 Au cours de ce conflit, environ 65 millions de soldats de 30 nations ont été mobilisés, faisant de ce conflit l'un des plus vastes et des plus destructeurs du XXe siècle.
-
-###### Archives questions
-
-Durant quel conflit [[Gavrilo Princip]] a-t-il assassiné l'archiduc François-Ferdinand d'[[Autriche]] en [[1914]] ? <!-- cm003 remplacée 2026-11-23 -->

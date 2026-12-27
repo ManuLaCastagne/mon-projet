@@ -34,11 +34,3 @@ Cet oiseau est réputé pour sa capacité exceptionnelle à imiter la voix humai
 Un fait étonnant est que le [[mainate religieux]], sous-espèce connue sous le nom scientifique d'[[Acridotheres tristis]], est considéré comme l'un des [[Oiseaux|oiseaux]] les plus nuisibles au monde et a été classé parmi les 100 pires espèces envahissantes par l'Union internationale pour la conservation de la nature en [[2000]]. 
 
 En captivité, ces oiseaux peuvent vivre jusqu'à 25 ans, offrant ainsi de longues années de compagnie pour ceux qui les adoptent.
-
-###### Archives questions
-
-Quel oiseau est connu pour sa capacité exceptionnelle à imiter la parole humaine, popularisé par l'éthologiste [[Konrad Lorenz]] dans les années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau a joué un rôle dans le film ''[[La Belle Verte]]'' de [[Coline Serreau]] grâce à sa capacité à reproduire des sons humains ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau est souvent confondu avec le [[Mynah religieux]] ou [[Gracula religiosa]] en raison de ses talents d'imitateur vocal ? <!-- cm003 archivée 2026-11-23 -->

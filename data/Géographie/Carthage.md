@@ -50,11 +50,3 @@ Elle s'est illustrée par son rôle central lors des [[guerres puniques]] contre
 Un fait étonnant est que Carthage possédait un port militaire étonnamment avancé pour son époque, le [[Cothon]], qui aurait été capable d'accueillir plus de 200 navires de guerre dans une configuration circulaire unique. 
 
 Après sa destruction, [[Jules César]] avait envisagé sa reconstruction, un projet finalement réalisé par l'empereur [[Auguste]] en 29 avant J.-C., initiant ainsi une nouvelle ère de prospérité dans la région.
-
-###### Archives questions
-
-Quel grand port commercial de l'Antiquité, capitale de l'Empire carthaginois, a été ressuscité sous [[Jules César]] puis [[Auguste]] dans le cadre de la colonisation [[romaine]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle cité phénicienne fondée par [[Elissa Dido]] en [[814 av. J.-C.]] est connue pour avoir été la rivale de [[Rome]] durant les [[guerres puniques]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était le nom de la célèbre ville antique située dans l'actuelle [[Tunisie]] qui fut détruite par les [[Romains]] en [[146 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

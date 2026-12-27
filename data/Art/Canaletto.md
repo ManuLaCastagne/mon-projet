@@ -51,11 +51,3 @@ Il est surtout reconnu pour ses vedute, des représentations détaillées et ré
 Fait étonnant, Canaletto avait l'habitude d'utiliser un dispositif optique appelé "chambre noire" pour aider à la précision de ses perspectives, ce qui lui a permis de réaliser des peintures d'une exactitude remarquable, souvent comparées à des photographies d'époque. 
 
 En 1746, il se rend à [[Londres]] pour satisfaire la demande anglaise, où il peint de nombreuses vues de la ville et des campagnes environnantes, renforçant ainsi sa renommée internationale au-delà de l'Italie.
-
-###### Archives questions
-
-Quel peintre vénitien, connu pour ses paysages urbains caractéristiques appelés "[[vedute]]", a partagé ses compositions à partir des années 1720 en allant jusqu'à s'installer à [[Londres]] en 1746 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, appartenant à l'école vénitienne du [[XVIIIe siècle]], a inspiré des générations de peintres avec son approche novatrice de la perspective, notamment dans le célèbre cycle de tableaux des [[Vedute de Rome]], produit entre 1740 et 1750 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur, maître incontesté des vues détaillées de [[Venise]], a intégré des méthodes scientifiques comme la [[camera obscura]] pour renforcer la précision de ses paysages au cours de sa carrière florissante du début du [[XVIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

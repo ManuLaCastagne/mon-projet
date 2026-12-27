@@ -50,7 +50,3 @@ Né en [[1742]] à [[Rostock]], il s'illustre par sa détermination sur le champ
 Un fait étonnant peu connu est que [[Blücher]], à l'âge avancé de 72 ans, a continué à mener ses troupes avec succès, notamment en volant littéralement au secours de [[Wellington]] à Waterloo, ce qui est remarquable pour cet âge et cette époque. 
 
 Sa carrière a connu plusieurs revirements, notamment en [[1806]] lorsque ses forces sont vaincues à [[Auerstaedt]], mais il reste une figure emblématique de la résilience militaire prussienne.
-
-###### Archives questions
-
-Quel célèbre général prussien, ayant reçu le surnom de "Maréchal [[Vorwärts]]" pour sa ténacité et son agressivité, a joué un rôle décisif lors de la défaite de [[Napoléon Bonaparte]] à la bataille de [[Waterloo]] en [[1815]] ? <!-- cm003 remplacée 2026-11-23 -->

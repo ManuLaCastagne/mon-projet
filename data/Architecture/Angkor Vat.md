@@ -44,11 +44,3 @@ Ce site emblématique fut initialement dédié au dieu hindou [[Vishnou]] avant 
 Un fait étonnant concernant [[Angkor Vat]] est qu'il détient le record du plus grand édifice religieux jamais construit, couvrant une superficie de 162,6 hectares. 
 
 Ce chef-d'œuvre architectural de l'Empire khmer est orné de magnifiques bas-reliefs et constitue aujourd'hui l'une des principales attractions touristiques du monde.
-
-###### Archives questions
-
-Quelle structure architecturale, située dans l'ancienne capitale khmère d'[[Angkor]], est considérée comme le plus grand monument religieux du monde et a été initialement dédiée au dieu [[Vishnou]] avant de devenir un site bouddhiste au XVIe siècle ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel temple, construit au XIIe siècle sous le règne du roi [[Suryavarman II]], est devenu un symbole national du [[Cambodge]] et figure sur son drapeau depuis 1850 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site inscrit au patrimoine mondial de l'[[UNESCO]] en 1992 est célèbre pour ses bas-reliefs détaillés, dont celui de la "Churning of the Ocean of Milk", qui illustre un mythe hindou majeur ? <!-- cm003 archivée 2026-11-23 -->

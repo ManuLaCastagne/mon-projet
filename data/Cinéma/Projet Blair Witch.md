@@ -44,9 +44,3 @@ Cette œuvre de [[Eduardo Sánchez]] et [[Daniel Myrick]] a été réalisée ave
 Fait étonnant, lors de sa commercialisation, de nombreux spectateurs ont cru que les événements du film étaient réels, en raison de la campagne marketing ingénieuse qui alimentait le mystère autour de la disparition des personnages principaux, [[Heather Donahue]], [[Joshua Leonard]] et [[Michael C. Williams]]. 
 
 Non seulement ce film a acquis une renommée mondiale, mais il a aussi donné naissance à une série de films et inspiré d'autres productions qui ont adopté le même style, durablement influençant le genre de l'horreur dans les décennies suivantes.
-
-###### Archives questions
-
-Quel film est souvent considéré comme le pionnier de la technique du [[found footage]] dans le cinéma grand public, suivant trois étudiants en cinéma perdus dans les bois du [[Maryland]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film d'horreur a utilisé des méthodes de marketing viral innovantes à l'époque, notamment un site web fictif pour donner l'impression que l'histoire était vraie, et est sorti en 1999 ? <!-- cm003 archivée 2026-11-23 -->

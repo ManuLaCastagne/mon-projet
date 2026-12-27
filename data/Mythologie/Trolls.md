@@ -37,11 +37,3 @@ D'après la mythologie, ils deviennent effrayants à la tombée de la nuit mais 
 Bien qu'ils soient principalement associées à la Scandinavie, des références aux trolls apparaissent également dans les œuvres de [[J.R.R. Tolkien]], comme dans "Le Hobbit" publié en 1937. 
 
 Fait étonnant : le mot "troll" est utilisé pour désigner une créature dans la saga [[Harry Potter]] de [[J.K. Rowling]], mais savez-vous que la plus ancienne représentation de troll en sculpture remonte à environ 1270, sur un portail de l'église de la ville de [[Norrsunda]] en [[Suède]]?
-
-###### Archives questions
-
-Quel personnage mythologique est utilisé pour symboliser les obstacles dans la chanson "Trolls" de [[DJ Snake]] et [[Tchami]], sortie en 2017 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel être surnaturel, souvent associé aux montagnes et à la nature sauvage, est couramment représenté dans l'art scandinave dès le [[XIXe siècle]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de créatures fabuleuses scandinaves sont mentionnées dans les contes de [[Hans Christian Andersen]] publiés pour la première fois en 1835 ? <!-- cm003 archivée 2026-11-23 -->

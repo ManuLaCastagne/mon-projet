@@ -46,9 +46,3 @@ En 1455, il réussit à achever la fameuse "Bible de Gutenberg", également appe
 Un fait étonnant est que cette même année, en 1455, Gutenberg a perdu une bataille juridique importante contre [[Johann Fust]], son investisseur, ce qui lui a coûté le contrôle de sa propre imprimerie. 
 
 La ville de [[Mayence]] célèbre chaque année, depuis 1968, le "Gutenberg Marathon", un événement sportif international en hommage à son célèbre inventeur.
-
-###### Archives questions
-
-Qui a fabriqué la célèbre [[Bible de 42 lignes]], le premier grand livre imprimé en utilisant des caractères mobiles, aux alentours de [[1455]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel innovateur a été déclaré la '''personnalité la plus influente du deuxième millénaire''' par le magazine [[Time]] en [[1999]], grâce à son impact sur l'impression ? <!-- cm003 archivée 2026-11-23 -->

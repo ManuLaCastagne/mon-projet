@@ -44,9 +44,3 @@ Ce stade est principalement connu comme le domicile de l'équipe nationale de ru
 Fait étonnant, c'est à [[Twickenham]] qu'a eu lieu le premier concert en plein air des [[Rolling Stones]] en [[1969]], un événement majeur qui a attiré des milliers de fans de musique. 
 
 De plus, avec une capacité actuelle d'environ 82 000 places, [[Twickenham]] détient le record du plus grand stade dédié exclusivement au rugby dans le monde, offrant une atmosphère inégalée pour les passionnés de ce sport.
-
-###### Archives questions
-
-Dans quelle ville se trouve le stade où a eu lieu pour la première fois en 1910 un match de [[Coupe anglo-galloise]] de [[rugby à XV]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom du stade ayant accueilli un concert des [[Rolling Stones]] en 2006 dans le cadre de leur tournée [[A Bigger Bang Tour]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ En [[Mutinerie de Potemkine]], il expose ses œuvres au [[Salon d'Automne]], sus
 Un fait étonnant à son sujet est que, bien qu'étant principalement reconnu comme peintre, [[Maurice de Vlaminck]] était également un passionné de cyclisme, au point de devenir champion amateur dans sa jeunesse en 1896, un intérêt qui ne manquait pas de teinter son caractère d'une énergie dynamique.
 
 Il est intéressant de noter que, malgré son immense succès dans le courant fauviste, [[Vlaminck]] a également exploré des styles artistiques plus sombres et expressionnistes après la [[Première Guerre mondiale]], ce qui révèle une diversité de talents souvent méconnue.
-
-###### Archives questions
-
-Dans quel mouvement artistique, co-fondé par [[Maurice de Vlaminck]] en [[Mutinerie de Potemkine]], les artistes ont-ils utilisé des couleurs pures et des formes simplifiées pour provoquer une réaction émotionnelle? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre tableau de [[Maurice de Vlaminck]], peint en 1906, est connu pour son utilisation audacieuse de couleurs primaires et est souvent considéré comme une icône du [[Fauvisme]]? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1908, quel peintre français, connu pour son approche instinctive de la couleur et de la forme, a décidé de se distancier du [[Fauvisme]] pour expérimenter d'autres styles artistiques, y compris un retour à des formes plus réalistes? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

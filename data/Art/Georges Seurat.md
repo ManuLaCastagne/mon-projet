@@ -52,9 +52,3 @@ L'œuvre la plus célèbre de [[Seurat]] est "Un dimanche après-midi à l'Île 
 Un fait étonnant peu connu sur [[Seurat]] est qu'il est décédé très jeune, à l'âge de 31 ans, en 1891, ce qui a laissé nombre de ses travaux inachevés et a conduit à spéculer sur l'évolution possible de son art s'il avait vécu plus longtemps. 
 
 Il a passé les deux dernières années de sa vie à peindre "Le Cirque", une œuvre inachevée qui est aujourd'hui conservée au [[Musée d'Orsay]] à Paris, reflétant sa vision unique du spectacle et du mouvement.
-
-###### Archives questions
-
-Quel pionnier de la [[technique du pointillisme]], célèbre pour sa méticuleuse division des couleurs, a créé un tableau présenté pour la première fois au public lors de la huitième et dernière exposition des [[impressionnistes]] en 1886? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre français, mort en 1891 à l'âge de 31 ans, a influencé des générations d'artistes grâce à ses recherches sur la [[lumière]] et la [[couleur]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Né en [[1620]], il est surtout connu pour avoir comploté contre le cardinal [[
 Fait étonnant, peu connu de Cinq-Mars : il a été capturé grâce à une série de lettres interceptées, signées par son allié le roi [[d'Espagne]], un événement rare où des documents personnels ont directement conduit à une exécution capitale. 
 
 Son exécution a eu lieu à l'âge de 22 ans, et il reste l'une des figures de trahison les plus notoires de l'époque de [[Louis XIII]].
-
-###### Archives questions
-
-Quel nom porte la conspiration qui visait à renverser le cardinal [[Richelieu]] et à laquelle participait le marquis de [[Cinq-Mars]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel marquis, né en [[1620]] et mort en [[1642]], est célèbre pour avoir comploté contre le premier ministre de [[Louis XIII]] ? <!-- cm003 remplacée 2026-11-23 -->

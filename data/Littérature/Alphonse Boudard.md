@@ -51,11 +51,3 @@ Durant sa carrière, il a collaboré avec divers réalisateurs et scénaristes, 
 Fait étonnant : Alphonse Boudard a remporté le prix Renaudot en 1977 pour son roman "Les Combattants du Petit Bonheur", bien que son écriture ait souvent été décriée pour son langage fleuri et argotique. 
 
 Il est décédé le 14 janvier 2000 à [[Nice]], laissant derrière lui une œuvre littéraire marquée par les thèmes de l'amitié, de la marginalité et des tumultes de la vie.
-
-###### Archives questions
-
-Quel écrivain français, connu pour ses récits sur le milieu parisien et la pègre, a remporté le grand prix de littérature policière en 1977 pour son roman "[[Les Combattants du petit bonheur]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a coécrit avec [[Raymond Leblanc]] le scénario du film "[[Le Juge Fayard dit le Shérif]]" réalisé par [[Yves Boisset]] en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier a reçu le prix [[Renaudot]] en 1977 pour son ouvrage "[[La Cerise]]" ? <!-- cm003 remplacée 2026-11-23 -->

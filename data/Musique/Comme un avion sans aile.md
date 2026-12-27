@@ -45,11 +45,3 @@ L'artiste, connu pour son style inclassable mêlant rock, blues, et chanson fran
 Un fait étonnant sur "Comme un avion sans aile" est qu'elle a été évoquée par [[Laurent Voulzy]] dans une interview comme une source d'inspiration pour son morceau "Rockollection", bien que les deux chansons soient stylistiquement différentes. 
 
 Ce titre de [[CharlÉlie Couture]] continue de marquer de nombreuses générations et a été repris par plusieurs artistes lors de différents concerts et émissions spéciales au fil des ans.
-
-###### Archives questions
-
-Quelle chanson de [[Charlélie Couture]], sortie sur l'album [[Poèmes rock]] en 1981, est souvent associée à une métaphore évoquant la liberté et le désespoir ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel titre de 1994 l'artiste [[Charlélie Couture]] exprime-t-il la sensation d'instabilité et de liberté retrouvée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de [[Charlélie Couture]] figure sur la bande originale du film [[Wallace et Gromit : La Malédiction du lapin-garou]] sorti en 2005 ? <!-- cm003 remplacée 2026-11-23 -->

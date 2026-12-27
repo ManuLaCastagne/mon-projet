@@ -36,9 +36,3 @@ Un des [[cerfs]] les plus célèbres est le [[cerf élaphe]], également connu s
 Un fait étonnant sur le [[cerf élaphe]] est qu'en 1891, un spécimen a développé le plus grand bois jamais enregistré mesurant 2,54 mètres de long, un record remarquable pour cette espèce. 
 
 Les bois des cerfs, qui poussent et tombent chaque année, peuvent croître à un rythme exceptionnel, atteignant parfois jusqu'à 2,5 centimètres par jour dans des conditions optimales.
-
-###### Archives questions
-
-Quel animal est célèbre pour arborer un trophée de palmes ou de cors, surtout reconnu lors des grandes chasses royales organisées sous le règne de [[Louis XIV]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal est au centre du récit du poème épique du [[Moyen Âge]] "Le Roman de Renart" écrit entre le XIIe et le XIIIe siècle ? <!-- cm003 archivée 2026-11-23 -->

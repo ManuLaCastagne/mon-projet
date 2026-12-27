@@ -41,11 +41,3 @@ Il est devenu le premier club français à remporter la [[Coupe des clubs champi
 Un fait étonnant sur le club est qu'[[Ed Murphy]], l'une des légendes du [[CSP Limoges]], a marqué 57 points lors d'un seul match en [[Pro A]] en [[1989]], un record qui perdure dans les esprits.
 
 Par ailleurs, le [[CSP Limoges]] a connu un succès continu durant la fin des années 1980 et 1990, obtenant plusieurs titres de champion de France, consolidant ainsi sa place comme un pilier du basket-ball hexagonal.
-
-###### Archives questions
-
-Quelle équipe de [[basket-ball]] est devenue la première à remporter l'[[EuroLeague]] en 1993, devenant ainsi le seul club français à avoir réussi cet exploit ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a été sacré champion lors de la saison 2018-2019, ajoutant ainsi un onzième titre de [[Champion de France]] à son palmarès ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre club français a dominé le [[Championnat de France]] en remportant le plus grand nombre de titres consécutifs entre 1983 et 1989 ? <!-- cm003 remplacée 2026-11-23 -->

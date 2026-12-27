@@ -42,11 +42,3 @@ Elle est présentée par [[Michel Cymes]] et [[Marina Carrère d'Encausse]], dev
 Un fait surprenant est que l'émission a battu un record de longévité puisqu'elle a célébré son 20 000ème épisode en 2014, un jalon impressionnant pour une émission de santé. 
 
 Le succès de [[Le magazine de la santé]] a d'ailleurs donné naissance à des émissions dérivées comme [[Allô Docteurs]], prouvant son impact notable dans le paysage audiovisuel français.
-
-###### Archives questions
-
-En quelle année l'émission [[Le magazine de la santé]] a-t-elle été diffusée pour la première fois sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel magazine télévisé français, diffusé tous les jours de la semaine en début d'après-midi, s'est fait connaître pour ses nombreux sujets sur le bien-être et les innovations médicales ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel programme de [[France Télévisions]] peut-on retrouver régulièrement les médecins [[Marina Carrère d'Encausse]] et [[Michel Cymes]] discutant de sujets de santé publique et répondant aux questions des téléspectateurs ? <!-- cm003 remplacée 2026-11-23 -->

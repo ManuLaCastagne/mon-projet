@@ -34,11 +34,3 @@ Un fait étonnant est que certaines espèces de [[Faucheux]] possèdent un méca
 Les [[Opiliones]] habitent sur Terre depuis plus de 400 millions d'années, bien avant l'apparition des dinosaures, ce qui en fait l'un des plus anciens ordres de la classe des arachnides.
 
 Le record du [[Faucheux]] le plus grand appartient à une espèce trouvée au [[Laos]] en 2012, avec une envergure de pattes atteignant jusqu'à 34 centimètres.
-
-###### Archives questions
-
-Dans quel groupe d'araignées, largement étudié depuis [[1900]], l'espèce la plus commune possède de longues pattes fines et un petit corps, souvent appelé <<[[Faucheux]]>> ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte arachnide, souvent confondu avec les araignées en raison de ses longues pattes, est connu sous le nom scientifique d'[[Opiliones]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel arthropode, généralement trouvé dans des endroits sombres et humides, est fréquemment surnommé le [[faucheur en chambre]] dans les régions rurales françaises ? <!-- cm003 archivée 2026-11-23 -->

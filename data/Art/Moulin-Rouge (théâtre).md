@@ -44,7 +44,3 @@ Connu pour son emblématique moulin à vent rouge qui surplombe le bâtiment, le
 Un fait étonnant est que le Moulin-Rouge a été le site du lancement en 1929 du ballet "Le Bal du Moulin de la Galette", ce qui a renforcé sa réputation internationale comme un haut lieu artistique, même parmi les ballets d'avant-garde de l'époque.
 
 Avec sa façade distincte et son programme artistique varié, le Moulin-Rouge a attiré des artistes et des spectateurs du monde entier, perpétuant son image de symbole intemporel de la vie nocturne parisienne.
-
-###### Archives questions
-
-Quel célèbre cabaret parisien, inauguré en 1889, a inspiré une œuvre éponyme de [[Henri de Toulouse-Lautrec]], offrant une plongée dans la vie nocturne de [[Montmartre]] ? <!-- cm003 remplacée 2026-11-23 -->

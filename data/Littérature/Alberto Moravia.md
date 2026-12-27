@@ -50,11 +50,3 @@ Il a été marqué par une longue bataille contre la tuberculose dans sa jeuness
 En 1952, il a remporté le [[Prix Strega]] pour son roman "Les Indifférents", un des prix littéraires italiens les plus prestigieux. 
 
 Un fait peu connu est qu'il a été candidat au [[Prix Nobel de littérature]] à plusieurs reprises, sans jamais l'obtenir bien qu'il soit considéré comme l'un des plus grands écrivains italiens du XXe siècle.
-
-###### Archives questions
-
-Quel auteur italien célèbre pour son roman [[Le Mépris]], publié en 1954, est également reconnu pour avoir constamment exploré les thèmes de l'aliénation et de la condition humaine dans ses œuvres avec une profondeur psychologique remarquable ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, né en 1907 à [[Rome]], a été célèbrement interdit par le régime fasciste italien en 1935 en raison du contenu explicite et critique de son livre [[Les Indifférents]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du roman à succès [[La Ciociara]], adapté en 1960 en un film récompensé par un [[Oscar]], et reconnu pour son exploration introspective des conséquences de la guerre et de la condition féminine ? <!-- cm003 remplacée 2026-11-23 -->

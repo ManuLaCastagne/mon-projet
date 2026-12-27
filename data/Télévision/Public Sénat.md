@@ -43,11 +43,3 @@ Depuis son inauguration, elle partage son canal avec la chaîne [[LCP - Assembl�
 Un fait étonnant concernant [[Public Sénat]] est qu'elle a été la première chaîne française à retransmettre en direct les séances du [[Sénat]] en intégralité dès son lancement, offrant ainsi une transparence et une accessibilité sans précédent au public. 
 
 En [[2021]], la chaîne a célébré ses [[21]] ans d’existence, consolidant son rôle d'acteur majeur dans le paysage médiatique français dédié à la démocratie et au débat citoyen.
-
-###### Archives questions
-
-Dans quelle chaîne [[télévisée]] a été diffusée l'émission inédite [[C'est votre avenir]] en [[2014]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne a organisé en [[2017]] un débat politique entièrement dédié aux élections [[sénatoriales]], une première en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne a diffusé le documentaire unique « [[Les Sénateurs, le Pouvoir]] » révélant pour la première fois les coulisses de la vie [[parlementaire]] en France en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -52,9 +52,3 @@ Il a commencé sa carrière avec le groupe [[The Yardbirds]] avant de rejoindre 
 Un fait étonnant sur [[Eric Clapton]] est qu'il est le seul musicien à avoir été intronisé trois fois au [[Rock and Roll Hall of Fame]] : en tant que membre des [[Yardbirds]] en 1992, de [[Cream]] en 1993, et pour sa carrière solo en 2000. 
 
 En 1991, il a composé "Tears in Heaven" en hommage à son fils [[Conor Clapton]], tragiquement décédé cette année-là à l'âge de quatre ans.
-
-###### Archives questions
-
-Dans quelle chanson de [Derek and the Dominos], sortie en 1970, [[Eric Clapton]] exprime-t-il ses sentiments pour [[Pattie Boyd]] en utilisant un pseudonyme ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a reçu le surnom de "God" par les fans de [[blues]] et de [[rock]] après une inscription sur un mur du [[métro de Londres]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

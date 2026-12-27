@@ -51,9 +51,3 @@ Son œuvre maîtresse, [[À la recherche du temps perdu]], est constituée de se
 Un fait étonnant est que le dernier tome, "[[Le Temps retrouvé]]", a été publié posthumément en 1927, et l'ensemble de l'œuvre est réputée pour être l’une des plus longues jamais écrites, avec environ 1,5 million de mots. 
 
 [[Marcel Proust]] est également célèbre pour sa chambre recouverte de liège dans laquelle il s’isolait pour écrire, afin d'atténuer le bruit de Paris et de se protéger de la poussière en raison de son asthme.
-
-###### Archives questions
-
-Quel écrivain a participé à un projet de questionnaire de personnalité qui est devenu célèbre sous le nom de "Questionnaire de [[Proust]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier a passé une grande partie de sa vie à écrire une série intitulée "À la recherche du temps [[perdu]]", écrite entre 1909 et 1922, bien que publiée intégralement après sa mort ? <!-- cm003 remplacée 2026-11-23 -->

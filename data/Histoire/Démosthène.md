@@ -46,9 +46,3 @@ Un fait étonnant est que, bien qu'il fût initialement un piètre orateur en ra
 En [[330 av. J.-C.]], il prononça les célèbres [[Philippiques]], qui inspirèrent d'innombrables politiciens et orateurs à travers les siècles. 
 
 Malgré son éloquence, [[Démosthène]] fut accusé de corruption en [[324 av. J.-C.]] et emprisonné avant de se suicider par empoisonnement en [[322 av. J.-C.]], préférant la mort au déshonneur.
-
-###### Archives questions
-
-Dans quelle ville de [[Grèce]] ancienne, [[Démosthène]], célèbre pour ses discours politiques, a-t-il prononcé ses célèbres [[Philippiques]] dirigées contre [[Philippe II de Macédoine]] entre [[351 et 341 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est cet homme politique grec qui, en [[330 av. J.-C.]], a été accusé de détournement de fonds lors du procès des [[Harpalos]], mais a su se défendre avec brio grâce à son talent oratoire exceptionnel ? <!-- cm003 remplacée 2026-11-23 -->

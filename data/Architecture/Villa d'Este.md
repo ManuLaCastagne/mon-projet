@@ -45,11 +45,3 @@ Commandée par le cardinal [[Ippolito II d'Este]], elle est renommée pour ses j
 Ce qui la distingue particulièrement est sa [[Fontaine de l'Orgue]], inaugurée en 1571, qui est l'une des premières fontaines musicales mécaniques au monde.  
 
 L'une des merveilles de ce site est son usage impressionnant de l'eau, exploité grâce à un système gravitationnel complexe qui ne nécessite aucune pompe, un exploit incroyable pour son époque.
-
-###### Archives questions
-
-Quel édifice, construit à partir de 1550 par le cardinal [[Ippolito II d'Este]], est renommé pour sa restauration du style antique et inclut une des premières utilisations du motif de grottes artificielles ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument historique est connu pour son influence sur le design des jardins européens à partir du [[XVIe siècle]], notamment à travers ses jeux d'eau innovants et son architecture paysagère avant-gardiste ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chef-d'œuvre de la Renaissance italienne, inscrit au patrimoine mondial de l'[[UNESCO]] en 2001, est célèbre pour ses jardins et ses fontaines étagées à [[Tivoli]] ? <!-- cm003 remplacée 2026-11-23 -->

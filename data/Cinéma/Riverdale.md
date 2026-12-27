@@ -12,7 +12,3 @@ culture_g_justification: "Série populaire auprès d’un public jeune, mais gé
 ###### Questions
 
 Dans quelle série américaine les héros [[Betty et Archie]] sont-ils des habitués de l'établissement "[[Pop's Chock'lit Shoppe]]" ?
-
-###### Archives questions
-
-Question : Dans quelle série américaine les héros [[Betty et Archie]] sont-ils des habitués de l'établissement "[[Pop's Chock'lit Shoppe]]" ? <!-- cm072 deplacer 2026-12-23 -->

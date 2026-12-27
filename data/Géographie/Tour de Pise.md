@@ -51,11 +51,3 @@ Commencée en 1173, sa construction s'est étalée sur près de deux siècles, s
 Un fait étonnant est que la [[Tour de Pise]] a une inclinaison qui avait atteint 5,5 degrés avant d'être partiellement stabilisée lors des travaux de restauration entre 1993 et 2001. 
 
 Elle détient le record du plus célèbre édifice penché au monde, mais peu de gens savent qu'elle s'incline vers le sud depuis la fin de sa construction.
-
-###### Archives questions
-
-Dans quelle ville d'[[Italie]] se trouve l'édifice, connu pour son inclinaison, dont la construction a débuté en 1173 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice est célèbre pour son inclinaison d'environ [[4 degrés]] avant sa restauration, située dans la région de [[Toscane]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument a été stabilisé pour éviter sa chute après des travaux entamés en 1993 et achevés en 2001 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,9 +48,3 @@ Le département du [[Lot-et-Garonne]], situé dans la région [[Nouvelle-Aquitai
 Un fait étonnant est que le pont-canal d'[[Agen]], inauguré en 1843, est l'un des plus longs de France, mesurant 539 mètres, et permet au [[canal de Garonne]] de traverser la [[Garonne]], une véritable curiosité d'ingénierie. 
 
 Le [[Château de Bonaguil]], situé à proximité de [[Fumel]], est un exemple exceptionnel d'architecture militaire du Moyen Âge, ayant été modernisé à la fin du XVe siècle, et reste aujourd'hui l'une des dernières forteresses construites en France.
-
-###### Archives questions
-
-Quel département abritait [[Michel Serres]], le philosophe et académicien français né en 1930 dans la commune d'[[Agen]], où il a passé une grande partie de sa jeunesse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français la [[prune d'Ente]] est-elle principalement cultivée pour produire le célèbre [[pruneau d'Agen]], un fruit séché apprécié dans le monde entier ? <!-- cm003 remplacée 2026-11-23 -->

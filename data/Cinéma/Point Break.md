@@ -51,11 +51,3 @@ Le film met en scène [[Keanu Reeves]] dans le rôle de Johnny Utah, un jeune ag
 La tension entre les deux protagonistes, sur fond de l'incroyable chimie entre Reeves et Swayze, contribue à rendre ce film culte. 
 
 [[Point Break]] a connu une nouvelle vie avec un remake sorti en 2015, mais c'est le film original qui reste inscrit dans la mémoire collective.
-
-###### Archives questions
-
-En 1991, quel film avec [[Patrick Swayze]] se déroule dans le milieu des surfeurs de Los Angeles où [[Keanu Reeves]], le policier, essaie de s'infiltrer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film mettant en vedette [[Patrick Swayze]] explore un mélange audacieux de surf, de cambriolage, et de philosophie de la vie dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel classique du cinéma d'action des années 90 porte sur un groupe de braqueurs de banques qui opèrent en utilisant des masques d'anciens [[présidents américains]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

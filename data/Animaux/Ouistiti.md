@@ -38,9 +38,3 @@ Ces primates se distinguent par leur poids plume, qui varie de 100 à 150 gramme
 En 2012, une nouvelle espèce de ouistiti a été découverte, le [[Mico rondoni]], dans la région de [[Rondônia]], montrant que la biodiversité de cette zone est encore largement inexplorée. 
 
 Fait étonnant : les ouistitis ont des griffes au lieu d'ongles sur leurs doigts, une caractéristique unique parmi les primates, qui leur permet de grimper rapidement aux arbres, ce qui a été démontré par des études comportementales en [[Amazonie]] dès 2004.
-
-###### Archives questions
-
-Quel animal, dont le nom est souvent utilisé dans une expression française pour demander de sourire lors d'une photo, a connu en [[2009]] un regain de popularité grâce à Internet? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal très sociable, avec de petites dimensions pouvant peser entre 100 et 750 grammes, est souvent vu dans les forêts tropicales de [[l'Amazonie]]? <!-- cm003 remplacée 2026-11-23 -->

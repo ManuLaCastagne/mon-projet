@@ -51,9 +51,3 @@ Au fil des décennies, il est devenu une figure incontournable grâce à des ém
 Un fait étonnant concernant [[Michel Drucker]] est qu'il détient un record pour avoir animé la plus longue durée à l'antenne de manière continue à travers une carrière télévisuelle s'étalant sur plus de 60 ans. 
 
 Il est également connu pour sa grande polyvalence, étant passé de commentateur sportif à animateur de variétés, et pour avoir interviewé de nombreuses personnalités internationales de divers horizons.
-
-###### Archives questions
-
-Quel animateur français a commencé sa carrière à [[ORTF]] en [[1964]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été récompensé par le [[7 d'Or]] du meilleur animateur en [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ Il est principalement utilisé dans l'industrie alimentaire pour produire des al
 Historiquement, le konjac est consommé depuis des siècles en [[Japon]], où il a été introduit depuis la [[Chine]] au VIe siècle et utilisé à la fois pour ses propriétés culinaires et médicinales. 
 
 Un fait surprenant est que le konjac est parfois utilisé pour produire des éponges de nettoyage végétales, prisées pour leur douceur et leur efficacité sur la peau.
-
-###### Archives questions
-
-Quel ingrédient, souvent en forme de gelée ferme, est traditionnel dans la cuisine [[japonaise]] et porte un nom similaire à "konnyaku"? <!-- cm003 archivée 2026-11-23 -->

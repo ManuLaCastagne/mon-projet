@@ -43,7 +43,3 @@ Le film culte de science-fiction, [[Alien, le huitième passager]], réalisé pa
 L'héroïne iconique [[Ellen Ripley]], interprétée par [[Sigourney Weaver]], devient rapidement une figure féminine forte dans un environnement dominé par la peur de l'inconnu. La créature extraterrestre, conçue par l'artiste [[H. R. Giger]], est devenue légendaire pour son design saisissant et terrifiant, influençant de nombreux films qui ont suivi. 
 
 Le succès du film a donné naissance à une franchise entière, composée de plusieurs suites, dont [[Aliens]] sorti en 1986 et réalisé par [[James Cameron]].
-
-###### Archives questions
-
-Quel film de science-fiction avec [[Sigourney Weaver]] a exploité pour la première fois la peur des espaces clos en transformant un vaisseau spatial en terrain de chasse pour une créature extraterrestre terrifiante ? <!-- cm003 archivée 2026-11-23 -->

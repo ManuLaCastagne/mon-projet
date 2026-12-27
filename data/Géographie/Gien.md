@@ -46,11 +46,3 @@ La ville est traversée par le fleuve majestueux de la [[Loire]], qui offre des 
 Un fait étonnant concernant [[Gien]] est qu'elle fut presque entièrement reconstruite après avoir été lourdement bombardée en juin 1940 pendant la [[Seconde Guerre mondiale]], donnant la ville son architecture atypique qui mêle styles ancien et moderne.
 
 De plus, le Château de [[Gien]], datant du [[XVe siècle]], abrite aujourd'hui le Musée International de la Chasse, une destination fascinante pour les passionnés d'histoire naturelle et de chasse.
-
-###### Archives questions
-
-Quelle ville française, située dans le département du [[Loiret]], est connue pour sa célèbre faïence depuis le [[XVIe siècle]] et est située le long de la rivière [[Loire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, mentionné pour la première fois en [[760]] sous le nom de "Superflumine" dans le cartulaire de l'abbaye de [[Saint-Benoît-sur-Loire]], est également célèbre pour son château reconstruit par [[Anne de Beaujeu]] au [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune, intégrée à la région [[Centre-Val de Loire]], a accueilli une garnison anglaise durant la [[Guerre de Cent Ans]] et est liée à un important pont stratégique construit en 1734 ? <!-- cm003 archivée 2026-11-23 -->

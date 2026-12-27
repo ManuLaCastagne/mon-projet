@@ -30,7 +30,3 @@ L'[[Inocybe]] est un genre de champignons principalement retrouvé dans les for�
 En France, ces champignons sont réputés pour leur toxicité, et leur consommation accidentelle a souvent mené à diverses intoxications, notamment parce qu'ils peuvent être confondus avec des espèces comestibles. 
 
 Dans le milieu mycologique, des experts tels que [[Robert Kühner]], un mycologue français renommé, ont longuement étudié ce genre pour mieux comprendre sa diversité et ses dangers potentiels.
-
-###### Archives questions
-
-Quel genre de champignon caractérisé par ses spores brunâtres et souvent associé à des intoxications ? <!-- cm003 archivée 2026-11-23 -->

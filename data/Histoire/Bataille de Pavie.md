@@ -39,9 +39,3 @@ Ce choc militaire a surtout été caractérisé par l'usage novateur des armes �
 Fait étonnant, [[François Ier]], capturé lors de cette bataille, écrivit dans sa lettre à sa mère la célèbre phrase : « Tout est perdu, fors l'honneur », exprimant ainsi sa capture mais l'intégrité de son honneur. 
 
 L'issue de la bataille a entraîné la signature du [[traité de Madrid]] en [[1526]], où le roi de France fut contraint de céder des territoires, ce qui influença significativement la carte politique européenne de l'époque.
-
-###### Archives questions
-
-Quelle bataille a vu l'application décisive de l'artillerie légère et des arquebusiers par les [[Landsknechts]] de [[Charles de Bourbon]] contre les troupes françaises ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel affrontement historique signale la défaite de l'alliance franco-vénitienne menée par [[Odet de Foix]], lors des [[guerres d'Italie]], un 24 février ? <!-- cm003 archivée 2026-11-23 -->

@@ -34,9 +34,3 @@ Recherché pour ses propriétés antioxydantes, il est souvent étudié pour son
 Le chercheur [[Albert Szent-Györgyi]], lauréat du prix Nobel, a contribué à son étude en tant que composant de la vitamine P. 
 
 De nos jours, le rutoside est souvent inclus dans les suppléments diététiques pour soutenir la santé cardiovasculaire et le bien-être capillaire.
-
-###### Archives questions
-
-Quel est le nom de la substance étudiée pour ses propriétés potentiellement protectrices contre certaines maladies chroniques et qui est notamment présent dans le sarrasin et les agrumes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel composé antioxydant et anti-inflammatoire est souvent utilisé en complément alimentaire pour renforcer la paroi vasculaire et améliorer la circulation sanguine ? <!-- cm003 remplacée 2026-11-23 -->

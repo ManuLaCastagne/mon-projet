@@ -43,11 +43,3 @@ Quelle ville sud-africaine accueille le [[Voortrekker Monument]], achevé en 194
 ###### Description
 
 [[Pretoria]] est la capitale administrative de [[l'Afrique du Sud]] et est située dans la province de [[Gauteng]]. Fondée en 1855 par [[Marthinus Wessel Pretorius]], elle a été nommée en l'honneur de son père, le leader [[boer]] [[Andries Pretorius]]. Connu pour ses nombreux [[jacarandas]], Pretoria est souvent surnommée la "ville des jacarandas" en raison des milliers de ces arbres qui fleurissent en octobre, colorant la ville en pourpre. Aujourd'hui, Pretoria abrite plusieurs institutions gouvernementales, y compris le siège de l'exécutif sud-africain dans les [[Union Buildings]], inaugurés en 1913.
-
-###### Archives questions
-
-Dans quelle ville les [[Peace Accords]] entre l'[[Afrique du Sud]] et les [[États-Unis]] ont-ils été signés en 1988 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville d'Afrique du Sud qui sert de capitale administrative depuis 1910 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle capitale accueille la statue commémorant les [[Voortrekkers]] achevée en 1949 ? <!-- cm003 remplacée 2026-11-23 -->

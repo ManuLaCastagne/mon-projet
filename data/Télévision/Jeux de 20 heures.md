@@ -41,11 +41,3 @@ Créée par [[Jacques Solness]] et présentée par [[Maurice Favières]], l'émi
 Fait étonnant : en 1982, un candidat a remporté le titre de plus jeune gagnant avec une victoire à seulement 15 ans, une performance remarquable pour l'époque. 
 
 Dans ce programme emblématique, le générique d'ouverture était interprété par le célèbre joueur d'accordéon, [[Aimable]], ajoutant ainsi une touche musicale mémorable et fortement associée à l'émission.
-
-###### Archives questions
-
-Quel jeu télévisé culte de la [[Télévision française]] des années [[1980]] était connu pour combiner questions générales et humour en direct sur [[FR3]] avec la participation active des téléspectateurs ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme, diffusé entre [[1976]] et [[1987]], mettait en scène un duo d'animateurs célèbres, [[Jean-Pierre Descombes]] et [[Maître Capello]], qui posaient des questions aux candidats depuis le studio et à des passants interviewés en extérieur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle l'émission de jeux qui a popularisé le concept des télé-trottoirs en utilisant des caméras installées dans des voitures zigzaguant à travers [[France]] pour poser des questions de culture générale au public ? <!-- cm003 archivée 2026-11-23 -->

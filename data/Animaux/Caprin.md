@@ -34,11 +34,3 @@ Ces animaux se sont adaptés à divers climats, des montagnes de l'[[Himalaya]] 
 Un fait étonnant est que la chèvre domestique détient un record de longévité caprine, le plus vieux spécimen connu ayant vécu jusqu'à l'âge de 22 ans, un âge avancé pour cet animal. 
 
 En 2009, une chèvre nommée [[Mingming]] a établi un record en étant la plus âgée jamais enregistrée, dépassant de loin la longévité typique des caprins.
-
-###### Archives questions
-
-Quel type d'animaux a été utilisé lors de l'événement pour nettoyer l'île de [[San Francisco]], [[Alcatraz]], de sa végétation en [[2009]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle espèce animale a été impliquée dans la thérapie assistée à [[Barcelone]] en [[2021]], reconnue pour diminuer le stress grâce à son comportement paisible ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe d'animaux a inspiré la création du fromage traditionnel [[Roquefort]] grâce à son lait, étant une source cruciale de la fermentation unique découverte au IXe siècle ? <!-- cm003 archivée 2026-11-23 -->

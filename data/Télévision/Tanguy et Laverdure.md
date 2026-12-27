@@ -43,7 +43,3 @@ La série met en scène les aventures de deux pilotes de chasse, Michel [[Tanguy
 Un fait étonnant concernant [[Tanguy et Laverdure]] est que c’est l’une des premières séries françaises à inclure des scènes aériennes filmées en collaboration avec l’armée de l’air, ce qui en fait un produit d’exception pour l’époque. 
 
 En [[1988]], une nouvelle adaptation intitulée "[[Les Nouveaux Chevaliers du Ciel]]" voit le jour, mettant à jour les aventures des deux pilotes et prouvant leur longévité dans l'univers de la télévision française.
-
-###### Archives questions
-
-Quel duo de pilotes fictifs a été popularisé par la série télévisée diffusée de [[1967]] à [[1969]] en France? <!-- cm003 remplacée 2026-11-23 -->

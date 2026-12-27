@@ -48,9 +48,3 @@ Il a remporté neuf fois les [[World Series]] avec les [[New York Yankees]] entr
 Un fait étonnant sur lui est sa série record de 56 matchs consécutifs avec au moins un coup sûr en 1941, un exploit qui demeure inégalé dans le baseball professionnel à ce jour. 
 
 En dehors de ses performances sportives, [[Joe DiMaggio]] est aussi connu pour son mariage avec la célèbre actrice [[Marilyn Monroe]] en 1954, bien que leur union n'ait duré que neuf mois.
-
-###### Archives questions
-
-Dans quelle équipe de [[baseball]] [[Joe DiMaggio]] a-t-il joué durant toute sa carrière de [[1936]] à [[1951]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de [[baseball]] a établi un record avec une série de 56 coups sûrs consécutifs en [[1941]], restant inégalé depuis lors ? <!-- cm003 remplacée 2026-11-23 -->

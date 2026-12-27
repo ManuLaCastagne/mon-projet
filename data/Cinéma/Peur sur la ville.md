@@ -42,9 +42,3 @@ Dans quel film de 1975 [[Jean-Paul Belmondo]] exécute-t-il lui-même une cascad
 ###### Description
 
 [[Peur sur la ville]] est un film policier français réalisé par [[Henri Verneuil]] et sorti en 1975. Le film met en vedette [[Jean-Paul Belmondo]] dans le rôle de l'inspecteur [[Jean Letellier]], chargé de capturer un tueur en série surnommé [[Minos]]. La musique du film, composée par [[Ennio Morricone]], contribue à l'atmosphère tendue et palpitante, typique des thrillers de cette époque. Tourné principalement à Paris, le film est connu pour ses spectaculaires cascades, notamment une scène où Belmondo poursuit le tueur sur les toits de la ville.
-
-###### Archives questions
-
-Quel film de [[Henri Verneuil]] sorti en 1975 met en scène [[Jean-Paul Belmondo]] dans le rôle de l'inspecteur [[Letellier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film sorti en 1975 trouve-t-on une scène mémorable où [[Jean-Paul Belmondo]] effectue une cascade spectaculaire sur le toit d'un métro ? <!-- cm003 remplacée 2026-11-23 -->

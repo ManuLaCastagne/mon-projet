@@ -54,9 +54,3 @@ Née à [[Hénin-Beaumont]] en 1996, [[Louane]] a su conquérir le cœur du gran
 Un fait étonnant la concernant est qu'elle a enregistré un record incroyable en étant l'artiste ayant vendu le plus d'albums en France pour l'année 2015, battant même le célèbre [[Johnny Hallyday]].
 
 En plus de sa carrière de chanteuse, [[Louane]] a également brillé au cinéma, remportant en 2015 le [[César du meilleur espoir féminin]] pour son rôle dans le film « [[La Famille Bélier]] ».
-
-###### Archives questions
-
-Quelle chanteuse originaire d'[[Hénin-Beaumont]] a participé en 2009 à "[[L'école des stars]]" avant de se faire remarquer dans "[[The Voice]]" à 17 ans? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanteuse a participé en tant que finaliste à l'émission [[The Voice]] : [[La Plus Belle Voix]] en 2013 avant de lancer sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->

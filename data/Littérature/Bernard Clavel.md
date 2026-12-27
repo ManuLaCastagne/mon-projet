@@ -51,9 +51,3 @@ Connu pour ses ouvrages tels que "Malataverne" et "Le Carcajou", il a su magnifi
 Fait étonnant, [[Littérature/Bernard Clavel]] a remporté le [[Prix Goncourt]] dès sa toute première participation avec son roman "Les Fruits de l'Hiver" en 1968, un exploit assez rare dans le monde littéraire. 
 
 Même après son décès en 2010, ses œuvres continuent d'être largement étudiées et appréciées pour leur humanisme et la richesse de leurs descriptions.
-
-###### Archives questions
-
-Quel auteur français, connu pour sa relation avec l'[[Académie Goncourt]], a exprimé son refus d'une nomination à l'[[Académie française]] en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier a grandi dans le département du [[Jura]] en France et a souvent puisé dans cette région pour ses écrits, née en 1923 ? <!-- cm003 remplacée 2026-11-23 -->

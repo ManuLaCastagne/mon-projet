@@ -39,11 +39,3 @@ Dans quel film l'entraîneur joué par [[Jean-Paul Belmondo]] aide-t-il Simon Ro
 ###### Description
 
 Le film [[L'As des As]] est une comédie franco-allemande réalisée par [[Gérard Oury]], sortie en 1982. Il met en vedette [[Jean-Paul Belmondo]] dans le rôle principal de [[Jo Cavalier]], un pilote de chasse devenu entraîneur de boxe qui se retrouve mêlé à une aventure rocambolesque durant les [[Jeux Olympiques]] de 1936, à Berlin. Le scénario offre une intrigue captivante où Jo Cavalier doit protéger un jeune juif, [[Simon Rosenblum]], des griffes des nazis, ajoutant une dimension historique poignante au film. [[Marie-France Pisier]] et [[Frank Hoffmann]] complètent le casting de cette œuvre cinématographique, qui a connu un grand succès au box-office avec plus de cinq millions d'entrées en France.
-
-###### Archives questions
-
-Quel film de [[Gérard Oury]], réalisé en 1982, met en scène [[Jean-Paul Belmondo]] dans le rôle de [[Jo Cavalier]], un entraîneur de boxe accompagné d'un jeune garçon juif durant les [[Jeux olympiques de Berlin]] de 1936 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le film où [[Jean-Paul Belmondo]], interprétant un entraîneur de boxe, doit protéger un enfant pendant un voyage qui les mène à travers l'[[Europe]] en pleine montée de tension juste avant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film se déroulant pendant l'[[Allemagne nazie]], le personnage principal rencontre de manière improbable [[Adolf Hitler]] lors d'une compétition internationale de sport ? <!-- cm003 remplacée 2026-11-23 -->

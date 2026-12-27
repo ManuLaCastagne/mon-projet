@@ -42,11 +42,3 @@ Dans quel pays se trouve le lac de la Haute-Sûre, au cœur de l'Oesling ?
 ###### Description
 
 Le [[Luxembourg]] est un petit pays enclavé en [[Europe de l'Ouest]], connu pour ses collines boisées et sa culture riche. Sa capitale, [[Luxembourg-ville]], est célèbre pour ses fortifications médiévales, inscrites au patrimoine mondial de l'[[UNESCO]] depuis 1994. Au sud du pays se trouve la région des [[Ardennes]], une destination prisée pour les randonneurs et les amateurs de nature. Le [[Luxembourg]] est entouré par la [[Belgique]], la France et l'Allemagne, et il est membre fondateur de l'[[Union européenne]] depuis 1957.
-
-###### Archives questions
-
-Quelle est la capitale de l'un des plus petits pays d'Europe, connu pour être l'un des trois pays du Benelux depuis 1944 ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quel pays d'Europe, situé entre la France, l'Allemagne et la [[Belgique]], fait partie la région de l'[[Ardenne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays possède un territoire dont environ un tiers est recouvert de forêts et combine des zones de plaine au sud et des régions vallonnées au nord, caractéristique distincte pour un petit pays européen ? <!-- cm003 remplacée 2026-11-23 -->

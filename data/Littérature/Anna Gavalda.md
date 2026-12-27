@@ -51,7 +51,3 @@ Elle a commencé sa carrière avec son recueil de nouvelles intitulé [[Je voudr
 Ce qui est étonnant, c'est qu'avant de devenir célèbre, elle a remporté le grand prix RTL-Lire en 2000, boostant ainsi sa carrière de manière spectaculaire.
 
 En plus de l'écriture, [[Anna Gavalda]] a été enseignante de français pendant plusieurs années, ce qui influence son approche humaine et empathique envers les personnages qu'elle crée.
-
-###### Archives questions
-
-Quelle écrivaine, connue pour son style accessible et émouvant, a vu son roman "[[Ensemble, c'est tout]]" devenir un best-seller en 2004 et être adapté au cinéma par [[Claude Berri]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->

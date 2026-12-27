@@ -48,9 +48,3 @@ Ce cavalier français de renom est le seul à avoir remporté deux médailles d'
 Fait peu connu, il détient également le record du plus grand nombre de participations aux [[Jeux Olympiques|Jeux olympiques]] dans sa discipline, avec un total de quatre, de 1952 à 1968. 
 
 [[Pierre Jonquères d'Oriola]] est entré dans l'histoire du sport équestre français en terminant sa carrière avec un palmarès impressionnant, incluant deux médailles d'argent olympiques par équipe et de nombreux titres nationaux et internationaux.
-
-###### Archives questions
-
-Qui est le cavalier français le plus titré aux JO, et cousin par alliance de l'escrimeur [[Christian d'Oriola]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sportif français est le seul cavalier à avoir été désigné [[Porte-drapeau de la délégation française]] lors de deux éditions différentes des [[Jeux olympiques]], soit à [[Tokyo 1964]] et [[Mexico 1968]] ? <!-- cm003 archivée 2026-11-23 -->

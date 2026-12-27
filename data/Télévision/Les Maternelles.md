@@ -41,11 +41,3 @@ Animée par plusieurs présentateurs au fil des années, l'émission doit une pa
 Fait étonnant, [[Les Maternelles]] détient le record de la plus longue émission de ce genre sur les chaînes généralistes françaises, témoignant de sa popularité et de son utilité constante. 
 
 En [[2023]], l'émission continue d'attirer un large public avec sa formule unique, soulignant son rôle en tant que ressource indispensable pour de nombreux foyers français.
-
-###### Archives questions
-
-Quelle émission a été animée par [[Karina Lombard]] de [[2016]] à [[2018]] et propose des témoignages de parents et des conseils d'experts ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français a débuté en [[2001]] sur [[France 5]] et qui aborde des sujets variés liés à la parentalité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a touché le million de téléspectateurs pour son émission spéciale sobrement intitulée "1000ème" en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

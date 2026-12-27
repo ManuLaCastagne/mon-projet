@@ -49,7 +49,3 @@ Fondateur de l'écurie [[McLaren]], il a réussi à gagner son premier Grand Pri
 Un fait étonnant est qu'il a remporté sa première course à l'âge de 15 ans, alors qu'il était encore adolescent, sur une voiture qu'il avait lui-même réparée. 
 
 Malheureusement, Bruce McLaren a tragiquement perdu la vie à l'âge de 32 ans lors d'un accident de voiture le 2 juin 1970, mais son héritage perdure grâce à l'une des équipes de course les plus couronnées de succès en F1.
-
-###### Archives questions
-
-Quel pilote de course néo-zélandais a fondé l'écurie de [[Formule 1]] qui a remporté son premier Grand Prix en [[1966]] ? <!-- cm003 remplacée 2026-11-23 -->

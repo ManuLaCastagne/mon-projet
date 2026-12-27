@@ -48,9 +48,3 @@ Appartenant à une famille de célèbres chercheurs, il a mené des expéditions
 En 1938, il établit un record en retrouvant la [[Pierre de l'Insolite]], une météorite impressionnante de 2 tonnes, qui aujourd'hui demeure un objet d'étude fascinant pour les géologues. 
 
 Outre ses découvertes, [[Théodore Monod]] est aussi un défenseur ardent des causes écologiques et humanitaires jusqu'à son décès en 2000, laissant derrière lui un riche héritage scientifique et culturel.
-
-###### Archives questions
-
-Quel scientifique connu pour ses recherches en biologie marine est devenu célèbre pour son engagement environnemental et ses expéditions dans le [[désert du Ténéré]] durant le [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel scientifique français, fondateur de l'[[Institut français d'Afrique Noire]] en 1936, a effectué de nombreuses missions de recherche dans le [[désert du Sahara]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

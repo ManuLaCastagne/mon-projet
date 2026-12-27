@@ -52,11 +52,3 @@ Il est particulièrement célèbre pour avoir introduit la technique de la peint
 Un fait étonnant sur [[Jean Fouquet]] est qu'il a été le premier artiste à réaliser une œuvre avec un modèle en état de grossesse, à savoir son célèbre diptyque "La Vierge à l'Enfant entourée d'anges" où la [[Vierge Marie]] serait inspirée par [[Agnès Sorel]], favorite de [[Charles VII]]. 
 
 En 1452, [[Jean Fouquet]] est entre autres connu pour avoir exécuté le portrait de [[Charles VII]], qui reste l'un des premiers exemples de portrait royal indépendant en Europe.
-
-###### Archives questions
-
-Quel peintre français du XVe siècle est connu pour avoir intégré un autoportrait sous forme de [[Saint Luc]] dans son [[diptique de Melun]] terminé en 1459 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a réalisé une version innovante de la [[Vierge à l'Enfant]], également appelée [[Madone entourée de séraphins et de chérubins]], célèbre pour sa technique de panneau divisé et achevée vers 1452 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste de la [[Renaissance française]] a été le premier à représenter le roi [[Charles VII]] dans une peinture moderne, œuvre réalisée en 1445 ? <!-- cm003 remplacée 2026-11-23 -->

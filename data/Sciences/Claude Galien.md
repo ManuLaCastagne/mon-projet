@@ -50,14 +50,6 @@ Fait étonnant, ses travaux furent si influents qu'ils continuèrent d'être ens
 
 En 157, [[Galien]] devint médecin des gladiateurs à [[Pergame]], où il perfectionna ses connaissances anatomiques, avant de s'installer à [[Rome]] en 162.
 
-###### Archives questions
-
-[[Claude Galien]], médecin et philosophe grec, a principalement exercé son métier dans quelle ville emblématique de l'Empire romain à partir de l'année 162 ap. J.-C. ? <!-- cm034 corrigée 2026-11-25 -->
-
-Qui est l'auteur du traité influent intitulé "[[De Usu Partium]]," une œuvre sur l'anatomie et la physiologie humaines, écrite par [[Claude Galien]] au 2ème siècle après J.-C. ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel médecin célèbre, souvent associé à l'établissement des bases de la médecine expérimentale, a servi comme médecin personnel de plusieurs [[Empereurs romains|empereurs romains]], dont [[Marc Aurèle]], à partir du deuxième siècle après J.-C. ? <!-- cm003 archivée 2026-11-23 -->
-
 ###### Archives description
 
 En 162, [[Galien]] devint médecin des gladiateurs à [[Rome]], où il perfectionna ses connaissances anatomiques, ce qui permit d'améliorer ses traitements et de diminuer le taux de mortalité parmi les combattants blessés. <!-- cm034 corrigée 2026-11-25 -->

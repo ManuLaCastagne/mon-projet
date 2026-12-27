@@ -45,7 +45,3 @@ Le scénario, écrit par [[Charlie Kaufman]], explore les méandres de la mémoi
 Fait surprenant, les scènes de neige à l'intérieur de [[Long Island]] ont été tournées lors d'une rare tempête de neige au printemps 2003, une chance pour la production qui avait initialement planifié l'usage de fausse neige. 
 
 Il est intéressant de noter que le film a remporté l'[[Oscar]] du meilleur scénario original en 2005, récompensant le travail novateur et complexe de [[Charlie Kaufman]].
-
-###### Archives questions
-
-Dans quel film de science-fiction de 2004, écrit par [[Charlie Kaufman]], utilise-t-on une entreprise fictive appelée [[Lacuna Inc.]], spécialisée dans l'effacement de la mémoire ? <!-- cm003 remplacée 2026-11-23 -->

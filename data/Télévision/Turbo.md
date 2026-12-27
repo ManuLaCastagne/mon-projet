@@ -43,9 +43,3 @@ Le programme a été animé par [[Dominique Chapatte]] depuis ses débuts, ce qu
 [[Turbo]] est également connu pour avoir été le premier magazine automobile diffusé en format numérique sur [[Internet]] dès l'année [[1995]], marquant ainsi une avancée technologique significative à l'époque. 
 
 En 2011, pour célébrer son 25ème anniversaire, l'émission a proposé un numéro spécial retraçant l'évolution de l'automobile, marquant ainsi un record de longévité pour une émission automobile sur une chaîne française.
-
-###### Archives questions
-
-Quelle émission de télévision a été l'un des premiers programmes sur [[M6]] à être diffusé en [[HD]], dès [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé automobile a accueilli une variété de spécialistes et d'experts du monde de l'automobile depuis les années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

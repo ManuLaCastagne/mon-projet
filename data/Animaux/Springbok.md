@@ -34,9 +34,3 @@ Il évolue principalement dans les plaines arides et semi-arides d'[[Afrique Aus
 Le springbok est surtout célèbre pour ses sauts spectaculaires appelés "pronking," qui peuvent atteindre près de 4 mètres de hauteur, servant notamment à déstabiliser les prédateurs. 
 
 Emblème national de l'[[Afrique du Sud]], le springbok est aussi le symbole de l'équipe nationale de rugby, les [[Springboks]], montrant son importance culturelle et sportive dans le pays.
-
-###### Archives questions
-
-Quel animal, par sa capacité à effectuer des sauts pouvant atteindre quatre mètres de hauteur, a été choisi comme symbole des [[Jeux du Commonwealth]] de [[1930]], organisés pour la première fois à [[Hamilton]] au [[Canada]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'antilope qui figure sur l'écusson de l'équipe nationale de rugby à XV sud-africaine et dont le comportement de saut impressionnant a été observé pour la première fois par les Européens au début du [[19ème siècle]] ? <!-- cm003 archivée 2026-11-23 -->

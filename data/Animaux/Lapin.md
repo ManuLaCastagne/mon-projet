@@ -36,9 +36,3 @@ Leur espèce la plus couramment domestiquée est le [[Lapin européen]], introdu
 Un fait étonnant concernant les lapins est qu'ils peuvent ronger des câbles électriques et des fils en plastique, ce qui, dans certains cas, a occasionné des interruptions de service, notamment lors des missions spatiales de la [[NASA]] dans les années [[1970]].
 
 Le [[lapin flamand géant]], une race développée au milieu du [[XVIe siècle]] en [[Flandre]], détient le record du plus grand spécimen de lapin du monde avec un individu mesurant près de 1,3 mètre de long.
-
-###### Archives questions
-
-Quel animal est devenu célèbre pour avoir été utilisé par les scientifiques [[French Researchers]] en 1935 pour assurer la sécurité des conducteurs en l'installant dans une voiture pour tester le premier prototype de la ceinture de sécurité en [[France]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal a été utilisé par [[NASA]] en 1968 pour évaluer les effets de l'apesanteur sur le système vestibulaire, avant d'envoyer des humains sur la [[Lune]] ? <!-- cm003 archivée 2026-11-23 -->

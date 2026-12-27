@@ -49,9 +49,3 @@ Parmi ces œuvres, seules sept tragédies complètes, telles que [[Antigone]] et
 [[Sophocle]] avait acquis une grande notoriété de son vivant et, fait étonnant, il aurait remporté le concours dramatique de la fête de [[Dionysies]] pas moins de 24 fois, un record inégalé pour un dramaturge de l'époque.  
 
 Une des raisons de son succès résidait dans l'innovation théâtrale, puisqu'il fut le premier à introduire le troisième acteur sur scène, révolutionnant ainsi le développement dramatique et enrichissant les dialogues et les interactions entre les personnages.
-
-###### Archives questions
-
-Quel dramaturge célèbre de l'[[Athènes]] antique a remporté le concours théâtral des [[Grandes Dionysies]] pour la première fois en [[468 av. J.-C.]], battant [[Eschyle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de la tragédie grecque est réputé pour avoir écrit plus de 120 pièces, mais dont seulement sept ont survécu intégralement jusqu'à aujourd'hui, y compris [[Antigone]] et [[Œdipe Roi]] ? <!-- cm003 remplacée 2026-11-23 -->

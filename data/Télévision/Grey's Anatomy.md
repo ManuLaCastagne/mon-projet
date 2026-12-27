@@ -46,9 +46,3 @@ L'intrigue tourne autour du personnage principal, [[Dr. Meredith Grey]], interpr
 Un fait étonnant concernant le show est qu'en 2019, il est devenu le drama médical le plus long de l'histoire de la télévision américaine, dépassant les 331 épisodes de [[ER]], grâce à son renouvellement pour une 16ème puis 17ème saison. 
 
 La série a également lancé les carrières de nombreux acteurs, tels que [[Sandra Oh]] et [[Patrick Dempsey]], et a reçu plusieurs récompenses, dont un [[Golden Globe]] en 2007.
-
-###### Archives questions
-
-Dans quelle série trouve-t-on le personnage emblématique de [[Dr. Meredith Grey]], un chirurgien interprété par [[Ellen Pompeo]], diffusée sur [[ABC]] depuis ses débuts en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série médicale créée par [[Shonda Rhimes]] a été récompensée par un [[Golden Globe]] en [[2007]] dans la catégorie [[Meilleure série télévisée dramatique]] ? <!-- cm003 remplacée 2026-11-23 -->

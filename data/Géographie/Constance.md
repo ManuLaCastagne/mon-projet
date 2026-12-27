@@ -30,7 +30,6 @@ culture_g_justification: "Ville allemande et lac transfrontalier fournissent que
 revue_claude: 2026-12-18
 ---
 
-
 ![Image de Constance](https://upload.wikimedia.org/wikipedia/commons/e/e3/Lindau_Harbor_Lake_Constance_MS_Schwaben_01.jpg)
 
 ![[Carte_Constance.png]]
@@ -46,7 +45,3 @@ La ville a été fondée dès l'époque romaine, et son nom provient probablemen
 Un fait surprenant sur [[Constance]] est qu'en 1417, elle est devenue le site de l'élection unique d'un pape, [[Martinus V]], alors que le [[Concile de Constance]] (1414-1418) visait à résoudre le Grand Schisme d'Occident. 
 
 La ville abrite également l'[[Université de Constance]], fondée en 1966, qui est l'une des institutions d'enseignement supérieur les plus renommées d'Allemagne pour ses programmes de recherche innovants.
-
-###### Archives questions
-
-Quel est le nom du plus grand lac de [[Suisse]] qui est partagé avec l'[[Allemagne]] et l'[[Autriche]] ? <!-- cm003 remplacée 2026-11-23 -->

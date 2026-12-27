@@ -39,7 +39,3 @@ Quel institut a collaboré pour développer le logiciel de composition musicale 
 L'[[Ircam]], ou Institut de Recherche et Coordination Acoustique/Musique, a été fondé en [[1977]] par le célèbre compositeur et chef d'orchestre [[Pierre Boulez]]. Cet institut est situé à [[Paris]], et il est reconnu pour être l’un des plus grands centres de recherche publique au monde dédié à l’étude de la musique contemporaine et à la science acoustique. Un fait étonnant est que l'[[Ircam]] a développé le premier logiciel de composition musicale assistée par ordinateur, appelé [[PatchWork]], dès le début des années [[1990]], ouvrant la voie à une multitude d'outils numériques pour les compositeurs.  
 
 Malgré son profil avant-gardiste, l’[[Ircam]] a su conserver une approche pluridisciplinaire, intégrant non seulement des musiciens mais aussi des chercheurs en informatique, acoustique et même en neurosciences.
-
-###### Archives questions
-
-Quel institut a été fondé en [[1970]] par le compositeur [[Pierre Boulez]] pour explorer la recherche acoustique et musicale? <!-- cm003 remplacée 2026-11-23 -->

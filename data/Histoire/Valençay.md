@@ -39,9 +39,3 @@ Un fait étonnant concernant [[Valençay]] est que le château a été le lieu d
 Le château est également célèbre pour avoir échappé totalement aux luttes destructrices de la [[Révolution française]], contrairement à de nombreux autres châteaux français de l'époque. 
 
 [[Valençay]] est aussi renommée pour son fromage de chèvre, également appelé "Valençay", qui se distingue par sa forme pyramidale tronquée légendaire dont la légende dit qu'elle aurait été modifiée suite à un commentaire de [[Napoléon]] qui, d'humeur maussade, aurait fait couper la pointe.
-
-###### Archives questions
-
-Dans quel château [[Charles-Maurice de Talleyrand]], ministre des Relations extérieures de [[Napoléon Bonaparte]], a-t-il résidé pendant plusieurs décennies à partir de [[1808]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle commune, classée "Jardin Remarquable" en [[2004]], peut-on visiter un château associé à l'architecte [[Léonard Zanth]], qui a entrepris des rénovations dans les années [[1830]] ? <!-- cm003 archivée 2026-11-23 -->

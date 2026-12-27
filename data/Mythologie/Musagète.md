@@ -41,11 +41,3 @@ En tant que Musagète, [[Apollon]] est chargé d'inspirer les [[neuf Muses]], ch
 Un fait étonnant concernant [[Apollon]] Musagète est qu'un ballet intitulé "Apollon Musagète" a été composé par [[Igor Stravinsky]] en 1928, initialement pour la compagnie de [[Sergei Diaghilev]], les [[Ballets Russes]], marquant un tournant vers le néoclassicisme musical. 
 
 Dans la Rome antique en 213 avant Jésus-Christ, un temple a été dédié à [[Apollon Musagète]] sur le [[Palatin]], démontrant ainsi l'importante influence gréco-romaine de ce culte.
-
-###### Archives questions
-
-Comment est appelé [[Apollon]], quand il est considéré comme le guide inspirateur des [[Muses]], fonction qui est soulignée dans des œuvres littéraires influentes remontant au [[Ve siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le surnom donné à [[Apollon]] qui reflète son rôle de chef des [[Muses]] dans la [[mythologie grecque]], particulièrement mentionné dans des textes d'Homère datant du [[VIIIe siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel nom [[Apollon]] est-il vénéré comme le protecteur des [[arts]], une fonction qu'il exerce auprès des [[Muses]] selon des traditions poétiques qui existent depuis l'époque d'[[Hésiode]], auteur de la [[Théogonie]] au [[VIIe siècle av. J.-C.]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

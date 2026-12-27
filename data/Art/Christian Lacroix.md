@@ -47,13 +47,3 @@ En 1987, il fonde sa propre maison de couture qui marque l'industrie par ses rob
 Un fait étonnant peu connu est que [[Christian Lacroix]] a créé la robe de mariée portée par la princesse [[Marie-Chantal de Grèce]] lors de son mariage en 1995, une création fastueuse qui a nécessité plus de 25 artisans et 4 mois de travail. 
 
 En 2010, il surprend le monde de la mode en se retirant du secteur haute couture pour se consacrer à des projets dans l'univers du design et de la peinture, démontrant ainsi sa vaste étendue artistique.
-
-###### Archives questions
-
-Quel designer, connu pour son extravagant style [[baroque]], a conçu les costumes pour l'opéra "[[Carmen]]" en 1989 au [[Festival d'Aix-en-Provence]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de mode, célèbre pour sa robe en taffetas, a dessiné l'uniforme des agents de bord de [[Air France]] en 2004 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel grand couturier a dessiné la couverture du "Petit Larousse illustré 2005" avec la célèbre [[Semeuse]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel couturier français, qui a fondé sa propre maison de haute couture en 1987, a été nommé directeur artistique de la maison [[Pucci]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

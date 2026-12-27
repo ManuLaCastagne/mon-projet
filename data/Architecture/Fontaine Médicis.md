@@ -47,11 +47,3 @@ Elle a été conçue par l'architecte [[Tommaso Francini]] et a subi plusieurs r
 Un fait surprenant est que la fontaine originellement faisait partie d'un palais et était alignée sur celui-ci, mais elle a été déplacée au 19e siècle lors de la construction du boulevard Saint-Michel. 
 
 La fontaine arbore une statue centrale de [[Polyphème]] surprenant [[Acis]] et [[Galatée]], illustrant une scène tirée de la mythologie gréco-romaine.
-
-###### Archives questions
-
-Dans quel jardin parisien se trouve la [[Fontaine Médicis]], construite en 1630 sous l'ordre de [[Marie de Médicis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument historique du [[Jardin du Luxembourg]] a été déplacé de plusieurs mètres en 1864 pour laisser place à la construction de la rue de Médicis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre architectural parisien, inspiré par les grottes et les fontaines italiennes de la Renaissance, a été restauré au XIXe siècle par l'architecte [[Alphonse de Gisors]] ? <!-- cm003 archivée 2026-11-23 -->

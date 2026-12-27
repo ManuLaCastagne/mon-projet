@@ -51,11 +51,3 @@ La capitale du Wisconsin est [[Madison]], tandis que [[Milwaukee]] est sa plus g
 Un fait étonnant est que le Wisconsin accueille l'[[EAA AirVenture Oshkosh]], le plus grand rassemblement aérien au monde, qui a lieu chaque année depuis 1953 à [[Oshkosh]]. 
 
 En 1848, le Wisconsin est devenu le 30e État à rejoindre l'Union, et il est célèbre pour ses nombreux lacs, avec près de 15 000 répartis à travers tout l'État.
-
-###### Archives questions
-
-Quel est l'État américain où la [[route]] la plus longue du monde, la [[Highway]] [[41]], commence son tracé en 1934 avant de terminer en [[Floride]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel État a adopté le [[Punxsutawney]] [[Groundhog]] [[Day]] inspiré en 1887, bien avant que l'événement ne devienne célèbre en [[Pennsylvanie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Où se trouve le site du premier [[match de bowling]] officiel organisé aux [[États-Unis]] en 1845, un événement marquant dans l'histoire de ce sport ? <!-- cm003 remplacée 2026-11-23 -->

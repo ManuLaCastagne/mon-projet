@@ -51,9 +51,3 @@ Elle a enregistré plus de 70 albums au cours de sa carrière, remportant ainsi 
 Un fait étonnant est que l'un de ses plus grands succès, "La Vida es un Carnaval", est arrivé en tête des classements, mais peu de gens savent qu'elle n'a jamais joué dans son pays natal après avoir quitté Cuba en 1960. 
 
 En 1994, elle a été honorée par le Président [[Bill Clinton]] avec la National Medal of Arts, un record pour une artiste salsa à l'époque.
-
-###### Archives questions
-
-Quel chanteur cubaine a interprété la chanson emblématique « [[La Vida Es Un Carnaval]] », sortie en 1998, qui est devenue un hymne de joie et de résilience ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été surnommé la « Reina de la Salsa » et a popularisé cette musique dans les années 1970 aux [[États-Unis]] et dans le monde entier ? <!-- cm003 remplacée 2026-11-23 -->

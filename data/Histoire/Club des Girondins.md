@@ -29,9 +29,3 @@ Quel est le nom du rassemblement politique des Brissotins, dirigé par des perso
 ###### Description
 
 D'abord appelés Brissotins, ces députés modérés et conservateurs siégeaient à l'Assemblée puis à la Convention. Ils venaient du sud de la France et étaient connus pour leur adversité avec les Montagnards.
-
-###### Archives questions
-
-Quel était le groupe révolutionnaire fondé par [[Condorcet]] en [[1792]] qui s'opposait aux Montagnards pendant la Révolution française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club politique, créé à [[Bordeaux]], a joué un rôle déterminant dans la chute de la monarchie française avant d'être dissous en [[1793]] ? <!-- cm003 remplacée 2026-11-23 -->

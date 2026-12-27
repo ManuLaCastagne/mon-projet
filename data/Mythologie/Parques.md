@@ -37,7 +37,3 @@ Comment nomme-t-on à Rome les divinités Nona, Decima et Morta, qui fixent la d
 Les [[Parques]], figures incontournables de la [[mythologie romaine]], sont les déesses du destin qui tissent, mesurent et coupent le fil de la vie humaine. Elles correspondent aux [[Moires]] grecques et se composent de [[Nona]], [[Decima]] et [[Morta]]. Un fait étonnant est que leur rôle symbolique était tellement dominant dans la culture romaine que, selon certaines sources, les Parques étaient déjà adaptées dans certaines œuvres littéraires dès le 3ème siècle avant notre ère. 
 
 Contrairement à d'autres figures mythologiques, les Parques ne laissaient aucun répit aux hommes, car même les dieux ne pouvaient modifier leurs décisions.
-
-###### Archives questions
-
-Quel groupe de divinités associées à la naissance de [[Nona]] et de [[Decima]] dans la [[mythologie romaine]] est lié au pouvoir de déterminer la durée de la vie humaine ? <!-- cm003 remplacée 2026-11-23 -->

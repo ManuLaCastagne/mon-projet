@@ -43,11 +43,3 @@ Fils de [[Lazare Carnot]], surnommé "l'organisateur de la victoire" pendant la 
 Un fait surprenant sur [[Sadi Carnot]] est qu'il est décédé à seulement 36 ans, en 1832, mais a laissé un impact durable dans le domaine de la physique, suffisamment pour être parfois surnommé le "précurseur de la thermodynamique". 
 
 Bien qu'il n'ait publié qu'un seul livre de son vivant, "Réflexions sur la puissance motrice du feu", ce travail est aujourd'hui considéré comme un des textes fondateurs de la thermodynamique, influençant des scientifiques tels que [[Rudolf Clausius]] et [[Lord Kelvin]].
-
-###### Archives questions
-
-Quel physicien et mathématicien français a établi en 1824 le principe fondamental du cycle thermodynamique qui porte son nom dans son ouvrage "Réflexions sur la puissance motrice du feu" ? [[Sadi Carnot]] <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a été le premier à formuler le concept de machine thermique idéale, établissant ainsi les bases de la seconde loi de la thermodynamique dans la première moitié du XIXe siècle ? [[Sadi Carnot]] <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur de formation, actif au début du XIXe siècle, est crédité d'avoir compris que l'efficacité maximale d'une machine à vapeur dépend de la différence de température entre sa source chaude et son réfrigérant ? [[Sadi Carnot]] <!-- cm003 remplacée 2026-11-23 -->

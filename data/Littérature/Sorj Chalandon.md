@@ -51,11 +51,3 @@ En tant qu'auteur, il a été couronné par plusieurs prix littéraires prestigi
 Un fait peu connu est qu'il a remporté le [[Prix Albert-Londres]] en 1988, un honneur rare pour un journaliste, en reconnaissance de ses reportages sur l'[[Irlande du Nord]], marqués par une immersion et une rigueur exceptionnelles. 
 
 Fait encore plus étonnant, [[Sorj Chalandon]] est également reconnu pour avoir réalisé plusieurs documentaires sur les conflits mondiaux, bien que son nom soit principalement associé à la fiction littéraire en France.
-
-###### Archives questions
-
-Quel écrivain français, ancien grand reporter pour [[Libération]], a remporté le [[prix Albert-Londres]] en 1988 pour ses reportages sur l'[[Irlande du Nord]] et le [[Liban]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a intégré des éléments de son expérience personnelle dans l'œuvre intitulée "[[Mon traître]]", publiée en 2008, qui traite de la trahison en [[Irlande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a reçu le [[prix Goncourt des lycéens]] en 2013 pour le roman "[[Le Quatrième Mur]]", inspiré par sa propre rencontre avec un metteur en scène grec ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

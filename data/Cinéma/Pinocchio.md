@@ -41,7 +41,3 @@ Dans quel film d'animation de [[Guillermo del Toro]], sorti en 2022, une marionn
 Le personnage de [[Pinocchio]], issu du roman de [[Carlo Collodi]] publié en 1883, a connu de nombreuses adaptations cinématographiques au fil des ans. La version la plus emblématique reste celle de [[Walt Disney]] sortie en 1940, souvent saluée pour son animation révolutionnaire et sa direction artistique impeccable.
 
 En 2002, [[Roberto Benigni]] a proposé sa propre adaptation en tant que réalisateur et acteur principal, offrant une vision unique et italienne du conte. Plus récemment, en 2022, le cinéaste [[Guillermo del Toro]] a livré une version en stop-motion très remarquée, prouvant que l'histoire de Pinocchio reste intemporelle et continue de fasciner les cinéastes du monde entier.
-
-###### Archives questions
-
-Selon le film de [[Guillermo del Toro]] sorti en 2022, quel personnage de marionnette a été adapté dans un contexte de guerre civile en [[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->

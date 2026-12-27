@@ -43,9 +43,3 @@ Il est surtout connu pour le Grand Incendie de Rome en [[64]], bien que les hist
 Un fait étonnant à son sujet est que [[Néron]] participa personnellement à des compétitions artistiques, gagnant en [[67]] après J.-C. tous les prix d'une tournée en [[Grèce]], y compris des courses de char où il aurait remporté la victoire même après être tombé de son char ! 
 
 Sa mort en [[68]] après J.-C., survenue lors d'une rébellion, mit fin à la dynastie julio-claudienne et fut suivie par une année de chaos politique souvent appelée "l'année des quatre empereurs".
-
-###### Archives questions
-
-Quel dirigeant de [[l'Empire romain]] était connu pour son talent artistique, notamment en musique, et aimait se produire devant le public, ce qui était considéré comme choquant pour un empereur à son époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel empereur, en relation avec la rébellion de [[Boudicca]] en [[Grande-Bretagne]] autour de [[60]] après J.-C., est souvent associé à des dépenses somptuaires et à une gestion controversée du pouvoir qui ont mené à sa destitution et son suicide en [[68]] après J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

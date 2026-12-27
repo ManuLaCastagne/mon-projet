@@ -48,9 +48,3 @@ Elle a également captivé le public international en jouant aux côtés d'[[Alf
 En plus du cinéma, elle s'est illustrée au théâtre et à la télévision, renforçant sa réputation par sa polyvalence, notamment dans la série française "[[Cap des Pins]]" dans les années 1990. 
 
 Sa carrière, riche en collaborations avec des réalisateurs de renom, en fait une figure incontournable du cinéma francophone, laissant une empreinte indélébile dans l'histoire du septième art.
-
-###### Archives questions
-
-Dans un téléfilm de 1977, quelle actrice joue le rôle principal de [[Véronique d'Hergemont]], dans une adaptation du roman de [[Maurice Leblanc]], [[L'Île aux trente cercueils]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui incarne le personnage de [[Christine Darbon]] dans "[[Baisers volés]]" de Truffaut en 1968 ? <!-- cm003 remplacée 2026-11-23 -->

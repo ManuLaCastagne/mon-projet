@@ -36,7 +36,3 @@ Dans des cultures comme celle de [[Louisiane]], l'écrevisse, souvent appelée "
 Fait étonnant : les écrevisses ont la capacité de régénérer leurs membres perdus, une caractéristique qui fascine les chercheurs et qui pourrait être mentionnée dans des quiz.
 
 Les écrevisses font également partie du folklore de plusieurs cultures, symbolisant la persévérance et l'adaptation, illustrant souvent l'idée que même les plus petites créatures peuvent avoir un impact important.
-
-###### Archives questions
-
-En France, quel crustacé d'eau douce pouvant être dit à pattes blanches ou à pattes rouges qui creuse un terrier lorsque le niveau des eaux baisse ? <!-- cm003 remplacée 2026-11-23 -->

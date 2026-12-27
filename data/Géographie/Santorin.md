@@ -52,11 +52,3 @@ Le principal village de l'île, [[Fira]], offre une vue imprenable sur la mer É
 Un fait étonnant sur [[Santorin]] est qu'elle abrite l'un des plus vieux vignobles du monde; en effet, la tradition viticole sur l'île remonte à plus de 3 500 ans, avec des [[Cépages|cépages]] uniques comme l'Assyrtiko.
 
 En 1956, un séisme de magnitude 7,7 a frappé l'île, causant des dommages significatifs et forçant de nombreuses familles à quitter [[Santorin]], un événement qui a marqué durablement l'histoire contemporaine de l'île.
-
-###### Archives questions
-
-Quel archipel grec est souvent associé à la légendaire [[Atlantide]] en raison de son histoire géologique et de son effondrement suite à une éruption ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île est le site du village pittoresque de [[Oia]], célèbre pour ses couchers de soleil et ses maisons blanchies à la chaux surplombant la mer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île volcanique de la mer Égée a été dramatiquement transformée par une éruption massive vers 1613 avant J.-C., laissant un cratère inondé connu sous le nom de caldeira ? <!-- cm003 remplacée 2026-11-23 -->

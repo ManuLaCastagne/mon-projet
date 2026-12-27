@@ -41,11 +41,3 @@ Il est devenu le 197e pape de l'[[Église catholique]], succédant à [[Jean XXI
 Fait peu connu, [[Benoît XII]] a été le premier pape à s'installer de façon permanente au [[Palais des Papes]] d'[[Avignon]], renforçant ainsi la période de la papauté d'[[Avignon]], de 1309 à 1377. 
 
 Son pontificat, qui a duré jusqu'à sa mort en 1342, est également marqué par des réformes administratives ambitieuses visant à améliorer la gouvernance de l'Église.
-
-###### Archives questions
-
-Quel [[pape]] a régné de 1334 à 1342 et est connu pour avoir déplacé le siège de la [[papauté]] à [[Avignon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[pape]] a ordonné la construction du Palais des [[Papes]] à [[Avignon]] en 1334 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[souverain pontife]] a cessé la pratique des [[annates]], un impôt controversé prélevé sur les bénéfices des [[évêchés]] au XIVe siècle ? <!-- cm003 remplacée 2026-11-23 -->

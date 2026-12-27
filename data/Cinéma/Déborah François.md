@@ -45,11 +45,3 @@ Elle a remporté le [[César]] du meilleur espoir féminin en 2009 pour son rôl
 Fait peu connu, ses débuts cinématographiques se sont faits à 18 ans lorsqu'elle a interprété un rôle majeur dans le film primé [[L'Enfant]] des frères [[Dardenne]], en 2005, qui a reçu la [[Palme d'Or]] au [[Festival de Cannes]]. 
 
 En plus de ses succès au cinéma, elle a également été mannequin pour la marque Kitsuné, ce qui souligne sa polyvalence dans l'industrie du divertissement.
-
-###### Archives questions
-
-Quelle actrice belge, née en [[1987]] à [[Liège]], a remporté le [[César du meilleur espoir féminin]] pour son rôle dans le film [[Le Premier Jour du reste de ta vie]] en [[2009]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice belge a été révélée à seulement 17 ans dans le film [[L’Enfant]] des [[frères Dardenne]], Palme d’or au [[Festival de Cannes]] en 2005 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice belge francophone, récompensée par le César du meilleur espoir féminin en 2009 pour Le Premier Jour du reste de ta vie, a également tenu le rôle principal dans La Délicatesse aux côtés d’[[Audrey Tautou]] ? <!-- cm003 remplacée 2026-11-23 -->

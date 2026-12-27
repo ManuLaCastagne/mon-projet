@@ -46,11 +46,3 @@ Il est surtout connu pour ses "Propos", des réflexions philosophiques publiées
 Fait étonnant, peu connu du grand public, [[Alain]] a été un fervent partisan de la paix pendant la [[Première Guerre mondiale]], ce qui l'a mené à refuser la [[Légion d'honneur]] en 1936, une démarche rare pour une personnalité de son envergure. 
 
 Il est mort en 1951, laissant derrière lui une œuvre philosophique qui continue d'être étudiée aujourd'hui, particulièrement son impact sur l'éducation et la politique.
-
-###### Archives questions
-
-Quel philosophe français né en [[1868]], connu pour ses Propos, a influencé des penseurs dans divers domaines tels que [[Simone Weil]] et [[Jean-Paul Sartre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, de son vrai nom [[Émile-Auguste Chartier]], a enseigné au lycée [[Henri-IV]] à partir de [[1909]], transmettant sa pensée humaniste à plusieurs générations ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel intellectuel français a reçu le grand prix de littérature de l'[[Académie française]] en [[1951]] pour l'ensemble de son œuvre philosophique et littéraire ? <!-- cm003 archivée 2026-11-23 -->

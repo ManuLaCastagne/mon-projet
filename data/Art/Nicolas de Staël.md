@@ -51,9 +51,3 @@ Né en 1914 à [[Saint-Pétersbourg]], il émigre en France en 1938, où son œu
 Fait étonnant, en 1954, lors d'une exposition à [[New York]], il vend toutes les toiles exposées en une seule journée, un exploit rare à l'époque. 
 
 Sa carrière, bien que courte, s'arrête brusquement en 1955, lorsqu'il décède tragiquement à Antibes, mais il laisse derrière lui un impact durable sur l'histoire de l'art moderne.
-
-###### Archives questions
-
-Quel artiste, ayant fui la [[Russie]] après la [[Révolution d'Octobre]], a réussi à influencer le mouvement de l'[[art moderne]] en France au début des années 1950 avec ses tableaux aux couleurs audacieuses ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, connu pour ses œuvres abstraites et ses innovations dans le domaine de la couleur, a été profondément touché par les paysages méditerranéens lors d'un séjour à [[Antibes]] en 1953 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

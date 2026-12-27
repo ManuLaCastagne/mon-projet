@@ -48,9 +48,3 @@ En 2012, il devient le premier acteur noir à recevoir le [[César du meilleur a
 Un fait étonnant à propos d'Omar est qu'il possède également un talent pour la musique ; il a en effet collaboré avec le groupe [[Earth, Wind & Fire]] pour leur album "[[Illumination]]", sorti en 2005.
 
 En 2021, il a encore élargi sa popularité mondiale en tenant le rôle principal dans la série à succès de [[Netflix]], "Lupin", inspirée des aventures d'[[Arsène Lupin]].
-
-###### Archives questions
-
-Quel acteur a collaboré avec [[Fred Testot]] pour former le duo comique [[Omar et Fred]], célèbre pour son émission [[Service après-vente des émissions]] diffusée de 2005 à 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a prêté sa voix au personnage de [[L'Âne]] en version française dans le film [[Shrek 4]] sorti en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

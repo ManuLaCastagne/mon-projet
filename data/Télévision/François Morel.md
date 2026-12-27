@@ -43,9 +43,3 @@ En plus de son talent d'acteur, il s'est distingué dans la série culte [[Kaame
 Un fait étonnant concernant [[François Morel]] est sa participation inattendue à l'émission télévisée de records [[Qui sera le meilleur... ce soir ?]], en 2009, où il a impressionné le public en récitant, de manière comique, la liste des stations du [[métro parisien]] sans aucune interruption. 
 
 En outre, il continue d'enchanter le public avec ses chroniques hebdomadaires sur [[France Inter]], où il se montre souvent critique et poétique tout en abordant divers sujets d'actualité.
-
-###### Archives questions
-
-Quel acteur a rejoint en [[2014]] l'équipe de l'émission [[Le Masque et la Plume]] sur [[France Inter]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chroniqueur de l'émission [[La Bande originale]] a fait ses débuts sur [[France Inter]] en [[2013]] ? <!-- cm003 remplacée 2026-11-23 -->

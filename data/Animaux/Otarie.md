@@ -20,7 +20,6 @@ culture_g_justification: "Animal marin bien connu, exploitable en zoologie, comp
 revue_claude: 2026-12-02
 ---
 
-
 ![Image de Otarie](https://upload.wikimedia.org/wikipedia/commons/7/7c/Zalophus_californianus_%28Otarie_de_Californie%29_-_422.jpg)
 
 ###### Questions
@@ -31,7 +30,3 @@ Quel mammifère marin, dont certaines espèces sont appelées lions de mer, se d
 Les otaries, membres de la famille des Otariidae, habitent principalement les régions côtières des océans Pacifique et Atlantique. Le plus grand représentant, l'otarie de [[Steller]], peut atteindre une longueur impressionnante de 3 mètres et un poids de 1 000 kg, et a été décrit pour la première fois en 1741 par le naturaliste allemand [[Georg Wilhelm Steller]]. 
 
 Contrairement à leurs cousines les phoques, les otaries possèdent des oreilles externes visibles et peuvent tourner leurs nageoires arrière vers l'avant pour marcher sur terre, un atout majeur pour leur mobilité terrestre. Un fait étonnant sur les otaries est que l'otarie de Californie détient le record de plongée le plus profond parmi les espèces d'otaries, ayant été enregistrée à une profondeur de 274 mètres en 1985, démontrant leur adaptation étonnante aux environnements marins.
-
-###### Archives questions
-
-Quel animal a une capacité impressionnante à jongler avec des objets et a été popularisé dans les années [[1970]] par le film [[L'Otarie de Kingston]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

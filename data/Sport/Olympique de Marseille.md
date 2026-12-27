@@ -41,9 +41,3 @@ Ce club est le premier et le seul club français à avoir remporté la prestigie
 Un fait étonnant, et peu connu, est que l'OM a été le plus jeune club à atteindre la finale de cette compétition, marquant ainsi un jalon dans les compétitions européennes à l'époque. 
 
 Enfin, la [[Ville de Marseille]] est connue pour sa passion débordante pour le football, ce qui se traduit par l'incroyable ferveur des supporters du [[Stade Vélodrome]], où l’[[OM]] joue ses matchs à domicile.
-
-###### Archives questions
-
-Quel club a été fondé en [[1899]] et a pour symbole le [[trident]], représentant la mer, en raison de sa connexion historique avec la ville portuaire de [[Marseille]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le seul club de football français à avoir remporté la [[Ligue des champions de l'UEFA]], en [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->

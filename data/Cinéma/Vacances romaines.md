@@ -44,9 +44,3 @@ Quel film de [[William Wyler]], sorti en 1953, raconte la fugue d'une princesse 
 ###### Description
 
 [[Vacances romaines]], un film emblématique du cinéma sorti en 1953, est réalisé par [[William Wyler]]. Ce classique met en vedette [[Audrey Hepburn]], dans le rôle de la princesse [[Ann]], et [[Gregory Peck]], dans celui du journaliste [[Joe Bradley]]. C'est grâce à sa performance impressionnante dans ce film qu'Audrey Hepburn a remporté l'[[Oscar de la meilleure actrice]] en 1954. Tourné principalement dans les rues pittoresques de Rome, le film est célèbre pour ses scènes inoubliables, telles que la balade en scooter Vespa, devenue iconique au fil des décennies.
-
-###### Archives questions
-
-Quel film, réalisé par [[William Wyler]], marque les débuts américains de [[Gregory Peck]] aux côtés d'[[Audrey Hepburn]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film historique a remporté l'Oscar de la meilleure actrice en 1954 grâce à la performance de [[Audrey Hepburn]] ? <!-- cm003 remplacée 2026-11-23 -->

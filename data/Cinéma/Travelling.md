@@ -41,7 +41,3 @@ Le concept de [[Travelling Cinéma]] joue un rôle essentiel dans le langage vis
 La technique, qui consiste à monter la caméra sur des rails pour assurer un mouvement fluide, vient renforcer l'intensité narrative, comme dans le film "[[Les Sentiers de la Gloire]]" de [[Stanley Kubrick]] en 1957.
 
 Au fil des décennies, le travelling devient un outil prisé et diversifié dans le cinéma, permettant des innovations stylistiques notables, comme dans "[[Le Parrain]]" de [[Francis Ford Coppola]] en 1972.
-
-###### Archives questions
-
-Dans quel type de prise de vue, exemplifié par le film [[2001: A Space Odyssey]] réalisé par [[Stanley Kubrick]] en 1968, la caméra se déplace-t-elle parallèlement à l'action pour offrir une perspective dynamique et captivante ? <!-- cm003 archivée 2026-11-23 -->

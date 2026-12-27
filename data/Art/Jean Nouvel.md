@@ -48,11 +48,3 @@ Il est célèbre pour des œuvres emblématiques telles que l'[[Institut du Mond
 Peu de gens savent que [[Jean Nouvel]] a été le premier Français à recevoir le prestigieux [[Prix Pritzker]], souvent considéré comme le "Nobel de l'architecture", en 2008. 
 
 Son style audacieux et innovant s'exprime également dans des projets internationaux majeurs, comme la [[Tour Agbar]] à Barcelone, terminée en 2005.
-
-###### Archives questions
-
-Qui est l'architecte à l'origine de la célèbre [[Tour Agbar]] à [[Barcelone]], un gratte-ciel emblématique inauguré en 2005 pour son design innovant en forme de cylindre ? <!-- cm003 remplacée 2026-11-23 -->
-
-A quel architecte doit-on l'[[Institut du Monde arabe]] à Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre architecte français est responsable de la conception du [[Musée du Quai Branly]] à [[Paris]], inauguré en 2006 et qui intègre la nature et la végétation dans son architecture ? <!-- cm003 remplacée 2026-11-23 -->

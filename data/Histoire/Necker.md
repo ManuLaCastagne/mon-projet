@@ -43,11 +43,3 @@ Il est surtout connu pour avoir été le directeur général des Finances de [[L
 Un fait étonnant est que [[Necker]] fut un des premiers à introduire la transparence budgétaire en France en publiant en 1781 le "Compte rendu au Roi", ce qui était révolutionnaire pour l'époque. 
 
 Il est également le père de [[Madame de Staël]], célèbre écrivaine et figure du mouvement romantique, ajoutant une autre dimension notable à son héritage culturel.
-
-###### Archives questions
-
-Quel nom porte l'édifice religieux bâti au [[XIVe siècle]] à [[Genève]], où le célèbre banquier et homme politique [[Jacques Necker]] est enterré ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ministre des Finances sous [[Louis XVI]], connu pour sa tentative de réformer les finances du royaume en [[1781]], prédécesseur direct de [[Calonne]], partage son nom avec l'hôpital pédiatrique de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel hôpital parisien, fondé en [[1778]], est le premier au monde à avoir institué une unité de soins spécifiquement pour les enfants malades sous la direction de [[Jean-Marie Charpentier]] ? <!-- cm003 remplacée 2026-11-23 -->

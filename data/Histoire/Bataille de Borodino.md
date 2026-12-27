@@ -37,7 +37,3 @@ Quelle bataille, qualifiée de « bataille des géants », oppose en 1812 la Gra
 La [[Bataille de Borodino]] a eu lieu le 7 septembre 1812 près du village de [[Borodino]], à environ 125 kilomètres à l'ouest de [[Moscou]], lors de la campagne de Russie de [[Napoléon Bonaparte]]. Cette confrontation, opposant les forces françaises aux armées russes dirigées par le général [[Mikhaïl Koutouzov]], est considérée comme l'une des batailles les plus sanglantes des guerres napoléoniennes, avec près de 70 000 victimes en une seule journée.
 
 Les forces françaises, bien que victorieuses sur le champ de bataille, peinèrent à tirer un avantage stratégique majeur, car les troupes russes parvinrent à se retirer en bon ordre. Un fait étonnant concernant cette bataille est que [[Léon Tolstoï]], né à [[Yasnaya Polyana]], évoque cet événement de manière détaillée dans son célèbre roman "[[Guerre et Paix]]", en le décrivant comme un tournant dramatique qui symbolise le début de la défaite de [[Napoléon Bonaparte]] en Russie.
-
-###### Archives questions
-
-Quelle bataille décisive de l'histoire napoléonienne a eu lieu sur une seule journée et est aussi connue sous le nom de [[bataille de Moskova]] ? <!-- cm003 remplacée 2026-11-23 -->

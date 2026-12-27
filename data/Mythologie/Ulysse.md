@@ -42,9 +42,3 @@ Ce rusé roi d'[[Ithaque]] est célèbre pour sa participation à la guerre de [
 Un fait étonnant est qu'Ulysse a été le seul personnage des récits homériques à ne jamais accéder directement à l'Olympe, permettant à [[Homère]] de souligner son humanité et sa ruse plutôt que des attributs divins, ce qui pourrait intéresser les amateurs de quiz sur les dieux et héros de la mythologie. 
 
 De plus, Ulysse est souvent décrit comme le préféré de la déesse [[Athéna]], qui l'aidait régulièrement grâce à ses conseils avisés et ses interventions stratégiques, un détail essentiel lorsqu'on explore les relations divines et humaines de l'Antiquité.
-
-###### Archives questions
-
-Quel roi d'[[Ithaque]] est connu pour avoir conçu le fameux stratagème du [[cheval de Troie]], permettant aux Grecs de vaincre la ville de [[Troie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage mythologique a inspiré le poème épique intitulé [[L'Odyssée]], composé par [[Homere]] vers 800 av. J.-C. ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

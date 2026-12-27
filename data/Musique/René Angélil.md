@@ -51,9 +51,3 @@ Né à [[Montréal]] en 1942, il a commencé sa carrière musicale dans les ann�
 Un fait étonnant sur René est qu'il aurait misé l'avenir de [[Céline Dion]] sur une table de poker à [[Las Vegas]] en 1981, persuadé du potentiel hors du commun de la jeune chanteuse. Ce pari audacieux s'est avéré payant puisqu'il l'a accompagnée vers une carrière internationale couronnée de succès. 
 
 Il a été décoré de l'Ordre du Canada en 2013, soulignant son influence notable sur l'industrie musicale à travers le monde.
-
-###### Archives questions
-
-Quel chanteur et manager a produit la performance historique de [[Céline Dion]] à l'[[Eurovision Song Contest]] en 1988 où elle a remporté la première place pour la [[Suisse]] avec la chanson "Ne partez pas sans moi" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel manager québécois a découvert [[Céline Dion]] en 1981 lorsqu'elle avait seulement 12 ans et a par la suite signé un partenariat pour gérer sa carrière musicale ? <!-- cm003 remplacée 2026-11-23 -->

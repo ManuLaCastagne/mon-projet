@@ -44,9 +44,3 @@ Les "Très Riches Heures du duc de Berry" sont un célèbre manuscrit enluminé 
 Un fait étonnant est que ce manuscrit a été interrompu par la mort des enlumineurs, les frères Limbourg, et probablement par la mort de [[Jean de Berry]] lui-même en 1416 ; il a été achevé au milieu du XVe siècle par [[Jean Colombe]]. 
 
 Les "Très Riches Heures" se distinguent par leur calendrier illustré, qui représente chaque mois avec des scènes de la vie quotidienne, un détail minutieux qui permet d'obtenir des informations précieuses sur la société médiévale et est souvent sujet à des questions dans les quiz culturels.
-
-###### Archives questions
-
-Dans quel livre, considéré comme le sommet de l'enluminure française, trouve-t-on des scènes telles que le [[Zodiaque]] et les [[Heures Canoniques]], commandé par un membre éminent de la famille royale de France au début du [[XVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre manuscrit enluminé, commandé par [[Jean de France, duc de Berry]], est considéré comme l'un des chefs-d'œuvre de l'art médiéval et a été réalisé principalement entre 1412 et 1416 ? <!-- cm003 remplacée 2026-11-23 -->

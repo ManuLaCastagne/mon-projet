@@ -34,11 +34,3 @@ Originaire de [[l'Australie]] et des [[îles indonésiennes]], il est souvent ap
 Dans certaines cultures, il symbolise la persévérance et l'espoir, en raison de sa capacité à s'adapter à divers environnements. 
 
 Fait étonnant : le [[Diamant mandarin]] est souvent utilisé dans la recherche scientifique pour étudier l'apprentissage du chant et la plasticité cérébrale chez les [[Oiseaux|oiseaux]], ce qui en fait un modèle important en neurobiologie.
-
-###### Archives questions
-
-Quel oiseau est connu pour sa capacité à apprendre des chants en imitant fidèlement des sons divers, y compris des bruits artificiels comme ceux produits par un téléphone portable ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel petit oiseau australien, au bec rouge, a été utilisé dans les années [[1960]] pour des recherches scientifiques sur la conscience en raison de sa capacité à reconnaître son propre reflet dans un miroir ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, au style parenté avec l'[[Australie]] et particulièrement prisé en [[Aviculture]], est souvent observé dans les expériences de sélection naturelle pour comprendre la coloration et la communication chez les espèces aviaires ? <!-- cm003 archivée 2026-11-23 -->

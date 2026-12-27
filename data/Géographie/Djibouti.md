@@ -40,9 +40,3 @@ Quel pays de la [[Corne de l'Afrique]] accueille des bases militaires française
 ###### Description
 
 [[Djibouti]], situé dans la Corne de l'Afrique, est une république indépendante depuis 1977, après avoir été sous domination française. La capitale, qui porte également le nom de Djibouti, est le cœur économique et culturel du pays, abritant le port de [[Djibouti]], essentiel pour le commerce régional. Le pays possède une diversité ethnique marquée, avec les [[Issas]] et les [[Afar]]s représentant les principaux groupes ethniques. En 2018, la construction de la première base militaire chinoise à Djibouti a accentué l'importance stratégique du pays sur la scène internationale.
-
-###### Archives questions
-
-Quel pays de la [[Corne de l'Afrique]] abrite l'un des déserts les plus chauds au monde, le [[désert du Grand Bara]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation, située sur la côte est de l'[[Afrique]] et bordée par la [[Mer Rouge]], abrite l'une des plus grandes bases militaires étrangères avec des installations américaines, françaises et chinoises ? <!-- cm003 remplacée 2026-11-23 -->

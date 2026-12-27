@@ -45,9 +45,3 @@ La voix suave de [[Gainsbourg]] et la mélodie envoûtante ont contribué à ren
 Peu de gens le savent, mais la chanson a été enregistrée en une seule prise, démontrant ainsi le talent et le professionnalisme inégalés de l'artiste. 
 
 [[L'Eau à la bouche]] a depuis été repris par de nombreux artistes à travers les décennies, témoignant de son influence durable dans la culture musicale francophone.
-
-###### Archives questions
-
-Quel titre interprété par [[Serge Gainsbourg]] a été écrit spécifiquement pour le film éponyme, un film dramatique français sorti en 1960 mettant en vedette [[Bernadette Lafont]] et [[François Brion]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre musicale de 1960, interprétée par [[Serge Gainsbourg]], associe la musique à l'émergence de la [[Nouvelle Vague]] dans le cinéma français, particulièrement avec le film de [[Jacques Doniol-Valcroze]] ? <!-- cm003 remplacée 2026-11-23 -->

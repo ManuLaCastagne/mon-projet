@@ -35,11 +35,3 @@ Quel groupe écossais publie en 2022 la compilation « Hits to the Head » ?
 ###### Description
 
 [[Franz Ferdinand]] est un groupe de rock indépendant originaire de [[Glasgow]], en [[Écosse]], formé en 2002. Un fait étonnant concernant [[Franz Ferdinand]] est leur nom emprunté à l'archiduc [[François-Ferdinand de Habsbourg]], dont l'assassinat en 1914 a déclenché la [[Première Guerre mondiale]]. Leur album éponyme, sorti en 2004, a été certifié disque d'or aux [[États-Unis]], un rare accomplissement pour un groupe de rock indépendant de l'époque. Avec des succès tels que "Take Me Out", le groupe a réussi à vendre plus de trois millions d'exemplaires de son premier album à travers le monde.
-
-###### Archives questions
-
-Quel groupe [[indie/rock]] formé à [[Glasgow]] en [[2002]] est célèbre pour son mélange de [[post-punk revival]] et de [[pop danceable]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a sorti en [[2022]] un best-of intitulé [[Hits to the Head]] et est réputé pour ses performances scéniques énergiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe originaire de Glasgow a interprété "Take me Out" en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

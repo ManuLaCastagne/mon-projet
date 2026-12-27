@@ -49,11 +49,3 @@ Fils du célèbre humoriste [[Guy Bedos]], il a su se faire un prénom dans le m
 Un fait étonnant peu connu à son sujet est qu'il a remporté le [[César]] du meilleur scénario original en 2020 pour son film "[[La Belle Époque]]", succès critique qui a réuni plus de 1,3 million de spectateurs en salles. 
 
 En 2013, il a également fait parler de lui par sa chronique controversée dans l'émission "On n'est pas couché", marquant durablement le paysage audiovisuel français.
-
-###### Archives questions
-
-En 2011, quel chroniqueur de [[On n'est pas couché]] a marqué les esprits avec ses critiques acérées avant de quitter l'émission après une seule saison ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans l'émission de [[The Voice]] de 2015, qui a participé en tant que coach invité malgré son statut de scénariste et non de chanteur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humoriste et réalisateur a été l'un des invités mystères dans l'émission "[[Mask Singer]]" en 2020, sous le masque de la bouche ? <!-- cm003 remplacée 2026-11-23 -->

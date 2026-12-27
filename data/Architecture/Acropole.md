@@ -47,7 +47,3 @@ Fait étonnant, la précision des joints entre les blocs de marbre du [[Parthén
 Inscrite au patrimoine mondial de l'UNESCO en 1987, l'[[Acropole]] est non seulement une prouesse architecturale, mais elle a également servi d'inspiration pour de nombreux bâtiments gouvernementaux à travers le monde.
 
 En 491 avant J.-C., le site subit les destructions des Perses avant d'être brillamment restauré pour devenir le centre religieux et culturel de l'[[Athènes]] antique.
-
-###### Archives questions
-
-Quel site abrite le [[Parthénon]], érigé entre [[447 av. J.-C.]] et [[432 av. J.-C.]], et est un symbole emblématique du [[monde antique]] ? <!-- cm003 remplacée 2026-11-23 -->

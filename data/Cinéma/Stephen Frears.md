@@ -46,11 +46,3 @@ Connu pour ses films audacieux et variés, il a dirigé des succès critiques te
 Un fait étonnant est qu'il a été nommé à deux reprises pour l'[[Oscar]] du meilleur réalisateur, mais n'a jamais remporté la prestigieuse récompense. 
 
 En 1988, il a réalisé "Dangerous Liaisons", un film qui a révélé l'étendue de son talent en adaptant des œuvres littéraires complexes à l'écran.
-
-###### Archives questions
-
-Quel cinéaste britannique a réalisé [[The Queen]] avec [[Helen Mirren]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a reçu une nomination pour l'[[Oscar]] du meilleur réalisateur pour le film [[The Grifters]] en [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a dirigé le film [[Les Liaisons dangereuses]] sorti en [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->

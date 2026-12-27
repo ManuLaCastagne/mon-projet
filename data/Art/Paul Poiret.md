@@ -49,11 +49,3 @@ En 1909, il organise l'une des premières grandes expositions de mode qui allie 
 Peu connu du grand public, [[Paul Poiret]] est également reconnu pour être l'un des premiers à avoir aboli le corset en faveur de coupes plus fluides, libérant ainsi la silhouette féminine dès 1906. 
 
 Fait étonnant, en 1911, il lance son propre parfum, "Parfums de [[Rosine]]", devenant ainsi le premier couturier à créer une ligne de parfums, un modèle repris par de nombreux créateurs par la suite.
-
-###### Archives questions
-
-Quel couturier français, connu pour avoir révolutionné la mode au début du XXe siècle, a présenté sa première collection sans corset en 1906 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu célèbre pour avoir organisé l'une des premières campagnes de marketing de mode en organisant un bal somptueux, connu sous le nom de "La Mille et Deuxième Nuit", en 1911 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de mode a lancé en 1911 une ligne de parfums appelée "Parfums de Rosine", une innovation à son époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,11 +34,3 @@ Une caractéristique fascinante est sa capacité relativement rare parmi les ins
 En 2018, une étude scientifique a révélé que certaines espèces de capricornes, comme le [[Capricorne asiatique]], peuvent causer des dommages considérables aux arbres, menant à des pertes financières importantes dans l'industrie forestière. 
 
 De plus, le [[Capricorne géant]], avec une taille pouvant atteindre 15 centimètres, détient le record parmi les plus grands coléoptères d'Europe.
-
-###### Archives questions
-
-Dans quelle famille animale, le [[capricorne]] fait-il partie en tant qu'insecte appartenant à l'ordre des [[Coléoptères]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le surnom couramment utilisé pour désigner le [[capricorne asiatique]], un insecte qui a été découvert pour la première fois en [[1996]] aux [[États-Unis]] et est considéré comme une menace pour les forêts d'[[Amérique du Nord]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom d'une espèce de chèvre sauvage des montagnes, vivant principalement dans les [[Alpes]] et identifiée scientifiquement comme [[Capra ibex]] ? <!-- cm003 archivée 2026-11-23 -->

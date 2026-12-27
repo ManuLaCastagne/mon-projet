@@ -41,9 +41,3 @@ Une figure importante du [[Nouveau Testament]], elle est souvent identifiée com
 Fait étonnant : en 1279, ses reliques auraient été exhumées dans un village français nommé [[Saint-Maximin-la-Sainte-Baume]], ce qui en fait un lieu de pèlerinage majeur. 
 
 [[Marie-Madeleine]] est également parfois associée erronément à la figure de la pécheresse anonyme dans les Évangiles, une confusion qui persiste dans la tradition populaire.
-
-###### Archives questions
-
-Quel est le nom de la fête religieuse célébrée le 22 juillet en l'honneur de [[Marie-Madeleine]], une figure importante du [[Nouveau Testament]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de l'église romaine construite en 1842, connue pour son façade de temple grec et située dans le 8ème arrondissement de [[Paris]] ? <!-- cm003 archivée 2026-11-23 -->

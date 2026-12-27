@@ -45,9 +45,3 @@ Quelle ville accueille en 1940 l'Exposition du monde portugais ?
 ###### Description
 
 [[Lisbonne]], la capitale du [[Portugal]], est située à l'embouchure du fleuve [[Tage]], un emplacement stratégique qui a favorisé son développement. La ville, fondée par les [[Phéniciens]] vers [[1200 av. J.-C.]], a une riche histoire marquée par le tremblement de terre dévastateur de 1755 qui a conduit à sa reconstruction sous la direction du marquis de [[Pombal]]. Avec son célèbre [[pont du 25 Avril]], inauguré en 1966, elle relie les deux rives du fleuve en unissant le quartier de [[Almada]] à la ville. Parmi les sites emblématiques, la [[Tour de Belém]], achevée en 1521, est un témoignage de l'ère des Grandes Découvertes.
-
-###### Archives questions
-
-Dans quelle ville le [[pont du 25 Avril]], construit en 1966, est-il situé et souvent comparé au [[Golden Gate Bridge]] de [[San Francisco]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le seul endroit en [[Europe]] où se trouve un [[océanarium]] majeur inauguré lors de l'[[Exposition universelle de 1998]] ? <!-- cm003 remplacée 2026-11-23 -->

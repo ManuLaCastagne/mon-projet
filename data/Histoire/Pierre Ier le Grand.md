@@ -50,18 +50,6 @@ Un fait étonnant souvent méconnu est que [[Pierre Ier]] mesurait environ 2 mè
 
 Il est également célèbre pour sa "Grande Ambassade", un voyage de deux ans débuté en 1697 à travers l'Europe occidentale, au cours duquel il travailla incognito dans un chantier naval néerlandais pour apprendre les techniques navales de pointe.
 
-###### Archives questions
-
-Quel monarque russe a voyagé incognito en [[1697]] sous le nom de "[[Pierre Mikhaïlovitch]]" pour étudier les techniques navales et industrielles en [[Europe occidentale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tsar de Russie a créé la première flotte militaire moderne de son pays en [[1696]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain a introduit une taxe sur la [[barbe]] en [[1705]], marquant ainsi son effort pour occidentaliser et moderniser la [[Russie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque russe, né en [[1672]] et décédé en [[1725]], est connu pour avoir fondé la ville de [[Saint-Pétersbourg]] en [[1703]] en tant que "fenêtre sur l'Europe" ? <!-- fusion 2026-12-22 : reprise de « Pierre Ier, le Grand », écartée à la main -->
-
-Quel tsar a voyagé incognito à travers [[Europe]] pendant la [[Grande Ambassade]] de [[1697]] à [[1698]] pour apprendre les techniques militaires et industrielles occidentales afin de moderniser son pays ? <!-- fusion 2026-12-22 : reprise de « Pierre Ier, le Grand », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Pierre Ier, le Grand » -->

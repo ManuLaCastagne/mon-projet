@@ -25,7 +25,6 @@ culture_g_justification: "Ville préfectorale française pouvant servir à quelq
 revue_claude: 2026-12-12
 ---
 
-
 ![Image de Bar-le-Duc](https://upload.wikimedia.org/wikipedia/commons/2/23/Bar-le-Duc_Place_Saint-Pierre.jpg)
 
 ###### Questions
@@ -40,7 +39,3 @@ En 1354, elle intègre l'éphémère duché de [[Bar]], un territoire autonome a
 Fait étonnant, [[Bar-le-Duc]] est réputée pour sa confiture de groseilles épépinées à la main avec une plume d'oie, une tradition artisanale remontant à 1344.  
 
 Un record historique attribué à la ville, l’église Saint-Étienne abrite les restes de [[René II]] de Lorraine, vainqueur de la Bataille de Nancy en 1477 qui marque la fin du duché de [[Bourgogne]].
-
-###### Archives questions
-
-Quelle ville lorraine a vu naître en [[1511]] le célèbre humaniste [[Guillaume de Greef]], connu pour son influence durant la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->

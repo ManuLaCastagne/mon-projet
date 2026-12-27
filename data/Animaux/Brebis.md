@@ -36,7 +36,3 @@ Elle appartient à l'ordre des [[Artiodactyles]] et à la famille des [[Bovidés
 La brebis joue un rôle crucial dans de nombreuses cultures, souvent perçue comme un symbole de douceur et de soumission, tandis que sa laine est une ressource textile majeure depuis des millénaires. 
 
 Fait intéressant pour les amateurs de quiz, le mot "brebis" est souvent utilisé en français dans l'expression "brebis galeuse" pour désigner un membre problématique ou indésirable au sein d'un groupe.
-
-###### Archives questions
-
-Dans [[Le Petit Prince]], célèbre livre de [[Antoine de Saint-Exupéry]] publié en [[1943]], quel animal le personnage principal demande-t-il au narrateur de dessiner ? <!-- cm003 archivée 2026-11-23 -->

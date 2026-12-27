@@ -33,9 +33,3 @@ Dans quel sport olympique d'hiver, introduit en [[1992]] aux [[Jeux olympiques d
 ###### Description
 
 Le "Short-track" est une discipline de patinage de vitesse sur piste courte, où les patineurs concourent sur un anneau glacé de 111,12 mètres. Introduit aux [[Jeux olympiques d'hiver]] en [[1992]] à [[Albertville]], ce sport est réputé pour sa vitesse, ses courses tactiques et ses chutes spectaculaires. Ce que beaucoup ignorent, c'est que le record de l'épreuve du 500 mètres a été établi par [[Wu Dajing]] de [[Chine]] avec un temps de 39,505 secondes lors des [[Jeux olympiques de 2018]] à [[Pyeongchang]], battant ainsi le précédent record du monde. Le "Short-track" se distingue par l'origine de plusieurs de ses champions, notamment la ville de [[Montréal]], qui a vu naître plusieurs champions internationaux, illustrant son rôle significatif dans le développement de ce sport dans l'hémisphère nord.
-
-###### Archives questions
-
-Quel sport de vitesse sur glace, originaire de [[Amérique du Nord]], est devenu célèbre pour ses chutes fréquentes et spectaculaires lors des compétitions internationales ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle discipline sportive le titre de champion du monde a-t-il été décerné pour la première fois en [[1976]] lors des [[Championnats du Monde de Gothenburg]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,11 +45,3 @@ Cette phrase est souvent associée au célèbre tableau de [[Le Tintoret]], réa
 Fait étonnant, une toile intitulée "Ecce Homo", peinte par [[Elías García Martínez]], a gagné une notoriété mondiale lorsque sa restauration en 2012, entreprise par une amateur, a été qualifiée de « pire restauration d'art de l'histoire », transformant l'œuvre originale en une image méconnaissable et créant un phénomène culturel et touristique dans le petit village de [[Borja]] en [[Espagne]]. 
 
 En littérature, "Ecce Homo" est également le titre de l'autobiographie philosophique de [[Friedrich Nietzsche]], publiée en 1908, dans laquelle le philosophe allemand explore sa propre vie et œuvre avec une profondeur introspective fascinante.
-
-###### Archives questions
-
-Quel livre, écrit par [[Friedrich Nietzsche]], contient des sections intitulées [[« Pourquoi je suis si sage »]], [[« Pourquoi je suis si intelligent »]] et [[« Pourquoi j'écris de si bons livres »]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre autobiographique publiée en 1908 par [[Friedrich Nietzsche]], où il explore sa propre philosophie et critique ses contemporains ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'ouvrage qui a pour sous-titre [[« Comment on devient ce que l'on est »]] et qui a été écrit par [[Friedrich Nietzsche]] en 1888 avant d'être publié posthumément ? <!-- cm003 remplacée 2026-11-23 -->

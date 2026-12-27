@@ -34,7 +34,3 @@ Le [[Polatouche]], aussi appelé écureuil volant de Sibérie, est un petit mamm
 Le polatouche joue souvent un rôle culturel dans le folklore sibérien, où il est considéré comme un symbole de liberté et d'agilité grâce à sa capacité à "voler" d'arbre en arbre. 
 
 Fait étonnant : bien qu'il soit appelé écureuil volant, le polatouche ne vole pas vraiment mais utilise une membrane appelée patagium pour planer sur des distances allant jusqu'à 90 mètres, une question souvent posée dans les quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel animal arboricole, doté d'une fourrure douce et épaisse, fut introduit pour la première fois en [[Finlande]] au milieu des années 1800 ? <!-- cm003 archivée 2026-11-23 -->

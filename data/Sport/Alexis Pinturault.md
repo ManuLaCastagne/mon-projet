@@ -46,9 +46,3 @@ En 2021, il a remporté le classement général de la Coupe du monde de ski alpi
 Un fait étonnant est qu'Alexis Pinturault a également remporté 34 victoires en Coupe du monde, ce qui le place parmi les skieurs français les plus titrés de l'histoire, dépassant de grands noms comme [[Jean-Claude Killy]]. 
 
 En plus de son palmarès impressionnant, il est également un passionné de jeux vidéo, ce qui l’aide à améliorer sa concentration et sa stratégie lors des compétitions.
-
-###### Archives questions
-
-Quel skieur a été désigné porte-drapeau de la délégation française aux [[Jeux olympiques d'hiver]] de [[Pékin]] en [[2022]] ? <!-- cm003 archivée 2026-11-23 -->
-
-En 2019, quel skieur alpin français a remporté la coupe du monde de combiné pour la quatrième fois de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

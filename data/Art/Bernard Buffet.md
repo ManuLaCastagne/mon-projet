@@ -53,11 +53,3 @@ Il devient célèbre très jeune, remportant le premier prix de la [[Critique]] 
 Un fait étonnant sur Buffet est qu'en 1971, il est élu membre de l'[[Académie des beaux-arts]] à seulement 43 ans, ce qui en fit l'un des plus jeunes membres de cette institution prestigieuse.
 
 [[Bernard Buffet]] est également connu pour ses nombreuses représentations de clowns, symbolisant souvent la mélancolie, et ses œuvres continuent d'être exposées dans le monde entier après sa mort en 1999.
-
-###### Archives questions
-
-Quel peintre français, souvent associé aux idées de [[pop art]] et qui a influencé l'iconographie artistique des [[Trente Glorieuses]], s'est marié à [[Annabel Schwob]] en 1958 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre français, célèbre pour ses œuvres expressionnistes, a remporté le [[Prix de la critique]] à seulement 19 ans en 1948 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a peint la célèbre série de [[toiles sur le clown]] mélancolique, qui a débuté en 1955, et souligné l'essence tragique de la figure clownesque ? <!-- cm003 remplacée 2026-11-23 -->

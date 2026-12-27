@@ -41,9 +41,3 @@ Les [[Suffragettes]] étaient un mouvement militant en faveur du droit de vote d
 En 1913, [[Emily Davison]], une fervente militante, a choqué le public en se jetant délibérément sous le cheval du roi [[George V]] lors du [[Sport/Derby d'Epsom]], acte qui a mené à sa mort et galvanisé le mouvement suffragiste. Les [[Suffragettes]] ont joué un rôle crucial dans l'obtention du droit de vote pour les femmes de plus de 30 ans au Royaume-Uni en 1918, une étape déterminante vers l'égalité des sexes.
 
 Un fait peu connu est que certaines militantes ont utilisé le code Morse pour communiquer discrètement pendant leur détention en prison, exploitant la plomberie pour transmettre des messages à travers les cellules.
-
-###### Archives questions
-
-Quel était le nom du mouvement militant féminin qui a mené une campagne intense pour obtenir le droit de vote des femmes en [[Royaume-Uni]] au début du XXe siècle, notamment sous la direction de [[Emmeline Pankhurst]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle était l'organisation fondée en 1903 par [[Emmeline Pankhurst]] et ses filles pour lutter contre les inégalités politiques et obtenir le droit de vote pour les femmes au [[Royaume-Uni]] pendant les premières décennies du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

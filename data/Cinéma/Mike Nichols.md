@@ -49,9 +49,3 @@ Né en 1931 à Berlin, [[Mike Nichols]] a fui l'Allemagne nazie avec sa famille 
 Son film "[[Le Lauréat]]" (1967), pour lequel il a remporté l'[[Oscar]] du meilleur réalisateur, est souvent cité comme un chef-d'œuvre du cinéma ayant capturé l'esprit de l'époque des années 60.
 
 Un fait étonnant peu connu est que [[Mike Nichols]] est l'une des rares personnes à avoir obtenu un statut "EGOT", ayant remporté un [[Emmy]], un [[Grammy]], un [[Oscar]], et un [[Tony Award]] au cours de sa carrière.
-
-###### Archives questions
-
-Quel metteur en scène a été à la fois membre de la célèbre troupe d'improvisation [[The Second City]] à [[Chicago]] et a ensuite réalisé des films acclamés comme [[Closer]], sorti en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le cinéaste qui a dirigé l'adaptation scénique et cinématographique de [[Qui a peur de Virginia Woolf?]], remportant un succès critique immédiat lors de sa sortie en 1966 ? <!-- cm003 remplacée 2026-11-23 -->

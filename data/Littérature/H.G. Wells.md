@@ -6,7 +6,3 @@ culture_g_justification: "Pionnier incontournable de la science-fiction, associ�
 ###### Questions
 
 Quel écrivain britannique écrit en 1897 "[[L'homme invisible]]" ?
-
-###### Archives questions
-
-Question : Quel écrivain britannique écrit en 1897 "[[L'homme invisible]]" ? <!-- cm072 deplacer 2026-12-23 -->

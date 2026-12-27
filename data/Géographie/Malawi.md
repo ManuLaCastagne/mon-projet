@@ -46,9 +46,3 @@ La majeure partie de la frontière orientale du pays est dominée par le [[lac M
 Ce lac abrite plus d'espèces de poissons que tout autre lac sur Terre, notamment le [[mbuna]], un type de cichlidé, ce qui lui confère une importance écologique exceptionnelle. 
 
 En 1964, le Malawi a acquis son indépendance de la [[Royaume-Uni]], et cette transition a marqué le début d'une ère de souveraineté nationale pour le peuple malawite.
-
-###### Archives questions
-
-Quelle région de l'[[Afrique]] a accueilli en 1984 la construction du premier [[barrage hydroélectrique]] sur le [[fleuve Shire]] qui alimente le [[lac Malawi]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel pays d'[[Afrique subsaharienne]] se trouve le parc national de [[Liwonde]], créé en 1973 et célèbre pour sa biodiversité, particulièrement ses populations d'éléphants et d'hippopotames ? <!-- cm003 remplacée 2026-11-23 -->

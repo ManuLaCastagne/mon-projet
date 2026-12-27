@@ -41,9 +41,3 @@ Selon la légende, ce monstre vivait dans le marais de [[Lerne]], près d'[[Argo
 Une rencontre décisive avec ce monstre eut lieu lors du second des [[Douze Travaux d'Héraclès]], où [[Héraclès]] parvint à la vaincre avec l'aide de son neveu [[Iolaos]]. 
 
 Fait étonnant, peu connu, l'[[Hydre de Lerne]] avait une des têtes immortelle, ce qui fait qu'elle ne pouvait être complètement détruite sans une stratégie astucieuse ; [[Héraclès]] l'enterra sous un rocher après l'avoir coupée, ce qui est souvent considéré comme un des premiers exemples de solution "définitive" face à un mal apparemment incurable, dans les mythes grecs.
-
-###### Archives questions
-
-Quel être à plusieurs têtes résidant dans les marais de [[Lerne]], célèbre pour avoir empoisonné les flèches d'[[Héraclès]], est l'un des monstres les plus redoutés de la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monstre mythologique, souvent représenté avec neuf têtes, est destiné à mourir si sa tête centrale est tranchée et brûlée, une tâche accomplie avec succès par [[Héraclès]] dans la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->

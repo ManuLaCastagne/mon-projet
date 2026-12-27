@@ -45,7 +45,3 @@ Avant de devenir acteur, il a étudié à la prestigieuse [[Royal Academy of Dra
 Un fait étonnant sur [[Roger Moore]] est qu'il partage le record du plus grand nombre d'apparitions en tant que [[James Bond]] dans sept films, aux côtés de [[Sean Connery]].
 
 En [[1999]], il a été anobli par la reine [[Élisabeth II]] et a reçu le titre de [[Commander of the Order of the British Empire]] pour ses services à l'industrie cinématographique et son engagement humanitaire avec l'[[UNICEF]].
-
-###### Archives questions
-
-Quel acteur a co-animé la cérémonie des [[Oscars]] en [[1983]] aux côtés de [[Liza Minnelli]], [[Walter Matthau]] et [[Dudley Moore]] ? <!-- cm003 archivée 2026-11-23 -->

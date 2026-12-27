@@ -36,9 +36,3 @@ Les origines de ce chien sont souvent attribuées à un croisement entre des rac
 Fait étonnant, en 2017, le [[Bouledogue français]] a atteint une popularité telle qu'il est devenu la race la plus enregistrée au Royaume-Uni, détrônant ainsi le [[Labrador Retriever]], qui dominait depuis 28 ans. 
 
 Dans la culture populaire, des personnalités telles que [[Hugh Jackman]] et [[Lady Gaga]] ont contribué à la notoriété de cette race en adoptant des bouledogues, ajoutant à leur charme en tant qu'animaux de compagnie célèbres.
-
-###### Archives questions
-
-Quel animal avait un rôle important dans les scènes iconiques du film de [[Martin Scorsese]], "[[The Wolf of Wall Street]]", sorti en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de chien a été, en [[1835]], au cœur d'une loi britannique interdisant les combats de chiens ? <!-- cm003 remplacée 2026-11-23 -->

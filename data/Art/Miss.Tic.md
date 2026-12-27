@@ -50,11 +50,3 @@ Elle est particulièrement connue pour ses pochoirs représentant des femmes acc
 En 2007, sa notoriété franchit une nouvelle étape lorsqu'elle devient l'une des premières artistes de street art à être exposée aux côtés des plus grands dans une rétrospective au [[Musée en Herbe]] de [[Paris]]. 
 
 Fait étonnant : [[Miss.Tic]] a été l'une des seules artistes de street art à avoir déposé certaines de ses œuvres à l'[[Institut national de la propriété industrielle]], ce qui est inhabituel pour un art souvent anonyme et éphémère.
-
-###### Archives questions
-
-Qui a créé des œuvres urbaines en [[Paris]] avec des phrases percutantes dans les années 1980 et signé sous le nom de [[Miss Tic]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste française, connue pour ses [[pochoirs]] poétiques, a vu ses œuvres exposées à [[New York]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle street artiste, mêlant art urbain et poésie, a été reconnue pour ses créations engagées depuis l'année 1985 ? <!-- cm003 archivée 2026-11-23 -->

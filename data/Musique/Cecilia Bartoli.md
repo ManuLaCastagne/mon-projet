@@ -48,11 +48,3 @@ Depuis ses débuts professionnels en 1987, elle s'est imposée comme une spécia
 En 2012, un fait étonnant a marqué sa carrière lorsqu'elle est devenue la première chanteuse d'opéra à diriger une maison d'opéra en Suisse, l'[[Opéra de Zurich]], prouvant ainsi son influence grandissante non seulement en tant qu'interprète mais aussi en tant que gestionnaire culturelle. 
 
 Un record impressionnant à son actif est d'avoir vendu plus de dix millions de disques, un accomplissement exceptionnel pour une artiste d'opéra.
-
-###### Archives questions
-
-Quelle interprète a été nommée directrice artistique de l'[[Orchestre de l'Opéra de Monte-Carlo]] en 2016, devenant ainsi la [[première femme]] à occuper ce poste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la mezzo-soprano italienne qui a remporté son premier [[Grammy Award]] en 1995 pour le meilleur enregistrement d'opéra avec l'album [[Rossini: The Siege of Corinth]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre chanteuse d'opéra, née en 1966 à Rome, est reconnue pour son interprétation exceptionnelle de la musique [[baroque]] et sa collaboration fréquente avec l'[[Orchestre de l'Opéra de [[Zurich]]] ? <!-- cm003 remplacée 2026-11-23 -->

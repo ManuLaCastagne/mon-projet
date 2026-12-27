@@ -43,7 +43,3 @@ Ce meurtre a été orchestré par un groupe de sénateurs romains, parmi lesquel
 Un fait étonnant et peu connu est que César aurait reçu 23 coups de poignard, mais selon les historiens, seule la deuxième blessure reçue était mortelle, ce qui a contribué à la confusion et la panique générale. 
 
 L'événement a eu un impact monumental, conduisant à la chute de la République romaine et à l'ascension de l'Empire romain sous [[Auguste]], le fils adoptif de [[Jules César]].
-
-###### Archives questions
-
-Quel événement [[historique]] survenu en [[44 av. J.-C.]] a inspiré la célèbre expression [[latine]] "Et tu, Brute ?" <!-- cm003 remplacée 2026-11-23 -->

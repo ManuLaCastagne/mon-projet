@@ -36,7 +36,3 @@ Ces jeunes [[Chevaux|chevaux]], notamment ceux qui sont estimés pour la course,
 En [[2017]], le yearling [[American Pharoah]], quant à lui, a fait sensation en devenant le premier cheval depuis [[Affirmed]] en [[1978]] à remporter la [[Triple Couronne]] après une interruption de 37 ans. 
 
 Fait étonnant, il est essentiel de noter que le développement physique d'un yearling peut différer grandement en fonction de l'élevage et sa croissance est un indicateur majeur pour les parieurs et les entraîneurs sur son avenir en compétition.
-
-###### Archives questions
-
-Quel est le mot utilisé pour décrire un [[vin]] qui a été produit après le premier millésime mais avant qu'il n'atteigne sa pleine maturité, emprunté du vocabulaire de l'élevage équin ? <!-- cm003 archivée 2026-11-23 -->

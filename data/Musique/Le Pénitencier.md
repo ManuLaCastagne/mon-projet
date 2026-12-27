@@ -7,7 +7,3 @@ revue_claude: 2026-12-19
 ###### Questions
 
 Quelle chanson de [[Johnny Hallyday]], sortie en 1964, est l'adaptation française de ''[[The House of the Rising Sun]]'' ?
-
-###### Archives questions
-
-Quelle chanson de [[Johnny Hallyday]] a été reprise par le groupe [[The Animals]] dans [[House of the Rising Sun]] ? <!-- cm003 remplacée 2026-11-23 -->

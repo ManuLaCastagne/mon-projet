@@ -43,7 +43,3 @@ La série, composée initialement de 39 épisodes, se distingue par son mélange
 Un fait étonnant est que l'un des artefacts fictifs de la série, le [[Grand Condor]], un engin volant doré, a été conçu pour rappeler un véritable condor, emblème de plusieurs civilisations sud-américaines, mais il a aussi inspiré de nombreux jouets et maquettes, devenant un incontournable des produits dérivés des années 1980. 
 
 [[Les Mystérieuses cités d'or]] a marqué les esprits par sa capacité à captiver autant les enfants que les adultes, notamment grâce à sa bande originale composée par [[Haim Saban]] et [[Shuki Levy]], auteurs également de musiques pour d'autres séries cultes de l'époque.
-
-###### Archives questions
-
-Quel programme télévisé pour enfants a été créé par [[Jean Chalopin]] et [[Bernard Deyriès]] en collaboration avec le studio d'animation japonais [[Studio Pierrot]] ? <!-- cm003 remplacée 2026-11-23 -->

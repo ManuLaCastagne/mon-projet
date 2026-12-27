@@ -32,9 +32,3 @@ La région de la [[Biscaye]], avec sa capitale [[Bilbao]], est connue pour sa cu
 Historiquement, la Biscaye faisait partie de l'ancien royaume de [[Navarre]] avant de devenir un territoire sous la couronne de [[Castille]]. 
 
 Un fait intéressant est que le mot "Biscaïen" a aussi été utilisé pour désigner un type de canon de marine réputé puissant, utilisé dans les flottes espagnoles au XVIIe siècle.
-
-###### Archives questions
-
-Comment appelle-t-on le vent violent pouvant souffler sur la côte ouest de la [[France]], notamment autour du [[Golfe de Gascogne]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le synonyme de [[Golfe de Gascogne]] utilisé dans le domaine de la navigation ? <!-- cm003 archivée 2026-11-23 -->

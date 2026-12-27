@@ -38,11 +38,3 @@ On le trouve principalement dans les lacs d'altitude d'[[Europe]] et d'[[Amériq
 Un fait étonnant est que l'[[Omble]] chevalier, une de ses espèces, est capable de vivre à des profondeurs allant jusqu'à 200 mètres, ce qui est rare pour un poisson d'eau douce. 
 
 En 1977, le lac [[Le Bourget]] en [[France]] a été reconnu pour abriter une des plus grandes populations d'ombles chevaliers, un sujet qui peut surprendre dans les quiz de culture générale.
-
-###### Archives questions
-
-Quel poisson d'eau douce, cousin de la truite, est connu pour vivre dans les lacs de [[Savoie]] et a été mentionné dès [[1758]] par [[Carl von Linné]] dans sa première classification ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poisson apprécié pour sa chair savoureuse est également un résident emblématique des rivières et lacs du [[parc national de Yellowstone]] aux [[États-Unis]] depuis sa réintroduction en [[1969]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poisson, célèbre en [[Amérique du Nord]], peut atteindre une longévité allant jusqu'à 25 ans et a été introduit en [[1870]] dans les lacs de [[Scandinavie]] pour en renforcer les populations piscicoles ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,7 +45,3 @@ Adaptée d'une chanson de [[The Black Denim Trousers and Motorcycle Boots]] de [
 Un fait étonnant est que cette adaptation a précédé de nombreuses autres versions à l'international, ce qui témoigne de l'impact culturel de la chanson de [[Piaf]] au-delà des frontières françaises. 
 
 À noter que [[Edith Piaf]] l'a enregistrée en seulement une prise, ce qui est un record de rapidité pour un morceau aussi complexe de son répertoire.
-
-###### Archives questions
-
-Quelle reprise musicale française, publiée dans les années 1950, évoque l'influence de la culture américaine sur la musique française d'après-guerre en s'inspirant d'un titre de [[The Cheers]] ? <!-- cm003 remplacée 2026-11-23 -->

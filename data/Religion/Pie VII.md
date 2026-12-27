@@ -40,9 +40,3 @@ Quel pape restaura la Compagnie de Jésus en 1814, quarante et un ans après sa 
 [[Pie VII]], de son nom de naissance [[Barnaba Chiaramonti]], est né le 14 août 1742 à [[Cesena]], une ville située en [[Italie]]. Il est principalement connu pour avoir été le pape qui a couronné [[Napoléon Bonaparte]] empereur des Français le 2 décembre 1804, bien que l'empereur se soit placé lui-même la couronne sur la tête, un fait marquant de la cérémonie. 
 
 Un fait étonnant et peu connu sur [[Pie VII]] est son arrestation et son emprisonnement sur ordre de [[Napoléon]] en 1809, après avoir excommunié tous ceux impliqués dans l'annexion des États pontificaux. Après l'exil de [[Napoléon]] en 1814, [[Pie VII]] a rétabli l'ordre des Jésuites, qu'avait supprimé un de ses prédécesseurs, le pape [[Clément XIV]], une décision qui a eu un impact significatif sur l'éducation et les missions catholiques à travers le monde.
-
-###### Archives questions
-
-Quel [[pape]] au nom rigolo, emprisonné par [[Napoléon Bonaparte]], est libéré en [[1814]] après avoir signé le [[Concordat de Fontainebleau]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain pontife a restauré la [[Compagnie de Jésus]] en [[1814]], trente et un ans après sa suppression par [[Clément XIV]] ? <!-- cm003 remplacée 2026-11-23 -->

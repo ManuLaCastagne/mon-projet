@@ -7,7 +7,3 @@ revue_claude: 2026-12-27
 ###### Questions
 
 À [[Jérusalem]], quel vestige du [[Temple d'Hérode]], appelé [[Mur de l'Ouest]] par les archéologues, est le lieu de prière le plus saint du judaïsme ?
-
-###### Archives questions
-
-Question : A [[Jérusalem]], quel vestige du [[Temple d'Hérode]], appelé [[Mur de l'Ouest]] par les archéologues... <!-- cm072 corriger 2026-12-23 -->

@@ -34,7 +34,3 @@ Une caractéristique unique qu'ils possèdent est leur paire d'élytres protecte
 Un fait étonnant est que le coléoptère atlas, une espèce gigantesque de [[Dynastinae]], peut atteindre une taille de 13 cm de long, ce qui fait de lui l'un des plus grands coléoptères au monde, surpassé seulement par le [[Titanus giganteus]] d'[[Amazonie]]. 
 
 Le plus ancien fossile de coléoptère a été découvert et date d'environ 270 millions d'années, soit pendant le [[Permien]], établissant les coléoptères comme l'un des plus anciens ordres d'[[Insectes|insectes]] encore existants.
-
-###### Archives questions
-
-Quel est l'ordre d'insectes qui compte parmi ses membres des espèces capables de mimer avec succès des objets inanimés comme les gouttes de pluie pour échapper aux prédateurs, un phénomène étudié intensivement par [[Charles Darwin]] dans les années 1800 ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,9 +45,3 @@ Ils connaissent un immense succès dans les années 1980 avec des titres emblém
 Un fait étonnant à propos de [[Tears for Fears]] est qu'ils ont réalisé un exploit rare en 1985 lorsque trois de leurs singles ont simultanément atteint le top 10 des charts aux [[États-Unis]], ce qui était exceptionnel pour un groupe britannique à cette époque. 
 
 En 2004, après une décennie de séparation, [[Orzabal]] et [[Smith]] se retrouvent et sortent l'album [[Everybody Loves a Happy Ending]], marquant ainsi une nouvelle étape dans leur carrière commune.
-
-###### Archives questions
-
-Qui a sorti le titre emblématique "[[Everybody Wants to Rule the World]]" qui a atteint la première place des charts américains en 1985 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle formation musicale a été influencée par les travaux du psychologue [[Arthur Janov]] et a popularisé la théorie des "pleurs thérapeutiques" dans les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Ils sont connus pour leur résistance farouche à la colonisation européenne, a
 Fait étonnant, peu connu : en 1886, [[Geronimo]] et son groupe de guerriers furent les derniers Amérindiens à se rendre officiellement à l'armée américaine, faisant des Apaches les derniers à résister au processus de pacification du pays après des siècles de lutte.
 
 Une autre figure notable est le chef [[Cochise]], qui participa à la guerre des [[Chiricahua]] dans les années 1860, rendant célèbre sa stratégie de guérilla et ses négociations avec le général [[Oliver Otis Howard]] en 1872, qui aboutirent à la création d'une réserve pour son peuple.
-
-###### Archives questions
-
-Quel nom était donné à un groupe de jeunes délinquants parisiens du début du 20ème siècle, célèbre pour leur violence, qui a inspiré la chanson "La Chanson des [[Apaches]]" de [[Maurice Chevalier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peuple d'Amérique du Nord parlait une langue faisant partie de la famille des langues [[athapascanes]] méridionales, utilisée encore par certaines communautés entre les années [[1800]] et [[1900]] ? <!-- cm003 remplacée 2026-11-23 -->

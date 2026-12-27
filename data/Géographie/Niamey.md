@@ -45,9 +45,3 @@ Quelle capitale a accueilli en juillet [[2019]] le sommet de l'[[Union africaine
 ###### Description
 
 [[Niamey]] est la capitale du [[Niger]], située dans le sud-ouest du pays sur les rives du fleuve [[Niger]]. Fondée au début du XXe siècle, elle est devenue la capitale du Niger en 1926, remplaçant ainsi [[Zinder]]. Cette ville connaît un climat semi-aride, avec une saison des pluies relativement courte, influençant les activités socio-économiques locales. Une institution majeure de la ville est l'[[Université Abdou Moumouni]], nommée ainsi en 1974, qui est un centre clé pour l'éducation et la recherche au Niger.
-
-###### Archives questions
-
-Quel est le nom de la capitale du [[Niger]], située sur la rive ouest du fleuve [[Niger]] et reconnue pour son marché ouvert, le [[Grand Marché de Niamey]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, traversée par le fleuve [[Niger]], a accueilli le [[33e Sommet de l'Union africaine]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

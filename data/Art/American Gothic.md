@@ -41,9 +41,3 @@ Quel tableau souvent parodié montre un fermier et sa fille, souvent pris à tor
 Fait étonnant, très peu connu : la femme représentée dans le tableau est en réalité la sœur de [[Grant Wood]], [[Nan Wood Graham]], et non la femme du fermier, ce qui est une interprétation commune mais incorrecte de l'œuvre.
 
 Le tableau a été exposé pour la première fois à l'[[Art Institute of Chicago]], où il a remporté la médaille d'or et un prix en espèces de 300 dollars, contribuant ainsi à propulser [[Grant Wood]] sur la scène artistique nationale.
-
-###### Archives questions
-
-Quel tableau emblématique de [[Grant Wood]] de 1930 montre un fermier tenant une fourche devant une maison au style de la [[Gothic Revival]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau américain a inspiré de nombreuses parodies et représente un couple, souvent pris pour des maris et femmes, devant un bâtiment au style caractéristique des États-Unis des années 1920 et 1930 ? <!-- cm003 remplacée 2026-11-23 -->

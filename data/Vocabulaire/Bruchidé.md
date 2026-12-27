@@ -24,7 +24,3 @@ Le nom "bruchidé" provient du genre type [[Bruchus]], défini par le naturalist
 Ces coléoptères sont souvent considérés comme des nuisibles dans l'agriculture, notamment en raison de leur impact sur les cultures de haricots et de pois dans des régions comme l'Amérique du Nord et l'Afrique subsaharienne. 
 
 Pour mieux étudier ces ravageurs, des chercheurs, tels que [[Charles Valentine Riley]], ont proposé des méthodes de gestion et de contrôle qui sont encore utilisées aujourd'hui.
-
-###### Archives questions
-
-Quel groupe [[d'insectes]] trouve-t-on souvent dans les plantes légumineuses et est parfois utilisé comme sujet d'étude en [[biologie]] pour comprendre les interactions plantes-insectes ? <!-- cm003 remplacée 2026-11-23 -->

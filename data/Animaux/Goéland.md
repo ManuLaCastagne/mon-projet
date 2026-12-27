@@ -38,9 +38,3 @@ Cet oiseau est largement répandu dans les régions côtières de l'hémisphère
 Les goélands occupent une place symbolique importante dans la culture populaire, souvent vus comme des emblèmes de liberté et associés aux récits maritimes.
 
 Un fait étonnant sur le goéland est sa capacité à boire de l'eau salée grâce à des glandes spécialisées qui expulsent le sel de son système, un détail souvent utilisé dans les questions de quiz télévisés.
-
-###### Archives questions
-
-Quel oiseau marin est connu pour ses habitudes alimentaires opportunistes, souvent associé aux plages du [[sud de la France]], notamment lors des mois estivaux? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été fréquemment étudié par [[Konrad Lorenz]], célèbre éthologue, pour ses recherches sur l'imprégnation en [[1935]]? <!-- cm003 remplacée 2026-11-23 -->

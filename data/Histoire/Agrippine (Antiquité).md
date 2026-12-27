@@ -39,9 +39,3 @@ Quelle femme influente de l'[[Empire Romain]], mère de [[Néron]], a épousé s
 Ce qui est moins connu, c'est qu'elle a également tenté de rallier les légions de [[Germanie]] après la mort de son mari [[Germanicus]], montrant ainsi son ambition politique atypique pour une femme de son époque. 
 
 Agrippine la Jeune, sa fille, née en 15 ap. J.-C., a aussi marqué l'histoire en devenant l'épouse de l'empereur [[Claude]] et la mère de [[Néron]]. Dans une tournure dramatique, elle fut exécutée sur ordre de son propre fils [[Néron]] en 59 ap. J.-C., illustrant les intrigues fatales du pouvoir à Rome.
-
-###### Archives questions
-
-Quel personnage historique, grand-mère de [[Néron]], a été assassinée en [[59]] après J.-C. sur ordre de son propre fils, l'empereur [[Néron]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a joué un rôle crucial dans l'ascension au pouvoir de son frère [[Caligula]] en [[37]] après J.-C. avant de devenir elle-même l'impératrice de [[Rome]] ? <!-- cm003 archivée 2026-11-23 -->

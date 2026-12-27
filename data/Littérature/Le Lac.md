@@ -50,11 +50,3 @@ Il évoque les souvenirs nostalgiques d'une rencontre amoureuse au bord d'un lac
 Un fait étonnant est que le poème "Le Lac" a popularisé le concept du "paysage-état d'âme" en littérature, influençant les écrivains romantiques à travers toute l'Europe au XIXe siècle. 
 
 Malgré son genre poétique, "Le Lac" est devenu une référence fondamentale qui a même été analysée lors de l'épreuve de français du Bac en France, témoignant de son importance dans le patrimoine littéraire.
-
-###### Archives questions
-
-Dans quel poème publié en 1820 dans le recueil [[Méditations poétiques]], [[Alphonse de Lamartine]] évoque-t-il ses souvenirs d'un séjour au bord d'un lac avec sa bien-aimée [[Julie Charles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre poétique d'[[Alphonse de Lamartine]] où l'auteur exprime sa nostalgie et ses réflexions sur le temps qui passe à travers le cadre d'un lac ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre d'[[Alphonse de Lamartine]] appartenant au mouvement du [[Romantisme]] trouve-t-on une méditation sur la fuite du temps inspirée par un paysage lacustre ? <!-- cm003 remplacée 2026-11-23 -->

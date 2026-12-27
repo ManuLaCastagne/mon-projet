@@ -35,9 +35,3 @@ Singulièrement, le Dogue argentin détient le record du "mors le plus puissant"
 Ce chien a été historiquement utilisé pour la chasse au gros gibier, comme le [[puma]] et le [[sanglier]], sur les vastes territoires argentins. 
 
 En [[1964]], la [[Fédération Cynologique Internationale]] (FCI) a officiellement reconnu la race, soulignant ses origines uniques et ses aptitudes remarquables.
-
-###### Archives questions
-
-Quel chien, également connu sous le nom de [[Dogo Argentino]], a été introduit pour la première fois en [[1970]] aux [[États-Unis]] et est souvent utilisé dans les forces de l'ordre en raison de ses compétences de traque et de son courage ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle race canine a été reconnue par le [[United Kennel Club]] en [[2001]] et est réputée pour son tempérament amical envers les humains, tout en étant un excellent gardien ? <!-- cm003 archivée 2026-11-23 -->

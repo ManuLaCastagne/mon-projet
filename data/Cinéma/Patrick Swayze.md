@@ -45,7 +45,3 @@ Avant de connaître le succès à [[Hollywood]], il s'est d'abord distingué par
 Fait étonnant, il a été désigné par le magazine People comme l'"homme le plus sexy de l'année" en 1991, un titre prestigieux dans l'industrie du divertissement. 
 
 En plus de ses succès au cinéma, [[Patrick Swayze]] a également tenté sa chance dans la musique et a enregistré la chanson "She's Like the Wind", qui a atteint le top 10 du Billboard aux États-Unis, montrant ainsi sa polyvalence artistique.
-
-###### Archives questions
-
-Quel acteur américain a pratiqué la danse classique et a utilisé ses talents dans le film [[Black Dog]] de 1998 ? <!-- cm003 archivée 2026-11-23 -->

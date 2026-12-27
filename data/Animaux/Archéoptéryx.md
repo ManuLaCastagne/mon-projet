@@ -41,7 +41,3 @@ Découvert pour la première fois en [[1861]] en [[Allemagne]], cet animal prés
 Fait étonnant : malgré sa capacité à planer, il est encore controversé de savoir si [[Archéoptéryx]] était véritablement un bon volant ou s'il utilisait ses ailes principalement pour l'équilibre et les courtes distances. 
 
 Il est souvent cité comme le « premier oiseau » connu, bien qu'il s'agisse plus précisément d'un précurseur important dans l'évolution des dinosaures vers les oiseaux modernes.
-
-###### Archives questions
-
-Quel est le nom de l'ancêtre préhistorique, souvent décrit comme le lien évolutif entre les dinosaures et les oiseaux, découvert pour la première fois en [[1861]] en [[Bavière]]? <!-- cm034 corrigée 2026-11-25 -->

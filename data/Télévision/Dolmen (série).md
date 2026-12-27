@@ -44,9 +44,3 @@ Créée par [[Nicole Jamet]] et [[Marie-Anne Le Pezennec]], la série met en sc�
 Le fait étonnant concernant la série est qu'elle a réalisé des audiences exceptionnelles, rassemblant jusqu'à 12,2 millions de téléspectateurs, un record pour une mini-série sur TF1 à l'époque. 
 
 Tournée principalement sur l'île d'[[Ouessant]] et à [[Quiberon]], la série a bénéficié de paysages bretons à couper le souffle, contribuant à son succès visuel et narratif.
-
-###### Archives questions
-
-Quelle série française de [[2005]] raconte l'histoire de l'inspectrice [[Marie Kermeur]], incarnée par [[Ingrid Chauvin]], enquêtant sur une série de meurtres mystérieux dans un décor inspiré de la [[mythologie celtique]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisuel a connu un succès surprenant avec une audience moyenne de huit millions de téléspectateurs lors de sa première diffusion, tout en explorant des thèmes bretons et mystiques à travers le personnage principal joué par [[Bruno Madinier]] ? <!-- cm003 remplacée 2026-11-23 -->

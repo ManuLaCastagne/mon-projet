@@ -51,11 +51,3 @@ Quel peintre français du XVIIIe siècle, né et mort à Paris (1699-1779), est 
 Un fait étonnant est que contrairement à beaucoup de ses contemporains, [[Jean Siméon Chardin]] utilisait peu de couleurs, préférant une palette restreinte, ce qui lui a permis de se concentrer davantage sur la texture et la composition, un choix audacieux qui le distingue encore aujourd'hui.
 
 Bien que sa renommée ait quelque peu diminué après sa mort en 1779, son œuvre a été redécouverte au XIXe siècle, influençant alors des artistes impressionnistes tels que [[Edouard Manet]] et [[Paul Cézanne]].
-
-###### Archives questions
-
-Quel artiste français du XVIIIe siècle, né en 1699 et connu pour ses natures mortes, est célèbré pour l'œuvre "Le Bénédicité", finalisée en 1740 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre de l'époque [[rococo]], reconnu pour sa maîtrise des textures et des lumières, a vu ses œuvres influencées par les styles de [[Lieu]] et [[Johannes Vermeer]] alors qu'il étudiait à [[Paris]] au début du XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'Académie royale de peinture et de sculpture à partir de 1728, admiré pour sa représentation de la vie quotidienne, a fortement inspiré [[Paul Cézanne]] et d'autres artistes modernes tels que [[Henri Matisse]] ? <!-- cm003 remplacée 2026-11-23 -->

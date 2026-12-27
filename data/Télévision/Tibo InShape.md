@@ -46,11 +46,3 @@ Il a commencé sa chaîne [[YouTube]] en 2013 et a rapidement gagné en populari
 En plus de son activité en ligne, [[Tibo InShape]] a également ouvert sa propre salle de sport, "Tibo InShape Gym", dans la ville de [[Toulouse]] en 2020. 
 
 Un fait étonnant est que Tibo détient le record de la personne ayant le plus long cri de motivation dans une vidéo de [[YouTube]], enregistré à plus d'une minute sans interruption.
-
-###### Archives questions
-
-Quel Youtubeur français a débuté sa carrière en 2008 et est devenu célèbre pour ses vidéos sur le fitness sous le nom de [[Tibo InShape]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de contenu, né en 1992, possède une chaîne YouTube consacrée à la musculation qui a dépassé les [[8 millions d'abonnés]] en 2023, connu sous le pseudonyme de [[Tibo InShape]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel influenceur a lancé sa propre marque de vêtements de sport nommée [[Tiboinshape Nutrition]] en 2018 ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

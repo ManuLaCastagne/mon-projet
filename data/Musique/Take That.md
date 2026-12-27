@@ -45,7 +45,3 @@ Composé des membres originaux [[Gary Barlow]], [[Mark Owen]], [[Howard Donald]]
 Fait étonnant, lors de leur tournée en 2009, [[Take That]] a réuni plus d'un million de spectateurs, devenant l'une des tournées les plus lucratives jamais réalisées à ce jour au Royaume-Uni. 
 
 Depuis sa reformation en 2006, le groupe a continué de produire des albums à succès, consolidant ainsi leur statut de l'un des groupes les plus emblématiques de leur génération.
-
-###### Archives questions
-
-Quel groupe britannique, composé à l'origine de membres tels que [[Gary Barlow]], [[Robbie Williams]], [[Mark Owen]], [[Howard Donald]] et [[Jason Orange]], a été surnommé "les [[Beatles]] des années 90" pour l'impact de sa musique pop ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Résidant à [[Asgard]], il est célèbre pour son grand cheval à huit jambes, 
 Un fait étonnant à son sujet est qu'il aurait participé à la création du monde en utilisant le cadavre du géant [[Ymir]], chose peu mentionnée, mais essentielle dans les récits cosmogoniques scandinaves. 
 
 Premier mentionné dans les poèmes de l'[[Edda Poétique]], compilés au XIIIe siècle, [[Odin]] réapparaît fréquemment dans la [[Völsunga Saga]], où il joue un rôle de guide et de manipulateur derrière les événements.
-
-###### Archives questions
-
-Qui est le dieu puissant qui, selon les récits de la [[Völuspá]], possédait le cheval à huit jambes nommé [[Sleipnir]], né en [[vers 800]] dans les sagas nordiques ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

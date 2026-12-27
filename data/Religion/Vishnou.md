@@ -39,11 +39,3 @@ De quel dieu hindou [[Krishna]], qui guide [[Arjuna]] dans le [[Mahabharata]], e
 Un fait étonnant est que [[Vishnou]] est censé s'incarner en dix avatars différents, appelés les [[Dashavatara]], pour restaurer le dharma dans le monde à travers les âges, dont l'avatar de [[Kalki]] est attendu à la fin du [[Kali Yuga]]. 
 
 Il est souvent représenté comme étant de couleur bleue, tenant une conque, un disque, une masse et une fleur de lotus, symboles de ses différents pouvoirs et attributs divins.
-
-###### Archives questions
-
-Quel [[avatar]] de [[Vishnou]], appelé [[Krishna]], est particulièrement vénéré pour avoir offert ses conseils dans le texte sacré de la [[Bhagavad-Gita]], estimé avoir été composé autour de 400 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la [[trinité hindoue]], quel [[dieu]] est connu comme le préservateur aux côtés de [[Brahma]] et [[Shiva]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le [[Mahabharata]], quel [[dieu]] est reconnu pour avoir pris la forme de [[Krishna]] pour guider [[Arjuna]] sur le champ de bataille de [[Kurukshetra]] ? <!-- cm003 remplacée 2026-11-23 -->

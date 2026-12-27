@@ -43,9 +43,3 @@ Chassé d'[[Islande]] pour avoir commis plusieurs homicides, il découvrit et no
 Fait incroyable mais peu connu, il est le père de [[Leif Erikson]], qui est souvent crédité pour avoir découvert [[l'Amérique]] bien avant [[Christophe Colomb]].
 
 Erik le Rouge a établi la première colonie permanente sur le Groenland en 986, qui demeura peuplée pendant près de 500 ans malgré les conditions climatiques extrêmes.
-
-###### Archives questions
-
-Quel explorateur viking est connu pour avoir fondé la première colonie européenne au [[Groenland]] en [[982]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le père de [[Leif Erikson]], célèbre pour avoir établi une colonie viking durable en [[982]] sur une terre qu'il nomma "Pays vert" malgré son climat inhospitalier ? <!-- cm003 remplacée 2026-11-23 -->

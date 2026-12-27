@@ -41,9 +41,3 @@ Il est estimé que ce crâne date d'environ 7 millions d'années, faisant de [[T
 Fait surprenant, certaines études proposent que [[Toumaï]] pourrait bien avoir marché sur deux jambes, une caractéristique majeure qui le rapproche des premiers hominidés. 
 
 Bien que sa découverte n'ait pas été faite dans une ville en tant que telle, elle a eu un impact majeur sur les recherches scientifiques menées à [[N'Djaména]], la capitale du [[Tchad]], en raison de la proximité et de l'importance du contexte géographique.
-
-###### Archives questions
-
-Quel est le surnom donné au fossile du premier [[hominidé]] bipède découvert au [[Tchad]] en [[2001]] par le paléoanthropologue [[Michel Brunet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel fossile hominidé, dont le crâne est quasiment complet, attribue-t-on la découverte du [[Sahelanthropus tchadensis]] ? <!-- cm003 archivée 2026-11-23 -->

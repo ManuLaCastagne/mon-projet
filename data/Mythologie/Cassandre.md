@@ -41,9 +41,3 @@ Cependant, après avoir repoussé ses avances amoureuses, [[Apollon]] la maudit 
 Un fait étonnant concernant [[Cassandre]] est qu'elle aurait, selon certains récits, prédit la chute de [[Troie]] dès 1250 av. J.-C., mais personne ne l'écouta, ce qui marque un des premiers récits de l'histoire où ignorance et tragédie sont étroitement liées.  
 
 Dans certaines versions de la légende, sa malédiction est considérée comme si puissante que même après sa mort, son esprit hantait ceux ayant ignoré ses avertissements, soulignant l'impact durable de son sort.
-
-###### Archives questions
-
-Qui était la fille du roi [[Priam]] et de la reine [[Hécube]] de [[Troie]] qui avait le don de prophétie après avoir passé neuf jours dans le temple d'[[Apollon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la mythologie [[grecque]] a été condamné à ne jamais être crue malgré sa capacité à prédire l'avenir en raison d'une malédiction lancée par le dieu [[Apollon]] ? <!-- cm003 remplacée 2026-11-23 -->

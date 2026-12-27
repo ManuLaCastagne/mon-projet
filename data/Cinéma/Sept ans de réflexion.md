@@ -39,9 +39,3 @@ Quel film de 1955, adapté de [[George Axelrod]], provoqua la colère de [[Joe D
 ###### Description
 
 [[Sept ans de réflexion]] est une comédie romantique emblématique de 1955 réalisée par [[Billy Wilder]]. Ce film met en vedette [[Marilyn Monroe]], célèbre pour la scène iconique où sa robe blanche est soulevée par la ventilation d'une bouche de métro. La musique du film a été composée par [[Alfred Newman]], l’un des compositeurs les plus renommés de l’époque. À sa sortie, le film a été bien accueilli, devenant l’un des succès majeurs de l'année 1955, et a contribué à renforcer le statut de sex-symbol de [[Marilyn Monroe]].
-
-###### Archives questions
-
-Quel long métrage a été adapté d'une pièce de théâtre de [[George Axelrod]], qui fut jouée pour la première fois en 1952 et par la suite transformée en film par [[20th Century Fox]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle comédie romantique américaine ne expliquant la crise de la septième année de mariage observons-nous la prestation de [[Tom Ewell]] aux côtés de [[Marilyn Monroe]] ? <!-- cm003 remplacée 2026-11-23 -->

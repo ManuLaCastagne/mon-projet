@@ -39,7 +39,3 @@ Quel est le nom du mari de [[Marie]] qui a reçu la visite d'un ange lui annonç
 Un fait étonnant souvent méconnu est que son nom est mentionné dans quatre généalogies différentes des Évangiles, mais il n'a jamais prononcé un seul mot enregistré dans les Écritures, ce qui est un cas unique parmi les personnages majeurs du Nouveau Testament.
 
 Bien que [[Joseph]] soit célébré en tant que patron des travailleurs et des pères de famille, sa fête liturgique universelle a été fixée seulement à partir de l'année 1621 par le pape [[Grégoire XV]].
-
-###### Archives questions
-
-Quel est le nom du patriarche de [[l'Ancien Testament]] qui est devenu un haut fonctionnaire en [[Égypte]] sous le règne du [[Pharaon]] vers l'an [[1718 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

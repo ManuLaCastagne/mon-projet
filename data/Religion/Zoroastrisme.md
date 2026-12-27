@@ -41,9 +41,3 @@ Elle a laissé une empreinte considérable sur d'autres grandes religions comme 
 Un fait étonnant est que le [[Zoroastrisme]] a été à un moment donné la religion dominante de l'[[Empire Perse]], notamment sous le règne de la dynastie des [[Sassanides]] entre 224 et 651 après J.-C. 
 
 Malgré son ancienneté et son importance historique, il ne reste aujourd'hui qu'environ 200 000 pratiquants zoroastriens dans le monde.
-
-###### Archives questions
-
-Comment s'appelle la religion qui avait pour texte sacré l'[[Avesta]], et dont les premiers écrits datent de 224 apr. J.-C. ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle religion vénère le dieu du feu, [[Ahura Mazda]], et fut la religion d'État de l'[[Empire perse]] avant la conquête musulmane en 651 apr. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

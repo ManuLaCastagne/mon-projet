@@ -46,11 +46,3 @@ L'intrigue se déroule dans le cadre pittoresque et fictif du [[comté de Midsom
 Un fait étonnant est que la série détient le record du plus grand nombre de morts fictives par habitants dans une seule région, ce qui est devenu une signature humoristique et morbide de l'émission. 
 
 [[John Nettles]] a incarné le personnage principal jusqu'en [[2011]], après quoi le rôle de l'inspecteur est repris par [[Neil Dudgeon]], jouant l'inspecteur [[John Barnaby]], cousin du précédent.
-
-###### Archives questions
-
-Quel personnage de police de la série [[Inspecteur Barnaby]] est joué principalement par l'acteur [[John Nettles]] jusqu'en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée britannique diffusée depuis [[1997]] les enquêtes se déroulent-elles principalement dans le comté fictif de [[Midsomer]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la série dont un épisode intitulé "The Killings at Badger's Drift" a été diffusé pour la première fois en [[1997]] et a donné naissance à une longue franchise criminelle à succès ? <!-- cm003 remplacée 2026-11-23 -->

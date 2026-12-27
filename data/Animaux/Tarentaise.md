@@ -38,9 +38,3 @@ Cette race est particulièrement prisée pour sa capacité à produire du lait r
 Un fait étonnant à son sujet est qu'on a enregistré en 1966 une vache Tarentaise ayant produit plus de 10 000 kg de lait en 305 jours, un véritable record pour l'époque qui représente un exploit remarquable. 
 
 Le premier herdbook, ou livre généalogique, officiel pour la [[Tarentaise]] a été créé en 1888, ce qui témoigne de l'importance historique de cette race dans la région.
-
-###### Archives questions
-
-Quelle espèce bovine, qui a failli disparaître dans les années [[1960]], est aujourd'hui réputée pour son lait particulièrement adapté à la fabrication de fromages à pâte pressée cuite ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, élevé dans les départements de la [[Savoie]] et de la [[Haute-Savoie]], a été sélectionné pour ses compétences en randonnée et sa capacité à s'adapter aux terrains montagneux ? <!-- cm003 remplacée 2026-11-23 -->

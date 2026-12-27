@@ -46,11 +46,3 @@ Quel ancien international mène en 2020 la liste « Décidons Paris ! » dans le
 ###### Description
 
 [[Vikash Dhorasoo]], ancien footballeur international français, s'est aventuré dans le monde du cinéma après sa retraite sportive. En 2008, il a co-réalisé le film documentaire [[Comme un Lion]] avec le réalisateur [[Arnaud Sélignac]], explorant les défis rencontrés par les jeunes footballeurs africains aspirant à jouer en Europe. Deux ans plus tôt, en 2006, il a également participé au journal filmé intitulé [[Substitute]], réalisé par [[Fred Poulet]], qui documente sa propre expérience en tant que remplaçant lors de la [[Coupe du Monde de la FIFA 2006]] en Allemagne. Toujours en 2006, ce film a été sélectionné pour être projeté lors de la [[Mostra de Venise]], soulignant une transition réussie de Dhorasoo du terrain de football à l'industrie cinématographique.
-
-###### Archives questions
-
-Dans quel film documentaire sorti en 2006, le footballeur [[Vikash Dhorasoo]] a-t-il co-réalisé et interprété son propre rôle, donnant une perspective unique de l'intérieur sur la [[Coupe du Monde de la FIFA 2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de football a été le sujet principal du film intitulé "[[Substitute]]" pour lequel il a utilisé une caméra pour capturer son expérience personnelle lors de la [[Coupe du Monde de la FIFA]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'ancien footballeur professionnel qui a collaboré avec le réalisateur [[Fred Poulet]] sur un projet cinématographique sorti en 2006, permettant de découvrir les coulisses de l'équipe de France pendant un tournoi international de football ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Sous la direction d'[[Odin]], les [[Einherjar]] y mènent une existence paradisi
 De manière étonnante, la salle de [[Valhöll]] est si vaste qu'elle peut accueillir un nombre illimité de guerriers, certaines légendes indiquant que son toit est constitué de boucliers étincelants.
 
 Selon les récits de la mythologie, chaque matin, un coq nommé [[Gullinkambi]] réveille les [[Einherjar]] pour leur journée d'entraînement, une tradition ininterrompue qui remonte à environ 800 après J.-C., selon les premiers enregistrements poétiques.
-
-###### Archives questions
-
-Quel est le nom de la majestueuse salle située à [[Asgard]] où Odin accueille les braves guerriers défaits ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

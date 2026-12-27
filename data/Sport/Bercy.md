@@ -39,9 +39,3 @@ Chaque année, cette salle accueille le Masters de Paris-Bercy, un prestigieux t
 Fait étonnant et peu connu, l'arène de Bercy a accueilli une édition des Championnats du Monde de Gymnastique Artistique, en [[1996]], où des records de fréquentation ont été enregistrés. 
 
 En plus de son importance dans le monde du sport, Bercy est célèbre pour ses concerts et ses événements culturels, servant de véritable poumon artistique à la capitale française.
-
-###### Archives questions
-
-Quel lieu à [[Paris]] abrite chaque année le [[Tournoi des Maîtres]] de [[badminton]] depuis sa création en [[2017]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel palais omnisports accueille régulièrement les Internationaux de [[France de basket-ball]] depuis les années [[1990]] ? <!-- cm003 archivée 2026-11-23 -->

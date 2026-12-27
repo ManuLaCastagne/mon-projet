@@ -53,13 +53,3 @@ En 1973, son célèbre album "[[Can't Get Enough]]" l’a propulsé au sommet de
 Fait étonnant, [[Barry White]] n’a jamais appris à lire ou écrire la musique, mais cela ne l'a pas empêché de produire et composer certains des morceaux les plus emblématiques de sa carrière musicale. 
 
 Il a gagné le fameux prix [[Grammy]] pour la première fois en 2000, peu de temps avant son décès en 2003, soulignant son incroyable longévité et l'impact durable de sa musique.
-
-###### Archives questions
-
-Quel artiste de la scène [[R&B]] a vendu plus de 100 millions d'enregistrements à travers le monde et est connu pour ses tubes romantiques tels que "[[You're the First, the Last, My Everything]]" et "[[Can't Get Enough of Your Love, Babe]]" depuis les années 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui interprète le titre [[Let the music play]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre chanteur de soul a failli devenir un gangster à [[Los Angeles]] après avoir purgé une peine de prison pour vol à l'âge de 16 ans, avant de changer de vie et de se lancer dans la musique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur au surnom de "[[Maestro of Love]]" a captivé le public par sa voix basse et frémissante, débutant sa carrière en solo avec l'album "I've Got So Much to Give" en 1973 ? <!-- cm003 remplacée 2026-11-23 -->

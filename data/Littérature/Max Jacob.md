@@ -55,11 +55,3 @@ Quel poète moderniste, proche d'[[Amedeo Modigliani]] et de [[Guillaume Apollin
 Son œuvre la plus célèbre, "Le Cornet à dés", publiée en 1917, a eu une influence notable sur le mouvement surréaliste en France. 
 
 En 1944, [[Max Jacob]] a été arrêté par la Gestapo et interné au camp de Drancy, où il est tragiquement décédé peu après, le 5 mars 1944, un événement marquant de l’occupation allemande qui reste une tache sombre dans l'histoire culturelle française.
-
-###### Archives questions
-
-Quel poète et écrivain français, né en 1876 à [[Quimper]], est connu pour son influence dans le mouvement [[cubiste]] aux côtés de [[Pablo Picasso]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, célèbre pour son recueil de poèmes en prose intitulé "[[Le Cornet à dés]]", a été initié au catholicisme en 1909 à l'église de [[Saint-Germain-des-Prés]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du groupe d'[[Artistes de Montparnasse]], ayant partagé un appartement avec [[Amedeo Modigliani]], est mort au camp de [[Drancy]] en 1944 ? <!-- cm003 remplacée 2026-11-23 -->

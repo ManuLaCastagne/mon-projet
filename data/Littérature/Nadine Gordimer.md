@@ -51,11 +51,3 @@ Elle a reçu le [[Prix Nobel de littérature]] en 1991, devenant ainsi la [[prem
 Fait étonnant : son livre "Burger's Daughter" a été censuré en [[Afrique du Sud]] pendant plusieurs mois après sa publication en 1979, en raison de son contenu politiquement sensible. 
 
 Prolifique dans son engagement contre l'apartheid, elle était membre du [[Congrès national africain]] bien avant sa légalisation en 1990.
-
-###### Archives questions
-
-Quelle auteure de [[Romans]] célèbre pour son engagement contre l'[[apartheid]] a publié son premier livre intitulé "[[Face to Face]]" en 1949 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du [[Congrès national africain]] a longtemps vécu à [[Johannesburg]] et est devenu une voix influente dans la lutte contre l'injustice raciale par ses écrits, notamment dans le roman "[[A Guest of Honour]]" publié en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain sud-africain, né en 1923, a remporté le [[Prix Nobel de littérature]] en 1991 pour ses récits sur l'[[apartheid]] et ses effets sur la vie quotidienne des gens ? <!-- cm003 remplacée 2026-11-23 -->

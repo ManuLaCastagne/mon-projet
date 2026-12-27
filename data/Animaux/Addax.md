@@ -36,9 +36,3 @@ Cette espèce est remarquable pour sa capacité à survivre sans eau pendant de 
 En 2016, l'[[Addax]] a connu une baisse dramatique de sa population à seulement 3 individus en milieu naturel, en faisant l'un des mammifères les plus menacés au monde selon la [[Union internationale pour la conservation de la nature]] (UICN).  
 
 Fait étonnant, l'[[Addax]] possède le record de la température corporelle fluctuante, capable d'augmenter jusqu'à 41,5 °C pour économiser l'eau par évaporation, un fait qui pourrait surprendre lors d'un quiz de culture générale.
-
-###### Archives questions
-
-Quel type d'[[antilope]] a été réintroduit dans la réserve de [[Saharan Wildlife Recovery Center]] en [[1998]] après avoir été quasi-extinct dans la nature ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle [[antilope]] à cornes spiralées mangeant des plantes désertiques qui poussent après les pluies ? <!-- cm003 remplacée 2026-11-23 -->

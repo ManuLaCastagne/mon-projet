@@ -39,9 +39,3 @@ Dans quel film [[Louis de Funès]] se lance-t-il dans une danse hassidique deven
 ###### Description
 
 [[Les Aventures de Rabbi Jacob]], sorti en 1973, est un film culte français réalisé par [[Gérard Oury]]. Ce film, mêlant comédie et satire, met en vedette [[Louis de Funès]] dans le rôle de [[Victor Pivert]], un industriel français confronté à un quiproquo impliquant un rabbin. L'intrigue se déroule principalement à Paris et intègre des thèmes de tolérance et de choc culturel, se déroulant durant une époque où ces thématiques prenaient une importance croissante. La bande originale, composée par [[Vladimir Cosma]], est également célèbre et contribue au succès durable du film.
-
-###### Archives questions
-
-Quel film célèbre une scène de danse devenue emblématique, interprétée par [[Louis de Funès]], sur une musique yiddish entraînante ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film français de [[Gérard Oury]], sorti en 1973, se déroule en grande partie autour d'une usine de chewing-gum à [[Pithiviers]] ? <!-- cm003 remplacée 2026-11-23 -->

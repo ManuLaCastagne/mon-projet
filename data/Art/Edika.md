@@ -42,11 +42,3 @@ Depuis ses débuts en 1979, il publie régulièrement dans le magazine [[Fluide 
 Un fait étonnant est que l'une de ses œuvres, qui met en scène le personnage Cédric, a été traduite en plusieurs langues, mais l'humour absurde d'[[Edika]] le rend difficilement exportable en termes de blagues culturelles.
 
 En 2010, il reçoit le Grand Prix de l'Humour Noir pour l'ensemble de son œuvre, une reconnaissance rare dans le domaine de la bande dessinée humoristique.
-
-###### Archives questions
-
-Quel est le nom du célèbre dessinateur de bandes dessinées, souvent associé au magazine [[Fluide Glacial]], connu pour son humour absurde et dont le premier album est paru en 1981 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, né sous le nom de [[Édouard Karali]] à [[Héliopolis]], [[Géographie/Égypte]] en 1940, est reconnu pour ses bandes dessinées humoristiques publiées dans [[Fluide Glacial]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur du chat [[Clark Gaybeul]] a fait de sa difficulté à trouver une chute à ses histoires un gag récurrent ? <!-- cm003 archivée 2026-11-23 -->

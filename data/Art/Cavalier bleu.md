@@ -46,11 +46,3 @@ Ce groupe, bien que dissout en 1914 en raison de la [[Première Guerre mondiale]
 Un fait étonnant peu connu est que malgré sa courte existence, le [[Cavalier bleu]] a organisé une exposition itinérante en 1912 qui a visité plusieurs villes allemandes et a inclus des œuvres de célèbres artistes comme [[Paul Klee]] et [[August Macke]]. 
 
 Cette exposition a établi un record à l'époque en réunissant des œuvres d'artistes de 14 nationalités différentes, ce qui était un exploit pour l'époque !
-
-###### Archives questions
-
-Quel mouvement artistique, fondé en 1911, réunit des artistes tels que [[Wassily Kandinsky]] et [[Franz Marc]] et porte le nom de [[Cavalier Bleu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'artistes a organisé la première exposition du [[Cavalier Bleu]] à [[Munich]] en 1911 pour promouvoir l'expression indirecte à travers la couleur et la forme ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le fameux almanach publié par le mouvement du [[Cavalier Bleu]] en 1912, qui a profondément influencé la manière dont l'art abstrait est perçu ? <!-- cm003 remplacée 2026-11-23 -->

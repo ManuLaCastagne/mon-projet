@@ -8,7 +8,3 @@ culture_g_justification: "Expression emblématique des échecs et de l'origine p
 ###### Questions
 
 Aux échecs, quelle expression, dérivée du persan signifiant le roi est mort, désigne le coup décisif assurant le gain de la partie?
-
-###### Archives questions
-
-Question : Aux échecs, quelle expression, dérivée du persan signifiant le roi est mort, désigne le coup décisif assurant le gain de la partie? <!-- cm072 deplacer 2026-12-23 -->

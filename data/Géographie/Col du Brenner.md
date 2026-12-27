@@ -51,11 +51,3 @@ Cette route historique a été crucial dans le développement des échanges cult
 Un fait étonnant est que l'autoroute A22, qui traverse le col, est l'une des voies les plus anciennes et les plus fréquentées d'Europe, avec une section inaugurée dès 1963, ce qui la place parmi les premières autoroutes transalpines modernes. 
 
 Enfin, le col est aussi un lieu de records météorologiques, puisqu'il reçoit, en moyenne, plus de 250 jours de précipitations par an, ce qui en fait une des régions les plus humides des [[Alpes]].
-
-###### Archives questions
-
-Quel passage alpin, utilisé depuis l'époque romaine, relie [[Innsbruck]] en [[Autriche]] à [[Bolzano]] en [[Italie]], facilitant ainsi le transit à travers les [[Alpes]] depuis des siècles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le col qui a vu l'ouverture de la première ligne de chemin de fer transalpine, en 1867, reliant ainsi efficacement le nord et le sud de l'Europe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel point de passage stratégique a été le théâtre de nombreux échanges commerciaux et militaires, notamment durant les invasions de [[Napoléon Bonaparte]] en début du [[XIXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

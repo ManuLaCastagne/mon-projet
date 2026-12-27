@@ -46,11 +46,3 @@ Le septuagénaire [[Gaston Dominici]], père de famille à la tête d'une ferme 
 Fait étonnant, le procès a attiré une attention médiatique massive, notamment en raison de la personnalité complexe de [[Dominici]] et des incohérences dans les témoignages recueillis, ce qui a contribué à en faire l'une des affaires criminelles les plus médiatisées de l'époque, avant même l'ère d'internet et de la télévision à grande échelle. 
 
 Un élément qui pourrait surprendre certains est que l'[[Affaire Dominici]] a été l'une des premières à donner lieu à une reconstitution criminelle publique, une pratique qui n'était pas encore couramment utilisée à cette époque, ce qui en fait un précurseur des méthodes modernes d'enquête judiciaire.
-
-###### Archives questions
-
-Quel scandale judiciaire français des années [[1950]] implique la famille [[Dominici]] et le meurtre de trois membres de la famille [[Drummond]] près de [[Lurs]] en [[Provence]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre procès de [[1954]] a attiré l'attention du public en France, opposant [[Gaston Dominici]] à la justice pour l'accusation du meurtre d'une famille anglaise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle affaire criminelle a marqué l'histoire judiciaire française, conduisant à une condamnation fortement contestée en [[1957]] avant que [[Gaston Dominici]] soit gracié par le président [[René Coty]] ? <!-- cm003 remplacée 2026-11-23 -->

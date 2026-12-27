@@ -54,11 +54,3 @@ Fondée officiellement en 1896, [[Miami]] est l'une des rares grandes villes am�
 En outre, la ville se trouve à proximité des [[Everglades]], une vaste région de marécages subtropicaux abritant une faune sauvage diversifiée, dont des alligators et des panthères de Floride.
 
 Question : En 2019, dans quelle ville de [[Floride]] s'est tenue une foire d'art contemporain au cours de laquelle une banane a été vendue 120 000 dollars? Ville de Floride?
-
-###### Archives questions
-
-Quelle ville a été le décor du générique de la célèbre série télévisée des années 1980 [[Miami Vice]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville américaine a accueilli le premier [[vol direct]] entre les [[États-Unis]] et le [[Bahamas]] en 1957 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve le quartier de [[Little Havana]], connu pour sa culture [[cubaine]] influente, ayant vu un important exode après 1959 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

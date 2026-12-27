@@ -47,11 +47,3 @@ Né le 18 août 1830 à [[Vienne]], il accéda au trône impérial à seulement 
 Un fait étonnant et peu connu est que sa relation avec sa célèbre épouse, l'Impératrice [[Élisabeth d'Autriche]], surnommée [[Sissi]], fut souvent distante, et elle passait de longues périodes loin de la cour pour voyager à travers l'Europe. 
 
 Sous son règne, l'Empire austro-hongrois fut témoin d'événements majeurs tels que la signature du compromis austro-hongrois en 1867, qui transforma l'empire en une double monarchie jusqu'à sa dissolution à la fin de la [[Première Guerre mondiale]], en 1918.
-
-###### Archives questions
-
-Quel [[empereur d'Autriche]] a régné durant le [[long XIXe siècle]], de [[1848]] à [[1916]], devenant ainsi l'un des souverains européens ayant régné le plus longtemps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[cousin]] de [[Napoléon III]] a survécu à une tentative d'assassinat par [[Felice Orsini]] en [[1853]], ce qui a indirectement influencé la politique étrangère française en [[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la dynastie des [[Habsbourg]] a dû gérer les conséquences de la double monarchie établie en [[1867]], créant l'[[Empire austro-hongrois]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

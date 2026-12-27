@@ -48,11 +48,3 @@ Le groupe connaît un succès fulgurant avec leur tube "Ma-ry-lène", sorti en 1
 [[Martin Circus]] a également fait ses preuves sur grand écran en 1975, en jouant leur propre rôle dans le film "Les Bidasses en folie", renforçant leur popularité auprès du grand public. 
 
 Fait étonnant : c'est en 1974 qu'ils sont devenus le premier groupe français à se produire au célèbre club [[Whiskey a Go Go]] à [[Los Angeles]], une prestation qui leur a ouvert les portes à l'international.
-
-###### Archives questions
-
-En quelle année le groupe [[Martin Circus]] a-t-il remporté le titre de la meilleure formation scénique en France pour son spectacle en hommage à [[Jimi Hendrix]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quel groupe de musique un membre a-t-il joué dans le film culte [[La Boum]] en 1980, réalisant ainsi un pont entre la musique et le cinéma ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe interprète [[Marylène]] en guise de générique de l'émission de télévision française [[RTL en direct]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

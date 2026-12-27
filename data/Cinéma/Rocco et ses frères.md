@@ -49,11 +49,3 @@ L'histoire se concentre sur l'arrivée de la famille [[Parondi]] à [[Milan]], i
 L'actrice française [[Annie Girardot]] y interprète le rôle poignant de [[Nadia]], une prostituée dont la relation tumultueuse avec [[Rocco]] et [[Simone]] devient centrale dans le drame familial.
 
 Le film a été salué pour la performance de [[Alain Delon]] dans le rôle de [[Rocco]] et a remporté le Prix spécial du jury à la [[Mostra de Venise]] en 1960.
-
-###### Archives questions
-
-Dans quel film emblématique de la carrière de [[Alain Delon]] joue-t-il aux côtés de [[Annie Girardot]] et [[Renato Salvatori]] dans un drame familial poignant sorti en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Luchino Visconti]] en 1960 met en scène l'histoire de la famille [[Parondi]] immigrée dans le nord de l'Italie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique, sortie en 1960, explore les tensions familiales et la lutte pour l'intégration sociale après l'arrivée dans la ville industrielle de [[Milan]] ? <!-- cm003 archivée 2026-11-23 -->

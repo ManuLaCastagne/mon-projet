@@ -43,11 +43,3 @@ L'émission, qui mêle entretiens et débats, permet de discuter de sujets d'act
 Un fait étonnant est qu'elle détient le record d'avoir été la première émission française à offrir une plateforme de débat en nocturne de manière régulière. 
 
 Bien qu'ayant subi plusieurs interruptions, [[Au Field de la nuit]] a su marquer le paysage audiovisuel français par sa longévité et son approche unique des discussions nocturnes.
-
-###### Archives questions
-
-Dans quelle émission diffusée de [[2006]] à [[2013]] sur [[TF1]] les invités débattaient-ils autour de thèmes littéraires et artistiques en pleine nuit ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme nocturne a été présenté par [[Michel Field]] sur [[TF1]], offrant une tribune à des écrivains et intellectuels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment se nommait l'émission où des personnalités du monde culturel discutaient au cœur de la nuit, animée par [[Michel Field]] et se déroulant dans un appartement parisien fictif ? <!-- cm003 remplacée 2026-11-23 -->

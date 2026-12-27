@@ -40,9 +40,3 @@ Elle a rencontré 15 Premiers ministres britanniques au cours de son règne, le 
 Un fait étonnant est que [[Elizabeth II]] est le premier monarque britannique à célébrer un jubilé de platine en 2022, marquant ainsi 70 ans sur le trône, un record inégalé dans l'histoire britannique.
 
 Elle a également parcouru plus de 1,6 million de kilomètres dans le cadre de ses fonctions royales, visitant plus de 100 pays, ce qui fait d'elle l'un des chefs d'État les plus voyagés de l'histoire.
-
-###### Archives questions
-
-Quel chef d'État a été le premier à inaugurer les [[Jeux Olympiques|Jeux olympiques]] en dehors de son pays lors des [[Jeux olympiques d'été de 1976]] à [[Montréal]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monarque britannique a envoyé le premier courriel électronique en 1976 à partir de l'armée de l'air royale britannique de Malvern ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

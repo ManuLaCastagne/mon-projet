@@ -55,11 +55,3 @@ En 1936, il participe au film "[[Feu la mère de Madame]]", basé sur la pièce 
 Il apparaît également dans "[[Mademoiselle s'amuse]]" en 1948, un film musical où son orchestre, les [[Collégiens]], ajoute du dynamisme à l'intrigue.
 
 Sa contribution à "[[Nous irons à Paris]]" en 1950 démontre son influence continue, alors qu'il continue d'intégrer ses talents musicaux à des productions cinématographiques à succès.
-
-###### Archives questions
-
-Quel célèbre chef d'orchestre français, né en 1908, est apparu dans le film "[[Miroir]]" de [[Raymond Rouleau]] en 1947 avec sa troupe des [[Collégiens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien, dont la chanson "((Tout va très bien Madame la Marquise))" est devenue emblématique, a contribué à la bande originale du film "[[Nous irons à Paris]]" sorti en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste était non seulement connu pour sa musique, mais a aussi fait une apparition dans le film "((Le Bateau à soupe))" en 1948 réalisé par [[Maurice Gleize]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,9 +41,3 @@ Le [[Plongeon]] est un sport aquatique qui consiste à sauter dans l'eau à part
 Un fait peu connu est que, lors des [[Jeux Olympiques]] de [[Los Angeles]] en 1984, [[Greg Louganis]] a marqué l'histoire en réalisant un score parfait en finale, une performance rarissime dans ce sport. 
 
 Un autre record marquant date de 2009, lorsque le plongeon le plus haut jamais enregistré a été réalisé à 58,8 mètres par le cascadeur suisse [[Oliver Favre]] à [[Lausanne]].
-
-###### Archives questions
-
-Quel sport a fait partie pour la première fois des [[Jeux olympiques]] en [[1904]] à [[Saint-Louis]], en dehors de son élément naturel ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport requiert une discipline spécifique pratiquée depuis des plateformes allant jusqu'à [[10 mètres]] de hauteur dans les compétitions officielles ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

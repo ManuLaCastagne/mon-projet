@@ -45,11 +45,3 @@ Selon la tradition islamique, [[Mahomet]] est né à [[La Mecque]] en 570, mais 
 Fait étonnant, [[Médine]] a été la première mosquée à être construite par le prophète en 622, qui est aujourd'hui connue sous le nom de la [[Mosquée du Prophète]], et elle est l'une des trois mosquées où les musulmans sont encouragés à prier selon un hadith du prophète.
 
 Un record peu connu est que [[Médine]] a été la première ville du monde musulman à instaurer un sanctuaire sacré, l'[[Haram]], interdisant ainsi tout acte de violence, ce qui en fait un lieu de paix depuis plus de 14 siècles.
-
-###### Archives questions
-
-Dans quelle ville sainte [[deuxième]] la plus importante de l'[[Islam]], après [[La Mecque]], se trouve la [[Mosquée du Prophète]], où est enterré le prophète [[Mahomet]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville d'[[Arabie saoudite]] a vu se dérouler l'événement historique en [[622]], connu sous le nom de l'[[Hégire]], marquant le début du calendrier [[islamique]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est célèbre pour avoir accueilli le prophète [[Mahomet]] après son départ de [[La Mecque]] et où il établit la première communauté musulmane? <!-- cm003 remplacée 2026-11-23 -->

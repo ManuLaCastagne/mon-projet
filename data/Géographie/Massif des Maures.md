@@ -47,11 +47,3 @@ Entouré par la [[Méditerranée]], ce massif est le foyer de nombreuses espèce
 Fait inhabituel, le [[Massif des Maures]] est célèbre pour abriter l'un des plus anciens mélèzes du monde, planté en 1790, ce qui peut constituer une belle surprise pour les amateurs de nature.
 
 Chaque année, des milliers de visiteurs explorent les sentiers escarpés du massif, et découvrent des sites pittoresques tels que le village perché de [[Bormes-les-Mimosas]].
-
-###### Archives questions
-
-Quel massif montagneux de [[Provence-Alpes-Côte d'Azur]] est connu pour abriter plusieurs espèces végétales endémiques, notamment la [[micocoulier]] et le [[ciste]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Où se situe la célèbre forêt de [[chêne-liège]] qui a été frappée par des incendies dévastateurs en 2003 et 2021 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région de France peut-on découvrir la diversité de la faune et de la flore autour du Lac des Escarcets, un site protégé depuis 1988 ? <!-- cm003 archivée 2026-11-23 -->

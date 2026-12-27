@@ -48,11 +48,3 @@ Le département est reconnu pour son impressionnant amphithéâtre naturel, le [
 La ville de [[Lourdes]], célèbre lieu de pèlerinage chrétien, reçoit chaque année plus de six millions de visiteurs, épaulée par les premières apparitions mariales rapportées en 1858. 
 
 Un fait remarquable est que la [[station thermale de Cauterets]] possède la précipitation annuelle moyenne la plus élevée de France, avec environ 1 830 mm, un record météorologique qui pourrait surprendre plus d'un passionné de météo !
-
-###### Archives questions
-
-Dans quel département se trouve l'[[Observatoire du Pic du Midi]], célèbre pour ses observations astronomiques et pour avoir été l'un des premiers lieux de tournage pour les paysages lunaires en 1908 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département est traversé par le [[Tour de France]] depuis ses débuts, notamment par le col du [[Tourmalet]], pour la première fois en 1910 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département peut-on visiter le célèbre sanctuaire de [[Lourdes]], où des millions de pèlerins affluent chaque année depuis l'apparition de la [[Vierge Marie]] à [[Bernadette Soubirous]] en 1858 ? <!-- cm003 remplacée 2026-11-23 -->

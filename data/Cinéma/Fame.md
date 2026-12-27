@@ -45,7 +45,3 @@ Ce film a fasciné le public avec son récit vibrant centré sur les étudiants 
 La bande originale, qui comporte la célèbre chanson "Fame" interprétée par [[Irene Cara]], a remporté l'Oscar de la meilleure musique originale en 1981. 
 
 Le succès de "[[Fame]]" a conduit à de nombreuses adaptations, y compris une série télévisée diffusée entre 1982 et 1987, et un remake cinématographique en 2009.
-
-###### Archives questions
-
-Quel film a inspiré une série télévisée des années 1980, une comédie musicale en [[Londres]] en 1995, et un remake en 2009 ? <!-- cm003 remplacée 2026-11-23 -->

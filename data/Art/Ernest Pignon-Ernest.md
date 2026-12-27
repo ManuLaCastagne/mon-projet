@@ -49,11 +49,3 @@ Un fait étonnant est qu'en 1979, il a transformé les murs de [[Naples]] en une
 Ses œuvres, principalement réalisées au fusain et à la peinture, s'interrogent souvent sur des thèmes sociaux et politiques, créant un dialogue direct avec l'environnement urbain et ses spectateurs. 
 
 Bien que dédié à l'art éphémère, l'impact d'[[Ernest Pignon-Ernest]] persiste, notamment à travers des rétrospectives et des publications qui continuent d'explorer son influence sur l'art et la société.
-
-###### Archives questions
-
-Dans quelle ville [[Ernest Pignon-Ernest]] a-t-il réalisé en 1979 une série d'œuvres éphémères pour commémorer le centenaire de la naissance d'[[Albert Camus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, connu comme l'un des pionniers du [[street art]] en France, a investi le [[Piazza del Popolo]] à [[Rome]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1989, qui a créé une œuvre commémorative à [[Dachau]] pour honorer le souvenir des victimes de l'[[Holocauste]] ? <!-- cm003 remplacée 2026-11-23 -->

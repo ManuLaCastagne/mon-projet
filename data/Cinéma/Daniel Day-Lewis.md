@@ -49,11 +49,3 @@ Quel acteur annonce en 2017 que « [[Phantom Thread]] » sera son dernier film, 
 ###### Description
 
 [[Daniel Day-Lewis]] est un acteur britannique reconnu pour ses performances magistrales et sa capacité à disparaître totalement dans ses rôles. Il a remporté l'[[Oscar du meilleur acteur]] à trois reprises, d'abord en 1990 pour "[[My Left Foot]]", puis en 2008 pour "[[There Will Be Blood]]", et enfin en 2013 pour "[[Lincoln]]". Day-Lewis est également connu pour son approche du [[method acting]], ce qui lui a valu une réputation d'acteur extrêmement dévoué, notamment lorsqu'il a appris à utiliser un fusil d'époque pour son rôle dans "[[The Last of the Mohicans]]" sorti en 1992. En 2017, il a annoncé sa retraite du cinéma après la sortie de "[[Phantom Thread]]", marquant la fin d'une carrière exceptionnelle.
-
-###### Archives questions
-
-Quel acteur, connu pour ses méthodes extrêmes de [[préparation de rôle]], a remporté son troisième [[Oscar du meilleur acteur]] en 2013 pour son interprétation du président [[Abraham Lincoln]] dans le film [[Lincoln]] de [[Steven Spielberg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle star du cinéma a appris à confectionner des vêtements de [[couture]] lors de sa préparation pour le film [[Phantom Thread]], sorti en 2017, où il incarne un couturier renommé dans le [[Londres]] des années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur britannique a décidé de prendre sa retraite d'acteur en 2017, après une carrière impressionnante, en expliquant qu'il ne voulait plus continuer à vivre dans la peau de prétendus autres personnages ? <!-- cm003 remplacée 2026-11-23 -->

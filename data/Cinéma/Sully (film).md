@@ -46,9 +46,3 @@ Il a été inauguré par [[Marcel Carné]], un réalisateur phare de l'époque, 
 En 1978, le cinéma a subi une rénovation majeure dirigée par l'architecte renommé [[Jean Nouvel]], qui a modernisé ses installations tout en conservant la magie du lieu.  
 
 Chaque année, le [[Cinéma]] accueille le célèbre [[Festival du Film de Paris]], attirant des réalisateurs et acteurs de renom du monde entier, faisant de cette institution un pilier de la culture parisienne.
-
-###### Archives questions
-
-Quel événement aérien, survenu en 2009, est au cœur du film intitulé [[Sully]], mettant en avant une manœuvre de sauvetage spectaculaire à New York ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage de [[Warner Bros. Pictures]] retrace l'incident surnommé le "Miracle sur l'Hudson" impliquant le vol [[US Airways]] 1549 et réalisé par [[Clint Eastwood]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,7 +42,3 @@ C'est l'endroit où [[Jésus]] aurait prié la veille de sa crucifixion, une nui
 Un fait étonnant sur [[Gethsémani]] est qu'il abrite certains des plus anciens oliviers du monde, certains ayant plus de 900 ans, les datations étant validées par le [[Conseil œcuménique des Églises]] en 2012. 
 
 Depuis cette époque, [[Gethsémani]] est devenu un site de pèlerinage pour les chrétiens du monde entier, symbolisant à la fois la souffrance et la prière intense.
-
-###### Archives questions
-
-Quel est le lieu où, en 1993, le [[Pape Jean-Paul II]] a célébré une messe pour commémorer le début de son pèlerinage en [[Terre Sainte]] ? <!-- cm003 archivée 2026-11-23 -->

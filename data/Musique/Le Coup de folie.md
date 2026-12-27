@@ -45,9 +45,3 @@ Bien que largement associée aux années 80, cette chanson a été un tournant d
 Un fait étonnant sur [[Le Coup de folie]] est qu'elle a été utilisée dans le film "Les Ripoux" sorti en 1984, renforçant son statut iconique et pérenne dans la culture populaire française. 
 
 Peu de gens savent que [[Thierry Pastor]] a co-écrit la chanson avec [[Frédéric Chateau]], qui est également connu pour ses divers travaux de production pour d'autres artistes à succès.
-
-###### Archives questions
-
-Quel morceau a marqué les débuts de la carrière musicale de [[Thierry Pastor]] dans les années 1980, atteignant la 4ème place du [[Top 50]] français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le single de [[Thierry Pastor]] qui a été un grand succès lors de sa sortie en 1981 et qui est souvent associé au genre [[funk]] ? <!-- cm003 remplacée 2026-11-23 -->

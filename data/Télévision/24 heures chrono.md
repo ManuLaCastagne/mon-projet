@@ -41,11 +41,3 @@ La série suit les opérations de l'agent spécial [[Jack Bauer]], incarné par 
 Un fait étonnant à propos de [[24 heures chrono]] est qu'elle a été la première série à remporter l'[[Emmy Award]] de la meilleure série dramatique après avoir été annulée, ce qui est arrivé en 2006 après la fin de sa cinquième saison. 
 
 En 2007, [[Kiefer Sutherland]] est entré dans le [[Livre Guinness des records]] pour être l'acteur le mieux payé pour un drame télévisé, avec un contrat de 40 millions de dollars pour trois saisons supplémentaires.
-
-###### Archives questions
-
-Dans quelle série télévisée américaine diffusée à partir de [[2001]] suit-on les missions de [[Jack Bauer]], un agent de la [[Cellule anti-terroriste]] de Los Angeles, sur une période de 24 heures retransmise en temps réel ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télé américaine intitulée "Twenty four" en anglais a pour héros Jack Bauer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée chaque saison est composée de 24 épisodes se déroulant sur une seule et même journée ? <!-- cm003 remplacée 2026-11-23 -->

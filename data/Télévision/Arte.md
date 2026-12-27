@@ -44,12 +44,6 @@ Les quartiers généraux de [[Arte]] se situent à [[Strasbourg]], ce qui est em
 
 Ce groupement est composé à parité de deux pôles d'édition de programmes, [[Arte France]] et [[Arte Deutschland TV]], et d'une centrale à Strasbourg.
 
-###### Archives questions
-
-Quelle chaîne, cofinancée par la France et l'Allemagne, a diffusé en [[2009]] la première série faite de 7 courts-métrages tournés uniquement avec un téléphone portable? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réseau a diffusé en [[2011]], un documentaire interactif unique sur la musique électronique nommé "[[Génération Electro]]"? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Un fait étonnant peu connu est qu'en 1993, [[Arte]] a été la première chaîne à diffuser un film en noir et blanc, intitulé "L'Atalante", réalisé par [[Jean Vigo]], en version restaurée par une technologie numérique encore expérimentale à l'époque. <!-- cm101 corrigée 2026-12-26 -->

@@ -40,9 +40,3 @@ Ce chef-d'œuvre se trouve aujourd'hui à la [[Loggia dei Lanzi]] à [[Florence]
 Un fait étonnant est que l'œuvre de [[Giambologna]] est souvent attribuée comme la première grande sculpture à être conçue sans un seul point central de vue, offrant ainsi une expérience à 360 degrés, ce qui pourrait surprendre de nombreux amateurs d'art classique. 
 
 Parmi les peintres, [[Nicolas Poussin]] a également immortalisé cet événement dramatique dans une peinture réalisée en 1637 qui demeure l'une des représentations les plus symboliques de cette histoire antique.
-
-###### Archives questions
-
-Quelle fresque de [[Jacques-Louis David]] achevée en [[1799]], représente une scène de l'histoire légendaire romaine, exposée au [[Musée du Louvre]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle sculpture a été réalisée par [[Giambologna]] en [[1583]] et représente un épisode mythologique romain mettant en scène une action dramatique ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,11 +47,3 @@ Il a joué un rôle clé lors de la victoire de l’équipe de France à la [[Co
 Fait étonnant, en 2016, [[Griezmann]] a été le meilleur buteur du tournoi de l’[[UEFA Euro]] avec six buts, un exploit qui n'avait pas été accompli depuis [[Michel Platini]] en 1984. 
 
 Depuis 2019, il évolue au [[FC Barcelone]], après avoir été transféré de l'[[Atlético Madrid]] pour un montant de 120 millions d'euros, ce qui en fait l'un des transferts les plus coûteux de l'histoire du football.
-
-###### Archives questions
-
-En quelle année [[Antoine Griezmann]] a-t-il remporté le [[Soulier d'or]] du [[Championnat d'Europe de football]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de football français a pour tatouage le mot "[[Hope]]" inspiré de [[LeBron James]] et [[Dwyane Wade]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète a acheté des parts du club majorquin de [[Real Club Deportivo Mallorca]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->

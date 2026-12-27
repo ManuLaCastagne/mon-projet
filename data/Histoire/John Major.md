@@ -42,9 +42,3 @@ Il est particulièrement connu pour avoir supervisé les négociations qui ont m
 Fait étonnant, avant sa carrière politique, [[John Major]] fut brièvement employé à la [[London Electricity Board]] et, contre toute attente, il n'a pas poursuivi d'études universitaires, se contentant de quitter l'école sans diplôme. 
 
 Il perdit le pouvoir aux élections générales de 1997 face à [[Tony Blair]] et son [[Parti travailliste]], marquant la fin de 18 ans de domination conservatrice.
-
-###### Archives questions
-
-Quel [[Premier ministre du Royaume-Uni]] a survécu à une improbable tentative de coup d'État au sein de son propre parti en [[1995]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chef du [[Parti conservateur britannique]] a supervisé la restauration de l'économie britannique après la récession de [[1990-1991]] ? <!-- cm003 archivée 2026-11-23 -->

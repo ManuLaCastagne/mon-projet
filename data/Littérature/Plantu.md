@@ -52,11 +52,3 @@ Tout au long de sa carrière, il a travaillé pour le journal [[Le Monde (journa
 Un fait étonnant est qu'il a été le premier dessinateur à intégrer l'équipe du quotidien français à une époque où il n'engageait aucun dessinateur permanent, soit plus de 13 ans après sa première collaboration. 
 
 Plantu a également co-fondé l'association [[Cartooning for Peace]] avec l'ancien secrétaire général des Nations Unies, [[Kofi Annan]], en 2006, pour promouvoir la liberté d'expression à travers le dessin.
-
-###### Archives questions
-
-En quelle année le dessinateur [[Plantu]] a-t-il publié son premier dessin dans le journal [[Le Monde (journal)]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessinateur, connu sous le nom de [[Plantu]], a reçu le [[Prix de l'humour vache]] au [[Salon international de la caricature]], en 2013? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dessinateur, surnommé [[Plantu]], est cofondateur de l'association [[Cartooning for Peace]], créée en 2006? <!-- cm003 remplacée 2026-11-23 -->

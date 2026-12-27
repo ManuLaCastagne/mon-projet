@@ -49,7 +49,3 @@ Il a remporté la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] d'été
 Un fait étonnant concernant Rigoulot est qu’en 1930, il a défié une équipe de chemin de fer en restriccion, réussissant à plier les barres de fer d'une prison, ce qui lui a valu une renommée inattendue et le titre de "l'homme le plus fort du monde". 
 
 De plus, après sa carrière sportive, il s'est illustré comme pilote de course, gagnant le [[Grand Prix de Pau]] en 1937.
-
-###### Archives questions
-
-Quel sportif est devenu célèbre non seulement pour ses performances en haltérophilie, mais aussi en tant qu'acteur et lutteur professionnel en [[1930]] ? <!-- cm003 remplacée 2026-11-23 -->

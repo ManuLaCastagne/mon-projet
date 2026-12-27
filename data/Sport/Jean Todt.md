@@ -43,7 +43,3 @@ Connu dans le monde du sport automobile, il a notamment dirigé la Scuderia [[Fe
 Un fait étonnant à son sujet est qu'avant sa brillante carrière dans la gestion d'écuries de course, [[Jean Todt]] a débuté comme copilote de rallye, remportant en 1981 le titre de champion du monde des rallyes en tant que copilote avec le pilote [[Guy Fréquelin]]. 
 
 Il est également connu pour son mandat en tant que président de la [[Fédération Internationale de l'Automobile (FIA)]], poste qu'il a occupé de 2009 à 2021, travaillant à renforcer la sécurité dans le sport automobile et à promouvoir des véhicules plus respectueux de l'environnement.
-
-###### Archives questions
-
-Quel dirigeant français a été président de la [[Fédération Internationale de l'Automobile]] de [[2009]] à [[2021]] et est un ancien copilote de rallye a contribué aux succès de l'écurie [[Ferrari]] en [[Formule 1]] dans les années [[1990]] et [[2000]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

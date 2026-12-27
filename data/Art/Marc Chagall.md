@@ -54,11 +54,3 @@ En 1910, [[Chagall]] s'installe à [[Paris]] et s'intègre rapidement à l'avant
 Un fait étonnant est que [[Marc Chagall]] a été le premier artiste vivant à voir ses œuvres exposées au [[Louvre]] en 1967, ce qui constituait une reconnaissance exceptionnelle pour un artiste de son vivant. 
 
 Parmi ses œuvres célèbres figurent les vitraux de la cathédrale de [[Metz]] et le plafond de l'[[Opéra Garnier]] à [[Paris]].
-
-###### Archives questions
-
-Quel peintre a réalisé une œuvre monumentale intitulée "Le Plafond de l'[[Opéra Garnier]]" à [[Paris]] en 1964, remplaçant ainsi le précédent plafond peint par [[Jules Lenepveu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a créé les vitraux de la [[Synagogue de l'hôpital Hadassah]] à [[Jérusalem]] en 1962, représentant les douze tribus d'[[Israël]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste célèbre a conçu les costumes et les décors pour le ballet "[[L'Oiseau de feu]]" de [[Igor Stravinsky]] en 1945 ? <!-- cm003 remplacée 2026-11-23 -->

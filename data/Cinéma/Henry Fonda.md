@@ -30,7 +30,6 @@ culture_g_justification: "Immense acteur américain associé à plusieurs classi
 revue_claude: 2026-12-14
 ---
 
-
 ![Image de Henry Fonda](https://upload.wikimedia.org/wikipedia/commons/0/0c/Henry_Fonda_in_Warlock.jpg)
 
 ###### Questions
@@ -51,9 +50,3 @@ Il a débuté au cinéma dans les années 1930 et a notamment marqué le public 
 Fonda a également joué dans le film culte [[Douze hommes en colère]] (1957), dans lequel il incarne un juré déterminé à dévoiler la vérité. 
 
 En 1981, il a remporté l'[[Oscar du meilleur acteur]] pour son rôle dans [[La Maison du lac]] où [[Jane Fonda]] joue son partenaire peu de temps avant son décès la même année.
-
-###### Archives questions
-
-En 1981, quel acteur a remporté l'[[Oscar du meilleur acteur]] pour sa performance dans le film [[On Golden Pond]] ou [[La Maison du Lac]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans un film de 1940, co-réalisé par [[John Ford]], qui joue le rôle principal de [[Tom Joad]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

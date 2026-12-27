@@ -46,7 +46,3 @@ Il a marqué l'histoire du rugby en tant que sélectionneur du [[XV de France]],
 Ce qui est étonnant, c'est que [[Jacques Fouroux]], surnommé "Le Petit Caporal" en raison de sa taille modeste (1,63 m), est l'un des plus petits joueurs à avoir jamais dirigé une équipe nationale de rugby. 
 
 Outre sa carrière de sélectionneur, il a également joué en tant que demi de mêlée pour le [[FC Grenoble]], où il a laissé une empreinte indélébile sur le club.
-
-###### Archives questions
-
-Quel joueur de [[rugby à XV]] français a été le capitaine de l'équipe nationale lors de la [[Tournée en Afrique du Sud]] de [[1971]] ? <!-- cm003 remplacée 2026-11-23 -->

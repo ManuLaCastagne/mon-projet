@@ -48,11 +48,3 @@ Elle a commencé sa carrière d'actrice très jeune, mais c'est son rôle dans l
 En plus d'être actrice, [[Brie Larson]] est également une chanteuse talentueuse et a sorti un album en 2005 intitulé "Finally Out of P.E.". 
 
 Fait étonnant, elle détient le record d'être la plus jeune élève jamais admise dans le programme d'arts dramatiques du [[American Conservatory Theater]] à seulement six ans.
-
-###### Archives questions
-
-Quel acteur a remporté l'[[Oscar de la meilleure actrice]] en 2016 pour son rôle dans le film [[Room]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du casting du film de [[Marvel Cinematic Universe]], [[Captain Marvel]], a joué le rôle-titre en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a fait ses débuts en tant que réalisateur avec le film [[Unicorn Store]] sorti en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

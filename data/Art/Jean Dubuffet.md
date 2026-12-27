@@ -34,7 +34,6 @@ culture_g_justification: "Dubuffet est un repère important de l’art brut et d
 revue_claude: 2026-12-23
 ---
 
-
 ![Image de Jean Dubuffet](https://upload.wikimedia.org/wikipedia/commons/b/b0/Jean_Dubuffet%2C_1960_%28cropped%29.jpg)
 
 ###### Questions
@@ -49,11 +48,3 @@ Quel artiste crée en novembre 1974 une fondation, dans le cadre de laquelle il 
 [[Jean Dubuffet]] est un artiste français, né en 1901 et décédé en 1985, reconnu pour être le fondateur de l'[[Art brut]], un mouvement qui met à l'honneur les œuvres réalisées par des personnes en dehors des circuits artistiques traditionnels. En 1942, Dubuffet abandonne provisoirement la peinture pour se consacrer à un commerce de vins à Paris, un choix étonnant pour un artiste déjà en devenir. 
 
 Un fait peu connu est que sa série d'œuvres intitulée "L'Hourloupe", réalisée de 1962 à 1974, détient le record de la plus longue période que Dubuffet ait consacrée à une seule direction artistique. Dubuffet a également fait l’objet d’une rétrospective majeure au [[Musée des Arts Décoratifs]] de Paris en 1960, marquant sa consécration sur la scène artistique internationale.
-
-###### Archives questions
-
-Quel artiste français, né en 1901, est connu pour avoir fondé le mouvement de l'[[Art Brut]] et pour ses œuvres atypiques qui rejettent les conventions artistiques traditionnelles? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre et sculpteur a été critiqué pour sa performance artistique controversée intitulée "[[Coucou Bazar]]" en 1973, combinant des éléments de théâtre, de peinture et de musique? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur a inauguré une fondation en 1974, dédiée à la conservation et à l'étude de ses œuvres et de l'[[Art Brut]] dans son ensemble? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

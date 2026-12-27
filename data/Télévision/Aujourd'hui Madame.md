@@ -43,9 +43,3 @@ Elle a été créée par [[Éliane Victor]], qui a initié cette émission pionn
 Un fait étonnant est que [[Aujourd'hui Madame]] a été l'une des premières émissions à aborder le thème de l'interruption volontaire de grossesse à la télévision française, bien avant la loi [[Veil]] de [[1975]] qui légalisait l'avortement. 
 
 L'émission est également connue pour ses reportages engagés et ses interviews de personnalités influentes, devenant ainsi un véritable outil de sensibilisation sur des sujets auparavant peu couverts par les médias traditionnels.
-
-###### Archives questions
-
-Quelle émission, diffusée pour la première fois en [[1970]], a permis à [[France Gall]] de se faire interviewer par [[Evelyne Pagès]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission télévisée les téléspectateurs pouvaient-ils découvrir des conseils sur la vie quotidienne et des discussions d'actualité sociale sous la conduite de [[Pascale Breugnot]] ? <!-- cm003 remplacée 2026-11-23 -->

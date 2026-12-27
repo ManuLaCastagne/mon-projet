@@ -46,9 +46,3 @@ Ce pape est surtout connu pour ses efforts en faveur de la paix durant ce confli
 Fait étonnant, [[Benoît XV]] détient le record du plus grand nombre d'encycliques publiées en un seul pontificat, avec quatorze en huit ans, démontrant son engagement fervent envers diverses causes de son temps. 
 
 Durant son pontificat, il a également œuvré pour la protection des enfants, instaurant la [[Congrégation pour les Églises orientales]] en 1917 pour renforcer les relations avec les catholiques orientaux.
-
-###### Archives questions
-
-Quel dirigeant de l'[[Église catholique]] est mort en [[1922]] et est connu pour ses efforts diplomatiques pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pape a tenté en vain de négocier la paix durant la [[Première Guerre mondiale]] et dont le pontificat a débuté en [[1914]] ? <!-- cm003 remplacée 2026-11-23 -->

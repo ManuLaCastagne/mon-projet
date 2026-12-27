@@ -39,7 +39,3 @@ Quelle actrice française, née en 1970 au Portugal, joue Karine dans « [[La V�
 [[Aure Atika]], née le 12 juillet 1970 à [[Monte Estoril]], au [[Portugal]], est une actrice et réalisatrice française reconnue pour sa polyvalence au cinéma. 
 
 Elle a débuté sa carrière avec un rôle dans le film "[[L'Adolescente]]" réalisé par [[Jeanne Moreau]] en 1979, alors qu'elle n'avait que neuf ans. 
-
-###### Archives questions
-
-Quelle actrice portugaise, née en [[1970]], a joué dans le film "[[De battre mon cœur s'est arrêté]]" qui a remporté le [[César]] du meilleur film en [[2006]] ainsi que dans [[La Vérité si je mens !]] ? <!-- cm003 remplacée 2026-11-23 -->

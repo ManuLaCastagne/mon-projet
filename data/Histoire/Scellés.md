@@ -37,11 +37,3 @@ Au Moyen Âge, les scellés étaient fréquemment utilisés par les [[Rois]] et 
 Un fait étonnant est que le plus grand sceau jamais découvert mesurait près de 30 centimètres de diamètre et a été utilisé par le roi [[Henri VIII]] d'Angleterre au début des années [[1500]], constituant ainsi un véritable record d'époque. 
 
 En [[1790]], durant la [[Révolution française]], les scellés jouèrent un rôle déterminant pour empêcher le vol et la dispersion des biens et documents des personnes jugées ennemies de l'État.
-
-###### Archives questions
-
-Quel est le terme utilisé pour décrire l'état des [[Tombes]] après l'ouverture officielle du [[Tombeau de Toutânkhamon]] en [[1922]] afin de préserver son contenu ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment se nomme le statut juridique des documents officiels de la [[Révolution française]] restés inviolés depuis leur cachet en [[1792]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel terme décrit la fermeture officielle des archives secrètes du [[Vatican]] durant l'année [[1881]], avant leur ouverture décidée par le pape ? <!-- cm003 archivée 2026-11-23 -->

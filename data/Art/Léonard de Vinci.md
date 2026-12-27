@@ -48,9 +48,3 @@ Outre ses accomplissements en art et en science, il a conçu un plan détaillé 
 Un fait étonnant à propos de Léonard est qu'il était [[ambidextre]] qu'il a inventé un instrument de musique appelé "viola organista", dont le projet a été dessiné autour de 1488, mais aucun exemplaire n'a été construit de son vivant. 
 
 Léonard de Vinci s'installe à [[Amboise]] en 1516 sous l'invitation du roi [[François Ier]], et il y passe les dernières années de sa vie jusqu’en 1519, où il est enterré au [[Château d'Amboise]].
-
-###### Archives questions
-
-Qui a conçu la [[Carte d'Imola]] qui illustre le centre de l'[[Italie]], réalisée lors de son travail pour [[César Borgia]] en 1502 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a également conçu une carte topographique extrêmement détaillée du [[Val d'Arno]] datant de 1502 afin de permettre aux Florentins d'attaquer Pise par surprise ? <!-- cm003 remplacée 2026-11-23 -->

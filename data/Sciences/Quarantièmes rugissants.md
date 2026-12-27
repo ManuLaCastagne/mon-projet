@@ -37,9 +37,3 @@ Cette région a été observée de manière remarquable par l'explorateur néo-z
 Un fait étonnant concernant les Quarantièmes rugissants est leur capacité à générer des vagues atteignant des hauteurs records, parfois supérieures à 30 mètres, un phénomène dû à l'absence d'obstacles terrestres majeurs en permettant la libre circulation des vents.
 
 C'est en 1611 que le navigateur néerlandais [[Hendrick Brouwer]] a popularisé cet itinéraire venteux en démontrant qu'il permettait de raccourcir considérablement le temps de traversée entre l'[[Europe]] et les [[Indes orientales]], réduisant ainsi la durée du voyage à environ six mois au lieu des huit à dix mois habituels.
-
-###### Archives questions
-
-Quel phénomène météorologique a été étudié par le capitaine [[Joshua Slocum]] lors de son tour du monde en solitaire entre 1895 et 1898, célèbre pour sa stabilité et sa puissance dans l'hémisphère sud ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment appelle-t-on les vents qui, en raison de l'absence de masses terrestres, soufflent de manière continue sur l'océan [[Austral]] et ont été redoutés par les navigateurs dès le milieu du XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

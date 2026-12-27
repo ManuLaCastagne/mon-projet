@@ -9,7 +9,3 @@ culture_g_justification: "Vestige parisien intéressant, mais les questions sur 
 ###### Questions
 
 Quel vestige d'amphithéâtre gallo-romain se trouve dans le 5e arrondissement de Paris, près de la rue Monge ?
-
-###### Archives questions
-
-Question : Quels vestige d'un amphithéâtre gallo-romain, situés dans.. <!-- cm072 corriger 2026-12-23 -->

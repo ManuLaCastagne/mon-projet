@@ -37,11 +37,3 @@ Le [[Méridien de Greenwich]] est une ligne imaginaire qui a été établie lors
 Un fait étonnant est que lors de la fête du [[Nouvel an|Nouvel An]] en [[1933]], un groupe de joggeurs a été le premier à inaugurer une course de 5 km le long du Méridien de Greenwich, une tradition qui persiste encore aujourd'hui.
 
 Le méridien passe également par la ville de [[Brighton]], qui est souvent moins associée à cet événement majeur de la géographie mondiale, mais reste une étape historique sur son tracé.
-
-###### Archives questions
-
-Quel est le nom de la ligne qui a été adoptée comme référence internationale du temps le [[1er octobre 1884]] lors de la [[Conférence internationale du méridien]] à [[Washington D.C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ligne imaginaire traverse l'[[Observatoire royal de Greenwich]] et est utilisée pour définir le [[temps universel coordonné]] (UTC) ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle dénomination géographique a été acceptée internationalement pour marquer le point de séparation entre l'[[hémisphère oriental]] et l'[[hémisphère occidental]] lors d'une conférence internationale au XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

@@ -32,11 +32,3 @@ Le mot "Thridace" fait référence à du latex extrait de [[Lactuca virosa]], un
 Au Moyen Âge, les apothicaires utilisaient fréquemment la thridace pour ses vertus calmantes dans leurs préparations d'herboristerie. 
 
 Bien que moins populaire aujourd'hui, la thridace a joué un rôle intéressant dans l'évolution de la médecine traditionnelle et a contribué à l'étude des plantes médicinales par divers chercheurs comme [[Hildegarde de Bingen]] au XIIe siècle.
-
-###### Archives questions
-
-Quel nom donne-t-on à la substance blanche laiteuse extraite de la laitue dans la Rome antique, connue pour ses supposées propriétés soporifiques, également appelée [[latex]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on la substance issue de la laitue qui était utilisée dans l'Antiquité pour ses effets calmants, et qui était également considérée comme une forme primitive d'[[opium de laitue]]? <!-- cm003 archivée 2026-11-23 -->
-
-Dans l'Antiquité, quel était le nom donné à cette substance recueillie à partir de la [[lactuca sativa]], censée avoir des propriétés apaisantes similaires à celles de l'opium ? <!-- cm003 archivée 2026-11-23 -->

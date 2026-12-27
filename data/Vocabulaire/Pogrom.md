@@ -36,9 +36,3 @@ Le mot provient du russe "погром" qui signifie "dévastation" ou "démolit
 Les pogroms les plus marquants se sont produits dans l'Empire russe sous le règne du tsar [[Alexandre III]] et de [[Nicolas II]], exacerbés par un contexte de crise économique et de xénophobie. 
 
 Dans une tentative de commémoration et d'éducation, plusieurs monuments et musées dédiés à ces tragédies existent aujourd'hui, notamment à [[Kiev]] et [[Odessa]], pour éviter que ces horreurs ne tombent dans l'oubli.
-
-###### Archives questions
-
-Quel terme est utilisé pour décrire les attaques violentes et souvent meurtrières contre les populations juives dans le [[Russie]] impériale, particulièrement à la fin du XIXe et début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mot issu du russe signifie littéralement "destruction" ou "dévaster" et est employé pour désigner les émeutes antisémites organisées qui ont eu lieu en [[Europe]] de l'Est ? <!-- cm003 remplacée 2026-11-23 -->

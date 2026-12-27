@@ -46,11 +46,3 @@ Leur atelier s'est établi à Paris dans les années 1630, et rapidement, ils on
 Un fait étonnant à leur sujet est que, malgré leur collaboration étroite, il a souvent été difficile pour les experts d'attribuer précisément chaque tableau à l'un des frères en particulier, ce qui reste un défi pour les historiens de l'art. 
 
 En 1978, une exposition majeure consacrée aux Frères Le Nain au [[Grand Palais]] à [[Paris]] a tenté de mettre en lumière leur contribution unique à la peinture française et a attiré une attention renouvelée sur leur œuvre collective.
-
-###### Archives questions
-
-Quel trio de frères, originaires de [[Laon]] et établis à [[Paris]], a contribué à révolutionner la peinture de genre en France avec des scènes représentant des sujets paysans et des natures mortes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quels artistes français du XVIIe siècle, actifs principalement entre 1630 et 1648, sont connus pour leur peinture sobriété et leur maîtrise du clair-obscur, souvent comparés aux œuvres de [[Caravage]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'artistes a été l'un des premiers à être redécouvert par l'historien [[Champfleury]] au XIXe siècle, redonnant une nouvelle valeur à leurs peintures dans l'histoire de l'art français ? <!-- cm003 remplacée 2026-11-23 -->

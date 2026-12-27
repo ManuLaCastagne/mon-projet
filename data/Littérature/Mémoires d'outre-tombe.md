@@ -50,13 +50,3 @@ L'auteur, considéré comme l'un des précurseurs du romantisme en France, a com
 Un fait étonnant est que [[Chateaubriand]] avait vendu les droits d'exploitation de ses mémoires à l'éditeur [[Charles Gosselin]] en 1836, à la condition que l'œuvre soit publiée seulement après sa mort, faisant ainsi de ce texte un des premiers best-sellers "posthumes" garantissant à l’éditeur une exclusivité à vie.
 
 Ces mémoires sont aussi reconnues pour leur style littéraire novateur à l'époque, mêlant narration historique et autobiographie, influençant ainsi de nombreux écrivains par la suite, tels que [[Marcel Proust]] et [[André Gide]].
-
-###### Archives questions
-
-Quel livre, considéré comme un chef-d'œuvre de la littérature française du XIXe siècle, fut rédigé entre 1809 et 1841 par [[Chateaubriand]] et couvre une large part de sa vie, même après sa propre mort ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage autobiographique de [[Chateaubriand]] a été structuré comme un récit introspectif et spirituel empreint de réflexions sur l'histoire et la politique de son époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle oeuvre autobiographique [[Chateaubriand]] évoque-t-il  la [[bataille de Waterloo]], dont il entend les échos... <!-- fusion 2026-12-22 : reprise de « Mémoires d'outre-tombe », écartée à la main -->
-
-Question : Dans quelle oeuvre autobiographique [[Chateaubriand]] évoque-t-il  la [[bataille de Waterloo]], dont il entend les échos... <!-- cm072 corriger 2026-12-23 -->

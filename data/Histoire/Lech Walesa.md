@@ -43,7 +43,3 @@ Qui remporte l'élection présidentielle polonaise de 1990, devenant le premier 
 En 1983, il reçoit le prestigieux [[prix Nobel de la paix]], devenant ainsi l'un des symboles les plus emblématiques de la résistance pacifique contre l'oppression communiste. 
 
 Un fait étonnant sur [[Lech Walesa]] est qu'il a brièvement travaillé comme agent de sécurité avant de s'engager pleinement dans la lutte syndicale, ce qui contraste fortement avec son image ultérieure de militant politique engagé.
-
-###### Archives questions
-
-Qui a remporté l'élection présidentielle polonaise en 1990, devenant le premier président de la République de [[Pologne]] après la période communiste ? <!-- cm003 remplacée 2026-11-23 -->

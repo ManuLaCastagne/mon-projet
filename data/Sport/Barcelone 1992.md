@@ -35,9 +35,3 @@ Lors de quels [[Jeux olympiques]] a eu lieu la performance historique de l'athl�
 ###### Description
 
 Les [[Jeux olympiques d'été de 1992]] se sont déroulés à [[Barcelone]], marquant un tournant significatif depuis leur réintroduction moderne en 1896. Cet événement a été particulièrement mémorable, car c'était la première fois depuis 1972 que l'[[Afrique du Sud]] était autorisée à participer, suite à l'abolition de l'apartheid en 1991. Les cérémonies d'ouverture, le 25 juillet 1992, ont été spectaculaires, avec une flèche enflammée tirée par un archer espagnol, [[Antonio Rebollo]], pour allumer la vasque olympique, un moment inoubliable dans l'histoire des jeux modernes. D'autre part, l'équipe américaine de basketball, surnommée la "[[Dream Team]]", a remporté la médaille d'or, avec des légendes telles que [[Michael Jordan]] et [[Magic Johnson]], consolidant leur place dans l'histoire du sport international.
-
-###### Archives questions
-
-Quel grand événement sportif international a marqué le retour de la [[NBA]] après l'absence des joueurs professionnels? <!-- cm003 remplacée 2026-11-23 -->
-
-À quelle édition des [[Jeux olympiques]] a-t-on vu la toute première apparition du [[Basket-ball|Basketball]] masculin comme discipline? <!-- cm003 archivée 2026-11-23 -->

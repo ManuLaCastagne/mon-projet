@@ -48,7 +48,3 @@ Il a remporté le championnat du monde de [[Formule 1]] en 1997, devenant ainsi 
 Un fait étonnant est qu'il est le fils de [[Gilles Villeneuve]], célèbre pilote de [[Formule 1]], mais a réussi à surpasser l'exploit de son père en remportant le [[500 miles d'Indianapolis]] et le championnat CART en 1995, un doublé que peu de pilotes ont réalisé. 
 
 En dehors de la piste, [[Jacques Villeneuve]] est également connu pour avoir coécrit et enregistré un album de musique intitulé "[[Private Paradise]]" en 2007, une rareté parmi les pilotes de course.
-
-###### Archives questions
-
-Qui est le fils du célèbre pilote de [[Formule 1]] [[Gilles Villeneuve]], ayant également remporté les [[500 miles d'Indianapolis]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

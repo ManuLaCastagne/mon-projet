@@ -53,9 +53,3 @@ Son parcours de 897 kilomètres en fait l'un des plus longs fleuves de la pénin
 Ce qui est surprenant, c'est que le barrage de [[Crestuma-Lever]], construit en 1985, est le dernier obstacle avant l'Atlantique, maintenant un nivellement constant du niveau d'eau dans le fleuve jusqu'à [[Porto]], favorisant ainsi la navigation fluviale. 
 
 Enfin, les rives du Douro sont jalonnées par de nombreux "quintas", où l'on produit le célèbre [[vin de Porto]], un breuvage fort apprécié depuis le XVIIe siècle et qui continue d'être un symbole de l'identité culturelle portugaise.
-
-###### Archives questions
-
-Quel est le deuxième plus long fleuve du [[Portugal]], célèbre pour les paysages viticoles de la région du [[Douro]] où est produit le vin de [[Porto]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cours d'eau inscrit au patrimoine mondial de l'[[UNESCO]] depuis 2001 traverse des régions de vignobles en terrasses le long du [[Douro]] ? <!-- cm003 remplacée 2026-11-23 -->

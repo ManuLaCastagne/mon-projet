@@ -58,14 +58,6 @@ En 2008, il a aussi dirigé et joué dans le film acclamé "Gran Torino", confir
 
 Il meurt le 22 décembre 2026 à [[Carmel-by-the-Sea]], en Californie, à l'âge de 96 ans. <!-- cm043 enrichissement 2026-12-24 -->
 
-###### Archives questions
-
-Dans quel film réalisé en 1992, [[Clint Eastwood]] incarne-t-il un ancien tueur à gages nommé [[William Munny]] qui reprend du service pour une dernière mission ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Sergio Leone]] réalisé en 1966 [[Clint Eastwood]] joue-t-il le rôle emblématique de l'Homme sans nom ou aussi appelé [[Blondin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1988, quel film produit et réalisé par [[Clint Eastwood]] met en scène un pianiste de jazz fictif nommé [[Johnny Handsome]], interprété par [[Forest Whitaker]] ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Clint Eastwood]], né en 1930, est une icône du cinéma américain, reconnu pour son charisme à l'écran et son talent derrière la caméra. <!-- cm043 corrigée 2026-12-24 : mort en 2026 -->

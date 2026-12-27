@@ -51,11 +51,3 @@ Né en [[1981]], il s'est fait un nom en France notamment en gagnant le prix "Je
 Fait étonnant, [[Alex Vizorek]] est diplômé de l'École Supérieure de Journalisme de [[Bruxelles]] et a également étudié l'art dramatique au [[Cours Florent]] à [[Paris]], combinant ainsi des compétences journalistiques et artistiques, un profil atypique dans le monde de la comédie. 
 
 En [[2018]], il a marqué les esprits en co-animant avec succès la cérémonie des Molières, un événement phare du théâtre français, associé à [[Jean-Marc Dumontet]].
-
-###### Archives questions
-
-Quel chroniqueur de "[[Par Jupiter !]]" sur [[France Inter]] a également animé "Le Grand Cactus" en [[Belgique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humoriste belge a rejoint l'émission française "Salut les Terriens !" en [[2015]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a co-présenté la cérémonie des [[Molières]] pour la première fois en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

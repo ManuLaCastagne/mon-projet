@@ -46,11 +46,3 @@ Elle est connue pour son travail remarquable dans le domaine de la peinture, de 
 Un fait étonnant est qu'elle fut la [[première femme]] élue membre de la [[Royal Scottish Academy]] en 1920, marquant un tournant significatif pour les femmes dans le monde de l'art en [[Écosse]]. 
 
 L'une de ses œuvres les plus notoires est la décoration murale de la [[chapelle du Royal Hospital for Sick Children]] à [[Édimbourg]], réalisée entre 1894 et 1901.
-
-###### Archives questions
-
-Quelle créatrice de bijoux en émail, peintre et muraliste du [[20ème siècle]] est surnommée la « [[Sistine Chapel]] d'[[Édimbourg]] » pour son travail à l'intérieur de la [[Mansfield Traquair Centre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste, née en [[Irlande]] au [[19ème siècle]], a été une figure majeure du mouvement [[Arts & Crafts]] à [[Édimbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle artiste, membre honoraire de la [[Royal Scottish Academy]] en [[1920]], s'est fait connaître pour son style inspiré des manuscrits médiévaux et du mouvement [[Pré-Raphaélite]] ? <!-- cm003 remplacée 2026-11-23 -->

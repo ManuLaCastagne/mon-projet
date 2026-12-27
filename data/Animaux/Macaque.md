@@ -34,9 +34,3 @@ Parmi les espèces les plus connues, le [[macaque japonais]], également nommé 
 Un fait étonnant concernant le [[macaque]] est qu'en [[2014]], un photographe professionnel, [[David Slater]], s'est engagé dans une bataille légale inhabituelle lorsqu'un macaque à crête en [[Indonésie]] a pris un "selfie" avec son appareil photo, soulevant des questions sur les droits d'auteur sur cette image. 
 
 Les macaques sont également utilisés dans diverses recherches scientifiques, ce qui a conduit en [[2019]] à la naissance des premiers macaques clonés à partir de cellules génétiquement modifiées en [[Chine]].
-
-###### Archives questions
-
-Quel animal a volé le short de Pierre-Yves Lambert lors de l'émission de [[Koh-Lanta]] en [[2016]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle espèce a été nommée "Animal de l'année" par le [[Times]] en [[2009]] pour avoir été le protagoniste d'études sur le comportement et l'intelligence ? <!-- cm003 archivée 2026-11-23 -->

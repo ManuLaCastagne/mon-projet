@@ -39,11 +39,3 @@ Quel film de [[Maïwenn]], coécrit avec [[Mathieu Demy]], réunit [[Louis Garre
 Un fait étonnant concernant [[ADN]] est qu'il a été présenté en sélection officielle au [[Festival de Cannes]] en [[2020]], mais le festival n'a pas pu se tenir sous sa forme habituelle en raison de la pandémie de [[COVID-19]], marquant ainsi une édition sans précédent.
 
 Le casting du film comprend des acteurs de renom tels que [[Louis Garrel]] et [[Fanny Ardant]], ce qui renforce l'impact émotionnel de cette œuvre autobiographique.
-
-###### Archives questions
-
-Quel long-métrage sorti en [[2020]] a été sélectionné dans la compétition officielle du [[Festival de Cannes]] avant que l'édition ne soit annulée en raison de la pandémie de [[COVID-19]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Maïwenn]] est sorti en [[2020]] et explore les thèmes de la famille et de l'identité à travers les retrouvailles d'une famille après la mort du patriarche ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film franco-algérien de [[Maïwenn]], sorti en [[2020]], aborde la quête de sens et de racines d'une femme après la mort de son grand-père ? <!-- cm003 remplacée 2026-11-23 -->

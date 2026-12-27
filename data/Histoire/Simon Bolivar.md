@@ -43,7 +43,3 @@ En 1825, en hommage à ses efforts, un pays entier nouvellement indépendant, la
 Fait peu connu, [[Simon Bolivar]] est même devenu président de quatre pays différents au cours de sa vie, un record historique pour un chef d'État. 
 
 Sa vision unificatrice et ses campagnes militaires ont profondément changé le destin de l'Amérique latine au début du XIXe siècle.
-
-###### Archives questions
-
-En [[1824]], quelle figure emblématique de l'indépendance des territoires sud-américains a remporté la bataille décisive d'Ayacucho contre les troupes espagnoles, marquant ainsi la fin définitive de la domination coloniale dans la région ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

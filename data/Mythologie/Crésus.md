@@ -39,11 +39,3 @@ Bien qu'il soit réputé pour avoir été le plus riche des hommes de son temps,
 Un fait étonnant à son sujet est sa rencontre avec le philosophe [[Solon]], qui lui aurait dit que la richesse n'assure pas le bonheur, une leçon que [[Crésus]] comprit douloureusement lorsqu'il perdit son royaume aux mains de [[Cyrus]] le Grand, roi des [[Perses]]. 
 
 Selon la légende, [[Cyrus]], impressionné par la bravoure de [[Crésus]], épargna sa vie après sa capture, illustrant ainsi l'idée que la faveur peut se manifester de manière inattendue même dans la défaite.
-
-###### Archives questions
-
-Quel roi légendaire de [[Lydie]], célèbre pour sa richesse inégalée, a régné de 595 à 546 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage mythologique aurait, selon l'histoire, obtenu de [[Dionysos]] le pouvoir de transformer tout ce qu'il touchait en or ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-De quel roi mythique le poète [[Hérodote]] a-t-il décrit la chute face à [[Cyrus II]] en 546 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

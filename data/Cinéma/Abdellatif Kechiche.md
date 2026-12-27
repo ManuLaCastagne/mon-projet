@@ -49,9 +49,3 @@ Ce film remporte quatre [[Césars]] en 2005, dont celui du meilleur film et du m
 Il acquiert une reconnaissance internationale avec « [[La Vie d'Adèle]] », qui remporte la [[Palme d'or]] au [[Festival de Cannes]] en 2013. 
 
 Connu pour son style réaliste et ses explorations de thèmes complexes, [[Kechiche]] a influencé le cinéma contemporain avec son approche unique de la narration et de la direction d'acteurs.
-
-###### Archives questions
-
-Quel réalisateur franco-tunisien, récompensé par la [[Palme d'or]] au [[Festival de Cannes 2013]], est connu pour le film « [[La Vie d'Adèle]] » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a débuté sa carrière d'acteur en 1996 dans le film « [[Beur blanc rouge]] » avant de se faire un nom comme réalisateur avec des films tels que « [[L'Esquive]] » ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

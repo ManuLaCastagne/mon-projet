@@ -36,7 +36,3 @@ Ceux-ci sont particulièrement intelligents, capables de mémoriser des chemins 
 Un fait étonnant est que le rat brun, notamment le [[Rattus norvegicus]], est capable de nager sans interruption pendant trois jours, un record de survie et d'endurance aquatique parmi les mammifères. 
 
 En 1965, l'expérience de l'éthologue américain [[John B. Calhoun]] sur la surpopulation chez les rats, connue sous le nom d'[[Universe 25]], a démontré les effets destructeurs de la surpopulation sur le comportement social, influençant considérablement les débats sur la planification urbaine.
-
-###### Archives questions
-
-Quel animal est utilisé depuis les années 1960 dans les laboratoires pour des recherches scientifiques en raison de sa génétique facilement manipulable, contribuant à des découvertes importantes comme celles des gènes du cancer et du vieillissement ? <!-- cm003 archivée 2026-11-23 -->

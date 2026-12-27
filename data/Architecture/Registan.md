@@ -43,9 +43,3 @@ L'une des caractéristiques étonnantes du [[Registan]] est que la place abrite 
 Samarkand, où se trouve le [[Registan]], est connue comme un pilier de la route de la soie, ayant accueilli d'innombrables marchands et érudits venus d'[[Asie]] et d'[[Europe]].  
 
 Bien que plusieurs rénovations aient été effectuées, la place du [[Registan]] a partiellement conservé sa structure originale démontrant l'excellence de l'architecture islamique d'Asie centrale.
-
-###### Archives questions
-
-Dans quelle ville d'Ouzbékistan peut-on trouver un ensemble historique de madrasas des [[XVe]] et [[XVIIe]] siècles, classé au patrimoine mondial de l'[[UNESCO]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble monumental, restauré au [[XXe]] siècle, est une expression majeure de l'architecture islamique d'Asie centrale, associant architecture persane et traditions locales ? <!-- cm003 archivée 2026-11-23 -->

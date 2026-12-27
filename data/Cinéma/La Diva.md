@@ -37,11 +37,3 @@ Dans quel film de 1981 la cantatrice [[Wilhelmenia Wiggins Fernandez]] chante-t-
 Pour quel film de 1981 [[Vladimir Cosma]] reçoit-il le [[César de la meilleure musique]] ?
 
 ###### Description
-
-###### Archives questions
-
-Quel long-métrage met en vedette le célèbre duo de jeunes acteurs [[Frédéric Andrei]] et [[Wilhelmenia Fernandez]], qui a marqué le renouveau du film noir en France dans les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film culte réalisé par [[Jean-Jacques Beineix]] en 1981 a introduit une nouvelle ère de style visuel dans le cinéma français sous le mouvement appelé « [[Cinéma du look]] » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film la bande sonore composée par [[Vladimir Cosma]] en 1981 a-t-elle gagné une renommée particulière, contribuant au succès du film et devenant ensuite un classique ? <!-- cm003 remplacée 2026-11-23 -->

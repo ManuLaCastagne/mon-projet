@@ -39,10 +39,6 @@ Premier avion de ligne à réaction français, la Caravelle est conçue par [[Su
 
 Air France et la compagnie scandinave SAS sont les premières à l'exploiter sur des lignes régulières, à la fin des années 1950. Sa production s'arrête en 1973, après 279 exemplaires.
 
-###### Archives questions
-
-Comment s'appelle le type d’aéronef qui a été le premier à effectuer un vol transatlantique sans escale reliant [[Paris]] à [[New York]] en 1963 ? <!-- cm071 archivée 2026-12-22 : fait faux (pas de vol transatlantique sans escale en 1963) -->
-
 ###### Archives description
 
 La particularité de la caravelle était sa capacité à naviguer vent debout grâce à sa voilure latine, ce qui a permis la réalisation d’explorations maritimes records à une époque où beaucoup de bateaux étaient contraints de longer strictement les côtes. <!-- cm071 archivée 2026-12-23 : description du navire, pas de l'avion -->

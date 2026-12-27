@@ -49,11 +49,3 @@ Elle a entretenu des liens étroits avec des figures intellectuelles comme [[Fri
 Fait surprenant, elle est souvent considérée comme la [[première femme]] psychanalyste, ayant intégré le cercle de [[Sigmund Freud]] en 1911, bien qu'elle ne soit pas médecin.
 
 Son influence s'est étendue jusqu'à sa mort en 1937 à Göttingen, rajoutant une touche profondément humaine aux débats philosophiques et littéraires de son temps.
-
-###### Archives questions
-
-Quel écrivain et psychanalyste née en 1861 à [[Saint-Pétersbourg]] a inspiré les œuvres de [[Nietzsche]], [[Rilke]], et [[Freud]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure littéraire célèbre pour sa relation avec [[Nietzsche]] a écrit l'œuvre intitulée "[[Fenitschka]]" publiée en 1898 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du livre "[[Ma Vie]]" publié en 1973, qui retrace son parcours intellectuel et ses relations avec des penseurs de son époque ? <!-- cm003 remplacée 2026-11-23 -->

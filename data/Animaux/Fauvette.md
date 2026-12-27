@@ -34,11 +34,3 @@ Elles font partie de l’ordre des [[Passériformes]] et sont largement répandu
 En raison de leur chant mélodieux, plusieurs espèces de fauvettes, comme la [[Fauvette à tête noire]], sont symboliquement associées à la joie et à la liberté dans différentes cultures. 
 
 Fait étonnant : La [[Fauvette des jardins]] est connue pour ses voyages migratoires impressionnants, parcourant jusqu'à 3 000 km en direction de l'[[Afrique]] pour hiberner.
-
-###### Archives questions
-
-Quel petit oiseau chanteur est souvent mentionné dans les poèmes de [[John Keats]] et a inspiré son œuvre "Ode to a [[Nightingale]]" inaugurée en [[1819]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau a été élu oiseau de l'année par la [[Royal Society for the Protection of Birds]] au Royaume-Uni en [[2005]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau, trouvé principalement en [[Europe]] et [[Asie]], est souvent étudié pour son incroyable capacité à mémoriser et répéter des chansons complexes ? <!-- cm003 remplacée 2026-11-23 -->

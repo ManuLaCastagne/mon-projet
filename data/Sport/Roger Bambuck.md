@@ -45,11 +45,3 @@ Connu pour sa participation aux [[Jeux Olympiques|Jeux olympiques]] de 1968 à [
 Fait peu connu, [[Roger Bambuck]] a été le dernier Européen à détenir le record du monde du 100 mètres, l'ayant égalé en 1968 avec un temps de 10,0 secondes avant l'hégémonie des sprinteurs américains. 
 
 Après sa carrière sportive, il est devenu secrétaire d'État à la Jeunesse et aux Sports sous la présidence de [[François Mitterrand]] en 1988.
-
-###### Archives questions
-
-Quel athlète français a remporté trois médailles d'or aux [[Jeux méditerranéens]] de [[1967]] à [[Tunis]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel détenteur du record européen sur [[100 mètres]] en [[1968]] est devenu plus tard ministre dans le gouvernement [[Michel Rocard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien sprinteur a été le dernier Français à établir un record mondial sur [[200 mètres]] avant [[Christophe Lemaitre]] ? <!-- cm003 archivée 2026-11-23 -->

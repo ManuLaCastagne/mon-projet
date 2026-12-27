@@ -49,11 +49,3 @@ Réputée mondialement pour son artisanat du verre, [[Géographie/Murano]] a acc
 Fait étonnant, [[Géographie/Murano]] a détenu pendant plusieurs siècles le monopole de la production des miroirs de haute qualité en Europe, ce qui a contribué à considérablement enrichir l'île et sa population.  
 
 Aujourd'hui, bien que l'île demeure un haut lieu d'artisanat, elle attire également de nombreux visiteurs désireux de découvrir les secrets de son patrimoine verrier unique en son genre.
-
-###### Archives questions
-
-Quel archipel de la [[lagune de Venise]] est célèbre pour ses ateliers de [[verre]] depuis le [[XIIIe siècle]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle île italienne a été séparée de [[Venise]] en 1291 pour réduire les risques d'incendie, en raison de la présence de nombreux fours de verriers ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sur quelle île située au nord de [[Venise]] fabrique-on des objets en verre de qualité ? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->

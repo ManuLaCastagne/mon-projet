@@ -41,7 +41,3 @@ Ce jour-là, [[Moulin]] participait à une réunion clandestine avec d'autres ch
 Un fait étonnant est que l'homme responsable de l'opération, [[Klaus Barbie]], aussi surnommé "le Boucher de [[Lyon]]", possédait un talent remarquable pour les interrogatoires et la traque des résistants, ce qui lui a permis de capturer [[Moulin]], alors surnommé "Rex". 
 
 Après son arrestation, [[Jean Moulin]] fut torturé mais ne révéla jamais d'informations compromettantes, avant de mourir pendant son transfert vers l'Allemagne à la fin de juillet [[1943]], faisant de lui un martyr et un héros national.
-
-###### Archives questions
-
-Quel fut le résultat de la trahison de [[René Hardy]] envers la [[résistance française]] en [[1943]] ? <!-- cm003 archivée 2026-11-23 -->

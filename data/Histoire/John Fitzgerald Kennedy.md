@@ -51,7 +51,3 @@ Tragiquement, son mandat a été écourté lorsqu'il a été assassiné à [[Dal
 ###### Archives description
 
 L'un des faits étonnants à son sujet est qu'il est le président le plus jeune à avoir été élu, à seulement 43 ans, ce qui bat le record précédemment détenu par [[Theodore Roosevelt]], qui avait accédé à la présidence à l'âge de 42 ans après l'assassinat de [[William McKinley]], mais sans avoir été élu. <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel président américain, élu en 1960, est connu pour avoir institué le programme spatial [[Apollo]] qui a abouti à ce que des astronautes marchent sur la Lune pour la première fois en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

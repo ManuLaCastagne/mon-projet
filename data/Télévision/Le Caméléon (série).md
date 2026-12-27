@@ -43,7 +43,3 @@ La série a été créée par [[Steven Long Mitchell]] et [[Craig W. Van Sickle]
 Peu de gens savent qu'un épisode spécial de la série s'est déroulé entièrement dans un rêve à cause des hallucinations de [[Jarod]], un choix créatif audacieux et inhabituel pour l'époque. 
 
 En 1999, [[Le Caméléon]] a été l'une des rares séries à réussir une diffusion simultanée de nouveaux épisodes sur [[NBC]] et [[TNT]], une première à l'époque qui a permis d'étendre la visibilité de la série.
-
-###### Archives questions
-
-Quel est le titre de la série dans laquelle une institution secrète connue sous le nom de [[Le Centre]] poursuit sans relâche un homme doté de compétences de perfectionniste, diffusée entre [[1996]] et [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Quel photographe, auteur de « La Terre vue du ciel », a lancé en 2003 le proj
 En 2015, il a sorti "[[Human]]", un projet monumental qui recueille les témoignages de 2000 personnes issues de 60 pays différents, explorant la condition humaine. 
 
 [[Yann Arthus-Bertrand]] est également connu pour son engagement écologique à travers sa fondation [[GoodPlanet]], créée en 2005, visant à sensibiliser le public sur les enjeux environnementaux.
-
-###### Archives questions
-
-J'ai lancé, en 2003, le projet "[[Six milliards d'autres]]" comprenant 5000 portraits et interviews de citoyens du monde.  [[Photographe]] célèbre pour mon inventaire des plus beaux paysages de [[la Terre]] vue du ciel, on me doit "[[Legacy, notre héritage]]" diffusé à la télévision en 2021... <!-- fusion 2026-12-22 : reprise de « Yann Arthus-Bertrand », écartée à la main -->
-
-Question : J'ai lancé, en 2003, le projet "[[Six milliards d'autres]]" comprenant 5000 portraits et interviews de citoyens du monde.  [[Photographe]] célèbre pour mon inventaire des plus beaux paysages de [[la Terre]] vue du ciel, on me doit "[[Legacy, notre héritage]]" diffusé à la télévision en 2021... <!-- cm072 corriger 2026-12-23 -->
-
-Quel réalisateur a reçu le titre de [[Chevalier de la Légion d'honneur]] pour son travail artistique et son engagement pour l'environnement en 2019 ? <!-- cm003 archivée 2026-11-23 -->

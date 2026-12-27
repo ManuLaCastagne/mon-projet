@@ -43,9 +43,3 @@ Il est surtout connu pour ses travaux en botanique en Caroline du Sud, où il s'
 Fait peu connu, [[Alexander Garden]] a également été en contact avec [[Benjamin Franklin]] et a été élu membre de la célèbre [[Royal Society]] de Londres en 1773, ce qui témoigne de l'importance de ses contributions scientifiques. 
 
 En plus de sa carrière botanique, il a joué un rôle actif durant la Guerre d'indépendance des États-Unis, soutenant la couronne britannique, ce qui l'a finalement poussé à se réfugier à [[Londres]] après la défaite britannique en 1783 après la [[bataille de Yorktown]].
-
-###### Archives questions
-
-Quelle figure éminente de l'[[American Philosophical Society]] a introduit le premier spécimen de [[hicotea]] en [[1755]], conduisant à la classification de cette nouvelle espèce de tortue en [[1779]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a été honoré par [[Carl von Linné]] pour ses contributions à l'histoire naturelle, particulièrement après avoir communiqué en [[1754]] sur la découverte de la [[serpentaire à gorge rouge]] au [[Sud des États-Unis]] ? <!-- cm003 archivée 2026-11-23 -->

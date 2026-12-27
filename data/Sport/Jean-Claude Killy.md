@@ -43,7 +43,3 @@ Quel athlète et homme d'affaires français a été à la tête de l'organisatio
 [[Jean-Claude Killy]] est né à [[Saint-Cloud]], le 30 août 1943, et est devenu l'une des figures emblématiques du ski alpin français. Il s'est illustré de manière éclatante aux [[Jeux Olympiques d'Hiver]] de [[1968]] à [[Grenoble]], remportant trois médailles d'or dans les trois disciplines de ski alpin : descente, slalom géant et slalom, un exploit rarement égalé dans l'histoire du ski.
 
 Outre son succès olympique, Killy a également remporté la première édition de la [[Coupe du Monde de Ski Alpin]] en 1967, devenant ainsi le premier champion de l'histoire de cette compétition annuelle. Un fait moins connu à propos de lui est qu'après sa carrière sportive, il a co-présidé le [[Comité d'Organisation]] des Jeux Olympiques d'Hiver à [[Albertville]] en 1992, soulignant ainsi son engagement continu envers le monde sportif.
-
-###### Archives questions
-
-Quel champion de ski français a été largement considéré comme l'un des meilleurs de sa discipline après sa retraite en [[1968]] à l'âge de 25 ans ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

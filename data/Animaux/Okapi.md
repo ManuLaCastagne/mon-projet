@@ -38,7 +38,3 @@ Il se trouve principalement dans les forêts denses de la région de l'[[Ituri]]
 L'[[Okapi]], malgré son apparence rappelant celle d'un croisement entre un zèbre et une girafe, est souvent décrit comme un "fossile vivant", car il est l'un des rares survivants de sa lignée ancienne. 
 
 Fait étonnant : il fut découvert par la science occidentale seulement au début du XXe siècle, autour de 1901 par [[Sir Harry Johnston]], même s'il était bien connu des peuples autochtones depuis des siècles.
-
-###### Archives questions
-
-Quel animal vivant dans les forêts tropicales humides est souvent surnommé le "fossile vivant" en raison de son lien évolutif apparent avec des ancêtres antérieurs à ceux des [[giraffes]] modernes ? <!-- cm003 remplacée 2026-11-23 -->

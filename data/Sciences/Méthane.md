@@ -36,9 +36,3 @@ C'est un gaz à effet de serre qui est environ 25 fois plus puissant que le diox
 Un fait étonnant à son sujet est que le [[méthane]] est découvert sur la planète [[Mars]] en 2004, ce qui a stimulé les spéculations sur la possibilité de vie microbienne sur la planète rouge.  
 
 En 2022, les concentrations de [[méthane]] atmosphérique ont atteint des niveaux record, contribuant de façon significative au réchauffement climatique.
-
-###### Archives questions
-
-Quel composé chimique a été détecté dans l'atmosphère de [[Titan]], la plus grande lune de [[Saturne]], par la sonde [[Cassini-Huygens]] en [[2005]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel hydrocarbure saturé, de formule CH4 le constituant essentiel du gaz naturel et du grisou ? <!-- cm003 remplacée 2026-11-23 -->

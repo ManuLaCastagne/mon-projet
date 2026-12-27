@@ -37,7 +37,3 @@ Quelle animatrice succède à [[Faustine Bollaert]] pour présenter « [[Le Meil
 [[Julia Vignali]] est une animatrice et actrice française née le 13 juillet 1975 à [[Paris]].
 
 Mariée au comédien [[Kad Merad]] en 2021, elle est également connue pour avoir présenté l'émission populaire "[[Le Meilleur Pâtissier]]" sur [[M6]] de 2013 à 2017.
-
-###### Archives questions
-
-Qui a partagé la présentation de l'émission "[[Le Meilleur Pâtissier]]" sur [[M6]] avec [[Mercotte]] et le chef [[Cyril Lignac]] à partir de 2017 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -56,15 +56,3 @@ Cette caractéristique unique en fait l'un des rares conifères caducs présents
 Un fait étonnant à son sujet est que le plus vieux spécimen connu, un mélèze européen, aurait été planté en [[Suisse]] en l'an 1475, soit il y a plus de 500 ans. 
 
 En outre, le bois de mélèze a été utilisé pour construire le célèbre [[Palais des Doges]] à [[Venise]], démontrant ainsi sa durabilité face à l'humidité.
-
-###### Archives questions
-
-Quel bois a été utilisé pour construire le célèbre [[Palais des Doges]] à [[Venise]], démontrant ainsi sa durabilité face à l'humidité ? <!-- fusion 2026-12-22 : reprise de « Mélèze », écartée à la main -->
-
-Quel arbre européen, aurait été planté en [[Suisse]] en l'an 1475, soit il y a plus de 500 ans ? <!-- fusion 2026-12-22 : reprise de « Mélèze », écartée à la main -->
-
-Quel type de bois, choisi pour sa solidité, a été utilisé pour édifier des bâtiments en [[Suisse]] dès l'année 1560, notamment à [[Saas-Fee]] pour ses propriétés isolantes? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle essence de bois, utilisée au [[Moyen Âge]], la cathédrale [[Notre-Dame de Paris]] intègre-t-elle des éléments de charpente pour sa résistance et sa durabilité? <!-- cm003 archivée 2026-11-23 -->
-
-Quel bois provenant des régions montagneuses est employé dans la construction de plusieurs chalets et bâtiments en [[Europe]] pour sa capacité à résister aux intempéries depuis le [[XVIe]] siècle? <!-- cm003 remplacée 2026-11-23 -->

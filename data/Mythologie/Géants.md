@@ -39,9 +39,3 @@ Dans la [[mythologie grecque]], ils sont connus sous le nom de [[Gigantes]], et 
 Un fait étonnant peu connu est que les [[Géants d'Elasippos]], mentionnés dans des récits antiques, avaient une résistance au poison si haute qu'ils pouvaient consommer des substances mortelles sans en subir les effets, ce qui fascinait les anciens alchimistes et naturalistes.
 
 Dans la [[Mythologie nordique|mythologie nordique]], [[Ymir]], l'un des premiers géants, serait né de la glace fondue lors de la création du monde, et c'est de son corps que la terre fut façonnée par les dieux, selon des textes anciens incluant les Eddas datant du XIIIe siècle.
-
-###### Archives questions
-
-Dans la [[mythologie nordique]], comment appelle-t-on les créatures colossales qui participent à la bataille finale du [[Ragnarök]] aux côtés des [[Ases]] et des [[Vanir]] ? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->
-
-Dans la [[mythologie grecque]], quels êtres titanesques, de taille et de force démesurées, menèrent la [[Gigantomachie]] contre les [[Olympiens]] vers l'an 1000 avant J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

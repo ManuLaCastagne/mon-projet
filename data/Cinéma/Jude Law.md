@@ -48,9 +48,3 @@ En 1997, qui a joué un ancien champion de natation dans "[[Bienvenue à Gattaca
 [[Jude Law]] est un acteur britannique né le 29 décembre 1972 à [[Londres]], connu pour sa polyvalence et son charisme sur grand écran. En 1999, il se fait remarquer avec sa prestation dans "[[Le Talentueux Mr. Ripley]]", un film qui lui vaut une nomination aux Oscars pour le meilleur acteur dans un second rôle.
 
 Il joue également le rôle du [[Dr. John Watson]] aux côtés de [[Robert Downey Jr.]] dans "[[Sherlock Holmes]]" en 2009 et sa suite "[[Sherlock Holmes : Jeu d’ombres]]" en 2011, réalisés par [[Guy Ritchie]]. En 2004, [[Jude Law]] est nommé deux fois aux Oscars, cette fois-ci pour sa performance dans "[[Retour à Cold Mountain]]", un exploit qui confirme sa place dans le paysage cinématographique international.
-
-###### Archives questions
-
-En 2001, qui incarne dans le film de [[Steven Spielberg]] "[[A.I. Intelligence artificielle]]" un gigolo androïde sophistiqué nommé [[Gigolo Joe]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 2004, quel acteur joue dans le film d'Anthony Minghella aux côtés de [[Nicole Kidman]] pendant la [[Guerre de Sécession]] ? <!-- cm003 remplacée 2026-11-23 -->

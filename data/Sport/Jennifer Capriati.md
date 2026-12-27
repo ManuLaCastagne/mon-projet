@@ -44,7 +44,3 @@ En [[2001]], qui a remporté son premier titre du [[Grand Chelem]] lors de l'[[O
 [[Jennifer Capriati]], née à [[New York]] le 29 mars 1976, est une joueuse de tennis américaine qui s'est distinguée par ses débuts précoces et prometteurs sur le circuit professionnel. À seulement 14 ans, elle atteint les demi-finales de [[Roland-Garros]] en 1990, marquant ainsi l'un des débuts les plus impressionnants de l'histoire du tennis féminin. 
 
 Fait peu connu, en 1992, elle remporte la médaille d'or aux [[Jeux olympiques de Barcelone]], battant une autre légende du tennis, [[Steffi Graf]]. Après une période difficile marquée par des problèmes personnels et une pause dans sa carrière, Capriati revient en force pour remporter trois titres du [[Grand Chelem]] entre 2001 et 2002.
-
-###### Archives questions
-
-Quelle athlète a gagné la médaille d'or en simple aux [[Jeux olympiques]] de [[Barcelone]] en [[1992]], devenant ainsi l'une des plus jeunes championnes olympiques en [[tennis]]? <!-- cm003 remplacée 2026-11-23 -->

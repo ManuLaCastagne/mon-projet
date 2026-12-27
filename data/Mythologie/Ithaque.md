@@ -44,7 +44,3 @@ Le poème épique, attribué à Homère à partir du VIIIe siècle av. J.-C., d�
 Fait étonnant : contrairement à la croyance populaire selon laquelle [[Ithaque]] est une invention littéraire, certains archéologues affirment avoir identifié des vestiges correspondants sur l'île actuelle, ce qui reste un sujet de débat houleux.
 
 En 2007, une équipe de chercheurs dirigée par [[Robert Bittlestone]] a proposé que l'[[Ithaque]] homérique soit en réalité la péninsule de [[Paliki]] sur l'île voisine de Céphalonie.
-
-###### Archives questions
-
-Quelle île de la mer [[Ionienne]] est connue pour être la demeure légendaire d'[[Ulysse]] et a été identifiée comme son lieu de naissance présumé aux alentours du XIIe siècle av. J.-C. selon des recherches archéologiques ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

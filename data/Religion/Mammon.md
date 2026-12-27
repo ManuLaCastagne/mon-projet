@@ -39,9 +39,3 @@ Dans la tradition chrétienne, [[Mammon]] est souvent personnifié comme un dém
 Peu de gens savent que le concept de [[Mammon]] a été amplement utilisé au Moyen Âge pour dénoncer les dérives financières de l'époque, et il apparaît dans des œuvres telles que "Le Paradis perdu" de [[John Milton]], publié en 1667, où [[Mammon]] est dépeint comme un démon épris des trésors de la terre. 
 
 D'ailleurs, une question intéressante pour un quiz pourrait être : dans quelle grâce littéraire anglaise du XVIIe siècle peut-on trouver une description de [[Mammon]] ?
-
-###### Archives questions
-
-Quel nom est donné à la personnification de la cupidité ou de l'amour de l'argent dans la littérature chrétienne, souvent associée à un démon, et qui a été popularisé au 12ème siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la [[Divine Comédie]] de [[Dante Alighieri]], quel démon est utilisé pour incarner l'avarice et est mentionné dans la deuxième partie de l'œuvre, le [[Purgatoire]] ? <!-- cm003 archivée 2026-11-23 -->

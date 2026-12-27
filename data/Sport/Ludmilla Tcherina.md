@@ -38,7 +38,3 @@ En [[1958]], elle est devenue la première artiste à se produire au Palais de G
 Un fait étonnant rarement mentionné est qu'elle a inspiré une série de compétitions de danse sur glace qui ont contribué à populariser cette discipline en Europe. 
 
 De ce mélange unique de passions artistiques et sportives, [[Ludmilla Tcherina]] a laissé une empreinte durable, la rendant incontournable lors des questions de quiz sur les figures influentes du XXe siècle dans le monde du spectacle et du sport.
-
-###### Archives questions
-
-Quelle athlète, également connue pour sa carrière de [[danseuse]], a remporté une médaille d'or en gymnastique en 1960 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

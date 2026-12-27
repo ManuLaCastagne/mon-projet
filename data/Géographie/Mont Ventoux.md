@@ -49,7 +49,3 @@ Situé dans le département de [[Vaucluse]], il est célèbre pour ses condition
 Un fait étonnant à propos du Mont Ventoux est qu'il est le théâtre d'une course de vélo d'une difficulté légendaire depuis 1908, le rendant célèbre dans le monde entier avant même son intégration dans les étapes du [[Tour de France]] en 1951.  
 
 Par ailleurs, sa faune et sa flore abritent des espèces rares comme la Rosalie des Alpes et le lis martagon, rendant ce lieu aussi précieux pour les naturalistes que pour les amoureux de cyclisme.
-
-###### Archives questions
-
-Quel sommet emblématique a été classé réserve de biosphère par l'[[UNESCO]] en 1990 ? <!-- cm003 archivée 2026-11-23 -->

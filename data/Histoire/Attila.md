@@ -45,7 +45,3 @@ Peu connu, [[Attila]] a rencontré à un moment crucial le pape [[Léon Ier]] en
 En 451, [[Attila]] subit une défaite notable à la bataille des [[Champs Catalauniques]], unissant des forces romaines et wisigothes contre lui, montrant sa puissance à rassembler autour de lui une formidable coalition ennemie. 
 
 Fait captivant, [[Attila]] est mort lors de sa nuit de noces en 453 après une hémorragie, événement inattendu qui a contribué à la fin de la domination hunnique sur l'Europe.
-
-###### Archives questions
-
-Quel chef de guerre barbaresque a été surnommé le "Fléau de [[Dieu]]" pour sa réputation de terreur parmi les [[Romains]] ? <!-- cm003 remplacée 2026-11-23 -->

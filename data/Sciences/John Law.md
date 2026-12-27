@@ -41,7 +41,3 @@ Célèbre pour ses théories économiques audacieuses, [[John Law]] est aussi co
 Un fait étonnant est qu'il a été nommé contrôleur général des Finances par le Régent, [[Philippe d'Orléans]], en 1720, devenant ainsi l'une des rares personnes d'origine étrangère à avoir occupé une telle fonction en [[France]]. 
 
 Malgré son succès initial, les systèmes financiers qu'il mit en place s'écroulèrent rapidement, marquant la fin de sa carrière et l'obligeant à s'exiler pour échapper aux conséquences économiques de son audacieuse entreprise.
-
-###### Archives questions
-
-Quel économiste et aventurier a été à l'origine du "Système de [[Law]]" en [[1716]], lequel a conduit à la création de la banque centrale de [[France]] et à la crise du [[Mississippi]] ? <!-- cm003 archivée 2026-11-23 -->

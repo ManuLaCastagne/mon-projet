@@ -45,7 +45,3 @@ Elle a été présentée pour la première fois le 12 février 1924 lors d'un co
 Un fait étonnant est que l'introduction désormais iconique à la clarinette, avec son célèbre glissando en ouverture, était initialement non prévue et a été improvisée par le clarinettiste [[Ross Gorman]] lors des répétitions.
 
 Cette œuvre a aussi marqué l'histoire en étant enregistrée pour la première fois par [[RCA Victor]] en 1924, capturant l'énergie innovante de [[Gershwin]], et ayant vendu plus d'un million de disques dès sa sortie.
-
-###### Archives questions
-
-Quelle œuvre musicale emblématique a été utilisée dans la campagne publicitaire de [[United Airlines]] à partir de 1987 ? <!-- cm003 remplacée 2026-11-23 -->

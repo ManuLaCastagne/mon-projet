@@ -49,7 +49,3 @@ Il a été le [[premier Africain]] et le premier Arabe à occuper ce poste.
 Un fait étonnant à propos de [[Boutros Boutros-Ghali]] est qu'il fut le premier Secrétaire général de l'ONU à ne pas obtenir de second mandat, sa candidature ayant été bloquée par un veto des [[États-Unis]] en 1996. 
 
 Avant sa carrière aux [[Nations Unies]], il a joué un rôle clé dans les négociations des accords de paix entre l'Égypte et Israël, aboutissant aux accords de [[Camp David]] en 1978.
-
-###### Archives questions
-
-Quel haut fonctionnaire a été Secrétaire général de la [[Francophonie]] entre [[1997]] et [[2002]] après sa carrière à l'[[Histoire/ONU]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Un fait étonnant souvent méconnu est que [[Telly Savalas]] a improvisé de nom
 [[Kojak]] a été saluée pour son approche innovante des drames policiers et a remporté un [[Emmy Award]] en [[1974]] pour la performance exceptionnelle de [[Telly Savalas]].
 
 La série a également eu plusieurs adaptations internationales, dont une version française intitulée [[Theo Kojak]], prouvant son influence durable sur le genre policier à travers le monde.
-
-###### Archives questions
-
-Quel personnage de [[série télévisée]] célèbre des années [[1970]] est reconnu pour son habitude d'avoir un [[sucette]] en bouche ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel détective de fiction, interprété par [[Telly Savalas]], a valu à son acteur un [[Emmy Award]] en [[1974]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du personnage principal d'une série qui a popularisé le slogan "Who loves ya, baby?" au cours de sa diffusion sur [[CBS]] de [[1973]] à [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->

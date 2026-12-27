@@ -41,7 +41,3 @@ Adorés dans le cadre familial, ils étaient souvent vénérés aux côtés des 
 Un fait étonnant est que, selon certains historiens, les Pénates auraient parfois été associés à [[Énée]], le héros troyen, qui aurait rapporté leurs images sacrées en Italie après la chute de [[Troie]], ce qui leur confère une origine légendaire vers le XIIe siècle avant notre ère. 
 
 Il est également intéressant de noter que [[Tite-Live]], historien romain du Ier siècle avant J.-C., mentionne les Pénates dans son œuvre "Ab Urbe Condita", témoignant ainsi de leur importance durable dans la société romaine.
-
-###### Archives questions
-
-Quel terme désigne les divinités domestiques que [[Énée]] aurait emportées avec lui en fuyant [[Troie]] après sa destruction en [[-1184]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

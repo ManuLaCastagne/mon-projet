@@ -30,7 +30,3 @@ Quel est le terme médical qui qualifie des complications pouvant survenir aprè
 Le terme "puerpéral" est dérivé du latin "puerperium", qui fait référence à la période suivant immédiatement l'accouchement, durant laquelle le corps de la femme se remet des changements associés à la grossesse et à l'accouchement. 
 
 Historiquement, cette période a été minutieusement étudiée par des médecins tels que [[Ignace Philippe Semmelweis]], qui a mis en lumière l'importance de l'hygiène pour prévenir les infections puerpérales, comme la fièvre puerpérale, qui était autrefois une cause majeure de mortalité maternelle. 
-
-###### Archives questions
-
-Comment appelle-t-on l'état ou la période suivant un [[accouchement]], souvent associé à des changements physiologiques et émotionnels chez la nouvelle mère ? <!-- cm003 archivée 2026-11-23 -->

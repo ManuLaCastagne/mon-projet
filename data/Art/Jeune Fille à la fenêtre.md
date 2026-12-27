@@ -49,7 +49,3 @@ Elle représente [[Ana María]], la sœur de Dalí, regardant l'horizon depuis u
 Fait étonnant : c'est l'une des premières œuvres de Dalí à avoir été exposée à une galerie internationale, lors de l'Exposition Internationale d'Art Moderne à la [[Galerie Pierre]] de [[Paris]] en 1925, et non pas à [[New York]] comme beaucoup de ses œuvres ultérieures. 
 
 Cette peinture est aujourd'hui conservée au [[Museo Reina Sofía]] de [[Madrid]], qui est également connu pour abriter le célèbre tableau [[Guernica]] de [[Pablo Picasso]].
-
-###### Archives questions
-
-Quel chef-d'œuvre exposé au [[Museu Nacional d'Art de Catalunya]] à [[Barcelone]] témoigne du style précoce de [[Salvador Dalí]] avant la période surréaliste ? <!-- cm003 remplacée 2026-11-23 -->

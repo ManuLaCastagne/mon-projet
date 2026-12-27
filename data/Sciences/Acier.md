@@ -7,7 +7,3 @@ revue_claude: 2026-12-27
 ###### Questions 
 
 Quel alliage de fer contient moins d'environ 2 % de carbone ?
-
-###### Archives questions
-
-Quel [[alliage]] contient du [[Fer]] et [[moins de 1,8 % de carbone]] ? <!-- cm003 remplacée 2026-11-23 -->

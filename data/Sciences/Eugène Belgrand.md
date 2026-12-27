@@ -48,11 +48,3 @@ Bien qu'il soit souvent associé à la transformation du système des égouts de
 Sous sa direction, entre [[1852]] et [[1870]], le réseau d'égouts de [[Paris]] est passé de 23 à 600 kilomètres, un accomplissement remarquable pour cette époque. 
 
 [[Eugène Belgrand]] a également collecté des données hydrologiques précieuses qui ont servi de fondement scientifique pour les principales rivières de France, un aspect de son travail souvent éclipsé par son engagement pour la capitale française.
-
-###### Archives questions
-
-Quel scientifique a été recruté par [[Georges-Eugène Haussmann]] en 1854 pour moderniser le système d'approvisionnement en eau de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur français est principalement responsable du développement des égouts modernes de [[Paris]] au milieu du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a dirigé la construction du réservoir de [[Montsouris]] inauguré en 1873 pour améliorer l'alimentation en eau potable de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

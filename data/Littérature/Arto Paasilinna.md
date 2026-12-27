@@ -51,7 +51,3 @@ Parmi ses œuvres les plus connues figure "Le Lièvre de Vatanen", publié en 19
 Fait étonnant, en 1994, sept des livres de [[Paasilinna]] figuraient simultanément sur la liste des best-sellers en Finlande, un record pour un auteur de fiction dans ce pays. 
 
 Après une carrière prolifique marquée par la publication de plus de 35 romans, [[Arto Paasilinna]] est décédé en 2018, laissant derrière lui un héritage littéraire original et humoristique.
-
-###### Archives questions
-
-Quel écrivain a été le plus traduit de la langue finnoise dans le monde, notamment grâce à son style narratif unique et son inspiration souvent puisée dans le quotidien rural et les légendes de [[Finlande]] ? <!-- cm003 remplacée 2026-11-23 -->

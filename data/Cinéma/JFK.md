@@ -39,11 +39,3 @@ Quel film d'[[Oliver Stone]] a remporté en 1992 les Oscars de la meilleure phot
 ###### Description
 
 [[JFK]], ou [[John Fitzgerald Kennedy]], est souvent représenté dans le cinéma en raison de son impact majeur sur l'histoire américaine et mondiale. Le film dramatique "JFK" de [[Oliver Stone]], sorti en 1991, explore les théories autour de l'assassinat du président en 1963. L'acteur [[Kevin Costner]] incarne l'avocat de la Nouvelle-Orléans, [[Jim Garrison]], qui rouvre l'enquête sur cet événement tragique. Par ailleurs, la liaison présumée entre JFK et [[Marilyn Monroe]] apparaît souvent dans la cinématographie, contribuant à la légende de son image publique et privée.
-
-###### Archives questions
-
-[[Quel président]] figure dans le titre du film de [[Oliver Stone]], sorti en 1991 et portant sur l'assassinat en 1963 à [[Dallas]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[film]] de 1991, réalisé par [[Oliver Stone]], se concentre sur l'enquête menée par [[Jim Garrison]] sur l'assassinat de [[John Fitzgerald Kennedy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel [[long métrage]] sorti en 1991 peut-on voir [[Kevin Costner]] jouer le rôle de [[Jim Garrison]] enquêtant sur la mort de [[John F. Kennedy]] ? <!-- cm003 remplacée 2026-11-23 -->

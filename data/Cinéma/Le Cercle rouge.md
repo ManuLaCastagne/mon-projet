@@ -44,7 +44,3 @@ Quel film de [[Jean-Pierre Melville]], sorti en 1970, est connu pour une scène 
 ###### Description
 
 [[Le Cercle rouge]] est un film emblématique du cinéma français réalisé par [[Jean-Pierre Melville]] et sorti en 1970. Ce polar captivant réunit les talents exceptionnels d'[[Alain Delon]], [[Bourvil]], et [[Yves Montand]], créant un trio inoubliable dans l'histoire du cinéma. L'intrigue tourne autour d'un cambriolage complexe, et se distingue par sa mise en scène magistrale et ses dialogues minimalistes qui caractérisent le style unique de [[Melville]]. Récompensé par le succès critique et public, « Le Cercle rouge » est souvent cité comme un modèle du genre, influençant de nombreux réalisateurs à travers le monde.
-
-###### Archives questions
-
-Dans quel film de 1970 le personnage principal, joué par [[Alain Delon]], porte-t-il un célèbre imperméable noir tout au long de l'histoire ? <!-- cm003 remplacée 2026-11-23 -->

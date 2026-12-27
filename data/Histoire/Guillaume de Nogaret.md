@@ -46,7 +46,3 @@ Il est né en 1260 à [[Saint-Félix-de-Caraman]] et atteignit le summum de sa c
 Fait peu connu, [[Guillaume de Nogaret]] fut excommunié par le pape en 1303, mais malgré cela, il continua à jouer un rôle clé dans le royaume de France, ce qui montre la complexité des relations entre l'Église et l'État à cette époque. 
 
 En 1313, il fut réhabilité par le roi et mourut la même année, laissant derrière lui un héritage entaché par ses actions controversées, notamment les persécutions contre les [[Templiers]].
-
-###### Archives questions
-
-Qui fut nommé [[chancelier]] du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ? <!-- cm003 archivée 2026-11-23 -->

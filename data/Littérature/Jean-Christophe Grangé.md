@@ -51,11 +51,3 @@ Avant de devenir romancier, il a travaillé comme journaliste international, ce 
 Un fait étonnant peu connu est que son roman "L'Empire des loups", publié en 2003, a été adapté en jeu vidéo, une rareté pour un livre de littérature française. 
 
 Sa capacité à allier science, histoire et fiction dans ses œuvres contribue à son succès durable, tout comme sa collaboration cinématographique avec [[Mathieu Kassovitz]] pour l'adaptation des "Rivières pourpres".
-
-###### Archives questions
-
-Quel auteur, connu pour le livre "[[Les Rivières pourpres]]", est également le créateur de la série télévisée française à succès du même nom sortie en 2018 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français, ancien journaliste pour [[National Geographic]], s'est inspiré de ses voyages pour écrire son thriller "[[Le Vol des cigognes]]" publié en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre romancier a remporté le [[Prix Goncourt des lycéens]] en 1998 pour son ouvrage "[[Le Concile de pierre]]" ? <!-- cm003 remplacée 2026-11-23 -->

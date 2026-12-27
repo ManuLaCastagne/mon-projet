@@ -34,7 +34,3 @@ Reconnu pour ses paroles souvent poétiques et mélancoliques, ce style musical 
 Grâce à des instruments tels que le mandole et la derbouka, le chaâbi s'inscrit dans la continuité du patrimoine musical d'[[Afrique du Nord]], influençant des artistes contemporains à travers le monde.
 
 Des événements comme le Festival National de la Musique Chaâbi à [[Alger]] célèbrent chaque année ce genre, soulignant l'importance de maintenir vivante cette tradition culturelle.
-
-###### Archives questions
-
-Quel style de musique est souvent joué lors des mariages et fêtes en [[Algérie]], connu pour ses paroles poétiques en [[arabe dialectal]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -50,11 +50,3 @@ Il a aussi conçu les [[Ufizzi]] de [[Florence (ville)]], un projet architectura
 Un fait étonnant concernant Vasari est qu'il a non seulement documenté les vies des artistes de la Renaissance, mais il a également été le premier à utiliser le terme "Renaissance" pour décrire cette période artiste particulière.
 
 Enfin, bien que Vasari soit aujourd'hui plus connu pour ses écrits, il a été aussi un artiste accompli, peignant notamment le célèbre plafond du dôme de la [[Cathédrale de Florence]] à partir de 1572, une tâche monumentale qu'il n'a malheureusement pas pu terminer de son vivant.
-
-###### Archives questions
-
-Quel artiste et historien de l'art du XVIe siècle est connu pour avoir écrit en 1550 les premières biographies des peintres italiens dans son ouvrage intitulé [[Les Vies des meilleurs peintres, sculpteurs et architectes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte a conçu la Galerie des [[Uffizi]] à [[Florence (ville)]], dont la construction a commencé en 1560 sous le patronage de [[Cosme Ier de Médicis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, au-delà de son talent artistique, est reconnu pour avoir introduit en 1547 le terme de [[Renaissance]] pour décrire le renouveau artistique de l'Italie dans ses écrits ? <!-- cm003 archivée 2026-11-23 -->

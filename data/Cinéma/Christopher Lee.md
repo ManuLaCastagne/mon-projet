@@ -51,11 +51,3 @@ Il a notamment incarné [[Dracula (personnage)|Dracula]] dans une série de film
 En 2001, il a rejoint la saga [[Le Seigneur des Anneaux]] de [[Peter Jackson]], jouant le rôle du puissant [[Saruman]]. 
 
 De plus, [[Christopher Lee]] est apparu dans la saga [[Star Wars]] en tant que [[Comte Dooku]] dans les épisodes II et III, sortis respectivement en 2002 et 2005.
-
-###### Archives questions
-
-Quel acteur connu pour avoir incarné [[Dracula]] a également enregistré un album de heavy metal en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel grand acteur britannique, célèbre pour son rôle de [[Saruman]] dans [[Le Seigneur des Anneaux]], a tourné dans plus de 280 films avant sa mort en 2015 ? <!-- score: 0 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a été anobli par la [[Reine Elizabeth II]] en 2009 et a travaillé comme espion pour les services secrets britanniques pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

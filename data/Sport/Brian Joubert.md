@@ -46,9 +46,3 @@ Il a remporté le championnat du monde de patinage artistique en 2007, devenant 
 Fait étonnant : [[Brian Joubert]] est le premier patineur au monde à avoir réussi une combinaison de 16 sauts différents en compétition, un exploit accompli lors du Trophée de France en 2006. 
 
 Il a également été sept fois champion d'Europe et huit fois champion de France dans sa carrière.
-
-###### Archives questions
-
-Quel athlète a popularisé un programme de [[patinage artistique]] incluant un quadruple Lutz lors des compétitions internationales, notamment au début des années [[2000]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sportif a été surnommé le "Gladiateur" en raison de son style dynamique sur la glace et qui a remporté trois fois le championnat d'Europe, dont la première en [[2004]] à [[Budapest]] ? <!-- cm003 remplacée 2026-11-23 -->

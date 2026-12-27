@@ -45,9 +45,3 @@ La Révolution française, qui s'étend de 1789 à 1799, a profondément influen
 ###### Archives description
 
 La [[Révolution française]], qui s'étend de 1789 à 1799, a profondément influencé le monde de la musique, stimulant la création d'œuvres patriotiques et d'hymnes célébrant les idéaux révolutionnaires. Parmi les compositions notables figure le "Chant du Départ", écrit par [[Étienne Nicolas Méhul]] en 1794, qui est souvent surnommé "la Marseillaise de l'an II" pour son impact similaire sur la ferveur révolutionnaire. Un fait étonnant est que l'Opéra de [[Paris]] devint, durant cette période troublée, un lieu de propagande où l'on jouait régulièrement des œuvres nouvelles célébrant la république, avec l'objectif d'atteindre un auditoire large et diversifié. En 1793, le compositeur [[François-Joseph Gossec]] dirigea une exécution en plein air de son "[[Te Deum]]" devant plus de 10 000 personnes, établissant un record de l'époque pour une performance en extérieur lors d'une célébration nationale. <!-- cm043 corrigée 2026-12-11 -->
-
-###### Archives questions
-
-Quel événement historique a inspiré l'opéra "[[Les deux journées]]" composé par [[Luigi Cherubini]] en 1800 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle période historique a donné naissance à la célèbre musique du film "[[Georges Danton]]" composée par [[Jean Prodromidès]] en 1983 ? <!-- cm003 remplacée 2026-11-23 -->

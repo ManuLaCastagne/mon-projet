@@ -11,7 +11,3 @@ culture_g_justification: "Appareil familier pouvant intervenir dans l'histoire d
 ###### Questions
 
 Quel appareil ménager, présenté au 1er [[Salon des arts ménagers]] en 1923, fonctionnait alors avec une manivelle ?
-
-###### Archives questions
-
-Question : On cherche cet appareil dont le modèle nec plus ultra fut présenté au 1er [[Salon des arts ménagers]] en 1923. Je fonctionnais alors avec une manivelle. Mon moteur électrique à 2 vitesses... <!-- cm072 corriger 2026-12-23 -->

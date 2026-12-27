@@ -42,7 +42,3 @@ Inauguré en 2006, ce musée est dédié aux arts et civilisations d'Afrique, d'
 Un fait étonnant concernant le musée est que sa collection permanente comprend environ 370 000 objets, mais seulement 3 500 sont exposés au public à tout moment, illustrant ainsi la richesse et la profondeur de son fonds. 
 
 De plus, le musée a établi un record en 2006 en devenant l'une des premières institutions culturelles françaises à proposer un catalogue en ligne en trois dimensions, rendant ses œuvres accessibles au monde entier via Internet.
-
-###### Archives questions
-
-Quel espace culturel parisien, situé à proximité de la [[Tour Eiffel]] et surnommé la « maison des cultures du monde », a été ouvert au public pour la première fois en [[2006]]? <!-- cm003 archivée 2026-11-23 -->

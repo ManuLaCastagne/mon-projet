@@ -50,7 +50,3 @@ Elle a grandi dans un milieu modeste à [[Yvetot]], en Normandie, dont les influ
 Son livre, "Les Années," publié en 2008, est souvent cité comme un chef-d'œuvre de la littérature contemporaine, et il a remporté de nombreux prix, dont le Prix [[Marguerite Duras]]. 
 
 Fait étonnant : elle est devenue la première autrice française à remporter le prestigieux [[Prix Nobel]] de Littérature en 2022, une reconnaissance qui a mis en lumière l'impact durable de son travail littéraire.
-
-###### Archives questions
-
-Quel écrivain français a remporté le prix [[Nobel de littérature]] en 2022 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,9 +45,3 @@ Les premiers recueils ont connu un tel succès qu'ils ont été adaptés au thé
 Un fait étonnant à propos de cette série est que les [[Brèves de comptoir]] ont été adaptées en plus de dix volumes par [[Jean-Marie Gourio]], un record en termes de publications dans ce genre littéraire spécifique.
 
 En 2014, [[Jean-Michel Ribes]] a réalisé un film éponyme basé sur l'œuvre, enrichissant ainsi le patrimoine culturel français avec des dialogues issus de la vie quotidienne.
-
-###### Archives questions
-
-Quel recueil ayant inspiré la pièce de théâtre de [[Jean-Michel Ribes]] et publié pour la première fois en 1988 compile des anecdotes entendues dans les bars ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Jean-Marie Gourio]] rassemble des milliers de citations humoristiques et absurdes capturées dans des conversations de comptoirs français depuis la fin des années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

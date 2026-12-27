@@ -46,9 +46,3 @@ Ce tableau, exposé au [[Musée du Louvre]], représente un harem en forme de to
 Fait étonnant : "[[Le Bain turc]]" était à l'origine une œuvre commandée en 1848 par le prince Napoléon pour orner son salon de bain privé avant d'être modifiée et finalisée pour le public quinze ans plus tard, en 1863. 
 
 Le choix inhabituel du format tondo, c’est-à-dire un cadre circulaire, renforce l'intimité et l'exotisme de la scène représentée.
-
-###### Archives questions
-
-Quelle œuvre d'art célèbre pour ses formes courbes et sensuelles a été commandée par le prince [[Napoléon Bonaparte]] avant d'être intégrée aux collections du [[Louvre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle peinture est mise en scène une scène de harem, reflet de l'intérêt du peintre pour l'[[Orientalisme]] au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

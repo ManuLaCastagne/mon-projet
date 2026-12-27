@@ -43,11 +43,3 @@ Le groupe doit en partie son succès à leur mascotte virtuelle, un singe animé
 En 2012, l'album ''[[The Geeks and the Jerkin' Socks]]'' a connu un tel engouement qu'il a été nommé pour un [[Victoire de la Musique]], contribuant à leur renommée nationale. 
 
 Fait intéressant, peu de gens savent que [[Shaka Ponk]] a battu un record en décrochant un concert qui a affiché complet en seulement quelques minutes à [[L'Olympia]] de Paris lors de leur tournée en 2014.
-
-###### Archives questions
-
-Quel groupe français fondé en 2004 est connu pour son style unique mélangeant [[rock]], [[electro]] et [[funk]] et a attiré l'attention avec son titre "[[My Name Is Stain]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a lancé une mascotte virtuelle nommée [[Goz]] qui apparaît fréquemment dans leurs clips et spectacles et utilise l'interaction numérique comme élément central de sa présence scénique ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe a été récompensé par une [[Victoire de la Musique]] pour le meilleur spectacle musical en 2020 grâce à ses performances dynamiques et son utilisation innovante de la technologie sur scène ? <!-- cm003 remplacée 2026-11-23 -->

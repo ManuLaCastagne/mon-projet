@@ -46,7 +46,3 @@ Elle est surtout connue pour avoir établi le record d'Europe du 100 mètres fé
 Un fait étonnant peu connu est qu'elle a réussi à réaliser ce temps exceptionnel lors des Championnats d'Europe d'athlétisme à [[Budapest]], pratiquement sans vent favorable, avec un vent mesuré à +0,1 m/s. 
 
 En plus d'être une légende du sprint européen, elle a également été membre de l'équipe de relais 4x100 mètres française, remportant plusieurs titres mondiaux et européens.
-
-###### Archives questions
-
-Qui est devenue la femme la plus rapide du monde à l'âge de 24 ans lors des championnats d'Europe d'[[athlétisme]] à [[Budapest]] en [[1998]] ? <!-- cm003 archivée 2026-11-23 -->

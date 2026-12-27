@@ -44,13 +44,3 @@ Demi-frère de [[Napoléon III]], il fut une figure centrale de la politique fra
 Un fait étonnant à propos du [[Duc de Morny]] est qu'il fut l'un des fondateurs de la célèbre station balnéaire de [[Deauville]], laquelle devint rapidement un lieu de villégiature à la mode pour l'élite française et internationale. 
 
 De plus, en [[1860]], il joua un rôle crucial dans l'acquisition de la [[Savoie]] et de [[Nice]] par la France, en orchestrant cette expansion territoriale diplomatiquement et astucieusement.
-
-###### Archives questions
-
-Quel homme politique, élu député en [[1842]], est connu pour son rôle dans la création du [[chemin de fer Paris-Lyon-Méditerranée]] et est le fondateur de l'[[hippodrome de Longchamp]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fils naturel de la [[reine Hortense]], demi-frère de [[Napoléon III]], né en [[1811]], a été un acteur clé dans le développement économique du [[Second Empire]] français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duc, co-fondateur de [[Le Figaro (journal)]] s'adonnant à la spéculation et aux mondanités, a fondé Deauville en 1860 ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel principal conseiller de son demi-frère [[Napoléon III]], l'a aidé dans le coup d'Etat du 2 décembre 1851 ? <!-- cm003 remplacée 2026-11-23 -->

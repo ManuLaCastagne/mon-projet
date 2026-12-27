@@ -37,9 +37,3 @@ Quels [[Jeux Olympiques|Jeux olympiques]] se sont disputés à 2 240 mètres d'a
 ###### Description
 
 Les [[Jeux olympiques d'été de 1968]], qui se sont déroulés à [[Mexico]], ont marqué un tournant historique en étant les premiers Jeux organisés en [[Amérique latine]]. Cet événement a vu la participation remarquable de [[Bob Beamon]], qui a établi un record du monde époustouflant au saut en longueur avec une distance de 8,90 mètres, un record qui a tenu jusqu'en 1991. Ces Jeux ont également été le théâtre du célèbre geste des athlètes [[Tommie Smith]] et [[John Carlos]], qui ont levé leurs poings gantés de noir sur le podium pour protester contre les inégalités raciales aux [[États-Unis]]. En outre, l'Éthiopien [[Abebe Bikila]], célèbre pour avoir remporté le marathon pieds nus à Rome en 1960, a participé à cette édition, bien qu’il n’ait pas terminé la course cette fois-ci.
-
-###### Archives questions
-
-Lors de quel événement, qui s'est tenu à [[Mexico]] en 1968, les [[athlètes américains]] [[Tommie Smith]] et [[John Carlos]] ont-ils fait le salut du poing levé en signe de protestation pour les [[droits civiques]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle édition des [[Jeux Olympiques]] a-t-on enregistré pour la première fois de l'histoire les performances sportives à une altitude de 2 240 mètres, influençant notamment les records dans les disciplines d'[[athlétisme]] comme le [[100 mètres]] ? <!-- cm003 remplacée 2026-11-23 -->

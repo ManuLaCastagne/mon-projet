@@ -47,11 +47,3 @@ En 2008, il obtient le rôle principal de l'inspecteur [[Eddy Caplan]] dans la s
 Un fait étonnant sur [[Jean-Hugues Anglade]] est qu'il est également le narrateur de la version française de la série documentaire à succès [[Planet Earth]], sortie en 2006. 
 
 Outre son talent d'acteur, [[Anglade]] est en 2015, témoin et héros lors de l'attentat déjoué du train Thalys 9364 reliant [[Amsterdam]] à [[Paris]], où son intervention a contribué à sauver des vies.
-
-###### Archives questions
-
-Quel comédien a remporté le [[Golden Globe]] du meilleur acteur dans une série dramatique pour son rôle dans "[[Braquo]]" en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur français a interprété le rôle de [[Jacques Chirac]] dans la mini-série télévisée "Cette femme-là" en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a incarné le personnage de [[Zaza]] dans la série télévisée "Les Rois maudits" diffusée en [[1972]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -50,9 +50,3 @@ L'histoire poignante, qui se déroule dans l'après-guerre, explore des thèmes 
 Un fait étonnant à propos de ce roman est qu'une adaptation télévisée a été diffusée en 2004, ce qui est une exception notable, car peu de romans Prix Goncourt ont eu cette opportunité si peu de temps après leur publication. 
 
 Enfin, bien que [[Yann Queffélec]] ait été largement apprécié pour cette œuvre, une anecdote intrigante est que son propre père, [[Henri Queffélec]], était un écrivain prolifique qui, à l'inverse de son fils, n'a jamais remporté ce prix littéraire emblématique.
-
-###### Archives questions
-
-Quel roman explore la complexité des relations familiales à travers les personnages de [[Ludovic]] et [[Alban]], tel que décrit dans l'œuvre de [[Yann Queffélec]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel récit littéraire plonge le lecteur dans les tourments émotionnels de ses personnages à travers le thème central de l'abandon et de la rédemption, comme illustré dans le roman de [[Yann Queffélec]] ? <!-- cm003 remplacée 2026-11-23 -->

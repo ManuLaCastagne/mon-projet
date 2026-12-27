@@ -41,7 +41,3 @@ Ce terme est d'ailleurs inspiré d'une tradition culinaire française, bien qu'i
 Fait étonnant, l'équipe d'[[Italie]], depuis son inclusion dans le tournoi en [[2000]], a reçu ce "trophée" peu enviable à de nombreuses reprises, avec notamment une série consécutive remarquable de neuf Cuillères de bois entre [[2000]] et [[2014]]. 
 
 Cette expression humoristique est profondément associée à l'histoire du rugby et particulièrement référencée chaque année lorsque le tournoi a lieu, le plus souvent dans les stades de [[Paris]] et de autres grandes villes européennes.
-
-###### Archives questions
-
-Quel symbole a été décerné à [[l'Australie]] après avoir terminé en dernière position du [[Rugby Championship]] en [[2014]] ? <!-- cm003 archivée 2026-11-23 -->

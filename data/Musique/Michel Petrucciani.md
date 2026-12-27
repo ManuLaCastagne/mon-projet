@@ -55,11 +55,3 @@ Né le 28 décembre 1962 à [[Orange]], dans une famille de musiciens, il a surm
 Un fait étonnant est qu'en 1994, [[Michel Petrucciani]] est devenu le premier musicien européen à signer un contrat avec le prestigieux label de jazz américain [[Blue Note Records]], un accomplissement rare pour un non-américain.
 
 Sa carrière fulgurante a malheureusement été écourtée par son décès en 1999, mais son héritage musical continue d'inspirer de nombreux artistes à travers le monde.
-
-###### Archives questions
-
-Quel pianiste de jazz français, atteint de la maladie des [[os de verre]], a enregistré un célèbre concert avec [[Wayne Shorter]] au [[Montreux Jazz Festival]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, né en 1962 et connu pour son talent malgré un handicap, a été le premier musicien français à signer un contrat avec le légendaire label de jazz [[Blue Note Records]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien de jazz virtuose, récipiendaire d'une Victoire de la Musique en 1985, a joué avec des légendes comme [[Dizzy Gillespie]] et [[Charles Lloyd]] avant de décéder prématurément en 1999 ? <!-- cm003 remplacée 2026-11-23 -->

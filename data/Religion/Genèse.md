@@ -42,7 +42,3 @@ La [[Genèse]] débute par le récit de la création du monde et se poursuit ave
 Un fait peu connu est que la [[Genèse]] mentionne la première utilisation du vin par [[Noé]] après le Déluge ; étonnamment, elle implique alors un incident d'ivresse et de nudité dans la tente de [[Noé]], ce qui est l'un des premiers récits de l'ivresse dans la littérature religieuse. 
 
 La [[Genèse]] couvre une période allant de la création du monde jusqu'à la mort de [[Joseph]] en [[Égypte]], vers 1600 avant notre ère, et inclut des récits fondateurs tels que celui du jardin d'[[Éden]], de [[Caïn]] et [[Abel]], et de la tour de [[Babel]].
-
-###### Archives questions
-
-Dans quel livre de la [[Bible hébraïque]] trouve-t-on l'histoire de [[Joseph]] vendue par ses frères en [[Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->

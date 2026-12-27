@@ -48,7 +48,3 @@ Sa performance dans ce film lui a valu le [[César du meilleur acteur]] en 2010,
 Il a également brillé dans le film [[Le Passé]] d'[[Asghar Farhadi]] sorti en 2013 et dans la série télévisée [[The Serpent]] diffusée en 2021 sur [[Netflix]], où il incarne le célèbre tueur en série [[Charles Sobhraj]]. 
 
 De plus, Rahim est reconnu pour sa capacité à se fondre dans des rôles diversifiés, illustrant ainsi son talent exceptionnel dans des productions à la fois nationales et internationales.
-
-###### Archives questions
-
-Tournant dans des productions étrangères comme "[[L'Aigle de la Neuvième Légion]]" ou "[[Marie Madeleine (film)]]", j'incarne en 2011 un jeune prince dans "[[Or noir]]" de [[Jean-Jacques Annaud]]. Récompensé en 2010 par 2 césars dont celui du meilleur acteur… <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

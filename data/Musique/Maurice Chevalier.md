@@ -54,11 +54,3 @@ Il a notamment acquis une renommée internationale grâce à ses chansons interp
 En 1958, il est devenu le premier artiste français à être invité à l'émission américaine "[[The Ed Sullivan Show]]", une réussite exceptionnelle pour l'époque. 
 
 Un fait étonnant est que [[Maurice Chevalier]] a été honoré d'un [[Academy Honorary Award]] en 1959 pour sa contribution exceptionnelle au monde du divertissement, un honneur rare pour un chanteur non-anglophone.
-
-###### Archives questions
-
-Dans quel film musical de [[Disney]] de 1970 intitulé "[[Les Aristochats]]", Maurice Chevalier a-t-il interprété la chanson thème du film en version française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, connu pour ses célèbres cannes, a reçu un [[Oscar d'honneur]] en 1959 pour sa carrière dans la musique et le cinéma, devenant ainsi la première star française à recevoir cet honneur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur, né à [[Paris]] en 1888, a popularisé la chanson "[[Valentine]]" en 1929, un titre qui est devenu l'une de ses œuvres les plus emblématiques ? <!-- cm003 remplacée 2026-11-23 -->

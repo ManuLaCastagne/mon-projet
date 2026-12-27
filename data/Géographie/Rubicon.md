@@ -49,9 +49,3 @@ Il prend sa source à proximité de [[Cesena]] et rejoint la [[Mare Adriaticum]]
 Ce cours d'eau est célèbre pour avoir été traversé par [[Jules César]] en 49 avant J.-C., un acte décisif dans l'histoire romaine qui marqua le début de la guerre civile romaine. 
 
 Fait étonnant : le Rubicon actuel a été identifié et officiellement nommé en 1933 ; auparavant, l'identification du Rubicon antique était sujette à débat parmi les historiens.
-
-###### Archives questions
-
-Quelle rivière italienne était considérée comme la frontière entre [[l'Italie]] et la [[Province cisalpine]] durant l'époque de la [[République romaine]] et a été traversée par [[Jules César]] en violation de la loi romaine ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel fleuve en [[Italie]] a vu sa signification historique changer le 10 janvier [[49 av. J.-C.]] lorsque [[Jules César]] a prononcé la célèbre phrase « [[Alea jacta est]] » ? <!-- cm003 remplacée 2026-11-23 -->

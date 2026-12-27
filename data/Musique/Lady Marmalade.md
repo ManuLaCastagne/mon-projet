@@ -39,7 +39,3 @@ La chanson "Lady Marmalade" a été popularisée pour la première fois par le g
 La version de [[Labelle]] a atteint la première place du [[Billboard Hot 100]] en 1975, marquant un accomplissement majeur pour un groupe afro-américain de cette époque. 
 
 Fait étonnant, la reprise de 2001 a remporté le [[Grammy Award]] de la meilleure collaboration pop avec chant en 2002, devenant ainsi une des rares chansons à avoir été numéro un aux États-Unis lors de deux interprétations distinctes, à près de 30 ans d'intervalle.
-
-###### Archives questions
-
-Quel titre, interprété par Patti [[Labelle]] et sorti en 1974, a atteint la première place du [[Billboard Hot 100]] avec son refrain accrocheur en français "Voulez-vous coucher avec moi ce soir?" ? <!-- cm003 remplacée 2026-11-23 -->

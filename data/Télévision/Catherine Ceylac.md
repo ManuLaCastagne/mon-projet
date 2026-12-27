@@ -46,11 +46,3 @@ Elle débute sa carrière radiophonique en 1978 sur [[France Inter]] avant de se
 Un fait étonnant concernant [[Catherine Ceylac]] est qu'elle a tenu la barre de [[Thé ou Café]] durant 22 ans, ce qui en fait l'une des plus longues présences continues à la présentation d'une émission de talk-show en France. 
 
 En 2018, elle publie un livre intitulé "À l’amour, à la vie" où elle explore le thème du deuil à travers des entretiens avec des personnalités comme [[Jean d'Ormesson]] et [[Françoise Hardy]].
-
-###### Archives questions
-
-Elle a animé l'émission [[Thé ou Café]] pendant plus de deux décennies sur [[France 2]] avant son arrêt en [[2018]]. <!-- cm003 remplacée 2026-11-23 -->
-
-Avant sa carrière à la télévision, elle a démarré comme speakerine sur [[Antenne 2]] en [[1979]]. <!-- cm003 remplacée 2026-11-23 -->
-
-Elle a été récompensée de la médaille de chevalier de l'ordre national du Mérite en [[2000]] pour sa contribution à l'audiovisuel français. <!-- cm003 remplacée 2026-11-23 -->

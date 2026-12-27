@@ -51,11 +51,3 @@ La capitale de l'île, [[Palma]], est connue pour son imposante [[Cathédrale de
 Un fait étonnant sur Majorque est que c'est là que se situe la [[Grotte du Drach]], l'une des plus longues grottes d'Europe avec un lac souterrain impressionnant : le [[Lac Martel]], qui mesure environ 177 mètres de long et 30 mètres de large.  
 
 En 1838, le célèbre compositeur [[Frédéric Chopin]] et l'écrivaine [[George Sand]] ont passé l'hiver à [[Valldemossa]], attirant l'attention internationale sur l'île, une escapade immortalisée par Sand dans son livre "Un hiver à Majorque".
-
-###### Archives questions
-
-Sur quelle île la célèbre cathédrale gothique [[La Seu]] a-t-elle été rénovée par l'architecte [[Antoni Gaudí]] au début du [[XXe siècle]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île a été le lieu de résidence de l'archiduc [[Ludwig Salvator d'Autriche]] qui a écrit une encyclopédie sur les îles Baléares dans les années 1860 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire méditerranéen a servi de refuge à l'écrivain [[Robert Graves]], où il s'est installé en 1929 pour écrire de nombreux ouvrages ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ D'origine provençale, elle permettait autrefois de remercier les travailleurs e
 Une des plus célèbres Gerbaudes se tenait dans le village de [[Trets]] en [[Provence]], rassemblant la communauté autour de danses et de chants populaires. 
 
 Dans certaines œuvres littéraires de [[Jean Giono]], la Gerbaude est décrite avec une poésie qui évoque la chaleur humaine et la solidarité paysanne de ces célébrations folkloriques.
-
-###### Archives questions
-
-Quel est le terme provençal utilisé pour désigner la célébration festive qui marque la fin des récoltes de [[lavande]] ? <!-- cm003 archivée 2026-11-23 -->

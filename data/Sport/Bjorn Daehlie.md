@@ -43,7 +43,3 @@ Au cours de sa carrière, il a remporté 8 médailles d'or olympiques et 4 méda
 Un fait étonnant à propos de [[Bjorn Daehlie]] est qu'il a également remporté 9 titres de champion du monde en ski de fond, solidifiant encore plus son statut de légende dans ce sport. 
 
 En dehors de sa carrière sportive impressionnante, [[Bjorn Daehlie]] s'est également fait un nom en tant qu'homme d'affaires prospère, notamment dans l'immobilier et la vente de vêtements de sport.
-
-###### Archives questions
-
-Quel sportif détient le record du plus grand nombre de titres de champion du monde de ski de fond avec neuf médailles d'or obtenues entre [[1991]] et [[1999]] ? <!-- cm003 remplacée 2026-11-23 -->

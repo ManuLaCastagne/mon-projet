@@ -36,9 +36,3 @@ Quel symbole architectural est souvent associé à la diffusion de l'appel à la
 ###### Description
 
 Un [[Minaret]] est une tour élancée, typiquement associée à une mosquée, servant à l'appel à la prière dans la tradition islamique. Le plus ancien minaret existant est celui de la [[Grande Mosquée de Kairouan]] en [[Tunisie]], construit entre [[724]] et [[866]]. Un fait étonnant est que la [[Grande Mosquée de Samarra]] en [[Irak]] possédait autrefois le plus grand minaret du monde, mesurant 52 mètres de haut, achevé en [[848]]. En [[Inde]], le [[Qutub Minar]] de [[Delhi]], construit en 1193, détient toujours le record du plus haut minaret en brique du monde avec ses 72,5 mètres.
-
-###### Archives questions
-
-Quel élément architectural, typique des mosquées, a vu sa première apparition en [[Damas]] en [[705]] sous le règne du calife [[Al-Walid I]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type de tour fut construit pour la première fois en [[Istanbul]] en 1453, à la [[mosquée Ayasofya]], marquant un symbole de la transformation de l'architecture byzantine en architecture islamique ? <!-- cm003 archivée 2026-11-23 -->

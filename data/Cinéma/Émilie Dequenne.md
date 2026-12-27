@@ -47,11 +47,3 @@ Elle a remporté le prix d'interprétation féminine au [[Festival de Cannes]] e
 En 2012, elle a décroché un [[Magritte]] de la meilleure actrice pour son rôle dans « [[À perdre la raison]] », un film qui a une fois de plus démontré son immense talent. 
 
 Un fait étonnant qui pourrait être utilisé dans un quiz est que, malgré sa carrière florissante au cinéma, [[Émilie Dequenne]] a raflé cette reconnaissance internationale dès son premier grand rôle au cinéma avec « [[Rosetta]] ».
-
-###### Archives questions
-
-Quel actrice a joué dans le film [[Rosetta]] de [[Jean-Pierre et Luc Dardenne]], sorti en [[1999]] et qui a remporté la [[Palme d'or]] au [[Festival de Cannes]], l'actrice a-t-elle tenu le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice belge a reçu le prix d'interprétation féminine de la section [[Un Certain Regard]] au [[Festival de Cannes]] [[2012]] pour son rôle dans le film [[À perdre la raison]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le [[Magritte]] de la meilleure actrice en [[2016]] pour sa performance dans le film [[Pas son genre]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -41,9 +41,3 @@ Le film met en scène [[John McClane]], un policier de [[New York]] qui doit aff
 Parmi les acteurs, on retrouve également [[Bonnie Bedelia]] et [[Reginald VelJohnson]].
 
 Le film, considéré comme un classique, a reçu quatre nominations aux [[Oscars]] et a été inscrit en 2017 au [[National Film Registry]] pour son importance culturelle.
-
-###### Archives questions
-
-Quel film réalisé par [[John McTiernan]] en [[1988]] est célèbre pour sa réplique emblématique du protagoniste, souvent citée en raison de son ton provocateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique de [[1988]] a pour cadre principal une prise d’otages dans un bâtiment nommé [[Nakatomi Plaza]] à [[Los Angeles]] ? <!-- cm003 remplacée 2026-11-23 -->

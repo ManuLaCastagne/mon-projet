@@ -50,9 +50,3 @@ Cet ouvrage met en scène le personnage de [[Germain]], un veuf de 28 ans, qui, 
 Un fait étonnant et peu connu à propos de ce roman est que son inspiration est tirée des légendes autour de la mare de [[Goire]], un lieu réel du Berry, que [[George Sand]] a découvert lors de ses séjours dans la région.
 
 *[[La Mare au diable]]* figure aussi parmi les premières œuvres où [[George Sand]] a expérimenté le format de la nouvelle, ce qui démontre l'audace littéraire de l'auteure à une époque où elle essuyait de nombreuses critiques pour son style de vie et ses écrits engagés.
-
-###### Archives questions
-
-Quel ouvrage de [[George Sand]], portant sur un thème pastoral, a été écrit en réaction aux bouleversements de la [[Révolution de 1848]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel récit, dont le titre évoque un lieu mystérieux et publié par [[George Sand]] en 1846, explore les traditions paysannes et les croyances populaires de la [[campagne française]] ? <!-- cm003 remplacée 2026-11-23 -->

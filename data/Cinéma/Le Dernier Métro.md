@@ -44,9 +44,3 @@ Dans quel film de [[François Truffaut]] entend-on ''[[Sombreros et Mantilles]]'
 [[Le Dernier Métro]] est un film français réalisé par [[François Truffaut]], sorti en 1980. L'action se déroule dans le Paris occupé de 1942, où [[Catherine Deneuve]] incarne l'actrice [[Marion Steiner]], gérant le théâtre [[Montmartre]] en l'absence de son mari juif, caché pour échapper à la Gestapo. 
 
 Le film met également en vedette [[Gérard Depardieu]] dans le rôle de [[Bernard Granger]], un acteur engagé dans la Résistance. Nommé pour dix César, [[Le Dernier Métro]] en remporte dix, dont ceux du meilleur film, meilleur réalisateur et meilleure actrice pour [[Catherine Deneuve]].
-
-###### Archives questions
-
-Quel film réalisé par [[François Truffaut]] en 1980 a remporté dix César lors de la [[6e cérémonie des César]], établissant ainsi un record à l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1980, dans quel film de [[François Truffaut]] se déroulant pendant l'occupation entend-on [[Rina Ketty]] interpréter "Sombrero et mantilles" ? <!-- cm003 remplacée 2026-11-23 -->

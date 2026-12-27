@@ -45,11 +45,3 @@ Bien qu'il soit surtout connu pour ces bandes dessinées, Flash a également fai
 Un fait étonnant et souvent méconnu est que la première adaptation télévisée de [[Flash Gordon]] en 1954 fut l'une des toutes premières séries de science-fiction produites pour la télévision, ouvrant la voie aux futurs succès du genre.
 
 Dans un revirement surprenant, cette série a été filmée en [[Allemagne]], loin des studios hollywoodiens traditionnels, ce qui constitue un record pour l'époque étant donné le coût logistique souvent prohibitif pour une production télévisée.
-
-###### Archives questions
-
-Quel personnage de bande dessinée a servi d'inspiration directe pour le personnage de [[Luke Skywalker]] dans [[Star Wars]], selon [[George Lucas]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros de bande dessinée créé en 1934 par [[Alex Raymond]] a popularisé le genre de la science-fiction avant l'âge d'or des comics ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros de fiction, ayant marqué la culture pop américaine, a été adapté en série télévisée d'animation par [[Filmation]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,6 @@ culture_g_justification: "Le massif du Mont-Blanc renvoie à un sommet emblémat
 revue_claude: 2026-12-03
 ---
 
-
 ![Image de Massif du Mont-Blanc](https://upload.wikimedia.org/wikipedia/commons/c/c5/Massif_du_Mont-Blanc_from_Lac_de_Joux_Plane_03.jpg)
 
 ![[Carte_Massif du Mont-Blanc.png]]
@@ -50,7 +49,3 @@ Son sommet, le [[Mont Blanc]], culmine à 4 809 mètres d'altitude, ce qui en fa
 Le tunnel du [[Mont Blanc]], qui relie [[Chamonix]] en France à [[Courmayeur]] en Italie, a été ouvert en 1965. 
 
 Fait fascinant, en 1893, l'éruption de l'[[observatoire Vallot]] a eu lieu, c'est-à-dire qu'une lave figée a été découverte, prouvant l'existence d'une activité géothermique historique sous le massif.
-
-###### Archives questions
-
-Quel massif fut le théâtre de la première traversée en [[dirigeable]] de [[Fernand Jacquet]] en 1906 ? <!-- cm003 remplacée 2026-11-23 -->

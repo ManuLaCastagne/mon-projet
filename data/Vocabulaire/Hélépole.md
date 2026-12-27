@@ -32,7 +32,3 @@ Le mot "Hélépole" désigne une tour de siège mobile utilisée dans l'Antiquit
 Cette machine de guerre impressionnante mesurait environ quarante mètres de haut et était équipée de multiples niveaux avec diverses armes pour détruire les murs ennemis. 
 
 L'hélépole de [[Démétrios]] était si redoutable qu'elle fut surnommée "la Prise de villes", marquant un jalon dans l'évolution des engins de siège de l'époque.
-
-###### Archives questions
-
-Quel est le nom de la tour d'assaut conçue pour être une arme de destruction massive durant les guerres de [[l'Antiquité]], employée notamment par les [[Macédoniens]] lors des sièges ? <!-- cm003 archivée 2026-11-23 -->

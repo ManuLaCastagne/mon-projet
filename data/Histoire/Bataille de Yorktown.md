@@ -43,9 +43,3 @@ Le siège a été mené par l'alliance des forces américaines commandées par [
 Un fait peu connu est que pendant cette bataille, le [[comte de Grasse]] a joué un rôle essentiel en bloquant la baie de Chesapeake, empêchant ainsi tout ravitaillement ou fuite des forces britanniques, ce qui n'était qu'une première dans la coopération militaire navale franco-américaine à une telle échelle. 
 
 La reddition de [[Cornwallis]] le 19 octobre 1781 a précipité la fin de la guerre, marquant l'une des premières grandes défaites pour l'Empire britannique en Amérique du Nord.
-
-###### Archives questions
-
-La victoire décisive de quelle bataille a permis aux [[États-Unis]] de débuter les négociations qui ont mené au [[Traité de Paris]] en [[1783]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement de l’année [[1781]] a officiellement marqué la fin des opérations militaires significatives pendant la [[Révolution américaine]] ? <!-- cm003 remplacée 2026-11-23 -->

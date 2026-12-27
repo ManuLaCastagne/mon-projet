@@ -48,7 +48,3 @@ Il a remporté trois médailles d'or aux [[Jeux Olympiques]] : deux en 1988 à [
 Un fait étonnant est qu'il a gagné ses premières compétitions alors qu'il servait dans l'armée italienne, apportant une fierté nationale en uniformant ses succès militaires et sportifs. 
 
 En 1995, [[Tomba]] devient le premier skieur alpin masculin à atteindre la barre des 50 victoires en Coupe du monde, marquant ainsi l'histoire du ski alpin.
-
-###### Archives questions
-
-Quel sportif est connu pour avoir défié la puissante équipe d'[[Autriche]] dans les années 1980 et début 1990, spécialiste du [[slalom]] et du [[slalom géant]] avec un style flamboyant ? <!-- cm003 remplacée 2026-11-23 -->

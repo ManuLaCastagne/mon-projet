@@ -53,9 +53,3 @@ Quel compositeur entame sa période néoclassique avec le ballet « [[Pulcinella
 Un fait surp[[Igor Stravinsky]]ant [[Stravinsky]] est sa participation à l'enregistrement de sa musique dans des films d'animation de [[Walt Disney]], particulièrement dans "[[Cinéma/Fantasia]]" (1940), ce qui en fait le seul compositeur vivant dont la musique a été utilisée dans ce chef-d'œuvre animé de [[Disney]].[[Igor Stravinsky]]62, [[Stravinsky]] retourne en Russie pour une brève visite, marquant un événement significatif car c'était la première fois qu'il retournait dans son pays natal depuis l'ère tsariste.
 
 Question : En 1910, quel compositeur d'origine russe doit-on le ballet "[[L'Oiseau et le Feu]]" ?
-
-###### Archives questions
-
-Quel musicien, naturalisé français en 1934 et plus tard américain, est considéré comme l'un des plus grands compositeurs du XXe siècle pour ses contributions à la musique moderne, notamment grâce à sa collaboration avec le chorégraphe [[Vaslav Nijinski]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre compositeur a bouleversé le monde de la musique avec son ballet [[Pulcinella]] en 1920, qui a marqué le début de sa période néoclassique en s'inspirant de compositeurs du passé tel que [[Pergolèse]] ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

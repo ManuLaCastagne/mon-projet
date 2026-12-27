@@ -41,7 +41,3 @@ Elle est surtout connue pour être l'épouse bien-aimée de [[Jacob]], ce qui co
 Fait étonnant : [[Rachel]] est la mère de [[Joseph]], célèbre pour son "manteau de plusieurs couleurs", une histoire qui a inspiré diverses œuvres artistiques et littéraires à travers les siècles. 
 
 Un des records surprenants concernant [[Rachel]] est que ses souffrances en couches sont longuement mises en avant dans les textes, et elle est l'une des rares femmes dont la mort en couches est explicitement rapportée dans la Bible, vers 1553 avant J.-C.
-
-###### Archives questions
-
-Quel nom a été donné à l'un des six prophètes majeurs qui ont vécu au 6e siècle avant J.-C., souvent évoqué dans le [[Livre de Jérémie]] ? <!-- cm003 archivée 2026-11-23 -->

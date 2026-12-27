@@ -48,7 +48,3 @@ En 1968, lors de cette compétition mythique, [[Moitessier]] établit un fait é
 Sa décision en pleine épreuve demeure un acte emblématique illustrant sa philosophie peu commune envers la compétition et l'exploration maritime.
 
 Ce choix unique dans l'histoire de la voile mondiale était motivé par son désir de vivre en harmonie avec la mer, et cet épisode est souvent évoqué dans des quiz de culture générale autour des choix atypiques de sportifs célèbres.
-
-###### Archives questions
-
-Qui a influencé le monde de la voile en refusant la course à la victoire pour préserver son rêve de voyage autour du monde lors de la compétition de 1968 ? <!-- cm003 remplacée 2026-11-23 -->

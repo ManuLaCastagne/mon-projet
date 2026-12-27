@@ -9,7 +9,3 @@ culture_g_justification: "Série médicale populaire et facilement identifiable,
 ###### Questions
 
 Quelle série américaine met en scène [[Freddie Highmore]] en jeune chirurgien autiste ?
-
-###### Archives questions
-
-Question : De quelle série américaine, où [[Freddy]] Highmore incarne un chirurgien autiste, a-t-on juste ôté... <!-- cm072 corriger 2026-12-23 -->

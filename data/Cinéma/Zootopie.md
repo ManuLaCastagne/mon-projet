@@ -48,7 +48,3 @@ L'intrigue suit [[Judy Hopps]], une jeune lapine ambitieuse qui devient la premi
 L'univers de [[Zootopie]] est remarquable pour sa ville éponyme où cohabitent des animaux anthropomorphes de toutes tailles et espèces, un concept audacieux qui a valu au film l'[[Oscar du meilleur film d'animation]] lors de la [[89e cérémonie des Oscars]]. 
 
 Réalisé par [[Byron Howard]], [[Rich Moore]] et [[Jared Bush]], le film a su séduire un large public en mélangeant habilement humour, enquête policière et messages sur la tolérance et la diversité.
-
-###### Archives questions
-
-Dans quel film d'animation, sorti en 2016, la ville principale est-elle divisée en différents quartiers adaptés à chaque espèce animale ? <!-- cm003 remplacée 2026-11-23 -->

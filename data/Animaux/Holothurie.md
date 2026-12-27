@@ -32,9 +32,3 @@ Les [[holothuries]], également connues sous le nom de concombres de mer, sont d
 Dans certaines cultures d'[[Asie]], elles sont considérées comme un mets délicat et symbolisent la longévité et la fertilité. 
 
 Un fait étonnant sur les [[holothuries]] est leur capacité à expulser leurs organes internes en réponse à une menace, une capacité appelée éviscération, qui leur permet de distraire les prédateurs et de survivre.
-
-###### Archives questions
-
-Quel organisme marin aux capacités de régénération fascinantes, utilisé en médecine traditionnelle chinoise et dont diverses espèces ont été identifiées dans l'[[océan Pacifique]] au début du XXe siècle, est parfois surnommé "concombre de mer" ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal marin, étudié pour ses propriétés potentiellement immunostimulantes lors d'une étude menée par l'équipe du Dr. [[Paul A. Wenders]] en [[2011]], est souvent consommé séché dans la cuisine cosmopolite ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,9 +43,3 @@ Cette émission singulière proposait de revivre l'expérience des séances de c
 Un fait étonnant est que [[Eddy Mitchell]] a commenté plus de 421 films au cours de l'émission, illustrant sa passion inébranlable pour le septième art. 
 
 La dernière diffusion de [[La Dernière séance (émission)]] a eu lieu le 28 décembre 1998, marquant la fin d'une ère pour les passionnés de cinéma à la télévision française.
-
-###### Archives questions
-
-Quelle émission de télévision, diffusée pour la première fois en [[1982]], offrait aux téléspectateurs la chance de revoir d'anciens chefs-d'œuvre cinématographiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a recréé l'ambiance des anciennes [[salles de cinéma]] avec un cinéma authenticité de [[province]] en fond de décor durant ses diffusions nocturnes ? <!-- cm003 remplacée 2026-11-23 -->

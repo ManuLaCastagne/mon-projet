@@ -43,11 +43,3 @@ Surnommé la "Panthère Noire", [[Eusébio]] est célèbre pour son impressionna
 Il se distingue également par son record de neuf fois meilleur buteur du championnat portugais, une performance inédite dans l'histoire du football. 
 
 De plus, lors de la Coupe du monde de la FIFA en 1966, [[Eusébio]] fut le meilleur buteur de la compétition avec 9 buts, et il est toujours reconnu comme un des plus grands joueurs de son époque.
-
-###### Archives questions
-
-Quel célèbre footballeur, surnommé la [[Panthère noire]], a marqué neuf buts pour [[le Portugal]] lors de la [[Coupe du Monde de la FIFA]] en [[1966]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur iconique du [[Benfica Lisbonne]] entre [[1960]] et [[1975]] est souvent comparé à [[Pelé]] pour ses prouesses sur le terrain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le [[Ballon d'or africain]] en [[1973]], devenant l'un des premiers joueurs à recevoir cet honneur malgré sa nationalité [[portugaise]] ? <!-- cm003 remplacée 2026-11-23 -->

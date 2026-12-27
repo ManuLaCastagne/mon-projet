@@ -36,7 +36,3 @@ Quel président a appelé [[Charles de Gaulle]] à la tête du gouvernement en [
 Né au Havre, [[René Coty]] a succédé à [[Vincent Auriol]] et a joué un rôle crucial dans le retour au pouvoir de [[Charles de Gaulle]] en 1958, afin de résoudre la crise politique liée à la guerre d'Algérie. 
 Peu connu, son record étonnant réside dans le fait qu'il fut le président sous lequel la France a connu la transition vers la Ve République, marquant ainsi une période charnière dans l'histoire politique française. 
 Après son départ de l'Élysée en 1959, [[René Coty]] s'est retiré dans sa ville natale du Havre, où il a vécu jusqu'à son décès en 1962.
-
-###### Archives questions
-
-Quel président français a inauguré l'[[Assemblée Parlementaire Européenne]], précurseur du [[Parlement européen]], en [[1958]] ? <!-- cm003 archivée 2026-11-23 -->

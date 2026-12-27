@@ -46,11 +46,3 @@ La ville a accueilli en 1998 la [[Coupe du Monde de Football]] à travers certai
 Un fait étonnant à propos de [[La Courneuve]] est qu'elle a détenu le record mondial du plus grand couscous jamais préparé, pesant plus de 6 tonnes en 2006 lors de la [[Fête de la fraternité]]. 
 
 Enfin, la ville est desservie par la ligne 7 du métro parisien, qui relie [[La Courneuve-8 Mai 1945]] à différentes parties de la capitale, promouvant une importante connexion urbaine depuis son ouverture en 1976.
-
-###### Archives questions
-
-Quelle commune du [[93]] est connue pour abriter l'Usine des [[Poudres]] et de [[Salpêtres]] construite en 1871 ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle ville de la région [[Île-de-France]] a eu lieu le mythique festival de [[music pop rock]] "[[Banlieues Bleues]]" en 1984 ? <!-- cm003 archivée 2026-11-23 -->
-
-Où se trouvent les [[220 hectares]] du plus grand parc urbain d'[[Europe]], le parc [[Georges-Valbon]], inauguré en 1970 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

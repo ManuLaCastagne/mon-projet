@@ -32,9 +32,3 @@ L'épouillage est une activité sociale répandue chez les primates, qui consist
 Un fait surprenant est que l'épouillage peut représenter jusqu'à 20 % du temps d'activité quotidienne des chimpanzés, ce qui en fait l'un des comportements sociaux les plus importants de leur routine. 
 
 Dans une étude menée en 1991, les chercheurs ont découvert que certaines espèces de primates choisissent même leurs partenaires d'épouillage en fonction de leur statut social, illustrant ainsi la complexité des relations interindividuelles dans ces groupes.
-
-###### Archives questions
-
-Quelle activité, observée chez les [[oiseaux]] notamment les [[corvidés]], consiste à éliminer les parasites et les plumes mortes à l'aide du bec? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel rituel de toilettage est largement pratiqué par les [[chimpanzés]], décrit pour la première fois par [[Jane Goodall]] en [[1960]] lors de ses études sur le terrain en [[Tanzanie]]? <!-- cm003 archivée 2026-11-23 -->

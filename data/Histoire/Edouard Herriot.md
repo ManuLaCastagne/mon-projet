@@ -41,7 +41,3 @@ Il naît en [[1872]] et devient maire de [[Lyon]] en [[1905]], une position qu'i
 Fervent promoteur de l'éducation et de la culture, il joue un rôle crucial dans le développement culturel de la ville, notamment par la mise en œuvre de nombreux projets d'urbanisme et la fondation de l'université populaire de [[Lyon]].
 
 Un fait étonnant à son sujet est qu'il fut également membre de l'[[Académie française]] à partir de [[1946]], marquant ainsi son influence non seulement dans le domaine politique mais également littéraire.
-
-###### Archives questions
-
-Quel écrivain, également homme politique, a publié le célèbre essai "La vie de [[Beethoven]]" en [[1927]] tout en occupant des responsabilités politiques importantes en France ? <!-- cm003 archivée 2026-11-23 -->

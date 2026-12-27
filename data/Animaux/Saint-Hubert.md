@@ -36,7 +36,3 @@ Il porte le nom de [[Saint Hubert]], le patron des chasseurs, dont la légende d
 La capacité du [[Saint-Hubert]] à suivre une piste est tellement aiguisée qu'il détient le record du monde officiel pour avoir suivi une piste âgée de 300 heures sur une distance de 220 kilomètres. 
 
 Cette race a été popularisée à travers le monde depuis le IXe siècle et continue d'être utilisée aujourd'hui pour diverses missions de recherche et sauvetage.
-
-###### Archives questions
-
-Quelle est la race de [[Pluto]], le chien de [[Mickey Mouse]] ? <!-- cm003 archivée 2026-11-23 -->

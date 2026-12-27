@@ -41,9 +41,3 @@ Sous les ordres de [[Pélée]], il entreprend ce voyage périlleux à bord du na
 Fait étonnant, [[Jason]] est un des rares héros de la mythologie dont les aventures naviguent entre le mythe et l'histoire, puisque certains érudits datent l'expédition des Argonautes autour de 1300 av. J.-C., une approximation rare dans le contexte mythologique. 
 
 [[Jason]] est aussi un personnage central dans la tragédie de [[Médée]], où il abandonne cette dernière pour épouser la fille du roi de Corinthe, menant [[Médée]] à une vengeance dévastatrice.
-
-###### Archives questions
-
-Quel compagnon de [[Médée]], ancienne sorcière de [[Colchide]], est célèbre pour ses aventures avec son navire nommé l'[[Argo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prince de [[Iolcos]] trahit par son oncle s'embarqua dans l'année 1200 [[av. J.-C.]] pour accomplir une quête légendaire ? <!-- cm003 remplacée 2026-11-23 -->

@@ -50,9 +50,3 @@ Il a fondé sa propre société, [[Automobiles Ettore Bugatti]], en 1909 à Mols
 Un fait étonnant à propos de [[Ettore Bugatti]] est qu'il a également conçu un "Train Bleu" en 1933, un autorail révolutionnaire pour l'époque qui a atteint des records de vitesse, soulignant sa capacité à innover au-delà des voitures.
 
 En 1947, l'année de sa mort, [[Ettore Bugatti]] avait accumulé environ 1 000 brevets, témoignant de sa prolificité et de son impact durable sur l'industrie automobile.
-
-###### Archives questions
-
-Quel membre de la célèbre famille [[Bugatti]], impliqué dans de nombreuses collaborations artistiques, a notamment conçu des meubles et des objets d'art avant de se consacrer entièrement à l'automobile ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel constructeur automobile, connu pour ses voitures de luxe telles que la [[Bugatti Type 35]], avait un père, [[Carlo Bugatti]], reconnu pour ses créations artistiques dans le domaine du mobilier et s'inspirait souvent des œuvres de sa famille ? <!-- cm003 remplacée 2026-11-23 -->

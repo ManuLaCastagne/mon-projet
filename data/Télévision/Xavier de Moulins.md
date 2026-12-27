@@ -47,11 +47,3 @@ Avant cela, il avait contribué à la création de l'émission littéraire "Pari
 Fait surprenant, avant de percer dans le journalisme télévisé, Xavier de Moulins a participé à l'émission de télé-réalité "[[Loft Story]]" sous le pseudonyme de "Xavier", une information peu connue du grand public ! 
 
 En plus de sa carrière à la télévision, il est aussi écrivain et a publié plusieurs romans, le premier étant "Un coup à prendre" en [[2011]], une œuvre qui explore son propre parcours personnel et professionnel.
-
-###### Archives questions
-
-Quel journaliste et présentateur français a rejoint [[M6]] pour présenter le [[19.45]] dès l'année [[2010]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a assuré la présentation de l'émission "[[La Nouvelle Édition]]" sur [[Canal+]] avant de devenir une figure de [[M6]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de romans a écrit "[[Un coup à prendre]]" publié en [[2011]], tout en continuant sa carrière à la télévision? <!-- cm003 remplacée 2026-11-23 -->

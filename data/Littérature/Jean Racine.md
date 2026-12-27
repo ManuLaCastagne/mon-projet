@@ -64,14 +64,6 @@ Curieusement, Racine renonce au théâtre dès 1677, après [[Phèdre]], pour de
 
 Question : En 1667, quel poète tragique commence sa pièce "[[Andromaque (pièce)]]" par ce vers: "[[Oui, puisque je retrouve un ami si fidèle]]"?
 
-###### Archives questions
-
-Quel écrivain, membre de l'[[Académie française]] depuis 1673, est décédé en 1699 et était considéré comme l'un des principaux auteurs de la littérature classique française ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel dramaturge français, né en 1639, est connu pour avoir écrit la célèbre tragédie [[Phèdre]] publiée en 1677 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, célèbre pour ses pièces telles que [[Andromaque (pièce)]] (1667) et [[Britannicus]] (1669), a contribué de manière significative à la popularisation de la tragédie en France au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Un fait étonnant est que Racine a été élu à l'[[Académie française]] en 1672, soit seulement huit ans après la création de l'institution, ce qui témoigne de son immense talent et de la reconnaissance rapide de son génie littéraire. <!-- cm034 corrigée 2026-11-25 -->

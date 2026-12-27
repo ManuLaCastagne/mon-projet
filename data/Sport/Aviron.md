@@ -43,9 +43,3 @@ Un événement notable dans l'histoire de l'aviron est l'entrée de [[Nadia Com�
 Le [[Club d'Aviron de Lyon]], l'un des clubs les plus prestigieux de [[France]], a été créé en [[1869]] dans la ville de [[Lyon]], enrichissant ainsi l'héritage sportif de cette région. 
 
 En 2012, le [[record]] du monde du 2000 mètres en aviron a été réalisé en 5 minutes et 18 secondes, un exploit toujours inégalé dans les compétitions internationales, qui met en lumière l'évolution technologique des embarcations et la discipline intense des athlètes.
-
-###### Archives questions
-
-Quel sport a inspiré [[Sir Steven Redgrave]] à devenir l'un des athlètes britanniques les plus titrés avec cinq médailles d'or olympiques consécutives de 1984 à 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport a été inclus pour la première fois au programme des [[Jeux Olympiques]] modernes en 1900 à [[Paris]] mais a vu ses courses annulées à cause du mauvais temps ? <!-- cm003 remplacée 2026-11-23 -->

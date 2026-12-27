@@ -40,7 +40,3 @@ Né à [[Philadelphie]], [[Sidney Lumet]] a dirigé un casting prestigieux, incl
 Fait étonnant, [[Agatha Christie]] a assisté à la première du film et a déclaré que c'était l'une des meilleures adaptations de ses œuvres, malgré sa réticence initiale à voir ses livres portés à l'écran. 
 
 En [[1975]], le film a remporté le [[BAFTA]] du meilleur second rôle féminin pour [[Ingrid Bergman]], qui a par ailleurs remporté un [[Oscar]] pour ce même rôle, marquant l'histoire des remises de prix grâce à sa maîtrise de trois langues.
-
-###### Archives questions
-
-Quel film a été réalisé une nouvelle fois en [[2017]] par [[Kenneth Branagh]], qui incarne aussi [[Hercule Poirot]], et où l'on retrouve des acteurs comme [[Johnny Depp]], [[Daisy Ridley]] et [[Michelle Pfeiffer]] ? <!-- cm003 remplacée 2026-11-23 -->

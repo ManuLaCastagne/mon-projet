@@ -39,9 +39,3 @@ Le saut sans élan est une discipline athlétique relativement méconnue qui ét
 Pour ces exploits, [[Ewry]], qui est né à [[LaFayette]] dans l'[[Indiana]], a également remporté huit médailles d'or olympiques en saut sans élan, ce qui le classe parmi les athlètes les plus titrés de sa discipline. 
 
 Fait intéressant, ce sport mettait davantage l'accent sur la puissance et la technique purement verticale plutôt que sur la combinaison de vitesse et de force requise dans le saut en longueur moderne.
-
-###### Archives questions
-
-Quelle discipline athlétique, exécutée pour la première fois aux [[Jeux olympiques]] d'été de [[1900]] à [[Paris]], a été abandonnée après les [[Jeux olympiques]] de [[1912]] et consiste en un saut sans l'utilisation d'un élan? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport, présenté comme événement de démonstration aux [[Jeux olympiques]] intermédiaires de [[1906]], requiert que les participants réalisent un saut en hauteur sans prendre de course d'élan? <!-- cm003 archivée 2026-11-23 -->

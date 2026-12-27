@@ -47,11 +47,3 @@ Elle s'étend sur environ 80 kilomètres, avec son point culminant, le [[Peñala
 Fait étonnant, en 2013, une grande partie de cette région a été protégée par la création du [[Parc National de la Sierra de Guadarrama]], pour préserver sa biodiversité unique, notamment ses espèces endémiques telles que le papillon madrilène, [[Graellsia isabelae]]. 
 
 Historiquement, la sierra a été une source d'inspiration pour des écrivains tels que [[Miguel de Unamuno]] qui, en 1905, a décrit ses paysages majestueux dans ses œuvres.
-
-###### Archives questions
-
-Quel lieu est traversé par le célèbre sentier de randonnée [[GR-10]] reliant [[Lisbonne]] à [[Valence]], réputé pour ses vues panoramiques et sa diversité écologique? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle chaîne montagneuse a inspiré de nombreux auteurs espagnols, notamment [[Antonio Machado]], pour ses paysages et ses légendes historiques? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel massif montagneux espagnol a été désigné parc national en 2013 pour protéger ses paysages naturels et sa biodiversité exceptionnelle? <!-- cm003 remplacée 2026-11-23 -->

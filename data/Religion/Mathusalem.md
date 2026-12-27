@@ -39,7 +39,3 @@ Qui est le grand-père de [[Noé]], célèbre pour sa longévité exceptionnelle
 Il est surtout célèbre pour être l'homme le plus âgé mentionné dans la Bible, ayant vécu 969 ans, de 3317 avant J.-C. à 2348 avant J.-C., un record qui suscite souvent l'étonnement.
 
 Un fait peu connu est que sa mort coïncide avec l'année du Déluge, événement mondialement reconnu dans le récit biblique et qui pourrait servir de question surprenante pour un quiz de culture générale.
-
-###### Archives questions
-
-Quel patriarche antédiluvien, souvent associé à une longévité mythique, figure parmi les descendants d'[[Adam]] dans les textes sacrés? <!-- cm003 archivée 2026-11-23 -->

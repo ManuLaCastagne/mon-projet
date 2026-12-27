@@ -42,7 +42,3 @@ Ce personnage est une parodie de super-héros, représentant une version satiriq
 Fait peu connu, [[Superdupont]] détient le titre de "premier super-héros français" à avoir eu sa série dans le célèbre magazine de bande dessinée [[Pilote]], introduisant une version francophone du genre qui a principalement émergé aux États-Unis. 
 
 Bien que principalement publié en France, [[Superdupont]] a eu droit à une reconnaissance internationale en étant traduit dans plusieurs langues, y compris l'espéranto, renforçant son statut de symbole humoristique et ambivalent du patriotisme à la française.
-
-###### Archives questions
-
-Quel personnage apparu pour la première fois en 1972 dans les pages du magazine [[Pilote]] est connu pour porter un béret et une ceinture tricolore et pour combattre un groupe nommé [[Anti-France]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -10,7 +10,3 @@ culture_g_justification: "Film français récent identifiable par Guillaume Cane
 ###### Questions
 
 En 2019, dans quel film dramatique [[Guillaume Canet]] incarne un agriculteur ?
-
-###### Archives questions
-
-Question : En 2019, dans quel film dramatique [[Guillaume Canet]] incarne un agriculteur ? <!-- cm072 deplacer 2026-12-23 -->

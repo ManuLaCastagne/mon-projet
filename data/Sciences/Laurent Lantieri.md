@@ -44,9 +44,3 @@ En [[2010]], il a marqué l'histoire de la médecine en réalisant la première 
 Il est professeur de chirurgie plastique à l'hôpital [[Georges-Pompidou]] à [[Paris]] et a été décoré de la [[Légion d'honneur]] pour ses contributions exceptionnelles à la médecine. 
 
 Un autre fait étonnant est qu'il a participé à plus de 130 interventions de greffes et de reconstruction faciale, consolidant sa réputation internationale dans ce domaine.
-
-###### Archives questions
-
-Quel médecin a été pionnier dans le domaine des greffes de visage, notamment en effectuant une opération de greffe presque complète en [[2007]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui est renommé pour ses contributions à la chirurgie reconstructrice à l'[[Hôpital Européen Georges-Pompidou]] à Paris ? <!-- cm003 archivée 2026-11-23 -->

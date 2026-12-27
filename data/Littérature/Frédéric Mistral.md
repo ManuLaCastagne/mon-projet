@@ -51,9 +51,3 @@ Fondateur du [[Félibrige]] en 1854, un mouvement destiné à revitaliser la lan
 Son œuvre magistrale, "[[Mirèio]]", lui valut le [[Prix Nobel de littérature]] en 1904, marquant une reconnaissance internationale exceptionnelle pour une œuvre écrite en langue régionale. 
 
 Fait étonnant : [[Frédéric Mistral]] est l'un des rares auteurs à avoir reçu un Oscar, du nom d'un prix offert par l’[[Académie des Jeux floraux]] de Toulouse qui était décerné aux poètes écrivant dans des langues régionales.
-
-###### Archives questions
-
-Quel auteur est connu pour son œuvre majeure "[[Mirèio]]", qui a été écrite en 1859 et est considérée comme un chef-d'œuvre de la littérature provençale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français a fondé l'association [[Félibrige]] en 1854, dédiée à la préservation et à la promotion de la langue d'oc et de la culture méridionale ? <!-- cm003 remplacée 2026-11-23 -->

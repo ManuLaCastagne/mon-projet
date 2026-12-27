@@ -36,9 +36,3 @@ Originaire d'[[Europe]], elle a été accidentellement introduite en [[Amérique
 En tant que symbole culturel, certaines pyrales sont perçues comme étant associées à la destruction et à la nuisance en raison des dommages qu'elles causent aux récoltes.
 
 Fait étonnant : la pyrale du maïs a la capacité de s'adapter rapidement aux mécanismes de défense des plantes, ce qui en fait un défi constant pour les agriculteurs et un sujet fréquent de questions dans les quiz de jeux télévisés portant sur l'agriculture.
-
-###### Archives questions
-
-Quelle créature de la famille des [[Crambidae]] a été observée pour la première fois en [[Allemagne]] en [[2006]] avant de se propager en [[Europe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte ravageur, connu pour ses chenilles défoliantes, a été introduit par accident en [[Europe]] à la suite de l'importation de végétaux asiatiques dans les années [[2000]] ? <!-- cm003 archivée 2026-11-23 -->

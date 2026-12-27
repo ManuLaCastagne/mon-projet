@@ -48,11 +48,3 @@ Les [[Toltèques]] étaient une civilisation précolombienne qui a dominé la r�
 Un fait étonnant est que les Toltèques ont construit la pyramide de [[Quetzalcoatl]], située à Tula, qui possède d'impressionnantes colonnes en basalte sculptées en forme de guerriers, chacune mesurant jusqu'à 4,6 mètres de hauteur, constituant l'une des rares structures de ce type dans le monde antique. 
 
 En 987, le roi toltèque légendaire [[Ce Acatl Topiltzin Quetzalcoatl]] fut contraint de quitter Tula, un événement qui, selon la légende, aurait marqué le début de la fin de cette civilisation influente.
-
-###### Archives questions
-
-Quel peuple était prédominant dans la région de [[Hidalgo]] au [[Mexique]], où ils ont laissé des sculptures monumentales appelées les [[Atlantes de Tula]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle civilisation mésoaméricaine a construit la célèbre ville de [[Tula]] entre les années [[900]] et 1150 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Selon les récits historiques, quel groupe a précédé les [[Aztèques]] dans la vallée centrale du [[Mexique]] et a eu une influence sur leur culture ? <!-- cm003 remplacée 2026-11-23 -->

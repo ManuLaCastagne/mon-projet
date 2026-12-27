@@ -14,7 +14,3 @@ culture_g_justification: "Ville internationale majeure, associée à la Suisse, 
 ###### Questions
 
 Quelle ville [[Suisse]] accueille un salon international créé en 1905 où sont présentées les dernières nouveautés dans le domaine automobile?
-
-###### Archives questions
-
-Question : Quelle ville [[Suisse]] accueille un salon international créé en 1905 où sont présentées les dernières nouveautés dans le domaine automobile? <!-- cm072 deplacer 2026-12-23 -->

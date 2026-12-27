@@ -41,7 +41,3 @@ Avant son accession au trône, Harold était un puissant comte sous le règne d'
 Fait étonnant : Harold II est le seul roi anglais connu pour être mort d'un coup de flèche dans l'œil, un détail iconique rapporté par la célèbre Tapisserie de [[Bayeux]].  
 
 Sa défaite à Hastings a marqué le début de la Conquête normande, bouleversant les structures politiques et sociales de l'Angleterre médiévale.
-
-###### Archives questions
-
-Quel roi d'[[Angleterre]] est mort lors de la bataille de [[Hastings]], mettant fin à sa courte règne cette même année ? <!-- cm003 remplacée 2026-11-23 -->

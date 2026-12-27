@@ -34,7 +34,3 @@ Elle est particulièrement connue pour sa croissance rapide, ce qui a causé des
 Cette situation a attiré l'attention des médias et des scientifiques dans les années 1990, notamment sous l'impulsion du célèbre océanographe [[Jacques-Yves Cousteau]], qui s'est inquiété de ses effets sur les écosystèmes marins. 
 
 En dépit de ces problèmes, certaines espèces de Caulerpa sont utilisées dans la cuisine, comme la [[Caulerpa lentillifera]], communément appelée "raisins de mer" et prisée dans la cuisine [[Philippines|philippine]] et [[Japon|japonaise]].
-
-###### Archives questions
-
-Quel est le nom de l'algue invasive qui a été surnommée « le [[tapis-vert]] » en [[Méditerranée]] ? <!-- cm003 archivée 2026-11-23 -->

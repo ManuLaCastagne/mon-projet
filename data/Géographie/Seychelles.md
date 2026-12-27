@@ -48,9 +48,3 @@ Ce pays, célèbre pour ses plages paradisiaques et sa biodiversité, abrite en 
 Fait étonnant, les [[Seychelles]] possèdent la plus petite capitale au monde en termes de population, avec environ 26 000 habitants, représentant plus d'un quart de la population totale du pays.
 
 En 1982, la Vallée de Mai, située sur l'île de [[Praslin]], a été classée au patrimoine mondial de l'UNESCO en raison de ses forêts préhistoriques, domicile de l'emblématique coco de mer.
-
-###### Archives questions
-
-Quel pays, situé au nord-est de l'[[île de Madagascar]], abrite le point culminant, le [[Morne Seychellois]], d'une altitude de [[905 mètres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel, célèbre pour ses plages de sable blanc et ses réserves naturelles, est le plus petit pays d'[[Afrique]] en termes de population et de superficie ? <!-- cm003 remplacée 2026-11-23 -->

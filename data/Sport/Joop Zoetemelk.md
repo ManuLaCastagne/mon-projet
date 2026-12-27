@@ -48,9 +48,3 @@ Il a remporté le [[Tour de France]] en 1980, après avoir été six fois second
 Un fait étonnant à propos de [[Zoetemelk]] est qu'il détient le record du nombre de Tours de France terminés, avec 16 participations réussies de 1970 à 1986. 
 
 En 1985, à l’âge de 38 ans, il a également gagné le championnat du monde de cyclisme sur route, devenant ainsi le coureur le plus âgé à remporter ce titre depuis sa création.
-
-###### Archives questions
-
-Quel coureur est devenu champion du monde de cyclisme sur route à [[Trente]] en [[1985]], quelques années après sa victoire au [[Tour de France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a participé à toutes les éditions du [[Tour de France]] entre [[1970]] et [[1986]], terminant à chaque fois la course ? <!-- cm003 remplacée 2026-11-23 -->

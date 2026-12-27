@@ -41,7 +41,3 @@ Fils de [[Zeus]] et de [[Danaé]], il fut équipé par des dieux bienveillants :
 Un fait étonnant est que [[Persée]] a utilisé la tête de [[Méduse]] non seulement pour accomplir ses exploits héroïques, mais aussi pour transformer en pierre le titan [[Mythologie/Atlas]], un aspect peu mentionné dans les récits courants. 
 
 Dans la continuité de son étonnant parcours, il fonda la ville de [[Mycènes]], qui deviendra l'une des cités-États les plus puissantes de la Grèce antique avant l'an 1200 avant J.-C.
-
-###### Archives questions
-
-Quel fils de [[Danaé]] et de [[Zeus]], célèbre pour ses exploits, est devenu le roi de [[Mycènes]] après avoir réalisé un voyage épique ? <!-- cm003 remplacée 2026-11-23 -->

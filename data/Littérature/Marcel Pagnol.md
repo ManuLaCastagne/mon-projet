@@ -53,13 +53,3 @@ Le film [[La Femme du boulanger]], sorti en 1938, est aussi une œuvre majeure d
 Il a également écrit une [[Pierre précieuse]] avec [[Topaze]].
 
 En 1946, il est élu à l'[[Académie française]], devenant ainsi le premier cinéaste à recevoir cet honneur, témoignant de la reconnaissance de son impact sur la culture française.
-
-###### Archives questions
-
-Quel cinéaste a été le premier à être élu à l’[[Académie française]] en 1946, reconnaissant ainsi pleinement le [[cinéma]] comme un art à part entière ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1939, quel cinéaste d'Aubagne... <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a été un pionnier du [[théâtre filmé]], réalisant en 1931 le premier film parlant en langue française avec "[[Marius]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a entretenu une importante correspondance avec [[Jean Giono]], marquant profondément la littérature et le [[cinéma français]] des années 1930 à 1960 ? <!-- cm003 remplacée 2026-11-23 -->

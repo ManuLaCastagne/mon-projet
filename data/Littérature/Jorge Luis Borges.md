@@ -50,24 +50,6 @@ Un fait étonnant concernant [[Borges]] est qu'il n'a pas reçu le [[Prix Nobel 
 
 Enfin, à côté de son œuvre littéraire, [[Borges]] a également enseigné au [[Collège de France]] et a reçu d'innombrables doctorats honorifiques, illustrant son impact international et pluridisciplinaire.
 
-###### Archives questions
-
-Dans quelle nouvelle de [[Jorge Luis Borges]], publiée en 1940, trouve-t-on un labyrinthe symbolique où l'auteur explore les concepts infinis et le temps circulaire, intitulée "[[El jardín de senderos que se bifurcan]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain argentin, connu pour sa collaboration avec [[Osvaldo Ferrari]] dans des conversations radiophoniques célèbres, a profondément influencé la littérature du XXe siècle avec ses explorations des thèmes de labyrinthe et de destinée? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a co-écrit en 1934 avec [[Adolfo Bioy Casares]] l'anthologie parodique "[[Seis problemas para don Isidro Parodi]]", sous le pseudonyme de [[H. Bustos Domecq]], mêlant humour et énigmes littéraires? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, né à [[Buenos Aires]] en 1899, est connu pour sa vision unique du [[Réalisme magique]] et a influencé de nombreux écrivains contemporains ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur célèbre pour ses nouvelles a co-écrit en 1940 le recueil intitulé [[Anthologie de la littérature fantastique]] avec [[Adolfo Bioy Casares]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain aveugle à partir de 1955 a été élu pour devenir le directeur de la [[Bibliothèque nationale d'Argentine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain argentin, né à [[Buenos Aires]] en 1899, signe avec Adolfo Bioy Casares les récits de Bustos Domecq ? <!-- fusion 2026-12-22 : reprise de « Georges Luis Borgès », écartée à la main -->
-
-Quel écrivain, devenu aveugle en 1955, est nommé la même année directeur de la [[Bibliothèque nationale d'Argentine]] ? <!-- fusion 2026-12-22 : reprise de « Georges Luis Borgès », doublon -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Georges Luis Borgès » -->

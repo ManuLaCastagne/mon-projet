@@ -43,9 +43,3 @@ Surnommé le "Roi-Chevalier", il est connu pour avoir remporté la célèbre bat
 Un fait étonnant sur [[François Ier]] est qu'il serait la première personne de l'histoire connue pour posséder des rhinocéros en Europe, un animal exotique nommé [[Rhinocéros de Dürer]] qu'il a reçu en cadeau, bien que celui-ci n'arrivera jamais à Paris.
 
 Il a également joué un rôle clé dans le développement de la [[Renaissance]] française, soutenant des artistes comme [[Léonard de Vinci]], qu'il a invité à résider à [[Amboise]], où ce dernier est décédé en 1519.
-
-###### Archives questions
-
-Quel monarque a rencontré le sultan [[Soliman le Magnifique]] à travers des alliances diplomatiques, établissant ainsi le premier traité entre la France et l'[[Empire ottoman]] en [[1536]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi français a connu une célèbre défaite lors de la [[bataille de Pavie]] en [[1525]], où il a également été fait prisonnier par l'empereur du [[Saint-Empire romain germanique]] [[Charles Quint]] ? <!-- cm003 remplacée 2026-11-23 -->

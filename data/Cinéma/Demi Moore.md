@@ -48,11 +48,3 @@ Quelle actrice joue face à [[Bruce Willis]], alors son mari, dans le thriller �
 En 1992, elle a continué à marquer les esprits avec sa performance dans "[[Des hommes d'honneur]]", où elle partage l'affiche avec [[Tom Cruise]] et [[Jack Nicholson]]. 
 
 En 1996, elle est devenue l'une des actrices les mieux payées d'Hollywood grâce à son rôle dans le film "Striptease".
-
-###### Archives questions
-
-Dans quel film sorti en 1993, [[Demi Moore]] a-t-elle incarné le rôle de la veuve d'un célèbre écrivain, aux côtés de [[Robert Redford]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre actrice a été la première femme à exiger un salaire de 10 millions de dollars pour un seul film avec le succès de [[Striptease]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1991 dans [[Pensées Mortelles]], qui a joué aux côtés de [[Bruce Willis]], marquant leur seule collaboration sur grand écran avant leur divorce ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

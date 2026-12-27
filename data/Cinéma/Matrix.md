@@ -39,9 +39,3 @@ Quel film a introduit le concept de la "pilule rouge" et "pilule bleue" qui est 
 ###### Description
 
 [[Matrix]] est un film de science-fiction sorti en [[1999]], réalisé par les sœurs [[Lana Wachowski|Lana]] et [[Lilly Wachowski|Lilly Wachowski]]. Il met en scène [[Keanu Reeves]], né à [[Beyrouth]], dans le rôle emblématique de [[Neo]]. Un fait étonnant à propos de [[Matrix]] est qu'il a révolutionné l'usage des effets spéciaux avec la technique du "bullet time", permettant de filmer des scènes au ralenti avec un mouvement de caméra fluide et tridimensionnel. Le film est non seulement devenu une référence culturelle mais a aussi rapporté plus de 460 millions de dollars au box-office mondial, établissant un record pour un film classé "R" aux [[États-Unis]] à l'époque.
-
-###### Archives questions
-
-Quel film a remporté quatre [[Oscar]]s, dont celui des meilleurs effets visuels, lors de la cérémonie de [[l'Academy Awards]] de l'année [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de science-fiction révolutionnaire des [[Wachowski]] est sorti en [[1999]] et a changé la façon dont les scènes d'actions sont filmées avec des techniques de slow motion et bullet time ? <!-- cm003 remplacée 2026-11-23 -->

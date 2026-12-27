@@ -44,7 +44,3 @@ Dans quel film trouve-t-on le personnage emblématique de [[Mahoney]], interpré
 Le film original, réalisé par [[Hugh Wilson]], suit les aventures burlesques de nouvelles recrues dans une académie de police, incarnées notamment par l'acteur [[Steve Guttenberg]] qui interprète le personnage principal, [[Carey Mahoney]]. 
 
 En tout, la franchise se compose de sept films, avec le dernier volet, [[Police Academy: Mission to Moscow]], sorti en 1994. Coïncidant avec un intérêt marqué pour les comédies légères des années 80, la série a acquis une popularité internationale, marquant la décennie avec son humour décalé et ses personnages excentriques.
-
-###### Archives questions
-
-Quel long métrage, devenu culte, a donné naissance à sept suites, diffusées de 1984 à 1994, relatant les aventures rocambolesques de jeunes recrues rigolotes ? <!-- cm003 archivée 2026-11-23 -->

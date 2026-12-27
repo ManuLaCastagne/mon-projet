@@ -44,7 +44,3 @@ Elle a été conceptualisée par les physiciens [[Walter M. Elsasser]] et [[Edwa
 Fait étonnant : il est fascinant de constater qu'un petit modèle expérimental de dynamo fut construit avec succès dans les années 1990 à [[Riga]], prouvant pour la première fois en laboratoire que la théorie pouvait effectivement générer un champ magnétique auto-entretenu.
 
 L'une des premières applications de ce modèle fut de comprendre pourquoi certaines planètes, comme [[Mars]], ont perdu leur champ magnétique au cours de l'histoire planétaire.
-
-###### Archives questions
-
-Quel dispositif inventé par [[Michael Faraday]] en [[1831]] convertit l'énergie mécanique en énergie électrique par le biais d'un champ magnétique ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,11 +47,3 @@ Dans quel roman de 1788 deux mères, Madame de La Tour et Marguerite, élèvent-
 [[Paul et Virginie]] est un roman emblématique de la littérature française, écrit par [[Jacques-Henri Bernardin de Saint-Pierre]] et publié pour la première fois en 1788. Ce roman raconte l'histoire poignante de deux jeunes gens, Paul et Virginie, vivant une existence paisible sur l'île [[Île de France]], connue aujourd'hui sous le nom de [[Île Maurice]]. 
 
 Un fait étonnant et peu connu à propos de ce récit est que son succès a été tel qu'il a inspiré d'innombrables adaptations à travers le monde, dont une œuvre musicale créée par [[Jean-François Lesueur]] en 1794, à peine six ans après la publication originale. Bien que le roman ait d'abord trouvé son public grâce à son charme bucolique et sentimental, son influence s'étend jusqu'au 20ème siècle, faisant de lui une œuvre étudiée dans les écoles et figurant parmi les classiques incontournables de la littérature française.
-
-###### Archives questions
-
-Dans quel roman, exploité par [[Lamartine]] dans ses discours abolitionnistes, un couple porte respectivement les prénoms de [[Paul]] et [[Virginie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre littéraire a été inspirée par un naufrage survenu au large de [[Port-Louis]] en 1744 et est devenue un symbole du [[romantisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman de [[Bernardin de Saint-Pierre]], publié en 1788, raconte l'histoire tragique de deux jeunes gens sur l'île de [[Maurice]] ? <!-- cm003 remplacée 2026-11-23 -->

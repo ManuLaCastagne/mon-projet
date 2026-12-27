@@ -50,11 +50,3 @@ Connu pour son tube légendaire « [[Soul Makossa]] », sorti en 1972, il est co
 Un fait étonnant est que « Soul Makossa » contient les paroles "Mama-say mama-sa mama-coo-sa", qui seront plus tard popularisées par [[Michael Jackson]] dans sa chanson « [[Wanna Be Startin' Somethin']] ». 
 
 [[Manu Dibango]] a également été le premier musicien africain à se hisser dans le top 40 américain en 1973, une performance remarquable pour l'époque qui lui a valu une reconnaissance internationale.
-
-###### Archives questions
-
-Quel artiste est connu pour avoir influencé des icônes de la musique telles que [[Michael Jackson]] et [[Rihanna]] grâce à sa chanson [[Soul Makossa]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le musicien d'origine camerounaise qui a composé la célèbre chanson [[Soul Makossa]] en 1972, devenue un hit mondial ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel saxophoniste a joué un rôle clé dans l'introduction de la musique africaine dans la scène musicale internationale à partir des années 1970 ? <!-- cm003 archivée 2026-11-23 -->

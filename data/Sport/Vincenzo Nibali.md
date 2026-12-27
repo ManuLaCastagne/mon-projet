@@ -46,7 +46,3 @@ Connu pour ses compétences exceptionnelles en descente, il a remporté la [[Tou
 Un fait étonnant concernant [[Vincenzo Nibali]] est qu'il est surnommé « Le Requin de Messine » en raison de son agressivité en course et de ses fins de course acérées qui lui ont permis de réaliser des exploits spectaculaires.
 
 Il est également l'un des seuls cyclistes, avec les légendes [[Eddy Merckx]] et [[Bernard Hinault]], à avoir remporté au moins deux fois deux des trois Grands Tours, consolidant ainsi sa place parmi les géants du cyclisme.
-
-###### Archives questions
-
-Quel est le nom du cycliste qui fait partie des rares à avoir gagné les trois [[Grands Tours]] ([[Tour de France]], [[Giro d'Italia]], [[Vuelta a España]]) au cours de sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,11 +47,3 @@ Le film met en scène [[Jérémie Renier]] dans le rôle principal de [[Philiber
 Le scénario, empreint d'humour et de pastiche, a été écrit par [[Jean-François Halin]], célèbre pour ses travaux sur les films [[OSS 117]]. 
 
 Notons que l'œuvre se distingue également par la présence remarquée de [[Manu Payet]], [[Alexandre Astier]] et [[Élodie Navarre]] dans des rôles secondaires.
-
-###### Archives questions
-
-Quel film pastiche d'aventures réalisé par [[Sylvain Fusée]] en 2011 met en scène le personnage de [[Philibert]], capitaine puceau, dans des péripéties rocambolesques et humoristiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année est sorti le film français qui parodie les films de cape et d'épée, mettant en vedette un jeune noble breton nommé [[Philibert]], connu pour être resté chaste ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le titre du film qui met en vedette [[Jérémie Renier]] dans le rôle d'un capitaine puceau au sein d'une aventure se déroulant sous le règne du [[Royaume de France]] au [[XVIIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

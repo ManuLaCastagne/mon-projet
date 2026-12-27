@@ -45,9 +45,3 @@ Popularisé par la célèbre chanteuse [[Cesária Évora]] dans les années 1990
 Un fait étonnant est que, malgré sa reconnaissance mondiale, la Morna est restée pendant longtemps une musique marginalisée en dehors de Cabo Verde, jusqu'à ce que le premier album international de Cesária Évora, "Miss Perfumado", sorti en 1992, ne devienne un succès mondial. 
 
 En 2019, la Morna a été classée comme patrimoine culturel immatériel de l'humanité par l'[[UNESCO]], renforçant ainsi sa réputation en tant qu'élément essentiel de la culture capverdienne.
-
-###### Archives questions
-
-Quel style musical, caractérisé par des mélodies mélancoliques et une utilisation fréquente des instruments comme la [[guitare]] et le [[cavaquinho]], est souvent considéré comme l'âme du [[Cap-Vert]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année la chanson "[[Sodade]]", interprétée par [[Cesária Évora]] et emblématique d'un certain genre musical cap-verdien, a-t-elle acquis une renommée internationale avec sa sortie en 1992 ? <!-- cm003 archivée 2026-11-23 -->

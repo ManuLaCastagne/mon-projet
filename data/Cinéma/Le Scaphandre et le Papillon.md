@@ -43,7 +43,3 @@ Il raconte l'histoire poignante de [[Jean-Dominique Bauby]], ancien rédacteur e
 Le rôle principal est interprété par [[Mathieu Amalric]], dont la performance a été largement acclamée et a contribué au succès critique du film. 
 
 Le film a reçu de nombreux prix, notamment le [[Golden Globe Award]] du Meilleur Réalisateur pour [[Julian Schnabel]] en 2008, soulignant sa maestria dans la mise en scène de cette histoire touchante et inspirante.
-
-###### Archives questions
-
-En 2007 quel film, réalisé par [[Julian Schnabel]], raconte l'histoire de l'écrivain [[Jean-Dominique Bauby]], un rédacteur en chef de mode victime du syndrome d'enfermement, joué par [[Mathieu Amalric]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

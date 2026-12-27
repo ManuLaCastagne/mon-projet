@@ -45,7 +45,3 @@ Cette berceuse est devenue l'une des compositions les plus reprises au monde, av
 [[Ella Fitzgerald]] et [[Louis Armstrong]] en ont proposé une version particulièrement célèbre en 1958, contribuant à immortaliser ce morceau dans la culture jazz. 
 
 Fait étonnant, la première interprétation de « [[Summertime]] » sur scène a eu lieu par l'actrice [[Abbie Mitchell]], un choix qui reflétait la vision de [[Gershwin]] d'incorporer la musique afro-américaine dans un cadre d'opéra traditionnel.
-
-###### Archives questions
-
-Quel morceau, écrit par [[George Gershwin]] avec des paroles de [[DuBose Heyward]], est célèbre pour sa mélodie douce et a été décrit comme l'une des plus grandes chansons de standards américains? <!-- cm003 remplacée 2026-11-23 -->

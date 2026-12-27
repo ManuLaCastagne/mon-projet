@@ -65,13 +65,3 @@ Connu pour son style de jeu distinctif et ses compositions, [[Keith Richards]] a
 Un fait étonnant à son propos : malgré son mode de vie parfois tumultueux, il survit à une chute de cocotier en 2006 aux îles [[Fidji]], un événement improbable pour ce rockeur déjà célèbre pour sa résistance légendaire. 
 
 En plus de sa carrière musicale, [[Keith Richards]] a exploré le monde du cinéma, apparaissant dans plusieurs films, notamment dans le rôle du capitaine [[Teague Sparrow]] dans la franchise à succès [[Pirates des Caraïbes]].
-
-###### Archives questions
-
-Quel célèbre guitariste des [[Rolling Stones]] a survécu en 1965 à un accident où il a été électrocuté en touchant son micro lors d'un concert à [[Madison Square Garden]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel guitariste légendaire aurait, selon la légende, inhalé les cendres de son père mélangées avec de la cocaïne en 2002 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre des [[Rolling Stones]] a inspiré le célèbre personnage du capitaine [[Jack Sparrow]] incarné par [[Johnny Depp]] dans le film [[Pirates des Caraïbes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cofondateur et guitariste des Stones a donné le prénom de Dandelion à la fille qu'il a eue en 1972 avec la mannequin [[Anita Pallenberg]] ? (C'est drôle car il a appelé sa fille Pissenlit. Ca ne l'a pas trop fait rire car elle a changé son prénom après. Elle l'a échangé, troqué pour celui d'Angela.) <!-- cm003 remplacée 2026-11-23 -->

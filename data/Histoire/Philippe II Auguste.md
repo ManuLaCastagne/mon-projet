@@ -46,13 +46,3 @@ Il a mené la célèbre bataille de [[Bouvines]] en [[1214]], un événement cru
 Un fait étonnant sur [[Philippe II Auguste]] est son implication dans la construction de ce qui est considéré comme la première enceinte fortifiée de Paris, ce qui fait de lui un véritable pionnier dans la protection urbanistique.
 
 En reconnaissance de ses succès militaires et diplomatiques, il est souvent crédité d'avoir posé les bases d'une nation française unifiée et d'une monarchie centralisée, et son règne est un tournant majeur dans l'histoire de la France médiévale.
-
-###### Archives questions
-
-Quel monarque a vaincu [[Jean sans Terre]] lors de la célèbre [[bataille de Bouvines]] en [[1214]] consolidant ainsi le pouvoir de la monarchie capétienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1189, face à quel roi de France, fils de [[Louis VII]], Henri II Plantagenêt reconnaît-il sa défaite, lors d'une entrevue dans le donjon de [[Villandry]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi de France a établi l'usage du [[carnet de comptes]] pour vérifier les dépenses de l'administration royale à la fin du XIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été couronné roi de France à seulement [[15 ans]] en [[1180]] et a considérablement renforcé le domaine royal au détriment des grands seigneurs féodaux ? <!-- cm003 remplacée 2026-11-23 -->

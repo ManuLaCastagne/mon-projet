@@ -30,11 +30,3 @@ Ce terme est souvent utilisé dans le langage familier pour décrire quelqu'un q
 En littérature québécoise, [[Michel Tremblay]] a su capturer l'essence de ce verbe dans ses dialogues colorés, illustrant ainsi les particularités de la langue populaire. 
 
 Utiliser le mot "épivarder" peut également évoquer une nostalgie, un retour aux sources pour ceux qui souhaitent se reconnecter avec leur patrimoine linguistique, à l'instar de l'écrivain [[Kim Thúy]].
-
-###### Archives questions
-
-Comment appelle-t-on l'action de jaser ou parler pour le plaisir, souvent associée à une tradition québécoise lors des [[réunions familiales]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel terme québécois signifie bavarder de manière agréable et informelle durant un moment de détente ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel verbe québécois désigne le fait de discuter amicalement sans un but précis, surtout lors des rassemblements conviviaux comme les [[partys]] ? <!-- cm003 archivée 2026-11-23 -->

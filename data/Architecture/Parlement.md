@@ -46,7 +46,3 @@ Le Palais original a été presque entièrement détruit par un incendie en 1834
 Un détail peu connu est que la célèbre horloge [[Big Ben]], souvent confondue avec la tour elle-même, est en fait le nom donné à la cloche de 13,5 tonnes à l'intérieur de l'[[Elizabeth Tower]].
 
 Fait surprenant, le [[Palais de Westminster]] détient un record curieux : c'est l'édifice parlementaire où la TV a été interdite le plus longtemps, jusqu'en 1989, ce qui en fait une question piège parfaite pour un quiz.
-
-###### Archives questions
-
-Quel bâtiment, construit sur [[Palais de Westminster]], abrite le [[Big Ben]] et est le siège historique du gouvernement britannique depuis sa reconstruction en 1876, après un incendie ? <!-- cm003 remplacée 2026-11-23 -->

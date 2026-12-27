@@ -46,7 +46,3 @@ Considéré comme l'une des inspirations pour le château de [[La Belle au bois 
 Un fait étonnant est que [[Ludwig II]] ne put jamais voir le château totalement achevé ; il mourut mystérieusement en 1886, alors même que seules 15 des 200 pièces prévues étaient finies. 
 
 Ce chef-d'œuvre de l'architecture, avec ses 19 tours et ses magnifiques fresques, se distingue par un souci du détail inégalé pour son époque.
-
-###### Archives questions
-
-Quel château a servi d'inspiration pour le château de la Belle au bois dormant de [[Walt Disney]] après sa visite en [[Bavière]] en 1955 ? <!-- cm003 remplacée 2026-11-23 -->

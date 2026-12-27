@@ -39,11 +39,3 @@ Quel studio, créé en 1924 par [[Marcus Loew]], avait [[Irving Thalberg]] pour 
 ###### Description
 
 [[MGM]], ou [[Metro-Goldwyn-Mayer]], est un studio cinématographique emblématique fondé en 1924 par [[Marcus Loew]] après la fusion de [[Metro Pictures Corporation]], [[Goldwyn Pictures]], et [[Louis B. Mayer Productions]]. Le légendaire logo au lion rugissant, Leo the Lion, a été introduit en 1928 et est devenu une marque de fabrique reconnaissable dans le monde entier. MGM a produit des classiques intemporels comme "[[Autant en emporte le vent]]" (1939) et "Le Magicien d'Oz" (également 1939), qui continuent d'influencer la culture populaire. En 1986, MGM a acheté la société de production [[United Artists]], consolidant ainsi sa position parmi les géants de l'industrie cinématographique.
-
-###### Archives questions
-
-Quel producteur cinématographique a fusionné avec [[United Artists]] en 1981, formant un conglomérat hollywoodien emblématique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel studio de cinéma a introduit la mascotte iconique [[Léon le Lion]], rugissant pour la première fois sur grand écran en 1928 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre studio de cinéma a été fondé par [[Marcus Loew]] en 1924 après la fusion de plusieurs sociétés de production ? <!-- cm003 remplacée 2026-11-23 -->

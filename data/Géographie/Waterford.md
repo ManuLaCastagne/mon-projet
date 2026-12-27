@@ -44,9 +44,3 @@ C'est la plus ancienne ville d'[[Irlande]], ayant été établie par les Vikings
 Un fait étonnant sur [[Waterford]] est qu'elle abrite le [[Reginald's Tower]], la tour civique la plus ancienne d'[[Irlande]], qui date du début du XIe siècle et qui est encore utilisée de nos jours. 
 
 Jusqu'en [[2010]], la fabrication du cristal a été une activité industrielle majeure employant de nombreux habitants, faisant de [[Waterford]] un nom reconnu mondialement.
-
-###### Archives questions
-
-Quelle est la capitale administrative du comté du même nom qui se trouve dans la province de [[Munster]], en [[Irlande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville côtière se situe sur la rive sud de l'estuaire du [[Suir]] et abrite un musée médiéval présentant l'histoire des [[Vikings]] qui l'ont fondée ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

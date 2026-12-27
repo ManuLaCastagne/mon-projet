@@ -43,9 +43,3 @@ Né en 1330, il est l'une des figures emblématiques de la guerre de Cent Ans, n
 Fait étonnant : [[Prince noir]] aurait reçu son surnom non pas à cause de la couleur de ses armures, comme communément pensé, mais en raison de sa férocité au combat, bien qu'aucun document contemporain ne le mentionne explicitement sous ce nom. 
 
 Il est mort prématurément en 1376, un an avant son père, ce qui empêcha son accession au trône d'Angleterre, qu'il aurait porté sous le nom d'[[Édouard IV]].
-
-###### Archives questions
-
-Quel nom a-t-on donné au fils d'[[Edouard III]] qui battit [[Jean le Bon]] à Poitiers au XIVe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le surnom du guerrier médiéval anglais qui a remporté la [[Bataille de Crécy]] en [[1346]] ? <!-- cm003 remplacée 2026-11-23 -->

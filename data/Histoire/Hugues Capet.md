@@ -43,9 +43,3 @@ Avant son élection au trône, Hugues détenait déjà des titres prestigieux, t
 Un fait étonnant à son sujet est que son couronnement n'a pas eu lieu à [[Reims]], comme c'était la tradition pour les rois précédents ; il s'est fait sacrer roi à [[Noyon]], ce qui constitue une exception dans la coutume royale. 
 
 Hugues Capet a évolué dans une époque de transition où le pouvoir seigneurial était fragmenté, et c'est grâce à ses habiles alliances politiques qu'il a réussi à consolider son pouvoir et à poser les bases de la monarchie capétienne.
-
-###### Archives questions
-
-Quel roi a régné sur la France à partir de [[987]], est souvent considéré comme le fondateur de la [[monarchie capétienne]] tout en consolidant les bases du pouvoir royal français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure historique a été élu roi de France en [[987]], marquant le début de la dynastie [[capétienne]] ? <!-- cm003 remplacée 2026-11-23 -->

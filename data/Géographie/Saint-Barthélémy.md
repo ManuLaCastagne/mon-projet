@@ -48,11 +48,3 @@ Acquise par la France en 1648, l'île a brièvement été cédée à la [[Suède
 Un fait étonnant à propos de [[Saint-Barthélemy]] est qu'elle possède un aéroport, l'aéroport [[Gustaf III]], réputé pour sa piste d'atterrissage exceptionnellement courte et difficile, mesurant seulement 646 mètres, ce qui en fait l'une des plus courtes dans le monde pour des vols commerciaux.
 
 La population permanente de l'île est d'environ 10 000 habitants, mais elle attire chaque année de nombreux touristes adeptes de luxe et de tranquillité, notamment durant les fêtes de fin d'année.
-
-###### Archives questions
-
-Quelle île des [[Antilles françaises]], connue pour ses plages paradisiaques et ses yachts de luxe, porte le nom d'un apôtre de [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle collectivité d'outre-mer a été séparée de la [[Guadeloupe]] en 2007 pour devenir une collectivité territoriale française à part entière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire, juridiquement reconnu comme territoire ultramarin à statut particulier en France, a pour capitale [[Gustavia]] ? <!-- cm003 remplacée 2026-11-23 -->

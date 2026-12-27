@@ -46,7 +46,3 @@ Il a été le 43e [[président des États-Unis]] du 20 janvier 2001 au 20 janvie
 En 1975, il a obtenu un [[MBA]] à la [[Harvard Business School]], devenant le premier [[président des États-Unis]] titulaire de ce diplôme.
 
 Avec [[John Quincy Adams]], il est l’un des deux fils d’anciens [[présidents des États-Unis]] à avoir lui-même accédé à cette fonction, son père étant [[George H. W. Bush]].
-
-###### Archives questions
-
-Quel dirigeant a contesté la victoire électorale face à [[Al Gore]] et a été déclaré vainqueur après un arrêt de la [[Cour suprême]] le [[12 décembre 2000]] ? <!-- cm003 remplacée 2026-11-23 -->

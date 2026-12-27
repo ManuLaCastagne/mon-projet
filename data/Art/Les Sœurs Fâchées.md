@@ -43,11 +43,3 @@ Ce film raconte les retrouvailles tendues de deux sœurs après une longue péri
 Un fait étonnant et peu connu est que le film a été projeté hors compétition à la Mostra de Venise en 2004, événement prestigieux où il a attiré l'attention de nombreux critiques internationaux. 
 
 De manière surprenante, bien que le film traite de relations familiales tendues, il parvient à mélanger habilement les éléments dramatiques avec des moments de comédie, offrant ainsi un regard nuancé sur les conflits interpersonnels.
-
-###### Archives questions
-
-Dans quel film de 2004 réalisé par [[Alexandra Leclère]] deux sœurs que tout oppose se retrouvent pour un week-end et suscitent un grand nombre de tensions familiales et comiques ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique avec [[Isabelle Huppert]] et [[Catherine Frot]] explore la dynamique complexe entre deux sœurs aux personnalités radicalement différentes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film présenté à la [[Mostra de Venise]] en 2004 voit-on [[Isabelle Huppert]] camper le rôle d'une sœur hautaine et froide face à la chaleur et la simplicité de [[Catherine Frot]] ? <!-- cm003 archivée 2026-11-23 -->

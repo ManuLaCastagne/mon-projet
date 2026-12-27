@@ -48,11 +48,3 @@ Au total, le système de cascades comprend environ 275 chutes qui s'étendent su
 Fait étonnant, les chutes d'Iguazu détiennent le record mondial pour la plus grande moyenne de débit annuel d'eau, surpassant même celles du célèbre [[Niagara]]. 
 
 C'est lors de l'expédition menée par l'explorateur espagnol [[Álvar Núñez Cabeza de Vaca]] que les chutes furent découvertes par les Européens pour la première fois en 1541, ce qui en fait également une place importante de l'histoire et de la culture sud-américaine.
-
-###### Archives questions
-
-Quelle chute d'eau célèbre à la frontière entre le [[Brésil]] et l'[[Argentine]] a été désignée [[Patrimoine mondial de l'UNESCO]] en 1984 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel parc touristique mythique, où se rencontrent les rivières [[Iguaçu]] et [[Paraná]], a été visité par la Première Dame des États-Unis, [[Eleanor Roosevelt]], dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site naturel en Amérique du Sud est composé d'environ 275 cascades réparties sur près de 2,7 kilomètres le long du bassin du [[fleuve Iguaçu]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,9 +51,3 @@ Il est célèbre pour ses œuvres telles que "La Guerre de Troie n'aura pas lieu
 Fait peu connu, Giraudoux a également été employé comme diplomate, notamment en tant que secrétaire d'ambassade à [[Tokyo]] de 1916 à 1919, enrichissant son œuvre d'une perspective internationale unique. 
 
 En 1939, il a établi un record en étant le seul auteur à avoir ses pièces représentées simultanément dans six théâtres parisiens différents, un exploit qui témoigne de sa popularité et de son talent créatif.
-
-###### Archives questions
-
-Quel écrivain, membre de la troupe de [[Louis Jouvet]], est célèbre pour sa pièce "Ondine", créée en 1939 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français a été nommé commissaire général à l'Information sous le gouvernement de [[Paul Reynaud]] en 1940 ? <!-- cm003 remplacée 2026-11-23 -->

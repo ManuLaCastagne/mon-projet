@@ -45,9 +45,3 @@ Ses travaux majeurs incluent des œuvres comme "Ou bien... ou bien" et "Crainte 
 Un fait étonnant méconnu à son sujet est qu'à l'âge de 18 ans, il a promis d'utiliser l'intégralité de son héritage pour la poursuite de sa vocation intellectuelle, et sa gestion financière astucieuse lui a permis de tenir cette promesse.
 
 En 1843, la même année qu'il a publié plusieurs de ses œuvres incontournables, [[Kierkegaard]] s'est engagé par écrit à ne jamais se marier, une décision influencée par sa relation tumultueuse avec [[Regine Olsen]].
-
-###### Archives questions
-
-Quel auteur a influencé la pensée de [[Jean-Paul Sartre]] et [[Simone de Beauvoir]] à travers son exploration de concepts tels que l'angoisse et le désespoir dans l'ouvrage [[La Maladie à la mort]], paru en 1849 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est cette figure littéraire qui, souvent confrontée à des crises intérieures, a remis en question les conventions chrétiennes de l'époque dans son livre [[Crainte et tremblement]] publié en 1843 ? <!-- cm003 remplacée 2026-11-23 -->

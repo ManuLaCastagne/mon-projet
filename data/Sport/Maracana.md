@@ -37,9 +37,3 @@ Quel stade, inauguré en [[1950]] à [[Rio de Janeiro]], possède un nom inspir�
 Le "Maracana", officiellement connu sous le nom de stade [[Maracanã]], est situé dans la ville de [[Rio de Janeiro]] au [[Brésil]]. Construit pour accueillir la Coupe du Monde de la FIFA en [[1950]], il est célèbre pour avoir enregistré une affluence record de 199 854 spectateurs lors de la finale opposant le [[Brésil]] à l'[[Uruguay]], un événement connu sous le nom de «[[Maracanazo]]».
 
 Ce stade mythique a également accueilli la cérémonie de clôture des [[Jeux Olympiques]] de [[2016]], marquant un moment historique pour le pays sud-américain. Fait étonnant, le [[Maracanã]] a été rénové plusieurs fois, la plus notable en prévision de la Coupe du Monde de la FIFA en [[2014]], abaissant sa capacité à environ 78 838 places, afin d'améliorer la sécurité et le confort des spectateurs.
-
-###### Archives questions
-
-Quel est le lieu emblématique qui a accueilli le concert des [[Rolling Stones]] en [[2006]] devant plus de 1,5 million de personnes ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom du célèbre stade brésilien qui a accueilli la finale de la [[Coupe du Monde de football]] en [[1950]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

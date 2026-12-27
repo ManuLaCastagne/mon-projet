@@ -55,16 +55,6 @@ Le 7 mai 1895, il présente à Saint-Pétersbourg un récepteur à cohéreur cap
 
 Il ne dépose aucun brevet. En mars 1896, il transmet des ondes radio entre différents bâtiments du campus de [[Saint-Pétersbourg]].
 
-###### Archives questions
-
-Dans quelle ville [[Russo-polonaise]] [[Aleksandr Popov]] a-t-il fait ses premières démonstrations publiques liées à la radio en [[1895]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel pays [[Aleksandr Popov]] a-t-il déposé un brevet pour un dispositif notable permettant la détection des orages électriques en [[1895]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel scientifique russe, souvent considéré comme un précurseur dans le développement de la [[radio]], a démontré la transmission sans fil de signaux en [[1896]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel précurseur russe de la [[radio]] reçoit en morse, le 24 mars 1896, le message « HEINRICH HERTZ » transmis à 250 mètres de distance ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 [[Aleksandr Popov]] est un physicien et ingénieur russe né à [[Kourgan]], une ville située en Sibérie occidentale, le 4 mars 1859. <!-- cm034 corrigée 2026-11-25 -->

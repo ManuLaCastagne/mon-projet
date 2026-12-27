@@ -46,11 +46,3 @@ Elle se distingue par ses nombreuses innovations, notamment en étant l'une des 
 Un fait étonnant est qu’en 2013, [[Deezer]] est devenue la première plateforme à offrir un catalogue de plus de 30 millions de titres, dépassant ainsi beaucoup de ses concurrents à cette époque. 
 
 Basée à [[Paris]], [[Deezer]] continue d’attirer des millions d'utilisateurs dans le monde entier en s'associant avec divers fournisseurs de télécommunications pour augmenter sa portée.
-
-###### Archives questions
-
-Quel service de streaming a été créé par [[Daniel Marhely]] et [[Jonathan Benassaya]] pour concurrencer des plateformes comme [[Spotify]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel service de streaming musical, fondé en 2007, a été l'un des premiers à offrir légalement de la musique en ligne en France? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle entreprise française a commencé sous le nom de [[Blogmusik]] avant de devenir un géant de l'écoute en ligne sous un autre nom? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

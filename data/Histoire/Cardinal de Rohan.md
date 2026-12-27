@@ -41,7 +41,3 @@ Il est surtout connu pour son implication dans l'affaire du [[collier de la rein
 Fait étonnant : malgré cette affaire, il réussit à conserver son titre de cardinal et retrouva des faveurs en devenant en [[1803]] le grand aumônier de l'empereur [[Napoléon Bonaparte]], un retournement de situation inattendu pour l'époque. 
 
 Le cardinal a également été élu membre de l'[[Académie française]] en [[1761]], à l'âge de seulement 27 ans, démontrant son influence et son éclat intellectuel dès son jeune âge.
-
-###### Archives questions
-
-Quel prélat français, né en [[1734]], connut la disgrâce malgré ses tentatives pour améliorer sa réputation après son implication involontaire dans un stratagème frauduleux autour d'un bijou prestigieux ? <!-- cm003 archivée 2026-11-23 -->

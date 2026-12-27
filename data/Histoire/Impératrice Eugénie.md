@@ -41,11 +41,3 @@ Elle était réputée pour son influence en matière de mode, ayant popularisé 
 Fait étonnant, elle a survécu à trois tentatives d'assassinat tout au long de son règne, dont l'attentat d'Orsini en 1858, ce qui est remarquable dans l'histoire des têtes couronnées de cette époque. 
 
 Après la chute du Second Empire en 1870, elle s'est exilée au [[Royaume-Uni]] et y est décédée à l'âge de 94 ans, le 11 juillet 1920, à sa résidence de [[Farnborough]], ce qui fit d'elle une des plus longues survivantes des impératrices françaises.
-
-###### Archives questions
-
-Quel membre de l'aristocratie du [[Second Empire]] a été la dernière [[Impératrice consort]] de l'[[Empire français]] avant son abolition en [[1870]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique a contribué à populariser la mode des [[chaussons de bal]], devenus plus tard les [[ballet pointe shoes]], au milieu du [[19ème siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle figure célèbre a assisté à l'inauguration du [[canal de Suez]] en [[1869]], marquant un événement déterminant dans l'histoire des relations internationales ? <!-- cm003 remplacée 2026-11-23 -->

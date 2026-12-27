@@ -39,11 +39,3 @@ Dans quel film [[François Berléand]] joue-t-il le commandant Papan, aux trouss
 ###### Description
 
 Le film culte "[[La Guerre des Étoiles]]", sorti en 1977, a marqué un tournant dans l'histoire du cinéma en popularisant le genre de la science-fiction. Le réalisateur [[George Lucas]], visionnaire derrière cet univers spatial, a su captiver le public avec des effets spéciaux révolutionnaires pour l'époque. Le succès phénoménal du film a conduit à la création de deux suites directes, "[[L'Empire contre-attaque]]" en 1980 et "[[Le Retour du Jedi]]" en 1983, formant la trilogie originale de [[Star Wars]]. L'influence de cette saga est telle qu'elle continue à inspirer de nouvelles œuvres cinématographiques et littéraires, faisant de [[Star Wars]] une franchise emblématique dans le monde entier.
-
-###### Archives questions
-
-Quel festival [[TF1]] a-t-il lancé en [[mai 1991]] pour célébrer le [[cinéma français]] dans toute sa splendeur en diffusant une série de films populaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement récurrent chaque [[15 août]] a permis aux passionnés de [[cinéma]] de redécouvrir de grands classiques sur les ondes de la chaîne [[TF1]], grâce à l'initiative lancée en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle programmation annuelle de [[TF1]] met-elle en avant des chefs-d'œuvre du [[septième art]] depuis 1990, offrant aux téléspectateurs une immersion totale dans le monde du cinéma pendant un week-end entier ? <!-- cm003 remplacée 2026-11-23 -->

@@ -38,9 +38,3 @@ Ce félin emblématique est principalement présent dans les régions de savane 
 Dans plusieurs cultures, le guépard symbolise la vitesse et la grâce, souvent utilisé pour représenter les qualités d'un guerrier agile. 
 
 Fait étonnant : le guépard est capable d'atteindre une vitesse de pointe de près de 100 km/h en seulement trois secondes, ce qui en fait le mammifère terrestre le plus rapide du monde.
-
-###### Archives questions
-
-Dans le monde animal, quel animal est capable d'atteindre la vitesse maximale de 98 km/h en quelques secondes, se classant ainsi parmi les plus rapides sur terre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, victime de la réduction de son habitat et du braconnage, a vu sa population diminuer dramatiquement, passant en dessous de 7 500 individus à l'état sauvage selon une étude de [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

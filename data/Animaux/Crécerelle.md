@@ -36,9 +36,3 @@ Cette espèce se rencontre principalement en [[Europe]], en [[Asie]] et en [[Afr
 La crécerelle est souvent perçue comme un symbole de liberté et de clairvoyance en raison de sa capacité à planer et à scruter le sol pour repérer ses proies.
 
 Fait étonnant: la [[Crécerelle]] est capable de voir l’ultraviolet, ce qui lui permet de percevoir les traces d'urine des [[Rongeurs|rongeurs]], facilitant ainsi la chasse.
-
-###### Archives questions
-
-Quel oiseau de proie a été nommé [[Oiseau de l'année]] en 2004 par la [[LPO]] (Ligue pour la Protection des Oiseaux) pour sensibiliser le public à son déclin en [[France]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel petit rapace diurne, souvent aperçu en train de planer au-dessus des champs et des prairies, est le plus répandu en [[Europe]] et scientifiquement nommé ''Falco tinnunculus'' ? <!-- cm003 remplacée 2026-11-23 -->

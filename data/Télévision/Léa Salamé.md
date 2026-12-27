@@ -51,9 +51,3 @@ Elle débute sa carrière à la télévision sur [[France 24]] avant de rejoindr
 En 2014, elle devient co-animatrice de l'émission "On n'est pas couché" aux côtés de [[Laurent Ruquier]], où elle se fait connaître du grand public grâce à ses interviews percutantes.
 
 Fait étonnant : en 2016, elle établit un record en interviewant le Président de la République [[François Hollande]], devenant ainsi la première journaliste politique à mener cette tâche pour l'émission spéciale "Dialogues citoyens".
-
-###### Archives questions
-
-En 2022, qui a co-animé le magazine politique "[[L'Émission politique]]" sur [[France 2]] aux côtés de [[Thomas Sotto]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2020, qui a entamé la présentation de l'émission "[[Vous avez la parole]]" sur [[France 2]] succédant à "[[L'Émission politique]]" ? <!-- cm003 remplacée 2026-11-23 -->

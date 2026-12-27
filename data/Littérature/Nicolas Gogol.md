@@ -52,11 +52,3 @@ Connu principalement pour son œuvre satirique, Gogol a marqué la littérature 
 Un fait étonnant et peu connu est que Gogol avait une telle peur d'être enterré vivant qu'il laissait des instructions explicites sur son enterrement dans ses notes personnelles, une peur qui s'est accentuée après une étrange maladie ayant provoqué des périodes de catalepsie.
 
 Décédé le 4 mars 1852, [[Nicolas Gogol]] repose à [[Moscou]] au cimetière de Novodievitchi, un lieu choisi par de nombreuses figures emblématiques de l'histoire russe pour leur dernier repos.
-
-###### Archives questions
-
-Quel auteur de [[littérature russe]], né en 1809 et mort en 1852, est connu pour ses récits où se mêlent le réalisme et le fantastique, notamment dans son œuvre maîtresse, [[Les Âmes mortes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dramaturge est connu pour sa pièce de théâtre [[Le Revizor]], jouée pour la première fois en 1836 et qui fait une critique acerbe de la bureaucratie et de la corruption dans la Russie tsariste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'écrivain dont la nouvelle [[Le Manteau]] parue en 1842 a largement influencé la littérature russe, y compris des auteurs comme [[Fiodor Dostoïevski]] ? <!-- cm003 remplacée 2026-11-23 -->

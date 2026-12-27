@@ -49,9 +49,3 @@ Cette tour emblématique mesure 97,5 mètres de haut, un exploit impressionnant 
 Un fait étonnant à son sujet est que la base de la [[Giralda]] est constituée de blocs de pierre provenant d'anciennes constructions romaines, attestant de l'ingéniosité des bâtisseurs Almohades.
 
 En 1568, le passage du minaret au clocher chrétien est marqué par l'ajout du célèbre "Giraldillo", une statue en bronze symbolisant la Foi.
-
-###### Archives questions
-
-Quel est le nom de la structure emblématique qui a inspiré la construction du [[campanile]] de la [[basilique San Marco]] à [[Venise]] grâce à sa conception singulière et sa hauteur vertigineuse atteinte dès 1198 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice célèbre de [[Séville]], mesurant initialement 82 mètres avant l'ajout de l'extension de la [[Renaissance]] au XVIe siècle, est connu pour sa combinaison de style architectural almohade et chrétien ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,7 +44,3 @@ Cette œuvre représente une silhouette élancée et dépouillée, capturant le 
 Fait étonnant, en 2010, une version de cette sculpture intitulée [[L'Homme qui marche I]] a été vendue aux enchères à [[Sotheby's]] pour 104,3 millions de dollars, établissant alors un record mondial pour une œuvre d'art vendue publiquement. 
 
 Cette sculpture est aujourd'hui conservée dans plusieurs musées prestigieux, reconnaissant ainsi sa puissance symbolique et l'impact de [[Giacometti]] sur l'art moderne.
-
-###### Archives questions
-
-Quelle sculpture iconique de [[Alberto Giacometti]], représentant une figure humaine élancée et stylisée, a été initialement créée pour un projet architectural jamais réalisé en 1960 ? <!-- cm003 archivée 2026-11-23 -->

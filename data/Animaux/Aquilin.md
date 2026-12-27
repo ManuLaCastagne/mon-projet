@@ -36,7 +36,3 @@ Cet oiseau majestueux est connu pour son envergure impressionnante pouvant attei
 En 2005, une étude a révélé que [[Aquilin]] détient le record mondial de la vue la plus perçante chez les [[Oiseaux|oiseaux]], capable de repérer un lièvre à près de 3 kilomètres de distance. 
 
 Il figure souvent dans les emblèmes et les armoiries, notamment celles de pays comme l'[[Allemagne]], illustrant sa puissance et sa noblesse depuis le Moyen Âge.
-
-###### Archives questions
-
-Quel mot, également utilisé dans le domaine de la zoologie pour des caractéristiques physiques, vient du latin « aquilinus » et évoque des traits remarquables par leur courbure ? <!-- cm003 archivée 2026-11-23 -->

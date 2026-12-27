@@ -43,7 +43,3 @@ Un fait étonnant à propos de [[Saint-Patrick]] est qu'il aurait utilisé le tr
 En 432 après J.-C., il aurait ramené le christianisme en [[Irlande]] et cette mission a été d'une importance capitale dans la diffusion de la chrétienté sur l'île.
 
 La [[Cathédrale Saint-Patrick de New York]], qui lui est dédiée, a pour première pierre un bloc de pierre de Caen posé en 1858 ; l'édifice, achevé en 1878, est consacré en 1879. <!-- cm043 enrichissement 2026-12-08 -->
-
-###### Archives questions
-
-Quel symbole irlandais est célèbre pour avoir évangélisé l'[[Irlande]] et chassé les serpents selon la légende ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

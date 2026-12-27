@@ -46,11 +46,3 @@ Dans quel film de [[Radu Mihaileanu]] un ancien chef d'orchestre du Bolchoï, de
 ###### Description
 
 Le concept de [[Concert Cinéma]] mélange l'art visuel et la musique live, offrant une expérience immersive où un orchestre interprète la bande-son pendant la projection d'un film. Ce type de spectacle a gagné en popularité dans les années 2010, avec des représentations mémorables telles que celles de [[Star Wars]] et [[Harry Potter]], attirant des fans de tous âges. En 2013, le célèbre film [[Le Seigneur des Anneaux : La Communauté de l'Anneau]] a été projeté au [[Royal Albert Hall]] de [[Londres]], accompagné par l'orchestre du [[London Philharmonic Orchestra]]. Ces événements sont souvent organisés dans des lieux prestigieux, renforçant l'attrait culturel et artistique de chaque performance.
-
-###### Archives questions
-
-Quel spectacle alliant musique et cinéma en direct met en scène depuis 2011 des classiques comme [[Star Wars]], [[Harry Potter]] et [[Indiana Jones]] pour une expérience immersive unique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement annuel a été créé en 2007 par l'Orchestre Philharmonique de Radio France et permet de découvrir des chefs-d'œuvre du cinéma avec une interprétation musicale en direct ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la représentation spéciale organisée au [[Festival de Cannes]] de 2005, où le film [[Le Seigneur des Anneaux]] a été accompagné par une performance live de l'orchestre ? <!-- cm003 remplacée 2026-11-23 -->

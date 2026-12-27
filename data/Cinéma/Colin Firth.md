@@ -42,10 +42,6 @@ Quel acteur joue Mark Darcy dans « [[Le Journal de Bridget Jones]] » (2001), a
 
 Colin Firth est un acteur britannique renommé, né le 10 septembre 1960 à [[Grayshott]], au Royaume-Uni. Il est particulièrement célèbre pour son rôle de [[Mr. Darcy]] dans l'adaptation télévisée de 1995 de "[[Orgueil et Préjugés]]", qui lui a valu une reconnaissance internationale. En 2010, il a remporté l'Oscar du meilleur acteur pour son interprétation du roi [[George VI]] dans le film "[[Le Discours d'un roi]]". En outre, Colin Firth a également brillé dans des films comme "[[Bridget Jones's Diary]]" en 2001 et "[[Love Actually]]" en 2003, consolidant son statut d'icône du cinéma.
 
-###### Archives questions
-
-Qui a joué le rôle principal dans le film [[Le Journal de Bridget Jones]] sorti en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Colin Firth]] est un acteur britannique renommé, né le 10 septembre 1960 à [[Grayshott]], au Royaume-Uni. Il est particulièrement célèbre pour son rôle de [[Mr. Darcy]] dans l'adaptation télévisée de 1995 de "[[Orgueil et Préjugés]]", qui lui a valu une reconnaissance internationale. En 2010, il a remporté l'Oscar du meilleur acteur pour son interprétation du roi [[George VI]] dans le film "[[Le Discours d'un roi]]". En outre, [[Colin Firth]] a également brillé dans des films comme "[[Bridget Jones's Diary]]" en 2001 et "[[Love Actually]]" en 2003, consolidant son statut d'icône du cinéma. <!-- cm043 corrigée 2026-12-10 -->

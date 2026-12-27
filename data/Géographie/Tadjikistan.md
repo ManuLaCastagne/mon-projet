@@ -42,9 +42,3 @@ La capitale du pays est [[Douchanbé]], fondée en tant que village lors de l'é
 Fait intéressant, le [[Tadjikistan]] abrite le lac [[Karakul]], situé à une altitude impressionnante de 3 914 mètres, ce qui en fait l'un des plus hauts lacs du monde.
 
 En 1991, le pays a déclaré son indépendance de l'Union soviétique, une étape majeure de son histoire contemporaine qui reste souvent un sujet prisé pour les quiz de culture générale.
-
-###### Archives questions
-
-Quel est le pays montagneux qui abrite la plus haute montagne d'[[Asie centrale]], le [[pic Ismail Samani]], anciennement connu sous le nom de [[pic du Communisme]], culminant à 7 495 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays possède le [[ferme de Tulip]], plus longue au monde, mesurant 18 kilomètres, et qui est une attraction touristique située dans la ville de [[Khujand]] ? <!-- cm003 remplacée 2026-11-23 -->

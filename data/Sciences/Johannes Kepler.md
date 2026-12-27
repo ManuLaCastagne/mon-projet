@@ -49,11 +49,3 @@ Bien qu'il soit surtout connu pour ses lois sur le mouvement planétaire, il a �
 Un fait étonnant sur [[Kepler]] est qu'il fut le premier à expliquer correctement le fonctionnement de l'œil humain, comparant sa structure à celle d'un appareil photo obscura, bien avant que cette comparaison ne devienne célèbre.
 
 [[Johannes Kepler]] a également élaboré l'éphéméride de [[Rudolphe II]], un travail astronomique monumental publié en 1627, qui a permis aux navigateurs de calculer la position des planètes avec une précision inégalée à l'époque.
-
-###### Archives questions
-
-Quel astronome et mathématicien du [[XVIIème siècle]] est connu pour avoir formulé les lois sur le mouvement des planètes publiées dans son ouvrage "[[Astronomia nova]]" en [[1609]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel astronome a travaillé en tant qu'assistant de [[Tycho Brahe]] et est connu pour avoir hérité de ses observations astronomiques, qu'il a utilisées pour établir ses fameuses lois sur les orbites elliptiques en [[1621]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a résolu, en [[1619]], l'énigme des "solides platoniciens" en les liant aux orbites planétaires dans son œuvre "[[Harmonices Mundi]]" ? <!-- cm003 remplacée 2026-11-23 -->

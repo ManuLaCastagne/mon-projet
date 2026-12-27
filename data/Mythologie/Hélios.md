@@ -41,7 +41,3 @@ Issu de la lignée des [[Titans]], il était le fils d'[[Hypérion]] et de [[Th�
 Un fait étonnant à propos de [[Hélios]] est qu'il serait à l'origine du célèbre Collier d'Harmonie, un bijou maudit, qu'il aurait offert à [[Harmonie]], la fille du dieu de la guerre, [[Arès]], et de [[Aphrodite]], lors de son mariage avec [[Cadmos]], en 1250 avant J.-C.
 
 Dans l'art et la littérature, [[Hélios]] est souvent confondu avec [[Apollon]], bien qu'ils soient des figures distinctes de la mythologie; cette confusion remonte au Ve siècle av. J.-C. lorsque les Grecs commencèrent à associer [[Apollon]] au Soleil.
-
-###### Archives questions
-
-Quel fils de [[Téthys]] et [[Hypérion]] est souvent associé à l'ancienne île de [[Rhodes]], où un célèbre [[colosse]] fut érigé en son honneur en 280 avant Jésus-Christ ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,7 +45,3 @@ En 1610, après l'assassinat de son mari, elle devint régente pour son fils, [[
 Un fait étonnant est que Marie de Médicis est la seule reine consort de France à avoir eu l'honneur d'un somptueux cycle de peintures commandé par elle-même à [[Pierre Paul Rubens]], lequel est aujourd'hui exposé au [[Louvre]].
 
 Elle est finalement décédée en exil, à [[Cologne]], le 3 juillet 1642, après avoir été évincée de la cour par son propre fils.
-
-###### Archives questions
-
-Quel personnage historique a inauguré en [[1616]] le [[Palais du Luxembourg]] à [[Paris]] ? <!-- cm003 archivée 2026-11-23 -->

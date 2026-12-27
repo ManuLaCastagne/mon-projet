@@ -43,9 +43,3 @@ Il est souvent représenté sous la forme d'une momie portant une couronne orné
 Ce qui est étonnant, c'est que malgré son rôle central, [[Osiris]] n'apparaît pas dans les premières périodes de l'histoire égyptienne, ses cultes s'étant développés principalement durant l'Ancien Empire, autour de 2350 avant J.-C. 
 
 Selon les récits, il est l'époux de [[Isis]] et le père de [[Horus]], et il a été ressuscité par [[Isis]] après avoir été assassiné et démembré par son frère, [[Seth]].
-
-###### Archives questions
-
-Quel personnage mythologique est souvent associé à l'[[agriculture]] et la [[fertilité]], et dont le mythe illustre le cycle annuel de la crue et la décrue du [[Nil]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dieu égyptien fut démembré par son frère [[Seth]] en 14 parties, puis réassemblé par une intervention divine pour donner naissance au pharaon légendaire [[Horus]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

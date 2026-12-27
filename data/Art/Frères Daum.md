@@ -46,11 +46,3 @@ Un fait étonnant est que, lors de l'[[Exposition Universelle de 1900]] à [[Par
 Leurs techniques audacieuses, notamment la gravure à l'acide et le verre multicouche, ont ouvert la voie à une révolution dans l'art verrier. 
 
 En 1904, l'entreprise a atteint un niveau d'excellence tel qu'elle comptait plus de 300 employés, attestant de l'ampleur de son succès et de son influence artistique.
-
-###### Archives questions
-
-Quels artistes sont connus pour avoir perfectionné le procédé du verre multicouche gravé à Nancy dans les années 1880 et 1890, contribuant ainsi à la réputation mondiale de cette ville ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duo de maîtres verriers français est célèbre pour avoir influencé le mouvement de l'[[Art nouveau]] avec ses créations innovantes à partir de 1891 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom est associé à la création de vitreries iconiques lors de l'[[Exposition Universelle]] de 1900 à Paris, où l'on pouvait admirer des œuvres en verre coloré et acidulé ? <!-- cm003 remplacée 2026-11-23 -->

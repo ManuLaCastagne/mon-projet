@@ -51,11 +51,3 @@ Il a débuté sa carrière littéraire avec le roman [[Skidamarink]] publié en 
 Un fait étonnant est qu'en 2011, il est devenu l'auteur français le plus traduit dans le monde, avec ses livres traduits en 42 langues, un record pour un écrivain contemporain de sa génération. 
 
 Ses œuvres, souvent décrites comme des "page-turners", sont caractérisées par des intrigues captivantes et des dénouements surprenants qui séduisent un large public.
-
-###### Archives questions
-
-Quel auteur français, connu pour ses thrillers romantiques, est devenu le romancier le plus vendu en France pour la première fois en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'écrivain qui a enseigné les sciences économiques dans la région de [[Nice]] avant de devenir un auteur à succès avec des œuvres traduites dans plus de 40 langues ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a été inspiré par un séjour de plusieurs mois aux [[États-Unis]] à l'âge de 19 ans pour écrire son premier roman publié, "[[Et après...]]" en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

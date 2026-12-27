@@ -51,11 +51,3 @@ Ses rives spectaculaires abritent des villages pittoresques tels que [[Bellagio]
 Un fait étonnant est que le Lac de Côme est le lac le plus profond d'Italie, avec une profondeur maximale impressionnante de 410 mètres, dépassant même le célèbre [[Lac de Majeur]].
 
 En 2014, le Lac a été élu "Plus Beau Lac du Monde" par le site américain de voyage [[The Huffington Post]], une distinction qui attire chaque année des milliers de touristes et cinéastes.
-
-###### Archives questions
-
-Quel est le lac en Italie célèbre pour ses nombreux hôtels de luxe et qui a été le lieu de vacances de célébrités comme [[George Clooney]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le troisième lac le plus grand d'[[Italie]] par superficie, situé près de la ville de [[Côme]] dans la région de [[Lombardie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lac italien qui a servi de lieu de tournage pour les scènes du film [[James Bond]], [[Casino Royale]], sorti en 2006 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

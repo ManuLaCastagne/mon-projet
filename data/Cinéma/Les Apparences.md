@@ -45,11 +45,3 @@ Dans quel thriller de 2020 [[Karin Viard]] et [[Benjamin Biolay]] forment-ils un
 Quel film adapte librement « Trahie », roman de la Suédoise [[Karin Alvtegen]] ?
 
 ###### Description
-
-###### Archives questions
-
-Quelle bande originale a été composée par [[Grégoire Hetzel]], collaborateur fréquent de [[Mathieu Amalric]], pour le film [[Les Apparences]] sorti en 2020 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, où [[Karin Viard]] joue le rôle principal, explore les dessous d'une vie bourgeoise apparemment parfaite mais remplie de mensonges et de trahisons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Marc Fitoussi]], basé sur le roman de [[Karin Alvtegen]], un couple expatrié autrichien voit son quotidien bouleversé par une suite d'événements inattendus ? <!-- cm003 remplacée 2026-11-23 -->

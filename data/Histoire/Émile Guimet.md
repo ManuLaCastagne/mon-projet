@@ -44,11 +44,3 @@ Quel voyageur du XIXe siècle a écrit en 1880 le livre "[[Promenades japonaises
 Fait étonnant, [[Émile Guimet]], avant de se consacrer pleinement à l'art, avait créé un colorant bleu pour l'industrie textile connu sous le nom de "bleu Guimet", un substitut du [[bleu outremer]], qui a révolutionné l'industrie textile au XXe siècle. 
 
 En 1876, [[Émile Guimet]] avait initialement envisagé d'établir son musée à [[Lyon]], sa ville natale, avant d'opter pour [[Paris]], afin d'attirer un public international et de faire concurrence aux musées les plus prestigieux du monde.
-
-###### Archives questions
-
-Qui a conçu un [[panorama]] spectaculaire de l'[[Histoire]] des [[religions]] orientales présenté lors de l'[[Exposition universelle]] de 1878 à [[Paris]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel industriel lyonnais, collectionneur d'objets d'art a donné son nom à un musée d'art asiatique transféré à Paris en 1885 ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel industriel lyonnais a fondé en 1879 le [[musée]] portant son nom à Paris, consacré aux [[arts asiatiques]] ? <!-- cm003 archivée 2026-11-23 -->

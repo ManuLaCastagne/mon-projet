@@ -40,7 +40,3 @@ Quel individu a succédé à [[Jacques Rogge]] pour devenir le neuvième présid
 Un fait étonnant concernant [[Thomas Bach]] est sa carrière politique sportive : il est devenu président du [[Comité international olympique]] (CIO) en 2013, devenant ainsi le premier président allemand à occuper ce poste depuis la création du CIO en 1894.
 
 Au-delà de ses exploits sportifs, [[Thomas Bach]] a également joué un rôle déterminant dans la modernisation et l'adaptation des Jeux Olympiques aux défis du 21e siècle.
-
-###### Archives questions
-
-Qui a joué un rôle clé dans l'organisation des [[Jeux olympiques de la Jeunesse]] qui ont été institués en [[2010]] sous son influence au [[Comité international olympique]] ? <!-- cm003 archivée 2026-11-23 -->

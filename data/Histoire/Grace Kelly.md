@@ -51,7 +51,3 @@ Un fait étonnant est que [[Grace Kelly]] a détenu le record de l'actrice avec 
 Lors de son mariage, elle a signé un contrat qui lui interdisait de revenir à sa carrière d'actrice, devenant ainsi la princesse [[Grace]] de [[Monaco]] jusqu'à sa mort tragique en 1982.
 
 Elle tourne trois films d'[[Alfred Hitchcock]] : « [[Le crime était presque parfait (film, 1954)|Le crime était presque parfait]] », « [[Fenêtre sur cour]] » et « [[La Main au collet]] ». Elle meurt le 14 septembre 1982 des suites d'un accident de voiture survenu la veille sur une route de montagne entre [[La Turbie]] et Monaco. <!-- cm043 enrichissement 2026-12-26 -->
-
-###### Archives questions
-
-Quel membre de la famille [[royale]] de [[Monaco]] était une ancienne actrice oscarisée avant de devenir princesse en 1956 ? <!-- cm003 remplacée 2026-11-23 -->

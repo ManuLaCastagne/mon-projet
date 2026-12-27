@@ -43,11 +43,3 @@ Ce livre, qui a remporté le [[Prix Goncourt]] en 1975, est notable pour avoir p
 Avant sa révélation posthume, le véritable auteur était resté inconnu du grand public, ce qui a alimenté de nombreuses spéculations et discussions dans les cercles littéraires. 
 
 Fait étonnant : le nom « Doukipudonktan » est en réalité une transcription phonétique de l'expression familière « D'où qu'il pue donc tant ? », illustrant le style audacieux et inventif de Gary à travers le pseudonyme d'Ajar.
-
-###### Archives questions
-
-Dans quel roman de [[Raymond Queneau]] publié en 1968 trouve-t-on le mot inventé "Doukipuddonktan" dès la première phrase ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage utilise le langage familier et argotique pour commencer en trombe avec "Doukipuddonktan" sur la première page ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel livre le personnage [[Zazie]] est-il présent, et où l'expression "Doukipuddonktan" inaugure le récit ? <!-- cm003 archivée 2026-11-23 -->

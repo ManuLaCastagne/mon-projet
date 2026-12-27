@@ -48,9 +48,3 @@ D'un point de vue architectural, Rouen est célèbre pour sa cathédrale gothiqu
 Un fait étonnant est que la ville a été le théâtre de l'exécution de [[Jeanne d'Arc]] en 1431, un événement qui reste gravé dans l'histoire française et a eu lieu sur la place du Vieux-Marché. 
 
 Un record rarement évoqué est que le [[Gros Horloge]], une horloge astronomique du XIVe siècle, possède l'un des plus anciens mécanismes en fonctionnement continu au monde.
-
-###### Archives questions
-
-Quel endroit en [[Normandie]] abrite une célèbre cathédrale peinte par [[Claude Monet]] à la fin du [[XIXe]] siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville le pont [[Gustave-Flaubert]], le plus haut pont levant d'[[Europe]], a-t-il été inauguré en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,7 +49,3 @@ Avant de devenir vice-présidente, elle a été élue procureure générale de l
 Un fait étonnant à propos de [[Kamala Harris]] est qu'elle est également la première vice-présidente américaine à avoir étudié dans une université historiquement noire, en l'occurrence l'Université [[Howard]], ce qui souligne l'importance de ces institutions dans l'éducation des leaders afro-américains.  
 
 Durant sa carrière, elle a défendu des réformes majeures en matière de justice pénale et s'est engagée sur des questions de justice sociale, contribuant à sa réputation de politicienne progressiste et ouverte au dialogue.
-
-###### Archives questions
-
-Quelle est la [[première femme]] devenue [[Vice-présidente]] des [[États-Unis]] en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

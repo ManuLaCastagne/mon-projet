@@ -34,7 +34,3 @@ Ces exploitations agricoles sont souvent comparées aux ranchs nord-américains 
 L'une des estancias les plus célèbres est l'[[Estancia San Pedro de Timote]] en Uruguay, qui a été transformée en hôtel tout en conservant son charme historique. 
 
 Les estancias ne sont pas seulement des lieux de production, mais aussi des symboles de la culture gaucho, qui a influencé des écrivains tels que [[José Hernández]], auteur de l'épopée "[[Martín Fierro]]".
-
-###### Archives questions
-
-Comment appelle-t-on, en [[Uruguay]] et au [[Paraguay]], une étendue de terre dans la [[pampa]] qui fonctionne à la fois comme un domaine agricole et un symbole culturel de la région? <!-- cm003 archivée 2026-11-23 -->

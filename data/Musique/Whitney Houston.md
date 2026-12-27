@@ -48,9 +48,3 @@ Elle a sorti son premier album éponyme en 1985, qui a connu un succès retentis
 En 1992, elle a également conquis le grand écran avec le film "[[Bodyguard]]", où elle partage l'affiche avec [[Kevin Costner]], et dont la bande originale est devenue l'une des plus vendues de tous les temps. 
 
 Un fait peu connu mais remarquable est que Whitney détient le record du plus grand nombre d'[[American Music Awards]] remportés par une artiste féminine en une seule année, avec un total de 8 trophées reçus en 1994.
-
-###### Archives questions
-
-Quel est le nom de la chanteuse qui a remporté en 1994 un [[Grammy Award]] pour l'[[Album of the Year]] grâce à la bande originale de [[The Bodyguard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quelle chanteuse de soul et de R'n'B dipsarue en 2012 [[Dionne Warwick]] était la cousine ? <!-- cm003 remplacée 2026-11-23 -->

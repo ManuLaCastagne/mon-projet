@@ -53,11 +53,3 @@ Né en 1933 à [[Rennes]], il a également marqué l'histoire en devenant le seu
 Fait moins connu, [[Hervé Bourges]] a aussi enseigné le journalisme à [[Yaoundé]], au [[Cameroun]], dans les années 1960, avant de se lancer dans son illustre carrière en France, une expérience qui lui a permis d'acquérir une vision internationale des médias. 
 
 Il a également été reconnu par la francophonie internationale, recevant le titre d'Ambassadeur de bonne volonté de l'Organisation internationale de la francophonie pour sa contribution remarquable à la promotion de la langue et de la culture françaises à travers le monde.
-
-###### Archives questions
-
-Quel président du [[Conseil supérieur de l'audiovisuel]] a également été à la tête de [[TF1]] de [[1983]] à [[1985]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a dirigé la chaîne [[France 2]] à partir de [[Culture générale/1989]], avant de devenir président du [[CSA]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été à la direction de [[RFI]] en [[1990]], et a contribué à renforcer son rôle de radio mondiale en francophonie ? <!-- cm003 remplacée 2026-11-23 -->

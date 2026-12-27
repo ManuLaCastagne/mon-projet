@@ -48,11 +48,3 @@ Cette œuvre met en scène Oblomov, un propriétaire terrien russe, qui passe un
 Un fait étonnant à propos d'Oblomov est que ce roman a été si influent qu'en 2011, une statue de [[Oblomov]] paresseusement allongé a été installée à Oulianovsk, ville de naissance de [[Gontcharov]], témoignant de sa persistance dans la culture russe.
 
 Pour ce roman, [[Gontcharov]] a été salué par des figures littéraires emblématiques comme [[Lev Nikolaïevitch Tolstoï]], qui ont vu en "Oblomov" une critique poignante de la société russe de l'époque.
-
-###### Archives questions
-
-Dans quel roman publié pour la première fois en 1859, le personnage central, [[Ilya Ilitch Oblomov]], est-il connu pour sa paresse et son inaptitude à prendre des décisions ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage emblématique de la littérature russe vit une existence marquée par la procrastination et l'inaction dans une propriété rurale située à plusieurs kilomètres de [[Saint-Pétersbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros littéraire russe, créé par [[Ivan Gontcharov]], personnifie-t-il le terme "oblomovisme", décrivant une léthargie excessive et une incapacité à l'action ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ En [[1989]], il s'est allié avec le musicien [[Sting]] lors d'une tournée mond
 Un fait étonnant est que [[Raoni]] a reçu en [[2019]] le prestigieux prix du « Right Livelihood Award », souvent considéré comme le « prix Nobel alternatif », pour ses efforts inlassables en faveur de l'environnement et des peuples autochtones. 
 
 De plus, en [[2010]], un documentaire intitulé "Raoni: The Fight for the Amazon" a été nominé pour un [[Emmy Award]], témoignant de l'impact international de son message et de son combat pour la survie de son peuple et de leur habitat.
-
-###### Archives questions
-
-Quel leader amazonien a été nominé pour le [[Prix Nobel de la Paix]] en [[2020]] pour sa lutte inlassable pour la préservation des forêts tropicales et la protection des peuples autochtones ? <!-- cm003 archivée 2026-11-23 -->

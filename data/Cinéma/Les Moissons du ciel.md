@@ -50,9 +50,3 @@ Le film, qui a remporté l'Oscar de la meilleure photographie grâce au travail 
 Tourné principalement dans les vastes plaines de l'Alberta, au [[Canada]], et au [[Texas]], ce drame romantique met en scène [[Richard Gere]], [[Brooke Adams]] et [[Sam Shepard]]. 
 
 Avec sa narration poétique et son style visuel élaboré, [[Les Moissons du ciel]] reste un chef-d'œuvre emblématique du cinéma des années 1970.
-
-###### Archives questions
-
-Quel film est célèbre pour sa photographie utilisant principalement la lumière naturelle, lui valant un [[Oscar de la meilleure photographie]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de sorti en 1978, les personnages principaux travaillent dans les champs de [[blé du Midwest]] durant l'ère de la [[Grande Dépression]] ? <!-- cm003 remplacée 2026-11-23 -->

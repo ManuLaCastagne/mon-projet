@@ -51,11 +51,3 @@ Connu pour être le refuge mythique des [[Muses]] dans la [[mythologie grecque]]
 Fait étonnant, c'est sur le Mont Parnasse que l'historique [[Assemblée Nationale|Assemblée nationale]] des Philomuses a été fondée en 1820, un mouvement ayant contribué à la révolution grecque contre l'Empire ottoman. 
 
 En hiver, son versant occidental abrite l'une des stations de ski les plus populaires du pays, [[Parnasse-Arachova]], attirant chaque année de nombreux visiteurs.
-
-###### Archives questions
-
-Quel lieu parisien, connu pour sa gare ouverte en 1840, a été un point de départ important pour les trains vers [[Brest]] jusqu’à son déménagement partiel en [[Montparnasse]]-Bienvenüe en 1852 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du quartier de [[Paris]], réaménagé dans les années 1970, dont une tour iconique mesure 210 mètres de haut et a été achevée en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel endroit célèbre se trouvait le cimetière des [[Montparnos]], fermé en 1824, où de nombreux artistes célèbres du début du XXe siècle fréquentaient les cafés et brasseries avant sa fermeture ? <!-- cm003 remplacée 2026-11-23 -->

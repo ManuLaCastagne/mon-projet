@@ -41,9 +41,3 @@ L'[[Amiral Horatio Nelson]] est une figure emblématique de la [[Royal Navy]] br
 Fait étonnant, peu connu : avant de devenir un héros national, l'Amiral Nelson avait perdu son bras droit lors de la bataille de [[Ténériffe]] en 1797 et il a continué à commander avec brio et détermination malgré son handicap.
 
 La victoire de Trafalgar a renforcé la suprématie navale britannique, et l'héroïsme de Nelson a été immortalisé par des monuments, notamment la [[Colonne Nelson]] à [[Londres]].
-
-###### Archives questions
-
-Quel personnage historique a eu un navire baptisé en son honneur, le [[HMS Victory]], qui est devenu le navire amiral de la flotte britannique sous son commandement pendant la bataille décisive de [[Copenhague]] en [[1801]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel amiral, célèbre pour sa bravoure et son génie naval, a participé et survécu à la bataille du [[Nile]] en [[1798]], infligeant une défaite cuisante aux forces de [[Napoléon Bonaparte]] en [[Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->

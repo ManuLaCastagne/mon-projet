@@ -36,9 +36,3 @@ Elle est particulièrement préoccupante pour les amoureux des chats car elle pe
 Un fait étonnant est que la [[cardiomyopathie hypertrophique]] est la maladie cardiaque la plus courante chez les chats domestiques, pouvant même affecter certaines célébrités félines, telles que [[Grumpy Cat]], accentuant ainsi son rôle symbolique dans la sensibilisation à la santé animale.
 
 Cette condition sert souvent de leçon sur l'importance de la surveillance de la santé animale, car elle illustre à quel point les animaux, tout comme les humains, peuvent souffrir de maladies sournoises qui nécessitent une attention et des soins constants.
-
-###### Archives questions
-
-Quelle affection diagnostiquée et prise en charge pour la première fois en [[1978]] chez le [[Chaton domestique]] provoque une dilatation du cœur et peut être liée à une carence en [[Taurine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme médical décrit une condition qui a été significativement identifiée chez les [[Cavalier King Charles Spaniel]] à partir des années [[1980]], souvent associée à un déclin de la santé cardiaque ? <!-- cm003 archivée 2026-11-23 -->

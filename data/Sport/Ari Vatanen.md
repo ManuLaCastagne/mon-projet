@@ -49,7 +49,3 @@ Il a remporté le Championnat du Monde des Rallyes en 1981, devenant ainsi le pr
 Un fait étonnant à son sujet est qu'il a gagné le prestigieux rallye [[Paris-Dakar]] à quatre reprises, sa première victoire ayant eu lieu en 1987. 
 
 En plus de sa carrière sportive, [[Ari Vatanen]] a également été député au [[Parlement européen]], montrant que son influence s'étendait bien au-delà de la piste de course.
-
-###### Archives questions
-
-Quel pilote a été élu député européen sous l'étiquette du [[Parti populaire européen]] en [[1999]] ? <!-- cm003 remplacée 2026-11-23 -->

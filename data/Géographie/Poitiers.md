@@ -45,11 +45,3 @@ L'un des faits les plus remarquables de la ville est qu'elle abrite l'une des pl
 Poitiers est également célèbre pour la [[Bataille de Poitiers]], une confrontation majeure qui eut lieu en [[732]], où [[Charles Martel]] repoussa les forces musulmanes qui avaient envahi l'Europe de l'Ouest.  
 
 Enfin, la ville est connue pour le [[Futuroscope]], le parc de loisirs technologique unique inauguré en [[1987]], qui attire chaque année des millions de visiteurs en quête d'expériences immersives et futuristes.
-
-###### Archives questions
-
-Quelle ville est célèbre pour son [[Futuroscope]], un parc de loisirs basé sur la technologie et le multimédia, inauguré en [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française s'est déroulée en [[732]] la célèbre bataille où [[Charles Martel]] a vaincu les forces omeyyades ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve l'une des plus anciennes universités françaises, fondée en [[1431]] par le pape [[Eugène IV]] ? <!-- cm003 remplacée 2026-11-23 -->

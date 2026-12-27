@@ -65,13 +65,3 @@ En 1826, Mendelssohn a composé l'Ouverture de [[A Midsummer Night's Dream]], un
 Un fait étonnant est que Félix Mendelssohn est le premier compositeur à avoir utilisé le genre du concerto pour violon sans interruption entre les mouvements, révolutionnant ainsi la structure traditionnelle des concertos, avec son célèbre Concerto pour violon en mi mineur, op. 64, terminé en 1844.
 
 Il a fondé en 1843 le Conservatoire de [[Leipzig]], qui reste aujourd'hui l'un des plus prestigieux d'Allemagne, contribuant ainsi de manière significative à l'éducation musicale en Europe.
-
-###### Archives questions
-
-Quel artiste a fondé le [[Conservatoire]] de [[Leipzig]] en 1843, contribuant ainsi à l'enseignement de la musique en [[Allemagne]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel compositeur a réintroduit en 1829 la célèbre œuvre de [[Jean-Sébastien Bach]]: [[La Passion selon Saint Matthieu]] après plus de cent ans d’oubli ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien a composé l'[[Ouverture des Hébrides]] en 1830, souvent connue sous le nom de [[La Grotte de Fingal]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur dirige en 1829 une exécution de la « Passion selon saint Matthieu » de [[Jean-Sébastien Bach]] qui fait date dans sa redécouverte ? <!-- fusion 2026-12-22 : reprise de « Félix Mendelssohn », doublon -->

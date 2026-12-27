@@ -48,11 +48,3 @@ Quel cinéaste remporte en 2026 les Oscars du meilleur film et du meilleur réal
 [[Paul Thomas Anderson]] est un réalisateur et scénariste américain né le 26 juin 1970 à [[Studio City]], [[Géographie/Californie]]. Reconnu pour ses films denses et complexes, il a réalisé son premier long métrage, "Hard Eight", en 1996. Une anecdote surprenante est qu'il a reçu sa première nomination aux Oscars en tant que meilleur réalisateur en 1998 pour "Boogie Nights", alors qu'il n'avait que 27 ans. [[Paul Thomas Anderson]] est souvent associé à des œuvres collaboratives avec l'acteur [[Philip Seymour Hoffman]], apparaissant dans cinq de ses films.
 
 En 2026, après onze nominations sans victoire, il remporte les Oscars du meilleur film, du meilleur réalisateur et du meilleur scénario adapté pour « [[Une bataille après l'autre]] ».
-
-###### Archives questions
-
-Quel réalisateur, connu pour son style unique, a vu le jour en 1970 à [[Studio City]], une banlieue de [[Los Angeles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a collaboré avec [[Radiohead]], en particulier avec [[Jonny Greenwood]], pour créer des bandes originales de films, notamment à partir de 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a été nommé pour l'[[Oscar du meilleur réalisateur]] pour la première fois en 1998, à l’âge étonnamment jeune de 27 ans, grâce à son film [[Boogie Nights]] ? <!-- cm003 remplacée 2026-11-23 -->

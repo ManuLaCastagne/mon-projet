@@ -41,7 +41,3 @@ Dans son rôle de psychopompe, il présidait la pesée des cœurs, une cérémon
 Bien que [[Osiris]] soit souvent considéré comme le dieu principal des morts, [[Anubis]] détenait ce rôle avant le Nouvel Empire vers 1550 avant J.-C., ce qui souligne son importance première dans le panthéon égyptien. 
 
 Fait intriguant peu connu, l'association moderne du caractère mystérieux et effrayant d'[[Anubis]] avec la momification provient de son propre acte de conservation : selon le mythe, c'est lui qui aurait momifié le corps d'[[Osiris]], inaugurant ainsi les rituels de la momification, une pratique qui a perduré pendant des milliers d'années.
-
-###### Archives questions
-
-Quelle divinité, souvent représentée en train de peser le cœur des défunts lors de la cérémonie de la [[psychostasie]], était vénérée dès 3100 av. J.-C. dans l'[[Égypte antique]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Cousin éloigné de son prédécesseur, il est connu pour avoir annulé son mari
 Surnommé le "Père du Peuple", sa politique de réduction des impôts et de réorganisation de la justice a été largement appréciée, bien qu'il ait mené une politique extérieure ambitieuse, notamment lors des guerres d'[[Italie]]. 
 
 Un fait étonnant est que [[Louis XII]] est le seul roi de France à avoir reçu cette distinction de "Père du Peuple", un surnom qui lui fut officiellement attribué lors des États généraux de 1506 à [[Tours]].
-
-###### Archives questions
-
-Quel monarque mit en place en [[1512]] le [[Gouvernement de la Bretagne]] pour centraliser la gestion des terres bretonnes ? <!-- cm003 archivée 2026-11-23 -->

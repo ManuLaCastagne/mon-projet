@@ -52,13 +52,3 @@ Quel cinéaste a adapté la célèbre comédie musicale [[Evita]] en 1996, metta
 En 1980, il a réalisé [[Fame]], un film musical acclamé qui a même donné naissance à une série télévisée populaire. 
 
 Parmi ses autres succès notables, on trouve [[Mississippi Burning]] (1988), un film puissant sur les droits civiques qui a obtenu sept nominations aux Oscars, mettant ainsi en lumière son engagement envers des sujets sociaux significatifs.
-
-###### Archives questions
-
-Quel réalisateur britannique, connu pour son style visuel unique, a dirigé le film musical [[Pink Floyd: The Wall]] en 1982 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1978, à quel réalisateur doit-on '[[Midnight Express]]' se déroulant dans une prison d'[[Istanbul]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1980, qui a réalisé [[Fame]], un film musical acclamé qui a même donné naissance à une série télévisée populaire ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé le film dramatique [[Mississippi Burning]] en 1988, un film qui a reçu sept nominations aux Oscars ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

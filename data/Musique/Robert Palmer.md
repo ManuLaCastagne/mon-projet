@@ -45,9 +45,3 @@ Né en 1949, il a connu une notoriété mondiale dans les années 1980 avec des 
 Un fait étonnant est que, en 1986, le clip de "[[Addicted to Love]]" est devenu iconique grâce à la danse synchronisée des mannequins, et a été souvent imité, un record pour l'époque dans l'industrie musicale. 
 
 [[Robert Palmer]] est décédé en 2003, laissant derrière lui un héritage indélébile dans le monde de la musique, avec une carrière qui lui a valu de nombreux prix, dont deux [[Grammy Awards]].
-
-###### Archives questions
-
-En quelle année l'album "[[Riptide]]" de [[Robert Palmer]], contenant le hit "[[Addicted to Love]]", est-il sorti ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur britannique a remporté le [[Grammy Award]] du meilleur chanteur rock en 1989 pour sa chanson "[[Simply Irresistible]]" ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -51,9 +51,3 @@ Il a réalisé son premier film, [[Le Faucon maltais]], en 1941, qui est devenu 
 En 1951, il a remporté l'Oscar du meilleur réalisateur pour [[L'Odyssée de l'African Queen|African Queen]], un film d'aventure emblématique avec [[Katharine Hepburn]] et [[Humphrey Bogart]]. 
 
 Tout au long de sa carrière, il a réalisé plus de 40 films, parmi lesquels [[La Nuit de l'Iguane]] en 1964, consolidant sa place de légende du cinéma.
-
-###### Archives questions
-
-Quel réalisateur a interprété le personnage de [[Noé]] dans [[La Bible (film)]] de 1966, à la place de Charlie Chapin à qui il l'avait proposé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a dirigé sa fille dans le film oscarisé [[Le Justicier]] sorti en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

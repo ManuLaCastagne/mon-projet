@@ -49,9 +49,3 @@ Il a consolidé sa notoriété dans les années 1980 avec l'émission "Cocoricoc
 Peu connu du grand public, [[Stéphane Collaro]] détient le record du lancement du premier journal télévisé sur Antenne 2, le 6 janvier 1975, en tant que présentateur, ce qui en fait une référence incontournable dans l'histoire de la télévision française.
 
 En plus de sa carrière à la télévision, il s'est aussi illustré en tant que pilote d'avion amateur, une passion moins médiatisée mais qui a toujours occupé une place importante dans sa vie.
-
-###### Archives questions
-
-Qui a été à la tête de la célèbre émission satirique [[Le Collaro Show]] diffusée sur [[Antenne 2]] en [[1979]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien pilote automobile français a animé et produit des émissions télévisées marquantes des années 1980, dont [[Coco-Boy]] diffusée dès [[1982]] sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->

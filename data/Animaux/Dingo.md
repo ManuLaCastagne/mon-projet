@@ -34,11 +34,3 @@ Ce canidé est réputé pour son rôle crucial dans l'écosystème australien, o
 Fait étonnant : le squelette d'un dingo découvert en [[Vietnam]] date de 5 500 av. J.-C., ce qui signifie que ces animaux sont présents en Asie depuis plusieurs millénaires avant leur introduction en [[Australie]].
 
 Il est également intéressant de noter que, contrairement à la croyance populaire, le dingo n'est pas un descendant direct des chiens domestiques mais pourrait bien être un cousin des premiers chiens apportés par des navigateurs asiatiques il y a environ 4 000 ans.
-
-###### Archives questions
-
-Quel canidé est représenté dans la culture populaire australienne, notamment dans la chanson folklorique "[[The Dingo Took My Baby]]", et est reconnu pour son rôle dans l'écosystème australien ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal sauvage australien est connu pour ne pas aboyer comme les chiens domestiques et a été à l'origine de la fameuse affaire du bébé disparu en 1980 près de [[Uluru]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal originaire d'[[Australie]] a été introduit par les peuples autochtones il y a environ 4 000 ans et est souvent confondu avec un loup ? <!-- cm003 archivée 2026-11-23 -->

@@ -51,11 +51,3 @@ Ces formations rocheuses de granit, à la fois abruptes et tourmentées, s'éten
 Inscrites au patrimoine mondial de l'[[UNESCO]] depuis 1983, elles attirent chaque année des milliers de visiteurs enamourés par ces panoramas uniques.
 
 Fait étonnant : la [[petite cala di Piana]] est l'endroit exact où la scène finale du film français de 1957 "Le Salaire de la peur" a été tournée, offrant une touche cinématographique à ce site naturel d'exception.
-
-###### Archives questions
-
-Comment s'appelle le lieu emblématique de [[Piana]], figurant parmi les [[Grand Sites de France]], connu pour ses rochers aux formes sculptées par l'érosion ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quels paysages spectaculaires de [[Corse]] inscrits au [[patrimoine mondial de l'UNESCO]] depuis 1983 sont célèbres pour leurs formations rocheuses impressionnantes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site naturel français, situé sur la côte ouest de la [[Corse]], est réputé pour ses falaises de granit rose et ses vues panoramiques sur le golfe de [[Porto]] ? <!-- cm003 remplacée 2026-11-23 -->

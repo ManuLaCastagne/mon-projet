@@ -42,11 +42,3 @@ Un fait étonnant à son sujet est que [[Abraham]] est reconnu comme le père d'
 Selon la Genèse, [[Abraham]] aurait vécu 175 ans, ce qui soulève encore des débats parmi les historiens et les théologiens quant à l'interprétation littérale de sa longévité. 
 
 Il est également connu pour l'épisode du sacrifice de son fils [[Isaac]], un acte de foi qui a eu une influence considérable sur les traditions théologiques ultérieures.
-
-###### Archives questions
-
-Dans la religion [[Judaisme]], quel patriarche est connu pour avoir entretenu une relation spéciale avec [[Dieu]], incluant l'épreuve du sacrifice de son fils [[Isaac]], une histoire qui prend racine aux environs de 1900 avant [[Jésus]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la religion [[Islam]], quel prophète est reconnu pour avoir reconstruit la [[Kaaba]] avec l'aide de son fils [[Ismaël]] vers 2130 avant [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le contexte de la religion [[Christianisme]], quel personnage biblique est cité dans le [[Nouveau Testament]] comme étant un exemple de foi par [[Paul]] dans l'[[Épître aux Romains]] qui a été écrite autour de l'an 57 après [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->

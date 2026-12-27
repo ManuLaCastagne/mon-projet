@@ -33,7 +33,3 @@ Quelle côte vendéenne comprend les stations de [[Fromentine]], [[Notre-Dame-de
 La [[Côte de Lumière]] correspond à la partie nord du littoral de la [[Vendée]], le reste étant appelé « Côte des fleurs ». Elle compte notamment les stations balnéaires de [[Noirmoutier|Noirmoutier-en-l'Île]], [[Saint-Jean-de-Monts]], [[Saint-Gilles-Croix-de-Vie]], des [[Sables-d'Olonne]] et de l'[[île d'Yeu]].
 
 Ses côtes sont surtout sableuses, avec des côtes rocheuses du socle ancien au nord et calcaires au sud. Créé en 2005, le pôle touristique international Vendée Côte de Lumière regroupe 29 communes du littoral et du rétro-littoral.
-
-###### Archives questions
-
-Quel littoral donne son nom à un pôle touristique international créé en 2005, qui regroupe 29 communes vendéennes de Saint-Hilaire-de-Riez à La Tranche-sur-Mer ? <!-- cm003 remplacée 2026-11-23 -->

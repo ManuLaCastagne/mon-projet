@@ -43,11 +43,3 @@ Une performance exceptionnelle à noter est qu'ils sont également devenus champ
 L'[[Équipe de France]] a été la première équipe à remporter la Coupe du Monde en tant que nation hôte depuis [[Argentine]] en [[1978]], marquant ainsi l'histoire du football. 
 
 Le meneur de jeu emblématique [[Zinédine Zidane]], né à [[Marseille]], a été sacré meilleur joueur de la Coupe du Monde [[1998]], un exploit rare pour un joueur provenant du pays hôte.
-
-###### Archives questions
-
-En quelle édition de la Coupe du Monde de [[football]] organisée en [[Argentine]] l'[[Equipe de France]] a-t-elle porté un maillot rayé rayé pour la seule fois dans l'histoire des tournois internationaux, en 1978 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle équipe nationale a remporté la [[Coupe du Monde Féminine de la FIFA]] en [[2019]] avant de soulever le trophée des [[Jeux Olympiques]] de [[Tokyo]] en [[2021]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle équipe a remporté sa première [[Coupe du Monde]] de [[rugby]] en [[Nouvelle-Zélande]] en [[1987]] sans jamais finir à la première place des phases de groupes? <!-- cm003 remplacée 2026-11-23 -->

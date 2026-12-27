@@ -46,11 +46,3 @@ Traditionnellement, le niveau de la [[Seine]] est mesuré à Paris en observant 
 Un fait étonnant est que lors de la grande crue de 1910, l'eau a atteint jusqu'aux épaules du Zouave, marquant l'une des plus impressionnantes montées des eaux de la Seine enregistrées à Paris. 
 
 La statue a été déplacée en 1970 lors de la reconstruction du pont, mais elle est restée un symbole pour les Parisiens lorsqu'ils parlent du niveau de la Seine.
-
-###### Archives questions
-
-En quelle année la statue du [[Zouave du Pont de l'Alma]] a-t-elle été installée à Paris pour commémorer la victoire des alliés lors de la [[bataille de l'Alma]] de la [[Guerre de Crimée]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel emblème de Paris, situé sur le [[Pont de l'Alma]], représente un soldat en uniforme traditionnel et sert de témoin historique aux crues importantes, notamment celle de 1910 et plus récemment en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la statue parisienne érigée par l'architecte [[Paul Abadie]] et le sculpteur [[Georges Diebolt]] en 1856, souvent utilisée comme repère pour mesurer les crues de la [[Seine]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,14 +48,6 @@ En 2006, à la demande de France Télévisions, il écrit et compose la chanson 
 
 La même année, il participe au single caritatif « [[L'Or de nos vies]] » de l'association Fight Aids Monaco, aux côtés de [[Kyo (groupe)|Kyo]], d'[[Amel Bent]] et de [[Matt Pokora]].
 
-###### Archives questions
-
-Quel chanteur d'origine rwandaise a remporté le NRJ Music Award de la Révélation francophone en 2005 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Qui a participé en 2006 à la tournée « [[Night of the Proms]] », combinant musique pop et musique classique ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel artiste a composé la chanson « Parce qu'on vient de loin », sortie en 2002, qui raconte son parcours et son exil ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Musique/Corneille]] est un chanteur et auteur-compositeur québécois d'origine rwandaise, né le 24 mars 1977 à [[Fribourg]], en [[Allemagne]]. <!-- cm034 corrigée 2026-11-25 -->

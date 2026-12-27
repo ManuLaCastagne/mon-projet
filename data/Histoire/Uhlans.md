@@ -37,11 +37,3 @@ En 1807, ces lanciers ont été intégrés dans la Grande Armée, et leur réput
 Un fait étonnant est que les Uhlans polonais ont été les premiers à introduire l'utilisation du couvre-casque en métal, en 1810, une innovation qui devait protéger la tête du cavalier des coups de sabre, et qui restait presque ignorée par le reste des armées européennes. 
 
 En 1830, les Uhlans ont également joué un rôle crucial lors de l'insurrection de [[Novembre 1830]], un soulèvement contre le contrôle russe, illustrant encore une fois leur importance et leur influence militaire dans l'histoire de l'Europe.
-
-###### Archives questions
-
-Quel était le nom des soldats de cavalerie légère polonaise au service de l'[[empire d'Autriche]] et de l'[[empire russe]] au début du XIXe siècle, connus pour leur lance et leur uniforme distinctif ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment appelle-t-on le régiment créé par [[Napoléon Bonaparte]] en 1807 et intégré à la [[Grande Armée]], inspiré des cavaliers légers de République des Deux Nations ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type d'unités de cavalerie, célèbres dans les guerres napoléoniennes et plus tard dans l'armée allemande lors de la [[Première Guerre mondiale]], est lié à la tradition militaire de l'[[Empire austro-hongrois]] ? <!-- cm003 archivée 2026-11-23 -->

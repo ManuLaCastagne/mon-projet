@@ -32,7 +32,3 @@ Quel oiseau est connu pour son long cou élancé et a inspiré le célèbre myth
 Le [[Cygne]], appartenant à la famille des [[Anatidés]], est un oiseau aquatique majestueux connu pour sa grâce et son plumage blanc immaculé. Deux espèces notables incluent le [[Cygne tuberculé]], souvent observé en Europe, et le [[Cygne trompette]], le plus grand oiseau aquatique de [[Amérique du Nord]].
 
 Fait étonnant : le [[Cygne trompette]] détenait le record du plus grand envergure parmi les cygnes avec 3,1 mètres, une mesure impressionnante qui a été observée chez un spécimen en 1966. Les cygnes sont également réputés pour former des couples monogames et peuvent vivre jusqu'à 30 ans dans des conditions optimales.
-
-###### Archives questions
-
-Quel animal est utilisé pour décrire la symphonie n°8 en ut majeur D.944, appelée "La Grande", par le compositeur [[Franz Schubert]], et est également connu pour parader élégamment sur l'eau ? <!-- cm003 archivée 2026-11-23 -->

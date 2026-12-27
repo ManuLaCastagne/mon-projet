@@ -45,11 +45,3 @@ En 1971, [[Les Charlots]] révolutionnent l'industrie musicale en devenant le pr
 Un fait peu connu est que leur chanson "Merci Patron" a été un tube énorme et qu'elle a même été reprise pour des publicités, témoignant de leur impact culturel au-delà de la simple sphère musicale.
 
 Les membres originaux incluaient des figures emblématiques comme [[Gérard Rinaldi]], [[Jean Sarrus]], [[Jean-Guy Fechner]], [[Luis Rego]] et [[Gérard Filippelli]], qui par leur humour et leur talent ont marqué les années 70.
-
-###### Archives questions
-
-Quel groupe, composé notamment de [[Gérard Rinaldi]] et [[Jean Sarrus]], a intégré le film «[[Les Bidasses en folie]]» sorti en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe musical français comique a repris en 1967 le tube intitulé «[[Paulette, la reine des paupiettes]]» ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a connu le succès avec le titre «[[Merci patron]]» en 1966, parodiant le monde du travail avec humour ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

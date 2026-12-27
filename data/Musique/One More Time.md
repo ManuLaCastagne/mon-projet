@@ -45,11 +45,3 @@ Cette chanson est notable pour son impressionnante longévité, ayant passé plu
 Le morceau incorpore des vocaux numérique modulés, interprétés par le chanteur [[Romanthony]], ce qui était une innovation marquante en termes de production musicale au début des années 2000. 
 
 Un fait étonnant à propos de [[One More Time]] est qu'il est devenu le single le plus vendu de [[Daft Punk]], renforçant leur réputation à l'international et consolidant leur style unique.
-
-###### Archives questions
-
-Quel titre de l'album "[[Discovery]]" est un exemple emblématique de la French Touch et a été diffusé pour la première fois en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson du groupe français [[Daft Punk]] sortie en 1998 est devenue un hymne de la musique électronique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau de [[Daft Punk]] a été utilisé dans le film "[[Interstella 5555]]" et a contribué à sa popularité mondiale en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

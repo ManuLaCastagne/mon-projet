@@ -46,11 +46,3 @@ Un fait étonnant est qu'il existe plus de 70 versions différentes d'un motif t
 Cet art est souvent illustré dans les églises par des fresques et sculptures, tels que les célèbres chapiteaux historiés de l'abbaye de [[Abbaye de Cluny]], construite à partir de l'an 910. 
 
 En France, on peut admirer de nombreux exemples d'art roman, comme la basilique Saint-Sernin à [[Toulouse]], qui est l'une des plus grandes églises romanes encore debout.
-
-###### Archives questions
-
-Quel mouvement artistique, souvent associé au développement des routes de [[pèlerinage]], a vu la construction de la [[basilique de Saint-Sernin]] de Toulouse commencée en 1070 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel style architectural, caractérisé par ses voûtes en plein cintre et ses églises fortifiées, a dominé l'Europe entre le [[Xe siècle]] et le [[XIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel style artistique, reconnaissable par ses fresques murales et ses sculptures ornementales détaillées, est représenté dans des édifices comme l'[[église Saint-Philibert de Tournus]], dont la construction a débuté en [[875]] ? <!-- cm003 remplacée 2026-11-23 -->

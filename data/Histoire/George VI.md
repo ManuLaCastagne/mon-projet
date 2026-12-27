@@ -48,7 +48,3 @@ En 1939, il devient le premier monarque britannique à visiter les États-Unis, 
 Un fait étonnant est que [[George VI]] était initialement sujet à un bégaiement sévère, qu'il a surmonté en grande partie grâce à l'aide de son orthophoniste, [[Lionel Logue]], ce qui a inspiré le film à succès "Le Discours d'un roi". 
 
 Il est également le dernier empereur des Indes, car l'[[Inde Britannique]] a obtenu son indépendance en 1947 sous son règne.
-
-###### Archives questions
-
-Qui est le père de l'actuelle [[reine Élisabeth II]], ayant régné de [[1936]] jusqu'à sa mort en [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->

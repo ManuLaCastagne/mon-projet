@@ -44,9 +44,3 @@ Quel auteur de bande dessinée succède à [[Jean-Yves Ferri]] comme scénariste
 ###### Description
 
 [[Fabcaro]], de son vrai nom [[Fabrice Caro]], est un talentueux auteur et dessinateur français né en 1973 à [[Montpellier]]. Connu pour son humour absurde et décalé, il a marqué les esprits avec son roman graphique "[[Zaï zaï zaï zaï]]", publié en 2015, qui a remporté un vif succès critique. Peu de gens savent qu'avant de se consacrer pleinement à l'écriture, [[Fabcaro]] a enseigné la biologie, un fait surprenant pour un artiste aussi fantaisiste. En 2018, il a également signé un record en étant l'un des rares auteurs de bande dessinée à être sélectionné pour le [[Prix Médicis]], manifestant ainsi la reconnaissance croissante de la bande dessinée dans le paysage littéraire.
-
-###### Archives questions
-
-Quel dessinateur de bandes dessinées est connu pour son illustration parodique de la vie quotidienne dans "[[Et Si l'amour c'était d'aimer]]" parue en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français a été finaliste au [[Prix Renaudot 2020]] pour son roman "[[Broadway]]" ? <!-- cm003 remplacée 2026-11-23 -->

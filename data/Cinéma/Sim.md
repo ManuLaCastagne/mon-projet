@@ -50,11 +50,3 @@ Quel acteur joue Agecanonix dans ''[[Astérix et Obélix contre César]]'' (1999
 ###### Description
 
 [[Sim]], de son vrai nom [[Simon Berryer]], est un acteur et humoriste français célèbre pour sa participation aux émissions de télévision et ses rôles dans des comédies populaires. Né le 21 juillet 1926 à [[Cauterets]], il a joué dans le film "Mon curé chez les Thaïlandaises" sorti en 1983, qui est resté mémorable pour son humour décalé et son succès au box-office. Il a également été une figure emblématique de l'émission "Les Grosses Têtes" de [[Philippe Bouvard]], où son humour et son esprit ont diverti les auditeurs pendant des années. Sim est décédé le 6 septembre 2009, laissant derrière lui une carrière riche et variée qui a marqué le paysage culturel français.
-
-###### Archives questions
-
-[[Sim]] a-t-il été la première voix de [[Simba]] dans l'adaptation française du film [[Le Roi Lion]] en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sim a-t-il joué le rôle de [[Louis XV]] dans le film [[Marie-Antoinette]] de [[Sofia Coppola]] sorti en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-A-t-il participé à l'émission [[La Une est à vous]] à la télévision française en 1973 ? <!-- cm003 remplacée 2026-11-23 -->

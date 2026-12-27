@@ -41,11 +41,3 @@ La [[Clasica San Sebastian]] est une célèbre course cycliste d'un jour qui se 
 Un fait étonnant est que la course a été remportée trois fois par le cycliste espagnol [[Marino Lejarreta]] en 1981, 1982 et 1987, un record qu'il partage avec peu d'autres coureurs dans l'histoire de la course. 
 
 La [[Clasica San Sebastian]] se distingue également par son traditionnel passage au sommet du [[Jaizkibel]], une montée clé qui se révèle souvent décisive dans le dénouement de la course.
-
-###### Archives questions
-
-Quel événement sportif prestigieux créé en [[1981]] se déroule chaque année à [[San Sebastián]] et attire les meilleurs cyclistes mondiaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle course cycliste d'un jour en [[Espagne]] a été ajoutée au calendrier UCI ProTour dès sa création en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quelle épreuve remportée par le célèbre cycliste [[Miguel Indurain]] en [[1990]] associe-t-on généralement une atmosphère estivale unique dans le Pays basque espagnol ? <!-- cm003 remplacée 2026-11-23 -->

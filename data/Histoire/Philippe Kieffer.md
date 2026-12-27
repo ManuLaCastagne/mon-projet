@@ -46,11 +46,3 @@ Né en [[Haïti]] en 1899 et ayant grandi en [[Nouvelle-Angleterre]], Kieffer a 
 Un fait peu connu et étonnant est sa capacité à convaincre le commandement britannique de créer des unités de commandos marine à la française, ce qu'il réussit en 1941, marquant ainsi le début des célèbres [[Commandos Kieffer]]. 
 
 Il a été décoré de la [[Croix de la Libération]] pour ses actions et est resté une figure emblématique du courage et de l'innovation militaire française jusqu'à sa mort en 1962.
-
-###### Archives questions
-
-Officier et héros de la [[Seconde Guerre mondiale]], qui a mené ses [[commandos]] le 6 juin [[1944]] lors du [[Débarquement de Normandie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Fondateur et commandant du 1er Bataillon de Fusiliers Marins [[Commandos]] à partir de [[1942]], intégré à la 4e Brigade des [[Commandos]] britanniques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Ancien employé de banque devenu militaire, qui a reçu la [[Légion d'honneur]] en [[1944]] pour sa bravoure lors des opérations en [[Normandie]] ? <!-- cm003 archivée 2026-11-23 -->

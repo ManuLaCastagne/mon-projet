@@ -51,9 +51,3 @@ Il a rejoint [[France 2]] en 2006, devenant rapidement le visage familier des jo
 Un fait étonnant est qu'en 2014, il a lancé un projet audacieux, le documentaire "Un jour, un destin", qui explore la vie de personnalités marquantes, démontrant ainsi sa polyvalence et son intérêt pour les récits intimes de l'histoire contemporaine. 
 
 Peu savent que [[Laurent Delahousse]] détient également le record du plus long journal télévisé de [[France 2]] en 2013, avec une édition qui a duré 2 heures et 17 minutes, un exploit qui témoigne de sa capacité à maintenir l'engagement des téléspectateurs.
-
-###### Archives questions
-
-Quel présentateur est connu pour son style décontracté et ses interviews dans l'émission [[20h30 le dimanche]] depuis [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a réalisé un documentaire sur [[Romy Schneider]] diffusé en [[2022]] ? <!-- cm003 remplacée 2026-11-23 -->

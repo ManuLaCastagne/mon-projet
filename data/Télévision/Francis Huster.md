@@ -51,11 +51,3 @@ Ce que beaucoup ignorent, c'est qu'il a remporté en [[2013]] le titre de "Perso
 En plus de son talent d'acteur, [[Francis Huster]] est également un réalisateur, ayant dirigé le film "[[Un homme et son chien]]" en [[2008]], collaborant avec l'iconique [[Jean-Paul Belmondo]]. 
 
 De plus, sa passion pour la transmission de l'art dramatique l'a amené à enseigner au prestigieux [[Conservatoire national supérieur d'art dramatique]] à partir de [[2004]].
-
-###### Archives questions
-
-Quel acteur français a incarné le rôle du professeur de théâtre dans le téléfilm à succès [[« Le Cœur des hommes »]] diffusé en [[2003]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de [[télé-réalité]] française diffusée en [[2022]] cet acteur a-t-il participé pour montrer ses talents de danseur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du jury a été présent lors de la première saison de [[La France a un incroyable talent]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

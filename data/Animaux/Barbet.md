@@ -36,7 +36,3 @@ Historiquement, le Barbet a joué un rôle culturel important en servant d'ancê
 Fait étonnant : le Barbet est souvent crédité comme l'un des inspirateurs du mot "barbouiller" en français, en raison de son habitude de se salir en courant dans les marécages.
 
 [[Catherine Barbet]] en possèderait un !
-
-###### Archives questions
-
-Quel chien d'eau français, utilisé pour la chasse notamment dans des zones marécageuses, a donné son nom à une race reconnue depuis [[2006]] par l'[[American Kennel Club]] ? <!-- cm003 archivée 2026-11-23 -->

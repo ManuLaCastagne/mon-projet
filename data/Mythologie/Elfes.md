@@ -39,9 +39,3 @@ On les retrouve également dans les récits médiévaux comme ceux de [[Chrétie
 Dans la mythologie nordique, il existe deux types d'elfes : les [[elfes de lumière]] ([[Ljósálfar]]) habitant [[Álfheimr]], et les [[elfes noirs]] ([[Dökkálfar]]) vivant sous terre, dans une dimension sombre et mystérieuse. 
 
 Fait étonnant peu connu : les [[elves de lumière]] ont inspiré [[J.R.R. Tolkien]] pour la création de ses propres elfes dans "Le Seigneur des Anneaux", publié pour la première fois en 1954, et selon certaines sagas, ils seraient immortels tant qu'ils restent dans leur royaume.
-
-###### Archives questions
-
-Quelle créature mythologique, souvent associée à la nature et apparue pour la première fois dans les récits médiévaux, a été popularisée au début du 19ème siècle par les contes des frères [[Grimm]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel être mythologique, mentionné pour la première fois sous le terme de "[[álfar]]" dans les textes islandais du 11ème siècle, est souvent décrit comme influençant la fertilité et la prospérité des lieux dans la mythologie [[scandinave]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

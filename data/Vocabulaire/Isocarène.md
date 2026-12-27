@@ -28,11 +28,3 @@ L'[[Isocarène]] est un composé chimique de la famille des terpènes, largement
 L'intérêt pour l'[[Isocarène]] a également été stimulé par des chercheurs en chimie organique, tels que [[Paul Sabatier]], dont les travaux sur les catalyseurs ont élargi la compréhension des interactions moléculaires dans les terpènes. 
 
 Aujourd'hui, l'[[Isocarène]] continue d'intéresser les chercheurs, notamment dans les projets européens de phytothérapie, où il est analysé pour améliorer les bienfaits des traitements à base de plantes.
-
-###### Archives questions
-
-Quel composé chimique trouve-t-on en abondance dans certaines essences de [[bois]] aromatique peuplaires connus pour leurs propriétés distinctives ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le terme utilisé dans l'industrie du [[pétrole]] pour désigner certains hydrocarbures chimiques rejetés par les moteurs à combustion interne ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle structure moléculaire à chaîne ramifiée est un exemple type des produits dérivés lors du raffinage pétrolier ? <!-- cm003 archivée 2026-11-23 -->

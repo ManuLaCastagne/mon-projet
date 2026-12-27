@@ -52,11 +52,3 @@ Il débute sa carrière dans le cinéma avant de se tourner vers la musique avec
 Un fait étonnant est que [[Bénabar]] a remporté le prix de la chanson originale de l'année aux Victoires de la Musique en 2007 pour son titre "Le Dîner", une chanson qui décrit le quotidien avec humour, un style qui lui est caractéristique. 
 
 Peu de gens savent que sa carrière artistique a commencé dès l'enfance lorsqu'il intégrait la troupe d'un cirque de rue, ce qui a certainement influencé sa vision décalée des choses que l'on retrouve dans ses textes.
-
-###### Archives questions
-
-Quel chanteur, connu sous le nom de scène [[Bénabar]], a sorti son premier album intitulé "La Petite Monnaie" en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français, ayant intégré le collectif Les [[Enfoirés]] en 2007, a contribué à des œuvres caritatives en participant à leurs concerts ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a obtenu le prix de la révélation de l'année aux [[Victoires de la Musique]] en 2004 pour son album "[[Les Risques du Métier]]" ? <!-- cm003 remplacée 2026-11-23 -->

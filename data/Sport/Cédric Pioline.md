@@ -49,9 +49,3 @@ Connu pour son jeu offensif, il a atteint la finale de deux tournois du Grand Ch
 Un fait étonnant le concernant est qu'il est le premier Français à avoir atteint plus d'un million de dollars en gains sur une seule saison, exploit réalisé en [[1993]]. 
 
 Notamment, [[Pioline]] a remporté la [[Coupe Davis]] avec l'équipe de [[France]] en [[1996]] et a été capitaine de l'équipe pour un court mandat en 2019.
-
-###### Archives questions
-
-Quel joueur a été finaliste du tournoi de [[Wimbledon]] en [[1997]], devenant ainsi le premier Français à atteindre ce stade depuis [[Henri Leconte]] en [[1986]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur français de tennis est devenu le premier Français à atteindre la finale du tournoi [[US Open]] depuis [[Yannick Noah]] en [[1983]] ? <!-- cm003 remplacée 2026-11-23 -->

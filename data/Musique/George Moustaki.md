@@ -46,9 +46,3 @@ Il a collaboré avec de nombreux artistes de renom tels que [[Édith Piaf]] pour
 Fait étonnant, [[George Moustaki]] a enregistré son album "Le Métèque" entièrement en une seule journée, en 1969, ce qui est peu commun dans l'industrie musicale. 
 
 En 1973, il a remporté le Grand Prix de l'Académie [[Charles Cros]], consacrant ainsi son impact durable sur la musique francophone.
-
-###### Archives questions
-
-Quel célèbre auteur-compositeur-interprète d'origine [[grecque]] a écrit la célèbre chanson "[[Milord]]" pour [[Édith Piaf]] en 1959 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a composé la musique et interprété le titre "[[Le Métèque]]" sorti en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

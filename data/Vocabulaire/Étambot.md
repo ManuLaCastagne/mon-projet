@@ -34,7 +34,3 @@ Dans sa forme traditionnelle, l'étambot a joué un rôle crucial pour la naviga
 Aujourd'hui, cette composante est encore utilisée dans les voiliers modernes et a inspiré de nombreux architectes navals, dont [[Nathanaël Herreshoff]], pour concevoir des structures robustes et efficaces. 
 
 Ainsi, l'étambot ne se contente pas d'être un simple élément de structure, mais représente un pont entre le passé maritime et les avancées modernes en ingénierie navale.
-
-###### Archives questions
-
-Quelle partie structurelle du bateau est cruciale pour assurer la stabilité longitudinale, similaire à un poteau arrière ? <!-- cm003 archivée 2026-11-23 -->

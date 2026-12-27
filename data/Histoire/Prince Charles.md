@@ -46,7 +46,3 @@ Fils aîné de la reine [[Elizabeth II]] et du prince [[Philip, duc d'Édimbourg
 Un fait étonnant concernant [[Prince Charles]] est qu'il détient le record du plus long règne en tant que prince de Galles, ayant occupé ce titre depuis plus de 60 ans. 
 
 En 1981, [[Prince Charles]] a épousé [[Lady Diana Spencer]], un événement qui a été suivi par des millions de personnes à travers le monde, solidifiant son statut de figure publique emblématique.
-
-###### Archives questions
-
-Le 9 avril 2025, quel membre de la famille royale s'est remarié avec [[Camilla Parker-Bowles]] ? <!-- cm003 remplacée 2026-11-23 -->

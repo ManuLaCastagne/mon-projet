@@ -45,11 +45,3 @@ Le modèle de l'hémicycle est inspiré des théâtres romains, qui commencèren
 Fait étonnant : l'hémicycle du [[Parlement européen]] de [[Strasbourg]], qui a été inauguré en 1999, peut accueillir jusqu'à 751 députés, ce qui en fait l'une des plus grandes installations parlementaires du monde. 
 
 De par sa conception, un hémicycle permet une acoustique optimale qui facilite les débats et encourage l'égalité de participation entre les orateurs.
-
-###### Archives questions
-
-Quel terme désigne la structure utilisée dans le temple d'[[Apollon]] à [[Delphes]], réputée pour sa forme angulaire et datant du [[IVe siècle avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la salle où se réunissent les députés français pour discuter des lois à l'[[Assemblée Nationale]], inaugurée en 1832 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on l'espace architectural de forme semi-circulaire qui accueille les sessions parlementaires de l'[[Union européenne]] à [[Strasbourg]] ? <!-- cm003 remplacée 2026-11-23 -->

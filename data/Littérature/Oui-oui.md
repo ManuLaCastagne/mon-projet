@@ -45,11 +45,3 @@ Il vit dans le village de [[Toyland]] et se distingue par son chapeau bleu avec 
 Une information surprenante à son sujet est que, lors de sa première apparition dans "Noddy Goes to Toyland", il fut initialement accosté par un usurier de [[Toyland]], ce qui est peu courant dans les histoires pour enfants.
 
 En 1998, [[Oui-oui]] est entré dans le Livre Guinness des records comme la plus grande franchise littéraire pour enfants au monde, avec plus de 200 millions d'exemplaires vendus à cette date.
-
-###### Archives questions
-
-La série de livres [[Oui-oui]] a-t-elle été créée par l'auteure anglaise [[Enid Blyton]] en 1949 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Le personnage [[Oui-oui]] vit-il dans un monde imaginaire appelé [[Miniville]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Oui-oui]] conduit-il une voiture jaune et rouge avec un petit klaxon ? <!-- cm003 remplacée 2026-11-23 -->

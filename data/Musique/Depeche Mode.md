@@ -45,11 +45,3 @@ Ils sont souvent célébrés pour avoir popularisé le rock électronique à tra
 Un fait étonnant est que leur album "[[Violator]]", sorti en 1990, a atteint un succès mondial avec plus de 15 millions d'exemplaires vendus, établissant un record dans les charts pour un groupe du genre synthpop.  
 
 Bien que leur musique évoque souvent des thèmes sombres, [[Depeche Mode]] a su captiver des générations successives et reste une référence majeure dans le monde du rock et de la musique électronique.
-
-###### Archives questions
-
-En quelle année le groupe [[Depeche Mode]] a-t-il été intronisé au [[Rock and Roll Hall of Fame]] pour sa contribution à la musique? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de musique a sorti l'album intitulé [[Violator]] en 1990, qui a marqué un tournant majeur dans leur carrière avec des succès comme "Enjoy the Silence"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe, originaire de [[Basildon]] en [[Angleterre]], a été formé en 1980 et est reconnu pour avoir popularisé le genre new wave et électro-pop dans les années 1980 et 1990? <!-- cm003 remplacée 2026-11-23 -->

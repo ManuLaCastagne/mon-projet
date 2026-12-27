@@ -39,11 +39,3 @@ Mariée en 1671 à [[Philippe Ier d'Orléans]], frère du roi, elle était connu
 Un fait étonnant la concernant est sa collection de plus de 60 000 lettres, ce qui en fait l'une des correspondances les plus volumineuses de son temps, éclipsant même celle de [[Madame de Sévigné]]. 
 
 La [[Princesse Palatine]] est décédée le 8 décembre 1722 à l'âge de 70 ans au Château de [[Saint-Cloud]], laissant derrière elle une source inestimable pour les historiens de l'époque.
-
-###### Archives questions
-
-Quel membre de la cour française, célèbre pour sa correspondance épistolaire, était une grande amie de [[Madame de Sévigné]] au XVIIᵉ siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle personnalité historique, ayant marié [[Philippe Ier, duc d'Orléans]], est connue pour ses lettres détaillant la vie à la cour de [[Louis XIV]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre portait [[Elisabeth Charlotte de Bavière]] après son mariage en 1671, faisant d'elle un personnage influent de l'histoire française ? <!-- cm003 archivée 2026-11-23 -->

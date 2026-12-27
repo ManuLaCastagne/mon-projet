@@ -37,11 +37,3 @@ Le [[pater familias]] détenait un pouvoir quasi absolu, connu sous le nom de "p
 Fait étonnant, le [[pater familias]] était le seul propriétaire légal de tous les biens familiaux, et cette autorité pouvait se prolonger jusqu'à la mort de ce dernier, ce qui explique pourquoi certaines personnes n'ont hérité de leurs biens qu'à un âge avancé. 
 
 Ce système a connu son déclin à partir du [[IIIe siècle apr. J.-C.]], alors que l'influence de l'Empire et l'évolution des lois ont atténué son influence, facilitant la transition vers une structure familiale moins centralisée.
-
-###### Archives questions
-
-Quel est le terme utilisé dans la [[Rome antique]] pour désigner le chef de famille qui avait autorité légale et morale sur la maison, en place notamment à partir de [[753 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel titre portait celui qui possédait le pouvoir de vie et de mort sur les membres de sa famille sous la [[Rome républicaine]], un concept légal aboli tardivement à partir du [[IIIe siècle]] après [[Jésus]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Sous l'[[Empire romain]], quel était le statut juridique du père de famille qui avait la responsabilité d'assurer la continuité de la lignée familiale, une pratique qui s'est développée dès l'an [[1]] jusqu'au déclin de l'empire ? <!-- cm003 archivée 2026-11-23 -->

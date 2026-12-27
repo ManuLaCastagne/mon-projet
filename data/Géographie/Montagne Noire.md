@@ -48,11 +48,3 @@ Culminant à 1 210 mètres d'altitude avec le [[Pic de Nore]], la [[Montagne Noi
 Un fait étonnant à son sujet est qu'elle abrite le Gouffre Géant de [[Cabrespine]], l'une des plus grandes cavités naturelles au monde, pouvant contenir jusqu'à trois fois la [[Cathédrale Notre-Dame de Paris]] en volume.  
 
 En 1985, la [[Montagne Noire]] a été touchée par un important incendie de forêt qui a ravagé plus de 6 000 hectares, soulignant la vulnérabilité de cette région malgré son apparente robustesse.
-
-###### Archives questions
-
-Quel massif situé au sud du [[Massif central]], célèbre pour sa ressource minérale, était une source de charbon depuis le début du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne montagneuse s'étend le long de la frontière entre les régions [[Occitanie]] et [[Nouvelle-Aquitaine]], et culmine au [[Pic de Nore]] à 1 210 mètres ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel massif français, riche en légendes et en histoire médiévale, abrite l'[[Abbaye de Fontfroide]], construite au XIIe siècle ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

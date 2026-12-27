@@ -22,7 +22,6 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Cluedo](https://upload.wikimedia.org/wikipedia/commons/3/36/Cluedo_board.svg)
 
 ###### Questions
@@ -42,7 +41,3 @@ Ce jeu iconique a été édité pour la première fois par [[Waddingtons]] au Ro
 Un fait étonnant est que le nom original proposé par Pratt pour le jeu était "Murder!" avant d'être adapté en "Cluedo", un jeu de mots combinant "clue" (indice) et "ludo", qui signifie "je joue" en latin. 
 
 En 1996, ce jeu a inspiré une série télévisée appelée "Clue", prouvant sa capacité à s'étendre au-delà du plateau de jeu.
-
-###### Archives questions
-
-Quel jeu, aussi connu sous le nom de [[Clue]] en [[Amérique du Nord]], a été inventé par [[Anthony E. Pratt]] pendant la [[Seconde Guerre mondiale]] pour divertir les gens durant les blitz à [[Birmingham]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Cette pièce de lin d'environ 70 mètres de long et 50 centimètres de large con
 Un fait étonnant est que la tapisserie est inscrite depuis 2007 au registre "Mémoire du monde" de l'[[UNESCO]], soulignant son importance patrimoniale et culturelle. 
 
 Peu de gens savent que cette tapisserie, qui n’est pas réellement une tapisserie mais une broderie, comporte une scène humoristique où un personnage se fait accuser par sa fiancée lors d'un banquet, ce qui en fait à la fois une œuvre artistique et un témoignage social de l'époque.
-
-###### Archives questions
-
-Quelle œuvre emblématique de 70 mètres de long, exposée à [[Bayeux]], est souvent qualifiée de précurseur de la bande dessinée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre brodé datant de 1077 relate la conquête de l'Angleterre par [[Guillaume le Conquérant]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artefact du patrimoine mondial, représentant des scènes comme la [[Bataille de Hastings]], a été réalisé au XIe siècle ? <!-- cm003 archivée 2026-11-23 -->

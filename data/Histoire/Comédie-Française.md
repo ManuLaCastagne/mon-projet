@@ -41,11 +41,3 @@ Elle tire son origine de la fusion de deux troupes rivales : celle de l'Hôtel d
 Un fait étonnant est que la Comédie-Française a connu une fermeture forcée pendant la [[Révolution française]] en [[1793]], mais a rapidement rouvert sous le nom de "Théâtre de la République". 
 
 Parmi ses trésors, elle abrite la plus vaste collection de costumes de théâtre en Europe, comptant plus de 40 000 pièces, un détail souvent ignoré mais fascinant pour les passionnés d'histoire du théâtre.
-
-###### Archives questions
-
-Quel est le théâtre national fondé en [[1680]] par la fusion de l'hôtel de [[Bourgogne]] et du théâtre du [[Marais]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel établissement est devenu une institution d'État sous le règne de [[Napoléon III]] en [[1859]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'organisation qui, en [[1995]], a célébré le tricentenaire de la naissance de [[Molière]] avec une série de représentations spéciales ? <!-- cm003 archivée 2026-11-23 -->

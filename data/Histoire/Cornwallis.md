@@ -37,9 +37,3 @@ Un fait surprenant à son sujet est qu'après sa reddition en 1781 à [[Yorktown
 Il a activement participé à la réforme administrative et juridique de ce pays en introduisant le Code de Cornwallis, qui visait à établir des règles fiscales et judiciaires plus justes. 
 
 [[Cornwallis]] a également été nommé Lord lieutenant d'[[Irlande]] en 1798, et il a joué un rôle clé dans l'Acte d'Union de 1800, qui a unifié le Royaume de Grande-Bretagne et le Royaume d'Irlande.
-
-###### Archives questions
-
-Quel gouverneur de l'[[Inde]], représentant des [[Britanniques]], fut impliqué dans le célèbre traité de paix avec le [[Maharaja]] [[Ranjit Singh]] en [[1809]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel militaire fut nommé Commandant en Chef de l'[[Inde]] britannique après avoir servi comme aide de camp auprès du roi [[George III]] ? <!-- cm003 archivée 2026-11-23 -->

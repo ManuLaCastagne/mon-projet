@@ -42,7 +42,3 @@ Dans quel film les acteurs [[Omar Sy]] et [[François Cluzet]] ont-ils joué ens
 ###### Description
 
 Le film [[Intouchables]], réalisé par [[Éric Toledano]] et [[Olivier Nakache]], est sorti en 2011 et a connu un immense succès en France et à l'international. Il met en scène [[François Cluzet]] dans le rôle de [[Philippe]], un riche quadragénaire devenu tétraplégique après un accident, et [[Omar Sy]] dans le rôle de [[Driss]], son aide à domicile plein de vie et d'humour. Inspiré de l'histoire vraie de [[Philippe Pozzo di Borgo]] et de son assistant [[Abdel Sellou]], le film aborde avec sensibilité et humour des thématiques telles que l'amitié et les différences culturelles et sociales. Grâce à sa performance, [[Omar Sy]] a remporté le [[César du meilleur acteur]] en 2012, devenant le premier acteur noir à recevoir cette distinction.
-
-###### Archives questions
-
-Quel film devenu l'un des plus grands succès du cinéma français cumule plus de [[19 millions]] d'entrées en France depuis sa sortie en 2011 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ Quel film réalisé par [[André Hunebelle]] a donné naissance à une trilogie 
 ###### Description
 
 [[Fantômas]] est un personnage de fiction créé par les écrivains français [[Marcel Allain]] et [[Pierre Souvestre]], apparaissant pour la première fois dans un roman publié en 1911. Il a été porté à l'écran, notamment dans une célèbre série de films réalisée par [[André Hunebelle]] dans les années 1960, avec [[Jean Marais]] dans le rôle de [[Fantômas]] et [[Louis de Funès]] incarnant l'inspecteur [[Juve]]. Le premier film de cette série, intitulé "Fantômas", est sorti en 1964, suivi de "Fantômas se déchaîne" en 1965 et "Fantômas contre Scotland Yard" en 1967. Ces films ont contribué à la popularité du personnage en le transformant en un maître du crime aussi rusé qu'insaisissable, ce qui a marqué l'histoire du cinéma français.
-
-###### Archives questions
-
-Dans quel film de 1964 un personnage interprété par [[Jean Marais]] et [[Louis de Funès]] poursuit-il un criminel masqué pour la première fois sur grand écran ? <!-- cm003 remplacée 2026-11-23 -->

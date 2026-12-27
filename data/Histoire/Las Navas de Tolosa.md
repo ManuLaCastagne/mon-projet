@@ -43,7 +43,3 @@ Cette bataille a rassemblé des troupes sous le commandement des rois [[Alphonse
 Fait étonnant, l'un des aspects clés de leur victoire a été l'utilisation d'un passage secret à travers les montagnes, révélé par un berger local, un détail stratégique qui souligne l'importance des connaissances locales dans les batailles médiévales. 
 
 On estime que près de 200 000 hommes ont participé à cette bataille monumentale, un chiffre impressionnant pour l'époque, illustrant l'ampleur de l'engagement militaire lors de cet affrontement historique.
-
-###### Archives questions
-
-Quelle célèbre bataille a opposé les troupes de [[Alphonse VIII de Castille]], [[Sancho VII d'Aragon]] et [[Pierre II d'Aragon]] contre les forces du califat almohade ? <!-- cm003 remplacée 2026-11-23 -->

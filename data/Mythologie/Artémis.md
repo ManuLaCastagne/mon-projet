@@ -39,11 +39,3 @@ Fille de [[Zeus]] et de [[Léto]], et sœur jumelle d'[[Apollon]] dont on voit l
 Fait étonnant : selon certaines légendes, [[Artémis]] a demandé à [[Zeus]] la permission de rester une enfant éternellement, ce qui fait d'elle une éternelle jeune fille et l'une des rares déesses à ne jamais se marier. 
 
 Son culte était particulièrement florissant à [[Éphèse]], où le temple d'Artémis, achevé vers 550 avant J.-C., fut considéré comme l'une des Sept Merveilles du monde antique.
-
-###### Archives questions
-
-Quelle déesse grecque ayant changé le Crétois Siproites en femme car il m'avait vue me baignant est entourée de 60 océanides et de 20 nymphes vierges, châtiant ceux qui m'ont offensée, tel Agamemnon qui doit sacrifier sa fille ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la [[mythologie grecque]] est souvent représenté avec un arc et des flèches et est connu pour être la sœur jumelle d'[[Apollon]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle divinité fut honorée par le peuple grec lors des [[Brauronia]], des fêtes qui incluaient des rituels de transition pour les jeunes filles ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Quelle comédie fut la première pièce de [[Molière]] à connaître les honneu
 Fait étonnant, le succès de la pièce fut tel qu'elle permit à Molière de gagner la faveur du jeune [[Louis XIV]], jouant un rôle clé dans l'obtention de ses futurs privilèges théâtraux à la cour.
 
 De plus, initialement, le texte ne fut pas publié sous format imprimé avant 1660, marquant une époque où le théâtre était souvent privilégié pour la scène plutôt que la lecture.
-
-###### Archives questions
-
-Quel texte littéraire a introduit pour la première fois le terme "précieuses" pour désigner des femmes adoptant des manières excessivement raffinées et a été écrit par [[Molière]] au XVIIe siècle? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pièce de théâtre en un acte de [[Molière]], publiée pour la première fois en 1659, critique les manières et le langage affectés de certaines femmes de la bourgeoisie parisienne? <!-- cm003 archivée 2026-11-23 -->
-
-Quel œuvre de [[Molière]], célèbre dramaturge français du XVIIe siècle, a été représentée pour la première fois au Théâtre du Petit-Bourbon en novembre 1659? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

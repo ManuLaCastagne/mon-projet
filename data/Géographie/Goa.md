@@ -51,9 +51,3 @@ Ancienne colonie portugaise, [[Goa]] a été annexée par l'[[Inde]] en 1961, ce
 Un fait étonnant est que [[Goa]] abrite l'une des plus anciennes églises d'Asie, la [[Basilique du Bom Jésus]], construite en 1605, qui est aussi un site du patrimoine mondial de l'[[UNESCO]]. 
 
 De plus, [[Goa]] est célèbre pour son festival du carnaval, une tradition locale héritée de l'ère coloniale, qui est unique en Inde et attire des foules du monde entier chaque année.
-
-###### Archives questions
-
-Quel État indien, incorporé en 1987, est particulièrement connu pour ses fêtes et son influence culturelle portugaise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire sur la côte ouest indienne, ayant accueilli le Festival international du film d'Inde depuis 2004, attire chaque année de nombreux touristes pour ses festivals et son patrimoine unique ? <!-- cm003 remplacée 2026-11-23 -->

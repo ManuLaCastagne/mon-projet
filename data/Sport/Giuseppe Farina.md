@@ -49,7 +49,3 @@ Un fait étonnant à son sujet est qu'il a remporté ce titre historique alors q
 Farina a non seulement ouvert la voie en établissant ce record, mais il a aussi contribué à populariser le sport automobile à travers le monde grâce à ses prouesses et son style de conduite unique. 
 
 Sa victoire en championnat a eu un impact durable sur la course automobile, posant les bases de la "Formule 1" moderne.
-
-###### Archives questions
-
-Quel est le nom du pilote italien qui a triomphé lors du [[Grand Prix de Silverstone]] le 13 mai [[1950]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,11 +46,3 @@ Elle abrite des îles riches en histoire, notamment l'[[île de Délos]], qui es
 Un fait étonnant concernant cette mer est qu'en 1900, des pêcheurs d'éponges ont découvert le mécanisme d'[[Anticythère]], un ancien dispositif d'astronomie, sur l'épave d'un navire au large des côtes de l'île d'[[Anticythère]], et ce mécanisme est souvent décrit comme l'un des premiers "ordinateurs" analogiques du monde.  
 
 De plus, le record de la plus profonde plongée sous-marine sans assistance en mer Égée fut réalisé en 2007 par l'[[apnéiste]] français [[Guillaume Néry]], atteignant une profondeur impressionnante de 113 mètres, ce qui en fait l'un des exploits remarquables de l'histoire de la plongée en apnée.
-
-###### Archives questions
-
-Quel est le nom de la mer qui sépare la [[Grèce]] de la [[Turquie]] et est connue pour être le berceau de plusieurs civilisations antiques, notamment la civilisation minoenne et mycénienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer est associée à la légende de [[Thésée]] et du [[Minotaure]], et a été nommée d'après le roi [[Égée]] d'[[Athènes]] qui, selon la mythologie, s'est noyé dans ses eaux en pensant que son fils était mort ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer, durant l'année 2020, a été le sujet de tensions géopolitiques entre la [[Grèce]] et la [[Turquie]] en raison de la recherche d'hydrocarbures et des questions de souveraineté maritime ? <!-- cm003 archivée 2026-11-23 -->

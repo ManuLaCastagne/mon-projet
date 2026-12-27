@@ -38,9 +38,3 @@ Il vit principalement dans les savanes de l'[[Afrique]] orientale et australe, n
 Chaque année, environ 1,5 million de gnous participent à l’une des plus impressionnantes migrations animales au monde, parcourant les plaines du Serengeti sur plus de 800 kilomètres pour trouver de nouveaux pâturages et de l'eau. 
 
 Un fait notable est la rapidité des petits gnous : quelques minutes seulement après leur naissance, les veaux sont capables de se lever et de marcher, un phénomène observé lors des premières études scientifiques en [[1976]], ce qui leur permet d'échapper rapidement à leurs prédateurs.
-
-###### Archives questions
-
-Quel animal est notamment célèbre pour sa rapidité lors de ses migrations annuelles, atteignant jusqu'à 80 km/h ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a inspiré le nom du personnage d'un film d'animation de [[Disney]] sorti en [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->

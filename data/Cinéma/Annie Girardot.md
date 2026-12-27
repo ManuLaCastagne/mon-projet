@@ -40,9 +40,3 @@ Quelle actrice française a remporté le [[César de la meilleure actrice]] en 1
 ###### Description
 
 [[Annie Girardot]], actrice incontournable du cinéma français, a marqué de son talent plusieurs décennies d'une carrière prolifique. Elle s'est fait connaître grâce à son rôle bouleversant dans le film [[Rocco et ses frères]] de [[Luchino Visconti]] sorti en 1960, qui lui a valu une reconnaissance internationale. En 1977, son interprétation dans [[Docteur Françoise Gailland]] lui a permis de remporter le prestigieux César de la meilleure actrice, consolidant ainsi sa place dans le paysage cinématographique français. Annie Girardot a également été honorée avec un César d'honneur en 1996 pour célébrer l'ensemble de sa carrière impressionnante et sa contribution significative au cinéma.
-
-###### Archives questions
-
-Quelle figure emblématique du cinéma a remporté le [[César de la meilleure actrice dans un second rôle]] à trois reprises, la première fois en 1996 pour [[Les Misérables]], en 2002 pour [[La Pianiste]], et en 2006 pour [[Cache (Caché)]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle actrice a livré un émouvant discours en recevant un [[César d'honneur]] en 1996, marquant un retour triomphal après plusieurs années de traversée du désert ? <!-- cm003 archivée 2026-11-23 -->

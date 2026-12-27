@@ -51,9 +51,3 @@ Il a eu une relation passionnée et destructrice avec [[Arthur Rimbaud]], un aut
 Un fait étonnant à son sujet est qu'il a été incarcéré en 1873 à la prison de Mons, en Belgique, pour avoir blessé Rimbaud lors d'une dispute, un événement qui a façonné à la fois sa vie personnelle et son œuvre littéraire. 
 
 Paul Verlaine, malgré son parcours chaotique, a été élu <<Prince des poètes>> en 1894, un titre accordé par ses pairs pour honorer sa contribution exceptionnelle à la littérature française.
-
-###### Archives questions
-
-Quel poète, né en 1844, est connu pour avoir failli être assassiné par [[Arthur Rimbaud]] lors d'une dispute en 1873 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a été emprisonné en 1873 après avoir blessé son amant avec une arme à feu ? <!-- cm003 remplacée 2026-11-23 -->

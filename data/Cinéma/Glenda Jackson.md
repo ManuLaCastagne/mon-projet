@@ -42,9 +42,3 @@ Quelle actrice doublement oscarisée a siégé à la [[Chambre des communes]] de
 ###### Description
 
 [[Glenda Jackson]], actrice britannique renommée, a marqué l'histoire du cinéma par ses performances intenses et nuancées. Elle a remporté son premier Oscar de la meilleure actrice en 1970 pour son rôle dans "[[Women in Love]]", un film réalisé par [[Ken Russell]]. En 1973, elle a reçu son second Oscar pour son interprétation dans "[[A Touch of Class]]", consolidant sa réputation d'actrice de premier plan à [[Hollywood]]. En dehors de sa carrière cinématographique, [[Glenda Jackson]] a également eu une carrière politique notable, siégeant comme députée travailliste au [[Parlement du Royaume-Uni]] de 1992 à 2015.
-
-###### Archives questions
-
-Qui a joué le rôle principal dans le film [[Un dimanche comme les autres]], pour lequel elle a remporté un [[Oscar de la meilleure actrice]] en 1974 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle célèbre actrice est devenue membre du [[Parlement britannique]] pendant la période de 1992 à 2010 tout en ayant une carrière oscarisée ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -49,7 +49,3 @@ Bien que principalement reconnu pour ses succès en tant qu'entraîneur, il a eu
 Un fait étonnant sur [[Mauricio Pochettino]] est qu'il a débuté sa carrière d'entraîneur à [[Espanyol]] en 2009, où il a remarquablement sauvé l'équipe de la relégation lors de sa première saison, un exploit qui a été salué pour son caractère stratégique et sa gestion habile de l'équipe. 
 
 En 2021, il est retourné au [[Paris Saint-Germain]] en tant qu'entraîneur principal, ravivant ses liens avec un club où il avait déjà laissé une empreinte significative en tant que joueur.
-
-###### Archives questions
-
-Quel ancien défenseur central argentin a joué pour le [[Paris Saint-Germain]] avant de devenir leur entraîneur principal en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

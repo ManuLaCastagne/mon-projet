@@ -49,7 +49,3 @@ Cette cité médiévale, qui abrite la plus ancienne université du monde fondé
 Un fait étonnant sur [[Bologne]] est qu'elle possède la tour [[Asinelli]], construite au XIIe siècle, qui est légèrement plus inclinée que la célèbre [[tour de Pise]], offrant aux touristes un panorama exceptionnel sur la ville à plus de 97 mètres de hauteur. 
 
 En plus d'être un centre économique et artistique, [[Bologne]] est affectueusement surnommée "la rouge" en raison de la couleur de ses toits et de ses bâtiments en brique cuite.
-
-###### Archives questions
-
-Dans quelle ville italienne la célèbre [[sauce bolognaise]], appelée localement "ragù", a-t-elle été inventée ? <!-- cm003 archivée 2026-11-23 -->

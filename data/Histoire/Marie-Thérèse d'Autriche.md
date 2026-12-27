@@ -43,11 +43,3 @@ Durant son règne, elle supervise la réforme de l'armée, du système éducatif
 Elle épouse [[François-Étienne de Lorraine]] en 1736, avec qui elle aura seize enfants, dont [[Marie-Antoinette]], future reine de France.
 
 Un fait étonnant à noter est qu'elle détient le record d'être la mère de la plus célèbre famille royale européenne, ayant vu naître une lignée qui occupera de multiples trônes à travers le continent, ce qui est souvent souligné dans les livres d'histoire sur la dynastie des [[Habsbourg]].
-
-###### Archives questions
-
-En 1762, quelle impératrice d'Autriche, mère de Marie-Antoinette, invite le jeune Mozart à se produire dans son palais ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle souveraine du XVIIIe siècle, régnant de 1740 à 1780, est liée à [[Vienne]] et au dévelopement de la musique classique dans cette ville, notamment sous l'égide de [[Wolfgang Amadeus Mozart]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle impératrice, née en 1717, a été l'épouse de l'empereur [[François Iᵉʳ de Lorraine]], et a par la suite influencé des compositions de [[Joseph Haydn]] ? <!-- cm003 remplacée 2026-11-23 -->

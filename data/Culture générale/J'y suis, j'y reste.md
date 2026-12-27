@@ -38,9 +38,3 @@ Cette comédie boulevardière a rencontré un succès retentissant, notamment gr
 Un fait étonnant est que cette pièce détient le record de la plus longue représentation ininterrompue au [[Théâtre Saint-Georges]] à [[Paris]], ayant été jouée sans interruption pendant deux temporadas totalt sur plusieurs décennies.
 
 Enfin, un élément intéressant à noter est que cette œuvre a permis à [[Louis de Funès]] de briller dans l'un de ses premiers rôles au théâtre, avant qu'il ne devienne une star du cinéma.
-
-###### Archives questions
-
-Quel mot célèbre, prononcé par le général [[Pierre Bosquet]], résume la détermination française lors du siège de [[Sébastopol]] en [[1854]] pendant la [[Guerre de Crimée]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le mot historique prononcé par le maréchal [[Pierre Clauzel]] en [[1830]] lors de la [[prise d'Alger]] pour indiquer la pérennité de la présence française ? <!-- cm003 archivée 2026-11-23 -->

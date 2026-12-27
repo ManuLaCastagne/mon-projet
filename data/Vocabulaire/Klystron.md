@@ -35,7 +35,3 @@ Cet appareil est essentiel dans le domaine des micro-ondes et est souvent utilis
 À l'origine, le klystron a été développé pour répondre aux besoins de l'armée américaine, particulièrement durant la [[Seconde Guerre mondiale]], où il a joué un rôle crucial dans l'efficacité des systèmes de radar.
 
 Aujourd'hui, les klystrons sont encore largement employés dans les accélérateurs de particules, notamment au [[CERN]], pour explorer les mystères de la physique fondamentale.
-
-###### Archives questions
-
-Quel dispositif électronique utilise l'effet de [[résonance]] pour amplifier les micro-ondes et fut une innovation majeure durant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->

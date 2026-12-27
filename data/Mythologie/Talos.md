@@ -38,7 +38,3 @@ Selon la légende, il a été créé par [[Héphaïstos]], le dieu de la métall
 Fait étonnant, [[Talos]] aurait été vaincu par [[Médée]] en 1400 avant notre ère environ, grâce à un subterfuge qui exploitait son unique point faible : un mince tuyau ou clou situé à sa cheville, par lequel coulait l'ichor, un fluide vital semblable au sang. 
 
 C'est dans l'œuvre de [[Pausanias]], un géographe grec du IIe siècle après J.-C., que l'on trouve une des descriptions les plus détaillées de lui, bien que l'on en fasse mention dès le début du VIIIe siècle av. J.-C. par des écrivains tels que [[Hésiode]].
-
-###### Archives questions
-
-Quel gardien de l'île de [[Crète]], dont le nom signifie "soleil" en [[grec ancien]], est associé à l'histoire de [[Jason]] et des [[Argonautes]] lors de leur retour de la [[Toison d'Or]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -50,11 +50,3 @@ Avant de se tourner vers l'écriture, il a été condamné à la réclusion à p
 Un aspect étonnant et peu connu de [[Henri Charrière]] est qu'il détient, d'une certaine manière, un record à travers son livre, qui a été adapté en films en 1973 et 2017, atteignant un statut culte aux États-Unis et en France, et renforçant son mythe d'aventurier.
 
 Le livre de [[Charrière]] a non seulement fasciné les lecteurs, mais est resté un best-seller pendant plusieurs années, avec plus de 13 millions d'exemplaires vendus, et a contribué à populariser le genre du récit d'évasion.
-
-###### Archives questions
-
-Quel écrivain français, célèbre pour son livre autobiographique "Papillon", publié en 1969, a vécu une évasion spectaculaire de la prison du [[bagne de Cayenne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, né en 1906 à [[Saint-Étienne]], est connu pour avoir inspiré le film "Papillon" sorti en 1973 avec [[Steve McQueen]] dans le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage a prétendu avoir vécu l'un des plus longs procès en appel de l'histoire du [[Bagne]], aboutissant à son évasion définitive en 1945 ? <!-- cm003 remplacée 2026-11-23 -->

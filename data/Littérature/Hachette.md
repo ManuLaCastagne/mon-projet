@@ -27,7 +27,6 @@ culture_g_justification: "Maison d'édition française très connue, reliée à 
 revue_claude: 2026-12-20
 ---
 
-
 ![Image de Hachette](https://upload.wikimedia.org/wikipedia/commons/1/1d/Hachette_Livre.png)
 
 ###### Questions
@@ -44,7 +43,3 @@ Elle a joué un rôle crucial dans la diffusion de la littérature en France, no
 Fait étonnant : en 1981, [[Hachette]] est entrée dans le [[Livre Guinness des records]] pour avoir produit le plus grand livre jamais publié, mesurant plus de six mètres carrés. 
 
 L'entreprise est également connue pour sa dynamique politique et commerciale, ayant acquis plusieurs autres maisons d'édition au fil des ans, contribuant ainsi à son statut de géant de l'édition en France.
-
-###### Archives questions
-
-Quel groupe d'édition, qui a absorbé la célèbre collection [[Bibliothèque Rose]] en 1856, est connu pour ses publications de classiques pour enfants, incluant les œuvres de la série [[Le Club des Cinq]] ? <!-- cm003 remplacée 2026-11-23 -->

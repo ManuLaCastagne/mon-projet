@@ -30,9 +30,3 @@ Le terme "Figuline" désigne une céramique décorative souvent utilisée pour l
 Ce type de céramique a été particulièrement prisé au [[XIXe siècle]], notamment en [[Italie]] et en [[France]], où on l'associait à l'art néoclassique et aux tendances ornementales de l'époque. 
 
 Aujourd'hui, ces œuvres peuvent être admirées dans des institutions telles que le [[Musée des arts décoratifs de Paris]], où elles témoignent de l'évolution des goûts et des techniques artistiques dans l'histoire de la décoration.
-
-###### Archives questions
-
-Quel est le nom de l'artisanat qui consiste en la fabrication de petits objets en terre cuite souvent utilisés comme éléments architecturaux décoratifs, courants à l'époque de la [[Renaissance]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le terme désignant une poterie fine et élégante, généralement peinte ou émaillée, dont l'art remonte à l'[[Antiquité]] et qui est couramment retrouvée lors de fouilles archéologiques de sites romains ? <!-- cm003 archivée 2026-11-23 -->

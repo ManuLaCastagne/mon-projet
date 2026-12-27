@@ -39,11 +39,3 @@ Il consiste à sauter d'une grande hauteur avec une précision extrême, souvent
 Un record impressionnant a été établi en 2011 par [[Samantha Holbrook]], qui a sauté d'une hauteur de 45 mètres à [[Los Angeles]], repoussant les limites de cette discipline. 
 
 Fait peu connu, le premier championnat officiel de [[Californie]] a eu lieu en 2003 et a vu la participation exclusive de compétiteurs américains.
-
-###### Archives questions
-
-Quelle technique de saut a été popularisée dans les années [[1970]] dans le cadre du [[surfcasting]] en [[Géographie/Californie]] en raison de sa capacité à propulser des leurres et des appâts à de très grandes distances ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le terme utilisé pour décrire une méthode de casting spécifique qui a vu le jour lors des compétitions internationales de [[lancer de poids]] en [[1984]] et qui est largement associée aux côtes de l'[[Océan Pacifique]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle méthode de lancer est devenue célèbre après que les pêcheurs de la [[côte ouest]] des [[États-Unis]] ont commencé à l'utiliser pour atteindre des proies au-delà des vagues près de [[Los Angeles]] dans les [[années 1990]] ? <!-- cm003 archivée 2026-11-23 -->

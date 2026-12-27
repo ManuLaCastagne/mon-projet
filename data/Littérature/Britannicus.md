@@ -49,14 +49,6 @@ La pièce compte 1 768 alexandrins. Pour la première fois, Racine prend son suj
 
 La tragédie est publiée en 1670 chez Claude Barbin, avec une épître dédicatoire au duc de Chevreuse, gendre de [[Jean-Baptiste Colbert|Colbert]].
 
-###### Archives questions
-
-Dans quelle tragédie écrite par [[Jean Racine]] en 1669 retrouve-t-on le personnage historique de [[Britannicus]], fils de l'empereur romain [[Claude (empereur)]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel personnage, fils de [[Claude (empereur)]] et antagoniste de [[Néron]], joue un rôle central dans une pièce de [[Jean Racine]], tirée d'un épisode de l'histoire de [[Rome]] et publiée en 1669 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quelle œuvre de 1669, l'auteur dramatique [[Jean Racine]] met-il en scène les rivalités politiques à l'époque de l'empereur [[Néron]], avec [[Britannicus]] comme figure tragique ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Le personnage éponyme, [[Britannicus]], est le fils de [[Claude (empereur)]], empereur romain, et son héritière [[Messaline]], et il devient l'un des principaux rivaux de [[Néron]], qui cherche à consolider son pouvoir après avoir succédé à [[Claude (empereur)]] en 54 après J.-C. <!-- cm034 corrigée 2026-11-25 -->

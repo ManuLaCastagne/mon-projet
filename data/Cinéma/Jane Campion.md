@@ -50,11 +50,3 @@ Quelle réalisatrice, oscarisée pour le scénario de [[La Leçon de piano]], es
 En 2009, elle a également suscité l'intérêt avec son film "Bright Star", une biographie romantique sur le poète [[John Keats]]. 
 
 Jane Campion continue d'influencer le cinéma contemporain avec sa série télévisée "[[Top of the Lake]]", lancée en 2013, acclamée pour sa profondeur narrative et son esthétique visuelle.
-
-###### Archives questions
-
-En quelle année la réalisatrice [[Jane Campion]] est-elle devenue la première femme à remporter la [[Palme d'Or]] au Festival de Cannes pour le film "[[La Leçon de piano]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a permis à [[Jane Campion]] d'être la première femme à être nommée deux fois pour l'[[Oscar de la meilleure réalisatrice]] dans l'histoire du cinéma, avec des nominations en 1993 et 2022 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste, connu pour son travail sensible et introspectif, a remporté un Oscar en 2022 pour le film "[[The Power of the Dog]]", devenant ainsi la deuxième femme à décrocher cet honneur pour la réalisation? <!-- cm003 remplacée 2026-11-23 -->

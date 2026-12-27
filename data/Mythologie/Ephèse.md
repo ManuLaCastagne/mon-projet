@@ -39,11 +39,3 @@ En tant que centre religieux et commercial, elle était un point de convergence 
 Un fait étonnant est que la bibliothèque de [[Celsus]], édifiée en 110 apr. J.-C., abritait plus de 12 000 rouleaux, faisant d'elle l'une des plus grandes bibliothèques de l'Antiquité après celles d'[[Alexandrie]] et de [[Pergame]]. 
 
 Aujourd'hui, [[Éphèse]] est un site archéologique majeur où des fouilles continues révèlent des aspects fascinants de la vie dans cette cité influente de l'Empire romain.
-
-###### Archives questions
-
-Quel était le site de l'une des [[Sept Merveilles du monde antique]], le [[Temple d'Artémis]], situé dans la ville d'[[Ephèse]] en [[Turquie]] actuelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, célèbre pour son rôle dans la mythologie, était considérée comme le centre du culte de la déesse [[Artémis]] en [[Anatolie]] durant le premier millénaire avant notre ère ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel site, fondé au Xe siècle av. J.-C., est associé à la déesse [[Artémis]] et reçoit de nombreux pèlerins pour honorer cette divinité avec un grand festival célébré chaque année à cette époque ? <!-- cm003 remplacée 2026-11-23 -->

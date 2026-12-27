@@ -41,11 +41,3 @@ Un fait étonnant est que la varappe a été incluse pour la première fois comm
 Parmi les figures marquantes, le grimpeur légendaire [[Patrick Edlinger]] a popularisé cette discipline dans les années [[1980]] grâce à ses ascensions spectaculaires en solo, sans aucune corde ou équipement de sécurité. 
 
 En [[2017]], la Française [[Anouck Jaubert]] a décroché le record du monde féminin de dynamique en vitesse lors d'une compétition internationale, une performance peu connue mais qui illustre parfaitement l'intégration de la technologie et de l'innovation dans les pratiques sportives modernes.
-
-###### Archives questions
-
-Quel sport alpin est en fait un mot issu d'un mélange des mots "[[varer]]" et "[[escalader]]", inventé dans les [[années 1930]] environ ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel type d'activité sportive, consistant à grimper des parois rocheuses, la [[FFME]] a-t-elle consacré une fédération en [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport, souvent pratiqué en extérieur sur des sites naturels, a connu des premières compétitions organisées officiellement dès [[1970]] dans l'hexagone ? <!-- cm003 archivée 2026-11-23 -->

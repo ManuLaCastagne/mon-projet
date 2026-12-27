@@ -42,9 +42,3 @@ L'histoire suit les aventures de [[Bilbo Bessac]], un Hobbit de la [[Comté]], q
 Un fait étonnant à propos de « Bilbo le Hobbit » est qu'il a été traduit en 64 langues, ce qui en fait l'une des œuvres de fiction les plus traduites au monde. 
 
 Le roman se distingue également par son origine, car Tolkien l'aurait initialement écrit pour amuser ses enfants, avant de devenir un pilier de la littérature fantastique.
-
-###### Archives questions
-
-Quel ouvrage publié en 1937 par [[J.R.R. Tolkien]] introduit les lecteurs dans l'univers de la [[Terre du Milieu]] et suit les aventures d'un personnage nommé [[Bilbo]]? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel livre les lecteurs découvrent-ils un personnage appelé [[Bilbo Sacquet]], qui participe à une quête pour récupérer un trésor gardé par le dragon [[Smaug]]? <!-- cm003 remplacée 2026-11-23 -->

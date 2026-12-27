@@ -43,7 +43,3 @@ Avant de devenir présidente, elle a occupé le poste de ministre de l'Énergie 
 Un fait étonnant et peu connu est qu'elle a marqué l'histoire en étant la première présidente brésilienne à être destituée par une procédure de destitution, appelée "impeachment", en 2016, bien que de nombreux partisans jugent cette destitution controversée.
 
 Durant son mandat, elle a continué des politiques sociales progressistes, mais a également dû faire face à une grave crise économique qui a conduit à une forte baisse de popularité.
-
-###### Archives questions
-
-Quelle [[première femme]] présidente brésilienne a été destituée en [[2016]] après un procès en destitution controversé concernant des manipulations budgétaires, alors qu'elle avait succédé à [[Lula]] en 2011 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

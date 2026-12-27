@@ -35,11 +35,3 @@ Quel personnage de Disney, créé en 1928, utilise ses sous-vêtements comme par
 ###### Description
 
 [[Minnie Mouse]] a été créée par [[Ub Iwerks]] et [[Walt Disney]] et est apparue pour la première fois en 1928 dans le dessin animé "Steamboat Willie". Elle est souvent vue aux côtés de [[Mickey Mouse]], son partenaire emblématique et l'une des figures les plus reconnaissables au monde. En 1986, [[Minnie Mouse]] a reçu son étoile sur le [[Hollywood Walk of Fame]], consolidant son statut de légende dans l'industrie du divertissement. Depuis des décennies, elle influence la mode, inspirant des créateurs à travers le monde avec ses tenues iconiques, notamment sa robe à pois et son nœud distinctif.
-
-###### Archives questions
-
-Quel personnage crée en 2018 par [[Disney]] dans la série d'animation propose des aventures intrigantes liées au monde du cinéma? <!-- cm003 archivée 2026-11-23 -->
-
-Quel jeu interactif diffusé sur [[France 3]], qui combine des défis visuels et des éléments cinématographiques, porte un nom similaire à [[Mickey Mouse]] et son univers? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel court-métrage de [[Disney]] lancé en 2021 retrouve-t-on un personnage féminin explorant le monde de l'industrie cinématographique? <!-- cm003 remplacée 2026-11-23 -->

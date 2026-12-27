@@ -30,7 +30,6 @@ culture_g_justification: "Footballeur français très connu, régulièrement ass
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Franck Ribéry](https://upload.wikimedia.org/wikipedia/commons/b/bc/Franck_Ribery_2019_%28cropped%29.jpg)
 
 ###### Questions
@@ -47,9 +46,3 @@ Il est reconnu pour son incroyable carrière au [[Bayern Munich]], où il a remp
 Un fait étonnant est que [[Franck Ribéry]] parle couramment l'allemand après s'être immergé dans la culture locale, preuve de son adaptation hors du commun. 
 
 En 2013, il a terminé troisième du prestigieux Ballon d'Or, derrière [[Cristiano Ronaldo]] et [[Lionel Messi]], solidifiant ainsi sa place parmi les meilleurs joueurs de sa génération.
-
-###### Archives questions
-
-Quel ancien ailier du [[FC Bayern Munich]] a remporté la [[Bundesliga]] huit fois entre [[2007]] et [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel footballeur a été impliqué dans l'affaire médiatique connue sous le nom de [[l'affaire Zahia]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->

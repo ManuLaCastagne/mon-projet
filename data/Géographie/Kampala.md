@@ -46,9 +46,3 @@ Quelle ville abrite l'[[université Makerere]], fondée en 1922, son plus ancien
 ###### Description
 
 [[Kampala]], la capitale de l'[[Ouganda]], est située sur les rives du [[lac Victoria]], le plus grand lac d'Afrique. La ville a été fondée en 1885 sous le règne du roi [[Mutesa I]], et est aujourd'hui le cœur politique, culturel et économique du pays. En 1962, lors de l'indépendance de l'Ouganda, Kampala est devenue la capitale du nouvel État souverain. La région est connue pour ses sept collines, avec la colline de [[Nakasero]] étant le centre commercial moderne, tandis que celle de [[Kibuli]] est célèbre pour sa mosquée royale.
-
-###### Archives questions
-
-Quelle ville d'[[Afrique de l'Est]] renferme le [[Kasubi Tombs]], site du patrimoine mondial de l'[[UNESCO]] depuis l'an 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abrite l'[[Université Makerere]], fondée en 1922, l'une des plus anciennes et prestigieuses institutions d'enseignement supérieur d'[[Afrique]] ? <!-- cm003 remplacée 2026-11-23 -->

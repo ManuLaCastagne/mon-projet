@@ -55,11 +55,3 @@ En 2015, elle connaîtra un succès monumental en tant qu'artiste solo avec l'al
 Fait étonnant, [[Selena Gomez]] est devenue en 2016 la personne la plus suivie sur [[Instagram]], un record qui témoigne de son influence mondiale et de sa popularité phénoménale à cette époque.  
 
 Elle a également collaboré avec d'autres artistes de renom, comme [[Marshmello]] en 2017 pour le titre "Wolves", montrant une capacité à naviguer entre différents genres musicaux avec aisance.
-
-###### Archives questions
-
-Quelle actrice et chanteuse a débuté sa carrière musicale avec le groupe [[Selena Gomez & the Scene]] en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été le premier à atteindre 100 millions d'abonnés sur [[Instagram]] en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur célèbre a effectué sa première tournée mondiale en tant que tête d'affiche en 2016 avec le [[Revival Tour]] ? <!-- cm003 remplacée 2026-11-23 -->

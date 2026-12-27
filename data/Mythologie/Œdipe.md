@@ -41,11 +41,3 @@ Pour échapper à ce destin, ses parents le font abandonner à sa naissance, mai
 Un fait étonnant est qu’[[Œdipe]] est le héros de la célèbre pièce "Œdipe Roi" écrite par [[Sophocle]] en 429 avant J.-C., et il est également celui qui résout l’énigme du Sphinx pour sauver Thèbes, ce qui est considéré comme un exploit extraordinaire dans la mythologie. 
 
 Moins connu, l’histoire d’[[Œdipe]] a inspiré le concept du complexe d’Œdipe, des siècles plus tard, formulé par [[Sigmund Freud]] à la fin du XIXe siècle, reliant directement la mythologie antique à l’évolution de la psychologie moderne.
-
-###### Archives questions
-
-Qui est considéré comme un exemple classique du thème de la cécité métaphorique se transformant en cécité physique, après s'être crevé les yeux en découvrant la vérité sur son identité, selon la tragédie de [[Sophocle]] "[[Œdipe roi]]", écrite vers [[429 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage mythologique a résolu l'énigme du [[Sphinx]], sauvée la ville de [[Thèbes]], et ainsi succédé au roi défunt sans savoir que ce serait la source de sa perte ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage, sans le savoir, a accompli la prophétie de l'[[Oracle de Delphes]] en tuant son père [[Laïos]] et épousant sa mère [[Jocaste]], avant la construction légendaire de [[Rome]] en [[753 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

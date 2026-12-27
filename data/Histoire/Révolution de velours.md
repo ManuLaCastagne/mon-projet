@@ -37,7 +37,3 @@ La [[Révolution de velours]] désigne le mouvement pacifique qui a conduit à l
 Un fait étonnant souvent ignoré est que le terme "Révolution de velours" a été popularisé par des journalistes occidentaux, expliquant la douceur de cette transition en comparaison avec d'autres pays de l'Europe de l'Est à la même période.
 
 Le 29 décembre [[1989]], [[Václav Havel]], figure emblématique de l'opposition et dramaturge réputé, est élu président de la Tchécoslovaquie, un événement marquant puisqu'il était encore emprisonné pour activités dissidentes quelques mois auparavant.
-
-###### Archives questions
-
-Quel est le nom donné au mouvement pacifique qui a conduit à la séparation de la [[Tchécoslovaquie]] et l'indépendance de la [[République tchèque]] et de la [[Slovaquie]] en [[1993]] ? <!-- cm003 archivée 2026-11-23 -->

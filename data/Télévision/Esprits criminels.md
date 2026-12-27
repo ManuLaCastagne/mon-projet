@@ -47,11 +47,3 @@ La série suit une équipe de profileurs du [[FBI]], nommée l'Unité d'Analyse 
 Un fait étonnant est que [[Matthew Gray Gubler]], qui joue le rôle de [[Spencer Reid]], a réalisé plus de dix épisodes de la série, ce qui est rare pour un acteur principal. 
 
 En 2020, [[Esprits criminels]] s'est terminée après quinze saisons, faisant d'elle l'une des séries policières les plus longues de l'histoire de la télévision américaine.
-
-###### Archives questions
-
-Quel programme télévisé a été la source d'inspiration pour une réplique française intitulée "[[Esprits Criminels : Unité sans frontières]]" diffusée en [[2011]] sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée américaine célèbre, diffusée pour la première fois en [[2005]], se concentre sur une équipe fictive de profileurs du [[FBI]] qui résout des affaires criminelles complexes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série a vu l'un de ses personnages principaux, [[Jason Gideon]], quitter la série lors de la troisième saison, en [[2007]], impactant de nombreux fans ? <!-- cm003 remplacée 2026-11-23 -->

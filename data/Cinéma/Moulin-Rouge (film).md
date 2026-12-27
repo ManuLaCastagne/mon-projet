@@ -40,7 +40,3 @@ Pour la bande originale de quel film de 2001 [[Christina Aguilera]], Lil' Kim, M
 Ce film se déroule dans le Paris de la Belle Époque et met en vedette [[Nicole Kidman]] et [[Ewan McGregor]] dans les rôles principaux. 
 
 Il a également établi un record en remportant le [[MTV Movie Award]] du meilleur baiser en 2002, ancrant ainsi son statut de film culte.
-
-###### Archives questions
-
-Quel film de 2001 utilise [[Lady Marmalade]] comme BO ? <!-- cm003 remplacée 2026-11-23 -->

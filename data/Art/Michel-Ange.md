@@ -51,9 +51,3 @@ Il est célèbre pour avoir peint le plafond de la [[Chapelle Sixtine]] entre 15
 Un fait étonnant à son sujet est qu'il a sculpté la célèbre statue de [[David]] à partir d’un bloc de marbre déjà esquinté, que deux autres sculpteurs avaient refusé d’utiliser, achevant cette prouesse entre 1501 et 1504.
 
 Contrairement à la plupart de ses contemporains, [[Michel-Ange]] a vécu assez longtemps pour son époque, décédant en 1564 à l'âge de 88 ans, ce qui lui a permis de voir trois générations d'artistes succéder à son propre héritage.
-
-###### Archives questions
-
-À quel artiste doit-on la célèbre sculpture du [[David]], achevée en 1504, qui est considérée comme un chef-d'œuvre de la Renaissance ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste de la Renaissance a été appelé à Rome en 1546 pour concevoir la coupole de la [[Basilique Saint-Pierre]] ? <!-- cm003 remplacée 2026-11-23 -->

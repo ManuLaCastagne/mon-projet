@@ -45,11 +45,3 @@ Il est le fidèle domestique de [[Phileas Fogg]], connu pour sa débrouillardise
 Un fait étonnant concernant [[Passe-Partout]] est que son nom original en anglais est "Jean Passepartout", et il a été l'inspiration pour de nombreux personnages d'aventuriers dans d'autres œuvres littéraires, bien qu'il ne détiennent pas de pouvoirs surnaturels liés à un passe-partout comme son nom pourrait le suggérer. 
 
 [[Jules Verne]] a créé ce personnage pour symboliser la possibilité d'adaptation à toutes les situations, représentant ainsi l'idée que l'esprit humain est un véritable "passe-partout" face aux défis du monde, ce qui continue d'inspirer des générations de lecteurs.
-
-###### Archives questions
-
-Dans quel roman publié en 1873 par [[Jules Verne]], le personnage de [[Passe-Partout]] accompagne [[Phileas Fogg]] dans un pari autour du monde en [[80 jours]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel valet de chambre nommé [[Passe-Partout]] travaille pour le personnage principal dans l'œuvre de [[Jules Verne]] où un voyage extraordinaire est effectué pour gagner un pari ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel récit de [[Jules Verne]], un personnage secondaire nommé [[Passe-Partout]] est impliqué dans une aventure qui commence au [[Reform Club]] de [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->

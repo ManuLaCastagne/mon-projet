@@ -44,11 +44,3 @@ Commandé par le Baron de Saint-Julien, l'œuvre est célèbre pour son mélange
 Un fait étonnant est que lors de la création, le commanditaire souhaitait au départ un autre artiste, [[Gabriel François Doyen]], qui refusa la commande car elle ne correspondait pas à ses standards moraux. 
 
 Cette peinture de [[Fragonard]] est parfois mentionnée comme l'une de ses plus joyeuses et espiègles représentations, capturant l'esprit frivole et élégant de son époque dans l'une de ses œuvres les plus connues.
-
-###### Archives questions
-
-Quel tableau rococo, commandé initialement par le baron de [[Saint-Julien]], est devenu célèbre pour son interprétation de l'amour libertin du XVIIIe siècle et s'intitule "La Balançoire" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Jean-Honoré Fragonard]], créée en 1767, représente une femme sur une balançoire poussée par un homme et aperçue par un admirateur caché ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle peinture de [[Jean-Honoré Fragonard]] un admirateur caché guette-t-il sous une jupe, alors que les figures principales participent à un jeu innocent, symbole de l'hédonisme caché de la société française de [[l'Ancien Régime]] ? <!-- cm003 remplacée 2026-11-23 -->

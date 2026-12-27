@@ -48,11 +48,3 @@ Quel compositeur anglais écrit l'opéra « [[Didon et Énée]] », créé en 16
 Purcell a occupé le prestigieux poste d'organiste de l'[[Abbaye de Westminster]] dès 1679, à seulement 20 ans, ce qui témoigne de son talent exceptionnel dès son jeune âge. 
 
 Il est également connu pour avoir été influencé par la musique française de [[Jean-Baptiste Lully]] et pour avoir enrichi la musique anglaise avec des éléments de la tradition musicale italienne de l'époque.
-
-###### Archives questions
-
-Quel compositeur britannique, né en 1659, est considéré comme l'un des plus grands musiciens baroques et a influencé des générations de musiciens avec son utilisation innovante de l'harmonie et du contrepoint ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel musicien a composé l'[[Ode pour l'anniversaire de la reine Mary]], célébré pour ses contributions exceptionnelles à la musique d'Angleterre, en 1694 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a écrit l'opéra [[Didon et Énée]], créé en 1689, qui est largement reconnu comme un pilier du répertoire opératique [[baroque]] ? <!-- cm003 remplacée 2026-11-23 -->

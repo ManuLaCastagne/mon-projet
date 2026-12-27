@@ -42,7 +42,3 @@ Quel réalisateur a collaboré avec le scénariste [[Paul Laverty]] pour créer 
 ###### Description
 
 [[Ken Loach]] est un réalisateur britannique renommé pour ses films socialement engagés et son approche réaliste du cinéma. Né en 1936, il a acquis une reconnaissance internationale avec des œuvres comme "[[Cathy Come Home]]" en 1966, qui dépeint les défis rencontrés par une jeune famille face à la pauvreté et à la précarité du logement. Parmi ses films les plus célèbres, "[[Kes]]" de 1969 raconte l'histoire poignante d'un jeune garçon et son amitié avec un faucon. En 2006, il remporte la [[Palme d'or]] au [[Festival de Cannes]] avec "[[The Wind That Shakes the Barley]]", qui explore les tumultes de la guerre d'indépendance irlandaise.
-
-###### Archives questions
-
-Quel cinéaste britannique est reconnu pour son style de réalisation distinctif axé sur des questions sociales, et a débuté sa carrière dans les années 1960 avec des téléfilms comme « Cathy Come Home » ? <!-- cm003 archivée 2026-11-23 -->

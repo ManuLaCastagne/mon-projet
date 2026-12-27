@@ -17,7 +17,3 @@ culture_g_justification: "Acteur très connu du grand public, mais le sujet offr
 ###### Questions
 
 En 2013, dans le film "[[Jobs]]", quel acteur américain incarne l'inventeur visionnaire [[Steve Jobs]], cofondateur d'une célèbre société d'informatique?
-
-###### Archives questions
-
-Question : En 2013, dans le film "[[Jobs]]", quel acteur américain incarne l'inventeur visionnaire [[Steve Jobs]], cofondateur d'une célèbre société d'informatique? <!-- cm072 deplacer 2026-12-23 -->

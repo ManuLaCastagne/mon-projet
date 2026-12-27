@@ -32,11 +32,3 @@ Parmi les espèces les plus connues se trouve la [[mouette rieuse]], qui est fac
 En termes de longévité, il est notable que certaines espèces de mouettes peuvent vivre plus de 30 ans, un chiffre étonnant pour des oiseaux de cette taille. 
 
 En 1989, une [[mouette rieuse]] a été baguée au Royaume-Uni, et elle a établi un record d'âge en étant observée vivante et en bonne santé en 2012, soit 23 ans plus tard.
-
-###### Archives questions
-
-Quel oiseau marin est connu pour sa capacité à boire de l'eau salée grâce à une glande spéciale située au-dessus de son bec ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, souvent associé aux plages et aux ports, a été désigné comme l'un des premiers indicateurs du déclin de certaines populations d'oiseaux marins à cause du plastique dans les années [[1970]] ? <!-- score: 8 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel volatile est le sujet du roman "[[Jonathan Livingston Seagull]]" écrit par [[Richard Bach]] et publié initialement en [[1970]] ? <!-- cm003 archivée 2026-11-23 -->

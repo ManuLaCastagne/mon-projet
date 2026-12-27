@@ -36,7 +36,3 @@ Ces majestueux [[Oiseaux|oiseaux]] nocturnes se distinguent par leur plumage bru
 Un fait étonnant et peu connu est que le [[Hibou grand-duc]] détient le record de la plus large envergure parmi les hiboux, avec certaines sous-espèces atteignant jusqu'à 1,88 mètre d'envergure, ce qui peut surprendre par sa dimension imposante. 
 
 En 1758, [[Carl von Linné]] a officiellement décrit cette espèce dans son œuvre monumentale "Systema Naturae", posant ainsi les bases du système de nomenclature binomiale encore utilisé aujourd'hui.
-
-###### Archives questions
-
-Quel animal a été réintroduit avec succès dans les [[Vosges]] dans les années [[1980]] dans le cadre de projets de conservation après sa disparition régionale ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

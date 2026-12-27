@@ -48,7 +48,3 @@ Réputé pour sa capacité à mêler réalité et rêve dans ses films, l’œuv
 Peu de gens le savent, mais en 1993, il a reçu un [[Oscar]] d'honneur quelques mois avant son décès, devenant ainsi l'un des rares cinéastes à avoir remporté cinq [[Oscars]] au cours de sa carrière.
 
 Il a souvent collaboré avec la compositrice [[Nino Rota]], contribuant à créer des bandes sonores inoubliables qui enrichissent encore davantage ses récits visuels.
-
-###### Archives questions
-
-[[Quel cinéaste italien]], auteur de [[La Strada]] en 1954, a su créer un univers unique caractérisé par des éléments de féerie et de surréalisme? <!-- cm003 remplacée 2026-11-23 -->

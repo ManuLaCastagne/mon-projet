@@ -30,9 +30,3 @@ Quel est le nom scientifique de la famille d'[[Oiseaux|oiseaux]] comprenant le m
 Les Turdidés forment une vaste famille d'[[Oiseaux|oiseaux]] qui comprend des espèces bien connues telles que les merles et les grives. 
 
 Ce groupe est étroitement lié à l'ordre des Passériformes, qui est le plus diversifié et répandu dans le monde. [[Charles Darwin]], lors de son célèbre voyage sur le [[HMS Beagle]], a étudié plusieurs espèces de Turdidés dans les [[Îles Galápagos]], notant leur rôle dans la théorie de l'évolution. Ces oiseaux sont souvent célébrés dans la littérature et la musique, notamment dans le poème "Ode au Merle" de [[John Keats]], qui loue la beauté de leur chant mélodieux.
-
-###### Archives questions
-
-Quel est le nom scientifique de la famille d'oiseaux comprenant le [[merle noir]], la [[grive]] et le [[rouge-gorge]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on la famille d'oiseaux dont certains membres sont connus pour leur chant mélodieux et qui inclut des espèces vivant en [[Europe]] et en [[Amérique du Nord]]? <!-- cm003 archivée 2026-11-23 -->

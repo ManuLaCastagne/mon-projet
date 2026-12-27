@@ -47,9 +47,3 @@ Elle est devenue la première Française à remporter une médaille d'or en boxe
 Un fait étonnant sur [[Estelle Mossely]] est qu'elle a remporté un titre majeur, le [[Championnat du monde amateur]], juste trois mois après avoir donné naissance à son premier enfant en 2017, un exploit rare dans le monde sportif. 
 
 Mariée au boxeur [[Tony Yoka]], elle partage avec lui le titre de couple le plus titré de la boxe olympique française.
-
-###### Archives questions
-
-En quelle année [[Estelle Mossely]] a-t-elle remporté une médaille d'or en [[Poids lourds]] lors des [[Jeux olympiques]] de [[Rio]] ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel boxeur champion olympique en 2016 est également connu pour son mariage avec [[Tony Yoka]] ? <!-- cm003 remplacée 2026-11-23 -->

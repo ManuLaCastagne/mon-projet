@@ -49,7 +49,3 @@ Il met en lumière des personnages interprétés par des acteurs emblématiques 
 Ce film historique a également été nommé pour l’[[Oscar du meilleur film en langue étrangère]] en 2007, témoignant de son impact à l’international. 
 
 En France, [[Indigènes]] a contribué à rouvrir le débat sur la reconnaissance et le traitement des anciens combattants coloniaux après son succès critique et populaire.
-
-###### Archives questions
-
-Quel film, nominé pour l'[[Oscar du meilleur film en langue étrangère]] en 2007, retrace les exploits des soldats nord-africains, également connus sous le nom de [[Goumiers]], dans leur lutte pour la libération de la France ? <!-- cm003 remplacée 2026-11-23 -->

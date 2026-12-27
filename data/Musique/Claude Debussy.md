@@ -50,7 +50,3 @@ Sa célèbre œuvre "Prélude à l'après-midi d'un faune", composée en 1894, m
 Un fait étonnant à propos de [[Debussy]] est qu'il a été l'un des premiers compositeurs à intégrer des influences orientales dans sa musique occidentale, une innovation largement inspirée par l'Exposition Universelle de Paris en 1889 où il a découvert la musique javanaise.
 
 Il a remporté, en 1884, le prestigieux Prix de Rome, une distinction qui lui a permis de séjourner à la Villa Médicis en Italie.
-
-###### Archives questions
-
-Quel compositeur français a influencé le développement du [[jazz]] moderne en raison de ses harmonies innovantes et a produit l'œuvre majeure "La Mer" en [[Mutinerie de Potemkine]] ? <!-- cm003 remplacée 2026-11-23 -->

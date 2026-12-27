@@ -45,9 +45,3 @@ Il a fondé en 1953 la [[Merce Cunningham Dance Company]], qui est devenue l'un 
 Un fait étonnant à propos de [[Merce Cunningham]] est qu'il a été l'un des premiers chorégraphes à intégrer la technologie numérique et les ordinateurs dans la création de ses spectacles, notamment en utilisant le logiciel de conception de mouvement "LifeForms" dans les années 1980.
 
 Son travail a souvent été le produit de collaborations fructueuses avec des figures emblématiques comme [[John Cage]], qui était non seulement son partenaire professionnel mais aussi son compagnon de vie.
-
-###### Archives questions
-
-Quel créateur de la pièce révolutionnaire "[[Suite by Chance]]" en 1953 a utilisé des méthodes aléatoires inspirées du [[I Ching]] pour composer ses chorégraphies ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chorégraphe a introduit l'idée d'indépendance entre les mouvements de la danse et la musique, établissant une coopération avec le plasticien [[Robert Rauschenberg]] dès 1954 ? <!-- cm003 remplacée 2026-11-23 -->

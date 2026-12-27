@@ -40,11 +40,3 @@ Un fait étonnant à propos de cette course est qu'elle est souvent comparée au
 Le parcours traditionnel du Tour inclut souvent un départ ou une arrivée marquante dans la ville historique de [[Bobo-Dioulasso]], ce qui ajoute une touche culturelle à l'épreuve. 
 
 En outre, le Tour du Faso est l'une des rares courses où des équipes africaines concourent régulièrement avec des équipes européennes, mettant en lumière le talent cycliste du continent africain.
-
-###### Archives questions
-
-Quel événement sportif tenu au [[Burkina Faso]] depuis 1987 est connu pour être l'une des courses cyclistes les plus prestigieuses d'[[Afrique]] de l'Ouest ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle compétition cycliste africaine a vu son édition 2022 remportée par le Burkinabé [[Paul Daumont]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement a été temporairement suspendu en 2020 en raison de la pandémie mais a repris en 2021, continuant d'attirer des compétiteurs internationaux ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

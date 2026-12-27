@@ -46,7 +46,3 @@ Il a reçu le [[Prix Nobel de Physique]] en 1997 pour le développement de méth
 Un fait étonnant est qu'il a effectué sa thèse de doctorat sous la direction de [[Alfred Kastler]], également lauréat du Prix Nobel de Physique, soulignant ainsi une lignée prestigieuse dans la recherche scientifique. 
 
 Outre ses travaux novateurs, [[Claude Cohen-Tannoudji]] a aussi coécrit un livre de référence sur la mécanique quantique qui est utilisé par des étudiants et chercheurs du monde entier depuis sa publication.
-
-###### Archives questions
-
-Quel scientifique a contribué au développement des techniques de ralentissement des atomes de [[sodium]] au moyen de [[pièges de lumière]] et de refroidissement par [[laser]] ? <!-- cm003 archivée 2026-11-23 -->

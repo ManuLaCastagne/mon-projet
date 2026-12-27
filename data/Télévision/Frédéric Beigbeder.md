@@ -43,11 +43,3 @@ Quel écrivain intervient comme chroniqueur dans « [[Le Grand Journal]] » de [
 ###### Description
 
 [[Frédéric Beigbeder]] est un écrivain et critique littéraire français qui a également investi le monde de la télévision. En 2005, il a créé et animé "Le Cercle", une émission de critique cinématographique sur [[Canal+]], qui a su séduire un public passionné de cinéma. Fait étonnant, en tant qu'animateur télé, [[Frédéric Beigbeder]] a détenu le record du plus long baiser échangé à la télévision française en 2002 lors d'une émission sur [[Paris Première]]. Cette performance audacieuse a fait les gros titres et a renforcé son image de trublion du PAF (paysage audiovisuel français).
-
-###### Archives questions
-
-Quel auteur célèbre pour son roman "[[99 Francs]]" a aussi été juré dans l'émission de télé-réalité littéraire [[Popstars]] en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a co-animé l'émission [[Le Cercle]] sur [[Canal+]] à partir de [[2007]] et a poursuivi cette aventure jusqu'en [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chroniqueur a présenté l'émission littéraire "[[Le Grand Journal de Canal+]]" aux côtés de [[Michel Denisot]] lors de la rentrée [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

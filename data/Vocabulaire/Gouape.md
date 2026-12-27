@@ -34,7 +34,3 @@ Historiquement, ce mot a été popularisé au XXe siècle par l'écrivain [[Loui
 Dans le domaine de la chanson française, le chanteur [[Renaud]] a également contribué à ancrer ce terme dans la culture populaire avec ses paroles riches en argot et ses personnages de malfrats au grand cœur. 
 
 Enfin, au-delà des arts, le mot "gouape" était fréquemment employé dans le langage courant de certains quartiers populaires de [[Paris]], illustrant un mode de vie désinvolte et souvent marginalisé.
-
-###### Archives questions
-
-Quel terme familier était utilisé sous l'[[Ancien Régime]] pour désigner un petit voleur des rues ? <!-- cm003 archivée 2026-11-23 -->

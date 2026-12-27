@@ -41,7 +41,3 @@ Sa "ville de naissance" pourrait être associée aux anciennes cités mésopotam
 Un fait étonnant concernant [[Lilith]] est qu'elle est considérée par certaines traditions juives médiévales comme la [[première femme]] d'[[Adam]], avant [[Ève]], ayant été créée en même temps que lui selon certaines interprétations cabbalistiques. 
 
 Dans la Kabbale, elle est souvent représentée comme un symbole de rébellion et de liberté, ayant refusé de se soumettre à [[Adam]], une histoire qui aurait émergé autour du VIIIe siècle.
-
-###### Archives questions
-
-Quel personnage mythologique est mentionné dans les textes de la [[Kabbale]] et les écrits médiévaux comme étant lié aux démons et à la sorcellerie, mais n'apparaît pas dans le [[Tanakh]] hébraïque ? <!-- cm003 archivée 2026-11-23 -->

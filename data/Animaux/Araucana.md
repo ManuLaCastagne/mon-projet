@@ -30,9 +30,3 @@ Quelle race de poule, élevée chez les Mapuches du Chili, est dépourvue de que
 ###### Description
 
 L'[[Araucana]] est une race de poule domestique connue pour sa capacité unique à pondre des œufs aux coquilles bleu-vert, une caractéristique rare dans le monde avicole. Elle appartient à l'ordre des [[Galliformes]] et à la famille des [[Phasianidae]], et son nom scientifique est ''Gallus gallus domesticus''. Originaire du [[Chili]], son nom provient de la région d'[[Araucanie]] où elle a été élevée par le peuple [[Mapuche]]. Une anecdote fascinante sur l'Araucana est que, grâce à la présence d'une mutation génétique, ses œufs colorés symbolisent la richesse et sont très prisés dans certaines cultures pour leurs propriétés prétendument bénéfiques.
-
-###### Archives questions
-
-Quelle race de poule sud-américaine, aussi appelée "gallina mapuche", est réputée pour l'absence de croupion et la présence d'un gène letal homozygote identifiée vers 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle race de poule a été exposée pour la première fois au public international lors de l'Exposition universelle de [[1915]] à [[San Francisco]], suscitant l'étonnement par la couleur unique de ses œufs ? <!-- cm003 archivée 2026-11-23 -->

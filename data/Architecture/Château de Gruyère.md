@@ -42,11 +42,3 @@ Perché sur une colline offrant une vue panoramique imprenable, il a servi de r�
 Un fait étonnant est que depuis 1938, le château abrite le Musée du Comté de Gruyères, qui préserve une vaste collection d'œuvres d'art, attirant des passionnés d'histoire du monde entier. 
 
 Bien que souvent associé à la fabrication du célèbre fromage, le château est considéré comme l'un des rares édifices en Europe ayant conservé son architecture d'origine quasiment intacte depuis plus de sept siècles.
-
-###### Archives questions
-
-En quelle année [[Hans Erni]] a-t-il réalisé une exposition d'art exceptionnelle au [[Château de Gruyère]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site culturel accueillait en 2002 une rétrospective de films d'[[HR Giger]], célèbre pour son travail sur le design du film [[Alien]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument suisse a été transformé en 1993 en un musée dévoué à l'œuvre de [[Jean Tinguely]] ? <!-- cm003 archivée 2026-11-23 -->

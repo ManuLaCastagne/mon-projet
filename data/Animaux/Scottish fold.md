@@ -36,7 +36,3 @@ Originaire des [[Highlands]] en [[Écosse]], ce chat est reconnaissable par ses 
 Il a acquis une certaine popularité dans le monde grâce à son apparence particulière et sa personnalité douce, devenant même un symbole de l'élégance enfantine dans certaines cultures. 
 
 Fait étonnant, le premier Scottish Fold connu, nommé [[Susie]], a été découvert en 1961 et c'est à partir de cette chatte que s'est développé l'élevage de la race.
-
-###### Archives questions
-
-Quelle race de chat a acquis une popularité mondiale grâce à sa présence dans les médias sociaux, souvent appréciée pour son apparence adorable rappelant un "chaton éternel" ? <!-- cm003 archivée 2026-11-23 -->

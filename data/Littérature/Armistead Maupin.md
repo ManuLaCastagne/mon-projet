@@ -45,11 +45,3 @@ Quel romancier a reçu en 1997 le prix Bill Whitehead for Lifetime Achievement ?
 ###### Description
 
 [[Armistead Maupin]] est un auteur américain acclamé pour sa série emblématique [[Tales of the City]], qui a débuté en 1978. Né en 1944 à Washington, [[Maupin]] a d'abord publié ces histoires sous forme de feuilletons quotidiens dans le journal [[San Francisco Chronicle]], illustrant la vie colorée et diversifiée de [[San Francisco]]. Fait étonnant, peu de gens savent que [[Armistead Maupin]] a servi dans l'US Navy au cours de la guerre du Vietnam, ce qui a influencé sa vision du monde et enrichi ses perspectives littéraires. En 1991, sa contribution à la littérature a été reconnue lorsqu'il a reçu le prix Lambda Literary Award pour l’ensemble de sa carrière, soulignant son impact majeur sur la culture LGBTQ+.
-
-###### Archives questions
-
-Quel auteur, célèbre pour ses romans explorant la vie à [[San Francisco]], a collaboré avec [[Laura Linney]] dans l'adaptation télévisuelle de sa série en 1993 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain américain a commencé à publier sa série littéraire bien connue intitulée [[Tales of the City]] en 1978 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier ouvertement gay a reçu le prix [[Bill Whitehead Award]] for Lifetime Achievement en 2012 ? <!-- cm003 remplacée 2026-11-23 -->

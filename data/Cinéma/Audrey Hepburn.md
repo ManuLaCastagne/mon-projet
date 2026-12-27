@@ -50,11 +50,3 @@ Elle a ensuite capturé l'imaginaire collectif en interprétant [[Holly Golightl
 En 1964, sa performance dans la comédie musicale [[My Fair Lady]] a démontré son incroyable polyvalence en tant qu'actrice, renforçant son statut de légende cinématographique. 
 
 En marge de sa carrière, [[Audrey Hepburn]] s'est également illustrée par son engagement philanthropique en tant qu'ambassadrice de l'[[UNICEF]] dans les années 1980, prouvant que son impact allait au-delà de l'écran.
-
-###### Archives questions
-
-Dans quel film emblématique de 1961 a joué [[Audrey Hepburn]], où elle incarne le personnage de [[Holly Golightly]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle a interprété [[Audrey Hepburn]] dans le film musical de 1964 intitulé "[[My Fair Lady]]", qui lui a valu d'être immortalisée dans l'histoire du cinéma? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1953 [[Audrey Hepburn]] a-t-elle remporté l'Oscar de la meilleure actrice pour son rôle de [[Princesse Ann]]? <!-- cm003 remplacée 2026-11-23 -->

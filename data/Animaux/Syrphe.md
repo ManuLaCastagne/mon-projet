@@ -36,7 +36,3 @@ Les [[Syrphidae]], couramment appelés syrphes, sont une famille d'[[Insectes|in
 Une caractéristique fascinante des syrphes est leur vol stationnaire, une compétence qui rivalise avec celle des colibris, leur permettant de rester immobiles dans l'air durant un temps prolongé. 
 
 En 2016, une nouvelle espèce de syrphe a été découverte en Finlande, démontrant que ces insectes continuent de surprendre par leurs diversités et adaptations, ce qui peut être un sujet intéressant pour la recherche scientifique ou une question de quiz captivante.
-
-###### Archives questions
-
-Quel animal, souvent observé dans les jardins en train d'imiter le bourdonnement d'autres insectes, est connu pour sa capacité à voler sur place et appartient à l'ordre des [[Diptères]] ? <!-- cm003 remplacée 2026-11-23 -->

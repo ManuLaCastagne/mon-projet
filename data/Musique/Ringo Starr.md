@@ -15,9 +15,3 @@ Avec [[John Lennon]], [[Paul McCartney]] et [[George Harrison]], quel était le 
 Quel musicien britannique, de son vrai nom [[Richard Starkey]], fut le batteur des [[Beatles]] à partir de 1962, en remplacement de [[Pete Best]] ?
 
 Quel ancien Beatles connaît en 1973 un grand succès en solo avec « Photograph », composée avec [[George Harrison]] ?
-
-###### Archives questions
-
-Quel batteur né à [[Liverpool]] en 1940 a également mené une carrière solo après la séparation des [[Beatles]], obtenant notamment des succès avec [[Photograph]] et [[You’re Sixteen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec [[John Lennon]], [[Paul McCartney]] et [[George Harrison]] quel était le nom du quatrième membre de [[the Beatles]] ? <!-- cm003 remplacée 2026-11-23 -->

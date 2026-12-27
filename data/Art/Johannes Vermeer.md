@@ -50,11 +50,3 @@ Il est souvent associé à la ville de [[Delft]], où il a passé la majeure par
 Un fait étonnant à propos de [[Vermeer]] est qu'il était également un marchand d'art, ce qui a probablement influencé sa capacité à accéder à des pigments coûteux tels que le bleu outremer, utilisé avec maîtrise dans ses tableaux. 
 
 Malgré sa notoriété posthume, [[Vermeer]] est mort dans la pauvreté le 15 décembre 1675, et son travail n'a été largement redécouvert qu'au XIXe siècle, redonnant à ses œuvres une place centrale dans l'art occidental.
-
-###### Archives questions
-
-Quel peintre néerlandais, célèbre pour ses scènes domestiques tranquilles, a créé l'œuvre intitulée "[[La Jeune Fille à la Perle]]" vers 1665 ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, dont le chef-d'œuvre "[[La Laitière]]" a été peint entre 1658 et 1661, est considéré comme une figure majeure dans la représentation de la vie de tous les jours au [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre du [[Siècle d'or néerlandais]] a vu son talent être largement redécouvert seulement au [[XIXe siècle]] et n'a réalisé qu'environ 34 toiles qui sont parvenues jusqu'à nous ? <!-- cm003 remplacée 2026-11-23 -->

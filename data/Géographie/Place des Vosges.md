@@ -51,11 +51,3 @@ Initialement appelée "Place Royale", elle a été rebaptisée en l'honneur du d
 Fait étonnant, peu connu, la Place des Vosges abrite la maison où est décédé le célèbre écrivain [[Victor Hugo]] en 1885, au numéro 6, qui est aujourd'hui un musée dédié à sa mémoire. 
 
 Avec ses dimensions parfaites, un carré de 140 mètres de côté, elle est un exemple précoce de l'urbanisme intégré, inspirant de futures places en [[Europe]], telles que la [[Piazza Navona]] à [[Rome]].
-
-###### Archives questions
-
-Quel site est renommé pour être le premier exemple de [[place]] construite de manière symétrique dans le [[Marais]] et qui abrite la maison de [[Victor Hugo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lieu parisien, inauguré en 1612, qui a été le premier espace urbain à porter le titre de "[[place royale]]" en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle place, conçue par l'architecte [[Claude Chastillon]], les célèbres arcades ont-elles été terminées au début du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

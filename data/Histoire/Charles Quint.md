@@ -46,9 +46,3 @@ Il est couronné empereur en 1519, et son règne marque l'apogée de la maison d
 Un fait étonnant sur [[Charles Quint]] est qu'il est le seul empereur du [[Saint-Empire Romain Germanique]] à avoir abdiqué volontairement, en 1556, préférant se retirer dans le monastère de [[Yuste]] en [[Espagne]], une décision rare pour un monarque de son envergure. 
 
 Durant son règne, il a également été au cœur des conflits religieux majeurs, pressé par les tensions entre réformés et catholiques, situation qui a impliqué des figures comme [[Martin Luther]] dès 1521 lors de la diète de [[Worms]].
-
-###### Archives questions
-
-Vers quel [[roi d'Espagne]] en [[1556]] [[Charles V]] a-t-il choisi d'abdiquer, laissant son fils [[Philippe II]] hériter des trônes espagnols ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[empereur]] du [[Saint-Empire romain germanique]], couronné en [[1519]], partageait une fois son patrimoine avec [[François Ier]] lors de la [[paix des Dames]] en [[1529]] ? <!-- cm003 remplacée 2026-11-23 -->

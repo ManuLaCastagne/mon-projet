@@ -41,7 +41,3 @@ Fils de [[Zeus]] et d'une mortelle, [[Alcmène]], il est doté d'une force surhu
 Un fait peu connu est que, selon certaines versions anciennes, [[Héraclès]] a réussi le record d'accomplir ses douze travaux non pas en plusieurs années comme souvent raconté, mais en seulement huit ans, du 1290 av. J.-C. au 1282 av. J.-C.
 
 Enfin, [[Héraclès]] est également célèbre pour son entrée dans l'[[Olympe]] après sa mort, un rare honneur pour un mortel, où il fut accueilli parmi les dieux grâce aux efforts de son père, [[Zeus]].
-
-###### Archives questions
-
-Quel personnage mythologique, né en [[-1261]] selon certains récits, est célèbre pour ses exploits, dont le combat contre le [[Lion de Némée]] et l'obtention des [[Pommes d'or des Hespérides]] ? <!-- cm003 remplacée 2026-11-23 -->

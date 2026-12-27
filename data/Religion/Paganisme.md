@@ -39,9 +39,3 @@ Le [[Paganisme]] désigne un ensemble de traditions spirituelles polythéistes q
 Un fait étonnant est que les [[Jeux Olympiques]] de l'Antiquité, qui ont débuté en 776 av. J.-C., étaient originellement des célébrations païennes en l'honneur de [[Zeus]], le roi des dieux de la [[mythologie grecque]]. 
 
 De façon intrigante, certaines pratiques païennes ont survécu à travers le temps et ont même été intégrées dans des traditions chrétiennes, comme l'idée de la fête de [[Noël]] qui coïncide avec les anciennes célébrations du solstice d'hiver.
-
-###### Archives questions
-
-Quel terme désigne la religion polythéiste pratiquée par les [[Vikings]] avant leur conversion au [[Christianisme]] autour de l'an [[Chiliogone]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le système de croyances préchrétiennes qui a été interdit par l'[[Édit de Thessalonique]] en [[380]]? <!-- cm003 remplacée 2026-11-23 -->

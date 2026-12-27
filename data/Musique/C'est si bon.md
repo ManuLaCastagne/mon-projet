@@ -45,7 +45,3 @@ Interprétée pour la première fois par [[Yves Montand]] en 1948, la chanson a 
 Un fait étonnant à propos de "C'est si bon" est qu'elle a été la première chanson entièrement en français à entrer dans le classement Billboard aux [[États-Unis]], grâce à la reprise de [[Louis Armstrong]] en 1950. 
 
 De nombreux artistes l'ont reprise au fil des décennies, dont [[Dean Martin]], confirmant son statut intemporel dans le paysage musical international.
-
-###### Archives questions
-
-Quel titre enregistré en 1949 par [[Les Soeurs Étienne]] a été l'une des premières chansons françaises à entrer dans le répertoire jazz, notamment grâce à une reprise par [[Nat King Cole]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

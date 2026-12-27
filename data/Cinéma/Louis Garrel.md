@@ -51,13 +51,3 @@ Quel acteur joue un jeune homme frappé par le deuil dans « [[Les Chansons d'am
 En 2005, il reçoit le César du meilleur espoir masculin pour son rôle dans le film «[[Les Amants réguliers]]», dirigé par son père. 
 
 Louis fréquente régulièrement le cinéma de l'auteur [[Christophe Honoré]], avec qui il réalise le film à succès «[[Les Chansons d'amour]]» en 2007. Sa carrière impressionnante s'étend également à la réalisation, avec des films tels que «[[L'Homme fidèle]]» sorti en 2018.
-
-###### Archives questions
-
-Dans quel film réalisé par [[Jacques Doillon]] en 2019, [[Louis Garrel]] a-t-il joué le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long métrage intitulé "[[Les Chansons d’amour]]" de [[Christophe Honoré]] en 2007, [[Louis Garrel]] interprète-t-il un personnage confronté au deuil et à l'amour ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur fétiche de Christophe Honoré le dirige dans "Les Chansons d'amour" et est à l'affiche en 2020 de "[[ADN (film)]]" de [[Maïwenn]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteurs est le fils d'un réalisateur prénommé Philippe et petit-fils d'un acteur prénommé Maurice ? <!-- cm003 remplacée 2026-11-23 -->

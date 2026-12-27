@@ -34,11 +34,3 @@ On retrouve quatre principales espèces de [[Lynx]] à travers le monde : le [[L
 En 1979, le [[Lynx pardelle]], également connu sous le nom de [[Lynx ibérique]], a vu sa population chuter à moins de 100 individus, avant que des efforts de conservation ne permettent une lente reprise de sa population. 
 
 Fait étonnant : le [[Lynx du Canada]] est capable de survivre dans des températures extrêmement froides allant jusqu'à -57 degrés Celsius, grâce à son épaisse fourrure et ses pattes larges qui lui permettent de se déplacer facilement sur la neige.
-
-###### Archives questions
-
-Quel félin est réputé pour sa capacité exceptionnelle à détecter la présence de proies grâce à sa vue perçante, même en faible lumière, et qui est également le nom d'une constellation nordique décrite pour la première fois par [[Johannes Hevelius]] en [[1687]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel félin détient le record de sauts de plus de trois mètres en longueur pour attraper des proies, et qui est également représenté dans les armoiries du [[Valais]], un canton de la [[Suisse]], depuis le [[XIVe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est l'animal qui a été introduit dans les [[Pyrénées]] françaises en 1991 dans le cadre d'un projet de réintroduction pour préserver une espèce en danger d'extinction ? <!-- cm003 archivée 2026-11-23 -->

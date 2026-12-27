@@ -50,7 +50,3 @@ Inauguré en [[1968]], il est le quatrième bâtiment à porter ce nom, et il a 
 Un fait étonnant à propos de cette enceinte est que les musiciens les plus célèbres, comme [[Elvis Presley]], n'y ont joué qu'une seule fois, mais elle détient le record de la salle dans laquelle [[Billy Joel]] a donné le plus grand nombre de concerts, atteignant 129 performances en 2019.  
 
 En plus d'accueillir de nombreux matchs de la [[NBA]] et de la [[NHL]], le Madison Square Garden a été le théâtre de plus de 400 événements esportifs de renom, une tendance qui a explosé au XXIe siècle.
-
-###### Archives questions
-
-Quel complexe, ayant accueilli plus de 4000 événements depuis son ouverture actuelle, est surnommé "The World's Most Famous Arena" ? <!-- cm003 remplacée 2026-11-23 -->

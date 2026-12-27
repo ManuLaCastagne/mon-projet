@@ -40,9 +40,3 @@ Bien que son union ait été politiquement motivée pour rapprocher catholiques 
 Fait étonnant : la reine Margot, qui fut capturée et emprisonnée pendant dix-huit ans, a laissé derrière elle des mémoires célèbres où elle décrit avec une rare franchise les intrigues et les scandales de la vie à la cour.
 
 Décédée en [[1615]], [[Marguerite de Valois]] a su traverser des périodes tumultueuses de l’histoire de France tout en laissant un héritage littéraire notable qui continue d’influencer l’image de la Renaissance française.
-
-###### Archives questions
-
-Quel célèbre livre d'[[Alexandre Dumas]] de 1845 raconte les intrigues de la cour de France du XVIe siècle et met en scène [[Marguerite de Valois]] ? <!-- cm071 archivée 2026-12-22 : question sur le roman, déjà dans « La Reine Margot (roman) » -->
-
-Dans quel film historique de [[1994]] réalisé par [[Patrice Chéreau]], [[Isabelle Adjani]] interprète-t-elle le rôle-titre ? <!-- cm071 déplacée vers « La Reine Margot » 2026-12-22 : question sur le film -->

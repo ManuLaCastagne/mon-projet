@@ -45,9 +45,3 @@ L'histoire dramatique repose sur la légende du marin hollandais condamné à er
 Une particularité fascinante de cet opéra est que [[Richard Wagner]] a été inspiré pour le composer lors d'une tempête vivace qu'il a vécue en mer, voyageant de [[Riga]] vers [[Londres]] en 1839. 
 
 Ce chef-d'œuvre marque également un tournant dans la carrière de [[Wagner]], qui adopte ici pour la première fois son style distinctif de leitmotivs, technique qu'il perfectionnera dans ses œuvres ultérieures.
-
-###### Archives questions
-
-Quel [[opéra]] composé par [[Richard Wagner]] en 1843 raconte l'histoire légendaire d'un capitaine condamné à errer sur les mers pour toujours, sauf s'il trouve l'amour véritable ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel opéra en trois actes, mis en scène pour la première fois au [[Semperoper de Dresde]], retrouve-t-on le personnage mythique souvent évoqué dans des légendes maritimes ? <!-- cm003 remplacée 2026-11-23 -->

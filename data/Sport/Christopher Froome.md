@@ -49,9 +49,3 @@ Au cours de sa carrière, il a remporté le prestigieux [[Tour de France]] à qu
 Un fait étonnant est qu'il est l'un des rares cyclistes à avoir remporté la même année, en 2017, trois des cinq Monuments du cyclisme, à savoir le [[Tour de France]], le [[Tour d'Espagne]] et plus tard, le [[Giro d'Italia]] en 2018, en devenant le premier coureur à réaliser cet exploit depuis [[Bernard Hinault]] en 1983. 
 
 Bien que britannique, [[Froome]] a débuté sa carrière sous les couleurs du [[Kenya]] avant de changer de nationalité sportive pour représenter le [[Royaume-Uni]] en 2008.
-
-###### Archives questions
-
-Quel coureur cycliste britannique a remporté le [[Tour de France]] à quatre reprises, notamment en 2013, 2015, 2016 et 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cycliste a été le premier Britannique à remporter le [[Giro d'Italia]] en 2018 ? <!-- cm003 remplacée 2026-11-23 -->

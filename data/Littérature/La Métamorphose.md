@@ -48,7 +48,3 @@ Cet ouvrage est souvent interprété comme une réflexion sur l'aliénation et l
 Fait étonnant, [[La Métamorphose]] a inspiré un changement de perception des insectes dans la littérature, et nombreuses sont les adaptations modernes qui prennent comme point de départ cette transformation singulière.
 
 Bien que publiée il y a plus d'un siècle, cette nouvelle figure parmi les œuvres les plus étudiées dans les programmes de littérature à travers le monde, un exploit remarquable pour un texte qui n'est pas un roman mais une nouvelle.
-
-###### Archives questions
-
-Quel est le nom du récit court qui débute par la célèbre scène où [[Gregor Samsa]] se réveille un matin, métamorphosé en un insecte géant, écrit par [[Franz Kafka]] ? <!-- cm003 archivée 2026-11-23 -->

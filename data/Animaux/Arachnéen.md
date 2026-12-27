@@ -36,11 +36,3 @@ L'arachnéen est plus communément connu sous le nom de [[araignée]], appartena
 Dans de nombreuses cultures, l'araignée est symboliquement associée à la création et à la patience, comme illustré par la légende grecque d'[[Arachné]], une tisserande transformée en araignée par la déesse [[Athéna]]. 
 
 Un fait étonnant est que certaines araignées, comme l'espèce [[Portia]], sont capables de résoudre des problèmes complexes grâce à un comportement de chasse stratégique. Les araignées jouent également un rôle important en tant que bioindicateurs de l'environnement en raison de leur sensibilité aux changements écologiques.
-
-###### Archives questions
-
-Quel terme désigne des caractéristiques liées aux [[araignées]], notamment en référence à [[Arachne]], une figure de la [[mythologie grecque]] transformée en araignée après avoir défié la déesse [[Athena]] en -400 avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Connu pour sa capacité à tisser des toiles avec précision, quel adjectif qualifie également le travail de [[Jackson Pollock]] et son style de [[dripping]] observé pour la première fois vers [[1947]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle qualité trouve-t-on souvent chez un ouvrage complexe en structure, notamment inspirée par la capacité de [[Robert Hooke]] à observer les fils de soie d'araignée grâce à son microscope en [[1665]] ? <!-- cm003 remplacée 2026-11-23 -->

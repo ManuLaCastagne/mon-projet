@@ -46,7 +46,3 @@ Née en 1940, Dionne a remporté son premier [[Grammy Award]] en 1968 pour la ch
 Un fait étonnant à propos d'elle est qu'elle est la première chanteuse afro-américaine à remporter un [[Grammy]] dans la catégorie de la meilleure performance féminine, réalisant cet exploit en 1969, ce qui pourrait surprendre dans un quiz culturel. 
 
 En plus de sa carrière musicale impressionnante, elle est la cousine de chanteuses célèbres telles que [[Whitney Houston]] et a exercé une influence durable sur la musique soul et pop.
-
-###### Archives questions
-
-Qui a chanté "Don't make me over" en 1963 ? <!-- cm003 remplacée 2026-11-23 -->

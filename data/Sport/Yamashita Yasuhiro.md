@@ -41,7 +41,3 @@ Il a remporté le championnat du monde de judo à quatre reprises, et ce succès
 En 1984, il a décroché la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]], malgré une blessure au mollet, prouvant son incroyable détermination et résilience.  
 
 Yamashita a également été nommé président du [[Comité olympique japonais]] en 2019, consolidant ainsi son influence durable dans le monde du sport.
-
-###### Archives questions
-
-Quel ancien champion de judo a été nommé membre du Comité International Olympique (CIO) en 2011 grâce à sa contribution au sport sur le plan international ? <!-- cm003 archivée 2026-11-23 -->

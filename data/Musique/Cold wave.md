@@ -45,11 +45,3 @@ Les précurseurs notables de ce mouvement incluent des groupes comme [[Joy Divis
 En 1980, [[The Cure]] a sorti l'album "Seventeen Seconds", considéré par beaucoup comme une pierre angulaire du genre Cold Wave.
 
 Un fait peu connu est que le groupe français [[Marquis de Sade]], formé en 1977, est l'un des premiers représentants de la Cold Wave en France, et leur performance au club L'Olympic à Rennes en 1979 a établi un record de participation pour un groupe local, marquant ainsi un tournant pour la scène musicale underground française.
-
-###### Archives questions
-
-Quel genre musical, popularisé par des groupes comme [[Joy Division]] et [[Siouxsie and the Banshees]], se caractérise par des sonorités glaciales et se distingue par son esthétique austère issue de [[l'Europe de l'Est]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle sous-culture musicale, qui a émergé en [[Europe]] à la fin des années 1970, est fortement influencée par le post-punk et utilise fréquemment des instruments électroniques pour créer une ambiance sombre et minimaliste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le mouvement musical qui a atteint son apogée en 1982 avec des groupes tels que [[The Cure]] et [[Depeche Mode]], et qui se caractérise par des rythmes syncopés et des paroles introspectives et mélancoliques ? <!-- cm003 remplacée 2026-11-23 -->

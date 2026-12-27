@@ -36,7 +36,3 @@ Le [[Poulain]] est le petit du [[Cheval]], un mammifère appartenant à la famil
 Symboliquement, le poulain représente la jeunesse, l'énergie et l'avenir prometteur dans de nombreuses cultures.  
 
 Fait intéressant : les poulains sont capables de se tenir debout et de marcher seulement quelques heures après leur naissance, une adaptation cruciale pour éviter les prédateurs.
-
-###### Archives questions
-
-Comment désigne-t-on l'animal juvénile issu d'une jument, généralement sevré vers sa sixième ou septième semaine, en connexion étroite avec sa mère pour l'apprentissage du troupeau ? <!-- cm003 remplacée 2026-11-23 -->

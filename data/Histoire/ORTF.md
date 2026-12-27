@@ -43,9 +43,3 @@ Son rôle a été crucial jusqu'à sa dissolution en 1974, laissant place à des
 Un fait étonnant est que l'[[ORTF]] a été parmi les premiers en Europe à diffuser en couleur dès 1967, adoptant le système SÉCAM, devançant ainsi des pays comme le Royaume-Uni. 
 
 Le générique d’émissions iconiques comme "Dim Dam Dom" a marqué l'ère [[ORTF]], démontrant son influence culturelle et sa capacité à innover pour captiver un large public.
-
-###### Archives questions
-
-Comment s'appelait la structure publique qui a été responsable de la première retransmission en direct des [[Jeux Olympiques]] à la télévision française lors des [[Jeux Olympiques d'été de 1968]] à [[Mexico]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle organisation a diffusé la première émission télévisée en couleur en [[1967]] en France, marquant une avancée technologique majeure pour le pays ? <!-- cm003 remplacée 2026-11-23 -->

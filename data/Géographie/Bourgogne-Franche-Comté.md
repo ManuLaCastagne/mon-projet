@@ -46,7 +46,3 @@ Elle est renommée pour ses vignobles prestigieux, notamment ceux de [[Bourgogne
 Fait étonnant, le village de [[Abbaye de Cluny]], en [[Saône-et-Loire]], a été le site de la plus grande église chrétienne du monde, l'[[Abbaye de Cluny]], jusqu'à la construction de la [[Basilique Saint-Pierre]] à [[Rome]] en 1626. 
 
 La [[Bourgogne-Franche-Comté]] abrite également la source de la [[Seine]] à [[Source-Seine]], une curiosité qui pourrait surprendre ceux qui ne connaissent que la célèbre rivière qui traverse la capitale française, [[Paris]].
-
-###### Archives questions
-
-Dans quelle région se trouve la célèbre montagne de [[La Dôle]], bien que celui-ci soit en majeure partie située en [[Suisse]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -40,7 +40,3 @@ Elle est connue pour ses décors authentiques, filmés principalement au [[Palai
 Fait étonnant, c'est l'une des rares séries à avoir eu trois interprètes différents pour le rôle principal féminin : [[Anne Richard]], [[Florence Pernel]] et [[Sandrine Bonnaire]]. 
 
 Avec ses 20 saisons, "Boulevard du Palais" détient le record de longévité parmi les séries policières françaises, ayant permis à de nombreux acteurs de passage de se faire un nom, comme [[Michaël Youn]] dans un épisode en 2001.
-
-###### Archives questions
-
-Quel programme télévisé a pour décor principal le [[Palais de Justice]] de [[Paris]] et a vu apparaitre son dernier épisode en [[2017]] après 18 ans de diffusion ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Sous quel pape la quatrième croisade s'acheva-t-elle par le sac de [[Constantin
 Un fait peu connu est qu'[[Innocent III]] a influencé la [[Magna Carta]] de 1215 en s'opposant à certaines de ses clauses, jouant ainsi un rôle inattendu dans l'histoire juridique anglaise. 
 
 Il a convoqué le [[Quatrième Concile du Latran]] en 1215, qui est célèbre pour avoir établi plusieurs réformes significatives dans l'[[Église catholique]].
-
-###### Archives questions
-
-Quel [[pape]] a émis une bulle pontificale en [[1213]] appelant à la [[cinquième croisade]] pour reconquérir [[Jérusalem]] ? <!-- cm003 remplacée 2026-11-23 -->

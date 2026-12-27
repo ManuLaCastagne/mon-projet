@@ -44,9 +44,3 @@ Dans quel film de 2008 Gervais, policier médiocre du 1er arrondissement de Pari
 ###### Description
 
 [[Seuls Two]] est un film français réalisé par [[Éric Judor]] et [[Ramzy Bedia]], sorti en 2008. Cette comédie met en scène [[Éric Judor]] dans le rôle de Gervais, un policier maladroit et malchanceux, aux côtés de [[Ramzy Bedia]], qui interprète Curtis, un criminel rusé. L'histoire se déroule dans un Paris soudainement vidé de ses habitants, ce qui permet aux deux personnages de se livrer à une chasse à l'homme comique à travers une ville déserte. Malgré une ambiance humoristique, le film n'a pas rencontré un grand succès au box-office, mais il reste une œuvre notable pour les fans du duo comique [[Éric et Ramzy]].
-
-###### Archives questions
-
-Comment se nomme le film où [[Chantal Lauby]] joue aux côtés d'[[Eric Judor]] et [[Ramzy Bedia]] dans des rues désertes de Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage [[Eric Judor]] incarne-t-il le personnage d'un policier persévérant nommé [[Gervais]] Tentation dans une aventure de comédie et de science-fiction ? <!-- cm003 remplacée 2026-11-23 -->

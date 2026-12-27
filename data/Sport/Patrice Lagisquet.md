@@ -46,9 +46,3 @@ Surnommé le "génie du Haut-Béarn", il a contribué à mener l'équipe de Fran
 Ce qui est moins connu, c'est qu'il détient le record du plus grand nombre d'essais marqués (11) lors d'une seule édition du championnat de France en 1990, un exploit marquant dans sa carrière sportive.
 
 Après sa retraite en tant que joueur, [[Patrice Lagisquet]] est devenu un entraîneur respecté, notamment en dirigeant le [[Biarritz Olympique]] vers plusieurs titres de champion de France au début des années 2000.
-
-###### Archives questions
-
-Quel ancien ailier international français de rugby à XV, surnommé le « Bayonnais Volant », a remporté le [[Grand Chelem]] dans le [[Tournoi des Cinq Nations]] en [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre rugbyman français a participé à la finale de la [[Coupe du Monde de Rugby]] en [[1987]] et a contribué au succès de la France en marquant un essai contre l'[[Australie]] lors de la demi-finale ? <!-- cm003 archivée 2026-11-23 -->

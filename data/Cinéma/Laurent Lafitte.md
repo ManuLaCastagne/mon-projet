@@ -46,11 +46,3 @@ En plus de sa carrière cinématographique, il est également connu pour être u
 Un fait étonnant sur [[Laurent Lafitte]] est qu'il a commencé sa carrière en tant qu'humoriste dans le [[Groupe des Piments Rouges]] avant de se vouer pleinement au théâtre et au cinéma. 
 
 Il a notamment joué dans des films marquants tels que "[[Elle]]" de [[Paul Verhoeven]], sorti en 2016, qui a reçu plusieurs récompenses internationales.
-
-###### Archives questions
-
-Quel [[acteur]] français, membre de la [[Comédie-Française]] depuis [[2012]], a joué dans le film [[Elle]] de [[2016]] réalisé par [[Paul Verhoeven]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'[[acteur]] qui a incarné [[Antoine Bisset]] dans le film [[Papa ou Maman 2]] sorti en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[acteur]] a été désigné comme maître de cérémonie lors de la cérémonie d'ouverture du [[Festival de Cannes]] en [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

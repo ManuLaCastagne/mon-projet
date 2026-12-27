@@ -55,13 +55,3 @@ En 1832, elle publie son premier roman sous le pseudonyme de George Sand, un cho
 Fait étonnant, en 1842, [[George Sand]] entretient une correspondance passionnée avec le compositeur [[Frédéric Chopin]], mais ce qui est moins connu, c'est qu'elle a aidé à soigner Chopin pendant ses périodes de maladie, jouant le rôle de compagne dévouée et d'infirmière attentive. 
 
 Elle est aussi la grand-mère du célèbre chef d'orchestre et compositeur français [[Maurice Sand]], soulignant ainsi l'étendue de l'influence artistique au sein de sa famille.
-
-###### Archives questions
-
-Qui est l'auteur du roman "[[Indiana (roman)]]", publié anonymement en 1832, avant de révéler son identité sous le pseudonyme de [[George Sand]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle romancière appréciait le patchouli, qu'elle a demandé à [[Alfred de Musset]] de lui faire parvenir à [[Venise]]... <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, connu sous un pseudonyme masculin, est née sous le nom de [[Aurore Dupin]] en 1804 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre auteur, ayant entretenu une relation amoureuse avec [[Frédéric Chopin]], a publié "[[La Mare au Diable]]" en 1846 ? <!-- cm003 remplacée 2026-11-23 -->

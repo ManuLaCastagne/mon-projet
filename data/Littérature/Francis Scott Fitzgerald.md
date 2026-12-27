@@ -45,9 +45,3 @@ Il est surtout célèbre pour son roman emblématique, [[The Great Gatsby]], pub
 Un fait moins connu à son sujet est qu'il est devenu célèbre dès la publication de son premier roman, [[This Side of Paradise]], en 1920, qui s'est vendu en seulement trois jours, ce qui était exceptionnel pour l'époque. 
 
 Malgré son succès littéraire, Fitzgerald a lutté financièrement pendant une grande partie de sa vie, et il est décédé prématurément en 1940 à l'âge de 44 ans, laissant inachevé un dernier roman, [[The Last Tycoon]].
-
-###### Archives questions
-
-Quel célèbre auteur américain, né en 1896, est connu pour avoir baptisé les années 1920 comme les [[Années folles]] dans ses écrits ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, marié à [[Zelda Sayre]], s'est installé sur la [[Riviera française]] en 1924 pour travailler sur l'un de ses romans les plus emblématiques ? <!-- cm003 remplacée 2026-11-23 -->

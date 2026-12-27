@@ -34,9 +34,3 @@ On retrouve principalement le [[Guillemot]] sur les falaises du [[Nord de l'Atla
 Un fait étonnant concernant le [[Guillemot]] est qu'il peut plonger à des profondeurs impressionnantes, atteignant parfois jusqu'à 180 mètres pour attraper ses proies. 
 
 Le record de longévité d'un [[Guillemot]] bagué est de 44 ans, démontrant une longévité remarquable parmi les [[Oiseaux|oiseaux]] marins, et ce cas a été enregistré pour la première fois en [[2003]].
-
-###### Archives questions
-
-Quel membre de la famille des [[Alcidés]], vivant principalement dans les régions arctiques et subarctiques, a un cri distinctif et est souvent étudié pour ses habitudes de reproduction et de migration saisonnière ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau est renommé pour sa technique de chasse unique, où il utilise ses ailes pour "voler" sous l'eau lors de la recherche de nourriture, et est particulièrement présent sur l'île [[Iceland]], ayant été recensé en grand nombre lors des études de populations aviaires en 2015 ? <!-- cm003 archivée 2026-11-23 -->

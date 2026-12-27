@@ -41,7 +41,3 @@ Il a succédé à son père, [[Michel Le Tellier]], en 1662, et a joué un rôle
 Fait étonnant, le [[Marquis de Louvois]] a orchestré en 1688 l'inondation des campagnes autour de [[Heidelberg]], en Allemagne, en ordonnant la destruction de digues, ce qui constitue un des premiers exemples de guerre par destruction environnementale.
 
 Il est mort en 1691, et sa gestion administrative rigoureuse a laissé une empreinte durable sur les méthodes militaires françaises, posant des bases qui influencent encore de nombreuses armées modernes.
-
-###### Archives questions
-
-Qui a été nommé secrétaire d'État à la Guerre en 1668 et a joué un rôle clé dans la centralisation de l'administration militaire de la France ? <!-- cm003 archivée 2026-11-23 -->

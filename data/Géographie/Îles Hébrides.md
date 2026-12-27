@@ -47,11 +47,3 @@ Parmi ces îles, [[Lewis et Harris]] est la plus grande, avec une superficie imp
 Un fait étonnant : sur l'île de [[Eigg]], une des [[Hébrides intérieures]], la communauté insulaire a racheté l'île en 1997, devenant l'une des premières îles au monde à fonctionner entièrement grâce à une combinaison d'énergie renouvelable (éolienne, solaire, et hydraulique). 
 
 En 1746, après la célèbre bataille de [[Culloden]], le prince [[Charles Édouard Stuart]], surnommé [[Bonnie Prince Charlie]], s'est caché sur [[South Uist]], l'une des îles des [[Hébrides]] pour tenter d'échapper aux forces britanniques.
-
-###### Archives questions
-
-Quel archipel, situé au large de la côte ouest de la [[Écosse]], est connu pour ses paysages sauvages et a inspiré des œuvres littéraires depuis au moins le [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'îles écossaises a été mentionné pour sa biodiversité unique et abrite certaines des plus anciennes structures préhistoriques d'[[Europe]], datant d'environ [[3500 avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble insulaire en [[Atlantique]] a servi de décor naturel pour le tournage du film de science-fiction "[[2001 l'odyssée de l'espace]]" en 1968 ? <!-- cm003 remplacée 2026-11-23 -->

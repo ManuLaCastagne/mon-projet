@@ -36,7 +36,3 @@ Selon le mythe, [[Pélée]] a acquis sa notoriété après avoir participé à l
 Un fait étonnant et peu connu est que [[Pélée]] fut l'un des rares mortels à assister au mariage divin sur le mont [[Olympe]], témoignant ainsi de la haute estime que les dieux lui portaient.
 
 Il est aussi un personnage lié au début de la guerre de [[Troie]], car c'est lors de son mariage avec [[Thétis]] que la déesse de la Discorde, [[Éris]], lança la pomme d'or qui conduisit directement au conflit mythique.
-
-###### Archives questions
-
-Quel roi de [[Phthie]], père d'[[Achille]], a épousé la nymphe marine [[Thétys]], selon la [[mythologie grecque]] et a découvert qu'il devait éviter de tuer ses proches à la suite d'une prophétie donnée par l'oracle de [[Delphes]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

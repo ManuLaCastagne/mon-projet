@@ -43,11 +43,3 @@ Dans quelle ville [[Robert Louis Stevenson]] passa-t-il les quatre dernières an
 ###### Description
 
 [[Apia]] est la capitale de [[Îles Samoa]], située sur l'île d'[[Upolu]]. Elle a été fondée en 1850 et est devenue la capitale officielle du pays en 1959. En 1889, Apia fut le théâtre d'une bataille navale impliquant les marines des États-Unis, d'Allemagne et de Grande-Bretagne, connue sous le nom de la [[bataille d'Apia]]. La ville abrite également le [[Robert Louis Stevenson Museum]], ancienne résidence de l'écrivain écossais jusqu'à sa mort en 1894.
-
-###### Archives questions
-
-Quelle est la capitale des [[Îles Samoa]], où fut signé le [[Traité de Berlin]] en 1889 établissant les limites et la souveraineté sur les [[Îles Samoa]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, abritant environ 37 000 habitants en 2020, est la capitale la moins peuplée des [[nations]] [[indépendantes]] du [[Pacifique Sud]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville qui devint la capitale des [[Îles Samoa]] en 1962 lors de l'indépendance de ce pays vis-à-vis de la [[Nouvelle-Zélande]] ? <!-- cm003 remplacée 2026-11-23 -->

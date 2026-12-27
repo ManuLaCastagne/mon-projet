@@ -45,9 +45,3 @@ Le film [[Le Schpountz]], réalisé par [[Marcel Pagnol]] en 1938, est une comé
 Le scénario, inspiré par le monde du cinéma lui-même, offre une satire des illusions et des désillusions que ce milieu peut provoquer chez ceux qui s'y aventurent sans préparation. 
 
 En 1999, [[Gérard Oury]] réalise une nouvelle version du film, intitulée [[Le Schpountz 1999]], témoignant de l'impact durable de ce classique du cinéma français.
-
-###### Archives questions
-
-Dans quel film de [[Marcel Pagnol]] réalisé en 1938 peut-on trouver le personnage nommé [[Schpountz]] interprété par [[Fernandel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du personnage principal du film français sorti en 1938, où un jeune homme rêve de devenir une star de cinéma, mais se retrouve piégé dans une farce organisée par un groupe de techniciens ? <!-- cm003 remplacée 2026-11-23 -->

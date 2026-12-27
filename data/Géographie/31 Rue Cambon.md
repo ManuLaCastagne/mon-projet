@@ -41,9 +41,3 @@ Quel est l'emplacement de la première boutique ouverte en [[1910]] par [[Coco C
 [[31 Rue Cambon]] est une adresse emblématique située à [[Paris]], en [[France]], connue principalement pour abriter la première boutique de [[Coco Chanel]], fondée en 1910. Ce lieu est devenu un symbole de l'élégance et du raffinement parisien, attirant des amateurs de mode du monde entier. Un fait étonnant à propos de cet endroit est que l'appartement privé de [[Coco Chanel]], situé au-dessus de la boutique, est resté quasi intact depuis sa mort en 1971, offrant ainsi une rare plongée dans l'univers de la créatrice.
 
 Un autre détail marquant est l'escalier hélicoïdal en miroirs, situé à cet endroit, conçu pour permettre à [[Coco Chanel]] de voir les réactions de ses invités aux défilés sans être vue, un exemple unique d'ingéniosité.
-
-###### Archives questions
-
-Quelle adresse est connue pour abriter les ateliers et la boutique emblématique de [[Chanel]] dans le [[1er arrondissement de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Où se situe le siège de la célèbre maison de couture [[Chanel]] depuis sa fondation par [[Gabrielle Chanel]] ? <!-- cm003 archivée 2026-11-23 -->

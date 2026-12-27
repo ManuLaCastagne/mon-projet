@@ -42,7 +42,3 @@ Quel alias littéraire a été utilisé par [[Romain Gary]], permettant une extr
 Le nom de [[Romain Gary]] est indissociable de celui d'[[Émile Ajar]], pseudonyme sous lequel il a écrit plusieurs œuvres, dont "[[La Vie devant soi]]". Ce roman, publié en 1975, a été adapté au cinéma en 1977 par [[Moshé Mizrahi]] et a remporté l'[[Oscar]] du meilleur film en langue étrangère à la 51e cérémonie des Oscars.
 
 L'actrice légendaire [[Simone Signoret]] tient un rôle marquant dans cette adaptation, en interprétant le personnage de Madame Rosa. Ce film a permis de faire découvrir au public l'histoire d'un jeune garçon arabe et de sa relation avec une ancienne prostituée juive, offrant ainsi une réflexion poignante sur la tolérance et l'humanité.
-
-###### Archives questions
-
-Quel nom d'auteur fictif a été créé par [[Romain Gary]] pour publier des œuvres et tromper l'[[Académie française]] en remportant deux fois le [[Prix Goncourt]] ? <!-- cm003 remplacée 2026-11-23 -->

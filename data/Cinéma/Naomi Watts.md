@@ -44,7 +44,3 @@ Elle a été nominée pour deux [[Oscars]] de la meilleure actrice, pour ses rô
 Fait étonnant, peu de gens savent que [[Naomi Watts]] a une profonde amitié avec l'acteur [[Heath Ledger]], et elle a même assisté à ses débuts en Australie alors qu'ils habitaient ensemble une colocation, bien avant leur célébrité internationale. 
 
 En 2006, elle a été nommée par le magazine [[People]] l'une des 50 plus belles personnes au monde, confirmant ainsi non seulement son talent mais aussi son statut d'icône de beauté.
-
-###### Archives questions
-
-Dans Mullholland Drive de [[David Lynch]] sorti en 2001, qui joue le personnage de [[Betty Elms]] et a été acclamée pour sa performance ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

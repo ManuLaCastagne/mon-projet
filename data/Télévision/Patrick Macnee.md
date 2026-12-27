@@ -50,9 +50,3 @@ Patrick [[Macnee]] est un acteur britannique principalement connu pour son rôle
 Fait peu connu, [[Patrick Macnee]] n'a pas seulement été acteur; pendant la [[Seconde Guerre mondiale]], il a servi dans la [[Royal Navy]] et a même participé au débarquement de Normandie en [[1944]] en tant qu'officier, avant d'être démobilisé en [[1946]]. 
 
 Bien qu'il ait souvent été associé aux accessoires élégants de [[John Steed]], tels que le chapeau melon, [[Macnee]] lui-même a toujours insisté pour ne jamais porter une arme à l'écran dans "The Avengers", une préférence qui a contribué à la stylisation unique du personnage qu'il incarnait.
-
-###### Archives questions
-
-Qui a joué aux côtés de [[Diana Rigg]] dans le rôle de [[Emma Peel]] dans la série culte britannique diffusée dans les années [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur est apparu dans le téléfilm [[Sherlock Holmes à New York]] en [[1976]], incarnant le célèbre détective [[Sherlock Holmes]] ? <!-- cm003 remplacée 2026-11-23 -->

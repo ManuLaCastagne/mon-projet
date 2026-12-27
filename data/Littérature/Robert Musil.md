@@ -51,11 +51,3 @@ Son œuvre la plus emblématique, [[L'Homme sans qualités]], est un roman inach
 Fait étonnant, Robert Musil a d'abord été ingénieur, ayant obtenu un diplôme en mécanique en 1901 à l'[[Université Technique de Berlin]], avant de se tourner vers la littérature, ce qui reflète une rare combinaison de compétences.
 
 Il est décédé à [[Genève]], en [[Suisse]], le 15 avril 1942, laissant derrière lui une œuvre inachevée qui continue de fasciner les lecteurs et les critiques littéraires du monde entier.
-
-###### Archives questions
-
-Quel écrivain, qui a failli remporter le [[Prix Nobel de littérature]] en 1930, est connu pour inclure des concepts philosophiques dans ses œuvres et a participé à [[l'expressionnisme littéraire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre écrivain autrichien, auteur de [[L'Homme sans qualités]], a abandonné une carrière dans l'ingénierie civile avant de se consacrer à la littérature, publiant ses premiers travaux dès 1906 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur autrichien est né en 1880 à [[Klagenfurt]] et a connu une carrière militaire avant de se tourner vers l'écriture, produisant des chefs-d'œuvre littéraires jusqu'à sa mort en 1942 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

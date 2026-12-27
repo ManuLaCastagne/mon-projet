@@ -50,7 +50,3 @@ L'histoire se déroule principalement dans la région bretonne, où le personnag
 Un fait étonnant concernant l'œuvre est qu'à sa parution, elle a suscité une vive controverse en raison de ses thèmes jugés audacieux pour l'époque, ce qui a fait de Colette une pionnière dans l'exploration du désir féminin dans la littérature.  
 
 Le roman a été adapté en film en 1954, sous la direction de [[Claude Autant-Lara]], renforçant encore sa place prépondérante dans le paysage culturel français.
-
-###### Archives questions
-
-Quel roman de [[Colette]] se déroule en grande partie dans une station balnéaire fictive inspirée de [[Bretagne]], où deux jeunes découvrent les premiers émois amoureux ? <!-- cm003 remplacée 2026-11-23 -->

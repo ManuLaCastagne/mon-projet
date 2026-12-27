@@ -36,7 +36,3 @@ Ces élevages sont souvent dirigés par un "[[manadier]]" ou un "[[gardian]]", q
 Fait étonnant, saviez-vous qu'en [[1921]], la première course camarguaise officielle, une forme de jeu taurin, a été organisée sur la propriété d'une célèbre manade appartenant à la famille [[Fournier]]? 
 
 Les fêtes autour des manades, appelées "abrivado" et "bandido", sont devenues des traditions locales en [[Provence]] et dans le [[Languedoc]], attirant des milliers de visiteurs chaque année.
-
-###### Archives questions
-
-Quel mot d'origine [[provençale]], officialisé par la [[Confrérie des gardians]] en [[1909]], désigne une ferme où l'on élève des [[bovins]] dans le delta du [[Rhône]]? <!-- cm003 archivée 2026-11-23 -->

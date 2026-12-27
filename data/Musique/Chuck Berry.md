@@ -48,9 +48,3 @@ Son style unique mélant rythme et blues a non seulement influencé des généra
 Un fait étonnant : avant de devenir une légende de la musique, il a passé trois ans en prison dès l'âge de 18 ans pour vol à main armée, une période qui l'a toutefois motivé à approfondir sa passion pour la guitare et l'écriture. 
 
 Décédé en 2017, [[Chuck Berry]] a laissé un legs indélébile, et est souvent cité comme celui qui a défini le son et l'attitude du rock 'n' roll.
-
-###### Archives questions
-
-Qui interprète le riff de guitare dans l'épilogue de [[retour vers le futur]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien, dont le vrai nom est [[Charles Edward Anderson Berry]], a été intronisé au tout premier [[Rock and Roll Hall of Fame]] en 1986 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Créé en 1852 sous l'impulsion de [[Napoléon III]], il a été conçu pour off
 Le bois abrite également le [[Jardin d'Acclimatation]], un parc de loisirs ouvert dès 1860, faisant de lui l'un des plus anciens parcs d'attractions au monde.
 
 Fait étonnant : le Bois de Boulogne est presque deux fois plus grand que [[Central Park]] à [[New York]], soulignant son ampleur impressionnante et souvent sous-estimée.
-
-###### Archives questions
-
-Où se trouvent plusieurs monuments historiques, notamment le [[Jardin des Serres d'Auteuil]] et l'[[Hippodrome de Longchamp]] à [[Paris]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel espace vert, créé en 1852 sous l'égide de [[Napoléon III]], est plus vaste que [[Central Park]] à [[New York]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel parc parisien, célèbre pour ses activités récréatives et culturelles, a accueilli l'exposition universelle de 1900 ? <!-- cm003 remplacée 2026-11-23 -->

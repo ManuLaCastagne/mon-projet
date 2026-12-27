@@ -55,11 +55,3 @@ Ces lettres, principalement adressées à sa fille, [[Madame de Grignan]], offre
 Un fait étonnant est que Madame de Sévigné aurait écrit entre 1350 et 1500 lettres tout au long de sa vie, un record à l'époque pour une femme de son rang, bien qu'une grande partie de sa correspondance ait été perdue.
 
 Elle est décédée le 17 avril 1696 au Château de [[Grignan]], où elle s'était installée pour passer ses derniers moments auprès de sa fille bien-aimée.
-
-###### Archives questions
-
-Quel écrivain français célèbre pour ses lettres, surtout adressées à sa fille [[Françoise de Grignan]], est née en 1626 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle épistolière, connue pour ses descriptions vives de la vie à la cour de [[Louis XIV]], a publié ses célèbres lettres dans l'année de sa mort en 1696 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, dont la correspondance est devenue une référence littéraire, a été témoin de l'épisode historique des poisons à la cour française au [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

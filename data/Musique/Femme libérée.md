@@ -48,9 +48,3 @@ Fait intéressant, bien que le groupe [[Cookie Dingler]] n'ait sorti qu'un seul 
 [[Christian Dingler]], le leader du groupe, a écrit cette chanson en s'inspirant des transformations sociétales et des changements dans la condition féminine durant les années 1980, mais ce que l'on sait moins, c'est qu'il l'a rédigée en seulement quelques heures, presque d'un seul trait.
 
 Un fun fact pour les amateurs de records : en 1984, [[Femme libérée]] se vend à plus de 700 000 exemplaires en France, un exploit pour un « one-hit-wonder » qui dépasse les prévisions faites par [[Christian Dingler]] lui-même.
-
-###### Archives questions
-
-Quelle chanson emblématique des années 1980 dépeint le quotidien d'une femme moderne et a permis au groupe [[Cookie Dingler]] de connaître un succès fulgurant ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la chanson sortie en 1984, écrite par [[Jean Schultheis]] et interprétée par le groupe français [[Cookie Dingler]], qui parle de l'indépendance féminine ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,13 +51,3 @@ Bien que sa carrière littéraire ait véritablement décollé dans les années 
 Un fait étonnant est que [[Douglas Kennedy]] parle couramment le français et a été décoré Chevalier de l'[[Ordre des Arts et des Lettres]] en 2007, un honneur rare pour un écrivain américain. 
 
 Ses œuvres, traduites dans plus de vingt langues, continuent de séduire un public mondial, confirmant son statut d'auteur incontournable du XXIe siècle.
-
-###### Archives questions
-
-Quel auteur américain a écrit le roman à succès [[Piège nuptial]] en 1994 qui a connu plusieurs rééditions sous différents titres, notamment [[Cul-de-sac]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier est connu pour sa maîtrise des récits ancrés dans des contextes géographiques variés, comme illustré dans son roman [[La Poursuite du bonheur]] publié en 2001 qui explore des thèmes de destinée et de choix ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain américain, fait chevalier des Arts et des Lettres en 2006, a publié "La Femme du Ve" et la trilogie "La Symphonie du hasard" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a connu une reconnaissance internationale avec son livre [[L'Homme qui voulait vivre sa vie]] en 1997, adapté en film avec [[Romain Duris]] dans le rôle principal en 2010 ? <!-- cm003 remplacée 2026-11-23 -->

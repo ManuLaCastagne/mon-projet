@@ -34,11 +34,3 @@ Cet escargot est principalement élevé dans des hélicicultures pour sa consomm
 Fait étonnant : le [[Petit-gris]] peut entrer en hibernation en scellant sa coquille avec un épais mucus, un comportement qui lui permet de survivre sans eau pendant plusieurs mois, notamment dans des climats froids ou secs. 
 
 En [[1972]], il a été établi que malgré sa petite taille, l'espérance de vie de cet escargot peut atteindre jusqu'à 5 ans, ce qui est relativement long pour un invertébré.
-
-###### Archives questions
-
-Quel escargot, considéré comme un emblème de [[Bourgogne]], est souvent dégusté en France lors des fêtes de fin d'année ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel type d'escargot est utilisé dans la célèbre recette à la sauce au vin blanc originaire de [[Lyon]], développée particulièrement au cours du XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel escargot terrestre, introduit accidentellement aux [[États-Unis]] à la fin du XIXe siècle, est devenu une espèce envahissante en raison de son succès de reproduction ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ Ces petits [[Insectes|insectes]] ailés sont particulièrement redoutés dans l'
 L'un des défis majeurs pour lutter contre les [[Aleurodes]] réside dans leur grande résistance aux pesticides, ce qui incite les scientifiques à rechercher des méthodes de contrôle biologique. 
 
 Fait intéressant, certaines espèces d'[[Aleurode]], comme celles rencontrées sur les plants de tomate, sont devenues un enjeu important pour les agriculteurs en raison de leur capacité à transmettre des virus phytopathogènes.
-
-###### Archives questions
-
-Quel ravageur détruit les plantes ornementales et les cultures maraîchères en suçant leur sève, provoquant le jaunissement des feuilles? <!-- cm003 archivée 2026-11-23 -->

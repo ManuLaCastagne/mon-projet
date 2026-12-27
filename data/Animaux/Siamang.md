@@ -36,7 +36,3 @@ L'une des caractéristiques les plus étonnantes du Siamang est son sac vocal di
 En 1963, le [[Siamang]] a officiellement été séparé des autres gibbons dans des classifications taxonomiques en raison de ses caractéristiques uniques, notamment son petit nombre de chromosomes, soit 50, par rapport à d'autres espèces de gibbons. 
 
 Cette espèce possède également une adaptation anatomique particulière : deux des orteils de ses pieds sont partiellement reliés par une membrane, d'où son nom latin "syndactylus".
-
-###### Archives questions
-
-En 2007, quel [[Primates|primate]] arboricole a été classé vulnérable par l'[[Union internationale pour la conservation de la nature (UICN)]] en raison de la perte de son habitat et du trafic illégal d'animaux? <!-- cm003 archivée 2026-11-23 -->

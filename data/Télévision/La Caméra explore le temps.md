@@ -43,9 +43,3 @@ Son dernier épisode a été diffusé en [[1966]], clôturant ainsi près d'une 
 Fait étonnant, elle fut l'une des premières émissions en France à utiliser la reconstitution dramatique, ce qui a contribué à rendre l'histoire plus accessible et vivante pour le grand public. 
 
 En raison de son approche novatrice, cet emblème de la télévision française a inspiré de nombreux formats similaires à travers le monde.
-
-###### Archives questions
-
-Quelle émission, historiquement reconnue pour sa réalisation innovante par [[Stellio Lorenzi]], a exploré des périodes variées de manière immersive et éducative à partir de [[1957]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission historique française, diffusée pour la première fois en [[1957]], a marqué les esprits par sa reconstitution dramatique des grands événements de l'histoire ? <!-- cm003 remplacée 2026-11-23 -->

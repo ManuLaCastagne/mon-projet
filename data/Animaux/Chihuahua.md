@@ -34,11 +34,3 @@ Originaire de l'État de [[Chihuahua]] au [[Mexique]], il est l'une des plus anc
 Célèbre dans la culture populaire, le Chihuahua est souvent associé à une personnalité courageuse et alerte, malgré sa petite taille.
 
 Fait étonnant : le [[Chihuahua]] détient le record du plus petit chien vivant jamais mesuré, un véritable atout pour des questions de quiz télévisés !
-
-###### Archives questions
-
-Quel animal de compagnie a été favorisé par l'impératrice [[Charlotte]] de [[Mexique]], épouse de [[Maximilien Ier]], dans les années 1860 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle race de chien a été marquée par son ADN comme étant la plus ancienne canine d'[[Amérique]], vivant en [[Mexique]] bien avant la période coloniale ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle race de chien a été reconnue officiellement par l'[[American Kennel Club]] en 1904 comme étant la plus petite du monde ? <!-- cm003 remplacée 2026-11-23 -->

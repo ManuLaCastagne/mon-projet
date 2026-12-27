@@ -67,11 +67,3 @@ Elle est célèbre pour son vieux quartier, également connu sous le nom de [[36
 Un fait étonnant concernant [[Hanoi]] est l'existence du [[Pont Long Biên]], un ouvrage emblématique conçu par l'architecte français [[Gustave Eiffel]] en 1899, qui fut un des premiers ponts à être bombardé pendant la [[Guerre du Vietnam]]. 
 
 Entourée de lacs, notamment le célèbre [[Lac Hoàn Kiếm]], Hanoi a une particularité rare pour une capitale asiatique : elle compte plus de lacs que toute autre grande ville asiatique, ce qui lui confère une atmosphère unique.
-
-###### Archives questions
-
-Quel est le nom de la capitale du [[Viêt Nam]], célèbre pour son [[Ancienne Ville]] et le mausolée de [[Hô Chi Minh]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abrite le célèbre [[Pont du Soleil Levant]], un pont en bois laqué rouge construit au [[XVIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville a été le site de la [[Conférence de Genève de 1954]] qui a mis fin à la [[guerre d'Indochine]] ? <!-- cm003 archivée 2026-11-23 -->

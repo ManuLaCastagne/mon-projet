@@ -42,9 +42,3 @@ Il apparaît notamment dans l'[[Odyssée]] d'[[Homère]], où il capture [[Ulyss
 Ce cyclope a également une histoire d'amour malheureuse avec la nymphe [[Galatée]], qui lui préfère le berger [[Acis]], une histoire racontée dans les [[Métamorphoses]] d'[[Ovide]], écrites au début du Ier siècle avant J.-C.
 
 Fait étonnant : [[Polyphème]] est devenu un personnage populaire au-delà des écrits classiques, apparaissant même dans des œuvres modernes telles que l'opéra "Acis et Galatée" de [[Georg Friedrich Haendel]], composé en 1718, démontrant l'influence durable de ce personnage mythologique à travers les siècles.
-
-###### Archives questions
-
-Quel personnage mythologique, connu pour avoir été aveuglé par [[Ulysse]], est reconnu pour être un cyclope ayant vécu sur l'île de [[Sicile]] selon les récits grecs anciens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cyclope, protagoniste d'un mythe célèbre, est souvent représenté dans l'art et la culture depuis l'époque de la [[Grèce antique]] jusqu'à nos jours, symbolisant la brutalité et l'isolement ? <!-- cm003 remplacée 2026-11-23 -->

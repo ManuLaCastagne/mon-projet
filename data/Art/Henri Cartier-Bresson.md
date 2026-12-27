@@ -51,13 +51,3 @@ En 1947, il co-fonde l'agence [[Magnum Photos]] avec [[Robert Capa]], [[David Se
 Un fait étonnant est que Cartier-Bresson est l'un des premiers photographes à avoir exposé au [[Musée du Louvre]] de son vivant, en 1955, une reconnaissance rare pour un photographe à cette époque. 
 
 Son concept de "l'instant décisif", qui consiste à capturer le moment parfait où tout se met en place pour une photographie saisissante, a influencé des générations d'artistes et reste un principe clé de l'art photographique.
-
-###### Archives questions
-
-Quel photographe est connu pour avoir popularisé le concept du "moment décisif" dans le domaine de la photographie ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Hey ! <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre photographe a cofondé l'agence [[Magnum Photos]] en 1947 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été le premier photographe à se voir exposer au [[Musée du Louvre]] de son vivant, en 2003 ? <!-- cm003 archivée 2026-11-23 -->

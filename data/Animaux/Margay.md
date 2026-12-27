@@ -34,11 +34,3 @@ Contrairement à la plupart des [[Félins|félins]], le [[Margay]] possède des 
 Il ressemble beaucoup à l'ocelot, mais il est plus petit et plus adapté à la vie dans les arbres, ce qui a souvent conduit à des confusions dans la classification historique, notamment lors des observations faites au début du XXe siècle. 
 
 Un fait étonnant à son sujet est que le [[Margay]] a la capacité de mimer les cris de détresse de certaines de ses proies pour les attirer, un comportement de chasse astucieux qui a été observé pour la première fois par des chercheurs en 2005.
-
-###### Archives questions
-
-Quel animal a été étudié par [[G. K. Brown|George Kenneth Brown]] en [[1960]] pour son aptitude unique à imiter les appels de ses proies, un trait qui a intrigué des biologistes lors de recherches au [[Parc national Monte Roraima]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel félin est capable de descendre des arbres la tête la première grâce à sa capacité à tourner ses chevilles à 180 degrés, un comportement observé pour la première fois en [[Sam Waterman|1942]] en [[Amazonie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel petit félin vivant dans les forêts tropicales, protégé par la [[Convention de Washington]] depuis [[1975]], est capable de sauter jusqu'à 3 mètres de haut pour attraper des oiseaux en vol ? <!-- cm003 archivée 2026-11-23 -->

@@ -51,11 +51,3 @@ Entourée par les montagnes des [[Sudètes]] au nord et par les [[Monts Métalli
 La ville de [[Prague]], capitale de la Bohême, est souvent surnommée la "[[ville aux cent clochers]]", abritant l'un des plus impressionnants châteaux médiévaux, le château de [[Prague]], dont la construction a commencé au 9ème siècle. 
 
 Fait étonnant, la Bohême est l'une des premières régions d'Europe à s'être distinguée par la production de la << bière au houblon >> au 10ème siècle, et elle demeure un centre de brassage de réputation mondiale, faisant d'elle une référence incontournable dans l'industrie brassicole.
-
-###### Archives questions
-
-Quelle région d'Europe centrale a donné naissance au style de vie nomade et artistique souvent décrit par le terme "[[bohémien]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom portait la région historique qui est désormais principalement située en [[République tchèque]], ayant été le centre du royaume médiéval au XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on la région centrale de l'actuelle [[République tchèque]] qui fut intégrée dans l'Empire austro-hongrois jusqu'en 1918 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,13 +34,3 @@ Un fait étonnant à leur sujet est que le cacatoès noir à queue rouge peut vi
 Reconnaissables à leur crête érectile, les cacatoès comptent environ 21 espèces différentes, comprenant le célèbre cacatoès rosalbin et le cacatoès à huppe jaune. 
 
 En 1993, le cacatoès de Leadbeater, également connu sous le nom de cacatoès banksien, a été désigné comme l'emblème aviaire de l'État de [[Victoria]] en [[Australie]].
-
-###### Archives questions
-
-Quel animal, appartenant à la famille des [[psittacidé]], a été le sujet d'une célèbre étude en [[Australie]], révélant sa capacité à mémoriser des séquences vocales complexes en [[2021]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau est célèbre pour sa capacité à imiter des sons, y compris des voix humaines, et a été l'objet d'une loi de protection stricte dans le [[Territoire du Nord]] en [[1999]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel oiseau, reconnaissable à sa huppe colorée érigée, est capable d'utiliser des outils pour se nourrir, un comportement observé par les scientifiques pour la première fois chez une espèce aviaire en [[2009]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel [[psittacidé]] forme parfois des groupes bruyants au sommet des arbres est doté d'un bec massif et crochu et est reconnaissable à ma huppe étagée et colorée ? <!-- cm003 remplacée 2026-11-23 -->

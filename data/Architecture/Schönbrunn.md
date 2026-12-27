@@ -47,7 +47,3 @@ Ancienne résidence d'été de la famille impériale des Habsbourg, il est inscr
 Un fait étonnant concernant Schönbrunn est qu'il abrite le plus vieux zoo encore en activité dans le monde, le [[Tiergarten Schönbrunn]], qui a ouvert ses portes en 1752. 
 
 Les jardins majestueux de Schönbrunn, couvrant 120 hectares, ont été conçus pour rivaliser avec ceux de [[Versailles]], rendant ce site un incontournable pour quiconque s'intéresse à l'art paysager et à l'histoire impériale.
-
-###### Archives questions
-
-Quel lieu a accueilli le célèbre [[Congrès de Vienne]] en 1814-1815, marquant un tournant diplomatique majeur dans l'histoire de l'Europe ? <!-- cm003 archivée 2026-11-23 -->

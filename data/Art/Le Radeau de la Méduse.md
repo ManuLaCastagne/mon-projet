@@ -48,9 +48,3 @@ Contrairement à ce que l'on pourrait penser, Géricault a passé plusieurs mois
 L'œuvre, mesurant environ 5 mètres sur 7 mètres, est aujourd'hui exposée au [[Musée du Louvre]] à [[Paris]] et est considérée comme une des toiles les plus emblématiques du mouvement romantique.
 
 Fait inédit, lors de sa première exposition au [[Salon de Paris]] en 1819, la peinture a suscité à la fois l'admiration et le scandale en raison de son réalisme dramatique, un contraste frappant avec les œuvres néoclassiques de l'époque.
-
-###### Archives questions
-
-Quel célèbre tableau se trouve au [[Musée du Louvre]] et est souvent cité comme un exemple frappant de la transition entre le [[classicisme]] et le [[romantisme]] dans l'art français? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle oeuvre d'art, exposée pour la première fois au [[Salon de Paris]] en 1819, est reconnue pour son grand format de 491 cm par 716 cm et pour sa puissante critique sociale envers les autorités françaises de l'époque? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Né en 1820, il est célèbre pour avoir refusé de monter sur le trône en 1871
 Fait surprenant, sa naissance le 29 septembre 1820 a été marquée par des célébrations nationales en France, car elle offrait une continuité à la lignée des Bourbons qui semblait en péril après la chute de son grand-père.
 
 [[Henri d'Artois]] est mort sans descendance en 1883, mettant fin à la lignée directe des Bourbons en France, ce qui a résonné comme un tournant majeur dans l'histoire monarchique du pays.
-
-###### Archives questions
-
-Quel aristocrate célèbre, exilé lors de l'avènement de la [[Deuxième République]] en [[1848]], est resté à l'écart des affaires politiques pendant la [[Troisième République]] ? <!-- cm003 archivée 2026-11-23 -->

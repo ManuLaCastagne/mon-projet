@@ -49,11 +49,3 @@ Il a coécrit plusieurs classiques du répertoire de [[Elvis Presley]] tels que 
 Un fait étonnant est que [[Mort Shuman]] a également marqué l'histoire de la chanson française en traduisant et adaptant les comédies musicales de [[Jacques Brel]], contribuant ainsi à leur succès international, ce qui est souvent méconnu. 
 
 Il est décédé en 1991, laissant derrière lui un héritage musical impressionnant, marqué par des titres inoubliables et des collaborations prestigieuses avec des artistes comme [[Gilbert Bécaud]].
-
-###### Archives questions
-
-Quel artiste a coécrit avec [[Doc Pomus]] de nombreux succès pour [[Elvis Presley]], notamment "[[Viva Las Vegas]]" en 1964 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur et interprète a écrit la bande originale du film français "[[Les Choses de la vie]]" en 1970, réalisé par [[Claude Sautet]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chanteur américain a interprété en français la célèbre chanson "[[Le Lac Majeur]]" sortie en 1972 ? <!-- cm003 remplacée 2026-11-23 -->

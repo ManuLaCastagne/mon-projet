@@ -48,7 +48,3 @@ Elle a connu un succès fulgurant avec son deuxième album, "21", publié en 201
 Un fait étonnant concernant [[Adele]] est qu'elle a été inscrite dans le [[Guinness World Records]] pour avoir simultanément un album en tête des classements britanniques et américains pendant plusieurs semaines lors de l'année 2012. 
 
 De plus, elle a interprété la chanson "[[Skyfall]]" pour le film éponyme de [[James Bond]] en 2012, remportant à cette occasion l'[[Oscar]] de la meilleure chanson originale.
-
-###### Archives questions
-
-Quelle artiste détient le record de l'album le plus rapidement vendu au [[Royaume-Uni]] en 2015 avec son album [[25]] ? <!-- cm003 remplacée 2026-11-23 -->

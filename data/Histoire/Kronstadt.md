@@ -44,7 +44,3 @@ Elle joue un rôle crucial en tant que base navale depuis sa fondation en [[1710
 Un fait étonnant peu connu est que [[Kronstadt]] a été le théâtre en [[1921]] de la rébellion des marins contre le gouvernement bolchevique, un événement marquant car ces marins avaient été autrefois des alliés clés lors de la [[Révolution d'Octobre]]. 
 
 Dans les années 1830, [[Kronstadt]] établissait des records avec son phare, qui était à l'époque l'une des premières structures de ce type à utiliser de la lumière électrique, une avancée technologique notable pour l'époque.
-
-###### Archives questions
-
-Quelle ville fortifiée sur une île du golfe de [[Finlande]] a été le théâtre de nombreuses batailles stratégiques, notamment lors de la [[guerre civile russe]] ? <!-- cm003 archivée 2026-11-23 -->

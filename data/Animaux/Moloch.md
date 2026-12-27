@@ -36,9 +36,3 @@ Ses épines proéminentes le protègent non seulement des prédateurs, mais lui 
 Bien qu'il mesure seulement entre 20 et 25 centimètres, [[Moloch]] est capable de parcourir jusqu'à un kilomètre par jour dans sa quête de nourriture. 
 
 Fait remarquable, cet animal fascinant peut vivre entre 15 et 20 ans dans son habitat naturel, ce qui est relativement long pour un reptile de sa taille.
-
-###### Archives questions
-
-Quel animal, découvert en [[1856]], porte un nom qui signifie "roi des lézards" en [[hébreu]] et arbore une apparence spectaculaire avec de nombreuses épines sur son corps lui servant de camouflage efficace ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment s'appelle le reptile également connu sous le nom de "dévorateur de fourmis" en raison de son régime alimentaire particulier, se nourrissant principalement de fourmis et de termites dans les régions désertiques ? <!-- cm003 remplacée 2026-11-23 -->

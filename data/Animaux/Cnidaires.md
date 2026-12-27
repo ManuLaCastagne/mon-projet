@@ -34,9 +34,3 @@ Dotés de cellules spécialisées appelées cnidocytes, ils peuvent délivrer de
 Fait étonnant : les méduses immortelles, comme la [[Turritopsis dohrnii]], sont capables de régénérer leurs cellules pour revenir à leur stade juvénile indéfiniment, une particularité biologique qui intrigue les scientifiques depuis sa découverte en 1988. 
 
 Les cnidaires possèdent un cycle de vie complexe alternant entre les formes de polypes et de méduses, et jouent un rôle clé dans les écosystèmes marins, contribuant à la formation des récifs coralliens, lesquels se développent depuis environ 500 millions d'années.
-
-###### Archives questions
-
-Quel embranchement animal possédant des cellules spécialisées appelées [[cnidocytes]] a été identifié pour la première fois par [[Jean-Baptiste Lamarck]] en [[1801]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle classe d'animaux est connue pour leur capacité à se reproduire par bourgeonnement, un processus observé pour la première fois en [[1891]] par le biologiste [[George Howard Parker]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -6,7 +6,3 @@ culture_g_justification: "Fruit tropical surtout rencontré dans des questions d
 ###### Questions
 
 Quel fruit d'un arbre de [[l'Amérique]] tropicale est traditionnellement utilisé pour fabriquer le "[[guiro]]" latino-américain?
-
-###### Archives questions
-
-Question : Quel fruit d'un arbre de [[l'Amérique]] tropicale est traditionnellement utilisé pour fabriquer le "[[guiro]]" latino-américain? <!-- cm072 deplacer 2026-12-23 -->

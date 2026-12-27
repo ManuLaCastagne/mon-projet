@@ -35,7 +35,3 @@ Certaines théories suggèrent que son culte a été particulièrement populaire
 Un fait étonnant sur [[Bélénos]] est qu'il est souvent comparé à [[Apollon]], le dieu grec, ce qui témoigne de l'influence syncrétique entre les cultures celtiques et romaines de l'époque. 
 
 Fait intéressant, une inscription dédiée à [[Bélénos]] a même été retrouvée à [[Vindonissa]] (en actuelle Suisse), ce qui atteste de l'étendue géographique de son culte au-delà des frontières traditionnelles celtiques.
-
-###### Archives questions
-
-Quel dieu [[celtique]] reçoit une fête en son honneur appelée [[Beltaine]], célébrée le 1er mai pour marquer le début de l'été ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

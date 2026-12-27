@@ -39,9 +39,3 @@ Une particularité de son règne est qu'il détient le record d'être monté deu
 Sous son règne, [[Philippe V]] a modernisé l'administration espagnole, inspiré par le modèle centralisé du royaume de France, et a introduit le style [[baroque]] à la cour, renforçant ainsi le prestige culturel de l'[[Espagne]].
 
 Il est décédé en 1746, laissant derrière lui un pays plus stable, mais toujours marqué par les conflits dynastiques et les rivalités européennes.
-
-###### Archives questions
-
-Quel roi d'Espagne, petit-fils de [[Louis XIV]], a commencé son règne sur le trône espagnol en [[1700]] à la suite de la guerre de Succession d'Espagne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel règne en Espagne commence une série de réformes connues sous le nom de [[Réformes des Bourbons]], lesquelles visaient à moderniser l'administration et ont été initiées au début du [[XVIIIe siècle]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

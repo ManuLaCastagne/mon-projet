@@ -41,7 +41,3 @@ En 56 av. J.-C., lors de la Guerre des Gaules, les [[Vénètes]] furent défaits
 Fait étonnant et peu connu, les [[Vénètes]] maîtrisaient d'impressionnantes techniques de navigation, leur permettant de commercer avec les [[Îles Britanniques]], un exploit rare pour l'époque qui souligne leur avance technologique et leur intrépidité maritime.
 
 Les principales villes sous contrôle vénète étaient leur capitale, [[Vannes]], connue à l'époque sous le nom de [[Darioritum]], et elles possédaient également de nombreux forts côtiers pour protéger leur territoire contre les invasions.
-
-###### Archives questions
-
-Quel peuple gaulois s'est rebellé contre l'[[Empire romain]] et a été finalement vaincu dans une bataille navale après avoir été assiégé dans leur capitale, après une confrontation en [[Bretagne]] en [[56 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

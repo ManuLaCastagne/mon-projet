@@ -51,9 +51,3 @@ Le tropique traverse de nombreux pays et territoires, notamment le [[Brésil]], 
 Un fait remarquable est que le [[Tropique du Capricorne]] bouge au fil des siècles due à la précession des équinoxes et, par conséquent, il est en moyenne d'environ 15 mètres plus au nord chaque année. 
 
 Ce déplacement est d'une ampleur telle qu'entre 2 000 et 2 100, le tropique aura migré de plus de 1,5 kilomètre, ce qui pourrait être une question intrigante pour un quiz de culture générale.
-
-###### Archives questions
-
-Quel est le nom du tropique traversé par l'océan [[Atlantique]], où se situe la constellation du [[Capricorne]] à partir de laquelle il tire son nom depuis environ 2000 ans ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le parallèle situé au sud de l'Équateur qui délimite la partie septentrionale de la zone tropicale et coupe entre autres les pays de [[Brésil]], [[Madagascar]] et [[Australie]] ? <!-- cm003 remplacée 2026-11-23 -->

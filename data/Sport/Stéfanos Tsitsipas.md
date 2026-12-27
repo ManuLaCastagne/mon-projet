@@ -43,9 +43,3 @@ Il est devenu professionnel en 2016 et s'est rapidement distingué en atteignant
 Un fait étonnant concernant [[Stéfanos Tsitsipas]] est qu'il est devenu le premier Grec à remporter un titre en [[Masters 1000]] lorsqu'il a triomphé à [[Montréal]] en 2019. 
 
 En 2019, il a également remporté les [[ATP Finals]], devenant ainsi le plus jeune vainqueur de cet événement depuis [[2001]], succédant à [[Lleyton Hewitt]].
-
-###### Archives questions
-
-Quel athlète a remporté le Masters de [[Monte-Carlo]] en [[2021]], devenant ainsi le premier Grec à remporter un tournoi [[ATP Masters 1000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de tennis grec est devenu le premier de son pays à atteindre la finale de l'Open de [[France]] en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

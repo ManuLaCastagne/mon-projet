@@ -38,11 +38,3 @@ La ville d'origine de ce sport sophistiqué et technique est [[Madrid]], d'où l
 Un fait étonnant peu connu est que l'escrime a été l'un des seuls quatre sports présentés à chaque édition des [[Jeux olympiques d'été]] depuis leurs débuts en [[1896]]. 
 
 Notamment, [[Aladar Gerevich]], de [[Hongrie]], détient le record du plus grand nombre de médailles d'or en escrime, ayant remporté six médailles d'or entre [[1932]] et [[1960]], un exploit difficile à égaler.
-
-###### Archives questions
-
-Quel sport a été le premier à introduire la catégorie féminine aux [[Jeux Olympiques|Jeux olympiques]] modernes lors des jeux de [[Paris]] en [[1924]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sport est pratiqué par [[Pierre de Coubertin]], le rénovateur des [[Jeux olympiques modernes]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel sport compte parmi ses compétitions celui qui a été introduit comme événement officiel lors des premiers [[Jeux Olympiques]] modernes en [[1896]] ? <!-- cm003 archivée 2026-11-23 -->

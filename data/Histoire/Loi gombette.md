@@ -43,7 +43,3 @@ Ce code juridique, aussi connu sous le nom de [[Lex Burgundionum]], avait pour b
 Fait étonnant, la [[Loi gombette]] est l'un des rares documents juridiques de l'époque à avoir explicitement mentionné des peines pour l'adultère, avec des amendes précises à payer, ce qui en fait l'un des premiers exemples de législation détaillée sur les relations conjugales en Europe.
 
 Une particularité intrigante est que, contrairement aux autres codes contemporains, la [[Loi gombette]] a autorisé certains droits à la défense des femmes, ce qui démontre une avancée notable pour les droits féminins à l'époque.
-
-###### Archives questions
-
-Quel texte législatif, rédigé à l'époque du Royaume [[Burgonde]], stipulait entre autres des règles pour la protection des femmes et des veuves, devenant ainsi un précurseur des droits de la personne dans l'ère mérovingienne ? <!-- cm003 remplacée 2026-11-23 -->

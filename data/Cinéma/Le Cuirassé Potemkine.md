@@ -50,15 +50,4 @@ Il est principalement reconnu pour sa scène célèbre des escaliers d'[[Odessa]
 
 Cette œuvre, centrée autour de la mutinerie du cuirassé en 1905, symbolise la lutte contre l'oppression et est souvent citée comme l'une des meilleures œuvres cinématographiques de tous les temps. 
 
-
 [[Le Cuirassé Potemkine]] est aussi connu pour son style novateur de montage qui a influencé de nombreux réalisateurs à travers les décennies.
-
-###### Archives questions
-
-Quel film de [[Sergueï Eisenstein]] sorti en 1925 est souvent cité comme un chef-d'œuvre du cinéma muet et réputé pour sa scène de l'escalier d'[[Odessa]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film soviétique, inspiré par la révolte de marins en 1905, est considéré comme un tournant marquant dans l'usage du [[montage cinématographique]] moderniste? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1926, dans quel film d'Eisenstein voit-on un landau dévaler les marches d'un escalier dans le port d'Odessa? <!-- cm003 archivée 2026-11-23 -->
-
-Quel long métrage a connu une interdiction en France jusqu'en 1953 en raison de sa portée révolutionnaire et de sa propagande politique? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,11 +51,3 @@ Il a également animé des émissions populaires comme [[Nouvelle Star]] entre 2
 Fait étonnant : en 2013, il détient le record de l'animateur ayant présenté le plus de saisons consécutives d'une émission de télé-réalité en France avec sept saisons de [[Secret Story]] à son actif.
 
 Issu d'une famille d'artistes, il est le petit-fils de la célèbre actrice [[Simone Signoret]] et du réalisateur [[Yves Allégret]].
-
-###### Archives questions
-
-Dans quelle émission de [[Télé-réalité]] lancée en 2001, [[Benjamin Castaldi]] était-il le présentateur principal sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur, connu pour avoir présenté [[Secret Story]] à partir de 2007, est le petit-fils de la célèbre actrice [[Simone Signoret]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a succédé à [[Jean-Pierre Foucault]] à la présentation de la première édition de [[Nouvelle Star]] sur [[M6]] en 2002 ? <!-- cm003 remplacée 2026-11-23 -->

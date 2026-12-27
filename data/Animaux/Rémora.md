@@ -30,11 +30,3 @@ Quel poisson à ventouse des pêcheurs de l'océan Indien attachaient-ils à une
 ###### Description
 
 Le rémora, également connu sous le nom de poisson-suceur, est un poisson de la famille des [[Echeneidae]]. Il possède un disque adhésif unique sur sa tête qui lui permet de se fixer facilement à des hôtes marins tels que les [[requins]], les [[tortues]] et même des [[bateaux]]. Un fait étonnant à propos du rémora est que certaines espèces peuvent rester attachées à leur hôte pendant plusieurs mois, voyageant ainsi sur de longues distances sans effort. Historiquement, le rémora était connu des [[Romains]] anciens : en 275 av. J.-C., on croyait même que leur pouvoir de fixation pouvait ralentir les navires, lors de la bataille de [[Mylae]].
-
-###### Archives questions
-
-Quel poisson, connu pour sa nage arrière unique en raison de sa nageoire dorsale modifiée en ventouse, s'attache souvent aux requins pour se déplacer ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal aquatique a été étudié par [[Charles Darwin]] pour sa capacité à former des relations commensales avec des hôtes marins, le protégeant des prédateurs en se tenant à proximité de ceux-ci ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom du poisson qui a été utilisé par des pêcheurs en [[Afrique de l'Est]] au [[19ème siècle]] pour attraper des tortues en attachant une ligne à sa queue ? <!-- cm003 remplacée 2026-11-23 -->

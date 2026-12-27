@@ -47,11 +47,3 @@ Fondateur de la célèbre équipe des [[Mousquemers]], il a co-inventé en 1943 
 Un fait étonnant et peu connu est que le navire de recherche de Cousteau, la [[Calypso]], a été à l'origine un dragueur de mines britannique pendant la [[Seconde Guerre mondiale]] avant d'être transformé en laboratoire flottant. 
 
 En 1960, il a également mené une campagne réussie pour protéger la mer Méditerranée de la décharge de déchets radioactifs, mettant en lumière son engagement précoce pour la préservation de l'environnement.
-
-###### Archives questions
-
-Quel explorateur et réalisateur a fondé en 1973 la société [[Cousteau Society]], axée sur la préservation des océans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre océanographe français a développé la caméra sous-marine en 1946 avec l'aide de [[Jean Painlevé]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre scientifique a co-inventé le scaphandre autonome en 1943 avec l'ingénieur [[Émile Gagnan]] ? <!-- cm003 remplacée 2026-11-23 -->

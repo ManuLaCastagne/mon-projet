@@ -48,11 +48,3 @@ Il est surtout connu pour ses œuvres à la fois fantastiques et moralisatrices,
 Un fait étonnant à propos de [[Jérôme Bosch]] est qu'il est l'un des rares artistes de son époque à avoir laissé très peu de documents personnels, rendant sa biographie mystérieuse et sujette à nombreuses spéculations. 
 
 Il est décédé en 1516, laissant derrière lui une vingtaine de tableaux qui continuent d'inspirer fascination et débat parmi les historiens de l'art.
-
-###### Archives questions
-
-Quel peintre néerlandais du XVe siècle, célèbre pour ses tableaux aux détails fantastiques, est né à [[Hertogenbosch]] vers 1450 et dont le nom est directement inspiré de sa ville natale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre est connu pour son tableau "[[Le Chariot de foin]]", une œuvre allégorique surprenante qui a été réalisée vers 1516, juste avant sa mort, pour illustrer la fragilité et la vanité des biens terrestres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a créé le [[triptyque]] "[[Le Jardin des délices]]", une œuvre majeure contenant des scènes de l’enfer qui ont grandement surpris par leurs détails macabres et imaginatifs depuis sa réalisation vers 1503-1515 ? <!-- cm003 remplacée 2026-11-23 -->

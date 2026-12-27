@@ -50,7 +50,3 @@ Il a remporté cinq fois consécutives le tournoi de [[Wimbledon]] de 1976 à 19
 Un fait étonnant à propos de [[Björn Borg]] est qu'il a pris sa retraite du tennis professionnel à l'âge précoce de 26 ans, en 1983, après avoir remporté 11 titres du Grand Chelem. 
 
 En 1979, il devient le premier joueur de l'histoire à gagner plus d'un million de dollars en une seule saison, marquant un tournant dans la popularité et la commercialisation du tennis.
-
-###### Archives questions
-
-Dans quel tournoi du [[Grand Chelem]], [[Bjorn Borg]] a-t-il remporté cinq titres consécutifs de [[Wimbledon]] entre 1976 et 1980 ? <!-- cm003 remplacée 2026-11-23 -->

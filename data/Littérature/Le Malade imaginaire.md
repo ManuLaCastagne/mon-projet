@@ -47,11 +47,3 @@ L'œuvre, demeurant l'une des pièces les plus étudiées de l'auteur, marque sa
 Fait étonnant, le malade imaginaire lui-même, le personnage d'Argan, souffre de maladies imaginaires, ce qui établit un parallèle ironique avec le véritable état de santé fragile de [[Molière]] lors de la création de la pièce.
 
 Un fait peu connu est le fait que [[Le Malade imaginaire]] établit un record pour son époque puisqu'il inclut, avec la collaboration de [[Marc-Antoine Charpentier]], l'intégration de compositions musicales qui en faisaient une véritable [[comédie-ballet]], un genre novateur pour le XVIIe siècle.
-
-###### Archives questions
-
-Dans quelle pièce de [[Molière]] représentée pour la première fois en [[1673]], le personnage principal, [[Argan]], simule-t-il la maladie pour attirer l'attention de son entourage ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de théâtre fut jouée le [[10 février 1673]] où l'auteur jouait le rôle principal et s'effondra sur scène au cours de la quatrième représentation ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel texte de [[Molière]] critique la médecine à travers un personnage obsédé par sa santé, marquant la dernière œuvre de l'auteur avant sa mort ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,9 +40,3 @@ Quel long-métrage humoristique parodie la vie de [[Jésus]], et présente une s
 ###### Description
 
 [[La Vie de Brian]], sorti en 1979, est une comédie britannique réalisée par le groupe [[Monty Python]]. Le film raconte les mésaventures de [[Brian Cohen]], né le même jour que [[Jésus]], ce qui entraîne une série de quiproquos hilarants. Situé en [[Judée]] sous domination romaine, il offre une satire mordante sur la religion et la politique de l'époque. Le film a été tourné principalement en [[Tunisie]], et il a suscité de nombreuses controverses en raison de son sujet provocateur, conduisant même à son interdiction temporaire dans certains pays, dont la [[Géographie/Norvège]].
-
-###### Archives questions
-
-Dans quelle œuvre cinématographique, réalisée par [[Terry Jones]], le personnage principal, [[Brian Cohen]], naît-il le même jour que [[Jésus]] dans une étable voisine ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film satirique des [[Monty Python]], sorti en 1979, a été vivement critiqué et interdit dans plusieurs pays en raison de son thème controversé sur la religion ? <!-- cm003 remplacée 2026-11-23 -->

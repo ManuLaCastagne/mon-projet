@@ -51,7 +51,3 @@ Les bâtiments principaux du musée, y compris le somptueux [[Palais d'Hiver]], 
 Un fait étonnant est que l'Ermitage possède une armée secrète de [[Félins|félins]], les « chats de l'Ermitage », qui vivent dans le sous-sol et jouent un rôle fondamental dans la protection des œuvres d'art contre les [[Rongeurs|rongeurs]] depuis que [[Pierre le Grand]] a introduit cette pratique au début du XVIIIe siècle.
 
 En plus de sa collection d'art mondialement reconnue, l'Ermitage détient le record de la seconde plus grande collection de tableaux au monde, après le [[Louvre]] à [[Paris]], ce qui en fait un incontournable pour les amateurs d'art et d'histoire.
-
-###### Archives questions
-
-Question : [[Musée étranger]] dont le 1er bâtiment fut construit par le [[Français]] [[Vallin de la Mothe]], je conserve notamment les 400 tableaux de la collection [[Crozat]]. Constitué sous l'impulsion d'une souveraine conseillée par [[Diderot]], j'abrite le plus grand ensemble de peintures françaises hors [[de France]]. Musée comptant environ 350 salles... <!-- cm072 corriger 2026-12-23 -->

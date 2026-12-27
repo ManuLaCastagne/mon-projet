@@ -49,7 +49,3 @@ En [[1870]], lors du siège de [[Paris]], il s'est échappé en montgolfière po
 En tant que fervent républicain, il joue un rôle crucial dans la transition vers la République après la chute du [[Second Empire]], et devient président de la Chambre des députés en [[1879]]. 
 
 Un fait étonnant concernant Gambetta est son célèbre discours de [[Bordeaux]] en [[1871]], au cours duquel, avec son enthousiasme contagieux, il parvient à réunir des soutiens pour la défense nationale malgré la capitulation française face à la [[Prusse]], un exploit oratoire souvent méconnu.
-
-###### Archives questions
-
-Quelle figure politique a proclamé la [[République française]] au [[Palais-Bourbon]] le 4 septembre [[1870]] ? <!-- cm003 remplacée 2026-11-23 -->

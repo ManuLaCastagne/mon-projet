@@ -30,7 +30,3 @@ Le [[Magnolia]], dont le nom scientifique est *Magnolia grandiflora*, appartient
 Ce magnifique arbre est réputé pour ses grandes fleurs blanches ou roses, qui dégagent un parfum envoûtant et fleurissent généralement au printemps, tandis que certains magnolias d'été apportent de la couleur jusqu'à la fin de l'été.  
 
 Aussi appelé parfois "fleur de la noblesse", le magnolia symbolise la dignité et la persévérance dans le langage des fleurs, et ses feuilles sont souvent utilisées pour la décoration en raison de leur texture lustrée et persistante.
-
-###### Archives questions
-
-Quel arbre est réputé pour ses grandes fleurs blanches ou roses, qui dégagent un parfum envoûtant ? <!-- cm003 archivée 2026-11-23 -->

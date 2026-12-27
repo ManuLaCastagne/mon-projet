@@ -43,11 +43,3 @@ Dans quelle ville se déroule « [[Coup de foudre à Notting Hill]] » (1999), a
 Un autre film emblématique est [[Skyfall]], le 23e opus de la saga [[James Bond]], sorti en 2012, qui met en scène des lieux emblématiques de Londres comme le quartier de [[Westminster]] et le siège du [[MI6]]. 
 
 Enfin, le film [[V for Vendetta]], sorti en 2005, propose une vision dystopique de Londres, avec des scènes mémorables autour de l'emblématique [[Big Ben]] et du [[Parlement britannique]].
-
-###### Archives questions
-
-Quelle ville est le lieu de résidence de l'un des plus anciens et prestigieux festivals de [[cinéma]], créé en 1957 et connu sous le nom de [[BFI London Film Festival]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville a accueilli la première projection cinématographique en couleurs publique en 1909, révolutionnant ainsi le [[cinéma]] moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville [[Charlie Chaplin]], né en 1889, a-t-il fait ses débuts au [[cinéma]] avant de devenir une légende à [[Hollywood]] ? <!-- cm003 remplacée 2026-11-23 -->

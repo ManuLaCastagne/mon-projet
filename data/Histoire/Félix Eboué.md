@@ -43,9 +43,3 @@ Il est particulièrement connu pour son ralliement à la [[France libre]] lors d
 Un fait étonnant le concernant est qu'il est le premier administrateur colonial d’ascendance africaine à être inhumé au [[Panthéon]], dès 1949, honorant ainsi son engagement pour la République. 
 
 [[Félix Éboué]] a également eu une carrière impressionnante en tant que gouverneur des colonies, notamment au [[Tchad]], de 1938 à 1944, où il mit en place des politiques novatrices qui promurent l'éducation et le développement économique local.
-
-###### Archives questions
-
-Qui est le seul homme politique d'[[Outre-mer]] à être inhumé au [[Panthéon]] en [[1949]] pour ses contributions exceptionnelles à la Résistance française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique guyanais fut le premier gouverneur général noir d'une colonie française en [[1936]], lorsqu'il fut nommé au [[Tchad]] ? <!-- cm003 remplacée 2026-11-23 -->

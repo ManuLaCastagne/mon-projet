@@ -47,7 +47,3 @@ Elle est née à [[Tiger Bay]], [[Cardiff]], le 8 janvier 1937 et a connu un suc
 Fait étonnant, [[Shirley Bassey]] est l'un des rares artistes à avoir enregistré trois thèmes de [[James Bond]] : pour les films ''Goldfinger'' (1964), ''[[Diamonds Are Forever]]'' (1971) et ''[[Moonraker]]'' (1979). 
 
 En 1959, elle devient la première artiste galloise à avoir un album en tête des ventes au [[Royaume-Uni]], marquant ainsi l'histoire de l'industrie musicale britannique.
-
-###### Archives questions
-
-Qui est la première chanteuse féminine à avoir eu un album dans le Top 20 des charts britanniques sur six décennies consécutives, des années 1960 aux années 2010 ? <!-- cm003 archivée 2026-11-23 -->

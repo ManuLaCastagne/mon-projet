@@ -38,11 +38,3 @@ Il est largement répandu à travers l'[[Europe]], l'[[Asie occidentale]] et l'[
 Dans la culture populaire, le [[Pigeon ramier]] est souvent associé à la paix et à l'amour, symbolisé par l'image de deux pigeons "roucoulant" ensemble.
 
 Un fait étonnant à propos de cet oiseau est qu'il possède la capacité unique de pouvoir boire en aspirant l'eau directement sans avoir besoin de lever la tête, contrairement à la plupart des autres oiseaux.
-
-###### Archives questions
-
-Quel est l'oiseau qui, en raison de sa population abondante dans les villes et campagnes d'[[Angleterre]] en 2023, est souvent considéré comme une espèce prolifique et envahissante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau, souvent chassé pour le sport ou la consommation, est connu pour sa capacité à avaler des glands entiers et contribue à la dispersion des graines de [[chêne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le plus grand oiseau de la famille des [[Columbidae]] que l'on trouve fréquemment en [[Europe]] et qui peut peser jusqu'à 600 grammes ? <!-- cm003 remplacée 2026-11-23 -->

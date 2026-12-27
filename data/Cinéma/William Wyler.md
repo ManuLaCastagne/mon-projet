@@ -51,9 +51,3 @@ Quel réalisateur remporte trois fois l'Oscar du meilleur réalisateur, pour ''[
 Il a dirigé le film épique [[Ben-Hur]] en 1959, qui a offert à l'industrie cinématographique un record de 11 Oscars. Né en Allemagne en 1902, Wyler a immigré aux [[États-Unis]] et est devenu une figure emblématique du cinéma américain au cours des décennies suivantes. 
 
 En 1946, il réalise [[Les Plus Belles Années de notre vie]], un film qui a brillamment capturé les défis rencontrés par les vétérans de retour de la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Quel réalisateur a été à la tête de trois films qui ont remporté le [[Best Picture]] aux [[Academy Awards]], dont [[Mrs. Miniver]] en 1942 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre réalisateur a dirigé [[Bette Davis]] dans son premier film ayant remporté l'Oscar de la meilleure actrice en 1938 avec [[Jezebel]] ? <!-- cm003 remplacée 2026-11-23 -->

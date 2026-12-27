@@ -46,7 +46,3 @@ Dans ce chef-d'œuvre cinématographique, l'acteur [[Russell Crowe]] incarne [[M
 Le film a remporté cinq Oscars lors de la 73e cérémonie des Oscar en 2001, dont celui du meilleur film et du meilleur acteur pour [[Russell Crowe]]. 
 
 La bande originale, composée par [[Hans Zimmer]] et [[Lisa Gerrard]], contribue également à l'atmosphère intense et émotionnelle du film, restant gravée dans la mémoire des spectateurs.
-
-###### Archives questions
-
-Se déroulant en Germanie à la fin du règne de l'empereur Marc-Aurèle au IIe siècle de notre ère. Réalisé par [[Ridley Scott]], avec [[Russell Crowe]] dans le rôle de Maximus, le fameux gladiateur, je suis… <!-- cm003 remplacée 2026-11-23 -->

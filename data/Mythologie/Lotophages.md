@@ -41,7 +41,3 @@ Une particularité étonnante est que, selon certaines analyses littéraires mod
 Les [[Lotophages]] ont été rencontrés par [[Ulysse]] et ses compagnons durant leur long voyage de retour vers [[Ithaque]], et cet épisode se situe précisément dans le livre IX de l'[[Odyssée]], écrit vers 800 av. J.-C., un texte souvent crédité d'avoir été compilé par [[Homère]] après des siècles de transmission orale.
 
 Si les [[Lotophages]] sont souvent associés à des légendes, certains érudits ont cherché à identifier leur localisation exacte, avec des théories suggérant qu'ils pourraient avoir vécu dans l'actuelle région du golfe de [[Gabès]] en [[Tunisie]], reliant une [[mythologie grecque]] à une géographie réelle.
-
-###### Archives questions
-
-Dans la [[mythologie grecque]], quel peuple résidant en [[Libye]] est décrit dans les récits de [[l'Odyssée]] pour avoir causé l'amnésie chez les hommes grâce à leur nourriture ? <!-- cm003 remplacée 2026-11-23 -->

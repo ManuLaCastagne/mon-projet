@@ -43,11 +43,3 @@ Elle est devenue la [[première femme]] noire à remporter un titre du Grand Che
 Un fait étonnant est qu'avant sa carrière professionnelle en tennis, elle fut également une joueuse accomplie de golf, devenant la première femme afro-américaine à rejoindre la [[Ladies Professional Golf Association]] (LPGA) en 1964.
 
 [[Althéa Gibson]] est souvent comparée à d'autres pionnières pour sa défense des droits civiques, notamment pour avoir brisé la barrière de couleur dans le tennis, semblable à [[Jackie Robinson]] dans le baseball.
-
-###### Archives questions
-
-En quelle année [[Althéa Gibson]] est-elle devenue la première femme afro-américaine à remporter le tournoi de [[Wimbledon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier du tennis a été le premier Afro-Américain à remporter un titre du [[Grand Chelem]] en simple lors de l'[[US Open]] de 1957 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la joueuse de tennis honorée par son intronisation au [[International Tennis Hall of Fame]] en 1971, après avoir brisé de nombreuses barrières raciales ? <!-- cm003 remplacée 2026-11-23 -->

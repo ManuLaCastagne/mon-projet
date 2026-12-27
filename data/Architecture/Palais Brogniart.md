@@ -39,11 +39,3 @@ Il servait à l'origine de siège à la [[Bourse de Paris]], jouant un rôle cen
 Un fait étonnant est que le bâtiment porte le nom de son architecte depuis 1808, soit bien avant son achèvement, ce qui est assez rare dans l'histoire architecturale.
 
 Avec ses colonnes corinthiennes impressionnantes, le [[Palais Brongniart]] reste aujourd'hui un symbole emblématique de l'architecture néoclassique française.
-
-###### Archives questions
-
-En quelle année le [[Palais Brongniart]] a-t-il été inauguré comme siège de la [[Bourse de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu historique d'[[architecture néoclassique]] à Paris, autrefois centre des échanges économiques, doit son nom au célèbre architecte [[Alexandre-Théodore Brongniart]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel bâtiment de Paris, devenu un centre événementiel, abritait autrefois jusqu'en 1987 la [[Bourse]] française dans ses locaux ? <!-- cm003 archivée 2026-11-23 -->

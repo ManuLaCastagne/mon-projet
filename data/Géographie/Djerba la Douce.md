@@ -46,7 +46,3 @@ Un fait étonnant à son sujet est qu'elle abrite la synagogue de [[La Ghriba]],
 [[Houmt Souk]], la capitale de Djerba, est célèbre pour ses souks animés et ses poteries traditionnelles, qui attirent de nombreux touristes chaque année. 
 
 Cette île est également un fascinant mélange de cultures, ayant été influencée par les [[Romains]], les [[Vandales]] et les [[Arabes]] à travers les siècles.
-
-###### Archives questions
-
-Quel est le nom de l'île où se tient chaque année le festival international de musique électronique connu sous le nom de [[Djerba Fest]] depuis 2014 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

@@ -47,9 +47,3 @@ Ce long-métrage, qui explore les complexités d'un procès lié à une mort mys
 Un fait étonnant est que [[Anatomie d'une chute]] a permis à [[Justine Triet]] de devenir la troisième femme seulement à remporter la Palme d'Or, une distinction prestigieuse dans l'histoire du cinéma.
 
 De plus, le film met en vedette l'actrice [[Sandra Hüller]], ajoutant encore une dimension exceptionnelle à cette œuvre déjà acclamée.
-
-###### Archives questions
-
-Quelle œuvre cinématographique met en scène [[Sandra Hüller]] dans un rôle principal et explore les mystères entourant la mort d'un écrivain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 2023 peut-on trouver une intrigue se concentrant sur une enquête judiciaire complexe après la mort suspecte d'un mari ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Le [[Pont Charles]], situé à [[Prague]], est un chef-d'œuvre architectural du
 Une caractéristique fascinante est que le pont a été édifié avec du grès et que l'une des superstitions de l'époque affirmait que des œufs avaient été mélangés dans le mortier pour renforcer sa solidité.
 
 Le pont est orné de 30 statues baroques, majoritairement installées entre les années 1683 et 1714, et est aujourd'hui une des attractions touristiques les plus emblématiques de Prague.
-
-###### Archives questions
-
-Quel pont a été construit sous le règne du roi [[Charles IV (empereur du Saint-Empire)]] en 1357, reliant les quartiers historiques de [[Mala Strana]] et de [[Old Town]] à [[Prague]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice, achevé en 1402, est considéré comme l'une des plus grandes prouesses architecturales de la période gothique en [[Europe centrale]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre pont de [[Prague]] abrite une série de 30 statues de saints, ajoutées principalement entre le [[XVIIe]] et le [[XVIIIe]] siècle, contribuant à son statut de monument historique? <!-- cm003 remplacée 2026-11-23 -->

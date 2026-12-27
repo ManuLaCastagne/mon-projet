@@ -42,9 +42,3 @@ Cette bataille marqua une victoire décisive pour les alliés sous le commandeme
 Un fait étonnant est que c'est à la suite de cette bataille que la ville de [[Magenta]] donna son nom à la teinture pourpre "magenta", découverte peu après par le chimiste français [[François-Emmanuel Verguin]] en l'honneur de cette victoire. 
 
 Le combat fut particulièrement intense et sanglant, causant environ 9 700 pertes du côté des Français et Sardes, et environ 11 000 du côté autrichien, soulignant ainsi le degré de détermination des forces en présence.
-
-###### Archives questions
-
-Quel événement de [[1859]] a conduit à l'introduction d'un mot pour désigner une nouvelle teinture rouge-violet découverte après la [[bataille]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel affrontement célèbre a donné son nom à l'une des stations du métro parisien ouverte en [[1903]] sur la ligne 5 du [[métro de Paris]] ? <!-- cm003 archivée 2026-11-23 -->

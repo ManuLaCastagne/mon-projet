@@ -54,14 +54,6 @@ Un fait étonnant est que le [[Shannon]], le plus long fleuve d'Irlande et des �
 
 En 1937, l'Irlande a adopté une nouvelle constitution qui fixe le nom de l'État : [[Éire]] en irlandais, Ireland en anglais.
 
-###### Archives questions
-
-En décembre 1921, à quel [[Etat]] le [[traité de Londres]] donne-t-il naissance ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel pays, souvent surnommé l'[[île émeraude]], possède la plus grande densité de [[sites du patrimoine mondial de l'UNESCO]] par km² en [[Europe]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle nation est connue pour avoir édicté une loi en 1997 interdisant de fumer à bord de tous les [[avions]] à destination ou en provenance du pays, devenant le premier pays à le faire au niveau mondial ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 Un fait étonnant est que le [[Shannon]], le plus long fleuve d'Irlande, s'étend sur 360 kilomètres, établissant ainsi un record national et jouant un rôle crucial dans le transport et l'économie depuis le début du XVe siècle. <!-- cm034 corrigée 2026-11-25 -->

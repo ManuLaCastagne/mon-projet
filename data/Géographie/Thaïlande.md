@@ -47,9 +47,3 @@ La capitale, [[Bangkok]], est non seulement un centre économique bouillonnant m
 Le pays est marqué par le fleuve [[Chao Phraya]], qui traverse la plaine centrale avant de se jeter dans le golfe de [[Thaïlande]], constituant une voie de transport essentielle. 
 
 Fait étonnant, la [[Thaïlande]] abrite le plus court chemin de fer du monde, long de seulement 92 mètres à [[Bangkok]], ce qui en fait un détail intriguant pour les amateurs de records insolites.
-
-###### Archives questions
-
-Quel pays d'Asie du Sud-Est est le seul qui n'a jamais été colonisé par une puissance européenne, notamment pendant la période impérialiste du XIXe siècle ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation asiatique est célèbre pour avoir inauguré le [[Festival des Singes]] à [[Lopburi]] en 1989 où des centaines de kilogrammes de fruits et légumes sont offerts aux singes chaque année ? <!-- cm003 remplacée 2026-11-23 -->

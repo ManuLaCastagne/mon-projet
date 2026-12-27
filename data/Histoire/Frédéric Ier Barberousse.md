@@ -43,11 +43,3 @@ Couronné empereur en [[1155]], il a passé une grande partie de son règne à t
 Un fait étonnant le concernant est sa participation à la [[Troisième croisade]], durant laquelle il se noya dans la rivière [[Saleph]] en [[1190]], alors qu'il tentait de traverser à cheval, un incident malheureux qui souligna les dangers imprévus des expéditions militaires médiévales. 
 
 Sa mort tragique marqua la fin de son rêve de reconquête de [[Jérusalem]] et affaiblit considérablement la coalition chrétienne lors de cette croisade.
-
-###### Archives questions
-
-Quelle figure historique, reconnue à la fois pour ses campagnes militaires et ses ambitions de réforme juridique, était également surnommée "[[Barberousse]]" en raison de sa barbe distinctive ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel empereur du Saint-Empire romain germanique, couronné en [[1155]], est connu pour avoir tenté d'établir la suprématie impériale sur les villes de [[Lombardie]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain a péri en [[1190]] en tentant de traverser une rivière lors de la [[troisième croisade]], un évènement qui a provoqué un impact majeur sur le moral de ses troupes ? <!-- cm003 remplacée 2026-11-23 -->

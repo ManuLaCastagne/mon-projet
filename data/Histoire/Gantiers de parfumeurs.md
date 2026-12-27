@@ -35,11 +35,3 @@ Les [[Gantiers de parfumeurs]] étaient des artisans spécialisés du Moyen Âge
 Un fait étonnant est que ces artisans cherchaient également à combattre les mauvaises odeurs et les maladies en imprégnant leurs créations de parfums élaborés, ce qui fut l'une des premières applications de la parfumerie en dehors des cosmétiques.
 
 La pratique des gants parfumés fut notamment popularisée par [[Catherine de Médicis]] qui, selon la légende, a introduit en France cette tradition venue d'Italie pour se prémunir des poisons et des odeurs indésirables.
-
-###### Archives questions
-
-Quelle était la profession des membres de la corporation ayant été réunie avec celle des [[apothicaires]] pour former la corporation des parfumeurs par un arrêt royal en [[1656]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel était le métier initial de [[Jean-Paul Guerlain]] avant de fonder sa maison de parfumerie en [[1828]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel métier, associant la fabrication de gants et l'élaboration de parfums, est reconnu par une charte royale sous [[Louis XIV]] en [[1709]] ? <!-- cm003 archivée 2026-11-23 -->

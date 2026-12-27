@@ -36,11 +36,3 @@ Il est principalement réparti dans les eaux côtières de l'océan Indien et de
 Un fait étonnant à propos du [[Dugong]] est sa longévité impressionnante ; il peut vivre jusqu'à 70 ans, ce qui est rare pour un mammifère marin. 
 
 En 1820, [[Heinrich Kuhl]], un naturaliste allemand, a été l'un des premiers scientifiques à décrire de manière détaillée l'espèce du [[Dugong]].
-
-###### Archives questions
-
-Quelle créature, mentionnée dans les écrits de l'explorateur [[William Dampier]] au XVIIe siècle, est un parent des lamantins mais se trouve principalement dans les eaux de l'[[Océan Indien]] et du [[Pacifique Ouest]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cousin éloigné du [[morse]] et du [[lamantin]] a une queue en forme de [[fluke]] plutôt qu'une queue arrondie et a été fortement chassé au XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Cet animal marin est souvent confondu avec une [[sirène]] en raison de sa forme et de son comportement dans l'eau. <!-- cm003 archivée 2026-11-23 -->

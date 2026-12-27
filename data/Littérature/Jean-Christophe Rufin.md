@@ -48,7 +48,3 @@ Quel écrivain, pionnier de [[Médecins sans frontières]], a présidé [[Action
 Fait peu connu, [[Jean-Christophe Rufin]] a été l'un des plus jeunes membres élus de l'[[Académie française]] en 2008, alors qu'il avait seulement 56 ans, ce qui fait de lui un recordman de précocité dans cette institution renommée.
 
 Récompensé par le [[Prix Goncourt]] en 2001 pour son roman "[[Rouge Brésil]]", il s’est distingué par sa capacité à mêler histoire et fiction tout en captivant les lecteurs par son style narratif unique.
-
-###### Archives questions
-
-Quel auteur est connu pour être un co-fondateur de l'organisation [[Médecins sans frontières]] et a servi en tant que président de [[Action contre la faim]] dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -35,7 +35,6 @@ Quel auteur-compositeur-interprète a remporté le [[Grand Prix]] du [[disque de
 
 Quel auteur-compositeur-interprète, né au Caire en 1930, a été reçu à l'École nationale des ponts et chaussées ?
 
-
 ###### Description
 
 [[Guy Béart]] est un chanteur et compositeur français né à [[Le Caire]], en Égypte, le 16 juillet 1930. 
@@ -45,7 +44,3 @@ Bien que célèbre pour ses chansons, il est également connu pour avoir animé 
 Un fait étonnant à son sujet est qu'il a obtenu un diplôme d'ingénieur à l'École nationale supérieure des ponts et chaussées, démontrant une facette peu connue de sa vie avant de se consacrer entièrement à la musique. 
 
 [[Guy Béart]] est décédé le 16 septembre 2015 à [[Garches]], laissant derrière lui un riche héritage musical avec des titres intemporels comme "L'Eau vive".
-
-###### Archives questions
-
-Quel chanteur égyptien né en 1930 est diplômé de l'école des Ponts et Chaussées ? <!-- cm003 remplacée 2026-11-23 -->

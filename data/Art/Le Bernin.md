@@ -52,9 +52,3 @@ Il est célèbre pour ses œuvres monumentales comme la colonnade de la basiliqu
 Un fait étonnant peu connu est que [[Le Bernin]] a achevé une sculpture intitulée "Le Viol de Proserpine" en seulement sept mois, de 1621 à 1622, ce qui est remarquable pour un travail si élaboré et réaliste dans ses détails. 
 
 En plus de la sculpture, [[Le Bernin]] a également été un acteur clé dans le développement de l'architecture théâtrale et la conception de l'emblématique Fontaine des Quatre Fleuves, inaugurée en 1651 sur la place [[Piazza Navona]] à [[Rome]].
-
-###### Archives questions
-
-Quel artiste [[baroque]] a conçu la colonnade de la [[Basilique Saint-Pierre]] du [[Vatican]] entre 1656 et 1667 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel maître de l'art [[baroque]] a créé la fontaine des [[Quatre-Fleuves]], située sur la [[Piazza Navona]] à [[Rome]] en 1651 ? <!-- cm003 remplacée 2026-11-23 -->

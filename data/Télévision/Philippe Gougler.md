@@ -49,9 +49,3 @@ Après avoir rejoint l'émission en [[2011]], il a parcouru des dizaines de pays
 Un fait étonnant à son sujet : il a déjà fait l'expérience d'un trajet en train en [[Corée du Sud]] où il a battu son propre record de vitesse télévisé, atteignant des pointes à [[350 km/h]] à bord du célèbre [[KTX]] (Korea Train Express).
 
 Avant sa carrière dans les émissions de voyage, il a également travaillé sur divers reportages pour des chaînes comme [[TF1]] et [[France 3]], apportant une grande richesse à son expérience médiatique.
-
-###### Archives questions
-
-Qui a lancé en [[2020]] le concept de l'émission "[[Faut pas rêver]]" sur [[France 3]], marquant un renouvellement dans le domaine des documentaires de voyage ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur de télévision a étudié à [[Sciences Po Strasbourg]] avant de se diriger vers le journalisme ? <!-- cm003 remplacée 2026-11-23 -->

@@ -34,7 +34,3 @@ Parmi les différentes espèces de tréponèmes, le [[Treponema pallidum]] est p
 Un fait historique intéressant est que la syphilis a fait l'objet de nombreuses recherches après le tristement célèbre volet de l'étude [[Tuskegee Syphilis Study]] menée aux [[États-Unis]], où des hommes afro-américains ont été injustement privés de traitement.
 
 Les tréponèmes jouent également un rôle dans diverses recherches médicales contemporaines, aidant à développer des stratégies plus efficaces pour le diagnostic et le traitement des maladies qu'ils causent.
-
-###### Archives questions
-
-Quel terme scientifique désigne le type de bactéries, tel le [[Tréponema pallidum]], qui peut cibler les humains et transmettre la [[syphilis]] ? <!-- cm003 archivée 2026-11-23 -->

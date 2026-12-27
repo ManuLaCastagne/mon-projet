@@ -48,11 +48,3 @@ Né le 5 octobre 1989 à [[Westlake]], en [[Ohio]], il est connu pour son impres
 En 2020, [[Travis Kelce]] est devenu le premier tight end de l'histoire de la [[NFL]] à accumuler plus de 1 000 yards de réception lors de cinq saisons consécutives. 
 
 Son frère aîné, [[Jason Kelce]], joue également en [[NFL]], au poste de centre pour les [[Philadelphia Eagles]].
-
-###### Archives questions
-
-En quelle année [[Travis Kelce]] a-t-il été sélectionné pour sa première fois au [[Pro Bowl]], représentant ainsi les [[Kansas City Chiefs]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement télévisé de 2023 a marqué une apparition très médiatisée de [[Travis Kelce]], où il a été vu en compagnie de la célèbre chanteuse [[Taylor Swift]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle université [[Travis Kelce]] a-t-il joué au football américain avant de se joindre à la [[NFL]] et d'être repêché par les [[Kansas City Chiefs]] ? <!-- cm003 remplacée 2026-11-23 -->

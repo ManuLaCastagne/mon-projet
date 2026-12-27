@@ -47,9 +47,3 @@ En plus de sa carrière d'écrivaine, elle a été journaliste pour [[L'Express]
 Un fait étonnant est que sous son nom de plume, elle a écrit le livre "Les Écrivains", qui a été finaliste pour le prix [[Goncourt]] en 1960, une distinction prestigieuse dans le domaine littéraire français.  
 
 Outre sa carrière littéraire et journalistique, elle a contribué à la fondation de la maison d'édition [[éditions Belfond]], qui a publié de nombreux auteurs français contemporains.
-
-###### Archives questions
-
-Quelle romancière et critique littéraire a accompagné la création de [[L'Express]] en [[1953]] avant de siéger au jury du [[prix Femina]] de [[1981]] à [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle auteure française, ayant publié environ une centaine d'ouvrages, a vu son livre [[La Maison de jade]] être adapté au cinéma par [[Nadine Trintignant]] en [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->

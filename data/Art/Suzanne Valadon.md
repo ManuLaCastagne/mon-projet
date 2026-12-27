@@ -52,7 +52,3 @@ Elle fut la [[première femme]] admise à la [[Société Nationale des Beaux-Art
 Un fait étonnant sur [[Suzanne Valadon]] est qu'elle a été la mère de [[Maurice Utrillo]], célèbre peintre de rues parisiennes, et cette mère-fils duo est le seul à avoir tous deux leurs œuvres exposées au [[Musée du Louvre]] à des fins pédagogiques. 
 
 Elle a également été une icône dans la boème parisienne, posant pour des artistes renommés comme [[Pierre-Auguste Renoir]] et [[Henri de Toulouse-Lautrec]].
-
-###### Archives questions
-
-Quel modèle d'artiste célèbre est devenue une peintre reconnue au début du [[XXe siècle]] et est née en 1865 sous le nom de [[Marie-Clémentine Valadon]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,7 +23,6 @@ culture_g_justification: "Général emblématique de la Seconde Guerre mondiale 
 revue_claude: 2026-12-24
 ---
 
-
 ![Image de Patton](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/General_George_Patton_by_Robert_F._Cranston%2C_Lee_Elkins%2C_and_Harry_Warnecke%2C_1945%2C_color_carbro_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg/960px-thumbnail.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
@@ -40,7 +39,3 @@ Il a dirigé avec succès la Troisième Armée des États-Unis lors de la libér
 [[George S. Patton]] était réputé pour ses talents de stratège et ses méthodes parfois controversées qui ont pourtant assuré de nombreuses victoires décisives durant le conflit. 
 
 Décédé en 1945 à [[Heidelberg]], il est encore aujourd'hui une figure emblématique étudiée pour ses tactiques militaires audacieuses et son leadership charismatique.
-
-###### Archives questions
-
-Quel général né en [[1885]] et connu pour ses stratégies militaires audacieuses et sa participation à la [[campagne d'Afrique du Nord]]? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

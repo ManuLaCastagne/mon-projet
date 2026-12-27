@@ -44,9 +44,3 @@ Célèbre pour avoir bousculé le paysage médiatique, [[Al Jazeera]] a été la
 Un fait étonnant est qu'en [[2006]], [[Al Jazeera]] est devenue la première chaîne d'information arabe à lancer une chaîne en anglais, élargissant ainsi son audience mondiale et marquant l'entrée de ce réseau dans le bloc des médias anglophones mondiaux. 
 
 La chaîne a souvent fait l'objet de controverses, ayant été interdite à plusieurs reprises dans certains pays pour sa couverture jugée sensible ou controversée.
-
-###### Archives questions
-
-Quel réseau a lancé un service anglophone en [[2006]] pour élargir son audience mondiale et concurrencer [[BBC World News]] et [[CNN]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle chaîne a couvert en direct les événements du [[Printemps arabe]] en [[2011]], offrant une perspective différente de celle des médias occidentaux ? <!-- cm003 remplacée 2026-11-23 -->

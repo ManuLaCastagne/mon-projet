@@ -43,7 +43,3 @@ Les victimes de [[Jack l'Éventreur]], principalement des prostituées, ont souv
 Un fait étonnant peu connu est que les crimes de [[Jack l'Éventreur]] ont contribué à l'utilisation du terme "profilage criminel", car la police de l'époque a tenté de dresser un portrait psychologique de l'assassin pour la première fois. 
 
 Malgré une enquête intense, qui a conduit à l'identification de nombreux suspects, l'identité de [[Jack l'Éventreur]] reste un mystère, et il n'a jamais été arrêté, ce qui en fait l'un des cas de meurtres non résolus les plus notoires de l'histoire.
-
-###### Archives questions
-
-Quel mystérieux criminel, actif à la fin du XIXe siècle, a été lié à des lettres signées par le pseudonyme "From Hell" ? <!-- cm003 remplacée 2026-11-23 -->

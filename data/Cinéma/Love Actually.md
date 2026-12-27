@@ -42,9 +42,3 @@ Dans quel film de 2003 [[Bill Nighy]] joue-t-il Billy Mack, rockeur sur le décl
 ###### Description
 
 [[Love Actually]] est une comédie romantique britannique réalisée par [[Richard Curtis]] et sortie en 2003. Le film est célèbre pour son casting d'ensemble étoilé, comprenant des acteurs tels que [[Hugh Grant]], [[Colin Firth]], [[Emma Thompson]], et [[Keira Knightley]]. Se déroulant durant la période de [[Noël]], il explore les histoires d'amour entrelacées de plusieurs personnages à [[Londres]]. La musique du film, notamment la chanson emblématique "[[Christmas Is All Around]]" interprétée par [[Bill Nighy]], a également marqué les esprits et contribue à l'atmosphère chaleureuse de l'œuvre.
-
-###### Archives questions
-
-Quel film de [[Richard Curtis]] inclut une scène mémorable où le personnage de [[Andrew Lincoln]] brandit des pancartes pour déclarer son amour, devenant une icône des films de Noël ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film [[Bill Nighy]] interprète-t-il une version humoristique de la chanson "Love Is All Around", rebaptisée "Christmas Is All Around", ajoutant une touche comique et musicale à l'intrigue du film ? <!-- cm003 remplacée 2026-11-23 -->

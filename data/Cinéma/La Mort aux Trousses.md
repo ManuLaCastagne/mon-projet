@@ -43,9 +43,3 @@ Le film américain "[[La Mort aux Trousses]]", réalisé par [[Alfred Hitchcock]
 La bande-son, tout aussi mémorable, est composée par [[Bernard Herrmann]], collaborateur fréquent de [[Alfred Hitchcock]], renforçant efficacement le suspense tout au long du film.
 
 Distribué par [[Metro-Goldwyn-Mayer]], le film est une grande réussite commerciale et critique, et a même été nommé pour trois Oscars lors de la cérémonie de 1960.
-
-###### Archives questions
-
-En 1959, dans quel film d'A.Hitchcock, Cary Grant recontre-t-il Eva Marie Saint dans un train allant vers [[Chicago]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique de 1959 marque le début du célèbre thème musical composé par [[Bernard Herrmann]] pour le générique qui accompagne les aventures rocambolesques de [[Roger Thornhill]] ? <!-- cm003 archivée 2026-11-23 -->

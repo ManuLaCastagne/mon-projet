@@ -52,7 +52,3 @@ Son style se caractérise par des formes géométriques épurées et des couleur
 En 1942, il achève l'œuvre "Broadway Boogie Woogie" peu avant sa mort en 1944 à [[New York]], une peinture inspirée par le dynamisme de la ville qui, étonnamment, lui a pris près de deux ans à finaliser. 
 
 Malgré son style rigoureusement géométrique, [[Mondrian]] était fasciné par la danse et les rythmes musicaux, ce qui a souvent influencé la composition vibrante et dynamique de ses œuvres.
-
-###### Archives questions
-
-Quel peintre est célèbre pour avoir déménagé à [[New York]] en 1940, où il a été fortement influencé par la musique [[jazz]], ce qui a inspiré son œuvre "[[Broadway Boogie Woogie]]" en [[1942-1943]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

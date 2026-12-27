@@ -43,7 +43,3 @@ Créée en 1943, cette division joua un rôle crucial dans la libération de [[P
 Peu de gens savent que la 2e DB fut également la première unité alliée à pénétrer dans le [[Nazi Reich]] en occupant la ville de [[Strasbourg]] en novembre 1944, une victoire symbolique confirmant leur audacieuse traversée de la [[ligne Maginot]].
 
 En 1945, après les combats en [[Alsace]], la division participa à des campagnes en [[Allemagne]], finissant la guerre près du [[Berghof]], résidence secondaire d'[[Adolf Hitler]], ce qui en fit une des rares unités à arriver jusqu'à la retraite du Führer.
-
-###### Archives questions
-
-Quelle division blindée, engagée dans les [[Alliés]] durant la [[Seconde Guerre mondiale]], est la première à entrer dans [[Strasbourg]] le 23 novembre [[1944]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,9 +46,3 @@ Ce groupe d'îles appartient à la famille [[Borromeo]] depuis le XIIe siècle, 
 Un fait étonnant à noter est que [[Isola Madre]] est la plus grande des îles Borromées et abrite un jardin botanique parmi les plus anciens d'Italie, établi dès 1823.
 
 Ces îles offrent également un décor spectaculaire avec une vue imprenable sur les Alpes, inspirant auteurs et peintres européens depuis des siècles.
-
-###### Archives questions
-
-Quel archipel d'[[Italie]] est célèbre pour ses somptueux jardins et ses constructions baroques, notamment l'[[Isola Bella]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble d'îles a été fréquemment visité par des personnalités comme [[Napoléon Bonaparte]] et la [[Reine Victoria]] grâce à leurs attraits paysagers exceptionnels au XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

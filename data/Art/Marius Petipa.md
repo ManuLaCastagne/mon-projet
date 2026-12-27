@@ -54,7 +54,3 @@ Né en 1818, Petipa a orchestré plus de cinquante ballets, dont des chefs-d'œu
 Un fait étonnant concernant Petipa est qu'il a collaboré avec l'éminent compositeur [[Piotr Ilitch Tchaïkovski]] et a initié certaines des révisions chorégraphiques les plus significatives du ballet classique, laissant une empreinte indélébile sur des œuvres qui sont encore à ce jour des piliers du répertoire mondial.
 
 Sa carrière, qui s'étend sur plus de cinquante ans, a débuté en Russie en 1847, marquant ainsi le début de son influence indéfectible sur l'essor de la danse classique à l'international.
-
-###### Archives questions
-
-Quel artiste est à l'origine de la production de plus de 50 ballets dont [[La Bayadère]] en 1877, marquant un tournant dans l'histoire du [[ballet classique]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

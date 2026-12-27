@@ -40,9 +40,3 @@ Sa capitale est [[Jackson]], fondée en 1821, qui est également la plus grande 
 Un fait étonnant concernant le [[Mississippi (état)]] est qu'il possède le record des plus grandes inondations enregistrées sur le [[Mississippi (fleuve)]], notamment celle dévastatrice de 1927, une véritable catastrophe naturelle. 
 
 Le [[Mississippi (état)]] est aussi connu pour son climat doux et ses paysages diversifiés, allant des collines verdoyantes aux plaines fertiles du delta, ce qui le rend propice à l'agriculture, en particulier la culture du coton et du soja.
-
-###### Archives questions
-
-Quel État abrite la ville nommée [[Tupelo]] où [[Elvis Presley]] est né le 8 janvier 1935, avant de devenir l'un des artistes musicaux les plus influents du XXe siècle ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel état des USA a pour capitale Jackson ? <!-- cm003 remplacée 2026-11-23 -->

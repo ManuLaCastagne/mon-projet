@@ -29,7 +29,3 @@ Quelle substance, contenant essentiellement des oxydes d'alumine et de silice, e
 ###### Description
 
 La "chamotte" est une argile réfractaire, souvent constituée de silice et d'alumine, qui a été cuite puis broyée en poudre. Elle est principalement utilisée dans le domaine de la céramique et de la poterie pour fabriquer des matériaux résistants aux hautes températures, comme les briques réfractaires. Historiquement, la chamotte a joué un rôle crucial dans l'évolution de la céramique industrielle, facilitant le développement de fours et de structures capables de résister à des conditions extrêmes de chaleur. Une anecdote surprenante est que la chamotte a été massivement utilisée dans la construction de [[la cathédrale Notre-Dame de Paris]] lors de sa restauration au XIXe siècle pour ses propriétés réfractaires inégalées à l'époque.
-
-###### Archives questions
-
-Comment appelle-t-on en anglais le composant ajouté aux pâtes argileuses pour renforcer la texture et prévenir les fissures, surtout connu sous le nom de « grog » ? <!-- cm003 archivée 2026-11-23 -->

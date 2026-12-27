@@ -54,9 +54,3 @@ Connu pour ses représentations de la vie nocturne parisienne, notamment à [[Mo
 Un fait étonnant à son sujet est qu'il mesurait seulement 1,52 mètre en raison d'une maladie génétique qui interrompit la croissance de ses jambes, un détail qui ne l'empêcha pas de réaliser une œuvre aussi vaste qu'influente.
 
 Toulouse-Lautrec est décédé en 1901, mais son héritage artistique continue de fasciner, influençant de nombreux artistes et étant célébré dans des expositions à travers le monde.
-
-###### Archives questions
-
-Quel artiste français, connu pour ses affiches iconiques du [[Moulin Rouge]], fut victime en 1899 d'une grave crise de folie alcoolique qui le conduisit en désintoxication ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre postimpressionniste né en 1864 est célèbre pour sa petite taille due à une maladie génétique rare, la [[pycnodysostose]] ? <!-- cm003 remplacée 2026-11-23 -->

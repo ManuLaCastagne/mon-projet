@@ -40,7 +40,3 @@ Comment appelle-t-on le procédé de construction de la maison natale de Shakesp
 ###### Description
 
 Le colombage est une technique de construction traditionnelle utilisant une ossature en bois apparente, remplie de divers matériaux comme le torchis ou la brique. Cette méthode de construction caractéristique est particulièrement répandue dans certaines régions d'Europe, notamment en [[Alsace]], en [[Normandie]] et en [[Bavière]]. Fait surprenant, la plus ancienne maison à colombages encore debout, la [[Martin Luther House]] à [[Eisenach]], en [[Allemagne]], date de 1268, ce qui en fait un exemple exceptionnel de longévité architecturale. Bien que ces constructions soient souvent associées au Moyen Âge, elles ont connu un regain d'intérêt au XIXe siècle grâce au mouvement [[Arts & Crafts]] en [[Angleterre]], qui prônait un retour à l'artisanat traditionnel et aux matériaux locaux.
-
-###### Archives questions
-
-Comment appelle-t-on le procédé de construction employé dans la maison de [[Shakespeare]] construite en 1564 à [[Stratford-upon-Avon]], typique des demeures anglaises de l'époque élisabéthaine ? <!-- cm003 remplacée 2026-11-23 -->

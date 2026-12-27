@@ -36,7 +36,3 @@ Les euthériens incluent une grande variété d'espèces, allant des souris aux 
 Le concept de "Eutheria" a été formalisé au XIXe siècle par le zoologiste britannique [[Thomas Henry Huxley]], connu pour son soutien aux théories évolutionnistes de [[Charles Darwin]]. 
 
 Aujourd'hui, les études sur les euthériens contribuent largement à notre compréhension de l'évolution des mammifères modernes, une recherche facilitée par des technologies avancées telles que le séquençage de l'ADN.
-
-###### Archives questions
-
-Quel est le nom donné aux mammifères placentaires, qui se distinguent des [[marsupiaux]] et du [[monotrème]] dans l'arbre évolutif des [[mammifères]] ? <!-- cm003 remplacée 2026-11-23 -->

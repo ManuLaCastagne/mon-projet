@@ -45,7 +45,3 @@ Il est célèbre pour avoir signé le traité de paix avec le président égypti
 Peu de gens savent qu'avant sa carrière politique en Israël, [[Menahem Begin]] était le chef de l'organisation paramilitaire [[Irgun]], qui a mené plusieurs opérations contre les autorités britanniques dans les années 1940. 
 
 Un fait étonnant est qu'il a été le seul Premier ministre israélien à avoir servi dans le gouvernement après avoir été chef d'une organisation considérée comme terroriste par les Britanniques.
-
-###### Archives questions
-
-Qui était le Premier ministre d'[[Israël]] lors de la destitution officielle du [[Mandat britannique sur la Palestine]] menant à la déclaration d'indépendance d'[[Israël]] en [[1948]] ? <!-- cm003 archivée 2026-11-23 -->

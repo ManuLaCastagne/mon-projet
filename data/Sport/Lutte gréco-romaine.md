@@ -41,11 +41,3 @@ Ce style de lutte se distingue par l'interdiction d'utiliser les jambes pour att
 Un fait étonnant est que l'athlète suédois [[Carl Westergren]] a remporté trois médailles d'or olympiques en lutte gréco-romaine, en [[1920]], [[1924]] et [[1932]], un record de longévité unique pour l'époque. 
 
 La ville de [[Kuopio]], en [[Finlande]], est souvent citée comme le berceau de plusieurs champions locaux, ayant produit de nombreux lutteurs de niveau international.
-
-###### Archives questions
-
-Quel sport est réapparu aux [[Jeux Olympiques]] modernes en [[1896]] sous l'impulsion de [[Pierre de Coubertin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport est directement dérivé d'une pratique martiale très populaire dans l'[[Empire romain]] et qui a été codifié en [[Europe]] au [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle discipline d'origine antique fait partie intégrante des [[Jeux Olympiques]] d'été depuis leur édition de 1908 à [[Londres]], sauf pendant les jeux de [[1900]] à [[Paris]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

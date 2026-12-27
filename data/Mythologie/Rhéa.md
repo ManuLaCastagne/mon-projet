@@ -41,7 +41,3 @@ Fille du Ciel [[Ouranos]] et de la Terre [[Gaïa]], elle est souvent associée �
 Un fait peu connu sur [[Rhéa]] est qu'en elle enfanta [[Zeus]] en 12 jours en se cachant dans une grotte à [[Crète]], par crainte que son mari, [[Cronos]], ne dévore cet enfant comme il avait fait avec sa progéniture précédente. 
 
 Historiquement, la mythologie de [[Rhéa]] est vue pour la première fois dans les écrits d'[[Hésiode]] autour de 700 av. J.-C., et son culte s'est propagé jusqu'à l'époque romaine où elle fut assimilée à [[Ops]], la déesse de l'abondance.
-
-###### Archives questions
-
-Selon les légendes de l'[[ancienne Grèce]], quelle déesse est reconnue pour avoir donné naissance aux dieux de l'[[Olympe]] en dépit des tentatives de son mari pour dévorer leurs enfants ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

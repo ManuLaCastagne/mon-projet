@@ -43,11 +43,3 @@ Durant ces journées, les Parisiens se soulevèrent violemment contre les ordonn
 Un fait étonnant peu connu est que le célèbre tableau "La Liberté guidant le peuple" de [[Eugène Delacroix]] a été inspiré par ces événements, bien que Delacroix n'ait pas physiquement participé à cette révolte en raison de ses soucis de santé. 
 
 Le bilan des Trois Glorieuses fut lourd, avec environ 800 morts, un chiffre qui pourrait surprendre au regard de la rapidité des événements et qui constitue un record de pertes humaines pour une révolte de seulement trois jours au XIXe siècle français.
-
-###### Archives questions
-
-Quel soulèvement parisien, qui a eu lieu sur trois jours consécutifs à la fin du mois de [[juillet]] [[1830]], est connu pour avoir marqué le retour de la [[monarchie de Juillet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique, survenu en [[juillet]] [[1830]], a conduit à l'abdication du roi [[Charles X]] en faveur de [[Louis-Philippe]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel épisode révolutionnaire, qui s'est déroulé du 27 au 29 [[juillet]] [[1830]], a provoqué la chute des [[Bourbons]] et inauguré le règne de la [[monarchie constitutionnelle]] en France ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ En 1756, il est envoyé par le roi [[Louis XV]] en [[Russie]] en tant qu'agent s
 Fait étonnant, un pari fut organisé en 1774 parmi les membres du [[London Stock Exchange]] pour déterminer son genre véritable, car le mystère entourant sa vie était tel que la société de l'époque ne connaissait pas avec certitude son sexe réel. 
 
 Décédé le 21 mai 1810 à [[Londres]], le [[Chevalier d'Éon]] est une figure historique marquante, ayant vécu ses 33 dernières années en tant que femme, un fait rare pour l'époque qui défie les normes de genre strictes du XVIIIe siècle.
-
-###### Archives questions
-
-Quel personnage historique, né en [[1728]], a été membre de la [[celeb_initiechevaliers_de_saint_louis|Société des Chevaliers de Saint-Louis]] et a participé à la [[guerre_de_sept_ans|Guerre de Sept Ans]] ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->

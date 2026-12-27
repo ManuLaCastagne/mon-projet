@@ -41,11 +41,3 @@ En 1431, il devient également roi de France par un couronnement à [[Notre-Dame
 Son règne est marqué par la guerre de [[Cent Ans]] et de nombreuses tensions internes, qui culminent avec les guerres des [[Deux-Roses]]. 
 
 Fait étonnant : [[Henri VI]] détient le record d'être le plus jeune roi couronné dans l'histoire de France, un événement qui pourrait piéger plus d'un participant lors d'un quiz !
-
-###### Archives questions
-
-Quel roi d'[[Angleterre]], couronné à l'âge de neuf mois en [[1422]], a perdu ses titres français avec la fin de la [[guerre de Cent Ans]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le fils de [[Henri V d'Angleterre]] et de [[Catherine de Valois]], qui est devenu roi de France et d'[[Angleterre]] à la suite du traité de [[Troyes en 1420]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi d'[[Angleterre]] a été déposé à deux reprises, en [[1461]] et en [[1470]], lors de la guerre des [[Deux-Roses]] ? <!-- cm003 remplacée 2026-11-23 -->

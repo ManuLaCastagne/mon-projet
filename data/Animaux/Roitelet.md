@@ -32,9 +32,3 @@ Le roitelet est un petit oiseau chanteur appartenant à l'ordre des [[Passerifor
 Il est principalement répandu à travers l'[[Eurasie]] et est souvent admiré pour son incroyable capacités de migration malgré sa petite taille. Symbole de persévérance et de royauté, le roitelet inspire de nombreuses légendes et contes, notamment celui où il surpasse l'aigle en montant sur son dos pour atteindre le plus haut point du vol.
 
 Une anecdote étonnante à son sujet est qu'il figure parmi les plus petits [[Oiseaux|oiseaux]] d'[[Europe]], pesant en moyenne moins de 10 grammes, mais qu'il peut consommé jusqu'à un tiers de son poids en nourriture en une seule journée pour survivre.
-
-###### Archives questions
-
-Quel oiseau au nom royal est souvent aperçu dans les jardins européens, notamment décrit dans les ouvrages de [[Gérard de Nerval]] au [[XIXe]] siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est l'oiseau qui fait concurrence au [[colibri]] avec son chant puissant, bien qu'il soit trois fois plus petit en taille ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

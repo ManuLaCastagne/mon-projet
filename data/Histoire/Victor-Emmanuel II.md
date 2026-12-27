@@ -47,7 +47,3 @@ Avant de devenir le roi d'Italie, il héritait déjà du trône du [[Royaume de 
 Un fait étonnant à son sujet est qu'il est surnommé affectueusement le "Roi galant", en raison de ses nombreuses relations amoureuses, bien que marié ; il a eu plusieurs enfants illégitimes en plus de ses huit enfants officiels.
 
 [[Victor-Emmanuel II]] fut le premier souverain à réaliser l'unification complète de l'[[Italie]] après les guerres menées contre l'[[Empire autrichien]], soutenu par des figures emblématiques comme [[Giuseppe Garibaldi]] et [[Camillo Benso, comte de Cavour]].
-
-###### Archives questions
-
-Quel roi a inauguré le [[monument national de Rome]], connu sous le nom de [[Vittoriano]], dont la construction a commencé en [[1885]] ? <!-- cm003 archivée 2026-11-23 -->

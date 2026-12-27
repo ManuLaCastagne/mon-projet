@@ -41,7 +41,3 @@ Selon la légende, [[Narcisse]] ignorait les avances d'[[Écho]], une nymphe ép
 Un fait moins connu est que la fleur de narcisse, associée à [[Narcisse]], est devenue un symbole universel d'amour de soi et est également utilisée dans diverses cultures pour représenter le [[Nouvel an|Nouvel An]] persian, célébré autour du 21 mars chaque année. 
 
 La première mention écrite de l'histoire de [[Narcisse]] remonte aux poèmes d'[[Ovide]] dans ses "Métamorphoses", publiés autour de l'an 8 après J.-C., consolidant ainsi le mythe dans la culture occidentale pour les siècles à venir.
-
-###### Archives questions
-
-Quelle figure mythologique, ayant donné son nom à un trouble psychologique décrit initialement en 1898 par [[Havelock Ellis]], est associée à l'amour excessif de soi-même ? <!-- cm003 remplacée 2026-11-23 -->

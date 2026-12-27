@@ -46,9 +46,3 @@ Cet artiste américain est surtout connu pour ses illustrations de pin-ups des a
 Un fait étonnant et peu connu à son sujet est qu'il a créé des œuvres pour [[Coca-Cola]], incluant certaines des publicités de Noël les plus célèbres mettant en scène le Père Noël. Ses [[pin-up]] sont également présentes dans le générique de [[Desperate Housewives]].
 
 Gil Elvgren est décédé le 29 février 1980, ce qui est particulièrement remarquable puisque cette date n'apparaît que tous les quatre ans, coïncidant ainsi avec une année bissextile.
-
-###### Archives questions
-
-Quel illustrateur a collaboré avec [[Brown & Bigelow]] pour produire des calendriers populaires et emblématiques à partir de [[1937]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a formé de nombreux artistes dans son studio à [[Chicago]] et a été un pionnier du style pin-up en introduisant des proportions idéalisées et des poses dynamiques dans ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->

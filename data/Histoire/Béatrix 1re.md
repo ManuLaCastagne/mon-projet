@@ -37,7 +37,3 @@ Elle est née en 1143, ce qui signifie qu'elle n'avait que 13 ans lors de son ma
 Un fait étonnant est que Béatrix 1re parlait plusieurs langues, dont le latin, l'allemand et le français, ce qui était rare pour les femmes de son époque et lui a permis de jouer un rôle actif dans les affaires politiques et diplomatiques de l'empire. 
 
 De plus, elle a été couronnée reine d'Italie en 1159, marquant son influence étendue sur le territoire, bien au-delà de sa Bourgogne natale.
-
-###### Archives questions
-
-Qui a succédé à sa mère [[Marguerite de Provence]] pour devenir [[reine de Naples]] en [[1275]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

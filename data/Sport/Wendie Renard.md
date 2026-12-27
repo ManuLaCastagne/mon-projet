@@ -46,11 +46,3 @@ Elle a rejoint le [[Olympique Lyonnais]] en 2006 et est devenue l'une des figure
 Fait étonnant : Wendie a marqué au moins un but lors de chaque finale de Ligue des champions disputée par son équipe entre 2016 et 2020, un exploit rare pour une défenseuse.
 
 En 2019, elle a été capitaine de l'équipe de [[France]] lors de la Coupe du monde féminine et a connu un parcours marquant en atteignant les quarts de finale.
-
-###### Archives questions
-
-Quelle joueuse française de football a marqué un but exceptionnel sur un corner direct lors de la [[Coupe du Monde Féminine de la FIFA]] en [[2019]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle joueuse a été désignée capitaine de l'équipe féminine de [[l'Olympique Lyonnais]], remportant plusieurs [[Ligue des Champions de l'UEFA]] entre [[2011]] et [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenue l'une des figures emblématiques du football féminin français et a été nommée parmi les meilleures défenseuses au monde en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->

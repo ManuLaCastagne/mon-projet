@@ -45,11 +45,3 @@ Leur premier album, intitulé "À Bride Abattue", est sorti en 1984, mais c'est 
 Un fait étonnant est que les Calamités ont réussi à se produire en première partie d'un concert de [[The Clash]] en 1984, un honneur rare pour un groupe français et indépendamment dirigé par trois jeunes femmes. 
 
 Le groupe s'est dissous en 1988, mais leur influence continue de se faire sentir dans le paysage musical français, malgré une carrière relativement courte.
-
-###### Archives questions
-
-Dans quel album de 1998 du groupe [[Les Wriggles]] trouve-t-on le titre [[Calamités]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a interprété en 1984 une chanson nommée [[Calamités]] avec des paroles humoristiques sur les désastres quotidiens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson du groupe [[Skaraoke]], sortie en 2003, se nomme [[Calamités]] et joue sur des jeux de mots liés aux catastrophes ? <!-- cm003 remplacée 2026-11-23 -->

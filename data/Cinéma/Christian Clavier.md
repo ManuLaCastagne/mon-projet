@@ -47,9 +47,3 @@ Il est notamment connu pour ses rôles comiques marquants dans des films cultes 
 Un fait étonnant est que Christian Clavier a commencé sa carrière dans la troupe du Splendid, célèbre pour ses engagements théâtraux, où il côtoyait [[Gérard Jugnot]], [[Thierry Lhermitte]] et [[Josiane Balasko]]. 
 
 En 2015, il a également prêté sa voix pour le doublage français de [[Kevin Spacey]] dans le film "[[Nine Lives]]", montrant ainsi ses talents variés dans l'industrie du cinéma.
-
-###### Archives questions
-
-Quel acteur français a joué le personnage de [[Jacquouille la Fripouille]] dans le film [[Les Visiteurs]] sorti en [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné le rôle de [[Asterix]] dans le film [[Astérix et Obélix contre César]] en [[1999]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -53,17 +53,3 @@ Créé par le [[12e comte de Derby]], ce derby est l'une des courses les plus pr
 Un fait étonnant est que le cheval nommé [[Shergar]] a remporté la course en 1981 avec la marge de victoire la plus large jamais enregistrée dans l'histoire du Derby, soit dix longueurs. 
 
 Chose peu connue, cette course a inspiré la création de nombreux autres derbys à travers le monde, y compris le célèbre [[Kentucky Derby]] aux États-Unis.
-
-###### Archives questions
-
-Quel événement majeur de course de chevaux a inspiré [[J.M.W. Turner]] pour réaliser une peinture en 1821 ? <!-- fusion 2026-12-22 : reprise de « Derby d'Epsom », écartée à la main -->
-
-Quelle course prestigieuse d'[[équitation]] a vu le jour en [[Angleterre]] en [[1780]] sous le parrainage du [[12e comte de Derby]], coïncidant avec la nomination d'une descourses les plus célèbres au monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement hippique britannique célèbre son premier centenaire en [[1880]] après avoir accueilli de nombreux chevaux de renom, marquant ainsi l'histoire des courses de plat ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle course de plat majeure accueille traditionnellement plusieurs membres de la famille royale chaque année à [[Epsom, Surrey]], soulignant son importance dans le calendrier sportif depuis plus de deux siècles ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel prestigieux événement britannique est représenté dans un tableau de [[Théodore Géricault]] intitulé "Le Derby de 1821" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement a été immortalisé dans une œuvre de [[William Powell Frith]] exposée pour la première fois à [[la Royal Academy]] en 1858 ? <!-- cm003 archivée 2026-11-23 -->

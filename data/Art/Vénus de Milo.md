@@ -48,9 +48,3 @@ Découverte par un paysan en 1820 sur l'île de [[Milos]] en [[Grèce]], elle es
 Ce qui est étonnant, c'est que la [[Vénus de Milo]] fut offerte à [[Louis XVIII]] par l'ambassadeur de France à [[Constantinople]], ce qui permit son entrée au [[Louvre]] en 1821, peu après sa découverte.
 
 Une particularité notable est qu'elle est souvent évoquée sans ses bras, dont la position exacte et le sort ne sont toujours pas élucidés, ce qui alimente encore les débats parmi les historiens de l'art.
-
-###### Archives questions
-
-Quelle sculpture de [[l'Antiquité grecque]], célèbre pour ses bras manquants, a été découverte en 1820 sur l'île de [[Milos]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle statue en marbre, créée durant la période [[hellénistique]] vers la fin du [[IIe siècle av. J.-C.]], est attribuée au sculpteur [[Alexandros d'Antioche]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,9 +43,3 @@ Un fait étonnant souvent ignoré concernant [[Marie-Madeleine]] est sa réhabil
 Selon les Évangiles, elle a eu l'honneur d'être la première à rencontrer [[Jésus]] ressuscité, sa fidélité étant donc récompensée d'une manière exceptionnelle en devenant témoin du plus grand miracle chrétien.
 
 Ce rôle crucial de première témoin fait d'elle une figure clé, bien que controversée par le passé, dans le récit de la résurrection, soulignant l'importance des femmes dans les débuts du christianisme.
-
-###### Archives questions
-
-Quel personnage biblique, souvent identifié à tort comme une prostituée repentante, a été réhabilité en 1969 par un décret de l'[[Église catholique]] révisant le [[Missel romain]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure biblique a été officiellement déclarée par le pape [[François]] comme "Apôtre des apôtres" et a vu son jour de fête liturgique élevé au rang de fête le 22 juillet 2016 ? <!-- cm003 remplacée 2026-11-23 -->

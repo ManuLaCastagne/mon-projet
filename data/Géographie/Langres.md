@@ -46,9 +46,3 @@ Ce qui rend Langres étonnante, c'est que ses remparts s'étendent sur environ 3
 Souvent ignorée, Langres est le lieu de naissance du célèbre philosophe français [[Denis Diderot]], co-fondateur de l'[[Encyclopédie]], né en 1713.
 
 Elle est également réputée pour son fromage à pâte molle, le [[Langres]], qui a obtenu l'Appellation d'Origine Contrôlée (AOC) en 1991, ajoutant une dimension culinaire à la réputation de la ville.
-
-###### Archives questions
-
-Quel ancien chef-lieu d'arrondissement, célèbre pour être le berceau du philosophe des Lumières [[Denis Diderot]] en 1713 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle cité, perchée sur un plateau dominant les sources de la Marne, est entourée d’environ 3,5 kilomètres de remparts parmi les mieux conservés de France et fait partie des « 50 plus beaux détours de France » ? <!-- cm003 remplacée 2026-11-23 -->

@@ -40,7 +40,3 @@ Quelle chute d'eau du [[Zambèze]] marque la frontière entre la Zambie et le Zi
 ###### Description
 
 Les [[Chutes Victoria]], situées à la frontière entre la [[Zambie]] et le [[Zimbabwe]], sont l'une des sept merveilles naturelles du monde. Découvertes en 1855 par l'explorateur écossais [[David Livingstone]], elles sont localement connues sous le nom de "Mosi-oa-Tunya", ce qui signifie "la fumée qui gronde". Une caractéristique étonnante des chutes est que le nuage de brume qu'elles produisent peut être visible jusqu'à 50 kilomètres de distance, ce qui en fait l'un des nuages de vapeur les plus visibles au monde. Depuis 1989, les chutes Victoria sont inscrites au patrimoine mondial de l'[[UNESCO]], attestant de leur importance écologique et culturelle.
-
-###### Archives questions
-
-Quelle spectaculaire chute d'eau, considérée comme l'une des sept merveilles naturelles du monde et dont le débit moyen atteint 1,088 mètres cubes par seconde pendant la saison des crues, est alimentée par le fleuve [[Zambèze]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

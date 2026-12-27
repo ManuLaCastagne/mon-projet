@@ -41,11 +41,3 @@ Il est principalement reconnu pour le conflit avec son frère [[Thyeste]], qui a
 Fait étonnant, Aurait-on jamais imaginé que le nom d’Atrée serait lié à un tombeau si monumental que l’on croyait qu’il s’agissait du tombeau d’Agamemnon, roi de Mycènes, avant d'établir à la fin du XIXe siècle qu'il s'agissait probablement de la tombe d'Atrée lui-même ?
 
 Le tholos, appelé le [[Trésor d'Atrée]], est une structure architecturale de plus de 3 300 ans, encore visible aujourd’hui, témoignant de la grandeur des récits mythologiques associés à cette époque.
-
-###### Archives questions
-
-Quel roi de [[Mycènes]], père d'[[Agamemnon]] et de [[Ménélas]], est connu pour avoir servi un repas macabre composé de ses propres neveux aux dieux, un acte qui est à l'origine de la malédiction des [[Atrides]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la [[mythologie grecque]], époux de [[Aéropé]], est impliqué dans une querelle meurtrière avec son frère [[Thyeste]] pour le trône de [[Mycènes]], utilisant un sacrifice terrible pour marquer sa vengeance ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain légendaire est connu pour avoir reçu de [[Hermès]] un bélier à la toison d'or, un symbole de royauté et de pouvoir, qui a été l'objet de nombreuses trahisons et manipulations entre lui et son frère [[Thyeste]] ? <!-- cm003 remplacée 2026-11-23 -->

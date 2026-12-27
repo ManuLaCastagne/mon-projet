@@ -45,7 +45,3 @@ Ce vaste pays couvrait alors environ 22,4 millions de kilomètres carrés, englo
 La capitale de l'[[URSS]] était [[Moscou]], qui est toujours la capitale de la [[Russie]] actuelle, et la nation était composée de 15 républiques soviétiques avec des peuples divers et plusieurs niveaux de développement. 
 
 Un fait étonnant est que dès [[1957]], l'[[URSS]] a inauguré l'ère spatiale en plaçant en orbite le premier satellite artificiel de l'histoire, [[Spoutnik]], marquant ainsi une avancée majeure dans la conquête spatiale et stimulant ce que l'on a appelé la "course à l'espace".
-
-###### Archives questions
-
-Quelle entité géopolitique a occupé la totalité de l'[[Asie centrale]] et était entourée par des frontières avec 14 pays avant sa dissolution en [[1991]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

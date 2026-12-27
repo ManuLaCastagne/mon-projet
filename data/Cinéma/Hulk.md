@@ -42,7 +42,3 @@ Au cinéma, le personnage a été incarné par plusieurs acteurs, dont [[Eric Ba
 Un fait étonnant sur [[Hulk]] est qu'il détient le record du plus grand nombre de reprises en animation, ayant été le sujet de multiples séries animées depuis les années 1960, ce qui en fait l'un des personnages de bande dessinée les plus adaptés à la télévision.
 
 Dans le film "[[Hulk]]" de 2003, réalisé par [[Ang Lee]], le réalisateur a utilisé une méthode innovante de split-screens multiples pour donner au film une esthétique de bande dessinée unique.
-
-###### Archives questions
-
-Quel personnage est incarné par [[Lou Ferrigno]] dans la célèbre série télévisée américaine diffusée de 1978 à 1982 qui a popularisé ce héros vert de [[Marvel Comics]] ? <!-- cm003 remplacée 2026-11-23 -->

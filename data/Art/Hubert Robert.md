@@ -53,11 +53,3 @@ Ayant séjourné à [[Rome]] de 1754 à 1765, il a été fortement influencé pa
 Un fait surprenant est que [[Hubert Robert]] a été l'un des premiers conservateurs du [[Musée du Louvre]], nommé en 1795, ce qui montre l'importance qu'il avait dans le monde artistique de son époque. 
 
 En 1784, il a étonnamment survécu à la chute d'une tour alors qu'il peignait, un épisode qui illustre son dévouement et qui pourrait aisément être une question piège dans un quiz.
-
-###### Archives questions
-
-Quel peintre français, connu pour ses paysages urbains en ruine, fut emprisonné pendant la [[Révolution française]] en 1793 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui fut nommé conservateur du département des tableaux au [[Musée du Louvre]] par [[Napoléon Bonaparte]] en 1800 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste contribua à la conception des jardins pittoresques du [[Château de Méréville]] à partir de 1786 ? <!-- cm003 remplacée 2026-11-23 -->

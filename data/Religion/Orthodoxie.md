@@ -37,7 +37,3 @@ Quel courant chrétien la Constitution grecque de 1975 reconnaît-elle comme rel
 L'[[Orthodoxie]] est l'une des principales branches du christianisme, développée notamment après le Grand Schisme de 1054, séparant les Églises d'Orient et d'Occident. En particulier, elle est fortement ancrée dans des pays comme la [[Russie]], où elle a une influence considérable sur la culture et la politique. Un fait notable est que le [[mont Athos]], une communauté monastique en [[Grèce]], restreint l'accès exclusivement aux hommes depuis plus de 1 000 ans, incarnant une tradition ancrée dans le temps.
 
 La ville de [[Constantinople]], aujourd'hui connue sous le nom d'[[Istanbul]], est souvent considérée comme le berceau spirituel de l'[[Orthodoxie]], abritant autrefois la basilique Sainte-Sophie, devenue un musée en 1935, avant de redevenir une mosquée en 2020.
-
-###### Archives questions
-
-Quel courant religieux est prédominant en [[Grèce]], ayant reçu le statut de religion d'État dans sa constitution de [[1975]] ? <!-- cm003 remplacée 2026-11-23 -->

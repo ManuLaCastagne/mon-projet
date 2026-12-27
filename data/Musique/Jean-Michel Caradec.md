@@ -46,11 +46,3 @@ Quel chanteur sort en 1974 l'album « La Colline aux coralines » ?
 En 1975, il atteint le sommet de sa carrière avec la chanson "[[Ma Bretagne quand elle pleut]]", un hymne dédié à sa région natale. 
 
 Tragiquement, sa vie s'interrompt prématurément lors d'un accident de voiture en 1981 alors qu'il se rendait à un concert à [[La Réunion]], marquant une perte significative dans le paysage musical français.
-
-###### Archives questions
-
-Quel auteur-compositeur-interprète français, connu pour sa chanson "Ma petite fille de [[rêve]]", a débuté sa carrière musicale en remportant un concours de [[chanson]] à [[Plumelec]] en 1968 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a écrit la chanson "Ma musique et mon soleil", qui est devenue un succès à la suite de sa participation au [[Midem]] de [[Cannes]] en 1973 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chanteur a lancé l'album "La colline aux [[coralines]]" en 1974, qui a contribué à sa renommée dans le monde de la [[variété française]] ? <!-- cm003 remplacée 2026-11-23 -->

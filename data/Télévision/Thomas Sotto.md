@@ -49,7 +49,3 @@ Quel journaliste anime la matinale d'[[Europe 1]] de 2013 à 2017 ?
 Il a d'abord travaillé pour [[Europe 1]] avant de rejoindre [[France Télévisions]], où il a co-animé l'émission "Télématin" à partir de 2017. 
 
 En 2021, Thomas Sotto a également pris les rênes de l'émission politique "Élysée 2022" aux côtés de [[Léa Salamé]], marquant une étape importante de sa carrière. 
-
-###### Archives questions
-
-Quel animateur a quitté RTL en 2020 pour rejoindre la matinale d'[[Europe 1]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Une anecdote fascinante est que l'une des premières œuvres reconnues comme une
 En 1884, [[Guy de Maupassant]] publie l'une de ses nouvelles les plus célèbres, "[[La Parure]]", qui exploite le thème de l'ironie du sort avec une intensité remarquable. 
 
 Un fait notable est que le record mondial de la nouvelle la plus courte homologuée est attribué à [[Ernest Hemingway]] avec son œuvre de seulement six mots : "For sale: baby shoes, never worn", ce qui représente un record de concision extrême pour un récit complet.
-
-###### Archives questions
-
-Quel type d'œuvre littéraire, souvent associé à une publication dans des magazines tels que ''The Strand Magazine'' à la fin du [[XIXe siècle]], est typiquement centré autour d'une intrigue unique et concise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle forme littéraire, popularisée au XIXe siècle, se distingue par sa brièveté par rapport au [[roman]] et a été magistralement illustrée par [[Guy de Maupassant]] à partir de 1880 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre littéraire, dont certains des premiers auteurs incluent [[Nathaniel Hawthorne]] en 1837 avec son recueil ''Twice-Told Tales'', est généralement conçu pour être lu en une seule séance ? <!-- cm003 remplacée 2026-11-23 -->

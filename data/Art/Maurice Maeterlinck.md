@@ -52,7 +52,3 @@ Primé en 1911, il est lauréat du [[Prix Nobel de Littérature]], reconnu pour 
 Un fait étonnant à son sujet est qu'il a été fasciné par le monde des insectes au point de publier un essai intitulé "La Vie des abeilles" en 1901, qui séduisit tant qu'il fut traduit dans de nombreuses langues. 
 
 Ce travail inhabituel pour un dramaturge fut un énorme succès et a contribué à nourrir un intérêt pour l'entomologie dans le monde littéraire.
-
-###### Archives questions
-
-Quel écrivain natif de [[Gand]], dans le [[Royaume de Belgique]], est célèbre pour avoir exploré des thèmes métaphysiques et mystiques dans sa pièce "[[La Vie des Abeilles]]" publiée en 1901? <!-- cm003 remplacée 2026-11-23 -->

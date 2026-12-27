@@ -51,7 +51,3 @@ Né en 1789 à [[Burlington, New Jersey]], il a beaucoup influencé la littérat
 Fait étonnant : [[Cooper]] a détenu, avant [[Herman Melville]], le record du plus long roman américain publié de son temps avec "[[The Ways of the Hour]]" en 1850. 
 
 En plus de ses contributions littéraires, il a également servi brièvement dans la marine américaine, expérience qui a inspiré plusieurs de ses ouvrages maritimes.
-
-###### Archives questions
-
-Quel auteur est le premier écrivain américain à avoir acquis une renommée internationale, grâce à sa série de romans intitulée [[Les Histoires de Bas-de-Cuir]] ? <!-- cm003 remplacée 2026-11-23 -->

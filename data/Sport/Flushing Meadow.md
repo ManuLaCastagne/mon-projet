@@ -41,11 +41,3 @@ Ce complexe sportif a accueilli pour la première fois l'[[US Open]] en 1978, ap
 Un fait étonnant est que le [[Louis Armstrong Stadium]], l'un des principaux courts du complexe, est équipé d'un toit rétractable depuis 2018, permettant le déroulement des matchs même par mauvais temps. 
 
 Un record notable établi à [[Flushing Meadow]] est la victoire en simple dames de [[Chris Evert]] dès 1975, marquant l'une de ses six victoires consécutives à l'[[US Open]], un exploit inégalé à ce jour.
-
-###### Archives questions
-
-En quelle ville située à [[Flushing Meadow]] a eu lieu, pour la première fois, l'[[US Open]] de tennis en 1978 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel parc situé à [[Flushing Meadow]] accueille chaque année le célèbre tournoi de tennis [[US Open]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement sportif célèbre se déroule sur les terrains de [[Flushing Meadow]] depuis l'année 1978 ? <!-- cm003 archivée 2026-11-23 -->

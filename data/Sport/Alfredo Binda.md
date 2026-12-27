@@ -49,9 +49,3 @@ Il est célèbre pour avoir remporté le [[Giro d'Italia]] à cinq reprises, ég
 Fait étonnant, en 1930, [[Alfredo Binda]] a reçu de l'argent des organisateurs du [[Giro d'Italia]] pour ne pas participer, car il dominait trop la compétition et ils souhaitaient voir d'autres cyclistes gagner.
 
 Il est également triple champion du monde sur route, remportant les titres en 1927, 1930 et 1932.
-
-###### Archives questions
-
-Quel cycliste italien a remporté le [[Giro d'Italia]] à trois reprises avant 1930, marquant ainsi l'histoire du cyclisme avec des victoires en 1925, 1927 et 1928 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel coureur a été le tout premier à remporter cinq fois le [[Tour de Lombardie]] entre 1925 et 1931, un record qui n'a été égalé qu'en 1974 par [[Fausto Coppi]] ? <!-- cm003 remplacée 2026-11-23 -->

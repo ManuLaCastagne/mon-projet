@@ -41,7 +41,3 @@ Il a porté les couleurs du [[FC Barcelone]] de 1995 à 2000 avant de réaliser 
 Peu de gens savent qu'il est l'un des rares joueurs à avoir remporté le Ballon d'Or tout en évoluant dans le championnat espagnol, ce qui est arrivé en 2000. 
 
 [[Figo]] a également remporté le titre de Joueur de l'année de la FIFA en 2001, soulignant ainsi son impact significatif sur le football international.
-
-###### Archives questions
-
-En [[2001]], qui est devenu le joueur le plus cher du monde lorsqu'il a été transféré au [[Real Madrid]] depuis le [[FC Barcelone]] ? <!-- cm003 archivée 2026-11-23 -->

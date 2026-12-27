@@ -45,9 +45,3 @@ Il met en scène [[Anouk Aimée]] et [[Jean-Louis Trintignant]], qui incarnent r
 Le film est célèbre pour avoir remporté la [[Palme d'or]] au [[Festival de Cannes]] la même année et deux Oscars en 1967 : celui du meilleur film en langue étrangère et du meilleur scénario original. 
 
 La musique inoubliable de [[Francis Lai]], avec son thème principal, a grandement contribué au succès international de ce chef-d'œuvre du septième art.
-
-###### Archives questions
-
-Quel film a reçu la [[Palme d'Or]] au [[Festival de Cannes]] de 1966 avant de gagner deux Oscars pour [[Meilleur film étranger]] et [[Meilleur scénario]] en 1967 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film « [[chabadabada]] » a été composé par [[Francis Lai]], interprétée par [[Nicole Croisille]] et [[Pierre Barouh]] ? <!-- cm003 remplacée 2026-11-23 -->

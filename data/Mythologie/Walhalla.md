@@ -41,7 +41,3 @@ Cette majestueuse salle, située à [[Asgard]], est dotée de 540 portes, une st
 Un fait étonnant souvent ignoré est que la tradition du Walhalla a influencé des structures réelles : le Walhalla de [[Ratisbonne]] en [[Allemagne]] est un temple néoclassique érigé au XIXe siècle - entre 1830 et 1842 - par le roi [[Louis Ier de Bavière]], en hommage aux plus grandes figures de la culture germanique. 
 
 Le concept du Walhalla a nourri l'inspiration d'œuvres modernes, y compris dans la saga du cinéma et de la bande dessinée, soulignant son influence culturelle persistante à travers les âges.
-
-###### Archives questions
-
-Quel lieu mythique, dirigé par [[Odin]], est supposé se trouver à [[Asgard]] et est mentionné pour la première fois dans l'[[Edda de Snorri Sturluson]] en 1220 ? <!-- cm003 remplacée 2026-11-23 -->

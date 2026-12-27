@@ -32,7 +32,3 @@ Le terme "galago" désigne un petit [[Primates|primate]] nocturne connu pour ses
 Ces créatures sont principalement endémiques à [[Afrique]] subsaharienne, où elles habitent les forêts tropicales. Le galago est parfois appelé "[[bush baby]]" en raison de son cri distinctif qui évoque les pleurs d'un bébé humain. 
 
 Le célèbre *Voyage de C. [[Darwin]] autour du monde* mentionne ces animaux comme un exemple fascinant de la diversité biologique présente sur le continent africain.
-
-###### Archives questions
-
-Quel [[lémurien]] nocturne, aussi appelé "petit singe de brousse", est connu pour ses bonds impressionnants et appartient à la famille des [[Galagidae]] ? <!-- cm003 remplacée 2026-11-23 -->

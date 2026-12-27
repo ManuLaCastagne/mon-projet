@@ -43,9 +43,3 @@ Quelle ville est desservie par l'aéroport international Indira-Gandhi, premier 
 ###### Description
 
 [[New Delhi]] est la capitale de l'[[Inde]], fondée en 1911 lors du [[Delhi Durbar]] pour remplacer [[Calcutta]] comme capitale de l'empire colonial britannique. Conçue par les architectes britanniques [[Edwin Lutyens]] et [[Herbert Baker]], la ville a été officiellement inaugurée le 13 février 1931. [[New Delhi]] abrite des institutions importantes comme le [[Parlement indien]] et la [[Résidence présidentielle]], connue sous le nom de [[Rashtrapati Bhavan]]. Bordée par d'immenses avenues et de nombreux espaces verts, elle est au cœur du district administratif et politique de la [[Région capitale nationale de Delhi]].
-
-###### Archives questions
-
-Quel est le lieu de naissance de l'[[Indian Institute of Technology]], une série d'institutions publiques d'enseignement supérieur et de recherche en Inde, qui a ouvert ses portes en 1961 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a accueilli en 2010 les [[XIXe Jeux du Commonwealth]], marquant la première fois que cet événement international multisport se tenait en [[Inde]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -36,11 +36,3 @@ Ce système disciplinaire, en vigueur notamment à la fin du XIXe siècle et au 
 "Biribi" est également utilisé en France pour désigner un jeu de hasard clandestin, souvent associé à des cercles de jeux mal famés. 
 
 Au-delà de son usage historique et ludique, le mot évoque aujourd'hui l'idée d'un lieu ou d'une situation où règnent l'injustice et l'oppression, éclairé par la plume d'artistes et d'écrivains qui ont dénoncé ses abus au fil des décennies.
-
-###### Archives questions
-
-Quel établissement pénitentiaire militaire notoire, nommé d'après un jeu, était connu pour les conditions difficiles et d'éventuelles brutalités, souvent associé à [[l'armée française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du jeu de hasard originaire de [[France]] souvent mentionné pour sa nature trompeuse et injuste, qui était particulièrement populaire parmi les soldats au XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme désigne à la fois un ancien jeu de hasard et un système officiel de punition militaire, ayant inspiré une œuvre littéraire de [[Georges Darien]] publiée en 1890 ? <!-- cm003 remplacée 2026-11-23 -->

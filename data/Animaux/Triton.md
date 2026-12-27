@@ -37,10 +37,6 @@ Une particularité étonnante de ces créatures est leur capacité à régénér
 
 L'espèce [[Triton alpestre]], par exemple, présente un dimorphisme sexuel marqué pendant la saison de reproduction, avec le mâle arborant des couleurs vives pour attirer les femelles.
 
-###### Archives questions
-
-Quelle lune de [[Neptune]], découverte en [[1846]], partage son nom avec un animal amphibien ? <!-- cm071 archivée : la réponse est la lune, pas l'amphibien 2026-12-23 -->
-
 ###### Archives description
 
 En 1802, le naturaliste français [[George Cuvier]] a décrit pour la première fois le triton en détail, ouvrant la voie à de nombreuses études sur leur biologie et leur comportement. <!-- cm071 fait non vérifiable 2026-12-23 -->

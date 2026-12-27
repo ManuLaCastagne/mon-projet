@@ -46,7 +46,3 @@ Connus pour ses talents exceptionnels, [[Earvin Ngapeth]] a mené l'équipe de F
 Fait peu connu, il est également célèbre pour son "service cuillère" insolite et audacieux qui a surpris de nombreux adversaires lors de compétitions internationales.
 
 En 2015, il a été nommé "Meilleur joueur" du championnat de France, soulignant son impact significatif sur le monde du volleyball.
-
-###### Archives questions
-
-Quel athlète a donné la victoire à la [[France]] en marquant le point décisif lors de la finale de la [[Ligue mondiale]] en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

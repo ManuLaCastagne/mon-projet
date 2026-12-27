@@ -36,7 +36,3 @@ On les trouve principalement dans les eaux douces du monde entier et elles jouen
 Fait étonnant : en 2004, des chercheurs ont découvert que les [[Daphnies]] pouvaient reproduire une capacité unique de régénération, influencée par l'absence de prédateurs, permettant à certaines espèces de daphnies de vivre jusqu'à six mois dans des conditions idéales, alors que la majorité n'atteignent qu'un à deux mois.
 
 Une autre particularité remarquable est que les [[Daphnies]] sont utilisées comme organisme modèle dans les études écotoxicologiques pour tester la qualité de l'eau depuis plusieurs décennies.
-
-###### Archives questions
-
-Quel est le genre de petit crustacé d'eau douce dont certaines espèces, observées pour la première fois avec un microscope dans le lac de [[Genève]] par [[Louis Jurine]] au début des [[années 1800]], sont capables de se reproduire par parthénogenèse? <!-- cm003 archivée 2026-11-23 -->

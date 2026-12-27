@@ -39,9 +39,3 @@ Quel film établit en 2004 le record de recettes pour un documentaire, avec un s
 Michael Moore, né à [[Flint]], dans le Michigan, utilise sa marque de narration provocatrice pour critiquer fortement l'administration du président [[George W. Bush]]. 
 
 Le film a remporté la [[Palme d'or]] au [[Festival de Cannes]] en [[2004]], marquant un moment rare où un documentaire a reçu cette prestigieuse récompense, renforçant ainsi sa renommée.
-
-###### Archives questions
-
-Quel long-métrage, récompensé par la [[Palme d'or]] au [[Festival de Cannes]] en [[2004]], expose les liens présumés entre la famille [[Bush]] et l'[[Arabie saoudite]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a battu des records au box-office américain pour un documentaire, en rapportant plus de 119 millions de dollars en [[2004]] ? <!-- cm003 remplacée 2026-11-23 -->

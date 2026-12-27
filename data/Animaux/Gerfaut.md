@@ -30,7 +30,3 @@ Le [[Gerfaut]] est un majestueux rapace appartenant à la famille des [[Falconid
 Fait étonnant : le [[Gerfaut]] est le plus grand faucon du monde, avec une envergure qui peut atteindre jusqu'à 160 cm, et cette caractéristique impressionnante a été mesurée et enregistrée pour la première fois en 1812. 
 
 Pendant le [[Moyen Âge]], sa rareté et sa beauté le rendaient extrêmement prisé par la noblesse européenne, et il était souvent offert comme un cadeau prestigieux à des monarques.
-
-###### Archives questions
-
-Quel rapace, présent dans la mythologie nordique comme symbole de puissance à travers la figure de [[Odin]], est connu pour sa capacité à chasser dans les vastes territoires arctiques ? <!-- cm003 archivée 2026-11-23 -->

@@ -45,7 +45,3 @@ Il a notamment participé à l'émission "The Island" en 2016 et "À l'état sau
 Un fait étonnant concernant [[Mike Horn]] est que, en 2006, il est devenu le premier homme à réaliser un tour du monde en solitaire en suivant la ligne de l'Équateur, une expédition de 17 mois et plus de 40 000 km accomplie sans moteur.
 
 Au-delà de la télévision, [[Mike Horn]] continue d'inspirer avec ses exploits, notamment à travers ses conférences et livres sur l'exploration et la survie en conditions extrêmes.
-
-###### Archives questions
-
-Quel explorateur célèbre, souvent accompagné par de jeunes personnalités, a animé une saison du programme "[[À l'état sauvage]]" en [[2017]] sur [[M6]] ? <!-- cm003 remplacée 2026-11-23 -->

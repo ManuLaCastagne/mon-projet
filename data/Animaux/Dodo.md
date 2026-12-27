@@ -36,11 +36,3 @@ Originaire de l'île [[Maurice]] dans l'océan Indien, il a disparu vers la fin 
 Symbole de l'extinction des espèces causée par l'Homme, le Dodo est devenu une figure emblématique dans la culture populaire, apparaissant dans des œuvres comme ''[[Alice au pays des merveilles]]'' de [[Lewis Carroll]]. 
 
 Un fait étonnant souvent abordé dans les quiz est que le mot "dodo" est également utilisé familièrement en français pour désigner le sommeil, renforçant l'association de l'oiseau avec l'idée de disparition ou de "mise au repos" définitive.
-
-###### Archives questions
-
-Quel oiseau, souvent associé à la phrase anglaise "as dead as the dodo", a disparu en grande partie à cause des activités humaines et de l'introduction de nouvelles espèces par les Européens à [[Maurice]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau, endémique de l'île [[Maurice]], a été déclaré éteint à la fin du XVIIe siècle, avec son dernier signalement confirmé en [[1693]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel animal, également appelé le [[Dront]], était incapable de voler et a été découvert pour la première fois par les Portugais en [[1598]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,7 +49,3 @@ Il a commencé sa carrière en tant que directeur de la photographie avant de pa
 Un fait étonnant est que Claude Zidi a réalisé "[[La Totale !]]" en 1991, un film qui a inspiré l'énorme succès international "[[True Lies]]" de [[James Cameron]] sorti en 1994. 
 
 Il est également connu pour ses nombreuses collaborations fructueuses avec des acteurs célèbres comme [[Louis de Funès]] et [[Coluche]], notamment dans "[[L'Aile ou la Cuisse]]" en 1976 et "[[L'Inspecteur la Bavure]]" en 1980.
-
-###### Archives questions
-
-Quel réalisateur a marqué le cinéma français avec le film [[Les Sous-doués]] sorti en 1980, un succès auprès du public qui lui a permis de continuer à produire des comédies populaires ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

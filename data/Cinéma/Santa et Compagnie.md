@@ -39,11 +39,3 @@ Dans quel film le père Noël doit-il atterrir d'urgence à Paris pour trouver d
 ###### Description
 
 [[Santa et Cie]] est un film de comédie réalisé par [[Alain Chabat]], sorti en 2017. L'histoire suit [[Santa Claus]], joué par [[Alain Chabat]], qui doit se rendre sur Terre pour chercher un remède après que tous ses lutins sont mystérieusement tombés malades juste avant Noël. Avec une distribution comprenant [[Audrey Tautou]] et [[Pio Marmaï]], le film combine humour et magie pour offrir une nouvelle vision des aventures du Père Noël. La musique du film a été composée par le talentueux [[Mathieu Chedid]], également connu sous le nom de scène "[[M]]".
-
-###### Archives questions
-
-Dans quel film sorti en 2017, réalisé par [[Alain Chabat]], le [[Père Noël]] doit venir au secours de ses [[92 000 elfes]] tombés malades juste avant [[Noël]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle comédie [[familiale]] française voit [[Audrey Tautou]] jouer le rôle de [[Wanda]], l'épouse du [[Père Noël]], auprès d'[[Alain Chabat ]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film le personnage principal, interprété par [[Alain Chabat]], découvre que [[Noël]] pourrait être annulé en raison d'une épidémie mystérieuse et se rend à Paris pour sauver la situation ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

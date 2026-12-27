@@ -41,7 +41,3 @@ Le groupe comprend des membres emblématiques : [[Simon Le Bon]], [[Nick Rhodes]
 En 1985, Duran Duran a été choisi pour interpréter la chanson thème de [[James Bond]], « A View to a Kill », devenant ainsi le seul groupe à avoir atteint la première place du Billboard Hot 100 avec une chanson de [[James Bond]]. 
 
 Fait étonnant, en 1984, Duran Duran a enregistré une prestation historique au [[Madison Square Garden]], où ils ont donné un concert complet à guichets fermés tout en étant projetés simultanément par satellite vers un public international.
-
-###### Archives questions
-
-Quel groupe a été formé à [[Birmingham]], au [[Royaume-Uni]], en 1978 et est devenu emblématique de la [[New Wave]] des années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

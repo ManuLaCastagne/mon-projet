@@ -45,7 +45,3 @@ Il est souvent associé à [[Louis XIV]], sous le règne duquel il a perfectionn
 Un fait étonnant concernant [[Vauban]] est qu'en [[1707]], il est devenu le premier et unique ingénieur militaire de l'histoire de France à être nommé maréchal de France, un honneur exceptionnel soulignant l'importance stratégique de son œuvre. 
 
 De plus, vingt de ses sites fortifiés à travers la France ont été inscrits au patrimoine mondial de l'[[UNESCO]] en [[2008]], mettant en lumière l'impact durable de son génie architectural sur l'urbanisme militaire.
-
-###### Archives questions
-
-Quel ingénieur est connu pour avoir influencé l'architecture militaire européenne et était aussi commissaire général des fortifications en [[1703]] ? <!-- cm003 archivée 2026-11-23 -->

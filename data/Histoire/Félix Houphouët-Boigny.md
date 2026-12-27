@@ -50,11 +50,3 @@ Avant son engagement politique, il a été médecin et a même fondé un syndica
 Fait étonnant : il a dirigé la construction de la [[Basilique Notre-Dame de la Paix]] à [[Yamoussoukro]], devenue la plus grande basilique au monde selon le [[Guinness World Records]], un projet souvent perçu comme controversé du fait de son coût exorbitant. 
 
 Au-delà de son rôle de président, [[Houphouët-Boigny]] a joué un rôle clé dans la coopération franco-africaine, notamment en étant plusieurs fois ministre sous la [[Quatrième République française]] à partir de 1956.
-
-###### Archives questions
-
-Quel chef d'État offrit généreusement le [[basilique Notre-Dame de la Paix de Yamoussoukro]] au [[Vatican]] en 1989, devenant ainsi l'un des édifices religieux les plus grands au monde ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique [[ivoirien]], surnommé le "Sage d'[[Afrique]]", devint le premier président de la [[Côte d'Ivoire]] en 1960 et resta au pouvoir jusqu'à sa mort en 1993 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui fut le fondateur du [Rassemblement Démocratique Africain (RDA)]], un mouvement politique important pour l'indépendance en [[Afrique]] francophone, en 1946 ? <!-- cm003 remplacée 2026-11-23 -->

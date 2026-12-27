@@ -49,11 +49,3 @@ En 1924, la ville de [[Chamonix]] a accueilli les premiers [[Jeux olympiques d'h
 [[Annecy]], souvent surnommée la "Venise des Alpes" grâce à ses canaux pittoresques et son lac cristallin, est également le siège d'organisations telles que le Bureau International des Poids et Mesures, un fait peu connu de sa contribution scientifique au niveau mondial.
 
 Fait étonnant, en 1937, le tunnel des [[Aravis]], long de 4,2 km, était le plus long tunnel routier de France à son ouverture, reliant les vallées de l'Arve et du Borne et témoignant du dynamisme historique en matière d'infrastructure du département.
-
-###### Archives questions
-
-Dans quel département se trouve le premier [[téléphérique]] au monde, inauguré en 1924 pour relier [[Chamonix]] au [[glacier des Bossons]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département français accueille la [[Mer de Glace]], le plus grand glacier de France métropolitaine, connu pour fondre à une vitesse inquiétante depuis plusieurs décennies ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département abrite la [[route des Grandes Alpes]], une célèbre route touristique créée en 1911 qui traverse les [[Alpes]] françaises pour relier [[Thonon-les-Bains]] à [[Menton]] ? <!-- cm003 remplacée 2026-11-23 -->

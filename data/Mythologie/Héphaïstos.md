@@ -41,9 +41,3 @@ Bien que fils de [[Zeus]] et d'[[Héra]], Héphaïstos fut jeté du mont [[Olymp
 Un fait étonnant est qu'Héphaïstos, malgré son handicap, serait l'inventeur des autómatas, des sortes de robots en métal, bien avant leur évocation dans la technologie moderne, faisant de lui une figure précurseur des concepts mécaniques avancés.
 
 Outre son mariage avec la déesse [[Aphrodite]], il est connu pour avoir fabriqué les armes d'achille, dont le fameux bouclier, et forgé le trône doré d'[[Héra]], démontrant ainsi son influence et son importance parmi les dieux.
-
-###### Archives questions
-
-Quel dieu, reconnu pour sa boite à outils divinement confectionnée, fabriqua les splendides armures d'[[Achille]] durant la [[guerre de Troie]], ainsi que le trône d'or piégeant [[Héra]], sa propre mère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dieu, souvent représenté boiteux, a été honoré par les anciens [[Athéniens]] chaque année lors de la fête des [[Chalkeia]], dédiée à la célébration de l'artisanat et des forgerons, autour du Ve siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

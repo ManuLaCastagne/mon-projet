@@ -45,9 +45,3 @@ Un fait étonnant est que le nom du détective, [[Fix]], est souvent pris comme 
 Bien que [[Fix]] soit déterminé à arrêter [[Fogg]], son personnage est également utilisé par [[Verne]] pour explorer les thèmes de la perspicacité humaine et des jugements erronés. 
 
 Un record intéressant concernant le roman est que "Le Tour du monde en quatre-vingts jours" a été adapté plus d'une centaine de fois au théâtre et au cinéma, prouvant l'influence durable de [[Verne]] et de ses personnages.
-
-###### Archives questions
-
-Quel personnage de [[Jules Verne]] croit que [[Phileas Fogg]] a commis un vol à la [[Banque d'Angleterre]] dans le roman publié en 1872 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le roman [[Le Tour du monde en quatre-vingts jours]] de [[Jules Verne]], qui est le détective de [[Scotland Yard]] qui poursuit [[Phileas Fogg]] pour un vol présumé dans les années 1870 ? <!-- cm003 remplacée 2026-11-23 -->

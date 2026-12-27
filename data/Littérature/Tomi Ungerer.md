@@ -52,7 +52,3 @@ Bien qu'il soit surtout célèbre pour ses livres jeunesse, comme "Les Trois Bri
 Un fait étonnant à propos de [[Tomi Ungerer]] est qu'il prit le risque audacieux, à partir de 1956, de quitter [[Strasbourg]] pour s'installer à [[New York]], où il devint vite célèbre pour ses affiches engagées contre la guerre du [[Vietnam]]. 
 
 Animé par une curiosité insatiable, il parla souvent de son enfance en [[Alsace]] en temps de guerre, ce qui a profondément inspiré son œuvre littéraire et artistique.
-
-###### Archives questions
-
-Quel artiste alsacien a écrit et illustré le livre pour enfants devenu un classique, "[[Jean de la Lune]]", en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

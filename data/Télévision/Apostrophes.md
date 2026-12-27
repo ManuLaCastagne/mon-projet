@@ -46,9 +46,3 @@ Elle est célèbre pour avoir marqué un tournant dans la vulgarisation de la li
 Un fait étonnant à son sujet est que lors du passage de l'auteur américain [[William Styron]] en 1978, un débat sur l'alcoolisme a tellement captivé qu'il a provoqué un record d'audience pour l'époque, avec près de 10 millions de téléspectateurs. 
 
 [[Apostrophes]] a été remplacée par l'émission [[Bouillon de culture]], également animée par [[Bernard Pivot]], à partir de 1991.
-
-###### Archives questions
-
-Quel programme emblématique a été le premier à introduire la formule des interviews littéraires en direct à la télévision française dans les années [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission devenue légendaire, le philosophe [[Jean-Paul Sartre]] a-t-il accordé une de ses rares apparitions télévisées avant sa mort en [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

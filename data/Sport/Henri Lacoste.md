@@ -43,9 +43,3 @@ Il a marqué les esprits en battant le record du monde du 100 mètres en 1952 av
 Peu de gens savent qu'il a également participé aux [[Jeux Olympiques|Jeux olympiques]] de 1956 à [[Melbourne]], où il a atteint les demi-finales du 200 mètres. 
 
 En dehors des pistes, [[Henri Lacoste]] a consacré sa vie à l'entraînement des jeunes athlètes, contribuant à développer plusieurs talents olympiques français dans les décennies suivantes.
-
-###### Archives questions
-
-Quel capitaine emblématique de l'équipe de [[France]] a guidé son équipe à la victoire en [[Coupe Davis]] en [[1927]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de [[tennis]] français a remporté le tournoi de [[Wimbledon]] en [[1922]] en simple masculin ? <!-- cm003 remplacée 2026-11-23 -->

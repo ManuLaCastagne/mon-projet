@@ -39,11 +39,3 @@ En tant que ministre de la Justice entre 1997 et 2000, elle est la [[première f
 Un fait étonnant, peu connu est qu'elle a également travaillé comme conseillère aux affaires économiques au sein de la Commission européenne à [[Bruxelles]] de 1982 à 1988, démontrant son influence à la fois en France et sur la scène européenne. 
 
 De plus, Élisabeth Guigou a été députée de la [[Seine-Saint-Denis]] de 2002 à 2017, montrant sa longévité et son orientation vers des enjeux locaux tout en marquant une carrière nationale.
-
-###### Archives questions
-
-Quelle personnalité politique a été la [[première femme]] à occuper le poste de ministre de la Justice en France, une fonction qu'elle a exercée de [[1997]] à [[2000]] sous le gouvernement [[Jospin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la [[Commission européenne]] fut responsable de la politique régionale de [[1990]] à [[1993]], puis commença une carrière politique en France en étant élue députée de [[Vaucluse]] en [[1997]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ministre a supervisé la création de la [[loi relative à la solidarité et au renouvellement urbain]] en [[2000]], favorisant un développement urbain équilibré dans les municipalités françaises ? <!-- cm003 archivée 2026-11-23 -->

@@ -41,7 +41,3 @@ Un fait étonnant est l'introduction par l'armée britannique de la "Victoria Cr
 La célèbre [[bataille de Balaklava]], en 1854, a inspiré "La Charge de la Brigade Légère", un poème de [[Alfred Tennyson]], immortalise la vaillance des soldats britanniques malgré une charge désastreuse. 
 
 En 1855, la ville de [[Sébastopol]] est prise par les forces alliées après un siège de onze mois, marquant un tournant décisif qui mènera à la signature du [[traité de Paris]] en mars 1856 et la fin du conflit.
-
-###### Archives questions
-
-Quelle guerre a vu l'utilisation pour la première fois de la photographie pour documenter le conflit, avec des images capturées par [[Roger Fenton]] en [[1855]] ? <!-- cm003 archivée 2026-11-23 -->

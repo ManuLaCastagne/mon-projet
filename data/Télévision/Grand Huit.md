@@ -37,11 +37,3 @@ Quelle émission de 75 minutes, tournée à [[Boulogne-Billancourt]], est diffus
 ###### Description
 
 [[Grand Huit]] est une émission de télévision française diffusée sur [[Canal+]] entre [[1997]] et [[1999]], animée par [[Mireille Dumas]]. Ce talk-show combinait débats, interviews et performances artistiques, attirant une variété de célébrités, aussi bien des personnalités médiatiques que des artistes. Un fait étonnant sur l'émission est qu'elle a été l'une des premières à adopter un format d'enregistrement en direct sur le plateau, utilisant alors des technologies novatrices pour l'époque. En dépit de son succès initial, l'émission a été arrêtée en [[1999]], marquant la fin d'un programme ambitieux mais éphémère sur le paysage télévisuel français.
-
-###### Archives questions
-
-Quel est le nom de l'émission présentée par [[Christophe Dechavanne]] sur [[TF1]] entre [[1992]] et [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel manège célèbre du parc d'attractions [[Disneyland Paris]] a donné son nom à une émission de télévision diffusée dans les années [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français, diffusé entre [[1992]] et [[1994]], est associé à un parcours de montagne russe émotionnelle ? <!-- cm003 remplacée 2026-11-23 -->

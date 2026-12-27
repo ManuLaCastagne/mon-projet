@@ -45,9 +45,3 @@ Un fait étonnant à propos de ce morceau est qu'il est souvent considéré comm
 Par ailleurs, [[Francis Cabrel]] a confessé que cette chanson était inspirée de sa fascination éphémère pour une personne rencontrée en tournée, un détail qui confère une authenticité à ses paroles introspectives et émouvantes. 
 
 "L'Encre de tes yeux" continue de séduire de nouvelles générations et constitue un classique incontournable dans le répertoire des chansons d'amour francophones.
-
-###### Archives questions
-
-Quel titre de musique, interprété par [[Francis Cabrel]], sorti sur l'album "[[Carte postale]]", est connu pour son texte émouvant évoquant les souvenirs et l'écriture amoureuse avec passion depuis 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel morceau de 1980 [[Francis Cabrel]] narre-t-il les sentiments profonds liés à l'écriture et à l'amour, présents dans son album "[[Carte postale]]" ? <!-- cm003 remplacée 2026-11-23 -->

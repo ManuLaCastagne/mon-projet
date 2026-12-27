@@ -44,11 +44,3 @@ Quelle actrice joue la fille de [[Bruce Willis]] dans « [[Armageddon]] » (1998
 ###### Description
 
 [[Liv Tyler]], née le 1er juillet 1977, est une actrice américaine célèbre notamment pour son rôle d'Arwen dans la trilogie du [[Seigneur des Anneaux]], réalisée par [[Peter Jackson]] et sortie entre 2001 et 2003. Fille de la chanteuse et mannequin [[Bebe Buell]] et du leader d'[[Aerosmith]], [[Steven Tyler]], elle a grandi dans le monde du spectacle. Sa carrière décolle en 1996 grâce à sa performance dans [[Beauté volée]], un film de [[Bernardo Bertolucci]]. En 1998, elle participe au film à succès [[Armageddon]], aux côtés de [[Bruce Willis]] et [[Ben Affleck]], renforçant ainsi sa notoriété à Hollywood.
-
-###### Archives questions
-
-Dans quel film de [[Peter Jackson]], sorti en 2001, [[Liv Tyler]] incarne-t-elle le personnage de [[Arwen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel vidéoclip du groupe [[Aerosmith]], sorti en 1994, [[Liv Tyler]] est-elle apparue aux côtés de [[Alicia Silverstone]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom porte la fille du célèbre chanteur [[Steven Tyler]] du groupe [[Aerosmith]], née en 1977 ? <!-- cm003 remplacée 2026-11-23 -->

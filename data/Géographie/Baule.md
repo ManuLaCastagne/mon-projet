@@ -43,11 +43,3 @@ revue_claude: 2026-12-09
 Un fait peu connu est que [[Baule]] a été le théâtre, en 1337, des prémices de la guerre de Cent Ans: c'est ici que des tractations stratégiques ont influencé la suite des événements historiques. 
 
 Qualifiée de "petit trésor" de la [[Vallée de la Loire]], elle continue d'attirer les curieux grâce à ses monuments historiques et sa richesse culturelle.
-
-###### Archives questions
-
-Quel lieu trouvé dans la région des [[Pays de la Loire]] est connu pour son incroyable architecture [[Belle Époque]] et [[Art déco]], avec des villas célèbres telles que la [[Villa Ker Souveraine]], datant de 1913 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville de [[Loire-Atlantique]] abrite une des plus grandes plages d'Europe, s'étendant sur environ 9 kilomètres, et est réputée comme station balnéaire depuis le début du XXe siècle, en particulier après l'ouverture de la ligne de chemin de fer en 1879 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle destination touristique française a reçu son premier [[Casino]] en 1911, contribuant ainsi à la renommée de la station balnéaire, et est mentionnée dans plusieurs œuvres littéraires de l'écrivain [[Marcel Proust]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->

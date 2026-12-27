@@ -42,11 +42,3 @@ Adapté du roman de [[Marcel Pagnol]], l'histoire se déroule dans un village pr
 Fait étonnant, lors de son tournage, la production a dépensé une fortune en irrigation pour transformer le paysage sec en une vue verdoyante, ce qui témoigne de l'engagement à capturer l'essence provençale. 
 
 L'actrice [[Emmanuelle Béart]], incarnant le rôle de Manon, a été nominée pour le [[César]] de la meilleure actrice dans un second rôle en 1987.
-
-###### Archives questions
-
-Dans quelle suite cinématographique française, réalisée par [[Claude Berri]], apparaît le personnage de [[Manon]], la fille de [[Jean de Florette]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage, suite de [[Jean de Florette]], [[Daniel Auteuil]] et [[Emmanuelle Béart]] tiennent-ils les rôles principaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film sorti en 1986, adapté d'une œuvre de [[Marcel Pagnol]], met en scène la vengeance de [[Manon]] contre ceux qui ont ruiné son père ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ La ville abrite le prestigieux [[Château d'Angers]], célèbre pour sa somptueu
 Un fait étonnant est que [[Angers]] possède le plus grand nombre de jardins par habitant en France, ce qui en fait un écrin de verdure particulièrement apprécié des amoureux de la nature. 
 
 En 2007, [[Angers]] a été élue la ville la plus "verte" de France, un titre qui souligne son engagement dans le développement durable et la préservation de ses espaces verts.
-
-###### Archives questions
-
-Quelle ville française est réputée pour avoir accueilli la signature de l'[[édit de Nantes]] en 1598, mettant fin aux guerres de religion en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville française abrite la célèbre tapisserie de l'[[Apocalypse]], une œuvre médiévale datant de la fin du [[XIVe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, traversée par la rivière [[Maine]], est souvent surnommée la [[Cité des fleurs]] pour ses nombreux espaces verts et ses jardins ? <!-- cm003 remplacée 2026-11-23 -->

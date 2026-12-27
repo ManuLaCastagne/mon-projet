@@ -58,9 +58,3 @@ Quel acteur acheta un yacht ayant appartenu à l'écrivain [[Jack London]] au mi
 ###### Description
 
 [[Humphrey Bogart]] est un acteur américain emblématique, né le 25 décembre 1899 et décédé le 14 janvier 1957, connu pour ses rôles dans des films noirs légendaires. Il a acquis une renommée mondiale avec son rôle dans [[Casablanca]], sorti en 1942, où il partage l'écran avec [[Ingrid Bergman]]. Outre Casablanca, il est également célèbre pour son interprétation dans [[Le Faucon maltais]] (1941) et [[Key Largo]] (1948), des films qui ont solidifié son statut d'icône hollywoodienne. Lors de la 26e cérémonie des [[Academy Awards]] en 1954, Bogart a remporté l'Oscar du meilleur acteur pour son rôle dans [[L'Odyssée de l'African Queen]], réalisé par [[John Huston]].
-
-###### Archives questions
-
-Quel acteur, connu pour ses rôles dans [[Casablanca]] (1942) et [[Le Faucon maltais]] (1941), a remporté l'Oscar du meilleur acteur en 1952 pour le film [[L'Odyssée de l'African Queen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur culte est célèbre pour avoir souvent incarné des personnages durs et cyniques, notamment dans des films des [[années 1940]] et 1950, malgré sa voix nasale et sa prononciation particulière ? <!-- cm003 archivée 2026-11-23 -->

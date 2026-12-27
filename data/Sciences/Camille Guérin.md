@@ -44,7 +44,3 @@ Scientifique de renom, il est surtout connu pour avoir co-découvert avec [[Albe
 Un fait étonnant sur Camille Guérin est qu’il a survécu à la [[Première Guerre mondiale]] alors qu’il a été mobilisé comme vétérinaire, un rôle qui lui a permis de poursuivre certaines de ses recherches dans un contexte de guerre. 
 
 Il est décédé le 9 juin 1961 à [[Paris]], laissant derrière lui un héritage durable dans le domaine de la vaccinologie.
-
-###### Archives questions
-
-Quel scientifique a poursuivi des expériences avec des bactéries atténuées en collaborant avec [[Albert Calmette]], menant au développement du vaccin BCG pour la première fois administré à un humain le 18 juillet 1921 ? <!-- cm003 archivée 2026-11-23 -->

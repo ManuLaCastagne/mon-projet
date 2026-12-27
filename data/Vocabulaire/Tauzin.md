@@ -32,11 +32,3 @@ Il est souvent utilisé comme toponyme en [[Gironde]], notamment pour désigner 
 Dans l'histoire locale, certains espaces naturels ou bâtis empruntant ce nom ont joué un rôle important dans le développement urbain de [[Bordeaux]]. 
 
 Le terme est également associé à la biodiversité, car les zones ainsi nommées sont souvent des habitats pour diverses espèces locales, ce qui les rend précieuses pour les initiatives de conservation.
-
-###### Archives questions
-
-Quel nom porte le quartier de la ville de [[Mérignac]] en [[Gironde]], connu pour son ambiance résidentielle et verdoyante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'album sorti en 1994 du chanteur français [[Gérard Blanchard]] qui mélange rock et chanson française ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le terme gascon utilisé pour désigner une petite colline ou une élévation de terrain, souvent rencontré dans le Sud-Ouest de la [[France]] ? <!-- cm003 archivée 2026-11-23 -->

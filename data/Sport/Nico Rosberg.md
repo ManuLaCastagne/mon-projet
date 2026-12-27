@@ -47,9 +47,3 @@ Fils du célèbre champion du monde de [[Formule 1]] [[Keke Rosberg]], il commen
 En 2016, après une lutte acharnée avec son coéquipier [[Lewis Hamilton]], il décroche le titre de champion du monde de [[Formule 1]] puis annonce brusquement sa retraite dans la foulée, un fait rare pour un champion en titre. 
 
 Un fait surprenant est que [[Nico Rosberg]] est devenu seulement le deuxième pilote de l'histoire, après [[Damon Hill]], à suivre les traces de son père en remportant le championnat du monde de [[F1]].
-
-###### Archives questions
-
-Quel fils de l'ancien champion du monde de Formule 1 [[Keke Rosberg]] a pris sa retraite du sport automobile quelques jours seulement après avoir remporté le titre mondial ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2016, quel pilote de formule 1 allemand a dû attendre le dernier Grand Prix de la saison pour être sacré champion du monde ? <!-- cm003 archivée 2026-11-23 -->

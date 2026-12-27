@@ -46,11 +46,3 @@ Fait étonnant : avant de se lancer dans le monde du journalisme, il a brièveme
 Sous sa direction, [[Le Monde (journal)]] est devenu une référence mondiale en matière de journalisme d'information, grâce en partie à sa stricte neutralité éditoriale et à son exigence de qualité. 
 
 Avant de fonder [[Le Monde (journal)]], [[Beuve-Méry]] avait également travaillé pour [[Le Temps]], un journal dont il a partagé les valeurs jusqu'à sa disparition en 1942.
-
-###### Archives questions
-
-Qui a reçu en [[1955]] le prix [[Albert_Londres]] pour son reportage sur les conséquences du [[traité de Genève]] en [[Indochine]] ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel journaliste a fondé le quotidien [[Le Monde (journal)]] en [[1944]], devenant un pionnier de la presse moderne en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel directeur du [[Centre de formation des journalistes]] a contribué en [[1956]] à la professionnalisation du journalisme en France ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

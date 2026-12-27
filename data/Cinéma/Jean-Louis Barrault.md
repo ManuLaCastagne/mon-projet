@@ -47,11 +47,3 @@ Sa carrière remarquable a été marquée par sa capacité à allier les arts de
 Peu connu, [[Jean-Louis Barrault]] a rejoint la prestigieuse Comédie-Française en 1940, mais il la quitte brusquement en 1946 pour créer sa propre compagnie aux côtés de sa compagne, [[Madeleine Renaud]], illustrant ainsi son esprit indépendant et audacieux. 
 
 En 1959, sa mise en scène novatrice de la pièce "Tête d’or" montre son talent inégalé pour la dramaturgie, renforçant sa réputation d'avant-gardiste sur la scène française.
-
-###### Archives questions
-
-Quel célèbre acteur et metteur en scène français a interprété le personnage mime [[Baptiste]] dans le film de [[1945]] [[Les Enfants du Paradis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été membre de la prestigieuse troupe du [[Théâtre Français]] à partir de [[1940]] et a ensuite dirigé le [[Théâtre de l'Odéon]] de [[1959]] à [[1968]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur français a fait ses débuts au cinéma dans le film de [[1936]] [[Hélène]] dirigé par [[Jean Benoît-Lévy]] et [[Marie Epstein]] ? <!-- cm003 remplacée 2026-11-23 -->

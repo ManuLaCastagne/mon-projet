@@ -48,7 +48,3 @@ Après avoir acquis une renommée internationale avec le film [[Delicatessen]] e
 Fait étonnant, bien que Jeunet soit connu pour son univers singulier en France, il a également réalisé le film [[Alien, la Résurrection]] en 1997, entrant ainsi dans l'univers de science-fiction hollywoodien de manière surprenante. 
 
 Il a souvent collaboré avec le chef décorateur [[Aline Bonetto]], dont le travail méticuleux contribue grandement à l'esthétique unique de ses films.
-
-###### Archives questions
-
-Quel réalisateur est connu pour avoir dirigé le film à succès [[Amélie]] sorti en 2001, mettant en scène [[Audrey Tautou]] dans le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->

@@ -32,7 +32,3 @@ Ce genre appartient à la famille des [[Cladoniaceae]] et comprend environ 450 �
 Un des faits intéressants autour des cladonies est leur utilisation par les peuples autochtones de [[Laponie]] comme source de nourriture pour leurs rennes, attestant de leur importance écologique dans ces régions. 
 
 La célèbre biologiste [[Beatrix Potter]], connue aussi pour ses livres pour enfants, s'est intéressée aux lichens, dont les cladonies, contribuant ainsi à la compréhension scientifique de ces fascinants organismes.
-
-###### Archives questions
-
-Quel genre de [[champignon lichénisé]] est commun en [[toundra]] et aide à fixer l'[[azote]] de l'air dans le sol ? <!-- cm003 archivée 2026-11-23 -->

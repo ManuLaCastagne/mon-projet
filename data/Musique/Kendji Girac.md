@@ -47,9 +47,3 @@ Né en 1996, ce jeune artiste d'origine gitane a rapidement conquis le cœur des
 En 2018, Kendji a décroché un record peu connu : il est devenu le plus jeune artiste français à vendre plus de deux millions d'albums en moins de cinq ans après le début de sa carrière. 
 
 Il a également collaboré avec des artistes de renom tels que [[Soprano]] et [[Claudio Capéo]], consolidant ainsi sa place sur la scène musicale française.
-
-###### Archives questions
-
-Quel membre de la communauté des [[Gens du voyage]] a popularisé un mélange unique de [[musique gipsy]] et de [[pop]] en France à partir de 2014 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a interprété la chanson "[[Andalouse]]" qui atteint le sommet des charts français l'année de sa sortie en 2014 ? <!-- cm003 remplacée 2026-11-23 -->

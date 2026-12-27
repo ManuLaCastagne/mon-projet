@@ -44,19 +44,8 @@ Quelle baie du [[golfe du Tonkin]] dépend administrativement de la province de 
 
 La [[Baie d'Ha Long]], située dans la région du nord du [[Viêt Nam]], est célèbre pour ses quelque 1 600 îles et îlots calcaires spectaculaires qui parsèment cette étendue d'eau.
 
-
 Inscrite au [[Patrimoine mondial de l'UNESCO]] depuis 1994, elle s'étend sur environ 1 500 kilomètres carrés, offrant des paysages marins uniques et enchanteurs.
-
 
 Un fait étonnant est que la [[Baie d'Ha Long]] abrite l'une des plus grandes grottes du Viêt Nam, la [[grotte Sung Sot]], découverte seulement en 1901, qui fascine les touristes par ses formations rocheuses impressionnantes.
 
-
 Pour maximiser la protection environnementale, une loi stricte interdit depuis 2015 la navigation de navires de plus de 300 tonnes dans certaines zones de la baie, afin de préserver ce site fragile et exceptionnel.
-
-###### Archives questions
-
-Quel site naturel, situé dans le [[golfe du Tonkin]] et célèbre pour ses formations rocheuses spectaculaires, a été le théâtre de plusieurs films, dont une scène de "[[Demain ne meurt jamais]]" en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle célèbre baie du [[Viêt Nam]] peut-on admirer environ 1 600 îles et îlots karstiques qui ont été classés au [[Patrimoine mondial de l'UNESCO]] en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle baie les cerfs-volants traditionnels vietnamiens survolent-ils souvent, offrant un spectacle haut en couleur dans une région louée pour sa beauté depuis qu'elle a accueilli un Sommet de l'[[APEC]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

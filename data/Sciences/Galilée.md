@@ -44,7 +44,3 @@ Un fait peu connu est qu'il n'aurait jamais prononcé la phrase "Et pourtant ell
 En 1610, il devient le premier à observer les lunes de [[Jupiter]] à l'aide de sa lunette astronomique, une découverte majeure qui remet en question le modèle géocentrique de l'univers. 
 
 Par ailleurs, [[Galilée]] a amélioré le télescope pour le porter à un grossissement de 30 fois, un record de l'époque qui révolutionna l'observation astronomique.
-
-###### Archives questions
-
-Quel pionnier de la physique moderne a publié en [[1623]] le livre intitulé "Le Messager des Étoiles", révolutionnant ainsi la compréhension de l'univers ? <!-- cm003 remplacée 2026-11-23 -->

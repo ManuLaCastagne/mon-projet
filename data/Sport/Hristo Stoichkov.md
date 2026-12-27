@@ -41,7 +41,3 @@ Quel footballeur a reçu le [[Soulier d'Or européen]] en [[1990]] en tant que m
 Peu de gens savent que Stoichkov est le premier Bulgare à avoir remporté le [[Ballon d'Or]], en 1994, une année où il a aussi conduit la Bulgarie à une surprenante quatrième place à la [[Coupe du Monde de la FIFA]]. 
 
 Après une carrière durant laquelle il a marqué les esprits par son tempérament fougueux et son talent indéniable, [[Hristo Stoichkov]] s'est dirigé vers une carrière d'entraîneur et de consultant sportif.
-
-###### Archives questions
-
-Quel joueur bulgare est le premier de son pays a remporté le [[Ballon d'Or]] en [[1994]] après une carrière exceptionnelle avec le [[FC Barcelone]] avec Romario ? <!-- cm003 remplacée 2026-11-23 -->

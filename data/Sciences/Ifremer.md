@@ -41,7 +41,3 @@ Cet organisme joue un rôle essentiel dans la recherche ochéanographique à tra
 Un fait étonnant et peu connu est qu'à son actif, [[Ifremer]] possède le robot sous-marin [[Victor 6000]] qui détient le record européen de plongée avec une capacité à atteindre jusqu'à 6 000 mètres de profondeur. 
 
 Enfin, en [[2012]], Ifremer a contribué de manière décisive à l'installation d'une ferme houlomotrice expérimentale au large d’[[Aguçadoura]], démontrant son engagement envers les énergies marines renouvelables.
-
-###### Archives questions
-
-Quelle entité a été impliquée dans la création du programme [[Tara Océans]], qui s'est déroulé entre [[2009]] et [[2013]], pour l'étude de la biodiversité des écosystèmes marins ? <!-- cm003 archivée 2026-11-23 -->

@@ -49,11 +49,3 @@ Parmi elles, [[Délos]] se distingue par son site archéologique exceptionnel qu
 Un fait remarquable est que l'île de [[Santorin]], ou [[Théra]], a été le théâtre d'une des plus grandes éruptions volcaniques de l'histoire, autour de 1600 av. J.-C., remodelant dramatiquement la géographie de la région. 
 
 Enfin, [[Mykonos]] est souvent associée à une vie nocturne animée, mais elle abrite également de nombreuses églises, y compris la célèbre [[Panagia Paraportiani]], construite entre les XVIe et XVIIe siècles, qui est un chef-d'œuvre d'architecture religieuse.
-
-###### Archives questions
-
-Quel célèbre groupe d'îles grecques en [[Mer Égée]] est réputé pour avoir inspiré le style architectural des bâtiments blancs aux volets bleus, emblématique des paysages grecs, et inclut des îles comme [[Mykonos]] et [[Santorin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel de la [[Grèce]] abrite la légendaire île de [[Délos]], considérée comme le lieu de naissance des dieux [[Apollon]] et [[Artémis]] selon la [[mythologie grecque]], et qui fut un centre religieux majeur dès le 9ème siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel dans la région de l'[[Égée]] méridionale a été le premier à développer une forme de gouvernement municipal au cours du 8ème siècle av. J.-C., marquant une étape importante dans le développement des systèmes politiques des [[Cités-États]] grecques ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,9 +43,3 @@ Cette approche visait à libéraliser l'information et a permis la publication d
 Un fait étonnant est que sous la Glasnost, le nombre de journaux et de magazines publiés en URSS a doublé, passant d'environ 4 400 en 1985 à près de 8 000 en 1990. 
 
 La période de « Glasnost » a joué un rôle crucial dans la dissolution de l'[[Union soviétique]] en 1991, modifiant de manière irréversible la géopolitique mondiale.
-
-###### Archives questions
-
-Quel terme a été utilisé pour décrire la politique de transparence et d'ouverture menée par [[Mikhaïl Gorbatchev]] au sein de l'[[Union soviétique]] à partir de [[1985]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mot, signifiant "transparence" en [[russe]], a été largement associé à la période de réformes politiques et culturelles initiée par [[Gorbatchev]] dans l'[[Union soviétique]] entre [[1985]] et [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->

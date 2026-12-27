@@ -41,11 +41,3 @@ Elle met en vedette [[Dean Cain]] dans le rôle de [[Superman]]/[[Clark Kent]] e
 Fait étonnant, la série détenait le record du "meilleur retour de public" lors de sa première diffusion, rassemblant plus de 17 millions de téléspectateurs pour sa première de la deuxième saison, ce qui était inédit pour une série sur [[Superman]]. 
 
 De plus, [[Teri Hatcher]] fut l’actrice la plus téléchargée sur Internet en [[1995]] grâce à son rôle dans la série, la plaçant au sommet de la culture pop de l’époque.
-
-###### Archives questions
-
-Quelle série a marqué les débuts de [[Teri Hatcher]] dans le rôle de [[Loïs Lane]], l'intelligente et intrépide journaliste, aux côtés de [[Dean Cain]] dans le rôle de [[Superman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a remporté un [[Primetime Emmy Award]] dans la catégorie [[Outstanding Sound Editing for a Series]] en [[1994]], notamment pour son utilisation innovante des effets sonores ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle série télévisée diffusée pour la première fois en [[1993]] suit-on les aventures superhéroïques de [[Clark Kent]] et sa relation avec [[Loïs Lane]] dans la ville de [[Metropolis]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

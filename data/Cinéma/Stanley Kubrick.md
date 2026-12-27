@@ -46,11 +46,3 @@ Peu le savent, mais le film [[2001: A Space Odyssey]] a été tourné presque en
 Paradoxalement, [[Kubrick]] n'a jamais remporté d'[[Oscar]] pour la meilleure réalisation, bien qu'il ait été nommé à plusieurs reprises, ce qui reste un fait étonnant pour de nombreux cinéphiles. 
 
 Enfin, son film [[Eyes Wide Shut]], achevé peu avant sa mort en 1999, détient le record du plus long tournage continu de l'histoire du cinéma, ayant duré 400 jours.
-
-###### Archives questions
-
-[[Quel réalisateur]], connu pour son [[perfectionnisme extrême]], a exigé en 1968 plus de cent prises pour une scène avec [[Douglas Rain]] dans le film [[2001: A Space Odyssey]] ? <!-- cm003 archivée 2026-11-23 -->
-
-[[Quel cinéaste]] a collaboré avec l'auteur [[Arthur C. Clarke]] pour l'écriture du scénario du film sorti en 1968, [[2001: A Space Odyssey]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 1980, quel [[réalisateur]] a choqué les acteurs de son film [[The Shining]] en filmant la scène légendaire de la porte hachée durant trois jours et en utilisant plus de soixante portes ? <!-- cm003 archivée 2026-11-23 -->

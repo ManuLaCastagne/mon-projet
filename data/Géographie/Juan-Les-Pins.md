@@ -48,11 +48,3 @@ Cette ville est surtout célèbre pour son [[Festival de Jazz de Juan-Les-Pins]]
 Un fait particulièrement étonnant est que [[Juan-Les-Pins]] abrite l'une des rares portions de littoral en France où l'on peut encore trouver un écosystème de posidonies, ces plantes sous-marines essentielles à l'équilibre maritime, et c'est une zone protégée en tant que telle. 
 
 Enfin, elle est intimement liée à la vie de [[Scott Fitzgerald]], célèbre écrivain américain, qui y a séjourné au début des années 1920, trouvant dans ses décors une grande source d'inspiration pour ses écrits.
-
-###### Archives questions
-
-Quel quartier d'[[Antibes]] est célèbre pour avoir inspiré de nombreux artistes, notamment [[F. Scott Fitzgerald]], qui y a séjourné dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu de la [[Riviera française]] est connu pour son festival annuel depuis 1922 qui célèbre les meilleures variétés de [[Pinus pinea]], également appelé pin parasol ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle station balnéaire de la [[Côte d'Azur]] fut organisé le premier festival international de jazz d'Europe en 1960 ? <!-- cm003 remplacée 2026-11-23 -->

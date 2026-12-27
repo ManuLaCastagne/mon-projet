@@ -36,9 +36,3 @@ Cette race a été utilisée dès le XVIIIe siècle par les pêcheurs pour aider
 Un fait étonnant est que le plus grand [[Terre-Neuve]] jamais enregistré mesurait près de 1,8 mètre de long de la truffe à la queue et pesait environ 120 kg, faisant du [[Terre-Neuve]] un des [[Chiens|chiens]] les plus massifs au monde. 
 
 Des spécimens de cette race ont été des héros de sauvetage maritime, ayant sauvé plusieurs dizaines de vies, et certains ont même été décorés pour leurs actes de bravoure, ce qui pourrait aisément être un sujet fascinant pour des quiz ou des émissions télévisées.
-
-###### Archives questions
-
-Quelle race de chien, originaire de [[Canada]], est connue pour ses qualités exceptionnelles de sauveteur aquatique et a été officiellement reconnue par le [[Kennel Club]] en 1886 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle race de chien, souvent confondue avec le [[Labrador]], a contribué de manière importante au développement de celle-ci au début du XIXe siècle ? <!-- cm003 archivée 2026-11-23 -->

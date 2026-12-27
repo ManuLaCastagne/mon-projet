@@ -49,11 +49,3 @@ Quelle actrice tient le rôle-titre de [[Barb Wire]] (1996) ?
 Après cet essai au grand écran, elle fut surtout reconnue pour ses apparitions dans divers projets télévisés, notamment dans la série légendaire “[[Alerte à Malibu]]” ou elle incarne C. J. Parker ?
 
 Enfin, elle a fait un caméo mémorable dans "[[Scary Movie 3]]" sorti en 2003, où elle parodie son image publique avec ironie.
-
-###### Archives questions
-
-Dans quelle série télévisée des années 1990, [[Pamela Anderson]] est-elle devenue célèbre grâce à son personnage de [[C.J. Parker]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Pamela Anderson]] a-t-elle posé pour la première fois pour le magazine [[Playboy]] avant de devenir une star d'[[Alerte à Malibu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle [[Pamela Anderson]] a-t-elle joué dans le film de science-fiction [[Barb Wire]], sorti en 1996 ? <!-- cm003 remplacée 2026-11-23 -->

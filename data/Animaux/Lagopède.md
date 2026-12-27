@@ -34,9 +34,3 @@ Il se trouve principalement dans les régions froides de l'hémisphère Nord, en
 Dans certaines cultures nordiques, le lagopède est un symbole de résilience face aux dures conditions hivernales grâce à son plumage qui change de couleur pour se fondre dans son environnement selon les saisons.
 
 Un fait étonnant sur le lagopède est sa capacité à changer complètement de plumage, passant du brun en été à un blanc éclatant en hiver, un mécanisme de camouflage impressionnant qui lui vaut souvent la fascination dans les quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel oiseau a été introduit en [[Écosse]] en 1836 et est devenu un ingrédient traditionnel du plat connu sous le nom de "[[Grouse]] à la [[Whisky]]"? <!-- cm003 archivée 2026-11-23 -->
-
-Quel volatile se trouvant dans les écosystèmes de l'Arctique a été choisi comme emblème en 1956 pour représenter le parc national de [[Vanoise]] en [[France]]? <!-- cm003 archivée 2026-11-23 -->

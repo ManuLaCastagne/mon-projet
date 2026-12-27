@@ -41,7 +41,3 @@ Ce mois tire son nom du mot latin "ventosus", qui signifie "venteux", reflétant
 Un fait étonnant concernant [[Ventôse]] est que la [[Loi de Ventôse]], adoptée en [[1794]], a proposé pour la première fois la confiscation des biens des ennemis politiques pour les redistribuer aux nécessiteux, ce qui était une mesure radicale pour l'époque. 
 
 Ce mois a joué un rôle dans la stabilisation du calendrier républicain, qui a été utilisé jusqu'à ce que [[Napoléon Bonaparte]] rétablisse le calendrier grégorien en [[1806]].
-
-###### Archives questions
-
-Comment s'appelle le mois du [[Calendrier républicain]] qui débute avec le jour de [[Saint-Alexis]], et qui coïncide approximativement avec la fin de l'hiver français ? <!-- cm003 archivée 2026-11-23 -->

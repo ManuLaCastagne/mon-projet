@@ -50,11 +50,3 @@ Il est surtout célèbre pour ses œuvres telles que "Les Raisins de la colère"
 Un fait étonnant à propos de Steinbeck est qu'il a remporté le [[Prix Nobel de littérature]] en 1962, malgré certaines critiques qui estimaient que son style était trop simple. 
 
 En 1940, il a également reçu le [[Prix Pulitzer]] pour "Les Raisins de la colère", confirmant ainsi son impact durable sur la littérature américaine.
-
-###### Archives questions
-
-Quel écrivain, connu pour avoir remporté le [[Prix Nobel de littérature]] en 1962, est célèbre pour ses œuvres dépeignant la vie au temps de la [[Grande Dépression]] aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a écrit le roman ''[[Grapes of Wrath]]'' en 1939, qui a reçu le [[Prix Pulitzer]] en 1940 et raconte le périple d'une famille de fermiers appauvris quittant l'[[Oklahoma]] pour la [[Sport/Californie]] pendant la [[Grande Dépression]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, connu pour ses récits sur les difficultés des travailleurs migrants en [[Sport/Californie]], a écrit ''[[Of Mice and Men]]'' en 1937, qui explore les thèmes de l'amitié et du rêve américain ? <!-- cm003 remplacée 2026-11-23 -->

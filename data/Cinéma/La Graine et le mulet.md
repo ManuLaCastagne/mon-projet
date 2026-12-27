@@ -41,7 +41,3 @@ Ce long-métrage explore les valeurs familiales et les rêves de [[Slimane Beiji
 [[Abdel Kechiche]] a remporté le [[César du meilleur film]] pour cette œuvre lors de la cérémonie de 2008, soulignant l'impact significatif du film sur le cinéma français. 
 
 Tourné à [[Sète]], le film met en lumière les thèmes de l'immigration et de la persévérance à travers son casting audacieux, notamment [[Habib Boufares]] et [[Hafsia Herzi]].
-
-###### Archives questions
-
-En 2007, quel film d'[[Abdellatif Kechiche]], ayant permis à Hafsia Herzi d'obtenir le César du [[Meilleur Espoir Féminin]], a-t-il coproduit ? <!-- cm003 remplacée 2026-11-23 -->

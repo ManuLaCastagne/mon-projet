@@ -37,7 +37,3 @@ Un fait étonnant est que le cerveau de l'[[Éléphant d'Afrique]], ayant un poi
 En 1956, l'éléphant appelé [[Jumbo]] est devenu le premier éléphant star du [[Cirque Barnum & Bailey]] aux [[États-Unis]], suscitant une fascination mondiale pour ces géants curieux. 
 
 Les [[Éléphants]] peuvent vivre jusqu'à 70 ans, et certains records en captivité révèlent qu'ils vivent même au-delà, atteignant exceptionnellement l'âge de 86 ans.
-
-###### Archives questions
-
-Quel animal joue un rôle central dans le roman "La mémoire des [[Éléphants]]" publié en [[1989]] par [[Muriel Barbery]] ? <!-- cm003 archivée 2026-11-23 -->

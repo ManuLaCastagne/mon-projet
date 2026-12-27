@@ -42,9 +42,3 @@ Les [[Masters de golf]], également connus sous le nom de [[The Masters Tourname
 Le tournoi se distingue également par sa tradition de la veste verte, décernée au vainqueur depuis l'année 1949, une année qui a marqué le début de cette coutume devenue emblématique. 
 
 Un des faits peu connus est qu'en 1963, [[Jack Nicklaus]], natif de [[Columbus]], dans l'[[Ohio]], a fait ses débuts dans le tournoi, devenant par la suite l'un des plus grands champions avec six titres à son actif.
-
-###### Archives questions
-
-Quel tournoi de golf a été remporté par le joueur américain [[Tiger Woods]] pour la première fois en [[1997]], établissant son statut de prodige du golf à seulement 21 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement prestigieux tenu à [[Augusta National Golf Club]] a introduit la fameuse veste verte comme symbole de victoire dès [[1949]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

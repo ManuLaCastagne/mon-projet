@@ -51,11 +51,3 @@ En 2011, le territoire des [[Causses]] et des Cévennes a été inscrit au patri
 Un fait étonnant est que le parc national des [[Cévennes]] est le seul parc national français à être intégralement habité, englobant environ 60 communes où réside une population vivant en harmonie avec le territoire protégé.  
 
 Enfin, il est intéressant de noter que sur le plan hydrologique, le [[Mont Aigoual]], culminant à 1 565 mètres, est surnommé "le château d'eau" des Cévennes, car il abrite le plus important observatoire météorologique de montagne en France depuis 1894, instrument clé pour étudier les conditions météorologiques extrêmes de la région.
-
-###### Archives questions
-
-Quelle région abrite le [[Mont Aigoual]], célèbre pour avoir accueilli un observatoire météorologique en 1894, le dernier de [[Météo-France]] encore habité aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel massif montagneux, classé au [[Patrimoine mondial de l'UNESCO]] en 2011 pour ses paysages culturels de l'agropastoralisme méditerranéen, se trouve dans le centre-sud de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel parc national, créé en 1970, se trouve la plus grande concentration de dolines d'Europe, témoignant d'une profonde activité karstique ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

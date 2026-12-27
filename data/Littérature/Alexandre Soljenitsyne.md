@@ -52,7 +52,3 @@ Né en 1918 à [[Kislovodsk]], il sert dans l'Armée Rouge pendant la [[Seconde 
 Un fait étonnant est que Soljenitsyne a été l'un des rares auteurs de sa génération à recevoir le [[Prix Nobel de littérature]] en 1970, alors qu'il était encore interdit de publication dans son propre pays. 
 
 Son expérience des camps de travail forcé l’a profondément marqué, influençant largement sa carrière littéraire et lui permettant de devenir une voix incontournable dans la dénonciation des atrocités soviétiques.
-
-###### Archives questions
-
-Quel auteur russe, célèbre pour ses écrits sur le [[Goulag]], a reçu le [[Prix Nobel de littérature]] en 1970 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

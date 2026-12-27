@@ -48,9 +48,3 @@ Ce code, l'un des plus anciens systèmes juridiques connus, est gravé sur une s
 Fait étonnant, [[Hammurabi]] a réussi à étendre son empire à son apogée à travers une combinaison de diplomatie habile et de campagnes militaires victorieuses, doublant ainsi la taille de son royaume. 
 
 Contrairement à d'autres rois mésopotamiens, [[Hammurabi]] était également reconnu pour ses efforts visant à améliorer l'infrastructure de [[Babylone]], construisant des canaux d'irrigation et des remparts défensifs pour mieux protéger et développer son territoire.
-
-###### Archives questions
-
-Quel roi babylonien a créé l'un des plus anciens et célèbres codes de lois vers [[1754 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain documenta ses lois sur une stèle de pierre noire ayant influencé le développement juridique dans [[la Mésopotamie]] antique ? <!-- cm003 remplacée 2026-11-23 -->

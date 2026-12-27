@@ -30,7 +30,3 @@ Sous quel nom courant connaît-on le Choisya ternata, un arbuste décoratif donn
 Originaire d'[[Amérique centrale]], cet arbuste se distingue par ses [[feuilles persistantes]] et ses fleurs blanches parfumées qui éclosent principalement au printemps, parfois en automne. 
 
 Aussi appelé "oranger des rivières", cet arbuste est prisé pour son parfum rappelant celui de l'orange et, dans le langage des fleurs, il symbolise la délicatesse et la beauté discrète.
-
-###### Archives questions
-
-Quel buisson odorant aux feuilles persistantes, est identifié en 1804 au [[Mexique]] et porte un nom faisant référence à un arbre fruitier ? <!-- cm003 archivée 2026-11-23 -->

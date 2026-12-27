@@ -45,9 +45,3 @@ Quelle capitale africaine est située directement en face de [[Kinshasa]], sépa
 ###### Description
 
 [[Brazzaville]], capitale de la [[République du Congo]], est située sur la rive nord du [[fleuve Congo]], face à la ville de [[Kinshasa]] en [[République démocratique du Congo]]. Fondée en 1880 par l'explorateur [[Pierre Savorgnan de Brazza]], elle est devenue un centre politique et économique clé en Afrique centrale. La ville abrite des sites historiques importants, tels que la [[Basilique Sainte-Anne-du-Congo]], construite en 1949, et la [[Maison de Charles de Gaulle]], qui témoigne de l'histoire coloniale française. En 2013, la population de Brazzaville était estimée à environ 1,8 million d'habitants, reflétant sa croissance continue depuis l'indépendance du pays en 1960.
-
-###### Archives questions
-
-Quel lieu a été choisi pour accueillir le sommet historique entre les présidents [[Franklin Delano Roosevelt]] et [[Winston Churchill]] en 1944, se déroulant juste avant la conférence de [[Yalta]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville, fondée en 1880 par l'explorateur [[Pierre Savorgnan de Brazza]], est la capitale de la [[République du Congo]] ? <!-- cm003 remplacée 2026-11-23 -->

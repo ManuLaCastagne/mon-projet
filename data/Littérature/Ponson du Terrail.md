@@ -43,9 +43,3 @@ Il est surtout célèbre pour sa création du personnage de [[Rocambole]], les a
 Fait étonnant : malgré sa production prolifique, Ponson du Terrail n'a pas pu achever son dernier roman, laissé en suspens à cause de son décès lors du siège de Paris pendant la guerre franco-prussienne. 
 
 Énigmatique et prolifique, Ponson a écrit plus de 200 romans en l'espace de 20 années, un rythme littéral si intense qu'il est souvent considéré comme l'un des pionniers du roman feuilleton.
-
-###### Archives questions
-
-Quel auteur français, né en 1829, est connu pour avoir créé le personnage de [[Rocambole]] en 1857 dans la littérature populaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'écrivain dont le roman "Le Drame de [[Probaska]]" a été publié en 1870, juste avant de mourir la même année ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

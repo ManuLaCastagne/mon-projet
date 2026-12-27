@@ -43,7 +43,3 @@ Le personnage principal, [[Tony Stark]], est incarné par [[Robert Downey Jr.]],
 Fait étonnant, le film a été notamment considéré comme un coup de poker réussi par [[Marvel]], car la société a hypothéqué tous ses droits de personnage pour financer le projet.
 
 Iron Man est le seul film de la trilogie à avoir été réalisé par [[Jon Favreau]], qui a également joué le rôle de [[Happy Hogan]], l'ami et chauffeur personnel de [[Tony Stark]].
-
-###### Archives questions
-
-Quel personnage porté par [[Marvel]] est mentionné dans la chanson "I'll Take You to the [[Candy Shop]]" rendue célèbre par [[50 Cent]] et utilisé comme pseudonyme par [[Bill Gates]] lors de ses voyages incognito ? <!-- cm003 remplacée 2026-11-23 -->

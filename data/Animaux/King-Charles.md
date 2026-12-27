@@ -34,11 +34,3 @@ Contrairement à de nombreuses races, le King-Charles est connu pour avoir un te
 Un fait étonnant est que cette race détient le record du plus grand rassemblement spécifique jamais réalisé pour un événement dédié à des chiens de type épagneul en 2006, où plus de 1 000 King-Charles se sont rassemblés à [[Londres]].
 
 Avec l'engouement des aristocrates pour les épagneuls royaux, le King-Charles a inspiré de nombreuses œuvres d'art et a été souvent représenté aux côtés des souverains, témoignant de son importance culturelle et historique.
-
-###### Archives questions
-
-Quelle est la race de chiens qui a reçu son nom en l'honneur du monarque [[Charles II]] en [[Angleterre]] et qui a inspiré une variété contemporaine appelée le [[Cavalier King Charles Spaniel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom d'une race canine célèbre pour avoir été l'animal de compagnie préféré du roi [[Charles II d'Angleterre]] au cours du [[XVIIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom d'une race de [[chiens]] de compagnie ayant gagné en popularité pour sa ressemblance avec les [[épagneuls]] espagnols miniatures au [[XVIIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->

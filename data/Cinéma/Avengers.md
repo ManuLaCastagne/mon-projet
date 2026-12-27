@@ -44,7 +44,3 @@ Quel film de 2012 réalisé par [[Joss Whedon]] devient le plus rapide à attein
 ###### Description
 
 [[Avengers]] est un film de super-héros américain produit par [[Marvel Studios]] et sorti en 2012. Il s'agit du sixième film de l'[[Univers cinématographique Marvel]] (UCM), un projet ambitieux de l'industrie du cinéma visant à interconnecter diverses franchises super-héroïques. Le film réunit des personnages emblématiques tels que [[Iron Man]], [[Captain America]], [[Thor]], [[Hulk]], [[Black Widow]] et [[Hawkeye]], qui unissent leurs forces pour combattre le frère malveillant de Thor, [[Loki]]. Réalisé par [[Joss Whedon]], [[Avengers]] a été accueilli avec succès par le public, devenant rapidement un phénomène de la culture pop et un pilier de l'UCM.
-
-###### Archives questions
-
-Quel film de super-héros de 2012 inclut une scène où [[Hulk]] assène un coup mémorable à [[Loki]] après avoir déclaré "assez des dieux frivoles"? <!-- cm003 remplacée 2026-11-23 -->

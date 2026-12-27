@@ -41,7 +41,3 @@ Cette constellation est connue pour ses deux étoiles principales, [[Castor]] et
 Il est intéressant de noter que, le 10 août 1962, le télescope spatial [[Spitzer]] a mis en évidence la présence de nébuleuses riches en carbone dans la constellation des Gémeaux, un fait peu connu qui défie l'idée que ces amas contiennent principalement des gaz et des poussières. 
 
 En 1930, l'Union astronomique internationale a officiellement défini les frontières des Gémeaux, les rendant un point de repère céleste pour l'observation des pluies de météores, notamment les "géminides", qui atteignent leur pointe chaque année vers le 13 décembre.
-
-###### Archives questions
-
-Quel signe astrologique est associé à la constellation décrite pour la première fois par [[Ptolémée]] dans l'Almageste au IIe siècle avant notre ère ? <!-- cm003 archivée 2026-11-23 -->

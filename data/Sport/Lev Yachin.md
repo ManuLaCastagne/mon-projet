@@ -34,9 +34,3 @@ Quel gardien légendaire a arrêté plus de 150 penalties durant sa carrière et
 ###### Description
 
 [[Lev Yachin]] est largement considéré comme l'un des plus grands gardiens de but de tous les temps, ayant passé l'intégralité de sa carrière au [[Dynamo Moscou]] de 1950 à 1970. Né en 1929, ce footballeur soviétique est le seul gardien à avoir remporté le prestigieux [[Ballon d'Or]], distinction qu'il a reçue en 1963. Avec l'[[équipe nationale de l'Union soviétique]], Yachin a participé à quatre [[Coupes du Monde de la FIFA]] d'1958 à 1970 et a aidé son pays à remporter le [[Championnat d'Europe de l'UEFA]] en 1960. Surnommé "la [[Araignée noire]]" pour son uniforme entièrement noir, il était réputé pour ses réflexes impressionnants et son style acrobatique.
-
-###### Archives questions
-
-Quel joueur de [[Football]] des [[Soviets]] a été sélectionné pour le [[FIFA 100]], une liste des 125 meilleurs joueurs vivants, établie par [[Pelé]] en 2004 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel gardien de but, surnommé l'« [[Araignée Noire]] », a été le seul à recevoir le [[Ballon d'or]] en 1963 ? <!-- cm003 remplacée 2026-11-23 -->

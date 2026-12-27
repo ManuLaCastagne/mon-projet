@@ -47,9 +47,3 @@ Il est surtout connu pour ses travaux sur la radioactivité aux côtés de sa fe
 Un fait étonnant que peu de gens connaissent est que [[Pierre Curie]] a découvert le phénomène de piézoélectricité à seulement 21 ans, en 1880, ouvrant la voie à de nombreuses innovations technologiques. 
 
 Il est décédé tragiquement en 1906 à Paris, à l'âge de 46 ans, après avoir été renversé par une voiture à [[Chevaux|chevaux]], un événement qui a profondément marqué la communauté scientifique de l'époque.
-
-###### Archives questions
-
-Quel célèbre scientifique français a découvert, avec [[Marie Curie]], la radioactivité et a partagé le [[Prix Nobel de Physique]] en [[1903]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a donné son nom à l'[[Unité de mesure|unité de mesure]] de la radioactivité, le curie, en reconnaissance de ses contributions, notamment dans l'étude du radium et du polonium avec sa femme, en [[1900]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -53,11 +53,3 @@ Depuis ses débuts à la radio en 1999, il s’est imposé comme une figure inco
 Fait étonnant, Cyril Hanouna a battu un record en 2016 en animant « [[Les 35 heures de Baba]] », un marathon télévisuel de 35 heures, devenant ainsi l’animateur ayant réalisé le plus long direct de l'histoire de la télévision française.
 
 Son style décalé et énergique a souvent suscité la controverse, mais il continue d'attirer un large public et a reçu de nombreuses récompenses au fil des années.
-
-###### Archives questions
-
-Quel animateur a succédé à l'émission [[Les Pieds dans le plat]] sur [[Europe 1]] en 2014 après l'arrêt de l'émission de [[Laurent Ruquier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a remporté un [[7 d'or]] du meilleur animateur de divertissement en 2007 pour l'émission [[La Grosse Émission]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a accompagné le lancement de la chaîne [[D8]] en 2012 avec sa célèbre émission [[Touche Pas à Mon Poste !]] ? <!-- cm003 remplacée 2026-11-23 -->

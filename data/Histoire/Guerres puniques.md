@@ -43,7 +43,3 @@ La première guerre, débutant en 264 av. J.-C., marqua le début des ambitions 
 Un fait peu connu est que la [[Deuxième guerre punique]] a vu l'un des exploits militaires les plus audacieux : [[Hannibal Barca]], le général carthaginois, conduisit son armée, incluant des éléphants de guerre, à travers les [[Alpes]] pour envahir l'Italie en 218 av. J.-C. 
 
 La [[Troisième guerre punique]] se termina en 146 av. J.-C. après le siège et la destruction totale de [[Carthage]], marquant ainsi la fin de l'Empire carthaginois et consolidant la domination romaine.
-
-###### Archives questions
-
-Comment appelle-t-on la série de guerres qui ont vu l'affrontement entre [[Hannibal Barca]] et les forces de [[Rome]], notamment lors de la célèbre bataille de [[Cannae]] en [[216 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

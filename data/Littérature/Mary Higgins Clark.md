@@ -47,7 +47,3 @@ Peu de gens savent que ses œuvres ont été traduites en 35 langues, rendant se
 Née en 1927 à [[New York]], elle a commencé à écrire à un jeune âge, mais n'a publié son premier roman à succès, "La Maison du guet", qu'en 1975. 
 
 Fait étonnant, [[Mary Higgins Clark]] a le record d'avoir eu tous ses livres publiés inscrits sur la liste des best-sellers du New York Times, une prouesse rare pour n'importe quel écrivain.
-
-###### Archives questions
-
-Quelle [[romancière]] née à [[New York]], connue pour ses romans à suspense, a reçu le titre de [[Grand Maître]] par la [[Mystery Writers of America]] en 2000 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,9 +45,3 @@ Située près de [[Vicence]], en [[Italie]], cette structure emblématique est c
 Un fait étonnant au sujet de la [[Villa Rotonda]] est qu'elle a servi d'inspiration pour de nombreux bâtiments à travers le monde, y compris le [[Monticello]] de [[Thomas Jefferson]] aux [[États-Unis]], démontrant ainsi son influence durable au-delà de l'Italie. 
 
 Classée au patrimoine mondial de l'[[UNESCO]] en 1994, elle représente un exemple exceptionnel de l'union harmonieuse entre nature et architecture.
-
-###### Archives questions
-
-Quel bâtiment, appelé originellement [[Villa Almerico Capra]], est célèbre pour son portique inspiré des temples [[romains]] et a été achevé au début des années 1580 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle résidence italienne alignée avec les principes de [[l'architecture de la Renaissance]], symbolisant l'harmonie entre l'art et la nature, est classée au [[Patrimoine mondial de l'UNESCO]] depuis 1994 ? <!-- cm003 archivée 2026-11-23 -->

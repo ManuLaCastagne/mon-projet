@@ -36,7 +36,3 @@ Il est principalement originaire des régions du sud-est de l'[[Asie]], de [[Pol
 Dans certaines cultures autochtones, le lori est vénéré comme un symbole de lumière et de sagesse, en grande partie en raison de ses plumes éblouissantes. 
 
 Fait étonnant : le lori arc-en-ciel, une espèce particulièrement célèbre, peut mémoriser plus de 30 mots et phrases humaines, ce qui en fait un participant mémorable dans divers jeux télévisés ou concours de talents animaliers.
-
-###### Archives questions
-
-Quel animal, découvert pour la première fois par des Européens lors de l'expédition de [[James Cook]] en 1770, est un type de perroquet arc-en-ciel trouvé fréquemment en Australie ? <!-- cm003 archivée 2026-11-23 -->

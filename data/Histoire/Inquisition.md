@@ -43,9 +43,3 @@ Un fait étonnant est que le plus ancien tribunal de l'Inquisition, l'[[Inquisit
 Le dernier bûcher de l'Inquisition a eu lieu en [[1826]], avec l'exécution d'un maître d'école accusé d'avoir nié la virginité de [[Marie]].
 
 L'[[Inquisition]] a utilisé des méthodes variées, dont des interrogatoires sous la torture, bien que les études récentes montrent que les condamnations à mort étaient moins nombreuses que ce que les légendes populaires ont souvent rapporté.
-
-###### Archives questions
-
-Quelle période historique a vu la mise en place de tribunaux par l'[[Église catholique]] dès le XIIe siècle pour lutter contre les mouvements dissidents comme les [[Cathares]] et les [[Vaudois]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique a été instauré en [[1542]] par le pape [[Paul III]] pour lutter contre la montée du [[Protestantisme]] et a été réorganisé sous le nom de la [[Congrégation pour la Doctrine de la Foi]] au XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

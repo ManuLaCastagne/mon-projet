@@ -37,11 +37,3 @@ L'une des espèces les plus connues de ce genre est le Pilocarpus microphyllus, 
 [[Pilocarpine]], un alcaloïde extrait du Jaborandi, est largement utilisé dans le traitement du glaucome, en raison de sa capacité à réduire la pression intraoculaire. 
 
 Les peuples autochtones d'Amérique du Sud utilisaient traditionnellement les feuilles de Pilocarpe pour leurs effets diaphorétiques et stimulants, bien avant que la médecine moderne ne s'y intéresse.
-
-###### Archives questions
-
-Quel arbuste originaire du Brésil et du [[Paraguay]], connu pour sa capacité à traiter le [[Glaucome]], est également appelé sous le nom de [[Jaborandi]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre de plante, utilisée en médecine pour son extrait riche en [[alcaloïdes]], est souvent associée à la famille des [[Rutacées]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la plante dont les feuilles sont utilisées pour produire un extrait stimulant la salivation et la transpiration, particulièrement en cas de sécheresse buccale ? <!-- cm003 remplacée 2026-11-23 -->

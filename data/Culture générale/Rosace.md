@@ -40,7 +40,3 @@ Un exemple célèbre est la rosace nord de la [[Cathédrale Notre-Dame de Paris]
 Un fait étonnant est que la plus grande rosace de France se trouve dans la [[Basilique Saint-Denis]] : elle mesure 12,90 mètres de diamètre, et fut achevée en 1231.
 
 La technique de fabrication des rosaces a progressé de manière telle pendant le Moyen Âge qu'elles ont même pu résister à des attaques pendant la [[Révolution française]], où beaucoup de vitraux ont été détruits, mais certaines grandes rosaces ont été préservées.
-
-###### Archives questions
-
-Quel terme désigne la grande fenêtre circulaire ornée souvent d'une structure radiale, célèbre notamment dans la [[Basilique Saint-Denis]] depuis son ajout en 1231 ? <!-- cm003 archivée 2026-11-23 -->

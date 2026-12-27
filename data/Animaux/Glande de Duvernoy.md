@@ -34,11 +34,3 @@ Ces serpents, principalement répandus en [[Amérique du Nord]], possèdent cett
 Dans certaines cultures, les couleuvres amazones de la région sont symboles de régénération et de transformation, en partie à cause de leur capacité à perdre et renouveler leur peau.
 
 Fait étonnant : la [[Glande de Duvernoy]] est souvent considérée comme une précurseure des glandes venimeuses plus évoluées que l'on trouve chez d'autres serpents, suscitant l'intérêt pour l'évolution du venin dans le cadre d'études scientifiques.
-
-###### Archives questions
-
-Quel organe serpentiforme, décrit initialement par [[Édouard Duvernoy]] en [[1832]], est connu pour sa fonction dans la capture et la digestion des proies chez certains serpents non venimeux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel organe spécial des [[colubridés]] sécrète un composé semblable à du venin et a été étudié pour la première fois en détail au début des années [[1970]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle structure, étudiée par [[Alain Choumet]] et son équipe en [[2004]], est présente chez certaines espèces de serpents et joue un rôle dans l'immobilisation de leurs proies ? <!-- cm003 archivée 2026-11-23 -->

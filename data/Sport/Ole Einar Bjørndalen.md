@@ -48,7 +48,3 @@ Il est souvent surnommé le "roi du biathlon" en raison de ses performances exce
 Un fait étonnant est qu'il a également remporté six médailles d'or dans un seul Championnat du monde, en 2005, un exploit qui est resté inégalé dans le biathlon jusqu'à ce jour. 
 
 En dehors de sa carrière sportive, [[Ole Einar Bjørndalen]] a aussi fait parler de lui pour sa tranquillité légendaire et sa précision au tir, qui lui ont permis de rester compétitif jusqu'à des âges où beaucoup d'athlètes ont déjà pris leur retraite.
-
-###### Archives questions
-
-Quel athlète est connu comme le "roi du biathlon" pour avoir accumulé le plus grand nombre de victoires en Coupe du Monde avec un total de [[95]] victoires en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

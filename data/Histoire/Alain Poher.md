@@ -48,9 +48,3 @@ Il a exercé brièvement mais de manière remarquable la fonction de Président 
 Un fait peu connu est qu'[[Alain Poher]] détient le record de la plus longue présidence du [[Sénat]] français, ayant occupé cette position pendant près de 24 ans, de 1968 à 1992. 
 
 Il est décédé le 9 décembre 1996 à [[Paris]], laissant derrière lui un héritage de stabilité institutionnelle et un parcours marqué par la fidélité aux valeurs républicaines.
-
-###### Archives questions
-
-Qui a été le président du [[Sénat français]] de [[1968]] à [[1992]], occupant ainsi la plus longue présidence ininterrompue de cette institution sous la [[Cinquième République]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique français a exercé la fonction de [[Président de la République]] par intérim à deux reprises, d'abord après la démission de [[Charles de Gaulle]] en [[1969]], puis après la démission de [[Georges Pompidou]] en [[1974]] ? <!-- cm003 remplacée 2026-11-23 -->

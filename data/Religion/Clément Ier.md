@@ -39,11 +39,3 @@ Il a été pape de 88 à 97 après J.-C., devenant ainsi le quatrième évêque 
 Un fait étonnant à propos de [[Clément Ier]] est qu'il est traditionnellement considéré comme l'auteur de l'[[Épitre de Clément aux Corinthiens]], l'un des premiers écrits patristiques encore existants, témoignant de son influence dans l'établissement des normes de la doctrine ecclésiastique. 
 
 Selon la légende, il fut martyrisé en 99 après J.-C. en étant attaché à une ancre et jeté dans la mer Noire, une fin tragique qui a inspiré de nombreuses représentations artistiques et établi son statut de saint patron des marins.
-
-###### Archives questions
-
-Qui est le premier [[pape]] à avoir rédigé une lettre connue sous le nom de l’[[Épître de Clément]], adressée à l'[[Église de Corinthe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[pape]] et [[saint]] a régné depuis l'an [[88]] jusqu'à l'an [[97]], succédant à l'apôtre [[Saint Pierre]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel [[pape]] est associé à un miracle impliquant une ancre, raconté dans sa légende de son [[martyre]] en [[101 après Jésus-Christ]] ? <!-- cm003 remplacée 2026-11-23 -->

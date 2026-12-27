@@ -51,9 +51,3 @@ Il a animé l'émission culte [[Apostrophes]] de 1975 à 1990 sur [[Antenne 2]],
 Un fait étonnant à propos de Bernard Pivot est son record peu connu : il a reçu, en 2004, le titre de juré de la [[Académie Goncourt]], qu'il a occupé jusqu'en 2019, devenant ainsi un incontournable des distinctions littéraires françaises. 
 
 En 1995, il fut également à l’origine de la célèbre dictée de la [[Dicos d'or]], un concours qui testait aussi bien étudiants que célébrités sur leur maîtrise du français, et qui a connu un grand succès jusqu’en 2005.
-
-###### Archives questions
-
-Quel écrivain et critique littéraire a présidé la première édition de la [[dictée Pivot]], un rendez-vous incontournable de l'[[Union des écrivains]] depuis 1985 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a succédé à [[Maurice Druon]] en tant que président de l'[[Académie Goncourt]] en 2014 ? <!-- cm003 remplacée 2026-11-23 -->

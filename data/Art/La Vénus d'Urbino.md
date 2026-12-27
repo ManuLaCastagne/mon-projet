@@ -42,9 +42,3 @@ Quel nu féminin de Titien, devenu une matrice du genre, inspire [[Édouard Mane
 Un fait étonnant concernant "La Vénus d'Urbino" est qu’il s’agit du premier nu féminin dans l’histoire de l’art européen où le modèle fixe le spectateur de manière directe et assurée, brisant ainsi les conventions artistiques de l'époque. 
 
 Plus surprenant encore, l’œuvre a exercé une influence notable sur des artistes ultérieurs, notamment [[Edouard Manet]] pour son tableau scandaleux [[Olympia]] en 1863.
-
-###### Archives questions
-
-Quel chef-d'œuvre commandé par le duc [[Guidobaldo II della Rovere]] pour célébrer son mariage est aujourd'hui exposé à la [[Galerie des Offices]] à [[Florence (ville)]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle peinture célèbre, influencée par les idéaux de l'[[Antiquité]], a été une source d'inspiration pour des artistes tels que [[Edouard Manet]] dans la création de l'[[Olympia]] ? <!-- cm003 remplacée 2026-11-23 -->

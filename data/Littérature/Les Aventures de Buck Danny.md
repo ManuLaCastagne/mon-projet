@@ -45,11 +45,3 @@ Créée par [[Georges Troisfontaines]], [[Jean-Michel Charlier]], et [[Victor Hu
 Un fait étonnant est que la série continue d'être publiée sous différentes plumes, faisant d'elle l'une des plus longues séries de bandes dessinées en termes de durée de publication continue. 
 
 En effet, de nouvelles aventures paraissent encore aujourd'hui, à tel point que le 54e album de la série a été publié en 2020, soit plus de 70 ans après le premier.
-
-###### Archives questions
-
-Quel personnage, apparu pour la première fois en 1948 dans le deuxième album, est connu pour être le fidèle acolyte de [[Buck Danny]] dans la série Les Aventures de Buck Danny ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série de bandes dessinées, commencée en 1947, suit-on les aventures d'un aviateur nommé [[Buck Danny]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série de bandes dessinées, créée par [[Georges Troisfontaines]], [[Jean-Michel Charlier]], et [[Victor Hubinon]], met en scène des pilotes de l'US Navy après la Seconde Guerre mondiale, à partir de 1947 ? <!-- cm003 remplacée 2026-11-23 -->

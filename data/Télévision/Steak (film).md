@@ -49,7 +49,3 @@ Le film met en scène [[Eric Judor]] et [[Ramzy Bedia]], bien connus pour leur d
 Un fait étonnant concernant [[Steak]] est qu'il détient le record du film visionné par certaines critiques comme "ovni cinématographique" de par son ton et scénario atypiques, une perception qui contraste avec son accueil commercial plus réservé. 
 
 Malgré sa réception mitigée par le public lors de sa sortie, [[Steak]] a acquis au fil du temps le statut de film culte parmi les amateurs de cinéma indépendant et expérimental.
-
-###### Archives questions
-
-Dans quel long métrage humoristique les personnages principaux tentent-ils d'échapper à une vie morne en intégrant une bande de jeunes obsédés par le port de vêtements rouges et conduisant des [[Chevrolet Camaro]] rouges ? <!-- cm003 remplacée 2026-11-23 -->

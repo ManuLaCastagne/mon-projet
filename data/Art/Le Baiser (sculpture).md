@@ -45,9 +45,3 @@ La sculpture intitulée [[Le Baiser]] est l'une des œuvres les plus iconiques d
 Un fait étonnant à propos de cette sculpture est qu'une version en marbre de l'œuvre a été exposée lors de l'[[Exposition Universelle]] de [[Paris]] en 1900, marquant un tournant dans la reconnaissance internationale de Rodin.
 
 Étonnamment, en 2005, une version en bronze de "Le Baiser" a été vendue aux enchères à une valeur record de 19,2 millions de dollars, soulignant l'importance et la fascination durable pour cette œuvre captivante.
-
-###### Archives questions
-
-Quelle sculpture de [[Auguste Rodin]], créée en 1882, a pour titre un geste romantique et emblématique ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre d'art, réalisée en 1882, les personnages de [[Paolo Malatesta]] et [[Francesca da Rimini]], issus de la [[Divine Comédie]] de [[Dante Alighieri]], sont-ils immortalisés dans un moment intime ? <!-- cm003 remplacée 2026-11-23 -->

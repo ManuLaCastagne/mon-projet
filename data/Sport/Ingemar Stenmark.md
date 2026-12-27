@@ -46,11 +46,3 @@ Il a remporté un total impressionnant de 86 victoires en Coupe du Monde entre 1
 Un fait étonnant est qu'à cause de sa domination, les règles ont été modifiées dans le circuit pour limiter l'impact des spécialistes, afin d'encourager les skieurs polyvalents.
 
 Malgré sa carrière remarquable, il n'a jamais remporté de médaille olympique lors de sa première participation à [[Innsbruck 1976]], mais il a remporté deux médailles d'or aux [[Jeux Olympiques|Jeux olympiques]] de 1980 à [[Lake Placid]].
-
-###### Archives questions
-
-Quel sportif a conservé son titre de champion du [[slalom géant]] aux [[Jeux olympiques d'hiver]] de [[Lake Placid 1980]] malgré le boycott des athlètes professionnels ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel skieur suédois, s'étant illustré de 1975 à 1989, détient le record absolu du nombre de victoires en Coupe du monde de ski alpin ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète suédois a détenu le record du plus grand nombre de victoires en une seule saison de la [[Coupe du Monde de ski alpin]] avec 13 victoires en [[1979]] ? <!-- cm003 remplacée 2026-11-23 -->

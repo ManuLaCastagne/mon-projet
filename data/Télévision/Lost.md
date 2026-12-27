@@ -43,7 +43,3 @@ L'histoire suit les survivants du vol [[Oceanic 815]], qui s'écrasent sur une �
 Un fait étonnant est que l'épisode pilote de [[Lost]] reste l'un des plus coûteux de l'histoire de la télévision, avec un budget d'environ 12 millions de dollars.
 
 La série a remporté de nombreux prix, dont un [[Golden Globe]] en 2006 pour la meilleure série dramatique, consolidant son statut culte parmi les amateurs de séries télévisées.
-
-###### Archives questions
-
-Quelle série a captivé des millions de téléspectateurs avec ses intrigues complexes et a popularisé l'utilisation de flashbacks, flashforwards et flashsideways ? <!-- cm003 remplacée 2026-11-23 -->

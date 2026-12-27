@@ -49,9 +49,3 @@ Il est surtout connu pour son poste de gardien de but, notamment au [[Olympique 
 Un fait étonnant à propos de [[Steve Mandanda]] est qu'il détient le record du plus grand nombre de sélections en équipe nationale française pour un gardien non titulaire, ayant été appelé 34 fois jusqu'en 2021 sans être le numéro un indiscutable. 
 
 En 2009, il a été élu meilleur gardien de [[Ligue 1]], témoignant de sa régularité et de son talent exceptionnel sur le terrain.
-
-###### Archives questions
-
-Quel joueur de football, né le 28 mars [[1985]], a été surnommé "El Fenomeno" et a remporté la [[Coupe du monde 2018]] avec l'équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel gardien de but, ayant joué pour l'[[Olympique de Marseille]] de [[2007]] à [[2016]] avant de revenir en [[2017]], détient le record historique d'apparitions en [[Ligue 1]] pour ce club ? <!-- cm003 remplacée 2026-11-23 -->

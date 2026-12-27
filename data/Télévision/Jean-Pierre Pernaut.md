@@ -57,11 +57,3 @@ Un fait étonnant est que [[Jean-Pierre Pernaut]] détient le record du plus lon
 Il a quitté son poste en décembre 2020, mais reste une figure influente du paysage médiatique français jusqu'à son décès en mars 2022.
 
 Né le 8 avril 1950 à [[Amiens]], il meurt le 2 mars 2022 à Paris. Après son départ du 13 heures, où lui succède [[Marie-Sophie Lacarrau]], il anime sur [[LCI]] l'émission hebdomadaire « Jean-Pierre et vous ». Il était marié depuis 2007 à [[Nathalie Marquay]], [[Miss France 1987]]. <!-- cm043 enrichissement 2026-12-26 -->
-
-###### Archives questions
-
-Quel présentateur a battu le record de longévité à la tête d'un journal télévisé quotidien en France, ayant présenté le [[13 heures]] de [[TF1]] de [[1988]] à [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le [[7 d'Or]] du meilleur présentateur du [[Journal Télévisé]] en [[1997]] pour sa prestation au [[journal de 13 heures]] de [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a été le premier à recevoir un [[7 d'Or]] d'honneur pour l'ensemble de sa carrière en [[2022]], honorant ses contributions majeures à la télévision française ? <!-- cm003 remplacée 2026-11-23 -->

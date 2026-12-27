@@ -45,7 +45,3 @@ Souvent appelée "Jeff City", elle est située sur la rivière [[Missouri]], pr�
 Un fait étonnant est que [[Jefferson City]] est l'une des rares capitales d'État aux [[États-Unis]] à ne pas être desservie par une autoroute inter-États directe, ce qui en fait une curiosité géographique et une question surprenante pour un quiz. 
 
 Elle a été nommée en l'honneur de [[Histoire/Thomas Jefferson]], le troisième président des [[États-Unis]], et accueille un magnifique bâtiment du Capitole, achevé en 1917, connu pour sa rotonde impressionnante et ses sculptures artistiques.
-
-###### Archives questions
-
-Quelle ville, fondée en [[1821]] pour être la nouvelle capitale de son État, se trouve géographiquement plus proche du centre de l'État américain du [[Missouri]] que sa plus grande ville, [[Kansas City]] ? <!-- cm003 remplacée 2026-11-23 -->

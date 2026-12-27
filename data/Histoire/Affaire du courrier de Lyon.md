@@ -35,11 +35,3 @@ Quel crime de 1796 a conduit à l'exécution de Joseph Lesurques, que l'on a lon
 ###### Description
 
 L'[[Affaire du courrier de Lyon]] est l'un des procès criminels les plus célèbres du [[XVIIIe siècle]] en France, survenu en [[1796]]. Cette affaire implique l'attaque d'une malle-poste transportant des fonds destinés à l'armée et se solde par le meurtre de l'équipage, un crime pour lequel cinq hommes seront injustement exécutés suite à un procès controversé. Fait étonnant, le vol commis fut de 7 millions de livres, un montant colossal à l'époque, équivalent au budget annuel de plusieurs petites villes françaises. L'affaire soulève un débat public passionné à l'époque, notamment avec la défense du principal accusé, [[Joseph Lesurques]], qui fut exécuté malgré des preuves douteuses mettant en lumière des failles judiciaires.
-
-###### Archives questions
-
-Quel célèbre affaire criminelle française est connue pour sa décision controversée, amenant à l'exécution d'un homme nommé [[Chauffourier]] en [[1799]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre procès français du XVIIIe siècle est souvent cité pour ses erreurs judiciaires et a débuté en [[1796]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement historique implique le vol spectaculaire d'une malle postale en provenance de [[Paris]] à destination de [[Lyon]], avec des conséquences judiciaires retentissantes à la fin du XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

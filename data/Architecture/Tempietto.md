@@ -46,7 +46,3 @@ Cette structure a été érigée en 1502 sur le site considéré par tradition c
 Un fait étonnant concernant le [[Tempietto]] est que malgré sa petite taille, il est considéré comme l'une des plus pures réalisations de l'architecture de la Renaissance et a grandement influencé la conception de la basilique de [[Saint-Pierre]] par [[Michel-Ange]] lui-même. 
 
 Il est intéressant de noter que la précision avec laquelle Bramante a appliqué les principes de la symétrie et de l'équilibre dans cette œuvre en fait un sujet d'étude incontournable pour les architectes et historiens d'art.
-
-###### Archives questions
-
-Quelle petite structure circulaire, construite au début du XVIe siècle et dotée de dorures et colonnes doriques, a été commandée par les [[Rois Catholiques]] d'Espagne, [[Ferdinand II]] et [[Isabelle Ire]] ? <!-- cm003 remplacée 2026-11-23 -->

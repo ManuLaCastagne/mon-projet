@@ -41,7 +41,3 @@ Quel est le titre du court-métrage français de 1933 qui a inspiré des réalis
 ###### Description
 
 Le film français [[Zéro de conduite]], réalisé par [[Jean Vigo]], est sorti en 1933 et est souvent reconnu comme une œuvre de rébellion juvénile contre l'autorité. L'histoire se déroule dans un internat de garçons où les élèves, lassés par la discipline stricte imposée par le personnel, décident de se révolter. Ce court métrage de 41 minutes a été interdit pendant plusieurs années en France en raison de son contenu subversif et ne fut de nouveau diffusé que bien après la [[Seconde Guerre mondiale]]. [[Zéro de conduite]] a eu une influence considérable sur le film [[if....]] de [[Lindsay Anderson]], sorti en 1968, illustrant son impact durable sur le cinéma.
-
-###### Archives questions
-
-Comment s'intitule le film qui raconte la rébellion de jeunes élèves dans un internat sous la direction de [[Jean Dasté]]? <!-- score: 2 --> <!-- cm003 archivée 2026-11-23 -->

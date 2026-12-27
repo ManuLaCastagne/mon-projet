@@ -40,9 +40,3 @@ Bien que le stade soit souvent utilisé pour des événements sportifs, il est i
 Avec une capacité d'environ 20 000 places, il est surprenant que ce stade n'ait jamais hébergé de match de la [[Coupe du Monde de Football]].
 
 En plein cœur de la capitale française, le Stade de Charléty est un exemple marquant de l'architecture moderne, accentué par ses formes géométriques audacieuses, une signature de [[Henri Gaudin]].
-
-###### Archives questions
-
-Quel stade a accueilli la première compétition d'athlétisme en France après sa reconstruction en [[1994]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Où se déroule depuis [[1999]] l'événement annuel "Les [[Stadistes]]", célébrant l'athlétisme français ? <!-- cm003 archivée 2026-11-23 -->

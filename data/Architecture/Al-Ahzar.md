@@ -44,7 +44,3 @@ Un fait peu connu mais fascinant est que [[Al-Ahzar]] abrite la plus ancienne un
 Le complexe, qui comprend une mosquée et une université, est un chef-d'œuvre de l'architecture islamique avec des extensions et des rénovations réalisées jusqu'au XIIIe siècle, reflétant le style mamelouk et ottoman.  
 
 Saviez-vous que [[Al-Ahzar]] a évolué pour devenir l'une des principales institutions de recherche et d'enseignement islamique, attirant des étudiants de plus de 100 pays chaque année?
-
-###### Archives questions
-
-Lors de quel règne la mosquée [[Al-Azhar]] a-t-elle été fondée, devenant un centre d'enseignement et de prière sous le califat [[Fatimide]] ? <!-- cm003 archivée 2026-11-23 -->

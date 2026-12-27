@@ -44,9 +44,3 @@ Ce monument impressionnant est entièrement construit en brique, ce qui est peu 
 Une particularité remarquable et souvent méconnue de [[Sainte-Cécile d'Albi]] est qu'elle abrite le plus vaste ensemble de fresques italiennes réalisées en France au XVe siècle, recouvrant une surface intérieure considérable. 
 
 Elle possède également un orgue monumental conçu par Christophe Moucherel en 1736, considéré comme l'un des plus beaux exemples d'orgue [[baroque]] français.
-
-###### Archives questions
-
-En quelle année a débuté la construction de la cathédrale [[Sainte-Cécile d'Albi]], remarquable pour son impressionnante architecture gothique méridionale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Le jugement dernier peint dans cette cathédrale emblématique a été réalisé après combien d'années de travaux débutés en 1282 ? <!-- cm003 archivée 2026-11-23 -->

@@ -47,11 +47,3 @@ L'État de [[Ohio]], situé dans le Midwest des [[États-Unis]], est bordé par 
 En 1887, l'[[Ohio]] est devenu le siège de la première ambulance municipale aux [[États-Unis]], innovant ainsi dans le domaine médical d'urgence.  
 
 Fait surprenant, [[Ohio]] est l'État qui détient le record du plus grand nombre de présidents des [[États-Unis]] qui y sont nés, avec un total de sept présidents, dont [[Ulysses S. Grant]], né en 1822.
-
-###### Archives questions
-
-Quel État américain est connu pour être le lieu de découverte d'un des plus anciens spécimens de mastodontes d'Amérique du Nord, exhumé en [[1838]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région des États-Unis abrite l'endroit où se déroula la première compétition aéronautique au monde en [[1905]], se reliant à l'histoire des frères [[Wright]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel État des États-Unis trouve-t-on la ville où a été fondée la toute première ambulance municipale du monde en [[1865]]? <!-- cm003 remplacée 2026-11-23 -->

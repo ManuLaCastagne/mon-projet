@@ -48,9 +48,3 @@ Une particularité peu connue de l'œuvre est que [[Stendhal]] l'a écrite en se
 Le récit a été fortement influencé par l'expérience personnelle de [[Stendhal]] en [[Italie]], où il a passé de nombreuses années en fonction diplomatique et s'est imprégné de la culture et de la politique locales.
 
 [[La Chartreuse de Parme]] a longtemps été admirée par des auteurs de renom tels que [[Honoré de Balzac]] et [[André Gide]], qui ont noté sa vivacité et sa profondeur psychologique.
-
-###### Archives questions
-
-Quel ouvrage, souvent considéré comme un chef-d'œuvre du réalisme français, décrit les aventures de [[Fabrice del Dongo]] dans le contexte des guerres napoléoniennes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel récit, ancré dans la période de la [[Restauration]] en [[Italie]], l'auteur explore-t-il les conséquences des événements historiques sur la vie privée des personnages ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Il rejoint la compagnie des Mousquetaires du Roi en [[1644]] et participe active
 Son personnage est immortalisé par [[Alexandre Dumas]] dans le roman "Les Trois Mousquetaires", publié en [[1844]], qui évoque les aventures fictives de D'Artagnan aux côtés des mousquetaires [[Athos]], [[Porthos]], et [[Aramis]]. 
 
 Fait étonnant : D'Artagnan détient le record d'avoir escorté le trésor le plus précieux de l'armée française, dont la valeur était estimée à plus de 1,5 million de livres, lors de sa mission secrète en [[1667]].
-
-###### Archives questions
-
-Quel militaire français, devenu lieutenant de la 1ère compagnie des Mousquetaires du Roi en [[1657]], est resté célèbre pour ses exploits et aventures relatées dans un célèbre roman ? <!-- cm003 remplacée 2026-11-23 -->

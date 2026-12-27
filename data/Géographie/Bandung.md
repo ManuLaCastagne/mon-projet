@@ -51,9 +51,3 @@ Elle a accueilli en 1955 la célèbre [[Conférence de Bandung]], qui a rassembl
 [[Bandung]] est souvent appelée la "Paris de [[Java]]" en raison de ses nombreux bâtiments coloniaux étonnants conçus par des architectes néerlandais au début du XXe siècle. 
 
 Fait étonnant, [[Bandung]] est l'une des rares villes au monde entourée de volcans actifs, ce qui en fait une destination fascinante pour les amateurs de géologie et l'une des régions les plus fertiles pour la culture du thé.
-
-###### Archives questions
-
-Quelle ville est la capitale de la région de [[Java occidental]], une île majeure de l'[[Indonésie]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville d'[[Indonésie]] est surnommée la "Parijs van Java" pour son architecture coloniale néerlandaise et son climat tempéré ? <!-- cm003 remplacée 2026-11-23 -->

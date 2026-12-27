@@ -36,9 +36,3 @@ Quelle monture reçoit de son maître un nom choisi pour signifier qu'elle avait
 Appartenant à la région de La Manche en [[Espagne]], [[Rossinante]] symbolise la vulnérabilité et les idéaux chevaleresques décalés du protagoniste.
 
 Fait étonnant, son nom signifie littéralement "ancienne rosse" ou "rossinante", une ironie délibérée du fier statut qu'un cheval de chevalier est censé avoir, ce qui en fait un sujet potentiel lors des questions sur la littérature ou les arts dans les jeux télévisés.
-
-###### Archives questions
-
-Comment s'appelle l'animal emblématique que [[Cristophe Colomb]] a décrit dans ses notes lors de son deuxième voyage vers les [[Amériques]] en [[1493]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du cheval qui a inspiré plusieurs personnalités littéraires lors du [[Siècle d'Or Espagnol]] ? <!-- cm003 remplacée 2026-11-23 -->

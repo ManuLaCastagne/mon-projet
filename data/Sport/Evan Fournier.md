@@ -42,9 +42,3 @@ Il commence sa carrière en [[NBA]] en 2012 après avoir été sélectionné par
 En 2021, il rejoint les [[New York Knicks]] et continue d'afficher un excellent niveau de jeu. 
 
 Un fait étonnant sur [[Evan Fournier]] est qu'il a détenu le record du plus grand nombre de trois points réussis en un seul match pour les [[Orlando Magic]], avec un total de 10 tirs à trois points réussis en novembre 2015.
-
-###### Archives questions
-
-Quel membre de l'équipe de [[l'Orlando Magic]] a marqué le plus de points durant un seul match de [[NBA]] le 28 février 2021? <!-- cm003 archivée 2026-11-23 -->
-
-Quel joueur a représenté la France lors des [[Jeux Olympiques]] de [[Tokyo 2020]] et a remporté la médaille d'argent au basketball masculin? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

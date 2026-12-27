@@ -43,11 +43,3 @@ Associé principalement à [[Scott Joplin]], surnommé le "roi du ragtime", ce s
 Un fait étonnant est que le ragtime, bien qu'éclipsé par le jazz au début du XXe siècle, a connu un regain d'intérêt grâce au film [[The Sting]] de 1973, dont la bande originale a remporté un Oscar. 
 
 En 1899, Joplin a publié «[[Maple Leaf Rag]]», qui devint rapidement le premier morceau de ragtime à surpasser le million de partitions vendues, établissant un record à l'époque.
-
-###### Archives questions
-
-Quel genre musical, popularisé par [[Scott Joplin]], a connu un grand succès aux États-Unis entre 1895 et 1919, et est souvent considéré comme le précurseur du [[jazz]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le compositeur de « [[The Entertainer]] », une célèbre pièce de [[piano]] de 1902, emblématique d'un genre musical qui a influencé la musique populaire du début du [[XXe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel style musical, caractérisé par son utilisation du [[piano]] et ses rythmes syncopés, a été immortalisé par la composition « [[Maple Leaf Rag]] », publiée pour la première fois en 1899 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,7 +41,3 @@ Connu comme le messager des dieux, [[Hermès]] est aussi le dieu du commerce, de
 Fait étonnant, peu connu, c'est qu'une sculpture de [[Hermès]] réalisée par [[Praxitèle]] au IVe siècle av. J.-C. est la seule en marbre qui est arrivée intacte jusqu'à nos jours. 
 
 Ce rôle multifonctionnel fait de [[Hermès]] une figure centrale du panthéon grec, le rendant indispensable à de nombreux mythes et épopées.
-
-###### Archives questions
-
-Quel dieu de la mythologie grecque est connu pour avoir créé la lyre en 1406 av. J.-C. à partir d'une carapace de tortue ? <!-- cm003 remplacée 2026-11-23 -->

@@ -37,9 +37,3 @@ L'[[Âge de bronze]] est une période historique qui s'étend approximativement 
 Un fait étonnant est que la technique de la métallurgie du bronze a permis à des sociétés comme les [[Hittites]] de produire des armes plus avancées, contribuant à leur expansion rapide et à leur domination en [[Anatolie]]. 
 
 Fait peu connu, les traces les plus anciennes de bronze se trouvent dans le site archéologique de [[Sumer]], où des objets datés d'environ [[-3300 av. J.-C.]] ont été retrouvés, démontrant un savoir-faire en métallurgie bien avant d'autres civilisations.
-
-###### Archives questions
-
-Quel est le nom de l'ère historique pendant laquelle le célèbre [[Discobole de Myron]] a été sculpté, entre [[470 av. J.-C.]] et [[450 av. J.-C.]], représentant l'apogée de l'art et de la technologie en matière de statuaire en métal ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle période historique trouve-t-on les premières preuves écrites d'utilisation des [[écritures cunéiformes]] mésopotamiennes, un système de communication essentiel né aux environ de [[3300 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

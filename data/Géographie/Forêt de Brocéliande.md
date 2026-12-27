@@ -48,11 +48,3 @@ Avec une superficie approximative de 7000 hectares, elle se trouve notamment à 
 Un fait étonnant est que certains arbres de la forêt, comme le [[Chêne de Guillotin]], auraient plus de mille ans, faisant de celui-ci un témoin vivant d'une grande richesse historique et naturelle. 
 
 En 1990, la forêt de [[Brocéliande]] a été reconnue pour ses valeurs patrimoniales et a été incluse dans les sites Natura 2000, soulignant son importance écologique en plus de son héritage culturel.
-
-###### Archives questions
-
-Quel lieu légendaire en [[Bretagne]] est souvent associé aux légendes du roi [[Arthur]] et de la [[fée Viviane]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel endroit en [[Ille-et-Vilaine]] est célèbre pour ses liens avec la [[mythologie celtique]] et est le site supposé de la tombe de [[Merlin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle forêt mystérieuse trouve-t-on le [[Val sans Retour]], célèbre uniquement depuis sa redécouverte en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

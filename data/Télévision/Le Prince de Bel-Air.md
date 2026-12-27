@@ -42,9 +42,3 @@ Dans la série, [[Will]] quitte les rues parfois difficiles de [[Philadelphie]] 
 Un fait étonnant est que [[Le Prince de Bel-Air]] a été l'une des premières séries à utiliser un public en direct lors des tournages, ce qui apportait une dimension unique aux rires et à l'interaction entre les acteurs. 
 
 L'épisode final, diffusé en 1996, a attiré plus de 20 millions de téléspectateurs aux États-Unis, un chiffre impressionnant qui témoigne de l'impact culturel de cette série emblématique des années 90.
-
-###### Archives questions
-
-Dans quel programme télévisé fictif se déroule un épisode mémorable où se retrouvent les parents et la sœur de [[Will Smith]], quand la série a été nominée pour son premier [[Primetime Emmy Award]] en [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel générique de série des années [[1990]] commence par une chanson rap racontant comment un jeune homme a déménagé de [[Philadelphie]] à [[Bel-Air]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

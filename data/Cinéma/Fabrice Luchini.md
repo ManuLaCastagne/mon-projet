@@ -50,11 +50,3 @@ Sa carrière cinématographique décolle véritablement avec le film [[La Discr�
 En 2012, il impressionne de nouveau dans [[Dans la Maison]], un film réalisé par [[François Ozon]], où il joue le rôle d'un professeur de français fasciné par les écrits d'un de ses élèves. 
 
 En 2015, il montre son talent comique dans [[L'Hermine]], réalisé par [[Christian Vincent]], qui lui vaut le César du meilleur acteur.
-
-###### Archives questions
-
-Dans quel film de 1990, réalisé par [[Étienne Chatiliez]], [[Fabrice Luchini]] joue-t-il le rôle unique de [[Jean-Cyril]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel spectacle théâtral, adapté des textes de [[Jean de La Fontaine]], met en avant [[Fabrice Luchini]] en 2006 pour démontrer sa passion pour la littérature classique ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 2015, quel film de [[Philippe Le Guay]] met en scène [[Fabrice Luchini]] dans le rôle principal d'un notaire découvrant sa connexion avec le chanteur [[Charles Aznavour]] ? <!-- cm003 remplacée 2026-11-23 -->

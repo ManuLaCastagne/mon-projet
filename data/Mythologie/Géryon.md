@@ -41,11 +41,3 @@ Quel géant triple est le fils de [[Chrysaor]] et de [[Callirrhoé (Océanide)|C
 Un fait étonnant sur [[Géryon]] est que malgré sa nature monstrueuse et redoutable, il était réputé pour être un souverain bienveillant de l'île d'Erythie, ce qui contraste fortement avec l'image classique des créatures mythologiques belliqueuses. 
 
 Son histoire est emblématique des récits complexes issus des traditions orales que les Grecs ont commencé à documenter dès le VIIIe siècle av. J.-C., notamment à travers les écrits du poète [[Hésiode]].
-
-###### Archives questions
-
-Quel personnage mythologique célèbre est le fils de [[Chrysaor]] et de [[Callirrhoé]], petit-fils de la [[Méduse]], réputé pour ses multiples formes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la mythologie [[grecque]] possède trois corps, trois têtes, et six bras, et a été vaincu par [[Héraclès]] lors de l'un de ses douze travaux en 1290 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel gardien mythologique, vivant dans l'île d'[[Erythie]], était le propriétaire du troupeau de bovins rouges que [[Héraclès]] devait capturer ? <!-- cm003 remplacée 2026-11-23 -->

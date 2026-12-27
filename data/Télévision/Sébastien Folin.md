@@ -52,11 +52,3 @@ Il a débuté sa carrière nationale en 2000 en tant que présentateur du bullet
 Fait étonnant et peu connu, Sébastien Folin détient un record insolite : il a été le premier présentateur météo à cycler réellement pendant la diffusion de son bulletin, lors du Téléthon 2005 sur [[France Télévisions]], pour illustrer un défi sportif. 
 
 Depuis 2011, il anime des émissions culturelles et scientifiques sur [[France 2]] et [[France Ô]], notamment "Le Grand Webzé" et "Le LabÔ".
-
-###### Archives questions
-
-Quel animateur de télévision a remplacé [[Vincent Perrot]] à la présentation de [[Vidéo Gag]] sur [[TF1]] en [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien présentateur de la météo sur [[TF1]] a également été acteur dans la série télévisée [[R.I.S Police Scientifique]] en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a animé l'émission [[À la folie... pas du tout !]] sur [[France Ô]] de [[2010]] à [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

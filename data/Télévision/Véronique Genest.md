@@ -46,11 +46,3 @@ En incarnant ce personnage pendant plus de 20 ans, elle devient l'une des figure
 Fait peu connu, avant d'être actrice, [[Véronique Genest]] a travaillé comme assistante de production, ce qui a surpris plus d'un, vu sa longue carrière devant la caméra. 
 
 Son interprétation dans [[Julie Lescaut]] lui a valu plusieurs récompenses, consolidant sa place dans l'histoire des séries policières françaises.
-
-###### Archives questions
-
-Dans quelle série télévisée française, diffusée de [[1991]] à [[2009]], l'actrice [[Véronique Genest]] incarne-t-elle le rôle principal de [[commissaire de police]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle célèbre a été joué par [[Véronique Genest]] dans un épisode spécial de "[[Joséphine, ange gardien]]" en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la série télévisée de [[TF1]] qui a permis à [[Véronique Genest]] de remporter le [[7 d'or]] de la meilleure actrice en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

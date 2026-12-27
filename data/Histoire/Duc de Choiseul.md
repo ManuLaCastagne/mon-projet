@@ -42,7 +42,3 @@ Nommé secrétaire d'État aux Affaires étrangères en 1758, il négocia des al
 Fait étonnant, le duc de Choiseul possédait une impressionnante collection d'art, et son goût exceptionnel influença le retour en grâce du style [[rococo]], lui valant même d'être surnommé "le ministre des arts". 
 
 En 1770, il connut une chute brutale de pouvoir en raison de l'influence grandissante de [[Madame du Barry]], favorite du roi, ce qui le conduisit à un exil temporaire dans ses terres de [[Chanteloup]].
-
-###### Archives questions
-
-Quel [[ministre français]], qui a joué un rôle clé dans la politique étrangère française sous le règne de [[Louis XV]], a été écarté du pouvoir en 1770 ? <!-- cm003 remplacée 2026-11-23 -->

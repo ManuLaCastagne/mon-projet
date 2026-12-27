@@ -34,7 +34,3 @@ Les [[Barracuda]] sont un groupe de [[Poissons|poissons]] prédateurs appartenan
 Un fait étonnant à propos du [[Barracuda]] est sa vitesse de nage impressionnante, pouvant atteindre jusqu'à 58 km/h, ce qui en fait l'un des poissons les plus rapides des mers. Ces poissons sont généralement solitaires, mais certaines espèces comme le [[Sphyraena barracuda]] peuvent se rassembler en groupes pendant leur phase juvénile.
 
 Le [[Barracuda]] est mentionné pour la première fois dans les écrits scientifiques au milieu du XVIIIe siècle, ramenant leur étude à la période de l'histoire naturelle pré-darwinienne, précisément en 1766 par [[Peter Forsskål]].
-
-###### Archives questions
-
-Quel animal marin était le sujet principal du film documentaire réalisé par [[National Geographic]] en [[2006]], mettant en avant ses comportements de chasse? <!-- cm003 archivée 2026-11-23 -->

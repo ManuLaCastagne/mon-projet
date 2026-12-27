@@ -47,7 +47,3 @@ L'intrigue suit [[Gil Pender]], interprété par [[Owen Wilson]], un scénariste
 À travers ses voyages dans le temps, [[Gil]] rencontre des figures emblématiques telles que [[Ernest Hemingway]], [[Francis Scott Fitzgerald]] et [[Gertrude Stein]], élargissant sa perspective artistique et personnelle. 
 
 Le film a été bien accueilli, remportant notamment l'[[Oscar du meilleur scénario original]] lors de la 84e cérémonie des Oscars en 2012.
-
-###### Archives questions
-
-Quel film a remporté l'Oscar de la meilleure idée originale en 2012, distinguant ainsi son approche unique du mélange de réalité et de fiction historique à Paris ? <!-- cm003 remplacée 2026-11-23 -->

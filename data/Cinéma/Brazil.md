@@ -40,11 +40,3 @@ L'histoire s'inspire de l'univers kafkaïen et se déroule dans un futur bureauc
 [[Terry Gilliam]], né à [[Minneapolis]] en [[Minnesota]], a souvent décrit ce film comme faisant partie de sa "trilogie de l'imagination", aux côtés des films "[[Time Bandits]]" et "[[The Adventures of Baron Munchausen]]". 
 
 Un fait étonnant à propos de "Brazil" est que le studio voulait à l'origine opérer des coupes pour s'assurer un happy end, mais [[Gilliam]] a organisé des projections publiques non autorisées pour forcer la sortie de sa version, ce qui a engendré une polémique médiatique.
-
-###### Archives questions
-
-Quel film a provoqué une bataille de montage entre son réalisateur et les studios [[Universal Pictures]] en [[1984]], avant d'être récompensé par le  [[Los Angeles Film Critics Association]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Terry Gilliam]], sorti en [[1985]], un employé de bureau fait des escapades dans ses rêves pour échapper à une société dystopique? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique le personnage de [[Sam Lowry]] évolue-t-il dans un univers bureaucratique oppressant, et qui a acquis le statut de film culte au fil des décennies? <!-- cm003 remplacée 2026-11-23 -->

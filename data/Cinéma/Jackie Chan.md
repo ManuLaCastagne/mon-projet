@@ -46,11 +46,3 @@ Quel acteur et cascadeur hongkongais, philanthrope, est ambassadeur internationa
 ###### Description
 
 [[Jackie Chan]] est un acteur et réalisateur hongkongais renommé, né le 7 avril 1954. Il est principalement connu pour ses films de comédie d'action, combinant habilement arts martiaux et cascades impressionnantes, souvent sans doublures. Parmi ses œuvres les plus célèbres, on trouve [[Rush Hour]] (1998), qui a contribué à renforcer sa renommée internationale, ainsi que [[Drunken Master]] (1978), un classique du cinéma d'arts martiaux. En 2016, Jackie Chan a reçu un Oscar d'honneur pour l'ensemble de sa carrière, récompensant plus de cinq décennies de contribution au cinéma.
-
-###### Archives questions
-
-[[Quel acteur et réalisateur hongkongais]], connu pour ses cascades impressionnantes, a reçu un Oscar d'honneur en 2016 pour sa longue carrière au cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film sorti en 1985 cet acteur a-t-il fait une cascade réputée comme l'une des plus dangereuses de sa carrière, glissant sur un poteau couvert de guirlandes lumineuses dans un centre commercial ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste martial populaire a été nommé [[ambassadeur de bonne volonté à l'UNICEF]] en 2004 pour ses efforts en faveur des enfants et de l'éducation ? <!-- cm003 remplacée 2026-11-23 -->

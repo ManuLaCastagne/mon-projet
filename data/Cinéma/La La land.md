@@ -46,9 +46,3 @@ Les personnages principaux, [[Mia Dolan]] et [[Sebastian Wilder]], sont magistra
 Ce film a été récompensé par six Oscars en 2017, dont celui de la meilleure actrice pour [[Emma Stone]] et du meilleur réalisateur pour [[Damien Chazelle]], qui est devenu le plus jeune lauréat de cette catégorie à 32 ans.
 
 Un fait marquant et souvent mentionné dans les quiz est la confusion lors de la cérémonie des Oscars où [[La La Land]] a été annoncé par erreur comme gagnant du prix du meilleur film avant que [[Moonlight]] ne soit déclaré le véritable vainqueur.
-
-###### Archives questions
-
-Dans quelle production cinématographique, célèbre pour ses numéros de danse et de chant, le personnage de [[Mia]], une actrice en devenir, tente-t-elle de réaliser ses rêves à [[Los Angeles]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film musical, réalisé par [[Damien Chazelle]], a remporté le [[Golden Globe]] du meilleur film musical ou de comédie en 2017 avant de recevoir 14 nominations aux Oscars de la même année? <!-- cm003 remplacée 2026-11-23 -->

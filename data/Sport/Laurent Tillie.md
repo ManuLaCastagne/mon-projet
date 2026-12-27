@@ -48,7 +48,3 @@ Un fait étonnant sur [[Laurent Tillie]] est qu'il a conduit l'équipe nationale
 Avant sa carrière d'entraîneur, il a été un joueur accompli, ayant participé aux [[Jeux Olympiques|Jeux olympiques]] de 1988 avec l'équipe de France en tant que joueur, affichant ainsi une riche carrière internationale. 
 
 Ce n'est pas seulement sa carrière sur le terrain qui surprend, mais aussi son héritage familial, car [[Laurent Tillie]] est le fils du célèbre basketteur [[Guy Tillie]] et le père de l'international de volleyball [[Kévin Tillie]].
-
-###### Archives questions
-
-Quel champion d'[[Europe]] de [[volley-ball]] a aussi représenté la [[France]] aux [[Jeux olympiques]] de [[1988]] à [[Séoul]] en tant que joueur ? <!-- cm003 remplacée 2026-11-23 -->

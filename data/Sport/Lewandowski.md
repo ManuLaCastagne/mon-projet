@@ -41,7 +41,3 @@ Il s'est distingué par ses performances impressionnantes au cours de sa carriè
 Dans un match contre le [[VfL Wolfsburg]] le 22 septembre 2015, [[Lewandowski]] a établi un record incroyable en marquant cinq buts en seulement neuf minutes, un exploit rare dans le football professionnel. 
 
 Il a été transféré au [[FC Barcelona]] en 2022, après avoir passé huit saisons couronnées de succès avec le [[Bayern Munich]], où il a gagné de nombreux titres nationaux et internationaux.
-
-###### Archives questions
-
-Quel footballeur a été le meilleur buteur de la [[Bundesliga]] pendant six saisons d'affilée à partir de [[2017]] ? <!-- cm003 archivée 2026-11-23 -->

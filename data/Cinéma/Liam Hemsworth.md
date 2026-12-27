@@ -45,7 +45,3 @@ Avant de devenir célèbre, il a débuté sa carrière dans des séries télévi
 Un fait étonnant est que [[Liam]] a failli être [[Thor]] dans l'univers cinématographique de [[Marvel]], rôle qui a finalement été attribué à son frère aîné, [[Chris Hemsworth]]. 
 
 En 2013, il s'est fiancé à la chanteuse [[Miley Cyrus]], avec qui il a eu une relation intermittente avant leur mariage en décembre 2018, suivi d'un divorce l'année suivante.
-
-###### Archives questions
-
-Qui joue aux côtés de [[Dwayne Johnson]] et incarne-t-il le personnage de [[Billy "The Kid" Timmons]] dans [[Empire State]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

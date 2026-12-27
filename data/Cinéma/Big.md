@@ -42,7 +42,3 @@ Dans quel film de 1988 une machine de fête foraine nommée Zoltar transforme-t-
 ###### Description
 
 Le film [[Avatar]], réalisé par [[James Cameron]], est sorti en 2009 et a révolutionné le cinéma par son utilisation pionnière de la technologie 3D. Grâce à son succès phénoménal, [[Avatar]] a battu les records de box-office détenus précédemment par [[Titanic]], un autre film acclamé de Cameron datant de 1997. L'histoire se déroule sur la planète fictive [[Pandora]] et explore des thèmes profonds tels que l'impact de l'humanité sur l'environnement. En 2022, une suite très attendue, [[Avatar: The Way of Water]], a poursuivi cette saga visuellement captivante.
-
-###### Archives questions
-
-Quel objet enchanteur, connu sous le nom de [[Zoltar]], transforme un jeune garçon en adulte dans le film culte de 1988 ? <!-- cm003 remplacée 2026-11-23 -->

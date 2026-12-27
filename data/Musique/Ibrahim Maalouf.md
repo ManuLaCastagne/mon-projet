@@ -37,7 +37,6 @@ culture_g_justification: "Trompettiste franco-libanais contemporain connu du pub
 revue_claude: 2026-12-27
 ---
 
-
 ![Image de Ibrahim Maalouf](https://upload.wikimedia.org/wikipedia/commons/2/2a/Ibrahim_Maalouf_-_Festival_du_Bout_du_Monde_2014_-_005_%28cropped%29.jpg)
 
 ###### Questions
@@ -56,9 +55,3 @@ Sa famille se compose notamment de son père  [[Amin Maalouf]] et de frères et 
 En 2016, [[Ibrahim Maalouf]] a remporté la Victoire de l'album de musiques du monde avec son disque "Red & Black Light", soulignant son impact considérable sur la scène musicale internationale. 
 
 Un fait étonnant est qu'il détient un record exceptionnel : il est devenu en 2016 le premier artiste de jazz à remplir la prestigieuse salle de l'[[AccorHotels Arena de Paris]], attirant une foule de près de 17 000 spectateurs.
-
-###### Archives questions
-
-Quel musicien né à [[Beyrouth]], premier trompettiste au monde à jouer une trompette à quart de ton, a été récompensé par le [[César]] de la meilleure musique originale pour le film [[Dans les forêts de Sibérie]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel trompettiste, né en 1980 et connu pour mélanger les styles musicaux, le journaliste [[Mouloud Achour]] a-t-il une parfaite ressemblance ? <!-- cm003 remplacée 2026-11-23 -->

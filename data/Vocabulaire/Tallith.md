@@ -31,7 +31,3 @@ Le "Tallith" est un vêtement rituel dans la tradition juive, souvent porté lor
 La tradition d'utiliser un tallith remonte à des millénaires et a été citée dans divers textes sacrés, y compris le [[Talmud]], soulignant son importance dans le judaïsme. 
 
 De nombreux Juifs célèbres, tels que [[Albert Einstein]] ou [[Sigmund Freud]], ont probablement partagé ce trait culturel, le rendant ainsi familier à travers les âges.
-
-###### Archives questions
-
-Quel châle rituel de la [[religion juive]], portant à ses 4 coins les franges appelées [[tsitsit]], notamment utilisé pour les offices du matin ? <!-- cm071 archivée 2026-12-22 (QA du lot 1) -->

@@ -45,9 +45,3 @@ Fait étonnant, c'est la première fois que Stevie Wonder, âgé de seulement 22
 [[Jim Gilstrap]] et [[Lani Groves]] ouvrent effectivement le morceau en voix lead, ce qui est assez rare et intriguant pour une chanson attribuée à Stevie Wonder, un fait qui souvent surprend les fans et les auditeurs. 
 
 En 1999, [[You Are the Sunshine of My Life]] a été intronisée au [[Grammy Hall of Fame]], rejoignant les rangs des enregistrements qui ont un "impact historique significatif".
-
-###### Archives questions
-
-Quelle chanson de [[Stevie Wonder]] a dominé les classements musicaux en 1973 et est connue pour ses paroles exprimant une profonde gratitude et affection ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre signé [[Stevie Wonder]], extrait de l'album "[[Talking Book]]", est souvent joué lors de cérémonies et est apprécié pour son message positif et lumineux ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Quel réalisateur et animateur de télévision est né en [[1946]] à [[Tunis]] 
 Un fait étonnant concernant [[Serge Moati]] est qu'il a été à la tête de l'[[Office de Radiodiffusion Télévision Française]] (ORTF) en tant que directeur des programmes de la télévision de 1981 à 1983, une période cruciale de transition pour la télévision française, marquant le début du paysage audiovisuel moderne.
 
 En plus de sa carrière dans les médias, [[Serge Moati]] a été acteur dans le film "Les Cœurs verts" en 1966, démontrant son talent polyvalent dans l'industrie cinématographique et télévisuelle française.
-
-###### Archives questions
-
-Quel animateur a présenté [[RIPOSTES]] sur [[France 5]] de [[2000]] à [[2011]] tout en étant connu pour son style singulier ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé le film documentaire "[[Mitterrand à Vichy]]" en [[2000]], explorant une facette peu connue du passé de [[François Mitterrand]] ? <!-- cm003 archivée 2026-11-23 -->

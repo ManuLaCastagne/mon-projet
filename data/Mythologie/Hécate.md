@@ -39,7 +39,3 @@ Elle est souvent représentée avec trois visages, symbolisant sa capacité à v
 Contrairement à de nombreuses divinités de l'[[Olympe]], elle a conservé ses pouvoirs lorsque [[Zeus]] est devenu le roi des dieux, ce qui est une rareté dans les mythes grecs. 
 
 Fait étonnant, en 431 avant notre ère, le dramaturge [[Euripide]] a popularisé Hécate en tant que déesse de la sorcellerie dans sa tragédie "[Médée]", ce qui en a fait un nom central dans la littérature de l'époque.
-
-###### Archives questions
-
-Quelle figure mythologique était particulièrement vénérée lors des festivals connus sous le nom de [[Hécatée]] dans l'ancienne [[Athènes]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

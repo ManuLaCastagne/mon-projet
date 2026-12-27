@@ -40,11 +40,3 @@ Dans quel film [[Whoopi Goldberg]] incarne-t-elle Celie, jeune femme noire du su
 Un fait étonnant concernant ce film est qu'il a reçu onze nominations aux [[Oscars]] sans remporter une seule statuette, une situation que peu de films aussi nommés ont connue à ce jour. 
 
 Malgré son succès critique, [[La Couleur pourpre]] a suscité de nombreux débats et critiques pour son adaptation par Spielberg, qui est, fait rare, l'un des rares films de ce réalisateur à ne pas inclure sa panoplie habituelle d'éléments fantastiques ou d'aventure.
-
-###### Archives questions
-
-Quel film réalisé par [[Steven Spielberg]] en [[1985]] et adapté d'un roman d'[[Alice Walker]] est considéré comme un classique pour ses performances et son scénario poignant traitant de la vie des femmes afro-américaines dans le sud des [[États-Unis]] au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, noté pour avoir marqué les débuts de l'actrice [[Whoopi Goldberg]] dans un rôle dramatique en [[1985]], a été nominé pour 11 [[Oscars]] mais n'a remporté aucune statuette, ce qui reste un sujet de débat cinématographique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage raconte l'histoire de [[Celie]], un personnage qui évolue à travers des thèmes de souffrance et de résilience, et représentait une percée pour les films centrés sur des personnages féminins afro-américains à sa sortie en [[1985]] ? <!-- cm003 remplacée 2026-11-23 -->

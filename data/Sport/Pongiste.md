@@ -43,11 +43,3 @@ En [[1993]], il a marqué l'histoire du sport en devenant le premier et seul Fra
 Fait étonnant : en plus de ses performances individuelles, Jean-Philippe a également aidé la France à décrocher la médaille d'argent olympique en [[1992]] à [[Barcelone]], une première pour l'équipe nationale de tennis de table. 
 
 Il a pris sa retraite internationale en [[2004]], mais reste très impliqué dans le développement du tennis de table en France.
-
-###### Archives questions
-
-Quel compétiteur a remporté la médaille d'or en [[simple]] lors des [[jeux Olympiques de 1988]] à [[Séoul]], devenant ainsi le premier vainqueur olympique de [[tennis de table]] dans l'histoire des [[Jeux]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[sportif]] a remporté en 1959 le premier championnat du monde de [[tennis de table]] organisé par la [[Fédération Internationale de Tennis de Table]]? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète a été le premier à recevoir le [[Prix National du Sport]] en [[France]] en 1978 pour ses performances exceptionnelles en [[tennis de table]]? <!-- cm003 remplacée 2026-11-23 -->

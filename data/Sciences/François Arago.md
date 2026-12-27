@@ -45,11 +45,3 @@ Ce physicien et astronome est connu pour avoir offert une explication précoce d
 En 1806, à tout juste 20 ans, [[Arago]] est nommé secrétaire du Bureau des longitudes à Paris, un poste prestigieux qui témoigne de ses talents précoces en mathématiques et en astronomie. 
 
 Son engagement politique et ses prises de position, notamment en faveur de l'abolition de l'esclavage, font de lui une figure remarquable, tant dans le domaine scientifique que social.
-
-###### Archives questions
-
-Quel savant, devenu directeur de l'[[Observatoire de Paris]] en [[1830]], est connu pour son rôle dans la vulgarisation scientifique et ses contributions à l'astronomie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique français a démontré en [[1818]] que la lumière est une onde avec l'expérience du disque de lumière polarisée ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel physicien et homme politique français a introduit le pendule à courte période, permettant des mesures précises de la pesanteur terrestre en [[1821]] ? <!-- cm003 archivée 2026-11-23 -->

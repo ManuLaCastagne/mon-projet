@@ -52,9 +52,3 @@ Sa carrière littéraire a pris un tournant décisif avec la publication du roma
 Peu de gens savent que Boyd a écrit un roman entièrement à l'intérieur d'une application fournie avec l'[[iPhone 5]], marquant une première dans le monde de la littérature numérique. 
 
 En 2012, il a également été choisi pour écrire un nouveau roman de [[James Bond]], intitulé « [[Solo]] », ce qui le place parmi les rares auteurs officiels à poursuivre la série de [[Ian Fleming]].
-
-###### Archives questions
-
-Quel auteur britannique, connu pour ses nombreux [[romans]] et ses [[nouvelles]], a été choisi en 2012 pour écrire un nouvel opus des aventures de [[James Bond]], intitulé [[Solo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur de [[Un Anglais sous les tropiques]], un livre qui a remporté le [[Prix Femina étranger]] en 1991 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

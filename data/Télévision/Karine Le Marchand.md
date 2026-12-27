@@ -49,9 +49,3 @@ Avant de percer à la télévision, elle a débuté sa carrière dans les année
 Un fait étonnant à son sujet est qu'elle a été nommée ambassadrice d'un jour par [[l'ONU]] en 2012 pour promouvoir les droits des femmes et l'égalité des sexes, un honneur rare pour une personnalité de la télévision française. 
 
 Outre ses activités à l'écran, elle a publié en 2011 un livre intitulé "Une idée de la France, interview croisée", coécrit avec le politologue [[Alain Duhamel]], qui explore les attentes des Français envers leur société.
-
-###### Archives questions
-
-Qui est l'animatrice née à [[Nancy]] en 1968, connue pour son franc-parler et son rôle emblématique dans les émissions de romance à la télévision française ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a animé l'émission [[Les Maternelles]] sur [[France 5]] entre 2004 et 2009 avant de devenir une figure incontournable de [[M6]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -51,7 +51,3 @@ Il a écrit plus de 170 pièces tout au long de sa carrière, mettant en scène 
 En 1880, il reçoit le Grand Prix de littérature de l'[[Académie française]], affirmant sa place prépondérante dans le patrimoine culturel français. 
 
 Fait étonnant, Eugène Labiche reste l'un des rares auteurs dramatiques dont les pièces sont jouées sans interruption depuis le XIXe siècle, ce qui pourrait surprendre même les amateurs de théâtre chevronnés.
-
-###### Archives questions
-
-Quel dramaturge français, auteur de plus de 174 pièces, a vu sa pièce "Le Voyage de Monsieur Perrichon" jouée pour la première fois en 1860 ? <!-- cm003 remplacée 2026-11-23 -->

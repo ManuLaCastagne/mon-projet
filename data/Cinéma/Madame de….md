@@ -39,11 +39,3 @@ Dans quel film de 1953 un général, joué par [[Charles Boyer]], voit-il sa fem
 ###### Description
 
 [[Madame de...]] est un film dramatique réalisé par [[Max Ophüls]], sorti en 1953. Adapté du roman éponyme de [[Louise de Vilmorin]], le film raconte l'histoire d'une aristocrate, Madame de..., interprétée par [[Danielle Darrieux]], qui doit faire face aux conséquences de la vente impulsive d'une paire de boucles d'oreilles, cadeau de son mari, le général André, joué par [[Charles Boyer]]. L'intrigue se complique davantage lorsqu'elle tombe passionnément amoureuse de l'ambassadeur italien, incarné par [[Vittorio De Sica]]. Le film est souvent salué pour sa mise en scène élégante et sa capacité à capturer les nuances des émotions humaines, faisant de [[Max Ophüls]] l'un des maîtres du mouvement de caméra dans le cinéma.
-
-###### Archives questions
-
-Quel personnage de film, issu d'une œuvre de [[Louise de Vilmorin]], est incarné par [[Danielle Darrieux]] dans une adaptation cinématographique du début des années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[Max Ophüls]] sorti en 1953 raconte l'histoire d'une comtesse qui met en vente des boucles d'oreilles, donnant ainsi lieu à une série de quiproquos amoureux et tragiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film les spectateurs rencontrent-ils le fascinant personnage qui donne son nom au film en trois points de suspension, réalisé par [[Max Ophüls]] ? <!-- cm003 remplacée 2026-11-23 -->

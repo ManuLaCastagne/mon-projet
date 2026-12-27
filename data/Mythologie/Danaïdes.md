@@ -42,7 +42,3 @@ Leur châtiment éternel symbolise la répétition incessante et inutile, une im
 Peu de gens savent que l'histoire des Danaïdes a inspiré notamment des artistes comme [[John William Waterhouse]], qui a peint "Les Danaïdes" en 1903. 
 
 Fait notable, en 1878, l'opéra "Les Danaïdes" de [[Antonio Salieri]] a été initialement attribué à [[Christoph Willibald Gluck]], ce qui a créé une confusion qui n'a été éclaircie que bien plus tard.
-
-###### Archives questions
-
-Quelle légende mythologique grecque raconte l'histoire de 50 sœurs qui épousent 50 frères, seulement pour être condamnées pour leur désobéissance envers leur père, [[Danaos]] ? <!-- cm003 remplacée 2026-11-23 -->

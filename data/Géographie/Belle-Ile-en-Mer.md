@@ -48,11 +48,3 @@ Son principal port, [[Le Palais]], sert de porte d'entrée à l'île et est marq
 Un fait étonnant est que l'île a été temporairement envahie et occupée par les Britanniques de 1761 à 1763, devenant ainsi une rare partie du territoire français à avoir été administrée par la Couronne britannique. 
 
 Belle-Ile-en-Mer a également inspiré de nombreux artistes, dont le célèbre peintre [[Claude Monet]], qui a séjourné sur l'île en 1886 pour capturer ses paysages époustouflants, notamment aux aiguilles de [[Port-Coton]].
-
-###### Archives questions
-
-Quelle île française de l'[[océan Atlantique]], située dans le [[Morbihan]], a servi de lieu de refuge et d'exil à la célèbre actrice [[Sarah Bernhardt]] au début du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire insulaire de 84 km², abritant la [[citadelle Vauban]], a été l'objet d'une étude scientifique de la flore par [[Edgar Kerval]] en 1875 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'île française qui a été attaquée et brièvement occupée par les forces anglaises sous le commandement de l'amiral [[Augustus Keppel]] en 1761 avant d'être restituée à la France ? <!-- cm003 remplacée 2026-11-23 -->

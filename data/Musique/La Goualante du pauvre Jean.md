@@ -45,9 +45,3 @@ Peu de gens savent que cette chanson a fait l'objet d'une version emblématique 
 La mélodie de la chanson a été composée par [[Marguerite Monnot]], une collaboratrice fréquente de [[Piaf]], renforçant le caractère inoubliable de ses œuvres.
 
 Un fait surprenant est que la chanson a également figuré dans la bande originale du film "Z" réalisé par [[Costa-Gavras]] en 1969, contribuant à son succès au-delà de la scène musicale.
-
-###### Archives questions
-
-Quelle chanson popularisée dans le film "[[Moulin Rouge]]" en 1952, a été interprétée par [[Gene Kelly]] et a renforcé la notoriété internationale de son interprète originale [[Édith Piaf]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau musical dont la mélodie a été composée par [[Marguerite Monnot]] en 1954, est souvent associé à l'image romantique de [[Paris]] des années cinquante? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

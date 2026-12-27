@@ -70,11 +70,3 @@ La [[Grande Muraille de Chine]], dont la construction a débuté au 3ème siècl
 Fait étonnant, peu connu : en 1996, la Chine est devenue le premier producteur mondial de champignons, produisant près de 65 % de l'offre mondiale, un record qui reste largement imbangé.
 
 Question : Et en 1949, quel pays d'[[Asie]] adopte un hymne dont les 1ers mots signifient "[[Debout]]! Nous qui refusons..."
-
-###### Archives questions
-
-Quel pays abrite la [[Grande Muraille]], une structure architecturale majeure dont les premières sections ont été construites autour de [[221 av. J.-C.]] sous la dynastie [[Qin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a créé la plus longue ligne de train à grande vitesse au monde, reliant [[Pékin]] à [[Guangzhou]] et mesurant environ [[2 298 kilomètres]], ouverte en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a construit en 2016 le plus grand radiotélescope du monde appelé [[FAST]] ([[Five-hundred-meter Aperture Spherical Telescope]]) ? <!-- cm003 remplacée 2026-11-23 -->

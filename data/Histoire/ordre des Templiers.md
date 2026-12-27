@@ -41,11 +41,3 @@ Au fur et à mesure de leur développement, ils ont accumulé une immense riches
 Un fait étonnant est que l'[[ordre des Templiers]] a introduit un système de "lettres de change", permettant aux voyageurs d'éviter de transporter de grandes quantités d'argent liquide, un concept révolutionnaire pour l'époque. 
 
 Dissout abruptement par le roi [[Philippe IV le Bel]] en [[1307]], nombre de Templiers furent arrêtés sous des accusations de diverses hérésies, menant à la suppression officielle de l'ordre par le pape [[Clément V]] en [[1312]].
-
-###### Archives questions
-
-Quel ordre mythique est connu pour avoir développé un vaste réseau de forteresses et de commanderies à travers l'[[Europe]] et en [[Terre Sainte]], fortement impliqué dans les [[Croisades]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe militaire et religieux, fondé en [[1119]], a été dissous par le pape [[Clément V]] en [[1312]] sous la pression du roi de France, [[Philippe le Bel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ordre, malgré sa dissolution officielle au début du [[XIVe siècle]], a longtemps alimenté les légendes, notamment avec des récits de mœurs secrètes et de trésors cachés sous le règne de [[Philippe IV de France]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,11 +49,3 @@ Bien que son nom laisse penser à un paysage aride, le Désert des Agriates est 
 Un fait étonnant à propos du Désert des Agriates est qu'il s'agit du premier site naturel terrestre en France à avoir été protégé par une brigade de gardes du littoral en 1979, afin de préserver sa biodiversité exceptionnelle.
 
 Ce territoire, autrefois utilisé pour l'agropastoralisme, abrite aujourd'hui une grande variété de flore et de faune, et il est traversé par le célèbre sentier de randonnée le [[Sentier des Douaniers]], qui offre des vues spectaculaires sur la mer Méditerranée.
-
-###### Archives questions
-
-Quel est le nom de la région située au nord-ouest de la [[Corse]] où l'on trouve un rare exemple de désert en [[Europe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du site naturel de [[Corse]] qui offre une zone protégée sur près de 15 000 hectares et a été classé site remarquable en 1979 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel paysage unique borde la [[Méditerranée]] en [[Corse]], offrant une alternance de plages vierges et de maquis sur environ 40 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->

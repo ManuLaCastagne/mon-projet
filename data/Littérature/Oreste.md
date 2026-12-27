@@ -28,7 +28,6 @@ questions_tv_archivees:
 revue_claude: 2026-11-26
 ---
 
-
 ![Image de Oreste](https://upload.wikimedia.org/wikipedia/commons/8/86/H%C3%A4ndel_-_Oreste_-_title_page_of_the_libretto%2C_London_1734.png)
 
 ###### Questions
@@ -50,13 +49,3 @@ Sa légende raconte comment il a vengé le meurtre de son père en tuant sa mèr
 Un fait étonnant est qu'une roche sur [[Mars]], découverte en 2007 par la mission [[Mars Exploration Rover]], a été nommée [[Oreste]] en son honneur, illustrant ainsi l'influence durable de la mythologie sur notre culture. 
 
 Le péplum « [[Oreste]]ia » d'[[Eschyle]], daté de 458 av. J.-C., est souvent considéré comme l'une des premières œuvres théâtrales à avoir introduit l'idée du tribunal humain comme moyen de résoudre les conflits familiaux plutôt que la vengeance personnelle.
-
-###### Archives questions
-
-Dans quelle [[pièce]] d'[[Euripide]] de [[408 av. J.-C.]], [[Oreste]] est-il présenté comme un homme hanté par les [[Érinyes]] après avoir commis un matricide ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le frère d'[[Électre]] et le fils de [[Clytemnestre]] et [[Agamemnon]], protagoniste des pièces de [[Eschyle]], notamment dans la [[trilogie]] de [[L'Orestie]], achevée en [[458 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage, issu de la [[mythologie grecque]] et immortalisé par de nombreux auteurs, est jugé par un tribunal athénien dans la [[Orestie]], et absous grâce à l'intervention de la déesse [[Athéna]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Ayant appris les circonstances de la mort de son père [[Agamemnon]], quel personnage se vengea en tuant tua sa mère [[Clytemnestre]]  et son amant [[Egisthe]] ? <!-- fusion 2026-12-22 : reprise de « Oreste », écartée à la main -->

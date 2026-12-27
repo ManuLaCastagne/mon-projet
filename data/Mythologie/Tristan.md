@@ -37,9 +37,3 @@ Bien que souvent associé au cycle arthurien, les origines de Tristan remontent 
 Un fait étonnant concernant Tristan est qu'il est parfois considéré comme l'un des tout premiers héros de la littérature médiévale à posséder des compétences en musique, car il était réputé pour sa maîtrise de la harpe, ce qui était assez rare pour un personnage de chevalier. 
 
 En termes de records littéraires, le poème "Tristan" composé par [[Thomas d'Angleterre]] vers 1170 est l'un des plus anciens exemples de la tradition courtoise médiévale en littérature anglo-normande.
-
-###### Archives questions
-
-Quel roi légendaire de [[Cornouailles]], doit ramener sa promise d'[[Irlande]], déclenchant ainsi l'une des histoires d'amour les plus célèbres de la [[mythologie celtique]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Au XIIe, quel héros d'une légende celtique se fait appeler Tantris pour passer inaperçu auprès de la reine d'Irlande ? <!-- cm003 remplacée 2026-11-23 -->

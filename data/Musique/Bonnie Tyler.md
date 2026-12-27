@@ -54,10 +54,6 @@ L'un de ses titres les plus célèbres, "[[Total Eclipse of the Heart]]", sorti 
 
 Le succès de cette chanson lui vaut d'être nommée pour deux [[Grammy Awards]], puis de nouveau pour « Here She Comes », enregistrée en 1984 pour la version de [[Metropolis (film, 1927)|Metropolis]] restaurée par [[Giorgio Moroder]].
 
-###### Archives questions
-
-Quelle chanteuse a collaboré avec [[Meat Loaf]] sur le single "Holding Out for a Hero" en 1984 ? <!-- score: 3 --> <!-- cm034 corrigée 2026-12-23 -->
-
 ###### Archives description
 
 Un des faits remarquables de sa carrière est qu'elle est devenue la première artiste galloise à se produire à la cérémonie d'ouverture des [[Jeux olympiques]] d'été en 2016. <!-- cm101 corrigée 2026-12-26 -->

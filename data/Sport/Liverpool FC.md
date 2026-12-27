@@ -41,7 +41,3 @@ L'équipe est notamment reconnue pour avoir remporté six fois la [[Ligue des ch
 Fait étonnant, [[Liverpool FC]] détient le record du plus grand nombre de buts marqués lors d'une saison de [[Premier League]] par une équipe avec un total de 106 buts, établi lors de la saison [[2013-2014]].
 
 Par ailleurs, [[Liverpool FC]] a été le premier club anglais à afficher des numéros au dos des maillots de ses joueurs en [[1928]], lors d'une rencontre contre [[Chelsea FC]].
-
-###### Archives questions
-
-Quel équipe anglaise a joué son premier match en juillet 1892 au [[Anfield]] après sa fondation par [[John Houlding]] ? <!-- cm003 archivée 2026-11-23 -->

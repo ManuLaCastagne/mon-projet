@@ -45,7 +45,3 @@ Quel acteur tient le rôle-titre du film « [[Ghost Dog : La Voie du samouraï]]
 ###### Description
 
 [[Forest Whitaker]] est un acteur et réalisateur américain reconnu pour ses performances intenses et son jeu nuancé. Il a remporté l'Oscar du meilleur acteur en 2007 pour son rôle du dictateur ougandais [[Idi Amin]] dans le film [[Le Dernier Roi d'Écosse]] (2006). Whitaker a également joué dans d'autres films mémorables comme [[Bird]] (1988), pour lequel il a incarné le légendaire saxophoniste [[Charlie Parker]], et [[Ghost Dog: The Way of the Samurai]] (1999), un film culte réalisé par [[Jim Jarmusch]]. Outre ses rôles au cinéma, il a pris part à des projets célèbres tels que la série télévisée [[The Shield]] entre 2006 et 2007, où il incarnait le lieutenant [[Jon Kavanaugh]].
-
-###### Archives questions
-
-Quel acteur a joué dans le film "[[Ghost Dog : La Voie du samouraï]]" réalisé par [[Jim Jarmusch]] en 1999 ? <!-- cm003 remplacée 2026-11-23 -->

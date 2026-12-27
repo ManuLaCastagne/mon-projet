@@ -46,7 +46,3 @@ Quel acteur a été un proche collaborateur et l'amant de [[Jean Cocteau]], joua
 ###### Description
 
 [[Jean Marais]] était un acteur français emblématique, né le 11 décembre 1913 à [[Cherbourg]] et décédé le 8 novembre 1998 à Cannes. Il est surtout connu pour sa collaboration avec le réalisateur [[Jean Cocteau]], notamment dans le film "La Belle et la Bête" sorti en 1946, un chef-d'œuvre du cinéma français. Marais a également interprété des rôles iconiques tels que [[Fantômas]] dans la célèbre trilogie commencée en 1964, révélant son talent pour incarner des personnages mystérieux et charismatiques. Parmi ses autres contributions notables, le film "Orphée" de 1950, toujours réalisé par [[Jean Cocteau]], a renforcé son statut de star immortelle du cinéma.
-
-###### Archives questions
-
-En 1960, quel jeune premier joue dans "[[Le Capitaine Fracasse]]" ? <!-- cm003 archivée 2026-11-23 -->

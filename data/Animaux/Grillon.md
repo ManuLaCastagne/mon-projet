@@ -34,9 +34,3 @@ Ils ont été mentionnés dès 1735 dans le système de classification binomiale
 Un fait étonnant à leur sujet est que l'on peut estimer la température extérieure en degrés Celsius en comptant le nombre de stridulations d'un grillon par minute, une méthode développée pour la première fois par [[Dolbear]] en 1897, connue sous le nom de la « loi de [[Dolbear]] ». 
 
 En gastronomie, les grillons sont de plus en plus utilisés comme source de protéines alternative et durable, étant reconnus pour leur faible empreinte écologique et leur richesse en nutriments essentiels.
-
-###### Archives questions
-
-En [[2008]], quelle espèce d'insecte a été envoyée à bord de la [[Station spatiale internationale]] pour étudier son comportement en microgravité ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel insecte stridulant a inspiré une célèbre fable écrite par [[Jean de La Fontaine]] publiée pour la première fois en [[1668]] sous le titre "La Cigale et la Fourmi" ? <!-- cm003 archivée 2026-11-23 -->

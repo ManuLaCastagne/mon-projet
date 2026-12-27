@@ -48,11 +48,3 @@ Devenu célèbre pour sa gestion économique, il est notamment l’initiateur de
 Fait étonnant : [[Antoine Pinay]] est le premier et seul ministre d'État sans portefeuille nommé par le général [[Charles de Gaulle]] en 1958, ce qui montre l'importance de son rôle malgré l'absence de responsabilités ministérielles traditionnelles. 
 
 Il a également été maire de la ville de [[Saint-Chamond]] de 1929 à 1977, illustrant une carrière impressionnante sur près de cinq décennies au service de sa commune.
-
-###### Archives questions
-
-Quel homme politique, connu pour son rôle pendant la [[Quatrième République]], a été nommé [[Premier ministre]] de France en [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le ministre des [[Finances]] ayant lancé le célèbre [[emprunt Pinay]] en [[1952]], visant à stabiliser l'économie française et à restaurer la confiance du public ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme d'État français a été impliqué dans la création du [[Nouveau Franc]] en [[1960]], une réforme monétaire visant à redonner de la crédibilité à la monnaie française ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,7 +47,3 @@ Il est le seul Français à avoir remporté le classement général de la Coupe 
 Fait surprenant, après sa carrière en ski, il s'est reconverti avec succès en sport automobile, remportant notamment le [[Dakar]] en 2006. 
 
 Cette transition impressionnante entre deux sports très différents fait de [[Luc Alphand]] un cas unique dans l'histoire du sport français.
-
-###### Archives questions
-
-En 2015, quel ancien champion de ski a donné le départ des 24 Heures Vélo Shimano avant d'enfourcher son vélo ? <!-- cm003 archivée 2026-11-23 -->

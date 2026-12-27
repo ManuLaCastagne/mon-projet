@@ -34,7 +34,3 @@ Il est souvent crédité pour avoir rédigé une histoire de l'Égypte en grec, 
 Malheureusement, les œuvres originales de [[Manéthon]] n'ont pas survécu pleinement jusqu'à nos jours et ne sont connues qu'à travers des fragments cités par d'autres auteurs anciens comme [[Flavius Josèphe]] et [[Eusèbe de Césarée]]. 
 
 Ce personnage reste néanmoins une figure clé de l'[[historiographie]] égyptienne et grecque, symbolisant le lien entre la tradition orale égyptienne et la tradition littéraire grecque.
-
-###### Archives questions
-
-Qui est l'auteur célèbre pour avoir relaté la mythique origine divine des [[pharaons]] à travers ses œuvres historiques? <!-- cm003 archivée 2026-11-23 -->

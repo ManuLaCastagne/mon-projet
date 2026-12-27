@@ -49,9 +49,3 @@ Quel film adapte un roman de [[Yann Martel]] dont le héros est le fils d'un dir
 Cette œuvre cinématographique relate l'extraordinaire aventure de [[Piscine Molitor Patel]], surnommé [[pi]], un jeune Indien qui survit à un naufrage dévastateur et partage une embarcation de sauvetage avec un tigre nommé [[Richard Parker]]. 
 
 Le film a été acclamé pour ses effets visuels spectaculaires et a remporté quatre Oscars, dont celui du meilleur réalisateur pour [[Ang Lee]]. Le rôle central de [[pi]] est interprété par [[Suraj Sharma]], qui a fait ses débuts d'acteur dans ce film.
-
-###### Archives questions
-
-En 2012, quel film d'[[Ang Lee]] raconte les aventures d'un jeune indien unique rescapé d'un naufrage ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film basé sur le roman de [[Yann Martel]], publié en 2001, raconte l'histoire d'un jeune homme dont la famille possède un zoo à [[Pondichéry]] ? <!-- cm003 remplacée 2026-11-23 -->

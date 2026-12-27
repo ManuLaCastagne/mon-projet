@@ -36,7 +36,3 @@ Quelle compétition a révélé pour la première fois en 1992 le programme de s
 ###### Description
 
 Les [[Jeux olympiques d'hiver de 1992]] se sont déroulés à [[Albertville]], une ville située dans le département de la Savoie, en France. Cet événement marquant s'est tenu du 8 au 23 février 1992, rassemblant 1 801 athlètes de 64 nations. Ce fut la dernière édition des Jeux d'hiver à avoir lieu la même année que les [[Jeux Olympiques|Jeux olympiques]] d'été, avant la séparation des deux cycles olympiques décidée par le [[Comité international olympique]]. Les épreuves ont été organisées non seulement à Albertville mais aussi dans différentes stations des Alpes françaises, comme [[Courchevel]] et [[Val d'Isère]], illustrant la richesse géographique des Alpes.
-
-###### Archives questions
-
-Quelle ville française a accueilli les [[Jeux olympiques d'hiver]] pour la toute première fois en 1992 ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

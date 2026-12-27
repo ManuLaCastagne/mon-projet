@@ -52,11 +52,3 @@ Il met en vedette les acteurs [[Pierre Richard]] et [[Gérard Depardieu]], forma
 Un fait étonnant à propos de [[La Chèvre]] est qu'il a été un succès tel qu'il a rapporté plus de trois millions d'entrées au box-office français, ce qui en fait l'un des films les plus populaires de son année de sortie. 
 
 Un remake américain du film, intitulé [[Pure Luck]], avec [[Martin Short]] et [[Danny Glover]], est sorti en 1991, démontrant l'impact durable de son humour à la française au-delà des frontières.
-
-###### Archives questions
-
-Dans quel film de [[Francis Veber]] sorti en 1981 retrouve-t-on le duo célèbre formé par [[Pierre Richard]] et [[Gérard Depardieu]], où un détective aide un homme particulièrement malchanceux à retrouver la fille d'un riche homme d'affaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1981 le personnage principal joué par [[Pierre Richard]] est-il accompagné par [[Campana]], un détective interprété par [[Gérard Depardieu]], pour résoudre une affaire improbable ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage français de 1981 raconte l'histoire de [[François Perrin]], un homme dont la malchance chronique doit être exploitée pour localiser une jeune femme disparue ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

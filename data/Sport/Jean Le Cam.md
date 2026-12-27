@@ -49,7 +49,3 @@ Surnommé "Le Roi Jean", il a marqué l'histoire de la voile en remportant plusi
 Dans le [[Vendée Globe]] 2020, Jean Le Cam s'est illustré par son héroïsme après avoir secouru en pleine mer [[Kevin Escoffier]], dont le bateau avait chaviré. 
 
 Fait étonnant, lors de cette même édition, il a terminé à la quatrième place, affichant ainsi une longévité remarquable à 61 ans, ce qui est rare dans une compétition aussi exigeante.
-
-###### Archives questions
-
-Quel navigateur français a remporté le prix du marin de l'année en [[2005]] après avoir terminé quatrième du [[Vendée Globe]] de [[2004-2005]] ? <!-- cm003 remplacée 2026-11-23 -->

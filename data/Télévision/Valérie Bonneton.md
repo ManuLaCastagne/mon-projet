@@ -46,11 +46,3 @@ Elle a également incarné de nombreux personnages dans le cinéma français, ma
 Peu de gens savent que lors d'un épisode de [[Fais pas ci, fais pas ça]], elle a improvisé une scène entière, scène restée culte auprès des fans de la série. 
 
 Avant de se tourner vers le métier d'actrice, [[Valérie Bonneton]] a étudié au [[Conservatoire national supérieur d'art dramatique]], établissement qu'elle a intégré en 1988.
-
-###### Archives questions
-
-Dans quel téléfilm de [[France 3]], diffusé en 2019, [[Valérie Bonneton]] incarne-t-elle le rôle principal intitulé [[Des gens bien]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la série française [[Fais pas ci, fais pas ça]], quel est le nom de l'actrice qui interprète le personnage de [[Fabienne Lepic]] depuis 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'actrice qui prête sa voix au personnage de [[Bluenote]] dans le film d'animation [[Loulou, l'incroyable secret]] sorti en 2013 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

@@ -44,7 +44,3 @@ Cette bataille a conduit à la chute de la ville de Québec et a marqué un tour
 Fait étonnant, peu connu : les [[Plaines d'Abraham]] portent ce nom en hommage à [[Abraham Martin]], un premier colon français qui possédait ces terres au début du XVIIe siècle.
 
 Aujourd'hui, le site historique situé au cœur de [[Québec]] est un vaste parc urbain utilisé pour des activités culturelles et sportives, attirant chaque année des millions de visiteurs.
-
-###### Archives questions
-
-Dans quel lieu au Québec, connu sous un nom ironique, les troupes du [[général Wolfe]] et de [[Montcalm]] se sont affrontées ? <!-- cm003 archivée 2026-11-23 -->

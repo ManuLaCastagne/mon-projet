@@ -43,11 +43,3 @@ Bien qu'étant surtout connu pour son œuvre maîtresse, les "Éléments", il es
 On sait relativement peu de choses sur sa vie, et même son existence exacte a été débattue, certains suggérant qu'il pourrait s'agir d'un collectif de mathématiciens plutôt que d'un seul individu. 
 
 Un fait remarquable est que les "Éléments" de [[Euclide]] sont le second livre le plus édité après la Bible, avec plus de mille éditions depuis l'invention de l'imprimerie.
-
-###### Archives questions
-
-Quel étudiant à l'[[Académie]] de [[Platon]], actif autour de 300 av. J.-C., a fondé l'[[École d'Alexandrie]] et a influencé le développement des mathématiques pendant de nombreux siècles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mathématicien grec, connu pour son ouvrage "Les [[Éléments]]" datant de -300, est souvent surnommé le "père de la géométrie" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel savant, mentionné pour la théorie des proportions et l'algorithme des ([[Éléments]]) d'[[Alexandrie]], a travaillé sur les propriétés fondamentales des nombres premiers vers 300 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

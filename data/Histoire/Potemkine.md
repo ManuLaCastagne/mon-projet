@@ -41,7 +41,3 @@ En 1783, il orchestrera l'annexion de la [[Crimée]], consolidant ainsi le pouvo
 Un fait étonnant et peu connu sur [[Potemkine]] est qu'il est souvent associé à la construction de villages fictifs, les "villages Potemkine", destinés à impressionner [[Catherine II]] lors de ses inspections, bien que cette histoire soit largement considérée comme une légende. 
 
 Sa relation avec [[Catherine II]] était particulièrement influente puisqu'il aurait été son amant et confident, jouant un rôle essentiel dans ses stratégies politiques, après leur rencontre initiale en 1774.
-
-###### Archives questions
-
-Quel nom porte le village factice construit pour impressionner l'[[Impératrice Catherine II]] lors de sa visite en [[Crimée]] en [[1787]] ? <!-- cm003 archivée 2026-11-23 -->

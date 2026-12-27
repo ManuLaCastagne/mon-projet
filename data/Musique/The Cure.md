@@ -45,9 +45,3 @@ Le groupe de rock britannique [[The Cure]] fondé en 1978, est reconnu pour son 
 Mené par son charismatique leader [[Robert Smith]], ils ont su évoluer d'une sonorité post-punk à un style plus pop-gothique, avec des albums emblématiques tels que [[Disintegration]] sorti en 1989. 
 
 Avec des titres intemporels comme "[[Friday I'm in Love]]" et "[[Boys Don't Cry]]", leur influence perdure encore aujourd'hui, consolidant leur statut de légendes du rock alternatif.
-
-###### Archives questions
-
-De quel groupe de rock britannique [[Robert Smith]] est célèbre pour son rouge à lèvres et sa coiffure noir corbeau ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe emblématique de la [[new wave]] a été intronisé au [[Rock and Roll Hall of Fame]] en 2019? <!-- cm003 remplacée 2026-11-23 -->

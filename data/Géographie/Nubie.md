@@ -52,11 +52,3 @@ Moins connue que l'Égypte voisine, elle abrite néanmoins les vestiges de plusi
 Un fait étonnant est que la Nubie possède plus de pyramides que l'Égypte, avec environ 255 pyramides construites au cours des différentes périodes des royaumes nubiens, principalement dans les trois sites nubiens de [[Djebel Barkal]], [[Nuri]] et [[Méroé]]. 
 
 En 1979, la région a été témoin de l'inscription du site de [[Nubie]] au patrimoine mondial de l'UNESCO grâce à l'impressionnante campagne de sauvetage des monuments nubien dans les années 1960, lors de la construction du [[Barrage d'Assouan]].
-
-###### Archives questions
-
-Quel ancien royaume africain, situé le long du [[Nil]] au [[Soudan]] et dans le sud de l'[[Géographie/Égypte]], a servi de pont culturel entre l'[[Égypte antique]] et l'[[Afrique subsaharienne]] vers 2000 av. J.-C. ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région historique a vu le développement de la civilisation [[koushite]], qui rivalisait avec l'[[Géographie/Égypte]] pendant la [[XXVe dynastie égyptienne]] établie en 747 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région trouve-t-on les célèbres sites archéologiques des pyramides de [[Méroé]], témoignage de l'ancienne civilisation qui a prospéré entre le VIIIe siècle av. J.-C. et le quatrième siècle de notre ère ? <!-- cm003 remplacée 2026-11-23 -->

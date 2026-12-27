@@ -52,9 +52,3 @@ En 1983, il devient le [[premier Africain]] à siéger à l'[[Académie françai
 En plus de sa carrière littéraire, [[Senghor]] a aussi été le premier président du [[Sénégal]] de 1960 à 1980, illustrant une carrière harmonieuse mêlant politique et poésie.
 
 Il est également reconnu pour sa contribution à l'identité culturelle sénégalaise, notamment à travers des œuvres telles que ''[[Chants d'ombre]]'' et ''[[Éthiopiques]]'', qui ont profondément influencé la francophonie.
-
-###### Archives questions
-
-Quel fondateur du mouvement littéraire de la [[Négritude]] en 1930 est également reconnu pour sa poésie reflétant à la fois les racines africaines et l'héritage français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète, né en 1906 à [[Joal]], est un auteur du recueil "Chants d'ombre" publié en 1945, célébrant les influences culturelles africaines et occidentales ? <!-- cm003 remplacée 2026-11-23 -->

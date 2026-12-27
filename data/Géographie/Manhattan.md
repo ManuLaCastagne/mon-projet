@@ -48,11 +48,3 @@ Il abrite le célèbre [[Central Park]], qui a été ouvert en 1858 et est l'un 
 Un fait étonnant à propos de [[Manhattan]] est qu'une des sections de son métro, la station [[City Hall]], a été fermée au public en 1945 mais reste intacte et est devenue un sujet de fascination pour les passionnés d'urbex. 
 
 De plus, [[Wall Street]] est considérée comme le cœur du district financier depuis la fin du XVIIIe siècle, abritant notamment le [[New York Stock Exchange]], fondé en 1792.
-
-###### Archives questions
-
-Quel quartier cosmopolite de [[New York City]], célèbre pour ses gratte-ciels emblématiques comme l'[[Empire State Building]], a vu la construction du [[One World Trade Center]], édifié sur le site du [[World Trade Center]] détruit en 2001 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île de [[New York City]], mesurant environ 59,1 km², abrite le célèbre [[Central Park]] et fut achetée par les Néerlandais aux [[Lenapes]] pour l'équivalent de 24 dollars en 1626 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel quartier de [[New York City]], largement reconnu pour son influence culturelle et financière mondiale, est le centre originel de la [[Bourse de New York]], fondée en 1792 sur [[Wall Street]] ? <!-- cm003 remplacée 2026-11-23 -->

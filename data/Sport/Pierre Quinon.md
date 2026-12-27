@@ -44,7 +44,3 @@ Il a remporté la médaille d'or en saut à la perche aux [[Jeux Olympiques|Jeux
 Fait étonnant, le 28 août 1983, [[Pierre Quinon]] a établi un nouveau record du monde en passant la barre des 5,82 mètres à [[Cologne]], devenant ainsi le premier Français à détenir ce record.
 
 Malheureusement, sa carrière a été écourtée par des blessures répétitives, et il s'est retiré de la compétition en 1992.
-
-###### Archives questions
-
-Quel champion de saut à la perche a été le premier à franchir la barre des 5,90 mètres lors du meeting de [[Cologne]] en [[1983]] ? <!-- cm003 archivée 2026-11-23 -->

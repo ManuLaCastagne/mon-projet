@@ -44,9 +44,3 @@ Durant son veuvage, elle servit de régente pour ses fils, dont [[Charles IX]] e
 Un fait étonnant est que Catherine a introduit en France l'usage de l'éventail, renforçant ainsi la culture de la cour; mais beaucoup ignorent qu'elle a aussi popularisé la pratique de manger avec une fourchette. 
 
 Elle est également connue pour avoir commandité la construction du somptueux [[Château de Chenonceau]] entre 1570 et 1576, démontrant son intérêt pour l'architecture autant que pour la politique.
-
-###### Archives questions
-
-Quelle reine consort française, d'origine italienne, est souvent créditée pour avoir introduit la recette du [[biscuit]] franco-italien, le [[macaron]], à la cour française au cours des années [[1550]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage historique a importé l'usage de la fourchette en France au XVIe siècle pour populariser les bonnes manières à la cour royale ? <!-- cm003 archivée 2026-11-23 -->

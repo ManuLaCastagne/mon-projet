@@ -34,7 +34,3 @@ Le port du tchador est particulièrement symbolique depuis la [[Révolution isla
 Ces dernières années, des mouvements de femmes, comme ceux initiés par [[Masih Alinejad]], cherchent à défier les codes vestimentaires stricts en portant des couleurs vives ou en l'ôtant dans certains espaces publics. 
 
 En dehors de l'Iran, le tchador est moins courant, mais il est parfois confondu avec d'autres types de voiles comme le hijab ou la burqa, qui ont eux aussi leurs spécificités culturelles et religieuses.
-
-###### Archives questions
-
-Quel terme désigne l'habit qui a été sujet de débats en [[France]] concernant la laïcité et le port des signes religieux dans l'espace public ? <!-- cm003 archivée 2026-11-23 -->

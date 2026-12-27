@@ -45,11 +45,3 @@ Fait étonnant : [[Rousseau]] y admet avoir volé le ruban d'une amie de la fami
 Ce texte marque également l'originalité de [[Rousseau]] en tant que penseur des Lumières, car il dépeint sans détour ses luttes intérieures et ses préoccupations philosophiques. 
 
 Ainsi, les Confessions ont jeté les bases de l'autobiographie moderne, influençant de nombreux auteurs, dont [[Marcel Proust]] et ses célebres ouvrages des siècles plus tard.
-
-###### Archives questions
-
-Dans quel livre, les « [[Confessions]] », [[Jean-Jacques Rousseau]] raconte-t-il sa propre version des événements de sa vie, en réponse partielle aux critiques qui ont surgi contre lui, tout en exposant sa philosophie personnelle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[Jean-Jacques Rousseau]], publié en 1782, est considéré comme l'un des premiers exemples d'autobiographie moderne et se distingue par son honnêteté brutale et sa description détaillée des sentiments personnels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre majeure, commencée en 1765 et publiée à titre posthume, explore la vie personnelle et les réflexions intimes de [[Jean-Jacques Rousseau]], influençant ainsi le genre littéraire de l'autobiographie ? <!-- cm003 remplacée 2026-11-23 -->

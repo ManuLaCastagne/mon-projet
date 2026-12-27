@@ -43,7 +43,3 @@ Quelle actrice joue la maman de [[Louane]] dans [[La Famille Bélier]] ?
 Elle remporte deux César de la meilleure actrice, d'abord pour "[[Haut les cœurs !]]" en 2000, puis pour "[[La Famille Bélier]]" en 2015. 
 
 Sa carrière s'enrichit de performances marquantes dans des films tels que "[[Les Visiteurs]]" (1993) et "[[L'Emploi du temps]]" (2001) de [[Laurent Cantet]].
-
-###### Archives questions
-
-Quel est le nom de l'actrice qui a interprété le rôle principal dans la comédie à succès de 2021, "[[Chacun chez soi]]" réalisée par [[Michèle Laroque]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

@@ -49,11 +49,3 @@ Conçue par l'architecte français [[Gustave Lion]], elle a longtemps été le p
 Un fait étonnant est que, après avoir échappé à la démolition dans les années 1990, elle a été entièrement rénovée au début des années 2000 pour un coût total de 30 millions d'euros. 
 
 Enfin, la Salle Pleyel s'est distinguée en accueillant des artistes de renommée internationale et en étant le lieu de nombreuses premières mondiales, notamment celle de l'opéra "Ascanio" de [[Camille Saint-Saëns]] en 1890, avant même sa grande rénovation.
-
-###### Archives questions
-
-Quel bâtiment situé dans le [[8e arrondissement]] de [[Paris]] est connu pour avoir été conçu par l'architecte [[Gustave Lion]] et classé monument historique en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la salle de concert parisienne inaugurée en 1927, célèbre pour avoir accueilli des événements prestigieux et où des musiques de [[Maurice Ravel]] et [[Igor Stravinsky]] ont été jouées ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice parisien, propriété du [[Groupe Fimalac]] depuis 2009, a été rénové pour accueillir le siège de l'[[Orchestre de Paris]] avant son déménagement vers la [[Philharmonie de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

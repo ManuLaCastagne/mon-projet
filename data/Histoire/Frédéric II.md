@@ -39,13 +39,3 @@ Né le 24 janvier 1712 à [[Berlin]], il est célèbre pour avoir modernisé l'a
 Fait étonnant, peu connu : [[Frédéric II]] était un flûtiste accompli, ayant même composé plus de 100 sonates et 4 symphonies, ce qui est exceptionnel pour un monarque de son époque, soulignant son amour profond pour les arts et la culture. Il était aussi ami de [[Voltaire]].
 
 Son règne de 46 ans, l'un des plus longs parmi les monarques européens, fit de lui une figure emblématique du despotisme éclairé, et son palais, [[Sans-souci]], reste un témoin de son goût pour l'architecture et le raffinement.
-
-###### Archives questions
-
-Quel roi de [[Prusse]], surnommé [[Frédéric le Grand]], a régné de [[1740]] à [[1786]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque, connu pour son goût des arts et des sciences, a créé en [[1740]] l'[[Académie royale des sciences de Prusse]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel dirigeant du [[Saint-Empire romain germanique]] a été impliqué dans la [[guerre de Sept Ans]] à partir de [[1756]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1785, quel roi de Prusse surnommé Le Grand signait un accord de commerce avec les nouveaux Etats-Unis ? <!-- cm003 remplacée 2026-11-23 -->

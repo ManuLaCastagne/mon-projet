@@ -10,7 +10,3 @@ revue_claude: 2026-12-24
 ###### Questions
 
 Quelle école artistique allemande, fondée à Weimar en 1919 par [[Walter Gropius]], a marqué le design moderne ?
-
-###### Archives questions
-
-Question : De quelle école artistique allemande originaire de Weimar… <!-- cm072 corriger 2026-12-23 -->

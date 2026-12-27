@@ -44,11 +44,3 @@ Sa capitale, [[Jaipur]], est connue sous le nom de "La Ville Rose" en raison de 
 Fait étonnant, le [[Thar]], également connu sous le nom de [[Grand Désert Indien]], est le seul désert de l'Inde et figure parmi les déserts les plus peuplés au monde. 
 
 En 2013, le [[Palais d'Udaipur]], situé au bord du lac [[Pichola]], a été classé comme le meilleur hôtel du monde selon un classement du magazine [[Travel + Leisure]].
-
-###### Archives questions
-
-Dans quel État indien se trouve le [[Deshnoke Temple]], célèbre pour sa population de rats vénérés appelés ''[[kabbas]]'' ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel État indien est connu pour le [[Bundi Palace]], célèbre pour ses fresques représentant des scènes de la vie courtoise au [[XVIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel État de l'[[Inde]] abrite le [[Jantar Mantar]], le plus grand cadran solaire en pierre du monde, construit en 1734 ? <!-- cm003 remplacée 2026-11-23 -->

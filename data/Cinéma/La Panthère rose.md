@@ -45,11 +45,3 @@ Le personnage de [[l'Inspecteur Clouseau]], joué par [[Peter Sellers]], devient
 La musique emblématique, composée par [[Henry Mancini]], a contribué à forger l'identité sonore unique de la série et a été reconnue par de nombreux prix, dont trois [[Grammy Awards]] en 1964. 
 
 Le succès a conduit à de nombreuses suites et adaptations, dont "Le Retour de la Panthère rose" en 1975, qui ont cimenté la série dans la culture du cinéma comique.
-
-###### Archives questions
-
-Quel long-métrage comique de 1963 a pour principal protagoniste un [[inspecteur Jacques Clouseau]], qui est célèbre pour son incapacité à résoudre facilement des enquêtes malgré ses intentions et efforts honnêtes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, dont le thème musical a été composé par [[Henry Mancini]], est devenu aussi célèbre pour sa bande originale que pour ses éléments comiques et le jeu de mots autour d'une pierre précieuse ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre film de 1963 réalisé par [[Blake Edwards]] a donné naissance à l'iconique personnage animé représentant un félin avec un pelage distinctif qui a ensuite eu ses propres cartoons ? <!-- cm003 remplacée 2026-11-23 -->

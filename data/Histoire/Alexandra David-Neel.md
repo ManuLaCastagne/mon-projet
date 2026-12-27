@@ -43,9 +43,3 @@ En [[1924]], elle devient célèbre pour être la [[première femme]] occidental
 Maître du [[Bouddhisme]] et traductrice accomplie du [[Tibétain]], elle est également reconnue pour son œuvre littéraire, ayant écrit plus de trente livres sur ses aventures et ses études spirituelles. 
 
 Un fait peu connu est qu'elle a été faite [[Chevalier de la Légion d'honneur]] en [[1933]], prouvant l'impact exceptionnel de son travail malgré les barrières culturelles et géographiques de son temps.
-
-###### Archives questions
-
-Quel écrivain et explorateur a écrit le livre célèbre "Voyage d'une Parisienne à [[Lhassa]]", détaillant son incroyable périple d'exploration à travers l'Asie dans les années [[1920]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage féminin important est reconnu comme pionnière des études orientales et a obtenu la nationalité française après s'être mariée en [[1904]] avec le pianiste de renommée [[Philippe Neel]] ? <!-- cm003 remplacée 2026-11-23 -->

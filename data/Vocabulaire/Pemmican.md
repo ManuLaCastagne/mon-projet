@@ -34,7 +34,3 @@ Le mot "pemmican" provient de la langue des [[Cris]], un peuple autochtone impor
 Ce mets était particulièrement prisé par les [[Explorateurs]] et [[Trappeurs]] au cours du [[XIXe siècle]] pour sa longue conservation et sa haute valeur nutritionnelle. 
 
 Aujourd'hui, il reste un sujet d'intérêt pour les amateurs de survie et d'histoire culinaire, évoquant les traditions enrichissantes des peuples autochtones d'[[Amérique]].
-
-###### Archives questions
-
-Quel est le nom de la nourriture traditionnellement utilisée par les groupes autochtones tels que les [[Cris]] et [[Inuits]] pour ses propriétés énergétiques et sa facilité de transport ? <!-- cm003 archivée 2026-11-23 -->

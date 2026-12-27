@@ -46,9 +46,3 @@ Créé en [[1790]] lors de la [[Révolution française]], ce territoire est le p
 Un fait étonnant est que la [[Forêt de Fontainebleau]], située dans le département, est l'un des premiers sites à avoir été classé parc national en [[1908]], bien qu'elle soit devenue officiellement une forêt domaniale.  
 
 Enfin, la ville de [[Meaux]], réputée pour son célèbre brie, a accueilli la signature du traité de paix entre la [[France]] et l'[[Angleterre]] en [[1229]], mettant fin à la guerre des [[Barons]].
-
-###### Archives questions
-
-Dans quel département se situe le château de [[Vaux-le-Vicomte]], construit par [[Nicolas Fouquet]] en 1661 et ayant inspiré le [[Château de Versailles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département français, traversé par la rivière [[Géographie/Marne]], abrite une partie de la forêt de [[Fontainebleau]] renommée pour son escalade de blocs ? <!-- cm003 remplacée 2026-11-23 -->

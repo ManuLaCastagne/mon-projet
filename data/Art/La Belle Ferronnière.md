@@ -46,11 +46,3 @@ Il est exposé au [[Musée du Louvre]] à [[Paris]], où il fait partie des chef
 Un fait étonnant peu connu est qu'en 1850, l'œuvre a été victime d'un vol retentissant, puis rapidement retrouvée, suscitant un immense intérêt médiatique à l’époque.
 
 Il a souvent été confondu avec un autre portrait féminin attribué à [[Léonard de Vinci]], malgré les différences stylistiques, ce qui témoigne de l'aura mystique qui entoure les œuvres du maître italien.
-
-###### Archives questions
-
-Quel portrait célèbre de [[Léonard de Vinci]], terminé avant 1500, a prêté son nom à une affaire de [[Diffamation]] au XIXe siècle concernant une possible maîtresse de [[François Ier]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau, exposé au [[Musée du Louvre]] sous l'inventaire [[INV 779]], est souvent confondu avec la [[Joconde]] en raison de son mystère et de la posture similaire du personnage féminin ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le tableau peint par [[Léonard de Vinci]] entre 1490 et 1496 qui se trouve aujourd'hui au [[Louvre]] et représente une femme portant un voile noir et une robe rouge ? <!-- cm003 remplacée 2026-11-23 -->

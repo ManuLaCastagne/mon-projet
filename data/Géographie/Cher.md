@@ -48,11 +48,3 @@ Sa ville principale, [[Bourges]], est connue pour sa cathédrale gothique, inscr
 Une particularité étonnante du Cher est qu'il abrite l'une des plus grandes forêts domaniales de France, [[La Forêt de Tronçais]], reconnue pour ses chênes centenaires, qui sont souvent utilisés pour fabriquer des tonneaux de vin prestigieux.  
 
 Le Cher est également traversé par le [[Canal de Berry]], construit entre 1808 et 1840, qui, bien qu'une grande partie soit aujourd'hui inutilisée, est apprécié par les amateurs de randonnée pour ses charmants paysages et sa richesse écologique.
-
-###### Archives questions
-
-Dans quel département français se trouve le village de [[Henrichemont]], fondé en 1609 par [[Maximilien de Béthune]], duc de [[Sully]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département, dont le nom est celui d'un affluent important de la [[Loire]], abrite la fameuse salle de concert du [[Palais d'Auron]] à [[Bourges]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se situe la commune de [[Sancerre]], réputée pour ses vins blancs secs? <!-- cm003 remplacée 2026-11-23 -->

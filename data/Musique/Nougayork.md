@@ -45,9 +45,3 @@ Enregistrée à [[New York]], cette chanson marque une transition vers une sonor
 Un fait étonnant est que "Nougayork" a été le premier album de [[Claude Nougaro]] à recevoir un disque de platine, une distinction prestigieuse qu'il a obtenue en 1988.
 
 Additionnellement, l'album est souvent reconnu pour avoir relancé la carrière de [[Nougaro]], alors en déclin, le propulsant à nouveau sur le devant de la scène musicale française.
-
-###### Archives questions
-
-Quelle chanson de [[Claude Nougaro]] évoque son exil aux [[États-Unis]] et devient l'emblème d'un mix entre [[jazz]] et [[musique pop]] en 1987 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau de [[Claude Nougaro]] a été produit avec l'aide du bassiste américain [[Marcus Miller]], donnant naissance à un album influent en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

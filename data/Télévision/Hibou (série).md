@@ -41,7 +41,3 @@ Créée par [[Alice Grouard]] et [[Marc Lemire]], la série suit les aventures d
 Fait étonnant, [[Hibou (série)]] a remporté le prix du meilleur générique lors des [[Golden Nymph Awards]] de [[2022]], une première pour une série française. 
 
 De nombreux acteurs de renom, tels que [[Jean Dujardin]] et [[Marina Foïs]], ont fait des apparitions en tant qu'invités spéciaux, contribuant à la popularité croissante de la série.
-
-###### Archives questions
-
-Quelle série a remporté en [[2007]] le prix de la meilleure animation au festival [[Anima Mundi]] à [[Rio de Janeiro]] grâce à son style unique et l'humour de ses courtes histoires animées ? <!-- cm003 archivée 2026-11-23 -->

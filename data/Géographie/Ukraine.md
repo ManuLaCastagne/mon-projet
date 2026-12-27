@@ -40,11 +40,3 @@ En 1991, [[Ukraine]] déclare son indépendance de l'[[Union soviétique]], deve
 Fait étonnant : en 1986, l'accident nucléaire de [[Tchernobyl]], en [[Ukraine]], fut le plus grave de l'histoire mondiale, et sa zone d'exclusion reste encore aujourd'hui inhabitée.
 
 L'un de ses symboles nationaux, la ville ancienne de [[Kyïv]] (ou Kiev), remonte à plus de 1 400 ans et a été un centre crucial du commerce et de la culture de la [[Rus' de Kiev]] au Moyen Âge.
-
-###### Archives questions
-
-Quel pays a vécu [[la bataille de Koulikovo]] en [[1380]], marquant un tournant dans la lutte contre la domination mongole, bien que cette bataille soit souvent associée à l'histoire de la [[Russie]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel pays [[l'explosion de la centrale nucléaire de Tchernobyl]], un des pires accidents nucléaires de l'histoire, a-t-elle eu lieu en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En [[879]], quel territoire est devenu le centre de la [[Rus' de Kiev]], considéré par beaucoup comme le berceau des peuples slaves de l'Est ? <!-- cm003 remplacée 2026-11-23 -->

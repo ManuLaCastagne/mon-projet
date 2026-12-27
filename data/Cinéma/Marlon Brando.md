@@ -48,7 +48,3 @@ En 1951, il brille dans "[[Un tramway nommé Désir]]", un rôle qui lui vaudra 
 Fait étonnant, Brando possède une agence télégraphique au sommet de sa maison, d'où il aimait envoyer des messages en Morse, une passion technologique peu connue du public.
 
 Il remporte son deuxième [[Oscar du meilleur acteur]] en 1973 pour sa performance iconique dans "[[Le Parrain]]", un film qui reste gravé dans l'histoire du cinéma.
-
-###### Archives questions
-
-Quel acteur est connu pour son interprétation révolutionnaire dans "[[Un tramway nommé Désir]]" de [[Elia Kazan]], sorti en salle en 1951 ? <!-- cm003 remplacée 2026-11-23 -->

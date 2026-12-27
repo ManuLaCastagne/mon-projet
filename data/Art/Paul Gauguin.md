@@ -51,11 +51,3 @@ Avant de se consacrer entièrement à la peinture, il a d'abord travaillé comme
 Un fait étonnant à propos de Gauguin est qu'il a été incarcéré pour une courte période en 1894 pour avoir initié une émeute anti-française en [[Papeete]], ce qui montre son tempérament rebelle inhabituel pour un artiste de son époque. 
 
 Installé en [[Tahiti]] à partir de 1891, [[Gauguin]] a cherché à vivre en harmonie avec la nature, influençant ses œuvres de manière significative, notamment sa célèbre toile "Femmes de Tahiti".
-
-###### Archives questions
-
-Quel artiste, connu pour son style coloré et primitif, a travaillé comme agent de change à la [[Bourse de Paris]] avant de se consacrer pleinement à la peinture dans les années 1880 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a quitté [[Paris]] pour s'installer à [[Tahiti]] en 1891, à la recherche d'une vie plus simple et d'inspiration exotique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre post-impressionniste a créé l'œuvre célèbre "[[D'où venons-nous ? Que sommes-nous ? Où allons-nous ?]]" en 1897 ? <!-- cm003 remplacée 2026-11-23 -->

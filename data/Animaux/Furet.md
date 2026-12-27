@@ -38,11 +38,3 @@ Cet animal est largement reconnu pour sa curiosité naturelle, ce qui en fait un
 Fait étonnant : un furet nommé [[Columbus]] détient le record du marathon d'apnée pour les mustélidés avec une plongée en apnée de 6 minutes et 34 secondes enregistrée en [[1999]]. 
 
 De nos jours, le furet est souvent utilisé dans des expériences scientifiques en raison de son intelligence élevée et de sa capacité à se faufiler dans des espaces très restreints, ce qui a été finement observé lors des travaux de recherche menés par [[Harvard University]] en [[2007]].
-
-###### Archives questions
-
-Quel animal a été utilisé par les [[Romains]] pour la chasse aux lapins et est connu pour sa capacité à se faufiler dans des espaces restreints depuis l'an [[année 200]] avant [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mustélidé est connu pour ses longues siestes pouvant durer jusqu'à 18 heures par jour et a inspiré le surnom célèbre de la comédie musicale de 1930, "[[The Furry Dance]]" ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel petit carnivore a été domestiqué en [[Europe]] dès le [[Moyen Âge]] et est souvent utilisé dans les laboratoires pour des expériences en raison de sa petite taille et de sa sociabilité ? <!-- cm003 remplacée 2026-11-23 -->

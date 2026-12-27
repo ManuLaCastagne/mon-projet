@@ -57,12 +57,6 @@ Un fait étonnant concernant la [[Mer Noire]] est qu'elle possède la plus grand
 
 Dans les années 1960, des analyses au carbone 14 de sédiments ont révélé que la mer Noire était, il y a près de 8 000 ans, un lac d'eau douce, avant que des eaux salées venues de la Méditerranée ne s'y déversent par le [[Bosphore]], bouleversant son écosystème.
 
-###### Archives questions
-
-Quel est le nom de la mer où se trouve le plus grand lac anoxique du monde, dépourvu d'oxygène en profondeur depuis plus de 7 000 ans ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quelle mer le phénomène de "sulfure d'hydrogène" persiste-t-il à des niveaux toxiques en profondeur, en grande partie en raison de l'absence de courants majeurs ? <!-- cm034 corrigée 2026-11-25 -->
-
 ###### Archives description
 
 En 1985, les recherches océanographiques menées dans la région ont révélé que la stratification de ses eaux remontait à environ 7 600 ans, à la suite d'un phénomène de montée des eaux qui a brutalement modifié son écosystème. <!-- cm034 corrigée 2026-11-25 -->

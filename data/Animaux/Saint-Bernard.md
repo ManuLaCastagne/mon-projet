@@ -36,11 +36,3 @@ L'un des plus célèbres Saint-Bernard, [[Barry]], a sauvé plus de 40 vies lors
 Un fait étonnant est que [[Barry]] est entré dans l'histoire canine en tant que premier et seul chien taxidermisé officiellement exposé au [[Naturhistorisches Museum]] à [[Berne 1]], datant de l'année 1814. 
 
 Le [[Saint-Bernard]] détient également des records impressionnants, dont celui du plus gros chien de cette race pesant jusqu'à 140 kilogrammes.
-
-###### Archives questions
-
-Quel chien de montagne surnommé le "chien des Alpes" a été élevé par des moines dans l'hospice du [[Grand-Saint-Bernard]] pour secourir les voyageurs en difficulté dès le XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la race de chien qui a été rendue célèbre par [[Barry]], un chien du [[XIXe siècle]] connu pour avoir sauvé plus de 40 personnes dans les montagnes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été désigné comme le chien national de la [[Suisse]] et est connu pour son baril de rhum autour du cou dans certaines représentations culturelles ? <!-- cm003 archivée 2026-11-23 -->

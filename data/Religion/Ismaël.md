@@ -43,7 +43,3 @@ Il est considéré comme le père des Arabes et un ancêtre du prophète [[Mahom
 Fait étonnant, [[Ismaël]] aurait vécu jusqu'à l'âge avancé de 137 ans, ce qui est mentionné dans certains écrits religieux. 
 
 C'est à travers lui que la tradition musulmane trace la lignée prophétique jusqu'à [[Mahomet]], ce qui le rend fondamental dans le lien entre l'Islam et le Judaïsme.
-
-###### Archives questions
-
-Dans l'[[Ancien Testament]], quel personnage est né de l'union d'[[Abraham]] et de [[Hagar]], la servante de [[Saraï]], vers l'année 1910 avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->

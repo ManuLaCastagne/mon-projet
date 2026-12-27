@@ -45,9 +45,3 @@ Ce genre a influencé de nombreuses œuvres à travers l'[[Europe]], y compris '
 Fait étonnant, le terme "picaresque" dérive du mot [[picaro]], signifiant vagabond ou fripon en espagnol, et la structure narrative de ces récits a inspiré même des œuvres modernes considérées comme des classiques, comme [[Les Aventures de Huckleberry Finn]] de [[Mark Twain]] en 1884.
 
 Un record à noter est que la première traduction anglaise de ''[[Lazarillo de Tormes]]'' a été publiée dès 1576, une vitesse remarquable pour l'époque qui témoigne de son impact immédiat et international.
-
-###### Archives questions
-
-Quelle forme littéraire, souvent considérée comme une critique sociale, a connu un regain d'intérêt au 20ème siècle grâce à des auteurs comme [[Henry Fielding]] avec son livre [[Tom Jones]] publié en 1749 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le type de roman initié par [[Mateo Alemán]] avec son œuvre [[Guzmán de Alfarache]] en 1599, caractérisé par un récit à la première personne où le protagoniste traverse diverses aventures ? <!-- cm003 remplacée 2026-11-23 -->

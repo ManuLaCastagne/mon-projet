@@ -43,9 +43,3 @@ L'acteur [[Roger Moore]] a incarné le célèbre personnage, devenant ainsi une 
 Un fait étonnant peu connu est que "Le Saint" a été la première série télévisée britannique à être diffusée en couleur aux [[États-Unis]], marquant un tournant dans l'exportation culturelle et audiovisuelle entre le Royaume-Uni et les États-Unis. 
 
 En 1997, ce succès télévisuel a été adapté en film avec [[Val Kilmer]] dans le rôle principal, traversant ainsi plusieurs générations tout en restant pertinent dans la culture populaire.
-
-###### Archives questions
-
-Quel roman de l'auteur [[Leslie Charteris]] a inspiré la création de la célèbre série télévisée dans laquelle le personnage principal est surnommé "Le Saint" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre français de la série télévisée consacrée aux aventures de [[Simon Templar]], qui a été diffusée pour la première fois le 4 octobre [[1962]] sur [[ITV]] ? <!-- cm003 remplacée 2026-11-23 -->

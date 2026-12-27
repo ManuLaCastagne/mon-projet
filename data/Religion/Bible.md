@@ -42,7 +42,3 @@ La ville de [[Babylone]], qui est aujourd'hui une partie de l'Irak moderne, appa
 Un fait étonnant est que la [[Bible]] est le livre le plus traduit au monde, ayant été traduit dans plus de 3 000 langues et dialectes, selon les statistiques récentes.
 
 Le Concile de [[Nicée]] en 325 apr. J.-C., sous [[Constantin Ier]], a été crucial dans la formalisation des textes bibliques utilisés par les églises chrétiennes, bien que le canon de la Bible n'ait été officiellement complété qu'au Concile de [[Carthage]] en 397 apr. J.-C.
-
-###### Archives questions
-
-Quel ouvrage, achevé vers l'an 100 apr. J.-C., inclut le récit de [[Moses]] menant son peuple hors d'[[Égypte]] et recevant les [[Dix Commandements]] ? <!-- cm003 archivée 2026-11-23 -->

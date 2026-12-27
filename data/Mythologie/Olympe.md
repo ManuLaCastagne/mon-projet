@@ -39,9 +39,3 @@ Selon la légende, douze principaux dieux connus sous le nom de [[Dieux Olympien
 Il est fascinant de noter que dans certains récits moins connus, [[Hestia]], déesse du foyer, a cédé son trône olympien à [[Dionysos]] pour éviter les conflits parmi les dieux, montrant ainsi une rare dynamique de changement de pouvoir dans la mythologie. 
 
 En 1981, le mont Olympe a été reconnu comme un parc national, unissant l'histoire mythique et l'importance environnementale moderne de cette région emblématique.
-
-###### Archives questions
-
-Quel est le sommet qui, selon [[Homère]], sert de demeure aux douze principaux dieux grecs, mentionné pour la première fois dans l'[[Iliade]] vers 762 avant J.-C.? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel endroit est décrit par [[Hésiode]] dans sa [[Théogonie]] (vers 700 avant J.-C.) comme étant entouré d'une barrière infranchissable de nuages, servant de palais aux dieux grecs? <!-- cm003 archivée 2026-11-23 -->

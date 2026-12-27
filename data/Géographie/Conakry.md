@@ -39,11 +39,3 @@ Quelle capitale africaine est, comme [[Dakar]], une ville-péninsule, bâtie sur
 ###### Description
 
 [[Conakry]], la capitale de la [[République de Guinée]], est située sur la côte atlantique de l'Afrique de l'Ouest. Fondée en 1887 par les [[Français]], elle est devenue la capitale de la Guinée en 1958, après que le pays ait obtenu son indépendance. Conakry est connue pour son important port maritime qui sert de principale porte d'entrée commerciale du pays, ainsi que pour des sites emblématiques tels que le [[Palais Mohammed V]] et la [[Grande Mosquée Fayçal]], inaugurée en 1982. La ville est également le centre culturel et universitaire du pays, abritant l'[[Université Gamal Abdel Nasser]], créée en 1962.
-
-###### Archives questions
-
-Quelle ville côtière est connue pour son [[Fouta Djallon Market]] et abrite l'un des ports maritimes les plus importants de l'[[Afrique de l'Ouest]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ville a été désignée [[Ville mondiale du livre]] par l'[[UNESCO]] en 2017 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle capitale africaine repose sur une presqu'île et a été le décor du roman [[L'Enfant noir]] écrit par [[Camara Laye]] en 1953 ? <!-- cm003 remplacée 2026-11-23 -->

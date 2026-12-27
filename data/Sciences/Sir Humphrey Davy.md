@@ -41,9 +41,3 @@ Chimiste et inventeur renommé, il est particulièrement connu pour avoir décou
 Célèbre pour ses conférences publiques, [[Davy]] a été élu président de la [[Royal Society]] en 1820, jouant un rôle majeur dans la promotion de la science britannique au début du XIXe siècle. 
 
 Anecdotiquement, il est souvent mentionné pour avoir introduit le concept de la "lampe de [[Davy]]", une lampe de sécurité révolutionnaire qui a sauvé de nombreuses vies de mineurs en réduisant le risque d'explosions dans les mines de charbon.
-
-###### Archives questions
-
-Quel scientifique britannique a découvert huit [[Éléments chimiques|éléments chimiques]], dont le [[sodium]] et le [[potassium]], au début du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chimiste a démontré le pouvoir anesthésiant du [[protoxyde d'azote]] dans une conférence en [[1799]] ? <!-- cm003 archivée 2026-11-23 -->

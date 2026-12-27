@@ -43,9 +43,3 @@ En 1901, il devient le cofondateur de l'École de [[Nancy]], un groupe d'artiste
 Fait étonnant, [[Émile Gallé]] est l'un des premiers à utiliser le procédé de gravure à l'acide, qu'il a introduit à partir de 1877 pour créer des effets de profondeur et de détails inédits dans le verre. 
 
 Ses œuvres, notamment les vases et lampes aux motifs naturalistes, sont exposées dans de nombreux musées du monde entier, attestant de son influence durable dans le domaine des arts décoratifs.
-
-###### Archives questions
-
-Quel artiste et designer français, réputé pour ses créations en verre, a participé à l'Exposition universelle de [[Paris]] en 1889, où il a remporté le grand prix pour ses œuvres innovantes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a fondé la célèbre entreprise de verre et de cristal qui a symbolisé le mouvement artistique [[Art nouveau]] en France ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

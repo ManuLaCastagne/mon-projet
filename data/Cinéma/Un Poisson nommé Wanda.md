@@ -45,7 +45,3 @@ Le film raconte l'histoire d'un vol de diamants à Londres, impliquant des perso
 [[Kevin Kline]], incarnant le rôle de [[Otto West]], a remporté l'Oscar du meilleur acteur dans un second rôle en 1989, soulignant l'humour et l'originalité de son interprétation. 
 
 La collaboration entre les acteurs et le scénario satirique a contribué à faire de [[Un Poisson nommé Wanda]] un succès critique et commercial, gravé dans l'histoire du cinéma comique.
-
-###### Archives questions
-
-Quelle comédie réalisée par [[Charles Crichton]] et co-écrite par [[John Cleese]] inclut une scène iconique avec des poissons dévorant des chips ? <!-- cm003 archivée 2026-11-23 -->

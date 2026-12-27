@@ -46,11 +46,3 @@ La série se déroule à [[Baltimore]], une ville qui est dépeinte à travers d
 Fait étonnant : bien que devenue culte, [[Sur écoute|The Wire]] n'a jamais remporté d'[[Emmy Award]], ce qui est surprenant étant donné son influence et son succès critique. 
 
 Le programme a introduit des acteurs tels que [[Idris Elba]] et [[Michael K. Williams]], qui ont ensuite connu une carrière florissante à Hollywood.
-
-###### Archives questions
-
-Dans quelle série télévisée, diffusée pour la première fois en [[2002]], le personnage de [[Omar Little]] joue-t-il un rôle de hors-la-loi charismatique et redéfinit-il les stéréotypes des héros de la télévision ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé acclamé, se déroulant dans la ville de [[Baltimore]], est connu pour son exploration approfondie des institutions américaines, y compris le trafic de drogue, la bureaucratie, et le système scolaire, et a été diffusé sur [[HBO]] de [[2002]] à [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série dramatique, considérée comme l'une des meilleures de tous les temps, [[Idris Elba]] incarne-t-il le personnage de [[Stringer Bell]], mettant en lumière les complexités du monde criminel à travers les cinq saisons de diffusion de [[2002]] à [[2008]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

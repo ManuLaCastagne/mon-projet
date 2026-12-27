@@ -45,11 +45,3 @@ Leur chanson phare, [[My Girl]], lancée en 1964, continue d'être un classique 
 Fait étonnant : les [[Temptations]] détiennent le record du groupe ayant le plus de changements de membres dans l'histoire de la musique, avec plus de 20 membres différents depuis leur formation. 
 
 En 1989, les [[Temptations]] ont été intronisés au [[Rock and Roll Hall of Fame]], consolidant leur statut légendaire dans l'industrie musicale.
-
-###### Archives questions
-
-Quel groupe légendaire de [[Motown]], formé en 1960, est connu pour ses succès comme "[[My Girl]]" et fait partie des classiques indémodables du [[R&B]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel collectif d'artistes a intégré le [[Rock and Roll Hall of Fame]] en 1989, reconnaissant leur impact monumental sur la [[musique soul]] et le [[R&B]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a été le premier de [[Motown]] à remporter un [[Grammy Award]] en 1969 avec leur chanson "Cloud Nine" ? <!-- cm003 remplacée 2026-11-23 -->

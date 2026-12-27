@@ -50,7 +50,3 @@ L'œuvre aborde les thèmes de l'amour et de l'éducation des femmes, mettant en
 Un fait étonnant concernant [[L'École des femmes]] est qu'elle a été l'objet de nombreuses critiques et controverses lors de sa création, au point que [[Molière]] a écrit une pièce en réaction, intitulée [[La Critique de l'École des femmes]], en 1663, pour répondre à ses détracteurs.
 
 Par ailleurs, c’est l’une des premières pièces à avoir été jouée devant [[Louis XIV]], le Roi-Soleil, marquant ainsi le début d'une longue amitié et collaboration entre le dramaturge et le monarque.
-
-###### Archives questions
-
-Quel est le titre de la pièce de [[Molière]] publiée en 1662 qui a suscité une vive controverse en raison de sa critique des mœurs matrimoniales de l'époque ? <!-- cm003 remplacée 2026-11-23 -->

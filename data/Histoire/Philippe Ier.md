@@ -41,7 +41,3 @@ Sous son règne, il s'oppose principalement à l'influence de la puissante [[Nor
 Un fait étonnant est que Philippe Ier fut le premier roi de France à introduire le terme de "roi des Français" dans un acte officiel, une appellation qui perdura jusqu'à la fin de la monarchie française. 
 
 Il est également connu pour avoir scandalisé son époque en se mariant avec [[Bertrade de Montfort]] tout en étant toujours légalement lié à sa première épouse, une décision qui lui valut une excommunication.
-
-###### Archives questions
-
-Quel souverain français est connu pour avoir été l'un des premiers à utiliser le titre de [[roi des Francs]] plutôt que celui de [[roi de France]], renforçant ainsi le pouvoir royal au XIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

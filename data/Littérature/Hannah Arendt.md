@@ -52,9 +52,3 @@ Elle est surtout connue pour son œuvre majeure, "[[Les Origines du totalitarism
 Un fait étonnant concerne son relation avec le philosophe [[Martin Heidegger]] : bien qu'il ait adhéré au parti nazi en 1933, Arendt a maintenu une relation intellectuelle complexe et controversée avec lui, ignorant en partie ses affiliations politiques.
 
 En 1963, elle a suscité la controverse avec "Eichmann à Jérusalem", où elle introduit le concept de la "banalité du mal", une thèse surprenante sur l'inhumanité perverse de l'insignifiance bureaucratique.
-
-###### Archives questions
-
-Quel philosophe et théoricien politique, connu pour son œuvre majeure [[La Condition de l'homme moderne]], a publié ce livre en 1958 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel penseur a étudié à l'université sous la direction de [[Martin Heidegger]] et a écrit sur la banalité du mal, célèbre pour son analyse des systèmes totalitaires dans [[Les Origines du totalitarisme]] en 1951 ? <!-- cm003 remplacée 2026-11-23 -->

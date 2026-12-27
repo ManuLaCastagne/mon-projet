@@ -41,9 +41,3 @@ Lors de la [[Première Guerre mondiale]], les U-Boote ont joué un rôle straté
 Au cours de la [[Seconde Guerre mondiale]], le U-Boot U-864 a réalisé un exploit étonnant en 1945 lorsqu'il est devenu le seul sous-marin de l'histoire à être coulé alors qu'il était lui-même en immersion, par le sous-marin britannique HMS Venturer. 
 
 Ces sous-marins, bien que redoutablement efficaces, ont également subi de lourdes pertes, notamment en 1943, considérée comme l'« année noire » des U-Boote avec plus de 250 sous-marins détruits par les Alliés.
-
-###### Archives questions
-
-Quel est le nom des sous-marins utilisés par la [[Kriegsmarine]] qui ont commencé leur guerre sous-marine illimitée en [[1917]] pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le sous-marin de type XXIII, un des derniers modèles de sous-marins utilisés par l'Allemagne nazie, qui a été lancé en [[1943]] ? <!-- cm003 archivée 2026-11-23 -->

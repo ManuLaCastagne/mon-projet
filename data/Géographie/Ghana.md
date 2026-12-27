@@ -48,11 +48,3 @@ La capitale du pays est [[Accra]], une ville dynamique qui abrite les principale
 Un fait étonnant est que le [[Ghana]] fut le premier pays d'Afrique subsaharienne à obtenir son indépendance de la domination coloniale en 1957, ouvrant ainsi la voie à d'autres mouvements d'indépendance en Afrique. 
 
 Le [[lac Volta]], situé au Ghana, est l'un des plus grands lacs artificiels du monde par superficie, créé en 1965 par la construction du barrage d'[[Akosombo]], et il couvre environ 8 502 kilomètres carrés.
-
-###### Archives questions
-
-Quelle est la première nation africaine à avoir obtenu son indépendance de la domination coloniale en 1957, devenant ainsi un symbole de la lutte pour la liberté en Afrique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays d'[[Afrique occidentale]] abrite le [[Lac Volta]], l'un des plus grands [[lacs artificiels]] du monde créé par la construction du barrage d'[[Akosombo]] dans les années 1960 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se trouve la ville de [[Kumasi]], connue comme la "cité-jardin" et qui était autrefois la capitale de l'ancien [[royaume Ashanti]] ? <!-- cm003 remplacée 2026-11-23 -->

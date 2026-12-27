@@ -37,9 +37,3 @@ Dans la version française du film de 1937 intitulée [[Blanche-Neige et les Sep
 ###### Description
 
 [[Atchoum]], l'un des sept nains emblématiques du film d'animation [[Blanche-Neige et les Sept Nains]], est un personnage particulièrement reconnaissable grâce à ses éternuements incessants. Sorti en 1937, ce chef-d'œuvre des studios [[Disney]] est le premier long-métrage d'animation sonore et en couleur. [[Blanche-Neige]], inspirée du conte des [[Frères Grimm]], a été réalisé par [[David Hand]] et a marqué une révolution dans le cinéma. Ce film a permis à [[Walt Disney]] de remporter un Oscar spécial en 1939, accompagné de sept statuettes miniatures représentant les nains.
-
-###### Archives questions
-
-Quel personnage des [[Sept Nains]] de l’univers de [[Disney]] est souvent associé à des allergiques réactions comiques et est connu pour éternuer bruyamment ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans le film d'animation [[Blanche-Neige et les Sept Nains]] sorti en 1937, quel nain reconnaissable par ses éternuements fréquents et son nez rouge apparaît aux côtés de [[Joyeux]] et [[Grincheux]] ? <!-- cm003 archivée 2026-11-23 -->

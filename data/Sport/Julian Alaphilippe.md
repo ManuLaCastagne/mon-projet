@@ -46,9 +46,3 @@ Il s'est fait connaître en tant que puncheur et grimpeur talentueux, gagnant no
 Un fait étonnant est qu'en 2020, [[Julian Alaphilippe]] a été nommé meilleur cycliste du monde par l'Union Cycliste Internationale, un exploit remarquable pour un coureur français.  
 
 De plus, il a réalisé l'exploit de porter le maillot jaune pendant 14 jours lors du [[Tour de France]] 2019, marquant ainsi les esprits par son panache et sa détermination.
-
-###### Archives questions
-
-Quel sportif a remporté l'étape de la [[Flèche Wallonne]] en [[2018]] en battant [[Alejandro Valverde]] au sommet du [[Mur de Huy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel coureur a porté le maillot jaune du [[Tour de France]] en [[2019]] pendant 14 jours consécutifs, marquant l'histoire du cyclisme français ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

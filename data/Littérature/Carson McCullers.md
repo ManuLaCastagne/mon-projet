@@ -51,9 +51,3 @@ Elle est surtout célèbre pour son premier roman, "[[Le cœur est un chasseur s
 Un fait étonnant peu connu est qu'elle a commencé à écrire son premier livre à l'âge de 19 ans, après avoir déménagé à [[New York]] pour étudier à l'Université Columbia, mais elle n’a jamais terminé ses études en raison de problèmes de santé et financiers.
 
 Carson McCullers a également été une pionnière en abordant des thèmes novateurs pour son époque, tels que les droits des minorités et les questions LGBTQ+, souvent considérées comme avant-gardistes dans l'Amérique conservatrice des années 1940 et 1950.
-
-###### Archives questions
-
-Quelle romancière, qui a souffert de plusieurs crises de paralysie au cours de sa vie, a publié en 1946 le livre intitulé [[The Member of the Wedding]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain appartenant au mouvement du [[Southern Gothic]], née en 1917, a également été musicienne et s'est exilée en France pour écrire ? <!-- cm003 remplacée 2026-11-23 -->

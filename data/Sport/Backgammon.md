@@ -36,11 +36,3 @@ Le '''backgammon''' est un jeu de société qui remonte à plusieurs millénaire
 Fait étonnant, lors du championnat du monde de Backgammon de 1979, [[Tim Holland]] est devenu le premier joueur à gagner trois titres mondiaux, un record encore d'actualité aujourd'hui pour ce jeu. 
 
 Par ailleurs, le jeu a connu un regain de popularité dans les années 1970 notamment grâce à l'introduction de la "doubling cube," un cube de double pouvant multiplier les enjeux de la partie.
-
-###### Archives questions
-
-Quel est le jeu de stratégie pour lequel [[Paul Magriel]], surnommé « X-22 », est considéré comme un joueur légendaire et a remporté le Championnat du Monde en 1978 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel jeu a été utilisé par le créateur d'[[IBM]], [[Thomas J. Watson]], pour démontrer les capacités de décision de l'ordinateur [[Watson]] en 2011 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel jeu de société, pratiqué depuis plus de 5 000 ans, a été découvert dans les tombes de [[Tutekhamon]] en Égypte ? <!-- cm003 remplacée 2026-11-23 -->

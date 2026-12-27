@@ -37,7 +37,3 @@ La "Dream Team", surnommée ainsi pour l'équipe nationale de basket-ball des É
 En effet, l'inclusion de joueurs professionnels de la [[NBA]] aux [[Jeux Olympiques|Jeux olympiques]] était une première, rendant ce groupe légendaire. 
 
 Fait étonnant, la "Dream Team" a remporté ses matchs avec une moyenne d'écart de 43,8 points par match, un record inégalé dans l'histoire des Jeux.
-
-###### Archives questions
-
-Comment s'appelait l'équipe de basketball américaine qui a dominé le [[Tournoi Olympique]] de [[1992]] avec des joueurs comme [[Michael Jordan]] et [[Magic Johnson]] ? <!-- cm003 remplacée 2026-11-23 -->

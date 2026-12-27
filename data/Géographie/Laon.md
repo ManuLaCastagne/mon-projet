@@ -45,11 +45,3 @@ Sa célèbre [[Cathédrale de Laon]], construite entre 1155 et 1235, est un chef
 Fait étonnant : la ville de Laon possède le chemin de ronde le plus long d'Europe encore en place, mesurant environ 14 kilomètres, et il est accessible gratuitement aux visiteurs. 
 
 En [[979]], [[Laon]] fut la scène d'un événement historique majeur lorsque le roi [[Lothaire]] y sacra son fils [[Louis V]] roi de Francie occidentale, une tradition de continuité du pouvoir qui marquait les esprits.
-
-###### Archives questions
-
-Quelle ville, connue pour sa [[cathédrale de style gothique]], fut la capitale du [[Royaume de France]] jusqu'en [[987]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle cité, située en [[Hauts-de-France]], a-t-on découvert en [[708]] un sanctuaire dédié à [[Saint-Martin]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle commune, fondée par les [[Romains]] et anciennement appelée [[Castrum Laudunense]], se distingue par ses remparts fortifiés médiévaux visibles depuis 1998 ? <!-- cm003 archivée 2026-11-23 -->

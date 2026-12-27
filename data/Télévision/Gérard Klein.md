@@ -41,9 +41,3 @@ Avant de débuter sa carrière d'acteur, [[Gérard Klein]] a été tablier de bo
 Fait peu connu, il a gagné le [[7 d'Or]] du meilleur comédien de fiction en [[1994]], ce qui souligne son talent et sa popularité auprès du public français.
 
 En plus de sa carrière à l'écran, il s'est aussi illustré comme auteur en publiant plusieurs livres, dont un roman inspiré de ses expériences en tant que voyageur.
-
-###### Archives questions
-
-Quel animateur a été le visage emblématique de l'émission éducative [[Va savoir]] diffusée sur [[France 5]] entre [[2002]] et [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien a remporté le [[7 d'or du meilleur comédien]] en [[1995]] pour son rôle dans [[L'Instit]] ? <!-- cm003 remplacée 2026-11-23 -->

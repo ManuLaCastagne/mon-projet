@@ -47,9 +47,3 @@ Surplombant la Vienne, la forteresse royale de Chinon a notamment accueilli [[Je
 Ce qui est particulièrement étonnant à [[Chinon]], c'est que c'est l'une des premières villes d'Europe où l'on a utilisé l'électricité pour l'éclairage public, avec des essais dès 1882. 
 
 La ville est également réputée pour son vin rouge, principalement élaboré à partir du cépage cabernet franc et jouit d'une appellation d'origine contrôlée depuis 1937.
-
-###### Archives questions
-
-Dans quelle ville de la région [[Centre-Val de Loire]] est cultivé le fameux vin rouge qui a obtenu une [[Appellation d'Origine Contrôlée]] (AOC) en [[1937]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel centre historique, situé au bord de la rivière [[Vienne]], a été le théâtre du tournage du film "Les Visiteurs II : Les Couloirs du Temps" pendant l'année [[1998]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

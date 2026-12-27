@@ -46,7 +46,3 @@ Il est principalement reconnu pour avoir dominé la course du 800 mètres durant
 Un fait étonnant est que malgré sa domination sur cette distance, [[Wilson Kipketer]] n'a jamais remporté la médaille d'or olympique, mais il a tout de même obtenu l'argent aux [[Jeux olympiques de Sydney]] en 2000. 
 
 Il a été naturalisé danois en 1995, mais en raison de règles de compétition internationales, il n'a pas pu participer aux [[Jeux olympiques d'Atlanta]] en 1996, bien qu'il ait été en pleine forme et considéré comme le favori pour l'or.
-
-###### Archives questions
-
-Quel coureur est célèbre pour avoir égalé le record du monde en salle du 800 mètres en 2000, avec un temps de 1 min 42 s 67, identique à son propre record de 1997 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

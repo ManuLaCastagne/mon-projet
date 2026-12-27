@@ -32,9 +32,3 @@ Il est principalement trouvé dans les forêts tropicales de [[l'Amérique du Su
 Le sagouin est souvent associé à des symboles de curiosité et d'agilité dans diverses cultures sud-américaines. 
 
 Un fait étonnant à son sujet est que certains sagouins ont un régime alimentaire comprenant de la sève d'arbre, un détail qui pourrait surprendre dans un quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel est le nom donné à l'espèce de primates appartenant à la famille des [[Callitrichidae]], réputée pour sa petite taille et son agilité? <!-- cm003 archivée 2026-11-23 -->
-
-En 1820, quel mot a été utilisé pour la première fois en français pour traduire le terme utilisé en [[Brésil]] pour désigner de petits singes ? <!-- cm003 archivée 2026-11-23 -->

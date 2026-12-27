@@ -38,11 +38,3 @@ Quelle capitale est arrosée par le Bîc, affluent du Dniestr long de 155 km ?
 ###### Description
 
 [[Chisinau]], la capitale de la [[Moldavie]], est située le long de la rivière [[Bîc]] dans le sud-est de l’Europe. Fondée en 1436, la ville a connu une croissance significative au cours des siècles, devenant le principal centre économique et culturel du pays. Au XIXe siècle, notamment en 1812, [[Chisinau]] est passée sous contrôle russe, ce qui a marqué le début de son développement moderne et de son architecture caractéristique. Aujourd'hui, avec sa population de plus de 532 000 habitants, [[Chisinau]] est reconnue pour ses nombreux parcs, musées et son ambiance dynamique.
-
-###### Archives questions
-
-Quelle ville sur la rivière [[Bic]] est connue pour abriter la [[vinothèque]] souterraine de [[Cricova]], l'une des plus grandes collections de vins au monde? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été déclarée capitale de [[la République Socialiste Soviétique de Moldavie]] en 1940? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve l'étonnant musée du [[Poussin en caoutchouc]], inauguré en 2022? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

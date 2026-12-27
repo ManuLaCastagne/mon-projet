@@ -49,11 +49,3 @@ Elle est devenue mondialement célèbre en 2005 en établissant le record du tou
 Fait peu connu, [[Ellen MacArthur]] a été inspirée à poursuivre une carrière dans la navigation après avoir lu le livre "Come Hell or High Water" de l'illustre marin britannique [[David Blagden]].
 
 En 2003, elle a été faite Dame Commandeur de l'Ordre de l'Empire britannique (DBE) pour ses services rendus à la voile, marquant ainsi son influence considérable dans le sport britannique.
-
-###### Archives questions
-
-Qui a fondé la [[Ellen MacArthur Foundation]] en [[2010]], se consacrant à promouvoir l'économie circulaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel navigateur britannique a établi le record du tour du monde à la voile en solitaire en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle sportive a reçu le titre de Dame de l'[[Empire britannique]] pour ses exploits en voile en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

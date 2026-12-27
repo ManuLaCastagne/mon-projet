@@ -39,7 +39,3 @@ Dans quelle adaptation cinématographique un acteur connu pour sa carrière dans
 ###### Description
 
 La série télévisée américaine [[Starsky et Hutch]], diffusée pour la première fois en 1975, a été adaptée au cinéma dans le film homonyme sorti en 2004. Ce long-métrage, réalisé par [[Todd Phillips]], met en vedette [[Ben Stiller]] dans le rôle de David Starsky et [[Owen Wilson]] dans celui de Ken "Hutch" Hutchinson. L'histoire se concentre sur la mission de ces deux détectives pour démanteler un réseau de drogue dirigé par le criminel [[Reese Feldman]], interprété par [[Vince Vaughn]]. Le film se distingue par son ambiance rétro des années 1970, accentuée par la célèbre [[Ford Gran Torino]] rouge à rayures blanches, signature de nos célèbres policiers.
-
-###### Archives questions
-
-Quel film rend hommage à la série culte des années 70 en mettant en scène une voiture [[Ford Gran Torino]] rouge emblématique ? <!-- cm003 remplacée 2026-11-23 -->

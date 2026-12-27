@@ -47,9 +47,3 @@ Cette structure impressionnante a été inspirée par la [[colonne de Trajan]] �
 Peu de gens savent que la colonne a été renversée en 1871 pendant la [[Commune de Paris]], avant d'être reconstruite en 1873, ce qui est un fait étonnant pour un quiz.
 
 Au sommet trône une statue de [[Napoléon]], habillé en empereur romain, renforçant le lien entre l'empire français et l'histoire de la Rome antique.
-
-###### Archives questions
-
-Quelle structure de Paris, érigée en hommage à l'armée et conçue pour ressembler à la colonne de Trajan à Rome, a été terminée en 1810 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice, ayant remplacé une statue de [[Louis XIV]], a été renversé en 1871 lors de la [[Commune de Paris]] avant d'être restauré par [[Napoléon III]] ? <!-- cm003 remplacée 2026-11-23 -->

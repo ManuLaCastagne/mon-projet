@@ -33,7 +33,6 @@ culture_g_justification: "Actrice populaire du cinéma français et de Fantômas
 revue_claude: 2026-12-16
 ---
 
-
 ![Image de Mylène Demongeot](https://upload.wikimedia.org/wikipedia/commons/2/28/Mylene_Demongeot_au_festival_du_film_de_Waterloo_en_octobre_2014.jpg)
 
 ###### Questions
@@ -44,9 +43,3 @@ Quelle actrice joue aux côtés de [[Jean Marais]] et [[Louis de Funès]] dans l
 ###### Description
 
 [[Mylène Demongeot]] est une actrice française emblématique, née le 29 septembre 1935 à [[Nice]]. Elle s'est fait connaître grâce à son rôle de [[Milady de Winter]] dans la série de films des [[Trois Mousquetaires]], dont le premier volet est sorti en 1959. En 1960, elle a également brillé dans le film "La Bataille des Thermopyles", dans lequel elle a partagé l'affiche avec [[Richard Egan]]. Mylène Demongeot a marqué les années 1960 non seulement par son talent, mais aussi par sa beauté, qui lui a valu une grande popularité à travers l'Europe.
-
-###### Archives questions
-
-Qui incarne le rôle féminin iconique de la saga [[Fantômas]], passant de 1964 à 1967 notamment aux côtés de [[Jean Marais]] et [[Louis de Funès]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans un film de 1957, qui a joué le rôle de [[Sophie]] aux côtés de [[David Niven]] dans « [[Bonjour tristesse]] » ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

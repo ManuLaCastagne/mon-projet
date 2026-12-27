@@ -50,14 +50,6 @@ Aux [[Golden Globes]] 1963, le film remporte six prix, dont ceux du meilleur fil
 
 Les séquences de désert ont été tournées en [[Jordanie]], dans le [[Wadi Rum]], et à [[Almería]], en Espagne, l'armée jordanienne fournissant de nombreux figurants.
 
-###### Archives questions
-
-Dans quel film la célèbre séquence de l'entrée de [[Lawrence]] dans [[Aqaba]] est-elle réalisée sur une seule prise sans effets spéciaux numériques, illustrant l'innovation cinématographique des années 1960 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel film réalisé par [[David Lean]] en 1962 a remporté sept [[Oscars]], dont celui du [[Meilleur Film]], et met en scène [[Peter O'Toole]] dans le rôle de [[Thomas Edward Lawrence]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel film réalisé par [[David Lean]] en 1962 a remporté sept [[Oscars]], dont celui du [[Meilleur Film]], avec [[Peter O'Toole]] dans le rôle-titre ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Fait étonnant, le film détient le record du plus grand nombre de [[Golden Globes]] gagnés par un seul film en 1963, ayant remporté un total de quatre prix, dont celui du Meilleur film dramatique. <!-- cm034 corrigée 2026-11-25 -->

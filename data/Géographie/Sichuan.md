@@ -12,7 +12,3 @@ culture_g_justification: "Province chinoise identifiable par Chengdu, le panda e
 ###### Questions
 
 Quelle province de Chine, dont la capitale est [[Chengdu]], abrite le mont Emei, montagne sacrée du bouddhisme ?
-
-###### Archives questions
-
-Question : Quelle province de Chine, dont la capitale est [[Chengdu]], abrite la montagne sacrée... <!-- cm072 corriger 2026-12-23 -->

@@ -43,7 +43,3 @@ Inspiré de faits réels, le récit se concentre sur la communauté religieuse d
 Le film a été présenté au [[Festival de Cannes]] en 2010, où il a remporté le prestigieux [[Grand Prix]].
 
 L'acteur [[Lambert Wilson]] joue le rôle principal du prieur [[Christian]], offrant une performance remarquée qui a contribué à la reconnaissance internationale du film.
-
-###### Archives questions
-
-Quel est le titre du long métrage réalisé par [[Xavier Beauvois]] qui a remporté le [[Grand Prix]] au Festival de Cannes en 2010 ? <!-- cm003 archivée 2026-11-23 -->

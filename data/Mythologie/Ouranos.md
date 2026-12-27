@@ -41,7 +41,3 @@ Il est souvent représenté comme un être primordial qui règne au début des t
 Un fait fascinant peu connu est que [[Ouranos]] est souvent associé au premier acte de mutilation divine : son fils [[Cronos]] l'a castré avec une faucille en adamantine, un acte qui a conduit à la naissance de [[Aphrodite]] à partir de l'écume de la mer formée de ses restes. 
 
 Historiquement, les récits d'[[Ouranos]] remontent à des siècles avant notre ère, mais il n'existe pas d'année exacte pour sa mention puisque son mythe se situe dans une époque mythique antérieure à la civilisation grecque classique.
-
-###### Archives questions
-
-Quel personnage mythologique est mentionné pour la première fois en tant que père céleste dans la Théogonie d'[[Hésiode]], un poème datant d'environ le VIIIe siècle av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

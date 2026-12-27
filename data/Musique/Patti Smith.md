@@ -42,18 +42,6 @@ Un fait étonnant est que [[Patti Smith]], en 2007, est entrée au [[Rock and Ro
 
 Elle a également été une fervente activiste, remportant le prestigieux [[Polar Music Prize]] en 2011 pour sa contribution exceptionnelle à la musique.
 
-###### Archives questions
-
-Quel musicien a été intronisé au [[Rock and Roll Hall of Fame]] en [[2007]] pour ses contributions marquantes à la musique rock et punk ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2010, quelle écrivaine a reçu quel prestigieux prix littéraire pour son ouvrage [[Just Kids]] ? <!-- fusion 2026-12-22 : reprise de « Patti Smith », écartée à la main -->
-
-Qui est l'auteure du livre "[[Just Kids]]" qui raconte sa relation avec le photographe [[Robert Mapplethorpe]], publié en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'artiste qui a fusionné le punk rock et la poésie avec son album révolutionnaire "Horses" en [[1975]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle musicienne est entrée au [[Rock and Roll Hall of Fame]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Patti Smith » -->

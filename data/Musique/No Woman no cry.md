@@ -45,11 +45,3 @@ Un fait étonnant à propos de cette chanson est qu'elle est parfois créditée 
 La version en public de cette chanson, enregistrée en 1975 lors du concert au [[Lyceum Theatre]] de [[Londres]], est peut-être la plus célèbre et figure sur l'album [[Live!]]. 
 
 [[No Woman No Cry]] est souvent considérée non seulement comme une hymne de résilience et d'espoir, mais également comme l'un des morceaux les plus influents dans l'histoire de la musique reggae.
-
-###### Archives questions
-
-Quelle chanson légendaire de [[Bob Marley]] & [[The Wailers]], sortie en 1974, évoque les souvenirs d'enfance et l'espoir dans les moments difficiles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre, immortalisé lors d'un enregistrement live au [[Lyceum Theatre]] de [[Londres]] en 1975, est devenu un hymne pour de nombreuses générations à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Bob Marley]] est connue surtout par sa version enregistrée en public au [[Lyceum Theatre]] de [[Londres]] en 1975 ? <!-- cm043 corrigée 2026-12-09 -->

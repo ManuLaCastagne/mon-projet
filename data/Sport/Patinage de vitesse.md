@@ -43,7 +43,3 @@ La ville de naissance de ce sport est [[Amsterdam]], aux [[Pays-Bas]], où la pr
 Un fait étonnant est que le record de vitesse atteint par un patineur de vitesse sur une surface de glace plane est de 103 km/h, un exploit réalisé par le Néerlandais [[Kjeld Nuis]] en 2018.  
 
 Le patinage de vitesse est également un événement olympique depuis [[1924]], date des premiers [[Jeux olympiques d'hiver]] organisés à [[Chamonix]].
-
-###### Archives questions
-
-Quel sport a été introduit aux [[Jeux Olympiques]] d'hiver pour la première fois en [[1924]] à [[Chamonix]] ? <!-- cm003 remplacée 2026-11-23 -->

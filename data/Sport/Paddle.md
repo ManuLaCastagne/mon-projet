@@ -43,11 +43,3 @@ Ce sport consiste à se tenir debout sur une planche et à utiliser une pagaie p
 Un fait étonnant est que le [[paddle]] a connu une croissance fulgurante dans les années 2000, et en 2013, il a été reconnu comme l'activité nautique ayant la plus forte progression mondiale. 
 
 [[Kai Lenny]], un célèbre athlète hawaïen, a établi un record impressionnant en 2017 en parcourant la distance de 52 km entre [[Molokai]] et [[Oahu]] dans des conditions défavorables en moins de 5 heures, illustrant ainsi les défis que ce sport peut impliquer.
-
-###### Archives questions
-
-Quel sport dérivé du [[tennis]] est devenu un phénomène social dans les années [[2020]] en [[Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sport, fusion du [[tennis]] et du [[squash]], a été inventé en [[1974]] par [[Enrique Corcuera]] au [[Mexique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pratique sportive nécessitant une planche et une pagaie a vu une augmentation spectaculaire de sa popularité dans les années [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->

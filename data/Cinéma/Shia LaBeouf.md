@@ -47,11 +47,3 @@ Il a commencé sa carrière dans la série télévisée à succès "Even Stevens
 Fait étonnant : Shia LaBeouf a une passion pour la performance artistique immersive, illustrée par son projet de 2014 intitulé "#IAMSORRY", où il a passé plusieurs jours dans une galerie de Los Angeles, mettant en scène une interaction unique et silencieuse avec le public. 
 
 D'ailleurs, en 2012, lors du tournage du film "The Company You Keep", il a choqué les producteurs par son engagement extrême en acceptant de ne pas simuler certaines scènes légères de violence physique, mettant en avant sa méthode d'acting rigoureuse.
-
-###### Archives questions
-
-Quel comédien, célèbre pour sa performance dans le film indépendant [[American Honey]], a remporté le [[BAFTA]] de la star montante en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, né en 1986 à [[Los Angeles]], a joué le rôle principal dans le film [[Transformers]] sorti en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a réalisé une performance controversée en 2014 à la [[Galerie Cohen]] de [[Los Angeles]], intitulée « #IAMSORRY » ? <!-- cm003 remplacée 2026-11-23 -->

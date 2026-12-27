@@ -56,11 +56,3 @@ Parmi ses réalisations majeures, on trouve le film "[[Le Roman d'un Tricheur]]"
 En 1948, [[Sacha Guitry]] réalise "[[La Poison]]", dans lequel il dirige [[Michel Simon]], célèbre acteur, dans une comédie noire qui reste une référence pour son traitement caustique et satirique des relations conjugales. 
 
 Sa prolifique carrière a été récompensée en 1951 avec un César d'honneur, témoignant de son influence sur le cinéma français et de son statut de figure incontournable du septième art.
-
-###### Archives questions
-
-Quel artiste, célèbre pour ses contributions au théâtre et au cinéma, a participé pendant la [[Première Guerre mondiale]] à produire des spectacles pour maintenir le moral des troupes françaises avec la célèbre pièce "[[Deburau]]" en 1918 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur et acteur français avait pour particularité d'enregistrer des prologues et des épilogues parlés pour certains de ses films, dont "[[Le Roman d'un tricheur]]" en 1936, révolutionnant ainsi le concept de film sonore ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre dramaturge et réalisateur français, ayant réalisé près de 30 films entre 1935 et 1957, a également été un ardent défenseur du cinéma parlant dès sa création ? <!-- cm003 remplacée 2026-11-23 -->

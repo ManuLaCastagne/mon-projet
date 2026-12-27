@@ -39,7 +39,3 @@ Elle est principalement connue pour sa passion incestueuse et dévastatrice pour
 Un fait étonnant à propos de Phèdre est que selon certaines versions du mythe, elle aurait tenté de séduire plusieurs hommes avant de finalement se tourner vers [[Hippolyte]], ce qui pourrait inspirer des questions sur les thèmes de la fatalité et du désir dans la mythologie. 
 
 Phèdre illustre la complexité des sentiments humains dans la [[mythologie grecque]], symbolisant l'irréversible destin qui accompagne souvent les héros de la Grèce antique.
-
-###### Archives questions
-
-Dans quelle tragédie, considérée comme une adaptation de l'œuvre d'[[Euripide]], trouve-t-on un personnage qui avoue son amour dans une lettre à son beau-fils, déclenchant une série de malheurs ? <!-- cm003 archivée 2026-11-23 -->

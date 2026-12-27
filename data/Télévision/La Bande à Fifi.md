@@ -42,11 +42,3 @@ Quelle troupe joue en 2008 au [[Le Splendid|Splendid]] la comédie « Qui a tué
 Un fait étonnant est que ''[[Babysitting]]'', co-réalisé par [[Philippe Lacheau]] et [[Nicolas Benamou]], a remporté le [[Prix du Public]] au [[Festival de l'Alpe d'Huez]] en 2014, un record pour un premier film de la bande. 
 
 En plus de leurs activités cinématographiques, [[La Bande à Fifi]] a souvent été sollicitée pour créer des sketches pour de nombreuses émissions télévisées françaises célèbres, les ancrant comme figures incontournables de l'humour, souvent marquées par l'autodérision et l'ironie.
-
-###### Archives questions
-
-Quelle troupe est connue pour avoir lancé la carrière de [[Philippe Lacheau]] avant la sortie du film "[[Babysitting]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe comique a créé des émissions humoristiques populaires sur [[Canal+]] à partir de [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel collectif a participé à l'émission "[[Le grand journal de Canal+]]" en début de carrière ? <!-- cm003 remplacée 2026-11-23 -->

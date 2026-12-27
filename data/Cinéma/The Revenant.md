@@ -46,9 +46,3 @@ Le rôle principal de [[Hugh Glass]], un trappeur laissé pour mort par ses comp
 Le film, également récompensé par l'[[Oscar du Meilleur Réalisateur]] pour Iñárritu, se distingue par sa cinématographie spectaculaire, grâce au travail du directeur de la photographie [[Emmanuel Lubezki]]. 
 
 Inspiré par le roman éponyme de [[Michael Punke]], The Revenant souligne la détermination implacable de Glass à survivre dans une nature hostile et à retrouver [[John Fitzgerald]], joué par [[Tom Hardy]], pour obtenir justice.
-
-###### Archives questions
-
-Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur après avoir été nommé six fois ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage réalisé par [[Alejandro González Iñárritu]] a remporté l'Oscar de la meilleure photographie trois années consécutives pour le directeur de la photographie [[Emmanuel Lubezki]] ? <!-- cm003 archivée 2026-11-23 -->

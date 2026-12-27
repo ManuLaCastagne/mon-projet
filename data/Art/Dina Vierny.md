@@ -50,11 +50,3 @@ Elle pose pour de nombreux artistes célèbres, mais c'est sa contribution inatt
 En 1995, elle fonde le Musée Maillol à Paris, qui devient un lieu incontournable pour apprécier l'œuvre de Maillol et d'autres artistes, et qui représente l'aboutissement de sa dévotion pour l'art et la préservation du patrimoine. 
 
 Un fait étonnant sur [[Dina Vierny]] est sa participation active à distance à la première expédition française en Antarctique en 1949, où elle fut honorée par le nom d'une montagne : le Dôme Dina.
-
-###### Archives questions
-
-Quel personnage clé de l'art du 20e siècle, après avoir été inspiratrice pour [[Aristide Maillol]], a fondé en 1995 la [[Fondation Dina Vierny-Musée Maillol]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel modèle, connue pour sa relation avec le sculpteur [[Aristide Maillol]], a aussi ouvert une galerie d'art à [[Paris]] en 1947 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre collaboratrice de [[Aristide Maillol]] a également été sa muse à partir de l'année 1934 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ Elle est souvent représentée avec des serpents entrelacés dans sa chevelure e
 Un fait fascinant et moins connu est que selon certains mythographes, [[Mégère]] avait la capacité de provoquer des hallucinations chez ses victimes, les plongeant dans une folie autodestructrice qui les menait à se punir eux-mêmes de leurs méfaits. 
 
 C'est [[Hésiode]], un poète grec du VIIIᵉ siècle av. J.-C., qui a rendu célèbre la description des [[Érinyes]] dans la "[[Théogonie]]", où il relate la naissance des Furies de même que d'autres récits mythologiques fondateurs.
-
-###### Archives questions
-
-Quel personnage mythologique est associé à la punition des crimes comme le parjure, en tant que l'une des divinités vengeresses de la [[mythologie grecque]] ? <!-- cm003 archivée 2026-11-23 -->

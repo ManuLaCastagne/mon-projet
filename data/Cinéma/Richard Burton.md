@@ -44,11 +44,3 @@ Quel acteur incarne [[Marc Antoine]] dans ''[[Cléopâtre (film, 1963)|Cléopât
 ###### Description
 
 Né en 1925, [[Richard Burton]] est un acteur gallois célèbre pour ses performances théâtrales et cinématographiques imposantes. Il a acquis une renommée mondiale grâce à son rôle inoubliable de [[Marc Antoine]] dans le film épique [[Cléopâtre (film)]] de 1963, aux côtés de [[Elizabeth Taylor]]. Burton a reçu sept nominations aux Oscars, bien qu'il n'ait jamais remporté cette prestigieuse récompense. En 1964, il a joué dans [[Becket]], un film qui lui a valu l'une de ses nominations, incarnant le rôle de Thomas Becket face à [[Peter O'Toole]], son rival et ami.
-
-###### Archives questions
-
-Quel acteur, connu pour ses talents d'orateur, a été nommé sept fois aux [[Academy Awards]] sans jamais remporter un Oscar ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur figure dans le film épique sorti en 1963, [[Cléopâtre (film)]], où il incarne [[Marc Antoine]] aux côtés de [[Elizabeth Taylor]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre acteur gallois a été marié deux fois à [[Elizabeth Taylor]], d'abord en 1964 puis en 1975, avant de finalement divorcer en 1976 ? <!-- cm003 remplacée 2026-11-23 -->

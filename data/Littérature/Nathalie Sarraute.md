@@ -52,11 +52,3 @@ Elle est l'une des figures majeures du mouvement littéraire du Nouveau Roman, a
 Fait étonnant, [[Nathalie Sarraute]] a publié son premier ouvrage, "Tropismes", en 1939, une œuvre reconnue aujourd'hui pour son expressivité, alors qu'elle exerçait d'abord comme avocate avant de se consacrer entièrement à l'écriture. 
 
 Sa longévité lui a permis de publier l'un de ses livres, "Ouvrez", à l'âge de 96 ans, ce qui fait d'elle l'une des rares auteurs à avoir publié si tardivement dans sa vie.
-
-###### Archives questions
-
-Dans quel livre publié en 1956, [[Nathalie Sarraute]] explore-t-elle les mouvements de l'esprit avec des dialogues intérieurs appelés [[tropismes]] dans un style avant-gardiste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre autrice du [[nouveau roman]] a écrit [[Les Fruits d'or]], roman récompensé par l'[[International Publishers Prize]] en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre influent du mouvement littéraire [[nouveau roman]], né en 1900 à [[Ivanovo]], est connu pour sa déconstruction des structures narratives traditionnelles ? <!-- cm003 remplacée 2026-11-23 -->

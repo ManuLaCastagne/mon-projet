@@ -49,7 +49,3 @@ Il est surtout connu pour ses œuvres notables comme la conception de la [[Gare 
 Fait étonnant, peu connu : [[Jacques Hittorff]] a été l'un des premiers à comprendre et exploiter scientifiquement l'usage des couleurs dans l'architecture, prouvant que les temples grecs étaient initialement colorés plutôt que blancs, ce qui a bouleversé la vision classique de l'architecture grecque. 
 
 Il est mort à [[Paris]] en 1867, laissant derrière lui un patrimoine architectural qui continue d'influencer les architectes du monde entier.
-
-###### Archives questions
-
-Quel architecte a conçu en 1840 la [[gare du Nord]] à Paris, marquant ainsi une étape clé dans le développement des infrastructures ferroviaires de la capitale française ? <!-- cm003 remplacée 2026-11-23 -->

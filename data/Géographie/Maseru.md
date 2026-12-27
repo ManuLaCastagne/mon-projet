@@ -39,7 +39,3 @@ Quelle est la capitale du [[Lesotho]], située sur le fleuve Caledon à la front
 ###### Description
 
 [[Maseru]] est la capitale du [[Lesotho]], un pays enclavé situé en Afrique australe. Fondée en 1869, elle est devenue le centre administratif et économique du pays après que le Lesotho a obtenu son indépendance du [[Royaume-Uni]] en 1966. Nichée le long de la rivière [[Caledon]], Maseru est connue pour ses paysages pittoresques, notamment les montagnes [[Maloti]] qui l'entourent. La ville abrite plusieurs points d'intérêts culturels et historiques, dont le [[Mosu oa Tunya]], un monument qui commémore l'histoire du Lesotho.
-
-###### Archives questions
-
-Quelle est la capitale du [[Lesotho]], un pays enclavé en [[Afrique australe]] depuis son indépendance du [[Royaume-Uni]] en 1966 ? <!-- cm003 remplacée 2026-11-23 -->

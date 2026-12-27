@@ -46,7 +46,3 @@ Il a remporté deux médailles d'or et une de bronze aux [[Jeux olympiques]] d'h
 Un fait étonnant et peu connu à son sujet est qu'il est décédé dans un accident automobile à [[Linas-Montlhéry]] en [[1962]], une triste fin pour un sportif de sa trempe. 
 
 Bien que principalement reconnu pour ses exploits en ski, [[Henri Oreiller]] s'est également illustré dans les compétitions automobiles, ce qui élargit son palmarès au-delà des sports d'hiver.
-
-###### Archives questions
-
-Quel athlète est surnommé l'« [[Aigle de Val d'Isère]] » et a fait sensation à [[Saint-Moritz]] en [[1948]] ? <!-- cm003 archivée 2026-11-23 -->

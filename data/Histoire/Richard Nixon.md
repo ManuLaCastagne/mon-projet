@@ -45,9 +45,3 @@ Il est particulièrement connu pour le scandale du [[Watergate]], qui a conduit 
 Avant de devenir président, [[Nixon]] a également été vice-président sous [[Dwight D. Eisenhower]] de 1953 à 1961.
 
 Un fait étonnant peu connu est que, en 1959, il a participé à un débat télévisé informel avec le dirigeant soviétique [[Nikita Khrouchtchev]], connu sous le nom de "Kitchen Debate", où il a discuté des mérites des systèmes économiques américains et soviétiques dans une cuisine modèle à [[Moscou]].
-
-###### Archives questions
-
-Quel président américain a officiellement inauguré le réseau téléphonique rouge reliant [[Washington D.C.]] et [[Moscou]] en [[1971]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage historique a rencontré le chef [[Elvis Presley]] à la [[Maison-Blanche]] en [[1970]], une réunion immortalisée par une des photos les plus célèbres de l'histoire américaine ? <!-- cm003 remplacée 2026-11-23 -->

@@ -47,9 +47,3 @@ Elle fut mariée trois fois, notamment au duc [[Alphonse d'Este]], et parvint à
 Un fait étonnant sur [[Lucrèce Borgia]] est qu'elle a été nommée gouverneur de [[Spolète]] dès l'âge de 19 ans par son père, le pape [[Alexandre VI]], ce qui illustre l'exceptionnelle confiance qu'il avait en ses capacités politiques. 
 
 De plus, [[Lucrèce]] a été accusée à tort de plusieurs crimes et scandales, ce qui a contribué à entretenir autour d'elle une légende noire qui perdure encore aujourd'hui.
-
-###### Archives questions
-
-Quel personnage de la [[Renaissance italienne]], née en [[1480]], est souvent associé à des intrigues politiques et familiales au sein de la puissante [[famille Borgia]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle femme historique controversée, décédée en [[1519]] à l'âge de 39 ans, fut duchesse consort d'[[Este]] et de [[Ferrare]] par mariage ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

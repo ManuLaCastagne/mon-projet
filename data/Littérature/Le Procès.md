@@ -38,11 +38,3 @@ Quel roman a été adapté au cinéma par [[Cinéma/Orson Welles|Orson Welles]] 
 ###### Description
 
 [[Joseph K.]] est un jour arrêté chez lui sans motif. Il va dans un premier temps chercher à se défendre et à comprendre sa faute. Mais il se heurte aux fonctionnements incohérents du tribunal et de son avocat qui ne font que lui faire perdre son temps. À force d'échecs, il finit par accepter l'absurde, c'est-à-dire, cette culpabilité qui demeure à jamais inconnue, mais pourtant pesante, et finit par se laisser exécuter dans une carrière.
-
-###### Archives questions
-
-Quel ouvrage posthume de [[Franz Kafka]], publié en 1925, raconte l'histoire d'une société dystopique où la justice est inatteignable, et est considéré comme l'une des œuvres majeures de la littérature du XXe siècle? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman a été adapté par [[Cinéma/Orson Welles|Orson Welles]] en 1962 avec [[Anthony Perkins]], [[Romy Schneider]] et [[Jeanne Moreau]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman écrit en 1914 par [[Franz Kafka]], le personnage principal nommé [[Joseph K.]] est arrêté et jugé sans jamais connaître la nature exacte des accusations portées contre lui, illustrant une critique de la bureaucratie? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Il est connu pour son incroyable capacité à couvrir une grande partie du terra
 Autre fait peu connu, il a commencé sa carrière professionnelle relativement tard puisqu'il ne signe son premier contrat pro avec le [[SM Caen]] qu'en 2013, à l'âge de 22 ans. 
 
 En plus de ses exploits en club, Kanté a joué un rôle crucial dans la victoire de l'équipe de [[France]] lors de la [[Coupe du Monde de la FIFA]] 2018.
-
-###### Archives questions
-
-Quel joueur de football a remporté la [[Coupe du Monde FIFA]] en [[2018]] avec l'équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur a été élu meilleur joueur de la finale de la [[Ligue Europa UEFA]] en [[2019]] tout en jouant pour le [[Chelsea Football Club]] ? <!-- cm003 remplacée 2026-11-23 -->

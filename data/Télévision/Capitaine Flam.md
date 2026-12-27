@@ -50,11 +50,3 @@ Le personnage principal, [[Curtis Newton]], alias [[Capitaine Flam]], est un hé
 Un fait étonnant est que contrairement à de nombreuses séries animées de l'époque, [[Capitaine Flam]] ne compte que 52 épisodes, ce qui est relativement peu comparé à d'autres séries populaires comme [[Goldorak]] ou [[Albator]]. 
 
 La série a laissé une empreinte durable en [[France]], à tel point que son générique est souvent considéré comme l'un des plus mémorables des années 1980.
-
-###### Archives questions
-
-Quel héros de dessin animé, adapté des romans de [[Edmond Hamilton]] et diffusé pour la première fois en 1978 au Japon, est connu pour son exploration de l'espace et ses combats interstellaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage emblématique a pour véritable nom [[Curtis Newton]] et est le chef d'une équipe qui protège les planètes de la Ligue Terrestre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série d'animation de 1980 les aventures du personnage principal se déroulent-elles à travers un vaste univers de science-fiction ? <!-- cm003 remplacée 2026-11-23 -->

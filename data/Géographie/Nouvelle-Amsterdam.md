@@ -48,9 +48,3 @@ Cette cité portuaire était le cœur de la [[Nouvelle-Néerlande]], une colonie
 Une anecdote peu connue est que la ville possédait son premier bateau de pompiers en 1731, ce qui en fait l'une des premières villes au monde à disposer d'une protection contre les incendies organisée.  
 
 Après avoir été cédée aux [[Anglais]] en 1664, [[Nouvelle-Amsterdam]] fut renommée [[New York]] en honneur du [[duc d'York]], futur [[roi Jacques II d'Angleterre]].
-
-###### Archives questions
-
-Dans quelle ville, connue aujourd'hui sous le nom de [[New York]], les colons néerlandais ont-ils établi une colonie appelée [[Nouvelle-Amsterdam]] en 1624 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'établissement fondé par les [[Néerlandais]] situé à l'embouchure de l'[[Hudson River]] avant de devenir une des plus grandes villes des [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->

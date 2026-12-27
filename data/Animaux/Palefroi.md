@@ -36,9 +36,3 @@ Au cours du XIIe siècle, le [[Palefroi]] était souvent associé à la classe n
 Fait surprenant : le record de prix payé pour un [[Palefroi]] au XIIIe siècle était équivalent à plusieurs centaines de jours de salaire d'un ouvrier agricole de l'époque, soulignant sa grande valeur symbolique et économique. 
 
 En dépit de sa célébrité historique, le [[Palefroi]] est progressivement tombé en désuétude avec l'avènement des [[Chevaux|chevaux]] plus rapides et plus robustes utilisés dans les batailles et travaux agricoles à partir du XVe siècle.
-
-###### Archives questions
-
-Quelle désignation était couramment utilisée pour les chevaux utilisés par les [[chevaliers]] lors des [[tournois]] et des [[cérémonies]] au [[Moyen Âge]], en complément du destrier pour les charges de bataille ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom donné au cheval qui était particulièrement prisé par les [[chevaliers]] européens pour sa capacité à être monté lors des cérémonies et des occasions spéciales ? <!-- cm003 archivée 2026-11-23 -->

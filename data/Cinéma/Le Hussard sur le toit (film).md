@@ -43,11 +43,3 @@ Avec [[Juliette Binoche]] et [[Olivier Martinez]] dans les rôles principaux, le
 La musique du film, composée par [[Jean-Claude Petit]], contribue à l'intensité dramatique de cette épopée romantique et historique. 
 
 Le long métrage a reçu huit nominations aux César de 1996, notamment dans les catégories Meilleur Film et Meilleure Actrice.
-
-###### Archives questions
-
-Quel film de [[Jean-Paul Rappeneau]] sorti en 1995 et mettant en scène [[Juliette Binoche]] et [[Olivier Martinez]] est basé sur un roman de [[Jean Giono]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film raconte l'histoire de [[Angelo Pardi]], un jeune [[officier]] [[piémontais]], qui aide la [[Marquise Pauline de Théus]] pendant une épidémie de choléra? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film [[français]] un jeune cavalier doit traverser la [[Provence]] ravagée par une épidémie de choléra au XIXe siècle? <!-- cm003 remplacée 2026-11-23 -->

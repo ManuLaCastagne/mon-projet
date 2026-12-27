@@ -49,11 +49,3 @@ Né à [[Bucarest]] le 14 novembre 1931, il a débuté sa carrière en tant que 
 Un fait étonnant sur lui est qu'il a remporté le prestigieux prix [[Jean Vigo]] en 1964 pour son documentaire "Un été américain", un exploit peu commun pour un futur animateur de télévision. 
 
 [[Henry Chapier]] possédait également une dimension polyglotte impressionnante, enrichie par ses origines roumaines, qui l'aidait à mener des entretiens profonds et variés avec des invités du monde entier dans "Le Divan".
-
-###### Archives questions
-
-[[Qui a été à la fois président de la [[Maison de l'Amérique latine]] à Paris et connu pour ses interviews profondes et introspectives sur le petit écran ?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel animateur télé a débuté sa carrière médiatique en tant que journaliste à [[Combat]] et [[Le Quotidien de Paris]] avant de devenir une figure emblématique du talk-show intimiste en France ?]] <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel journaliste et critique de cinéma français a animé l'émission culte de télévision [[Le Divan]] dans laquelle il a interviewé de nombreuses célébrités de 1987 à 1994 ?]] <!-- cm003 remplacée 2026-11-23 -->

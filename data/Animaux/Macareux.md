@@ -38,11 +38,3 @@ Ces oiseaux charismatiques peuvent plonger à des profondeurs impressionnantes, 
 Un fait étonnant à propos des macareux est qu'ils peuvent battre des ailes jusqu'à 400 fois par minute en vol, leur permettant d'atteindre une vitesse de 88 km/h, un record surprenant pour un oiseau de cette taille. 
 
 Selon une étude publiée en 2015, les macareux font partie des rares oiseaux utilisant des outils, ayant été observés léchant des bâtons pour les nettoyer avant de tresser leur nid, ce qui pourrait intéresser les amateurs de quiz et de jeux télévisés sur la faune et l'innovation animale.
-
-###### Archives questions
-
-Quel oiseau emblématique utilise ses ailes pour plonger et nager sous l'eau, notamment observé en [[Islande]] où il est un symbole national ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau est connu pour son bec coloré et spectaculaire et est souvent appelé le "perroquet des mers" par les marins ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, servant d'inspiration majeure pour la mascotte de la célèbre marque de cigarettes créée en [[1902]], a été choisi pour ses couleurs vives et son expression comique ? <!-- cm003 remplacée 2026-11-23 -->

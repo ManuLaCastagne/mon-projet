@@ -46,7 +46,3 @@ Durant sa carrière, elle a remporté 18 titres du Grand Chelem en simple, ce qu
 Fait étonnant, elle détient le record impressionnant de 7 victoires à l'[[US Open]], qu'elle a remporté pour la première fois en 1975, et est reconnue pour avoir atteint la finale de chaque Grand Chelem auquel elle a participé en simple de 1971 à 1983. 
 
 [[Chris Evert]] est également célèbre pour sa série de 125 victoires consécutives sur terre battue, établissant une domination inégalée sur cette surface.
-
-###### Archives questions
-
-Quel joueur de tennis a atteint la finale de l'[[US Open]] pendant 16 années consécutives de [[1971]] à [[1986]] ? <!-- cm003 archivée 2026-11-23 -->

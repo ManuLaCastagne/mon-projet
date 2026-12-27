@@ -48,11 +48,3 @@ Sa capitale, [[Minsk]], est le centre politique et culturel du pays, et elle a �
 Un fait étonnant concernant la Biélorussie est qu'elle abrite le plus grand marais de toute l'Europe, le marais de [[Pripiat]], qui s'étend sur plus de 10 000 kilomètres carrés.
 
 La Biélorussie a déclaré son indépendance de l'[[Union soviétique]] en 1991, mais elle reste l'un des pays les plus russifiés de l'ex-URSS, tant par sa langue que par sa culture.
-
-###### Archives questions
-
-Dans quel pays se trouve le dernier [[dictateur]] d'[[Europe]], [[Alexandre Loukachenko]], élu pour la première fois en 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lequel de ces pays possède une frontière significative avec l'[[Ukraine]] et s'étend vers le nord jusqu'à la frontière avec la [[Russie]] et la [[Lettonie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a accueilli en 1986 le congrès de l'[[Internationale Socialiste des Jeunes]], une réunion importante pour les mouvements socialistes du monde entier ? <!-- cm003 remplacée 2026-11-23 -->

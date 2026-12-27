@@ -43,11 +43,3 @@ Elle raconte les aventures du personnage principal, une jeune fille curieuse et 
 Un fait étonnant à propos de [[Martine]] est qu'elle a été traduite en plus de 35 langues, ce qui en fait une des séries de bandes dessinées belges les plus traduites dans le monde. 
 
 La série s'est poursuivie pendant plus de 50 ans, avec le dernier album publié en 2010, totalisant 60 titres au fil des années.
-
-###### Archives questions
-
-Quel personnage de bande dessinée pour enfants, créé par [[Marcel Marlier]] et [[Gilbert Delahaye]], a vu sa première publication en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage belge célèbre pour ses aventures a été au centre d'une polémique en 2012 avec la proposition de changement de son nom pour mieux refléter la diversité des lecteurs modernes ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle série de livres illustrés destinés à la jeunesse a vendu plus de [[100 millions]] d'exemplaires à travers le monde en près de six décennies ? <!-- cm003 remplacée 2026-11-23 -->

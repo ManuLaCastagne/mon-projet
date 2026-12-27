@@ -48,9 +48,3 @@ Elle est surtout connue pour ses exploits en natation, notamment pour avoir batt
 Un fait étonnant et peu connu est qu'à seulement 15 ans, elle a participé aux [[Jeux Olympiques]] d'été de 1964 à [[Tokyo]], décrochant une médaille d'argent, ce qui montre son incroyable talent et précocité. 
 
 Après sa carrière sportive, [[Christine Caron]] est restée active dans le monde de la natation et a contribué à populariser ce sport en France.
-
-###### Archives questions
-
-Qui est la nageuse française ayant remporté pas moins de 29 titres de [[championne de France]] entre [[1960]] et [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle sportive surnommée "Kiki" a battu le record mondial du 200 mètres dos à seulement 14 ans en [[1962]] ? <!-- cm003 remplacée 2026-11-23 -->

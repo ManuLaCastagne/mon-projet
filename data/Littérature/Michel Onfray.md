@@ -50,11 +50,3 @@ Fondateur de l'[[Université populaire de Caen]] en 2002, il a pour ambition de 
 Fait peu connu, [[Michel Onfray]] est l'auteur du "Traité d'athéologie", publié en 2005, qui s'est imposé comme un best-seller avec plus de 200 000 exemplaires vendus en seulement quelques mois.
 
 En 2015, cet intellectuel iconoclaste a lancé son propre média en ligne, [[Michel Onfray TV]], pour diffuser librement ses conférences et réflexions.
-
-###### Archives questions
-
-En quelle année [[Michel Onfray]] a-t-il fondé l'[[Université populaire de Caen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe français a publié un livre intitulé "[[Traité d'athéologie]]" en 2005 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a écrit une biographie sur [[Albert Camus]] intitulée "[[L'Ordre libertaire]]", publiée en 2012 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

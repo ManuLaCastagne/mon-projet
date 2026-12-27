@@ -44,9 +44,3 @@ Il est surtout connu pour son œuvre majeure, [[Manon Lescaut]], publiée en 173
 Un fait étonnant à propos de l'[[Abbé Prévost]] est qu'il a survécu miraculeusement à une autopsie : on raconte qu'un passant le voyant tomber à terre inanimé au cours d'une promenade dans la forêt de [[Chantilly]] a appelé un médecin pour pratiquer une autopsie sur place, et c'est lorsque le médecin lui a incisé le ventre qu'il s'est relevé en hurlant, révélant qu'il n'était pas mort! 
 
 En plus d'être un auteur prolifique, il a aussi été moine bénédictin, mais il quitta l'abbaye pour fuir la vie cloîtrée, ce qui montre ses multiples facettes et la complexité de son parcours personnel et professionnel.
-
-###### Archives questions
-
-En 1731, à quel écrivain doit-on "Mémoires et aventures d'un homme de qualité", comprenant "L'Histoire du chevalier des Grieux et de Manon Lescaut"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre conteur, mort en 1763, a laissé une marque durable avec son œuvre qui fut condamnée par l'[[Église catholique]], provoquant scandale et fascination à son époque ? <!-- cm003 remplacée 2026-11-23 -->

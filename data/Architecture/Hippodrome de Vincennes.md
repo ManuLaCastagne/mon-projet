@@ -43,11 +43,3 @@ L'[[Hippodrome de Vincennes]], situé à [[Paris]], a été inauguré en 1863, o
 Un fait étonnant est qu'il abrite la plus grande piste de trot en cendrée d'[[Europe]], mesurant environ 1 975 mètres, ce qui constitue un record impressionnant. 
 
 Chaque année, l'hippodrome accueille le célèbre [[Prix d'Amérique]], une course créée en 1920 et souvent considérée comme le championnat du monde de trot attelé.
-
-###### Archives questions
-
-Quel [[hippodrome]] parisien, inauguré en 1863, est spécialisé dans les courses de [[trot attelé]] et a été reconstruit en 1971 après avoir été détruit pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel [[hippodrome]] se trouve la plus grande piste de trot en France, mesurant [[1 975 mètres]], et est connu pour sa fameuse ligne droite d'arrivée longue de [[300 mètres]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel site emblématique accueille chaque année le prestigieux [[Prix d'Amérique]] depuis 1920, considéré comme l'une des courses de trot attelé les plus importantes au monde ? <!-- cm003 remplacée 2026-11-23 -->

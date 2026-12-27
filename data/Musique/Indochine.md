@@ -44,13 +44,3 @@ Le groupe a connu un immense succès dès les années 1980, notamment avec leur 
 Un fait étonnant : Indochine détient le record du plus grand concert jamais donné en France pour un groupe de rock français, avec plus de [[97 000]] spectateurs présents au [[Stade de France]] en juin 2014. 
 
 Bien qu'ils aient traversé des périodes plus difficiles, notamment dans les années 1990, Indochine a su renouveler son public et reste extrêmement populaire, lors de leur 40e anniversaire célébré en 2021.
-
-###### Archives questions
-
-Quel groupe français formé en 1981 a vendu plus de 10 millions d'albums dans le monde et est connu pour ses concerts spectaculaires, notamment au [[Stade de France]] en 2010 et 2014 ? <!-- cm003 archivée 2026-11-23 -->
-
-En 1983, à quel groupe doit-on la chanson "Pavillon rouge", extraite de l'album "Le Péril jaune"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle formation musicale a été la première à remplir [[le Palais Omnisports de Paris-Bercy]] en 1987 avec un concert regroupant plus de 17 000 spectateurs ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a sorti l'album "[[L'Aventurier]]" en 1982, devenant rapidement un succès iconique de la [[New Wave]] française des années 80 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

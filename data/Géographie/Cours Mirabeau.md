@@ -50,11 +50,3 @@ Conçu en 1649, il est bordé de platanes majestueux et de magnifiques hôtels p
 Ce qui est peu connu est que le Cours Mirabeau, long d'environ 440 mètres, était initialement destiné à servir de promenade pour les carrosses de l'aristocratie d'Aix-en-Provence.  
 
 Enfin, une des caractéristiques marquantes de ce cours est la [[fontaine de la Rotonde]], érigée en 1860, qui est l'une des plus grandes fontaines de la ville.
-
-###### Archives questions
-
-Quel lieu emblématique d'[[Aix-en-Provence]] a été un modèle pour l'urbanisme du [[Grand Siècle]] en France et est connu pour sa série de fontaines remarquables? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle artère prestigieuse inaugurée en 1651 peut-on admirer les fontaines du [[roi René]] et de [[Mazarin]] à [[Aix-en-Provence]]? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle le célèbre boulevard d'environ [[440 mètres]] construit au [[XVIIe siècle]] qui est souvent comparé aux [[Champs-Élysées]] dans la ville d'[[Aix-en-Provence]]? <!-- cm003 remplacée 2026-11-23 -->

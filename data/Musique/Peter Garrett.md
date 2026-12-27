@@ -51,11 +51,3 @@ Né en 1953 à [[Sydney]], Garrett a également suivi une carrière politique, d
 Un fait étonnant à son propos est que malgré sa taille impressionnante de 1,93 mètre, il a été capable de parcourir des centaines de kilomètres pour participer à des marathons, ce qui témoigne de son endurance exceptionnelle et inhabituelle pour une rock star de son calibre. 
 
 En 1990, le groupe [[Midnight Oil]] a joué un concert mémorable devant l’emblématique [[Exxon Building]] à New York, pour protester contre la pollution et promouvoir les idées écologiques qui sont chères à Garrett depuis toujours.
-
-###### Archives questions
-
-Quel chanteur du groupe de rock australien [[Midnight Oil]] est devenu célèbre pour ses performances scéniques enflammées et ses positions politiques activistes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien australien a été élu membre de la [[Chambre des représentants australienne]] en 2004 tout en étant toujours associé au groupe [[Midnight Oil]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été ministre de l'Environnement dans le gouvernement [[Kevin Rudd]] après avoir connu le succès avec l'album "Diesel and Dust" sorti en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

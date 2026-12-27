@@ -42,9 +42,3 @@ Elle met en avant le personnage charismatique de [[Gregory "Pappy" Boyington]], 
 Fait étonnant : la série a en partie été tournée sur l'aéroport de [[Indian Dunes]] en Californie, un choix inhabituel, puisque cet aéroport n'était pas spécialisé dans les productions télévisées de ce genre.
 
 Parmi les nombreuses séries de l'époque, "Les Têtes brûlées" s'est démarquée grâce à ses scènes aériennes impressionnantes, utilisant souvent des avions d'époque, ce qui a contribué à sa notoriété à l'international.
-
-###### Archives questions
-
-Quel feuilleton télévisé américain, mettant en vedette [[Robert Conrad]] dans le rôle du Major [[Greg 'Pappy' Boyington]], a été diffusé pour la première fois en France en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série dramatique nécessite l'utilisation de véritables avions de combat [[Corsair Vought F4U]] pour incarner l'escadron aérien des [[Black Sheep]], aussi connu sous le nom français de ? <!-- cm003 remplacée 2026-11-23 -->

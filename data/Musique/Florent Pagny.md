@@ -51,11 +51,3 @@ Né en 1961, il a connu un succès fulgurant avec son tube "N'importe quoi" en 1
 Un fait surprenant que peu de gens savent est que Florent Pagny a également été un acteur prolifique, apparaissant dans le film "Fort Saganne" aux côtés de [[Gérard Depardieu]] en 1984, avant même de percer dans la musique. 
 
 En 2011, il a rejoint l'émission de télévision [[The Voice]], où il a acquis un nouveau public en tant que coach, contribuant à renforcer son statut de mentor dans l'industrie musicale.
-
-###### Archives questions
-
-Quel chanteur français, connu pour sa chanson "Savoir aimer", a sorti un album en 2013 intitulé [[Vieillir avec toi]], qui a été entièrement produit par [[Calogero]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a entamé sa carrière musicale en 1988 avec le tube "N'importe quoi", qui sera en tête des ventes en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel coach de l'émission [[The Voice]] France a commencé sa carrière au cinéma dans le film [[La Balance]] en 1982 avant de devenir un chanteur à succès ? <!-- cm003 remplacée 2026-11-23 -->

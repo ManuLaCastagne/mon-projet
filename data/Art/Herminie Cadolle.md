@@ -49,11 +49,3 @@ En 1889, lors de l'Exposition universelle à Paris, [[Herminie Cadolle]] a prés
 Un fait étonnant est que ce "corset-gorge" a libéré les femmes du carcan rigide des corsets en deux pièces, avec des bretelles pour soutenir la poitrine de manière plus naturelle et confortable, ce qui était inédit pour l'époque. 
 
 [[Herminie Cadolle]] a fondé la maison de couture [[Cadolle]], qui continue à influencer la lingerie contemporaine, et qui a vu plusieurs de ses créations porter par des figures emblématiques telles que [[Coco Chanel]] et [[Marilyn Monroe]].
-
-###### Archives questions
-
-Quel inventeur français du [[XIXe siècle]] a révolutionné la mode féminine en brevetant le premier [[soutien-gorge moderne]] en 1889 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le fondateur de la maison de couture parisienne renommée pour avoir introduit des dessous féminins novateurs, se faisant connaître dès 1887 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle femme d'affaires a contribué à l'évolution des vêtements intimes féminins en créant la célèbre marque de lingerie qui porte son nom depuis 1889 ? <!-- cm003 archivée 2026-11-23 -->

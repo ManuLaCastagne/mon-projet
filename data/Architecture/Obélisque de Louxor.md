@@ -50,7 +50,3 @@ Situé au centre de la [[Place de la Concorde]] à [[Paris]], il a été érigé
 Fait étonnant, cet obélisque, dont le transport depuis l'Égypte a duré près de sept ans, est un des seuls du monde à être orné d'un dispositif mécanique lui permettant d'indiquer l'heure solaire, une fonctionnalité ajoutée en 1998. 
 
 Mesurant 23 mètres de haut et pesant environ 227 tonnes, il est l'un des deux obélisques du temple de [[Louxor]], l'autre étant resté en Égypte.
-
-###### Archives questions
-
-Quel édifice symbolique provenant du temple de [[Louqsor]], en [[Géographie/Égypte]], a été transporté en France et se trouve désormais dans la capitale française ? <!-- cm003 remplacée 2026-11-23 -->

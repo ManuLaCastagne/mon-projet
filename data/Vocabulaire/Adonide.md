@@ -32,11 +32,3 @@ Cette plante est souvent associée à des régions d'[[Europe]] et d'[[Asie]], o
 Dans le domaine de l'horticulture, l'Adonide est particulièrement prisée pour ses fleurs aux teintes vives, allant du jaune éclatant au rouge profond, qui apparaissent au printemps. 
 
 Le mot "Adonide" illustre aussi la manière dont la mythologie et la botanique s'entrelacent, témoignant de l'influence durable de l'Antiquité sur notre culture et notre langage modernes.
-
-###### Archives questions
-
-Quelle fleur est souvent associée à [[Vénus]] et symbolise la beauté éphémère dans la mythologie gréco-romaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la plante mythologique qui serait née des larmes de [[Aphrodite]] pour pleurer la mort d'[[Adonis]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom d'une plante dont le nom évoque à la fois un personnage mythique et une espèce du genre botanique [[Adonis]] ? <!-- cm003 archivée 2026-11-23 -->

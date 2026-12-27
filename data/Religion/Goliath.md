@@ -41,7 +41,3 @@ Bien que la ville de naissance exacte de [[Goliath]] soit incertaine, il est sou
 Un fait étonnant concernant [[Goliath]] est sa taille exceptionnelle, souvent citée à environ 2,97 mètres selon certaines traductions anciennes, bien que ce chiffre ait suscité beaucoup de débats. 
 
 Sa célèbre confrontation avec le jeune berger [[David]], futur roi d'[[Israël]], est considérée comme une métaphore du combat entre le faible et le puissant, un récit qui continue d'inspirer la culture populaire et les références religieuses à travers les siècles.
-
-###### Archives questions
-
-Quel guerrier redoutable est souvent cité comme un exemple de taille et de force dans les discussions théologiques autour de l'année [[1000 av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->

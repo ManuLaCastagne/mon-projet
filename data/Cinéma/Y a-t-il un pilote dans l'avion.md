@@ -45,9 +45,3 @@ Le film, connu sous son titre original [[Airplane!]], se moque des films catastr
 L'intrigue suit [[Ted Striker]], un ancien pilote de chasse traumatisé de la guerre du [[Viêt Nam]], qui doit surmonter sa phobie pour sauver l'équipage et les passagers. 
 
 Le film est célèbre pour ses répliques cultes, notamment celle du personnage [[Dr. Rumack]], joué par [[Leslie Nielsen]], qui affirme sérieusement : "Je suis sérieux... et ne m'appelez pas Shirley."
-
-###### Archives questions
-
-En 1980, dans quelle comédie, de Jim Abrahams, un ancien pilote de chasse prend-il les commandes d'un vol commercial ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage retrouve-t-on des scènes et répliques tirées du film dramatique [[Zero Hour!]] de 1957, pour créer une comédie inoubliable ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

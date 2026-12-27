@@ -52,9 +52,3 @@ Il déménage à [[Paris]] en 1833, où il devient violoncelliste à l'[[Opéra-
 [[Offenbach]] est surtout connu pour son opéra-bouffe « [[Orphée aux Enfers]] », créé en 1858, qui introduit le fameux « Galop infernal », mieux connu sous le nom de cancan.
 
 Fait étonnant : en 1867, il réussit l'exploit d'avoir cinq de ses opéras joués simultanément dans différentes salles de la capitale française, un record pour l'époque.
-
-###### Archives questions
-
-Quel compositeur, né en 1819 à [[Cologne]] et célèbre pour ses œuvres d'opérette, a influencé le développement de la musique légère au [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur est considéré comme l'un des pionniers du [[can-can]] avec son opérette emblématique, [[Orphée aux Enfers]], présentée pour la première fois en 1858 ? <!-- cm003 remplacée 2026-11-23 -->

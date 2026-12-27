@@ -46,11 +46,3 @@ Elle a été réalisée par [[Jean Sagols]], connu pour sa contribution à de no
 Un fait étonnant à propos de la série est qu'elle a été l'une des premières à être tournée en décors réels dans la région de la [[Provence]], ce qui lui confère une authenticité visuelle rare pour l'époque. 
 
 Ce programme a permis à [[Francis Huster]], l'un de ses acteurs principaux, de solidifier sa notoriété à la télévision après une carrière prolifique sur les planches et dans le cinéma.
-
-###### Archives questions
-
-Dans quelle série télévisée diffusée pour la première fois sur [[RFO]] peut-on suivre les aventures de personnages interprétés par [[Jean-Michel Martial]] et [[Antoine Tomé]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série diffusée en [[1988]] met en scène l’histoire de la famille Bourbonnais dans les [[Antilles françaises]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel feuilleton télévisé a été réalisé par [[Jean Sagols]] et coécrit avec [[Jean-Luc Azoulay]], créateurs renommés des années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,9 +49,3 @@ Il a débuté en Formule 1 en 1974 et a remporté son premier Grand Prix en 1977
 Un fait étonnant et peu connu est qu'en 1981, lors du Grand Prix du Canada, [[Jacques Laffite]] a été impliqué dans la course la plus courte en termes de distance parcourue dans l'histoire de la Formule 1, interrompue après seulement 15 tours. 
 
 Il a également participé 176 fois à des Grands Prix, atteignant 6 victoires et 32 podiums avant de mettre un terme à sa carrière de pilote en 1986 suite à un grave accident.
-
-###### Archives questions
-
-Dans quelle équipe de [[Formule 1]] [[Jacques Laffite]] a-t-il commencé sa carrière en [[1974]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel coureur automobile est devenu commentateur pour la télévision française après sa carrière de pilote, ayant notamment commenté la [[Formule 1]] pour [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
