@@ -25,8 +25,7 @@ culture_g_score: 47
 culture_g_justification: "Film français contemporain connu pour son voyage temporel nostalgique, mais encore peu fréquent et d'importance générale modérée."
 revue_claude: 2026-11-24
 ---
-![Image de La Belle époque]()
-
+![[Pasted image 20261227165921.png]]
 ###### Questions
 
 Quel film de [[Nicolas Bedos]] (2019) montre [[Daniel Auteuil]] revivre, grâce à une reconstitution, la semaine de 1974 où il a rencontré sa femme ?

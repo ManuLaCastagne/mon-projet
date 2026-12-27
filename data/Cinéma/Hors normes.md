@@ -28,16 +28,13 @@ identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français contemporain identifiable par son thème de l’autisme, mais encore peu récurrent dans les quiz."
 ---
-![Image de Hors normes](https://upload.wikimedia.org/wikipedia/commons/7/7b/Hors_normes_-_logo.png)
-
+![[Pasted image 20261227165705.png]]
 ###### Questions
 
-Dans quel film de 2019, réalisé par [[Éric Toledano]] et [[Olivier Nakache]], les personnages principaux dirigent une association pour les enfants autistes ?
-
-Quel long métrage, sorti en 2019, aborde un thème poignant sur l'intégration sociale dans la communauté et a été salué pour sa sensibilité et son authenticité ?
-
-Dans quel film, inspiré d'une histoire vraie, les réalisateurs affiliés à des succès comme [[Intouchables]] dépeignent une aventure humaine autour de l'autisme ?
+Dans quel film de 2019, réalisé par [[Éric Toledano]] et [[Olivier Nakache]], Bruno et Malik dirigent une association pour les enfants autistes ?
 
 ###### Description
 
-Le film [[Avatar]], réalisé par [[James Cameron]] et sorti en 2009, a révolutionné l'industrie cinématographique par son utilisation pionnière de la technologie 3D et de la capture de mouvement. Ce blockbuster, qui se déroule sur la planète fictive de [[Pandora]], a été le premier à dépasser la barre des 2,7 milliards de dollars de recettes mondiales, un record qu'il a tenu jusqu'à ce que [[Avengers: Endgame]] le dépasse en 2019. L'un des faits marquants de sa production est l'élaboration d'une langue fictive, le [[na'vi]], spécialement conçue par le linguiste [[Paul Frommer]] pour les habitants indigènes de Pandora. Non seulement le film a remporté trois Oscars, mais il a également ouvert la voie à de nouvelles perspectives pour les suites prévues, dont la première est sortie en 2022.
+Hors normes est une comédie dramatique française réalisée par Éric Toledano et Olivier Nakache, sortie en salle en octobre 2019 (113 minutes), avec [[Vincent Cassel]] et [[Reda Kateb]]. 
+
+Inspiré d'une histoire vraie, le film suit Bruno et Malik, responsables de deux associations qui accompagnent des jeunes autistes « hyper complexes » tout en formant des éducateurs issus de quartiers difficiles, sous la pression des inspections.

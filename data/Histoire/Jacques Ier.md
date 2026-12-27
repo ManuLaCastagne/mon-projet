@@ -44,7 +44,7 @@ Enfin, c'est sous son règne que la célèbre version de la Bible, la [[King Jam
 
 ###### Archives questions
 
-Quel roi d'[[Angleterre]] a été surnommé [[Jacques Ier]] en 1603, succédant à [[Elisabeth Ire]] et unifiant les couronnes anglaise et écossaise sous la bannière des [[Stuart]] ? <!-- cm003 remplacée 2026-11-23 -->
+Quel roi d'[[Angleterre]] a été surnommé [[Jacques Ier]] en 1603, succédant à [[Elisabeth Ire]] et unifiant les couronnes anglaise et écossaise sous la bannière des [[Stuart (dynastie)]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel roi de [[Monaco]] autoproclamé en 1915 sur une île déserte de l'océan Pacifique en [[1916]], connu pour sa fantaisie, s'appelait [[Jacques Ier]] ? <!-- cm003 remplacée 2026-11-23 -->
 

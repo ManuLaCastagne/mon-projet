@@ -27,8 +27,10 @@ revue_claude: 2026-12-27
 
 Quel film réalisé par [[Yorgos Lanthimos]] en 2018 explore les rivalités politiques et personnelles dans la cour de la reine Anne au début du XVIIIe siècle ?
 
-En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine [[Anne d'Angleterre]] à la cour britannique au XVIIIe siècle ?
+En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine [[Anne Stuart]] à la cour britannique au XVIIIe siècle ?
 
 ###### Description
 
-[[La Favorite]] est un film réalisé par [[Yórgos Lánthimos]], sorti en 2018. Situé au début du XVIIIe siècle, ce long-métrage plonge le spectateur dans la cour de la reine [[Anne d'Angleterre]], incarnée par [[Olivia Colman]]. Ce film acclamé a remporté de nombreuses récompenses, dont le [[BAFTA]] du meilleur film britannique en 2019. [[Olivia Colman]] a également reçu l'[[Oscar de la meilleure actrice]] pour sa performance dans ce film.
+[[La Favorite]] est un film réalisé par [[Yórgos Lánthimos]], sorti en 2018. Situé au début du XVIIIe siècle, ce long-métrage plonge le spectateur dans la cour de la reine [[Anne Stuart]], incarnée par [[Olivia Colman]]. 
+
+Ce film acclamé a remporté de nombreuses récompenses, dont le [[BAFTA]] du meilleur film britannique en 2019. [[Olivia Colman]] a également reçu l'[[Oscar de la meilleure actrice]] pour sa performance dans ce film.

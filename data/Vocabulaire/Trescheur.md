@@ -29,7 +29,7 @@ Quelle pièce héraldique, quand elle est doublée, se nommait autrefois essonie
 
 ###### Description
 
-Le mot "Trescheur" est un terme héraldique utilisé pour désigner une décoration en forme de bordure ornée, généralement vue dans l'écu d'armoiries. Bien qu'il soit principalement associé à l'Écosse, le trescheur apparaît également dans les blasons de la famille royale écossaise, comme les [[Stuart]], dont certains membres portaient un double trescheur fleuré contre-fleuré pour symboliser la défense du royaume. 
+Le mot "Trescheur" est un terme héraldique utilisé pour désigner une décoration en forme de bordure ornée, généralement vue dans l'écu d'armoiries. Bien qu'il soit principalement associé à l'Écosse, le trescheur apparaît également dans les blasons de la famille royale écossaise, comme les [[Stuart (dynastie)]], dont certains membres portaient un double trescheur fleuré contre-fleuré pour symboliser la défense du royaume. 
 
 Une anecdote intéressante est que l'utilisation du trescheur dans l'héraldique écossaise a été influencée par l'union des couronnes sous le règne de [[Jacques VI d'Écosse]], qui devint aussi [[Jacques Ier d'Angleterre]], enrichissant ainsi la tradition héraldique de nouvelles combinaisons et motifs. 
 
