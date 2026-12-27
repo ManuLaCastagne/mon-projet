@@ -1,35 +1,33 @@
 ---
 tags:
   - Cinéma
-  - Tonnerre_sous_les_tropiques
-  - Cinéma
   - États-Unis
   - Années_2000
 date:
   - 2008/08/15
 debut: 2008
-fin: 
-indice_1 : 
+fin:
+indice_1:
   - film comique américain de 2008
-indice_2 : 
+indice_2:
   - Ben Stiller
-indice_3 : 
+indice_3:
   - tournage d'un film de guerre
-indice_4 : 
+indice_4:
   - faux documentaire
-indice_5 : 
+indice_5:
   - Robert Downey Jr. en acteur method
-indice_6 : 
+indice_6:
   - Jack Black
 questions:
- - En 2008, dans quel film réalisé par lui les comédiens sont-ils confrontés à des trafiquants de drogue en pleine jungle ?
+  - En 2008, dans quel film réalisé par lui les comédiens sont-ils confrontés à des trafiquants de drogue en pleine jungle ?
 realisateur:
   - "[[Ben Stiller]]"
 pays:
-  - "États-Unis"
+  - États-Unis
 identite: a_verifier
 culture_g_score: 64
-culture_g_justification: "Comédie populaire liée à Ben Stiller, Robert Downey Jr., Tom Cruise et à la satire d'Hollywood, mais pas incontournable."
+culture_g_justification: Comédie populaire liée à Ben Stiller, Robert Downey Jr., Tom Cruise et à la satire d'Hollywood, mais pas incontournable.
 revue_claude: 2026-12-16
 ---
 ![Image de Tonnerre sous les tropiques](https://upload.wikimedia.org/wikipedia/commons/6/64/BenStillerTropicThunderPendleton.jpg)
