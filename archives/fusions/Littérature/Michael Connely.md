@@ -45,9 +45,3 @@ Né le 21 juillet 1956 à [[Philadelphie]], Connelly a été journaliste crimine
 Un fait étonnant à son sujet est qu'il est un grand fan de [[Raymond Chandler]] et qu'il a même inclus des hommages à cet auteur dans plusieurs de ses œuvres, un trait que seuls les lecteurs assidus auront remarqué, ajoutant ainsi une couche de complexité souvent méconnue de ses livres.  
 
 En 2003, un fait marquant de sa carrière est qu'il devient président de l'[[Association des écrivains de mystère d'Amérique]], une reconnaissance prestigieuse dans le monde littéraire qui atteste de son influence considérable sur le genre du roman policier.
-
-###### Archives questions
-
-Quel auteur célèbre, connu pour sa série de romans policiers mettant en scène l'inspecteur [[Harry Bosch]], a commencé sa carrière comme journaliste dans les années 1970 avant de se consacrer pleinement à l'écriture à partir de 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a remporté le prix [[Anthony Award]] du meilleur premier roman en 1993 pour son livre [[The Black Echo]] ? <!-- cm003 remplacée 2026-11-23 -->

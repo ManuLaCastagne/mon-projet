@@ -45,7 +45,3 @@ Ce qui le distingue de nombreux auteurs est qu'il a commencé à écrire de mani
 Fait étonnant, [[Selby]] n'avait aucune formation littéraire formelle, et pourtant, son style novateur et brut a marqué le monde littéraire, au point que son roman [[Requiem for a Dream]], publié en 1978, a été adapté en un film acclamé en 2000 par le réalisateur [[Darren Aronofsky]].
 
 En dépit de sa reconnaissance littéraire, [[Selby]] a lutté contre l'addiction aux drogues pendant une grande partie de sa vie, une expérience qui a profondément influencé les thèmes poignants et réalistes de ses écrits.
-
-###### Archives questions
-
-Quel auteur a dû faire face à un procès pour obscénité après la publication de son livre [[Last Exit to Brooklyn]] en 1964 ? <!-- cm003 remplacée 2026-11-23 -->

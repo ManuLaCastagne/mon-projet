@@ -34,9 +34,3 @@ Certaines espèces de [[lézards]], tels que le [[Basiliscus plumifrons]] ou lé
 Chez les gallinacés, la taille et la couleur de la crête sont souvent des indicateurs de santé et de vitalité, influençant la sélection par les femelles, un comportement décrit par [[Charles Darwin]] dans sa théorie sur la sélection sexuelle dès 1871.  
 
 Fait étonnant, la crête du [[Poule Hollandaise huppée]], une race ancienne datant du XVIIe siècle, est si volumineuse qu'elle peut parfois obstruer la vue de l'animal, nécessitant une coupe régulière par les éleveurs.
-
-###### Archives questions
-
-Quel animal endémique de l'île de [[Crète]], connu pour sa grande taille, est parfois appelé le mouflon de [[Crète]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Sur quelle île la célèbre araignée-crabe, découverte pour la première fois en 2006, est-elle spécifiquement étudiée par les scientifiques pour sa capacité à s'adapter à un habitat rocheux ? <!-- cm003 archivée 2026-11-23 -->
