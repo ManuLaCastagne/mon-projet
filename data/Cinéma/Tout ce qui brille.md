@@ -29,8 +29,7 @@ culture_g_score: 56
 culture_g_justification: "Comédie française populaire liée à Leïla Bekhti et au César, mais d'importance culturelle modérée."
 revue_claude: 2026-12-16
 ---
-![Image de Tout ce qui brille](https://upload.wikimedia.org/wikipedia/commons/4/47/Tout_ce_qui_brille-3.JPG)
-
+![[Pasted image 20261227161914.png]]
 ###### Questions
 
 Quel film de [[Géraldine Nakache]] et [[Hervé Mimran]] (2010) suit deux amies de [[Puteaux]], lassées de vivre « à dix minutes de tout » ?

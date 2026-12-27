@@ -33,15 +33,20 @@ culture_g_score: 20
 culture_g_justification: "Comédie française parodique peu connue, dont les possibilités de questions restent très limitées."
 revue_claude: 2026-12-27
 ---
-![Image de Les Aventures de Philibert, capitaine puceau]()
-
+![[Pasted image 20261227161955.png]]
 ###### Questions
 
 Quel film de Sylvain Fusée, sorti en 2011, parodie les films de cape et d'épée des années 1950-1960 ?
 
 ###### Description
 
-[[Les Aventures de Philibert, capitaine puceau]] est une comédie française réalisée par [[Sylvain Fusée]], sortie en 2011. Le film met en scène [[Jérémie Renier]] dans le rôle principal de [[Philibert]], un jeune noble du XVIe siècle qui s'embarque dans une quête pleine de péripéties pour venger la mort de son père. Le scénario, empreint d'humour et de pastiche, a été écrit par [[Jean-François Halin]], célèbre pour ses travaux sur les films [[OSS 117]]. Notons que l'œuvre se distingue également par la présence remarquée de [[Manu Payet]], [[Alexandre Astier]] et [[Élodie Navarre]] dans des rôles secondaires.
+[[Les Aventures de Philibert, capitaine puceau]] est une comédie française réalisée par [[Sylvain Fusée]], sortie en 2011. 
+
+Le film met en scène [[Jérémie Renier]] dans le rôle principal de [[Philibert]], un jeune noble du XVIe siècle qui s'embarque dans une quête pleine de péripéties pour venger la mort de son père. 
+
+Le scénario, empreint d'humour et de pastiche, a été écrit par [[Jean-François Halin]], célèbre pour ses travaux sur les films [[OSS 117]]. 
+
+Notons que l'œuvre se distingue également par la présence remarquée de [[Manu Payet]], [[Alexandre Astier]] et [[Élodie Navarre]] dans des rôles secondaires.
 
 ###### Archives questions
 

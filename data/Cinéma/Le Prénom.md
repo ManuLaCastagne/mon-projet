@@ -29,8 +29,7 @@ culture_g_score: 73
 culture_g_justification: "Comédie française très connue, associée à une pièce, à plusieurs acteurs et à un César, ce qui la rend souvent exploitable en quiz."
 revue_claude: 2026-12-03
 ---
-![Image de Le Prénom](https://upload.wikimedia.org/wikipedia/commons/0/05/Le_Pr%C3%A9nom_-_sc%C3%A9nario_-_btv1b53007692h_%285_of_9%29.jpg)
-
+![[Pasted image 20261227162443.png]]
 ###### Questions
 
 Dans quel film de [[Mathieu Delaporte]] et [[Alexandre de La Patellière]], sorti en 2012, une réunion de famille tourne-t-elle au règlement de comptes à cause du choix d'un prénom ?

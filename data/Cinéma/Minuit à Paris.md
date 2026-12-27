@@ -31,15 +31,12 @@ culture_g_score: 64
 culture_g_justification: "Film connu de Woody Allen, rentable pour ses références littéraires et historiques parisiennes, mais généralement limité à quelques angles."
 revue_claude: 2026-12-03
 ---
-![Image de Minuit à Paris](https://upload.wikimedia.org/wikipedia/commons/d/db/Leblanc_-_De_minuit_%C3%A0_sept_heures%2C_paru_dans_Le_Journal%2C_1931.djvu)
-
+![[Pasted image 20261227162032.png]]
 ###### Questions
 
 Quel film réalisé par [[Woody Allen]] en 2011 met en scène un scénariste américain voyageant dans le passé pour rencontrer des personnalités célèbres de l'époque des années folles à Paris ?
 
 Dans quel film voit-on le personnage interprété par [[Owen Wilson]] marcher dans les rues de Paris et être magiquement transporté dans les années 1920 à minuit ?
-
-Quel film a reçu en 2012 l'Oscar du meilleur scénario original ?
 
 ###### Description
 

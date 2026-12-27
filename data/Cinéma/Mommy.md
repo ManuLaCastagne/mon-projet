@@ -28,8 +28,7 @@ identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film important dans la carrière de Xavier Dolan et associé à Cannes et à son format carré, mais encore relativement spécialisé."
 ---
-![Image de Mommy](https://upload.wikimedia.org/wikipedia/commons/4/4d/Soccer_Mommy_Logo.jpg)
-
+![[Pasted image 20261227162854.png]]
 ###### Questions
 
 Quel film réalisé par [[Xavier Dolan]] a remporté le Prix du Jury au [[Festival de Cannes]] en 2014 ?

@@ -22,8 +22,7 @@ culture_g_score: 73
 culture_g_justification: "La franchise John Wick et Keanu Reeves sont des références contemporaines fréquentes, mais les angles restent principalement liés au cinéma d'action."
 revue_claude: 2026-12-15
 ---
-![Image de John Wick](https://upload.wikimedia.org/wikipedia/commons/4/4c/John_Wick_-_Lucca_2017.jpg)
-
+![[Pasted image 20261227162811.png]]
 ###### Questions
 
 Dans quel film de [[2014]] un ancien tueur à gages incarné par [[Keanu Reeves]] revient dans le monde du crime après le meurtre de son chien ?  
