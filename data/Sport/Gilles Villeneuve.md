@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pilote mythique de Ferrari, connu pour sa rivalité avec Pironi, ses performances spectaculaires et sa mort tragique, mais moins fréquent que les champions titrés."
+revue_claude: 2026-12-27
 ---
 ![Image de Gilles Villeneuve](https://upload.wikimedia.org/wikipedia/commons/1/14/Jacques_Villeneuve_Sr_070615.jpg)
 

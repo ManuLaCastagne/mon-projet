@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Championne de tennis contemporaine associée à Serena Williams, aux tournois du Grand Chelem et à des enjeux médiatiques et sociaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Naomi Osaka](https://upload.wikimedia.org/wikipedia/commons/f/f2/Naomi_Osaka_2017_Wimbledon.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Championne de tennis contemporaine associée à Serena
 
 Quelle joueuse de tennis a battu [[Serena Williams]] lors de la finale controversée de l'[[US Open]] en [[2018]] ?
 
-Qui a remporté son premier titre du [[Grand Chelem]] à l'[[Open d'Australie]] en [[2019]] ?
+Quelle joueuse japonaise remporte l'[[Open d'Australie]] en 2019, quelques mois après l'[[US Open]] 2018 ?
 
-Quelle athlète est devenue la première joueuse de tennis à allumer le flambeau olympique lors des [[Jeux Olympiques de Tokyo]] en [[2021]] ?
+Quelle joueuse de tennis, dernière relayeuse de la flamme, allume la vasque olympique lors de la cérémonie d'ouverture des Jeux de Tokyo en 2021 ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ En 2018, elle a remporté son premier titre du Grand Chelem à l’[[US Open]], 
 Un fait étonnant à propos de [[Naomi Osaka]] est qu'elle a été la joueuse la mieux payée au monde en 2020, selon le magazine Forbes, dépassant même [[Serena Williams]] en termes de revenus grâce à ses activités sur et en dehors des courts. 
 
 En plus d'être une athlète accomplie, [[Naomi Osaka]] est également engagée dans des initiatives sociales, particulièrement en faveur de la justice sociale, et elle a souvent utilisé sa plateforme pour sensibiliser le public à diverses causes.
+
+###### Archives questions
+
+Qui a remporté son premier titre du [[Grand Chelem]] à l'[[Open d'Australie]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quelle athlète est devenue la première joueuse de tennis à allumer le flambeau olympique lors des [[Jeux Olympiques de Tokyo]] en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

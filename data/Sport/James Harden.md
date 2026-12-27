@@ -25,7 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Star contemporaine de la NBA, Harden revient par ses récompenses, ses équipes, ses records et ses transferts."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-27
 ---
 ![Image de James Harden](https://upload.wikimedia.org/wikipedia/commons/a/a8/James_Harden_pregame.jpg)
 

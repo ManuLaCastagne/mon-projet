@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Légende du saut à la perche féminin et détentrice de records, souvent associée aux Jeux olympiques et à l’athlétisme."
+revue_claude: 2026-12-27
 ---
 ![Image de Yelena Isinbayeva](https://upload.wikimedia.org/wikipedia/commons/5/51/Yelena_Isinbayeva_Doha_2010.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Légende du saut à la perche féminin et détentrice 
 
 Quelle athlète russe a remporté la médaille d'or en saut à la perche féminin lors des [[Jeux olympiques]] d'[[Athènes]] en [[2004]] et de [[Pékin]] en [[2008]] ?
 
-Quel record féminin de saut à la perche a été franchi pour la première fois à une hauteur de 5,06 mètres en [[2009]] à [[Zurich]] par une athlète célèbre ?
+Quelle perchiste porte le record du monde à 5,06 m, à [[Zurich]] en 2009 ?
 
-Qui est la [[première femme]] à avoir franchi la barre des 5 mètres en saut à la perche lors d'une compétition d'[[athlétisme]] interne en [[2005]] ?
+Quelle perchiste russe est, en 2005, la [[première femme]] à franchir 5 mètres ?
 
 ###### Description
 
@@ -47,3 +48,9 @@ Elle détient le record du monde en plein air avec un saut de 5,06 mètres, éta
 Un fait étonnant est qu'en 2004, elle est devenue la [[première femme]] à franchir la barre des 5 mètres en compétition, ce qui a révolutionné le sport. 
 
 [[Yelena Isinbayeva]] a décroché deux médailles d'or olympiques, à [[Athènes]] en 2004 et à [[Pékin]] en 2008, consolidant ainsi son statut de grande championne des temps modernes.
+
+###### Archives questions
+
+Qui est la [[première femme]] à avoir franchi la barre des 5 mètres en saut à la perche lors d'une compétition d'[[athlétisme]] interne en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel record féminin de saut à la perche a été franchi pour la première fois à une hauteur de 5,06 mètres en [[2009]] à [[Zurich]] par une athlète célèbre ? <!-- cm003 remplacée 2026-11-23 -->

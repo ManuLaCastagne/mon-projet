@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Ancien numéro un mondial et double vainqueur de Wimbledon, classique des quiz de tennis mais moins présent que les très grandes légendes."
+revue_claude: 2026-12-27
 ---
 ![Image de Stefan Edberg](https://upload.wikimedia.org/wikipedia/commons/c/cd/Stefan_Edberg_2012-04-25_001.jpg)
 

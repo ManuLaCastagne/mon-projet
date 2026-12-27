@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 65
 culture_g_justification: "Star mondiale du basket, meilleur marqueur de l'histoire de la NBA ; réponse fréquente des quiz de sport."
 creation: cm033
-revue_claude: 2026-12-14
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
