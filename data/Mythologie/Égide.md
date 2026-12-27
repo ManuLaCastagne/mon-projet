@@ -20,6 +20,7 @@ questions:
  - Qui l'orne de la tête de Méduse, je suis soit une cuirasse, soit un bouclier rond bordé de serpents. Dans le langage courant, mon nom est synonyme de protection et de soutien. Peau de la chèvre Amalthée qui allaita Zeus...
 culture_g_score: 60
 culture_g_justification: "L'Égide est un symbole mythologique identifiable, associé à Zeus, Athéna et Méduse, et son sens figuré apporte un prolongement utile."
+revue_claude: 2026-12-27
 ---
 ![Image de Égide](https://upload.wikimedia.org/wikipedia/commons/f/f1/Jacques_%C3%89gide_Duhan_de_Jandun.jpg)
 
@@ -28,8 +29,6 @@ culture_g_justification: "L'Égide est un symbole mythologique identifiable, ass
 Quel objet mythologique brandi par [[Athéna]], décrit comme un bouclier protecteur, est également lié à [[Zeus]] ?
 
 Quel est le nom de la cuirasse mythologique à la fois un symbole de terreur et de protection dans la [[mythologie grecque]], notamment portée durant la [[Titanomachie]] ?
-
-Quel artefact légendaire, souvent représenté avec la tête de [[Méduse]], est utilisé par [[Héraclès]] au cours de ses douze travaux ?
 
 ###### Description
 
@@ -40,3 +39,7 @@ Fait de peau de chèvre, le terme "égide" provient du grec ancien "aigis" et se
 Un fait étonnant est que l'[[Égide]] de [[Zeus]] était réputée pour ses pouvoirs météorologiques, capable de déclencher de puissantes tempêtes, une caractéristique qui pourrait inspirer une question de quiz sur les objets mythologiques ayant des pouvoirs naturels. 
 
 Enfin, en 1958, le premier satellite artificiel américain, [[Explorer 1]], embarque un instrument nommé "Aegis" pour sa mission, illustrant comment la référence à l'égide a transcendé les époques et s'est ancrée dans des avancées scientifiques importantes.
+
+###### Archives questions
+
+Quel artefact légendaire, souvent représenté avec la tête de [[Méduse]], est utilisé par [[Héraclès]] au cours de ses douze travaux ? <!-- cm003 archivée 2026-11-23 -->
