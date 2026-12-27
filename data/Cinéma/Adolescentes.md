@@ -26,14 +26,13 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Documentaire récompensé aux César, mais son sujet reste limité au cinéma français contemporain."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20260804075735.png]]
 ###### Questions
 
 Quel film documentaire réalisé par [[Sébastien Lifshitz]], sorti en 2020, suit le parcours de deux lycéennes de [[Brive-la-Gaillarde]] sur une durée de cinq ans ?
 
-Quel film documentaire de Sébastien Lifshizt qui suit la vie de 2 jeunes Corréziennes, Emma et Anaïs, a obtenu 3 César en 2021 ?
+Quel documentaire suivant les Corréziennes Emma et Anaïs remporte trois César en 2021, dont celui du meilleur film documentaire ?
 
 ###### Description
-
-

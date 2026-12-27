@@ -24,6 +24,7 @@ questions:
  - En 1963, dans quel film de Jean-Pierre Mocky Bourvil pille-t-il les troncs des églises?
 culture_g_score: 48
 culture_g_justification: "Comédie française appréciée et portée par Bourvil, mais son titre et ses références restent relativement secondaires dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Drôle de paroissien](https://upload.wikimedia.org/wikipedia/commons/d/d7/Heaven_Sent_Gaming.png)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Comédie française appréciée et portée par Bourvil
 
 Dans quel film réalisé par [[Jean-Pierre Mocky]] en 1963, [[Bourvil]] incarne-t-il un homme qui vole de l'argent dans les troncs d'église ? <!-- score: 4 -->
 
-Quel long-métrage sorti en 1963 raconte l'histoire de [[Georges Lachaunaye]], se lançant dans un pillage peu orthodoxe dans les églises de Paris ?
+Dans quelle comédie de 1963 [[Georges Lachaunaye]], aristocrate bigot pour qui travailler est inimaginable, se fait-il nourrir par l'Église ?
 
-Dans quel film de 1963, un personnage joué par [[Bourvil]] se lance-t-il dans une série de vols d'argent destinés à être donnés à des œuvres de charité ?
+Dans quel film de 1963 [[Francis Blanche]] joue-t-il l'inspecteur Cucherat, rôle d'abord pressenti pour [[Louis de Funès]] ?
 
 ###### Description
 

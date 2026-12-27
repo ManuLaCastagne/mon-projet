@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Film récent largement primé, souvent cité pour la performance de J. K. Simmons et les débuts de Damien Chazelle."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

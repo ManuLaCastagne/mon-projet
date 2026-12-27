@@ -40,7 +40,7 @@ Quel cinéaste réalise « Gadjo Dilo » (1997), avec [[Romain Duris]] ?
 
 Quel réalisateur reçoit le prix de la mise en scène au [[Festival de Cannes]] 2004 pour « Exils » ?
 
-Quel cinéaste de la culture tzigane, né à [[Alger]] en 1948, meurt le 2 septembre 2026 à [[Arles]], à 77 ans ? <!-- cm063 actualité 2026-12-23 -->
+Quel cinéaste de la culture tzigane, réalisateur de « Latcho Drom », meurt le 2 septembre 2026 à [[Arles]], à 77 ans ?
 
 ###### Description
 

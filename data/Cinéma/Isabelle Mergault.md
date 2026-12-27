@@ -8,17 +8,17 @@ date:
 debut: 1958
 fin: 2026
 indice_1:
-  - "Je vous trouve très beau"
-indice_2:
-  - "César du meilleur premier film"
-indice_3:
-  - "Les Grosses Têtes"
-indice_4:
-  - "Enfin veuve"
-indice_5:
   - "née à Paris en 1958"
-indice_6:
+indice_2:
+  - "Enfin veuve"
+indice_3:
+  - "César du meilleur premier film"
+indice_4:
   - "Michel Blanc en agriculteur veuf"
+indice_5:
+  - "Les Grosses Têtes"
+indice_6:
+  - "Je vous trouve très beau"
 nationalite:
   - "France"
 metier:

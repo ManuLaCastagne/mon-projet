@@ -8,17 +8,17 @@ date:
 debut: 1930
 fin: 2021
 indice_1:
-  - cascadeur
+  - réalisateur
 indice_2:
-  - James Bond
-indice_3:
   - films d'action
+indice_3:
+  - voiture
 indice_4:
   - course-poursuite
 indice_5:
-  - voiture
+  - James Bond
 indice_6:
-  - réalisateur
+  - cascadeur
 questions:
   - Quel ancien champion de France de motocross, né en 1930, a collaboré en 50 ans de carrière aux cascades de quelque 1400 films?
 nationalite:
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Cascadeur français de référence dans le cinéma populaire, mais sujet professionnel assez spécialisé et peu souvent demandé directement."
+revue_claude: 2026-12-27
 ---
 ![Image de Rémy Julienne](https://upload.wikimedia.org/wikipedia/commons/1/1b/R%C3%A9my_Julienne_2014.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Cascadeur français de référence dans le cinéma pop
 
 Quel cascadeur français, né en 1930, a orchestré les spectaculaires poursuites automobiles des films [[James Bond]] dans les années 1980 ?
 
-Quel spécialiste des effets spéciaux mécaniques a travaillé sur le film [[La Grande Vadrouille]] en 1966 ? <!-- score: 4 -->
+Quel cascadeur, recruté par [[Gil Delamare]], joue dans « [[La Grande Vadrouille]] » (1966) le motard qui reçoit une citrouille ?
 
-Quel talentueux concepteur de cascades, ayant débuté sa carrière en 1964 par un film avec [[Jean Marais]], est reconnu pour son ingéniosité ?
+Quel cascadeur débute au cinéma en 1964 en doublant [[Jean Marais]] dans « [[Fantomas (film, 1964)|Fantomas]] » d'[[André Hunebelle]] ?
 
 ###### Description
 

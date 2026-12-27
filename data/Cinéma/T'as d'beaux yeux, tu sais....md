@@ -12,6 +12,7 @@ questions:
  - Phrase prononcée par J.Gabin dans "Le Quai des brumes" et à laquelle M.Morgan répond en disant  "Embrassez-moi", je suis…
 culture_g_score: 49
 culture_g_justification: "Réplique emblématique du Quai des brumes, assez connue en culture cinématographique française mais correspondant essentiellement à une seule question."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
