@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 [[Le Titien]] : Si les images ont un fond sombre et que tout le monde est torturé sur le visage.
 [[Pablo Picasso]] : Si tu vois une douzaine d'yeux et de nez mais avec une seule personne.
 [[Rembrandt]] : Si tous les personnages sont des SDF allumés à la bougie.

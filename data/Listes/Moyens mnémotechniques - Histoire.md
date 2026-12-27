@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 Charles de Gaulle
 Le général de Gaulle est né et a grandi à Lille (la ville aux deux beffrois) et a été enterré à Colombey-les-deux-Églises, ville où son mémorial est situé au pied de l'imposante croix de Lorraine à deux branches.
 
