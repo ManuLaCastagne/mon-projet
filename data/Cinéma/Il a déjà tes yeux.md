@@ -28,8 +28,7 @@ identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie française à thème social identifiable, mais sa notoriété et sa fréquence dans les quiz restent faibles."
 ---
-![Image de Il a déjà tes yeux](https://upload.wikimedia.org/wikipedia/commons/0/01/Il_a_d%C3%A9j%C3%A0_tes_yeux.png)
-
+![[Pasted image 20261227163534.png]]
 ###### Questions
 
 Dans quel film de [[Lucien Jean-Baptiste]], sorti en 2016, un couple noir adopte un bébé blanc? <!-- score: 4 -->

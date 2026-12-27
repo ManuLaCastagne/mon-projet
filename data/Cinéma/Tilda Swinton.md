@@ -51,7 +51,7 @@ Quelle actrice incarne un personnage qui traverse quatre siècles en changeant d
 
 ###### Archives questions
 
-Dans quel domaine brille [[Tilda Swinton]], reconnue pour sa performance unique et son style avant-gardiste, en particulier dans des films comme [[Doctor Strange]] sorti en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
+Dans quel domaine brille [[Tilda Swinton]], reconnue pour sa performance unique et son style avant-gardiste, en particulier dans des films comme [[Doctor Strange (film)]] sorti en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel est le nom de l'actrice britannique, gagnante de l'Oscar de la meilleure actrice dans un second rôle en 2008, qui est connue pour ses collaborations fréquentes avec le réalisateur [[Wes Anderson]] ? <!-- cm003 remplacée 2026-11-23 -->
 

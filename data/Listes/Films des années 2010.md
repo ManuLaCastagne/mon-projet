@@ -17,7 +17,7 @@ date: 2026-12-22
 - [[De rouille et d'os]]
 - [[Divines]]
 - [[Divorce Club]]
-- [[Doctor Strange]]
+- [[Doctor Strange (film)]]
 - [[Frantz]]
 - [[Hors normes]]
 - [[Hunger Games]]
