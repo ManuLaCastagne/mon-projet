@@ -25,7 +25,7 @@ pays:
 culture_g_score: 42
 culture_g_justification: "Comédie française des années 1990 surtout connue pour le César du meilleur espoir masculin de Guillaume Depardieu ; repère de cinéphile plus que de culture générale."
 creation: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

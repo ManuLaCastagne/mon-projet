@@ -26,7 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du cinéma et de Monaco, Grace Kelly revient souvent via son Oscar, Hitchcock, son mariage princier et la principauté."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-27
 ---
 ![Image de Grace Kelly](https://upload.wikimedia.org/wikipedia/commons/3/3a/Grace_Kelly_MGM_photo.jpg)
 

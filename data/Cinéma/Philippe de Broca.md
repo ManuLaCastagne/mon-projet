@@ -25,7 +25,7 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur de classiques populaires comme L'Homme de Rio et Le Magnifique, régulièrement cité mais moins central que les grands auteurs du cinéma français."
 creation_completee: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
