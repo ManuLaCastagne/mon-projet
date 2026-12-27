@@ -12,6 +12,7 @@ indice_4:
   - Descente d'embarcation
 indice_5: 
 indice_6:
+revue_claude: 2026-12-27
 ---
 
 
@@ -19,11 +20,7 @@ indice_6:
 
 ###### Questions
 
-Quel est le mot qui désigne l'outil utilisé pour maintenir l'équilibre des [[voiles]] sur un [[bateau]] à [[voile]]? <!-- score: 4 -->
-
 Quel terme polysémique désigne un mât pour maintenir l'équilibre des voiles ou descendre d'une embarcation ?
-
-Comment appelle-t-on la pièce essentielle lors de manœuvres qui permet de fixer la [[bôme]] et la [[grand-voile]] aux angles de la [[grand-voile]] sur certains [[bateaux]] à [[voile]]?
 
 Quel est le terme pour le dispositif stabilisateur qui optimise l'utilisation du [[spi]] en offrant un point d'appui supplémentaire sur un [[bateau]]?
 
@@ -36,3 +33,9 @@ Dans l'univers nautique, le [[Tangon]] joue un rôle crucial pour stabiliser les
 Ce terme est également employé dans d'autres contextes maritimes, comme le déploiement des filets lors de la pêche en haute mer. 
 
 Le [[Tangon]] est souvent mentionné dans les ouvrages de référence sur la navigation, tels que le manuel de [[Bernard Moitessier]], un navigateur et écrivain français réputé pour ses exploits en solitaire.
+
+###### Archives questions
+
+Quel est le mot qui désigne l'outil utilisé pour maintenir l'équilibre des [[voiles]] sur un [[bateau]] à [[voile]]? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
+
+Comment appelle-t-on la pièce essentielle lors de manœuvres qui permet de fixer la [[bôme]] et la [[grand-voile]] aux angles de la [[grand-voile]] sur certains [[bateaux]] à [[voile]]? <!-- cm003 archivée 2026-11-23 -->

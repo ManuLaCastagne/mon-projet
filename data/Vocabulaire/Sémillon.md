@@ -14,6 +14,7 @@ indice_5 :
   - Australie
 indice_6 : 
   - Nouvelle-Zélande
+revue_claude: 2026-12-27
 ---
 
 ![Image de Sémillon](https://upload.wikimedia.org/wikipedia/commons/e/ec/Harvesting_Semillon_grapes_at_Gisborne_Peak.jpg)

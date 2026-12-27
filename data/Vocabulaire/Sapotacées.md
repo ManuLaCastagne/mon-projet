@@ -16,6 +16,7 @@ indice_5 :
   - Sapote noire
 indice_6 : 
   - Sapodilla
+revue_claude: 2026-12-27
 ---
 
 ![Image de Sapotacées](https://upload.wikimedia.org/wikipedia/commons/2/27/Pouteria_sapota_-_marmalade_tree_-_desc-leaf_cluster_-_from-DC1.jpg)

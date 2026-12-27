@@ -14,6 +14,7 @@ indice_5 :
   - Synagogue
 indice_6 : 
   - Vie communautaire
+revue_claude: 2026-12-27
 ---
 
 

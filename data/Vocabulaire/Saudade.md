@@ -14,6 +14,7 @@ indice_5 :
   - Amalia Rodrigues
 indice_6 : 
   - Longing
+revue_claude: 2026-12-27
 ---
 
 ![Image de Saudade](https://upload.wikimedia.org/wikipedia/commons/5/53/Almeida_J%C3%BAnior_-_Saudade_%28Longing%29_-_Google_Art_Project.jpg)

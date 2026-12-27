@@ -14,6 +14,7 @@ indice_5 :
   - Hiérophanie
 indice_6 : 
   - Pratiques mystiques
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

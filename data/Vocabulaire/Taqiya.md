@@ -14,6 +14,7 @@ indice_5 :
   - Protection de la foi
 indice_6 : 
   - Persécution
+revue_claude: 2026-12-27
 ---
 
 
@@ -25,8 +26,6 @@ Quelle pratique musulmane consiste à dissimuler sa foi sous la contrainte pour 
 
 Quel terme désigne la prudence religieuse chez les musulmans chiites, permettant de cacher ses croyances en cas de danger, et a été particulièrement utilisé lors des persécutions historiques ?
 
-Comment appelle-t-on le concept islamique chiite qui permet de cacher ou de ne pas afficher sa foi afin d'éviter des persécutions ou discriminations religieuses, notamment pendant la domination des [[Abbassides]] ? <!-- score: 4 -->
-
 ###### Description
 
 Le terme "Taqiya" est d'origine arabe et signifie littéralement "prudence" ou "dissimulation." 
@@ -36,3 +35,7 @@ C'est un concept important dans l'Islam, particulièrement mis en avant par cert
 Historiquement, la taqiya a été pratiquée par des communautés comme les [[Alawites]] et les [[Ismaéliens]] pour se protéger dans des contextes hostiles. 
 
 Des figures historiques, comme l'[[Ayatollah Khomeini]], ont parfois évoqué la taqiya pour naviguer dans des environnements politiques ou religieux complexes.
+
+###### Archives questions
+
+Comment appelle-t-on le concept islamique chiite qui permet de cacher ou de ne pas afficher sa foi afin d'éviter des persécutions ou discriminations religieuses, notamment pendant la domination des [[Abbassides]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
