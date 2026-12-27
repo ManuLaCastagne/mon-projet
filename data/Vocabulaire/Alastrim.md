@@ -14,6 +14,7 @@ indice_5 :
   - fièvre
 indice_6 : 
   - éradiquée en 1980
+revue_claude: 2026-12-27
 ---
 
 ![Image de Alastrim](https://upload.wikimedia.org/wikipedia/commons/6/66/Child_with_Smallpox_Bangladesh.jpg)

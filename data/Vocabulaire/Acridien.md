@@ -14,6 +14,7 @@ indice_5 :
   - Insecte orthoptère
 indice_6 : 
   - Phénomène migratoire
+revue_claude: 2026-12-27
 ---
 
 ![Image de Acridien](https://upload.wikimedia.org/wikipedia/commons/9/95/LL-Q150_%28fra%29-Mecanautes-acridien.wav)
@@ -28,4 +29,4 @@ Quel adjectif qualifie un insecte appartenant à une sous-famille largement étu
 
 ###### Description
 
-Le terme "acridien" désigne principalement un membre de la famille des criquets, notamment ceux qui sont connus pour former des essaims destructeurs tels que les criquets pèlerins. Ces insectes, qui appartiennent à l'ordre des [[Orthoptera]], sont souvent étudiés pour leur impact sur l'agriculture, causant des pertes massives de récoltes dans des régions vulnérables d'[[Afrique]], d'[[Asie]] et du [[Moyen-Orient]]. Un des épisodes marquants liés aux acridiens est l'invasion de criquets pèlerins en 1876, qui a ravagé les cultures en [[Algérie]] et dans d'autres territoires d'Afrique du Nord. Les recherches menées par des entomologistes célèbres comme [[Boris Uvarov]], fondateur de l'acridologie, ont grandement contribué à la compréhension et à la gestion de ces phénomènes naturels.
+Le terme "acridien" désigne principalement un membre de la famille des criquets, notamment ceux qui sont connus pour former des essaims destructeurs tels que les criquets pèlerins. Ces [[Insectes|insectes]], qui appartiennent à l'ordre des [[Orthoptera]], sont souvent étudiés pour leur impact sur l'agriculture, causant des pertes massives de récoltes dans des régions vulnérables d'[[Afrique]], d'[[Asie]] et du [[Moyen-Orient]]. Un des épisodes marquants liés aux acridiens est l'invasion de criquets pèlerins en 1876, qui a ravagé les cultures en [[Algérie]] et dans d'autres territoires d'Afrique du Nord. Les recherches menées par des entomologistes célèbres comme [[Boris Uvarov]], fondateur de l'acridologie, ont grandement contribué à la compréhension et à la gestion de ces phénomènes naturels.

@@ -14,6 +14,7 @@ indice_5 :
   - syndrome néphrotique
 indice_6 : 
   - trouble métabolique
+revue_claude: 2026-12-27
 ---
 
 

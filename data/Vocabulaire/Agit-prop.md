@@ -14,6 +14,7 @@ indice_5 :
   - Affiches militantes
 indice_6 : 
   - Art de rue
+revue_claude: 2026-12-27
 ---
 
 ![Image de Agit-prop](https://upload.wikimedia.org/wikipedia/commons/8/86/Agit_Prop_1974.jpg)
