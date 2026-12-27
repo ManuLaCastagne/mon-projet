@@ -27,7 +27,8 @@ culture_g_score: 80
 culture_g_justification: "Joséphine de Beauharnais est une figure rentable de l’Empire, de la Révolution, de la monarchie napoléonienne et de l’histoire de la Martinique."
 revue_claude: 2026-12-24
 ---
-![Image de Joséphine de Beauharnais](https://upload.wikimedia.org/wikipedia/commons/0/02/Acte_de_bapt%C3%AAme_de_Jos%C3%A9phine_ANOM.jpg)
+![Image de Joséphine de Beauharnais](https://upload.wikimedia.org/wikipedia/commons/c/ce/Jos%C3%A9phine_de_Beauharnais_by_Fran%C3%A7ois_G%C3%A9rard_3.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/02/Acte_de_bapt%C3%AAme_de_Jos%C3%A9phine_ANOM.jpg -->
 
 ###### Questions
 

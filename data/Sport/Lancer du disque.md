@@ -22,7 +22,7 @@ questions:
  - En 2013, dans quelle épreuve  d'athlétisme Mélina Robert-Michon devient-elle vice-championne du monde ?
 culture_g_score: 64
 culture_g_justification: "Le lancer du disque relie Antiquité, Jeux olympiques, records et grands champions, sans être un marronnier majeur."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 
 ![Image de Lancer du disque](https://upload.wikimedia.org/wikipedia/commons/f/f1/Camerouanaise_au_lancer_du_disque_Championnats_d%27Afrique_d%27athl%C3%A9tisme_2024_04.jpg)
@@ -35,7 +35,7 @@ Quel est le sport pratiqué par [[Gerd Kanter]], qui lui a permis de devenir cha
 
 Dans quelle épreuve [[sportive]] le record mondial a-t-il été établi par l'Allemand [[Jürgen Schult]] avec un lancer mesuré à [[74,08 mètres]] en [[1986]] ?
 
-Quel sport a été pratiqué lors des premiers [[Jeux Olympiques modernes]] en [[1896]] à [[Athènes]], où le concours était ouvert aux athlètes amateurs masculins uniquement ?
+Quelle épreuve d'athlétisme, celle du Discobole antique, est remportée par l'Américain [[Robert Garrett]] aux Jeux d'Athènes en 1896 ?
 
 Quel sport a inspiré une célèbre statue grecque antique sculptée par [[Myron]] vers [[450 avant J.-C.]], qui est considérée comme un chef-d'œuvre de la représentation du mouvement ? <!-- score: 4 -->
 
@@ -58,3 +58,5 @@ Le [[lancer de disque]] est une épreuve emblématique de l'athlétisme, présen
 ###### Archives questions
 
 Quel sport est mentionné dans le [[Discobole]] de [[Cambridge]], un document controversé de [[1907]] affirmant que l'artiste a conçu l'œuvre en étudiant les mouvements athlétiques ? <!-- fusion 2026-12-22 : reprise de « Lancer de disque », écartée à la main -->
+
+Quel sport a été pratiqué lors des premiers [[Jeux Olympiques modernes]] en [[1896]] à [[Athènes]], où le concours était ouvert aux athlètes amateurs masculins uniquement ? <!-- cm003 remplacée 2026-11-23 -->

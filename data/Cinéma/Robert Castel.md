@@ -32,7 +32,8 @@ culture_g_score: 31
 culture_g_justification: "Acteur et humoriste français secondaire, identifiable par quelques collaborations et rôles, mais peu rentable pour un quiz généraliste."
 revue_claude: 2026-12-08
 ---
-![Image de Robert Castel](https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_C._Castel.jpg)
+![Image de Robert Castel](https://upload.wikimedia.org/wikipedia/commons/9/9e/Identite-RobertCastel-1961-Sacem.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_C._Castel.jpg -->
 
 ###### Questions
 

@@ -31,6 +31,7 @@ culture_g_justification: "Figure universelle du cin√©ma hollywoodien, particuli√
 creation: cm033
 revue_claude: 2026-12-23
 ---
+![Image de Cary Grant](https://upload.wikimedia.org/wikipedia/commons/5/5b/Cary_Grant%2C_1932.jpg)
 
 ###### Questions
 

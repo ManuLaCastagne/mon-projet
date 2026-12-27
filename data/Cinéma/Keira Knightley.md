@@ -26,6 +26,7 @@ culture_g_justification: "Actrice britannique très connue pour Pirates des Cara
 creation: cm033
 revue_claude: 2026-12-03
 ---
+![Image de Keira Knightley](https://upload.wikimedia.org/wikipedia/commons/8/87/Keira_Knightley_2005_%28cropped%29.jpg)
 
 ###### Questions
 

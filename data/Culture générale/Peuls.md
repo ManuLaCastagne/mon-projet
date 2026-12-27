@@ -17,6 +17,7 @@ indice_5:
   - Nigéria
 indice_6:
   - Sahel
+revue_claude: 2026-12-27
 ---
 
 ![Image de Peuls](https://upload.wikimedia.org/wikipedia/commons/1/13/Wodaabe_during_Gerewol%2C_Cure_Salee%2C_In-Gall%2C_Niger_%2815380276990%29.jpg)

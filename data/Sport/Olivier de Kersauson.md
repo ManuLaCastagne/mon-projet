@@ -27,16 +27,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigateur français médiatique et détenteur de records, pertinent pour la voile, les grandes courses et la culture radiophonique."
+revue_claude: 2026-12-27
 ---
 ![Image de Olivier de Kersauson](https://upload.wikimedia.org/wikipedia/commons/5/5a/Olivier_de_Kersauson.jpg)
 
 ###### Questions
 
-Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée [[Jules Verne]] en battant le record du tour du monde à la voile ?
+Quel navigateur bat en 1989, à bord du ''Poulain'', le record du tour du monde en solitaire ?
 
-Quel skipper, connu pour ses exploits sur multicoques et ses participations à de nombreuses courses, a été chroniqué régulièrement sur [[Europe 1]] depuis 1980 ?
-
-Quel marin breton a marqué l'histoire de la navigation en participant à la [[Coupe de l'America]] dès 1974 avec l'équipe de France ?
+Quel navigateur est le second d'[[Éric Tabarly]] de 1966 à 1974 ?
 
 ###### Description
 
@@ -47,3 +46,11 @@ Célèbre navigateur, il a remporté des courses prestigieuses comme la [[Whitbr
 Fait étonnant, en 2004, [[Olivier de Kersauson]] a établi un record impressionnant en réalisant le tour du monde à la voile en équipage le plus rapide de l'époque, en 63 jours, 13 heures, 59 minutes et 46 secondes. 
 
 Personnalité médiatique en [[France]], il se distingue également par ses nombreuses apparitions à la télévision, notamment dans l'émission de talk-show "''[[On n'est pas couché]]''".
+
+###### Archives questions
+
+Quel skipper, connu pour ses exploits sur multicoques et ses participations à de nombreuses courses, a été chroniqué régulièrement sur [[Europe 1]] depuis 1980 ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel marin breton a marqué l'histoire de la navigation en participant à la [[Coupe de l'America]] dès 1974 avec l'équipe de France ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée [[Jules Verne]] en battant le record du tour du monde à la voile ? <!-- cm003 remplacée 2026-11-23 -->

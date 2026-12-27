@@ -29,7 +29,8 @@ culture_g_score: 80
 culture_g_justification: "Kamala Harris est une figure politique contemporaine très connue, régulièrement associée à la vice-présidence américaine, à Biden et aux enjeux de représentation."
 revue_claude: 2026-12-24
 ---
-![Image de Kamala Harris](https://upload.wikimedia.org/wikipedia/commons/d/d6/Kamala_Harris_official_photo.jpg)
+![Image de Kamala Harris](https://upload.wikimedia.org/wikipedia/commons/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d6/Kamala_Harris_official_photo.jpg -->
 
 ###### Questions
 

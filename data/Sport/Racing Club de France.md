@@ -23,6 +23,7 @@ questions:
  - En 1987, lors de la finale du championnat de France de rugby, quelle était la couleur du nœud papillon arboré par les arrières du Racing club ?
 culture_g_score: 52
 culture_g_justification: "Ancien grand club omnisports parisien, intéressant pour plusieurs sports mais moins fréquent que les clubs de football majeurs."
+revue_claude: 2026-12-27
 ---
 ![Image de Racing Club de France](https://upload.wikimedia.org/wikipedia/commons/e/ed/Le_Racing_Club_de_France_football_en_juillet_1897.jpg)
 
@@ -30,9 +31,7 @@ culture_g_justification: "Ancien grand club omnisports parisien, intéressant po
 
 Quel club de football, fondé en [[1882]], a remporté sa première [[Coupe de France]] en [[1936]]?
 
-Quel club a fusionné en [[2009]] avec le [[Stade Français]] pour former une équipe de rugby à XV renommée dans le [[Top 14]]?
-
-Quel célèbre club parisien, avec une riche histoire dans divers sports, est aussi connu pour avoir aidé à créer la [[Fédération Française de Football]] en [[1919]]?
+Quel club parisien fondé en 1882 est à l'origine, avec le [[Stade français]], de la première fédération d'athlétisme française ?
 
 ###### Description
 
@@ -43,3 +42,9 @@ Il a été l'un des premiers clubs à introduire et promouvoir des sports encore
 Un fait étonnant à propos du [[Racing Club de France]] est qu'il a remporté le championnat national de football en 1936, ce qui en fait le premier club à avoir décroché un doublé championnat-coupe la même année.
 
 En 1897, le club a déménagé son siège et ses installations dans le [[Bois de Boulogne]], illustrant ainsi sa capacité à s'adapter et à évoluer avec le développement des infrastructures sportives à [[Paris]].
+
+###### Archives questions
+
+Quel club a fusionné en [[2009]] avec le [[Stade Français]] pour former une équipe de rugby à XV renommée dans le [[Top 14]]? <!-- cm003 archivée 2026-11-23 -->
+
+Quel célèbre club parisien, avec une riche histoire dans divers sports, est aussi connu pour avoir aidé à créer la [[Fédération Française de Football]] en [[1919]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Entraîneur contemporain très identifiable par le PSG, Tottenham et la Ligue des champions, avec une portée historique limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Mauricio Pochettino](https://upload.wikimedia.org/wikipedia/commons/8/8a/Mauricio_Pochettino_2016_%28cropped%29.jpg)
 
@@ -37,7 +38,7 @@ Quel ancien joueur de [[football]] argentin a été nommé entraîneur du [[Pari
 
 Quel entraîneur a conduit le [[Tottenham Hotspur]] à sa première finale de [[Ligue des champions de l'UEFA]] en [[2019]] ? <!-- score: 6 -->
 
-Quel ancien défenseur central argentin a joué pour le [[Paris Saint-Germain]] avant de devenir leur entraîneur principal en [[2021]] ?
+Quel défenseur argentin joue au [[Paris Saint-Germain]] de 2001 à 2003, avant d'en devenir l'entraîneur ?
 
 ###### Description
 
@@ -48,3 +49,7 @@ Bien que principalement reconnu pour ses succès en tant qu'entraîneur, il a eu
 Un fait étonnant sur [[Mauricio Pochettino]] est qu'il a débuté sa carrière d'entraîneur à [[Espanyol]] en 2009, où il a remarquablement sauvé l'équipe de la relégation lors de sa première saison, un exploit qui a été salué pour son caractère stratégique et sa gestion habile de l'équipe. 
 
 En 2021, il est retourné au [[Paris Saint-Germain]] en tant qu'entraîneur principal, ravivant ses liens avec un club où il avait déjà laissé une empreinte significative en tant que joueur.
+
+###### Archives questions
+
+Quel ancien défenseur central argentin a joué pour le [[Paris Saint-Germain]] avant de devenir leur entraîneur principal en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

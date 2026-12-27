@@ -22,12 +22,13 @@ questions:
  - Oppose  deux participants qui s'élancent dans le sens inverse des aiguilles d'une montre sur un anneau de glace de 400 m. Sport apparu aux Pays-Bas.
 culture_g_score: 60
 culture_g_justification: "Discipline olympique classique avec une histoire et des champions célèbres, mais moins transversale que les sports les plus populaires."
+revue_claude: 2026-12-27
 ---
 ![Image de Patinage de vitesse](https://upload.wikimedia.org/wikipedia/commons/4/42/Lempereur_%28patinage_de_vitesse_sur_piste%29_-_btv1b6915070b.jpg)
 
 ###### Questions
 
-Quel sport a été introduit aux [[Jeux Olympiques]] d'hiver pour la première fois en [[1924]] à [[Chamonix]] ?  
+Quel sport de glisse sur glace, né aux Pays-Bas au XIIIe siècle, est olympique depuis 1924 ?
 
 Quel sport se déroule sur une piste de 400 mètres similaire à celles utilisées pour l'[[athlétisme]] ?  
 
@@ -42,3 +43,7 @@ La ville de naissance de ce sport est [[Amsterdam]], aux [[Pays-Bas]], où la pr
 Un fait étonnant est que le record de vitesse atteint par un patineur de vitesse sur une surface de glace plane est de 103 km/h, un exploit réalisé par le Néerlandais [[Kjeld Nuis]] en 2018.  
 
 Le patinage de vitesse est également un événement olympique depuis [[1924]], date des premiers [[Jeux olympiques d'hiver]] organisés à [[Chamonix]].
+
+###### Archives questions
+
+Quel sport a été introduit aux [[Jeux Olympiques]] d'hiver pour la première fois en [[1924]] à [[Chamonix]] ? <!-- cm003 remplacée 2026-11-23 -->

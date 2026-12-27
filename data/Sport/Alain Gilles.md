@@ -20,6 +20,7 @@ indice_6:
   - Maillot retiré
 culture_g_score: 44
 culture_g_justification: "Légende historique du basket français, principalement utile pour des questions sur l’ASVEL et le championnat national."
+revue_claude: 2026-12-27
 ---
 ![Image de Alain Gilles](https://upload.wikimedia.org/wikipedia/commons/d/dd/Alain_Gilles.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: "Légende historique du basket français, principalemen
 
 Quel joueur, champion de France avec [[Villeurbanne]], entre 66 et 81, a été élu meilleur basketteur français du XXe siècle ?
 
-Quel joueur de basket-ball français, surnommé le "roi" et élu "meilleur joueur français du siècle" en 1999, a marqué son empreinte dans le club de [[ASVEL]] ?
-
-Quel joueur, ayant évolué de 1965 à 1986, a remporté neuf fois le championnat de France avec [[ASVEL]] tout en portant le numéro 4 durant sa carrière ?
+Quel basketteur a donné son nom au trophée du meilleur joueur français de l'année ?
 
 ###### Description
 
@@ -40,3 +39,9 @@ Cet athlète exceptionnel a passé la majeure partie de sa carrière en tant que
 Fait étonnant, [[Alain Gilles]] a été élu meilleur joueur français du siècle par la Fédération Française de Basket-Ball en 2004, une distinction honorifique soulignant son impact durable sur le sport. 
 
 Peu de gens savent qu'il a également représenté l'équipe de France de basketball à 159 reprises, marquant un total de 2 514 points au cours de sa carrière internationale.
+
+###### Archives questions
+
+Quel joueur de basket-ball français, surnommé le "roi" et élu "meilleur joueur français du siècle" en 1999, a marqué son empreinte dans le club de [[ASVEL]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur, ayant évolué de 1965 à 1986, a remporté neuf fois le championnat de France avec [[ASVEL]] tout en portant le numéro 4 durant sa carrière ? <!-- cm003 archivée 2026-11-23 -->

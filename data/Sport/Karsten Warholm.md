@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion et recordman du 400 mètres haies, mais encore moins installé dans la culture générale que les grandes stars historiques de l’athlétisme."
+revue_claude: 2026-12-27
 ---
 ![Image de Karsten Warholm](https://upload.wikimedia.org/wikipedia/commons/1/15/2017-BG_Warholm_05.jpg)
 

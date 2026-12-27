@@ -32,7 +32,8 @@ culture_g_score: 80
 culture_g_justification: "Classique russe associé aux Âmes mortes, au Manteau et au Revizor, offrant des entrées littéraires, historiques et satiriques variées."
 revue_claude: 2026-12-10
 ---
-![Image de Nicolas Gogol](https://upload.wikimedia.org/wikipedia/commons/0/0a/GRW153_Gogol_signature.png)
+![Image de Nicolas Gogol](https://upload.wikimedia.org/wikipedia/commons/b/b2/N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0a/GRW153_Gogol_signature.png -->
 
 ###### Questions
 

@@ -30,7 +30,8 @@ culture_g_justification: "Acteur immédiatement associé à Jurassic Park, Indep
 revue_claude: 2026-11-24
 ---
 
-![Image de Jeff Goldblum](https://upload.wikimedia.org/wikipedia/commons/0/09/Jeff_Goldblum_and_the_Mildred_Snitzer_Orchestra_West_Holts_Stage_Glastonbury_Festival_2019_-004.jpg)
+![Image de Jeff Goldblum](https://upload.wikimedia.org/wikipedia/commons/5/58/Jeff_Goldblum_by_Gage_Skidmore.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/09/Jeff_Goldblum_and_the_Mildred_Snitzer_Orchestra_West_Holts_Stage_Glastonbury_Festival_2019_-004.jpg -->
 
 ###### Questions
 

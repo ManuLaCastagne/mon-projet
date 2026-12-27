@@ -33,7 +33,8 @@ culture_g_score: 52
 culture_g_justification: "Patrick Dupond est une figure reconnue de la danse française et de la télévision, mais son intérêt quiz reste assez circonscrit."
 revue_claude: 2026-12-23
 ---
-![Image de Patrick Dupond](https://upload.wikimedia.org/wikipedia/commons/b/b0/DUPOND_Patrick-24x30-1994.jpg)
+![Image de Patrick Dupond](https://upload.wikimedia.org/wikipedia/commons/6/64/Patrick_Dupond_1997.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b0/DUPOND_Patrick-24x30-1994.jpg -->
 
 ###### Questions
 

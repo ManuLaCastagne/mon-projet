@@ -4,6 +4,7 @@ tags:
   - Pologne
   - Lituanie
 culture_g_score: 31
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

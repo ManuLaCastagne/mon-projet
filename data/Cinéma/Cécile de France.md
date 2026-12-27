@@ -31,7 +31,8 @@ culture_g_score: 64
 culture_g_justification: "Actrice belge connue du public francophone et liée à plusieurs films populaires, mais dont la portée culturelle reste surtout cinématographique."
 revue_claude: 2026-11-24
 ---
-![Image de Cécile de France](https://upload.wikimedia.org/wikipedia/commons/3/33/Nave_of_the_Ste_C%C3%A9cile_Cathedral_-_2014-02-22.jpg)
+![Image de Cécile de France](https://upload.wikimedia.org/wikipedia/commons/3/35/MJK_08339_Cecile_de_France_%28Berlinale_2018%29_crop.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/33/Nave_of_the_Ste_C%C3%A9cile_Cathedral_-_2014-02-22.jpg -->
 
 ###### Questions
 

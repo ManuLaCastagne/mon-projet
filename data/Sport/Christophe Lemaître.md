@@ -23,6 +23,7 @@ questions:
  - En 2010, à Barcelone, quel athlète français remporte 3 titres de champion d'Europe, bien sûr, à Barcelone, sur 100 m, 200 m et 4 x 100 m ?
 culture_g_score: 60
 culture_g_justification: "Sprinteur français associé à un record national, aux Championnats d'Europe 2010 et à une performance olympique notable."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Christophe Lemaître](https://upload.wikimedia.org/wikipedia/commons/4/4c/Men_100_m_French_Athletics_Championships_2013_t153458.jpg)
@@ -33,8 +34,6 @@ Quel est le nom du premier athlète français à avoir couru le 100 mètres en m
 
 Quel sprinteur a remporté trois médailles d'or aux [[Championnats d'Europe d'athlétisme]] à [[Barcelone]] en [[2010]] ? <!-- score: 8 -->
 
-Qui est le premier athlète blanc à avoir franchi la barrière des 10 secondes au 100 mètres, marquant l'histoire de l'athlétisme en [[2010]] ?
-
 ###### Description
 
 [[Christophe Lemaître]] est un athlète français né le 11 juin 1990 à [[Annecy]], une ville située en [[Haute-Savoie]]. 
@@ -44,3 +43,7 @@ Il est le premier sprinteur blanc à courir le 100 mètres en moins de 10 second
 En 2016, aux [[Jeux olympiques de Rio de Janeiro]], il a remporté la médaille de bronze au 200 mètres, devenant ainsi le premier sprinteur français à monter sur le podium olympique dans cette discipline depuis [[Abdoulaye Seye]] en 1960. 
 
 Un fait moins connu à propos de [[Christophe Lemaître]] est que, durant sa jeunesse, il était davantage passionné par le dessin que par l'athlétisme, sport dans lequel il a pourtant excellé au niveau international.
+
+###### Archives questions
+
+Qui est le premier athlète blanc à avoir franchi la barrière des 10 secondes au 100 mètres, marquant l'histoire de l'athlétisme en [[2010]] ? <!-- cm003 archivée 2026-11-23 -->

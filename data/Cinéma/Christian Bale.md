@@ -31,8 +31,9 @@ culture_g_justification: "Acteur majeur du cinéma contemporain, particulièreme
 revue_claude: 2026-12-14
 ---
 ![Image de Christian Bale](https://upload.wikimedia.org/wikipedia/commons/0/0a/Christian_Bale-7837.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0a/Christian_Bale-7837.jpg -->
 
-![[IMG_3362.jpeg]]
+<!-- image remplacée (cm058, choix du PO) : ![[IMG_3362.jpeg]] -->
 ###### Questions
 
 Quel acteur, prompt aux métamorphoses physiques, a pris 18 kilos pour « American Bluff », aux côtés d'Amy Adams et [[Bradley Cooper]] ?

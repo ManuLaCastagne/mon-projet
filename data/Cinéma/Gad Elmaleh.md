@@ -32,6 +32,7 @@ identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité très connue de l'humour francophone, exploitable par ses spectacles, ses films, ses rôles et ses origines."
 revue_claude: 2026-11-24
+verifie_cm034: "2026-12-26"
 ---
 ![Image de Gad Elmaleh](https://upload.wikimedia.org/wikipedia/commons/2/2d/Gad_Elmaleh_Cannes_2019.jpg)
 
@@ -45,13 +46,13 @@ Quel acteur incarne François Pignon, voiturier présenté comme le compagnon d'
 
 ###### Description
 
-[[Gad Elmaleh]] est un acteur et humoriste franco-marocain reconnu pour ses performances tant sur scène qu'au cinéma. 
+Gad Elmaleh, né le 19 avril 1971 à [[Casablanca]], est un humoriste, acteur, réalisateur et chanteur maroco-canadien, qui porte au cinéma « [[Chouchou (film)|Chouchou]] » (2003) et « [[Coco (film, 2009)|Coco]] » (2009), adaptés de personnages qu'il a créés sur scène. 
 
 En 2010, il joue dans le film "[[La Rafle]]", réalisé par [[Roselyne Bosch]], qui retrace le sort des Juifs à Paris en 1942. 
 
 Il prête également sa voix au personnage de Gru dans la version française du film d'animation "[[Moi, moche et méchant]]", sorti la même année. 
 
-En 2011, il apparaît aux côtés de [[Jean Dujardin]] dans le film muet "[[The Artist]]", réalisé par [[Michel Hazanavicius]].
+En 2011, il joue dans « [[Minuit à Paris]] » de [[Woody Allen]] et dans « [[Les Aventures de Tintin : Le Secret de La Licorne]] » de [[Steven Spielberg]].
 
 ###### Archives questions
 
@@ -60,3 +61,9 @@ Quel humoriste a incarné un personnage inspiré d'un sketch de [[Gad Elmaleh]] 
 Quel acteur a-t-il joué un riche marchand arabe dans le film animé [[Tintin]], réalisé par [[Steven Spielberg]] en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
 
 Quel acteur franco-marocain a interprété le rôle principal d'un romantique escroc dans le film [[La Doublure]] de [[Francis Veber]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
+
+###### Archives description
+
+[[Gad Elmaleh]] est un acteur et humoriste franco-marocain reconnu pour ses performances tant sur scène qu'au cinéma. <!-- cm034 corrigée 2026-12-26 -->
+
+En 2011, il apparaît aux côtés de [[Jean Dujardin]] dans le film muet "[[The Artist]]", réalisé par [[Michel Hazanavicius]]. <!-- cm034 corrigée 2026-12-26 -->

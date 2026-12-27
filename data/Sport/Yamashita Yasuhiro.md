@@ -20,6 +20,7 @@ indice_6:
   - International Judo Federation
 culture_g_score: 52
 culture_g_justification: "Judoka japonais exceptionnel et invaincu contre les étrangers, mais sujet surtout pertinent pour les amateurs de judo."
+revue_claude: 2026-12-27
 ---
 ![Image de Yamashita Yasuhiro](https://upload.wikimedia.org/wikipedia/commons/8/82/Yasuhiro_Yamashita_2.jpg)
 
@@ -31,8 +32,6 @@ Quel judoka japonais, ayant remporté la médaille d'or aux [[Jeux olympiques]] 
 
 Qui a été élu président de la [[Fédération japonaise de judo]] en 2017 après une carrière marquée par une domination exceptionnelle sur les tatamis ?
 
-Quel ancien champion de judo a été nommé membre du Comité International Olympique (CIO) en 2011 grâce à sa contribution au sport sur le plan international ?
-
 ###### Description
 
 [[Yamashita Yasuhiro]] est né à [[Yamato]], dans la préfecture de [[Kumamoto]], au Japon en 1957 et est reconnu comme l'un des judokas les plus légendaires de l'histoire.  
@@ -42,3 +41,7 @@ Il a remporté le championnat du monde de judo à quatre reprises, et ce succès
 En 1984, il a décroché la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Los Angeles]], malgré une blessure au mollet, prouvant son incroyable détermination et résilience.  
 
 Yamashita a également été nommé président du [[Comité olympique japonais]] en 2019, consolidant ainsi son influence durable dans le monde du sport.
+
+###### Archives questions
+
+Quel ancien champion de judo a été nommé membre du Comité International Olympique (CIO) en 2011 grâce à sa contribution au sport sur le plan international ? <!-- cm003 archivée 2026-11-23 -->

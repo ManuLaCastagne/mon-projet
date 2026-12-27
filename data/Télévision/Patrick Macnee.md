@@ -30,7 +30,8 @@ culture_g_score: 60
 culture_g_justification: "Son rôle de John Steed dans Chapeau melon et bottes de cuir fournit une référence télévisuelle classique, sans forte extension hors de la série."
 revue_claude: 2026-12-10
 ---
-![Image de Patrick Macnee](https://upload.wikimedia.org/wikipedia/commons/5/53/Patrick_MacNee_Linda_Thorson_1968.JPG)
+![Image de Patrick Macnee](https://upload.wikimedia.org/wikipedia/commons/2/28/Actor_Patrick_MacNee_in_1998.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/53/Patrick_MacNee_Linda_Thorson_1968.JPG -->
 
 ###### Questions
 

@@ -33,7 +33,8 @@ culture_g_score: 88
 culture_g_justification: "La Divina est une figure mondiale de l'opéra, riche en questions sur les rôles, les compositeurs, sa carrière, Onassis et l'histoire du chant lyrique."
 revue_claude: 2026-12-19
 ---
-![Image de Maria Callas](https://upload.wikimedia.org/wikipedia/commons/9/9d/Ponte_Maria_Callas_%28Venice%29.jpg)
+![Image de Maria Callas](https://upload.wikimedia.org/wikipedia/commons/6/69/Maria_Callas_1959_Amsterdam.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9d/Ponte_Maria_Callas_%28Venice%29.jpg -->
 
 ###### Questions
 

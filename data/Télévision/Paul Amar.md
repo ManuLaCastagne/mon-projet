@@ -34,7 +34,8 @@ culture_g_score: 40
 culture_g_justification: "Journaliste surtout retenu pour l’épisode des gants de boxe, connaissance utile mais assez ponctuelle."
 revue_claude: 2026-12-27
 ---
-![Image de Paul Amar](https://upload.wikimedia.org/wikipedia/commons/f/f6/Maniesh_Paul_snapped_at_the_special_screening_of_Amar_Singh_Chamkila.jpg)
+![Image de Paul Amar](https://upload.wikimedia.org/wikipedia/commons/2/22/Licco_Amar_1922.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f6/Maniesh_Paul_snapped_at_the_special_screening_of_Amar_Singh_Chamkila.jpg -->
 
 ###### Questions
 

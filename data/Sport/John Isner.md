@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Isner est principalement retenu pour le plus long match de l’histoire contre Nicolas Mahut, ce qui limite sa transversalité."
+revue_claude: 2026-12-27
 ---
 ![Image de John Isner](https://upload.wikimedia.org/wikipedia/commons/1/16/Isner_WM19_%2818%29_%2848522000702%29.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Isner est principalement retenu pour le plus long matc
 Quel joueur de tennis a remporté le match de tennis le plus long de l'histoire lors du tournoi de [[Wimbledon]] en [[2010]] ? 
 
 Quel athlète est connu pour avoir joué le match le plus long dans l'histoire des tournois du Grand Chelem, durant une rencontre contre [[Nicolas Mahut]] ? 
-
-Quel joueur de tennis a été vainqueur en simple de la [[Coupe Davis]] avec l'équipe des [[États-Unis]] en [[2018]] ?
 
 ###### Description
 
@@ -45,3 +44,7 @@ Il est principalement célèbre pour avoir disputé le plus long match de l'hist
 [[John Isner]] détient également le record du nombre d'aces (balles de service directes gagnantes) dans cette même rencontre, avec un total de 113 aces. 
 
 Un autre fait marquant de sa carrière est qu'il a remporté le tournoi Masters 1000 de [[Miami]] en 2018, établissant ainsi son premier titre à ce niveau de compétition.
+
+###### Archives questions
+
+Quel joueur de tennis a été vainqueur en simple de la [[Coupe Davis]] avec l'équipe des [[États-Unis]] en [[2018]] ? <!-- cm003 archivée 2026-11-23 -->

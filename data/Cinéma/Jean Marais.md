@@ -29,7 +29,8 @@ identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure majeure du cinéma fantastique et de cape et d’épée, liée à Cocteau, Fantômas et plusieurs classiques français."
 ---
-![Image de Jean Marais](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flickr_-_%E2%80%A6trialsanderrors_-_Jean_Marais_by_Carl_Van_Vechten%2C_1949.jpg)
+![Image de Jean Marais](https://upload.wikimedia.org/wikipedia/commons/9/9f/Jean_Marais_Cannes.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b7/Flickr_-_%E2%80%A6trialsanderrors_-_Jean_Marais_by_Carl_Van_Vechten%2C_1949.jpg -->
 
 ###### Questions
 

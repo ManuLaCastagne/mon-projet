@@ -30,7 +30,8 @@ culture_g_score: 47
 culture_g_justification: "Actrice et écrivaine française populaire, mais principalement connue dans des contextes télévisuels et cinématographiques assez ciblés."
 revue_claude: 2026-12-16
 ---
-![Image de Anny Duperey](https://upload.wikimedia.org/wikipedia/commons/3/3c/ANNY_DUPEREY_2006.jpg)
+![Image de Anny Duperey](https://upload.wikimedia.org/wikipedia/commons/0/06/Anny_Duperey_1971_A.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/3c/ANNY_DUPEREY_2006.jpg -->
 
 ###### Questions
 

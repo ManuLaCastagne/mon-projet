@@ -27,7 +27,8 @@ culture_g_score: 71
 culture_g_justification: "Lucrèce Borgia est une figure célèbre de la Renaissance, exploitable en histoire politique, papauté, Italie et littérature, mais souvent entourée de mythes."
 revue_claude: 2026-12-06
 ---
-![Image de Lucrèce Borgia](https://upload.wikimedia.org/wikipedia/commons/4/4d/Lucr%C3%A8ce_Borgia%2C_par_Victor_Hugo%2C_2969.jpg)
+![Image de Lucrèce Borgia](https://upload.wikimedia.org/wikipedia/commons/1/15/Lucr%C3%A8ce_Borgia_-_costume_de_Melle_Juliette%2C_r%C3%B4le_de_la_princesse_N%C3%A9groni.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4d/Lucr%C3%A8ce_Borgia%2C_par_Victor_Hugo%2C_2969.jpg -->
 
 ###### Questions
 

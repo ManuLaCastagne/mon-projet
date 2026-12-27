@@ -26,7 +26,8 @@ identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pionnier de l’identification judiciaire, utile pour des questions sur la police scientifique, l’anthropométrie et les débuts de la criminalistique."
 ---
-![Image de Alphonse Bertillon](https://upload.wikimedia.org/wikipedia/commons/4/40/Bertillon%2C_Alphonse%2C_fiche_anthropom%C3%A9trique_recto-verso.jpg)
+![Image de Alphonse Bertillon](https://upload.wikimedia.org/wikipedia/commons/f/f5/Alphonse_Bertillon2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/40/Bertillon%2C_Alphonse%2C_fiche_anthropom%C3%A9trique_recto-verso.jpg -->
 
 ###### Questions
 

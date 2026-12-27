@@ -32,7 +32,8 @@ culture_g_score: 68
 culture_g_justification: "Ténor historique et pionnier de l'enregistrement, souvent cité en musique classique mais avec des angles relativement spécialisés."
 revue_claude: 2026-12-09
 ---
-![Image de Enrico Caruso](https://upload.wikimedia.org/wikipedia/commons/2/29/Enrico_Caruso%2C_George_Frideric_Handel%2C_Ombra_mai_fu_%28Serse%29.ogg)
+![Image de Enrico Caruso](https://upload.wikimedia.org/wikipedia/commons/b/b0/Enrico_Caruso_tenor.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/29/Enrico_Caruso%2C_George_Frideric_Handel%2C_Ombra_mai_fu_%28Serse%29.ogg -->
 
 ###### Questions
 

@@ -27,15 +27,15 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Footballeur français très médiatique, identifiable par le PSG, la Premier League, l'équipe de France et son incident de 1993."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-27
 ---
 ![Image de David Ginola](https://upload.wikimedia.org/wikipedia/commons/a/a8/David_Ginola_Deauville_2014_2.jpg)
 
 ###### Questions
 
-Quel ancien joueur du [[Paris Saint-Germain FC]] a été surnommé "El Magnifico" pendant sa carrière en [[Premier League]] en [[Angleterre]] ?
+Quel ailier français est surnommé « El Magnifico » après ses matchs face au [[Real Madrid]] avec le [[Paris Saint-Germain]] ?
 
-Quel joueur français a représenté la [[France]] à l'[[Euro 1992]] mais n'a ensuite jamais été sélectionné par [[Aimé Jacquet]] pour jouer la [[Coupe du Monde 1998]] ?
+Quel ailier, souvent cantonné au banc sous [[Aimé Jacquet]], n'est pas retenu pour la [[Coupe du Monde 1998]] ?
 
 ###### Description
 
@@ -50,3 +50,7 @@ En 2016, il a affronté une importante crise cardiaque à l'âge de 49 ans alors
 ###### Archives questions
 
 Quel joueur de football français a failli perdre la vie lors d'un match de charité en [[2016]] après avoir subi un arrêt cardiaque sur le terrain ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel ancien joueur du [[Paris Saint-Germain FC]] a été surnommé "El Magnifico" pendant sa carrière en [[Premier League]] en [[Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel joueur français a représenté la [[France]] à l'[[Euro 1992]] mais n'a ensuite jamais été sélectionné par [[Aimé Jacquet]] pour jouer la [[Coupe du Monde 1998]] ? <!-- cm003 remplacée 2026-11-23 -->

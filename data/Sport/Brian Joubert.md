@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion français de patinage artistique identifiable par son titre mondial, mais à la portée surtout nationale et spécialisée."
+revue_claude: 2026-12-27
 ---
 ![Image de Brian Joubert](https://upload.wikimedia.org/wikipedia/commons/2/2a/Jielbeaumadier_Joubert_Pechalat_Bourzat_Amodio_WFSC_Nice_2012.jpg)
 
@@ -34,9 +35,7 @@ culture_g_justification: "Champion français de patinage artistique identifiable
 
 Quel patineur artistique français a remporté le championnat du monde en [[Tokyo]] en [[2007]] ? <!-- score: 4 -->
 
-Quel sportif a été surnommé le "Gladiateur" en raison de son style dynamique sur la glace et qui a remporté trois fois le championnat d'Europe, dont la première en [[2004]] à [[Budapest]] ?
-
-Quel athlète a popularisé un programme de [[patinage artistique]] incluant un quadruple Lutz lors des compétitions internationales, notamment au début des années [[2000]] ?
+Quel patineur français est trois fois champion d'Europe, en 2004, 2007 et 2009 ?
 
 ###### Description
 
@@ -47,3 +46,9 @@ Il a remporté le championnat du monde de patinage artistique en 2007, devenant 
 Fait étonnant : [[Brian Joubert]] est le premier patineur au monde à avoir réussi une combinaison de 16 sauts différents en compétition, un exploit accompli lors du Trophée de France en 2006. 
 
 Il a également été sept fois champion d'Europe et huit fois champion de France dans sa carrière.
+
+###### Archives questions
+
+Quel athlète a popularisé un programme de [[patinage artistique]] incluant un quadruple Lutz lors des compétitions internationales, notamment au début des années [[2000]] ? <!-- cm003 archivée 2026-11-23 -->
+
+Quel sportif a été surnommé le "Gladiateur" en raison de son style dynamique sur la glace et qui a remporté trois fois le championnat d'Europe, dont la première en [[2004]] à [[Budapest]] ? <!-- cm003 remplacée 2026-11-23 -->

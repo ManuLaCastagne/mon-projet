@@ -23,7 +23,7 @@ culture_g_score: 72
 culture_g_justification: "Ballon d'or 2026, capitaine et buteur de l'Angleterre : figure majeure du football mondial."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Harry Kane](https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Kane_in_Russia_2.jpg)
 

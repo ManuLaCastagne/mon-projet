@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Son agression liée à l’affaire Tonya Harding et les Jeux de Lillehammer lui donnent une forte présence dans les quiz sportifs et médiatiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Nancy Kerrigan](https://upload.wikimedia.org/wikipedia/commons/8/86/Nancy_Kerrigan_1995.jpg)
 

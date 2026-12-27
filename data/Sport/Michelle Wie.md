@@ -25,12 +25,13 @@ nationalite:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Golfeuse au parcours original mais relativement peu fréquente dans les quiz généralistes hors des questions sur ses records de précocité."
+revue_claude: 2026-12-27
 ---
 ![Image de Michelle Wie](https://upload.wikimedia.org/wikipedia/commons/b/b3/Michelle_Wie_%288699508521%29.jpg)
 
 ###### Questions
 
-Quel prodige du golf a fait ses débuts professionnels à l'âge de 16 ans en [[2005]], devenant l'une des plus jeunes joueuses à rejoindre la [[LPGA]] ?
+Quelle golfeuse, née en octobre 1989 à [[Honolulu]], a annoncé son passage professionnel le 5 octobre 2005 ?
 
 Quelle golfeuse, originaire d'[[Honolulu]], a remporté l'[[U.S. Women's Open]] en [[2014]], marquant sa première victoire majeure en carrière ?
 
@@ -45,3 +46,7 @@ Elle est devenue célèbre pour avoir participé à un tournoi de la [[PGA]] en 
 En 2003, elle a remporté le [[U.S. Women's Amateur Public Links]], devenant ainsi la plus jeune gagnante de l'histoire de ce tournoi à 13 ans. 
 
 Un fait étonnant sur [[Michelle Wie]] est qu'elle a obtenu son diplôme universitaire à l'[[Université Stanford]] en 2012, tout en maintenant sa carrière professionnelle active depuis qu'elle a rejoint le circuit en 2005.
+
+###### Archives questions
+
+Quel prodige du golf a fait ses débuts professionnels à l'âge de 16 ans en [[2005]], devenant l'une des plus jeunes joueuses à rejoindre la [[LPGA]] ? <!-- cm003 remplacée 2026-11-23 -->

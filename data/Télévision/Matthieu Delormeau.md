@@ -29,7 +29,7 @@ culture_g_score: 35
 culture_g_justification: "Chroniqueur de téléréalité connu d'un public ciblé, dont les apparitions fournissent surtout des questions ponctuelles."
 revue_claude: 2026-12-22
 ---
-![Image de Matthieu Delormeau](https://upload.wikimedia.org/wikipedia/commons/a/ac/Matthieu_delormeau_boxeur.jpg)
+<!-- image archivée (cm037), signalée par le PO : https://upload.wikimedia.org/wikipedia/commons/a/ac/Matthieu_delormeau_boxeur.jpg -->
 
 ###### Questions
 

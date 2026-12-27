@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Patineuse française reconnue en danse sur glace, mais ses apparitions en quiz restent assez spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Nathalie Péchalat](https://upload.wikimedia.org/wikipedia/commons/8/8a/Jielbeaumadier_Pechalat_Bourzat_Bompard_2010.jpg)
 

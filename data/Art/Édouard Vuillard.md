@@ -35,7 +35,8 @@ culture_g_score: 47
 culture_g_justification: "Peintre notable des Nabis, Vuillard demeure cependant une connaissance spécialisée, avec une fréquence limitée dans les quiz généralistes."
 revue_claude: 2026-12-01
 ---
-![Image de Édouard Vuillard](https://upload.wikimedia.org/wikipedia/commons/0/07/%28Albi%29_Romain_Coolus_%281906%29_-_Edouard_Vuillard_-_Mus%C3%A9e_d%27Orsay.jpg)
+![Image de Édouard Vuillard](https://upload.wikimedia.org/wikipedia/commons/b/b2/%C3%89douard_Vuillard_001.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/07/%28Albi%29_Romain_Coolus_%281906%29_-_Edouard_Vuillard_-_Mus%C3%A9e_d%27Orsay.jpg -->
 
 ###### Questions
 

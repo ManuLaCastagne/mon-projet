@@ -33,7 +33,8 @@ culture_g_score: 84
 culture_g_justification: "Grande icône de la chanson francophone, fréquemment associée à ses tubes, son parcours international, ses origines et sa carrière d’actrice."
 revue_claude: 2026-11-25
 ---
-![Image de Dalida](https://upload.wikimedia.org/wikipedia/commons/0/0b/Lettre_de_Dalida.png)
+![Image de Dalida](https://upload.wikimedia.org/wikipedia/commons/b/b2/Dalida_1961.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0b/Lettre_de_Dalida.png -->
 
 ###### Questions
 

@@ -31,7 +31,8 @@ culture_g_justification: "Orlan est une artiste contemporaine marquante pour l'a
 ---
 
 
-![Image de Orlan](https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_ORLAN.jpg)
+![Image de Orlan](https://upload.wikimedia.org/wikipedia/commons/5/59/ORLAN_par_Claude_Truong-Ngoc_2013.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_ORLAN.jpg -->
 
 ###### Questions
 

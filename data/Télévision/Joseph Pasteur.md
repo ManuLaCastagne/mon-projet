@@ -30,7 +30,8 @@ culture_g_score: 43
 culture_g_justification: "Journaliste et animateur de l'ancienne télévision française, susceptible d'apparaître ponctuellement mais peu incontournable."
 revue_claude: 2026-12-22
 ---
-![Image de Joseph Pasteur](https://upload.wikimedia.org/wikipedia/commons/2/27/Fran%C3%A7oise_Foliot_-_Mus%C3%A9e_Pasteur_-_Portrait_de_Jean-Joseph_Pasteur.jpg)
+![Image de Joseph Pasteur](https://upload.wikimedia.org/wikipedia/commons/c/c7/Pr%C3%A9sentation_TF1%2B.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/27/Fran%C3%A7oise_Foliot_-_Mus%C3%A9e_Pasteur_-_Portrait_de_Jean-Joseph_Pasteur.jpg -->
 
 ###### Questions
 

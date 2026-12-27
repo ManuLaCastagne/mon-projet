@@ -22,6 +22,7 @@ culture_g_justification: "Succès français récent, encore trop contemporain et
 revue_claude: 2026-12-21
 actualite: 2025
 ---
+![Image de L'Amour Ouf](https://upload.wikimedia.org/wikipedia/commons/b/be/L%27amour_ouf_%282024%29.png)
 
 ![Image de L'Amour Ouf]()
 

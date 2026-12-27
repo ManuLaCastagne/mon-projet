@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sprinteuse française médaillée, surtout pertinente pour quelques questions sur l’athlétisme national et les relais."
+revue_claude: 2026-12-27
 ---
 ![Image de Muriel Hurtis](https://upload.wikimedia.org/wikipedia/commons/6/60/Muriel_Hurtis_French_Athletics_Championships_2013_n02.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Sprinteuse française médaillée, surtout pertinente 
 Quelle athlète française a remporté la médaille d'or au 200 mètres lors des Championnats d'Europe d'[[Athlétisme]] de [[2002]] à [[Munich]] ?
 
 Qui a fait partie de l'équipe féminine de [[relais]] 4 × 100 mètres qui a décroché la médaille d'or aux [[Championnats du monde d'athlétisme]] en [[2003]] à [[Paris]] ?
-
-Quel membre de l'équipe de [[France]] a remporté sa dernière médaille d'or en [[2013]] aux [[Championnats d'Europe en salle]] dans l'épreuve du relais 4 × 400 mètres ?
 
 ###### Description
 
@@ -45,3 +44,7 @@ Elle a remporté la médaille d'or du 200 mètres aux Championnats du monde en s
 Fait étonnant, peu de gens savent qu'elle a également détenu le record du monde du relais 4x200 mètres en 2005, un exploit rarement médiatisé. 
 
 De plus, Muriel a joué un rôle clé dans la victoire de l'équipe française au relais 4x100 mètres lors des Championnats d'Europe d'athlétisme à [[Göteborg]] en 2006.
+
+###### Archives questions
+
+Quel membre de l'équipe de [[France]] a remporté sa dernière médaille d'or en [[2013]] aux [[Championnats d'Europe en salle]] dans l'épreuve du relais 4 × 400 mètres ? <!-- cm003 archivée 2026-11-23 -->

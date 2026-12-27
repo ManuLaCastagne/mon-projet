@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand champion de boxe et adversaire de Sugar Ray Leonard, mais moins connu du grand public francophone que les figures les plus célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Thomas Hearns](https://upload.wikimedia.org/wikipedia/commons/1/18/Thomas_Hearns_2.jpg)
 
@@ -35,8 +36,6 @@ culture_g_justification: "Grand champion de boxe et adversaire de Sugar Ray Leon
 Quel boxeur est devenu en [[1987]] le premier de l'histoire à remporter des titres mondiaux dans quatre catégories de poids différentes, passant de [[poids welters]] à [[poids mi-lourds]] ?
 
 Quel athlète a combattu contre [[Sugar Ray Leonard]] dans le célèbre match surnommé "The Showdown" en [[1981]], un des affrontements emblématiques de l'histoire de la boxe professionnelle ?
-
-Quel sportif a gagné le titre de [[Boxeur de l'année]] décerné par le magazine [[The Ring]] en [[1980]] après une série de performances exceptionnelles dans le ring ?
 
 ###### Description
 
@@ -47,3 +46,7 @@ Il est célèbre pour avoir été le premier boxeur de l'histoire à remporter d
 C'est en 1985, lors du mythique combat contre [[Marvin Hagler]], surnommé "The War", que [[Thomas Hearns]] a tenu la vedette malgré sa défaite au troisième round. 
 
 Un fait surprenant est que Hearns a également tenté une incursion dans le catch professionnel en 1991, bien qu'il n'y ait pas poursuivi de carrière notable.
+
+###### Archives questions
+
+Quel sportif a gagné le titre de [[Boxeur de l'année]] décerné par le magazine [[The Ring]] en [[1980]] après une série de performances exceptionnelles dans le ring ? <!-- cm003 archivée 2026-11-23 -->

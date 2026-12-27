@@ -31,7 +31,8 @@ culture_g_score: 71
 culture_g_justification: "Actrice française de premier plan liée à Fellini, Demy et Un homme et une femme, avec plusieurs références classiques."
 revue_claude: 2026-11-24
 ---
-![Image de Anouk Aimée](https://upload.wikimedia.org/wikipedia/commons/8/81/Anouk_Aim%C3%A9e_-_Otto.png)
+![Image de Anouk Aimée](https://upload.wikimedia.org/wikipedia/commons/4/41/Anouk_Aim%C3%A9e_Harcourt_1952.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/81/Anouk_Aim%C3%A9e_-_Otto.png -->
 
 ###### Questions
 

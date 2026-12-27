@@ -30,7 +30,8 @@ culture_g_score: 40
 culture_g_justification: "Jean-Michel Wilmotte est un architecte contemporain reconnu en France, mais sa fréquence et son importance restent limitées dans les quiz généralistes."
 revue_claude: 2026-12-02
 ---
-![Image de Jean-Michel Wilmotte](https://upload.wikimedia.org/wikipedia/commons/a/a5/Rijksmuseum_Amsterdam_-_Atrium_2013_by_Cruz_y_Ortiz_Arquitectos_and_Jean-Michel_Wilmotte.jpg)
+![Image de Jean-Michel Wilmotte](https://upload.wikimedia.org/wikipedia/commons/c/c1/Festival_automobile_international_2013_-_Photocall_-_Jean-Michel_Wilmotte_-_002.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a5/Rijksmuseum_Amsterdam_-_Atrium_2013_by_Cruz_y_Ortiz_Arquitectos_and_Jean-Michel_Wilmotte.jpg -->
 
 ###### Questions
 

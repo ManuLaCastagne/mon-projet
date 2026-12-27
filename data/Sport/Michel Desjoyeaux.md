@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand navigateur français, régulièrement associé au Vendée Globe et à plusieurs courses majeures, mais dans un domaine spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Michel Desjoyeaux](https://upload.wikimedia.org/wikipedia/commons/a/ac/Transat_Jacques_Vabre_2013_-_Michel_Desjoyeaux_05.JPG)
 

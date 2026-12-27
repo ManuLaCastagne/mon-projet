@@ -32,7 +32,8 @@ culture_g_score: 40
 culture_g_justification: "Sculpteur animalier identifiable par l’Ours blanc, mais encore assez spécialisé dans les quiz généralistes."
 revue_claude: 2026-12-11
 ---
-![Image de François Pompon](https://upload.wikimedia.org/wikipedia/commons/9/9a/Musee_Francois_Pompon_in_Saulieu_%281%29.jpg)
+![Image de François Pompon](https://upload.wikimedia.org/wikipedia/commons/e/e5/Francois_Pompon%2C_circa_1918.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9a/Musee_Francois_Pompon_in_Saulieu_%281%29.jpg -->
 
 ###### Questions
 

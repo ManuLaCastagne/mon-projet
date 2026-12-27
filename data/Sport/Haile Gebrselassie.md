@@ -28,12 +28,13 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grande figure de l’athlétisme mondial, utile pour les questions sur l’Éthiopie, le fond et les records olympiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Haile Gebrselassie](https://upload.wikimedia.org/wikipedia/commons/8/82/Haile_Gebrselassie_en_2009.jpg)
 
 ###### Questions
 
-Quel athlète éthiopien a battu 26 records du monde de [[course de fond]] entre 1994 et 2008?
+Quel coureur éthiopien bat de nombreux records du monde, sur des distances allant du 2 000 mètres au marathon ?
 
 Qui a remporté la médaille d'or du [[10 000 mètres]] lors des [[Jeux olympiques de]] [[1996]] et [[2000]]? <!-- score: 4 -->
 
@@ -48,3 +49,7 @@ En 2008, il a battu son propre record du monde du marathon avec un temps de 2 he
 Fait fascinant, il avait l'habitude de courir 10 kilomètres pour se rendre à l'école chaque matin, ce qui a renforcé sa condition physique dès son plus jeune âge. 
 
 Reconnu pour sa domination dans les courses de fond, [[Haile Gebrselassie]] a remporté sa première médaille d'or olympique sur 10 000 mètres aux [[Jeux Olympiques]] d'Atlanta en 1996.
+
+###### Archives questions
+
+Quel athlète éthiopien a battu 26 records du monde de [[course de fond]] entre 1994 et 2008? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,16 +27,18 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et acteur du développement d’Avoriaz, Vuarnet est une bonne connaissance du ski et de l’aménagement sportif."
+revue_claude: 2026-12-27
 ---
-![Image de Jean Vuarnet](https://upload.wikimedia.org/wikipedia/commons/b/b5/2017-01-08_-_France_d%C3%A9c%C3%A8s_du_skieur_Jean_Vuarnet.ogg)
+![Image de Jean Vuarnet](https://upload.wikimedia.org/wikipedia/commons/b/bc/Jean_Vuarnet_visiting_Springfield%2C_Massachusetts.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b5/2017-01-08_-_France_d%C3%A9c%C3%A8s_du_skieur_Jean_Vuarnet.ogg -->
 
 ###### Questions
 
 Quel skieur français a remporté la médaille d'or en descente aux [[Jeux olympiques d'hiver]] de [[Squaw Valley]] en [[1960]] ?  
   
-Quel sportif a popularisé la position de ski appelée « {{tuck position}} » après son succès olympique en [[1960]] ?  
+Quel skieur français, champion olympique de descente en 1960, invente la position de recherche de vitesse dite « de l'œuf » ?
   
-Quel ancien champion de ski est devenu un pionnier dans la création de la station de ski d'[[Avoriaz]] en [[1960]] ?
+Quel ancien champion de ski crée la station d'[[Avoriaz]], puis lance le domaine des [[Portes du Soleil]] ?
 
 ###### Description
 
@@ -47,3 +49,9 @@ Champion olympique de descente lors des [[Jeux olympiques d'hiver]] de 1960 à [
 Après sa carrière sportive, il a cofondé la station de ski d'[[Avoriaz]] en 1966, faisant de lui un pionnier non seulement sur les pistes, mais aussi dans le développement de l'industrie du ski.
 
 Un fait peu connu est qu'[[Avoriaz]] a été conçue pour être une station piétonne dés la création, une approche avant-gardiste pour l'époque.
+
+###### Archives questions
+
+Quel sportif a popularisé la position de ski appelée « {{tuck position}} » après son succès olympique en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
+
+Quel ancien champion de ski est devenu un pionnier dans la création de la station de ski d'[[Avoriaz]] en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->

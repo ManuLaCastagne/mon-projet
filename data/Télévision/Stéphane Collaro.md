@@ -29,7 +29,8 @@ culture_g_score: 60
 culture_g_justification: "Animateur et humoriste marquant de la télévision française des années 1980, régulièrement mobilisable dans les questions sur les émissions cultes."
 revue_claude: 2026-12-05
 ---
-![Image de Stéphane Collaro](https://upload.wikimedia.org/wikipedia/commons/7/75/G%C3%A9rard_Majax%2C_17_d%C3%A9cembre_1975%2C_Fausses_Donnes.png)
+![Image de Stéphane Collaro](https://upload.wikimedia.org/wikipedia/commons/d/dd/StephaneCollaro-1975.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/75/G%C3%A9rard_Majax%2C_17_d%C3%A9cembre_1975%2C_Fausses_Donnes.png -->
 
 ###### Questions
 

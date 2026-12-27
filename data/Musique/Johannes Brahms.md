@@ -31,7 +31,8 @@ identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Compositeur romantique majeur, utile pour des questions sur le Requiem allemand, Schumann, la musique de chambre et la période romantique."
 ---
-![Image de Johannes Brahms](https://upload.wikimedia.org/wikipedia/commons/4/44/P%C3%B6rtschach_Johannes-Brahms-Promenade_Promenadenbad_Rutschenturm_29122015_9896.jpg)
+![Image de Johannes Brahms](https://upload.wikimedia.org/wikipedia/commons/1/11/Johannes_Brahms_1853.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/44/P%C3%B6rtschach_Johannes-Brahms-Promenade_Promenadenbad_Rutschenturm_29122015_9896.jpg -->
 
 ###### Questions
 

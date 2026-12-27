@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand nageur olympique identifiable, Ian Thorpe fournit plusieurs questions classiques de natation mais demeure spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Ian Thorpe](https://upload.wikimedia.org/wikipedia/commons/2/27/Ian_Thorpe_2012.jpg)
 

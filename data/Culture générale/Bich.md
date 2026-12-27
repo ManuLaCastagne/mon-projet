@@ -6,6 +6,7 @@ tags:
   - Italie
   - France
 date: 1914
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

@@ -23,12 +23,13 @@ questions:
  - En 1991, quelques années après avoir réalisé la traversée de l'Atlantique à la rame, quel navigateur breton réussit celle du Pacifique?
 culture_g_score: 60
 culture_g_justification: "Aventurier français associé à deux traversées océaniques à la rame, sujet mémorable mais cantonné à l'histoire des exploits sportifs."
+revue_claude: 2026-12-27
 ---
 ![Image de Gérard D'Aboville](https://upload.wikimedia.org/wikipedia/commons/3/31/Gerard-d-Aboville-on-living-deck-of-PlanetSolar.JPG)
 
 ###### Questions
 
-Quel aventurier et rameur français a été le premier à traverser l'[[océan Atlantique]] à la rame en solitaire, atteignant les côtes américaines en [[1980]] ?
+Quel navigateur est, en 1980, le premier Français à traverser l'[[océan Atlantique]] à la rame en solitaire ?
 
 Quel navigateur a accompli l'exploit de traverser l'[[océan Pacifique]] à la rame en solitaire, partant du [[Japon]] pour arriver aux [[États-Unis]] en [[1991]] ?
 
@@ -43,3 +44,7 @@ Il est reconnu pour avoir été le premier homme à traverser l'[[océan Atlanti
 Un fait étonnant est qu'en [[1991]], il a récidivé en traversant cette fois l'[[océan Pacifique]] à la rame, un périple de 134 jours, battant ainsi un record de distance pour ce type de voyage. 
 
 Son incroyable détermination et ses aventures ont fait de lui un héros du sport et une figure emblématique de la navigation en solitaire.
+
+###### Archives questions
+
+Quel aventurier et rameur français a été le premier à traverser l'[[océan Atlantique]] à la rame en solitaire, atteignant les côtes américaines en [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

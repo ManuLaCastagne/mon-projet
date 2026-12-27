@@ -28,7 +28,8 @@ identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "YouTubeuse française populaire auprès d'un public récent, mais encore peu représentée dans les quiz généralistes traditionnels."
 ---
-![Image de Natoo](https://upload.wikimedia.org/wikipedia/commons/a/ad/Natto_mixed.jpg)
+![Image de Natoo](https://upload.wikimedia.org/wikipedia/commons/6/65/Natoo_avantpremiere_grandrex.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ad/Natto_mixed.jpg -->
 
 ###### Questions
 

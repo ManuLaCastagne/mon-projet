@@ -27,15 +27,16 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Champion historique du cyclisme italien, intéressant pour le Giro et les records mais peu fréquent hors des quiz spécialisés."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Alfredo Binda](https://upload.wikimedia.org/wikipedia/commons/1/13/Alfredo_Binda_1927.jpg)
 
 ###### Questions
 
-Quel cycliste italien a remporté le [[Giro d'Italia]] à trois reprises avant 1930, marquant ainsi l'histoire du cyclisme avec des victoires en 1925, 1927 et 1928 ? <!-- score: 2 -->
+Quel cycliste italien a remporté cinq Tours d'Italie, dont le premier en 1925 ?
 
-Quel coureur a été le tout premier à remporter cinq fois le [[Tour de Lombardie]] entre 1925 et 1931, un record qui n'a été égalé qu'en 1974 par [[Fausto Coppi]] ?
+Quel coureur a remporté le [[Tour de Lombardie]] en 1925, 1926, 1927 et 1931 ?
 
 Quel cycliste a reçu l'équivalent de sa prime de course pour ne pas participer à l'édition 1930 du [[Giro d'Italia]], en raison de sa domination écrasante qui diminuait l'intérêt pour l'épreuve ?
 
@@ -48,3 +49,9 @@ Il est célèbre pour avoir remporté le [[Giro d'Italia]] à cinq reprises, ég
 Fait étonnant, en 1930, [[Alfredo Binda]] a reçu de l'argent des organisateurs du [[Giro d'Italia]] pour ne pas participer, car il dominait trop la compétition et ils souhaitaient voir d'autres cyclistes gagner.
 
 Il est également triple champion du monde sur route, remportant les titres en 1927, 1930 et 1932.
+
+###### Archives questions
+
+Quel cycliste italien a remporté le [[Giro d'Italia]] à trois reprises avant 1930, marquant ainsi l'histoire du cyclisme avec des victoires en 1925, 1927 et 1928 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
+
+Quel coureur a été le tout premier à remporter cinq fois le [[Tour de Lombardie]] entre 1925 et 1931, un record qui n'a été égalé qu'en 1974 par [[Fausto Coppi]] ? <!-- cm003 remplacée 2026-11-23 -->

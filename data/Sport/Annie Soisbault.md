@@ -30,6 +30,8 @@ culture_g_score: 27
 culture_g_justification: "Sportive française polyvalente et pionnière, mais trop peu connue pour constituer une priorité généraliste."
 revue_claude: 2026-12-02
 ---
+![Image de Annie Soisbault](https://upload.wikimedia.org/wikipedia/commons/2/26/Finish_tulpenrally%2C_dames_Soisbault_Ozanne_%28Frankrijk%29%2C_Bestanddeelnr_909-5167.jpg)
+
 ![Image de Annie Soisbault]()
 
 ###### Questions

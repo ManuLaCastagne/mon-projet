@@ -29,7 +29,8 @@ culture_g_score: 60
 culture_g_justification: "Peintre rococo français classique, régulièrement associé à Boucher, Pompadour, Fragonard et à plusieurs œuvres célèbres."
 revue_claude: 2026-12-23
 ---
-![Image de François Boucher](https://upload.wikimedia.org/wikipedia/commons/9/9c/Mus%C3%A9e_Ingres-Bourdelle_-_Pastorale_-_Fran%C3%A7ois_Boucher_-_Joconde06070000064.jpg)
+![Image de François Boucher](https://upload.wikimedia.org/wikipedia/commons/f/f9/Boucher_par_Gustav_Lundberg_1741.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9c/Mus%C3%A9e_Ingres-Bourdelle_-_Pastorale_-_Fran%C3%A7ois_Boucher_-_Joconde06070000064.jpg -->
 ###### Questions
 
 Quel artiste français du 18e siècle protégé par [[madame de Pompadour]] a réalisé la toile "[[Le Triomphe de Vénus]]" ?

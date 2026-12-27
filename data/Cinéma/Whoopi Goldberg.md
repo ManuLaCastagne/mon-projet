@@ -28,6 +28,7 @@ culture_g_justification: "Actrice très célèbre, régulièrement associée à 
 creation: cm033
 revue_claude: 2026-12-16
 ---
+![Image de Whoopi Goldberg](https://upload.wikimedia.org/wikipedia/commons/9/97/Whoopi_Goldberg_in_2024_%28cropped%29.jpg)
 
 ###### Questions
 

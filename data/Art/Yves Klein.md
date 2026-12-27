@@ -33,7 +33,8 @@ culture_g_score: 71
 culture_g_justification: "Artiste contemporain français très identifiable par le bleu Klein, les monochromes, les performances et le Nouveau Réalisme."
 revue_claude: 2026-12-01
 ---
-![Image de Yves Klein](https://upload.wikimedia.org/wikipedia/commons/8/8a/Musiktheater_im_Revier.jpg)
+![Image de Yves Klein](https://upload.wikimedia.org/wikipedia/commons/9/9b/Yves_Amu_Klein.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8a/Musiktheater_im_Revier.jpg -->
 
 ###### Questions
 

@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grande figure du tennis mondial, régulièrement interrogée pour ses titres, son style de jeu et ses célèbres emportements."
+revue_claude: 2026-12-26
 ---
 ![Image de John McEnroe](https://upload.wikimedia.org/wikipedia/commons/3/3a/US_Open_2009_4th_round_622.jpg)
 

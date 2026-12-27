@@ -28,6 +28,8 @@ culture_g_score: 31
 culture_g_justification: "Écrivaine et journaliste française contemporaine relativement peu présente dans les quiz généralistes malgré une œuvre abondante."
 revue_claude: 2026-12-21
 ---
+![Image de Madeleine Chapsal](https://upload.wikimedia.org/wikipedia/commons/f/f6/Madeleine_Chapsal_%281995%29_by_Erling_Mandelmann.jpg)
+
 ![Image de Madeleine Chapsal]()
 
 ###### Questions

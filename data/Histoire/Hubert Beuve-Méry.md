@@ -30,7 +30,8 @@ culture_g_score: 44
 culture_g_justification: "Fondateur du Monde, il est utile pour l’histoire de la presse française mais offre peu d’angles indépendants dans un quiz généraliste."
 revue_claude: 2026-12-26
 ---
-![Image de Hubert Beuve-Méry](https://upload.wikimedia.org/wikipedia/commons/4/47/Place_Hubert_Beuve_M%C3%A9ry_-_Ivry-sur-Seine_%28FR94%29_-_2021-01-17_-_1.jpg)
+![Image de Hubert Beuve-Méry](https://upload.wikimedia.org/wikipedia/commons/b/be/Hubert_Beuve-M%C3%A9ry_%281969%29_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/47/Place_Hubert_Beuve_M%C3%A9ry_-_Ivry-sur-Seine_%28FR94%29_-_2021-01-17_-_1.jpg -->
 
 ###### Questions
 

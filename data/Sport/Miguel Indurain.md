@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Ses cinq Tours de France consécutifs en font une référence classique du cyclisme, avec toutefois des angles assez concentrés."
+revue_claude: 2026-12-27
 ---
 ![Image de Miguel Indurain](https://upload.wikimedia.org/wikipedia/commons/9/94/Miguel_Indurain_2.jpg)
 
@@ -34,7 +35,7 @@ Quel cycliste espagnol a remporté le [[Tour de France]] cinq fois consécutivem
 
 Quel sportif a gagné le [[Giro d'Italia]] en [[1992]] et [[1993]] tout en réalisant le doublé avec le [[Tour de France]] ces mêmes années ?
 
-Qui est le premier cycliste à avoir remporté les deux épreuves de contre-la-montre et de course sur route aux [[Championnat du Monde de Cyclisme sur Route]] en [[1995]] ?
+Quel coureur espagnol est champion du monde du contre-la-montre en 1995, puis champion olympique de la discipline en 1996 ?
 
 ###### Description
 
@@ -45,3 +46,7 @@ Il est devenu célèbre pour avoir remporté consécutivement le [[Tour de Franc
 Un fait étonnant peu connu est qu'en plus de ses succès sur route, il détenait le record de l'heure entre 1994 et 1996, couvrant une distance impressionnante de 53,040 kilomètres.
 
 [[Miguel Indurain]] est également le premier et unique cycliste à avoir remporté, la même année, le [[Tour de France]] et le [[Giro d'Italia]] en 1992 et 1993.
+
+###### Archives questions
+
+Qui est le premier cycliste à avoir remporté les deux épreuves de contre-la-montre et de course sur route aux [[Championnat du Monde de Cyclisme sur Route]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->

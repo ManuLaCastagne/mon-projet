@@ -31,6 +31,7 @@ culture_g_justification: "Légende de la country, autrice d'I Will Always Love Y
 creation: cm080
 actualite: 2026
 ---
+![Image de Dolly Parton](https://upload.wikimedia.org/wikipedia/commons/d/d8/Dolly_Parton_accepting_Liseberg_Applause_Award_2010_portrait.jpg)
 
 ###### Questions
 

@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grande championne olympique et figure historique du patinage, mais principalement mobilisée dans des questions sportives spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Sonja Henie](https://upload.wikimedia.org/wikipedia/commons/a/ad/Sonja_Henie_1942.jpg)
 
@@ -37,8 +38,6 @@ culture_g_justification: "Grande championne olympique et figure historique du pa
 Quelle championne de patinage artistique, née en 1912, a remporté trois médailles d'or olympiques consécutives en [[1928]], [[1932]] et [[1936]] ?
 
 Qui est la patineuse, également connue pour être une actrice hollywoodienne, ayant gagné dix titres mondiaux consécutifs entre [[1927]] et [[1936]] ?
-
-Quelle Norvégienne a révolutionné le sport du patinage artistique en introduisant les costumes somptueux et une chorégraphie élaborée aux compétitions internationales dans les années 1930 ?
 
 ###### Description
 
@@ -49,3 +48,7 @@ Elle a remporté sa première médaille d'or olympique en 1928 à seulement 15 a
 Un fait étonnant est que [[Sonja Henie]] a remporté un total de dix championnats du monde consécutifs, de 1927 à 1936, un record encore inégalé dans le patinage artistique. 
 
 En dehors de sa carrière sportive, elle a également connu un grand succès à [[Hollywood]], devenant l'une des stars de cinéma les mieux payées des années 1930.
+
+###### Archives questions
+
+Quelle Norvégienne a révolutionné le sport du patinage artistique en introduisant les costumes somptueux et une chorégraphie élaborée aux compétitions internationales dans les années 1930 ? <!-- cm003 archivée 2026-11-23 -->

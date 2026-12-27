@@ -30,7 +30,8 @@ culture_g_score: 36
 culture_g_justification: "Intellectuel et journaliste important dans certains milieux, mais trop spécialisé pour les quiz généralistes fréquents."
 revue_claude: 2026-11-24
 ---
-![Image de Maurice Clavel](https://upload.wikimedia.org/wikipedia/commons/b/b5/Frontignan_plaque_Clavel.jpg)
+![Image de Maurice Clavel](https://upload.wikimedia.org/wikipedia/commons/d/d0/Maurice_CLAVEL_-_Wikimedia.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b5/Frontignan_plaque_Clavel.jpg -->
 
 ###### Questions
 

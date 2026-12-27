@@ -30,7 +30,8 @@ culture_g_score: 64
 culture_g_justification: "Pionnier du commentaire cycliste et du journalisme sportif, utile pour les questions sur le Tour de France et la télévision sportive."
 revue_claude: 2026-12-10
 ---
-![Image de Robert Chapatte](https://upload.wikimedia.org/wikipedia/commons/b/bd/S%C3%A9pulture_de_Robert_Chapatte.jpg)
+![Image de Robert Chapatte](https://upload.wikimedia.org/wikipedia/commons/8/84/RobertChapatte-StudioHarcourt-1960.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/S%C3%A9pulture_de_Robert_Chapatte.jpg -->
 
 ###### Questions
 

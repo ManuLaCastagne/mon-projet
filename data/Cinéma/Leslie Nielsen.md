@@ -32,7 +32,8 @@ culture_g_score: 64
 culture_g_justification: "Acteur fortement associé à la parodie et à deux franchises populaires, mais d'importance culturelle et de fréquence intermédiaires."
 revue_claude: 2026-12-16
 ---
-![Image de Leslie Nielsen](https://upload.wikimedia.org/wikipedia/commons/0/0d/Leslie_Nielsen.jpg)
+![Image de Leslie Nielsen](https://upload.wikimedia.org/wikipedia/commons/d/dd/Leslie_Nielsen_1970.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/0d/Leslie_Nielsen.jpg -->
 
 ###### Questions
 
