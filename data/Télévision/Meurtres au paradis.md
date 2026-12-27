@@ -11,13 +11,17 @@ indice_1:
 indice_2:
   - enquêteur britannique
 indice_3:
-  - meurtres mystérieux
+  - "Créée par Robert Thorogood"
+indice_3_archive_cm102:
+  - "meurtres mystérieux"
 indice_4:
   - police locale
 indice_5:
   - humour et drame
 indice_6:
-  - soleil et plage
+  - "Tournée en Guadeloupe"
+indice_6_archive_cm102:
+  - "soleil et plage"
 questions:
   - En 2020, dans quelle série ayant pour cadre une île des Caraïbes l'inspecteur Neville Parker a-t-il remplacé l'inspecteur Jack Mooney?
 pays:
@@ -25,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Série policière britannique durablement populaire, mais généralement limitée à quelques questions sur ses personnages et son décor caribéen."
+revue_claude: 2026-12-27
 ---
 ![Image de Meurtres au paradis](https://upload.wikimedia.org/wikipedia/commons/c/c1/Discovrs_fait_av_roy_par_Mathavlt%2C_n%27aguieres_venu_de_Paradis._Au_Louure%2C_le_premier_iour_d%27Auril%2C_1605_..._%28IA_discovrsfaitavro00math%29.pdf)
 
