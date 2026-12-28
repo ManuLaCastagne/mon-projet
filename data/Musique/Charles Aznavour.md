@@ -31,16 +31,17 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument de la chanson francophone et figure internationale, abondamment exploitable par ses chansons, ses origines, sa carrière et son rôle diplomatique."
+revue_claude: 2026-12-28
 ---
 ![Image de Charles Aznavour](https://upload.wikimedia.org/wikipedia/commons/2/2b/2014.06.23._Charles_Aznavour_Fot_Mariusz_Kubik_01.jpg)
 
 ###### Questions
 
-Quel chanteur et compositeur, dont le nom de naissance est [[Shahnour Vaghinag Aznavourian]], a vendu plus de 100 millions de disques dans 80 pays à travers le monde au cours de sa carrière?
+Quel chanteur compose en 1965 la musique de « La Bohème », sur des paroles de [[Jacques Plante (parolier)|Jacques Plante]] ?
 
-Quel artiste franco-arménien a été nommé ambassadeur d'[[Arménie]] en [[Suisse]] en 2009 tout en continuant sa carrière musicale?
+Quel chanteur français accepte en février 2009 le poste d'ambassadeur d'Arménie en Suisse, sur proposition du président arménien ?
 
-Quel célèbre chanteur a reçu une étoile sur le [[Hollywood Walk of Fame]] en 2017 pour sa contribution à l'industrie musicale internationale? <!-- score: 4 -->
+Quel chanteur reçoit en août 2017 son étoile sur le [[Hollywood Walk of Fame]], devant le Pantages Theatre ?
 
 ###### Description
 

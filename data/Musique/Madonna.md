@@ -31,16 +31,17 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale de la pop, omniprésente dans les quiz grâce à ses tubes, ses albums, ses records, ses controverses et ses spectacles."
+revue_claude: 2026-12-28
 ---
 ![Image de Madonna](https://upload.wikimedia.org/wikipedia/commons/5/5f/Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Quelle chanteuse a été intronisée au [[Rock and Roll Hall of Fame]] en 2008 pour avoir vendu plus de 300 millions d'albums dans le monde entier?
+Quelle chanteuse entre au [[Rock and Roll Hall of Fame]] en mars 2008, vingt-cinq ans après la sortie de son premier album ?
 
-Quel artiste a été la vedette principale du [[Super Bowl Halftime Show]] en 2012, attirant alors la plus grande audience télévisée pour cet événement dans l'histoire?
+Quelle chanteuse assure le 5 février 2012 à Indianapolis la [[Spectacle de la mi-temps du Super Bowl|mi-temps]] du Super Bowl XLVI, suivie par 114 millions de téléspectateurs ?
 
-Qui a débuté sa carrière avec le single "Everybody" en 1982, lançant sa renommée internationale dans le monde de la [[musique pop]]?
+Quelle chanteuse sort le 6 octobre 1982 son premier single, « Everybody », chez [[Sire Records]] ?
 
 ###### Description
 

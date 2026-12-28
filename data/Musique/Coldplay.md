@@ -22,6 +22,7 @@ indice_6:
   - A Head Full of Dreams
 culture_g_score: 84
 culture_g_justification: "Groupe britannique mondialement célèbre, régulièrement interrogé par ses albums, ses membres, ses tubes et ses apparitions publiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Coldplay](https://upload.wikimedia.org/wikipedia/commons/e/e8/Coldplay_and_Becca_Hatch.jpg)
 
@@ -31,9 +32,9 @@ Quel groupe britannique a sorti l'album [[A Rush of Blood to the Head]] en 2002 
 
 En 2002, à quel groupe de rock britannique emmené par le chanteur [[Chris Martin]] doit-on le tube "In my place"?
 
-Quel groupe a sorti leur premier album, "[[Parachutes]]" en 2000, et a propulsé le groupe sur la scène internationale avec le célèbre single "[[Yellow]]" ?
+Quel groupe britannique sort en 2000 son premier album, « [[Parachutes]] », porté par le single « [[Yellow]] » ?
 
-Quel groupe a joué lors de la cérémonie de clôture des [[Jeux olympiques d'été de 2012]] à [[Londres]] ?
+Quel groupe joue au stade olympique de Londres lors de la cérémonie de clôture des [[Jeux paralympiques d'été de 2012]] ?
 ###### Description
 
 [[Coldplay]] est un groupe de rock britannique fondé en 1996 à Londres par [[Chris Martin]] et [[Jonny Buckland]]. 

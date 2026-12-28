@@ -25,14 +25,15 @@ nationalite:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Vedette mondiale régulièrement interrogée pour sa musique, Destiny’s Child, le cinéma, les récompenses et son influence culturelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Beyoncé](https://upload.wikimedia.org/wikipedia/commons/1/17/Beyonc%C3%A9_at_The_Lion_King_European_Premiere_2019.png)
 
 ###### Questions
 
-Quel artiste a sorti l'album à succès [[Lemonade]] en 2016?
+Quelle chanteuse sort par surprise en 2016 son sixième album studio, « [[Lemonade]] » ?
 
-Quelle artiste a interprété le rôle principal du film [[Dreamgirls]] sorti en 2006?
+Quelle chanteuse incarne Deena Jones, personnage inspiré de [[Diana Ross]], dans le film « [[Dreamgirls]] » de [[Bill Condon]] ?
 
 Quelle artiste a été membre du groupe [[Destiny's Child]] avant de lancer sa carrière solo?
 

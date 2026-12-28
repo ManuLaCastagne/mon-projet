@@ -30,16 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure fondamentale du jazz, particulièrement rentable grâce à ses compositions, son orchestre, ses festivals, ses distinctions et son influence."
+revue_claude: 2026-12-28
 ---
 ![Image de Duke Ellington](https://upload.wikimedia.org/wikipedia/commons/0/0f/Duke_Ellington_at_the_Hurricane_Club_1943.jpg)
 
 ###### Questions
 
-Quel célèbre musicien de jazz a composé la suite orchestrale "Afro-Eurasian Eclipse" en 1971, une œuvre qui explore les influences culturelles mondiales ?
+Quel chef d'orchestre relance sa carrière au festival de jazz de Newport en 1956, grâce au long solo de [[Paul Gonsalves]] dans « Diminuendo and Crescendo in Blue » ?
 
-Quel pionnier du jazz a dirigé le célèbre [[Newport Jazz Festival]] en 1956, marquant un tournant dans sa carrière avec une prestation électrisante ?
-
-Quel auteur de "Mood Indigo" a été honoré en 1969 par le [[Président Richard Nixon]] avec la [[Médaille Présidentielle de la Liberté]] pour sa contribution exceptionnelle à la musique américaine ?
+Quel auteur de « Mood Indigo » reçoit en 1969 la [[Médaille présidentielle de la Liberté]] des mains de [[Richard Nixon]] ?
 
 ###### Description
 

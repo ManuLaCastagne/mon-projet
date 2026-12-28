@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure fondatrice du jazz manouche, souvent citée pour son handicap, le Quintette du Hot Club de France, Grappelli et ses standards."
+revue_claude: 2026-12-28
 ---
 ![Image de Django Reinhardt](https://upload.wikimedia.org/wikipedia/commons/f/f5/Django_Reinhardt_%28Gottlieb_07301%29.jpg)
 
 ###### Questions
 
-Quel célèbre guitariste de jazz d'origine belge est devenu une légende malgré un accident en 1928 qui a partiellement paralysé deux de ses doigts de la main gauche ?
+Quel guitariste de jazz, né en Belgique en 1910, garde la main gauche mutilée après l'incendie de sa roulotte à Saint-Ouen en 1928 ?
 
 Quel pionnier du jazz manouche a co-fondé le [[Quintette du Hot Club de France]] avec le violoniste [[Stéphane Grappelli]] en 1934 ?
 
-Quel musicien a composé le célèbre standard de jazz "[[Nuages]]" en 1940, qui est devenu un hymne officieux en France pendant la [[Seconde Guerre mondiale]] ?
+Quel guitariste enregistre en 1940 avec [[Hubert Rostaing]] « [[Nuages]] », grand succès du Paris de l'Occupation ?
 
 ###### Description
 

@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Figure fondamentale du jazz et de l’histoire afro-américaine, notamment grâce à Strange Fruit et à son parcours tragique."
+revue_claude: 2026-12-28
 ---
 ![Image de Billie Holiday](https://upload.wikimedia.org/wikipedia/commons/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg)
 
 ###### Questions
 
-Qui interprète "Strange Fruit" en 1939 et aborde le sujet du lynchage des Afro-Américains en [[Amérique]] ? <!-- score: 5 -->
+Quelle chanteuse enregistre en 1939 « Strange Fruit », chanson qui dénonce le lynchage des Afro-Américains ?
 
-Quelle artiste s'est engagée avec un label en 1944, la même année où elle a enregistré son célèbre morceau "Lover Man" ? <!-- score: 5 -->
+Quelle chanteuse signe en 1944 chez [[Decca Records|Decca]], où « Lover Man » devient l'un des titres de son répertoire ?
 
-Quelle chanteuse a joué dans le film "New Orleans" ? <!-- score: 5 -->
+Quelle chanteuse de jazz tourne pour [[Arthur Lubin]] dans le film « New Orleans », aux côtés de [[Louis Armstrong]] ?
 ###### Description
 
 [[Billie Holiday]], de son vrai nom [[Eleanora Fagan]], est une chanteuse emblématique du jazz américain, née en 1915 à [[Philadelphie]]. 

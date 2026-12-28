@@ -24,7 +24,7 @@ questions:
  - En 1964, dans quelle chanson s'exclame-t-il  "Oh! C'est haut, c'est haut, New York"?
 culture_g_score: 100
 culture_g_justification: "New York est une référence incontournable, mobilisable en géographie, histoire, culture populaire, musique, économie et politique."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-28
 ---
 ![Image de New York USA](https://upload.wikimedia.org/wikipedia/commons/3/3d/New_York_City_%28New_York%2C_USA%29%2C_Manhattan_--_2012_--_6703.jpg)
 
@@ -32,9 +32,9 @@ revue_claude: 2026-12-03
 
 Dans quelle ville [[Bob Dylan]] a-t-il enregistré à l'automne 1961 son premier album, sorti chez Columbia en 1962 ?
 
-Quelle ville a vu la naissance du célèbre mouvement musical connu sous le nom de [[Hip-hop]] dans les années 1970 ?
+Dans quelle ville le [[Hip-hop|hip-hop]] naît-il dans les années 1970, dans le quartier du [[Bronx]] ?
 
-Dans quelle ville s'est déroulé le concert historique de [[Central Park]] de [[Simon & Garfunkel]] en 1981 ?
+Dans quelle ville [[Simon & Garfunkel]] donnent-ils le 19 septembre 1981 un concert gratuit devant plus de 500 000 personnes ?
 
 ###### Description
 
