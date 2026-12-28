@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la soul américaine, associée à des chansons, albums, événements biographiques et distinctions souvent quizables."
+revue_claude: 2026-12-28
 ---
 ![Image de Otis Redding](https://upload.wikimedia.org/wikipedia/commons/f/f0/Otis_Redding_%282%29.png)
 
 ###### Questions
 
-Quel chanteur de soul a enregistré l'album live légendaire "[[Live in Europe]]" en 1967 peu avant sa mort tragique ?
+Quel chanteur de soul publie en 1967 « [[Live in Europe]] », enregistré à Londres et à Paris, dernier album paru de son vivant ?
 
-Quelle légende de la musique soul a interprété le titre iconique "[[[[Sittin']] on the Dock of the Bay]]", qui est devenu le premier single posthume à atteindre la première place du [[Billboard Hot 100]] en 1968 ? <!-- score: 4 -->
+Quel chanteur de soul signe « [[Sittin' On the Dock of the Bay]] », premier numéro un posthume du [[Billboard Hot 100]], en 1968 ?
 
-Quel artiste a été introduit à titre posthume au [[Rock and Roll Hall of Fame]] en 1989, célébrant son impact durable sur la musique soul et rock ?
+Quel chanteur de soul, mort en 1967, entre au [[Rock and Roll Hall of Fame]] en 1989 ?
 
 ###### Description
 

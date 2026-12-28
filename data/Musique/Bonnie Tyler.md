@@ -30,7 +30,7 @@ identite: verifiee
 culture_g_score: 64
 culture_g_justification: "Chanteuse identifiée par plusieurs tubes internationaux, mais dont les autres angles restent relativement limités."
 actualite: 2026
-revue_claude: 2026-12-26
+revue_claude: 2026-12-28
 ---
 ![Image de Bonnie Tyler](https://upload.wikimedia.org/wikipedia/commons/b/b9/Bonnie_Tyler%2C_ESC2013_press_conference_02_%28cropped%29.jpg)
 

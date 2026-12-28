@@ -24,16 +24,17 @@ questions:
  - Titre de Serge Gainsbourg comprenant les paroles "Comme dit si bien Verlaine au vent mauvais", je suis…
 culture_g_score: 69
 culture_g_justification: "Classique de Gainsbourg régulièrement identifiable par son titre, sa date et son contexte sentimental, malgré des angles limités."
+revue_claude: 2026-12-28
 ---
 ![Image de Je suis venu te dire que je m'en vais](https://upload.wikimedia.org/wikipedia/commons/e/e0/Leblanc_-_Les_troix_yeux%2C_paru_dans_Je_sais_tout%2C_1919.djvu)
 
 ###### Questions
 
-Quelle chanson de [[Serge Gainsbourg]] sortie en 1973 a été inspirée par sa rupture avec [[Jane Birkin]] ?
+Quelle chanson de [[Serge Gainsbourg]], sortie en 1973, fait entendre les pleurs de [[Jane Birkin]], enregistrés pour l'effet dramatique ?
 
-Quelle chanson est un classique de la musique française qui a atteint la première place en France en 1973 ?
+Quelle chanson de [[Serge Gainsbourg]], qui cite des vers de « [[Chanson d'automne]] » de [[Paul Verlaine]], sort en 1973 peu après son premier infarctus ?
 
-Quel titre de chanson de [[Serge Gainsbourg]] évoque un adieu avec des paroles poétiques et mélancoliques ? <!-- score: 4 -->
+Quelle chanson sort en octobre 1973 comme unique single de l'album « [[Vu de l'extérieur]] » de [[Serge Gainsbourg]] ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteuse emblématique des Rita Mitsouko, utile pour quelques questions sur le rock français, le duo et la scène alternative."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 actualite: 2026
 ---
 ![Image de Catherine Ringer](https://upload.wikimedia.org/wikipedia/commons/f/fc/Les_Rita_Mitsouko_f7122439.jpg)

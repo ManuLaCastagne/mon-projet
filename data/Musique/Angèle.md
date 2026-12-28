@@ -24,6 +24,7 @@ indice_6 :
   - Tout oublié avec Roméo Elvis
 culture_g_score: 72
 culture_g_justification: "Angèle est une référence majeure de la pop francophone récente, régulièrement associée à Brol, ses tubes et sa famille artistique."
+revue_claude: 2026-12-28
 ---
 ![Image de Angèle](https://upload.wikimedia.org/wikipedia/commons/9/9a/Ang%C3%A8le_Cannes_2019.jpg)
 
@@ -33,11 +34,11 @@ Quel est le prénom de la chanteuse belge qui a sorti l'album "[[Brol]]" en 2018
 
 Qui est l'artiste ayant collaboré avec [[Dua Lipa]] pour la chanson "[[Fever]]" en 2020 ?
 
-Quel est le prénom de l'interprète du single "[[Balance ton quoi]]" qui a été certifié disque de diamant en 2021 ?
+Quelle chanteuse belge dénonce le sexisme dans « [[Balance ton quoi]] », dont le clip sort en avril 2019 ?
 
 Quelle artiste a interprété en 2018 le duo « [[Tout oublier]] » avec son frère [[Roméo Elvis]] ?
 
-Quelle chanteuse a lancé sa carrière avec la chanson virale "[[La Loi de Murphy]]" sortie en novembre 2017?
+Quelle chanteuse belge publie fin 2017 son premier single, « [[La Loi de Murphy]] » ?
 
 ###### Description
 

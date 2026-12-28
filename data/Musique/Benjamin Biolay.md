@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur et producteur important de la chanson française contemporaine, régulièrement relié aux Victoires et à Henri Salvador."
+revue_claude: 2026-12-28
 ---
 ![Image de Benjamin Biolay](https://upload.wikimedia.org/wikipedia/commons/a/a1/Benjamin_Biolay_at_Berlinale_2022_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel artiste a reçu une [[Victoire de la Musique]] pour l'album de l'année en 2017 avec "[[Palermo Hollywood]]"?
+Quel chanteur remporte en 2017 la Victoire de l'album de chansons pour « [[Palermo Hollywood]] » ?
 
-Quel chanteur a contribué à la bande originale du film "[[Clara et moi]]" sorti en 2004?
+Quel chanteur écrit en 2004 la bande originale du film « [[Clara et moi]] » d'[[Arnaud Viard]] ?
 
-Qui a collaboré avec [[Henri Salvador]] pour l'album à succès "[[Chambre avec vue]]" en 2000?
+Quel chanteur coécrit avec [[Keren Ann]] les titres de l'album « [[Chambre avec vue]] » d'[[Henri Salvador]], en 2000 ?
 
 ###### Description
 

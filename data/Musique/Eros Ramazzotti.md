@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette italienne bien connue dans l'espace francophone, mais principalement interrogée à travers quelques succès de pop internationale."
+revue_claude: 2026-12-28
 ---
 ![Image de Eros Ramazzotti](https://upload.wikimedia.org/wikipedia/commons/4/4b/Eros_Ramazzotti_%2821738687382%29_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel chanteur italien a dévoilé son premier album, "[[Cuori agitati]]", en 1985, et s'est rapidement imposé sur la scène internationale ?
+Quel chanteur italien publie en 1985 son premier album, « [[Cuori agitati]] » ?
 
-Qui a interprété la chanson "[[Cose della vita]]" en duo avec [[Tina Turner]] lors de sa réédition en 1997, marquant une collaboration mémorable ?
+Quel chanteur italien enregistre en 1997 une nouvelle version de « [[Cose della vita]] » en duo avec [[Tina Turner]] ?
 
-Quel artiste a remporté le concours [[Festival di Sanremo]] dans la catégorie jeunes avec le titre "[[Terra promessa]]" en 1984 avant de rencontrer un immense succès international ? <!-- score: 3 -->
+Quel chanteur remporte en 1984 la section « voix nouvelles » du [[Festival di Sanremo]] avec « [[Terra promessa]] » ?
 
 ###### Description
 

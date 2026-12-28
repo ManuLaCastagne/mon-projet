@@ -30,17 +30,18 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Compositeur romantique majeur, utile pour des questions sur le Requiem allemand, Schumann, la musique de chambre et la période romantique."
+revue_claude: 2026-12-28
 ---
 ![Image de Johannes Brahms](https://upload.wikimedia.org/wikipedia/commons/1/11/Johannes_Brahms_1853.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/44/P%C3%B6rtschach_Johannes-Brahms-Promenade_Promenadenbad_Rutschenturm_29122015_9896.jpg -->
 
 ###### Questions
 
-Quel compositeur allemand a écrit un célèbre [[Requiem]] en [[langue allemande]] en 1868, un fait inhabituel pour l'époque où le latin était la norme pour ce type d'œuvre?
+Quel compositeur a écrit en 1868 un [[Requiem]] sur des extraits de la Bible en [[langue allemande]], et non sur le texte latin ?
 
-Quel compositeur a débuté sa carrière en jouant dans des tavernes à [[Hambourg]] pour aider sa famille financièrement avant d'être reconnu comme l'un des plus grands compositeurs de l'époque romantique?
+Quel compositeur, né à [[Hambourg]] en 1833, joue du piano dès l'âge de treize ans dans les tavernes de sa ville ?
 
-Quel grand compositeur a été pris sous l'aile du couple mythique [[Robert Schumann]] et [[Clara Schumann]] dès 1853, ce qui a considérablement influencé sa carrière musicale?
+Quel jeune compositeur, accueilli en 1853 par [[Robert Schumann]] et [[Clara Schumann]], est salué par Robert dans l'article « Voies nouvelles » ?
 
 ###### Description
 

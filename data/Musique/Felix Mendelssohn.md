@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Compositeur romantique régulièrement associé à Bach, au Songe d'une nuit d'été, à Leipzig et à plusieurs œuvres orchestrales."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-28
 ---
 ![Image de Felix Mendelssohn](https://upload.wikimedia.org/wikipedia/commons/3/38/Felix_Mendelssohn_Bartholdy.jpg)
 

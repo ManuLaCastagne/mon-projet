@@ -17,12 +17,13 @@ indice_5:
 indice_6:
 culture_g_score: 64
 culture_g_justification: "Artiste français très identifiable par son pseudonyme, son personnage scénique et ses Victoires, avec une portée surtout musicale et contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de M](https://upload.wikimedia.org/wikipedia/commons/a/ad/2016_Phnom_Penh%2C_Pa%C5%82ac_Kr%C3%B3lewski%2C_Preah_Tineang_Phhochani_%2814%29.jpg)
 
 ###### Questions
 
-Quel chanteur sous alias né en 1971 a débuté en montant plusieurs groupes avec des amis ayant pour nom Pierre Souchon et Mathieu Boogaerts ? 
+Quel chanteur, fils de [[Louis Chedid]] et petit-fils de la poétesse [[Andrée Chedid]], se produit sous le nom d'une lettre de l'alphabet ?
 
 ###### Description
 

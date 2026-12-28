@@ -24,16 +24,17 @@ questions:
  - Type de chanteur dont la présence dans les églises jusqu'au XVIIe siècle s'explique par l'interdiction faite aux femmes d'accéder au choeur, je suis plus tard recherché...
 culture_g_score: 60
 culture_g_justification: "Notion classique de l’histoire de l’opéra et de la musique baroque, souvent associée à Farinelli, mais relativement spécialisée."
+revue_claude: 2026-12-28
 ---
 ![Image de Castrat](https://upload.wikimedia.org/wikipedia/commons/f/f4/LL-Q150_%28fra%29-Lepticed7-castrat.wav)
 
 ###### Questions
 
-Quel terme désigne les chanteurs mâles qui ont été castrés avant la puberté pour conserver leur voix aiguë, en vogue du XVIIe siècle jusqu'au XVIIIe siècle ?
+Quel nom porte un chanteur émasculé avant la puberté pour conserver une voix aiguë ?
 
 Quel type de chanteur fut [[Farinelli]], l'un des plus célèbres interprètes italiens du XVIIIe siècle, qui impressionna les cours royales et le public européen par sa virtuosité vocale ?
 
-Quels chanteurs étaient utilisés dans les opéras et les églises, particulièrement à l'époque [[baroque]], où leur popularité déclina après une interdiction imposée en [[Italie]] en 1870 ?
+Quel type de chanteur était [[Alessandro Moreschi]], le seul de son espèce dont on possède des enregistrements, réalisés en 1902-1904 ?
 
 ###### Description
 

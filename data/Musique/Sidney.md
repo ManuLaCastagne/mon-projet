@@ -24,15 +24,16 @@ questions:
  - Quel DJ et danseur d'origine antillaise est devenu le 1er animateur noir de la télévision française dans HIP HOP?
 culture_g_score: 64
 culture_g_justification: "Sidney est une figure pionnière du hip-hop français, utile pour relier télévision, danse, rap et histoire culturelle des années 1980."
+revue_claude: 2026-12-28
 ---
 ![[Pasted image 20250410115502.png]]
 ###### Questions
 
-Quel chanteur américain a donné le premier concert rock à [[Sydney]] en 1964 ?
+Quel animateur présente en 1984 sur [[TF1]] « [[H.I.P. H.O.P.]] », première émission de télévision au monde consacrée au hip-hop ?
 
-Dans quelle ville s'est tenue la première représentation de l'album [[The Wall]] de [[Pink Floyd]] en 1988 ?
+Quel DJ anime de 1981 à 1984 sur [[Radio 7]] l'émission quotidienne « Rapper Dapper Snapper » ?
 
-Quel est le lieu de naissance du célèbre trompettiste de jazz [[James Morrison]], qui a remporté son premier [[ARIA Award]] en 1990 ?
+Quel pionnier du hip-hop français joue aux côtés d'[[Aldo Maccione]] dans le film « [[Pizzaiolo et Mozzarel]] » ?
 
 ###### Description
 

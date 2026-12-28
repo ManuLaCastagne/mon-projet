@@ -28,12 +28,13 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Artiste islandaise majeure de la pop expérimentale, utile pour des questions sur la musique, le cinéma et l’avant-garde."
+revue_claude: 2026-12-28
 ---
 ![Image de Bjork](https://upload.wikimedia.org/wikipedia/commons/c/cc/Bj%C3%B6rk_at_Cannes.jpg)
 
 ###### Questions
 
-Quelle chanteuse et auteure-compositrice islandaise a contribué au succès du rock alternatif avec des albums comme "Post" ou "Utopia" ?
+Quelle chanteuse islandaise a publié les albums « Post » en 1995 et « Utopia » en 2017 ?
 ###### Description
 
 [[Björk]], née en 1965 à [[Reykjavik]], est une chanteuse et compositrice islandaise connue pour son style musical avant-gardiste et sa voix distinctive. 
