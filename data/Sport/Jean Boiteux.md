@@ -31,7 +31,7 @@ indice_5 :
 indice_5_archive_cm034:
   - "Jeux Paralympiques"
 indice_6 : 
-  - "vainqueur du 400 m nage libre à Helsinki en 1952, son père saute tout habillé, béret sur la tête, dans la piscine"
+  - "après sa victoire sur 400 m nage libre à Helsinki en 1952, son père saute tout habillé, béret sur la tête, dans la piscine"
 indice_6_archive_cm034:
   - "Amputations"
 questions:
@@ -58,7 +58,7 @@ Aux [[Jeux olympiques d'été de 1952|Jeux olympiques d'Helsinki]], il remporte 
 
 Il reste pendant cinquante-deux ans l'unique champion olympique français de natation, jusqu'au titre de [[Laure Manaudou]] en 2004 à [[Athènes]].
 
-Après sa carrière, il devient conseiller technique régional de la [[Fédération française de natation]] en Aquitaine et préside le club des [[Girondins de Bordeaux Natation|Girondins de Bordeaux]] jusqu'à sa mort accidentelle en 2010.
+Dès 1957, il devient conseiller technique régional de la [[Fédération française de natation]] en Aquitaine et préside le club des [[Girondins de Bordeaux Natation|Girondins de Bordeaux]] jusqu'à sa mort accidentelle en 2010.
 
 ###### Archives description
 

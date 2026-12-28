@@ -23,7 +23,7 @@ indice_4 :
 indice_4_archive_cm034:
   - "Pala"
 indice_5 : 
-  - "appelé « planche à rame » en français québécois"
+  - "appelé « planche à pagaie » en français québécois"
 indice_5_archive_cm034:
   - "Alejandro Galán"
 indice_6 : 
@@ -40,7 +40,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel sport de glisse, que [[Laird Hamilton]] et [[Dave Kalama]] relancent dans les années 1990 avec des pagaies de pirogue sur des planches de surf tandem, est appelé « planche à rame » au Québec ?
+Quel sport de glisse, que [[Laird Hamilton]] et [[Dave Kalama]] relancent dans les années 1990 avec des pagaies de pirogue sur des planches de surf tandem, est appelé « planche à pagaie » au Québec ?
 
 Quelle pratique de glisse, debout sur une planche avec une pagaie, a été reprise dans les années 1940-1950 à [[Hawaï]] par [[Duke Kahanamoku]] ?
 
@@ -48,7 +48,7 @@ Quelle pratique nautique, qui se fait debout sur une planche plus longue qu'une 
 
 ###### Description
 
-Le paddle, ou stand up paddle (SUP), appelé « planche à rame » en français québécois, est un sport de glisse nautique hérité des grandes planches des rois polynésiens ; il est repris dans les années 1940-1950 à [[Hawaï]] par [[Duke Kahanamoku]] et les beach boys de [[Waikiki]]. 
+Le paddle, ou stand up paddle (SUP), appelé « planche à pagaie » en français québécois, est un sport de glisse nautique hérité des grandes planches des rois polynésiens ; il est repris dans les années 1940-1950 à [[Hawaï]] par [[Duke Kahanamoku]] et les beach boys de [[Waikiki]]. 
 
 Ce sport consiste à se tenir debout sur une planche et à utiliser une pagaie pour se déplacer sur l'eau, combinant ainsi les éléments du surf et du canoë. 
 

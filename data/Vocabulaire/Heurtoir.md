@@ -26,7 +26,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel accessoire, fixé à hauteur d'homme sur la face extérieure d'une porte d'entrée, possède une partie articulée que le visiteur frappe pour signaler sa présence ?
+Quel accessoire, fixé à hauteur d'homme sur la face extérieure d'une porte d'entrée, possède une partie articulée avec laquelle le visiteur frappe pour signaler sa présence ?
 
 Comment appelle-t-on l'accessoire d'entrée en métal, parfois orné d'une figurine en bronze appelée marmouset, que la sonnette a supplanté parce qu'il réveillait le voisinage ?
 
