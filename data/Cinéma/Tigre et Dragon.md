@@ -32,8 +32,7 @@ culture_g_score: 80
 culture_g_justification: "Grand succès international du cinéma asiatique, utile pour Ang Lee, le wuxia, les Oscars et ses acteurs."
 revue_claude: 2026-12-08
 ---
-![Image de Tigre et Dragon](https://upload.wikimedia.org/wikipedia/commons/5/52/Tigres_et_dragons_par_Kan%C5%8D_Sanraku.jpg)
-
+![[Pasted image 20261228155712.png]]
 ###### Questions
 
 Quel film d'[[Ang Lee]], présenté par Taïwan, remporte l'Oscar du meilleur film en langue étrangère en 2001 ?

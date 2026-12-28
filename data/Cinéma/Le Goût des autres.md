@@ -9,6 +9,7 @@ culture_g_justification: "Comédie dramatique reconnue d’Agnès Jaoui, utile p
 revue_claude: 2026-12-16
 ---
 
+![[Pasted image 20261228155647.png]]
 ###### Questions
 
 Dans quel film de 2000 un chef d'entreprise peu porté sur la culture assiste à la pièce de théâtre "Bérénice" interprétée par la femme qui lui donne des cours d'anglais et subit le coup de foudre ?
