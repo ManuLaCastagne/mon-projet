@@ -8,8 +8,9 @@ pays:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Ville allemande intéressante pour l’urbanisme durable, mais cette référence reste spécialisée et peu fréquente."
+revue_claude: 2026-12-28
 ---
 
 ###### Questions
 
-En 1996, dans quel pays le premier écoquartier du monde a-t-il été bâti ?
+Dans quelle ville allemande la municipalité lance-t-elle en 1996 le quartier Vauban, écoquartier pionnier ?

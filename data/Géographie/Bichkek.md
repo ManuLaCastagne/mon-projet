@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un État peu connu, Bichkek apparaît surtout dans des questions de géographie politique ou d’Asie centrale."
+revue_claude: 2026-12-28
 ---
 ![Image de Bichkek](https://upload.wikimedia.org/wikipedia/commons/6/64/Bishkek_Montage_2020.png)
 
 ![[Carte_Bichkek.png]]
 ###### Questions
 
-Quelle est la capitale du [[Kirghizistan]] qui a été rebaptisée de [[Frounze]] à son nom actuel en 1991 ?
-
-Quelle ville a accueilli les [[Jeux Mondiaux Nomades]] en 2018, un événement culturel et sportif célébrant les traditions nomades d'[[Asie centrale]] ?
-
-Dans quelle ville se trouve la magnifique chaîne de montagnes [[Ala-Too]] qui offre une vue exceptionnelle et est proche de l'ancienne [[Route de la Soie]] ?
+Quelle capitale d'Asie centrale s'appelait [[Frounze]] jusqu'en 1991 ?
 
 ###### Description
 

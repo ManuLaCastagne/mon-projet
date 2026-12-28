@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un État peu traité dans les quiz, utile surtout pour les repères géographiques africains."
+revue_claude: 2026-12-28
 ---
 ![Image de Bangui](https://upload.wikimedia.org/wikipedia/commons/b/b5/Bangui_collage.png)
 
 ![[Carte_Bangui.png]]
 ###### Questions
 
-Quelle est la capitale la plus proche du centre géographique du continent africain ?
-
-Quelle ville a été fondée par des colons français en 1889, initialement appelée [[Fort-Lamy]] avant d'être renommée sous l'actuel nom ?
-
-Quelle capitale abrite le [[Marché Central]] qui est un point de commerce majeur en [[République centrafricaine]] ?
+Quelle capitale africaine est fondée le 26 juin 1889 par [[Michel Dolisie]], au bord de l'[[Oubangui]] ?
 
 ###### Description
 

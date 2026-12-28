@@ -23,17 +23,14 @@ indice_6 :
   - Roi Tupou VI
 culture_g_score: 32
 culture_g_justification: "Capitale très peu connue des Tonga, principalement utile dans les questions sur les capitales insulaires du Pacifique."
+revue_claude: 2026-12-28
 ---
 ![Image de Nuku'alofa](https://upload.wikimedia.org/wikipedia/commons/9/94/Royal_Palace%2C_Nuku%27alofa%2C_Nov_18.jpg)
 
 ![[Carte_Nuku'alofa.png]]
 ###### Questions
 
-Quelle est la capitale de la [[Tonga]], un État insulaire dans l'océan Pacifique où se trouve également le palais royal des Tonga ?
-
-En quelle ville les Jeux du Commonwealth de 2019 devaient-ils initialement avoir lieu avant d'être annulés à cause des préoccupations économiques du gouvernement de [[Tonga]] ?
-
-En 1845, quelle ville devient la capitale de la [[Tonga]] après l'unification sous le règne de [[George Tupou Ier]] ?
+Quelle est la capitale des [[Tonga]], où se trouve le palais royal ?
 
 ###### Description
 

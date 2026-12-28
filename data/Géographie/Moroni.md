@@ -24,17 +24,16 @@ indice_6 :
   - Monnaie locale franc comorien
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit archipel africain, surtout utile pour quelques questions de géographie politique et volcanologique."
+revue_claude: 2026-12-28
 ---
 ![Image de Moroni](https://upload.wikimedia.org/wikipedia/commons/4/4f/Moroni_harbour_%282%29.jpg)
 
 ![[Carte_Moroni.png]]
 ###### Questions
 
-Quelle est la capitale de l'archipel de [[Comores]] qui a obtenu son indépendance en 1975 ?
+Quelle est la capitale des [[Comores]], indépendantes depuis 1975 ?
 
-Quel est le nom de la ville où se déroule chaque année [[Mouloud (fête)]], célébrant la naissance du prophète [[Mahomet]] ?
-
-Quel est le nom de la ville située sur l'île de [[Grande Comore]], qui est aussi le lieu de l'un des plus anciens volcans actifs du monde, le [[Karthala]] ? <!-- score: 6 -->
+Quelle capitale se trouve sur l'île de [[Grande Comore]], au pied du volcan [[Karthala]] ?
 
 ###### Description
 
