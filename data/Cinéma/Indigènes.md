@@ -30,8 +30,7 @@ culture_g_score: 64
 culture_g_justification: "Film important sur les soldats nord-africains de la Seconde Guerre mondiale, avec une portée historique et politique notable."
 revue_claude: 2026-12-16
 ---
-![Image de Indigènes](https://upload.wikimedia.org/wikipedia/commons/8/84/Maria_Palmer_in_Days_of_Glory_trailer.jpg)
-
+![[Pasted image 20261228163030.png]]
 ###### Questions
 
 Dans quel film réalisé par [[Rachid Bouchareb]] en 2006, des acteurs comme [[Jamel Debbouze]], [[Samy Naceri]], [[Roschdy Zem]] et [[Sami Bouajila]] incarnent-ils des soldats nord-africains combattant pour la France pendant la [[Seconde Guerre mondiale]] ?
@@ -44,8 +43,4 @@ Quel film, nommé à l'[[Oscar du meilleur film en langue étrangère]] en 2007,
 
 Le film [[Indigènes]], réalisé par [[Rachid Bouchareb]] et sorti en 2006, relate l’histoire méconnue des soldats nord-africains ayant combattu pour libérer la France pendant la [[Seconde Guerre mondiale]]. 
 
-Il met en lumière des personnages interprétés par des acteurs emblématiques tels que [[Jamel Debbouze]], [[Sami Bouajila]], [[Roschdy Zem]], [[Samy Naceri]], et [[Bernard Blancan]], qui ont tous reçu un [[Prix d'interprétation masculine]] collectif au [[Festival de Cannes]] de la même année. 
-
-Ce film historique a également été nommé pour l’[[Oscar du meilleur film en langue étrangère]] en 2007, témoignant de son impact à l’international. 
-
-En France, [[Indigènes]] a contribué à rouvrir le débat sur la reconnaissance et le traitement des anciens combattants coloniaux après son succès critique et populaire.
+On y retrouve les quatre acteurs principaux en tenue militaire dans les bois : [[Roschdy Zem]], [[Samy Naceri]], [[Jamel Debbouze]] et [[Sami Bouajila]]. L'histoire suit le parcours de soldats recrutés en Afrique du Nord au sein de la première armée française pendant la Seconde Guerre mondiale, à partir de 1943. Le film a été récompensé au Festival de Cannes en 2006 et aux Césars en 2007.
